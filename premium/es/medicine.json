@@ -6560,6 +6560,149 @@
           "x": "«La calidad de la IA no puede ser una comprobación puntual», dijo Christoph Wald, MD, PhD, MBA, presidente de la ACR Board of Chancellors."
         }
       ]
+    },
+    "medicine/medgemma2-google-open-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+          "cap": "Un cartel frente a la sede de Google el 2 de febrero de 2023 en Mountain View, California. Justin Sullivan via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Google lanzó MedGemma 2, la versión más reciente de su modelo abierto diseñado para desarrolladores de AI en salud, según anunció el gigante tecnológico el jueves."
+        },
+        {
+          "t": "p",
+          "x": "En los 18 meses transcurridos desde el lanzamiento de la primera versión, MedGemma se ha descargado más de 10 millones de veces y los desarrolladores han creado más de 1,000 modelos derivados, desde una aplicación de apoyo a la decisión clínica en zonas rurales de Uganda hasta una herramienta de cribado dermatológico en una gran clínica de India."
+        },
+        {
+          "t": "p",
+          "x": "La nueva versión permite a los desarrolladores crear aplicaciones capaces de consultar historias clínicas, analizar literatura médica y determinar puntuaciones de riesgo clínico o de gravedad. Google entrenó el modelo con un conjunto de datos clínicos más amplio que el de la versión anterior."
+        },
+        {
+          "t": "p",
+          "x": "Al ser un modelo abierto, la arquitectura y el código de soporte de MedGemma 2 están disponibles públicamente, lo que permite a los usuarios alojar la AI en su propio hardware y adaptarla a necesidades concretas sin renunciar a sus propios datos e infraestructura."
+        },
+        {
+          "t": "p",
+          "x": "El mes pasado, Google lanzó Gemini for Healthcare. OpenAI y Anthropic también han entrado en el sector sanitario, aunque ninguna ofrece un modelo abierto dedicado y creado exclusivamente para esta industria."
+        }
+      ]
+    },
+    "medicine/hca-timpani-nurses-protest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+          "cap": "Enfermeras protestan en una calle de Tampa, Florida."
+        },
+        {
+          "t": "p",
+          "x": "Enfermeras de varios hospitales de HCA Healthcare protestaron el miércoles en Tampa, Florida, para pedir a la empresa que abandone un software de programación de turnos que se basa en tecnología de inteligencia artificial (AI) de Palantir."
+        },
+        {
+          "t": "p",
+          "x": "Marissa Lee, RN, presidenta del National Nurses Organizing Committee (NNOC), dijo que su hospital empezó a usar Timpani —un programa de turnos construido sobre Foundry, la plataforma de Palantir para almacenar y analizar datos de clientes— hace casi un año, y que \"ha sido un fracaso absoluto\". Según ella, el programa no logra \"equilibrar el horario\" entre enfermeras veteranas y novatas como corresponde."
+        },
+        {
+          "t": "p",
+          "x": "En una encuesta de NNOC/NNU a 256 enfermeras, casi tres cuartas partes dijeron que sus horarios se han vuelto menos manejables desde que HCA implantó Timpani. Además, el 60% afirmó que la fórmula de combinación de habilidades asignada por Timpani generó niveles de dotación inseguros, y el 56% informó de más sanciones disciplinarias por infracciones en el registro de horas."
+        },
+        {
+          "t": "p",
+          "x": "Las enfermeras también expresaron preocupación por la privacidad de los datos. NNOC negociará el próximo año nuevos contratos en 18 hospitales de HCA, y las enfermeras pidieron a HCA que ponga fin a sus contratos con Palantir. HCA no había respondido a una solicitud de comentarios."
+        }
+      ]
+    },
+    "medicine/oracle-anaesthesia-foundation-model": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+          "cap": "Fig. 1: El manejo intraoperatorio es reactivo, crítico en el tiempo y complejo; sin embargo, los datos perioperatorios a gran escala revelan patrones fisiológicos y farmacológicos reproducibles que pueden permitir una atención proactiva y personalizada."
+        },
+        {
+          "t": "p",
+          "x": "Desarrollamos ORacle, un modelo fundacional fisiológico entrenado con 29 millones de minutos intraoperatorios procedentes de más de 168,000 procedimientos, que integra datos fisiológicos y de medicación continuos. El modelo reconstruyó con precisión curvas canónicas de fármaco–respuesta, superó a modelos de referencia alternativos en la predicción fisiológica (Pearson r = 0.70–0.83) y se generalizó a datos de validación externa de un hospital independiente (r = 0.72–0.87)."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+          "cap": "Fig. 3: ORacle supera a anestesiólogos en ejercicio al predecir la MAP intraoperatoria en un entorno experimental controlado."
+        },
+        {
+          "t": "p",
+          "x": "En una comparación directa con anestesiólogos en ejercicio en tareas de predicción idénticas, ORacle logró un menor error al pronosticar la presión arterial media (MAEmodel = 13.3 ± 8.0% frente a MAEclinician = 18.3 ± 11.5%, P < 0.001). Detectó la hipotensión inminente antes de su aparición (AUROC = 0.90)."
+        },
+        {
+          "t": "p",
+          "x": "Los embeddings aprendidos mejoraron la predicción de la lesión renal aguda (AUROC = 0.74) y permitieron simulaciones contrafactuales retrospectivas de vasopresores que desplazaron al 20.1% de los pacientes de alto riesgo a estratos de menor riesgo de lesión renal aguda. ORacle sienta las bases para un apoyo a la decisión intraoperatoria proactivo y específico para cada paciente, a la espera de su validación en ensayos aleatorizados."
+        }
+      ]
+    },
+    "medicine/duke-sage-triage-voice-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+          "cap": "El Duke Regional Hospital alberga el Duke Cancer Center North Durham, parte del Duke Cancer Institute, en Durham, N.C."
+        },
+        {
+          "t": "p",
+          "x": "Tras los resultados positivos de un programa piloto, el Duke Cancer Institute prevé implantar un agente conversacional de AI en la línea de triaje de enfermería de sus ocho centros en Carolina del Norte."
+        },
+        {
+          "t": "p",
+          "x": "El DCI empezó a probar el agente de AI de la empresa de tecnología sanitaria Ellipsis Health el otoño pasado para reducir las llamadas irrelevantes que llegaban a las enfermeras. Los resultados del piloto muestran que la herramienta redujo las llamadas enviadas directamente a las enfermeras de triaje del 75% al 26%. Se calcula que el agente ahorrará unas 7,200 horas anuales de tiempo del personal de triaje."
+        },
+        {
+          "t": "p",
+          "x": "El DCI atiende a unos 80,000 pacientes al año, y su línea de triaje de enfermería recibe aproximadamente 45,000 llamadas anuales. Cerca de la mitad de las llamadas no requieren una enfermera con licencia, según Emily Norboge, directora de informática de investigación del DCI."
+        },
+        {
+          "t": "p",
+          "x": "Sage es el primer punto de contacto: pregunta por el motivo de la llamada y luego la deriva al miembro del personal o al recurso correspondiente. Superó la revisión de gobernanza de AI de Duke y una revisión externa, y solo funciona en horario laboral. El DCI está desarrollando la herramienta para ponerla en marcha en todos sus centros el próximo año, con febrero como objetivo."
+        }
+      ]
+    },
+    "medicine/caristo-cariheart-nice": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+          "cap": "Se espera que la tecnología salve miles de vidas cada año"
+        },
+        {
+          "t": "p",
+          "x": "Una herramienta de inteligencia artificial (IA) capaz de predecir infartos con una década de antelación ha sido aprobada para su uso en el NHS. CaRi-Heart, desarrollada por Caristo Diagnostics, empresa derivada de la Universidad de Oxford, podrá ofrecerse ahora a todos los pacientes de Inglaterra que sufran dolor torácico y se sometan a una CT cardíaca."
+        },
+        {
+          "t": "p",
+          "x": "La herramienta busca inflamación \"oculta\" en la grasa que rodea las arterias coronarias, una señal de alarma clave de un futuro infarto."
+        },
+        {
+          "t": "p",
+          "x": "Datos de la Universidad de Oxford indican que, por cada 5.000 personas cuyas CT se analicen con CaRi-Heart, podría haber 129 muertes cardíacas menos, 96 infartos menos, 22 ictus menos y 68 casos menos de insuficiencia cardíaca. En un año, que en Inglaterra suele suponer 300.000 exploraciones, podrían evitarse 7.740 muertes cardíacas."
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+          "cap": "El profesor Charalambos Antoniades afirma que con \"una regulación adecuada... podemos hacer milagros\" con la IA en la sanidad"
+        },
+        {
+          "t": "p",
+          "x": "Las CT cardíacas comprueban actualmente si hay zonas estrechadas u obstruidas, pero en torno al 80% de las veces no muestran un estrechamiento significativo de las arterias. Sin embargo, los expertos ya saben que el 3% de este grupo sufrirá cada año un infarto, una nueva insuficiencia cardíaca o morirá por problemas cardíacos."
+        },
+        {
+          "t": "p",
+          "x": "El Dr. Nik Sabharwal, cardiólogo consultor del John Radcliffe Hospital de Oxford, afirmó: \"Es una tecnología transformadora que ayudará a identificar a los pacientes con mayor riesgo\". Un proyecto piloto ha probado CaRi-Heart en cinco fundaciones hospitalarias de Oxford, Milton Keynes, Leicester, Liverpool y Wolverhampton."
+        },
+        {
+          "t": "p",
+          "x": "El CEO de Caristo Diagnostics, Steve Deitsch, declaró: \"La recomendación de NICE nos abre el camino para llevar esta nueva capacidad a la atención diaria del NHS\"."
+        }
+      ]
     }
   }
 }

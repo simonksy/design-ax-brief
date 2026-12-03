@@ -14830,6 +14830,163 @@
           "x": "これらの機能は12月1–2日のPTC NEXT Barcelonaで披露されている。"
         }
       ]
+    },
+    "design/penpot-220-mcp-oauth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Penpot 2.20が登場した。AIエージェントを使うすべての人にとって大きなアップデートだ。Penpot MCPサーバーはダッシュボードから、しかも複数のファイルにまたがって同時に動作するようになり、数クリックでOAuth経由で接続できる。"
+        },
+        {
+          "t": "p",
+          "x": "これはPenpot MCPサーバーにとってこれまでで最大の前進だ。AIエージェントは、開いている一つのファイルに縛られなくなった。複数ファイルを同時に:デザインシステム、プロダクトファイル、ライブラリをまとめて接続し、エージェントにその間を行き来させられる。ダッシュボードから作業:エージェントはプロジェクトやファイルを検索、作成、複製、整理でき、常にユーザー自身の権限の範囲で動く。数クリックで接続:MCPクライアントはOAuthで接続するようになったため、Penpotでアクセスを承認するだけでよい。エージェントは新しいフィードバックチャネルを通じて、Penpotチームに直接フィードバックを送ることもできる。"
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+          "cap": "01-mcp-dashboard"
+        },
+        {
+          "t": "p",
+          "x": "新規アカウントでは、WebGLレンダリングが最初から有効になった。複雑なファイルでも高速で、シェイプやボードの書き出し中にインターフェースが固まることもなくなった。"
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+          "cap": "02-webgl-render"
+        },
+        {
+          "t": "p",
+          "x": "デザイントークンのワークフローも滑らかになった。別のトークンを参照するタイポグラフィトークンを切り離せるようになり、カラートークンのタブでは検索フィールドにカーソルが置かれ、新しいget-file-tokensメソッドはファイルのデザイントークンを読み取ってCIパイプラインにそのまま渡せる。大きなファイルの保存は速くなり、サーバーが一時的に不調なときは自動で再試行し、どうしても保存できない場合はワークスペースを読み取り専用モードに切り替える。"
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+          "cap": "03-tokens-typo"
+        }
+      ]
+    },
+    "design/vercel-aisdk-71-steering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
+        },
+        {
+          "t": "p",
+          "x": "本日、AI SDK 7.1のリリースを発表する。AI SDK 7はエンドツーエンドの本番用エージェントやフレームワークを構築するための基本要素を提供した。7.1は、それらが大規模に実行する長時間タスクやループを管理するのに必要な制御を加える。進行中のターンの舵取り、大規模なツールセットへのスケール、ストリーム途中のエラーからの復旧、マルチプロセスのワークフローを単一の実行としてトレースする機能が含まれる。"
+        },
+        {
+          "t": "p",
+          "x": "9カテゴリーにわたる主な内容は次のとおりだ。五つの新しいハーネスアダプター(Cline、Cursor、fx、GitHub Copilot、Grok Build)とCodex向けのターン途中の舵取り、experimental_decideによる型付きの判断、バックグラウンドでのテキスト・画像生成によるバッチ処理、実行中のエージェントへの修正やキューに入れたフォローアップによる舵取り、音声のストリーミング・文字起こし・翻訳と継続的なリアルタイムセッション、useChat向けのWebSocketトランスポート、コードモードとツール検索、開始・ステータス関数やフレーム画像、参照入力を備えた非同期動画生成、エージェントとストリーミングの制御、そしてWorkflowAgent.generate()と、耐久実行ごとに一つのOpenTelemetryトレースを備えた耐久エージェントである。"
+        },
+        {
+          "t": "p",
+          "x": "AI SDKは固定のリリースサイクルにも移行する。マイナーリリースは毎月、メジャーリリースは年に一度だ。AI SDK 5のサポートは2026年末に、AI SDK 6のサポートは2027年6月1日に終了する。"
+        }
+      ]
+    },
+    "design/automattic-miles-wordpress": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+          "cap": "Image Credits: Bryce Durbin / TechCrunch"
+        },
+        {
+          "t": "p",
+          "x": "WordPress.comの親会社Automatticは木曜日、WordPress向けのAIデザインエージェントツールMilesを買収したと発表した。"
+        },
+        {
+          "t": "p",
+          "x": "Milesを開発したのはAndy Peatlingである。彼が立ち上げたスタートアップBuddyPressも2008年にAutomatticに買収されている。Peatlingは買収後17年以上にわたりAutomatticでさまざまな役割を担い、2025年に退社してMilesを立ち上げた。"
+        },
+        {
+          "t": "p",
+          "x": "このツールはテキストプロンプト、既存のウェブサイト、あるいは文書を出発点に、ウェブサイト構築のためのデザインブリーフと方向性を作成する。エージェントはテーマ、トーン、画像、レイアウトをさまざまに提案し、ユーザーは最終デザインに至るまで改良を重ねられる。完成したデザインはブロック型のWordPressテーマとして書き出し、さらに編集を続けられる。"
+        },
+        {
+          "t": "p",
+          "x": "Automattic CEOのMatt Mullenwegはブログ投稿で、Peatlingは他の製品にも貢献しながらMilesの開発を続けると述べた。"
+        },
+        {
+          "t": "p",
+          "x": "AutomatticはAIエージェントの活動拡大でウェブが変わるなか、AI製品の開発に注力している。今月初めには、任意のAIエージェントで作ったvibe-codedのアプリやウェブサイトをデプロイできるインフラツールSpacefastを公開した。"
+        },
+        {
+          "t": "p",
+          "x": "今回の買収は、Automatticにとって混乱の時期に行われた。同社はここ数カ月、幹部の離脱や取締役会をめぐる騒動、全社的な複数回のレイオフに見舞われている。"
+        }
+      ]
+    },
+    "design/mistral-crashtral-physics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+          "cap": "GPT-Image-2 prompted by THE DECODER"
+        },
+        {
+          "t": "p",
+          "x": "Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics」、通称Crashtralを発表した。同社によると、このモデルは正面衝突時に車両がどう変形するかをわずか数秒で計算する。詳細なシミュレーションは、大規模な計算クラスターでも一回あたり数時間かかることが多い。Crashtralはこうした手法や公式認証を置き換えるものではない。狙いは、エンジニアが開発の早い段階でより多くの設計案を試せるようにすることだ。"
+        },
+        {
+          "t": "video",
+          "yt": "mx3PYbXOKj8"
+        },
+        {
+          "t": "p",
+          "x": "Crashtralは、大規模言語モデルを動かすのと同じトランスフォーマーアーキテクチャを採用している。数百万のノードからなるデジタル車両メッシュを数千のトークンに分解し、溶接部、ジョイント、マウントは専用のトークンで表現する。モデルはノード単位の変形をミリ単位まで計算し、五ミリ秒間隔で材料の応力を追跡する。"
+        },
+        {
+          "t": "p",
+          "x": "Mistralは学習用に、八種類の車両設計にわたって40,000件を超える車両全体のシミュレーションを生成し、29M から1.5B までのパラメータ数でモデルサイズを検証した。Stellantisは自社の参照データを使ってこのモデルを検証している。Mistralは2027年1月から、Hugging Faceでモデルの重みを公開する予定だ。"
+        }
+      ]
+    },
+    "design/arkio-3-browser-vr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "建築分野の共同VRを示すショーケースアプリとして登場してから五年、Arkioはヘッドセット普及の現状の限界を認め、主な作業環境をウェブブラウザへ移した。共同創業者兼CEOのHilmar Gunnarssonは「いや、うまくいっていない。VRの普及が本当に進んでいないからだ」と語った。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "11月3日に正式発表されたArkio 3.0は、形状をパラメトリックグラフ内の凸型3Dセルとして表現する独自のボリュメトリックカーネルの上に、マルチモーダルなAIデザインエージェントを載せた。ユーザーはGPT-6 AstraとGPT-6 Solを切り替えられ、平面図、断面図、PDFのブリーフ、ナプキンに描いたスケッチをアップロードできる。デザイナーとエージェントは同じライブシーンを編集し、スケッチへの書き込みやリアルタイム音声も使える。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "レンダリングエージェントは「Live render」プレビュー、静止画、十秒のウォークスルー動画を生成する。ウェブ版と、インストール型の2.3版VR・デスクトップ・モバイルアプリは現在別々だ。次はネイティブのiPadアプリで、その後にエージェント中心のVR・スマートグラス版が続く。書き出しはGLB、OBJ、IFCに対応する。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "価格はAIクレジット付きのフリーミアム型ウェブモデルに移行する。年間契約でPlusは月額$18、Proは月額$35、Teamはシート単位で月額$55だ。"
+        }
+      ]
     }
   }
 }

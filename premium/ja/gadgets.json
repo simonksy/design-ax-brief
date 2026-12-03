@@ -14479,6 +14479,159 @@
           "x": "Metaはすでにオープンソースのハードウェアで Muse端末を自作できるようにしており、その方法を紹介する専用のウェブサイトもある。同僚のSean Hollisterは実際に自分用に一台作った。"
         }
       ]
+    },
+    "gadgets/plaud-one-engadget-review": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AIノートテイキングで他社が追う存在のPlaudが、自社の録音プラットフォームをPlaud One AIイヤホン($229)に組み込んだ。イヤホンはスマートフォン上の通話やメディアの音声を録音し、ケースは対面の会議を録音するほか、小型スピーカーを内蔵した物理的なAIアシスタントとしても機能する。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+        },
+        {
+          "t": "p",
+          "x": "常時接続の4G e-SIMが録音をPlaudのサーバーへ直接送り、文字起こしと要約を行う。データ通信料はかからず、発売時点で少なくとも80か国をカバーする。本体には最大30時間分の録音を保存できる。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+        },
+        {
+          "t": "p",
+          "x": "録音から一、二分ほどで、Plaudアプリまたはウェブ画面に要約と全文の文字起こしが届く。要約にはグラフィック、箇条書き、アクション、全文の書き起こしが含まれ、軽量なチャットエージェントで検索したり文脈を尋ねたりできる。文字起こしの品質は他の有料サービスと同等だ。"
+        },
+        {
+          "t": "p",
+          "x": "イヤホンとしては装着感と快適さが良く、音質もまずまずだが、ANCは際立っていない。バッテリーは公称で再生六時間、録音時四時間だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
+        },
+        {
+          "t": "p",
+          "x": "買える最高のイヤホンが欲しいなら、これではない。だが一日が通話と会議を中心に回っているなら、この種の製品として最も完成度の高いパッケージだ。"
+        }
+      ]
+    },
+    "gadgets/hunter-douglas-ai-shades": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+        },
+        {
+          "t": "p",
+          "x": "窓まわり製品メーカーのHunterDouglasは木曜日、スマートホーム戦略の大きな転換を発表した。今月から、PowerView電動シェードとブラインドのアプリ操作に、会話型コマンドと簡単なスケジュール設定のためのAI Assistantが加わる。独特な照明付きシェードAuraを含め、アプリですでに操作できる最近のシェードで利用できる。"
+        },
+        {
+          "t": "p",
+          "x": "「ブラインドを20%閉めて」のような正確な指示はもう要らない。「ブラインドを少し閉めて」と気軽に言っても同じように動く。「シェードを開けて」と言えば、アシスタントが過去の行動やシェードの位置、名前から、ユーザーがいる部屋を判断できるはずだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+        },
+        {
+          "t": "p",
+          "x": "「西向きのシェードをすべて毎日正午に閉めるよう設定して」といったスケジュール設定にも対応する。追加のハブは不要でアプリの更新だけで済み、今月北米で提供が始まり、他の地域は後に続く。Alexa PlusやGemini for Homeのようなサブスクリプション型アシスタントと違い、HunterDouglasの新しいAIは無料だ。"
+        },
+        {
+          "t": "p",
+          "x": "HunterDouglasの担当者は「常に聞いているということは決してない」と語った。話すにはマイクボタンを長押しする必要があり、録音はAIモデルの学習に使われていない。"
+        }
+      ]
+    },
+    "gadgets/xiaomi-speaker2pro-xiaoai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Xiaomi Smart Speaker 2 Proは、前面に円形の画面をはめ込んだ球体だ。正式発売は今月下旬のXiaomi 18と同時で、中国のXiaomi公式ストアではすでに予約を受け付けている。Xiaomiは価格も、中国以外で販売するかどうかも発表していない。"
+        },
+        {
+          "t": "p",
+          "x": "画面は480×480ピクセルの2.73インチ円形LCDで、50種類以上の待機画面を備え、XiaoAiが聞いているときや考えているときに表示する。カラーはSpace Gray、Moonlight Silver、Cherry Blossom Pinkだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "3.5インチのウーファーと1.5インチのツイーターで30ワットを出力し、マイク四基、Wi-Fi 6、Bluetooth 5.4、AirPlay 2、Miplayに対応する。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
+        },
+        {
+          "t": "p",
+          "x": "目玉はSuper XiaoAiのエキスパートモードだ。床が汚れている気がすると言えばロボット掃除機を出動させ、リビングが暑すぎると言えばエアコンの温度を下げる。機器名を一切言わなくても、不満を該当する家電に結びつける。ハブとしてはXiaomi Mesh 2.0で7,000台を超えるスマートデバイスとつながり、赤外線ブラスターで古い機器もカバーする。XiaoAiは中国向けに作られており、発売も当面は中国のみだ。"
+        }
+      ]
+    },
+    "gadgets/xiaomi-aiglasses-gen2": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Xiaomiは今月、多数の新製品を投入する計画を発表した。Xiaomi 18の登場を確定させ、新しいスマートグラスを含むいくつかのデバイスもそれに続く。"
+        },
+        {
+          "t": "p",
+          "x": "同社初の本格的なスマートグラスであるXiaomi AI Glassesは、2025年半ばにRay-Ban Meta Glassesの対抗馬として登場した。同社は今後数週間のうちに直接の後継機を披露すると正式に明らかにした。ティーザー画像はスマートグラスの発売が近いことを示しているが、内容についてはそれ以上の手がかりはない。"
+        },
+        {
+          "t": "p",
+          "x": "ただし中国のうわさによると、Xiaomi AI Glasses 2は三つのバージョンで登場する。一つ目は標準版で、「Q95 Pro」と呼ばれるという。これにレンズを四段階で調整できるエレクトロクロミック版が加わるとされる。最上位には、Meta Ray-Ban Display Glassesと同様にディスプレイを内蔵し、視線追跡にも対応する可能性がある「Q95 Display」版が位置するという。"
+        },
+        {
+          "t": "p",
+          "x": "Xiaomiはこの一年で、より基本的なスマートグラスをグローバル市場に投入してきたが、カメラを搭載する唯一のモデルであるAI Glassesは中国市場限定にとどめてきた。AI Glasses 2が同じ道をたどるかは不明だが、Ray-Ban Meta Glassesシリーズや、SamsungとGoogleが共同開発中のスマートグラスにとって手ごわい競合になり得る。"
+        }
+      ]
+    },
+    "gadgets/kindle-scribe-handwriting-refine": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Amazonは、昨年投入した11-inch Kindle Scribeに向けた大型アップデートを発表した。機能や文書を移動する新しい方法、字が汚い人に喜ばれそうなノート機能の改良、新しい注釈ツールが含まれる。無線アップデートは本日から配信が始まる。"
+        },
+        {
+          "t": "p",
+          "x": "Scribeの新しいナビゲーションでは、ホーム画面、Library、Workspace、Store、Search、クラウドドライブなどよく使うタブをまとめた左サイドバーが加わり、アクセスしやすくなった。画面下端から上にスワイプしてプロジェクトを閉じる新ジェスチャーが追加され、同様の上スワイプでノートブック、文書、本をスクロール可能なグリッドで並べる新しいタスクスイッチャーも呼び出せる。"
+        },
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "自分の字が読めない？ Kindle Scribeは書いているそばから字を整え、読みやすくしてくれる。"
+        },
+        {
+          "t": "p",
+          "x": "ノートブックに書くときは、改良された自動整形機能が手書きのメモをリアルタイムで整え、まっすぐにする。自分の筆跡がどうしても嫌なら、Scribeは2027年初めに音声入力も追加する予定だ。現時点で音声機能は、単語やフレーズでメモを検索するか、質問して書いた内容に基づくAIの回答を得ることに限られる。自動整形の改良はUSのみ、音声検索はUSとUKのみで提供される。"
+        },
+        {
+          "t": "p",
+          "x": "Scribeは、テキストにハイライトや下線、丸囲みを付ける際に注釈をまっすぐ整えて所定の位置にそろえ、PDFsもすっきり保つ。本日のアップデートでは手書きの付箋と、PDFsの余白を広げてメモのスペースを増やすピンチズームのジェスチャーも加わる。"
+        }
+      ]
     }
   }
 }

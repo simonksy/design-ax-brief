@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "medicine",
   "cards": [
     {
-      "id": "caristo-cariheart-nice",
+      "id": "openevidence-free-ehr-enterprise",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "CaRi-Heart AI\nNICE 승인·NHS 도입",
-      "body": "NICE가 관상동맥 염증을 읽는 CaRi-Heart를 흉통 환자용으로 승인했다.",
-      "mini_headline": "NICE, CaRi-Heart AI 승인",
+      "headline": "OpenEvidence\nEHR AI 무료 개방",
+      "body": "인증 EHR을 쓰는 기관은 OpenEvidence 임상 AI를 무료로 쓴다.",
+      "mini_headline": "OpenEvidence EHR AI 무료화",
       "tool": "Medicine",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o",
+      "source": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,257 +19,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-            "cap": "이 기술이 해마다 수천 명의 생명을 구할 것으로 기대된다"
+            "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+            "cap": "OpenEvidence의 엔터프라이즈 제품은 외부 의학 근거에 EHR 환자 정보와 기관 자체 가이드라인·진료 경로·프로토콜을 더한다. (ismagilov/GettyImages)"
           },
           {
             "t": "p",
-            "x": "심장마비를 10년 앞서 예측하는 인공지능(AI) 도구가 NHS 사용 승인을 받았다. CaRi-Heart는 Oxford 대학교 스핀오프 기업 Caristo Diagnostics가 개발했다. 이제 잉글랜드에서는 흉통으로 심장 CT 검사를 받는 환자라면 누구나 이 도구를 쓸 수 있다."
+            "x": "OpenEvidence가 엔터프라이즈 AI 플랫폼을 전국 의료 시스템과 진료 기관에 연다. 인증받은 전자건강기록(EHR) 시스템이면 어디든 호환되며 라이선스 비용도 연동 비용도 받지 않는다."
           },
           {
             "t": "p",
-            "x": "이 도구는 관상동맥을 둘러싼 지방에서 '숨은' 염증을 찾아낸다. 앞으로 닥칠 심장마비를 알리는 핵심 경고 신호다."
+            "x": "셀프서비스 포털 portal.openevidence.com도 열었다. 의료 시스템과 진료 기관은 여기서 EHR 연동을 설정하고 기관 단위 접근 권한과 업무 제휴 계약을 갖출 수 있다. 회사와 협력하는 의료 시스템·의료진 그룹은 500곳이며, Johns Hopkins Medicine, Mount Sinai Health System, Cedars Sinai가 초기 도입 파트너로 참여했다."
           },
           {
             "t": "p",
-            "x": "Oxford 대학교 자료에 따르면 CaRi-Heart로 CT 영상을 분석하면 5,000명당 심장 관련 사망 129건, 심장마비 96건, 뇌졸중 22건, 심부전 68건을 줄일 수 있다. 잉글랜드에서 한 해 통상 300,000건의 검사가 이뤄지니, 연간 심장 관련 사망이 7,740건 줄어드는 셈이다."
-          },
-          {
-            "t": "img",
-            "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-            "cap": "Charalambos Antoniades 교수는 \"적절한 규제가 있다면... 의료 AI로 기적을 만들 수 있다\"고 말한다"
+            "x": "엔터프라이즈 제품은 외부 의학 근거와 EHR에서 가져온 환자 정보, 기관 자체의 가이드라인·진료 경로·프로토콜을 한데 묶는다. 외부 근거는 3500만 편이 넘는 동료 심사 논문과 라이선스를 받은 전문 학술지, 임상 진료 가이드라인, 규제 데이터베이스를 종합한 것이다."
           },
           {
             "t": "p",
-            "x": "지금의 심장 CT 검사는 혈관이 좁아지거나 막힌 부위를 찾지만, 약 80%는 동맥에서 유의미한 협착이 보이지 않는다. 하지만 이 집단에서도 매년 3%가 심장마비나 새로운 심부전을 겪거나 심장 질환으로 사망한다는 사실을 전문가들은 이미 알고 있다."
+            "x": "회사에 따르면 미국(U.S.) 의사 약 삼분의 이가 이 플랫폼을 쓴다. 10월 기준으로 의료 면허 인증을 거친 U.S. 임상의 120만 명이 OpenEvidence를 썼다. 조회는 10월 한 달에만 4500만 회였다."
           },
           {
             "t": "p",
-            "x": "Oxford John Radcliffe Hospital의 심장내과 전문의 Nik Sabharwal 박사는 \"위험이 더 높은 환자를 가려내는 데 도움이 될, 판도를 바꿀 기술\"이라고 평가했다. Oxford, Milton Keynes, Leicester, Liverpool, Wolverhampton 다섯 곳의 병원 트러스트가 시범 사업으로 CaRi-Heart를 시험해 왔다."
-          },
-          {
-            "t": "p",
-            "x": "Caristo Diagnostics CEO Steve Deitsch는 \"NICE의 권고로 이 새로운 기능을 NHS의 일상 진료에 들여올 길이 열렸다\"고 말했다."
+            "x": "Cedars-Sinai는 5월 Epic과 플랫폼을 통합했다. 도입 여섯 달 만에 OpenEvidence 질의의 60% 이상이 EHR의 맥락 근거로 처리된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "NICE clears CaRi-Heart AI\nfor heart attack risk on NHS",
-          "body": "NICE approved CaRi-Heart, which reads coronary inflammation on cardiac CT, for chest-pain patients across England.",
-          "mini_headline": "NICE clears CaRi-Heart AI",
+          "headline": "OpenEvidence opens its EHR AI\nfree to health systems",
+          "body": "OpenEvidence is offering its clinical AI to practices on any certified EHR, with no license or integration fees.",
+          "mini_headline": "OpenEvidence EHR AI goes free",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-                "cap": "It is hoped the technology will save thousands of lives every year"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+                "cap": "OpenEvidence's enterprise product combines outside medical evidence with patient information pulled from the EHR and an organization's own guidelines, pathways and protocols. (ismagilov/GettyImages)"
               },
               {
                 "t": "p",
-                "x": "An Artificial Intelligence (AI) tool which can predict heart attacks a decade in advance has been approved for use on the NHS. CaRi-Heart, developed by Oxford University spin-off company Caristo Diagnostics, can now be given to all patients in England who suffer chest pain and go on to have a cardiac CT scan."
+                "x": "OpenEvidence is making its enterprise AI platform available to health systems and practices nationwide, compatible with any certified electronic health record system and free of license and integration fees."
               },
               {
                 "t": "p",
-                "x": "The tool works by looking for \"hidden\" inflammation in the fat surrounding the coronary arteries, which is a key warning sign of a future heart attack."
+                "x": "The company launched a self-service portal, portal.openevidence.com, where health systems and practices can configure their EHR integrations, set up institutional access and business associate agreements. It has partnered with 500 health systems and provider groups; Johns Hopkins Medicine, Mount Sinai Health System and Cedars Sinai served as early deployment partners."
               },
               {
                 "t": "p",
-                "x": "University of Oxford data suggests there could be 129 fewer cardiac deaths, 96 fewer heart attacks, 22 fewer strokes, and 68 fewer cases of heart failure for every 5,000 people whose CT scans are analysed using CaRi-Heart. Over a year, which typically involves 300,000 scans in England, it could lead to 7,740 fewer cardiac deaths."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-                "cap": "Prof Charalambos Antoniades says with \"proper regulation... we can do miracles\" with AI in healthcare"
+                "x": "The enterprise product combines outside medical evidence, synthesized from over 35 million peer-reviewed papers, licensed full-text journals, clinical practice guidelines and regulatory databases, with patient information pulled from the EHR and an organization's own guidelines, pathways and protocols."
               },
               {
                 "t": "p",
-                "x": "Cardiac CT scans currently check for any narrowed or blocked areas, but around 80% of the time they show no significant narrowing of the arteries. But experts already know 3% of this group each year will go on to suffer a heart attack, new heart failure or die due to heart issues."
+                "x": "The company says roughly two-thirds of U.S. physicians use its platform; as of October, 1.2 million medical license-verified U.S. clinicians were using OpenEvidence, consulting it 45 million times in October alone."
               },
               {
                 "t": "p",
-                "x": "Dr Nik Sabharwal, a consultant cardiologist at Oxford's John Radcliffe Hospital, said: \"This is game-changing technology which will help identify patients who are at higher risk.\" A pilot project has been testing CaRi-Heart at five hospital trusts in Oxford, Milton Keynes, Leicester, Liverpool and Wolverhampton."
-              },
-              {
-                "t": "p",
-                "x": "Caristo Diagnostics CEO Steve Deitsch said: \"NICE's recommendation gives us a path to bring this new capability into everyday NHS care.\""
+                "x": "At Cedars-Sinai, which integrated the platform with Epic in May, more than 60% of OpenEvidence queries are now powered by contextual evidence from the EHR just six months after launch."
               }
             ]
           }
         },
         "ko": {
-          "headline": "CaRi-Heart AI\nNICE 승인·NHS 도입",
-          "body": "NICE가 관상동맥 염증을 읽는 CaRi-Heart를 흉통 환자용으로 승인했다.",
-          "mini_headline": "NICE, CaRi-Heart AI 승인",
+          "headline": "OpenEvidence\nEHR AI 무료 개방",
+          "body": "인증 EHR을 쓰는 기관은 OpenEvidence 임상 AI를 무료로 쓴다.",
+          "mini_headline": "OpenEvidence EHR AI 무료화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-                "cap": "이 기술이 해마다 수천 명의 생명을 구할 것으로 기대된다"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+                "cap": "OpenEvidence의 엔터프라이즈 제품은 외부 의학 근거에 EHR 환자 정보와 기관 자체 가이드라인·진료 경로·프로토콜을 더한다. (ismagilov/GettyImages)"
               },
               {
                 "t": "p",
-                "x": "심장마비를 10년 앞서 예측하는 인공지능(AI) 도구가 NHS 사용 승인을 받았다. CaRi-Heart는 Oxford 대학교 스핀오프 기업 Caristo Diagnostics가 개발했다. 이제 잉글랜드에서는 흉통으로 심장 CT 검사를 받는 환자라면 누구나 이 도구를 쓸 수 있다."
+                "x": "OpenEvidence가 엔터프라이즈 AI 플랫폼을 전국 의료 시스템과 진료 기관에 연다. 인증받은 전자건강기록(EHR) 시스템이면 어디든 호환되며 라이선스 비용도 연동 비용도 받지 않는다."
               },
               {
                 "t": "p",
-                "x": "이 도구는 관상동맥을 둘러싼 지방에서 '숨은' 염증을 찾아낸다. 앞으로 닥칠 심장마비를 알리는 핵심 경고 신호다."
+                "x": "셀프서비스 포털 portal.openevidence.com도 열었다. 의료 시스템과 진료 기관은 여기서 EHR 연동을 설정하고 기관 단위 접근 권한과 업무 제휴 계약을 갖출 수 있다. 회사와 협력하는 의료 시스템·의료진 그룹은 500곳이며, Johns Hopkins Medicine, Mount Sinai Health System, Cedars Sinai가 초기 도입 파트너로 참여했다."
               },
               {
                 "t": "p",
-                "x": "Oxford 대학교 자료에 따르면 CaRi-Heart로 CT 영상을 분석하면 5,000명당 심장 관련 사망 129건, 심장마비 96건, 뇌졸중 22건, 심부전 68건을 줄일 수 있다. 잉글랜드에서 한 해 통상 300,000건의 검사가 이뤄지니, 연간 심장 관련 사망이 7,740건 줄어드는 셈이다."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-                "cap": "Charalambos Antoniades 교수는 \"적절한 규제가 있다면... 의료 AI로 기적을 만들 수 있다\"고 말한다"
+                "x": "엔터프라이즈 제품은 외부 의학 근거와 EHR에서 가져온 환자 정보, 기관 자체의 가이드라인·진료 경로·프로토콜을 한데 묶는다. 외부 근거는 3500만 편이 넘는 동료 심사 논문과 라이선스를 받은 전문 학술지, 임상 진료 가이드라인, 규제 데이터베이스를 종합한 것이다."
               },
               {
                 "t": "p",
-                "x": "지금의 심장 CT 검사는 혈관이 좁아지거나 막힌 부위를 찾지만, 약 80%는 동맥에서 유의미한 협착이 보이지 않는다. 하지만 이 집단에서도 매년 3%가 심장마비나 새로운 심부전을 겪거나 심장 질환으로 사망한다는 사실을 전문가들은 이미 알고 있다."
+                "x": "회사에 따르면 미국(U.S.) 의사 약 삼분의 이가 이 플랫폼을 쓴다. 10월 기준으로 의료 면허 인증을 거친 U.S. 임상의 120만 명이 OpenEvidence를 썼다. 조회는 10월 한 달에만 4500만 회였다."
               },
               {
                 "t": "p",
-                "x": "Oxford John Radcliffe Hospital의 심장내과 전문의 Nik Sabharwal 박사는 \"위험이 더 높은 환자를 가려내는 데 도움이 될, 판도를 바꿀 기술\"이라고 평가했다. Oxford, Milton Keynes, Leicester, Liverpool, Wolverhampton 다섯 곳의 병원 트러스트가 시범 사업으로 CaRi-Heart를 시험해 왔다."
-              },
-              {
-                "t": "p",
-                "x": "Caristo Diagnostics CEO Steve Deitsch는 \"NICE의 권고로 이 새로운 기능을 NHS의 일상 진료에 들여올 길이 열렸다\"고 말했다."
+                "x": "Cedars-Sinai는 5월 Epic과 플랫폼을 통합했다. 도입 여섯 달 만에 OpenEvidence 질의의 60% 이상이 EHR의 맥락 근거로 처리된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CaRi-Heart AI\nNICEがNHS導入承認",
-          "body": "NICEは心臓CTで冠動脈の炎症を読むCaRi-Heartを胸痛患者向けに承認した。",
-          "mini_headline": "NICE、CaRi-Heart AIを承認",
+          "headline": "OpenEvidence\nEHR AIを無償提供",
+          "body": "OpenEvidenceが認証済みEHRを使う医療機関に臨床AIを無償で開放する。",
+          "mini_headline": "OpenEvidence EHR AIが無償に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-                "cap": "この技術により毎年数千人の命が救われると期待されている"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+                "cap": "OpenEvidenceのエンタープライズ製品は、外部の医学エビデンスに、EHRから取得した患者情報と組織独自のガイドライン・診療パス・プロトコルを組み合わせる。(ismagilov/GettyImages)"
               },
               {
                 "t": "p",
-                "x": "心臓発作を10年前に予測できる人工知能（AI）ツールが、NHSでの使用を承認された。Oxford大学発のスピンオフ企業Caristo Diagnosticsが開発したCaRi-Heartは今後、イングランドで胸痛を訴え心臓CT検査を受けるすべての患者に提供できる。"
+                "x": "OpenEvidenceは、エンタープライズAIプラットフォームを全米の医療システムと診療所に提供する。認証済みのあらゆる電子カルテ(EHR)システムに対応し、ライセンス料や連携費用はかからない。"
               },
               {
                 "t": "p",
-                "x": "このツールは冠動脈を取り巻く脂肪に潜む「隠れた」炎症を探す。この炎症は将来の心臓発作を示す重要な警告サインである。"
+                "x": "同社はセルフサービスのポータル portal.openevidence.com を開設した。医療システムや診療所はここでEHR連携の設定、組織単位のアクセス設定、業務提携契約の締結を行える。同社は500の医療システムや医療者グループと提携しており、Johns Hopkins Medicine、Mount Sinai Health System、Cedars Sinaiが初期導入パートナーを務めた。"
               },
               {
                 "t": "p",
-                "x": "Oxford大学のデータによると、CaRi-HeartでCT画像を解析した5,000人あたり、心臓死は129件、心臓発作は96件、脳卒中は22件、心不全は68件減る可能性がある。イングランドでは通常年間300,000件の検査が行われており、1年で心臓死を7,740件減らせる可能性がある。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-                "cap": "Charalambos Antoniades教授は「適切な規制があれば……医療AIで奇跡を起こせる」と語る"
+                "x": "エンタープライズ製品は、3500万本を超える査読論文、ライセンス取得済みの全文ジャーナル、臨床診療ガイドライン、規制データベースから統合した外部の医学エビデンスを、EHRから取得した患者情報や組織独自のガイドライン・診療パス・プロトコルと組み合わせる。"
               },
               {
                 "t": "p",
-                "x": "現在の心臓CT検査は血管の狭窄や閉塞を調べるが、約80%では動脈に有意な狭窄が見られない。しかし専門家は、この群の3%が毎年、心臓発作や新たな心不全を起こすか、心臓疾患で死亡することをすでに把握している。"
+                "x": "同社によると、米国(U.S.)の医師の約三分の二がこのプラットフォームを利用している。10月時点で、医師免許の確認を経たU.S.の臨床医120万人がOpenEvidenceを使い、10月だけで4500万回参照した。"
               },
               {
                 "t": "p",
-                "x": "OxfordのJohn Radcliffe Hospitalの循環器専門医Nik Sabharwal医師は「リスクの高い患者の特定に役立つ、状況を一変させる技術だ」と述べた。パイロット事業では、Oxford、Milton Keynes、Leicester、Liverpool、Wolverhamptonの五つの病院トラストでCaRi-Heartを試験してきた。"
-              },
-              {
-                "t": "p",
-                "x": "Caristo DiagnosticsのCEO、Steve Deitsch氏は「NICEの推奨により、この新たな機能をNHSの日常診療に導入する道が開けた」と述べた。"
+                "x": "5月にEpicとプラットフォームを統合したCedars-Sinaiでは、導入からわずか六か月で、OpenEvidenceへの問い合わせの60%超がEHRの文脈的エビデンスに基づいて処理されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CaRi-Heart AI\nNICE批准NHS使用",
-          "body": "NICE批准CaRi-Heart用于英格兰胸痛患者，该工具通过心脏CT识别冠状动脉炎症。",
-          "mini_headline": "NICE批准CaRi-Heart AI",
+          "headline": "OpenEvidence\n向医院免费开放EHR AI",
+          "body": "OpenEvidence向使用任何认证EHR的机构免费提供临床AI，不收许可和集成费。",
+          "mini_headline": "OpenEvidence EHR AI免费开放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-                "cap": "人们希望这项技术每年能挽救数千人的生命"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+                "cap": "OpenEvidence的企业版产品将外部医学证据与从EHR提取的患者信息及机构自身的指南、路径和规程相结合。(ismagilov/GettyImages)"
               },
               {
                 "t": "p",
-                "x": "一款可提前十年预测心脏病发作的人工智能（AI）工具已获准在NHS使用。CaRi-Heart由Oxford大学衍生公司Caristo Diagnostics开发，现可提供给英格兰所有出现胸痛并接受心脏CT扫描的患者。"
+                "x": "OpenEvidence正向全美医疗系统和诊所开放其企业级AI平台，该平台兼容任何经认证的电子健康记录（EHR）系统，且不收取许可费和集成费。"
               },
               {
                 "t": "p",
-                "x": "该工具通过寻找冠状动脉周围脂肪中的“隐藏”炎症来发挥作用，这种炎症是未来心脏病发作的关键预警信号。"
+                "x": "公司上线了自助服务门户portal.openevidence.com，医疗系统和诊所可在此配置EHR集成、设置机构访问权限并签署业务伙伴协议。公司已与500家医疗系统和医疗服务团体合作，Johns Hopkins Medicine、Mount Sinai Health System和Cedars Sinai是首批部署伙伴。"
               },
               {
                 "t": "p",
-                "x": "Oxford大学的数据显示，每有5,000人的CT扫描经CaRi-Heart分析，心源性死亡可减少129例，心脏病发作减少96例，中风减少22例，心力衰竭减少68例。英格兰一年通常进行300,000次扫描，据此每年可减少7,740例心源性死亡。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-                "cap": "Charalambos Antoniades教授表示，只要有“适当的监管……我们就能用AI在医疗领域创造奇迹”"
+                "x": "企业版产品将外部医学证据与从EHR提取的患者信息以及机构自身的指南、路径和规程相结合；这些外部证据综合自逾3500万篇同行评审论文、获授权的全文期刊、临床实践指南和监管数据库。"
               },
               {
                 "t": "p",
-                "x": "目前心脏CT扫描用于检查血管是否狭窄或堵塞，但约80%的情况下并未发现动脉明显狭窄。然而专家已经知道，这一人群中每年有3%会发生心脏病发作、新发心力衰竭或死于心脏问题。"
+                "x": "公司称，约三分之二的美国（U.S.）医生使用其平台；截至10月，已有120万名经医疗执照验证的U.S.临床医生使用OpenEvidence，仅10月就查询了4500万次。"
               },
               {
                 "t": "p",
-                "x": "Oxford John Radcliffe Hospital心脏病顾问医师Nik Sabharwal博士说：“这是一项颠覆性技术，将有助于识别高风险患者。”一个试点项目已在Oxford、Milton Keynes、Leicester、Liverpool和Wolverhampton的五家医院信托测试CaRi-Heart。"
-              },
-              {
-                "t": "p",
-                "x": "Caristo Diagnostics首席执行官Steve Deitsch说：“NICE的推荐为我们把这项新能力引入NHS日常诊疗铺平了道路。”"
+                "x": "Cedars-Sinai于5月将该平台与Epic集成，上线仅六个月后，OpenEvidence超过60%的查询已由来自EHR的情境证据驱动。"
               }
             ]
           }
         },
         "es": {
-          "headline": "NICE aprueba la IA CaRi-Heart\npara prever infartos en el NHS",
-          "body": "NICE aprobó CaRi-Heart, que detecta inflamación coronaria en la CT cardíaca, para pacientes con dolor torácico.",
-          "mini_headline": "NICE aprueba la IA CaRi-Heart",
+          "headline": "OpenEvidence abre su AI de EHR\ngratis a los sistemas de salud",
+          "body": "OpenEvidence ofrece su AI clínica a centros con cualquier EHR certificado, sin cuotas de licencia ni de integración.",
+          "mini_headline": "La AI de EHR de OpenEvidence, gratis",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-                "cap": "Se espera que la tecnología salve miles de vidas cada año"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+                "cap": "El producto empresarial de OpenEvidence combina evidencia médica externa con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de cada organización. (ismagilov/GettyImages)"
               },
               {
                 "t": "p",
-                "x": "Una herramienta de inteligencia artificial (IA) capaz de predecir infartos con una década de antelación ha sido aprobada para su uso en el NHS. CaRi-Heart, desarrollada por Caristo Diagnostics, empresa derivada de la Universidad de Oxford, podrá ofrecerse ahora a todos los pacientes de Inglaterra que sufran dolor torácico y se sometan a una CT cardíaca."
+                "x": "OpenEvidence pone su plataforma empresarial de AI a disposición de sistemas de salud y consultorios de todo el país, compatible con cualquier sistema certificado de historia clínica electrónica (EHR) y sin cuotas de licencia ni de integración."
               },
               {
                 "t": "p",
-                "x": "La herramienta busca inflamación \"oculta\" en la grasa que rodea las arterias coronarias, una señal de alarma clave de un futuro infarto."
+                "x": "La empresa lanzó un portal de autoservicio, portal.openevidence.com, donde los sistemas de salud y los consultorios pueden configurar sus integraciones con el EHR, establecer el acceso institucional y formalizar acuerdos de asociado comercial. Se ha asociado con 500 sistemas de salud y grupos de proveedores; Johns Hopkins Medicine, Mount Sinai Health System y Cedars Sinai fueron socios de implantación tempranos."
               },
               {
                 "t": "p",
-                "x": "Datos de la Universidad de Oxford indican que, por cada 5.000 personas cuyas CT se analicen con CaRi-Heart, podría haber 129 muertes cardíacas menos, 96 infartos menos, 22 ictus menos y 68 casos menos de insuficiencia cardíaca. En un año, que en Inglaterra suele suponer 300.000 exploraciones, podrían evitarse 7.740 muertes cardíacas."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-                "cap": "El profesor Charalambos Antoniades afirma que con \"una regulación adecuada... podemos hacer milagros\" con la IA en la sanidad"
+                "x": "El producto empresarial combina evidencia médica externa, sintetizada a partir de más de 35 millones de artículos revisados por pares, revistas a texto completo con licencia, guías de práctica clínica y bases de datos regulatorias, con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de la organización."
               },
               {
                 "t": "p",
-                "x": "Las CT cardíacas comprueban actualmente si hay zonas estrechadas u obstruidas, pero en torno al 80% de las veces no muestran un estrechamiento significativo de las arterias. Sin embargo, los expertos ya saben que el 3% de este grupo sufrirá cada año un infarto, una nueva insuficiencia cardíaca o morirá por problemas cardíacos."
+                "x": "La empresa afirma que aproximadamente dos tercios de los médicos de Estados Unidos (U.S.) usan su plataforma; en octubre, 1.2 millones de profesionales clínicos de U.S. con licencia médica verificada usaban OpenEvidence, y lo consultaron 45 millones de veces solo en octubre."
               },
               {
                 "t": "p",
-                "x": "El Dr. Nik Sabharwal, cardiólogo consultor del John Radcliffe Hospital de Oxford, afirmó: \"Es una tecnología transformadora que ayudará a identificar a los pacientes con mayor riesgo\". Un proyecto piloto ha probado CaRi-Heart en cinco fundaciones hospitalarias de Oxford, Milton Keynes, Leicester, Liverpool y Wolverhampton."
-              },
-              {
-                "t": "p",
-                "x": "El CEO de Caristo Diagnostics, Steve Deitsch, declaró: \"La recomendación de NICE nos abre el camino para llevar esta nueva capacidad a la atención diaria del NHS\"."
+                "x": "En Cedars-Sinai, que integró la plataforma con Epic en mayo, más del 60% de las consultas a OpenEvidence se basan ya en evidencia contextual del EHR, apenas seis meses después del lanzamiento."
               }
             ]
           }
@@ -277,177 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "CaRi-Heart AI\nNICE 승인·NHS 도입",
-          "body": "NICE가 관상동맥 염증을 읽는 CaRi-Heart를 흉통 환자용으로 승인했다.",
-          "mini_headline": "NICE, CaRi-Heart AI 승인",
+          "headline": "OpenEvidence\nEHR AI 무료 개방",
+          "body": "OpenEvidence가 인증 EHR 쓰는 기관에 임상 AI를 무료로 연다.",
+          "mini_headline": "OpenEvidence EHR AI 무료화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-                "cap": "이 기술로 해마다 수천 명의 생명을 구할 수 있을 것으로 기대된다"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+                "cap": "OpenEvidence의 엔터프라이즈 제품은 외부 의학 근거에 EHR에서 가져온 환자 정보와 기관 자체의 가이드라인·진료 경로·프로토콜을 결합한다. (ismagilov/GettyImages)"
               },
               {
                 "t": "p",
-                "x": "심장마비를 10년 앞서 예측하는 인공지능(AI) 도구가 NHS 사용 승인을 받았다. Oxford 대학교 스핀오프 기업 Caristo Diagnostics가 개발한 CaRi-Heart는 이제 잉글랜드에서 흉통을 겪고 심장 CT 검사를 받는 모든 환자에게 제공할 수 있다."
+                "x": "OpenEvidence가 엔터프라이즈 AI 플랫폼을 전국의 의료 시스템과 진료 기관에 개방한다. 인증받은 모든 전자건강기록(EHR) 시스템과 호환되며 라이선스 비용과 연동 비용은 받지 않는다."
               },
               {
                 "t": "p",
-                "x": "이 도구는 관상동맥을 둘러싼 지방에서 '숨은' 염증을 찾아낸다. 이 염증은 향후 심장마비를 알리는 핵심 경고 신호다."
+                "x": "회사는 셀프서비스 포털 portal.openevidence.com을 열었다. 의료 시스템과 진료 기관은 이곳에서 EHR 연동을 설정하고 기관 단위 접근 권한과 업무 제휴 계약을 마련할 수 있다. 회사는 500개 의료 시스템·의료진 그룹과 협력하고 있으며, Johns Hopkins Medicine, Mount Sinai Health System, Cedars Sinai가 초기 도입 파트너로 참여했다."
               },
               {
                 "t": "p",
-                "x": "Oxford 대학교 자료에 따르면 CaRi-Heart로 CT 영상을 분석한 5,000명당 심장 관련 사망이 129건, 심장마비가 96건, 뇌졸중이 22건, 심부전이 68건 줄어들 수 있다. 잉글랜드에서 통상 한 해 300,000건의 검사가 이뤄지는 점을 감안하면 연간 심장 관련 사망을 7,740건 줄일 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-                "cap": "Charalambos Antoniades 교수는 \"적절한 규제가 있다면... 의료 AI로 기적을 만들 수 있다\"고 말한다"
+                "x": "엔터프라이즈 제품은 3500만 편이 넘는 동료 심사 논문, 라이선스를 받은 전문 학술지, 임상 진료 가이드라인, 규제 데이터베이스를 종합한 외부 의학 근거를 EHR에서 가져온 환자 정보, 그리고 기관 자체의 가이드라인·진료 경로·프로토콜과 결합한다."
               },
               {
                 "t": "p",
-                "x": "현재 심장 CT 검사는 혈관이 좁아지거나 막힌 부위를 확인하지만, 약 80%는 동맥에 유의미한 협착이 나타나지 않는다. 그러나 전문가들은 이 집단의 3%가 매년 심장마비나 새로운 심부전을 겪거나 심장 질환으로 사망한다는 사실을 이미 알고 있다."
+                "x": "회사에 따르면 미국(U.S.) 의사의 약 삼분의 이가 이 플랫폼을 쓴다. 10월 기준 의료 면허 인증을 거친 U.S. 임상의 120만 명이 OpenEvidence를 사용했으며, 10월 한 달에만 4500만 회 조회했다."
               },
               {
                 "t": "p",
-                "x": "Oxford John Radcliffe Hospital의 심장내과 전문의 Nik Sabharwal 박사는 \"위험이 더 높은 환자를 가려내는 데 도움이 될, 판도를 바꿀 기술\"이라고 말했다. 시범 사업에서는 Oxford, Milton Keynes, Leicester, Liverpool, Wolverhampton의 다섯 개 병원 트러스트가 CaRi-Heart를 시험해 왔다."
-              },
-              {
-                "t": "p",
-                "x": "Caristo Diagnostics CEO Steve Deitsch는 \"NICE의 권고로 이 새로운 기능을 NHS의 일상 진료에 들여올 길이 열렸다\"고 말했다."
+                "x": "5월 Epic과 플랫폼을 통합한 Cedars-Sinai에서는 도입 여섯 달 만에 OpenEvidence 질의의 60% 이상이 EHR의 맥락 근거를 바탕으로 처리된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CaRi-Heart AI\nNICEがNHS導入承認",
-          "body": "NICEは心臓CTで冠動脈の炎症を読むCaRi-Heartを胸痛患者向けに承認した。",
-          "mini_headline": "NICE、CaRi-Heart AIを承認",
+          "headline": "OpenEvidence\nEHR AIを無償提供",
+          "body": "OpenEvidenceが認証済みEHRを使う医療機関に臨床AIを無償で開放する。",
+          "mini_headline": "OpenEvidence EHR AIが無償に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-                "cap": "この技術により毎年数千人の命が救われると期待されている"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+                "cap": "OpenEvidenceのエンタープライズ製品は、外部の医学エビデンスに、EHRから取得した患者情報と組織独自のガイドライン・診療パス・プロトコルを組み合わせる。(ismagilov/GettyImages)"
               },
               {
                 "t": "p",
-                "x": "心臓発作を10年前に予測できる人工知能（AI）ツールが、NHSでの使用を承認された。Oxford大学発のスピンオフ企業Caristo Diagnosticsが開発したCaRi-Heartは今後、イングランドで胸痛を訴え心臓CT検査を受けるすべての患者に提供できる。"
+                "x": "OpenEvidenceは、エンタープライズAIプラットフォームを全米の医療システムと診療所に提供する。認証済みのあらゆる電子カルテ(EHR)システムに対応し、ライセンス料や連携費用はかからない。"
               },
               {
                 "t": "p",
-                "x": "このツールは冠動脈を取り巻く脂肪に潜む「隠れた」炎症を探す。この炎症は将来の心臓発作を示す重要な警告サインである。"
+                "x": "同社はセルフサービスのポータル portal.openevidence.com を開設した。医療システムや診療所はここでEHR連携の設定、組織単位のアクセス設定、業務提携契約の締結を行える。同社は500の医療システムや医療者グループと提携しており、Johns Hopkins Medicine、Mount Sinai Health System、Cedars Sinaiが初期導入パートナーを務めた。"
               },
               {
                 "t": "p",
-                "x": "Oxford大学のデータによると、CaRi-HeartでCT画像を解析した5,000人あたり、心臓死は129件、心臓発作は96件、脳卒中は22件、心不全は68件減る可能性がある。イングランドでは通常年間300,000件の検査が行われており、1年で心臓死を7,740件減らせる可能性がある。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-                "cap": "Charalambos Antoniades教授は「適切な規制があれば……医療AIで奇跡を起こせる」と語る"
+                "x": "エンタープライズ製品は、3500万本を超える査読論文、ライセンス取得済みの全文ジャーナル、臨床診療ガイドライン、規制データベースから統合した外部の医学エビデンスを、EHRから取得した患者情報や組織独自のガイドライン・診療パス・プロトコルと組み合わせる。"
               },
               {
                 "t": "p",
-                "x": "現在の心臓CT検査は血管の狭窄や閉塞を調べるが、約80%では動脈に有意な狭窄が見られない。しかし専門家は、この群の3%が毎年、心臓発作や新たな心不全を起こすか、心臓疾患で死亡することをすでに把握している。"
+                "x": "同社によると、米国(U.S.)の医師の約三分の二がこのプラットフォームを利用している。10月時点で、医師免許の確認を経たU.S.の臨床医120万人がOpenEvidenceを使い、10月だけで4500万回参照した。"
               },
               {
                 "t": "p",
-                "x": "OxfordのJohn Radcliffe Hospitalの循環器専門医Nik Sabharwal医師は「リスクの高い患者の特定に役立つ、状況を一変させる技術だ」と述べた。パイロット事業では、Oxford、Milton Keynes、Leicester、Liverpool、Wolverhamptonの五つの病院トラストでCaRi-Heartを試験してきた。"
-              },
-              {
-                "t": "p",
-                "x": "Caristo DiagnosticsのCEO、Steve Deitsch氏は「NICEの推奨により、この新たな機能をNHSの日常診療に導入する道が開けた」と述べた。"
+                "x": "5月にEpicとプラットフォームを統合したCedars-Sinaiでは、導入からわずか六か月で、OpenEvidenceへの問い合わせの60%超がEHRの文脈的エビデンスに基づいて処理されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CaRi-Heart AI\nNICE批准NHS使用",
-          "body": "NICE批准CaRi-Heart用于英格兰胸痛患者，该工具通过心脏CT识别冠状动脉炎症。",
-          "mini_headline": "NICE批准CaRi-Heart AI",
+          "headline": "OpenEvidence\n向医院免费开放EHR AI",
+          "body": "OpenEvidence向使用任何认证EHR的机构免费提供临床AI，不收许可和集成费。",
+          "mini_headline": "OpenEvidence EHR AI免费开放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-                "cap": "人们希望这项技术每年能挽救数千人的生命"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+                "cap": "OpenEvidence的企业版产品将外部医学证据与从EHR提取的患者信息及机构自身的指南、路径和规程相结合。(ismagilov/GettyImages)"
               },
               {
                 "t": "p",
-                "x": "一款可提前十年预测心脏病发作的人工智能（AI）工具已获准在NHS使用。CaRi-Heart由Oxford大学衍生公司Caristo Diagnostics开发，现可提供给英格兰所有出现胸痛并接受心脏CT扫描的患者。"
+                "x": "OpenEvidence正向全美医疗系统和诊所开放其企业级AI平台，该平台兼容任何经认证的电子健康记录（EHR）系统，且不收取许可费和集成费。"
               },
               {
                 "t": "p",
-                "x": "该工具通过寻找冠状动脉周围脂肪中的“隐藏”炎症来发挥作用，这种炎症是未来心脏病发作的关键预警信号。"
+                "x": "公司上线了自助服务门户portal.openevidence.com，医疗系统和诊所可在此配置EHR集成、设置机构访问权限并签署业务伙伴协议。公司已与500家医疗系统和医疗服务团体合作，Johns Hopkins Medicine、Mount Sinai Health System和Cedars Sinai是首批部署伙伴。"
               },
               {
                 "t": "p",
-                "x": "Oxford大学的数据显示，每有5,000人的CT扫描经CaRi-Heart分析，心源性死亡可减少129例，心脏病发作减少96例，中风减少22例，心力衰竭减少68例。英格兰一年通常进行300,000次扫描，据此每年可减少7,740例心源性死亡。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-                "cap": "Charalambos Antoniades教授表示，只要有“适当的监管……我们就能用AI在医疗领域创造奇迹”"
+                "x": "企业版产品将外部医学证据与从EHR提取的患者信息以及机构自身的指南、路径和规程相结合；这些外部证据综合自逾3500万篇同行评审论文、获授权的全文期刊、临床实践指南和监管数据库。"
               },
               {
                 "t": "p",
-                "x": "目前心脏CT扫描用于检查血管是否狭窄或堵塞，但约80%的情况下并未发现动脉明显狭窄。然而专家已经知道，这一人群中每年有3%会发生心脏病发作、新发心力衰竭或死于心脏问题。"
+                "x": "公司称，约三分之二的美国（U.S.）医生使用其平台；截至10月，已有120万名经医疗执照验证的U.S.临床医生使用OpenEvidence，仅10月就查询了4500万次。"
               },
               {
                 "t": "p",
-                "x": "Oxford John Radcliffe Hospital心脏病顾问医师Nik Sabharwal博士说：“这是一项颠覆性技术，将有助于识别高风险患者。”一个试点项目已在Oxford、Milton Keynes、Leicester、Liverpool和Wolverhampton的五家医院信托测试CaRi-Heart。"
-              },
-              {
-                "t": "p",
-                "x": "Caristo Diagnostics首席执行官Steve Deitsch说：“NICE的推荐为我们把这项新能力引入NHS日常诊疗铺平了道路。”"
+                "x": "Cedars-Sinai于5月将该平台与Epic集成，上线仅六个月后，OpenEvidence超过60%的查询已由来自EHR的情境证据驱动。"
               }
             ]
           }
         },
         "es": {
-          "headline": "NICE aprueba la IA CaRi-Heart\npara prever infartos en el NHS",
-          "body": "NICE aprobó CaRi-Heart, que detecta inflamación coronaria en la CT cardíaca, para pacientes con dolor torácico.",
-          "mini_headline": "NICE aprueba la IA CaRi-Heart",
+          "headline": "OpenEvidence abre su AI de EHR\ngratis a los sistemas de salud",
+          "body": "OpenEvidence ofrece su AI clínica a centros con cualquier EHR certificado, sin cuotas de licencia ni de integración.",
+          "mini_headline": "La AI de EHR de OpenEvidence, gratis",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-                "cap": "Se espera que la tecnología salve miles de vidas cada año"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+                "cap": "El producto empresarial de OpenEvidence combina evidencia médica externa con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de cada organización. (ismagilov/GettyImages)"
               },
               {
                 "t": "p",
-                "x": "Una herramienta de inteligencia artificial (IA) capaz de predecir infartos con una década de antelación ha sido aprobada para su uso en el NHS. CaRi-Heart, desarrollada por Caristo Diagnostics, empresa derivada de la Universidad de Oxford, podrá ofrecerse ahora a todos los pacientes de Inglaterra que sufran dolor torácico y se sometan a una CT cardíaca."
+                "x": "OpenEvidence pone su plataforma empresarial de AI a disposición de sistemas de salud y consultorios de todo el país, compatible con cualquier sistema certificado de historia clínica electrónica (EHR) y sin cuotas de licencia ni de integración."
               },
               {
                 "t": "p",
-                "x": "La herramienta busca inflamación \"oculta\" en la grasa que rodea las arterias coronarias, una señal de alarma clave de un futuro infarto."
+                "x": "La empresa lanzó un portal de autoservicio, portal.openevidence.com, donde los sistemas de salud y los consultorios pueden configurar sus integraciones con el EHR, establecer el acceso institucional y formalizar acuerdos de asociado comercial. Se ha asociado con 500 sistemas de salud y grupos de proveedores; Johns Hopkins Medicine, Mount Sinai Health System y Cedars Sinai fueron socios de implantación tempranos."
               },
               {
                 "t": "p",
-                "x": "Datos de la Universidad de Oxford indican que, por cada 5.000 personas cuyas CT se analicen con CaRi-Heart, podría haber 129 muertes cardíacas menos, 96 infartos menos, 22 ictus menos y 68 casos menos de insuficiencia cardíaca. En un año, que en Inglaterra suele suponer 300.000 exploraciones, podrían evitarse 7.740 muertes cardíacas."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/e9f3/live/e0037e50-eda8-11f1-8bcf-db2bf2d90500.jpg",
-                "cap": "El profesor Charalambos Antoniades afirma que con \"una regulación adecuada... podemos hacer milagros\" con la IA en la sanidad"
+                "x": "El producto empresarial combina evidencia médica externa, sintetizada a partir de más de 35 millones de artículos revisados por pares, revistas a texto completo con licencia, guías de práctica clínica y bases de datos regulatorias, con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de la organización."
               },
               {
                 "t": "p",
-                "x": "Las CT cardíacas comprueban actualmente si hay zonas estrechadas u obstruidas, pero en torno al 80% de las veces no muestran un estrechamiento significativo de las arterias. Sin embargo, los expertos ya saben que el 3% de este grupo sufrirá cada año un infarto, una nueva insuficiencia cardíaca o morirá por problemas cardíacos."
+                "x": "La empresa afirma que aproximadamente dos tercios de los médicos de Estados Unidos (U.S.) usan su plataforma; en octubre, 1.2 millones de profesionales clínicos de U.S. con licencia médica verificada usaban OpenEvidence, y lo consultaron 45 millones de veces solo en octubre."
               },
               {
                 "t": "p",
-                "x": "El Dr. Nik Sabharwal, cardiólogo consultor del John Radcliffe Hospital de Oxford, afirmó: \"Es una tecnología transformadora que ayudará a identificar a los pacientes con mayor riesgo\". Un proyecto piloto ha probado CaRi-Heart en cinco fundaciones hospitalarias de Oxford, Milton Keynes, Leicester, Liverpool y Wolverhampton."
-              },
-              {
-                "t": "p",
-                "x": "El CEO de Caristo Diagnostics, Steve Deitsch, declaró: \"La recomendación de NICE nos abre el camino para llevar esta nueva capacidad a la atención diaria del NHS\"."
+                "x": "En Cedars-Sinai, que integró la plataforma con Epic en mayo, más del 60% de las consultas a OpenEvidence se basan ya en evidencia contextual del EHR, apenas seis meses después del lanzamiento."
               }
             ]
           }
@@ -455,15 +365,15 @@
       }
     },
     {
-      "id": "mfds-simbi-exaone-launch",
-      "source_lang": "ko",
+      "id": "medgemma2-google-open-model",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "식약처 AI 심사 심비\n엑사원 4.5로 정식 가동",
-      "body": "식약처가 엑사원 4.5 기반 심비를 가동하며 검토서 초안 13종을 우선 구현했다.",
-      "mini_headline": "식약처 AI 심비 가동",
+      "headline": "Google, 임상용\nMedGemma 2 공개",
+      "body": "MedGemma 2는 의료 기록·문헌을 읽고 자체 장비에서 도는 개방형 모델이다.",
+      "mini_headline": "Google, MedGemma 2 공개",
       "tool": "Medicine",
-      "source": "데일리팜",
-      "url": "https://www.dailypharm.com/user/news/345295",
+      "source": "Healthcare Dive",
+      "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -471,335 +381,345 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+            "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+            "cap": "2023년 2월 2일 캘리포니아주 Mountain View의 Google 본사 앞 표지판. Justin Sullivan via Getty Images"
           },
           {
             "t": "p",
-            "x": "식품의약품안전처가 의약품 AI 심사 보조시스템 ‘심비’를 본격 가동한 가운데, 시스템 구축을 주도하는 조직과 기반 AI 모델, 단계별 개발 현황 등 구체적인 운영 윤곽이 드러났다."
+            "x": "Google이 의료 AI 개발자용 개방형 모델의 최신 버전 MedGemma 2를 출시했다고 목요일 밝혔다."
           },
           {
             "t": "p",
-            "x": "‘식의약인공지능전환추진단’은 최대 20명까지 기존 인력을 활용해 구성된 TF 형태의 조직이다. 2026년부터 2028년까지 3년간 총 223억원이 투입되는 사업에서 식약처는 업무 분석, 학습자료 구축, 결과물 검증 및 성능 평가를 맡고, 실제 시스템 구축은 외부 사업자의 역량을 활용한다."
+            "x": "첫 버전이 나오고 18개월 동안 MedGemma는 1000만 회 넘게 다운로드됐다. 개발자들이 만든 파생 모델도 1,000개가 넘는다. 우간다 농촌 지역의 임상 의사결정 지원 앱부터 인도 대형 병원의 피부과 선별 도구까지 쓰임새도 다양하다."
           },
           {
             "t": "p",
-            "x": "식약처는 ‘소버린 AI’ 정부 기조에 맞춰 내부 GPU 서버 규모(30B 내·외)에 탑재 가능한 모델 가운데 LG AI연구원의 ‘엑사원(EXAONE) 4.5’를 선정했다. ‘심비’ 모델과 허가 신청자료는 인터넷과 분리된 정부 내부 전산망에서만 운영·처리한다."
+            "x": "최신 버전으로는 환자 기록을 조회하고 의학 문헌을 분석하며 임상 위험도·중증도 점수를 산출하는 애플리케이션을 만들 수 있다. 학습에는 이전 버전보다 폭넓은 임상 데이터를 썼다."
           },
           {
             "t": "p",
-            "x": "지난 10월 30일부터 내부 사용자 대상 시범운영에 들어갔으며, 검토서 55종 가운데 올해 허가검토서, 원료·완제 품질검토서, 생물학적동등성시험결과 검토서 등 13종의 초안 작성 기능 개발을 마쳤다. AI가 제출자료를 요약·번역·추출해 양식에 반영하면, 검토 의견과 과학적·전문적 판단은 기존과 같이 심사관이 수행한다."
+            "x": "MedGemma 2는 아키텍처와 지원 코드를 공개한 개방형 모델이다. 사용자는 자체 하드웨어에서 AI를 호스팅하고 필요에 맞게 고쳐 쓰면서도 데이터와 인프라를 그대로 유지한다."
           },
           {
             "t": "p",
-            "x": "12월 2일 공개된 민원인용 신청자료 검증 기능은 허가 신청 전 제출자료의 누락 여부 등을 확인하는 사전 점검 기능으로, 허가 가능 여부 판단을 대신하지는 않는다."
+            "x": "Google은 지난달 Gemini for Healthcare를 내놨다. OpenAI와 Anthropic도 헬스케어 시장에 뛰어들었지만 이 산업 전용 개방형 모델을 낸 곳은 없다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "식약처 AI 심사 심비\n엑사원 4.5로 정식 가동",
-          "body": "식약처가 엑사원 4.5 기반 심비를 가동하며 검토서 초안 13종을 우선 구현했다.",
-          "mini_headline": "식약처 AI 심비 가동",
+        "en": {
+          "headline": "Google opens MedGemma 2\nfor clinical developers",
+          "body": "MedGemma 2 is an open model that parses health records and medical literature and can run on users' own hardware.",
+          "mini_headline": "Google opens MedGemma 2",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+                "cap": "A sign outside Google headquarters on Feb. 2, 2023, in Mountain View, California. Justin Sullivan via Getty Images"
               },
               {
                 "t": "p",
-                "x": "식품의약품안전처가 의약품 AI 심사 보조시스템 ‘심비’를 본격 가동한 가운데, 시스템 구축을 주도하는 조직과 기반 AI 모델, 단계별 개발 현황 등 구체적인 운영 윤곽이 드러났다."
+                "x": "Google has launched MedGemma 2, the latest iteration of its open model designed for health AI developers, the tech giant announced Thursday."
               },
               {
                 "t": "p",
-                "x": "‘식의약인공지능전환추진단’은 최대 20명까지 기존 인력을 활용해 구성된 TF 형태의 조직이다. 2026년부터 2028년까지 3년간 총 223억원이 투입되는 사업에서 식약처는 업무 분석, 학습자료 구축, 결과물 검증 및 성능 평가를 맡고, 실제 시스템 구축은 외부 사업자의 역량을 활용한다."
+                "x": "In the 18 months since the first version was released, MedGemma has been downloaded more than 10 million times, and developers have created more than 1,000 derivative models, from a clinical decision support app in rural Uganda to a dermatology screening tool at a large clinic in India."
               },
               {
                 "t": "p",
-                "x": "식약처는 ‘소버린 AI’ 정부 기조에 맞춰 내부 GPU 서버 규모(30B 내·외)에 탑재 가능한 모델 가운데 LG AI연구원의 ‘엑사원(EXAONE) 4.5’를 선정했다. ‘심비’ 모델과 허가 신청자료는 인터넷과 분리된 정부 내부 전산망에서만 운영·처리한다."
+                "x": "The latest iteration lets developers build applications that can query patient records, parse medical literature and determine clinical risk or severity scores. Google trained the model on a broader body of clinical data compared to the prior version."
               },
               {
                 "t": "p",
-                "x": "지난 10월 30일부터 내부 사용자 대상 시범운영에 들어갔으며, 검토서 55종 가운데 올해 허가검토서, 원료·완제 품질검토서, 생물학적동등성시험결과 검토서 등 13종의 초안 작성 기능 개발을 마쳤다. AI가 제출자료를 요약·번역·추출해 양식에 반영하면, 검토 의견과 과학적·전문적 판단은 기존과 같이 심사관이 수행한다."
+                "x": "As an open model, MedGemma 2's architecture and supporting code are publicly available, enabling users to host the AI on their own hardware and adapt it to specific needs while retaining their own data and infrastructure."
               },
               {
                 "t": "p",
-                "x": "12월 2일 공개된 민원인용 신청자료 검증 기능은 허가 신청 전 제출자료의 누락 여부 등을 확인하는 사전 점검 기능으로, 허가 가능 여부 판단을 대신하지는 않는다."
+                "x": "Last month, Google launched Gemini for Healthcare. OpenAI and Anthropic have also forayed into healthcare, though neither offers a dedicated open model built exclusively for the industry."
               }
             ]
           }
         },
-        "en": {
-          "headline": "MFDS launches AI reviewer Simbi\non EXAONE 4.5",
-          "body": "Korea's MFDS launched Simbi, built on EXAONE 4.5, starting with drafting functions for 13 types of review reports.",
-          "mini_headline": "MFDS launches AI reviewer Simbi",
+        "ko": {
+          "headline": "Google, 임상용\nMedGemma 2 공개",
+          "body": "MedGemma 2는 의료 기록·문헌을 읽고 자체 장비에서 도는 개방형 모델이다.",
+          "mini_headline": "Google, MedGemma 2 공개",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+                "cap": "2023년 2월 2일 캘리포니아주 Mountain View의 Google 본사 앞 표지판. Justin Sullivan via Getty Images"
               },
               {
                 "t": "p",
-                "x": "As Korea's Ministry of Food and Drug Safety (MFDS) puts Simbi, its AI-assisted drug review system, into full operation, the specifics of how it runs have come into view, including the organization leading the build, the underlying AI model and the status of each development stage."
+                "x": "Google이 의료 AI 개발자용 개방형 모델의 최신 버전 MedGemma 2를 출시했다고 목요일 밝혔다."
               },
               {
                 "t": "p",
-                "x": "The Food and Drug AI Transformation Task Force is a TF-style unit staffed with up to 20 existing personnel. In the project, which runs for 3 years from 2026 to 2028 with a total budget of 22.3 billion won, the MFDS handles work analysis, building training data, verifying outputs and evaluating performance, while the actual system build draws on external contractors."
+                "x": "첫 버전이 나오고 18개월 동안 MedGemma는 1000만 회 넘게 다운로드됐다. 개발자들이 만든 파생 모델도 1,000개가 넘는다. 우간다 농촌 지역의 임상 의사결정 지원 앱부터 인도 대형 병원의 피부과 선별 도구까지 쓰임새도 다양하다."
               },
               {
                 "t": "p",
-                "x": "In line with the government's \"sovereign AI\" policy, the MFDS chose LG AI Research's EXAONE 4.5 from among models that can run on its in-house GPU servers (around 30B in size). The Simbi model and approval application materials are operated and processed only on the government's internal network, separated from the internet."
+                "x": "최신 버전으로는 환자 기록을 조회하고 의학 문헌을 분석하며 임상 위험도·중증도 점수를 산출하는 애플리케이션을 만들 수 있다. 학습에는 이전 버전보다 폭넓은 임상 데이터를 썼다."
               },
               {
                 "t": "p",
-                "x": "A pilot for internal users began on October 30, and of its 55 types of review reports, the agency has this year finished developing draft-writing functions for 13, including approval review reports, quality review reports for drug substances and finished products, and bioequivalence study result review reports. AI summarizes, translates and extracts submitted materials into the templates, while reviewers continue to provide review opinions and scientific and professional judgment as before."
+                "x": "MedGemma 2는 아키텍처와 지원 코드를 공개한 개방형 모델이다. 사용자는 자체 하드웨어에서 AI를 호스팅하고 필요에 맞게 고쳐 쓰면서도 데이터와 인프라를 그대로 유지한다."
               },
               {
                 "t": "p",
-                "x": "A submission-check function for applicants, released on December 2, is a pre-check that looks for missing documents and similar gaps before an approval application is filed; it does not replace the judgment on whether approval can be granted."
+                "x": "Google은 지난달 Gemini for Healthcare를 내놨다. OpenAI와 Anthropic도 헬스케어 시장에 뛰어들었지만 이 산업 전용 개방형 모델을 낸 곳은 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "韓国食薬処AI審査「シムビ」\nEXAONE 4.5で稼働",
-          "body": "食薬処はEXAONE 4.5基盤のシムビを稼働し、審査報告書13種の草案作成を実装した。",
-          "mini_headline": "食薬処、AI審査シムビを稼働",
+          "headline": "Google、臨床向け\nMedGemma 2を公開",
+          "body": "MedGemma 2は医療記録と医学文献を解析し、自前のハードで動くオープンモデルだ。",
+          "mini_headline": "Google、MedGemma 2を公開",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+                "cap": "2023年2月2日、カリフォルニア州Mountain ViewのGoogle本社前の看板。Justin Sullivan via Getty Images"
               },
               {
                 "t": "p",
-                "x": "韓国の食品医薬品安全処（食薬処）が医薬品AI審査補助システム「シムビ」を本格稼働させるなか、構築を主導する組織や基盤AIモデル、段階別の開発状況など、具体的な運用の輪郭が明らかになった。"
+                "x": "Googleは木曜日、医療AI開発者向けオープンモデルの最新版MedGemma 2をリリースしたと発表した。"
               },
               {
                 "t": "p",
-                "x": "「食医薬人工知能転換推進団」は、既存の人員を最大20人まで活用して構成したTF形式の組織である。2026年から2028年までの3年間に総額223億ウォンを投じる事業で、食薬処は業務分析、学習データの構築、成果物の検証と性能評価を担い、実際のシステム構築には外部事業者の力を活用する。"
+                "x": "初版の公開から18か月で、MedGemmaのダウンロード数は1000万回を超え、開発者はウガンダ農村部の臨床意思決定支援アプリからインドの大規模クリニックの皮膚科スクリーニングツールまで、1,000を超える派生モデルを作った。"
               },
               {
                 "t": "p",
-                "x": "食薬処は政府の「ソブリンAI」方針に沿い、内部GPUサーバーの規模（30B 前後）に搭載できるモデルの中から、LG AI研究院の「EXAONE 4.5」を選定した。「シムビ」のモデルと許可申請資料は、インターネットから分離された政府内部のネットワークでのみ運用・処理する。"
+                "x": "最新版では、患者記録の照会、医学文献の解析、臨床リスクや重症度スコアの算出ができるアプリケーションを開発者が構築できる。Googleは前版より幅広い臨床データでモデルを学習させた。"
               },
               {
                 "t": "p",
-                "x": "10月30日から内部ユーザーを対象に試験運用を始めており、審査報告書55種のうち、今年は許可審査報告書、原薬・製剤の品質審査報告書、生物学的同等性試験結果審査報告書など13種の草案作成機能の開発を終えた。AIが提出資料を要約・翻訳・抽出して様式に反映し、審査意見や科学的・専門的な判断は従来どおり審査官が行う。"
+                "x": "オープンモデルであるMedGemma 2はアーキテクチャと関連コードが公開されており、ユーザーは自前のハードウェアでAIをホストし、独自のデータとインフラを保持したまま用途に合わせて調整できる。"
               },
               {
                 "t": "p",
-                "x": "12月2日に公開された申請者向けの申請資料検証機能は、許可申請前に提出資料の欠落などを確認する事前点検機能であり、許可の可否判断を代替するものではない。"
+                "x": "Googleは先月、Gemini for Healthcareを投入した。OpenAIとAnthropicもヘルスケア分野に進出しているが、いずれもこの業界専用のオープンモデルは提供していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国食药处AI审查Simbi\n基于EXAONE 4.5上线",
-          "body": "韩国食药处上线基于EXAONE 4.5的Simbi，率先实现13类审查报告草稿功能。",
-          "mini_headline": "韩国食药处AI审查Simbi上线",
+          "headline": "Google向临床开发者\n开放MedGemma 2",
+          "body": "MedGemma 2是一款开放模型，可解析健康记录和医学文献，并能在用户自有硬件上运行。",
+          "mini_headline": "Google开放MedGemma 2",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+                "cap": "2023年2月2日，加利福尼亚州Mountain View的Google总部外的标识。Justin Sullivan via Getty Images"
               },
               {
                 "t": "p",
-                "x": "韩国食品医药品安全处（食药处）全面启用药品AI审查辅助系统“Simbi”，主导系统建设的组织、底层AI模型以及各阶段开发进展等具体运营轮廓随之浮出水面。"
+                "x": "Google周四宣布推出MedGemma 2，这是其面向医疗AI开发者的开放模型的最新版本。"
               },
               {
                 "t": "p",
-                "x": "“食品医药人工智能转型推进团”是调用现有人员、最多20人组成的TF形式组织。在2026年至2028年为期3年、总投入223亿韩元的项目中，食药处负责业务分析、训练数据构建、成果验证及性能评估，实际系统建设则借助外部承包商的能力。"
+                "x": "自首个版本发布以来的18个月里，MedGemma下载量已超过1000万次，开发者打造了超过1,000个衍生模型，从乌干达农村的临床决策支持应用，到印度一家大型诊所的皮肤科筛查工具。"
               },
               {
                 "t": "p",
-                "x": "食药处顺应政府“主权AI”方针，在可部署于内部GPU服务器规模（30B 左右）的模型中，选定了LG AI研究院的“EXAONE 4.5”。“Simbi”模型和许可申请材料仅在与互联网隔离的政府内部网络中运行和处理。"
+                "x": "新版本让开发者能够构建可查询患者记录、解析医学文献并确定临床风险或严重程度评分的应用。与上一版本相比，Google用更广泛的临床数据训练了该模型。"
               },
               {
                 "t": "p",
-                "x": "该系统自10月30日起面向内部用户试运行；在55类审查报告中，今年已完成许可审查报告、原料药及制剂质量审查报告、生物等效性试验结果审查报告等13类的草稿撰写功能开发。AI对提交材料进行摘要、翻译和提取并填入模板，审查意见及科学性、专业性判断仍与以往一样由审查员负责。"
+                "x": "作为开放模型，MedGemma 2的架构和配套代码均已公开，用户可在自有硬件上托管该AI并按具体需求调整，同时保留自己的数据和基础设施。"
               },
               {
                 "t": "p",
-                "x": "12月2日公开的面向申请人的申请材料核查功能，是在提交许可申请前检查提交材料是否有遗漏等的预检功能，并不替代对能否获批的判断。"
+                "x": "上个月，Google推出了Gemini for Healthcare。OpenAI和Anthropic也已进军医疗领域，但两者都没有提供专为该行业打造的开放模型。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Corea activa la IA Simbi\nbasada en EXAONE 4.5",
-          "body": "La MFDS coreana puso en marcha Simbi, basada en EXAONE 4.5, y redacta borradores de 13 tipos de informes de revisión.",
-          "mini_headline": "Corea activa la IA Simbi",
+          "headline": "Google abre MedGemma 2\na desarrolladores clínicos",
+          "body": "MedGemma 2 es un modelo abierto que analiza historias clínicas y literatura médica y funciona en hardware propio.",
+          "mini_headline": "Google abre MedGemma 2",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+                "cap": "Un cartel frente a la sede de Google el 2 de febrero de 2023 en Mountain View, California. Justin Sullivan via Getty Images"
               },
               {
                 "t": "p",
-                "x": "Con Simbi, el sistema de IA de apoyo a la revisión de medicamentos del Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) de Corea, ya en pleno funcionamiento, se conocen los detalles concretos de su operación: el organismo que lidera su desarrollo, el modelo de IA de base y el avance de cada fase."
+                "x": "Google lanzó MedGemma 2, la versión más reciente de su modelo abierto diseñado para desarrolladores de AI en salud, según anunció el gigante tecnológico el jueves."
               },
               {
                 "t": "p",
-                "x": "El Equipo de Impulso de la Transformación con IA de Alimentos y Medicamentos es una unidad tipo TF formada con hasta 20 miembros del personal existente. En el proyecto, que se extiende 3 años, de 2026 a 2028, con una inversión total de 22.300 millones de wones, la MFDS se encarga del análisis de tareas, la preparación de los datos de entrenamiento, la verificación de resultados y la evaluación del rendimiento, mientras que la construcción del sistema recae en proveedores externos."
+                "x": "En los 18 meses transcurridos desde el lanzamiento de la primera versión, MedGemma se ha descargado más de 10 millones de veces y los desarrolladores han creado más de 1,000 modelos derivados, desde una aplicación de apoyo a la decisión clínica en zonas rurales de Uganda hasta una herramienta de cribado dermatológico en una gran clínica de India."
               },
               {
                 "t": "p",
-                "x": "En línea con la política gubernamental de \"IA soberana\", la MFDS eligió EXAONE 4.5, de LG AI Research, entre los modelos que pueden ejecutarse en sus servidores GPU internos (en torno a 30B de tamaño). El modelo Simbi y la documentación de las solicitudes de autorización se gestionan y procesan únicamente en la red interna del Gobierno, aislada de internet."
+                "x": "La nueva versión permite a los desarrolladores crear aplicaciones capaces de consultar historias clínicas, analizar literatura médica y determinar puntuaciones de riesgo clínico o de gravedad. Google entrenó el modelo con un conjunto de datos clínicos más amplio que el de la versión anterior."
               },
               {
                 "t": "p",
-                "x": "Desde el 30 de octubre se realiza una prueba piloto con usuarios internos y, de los 55 tipos de informes de revisión, este año se completó la función de redacción de borradores para 13, entre ellos los informes de revisión de autorización, los de calidad de principios activos y productos terminados, y los de resultados de estudios de bioequivalencia. La IA resume, traduce y extrae la documentación presentada para volcarla en los formularios, mientras que las opiniones de revisión y el juicio científico y profesional siguen a cargo de los revisores, como hasta ahora."
+                "x": "Al ser un modelo abierto, la arquitectura y el código de soporte de MedGemma 2 están disponibles públicamente, lo que permite a los usuarios alojar la AI en su propio hardware y adaptarla a necesidades concretas sin renunciar a sus propios datos e infraestructura."
               },
               {
                 "t": "p",
-                "x": "La función de verificación de documentación para solicitantes, presentada el 2 de diciembre, es una comprobación previa que detecta, entre otras cosas, documentos faltantes antes de solicitar la autorización, y no sustituye la decisión sobre si procede autorizar."
+                "x": "El mes pasado, Google lanzó Gemini for Healthcare. OpenAI y Anthropic también han entrado en el sector sanitario, aunque ninguna ofrece un modelo abierto dedicado y creado exclusivamente para esta industria."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "MFDS launches AI reviewer Simbi\non EXAONE 4.5",
-          "body": "Korea's MFDS launched Simbi, built on EXAONE 4.5, starting with drafting functions for 13 types of review reports.",
-          "mini_headline": "MFDS launches AI reviewer Simbi",
+        "ko": {
+          "headline": "Google, 임상용\nMedGemma 2 공개",
+          "body": "MedGemma 2는 의료 기록·문헌을 읽고 자체 장비에서 도는 개방형 모델이다.",
+          "mini_headline": "Google, MedGemma 2 공개",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+                "cap": "2023년 2월 2일 캘리포니아주 Mountain View의 Google 본사 앞 표지판. Justin Sullivan via Getty Images"
               },
               {
                 "t": "p",
-                "x": "As Korea's Ministry of Food and Drug Safety (MFDS) puts Simbi, its AI-assisted drug review system, into full operation, the specifics of how it runs have come into view, including the organization leading the build, the underlying AI model and the status of each development stage."
+                "x": "Google이 의료 AI 개발자를 위한 개방형 모델의 최신 버전 MedGemma 2를 출시했다고 목요일 발표했다."
               },
               {
                 "t": "p",
-                "x": "The Food and Drug AI Transformation Task Force is a TF-style unit staffed with up to 20 existing personnel. In the project, which runs for 3 years from 2026 to 2028 with a total budget of 22.3 billion won, the MFDS handles work analysis, building training data, verifying outputs and evaluating performance, while the actual system build draws on external contractors."
+                "x": "첫 버전이 나온 뒤 18개월 동안 MedGemma는 1000만 회 넘게 다운로드됐고, 개발자들은 우간다 농촌 지역의 임상 의사결정 지원 앱부터 인도 대형 병원의 피부과 선별 도구까지 1,000개가 넘는 파생 모델을 만들었다."
               },
               {
                 "t": "p",
-                "x": "In line with the government's \"sovereign AI\" policy, the MFDS chose LG AI Research's EXAONE 4.5 from among models that can run on its in-house GPU servers (around 30B in size). The Simbi model and approval application materials are operated and processed only on the government's internal network, separated from the internet."
+                "x": "최신 버전으로 개발자는 환자 기록을 조회하고 의학 문헌을 분석하며 임상 위험도나 중증도 점수를 산출하는 애플리케이션을 만들 수 있다. Google은 이전 버전보다 폭넓은 임상 데이터로 모델을 학습시켰다."
               },
               {
                 "t": "p",
-                "x": "A pilot for internal users began on October 30, and of its 55 types of review reports, the agency has this year finished developing draft-writing functions for 13, including approval review reports, quality review reports for drug substances and finished products, and bioequivalence study result review reports. AI summarizes, translates and extracts submitted materials into the templates, while reviewers continue to provide review opinions and scientific and professional judgment as before."
+                "x": "개방형 모델인 MedGemma 2는 아키텍처와 지원 코드가 공개돼 있어, 사용자는 자체 하드웨어에서 AI를 호스팅하고 필요에 맞게 조정하면서 자신의 데이터와 인프라를 그대로 유지할 수 있다."
               },
               {
                 "t": "p",
-                "x": "A submission-check function for applicants, released on December 2, is a pre-check that looks for missing documents and similar gaps before an approval application is filed; it does not replace the judgment on whether approval can be granted."
+                "x": "Google은 지난달 Gemini for Healthcare를 내놓았다. OpenAI와 Anthropic도 헬스케어 시장에 진출했지만, 이 산업 전용으로 만든 개방형 모델을 내놓은 곳은 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "韓国食薬処AI審査「シムビ」\nEXAONE 4.5で稼働",
-          "body": "食薬処はEXAONE 4.5基盤のシムビを稼働し、審査報告書13種の草案作成を実装した。",
-          "mini_headline": "食薬処、AI審査シムビを稼働",
+          "headline": "Google、臨床向け\nMedGemma 2を公開",
+          "body": "MedGemma 2は医療記録と医学文献を解析し、自前のハードで動くオープンモデルだ。",
+          "mini_headline": "Google、MedGemma 2を公開",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+                "cap": "2023年2月2日、カリフォルニア州Mountain ViewのGoogle本社前の看板。Justin Sullivan via Getty Images"
               },
               {
                 "t": "p",
-                "x": "韓国の食品医薬品安全処（食薬処）が医薬品AI審査補助システム「シムビ」を本格稼働させるなか、構築を主導する組織や基盤AIモデル、段階別の開発状況など、具体的な運用の輪郭が明らかになった。"
+                "x": "Googleは木曜日、医療AI開発者向けオープンモデルの最新版MedGemma 2をリリースしたと発表した。"
               },
               {
                 "t": "p",
-                "x": "「食医薬人工知能転換推進団」は、既存の人員を最大20人まで活用して構成したTF形式の組織である。2026年から2028年までの3年間に総額223億ウォンを投じる事業で、食薬処は業務分析、学習データの構築、成果物の検証と性能評価を担い、実際のシステム構築には外部事業者の力を活用する。"
+                "x": "初版の公開から18か月で、MedGemmaのダウンロード数は1000万回を超え、開発者はウガンダ農村部の臨床意思決定支援アプリからインドの大規模クリニックの皮膚科スクリーニングツールまで、1,000を超える派生モデルを作った。"
               },
               {
                 "t": "p",
-                "x": "食薬処は政府の「ソブリンAI」方針に沿い、内部GPUサーバーの規模（30B 前後）に搭載できるモデルの中から、LG AI研究院の「EXAONE 4.5」を選定した。「シムビ」のモデルと許可申請資料は、インターネットから分離された政府内部のネットワークでのみ運用・処理する。"
+                "x": "最新版では、患者記録の照会、医学文献の解析、臨床リスクや重症度スコアの算出ができるアプリケーションを開発者が構築できる。Googleは前版より幅広い臨床データでモデルを学習させた。"
               },
               {
                 "t": "p",
-                "x": "10月30日から内部ユーザーを対象に試験運用を始めており、審査報告書55種のうち、今年は許可審査報告書、原薬・製剤の品質審査報告書、生物学的同等性試験結果審査報告書など13種の草案作成機能の開発を終えた。AIが提出資料を要約・翻訳・抽出して様式に反映し、審査意見や科学的・専門的な判断は従来どおり審査官が行う。"
+                "x": "オープンモデルであるMedGemma 2はアーキテクチャと関連コードが公開されており、ユーザーは自前のハードウェアでAIをホストし、独自のデータとインフラを保持したまま用途に合わせて調整できる。"
               },
               {
                 "t": "p",
-                "x": "12月2日に公開された申請者向けの申請資料検証機能は、許可申請前に提出資料の欠落などを確認する事前点検機能であり、許可の可否判断を代替するものではない。"
+                "x": "Googleは先月、Gemini for Healthcareを投入した。OpenAIとAnthropicもヘルスケア分野に進出しているが、いずれもこの業界専用のオープンモデルは提供していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国食药处AI审查Simbi\n基于EXAONE 4.5上线",
-          "body": "韩国食药处上线基于EXAONE 4.5的Simbi，率先实现13类审查报告草稿功能。",
-          "mini_headline": "韩国食药处AI审查Simbi上线",
+          "headline": "Google向临床开发者\n开放MedGemma 2",
+          "body": "MedGemma 2是一款开放模型，可解析健康记录和医学文献，并能在用户自有硬件上运行。",
+          "mini_headline": "Google开放MedGemma 2",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+                "cap": "2023年2月2日，加利福尼亚州Mountain View的Google总部外的标识。Justin Sullivan via Getty Images"
               },
               {
                 "t": "p",
-                "x": "韩国食品医药品安全处（食药处）全面启用药品AI审查辅助系统“Simbi”，主导系统建设的组织、底层AI模型以及各阶段开发进展等具体运营轮廓随之浮出水面。"
+                "x": "Google周四宣布推出MedGemma 2，这是其面向医疗AI开发者的开放模型的最新版本。"
               },
               {
                 "t": "p",
-                "x": "“食品医药人工智能转型推进团”是调用现有人员、最多20人组成的TF形式组织。在2026年至2028年为期3年、总投入223亿韩元的项目中，食药处负责业务分析、训练数据构建、成果验证及性能评估，实际系统建设则借助外部承包商的能力。"
+                "x": "自首个版本发布以来的18个月里，MedGemma下载量已超过1000万次，开发者打造了超过1,000个衍生模型，从乌干达农村的临床决策支持应用，到印度一家大型诊所的皮肤科筛查工具。"
               },
               {
                 "t": "p",
-                "x": "食药处顺应政府“主权AI”方针，在可部署于内部GPU服务器规模（30B 左右）的模型中，选定了LG AI研究院的“EXAONE 4.5”。“Simbi”模型和许可申请材料仅在与互联网隔离的政府内部网络中运行和处理。"
+                "x": "新版本让开发者能够构建可查询患者记录、解析医学文献并确定临床风险或严重程度评分的应用。与上一版本相比，Google用更广泛的临床数据训练了该模型。"
               },
               {
                 "t": "p",
-                "x": "该系统自10月30日起面向内部用户试运行；在55类审查报告中，今年已完成许可审查报告、原料药及制剂质量审查报告、生物等效性试验结果审查报告等13类的草稿撰写功能开发。AI对提交材料进行摘要、翻译和提取并填入模板，审查意见及科学性、专业性判断仍与以往一样由审查员负责。"
+                "x": "作为开放模型，MedGemma 2的架构和配套代码均已公开，用户可在自有硬件上托管该AI并按具体需求调整，同时保留自己的数据和基础设施。"
               },
               {
                 "t": "p",
-                "x": "12月2日公开的面向申请人的申请材料核查功能，是在提交许可申请前检查提交材料是否有遗漏等的预检功能，并不替代对能否获批的判断。"
+                "x": "上个月，Google推出了Gemini for Healthcare。OpenAI和Anthropic也已进军医疗领域，但两者都没有提供专为该行业打造的开放模型。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Corea activa la IA Simbi\nbasada en EXAONE 4.5",
-          "body": "La MFDS coreana puso en marcha Simbi, basada en EXAONE 4.5, y redacta borradores de 13 tipos de informes de revisión.",
-          "mini_headline": "Corea activa la IA Simbi",
+          "headline": "Google abre MedGemma 2\na desarrolladores clínicos",
+          "body": "MedGemma 2 es un modelo abierto que analiza historias clínicas y literatura médica y funciona en hardware propio.",
+          "mini_headline": "Google abre MedGemma 2",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg"
+                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+                "cap": "Un cartel frente a la sede de Google el 2 de febrero de 2023 en Mountain View, California. Justin Sullivan via Getty Images"
               },
               {
                 "t": "p",
-                "x": "Con Simbi, el sistema de IA de apoyo a la revisión de medicamentos del Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) de Corea, ya en pleno funcionamiento, se conocen los detalles concretos de su operación: el organismo que lidera su desarrollo, el modelo de IA de base y el avance de cada fase."
+                "x": "Google lanzó MedGemma 2, la versión más reciente de su modelo abierto diseñado para desarrolladores de AI en salud, según anunció el gigante tecnológico el jueves."
               },
               {
                 "t": "p",
-                "x": "El Equipo de Impulso de la Transformación con IA de Alimentos y Medicamentos es una unidad tipo TF formada con hasta 20 miembros del personal existente. En el proyecto, que se extiende 3 años, de 2026 a 2028, con una inversión total de 22.300 millones de wones, la MFDS se encarga del análisis de tareas, la preparación de los datos de entrenamiento, la verificación de resultados y la evaluación del rendimiento, mientras que la construcción del sistema recae en proveedores externos."
+                "x": "En los 18 meses transcurridos desde el lanzamiento de la primera versión, MedGemma se ha descargado más de 10 millones de veces y los desarrolladores han creado más de 1,000 modelos derivados, desde una aplicación de apoyo a la decisión clínica en zonas rurales de Uganda hasta una herramienta de cribado dermatológico en una gran clínica de India."
               },
               {
                 "t": "p",
-                "x": "En línea con la política gubernamental de \"IA soberana\", la MFDS eligió EXAONE 4.5, de LG AI Research, entre los modelos que pueden ejecutarse en sus servidores GPU internos (en torno a 30B de tamaño). El modelo Simbi y la documentación de las solicitudes de autorización se gestionan y procesan únicamente en la red interna del Gobierno, aislada de internet."
+                "x": "La nueva versión permite a los desarrolladores crear aplicaciones capaces de consultar historias clínicas, analizar literatura médica y determinar puntuaciones de riesgo clínico o de gravedad. Google entrenó el modelo con un conjunto de datos clínicos más amplio que el de la versión anterior."
               },
               {
                 "t": "p",
-                "x": "Desde el 30 de octubre se realiza una prueba piloto con usuarios internos y, de los 55 tipos de informes de revisión, este año se completó la función de redacción de borradores para 13, entre ellos los informes de revisión de autorización, los de calidad de principios activos y productos terminados, y los de resultados de estudios de bioequivalencia. La IA resume, traduce y extrae la documentación presentada para volcarla en los formularios, mientras que las opiniones de revisión y el juicio científico y profesional siguen a cargo de los revisores, como hasta ahora."
+                "x": "Al ser un modelo abierto, la arquitectura y el código de soporte de MedGemma 2 están disponibles públicamente, lo que permite a los usuarios alojar la AI en su propio hardware y adaptarla a necesidades concretas sin renunciar a sus propios datos e infraestructura."
               },
               {
                 "t": "p",
-                "x": "La función de verificación de documentación para solicitantes, presentada el 2 de diciembre, es una comprobación previa que detecta, entre otras cosas, documentos faltantes antes de solicitar la autorización, y no sustituye la decisión sobre si procede autorizar."
+                "x": "El mes pasado, Google lanzó Gemini for Healthcare. OpenAI y Anthropic también han entrado en el sector sanitario, aunque ninguna ofrece un modelo abierto dedicado y creado exclusivamente para esta industria."
               }
             ]
           }
@@ -807,165 +727,195 @@
       }
     },
     {
-      "id": "qureai-qct-fda-clearances",
+      "id": "hca-timpani-nurses-protest",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Qure.ai FDA 허가\n폐결절·석회화 2건",
-      "body": "Qure.ai가 510(k) 허가 2건으로 FDA 허가 소견 40개를 넘겼다.",
-      "mini_headline": "Qure.ai, FDA 허가 2건",
+      "headline": "Palantir-based\nAI 근무표에 HCA 반발",
+      "body": "노조 조사에서 간호사 256명 중 60%는 Timpani 배치가 위험하다고 답했다.",
+      "mini_headline": "간호사들, AI 근무표에 항의",
       "tool": "Medicine",
-      "source": "PR Newswire (Qure.ai)",
-      "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
+      "source": "MedPage Today",
+      "url": "https://www.medpagetoday.com/nursing/nursing/124125",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Qure.ai가 qCT Lung과 qCT CAC의 미국 식품의약국(FDA) 510(k) 허가를 오늘 발표했다. 두 AI는 흉부 CT 영상(CTs)에서 폐결절을 평가하고 관상동맥 석회를 분석한다. 이번 허가로 Qure.ai의 FDA 허가(FDA-cleared) 소견은 40개를 넘어섰다. 플랫폼은 폐·신경·심혈관 진료 전반으로 넓어졌고, 미국 사업 확장도 새 단계에 들어섰다."
+            "t": "img",
+            "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+            "cap": "플로리다주 탬파 거리에서 시위하는 간호사들."
           },
           {
             "t": "p",
-            "x": "qCT Lung은 검출과 진단(CADe/CADx) 양쪽으로 허가를 받았고, 한 번의 판정으로 10가지 소견을 다룬다. 의사가 4~30 mm 크기의 폐결절을 검출하도록 돕고, 질감·침상 돌기·석회화로 특성을 나누며, 부피와 직경을 재서 정량화한다."
+            "x": "HCA Healthcare 산하 여러 병원 간호사들이 수요일 플로리다주 탬파에서 시위를 벌였다. 이들은 Palantir의 인공지능(AI) 기술로 만든 근무 일정 소프트웨어를 거둬들이라고 회사에 요구했다."
           },
           {
             "t": "p",
-            "x": "qCT CAC는 심장 전용 스캔과 일반 흉부 CT 스캔 모두에서 심장 동맥의 칼슘 축적을 측정한다. 전체 칼슘 점수를 의사에게 보여 주고 환자를 네 위험군 중 하나로 분류한다. 주요 심장 동맥별로 칼슘이 얼마나 쌓였는지도 나타낸다."
+            "x": "National Nurses Organizing Committee(NNOC)의 Marissa Lee(RN) 회장은 자신의 병원이 거의 일 년 전 Timpani를 들였다며 \"완전한 실패였다\"고 말했다. Timpani는 Palantir가 고객 데이터를 저장·분석하는 플랫폼 Foundry 위에 얹은 일정 관리 프로그램이다. 그는 이 프로그램이 선임 간호사와 신입 간호사의 \"일정 균형\"을 제대로 맞추지 못한다고 지적했다."
           },
           {
             "t": "p",
-            "x": "미국에서는 매년 160만 개가 넘는 폐결절이 발견되지만, 최대 절반은 가이드라인이 권고하는 추적 관찰을 받지 못한다. Qure.ai는 진료 조정 소프트웨어 qTrack으로 추적 관찰과 치료 계획을 돕는다. Qure.ai는 현재 미국 내 250곳 이상의 사이트에서 20개가 넘는 미국 의료 시스템과 협력한다."
+            "x": "NNOC/NNU가 간호사 256명에게 물은 조사에서 거의 사분의 삼은 HCA가 Timpani를 도입한 뒤 일정 관리가 더 어려워졌다고 답했다. 60%는 Timpani의 숙련도 배합 공식 때문에 인력 배치가 안전하지 않은 수준이 됐다고 했다. 근태 위반에 따른 징계가 늘었다는 응답도 56%였다."
+          },
+          {
+            "t": "p",
+            "x": "간호사들은 데이터 프라이버시 문제도 꺼냈다. NNOC는 내년 HCA 병원 18곳에서 새 계약을 협상한다. 간호사들은 HCA가 Palantir와 맺은 계약을 끝내라고 요구했다. HCA는 논평 요청에 답하지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Qure.ai adds two FDA clearances\nfor lung nodules and calcium",
-          "body": "New 510(k) clearances for qCT Lung and qCT CAC take Qure.ai past 40 FDA-cleared findings in lung, neuro and heart care.",
-          "mini_headline": "Qure.ai wins two FDA clearances",
+          "headline": "HCA nurses push back on\nPalantir-based AI scheduling",
+          "body": "In a union survey of 256 nurses, 60% said the Timpani scheduler's skills-mix formula created unsafe staffing.",
+          "mini_headline": "Nurses protest AI scheduling",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qure.ai today announced US Food and Drug Administration (FDA) 510(k) clearances for qCT Lung and qCT CAC, its AI for lung nodule assessment and coronary artery calcium analysis on chest CTs. The clearances take Qure.ai past 40 FDA-cleared findings, extend its platform across lung, neuro and cardiovascular care, and mark a new phase in its US expansion."
+                "t": "img",
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+                "cap": "A photo of nurses protesting on the street in Tampa, Florida."
               },
               {
                 "t": "p",
-                "x": "qCT Lung is cleared for both detection and diagnosis (CADe/CADx), covering 10 findings in a single decision. It assists physicians in detecting pulmonary nodules measuring 4 to 30 mm, characterizing them by texture, spiculation and calcification, and quantifying them through volume and diameter measurements."
+                "x": "Nurses from several HCA Healthcare hospitals protested in Tampa, Florida, on Wednesday, calling for the company to drop scheduling software that relies on artificial intelligence (AI) technology from Palantir."
               },
               {
                 "t": "p",
-                "x": "qCT CAC measures calcium buildup in the arteries of the heart on both dedicated heart scans and routine chest CT scans. It gives physicians an overall calcium score, places patients in one of four risk groups and shows how much calcium sits in each of the main heart arteries."
+                "x": "Marissa Lee, RN, president of the National Nurses Organizing Committee (NNOC), said her hospital started using Timpani -- a scheduling program built on Foundry, Palantir's platform for storing and analyzing client data -- almost a year ago, and \"it has been an absolute failure.\" She said it does not appropriately \"balance the schedule\" of senior and junior nurses."
               },
               {
                 "t": "p",
-                "x": "More than 1.6 million lung nodules are identified in the US each year, and up to half never receive the follow-up that guidelines recommend. Through qTrack, its care coordination software, Qure.ai supports follow-up and treatment planning. Qure.ai works with more than 20 US health systems across 250+ US sites."
+                "x": "In a NNOC/NNU survey of 256 nurses, nearly three-quarters said their schedules have become less manageable since HCA implemented Timpani. Also, 60% said the skills mix formula assigned by Timpani created unsafe staffing levels, and 56% reported higher rates of disciplinary actions for time-keeping infractions."
+              },
+              {
+                "t": "p",
+                "x": "The nurses also raised data privacy concerns. NNOC is negotiating new contracts at 18 HCA hospitals next year, and they called on HCA to end its contracts with Palantir. HCA had not responded to a request for comment."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Qure.ai FDA 허가\n폐결절·석회화 2건",
-          "body": "Qure.ai가 510(k) 허가 2건으로 FDA 허가 소견 40개를 넘겼다.",
-          "mini_headline": "Qure.ai, FDA 허가 2건",
+          "headline": "Palantir-based\nAI 근무표에 HCA 반발",
+          "body": "노조 조사에서 간호사 256명 중 60%는 Timpani 배치가 위험하다고 답했다.",
+          "mini_headline": "간호사들, AI 근무표에 항의",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qure.ai가 qCT Lung과 qCT CAC의 미국 식품의약국(FDA) 510(k) 허가를 오늘 발표했다. 두 AI는 흉부 CT 영상(CTs)에서 폐결절을 평가하고 관상동맥 석회를 분석한다. 이번 허가로 Qure.ai의 FDA 허가(FDA-cleared) 소견은 40개를 넘어섰다. 플랫폼은 폐·신경·심혈관 진료 전반으로 넓어졌고, 미국 사업 확장도 새 단계에 들어섰다."
+                "t": "img",
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+                "cap": "플로리다주 탬파 거리에서 시위하는 간호사들."
               },
               {
                 "t": "p",
-                "x": "qCT Lung은 검출과 진단(CADe/CADx) 양쪽으로 허가를 받았고, 한 번의 판정으로 10가지 소견을 다룬다. 의사가 4~30 mm 크기의 폐결절을 검출하도록 돕고, 질감·침상 돌기·석회화로 특성을 나누며, 부피와 직경을 재서 정량화한다."
+                "x": "HCA Healthcare 산하 여러 병원 간호사들이 수요일 플로리다주 탬파에서 시위를 벌였다. 이들은 Palantir의 인공지능(AI) 기술로 만든 근무 일정 소프트웨어를 거둬들이라고 회사에 요구했다."
               },
               {
                 "t": "p",
-                "x": "qCT CAC는 심장 전용 스캔과 일반 흉부 CT 스캔 모두에서 심장 동맥의 칼슘 축적을 측정한다. 전체 칼슘 점수를 의사에게 보여 주고 환자를 네 위험군 중 하나로 분류한다. 주요 심장 동맥별로 칼슘이 얼마나 쌓였는지도 나타낸다."
+                "x": "National Nurses Organizing Committee(NNOC)의 Marissa Lee(RN) 회장은 자신의 병원이 거의 일 년 전 Timpani를 들였다며 \"완전한 실패였다\"고 말했다. Timpani는 Palantir가 고객 데이터를 저장·분석하는 플랫폼 Foundry 위에 얹은 일정 관리 프로그램이다. 그는 이 프로그램이 선임 간호사와 신입 간호사의 \"일정 균형\"을 제대로 맞추지 못한다고 지적했다."
               },
               {
                 "t": "p",
-                "x": "미국에서는 매년 160만 개가 넘는 폐결절이 발견되지만, 최대 절반은 가이드라인이 권고하는 추적 관찰을 받지 못한다. Qure.ai는 진료 조정 소프트웨어 qTrack으로 추적 관찰과 치료 계획을 돕는다. Qure.ai는 현재 미국 내 250곳 이상의 사이트에서 20개가 넘는 미국 의료 시스템과 협력한다."
+                "x": "NNOC/NNU가 간호사 256명에게 물은 조사에서 거의 사분의 삼은 HCA가 Timpani를 도입한 뒤 일정 관리가 더 어려워졌다고 답했다. 60%는 Timpani의 숙련도 배합 공식 때문에 인력 배치가 안전하지 않은 수준이 됐다고 했다. 근태 위반에 따른 징계가 늘었다는 응답도 56%였다."
+              },
+              {
+                "t": "p",
+                "x": "간호사들은 데이터 프라이버시 문제도 꺼냈다. NNOC는 내년 HCA 병원 18곳에서 새 계약을 협상한다. 간호사들은 HCA가 Palantir와 맺은 계약을 끝내라고 요구했다. HCA는 논평 요청에 답하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Qure.aiにFDA認可\n肺結節・石灰化の2件",
-          "body": "Qure.aiはqCT 2製品の510(k)認可で、FDA認可の所見が40件を超えた。",
-          "mini_headline": "Qure.ai、FDA認可2件",
+          "headline": "Palantir-based\nHCA看護師、AIシフト反発",
+          "body": "組合調査で看護師256人の60%がTimpaniのスキル配分は危険な人員配置を生むと答えた。",
+          "mini_headline": "看護師がAIシフトに抗議",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qure.aiは本日、胸部CT画像（CTs）で肺結節の評価と冠動脈石灰化の解析を行うAI「qCT Lung」と「qCT CAC」が、米国食品医薬品局（FDA）の510(k)認可を取得したと発表した。これによりQure.aiのFDA認可済み（FDA-cleared）所見は40件を超え、プラットフォームは肺・神経・心血管領域に広がり、米国での事業拡大は新たな段階に入る。"
+                "t": "img",
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+                "cap": "フロリダ州タンパの路上で抗議する看護師たち。"
               },
               {
                 "t": "p",
-                "x": "qCT Lungは検出と診断（CADe/CADx）の両方で認可を受け、1回の判定で10項目の所見をカバーする。医師による4〜30 mmの肺結節の検出を支援し、性状、スピキュラ、石灰化によって特徴づけ、体積と直径の計測で定量化する。"
+                "x": "HCA Healthcare傘下の複数の病院の看護師が水曜日、フロリダ州タンパで抗議活動を行い、Palantirの人工知能(AI)技術に依存する勤務スケジュール作成ソフトの使用中止を同社に求めた。"
               },
               {
                 "t": "p",
-                "x": "qCT CACは、心臓専用のスキャンと通常の胸部CTスキャンの両方で、心臓の動脈へのカルシウム沈着を測定する。医師に全体のカルシウムスコアを示し、患者を四つのリスク群のいずれかに分類し、主要な心臓の動脈ごとにどれだけカルシウムがあるかを示す。"
+                "x": "National Nurses Organizing Committee(NNOC)の会長を務めるMarissa Lee(RN)は、自身の病院がほぼ一年前にTimpaniの使用を始め、「完全な失敗だった」と述べた。TimpaniはPalantirの顧客データ保存・分析プラットフォームFoundry上に構築されたスケジュール作成プログラムだ。彼女は、ベテランと若手の看護師の「スケジュールのバランス」を適切に取れていないと指摘した。"
               },
               {
                 "t": "p",
-                "x": "米国では毎年160万個を超える肺結節が見つかっているが、最大で半数はガイドラインが推奨する経過観察を受けていない。Qure.aiはケア調整ソフトウェア「qTrack」を通じて、経過観察と治療計画を支援する。Qure.aiは米国の250以上の拠点で、20を超える米国の医療システムと連携している。"
+                "x": "NNOC/NNUが看護師256人を対象に行った調査では、ほぼ四分の三が、HCAがTimpaniを導入してからスケジュールの管理が難しくなったと回答した。また60%がTimpaniの割り当てるスキル配分の算式によって安全でない人員配置が生じたと答え、56%が勤怠違反による懲戒処分が増えたと報告した。"
+              },
+              {
+                "t": "p",
+                "x": "看護師らはデータプライバシーへの懸念も示した。NNOCは来年、HCAの18病院で新たな契約の交渉に臨む予定で、看護師らはHCAにPalantirとの契約打ち切りを求めた。HCAはコメントの依頼に応じていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Qure.ai获FDA许可\n覆盖肺结节与钙化",
-          "body": "Qure.ai两款qCT产品获510(k)许可，FDA许可发现项超过40项。",
-          "mini_headline": "Qure.ai获两项FDA许可",
+          "headline": "Palantir-based\nHCA护士抗议AI排班",
+          "body": "工会调查的256名护士中，60%称Timpani的技能配比公式导致人员配置不安全。",
+          "mini_headline": "护士抗议AI排班",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qure.ai今日宣布，其用于胸部CT影像（CTs）肺结节评估和冠状动脉钙化分析的AI产品qCT Lung与qCT CAC获得美国食品药品监督管理局（FDA）510(k)许可。此次许可使Qure.ai获FDA许可（FDA-cleared）的发现项超过40项，平台覆盖范围扩展至肺部、神经和心血管诊疗，也标志着其美国扩张进入新阶段。"
+                "t": "img",
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+                "cap": "佛罗里达州坦帕街头抗议的护士。"
               },
               {
                 "t": "p",
-                "x": "qCT Lung同时获得检测和诊断（CADe/CADx）许可，单次判定即可涵盖10项发现。它可协助医生检测4至30 mm的肺结节，按质地、毛刺和钙化进行特征描述，并通过体积和直径测量进行量化。"
+                "x": "周三，HCA Healthcare旗下多家医院的护士在佛罗里达州坦帕举行抗议，要求公司停用依赖Palantir人工智能（AI）技术的排班软件。"
               },
               {
                 "t": "p",
-                "x": "qCT CAC可在专用心脏扫描和常规胸部CT扫描上测量心脏动脉中的钙沉积。它为医生提供总体钙化评分，将患者归入四个风险组之一，并显示各主要心脏动脉中的钙含量。"
+                "x": "National Nurses Organizing Committee（NNOC）主席Marissa Lee（RN）表示，她所在的医院将近一年前开始使用Timpani——一款基于Palantir客户数据存储与分析平台Foundry构建的排班程序——而且“这完全是失败的”。她说，该程序无法合理地为资深与资浅护士“平衡排班”。"
               },
               {
                 "t": "p",
-                "x": "美国每年发现的肺结节超过160万个，其中多达一半从未接受指南建议的随访。Qure.ai通过其护理协调软件qTrack支持随访和治疗规划。Qure.ai与美国超过20个医疗系统合作，覆盖美国250多个站点。"
+                "x": "在NNOC/NNU对256名护士的调查中，近四分之三表示自HCA启用Timpani以来，排班变得更难应对。此外，60%表示Timpani设定的技能配比公式造成了不安全的人员配置水平，56%表示因考勤违规受到的纪律处分有所增加。"
+              },
+              {
+                "t": "p",
+                "x": "护士们还提出了数据隐私方面的担忧。NNOC明年将在18家HCA医院谈判新合同，护士们呼吁HCA终止与Palantir的合同。HCA尚未回应置评请求。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Qure.ai suma dos autorizaciones\nde la FDA: nódulos y calcio",
-          "body": "Las autorizaciones 510(k) de qCT Lung y qCT CAC llevan a Qure.ai a superar los 40 hallazgos autorizados por la FDA.",
-          "mini_headline": "Qure.ai obtiene dos autorizaciones de la FDA",
+          "headline": "Enfermeras de HCA rechazan\nturnos con AI Palantir-based",
+          "body": "En una encuesta sindical a 256 enfermeras, el 60% dijo que la fórmula de Timpani generó plantillas inseguras.",
+          "mini_headline": "Enfermeras protestan contra la AI de turnos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qure.ai anunció hoy las autorizaciones 510(k) de la Administración de Alimentos y Medicamentos de EE. UU. (FDA) para qCT Lung y qCT CAC, su IA para la evaluación de nódulos pulmonares y el análisis del calcio en las arterias coronarias en CTs de tórax. Con ellas, Qure.ai supera los 40 hallazgos autorizados por la FDA (FDA-cleared), extiende su plataforma a la atención pulmonar, neurológica y cardiovascular, y abre una nueva fase en su expansión en EE. UU."
+                "t": "img",
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+                "cap": "Enfermeras protestan en una calle de Tampa, Florida."
               },
               {
                 "t": "p",
-                "x": "qCT Lung está autorizado tanto para detección como para diagnóstico (CADe/CADx) y cubre 10 hallazgos en una sola decisión. Ayuda a los médicos a detectar nódulos pulmonares de 4 a 30 mm, a caracterizarlos por textura, espiculación y calcificación, y a cuantificarlos mediante mediciones de volumen y diámetro."
+                "x": "Enfermeras de varios hospitales de HCA Healthcare protestaron el miércoles en Tampa, Florida, para pedir a la empresa que abandone un software de programación de turnos que se basa en tecnología de inteligencia artificial (AI) de Palantir."
               },
               {
                 "t": "p",
-                "x": "qCT CAC mide la acumulación de calcio en las arterias del corazón tanto en exploraciones cardíacas específicas como en CT de tórax rutinarias. Ofrece a los médicos una puntuación global de calcio, clasifica a los pacientes en uno de cuatro grupos de riesgo y muestra cuánto calcio hay en cada una de las principales arterias del corazón."
+                "x": "Marissa Lee, RN, presidenta del National Nurses Organizing Committee (NNOC), dijo que su hospital empezó a usar Timpani —un programa de turnos construido sobre Foundry, la plataforma de Palantir para almacenar y analizar datos de clientes— hace casi un año, y que \"ha sido un fracaso absoluto\". Según ella, el programa no logra \"equilibrar el horario\" entre enfermeras veteranas y novatas como corresponde."
               },
               {
                 "t": "p",
-                "x": "Cada año se identifican en EE. UU. más de 1,6 millones de nódulos pulmonares, y hasta la mitad nunca recibe el seguimiento que recomiendan las guías. Mediante qTrack, su software de coordinación asistencial, Qure.ai respalda el seguimiento y la planificación del tratamiento. Qure.ai trabaja con más de 20 sistemas de salud de EE. UU. en más de 250 centros del país."
+                "x": "En una encuesta de NNOC/NNU a 256 enfermeras, casi tres cuartas partes dijeron que sus horarios se han vuelto menos manejables desde que HCA implantó Timpani. Además, el 60% afirmó que la fórmula de combinación de habilidades asignada por Timpani generó niveles de dotación inseguros, y el 56% informó de más sanciones disciplinarias por infracciones en el registro de horas."
+              },
+              {
+                "t": "p",
+                "x": "Las enfermeras también expresaron preocupación por la privacidad de los datos. NNOC negociará el próximo año nuevos contratos en 18 hospitales de HCA, y las enfermeras pidieron a HCA que ponga fin a sus contratos con Palantir. HCA no había respondido a una solicitud de comentarios."
               }
             ]
           }
@@ -973,105 +923,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Qure.ai FDA 허가\n폐결절·석회화 2건",
-          "body": "Qure.ai가 510(k) 허가 2건으로 FDA 허가 소견 40개를 넘겼다.",
-          "mini_headline": "Qure.ai, FDA 허가 2건",
+          "headline": "Palantir-based\nAI 근무표에 HCA 반발",
+          "body": "노조 조사에서 간호사 256명 중 60%가 Timpani 배치가 위험하다고 답했다.",
+          "mini_headline": "간호사들, AI 근무표에 항의",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qure.ai는 흉부 CT 영상(CTs)에서 폐결절을 평가하고 관상동맥 석회를 분석하는 AI인 qCT Lung과 qCT CAC가 미국 식품의약국(FDA) 510(k) 허가를 받았다고 오늘 발표했다. 이번 허가로 Qure.ai의 FDA 허가(FDA-cleared) 소견은 40개를 넘어섰고, 플랫폼은 폐·신경·심혈관 진료 전반으로 넓어졌으며, 미국 사업 확장은 새로운 단계에 들어섰다."
+                "t": "img",
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+                "cap": "플로리다주 탬파 거리에서 시위하는 간호사들."
               },
               {
                 "t": "p",
-                "x": "qCT Lung은 검출과 진단(CADe/CADx) 모두에 대해 허가를 받았으며, 한 번의 판정으로 10가지 소견을 다룬다. 의사가 4~30 mm 크기의 폐결절을 검출하도록 돕고, 질감·침상 돌기·석회화로 특성을 분류하며, 부피와 직경 측정으로 정량화한다."
+                "x": "HCA Healthcare 산하 여러 병원의 간호사들이 수요일 플로리다주 탬파에서 시위를 벌이고, 회사에 Palantir의 인공지능(AI) 기술에 기반한 근무 일정 소프트웨어를 철회하라고 요구했다."
               },
               {
                 "t": "p",
-                "x": "qCT CAC는 심장 전용 스캔과 일반 흉부 CT 스캔 모두에서 심장 동맥의 칼슘 축적을 측정한다. 의사에게 전체 칼슘 점수를 제시하고, 환자를 네 개 위험군 중 하나로 분류하며, 주요 심장 동맥마다 칼슘이 얼마나 쌓였는지 보여 준다."
+                "x": "National Nurses Organizing Committee(NNOC)의 Marissa Lee(RN) 회장은 자신의 병원이 거의 일 년 전부터 Timpani를 쓰기 시작했으며 \"완전한 실패였다\"고 말했다. Timpani는 고객 데이터를 저장·분석하는 Palantir의 플랫폼 Foundry 위에 구축한 일정 관리 프로그램이다. 그는 이 프로그램이 선임 간호사와 신입 간호사의 \"일정 균형\"을 제대로 맞추지 못한다고 지적했다."
               },
               {
                 "t": "p",
-                "x": "미국에서는 매년 160만 개가 넘는 폐결절이 발견되지만, 최대 절반은 가이드라인이 권고하는 추적 관찰을 받지 못한다. Qure.ai는 진료 조정 소프트웨어 qTrack으로 추적 관찰과 치료 계획을 지원한다. Qure.ai는 미국 내 250곳 이상의 사이트에서 20개가 넘는 미국 의료 시스템과 협력하고 있다."
+                "x": "NNOC/NNU가 간호사 256명을 대상으로 한 조사에서 거의 사분의 삼은 HCA가 Timpani를 도입한 뒤 일정 관리가 더 어려워졌다고 답했다. 또 60%는 Timpani가 정한 숙련도 배합 공식 탓에 인력 배치 수준이 안전하지 않게 됐다고 했고, 56%는 근태 위반에 따른 징계가 늘었다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "간호사들은 데이터 프라이버시 우려도 제기했다. NNOC는 내년 HCA 병원 18곳에서 새 계약을 협상하며, 간호사들은 HCA에 Palantir와의 계약을 끝내라고 요구했다. HCA는 논평 요청에 답하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Qure.aiにFDA認可\n肺結節・石灰化の2件",
-          "body": "Qure.aiはqCT 2製品の510(k)認可で、FDA認可の所見が40件を超えた。",
-          "mini_headline": "Qure.ai、FDA認可2件",
+          "headline": "Palantir-based\nHCA看護師、AIシフト反発",
+          "body": "組合調査で看護師256人の60%がTimpaniのスキル配分は危険な人員配置を生むと答えた。",
+          "mini_headline": "看護師がAIシフトに抗議",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qure.aiは本日、胸部CT画像（CTs）で肺結節の評価と冠動脈石灰化の解析を行うAI「qCT Lung」と「qCT CAC」が、米国食品医薬品局（FDA）の510(k)認可を取得したと発表した。これによりQure.aiのFDA認可済み（FDA-cleared）所見は40件を超え、プラットフォームは肺・神経・心血管領域に広がり、米国での事業拡大は新たな段階に入る。"
+                "t": "img",
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+                "cap": "フロリダ州タンパの路上で抗議する看護師たち。"
               },
               {
                 "t": "p",
-                "x": "qCT Lungは検出と診断（CADe/CADx）の両方で認可を受け、1回の判定で10項目の所見をカバーする。医師による4〜30 mmの肺結節の検出を支援し、性状、スピキュラ、石灰化によって特徴づけ、体積と直径の計測で定量化する。"
+                "x": "HCA Healthcare傘下の複数の病院の看護師が水曜日、フロリダ州タンパで抗議活動を行い、Palantirの人工知能(AI)技術に依存する勤務スケジュール作成ソフトの使用中止を同社に求めた。"
               },
               {
                 "t": "p",
-                "x": "qCT CACは、心臓専用のスキャンと通常の胸部CTスキャンの両方で、心臓の動脈へのカルシウム沈着を測定する。医師に全体のカルシウムスコアを示し、患者を四つのリスク群のいずれかに分類し、主要な心臓の動脈ごとにどれだけカルシウムがあるかを示す。"
+                "x": "National Nurses Organizing Committee(NNOC)の会長を務めるMarissa Lee(RN)は、自身の病院がほぼ一年前にTimpaniの使用を始め、「完全な失敗だった」と述べた。TimpaniはPalantirの顧客データ保存・分析プラットフォームFoundry上に構築されたスケジュール作成プログラムだ。彼女は、ベテランと若手の看護師の「スケジュールのバランス」を適切に取れていないと指摘した。"
               },
               {
                 "t": "p",
-                "x": "米国では毎年160万個を超える肺結節が見つかっているが、最大で半数はガイドラインが推奨する経過観察を受けていない。Qure.aiはケア調整ソフトウェア「qTrack」を通じて、経過観察と治療計画を支援する。Qure.aiは米国の250以上の拠点で、20を超える米国の医療システムと連携している。"
+                "x": "NNOC/NNUが看護師256人を対象に行った調査では、ほぼ四分の三が、HCAがTimpaniを導入してからスケジュールの管理が難しくなったと回答した。また60%がTimpaniの割り当てるスキル配分の算式によって安全でない人員配置が生じたと答え、56%が勤怠違反による懲戒処分が増えたと報告した。"
+              },
+              {
+                "t": "p",
+                "x": "看護師らはデータプライバシーへの懸念も示した。NNOCは来年、HCAの18病院で新たな契約の交渉に臨む予定で、看護師らはHCAにPalantirとの契約打ち切りを求めた。HCAはコメントの依頼に応じていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Qure.ai获FDA许可\n覆盖肺结节与钙化",
-          "body": "Qure.ai两款qCT产品获510(k)许可，FDA许可发现项超过40项。",
-          "mini_headline": "Qure.ai获两项FDA许可",
+          "headline": "Palantir-based\nHCA护士抗议AI排班",
+          "body": "工会调查的256名护士中，60%称Timpani的技能配比公式导致人员配置不安全。",
+          "mini_headline": "护士抗议AI排班",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qure.ai今日宣布，其用于胸部CT影像（CTs）肺结节评估和冠状动脉钙化分析的AI产品qCT Lung与qCT CAC获得美国食品药品监督管理局（FDA）510(k)许可。此次许可使Qure.ai获FDA许可（FDA-cleared）的发现项超过40项，平台覆盖范围扩展至肺部、神经和心血管诊疗，也标志着其美国扩张进入新阶段。"
+                "t": "img",
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+                "cap": "佛罗里达州坦帕街头抗议的护士。"
               },
               {
                 "t": "p",
-                "x": "qCT Lung同时获得检测和诊断（CADe/CADx）许可，单次判定即可涵盖10项发现。它可协助医生检测4至30 mm的肺结节，按质地、毛刺和钙化进行特征描述，并通过体积和直径测量进行量化。"
+                "x": "周三，HCA Healthcare旗下多家医院的护士在佛罗里达州坦帕举行抗议，要求公司停用依赖Palantir人工智能（AI）技术的排班软件。"
               },
               {
                 "t": "p",
-                "x": "qCT CAC可在专用心脏扫描和常规胸部CT扫描上测量心脏动脉中的钙沉积。它为医生提供总体钙化评分，将患者归入四个风险组之一，并显示各主要心脏动脉中的钙含量。"
+                "x": "National Nurses Organizing Committee（NNOC）主席Marissa Lee（RN）表示，她所在的医院将近一年前开始使用Timpani——一款基于Palantir客户数据存储与分析平台Foundry构建的排班程序——而且“这完全是失败的”。她说，该程序无法合理地为资深与资浅护士“平衡排班”。"
               },
               {
                 "t": "p",
-                "x": "美国每年发现的肺结节超过160万个，其中多达一半从未接受指南建议的随访。Qure.ai通过其护理协调软件qTrack支持随访和治疗规划。Qure.ai与美国超过20个医疗系统合作，覆盖美国250多个站点。"
+                "x": "在NNOC/NNU对256名护士的调查中，近四分之三表示自HCA启用Timpani以来，排班变得更难应对。此外，60%表示Timpani设定的技能配比公式造成了不安全的人员配置水平，56%表示因考勤违规受到的纪律处分有所增加。"
+              },
+              {
+                "t": "p",
+                "x": "护士们还提出了数据隐私方面的担忧。NNOC明年将在18家HCA医院谈判新合同，护士们呼吁HCA终止与Palantir的合同。HCA尚未回应置评请求。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Qure.ai suma dos autorizaciones\nde la FDA: nódulos y calcio",
-          "body": "Las autorizaciones 510(k) de qCT Lung y qCT CAC llevan a Qure.ai a superar los 40 hallazgos autorizados por la FDA.",
-          "mini_headline": "Qure.ai obtiene dos autorizaciones de la FDA",
+          "headline": "Enfermeras de HCA rechazan\nturnos con AI Palantir-based",
+          "body": "En una encuesta sindical a 256 enfermeras, el 60% dijo que la fórmula de Timpani generó plantillas inseguras.",
+          "mini_headline": "Enfermeras protestan contra la AI de turnos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Qure.ai anunció hoy las autorizaciones 510(k) de la Administración de Alimentos y Medicamentos de EE. UU. (FDA) para qCT Lung y qCT CAC, su IA para la evaluación de nódulos pulmonares y el análisis del calcio en las arterias coronarias en CTs de tórax. Con ellas, Qure.ai supera los 40 hallazgos autorizados por la FDA (FDA-cleared), extiende su plataforma a la atención pulmonar, neurológica y cardiovascular, y abre una nueva fase en su expansión en EE. UU."
+                "t": "img",
+                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+                "cap": "Enfermeras protestan en una calle de Tampa, Florida."
               },
               {
                 "t": "p",
-                "x": "qCT Lung está autorizado tanto para detección como para diagnóstico (CADe/CADx) y cubre 10 hallazgos en una sola decisión. Ayuda a los médicos a detectar nódulos pulmonares de 4 a 30 mm, a caracterizarlos por textura, espiculación y calcificación, y a cuantificarlos mediante mediciones de volumen y diámetro."
+                "x": "Enfermeras de varios hospitales de HCA Healthcare protestaron el miércoles en Tampa, Florida, para pedir a la empresa que abandone un software de programación de turnos que se basa en tecnología de inteligencia artificial (AI) de Palantir."
               },
               {
                 "t": "p",
-                "x": "qCT CAC mide la acumulación de calcio en las arterias del corazón tanto en exploraciones cardíacas específicas como en CT de tórax rutinarias. Ofrece a los médicos una puntuación global de calcio, clasifica a los pacientes en uno de cuatro grupos de riesgo y muestra cuánto calcio hay en cada una de las principales arterias del corazón."
+                "x": "Marissa Lee, RN, presidenta del National Nurses Organizing Committee (NNOC), dijo que su hospital empezó a usar Timpani —un programa de turnos construido sobre Foundry, la plataforma de Palantir para almacenar y analizar datos de clientes— hace casi un año, y que \"ha sido un fracaso absoluto\". Según ella, el programa no logra \"equilibrar el horario\" entre enfermeras veteranas y novatas como corresponde."
               },
               {
                 "t": "p",
-                "x": "Cada año se identifican en EE. UU. más de 1,6 millones de nódulos pulmonares, y hasta la mitad nunca recibe el seguimiento que recomiendan las guías. Mediante qTrack, su software de coordinación asistencial, Qure.ai respalda el seguimiento y la planificación del tratamiento. Qure.ai trabaja con más de 20 sistemas de salud de EE. UU. en más de 250 centros del país."
+                "x": "En una encuesta de NNOC/NNU a 256 enfermeras, casi tres cuartas partes dijeron que sus horarios se han vuelto menos manejables desde que HCA implantó Timpani. Además, el 60% afirmó que la fórmula de combinación de habilidades asignada por Timpani generó niveles de dotación inseguros, y el 56% informó de más sanciones disciplinarias por infracciones en el registro de horas."
+              },
+              {
+                "t": "p",
+                "x": "Las enfermeras también expresaron preocupación por la privacidad de los datos. NNOC negociará el próximo año nuevos contratos en 18 hospitales de HCA, y las enfermeras pidieron a HCA que ponga fin a sus contratos con Palantir. HCA no había respondido a una solicitud de comentarios."
               }
             ]
           }
@@ -1079,165 +1049,201 @@
       }
     },
     {
-      "id": "nccn-guidelines-ai-search",
+      "id": "oracle-anaesthesia-foundation-model",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "NCCN, 암 진료 지침에\nAI 검색 도입",
-      "body": "NCCN이 자사 가이드라인 내용으로만 답하는 AI 채팅을 내비게이터에 추가했다.",
-      "mini_headline": "NCCN, AI 지침 검색 도입",
+      "headline": "ORacle, 마취에\n파운데이션 모델 도입",
+      "body": "ORacle은 수술 중 불안정을 미리 잡아내며 마취과 의사와 성능이 대등하다.",
+      "mini_headline": "ORacle, 마취용 AI",
       "tool": "Medicine",
-      "source": "PR Newswire (NCCN)",
-      "url": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html",
+      "source": "Nature Biomedical Engineering",
+      "url": "https://www.nature.com/articles/s41551-026-01847-9",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "National Comprehensive Cancer Network(NCCN®)가 NCCN 가이드라인 제공 방식을 한 단계 더 진전시켰다. NCCN Guidelines Navigator™에 첫 AI 채팅 도구가 들어갔는데, NCCN Guidelines®에서 직접 가져온 검증된 정보로만 답한다."
+            "t": "img",
+            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+            "cap": "Fig. 1: 수술 중 관리는 사후 대응적이고 시간에 쫓기며 복잡하다. 하지만 대규모 수술 전후 데이터에는 재현 가능한 생리학적·약리학적 패턴이 드러나므로 선제적이고 개인화된 진료가 가능해질 수 있다."
           },
           {
             "t": "p",
-            "x": "무료인 이 도구는 이제 모든 사용자에게 AI 채팅 세션을 월 2회 열어 주고, 유효한 National Provider Identifier(NPI)가 있는 의료 제공자에게는 이용 범위를 더 넓혀 준다. 새로 나온 NCCN Guidelines Navigator™ Plus AI 구독에는 확대된 AI 이용과 보수교육 학점이 더해진다."
+            "x": "연구진이 개발한 ORacle은 연속 생리 데이터와 투약 데이터를 통합한 생리학 파운데이션 모델로, 168,000건이 넘는 수술에서 모은 2900만 분 분량의 수술 중 데이터로 학습했다. 모델은 표준 약물–반응 곡선을 정확히 재구성했고 생리 예측에서 다른 벤치마크 모델을 앞섰다(Pearson r = 0.70–0.83). 독립 병원의 외부 검증 데이터에서도 일반화 성능을 보였다(r = 0.72–0.87)."
+          },
+          {
+            "t": "img",
+            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+            "cap": "Fig. 3: 통제된 실험 환경에서 ORacle은 수술 중 MAP 예측에서 현직 마취과 의사를 앞섰다."
           },
           {
             "t": "p",
-            "x": "NCCN 수석부사장 겸 최고운영책임자 Gary Weyhmuller는 \"AI 채팅은 NCCN 가이드라인에 직접 담긴 내용만으로 답을 제공한다\"고 설명했다. 답변은 의사결정 트리, 원칙, 각주, 참고문헌 등 Navigator 안의 해당 정보 노드로 바로 연결된다."
+            "x": "같은 예측 과제로 현직 마취과 의사와 맞붙인 결과, ORacle의 평균 동맥압 예측 오차가 더 낮았다(MAEmodel = 13.3 ± 8.0% 대 MAEclinician = 18.3 ± 11.5%, P < 0.001). 저혈압도 발생하기 전에 감지했다(AUROC = 0.90)."
           },
           {
             "t": "p",
-            "x": "NCCN은 NCCN 콘텐츠를 외부 플랫폼과 잇는 Model Context Protocol(MCP) Tool Set도 선보였다. AI 애플리케이션과 기타 디지털 도구가 신뢰할 수 있고 투명한 데이터를 쓰도록 뒷받침하는 장치다."
+            "x": "학습된 임베딩은 급성 신손상 예측도 끌어올렸다(AUROC = 0.74). 후향적 반사실 승압제 시뮬레이션에서는 고위험 환자의 20.1%가 더 낮은 급성 신손상 위험 층으로 옮겨 갔다. 무작위 임상시험 검증을 거친다면 ORacle은 환자 맞춤형 선제적 수술 중 의사결정 지원의 토대가 될 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "NCCN adds AI search\nto its cancer care guidelines",
-          "body": "NCCN added an AI chat to its Guidelines Navigator that answers only with content drawn from the NCCN Guidelines.",
-          "mini_headline": "NCCN adds AI guideline search",
+          "headline": "ORacle brings a foundation\nmodel to anaesthesia",
+          "body": "ORacle anticipates intraoperative instability before deterioration and performs on par with anaesthesiologists.",
+          "mini_headline": "ORacle AI for anaesthesia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "The National Comprehensive Cancer Network (NCCN®) released the next evolution for NCCN Guidelines delivery: the NCCN Guidelines Navigator™ now includes the first AI chat tool that answers only with vetted information straight from the NCCN Guidelines®."
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+                "cap": "Fig. 1: Intraoperative management is reactive, time-critical and complex, yet large-scale perioperative data reveal reproducible physiologic and pharmacologic patterns that can enable proactive, personalized care."
               },
               {
                 "t": "p",
-                "x": "The free tool now includes access to two AI chat sessions per month for all users, with expanded access for health care providers who hold a valid National Provider Identifier (NPI). A new NCCN Guidelines Navigator™ Plus AI subscription adds expanded AI access and continuing education credits."
+                "x": "We developed ORacle, a physiologic foundation model trained on 29 million intraoperative minutes from 168,000+ procedures that integrates continuous physiologic and medication data. The model accurately reconstructed canonical drug–response curves and outperformed alternative benchmark models in physiologic forecasting (Pearson r = 0.70–0.83), and generalized to external validation data from an independent hospital (r = 0.72–0.87)."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+                "cap": "Fig. 3: ORacle outperforms practicing anaesthesiologists in forecasting intraoperative MAP within a controlled experimental setting."
               },
               {
                 "t": "p",
-                "x": "\"The AI chat provides answers only using content found directly in the NCCN Guidelines,\" explained Gary Weyhmuller, Executive Vice President/Chief Operating Officer, NCCN. Answers connect directly to the relevant node of information in the Navigator, including decision trees, principles, footnotes and references."
+                "x": "When compared head to head with practicing anaesthesiologists on identical prediction tasks, ORacle achieved lower error in forecasting mean arterial pressure (MAEmodel = 13.3 ± 8.0% versus MAEclinician = 18.3 ± 11.5%, P < 0.001). It detected impending hypotension before onset (AUROC = 0.90)."
               },
               {
                 "t": "p",
-                "x": "NCCN is also introducing a Model Context Protocol (MCP) Tool Set to connect NCCN content with external platforms, to power AI applications and other digital tools with reliable and transparent data."
+                "x": "Learned embeddings improved acute kidney injury prediction (AUROC = 0.74) and enabled retrospective counterfactual vasopressor simulations that shifted 20.1% of high-risk patients to lower acute kidney injury risk strata. ORacle provides a basis for proactive, patient-specific intraoperative decision support, pending validation in randomized trials."
               }
             ]
           }
         },
         "ko": {
-          "headline": "NCCN, 암 진료 지침에\nAI 검색 도입",
-          "body": "NCCN이 자사 가이드라인 내용으로만 답하는 AI 채팅을 내비게이터에 추가했다.",
-          "mini_headline": "NCCN, AI 지침 검색 도입",
+          "headline": "ORacle, 마취에\n파운데이션 모델 도입",
+          "body": "ORacle은 수술 중 불안정을 미리 잡아내며 마취과 의사와 성능이 대등하다.",
+          "mini_headline": "ORacle, 마취용 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "National Comprehensive Cancer Network(NCCN®)가 NCCN 가이드라인 제공 방식을 한 단계 더 진전시켰다. NCCN Guidelines Navigator™에 첫 AI 채팅 도구가 들어갔는데, NCCN Guidelines®에서 직접 가져온 검증된 정보로만 답한다."
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+                "cap": "Fig. 1: 수술 중 관리는 사후 대응적이고 시간에 쫓기며 복잡하다. 하지만 대규모 수술 전후 데이터에는 재현 가능한 생리학적·약리학적 패턴이 드러나므로 선제적이고 개인화된 진료가 가능해질 수 있다."
               },
               {
                 "t": "p",
-                "x": "무료인 이 도구는 이제 모든 사용자에게 AI 채팅 세션을 월 2회 열어 주고, 유효한 National Provider Identifier(NPI)가 있는 의료 제공자에게는 이용 범위를 더 넓혀 준다. 새로 나온 NCCN Guidelines Navigator™ Plus AI 구독에는 확대된 AI 이용과 보수교육 학점이 더해진다."
+                "x": "연구진이 개발한 ORacle은 연속 생리 데이터와 투약 데이터를 통합한 생리학 파운데이션 모델로, 168,000건이 넘는 수술에서 모은 2900만 분 분량의 수술 중 데이터로 학습했다. 모델은 표준 약물–반응 곡선을 정확히 재구성했고 생리 예측에서 다른 벤치마크 모델을 앞섰다(Pearson r = 0.70–0.83). 독립 병원의 외부 검증 데이터에서도 일반화 성능을 보였다(r = 0.72–0.87)."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+                "cap": "Fig. 3: 통제된 실험 환경에서 ORacle은 수술 중 MAP 예측에서 현직 마취과 의사를 앞섰다."
               },
               {
                 "t": "p",
-                "x": "NCCN 수석부사장 겸 최고운영책임자 Gary Weyhmuller는 \"AI 채팅은 NCCN 가이드라인에 직접 담긴 내용만으로 답을 제공한다\"고 설명했다. 답변은 의사결정 트리, 원칙, 각주, 참고문헌 등 Navigator 안의 해당 정보 노드로 바로 연결된다."
+                "x": "같은 예측 과제로 현직 마취과 의사와 맞붙인 결과, ORacle의 평균 동맥압 예측 오차가 더 낮았다(MAEmodel = 13.3 ± 8.0% 대 MAEclinician = 18.3 ± 11.5%, P < 0.001). 저혈압도 발생하기 전에 감지했다(AUROC = 0.90)."
               },
               {
                 "t": "p",
-                "x": "NCCN은 NCCN 콘텐츠를 외부 플랫폼과 잇는 Model Context Protocol(MCP) Tool Set도 선보였다. AI 애플리케이션과 기타 디지털 도구가 신뢰할 수 있고 투명한 데이터를 쓰도록 뒷받침하는 장치다."
+                "x": "학습된 임베딩은 급성 신손상 예측도 끌어올렸다(AUROC = 0.74). 후향적 반사실 승압제 시뮬레이션에서는 고위험 환자의 20.1%가 더 낮은 급성 신손상 위험 층으로 옮겨 갔다. 무작위 임상시험 검증을 거친다면 ORacle은 환자 맞춤형 선제적 수술 중 의사결정 지원의 토대가 될 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "NCCN、がん診療指針に\nAI検索を導入",
-          "body": "NCCNは、NCCN指針の内容だけで答えるAIチャットをNavigatorに追加した。",
-          "mini_headline": "NCCN、AI指針検索を導入",
+          "headline": "ORacle、麻酔に\n基盤モデルを導入",
+          "body": "ORacleは術中の不安定化を悪化前に予測し、麻酔科医と同等の性能を示す。",
+          "mini_headline": "ORacle、麻酔向けAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "全米総合がんネットワーク（NCCN®）は、NCCN Guidelinesの提供方法を次の段階へ進めた。NCCN Guidelines Navigator™に、NCCN Guidelines®から直接引いた検証済みの情報だけで回答する初のAIチャットツールが加わった。"
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+                "cap": "Fig. 1: 術中管理は事後対応的で、時間的制約が厳しく複雑だが、大規模な周術期データからは再現性のある生理学的・薬理学的パターンが明らかになり、先手を打った個別化医療を可能にしうる。"
               },
               {
                 "t": "p",
-                "x": "この無料ツールでは、すべての利用者が月2回のAIチャットセッションを使えるようになり、有効なNational Provider Identifier（NPI）を持つ医療提供者には利用枠が拡大される。新たなNCCN Guidelines Navigator™ Plus AIのサブスクリプションでは、AIの利用枠拡大と継続教育単位が加わる。"
+                "x": "研究チームは、168,000件超の手術から得た2900万分の術中データで学習し、連続的な生理データと投薬データを統合する生理学的基盤モデルORacleを開発した。モデルは標準的な薬物–反応曲線を正確に再構成し、生理学的予測で他のベンチマークモデルを上回り(Pearson r = 0.70–0.83)、独立した病院の外部検証データにも汎化した(r = 0.72–0.87)。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+                "cap": "Fig. 3: 管理された実験環境において、ORacleは術中MAPの予測で現役の麻酔科医を上回る。"
               },
               {
                 "t": "p",
-                "x": "NCCNのエグゼクティブ・バイス・プレジデント兼最高執行責任者、Gary Weyhmuller氏は「AIチャットは、NCCN Guidelinesに直接記載された内容だけを使って回答する」と説明した。回答は、意思決定ツリー、原則、脚注、参考文献など、Navigator内の該当する情報ノードに直接つながる。"
+                "x": "同一の予測課題で現役の麻酔科医と直接比較したところ、ORacleは平均動脈圧の予測誤差が小さかった(MAEmodel = 13.3 ± 8.0% 対 MAEclinician = 18.3 ± 11.5%, P < 0.001)。また低血圧の発生を事前に検出した(AUROC = 0.90)。"
               },
               {
                 "t": "p",
-                "x": "NCCNはまた、NCCNのコンテンツを外部プラットフォームと接続するModel Context Protocol（MCP）Tool Setを導入し、信頼性と透明性のあるデータでAIアプリケーションやその他のデジタルツールを支える。"
+                "x": "学習された埋め込みは急性腎障害の予測を改善し(AUROC = 0.74)、後ろ向きの反実仮想的な昇圧薬シミュレーションを可能にして、高リスク患者の20.1%をより低い急性腎障害リスク層へ移した。ORacleは、ランダム化試験での検証を待つ段階ながら、先手を打った患者個別の術中意思決定支援の基盤となる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "NCCN癌症诊疗指南\n新增AI搜索",
-          "body": "NCCN在Navigator中加入仅依据NCCN指南作答的AI聊天功能。",
-          "mini_headline": "NCCN指南新增AI搜索",
+          "headline": "ORacle将基础模型\n引入麻醉",
+          "body": "ORacle能在病情恶化前预判术中不稳定，表现与麻醉医生相当。",
+          "mini_headline": "ORacle：麻醉AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "美国国家综合癌症网络（NCCN®）推出了NCCN指南交付方式的新进展：NCCN Guidelines Navigator™现已纳入首个AI聊天工具，仅使用直接来自NCCN Guidelines®的经审核信息作答。"
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+                "cap": "Fig. 1: 术中管理具有被动应对、时间紧迫且复杂的特点，但大规模围术期数据揭示了可重复的生理与药理模式，有望实现主动、个性化的诊疗。"
               },
               {
                 "t": "p",
-                "x": "这款免费工具现在为所有用户每月提供两次AI聊天会话，持有有效National Provider Identifier（NPI）的医疗服务提供者可获得更多使用权限。新推出的NCCN Guidelines Navigator™ Plus AI订阅则增加了更多AI使用权限和继续教育学分。"
+                "x": "我们开发了ORacle，这是一个生理基础模型，基于来自超过168,000例手术的2900万分钟术中数据训练，整合了连续的生理与用药数据。该模型准确重建了经典的药物–反应曲线，在生理预测上优于其他基准模型（Pearson r = 0.70–0.83），并可泛化到一家独立医院的外部验证数据（r = 0.72–0.87）。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+                "cap": "Fig. 3: 在受控实验环境中，ORacle在预测术中MAP方面优于执业麻醉医生。"
               },
               {
                 "t": "p",
-                "x": "NCCN执行副总裁兼首席运营官Gary Weyhmuller解释说：“AI聊天仅使用NCCN指南中直接包含的内容提供答案。”答案会直接链接到Navigator中相关的信息节点，包括决策树、原则、脚注和参考文献。"
+                "x": "在相同预测任务上与执业麻醉医生正面比较时，ORacle预测平均动脉压的误差更低（MAEmodel = 13.3 ± 8.0% 对比 MAEclinician = 18.3 ± 11.5%，P < 0.001），并能在低血压发生前将其识别（AUROC = 0.90）。"
               },
               {
                 "t": "p",
-                "x": "NCCN还推出了Model Context Protocol（MCP）Tool Set，将NCCN内容与外部平台连接，以可靠、透明的数据为AI应用及其他数字工具提供支持。"
+                "x": "学习得到的嵌入改善了急性肾损伤预测（AUROC = 0.74），并支持回顾性的反事实升压药模拟，使20.1%的高风险患者转入更低的急性肾损伤风险层级。ORacle为主动、个体化的术中决策支持奠定了基础，但仍有待随机试验验证。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La NCCN añade búsqueda con IA\na sus guías oncológicas",
-          "body": "La NCCN añadió a su Guidelines Navigator un chat de IA que responde solo con contenido de las NCCN Guidelines.",
-          "mini_headline": "La NCCN añade búsqueda con IA a sus guías",
+          "headline": "ORacle lleva un modelo\nfundacional a la anestesia",
+          "body": "ORacle anticipa la inestabilidad intraoperatoria antes del deterioro y rinde al nivel de los anestesiólogos.",
+          "mini_headline": "ORacle, AI para anestesia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "La National Comprehensive Cancer Network (NCCN®) presentó la siguiente evolución en la difusión de las NCCN Guidelines: el NCCN Guidelines Navigator™ incluye ahora la primera herramienta de chat con IA que responde únicamente con información verificada procedente directamente de las NCCN Guidelines®."
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+                "cap": "Fig. 1: El manejo intraoperatorio es reactivo, crítico en el tiempo y complejo; sin embargo, los datos perioperatorios a gran escala revelan patrones fisiológicos y farmacológicos reproducibles que pueden permitir una atención proactiva y personalizada."
               },
               {
                 "t": "p",
-                "x": "La herramienta gratuita incluye ahora dos sesiones de chat con IA al mes para todos los usuarios, con acceso ampliado para los profesionales sanitarios que tengan un National Provider Identifier (NPI) válido. Una nueva suscripción, NCCN Guidelines Navigator™ Plus AI, añade más acceso a la IA y créditos de formación continua."
+                "x": "Desarrollamos ORacle, un modelo fundacional fisiológico entrenado con 29 millones de minutos intraoperatorios procedentes de más de 168,000 procedimientos, que integra datos fisiológicos y de medicación continuos. El modelo reconstruyó con precisión curvas canónicas de fármaco–respuesta, superó a modelos de referencia alternativos en la predicción fisiológica (Pearson r = 0.70–0.83) y se generalizó a datos de validación externa de un hospital independiente (r = 0.72–0.87)."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+                "cap": "Fig. 3: ORacle supera a anestesiólogos en ejercicio al predecir la MAP intraoperatoria en un entorno experimental controlado."
               },
               {
                 "t": "p",
-                "x": "\"El chat con IA ofrece respuestas usando únicamente contenido que figura directamente en las NCCN Guidelines\", explicó Gary Weyhmuller, vicepresidente ejecutivo y director de operaciones de la NCCN. Las respuestas enlazan directamente con el nodo de información correspondiente en el Navigator, incluidos árboles de decisión, principios, notas al pie y referencias."
+                "x": "En una comparación directa con anestesiólogos en ejercicio en tareas de predicción idénticas, ORacle logró un menor error al pronosticar la presión arterial media (MAEmodel = 13.3 ± 8.0% frente a MAEclinician = 18.3 ± 11.5%, P < 0.001). Detectó la hipotensión inminente antes de su aparición (AUROC = 0.90)."
               },
               {
                 "t": "p",
-                "x": "La NCCN también presenta un Model Context Protocol (MCP) Tool Set para conectar el contenido de la NCCN con plataformas externas e impulsar aplicaciones de IA y otras herramientas digitales con datos fiables y transparentes."
+                "x": "Los embeddings aprendidos mejoraron la predicción de la lesión renal aguda (AUROC = 0.74) y permitieron simulaciones contrafactuales retrospectivas de vasopresores que desplazaron al 20.1% de los pacientes de alto riesgo a estratos de menor riesgo de lesión renal aguda. ORacle sienta las bases para un apoyo a la decisión intraoperatoria proactivo y específico para cada paciente, a la espera de su validación en ensayos aleatorizados."
               }
             ]
           }
@@ -1245,105 +1251,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "NCCN, 암 진료 지침에\nAI 검색 도입",
-          "body": "NCCN이 자사 가이드라인 내용으로만 답하는 AI 채팅을 내비게이터에 추가했다.",
-          "mini_headline": "NCCN, AI 지침 검색 도입",
+          "headline": "ORacle, 마취에\n파운데이션 모델 도입",
+          "body": "ORacle은 수술 중 불안정을 악화 전에 예측하며 마취과 의사와 성능이 대등하다.",
+          "mini_headline": "ORacle, 마취용 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "National Comprehensive Cancer Network(NCCN®)가 NCCN 가이드라인 제공 방식의 다음 단계를 내놓았다. NCCN Guidelines Navigator™에 NCCN Guidelines®에서 직접 가져온 검증된 정보로만 답하는 첫 AI 채팅 도구가 들어갔다."
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+                "cap": "Fig. 1: 수술 중 관리는 사후 대응적이고 시간이 촉박하며 복잡하다. 그러나 대규모 수술 전후 데이터에는 재현 가능한 생리학적·약리학적 패턴이 드러나며, 이를 통해 선제적이고 개인화된 진료가 가능해질 수 있다."
               },
               {
                 "t": "p",
-                "x": "이 무료 도구는 이제 모든 사용자에게 월 2회의 AI 채팅 세션을 제공하며, 유효한 National Provider Identifier(NPI)를 가진 의료 제공자에게는 이용 범위를 넓혀 준다. 새 NCCN Guidelines Navigator™ Plus AI 구독은 확대된 AI 이용과 보수교육 학점을 더한다."
+                "x": "연구진은 168,000건이 넘는 수술에서 얻은 2900만 분 분량의 수술 중 데이터로 학습하고 연속적인 생리 데이터와 투약 데이터를 통합한 생리학 파운데이션 모델 ORacle을 개발했다. 모델은 표준적인 약물–반응 곡선을 정확히 재구성했고, 생리 예측에서 다른 벤치마크 모델을 앞섰으며(Pearson r = 0.70–0.83), 독립 병원의 외부 검증 데이터에도 일반화됐다(r = 0.72–0.87)."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+                "cap": "Fig. 3: 통제된 실험 환경에서 ORacle은 수술 중 MAP 예측에서 현직 마취과 의사보다 뛰어났다."
               },
               {
                 "t": "p",
-                "x": "NCCN 수석부사장 겸 최고운영책임자 Gary Weyhmuller는 \"AI 채팅은 NCCN 가이드라인에 직접 담긴 내용만으로 답을 제공한다\"고 설명했다. 답변은 의사결정 트리, 원칙, 각주, 참고문헌 등 Navigator 안의 해당 정보 노드로 바로 연결된다."
+                "x": "동일한 예측 과제로 현직 마취과 의사와 직접 비교한 결과, ORacle은 평균 동맥압 예측 오차가 더 낮았다(MAEmodel = 13.3 ± 8.0% 대 MAEclinician = 18.3 ± 11.5%, P < 0.001). 또 저혈압이 발생하기 전에 이를 감지했다(AUROC = 0.90)."
               },
               {
                 "t": "p",
-                "x": "NCCN은 또한 NCCN 콘텐츠를 외부 플랫폼과 연결하는 Model Context Protocol(MCP) Tool Set을 선보여, 신뢰할 수 있고 투명한 데이터로 AI 애플리케이션과 기타 디지털 도구를 뒷받침한다."
+                "x": "학습된 임베딩은 급성 신손상 예측을 개선했고(AUROC = 0.74), 후향적 반사실 승압제 시뮬레이션을 가능하게 해 고위험 환자의 20.1%를 더 낮은 급성 신손상 위험 층으로 옮겼다. ORacle은 무작위 임상시험 검증을 전제로, 환자 맞춤형 선제적 수술 중 의사결정 지원의 기반을 제공한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "NCCN、がん診療指針に\nAI検索を導入",
-          "body": "NCCNは、NCCN指針の内容だけで答えるAIチャットをNavigatorに追加した。",
-          "mini_headline": "NCCN、AI指針検索を導入",
+          "headline": "ORacle、麻酔に\n基盤モデルを導入",
+          "body": "ORacleは術中の不安定化を悪化前に予測し、麻酔科医と同等の性能を示す。",
+          "mini_headline": "ORacle、麻酔向けAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "全米総合がんネットワーク（NCCN®）は、NCCN Guidelinesの提供方法を次の段階へ進めた。NCCN Guidelines Navigator™に、NCCN Guidelines®から直接引いた検証済みの情報だけで回答する初のAIチャットツールが加わった。"
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+                "cap": "Fig. 1: 術中管理は事後対応的で、時間的制約が厳しく複雑だが、大規模な周術期データからは再現性のある生理学的・薬理学的パターンが明らかになり、先手を打った個別化医療を可能にしうる。"
               },
               {
                 "t": "p",
-                "x": "この無料ツールでは、すべての利用者が月2回のAIチャットセッションを使えるようになり、有効なNational Provider Identifier（NPI）を持つ医療提供者には利用枠が拡大される。新たなNCCN Guidelines Navigator™ Plus AIのサブスクリプションでは、AIの利用枠拡大と継続教育単位が加わる。"
+                "x": "研究チームは、168,000件超の手術から得た2900万分の術中データで学習し、連続的な生理データと投薬データを統合する生理学的基盤モデルORacleを開発した。モデルは標準的な薬物–反応曲線を正確に再構成し、生理学的予測で他のベンチマークモデルを上回り(Pearson r = 0.70–0.83)、独立した病院の外部検証データにも汎化した(r = 0.72–0.87)。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+                "cap": "Fig. 3: 管理された実験環境において、ORacleは術中MAPの予測で現役の麻酔科医を上回る。"
               },
               {
                 "t": "p",
-                "x": "NCCNのエグゼクティブ・バイス・プレジデント兼最高執行責任者、Gary Weyhmuller氏は「AIチャットは、NCCN Guidelinesに直接記載された内容だけを使って回答する」と説明した。回答は、意思決定ツリー、原則、脚注、参考文献など、Navigator内の該当する情報ノードに直接つながる。"
+                "x": "同一の予測課題で現役の麻酔科医と直接比較したところ、ORacleは平均動脈圧の予測誤差が小さかった(MAEmodel = 13.3 ± 8.0% 対 MAEclinician = 18.3 ± 11.5%, P < 0.001)。また低血圧の発生を事前に検出した(AUROC = 0.90)。"
               },
               {
                 "t": "p",
-                "x": "NCCNはまた、NCCNのコンテンツを外部プラットフォームと接続するModel Context Protocol（MCP）Tool Setを導入し、信頼性と透明性のあるデータでAIアプリケーションやその他のデジタルツールを支える。"
+                "x": "学習された埋め込みは急性腎障害の予測を改善し(AUROC = 0.74)、後ろ向きの反実仮想的な昇圧薬シミュレーションを可能にして、高リスク患者の20.1%をより低い急性腎障害リスク層へ移した。ORacleは、ランダム化試験での検証を待つ段階ながら、先手を打った患者個別の術中意思決定支援の基盤となる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "NCCN癌症诊疗指南\n新增AI搜索",
-          "body": "NCCN在Navigator中加入仅依据NCCN指南作答的AI聊天功能。",
-          "mini_headline": "NCCN指南新增AI搜索",
+          "headline": "ORacle将基础模型\n引入麻醉",
+          "body": "ORacle能在病情恶化前预判术中不稳定，表现与麻醉医生相当。",
+          "mini_headline": "ORacle：麻醉AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "美国国家综合癌症网络（NCCN®）推出了NCCN指南交付方式的新进展：NCCN Guidelines Navigator™现已纳入首个AI聊天工具，仅使用直接来自NCCN Guidelines®的经审核信息作答。"
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+                "cap": "Fig. 1: 术中管理具有被动应对、时间紧迫且复杂的特点，但大规模围术期数据揭示了可重复的生理与药理模式，有望实现主动、个性化的诊疗。"
               },
               {
                 "t": "p",
-                "x": "这款免费工具现在为所有用户每月提供两次AI聊天会话，持有有效National Provider Identifier（NPI）的医疗服务提供者可获得更多使用权限。新推出的NCCN Guidelines Navigator™ Plus AI订阅则增加了更多AI使用权限和继续教育学分。"
+                "x": "我们开发了ORacle，这是一个生理基础模型，基于来自超过168,000例手术的2900万分钟术中数据训练，整合了连续的生理与用药数据。该模型准确重建了经典的药物–反应曲线，在生理预测上优于其他基准模型（Pearson r = 0.70–0.83），并可泛化到一家独立医院的外部验证数据（r = 0.72–0.87）。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+                "cap": "Fig. 3: 在受控实验环境中，ORacle在预测术中MAP方面优于执业麻醉医生。"
               },
               {
                 "t": "p",
-                "x": "NCCN执行副总裁兼首席运营官Gary Weyhmuller解释说：“AI聊天仅使用NCCN指南中直接包含的内容提供答案。”答案会直接链接到Navigator中相关的信息节点，包括决策树、原则、脚注和参考文献。"
+                "x": "在相同预测任务上与执业麻醉医生正面比较时，ORacle预测平均动脉压的误差更低（MAEmodel = 13.3 ± 8.0% 对比 MAEclinician = 18.3 ± 11.5%，P < 0.001），并能在低血压发生前将其识别（AUROC = 0.90）。"
               },
               {
                 "t": "p",
-                "x": "NCCN还推出了Model Context Protocol（MCP）Tool Set，将NCCN内容与外部平台连接，以可靠、透明的数据为AI应用及其他数字工具提供支持。"
+                "x": "学习得到的嵌入改善了急性肾损伤预测（AUROC = 0.74），并支持回顾性的反事实升压药模拟，使20.1%的高风险患者转入更低的急性肾损伤风险层级。ORacle为主动、个体化的术中决策支持奠定了基础，但仍有待随机试验验证。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La NCCN añade búsqueda con IA\na sus guías oncológicas",
-          "body": "La NCCN añadió a su Guidelines Navigator un chat de IA que responde solo con contenido de las NCCN Guidelines.",
-          "mini_headline": "La NCCN añade búsqueda con IA a sus guías",
+          "headline": "ORacle lleva un modelo\nfundacional a la anestesia",
+          "body": "ORacle anticipa la inestabilidad intraoperatoria antes del deterioro y rinde al nivel de los anestesiólogos.",
+          "mini_headline": "ORacle, AI para anestesia",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "La National Comprehensive Cancer Network (NCCN®) presentó la siguiente evolución en la difusión de las NCCN Guidelines: el NCCN Guidelines Navigator™ incluye ahora la primera herramienta de chat con IA que responde únicamente con información verificada procedente directamente de las NCCN Guidelines®."
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+                "cap": "Fig. 1: El manejo intraoperatorio es reactivo, crítico en el tiempo y complejo; sin embargo, los datos perioperatorios a gran escala revelan patrones fisiológicos y farmacológicos reproducibles que pueden permitir una atención proactiva y personalizada."
               },
               {
                 "t": "p",
-                "x": "La herramienta gratuita incluye ahora dos sesiones de chat con IA al mes para todos los usuarios, con acceso ampliado para los profesionales sanitarios que tengan un National Provider Identifier (NPI) válido. Una nueva suscripción, NCCN Guidelines Navigator™ Plus AI, añade más acceso a la IA y créditos de formación continua."
+                "x": "Desarrollamos ORacle, un modelo fundacional fisiológico entrenado con 29 millones de minutos intraoperatorios procedentes de más de 168,000 procedimientos, que integra datos fisiológicos y de medicación continuos. El modelo reconstruyó con precisión curvas canónicas de fármaco–respuesta, superó a modelos de referencia alternativos en la predicción fisiológica (Pearson r = 0.70–0.83) y se generalizó a datos de validación externa de un hospital independiente (r = 0.72–0.87)."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
+                "cap": "Fig. 3: ORacle supera a anestesiólogos en ejercicio al predecir la MAP intraoperatoria en un entorno experimental controlado."
               },
               {
                 "t": "p",
-                "x": "\"El chat con IA ofrece respuestas usando únicamente contenido que figura directamente en las NCCN Guidelines\", explicó Gary Weyhmuller, vicepresidente ejecutivo y director de operaciones de la NCCN. Las respuestas enlazan directamente con el nodo de información correspondiente en el Navigator, incluidos árboles de decisión, principios, notas al pie y referencias."
+                "x": "En una comparación directa con anestesiólogos en ejercicio en tareas de predicción idénticas, ORacle logró un menor error al pronosticar la presión arterial media (MAEmodel = 13.3 ± 8.0% frente a MAEclinician = 18.3 ± 11.5%, P < 0.001). Detectó la hipotensión inminente antes de su aparición (AUROC = 0.90)."
               },
               {
                 "t": "p",
-                "x": "La NCCN también presenta un Model Context Protocol (MCP) Tool Set para conectar el contenido de la NCCN con plataformas externas e impulsar aplicaciones de IA y otras herramientas digitales con datos fiables y transparentes."
+                "x": "Los embeddings aprendidos mejoraron la predicción de la lesión renal aguda (AUROC = 0.74) y permitieron simulaciones contrafactuales retrospectivas de vasopresores que desplazaron al 20.1% de los pacientes de alto riesgo a estratos de menor riesgo de lesión renal aguda. ORacle sienta las bases para un apoyo a la decisión intraoperatoria proactivo y específico para cada paciente, a la espera de su validación en ensayos aleatorizados."
               }
             ]
           }
@@ -1351,15 +1381,15 @@
       }
     },
     {
-      "id": "carrot-good-answers-agent",
+      "id": "duke-sage-triage-voice-agent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Carrot, 임신·산후\nAI 에이전트 출시",
-      "body": "Good Answers는 임상 근거를 찾고 등급을 매겨 임신·산후 질문에 답한다.",
-      "mini_headline": "Carrot, 임신 AI 에이전트",
+      "headline": "Duke 암연구소,\nAI 음성 분류 확대",
+      "body": "Ellipsis의 Sage 시범 뒤 간호사 직통 전화가 삼분의 이 가까이 줄었다.",
+      "mini_headline": "Duke, AI 분류 에이전트 확대",
       "tool": "Medicine",
-      "source": "MedCity News",
-      "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+      "source": "Healthcare Dive",
+      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -1367,179 +1397,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-            "cap": "사진: Knape, Getty Images"
+            "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+            "cap": "Durham, N.C.의 Duke Regional Hospital 안에 Duke Cancer Institute 소속 Duke Cancer Center North Durham이 있다."
           },
           {
             "t": "p",
-            "x": "난임·가족 케어 플랫폼 Carrot이 화요일 새 AI 에이전트 Good Answers를 출시했다. 모성 건강을 돕는 대화형 AI 동반자로, 회사 AI 플랫폼 Carrot Intelligence에 새로 붙은 기능이다."
+            "x": "Duke Cancer Institute가 시범 사업에서 좋은 결과를 얻자 노스캐롤라이나주 여덟 곳 모든 지점의 간호사 분류 상담 전화에 대화형 AI 에이전트를 들이기로 했다."
           },
           {
             "t": "p",
-            "x": "사용자가 건강 질문을 던지면 이 AI 에이전트는 임상 진료 지침과 동료 심사 연구를 근거로 답한다. 답변마다 근거 연구가 얼마나 탄탄한지 알려 주는 근거 강도 라벨과 뒷받침 인용이 달리고, 기존 연구의 한계나 공백도 함께 설명한다. 블로그나 온라인 포럼은 출처로 삼지 않는다."
+            "x": "DCI는 간호사에게 걸려 오는 불필요한 전화를 줄이려고 지난가을 헬스테크 기업 Ellipsis Health의 AI 에이전트를 시범 도입했다. 그 결과 분류 간호사에게 곧장 연결되는 전화 비율이 75%에서 26%로 떨어졌다. 분류 담당 인력이 아끼는 시간은 연간 약 7,200시간으로 추산된다."
           },
           {
             "t": "p",
-            "x": "산모가 24시간 넘게 태동을 느끼지 못했을 때 어떻게 해야 하는지처럼 더 급한 질문에는 Good Answers가 곧바로 진료를 받으라고 안내한다."
+            "x": "DCI가 치료하는 환자는 연간 약 80,000명이며 간호사 분류 상담 전화는 한 해 약 45,000건이 들어온다. DCI 최고 연구정보책임자 Emily Norboge에 따르면 이 중 약 절반은 면허 간호사가 받을 필요가 없는 전화다."
           },
           {
             "t": "p",
-            "x": "Good Answers의 초기 데이터를 보면 질문의 59%가 일반 업무 시간 밖에 들어왔고, 사용자의 34%는 다음 OB/GYN 진료 때 상의할 중요한 건강 질문을 이 AI 에이전트로 추가했다. Carrot은 앞으로 난임과 폐경 등 다른 영역으로도 넓힐 계획이다."
+            "x": "Sage는 첫 응대 창구 역할을 한다. 전화 용건을 묻고 해당 직원이나 자원으로 연결한다. Duke의 AI 거버넌스 심사와 외부 기관 심사를 모두 통과했고 업무 시간에만 돌아간다. DCI는 내년 2월 전 지점 가동을 목표로 도구를 구축하고 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Carrot launches an AI agent\nfor pregnancy and postpartum",
-          "body": "Carrot's Good Answers agent finds and grades clinical evidence to answer pregnancy and postpartum questions.",
-          "mini_headline": "Carrot's AI pregnancy agent",
+          "headline": "Duke Cancer Institute scales\nan AI voice agent for triage",
+          "body": "A three-month pilot of Ellipsis' Sage cut the share of calls routed directly to triage nurses by nearly two-thirds.",
+          "mini_headline": "Duke expands AI triage agent",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-                "cap": "Photo credit: Knape, Getty Images"
+                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+                "cap": "Duke Regional Hospital houses Duke Cancer Center North Durham, part of the Duke Cancer Institute, in Durham, N.C."
               },
               {
                 "t": "p",
-                "x": "Carrot, a fertility and family care platform, launched a new AI agent called Good Answers on Tuesday. It's a conversational AI companion for maternal health and a new capability of Carrot Intelligence, the company's AI platform."
+                "x": "After positive results from a pilot program, the Duke Cancer Institute plans to roll out a conversational AI agent to the nurse triage line at all eight of its North Carolina locations."
               },
               {
                 "t": "p",
-                "x": "The AI agent allows users to ask health-related questions and provides answers based on clinical practice guidelines and peer-reviewed research. Each answer includes an evidence-strength label indicating how strong the underlying research is, along with supporting citations and an explanation of the limitations or gaps in the available research. The agent does not cite blogs or online forums as sources."
+                "x": "DCI started piloting health tech company Ellipsis Health's AI agent last fall to cut down on irrelevant calls reaching nurses. Pilot results show the tool reduced calls sent directly to triage nurses from 75% to 26%. The agent is estimated to save about 7,200 hours of triage staff time annually."
               },
               {
                 "t": "p",
-                "x": "If a mother asks a more urgent question, like what to do if they haven't felt the baby move in over 24 hours, Good Answers will prompt the mother to seek more immediate care."
+                "x": "The DCI treats about 80,000 patients annually, and its nurse triage line fields roughly 45,000 calls a year. About half the calls don't require a licensed nurse, according to Emily Norboge, chief research informatics officer at the DCI."
               },
               {
                 "t": "p",
-                "x": "Early data on Good Answers shows that 59% of questions happened outside of normal business hours and 34% of users leveraged the AI agent to add important health questions for discussion for their next OB/GYN appointment. Carrot plans to expand to other areas in the future, including fertility and menopause."
+                "x": "Sage is the first point of contact: it asks about the nature of the call, then hands it off to the relevant staff member or resource. It passed Duke's AI governance review and a third-party review, and runs only during business hours. DCI is building out the tool to go live across its locations next year, with a target of February."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Carrot, 임신·산후\nAI 에이전트 출시",
-          "body": "Good Answers는 임상 근거를 찾고 등급을 매겨 임신·산후 질문에 답한다.",
-          "mini_headline": "Carrot, 임신 AI 에이전트",
+          "headline": "Duke 암연구소,\nAI 음성 분류 확대",
+          "body": "Ellipsis의 Sage 시범 뒤 간호사 직통 전화가 삼분의 이 가까이 줄었다.",
+          "mini_headline": "Duke, AI 분류 에이전트 확대",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-                "cap": "사진: Knape, Getty Images"
+                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+                "cap": "Durham, N.C.의 Duke Regional Hospital 안에 Duke Cancer Institute 소속 Duke Cancer Center North Durham이 있다."
               },
               {
                 "t": "p",
-                "x": "난임·가족 케어 플랫폼 Carrot이 화요일 새 AI 에이전트 Good Answers를 출시했다. 모성 건강을 돕는 대화형 AI 동반자로, 회사 AI 플랫폼 Carrot Intelligence에 새로 붙은 기능이다."
+                "x": "Duke Cancer Institute가 시범 사업에서 좋은 결과를 얻자 노스캐롤라이나주 여덟 곳 모든 지점의 간호사 분류 상담 전화에 대화형 AI 에이전트를 들이기로 했다."
               },
               {
                 "t": "p",
-                "x": "사용자가 건강 질문을 던지면 이 AI 에이전트는 임상 진료 지침과 동료 심사 연구를 근거로 답한다. 답변마다 근거 연구가 얼마나 탄탄한지 알려 주는 근거 강도 라벨과 뒷받침 인용이 달리고, 기존 연구의 한계나 공백도 함께 설명한다. 블로그나 온라인 포럼은 출처로 삼지 않는다."
+                "x": "DCI는 간호사에게 걸려 오는 불필요한 전화를 줄이려고 지난가을 헬스테크 기업 Ellipsis Health의 AI 에이전트를 시범 도입했다. 그 결과 분류 간호사에게 곧장 연결되는 전화 비율이 75%에서 26%로 떨어졌다. 분류 담당 인력이 아끼는 시간은 연간 약 7,200시간으로 추산된다."
               },
               {
                 "t": "p",
-                "x": "산모가 24시간 넘게 태동을 느끼지 못했을 때 어떻게 해야 하는지처럼 더 급한 질문에는 Good Answers가 곧바로 진료를 받으라고 안내한다."
+                "x": "DCI가 치료하는 환자는 연간 약 80,000명이며 간호사 분류 상담 전화는 한 해 약 45,000건이 들어온다. DCI 최고 연구정보책임자 Emily Norboge에 따르면 이 중 약 절반은 면허 간호사가 받을 필요가 없는 전화다."
               },
               {
                 "t": "p",
-                "x": "Good Answers의 초기 데이터를 보면 질문의 59%가 일반 업무 시간 밖에 들어왔고, 사용자의 34%는 다음 OB/GYN 진료 때 상의할 중요한 건강 질문을 이 AI 에이전트로 추가했다. Carrot은 앞으로 난임과 폐경 등 다른 영역으로도 넓힐 계획이다."
+                "x": "Sage는 첫 응대 창구 역할을 한다. 전화 용건을 묻고 해당 직원이나 자원으로 연결한다. Duke의 AI 거버넌스 심사와 외부 기관 심사를 모두 통과했고 업무 시간에만 돌아간다. DCI는 내년 2월 전 지점 가동을 목표로 도구를 구축하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Carrot、妊娠・産後の\nAIエージェント投入",
-          "body": "Good Answersは臨床エビデンスを探して格付けし、妊娠・産後の質問に答える。",
-          "mini_headline": "Carrot、妊娠向けAIエージェント",
+          "headline": "Duke癌研究所、\nAI音声トリアージ拡大",
+          "body": "EllipsisのSageの三か月試験で、看護師に直接回る電話の割合が三分の二近く減った。",
+          "mini_headline": "Duke、AIトリアージを拡大",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-                "cap": "写真：Knape, Getty Images"
+                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+                "cap": "Durham, N.C.にあるDuke Regional Hospitalには、Duke Cancer Instituteの一部であるDuke Cancer Center North Durhamが入っている。"
               },
               {
                 "t": "p",
-                "x": "不妊治療・家族支援プラットフォームのCarrotは火曜日、新たなAIエージェント「Good Answers」を公開した。母体の健康に向けた対話型AIコンパニオンで、同社のAIプラットフォーム「Carrot Intelligence」の新機能である。"
+                "x": "Duke Cancer Instituteは、試験導入で良好な結果が出たことを受け、ノースカロライナ州にある全八拠点の看護師トリアージ電話窓口に対話型AIエージェントを展開する計画だ。"
               },
               {
                 "t": "p",
-                "x": "このAIエージェントは、利用者が健康に関する質問をすると、診療ガイドラインと査読済み研究に基づいて回答する。各回答には、根拠となる研究の強さを示すエビデンス強度ラベルに加え、裏付けとなる引用と、既存研究の限界や空白についての説明が付く。ブログやオンラインフォーラムは情報源として引用しない。"
+                "x": "DCIは、看護師に届く不要な電話を減らすため、昨秋ヘルステック企業Ellipsis HealthのAIエージェントの試験運用を始めた。試験の結果、トリアージ看護師に直接回される電話は75%から26%に減った。このエージェントにより、トリアージ担当者の時間を年間約7,200時間節約できると見込まれている。"
               },
               {
                 "t": "p",
-                "x": "24時間以上胎動を感じていない場合どうすべきかといった、より緊急性の高い質問を母親がすると、Good Answersはすぐに受診するよう促す。"
+                "x": "DCIは年間約80,000人の患者を治療し、看護師トリアージ窓口は年に約45,000件の電話を受ける。DCIの最高研究情報責任者Emily Norbogeによると、電話の約半数は免許を持つ看護師の対応を必要としない。"
               },
               {
                 "t": "p",
-                "x": "Good Answersの初期データでは、質問の59%が通常の営業時間外に寄せられ、利用者の34%がこのAIエージェントを使って次回のOB/GYN受診で相談したい重要な健康上の質問を追加していた。Carrotは今後、不妊治療や更年期など他の領域にも広げる計画だ。"
+                "x": "Sageは最初の窓口として、電話の用件を尋ねたうえで担当職員や適切なリソースに引き継ぐ。DukeのAIガバナンス審査と第三者審査を通過しており、稼働は営業時間内に限られる。DCIは来年2月を目標に、全拠点での本格稼働に向けてツールの整備を進めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Carrot推出孕产期\nAI智能体",
-          "body": "Carrot的Good Answers智能体检索并评级临床证据，解答孕期与产后问题。",
-          "mini_headline": "Carrot推出孕产AI智能体",
+          "headline": "Duke癌症研究所\n扩大AI分诊语音助手",
+          "body": "Ellipsis的Sage试点三个月，直接转给分诊护士的来电占比降了近三分之二。",
+          "mini_headline": "Duke扩大AI分诊助手",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-                "cap": "图片来源：Knape, Getty Images"
+                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+                "cap": "位于Durham, N.C.的Duke Regional Hospital内设有Duke Cancer Institute旗下的Duke Cancer Center North Durham。"
               },
               {
                 "t": "p",
-                "x": "生育与家庭护理平台Carrot于周二推出名为Good Answers的全新AI智能体。这是一款面向孕产妇健康的对话式AI伙伴，也是该公司AI平台Carrot Intelligence的一项新功能。"
+                "x": "在试点项目取得积极成果后，Duke Cancer Institute计划在其北卡罗来纳州全部八个院区的护士分诊热线部署对话式AI代理。"
               },
               {
                 "t": "p",
-                "x": "用户可以向这款AI智能体提出健康相关问题，它会依据临床实践指南和同行评审研究作答。每个答案都附有证据强度标签，说明所依据研究的可靠程度，同时提供支持性引文，并说明现有研究的局限或空白。该智能体不会引用博客或网络论坛作为来源。"
+                "x": "DCI去年秋季开始试点健康科技公司Ellipsis Health的AI代理，以减少打到护士那里的无关来电。试点结果显示，该工具将直接转给分诊护士的来电比例从75%降至26%。据估计，该代理每年可为分诊人员节省约7,200小时。"
               },
               {
                 "t": "p",
-                "x": "如果母亲提出更紧急的问题，例如超过24小时未感到胎动该怎么办，Good Answers会提示她尽快就医。"
+                "x": "DCI每年治疗约80,000名患者，其护士分诊热线每年接听约45,000通电话。DCI首席研究信息官Emily Norboge表示，约一半来电并不需要持证护士处理。"
               },
               {
                 "t": "p",
-                "x": "Good Answers的早期数据显示，59%的提问发生在正常工作时间之外，34%的用户借助该AI智能体添加了要在下次OB/GYN就诊时讨论的重要健康问题。Carrot计划未来扩展到生育和更年期等其他领域。"
+                "x": "Sage是第一联系点：它会询问来电事由，再转交给相关工作人员或资源。它已通过Duke的AI治理审查和第三方审查，仅在工作时间运行。DCI正在完善该工具，目标是明年2月在各院区上线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Carrot lanza un agente de IA\npara embarazo y posparto",
-          "body": "El agente Good Answers de Carrot busca y califica evidencia clínica para responder dudas sobre embarazo y posparto.",
-          "mini_headline": "El agente de IA de Carrot para el embarazo",
+          "headline": "Duke Cancer Institute amplía\nagente de voz de AI para triaje",
+          "body": "Un piloto de tres meses de Sage, de Ellipsis, redujo casi dos tercios las llamadas directas a enfermeras de triaje.",
+          "mini_headline": "Duke amplía su agente de triaje con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-                "cap": "Foto: Knape, Getty Images"
+                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+                "cap": "El Duke Regional Hospital alberga el Duke Cancer Center North Durham, parte del Duke Cancer Institute, en Durham, N.C."
               },
               {
                 "t": "p",
-                "x": "Carrot, una plataforma de fertilidad y cuidado familiar, lanzó el martes un nuevo agente de IA llamado Good Answers. Se trata de un acompañante conversacional de IA para la salud materna y de una nueva capacidad de Carrot Intelligence, la plataforma de IA de la empresa."
+                "x": "Tras los resultados positivos de un programa piloto, el Duke Cancer Institute prevé implantar un agente conversacional de AI en la línea de triaje de enfermería de sus ocho centros en Carolina del Norte."
               },
               {
                 "t": "p",
-                "x": "El agente de IA permite a los usuarios hacer preguntas relacionadas con la salud y ofrece respuestas basadas en guías de práctica clínica e investigación revisada por pares. Cada respuesta incluye una etiqueta de solidez de la evidencia que indica qué tan sólida es la investigación de base, junto con citas de respaldo y una explicación de las limitaciones o lagunas de la investigación disponible. El agente no cita blogs ni foros en línea como fuentes."
+                "x": "El DCI empezó a probar el agente de AI de la empresa de tecnología sanitaria Ellipsis Health el otoño pasado para reducir las llamadas irrelevantes que llegaban a las enfermeras. Los resultados del piloto muestran que la herramienta redujo las llamadas enviadas directamente a las enfermeras de triaje del 75% al 26%. Se calcula que el agente ahorrará unas 7,200 horas anuales de tiempo del personal de triaje."
               },
               {
                 "t": "p",
-                "x": "Si una madre hace una pregunta más urgente, como qué hacer si no ha sentido moverse al bebé en más de 24 horas, Good Answers le indicará que busque atención inmediata."
+                "x": "El DCI atiende a unos 80,000 pacientes al año, y su línea de triaje de enfermería recibe aproximadamente 45,000 llamadas anuales. Cerca de la mitad de las llamadas no requieren una enfermera con licencia, según Emily Norboge, directora de informática de investigación del DCI."
               },
               {
                 "t": "p",
-                "x": "Los primeros datos de Good Answers muestran que el 59% de las preguntas se hicieron fuera del horario laboral habitual y que el 34% de los usuarios utilizó el agente de IA para añadir preguntas de salud importantes que tratar en su próxima cita de OB/GYN. Carrot prevé ampliar el servicio a otras áreas en el futuro, como la fertilidad y la menopausia."
+                "x": "Sage es el primer punto de contacto: pregunta por el motivo de la llamada y luego la deriva al miembro del personal o al recurso correspondiente. Superó la revisión de gobernanza de AI de Duke y una revisión externa, y solo funciona en horario laboral. El DCI está desarrollando la herramienta para ponerla en marcha en todos sus centros el próximo año, con febrero como objetivo."
               }
             ]
           }
@@ -1547,125 +1577,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Carrot, 임신·산후\nAI 에이전트 출시",
-          "body": "Good Answers는 임상 근거를 찾고 등급을 매겨 임신·산후 질문에 답한다.",
-          "mini_headline": "Carrot, 임신 AI 에이전트",
+          "headline": "Duke 암연구소,\nAI 음성 분류 확대",
+          "body": "Ellipsis의 Sage 시범에서 간호사 직통 전화가 삼분의 이 가까이 줄었다.",
+          "mini_headline": "Duke, AI 분류 에이전트 확대",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-                "cap": "사진: Knape, Getty Images"
+                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+                "cap": "Durham, N.C.의 Duke Regional Hospital에는 Duke Cancer Institute 소속 Duke Cancer Center North Durham이 들어서 있다."
               },
               {
                 "t": "p",
-                "x": "난임·가족 케어 플랫폼 Carrot이 화요일 새 AI 에이전트 Good Answers를 출시했다. 모성 건강을 위한 대화형 AI 동반자로, 회사의 AI 플랫폼 Carrot Intelligence에 새로 더해진 기능이다."
+                "x": "Duke Cancer Institute는 시범 사업에서 긍정적인 결과를 얻은 뒤, 노스캐롤라이나주 여덟 곳 모든 지점의 간호사 분류 상담 전화에 대화형 AI 에이전트를 도입할 계획이다."
               },
               {
                 "t": "p",
-                "x": "이 AI 에이전트는 사용자가 건강 관련 질문을 하면 임상 진료 지침과 동료 심사 연구를 바탕으로 답한다. 답변마다 근거 연구가 얼마나 탄탄한지 보여 주는 근거 강도 라벨과 뒷받침 인용, 그리고 기존 연구의 한계나 공백에 대한 설명이 붙는다. 블로그나 온라인 포럼은 출처로 인용하지 않는다."
+                "x": "DCI는 간호사에게 닿는 불필요한 전화를 줄이려고 지난가을 헬스테크 기업 Ellipsis Health의 AI 에이전트를 시범 도입했다. 시범 결과 이 도구는 분류 간호사에게 바로 연결되는 전화 비율을 75%에서 26%로 낮췄다. 에이전트는 분류 담당 인력의 시간을 연간 약 7,200시간 아낄 것으로 추산된다."
               },
               {
                 "t": "p",
-                "x": "산모가 24시간 넘게 태동을 느끼지 못했을 때 어떻게 해야 하는지처럼 더 급한 질문을 하면, Good Answers는 바로 진료를 받도록 안내한다."
+                "x": "DCI는 연간 약 80,000명의 환자를 치료하며, 간호사 분류 상담 전화는 한 해 약 45,000건을 받는다. DCI의 최고 연구정보책임자 Emily Norboge에 따르면 전화의 약 절반은 면허 간호사가 필요하지 않다."
               },
               {
                 "t": "p",
-                "x": "Good Answers의 초기 데이터를 보면 질문의 59%가 일반 업무 시간 외에 나왔고, 사용자의 34%는 이 AI 에이전트를 활용해 다음 OB/GYN 진료 때 상의할 중요한 건강 질문을 추가했다. Carrot은 앞으로 난임과 폐경 등 다른 영역으로도 넓힐 계획이다."
+                "x": "Sage는 첫 응대 창구다. 전화 용건을 물은 뒤 해당 직원이나 자원으로 넘긴다. Duke의 AI 거버넌스 심사와 외부 기관 심사를 통과했으며 업무 시간에만 작동한다. DCI는 내년 2월을 목표로 전 지점에서 가동할 수 있도록 도구를 구축하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Carrot、妊娠・産後の\nAIエージェント投入",
-          "body": "Good Answersは臨床エビデンスを探して格付けし、妊娠・産後の質問に答える。",
-          "mini_headline": "Carrot、妊娠向けAIエージェント",
+          "headline": "Duke癌研究所、\nAI音声トリアージ拡大",
+          "body": "EllipsisのSageの三か月試験で、看護師に直接回る電話の割合が三分の二近く減った。",
+          "mini_headline": "Duke、AIトリアージを拡大",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-                "cap": "写真：Knape, Getty Images"
+                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+                "cap": "Durham, N.C.にあるDuke Regional Hospitalには、Duke Cancer Instituteの一部であるDuke Cancer Center North Durhamが入っている。"
               },
               {
                 "t": "p",
-                "x": "不妊治療・家族支援プラットフォームのCarrotは火曜日、新たなAIエージェント「Good Answers」を公開した。母体の健康に向けた対話型AIコンパニオンで、同社のAIプラットフォーム「Carrot Intelligence」の新機能である。"
+                "x": "Duke Cancer Instituteは、試験導入で良好な結果が出たことを受け、ノースカロライナ州にある全八拠点の看護師トリアージ電話窓口に対話型AIエージェントを展開する計画だ。"
               },
               {
                 "t": "p",
-                "x": "このAIエージェントは、利用者が健康に関する質問をすると、診療ガイドラインと査読済み研究に基づいて回答する。各回答には、根拠となる研究の強さを示すエビデンス強度ラベルに加え、裏付けとなる引用と、既存研究の限界や空白についての説明が付く。ブログやオンラインフォーラムは情報源として引用しない。"
+                "x": "DCIは、看護師に届く不要な電話を減らすため、昨秋ヘルステック企業Ellipsis HealthのAIエージェントの試験運用を始めた。試験の結果、トリアージ看護師に直接回される電話は75%から26%に減った。このエージェントにより、トリアージ担当者の時間を年間約7,200時間節約できると見込まれている。"
               },
               {
                 "t": "p",
-                "x": "24時間以上胎動を感じていない場合どうすべきかといった、より緊急性の高い質問を母親がすると、Good Answersはすぐに受診するよう促す。"
+                "x": "DCIは年間約80,000人の患者を治療し、看護師トリアージ窓口は年に約45,000件の電話を受ける。DCIの最高研究情報責任者Emily Norbogeによると、電話の約半数は免許を持つ看護師の対応を必要としない。"
               },
               {
                 "t": "p",
-                "x": "Good Answersの初期データでは、質問の59%が通常の営業時間外に寄せられ、利用者の34%がこのAIエージェントを使って次回のOB/GYN受診で相談したい重要な健康上の質問を追加していた。Carrotは今後、不妊治療や更年期など他の領域にも広げる計画だ。"
+                "x": "Sageは最初の窓口として、電話の用件を尋ねたうえで担当職員や適切なリソースに引き継ぐ。DukeのAIガバナンス審査と第三者審査を通過しており、稼働は営業時間内に限られる。DCIは来年2月を目標に、全拠点での本格稼働に向けてツールの整備を進めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Carrot推出孕产期\nAI智能体",
-          "body": "Carrot的Good Answers智能体检索并评级临床证据，解答孕期与产后问题。",
-          "mini_headline": "Carrot推出孕产AI智能体",
+          "headline": "Duke癌症研究所\n扩大AI分诊语音助手",
+          "body": "Ellipsis的Sage试点三个月，直接转给分诊护士的来电占比降了近三分之二。",
+          "mini_headline": "Duke扩大AI分诊助手",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-                "cap": "图片来源：Knape, Getty Images"
+                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+                "cap": "位于Durham, N.C.的Duke Regional Hospital内设有Duke Cancer Institute旗下的Duke Cancer Center North Durham。"
               },
               {
                 "t": "p",
-                "x": "生育与家庭护理平台Carrot于周二推出名为Good Answers的全新AI智能体。这是一款面向孕产妇健康的对话式AI伙伴，也是该公司AI平台Carrot Intelligence的一项新功能。"
+                "x": "在试点项目取得积极成果后，Duke Cancer Institute计划在其北卡罗来纳州全部八个院区的护士分诊热线部署对话式AI代理。"
               },
               {
                 "t": "p",
-                "x": "用户可以向这款AI智能体提出健康相关问题，它会依据临床实践指南和同行评审研究作答。每个答案都附有证据强度标签，说明所依据研究的可靠程度，同时提供支持性引文，并说明现有研究的局限或空白。该智能体不会引用博客或网络论坛作为来源。"
+                "x": "DCI去年秋季开始试点健康科技公司Ellipsis Health的AI代理，以减少打到护士那里的无关来电。试点结果显示，该工具将直接转给分诊护士的来电比例从75%降至26%。据估计，该代理每年可为分诊人员节省约7,200小时。"
               },
               {
                 "t": "p",
-                "x": "如果母亲提出更紧急的问题，例如超过24小时未感到胎动该怎么办，Good Answers会提示她尽快就医。"
+                "x": "DCI每年治疗约80,000名患者，其护士分诊热线每年接听约45,000通电话。DCI首席研究信息官Emily Norboge表示，约一半来电并不需要持证护士处理。"
               },
               {
                 "t": "p",
-                "x": "Good Answers的早期数据显示，59%的提问发生在正常工作时间之外，34%的用户借助该AI智能体添加了要在下次OB/GYN就诊时讨论的重要健康问题。Carrot计划未来扩展到生育和更年期等其他领域。"
+                "x": "Sage是第一联系点：它会询问来电事由，再转交给相关工作人员或资源。它已通过Duke的AI治理审查和第三方审查，仅在工作时间运行。DCI正在完善该工具，目标是明年2月在各院区上线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Carrot lanza un agente de IA\npara embarazo y posparto",
-          "body": "El agente Good Answers de Carrot busca y califica evidencia clínica para responder dudas sobre embarazo y posparto.",
-          "mini_headline": "El agente de IA de Carrot para el embarazo",
+          "headline": "Duke Cancer Institute amplía\nagente de voz de AI para triaje",
+          "body": "Un piloto de tres meses de Sage, de Ellipsis, redujo casi dos tercios las llamadas directas a enfermeras de triaje.",
+          "mini_headline": "Duke amplía su agente de triaje con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-                "cap": "Foto: Knape, Getty Images"
+                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+                "cap": "El Duke Regional Hospital alberga el Duke Cancer Center North Durham, parte del Duke Cancer Institute, en Durham, N.C."
               },
               {
                 "t": "p",
-                "x": "Carrot, una plataforma de fertilidad y cuidado familiar, lanzó el martes un nuevo agente de IA llamado Good Answers. Se trata de un acompañante conversacional de IA para la salud materna y de una nueva capacidad de Carrot Intelligence, la plataforma de IA de la empresa."
+                "x": "Tras los resultados positivos de un programa piloto, el Duke Cancer Institute prevé implantar un agente conversacional de AI en la línea de triaje de enfermería de sus ocho centros en Carolina del Norte."
               },
               {
                 "t": "p",
-                "x": "El agente de IA permite a los usuarios hacer preguntas relacionadas con la salud y ofrece respuestas basadas en guías de práctica clínica e investigación revisada por pares. Cada respuesta incluye una etiqueta de solidez de la evidencia que indica qué tan sólida es la investigación de base, junto con citas de respaldo y una explicación de las limitaciones o lagunas de la investigación disponible. El agente no cita blogs ni foros en línea como fuentes."
+                "x": "El DCI empezó a probar el agente de AI de la empresa de tecnología sanitaria Ellipsis Health el otoño pasado para reducir las llamadas irrelevantes que llegaban a las enfermeras. Los resultados del piloto muestran que la herramienta redujo las llamadas enviadas directamente a las enfermeras de triaje del 75% al 26%. Se calcula que el agente ahorrará unas 7,200 horas anuales de tiempo del personal de triaje."
               },
               {
                 "t": "p",
-                "x": "Si una madre hace una pregunta más urgente, como qué hacer si no ha sentido moverse al bebé en más de 24 horas, Good Answers le indicará que busque atención inmediata."
+                "x": "El DCI atiende a unos 80,000 pacientes al año, y su línea de triaje de enfermería recibe aproximadamente 45,000 llamadas anuales. Cerca de la mitad de las llamadas no requieren una enfermera con licencia, según Emily Norboge, directora de informática de investigación del DCI."
               },
               {
                 "t": "p",
-                "x": "Los primeros datos de Good Answers muestran que el 59% de las preguntas se hicieron fuera del horario laboral habitual y que el 34% de los usuarios utilizó el agente de IA para añadir preguntas de salud importantes que tratar en su próxima cita de OB/GYN. Carrot prevé ampliar el servicio a otras áreas en el futuro, como la fertilidad y la menopausia."
+                "x": "Sage es el primer punto de contacto: pregunta por el motivo de la llamada y luego la deriva al miembro del personal o al recurso correspondiente. Superó la revisión de gobernanza de AI de Duke y una revisión externa, y solo funciona en horario laboral. El DCI está desarrollando la herramienta para ponerla en marcha en todos sus centros el próximo año, con febrero como objetivo."
               }
             ]
           }

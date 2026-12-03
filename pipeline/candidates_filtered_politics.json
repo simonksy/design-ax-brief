@@ -1,322 +1,257 @@
 {
   "section": "politics",
-  "now_iso": "2026-12-02T22:00:59Z",
+  "now_iso": "2026-12-03T22:01:29Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Consultation on draft guidelines: AI systems generating non-consensual intimate material and CSAM (AI Act prohibited practices)",
-      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-      "source": "European Commission (Shaping Europe's digital future)",
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (ONCD, NSA, CISA)",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "source": "CISA",
       "category": "politics",
-      "published_iso": "2026-12-02T01:00:00Z",
-      "excerpt": "The Commission opened a consultation (2 Dec 2026 to 8 Jan 2027) on a draft addendum to its AI Act prohibited-practices guidelines, explaining how the new ban on AI systems that generate non-consensual intimate material and CSAM applies to providers and deployers.",
-      "og_image": null,
+      "published_iso": "2026-12-02T12:00:00Z",
+      "excerpt": "ONCD, NSA and CISA jointly warn that recent AI-driven advances in cryptanalysis and cyber capability threaten current encryption and urge immediate migration of national security systems to post-quantum cryptography; nine frontier/Big Tech firms (Anthropic, OpenAI, Google, Microsoft, Apple, Amazon...) backed the call.",
+      "og_image": null
+    },
+    {
+      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+      "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+      "source": "The Decoder",
+      "category": "politics",
+      "published_iso": "2026-12-03T14:21:39+00:00",
+      "excerpt": "Germany's BSI joins the NSA/CISA/ONCD warning on AI-driven risks to current encryption and urges a rapid shift to quantum-safe cryptography, approving hybrid TLS 1.3 key exchanges; Cloudflare moves its timeline up two years. (Follow-on of the US joint statement — same story cluster.)",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2022/09/Banner_The-Decoder_SoMe_1920x1080px.png"
+    },
+    {
+      "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+      "source": "BBC News",
+      "category": "politics",
+      "published_iso": "2026-12-03T20:11:57.045Z",
+      "excerpt": "At a Senate Banking Committee hearing on AI export controls, Nvidia CEO Jensen Huang acknowledged it was possible AI chips were diverted/smuggled into China and faced bipartisan questioning on Megaspeed diversion and national security.",
+      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
       "history_match": {
-        "score": 0.183,
-        "date": "2026-11-11",
-        "url": "https://www.rapporteur.com/news/commission-updates-election-guidelines-for-ai-deepfake-risks/",
-        "title": "Commission updates election guidelines for AI, deepfake risks",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Popular Deepfake 'Nudify' Apps Are Still Available in Europe Despite Ban",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "source": "WIRED",
-      "category": "politics",
-      "published_iso": "2026-12-02T16:53:30Z",
-      "excerpt": "WIRED found that apps that use AI to remove clothing from photos were still readily downloadable inside the EU on the day the AI Act prohibition took effect, raising questions about enforcement.",
-      "og_image": "https://media.wired.com/photos/6b103afb386974474b215cab/191:100/w_1280,c_limit/120226-EU%20Deepfake%20Porn.jpg",
-      "history_match": {
-        "score": 0.178,
-        "date": "2026-11-03",
-        "url": "https://www.wired.com/story/hundreds-of-mundane-ai-apps-are-hiding-abusive-deepfake-features/",
-        "title": "Hundreds of Mundane AI Apps Are Hiding Sexually Abusive Deepfake Features",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Europe's 'nudifier' ban tests limits of policing AI-powered internet",
-      "url": "https://www.politico.eu/article/europes-ban-on-nudifier-apps-tests-limits-of-policing-ai-powered-internet/",
-      "source": "POLITICO Europe",
-      "category": "politics",
-      "published_iso": "2026-12-02T15:03:09Z",
-      "excerpt": "The AI Act's ban on nudifier apps took effect, exposing gaps in how Brussels and national market-surveillance authorities will enforce EU AI rules against offshore app makers.",
-      "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/02/GettyImages-1795427058-scaled.jpg"
-    },
-    {
-      "title": "Instagram bans 'unlabeled realistic AI content' from recommendations",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "source": "The Verge",
-      "category": "politics",
-      "published_iso": "2026-12-02T16:00:00Z",
-      "excerpt": "Meta expands Instagram's AI-labeling requirement to photorealistic images and will keep 'unlabeled realistic AI content' out of recommendations.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "Jensen Huang's 11-hour crash course on how to lose friends and alienate Congress",
-      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-      "source": "The Verge",
-      "category": "politics",
-      "published_iso": "2026-12-02T18:23:07Z",
-      "excerpt": "After Nvidia CEO Jensen Huang's roughly 11-hour closed-door transcribed interview with House panels on AI chips reaching China, general counsel Tim Teter faced lawmakers on 12-2 over export-control compliance.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0%2C10.708427060106%2C100%2C78.583145879787&w=1200",
-      "history_match": {
-        "score": 0.265,
+        "score": 0.344,
         "date": "2026-11-07",
         "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-jensen-huang-summoned-by-congress-over-chinese-espionage-concerns/",
         "title": "Nvidia CEO Jensen Huang summoned by Congress over Chinese espionage concerns",
         "band": "related"
-      },
-      "cluster": "c4"
+      }
     },
     {
-      "title": "Republicans say Nvidia's Huang had 'wilful blindness' in China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
-      "source": "BBC News",
+      "title": "Senate panel authorizes Lutnick subpoena if he skips Nvidia hearing",
+      "url": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
+      "source": "Axios",
       "category": "politics",
-      "published_iso": "2026-12-02T04:45:43Z",
-      "excerpt": "House Republicans said Nvidia's Huang showed 'wilful blindness' after about 12 hours of questioning over AI chip diversion to China; he was due before the House Intelligence panel on Wednesday.",
-      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
+      "published_iso": "2026-12-03T18:36:58Z",
+      "excerpt": "A Senate panel authorized a subpoena for Commerce Secretary Howard Lutnick if he skips its hearing on Nvidia and AI-chip exports to China (Lutnick had promised to testify) — a formal committee step in chip-export-control oversight.",
+      "og_image": "https://images.axios.com/U_18TImEo6iR_PSW_rmxzOJhQac=/0x0:4731x2661/1366x768/2026/12/02/1796219936198.jpeg",
       "history_match": {
-        "score": 0.312,
-        "date": "2026-11-16",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-        "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
+        "score": 0.192,
+        "date": "2026-12-03",
+        "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/",
+        "title": "DOJ sends subpoenas to Nvidia for help in chip smuggling probes",
         "band": "related"
       }
     },
     {
-      "title": "Congress Isn't Going to be Done With Jensen Huang and Nvidia Anytime Soon",
-      "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
-      "source": "WIRED",
+      "title": "Burlison Opens Hearing on Detecting and Preventing AI-Enabled Cyber Incidents",
+      "url": "https://oversight.house.gov/release/burlison-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/",
+      "source": "House Committee on Oversight and Government Reform",
       "category": "politics",
-      "published_iso": "2026-12-02T22:00:00Z",
-      "excerpt": "Scrutiny of Nvidia's AI chip exports to China is set to widen, with lawmakers examining whether Huang misled them in the closed-door interview.",
-      "og_image": "https://media.wired.com/photos/6b0f5d514e28cd426770a81e/191:100/w_1280,c_limit/politics_nvidia_huang_us.jpg",
-      "history_match": {
-        "score": 0.305,
-        "date": "2026-11-19",
-        "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-        "title": "Nvidia isn't selling any more AI chips to China",
-        "band": "related"
-      },
-      "cluster": "c4"
+      "published_iso": "2026-12-02T18:25:21+00:00",
+      "excerpt": "House Oversight subcommittees held a joint hearing, 'Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents'; Chairman Burlison questioned years-long AI rulemaking processes and pressed disclosure and detection of AI-enabled attacks.",
+      "og_image": "https://oversight.house.gov/wp-content/uploads/2026/12/Burlison-Opener-2026-12-02.png"
     },
     {
-      "title": "DOJ sends subpoenas to Nvidia for help in chip smuggling probes",
-      "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/",
-      "source": "The Detroit News (Reuters)",
+      "title": "How AI systems are becoming harder to monitor",
+      "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+      "source": "UK AI Security Institute",
       "category": "politics",
-      "published_iso": "2026-12-02T21:19:17Z",
-      "excerpt": "US prosecutors sent subpoenas to Nvidia as a witness in criminal investigations into smuggling of advanced AI chips to China, according to a person familiar with the matter; Nvidia said it cooperates with government requests. (Off-list: allowed outlets had no readable item on the subpoenas.)",
-      "og_image": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
+      "published_iso": "2026-12-02T00:00:00Z",
+      "excerpt": "UK AISI says its pre-deployment testing shows several properties that make AI agents monitorable are weakening (including an incident during AISI's own testing) and sets out what this means for government oversight of agentic AI.",
+      "og_image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b0ffa091fe6def93dbd5f1d_Copy%20of%20Metacard%20(31).png",
       "history_match": {
-        "score": 0.208,
-        "date": "2026-11-21",
-        "url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
-        "title": "California investigates Nvidia over whether chip exports ended up in China",
-        "band": "related"
-      }
-    },
-    {
-      "title": "美국무 \"반도체 中 유입 책임소재 규명해야…재발방지 중요\"",
-      "url": "https://www.yna.co.kr/view/AKR20261203001900071",
-      "source": "연합뉴스",
-      "category": "politics",
-      "published_iso": "2026-12-03T01:33:13+09:00",
-      "excerpt": "마코 루비오 미 국무장관이 2일(현지시간) 엔비디아의 수출통제 대상 AI 반도체가 중국에 유입된 데 대해 책임 소재를 규명하고 재발을 막아야 한다고 밝혔다.",
-      "og_image": "https://img2.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203001900071_01_i_P4.jpg"
-    },
-    {
-      "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
-      "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
-      "source": "The Register",
-      "category": "politics",
-      "published_iso": "2026-11-30T19:58:00Z",
-      "excerpt": "Nvidia will require non-US neocloud customers to run GPU inventory monitoring and is bolstering export-compliance oversight amid scrutiny of AI chips diverted to China.",
-      "og_image": "https://image.theregister.com/5309407.jpg?imageId=5309407&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "history_match": {
-        "score": 0.248,
-        "date": "2026-11-16",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-        "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-        "band": "related"
-      }
-    },
-    {
-      "title": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
-      "url": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
-      "source": "ChinaTalk",
-      "category": "politics",
-      "published_iso": "2026-12-02T10:50:26Z",
-      "excerpt": "Anthropic bars Claude access from China; ChinaTalk reports on account brokers paying Indonesian villagers to open Claude accounts resold to Chinese users, showing how AI access restrictions are evaded.",
-      "og_image": "https://substackcdn.com/image/fetch/$s_!z0E7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72eca367-0470-4792-b4f1-3583b90f9744_720x400.png",
-      "history_match": {
-        "score": 0.16,
-        "date": "2026-11-11",
-        "url": "https://www.yna.co.kr/view/AKR20261110142600530",
-        "title": "개보위, 앤트로픽 '클로드' 개인정보 유출 사고 정식 조사 착수",
+        "score": 0.17,
+        "date": "2026-11-29",
+        "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+        "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
         "band": "related"
       }
     },
     {
       "title": "Third Circuit skips redo of landmark AI copyright case",
-      "url": "https://courthousenews.com/third-circuit-skips-redo-of-landmark-ai-copyright-case/",
+      "url": "https://www.courthousenews.com/third-circuit-skips-redo-of-landmark-ai-copyright-case/",
       "source": "Courthouse News Service",
       "category": "politics",
-      "published_iso": "2026-12-02T18:02:05Z",
-      "excerpt": "The Third Circuit denied Ross Intelligence's petition for rehearing after a panel rejected its claim that training AI on Thomson Reuters' Westlaw headnotes was fair use, leaving the ruling in place.",
-      "og_image": null
+      "published_iso": "2026-12-02T10:02:05-05:00",
+      "excerpt": "The Third Circuit denied Ross Intelligence's petition for rehearing in Thomson Reuters v. Ross, leaving in place the panel ruling that copying Westlaw headnotes to train an AI tool was not fair use — a path toward the Supreme Court.",
+      "og_image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2025/10/artificial-intelligence-chip-circuit-illustration.jpg/w=877,h=731,fit=scale-down"
     },
     {
-      "title": "Character.ai Announces Successful Completion of Section 363 Sales Auction",
-      "url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
-      "source": "Character.AI (company blog)",
+      "title": "Amazon's suit against Perplexity over iPhone AI shopping assistant continues",
+      "url": "https://www.courthousenews.com/amazons-suit-against-perplexity-over-iphone-ai-shopping-assistant-continues/",
+      "source": "Courthouse News Service",
       "category": "politics",
-      "published_iso": "2026-12-02T20:01:00Z",
-      "excerpt": "Character.AI said Smirks and Pangs Acquisition LLC was selected as the successful bidder in its bankruptcy Section 363 auction for the platform, brand and app, after state AGs objected to selling user chat data. (Primary notice; off-list because no allowed outlet had a readable item.)",
-      "og_image": "https://storage.ghost.io/c/ad/34/ad34888f-5b63-4d5f-a358-18cf16489b83/content/images/size/w1200/2026/12/oct-blog-header.jpg",
+      "published_iso": "2026-11-30T22:07:25-05:00",
+      "excerpt": "A federal judge dismissed Amazon's claims over Perplexity's Comet desktop browser but allowed the case to proceed over Perplexity's iPhone AI shopping agent — an early ruling on liability for agentic AI acting on users' behalf.",
+      "og_image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down"
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge",
+      "category": "politics",
+      "published_iso": "2026-12-03T20:22:46+00:00",
+      "excerpt": "Advocates filed a complaint with the UN business and human rights mechanism alleging OpenAI's data-center emissions could equal a medium-size country's by 2030, aiming to bolster climate litigation against AI companies.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "MEPs back separate AI rules for medical devices",
+      "url": "https://www.rapporteur.com/news/meps-back-separate-ai-rules-for-medical-devices/",
+      "source": "Rapporteur (Euractiv)",
+      "category": "politics",
+      "published_iso": "2026-12-03T12:03:30+00:00",
+      "excerpt": "A European Parliament committee voted to carve AI-enabled medical devices out into separate rules from the AI Act's high-risk regime; doctors and consumer groups raised safety concerns after the vote. (Body behind Cloudflare; time from RSS pubDate.)",
+      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/20260323_EP-201961A_AR2_0387-MED-1-1183x788.jpg",
       "history_match": {
-        "score": 0.272,
-        "date": "2026-11-25",
-        "url": "https://ctnewsjunkie.com/2026/11/24/character-ai-auction-ct-challenge/",
-        "title": "Character.AI Auction Of User Chats Faces CT Challenge",
+        "score": 0.162,
+        "date": "2026-11-05",
+        "url": "https://www.bbc.co.uk/news/articles/c8x23zqxwdlro",
+        "title": "EU rules on Artificial Intelligence devices will apply in NI",
         "band": "related"
       }
     },
     {
-      "title": "Menendez, Chu, Landsman Introduce Patients Before Algorithms Act",
-      "url": "https://menendez.house.gov/media/press-releases/menendez-chu-landsman-introduce-legislation-to-require-human-review-of-ai-health-insurance-denials",
-      "source": "Office of Rep. Rob Menendez (house.gov)",
+      "title": "Parliament on collision course with Council over AI chip plant",
+      "url": "https://www.rapporteur.com/news/parliament-on-collision-course-with-council-over-ai-chip-plant/",
+      "source": "Rapporteur (Euractiv)",
       "category": "politics",
-      "published_iso": "2026-12-02T17:00:00Z",
-      "excerpt": "Reps. Menendez, Chu and Landsman introduced the Patients Before Algorithms Act, requiring licensed clinician review of AI-assisted insurance denials, banning algorithms as the sole basis for denial, mandating notice when AI reviews a claim, and ordering a GAO study.",
-      "og_image": "/themes/menendez/images/sharelogo.jpg"
+      "published_iso": "2026-12-03T14:27:42+00:00",
+      "excerpt": "Germany backs a €20–40bn EU AI chip plant, but member states stripped it of priority status, setting Parliament against the Council in Chips Act 2 negotiations. (Body behind Cloudflare; time from RSS pubDate.)",
+      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2247048537.jpg"
     },
     {
-      "title": "British AI to strengthen defence and cut government costs",
-      "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
-      "source": "GOV.UK (DSIT)",
+      "title": "Europe launches push for 'world model' AI lab",
+      "url": "https://www.rapporteur.com/news/europe-launches-push-for-world-model-ai-lab/",
+      "source": "Rapporteur (Euractiv)",
       "category": "politics",
-      "published_iso": "2026-12-02T00:01:00Z",
-      "excerpt": "AI minister Kanishka Narayan awarded the first two contracts (Arondite for MoD frontline AI, Doubleword for efficient government AI compute) under the £180m Sovereign AI R&D Procurement Programme.",
-      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+      "published_iso": "2026-12-03T11:55:08+00:00",
+      "excerpt": "A non-profit European 'world model' AI lab backed by seven countries launches with €800 million in private backing — a sovereign-AI initiative. (Body behind Cloudflare; time from RSS pubDate.)",
+      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2307839962-1182x788.jpg"
     },
     {
-      "title": "Call for evidence launched into online image abuse",
-      "url": "https://www.gov.uk/government/news/call-for-evidence-launched-into-online-image-abuse",
-      "source": "GOV.UK",
+      "title": "유명 주간지에 자기 얼굴 합성·유포한 입후보 예정자 벌금형",
+      "url": "https://www.yna.co.kr/view/AKR20261203048600057",
+      "source": "연합뉴스",
       "category": "politics",
-      "published_iso": "2026-12-02T00:30:07Z",
-      "excerpt": "The UK government opened a call for evidence on emerging online image-based abuse, including images altered by AI, to decide whether further legal protection for women and girls is needed.",
-      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+      "published_iso": "2026-12-03T09:33:32+09:00",
+      "excerpt": "울산지법은 6·3 지방선거를 앞두고 AI 딥페이크로 자신이 해외 시사주간지 표지 인물로 선정된 것처럼 꾸민 영상을 'AI 제작' 표시 없이 유포한 입후보 예정자에게 공직선거법 위반으로 벌금 200만원을 선고했다. 딥페이크 허위사실 공표 가중처벌 첫 고발 사례의 판결.",
+      "og_image": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg"
     },
     {
-      "title": "Congress passed a giant infrastructure bill",
-      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-      "source": "The Verge",
+      "title": "'경남지사 선거 딥페이크 의혹' 10명 공직선거법 위반 혐의 기소",
+      "url": "https://www.yna.co.kr/view/AKR20261202080100052",
+      "source": "연합뉴스",
       "category": "politics",
-      "published_iso": "2026-12-01T22:59:01Z",
-      "excerpt": "Congress passed the bipartisan BAAJA permitting bill, sending it to the president; The Verge says easier energy-project approvals could be a boon for AI data center developers.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&strip=all&crop=0%2C10.852336924521%2C100%2C78.295326150957&w=1200"
+      "published_iso": "2026-12-02T11:17:44+09:00",
+      "excerpt": "창원지방공소청이 6·3 지방선거 박완수 경남지사 후보 캠프 '딥페이크 영상·관권선거 의혹'으로 송치된 12명 중 10명을 공직선거법 위반 혐의로 기소했다(전·현직 공무원 4명 포함, 유사기관 설치 혐의는 불기소). 11-28 송치 보도의 후속 — 기소는 새 결정.",
+      "og_image": "https://img2.yna.co.kr/photo/yna/YH/2026/06/09/PYH2026060911370005200_P4.jpg",
+      "history_match": {
+        "score": 0.488,
+        "date": "2026-11-28",
+        "url": "https://www.yna.co.kr/view/AKR20261127026700052",
+        "title": "'경남지사 선거 딥페이크 의혹' 12명 송치…박완수 지사 불송치",
+        "band": "likely-repeat"
+      }
     },
     {
-      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
-      "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-      "source": "The Register",
+      "title": "내년 과기정통부 예산 29.7조 확정…'AI 대전환' 확대 초점",
+      "url": "https://www.yna.co.kr/view/AKR20261203060800017",
+      "source": "연합뉴스",
       "category": "politics",
-      "published_iso": "2026-12-01T17:23:00Z",
-      "excerpt": "Canada confirmed a breach of an import/export permit system for firearms and military goods that it attributes to an attacker using an AI tool, joining the UK and European Commission in disclosing AI-enabled intrusions.",
-      "og_image": "https://image.theregister.com/256977.jpg?imageId=256977&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+      "published_iso": "2026-12-03T11:01:59+09:00",
+      "excerpt": "국회 본회의 의결로 2027년 과기정통부 예산이 정부안보다 815억원 늘어난 29조7천290억원으로 확정됐다. AI에 9.4조원이 배정되는 등 GPU 확보·독자 AI 모델·AI 인프라 등 'AI 대전환' 항목이 최종 수치로 확정.",
+      "og_image": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg"
+    },
+    {
+      "title": "차단해도 되살아나는 불법사이트…AI '디지털 지문'으로 추적",
+      "url": "https://www.etnews.com/20261202000340",
+      "source": "전자신문",
+      "category": "politics",
+      "published_iso": "2026-12-02T14:35:48+09:00",
+      "excerpt": "과기정통부·성평등가족부·경찰청·사감위·방미심위가 IITP와 함께 AI 기반 불법사이트 추적 기술 개발에 착수한다. 사이트별 '디지털 지문'으로 변종 사이트와 운영자 수익원을 추적해 범부처 통합 대응으로 전환.",
+      "og_image": "https://img.etnews.com/news/article/2026/05/11/ams.V01.photo.ETN.P.20260511.P12026051111364862448454563_P1.jpg"
+    },
+    {
+      "title": "U.S. overhauls electricity tariff rules, making bitcoin miners and AI data centres bear full grid costs",
+      "url": "https://www.digitaltoday.co.kr/en/view/134599/us-overhauls-electricity-tariffs-bitcoin-miners-ai-data-centres-to-bear-full-grid-costs",
+      "source": "Digital Today",
+      "category": "politics",
+      "published_iso": "2026-12-03T13:40:47+09:00",
+      "excerpt": "Congress passed the BAAJA permitting/energy bill requiring AI data centres and bitcoin miners to pay directly for the grid and related infrastructure built to serve them, so the costs aren't shifted to households.",
+      "og_image": "https://cdn.digitaltoday.co.kr/news/photo/202612/720312_667502_1820.jpg",
+      "history_match": {
+        "score": 0.243,
+        "date": "2026-11-10",
+        "url": "https://www.rapporteur.com/news/norway-suspends-electricity-grid-access-for-new-data-centres/",
+        "title": "Norway suspends electricity grid access for new data centres",
+        "band": "related"
+      }
+    },
+    {
+      "title": "MOI reports hundreds of election-related offenses during local polls",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/04/2003868859",
+      "source": "Taipei Times",
+      "category": "politics",
+      "published_iso": "2026-12-04T00:00:00+08:00",
+      "excerpt": "Taiwan's Interior Ministry post-election report: the CIB received 21 forensic requests on suspected deepfake videos (13 tied to election-law violations), and the ministry will explore a formal takedown mechanism modeled on deepfake procedures — a new official count.",
+      "og_image": "https://img.taipeitimes.com/images/2026/12/04/P02-261204-016.jpg",
+      "history_match": {
+        "score": 0.231,
+        "date": "2026-11-21",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/21/2003868133",
+        "title": "2026 Elections: Taiwan tells Meta of China accounts to influence polls",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Deepfake account linked to foreign IP: police",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/04/2003868860",
+      "source": "Taipei Times",
+      "category": "politics",
+      "published_iso": "2026-12-04T00:00:00+08:00",
+      "excerpt": "Taiwanese police linked a prolific anonymous account spreading deepfake insinuations about DPP Taipei mayoral candidate Puma Shen to foreign-based IP addresses, officials said after a Cabinet meeting.",
+      "og_image": "https://img.taipeitimes.com/images/2026/12/04/P02-261204-001.jpg",
+      "history_match": {
+        "score": 0.227,
+        "date": "2026-11-22",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/21/2003868134",
+        "title": "2026 Elections: Man indicted over fake video of Puma Shen",
+        "band": "related"
+      }
     },
     {
       "title": "Canada warns some public websites may go offline after AI cyber threats",
       "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
       "source": "BBC News",
       "category": "politics",
-      "published_iso": "2026-12-01T12:18:15Z",
-      "excerpt": "Ottawa said nearly 125,000 files were breached from one of its web systems and took precautions as PM Carney warned of AI-enabled cyber threats.",
+      "published_iso": "2026-12-01T12:18:15.426Z",
+      "excerpt": "Ottawa says nearly 125,000 files were breached from one of its web-based systems and warns some public websites may be taken offline as a precaution against AI-enabled cyber threats.",
       "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg"
-    },
-    {
-      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-      "source": "The Decoder",
-      "category": "politics",
-      "published_iso": "2026-12-02T12:42:42Z",
-      "excerpt": "A South Korean user's chat threat to bomb Anthropic HQ was referred to the FBI and led to a Korean police response; the case highlights AI providers' law-enforcement referral practices across borders.",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat-1200x670.png"
-    },
-    {
-      "title": "Google Faces Lawsuit From Parents Over AI in Schools",
-      "url": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12",
-      "source": "Education Week (AP)",
-      "category": "politics",
-      "published_iso": "2026-12-02T20:48:43Z",
-      "excerpt": "Eight parents filed a class action in the Eastern District of Texas on Dec 1 seeking to remove Gemini from Google's education products or make it off by default with parental consent; nearly 40 lawmakers asked DOJ and FTC to investigate. (Off-list: AP original blocked.)",
-      "og_image": "https://epe.brightspotcdn.com/dims4/default/dc0b47a/2147483647/strip/true/crop/3000x2002+0+0/resize/944x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F62%2F8c%2F8693ff334a7595136e89b8d7e6ae%2Fus-news-chicago-schools-google-ai-tb.jpg",
-      "history_match": {
-        "score": 0.305,
-        "date": "2026-11-15",
-        "url": "https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/",
-        "title": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
-        "band": "related"
-      }
-    },
-    {
-      "title": "UK DCF report anticipates connectivity needs for AI services",
-      "url": "https://www.telecompaper.com/news/uk-dcf-report-anticipates-connectivity-needs-for-ai-services--1590679",
-      "source": "Telecompaper",
-      "category": "politics",
-      "published_iso": "2026-12-02T14:11:00Z",
-      "excerpt": "The Digital Connectivity Forum, an advisory body to the UK government, published a report on the network connectivity AI services will require.",
-      "og_image": "https://ik.imagekit.io/tp/20260818-agent-ai.png?updatedAt=1787039211103"
     }
   ],
   "dedup": {
     "dropped": 2,
-    "kept": 22,
+    "kept": 20,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 10,
-    "same_story_pairs": [
-      [
-        "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-        "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
-        0.315
-      ]
-    ]
+    "review": 8,
+    "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-03",
-      "title": "Inside the Secretive World of Campaign Ads Funded by AI Super PACs",
-      "url": "https://www.bellingcat.com/news/2026/11/02/ai-super-pacs-political-advertising/"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Berlin unveils blueprint to catch up on AI",
-      "url": "https://www.politico.eu/article/berlin-unveil-blueprint-catch-up-ai-artificial-intelligence/"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "India floats AI plan under which 'The model travels to the data, rather than the data travelling to the model'",
-      "url": "https://www.theregister.com/public-sector/2026/11/02/india-floats-ai-plan-under-which-the-model-travels-to-the-data-rather-than-the-data-travelling-to-the-model/5306872"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "The New York Times sues Brave web browser for AI scraping and bypassing paywalls",
-      "url": "https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Hundreds of Mundane AI Apps Are Hiding Sexually Abusive Deepfake Features",
-      "url": "https://www.wired.com/story/hundreds-of-mundane-ai-apps-are-hiding-abusive-deepfake-features/"
-    },
     {
       "date": "2026-11-04",
       "title": "업스테이지 '솔라 프로 4' 범정부 AI 공통기반 탑재…행정망 국산 AI 활용",
@@ -1041,6 +976,31 @@
       "date": "2026-12-02",
       "title": "Virkkunen warns against facial recognition on smart glasses",
       "url": "https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Consultation on draft guidelines: AI systems generating non-consensual intimate material and CSAM (AI Act prohibited practices)",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Menendez, Chu, Landsman Introduce Patients Before Algorithms Act",
+      "url": "https://menendez.house.gov/media/press-releases/menendez-chu-landsman-introduce-legislation-to-require-human-review-of-ai-health-insurance-denials"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "DOJ sends subpoenas to Nvidia for help in chip smuggling probes",
+      "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Google Faces Lawsuit From Parents Over AI in Schools",
+      "url": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "British AI to strengthen defence and cut government costs",
+      "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs"
     }
   ]
 }

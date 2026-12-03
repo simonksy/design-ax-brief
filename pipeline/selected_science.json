@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "science",
   "items": [
     {
-      "title": "Generative AI can predict how millions of cells are arranged within tissue",
-      "url": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html",
-      "source": "Phys.org (EPFL)",
-      "published_iso": "2026-12-02T16:30:04-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-unlock-the-secr.jpg",
-      "excerpt": "EPFL's LUNA diffusion model (Nature Methods) learns spatial priors from spatial-transcriptomics data to place dissociated single cells back into tissue; on 1.2M-cell mouse brain slices it reproduced anatomy and placed unseen cell types, and in a Parkinson's mouse model flagged regions later confirmed to carry more abnormal alpha-synuclein.",
-      "tool": "Science",
-      "accent": "#0070f3",
-      "motif": "sphere",
-      "rationale": "Freshest item (12-02), peer-reviewed Nature Methods method with concrete scale (1.2M cells) and a validated Parkinson's-model finding."
-    },
-    {
-      "title": "An AI-driven robotic system for two-dimensional hetero-assemblies",
-      "url": "https://www.nature.com/articles/s44460-026-00144-x",
-      "source": "Nature Sensors",
-      "published_iso": "2026-12-01T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44460-026-00144-x/MediaObjects/44460_2026_144_Fig1_HTML.png",
-      "excerpt": "An intelligent automation system fabricates van der Waals stacks of 2D materials and keeps improving its own performance through reinforcement learning — a self-driving-lab result for quantum heterostructure assembly (also reported by Chinese media as 'AI-made' quantum heterostructures).",
-      "tool": "Science",
-      "accent": "#7928ca",
-      "motif": "sphere",
-      "rationale": "Primary paper: self-improving (RL) robotic lab for 2D-material van der Waals stacking - materials/physics spread away from the biology picks."
-    },
-    {
-      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-      "source": "ScienceDaily (Princeton)",
-      "published_iso": "2026-11-30T19:06:49-05:00",
-      "og_image": null,
-      "excerpt": "Princeton researchers grew tens of thousands of neurons through a flexible 3D electrode mesh, creating a living-neuron computing device that learned to distinguish patterns of electrical signals (Nature Electronics).",
-      "tool": "Science",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "rationale": "Biocomputing hardware result (Nature Electronics) - distinct from the 12-01 digital fruit-fly brain card; brief explicitly clears it. No og_image, ax-media must source one."
-    },
-    {
-      "title": "How the physics of slope failure helps AI forecast instability at new sites",
-      "url": "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html",
-      "source": "Phys.org (University of Melbourne)",
-      "published_iso": "2026-12-02T08:20:02-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-physics-of-slo.jpg",
-      "excerpt": "University of Melbourne's DiffX-P3 generative framework combines slope-failure physics with learned landslide patterns to produce probabilistic forecasts from early ground-movement radar and satellite data; it predicted accelerating movement at four held-out sites including Xinmo, China (ISPRS J. Photogrammetry & Remote Sensing).",
-      "tool": "Science",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "rationale": "Fresh (12-02) physics-informed generative model for landslide forecasting validated on four unseen sites - adds an earth-science/hazard card."
-    },
-    {
-      "title": "Machine learning finds a bridge between repeating and one-off fast radio bursts",
-      "url": "https://www.eurekalert.org/news-releases/1153789",
-      "source": "EurekAlert! (Science China Press)",
-      "published_iso": "2026-11-30T00:00:00Z",
-      "og_image": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d7487033-609a-464e-892a-5e215c09df0e/Rendition/low-res/Content/Public",
-      "excerpt": "Unsupervised UMAP + HDBSCAN on 4,527 sub-bursts from the second CHIME/FRB catalog put ~94% of known repeater bursts in a 'repeater-like' cluster but ~6% among one-off-like bursts, suggesting distance and limited observing time partly explain the apparent split (Science China Physics, Mechanics & Astronomy).",
+      "title": "A new way to explore the genetic switches behind development",
+      "url": "https://phys.org/news/2026-12-explore-genetic.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-03T14:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/a-new-way-to-explore-t.jpg",
+      "excerpt": "HHMI/University of Washington/Dartmouth STEAM AI model predicts enhancer activity across 241 mammal genomes and 32 developing cell groups, producing 7,700+ maps and finding human enhancers without obvious mouse counterparts.",
       "tool": "Science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "rationale": "Replacement for CellGemma (safety-classifier swap): peer-reviewed astrophysics result applying unsupervised ML to 4,527 CHIME/FRB sub-bursts - adds astronomy to the spread and a new outlet (EurekAlert)."
+      "rationale": "Freshest item (12-03): cross-species AI model mapping developmental enhancers in 241 mammal genomes with concrete scale (7,700+ maps); comparative genomics, no safety-sensitive content."
+    },
+    {
+      "title": "Why people in an experiment followed flawed robots into mortal danger",
+      "url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
+      "source": "Tech Xplore",
+      "published_iso": "2026-12-02T17:40:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/why-people-in-an-exper.jpg",
+      "excerpt": "UC Merced VR study (~300 participants): 59% followed an AI robot toward danger after seeing it err twice, 69% for a humanoid vs 49% non-humanoid; liking predicted compliance more than perceived intelligence (Computers in Human Behavior: Artificial Humans).",
+      "tool": "Science",
+      "accent": "#0070f3",
+      "motif": "sphere",
+      "rationale": "Peer-reviewed human-AI trust experiment with striking numbers (59%/69% vs 49%) - psychology spread with a clear takeaway for anyone designing embodied AI."
+    },
+    {
+      "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy (STED-FM)",
+      "url": "https://www.nature.com/articles/s41592-026-03358-6",
+      "source": "Nature Methods",
+      "published_iso": "2026-12-02T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03358-6/MediaObjects/41592_2026_3358_Fig1_HTML.png",
+      "excerpt": "Université Laval-led STED-FM, trained on ~1 million STED super-resolution images, yields transferable representations for quantitative image analysis and downstream microscopy tasks (Nature Methods).",
+      "tool": "Science",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "rationale": "Primary Nature Methods paper: a foundation model for super-resolution microscopy imaging (~1M images) - a research-tool release rather than a single finding."
+    },
+    {
+      "title": "Researchers used AI phone calls to test whether male voices are more politically persuasive, with surprising results",
+      "url": "https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/",
+      "source": "PsyPost",
+      "published_iso": "2026-12-01T11:00:36Z",
+      "og_image": "https://www.psypost.org/wp-content/uploads/2026/04/artificial-intelligence-ai-chip.jpg",
+      "excerpt": "BYU-led PNAS experiment: 4,300 US adults debated by phone with AI callers using 14 male- or female-sounding voices; male and female prosodic cues were equally persuasive.",
+      "tool": "Science",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "rationale": "Large PNAS experiment (4,300 adults) using AI voice callers as a research instrument - a social-science method story with a counter-intuitive result."
+    },
+    {
+      "title": "Simulated skies and real telescope data help AI pick out distant quasars",
+      "url": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-01T18:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2023/galaxy.jpg",
+      "excerpt": "University of São Paulo classifier pre-trained on ~1.5M DESI-derived simulated sources and fine-tuned on real J-PAS data reaches F1 0.68 for high-redshift quasars vs 0.40 sim-only (The Astrophysical Journal).",
+      "tool": "Science",
+      "accent": "#7928ca",
+      "motif": "sphere",
+      "rationale": "Astronomy pick with a measurable gain (F1 0.40 -> 0.68) from sim-to-real fine-tuning; rounds out the category spread. og_image is a generic 2023 stock galaxy - ax-media should source an in-article image."
     }
   ],
   "dedup": {
     "checks": {
-      "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html": {
+      "https://phys.org/news/2026-12-explore-genetic.html": {
         "verdict": "new",
-        "nearest": "https://medicalxpress.com/news/2026-11-generative-ai-gaps-brain-wiring.html",
+        "nearest": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s44460-026-00144-x": {
+      "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html": {
         "verdict": "new",
-        "nearest": "https://techxplore.com/news/2026-11-robot-platform-combines-ai-rapid.html",
+        "nearest": "https://phys.org/news/2026-11-ai-doesnt-deter.html",
         "new_action": ""
       },
-      "https://www.sciencedaily.com/releases/2026/11/261128193125.htm": {
+      "https://www.nature.com/articles/s41592-026-03358-6": {
         "verdict": "new",
-        "nearest": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/",
+        "nearest": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html": {
+      "https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-physics-ai-reconstructs-fluid-sparse.html",
+        "nearest": "https://news.cornell.edu/stories/2026/11/chatbots-can-quash-emerging-conspiracy-theories",
         "new_action": ""
       },
-      "https://www.eurekalert.org/news-releases/1153789": {
+      "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-artificial-intelligence-tools-astrophysical.html",
+        "nearest": "https://www.eurekalert.org/news-releases/1153789",
         "new_action": ""
       }
     },
-    "note": "REPLACEMENT 2026-12-03: removed #7 DeepMind CellGemma (tumor-antigen / CAR T screening content trips the translation-step safety classifier; standing rule = swap, never reword) and replaced it with #10 EurekAlert FRB clustering (no history_match; no FRB story in the 30-day digest; nearest is the 11-09 phys.org AI-for-astrophysics-tools card, a different story). Replacement chosen over #9 quasars because that would make 3 Phys.org cards. Avoided all protein/genome/cell/immunology items (#2, #3, #5, #6). Earlier drops unchanged: #11 SciAm dwarf-planet candidate = same running story as Nature 11-22 d41586-026-03790-w (no new action). Outlets now: Phys.org 2, Nature 1, ScienceDaily 1, EurekAlert 1 (4 distinct). Cross-section: orchestrator should exact-grep https://www.eurekalert.org/news-releases/1153789 and 'fast radio burst'/'CHIME' in published_urls.json/archive.json (this agent is Read/Write only)."
+    "note": "Dropped as duplicates: #8 SciAm 'Amateur astronomers and AI spot a potential dwarf planet' = same running story as Nature 11-22 d41586-026-03790-w (amateur astronomers using LLMs to hunt planets), no new action - same call as 12-03; #18 Singularity Hub 'gave AI a stroke' = same study as techxplore 11-20 brain-afflict-llms-injuries card. Excluded per brief: #1 PEINT, #16 CodonFM, #17 CellGemma (safety classifier), #9 Live Science Anthropic encryption explainer (commentary on 12-01/12-02 cards). Deprioritized: #2 Nature composite regulatory elements (overlaps #4 enhancer/gene-regulation topic; one gene-regulation card is enough), #6 vessel-on-chip (would make 3 Phys.org), #11 review, #12/#13 quantum (related history, Pasqal QML deprioritized type), #14 APS synopsis, #15 동아사이언스 beer (lighter), #19 theory with no data. Outlets: Phys.org 2, Tech Xplore 1, Nature Methods 1, PsyPost 1 (4 distinct). Cross-section: this agent is Read/Write only and could not exact-grep published_urls.json; orchestrator should grep the 5 URLs plus 'STEAM enhancer', 'STED-FM', 'UC Merced robot', 'BYU PNAS voice', 'J-PAS quasar'. #10 (AI voice persuasion) touches politics axis 2 - ensure politics did not also pick it."
   }
 }

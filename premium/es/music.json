@@ -12806,6 +12806,131 @@
           "x": "La Comisión aún no ha publicado un borrador de ley, pero su programa de trabajo incluye un paquete legislativo relacionado con los derechos de autor en el segundo trimestre de 2027. En Alemania, la entidad de gestión GEMA ya ganó un caso de derechos de autor contra el generador de música con AI Suno en el Tribunal Regional de Múnich."
         }
       ]
+    },
+    "music/prs-koda-suno-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+        },
+        {
+          "t": "p",
+          "x": "La sociedad de gestión de derechos de compositores de UK, PRS, ha anunciado que se une a su homóloga danesa Koda en su demanda por infracción de derechos de autor contra Suno ante los tribunales de Dinamarca."
+        },
+        {
+          "t": "p",
+          "x": "Las dos organizaciones afirman que colaborar \"reforzará las pruebas\" contra Suno. Esas pruebas incluyen ahora pistas generadas en la plataforma de AI que copian canciones escritas por miembros de PRS, como 'Take On Me' de A-ha, 'Fix You' de Coldplay, 'Wonderwall' de Oasis y 'Last Christmas' de Wham!"
+        },
+        {
+          "t": "p",
+          "x": "El CEO de PRS, Ben McOwen Wilson, afirma que \"el producto parasitario de Suno ha generado miles de millones de dólares en valor a partir de una tecnología que depende por completo de las obras de creadores humanos\". El responsable de Koda, Gorm Arildsen, añade: \"no se puede llegar a un mercado de AI que funcione saqueando con cinismo\"."
+        },
+        {
+          "t": "p",
+          "x": "Koda demandó por primera vez a Suno el año pasado por el entrenamiento, por ofrecer su modelo en Europa y por generar pistas imitadoras. Suno también ha sido demandada por GEMA en Alemania y SOCAN en Canadá; el caso de GEMA ya ha llegado a juicio y, por ahora, la sociedad va ganando."
+        }
+      ]
+    },
+    "music/giglab-venue-booking": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Gig Lab, plataforma de música en vivo con sede en Sunderland, ha obtenido financiación de Innovate UK para desarrollar herramientas AI-assisted para promotores independientes y salas de música. Junto a Northumbria University y el socio tecnológico Sauce, la empresa llevará a cabo en 2027 un programa de desarrollo y pruebas de 12 meses para explorar cómo la inteligencia artificial puede ayudar a las salas a tomar decisiones de programación mejor informadas, reducir el riesgo financiero y ampliar el circuito de giras de UK."
+        },
+        {
+          "t": "p",
+          "x": "Según el informe anual 2025 de Music Venue Trust, las salas de base de UK operaron con márgenes de beneficio medios de solo el 2.5%, y más de la mitad no logró obtener beneficios. La tecnología propuesta por Gig Lab busca reducir parte de esa incertidumbre mediante un emparejamiento inteligente entre artistas y salas y herramientas integradas de gestión de eventos."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+        },
+        {
+          "t": "p",
+          "x": "Un algoritmo entrenado sobre todo con ventas históricas de entradas, cifras de streaming y comportamiento del público podría favorecer sin querer a artistas consolidados, géneros conocidos y mercados probados. Es alentador que Gig Lab ponga el acento en una inteligencia artificial dirigida por personas y presente la tecnología como complemento de la experiencia del sector, no como sustituto."
+        },
+        {
+          "t": "p",
+          "x": "Los mejores programadores siempre han sabido algo que los datos por sí solos no pueden decirnos: a veces, un artista merece una sala antes de poder llenarla."
+        }
+      ]
+    },
+    "music/djay-tracksense-pro6": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "djay Pro 6 de Algoriddim añade una serie de nuevas funciones AI-powered. TrackSense analiza todas tus canciones, ya estén guardadas en local o se reproduzcan en streaming desde Apple Music o Spotify, y puede identificar frases musicales concretas, estrofas, estribillos, drops y más. Todo este análisis se ejecuta en local, no en la nube."
+        },
+        {
+          "t": "p",
+          "x": "Magic Cue Points identifica automáticamente los momentos clave de una pista y coloca los puntos de cue por ti. Las estructuras de las canciones ahora se muestran con códigos de color en la forma de onda. Live Edits y Track Slice permiten crear nuevos arreglos y remezclas sobre la marcha, y Pre-Triggering permite decidir de antemano qué sección de la canción viene después."
+        },
+        {
+          "t": "p",
+          "x": "Phrase Sync permite alinear frases musicales concretas y sincronizar transiciones automáticas en torno a ellas. Automix se ha reconstruido con TrackSense; Automix 2.0 puede incluso tomar el control por completo, eligiendo y mezclando la siguiente tanda de canciones."
+        },
+        {
+          "t": "p",
+          "x": "djay Pro 6 está disponible para macOS y Windows en una versión gratuita y limitada y como suscripción Pro por $6.99 al mes o $49.99 al año."
+        }
+      ]
+    },
+    "music/taylor-swift-ai-guardrails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "Taylor Swift ha expresado su inquietud ante la música hecha con AI y ha calificado la tecnología de \"rara\" en una inusual entrevista de portada con The Hollywood Reporter, realizada por la actriz Julia Roberts."
+        },
+        {
+          "t": "p",
+          "x": "\"Haré lo que sea necesario para evitar que la AI u otras personas reutilicen mi música\", dijo Swift. \"Ya sea una foto falsa de mi boda o una canción extraña generada a partir de mi música, todo es raro. Creo que la experiencia humana siempre prevalecerá, pero aun así necesitamos límites y filtros\"."
+        },
+        {
+          "t": "p",
+          "x": "La propia Swift ha sido víctima de deepfakes de AI y ha solicitado el registro de marca de su voz y su imagen. Su sello, Universal Music Group, mantiene un litigio por derechos de autor contra Suno, mientras cierra acuerdos de licencias de AI con Spotify, Udio, KLAY y ElevenLabs que permiten a cada artista decidir si participa."
+        }
+      ]
+    },
+    "music/udio-sony-log-sample-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+          "cap": "Credit: Robert Way/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Udio ha recibido la orden de entregar a Sony Music una muestra de sus “registros de prompts y resultados” antes del 18 de diciembre. El plazo lo fijó la jueza Jeannette A. Vargas, del Tribunal de Distrito de Estados Unidos (US) para el Distrito Sur de Nueva York, en una orden registrada en el expediente el martes (1 de diciembre)."
+        },
+        {
+          "t": "p",
+          "x": "Los registros recogen los prompts que los usuarios han escrito en el generador de música con AI de Udio y las pistas que produjo en respuesta. La orden llega tras una carta conjunta que Sony y Udio presentaron el 18 de noviembre para pedir al tribunal que aplazara el plazo, fijado para el 20 de noviembre."
+        },
+        {
+          "t": "p",
+          "x": "“Como las partes informaron previamente al Tribunal, han contratado conjuntamente a un estadístico neutral para que les ayude a obtener una muestra representativa de los registros de prompts y resultados de Udio para su entrega”, señala la carta. No indica qué tamaño tendrá la muestra."
+        },
+        {
+          "t": "p",
+          "x": "Sony Music Entertainment y sus sellos Arista Music y Arista Records acusan a Udio de copiar sus grabaciones sin permiso para entrenar sus modelos de AI; Udio sostiene que el entrenamiento es “uso legítimo” (fair use). El caso original abarca 333 grabaciones y una segunda demanda de Sony reclama 30,117."
+        },
+        {
+          "t": "p",
+          "x": "El juez Hellerstein, que supervisaba el caso original desde 2024, murió el 28 de octubre a los 92 años. Sony es la única gran discográfica que sigue demandando a Udio."
+        }
+      ]
     }
   }
 }

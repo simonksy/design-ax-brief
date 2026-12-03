@@ -1,7 +1,33 @@
-{"date":"2026-12-03","section":"design","media":[
-{"id":"arkio-3-browser-vr","type":"image","src":"pipeline/media/arkio-3-browser-vr.jpg"},
-{"id":"fusion-assistant-nov26","type":"image","src":"pipeline/media/fusion-assistant-nov26.jpg"},
-{"id":"graswald-textur1-flux","type":"image","src":"pipeline/media/graswald-textur1-flux.jpg"},
-{"id":"meta-ai-label-penalty","type":"image","src":"pipeline/media/meta-ai-label-penalty.jpg"},
-{"id":"aircad-browser-cad-agent","type":"image","src":"pipeline/media/aircad-browser-cad-agent.jpg"}
-]}
+{
+  "date": "2026-12-04",
+  "section": "design",
+  "media": [
+    {
+      "id": "figma-chatgpt-canvas",
+      "type": "video",
+      "src": "pipeline/media/figma-chatgpt-canvas.mp4",
+      "poster": "pipeline/media/figma-chatgpt-canvas.jpg"
+    },
+    {
+      "id": "penpot-220-mcp-oauth",
+      "type": "image",
+      "src": "pipeline/media/penpot-220-mcp-oauth.jpg"
+    },
+    {
+      "id": "vercel-aisdk-71-steering",
+      "type": "image",
+      "src": "pipeline/media/vercel-aisdk-71-steering.jpg"
+    },
+    {
+      "id": "automattic-miles-wordpress",
+      "type": "image",
+      "src": "pipeline/media/automattic-miles-wordpress.jpg"
+    },
+    {
+      "id": "mistral-crashtral-physics",
+      "type": "video",
+      "src": "pipeline/media/mistral-crashtral-physics.mp4",
+      "poster": "pipeline/media/mistral-crashtral-physics.jpg"
+    }
+  ]
+}

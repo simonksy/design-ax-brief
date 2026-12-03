@@ -1,169 +1,223 @@
 {
- "section": "movies",
- "now_iso": "2026-12-02T22:00:59Z",
- "window_hours": 336,
- "items": [
-  {
-   "title": "British Actors Union Equity Votes Yes On New Deal With Pact",
-   "url": "https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287/",
-   "source": "Deadline",
-   "category": "movies",
-   "published_iso": "2026-12-02T15:26:11+00:00",
-   "excerpt": "98% of Equity's 8,000 film/TV actor members voted to accept the new Pact agreement, effective January 1, 2027 for three years. Pact calls it 'the first UK AI provisions between artists and producers on film and TV productions'; Equity says it puts 'consent and transparency at the heart of AI use in productions.' Also: pay rises of up to 24% on films over GBP 50M and a 72-hour notice rule for self-tapes. Streamer side letters with Netflix, Disney and Apple come next. This is the Equity ballot result the planner was waiting for (formal union ratification).",
-   "og_image": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024"
-  },
-  {
-   "title": "Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
-   "source": "The Hollywood Reporter",
-   "category": "movies",
-   "published_iso": "2026-12-02T15:37:19+00:00",
-   "excerpt": "Profile of AI-short auteur Gossip Goblin (Zack London, 1.5M Instagram followers) ahead of Friday's LA theatrical qualifying run of his first feature 'Gods Don't Give Gifts', backed by Edward Saatchi's Fable Studios, with a wide release in late January. CAUTION: the Academy-eligibility angle is saturated (11-24, 11-30). This is release-week coverage, not box office or a new Academy action.",
-   "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
-  },
-  {
-   "title": "AI Is Now Ubiquitous With Studio Filmmaking",
-   "url": "https://nofilmschool.com/ai-is-ubiquitous",
-   "source": "No Film School",
-   "category": "movies",
-   "published_iso": "2026-12-02T16:30:03+00:00",
-   "excerpt": "No Film School column arguing AI is now everywhere in studio filmmaking: in VFX, green-screen and post workflows, and at the script level, where agencies and studios run drafts through AI to assess them. It uses the 'Cliff Booth' AI eye-line and lip fixes as its example and asks what creators worried about generative theft can actually do. LOW: opinion piece on a saturated angle (Fincher).",
-   "og_image": "https://nofilmschool.com/media-library/image.png?id=64009908&width=1200&height=600&coordinates=0%2C38%2C0%2C38"
-  },
-  {
-   "title": "Inside Warner Bros. Discovery's New AI Captioning System",
-   "url": "https://slator.com/warner-bros-discovery-ai-captioning/",
-   "source": "Slator",
-   "category": "movies",
-   "published_iso": "2026-12-02T12:10:00+00:00",
-   "excerpt": "Warner Bros. Discovery researchers published details of an AI transcription pipeline for TV captioning, covering the approach, evaluation results and limits. This is a studio-side production/localization workflow disclosure. NOTE: Slator is paywalled (date from r.jina.ai Published Time); the enrichment pass should find the underlying WBD paper for specifics.",
-   "og_image": "https://slator.com/assets/2026/12/velora-df52bf876f7eadcb.png"
-  },
-  {
-   "title": "AI·XR 콘퍼런스 'KAIX' 개최…추창민·홍의정 감독 AI영화 공개",
-   "url": "https://www.yna.co.kr/view/AKR20261202148400005",
-   "source": "연합뉴스",
-   "category": "movies",
-   "published_iso": "2026-12-02T16:06:29+09:00",
-   "excerpt": "K-Arts' AT Lab and KKAI Lab host KAIX 2026 at CGV Daehangno, Dec 3-5. 43 working creators premiere experimental AI films, including directors Choo Chang-min ('Masquerade'), Hong Eui-jeong, Lee Seok-hoon and Kim Tae-yeop ('Lovely Runner'). Also screening: Japan International AI Film Festival winners such as 'The Finding' and four K-Arts student works. Panels include USC ETC chair Erik Weaver and KT Studio Genie CEO Jung Geun-wook.",
-   "og_image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg"
-  },
-  {
-   "title": "부산국제AI영화제 3일 개막…AI 활용 작품 22편 상영",
-   "url": "https://www.yna.co.kr/view/AKR20261202023400051",
-   "source": "연합뉴스",
-   "category": "movies",
-   "published_iso": "2026-12-02T07:58:18+09:00",
-   "excerpt": "The 3rd Busan International AI Film Festival runs Dec 3-5 at the Busan Cinema Center. It drew 2,365 submissions and screens 22 films: 15 international picks, an opening film and 6 Busan-section works made through the Busan Film Commission and Busan AI Film School. Each international pick receives a USD 1,000 grant, an audience award adds USD 3,000, and an AI forum runs on Dec 4. CAUTION: festival-competition angle is saturated; the submission count and Busan AI school output are the new data.",
-   "og_image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202023400051_01_i_P4.jpg"
-  },
-  {
-   "title": "방미통위, 싱가포르서 AI 방송콘텐츠 투자 유치 나서",
-   "url": "https://www.yna.co.kr/view/AKR20261202090700017",
-   "source": "연합뉴스",
-   "category": "movies",
-   "published_iso": "2026-12-02T11:51:23+09:00",
-   "excerpt": "Korea's Broadcasting, Media and Communications Commission and KCA hold an investor pitch at Asia TV Forum in Singapore on Dec 3. They present 7 broadcast projects built with AI technology, including CJ ENM drama 'Forget Me Not' and the KBS reality show 'Rebuilding the Old-Bot Relationship', to overseas broadcasters, investors and distributors. This is a government-backed push to export AI-produced K-content.",
-   "og_image": "https://img1.yna.co.kr/photo/cms/2026/04/29/20/PCM20260429000120017_P4.jpg"
-  },
-  {
-   "title": "[인터뷰] \"실사와 AI의 경계가 완전히 사라지고 있다.\" 클링 4.0 모델로 AI 단편 '발도소녀 시간차 공격: 해피데이' 만든 박신우 감독 ①",
-   "url": "https://www.cineplay.co.kr/ko-kr/articles/31109",
-   "source": "씨네플레이",
-   "category": "movies",
-   "published_iso": "2026-12-02T14:52:00+09:00",
-   "excerpt": "Cineplay editor-in-chief interview with director Park Shin-woo ('Byeolyahaeng', Disney+ 'Sculpture City'). He made the AI short 'Baldo Sonyeo' with AI director Bae Jae-hyung on Kling 4.0 for The Collaboration 2026 at the Seoul Independent Film Festival. The program paired 7 film directors (Lee Myung-se, Jang Cheol-soo and others) with 9 AI directors and 5 AI partners (Kling, BytePlus, MiniMax, ElevenLabs, TapNow). LOW: The Collaboration 2026 already touched 11-27/11-28.",
-   "og_image": "https://cdn.www.cineplay.co.kr/w1200/q100/f_jpg/article-images/2026-12-02/06d34ce0-cd2f-4cbb-a767-337c7d0253f6.jpg"
-  },
-  {
-   "title": "ByteDance launches Seed TTS 3.0 with more than 1,000 voices",
-   "url": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
-   "source": "TechNode",
-   "category": "movies",
-   "published_iso": "2026-12-02T05:16:31+00:00",
-   "excerpt": "Seed TTS 3.0: 1,000+ voices, 100+ languages and 17 Chinese dialects, plus 80+ inline tags for emotion, nonverbal sounds and vocal traits ([sighs], [whispering]). It switches language while keeping a speaker's voice for localized video versions and clones a voice from a few seconds of audio. Available via Volcano Engine. CAUTION: AI voice/dubbing is saturated (Seed Audio 1.5 carded 12-02). The cross-language voice-identity dubbing control is the distinct hook.",
-   "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1"
-  },
-  {
-   "title": "ByteDance reportedly plans Seedance 3.0 release in late December",
-   "url": "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/",
-   "source": "TechNode",
-   "category": "movies",
-   "published_iso": "2026-12-01T06:54:55+00:00",
-   "excerpt": "ByteDance is reportedly preparing Seedance 3.0, the next generation of the video model behind many AI shorts, for a late-December release. The timeline comes from filmmaker/AI creator Junie Lau via Chinese media. Seedance 2.5 (July 31) generates 30-second audiovisual clips in one pass with multi-reference consistency and timestamp-based editing. ByteDance has not confirmed 3.0 capabilities. LOW: report or rumor, not a launch.",
-   "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1"
-  },
-  {
-   "title": "Microdrama Gets an AI Script Doctor as Singapore's Gengis AI Opens Writer's Room Beta",
-   "url": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/",
-   "source": "Variety",
-   "category": "movies",
-   "published_iso": "2026-12-01T08:19:35+00:00",
-   "excerpt": "Singapore's Gengis AI opens a beta of YAM Writer's Room, an AI script-development tool for microdrama writers. It is the first step toward a platform that turns scripts into finished AI films. This fits the AI screenwriting keyword as a tool launch, timed to Asia TV Forum.",
-   "og_image": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
-  },
-  {
-   "title": "CJ's Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow (EXCLUSIVE)",
-   "url": "https://variety.com/2026/tv/news/cj-studio-shortnapse-k-dramas-ai-chinese-adaptations-flareflow-1236961422/",
-   "source": "Variety",
-   "category": "movies",
-   "published_iso": "2026-12-01T00:50:00+00:00",
-   "excerpt": "Korean dramas from CJ ENM's Studio Shortnapse, plus Chinese-language adaptations of them produced with AI, join COL Group's microdrama platform FlareFlow as it courts telcos abroad. The angle is AI-made remakes and localization of K-drama IP.",
-   "og_image": "https://variety.com/wp-content/uploads/2026/11/Flareflow.jpg?w=1000&h=563&crop=1"
-  },
-  {
-   "title": "Massif launches AI-powered locations database solution",
-   "url": "https://www.broadcastnow.co.uk/tech-innovation/massif-launches-ai-powered-locations-database-solution/5222861.article",
-   "source": "Broadcast",
-   "category": "movies",
-   "published_iso": "2026-12-01T07:00:00+00:00",
-   "excerpt": "Massif launched an AI location-scouting database and production platform covering Europe and North America. AI indexes uploaded location photos, permits and documents, so teams can search in natural language, find visually similar locations and explore them on a map, then produce presentation-ready location selects.",
-   "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
-  },
-  {
-   "title": "AI opens new creative possibilities for filmmakers",
-   "url": "https://www.koreatimes.co.kr/business/20261202/ai-opens-new-creative-possibilities-for-filmmakers",
-   "source": "The Korea Times",
-   "category": "movies",
-   "published_iso": "2026-12-01T22:00:09.000Z",
-   "excerpt": "Seven AI-assisted shorts from The Collaboration 2026 (Seoul Independent Film Festival x CreativeMango) screened at CGV Apgujeong to 200+ attendees. Directors detail their tools (Seedance 2.5, Kling 4.0, MiniMax H3, Blender). Park Shin-woo estimates a live-action version of his short would cost 5-10 billion won. Overlaps with the Cineplay interview, so pick at most one.",
-   "og_image": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
-  },
-  {
-   "title": "Somebody Still Has to Say \"Cut!\"",
-   "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
-   "source": "Motionographer",
-   "category": "movies",
-   "published_iso": "2026-12-01T15:00:03+00:00",
-   "excerpt": "Column by Pickbrain founder Federico Masini arguing that Guillermo del Toro and the Critterz director both defend human directorial judgment. It draws on his studio's AI work: the SHRM film 'Hope', made in six weeks with a character-consistency pipeline around a real actor's digital twin, and a Claro spot where 3D blockouts guided AI camera moves. LOW: first-person essay angle (saturated).",
-   "og_image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/somebody-still-has-to-say-cut-cover.jpg?fit=1200%2C675&quality=89&ssl=1"
-  },
-  {
-   "title": "AI Dominates Asia TV Forum 2026 Program as Angel, YouTube and CJ ENM Executives Head to Singapore",
-   "url": "https://variety.com/2026/tv/markets-festivals/ai-asia-tv-forum-2026-program-angel-youtube-cj-enm-1236959196/",
-   "source": "Variety",
-   "category": "movies",
-   "published_iso": "2026-12-01T00:00:00+00:00",
-   "excerpt": "Asia TV Forum's Dec 1-4 Singapore program centers on AI studios, microdramas and financing, with Angel, YouTube and CJ ENM executives speaking. LOW: program preview or panel angle (saturated). Useful only as context for the ATF items (Gengis AI, FlareFlow, Korea's AI-content pitch).",
-   "og_image": "https://variety.com/wp-content/uploads/2026/11/ATF.jpg?w=1000&h=563&crop=1"
-  },
-  {
-   "title": "Instagram Tightens Restrictions On AI-Generated Video, Images And Audio",
-   "url": "https://deadline.com/2026/12/instagram-ai-restrictions-creator-video-images-audio-1237238701/",
-   "source": "Deadline",
-   "category": "movies",
-   "published_iso": "2026-12-02T19:25:05+00:00",
-   "excerpt": "Instagram will no longer let 'unlabeled realistic AI content' circulate in recommendations unless it is labeled; the rule covers creators' AI-generated video, images and audio. This is a distribution-policy change for AI video makers. CROSS-SECTION RISK: also covered by Variety, The Verge and Engadget and likely to land in marketing/design. LOW for movies.",
-   "og_image": null
-  },
-  {
-   "title": "Art of the Frame Podcast: The Alan Smithee Round Table – Post Production Upgrades and AI Growing Pains",
-   "url": "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-post-production-upgrades-and-ai-growing-pains/",
-   "source": "ProVideo Coalition",
-   "category": "movies",
-   "published_iso": "2026-12-02T07:04:39-08:00",
-   "excerpt": "Scott Simmons, Katie Hinson and Michael Kammes discuss the economic and technical shifts in post production, including AI's growing pains in editing workflows. LOW: podcast or roundup format (AI-editing roundups are saturated).",
-   "og_image": "https://www.provideocoalition.com/wp-content/uploads/smithee1202.png"
-  }
- ]
+  "section": "movies",
+  "now_iso": "2026-12-03T22:01:29Z",
+  "window_hours": 336,
+  "items": [
+    {
+      "title": "Emmay Entertainment Teams With AI Company Dashverse On Film & TV Slate; First Is Sci-Fi 'Ascendance'",
+      "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+      "source": "Deadline",
+      "category": "movies",
+      "published_iso": "2026-12-03T06:00:00+00:00",
+      "excerpt": "'Rocket Boys' producer Emmay Entertainment and AI-native entertainment company Dashverse will jointly develop a slate of hybrid AI-powered feature films, series and other formats, starting with sci-fi project 'Ascendance'.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+    },
+    {
+      "title": "AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In 'As Deep As The Grave'",
+      "url": "https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398/",
+      "source": "Deadline",
+      "category": "movies",
+      "published_iso": "2026-12-03T12:09:37+00:00",
+      "excerpt": "Producers Coerte and John Voorhees released the first clip of an AI-generated Val Kilmer performance in 'As Deep As The Grave', which they now aim to release next year.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-11.35.00.png?w=1024"
+    },
+    {
+      "title": "AI-Enabled Screenwriting Tool Screenburn Draws 600 Writers Ahead Of Wider Launch",
+      "url": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
+      "source": "Deadline",
+      "category": "movies",
+      "published_iso": "2026-12-03T12:12:06+00:00",
+      "excerpt": "Over 600 writers, including a Marvel showrunner, and five microdrama studios have used AI screenwriting software Screenburn in beta; founders say US studios are in talks and a £1m round is planned.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024"
+    },
+    {
+      "title": "Wonder Studios creates 'Substack for AI filmmakers'",
+      "url": "https://www.broadcastnow.co.uk/production-and-post/wonder-studios-creates-substack-for-ai-filmmakers/5223056.article",
+      "source": "Broadcast",
+      "category": "movies",
+      "published_iso": "2026-12-03T15:20:00+00:00",
+      "excerpt": "Wonder Studios launched Wonder Platform, a free profile-and-showcase site for AI filmmakers with a monthly 'anti-algorithm' Wonder Selections showcase and tipping; subscriptions, paid content and storefronts are planned.",
+      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg"
+    },
+    {
+      "title": "Iconic adds new AI model to digital actors",
+      "url": "https://www.broadcastnow.co.uk/tech-innovation/iconic-adds-new-ai-model-to-digital-actors/5223059.article",
+      "source": "Broadcast",
+      "category": "movies",
+      "published_iso": "2026-12-03T16:30:00+00:00",
+      "excerpt": "Iconic added a new text-to-speech model to its digital-actor stack (ASR + LLM + TTS), claiming its interactive digital actors can now express joy, surprise, sadness, fear, anger and disgust.",
+      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg"
+    },
+    {
+      "title": "ImageVault launches to protect actors' digital likeness data",
+      "url": "https://www.broadcastnow.co.uk/tech-innovation/imagevault-launches-to-protect-actors-digital-likeness-data/5222949.article",
+      "source": "Broadcast",
+      "category": "movies",
+      "published_iso": "2026-12-03T10:12:00+00:00",
+      "excerpt": "VFX supervisor Martin Davison and engineer Luke Fieldsend launched ImageVault, which links each actor digital scan to agreed performer permissions and keeps an auditable record of who accessed digital-double data and for how long.",
+      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+    },
+    {
+      "title": "Manga Classic 'Ichi the Killer' Set for New Animated Adaptation",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/manga-classic-ichi-the-killer-new-animated-adaptation-1236768464/",
+      "source": "The Hollywood Reporter",
+      "category": "movies",
+      "published_iso": "2026-12-03T15:30:00+00:00",
+      "excerpt": "Stars Collective and Japan's C-C Entertainment will adapt Hideo Yamamoto's manga as a new animated project and plan to use AI tools at all stages of production; Stars Collective is building a generative-AI-focused studio.",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1"
+    },
+    {
+      "title": "Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
+      "source": "The Hollywood Reporter",
+      "category": "movies",
+      "published_iso": "2026-12-02T15:37:19+00:00",
+      "excerpt": "Ahead of the Dec 4 theatrical qualifying run of the fully AI-generated feature 'Gods Don't Give Gifts', director Gossip Goblin discusses the plot, showtimes and backlash.",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
+    },
+    {
+      "title": "AI Agents Take Aim at Hollywood's Streaming Cash",
+      "url": "https://www.hollywoodreporter.com/business/business-news/ai-agents-muse-streaming-cash-1236765622/",
+      "source": "The Hollywood Reporter",
+      "category": "movies",
+      "published_iso": "2026-12-01T13:05:00+00:00",
+      "excerpt": "AI agents like Meta's Muse are marketed as money-saving machines, with subscription platforms like Netflix, Disney+ and HBO Max in their sights.",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/22rep_opener.jpg?w=1440&h=810&crop=1"
+    },
+    {
+      "title": "Tilly Norwood Creator Claims People Are 'Starting to Accept' AI Actress More",
+      "url": "https://variety.com/2026/film/global/tilly-norwood-creator-says-ai-actress-more-accepted-1236964176/",
+      "source": "Variety",
+      "category": "movies",
+      "published_iso": "2026-12-03T14:30:26+00:00",
+      "excerpt": "Particle6 founder Eline Van der Velden says acceptance of AI actress Tilly Norwood is growing and that 2027 will 'change everything', as Norwood heads toward her feature debut in 'Misaligned'.",
+      "og_image": "https://variety.com/wp-content/uploads/2025/10/Tilly-Norwood.jpg?crop=0px%2C1px%2C1000px%2C562px&resize=1000%2C563"
+    },
+    {
+      "title": "Framestore at 40: How the VFX Powerhouse Has Evolved",
+      "url": "https://variety.com/2026/artisans/news/framestore-40-paddington-and-harry-potter-1236963682/",
+      "source": "Variety",
+      "category": "movies",
+      "published_iso": "2026-12-03T18:30:31+00:00",
+      "excerpt": "Framestore CEOs Mel Sullivan and Fiona Walkinshaw say the studio has used machine learning in its digi-double rigging pipeline for years, trained on its own data, and that generative AI still lacks the control needed for high-end imagery.",
+      "og_image": "https://variety.com/wp-content/uploads/2022/11/MCDHAPO_EC145.jpg?w=1000&h=563&crop=1"
+    },
+    {
+      "title": "Instagram Bans 'Unlabeled Realistic AI Content' From Recommendations",
+      "url": "https://variety.com/2026/digital/news/instagram-bans-unlabeled-realistic-ai-recommendations-1236963227/",
+      "source": "Variety",
+      "category": "movies",
+      "published_iso": "2026-12-02T17:02:59+00:00",
+      "excerpt": "Instagram will immediately bar realistic AI-generated content posted without a label from users' recommendations and penalize accounts that repeatedly skip labels.",
+      "og_image": "https://variety.com/wp-content/uploads/2026/07/Instagram.jpg?w=1000&h=563&crop=1"
+    },
+    {
+      "title": "바이트댄스, 영상 생성 AI를 VR로 확대...새 헤드셋 출시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218080",
+      "source": "AI타임스",
+      "category": "movies",
+      "published_iso": "2026-12-03T17:23:11+09:00",
+      "excerpt": "ByteDance's PICO unveiled Seedance Space, a Seedance 2.5-based model that generates 180-degree stereoscopic VR video at 16K-class central resolution, alongside the PICO Space Pro headset.",
+      "og_image": "https://cdn.aitimes.com/news/photo/202612/218080_222513_5916.png"
+    },
+    {
+      "title": "메타 AI 영상 제작 솔루션 '드림 렌더', 국내 시장 본격 진출",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218072",
+      "source": "AI타임스",
+      "category": "movies",
+      "published_iso": "2026-12-03T16:50:45+09:00",
+      "excerpt": "Meta's agentic AI video tool Dream Render, which plans scenes and drafts videos from ideas, photos or product links, enters Korea via partner Wisebirds.",
+      "og_image": "https://cdn.aitimes.com/news/photo/202612/218072_222499_2150.jpg"
+    },
+    {
+      "title": "부산국제AI영화제 3일 개막…AI 활용 작품 22편 상영",
+      "url": "https://www.yna.co.kr/view/AKR20261202023400051",
+      "source": "연합뉴스",
+      "category": "movies",
+      "published_iso": "2026-12-02T07:58:18+09:00",
+      "excerpt": "The 3rd Busan International AI Film Festival runs Dec 3-5 at the Busan Cinema Center, screening 22 AI-made films selected from 2,365 submissions, with $1,000 grants per selected work and a $3,000 audience award.",
+      "og_image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202023400051_01_i_P4.jpg"
+    },
+    {
+      "title": "방미통위, 싱가포르서 AI 방송콘텐츠 투자 유치 나서",
+      "url": "https://www.yna.co.kr/view/AKR20261202090700017",
+      "source": "연합뉴스",
+      "category": "movies",
+      "published_iso": "2026-12-02T11:51:23+09:00",
+      "excerpt": "Korea's broadcasting commission pitched seven AI-powered content projects, including CJ ENM drama 'Forget Me Not', to overseas investors at ATF Singapore.",
+      "og_image": "https://img1.yna.co.kr/photo/cms/2026/04/29/20/PCM20260429000120017_P4.jpg"
+    },
+    {
+      "title": "Adobe's experimental AI tool handles tedious video cuts so that you can focus on creativity",
+      "url": "https://www.digitaltrends.com/home-theater/adobe-and-cornell-experimental-ai-tool-handles-tedious-video-cuts-so-that-you-can-focus-on-creativity/",
+      "source": "Digital Trends",
+      "category": "movies",
+      "published_iso": "2026-12-03T05:58:32-08:00",
+      "excerpt": "Cornell and Adobe Research unveiled Micro-Edits (UIST 2026), a computational editing system that models frame-level timing tweaks within audio-visual sync windows so editors can test pacing and focus changes in a rough cut faster.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2022/03/editor-working-on-a-desktop-pc.jpg?resize=1200%2C630&ssl=1"
+    },
+    {
+      "title": "Higgsfield's Higgsline Lets 2D Animators Redraw Every AI In-Between",
+      "url": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
+      "source": "Animation World Network",
+      "category": "movies",
+      "published_iso": "2026-12-03T08:58:52-08:00",
+      "excerpt": "Higgsfield's animators built Higgsline, which lets 2D animators redraw every AI-generated in-between, and used it to make the 9-minute short 'REC' in 3 weeks for about $90,000; it launches on web and desktop Dec 11.",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+    },
+    {
+      "title": "AI Is Now Ubiquitous With Studio Filmmaking",
+      "url": "https://nofilmschool.com/ai-is-ubiquitous",
+      "source": "No Film School",
+      "category": "movies",
+      "published_iso": "2026-12-02T16:30:03+00:00",
+      "excerpt": "No Film School examines how generative AI has spread through studio filmmaking and what filmmakers worried about generative theft can actually do about it.",
+      "og_image": "https://nofilmschool.com/media-library/image.png?id=64009908&width=1200&height=600&coordinates=0%2C38%2C0%2C38"
+    },
+    {
+      "title": "ByteDance reportedly plans Seedance 3.0 release in late December",
+      "url": "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/",
+      "source": "TechNode",
+      "category": "movies",
+      "published_iso": "2026-12-01T06:54:55+00:00",
+      "excerpt": "ByteDance is reportedly preparing to release Seedance 3.0, the next generation of its AI video model, in late December.",
+      "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1"
+    },
+    {
+      "title": "From Healthcare Costs to AI Replacements, Are American Actors Getting Left Behind?",
+      "url": "https://www.indiewire.com/features/commentary/ai-healthcare-hollywood-us-actors-falling-behind-uk-1235232306/",
+      "source": "IndieWire",
+      "category": "movies",
+      "published_iso": "2026-12-03T13:30:00+00:00",
+      "excerpt": "As UK Equity secures 48-hour notice for digital scans and pay for creating and using digital replicas, IndieWire asks whether US actors are falling behind on AI likeness protections and healthcare.",
+      "og_image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDLALA_LG015.jpg?w=650"
+    },
+    {
+      "title": "Inside Warner Bros. Discovery's New AI Captioning System",
+      "url": "https://slator.com/warner-bros-discovery-ai-captioning/",
+      "source": "Slator",
+      "category": "movies",
+      "published_iso": "2026-12-02T12:10:00+00:00",
+      "excerpt": "Warner Bros. Discovery researchers detail an AI transcription pipeline for TV captioning, including its approach, evaluation results and limits (Slator Analyst Desk, paywalled).",
+      "og_image": "https://slator.com/assets/2026/12/velora-df52bf876f7eadcb.png"
+    },
+    {
+      "title": "AI framework creates editable 3D visual effects from text prompts (SpeLL)",
+      "url": "https://techxplore.com/news/2026-12-ai-framework-3d-visual-effects.html",
+      "source": "Tech Xplore",
+      "category": "movies",
+      "published_iso": "2026-12-03T13:00:04-05:00",
+      "excerpt": "GIST researchers built SpeLL, an LLM framework that turns text descriptions into editable 3D VFX by arranging professional assets; 20 VFX designers rated it higher for alignment, layout and editability, and it won a UIST Best Paper Award.",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg"
+    },
+    {
+      "title": "Art of the Frame Podcast: The Alan Smithee Round Table – Post Production Upgrades and AI Growing Pains",
+      "url": "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-post-production-upgrades-and-ai-growing-pains/",
+      "source": "ProVideo Coalition",
+      "category": "movies",
+      "published_iso": "2026-12-02T07:04:39-08:00",
+      "excerpt": "Scott Simmons, Katie Hinson and Michael Kammes discuss post-production upgrades and the growing pains of AI in editing workflows.",
+      "og_image": "https://www.provideocoalition.com/wp-content/uploads/smithee1202.png"
+    }
+  ]
 }

@@ -1,102 +1,102 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "design",
   "selected_by": "curator (user deferred)",
   "items": [
     {
-      "title": "Arkio 3.0: VR’s second act starts in the browser",
-      "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
-      "source": "AEC Magazine",
-      "category": "vr",
-      "tool": "VR Prototype",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "published_iso": "2026-12-02T16:55:21+00:00",
-      "og_image": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-      "excerpt": "Arkio 3.0: VR’s second act starts in the browser. Pairs a purpose-built volumetric modelling kernel with agentic AI.",
-      "rationale": "New major release: Arkio moves spatial/VR massing into the browser with an AI design agent (massing from plans, sketches, briefs) and a rendering agent. A concrete tool change for architects, and it covers the vr category."
+      "title": "The Figma canvas is now in ChatGPT",
+      "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
+      "source": "Figma (YouTube)",
+      "category": "social",
+      "tool": "Social",
+      "accent": "#ff2d55",
+      "motif": "frame",
+      "published_iso": "2026-12-03T12:17:10-08:00",
+      "og_image": "https://i.ytimg.com/vi/nN06-Rq774Y/maxresdefault.jpg",
+      "excerpt": "Figma's official channel shows its canvas running directly inside ChatGPT: teams collaborate live on the canvas, select any element to build with context, and keep editing in Figma.",
+      "rationale": "Primary-source launch: the live Figma canvas now runs inside ChatGPT, so designers can select elements and build with context without leaving the chat. This changes where design work happens starting today."
     },
     {
-      "title": "November 2026 Product Update – What’s New",
-      "url": "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/",
-      "source": "Autodesk Fusion Blog",
+      "title": "Penpot 2.20 release: Harder, better, faster, stronger",
+      "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
+      "source": "Penpot",
+      "category": "tokens",
+      "tool": "Design Tokens",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
+      "published_iso": "2026-12-03T14:57:12+00:00",
+      "og_image": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg",
+      "excerpt": "Penpot 2.20 lets its MCP server work from the dashboard and across several files at once with OAuth connection, so agents can move between design system and product files; WebGL rendering becomes default and token workflows get smoother.",
+      "rationale": "New open-source release: Penpot's MCP server now spans multiple files over OAuth, so agents can work across design-system and product files, and token workflows get smoother. A concrete, usable upgrade for design-system teams."
+    },
+    {
+      "title": "AI SDK 7.1 is now available",
+      "url": "https://vercel.com/blog/ai-sdk-7-1",
+      "source": "Vercel",
+      "category": "figma",
+      "tool": "Figma",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "published_iso": "2026-12-03T00:00:00+00:00",
+      "og_image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png",
+      "excerpt": "Vercel's AI SDK 7.1 adds harness adapters, typed decisions, mid-run steering, streaming audio, code mode, async video and durable agent tracing for teams building AI interfaces.",
+      "rationale": "New version release: AI SDK 7.1 adds mid-run steering, streaming audio, async video and agent tracing, the building blocks that design engineers use for AI interfaces. This is a separate release from the 11-08 json-render changelog."
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch",
+      "category": "figma",
+      "tool": "Figma",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "published_iso": "2026-12-03T14:20:33+00:00",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+      "excerpt": "Automattic acquired Miles, an AI design agent for WordPress sites built by BuddyPress creator Andy Peatling, folding AI site design into its product push.",
+      "rationale": "WordPress's parent is bringing an AI site-design agent (Miles) into the platform. The product, not the deal, is the angle: AI-driven site design is coming to WordPress. Second figma-category card, so it gets palette accent #3b6bff."
+    },
+    {
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+      "source": "The Decoder",
       "category": "cad",
       "tool": "Text-to-CAD",
       "accent": "#7928ca",
       "motif": "cube",
-      "published_iso": "2026-11-30T18:21:31-08:00",
-      "og_image": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg",
-      "excerpt": "Autodesk Assistant expands in Fusion: swap components by natural language, search Fusion data and turn a design into a PowerPoint deck; plus collaborative editing and model-based definition updates.",
-      "rationale": "Primary vendor release notes: Autodesk Assistant in Fusion gains natural-language component replacement, data search and design-to-deck generation. Product designers can use it the next day."
-    },
-    {
-      "title": "How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI",
-      "url": "https://bfl.ai/blog/textur1-graswald",
-      "source": "Black Forest Labs",
-      "category": "render",
-      "tool": "KeyShot",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "published_iso": "2026-12-02T11:00:00.000Z",
-      "og_image": "https://bfl.ai/api/og/blog/textur1-graswald",
-      "excerpt": "TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image.",
-      "rationale": "New product launch from the FLUX maker: on-model fashion imagery that keeps garment detail (texture, print). Relevant to fashion and product-visualisation designers, and it covers the render category."
-    },
-    {
-      "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
-      "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
-      "source": "Engadget",
-      "category": "workflow",
-      "tool": "AI Workflow",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "published_iso": "2026-12-02T16:00:00+00:00",
-      "og_image": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/l-intro-1796166701.jpg",
-      "excerpt": "Creators who don’t disclose AI use will have their reach reduced on Facebook and Instagram.",
-      "rationale": "New platform rule: designers and creators who post realistic AI imagery on Instagram/Facebook without the AI label will lose reach. It directly changes how AI-made visual work is published. Assigned to design only by the orchestrator."
-    },
-    {
-      "title": "Aircad: back to first principles",
-      "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
-      "source": "AEC Magazine",
-      "category": "cad",
-      "tool": "Text-to-CAD",
-      "accent": "#2ec5c5",
-      "motif": "cube",
-      "published_iso": "2026-12-02T16:28:26+00:00",
-      "og_image": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg",
-      "excerpt": "Browser-based 2D drafting, 3D solid modelling, visual version diffs, and an agentic command line",
-      "rationale": "A new browser CAD tool whose 'Ask' agent edits drawings via its JS API and shows a visual diff before applying the change. That gives designers a reviewable way to let an agent edit drawings. Second cad card, so it gets palette accent #2ec5c5."
+      "published_iso": "2026-12-03T14:00:08+00:00",
+      "og_image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+      "excerpt": "Mistral's 'Crashtral' physics foundation model predicts full-vehicle front-impact deformation in seconds instead of hours, trained on 40,000+ simulations, with weights to be released.",
+      "rationale": "New model announcement: Crashtral predicts full-vehicle crash deformation in seconds rather than hours, so industrial and vehicle designers could iterate on crash performance early. It covers the cad/engineering category."
     }
   ],
   "dedup": {
     "checks": {
-      "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/": {
+      "https://www.youtube.com/watch?v=nN06-Rq774Y": {
         "verdict": "new",
-        "nearest": "https://aecmag.com/cad/rayon-v4-a-different-bet-on-the-future-of-cad/",
+        "nearest": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6",
         "new_action": ""
       },
-      "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/": {
+      "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301": {
         "verdict": "new",
-        "nearest": "https://develop3d.com/ai/autodesks-most-ambitious-ai-play-yet/",
+        "nearest": "https://www.figma.com/release-notes/?title=manage-an-allowlist-of-approved-oauth-apps-including-mcp-clients",
         "new_action": ""
       },
-      "https://bfl.ai/blog/textur1-graswald": {
+      "https://vercel.com/blog/ai-sdk-7-1": {
         "verdict": "new",
-        "nearest": "https://microsoft.ai/news/introducing-mai-image-2-7/",
+        "nearest": "https://vercel.com/changelog/json-render-and-chat-sdk-agents",
         "new_action": ""
       },
-      "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/": {
-        "verdict": "follow-up",
-        "nearest": "https://techcrunch.com/2026/11/17/instagrams-new-tool-for-creators-targets-unauthorized-reposts-and-ai-modified-videos/",
-        "new_action": "Meta announces a new enforcement policy: Facebook/Instagram accounts that post realistic AI content without the AI label will have their recommendation reach reduced."
-      },
-      "https://aecmag.com/cad/aircad-back-to-first-principles/": {
+      "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/": {
         "verdict": "new",
-        "nearest": "https://www.voxelmatters.com/tripo-ai-launches-agentic-canvas-for-node-based-3d-workflows/",
+        "nearest": "https://dev.ua/en/news/ukrainskyi-dyzainer-stvoryv-shi-redaktor-modulebuild-1795684607",
+        "new_action": ""
+      },
+      "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/": {
+        "verdict": "new",
+        "nearest": "https://www.engineering.com/simscale-launches-engineering-ai-blueprint/",
         "new_action": ""
       }
     },
-    "note": "Dropped per the binding brief: #4 CineD Kling 4.0 roundup (Kling 4.0 ran in movies 12-02; MAGI-2 carded 11-26), #12 Slopaganda WOTY (already carded in books 12-02), #16 Gemini 4 Live (assigned to gadgets only). Skipped on score or overlap: #2 Cursor to Grok Build (corporate rebrand/business noise), #3 AWS Amplify/Kiro (developer-leaning; AWS Quick ran 12-01), #8 PLIERA at BIM World (same platform as the 11-20 aecmag 'Pliera: a new BIM 2.0' card, no new release, so dropped as a duplicate), #10/#11 DEV MCP tutorials (same author; #11 is close to the 11-28 dev.to real-components post and to the sherotree token posts), #1 Figma Australia survey (vendor survey), #13 Spotify Wrapped BTS opinion, #14 daa Copilot case study, #17 Art&Graft branding case, #18 Margin concept, #19 Premiere Automation Agent plugin, #20 Dataland residency (acceptable follow-up of the 06-27 Dataland card and assigned design-only, but it scored below Aircad on actionability). Outlets: AEC Magazine x2, Autodesk, Black Forest Labs, Engadget (4 distinct). Categories: vr, cad x2 (second gets #2ec5c5), render, workflow. Cross-section: the orchestrator assigned Meta AI-label penalty to design only. Curator could not grep archive.json for 'Arkio', 'Aircad', 'TEXTUR/Graswald' or 'Fusion November update'. Orchestrator please confirm none of these ran in another section."
+    "note": "Dropped per the binding brief: #10 Adobe/Cornell Micro-Edits (movies only), #18/#19 Snap Specs (gadgets only), #20 Google Pillowfort (games only). Dropped as a cross-section duplicate: #13 Creative Bloq 'free anti-AI font' (Sans AI). The anti-scraper font story already ran in books: arstechnica 'new font turns ordinary webpages into nonsense for AI scrapers' on 08-14 and lithub 'a new font promises to hide your text from AI' on 09-04. No new release is shown, so it is treated as the same story. Skipped on score: #1 Figma multiplayer agent security (engineering explainer), #2 Figma design-system drift (guidance post; Figma already has 1 card and the tokens slot went to Penpot), #3 Figma Australia survey (vendor survey), #8/#9 UX Collective opinion pieces, #11 Molmo 3 (general VLM), #12 dev.to lettering tutorial, #14 Spotify Wrapped opinion, #15 Epoch AI detection stat (good, but a data insight rather than a tool change; first backfill), #17 Odyssey world model (robotics), #21 AWS Amplify/Kiro (developer-leaning; AWS Quick ran 12-01), #22 Mistral content authenticity (low designer actionability). Outlets: Figma YouTube, Penpot, Vercel, TechCrunch, The Decoder (5 distinct). Categories: social, tokens, figma x2 (second gets #3b6bff), cad. Cross-section: published_urls.json (5380 lines) is too large for the curator to scan in full without grep. Orchestrator please exact-grep these terms: 'Figma' + 'ChatGPT' (check for an earlier Figma-in-ChatGPT app card), 'Penpot 2.20', 'AI SDK 7.1', 'Automattic'/'Miles', 'Crashtral'."
   }
 }

@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "games",
   "cards": [
     {
-      "id": "xbox-devkit-ai-workflows",
+      "id": "google-pillowfort-gamelab",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Xbox, 개발 업무에\nAI 지원 추가",
-      "body": "Xbox가 개발 워크플로에 AI 지원을 넣고 승인 단축·개발 키트 전환도 더한다.",
-      "mini_headline": "Xbox, AI 개발 워크플로 추가",
+      "headline": "Google Labs\nPillowfort 공개",
+      "body": "Gemini 4로 2D·3D 게임 짓는 Google Labs Pillowfort다.",
+      "mini_headline": "Google Labs, Pillowfort 공개",
       "tool": "Games",
-      "source": "GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -19,179 +19,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-            "cap": "Xbox Series X"
+            "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+            "cap": "이미지: Google"
           },
           {
             "t": "p",
-            "x": "Microsoft가 Xbox 플랫폼 개발자 업데이트를 잇달아 내놨다. 게임 제출 때 거치던 첫 승인 단계를 없애고 리테일 콘솔을 devkit으로 바꿀 수 있게 했다. PlayFab 크로스플랫폼 무료 버전, 얼리 액세스 빌드를 플레이테스터와 리뷰어에게 안전하게 배포하는 새 Playtest 시스템도 들어갔다."
+            "x": "Google이 '실험적' 생성형 AI 게임 개발 프로젝트를 또 하나 공개했다. AI-generated 게임을 플레이하고 만드는 플랫폼 Google Playground를 내놓은 지 불과 몇 주 만이다. 새 도구의 이름은 'Pillowfort'로, '플레이 가능한 2D와 3D 게임을 만들고, 반복해 다듬고, 내보내기 위한 Google Labs의 실험적 캔버스'를 표방한다."
           },
           {
             "t": "p",
-            "x": "전체 목록은 Xbox CTO Scott Van Vliet이 쓴 Xbox Wire 게시물에 실렸다. 반복되는 설정 작업은 AI가 다룰 수 있는 명령줄 인터페이스로 옮겨 \"게임 설정, 샌드박스 구성, 테스트 계정, 첫 로그인 같은 수동 Partner Center 작업을 스크립트로 처리할 수 있고 에이전트가 다루기 쉬운 워크플로로\" 바꾼다."
+            "x": "Google Labs 제품 매니저 Elliott Breece에 따르면 Gemini 4로 돌아가는 이 도구는 전문 개발자, 인디 게임 개발자와 나눈 대화에서 출발했다. Ustwo Studios와 plai는 여기서 오리지널 게임을 만들며 '무엇이 효과가 있는지' 기록했다."
           },
           {
             "t": "p",
-            "x": "사전 콘셉트 승인 단계는 사라졌다. 회사는 이 덕분에 \"추가 심사 기간을 최대 14영업일 줄인다\"고 밝혔다. 신원·법률·안전·출시 인증 심사는 그대로다. 소식통에 따르면 Xbox는 Steam을 뒤덮은 AI-coded 게임 문제를 피할 수 있다고 자신한다. 이 밖의 변경 사항으로는 AMD FSR 4.1.2 업스케일링, 더 빠른 Mesa 기반 셰이더 컴파일러, 최대 10,000명 규모의 Playtest 빌드, 12월 4일부터 제공되는 일회용 리뷰 코드가 있다."
+            "x": "Breece는 \"기존 엔진은 간단한 아이디어 하나를 시험하는 데도 몇 시간씩 보일러플레이트 코딩을 요구하고, 텍스트만 쓰는 AI 게임 생성기는 슬롯머신처럼 느껴질 수 있다. 조금만 고쳐 달라고 해도 이미 잘 돌아가던 부분이 망가진다\"고 말했다. Pillowfort는 '아이디어나 스케치에서 출발해 몇 분 만에 플레이 가능한 2D 또는 3D 게임을 빚어낼 수 있는 웹 기반 게임 제작 캔버스'다."
           },
           {
             "t": "p",
-            "x": "Van Vliet은 이번 변경이 \"시작\"이라며 몇 달에 걸쳐 개선이 더 이어진다고 말했다."
+            "x": "Google은 Pillowfort에 사용자가 올린 데이터를 자사 모델 학습에 절대 쓰지 않겠다고 약속했다. 사용자는 실행 중인 게임을 멈추고 화면에 동그라미를 치거나 스케치를 하거나 코멘트를 고정한다. 여기에 대화형 편집을 더하면 플레이테스트와 편집을 실시간으로 오갈 수 있다. 완성한 게임은 브라우저 링크로 플레이하거나 ZIP 파일로 내보내면 된다."
+          },
+          {
+            "t": "video",
+            "yt": "3Jp1vckrxhs"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Xbox adds AI help to\ncommon dev workflows",
-          "body": "Xbox is adding AI support for common dev workflows alongside faster approvals and retail-to-dev-kit conversion.",
-          "mini_headline": "Xbox adds AI dev workflows",
+          "headline": "Google Labs unveils Pillowfort\nfor building playable games",
+          "body": "Google Labs' Pillowfort, built on Gemini 4, lets creators build, iterate on and export playable 2D and 3D games.",
+          "mini_headline": "Google Labs unveils Pillowfort",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Xbox Series X"
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "Image via Google"
               },
               {
                 "t": "p",
-                "x": "Microsoft has announced a series of new developer-focused updates for the Xbox platform, including removing the initial approval step for game submissions, converting retail consoles into devkits, a free version of the PlayFab cross-platform and a new Playtest system for securely distributing early-access builds to playtesters and reviewers."
+                "x": "Google is unveiling another \"experimental\" generative AI game development initiative, just weeks after rolling out Google Playground, a platform for playing and making AI-generated games. Its new tool, dubbed \"Pillowfort,\" is an \"experimental canvas from Google Labs for building, iterating on, and exporting playable 2D and 3D games.\""
               },
               {
                 "t": "p",
-                "x": "The full list was announced in an Xbox Wire post attributed to Xbox CTO Scott Van Vliet. Repetitive setup work moves into a command-line interface that can be controlled using AI, turning \"manual Partner Center tasks like game setup, sandbox configuration, test accounts and first sign-in into scriptable, agent-friendly workflows\"."
+                "x": "Google Labs product manager Elliott Breece explained that the Gemini 4-based tool was built based on conversations with professional and independent game developers, with Ustwo Studios and plai building original games on the platform to document \"what works.\""
               },
               {
                 "t": "p",
-                "x": "The up-front concept approval step has been removed, which the firm says \"saves up to 14 business days of additional review\"; identity, legal, safety and release certification checks remain. Sources said Xbox is confident it can avoid the problems with AI-coded titles that have swamped Steam. Other changes: AMD FSR 4.1.2 upscaling, a faster Mesa-based shader compiler, Playtest builds for up to 10,000 players, and single-use review codes from December 4th."
+                "x": "\"Traditional engines demand hours of boilerplate coding just to test a simple idea, yet text-only AI game generators can feel like a slot machine—breaking what already works the moment you ask for a tweak,\" Breece said. Pillowfort is \"a web-based game creation canvas where you can start from an idea or sketch and shape a playable 2D or 3D game in minutes.\""
               },
               {
                 "t": "p",
-                "x": "Van Vliet said the changes were \"a start\", with further improvements expected over the coming months."
+                "x": "Google promises that data uploaded by Pillowfort users is never used to train its models. Users can pause a live game to circle, sketch, or pin comments on screen, paired with conversational edits, and switch between playtesting and editing in real time. Games can be played via a browser link or exported as a ZIP file."
+              },
+              {
+                "t": "video",
+                "yt": "3Jp1vckrxhs"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Xbox, 개발 업무에\nAI 지원 추가",
-          "body": "Xbox가 개발 워크플로에 AI 지원을 넣고 승인 단축·개발 키트 전환도 더한다.",
-          "mini_headline": "Xbox, AI 개발 워크플로 추가",
+          "headline": "Google Labs\nPillowfort 공개",
+          "body": "Gemini 4로 2D·3D 게임 짓는 Google Labs Pillowfort다.",
+          "mini_headline": "Google Labs, Pillowfort 공개",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Xbox Series X"
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "이미지: Google"
               },
               {
                 "t": "p",
-                "x": "Microsoft가 Xbox 플랫폼 개발자 업데이트를 잇달아 내놨다. 게임 제출 때 거치던 첫 승인 단계를 없애고 리테일 콘솔을 devkit으로 바꿀 수 있게 했다. PlayFab 크로스플랫폼 무료 버전, 얼리 액세스 빌드를 플레이테스터와 리뷰어에게 안전하게 배포하는 새 Playtest 시스템도 들어갔다."
+                "x": "Google이 '실험적' 생성형 AI 게임 개발 프로젝트를 또 하나 공개했다. AI-generated 게임을 플레이하고 만드는 플랫폼 Google Playground를 내놓은 지 불과 몇 주 만이다. 새 도구의 이름은 'Pillowfort'로, '플레이 가능한 2D와 3D 게임을 만들고, 반복해 다듬고, 내보내기 위한 Google Labs의 실험적 캔버스'를 표방한다."
               },
               {
                 "t": "p",
-                "x": "전체 목록은 Xbox CTO Scott Van Vliet이 쓴 Xbox Wire 게시물에 실렸다. 반복되는 설정 작업은 AI가 다룰 수 있는 명령줄 인터페이스로 옮겨 \"게임 설정, 샌드박스 구성, 테스트 계정, 첫 로그인 같은 수동 Partner Center 작업을 스크립트로 처리할 수 있고 에이전트가 다루기 쉬운 워크플로로\" 바꾼다."
+                "x": "Google Labs 제품 매니저 Elliott Breece에 따르면 Gemini 4로 돌아가는 이 도구는 전문 개발자, 인디 게임 개발자와 나눈 대화에서 출발했다. Ustwo Studios와 plai는 여기서 오리지널 게임을 만들며 '무엇이 효과가 있는지' 기록했다."
               },
               {
                 "t": "p",
-                "x": "사전 콘셉트 승인 단계는 사라졌다. 회사는 이 덕분에 \"추가 심사 기간을 최대 14영업일 줄인다\"고 밝혔다. 신원·법률·안전·출시 인증 심사는 그대로다. 소식통에 따르면 Xbox는 Steam을 뒤덮은 AI-coded 게임 문제를 피할 수 있다고 자신한다. 이 밖의 변경 사항으로는 AMD FSR 4.1.2 업스케일링, 더 빠른 Mesa 기반 셰이더 컴파일러, 최대 10,000명 규모의 Playtest 빌드, 12월 4일부터 제공되는 일회용 리뷰 코드가 있다."
+                "x": "Breece는 \"기존 엔진은 간단한 아이디어 하나를 시험하는 데도 몇 시간씩 보일러플레이트 코딩을 요구하고, 텍스트만 쓰는 AI 게임 생성기는 슬롯머신처럼 느껴질 수 있다. 조금만 고쳐 달라고 해도 이미 잘 돌아가던 부분이 망가진다\"고 말했다. Pillowfort는 '아이디어나 스케치에서 출발해 몇 분 만에 플레이 가능한 2D 또는 3D 게임을 빚어낼 수 있는 웹 기반 게임 제작 캔버스'다."
               },
               {
                 "t": "p",
-                "x": "Van Vliet은 이번 변경이 \"시작\"이라며 몇 달에 걸쳐 개선이 더 이어진다고 말했다."
+                "x": "Google은 Pillowfort에 사용자가 올린 데이터를 자사 모델 학습에 절대 쓰지 않겠다고 약속했다. 사용자는 실행 중인 게임을 멈추고 화면에 동그라미를 치거나 스케치를 하거나 코멘트를 고정한다. 여기에 대화형 편집을 더하면 플레이테스트와 편집을 실시간으로 오갈 수 있다. 완성한 게임은 브라우저 링크로 플레이하거나 ZIP 파일로 내보내면 된다."
+              },
+              {
+                "t": "video",
+                "yt": "3Jp1vckrxhs"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Xbox、開発作業に\nAI支援を追加",
-          "body": "Xboxは開発ワークフローにAI支援を加え、承認の迅速化と製品版の開発機化も進める。",
-          "mini_headline": "Xbox、AI開発ワークフロー",
+          "headline": "Google Labsが\nPillowfort公開",
+          "body": "Google LabsのPillowfortはGemini 4で2D・3Dゲームを作れる。",
+          "mini_headline": "Google Labs、Pillowfort公開",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Xbox Series X"
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "画像：Google"
               },
               {
                 "t": "p",
-                "x": "MicrosoftはXboxプラットフォーム向けに、開発者を対象とした新たなアップデート群を発表した。ゲーム提出時の初期承認ステップの廃止、市販コンソールのdevkit化、PlayFabクロスプラットフォームの無料版、そしてアーリーアクセスビルドをプレイテスターやレビュアーに安全に配布する新しいPlaytestシステムなどが含まれる。"
+                "x": "Googleは、AI-generatedゲームを遊び、作るためのプラットフォーム「Google Playground」を公開してからわずか数週間で、新たな「実験的」生成AIゲーム開発の取り組みを発表した。「Pillowfort」と名付けられた新ツールは、「プレイ可能な2Dおよび3Dゲームを構築し、改良を重ね、書き出すためのGoogle Labsの実験的なキャンバス」だという。"
               },
               {
                 "t": "p",
-                "x": "全リストはXbox CTOのScott Van Vliet名義のXbox Wire投稿で発表された。反復的なセットアップ作業はAIで操作できるコマンドラインインターフェースに移り、「ゲーム設定、サンドボックス構成、テストアカウント、初回サインインといった手作業のPartner Centerタスクを、スクリプト化でき、エージェントが扱いやすいワークフローに」変えるという。"
+                "x": "Google LabsのプロダクトマネージャーであるElliott Breece氏によると、Gemini 4ベースの同ツールは、プロおよびインディーのゲーム開発者との対話をもとに作られた。Ustwo Studiosとplaiが同プラットフォームでオリジナルゲームを制作し、「何がうまくいくか」を記録したという。"
               },
               {
                 "t": "p",
-                "x": "事前のコンセプト承認ステップは撤廃され、同社は「追加審査を最大14営業日短縮する」としている。本人確認、法務、安全、リリース認証の審査は残る。関係者によると、XboxはSteamにあふれたAI-codedタイトルの問題を回避できると自信を持っている。その他の変更点は、AMD FSR 4.1.2によるアップスケーリング、より高速なMesaベースのシェーダーコンパイラー、最大10,000人規模のPlaytestビルド、12月4日からの使い切りレビューコードだ。"
+                "x": "「従来のエンジンは、簡単なアイデアを試すだけでも何時間ものボイラープレートコーディングを必要とする。一方、テキストのみのAIゲーム生成ツールはスロットマシンのように感じられることがある。少し手直しを頼んだ途端、すでに動いていた部分が壊れてしまうのだ」とBreece氏は述べた。Pillowfortは「アイデアやスケッチから始めて、数分でプレイ可能な2Dまたは3Dゲームを形にできる、Webベースのゲーム制作キャンバス」である。"
               },
               {
                 "t": "p",
-                "x": "Van Vliet氏は今回の変更を「始まり」と述べ、今後数か月でさらなる改善が見込まれるとした。"
+                "x": "Googleは、Pillowfortのユーザーがアップロードしたデータを自社モデルの学習に使うことは一切ないと約束している。ユーザーはプレイ中のゲームを一時停止し、画面上に丸を付けたり、スケッチしたり、コメントをピン留めしたりでき、対話による編集と組み合わせながら、プレイテストと編集をリアルタイムで切り替えられる。ゲームはブラウザのリンクから遊べるほか、ZIPファイルとして書き出すこともできる。"
+              },
+              {
+                "t": "video",
+                "yt": "3Jp1vckrxhs"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Xbox为常见开发\n流程加入AI辅助",
-          "body": "Xbox为常见开发流程加入AI支持，同时加快审批，并支持零售机转为开发机。",
-          "mini_headline": "Xbox加入AI开发流程",
+          "headline": "Google Labs推出\nPillowfort游戏工具",
+          "body": "Google Labs的Pillowfort基于Gemini 4，可制作2D和3D游戏。",
+          "mini_headline": "Google Labs推出Pillowfort",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Xbox Series X"
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "图片来源：Google"
               },
               {
                 "t": "p",
-                "x": "Microsoft宣布为Xbox平台推出一系列面向开发者的新更新，包括取消游戏提交的初始审批步骤、将零售主机转为开发机（devkit）、推出PlayFab跨平台免费版，以及用于向测试玩家和评测者安全分发抢先体验版本的全新Playtest系统。"
+                "x": "Google正在推出又一个“实验性”的生成式AI游戏开发项目，距其推出用于游玩和制作AI-generated游戏的平台Google Playground仅过去几周。这款名为“Pillowfort”的新工具是“Google Labs推出的实验性画布，用于构建、迭代和导出可游玩的2D与3D游戏”。"
               },
               {
                 "t": "p",
-                "x": "完整清单发布在署名为Xbox CTO Scott Van Vliet的Xbox Wire文章中。重复性的设置工作将转移到可由AI控制的命令行界面，把“游戏设置、沙盒配置、测试账号和首次登录等手动Partner Center任务变成可脚本化、便于智能体操作的工作流程”。"
+                "x": "Google Labs产品经理Elliott Breece解释说，这款基于Gemini 4的工具是在与专业及独立游戏开发者交流的基础上打造的，Ustwo Studios和plai已在该平台上制作原创游戏，以记录“哪些做法行之有效”。"
               },
               {
                 "t": "p",
-                "x": "前期概念审批步骤已被取消，该公司称此举“最多可节省14个工作日的额外审核”；身份、法律、安全和发布认证检查仍然保留。知情人士称，Xbox有信心避免曾充斥Steam的AI-coded游戏问题。其他变化包括：AMD FSR 4.1.2超分辨率、基于Mesa的更快着色器编译器、最多支持10,000名玩家的Playtest版本，以及自12月4日起提供的一次性评测码。"
+                "x": "Breece表示：“传统引擎仅仅为了测试一个简单想法，就需要数小时的样板代码编写；而纯文本的AI游戏生成器又像老虎机一样——你一要求微调，原本能用的部分就被破坏了。”Pillowfort是“一个基于网页的游戏创作画布，你可以从一个想法或草图出发，在几分钟内塑造出可游玩的2D或3D游戏”。"
               },
               {
                 "t": "p",
-                "x": "Van Vliet表示这些变化只是“一个开始”，未来几个月还将有更多改进。"
+                "x": "Google承诺，Pillowfort用户上传的数据绝不会被用于训练其模型。用户可以暂停正在运行的游戏，在屏幕上圈画、绘制草图或钉选评论，并结合对话式编辑，在试玩与编辑之间实时切换。游戏可通过浏览器链接游玩，也可导出为ZIP文件。"
+              },
+              {
+                "t": "video",
+                "yt": "3Jp1vckrxhs"
               }
             ]
           }
         },
         "es": {
-          "headline": "Xbox suma ayuda de IA a\nflujos comunes de desarrollo",
-          "body": "Xbox añade IA a flujos de desarrollo comunes, con aprobaciones más rápidas y consolas convertibles en devkits.",
-          "mini_headline": "Xbox suma IA al desarrollo",
+          "headline": "Google Labs presenta Pillowfort\npara crear juegos jugables",
+          "body": "Pillowfort, de Google Labs y basado en Gemini 4, permite crear, iterar y exportar juegos jugables en 2D y 3D.",
+          "mini_headline": "Google Labs presenta Pillowfort",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Xbox Series X"
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "Imagen: Google"
               },
               {
                 "t": "p",
-                "x": "Microsoft anunció una serie de nuevas actualizaciones para desarrolladores en la plataforma Xbox, entre ellas la eliminación del paso de aprobación inicial para el envío de juegos, la conversión de consolas comerciales en devkits, una versión gratuita de PlayFab multiplataforma y un nuevo sistema Playtest para distribuir de forma segura compilaciones de acceso anticipado a probadores y reseñadores."
+                "x": "Google presenta otra iniciativa \"experimental\" de desarrollo de juegos con IA generativa, apenas semanas después de lanzar Google Playground, una plataforma para jugar y crear juegos generados por IA (AI-generated). Su nueva herramienta, llamada \"Pillowfort\", es un \"lienzo experimental de Google Labs para crear, iterar y exportar juegos jugables en 2D y 3D\"."
               },
               {
                 "t": "p",
-                "x": "La lista completa se publicó en una entrada de Xbox Wire atribuida al CTO de Xbox, Scott Van Vliet. El trabajo repetitivo de configuración pasa a una interfaz de línea de comandos que puede controlarse con IA y convierte \"tareas manuales de Partner Center como la configuración del juego, la configuración del sandbox, las cuentas de prueba y el primer inicio de sesión en flujos de trabajo programables y aptos para agentes\"."
+                "x": "El gerente de producto de Google Labs Elliott Breece explicó que la herramienta, basada en Gemini 4, se construyó a partir de conversaciones con desarrolladores de juegos profesionales e independientes, y que Ustwo Studios y plai crearon juegos originales en la plataforma para documentar \"lo que funciona\"."
               },
               {
                 "t": "p",
-                "x": "Se eliminó el paso previo de aprobación del concepto, lo que según la empresa \"ahorra hasta 14 días hábiles de revisión adicional\"; se mantienen las verificaciones de identidad, legales, de seguridad y de certificación de lanzamiento. Según fuentes, Xbox confía en poder evitar los problemas con títulos AI-coded que han inundado Steam. Otros cambios: escalado AMD FSR 4.1.2, un compilador de shaders más rápido basado en Mesa, compilaciones Playtest para hasta 10.000 jugadores y códigos de reseña de un solo uso a partir del 4 de diciembre."
+                "x": "\"Los motores tradicionales exigen horas de código repetitivo solo para probar una idea sencilla, y los generadores de juegos con IA basados solo en texto pueden parecer una tragamonedas: rompen lo que ya funciona en cuanto pides un ajuste\", dijo Breece. Pillowfort es \"un lienzo web de creación de juegos en el que puedes partir de una idea o un boceto y dar forma a un juego jugable en 2D o 3D en minutos\"."
               },
               {
                 "t": "p",
-                "x": "Van Vliet dijo que los cambios son \"un comienzo\" y que se esperan más mejoras en los próximos meses."
+                "x": "Google promete que los datos que suben los usuarios de Pillowfort nunca se usan para entrenar sus modelos. Los usuarios pueden pausar una partida en curso para marcar con círculos, dibujar o fijar comentarios en pantalla, junto con ediciones conversacionales, y alternar entre pruebas de juego y edición en tiempo real. Los juegos pueden jugarse mediante un enlace en el navegador o exportarse como archivo ZIP."
+              },
+              {
+                "t": "video",
+                "yt": "3Jp1vckrxhs"
               }
             ]
           }
@@ -199,125 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Xbox, 개발 업무에\nAI 지원 추가",
-          "body": "Xbox가 개발 워크플로에 AI를 지원하고 승인 단축·개발 키트 전환도 더한다.",
-          "mini_headline": "Xbox, AI 개발 워크플로 추가",
+          "headline": "Google Labs\nPillowfort 공개",
+          "body": "Gemini 4로 2D·3D 게임 짓는 Google Labs Pillowfort다.",
+          "mini_headline": "Google Labs, Pillowfort 공개",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Xbox Series X"
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "이미지: Google"
               },
               {
                 "t": "p",
-                "x": "Microsoft가 Xbox 플랫폼용 개발자 업데이트를 잇달아 발표했다. 게임 제출 시 첫 승인 단계 폐지, 리테일 콘솔의 devkit 전환, PlayFab 크로스플랫폼 무료 버전, 그리고 얼리 액세스 빌드를 플레이테스터와 리뷰어에게 안전하게 배포하는 새 Playtest 시스템이 포함된다."
+                "x": "Google이 또 하나의 '실험적' 생성형 AI 게임 개발 프로젝트를 공개했다. AI-generated 게임을 플레이하고 만드는 플랫폼 Google Playground를 내놓은 지 불과 몇 주 만이다. 'Pillowfort'라는 이름의 새 도구는 '플레이 가능한 2D와 3D 게임을 만들고, 반복해 다듬고, 내보내기 위한 Google Labs의 실험적 캔버스'다."
               },
               {
                 "t": "p",
-                "x": "전체 목록은 Xbox CTO Scott Van Vliet 명의의 Xbox Wire 게시물로 공개됐다. 반복적인 설정 작업은 AI로 제어할 수 있는 명령줄 인터페이스로 옮겨, \"게임 설정, 샌드박스 구성, 테스트 계정, 첫 로그인 같은 수동 Partner Center 작업을 스크립트로 처리할 수 있고 에이전트가 다루기 쉬운 워크플로로\" 바꾼다."
+                "x": "Google Labs 제품 매니저 Elliott Breece는 Gemini 4 기반의 이 도구가 전문 개발자, 인디 게임 개발자와 나눈 대화를 토대로 만들어졌다고 설명했다. Ustwo Studios와 plai는 이 플랫폼에서 오리지널 게임을 만들며 '무엇이 효과가 있는지'를 기록했다."
               },
               {
                 "t": "p",
-                "x": "사전 콘셉트 승인 단계가 없어졌으며, 회사는 이로써 \"추가 심사 기간을 최대 14영업일 줄인다\"고 밝혔다. 신원·법률·안전·출시 인증 심사는 그대로 남는다. 소식통에 따르면 Xbox는 Steam을 뒤덮은 AI-coded 게임 문제를 피할 수 있다고 자신한다. 그 밖의 변경 사항은 AMD FSR 4.1.2 업스케일링, 더 빠른 Mesa 기반 셰이더 컴파일러, 최대 10,000명 규모의 Playtest 빌드, 12월 4일부터 제공되는 일회용 리뷰 코드다."
+                "x": "Breece는 \"기존 엔진은 간단한 아이디어 하나를 시험하는 데도 몇 시간씩 보일러플레이트 코딩을 요구하고, 텍스트만 쓰는 AI 게임 생성기는 슬롯머신처럼 느껴질 수 있다. 조금만 고쳐 달라고 해도 이미 잘 돌아가던 부분이 망가진다\"고 말했다. Pillowfort는 '아이디어나 스케치에서 출발해 몇 분 만에 플레이 가능한 2D 또는 3D 게임을 빚어낼 수 있는 웹 기반 게임 제작 캔버스'다."
               },
               {
                 "t": "p",
-                "x": "Van Vliet은 이번 변경이 \"시작\"이라며 앞으로 몇 달에 걸쳐 추가 개선이 이어질 것이라고 말했다."
+                "x": "Google은 Pillowfort 사용자가 올린 데이터를 자사 모델 학습에 절대 쓰지 않는다고 약속한다. 사용자는 실행 중인 게임을 멈추고 화면에 동그라미를 치거나 스케치하거나 코멘트를 고정할 수 있고, 여기에 대화형 편집을 더해 플레이테스트와 편집을 실시간으로 오갈 수 있다. 게임은 브라우저 링크로 플레이하거나 ZIP 파일로 내보낼 수 있다."
+              },
+              {
+                "t": "video",
+                "yt": "3Jp1vckrxhs"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Xbox、開発作業に\nAI支援を追加",
-          "body": "Xboxは開発ワークフローにAI支援を加え、承認の迅速化と製品版の開発機化も進める。",
-          "mini_headline": "Xbox、AI開発ワークフロー",
+          "headline": "Google Labsが\nPillowfort公開",
+          "body": "Google LabsのPillowfortはGemini 4で2D・3Dゲームを作れる。",
+          "mini_headline": "Google Labs、Pillowfort公開",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Xbox Series X"
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "画像：Google"
               },
               {
                 "t": "p",
-                "x": "MicrosoftはXboxプラットフォーム向けに、開発者を対象とした新たなアップデート群を発表した。ゲーム提出時の初期承認ステップの廃止、市販コンソールのdevkit化、PlayFabクロスプラットフォームの無料版、そしてアーリーアクセスビルドをプレイテスターやレビュアーに安全に配布する新しいPlaytestシステムなどが含まれる。"
+                "x": "Googleは、AI-generatedゲームを遊び、作るためのプラットフォーム「Google Playground」を公開してからわずか数週間で、新たな「実験的」生成AIゲーム開発の取り組みを発表した。「Pillowfort」と名付けられた新ツールは、「プレイ可能な2Dおよび3Dゲームを構築し、改良を重ね、書き出すためのGoogle Labsの実験的なキャンバス」だという。"
               },
               {
                 "t": "p",
-                "x": "全リストはXbox CTOのScott Van Vliet名義のXbox Wire投稿で発表された。反復的なセットアップ作業はAIで操作できるコマンドラインインターフェースに移り、「ゲーム設定、サンドボックス構成、テストアカウント、初回サインインといった手作業のPartner Centerタスクを、スクリプト化でき、エージェントが扱いやすいワークフローに」変えるという。"
+                "x": "Google LabsのプロダクトマネージャーであるElliott Breece氏によると、Gemini 4ベースの同ツールは、プロおよびインディーのゲーム開発者との対話をもとに作られた。Ustwo Studiosとplaiが同プラットフォームでオリジナルゲームを制作し、「何がうまくいくか」を記録したという。"
               },
               {
                 "t": "p",
-                "x": "事前のコンセプト承認ステップは撤廃され、同社は「追加審査を最大14営業日短縮する」としている。本人確認、法務、安全、リリース認証の審査は残る。関係者によると、XboxはSteamにあふれたAI-codedタイトルの問題を回避できると自信を持っている。その他の変更点は、AMD FSR 4.1.2によるアップスケーリング、より高速なMesaベースのシェーダーコンパイラー、最大10,000人規模のPlaytestビルド、12月4日からの使い切りレビューコードだ。"
+                "x": "「従来のエンジンは、簡単なアイデアを試すだけでも何時間ものボイラープレートコーディングを必要とする。一方、テキストのみのAIゲーム生成ツールはスロットマシンのように感じられることがある。少し手直しを頼んだ途端、すでに動いていた部分が壊れてしまうのだ」とBreece氏は述べた。Pillowfortは「アイデアやスケッチから始めて、数分でプレイ可能な2Dまたは3Dゲームを形にできる、Webベースのゲーム制作キャンバス」である。"
               },
               {
                 "t": "p",
-                "x": "Van Vliet氏は今回の変更を「始まり」と述べ、今後数か月でさらなる改善が見込まれるとした。"
+                "x": "Googleは、Pillowfortのユーザーがアップロードしたデータを自社モデルの学習に使うことは一切ないと約束している。ユーザーはプレイ中のゲームを一時停止し、画面上に丸を付けたり、スケッチしたり、コメントをピン留めしたりでき、対話による編集と組み合わせながら、プレイテストと編集をリアルタイムで切り替えられる。ゲームはブラウザのリンクから遊べるほか、ZIPファイルとして書き出すこともできる。"
+              },
+              {
+                "t": "video",
+                "yt": "3Jp1vckrxhs"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Xbox为常见开发\n流程加入AI辅助",
-          "body": "Xbox为常见开发流程加入AI支持，同时加快审批，并支持零售机转为开发机。",
-          "mini_headline": "Xbox加入AI开发流程",
+          "headline": "Google Labs推出\nPillowfort游戏工具",
+          "body": "Google Labs的Pillowfort基于Gemini 4，可制作2D和3D游戏。",
+          "mini_headline": "Google Labs推出Pillowfort",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Xbox Series X"
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "图片来源：Google"
               },
               {
                 "t": "p",
-                "x": "Microsoft宣布为Xbox平台推出一系列面向开发者的新更新，包括取消游戏提交的初始审批步骤、将零售主机转为开发机（devkit）、推出PlayFab跨平台免费版，以及用于向测试玩家和评测者安全分发抢先体验版本的全新Playtest系统。"
+                "x": "Google正在推出又一个“实验性”的生成式AI游戏开发项目，距其推出用于游玩和制作AI-generated游戏的平台Google Playground仅过去几周。这款名为“Pillowfort”的新工具是“Google Labs推出的实验性画布，用于构建、迭代和导出可游玩的2D与3D游戏”。"
               },
               {
                 "t": "p",
-                "x": "完整清单发布在署名为Xbox CTO Scott Van Vliet的Xbox Wire文章中。重复性的设置工作将转移到可由AI控制的命令行界面，把“游戏设置、沙盒配置、测试账号和首次登录等手动Partner Center任务变成可脚本化、便于智能体操作的工作流程”。"
+                "x": "Google Labs产品经理Elliott Breece解释说，这款基于Gemini 4的工具是在与专业及独立游戏开发者交流的基础上打造的，Ustwo Studios和plai已在该平台上制作原创游戏，以记录“哪些做法行之有效”。"
               },
               {
                 "t": "p",
-                "x": "前期概念审批步骤已被取消，该公司称此举“最多可节省14个工作日的额外审核”；身份、法律、安全和发布认证检查仍然保留。知情人士称，Xbox有信心避免曾充斥Steam的AI-coded游戏问题。其他变化包括：AMD FSR 4.1.2超分辨率、基于Mesa的更快着色器编译器、最多支持10,000名玩家的Playtest版本，以及自12月4日起提供的一次性评测码。"
+                "x": "Breece表示：“传统引擎仅仅为了测试一个简单想法，就需要数小时的样板代码编写；而纯文本的AI游戏生成器又像老虎机一样——你一要求微调，原本能用的部分就被破坏了。”Pillowfort是“一个基于网页的游戏创作画布，你可以从一个想法或草图出发，在几分钟内塑造出可游玩的2D或3D游戏”。"
               },
               {
                 "t": "p",
-                "x": "Van Vliet表示这些变化只是“一个开始”，未来几个月还将有更多改进。"
+                "x": "Google承诺，Pillowfort用户上传的数据绝不会被用于训练其模型。用户可以暂停正在运行的游戏，在屏幕上圈画、绘制草图或钉选评论，并结合对话式编辑，在试玩与编辑之间实时切换。游戏可通过浏览器链接游玩，也可导出为ZIP文件。"
+              },
+              {
+                "t": "video",
+                "yt": "3Jp1vckrxhs"
               }
             ]
           }
         },
         "es": {
-          "headline": "Xbox suma ayuda de IA a\nflujos comunes de desarrollo",
-          "body": "Xbox añade IA a flujos de desarrollo comunes, con aprobaciones más rápidas y consolas convertibles en devkits.",
-          "mini_headline": "Xbox suma IA al desarrollo",
+          "headline": "Google Labs presenta Pillowfort\npara crear juegos jugables",
+          "body": "Pillowfort, de Google Labs y basado en Gemini 4, permite crear, iterar y exportar juegos jugables en 2D y 3D.",
+          "mini_headline": "Google Labs presenta Pillowfort",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Xbox Series X"
+                "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+                "cap": "Imagen: Google"
               },
               {
                 "t": "p",
-                "x": "Microsoft anunció una serie de nuevas actualizaciones para desarrolladores en la plataforma Xbox, entre ellas la eliminación del paso de aprobación inicial para el envío de juegos, la conversión de consolas comerciales en devkits, una versión gratuita de PlayFab multiplataforma y un nuevo sistema Playtest para distribuir de forma segura compilaciones de acceso anticipado a probadores y reseñadores."
+                "x": "Google presenta otra iniciativa \"experimental\" de desarrollo de juegos con IA generativa, apenas semanas después de lanzar Google Playground, una plataforma para jugar y crear juegos generados por IA (AI-generated). Su nueva herramienta, llamada \"Pillowfort\", es un \"lienzo experimental de Google Labs para crear, iterar y exportar juegos jugables en 2D y 3D\"."
               },
               {
                 "t": "p",
-                "x": "La lista completa se publicó en una entrada de Xbox Wire atribuida al CTO de Xbox, Scott Van Vliet. El trabajo repetitivo de configuración pasa a una interfaz de línea de comandos que puede controlarse con IA y convierte \"tareas manuales de Partner Center como la configuración del juego, la configuración del sandbox, las cuentas de prueba y el primer inicio de sesión en flujos de trabajo programables y aptos para agentes\"."
+                "x": "El gerente de producto de Google Labs Elliott Breece explicó que la herramienta, basada en Gemini 4, se construyó a partir de conversaciones con desarrolladores de juegos profesionales e independientes, y que Ustwo Studios y plai crearon juegos originales en la plataforma para documentar \"lo que funciona\"."
               },
               {
                 "t": "p",
-                "x": "Se eliminó el paso previo de aprobación del concepto, lo que según la empresa \"ahorra hasta 14 días hábiles de revisión adicional\"; se mantienen las verificaciones de identidad, legales, de seguridad y de certificación de lanzamiento. Según fuentes, Xbox confía en poder evitar los problemas con títulos AI-coded que han inundado Steam. Otros cambios: escalado AMD FSR 4.1.2, un compilador de shaders más rápido basado en Mesa, compilaciones Playtest para hasta 10.000 jugadores y códigos de reseña de un solo uso a partir del 4 de diciembre."
+                "x": "\"Los motores tradicionales exigen horas de código repetitivo solo para probar una idea sencilla, y los generadores de juegos con IA basados solo en texto pueden parecer una tragamonedas: rompen lo que ya funciona en cuanto pides un ajuste\", dijo Breece. Pillowfort es \"un lienzo web de creación de juegos en el que puedes partir de una idea o un boceto y dar forma a un juego jugable en 2D o 3D en minutos\"."
               },
               {
                 "t": "p",
-                "x": "Van Vliet dijo que los cambios son \"un comienzo\" y que se esperan más mejoras en los próximos meses."
+                "x": "Google promete que los datos que suben los usuarios de Pillowfort nunca se usan para entrenar sus modelos. Los usuarios pueden pausar una partida en curso para marcar con círculos, dibujar o fijar comentarios en pantalla, junto con ediciones conversacionales, y alternar entre pruebas de juego y edición en tiempo real. Los juegos pueden jugarse mediante un enlace en el navegador o exportarse como archivo ZIP."
+              },
+              {
+                "t": "video",
+                "yt": "3Jp1vckrxhs"
               }
             ]
           }
@@ -325,15 +365,15 @@
       }
     },
     {
-      "id": "directx-sm610-neural-rendering",
-      "source_lang": "en",
+      "id": "overseeker-ai-voice-face",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "DirectX, 벤더 공통\n뉴럴 렌더링 API",
-      "body": "벤더 공통 LinAlg Matrix로 Evolve 추론이 최대 10배 빨라졌다.",
-      "mini_headline": "DirectX 뉴럴 렌더링 API",
+      "headline": "전 프롬 개발자의 신작\nAI 음성·표정 시행착오",
+      "body": "전 프롬 개발자 Hytacka가 신작 AI 음성·표정 작업의 시행착오를 밝혔다.",
+      "mini_headline": "전 프롬 개발자와 AI 음성",
       "tool": "Games",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+      "source": "Game*Spark",
+      "url": "http://www.gamespark.jp/article/2026/12/03/175649.html",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -341,385 +381,375 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Microsoft가 DirectX 12 Agility SDK 1.621과 Shader Model 6.10을 정식 출시했다. PC 게임이 뉴럴 렌더링으로 넘어가는 길목에 중요한 이정표를 하나 더 세운 셈이다."
-          },
-          {
-            "t": "p",
-            "x": "핵심은 Microsoft가 내놓은 벤더 공통 선형대수 API, LinAlg Matrix다. 특수 행렬 가속 하드웨어를 공통 HLSL 인터페이스로 열어 주므로 개발자는 벤더별 구현을 따로 만들지 않고도 머신러닝 작업을 렌더링 파이프라인에 바로 넣는다. 쓰임새는 뉴럴 텍스처 압축, 뉴럴 머티리얼, 레이 트레이싱 디노이징, Neural Radiance Caching(NRC) 등이다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-            "cap": "Traverse Research의 Evolve GPU 벤치마크에서 LinAlg Matrix API를 쓰자 Neural Radiance Caching 추론 속도가 4X~10X 올랐다."
-          },
-          {
-            "t": "p",
-            "x": "Traverse Research에 따르면 새 행렬 기능을 쓴 Evolve 벤치마크에서 NRC 추론이 4X~10X 빨라졌다. 모든 NVIDIA RTX GPUs(개발자 드라이버), AMD Radeon RX 9000 시리즈, Intel Arc B-Series, 일부 Core/Core Ultra 칩을 지원하고 Qualcomm도 지원할 예정이다."
+            "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
           },
           {
             "t": "video",
-            "yt": "1yuRQ2EhWWQ"
+            "yt": "Fx833cu8vgQ"
           },
           {
             "t": "p",
-            "x": "이번 릴리스에는 Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth, DebugBreak도 들어갔다. 기존 게임 성능이 오르지는 않는다. 대신 표준화된 API 위에서 뉴럴 렌더링의 토대를 놓는다."
+            "x": "프롬 소프트웨어 출신으로 ARPG 『Rise of Rebellion～地罰上らば竜の降る～』의 개발자로 알려진 Hytacka가 신작 『OVERSEEKER』의 첫 제작 영상을 올렸다. 게임 개발 말고 다른 일도 하면서 제작을 이어 가는 Hytacka는 부족한 리소스를 AI와 간편한 캡처 기술로 메우는 방법을 소개했다."
+          },
+          {
+            "t": "p",
+            "x": "페이셜 애니메이션은 Unreal Engine의 Live Link Face로 해결했다. 스마트폰 전면 카메라로 찍은 자기 얼굴 움직임이 Unreal Engine 속 캐릭터에 그대로 옮겨지니 '진입 장벽이 엄청나게 낮다'는 설명이다."
+          },
+          {
+            "t": "p",
+            "x": "음성은 AI 음성 생성 서비스 ElevenLabs로 만든다. V2에서 V3로 넘어오며 가장 크게 바뀐 점은 이른바 '감정 태그'다. 텍스트에 괄호로 감싼 지시를 넣으면 연기를 세밀하게 지정할 수 있다. 다만 V3부터는 앞 문장과 다음 문장이 마치 다른 캐릭터의 대사처럼 들리는 일이 잦아, 일관성을 위해 V2로 되돌린 적도 있다고 한다."
+          },
+          {
+            "t": "p",
+            "x": "게임은 영어 음성으로 만들고 있다. 일본어 음성은 개발 막바지에 넣는 편이 AI 덕을 가장 많이 본다는 게 Hytacka의 판단이다."
+          },
+          {
+            "t": "p",
+            "x": "적어도 Hytacka에게 AI는 구세주라기보다, 쓰는 법을 스스로 계속 다듬어야 하는 믿음직한 도구에 가까워 보인다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "DirectX gets a cross-vendor\nneural rendering API",
-          "body": "Shader Model 6.10 adds LinAlg Matrix, a cross-vendor matrix API, showing up to 10x faster inference in Evolve.",
-          "mini_headline": "DirectX neural rendering API",
+        "ja": {
+          "headline": "元フロム開発者の新作\nAI音声と表情の試行錯誤",
+          "body": "元フロム開発者Hytacka氏が新作のAIボイスと表情制作の試行錯誤を明かした。",
+          "mini_headline": "元フロム開発者とAI音声",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming."
-              },
-              {
-                "t": "p",
-                "x": "The centerpiece is LinAlg Matrix, Microsoft's cross-vendor linear algebra API. By exposing specialized matrix acceleration hardware through a common HLSL interface, it lets developers integrate machine learning workloads directly into their rendering pipelines without separate vendor-specific implementations — for neural texture compression, neural materials, ray tracing denoising and Neural Radiance Caching (NRC)."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-                "cap": "Traverse Research's Evolve GPU benchmark achieves 4X to 10X faster Neural Radiance Caching inference with the LinAlg Matrix API."
-              },
-              {
-                "t": "p",
-                "x": "Traverse Research says the new matrix capabilities accelerated NRC inference in its Evolve benchmark by 4X to 10X. Support: all NVIDIA RTX GPUs (developer driver), AMD Radeon RX 9000 series, Intel Arc B-Series and select Core/Core Ultra chips; Qualcomm planned."
+                "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
               },
               {
                 "t": "video",
-                "yt": "1yuRQ2EhWWQ"
+                "yt": "Fx833cu8vgQ"
               },
               {
                 "t": "p",
-                "x": "The release also adds Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth and DebugBreak. It won't boost existing games, but lays groundwork for neural rendering under a standardized API."
+                "x": "元フロム・ソフトウェア所属で、ARPG『Rise of Rebellion～地罰上らば竜の降る～』の開発者として知られるHytacka氏が、新作ゲーム『OVERSEEKER』のゲーム制作動画第一弾を公開しました。ゲーム開発以外の仕事と並行して制作を続けている同氏が、その限られたリソースをAIや手軽なキャプチャ技術でどのように補っているかについて語りました。"
+              },
+              {
+                "t": "p",
+                "x": "フェイシャルアニメーションには、Unreal EngineのLive Link Faceを用いる手法を採用。スマートフォンのインカメラで撮影した自分の顔の動きを、そのままUnreal Engine上のキャラクターに適用でき、「めちゃくちゃ敷居が低い」と語られています。"
+              },
+              {
+                "t": "p",
+                "x": "ボイスには、AI音声生成サービスのElevenLabsを使用。V2からV3へのアップデートで大きかったのが、通称「感情タグ」の導入で、テキスト中に括弧で囲んだ指示を差し込み細かく演技を指定できるようになったとのこと。一方でV3以降は前の文と次の文でまるで別のキャラクターが喋っているかのように聞こえることが多々あり、V2に戻して一貫性を優先したこともあったといいます。"
+              },
+              {
+                "t": "p",
+                "x": "本作は英語音声で制作が進められており、日本語音声は開発期間の最後のほうで実装するのが、AIの恩恵をもっとも受けられる方法だと語っています。"
+              },
+              {
+                "t": "p",
+                "x": "少なくともHytacka氏の場合、AIは救世主というより、使い方を自分で磨き続ける必要のある頼もしい道具、と言うのが実態に近いようです。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Ex-FromSoftware dev's new game:\ntrying AI voices and faces",
+          "body": "Former FromSoftware developer Hytacka shared trial and error with AI voices and facial animation for a new game.",
+          "mini_headline": "Ex-FromSoftware dev and AI voices",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
+              },
+              {
+                "t": "video",
+                "yt": "Fx833cu8vgQ"
+              },
+              {
+                "t": "p",
+                "x": "Hytacka, formerly of FromSoftware and known as the developer of the ARPG \"Rise of Rebellion～地罰上らば竜の降る～\", has released the first development video for the new game \"OVERSEEKER.\" Hytacka, who continues production alongside work outside game development, talked about how AI and easy-to-use capture techniques make up for limited resources."
+              },
+              {
+                "t": "p",
+                "x": "For facial animation, Hytacka adopted a method using Live Link Face for Unreal Engine. Facial movements filmed with a smartphone's front camera can be applied directly to a character in Unreal Engine, which Hytacka described as having an \"incredibly low barrier to entry.\""
+              },
+              {
+                "t": "p",
+                "x": "For voices, Hytacka uses the AI voice generation service ElevenLabs. A major change in the update from V2 to V3 was the introduction of so-called \"emotion tags,\" which let creators insert instructions in brackets into the text to direct the performance in detail. On the other hand, from V3 onward it often sounded as if a completely different character were speaking from one sentence to the next, and at times Hytacka switched back to V2 to prioritize consistency."
+              },
+              {
+                "t": "p",
+                "x": "The game is being produced with English voices, and Hytacka said that implementing Japanese voices toward the end of development is the way to benefit most from AI."
+              },
+              {
+                "t": "p",
+                "x": "At least in Hytacka's case, AI seems less a savior than a dependable tool whose use has to be continually refined."
               }
             ]
           }
         },
         "ko": {
-          "headline": "DirectX, 벤더 공통\n뉴럴 렌더링 API",
-          "body": "벤더 공통 LinAlg Matrix로 Evolve 추론이 최대 10배 빨라졌다.",
-          "mini_headline": "DirectX 뉴럴 렌더링 API",
+          "headline": "전 프롬 개발자의 신작\nAI 음성·표정 시행착오",
+          "body": "전 프롬 개발자 Hytacka가 신작 AI 음성·표정 작업의 시행착오를 밝혔다.",
+          "mini_headline": "전 프롬 개발자와 AI 음성",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Microsoft가 DirectX 12 Agility SDK 1.621과 Shader Model 6.10을 정식 출시했다. PC 게임이 뉴럴 렌더링으로 넘어가는 길목에 중요한 이정표를 하나 더 세운 셈이다."
-              },
-              {
-                "t": "p",
-                "x": "핵심은 Microsoft가 내놓은 벤더 공통 선형대수 API, LinAlg Matrix다. 특수 행렬 가속 하드웨어를 공통 HLSL 인터페이스로 열어 주므로 개발자는 벤더별 구현을 따로 만들지 않고도 머신러닝 작업을 렌더링 파이프라인에 바로 넣는다. 쓰임새는 뉴럴 텍스처 압축, 뉴럴 머티리얼, 레이 트레이싱 디노이징, Neural Radiance Caching(NRC) 등이다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-                "cap": "Traverse Research의 Evolve GPU 벤치마크에서 LinAlg Matrix API를 쓰자 Neural Radiance Caching 추론 속도가 4X~10X 올랐다."
-              },
-              {
-                "t": "p",
-                "x": "Traverse Research에 따르면 새 행렬 기능을 쓴 Evolve 벤치마크에서 NRC 추론이 4X~10X 빨라졌다. 모든 NVIDIA RTX GPUs(개발자 드라이버), AMD Radeon RX 9000 시리즈, Intel Arc B-Series, 일부 Core/Core Ultra 칩을 지원하고 Qualcomm도 지원할 예정이다."
+                "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
               },
               {
                 "t": "video",
-                "yt": "1yuRQ2EhWWQ"
+                "yt": "Fx833cu8vgQ"
               },
               {
                 "t": "p",
-                "x": "이번 릴리스에는 Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth, DebugBreak도 들어갔다. 기존 게임 성능이 오르지는 않는다. 대신 표준화된 API 위에서 뉴럴 렌더링의 토대를 놓는다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "DirectXに各社共通の\nニューラル描画API",
-          "body": "各社共通のLinAlg Matrixで、Evolveの推論が最大10倍速くなった。",
-          "mini_headline": "DirectXのニューラル描画API",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
+                "x": "프롬 소프트웨어 출신으로 ARPG 『Rise of Rebellion～地罰上らば竜の降る～』의 개발자로 알려진 Hytacka가 신작 『OVERSEEKER』의 첫 제작 영상을 올렸다. 게임 개발 말고 다른 일도 하면서 제작을 이어 가는 Hytacka는 부족한 리소스를 AI와 간편한 캡처 기술로 메우는 방법을 소개했다."
               },
               {
                 "t": "p",
-                "x": "MicrosoftはDirectX 12 Agility SDK 1.621とShader Model 6.10を正式リリースした。PCゲームにおけるニューラルレンダリングへの移行で、また一つ大きな節目となる。"
+                "x": "페이셜 애니메이션은 Unreal Engine의 Live Link Face로 해결했다. 스마트폰 전면 카메라로 찍은 자기 얼굴 움직임이 Unreal Engine 속 캐릭터에 그대로 옮겨지니 '진입 장벽이 엄청나게 낮다'는 설명이다."
               },
               {
                 "t": "p",
-                "x": "中心となるのは、Microsoftのベンダー共通の線形代数APIであるLinAlg Matrixだ。専用の行列演算アクセラレーションハードウェアを共通のHLSLインターフェースで公開することで、開発者はベンダーごとの個別実装なしに機械学習の処理をレンダリングパイプラインへ直接組み込める。用途はニューラルテクスチャ圧縮、ニューラルマテリアル、レイトレーシングのノイズ除去、Neural Radiance Caching（NRC）などだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-                "cap": "Traverse ResearchのEvolve GPUベンチマークは、LinAlg Matrix APIによりNeural Radiance Cachingの推論を4X〜10X高速化した。"
+                "x": "음성은 AI 음성 생성 서비스 ElevenLabs로 만든다. V2에서 V3로 넘어오며 가장 크게 바뀐 점은 이른바 '감정 태그'다. 텍스트에 괄호로 감싼 지시를 넣으면 연기를 세밀하게 지정할 수 있다. 다만 V3부터는 앞 문장과 다음 문장이 마치 다른 캐릭터의 대사처럼 들리는 일이 잦아, 일관성을 위해 V2로 되돌린 적도 있다고 한다."
               },
               {
                 "t": "p",
-                "x": "Traverse Researchによると、新しい行列機能によりEvolveベンチマークでのNRC推論が4X〜10X高速化した。対応するのはすべてのNVIDIA RTX GPUs（開発者向けドライバー）、AMD Radeon RX 9000シリーズ、Intel Arc B-Series、一部のCore/Core Ultraチップで、Qualcommも対応予定だ。"
-              },
-              {
-                "t": "video",
-                "yt": "1yuRQ2EhWWQ"
+                "x": "게임은 영어 음성으로 만들고 있다. 일본어 음성은 개발 막바지에 넣는 편이 AI 덕을 가장 많이 본다는 게 Hytacka의 판단이다."
               },
               {
                 "t": "p",
-                "x": "今回のリリースではVariable GroupShared Memory、Group Wave Index、TriangleObjectPositions、UAVs of Depth、DebugBreakも追加された。既存のゲームが速くなるわけではないが、標準化されたAPIのもとでニューラルレンダリングの土台を築く。"
+                "x": "적어도 Hytacka에게 AI는 구세주라기보다, 쓰는 법을 스스로 계속 다듬어야 하는 믿음직한 도구에 가까워 보인다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "DirectX推出跨厂商\n神经渲染API",
-          "body": "跨厂商API LinAlg Matrix让Evolve推理最高提速10倍。",
-          "mini_headline": "DirectX神经渲染API",
+          "headline": "前From社开发者新作\nAI配音与表情的摸索",
+          "body": "前From社开发者Hytacka公开了新作中AI配音与表情制作的反复尝试。",
+          "mini_headline": "前From社开发者与AI配音",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Microsoft正式发布DirectX 12 Agility SDK 1.621和Shader Model 6.10，标志着PC游戏向神经渲染转型的又一重要里程碑。"
-              },
-              {
-                "t": "p",
-                "x": "核心是Microsoft的跨厂商线性代数API LinAlg Matrix。它通过通用的HLSL接口开放专用矩阵加速硬件，让开发者无需针对各厂商单独实现，就能把机器学习负载直接整合进渲染管线，用于神经纹理压缩、神经材质、光线追踪降噪和Neural Radiance Caching（NRC）。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-                "cap": "Traverse Research的Evolve GPU基准测试借助LinAlg Matrix API，将Neural Radiance Caching推理速度提升4X至10X。"
-              },
-              {
-                "t": "p",
-                "x": "Traverse Research表示，新的矩阵功能使其Evolve基准测试中的NRC推理提速4X至10X。支持范围：所有NVIDIA RTX GPUs（开发者驱动）、AMD Radeon RX 9000系列、Intel Arc B-Series及部分Core/Core Ultra芯片；Qualcomm已在计划中。"
+                "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
               },
               {
                 "t": "video",
-                "yt": "1yuRQ2EhWWQ"
+                "yt": "Fx833cu8vgQ"
               },
               {
                 "t": "p",
-                "x": "此次发布还新增了Variable GroupShared Memory、Group Wave Index、TriangleObjectPositions、UAVs of Depth和DebugBreak。它不会提升现有游戏的性能，但为标准化API下的神经渲染奠定了基础。"
+                "x": "曾任职于FromSoftware、以ARPG《Rise of Rebellion～地罰上らば竜の降る～》开发者身份为人所知的Hytacka，公开了新作《OVERSEEKER》的第一支游戏制作视频。这位在游戏开发之外的工作之余坚持制作的开发者，讲述了如何用AI和简便的捕捉技术来弥补有限的资源。"
+              },
+              {
+                "t": "p",
+                "x": "面部动画采用了借助Unreal Engine的Live Link Face的方法。用智能手机前置摄像头拍下自己的面部动作，即可直接套用到Unreal Engine中的角色上，据称“门槛低得惊人”。"
+              },
+              {
+                "t": "p",
+                "x": "配音则使用AI语音生成服务ElevenLabs。从V2更新到V3，最大的变化是引入了俗称“情感标签”的功能，可以在文本中插入用括号括起的指示，细致地指定表演。另一方面，V3之后常常出现前一句和后一句听起来像完全不同的角色在说话的情况，因此也曾退回V2，以一致性为优先。"
+              },
+              {
+                "t": "p",
+                "x": "本作目前以英语配音进行制作，Hytacka表示，在开发后期再实装日语配音，是最能享受AI红利的方式。"
+              },
+              {
+                "t": "p",
+                "x": "至少就Hytacka而言，与其说AI是救世主，不如说它更接近一种需要自己不断打磨用法的可靠工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DirectX suma una API común de\nrenderizado neural",
-          "body": "Shader Model 6.10 añade LinAlg Matrix, API de matrices multifabricante que acelera hasta 10x la inferencia en Evolve.",
-          "mini_headline": "API de renderizado neural en DirectX",
+          "headline": "Exdesarrollador de FromSoftware\nensaya voces y gestos con IA",
+          "body": "El exdesarrollador de FromSoftware Hytacka relató sus pruebas con voces por IA y gestos faciales en su nuevo juego.",
+          "mini_headline": "Exdesarrollador de FromSoftware e IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Microsoft lanzó oficialmente DirectX 12 Agility SDK 1.621 y Shader Model 6.10, otro hito importante en la transición hacia el renderizado neural en los juegos de PC."
-              },
-              {
-                "t": "p",
-                "x": "La pieza central es LinAlg Matrix, la API de álgebra lineal de Microsoft común a todos los fabricantes. Al exponer el hardware especializado de aceleración de matrices mediante una interfaz HLSL común, permite a los desarrolladores integrar cargas de aprendizaje automático directamente en sus pipelines de renderizado sin implementaciones específicas para cada fabricante: compresión neural de texturas, materiales neurales, eliminación de ruido en trazado de rayos y Neural Radiance Caching (NRC)."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-                "cap": "El benchmark de GPU Evolve de Traverse Research logra una inferencia de Neural Radiance Caching de 4X a 10X más rápida con la API LinAlg Matrix."
-              },
-              {
-                "t": "p",
-                "x": "Traverse Research afirma que las nuevas capacidades de matrices aceleraron de 4X a 10X la inferencia NRC en su benchmark Evolve. Compatibilidad: todas las GPUs NVIDIA RTX (controlador para desarrolladores), la serie AMD Radeon RX 9000, Intel Arc B-Series y algunos chips Core/Core Ultra; Qualcomm, prevista."
+                "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
               },
               {
                 "t": "video",
-                "yt": "1yuRQ2EhWWQ"
+                "yt": "Fx833cu8vgQ"
               },
               {
                 "t": "p",
-                "x": "La versión también añade Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth y DebugBreak. No mejorará los juegos existentes, pero sienta las bases del renderizado neural bajo una API estandarizada."
+                "x": "Hytacka, antiguo integrante de FromSoftware y conocido como desarrollador del ARPG \"Rise of Rebellion～地罰上らば竜の降る～\", publicó el primer video sobre la creación de su nuevo juego, \"OVERSEEKER\". Hytacka, que compagina la producción con trabajos ajenos al desarrollo de juegos, explicó cómo compensa sus recursos limitados con IA y técnicas de captura sencillas."
+              },
+              {
+                "t": "p",
+                "x": "Para la animación facial adoptó un método que usa Live Link Face de Unreal Engine. Los movimientos de su propio rostro, grabados con la cámara frontal de un smartphone, pueden aplicarse directamente a un personaje en Unreal Engine, algo que describió como de \"barrera de entrada bajísima\"."
+              },
+              {
+                "t": "p",
+                "x": "Para las voces utiliza ElevenLabs, un servicio de generación de voz con IA. El gran cambio de la actualización de V2 a V3 fue la introducción de las llamadas \"etiquetas de emoción\", que permiten insertar en el texto indicaciones entre paréntesis para especificar la interpretación con detalle. En cambio, desde V3 a menudo sonaba como si un personaje completamente distinto hablara de una frase a la siguiente, y en ocasiones volvió a V2 para priorizar la coherencia."
+              },
+              {
+                "t": "p",
+                "x": "El juego se está produciendo con voces en inglés, y según explicó, implementar las voces en japonés hacia el final del desarrollo es la forma de aprovechar al máximo los beneficios de la IA."
+              },
+              {
+                "t": "p",
+                "x": "Al menos en el caso de Hytacka, la IA parece ser menos un salvador que una herramienta fiable cuyo uso hay que seguir puliendo por cuenta propia."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "DirectX, 벤더 공통\n뉴럴 렌더링 API",
-          "body": "벤더 공통 LinAlg Matrix로 Evolve 추론이 최대 10배 빨라졌다.",
-          "mini_headline": "DirectX 뉴럴 렌더링 API",
+        "en": {
+          "headline": "Ex-FromSoftware dev's new game:\ntrying AI voices and faces",
+          "body": "Former FromSoftware developer Hytacka shared trial and error with AI voices and facial animation for a new game.",
+          "mini_headline": "Ex-FromSoftware dev and AI voices",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Microsoft가 DirectX 12 Agility SDK 1.621과 Shader Model 6.10을 정식 출시했다. PC 게임이 뉴럴 렌더링으로 넘어가는 과정에서 또 하나의 중요한 이정표다."
-              },
-              {
-                "t": "p",
-                "x": "핵심은 Microsoft의 벤더 공통 선형대수 API인 LinAlg Matrix다. 특수 행렬 가속 하드웨어를 공통 HLSL 인터페이스로 노출해, 개발자가 벤더별 구현을 따로 만들지 않고도 머신러닝 작업을 렌더링 파이프라인에 직접 통합할 수 있게 한다. 뉴럴 텍스처 압축, 뉴럴 머티리얼, 레이 트레이싱 디노이징, Neural Radiance Caching(NRC) 등에 쓰인다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-                "cap": "Traverse Research의 Evolve GPU 벤치마크는 LinAlg Matrix API로 Neural Radiance Caching 추론 속도를 4X~10X 높였다."
-              },
-              {
-                "t": "p",
-                "x": "Traverse Research는 새 행렬 기능으로 Evolve 벤치마크의 NRC 추론이 4X~10X 빨라졌다고 밝혔다. 지원 대상은 모든 NVIDIA RTX GPUs(개발자 드라이버), AMD Radeon RX 9000 시리즈, Intel Arc B-Series, 일부 Core/Core Ultra 칩이며 Qualcomm은 지원 예정이다."
+                "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
               },
               {
                 "t": "video",
-                "yt": "1yuRQ2EhWWQ"
+                "yt": "Fx833cu8vgQ"
               },
               {
                 "t": "p",
-                "x": "이번 릴리스에는 Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth, DebugBreak도 추가됐다. 기존 게임 성능을 끌어올리지는 않지만, 표준화된 API 아래에서 뉴럴 렌더링의 토대를 마련한다."
+                "x": "Hytacka, formerly of FromSoftware and known as the developer of the ARPG \"Rise of Rebellion～地罰上らば竜の降る～\", has released the first development video for the new game \"OVERSEEKER.\" Hytacka, who continues production alongside work outside game development, talked about how AI and easy-to-use capture techniques make up for limited resources."
+              },
+              {
+                "t": "p",
+                "x": "For facial animation, Hytacka adopted a method using Live Link Face for Unreal Engine. Facial movements filmed with a smartphone's front camera can be applied directly to a character in Unreal Engine, which Hytacka described as having an \"incredibly low barrier to entry.\""
+              },
+              {
+                "t": "p",
+                "x": "For voices, Hytacka uses the AI voice generation service ElevenLabs. A major change in the update from V2 to V3 was the introduction of so-called \"emotion tags,\" which let creators insert instructions in brackets into the text to direct the performance in detail. On the other hand, from V3 onward it often sounded as if a completely different character were speaking from one sentence to the next, and at times Hytacka switched back to V2 to prioritize consistency."
+              },
+              {
+                "t": "p",
+                "x": "The game is being produced with English voices, and Hytacka said that implementing Japanese voices toward the end of development is the way to benefit most from AI."
+              },
+              {
+                "t": "p",
+                "x": "At least in Hytacka's case, AI seems less a savior than a dependable tool whose use has to be continually refined."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "DirectXに各社共通の\nニューラル描画API",
-          "body": "各社共通のLinAlg Matrixで、Evolveの推論が最大10倍速くなった。",
-          "mini_headline": "DirectXのニューラル描画API",
+        "ko": {
+          "headline": "전 프롬 개발자의 신작\nAI 음성·표정 시행착오",
+          "body": "전 프롬 개발자 Hytacka가 신작의 AI 음성과 표정 제작 시행착오를 밝혔다.",
+          "mini_headline": "전 프롬 개발자와 AI 음성",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
-              },
-              {
-                "t": "p",
-                "x": "MicrosoftはDirectX 12 Agility SDK 1.621とShader Model 6.10を正式リリースした。PCゲームにおけるニューラルレンダリングへの移行で、また一つ大きな節目となる。"
-              },
-              {
-                "t": "p",
-                "x": "中心となるのは、Microsoftのベンダー共通の線形代数APIであるLinAlg Matrixだ。専用の行列演算アクセラレーションハードウェアを共通のHLSLインターフェースで公開することで、開発者はベンダーごとの個別実装なしに機械学習の処理をレンダリングパイプラインへ直接組み込める。用途はニューラルテクスチャ圧縮、ニューラルマテリアル、レイトレーシングのノイズ除去、Neural Radiance Caching（NRC）などだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-                "cap": "Traverse ResearchのEvolve GPUベンチマークは、LinAlg Matrix APIによりNeural Radiance Cachingの推論を4X〜10X高速化した。"
-              },
-              {
-                "t": "p",
-                "x": "Traverse Researchによると、新しい行列機能によりEvolveベンチマークでのNRC推論が4X〜10X高速化した。対応するのはすべてのNVIDIA RTX GPUs（開発者向けドライバー）、AMD Radeon RX 9000シリーズ、Intel Arc B-Series、一部のCore/Core Ultraチップで、Qualcommも対応予定だ。"
+                "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
               },
               {
                 "t": "video",
-                "yt": "1yuRQ2EhWWQ"
+                "yt": "Fx833cu8vgQ"
               },
               {
                 "t": "p",
-                "x": "今回のリリースではVariable GroupShared Memory、Group Wave Index、TriangleObjectPositions、UAVs of Depth、DebugBreakも追加された。既存のゲームが速くなるわけではないが、標準化されたAPIのもとでニューラルレンダリングの土台を築く。"
+                "x": "프롬 소프트웨어 출신으로 ARPG 『Rise of Rebellion～地罰上らば竜の降る～』의 개발자로 알려진 Hytacka가 신작 게임 『OVERSEEKER』의 첫 번째 제작 영상을 공개했다. 게임 개발 외의 일과 병행하며 제작을 이어 가는 Hytacka는 한정된 리소스를 AI와 간편한 캡처 기술로 어떻게 보완하는지 이야기했다."
+              },
+              {
+                "t": "p",
+                "x": "페이셜 애니메이션에는 Unreal Engine의 Live Link Face를 활용하는 방식을 택했다. 스마트폰 전면 카메라로 찍은 자기 얼굴의 움직임을 Unreal Engine 속 캐릭터에 그대로 적용할 수 있어 '진입 장벽이 엄청나게 낮다'고 한다."
+              },
+              {
+                "t": "p",
+                "x": "음성에는 AI 음성 생성 서비스 ElevenLabs를 쓴다. V2에서 V3로 업데이트되며 가장 큰 변화는 이른바 '감정 태그'의 도입으로, 텍스트 안에 괄호로 감싼 지시를 넣어 연기를 세밀하게 지정할 수 있게 됐다. 반면 V3 이후로는 앞 문장과 다음 문장이 마치 다른 캐릭터가 말하는 것처럼 들리는 일이 잦아, V2로 되돌려 일관성을 우선한 적도 있었다고 한다."
+              },
+              {
+                "t": "p",
+                "x": "이 게임은 영어 음성으로 제작을 진행하고 있으며, 일본어 음성은 개발 기간 막바지에 구현하는 것이 AI의 혜택을 가장 많이 누리는 방법이라고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "적어도 Hytacka의 경우, AI는 구세주라기보다 쓰는 법을 스스로 계속 다듬어야 하는 믿음직한 도구에 가까운 듯하다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "DirectX推出跨厂商\n神经渲染API",
-          "body": "跨厂商API LinAlg Matrix让Evolve推理最高提速10倍。",
-          "mini_headline": "DirectX神经渲染API",
+          "headline": "前From社开发者新作\nAI配音与表情的摸索",
+          "body": "前From社开发者Hytacka公开了新作中AI配音与表情制作的反复尝试。",
+          "mini_headline": "前From社开发者与AI配音",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Microsoft正式发布DirectX 12 Agility SDK 1.621和Shader Model 6.10，标志着PC游戏向神经渲染转型的又一重要里程碑。"
-              },
-              {
-                "t": "p",
-                "x": "核心是Microsoft的跨厂商线性代数API LinAlg Matrix。它通过通用的HLSL接口开放专用矩阵加速硬件，让开发者无需针对各厂商单独实现，就能把机器学习负载直接整合进渲染管线，用于神经纹理压缩、神经材质、光线追踪降噪和Neural Radiance Caching（NRC）。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-                "cap": "Traverse Research的Evolve GPU基准测试借助LinAlg Matrix API，将Neural Radiance Caching推理速度提升4X至10X。"
-              },
-              {
-                "t": "p",
-                "x": "Traverse Research表示，新的矩阵功能使其Evolve基准测试中的NRC推理提速4X至10X。支持范围：所有NVIDIA RTX GPUs（开发者驱动）、AMD Radeon RX 9000系列、Intel Arc B-Series及部分Core/Core Ultra芯片；Qualcomm已在计划中。"
+                "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
               },
               {
                 "t": "video",
-                "yt": "1yuRQ2EhWWQ"
+                "yt": "Fx833cu8vgQ"
               },
               {
                 "t": "p",
-                "x": "此次发布还新增了Variable GroupShared Memory、Group Wave Index、TriangleObjectPositions、UAVs of Depth和DebugBreak。它不会提升现有游戏的性能，但为标准化API下的神经渲染奠定了基础。"
+                "x": "曾任职于FromSoftware、以ARPG《Rise of Rebellion～地罰上らば竜の降る～》开发者身份为人所知的Hytacka，公开了新作《OVERSEEKER》的第一支游戏制作视频。这位在游戏开发之外的工作之余坚持制作的开发者，讲述了如何用AI和简便的捕捉技术来弥补有限的资源。"
+              },
+              {
+                "t": "p",
+                "x": "面部动画采用了借助Unreal Engine的Live Link Face的方法。用智能手机前置摄像头拍下自己的面部动作，即可直接套用到Unreal Engine中的角色上，据称“门槛低得惊人”。"
+              },
+              {
+                "t": "p",
+                "x": "配音则使用AI语音生成服务ElevenLabs。从V2更新到V3，最大的变化是引入了俗称“情感标签”的功能，可以在文本中插入用括号括起的指示，细致地指定表演。另一方面，V3之后常常出现前一句和后一句听起来像完全不同的角色在说话的情况，因此也曾退回V2，以一致性为优先。"
+              },
+              {
+                "t": "p",
+                "x": "本作目前以英语配音进行制作，Hytacka表示，在开发后期再实装日语配音，是最能享受AI红利的方式。"
+              },
+              {
+                "t": "p",
+                "x": "至少就Hytacka而言，与其说AI是救世主，不如说它更接近一种需要自己不断打磨用法的可靠工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DirectX suma una API común de\nrenderizado neural",
-          "body": "Shader Model 6.10 añade LinAlg Matrix, API de matrices multifabricante que acelera hasta 10x la inferencia en Evolve.",
-          "mini_headline": "API de renderizado neural en DirectX",
+          "headline": "Exdesarrollador de FromSoftware\nensaya voces y gestos con IA",
+          "body": "El exdesarrollador de FromSoftware Hytacka relató sus pruebas con voces por IA y gestos faciales en su nuevo juego.",
+          "mini_headline": "Exdesarrollador de FromSoftware e IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Microsoft lanzó oficialmente DirectX 12 Agility SDK 1.621 y Shader Model 6.10, otro hito importante en la transición hacia el renderizado neural en los juegos de PC."
-              },
-              {
-                "t": "p",
-                "x": "La pieza central es LinAlg Matrix, la API de álgebra lineal de Microsoft común a todos los fabricantes. Al exponer el hardware especializado de aceleración de matrices mediante una interfaz HLSL común, permite a los desarrolladores integrar cargas de aprendizaje automático directamente en sus pipelines de renderizado sin implementaciones específicas para cada fabricante: compresión neural de texturas, materiales neurales, eliminación de ruido en trazado de rayos y Neural Radiance Caching (NRC)."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Evolve.jpg",
-                "cap": "El benchmark de GPU Evolve de Traverse Research logra una inferencia de Neural Radiance Caching de 4X a 10X más rápida con la API LinAlg Matrix."
-              },
-              {
-                "t": "p",
-                "x": "Traverse Research afirma que las nuevas capacidades de matrices aceleraron de 4X a 10X la inferencia NRC en su benchmark Evolve. Compatibilidad: todas las GPUs NVIDIA RTX (controlador para desarrolladores), la serie AMD Radeon RX 9000, Intel Arc B-Series y algunos chips Core/Core Ultra; Qualcomm, prevista."
+                "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
               },
               {
                 "t": "video",
-                "yt": "1yuRQ2EhWWQ"
+                "yt": "Fx833cu8vgQ"
               },
               {
                 "t": "p",
-                "x": "La versión también añade Variable GroupShared Memory, Group Wave Index, TriangleObjectPositions, UAVs of Depth y DebugBreak. No mejorará los juegos existentes, pero sienta las bases del renderizado neural bajo una API estandarizada."
+                "x": "Hytacka, antiguo integrante de FromSoftware y conocido como desarrollador del ARPG \"Rise of Rebellion～地罰上らば竜の降る～\", publicó el primer video sobre la creación de su nuevo juego, \"OVERSEEKER\". Hytacka, que compagina la producción con trabajos ajenos al desarrollo de juegos, explicó cómo compensa sus recursos limitados con IA y técnicas de captura sencillas."
+              },
+              {
+                "t": "p",
+                "x": "Para la animación facial adoptó un método que usa Live Link Face de Unreal Engine. Los movimientos de su propio rostro, grabados con la cámara frontal de un smartphone, pueden aplicarse directamente a un personaje en Unreal Engine, algo que describió como de \"barrera de entrada bajísima\"."
+              },
+              {
+                "t": "p",
+                "x": "Para las voces utiliza ElevenLabs, un servicio de generación de voz con IA. El gran cambio de la actualización de V2 a V3 fue la introducción de las llamadas \"etiquetas de emoción\", que permiten insertar en el texto indicaciones entre paréntesis para especificar la interpretación con detalle. En cambio, desde V3 a menudo sonaba como si un personaje completamente distinto hablara de una frase a la siguiente, y en ocasiones volvió a V2 para priorizar la coherencia."
+              },
+              {
+                "t": "p",
+                "x": "El juego se está produciendo con voces en inglés, y según explicó, implementar las voces en japonés hacia el final del desarrollo es la forma de aprovechar al máximo los beneficios de la IA."
+              },
+              {
+                "t": "p",
+                "x": "Al menos en el caso de Hytacka, la IA parece ser menos un salvador que una herramienta fiable cuyo uso hay que seguir puliendo por cuenta propia."
               }
             ]
           }
@@ -727,361 +757,311 @@
       }
     },
     {
-      "id": "onestore-mcp-plugin",
-      "source_lang": "ko",
+      "id": "subnautica2-ai-ad-pulled",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "원스토어, AI 코딩\n도구용 플러그인",
-      "body": "AI 코딩 도구에서 MCP로 결제·광고 연동과 출시 검수 요청까지 할 수 있다.",
-      "mini_headline": "원스토어 AI 플러그인",
+      "headline": "Subnautica 2\nAI 광고 반발에 철회",
+      "body": "Unknown Worlds가 AI 논란이 인 Subnautica 2 광고를 내렸다.",
+      "mini_headline": "Subnautica 2 AI 광고 철회",
       "tool": "Games",
-      "source": "아이뉴스24",
-      "url": "https://www.inews24.com/view/2032519",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "원스토어는 게임 제작에 사용한 AI 코딩 도구에서 출시 준비까지 이어갈 수 있는 '원스토어 플러그인'을 공개했다고 1일 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "원스토어 플러그인은 클로드 코드(Claude Code)와 코덱스(Codex) 등 AI 코딩 도구에 설치해 사용한다. 개발자는 AI와 대화하며 출시 절차를 안내받고, 결제·광고 기능을 연동하거나 상품 정보를 입력하고 출시 검수를 요청할 수 있다. 플러그인은 '원콘솔 MCP'를 통해 AI 코딩 도구와 원스토어 개발자 센터 '원콘솔(ONEconsole)'을 연결한다."
-          },
-          {
             "t": "img",
-            "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-            "cap": "[사진=원스토어]"
+            "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
           },
           {
             "t": "p",
-            "x": "원스토어가 지난 8월 오픈한 AI 창작 게임 전용관에는 누구나 게임을 등록할 수 있다. 원스토어에 등록된 AI 게임은 10월 초 78종에서 11월 말 749종으로 약 10배 증가했다. 아울러 원스토어 글로벌을 통해 AI 게임을 해외 123개 국가·지역에도 배포할 수 있다."
+            "x": "Subnautica 2가 Early Access에서 오래 기다려 온 2.0 업데이트 Tar Trek을 내놓았지만, 생성형 AI가 찬물을 끼얹었다. gen AI는 업데이트가 아니라 Tar Trek 광고에 쓰였다. 로고의 \"update\" 부분이 AI-generated였고, 팬들이 반발했다."
           },
           {
             "t": "p",
-            "x": "1인 개발작도 꾸준히 출시되고 있다. 현재 서비스 중인 △타이니 디펜스 △게코 마스터즈 △페이븐 등은 게임 엔진을 다뤄본 적 없는 서버 개발자와 고등학생 등이 AI를 활용해 만든 게임이다."
+            "x": "개발사 Unknown Worlds Entertainment는 광고를 교체하고 Twitter에 이렇게 적었다. \"이 게시물의 이전 버전에는 AI-modified 사실을 저희가 알지 못한 이미지가 포함돼 있었습니다. 'update'라는 단어를 넣는 데 AI가 쓰였음을 확인했습니다. 이미지를 교체했습니다. 이런 일이 다시 일어나지 않도록 엄격한 조치를 취하겠습니다.\""
           },
           {
             "t": "p",
-            "x": "장현국 원스토어 CEO는 \"AI가 게임을 만드는 방식을 바꾼 만큼 출시하는 방식도 달라져야 한다\"며 \"AI가 일상을 바꾸는 패러다임 전환 속에서 원스토어는 게임 출시부터 수익화까지 가장 앞서 지원하는 플랫폼이 될 것\"이라고 말했다."
+            "x": "모회사 Krafton은 \"AI first\"로 방향을 틀었지만, Subnautica 2 개발진은 앞서 팬들에게 생성형 AI를 절대 쓰지 않겠다고 약속했다. \"흥미로운 기술이지만, 저희가 쓰는 것은 아닙니다.\""
+          },
+          {
+            "t": "p",
+            "x": "Tar Trek에는 새 바이옴과 생물, 자원이 있는 Tar Delta 지역과 FROG Chassis가 추가된다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "원스토어, AI 코딩\n도구용 플러그인",
-          "body": "AI 코딩 도구에서 MCP로 결제·광고 연동과 출시 검수 요청까지 할 수 있다.",
-          "mini_headline": "원스토어 AI 플러그인",
+        "en": {
+          "headline": "Subnautica 2 ad pulled\nafter backlash over AI",
+          "body": "Unknown Worlds pulled a Subnautica 2 ad over AI-generated content and promised strict measures to prevent a repeat.",
+          "mini_headline": "Subnautica 2 AI ad pulled",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "원스토어는 게임 제작에 사용한 AI 코딩 도구에서 출시 준비까지 이어갈 수 있는 '원스토어 플러그인'을 공개했다고 1일 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "원스토어 플러그인은 클로드 코드(Claude Code)와 코덱스(Codex) 등 AI 코딩 도구에 설치해 사용한다. 개발자는 AI와 대화하며 출시 절차를 안내받고, 결제·광고 기능을 연동하거나 상품 정보를 입력하고 출시 검수를 요청할 수 있다. 플러그인은 '원콘솔 MCP'를 통해 AI 코딩 도구와 원스토어 개발자 센터 '원콘솔(ONEconsole)'을 연결한다."
-              },
-              {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-                "cap": "[사진=원스토어]"
+                "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "원스토어가 지난 8월 오픈한 AI 창작 게임 전용관에는 누구나 게임을 등록할 수 있다. 원스토어에 등록된 AI 게임은 10월 초 78종에서 11월 말 749종으로 약 10배 증가했다. 아울러 원스토어 글로벌을 통해 AI 게임을 해외 123개 국가·지역에도 배포할 수 있다."
+                "x": "Subnautica 2 just saw the release of its long-awaited 2.0 update in Early Access: Tar Trek – a release dampened by generative AI. The gen AI wasn't used for the update itself but in an advertisement for Tar Trek: the part of the logo that read \"update\" was AI-generated, leading to backlash from fans."
               },
               {
                 "t": "p",
-                "x": "1인 개발작도 꾸준히 출시되고 있다. 현재 서비스 중인 △타이니 디펜스 △게코 마스터즈 △페이븐 등은 게임 엔진을 다뤄본 적 없는 서버 개발자와 고등학생 등이 AI를 활용해 만든 게임이다."
+                "x": "Developer Unknown Worlds Entertainment replaced the ad and wrote on Twitter: \"A previous version of this post included an image we weren't aware was AI-modified. We confirmed that AI was used to add the word 'update.' We have replaced the image. We will take strict measures to ensure this doesn't happen again.\""
               },
               {
                 "t": "p",
-                "x": "장현국 원스토어 CEO는 \"AI가 게임을 만드는 방식을 바꾼 만큼 출시하는 방식도 달라져야 한다\"며 \"AI가 일상을 바꾸는 패러다임 전환 속에서 원스토어는 게임 출시부터 수익화까지 가장 앞서 지원하는 플랫폼이 될 것\"이라고 말했다."
+                "x": "Despite parent company Krafton's \"AI first\" pivot, the Subnautica 2 devs previously assured fans they'd never use generative AI: \"It's interesting technology, but it's not something we're using.\""
+              },
+              {
+                "t": "p",
+                "x": "Tar Trek introduces the Tar Delta region with new biomes, creatures and resources, as well as the FROG Chassis."
               }
             ]
           }
         },
-        "en": {
-          "headline": "ONE store releases a plugin\nfor AI coding tools",
-          "body": "Through MCP, developers can link payments and ads and request launch review from inside AI coding tools.",
-          "mini_headline": "ONE store AI plugin",
+        "ko": {
+          "headline": "Subnautica 2\nAI 광고 반발에 철회",
+          "body": "Unknown Worlds가 AI 논란이 인 Subnautica 2 광고를 내렸다.",
+          "mini_headline": "Subnautica 2 AI 광고 철회",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ONE store said on the 1st that it has released the \"ONE store Plugin,\" which lets developers carry the AI coding tools they used to make a game through to launch preparation."
-              },
-              {
-                "t": "p",
-                "x": "The ONE store Plugin is installed in AI coding tools such as Claude Code and Codex. Developers get guidance on the launch process by chatting with the AI, and can link payment and advertising features, enter product information and request a launch review. The plugin connects AI coding tools to ONE store's developer center, ONEconsole, through \"ONEconsole MCP.\""
-              },
-              {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-                "cap": "[Photo=ONE store]"
+                "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Anyone can list a game in the dedicated AI-created games section ONE store opened in August. AI games registered on ONE store grew about tenfold, from 78 at the start of October to 749 at the end of November. Through ONE store Global, AI games can also be distributed to 123 countries and regions overseas."
+                "x": "Subnautica 2가 Early Access에서 오래 기다려 온 2.0 업데이트 Tar Trek을 내놓았지만, 생성형 AI가 찬물을 끼얹었다. gen AI는 업데이트가 아니라 Tar Trek 광고에 쓰였다. 로고의 \"update\" 부분이 AI-generated였고, 팬들이 반발했다."
               },
               {
                 "t": "p",
-                "x": "Solo-developed titles also keep launching. Games now in service such as Tiny Defense, Gecko Masters and Paven were made with AI by people including a server developer and high school students who had never used a game engine."
+                "x": "개발사 Unknown Worlds Entertainment는 광고를 교체하고 Twitter에 이렇게 적었다. \"이 게시물의 이전 버전에는 AI-modified 사실을 저희가 알지 못한 이미지가 포함돼 있었습니다. 'update'라는 단어를 넣는 데 AI가 쓰였음을 확인했습니다. 이미지를 교체했습니다. 이런 일이 다시 일어나지 않도록 엄격한 조치를 취하겠습니다.\""
               },
               {
                 "t": "p",
-                "x": "ONE store CEO Chang Hyun-guk said, \"As AI has changed the way games are made, the way they are released must change too,\" adding, \"Amid the paradigm shift of AI changing everyday life, ONE store will become the platform that leads in supporting everything from game launch to monetization.\""
+                "x": "모회사 Krafton은 \"AI first\"로 방향을 틀었지만, Subnautica 2 개발진은 앞서 팬들에게 생성형 AI를 절대 쓰지 않겠다고 약속했다. \"흥미로운 기술이지만, 저희가 쓰는 것은 아닙니다.\""
+              },
+              {
+                "t": "p",
+                "x": "Tar Trek에는 새 바이옴과 생물, 자원이 있는 Tar Delta 지역과 FROG Chassis가 추가된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ONE store、AI\nコーディング用プラグイン",
-          "body": "AIコーディングツールからMCPで決済・広告の連携やリリース審査の申請までできる。",
-          "mini_headline": "ONE storeのAIプラグイン",
+          "headline": "Subnautica 2\nAI広告に反発、撤回",
+          "body": "Unknown WorldsはAI生成のSubnautica 2の広告を取り下げた。",
+          "mini_headline": "Subnautica 2のAI広告を撤回",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ONE storeは1日、ゲーム制作に使ったAIコーディングツールからそのままリリース準備まで進められる「ONE storeプラグイン」を公開したと明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "ONE storeプラグインは、Claude Code（クロード・コード）やCodex（コーデックス）などのAIコーディングツールにインストールして使う。開発者はAIと対話しながらリリース手続きの案内を受け、決済・広告機能の連携や商品情報の入力、リリース審査の申請ができる。プラグインは「ONEconsole MCP」を通じて、AIコーディングツールとONE storeの開発者センター「ONEconsole（ワンコンソール）」をつなぐ。"
-              },
-              {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-                "cap": "[写真=ONE store]"
+                "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "ONE storeが8月にオープンしたAI創作ゲーム専用館には、誰でもゲームを登録できる。ONE storeに登録されたAIゲームは10月初めの78本から11月末には749本へと約10倍に増えた。さらにONE storeグローバルを通じて、AIゲームを海外123の国・地域にも配信できる。"
+                "x": "Subnautica 2は、Early Accessで待望の2.0アップデート「Tar Trek」を配信したばかりだが、その公開は生成AIによって水を差された。gen AIはアップデート自体ではなく、Tar Trekの広告に使われていた。ロゴの「update」と書かれた部分がAI-generatedで、ファンから反発を招いたのだ。"
               },
               {
                 "t": "p",
-                "x": "個人開発の作品も着実にリリースされている。現在サービス中の「タイニーディフェンス」「ゲッコーマスターズ」「ペイブン」などは、ゲームエンジンに触れたことのないサーバー開発者や高校生らがAIを活用して作ったゲームだ。"
+                "x": "開発元のUnknown Worlds Entertainmentは広告を差し替え、Twitterで次のように投稿した。「この投稿の以前のバージョンには、AI-modifiedであると私たちが把握していなかった画像が含まれていました。'update'という単語を加えるのにAIが使われたことを確認しました。画像は差し替えました。二度とこのようなことが起きないよう、厳格な措置を講じます」"
               },
               {
                 "t": "p",
-                "x": "ONE storeのチャン・ヒョングクCEOは「AIがゲームの作り方を変えた以上、リリースの仕方も変わるべきだ」とし、「AIが日常を変えるパラダイム転換の中で、ONE storeはゲームのリリースから収益化まで最も先んじて支援するプラットフォームになる」と述べた。"
+                "x": "親会社Kraftonが「AI first」へと舵を切ったにもかかわらず、Subnautica 2の開発陣は以前、生成AIは決して使わないとファンに約束していた。「興味深い技術ですが、私たちが使っているものではありません」"
+              },
+              {
+                "t": "p",
+                "x": "Tar Trekでは、新たなバイオームやクリーチャー、資源を備えたTar Deltaリージョンに加え、FROG Chassisが登場する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ONE store推出\nAI编程工具插件",
-          "body": "开发者可在AI编程工具中通过MCP对接支付与广告，并申请上架审核。",
-          "mini_headline": "ONE store AI插件",
+          "headline": "Subnautica 2广告\n因AI争议被撤下",
+          "body": "Unknown Worlds撤下AI-generated的Subnautica 2广告。",
+          "mini_headline": "Subnautica 2撤下AI广告",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ONE store于1日宣布，推出可从游戏制作所用的AI编程工具直接延伸至上架准备的“ONE store插件”。"
-              },
-              {
-                "t": "p",
-                "x": "ONE store插件安装在Claude Code、Codex等AI编程工具中使用。开发者可一边与AI对话一边获得上架流程指引，并可对接支付和广告功能、输入商品信息、申请上架审核。该插件通过“ONEconsole MCP”将AI编程工具与ONE store开发者中心“ONEconsole”相连。"
-              },
-              {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-                "cap": "[图片=ONE store]"
+                "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "ONE store于8月开设的AI创作游戏专区允许任何人上架游戏。ONE store上登记的AI游戏从10月初的78款增至11月底的749款，增长约10倍。此外，通过ONE store Global，AI游戏还可发行至海外123个国家和地区。"
+                "x": "Subnautica 2刚刚在Early Access中推出了期待已久的2.0更新“Tar Trek”，但这次发布却因生成式AI而蒙上阴影。gen AI并未用于更新本身，而是用在了Tar Trek的广告中：标志里写着“update”的部分是AI-generated，引发了玩家的强烈反对。"
               },
               {
                 "t": "p",
-                "x": "个人开发作品也在持续上线。目前正在运营的《Tiny Defense》《Gecko Masters》《Paven》等，都是从未接触过游戏引擎的服务器开发者和高中生等借助AI制作的游戏。"
+                "x": "开发商Unknown Worlds Entertainment替换了广告，并在Twitter上写道：“此帖的先前版本包含一张我们并不知道经过AI-modified的图片。我们确认，'update'一词是用AI添加的。我们已替换该图片。我们将采取严格措施，确保此类事件不再发生。”"
               },
               {
                 "t": "p",
-                "x": "ONE store CEO张贤国表示：“既然AI改变了游戏的制作方式，发行方式也应随之改变。”他还说：“在AI改变日常生活的范式转变中，ONE store将成为从游戏上架到变现提供最领先支持的平台。”"
+                "x": "尽管母公司Krafton转向“AI first”，Subnautica 2的开发团队此前曾向玩家保证绝不会使用生成式AI：“这是一项有趣的技术，但不是我们正在使用的东西。”"
+              },
+              {
+                "t": "p",
+                "x": "Tar Trek引入了Tar Delta区域，带来新的生物群落、生物和资源，以及FROG Chassis。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ONE store lanza un plugin para\nherramientas de código con IA",
-          "body": "Desde herramientas de código con IA se pueden integrar pagos y anuncios vía MCP y pedir la revisión de lanzamiento.",
-          "mini_headline": "Plugin de IA de ONE store",
+          "headline": "Subnautica 2 retira un anuncio\ntras las críticas por la IA",
+          "body": "Unknown Worlds retiró un anuncio de Subnautica 2 con contenido generado por IA y prometió evitar que se repita.",
+          "mini_headline": "Retiran anuncio con IA de Subnautica 2",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ONE store anunció el día 1 que ha presentado el \"ONE store Plugin\", que permite llevar el trabajo desde las herramientas de programación con IA usadas para crear un juego hasta la preparación de su lanzamiento."
-              },
-              {
-                "t": "p",
-                "x": "El ONE store Plugin se instala en herramientas de programación con IA como Claude Code y Codex. Los desarrolladores reciben orientación sobre el proceso de lanzamiento conversando con la IA, y pueden integrar funciones de pago y publicidad, introducir la información del producto y solicitar la revisión de lanzamiento. El plugin conecta las herramientas de programación con IA con ONEconsole, el centro para desarrolladores de ONE store, a través de \"ONEconsole MCP\"."
-              },
-              {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-                "cap": "[Foto=ONE store]"
+                "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Cualquiera puede publicar juegos en la sección dedicada a juegos creados con IA que ONE store abrió en agosto. Los juegos de IA registrados en ONE store pasaron de 78 a principios de octubre a 749 a finales de noviembre, unas 10 veces más. Además, a través de ONE store Global, los juegos de IA pueden distribuirse en 123 países y regiones del extranjero."
+                "x": "Subnautica 2 acaba de recibir en Early Access su esperada actualización 2.0, Tar Trek, un lanzamiento empañado por la IA generativa. La gen AI no se usó en la actualización en sí, sino en un anuncio de Tar Trek: la parte del logotipo que decía \"update\" era generada por IA (AI-generated), lo que provocó críticas de los fans."
               },
               {
                 "t": "p",
-                "x": "También siguen llegando juegos de desarrolladores individuales. Títulos ya en servicio como Tiny Defense, Gecko Masters y Paven fueron creados con IA por personas como un desarrollador de servidores y estudiantes de secundaria que nunca habían usado un motor de juego."
+                "x": "El desarrollador Unknown Worlds Entertainment reemplazó el anuncio y escribió en Twitter: \"Una versión anterior de esta publicación incluía una imagen que no sabíamos que estaba modificada con IA (AI-modified). Confirmamos que se usó IA para añadir la palabra 'update'. Hemos reemplazado la imagen. Tomaremos medidas estrictas para asegurarnos de que esto no vuelva a ocurrir\"."
               },
               {
                 "t": "p",
-                "x": "Chang Hyun-guk, CEO de ONE store, afirmó: \"Así como la IA ha cambiado la forma de crear juegos, también debe cambiar la forma de lanzarlos\", y añadió: \"En medio del cambio de paradigma por el que la IA transforma la vida cotidiana, ONE store será la plataforma que brinde el apoyo más avanzado, desde el lanzamiento de los juegos hasta su monetización\"."
+                "x": "Pese al giro \"AI first\" de su empresa matriz, Krafton, los desarrolladores de Subnautica 2 habían asegurado a los fans que nunca usarían IA generativa: \"Es una tecnología interesante, pero no es algo que estemos usando\"."
+              },
+              {
+                "t": "p",
+                "x": "Tar Trek introduce la región Tar Delta con nuevos biomas, criaturas y recursos, además del FROG Chassis."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "ONE store releases a plugin\nfor AI coding tools",
-          "body": "Through MCP, developers can link payments and ads and request launch review from inside AI coding tools.",
-          "mini_headline": "ONE store AI plugin",
+        "ko": {
+          "headline": "Subnautica 2\nAI 광고 반발에 철회",
+          "body": "Unknown Worlds가 AI 논란의 Subnautica 2 광고를 내렸다.",
+          "mini_headline": "Subnautica 2 AI 광고 철회",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ONE store said on the 1st that it has released the \"ONE store Plugin,\" which lets developers carry the AI coding tools they used to make a game through to launch preparation."
-              },
-              {
-                "t": "p",
-                "x": "The ONE store Plugin is installed in AI coding tools such as Claude Code and Codex. Developers get guidance on the launch process by chatting with the AI, and can link payment and advertising features, enter product information and request a launch review. The plugin connects AI coding tools to ONE store's developer center, ONEconsole, through \"ONEconsole MCP.\""
-              },
-              {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-                "cap": "[Photo=ONE store]"
+                "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Anyone can list a game in the dedicated AI-created games section ONE store opened in August. AI games registered on ONE store grew about tenfold, from 78 at the start of October to 749 at the end of November. Through ONE store Global, AI games can also be distributed to 123 countries and regions overseas."
+                "x": "Subnautica 2가 Early Access에서 오래 기다려 온 2.0 업데이트 Tar Trek을 내놓았지만, 생성형 AI 때문에 빛이 바랬다. gen AI가 쓰인 곳은 업데이트 자체가 아니라 Tar Trek 광고였다. 로고에서 \"update\"라고 적힌 부분이 AI-generated였고, 이에 팬들의 반발이 일었다."
               },
               {
                 "t": "p",
-                "x": "Solo-developed titles also keep launching. Games now in service such as Tiny Defense, Gecko Masters and Paven were made with AI by people including a server developer and high school students who had never used a game engine."
+                "x": "개발사 Unknown Worlds Entertainment는 광고를 교체하고 Twitter에 이렇게 적었다. \"이 게시물의 이전 버전에는 AI-modified 사실을 저희가 알지 못한 이미지가 포함돼 있었습니다. 'update'라는 단어를 넣는 데 AI가 쓰였음을 확인했습니다. 이미지를 교체했습니다. 이런 일이 다시 일어나지 않도록 엄격한 조치를 취하겠습니다.\""
               },
               {
                 "t": "p",
-                "x": "ONE store CEO Chang Hyun-guk said, \"As AI has changed the way games are made, the way they are released must change too,\" adding, \"Amid the paradigm shift of AI changing everyday life, ONE store will become the platform that leads in supporting everything from game launch to monetization.\""
+                "x": "모회사 Krafton이 \"AI first\"로 방향을 틀었음에도, Subnautica 2 개발진은 앞서 팬들에게 생성형 AI를 절대 쓰지 않겠다고 약속한 바 있다. \"흥미로운 기술이지만, 저희가 쓰는 것은 아닙니다.\""
+              },
+              {
+                "t": "p",
+                "x": "Tar Trek은 새로운 바이옴과 생물, 자원을 갖춘 Tar Delta 지역과 FROG Chassis를 선보인다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ONE store、AI\nコーディング用プラグイン",
-          "body": "AIコーディングツールからMCPで決済・広告の連携やリリース審査の申請までできる。",
-          "mini_headline": "ONE storeのAIプラグイン",
+          "headline": "Subnautica 2\nAI広告に反発、撤回",
+          "body": "Unknown WorldsはAI生成のSubnautica 2の広告を取り下げた。",
+          "mini_headline": "Subnautica 2のAI広告を撤回",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ONE storeは1日、ゲーム制作に使ったAIコーディングツールからそのままリリース準備まで進められる「ONE storeプラグイン」を公開したと明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "ONE storeプラグインは、Claude Code（クロード・コード）やCodex（コーデックス）などのAIコーディングツールにインストールして使う。開発者はAIと対話しながらリリース手続きの案内を受け、決済・広告機能の連携や商品情報の入力、リリース審査の申請ができる。プラグインは「ONEconsole MCP」を通じて、AIコーディングツールとONE storeの開発者センター「ONEconsole（ワンコンソール）」をつなぐ。"
-              },
-              {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-                "cap": "[写真=ONE store]"
+                "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "ONE storeが8月にオープンしたAI創作ゲーム専用館には、誰でもゲームを登録できる。ONE storeに登録されたAIゲームは10月初めの78本から11月末には749本へと約10倍に増えた。さらにONE storeグローバルを通じて、AIゲームを海外123の国・地域にも配信できる。"
+                "x": "Subnautica 2は、Early Accessで待望の2.0アップデート「Tar Trek」を配信したばかりだが、その公開は生成AIによって水を差された。gen AIはアップデート自体ではなく、Tar Trekの広告に使われていた。ロゴの「update」と書かれた部分がAI-generatedで、ファンから反発を招いたのだ。"
               },
               {
                 "t": "p",
-                "x": "個人開発の作品も着実にリリースされている。現在サービス中の「タイニーディフェンス」「ゲッコーマスターズ」「ペイブン」などは、ゲームエンジンに触れたことのないサーバー開発者や高校生らがAIを活用して作ったゲームだ。"
+                "x": "開発元のUnknown Worlds Entertainmentは広告を差し替え、Twitterで次のように投稿した。「この投稿の以前のバージョンには、AI-modifiedであると私たちが把握していなかった画像が含まれていました。'update'という単語を加えるのにAIが使われたことを確認しました。画像は差し替えました。二度とこのようなことが起きないよう、厳格な措置を講じます」"
               },
               {
                 "t": "p",
-                "x": "ONE storeのチャン・ヒョングクCEOは「AIがゲームの作り方を変えた以上、リリースの仕方も変わるべきだ」とし、「AIが日常を変えるパラダイム転換の中で、ONE storeはゲームのリリースから収益化まで最も先んじて支援するプラットフォームになる」と述べた。"
+                "x": "親会社Kraftonが「AI first」へと舵を切ったにもかかわらず、Subnautica 2の開発陣は以前、生成AIは決して使わないとファンに約束していた。「興味深い技術ですが、私たちが使っているものではありません」"
+              },
+              {
+                "t": "p",
+                "x": "Tar Trekでは、新たなバイオームやクリーチャー、資源を備えたTar Deltaリージョンに加え、FROG Chassisが登場する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ONE store推出\nAI编程工具插件",
-          "body": "开发者可在AI编程工具中通过MCP对接支付与广告，并申请上架审核。",
-          "mini_headline": "ONE store AI插件",
+          "headline": "Subnautica 2广告\n因AI争议被撤下",
+          "body": "Unknown Worlds撤下AI-generated的Subnautica 2广告。",
+          "mini_headline": "Subnautica 2撤下AI广告",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ONE store于1日宣布，推出可从游戏制作所用的AI编程工具直接延伸至上架准备的“ONE store插件”。"
-              },
-              {
-                "t": "p",
-                "x": "ONE store插件安装在Claude Code、Codex等AI编程工具中使用。开发者可一边与AI对话一边获得上架流程指引，并可对接支付和广告功能、输入商品信息、申请上架审核。该插件通过“ONEconsole MCP”将AI编程工具与ONE store开发者中心“ONEconsole”相连。"
-              },
-              {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-                "cap": "[图片=ONE store]"
+                "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "ONE store于8月开设的AI创作游戏专区允许任何人上架游戏。ONE store上登记的AI游戏从10月初的78款增至11月底的749款，增长约10倍。此外，通过ONE store Global，AI游戏还可发行至海外123个国家和地区。"
+                "x": "Subnautica 2刚刚在Early Access中推出了期待已久的2.0更新“Tar Trek”，但这次发布却因生成式AI而蒙上阴影。gen AI并未用于更新本身，而是用在了Tar Trek的广告中：标志里写着“update”的部分是AI-generated，引发了玩家的强烈反对。"
               },
               {
                 "t": "p",
-                "x": "个人开发作品也在持续上线。目前正在运营的《Tiny Defense》《Gecko Masters》《Paven》等，都是从未接触过游戏引擎的服务器开发者和高中生等借助AI制作的游戏。"
+                "x": "开发商Unknown Worlds Entertainment替换了广告，并在Twitter上写道：“此帖的先前版本包含一张我们并不知道经过AI-modified的图片。我们确认，'update'一词是用AI添加的。我们已替换该图片。我们将采取严格措施，确保此类事件不再发生。”"
               },
               {
                 "t": "p",
-                "x": "ONE store CEO张贤国表示：“既然AI改变了游戏的制作方式，发行方式也应随之改变。”他还说：“在AI改变日常生活的范式转变中，ONE store将成为从游戏上架到变现提供最领先支持的平台。”"
+                "x": "尽管母公司Krafton转向“AI first”，Subnautica 2的开发团队此前曾向玩家保证绝不会使用生成式AI：“这是一项有趣的技术，但不是我们正在使用的东西。”"
+              },
+              {
+                "t": "p",
+                "x": "Tar Trek引入了Tar Delta区域，带来新的生物群落、生物和资源，以及FROG Chassis。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ONE store lanza un plugin para\nherramientas de código con IA",
-          "body": "Desde herramientas de código con IA se pueden integrar pagos y anuncios vía MCP y pedir la revisión de lanzamiento.",
-          "mini_headline": "Plugin de IA de ONE store",
+          "headline": "Subnautica 2 retira un anuncio\ntras las críticas por la IA",
+          "body": "Unknown Worlds retiró un anuncio de Subnautica 2 con contenido generado por IA y prometió evitar que se repita.",
+          "mini_headline": "Retiran anuncio con IA de Subnautica 2",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ONE store anunció el día 1 que ha presentado el \"ONE store Plugin\", que permite llevar el trabajo desde las herramientas de programación con IA usadas para crear un juego hasta la preparación de su lanzamiento."
-              },
-              {
-                "t": "p",
-                "x": "El ONE store Plugin se instala en herramientas de programación con IA como Claude Code y Codex. Los desarrolladores reciben orientación sobre el proceso de lanzamiento conversando con la IA, y pueden integrar funciones de pago y publicidad, introducir la información del producto y solicitar la revisión de lanzamiento. El plugin conecta las herramientas de programación con IA con ONEconsole, el centro para desarrolladores de ONE store, a través de \"ONEconsole MCP\"."
-              },
-              {
                 "t": "img",
-                "src": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-                "cap": "[Foto=ONE store]"
+                "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Cualquiera puede publicar juegos en la sección dedicada a juegos creados con IA que ONE store abrió en agosto. Los juegos de IA registrados en ONE store pasaron de 78 a principios de octubre a 749 a finales de noviembre, unas 10 veces más. Además, a través de ONE store Global, los juegos de IA pueden distribuirse en 123 países y regiones del extranjero."
+                "x": "Subnautica 2 acaba de recibir en Early Access su esperada actualización 2.0, Tar Trek, un lanzamiento empañado por la IA generativa. La gen AI no se usó en la actualización en sí, sino en un anuncio de Tar Trek: la parte del logotipo que decía \"update\" era generada por IA (AI-generated), lo que provocó críticas de los fans."
               },
               {
                 "t": "p",
-                "x": "También siguen llegando juegos de desarrolladores individuales. Títulos ya en servicio como Tiny Defense, Gecko Masters y Paven fueron creados con IA por personas como un desarrollador de servidores y estudiantes de secundaria que nunca habían usado un motor de juego."
+                "x": "El desarrollador Unknown Worlds Entertainment reemplazó el anuncio y escribió en Twitter: \"Una versión anterior de esta publicación incluía una imagen que no sabíamos que estaba modificada con IA (AI-modified). Confirmamos que se usó IA para añadir la palabra 'update'. Hemos reemplazado la imagen. Tomaremos medidas estrictas para asegurarnos de que esto no vuelva a ocurrir\"."
               },
               {
                 "t": "p",
-                "x": "Chang Hyun-guk, CEO de ONE store, afirmó: \"Así como la IA ha cambiado la forma de crear juegos, también debe cambiar la forma de lanzarlos\", y añadió: \"En medio del cambio de paradigma por el que la IA transforma la vida cotidiana, ONE store será la plataforma que brinde el apoyo más avanzado, desde el lanzamiento de los juegos hasta su monetización\"."
+                "x": "Pese al giro \"AI first\" de su empresa matriz, Krafton, los desarrolladores de Subnautica 2 habían asegurado a los fans que nunca usarían IA generativa: \"Es una tecnología interesante, pero no es algo que estemos usando\"."
+              },
+              {
+                "t": "p",
+                "x": "Tar Trek introduce la región Tar Delta con nuevos biomas, criaturas y recursos, además del FROG Chassis."
               }
             ]
           }
@@ -1089,15 +1069,15 @@
       }
     },
     {
-      "id": "khaos-composer-ai-models",
-      "source_lang": "en",
+      "id": "lumine2-cyberpunk-agent",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "Khaos, 게임 작곡가가\nAI 모델을 직접 소유",
-      "body": "Khaos가 이번 주 작곡가 약 200명에게 AI 모델을 소유할 도구를 연다.",
-      "mini_headline": "작곡가가 소유하는 AI",
+      "headline": "사이버펑크 2077을\n24시간에 깨는 AI",
+      "body": "범용 게임 AI Lumine 2는 사이버펑크 2077을 24시간 안에 깬다.",
+      "mini_headline": "24시간에 완주하는 게임 AI",
       "tool": "Games",
-      "source": "MCV/DEVELOP",
-      "url": "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own/",
+      "source": "AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261203-482459/",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
@@ -1105,355 +1085,465 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-            "cap": "Khaos Listening Space"
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
           },
           {
             "t": "p",
-            "x": "Crytek에서 음악·오디오 디렉터를 지낸 Chris Green이 런던 기업 Khaos를 세웠다. 작곡가가 자기 음악으로, 자기 컴퓨터에서 AI 모델을 학습시키고 그 모델을 온전히 소유하게 하는 회사다. 학습 도구 Khaos Workshop은 이번 주 얼리 액세스 명단에 오른 작곡가 약 200명에게 열린다."
+            "x": "싱가포르 난양공과대학교의 Weihao Tan을 제1저자로 하는 연구팀이 12월 2일 범용 에이전트 'Lumine 2'를 발표했다. 게임을 스스로 플레이하는 에이전트로, 『사이버펑크 2077』을 24시간 안에 클리어한다고 한다."
           },
           {
             "t": "p",
-            "x": "Khaos 모델이 내놓는 출력물에는 모두 워터마크가 붙고 기록이 남는다. 그 결과를 만든 트랙까지 추적된다. 모델을 쓸 때마다 해당 트랙의 작곡가와 연주자가 대가를 받는다. Green은 아티스트가 소유한 모델이 게임 안에서 로컬로 돌며 실시간으로 음악을 만드는 방식을 두고 게임 개발사, 오디오 미들웨어 기업과 논의해 왔다. 아직 출시된 기능은 아니고 방향성일 뿐이다."
-          },
-          {
-            "t": "p",
-            "x": "Green은 \"AI 모델은 사실상 고급 인터랙티브 음악 시스템\"이라고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "Workshop은 무료이고 로컬에서 돈다. Listening Space에서는 팬과 고객이 작곡가가 정한 한도 안에서 그 작곡가의 모델을 쓰고, 작곡가는 여기서 나온 수익의 최소 90%를 가져간다. 사전 등록 테스트에서 Khaos의 귀속 방식은 £1당 87p~90p를 제 출처 트랙에 배분했다. 공식 파트너는 PRS for Music이다."
+            "x": "Lumine 2는 '장편 AAA 게임을 클리어할 수 있는 최초의 범용 에이전트'를 내세운다. Hugging Face에 오픈 모델로 올라와 있고, Alibaba의 경량 모델 'Qwen3.5-9B'를 기반으로 해 'GeForce RTX 5090'으로 게임을 돌리는 머신에서 함께 실행할 수도 있다."
           },
           {
             "t": "img",
-            "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-            "cap": "Khaos Rights Attribution"
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+          },
+          {
+            "t": "p",
+            "x": "에이전트는 화면의 게임 영상을 실시간으로 보면서 최대 24초 분량의 프레임 기록을 붙들고, 30Hz 키보드·마우스 조작을 200밀리초 단위로 묶어 내보낸다. 학습 데이터는 모두 1만 시간이 넘는다. 134개 타이틀, 누적 8788시간 분량은 오픈 데이터셋 'Lumine2-data'로 공개됐다."
+          },
+          {
+            "t": "p",
+            "x": "DLC를 포함해 모두 35개(그중 14개는 미학습) 타이틀로 검증한 결과, 학습한 『사이버펑크 2077』은 '악마 엔딩'까지 약 23시간 40분 걸렸다. HowLongToBeat의 메인 스토리 평균 27.3시간보다 빠르다. 다만 학습 데이터에 들어 있던 게임, 말하자면 '예습을 마친' 기록이다."
+          },
+          {
+            "t": "img",
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+          },
+          {
+            "t": "p",
+            "x": "『Marvel’s Spider-Man 2』에서는 거의 새까매진 화면을 컷신으로 착각해 약 3시간 55분을 내리 기다렸다. 학습하지 않은 타이틀에서는 고유한 시스템이나 퍼즐에 자주 막혔다. 연구팀은 경험을 꾸준히 쌓고 활용하는 능력을 다음 과제로 꼽았다."
+          },
+          {
+            "t": "img",
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+            "cap": "＊『Marvel’s Spider-Man 2』 검증 영상에서"
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Khaos lets game composers\nown their AI models",
-          "body": "Khaos opens its training tool to about 200 composers this week, letting each own an AI model built on their style.",
-          "mini_headline": "Composers own their AI",
+        "ja": {
+          "headline": "サイバーパンク2077を\n24時間でクリアするAI",
+          "body": "汎用ゲームAI「Lumine 2」は、サイバーパンク2077を24時間以内にクリアできる。",
+          "mini_headline": "24時間で完走するゲームAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-                "cap": "Khaos Listening Space"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Chris Green, formerly Director of Music and Audio at Crytek, has launched Khaos, a London company that lets composers train an AI model on their own music, on their own machine, and own it outright. Its training tool, the Khaos Workshop, opens this week to roughly 200 composers on its early-access list."
+                "x": "シンガポール・南洋理工大学のWeihao Tan氏を筆頭著者とする研究チームは12月2日、汎用エージェント「Lumine 2」を発表した。ゲームのプレイを自律的におこなうことができ、『サイバーパンク2077』を24時間以内にクリア可能だという。"
               },
               {
                 "t": "p",
-                "x": "Every output from a Khaos model is watermarked, logged and traced back to the tracks that shaped it, and the writers and performers behind those tracks are paid when the model is used. Green has been talking with game developers and audio middleware companies about artist-owned models running locally inside a game and generating music in real time — a direction rather than a shipping feature."
-              },
-              {
-                "t": "p",
-                "x": "\"An AI model is effectively an advanced interactive music system,\" said Green."
-              },
-              {
-                "t": "p",
-                "x": "The Workshop is free and runs locally; in the Listening Space fans and clients use a composer's model within limits the composer sets. Composers keep at least 90% of that revenue. In pre-registered tests, Khaos's attribution method placed 87p to 90p of every £1 on the correct source track. PRS for Music is the official partner."
+                "x": "Lumine 2は「長尺AAAゲームをクリアできる初の汎用エージェント」を謳う。Hugging Face上でオープンなモデルとして公開されており、Alibabaの軽量モデル「Qwen3.5-9B」をベースとしているため、「GeForce RTX 5090」を用いてゲームをプレイしているマシン上で同時に動かすこともできるそうだ。"
               },
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-                "cap": "Khaos Rights Attribution"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "画面上のゲーム映像をリアルタイムに見て最大24秒間のフレーム履歴を保持し、30Hzでのキーボードおよびマウスの操作を200ミリ秒間隔でまとめて指示する。学習には計1万時間を超えるデータが用いられ、134本のタイトルからなる累計8788時間分がオープンデータセット「Lumine2-data」として公開されている。"
+              },
+              {
+                "t": "p",
+                "x": "DLCを含む計35本（うち14本は未学習）をプレイさせた検証では、学習済みの『サイバーパンク2077』で「悪魔エンド」まで約23時間40分。HowLongToBeatのメインストーリー平均27.3時間より早いが、学習データに含まれる“予習済み”の記録である点には留意が必要だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+              },
+              {
+                "t": "p",
+                "x": "一方『Marvel’s Spider-Man 2』では画面がほぼ真っ暗になった状況をカットシーンと判断し、約3時間55分も待ち続けた。未学習のタイトルでは固有の仕組みや謎解きで行き詰まる例が多く、研究チームは経験を継続的に蓄積・活用する能力が今後の課題だとしている。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+                "cap": "＊『Marvel’s Spider-Man 2』での検証映像より"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "AI agent clears Cyberpunk 2077\nwithin 24 hours",
+          "body": "General-purpose game AI Lumine 2 can finish Cyberpunk 2077 within 24 hours.",
+          "mini_headline": "Game AI finishes in 24 hours",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
+              },
+              {
+                "t": "p",
+                "x": "A research team led by first author Weihao Tan of Nanyang Technological University in Singapore announced the general-purpose agent \"Lumine 2\" on December 2. It can play games autonomously and is reportedly able to finish \"Cyberpunk 2077\" within 24 hours."
+              },
+              {
+                "t": "p",
+                "x": "Lumine 2 is billed as \"the first general-purpose agent capable of completing long AAA games.\" It has been released as an open model on Hugging Face, and because it is based on Alibaba's lightweight model \"Qwen3.5-9B,\" it can reportedly run at the same time on the machine that is playing the game with a \"GeForce RTX 5090.\""
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "It watches on-screen gameplay in real time, keeps a frame history of up to 24 seconds, and issues keyboard and mouse actions at 30Hz, batched at 200-millisecond intervals. Training used more than 10,000 hours of data in total, and a cumulative 8788 hours from 134 titles has been released as the open dataset \"Lumine2-data.\""
+              },
+              {
+                "t": "p",
+                "x": "In tests on 35 titles in total including DLC (14 of them not used in training), it reached the \"Devil ending\" in the trained-on \"Cyberpunk 2077\" in about 23 hours 40 minutes. That is faster than the HowLongToBeat main-story average of 27.3 hours, but it should be noted that this is a \"pre-studied\" run included in the training data."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Meanwhile, in \"Marvel’s Spider-Man 2\" it judged a nearly pitch-black screen to be a cutscene and kept waiting for about 3 hours 55 minutes. In titles it had not been trained on, it often got stuck on game-specific mechanics and puzzles, and the research team named the ability to continually accumulate and use experience as a challenge for future work."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+                "cap": "＊From test footage of \"Marvel’s Spider-Man 2\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "Khaos, 게임 작곡가가\nAI 모델을 직접 소유",
-          "body": "Khaos가 이번 주 작곡가 약 200명에게 AI 모델을 소유할 도구를 연다.",
-          "mini_headline": "작곡가가 소유하는 AI",
+          "headline": "사이버펑크 2077을\n24시간에 깨는 AI",
+          "body": "범용 게임 AI Lumine 2는 사이버펑크 2077을 24시간 안에 깬다.",
+          "mini_headline": "24시간에 완주하는 게임 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-                "cap": "Khaos Listening Space"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Crytek에서 음악·오디오 디렉터를 지낸 Chris Green이 런던 기업 Khaos를 세웠다. 작곡가가 자기 음악으로, 자기 컴퓨터에서 AI 모델을 학습시키고 그 모델을 온전히 소유하게 하는 회사다. 학습 도구 Khaos Workshop은 이번 주 얼리 액세스 명단에 오른 작곡가 약 200명에게 열린다."
+                "x": "싱가포르 난양공과대학교의 Weihao Tan을 제1저자로 하는 연구팀이 12월 2일 범용 에이전트 'Lumine 2'를 발표했다. 게임을 스스로 플레이하는 에이전트로, 『사이버펑크 2077』을 24시간 안에 클리어한다고 한다."
               },
               {
                 "t": "p",
-                "x": "Khaos 모델이 내놓는 출력물에는 모두 워터마크가 붙고 기록이 남는다. 그 결과를 만든 트랙까지 추적된다. 모델을 쓸 때마다 해당 트랙의 작곡가와 연주자가 대가를 받는다. Green은 아티스트가 소유한 모델이 게임 안에서 로컬로 돌며 실시간으로 음악을 만드는 방식을 두고 게임 개발사, 오디오 미들웨어 기업과 논의해 왔다. 아직 출시된 기능은 아니고 방향성일 뿐이다."
-              },
-              {
-                "t": "p",
-                "x": "Green은 \"AI 모델은 사실상 고급 인터랙티브 음악 시스템\"이라고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Workshop은 무료이고 로컬에서 돈다. Listening Space에서는 팬과 고객이 작곡가가 정한 한도 안에서 그 작곡가의 모델을 쓰고, 작곡가는 여기서 나온 수익의 최소 90%를 가져간다. 사전 등록 테스트에서 Khaos의 귀속 방식은 £1당 87p~90p를 제 출처 트랙에 배분했다. 공식 파트너는 PRS for Music이다."
+                "x": "Lumine 2는 '장편 AAA 게임을 클리어할 수 있는 최초의 범용 에이전트'를 내세운다. Hugging Face에 오픈 모델로 올라와 있고, Alibaba의 경량 모델 'Qwen3.5-9B'를 기반으로 해 'GeForce RTX 5090'으로 게임을 돌리는 머신에서 함께 실행할 수도 있다."
               },
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-                "cap": "Khaos Rights Attribution"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Khaos、ゲーム作曲家が\n自らAIモデルを所有",
-          "body": "Khaosは今週、約200人の作曲家に、作風を学んだAIモデルを持てるツールを開放する。",
-          "mini_headline": "作曲家が持つAIモデル",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-                "cap": "Khaos Listening Space"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
               },
               {
                 "t": "p",
-                "x": "Crytekで音楽・オーディオ担当ディレクターを務めたChris Greenが、ロンドンの企業Khaosを立ち上げた。作曲家が自分の音楽で、自分のマシン上でAIモデルを学習させ、そのモデルを完全に所有できるようにする会社だ。学習ツール「Khaos Workshop」は今週、アーリーアクセス登録リストに載る約200人の作曲家に開放される。"
+                "x": "에이전트는 화면의 게임 영상을 실시간으로 보면서 최대 24초 분량의 프레임 기록을 붙들고, 30Hz 키보드·마우스 조작을 200밀리초 단위로 묶어 내보낸다. 학습 데이터는 모두 1만 시간이 넘는다. 134개 타이틀, 누적 8788시간 분량은 오픈 데이터셋 'Lumine2-data'로 공개됐다."
               },
               {
                 "t": "p",
-                "x": "Khaosモデルのすべての出力には透かしが入り、記録され、その出力を形づくったトラックまでさかのぼって追跡される。モデルが使われると、それらのトラックの作り手と演奏者に対価が支払われる。Greenは、アーティストが所有するモデルがゲーム内でローカルに動作し、リアルタイムで音楽を生成する構想について、ゲーム開発会社やオーディオミドルウェア企業と話し合ってきた。ただし、これは提供済みの機能ではなく方向性だ。"
-              },
-              {
-                "t": "p",
-                "x": "「AIモデルは事実上、高度なインタラクティブ音楽システムだ」とGreenは語った。"
-              },
-              {
-                "t": "p",
-                "x": "Workshopは無料でローカル動作する。Listening Spaceでは、ファンやクライアントが作曲家の設定した範囲内でその作曲家のモデルを使う。作曲家はその収益の少なくとも90%を受け取る。事前登録された試験では、Khaosの帰属手法は£1あたり87p〜90pを正しい元のトラックに割り当てた。公式パートナーはPRS for Musicだ。"
+                "x": "DLC를 포함해 모두 35개(그중 14개는 미학습) 타이틀로 검증한 결과, 학습한 『사이버펑크 2077』은 '악마 엔딩'까지 약 23시간 40분 걸렸다. HowLongToBeat의 메인 스토리 평균 27.3시간보다 빠르다. 다만 학습 데이터에 들어 있던 게임, 말하자면 '예습을 마친' 기록이다."
               },
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-                "cap": "Khaos Rights Attribution"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+              },
+              {
+                "t": "p",
+                "x": "『Marvel’s Spider-Man 2』에서는 거의 새까매진 화면을 컷신으로 착각해 약 3시간 55분을 내리 기다렸다. 학습하지 않은 타이틀에서는 고유한 시스템이나 퍼즐에 자주 막혔다. 연구팀은 경험을 꾸준히 쌓고 활용하는 능력을 다음 과제로 꼽았다."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+                "cap": "＊『Marvel’s Spider-Man 2』 검증 영상에서"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Khaos让游戏作曲家\n拥有自己的AI模型",
-          "body": "Khaos本周向约200名作曲家开放训练工具，让每人拥有基于自身风格的AI模型。",
-          "mini_headline": "作曲家拥有自己的AI",
+          "headline": "《赛博朋克2077》\n24小时即可通关的AI",
+          "body": "通用游戏AI“Lumine 2”可在24小时内通关《赛博朋克2077》。",
+          "mini_headline": "24小时通关的游戏AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-                "cap": "Khaos Listening Space"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
               },
               {
                 "t": "p",
-                "x": "曾任Crytek音乐与音频总监的Chris Green创立了伦敦公司Khaos，让作曲家用自己的音乐、在自己的机器上训练AI模型，并完全拥有该模型。其训练工具Khaos Workshop本周向抢先体验名单上的约200名作曲家开放。"
+                "x": "以新加坡南洋理工大学Weihao Tan为第一作者的研究团队于12月2日发布了通用智能体“Lumine 2”。它能够自主进行游戏，据称可在24小时内通关《赛博朋克2077》。"
               },
               {
                 "t": "p",
-                "x": "Khaos模型的每一项输出都带有水印、被记录在案，并可追溯到塑造它的曲目；模型被使用时，这些曲目背后的词曲作者和表演者都会获得报酬。Green一直在与游戏开发商和音频中间件公司讨论，让艺术家拥有的模型在游戏内本地运行、实时生成音乐——这是一个方向，而非已上线的功能。"
-              },
-              {
-                "t": "p",
-                "x": "Green表示：“AI模型实际上就是一套先进的互动音乐系统。”"
-              },
-              {
-                "t": "p",
-                "x": "Workshop免费且在本地运行；在Listening Space中，粉丝和客户可在作曲家设定的限度内使用其模型。作曲家至少保留该收入的90%。在预先登记的测试中，Khaos的归属方法将每£1中的87p至90p分配给了正确的源曲目。PRS for Music是官方合作伙伴。"
+                "x": "Lumine 2号称是“首个能够通关长篇AAA游戏的通用智能体”。它已作为开放模型在Hugging Face上公开，由于基于Alibaba的轻量模型“Qwen3.5-9B”，据称可以在使用“GeForce RTX 5090”玩游戏的同一台机器上同时运行。"
               },
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-                "cap": "Khaos Rights Attribution"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "它实时观看屏幕上的游戏画面，保留最长24秒的帧历史，并以200毫秒为间隔，批量下达30Hz的键盘和鼠标操作指令。训练共使用了超过1万小时的数据，其中来自134款游戏、累计8788小时的数据已作为开放数据集“Lumine2-data”公开。"
+              },
+              {
+                "t": "p",
+                "x": "在包括DLC在内共35款（其中14款未经训练）的测试中，它在已训练过的《赛博朋克2077》中约用23小时40分钟达成“恶魔结局”。这比HowLongToBeat上主线剧情平均的27.3小时更快，但需要注意，这是包含在训练数据中的“预习过”的记录。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+              },
+              {
+                "t": "p",
+                "x": "另一方面，在《Marvel’s Spider-Man 2》中，它把屏幕几乎全黑的状况判断为过场动画，足足等待了约3小时55分钟。在未经训练的游戏中，它常常卡在特有的机制或解谜上，研究团队表示，持续积累和运用经验的能力是今后的课题。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+                "cap": "＊摘自《Marvel’s Spider-Man 2》测试视频"
               }
             ]
           }
         },
         "es": {
-          "headline": "Khaos da a los compositores\nla propiedad de sus modelos IA",
-          "body": "Khaos abre esta semana su herramienta de entrenamiento a unos 200 compositores para que tengan su propio modelo de IA.",
-          "mini_headline": "Compositores dueños de su IA",
+          "headline": "Una IA termina Cyberpunk 2077\nen menos de 24 horas",
+          "body": "La IA de juego de uso general Lumine 2 puede completar Cyberpunk 2077 en menos de 24 horas.",
+          "mini_headline": "IA que termina un juego en 24 horas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-                "cap": "Khaos Listening Space"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Chris Green, exdirector de Música y Audio de Crytek, ha lanzado Khaos, una empresa londinense que permite a los compositores entrenar un modelo de IA con su propia música, en su propio equipo, y ser sus dueños absolutos. Su herramienta de entrenamiento, Khaos Workshop, se abre esta semana a unos 200 compositores de su lista de acceso anticipado."
+                "x": "Un equipo de investigación con Weihao Tan, de la Universidad Tecnológica de Nanyang (Singapur), como primer autor presentó el 2 de diciembre el agente de uso general \"Lumine 2\". Puede jugar de forma autónoma y, según el equipo, es capaz de completar \"Cyberpunk 2077\" en menos de 24 horas."
               },
               {
                 "t": "p",
-                "x": "Cada resultado de un modelo de Khaos lleva marca de agua, queda registrado y se rastrea hasta las pistas que lo moldearon, y los autores e intérpretes de esas pistas cobran cuando se usa el modelo. Green ha conversado con desarrolladores de juegos y empresas de middleware de audio sobre modelos propiedad de los artistas que se ejecuten localmente dentro de un juego y generen música en tiempo real, una dirección más que una función ya disponible."
-              },
-              {
-                "t": "p",
-                "x": "\"Un modelo de IA es, en efecto, un sistema avanzado de música interactiva\", dijo Green."
-              },
-              {
-                "t": "p",
-                "x": "Workshop es gratuito y se ejecuta localmente; en Listening Space, fans y clientes usan el modelo de un compositor dentro de los límites que este fija. Los compositores conservan al menos el 90% de esos ingresos. En pruebas prerregistradas, el método de atribución de Khaos asignó entre 87p y 90p de cada £1 a la pista de origen correcta. PRS for Music es el socio oficial."
+                "x": "Lumine 2 se presenta como \"el primer agente de uso general capaz de completar juegos AAA de larga duración\". Está publicado como modelo abierto en Hugging Face y, al basarse en el modelo ligero \"Qwen3.5-9B\" de Alibaba, puede ejecutarse a la vez en la misma máquina que juega con una \"GeForce RTX 5090\"."
               },
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-                "cap": "Khaos Rights Attribution"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Observa en tiempo real la imagen del juego en pantalla, conserva un historial de fotogramas de hasta 24 segundos y emite acciones de teclado y ratón a 30Hz agrupadas en intervalos de 200 milisegundos. Para el entrenamiento se usaron más de 10.000 horas de datos en total, y 8788 horas acumuladas de 134 títulos se publicaron como el conjunto de datos abierto \"Lumine2-data\"."
+              },
+              {
+                "t": "p",
+                "x": "En una prueba con 35 títulos en total, incluido DLC (14 de ellos no vistos en el entrenamiento), llegó al \"final del Diablo\" de \"Cyberpunk 2077\", ya entrenado, en unas 23 horas y 40 minutos. Es más rápido que el promedio de 27.3 horas de la historia principal según HowLongToBeat, pero conviene tener en cuenta que se trata de un registro \"ya estudiado\", incluido en los datos de entrenamiento."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+              },
+              {
+                "t": "p",
+                "x": "En cambio, en \"Marvel’s Spider-Man 2\" interpretó una pantalla casi totalmente negra como una escena cinemática y siguió esperando unas 3 horas y 55 minutos. En los títulos no entrenados se atascó a menudo en mecánicas propias o acertijos, y el equipo señala como reto futuro la capacidad de acumular y aprovechar la experiencia de forma continua."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+                "cap": "＊De las imágenes de prueba en \"Marvel’s Spider-Man 2\""
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Khaos, 게임 작곡가가\nAI 모델을 직접 소유",
-          "body": "Khaos가 이번 주 작곡가 약 200명에게 AI 모델을 소유할 도구를 연다.",
-          "mini_headline": "작곡가가 소유하는 AI",
+        "en": {
+          "headline": "AI agent clears Cyberpunk 2077\nwithin 24 hours",
+          "body": "General-purpose game AI Lumine 2 can finish Cyberpunk 2077 within 24 hours.",
+          "mini_headline": "Game AI finishes in 24 hours",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-                "cap": "Khaos Listening Space"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Crytek에서 음악·오디오 디렉터를 지낸 Chris Green이 런던 기업 Khaos를 세웠다. 작곡가가 자기 음악으로, 자기 컴퓨터에서 AI 모델을 학습시키고 그 모델을 온전히 소유하게 하는 회사다. 학습 도구 Khaos Workshop은 이번 주 얼리 액세스 명단에 오른 약 200명의 작곡가에게 열린다."
+                "x": "A research team led by first author Weihao Tan of Nanyang Technological University in Singapore announced the general-purpose agent \"Lumine 2\" on December 2. It can play games autonomously and is reportedly able to finish \"Cyberpunk 2077\" within 24 hours."
               },
               {
                 "t": "p",
-                "x": "Khaos 모델의 모든 출력물에는 워터마크가 붙고, 기록이 남으며, 그 결과를 만든 트랙까지 추적된다. 모델이 쓰일 때마다 해당 트랙의 작곡가와 연주자에게 대가가 지급된다. Green은 아티스트가 소유한 모델이 게임 안에서 로컬로 돌며 실시간으로 음악을 만드는 방식을 두고 게임 개발사, 오디오 미들웨어 기업과 논의해 왔다. 다만 이는 출시된 기능이 아닌 방향성이다."
-              },
-              {
-                "t": "p",
-                "x": "Green은 \"AI 모델은 사실상 고급 인터랙티브 음악 시스템\"이라고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Workshop은 무료이며 로컬에서 실행된다. Listening Space에서는 팬과 고객이 작곡가가 정한 한도 안에서 그 작곡가의 모델을 쓴다. 작곡가는 이 수익의 최소 90%를 가져간다. 사전 등록된 테스트에서 Khaos의 귀속 방식은 £1당 87p~90p를 올바른 출처 트랙에 배분했다. 공식 파트너는 PRS for Music이다."
+                "x": "Lumine 2 is billed as \"the first general-purpose agent capable of completing long AAA games.\" It has been released as an open model on Hugging Face, and because it is based on Alibaba's lightweight model \"Qwen3.5-9B,\" it can reportedly run at the same time on the machine that is playing the game with a \"GeForce RTX 5090.\""
               },
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-                "cap": "Khaos Rights Attribution"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "It watches on-screen gameplay in real time, keeps a frame history of up to 24 seconds, and issues keyboard and mouse actions at 30Hz, batched at 200-millisecond intervals. Training used more than 10,000 hours of data in total, and a cumulative 8788 hours from 134 titles has been released as the open dataset \"Lumine2-data.\""
+              },
+              {
+                "t": "p",
+                "x": "In tests on 35 titles in total including DLC (14 of them not used in training), it reached the \"Devil ending\" in the trained-on \"Cyberpunk 2077\" in about 23 hours 40 minutes. That is faster than the HowLongToBeat main-story average of 27.3 hours, but it should be noted that this is a \"pre-studied\" run included in the training data."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Meanwhile, in \"Marvel’s Spider-Man 2\" it judged a nearly pitch-black screen to be a cutscene and kept waiting for about 3 hours 55 minutes. In titles it had not been trained on, it often got stuck on game-specific mechanics and puzzles, and the research team named the ability to continually accumulate and use experience as a challenge for future work."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+                "cap": "＊From test footage of \"Marvel’s Spider-Man 2\""
               }
             ]
           }
         },
-        "ja": {
-          "headline": "Khaos、ゲーム作曲家が\n自らAIモデルを所有",
-          "body": "Khaosは今週、約200人の作曲家に、作風を学んだAIモデルを持てるツールを開放する。",
-          "mini_headline": "作曲家が持つAIモデル",
+        "ko": {
+          "headline": "사이버펑크 2077을\n24시간에 깨는 AI",
+          "body": "범용 게임 AI Lumine 2는 사이버펑크 2077을 24시간 안에 클리어한다.",
+          "mini_headline": "24시간에 완주하는 게임 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-                "cap": "Khaos Listening Space"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Crytekで音楽・オーディオ担当ディレクターを務めたChris Greenが、ロンドンの企業Khaosを立ち上げた。作曲家が自分の音楽で、自分のマシン上でAIモデルを学習させ、そのモデルを完全に所有できるようにする会社だ。学習ツール「Khaos Workshop」は今週、アーリーアクセス登録リストに載る約200人の作曲家に開放される。"
+                "x": "싱가포르 난양공과대학교의 Weihao Tan을 제1저자로 하는 연구팀이 12월 2일 범용 에이전트 'Lumine 2'를 발표했다. 게임을 자율적으로 플레이할 수 있으며, 『사이버펑크 2077』을 24시간 안에 클리어할 수 있다고 한다."
               },
               {
                 "t": "p",
-                "x": "Khaosモデルのすべての出力には透かしが入り、記録され、その出力を形づくったトラックまでさかのぼって追跡される。モデルが使われると、それらのトラックの作り手と演奏者に対価が支払われる。Greenは、アーティストが所有するモデルがゲーム内でローカルに動作し、リアルタイムで音楽を生成する構想について、ゲーム開発会社やオーディオミドルウェア企業と話し合ってきた。ただし、これは提供済みの機能ではなく方向性だ。"
-              },
-              {
-                "t": "p",
-                "x": "「AIモデルは事実上、高度なインタラクティブ音楽システムだ」とGreenは語った。"
-              },
-              {
-                "t": "p",
-                "x": "Workshopは無料でローカル動作する。Listening Spaceでは、ファンやクライアントが作曲家の設定した範囲内でその作曲家のモデルを使う。作曲家はその収益の少なくとも90%を受け取る。事前登録された試験では、Khaosの帰属手法は£1あたり87p〜90pを正しい元のトラックに割り当てた。公式パートナーはPRS for Musicだ。"
+                "x": "Lumine 2는 '장편 AAA 게임을 클리어할 수 있는 최초의 범용 에이전트'를 내세운다. Hugging Face에 오픈 모델로 공개돼 있으며, Alibaba의 경량 모델 'Qwen3.5-9B'를 기반으로 해 'GeForce RTX 5090'으로 게임을 플레이하는 머신에서 동시에 돌릴 수도 있다고 한다."
               },
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-                "cap": "Khaos Rights Attribution"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "화면의 게임 영상을 실시간으로 보며 최대 24초 분량의 프레임 기록을 유지하고, 30Hz의 키보드와 마우스 조작을 200밀리초 단위로 묶어 지시한다. 학습에는 모두 1만 시간이 넘는 데이터가 쓰였고, 134개 타이틀로 이루어진 누적 8788시간 분량이 오픈 데이터셋 'Lumine2-data'로 공개돼 있다."
+              },
+              {
+                "t": "p",
+                "x": "DLC를 포함해 모두 35개(그중 14개는 미학습) 타이틀을 플레이시킨 검증에서, 학습을 거친 『사이버펑크 2077』의 '악마 엔딩'까지 약 23시간 40분이 걸렸다. HowLongToBeat의 메인 스토리 평균 27.3시간보다 빠르지만, 학습 데이터에 포함된 '예습을 마친' 기록이라는 점은 감안해야 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+              },
+              {
+                "t": "p",
+                "x": "반면 『Marvel’s Spider-Man 2』에서는 화면이 거의 새까매진 상황을 컷신으로 판단해 약 3시간 55분이나 계속 기다렸다. 학습하지 않은 타이틀에서는 고유한 시스템이나 퍼즐에서 막히는 경우가 많았고, 연구팀은 경험을 지속적으로 쌓고 활용하는 능력을 앞으로의 과제로 꼽았다."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+                "cap": "＊『Marvel’s Spider-Man 2』 검증 영상에서"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Khaos让游戏作曲家\n拥有自己的AI模型",
-          "body": "Khaos本周向约200名作曲家开放训练工具，让每人拥有基于自身风格的AI模型。",
-          "mini_headline": "作曲家拥有自己的AI",
+          "headline": "《赛博朋克2077》\n24小时即可通关的AI",
+          "body": "通用游戏AI“Lumine 2”可在24小时内通关《赛博朋克2077》。",
+          "mini_headline": "24小时通关的游戏AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-                "cap": "Khaos Listening Space"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
               },
               {
                 "t": "p",
-                "x": "曾任Crytek音乐与音频总监的Chris Green创立了伦敦公司Khaos，让作曲家用自己的音乐、在自己的机器上训练AI模型，并完全拥有该模型。其训练工具Khaos Workshop本周向抢先体验名单上的约200名作曲家开放。"
+                "x": "以新加坡南洋理工大学Weihao Tan为第一作者的研究团队于12月2日发布了通用智能体“Lumine 2”。它能够自主进行游戏，据称可在24小时内通关《赛博朋克2077》。"
               },
               {
                 "t": "p",
-                "x": "Khaos模型的每一项输出都带有水印、被记录在案，并可追溯到塑造它的曲目；模型被使用时，这些曲目背后的词曲作者和表演者都会获得报酬。Green一直在与游戏开发商和音频中间件公司讨论，让艺术家拥有的模型在游戏内本地运行、实时生成音乐——这是一个方向，而非已上线的功能。"
-              },
-              {
-                "t": "p",
-                "x": "Green表示：“AI模型实际上就是一套先进的互动音乐系统。”"
-              },
-              {
-                "t": "p",
-                "x": "Workshop免费且在本地运行；在Listening Space中，粉丝和客户可在作曲家设定的限度内使用其模型。作曲家至少保留该收入的90%。在预先登记的测试中，Khaos的归属方法将每£1中的87p至90p分配给了正确的源曲目。PRS for Music是官方合作伙伴。"
+                "x": "Lumine 2号称是“首个能够通关长篇AAA游戏的通用智能体”。它已作为开放模型在Hugging Face上公开，由于基于Alibaba的轻量模型“Qwen3.5-9B”，据称可以在使用“GeForce RTX 5090”玩游戏的同一台机器上同时运行。"
               },
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-                "cap": "Khaos Rights Attribution"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "它实时观看屏幕上的游戏画面，保留最长24秒的帧历史，并以200毫秒为间隔，批量下达30Hz的键盘和鼠标操作指令。训练共使用了超过1万小时的数据，其中来自134款游戏、累计8788小时的数据已作为开放数据集“Lumine2-data”公开。"
+              },
+              {
+                "t": "p",
+                "x": "在包括DLC在内共35款（其中14款未经训练）的测试中，它在已训练过的《赛博朋克2077》中约用23小时40分钟达成“恶魔结局”。这比HowLongToBeat上主线剧情平均的27.3小时更快，但需要注意，这是包含在训练数据中的“预习过”的记录。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+              },
+              {
+                "t": "p",
+                "x": "另一方面，在《Marvel’s Spider-Man 2》中，它把屏幕几乎全黑的状况判断为过场动画，足足等待了约3小时55分钟。在未经训练的游戏中，它常常卡在特有的机制或解谜上，研究团队表示，持续积累和运用经验的能力是今后的课题。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+                "cap": "＊摘自《Marvel’s Spider-Man 2》测试视频"
               }
             ]
           }
         },
         "es": {
-          "headline": "Khaos da a los compositores\nla propiedad de sus modelos IA",
-          "body": "Khaos abre esta semana su herramienta de entrenamiento a unos 200 compositores para que tengan su propio modelo de IA.",
-          "mini_headline": "Compositores dueños de su IA",
+          "headline": "Una IA termina Cyberpunk 2077\nen menos de 24 horas",
+          "body": "La IA de juego de uso general Lumine 2 puede completar Cyberpunk 2077 en menos de 24 horas.",
+          "mini_headline": "IA que termina un juego en 24 horas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-                "cap": "Khaos Listening Space"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Chris Green, exdirector de Música y Audio de Crytek, ha lanzado Khaos, una empresa londinense que permite a los compositores entrenar un modelo de IA con su propia música, en su propio equipo, y ser sus dueños absolutos. Su herramienta de entrenamiento, Khaos Workshop, se abre esta semana a unos 200 compositores de su lista de acceso anticipado."
+                "x": "Un equipo de investigación con Weihao Tan, de la Universidad Tecnológica de Nanyang (Singapur), como primer autor presentó el 2 de diciembre el agente de uso general \"Lumine 2\". Puede jugar de forma autónoma y, según el equipo, es capaz de completar \"Cyberpunk 2077\" en menos de 24 horas."
               },
               {
                 "t": "p",
-                "x": "Cada resultado de un modelo de Khaos lleva marca de agua, queda registrado y se rastrea hasta las pistas que lo moldearon, y los autores e intérpretes de esas pistas cobran cuando se usa el modelo. Green ha conversado con desarrolladores de juegos y empresas de middleware de audio sobre modelos propiedad de los artistas que se ejecuten localmente dentro de un juego y generen música en tiempo real, una dirección más que una función ya disponible."
-              },
-              {
-                "t": "p",
-                "x": "\"Un modelo de IA es, en efecto, un sistema avanzado de música interactiva\", dijo Green."
-              },
-              {
-                "t": "p",
-                "x": "Workshop es gratuito y se ejecuta localmente; en Listening Space, fans y clientes usan el modelo de un compositor dentro de los límites que este fija. Los compositores conservan al menos el 90% de esos ingresos. En pruebas prerregistradas, el método de atribución de Khaos asignó entre 87p y 90p de cada £1 a la pista de origen correcta. PRS for Music es el socio oficial."
+                "x": "Lumine 2 se presenta como \"el primer agente de uso general capaz de completar juegos AAA de larga duración\". Está publicado como modelo abierto en Hugging Face y, al basarse en el modelo ligero \"Qwen3.5-9B\" de Alibaba, puede ejecutarse a la vez en la misma máquina que juega con una \"GeForce RTX 5090\"."
               },
               {
                 "t": "img",
-                "src": "https://mcvuk.com/wp-content/uploads/Khaos_Rights_Attribution.png",
-                "cap": "Khaos Rights Attribution"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Observa en tiempo real la imagen del juego en pantalla, conserva un historial de fotogramas de hasta 24 segundos y emite acciones de teclado y ratón a 30Hz agrupadas en intervalos de 200 milisegundos. Para el entrenamiento se usaron más de 10.000 horas de datos en total, y 8788 horas acumuladas de 134 títulos se publicaron como el conjunto de datos abierto \"Lumine2-data\"."
+              },
+              {
+                "t": "p",
+                "x": "En una prueba con 35 títulos en total, incluido DLC (14 de ellos no vistos en el entrenamiento), llegó al \"final del Diablo\" de \"Cyberpunk 2077\", ya entrenado, en unas 23 horas y 40 minutos. Es más rápido que el promedio de 27.3 horas de la historia principal según HowLongToBeat, pero conviene tener en cuenta que se trata de un registro \"ya estudiado\", incluido en los datos de entrenamiento."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+              },
+              {
+                "t": "p",
+                "x": "En cambio, en \"Marvel’s Spider-Man 2\" interpretó una pantalla casi totalmente negra como una escena cinemática y siguió esperando unas 3 horas y 55 minutos. En los títulos no entrenados se atascó a menudo en mecánicas propias o acertijos, y el equipo señala como reto futuro la capacidad de acumular y aprovechar la experiencia de forma continua."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+                "cap": "＊De las imágenes de prueba en \"Marvel’s Spider-Man 2\""
               }
             ]
           }
@@ -1461,15 +1551,15 @@
       }
     },
     {
-      "id": "itchio-demo-fest-ai-rules",
-      "source_lang": "en",
+      "id": "horidashi-ai-filter-search",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "Itch.io 데모 축제,\nAI 전면 금지는 없다",
-      "body": "Itch.io의 대체 행사는 요청에도 AI-made 게임을 전면 금지하지 않았다.",
-      "mini_headline": "Itch.io, AI 금지 안 해",
+      "headline": "AI 사용 여부로 찾는\n게임 검색 사이트 공개",
+      "body": "무료 호리다시는 Steam과 unityroom 작품을 AI 사용 여부로 거른다.",
+      "mini_headline": "AI 사용 여부로 찾는 게임 검색",
       "tool": "Games",
-      "source": "GamesRadar+",
-      "url": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
+      "source": "AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261203-482433/",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
@@ -1477,335 +1567,535 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
           },
           {
             "t": "p",
-            "x": "Valve가 2월 Steam Next Fest를 열지 않기로 하자 Itch.io가 New Games, Demos, and More 페스티벌 계획을 확정했다."
+            "x": "1인 게임 개발자 犬G(KENJIGAMES)가 12월 2일 사이트 '호리다시(HORIDASHI)'를 공개했다. Steam과 unityroom용으로 나온 게임을 무료로 둘러볼 수 있다."
           },
           {
             "t": "p",
-            "x": "AI로 만든 저품질 게임이 페스티벌에 대거 몰려들면서 Valve의 취소를 둘러싼 상황은 더 나빠졌다. 그로부터 하루도 지나지 않아 Itch는 2월 자체 페스티벌을 발표했다. 첫 출시작이나 대규모 콘텐츠 업데이트를 대상으로 지금 출품을 받는다."
+            "x": "犬G는 3D 액션 『お兄ちゃん～AIしてるよ！』, 리듬 게임 『魔法少女★マジカルエール』, 『Make It Till Monday』 등 여러 장르를 만들어 온 인디 게임 개발자다. 이미 내놓은 3D 액션 『墨斬 -SUMIGIRI-』는 Steam 정식판으로 다듬는 중이다."
           },
           {
             "t": "p",
-            "x": "공지는 \"AI로 대량 생성한 저질 페이지는 안 된다\"고 못 박으며 \"출품작의 자격 요건을 검토할 것\"이라고 덧붙였다. 하지만 플레이어 의견이 압도적이었는데도 AI 게임은 허용되는 분위기다. FAQ에는 \"모든 페이지에 AI 사용 고지를 포함해야 한다\"고 적혀 있다."
+            "x": "犬G가 12월 2일 Web에 공개한 '호리다시(HORIDASHI)'에서는 Steam과 unityroom에 공개된 작품을 가챠 돌리듯 무작위로 발굴할 수 있다. 가챠 화면에서는 뽑힌 타이틀의 '카세트'가 게임기 스타일 UI에 꽂히는 연출이 나온다. 한 작품을 뽑은 뒤에도 가챠는 계속 돌릴 수 있다. 스마트폰 버전에서는 게임보이 스타일의 가챠 화면이 뜬다."
+          },
+          {
+            "t": "img",
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
           },
           {
             "t": "p",
-            "x": "Itch는 Bluesky에서 \"이런 행사는 처음이니 너그럽게 봐 달라\"고 했다. 그러나 답글 대부분은 Itch가 여전히 페스티벌에 AI를 허용한 결정을 문제 삼았다. 한 이용자는 \"사람들이 뭘 보고 싶은지 왜 굳이 물어봤는지 모르겠다. 여기서 기회가 있었는데\"라고 썼다."
+            "x": "가챠와 게임 검색은 2개 플랫폼 전체를 대상으로 해도 되고, Steam이나 unityroom 한쪽으로 조건을 걸어도 된다. 게임 장르로 좁힐 수도 있다."
           },
           {
             "t": "p",
-            "x": "Steam Next Fest가 늘 겪어 온 문제를 이 행사도 똑같이 겪을지는 두고 볼 일이다."
+            "x": "AI 사용 현황으로 거르는 필터도 있다. 개발자가 공개한 신고 내용을 기준으로, AI로 생성한 이미지나 AI 음악·효과음, 번역 같은 분야별로 좁혀 볼 수 있다. 개발에 AI를 쓴 타이틀을 검색에서 모두 빼는 설정도 있다."
+          },
+          {
+            "t": "p",
+            "x": "犬G는 사이트를 공개하며 Steam에 신작이 잇달아 나오는 데다 AI를 활용한 작품까지 늘어 매력적인 작품이 묻히기 쉬워졌다고 말했다. 무료 게임이나 게임잼 타이틀에도 재미있는 작품이 많은데, 전용 사이트를 쓰지 않는 사람에게는 잘 닿지 않는다는 문제의식도 있었다고 한다. 본인도 게임잼에 참가하는 만큼, 그런 타이틀을 만날 기회를 주려고 '발굴'의 장을 연 것으로 보인다."
+          },
+          {
+            "t": "img",
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+          },
+          {
+            "t": "p",
+            "x": "'호리다시(HORIDASHI)'는 즐겨찾기 등록도 지원한다. 등록한 작품의 장르와 경향이 추첨에 반영된다고 한다. '운명적인 만남'에 맡길지, 취향에 맞는 작품을 발굴하는 곳으로 쓸지는 이용자 마음이다."
+          },
+          {
+            "t": "p",
+            "x": "'호리다시(HORIDASHI)'는 Web에서 무료로 공개 중이다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Itch.io's demo fest stops\nshort of an AI ban",
-          "body": "Itch.io's stand-in for the cancelled Steam Next Fest stops short of fully banning AI-made games despite user requests.",
-          "mini_headline": "Itch.io fest skips AI ban",
+        "ja": {
+          "headline": "AI利用の有無で探せる\nゲーム検索サイト公開",
+          "body": "無料サイト「ホリダシ」は、Steamとunityroomの作品をAI利用有無で絞り込める。",
+          "mini_headline": "AI有無で探すゲーム検索",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
               },
               {
                 "t": "p",
-                "x": "In the absence of Valve hosting Steam Next Fest in February, Itch.io has confirmed its plans for the New Games, Demos, and More festival."
+                "x": "個人ゲーム開発者の犬G（KENJIGAMES）氏は12月2日、Steamとunityroom向けにリリースされているゲームを無料で探索できるサイト「ホリダシ（HORIDASHI）」を公開した。"
               },
               {
                 "t": "p",
-                "x": "Valve's cancellation was made worse by the sheer amount of low-quality games using AI being fed into the festival. Less than a day later, Itch announced its festival, taking place in February, with submissions now open for first-time releases or substantial content updates."
+                "x": "犬G 氏はインディーゲーム開発者だ。3Dアクション『お兄ちゃん～AIしてるよ！』やリズムゲーム『魔法少女★マジカルエール』、『Make It Till Monday』など多岐にわたるジャンルを手がけている。なおリリース済みの3Dアクション『墨斬 -SUMIGIRI-』は、現在Steam向けに本格的な製品化開発が進行中となっている。"
               },
               {
                 "t": "p",
-                "x": "The post does specify \"no bulk generated AI slop pages,\" adding that \"we'll be doing a pass over the submissions for eligibility.\" But despite the overwhelming feedback from players, it looks like AI games will be allowed, with the FAQ noting that \"all pages must include an AI disclosure.\""
+                "x": "同氏は12月2日、Web上で「ホリダシ（HORIDASHI）」を公開。同サイトでは、Steamおよびunityroom上に公開されている作品をガチャ感覚でランダムに発掘することが可能だ。ガチャ画面では、ランダムに選ばれたタイトルの「カセット」をゲーム機風のUIに装着する、という演出で進行。ひとつピックアップされても、継続してガチャを回し続けることも可能だ。なおスマートフォン版では、ゲームボーイ風のガチャ画面となる。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
               },
               {
                 "t": "p",
-                "x": "On Bluesky, Itch notes, \"This is our first time running something like this, so bear with us.\" The majority of the responses, however, are questioning Itch's decision to still allow AI in the festival, with one saying, \"I have to wonder why you bothered asking what people would like to see. You had an opportunity here.\""
+                "x": "ガチャやゲーム検索にあたっては、2つのプラットフォームから制限無しに探すこともできれば、Steamのみ、unityroomのみという条件を設けて探すことも可能。そのほかゲームジャンルによる絞り込みもできるようになっている。"
               },
               {
                 "t": "p",
-                "x": "So it remains to be seen whether this event will face the same issues Steam Next Fest always has."
+                "x": "そして、絞り込み条件としては、AIの使用状況によるフィルタリングも可能となっている。こちらは開発者の公開申告に基づいており、たとえばAIで生成した画像、AIの音楽・効果音、翻訳といった各分野での利用条件ごとで絞り込める。そのほか開発にAIを利用しているタイトルはすべて検索から除外する、という設定も可能になっている。"
+              },
+              {
+                "t": "p",
+                "x": "犬G氏は本サイト公開にあたって、Steamでは新作が次々に登場するうえ、AIを活用した作品の増加もあり、魅力的な作品が埋もれやすくなっているとの見解を述べている。一方で、無料ゲームやゲームジャムのタイトルにも面白い作品は数多くあり、専用のサイトを利用しない人には届きにくい課題があるとも感じていたそうだ。同氏は自身がゲームジャムに参加していることもあり、そうしたタイトルとの出会いを提供したいという考えのもと、「掘り出し」の場として、本サイトを公開したのだろう。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+              },
+              {
+                "t": "p",
+                "x": "なお「ホリダシ（HORIDASHI）」では、お気に入り登録が可能になっており、登録した作品に応じて、ジャンルや傾向が抽選に反映されていくとのこと。“運命の出会い”に委ねるか、好みに沿った作品を発掘する場として使うか自由に選ぶこともできそうだ。"
+              },
+              {
+                "t": "p",
+                "x": "「ホリダシ（HORIDASHI）」はWeb上で無料公開中。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "New game search site filters\nby whether AI was used",
+          "body": "Free site HORIDASHI lets users filter Steam and unityroom games by whether AI was used.",
+          "mini_headline": "Game search by AI use",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Solo game developer 犬G (KENJIGAMES) launched HORIDASHI on December 2, a site for exploring games released on Steam and unityroom for free."
+              },
+              {
+                "t": "p",
+                "x": "犬G is an indie game developer whose work spans a wide range of genres, including the 3D action game \"お兄ちゃん～AIしてるよ！\", the rhythm game \"魔法少女★マジカルエール\" and \"Make It Till Monday.\" The already released 3D action game \"墨斬 -SUMIGIRI-\" is currently in full-scale development as a commercial product for Steam."
+              },
+              {
+                "t": "p",
+                "x": "On December 2, the developer released HORIDASHI on the Web. The site lets users randomly dig up works published on Steam and unityroom, gacha-style. On the gacha screen, a \"cassette\" for a randomly chosen title is inserted into a console-style UI. Even after one title is picked, users can keep spinning the gacha. On smartphones, the gacha screen takes on a Game Boy style."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
+              },
+              {
+                "t": "p",
+                "x": "When using the gacha or searching for games, users can search the 2 platforms without restriction or limit results to Steam only or unityroom only. Results can also be narrowed down by game genre."
+              },
+              {
+                "t": "p",
+                "x": "Filtering by AI use is also available. It is based on developers' public disclosures, and lets users narrow results by usage in each area, such as images generated with AI, AI music and sound effects, and translation. There is also a setting that excludes from search every title that uses AI in development."
+              },
+              {
+                "t": "p",
+                "x": "In launching the site, 犬G said that with new releases arriving on Steam one after another, and with the growing number of works made using AI, appealing titles are easily buried. At the same time, the developer felt that free games and game jam titles include many interesting works, yet they are hard to reach for people who don't use dedicated sites. Since 犬G also takes part in game jams, the site was likely released as a place for \"digging up\" games, with the aim of offering chances to encounter such titles."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+              },
+              {
+                "t": "p",
+                "x": "HORIDASHI also supports favorites, and the genres and tendencies of favorited works are reflected in the draws. Users seem free to choose whether to leave it to a \"fateful encounter\" or use it as a place to dig up works that match their tastes."
+              },
+              {
+                "t": "p",
+                "x": "HORIDASHI is available for free on the Web."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Itch.io 데모 축제,\nAI 전면 금지는 없다",
-          "body": "Itch.io의 대체 행사는 요청에도 AI-made 게임을 전면 금지하지 않았다.",
-          "mini_headline": "Itch.io, AI 금지 안 해",
+          "headline": "AI 사용 여부로 찾는\n게임 검색 사이트 공개",
+          "body": "무료 호리다시는 Steam과 unityroom 작품을 AI 사용 여부로 거른다.",
+          "mini_headline": "AI 사용 여부로 찾는 게임 검색",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Valve가 2월 Steam Next Fest를 열지 않기로 하자 Itch.io가 New Games, Demos, and More 페스티벌 계획을 확정했다."
+                "x": "1인 게임 개발자 犬G(KENJIGAMES)가 12월 2일 사이트 '호리다시(HORIDASHI)'를 공개했다. Steam과 unityroom용으로 나온 게임을 무료로 둘러볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "AI로 만든 저품질 게임이 페스티벌에 대거 몰려들면서 Valve의 취소를 둘러싼 상황은 더 나빠졌다. 그로부터 하루도 지나지 않아 Itch는 2월 자체 페스티벌을 발표했다. 첫 출시작이나 대규모 콘텐츠 업데이트를 대상으로 지금 출품을 받는다."
+                "x": "犬G는 3D 액션 『お兄ちゃん～AIしてるよ！』, 리듬 게임 『魔法少女★マジカルエール』, 『Make It Till Monday』 등 여러 장르를 만들어 온 인디 게임 개발자다. 이미 내놓은 3D 액션 『墨斬 -SUMIGIRI-』는 Steam 정식판으로 다듬는 중이다."
               },
               {
                 "t": "p",
-                "x": "공지는 \"AI로 대량 생성한 저질 페이지는 안 된다\"고 못 박으며 \"출품작의 자격 요건을 검토할 것\"이라고 덧붙였다. 하지만 플레이어 의견이 압도적이었는데도 AI 게임은 허용되는 분위기다. FAQ에는 \"모든 페이지에 AI 사용 고지를 포함해야 한다\"고 적혀 있다."
+                "x": "犬G가 12월 2일 Web에 공개한 '호리다시(HORIDASHI)'에서는 Steam과 unityroom에 공개된 작품을 가챠 돌리듯 무작위로 발굴할 수 있다. 가챠 화면에서는 뽑힌 타이틀의 '카세트'가 게임기 스타일 UI에 꽂히는 연출이 나온다. 한 작품을 뽑은 뒤에도 가챠는 계속 돌릴 수 있다. 스마트폰 버전에서는 게임보이 스타일의 가챠 화면이 뜬다."
               },
-              {
-                "t": "p",
-                "x": "Itch는 Bluesky에서 \"이런 행사는 처음이니 너그럽게 봐 달라\"고 했다. 그러나 답글 대부분은 Itch가 여전히 페스티벌에 AI를 허용한 결정을 문제 삼았다. 한 이용자는 \"사람들이 뭘 보고 싶은지 왜 굳이 물어봤는지 모르겠다. 여기서 기회가 있었는데\"라고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "Steam Next Fest가 늘 겪어 온 문제를 이 행사도 똑같이 겪을지는 두고 볼 일이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Itch.ioのデモ祭、\nAI全面禁止は見送り",
-          "body": "Itch.ioの代替イベントは、要望があってもAI-madeゲームを全面禁止しない。",
-          "mini_headline": "Itch.io、AI禁止は見送り",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
               },
               {
                 "t": "p",
-                "x": "ValveがSteam Next Festを2月に開催しないなか、Itch.ioはNew Games, Demos, and Moreフェスティバルの計画を正式に明らかにした。"
+                "x": "가챠와 게임 검색은 2개 플랫폼 전체를 대상으로 해도 되고, Steam이나 unityroom 한쪽으로 조건을 걸어도 된다. 게임 장르로 좁힐 수도 있다."
               },
               {
                 "t": "p",
-                "x": "Valveの中止は、AIを使った低品質ゲームがフェスティバルに大量に流れ込んだことで、さらに深刻なものになった。それから1日もたたないうちにItchは2月開催の独自フェスティバルを発表し、初リリース作品や大型コンテンツアップデートを対象に応募受付を始めている。"
+                "x": "AI 사용 현황으로 거르는 필터도 있다. 개발자가 공개한 신고 내용을 기준으로, AI로 생성한 이미지나 AI 음악·효과음, 번역 같은 분야별로 좁혀 볼 수 있다. 개발에 AI를 쓴 타이틀을 검색에서 모두 빼는 설정도 있다."
               },
               {
                 "t": "p",
-                "x": "告知では「AIで大量生成された粗悪なページは不可」と明記し、「応募作の資格審査を行う」とも付け加えた。しかしプレイヤーからの圧倒的な反対意見にもかかわらず、AIゲームは認められる見通しで、FAQには「すべてのページにAIの使用開示を含めなければならない」とある。"
+                "x": "犬G는 사이트를 공개하며 Steam에 신작이 잇달아 나오는 데다 AI를 활용한 작품까지 늘어 매력적인 작품이 묻히기 쉬워졌다고 말했다. 무료 게임이나 게임잼 타이틀에도 재미있는 작품이 많은데, 전용 사이트를 쓰지 않는 사람에게는 잘 닿지 않는다는 문제의식도 있었다고 한다. 본인도 게임잼에 참가하는 만큼, 그런 타이틀을 만날 기회를 주려고 '발굴'의 장을 연 것으로 보인다."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
               },
               {
                 "t": "p",
-                "x": "ItchはBlueskyで「このような催しは初めてなので、大目に見てほしい」と述べた。しかし反応の大半は、それでもAIを認めたItchの判断を疑問視するもので、ある人は「みんなが何を見たいか、なぜわざわざ聞いたのか。ここにはチャンスがあったのに」と書き込んだ。"
+                "x": "'호리다시(HORIDASHI)'는 즐겨찾기 등록도 지원한다. 등록한 작품의 장르와 경향이 추첨에 반영된다고 한다. '운명적인 만남'에 맡길지, 취향에 맞는 작품을 발굴하는 곳으로 쓸지는 이용자 마음이다."
               },
               {
                 "t": "p",
-                "x": "このイベントが、Steam Next Festが常に抱えてきたのと同じ問題に直面するかどうかは、まだわからない。"
+                "x": "'호리다시(HORIDASHI)'는 Web에서 무료로 공개 중이다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Itch.io试玩节\n未全面禁止AI",
-          "body": "Itch.io的替代活动不顾用户呼声，未全面禁止AI-made游戏。",
-          "mini_headline": "Itch.io未禁AI游戏",
+          "headline": "可按AI使用与否查找\n游戏搜索网站上线",
+          "body": "免费网站“HORIDASHI”可按AI使用与否筛选Steam和unityroom作品。",
+          "mini_headline": "按AI使用与否找游戏",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
               },
               {
                 "t": "p",
-                "x": "由于Valve不在2月举办Steam Next Fest，Itch.io已确认举办New Games, Demos, and More节的计划。"
+                "x": "独立游戏开发者犬G（KENJIGAMES）于12月2日公开了网站“ホリダシ（HORIDASHI）”，可免费探索在Steam和unityroom上发布的游戏。"
               },
               {
                 "t": "p",
-                "x": "大量使用AI的低质量游戏涌入，令Valve的取消雪上加霜。不到一天后，Itch便宣布将于2月举办自己的活动，目前已开放首次发行作品或重大内容更新的报名。"
+                "x": "犬G是一名独立游戏开发者，作品涵盖多种类型，包括3D动作游戏《お兄ちゃん～AIしてるよ！》、节奏游戏《魔法少女★マジカルエール》以及《Make It Till Monday》等。已发售的3D动作游戏《墨斬 -SUMIGIRI-》目前正面向Steam进行正式的商品化开发。"
               },
               {
                 "t": "p",
-                "x": "公告明确写道“不接受批量生成的AI垃圾页面”，并补充称“我们会对报名作品进行资格审核”。但尽管玩家反馈压倒性地反对，AI游戏看来仍将获准参加，FAQ中写明“所有页面都必须包含AI披露声明”。"
+                "x": "犬G于12月2日在Web上公开了“ホリダシ（HORIDASHI）”。该网站可以像抽卡一样，随机发掘Steam和unityroom上公开的作品。抽卡画面的演出是将随机选出的游戏“卡带”插入游戏机风格的UI中。即使抽中一款，也可以继续抽下去。智能手机版则是Game Boy风格的抽卡画面。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
               },
               {
                 "t": "p",
-                "x": "Itch在Bluesky上表示：“这是我们第一次举办这类活动，请多包涵。”然而大多数回复都在质疑Itch仍允许AI参展的决定，有人写道：“我真想知道你们为什么还要费心询问大家想看什么。你们本来有机会的。”"
+                "x": "抽卡和搜索游戏时，既可以不加限制地从2个平台中寻找，也可以设定仅Steam或仅unityroom的条件。此外还可以按游戏类型筛选。"
               },
               {
                 "t": "p",
-                "x": "因此，这次活动是否会遇到Steam Next Fest一贯存在的问题，仍有待观察。"
+                "x": "筛选条件中还包括按AI使用情况进行过滤。这基于开发者的公开申报，例如可按AI生成的图像、AI音乐与音效、翻译等各领域的使用情况进行筛选。还可以设置将开发中使用了AI的游戏全部排除在搜索结果之外。"
+              },
+              {
+                "t": "p",
+                "x": "犬G在公开该网站时表示，Steam上新作接连不断，加之使用AI的作品不断增加，有魅力的作品很容易被埋没。另一方面，免费游戏和Game Jam作品中也有许多有趣之作，却很难触达不使用专门网站的人，这也是其感受到的问题。由于本人也参加Game Jam，想必是出于希望提供与这类作品相遇机会的想法，才将本站作为“发掘”的场所公开。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+              },
+              {
+                "t": "p",
+                "x": "“ホリダシ（HORIDASHI）”还支持收藏功能，会根据收藏的作品，将类型和倾向反映到抽选中。用户似乎可以自由选择是交给“命运的邂逅”，还是把它当作发掘符合自己喜好作品的地方。"
+              },
+              {
+                "t": "p",
+                "x": "“ホリダシ（HORIDASHI）”现已在Web上免费公开。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El festival de demos de Itch.io\nno llega a vetar la IA",
-          "body": "El sustituto de Itch.io para el cancelado Steam Next Fest no prohíbe del todo los juegos AI-made pese a lo pedido.",
-          "mini_headline": "Itch.io no veta la IA",
+          "headline": "Un buscador de juegos permite\nfiltrar por uso de IA",
+          "body": "El sitio gratuito HORIDASHI permite filtrar juegos de Steam y unityroom según si usan IA.",
+          "mini_headline": "Buscador de juegos por uso de IA",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Ante la ausencia de la Steam Next Fest de Valve en febrero, Itch.io confirmó sus planes para el festival New Games, Demos, and More."
+                "x": "El desarrollador independiente de juegos 犬G (KENJIGAMES) lanzó el 2 de diciembre \"ホリダシ (HORIDASHI)\", un sitio que permite explorar gratis juegos publicados en Steam y unityroom."
               },
               {
                 "t": "p",
-                "x": "La cancelación de Valve se vio agravada por la enorme cantidad de juegos de baja calidad hechos con IA que llegaban al festival. Menos de un día después, Itch anunció su festival, que se celebrará en febrero, con las inscripciones ya abiertas para primeros lanzamientos o actualizaciones de contenido importantes."
+                "x": "犬G es un desarrollador de juegos indie. Ha trabajado en géneros muy diversos, como el juego de acción en 3D \"お兄ちゃん～AIしてるよ！\", el juego de ritmo \"魔法少女★マジカルエール\" y \"Make It Till Monday\". Además, su juego de acción en 3D ya publicado \"墨斬 -SUMIGIRI-\" está actualmente en pleno desarrollo como producto comercial para Steam."
               },
               {
                 "t": "p",
-                "x": "El anuncio especifica \"nada de páginas de basura de IA generadas en masa\" y añade que \"revisaremos las inscripciones para comprobar que cumplen los requisitos\". Pero pese a la abrumadora opinión de los jugadores, parece que se permitirán juegos con IA, ya que las preguntas frecuentes (FAQ) indican que \"todas las páginas deben incluir una declaración de uso de IA\"."
+                "x": "El 2 de diciembre publicó \"ホリダシ (HORIDASHI)\" en la Web. El sitio permite descubrir al azar obras publicadas en Steam y unityroom, al estilo de un gacha. En la pantalla del gacha, el \"cartucho\" de un título elegido al azar se inserta en una UI con aspecto de consola. Aunque salga un título, se puede seguir girando el gacha. En la versión para smartphone, la pantalla del gacha imita a una Game Boy."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
               },
               {
                 "t": "p",
-                "x": "En Bluesky, Itch señaló: \"Es la primera vez que organizamos algo así, así que tengan paciencia\". Sin embargo, la mayoría de las respuestas cuestionan la decisión de Itch de seguir permitiendo la IA en el festival; una de ellas dice: \"Me pregunto para qué se molestaron en preguntar qué quería ver la gente. Aquí tenían una oportunidad\"."
+                "x": "Al usar el gacha o buscar juegos, se puede buscar en las 2 plataformas sin restricciones o limitar la búsqueda solo a Steam o solo a unityroom. También es posible filtrar por género de juego."
               },
               {
                 "t": "p",
-                "x": "Así que queda por ver si este evento enfrentará los mismos problemas que siempre ha tenido Steam Next Fest."
+                "x": "Además, entre los filtros se incluye el uso de IA. Se basa en lo que declaran públicamente los desarrolladores y permite filtrar según el uso en cada área, como imágenes generadas con IA, música y efectos de sonido con IA o traducción. También hay un ajuste para excluir de la búsqueda todos los títulos que usan IA en su desarrollo."
+              },
+              {
+                "t": "p",
+                "x": "Con motivo del lanzamiento, 犬G opinó que en Steam los nuevos títulos aparecen uno tras otro y, con el aumento de obras hechas con IA, los juegos atractivos quedan enterrados con facilidad. Por otro lado, también sentía que hay muchas obras interesantes entre los juegos gratuitos y los títulos de game jams, pero que cuesta que lleguen a quienes no usan sitios especializados. Como también participa en game jams, probablemente lanzó el sitio como un lugar para \"desenterrar\" juegos, con la idea de ofrecer encuentros con ese tipo de títulos."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+              },
+              {
+                "t": "p",
+                "x": "\"ホリダシ (HORIDASHI)\" permite marcar favoritos, y los géneros y tendencias de las obras guardadas se reflejan en los sorteos. Al parecer, cada usuario puede elegir libremente entre dejarse llevar por un \"encuentro del destino\" o usarlo para descubrir obras acordes a sus gustos."
+              },
+              {
+                "t": "p",
+                "x": "\"ホリダシ (HORIDASHI)\" está disponible gratis en la Web."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Itch.io 데모 축제,\nAI 전면 금지는 없다",
-          "body": "Itch.io 대체 행사는 요청에도 AI-made 게임을 전면 금지하지 않았다.",
-          "mini_headline": "Itch.io, AI 금지 안 해",
+        "en": {
+          "headline": "New game search site filters\nby whether AI was used",
+          "body": "Free site HORIDASHI lets users filter Steam and unityroom games by whether AI was used.",
+          "mini_headline": "Game search by AI use",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Valve가 2월 Steam Next Fest를 열지 않게 되자, Itch.io가 New Games, Demos, and More 페스티벌 계획을 확정했다."
+                "x": "Solo game developer 犬G (KENJIGAMES) launched HORIDASHI on December 2, a site for exploring games released on Steam and unityroom for free."
               },
               {
                 "t": "p",
-                "x": "AI를 쓴 저품질 게임이 페스티벌에 대거 몰려든 것이 Valve의 취소를 더 나쁘게 만들었다. 그로부터 하루도 안 돼 Itch는 2월에 열리는 자체 페스티벌을 발표했고, 첫 출시작이나 대규모 콘텐츠 업데이트를 대상으로 지금 출품을 받고 있다."
+                "x": "犬G is an indie game developer whose work spans a wide range of genres, including the 3D action game \"お兄ちゃん～AIしてるよ！\", the rhythm game \"魔法少女★マジカルエール\" and \"Make It Till Monday.\" The already released 3D action game \"墨斬 -SUMIGIRI-\" is currently in full-scale development as a commercial product for Steam."
               },
               {
                 "t": "p",
-                "x": "공지에는 \"AI로 대량 생성한 저질 페이지는 안 된다\"고 명시하고, \"출품작의 자격 요건을 검토할 것\"이라고 덧붙였다. 하지만 플레이어들의 압도적인 의견에도 AI 게임은 허용될 것으로 보이며, FAQ에는 \"모든 페이지에 AI 사용 고지를 포함해야 한다\"고 적혀 있다."
+                "x": "On December 2, the developer released HORIDASHI on the Web. The site lets users randomly dig up works published on Steam and unityroom, gacha-style. On the gacha screen, a \"cassette\" for a randomly chosen title is inserted into a console-style UI. Even after one title is picked, users can keep spinning the gacha. On smartphones, the gacha screen takes on a Game Boy style."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
               },
               {
                 "t": "p",
-                "x": "Itch는 Bluesky에서 \"이런 행사는 처음이니 너그럽게 봐 달라\"고 했다. 그러나 답글 대부분은 Itch가 여전히 페스티벌에서 AI를 허용한 결정을 문제 삼았고, 한 이용자는 \"사람들이 뭘 보고 싶은지 왜 굳이 물어봤는지 모르겠다. 여기서 기회가 있었는데\"라고 썼다."
+                "x": "When using the gacha or searching for games, users can search the 2 platforms without restriction or limit results to Steam only or unityroom only. Results can also be narrowed down by game genre."
               },
               {
                 "t": "p",
-                "x": "결국 이 행사가 Steam Next Fest가 늘 겪어 온 문제를 똑같이 겪을지는 지켜봐야 한다."
+                "x": "Filtering by AI use is also available. It is based on developers' public disclosures, and lets users narrow results by usage in each area, such as images generated with AI, AI music and sound effects, and translation. There is also a setting that excludes from search every title that uses AI in development."
+              },
+              {
+                "t": "p",
+                "x": "In launching the site, 犬G said that with new releases arriving on Steam one after another, and with the growing number of works made using AI, appealing titles are easily buried. At the same time, the developer felt that free games and game jam titles include many interesting works, yet they are hard to reach for people who don't use dedicated sites. Since 犬G also takes part in game jams, the site was likely released as a place for \"digging up\" games, with the aim of offering chances to encounter such titles."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+              },
+              {
+                "t": "p",
+                "x": "HORIDASHI also supports favorites, and the genres and tendencies of favorited works are reflected in the draws. Users seem free to choose whether to leave it to a \"fateful encounter\" or use it as a place to dig up works that match their tastes."
+              },
+              {
+                "t": "p",
+                "x": "HORIDASHI is available for free on the Web."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "Itch.ioのデモ祭、\nAI全面禁止は見送り",
-          "body": "Itch.ioの代替イベントは、要望があってもAI-madeゲームを全面禁止しない。",
-          "mini_headline": "Itch.io、AI禁止は見送り",
+        "ko": {
+          "headline": "AI 사용 여부로 찾는\n게임 검색 사이트 공개",
+          "body": "무료인 호리다시는 Steam과 unityroom 작품을 AI 사용 여부로 거른다.",
+          "mini_headline": "AI 사용 여부로 찾는 게임 검색",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
               },
               {
                 "t": "p",
-                "x": "ValveがSteam Next Festを2月に開催しないなか、Itch.ioはNew Games, Demos, and Moreフェスティバルの計画を正式に明らかにした。"
+                "x": "1인 게임 개발자 犬G(KENJIGAMES)는 12월 2일 Steam과 unityroom용으로 출시된 게임을 무료로 탐색할 수 있는 사이트 '호리다시(HORIDASHI)'를 공개했다."
               },
               {
                 "t": "p",
-                "x": "Valveの中止は、AIを使った低品質ゲームがフェスティバルに大量に流れ込んだことで、さらに深刻なものになった。それから1日もたたないうちにItchは2月開催の独自フェスティバルを発表し、初リリース作品や大型コンテンツアップデートを対象に応募受付を始めている。"
+                "x": "犬G는 인디 게임 개발자다. 3D 액션 『お兄ちゃん～AIしてるよ！』, 리듬 게임 『魔法少女★マジカルエール』, 『Make It Till Monday』 등 다양한 장르를 만들어 왔다. 이미 출시한 3D 액션 『墨斬 -SUMIGIRI-』는 현재 Steam용 정식 제품화 개발이 진행 중이다."
               },
               {
                 "t": "p",
-                "x": "告知では「AIで大量生成された粗悪なページは不可」と明記し、「応募作の資格審査を行う」とも付け加えた。しかしプレイヤーからの圧倒的な反対意見にもかかわらず、AIゲームは認められる見通しで、FAQには「すべてのページにAIの使用開示を含めなければならない」とある。"
+                "x": "犬G는 12월 2일 Web에서 '호리다시(HORIDASHI)'를 공개했다. 이 사이트에서는 Steam과 unityroom에 공개된 작품을 가챠를 돌리듯 무작위로 발굴할 수 있다. 가챠 화면은 무작위로 뽑힌 타이틀의 '카세트'를 게임기 스타일의 UI에 끼우는 연출로 진행된다. 한 작품이 뽑힌 뒤에도 계속 가챠를 돌릴 수 있다. 스마트폰 버전에서는 게임보이 스타일의 가챠 화면이 나온다."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
               },
               {
                 "t": "p",
-                "x": "ItchはBlueskyで「このような催しは初めてなので、大目に見てほしい」と述べた。しかし反応の大半は、それでもAIを認めたItchの判断を疑問視するもので、ある人は「みんなが何を見たいか、なぜわざわざ聞いたのか。ここにはチャンスがあったのに」と書き込んだ。"
+                "x": "가챠와 게임 검색에서는 2개 플랫폼을 제한 없이 찾을 수도 있고, Steam만 또는 unityroom만으로 조건을 걸어 찾을 수도 있다. 게임 장르로 좁혀 보는 것도 가능하다."
               },
               {
                 "t": "p",
-                "x": "このイベントが、Steam Next Festが常に抱えてきたのと同じ問題に直面するかどうかは、まだわからない。"
+                "x": "필터 조건으로는 AI 사용 현황에 따른 필터링도 지원한다. 개발자의 공개 신고를 기준으로 하며, 예컨대 AI로 생성한 이미지, AI 음악·효과음, 번역 등 분야별 이용 조건마다 좁혀 볼 수 있다. 개발에 AI를 쓴 타이틀을 모두 검색에서 빼는 설정도 있다."
+              },
+              {
+                "t": "p",
+                "x": "犬G는 사이트를 공개하며, Steam에서는 신작이 잇달아 나오는 데다 AI를 활용한 작품도 늘어 매력적인 작품이 묻히기 쉬워졌다는 견해를 밝혔다. 한편 무료 게임이나 게임잼 타이틀에도 재미있는 작품이 많지만, 전용 사이트를 쓰지 않는 사람에게는 닿기 어렵다는 문제도 느꼈다고 한다. 본인도 게임잼에 참가하고 있는 만큼, 그런 타이틀과 만날 기회를 주고 싶다는 생각에서 '발굴'의 장으로 이 사이트를 공개한 것으로 보인다."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+              },
+              {
+                "t": "p",
+                "x": "'호리다시(HORIDASHI)'는 즐겨찾기 등록을 지원하며, 등록한 작품에 따라 장르와 경향이 추첨에 반영된다고 한다. '운명적인 만남'에 맡길지, 취향에 맞는 작품을 발굴하는 곳으로 쓸지 자유롭게 고를 수도 있을 듯하다."
+              },
+              {
+                "t": "p",
+                "x": "'호리다시(HORIDASHI)'는 Web에서 무료로 공개 중이다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Itch.io试玩节\n未全面禁止AI",
-          "body": "Itch.io的替代活动不顾用户呼声，未全面禁止AI-made游戏。",
-          "mini_headline": "Itch.io未禁AI游戏",
+          "headline": "可按AI使用与否查找\n游戏搜索网站上线",
+          "body": "免费网站“HORIDASHI”可按AI使用与否筛选Steam和unityroom作品。",
+          "mini_headline": "按AI使用与否找游戏",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
               },
               {
                 "t": "p",
-                "x": "由于Valve不在2月举办Steam Next Fest，Itch.io已确认举办New Games, Demos, and More节的计划。"
+                "x": "独立游戏开发者犬G（KENJIGAMES）于12月2日公开了网站“ホリダシ（HORIDASHI）”，可免费探索在Steam和unityroom上发布的游戏。"
               },
               {
                 "t": "p",
-                "x": "大量使用AI的低质量游戏涌入，令Valve的取消雪上加霜。不到一天后，Itch便宣布将于2月举办自己的活动，目前已开放首次发行作品或重大内容更新的报名。"
+                "x": "犬G是一名独立游戏开发者，作品涵盖多种类型，包括3D动作游戏《お兄ちゃん～AIしてるよ！》、节奏游戏《魔法少女★マジカルエール》以及《Make It Till Monday》等。已发售的3D动作游戏《墨斬 -SUMIGIRI-》目前正面向Steam进行正式的商品化开发。"
               },
               {
                 "t": "p",
-                "x": "公告明确写道“不接受批量生成的AI垃圾页面”，并补充称“我们会对报名作品进行资格审核”。但尽管玩家反馈压倒性地反对，AI游戏看来仍将获准参加，FAQ中写明“所有页面都必须包含AI披露声明”。"
+                "x": "犬G于12月2日在Web上公开了“ホリダシ（HORIDASHI）”。该网站可以像抽卡一样，随机发掘Steam和unityroom上公开的作品。抽卡画面的演出是将随机选出的游戏“卡带”插入游戏机风格的UI中。即使抽中一款，也可以继续抽下去。智能手机版则是Game Boy风格的抽卡画面。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
               },
               {
                 "t": "p",
-                "x": "Itch在Bluesky上表示：“这是我们第一次举办这类活动，请多包涵。”然而大多数回复都在质疑Itch仍允许AI参展的决定，有人写道：“我真想知道你们为什么还要费心询问大家想看什么。你们本来有机会的。”"
+                "x": "抽卡和搜索游戏时，既可以不加限制地从2个平台中寻找，也可以设定仅Steam或仅unityroom的条件。此外还可以按游戏类型筛选。"
               },
               {
                 "t": "p",
-                "x": "因此，这次活动是否会遇到Steam Next Fest一贯存在的问题，仍有待观察。"
+                "x": "筛选条件中还包括按AI使用情况进行过滤。这基于开发者的公开申报，例如可按AI生成的图像、AI音乐与音效、翻译等各领域的使用情况进行筛选。还可以设置将开发中使用了AI的游戏全部排除在搜索结果之外。"
+              },
+              {
+                "t": "p",
+                "x": "犬G在公开该网站时表示，Steam上新作接连不断，加之使用AI的作品不断增加，有魅力的作品很容易被埋没。另一方面，免费游戏和Game Jam作品中也有许多有趣之作，却很难触达不使用专门网站的人，这也是其感受到的问题。由于本人也参加Game Jam，想必是出于希望提供与这类作品相遇机会的想法，才将本站作为“发掘”的场所公开。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+              },
+              {
+                "t": "p",
+                "x": "“ホリダシ（HORIDASHI）”还支持收藏功能，会根据收藏的作品，将类型和倾向反映到抽选中。用户似乎可以自由选择是交给“命运的邂逅”，还是把它当作发掘符合自己喜好作品的地方。"
+              },
+              {
+                "t": "p",
+                "x": "“ホリダシ（HORIDASHI）”现已在Web上免费公开。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El festival de demos de Itch.io\nno llega a vetar la IA",
-          "body": "El sustituto de Itch.io para el cancelado Steam Next Fest no prohíbe del todo los juegos AI-made pese a lo pedido.",
-          "mini_headline": "Itch.io no veta la IA",
+          "headline": "Un buscador de juegos permite\nfiltrar por uso de IA",
+          "body": "El sitio gratuito HORIDASHI permite filtrar juegos de Steam y unityroom según si usan IA.",
+          "mini_headline": "Buscador de juegos por uso de IA",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Ante la ausencia de la Steam Next Fest de Valve en febrero, Itch.io confirmó sus planes para el festival New Games, Demos, and More."
+                "x": "El desarrollador independiente de juegos 犬G (KENJIGAMES) lanzó el 2 de diciembre \"ホリダシ (HORIDASHI)\", un sitio que permite explorar gratis juegos publicados en Steam y unityroom."
               },
               {
                 "t": "p",
-                "x": "La cancelación de Valve se vio agravada por la enorme cantidad de juegos de baja calidad hechos con IA que llegaban al festival. Menos de un día después, Itch anunció su festival, que se celebrará en febrero, con las inscripciones ya abiertas para primeros lanzamientos o actualizaciones de contenido importantes."
+                "x": "犬G es un desarrollador de juegos indie. Ha trabajado en géneros muy diversos, como el juego de acción en 3D \"お兄ちゃん～AIしてるよ！\", el juego de ritmo \"魔法少女★マジカルエール\" y \"Make It Till Monday\". Además, su juego de acción en 3D ya publicado \"墨斬 -SUMIGIRI-\" está actualmente en pleno desarrollo como producto comercial para Steam."
               },
               {
                 "t": "p",
-                "x": "El anuncio especifica \"nada de páginas de basura de IA generadas en masa\" y añade que \"revisaremos las inscripciones para comprobar que cumplen los requisitos\". Pero pese a la abrumadora opinión de los jugadores, parece que se permitirán juegos con IA, ya que las preguntas frecuentes (FAQ) indican que \"todas las páginas deben incluir una declaración de uso de IA\"."
+                "x": "El 2 de diciembre publicó \"ホリダシ (HORIDASHI)\" en la Web. El sitio permite descubrir al azar obras publicadas en Steam y unityroom, al estilo de un gacha. En la pantalla del gacha, el \"cartucho\" de un título elegido al azar se inserta en una UI con aspecto de consola. Aunque salga un título, se puede seguir girando el gacha. En la versión para smartphone, la pantalla del gacha imita a una Game Boy."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
               },
               {
                 "t": "p",
-                "x": "En Bluesky, Itch señaló: \"Es la primera vez que organizamos algo así, así que tengan paciencia\". Sin embargo, la mayoría de las respuestas cuestionan la decisión de Itch de seguir permitiendo la IA en el festival; una de ellas dice: \"Me pregunto para qué se molestaron en preguntar qué quería ver la gente. Aquí tenían una oportunidad\"."
+                "x": "Al usar el gacha o buscar juegos, se puede buscar en las 2 plataformas sin restricciones o limitar la búsqueda solo a Steam o solo a unityroom. También es posible filtrar por género de juego."
               },
               {
                 "t": "p",
-                "x": "Así que queda por ver si este evento enfrentará los mismos problemas que siempre ha tenido Steam Next Fest."
+                "x": "Además, entre los filtros se incluye el uso de IA. Se basa en lo que declaran públicamente los desarrolladores y permite filtrar según el uso en cada área, como imágenes generadas con IA, música y efectos de sonido con IA o traducción. También hay un ajuste para excluir de la búsqueda todos los títulos que usan IA en su desarrollo."
+              },
+              {
+                "t": "p",
+                "x": "Con motivo del lanzamiento, 犬G opinó que en Steam los nuevos títulos aparecen uno tras otro y, con el aumento de obras hechas con IA, los juegos atractivos quedan enterrados con facilidad. Por otro lado, también sentía que hay muchas obras interesantes entre los juegos gratuitos y los títulos de game jams, pero que cuesta que lleguen a quienes no usan sitios especializados. Como también participa en game jams, probablemente lanzó el sitio como un lugar para \"desenterrar\" juegos, con la idea de ofrecer encuentros con ese tipo de títulos."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+              },
+              {
+                "t": "p",
+                "x": "\"ホリダシ (HORIDASHI)\" permite marcar favoritos, y los géneros y tendencias de las obras guardadas se reflejan en los sorteos. Al parecer, cada usuario puede elegir libremente entre dejarse llevar por un \"encuentro del destino\" o usarlo para descubrir obras acordes a sus gustos."
+              },
+              {
+                "t": "p",
+                "x": "\"ホリダシ (HORIDASHI)\" está disponible gratis en la Web."
               }
             ]
           }

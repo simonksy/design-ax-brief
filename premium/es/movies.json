@@ -13292,6 +13292,129 @@
           "x": "Las tomas del modelo de video con AI más reciente de la compañía ya pueden salir en resolución de entrega y con más profundidad de color para el etalonaje, sin pasar por un reescalado; el alto rango dinámico también funciona en 1080p."
         }
       ]
+    },
+    "movies/adobe-cornell-microedits": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Mientras las ediciones a nivel macro dan forma a la estructura narrativa general de una película, los ajustes finos, que a menudo abarcan apenas unos pocos fotogramas, determinan el ritmo, la resonancia emocional y hacia dónde mira el espectador en la pantalla. Para dar a los editores más margen para experimentar, investigadores de Cornell University y Adobe Research desarrollaron Micro-Edits, un sistema de edición computacional presentado en el ACM Symposium on User Interface Software and Technology (UIST 2026)."
+        },
+        {
+          "t": "p",
+          "x": "Dirigido por el investigador en informática de Cornell Nhan (Nathan) Tran junto con Hijung Valentina Shin, Abe Davis y Mackenzie Leake, el proyecto modela las microediciones como ajustes continuos dentro de ventanas de sincronía audiovisual. A partir de un premontaje, el sistema organiza los ajustes finos en dos categorías."
+        },
+        {
+          "t": "p",
+          "x": "Las ediciones de ritmo se centran en la cadencia temporal. Los editores pueden desplazar los cortes a lo largo de la línea de tiempo para acortar o alargar pausas y dar forma al flujo del diálogo, con atajos de preroll y de recortar o extender durante la reproducción."
+        },
+        {
+          "t": "video",
+          "yt": "fQ0H7zXTITc"
+        },
+        {
+          "t": "p",
+          "x": "Las ediciones de vista dirigen la atención del espectador. Al desacoplar el video del audio para admitir cortes L y J, el espacio de trabajo usa IA y optimización para ayudar a los editores a equilibrar el tiempo en pantalla de los personajes y detectar señales perceptivas, con corte en acción (cut-on-action), corte antes del parpadeo (cut-before-blink) y un navegador de planos de reacción filtrado por personaje, emoción y tipo de plano."
+        }
+      ]
+    },
+    "movies/gist-spell-3dvfx": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+          "cap": "SpeLL usa grandes modelos de lenguaje para transformar prompts de texto en efectos visuales 3D editables, lo que permite a los diseñadores pulir borradores generados por IA sin perder el control creativo. Crédito: los autores"
+        },
+        {
+          "t": "p",
+          "x": "Un equipo de investigación dirigido por el profesor SeungJun Kim, junto con el candidato a Ph.D. Jeongseok Oh, del Gwangju Institute of Science and Technology (GIST) de Corea del Sur, desarrolló un marco basado en IA (AI-based) llamado \"SpeLL\" para apoyar la creación de efectos visuales 3D. El sistema usa grandes modelos de lenguaje (LLMs) para transformar descripciones de texto sencillas en borradores editables de efectos visuales 3D."
+        },
+        {
+          "t": "p",
+          "x": "\"SpeLL está diseñado para apoyar a los artistas de VFX, no para reemplazarlos, ayudándoles a convertir ideas creativas en efectos visuales editables\", explica Kim."
+        },
+        {
+          "t": "p",
+          "x": "SpeLL interpreta una instrucción como \"aura mágica verde\", genera una referencia visual, extrae descripciones de componentes, disposiciones espaciales y pautas de tiempo, y luego selecciona elementos de una biblioteca de recursos de VFX creados por profesionales y los dispone en el espacio y el tiempo. Los diseñadores pueden ajustar la posición, el tamaño, el color, la textura y la duración de cada elemento."
+        },
+        {
+          "t": "p",
+          "x": "En un estudio con 20 diseñadores profesionales de VFX, SpeLL logró una mejor alineación con las intenciones de los diseñadores y valoraciones más altas en calidad de disposición espacial y temporal y en editabilidad; los diseñadores completaron la tarea en promedio unas cuatro veces más rápido que con flujos de trabajo manuales. El estudio recibió el Best Paper Award en UIST."
+        }
+      ]
+    },
+    "movies/imagevault-likeness-audit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El supervisor de VFX Martin Davison y el responsable de ingeniería de servicios financieros Luke Fieldsend han lanzado ImageVault, que gestiona el acceso a los dobles digitales de los actores. ImageVault vincula cada escaneo digital a los permisos acordados con el intérprete y controla quién puede acceder a los datos y durante cuánto tiempo."
+        },
+        {
+          "t": "p",
+          "x": "El lanzamiento llega después de que los miembros de Equity votaran ratificar un acuerdo de tres años con Pact, con un 88% a favor, lo que otorga a los intérpretes de cine y televisión del Reino Unido sus primeras protecciones colectivas sobre su imagen digital."
+        },
+        {
+          "t": "p",
+          "x": "\"Un actor debería poder averiguar quién tiene el escaneo de su propia cara y su cuerpo, y para qué se está usando\", dijo Fieldsend, cofundador y CTO de ImageVault."
+        },
+        {
+          "t": "p",
+          "x": "Vault guarda la copia maestra de los datos de imagen digital de un intérprete junto con los registros de consentimiento, las licencias y el historial de acceso; Bridge funciona dentro de la red existente de un proveedor de VFX y regula el acceso a las copias de trabajo. El acceso se limita al plazo y los permisos acordados, y la actividad queda registrada en un registro de auditoría."
+        }
+      ]
+    },
+    "movies/ichi-killer-ai-anime": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+          "cap": "Una viñeta del manga original 'Ichi the Killer'. Hideo Yamamoto"
+        },
+        {
+          "t": "p",
+          "x": "Ichi the Killer, de Hideo Yamamoto, vuelve a la pantalla. Stars Collective, con sede en Los Ángeles, y la japonesa C-C Entertainment desarrollan una adaptación animada del manga que inspiró la película de yakuzas de 2001 de Takashi Miike, notoriamente sangrienta."
+        },
+        {
+          "t": "p",
+          "x": "Los socios afirman que por ahora exploran el enfoque creativo y el estilo de animación del proyecto, pero que se basarán directamente en el manga de Yamamoto y planean usar herramientas de IA en todas las etapas de la producción."
+        },
+        {
+          "t": "p",
+          "x": "\"Y ahora, verlos renacer a través de la IA después de todos estos años… ¡estoy realmente emocionado!\", dijo Yamamoto en un comunicado."
+        },
+        {
+          "t": "p",
+          "x": "Stars Collective, cuyos créditos recientes incluyen The Monkey y The Rip de Netflix, está construyendo un estudio centrado en la IA generativa."
+        }
+      ]
+    },
+    "movies/equity-pact-ai-ratified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
+          "cap": "Paul W Fleming, secretario general de Equity"
+        },
+        {
+          "t": "p",
+          "x": "Los miembros de Equity, el sindicato de actores de UK, votaron de forma abrumadora a favor de aceptar un nuevo conjunto de contratos con Pact, la asociación de productores. Casi todos (98%) los 8,000 actores de cine y TV afiliados a Equity votaron \"sí\", y los contratos, vigentes desde el 1 de enero de 2027 durante tres años, se aplicarán ahora."
+        },
+        {
+          "t": "p",
+          "x": "El nuevo acuerdo incluye disposiciones sobre IA que \"cambian las reglas del juego\". Además, hay un aumento del 24% en las tarifas de los actores en películas con presupuestos superiores a £50M ($66M), un incremento del 13% para películas con presupuestos de entre £30M y £50M, y una subida del 9% en series de TV. Equity negoció un aumento de 3 puntos porcentuales en las \"tarifas por uso en plataformas de streaming\" y prevé negociar acuerdos \"side letter\" independientes con Netflix, Disney y Apple. Las normas de Self-tape incluyen un plazo de aviso de 72 horas."
+        },
+        {
+          "t": "p",
+          "x": "Queda un escollo: una larga disputa sobre las regalías por uso de los especialistas en ensayos no filmados se resolverá mediante arbitraje independiente."
+        },
+        {
+          "t": "p",
+          "x": "Max Rumney, Deputy CEO de Pact, dijo que los términos establecen \"las primeras disposiciones de IA en UK entre artistas y productores en producciones de cine y TV\". El secretario general de Equity, Paul Fleming, las calificó como \"las primeras protecciones de IA UK-wide para intérpretes, que sitúan el consentimiento y la transparencia en el centro del uso de la IA en las producciones\"."
+        }
+      ]
     }
   }
 }

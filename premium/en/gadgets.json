@@ -14884,6 +14884,159 @@
           "x": "Meta already lets you make Muse gadgets out of open-source hardware, with a whole website dedicated to showing how you can do it. My colleague Sean Hollister actually went ahead and made one for himself."
         }
       ]
+    },
+    "gadgets/plaud-one-engadget-review": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Plaud, the brand to beat in AI note-taking, has put its recording platform into the Plaud One AI earbuds ($229). The buds record audio from calls and media on your phone, while the case records in-person meetings and doubles as a physical AI assistant with a small built-in speaker."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+        },
+        {
+          "t": "p",
+          "x": "A 4G e-SIM with an always-on connection sends recordings directly to Plaud's servers for transcription and summary, with no data charge and coverage in at least 80 countries at launch; there's onboard storage for up to 30 hours of recordings."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+        },
+        {
+          "t": "p",
+          "x": "A summary and full transcription arrive in the Plaud app or web interface a minute or two after recording. Summaries include graphics, bullet points, actions and a full transcript, and a lightweight chat agent lets you search and ask for context. Transcription quality equals that of any other paid service."
+        },
+        {
+          "t": "p",
+          "x": "As earbuds, fit and comfort are good and audio is pretty decent, but ANC is not a standout. Battery is a claimed six hours listening, four when recording."
+        },
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
+        },
+        {
+          "t": "p",
+          "x": "If you want the best earbuds you can buy, this isn't it. But if your day is built around calls and meetings, this is the most complete package of its kind."
+        }
+      ]
+    },
+    "gadgets/hunter-douglas-ai-shades": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+        },
+        {
+          "t": "p",
+          "x": "Window-treatment company HunterDouglas announced a major change to its smart home approach on Thursday. Starting this month, its app controls for PowerView electronic shades and blinds will incorporate an AI Assistant for conversational commands and easier scheduling, available for recent shades the app can already control, including the unique Aura illuminated shades."
+        },
+        {
+          "t": "p",
+          "x": "You no longer have to give exact commands such as, “Close the blinds by 20%.” A casual, “Close the blinds a little,” works just as well. If you say, “Open the shades,” the assistant should be able to determine which room you’re in based on your past behavior, the shades’ location and their names."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+        },
+        {
+          "t": "p",
+          "x": "It also handles scheduling, such as “Schedule all the west-facing shades to close at noon every day.” No extra hubs are needed, just an app update; it should hit North America this month, with other regions following later. Unlike subscription assistants such as Alexa Plus or Gemini for Home, HunterDouglas’ new AI doesn’t cost anything."
+        },
+        {
+          "t": "p",
+          "x": "“We’re definitely not listening all the time,” a HunterDouglas representative said — you press and hold the microphone button to speak — and recordings are not being used to train the AI model."
+        }
+      ]
+    },
+    "gadgets/xiaomi-speaker2pro-xiaoai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Xiaomi’s Smart Speaker 2 Pro is a sphere with a round screen set into the front. The full launch lands alongside the Xiaomi 18 later this month, and reservations are already open on Xiaomi’s own store in China. Xiaomi hasn’t announced a price or said whether it’ll sell the speaker outside China."
+        },
+        {
+          "t": "p",
+          "x": "The screen is a 2.73-inch round LCD at 480 by 480 pixels with more than 50 standby faces, and it shows when XiaoAi is listening or thinking. It comes in Space Gray, Moonlight Silver, and Cherry Blossom Pink."
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "A 3.5-inch woofer and 1.5-inch tweeter deliver 30 watts, with four microphones, Wi-Fi 6, Bluetooth 5.4, AirPlay 2 and Miplay."
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The headline trick is Super XiaoAi’s expert mode: tell it the floor feels dirty and it sends the robot vacuum out, or say the living room is too hot and it turns the air conditioner down. You never name a device, and it still connects the complaint to the appliance. As a hub it speaks Xiaomi Mesh 2.0 to more than 7,000 smart devices, and an infrared blaster covers older gear. XiaoAi is built for China, and the launch is China-only for now."
+        }
+      ]
+    },
+    "gadgets/xiaomi-aiglasses-gen2": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Xiaomi has now announced its plans to launch a slew of new devices this month. The company has confirmed the upcoming debut of the Xiaomi 18 and it will be joined by a handful of other devices, including the company's new smart glasses."
+        },
+        {
+          "t": "p",
+          "x": "The Xiaomi AI Glasses, the company's first proper smart glasses, debuted in mid 2025 as competition of sorts to the Ray-Ban Meta Glasses. The company is set to present a direct successor in the coming weeks, as it has now officially revealed. The teaser image confirms the imminent launch of the smart glasses but offers no further insight into what to expect."
+        },
+        {
+          "t": "p",
+          "x": "According to reports in the Chinese rumor mill, however, the Xiaomi AI Glasses 2 will arrive in three flavors. The first will be the standard version, said to be identified as \"Q95 Pro\". It's claimed to be joined by an electrochromic version with four lens adjustment levels. At the top of the range, though, will be a reported \"Q95 Display\" version with a display baked in, not unlike the Meta Ray-Ban Display Glasses, and potentially with eye-tracking support as well."
+        },
+        {
+          "t": "p",
+          "x": "While Xiaomi has brought its more basic smart glasses to the global market over the past year, it has kept the AI Glasses—its only model with a camera—exclusive to the Chinese market. It's unknown if the AI Glasses 2 will tread a similar path, as it could provide good competition to the Ray-Ban Meta Glasses lineup, as well as the upcoming Samsung and Google co-developed smart glasses."
+        }
+      ]
+    },
+    "gadgets/kindle-scribe-handwriting-refine": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0.083333333333336%2C0%2C99.833333333333%2C100&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over-the-air update will start rolling out today."
+        },
+        {
+          "t": "p",
+          "x": "The Scribe’s redesigned navigation experience adds a new left-hand sidebar that groups your most-used tabs — including the home screen, Library, Workspace, Store, Search, and cloud drives — making them easier to access. There’s a new gesture that lets you swipe up from the bottom of the screen to exit projects, and a new task switcher that presents a scrollable grid of notebooks, documents, and books is accessible using a similar swipe-up gesture."
+        },
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle3.gif?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "Can’t read your own handwriting? The Kindle Scribe will make it more presentable and legible as you write."
+        },
+        {
+          "t": "p",
+          "x": "When writing in notebooks, there’s an improved auto-refine feature that will clean up and straighten handwritten notes in real time, but if you really dislike your penmanship, the Scribe will add voice dictation in early 2027. For now, voice capabilities are limited to searching notes with a word or phrase, or asking a question and getting an AI answer based on what you’ve written. The auto-refine upgrades are limited to the US while voice search will only be available in the US and UK."
+        },
+        {
+          "t": "p",
+          "x": "The Scribe will keep PDFs looking neat and tidy as well by straightening and snapping annotations into place when you highlight, underline, or circle text. Today’s update also adds handwritten sticky notes and a pinch-to-zoom gesture that increases the size of the margin on PDFs so you have more room to add notes."
+        }
+      ]
     }
   }
 }

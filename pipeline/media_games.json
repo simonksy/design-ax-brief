@@ -1,7 +1,34 @@
-{"date":"2026-12-03","section":"games","media":[
-{"id":"xbox-devkit-ai-workflows","type":"image","src":"pipeline/media/xbox-devkit-ai-workflows.png"},
-{"id":"directx-sm610-neural-rendering","type":"video","src":"pipeline/media/directx-sm610-neural-rendering.mp4","poster":"pipeline/media/directx-sm610-neural-rendering.jpg"},
-{"id":"onestore-mcp-plugin","type":"svg"},
-{"id":"khaos-composer-ai-models","type":"image","src":"pipeline/media/khaos-composer-ai-models.png"},
-{"id":"itchio-demo-fest-ai-rules","type":"image","src":"pipeline/media/itchio-demo-fest-ai-rules.jpg"}
-]}
+{
+  "date": "2026-12-04",
+  "section": "games",
+  "media": [
+    {
+      "id": "google-pillowfort-gamelab",
+      "type": "video",
+      "src": "pipeline/media/google-pillowfort-gamelab.mp4",
+      "poster": "pipeline/media/google-pillowfort-gamelab.jpg"
+    },
+    {
+      "id": "overseeker-ai-voice-face",
+      "type": "video",
+      "src": "pipeline/media/overseeker-ai-voice-face.mp4",
+      "poster": "pipeline/media/overseeker-ai-voice-face.jpg"
+    },
+    {
+      "id": "subnautica2-ai-ad-pulled",
+      "type": "image",
+      "src": "pipeline/media/subnautica2-ai-ad-pulled.jpg"
+    },
+    {
+      "id": "lumine2-cyberpunk-agent",
+      "type": "video",
+      "src": "pipeline/media/lumine2-cyberpunk-agent.mp4",
+      "poster": "pipeline/media/lumine2-cyberpunk-agent.jpg"
+    },
+    {
+      "id": "horidashi-ai-filter-search",
+      "type": "image",
+      "src": "pipeline/media/horidashi-ai-filter-search.jpg"
+    }
+  ]
+}

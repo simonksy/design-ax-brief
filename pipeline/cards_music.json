@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "music",
   "cards": [
     {
-      "id": "udio-sony-log-sample-order",
+      "id": "cdbaby-ai-release-checks",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Udio, Sony에\n프롬프트 로그 표본 제출",
-      "body": "Udio는 12월 18일까지 Sony Music에 로그 대표 표본을 내야 한다.",
-      "mini_headline": "Udio, Sony에 프롬프트 로그 제출",
+      "headline": "CD Baby 발매에\nAI 검수 먼저 거친다",
+      "body": "CD Baby 새 플랫폼에선 사람이 보기 전에 AI가 발매 문제를 먼저 짚는다.",
+      "mini_headline": "CD Baby AI 발매 검수",
       "tool": "Music",
-      "source": "Music Business Worldwide",
-      "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+      "source": "Music Week",
+      "url": "https://www.musicweek.com/digital/read/cd-baby-relaunches-distribution-platform-with-ai-powered-release-checks",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
@@ -19,203 +19,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-            "cap": "Credit: Robert Way/Shutterstock"
+            "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
           },
           {
             "t": "p",
-            "x": "Udio가 12월 18일까지 Sony Music에 ‘프롬프트 및 출력 로그’ 표본을 넘기라는 명령을 받았다. 기한을 정한 사람은 US 뉴욕남부연방지방법원의 Jeannette A. Vargas 판사다. 명령은 화요일(12월 1일) 사건 기록에 올랐다."
+            "x": "CD Baby가 AI-powered 발매 검수 기능과 새 분석 대시보드를 갖춘 플랫폼을 다시 선보였다. AI 검수는 제출 과정에 들어가 있어 발매작이 사람 검토 단계에 닿기 전에 잠재적 문제를 걸러낸다."
           },
           {
             "t": "p",
-            "x": "로그에는 사용자가 Udio의 AI 음악 생성기에 입력한 프롬프트와 그 결과로 나온 트랙이 담긴다. 이번 명령은 Sony와 Udio가 11월 18일 낸 공동 서한을 따랐다. 두 회사는 서한에서 11월 20일이던 기한을 미뤄 달라고 법원에 요청했다."
+            "x": "D2C 전문 기업 CD Baby는 \"발매 과정을 대폭 간소화한\" 이 플랫폼이 전문 뮤지션과 크리에이터가 더 쉽게 커리어를 쌓도록 설계됐다고 밝혔다. 이번 재출시는 회사가 IFPI의 Streaming Integrity Initiative(SII)를 지지한 데 이어 나왔다. SII는 스트리밍 사기를 막을 기본 관행을 세우려고 2026년 9월 출범했다."
           },
           {
             "t": "p",
-            "x": "“양측이 앞서 법원에 알린 대로, 제출할 Udio 프롬프트 및 출력 로그의 대표 표본을 도출하기 위해 중립적인 통계 전문가를 공동으로 선임했다”고 서한은 밝혔다. 표본 규모는 밝히지 않았다."
+            "x": "CD Baby 대표 Molly Neuman은 \"아티스트는 그런 약속을 중심에 둔 플랫폼, 그리고 지속 가능한 커리어를 쌓도록 돕는 도구와 인프라, 제때 이뤄지는 정산을 누릴 자격이 있다\"며 \"목적을 갖고 발매하고 팬과 연결되는 아티스트를 위해 CD Baby를 다시 만들었고, 그들이 자신의 방식으로 성공하도록 돕고 싶다\"고 말했다."
           },
           {
             "t": "p",
-            "x": "Sony Music Entertainment와 산하 레이블 Arista Music, Arista Records는 Udio가 AI 모델을 학습시키려고 자사 음원을 무단 복제했다고 주장한다. Udio는 학습이 “공정 이용(fair use)”이라고 맞선다. 원래 소송에 걸린 음원은 333곡이고, Sony가 낸 두 번째 소송은 30,117곡을 문제 삼는다."
-          },
-          {
-            "t": "p",
-            "x": "2024년부터 원래 사건을 맡아 온 Hellerstein 판사는 10월 28일 92세로 별세했다. Udio와 아직 소송 중인 메이저 음반사는 Sony 하나다."
+            "x": "CD Baby는 150곳이 넘는 DSPs에 음원을 공급한다. 아티스트는 권리 100%를 그대로 갖고 발매 건당 수수료를 낸다. UMG 계열사가 올해 초 Downtown을 인수하면서 CD Baby는 Virgin Music Group 소속이 됐다. 유통, 트렌드, 분석은 Fuga가 지원한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Udio must hand Sony a sample\nof its prompt and output logs",
-          "body": "Udio must give Sony Music a statistically representative sample of its prompt and output logs by December 18.",
-          "mini_headline": "Udio must share prompt logs with Sony",
+          "headline": "CD Baby adds AI checks\nbefore human review",
+          "body": "CD Baby's relaunched platform runs AI checks that flag potential release issues before a human reviews them.",
+          "mini_headline": "CD Baby's AI release checks",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
               },
               {
                 "t": "p",
-                "x": "Udio has been ordered to hand Sony Music a sample of its “prompt and output logs” by December 18. The deadline was set by Judge Jeannette A. Vargas of the US District Court for the Southern District of New York, in an order entered on the docket on Tuesday (December 1)."
+                "x": "CD Baby has relaunched its platform with AI-powered release checks and a new analytics dashboard. The AI checks are built into the submission process and flag potential issues before a release reaches human review."
               },
               {
                 "t": "p",
-                "x": "The logs are Udio’s records of the prompts users have typed into its AI music generator, and of the tracks it produced in response. The order follows a joint letter filed by Sony and Udio on November 18, asking the court to push the deadline back from November 20."
+                "x": "The D2C specialist says the platform, which features a \"dramatically streamlined release process\", is designed to help professional musicians and creators build their careers more easily. The relaunch follows the company's support for IFPI's Streaming Integrity Initiative (SII), launched in September 2026 to establish baseline practices for preventing streaming fraud."
               },
               {
                 "t": "p",
-                "x": "“As the parties previously advised the Court, they have jointly engaged a neutral statistician to assist them in arriving at a representative sample of Udio’s prompt and output logs for production,” the letter states. It does not say how large the sample will be."
+                "x": "\"Artists deserve a platform built around that commitment, with the tools, infrastructure, and timely payments to help them build sustainable careers,\" said CD Baby president Molly Neuman. \"We rebuilt CD Baby for artists who release with purpose and connect with fans, and we want to help them succeed on their own terms.\""
               },
               {
                 "t": "p",
-                "x": "Sony Music Entertainment and its labels Arista Music and Arista Records accuse Udio of copying their recordings without permission to train its AI models; Udio argues the training is “fair use.” The original case covers 333 recordings, and a second Sony suit asserts 30,117."
-              },
-              {
-                "t": "p",
-                "x": "Judge Hellerstein, who had overseen the original case since 2024, died on October 28, aged 92. Sony is the only major record company still suing Udio."
+                "x": "CD Baby delivers to more than 150 DSPs. Artists keep 100% ownership of their rights and pay a per-release fee. Part of Virgin Music Group since the UMG company's acquisition of Downtown earlier this year, CD Baby's distribution, trends and analytics are supported by Fuga."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Udio, Sony에\n프롬프트 로그 표본 제출",
-          "body": "Udio는 12월 18일까지 Sony Music에 로그 대표 표본을 내야 한다.",
-          "mini_headline": "Udio, Sony에 프롬프트 로그 제출",
+          "headline": "CD Baby 발매에\nAI 검수 먼저 거친다",
+          "body": "CD Baby 새 플랫폼에선 사람이 보기 전에 AI가 발매 문제를 먼저 짚는다.",
+          "mini_headline": "CD Baby AI 발매 검수",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
               },
               {
                 "t": "p",
-                "x": "Udio가 12월 18일까지 Sony Music에 ‘프롬프트 및 출력 로그’ 표본을 넘기라는 명령을 받았다. 기한을 정한 사람은 US 뉴욕남부연방지방법원의 Jeannette A. Vargas 판사다. 명령은 화요일(12월 1일) 사건 기록에 올랐다."
+                "x": "CD Baby가 AI-powered 발매 검수 기능과 새 분석 대시보드를 갖춘 플랫폼을 다시 선보였다. AI 검수는 제출 과정에 들어가 있어 발매작이 사람 검토 단계에 닿기 전에 잠재적 문제를 걸러낸다."
               },
               {
                 "t": "p",
-                "x": "로그에는 사용자가 Udio의 AI 음악 생성기에 입력한 프롬프트와 그 결과로 나온 트랙이 담긴다. 이번 명령은 Sony와 Udio가 11월 18일 낸 공동 서한을 따랐다. 두 회사는 서한에서 11월 20일이던 기한을 미뤄 달라고 법원에 요청했다."
+                "x": "D2C 전문 기업 CD Baby는 \"발매 과정을 대폭 간소화한\" 이 플랫폼이 전문 뮤지션과 크리에이터가 더 쉽게 커리어를 쌓도록 설계됐다고 밝혔다. 이번 재출시는 회사가 IFPI의 Streaming Integrity Initiative(SII)를 지지한 데 이어 나왔다. SII는 스트리밍 사기를 막을 기본 관행을 세우려고 2026년 9월 출범했다."
               },
               {
                 "t": "p",
-                "x": "“양측이 앞서 법원에 알린 대로, 제출할 Udio 프롬프트 및 출력 로그의 대표 표본을 도출하기 위해 중립적인 통계 전문가를 공동으로 선임했다”고 서한은 밝혔다. 표본 규모는 밝히지 않았다."
+                "x": "CD Baby 대표 Molly Neuman은 \"아티스트는 그런 약속을 중심에 둔 플랫폼, 그리고 지속 가능한 커리어를 쌓도록 돕는 도구와 인프라, 제때 이뤄지는 정산을 누릴 자격이 있다\"며 \"목적을 갖고 발매하고 팬과 연결되는 아티스트를 위해 CD Baby를 다시 만들었고, 그들이 자신의 방식으로 성공하도록 돕고 싶다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "Sony Music Entertainment와 산하 레이블 Arista Music, Arista Records는 Udio가 AI 모델을 학습시키려고 자사 음원을 무단 복제했다고 주장한다. Udio는 학습이 “공정 이용(fair use)”이라고 맞선다. 원래 소송에 걸린 음원은 333곡이고, Sony가 낸 두 번째 소송은 30,117곡을 문제 삼는다."
-              },
-              {
-                "t": "p",
-                "x": "2024년부터 원래 사건을 맡아 온 Hellerstein 판사는 10월 28일 92세로 별세했다. Udio와 아직 소송 중인 메이저 음반사는 Sony 하나다."
+                "x": "CD Baby는 150곳이 넘는 DSPs에 음원을 공급한다. 아티스트는 권리 100%를 그대로 갖고 발매 건당 수수료를 낸다. UMG 계열사가 올해 초 Downtown을 인수하면서 CD Baby는 Virgin Music Group 소속이 됐다. 유통, 트렌드, 분석은 Fuga가 지원한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Udio、Sonyに\nログの標本を提出へ",
-          "body": "Udioは12月18日までにSony Musicへプロンプトと出力ログの代表標本を提出する。",
-          "mini_headline": "UdioがSonyにプロンプトログを提出",
+          "headline": "CD BabyがAI審査\n人の確認前に問題を検出",
+          "body": "再始動したCD Babyの新基盤は、人が確認する前にAIでリリースの問題を洗い出す。",
+          "mini_headline": "CD BabyのAIリリースチェック",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
               },
               {
                 "t": "p",
-                "x": "Udioは12月18日までに「プロンプトと出力ログ」の標本をSony Musicに引き渡すよう命じられた。期限を定めたのはUS（米国）ニューヨーク南部地区連邦地方裁判所のJeannette A. Vargas判事で、命令は火曜日（12月1日）に裁判記録に登録された。"
+                "x": "CD BabyはAI-poweredのリリースチェックと新しい分析ダッシュボードを備えたプラットフォームを再始動した。AIチェックは提出プロセスに組み込まれ、リリースが人による審査に届く前に潜在的な問題を指摘する。"
               },
               {
                 "t": "p",
-                "x": "このログは、ユーザーがUdioのAI音楽生成ツールに入力したプロンプトと、それに応じて生成された楽曲の記録である。今回の命令は、SonyとUdioが11月18日に提出した共同書簡を受けたもので、両社は11月20日だった期限の延期を裁判所に求めていた。"
+                "x": "D2Cを専門とする同社によると、「リリースプロセスを大幅に簡素化した」このプラットフォームは、プロのミュージシャンやクリエイターがより容易にキャリアを築けるよう設計されている。今回の再始動は、ストリーミング不正を防ぐ基本的な慣行を確立するため2026年9月に始まったIFPIのStreaming Integrity Initiative(SII)を同社が支持したことに続くものだ。"
               },
               {
                 "t": "p",
-                "x": "「当事者が以前裁判所に伝えたとおり、両者は提出用のUdioのプロンプトと出力ログの代表標本を導き出すため、中立的な統計専門家を共同で起用した」と書簡は述べる。標本の規模には触れていない。"
+                "x": "CD Baby社長のMolly Neumanは「アーティストには、その約束を軸に築かれ、持続可能なキャリアを築くためのツール、インフラ、そして適時の支払いを備えたプラットフォームがふさわしい」と述べた。「目的を持ってリリースし、ファンとつながるアーティストのためにCD Babyを作り直した。彼らが自分らしいやり方で成功できるよう支えたい」"
               },
               {
                 "t": "p",
-                "x": "Sony Music Entertainmentと傘下レーベルのArista Music、Arista Recordsは、UdioがAIモデルの学習のために自社の録音を無断で複製したと主張している。Udio側は学習は「フェアユース（fair use）」だと反論する。当初の訴訟は333の録音を対象とし、Sonyが起こした二つ目の訴訟は30,117の録音を主張している。"
-              },
-              {
-                "t": "p",
-                "x": "2024年から当初の訴訟を担当してきたHellerstein判事は10月28日に92歳で死去した。現在もUdioを訴えているメジャーレコード会社はSonyだけである。"
+                "x": "CD Babyは150を超えるDSPsに配信している。アーティストは権利を100%保持し、リリースごとに料金を支払う。UMG傘下企業による今年初めのDowntown買収以来Virgin Music Groupの一員となったCD Babyの配信、トレンド、分析はFugaが支えている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Udio须向Sony提交\n提示词与输出日志样本",
-          "body": "Udio须在12月18日前向Sony Music提交其提示词与输出日志的统计代表性样本。",
-          "mini_headline": "Udio须向Sony提交提示词日志",
+          "headline": "CD Baby加入AI检查\n先于人工审核把关",
+          "body": "CD Baby重新上线的平台会在人工审核前，用AI检查标记潜在发行问题。",
+          "mini_headline": "CD Baby的AI发行检查",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
               },
               {
                 "t": "p",
-                "x": "Udio被责令在12月18日前向Sony Music提交其“提示词与输出日志”样本。该期限由US（美国）纽约南区联邦地区法院法官Jeannette A. Vargas设定，相关命令于周二（12月1日）录入案卷。"
+                "x": "CD Baby重新推出平台，加入AI-powered发行检查和全新数据分析面板。AI检查内置于提交流程中，会在发行作品进入人工审核前标记潜在问题。"
               },
               {
                 "t": "p",
-                "x": "这些日志记录了用户在Udio的AI音乐生成器中输入的提示词，以及系统据此生成的曲目。此前，Sony与Udio于11月18日提交联合信函，请求法院将原定11月20日的期限延后。"
+                "x": "这家D2C专业公司表示，该平台具备“大幅简化的发行流程”，旨在帮助专业音乐人和创作者更轻松地发展事业。此次重新推出之前，公司已表态支持IFPI于2026年9月发起的Streaming Integrity Initiative（SII），该倡议旨在建立防范流媒体欺诈的基本做法。"
               },
               {
                 "t": "p",
-                "x": "信中写道：“正如双方此前向法院报告的那样，双方已共同聘请一名中立统计学家，协助确定用于提交的Udio提示词与输出日志代表性样本。”信中未说明样本规模。"
+                "x": "CD Baby总裁Molly Neuman表示：“艺人理应拥有一个围绕这一承诺打造的平台，配备帮助他们建立可持续事业的工具、基础设施和及时付款。”“我们为有目标地发行作品、与粉丝建立联系的艺人重建了CD Baby，希望帮助他们按自己的方式取得成功。”"
               },
               {
                 "t": "p",
-                "x": "Sony Music Entertainment及旗下厂牌Arista Music和Arista Records指控Udio未经许可复制其录音用于训练AI模型；Udio则辩称训练属于“合理使用”（fair use）。原案涉及333首录音，Sony的第二起诉讼则主张30,117首。"
-              },
-              {
-                "t": "p",
-                "x": "自2024年起主审原案的Hellerstein法官已于10月28日去世，享年92岁。Sony是目前唯一仍在起诉Udio的主要唱片公司。"
+                "x": "CD Baby向超过150个DSPs分发音乐。艺人保留100%的权利，并按每次发行支付费用。自今年早些时候UMG旗下公司收购Downtown以来，CD Baby成为Virgin Music Group的一部分，其发行、趋势和数据分析由Fuga提供支持。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Udio deberá entregar a Sony\nuna muestra de sus registros",
-          "body": "Udio debe entregar a Sony Music, antes del 18 de diciembre, una muestra representativa de sus registros de prompts.",
-          "mini_headline": "Udio deberá compartir sus registros con Sony",
+          "headline": "CD Baby suma controles de AI\nantes de la revisión humana",
+          "body": "La plataforma relanzada de CD Baby aplica controles de AI que señalan posibles problemas antes de la revisión humana.",
+          "mini_headline": "Los controles de AI de CD Baby",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
               },
               {
                 "t": "p",
-                "x": "Udio ha recibido la orden de entregar a Sony Music una muestra de sus “registros de prompts y resultados” antes del 18 de diciembre. El plazo lo fijó la jueza Jeannette A. Vargas, del Tribunal de Distrito de Estados Unidos (US) para el Distrito Sur de Nueva York, en una orden registrada en el expediente el martes (1 de diciembre)."
+                "x": "CD Baby ha relanzado su plataforma con controles de lanzamiento AI-powered y un nuevo panel de analítica. Los controles de AI están integrados en el proceso de envío y señalan posibles problemas antes de que un lanzamiento llegue a la revisión humana."
               },
               {
                 "t": "p",
-                "x": "Los registros recogen los prompts que los usuarios han escrito en el generador de música con AI de Udio y las pistas que produjo en respuesta. La orden llega tras una carta conjunta que Sony y Udio presentaron el 18 de noviembre para pedir al tribunal que aplazara el plazo, fijado para el 20 de noviembre."
+                "x": "La especialista en D2C afirma que la plataforma, que ofrece un \"proceso de lanzamiento drásticamente simplificado\", está pensada para ayudar a músicos profesionales y creadores a desarrollar sus carreras con más facilidad. El relanzamiento llega después de que la compañía respaldara la Streaming Integrity Initiative (SII) de IFPI, lanzada en septiembre de 2026 para establecer prácticas básicas contra el fraude en streaming."
               },
               {
                 "t": "p",
-                "x": "“Como las partes informaron previamente al Tribunal, han contratado conjuntamente a un estadístico neutral para que les ayude a obtener una muestra representativa de los registros de prompts y resultados de Udio para su entrega”, señala la carta. No indica qué tamaño tendrá la muestra."
+                "x": "\"Los artistas merecen una plataforma construida en torno a ese compromiso, con las herramientas, la infraestructura y los pagos puntuales que les ayuden a construir carreras sostenibles\", dijo la presidenta de CD Baby, Molly Neuman. \"Reconstruimos CD Baby para artistas que publican con un propósito y conectan con sus fans, y queremos ayudarlos a triunfar en sus propios términos\"."
               },
               {
                 "t": "p",
-                "x": "Sony Music Entertainment y sus sellos Arista Music y Arista Records acusan a Udio de copiar sus grabaciones sin permiso para entrenar sus modelos de AI; Udio sostiene que el entrenamiento es “uso legítimo” (fair use). El caso original abarca 333 grabaciones y una segunda demanda de Sony reclama 30,117."
-              },
-              {
-                "t": "p",
-                "x": "El juez Hellerstein, que supervisaba el caso original desde 2024, murió el 28 de octubre a los 92 años. Sony es la única gran discográfica que sigue demandando a Udio."
+                "x": "CD Baby distribuye a más de 150 DSPs. Los artistas conservan el 100% de la propiedad de sus derechos y pagan una tarifa por lanzamiento. Parte de Virgin Music Group desde que la compañía de UMG adquirió Downtown a principios de este año, CD Baby cuenta con el apoyo de Fuga en distribución, tendencias y analítica."
               }
             ]
           }
@@ -223,141 +193,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Udio, Sony에\n프롬프트 로그 표본 제출",
-          "body": "Udio는 12월 18일까지 Sony Music에 로그 대표 표본을 내야 한다.",
-          "mini_headline": "Udio, Sony에 프롬프트 로그 제출",
+          "headline": "CD Baby에 AI 검수\n사람 검토 전 단계",
+          "body": "CD Baby 새 플랫폼은 사람이 검토하기 전에 AI로 발매 문제를 짚어낸다.",
+          "mini_headline": "CD Baby AI 발매 검수",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
               },
               {
                 "t": "p",
-                "x": "Udio가 12월 18일까지 Sony Music에 ‘프롬프트 및 출력 로그’ 표본을 넘기라는 명령을 받았다. 이 기한은 US 뉴욕남부연방지방법원의 Jeannette A. Vargas 판사가 정했으며, 명령은 화요일(12월 1일) 사건 기록에 등재됐다."
+                "x": "CD Baby가 AI-powered 발매 검수 기능과 새 분석 대시보드를 갖춘 플랫폼을 다시 선보였다. AI 검수는 제출 과정에 들어가 있으며, 발매작이 사람의 검토 단계에 이르기 전에 잠재적 문제를 짚어낸다."
               },
               {
                 "t": "p",
-                "x": "이 로그는 사용자가 Udio의 AI 음악 생성기에 입력한 프롬프트와 그에 따라 생성된 트랙을 기록한 것이다. 이번 명령은 Sony와 Udio가 11월 18일 법원에 11월 20일이던 기한을 미뤄 달라며 낸 공동 서한에 따른 것이다."
+                "x": "D2C 전문 기업인 CD Baby는 \"발매 과정을 대폭 간소화한\" 이 플랫폼이 전문 뮤지션과 크리에이터가 더 쉽게 커리어를 쌓도록 돕기 위해 설계됐다고 밝혔다. 이번 재출시는 스트리밍 사기 방지를 위한 기본 관행을 세우려고 2026년 9월 출범한 IFPI의 Streaming Integrity Initiative(SII)를 회사가 지지한 데 이은 것이다."
               },
               {
                 "t": "p",
-                "x": "“양측이 앞서 법원에 알린 대로, 제출할 Udio 프롬프트 및 출력 로그의 대표 표본을 도출하기 위해 중립적인 통계 전문가를 공동으로 선임했다”고 서한은 밝혔다. 표본 규모는 언급하지 않았다."
+                "x": "CD Baby 대표 Molly Neuman은 \"아티스트는 그런 약속을 중심에 둔 플랫폼, 그리고 지속 가능한 커리어를 쌓도록 돕는 도구와 인프라, 제때 이뤄지는 정산을 누릴 자격이 있다\"며 \"목적을 갖고 발매하고 팬과 연결되는 아티스트를 위해 CD Baby를 다시 만들었고, 그들이 자신의 방식으로 성공하도록 돕고 싶다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "Sony Music Entertainment와 산하 레이블 Arista Music, Arista Records는 Udio가 AI 모델 학습을 위해 자사 음원을 무단 복제했다고 주장한다. Udio는 학습이 “공정 이용(fair use)”이라고 맞선다. 원래 소송은 음원 333곡을 다루며, Sony의 두 번째 소송은 30,117곡을 문제 삼는다."
-              },
-              {
-                "t": "p",
-                "x": "2024년부터 원래 사건을 맡아 온 Hellerstein 판사는 10월 28일 92세로 별세했다. 지금까지 Udio를 상대로 소송을 이어가는 메이저 음반사는 Sony뿐이다."
+                "x": "CD Baby는 150곳이 넘는 DSPs에 음원을 공급한다. 아티스트는 권리의 100%를 그대로 보유하고 발매 건당 수수료를 낸다. UMG 계열사가 올해 초 Downtown을 인수한 뒤 Virgin Music Group 소속이 된 CD Baby의 유통, 트렌드, 분석은 Fuga가 지원한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Udio、Sonyに\nログの標本を提出へ",
-          "body": "Udioは12月18日までにSony Musicへプロンプトと出力ログの代表標本を提出する。",
-          "mini_headline": "UdioがSonyにプロンプトログを提出",
+          "headline": "CD BabyがAI審査\n人の確認前に問題を検出",
+          "body": "再始動したCD Babyの新基盤は、人が確認する前にAIでリリースの問題を洗い出す。",
+          "mini_headline": "CD BabyのAIリリースチェック",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
               },
               {
                 "t": "p",
-                "x": "Udioは12月18日までに「プロンプトと出力ログ」の標本をSony Musicに引き渡すよう命じられた。期限を定めたのはUS（米国）ニューヨーク南部地区連邦地方裁判所のJeannette A. Vargas判事で、命令は火曜日（12月1日）に裁判記録に登録された。"
+                "x": "CD BabyはAI-poweredのリリースチェックと新しい分析ダッシュボードを備えたプラットフォームを再始動した。AIチェックは提出プロセスに組み込まれ、リリースが人による審査に届く前に潜在的な問題を指摘する。"
               },
               {
                 "t": "p",
-                "x": "このログは、ユーザーがUdioのAI音楽生成ツールに入力したプロンプトと、それに応じて生成された楽曲の記録である。今回の命令は、SonyとUdioが11月18日に提出した共同書簡を受けたもので、両社は11月20日だった期限の延期を裁判所に求めていた。"
+                "x": "D2Cを専門とする同社によると、「リリースプロセスを大幅に簡素化した」このプラットフォームは、プロのミュージシャンやクリエイターがより容易にキャリアを築けるよう設計されている。今回の再始動は、ストリーミング不正を防ぐ基本的な慣行を確立するため2026年9月に始まったIFPIのStreaming Integrity Initiative(SII)を同社が支持したことに続くものだ。"
               },
               {
                 "t": "p",
-                "x": "「当事者が以前裁判所に伝えたとおり、両者は提出用のUdioのプロンプトと出力ログの代表標本を導き出すため、中立的な統計専門家を共同で起用した」と書簡は述べる。標本の規模には触れていない。"
+                "x": "CD Baby社長のMolly Neumanは「アーティストには、その約束を軸に築かれ、持続可能なキャリアを築くためのツール、インフラ、そして適時の支払いを備えたプラットフォームがふさわしい」と述べた。「目的を持ってリリースし、ファンとつながるアーティストのためにCD Babyを作り直した。彼らが自分らしいやり方で成功できるよう支えたい」"
               },
               {
                 "t": "p",
-                "x": "Sony Music Entertainmentと傘下レーベルのArista Music、Arista Recordsは、UdioがAIモデルの学習のために自社の録音を無断で複製したと主張している。Udio側は学習は「フェアユース（fair use）」だと反論する。当初の訴訟は333の録音を対象とし、Sonyが起こした二つ目の訴訟は30,117の録音を主張している。"
-              },
-              {
-                "t": "p",
-                "x": "2024年から当初の訴訟を担当してきたHellerstein判事は10月28日に92歳で死去した。現在もUdioを訴えているメジャーレコード会社はSonyだけである。"
+                "x": "CD Babyは150を超えるDSPsに配信している。アーティストは権利を100%保持し、リリースごとに料金を支払う。UMG傘下企業による今年初めのDowntown買収以来Virgin Music Groupの一員となったCD Babyの配信、トレンド、分析はFugaが支えている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Udio须向Sony提交\n提示词与输出日志样本",
-          "body": "Udio须在12月18日前向Sony Music提交其提示词与输出日志的统计代表性样本。",
-          "mini_headline": "Udio须向Sony提交提示词日志",
+          "headline": "CD Baby加入AI检查\n先于人工审核把关",
+          "body": "CD Baby重新上线的平台会在人工审核前，用AI检查标记潜在发行问题。",
+          "mini_headline": "CD Baby的AI发行检查",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
               },
               {
                 "t": "p",
-                "x": "Udio被责令在12月18日前向Sony Music提交其“提示词与输出日志”样本。该期限由US（美国）纽约南区联邦地区法院法官Jeannette A. Vargas设定，相关命令于周二（12月1日）录入案卷。"
+                "x": "CD Baby重新推出平台，加入AI-powered发行检查和全新数据分析面板。AI检查内置于提交流程中，会在发行作品进入人工审核前标记潜在问题。"
               },
               {
                 "t": "p",
-                "x": "这些日志记录了用户在Udio的AI音乐生成器中输入的提示词，以及系统据此生成的曲目。此前，Sony与Udio于11月18日提交联合信函，请求法院将原定11月20日的期限延后。"
+                "x": "这家D2C专业公司表示，该平台具备“大幅简化的发行流程”，旨在帮助专业音乐人和创作者更轻松地发展事业。此次重新推出之前，公司已表态支持IFPI于2026年9月发起的Streaming Integrity Initiative（SII），该倡议旨在建立防范流媒体欺诈的基本做法。"
               },
               {
                 "t": "p",
-                "x": "信中写道：“正如双方此前向法院报告的那样，双方已共同聘请一名中立统计学家，协助确定用于提交的Udio提示词与输出日志代表性样本。”信中未说明样本规模。"
+                "x": "CD Baby总裁Molly Neuman表示：“艺人理应拥有一个围绕这一承诺打造的平台，配备帮助他们建立可持续事业的工具、基础设施和及时付款。”“我们为有目标地发行作品、与粉丝建立联系的艺人重建了CD Baby，希望帮助他们按自己的方式取得成功。”"
               },
               {
                 "t": "p",
-                "x": "Sony Music Entertainment及旗下厂牌Arista Music和Arista Records指控Udio未经许可复制其录音用于训练AI模型；Udio则辩称训练属于“合理使用”（fair use）。原案涉及333首录音，Sony的第二起诉讼则主张30,117首。"
-              },
-              {
-                "t": "p",
-                "x": "自2024年起主审原案的Hellerstein法官已于10月28日去世，享年92岁。Sony是目前唯一仍在起诉Udio的主要唱片公司。"
+                "x": "CD Baby向超过150个DSPs分发音乐。艺人保留100%的权利，并按每次发行支付费用。自今年早些时候UMG旗下公司收购Downtown以来，CD Baby成为Virgin Music Group的一部分，其发行、趋势和数据分析由Fuga提供支持。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Udio deberá entregar a Sony\nuna muestra de sus registros",
-          "body": "Udio debe entregar a Sony Music, antes del 18 de diciembre, una muestra representativa de sus registros de prompts.",
-          "mini_headline": "Udio deberá compartir sus registros con Sony",
+          "headline": "CD Baby suma controles de AI\nantes de la revisión humana",
+          "body": "La plataforma relanzada de CD Baby aplica controles de AI que señalan posibles problemas antes de la revisión humana.",
+          "mini_headline": "Los controles de AI de CD Baby",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
               },
               {
                 "t": "p",
-                "x": "Udio ha recibido la orden de entregar a Sony Music una muestra de sus “registros de prompts y resultados” antes del 18 de diciembre. El plazo lo fijó la jueza Jeannette A. Vargas, del Tribunal de Distrito de Estados Unidos (US) para el Distrito Sur de Nueva York, en una orden registrada en el expediente el martes (1 de diciembre)."
+                "x": "CD Baby ha relanzado su plataforma con controles de lanzamiento AI-powered y un nuevo panel de analítica. Los controles de AI están integrados en el proceso de envío y señalan posibles problemas antes de que un lanzamiento llegue a la revisión humana."
               },
               {
                 "t": "p",
-                "x": "Los registros recogen los prompts que los usuarios han escrito en el generador de música con AI de Udio y las pistas que produjo en respuesta. La orden llega tras una carta conjunta que Sony y Udio presentaron el 18 de noviembre para pedir al tribunal que aplazara el plazo, fijado para el 20 de noviembre."
+                "x": "La especialista en D2C afirma que la plataforma, que ofrece un \"proceso de lanzamiento drásticamente simplificado\", está pensada para ayudar a músicos profesionales y creadores a desarrollar sus carreras con más facilidad. El relanzamiento llega después de que la compañía respaldara la Streaming Integrity Initiative (SII) de IFPI, lanzada en septiembre de 2026 para establecer prácticas básicas contra el fraude en streaming."
               },
               {
                 "t": "p",
-                "x": "“Como las partes informaron previamente al Tribunal, han contratado conjuntamente a un estadístico neutral para que les ayude a obtener una muestra representativa de los registros de prompts y resultados de Udio para su entrega”, señala la carta. No indica qué tamaño tendrá la muestra."
+                "x": "\"Los artistas merecen una plataforma construida en torno a ese compromiso, con las herramientas, la infraestructura y los pagos puntuales que les ayuden a construir carreras sostenibles\", dijo la presidenta de CD Baby, Molly Neuman. \"Reconstruimos CD Baby para artistas que publican con un propósito y conectan con sus fans, y queremos ayudarlos a triunfar en sus propios términos\"."
               },
               {
                 "t": "p",
-                "x": "Sony Music Entertainment y sus sellos Arista Music y Arista Records acusan a Udio de copiar sus grabaciones sin permiso para entrenar sus modelos de AI; Udio sostiene que el entrenamiento es “uso legítimo” (fair use). El caso original abarca 333 grabaciones y una segunda demanda de Sony reclama 30,117."
-              },
-              {
-                "t": "p",
-                "x": "El juez Hellerstein, que supervisaba el caso original desde 2024, murió el 28 de octubre a los 92 años. Sony es la única gran discográfica que sigue demandando a Udio."
+                "x": "CD Baby distribuye a más de 150 DSPs. Los artistas conservan el 100% de la propiedad de sus derechos y pagan una tarifa por lanzamiento. Parte de Virgin Music Group desde que la compañía de UMG adquirió Downtown a principios de este año, CD Baby cuenta con el apoyo de Fuga en distribución, tendencias y analítica."
               }
             ]
           }
@@ -365,15 +315,15 @@
       }
     },
     {
-      "id": "suno-holiday-carol-remixes",
+      "id": "prs-koda-suno-suit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Suno, 저작권 만료\n캐럴로 AI 리믹스",
-      "body": "Suno는 Silent Night 등 캐럴 40여 곡을 AI로 리믹스하게 한다.",
-      "mini_headline": "Suno, 리믹스용 캐럴 추가",
+      "headline": "PRS, Koda의\nSuno 소송에 합류",
+      "body": "UK PRS for Music가 Koda와 손잡고 Suno 소송에 뛰어들었다.",
+      "mini_headline": "PRS, Suno 소송 합류",
       "tool": "Music",
-      "source": "Variety",
-      "url": "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/",
+      "source": "Complete Music Update",
+      "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -381,203 +331,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-            "cap": "Suno"
+            "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
           },
           {
             "t": "p",
-            "x": "캐럴이라는 성역도 AI 음악 생성기 Suno를 비켜 가지 못한다."
+            "x": "UK 작곡가 저작권 관리 단체 PRS가 덴마크의 동종 단체 Koda가 덴마크 법원에서 Suno를 상대로 낸 저작권 침해 소송에 합류한다고 발표했다."
           },
           {
             "t": "p",
-            "x": "Suno는 수요일 블로그 게시물에서 “Jingle Bells”, “Deck the Halls”, “Silent Night”를 비롯해 여러 언어의 고전 곡까지, 퍼블릭 도메인에 속한 홀리데이 곡 40곡 이상을 플랫폼에 들여와 사용자가 리믹스하게 하겠다고 밝혔다. 커버든 새 가사든 다른 곡과의 매시업이든, 사용자가 원하는 대로 곡을 바꿔 보게 하는 게 목표라고 회사는 설명했다."
+            "x": "두 단체는 힘을 합쳐 Suno에 맞설 \"증거를 강화\"하겠다고 밝혔다. 증거에는 이제 이 AI 플랫폼이 PRS 회원의 곡을 베껴 생성한 트랙들도 들어간다. A-ha의 'Take On Me', Coldplay의 'Fix You', Oasis의 'Wonderwall', Wham!의 'Last Christmas' 등이다."
           },
           {
             "t": "p",
-            "x": "“우리가 업계 파트너들과 함께 만들어 가는 궁극적인 비전은 팬들이 좋아하는 아티스트의 음악을 새롭게 상상할 수 있는 공간을 만드는 것”이라고 Suno는 게시물에서 밝혔다. “아티스트는 직접 참여(opt-in)를 선택해야 하며, 참여하면 팬이 그들의 곡을 새롭게 해석할 때마다 대가를 받는다. 홀리데이 고전은 즐거운 출발점이자, Suno에서 리믹스가 나아갈 방향을 처음 맛보게 하는 시도다.”"
+            "x": "PRS CEO Ben McOwen Wilson은 \"Suno의 기생적 제품은 전적으로 인간 창작자의 작품에 기대는 기술로 수십억 달러의 가치를 만들어냈다\"고 말했다. Koda 대표 Gorm Arildsen은 \"냉소적으로 약탈해서는 제대로 작동하는 AI 시장에 이를 수 없다\"고 덧붙였다."
           },
           {
             "t": "p",
-            "x": "Warner Music Group, BMG, Believe는 Suno와 계약을 맺고 자사 카탈로그로 “v6” 모델을 뒷받침한다. 반면 Universal Music Group과 Sony Music Entertainment는 저작권 침해를 둘러싸고 새 법정 다툼을 벌이는 중이다. 지난달에는 Elvis Presley와 Eminem 곡의 권리자들이 Suno를 상대로 소송 두 건을 새로 냈다."
-          },
-          {
-            "t": "p",
-            "x": "Suno는 소송에서 아티스트 저작권을 침해했다거나 음악가의 정체성을 이용했다는 주장을 줄곧 부인했다. 다만 공개된 음악 파일 가운데 품질이 적정한 것은 전부 모델 학습에 썼다고 인정했다."
+            "x": "Koda는 지난해 학습, 유럽 내 모델 제공, 모방 트랙 생성을 문제 삼아 처음 Suno를 고소했다. Suno는 독일 GEMA와 캐나다 SOCAN에게도 소송을 당했다. GEMA 사건은 이미 재판에 들어갔고 지금까지는 GEMA가 앞서 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Suno adds public-domain carols\nfor AI holiday remixes",
-          "body": "Suno is adding more than 40 public-domain holiday songs, such as Silent Night, that users can remix with its AI tools.",
-          "mini_headline": "Suno adds carols to remix",
+          "headline": "PRS joins Koda in\nits lawsuit against Suno",
+          "body": "UK society PRS for Music joined Koda's suit against Suno, adding evidence of soundalikes of Coldplay and Oasis songs.",
+          "mini_headline": "PRS joins Suno lawsuit",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-                "cap": "Suno"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
               },
               {
                 "t": "p",
-                "x": "For the AI music generator Suno, even the sacred ground of Christmas songs are privy to a dose of artificial intelligence."
+                "x": "UK songwriter collecting society PRS has announced it is joining its Danish counterpart Koda in its copyright infringement lawsuit against Suno through the courts in Denmark."
               },
               {
                 "t": "p",
-                "x": "The AI music generator said in a blog post on Wednesday that it would introduce more than 40 holiday songs in the public domain to its platform for its users to remix, including the likes of “Jingle Bells,” “Deck the Halls,“ “Silent Night” and classics in different languages. The company said the goal is to give users the opportunity to adapt the songs to their liking, whether it’s by covering a song, adding new lyrics or mashing it up with another."
+                "x": "The two organisations say collaborating will \"enhance the evidence\" against Suno. That evidence now includes tracks generated on the AI platform that copy songs written by PRS members, including 'Take On Me' by A-ha, 'Fix You' by Coldplay, 'Wonderwall' by Oasis and 'Last Christmas' by Wham!"
               },
               {
                 "t": "p",
-                "x": "“Our ultimate vision, which we’re building with industry partners, is to create a place where fans can reimagine music from the artists they love,” Suno said in the post. “These artists have to opt-in, and if they do, they get paid every time a fan reimagines their songs. Holiday classics are a joyful place to start, and a first taste of where remixing on Suno is headed.”"
+                "x": "PRS CEO Ben McOwen Wilson says \"Suno's parasitic product has generated billions of dollars in value from a technology entirely dependent on the works of human creators\". Koda chief Gorm Arildsen adds: \"you can't cynically loot your way to a functioning AI market.\""
               },
               {
                 "t": "p",
-                "x": "Warner Music Group, BMG and Believe have all struck agreements with Suno, allowing their catalogs to help power its “v6” models, but Universal Music Group and Sony Music Entertainment have waged new legal fights over alleged copyright infringement. Last month, Suno faced a new pair of lawsuits by the rightsholders to songs by Elvis Presley and Eminem."
-              },
-              {
-                "t": "p",
-                "x": "Suno has denied infringing on artists’ copyrights or exploiting musicians’ identities in its legal defenses, though it has admitted to training its models off of all publicly available music files of a reasonable quality."
+                "x": "Koda first sued Suno last year over training, making its model available in Europe and generating copycat tracks. Suno has also been sued by GEMA in Germany and SOCAN in Canada; the GEMA case has already got to trial, with the society so far winning."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Suno, 저작권 만료\n캐럴로 AI 리믹스",
-          "body": "Suno는 Silent Night 등 캐럴 40여 곡을 AI로 리믹스하게 한다.",
-          "mini_headline": "Suno, 리믹스용 캐럴 추가",
+          "headline": "PRS, Koda의\nSuno 소송에 합류",
+          "body": "UK PRS for Music가 Koda와 손잡고 Suno 소송에 뛰어들었다.",
+          "mini_headline": "PRS, Suno 소송 합류",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-                "cap": "Suno"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
               },
               {
                 "t": "p",
-                "x": "캐럴이라는 성역도 AI 음악 생성기 Suno를 비켜 가지 못한다."
+                "x": "UK 작곡가 저작권 관리 단체 PRS가 덴마크의 동종 단체 Koda가 덴마크 법원에서 Suno를 상대로 낸 저작권 침해 소송에 합류한다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "Suno는 수요일 블로그 게시물에서 “Jingle Bells”, “Deck the Halls”, “Silent Night”를 비롯해 여러 언어의 고전 곡까지, 퍼블릭 도메인에 속한 홀리데이 곡 40곡 이상을 플랫폼에 들여와 사용자가 리믹스하게 하겠다고 밝혔다. 커버든 새 가사든 다른 곡과의 매시업이든, 사용자가 원하는 대로 곡을 바꿔 보게 하는 게 목표라고 회사는 설명했다."
+                "x": "두 단체는 힘을 합쳐 Suno에 맞설 \"증거를 강화\"하겠다고 밝혔다. 증거에는 이제 이 AI 플랫폼이 PRS 회원의 곡을 베껴 생성한 트랙들도 들어간다. A-ha의 'Take On Me', Coldplay의 'Fix You', Oasis의 'Wonderwall', Wham!의 'Last Christmas' 등이다."
               },
               {
                 "t": "p",
-                "x": "“우리가 업계 파트너들과 함께 만들어 가는 궁극적인 비전은 팬들이 좋아하는 아티스트의 음악을 새롭게 상상할 수 있는 공간을 만드는 것”이라고 Suno는 게시물에서 밝혔다. “아티스트는 직접 참여(opt-in)를 선택해야 하며, 참여하면 팬이 그들의 곡을 새롭게 해석할 때마다 대가를 받는다. 홀리데이 고전은 즐거운 출발점이자, Suno에서 리믹스가 나아갈 방향을 처음 맛보게 하는 시도다.”"
+                "x": "PRS CEO Ben McOwen Wilson은 \"Suno의 기생적 제품은 전적으로 인간 창작자의 작품에 기대는 기술로 수십억 달러의 가치를 만들어냈다\"고 말했다. Koda 대표 Gorm Arildsen은 \"냉소적으로 약탈해서는 제대로 작동하는 AI 시장에 이를 수 없다\"고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "Warner Music Group, BMG, Believe는 Suno와 계약을 맺고 자사 카탈로그로 “v6” 모델을 뒷받침한다. 반면 Universal Music Group과 Sony Music Entertainment는 저작권 침해를 둘러싸고 새 법정 다툼을 벌이는 중이다. 지난달에는 Elvis Presley와 Eminem 곡의 권리자들이 Suno를 상대로 소송 두 건을 새로 냈다."
-              },
-              {
-                "t": "p",
-                "x": "Suno는 소송에서 아티스트 저작권을 침해했다거나 음악가의 정체성을 이용했다는 주장을 줄곧 부인했다. 다만 공개된 음악 파일 가운데 품질이 적정한 것은 전부 모델 학습에 썼다고 인정했다."
+                "x": "Koda는 지난해 학습, 유럽 내 모델 제공, 모방 트랙 생성을 문제 삼아 처음 Suno를 고소했다. Suno는 독일 GEMA와 캐나다 SOCAN에게도 소송을 당했다. GEMA 사건은 이미 재판에 들어갔고 지금까지는 GEMA가 앞서 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Suno、著作権切れの\nキャロルをAIリミックスに",
-          "body": "SunoはSilent Nightなど40曲超の祝祭曲をAIでリミックスできるようにする。",
-          "mini_headline": "Suno、リミックス用キャロルを追加",
+          "headline": "PRSがKodaの\nSuno訴訟に合流",
+          "body": "UK PRS for MusicがKodaのSuno訴訟に加わり証拠を補強した。",
+          "mini_headline": "PRSがSuno訴訟に参加",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-                "cap": "Suno"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
               },
               {
                 "t": "p",
-                "x": "AI音楽生成サービスのSunoにとっては、クリスマスソングという聖域でさえ人工知能の手が及ぶ対象だ。"
+                "x": "UKの作詞作曲家著作権管理団体PRSは、デンマークの同種団体KodaがデンマークでSunoを相手取って起こした著作権侵害訴訟に加わると発表した。"
               },
               {
                 "t": "p",
-                "x": "Sunoは水曜日のブログ投稿で、「Jingle Bells」「Deck the Halls」「Silent Night」やさまざまな言語の名曲を含む、パブリックドメインのホリデーソング40曲以上をプラットフォームに導入し、ユーザーがリミックスできるようにすると発表した。カバー、新しい歌詞の追加、他の曲とのマッシュアップなど、ユーザーが好みに合わせて曲をアレンジできる機会を提供するのが狙いだという。"
+                "x": "両団体は、連携によってSunoに対する「証拠を強化」できるとしている。証拠には現在、PRS会員が書いた楽曲を模倣した、このAIプラットフォームで生成されたトラックが含まれる。A-haの'Take On Me'、Coldplayの'Fix You'、Oasisの'Wonderwall'、Wham!の'Last Christmas'などだ。"
               },
               {
                 "t": "p",
-                "x": "「業界パートナーと共に築いている私たちの最終的なビジョンは、ファンが愛するアーティストの音楽を再創造できる場をつくることだ」とSunoは投稿で述べた。「アーティストはオプトイン（opt-in）が必要で、参加すればファンが曲を再創造するたびに報酬を受け取る。ホリデーの定番曲は楽しい出発点であり、Sunoにおけるリミックスの行く先を初めて味わえるものだ」"
+                "x": "PRS CEOのBen McOwen Wilsonは「Sunoの寄生的な製品は、人間のクリエイターの作品に完全に依存した技術から数十億ドルの価値を生み出してきた」と述べた。Koda代表のGorm Arildsenは「冷笑的な略奪によって、機能するAI市場にたどり着くことはできない」と付け加えた。"
               },
               {
                 "t": "p",
-                "x": "Warner Music Group、BMG、BelieveはいずれもSunoと契約を結び、自社カタログが「v6」モデルを支える形になったが、Universal Music GroupとSony Music Entertainmentは著作権侵害の疑いをめぐり新たな法廷闘争を起こしている。先月、SunoはElvis PresleyとEminemの楽曲の権利者から新たに二件の訴訟を起こされた。"
-              },
-              {
-                "t": "p",
-                "x": "Sunoは訴訟での弁論において、アーティストの著作権侵害やミュージシャンのアイデンティティの悪用を否定してきたが、一定の品質を備えた公開済みの音楽ファイルすべてでモデルを学習させたことは認めている。"
+                "x": "Kodaは昨年、学習、欧州でのモデル提供、模倣トラックの生成をめぐって初めてSunoを提訴した。SunoはドイツのGEMAとカナダのSOCANからも提訴されている。GEMAの訴訟はすでに審理に入り、これまでのところ同団体が勝訴している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Suno上线公版圣诞歌\n供用户AI混音",
-          "body": "Suno将上线《Silent Night》等40余首公版节日歌曲，供用户用AI工具混音。",
-          "mini_headline": "Suno新增可混音的节日歌曲",
+          "headline": "PRS加入Koda\n对Suno的诉讼",
+          "body": "UK PRS for Music加入Koda对Suno的诉讼，并补充新证据。",
+          "mini_headline": "PRS加入Suno诉讼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-                "cap": "Suno"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
               },
               {
                 "t": "p",
-                "x": "对AI音乐生成平台Suno而言，就连圣诞歌曲这片圣地也免不了沾上人工智能。"
+                "x": "UK词曲作者版权集体管理组织PRS宣布，将加入丹麦同类组织Koda通过丹麦法院对Suno提起的版权侵权诉讼。"
               },
               {
                 "t": "p",
-                "x": "Suno周三在博客文章中表示，将在平台上引入40余首公版节日歌曲供用户混音，包括《Jingle Bells》《Deck the Halls》《Silent Night》以及多种语言的经典曲目。公司表示，目标是让用户按自己的喜好改编这些歌曲，无论是翻唱、填新词，还是与其他歌曲混搭。"
+                "x": "两家组织表示，合作将“增强”针对Suno的证据。这些证据现已包括在该AI平台上生成、抄袭PRS会员创作歌曲的曲目，涉及A-ha的'Take On Me'、Coldplay的'Fix You'、Oasis的'Wonderwall'以及Wham!的'Last Christmas'。"
               },
               {
                 "t": "p",
-                "x": "Suno在文章中说：“我们与行业伙伴共同打造的终极愿景，是建立一个让粉丝能够重新演绎所爱艺人音乐的空间。这些艺人必须主动选择加入（opt-in），一旦加入，粉丝每次重新演绎他们的歌曲，他们都能获得报酬。节日经典是一个愉快的起点，也让人初尝Suno上混音的未来方向。”"
+                "x": "PRS CEO Ben McOwen Wilson表示：“Suno的寄生性产品依靠一项完全依赖人类创作者作品的技术，创造了数十亿美元的价值。”Koda负责人Gorm Arildsen补充说：“靠玩世不恭的掠夺，无法走向一个运转良好的AI市场。”"
               },
               {
                 "t": "p",
-                "x": "Warner Music Group、BMG和Believe均已与Suno达成协议，允许其曲库为“v6”模型提供支持；但Universal Music Group和Sony Music Entertainment则就涉嫌侵犯版权发起了新的法律战。上个月，Suno又遭Elvis Presley和Eminem歌曲的版权方提起两起新诉讼。"
-              },
-              {
-                "t": "p",
-                "x": "Suno在法律抗辩中否认侵犯艺人版权或利用音乐人身份，但承认曾使用所有公开可得、质量尚可的音乐文件训练模型。"
+                "x": "Koda去年首次起诉Suno，理由涉及模型训练、在欧洲提供模型以及生成模仿曲目。Suno还在德国被GEMA起诉、在加拿大被SOCAN起诉；GEMA案已进入审理，目前该组织处于胜诉一方。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Villancicos de dominio público\npara remezclar con AI en Suno",
-          "body": "Suno añade más de 40 canciones navideñas de dominio público, como Silent Night, para remezclarlas con AI.",
-          "mini_headline": "Suno suma villancicos para remezclar",
+          "headline": "PRS se suma a Koda en\nsu demanda contra Suno",
+          "body": "PRS for Music (UK) se sumó a la demanda de Koda contra Suno con pruebas de copias de Coldplay y Oasis.",
+          "mini_headline": "PRS se suma a la demanda contra Suno",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-                "cap": "Suno"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
               },
               {
                 "t": "p",
-                "x": "Para el generador de música con AI Suno, ni siquiera el terreno sagrado de las canciones navideñas escapa a una dosis de inteligencia artificial."
+                "x": "La sociedad de gestión de derechos de compositores de UK, PRS, ha anunciado que se une a su homóloga danesa Koda en su demanda por infracción de derechos de autor contra Suno ante los tribunales de Dinamarca."
               },
               {
                 "t": "p",
-                "x": "El generador de música con AI anunció el miércoles en una publicación de su blog que incorporará a su plataforma más de 40 canciones navideñas de dominio público para que sus usuarios las remezclen, entre ellas “Jingle Bells”, “Deck the Halls”, “Silent Night” y clásicos en distintos idiomas. La compañía explicó que el objetivo es que los usuarios adapten las canciones a su gusto, ya sea versionándolas, añadiendo letras nuevas o mezclándolas con otra."
+                "x": "Las dos organizaciones afirman que colaborar \"reforzará las pruebas\" contra Suno. Esas pruebas incluyen ahora pistas generadas en la plataforma de AI que copian canciones escritas por miembros de PRS, como 'Take On Me' de A-ha, 'Fix You' de Coldplay, 'Wonderwall' de Oasis y 'Last Christmas' de Wham!"
               },
               {
                 "t": "p",
-                "x": "“Nuestra visión final, que estamos construyendo con socios del sector, es crear un lugar donde los fans puedan reimaginar la música de los artistas que aman”, afirmó Suno en la publicación. “Estos artistas deben dar su consentimiento (opt-in) y, si lo hacen, cobran cada vez que un fan reimagina sus canciones. Los clásicos navideños son un punto de partida alegre y un primer anticipo de hacia dónde se dirige la remezcla en Suno”."
+                "x": "El CEO de PRS, Ben McOwen Wilson, afirma que \"el producto parasitario de Suno ha generado miles de millones de dólares en valor a partir de una tecnología que depende por completo de las obras de creadores humanos\". El responsable de Koda, Gorm Arildsen, añade: \"no se puede llegar a un mercado de AI que funcione saqueando con cinismo\"."
               },
               {
                 "t": "p",
-                "x": "Warner Music Group, BMG y Believe han firmado acuerdos con Suno que permiten que sus catálogos ayuden a impulsar sus modelos “v6”, pero Universal Music Group y Sony Music Entertainment han emprendido nuevas batallas legales por presunta infracción de derechos de autor. El mes pasado, Suno afrontó dos nuevas demandas de los titulares de derechos de canciones de Elvis Presley y Eminem."
-              },
-              {
-                "t": "p",
-                "x": "En su defensa legal, Suno ha negado infringir los derechos de autor de los artistas o explotar la identidad de los músicos, aunque ha admitido que entrenó sus modelos con todos los archivos de música de calidad razonable disponibles públicamente."
+                "x": "Koda demandó por primera vez a Suno el año pasado por el entrenamiento, por ofrecer su modelo en Europa y por generar pistas imitadoras. Suno también ha sido demandada por GEMA en Alemania y SOCAN en Canadá; el caso de GEMA ya ha llegado a juicio y, por ahora, la sociedad va ganando."
               }
             ]
           }
@@ -585,141 +505,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Suno, 저작권 만료\n캐럴로 AI 리믹스",
-          "body": "Suno는 Silent Night 등 캐럴 40여 곡을 AI로 리믹스하게 한다.",
-          "mini_headline": "Suno, 리믹스용 캐럴 추가",
+          "headline": "PRS, Koda의\nSuno 소송에 합류",
+          "body": "UK PRS for Music가 Koda의 Suno 저작권 소송에 합류했다.",
+          "mini_headline": "PRS, Suno 소송 합류",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-                "cap": "Suno"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
               },
               {
                 "t": "p",
-                "x": "AI 음악 생성기 Suno 앞에서는 캐럴이라는 성역조차 인공지능의 손길을 피하지 못한다."
+                "x": "UK 작곡가 저작권 관리 단체 PRS가 덴마크의 같은 성격 단체 Koda가 덴마크 법원에서 Suno를 상대로 진행 중인 저작권 침해 소송에 합류한다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "Suno는 수요일 블로그 게시물에서 “Jingle Bells”, “Deck the Halls”, “Silent Night”를 비롯해 여러 언어의 고전 곡까지, 퍼블릭 도메인에 속한 홀리데이 곡 40곡 넘게를 플랫폼에 들여와 사용자가 리믹스할 수 있게 하겠다고 밝혔다. 회사는 커버하든, 새 가사를 붙이든, 다른 곡과 매시업하든 사용자가 원하는 대로 곡을 바꿀 기회를 주는 것이 목표라고 설명했다."
+                "x": "두 단체는 협력으로 Suno에 대한 \"증거를 강화\"하겠다고 밝혔다. 증거에는 이제 PRS 회원이 쓴 곡을 베낀, 이 AI 플랫폼에서 생성된 트랙들이 포함된다. A-ha의 'Take On Me', Coldplay의 'Fix You', Oasis의 'Wonderwall', Wham!의 'Last Christmas' 등이다."
               },
               {
                 "t": "p",
-                "x": "“우리가 업계 파트너들과 함께 만들어 가는 궁극적인 비전은 팬들이 좋아하는 아티스트의 음악을 새롭게 상상할 수 있는 공간을 만드는 것”이라고 Suno는 게시물에서 밝혔다. “아티스트는 직접 참여(opt-in)를 선택해야 하며, 참여하면 팬이 그들의 곡을 새롭게 해석할 때마다 대가를 받는다. 홀리데이 고전은 즐거운 출발점이자, Suno에서 리믹스가 나아갈 방향을 처음 맛보게 하는 시도다.”"
+                "x": "PRS CEO Ben McOwen Wilson은 \"Suno의 기생적 제품은 전적으로 인간 창작자의 작품에 기대는 기술로 수십억 달러의 가치를 만들어냈다\"고 말했다. Koda 대표 Gorm Arildsen은 \"냉소적으로 약탈해서는 제대로 작동하는 AI 시장에 이를 수 없다\"고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "Warner Music Group, BMG, Believe는 모두 Suno와 계약을 맺어 자사 카탈로그가 “v6” 모델을 뒷받침하도록 했지만, Universal Music Group과 Sony Music Entertainment는 저작권 침해 혐의를 두고 새로운 법적 다툼을 벌이고 있다. 지난달 Suno는 Elvis Presley와 Eminem 곡의 권리자들로부터 새로운 소송 두 건을 당했다."
-              },
-              {
-                "t": "p",
-                "x": "Suno는 소송에서 아티스트의 저작권을 침해하거나 음악가의 정체성을 이용했다는 주장을 부인해 왔다. 다만 적정한 품질의 공개된 음악 파일 전부로 모델을 학습시켰다는 점은 인정했다."
+                "x": "Koda는 지난해 학습, 유럽 내 모델 제공, 모방 트랙 생성을 문제 삼아 처음 Suno를 고소했다. Suno는 독일의 GEMA와 캐나다의 SOCAN에게도 소송을 당했다. GEMA 사건은 이미 재판에 들어갔고, 지금까지는 GEMA가 이기고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Suno、著作権切れの\nキャロルをAIリミックスに",
-          "body": "SunoはSilent Nightなど40曲超の祝祭曲をAIでリミックスできるようにする。",
-          "mini_headline": "Suno、リミックス用キャロルを追加",
+          "headline": "PRSがKodaの\nSuno訴訟に合流",
+          "body": "UK PRS for MusicがKodaのSuno訴訟に加わり証拠を補強した。",
+          "mini_headline": "PRSがSuno訴訟に参加",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-                "cap": "Suno"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
               },
               {
                 "t": "p",
-                "x": "AI音楽生成サービスのSunoにとっては、クリスマスソングという聖域でさえ人工知能の手が及ぶ対象だ。"
+                "x": "UKの作詞作曲家著作権管理団体PRSは、デンマークの同種団体KodaがデンマークでSunoを相手取って起こした著作権侵害訴訟に加わると発表した。"
               },
               {
                 "t": "p",
-                "x": "Sunoは水曜日のブログ投稿で、「Jingle Bells」「Deck the Halls」「Silent Night」やさまざまな言語の名曲を含む、パブリックドメインのホリデーソング40曲以上をプラットフォームに導入し、ユーザーがリミックスできるようにすると発表した。カバー、新しい歌詞の追加、他の曲とのマッシュアップなど、ユーザーが好みに合わせて曲をアレンジできる機会を提供するのが狙いだという。"
+                "x": "両団体は、連携によってSunoに対する「証拠を強化」できるとしている。証拠には現在、PRS会員が書いた楽曲を模倣した、このAIプラットフォームで生成されたトラックが含まれる。A-haの'Take On Me'、Coldplayの'Fix You'、Oasisの'Wonderwall'、Wham!の'Last Christmas'などだ。"
               },
               {
                 "t": "p",
-                "x": "「業界パートナーと共に築いている私たちの最終的なビジョンは、ファンが愛するアーティストの音楽を再創造できる場をつくることだ」とSunoは投稿で述べた。「アーティストはオプトイン（opt-in）が必要で、参加すればファンが曲を再創造するたびに報酬を受け取る。ホリデーの定番曲は楽しい出発点であり、Sunoにおけるリミックスの行く先を初めて味わえるものだ」"
+                "x": "PRS CEOのBen McOwen Wilsonは「Sunoの寄生的な製品は、人間のクリエイターの作品に完全に依存した技術から数十億ドルの価値を生み出してきた」と述べた。Koda代表のGorm Arildsenは「冷笑的な略奪によって、機能するAI市場にたどり着くことはできない」と付け加えた。"
               },
               {
                 "t": "p",
-                "x": "Warner Music Group、BMG、BelieveはいずれもSunoと契約を結び、自社カタログが「v6」モデルを支える形になったが、Universal Music GroupとSony Music Entertainmentは著作権侵害の疑いをめぐり新たな法廷闘争を起こしている。先月、SunoはElvis PresleyとEminemの楽曲の権利者から新たに二件の訴訟を起こされた。"
-              },
-              {
-                "t": "p",
-                "x": "Sunoは訴訟での弁論において、アーティストの著作権侵害やミュージシャンのアイデンティティの悪用を否定してきたが、一定の品質を備えた公開済みの音楽ファイルすべてでモデルを学習させたことは認めている。"
+                "x": "Kodaは昨年、学習、欧州でのモデル提供、模倣トラックの生成をめぐって初めてSunoを提訴した。SunoはドイツのGEMAとカナダのSOCANからも提訴されている。GEMAの訴訟はすでに審理に入り、これまでのところ同団体が勝訴している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Suno上线公版圣诞歌\n供用户AI混音",
-          "body": "Suno将上线《Silent Night》等40余首公版节日歌曲，供用户用AI工具混音。",
-          "mini_headline": "Suno新增可混音的节日歌曲",
+          "headline": "PRS加入Koda\n对Suno的诉讼",
+          "body": "UK PRS for Music加入Koda对Suno的诉讼，并补充新证据。",
+          "mini_headline": "PRS加入Suno诉讼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-                "cap": "Suno"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
               },
               {
                 "t": "p",
-                "x": "对AI音乐生成平台Suno而言，就连圣诞歌曲这片圣地也免不了沾上人工智能。"
+                "x": "UK词曲作者版权集体管理组织PRS宣布，将加入丹麦同类组织Koda通过丹麦法院对Suno提起的版权侵权诉讼。"
               },
               {
                 "t": "p",
-                "x": "Suno周三在博客文章中表示，将在平台上引入40余首公版节日歌曲供用户混音，包括《Jingle Bells》《Deck the Halls》《Silent Night》以及多种语言的经典曲目。公司表示，目标是让用户按自己的喜好改编这些歌曲，无论是翻唱、填新词，还是与其他歌曲混搭。"
+                "x": "两家组织表示，合作将“增强”针对Suno的证据。这些证据现已包括在该AI平台上生成、抄袭PRS会员创作歌曲的曲目，涉及A-ha的'Take On Me'、Coldplay的'Fix You'、Oasis的'Wonderwall'以及Wham!的'Last Christmas'。"
               },
               {
                 "t": "p",
-                "x": "Suno在文章中说：“我们与行业伙伴共同打造的终极愿景，是建立一个让粉丝能够重新演绎所爱艺人音乐的空间。这些艺人必须主动选择加入（opt-in），一旦加入，粉丝每次重新演绎他们的歌曲，他们都能获得报酬。节日经典是一个愉快的起点，也让人初尝Suno上混音的未来方向。”"
+                "x": "PRS CEO Ben McOwen Wilson表示：“Suno的寄生性产品依靠一项完全依赖人类创作者作品的技术，创造了数十亿美元的价值。”Koda负责人Gorm Arildsen补充说：“靠玩世不恭的掠夺，无法走向一个运转良好的AI市场。”"
               },
               {
                 "t": "p",
-                "x": "Warner Music Group、BMG和Believe均已与Suno达成协议，允许其曲库为“v6”模型提供支持；但Universal Music Group和Sony Music Entertainment则就涉嫌侵犯版权发起了新的法律战。上个月，Suno又遭Elvis Presley和Eminem歌曲的版权方提起两起新诉讼。"
-              },
-              {
-                "t": "p",
-                "x": "Suno在法律抗辩中否认侵犯艺人版权或利用音乐人身份，但承认曾使用所有公开可得、质量尚可的音乐文件训练模型。"
+                "x": "Koda去年首次起诉Suno，理由涉及模型训练、在欧洲提供模型以及生成模仿曲目。Suno还在德国被GEMA起诉、在加拿大被SOCAN起诉；GEMA案已进入审理，目前该组织处于胜诉一方。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Villancicos de dominio público\npara remezclar con AI en Suno",
-          "body": "Suno añade más de 40 canciones navideñas de dominio público, como Silent Night, para remezclarlas con AI.",
-          "mini_headline": "Suno suma villancicos para remezclar",
+          "headline": "PRS se suma a Koda en\nsu demanda contra Suno",
+          "body": "PRS for Music (UK) se sumó a la demanda de Koda contra Suno con pruebas de copias de Coldplay y Oasis.",
+          "mini_headline": "PRS se suma a la demanda contra Suno",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/Press-Kit-B-1.png?w=1000&h=563&crop=1",
-                "cap": "Suno"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
               },
               {
                 "t": "p",
-                "x": "Para el generador de música con AI Suno, ni siquiera el terreno sagrado de las canciones navideñas escapa a una dosis de inteligencia artificial."
+                "x": "La sociedad de gestión de derechos de compositores de UK, PRS, ha anunciado que se une a su homóloga danesa Koda en su demanda por infracción de derechos de autor contra Suno ante los tribunales de Dinamarca."
               },
               {
                 "t": "p",
-                "x": "El generador de música con AI anunció el miércoles en una publicación de su blog que incorporará a su plataforma más de 40 canciones navideñas de dominio público para que sus usuarios las remezclen, entre ellas “Jingle Bells”, “Deck the Halls”, “Silent Night” y clásicos en distintos idiomas. La compañía explicó que el objetivo es que los usuarios adapten las canciones a su gusto, ya sea versionándolas, añadiendo letras nuevas o mezclándolas con otra."
+                "x": "Las dos organizaciones afirman que colaborar \"reforzará las pruebas\" contra Suno. Esas pruebas incluyen ahora pistas generadas en la plataforma de AI que copian canciones escritas por miembros de PRS, como 'Take On Me' de A-ha, 'Fix You' de Coldplay, 'Wonderwall' de Oasis y 'Last Christmas' de Wham!"
               },
               {
                 "t": "p",
-                "x": "“Nuestra visión final, que estamos construyendo con socios del sector, es crear un lugar donde los fans puedan reimaginar la música de los artistas que aman”, afirmó Suno en la publicación. “Estos artistas deben dar su consentimiento (opt-in) y, si lo hacen, cobran cada vez que un fan reimagina sus canciones. Los clásicos navideños son un punto de partida alegre y un primer anticipo de hacia dónde se dirige la remezcla en Suno”."
+                "x": "El CEO de PRS, Ben McOwen Wilson, afirma que \"el producto parasitario de Suno ha generado miles de millones de dólares en valor a partir de una tecnología que depende por completo de las obras de creadores humanos\". El responsable de Koda, Gorm Arildsen, añade: \"no se puede llegar a un mercado de AI que funcione saqueando con cinismo\"."
               },
               {
                 "t": "p",
-                "x": "Warner Music Group, BMG y Believe han firmado acuerdos con Suno que permiten que sus catálogos ayuden a impulsar sus modelos “v6”, pero Universal Music Group y Sony Music Entertainment han emprendido nuevas batallas legales por presunta infracción de derechos de autor. El mes pasado, Suno afrontó dos nuevas demandas de los titulares de derechos de canciones de Elvis Presley y Eminem."
-              },
-              {
-                "t": "p",
-                "x": "En su defensa legal, Suno ha negado infringir los derechos de autor de los artistas o explotar la identidad de los músicos, aunque ha admitido que entrenó sus modelos con todos los archivos de música de calidad razonable disponibles públicamente."
+                "x": "Koda demandó por primera vez a Suno el año pasado por el entrenamiento, por ofrecer su modelo en Europa y por generar pistas imitadoras. Suno también ha sido demandada por GEMA en Alemania y SOCAN en Canadá; el caso de GEMA ya ha llegado a juicio y, por ahora, la sociedad va ganando."
               }
             ]
           }
@@ -727,15 +627,15 @@
       }
     },
     {
-      "id": "tom-morrison-cma-suno-probe",
+      "id": "giglab-venue-booking",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "MP, UK 경쟁당국에\nSuno 영향 조사 요청",
-      "body": "Morrison 의원은 AI 곡 92.8%가 Suno산이라 CMA 조사를 청했다.",
-      "mini_headline": "MP, CMA에 Suno 조사 요청",
+      "headline": "Gig Lab, 공연 예약\n위험 줄일 AI 개발",
+      "body": "UK 플랫폼 Gig Lab이 소규모 공연장 예약 위험을 덜 AI 도구를 만든다.",
+      "mini_headline": "공연 예약 위험 줄이는 AI",
       "tool": "Music",
-      "source": "Music Week",
-      "url": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
+      "source": "Hypebot",
+      "url": "https://www.hypebot.com/could-ai-save-small-music-venues-from-bad-booking-decisions/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -743,295 +643,335 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+            "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
           },
           {
             "t": "p",
-            "x": "Liberal Democrat 소속 MP Tom Morrison이 Competition & Markets Authority에 Suno가 UK 음악 산업에 끼치는 영향을 조사해 달라고 요구했다. Music Week에 기고문을 낸 Morrison은 AI 음악을 다룰 Westminster Hall 토론도 추진 중이다."
+            "x": "Sunderland의 라이브 음악 플랫폼 Gig Lab이 Innovate UK 자금을 받아 독립 프로모터와 공연장용 AI-assisted 도구를 개발한다. 회사는 2027년 Northumbria University, 기술 파트너 Sauce와 12개월간 개발·테스트 프로그램을 진행한다. 인공지능이 공연장의 근거 있는 예약 결정을 돕고 재정 위험을 줄이며 UK 투어 순회망을 넓히는 데 어떻게 쓰일지 살핀다."
           },
           {
             "t": "p",
-            "x": "“[AI 차트 서비스 SIQA에 등록된] AI-generated 트랙을 분석한 결과, 이 트랙의 92.8%가 Suno로 만들어진 것으로 나타났다”고 그는 썼다. 사기범들은 Suno-generated 트랙을 대량으로 올린 뒤 AI 봇으로 스트리밍해 본래 인간 아티스트 몫이던 로열티를 빼 간다. 분석가들은 스트리밍 사기 피해를 연간 최대 $2.2bn 규모로 추산한다."
+            "x": "Music Venue Trust의 2025년 연례 보고서를 보면 UK 풀뿌리 공연장의 평균 이익률은 2.5%에 그쳤고 절반 이상은 이익을 내지 못했다. Gig Lab이 내놓은 기술은 지능형 아티스트-공연장 매칭과 통합 이벤트 관리 도구로 이런 불확실성을 얼마간 덜어 보려 한다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
           },
           {
             "t": "p",
-            "x": "그는 Suno를 둘러싼 여러 소송과 Italy 경쟁당국의 이용약관 조사, MiniMax와 맺은 파트너십도 짚었다. “Competition and Markets Authority는 Suno가 초래하는 시장 피해에 대해 조사에 착수할 수 있다”고 쓴 그는 British IP로 학습하려면 Suno가 상업 라이선스를 받아야 한다는 점을 정부(Government)가 분명히 할 수 있다고 덧붙였다."
+            "x": "과거 티켓 판매량, 스트리밍 수치, 관객 행동을 주로 학습한 알고리즘은 이미 자리 잡은 아티스트와 익숙한 장르, 검증된 시장 쪽으로 기울기 쉽다. 다행히 Gig Lab은 사람이 이끄는 인공지능을 내세우며 이 기술을 업계 전문성의 대체재가 아닌 보완재로 본다."
           },
           {
             "t": "p",
-            "x": "Suno 대변인은 “우리 플랫폼은 기존 곡을 복제하려는 것이 아니라 새롭고 독창적인 곡을 만들도록 설계됐다”고 말했다. 회사는 WMG 파트너십 덕분에 권리자에게 수익을 배분한 첫 AI 음악 플랫폼이 됐다고 밝혔다."
+            "x": "최고의 섭외 담당자들은 데이터만으로는 알 수 없는 사실을 늘 알았다. 아티스트가 공연장을 채우기 전에 먼저 그 무대에 설 자격을 갖출 때도 있다는 사실 말이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "MP asks UK watchdog to\ninvestigate Suno's impact",
-          "body": "Lib Dem MP Tom Morrison asked the CMA to probe Suno, citing SIQA data that 92.8% of registered AI tracks came from it.",
-          "mini_headline": "MP seeks CMA probe of Suno",
+          "headline": "Gig Lab is building AI to\nde-risk grassroots gig booking",
+          "body": "UK platform Gig Lab is developing AI booking tools to help grassroots venues cut the financial risk of booking shows.",
+          "mini_headline": "AI to de-risk venue booking",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
               },
               {
                 "t": "p",
-                "x": "Liberal Democrat MP Tom Morrison has called for the Competition & Markets Authority to investigate the impact of Suno on the music sector in the UK. Morrison, who has written an opinion piece for Music Week, is also working on securing a Westminster Hall debate on AI music."
+                "x": "Sunderland-based live music platform Gig Lab has secured funding from Innovate UK to develop AI-assisted tools for independent promoters and music venues. Working alongside Northumbria University and technology partner Sauce, the company will undertake a 12-month development and testing program in 2027, exploring how artificial intelligence can help venues make more informed booking decisions, reduce financial risk and expand the UK's touring circuit."
               },
               {
                 "t": "p",
-                "x": "“Analysis of AI-generated tracks [registered with AI chart service SIQA] indicate that 92.8% of these tracks were made using Suno,” he writes. Fraudsters upload Suno-generated tracks in bulk, use AI bots to stream them and take royalties that would otherwise have gone to human artists; analysts estimate streaming fraud may cost up to $2.2bn a year."
+                "x": "According to Music Venue Trust's 2025 annual report, UK grassroots music venues operated on average profit margins of just 2.5%, with more than half failing to generate a profit. Gig Lab's proposed technology aims to reduce some of that uncertainty through intelligent artist-venue matching and integrated event management tools."
               },
-              {
-                "t": "p",
-                "x": "He also points to Suno’s lawsuits, Italy’s competition authority investigating its terms of service, and its partnership with MiniMax. “The Competition and Markets Authority can launch an investigation into the market harm that Suno is causing,” he writes, adding that the Government can make clear Suno requires a commercial license to train on British IP."
-              },
-              {
-                "t": "p",
-                "x": "A Suno spokesperson said: “Our platform is built to create new, original songs, not reproduce existing ones.” The company says it became the first AI music platform to pay revenue to rights holders through its WMG partnership."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "MP、UK当局に\nSunoの影響調査を要請",
-          "body": "Tom Morrison MPはAI曲の92.8%がSuno製だとしてCMAに調査を求めた。",
-          "mini_headline": "MP、CMAにSuno調査を要請",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
               },
               {
                 "t": "p",
-                "x": "Liberal Democrat（自由民主党）のTom Morrison MPは、Competition & Markets AuthorityがSunoによるUKの音楽業界への影響を調査するよう求めた。Music Weekに意見記事を寄稿したMorrisonは、AI音楽をめぐるWestminster Hallでの討論の実現にも取り組んでいる。"
+                "x": "An algorithm trained primarily on historical ticket sales, streaming figures, and audience behavior could inadvertently favor established artists, familiar genres, and proven markets. Encouragingly, Gig Lab is emphasizing human-led artificial intelligence, positioning the technology as a complement to industry expertise rather than a substitute for it."
               },
               {
                 "t": "p",
-                "x": "「［AIチャートサービスSIQAに登録された］AI-generated（AI生成）楽曲を分析すると、その92.8%がSunoで作られていた」と彼は書く。詐欺業者はSuno-generated（Suno生成）の楽曲を大量にアップロードし、AIボットで再生させ、本来なら人間のアーティストに渡るはずの印税を奪っている。アナリストはストリーミング詐欺の損失が年間最大$2.2bn に上る可能性があると見積もる。"
-              },
-              {
-                "t": "p",
-                "x": "彼はまた、Sunoが抱える訴訟、イタリア（Italy）の競争当局による利用規約の調査、MiniMaxとの提携にも触れた。「Competition and Markets Authorityは、Sunoが引き起こしている市場への害について調査を開始できる」と書き、さらに政府はSunoがBritish IPで学習するには商用ライセンスが必要だと明確にできると付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "Sunoの広報担当者は「当社のプラットフォームは既存の曲を再現するためではなく、新しいオリジナル曲を生み出すために作られている」と述べた。同社は、WMGとの提携を通じて権利者に収益を支払った初のAI音楽プラットフォームになったとしている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "MP促请UK监管机构\n调查Suno影响",
-          "body": "MP Tom Morrison以AI曲目92.8%出自Suno为由，要求CMA展开调查。",
-          "mini_headline": "MP促请CMA调查Suno",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Liberal Democrat（自由民主党）MP Tom Morrison呼吁Competition & Markets Authority调查Suno对UK音乐产业的影响。曾为Music Week撰写评论文章的Morrison，还在争取就AI音乐举行一场Westminster Hall辩论。"
-              },
-              {
-                "t": "p",
-                "x": "他写道：“对[在AI榜单服务SIQA登记的]AI-generated（AI生成）曲目的分析显示，其中92.8%是用Suno制作的。”诈骗者批量上传Suno-generated（Suno生成）曲目，用AI机器人刷播放量，攫取本应归人类艺人所有的版税；分析人士估计，流媒体欺诈每年造成的损失可能高达$2.2bn 。"
-              },
-              {
-                "t": "p",
-                "x": "他还提到Suno面临的诉讼、Italy（意大利）竞争主管机构对其服务条款的调查，以及其与MiniMax的合作。他写道：“Competition and Markets Authority可以就Suno正在造成的市场损害展开调查。”他还补充说，政府可以明确表示，Suno使用British IP进行训练需要获得商业许可。"
-              },
-              {
-                "t": "p",
-                "x": "Suno发言人表示：“我们的平台旨在创作全新的原创歌曲，而不是复制现有作品。”该公司称，通过与WMG的合作，它成为首个向版权方支付收入的AI音乐平台。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un MP pide al regulador UK\ninvestigar el impacto de Suno",
-          "body": "El MP Lib Dem Tom Morrison pidió a la CMA investigar a Suno: según SIQA, el 92.8% de las pistas AI viene de ella.",
-          "mini_headline": "Un MP pide a la CMA investigar a Suno",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El MP liberal demócrata (Liberal Democrat) Tom Morrison ha pedido a la Competition & Markets Authority que investigue el impacto de Suno en el sector musical del UK. Morrison, que ha escrito un artículo de opinión para Music Week, también trabaja para conseguir un debate en Westminster Hall sobre la música con AI."
-              },
-              {
-                "t": "p",
-                "x": "“El análisis de las pistas generadas por AI (AI-generated) [registradas en el servicio de listas de AI SIQA] indica que el 92.8% de ellas se hicieron con Suno”, escribe. Los estafadores suben en masa pistas generadas con Suno (Suno-generated), usan bots de AI para reproducirlas y se quedan con regalías que habrían ido a artistas humanos; los analistas calculan que el fraude en streaming puede costar hasta $2.2bn al año."
-              },
-              {
-                "t": "p",
-                "x": "También señala las demandas contra Suno, la investigación de la autoridad de competencia de Italia (Italy) sobre sus condiciones de servicio y su alianza con MiniMax. “La Competition and Markets Authority puede abrir una investigación sobre el daño al mercado que está causando Suno”, escribe, y añade que el Gobierno puede dejar claro que Suno necesita una licencia comercial para entrenar con British IP."
-              },
-              {
-                "t": "p",
-                "x": "Un portavoz de Suno declaró: “Nuestra plataforma está diseñada para crear canciones nuevas y originales, no para reproducir las existentes”. La compañía afirma que fue la primera plataforma de música con AI en pagar ingresos a los titulares de derechos gracias a su alianza con WMG."
+                "x": "The best talent buyers have always known something that data alone cannot tell us: sometimes, an artist deserves a room before they can fill it."
               }
             ]
           }
         },
         "ko": {
-          "headline": "MP, UK 경쟁당국에\nSuno 영향 조사 요청",
-          "body": "Morrison 의원은 AI 곡 92.8%가 Suno산이라 CMA 조사를 청했다.",
-          "mini_headline": "MP, CMA에 Suno 조사 요청",
+          "headline": "Gig Lab, 공연 예약\n위험 줄일 AI 개발",
+          "body": "UK 플랫폼 Gig Lab이 소규모 공연장 예약 위험을 덜 AI 도구를 만든다.",
+          "mini_headline": "공연 예약 위험 줄이는 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
               },
               {
                 "t": "p",
-                "x": "Liberal Democrat 소속 MP Tom Morrison이 Competition & Markets Authority에 Suno가 UK 음악 산업에 끼치는 영향을 조사해 달라고 요구했다. Music Week에 기고문을 낸 Morrison은 AI 음악을 다룰 Westminster Hall 토론도 추진 중이다."
+                "x": "Sunderland의 라이브 음악 플랫폼 Gig Lab이 Innovate UK 자금을 받아 독립 프로모터와 공연장용 AI-assisted 도구를 개발한다. 회사는 2027년 Northumbria University, 기술 파트너 Sauce와 12개월간 개발·테스트 프로그램을 진행한다. 인공지능이 공연장의 근거 있는 예약 결정을 돕고 재정 위험을 줄이며 UK 투어 순회망을 넓히는 데 어떻게 쓰일지 살핀다."
               },
               {
                 "t": "p",
-                "x": "“[AI 차트 서비스 SIQA에 등록된] AI-generated 트랙을 분석한 결과, 이 트랙의 92.8%가 Suno로 만들어진 것으로 나타났다”고 그는 썼다. 사기범들은 Suno-generated 트랙을 대량으로 올린 뒤 AI 봇으로 스트리밍해 본래 인간 아티스트 몫이던 로열티를 빼 간다. 분석가들은 스트리밍 사기 피해를 연간 최대 $2.2bn 규모로 추산한다."
+                "x": "Music Venue Trust의 2025년 연례 보고서를 보면 UK 풀뿌리 공연장의 평균 이익률은 2.5%에 그쳤고 절반 이상은 이익을 내지 못했다. Gig Lab이 내놓은 기술은 지능형 아티스트-공연장 매칭과 통합 이벤트 관리 도구로 이런 불확실성을 얼마간 덜어 보려 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
               },
               {
                 "t": "p",
-                "x": "그는 Suno를 둘러싼 여러 소송과 Italy 경쟁당국의 이용약관 조사, MiniMax와 맺은 파트너십도 짚었다. “Competition and Markets Authority는 Suno가 초래하는 시장 피해에 대해 조사에 착수할 수 있다”고 쓴 그는 British IP로 학습하려면 Suno가 상업 라이선스를 받아야 한다는 점을 정부(Government)가 분명히 할 수 있다고 덧붙였다."
+                "x": "과거 티켓 판매량, 스트리밍 수치, 관객 행동을 주로 학습한 알고리즘은 이미 자리 잡은 아티스트와 익숙한 장르, 검증된 시장 쪽으로 기울기 쉽다. 다행히 Gig Lab은 사람이 이끄는 인공지능을 내세우며 이 기술을 업계 전문성의 대체재가 아닌 보완재로 본다."
               },
               {
                 "t": "p",
-                "x": "Suno 대변인은 “우리 플랫폼은 기존 곡을 복제하려는 것이 아니라 새롭고 독창적인 곡을 만들도록 설계됐다”고 말했다. 회사는 WMG 파트너십 덕분에 권리자에게 수익을 배분한 첫 AI 음악 플랫폼이 됐다고 밝혔다."
+                "x": "최고의 섭외 담당자들은 데이터만으로는 알 수 없는 사실을 늘 알았다. 아티스트가 공연장을 채우기 전에 먼저 그 무대에 설 자격을 갖출 때도 있다는 사실 말이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Gig Lab、AIで\n小規模公演の予約リスク減へ",
+          "body": "UKのGig Labが、小規模会場の公演予約に伴う財務リスクを減らすAIツールを開発中だ。",
+          "mini_headline": "公演予約リスクを減らすAI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Sunderlandを拠点とするライブ音楽プラットフォームGig Labは、Innovate UKから資金を確保し、独立系プロモーターとライブ会場向けのAI-assistedツールを開発する。同社はNorthumbria University、技術パートナーのSauceと組み、2027年に12か月の開発・試験プログラムを実施する。人工知能が会場のより情報に基づいたブッキング判断、財務リスクの軽減、UKのツアー網の拡大にどう役立つかを探る。"
+              },
+              {
+                "t": "p",
+                "x": "Music Venue Trustの2025年年次報告によると、UKの草の根ライブ会場の平均利益率はわずか2.5%で、半数以上が利益を出せなかった。Gig Labが提案する技術は、アーティストと会場の賢いマッチングと統合イベント管理ツールで、その不確実性の一部を減らすことを狙う。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+              },
+              {
+                "t": "p",
+                "x": "過去のチケット販売、ストリーミングの数値、観客の行動を主に学習したアルゴリズムは、知らず知らずのうちに実績あるアーティスト、なじみのあるジャンル、確立された市場を優遇しかねない。心強いことに、Gig Labは人間主導の人工知能を重視し、この技術を業界の専門性の代わりではなく補完として位置づけている。"
+              },
+              {
+                "t": "p",
+                "x": "優れたブッキング担当者は、データだけでは分からないことを常に知っていた。アーティストは、会場を満員にできるようになる前に、その舞台に立つべき時があるということだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Gig Lab开发AI\n降低小型演出订场风险",
+          "body": "UK平台Gig Lab正开发AI订场工具，帮助小型场馆降低演出预订的财务风险。",
+          "mini_headline": "降低订场风险的AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+              },
+              {
+                "t": "p",
+                "x": "总部位于Sunderland的现场音乐平台Gig Lab已获得Innovate UK的资助，为独立演出推广人和音乐场馆开发AI-assisted工具。公司将与Northumbria University及技术合作伙伴Sauce合作，于2027年开展为期12个月的开发与测试项目，探索人工智能如何帮助场馆做出更有依据的订场决策、降低财务风险，并扩大UK的巡演网络。"
+              },
+              {
+                "t": "p",
+                "x": "根据Music Venue Trust的2025年年度报告，UK基层音乐场馆的平均利润率仅为2.5%，超过半数未能实现盈利。Gig Lab提出的技术希望借助智能的艺人与场馆匹配以及一体化活动管理工具，减少部分不确定性。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+              },
+              {
+                "t": "p",
+                "x": "主要依据历史票房、流媒体数据和观众行为训练的算法，可能会无意中偏向成名艺人、熟悉的曲风和成熟市场。令人欣慰的是，Gig Lab强调以人为主导的人工智能，将这项技术定位为行业专业经验的补充，而非替代。"
+              },
+              {
+                "t": "p",
+                "x": "最优秀的演出采购人一直明白一件仅凭数据无法告诉我们的事：有时，艺人在能填满一个场地之前，就值得拥有登台的机会。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Gig Lab crea AI para reducir\nel riesgo de programar en salas",
+          "body": "Gig Lab, plataforma de UK, desarrolla herramientas de AI para reducir el riesgo financiero de las salas pequeñas.",
+          "mini_headline": "AI para reducir el riesgo de programar",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Gig Lab, plataforma de música en vivo con sede en Sunderland, ha obtenido financiación de Innovate UK para desarrollar herramientas AI-assisted para promotores independientes y salas de música. Junto a Northumbria University y el socio tecnológico Sauce, la empresa llevará a cabo en 2027 un programa de desarrollo y pruebas de 12 meses para explorar cómo la inteligencia artificial puede ayudar a las salas a tomar decisiones de programación mejor informadas, reducir el riesgo financiero y ampliar el circuito de giras de UK."
+              },
+              {
+                "t": "p",
+                "x": "Según el informe anual 2025 de Music Venue Trust, las salas de base de UK operaron con márgenes de beneficio medios de solo el 2.5%, y más de la mitad no logró obtener beneficios. La tecnología propuesta por Gig Lab busca reducir parte de esa incertidumbre mediante un emparejamiento inteligente entre artistas y salas y herramientas integradas de gestión de eventos."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+              },
+              {
+                "t": "p",
+                "x": "Un algoritmo entrenado sobre todo con ventas históricas de entradas, cifras de streaming y comportamiento del público podría favorecer sin querer a artistas consolidados, géneros conocidos y mercados probados. Es alentador que Gig Lab ponga el acento en una inteligencia artificial dirigida por personas y presente la tecnología como complemento de la experiencia del sector, no como sustituto."
+              },
+              {
+                "t": "p",
+                "x": "Los mejores programadores siempre han sabido algo que los datos por sí solos no pueden decirnos: a veces, un artista merece una sala antes de poder llenarla."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "MP、UK当局に\nSunoの影響調査を要請",
-          "body": "Tom Morrison MPはAI曲の92.8%がSuno製だとしてCMAに調査を求めた。",
-          "mini_headline": "MP、CMAにSuno調査を要請",
+        "ko": {
+          "headline": "Gig Lab, 공연 예약\n위험 줄일 AI 개발",
+          "body": "UK 플랫폼 Gig Lab이 소규모 공연장 예약 위험을 줄일 AI 도구를 만든다.",
+          "mini_headline": "공연 예약 위험 줄이는 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
               },
               {
                 "t": "p",
-                "x": "Liberal Democrat（自由民主党）のTom Morrison MPは、Competition & Markets AuthorityがSunoによるUKの音楽業界への影響を調査するよう求めた。Music Weekに意見記事を寄稿したMorrisonは、AI音楽をめぐるWestminster Hallでの討論の実現にも取り組んでいる。"
+                "x": "Sunderland에 기반을 둔 라이브 음악 플랫폼 Gig Lab이 Innovate UK로부터 자금을 확보해 독립 프로모터와 공연장을 위한 AI-assisted 도구를 개발한다. 회사는 Northumbria University, 기술 파트너 Sauce와 함께 2027년 12개월간 개발·테스트 프로그램을 진행하며, 인공지능이 공연장의 정보에 기반한 예약 결정, 재정 위험 감소, UK 투어 순회망 확대에 어떻게 도움이 될지 살핀다."
               },
               {
                 "t": "p",
-                "x": "「［AIチャートサービスSIQAに登録された］AI-generated（AI生成）楽曲を分析すると、その92.8%がSunoで作られていた」と彼は書く。詐欺業者はSuno-generated（Suno生成）の楽曲を大量にアップロードし、AIボットで再生させ、本来なら人間のアーティストに渡るはずの印税を奪っている。アナリストはストリーミング詐欺の損失が年間最大$2.2bn に上る可能性があると見積もる。"
+                "x": "Music Venue Trust의 2025년 연례 보고서에 따르면 UK의 풀뿌리 공연장은 평균 이익률이 2.5%에 그쳤고, 절반 이상이 이익을 내지 못했다. Gig Lab이 제안한 기술은 지능형 아티스트-공연장 매칭과 통합 이벤트 관리 도구로 이런 불확실성을 일부 줄이는 것을 목표로 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
               },
               {
                 "t": "p",
-                "x": "彼はまた、Sunoが抱える訴訟、イタリア（Italy）の競争当局による利用規約の調査、MiniMaxとの提携にも触れた。「Competition and Markets Authorityは、Sunoが引き起こしている市場への害について調査を開始できる」と書き、さらに政府はSunoがBritish IPで学習するには商用ライセンスが必要だと明確にできると付け加えた。"
+                "x": "주로 과거 티켓 판매량, 스트리밍 수치, 관객 행동으로 학습한 알고리즘은 자칫 이미 자리 잡은 아티스트, 익숙한 장르, 검증된 시장을 편애할 수 있다. 다행히 Gig Lab은 사람이 이끄는 인공지능을 강조하며, 이 기술을 업계 전문성의 대체재가 아닌 보완재로 자리매김하고 있다."
               },
               {
                 "t": "p",
-                "x": "Sunoの広報担当者は「当社のプラットフォームは既存の曲を再現するためではなく、新しいオリジナル曲を生み出すために作られている」と述べた。同社は、WMGとの提携を通じて権利者に収益を支払った初のAI音楽プラットフォームになったとしている。"
+                "x": "최고의 섭외 담당자들은 데이터만으로는 알 수 없는 사실을 늘 알고 있었다. 때로 아티스트는 공연장을 채우기 전에 먼저 그 무대에 설 자격이 있다는 것이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Gig Lab、AIで\n小規模公演の予約リスク減へ",
+          "body": "UKのGig Labが、小規模会場の公演予約に伴う財務リスクを減らすAIツールを開発中だ。",
+          "mini_headline": "公演予約リスクを減らすAI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Sunderlandを拠点とするライブ音楽プラットフォームGig Labは、Innovate UKから資金を確保し、独立系プロモーターとライブ会場向けのAI-assistedツールを開発する。同社はNorthumbria University、技術パートナーのSauceと組み、2027年に12か月の開発・試験プログラムを実施する。人工知能が会場のより情報に基づいたブッキング判断、財務リスクの軽減、UKのツアー網の拡大にどう役立つかを探る。"
+              },
+              {
+                "t": "p",
+                "x": "Music Venue Trustの2025年年次報告によると、UKの草の根ライブ会場の平均利益率はわずか2.5%で、半数以上が利益を出せなかった。Gig Labが提案する技術は、アーティストと会場の賢いマッチングと統合イベント管理ツールで、その不確実性の一部を減らすことを狙う。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+              },
+              {
+                "t": "p",
+                "x": "過去のチケット販売、ストリーミングの数値、観客の行動を主に学習したアルゴリズムは、知らず知らずのうちに実績あるアーティスト、なじみのあるジャンル、確立された市場を優遇しかねない。心強いことに、Gig Labは人間主導の人工知能を重視し、この技術を業界の専門性の代わりではなく補完として位置づけている。"
+              },
+              {
+                "t": "p",
+                "x": "優れたブッキング担当者は、データだけでは分からないことを常に知っていた。アーティストは、会場を満員にできるようになる前に、その舞台に立つべき時があるということだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MP促请UK监管机构\n调查Suno影响",
-          "body": "MP Tom Morrison以AI曲目92.8%出自Suno为由，要求CMA展开调查。",
-          "mini_headline": "MP促请CMA调查Suno",
+          "headline": "Gig Lab开发AI\n降低小型演出订场风险",
+          "body": "UK平台Gig Lab正开发AI订场工具，帮助小型场馆降低演出预订的财务风险。",
+          "mini_headline": "降低订场风险的AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
               },
               {
                 "t": "p",
-                "x": "Liberal Democrat（自由民主党）MP Tom Morrison呼吁Competition & Markets Authority调查Suno对UK音乐产业的影响。曾为Music Week撰写评论文章的Morrison，还在争取就AI音乐举行一场Westminster Hall辩论。"
+                "x": "总部位于Sunderland的现场音乐平台Gig Lab已获得Innovate UK的资助，为独立演出推广人和音乐场馆开发AI-assisted工具。公司将与Northumbria University及技术合作伙伴Sauce合作，于2027年开展为期12个月的开发与测试项目，探索人工智能如何帮助场馆做出更有依据的订场决策、降低财务风险，并扩大UK的巡演网络。"
               },
               {
                 "t": "p",
-                "x": "他写道：“对[在AI榜单服务SIQA登记的]AI-generated（AI生成）曲目的分析显示，其中92.8%是用Suno制作的。”诈骗者批量上传Suno-generated（Suno生成）曲目，用AI机器人刷播放量，攫取本应归人类艺人所有的版税；分析人士估计，流媒体欺诈每年造成的损失可能高达$2.2bn 。"
+                "x": "根据Music Venue Trust的2025年年度报告，UK基层音乐场馆的平均利润率仅为2.5%，超过半数未能实现盈利。Gig Lab提出的技术希望借助智能的艺人与场馆匹配以及一体化活动管理工具，减少部分不确定性。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
               },
               {
                 "t": "p",
-                "x": "他还提到Suno面临的诉讼、Italy（意大利）竞争主管机构对其服务条款的调查，以及其与MiniMax的合作。他写道：“Competition and Markets Authority可以就Suno正在造成的市场损害展开调查。”他还补充说，政府可以明确表示，Suno使用British IP进行训练需要获得商业许可。"
+                "x": "主要依据历史票房、流媒体数据和观众行为训练的算法，可能会无意中偏向成名艺人、熟悉的曲风和成熟市场。令人欣慰的是，Gig Lab强调以人为主导的人工智能，将这项技术定位为行业专业经验的补充，而非替代。"
               },
               {
                 "t": "p",
-                "x": "Suno发言人表示：“我们的平台旨在创作全新的原创歌曲，而不是复制现有作品。”该公司称，通过与WMG的合作，它成为首个向版权方支付收入的AI音乐平台。"
+                "x": "最优秀的演出采购人一直明白一件仅凭数据无法告诉我们的事：有时，艺人在能填满一个场地之前，就值得拥有登台的机会。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un MP pide al regulador UK\ninvestigar el impacto de Suno",
-          "body": "El MP Lib Dem Tom Morrison pidió a la CMA investigar a Suno: según SIQA, el 92.8% de las pistas AI viene de ella.",
-          "mini_headline": "Un MP pide a la CMA investigar a Suno",
+          "headline": "Gig Lab crea AI para reducir\nel riesgo de programar en salas",
+          "body": "Gig Lab, plataforma de UK, desarrolla herramientas de AI para reducir el riesgo financiero de las salas pequeñas.",
+          "mini_headline": "AI para reducir el riesgo de programar",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
               },
               {
                 "t": "p",
-                "x": "El MP liberal demócrata (Liberal Democrat) Tom Morrison ha pedido a la Competition & Markets Authority que investigue el impacto de Suno en el sector musical del UK. Morrison, que ha escrito un artículo de opinión para Music Week, también trabaja para conseguir un debate en Westminster Hall sobre la música con AI."
+                "x": "Gig Lab, plataforma de música en vivo con sede en Sunderland, ha obtenido financiación de Innovate UK para desarrollar herramientas AI-assisted para promotores independientes y salas de música. Junto a Northumbria University y el socio tecnológico Sauce, la empresa llevará a cabo en 2027 un programa de desarrollo y pruebas de 12 meses para explorar cómo la inteligencia artificial puede ayudar a las salas a tomar decisiones de programación mejor informadas, reducir el riesgo financiero y ampliar el circuito de giras de UK."
               },
               {
                 "t": "p",
-                "x": "“El análisis de las pistas generadas por AI (AI-generated) [registradas en el servicio de listas de AI SIQA] indica que el 92.8% de ellas se hicieron con Suno”, escribe. Los estafadores suben en masa pistas generadas con Suno (Suno-generated), usan bots de AI para reproducirlas y se quedan con regalías que habrían ido a artistas humanos; los analistas calculan que el fraude en streaming puede costar hasta $2.2bn al año."
+                "x": "Según el informe anual 2025 de Music Venue Trust, las salas de base de UK operaron con márgenes de beneficio medios de solo el 2.5%, y más de la mitad no logró obtener beneficios. La tecnología propuesta por Gig Lab busca reducir parte de esa incertidumbre mediante un emparejamiento inteligente entre artistas y salas y herramientas integradas de gestión de eventos."
               },
-              {
-                "t": "p",
-                "x": "También señala las demandas contra Suno, la investigación de la autoridad de competencia de Italia (Italy) sobre sus condiciones de servicio y su alianza con MiniMax. “La Competition and Markets Authority puede abrir una investigación sobre el daño al mercado que está causando Suno”, escribe, y añade que el Gobierno puede dejar claro que Suno necesita una licencia comercial para entrenar con British IP."
-              },
-              {
-                "t": "p",
-                "x": "Un portavoz de Suno declaró: “Nuestra plataforma está diseñada para crear canciones nuevas y originales, no para reproducir las existentes”. La compañía afirma que fue la primera plataforma de música con AI en pagar ingresos a los titulares de derechos gracias a su alianza con WMG."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "MP, UK 경쟁당국에\nSuno 영향 조사 요청",
-          "body": "Morrison 의원은 AI 곡 92.8%가 Suno산이라 CMA 조사를 청했다.",
-          "mini_headline": "MP, CMA에 Suno 조사 요청",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/94564a3b33946bc7200a7527995fd061.jpg"
+                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
               },
               {
                 "t": "p",
-                "x": "Liberal Democrat 소속 MP Tom Morrison이 Competition & Markets Authority에 Suno가 UK 음악 산업에 미치는 영향을 조사해 달라고 요구했다. Music Week에 기고문을 쓴 Morrison은 AI 음악을 주제로 한 Westminster Hall 토론 개최도 추진하고 있다."
+                "x": "Un algoritmo entrenado sobre todo con ventas históricas de entradas, cifras de streaming y comportamiento del público podría favorecer sin querer a artistas consolidados, géneros conocidos y mercados probados. Es alentador que Gig Lab ponga el acento en una inteligencia artificial dirigida por personas y presente la tecnología como complemento de la experiencia del sector, no como sustituto."
               },
               {
                 "t": "p",
-                "x": "“[AI 차트 서비스 SIQA에 등록된] AI-generated 트랙을 분석한 결과, 이 트랙의 92.8%가 Suno로 만들어진 것으로 나타났다”고 그는 썼다. 사기범들은 Suno-generated 트랙을 대량으로 올리고 AI 봇으로 스트리밍해, 원래라면 인간 아티스트에게 돌아갔을 로열티를 가져간다. 분석가들은 스트리밍 사기 피해가 연간 최대 $2.2bn 규모에 이를 수 있다고 추산한다."
-              },
-              {
-                "t": "p",
-                "x": "그는 Suno가 얽힌 소송들, Italy 경쟁당국의 이용약관 조사, MiniMax와의 파트너십도 짚었다. “Competition and Markets Authority는 Suno가 초래하는 시장 피해에 대해 조사에 착수할 수 있다”고 쓴 그는, British IP로 학습하려면 Suno에 상업 라이선스가 필요하다는 점을 정부(Government)가 분명히 할 수 있다고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "Suno 대변인은 “우리 플랫폼은 기존 곡을 복제하려는 것이 아니라 새롭고 독창적인 곡을 만들도록 설계됐다”고 말했다. 회사는 WMG 파트너십을 통해 권리자에게 수익을 배분한 첫 AI 음악 플랫폼이 됐다고 밝혔다."
+                "x": "Los mejores programadores siempre han sabido algo que los datos por sí solos no pueden decirnos: a veces, un artista merece una sala antes de poder llenarla."
               }
             ]
           }
@@ -1039,351 +979,311 @@
       }
     },
     {
-      "id": "sample-app-ai-library-search",
+      "id": "djay-tracksense-pro6",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Sample, 쉬운 영어로\n사운드 라이브러리 검색",
-      "body": "Sample은 plain-English 설명과 오디오 유사도로 샘플을 찾는다.",
-      "mini_headline": "plain-English 샘플 검색",
+      "headline": "djay Pro 6\n온디바이스 AI로 곡 분석",
+      "body": "TrackSense는 온디바이스 AI로 곡을 쪼개 DJs가 즉석 재배열하게 돕는다.",
+      "mini_headline": "djay Pro 6 TrackSense",
       "tool": "Music",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/02/sample-uses-ai-powered-search-to-find-sounds-in-your-sample-library/",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "yt": "20QVaKe26Ws"
+            "t": "img",
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
           },
           {
             "t": "p",
-            "x": "Sample은 Mac·Windows용 데스크톱 앱이다. 프로듀서가 원하는 사운드를 plain-English 문장, 곧 쉬운 영어로 묘사하면 자기 샘플 라이브러리에서 찾아 준다."
+            "x": "Algoriddim의 djay Pro 6에 AI-powered(AI 기반) 새 기능이 대거 들어갔다. TrackSense는 로컬에 저장한 곡이든 Apple Music이나 Spotify에서 스트리밍하는 곡이든 모두 분석해 개별 음악 프레이즈와 벌스, 코러스, 드롭 등을 가려낸다. 분석은 전부 클라우드가 아닌 기기 안에서 돌아간다."
           },
           {
             "t": "p",
-            "x": "파일명이나 폴더, 직접 붙인 태그에는 기대지 않는다. 오디오 자체를 분석해 악기, 질감, 분위기, 프로덕션 성격 같은 특성으로 사운드를 찾는다."
+            "x": "Magic Cue Points는 곡의 핵심 순간을 알아서 찾아 큐 포인트를 찍는다. 곡 구조는 이제 파형 위에 색으로 구분돼 보인다. Live Edits와 Track Slice로 새 편곡과 리믹스를 즉석에서 만들고, Pre-Triggering으로 다음에 이어질 곡 구간을 미리 정해 둘 수 있다."
           },
           {
             "t": "p",
-            "x": "기준 샘플과 비슷하거나 잘 어울리는 사운드를 고를 수 있고, 기준 샘플 두 개를 섞어 양쪽 특성을 함께 지닌 소재를 찾기도 한다. 결과는 키, BPM, 악기로 좁힌 뒤 DAW로 바로 끌어다 놓거나 복사하면 된다."
+            "x": "Phrase Sync는 특정 음악 프레이즈를 맞춰 자동 전환 시점을 잡는다. Automix는 TrackSense를 토대로 새로 만들어졌고 Automix 2.0은 다음 곡 선택과 믹싱까지 통째로 맡을 수 있다."
           },
           {
             "t": "p",
-            "x": "Sample은 DAW 플러그인이 아닌 독립 실행형 앱이다. 오디오를 로컬에서 분석하므로 원본 파일은 사용자 컴퓨터에 그대로 남고, 새 사운드가 들어오면 연결된 폴더를 동기화한다. 활성화 후에는 오프라인으로 쓸 수 있지만, 활성화와 업데이트에는 인터넷 연결이 있어야 한다."
-          },
-          {
-            "t": "p",
-            "x": "가격과 출시: Sample은 macOS와 Windows용이며 구독 없이 한 번만 사면 된다. $129 출시가는 2026년 12월 1일까지이고, 12월 2일부터 $179로 오른다. 14일 환불 보장도 붙는다."
+            "x": "djay Pro 6는 macOS와 Windows용이다. 기능을 제한한 무료 버전과 월 $6.99 또는 연 $49.99짜리 Pro 구독이 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Sample searches your sound\nlibrary in plain English",
-          "body": "Sample, a Mac and Windows app, searches a producer's local library by plain-English description and audio similarity.",
-          "mini_headline": "Plain-English sample search",
+          "headline": "djay Pro 6 maps tracks\nwith on-device AI",
+          "body": "djay Pro 6's TrackSense uses on-device AI to split tracks into sections so DJs can rearrange songs live.",
+          "mini_headline": "djay Pro 6 TrackSense",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "20QVaKe26Ws"
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Sample is a desktop app for Mac and Windows that lets producers search their sample libraries by describing the sound they want in plain English."
+                "x": "Algoriddim's djay Pro 6 adds a host of new AI-powered features. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in the cloud."
               },
               {
                 "t": "p",
-                "x": "Instead of relying on filenames, folders or manually added tags, it analyzes audio and finds sounds based on qualities such as instrument, texture, mood and production character."
+                "x": "Magic Cue Points automatically identifies key moments in a track and places cue points for you. Song structures are now shown and color-coded in the waveform. Live Edits and Track Slice let you create new arrangements and remixes on the fly, and Pre-Triggering lets you decide in advance which song section should come next."
               },
               {
                 "t": "p",
-                "x": "Users can search for sounds similar to or complementary to a reference sample, or blend two references to find material that combines their characteristics. Results can be refined by key, BPM and instrument, then dragged or copied directly into a DAW."
+                "x": "Phrase Sync lets you line up specific musical phrases and time automatic transitions around them. Automix has been rebuilt using TrackSense; Automix 2.0 can even fully take over, choosing and mixing the next batch of songs."
               },
               {
                 "t": "p",
-                "x": "Sample is a standalone app, not a DAW plugin. It analyzes audio locally, leaving source files on the user’s computer, and keeps connected folders in sync as new sounds are added. After activation, it can be used offline; an internet connection is needed for activation and updates."
-              },
-              {
-                "t": "p",
-                "x": "Pricing & Availability: Sample is available for macOS and Windows as a one-time purchase, with no subscription. The $129 launch price runs through December 1, 2026; the price increases to $179 on December 2. Purchases include a 14-day money-back guarantee."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Sample, 쉬운 영어로\n사운드 라이브러리 검색",
-          "body": "Sample은 plain-English 설명과 오디오 유사도로 샘플을 찾는다.",
-          "mini_headline": "plain-English 샘플 검색",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "20QVaKe26Ws"
-              },
-              {
-                "t": "p",
-                "x": "Sample은 Mac·Windows용 데스크톱 앱이다. 프로듀서가 원하는 사운드를 plain-English 문장, 곧 쉬운 영어로 묘사하면 자기 샘플 라이브러리에서 찾아 준다."
-              },
-              {
-                "t": "p",
-                "x": "파일명이나 폴더, 직접 붙인 태그에는 기대지 않는다. 오디오 자체를 분석해 악기, 질감, 분위기, 프로덕션 성격 같은 특성으로 사운드를 찾는다."
-              },
-              {
-                "t": "p",
-                "x": "기준 샘플과 비슷하거나 잘 어울리는 사운드를 고를 수 있고, 기준 샘플 두 개를 섞어 양쪽 특성을 함께 지닌 소재를 찾기도 한다. 결과는 키, BPM, 악기로 좁힌 뒤 DAW로 바로 끌어다 놓거나 복사하면 된다."
-              },
-              {
-                "t": "p",
-                "x": "Sample은 DAW 플러그인이 아닌 독립 실행형 앱이다. 오디오를 로컬에서 분석하므로 원본 파일은 사용자 컴퓨터에 그대로 남고, 새 사운드가 들어오면 연결된 폴더를 동기화한다. 활성화 후에는 오프라인으로 쓸 수 있지만, 활성화와 업데이트에는 인터넷 연결이 있어야 한다."
-              },
-              {
-                "t": "p",
-                "x": "가격과 출시: Sample은 macOS와 Windows용이며 구독 없이 한 번만 사면 된다. $129 출시가는 2026년 12월 1일까지이고, 12월 2일부터 $179로 오른다. 14일 환불 보장도 붙는다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Sampleが平易な英語で\n音源ライブラリを検索",
-          "body": "Sampleはplain-Englishの説明と音の類似性で手元のサンプルを探す。",
-          "mini_headline": "plain-Englishでサンプル検索",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "20QVaKe26Ws"
-              },
-              {
-                "t": "p",
-                "x": "Sampleは、欲しいサウンドをplain-English、つまり平易な英語で説明するだけでサンプルライブラリを検索できる、Mac・Windows向けのデスクトップアプリだ。"
-              },
-              {
-                "t": "p",
-                "x": "ファイル名やフォルダ、手作業で付けたタグに頼らず、オーディオそのものを解析し、楽器、質感、ムード、プロダクションの性格といった特徴からサウンドを見つける。"
-              },
-              {
-                "t": "p",
-                "x": "参照サンプルに似たサウンドや相性のよいサウンドを探せるほか、二つの参照を混ぜて両方の特徴を併せ持つ素材を探すこともできる。結果はキー、BPM、楽器で絞り込み、DAWへ直接ドラッグまたはコピーできる。"
-              },
-              {
-                "t": "p",
-                "x": "SampleはDAWプラグインではなく単体のアプリだ。オーディオをローカルで解析するため元ファイルはユーザーのコンピューターに残り、新しいサウンドが追加されると接続したフォルダを同期する。アクティベーション後はオフラインで使えるが、アクティベーションとアップデートにはインターネット接続が必要だ。"
-              },
-              {
-                "t": "p",
-                "x": "価格と提供:SampleはmacOSとWindows向けに、サブスクリプションなしの買い切りで提供される。$129の発売価格は2026年12月1日までで、12月2日に$179へ値上がりする。購入には14日間の返金保証が付く。"
+                "x": "djay Pro 6 is available for macOS and Windows in both a free, limited version and as a Pro subscription for $6.99 per month or $49.99 per year."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Sample用平实英语\n搜索你的音色库",
-          "body": "Sample可按plain-English描述和音频相似度搜索制作人的本地音色库。",
-          "mini_headline": "plain-English采样搜索",
+          "headline": "djay Pro 6用\n端侧AI解析曲目结构",
+          "body": "djay Pro 6的TrackSense用端侧AI将曲目分段，让DJs现场重新编排。",
+          "mini_headline": "djay Pro 6 TrackSense",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "20QVaKe26Ws"
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Sample是一款适用于Mac和Windows的桌面应用，制作人可以用plain-English（平实英语）描述想要的声音，以此搜索自己的采样库。"
+                "x": "Algoriddim的djay Pro 6新增了一系列AI-powered功能。TrackSense可分析你的所有歌曲，无论是本地存储，还是来自Apple Music或Spotify的流媒体，并能识别单个乐句、主歌、副歌、drop等。所有分析都在本地运行，而非云端。"
               },
               {
                 "t": "p",
-                "x": "它不依赖文件名、文件夹或手动添加的标签，而是分析音频本身，依据乐器、质感、情绪和制作特征等属性查找声音。"
+                "x": "Magic Cue Points会自动识别曲目中的关键时刻并放置cue点。歌曲结构现在会以颜色区分显示在波形中。Live Edits和Track Slice可让你即时创作新的编排和混音，Pre-Triggering则可让你提前决定接下来播放哪个歌曲段落。"
               },
               {
                 "t": "p",
-                "x": "用户可以搜索与参考采样相似或互补的声音，也可以混合两个参考采样，找到兼具二者特征的素材。结果可按调性、BPM和乐器进一步筛选，然后直接拖入或复制到DAW中。"
+                "x": "Phrase Sync可对齐特定乐句，并围绕它们安排自动过渡的时机。Automix已基于TrackSense重建；Automix 2.0甚至能完全接管，挑选并混音下一批歌曲。"
               },
               {
                 "t": "p",
-                "x": "Sample是独立应用，而非DAW插件。它在本地分析音频，源文件始终保留在用户电脑上，并在新增声音时让已连接的文件夹保持同步。激活后可离线使用；激活和更新需要联网。"
-              },
-              {
-                "t": "p",
-                "x": "价格与上市：Sample面向macOS和Windows，一次性买断，无需订阅。$129的首发价持续至2026年12月1日；12月2日起涨至$179。购买享有14天退款保证。"
+                "x": "djay Pro 6支持macOS和Windows，提供功能受限的免费版，以及每月$6.99或每年$49.99的Pro订阅。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sample busca en tu biblioteca\nde sonidos en inglés sencillo",
-          "body": "Sample, app para Mac y Windows, busca en la biblioteca local con descripciones plain-English y similitud de audio.",
-          "mini_headline": "Búsqueda de samples plain-English",
+          "headline": "djay Pro 6 analiza las pistas\ncon AI en el dispositivo",
+          "body": "El TrackSense de djay Pro 6 divide las pistas en secciones con AI local para que los DJs las reordenen en vivo.",
+          "mini_headline": "djay Pro 6 TrackSense",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "20QVaKe26Ws"
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Sample es una aplicación de escritorio para Mac y Windows que permite a los productores buscar en sus bibliotecas de samples describiendo en inglés llano (plain-English) el sonido que buscan."
+                "x": "djay Pro 6 de Algoriddim añade una serie de nuevas funciones AI-powered. TrackSense analiza todas tus canciones, ya estén guardadas en local o se reproduzcan en streaming desde Apple Music o Spotify, y puede identificar frases musicales concretas, estrofas, estribillos, drops y más. Todo este análisis se ejecuta en local, no en la nube."
               },
               {
                 "t": "p",
-                "x": "En lugar de depender de nombres de archivo, carpetas o etiquetas añadidas a mano, analiza el audio y encuentra sonidos según cualidades como instrumento, textura, ambiente y carácter de producción."
+                "x": "Magic Cue Points identifica automáticamente los momentos clave de una pista y coloca los puntos de cue por ti. Las estructuras de las canciones ahora se muestran con códigos de color en la forma de onda. Live Edits y Track Slice permiten crear nuevos arreglos y remezclas sobre la marcha, y Pre-Triggering permite decidir de antemano qué sección de la canción viene después."
               },
               {
                 "t": "p",
-                "x": "Los usuarios pueden buscar sonidos similares o complementarios a un sample de referencia, o mezclar dos referencias para encontrar material que combine sus características. Los resultados se pueden afinar por tonalidad, BPM e instrumento y luego arrastrar o copiar directamente a un DAW."
+                "x": "Phrase Sync permite alinear frases musicales concretas y sincronizar transiciones automáticas en torno a ellas. Automix se ha reconstruido con TrackSense; Automix 2.0 puede incluso tomar el control por completo, eligiendo y mezclando la siguiente tanda de canciones."
               },
               {
                 "t": "p",
-                "x": "Sample es una aplicación independiente, no un plugin de DAW. Analiza el audio de forma local, de modo que los archivos originales permanecen en el equipo del usuario, y mantiene sincronizadas las carpetas conectadas a medida que se añaden sonidos nuevos. Tras la activación puede usarse sin conexión; la activación y las actualizaciones requieren conexión a internet."
+                "x": "djay Pro 6 está disponible para macOS y Windows en una versión gratuita y limitada y como suscripción Pro por $6.99 al mes o $49.99 al año."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "djay Pro 6\n온디바이스 AI로 곡 분석",
+          "body": "TrackSense는 온디바이스 AI로 곡을 쪼개 DJs가 즉석 재배열하게 돕는다.",
+          "mini_headline": "djay Pro 6 TrackSense",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Precio y disponibilidad: Sample está disponible para macOS y Windows como compra única, sin suscripción. El precio de lanzamiento de $129 se mantiene hasta el 1 de diciembre de 2026; el 2 de diciembre sube a $179. Las compras incluyen una garantía de devolución de 14 días."
+                "x": "Algoriddim의 djay Pro 6에 AI-powered(AI 기반) 새 기능이 대거 들어갔다. TrackSense는 로컬에 저장한 곡이든 Apple Music이나 Spotify에서 스트리밍하는 곡이든 모두 분석해 개별 음악 프레이즈와 벌스, 코러스, 드롭 등을 가려낸다. 분석은 전부 클라우드가 아닌 기기 안에서 돌아간다."
+              },
+              {
+                "t": "p",
+                "x": "Magic Cue Points는 곡의 핵심 순간을 알아서 찾아 큐 포인트를 찍는다. 곡 구조는 이제 파형 위에 색으로 구분돼 보인다. Live Edits와 Track Slice로 새 편곡과 리믹스를 즉석에서 만들고, Pre-Triggering으로 다음에 이어질 곡 구간을 미리 정해 둘 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Phrase Sync는 특정 음악 프레이즈를 맞춰 자동 전환 시점을 잡는다. Automix는 TrackSense를 토대로 새로 만들어졌고 Automix 2.0은 다음 곡 선택과 믹싱까지 통째로 맡을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "djay Pro 6는 macOS와 Windows용이다. 기능을 제한한 무료 버전과 월 $6.99 또는 연 $49.99짜리 Pro 구독이 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "djay Pro 6が\nオンデバイスAIで曲を解析",
+          "body": "TrackSenseはオンデバイスAIで曲を区間に分け、DJsがライブで再構成できる。",
+          "mini_headline": "djay Pro 6 TrackSense",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+              },
+              {
+                "t": "p",
+                "x": "Algoriddimのdjay Pro 6には、AI-powered(AI活用)の新機能が多数加わった。TrackSenseはローカルに保存した曲もApple MusicやSpotifyからストリーミングする曲もすべて分析し、個々の音楽フレーズやヴァース、コーラス、ドロップなどを識別できる。この分析はすべてクラウドではなく端末上で行われる。"
+              },
+              {
+                "t": "p",
+                "x": "Magic Cue Pointsは曲の重要な瞬間を自動で見つけ、キューポイントを置いてくれる。曲の構成は波形上に色分けして表示されるようになった。Live EditsとTrack Sliceを使えば新しいアレンジやリミックスをその場で作れ、Pre-Triggeringでは次にどの曲セクションへ進むかを前もって決められる。"
+              },
+              {
+                "t": "p",
+                "x": "Phrase Syncは特定の音楽フレーズをそろえ、それに合わせて自動トランジションのタイミングを取る。AutomixはTrackSenseを用いて作り直され、Automix 2.0は次の曲群の選曲とミックスまで完全に任せられる。"
+              },
+              {
+                "t": "p",
+                "x": "djay Pro 6はmacOSとWindows向けに提供され、機能制限付きの無料版と、月額$6.99または年額$49.99のPro サブスクリプションがある。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Sample, 쉬운 영어로\n사운드 라이브러리 검색",
-          "body": "Sample은 plain-English 설명과 오디오 유사도로 샘플을 찾는다.",
-          "mini_headline": "plain-English 샘플 검색",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "20QVaKe26Ws"
-              },
-              {
-                "t": "p",
-                "x": "Sample은 프로듀서가 원하는 사운드를 plain-English 문장, 곧 쉬운 영어로 묘사해 자기 샘플 라이브러리를 검색할 수 있게 해 주는 Mac·Windows용 데스크톱 앱이다."
-              },
-              {
-                "t": "p",
-                "x": "파일명이나 폴더, 직접 붙인 태그에 기대는 대신 오디오를 분석해 악기, 질감, 분위기, 프로덕션 성격 같은 특성을 기준으로 사운드를 찾는다."
-              },
-              {
-                "t": "p",
-                "x": "사용자는 기준 샘플과 비슷하거나 잘 어울리는 사운드를 찾을 수 있고, 두 기준 샘플을 섞어 양쪽 특성을 함께 지닌 소재를 찾을 수도 있다. 결과는 키, BPM, 악기로 좁힌 뒤 DAW로 바로 끌어다 놓거나 복사할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Sample은 DAW 플러그인이 아닌 독립 실행형 앱이다. 오디오를 로컬에서 분석하므로 원본 파일은 사용자 컴퓨터에 그대로 남고, 새 사운드가 추가되면 연결된 폴더를 동기화한다. 활성화한 뒤에는 오프라인으로 쓸 수 있으며, 활성화와 업데이트에는 인터넷 연결이 필요하다."
-              },
-              {
-                "t": "p",
-                "x": "가격 및 출시: Sample은 macOS와 Windows용으로, 구독 없이 일회성 구매로 제공된다. $129 출시가는 2026년 12월 1일까지 적용되며, 12월 2일부터 $179 로 오른다. 구매에는 14일 환불 보장이 포함된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Sampleが平易な英語で\n音源ライブラリを検索",
-          "body": "Sampleはplain-Englishの説明と音の類似性で手元のサンプルを探す。",
-          "mini_headline": "plain-Englishでサンプル検索",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "20QVaKe26Ws"
-              },
-              {
-                "t": "p",
-                "x": "Sampleは、欲しいサウンドをplain-English、つまり平易な英語で説明するだけでサンプルライブラリを検索できる、Mac・Windows向けのデスクトップアプリだ。"
-              },
-              {
-                "t": "p",
-                "x": "ファイル名やフォルダ、手作業で付けたタグに頼らず、オーディオそのものを解析し、楽器、質感、ムード、プロダクションの性格といった特徴からサウンドを見つける。"
-              },
-              {
-                "t": "p",
-                "x": "参照サンプルに似たサウンドや相性のよいサウンドを探せるほか、二つの参照を混ぜて両方の特徴を併せ持つ素材を探すこともできる。結果はキー、BPM、楽器で絞り込み、DAWへ直接ドラッグまたはコピーできる。"
-              },
-              {
-                "t": "p",
-                "x": "SampleはDAWプラグインではなく単体のアプリだ。オーディオをローカルで解析するため元ファイルはユーザーのコンピューターに残り、新しいサウンドが追加されると接続したフォルダを同期する。アクティベーション後はオフラインで使えるが、アクティベーションとアップデートにはインターネット接続が必要だ。"
-              },
-              {
-                "t": "p",
-                "x": "価格と提供:SampleはmacOSとWindows向けに、サブスクリプションなしの買い切りで提供される。$129の発売価格は2026年12月1日までで、12月2日に$179へ値上がりする。購入には14日間の返金保証が付く。"
-              }
-            ]
-          }
-        },
         "zh": {
-          "headline": "Sample用平实英语\n搜索你的音色库",
-          "body": "Sample可按plain-English描述和音频相似度搜索制作人的本地音色库。",
-          "mini_headline": "plain-English采样搜索",
+          "headline": "djay Pro 6用\n端侧AI解析曲目结构",
+          "body": "djay Pro 6的TrackSense用端侧AI将曲目分段，让DJs现场重新编排。",
+          "mini_headline": "djay Pro 6 TrackSense",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "20QVaKe26Ws"
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Sample是一款适用于Mac和Windows的桌面应用，制作人可以用plain-English（平实英语）描述想要的声音，以此搜索自己的采样库。"
+                "x": "Algoriddim的djay Pro 6新增了一系列AI-powered功能。TrackSense可分析你的所有歌曲，无论是本地存储，还是来自Apple Music或Spotify的流媒体，并能识别单个乐句、主歌、副歌、drop等。所有分析都在本地运行，而非云端。"
               },
               {
                 "t": "p",
-                "x": "它不依赖文件名、文件夹或手动添加的标签，而是分析音频本身，依据乐器、质感、情绪和制作特征等属性查找声音。"
+                "x": "Magic Cue Points会自动识别曲目中的关键时刻并放置cue点。歌曲结构现在会以颜色区分显示在波形中。Live Edits和Track Slice可让你即时创作新的编排和混音，Pre-Triggering则可让你提前决定接下来播放哪个歌曲段落。"
               },
               {
                 "t": "p",
-                "x": "用户可以搜索与参考采样相似或互补的声音，也可以混合两个参考采样，找到兼具二者特征的素材。结果可按调性、BPM和乐器进一步筛选，然后直接拖入或复制到DAW中。"
+                "x": "Phrase Sync可对齐特定乐句，并围绕它们安排自动过渡的时机。Automix已基于TrackSense重建；Automix 2.0甚至能完全接管，挑选并混音下一批歌曲。"
               },
               {
                 "t": "p",
-                "x": "Sample是独立应用，而非DAW插件。它在本地分析音频，源文件始终保留在用户电脑上，并在新增声音时让已连接的文件夹保持同步。激活后可离线使用；激活和更新需要联网。"
-              },
-              {
-                "t": "p",
-                "x": "价格与上市：Sample面向macOS和Windows，一次性买断，无需订阅。$129的首发价持续至2026年12月1日；12月2日起涨至$179。购买享有14天退款保证。"
+                "x": "djay Pro 6支持macOS和Windows，提供功能受限的免费版，以及每月$6.99或每年$49.99的Pro订阅。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sample busca en tu biblioteca\nde sonidos en inglés sencillo",
-          "body": "Sample, app para Mac y Windows, busca en la biblioteca local con descripciones plain-English y similitud de audio.",
-          "mini_headline": "Búsqueda de samples plain-English",
+          "headline": "djay Pro 6 analiza las pistas\ncon AI en el dispositivo",
+          "body": "El TrackSense de djay Pro 6 divide las pistas en secciones con AI local para que los DJs las reordenen en vivo.",
+          "mini_headline": "djay Pro 6 TrackSense",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "20QVaKe26Ws"
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Sample es una aplicación de escritorio para Mac y Windows que permite a los productores buscar en sus bibliotecas de samples describiendo en inglés llano (plain-English) el sonido que buscan."
+                "x": "djay Pro 6 de Algoriddim añade una serie de nuevas funciones AI-powered. TrackSense analiza todas tus canciones, ya estén guardadas en local o se reproduzcan en streaming desde Apple Music o Spotify, y puede identificar frases musicales concretas, estrofas, estribillos, drops y más. Todo este análisis se ejecuta en local, no en la nube."
               },
               {
                 "t": "p",
-                "x": "En lugar de depender de nombres de archivo, carpetas o etiquetas añadidas a mano, analiza el audio y encuentra sonidos según cualidades como instrumento, textura, ambiente y carácter de producción."
+                "x": "Magic Cue Points identifica automáticamente los momentos clave de una pista y coloca los puntos de cue por ti. Las estructuras de las canciones ahora se muestran con códigos de color en la forma de onda. Live Edits y Track Slice permiten crear nuevos arreglos y remezclas sobre la marcha, y Pre-Triggering permite decidir de antemano qué sección de la canción viene después."
               },
               {
                 "t": "p",
-                "x": "Los usuarios pueden buscar sonidos similares o complementarios a un sample de referencia, o mezclar dos referencias para encontrar material que combine sus características. Los resultados se pueden afinar por tonalidad, BPM e instrumento y luego arrastrar o copiar directamente a un DAW."
+                "x": "Phrase Sync permite alinear frases musicales concretas y sincronizar transiciones automáticas en torno a ellas. Automix se ha reconstruido con TrackSense; Automix 2.0 puede incluso tomar el control por completo, eligiendo y mezclando la siguiente tanda de canciones."
               },
               {
                 "t": "p",
-                "x": "Sample es una aplicación independiente, no un plugin de DAW. Analiza el audio de forma local, de modo que los archivos originales permanecen en el equipo del usuario, y mantiene sincronizadas las carpetas conectadas a medida que se añaden sonidos nuevos. Tras la activación puede usarse sin conexión; la activación y las actualizaciones requieren conexión a internet."
+                "x": "djay Pro 6 está disponible para macOS y Windows en una versión gratuita y limitada y como suscripción Pro por $6.99 al mes o $49.99 al año."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "djay Pro 6\n온디바이스 AI로 곡 분석",
+          "body": "TrackSense는 온디바이스 AI로 곡을 나눠 DJs가 즉석 재배열하게 한다.",
+          "mini_headline": "djay Pro 6 TrackSense",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "Precio y disponibilidad: Sample está disponible para macOS y Windows como compra única, sin suscripción. El precio de lanzamiento de $129 se mantiene hasta el 1 de diciembre de 2026; el 2 de diciembre sube a $179. Las compras incluyen una garantía de devolución de 14 días."
+                "x": "Algoriddim의 djay Pro 6에 AI-powered(AI 기반) 새 기능이 대거 더해졌다. TrackSense는 로컬에 저장했든 Apple Music이나 Spotify에서 스트리밍하든 모든 곡을 분석해 개별 음악 프레이즈와 벌스, 코러스, 드롭 등을 식별한다. 이 분석은 모두 클라우드가 아닌 기기 안에서 이뤄진다."
+              },
+              {
+                "t": "p",
+                "x": "Magic Cue Points는 곡의 핵심 순간을 자동으로 찾아 큐 포인트를 찍어 준다. 이제 곡 구조가 파형에 색으로 구분돼 표시된다. Live Edits와 Track Slice로는 새 편곡과 리믹스를 즉석에서 만들 수 있고, Pre-Triggering으로는 다음에 이어질 곡 구간을 미리 정할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Phrase Sync는 특정 음악 프레이즈를 맞추고 그에 맞춰 자동 전환 시점을 잡아 준다. Automix는 TrackSense를 바탕으로 새로 만들어졌고, Automix 2.0은 다음 곡들을 고르고 믹싱하는 일까지 완전히 맡을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "djay Pro 6는 macOS와 Windows용으로 제공되며, 기능이 제한된 무료 버전과 월 $6.99 또는 연 $49.99의 Pro 구독으로 나뉜다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "djay Pro 6が\nオンデバイスAIで曲を解析",
+          "body": "TrackSenseはオンデバイスAIで曲を区間に分け、DJsがライブで再構成できる。",
+          "mini_headline": "djay Pro 6 TrackSense",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+              },
+              {
+                "t": "p",
+                "x": "Algoriddimのdjay Pro 6には、AI-powered(AI活用)の新機能が多数加わった。TrackSenseはローカルに保存した曲もApple MusicやSpotifyからストリーミングする曲もすべて分析し、個々の音楽フレーズやヴァース、コーラス、ドロップなどを識別できる。この分析はすべてクラウドではなく端末上で行われる。"
+              },
+              {
+                "t": "p",
+                "x": "Magic Cue Pointsは曲の重要な瞬間を自動で見つけ、キューポイントを置いてくれる。曲の構成は波形上に色分けして表示されるようになった。Live EditsとTrack Sliceを使えば新しいアレンジやリミックスをその場で作れ、Pre-Triggeringでは次にどの曲セクションへ進むかを前もって決められる。"
+              },
+              {
+                "t": "p",
+                "x": "Phrase Syncは特定の音楽フレーズをそろえ、それに合わせて自動トランジションのタイミングを取る。AutomixはTrackSenseを用いて作り直され、Automix 2.0は次の曲群の選曲とミックスまで完全に任せられる。"
+              },
+              {
+                "t": "p",
+                "x": "djay Pro 6はmacOSとWindows向けに提供され、機能制限付きの無料版と、月額$6.99または年額$49.99のPro サブスクリプションがある。"
               }
             ]
           }
@@ -1391,15 +1291,15 @@
       }
     },
     {
-      "id": "arthur-hnatek-rave-drums",
+      "id": "taylor-swift-ai-guardrails",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "드러머, 수년 치 연주로\nAI를 학습시키다",
-      "body": "Hnatek은 자기 드럼 녹음으로 RAVE-based AI 모델을 학습시켰다.",
-      "mini_headline": "드러머, 자기 연주로 AI 학습",
+      "headline": "Taylor Swift\nAI 음악 안전장치 촉구",
+      "body": "Taylor Swift가 Julia Roberts와 만나 AI 안전장치를 요구했다.",
+      "mini_headline": "Swift, AI 안전장치 요구",
       "tool": "Music",
-      "source": "MusicRadar",
-      "url": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai",
+      "source": "Billboard",
+      "url": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -1407,233 +1307,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-            "cap": "(이미지 출처: Nadine Nutzi)"
+            "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
           },
           {
             "t": "p",
-            "x": "Arthur Hnatek은 새 Undertow EP를 프로듀싱하지 않았다. 연주했다. 스위스 재즈 드러머인 그는 Tigran Hamasyan, Erik Truffaz, Shai Maestro와 투어를 다녔다. 요즘은 Torso Electronics S4와 Cycle Instruments Tetrachords 시퀀서 같은 하드웨어 신시사이저와 샘플러를 드럼 키트에 엮은 라이브 세트를 연주한다."
-          },
-          {
-            "t": "video",
-            "yt": "SsHklnxb8sU"
+            "x": "Taylor Swift가 배우 Julia Roberts가 진행한 The Hollywood Reporter의 이례적인 커버 인터뷰에서 AI 음악을 향한 우려를 내비치며 이 기술이 \"이상하다\"고 했다."
           },
           {
             "t": "p",
-            "x": "10월 30일 Hessle Audio에서 나온 Undertow를 만들려고 그는 New York의 The Bunker와 Berlin의 한 스튜디오에서 드럼 연주를 몇 시간 분량 녹음했고, 그 세션을 라이브 세트 장비에 통과시켰다. Sunder는 처음부터 끝까지 S4를 거친 드럼이고, Ableton 세션 트랙은 다섯 개뿐이다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-            "cap": "(이미지 출처: Nadine Nutzi)"
+            "x": "Swift는 \"내 음악이 AI나 다른 사람에 의해 다른 용도로 쓰이지 않도록 필요한 일은 무엇이든 하겠다\"고 말했다. 이어 \"내 결혼식의 가짜 사진이든 내 음악을 프롬프트로 만든 이상한 노래든, 모두 이상하다. 인간의 경험이 언제나 이길 것이라고 생각하지만, 그래도 안전장치와 관문 관리는 필요하다\"고 했다."
           },
           {
             "t": "p",
-            "x": "Hnatek은 같은 드럼 녹음으로 직접 만든 RAVE-based AI 모델도 실험했다. ACIDS-IRCAM이 처음 쓴 RAVE Audio Models가 바탕이다. 모델에는 이번 세션의 드럼 녹음 전부에 앞선 수년 치 녹음까지 들어갔다."
-          },
-          {
-            "t": "p",
-            "x": "“사실 Beethoven 교향곡을 넣을 수도 있고, 그러면 모델은 그 소리를 재현하려고 하죠. 하지만 자기가 아는 것, 그러니까 오직 제 드럼 연주만 가지고 하니까 정말 이상한 비트를 만들기 시작해요”라고 Hnatek은 말한다. 그렇게 나온 오디오 조각은 Sunder에 들어가 글리치와 지터를 한 겹 더 입혔다."
+            "x": "Swift 자신도 AI 딥페이크 피해를 겪었고 자기 목소리와 초상에 대한 상표를 출원했다. 그의 레이블 Universal Music Group은 Suno와 저작권 소송을 벌이면서도 Spotify, Udio, KLAY, ElevenLabs와 AI 라이선스 계약을 맺어 아티스트마다 참여 여부를 정하게 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A drummer trains AI on\nyears of his own playing",
-          "body": "Swiss drummer Arthur Hnatek trained a RAVE-based AI model on years of his own drum recordings for his Undertow EP.",
-          "mini_headline": "Drummer trains AI on own kit",
+          "headline": "Taylor Swift calls for\nguardrails on AI music",
+          "body": "Speaking with Julia Roberts, Taylor Swift said AI music and deepfakes need guardrails and vowed to protect her music.",
+          "mini_headline": "Swift wants AI guardrails",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-                "cap": "(Image credit: Nadine Nutzi)"
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Arthur Hnatek didn’t produce his new Undertow EP. He performed it. The Swiss jazz drummer, who toured with Tigran Hamasyan, Erik Truffaz and Shai Maestro, now plays a live set combining hardware synthesizers and samplers with his drum kit, including the Torso Electronics S4 and the Cycle Instruments Tetrachords sequencer."
-              },
-              {
-                "t": "video",
-                "yt": "SsHklnxb8sU"
+                "x": "Taylor Swift has voiced apprehension about AI music, calling the technology \"weird\" in a rare cover interview with The Hollywood Reporter, conducted by actress Julia Roberts."
               },
               {
                 "t": "p",
-                "x": "For Undertow, released on Hessle Audio on October 30, he recorded hours of drumming at The Bunker in New York and a studio in Berlin, then ran the sessions through the machines from his live set. On Sunder, the whole recording is drums run through the S4, in just five tracks in his Ableton session."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-                "cap": "(Image credit: Nadine Nutzi)"
+                "x": "\"I'll do whatever I need to protect my music from being repurposed by AI or by other people,\" said Swift. \"Whether it's a fake picture of my wedding or a strange song prompted by my music, it's all weird. I think the human experience will always prevail, but we still need guardrails and gatekeeping.\""
               },
               {
                 "t": "p",
-                "x": "Hnatek also experimented with an AI model he developed using the same drum recordings, based on the RAVE Audio Models first used by ACIDS-IRCAM. He fed the model all the drum recordings from these sessions, and more from years prior."
-              },
-              {
-                "t": "p",
-                "x": "“You could actually put a Beethoven symphony through it, and then it's gonna try to recreate those sounds. But using what it knows, and what it knows is only my drumming, it starts to make really odd beats,” Hnatek says. These pieces of audio made their way into Sunder to add an extra layer of glitch and jitter."
+                "x": "Swift herself has been a victim of AI deepfakes and has filed trademark applications for her voice and likeness. Her label, Universal Music Group, is in copyright litigation against Suno, while doing AI licensing deals with Spotify, Udio, KLAY and ElevenLabs that let each artist decide whether to opt in."
               }
             ]
           }
         },
         "ko": {
-          "headline": "드러머, 수년 치 연주로\nAI를 학습시키다",
-          "body": "Hnatek은 자기 드럼 녹음으로 RAVE-based AI 모델을 학습시켰다.",
-          "mini_headline": "드러머, 자기 연주로 AI 학습",
+          "headline": "Taylor Swift\nAI 음악 안전장치 촉구",
+          "body": "Taylor Swift가 Julia Roberts와 만나 AI 안전장치를 요구했다.",
+          "mini_headline": "Swift, AI 안전장치 요구",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-                "cap": "(이미지 출처: Nadine Nutzi)"
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Arthur Hnatek은 새 Undertow EP를 프로듀싱하지 않았다. 연주했다. 스위스 재즈 드러머인 그는 Tigran Hamasyan, Erik Truffaz, Shai Maestro와 투어를 다녔다. 요즘은 Torso Electronics S4와 Cycle Instruments Tetrachords 시퀀서 같은 하드웨어 신시사이저와 샘플러를 드럼 키트에 엮은 라이브 세트를 연주한다."
-              },
-              {
-                "t": "video",
-                "yt": "SsHklnxb8sU"
+                "x": "Taylor Swift가 배우 Julia Roberts가 진행한 The Hollywood Reporter의 이례적인 커버 인터뷰에서 AI 음악을 향한 우려를 내비치며 이 기술이 \"이상하다\"고 했다."
               },
               {
                 "t": "p",
-                "x": "10월 30일 Hessle Audio에서 나온 Undertow를 만들려고 그는 New York의 The Bunker와 Berlin의 한 스튜디오에서 드럼 연주를 몇 시간 분량 녹음했고, 그 세션을 라이브 세트 장비에 통과시켰다. Sunder는 처음부터 끝까지 S4를 거친 드럼이고, Ableton 세션 트랙은 다섯 개뿐이다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-                "cap": "(이미지 출처: Nadine Nutzi)"
+                "x": "Swift는 \"내 음악이 AI나 다른 사람에 의해 다른 용도로 쓰이지 않도록 필요한 일은 무엇이든 하겠다\"고 말했다. 이어 \"내 결혼식의 가짜 사진이든 내 음악을 프롬프트로 만든 이상한 노래든, 모두 이상하다. 인간의 경험이 언제나 이길 것이라고 생각하지만, 그래도 안전장치와 관문 관리는 필요하다\"고 했다."
               },
               {
                 "t": "p",
-                "x": "Hnatek은 같은 드럼 녹음으로 직접 만든 RAVE-based AI 모델도 실험했다. ACIDS-IRCAM이 처음 쓴 RAVE Audio Models가 바탕이다. 모델에는 이번 세션의 드럼 녹음 전부에 앞선 수년 치 녹음까지 들어갔다."
-              },
-              {
-                "t": "p",
-                "x": "“사실 Beethoven 교향곡을 넣을 수도 있고, 그러면 모델은 그 소리를 재현하려고 하죠. 하지만 자기가 아는 것, 그러니까 오직 제 드럼 연주만 가지고 하니까 정말 이상한 비트를 만들기 시작해요”라고 Hnatek은 말한다. 그렇게 나온 오디오 조각은 Sunder에 들어가 글리치와 지터를 한 겹 더 입혔다."
+                "x": "Swift 자신도 AI 딥페이크 피해를 겪었고 자기 목소리와 초상에 대한 상표를 출원했다. 그의 레이블 Universal Music Group은 Suno와 저작권 소송을 벌이면서도 Spotify, Udio, KLAY, ElevenLabs와 AI 라이선스 계약을 맺어 아티스트마다 참여 여부를 정하게 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ドラマーが長年の演奏で\nAIを訓練",
-          "body": "Hnatekは自身の長年のドラム録音でRAVE-basedのAIモデルを訓練した。",
-          "mini_headline": "ドラマーが自分の演奏でAIを訓練",
+          "headline": "Taylor Swift、\nAI音楽に歯止め求める",
+          "body": "Taylor SwiftがJulia Robertsとの対談でAIへの歯止めを求めた。",
+          "mini_headline": "SwiftがAIの歯止め求める",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-                "cap": "(画像クレジット: Nadine Nutzi)"
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Arthur Hnatekは新作Undertow EPをプロデュースしたのではない。演奏したのだ。Tigran Hamasyan、Erik Truffaz、Shai Maestroとツアーを回ってきたこのスイスのジャズドラマーは現在、Torso Electronics S4やCycle Instruments Tetrachordsシーケンサーを含むハードウェアのシンセサイザーとサンプラーをドラムキットと組み合わせたライブセットを演奏している。"
-              },
-              {
-                "t": "video",
-                "yt": "SsHklnxb8sU"
+                "x": "Taylor Swiftは、俳優Julia Robertsが聞き手を務めたThe Hollywood Reporterの異例のカバーインタビューで、AI音楽への懸念を示し、この技術を「奇妙」と表現した。"
               },
               {
                 "t": "p",
-                "x": "10月30日にHessle AudioからリリースされたUndertowのため、彼はNew YorkのThe BunkerとBerlinのスタジオで何時間ものドラム演奏を録音し、そのセッションをライブセットの機材に通した。Sunderでは録音全体がS4を通したドラムで、Abletonセッションのトラックはわずか五つだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-                "cap": "(画像クレジット: Nadine Nutzi)"
+                "x": "「私の音楽がAIや他人によって転用されないよう、必要なことは何でもする」とSwiftは語った。「私の結婚式の偽の写真であれ、私の音楽をプロンプトにした奇妙な曲であれ、すべて奇妙だ。人間の経験は常に勝つと思うが、それでもガードレールとゲートキーピングは必要だ」"
               },
               {
                 "t": "p",
-                "x": "Hnatekは同じドラム録音を使って自ら開発したRAVE-basedのAIモデルでも実験した。ACIDS-IRCAMが最初に用いたRAVE Audio Modelsをベースにしたものだ。彼はこれらのセッションのドラム録音すべてと、それ以前の何年分もの録音をモデルに読み込ませた。"
-              },
-              {
-                "t": "p",
-                "x": "「実はBeethovenの交響曲を通すこともできて、そうするとモデルはその音を再現しようとする。でも自分が知っていること、つまり僕のドラム演奏だけを使うから、本当に奇妙なビートを作り始めるんだ」とHnatekは言う。こうした音の断片がSunderに取り込まれ、グリッチとジッターの層をさらに一枚加えている。"
+                "x": "Swift自身もAIディープフェイクの被害を受けており、自身の声と肖像について商標出願を行っている。所属レーベルのUniversal Music GroupはSunoと著作権訴訟を争う一方、Spotify、Udio、KLAY、ElevenLabsとAIライセンス契約を結び、各アーティストが参加するかどうかを決められるようにしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "鼓手用自己多年演奏\n训练AI",
-          "body": "瑞士鼓手Arthur Hnatek用多年鼓录音训练了RAVE-based AI模型。",
-          "mini_headline": "鼓手用自己的鼓声训练AI",
+          "headline": "Taylor Swift\n呼吁为AI音乐设护栏",
+          "body": "Taylor Swift对话Julia Roberts时表示，AI音乐与深度伪造需要护栏。",
+          "mini_headline": "Swift呼吁AI护栏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-                "cap": "（图片来源：Nadine Nutzi）"
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Arthur Hnatek的新作Undertow EP不是制作出来的，而是演奏出来的。这位曾与Tigran Hamasyan、Erik Truffaz和Shai Maestro巡演的瑞士爵士鼓手，如今的现场演出把硬件合成器、采样器与鼓组结合在一起，其中包括Torso Electronics S4和Cycle Instruments Tetrachords音序器。"
-              },
-              {
-                "t": "video",
-                "yt": "SsHklnxb8sU"
+                "x": "Taylor Swift在由演员Julia Roberts主持的The Hollywood Reporter罕见封面访谈中，表达了对AI音乐的担忧，称这项技术“怪异”。"
               },
               {
                 "t": "p",
-                "x": "为制作10月30日由Hessle Audio发行的Undertow，他在New York的The Bunker和Berlin的一间录音室录下数小时的鼓声，再把这些素材送入现场演出用的设备。在Sunder中，整段录音都是经过S4处理的鼓声，他的Ableton工程里只有五条音轨。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-                "cap": "（图片来源：Nadine Nutzi）"
+                "x": "“我会尽一切努力，保护我的音乐不被AI或他人挪作他用，”Swift说，“无论是我婚礼的假照片，还是用我的音乐作提示生成的奇怪歌曲，都很怪异。我认为人类的体验终将胜出，但我们仍然需要护栏和把关。”"
               },
               {
                 "t": "p",
-                "x": "Hnatek还用同一批鼓录音自行开发了一个RAVE-based AI模型进行实验，该模型基于ACIDS-IRCAM最早使用的RAVE Audio Models。他把这些录音中的全部鼓声以及此前多年的录音都输入了模型。"
-              },
-              {
-                "t": "p",
-                "x": "“你其实可以把一首Beethoven交响曲放进去，它会尝试重现那些声音。但它只能用自己知道的东西，而它知道的只有我的鼓声，于是就开始做出非常古怪的节拍。”Hnatek说。这些音频片段被放进了Sunder，为作品额外增添了一层故障感和抖动感。"
+                "x": "Swift本人曾是AI深度伪造的受害者，并已为自己的声音和肖像提交商标申请。她的唱片公司Universal Music Group正与Suno进行版权诉讼，同时与Spotify、Udio、KLAY和ElevenLabs达成AI授权协议，由每位艺人自行决定是否加入。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un baterista entrena AI con\naños de su propio toque",
-          "body": "El baterista suizo Arthur Hnatek entrenó un modelo de AI RAVE-based con años de sus grabaciones para su EP Undertow.",
-          "mini_headline": "Un baterista entrena AI con su batería",
+          "headline": "Taylor Swift pide límites\npara la música hecha con AI",
+          "body": "En charla con Julia Roberts, Taylor Swift pidió límites a la música con AI y a los deepfakes.",
+          "mini_headline": "Swift pide límites a la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-                "cap": "(Crédito de imagen: Nadine Nutzi)"
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Arthur Hnatek no produjo su nuevo Undertow EP. Lo interpretó. El baterista de jazz suizo, que ha girado con Tigran Hamasyan, Erik Truffaz y Shai Maestro, toca ahora un set en vivo que combina sintetizadores y samplers de hardware con su batería, entre ellos el Torso Electronics S4 y el secuenciador Cycle Instruments Tetrachords."
-              },
-              {
-                "t": "video",
-                "yt": "SsHklnxb8sU"
+                "x": "Taylor Swift ha expresado su inquietud ante la música hecha con AI y ha calificado la tecnología de \"rara\" en una inusual entrevista de portada con The Hollywood Reporter, realizada por la actriz Julia Roberts."
               },
               {
                 "t": "p",
-                "x": "Para Undertow, publicado en Hessle Audio el 30 de octubre, grabó horas de batería en The Bunker, en New York, y en un estudio de Berlin, y luego pasó esas sesiones por las máquinas de su set en vivo. En Sunder, toda la grabación es batería procesada por el S4, en apenas cinco pistas de su sesión de Ableton."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-                "cap": "(Crédito de imagen: Nadine Nutzi)"
+                "x": "\"Haré lo que sea necesario para evitar que la AI u otras personas reutilicen mi música\", dijo Swift. \"Ya sea una foto falsa de mi boda o una canción extraña generada a partir de mi música, todo es raro. Creo que la experiencia humana siempre prevalecerá, pero aun así necesitamos límites y filtros\"."
               },
               {
                 "t": "p",
-                "x": "Hnatek también experimentó con un modelo de AI RAVE-based que desarrolló con esas mismas grabaciones de batería, basado en los RAVE Audio Models que usó por primera vez ACIDS-IRCAM. Alimentó el modelo con todas las grabaciones de batería de estas sesiones y con otras de años anteriores."
-              },
-              {
-                "t": "p",
-                "x": "«De hecho, podrías pasar por él una sinfonía de Beethoven y va a intentar recrear esos sonidos. Pero usando lo que sabe, y lo único que sabe es mi forma de tocar la batería, empieza a hacer ritmos realmente extraños», dice Hnatek. Esos fragmentos de audio acabaron en Sunder para añadir una capa extra de glitch y jitter."
+                "x": "La propia Swift ha sido víctima de deepfakes de AI y ha solicitado el registro de marca de su voz y su imagen. Su sello, Universal Music Group, mantiene un litigio por derechos de autor contra Suno, mientras cierra acuerdos de licencias de AI con Spotify, Udio, KLAY y ElevenLabs que permiten a cada artista decidir si participa."
               }
             ]
           }
@@ -1641,161 +1457,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "드러머, 수년간의 연주로\nAI를 학습시키다",
-          "body": "Hnatek은 자기 드럼 녹음으로 RAVE-based AI 모델을 학습시켰다.",
-          "mini_headline": "드러머, 자기 연주로 AI 학습",
+          "headline": "Taylor Swift\nAI 음악 안전장치 촉구",
+          "body": "Taylor Swift가 Julia Roberts와 만나 AI 안전장치를 촉구했다.",
+          "mini_headline": "Swift, AI 안전장치 요구",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-                "cap": "(이미지 출처: Nadine Nutzi)"
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Arthur Hnatek은 새 Undertow EP를 프로듀싱하지 않았다. 연주했다. Tigran Hamasyan, Erik Truffaz, Shai Maestro와 투어를 다닌 이 스위스 재즈 드러머는 이제 Torso Electronics S4와 Cycle Instruments Tetrachords 시퀀서를 비롯한 하드웨어 신시사이저와 샘플러를 드럼 키트와 엮은 라이브 세트를 연주한다."
-              },
-              {
-                "t": "video",
-                "yt": "SsHklnxb8sU"
+                "x": "Taylor Swift가 배우 Julia Roberts가 진행한 The Hollywood Reporter의 이례적인 커버 인터뷰에서 AI 음악에 대한 우려를 드러내며 이 기술을 \"이상하다\"고 표현했다."
               },
               {
                 "t": "p",
-                "x": "10월 30일 Hessle Audio에서 나온 Undertow를 위해 그는 New York의 The Bunker와 Berlin의 한 스튜디오에서 몇 시간 분량의 드럼 연주를 녹음한 뒤, 그 세션을 라이브 세트의 기계들에 통과시켰다. Sunder는 녹음 전체가 S4를 거친 드럼이며, Ableton 세션의 트랙은 다섯 개뿐이다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-                "cap": "(이미지 출처: Nadine Nutzi)"
+                "x": "Swift는 \"내 음악이 AI나 다른 사람에 의해 다른 용도로 쓰이지 않도록 필요한 일은 무엇이든 하겠다\"고 말했다. 이어 \"내 결혼식의 가짜 사진이든 내 음악을 프롬프트로 만든 이상한 노래든, 모두 이상하다. 인간의 경험이 언제나 이길 것이라고 생각하지만, 그래도 안전장치와 관문 관리는 필요하다\"고 했다."
               },
               {
                 "t": "p",
-                "x": "Hnatek은 같은 드럼 녹음으로 직접 개발한 RAVE-based AI 모델로도 실험했다. 이 모델은 ACIDS-IRCAM이 처음 사용한 RAVE Audio Models를 바탕으로 한다. 그는 이번 세션의 드럼 녹음 전부와 그 이전 수년간의 녹음까지 모델에 넣었다."
-              },
-              {
-                "t": "p",
-                "x": "“사실 Beethoven 교향곡을 넣을 수도 있고, 그러면 모델은 그 소리를 재현하려고 하죠. 하지만 자기가 아는 것, 그러니까 오직 제 드럼 연주만 가지고 하니까 정말 이상한 비트를 만들기 시작해요”라고 Hnatek은 말한다. 이렇게 나온 오디오 조각들은 Sunder에 들어가 글리치와 지터를 한 겹 더했다."
+                "x": "Swift 자신도 AI 딥페이크의 피해자였으며, 자신의 목소리와 초상에 대한 상표 출원을 냈다. 그의 레이블 Universal Music Group은 Suno와 저작권 소송을 벌이는 한편, Spotify, Udio, KLAY, ElevenLabs와 AI 라이선스 계약을 맺고 아티스트마다 참여 여부를 정하도록 하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ドラマーが長年の演奏で\nAIを訓練",
-          "body": "Hnatekは自身の長年のドラム録音でRAVE-basedのAIモデルを訓練した。",
-          "mini_headline": "ドラマーが自分の演奏でAIを訓練",
+          "headline": "Taylor Swift、\nAI音楽に歯止め求める",
+          "body": "Taylor SwiftがJulia Robertsとの対談でAIへの歯止めを求めた。",
+          "mini_headline": "SwiftがAIの歯止め求める",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-                "cap": "(画像クレジット: Nadine Nutzi)"
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Arthur Hnatekは新作Undertow EPをプロデュースしたのではない。演奏したのだ。Tigran Hamasyan、Erik Truffaz、Shai Maestroとツアーを回ってきたこのスイスのジャズドラマーは現在、Torso Electronics S4やCycle Instruments Tetrachordsシーケンサーを含むハードウェアのシンセサイザーとサンプラーをドラムキットと組み合わせたライブセットを演奏している。"
-              },
-              {
-                "t": "video",
-                "yt": "SsHklnxb8sU"
+                "x": "Taylor Swiftは、俳優Julia Robertsが聞き手を務めたThe Hollywood Reporterの異例のカバーインタビューで、AI音楽への懸念を示し、この技術を「奇妙」と表現した。"
               },
               {
                 "t": "p",
-                "x": "10月30日にHessle AudioからリリースされたUndertowのため、彼はNew YorkのThe BunkerとBerlinのスタジオで何時間ものドラム演奏を録音し、そのセッションをライブセットの機材に通した。Sunderでは録音全体がS4を通したドラムで、Abletonセッションのトラックはわずか五つだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-                "cap": "(画像クレジット: Nadine Nutzi)"
+                "x": "「私の音楽がAIや他人によって転用されないよう、必要なことは何でもする」とSwiftは語った。「私の結婚式の偽の写真であれ、私の音楽をプロンプトにした奇妙な曲であれ、すべて奇妙だ。人間の経験は常に勝つと思うが、それでもガードレールとゲートキーピングは必要だ」"
               },
               {
                 "t": "p",
-                "x": "Hnatekは同じドラム録音を使って自ら開発したRAVE-basedのAIモデルでも実験した。ACIDS-IRCAMが最初に用いたRAVE Audio Modelsをベースにしたものだ。彼はこれらのセッションのドラム録音すべてと、それ以前の何年分もの録音をモデルに読み込ませた。"
-              },
-              {
-                "t": "p",
-                "x": "「実はBeethovenの交響曲を通すこともできて、そうするとモデルはその音を再現しようとする。でも自分が知っていること、つまり僕のドラム演奏だけを使うから、本当に奇妙なビートを作り始めるんだ」とHnatekは言う。こうした音の断片がSunderに取り込まれ、グリッチとジッターの層をさらに一枚加えている。"
+                "x": "Swift自身もAIディープフェイクの被害を受けており、自身の声と肖像について商標出願を行っている。所属レーベルのUniversal Music GroupはSunoと著作権訴訟を争う一方、Spotify、Udio、KLAY、ElevenLabsとAIライセンス契約を結び、各アーティストが参加するかどうかを決められるようにしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "鼓手用自己多年演奏\n训练AI",
-          "body": "瑞士鼓手Arthur Hnatek用多年鼓录音训练了RAVE-based AI模型。",
-          "mini_headline": "鼓手用自己的鼓声训练AI",
+          "headline": "Taylor Swift\n呼吁为AI音乐设护栏",
+          "body": "Taylor Swift对话Julia Roberts时表示，AI音乐与深度伪造需要护栏。",
+          "mini_headline": "Swift呼吁AI护栏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-                "cap": "（图片来源：Nadine Nutzi）"
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Arthur Hnatek的新作Undertow EP不是制作出来的，而是演奏出来的。这位曾与Tigran Hamasyan、Erik Truffaz和Shai Maestro巡演的瑞士爵士鼓手，如今的现场演出把硬件合成器、采样器与鼓组结合在一起，其中包括Torso Electronics S4和Cycle Instruments Tetrachords音序器。"
-              },
-              {
-                "t": "video",
-                "yt": "SsHklnxb8sU"
+                "x": "Taylor Swift在由演员Julia Roberts主持的The Hollywood Reporter罕见封面访谈中，表达了对AI音乐的担忧，称这项技术“怪异”。"
               },
               {
                 "t": "p",
-                "x": "为制作10月30日由Hessle Audio发行的Undertow，他在New York的The Bunker和Berlin的一间录音室录下数小时的鼓声，再把这些素材送入现场演出用的设备。在Sunder中，整段录音都是经过S4处理的鼓声，他的Ableton工程里只有五条音轨。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-                "cap": "（图片来源：Nadine Nutzi）"
+                "x": "“我会尽一切努力，保护我的音乐不被AI或他人挪作他用，”Swift说，“无论是我婚礼的假照片，还是用我的音乐作提示生成的奇怪歌曲，都很怪异。我认为人类的体验终将胜出，但我们仍然需要护栏和把关。”"
               },
               {
                 "t": "p",
-                "x": "Hnatek还用同一批鼓录音自行开发了一个RAVE-based AI模型进行实验，该模型基于ACIDS-IRCAM最早使用的RAVE Audio Models。他把这些录音中的全部鼓声以及此前多年的录音都输入了模型。"
-              },
-              {
-                "t": "p",
-                "x": "“你其实可以把一首Beethoven交响曲放进去，它会尝试重现那些声音。但它只能用自己知道的东西，而它知道的只有我的鼓声，于是就开始做出非常古怪的节拍。”Hnatek说。这些音频片段被放进了Sunder，为作品额外增添了一层故障感和抖动感。"
+                "x": "Swift本人曾是AI深度伪造的受害者，并已为自己的声音和肖像提交商标申请。她的唱片公司Universal Music Group正与Suno进行版权诉讼，同时与Spotify、Udio、KLAY和ElevenLabs达成AI授权协议，由每位艺人自行决定是否加入。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un baterista entrena AI con\naños de su propio toque",
-          "body": "El baterista suizo Arthur Hnatek entrenó un modelo de AI RAVE-based con años de sus grabaciones para su EP Undertow.",
-          "mini_headline": "Un baterista entrena AI con su batería",
+          "headline": "Taylor Swift pide límites\npara la música hecha con AI",
+          "body": "En charla con Julia Roberts, Taylor Swift pidió límites a la música con AI y a los deepfakes.",
+          "mini_headline": "Swift pide límites a la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/CrAw7QNNCv3nzccyXYp4hn.jpg",
-                "cap": "(Crédito de imagen: Nadine Nutzi)"
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "Arthur Hnatek no produjo su nuevo Undertow EP. Lo interpretó. El baterista de jazz suizo, que ha girado con Tigran Hamasyan, Erik Truffaz y Shai Maestro, toca ahora un set en vivo que combina sintetizadores y samplers de hardware con su batería, entre ellos el Torso Electronics S4 y el secuenciador Cycle Instruments Tetrachords."
-              },
-              {
-                "t": "video",
-                "yt": "SsHklnxb8sU"
+                "x": "Taylor Swift ha expresado su inquietud ante la música hecha con AI y ha calificado la tecnología de \"rara\" en una inusual entrevista de portada con The Hollywood Reporter, realizada por la actriz Julia Roberts."
               },
               {
                 "t": "p",
-                "x": "Para Undertow, publicado en Hessle Audio el 30 de octubre, grabó horas de batería en The Bunker, en New York, y en un estudio de Berlin, y luego pasó esas sesiones por las máquinas de su set en vivo. En Sunder, toda la grabación es batería procesada por el S4, en apenas cinco pistas de su sesión de Ableton."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/y27x6k9aq9CeCVRqXuKeY6.jpg",
-                "cap": "(Crédito de imagen: Nadine Nutzi)"
+                "x": "\"Haré lo que sea necesario para evitar que la AI u otras personas reutilicen mi música\", dijo Swift. \"Ya sea una foto falsa de mi boda o una canción extraña generada a partir de mi música, todo es raro. Creo que la experiencia humana siempre prevalecerá, pero aun así necesitamos límites y filtros\"."
               },
               {
                 "t": "p",
-                "x": "Hnatek también experimentó con un modelo de AI RAVE-based que desarrolló con esas mismas grabaciones de batería, basado en los RAVE Audio Models que usó por primera vez ACIDS-IRCAM. Alimentó el modelo con todas las grabaciones de batería de estas sesiones y con otras de años anteriores."
-              },
-              {
-                "t": "p",
-                "x": "«De hecho, podrías pasar por él una sinfonía de Beethoven y va a intentar recrear esos sonidos. Pero usando lo que sabe, y lo único que sabe es mi forma de tocar la batería, empieza a hacer ritmos realmente extraños», dice Hnatek. Esos fragmentos de audio acabaron en Sunder para añadir una capa extra de glitch y jitter."
+                "x": "La propia Swift ha sido víctima de deepfakes de AI y ha solicitado el registro de marca de su voz y su imagen. Su sello, Universal Music Group, mantiene un litigio por derechos de autor contra Suno, mientras cierra acuerdos de licencias de AI con Spotify, Udio, KLAY y ElevenLabs que permiten a cada artista decidir si participa."
               }
             ]
           }

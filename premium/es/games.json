@@ -13880,6 +13880,176 @@
           "x": "La cancelación supone un quebradero de cabeza para los desarrolladores, muchos de los cuales ven crecer mucho sus listas de deseos durante el evento. Valve no puede decir cuándo volverá Steam Next Fest, ni si volverá; su único comentario sobre el futuro es que habrá una actualización a principios de 2027."
         }
       ]
+    },
+    "games/overseeker-ai-voice-face": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226725.png"
+        },
+        {
+          "t": "video",
+          "yt": "Fx833cu8vgQ"
+        },
+        {
+          "t": "p",
+          "x": "Hytacka, antiguo integrante de FromSoftware y conocido como desarrollador del ARPG \"Rise of Rebellion～地罰上らば竜の降る～\", publicó el primer video sobre la creación de su nuevo juego, \"OVERSEEKER\". Hytacka, que compagina la producción con trabajos ajenos al desarrollo de juegos, explicó cómo compensa sus recursos limitados con IA y técnicas de captura sencillas."
+        },
+        {
+          "t": "p",
+          "x": "Para la animación facial adoptó un método que usa Live Link Face de Unreal Engine. Los movimientos de su propio rostro, grabados con la cámara frontal de un smartphone, pueden aplicarse directamente a un personaje en Unreal Engine, algo que describió como de \"barrera de entrada bajísima\"."
+        },
+        {
+          "t": "p",
+          "x": "Para las voces utiliza ElevenLabs, un servicio de generación de voz con IA. El gran cambio de la actualización de V2 a V3 fue la introducción de las llamadas \"etiquetas de emoción\", que permiten insertar en el texto indicaciones entre paréntesis para especificar la interpretación con detalle. En cambio, desde V3 a menudo sonaba como si un personaje completamente distinto hablara de una frase a la siguiente, y en ocasiones volvió a V2 para priorizar la coherencia."
+        },
+        {
+          "t": "p",
+          "x": "El juego se está produciendo con voces en inglés, y según explicó, implementar las voces en japonés hacia el final del desarrollo es la forma de aprovechar al máximo los beneficios de la IA."
+        },
+        {
+          "t": "p",
+          "x": "Al menos en el caso de Hytacka, la IA parece ser menos un salvador que una herramienta fiable cuyo uso hay que seguir puliendo por cuenta propia."
+        }
+      ]
+    },
+    "games/subnautica2-ai-ad-pulled": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Subnautica 2 acaba de recibir en Early Access su esperada actualización 2.0, Tar Trek, un lanzamiento empañado por la IA generativa. La gen AI no se usó en la actualización en sí, sino en un anuncio de Tar Trek: la parte del logotipo que decía \"update\" era generada por IA (AI-generated), lo que provocó críticas de los fans."
+        },
+        {
+          "t": "p",
+          "x": "El desarrollador Unknown Worlds Entertainment reemplazó el anuncio y escribió en Twitter: \"Una versión anterior de esta publicación incluía una imagen que no sabíamos que estaba modificada con IA (AI-modified). Confirmamos que se usó IA para añadir la palabra 'update'. Hemos reemplazado la imagen. Tomaremos medidas estrictas para asegurarnos de que esto no vuelva a ocurrir\"."
+        },
+        {
+          "t": "p",
+          "x": "Pese al giro \"AI first\" de su empresa matriz, Krafton, los desarrolladores de Subnautica 2 habían asegurado a los fans que nunca usarían IA generativa: \"Es una tecnología interesante, pero no es algo que estemos usando\"."
+        },
+        {
+          "t": "p",
+          "x": "Tar Trek introduce la región Tar Delta con nuevos biomas, criaturas y recursos, además del FROG Chassis."
+        }
+      ]
+    },
+    "games/lumine2-cyberpunk-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Un equipo de investigación con Weihao Tan, de la Universidad Tecnológica de Nanyang (Singapur), como primer autor presentó el 2 de diciembre el agente de uso general \"Lumine 2\". Puede jugar de forma autónoma y, según el equipo, es capaz de completar \"Cyberpunk 2077\" en menos de 24 horas."
+        },
+        {
+          "t": "p",
+          "x": "Lumine 2 se presenta como \"el primer agente de uso general capaz de completar juegos AAA de larga duración\". Está publicado como modelo abierto en Hugging Face y, al basarse en el modelo ligero \"Qwen3.5-9B\" de Alibaba, puede ejecutarse a la vez en la misma máquina que juega con una \"GeForce RTX 5090\"."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-001-1080x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Observa en tiempo real la imagen del juego en pantalla, conserva un historial de fotogramas de hasta 24 segundos y emite acciones de teclado y ratón a 30Hz agrupadas en intervalos de 200 milisegundos. Para el entrenamiento se usaron más de 10.000 horas de datos en total, y 8788 horas acumuladas de 134 títulos se publicaron como el conjunto de datos abierto \"Lumine2-data\"."
+        },
+        {
+          "t": "p",
+          "x": "En una prueba con 35 títulos en total, incluido DLC (14 de ellos no vistos en el entrenamiento), llegó al \"final del Diablo\" de \"Cyberpunk 2077\", ya entrenado, en unas 23 horas y 40 minutos. Es más rápido que el promedio de 27.3 horas de la historia principal según HowLongToBeat, pero conviene tener en cuenta que se trata de un registro \"ya estudiado\", incluido en los datos de entrenamiento."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-003-1080x783.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En cambio, en \"Marvel’s Spider-Man 2\" interpretó una pantalla casi totalmente negra como una escena cinemática y siguió esperando unas 3 horas y 55 minutos. En los títulos no entrenados se atascó a menudo en mecánicas propias o acertijos, y el equipo señala como reto futuro la capacidad de acumular y aprovechar la experiencia de forma continua."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-005-1080x608.jpg",
+          "cap": "＊De las imágenes de prueba en \"Marvel’s Spider-Man 2\""
+        }
+      ]
+    },
+    "games/horidashi-ai-filter-search": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El desarrollador independiente de juegos 犬G (KENJIGAMES) lanzó el 2 de diciembre \"ホリダシ (HORIDASHI)\", un sitio que permite explorar gratis juegos publicados en Steam y unityroom."
+        },
+        {
+          "t": "p",
+          "x": "犬G es un desarrollador de juegos indie. Ha trabajado en géneros muy diversos, como el juego de acción en 3D \"お兄ちゃん～AIしてるよ！\", el juego de ritmo \"魔法少女★マジカルエール\" y \"Make It Till Monday\". Además, su juego de acción en 3D ya publicado \"墨斬 -SUMIGIRI-\" está actualmente en pleno desarrollo como producto comercial para Steam."
+        },
+        {
+          "t": "p",
+          "x": "El 2 de diciembre publicó \"ホリダシ (HORIDASHI)\" en la Web. El sitio permite descubrir al azar obras publicadas en Steam y unityroom, al estilo de un gacha. En la pantalla del gacha, el \"cartucho\" de un título elegido al azar se inserta en una UI con aspecto de consola. Aunque salga un título, se puede seguir girando el gacha. En la versión para smartphone, la pantalla del gacha imita a una Game Boy."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-001-1080x621.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Al usar el gacha o buscar juegos, se puede buscar en las 2 plataformas sin restricciones o limitar la búsqueda solo a Steam o solo a unityroom. También es posible filtrar por género de juego."
+        },
+        {
+          "t": "p",
+          "x": "Además, entre los filtros se incluye el uso de IA. Se basa en lo que declaran públicamente los desarrolladores y permite filtrar según el uso en cada área, como imágenes generadas con IA, música y efectos de sonido con IA o traducción. También hay un ajuste para excluir de la búsqueda todos los títulos que usan IA en su desarrollo."
+        },
+        {
+          "t": "p",
+          "x": "Con motivo del lanzamiento, 犬G opinó que en Steam los nuevos títulos aparecen uno tras otro y, con el aumento de obras hechas con IA, los juegos atractivos quedan enterrados con facilidad. Por otro lado, también sentía que hay muchas obras interesantes entre los juegos gratuitos y los títulos de game jams, pero que cuesta que lleguen a quienes no usan sitios especializados. Como también participa en game jams, probablemente lanzó el sitio como un lugar para \"desenterrar\" juegos, con la idea de ofrecer encuentros con ese tipo de títulos."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-002-1080x608.jpg"
+        },
+        {
+          "t": "p",
+          "x": "\"ホリダシ (HORIDASHI)\" permite marcar favoritos, y los géneros y tendencias de las obras guardadas se reflejan en los sorteos. Al parecer, cada usuario puede elegir libremente entre dejarse llevar por un \"encuentro del destino\" o usarlo para descubrir obras acordes a sus gustos."
+        },
+        {
+          "t": "p",
+          "x": "\"ホリダシ (HORIDASHI)\" está disponible gratis en la Web."
+        }
+      ]
+    },
+    "games/xbox-devkit-ai-workflows": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "Xbox Series X"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft anunció una serie de nuevas actualizaciones para desarrolladores en la plataforma Xbox, entre ellas la eliminación del paso de aprobación inicial para el envío de juegos, la conversión de consolas comerciales en devkits, una versión gratuita de PlayFab multiplataforma y un nuevo sistema Playtest para distribuir de forma segura compilaciones de acceso anticipado a probadores y reseñadores."
+        },
+        {
+          "t": "p",
+          "x": "La lista completa se publicó en una entrada de Xbox Wire atribuida al CTO de Xbox, Scott Van Vliet. El trabajo repetitivo de configuración pasa a una interfaz de línea de comandos que puede controlarse con IA y convierte \"tareas manuales de Partner Center como la configuración del juego, la configuración del sandbox, las cuentas de prueba y el primer inicio de sesión en flujos de trabajo programables y aptos para agentes\"."
+        },
+        {
+          "t": "p",
+          "x": "Se eliminó el paso previo de aprobación del concepto, lo que según la empresa \"ahorra hasta 14 días hábiles de revisión adicional\"; se mantienen las verificaciones de identidad, legales, de seguridad y de certificación de lanzamiento. Según fuentes, Xbox confía en poder evitar los problemas con títulos AI-coded que han inundado Steam. Otros cambios: escalado AMD FSR 4.1.2, un compilador de shaders más rápido basado en Mesa, compilaciones Playtest para hasta 10.000 jugadores y códigos de reseña de un solo uso a partir del 4 de diciembre."
+        },
+        {
+          "t": "p",
+          "x": "Van Vliet dijo que los cambios son \"un comienzo\" y que se esperan más mejoras en los próximos meses."
+        }
+      ]
     }
   }
 }

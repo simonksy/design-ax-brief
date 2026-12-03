@@ -13707,6 +13707,129 @@
           "x": "Shots from the company's latest AI video model can now come out at delivery resolution with more color depth for the grade, no upscaling pass required; high dynamic range also works at 1080p."
         }
       ]
+    },
+    "movies/adobe-cornell-microedits": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "While macro-level edits shape a film's overall story structure, fine-scale adjustments, often spanning just a few frames, govern pacing, emotional resonance, and where viewers look on screen. To give editors more room to experiment, researchers at Cornell University and Adobe Research developed Micro-Edits, a computational editing system presented at the ACM Symposium on User Interface Software and Technology (UIST 2026)."
+        },
+        {
+          "t": "p",
+          "x": "Led by Cornell computer science researcher Nhan (Nathan) Tran alongside Hijung Valentina Shin, Abe Davis, and Mackenzie Leake, the project models micro-edits as continuous adjustments within audio-visual synchrony windows. Starting from a rough cut, the system organizes fine-scale refinements into two categories."
+        },
+        {
+          "t": "p",
+          "x": "Rhythm edits focus on temporal pacing. Editors can shift cuts along the timeline to shorten or lengthen pauses and shape dialogue flow, using pre-roll and trim or extend hotkeys during playback."
+        },
+        {
+          "t": "video",
+          "yt": "fQ0H7zXTITc"
+        },
+        {
+          "t": "p",
+          "x": "View edits direct viewer attention. By decoupling video from audio to support L- and J-cuts, the workspace uses AI and optimization to help editors balance character screen time and spot perceptual cues, with cut-on-action, cut-before-blink, and a reaction-shot browser filtered by character, emotion, and shot type."
+        }
+      ]
+    },
+    "movies/gist-spell-3dvfx": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+          "cap": "SpeLL uses large language models to transform text prompts into editable 3D visual effects, allowing designers to refine AI-generated drafts while retaining creative control. Credit: The authors"
+        },
+        {
+          "t": "p",
+          "x": "A research team led by Professor SeungJun Kim along with Ph.D. candidate Jeongseok Oh from Gwangju Institute of Science and Technology (GIST) in South Korea developed an AI-based framework called \"SpeLL\" to support the creation of 3D visual effects. The system uses large language models (LLMs) to transform simple text descriptions into editable 3D visual effects drafts."
+        },
+        {
+          "t": "p",
+          "x": "\"SpeLL is designed to support VFX artists, not replace them, by helping turn creative ideas into editable visual effects,\" explains Kim."
+        },
+        {
+          "t": "p",
+          "x": "SpeLL interprets a prompt such as a \"green magic aura\", generates a visual reference, extracts component descriptions, spatial arrangements and timing cues, then selects elements from a library of professionally created VFX assets and arranges them in space and time. Designers can adjust each element's position, size, color, texture and duration."
+        },
+        {
+          "t": "p",
+          "x": "In a study involving 20 professional VFX designers, SpeLL achieved better alignment with designers' intentions and higher ratings for spatial and temporal layout quality and editability; designers completed the task about four times faster on average than with manual workflows. The study received the Best Paper Award at UIST."
+        }
+      ]
+    },
+    "movies/imagevault-likeness-audit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+        },
+        {
+          "t": "p",
+          "x": "VFX supervisor Martin Davison and financial services engineering leader Luke Fieldsend have launched ImageVault, which manages access to actors' digital doubles. ImageVault links each digital scan to the permissions agreed with the performer and controls who can access the data and for how long."
+        },
+        {
+          "t": "p",
+          "x": "The launch follows Equity members' vote to ratify a three-year agreement with Pact, with 88% in favour, giving UK film and television performers their first collective protections over their digital likenesses."
+        },
+        {
+          "t": "p",
+          "x": "\"An actor should be able to find out who holds the scan of their own face and body, and what it is being used for,\" said Fieldsend, co-founder and CTO of ImageVault."
+        },
+        {
+          "t": "p",
+          "x": "The Vault holds the master copy of a performer's digital likeness data alongside consent records, licences and access history; the Bridge runs inside a VFX vendor's existing network and governs access to working copies. Access is limited to the term and permissions agreed, and activity is recorded in an audit trail."
+        }
+      ]
+    },
+    "movies/ichi-killer-ai-anime": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+          "cap": "A panel from the original 'Ichi the Killer' manga. Hideo Yamamoto"
+        },
+        {
+          "t": "p",
+          "x": "Hideo Yamamoto's Ichi the Killer is headed back to the screen. Los Angeles-based Stars Collective and Japan's C-C Entertainment are developing an animated adaptation of the manga that inspired Takashi Miike's notoriously bloody 2001 yakuza film."
+        },
+        {
+          "t": "p",
+          "x": "The partners say they are currently exploring the project's creative approach and animation style, but that they will draw directly from Yamamoto's manga and plan to use AI tools at all stages of production."
+        },
+        {
+          "t": "p",
+          "x": "\"And now, seeing them reborn through AI after all these years… I'm genuinely excited!\" Yamamoto said in a statement."
+        },
+        {
+          "t": "p",
+          "x": "Stars Collective, whose recent credits include The Monkey and Netflix's The Rip, is building a studio focused on generative AI."
+        }
+      ]
+    },
+    "movies/equity-pact-ai-ratified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
+          "cap": "Equity General Secretary Paul W Fleming"
+        },
+        {
+          "t": "p",
+          "x": "Members of UK actors union Equity have voted overwhelmingly to accept a new set of contracts with producer trade body Pact. Almost all (98%) of Equity's 8,000-strong film and TV actor member base voted \"yes\" and the contracts, effective from January 1 2027 for three years, will now be taken up."
+        },
+        {
+          "t": "p",
+          "x": "The new deal includes \"gamechanging\" AI provisions. There is also a 24% rise in pay rates for actors on movies budgeted over £50M ($66M), a 13% uplift for movies budgeted between £30M and £50M, and a 9% increase on TV shows. Equity negotiated a 3 percentage point uplift to \"streaming platform use fees\" and plans to negotiate separate \"side letter\" agreements with Netflix, Disney and Apple. Self-tape rules include a 72-hour notice period."
+        },
+        {
+          "t": "p",
+          "x": "One snag: a long-running dispute over stunt performers' usage royalties for un-filmed rehearsals is set for independent arbitration."
+        },
+        {
+          "t": "p",
+          "x": "Pact Deputy CEO Max Rumney said the terms provide \"the first UK AI provisions between artists and producers on film and TV productions.\" Equity General Secretary Paul Fleming called them \"the first UK-wide AI protections for performers – putting consent and transparency at the heart of AI use in productions.\""
+        }
+      ]
     }
   }
 }

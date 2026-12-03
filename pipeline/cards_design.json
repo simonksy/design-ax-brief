@@ -1,687 +1,143 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "design",
   "cards": [
     {
-      "id": "arkio-3-browser-vr",
+      "id": "figma-chatgpt-canvas",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Arkio 3.0이\n브라우저로 들어왔다",
-      "body": "Arkio 3.0이 볼륨 커널과 AI 에이전트로 공간 모델링을 브라우저로 옮겼다.",
-      "mini_headline": "Arkio 3.0, 브라우저가 먼저",
-      "tool": "VR Prototype",
-      "source": "AEC Magazine",
-      "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
-      "accent": "#eb367f",
-      "motif": "headset",
+      "headline": "Figma 라이브 캔버스\nChatGPT 안에서 실행",
+      "body": "ChatGPT 속 Figma 캔버스에서 팀이 요소를 골라 실시간으로 작업한다.",
+      "mini_headline": "ChatGPT 속 Figma 캔버스",
+      "tool": "Social",
+      "source": "Figma (YouTube)",
+      "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
+      "accent": "#ff2d55",
+      "motif": "frame",
       "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-            "cap": "Arkio"
-          },
-          {
-            "t": "p",
-            "x": "건축 분야 협업 VR의 쇼케이스 앱으로 나온 지 다섯 해, Arkio는 헤드셋 보급이 아직 더디다는 한계를 받아들이고 주 작업 공간을 웹 브라우저로 옮겼다. 공동 창업자이자 CEO인 Hilmar Gunnarsson은 “아, 잘 안 되고 있다. VR 보급이 정말 늘지 않기 때문이다”라고 말했다."
-          },
-          {
-            "t": "img",
-            "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-            "cap": "Arkio"
-          },
-          {
-            "t": "p",
-            "x": "11월 3일 공식 발표된 Arkio 3.0은 자체 볼류메트릭 커널 위에 멀티모달 AI 디자인 에이전트를 얹었다. 이 커널은 형상을 파라메트릭 그래프 속 볼록한 3D 셀로 표현한다. 사용자는 GPT-6 Astra와 GPT-6 Sol을 골라 쓰고, 평면도·단면도·PDF 브리프나 냅킨 스케치를 올릴 수 있다. 그다음엔 디자이너와 에이전트가 같은 라이브 장면을 함께 편집한다. 스케치 마크업과 실시간 음성도 쓸 수 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-            "cap": "Arkio"
-          },
-          {
-            "t": "p",
-            "x": "렌더링 에이전트는 ‘Live render’ 미리보기와 정지 이미지, 십 초짜리 워크스루 영상을 만든다. 웹 플랫폼과 이미 설치된 2.3 버전 VR·데스크톱·모바일 앱은 지금은 따로 돌아간다. 다음 순서는 네이티브 iPad 앱이고, 에이전트 중심의 VR·스마트 글래스 버전이 그 뒤를 잇는다. 내보내기는 GLB, OBJ, IFC 형식을 지원한다."
-          },
-          {
-            "t": "img",
-            "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-            "cap": "Arkio"
-          },
-          {
-            "t": "p",
-            "x": "가격 체계는 AI 크레딧을 포함한 부분 유료(freemium) 웹 모델로 바뀐다. 연간 결제 기준으로 Plus는 월 $18, Pro는 월 $35, Team은 좌석당 월 $55다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Arkio 3.0 brings its massing\ninto the browser",
-          "body": "Arkio 3.0 moves spatial modelling into the browser, pairing a volumetric kernel with agentic AI.",
-          "mini_headline": "Arkio 3.0 goes browser-first",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Five years after launching as a showcase application for collaborative VR in architecture, Arkio has acknowledged the current limits of headset adoption and moved its primary workspace into a web browser. “Oh, it’s not going well because VR adoption is really not taking off,” said co-founder and CEO Hilmar Gunnarsson."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Formally announced on 3 November, Arkio 3.0 places a multimodal AI design agent on top of its proprietary volumetric kernel, which represents geometry as convex 3D cells in a parametric graph. Users can switch between GPT-6 Astra and GPT-6 Sol, and upload floor plans, sections, PDF briefs or a napkin sketch; designer and agent then edit the same live scene, including via sketch mark-ups and real-time voice."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "A rendering agent produces a ‘Live render’ preview, stills and ten-second walkthrough videos. The web platform and the installed 2.3 VR, desktop and mobile apps are currently separate; a native iPad app comes next, followed by an agent-centred VR and smart-glasses release. Exports include GLB, OBJ and IFC."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Pricing moves to a freemium web model with AI credits: Plus $18/month, Pro $35/month and Team $55 per seat per month, billed annually."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Arkio 3.0이\n브라우저로 들어왔다",
-          "body": "Arkio 3.0이 볼륨 커널과 AI 에이전트로 공간 모델링을 브라우저로 옮겼다.",
-          "mini_headline": "Arkio 3.0, 브라우저가 먼저",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "건축 분야 협업 VR의 쇼케이스 앱으로 나온 지 다섯 해, Arkio는 헤드셋 보급이 아직 더디다는 한계를 받아들이고 주 작업 공간을 웹 브라우저로 옮겼다. 공동 창업자이자 CEO인 Hilmar Gunnarsson은 “아, 잘 안 되고 있다. VR 보급이 정말 늘지 않기 때문이다”라고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "11월 3일 공식 발표된 Arkio 3.0은 자체 볼류메트릭 커널 위에 멀티모달 AI 디자인 에이전트를 얹었다. 이 커널은 형상을 파라메트릭 그래프 속 볼록한 3D 셀로 표현한다. 사용자는 GPT-6 Astra와 GPT-6 Sol을 골라 쓰고, 평면도·단면도·PDF 브리프나 냅킨 스케치를 올릴 수 있다. 그다음엔 디자이너와 에이전트가 같은 라이브 장면을 함께 편집한다. 스케치 마크업과 실시간 음성도 쓸 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "렌더링 에이전트는 ‘Live render’ 미리보기와 정지 이미지, 십 초짜리 워크스루 영상을 만든다. 웹 플랫폼과 이미 설치된 2.3 버전 VR·데스크톱·모바일 앱은 지금은 따로 돌아간다. 다음 순서는 네이티브 iPad 앱이고, 에이전트 중심의 VR·스마트 글래스 버전이 그 뒤를 잇는다. 내보내기는 GLB, OBJ, IFC 형식을 지원한다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "가격 체계는 AI 크레딧을 포함한 부분 유료(freemium) 웹 모델로 바뀐다. 연간 결제 기준으로 Plus는 월 $18, Pro는 월 $35, Team은 좌석당 월 $55다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Arkio 3.0、\nマッシングをブラウザへ",
-          "body": "Arkio 3.0はボリュームカーネルとAIエージェントで空間設計をブラウザへ移した。",
-          "mini_headline": "Arkio 3.0はブラウザ優先へ",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "建築分野の共同VRを示すショーケースアプリとして登場してから五年、Arkioはヘッドセット普及の現状の限界を認め、主な作業環境をウェブブラウザへ移した。共同創業者兼CEOのHilmar Gunnarssonは「いや、うまくいっていない。VRの普及が本当に進んでいないからだ」と語った。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "11月3日に正式発表されたArkio 3.0は、形状をパラメトリックグラフ内の凸型3Dセルとして表現する独自のボリュメトリックカーネルの上に、マルチモーダルなAIデザインエージェントを載せた。ユーザーはGPT-6 AstraとGPT-6 Solを切り替えられ、平面図、断面図、PDFのブリーフ、ナプキンに描いたスケッチをアップロードできる。デザイナーとエージェントは同じライブシーンを編集し、スケッチへの書き込みやリアルタイム音声も使える。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "レンダリングエージェントは「Live render」プレビュー、静止画、十秒のウォークスルー動画を生成する。ウェブ版と、インストール型の2.3版VR・デスクトップ・モバイルアプリは現在別々だ。次はネイティブのiPadアプリで、その後にエージェント中心のVR・スマートグラス版が続く。書き出しはGLB、OBJ、IFCに対応する。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "価格はAIクレジット付きのフリーミアム型ウェブモデルに移行する。年間契約でPlusは月額$18、Proは月額$35、Teamはシート単位で月額$55だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Arkio 3.0\n把体块建模搬进浏览器",
-          "body": "Arkio 3.0将空间建模搬进浏览器，并结合体积内核与AI智能体。",
-          "mini_headline": "Arkio 3.0转向浏览器优先",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Arkio以建筑协作VR展示应用的身份推出五年后，承认了头显普及目前的局限，并将主要工作空间搬进网页浏览器。联合创始人兼CEO Hilmar Gunnarsson说：“哦，进展并不顺利，因为VR普及确实没有起来。”"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Arkio 3.0于11月3日正式发布，在其自研体积内核之上加入多模态AI设计智能体；该内核把几何体表示为参数化图中的凸3D单元。用户可在GPT-6 Astra和GPT-6 Sol之间切换，并上传平面图、剖面图、PDF任务书或餐巾纸草图；随后设计师与智能体编辑同一个实时场景，也可通过草图标注和实时语音进行。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "渲染智能体可生成“Live render”预览、静帧以及十秒漫游视频。网页平台与已安装的2.3版VR、桌面和移动应用目前相互独立；下一步是原生iPad应用，随后是以智能体为中心的VR与智能眼镜版本。导出格式包括GLB、OBJ和IFC。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "定价改为含AI点数的免费增值网页模式，按年计费：Plus每月$18，Pro每月$35，Team每席位每月$55。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Arkio 3.0 lleva el modelado\nde masas al navegador",
-          "body": "Arkio 3.0 traslada el modelado espacial al navegador y combina un núcleo volumétrico con AI agéntica.",
-          "mini_headline": "Arkio 3.0 apuesta por el navegador",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Cinco años después de su lanzamiento como aplicación de referencia para la VR colaborativa en arquitectura, Arkio ha reconocido los límites actuales de la adopción de visores y ha trasladado su espacio de trabajo principal a un navegador web. “Bueno, no va bien porque la adopción de la VR realmente no despega”, dijo su cofundador y CEO, Hilmar Gunnarsson."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Anunciado formalmente el 3 de noviembre, Arkio 3.0 coloca un agente de diseño AI multimodal sobre su núcleo volumétrico propio, que representa la geometría como celdas 3D convexas en un grafo paramétrico. Los usuarios pueden alternar entre GPT-6 Astra y GPT-6 Sol, y subir plantas, secciones, briefs en PDF o un boceto en una servilleta; después, diseñador y agente editan la misma escena en vivo, también mediante anotaciones sobre bocetos y voz en tiempo real."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Un agente de renderizado genera una vista previa ‘Live render’, imágenes fijas y vídeos de recorrido de diez segundos. La plataforma web y las aplicaciones instaladas 2.3 para VR, escritorio y móvil son por ahora independientes; después llegará una aplicación nativa para iPad y, más tarde, una versión para VR y gafas inteligentes centrada en el agente. Exporta a GLB, OBJ e IFC."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Los precios pasan a un modelo web freemium con créditos de AI: Plus a $18/mes, Pro a $35/mes y Team a $55 por puesto al mes, con facturación anual."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Arkio 3.0이\n브라우저로 들어왔다",
-          "body": "Arkio 3.0이 볼륨 커널과 AI 에이전트로 공간 모델링을 브라우저에 옮겼다.",
-          "mini_headline": "Arkio 3.0, 브라우저 우선으로",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "건축 분야 협업 VR의 쇼케이스 앱으로 출시된 지 다섯 해 만에, Arkio는 헤드셋 보급의 현재 한계를 인정하고 주 작업 공간을 웹 브라우저로 옮겼다. 공동 창업자이자 CEO인 Hilmar Gunnarsson은 “아, 잘 안 되고 있다. VR 보급이 정말 늘지 않기 때문이다”라고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "11월 3일 공식 발표된 Arkio 3.0은 형상을 파라메트릭 그래프 속 볼록한 3D 셀로 표현하는 자체 볼류메트릭 커널 위에 멀티모달 AI 디자인 에이전트를 얹었다. 사용자는 GPT-6 Astra와 GPT-6 Sol을 오가며 쓸 수 있고, 평면도·단면도·PDF 브리프나 냅킨 스케치를 올릴 수 있다. 이후 디자이너와 에이전트가 같은 라이브 장면을 함께 편집하며, 스케치 마크업과 실시간 음성도 쓸 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "렌더링 에이전트는 ‘Live render’ 미리보기와 정지 이미지, 십 초 길이의 워크스루 영상을 만든다. 웹 플랫폼과 기존에 설치된 2.3 버전 VR·데스크톱·모바일 앱은 현재 따로 운영된다. 다음은 네이티브 iPad 앱이며, 이어 에이전트 중심의 VR·스마트 글래스 버전이 나온다. 내보내기 형식은 GLB, OBJ, IFC를 지원한다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "가격은 AI 크레딧을 포함한 부분 유료(freemium) 웹 모델로 바뀐다. 연간 결제 기준 Plus는 월 $18, Pro는 월 $35, Team은 좌석당 월 $55다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Arkio 3.0、\nマッシングをブラウザへ",
-          "body": "Arkio 3.0はボリュームカーネルとAIエージェントで空間設計をブラウザへ移した。",
-          "mini_headline": "Arkio 3.0はブラウザ優先へ",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "建築分野の共同VRを示すショーケースアプリとして登場してから五年、Arkioはヘッドセット普及の現状の限界を認め、主な作業環境をウェブブラウザへ移した。共同創業者兼CEOのHilmar Gunnarssonは「いや、うまくいっていない。VRの普及が本当に進んでいないからだ」と語った。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "11月3日に正式発表されたArkio 3.0は、形状をパラメトリックグラフ内の凸型3Dセルとして表現する独自のボリュメトリックカーネルの上に、マルチモーダルなAIデザインエージェントを載せた。ユーザーはGPT-6 AstraとGPT-6 Solを切り替えられ、平面図、断面図、PDFのブリーフ、ナプキンに描いたスケッチをアップロードできる。デザイナーとエージェントは同じライブシーンを編集し、スケッチへの書き込みやリアルタイム音声も使える。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "レンダリングエージェントは「Live render」プレビュー、静止画、十秒のウォークスルー動画を生成する。ウェブ版と、インストール型の2.3版VR・デスクトップ・モバイルアプリは現在別々だ。次はネイティブのiPadアプリで、その後にエージェント中心のVR・スマートグラス版が続く。書き出しはGLB、OBJ、IFCに対応する。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "価格はAIクレジット付きのフリーミアム型ウェブモデルに移行する。年間契約でPlusは月額$18、Proは月額$35、Teamはシート単位で月額$55だ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Arkio 3.0\n把体块建模搬进浏览器",
-          "body": "Arkio 3.0将空间建模搬进浏览器，并结合体积内核与AI智能体。",
-          "mini_headline": "Arkio 3.0转向浏览器优先",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Arkio以建筑协作VR展示应用的身份推出五年后，承认了头显普及目前的局限，并将主要工作空间搬进网页浏览器。联合创始人兼CEO Hilmar Gunnarsson说：“哦，进展并不顺利，因为VR普及确实没有起来。”"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Arkio 3.0于11月3日正式发布，在其自研体积内核之上加入多模态AI设计智能体；该内核把几何体表示为参数化图中的凸3D单元。用户可在GPT-6 Astra和GPT-6 Sol之间切换，并上传平面图、剖面图、PDF任务书或餐巾纸草图；随后设计师与智能体编辑同一个实时场景，也可通过草图标注和实时语音进行。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "渲染智能体可生成“Live render”预览、静帧以及十秒漫游视频。网页平台与已安装的2.3版VR、桌面和移动应用目前相互独立；下一步是原生iPad应用，随后是以智能体为中心的VR与智能眼镜版本。导出格式包括GLB、OBJ和IFC。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "定价改为含AI点数的免费增值网页模式，按年计费：Plus每月$18，Pro每月$35，Team每席位每月$55。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Arkio 3.0 lleva el modelado\nde masas al navegador",
-          "body": "Arkio 3.0 traslada el modelado espacial al navegador y combina un núcleo volumétrico con AI agéntica.",
-          "mini_headline": "Arkio 3.0 apuesta por el navegador",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Cinco años después de su lanzamiento como aplicación de referencia para la VR colaborativa en arquitectura, Arkio ha reconocido los límites actuales de la adopción de visores y ha trasladado su espacio de trabajo principal a un navegador web. “Bueno, no va bien porque la adopción de la VR realmente no despega”, dijo su cofundador y CEO, Hilmar Gunnarsson."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Anunciado formalmente el 3 de noviembre, Arkio 3.0 coloca un agente de diseño AI multimodal sobre su núcleo volumétrico propio, que representa la geometría como celdas 3D convexas en un grafo paramétrico. Los usuarios pueden alternar entre GPT-6 Astra y GPT-6 Sol, y subir plantas, secciones, briefs en PDF o un boceto en una servilleta; después, diseñador y agente editan la misma escena en vivo, también mediante anotaciones sobre bocetos y voz en tiempo real."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Un agente de renderizado genera una vista previa ‘Live render’, imágenes fijas y vídeos de recorrido de diez segundos. La plataforma web y las aplicaciones instaladas 2.3 para VR, escritorio y móvil son por ahora independientes; después llegará una aplicación nativa para iPad y, más tarde, una versión para VR y gafas inteligentes centrada en el agente. Exporta a GLB, OBJ e IFC."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
-                "cap": "Arkio"
-              },
-              {
-                "t": "p",
-                "x": "Los precios pasan a un modelo web freemium con créditos de AI: Plus a $18/mes, Pro a $35/mes y Team a $55 por puesto al mes, con facturación anual."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "fusion-assistant-nov26",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Autodesk\nAssistant 진화한다",
-      "body": "Fusion의 Autodesk Assistant가 말로 부품을 바꾸고 찾아 준다.",
-      "mini_headline": "Fusion Assistant 기능 늘었다",
-      "tool": "Text-to-CAD",
-      "source": "Autodesk Fusion Blog",
-      "url": "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "video",
-            "yt": "TphSb513DF0"
+            "yt": "nN06-Rq774Y"
           },
           {
             "t": "p",
-            "x": "Fusion 11월 업데이트(v.2707.1.23, 2026년 11월 30일)는 대형 어셈블리 작업을 빠르게 하고 전자 부품을 다루기 쉽게 했다. 제조 도구는 한층 똑똑해졌고, 설계 작업을 자동화하고 공유하는 방법도 새로 생겼다."
+            "x": "이제 ChatGPT 안에서 Figma 캔버스를 바로 쓴다"
           },
           {
             "t": "p",
-            "x": "Autodesk Assistant에는 자연어로 쓰는 기능 세 가지가 새로 들어왔다. Search는 허브 전체에서 Fusion 데이터를 찾고, Replace Component는 설계 흐름을 끊지 않고 어셈블리의 부품이나 컴포넌트를 바꾼다. 원본 모델을 고치지 않고 BOM에 CAD 컴포넌트를 넣고 관리하는 기능도 있다."
-          },
-          {
-            "t": "p",
-            "x": "Fusion 설계를 PowerPoint 프레젠테이션으로 만드는 일도 Autodesk Assistant가 맡는다. 목적과 대상, 분량을 설명하고 제안된 슬라이드 구성을 검토·수정한 뒤 대화로 내용을 다듬으면 .pptx 파일이 나온다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Command Shortcut Manager(Preview), 오래 걸리는 작업을 Esc로 취소하는 기능, 가져온 형상을 더 많이 재구성하는 AutoTimeline(Tech Preview)도 추가됐다. Fusion Electronics에는 20 million 개가 넘는 Avnet 전자 부품이 들어왔다. 2027년 1월부터 Fusion은 AI 사용량을 포함한 네 가지 요금제로 바뀐다."
+            "x": "→ ChatGPT 안 캔버스에서 팀과 실시간으로 협업한다\n→ 원하는 요소를 골라 맥락을 살린 채 만든다\n→ 수정은 Figma에서 바로 한다"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Autodesk Assistant learns\nnew tricks in Fusion",
-          "body": "Fusion's November update lets Autodesk Assistant swap components by plain language, search data and make decks.",
-          "mini_headline": "Fusion's Assistant expands",
+          "headline": "Figma's live canvas now\nruns inside ChatGPT",
+          "body": "Teams can work live on the Figma canvas inside ChatGPT, selecting any element to build with context.",
+          "mini_headline": "Figma canvas in ChatGPT",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "yt": "TphSb513DF0"
+                "yt": "nN06-Rq774Y"
               },
               {
                 "t": "p",
-                "x": "The November Fusion update (v.2707.1.23, November 30, 2026) brings faster work in large assemblies, easier access to electronic components, smarter manufacturing tools, and new ways to automate and share design work."
+                "x": "The Figma canvas is now directly in ChatGPT"
               },
               {
                 "t": "p",
-                "x": "Autodesk Assistant is expanding with three capabilities that work through natural language: Search finds Fusion data across a hub; Replace Component swaps parts or components in an assembly without leaving the design workflow; and users can add and manage CAD components in the BOM without changing source models."
-              },
-              {
-                "t": "p",
-                "x": "Autodesk Assistant can also turn a Fusion design into a PowerPoint presentation. Describe the purpose, audience and length, review and refine the proposed slide structure, then revise content conversationally before it generates a .pptx file."
-              },
-              {
-                "t": "img",
-                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Other highlights include a Command Shortcut Manager (Preview), Esc to cancel long-running operations, AutoTimeline (Tech Preview) reconstructing more imported geometry, and more than 20 million Avnet electronic components in Fusion Electronics. In January 2027 Fusion moves to four plans with included AI capacity."
+                "x": "→ Collaborate with your team live on the canvas while in ChatGPT\n→ Select any element and build with context\n→ Make your own edits right in Figma"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Autodesk\nAssistant 진화한다",
-          "body": "Fusion의 Autodesk Assistant가 말로 부품을 바꾸고 찾아 준다.",
-          "mini_headline": "Fusion Assistant 기능 늘었다",
+          "headline": "Figma 라이브 캔버스\nChatGPT 안에서 실행",
+          "body": "ChatGPT 속 Figma 캔버스에서 팀이 요소를 골라 실시간으로 작업한다.",
+          "mini_headline": "ChatGPT 속 Figma 캔버스",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "yt": "TphSb513DF0"
+                "yt": "nN06-Rq774Y"
               },
               {
                 "t": "p",
-                "x": "Fusion 11월 업데이트(v.2707.1.23, 2026년 11월 30일)는 대형 어셈블리 작업을 빠르게 하고 전자 부품을 다루기 쉽게 했다. 제조 도구는 한층 똑똑해졌고, 설계 작업을 자동화하고 공유하는 방법도 새로 생겼다."
+                "x": "이제 ChatGPT 안에서 Figma 캔버스를 바로 쓴다"
               },
               {
                 "t": "p",
-                "x": "Autodesk Assistant에는 자연어로 쓰는 기능 세 가지가 새로 들어왔다. Search는 허브 전체에서 Fusion 데이터를 찾고, Replace Component는 설계 흐름을 끊지 않고 어셈블리의 부품이나 컴포넌트를 바꾼다. 원본 모델을 고치지 않고 BOM에 CAD 컴포넌트를 넣고 관리하는 기능도 있다."
-              },
-              {
-                "t": "p",
-                "x": "Fusion 설계를 PowerPoint 프레젠테이션으로 만드는 일도 Autodesk Assistant가 맡는다. 목적과 대상, 분량을 설명하고 제안된 슬라이드 구성을 검토·수정한 뒤 대화로 내용을 다듬으면 .pptx 파일이 나온다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Command Shortcut Manager(Preview), 오래 걸리는 작업을 Esc로 취소하는 기능, 가져온 형상을 더 많이 재구성하는 AutoTimeline(Tech Preview)도 추가됐다. Fusion Electronics에는 20 million 개가 넘는 Avnet 전자 부품이 들어왔다. 2027년 1월부터 Fusion은 AI 사용량을 포함한 네 가지 요금제로 바뀐다."
+                "x": "→ ChatGPT 안 캔버스에서 팀과 실시간으로 협업한다\n→ 원하는 요소를 골라 맥락을 살린 채 만든다\n→ 수정은 Figma에서 바로 한다"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Autodesk\nAssistantが進化",
-          "body": "Autodesk AssistantがFusionで、言葉による部品交換や検索を担う。",
-          "mini_headline": "FusionのAssistantが拡張",
+          "headline": "Figmaライブキャンバス\nChatGPT内で稼働",
+          "body": "チームはChatGPT内のFigmaキャンバスで要素を選び、リアルタイムで協働できる。",
+          "mini_headline": "ChatGPTにFigmaキャンバス",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "yt": "TphSb513DF0"
+                "yt": "nN06-Rq774Y"
               },
               {
                 "t": "p",
-                "x": "Fusionの11月アップデート(v.2707.1.23、2026年11月30日)は、大規模アセンブリでの作業高速化、電子部品へのアクセス改善、より賢い製造ツール、設計作業を自動化・共有する新たな手段をもたらす。"
+                "x": "FigmaのキャンバスがChatGPTの中で直接使えるようになった"
               },
               {
                 "t": "p",
-                "x": "Autodesk Assistantは、自然言語で動く三つの機能が加わり拡張される。Searchはハブ全体からFusionのデータを探し、Replace Componentは設計ワークフローを離れずにアセンブリ内の部品やコンポーネントを差し替える。さらに、元のモデルを変更せずにBOMへCADコンポーネントを追加・管理できる。"
-              },
-              {
-                "t": "p",
-                "x": "Autodesk AssistantはFusionの設計をPowerPointのプレゼンテーションに変換することもできる。目的、対象者、長さを伝え、提案されたスライド構成を確認・調整し、対話しながら内容を修正すると、.pptxファイルが生成される。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-              },
-              {
-                "t": "p",
-                "x": "ほかにもCommand Shortcut Manager(Preview)、時間のかかる処理をEscで中止する機能、読み込んだ形状をより多く再構築するAutoTimeline(Tech Preview)、Fusion Electronicsで使える20 million 点以上のAvnet電子部品などがある。2027年1月、FusionはAI容量を含む四つのプランに移行する。"
+                "x": "→ ChatGPTを使いながら、キャンバス上でチームとリアルタイムに共同作業する\n→ 任意の要素を選び、文脈を踏まえて構築する\n→ Figmaで直接自分の手で編集する"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Autodesk\nAssistant再进化",
-          "body": "Fusion更新后，Autodesk Assistant可用自然语言替换组件和搜索数据。",
-          "mini_headline": "Fusion的Assistant功能扩展",
+          "headline": "Figma实时画布\n现已在ChatGPT中运行",
+          "body": "团队可在ChatGPT内的Figma画布上实时协作，选中任意元素并结合上下文进行构建。",
+          "mini_headline": "ChatGPT中的Figma画布",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "yt": "TphSb513DF0"
+                "yt": "nN06-Rq774Y"
               },
               {
                 "t": "p",
-                "x": "Fusion 11月更新（v.2707.1.23，2026年11月30日）让大型装配体中的工作更快，电子元件更易获取，制造工具更智能，并带来自动化和共享设计工作的新方式。"
+                "x": "Figma 画布现已直接进入 ChatGPT"
               },
               {
                 "t": "p",
-                "x": "Autodesk Assistant新增三项通过自然语言运作的功能：Search可在整个中心内查找Fusion数据；Replace Component可在不离开设计流程的情况下替换装配体中的零件或组件；用户还能在不改动源模型的前提下，在BOM中添加和管理CAD组件。"
-              },
-              {
-                "t": "p",
-                "x": "Autodesk Assistant还能把Fusion设计转成PowerPoint演示文稿。用户说明目的、受众和篇幅，审阅并调整建议的幻灯片结构，再以对话方式修改内容，之后它会生成.pptx文件。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-              },
-              {
-                "t": "p",
-                "x": "其他亮点包括Command Shortcut Manager（Preview）、可用Esc取消耗时操作、能重建更多导入几何体的AutoTimeline（Tech Preview），以及Fusion Electronics中超过20 million 个Avnet电子元件。2027年1月起，Fusion将改为四种包含AI用量的方案。"
+                "x": "→ 在 ChatGPT 中与团队在画布上实时协作\n→ 选中任意元素，结合上下文进行构建\n→ 直接在 Figma 中自行编辑"
               }
             ]
           }
         },
         "es": {
-          "headline": "Autodesk Assistant aprende\nnuevos trucos en Fusion",
-          "body": "Con la actualización de noviembre, Autodesk Assistant cambia componentes en Fusion, busca datos y crea presentaciones.",
-          "mini_headline": "Fusion amplía su Assistant",
+          "headline": "El lienzo en vivo de Figma\nya funciona dentro de ChatGPT",
+          "body": "Los equipos trabajan en vivo en el lienzo de Figma dentro de ChatGPT y eligen elementos para construir con contexto.",
+          "mini_headline": "El lienzo de Figma en ChatGPT",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "yt": "TphSb513DF0"
+                "yt": "nN06-Rq774Y"
               },
               {
                 "t": "p",
-                "x": "La actualización de noviembre de Fusion (v.2707.1.23, 30 de noviembre de 2026) acelera el trabajo en ensamblajes grandes, facilita el acceso a componentes electrónicos, mejora las herramientas de fabricación y añade nuevas formas de automatizar y compartir el trabajo de diseño."
+                "x": "El lienzo de Figma ya está directamente en ChatGPT"
               },
               {
                 "t": "p",
-                "x": "Autodesk Assistant se amplía con tres funciones que operan mediante lenguaje natural: Search encuentra datos de Fusion en todo un hub; Replace Component sustituye piezas o componentes de un ensamblaje sin salir del flujo de diseño; y los usuarios pueden añadir y gestionar componentes CAD en la BOM sin modificar los modelos de origen."
-              },
-              {
-                "t": "p",
-                "x": "Autodesk Assistant también puede convertir un diseño de Fusion en una presentación de PowerPoint. Se describen el propósito, el público y la extensión, se revisa y ajusta la estructura de diapositivas propuesta y luego se corrige el contenido de forma conversacional antes de que genere un archivo .pptx."
-              },
-              {
-                "t": "img",
-                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Otras novedades incluyen Command Shortcut Manager (Preview), la tecla Esc para cancelar operaciones largas, AutoTimeline (Tech Preview), que reconstruye más geometría importada, y más de 20 millones de componentes electrónicos de Avnet en Fusion Electronics. En enero de 2027, Fusion pasará a cuatro planes con capacidad de AI incluida."
+                "x": "→ Colabora en vivo con tu equipo sobre el lienzo sin salir de ChatGPT\n→ Selecciona cualquier elemento y construye con contexto\n→ Haz tus propios cambios directamente en Figma"
               }
             ]
           }
@@ -689,137 +145,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Autodesk\nAssistant 진화한다",
-          "body": "Autodesk Assistant가 Fusion에서 말로 부품 교체·검색을 한다.",
-          "mini_headline": "Fusion Assistant 기능 확대",
+          "headline": "Figma 라이브 캔버스\nChatGPT 안에서 실행",
+          "body": "팀은 ChatGPT 속 Figma 캔버스에서 요소를 골라 실시간 작업한다.",
+          "mini_headline": "ChatGPT 속 Figma 캔버스",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "yt": "TphSb513DF0"
+                "yt": "nN06-Rq774Y"
               },
               {
                 "t": "p",
-                "x": "Fusion 11월 업데이트(v.2707.1.23, 2026년 11월 30일)는 대형 어셈블리 작업 속도를 높이고, 전자 부품을 더 쉽게 쓸 수 있게 하며, 한층 똑똑해진 제조 도구와 설계 작업을 자동화·공유하는 새로운 방법을 더했다."
+                "x": "Figma 캔버스가 이제 ChatGPT 안으로 바로 들어왔다"
               },
               {
                 "t": "p",
-                "x": "Autodesk Assistant는 자연어로 작동하는 세 가지 기능을 새로 갖췄다. Search는 허브 전체에서 Fusion 데이터를 찾고, Replace Component는 설계 흐름을 벗어나지 않고 어셈블리의 부품이나 컴포넌트를 바꾼다. 또 원본 모델을 고치지 않고도 BOM에 CAD 컴포넌트를 추가하고 관리할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Autodesk Assistant는 Fusion 설계를 PowerPoint 프레젠테이션으로 만들어 주기도 한다. 목적과 대상, 분량을 설명하고 제안된 슬라이드 구성을 검토·수정한 뒤 대화로 내용을 고치면 .pptx 파일이 생성된다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-              },
-              {
-                "t": "p",
-                "x": "이 밖에 Command Shortcut Manager(Preview), 오래 걸리는 작업을 Esc로 취소하는 기능, 가져온 형상을 더 많이 재구성하는 AutoTimeline(Tech Preview), Fusion Electronics에 들어온 20 million 개 이상의 Avnet 전자 부품이 있다. 2027년 1월부터 Fusion은 AI 사용량이 포함된 네 가지 요금제로 바뀐다."
+                "x": "→ ChatGPT 안에서 팀과 함께 캔버스 위에서 실시간으로 협업한다\n→ 원하는 요소를 골라 맥락을 살려 만든다\n→ Figma에서 직접 수정한다"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Autodesk\nAssistantが進化",
-          "body": "Autodesk AssistantがFusionで、言葉による部品交換や検索を担う。",
-          "mini_headline": "FusionのAssistantが拡張",
+          "headline": "Figmaライブキャンバス\nChatGPT内で稼働",
+          "body": "チームはChatGPT内のFigmaキャンバスで要素を選び、リアルタイムで協働できる。",
+          "mini_headline": "ChatGPTにFigmaキャンバス",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "yt": "TphSb513DF0"
+                "yt": "nN06-Rq774Y"
               },
               {
                 "t": "p",
-                "x": "Fusionの11月アップデート(v.2707.1.23、2026年11月30日)は、大規模アセンブリでの作業高速化、電子部品へのアクセス改善、より賢い製造ツール、設計作業を自動化・共有する新たな手段をもたらす。"
+                "x": "FigmaのキャンバスがChatGPTの中で直接使えるようになった"
               },
               {
                 "t": "p",
-                "x": "Autodesk Assistantは、自然言語で動く三つの機能が加わり拡張される。Searchはハブ全体からFusionのデータを探し、Replace Componentは設計ワークフローを離れずにアセンブリ内の部品やコンポーネントを差し替える。さらに、元のモデルを変更せずにBOMへCADコンポーネントを追加・管理できる。"
-              },
-              {
-                "t": "p",
-                "x": "Autodesk AssistantはFusionの設計をPowerPointのプレゼンテーションに変換することもできる。目的、対象者、長さを伝え、提案されたスライド構成を確認・調整し、対話しながら内容を修正すると、.pptxファイルが生成される。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-              },
-              {
-                "t": "p",
-                "x": "ほかにもCommand Shortcut Manager(Preview)、時間のかかる処理をEscで中止する機能、読み込んだ形状をより多く再構築するAutoTimeline(Tech Preview)、Fusion Electronicsで使える20 million 点以上のAvnet電子部品などがある。2027年1月、FusionはAI容量を含む四つのプランに移行する。"
+                "x": "→ ChatGPTを使いながら、キャンバス上でチームとリアルタイムに共同作業する\n→ 任意の要素を選び、文脈を踏まえて構築する\n→ Figmaで直接自分の手で編集する"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Autodesk\nAssistant再进化",
-          "body": "Fusion更新后，Autodesk Assistant可用自然语言替换组件和搜索数据。",
-          "mini_headline": "Fusion的Assistant功能扩展",
+          "headline": "Figma实时画布\n现已在ChatGPT中运行",
+          "body": "团队可在ChatGPT内的Figma画布上实时协作，选中任意元素并结合上下文进行构建。",
+          "mini_headline": "ChatGPT中的Figma画布",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "yt": "TphSb513DF0"
+                "yt": "nN06-Rq774Y"
               },
               {
                 "t": "p",
-                "x": "Fusion 11月更新（v.2707.1.23，2026年11月30日）让大型装配体中的工作更快，电子元件更易获取，制造工具更智能，并带来自动化和共享设计工作的新方式。"
+                "x": "Figma 画布现已直接进入 ChatGPT"
               },
               {
                 "t": "p",
-                "x": "Autodesk Assistant新增三项通过自然语言运作的功能：Search可在整个中心内查找Fusion数据；Replace Component可在不离开设计流程的情况下替换装配体中的零件或组件；用户还能在不改动源模型的前提下，在BOM中添加和管理CAD组件。"
-              },
-              {
-                "t": "p",
-                "x": "Autodesk Assistant还能把Fusion设计转成PowerPoint演示文稿。用户说明目的、受众和篇幅，审阅并调整建议的幻灯片结构，再以对话方式修改内容，之后它会生成.pptx文件。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-              },
-              {
-                "t": "p",
-                "x": "其他亮点包括Command Shortcut Manager（Preview）、可用Esc取消耗时操作、能重建更多导入几何体的AutoTimeline（Tech Preview），以及Fusion Electronics中超过20 million 个Avnet电子元件。2027年1月起，Fusion将改为四种包含AI用量的方案。"
+                "x": "→ 在 ChatGPT 中与团队在画布上实时协作\n→ 选中任意元素，结合上下文进行构建\n→ 直接在 Figma 中自行编辑"
               }
             ]
           }
         },
         "es": {
-          "headline": "Autodesk Assistant aprende\nnuevos trucos en Fusion",
-          "body": "Con la actualización de noviembre, Autodesk Assistant cambia componentes en Fusion, busca datos y crea presentaciones.",
-          "mini_headline": "Fusion amplía su Assistant",
+          "headline": "El lienzo en vivo de Figma\nya funciona dentro de ChatGPT",
+          "body": "Los equipos trabajan en vivo en el lienzo de Figma dentro de ChatGPT y eligen elementos para construir con contexto.",
+          "mini_headline": "El lienzo de Figma en ChatGPT",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "video",
-                "yt": "TphSb513DF0"
+                "yt": "nN06-Rq774Y"
               },
               {
                 "t": "p",
-                "x": "La actualización de noviembre de Fusion (v.2707.1.23, 30 de noviembre de 2026) acelera el trabajo en ensamblajes grandes, facilita el acceso a componentes electrónicos, mejora las herramientas de fabricación y añade nuevas formas de automatizar y compartir el trabajo de diseño."
+                "x": "El lienzo de Figma ya está directamente en ChatGPT"
               },
               {
                 "t": "p",
-                "x": "Autodesk Assistant se amplía con tres funciones que operan mediante lenguaje natural: Search encuentra datos de Fusion en todo un hub; Replace Component sustituye piezas o componentes de un ensamblaje sin salir del flujo de diseño; y los usuarios pueden añadir y gestionar componentes CAD en la BOM sin modificar los modelos de origen."
-              },
-              {
-                "t": "p",
-                "x": "Autodesk Assistant también puede convertir un diseño de Fusion en una presentación de PowerPoint. Se describen el propósito, el público y la extensión, se revisa y ajusta la estructura de diapositivas propuesta y luego se corrige el contenido de forma conversacional antes de que genere un archivo .pptx."
-              },
-              {
-                "t": "img",
-                "src": "https://www.autodesk.com/products/fusion-360/blog/wp-content/uploads/2026/11/Whatsnew-1-1024x297.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Otras novedades incluyen Command Shortcut Manager (Preview), la tecla Esc para cancelar operaciones largas, AutoTimeline (Tech Preview), que reconstruye más geometría importada, y más de 20 millones de componentes electrónicos de Avnet en Fusion Electronics. En enero de 2027, Fusion pasará a cuatro planes con capacidad de AI incluida."
+                "x": "→ Colabora en vivo con tu equipo sobre el lienzo sin salir de ChatGPT\n→ Selecciona cualquier elemento y construye con contexto\n→ Haz tus propios cambios directamente en Figma"
               }
             ]
           }
@@ -827,391 +235,461 @@
       }
     },
     {
-      "id": "graswald-textur1-flux",
+      "id": "penpot-220-mcp-oauth",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "TEXTUR 1, 착용 컷\n옷 디테일 그대로",
-      "body": "TEXTUR 1은 FLUX 3 Image로 옷 디테일을 살린 착용 컷을 만든다.",
-      "mini_headline": "패션 촬영용 TEXTUR 1",
-      "tool": "KeyShot",
-      "source": "Black Forest Labs",
-      "url": "https://bfl.ai/blog/textur1-graswald",
-      "accent": "#f5a623",
-      "motif": "sphere",
+      "headline": "Penpot 2.20의\nMCP 서버 여러 파일로",
+      "body": "Penpot 2.20 MCP 서버는 OAuth로 붙어 여러 파일을 오간다.",
+      "mini_headline": "Penpot 2.20 다중 파일 MCP",
+      "tool": "Design Tokens",
+      "source": "Penpot",
+      "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "TEXTUR 1은 Graswald AI가 FLUX 3 Image를 바탕으로 만든 모델 착용(on-model) 패션 이미지 제품이다. Black Forest Labs의 현장 배치 엔지니어들이 Graswald AI 패션팀과 맞춤 작업을 해서, 로고와 그래픽, 원단이 원래 제품과 똑같이 나오게 했다."
+            "t": "img",
+            "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
           },
           {
             "t": "p",
-            "x": "범용 이미지 모델이 원단 짜임을 바꾸거나 로고를 일그러뜨리거나 컷마다 다른 아바타를 쓰면, 그 이미지는 제품을 잘못 보여 준다. TEXTUR 1은 원래 제품의 디테일을 4K 해상도로 옮기고, 디지털 촬영 내내 같은 AI 아바타를 유지한다."
+            "x": "Penpot 2.20이 나왔다. AI 에이전트와 일하는 사람이라면 반길 큰 업데이트다. Penpot MCP 서버가 이제 대시보드에서도, 여러 파일에 걸쳐서도 동시에 돌아가고 클릭 몇 번이면 OAuth로 연결된다."
+          },
+          {
+            "t": "p",
+            "x": "Penpot MCP 서버가 나온 뒤 가장 큰 진전이다. AI 에이전트는 더는 열어 둔 파일 하나에 묶이지 않는다. 여러 파일 동시 작업: 디자인 시스템과 제품 파일, 라이브러리를 함께 연결해 두면 에이전트가 그 사이를 오간다. 대시보드 작업: 에이전트가 프로젝트와 파일을 찾고 만들고 복제하고 정리하되, 늘 사용자 본인의 권한 안에서만 움직인다. 클릭 몇 번으로 연결: MCP 클라이언트가 이제 OAuth로 연결되니 Penpot에서 접근을 승인하면 끝이다. 새 피드백 채널이 생겨 에이전트가 Penpot 팀에 직접 의견을 보낼 수도 있다."
           },
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+            "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+            "cap": "01-mcp-dashboard"
           },
           {
             "t": "p",
-            "x": "블라인드 일대일 평가에서 TEXTUR 1은 Nano Banana 2.1, Seedream 5.5, Muse Image, GPT Image 등 주요 이미지 모델과 맞붙어 69%의 경우 선호됐다. 정확도에서는 68%, 디테일에서는 70%의 비교에서 평가자들이 이 모델을 골랐다."
+            "x": "새 계정은 이제 WebGL 렌더링을 켠 채로 시작한다. 복잡한 파일에서도 더 빠르고, 도형이나 보드를 내보내는 동안 인터페이스가 멈추지 않는다."
           },
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+            "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+            "cap": "02-webgl-render"
           },
           {
             "t": "p",
-            "x": "G-STAR의 Eelco Falkena는 “데님은 디테일에 있다. 짜임, 워싱, 스티칭이다”라고 말했다. 두 회사는 다음 단계로 승인과 반려, 리터칭이 모두 모델에 다시 반영되는 학습 루프를 만들고 있다. 패션 브랜드는 Graswald AI에서 TEXTUR 1을 쓸 수 있다."
+            "x": "디자인 토큰 워크플로도 한결 매끄러워졌다. 다른 토큰을 참조하는 타이포그래피 토큰을 분리할 수 있게 됐고, 색상 토큰 탭을 열면 커서가 검색 필드에 놓인다. 새 get-file-tokens 메서드로는 파일의 디자인 토큰을 읽어 CI 파이프라인에 곧바로 넘긴다. 대용량 파일 저장도 빨라졌다. 서버가 잠시 멈추면 알아서 다시 시도하고, 끝내 저장하지 못하면 작업 공간을 읽기 전용 모드로 돌린다."
           },
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+            "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+            "cap": "03-tokens-typo"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Graswald's TEXTUR 1 keeps\ngarment detail on-model",
-          "body": "Graswald AI's TEXTUR 1 uses FLUX 3 Image to generate on-model fashion imagery that holds a garment's detail.",
-          "mini_headline": "TEXTUR 1 for fashion shots",
+          "headline": "Penpot 2.20 takes its MCP\nserver across files",
+          "body": "Penpot 2.20 connects its MCP server over OAuth so agents can work across design system and product files.",
+          "mini_headline": "Penpot 2.20 multi-file MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image. Black Forest Labs' forward deployed engineers did custom work with Graswald AI's fashion team so it holds logos, graphics and fabric true to the original product."
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
               },
               {
                 "t": "p",
-                "x": "When a general-purpose image model alters a fabric's weave, distorts a logo or changes the avatar between shots, the image misrepresents the product. TEXTUR 1 carries detail through from the original product at 4K, and keeps the same AI avatar consistent across an entire digital shoot."
+                "x": "Penpot 2.20 is here, and it’s a big one for anyone working with AI agents. The Penpot MCP server now works from the dashboard and across several files at once, and connects through OAuth in a few clicks."
+              },
+              {
+                "t": "p",
+                "x": "This is the biggest step yet for the Penpot MCP server. Your AI agent is no longer tied to the one file you have open. Several files at once: keep your design system, product files and libraries connected together, and let the agent move between them. Work from the dashboard: the agent can find, create, duplicate and organize your projects and files, always with your own permissions. Connect in a few clicks: MCP clients now connect with OAuth, so you just approve access in Penpot. Your agent can also send feedback straight to the Penpot team through a new feedback channel."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+                "cap": "01-mcp-dashboard"
               },
               {
                 "t": "p",
-                "x": "In blind head-to-head evaluations, TEXTUR 1 was preferred in 69% of cases against leading image models, including Nano Banana 2.1, Seedream 5.5, Muse Image and GPT Image. Evaluators preferred it for accuracy in 68% of comparisons and for detail in 70%."
+                "x": "New accounts now start with WebGL rendering switched on. It’s faster on complex files, and exporting shapes and boards no longer freezes the interface while it works."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+                "cap": "02-webgl-render"
               },
               {
                 "t": "p",
-                "x": "“Denim lives in the details: the weave, the wash, the stitching,” said Eelco Falkena of G-STAR. Next, the partners are building a learning loop where every approval, rejection and retouch can feed back into the model. TEXTUR 1 is available to fashion brands through Graswald AI."
+                "x": "Smoother design token workflows: typography tokens that reference another token can now be detached, the color tokens tab puts the cursor in the search field, and a new get-file-tokens method reads a file’s design tokens, ready to feed your CI pipeline. Saves on large files are faster, retry automatically after a short server hiccup, and switch the workspace to read-only mode if a file really can’t be saved."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "TEXTUR 1 de Graswald conserva\nel detalle de la prenda",
-          "body": "TEXTUR 1 de Graswald AI usa FLUX 3 Image para generar imágenes de moda con modelo fieles al detalle de la prenda.",
-          "mini_headline": "TEXTUR 1 para fotos de moda",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "TEXTUR 1 es el producto de Graswald AI para imágenes de moda con modelo, impulsado por FLUX 3 Image. Los ingenieros de despliegue avanzado (forward deployed engineers) de Black Forest Labs trabajaron a medida con el equipo de moda de Graswald AI para que conserve logotipos, gráficos y tejidos fieles al producto original."
-              },
-              {
-                "t": "p",
-                "x": "Cuando un modelo de imagen de uso general altera la trama de un tejido, deforma un logotipo o cambia el avatar entre tomas, la imagen representa mal el producto. TEXTUR 1 traslada el detalle del producto original a 4K y mantiene el mismo avatar de AI de forma coherente durante toda una sesión digital."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
-              },
-              {
-                "t": "p",
-                "x": "En evaluaciones a ciegas cara a cara, TEXTUR 1 fue preferido en el 69% de los casos frente a los principales modelos de imagen, entre ellos Nano Banana 2.1, Seedream 5.5, Muse Image y GPT Image. Los evaluadores lo prefirieron por precisión en el 68% de las comparaciones y por detalle en el 70%."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
-              },
-              {
-                "t": "p",
-                "x": "“El denim vive en los detalles: la trama, el lavado, las costuras”, dijo Eelco Falkena, de G-STAR. Ahora, los socios construyen un ciclo de aprendizaje en el que cada aprobación, rechazo y retoque pueda retroalimentar el modelo. TEXTUR 1 está disponible para marcas de moda a través de Graswald AI."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+                "cap": "03-tokens-typo"
               }
             ]
           }
         },
         "ko": {
-          "headline": "TEXTUR 1, 착용 컷\n옷 디테일 그대로",
-          "body": "TEXTUR 1은 FLUX 3 Image로 옷 디테일을 살린 착용 컷을 만든다.",
-          "mini_headline": "패션 촬영용 TEXTUR 1",
+          "headline": "Penpot 2.20의\nMCP 서버 여러 파일로",
+          "body": "Penpot 2.20 MCP 서버는 OAuth로 붙어 여러 파일을 오간다.",
+          "mini_headline": "Penpot 2.20 다중 파일 MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "TEXTUR 1은 Graswald AI가 FLUX 3 Image를 바탕으로 만든 모델 착용(on-model) 패션 이미지 제품이다. Black Forest Labs의 현장 배치 엔지니어들이 Graswald AI 패션팀과 맞춤 작업을 해서, 로고와 그래픽, 원단이 원래 제품과 똑같이 나오게 했다."
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
               },
               {
                 "t": "p",
-                "x": "범용 이미지 모델이 원단 짜임을 바꾸거나 로고를 일그러뜨리거나 컷마다 다른 아바타를 쓰면, 그 이미지는 제품을 잘못 보여 준다. TEXTUR 1은 원래 제품의 디테일을 4K 해상도로 옮기고, 디지털 촬영 내내 같은 AI 아바타를 유지한다."
+                "x": "Penpot 2.20이 나왔다. AI 에이전트와 일하는 사람이라면 반길 큰 업데이트다. Penpot MCP 서버가 이제 대시보드에서도, 여러 파일에 걸쳐서도 동시에 돌아가고 클릭 몇 번이면 OAuth로 연결된다."
+              },
+              {
+                "t": "p",
+                "x": "Penpot MCP 서버가 나온 뒤 가장 큰 진전이다. AI 에이전트는 더는 열어 둔 파일 하나에 묶이지 않는다. 여러 파일 동시 작업: 디자인 시스템과 제품 파일, 라이브러리를 함께 연결해 두면 에이전트가 그 사이를 오간다. 대시보드 작업: 에이전트가 프로젝트와 파일을 찾고 만들고 복제하고 정리하되, 늘 사용자 본인의 권한 안에서만 움직인다. 클릭 몇 번으로 연결: MCP 클라이언트가 이제 OAuth로 연결되니 Penpot에서 접근을 승인하면 끝이다. 새 피드백 채널이 생겨 에이전트가 Penpot 팀에 직접 의견을 보낼 수도 있다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+                "cap": "01-mcp-dashboard"
               },
               {
                 "t": "p",
-                "x": "블라인드 일대일 평가에서 TEXTUR 1은 Nano Banana 2.1, Seedream 5.5, Muse Image, GPT Image 등 주요 이미지 모델과 맞붙어 69%의 경우 선호됐다. 정확도에서는 68%, 디테일에서는 70%의 비교에서 평가자들이 이 모델을 골랐다."
+                "x": "새 계정은 이제 WebGL 렌더링을 켠 채로 시작한다. 복잡한 파일에서도 더 빠르고, 도형이나 보드를 내보내는 동안 인터페이스가 멈추지 않는다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+                "cap": "02-webgl-render"
               },
               {
                 "t": "p",
-                "x": "G-STAR의 Eelco Falkena는 “데님은 디테일에 있다. 짜임, 워싱, 스티칭이다”라고 말했다. 두 회사는 다음 단계로 승인과 반려, 리터칭이 모두 모델에 다시 반영되는 학습 루프를 만들고 있다. 패션 브랜드는 Graswald AI에서 TEXTUR 1을 쓸 수 있다."
+                "x": "디자인 토큰 워크플로도 한결 매끄러워졌다. 다른 토큰을 참조하는 타이포그래피 토큰을 분리할 수 있게 됐고, 색상 토큰 탭을 열면 커서가 검색 필드에 놓인다. 새 get-file-tokens 메서드로는 파일의 디자인 토큰을 읽어 CI 파이프라인에 곧바로 넘긴다. 대용량 파일 저장도 빨라졌다. 서버가 잠시 멈추면 알아서 다시 시도하고, 끝내 저장하지 못하면 작업 공간을 읽기 전용 모드로 돌린다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+                "cap": "03-tokens-typo"
               }
             ]
           }
         },
         "ja": {
-          "headline": "TEXTUR 1、着用画像で\n服のディテールを保持",
-          "body": "TEXTUR 1はFLUX 3 Imageで服の細部を保つ着用画像を生成する。",
-          "mini_headline": "ファッション撮影向けTEXTUR 1",
+          "headline": "Penpot 2.20の\nMCPが複数ファイル対応",
+          "body": "Penpot 2.20はOAuthでMCPを接続し、エージェントが複数ファイルを扱う。",
+          "mini_headline": "Penpot 2.20 複数ファイルMCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "TEXTUR 1は、FLUX 3 Imageを基盤にモデル着用（on-model）のファッション画像をつくるGraswald AIの製品だ。Black Forest Labsのフォワードデプロイドエンジニアが Graswald AIのファッションチームと個別に開発を進め、ロゴやグラフィック、生地を元の製品どおりに保てるようにした。"
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
               },
               {
                 "t": "p",
-                "x": "汎用の画像モデルが生地の織りを変えたり、ロゴをゆがめたり、カットごとにアバターを変えたりすれば、その画像は製品を誤って伝えることになる。TEXTUR 1は元の製品のディテールを4K 解像度のまま引き継ぎ、デジタル撮影全体を通じて同じAIアバターを一貫して保つ。"
+                "x": "Penpot 2.20が登場した。AIエージェントを使うすべての人にとって大きなアップデートだ。Penpot MCPサーバーはダッシュボードから、しかも複数のファイルにまたがって同時に動作するようになり、数クリックでOAuth経由で接続できる。"
+              },
+              {
+                "t": "p",
+                "x": "これはPenpot MCPサーバーにとってこれまでで最大の前進だ。AIエージェントは、開いている一つのファイルに縛られなくなった。複数ファイルを同時に:デザインシステム、プロダクトファイル、ライブラリをまとめて接続し、エージェントにその間を行き来させられる。ダッシュボードから作業:エージェントはプロジェクトやファイルを検索、作成、複製、整理でき、常にユーザー自身の権限の範囲で動く。数クリックで接続:MCPクライアントはOAuthで接続するようになったため、Penpotでアクセスを承認するだけでよい。エージェントは新しいフィードバックチャネルを通じて、Penpotチームに直接フィードバックを送ることもできる。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+                "cap": "01-mcp-dashboard"
               },
               {
                 "t": "p",
-                "x": "ブラインドの一対一評価で、TEXTUR 1はNano Banana 2.1、Seedream 5.5、Muse Image、GPT Imageなど主要な画像モデルに対し、69%のケースで選ばれた。評価者は正確さで68%、ディテールで70%の比較においてこのモデルを選んだ。"
+                "x": "新規アカウントでは、WebGLレンダリングが最初から有効になった。複雑なファイルでも高速で、シェイプやボードの書き出し中にインターフェースが固まることもなくなった。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+                "cap": "02-webgl-render"
               },
               {
                 "t": "p",
-                "x": "G-STARのEelco Falkenaは「デニムはディテールに宿る。織り、ウォッシュ、ステッチだ」と語った。両社は次に、あらゆる承認、却下、レタッチがモデルに還元される学習ループを構築している。TEXTUR 1はGraswald AIを通じてファッションブランドに提供されている。"
+                "x": "デザイントークンのワークフローも滑らかになった。別のトークンを参照するタイポグラフィトークンを切り離せるようになり、カラートークンのタブでは検索フィールドにカーソルが置かれ、新しいget-file-tokensメソッドはファイルのデザイントークンを読み取ってCIパイプラインにそのまま渡せる。大きなファイルの保存は速くなり、サーバーが一時的に不調なときは自動で再試行し、どうしても保存できない場合はワークスペースを読み取り専用モードに切り替える。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+                "cap": "03-tokens-typo"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Graswald旗下\nTEXTUR 1留住服装细节",
-          "body": "Graswald AI的TEXTUR 1借FLUX 3 Image生成保真上身图。",
-          "mini_headline": "TEXTUR 1 用于时装拍摄",
+          "headline": "Penpot 2.20\nMCP服务器跨文件工作",
+          "body": "Penpot 2.20通过OAuth连接MCP服务器，让智能体跨设计系统与产品文件工作。",
+          "mini_headline": "Penpot 2.20 多文件 MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "TEXTUR 1 是 Graswald AI 面向上身时装图像的产品，由 FLUX 3 Image 驱动。Black Forest Labs 的前线部署工程师与 Graswald AI 的时装团队进行了定制开发，使其能忠实保留原商品的标志、图案和面料。"
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
               },
               {
                 "t": "p",
-                "x": "当通用图像模型改变面料织纹、扭曲标志，或在不同镜头间改换虚拟模特时，图像就无法真实呈现商品。TEXTUR 1 以 4K 分辨率完整承接原商品的细节，并在整场数字拍摄中保持同一个 AI 虚拟模特的一致。"
+                "x": "Penpot 2.20 正式发布，对所有使用 AI 智能体的人来说都是一次重要更新。Penpot MCP 服务器现在可以从仪表盘使用，并能同时跨多个文件工作，只需点击几下即可通过 OAuth 完成连接。"
+              },
+              {
+                "t": "p",
+                "x": "这是 Penpot MCP 服务器迄今最大的一步。AI 智能体不再局限于你打开的那一个文件。同时处理多个文件：将设计系统、产品文件和组件库连接在一起，让智能体在它们之间切换。从仪表盘工作：智能体可以查找、创建、复制和整理你的项目与文件，并始终遵循你自己的权限。点击几下即可连接：MCP 客户端现在通过 OAuth 连接，你只需在 Penpot 中批准访问。智能体还可以通过新的反馈渠道，直接向 Penpot 团队发送反馈。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+                "cap": "01-mcp-dashboard"
               },
               {
                 "t": "p",
-                "x": "在盲测一对一评估中，TEXTUR 1 与 Nano Banana 2.1、Seedream 5.5、Muse Image 和 GPT Image 等主流图像模型相比，在 69% 的情况下胜出。评估者在 68% 的比较中更认可其准确度，在 70% 的比较中更认可其细节。"
+                "x": "新账户现在默认开启 WebGL 渲染。处理复杂文件时速度更快，导出形状和画板时界面也不再卡住。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+                "cap": "02-webgl-render"
               },
               {
                 "t": "p",
-                "x": "G-STAR 的 Eelco Falkena 表示：“牛仔的灵魂在于细节：织纹、水洗、缝线。”接下来，双方正在搭建一个学习闭环，让每一次通过、驳回和修图都能回馈到模型中。时装品牌可通过 Graswald AI 使用 TEXTUR 1。"
+                "x": "设计令牌工作流更加顺畅：引用其他令牌的排版令牌现在可以解除关联，颜色令牌标签页会把光标放在搜索框中，新的 get-file-tokens 方法可读取文件的设计令牌，直接接入你的 CI 流水线。大文件保存更快，在服务器短暂故障后会自动重试，若文件确实无法保存，工作区会切换为只读模式。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+                "cap": "03-tokens-typo"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Penpot 2.20 lleva su servidor\nMCP a varios archivos",
+          "body": "Penpot 2.20 conecta su servidor MCP con OAuth y los agentes trabajan entre archivos de sistema de diseño y producto.",
+          "mini_headline": "Penpot 2.20: MCP multiarchivo",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+              },
+              {
+                "t": "p",
+                "x": "Ya está aquí Penpot 2.20, una versión importante para quien trabaja con agentes de AI. El servidor MCP de Penpot ahora funciona desde el panel y en varios archivos a la vez, y se conecta mediante OAuth en unos pocos clics."
+              },
+              {
+                "t": "p",
+                "x": "Es el mayor paso hasta ahora para el servidor MCP de Penpot. Tu agente de AI ya no está atado al único archivo que tienes abierto. Varios archivos a la vez: mantén conectados tu sistema de diseño, tus archivos de producto y tus bibliotecas, y deja que el agente se mueva entre ellos. Trabajo desde el panel: el agente puede buscar, crear, duplicar y organizar tus proyectos y archivos, siempre con tus propios permisos. Conexión en unos pocos clics: los clientes MCP ahora se conectan con OAuth, así que solo tienes que aprobar el acceso en Penpot. Tu agente también puede enviar comentarios directamente al equipo de Penpot a través de un nuevo canal de feedback."
+              },
+              {
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+                "cap": "01-mcp-dashboard"
+              },
+              {
+                "t": "p",
+                "x": "Las cuentas nuevas empiezan ahora con el renderizado WebGL activado. Es más rápido en archivos complejos, y exportar formas y tableros ya no congela la interfaz mientras trabaja."
+              },
+              {
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+                "cap": "02-webgl-render"
+              },
+              {
+                "t": "p",
+                "x": "Flujos de trabajo con tokens de diseño más fluidos: los tokens tipográficos que hacen referencia a otro token ya pueden desvincularse, la pestaña de tokens de color coloca el cursor en el campo de búsqueda y un nuevo método get-file-tokens lee los tokens de diseño de un archivo, listos para alimentar tu pipeline de CI. Guardar archivos grandes es más rápido, se reintenta automáticamente tras un breve fallo del servidor y el espacio de trabajo pasa a modo de solo lectura si un archivo de verdad no se puede guardar."
+              },
+              {
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+                "cap": "03-tokens-typo"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "TEXTUR 1 de Graswald conserva\nel detalle de la prenda",
-          "body": "TEXTUR 1 de Graswald AI usa FLUX 3 Image para generar imágenes de moda con modelo fieles al detalle de la prenda.",
-          "mini_headline": "TEXTUR 1 para fotos de moda",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "TEXTUR 1 es el producto de Graswald AI para imágenes de moda con modelo, impulsado por FLUX 3 Image. Los ingenieros de despliegue avanzado (forward deployed engineers) de Black Forest Labs trabajaron a medida con el equipo de moda de Graswald AI para que conserve logotipos, gráficos y tejidos fieles al producto original."
-              },
-              {
-                "t": "p",
-                "x": "Cuando un modelo de imagen de uso general altera la trama de un tejido, deforma un logotipo o cambia el avatar entre tomas, la imagen representa mal el producto. TEXTUR 1 traslada el detalle del producto original a 4K y mantiene el mismo avatar de AI de forma coherente durante toda una sesión digital."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
-              },
-              {
-                "t": "p",
-                "x": "En evaluaciones a ciegas cara a cara, TEXTUR 1 fue preferido en el 69% de los casos frente a los principales modelos de imagen, entre ellos Nano Banana 2.1, Seedream 5.5, Muse Image y GPT Image. Los evaluadores lo prefirieron por precisión en el 68% de las comparaciones y por detalle en el 70%."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
-              },
-              {
-                "t": "p",
-                "x": "“El denim vive en los detalles: la trama, el lavado, las costuras”, dijo Eelco Falkena, de G-STAR. Ahora, los socios construyen un ciclo de aprendizaje en el que cada aprobación, rechazo y retoque pueda retroalimentar el modelo. TEXTUR 1 está disponible para marcas de moda a través de Graswald AI."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "TEXTUR 1, 착용 컷\n옷 디테일 그대로",
-          "body": "TEXTUR 1은 FLUX 3 Image로 옷 디테일을 살린 착용 컷을 만든다.",
-          "mini_headline": "패션 촬영용 TEXTUR 1",
+          "headline": "Penpot 2.20의\nMCP 서버 여러 파일로",
+          "body": "Penpot 2.20 MCP 서버가 OAuth로 연결돼 여러 파일을 오간다.",
+          "mini_headline": "Penpot 2.20 다중 파일 MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "TEXTUR 1은 FLUX 3 Image 기반으로 모델 착용(on-model) 패션 이미지를 만드는 Graswald AI의 제품이다. Black Forest Labs의 현장 배치 엔지니어들이 Graswald AI 패션팀과 맞춤 작업을 진행해, 로고와 그래픽, 원단을 원래 제품 그대로 유지하도록 했다."
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
               },
               {
                 "t": "p",
-                "x": "범용 이미지 모델이 원단의 짜임을 바꾸거나 로고를 왜곡하거나 컷마다 아바타를 바꾸면, 그 이미지는 제품을 잘못 보여 주게 된다. TEXTUR 1은 원래 제품의 디테일을 4K 해상도로 그대로 옮기고, 디지털 촬영 전체에서 같은 AI 아바타를 일관되게 유지한다."
+                "x": "Penpot 2.20이 나왔다. AI 에이전트와 함께 일하는 모든 이에게 큰 업데이트다. Penpot MCP 서버는 이제 대시보드에서, 그리고 여러 파일에 걸쳐 동시에 작동하며, 몇 번의 클릭으로 OAuth를 통해 연결된다."
+              },
+              {
+                "t": "p",
+                "x": "Penpot MCP 서버로서는 지금까지 가장 큰 진전이다. AI 에이전트는 더 이상 열어 둔 파일 하나에 묶이지 않는다. 여러 파일 동시 작업: 디자인 시스템, 제품 파일, 라이브러리를 함께 연결해 두고 에이전트가 그 사이를 오가게 할 수 있다. 대시보드에서 작업: 에이전트가 프로젝트와 파일을 찾고, 만들고, 복제하고, 정리할 수 있으며, 언제나 사용자 본인의 권한 안에서 움직인다. 몇 번의 클릭으로 연결: 이제 MCP 클라이언트는 OAuth로 연결되므로 Penpot에서 접근을 승인하기만 하면 된다. 에이전트는 새 피드백 채널을 통해 Penpot 팀에 직접 피드백을 보낼 수도 있다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+                "cap": "01-mcp-dashboard"
               },
               {
                 "t": "p",
-                "x": "블라인드 일대일 평가에서 TEXTUR 1은 Nano Banana 2.1, Seedream 5.5, Muse Image, GPT Image 등 주요 이미지 모델과 비교해 69%의 경우 선호됐다. 평가자들은 정확도에서 68%, 디테일에서 70%의 비교에서 이 모델을 택했다."
+                "x": "새 계정은 이제 WebGL 렌더링이 켜진 상태로 시작한다. 복잡한 파일에서 더 빠르고, 도형과 보드를 내보내는 동안에도 인터페이스가 멈추지 않는다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+                "cap": "02-webgl-render"
               },
               {
                 "t": "p",
-                "x": "G-STAR의 Eelco Falkena는 “데님은 디테일에 있다. 짜임, 워싱, 스티칭이다”라고 말했다. 두 회사는 다음 단계로 모든 승인과 반려, 리터칭이 모델에 다시 반영되는 학습 루프를 만들고 있다. TEXTUR 1은 Graswald AI를 통해 패션 브랜드에 제공된다."
+                "x": "디자인 토큰 워크플로도 한층 매끄러워졌다. 다른 토큰을 참조하는 타이포그래피 토큰을 이제 분리할 수 있고, 색상 토큰 탭은 커서를 검색 필드에 놓으며, 새 get-file-tokens 메서드는 파일의 디자인 토큰을 읽어 CI 파이프라인에 바로 넘길 수 있다. 대용량 파일 저장은 더 빨라졌고, 서버가 잠시 멈추면 자동으로 다시 시도하며, 파일을 끝내 저장할 수 없으면 작업 공간을 읽기 전용 모드로 바꾼다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+                "cap": "03-tokens-typo"
               }
             ]
           }
         },
         "ja": {
-          "headline": "TEXTUR 1、着用画像で\n服のディテールを保持",
-          "body": "TEXTUR 1はFLUX 3 Imageで服の細部を保つ着用画像を生成する。",
-          "mini_headline": "ファッション撮影向けTEXTUR 1",
+          "headline": "Penpot 2.20の\nMCPが複数ファイル対応",
+          "body": "Penpot 2.20はOAuthでMCPを接続し、エージェントが複数ファイルを扱う。",
+          "mini_headline": "Penpot 2.20 複数ファイルMCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "TEXTUR 1は、FLUX 3 Imageを基盤にモデル着用（on-model）のファッション画像をつくるGraswald AIの製品だ。Black Forest Labsのフォワードデプロイドエンジニアが Graswald AIのファッションチームと個別に開発を進め、ロゴやグラフィック、生地を元の製品どおりに保てるようにした。"
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
               },
               {
                 "t": "p",
-                "x": "汎用の画像モデルが生地の織りを変えたり、ロゴをゆがめたり、カットごとにアバターを変えたりすれば、その画像は製品を誤って伝えることになる。TEXTUR 1は元の製品のディテールを4K 解像度のまま引き継ぎ、デジタル撮影全体を通じて同じAIアバターを一貫して保つ。"
+                "x": "Penpot 2.20が登場した。AIエージェントを使うすべての人にとって大きなアップデートだ。Penpot MCPサーバーはダッシュボードから、しかも複数のファイルにまたがって同時に動作するようになり、数クリックでOAuth経由で接続できる。"
+              },
+              {
+                "t": "p",
+                "x": "これはPenpot MCPサーバーにとってこれまでで最大の前進だ。AIエージェントは、開いている一つのファイルに縛られなくなった。複数ファイルを同時に:デザインシステム、プロダクトファイル、ライブラリをまとめて接続し、エージェントにその間を行き来させられる。ダッシュボードから作業:エージェントはプロジェクトやファイルを検索、作成、複製、整理でき、常にユーザー自身の権限の範囲で動く。数クリックで接続:MCPクライアントはOAuthで接続するようになったため、Penpotでアクセスを承認するだけでよい。エージェントは新しいフィードバックチャネルを通じて、Penpotチームに直接フィードバックを送ることもできる。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+                "cap": "01-mcp-dashboard"
               },
               {
                 "t": "p",
-                "x": "ブラインドの一対一評価で、TEXTUR 1はNano Banana 2.1、Seedream 5.5、Muse Image、GPT Imageなど主要な画像モデルに対し、69%のケースで選ばれた。評価者は正確さで68%、ディテールで70%の比較においてこのモデルを選んだ。"
+                "x": "新規アカウントでは、WebGLレンダリングが最初から有効になった。複雑なファイルでも高速で、シェイプやボードの書き出し中にインターフェースが固まることもなくなった。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+                "cap": "02-webgl-render"
               },
               {
                 "t": "p",
-                "x": "G-STARのEelco Falkenaは「デニムはディテールに宿る。織り、ウォッシュ、ステッチだ」と語った。両社は次に、あらゆる承認、却下、レタッチがモデルに還元される学習ループを構築している。TEXTUR 1はGraswald AIを通じてファッションブランドに提供されている。"
+                "x": "デザイントークンのワークフローも滑らかになった。別のトークンを参照するタイポグラフィトークンを切り離せるようになり、カラートークンのタブでは検索フィールドにカーソルが置かれ、新しいget-file-tokensメソッドはファイルのデザイントークンを読み取ってCIパイプラインにそのまま渡せる。大きなファイルの保存は速くなり、サーバーが一時的に不調なときは自動で再試行し、どうしても保存できない場合はワークスペースを読み取り専用モードに切り替える。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+                "cap": "03-tokens-typo"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Graswald旗下\nTEXTUR 1留住服装细节",
-          "body": "Graswald AI的TEXTUR 1借FLUX 3 Image生成保真上身图。",
-          "mini_headline": "TEXTUR 1 用于时装拍摄",
+          "headline": "Penpot 2.20\nMCP服务器跨文件工作",
+          "body": "Penpot 2.20通过OAuth连接MCP服务器，让智能体跨设计系统与产品文件工作。",
+          "mini_headline": "Penpot 2.20 多文件 MCP",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "TEXTUR 1 是 Graswald AI 面向上身时装图像的产品，由 FLUX 3 Image 驱动。Black Forest Labs 的前线部署工程师与 Graswald AI 的时装团队进行了定制开发，使其能忠实保留原商品的标志、图案和面料。"
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
               },
               {
                 "t": "p",
-                "x": "当通用图像模型改变面料织纹、扭曲标志，或在不同镜头间改换虚拟模特时，图像就无法真实呈现商品。TEXTUR 1 以 4K 分辨率完整承接原商品的细节，并在整场数字拍摄中保持同一个 AI 虚拟模特的一致。"
+                "x": "Penpot 2.20 正式发布，对所有使用 AI 智能体的人来说都是一次重要更新。Penpot MCP 服务器现在可以从仪表盘使用，并能同时跨多个文件工作，只需点击几下即可通过 OAuth 完成连接。"
+              },
+              {
+                "t": "p",
+                "x": "这是 Penpot MCP 服务器迄今最大的一步。AI 智能体不再局限于你打开的那一个文件。同时处理多个文件：将设计系统、产品文件和组件库连接在一起，让智能体在它们之间切换。从仪表盘工作：智能体可以查找、创建、复制和整理你的项目与文件，并始终遵循你自己的权限。点击几下即可连接：MCP 客户端现在通过 OAuth 连接，你只需在 Penpot 中批准访问。智能体还可以通过新的反馈渠道，直接向 Penpot 团队发送反馈。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/f61679a60344d5adaf85b42f5dc69c3621cb26c0-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+                "cap": "01-mcp-dashboard"
               },
               {
                 "t": "p",
-                "x": "在盲测一对一评估中，TEXTUR 1 与 Nano Banana 2.1、Seedream 5.5、Muse Image 和 GPT Image 等主流图像模型相比，在 69% 的情况下胜出。评估者在 68% 的比较中更认可其准确度，在 70% 的比较中更认可其细节。"
+                "x": "新账户现在默认开启 WebGL 渲染。处理复杂文件时速度更快，导出形状和画板时界面也不再卡住。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/970c26ae056209bb3101c1556952c3ad1d80e2b0-2720x1356.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+                "cap": "02-webgl-render"
               },
               {
                 "t": "p",
-                "x": "G-STAR 的 Eelco Falkena 表示：“牛仔的灵魂在于细节：织纹、水洗、缝线。”接下来，双方正在搭建一个学习闭环，让每一次通过、驳回和修图都能回馈到模型中。时装品牌可通过 Graswald AI 使用 TEXTUR 1。"
+                "x": "设计令牌工作流更加顺畅：引用其他令牌的排版令牌现在可以解除关联，颜色令牌标签页会把光标放在搜索框中，新的 get-file-tokens 方法可读取文件的设计令牌，直接接入你的 CI 流水线。大文件保存更快，在服务器短暂故障后会自动重试，若文件确实无法保存，工作区会切换为只读模式。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/2gpum2i6/production/5a71c8d971f5299b7df24083149b9550629320a5-3000x1688.png"
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+                "cap": "03-tokens-typo"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Penpot 2.20 lleva su servidor\nMCP a varios archivos",
+          "body": "Penpot 2.20 conecta su servidor MCP con OAuth y los agentes trabajan entre archivos de sistema de diseño y producto.",
+          "mini_headline": "Penpot 2.20: MCP multiarchivo",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+              },
+              {
+                "t": "p",
+                "x": "Ya está aquí Penpot 2.20, una versión importante para quien trabaja con agentes de AI. El servidor MCP de Penpot ahora funciona desde el panel y en varios archivos a la vez, y se conecta mediante OAuth en unos pocos clics."
+              },
+              {
+                "t": "p",
+                "x": "Es el mayor paso hasta ahora para el servidor MCP de Penpot. Tu agente de AI ya no está atado al único archivo que tienes abierto. Varios archivos a la vez: mantén conectados tu sistema de diseño, tus archivos de producto y tus bibliotecas, y deja que el agente se mueva entre ellos. Trabajo desde el panel: el agente puede buscar, crear, duplicar y organizar tus proyectos y archivos, siempre con tus propios permisos. Conexión en unos pocos clics: los clientes MCP ahora se conectan con OAuth, así que solo tienes que aprobar el acceso en Penpot. Tu agente también puede enviar comentarios directamente al equipo de Penpot a través de un nuevo canal de feedback."
+              },
+              {
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+                "cap": "01-mcp-dashboard"
+              },
+              {
+                "t": "p",
+                "x": "Las cuentas nuevas empiezan ahora con el renderizado WebGL activado. Es más rápido en archivos complejos, y exportar formas y tableros ya no congela la interfaz mientras trabaja."
+              },
+              {
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+                "cap": "02-webgl-render"
+              },
+              {
+                "t": "p",
+                "x": "Flujos de trabajo con tokens de diseño más fluidos: los tokens tipográficos que hacen referencia a otro token ya pueden desvincularse, la pestaña de tokens de color coloca el cursor en el campo de búsqueda y un nuevo método get-file-tokens lee los tokens de diseño de un archivo, listos para alimentar tu pipeline de CI. Guardar archivos grandes es más rápido, se reintenta automáticamente tras un breve fallo del servidor y el espacio de trabajo pasa a modo de solo lectura si un archivo de verdad no se puede guardar."
+              },
+              {
+                "t": "img",
+                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+                "cap": "03-tokens-typo"
               }
             ]
           }
@@ -1219,201 +697,165 @@
       }
     },
     {
-      "id": "meta-ai-label-penalty",
+      "id": "vercel-aisdk-71-steering",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Meta, AI 표시 없는\n콘텐츠 도달 줄인다",
-      "body": "Facebook·Instagram에서 사실적 AI 콘텐츠를 숨기면 도달이 준다.",
-      "mini_headline": "Meta, 미표시 AI에 불이익",
-      "tool": "AI Workflow",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
-      "accent": "#ff5a4d",
+      "headline": "Vercel AI SDK\n7.1 실행 중 조정 추가",
+      "body": "AI SDK 7.1이 AI 인터페이스에 실행 중 조정과 오디오 스트리밍을 더했다.",
+      "mini_headline": "AI SDK 7.1 출시",
+      "tool": "Figma",
+      "source": "Vercel",
+      "url": "https://vercel.com/blog/ai-sdk-7-1",
+      "accent": "#0070f3",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-            "cap": "Meta"
+            "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
           },
           {
             "t": "p",
-            "x": "Meta가 Facebook과 Instagram의 “사실적인” AI 생성(AI-generated) 콘텐츠 규정을 바꾼다. 지금까지는 모호한 “AI info” 라벨과 선택 사항인 “AI creator” 표시에 기댔고, 라벨을 달지 않은 계정에도 불이익은 없었다."
+            "x": "AI SDK 7.1을 오늘 내놓는다. AI SDK 7이 엔드투엔드 프로덕션 에이전트와 프레임워크를 만드는 기본 요소를 줬다면, 7.1은 이들이 대규모로 돌리는 장기 실행 작업과 루프를 다룰 제어 기능을 더한다. 진행 중인 턴의 방향을 바꾸고, 대규모 도구 세트로 넓히고, 스트림 도중 난 오류를 복구하고, 다중 프로세스 워크플로를 한 번의 실행으로 추적하는 기능이 들어갔다."
           },
           {
             "t": "p",
-            "x": "회사는 “누군가 AI-generated 콘텐츠를 실제 사진, 영상, 음성 녹음으로 착각할 만하다면 라벨이 필요하다”고 밝혔다. 사실적인 AI 이미지, 영상, 오디오에 “AI label” 옵션을 고르지 않은 크리에이터는 도달이 제한되고, 반복해서 어기면 계정 단위 제한을 받을 수 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-            "cap": "Meta"
+            "x": "주요 내용은 9개 범주로 나뉜다. 새 하네스 어댑터 다섯 개(Cline, Cursor, fx, GitHub Copilot, Grok Build)와 Codex용 턴 중간 조정, experimental_decide로 하는 타입 지정 결정, 백그라운드 텍스트·이미지 생성을 쓰는 배치 처리, 실행 중인 에이전트 수정과 후속 지시 대기열로 하는 조정, 음성 스트리밍·전사·번역과 연속 실시간 세션, useChat용 WebSocket 전송, 코드 모드와 도구 검색, 시작·상태 함수와 프레임 이미지·참조 입력을 갖춘 비동기 비디오 생성, 에이전트·스트리밍 제어, 끝으로 WorkflowAgent.generate()와 내구성 실행마다 OpenTelemetry 트레이스 하나를 남기는 내구성 에이전트다."
           },
           {
             "t": "p",
-            "x": "적발된 게시물에는 “AI content” 라벨이 붙고, Facebook에서는 “AI creator”가 “AI-generated Page”로 바뀐다. Instagram은 게시하는 도중 워터마크 같은 신호를 잡으면 크리에이터에게 알리고, 앱 카메라로 찍은 게시물에는 “captured with a camera” 라벨을 단다. 일부 AI 편집(AI-editing) 도구에서도 경고가 뜬다. Meta는 자사 기술이 “실수를 할 수 있다”고 인정했고, 사용자는 이의를 제기할 수 있다."
+            "x": "AI SDK는 출시 주기도 고정한다. 마이너 릴리스는 매달, 메이저 릴리스는 해마다 한 번 나온다. AI SDK 5 지원은 2026년 말에, AI SDK 6 지원은 2027년 6월 1일에 끝난다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Meta will cut reach for\nunlabeled AI content",
-          "body": "Facebook and Instagram creators who post realistic AI content without disclosing it will see their reach reduced.",
-          "mini_headline": "Meta penalizes unlabeled AI",
+          "headline": "Vercel AI SDK 7.1 adds\nmid-run steering",
+          "body": "AI SDK 7.1 adds mid-run steering, streaming audio, async video and agent tracing for teams building AI interfaces.",
+          "mini_headline": "AI SDK 7.1 ships",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-                "cap": "Meta"
+                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
               },
               {
                 "t": "p",
-                "x": "Meta is changing its rules for \"realistic\" AI-generated content on Facebook and Instagram. Until now it relied on vague \"AI info\" labels and an optional \"AI creator\" designation, and didn't penalize accounts that failed to label content."
+                "x": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process workflows as a single run."
               },
               {
                 "t": "p",
-                "x": "\"If someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label,\" the company says. Creators who don't select the \"AI label\" option on realistic AI images, video or audio will have their reach restricted; repeat offenders could face an account-level restriction."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-                "cap": "Meta"
+                "x": "Highlights across 9 categories: five new harness adapters (Cline, Cursor, fx, GitHub Copilot, and Grok Build) and mid-turn steering for Codex; typed decisions with experimental_decide; batch processing with background text and image generation; steering with corrections and queued follow-ups for running agents; streaming speech, transcription, and translation, continuous realtime sessions, and a WebSocket transport for useChat; code mode and tool search; async video generation with start and status functions, frame images, and reference inputs; agent and streaming controls; and durable agents with WorkflowAgent.generate() and one OpenTelemetry trace per durable run."
               },
               {
                 "t": "p",
-                "x": "Flagged posts will be labeled \"AI content,\" and on Facebook \"AI creator\" becomes \"AI-generated Page.\" Instagram will alert creators during posting when it detects watermarks and other signals, and add \"captured with a camera\" labels to posts from its in-app camera. Some AI-editing tools will also trigger the warnings; Meta admits its technology \"can make mistakes,\" and users can appeal."
+                "x": "AI SDK also moves to a fixed release cadence: monthly minor releases and one major release per year. AI SDK 5 support ends at the end of 2026. AI SDK 6 support ends on June 1, 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Meta, AI 표시 없는\n콘텐츠 도달 줄인다",
-          "body": "Facebook·Instagram에서 사실적 AI 콘텐츠를 숨기면 도달이 준다.",
-          "mini_headline": "Meta, 미표시 AI에 불이익",
+          "headline": "Vercel AI SDK\n7.1 실행 중 조정 추가",
+          "body": "AI SDK 7.1이 AI 인터페이스에 실행 중 조정과 오디오 스트리밍을 더했다.",
+          "mini_headline": "AI SDK 7.1 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-                "cap": "Meta"
+                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
               },
               {
                 "t": "p",
-                "x": "Meta가 Facebook과 Instagram의 “사실적인” AI 생성(AI-generated) 콘텐츠 규정을 바꾼다. 지금까지는 모호한 “AI info” 라벨과 선택 사항인 “AI creator” 표시에 기댔고, 라벨을 달지 않은 계정에도 불이익은 없었다."
+                "x": "AI SDK 7.1을 오늘 내놓는다. AI SDK 7이 엔드투엔드 프로덕션 에이전트와 프레임워크를 만드는 기본 요소를 줬다면, 7.1은 이들이 대규모로 돌리는 장기 실행 작업과 루프를 다룰 제어 기능을 더한다. 진행 중인 턴의 방향을 바꾸고, 대규모 도구 세트로 넓히고, 스트림 도중 난 오류를 복구하고, 다중 프로세스 워크플로를 한 번의 실행으로 추적하는 기능이 들어갔다."
               },
               {
                 "t": "p",
-                "x": "회사는 “누군가 AI-generated 콘텐츠를 실제 사진, 영상, 음성 녹음으로 착각할 만하다면 라벨이 필요하다”고 밝혔다. 사실적인 AI 이미지, 영상, 오디오에 “AI label” 옵션을 고르지 않은 크리에이터는 도달이 제한되고, 반복해서 어기면 계정 단위 제한을 받을 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-                "cap": "Meta"
+                "x": "주요 내용은 9개 범주로 나뉜다. 새 하네스 어댑터 다섯 개(Cline, Cursor, fx, GitHub Copilot, Grok Build)와 Codex용 턴 중간 조정, experimental_decide로 하는 타입 지정 결정, 백그라운드 텍스트·이미지 생성을 쓰는 배치 처리, 실행 중인 에이전트 수정과 후속 지시 대기열로 하는 조정, 음성 스트리밍·전사·번역과 연속 실시간 세션, useChat용 WebSocket 전송, 코드 모드와 도구 검색, 시작·상태 함수와 프레임 이미지·참조 입력을 갖춘 비동기 비디오 생성, 에이전트·스트리밍 제어, 끝으로 WorkflowAgent.generate()와 내구성 실행마다 OpenTelemetry 트레이스 하나를 남기는 내구성 에이전트다."
               },
               {
                 "t": "p",
-                "x": "적발된 게시물에는 “AI content” 라벨이 붙고, Facebook에서는 “AI creator”가 “AI-generated Page”로 바뀐다. Instagram은 게시하는 도중 워터마크 같은 신호를 잡으면 크리에이터에게 알리고, 앱 카메라로 찍은 게시물에는 “captured with a camera” 라벨을 단다. 일부 AI 편집(AI-editing) 도구에서도 경고가 뜬다. Meta는 자사 기술이 “실수를 할 수 있다”고 인정했고, 사용자는 이의를 제기할 수 있다."
+                "x": "AI SDK는 출시 주기도 고정한다. 마이너 릴리스는 매달, 메이저 릴리스는 해마다 한 번 나온다. AI SDK 5 지원은 2026년 말에, AI SDK 6 지원은 2027년 6월 1일에 끝난다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Meta、AI表示なしの\n投稿の拡散を制限へ",
-          "body": "FacebookとInstagramでは、写実的なAIを明示しない投稿のリーチが減る。",
-          "mini_headline": "Meta、無表示AIに罰則",
+          "headline": "Vercel AI SDK\n7.1が実行中の制御を追加",
+          "body": "AI SDK 7.1はAIインターフェース向けに実行中の制御や非同期動画を加えた。",
+          "mini_headline": "AI SDK 7.1リリース",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-                "cap": "Meta"
+                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
               },
               {
                 "t": "p",
-                "x": "MetaはFacebookとInstagramにおける「リアルな」AI-generatedコンテンツ(AI生成コンテンツ)のルールを変更する。これまでは曖昧な「AI info」ラベルと任意の「AI creator」表示に頼り、ラベルを付けないアカウントにペナルティを科していなかった。"
+                "x": "本日、AI SDK 7.1のリリースを発表する。AI SDK 7はエンドツーエンドの本番用エージェントやフレームワークを構築するための基本要素を提供した。7.1は、それらが大規模に実行する長時間タスクやループを管理するのに必要な制御を加える。進行中のターンの舵取り、大規模なツールセットへのスケール、ストリーム途中のエラーからの復旧、マルチプロセスのワークフローを単一の実行としてトレースする機能が含まれる。"
               },
               {
                 "t": "p",
-                "x": "同社は「AI-generatedコンテンツが本物の写真、動画、録音と無理なく見間違えられるなら、ラベルが必要だ」としている。リアルなAI画像、動画、音声で「AI label」オプションを選ばないクリエイターはリーチが制限され、違反を繰り返せばアカウント単位の制限を受ける可能性がある。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-                "cap": "Meta"
+                "x": "9カテゴリーにわたる主な内容は次のとおりだ。五つの新しいハーネスアダプター(Cline、Cursor、fx、GitHub Copilot、Grok Build)とCodex向けのターン途中の舵取り、experimental_decideによる型付きの判断、バックグラウンドでのテキスト・画像生成によるバッチ処理、実行中のエージェントへの修正やキューに入れたフォローアップによる舵取り、音声のストリーミング・文字起こし・翻訳と継続的なリアルタイムセッション、useChat向けのWebSocketトランスポート、コードモードとツール検索、開始・ステータス関数やフレーム画像、参照入力を備えた非同期動画生成、エージェントとストリーミングの制御、そしてWorkflowAgent.generate()と、耐久実行ごとに一つのOpenTelemetryトレースを備えた耐久エージェントである。"
               },
               {
                 "t": "p",
-                "x": "対象となった投稿には「AI content」のラベルが付き、Facebookでは「AI creator」が「AI-generated Page」に変わる。Instagramは投稿時に透かしなどのシグナルを検出するとクリエイターに警告し、アプリ内カメラで撮影した投稿には「captured with a camera」ラベルを付ける。一部のAI-editingツール(AI編集ツール)も警告の対象になる。Metaは自社技術が「間違えることがある」と認めており、ユーザーは異議を申し立てられる。"
+                "x": "AI SDKは固定のリリースサイクルにも移行する。マイナーリリースは毎月、メジャーリリースは年に一度だ。AI SDK 5のサポートは2026年末に、AI SDK 6のサポートは2027年6月1日に終了する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meta将削减未标注\nAI内容的触达",
-          "body": "在Facebook和Instagram发布逼真AI内容却未声明的创作者，触达将被削减。",
-          "mini_headline": "Meta处罚未标注AI内容",
+          "headline": "Vercel AI SDK\n7.1新增运行中引导",
+          "body": "AI SDK 7.1为构建AI界面的团队新增运行中引导、流式音频、异步视频和智能体追踪。",
+          "mini_headline": "AI SDK 7.1 发布",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-                "cap": "Meta"
+                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
               },
               {
                 "t": "p",
-                "x": "Meta正在调整Facebook和Instagram上“逼真”AI-generated内容（AI生成内容）的规则。此前，它依赖含糊的“AI info”标签和可选的“AI creator”标识，也不会处罚未给内容加标签的账号。"
+                "x": "今天我们宣布发布 AI SDK 7.1。AI SDK 7 为构建端到端生产级智能体和框架提供了基础组件，7.1 则加入了管理它们大规模运行的长时任务与循环所需的控制能力，包括引导进行中的轮次、扩展到大型工具集、从流式传输中途的错误中恢复，以及将多进程工作流作为单次运行进行追踪。"
               },
               {
                 "t": "p",
-                "x": "该公司表示：“如果有人可能合理地把AI-generated内容误认为真实的照片、视频或录音，就需要加标签。”未在逼真的AI图像、视频或音频上选择“AI label”选项的创作者，其触达将受到限制；屡次违规者可能面临账号层面的限制。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-                "cap": "Meta"
+                "x": "9 个类别的亮点：五个新的 harness 适配器（Cline、Cursor、fx、GitHub Copilot 和 Grok Build）以及面向 Codex 的轮次中途引导；通过 experimental_decide 实现类型化决策；借助后台文本与图像生成进行批处理；通过修正和排队的后续指令引导运行中的智能体；流式语音、转写和翻译，连续实时会话，以及面向 useChat 的 WebSocket 传输；代码模式与工具搜索；支持启动与状态函数、帧图像和参考输入的异步视频生成；智能体与流式控制；以及基于 WorkflowAgent.generate() 的持久化智能体，每次持久化运行对应一个 OpenTelemetry 追踪。"
               },
               {
                 "t": "p",
-                "x": "被标记的帖子将标注“AI content”，在Facebook上“AI creator”将改为“AI-generated Page”。Instagram在发布过程中检测到水印等信号时会提醒创作者，并为应用内相机拍摄的帖子加上“captured with a camera”标签。部分AI-editing（AI编辑）工具也会触发警告；Meta承认其技术“可能出错”，用户可以申诉。"
+                "x": "AI SDK 还将采用固定的发布节奏：每月发布次要版本，每年发布一次主要版本。AI SDK 5 的支持将于 2026 年底结束，AI SDK 6 的支持将于 2027 年 6 月 1 日结束。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meta reducirá el alcance del\ncontenido de AI sin etiqueta",
-          "body": "Los creadores de Facebook e Instagram que publiquen contenido de AI realista sin indicarlo verán reducido su alcance.",
-          "mini_headline": "Meta penaliza la AI sin etiqueta",
+          "headline": "Vercel AI SDK 7.1 incorpora\ncontrol a mitad de ejecución",
+          "body": "AI SDK 7.1 suma control en plena ejecución, video asíncrono y trazas de agentes para interfaces de AI.",
+          "mini_headline": "Llega AI SDK 7.1",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-                "cap": "Meta"
+                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
               },
               {
                 "t": "p",
-                "x": "Meta cambia sus normas sobre el contenido “realista” generado por AI (AI-generated) en Facebook e Instagram. Hasta ahora se apoyaba en vagas etiquetas “AI info” y en una designación opcional de “AI creator”, y no penalizaba a las cuentas que no etiquetaban su contenido."
+                "x": "Hoy anunciamos el lanzamiento de AI SDK 7.1. AI SDK 7 ofreció las primitivas para crear agentes y frameworks de producción de extremo a extremo, y 7.1 añade los controles necesarios para gestionar las tareas de larga duración y los bucles que ejecutan a escala. Eso incluye dirigir turnos en curso, escalar a grandes conjuntos de herramientas, recuperarse de errores a mitad del stream y trazar flujos de trabajo multiproceso como una sola ejecución."
               },
               {
                 "t": "p",
-                "x": "“Si alguien pudiera confundir razonablemente un contenido AI-generated con una foto, un vídeo o una grabación de audio reales, necesita una etiqueta”, afirma la compañía. Los creadores que no seleccionen la opción “AI label” en imágenes, vídeos o audio realistas de AI verán restringido su alcance; los reincidentes podrían sufrir una restricción a nivel de cuenta."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-                "cap": "Meta"
+                "x": "Novedades en 9 categorías: cinco nuevos adaptadores de harness (Cline, Cursor, fx, GitHub Copilot y Grok Build) y dirección a mitad de turno para Codex; decisiones tipadas con experimental_decide; procesamiento por lotes con generación de texto e imágenes en segundo plano; dirección de agentes en ejecución mediante correcciones e instrucciones de seguimiento en cola; voz, transcripción y traducción en streaming, sesiones continuas en tiempo real y un transporte WebSocket para useChat; modo de código y búsqueda de herramientas; generación asíncrona de video con funciones de inicio y estado, imágenes de fotogramas y entradas de referencia; controles de agentes y de streaming; y agentes duraderos con WorkflowAgent.generate() y una traza de OpenTelemetry por cada ejecución duradera."
               },
               {
                 "t": "p",
-                "x": "Las publicaciones señaladas llevarán la etiqueta “AI content” y, en Facebook, “AI creator” pasa a ser “AI-generated Page”. Instagram avisará a los creadores durante la publicación cuando detecte marcas de agua y otras señales, y añadirá etiquetas “captured with a camera” a las publicaciones hechas con su cámara integrada. Algunas herramientas de AI-editing también activarán los avisos; Meta admite que su tecnología “puede cometer errores” y los usuarios pueden apelar."
+                "x": "AI SDK también pasa a un calendario de lanzamientos fijo: versiones menores cada mes y una versión mayor al año. El soporte de AI SDK 5 termina a finales de 2026. El soporte de AI SDK 6 termina el 1 de junio de 2027."
               }
             ]
           }
@@ -1421,129 +863,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Meta, AI 표시 없는\n콘텐츠 도달 줄인다",
-          "body": "Facebook·Instagram에서 사실적 AI 콘텐츠를 숨기면 도달이 준다.",
-          "mini_headline": "Meta, 미표시 AI에 불이익",
+          "headline": "Vercel AI SDK\n7.1 실행 중 조정 추가",
+          "body": "AI SDK 7.1은 AI 인터페이스용 실행 중 조정·오디오 스트리밍을 더했다.",
+          "mini_headline": "AI SDK 7.1 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-                "cap": "Meta"
+                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
               },
               {
                 "t": "p",
-                "x": "Meta가 Facebook과 Instagram의 “사실적인” AI 생성(AI-generated) 콘텐츠 규정을 바꾼다. 지금까지는 모호한 “AI info” 라벨과 선택 사항인 “AI creator” 표시에 기댔고, 콘텐츠에 라벨을 달지 않은 계정에 불이익을 주지 않았다."
+                "x": "오늘 AI SDK 7.1 출시를 발표한다. AI SDK 7은 엔드투엔드 프로덕션 에이전트와 프레임워크를 만드는 기본 요소를 제공했고, 7.1은 이들이 대규모로 돌리는 장기 실행 작업과 루프를 관리하는 데 필요한 제어 기능을 더한다. 진행 중인 턴의 방향 조정, 대규모 도구 세트로의 확장, 스트림 도중 발생한 오류 복구, 다중 프로세스 워크플로를 하나의 실행으로 추적하는 기능이 여기에 포함된다."
               },
               {
                 "t": "p",
-                "x": "회사는 “누군가 AI-generated 콘텐츠를 실제 사진, 영상, 음성 녹음으로 착각할 만하다면 라벨이 필요하다”고 밝혔다. 사실적인 AI 이미지, 영상, 오디오에 “AI label” 옵션을 선택하지 않은 크리에이터는 도달이 제한되며, 반복 위반자는 계정 단위 제한을 받을 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-                "cap": "Meta"
+                "x": "9개 범주에 걸친 주요 내용은 다음과 같다. 새 하네스 어댑터 다섯 개(Cline, Cursor, fx, GitHub Copilot, Grok Build)와 Codex용 턴 중간 조정, experimental_decide를 이용한 타입 지정 결정, 백그라운드 텍스트·이미지 생성을 활용한 배치 처리, 실행 중인 에이전트에 대한 수정과 대기열 후속 지시를 통한 조정, 음성 스트리밍·전사·번역과 연속 실시간 세션, useChat용 WebSocket 전송, 코드 모드와 도구 검색, 시작·상태 함수와 프레임 이미지, 참조 입력을 갖춘 비동기 비디오 생성, 에이전트 및 스트리밍 제어, 그리고 WorkflowAgent.generate()와 내구성 실행마다 하나의 OpenTelemetry 트레이스를 제공하는 내구성 에이전트다."
               },
               {
                 "t": "p",
-                "x": "적발된 게시물에는 “AI content” 라벨이 붙고, Facebook에서는 “AI creator”가 “AI-generated Page”로 바뀐다. Instagram은 게시 과정에서 워터마크 등 신호를 감지하면 크리에이터에게 알리고, 앱 내 카메라로 찍은 게시물에는 “captured with a camera” 라벨을 붙인다. 일부 AI 편집(AI-editing) 도구도 경고를 띄운다. Meta는 자사 기술이 “실수를 할 수 있다”고 인정했으며, 사용자는 이의를 제기할 수 있다."
+                "x": "AI SDK는 고정된 출시 주기로도 전환한다. 마이너 릴리스는 매달, 메이저 릴리스는 매년 한 번 나온다. AI SDK 5 지원은 2026년 말에 끝나고, AI SDK 6 지원은 2027년 6월 1일에 끝난다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Meta、AI表示なしの\n投稿の拡散を制限へ",
-          "body": "FacebookとInstagramでは、写実的なAIを明示しない投稿のリーチが減る。",
-          "mini_headline": "Meta、無表示AIに罰則",
+          "headline": "Vercel AI SDK\n7.1が実行中の制御を追加",
+          "body": "AI SDK 7.1はAIインターフェース向けに実行中の制御や非同期動画を加えた。",
+          "mini_headline": "AI SDK 7.1リリース",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-                "cap": "Meta"
+                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
               },
               {
                 "t": "p",
-                "x": "MetaはFacebookとInstagramにおける「リアルな」AI-generatedコンテンツ(AI生成コンテンツ)のルールを変更する。これまでは曖昧な「AI info」ラベルと任意の「AI creator」表示に頼り、ラベルを付けないアカウントにペナルティを科していなかった。"
+                "x": "本日、AI SDK 7.1のリリースを発表する。AI SDK 7はエンドツーエンドの本番用エージェントやフレームワークを構築するための基本要素を提供した。7.1は、それらが大規模に実行する長時間タスクやループを管理するのに必要な制御を加える。進行中のターンの舵取り、大規模なツールセットへのスケール、ストリーム途中のエラーからの復旧、マルチプロセスのワークフローを単一の実行としてトレースする機能が含まれる。"
               },
               {
                 "t": "p",
-                "x": "同社は「AI-generatedコンテンツが本物の写真、動画、録音と無理なく見間違えられるなら、ラベルが必要だ」としている。リアルなAI画像、動画、音声で「AI label」オプションを選ばないクリエイターはリーチが制限され、違反を繰り返せばアカウント単位の制限を受ける可能性がある。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-                "cap": "Meta"
+                "x": "9カテゴリーにわたる主な内容は次のとおりだ。五つの新しいハーネスアダプター(Cline、Cursor、fx、GitHub Copilot、Grok Build)とCodex向けのターン途中の舵取り、experimental_decideによる型付きの判断、バックグラウンドでのテキスト・画像生成によるバッチ処理、実行中のエージェントへの修正やキューに入れたフォローアップによる舵取り、音声のストリーミング・文字起こし・翻訳と継続的なリアルタイムセッション、useChat向けのWebSocketトランスポート、コードモードとツール検索、開始・ステータス関数やフレーム画像、参照入力を備えた非同期動画生成、エージェントとストリーミングの制御、そしてWorkflowAgent.generate()と、耐久実行ごとに一つのOpenTelemetryトレースを備えた耐久エージェントである。"
               },
               {
                 "t": "p",
-                "x": "対象となった投稿には「AI content」のラベルが付き、Facebookでは「AI creator」が「AI-generated Page」に変わる。Instagramは投稿時に透かしなどのシグナルを検出するとクリエイターに警告し、アプリ内カメラで撮影した投稿には「captured with a camera」ラベルを付ける。一部のAI-editingツール(AI編集ツール)も警告の対象になる。Metaは自社技術が「間違えることがある」と認めており、ユーザーは異議を申し立てられる。"
+                "x": "AI SDKは固定のリリースサイクルにも移行する。マイナーリリースは毎月、メジャーリリースは年に一度だ。AI SDK 5のサポートは2026年末に、AI SDK 6のサポートは2027年6月1日に終了する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meta将削减未标注\nAI内容的触达",
-          "body": "在Facebook和Instagram发布逼真AI内容却未声明的创作者，触达将被削减。",
-          "mini_headline": "Meta处罚未标注AI内容",
+          "headline": "Vercel AI SDK\n7.1新增运行中引导",
+          "body": "AI SDK 7.1为构建AI界面的团队新增运行中引导、流式音频、异步视频和智能体追踪。",
+          "mini_headline": "AI SDK 7.1 发布",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-                "cap": "Meta"
+                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
               },
               {
                 "t": "p",
-                "x": "Meta正在调整Facebook和Instagram上“逼真”AI-generated内容（AI生成内容）的规则。此前，它依赖含糊的“AI info”标签和可选的“AI creator”标识，也不会处罚未给内容加标签的账号。"
+                "x": "今天我们宣布发布 AI SDK 7.1。AI SDK 7 为构建端到端生产级智能体和框架提供了基础组件，7.1 则加入了管理它们大规模运行的长时任务与循环所需的控制能力，包括引导进行中的轮次、扩展到大型工具集、从流式传输中途的错误中恢复，以及将多进程工作流作为单次运行进行追踪。"
               },
               {
                 "t": "p",
-                "x": "该公司表示：“如果有人可能合理地把AI-generated内容误认为真实的照片、视频或录音，就需要加标签。”未在逼真的AI图像、视频或音频上选择“AI label”选项的创作者，其触达将受到限制；屡次违规者可能面临账号层面的限制。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-                "cap": "Meta"
+                "x": "9 个类别的亮点：五个新的 harness 适配器（Cline、Cursor、fx、GitHub Copilot 和 Grok Build）以及面向 Codex 的轮次中途引导；通过 experimental_decide 实现类型化决策；借助后台文本与图像生成进行批处理；通过修正和排队的后续指令引导运行中的智能体；流式语音、转写和翻译，连续实时会话，以及面向 useChat 的 WebSocket 传输；代码模式与工具搜索；支持启动与状态函数、帧图像和参考输入的异步视频生成；智能体与流式控制；以及基于 WorkflowAgent.generate() 的持久化智能体，每次持久化运行对应一个 OpenTelemetry 追踪。"
               },
               {
                 "t": "p",
-                "x": "被标记的帖子将标注“AI content”，在Facebook上“AI creator”将改为“AI-generated Page”。Instagram在发布过程中检测到水印等信号时会提醒创作者，并为应用内相机拍摄的帖子加上“captured with a camera”标签。部分AI-editing（AI编辑）工具也会触发警告；Meta承认其技术“可能出错”，用户可以申诉。"
+                "x": "AI SDK 还将采用固定的发布节奏：每月发布次要版本，每年发布一次主要版本。AI SDK 5 的支持将于 2026 年底结束，AI SDK 6 的支持将于 2027 年 6 月 1 日结束。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meta reducirá el alcance del\ncontenido de AI sin etiqueta",
-          "body": "Los creadores de Facebook e Instagram que publiquen contenido de AI realista sin indicarlo verán reducido su alcance.",
-          "mini_headline": "Meta penaliza la AI sin etiqueta",
+          "headline": "Vercel AI SDK 7.1 incorpora\ncontrol a mitad de ejecución",
+          "body": "AI SDK 7.1 suma control en plena ejecución, video asíncrono y trazas de agentes para interfaces de AI.",
+          "mini_headline": "Llega AI SDK 7.1",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg",
-                "cap": "Meta"
+                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
               },
               {
                 "t": "p",
-                "x": "Meta cambia sus normas sobre el contenido “realista” generado por AI (AI-generated) en Facebook e Instagram. Hasta ahora se apoyaba en vagas etiquetas “AI info” y en una designación opcional de “AI creator”, y no penalizaba a las cuentas que no etiquetaban su contenido."
+                "x": "Hoy anunciamos el lanzamiento de AI SDK 7.1. AI SDK 7 ofreció las primitivas para crear agentes y frameworks de producción de extremo a extremo, y 7.1 añade los controles necesarios para gestionar las tareas de larga duración y los bucles que ejecutan a escala. Eso incluye dirigir turnos en curso, escalar a grandes conjuntos de herramientas, recuperarse de errores a mitad del stream y trazar flujos de trabajo multiproceso como una sola ejecución."
               },
               {
                 "t": "p",
-                "x": "“Si alguien pudiera confundir razonablemente un contenido AI-generated con una foto, un vídeo o una grabación de audio reales, necesita una etiqueta”, afirma la compañía. Los creadores que no seleccionen la opción “AI label” en imágenes, vídeos o audio realistas de AI verán restringido su alcance; los reincidentes podrían sufrir una restricción a nivel de cuenta."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/uploads/embed/it-bck4ll-1796165478.jpg",
-                "cap": "Meta"
+                "x": "Novedades en 9 categorías: cinco nuevos adaptadores de harness (Cline, Cursor, fx, GitHub Copilot y Grok Build) y dirección a mitad de turno para Codex; decisiones tipadas con experimental_decide; procesamiento por lotes con generación de texto e imágenes en segundo plano; dirección de agentes en ejecución mediante correcciones e instrucciones de seguimiento en cola; voz, transcripción y traducción en streaming, sesiones continuas en tiempo real y un transporte WebSocket para useChat; modo de código y búsqueda de herramientas; generación asíncrona de video con funciones de inicio y estado, imágenes de fotogramas y entradas de referencia; controles de agentes y de streaming; y agentes duraderos con WorkflowAgent.generate() y una traza de OpenTelemetry por cada ejecución duradera."
               },
               {
                 "t": "p",
-                "x": "Las publicaciones señaladas llevarán la etiqueta “AI content” y, en Facebook, “AI creator” pasa a ser “AI-generated Page”. Instagram avisará a los creadores durante la publicación cuando detecte marcas de agua y otras señales, y añadirá etiquetas “captured with a camera” a las publicaciones hechas con su cámara integrada. Algunas herramientas de AI-editing también activarán los avisos; Meta admite que su tecnología “puede cometer errores” y los usuarios pueden apelar."
+                "x": "AI SDK también pasa a un calendario de lanzamientos fijo: versiones menores cada mes y una versión mayor al año. El soporte de AI SDK 5 termina a finales de 2026. El soporte de AI SDK 6 termina el 1 de junio de 2027."
               }
             ]
           }
@@ -1551,261 +969,597 @@
       }
     },
     {
-      "id": "aircad-browser-cad-agent",
+      "id": "automattic-miles-wordpress",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Aircad, CAD를\n근본부터 다시 짠다",
-      "body": "Aircad는 브라우저 하나로 2D 도면과 3D 솔리드 모델링을 함께 다룬다.",
-      "mini_headline": "Aircad, 브라우저 속 CAD",
+      "headline": "WordPress용 AI를\nAutomattic이 인수",
+      "body": "Automattic이 WordPress AI 디자인 툴 Miles를 인수했다.",
+      "mini_headline": "Automattic, Miles 인수",
+      "tool": "Figma",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "accent": "#3b6bff",
+      "motif": "frame",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+            "cap": "Image Credits: Bryce Durbin / TechCrunch"
+          },
+          {
+            "t": "p",
+            "x": "WordPress.com 모회사 Automattic이 목요일, WordPress용 AI 디자인 에이전트 툴 Miles를 인수했다고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "Miles를 만든 사람은 Andy Peatling이다. 그가 세운 스타트업 BuddyPress도 2008년 Automattic에 인수됐다. Peatling은 이후 17년 넘게 Automattic에서 여러 역할을 맡다가 2025년 회사를 나와 Miles를 만들었다."
+          },
+          {
+            "t": "p",
+            "x": "툴은 텍스트 프롬프트나 기존 웹사이트, 문서에서 출발해 웹사이트 제작용 디자인 브리프와 방향을 잡아 준다. 에이전트가 테마와 톤, 이미지, 레이아웃을 여러 갈래로 제안하면 사용자는 최종 디자인이 나올 때까지 계속 다듬는다. 완성본은 블록 WordPress 테마로 내보내 편집을 이어 간다."
+          },
+          {
+            "t": "p",
+            "x": "Automattic CEO Matt Mullenweg는 블로그 글에서 Peatling이 Miles 개발을 이어 가며 다른 제품에도 힘을 보탠다고 전했다."
+          },
+          {
+            "t": "p",
+            "x": "Automattic은 AI 에이전트 활동이 늘면서 달라지는 웹에 맞춰 AI 제품 개발에 공을 들이고 있다. 이달 초에는 어떤 AI 에이전트로 만들었든 vibe-coded 앱과 웹사이트를 배포할 수 있는 인프라 툴 Spacefast를 내놨다."
+          },
+          {
+            "t": "p",
+            "x": "인수는 Automattic이 혼란스러운 시기에 이뤄졌다. 지난 몇 달 동안 임원이 잇따라 떠났고 이사회 내홍이 불거졌으며 전사 감원도 여러 차례 있었다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Automattic buys Miles, an AI\nsite designer for WordPress",
+          "body": "Automattic acquired Miles, an AI design agent for WordPress sites built by BuddyPress creator Andy Peatling.",
+          "mini_headline": "Automattic buys Miles",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+                "cap": "Image Credits: Bryce Durbin / TechCrunch"
+              },
+              {
+                "t": "p",
+                "x": "WordPress.com parent Automattic said on Thursday that it has acquired Miles, an AI design agent tool for WordPress."
+              },
+              {
+                "t": "p",
+                "x": "Miles is built by Andy Peatling, whose startup BuddyPress was also acquired by Automattic back in 2008. Peatling worked in various roles at the larger company for over 17 years after the acquisition and left in 2025 to create Miles."
+              },
+              {
+                "t": "p",
+                "x": "The tool can use text prompts, an existing website, or a document as a starting point to create a design brief and direction to build a website. The agent can suggest different themes, tones, imagery, and layout, and users can keep iterating till they get to the final design. Users can then export the final design as a block WordPress theme and continue editing it."
+              },
+              {
+                "t": "p",
+                "x": "In a blog post, Automattic CEO Matt Mullenweg said that Peatling will keep building Miles alongside contributing to other products."
+              },
+              {
+                "t": "p",
+                "x": "Automattic has been focusing on building AI products as the web changes thanks to the growing activity of AI agents. Earlier this month, it released an infrastructure tool called Spacefast to deploy vibe-coded apps and websites built with any AI agent."
+              },
+              {
+                "t": "p",
+                "x": "The acquisition comes during a tumultuous time for Automattic, which has seen executive departures, boardroom drama, and multiple layoffs across the company over the past few months."
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Automattic compra Miles,\ndiseñador AI para WordPress",
+          "body": "Automattic adquirió Miles, un agente AI de diseño para sitios WordPress de Andy Peatling, creador de BuddyPress.",
+          "mini_headline": "Automattic compra Miles",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+                "cap": "Image Credits: Bryce Durbin / TechCrunch"
+              },
+              {
+                "t": "p",
+                "x": "Automattic, empresa matriz de WordPress.com, anunció el jueves que adquirió Miles, una herramienta de agente de diseño con AI para WordPress."
+              },
+              {
+                "t": "p",
+                "x": "Miles es obra de Andy Peatling, cuya startup BuddyPress también fue adquirida por Automattic en 2008. Peatling ocupó varios puestos en la compañía durante más de 17 años tras la adquisición y se marchó en 2025 para crear Miles."
+              },
+              {
+                "t": "p",
+                "x": "La herramienta puede partir de instrucciones de texto, un sitio web existente o un documento para crear un brief de diseño y una dirección para construir un sitio web. El agente puede sugerir distintos temas, tonos, imágenes y maquetaciones, y los usuarios pueden seguir iterando hasta llegar al diseño final. Después pueden exportar ese diseño como un tema de bloques de WordPress y seguir editándolo."
+              },
+              {
+                "t": "p",
+                "x": "En una entrada de blog, el CEO de Automattic, Matt Mullenweg, dijo que Peatling seguirá desarrollando Miles mientras contribuye a otros productos."
+              },
+              {
+                "t": "p",
+                "x": "Automattic se ha centrado en crear productos de AI a medida que la web cambia por la creciente actividad de los agentes de AI. A principios de este mes lanzó Spacefast, una herramienta de infraestructura para desplegar apps y sitios web vibe-coded creados con cualquier agente de AI."
+              },
+              {
+                "t": "p",
+                "x": "La adquisición llega en un momento turbulento para Automattic, que en los últimos meses ha vivido salidas de directivos, tensiones en el consejo y varias rondas de despidos en toda la empresa."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "WordPress용 AI를\nAutomattic이 인수",
+          "body": "Automattic이 WordPress AI 디자인 툴 Miles를 인수했다.",
+          "mini_headline": "Automattic, Miles 인수",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+                "cap": "Image Credits: Bryce Durbin / TechCrunch"
+              },
+              {
+                "t": "p",
+                "x": "WordPress.com 모회사 Automattic이 목요일, WordPress용 AI 디자인 에이전트 툴 Miles를 인수했다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "Miles를 만든 사람은 Andy Peatling이다. 그가 세운 스타트업 BuddyPress도 2008년 Automattic에 인수됐다. Peatling은 이후 17년 넘게 Automattic에서 여러 역할을 맡다가 2025년 회사를 나와 Miles를 만들었다."
+              },
+              {
+                "t": "p",
+                "x": "툴은 텍스트 프롬프트나 기존 웹사이트, 문서에서 출발해 웹사이트 제작용 디자인 브리프와 방향을 잡아 준다. 에이전트가 테마와 톤, 이미지, 레이아웃을 여러 갈래로 제안하면 사용자는 최종 디자인이 나올 때까지 계속 다듬는다. 완성본은 블록 WordPress 테마로 내보내 편집을 이어 간다."
+              },
+              {
+                "t": "p",
+                "x": "Automattic CEO Matt Mullenweg는 블로그 글에서 Peatling이 Miles 개발을 이어 가며 다른 제품에도 힘을 보탠다고 전했다."
+              },
+              {
+                "t": "p",
+                "x": "Automattic은 AI 에이전트 활동이 늘면서 달라지는 웹에 맞춰 AI 제품 개발에 공을 들이고 있다. 이달 초에는 어떤 AI 에이전트로 만들었든 vibe-coded 앱과 웹사이트를 배포할 수 있는 인프라 툴 Spacefast를 내놨다."
+              },
+              {
+                "t": "p",
+                "x": "인수는 Automattic이 혼란스러운 시기에 이뤄졌다. 지난 몇 달 동안 임원이 잇따라 떠났고 이사회 내홍이 불거졌으며 전사 감원도 여러 차례 있었다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Automatticが\nWordPress用AI買収",
+          "body": "AutomatticがWordPress用AIデザインエージェントのMilesを買収した。",
+          "mini_headline": "AutomatticがMilesを買収",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+                "cap": "Image Credits: Bryce Durbin / TechCrunch"
+              },
+              {
+                "t": "p",
+                "x": "WordPress.comの親会社Automatticは木曜日、WordPress向けのAIデザインエージェントツールMilesを買収したと発表した。"
+              },
+              {
+                "t": "p",
+                "x": "Milesを開発したのはAndy Peatlingである。彼が立ち上げたスタートアップBuddyPressも2008年にAutomatticに買収されている。Peatlingは買収後17年以上にわたりAutomatticでさまざまな役割を担い、2025年に退社してMilesを立ち上げた。"
+              },
+              {
+                "t": "p",
+                "x": "このツールはテキストプロンプト、既存のウェブサイト、あるいは文書を出発点に、ウェブサイト構築のためのデザインブリーフと方向性を作成する。エージェントはテーマ、トーン、画像、レイアウトをさまざまに提案し、ユーザーは最終デザインに至るまで改良を重ねられる。完成したデザインはブロック型のWordPressテーマとして書き出し、さらに編集を続けられる。"
+              },
+              {
+                "t": "p",
+                "x": "Automattic CEOのMatt Mullenwegはブログ投稿で、Peatlingは他の製品にも貢献しながらMilesの開発を続けると述べた。"
+              },
+              {
+                "t": "p",
+                "x": "AutomatticはAIエージェントの活動拡大でウェブが変わるなか、AI製品の開発に注力している。今月初めには、任意のAIエージェントで作ったvibe-codedのアプリやウェブサイトをデプロイできるインフラツールSpacefastを公開した。"
+              },
+              {
+                "t": "p",
+                "x": "今回の買収は、Automatticにとって混乱の時期に行われた。同社はここ数カ月、幹部の離脱や取締役会をめぐる騒動、全社的な複数回のレイオフに見舞われている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Automattic收购\nWordPress AI工具",
+          "body": "Automattic收购了WordPress网站AI设计代理Miles。",
+          "mini_headline": "Automattic收购Miles",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+                "cap": "Image Credits: Bryce Durbin / TechCrunch"
+              },
+              {
+                "t": "p",
+                "x": "WordPress.com母公司Automattic周四表示，已收购面向WordPress的AI设计代理工具Miles。"
+              },
+              {
+                "t": "p",
+                "x": "Miles由Andy Peatling打造，他创办的初创公司BuddyPress早在2008年也被Automattic收购。收购之后，Peatling在Automattic担任多个职务超过17年，并于2025年离职创办Miles。"
+              },
+              {
+                "t": "p",
+                "x": "该工具可以文本提示、现有网站或文档为起点，生成建站所需的设计简报和方向。代理可以推荐不同的主题、风格、图像和布局，用户可不断迭代直至得到最终设计，随后可将最终设计导出为区块WordPress主题并继续编辑。"
+              },
+              {
+                "t": "p",
+                "x": "Automattic CEO Matt Mullenweg在一篇博客文章中表示，Peatling将在参与其他产品的同时继续开发Miles。"
+              },
+              {
+                "t": "p",
+                "x": "随着AI代理日益活跃、网络随之改变，Automattic一直专注于打造AI产品。本月早些时候，公司发布了基础设施工具Spacefast，用于部署由任意AI代理构建的vibe-coded应用和网站。"
+              },
+              {
+                "t": "p",
+                "x": "此次收购正值Automattic的动荡时期，过去几个月里，公司经历了高管离职、董事会风波以及多轮全公司范围的裁员。"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "es": {
+          "headline": "Automattic compra Miles,\ndiseñador AI para WordPress",
+          "body": "Automattic adquirió Miles, un agente AI de diseño para sitios WordPress de Andy Peatling, creador de BuddyPress.",
+          "mini_headline": "Automattic compra Miles",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+                "cap": "Image Credits: Bryce Durbin / TechCrunch"
+              },
+              {
+                "t": "p",
+                "x": "Automattic, empresa matriz de WordPress.com, anunció el jueves que adquirió Miles, una herramienta de agente de diseño con AI para WordPress."
+              },
+              {
+                "t": "p",
+                "x": "Miles es obra de Andy Peatling, cuya startup BuddyPress también fue adquirida por Automattic en 2008. Peatling ocupó varios puestos en la compañía durante más de 17 años tras la adquisición y se marchó en 2025 para crear Miles."
+              },
+              {
+                "t": "p",
+                "x": "La herramienta puede partir de instrucciones de texto, un sitio web existente o un documento para crear un brief de diseño y una dirección para construir un sitio web. El agente puede sugerir distintos temas, tonos, imágenes y maquetaciones, y los usuarios pueden seguir iterando hasta llegar al diseño final. Después pueden exportar ese diseño como un tema de bloques de WordPress y seguir editándolo."
+              },
+              {
+                "t": "p",
+                "x": "En una entrada de blog, el CEO de Automattic, Matt Mullenweg, dijo que Peatling seguirá desarrollando Miles mientras contribuye a otros productos."
+              },
+              {
+                "t": "p",
+                "x": "Automattic se ha centrado en crear productos de AI a medida que la web cambia por la creciente actividad de los agentes de AI. A principios de este mes lanzó Spacefast, una herramienta de infraestructura para desplegar apps y sitios web vibe-coded creados con cualquier agente de AI."
+              },
+              {
+                "t": "p",
+                "x": "La adquisición llega en un momento turbulento para Automattic, que en los últimos meses ha vivido salidas de directivos, tensiones en el consejo y varias rondas de despidos en toda la empresa."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "WordPress용 AI를\nAutomattic이 인수",
+          "body": "Automattic이 WordPress AI 디자인 툴 Miles를 인수했다.",
+          "mini_headline": "Automattic, Miles 인수",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+                "cap": "Image Credits: Bryce Durbin / TechCrunch"
+              },
+              {
+                "t": "p",
+                "x": "WordPress.com의 모회사 Automattic은 목요일 WordPress용 AI 디자인 에이전트 툴 Miles를 인수했다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "Miles는 Andy Peatling이 만들었다. 그가 세운 스타트업 BuddyPress 역시 2008년 Automattic에 인수됐다. Peatling은 인수 이후 17년 넘게 Automattic에서 여러 역할을 맡았고, 2025년 회사를 떠나 Miles를 만들었다."
+              },
+              {
+                "t": "p",
+                "x": "이 툴은 텍스트 프롬프트나 기존 웹사이트, 문서를 출발점 삼아 웹사이트 제작을 위한 디자인 브리프와 방향을 만든다. 에이전트는 테마와 톤, 이미지, 레이아웃을 다양하게 제안하고, 사용자는 최종 디자인에 이를 때까지 계속 다듬을 수 있다. 완성된 디자인은 블록 WordPress 테마로 내보내 이어서 편집할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Automattic CEO Matt Mullenweg는 블로그 글에서 Peatling이 다른 제품에도 기여하면서 Miles 개발을 이어 간다고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Automattic은 AI 에이전트 활동이 늘며 웹이 바뀌는 흐름에 맞춰 AI 제품 개발에 힘을 쏟고 있다. 이달 초에는 어떤 AI 에이전트로 만든 vibe-coded 앱과 웹사이트든 배포할 수 있는 인프라 툴 Spacefast를 내놓았다."
+              },
+              {
+                "t": "p",
+                "x": "이번 인수는 Automattic이 혼란을 겪는 시기에 이뤄졌다. 회사는 지난 몇 달 동안 임원 이탈과 이사회 내홍, 전사에 걸친 여러 차례의 감원을 겪었다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Automatticが\nWordPress用AI買収",
+          "body": "AutomatticがWordPress用AIデザインエージェントのMilesを買収した。",
+          "mini_headline": "AutomatticがMilesを買収",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+                "cap": "Image Credits: Bryce Durbin / TechCrunch"
+              },
+              {
+                "t": "p",
+                "x": "WordPress.comの親会社Automatticは木曜日、WordPress向けのAIデザインエージェントツールMilesを買収したと発表した。"
+              },
+              {
+                "t": "p",
+                "x": "Milesを開発したのはAndy Peatlingである。彼が立ち上げたスタートアップBuddyPressも2008年にAutomatticに買収されている。Peatlingは買収後17年以上にわたりAutomatticでさまざまな役割を担い、2025年に退社してMilesを立ち上げた。"
+              },
+              {
+                "t": "p",
+                "x": "このツールはテキストプロンプト、既存のウェブサイト、あるいは文書を出発点に、ウェブサイト構築のためのデザインブリーフと方向性を作成する。エージェントはテーマ、トーン、画像、レイアウトをさまざまに提案し、ユーザーは最終デザインに至るまで改良を重ねられる。完成したデザインはブロック型のWordPressテーマとして書き出し、さらに編集を続けられる。"
+              },
+              {
+                "t": "p",
+                "x": "Automattic CEOのMatt Mullenwegはブログ投稿で、Peatlingは他の製品にも貢献しながらMilesの開発を続けると述べた。"
+              },
+              {
+                "t": "p",
+                "x": "AutomatticはAIエージェントの活動拡大でウェブが変わるなか、AI製品の開発に注力している。今月初めには、任意のAIエージェントで作ったvibe-codedのアプリやウェブサイトをデプロイできるインフラツールSpacefastを公開した。"
+              },
+              {
+                "t": "p",
+                "x": "今回の買収は、Automatticにとって混乱の時期に行われた。同社はここ数カ月、幹部の離脱や取締役会をめぐる騒動、全社的な複数回のレイオフに見舞われている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Automattic收购\nWordPress AI工具",
+          "body": "Automattic收购了WordPress网站AI设计代理Miles。",
+          "mini_headline": "Automattic收购Miles",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+                "cap": "Image Credits: Bryce Durbin / TechCrunch"
+              },
+              {
+                "t": "p",
+                "x": "WordPress.com母公司Automattic周四表示，已收购面向WordPress的AI设计代理工具Miles。"
+              },
+              {
+                "t": "p",
+                "x": "Miles由Andy Peatling打造，他创办的初创公司BuddyPress早在2008年也被Automattic收购。收购之后，Peatling在Automattic担任多个职务超过17年，并于2025年离职创办Miles。"
+              },
+              {
+                "t": "p",
+                "x": "该工具可以文本提示、现有网站或文档为起点，生成建站所需的设计简报和方向。代理可以推荐不同的主题、风格、图像和布局，用户可不断迭代直至得到最终设计，随后可将最终设计导出为区块WordPress主题并继续编辑。"
+              },
+              {
+                "t": "p",
+                "x": "Automattic CEO Matt Mullenweg在一篇博客文章中表示，Peatling将在参与其他产品的同时继续开发Miles。"
+              },
+              {
+                "t": "p",
+                "x": "随着AI代理日益活跃、网络随之改变，Automattic一直专注于打造AI产品。本月早些时候，公司发布了基础设施工具Spacefast，用于部署由任意AI代理构建的vibe-coded应用和网站。"
+              },
+              {
+                "t": "p",
+                "x": "此次收购正值Automattic的动荡时期，过去几个月里，公司经历了高管离职、董事会风波以及多轮全公司范围的裁员。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "mistral-crashtral-physics",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Mistral 충돌 해석\nCrashtral로 수초에",
+      "body": "Mistral의 Crashtral은 정면 충돌 차량 변형을 수 초에 예측한다.",
+      "mini_headline": "Mistral의 Crashtral",
       "tool": "Text-to-CAD",
-      "source": "AEC Magazine",
-      "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
-      "accent": "#2ec5c5",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+      "accent": "#7928ca",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+            "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+            "cap": "GPT-Image-2 prompted by THE DECODER"
           },
           {
             "t": "p",
-            "x": "Higharc 공동 창업자이자 전 CTO인 Peter Boyer가 아홉 달 동안 혼자 만든 Aircad는 2D 도면, 3D 솔리드 모델링, 시각적 버전 비교(diff), 에이전트 명령줄을 브라우저 안에 담았다."
+            "x": "Mistral AI가 첫 물리 파운데이션 모델 “Mistral Crash Dynamics”, 일명 Crashtral을 공개했다. 회사 설명으로는 정면 충돌 때 차량이 어떻게 변형되는지를 단 몇 초 만에 계산한다. 정밀 시뮬레이션은 대형 컴퓨팅 클러스터에서도 한 번에 몇 시간씩 걸리곤 한다. Crashtral이 이런 방법이나 공식 인증을 대신하지는 않는다. 엔지니어가 개발 초기에 설계안을 더 많이 시험하게 돕는 게 목표다."
           },
           {
-            "t": "img",
-            "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-          },
-          {
-            "t": "p",
-            "x": "WebAssembly로 컴파일한 C++ 엔진이 WebGL2로 화면을 그리고, 오픈소스 Open Cascade 커널로 만든 3D NURBS 모델러가 들어 있다. DWG, DXF, STEP, Rhino 3DM 파일을 읽고 쓴다. 저장된 두 버전을 비교하면 추가·수정·삭제된 객체가 시각적 ‘diff’ 화면에 색으로 구분돼 나타난다."
-          },
-          {
-            "t": "img",
-            "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+            "t": "video",
+            "yt": "mx3PYbXOKj8"
           },
           {
             "t": "p",
-            "x": "Ask를 입력하면 AI 에이전트가 불려 나온다. 이 에이전트는 Aircad의 도구를 만들 때 쓴 것과 같은 JavaScript API에 연결돼 있다. 데모에서 에이전트는 네 피트가 넘는 치수 184개를 찾아냈고, 적용하기 전에 지울 대상을 로즈 핑크로 미리 보여 줬다. 프롬프트로 영구적인 도구를 만들게 할 수도 있고, Claude와 ChatGPT도 MCP로 같은 검토 과정을 거쳐 도면을 다룰 수 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+            "x": "Crashtral은 대규모 언어 모델과 같은 트랜스포머 아키텍처를 쓴다. 노드 수백만 개로 된 디지털 차량 메시를 토큰 수천 개로 나누고, 용접부·조인트·마운트에는 전용 토큰을 따로 둔다. 모델은 노드 단위 변형을 밀리미터 수준까지 계산하고 재료 응력을 다섯 밀리초 간격으로 추적한다."
           },
           {
             "t": "p",
-            "x": "요금제는 파일 세 개까지 쓸 수 있는 무료 플랜, 월 $29의 Pro 플랜, 편집자당 월 $35의 Team 플랜으로 나뉜다."
+            "x": "Mistral은 학습용으로 차량 설계 여덟 가지에 걸쳐 전체 차량 시뮬레이션을 40,000건 넘게 만들었고, 모델 크기는 29M 개에서 1.5B 개 파라미터까지 시험했다. Stellantis가 자체 기준 데이터로 이 모델을 검증하는 중이다. Mistral은 2027년 1월부터 Hugging Face에 모델 가중치를 공개할 계획이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Aircad rethinks CAD\nfrom first principles",
-          "body": "Aircad runs 2D drafting and 3D solid modelling in the browser, with visual version diffs and an agentic command line.",
-          "mini_headline": "Aircad: CAD in the browser",
+          "headline": "Mistral's Crashtral models\ncrash physics in seconds",
+          "body": "Mistral's Crashtral predicts full-vehicle front-impact deformation in seconds instead of hours.",
+          "mini_headline": "Mistral's Crashtral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+                "cap": "GPT-Image-2 prompted by THE DECODER"
               },
               {
                 "t": "p",
-                "x": "Built solo over nine months by Higharc co-founder and former CTO Peter Boyer, Aircad brings 2D drafting, 3D solid modelling, visual version diffs and an agentic command line to the browser."
+                "x": "Mistral AI has unveiled \"Mistral Crash Dynamics,\" or Crashtral, its first physics foundation model. The model calculates how a vehicle deforms during a frontal crash in just seconds, the company says. A single detailed simulation often takes several hours on large compute clusters. Crashtral won't replace these methods or official certifications. The goal is to let engineers test more design variants earlier in the process."
               },
               {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-              },
-              {
-                "t": "p",
-                "x": "A C++ engine compiled to WebAssembly renders through WebGL2, with a 3D NURBS modeller built on the open-source Open Cascade kernel. It reads and writes DWG, DXF, STEP and Rhino 3DM. Comparing two saved versions colour-codes added, modified or deleted entities in a visual ‘diff’ view."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+                "t": "video",
+                "yt": "mx3PYbXOKj8"
               },
               {
                 "t": "p",
-                "x": "Typing Ask invokes an AI agent wired into the same JavaScript API used to build Aircad’s tools. In a demo it found 184 dimensions over four feet and previewed their deletion in rose pink before applying. Users can prompt it to write persistent tools, and MCP lets Claude and ChatGPT drive drawings through the same review process."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+                "x": "Crashtral uses a transformer architecture, the same kind that powers large language models. It breaks down digital vehicle meshes made up of millions of nodes into a few thousand tokens; dedicated tokens represent welds, joints, and mounts. The model calculates node-level deformation down to the millimeter and tracks material stress at five-millisecond intervals."
               },
               {
                 "t": "p",
-                "x": "Aircad offers a three-file free tier, a $29 monthly Pro plan and a $35-per-editor monthly Team plan."
+                "x": "Mistral generated over 40,000 full-vehicle simulations across eight different vehicle designs for training, testing model sizes from 29 million to 1.5 billion parameters. Stellantis is testing the model against its own reference data. Starting in January 2027, Mistral plans to publish the model weights on Hugging Face."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Aircad, CAD를\n근본부터 다시 짠다",
-          "body": "Aircad는 브라우저 하나로 2D 도면과 3D 솔리드 모델링을 함께 다룬다.",
-          "mini_headline": "Aircad, 브라우저 속 CAD",
+          "headline": "Mistral 충돌 해석\nCrashtral로 수초에",
+          "body": "Mistral의 Crashtral은 정면 충돌 차량 변형을 수 초에 예측한다.",
+          "mini_headline": "Mistral의 Crashtral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+                "cap": "GPT-Image-2 prompted by THE DECODER"
               },
               {
                 "t": "p",
-                "x": "Higharc 공동 창업자이자 전 CTO인 Peter Boyer가 아홉 달 동안 혼자 만든 Aircad는 2D 도면, 3D 솔리드 모델링, 시각적 버전 비교(diff), 에이전트 명령줄을 브라우저 안에 담았다."
+                "x": "Mistral AI가 첫 물리 파운데이션 모델 “Mistral Crash Dynamics”, 일명 Crashtral을 공개했다. 회사 설명으로는 정면 충돌 때 차량이 어떻게 변형되는지를 단 몇 초 만에 계산한다. 정밀 시뮬레이션은 대형 컴퓨팅 클러스터에서도 한 번에 몇 시간씩 걸리곤 한다. Crashtral이 이런 방법이나 공식 인증을 대신하지는 않는다. 엔지니어가 개발 초기에 설계안을 더 많이 시험하게 돕는 게 목표다."
               },
               {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-              },
-              {
-                "t": "p",
-                "x": "WebAssembly로 컴파일한 C++ 엔진이 WebGL2로 화면을 그리고, 오픈소스 Open Cascade 커널로 만든 3D NURBS 모델러가 들어 있다. DWG, DXF, STEP, Rhino 3DM 파일을 읽고 쓴다. 저장된 두 버전을 비교하면 추가·수정·삭제된 객체가 시각적 ‘diff’ 화면에 색으로 구분돼 나타난다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+                "t": "video",
+                "yt": "mx3PYbXOKj8"
               },
               {
                 "t": "p",
-                "x": "Ask를 입력하면 AI 에이전트가 불려 나온다. 이 에이전트는 Aircad의 도구를 만들 때 쓴 것과 같은 JavaScript API에 연결돼 있다. 데모에서 에이전트는 네 피트가 넘는 치수 184개를 찾아냈고, 적용하기 전에 지울 대상을 로즈 핑크로 미리 보여 줬다. 프롬프트로 영구적인 도구를 만들게 할 수도 있고, Claude와 ChatGPT도 MCP로 같은 검토 과정을 거쳐 도면을 다룰 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+                "x": "Crashtral은 대규모 언어 모델과 같은 트랜스포머 아키텍처를 쓴다. 노드 수백만 개로 된 디지털 차량 메시를 토큰 수천 개로 나누고, 용접부·조인트·마운트에는 전용 토큰을 따로 둔다. 모델은 노드 단위 변형을 밀리미터 수준까지 계산하고 재료 응력을 다섯 밀리초 간격으로 추적한다."
               },
               {
                 "t": "p",
-                "x": "요금제는 파일 세 개까지 쓸 수 있는 무료 플랜, 월 $29의 Pro 플랜, 편집자당 월 $35의 Team 플랜으로 나뉜다."
+                "x": "Mistral은 학습용으로 차량 설계 여덟 가지에 걸쳐 전체 차량 시뮬레이션을 40,000건 넘게 만들었고, 모델 크기는 29M 개에서 1.5B 개 파라미터까지 시험했다. Stellantis가 자체 기준 데이터로 이 모델을 검증하는 중이다. Mistral은 2027년 1월부터 Hugging Face에 모델 가중치를 공개할 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Aircad、CADを\n原理から再考する",
-          "body": "Aircadは2D製図と3Dソリッドモデリングをブラウザ上で実行するCADだ。",
-          "mini_headline": "Aircad、ブラウザで動くCAD",
+          "headline": "Mistral、衝突解析を\nCrashtralで数秒に",
+          "body": "MistralのCrashtralは車両の正面衝突変形を数時間ではなく数秒で予測する。",
+          "mini_headline": "MistralのCrashtral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+                "cap": "GPT-Image-2 prompted by THE DECODER"
               },
               {
                 "t": "p",
-                "x": "Higharcの共同創業者で元CTOのPeter Boyerが九カ月かけて単独で開発したAircadは、2D製図、3Dソリッドモデリング、視覚的なバージョン差分、エージェント型コマンドラインをブラウザにもたらす。"
+                "x": "Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics」、通称Crashtralを発表した。同社によると、このモデルは正面衝突時に車両がどう変形するかをわずか数秒で計算する。詳細なシミュレーションは、大規模な計算クラスターでも一回あたり数時間かかることが多い。Crashtralはこうした手法や公式認証を置き換えるものではない。狙いは、エンジニアが開発の早い段階でより多くの設計案を試せるようにすることだ。"
               },
               {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-              },
-              {
-                "t": "p",
-                "x": "WebAssemblyにコンパイルしたC++エンジンがWebGL2で描画し、オープンソースのOpen Cascadeカーネル上に構築した3D NURBSモデラーを備える。DWG、DXF、STEP、Rhino 3DMの読み書きに対応する。保存済みの二つのバージョンを比較すると、追加・変更・削除された要素が視覚的な「diff」ビューで色分けされる。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+                "t": "video",
+                "yt": "mx3PYbXOKj8"
               },
               {
                 "t": "p",
-                "x": "Askと入力すると、Aircadのツール開発に使われたのと同じJavaScript APIにつながるAIエージェントが呼び出される。デモでは四フィートを超える寸法を184個見つけ、適用前に削除対象をローズピンクでプレビューした。ユーザーはプロンプトで永続的なツールを書かせることができ、MCPによってClaudeやChatGPTも同じレビュー手順を経て図面を操作できる。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+                "x": "Crashtralは、大規模言語モデルを動かすのと同じトランスフォーマーアーキテクチャを採用している。数百万のノードからなるデジタル車両メッシュを数千のトークンに分解し、溶接部、ジョイント、マウントは専用のトークンで表現する。モデルはノード単位の変形をミリ単位まで計算し、五ミリ秒間隔で材料の応力を追跡する。"
               },
               {
                 "t": "p",
-                "x": "Aircadは三ファイルまでの無料プラン、月額$29のProプラン、編集者ごとに月額$35のTeamプランを提供する。"
+                "x": "Mistralは学習用に、八種類の車両設計にわたって40,000件を超える車両全体のシミュレーションを生成し、29M から1.5B までのパラメータ数でモデルサイズを検証した。Stellantisは自社の参照データを使ってこのモデルを検証している。Mistralは2027年1月から、Hugging Faceでモデルの重みを公開する予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Aircad从第一性原理\n重新思考CAD",
-          "body": "Aircad在浏览器中运行2D绘图与3D实体建模，并提供可视化版本差异和智能体命令行。",
-          "mini_headline": "Aircad：浏览器里的CAD",
+          "headline": "Mistral碰撞物理\nCrashtral秒级完成",
+          "body": "Mistral的Crashtral能在数秒而非数小时内预测整车正面碰撞变形。",
+          "mini_headline": "Mistral 的 Crashtral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+                "cap": "GPT-Image-2 prompted by THE DECODER"
               },
               {
                 "t": "p",
-                "x": "Aircad由Higharc联合创始人、前CTO Peter Boyer独自用九个月打造，把2D绘图、3D实体建模、可视化版本差异和智能体命令行带进浏览器。"
+                "x": "Mistral AI 发布了其首个物理基础模型“Mistral Crash Dynamics”，又称 Crashtral。该公司表示，这一模型只需几秒就能算出车辆在正面碰撞中的变形情况。而一次精细仿真在大型计算集群上往往需要数小时。Crashtral 不会取代这些方法或官方认证，目标是让工程师在流程早期测试更多设计方案。"
               },
               {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-              },
-              {
-                "t": "p",
-                "x": "其C++引擎编译为WebAssembly，通过WebGL2渲染，并配有基于开源Open Cascade内核的3D NURBS建模器。它可读写DWG、DXF、STEP和Rhino 3DM。比较两个已保存的版本时，新增、修改或删除的对象会在可视化“diff”视图中以颜色区分。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+                "t": "video",
+                "yt": "mx3PYbXOKj8"
               },
               {
                 "t": "p",
-                "x": "输入Ask即可调用一个AI智能体，它接入的正是构建Aircad各项工具所用的同一套JavaScript API。在演示中，它找出184个超过四英尺的尺寸标注，并在执行前以玫瑰粉色预览删除效果。用户可通过提示让它编写可长期使用的工具，MCP则让Claude和ChatGPT经由同样的审核流程操作图纸。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+                "x": "Crashtral 采用与大语言模型相同的 transformer 架构。它将由数百万个节点组成的数字车辆网格拆分为几千个 token，并用专门的 token 表示焊点、接头和支座。模型可将节点级变形计算到毫米级，并以五毫秒为间隔追踪材料应力。"
               },
               {
                 "t": "p",
-                "x": "Aircad提供可用三个文件的免费方案、每月$29的Pro方案，以及每位编辑者每月$35的Team方案。"
+                "x": "Mistral 为训练生成了覆盖八种车型设计的超过 40,000 次整车仿真，并测试了从 29M 到 1.5B 参数的不同模型规模。Stellantis 正在用自己的参考数据测试该模型。Mistral 计划从 2027 年 1 月起在 Hugging Face 上公开模型权重。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aircad replantea el CAD\ndesde sus principios",
-          "body": "Aircad ejecuta dibujo 2D y modelado sólido 3D en el navegador, con diffs de versiones y línea de comandos agéntica.",
-          "mini_headline": "Aircad: CAD en el navegador",
+          "headline": "Crashtral de Mistral modela\nfísica de choques en segundos",
+          "body": "Crashtral de Mistral predice la deformación de un vehículo completo en un impacto frontal en segundos, no en horas.",
+          "mini_headline": "Crashtral de Mistral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+                "cap": "GPT-Image-2 prompted by THE DECODER"
               },
               {
                 "t": "p",
-                "x": "Desarrollado en solitario durante nueve meses por Peter Boyer, cofundador y ex CTO de Higharc, Aircad lleva al navegador el dibujo 2D, el modelado sólido 3D, las comparaciones visuales de versiones y una línea de comandos agéntica."
+                "x": "Mistral AI presentó «Mistral Crash Dynamics», o Crashtral, su primer modelo fundacional de física. Según la empresa, el modelo calcula en apenas segundos cómo se deforma un vehículo durante un choque frontal. Una sola simulación detallada suele tardar varias horas en grandes clústeres de cómputo. Crashtral no sustituirá esos métodos ni las certificaciones oficiales. El objetivo es que los ingenieros prueben más variantes de diseño en fases más tempranas del proceso."
               },
               {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Un motor en C++ compilado a WebAssembly renderiza mediante WebGL2, con un modelador NURBS 3D basado en el núcleo de código abierto Open Cascade. Lee y escribe DWG, DXF, STEP y Rhino 3DM. Al comparar dos versiones guardadas, las entidades añadidas, modificadas o eliminadas se marcan por colores en una vista visual de ‘diff’."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+                "t": "video",
+                "yt": "mx3PYbXOKj8"
               },
               {
                 "t": "p",
-                "x": "Al escribir Ask se invoca un agente de AI conectado a la misma JavaScript API usada para construir las herramientas de Aircad. En una demostración, encontró 184 cotas de más de cuatro pies y previsualizó su eliminación en rosa antes de aplicarla. Los usuarios pueden pedirle que escriba herramientas persistentes, y MCP permite que Claude y ChatGPT manejen los dibujos con el mismo proceso de revisión."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+                "x": "Crashtral usa una arquitectura transformer, la misma que impulsa los grandes modelos de lenguaje. Descompone mallas digitales de vehículos formadas por millones de nodos en unos pocos miles de tokens; tokens específicos representan soldaduras, uniones y anclajes. El modelo calcula la deformación de cada nodo con precisión milimétrica y sigue la tensión del material a intervalos de cinco milisegundos."
               },
               {
                 "t": "p",
-                "x": "Aircad ofrece un nivel gratuito de tres archivos, un plan Pro de $29 al mes y un plan Team de $35 al mes por editor."
+                "x": "Para el entrenamiento, Mistral generó más de 40,000 simulaciones de vehículos completos a partir de ocho diseños distintos y probó tamaños de modelo de 29 millones a 1.5 mil millones de parámetros. Stellantis está probando el modelo con sus propios datos de referencia. A partir de enero de 2027, Mistral prevé publicar los pesos del modelo en Hugging Face."
               }
             ]
           }
@@ -1813,169 +1567,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Aircad, CAD를\n근본부터 다시 짠다",
-          "body": "Aircad는 브라우저에서 2D 도면과 3D 솔리드 모델링을 함께 지원한다.",
-          "mini_headline": "Aircad, 브라우저 속 CAD",
+          "headline": "Mistral 충돌 해석\nCrashtral로 수초에",
+          "body": "Mistral의 Crashtral은 정면 충돌 차량 변형을 수 초에 예측한다.",
+          "mini_headline": "Mistral의 Crashtral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+                "cap": "GPT-Image-2 prompted by THE DECODER"
               },
               {
                 "t": "p",
-                "x": "Higharc 공동 창업자이자 전 CTO인 Peter Boyer가 아홉 달 동안 혼자 만든 Aircad는 2D 도면, 3D 솔리드 모델링, 시각적 버전 비교(diff), 에이전트 명령줄을 브라우저로 가져온다."
+                "x": "Mistral AI가 첫 물리 파운데이션 모델 “Mistral Crash Dynamics”, 일명 Crashtral을 공개했다. 회사에 따르면 이 모델은 정면 충돌 때 차량이 어떻게 변형되는지를 단 몇 초 만에 계산한다. 정밀한 시뮬레이션 한 번에는 대형 컴퓨팅 클러스터에서 흔히 몇 시간이 걸린다. Crashtral이 이런 방법이나 공식 인증을 대체하지는 않는다. 목표는 엔지니어가 개발 초기에 더 많은 설계안을 시험하도록 돕는 것이다."
               },
               {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-              },
-              {
-                "t": "p",
-                "x": "WebAssembly로 컴파일한 C++ 엔진이 WebGL2로 렌더링하며, 오픈소스 Open Cascade 커널 기반의 3D NURBS 모델러를 갖췄다. DWG, DXF, STEP, Rhino 3DM 파일을 읽고 쓴다. 저장된 두 버전을 비교하면 추가·수정·삭제된 객체가 시각적 ‘diff’ 화면에서 색으로 구분된다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+                "t": "video",
+                "yt": "mx3PYbXOKj8"
               },
               {
                 "t": "p",
-                "x": "Ask를 입력하면 Aircad의 도구를 만드는 데 쓴 것과 같은 JavaScript API에 연결된 AI 에이전트가 호출된다. 데모에서 에이전트는 네 피트가 넘는 치수 184개를 찾아, 적용 전에 삭제 대상을 로즈 핑크로 미리 보여 줬다. 사용자는 프롬프트로 영구적인 도구를 작성하게 할 수 있고, MCP를 통해 Claude와 ChatGPT도 같은 검토 과정을 거쳐 도면을 다룰 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+                "x": "Crashtral은 대규모 언어 모델을 구동하는 것과 같은 트랜스포머 아키텍처를 쓴다. 수백만 개 노드로 이뤄진 디지털 차량 메시를 수천 개 토큰으로 나누고, 용접부·조인트·마운트는 전용 토큰으로 표현한다. 모델은 노드 단위 변형을 밀리미터 수준까지 계산하고, 다섯 밀리초 간격으로 재료 응력을 추적한다."
               },
               {
                 "t": "p",
-                "x": "Aircad는 파일 세 개까지 쓸 수 있는 무료 플랜, 월 $29의 Pro 플랜, 편집자당 월 $35의 Team 플랜을 제공한다."
+                "x": "Mistral은 학습을 위해 여덟 가지 차량 설계에 걸쳐 40,000건이 넘는 전체 차량 시뮬레이션을 생성했고, 29M 개에서 1.5B 개 파라미터까지 모델 크기를 시험했다. Stellantis는 자체 기준 데이터로 이 모델을 검증하고 있다. Mistral은 2027년 1월부터 Hugging Face에 모델 가중치를 공개할 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Aircad、CADを\n原理から再考する",
-          "body": "Aircadは2D製図と3Dソリッドモデリングをブラウザ上で実行するCADだ。",
-          "mini_headline": "Aircad、ブラウザで動くCAD",
+          "headline": "Mistral、衝突解析を\nCrashtralで数秒に",
+          "body": "MistralのCrashtralは車両の正面衝突変形を数時間ではなく数秒で予測する。",
+          "mini_headline": "MistralのCrashtral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+                "cap": "GPT-Image-2 prompted by THE DECODER"
               },
               {
                 "t": "p",
-                "x": "Higharcの共同創業者で元CTOのPeter Boyerが九カ月かけて単独で開発したAircadは、2D製図、3Dソリッドモデリング、視覚的なバージョン差分、エージェント型コマンドラインをブラウザにもたらす。"
+                "x": "Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics」、通称Crashtralを発表した。同社によると、このモデルは正面衝突時に車両がどう変形するかをわずか数秒で計算する。詳細なシミュレーションは、大規模な計算クラスターでも一回あたり数時間かかることが多い。Crashtralはこうした手法や公式認証を置き換えるものではない。狙いは、エンジニアが開発の早い段階でより多くの設計案を試せるようにすることだ。"
               },
               {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-              },
-              {
-                "t": "p",
-                "x": "WebAssemblyにコンパイルしたC++エンジンがWebGL2で描画し、オープンソースのOpen Cascadeカーネル上に構築した3D NURBSモデラーを備える。DWG、DXF、STEP、Rhino 3DMの読み書きに対応する。保存済みの二つのバージョンを比較すると、追加・変更・削除された要素が視覚的な「diff」ビューで色分けされる。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+                "t": "video",
+                "yt": "mx3PYbXOKj8"
               },
               {
                 "t": "p",
-                "x": "Askと入力すると、Aircadのツール開発に使われたのと同じJavaScript APIにつながるAIエージェントが呼び出される。デモでは四フィートを超える寸法を184個見つけ、適用前に削除対象をローズピンクでプレビューした。ユーザーはプロンプトで永続的なツールを書かせることができ、MCPによってClaudeやChatGPTも同じレビュー手順を経て図面を操作できる。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+                "x": "Crashtralは、大規模言語モデルを動かすのと同じトランスフォーマーアーキテクチャを採用している。数百万のノードからなるデジタル車両メッシュを数千のトークンに分解し、溶接部、ジョイント、マウントは専用のトークンで表現する。モデルはノード単位の変形をミリ単位まで計算し、五ミリ秒間隔で材料の応力を追跡する。"
               },
               {
                 "t": "p",
-                "x": "Aircadは三ファイルまでの無料プラン、月額$29のProプラン、編集者ごとに月額$35のTeamプランを提供する。"
+                "x": "Mistralは学習用に、八種類の車両設計にわたって40,000件を超える車両全体のシミュレーションを生成し、29M から1.5B までのパラメータ数でモデルサイズを検証した。Stellantisは自社の参照データを使ってこのモデルを検証している。Mistralは2027年1月から、Hugging Faceでモデルの重みを公開する予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Aircad从第一性原理\n重新思考CAD",
-          "body": "Aircad在浏览器中运行2D绘图与3D实体建模，并提供可视化版本差异和智能体命令行。",
-          "mini_headline": "Aircad：浏览器里的CAD",
+          "headline": "Mistral碰撞物理\nCrashtral秒级完成",
+          "body": "Mistral的Crashtral能在数秒而非数小时内预测整车正面碰撞变形。",
+          "mini_headline": "Mistral 的 Crashtral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+                "cap": "GPT-Image-2 prompted by THE DECODER"
               },
               {
                 "t": "p",
-                "x": "Aircad由Higharc联合创始人、前CTO Peter Boyer独自用九个月打造，把2D绘图、3D实体建模、可视化版本差异和智能体命令行带进浏览器。"
+                "x": "Mistral AI 发布了其首个物理基础模型“Mistral Crash Dynamics”，又称 Crashtral。该公司表示，这一模型只需几秒就能算出车辆在正面碰撞中的变形情况。而一次精细仿真在大型计算集群上往往需要数小时。Crashtral 不会取代这些方法或官方认证，目标是让工程师在流程早期测试更多设计方案。"
               },
               {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-              },
-              {
-                "t": "p",
-                "x": "其C++引擎编译为WebAssembly，通过WebGL2渲染，并配有基于开源Open Cascade内核的3D NURBS建模器。它可读写DWG、DXF、STEP和Rhino 3DM。比较两个已保存的版本时，新增、修改或删除的对象会在可视化“diff”视图中以颜色区分。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+                "t": "video",
+                "yt": "mx3PYbXOKj8"
               },
               {
                 "t": "p",
-                "x": "输入Ask即可调用一个AI智能体，它接入的正是构建Aircad各项工具所用的同一套JavaScript API。在演示中，它找出184个超过四英尺的尺寸标注，并在执行前以玫瑰粉色预览删除效果。用户可通过提示让它编写可长期使用的工具，MCP则让Claude和ChatGPT经由同样的审核流程操作图纸。"
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+                "x": "Crashtral 采用与大语言模型相同的 transformer 架构。它将由数百万个节点组成的数字车辆网格拆分为几千个 token，并用专门的 token 表示焊点、接头和支座。模型可将节点级变形计算到毫米级，并以五毫秒为间隔追踪材料应力。"
               },
               {
                 "t": "p",
-                "x": "Aircad提供可用三个文件的免费方案、每月$29的Pro方案，以及每位编辑者每月$35的Team方案。"
+                "x": "Mistral 为训练生成了覆盖八种车型设计的超过 40,000 次整车仿真，并测试了从 29M 到 1.5B 参数的不同模型规模。Stellantis 正在用自己的参考数据测试该模型。Mistral 计划从 2027 年 1 月起在 Hugging Face 上公开模型权重。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aircad replantea el CAD\ndesde sus principios",
-          "body": "Aircad ejecuta dibujo 2D y modelado sólido 3D en el navegador, con diffs de versiones y línea de comandos agéntica.",
-          "mini_headline": "Aircad: CAD en el navegador",
+          "headline": "Crashtral de Mistral modela\nfísica de choques en segundos",
+          "body": "Crashtral de Mistral predice la deformación de un vehículo completo en un impacto frontal en segundos, no en horas.",
+          "mini_headline": "Crashtral de Mistral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad.jpg"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+                "cap": "GPT-Image-2 prompted by THE DECODER"
               },
               {
                 "t": "p",
-                "x": "Desarrollado en solitario durante nueve meses por Peter Boyer, cofundador y ex CTO de Higharc, Aircad lleva al navegador el dibujo 2D, el modelado sólido 3D, las comparaciones visuales de versiones y una línea de comandos agéntica."
+                "x": "Mistral AI presentó «Mistral Crash Dynamics», o Crashtral, su primer modelo fundacional de física. Según la empresa, el modelo calcula en apenas segundos cómo se deforma un vehículo durante un choque frontal. Una sola simulación detallada suele tardar varias horas en grandes clústeres de cómputo. Crashtral no sustituirá esos métodos ni las certificaciones oficiales. El objetivo es que los ingenieros prueben más variantes de diseño en fases más tempranas del proceso."
               },
               {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-2d-ax.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Un motor en C++ compilado a WebAssembly renderiza mediante WebGL2, con un modelador NURBS 3D basado en el núcleo de código abierto Open Cascade. Lee y escribe DWG, DXF, STEP y Rhino 3DM. Al comparar dos versiones guardadas, las entidades añadidas, modificadas o eliminadas se marcan por colores en una vista visual de ‘diff’."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-3d-a.jpg"
+                "t": "video",
+                "yt": "mx3PYbXOKj8"
               },
               {
                 "t": "p",
-                "x": "Al escribir Ask se invoca un agente de AI conectado a la misma JavaScript API usada para construir las herramientas de Aircad. En una demostración, encontró 184 cotas de más de cuatro pies y previsualizó su eliminación en rosa antes de aplicarla. Los usuarios pueden pedirle que escriba herramientas persistentes, y MCP permite que Claude y ChatGPT manejen los dibujos con el mismo proceso de revisión."
-              },
-              {
-                "t": "img",
-                "src": "https://aecmag.com/wp-content/uploads/2026/12/Aircad-layout-a.jpg"
+                "x": "Crashtral usa una arquitectura transformer, la misma que impulsa los grandes modelos de lenguaje. Descompone mallas digitales de vehículos formadas por millones de nodos en unos pocos miles de tokens; tokens específicos representan soldaduras, uniones y anclajes. El modelo calcula la deformación de cada nodo con precisión milimétrica y sigue la tensión del material a intervalos de cinco milisegundos."
               },
               {
                 "t": "p",
-                "x": "Aircad ofrece un nivel gratuito de tres archivos, un plan Pro de $29 al mes y un plan Team de $35 al mes por editor."
+                "x": "Para el entrenamiento, Mistral generó más de 40,000 simulaciones de vehículos completos a partir de ocho diseños distintos y probó tamaños de modelo de 29 millones a 1.5 mil millones de parámetros. Stellantis está probando el modelo con sus propios datos de referencia. A partir de enero de 2027, Mistral prevé publicar los pesos del modelo en Hugging Face."
               }
             ]
           }

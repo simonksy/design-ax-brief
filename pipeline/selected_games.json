@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "games",
   "items": [
     {
-      "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
-      "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
-      "source": "GamesIndustry.biz",
-      "published_iso": "2026-12-02T19:00:00+00:00",
-      "og_image": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "excerpt": "Xbox is rolling out developer updates including converting retail consoles to dev kits, free access to cross-platform tools and AI support for common development workflows, alongside faster certification approvals.",
+      "title": "Google unveils new AI game dev tool called Pillowfort",
+      "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+      "source": "Game Developer",
+      "published_iso": "2026-12-03T15:55:13.000Z",
+      "og_image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "excerpt": "Google Labs unveils Pillowfort, a Gemini 4-based experimental canvas for building, iterating on and exporting playable 2D and 3D games, developed with input from Ustwo Games and plai, who are building original games on it.",
       "category": "games",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "Platform-holder release: Xbox adds AI support for common dev workflows alongside retail-to-devkit conversion and faster cert, which changes how studios ship on Xbox right away."
+      "rationale": "New tool release: Google Labs' Pillowfort lets creators sketch, prompt and directly edit playable 2D/3D games and export them, and studios are already building on it. The games section's single Pillowfort card per the brief."
     },
     {
-      "title": "Microsoft Brings Neural Rendering to the Masses With DirectX 12 Shader Model 6.10, Delivering Up to 10X Faster Neural Network Inference in Evolve",
-      "url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
-      "source": "Wccftech",
-      "published_iso": "2026-12-02T20:25:39+00:00",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-5.jpg",
-      "excerpt": "Microsoft officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, centred on LinAlg Matrix, a cross-vendor hardware-accelerated matrix API for neural rendering, with up to 10x faster neural network inference shown in Evolve.",
+      "title": "AIはゲーム開発者を救うか？元フロム開発者Hytacka氏が明かす、新作『OVERSEEKER』のボイス・表情制作の試行錯誤",
+      "url": "http://www.gamespark.jp/article/2026/12/03/175649.html",
+      "source": "Game*Spark",
+      "published_iso": "2026-12-03T21:30:03+09:00",
+      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226725.png",
+      "excerpt": "Ex-FromSoftware developer Hytacka shares a dev video for OVERSEEKER detailing trial and error using AI for character voices and facial expressions — a concrete solo-dev AI voice/animation pipeline account.",
       "category": "games",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "Official SDK release: Shader Model 6.10 gives graphics programmers a cross-vendor matrix API for neural rendering, so neural rendering is no longer tied to one GPU vendor's stack."
+      "rationale": "Hands-on production insight: an ex-FromSoftware solo developer walks through how AI voices and facial expressions were actually made for OVERSEEKER, what worked and what did not, so small teams can see a real AI voice and face pipeline."
     },
     {
-      "title": "게임 개발부터 출시까지 AI로…'원스토어 플러그인' 공개",
-      "url": "https://www.inews24.com/view/2032519",
-      "source": "아이뉴스24",
-      "published_iso": "2026-12-01T15:44:05+09:00",
-      "og_image": "https://image.inews24.com/v1/dd680db5f79942.jpg",
-      "excerpt": "원스토어가 클로드 코드·코덱스 등 AI 코딩 도구에 설치해 원콘솔 MCP로 결제·광고 연동과 출시 검수 요청까지 할 수 있는 '원스토어 플러그인'을 공개했다. AI 게임 전용관 등록작은 10월 초 78종에서 11월 말 749종으로 늘었다.",
+      "title": "Subnautica 2 Tar Trek ad sparks backlash over AI, leading Unknown Worlds to swiftly take it down and promise \"strict measures to ensure this doesn't happen again\"",
+      "url": "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/",
+      "source": "GamesRadar+",
+      "published_iso": "2026-12-03T12:43:46Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/Q5YECEC6gEN3DDd4Dpw7z8-1920-80.jpg",
+      "excerpt": "Unknown Worlds pulled a Subnautica 2 'Tar Trek' ad after backlash over AI-generated content, saying the devs 'weren't aware' of the tech's use and promising 'strict measures to ensure this doesn't happen again'.",
       "category": "games",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "New tool release: a store plugin lets coding agents wire up billing and ads and file release review through MCP, so a developer can go from build to store submission inside the agent."
+      "rationale": "New studio action: Unknown Worlds took down an AI-made ad and committed to vetting measures, a reminder that outsourced marketing assets need AI checks before release."
     },
     {
-      "title": "Former Crytek audio director launches Khaos, giving game composers AI models they own",
-      "url": "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own/",
-      "source": "MCV/DEVELOP",
-      "published_iso": "2026-12-02T08:48:09+00:00",
-      "og_image": "https://mcvuk.com/wp-content/uploads/Khaos_Listening_Space.png",
-      "excerpt": "Chris Green's London start-up Khaos opens its training tool to around 200 early-access composers this week, aiming at artist-owned AI models that generate music in the composer's own style.",
+      "title": "『サイバーパンク2077』を“24時間以内”にクリアする汎用ゲームAIが現れる。でも性能は作品によりけり、結構ドジな一面も",
+      "url": "https://automaton-media.com/articles/newsjp/20261203-482459/",
+      "source": "AUTOMATON",
+      "published_iso": "2026-12-03T10:25:16+00:00",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482459-header.jpg",
+      "excerpt": "NTU Singapore researchers led by Weihao Tan released Lumine 2, an open general game-playing agent (Qwen3.5-9B base, on Hugging Face) that can finish Cyberpunk 2077 within 24 hours on a single RTX 5090, with uneven performance across other titles.",
       "category": "games",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "New product launch: game composers can train AI models on their own work and own them, with early access opening to about 200 composers this week. It is a model that does not take rights away from audio staff."
+      "rationale": "New open model release: Lumine 2 is a downloadable general game-playing agent that runs on one consumer GPU, usable for automated playtesting experiments."
     },
     {
-      "title": "Itch.io announces its own Steam Next Fest, but games made with AI aren't entirely banned despite user feedback",
-      "url": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
-      "source": "GamesRadar+",
-      "published_iso": "2026-12-02T13:03:24Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/4jdx7wjBG3q5x4cq6tfciM-1920-80.jpg",
-      "excerpt": "Itch.io announced its own demo festival after Valve cancelled February's Steam Next Fest, but its rules stop short of a full ban on games made with AI despite user requests.",
+      "title": "「AI利用有無」でフィルタリングできるゲーム検索サイト「ホリダシ」が無料公開。Steamとunityroom対応、“ガチャ機能”で運命の出会いも",
+      "url": "https://automaton-media.com/articles/newsjp/20261203-482433/",
+      "source": "AUTOMATON",
+      "published_iso": "2026-12-03T09:08:33+00:00",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482433-header.jpg",
+      "excerpt": "Free game discovery site HORIDASHI launches for Steam and unityroom titles with a filter for whether a game uses AI, plus a gacha-style random discovery feature.",
       "category": "games",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "New platform announcement: itch.io sets up a substitute demo festival with its own AI-submission rules, which gives indie devs who lost February's Steam slot a concrete alternative."
+      "rationale": "New tool launch: a free discovery site lets players filter Steam and unityroom games by AI use, so a game's AI disclosure now directly affects whether players find it."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers": {
+      "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort": {
         "verdict": "new",
-        "nearest": "https://www.eurogamer.net/microsoft-xbox-gen-ai-asha-sharma-memo",
+        "nearest": "https://deepmind.google/blog/genie-4-is-now-available/",
         "new_action": ""
       },
-      "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/": {
+      "http://www.gamespark.jp/article/2026/12/03/175649.html": {
         "verdict": "new",
-        "nearest": "https://wccftech.com/xbox-project-helix-console-pc-games-neural-rendering/",
+        "nearest": "https://kotaku.com/the-witcher-3-devs-explain-using-ai-to-help-with-geralts-polish-voice-in-songs-of-the-past-this-is-one-of-those-ways-where-you-can-use-ai-ethically-2000756004",
         "new_action": ""
       },
-      "https://www.inews24.com/view/2032519": {
-        "verdict": "follow-up",
-        "nearest": "https://www.inven.co.kr/webzine/news/?news=321517",
-        "new_action": "ONE store releases the 'ONE store plugin' for AI coding tools (Claude Code, Codex): through the ONE Console MCP it wires up billing and ads and submits release-review requests. The 09-30 card (games-onestore-ai-games) was about the AI-game storefront; this plugin is a new product release."
-      },
-      "https://mcvuk.com/business-news/former-crytek-audio-director-launches-khaos-giving-game-composers-ai-models-they-own/": {
+      "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.pcgamer.com/software/ai/embark-studios-apologizes-for-replacing-esports-casters-with-ai-voices-in-now-deleted-the-finals-video/",
         "new_action": ""
       },
-      "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
-        "new_action": "itch.io announces its own demo festival, with its own rules on AI-made games, as a separate platform's decision. The 12-02 card was Valve cancelling Steam Next Fest; this is a different company's new event."
+      "https://automaton-media.com/articles/newsjp/20261203-482459/": {
+        "verdict": "new",
+        "nearest": "http://www.gamespark.jp/article/2026/11/17/174972.html",
+        "new_action": ""
+      },
+      "https://automaton-media.com/articles/newsjp/20261203-482433/": {
+        "verdict": "new",
+        "nearest": "https://www.ign.com/articles/nexus-mods-forces-mandatory-generative-ai-disclosures-and-filters",
+        "new_action": ""
       }
     },
-    "note": "Steam AI-disclosure surge cluster (#3 Eurogamer, #4 Kotaku, #5 GamesRadar potato games): dropped all three. It is the running disclosure-share story (11-03 Destructoid, 11-24 AUTOMATON) with updated numbers, not a new decision, and yesterday's curator skipped it for the same reason. Dropped #12 Ragnarok Monster Marble: already carded 11-15 (likely-repeat; the brief says do not pick). Dropped #13/#14 GTA 6 PC port takedown: running story from 11-25 (PC Gamer), low per the brief. Not picked on merit: #7 Devin for Gaming (an acquisition and exec profile, which is business noise), #8 MAGES Juggernaut (a team's reaction to criticism), #9 chess AI time-pressure research (niche), #10 Game*Spark PR inbox flood (commentary), #15 Manor Lords (opinion), #17 The Sandbox Studio (low per the brief, Web3), #18 Supercell CEO (interview). ONE store's predecessor (09-30 games-onestore-ai-games) is older than the 30-day digest, so nearest is left empty; the orchestrator should pass the archive URL if the story gate requires it. Cross-section: relied on the orchestrator's binding archive scan in curator_brief; no games pick is flagged there. Outlets: 5 distinct, 1 card each."
+    "note": "Replacement pass: removed #4 Activision QA union contract (Rock Paper Shotgun). The fact-check found AI is incidental there: one quoted clause about 'guardrails on unilateral AI implementations', with no detail. Replaced it with #8 OVERSEEKER (Game*Spark), an ex-FromSoftware solo developer's account of how AI voices and facial expressions were made for his game. It is a new, specific production account. Its nearest published story is the 11-12 Witcher 3 Polish AI voice card, which is a different studio and a different game. No history_match, and nothing in the 30-day digest covers OVERSEEKER or Hytacka. Not chosen: #9 89PRODUCE (a conference talk on distribution strategy that is less concrete) and #7 GI.biz (an opinion piece). Earlier pass: replaced the Saiga NAK Square Enix CEDEC+KYUSHU QA-agent pick because it repeats 2026-08-09 games-qa-agent (https://www.destructoid.com/ai-qa-program/) and is not a new action. Added #11 HORIDASHI (AUTOMATON). Pillowfort cluster: kept #1 Game Developer only and dropped #2 The Verge and #3 GamesBeat. Dropped #6 Dexerto GTA 6 port arrest because it follows the 11-25 recomp story and AI is a side-plot. Dropped #14 and #15 because they continue the Steam disclosure story with no new decision. #12 MAGES Juggernaut is commentary, and AUTOMATON is already at its cap of 2. Cross-section: relied on the orchestrator's archive scan because this agent cannot grep published_urls.json. Outlets: Game Developer, Game*Spark, GamesRadar+, AUTOMATON x2, which makes 4 distinct outlets."
   }
 }

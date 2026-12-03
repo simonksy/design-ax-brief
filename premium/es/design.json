@@ -14540,6 +14540,163 @@
           "x": "Las capacidades se muestran en PTC NEXT Barcelona del 1 al 2 de diciembre."
         }
       ]
+    },
+    "design/penpot-220-mcp-oauth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Ya está aquí Penpot 2.20, una versión importante para quien trabaja con agentes de AI. El servidor MCP de Penpot ahora funciona desde el panel y en varios archivos a la vez, y se conecta mediante OAuth en unos pocos clics."
+        },
+        {
+          "t": "p",
+          "x": "Es el mayor paso hasta ahora para el servidor MCP de Penpot. Tu agente de AI ya no está atado al único archivo que tienes abierto. Varios archivos a la vez: mantén conectados tu sistema de diseño, tus archivos de producto y tus bibliotecas, y deja que el agente se mueva entre ellos. Trabajo desde el panel: el agente puede buscar, crear, duplicar y organizar tus proyectos y archivos, siempre con tus propios permisos. Conexión en unos pocos clics: los clientes MCP ahora se conectan con OAuth, así que solo tienes que aprobar el acceso en Penpot. Tu agente también puede enviar comentarios directamente al equipo de Penpot a través de un nuevo canal de feedback."
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+          "cap": "01-mcp-dashboard"
+        },
+        {
+          "t": "p",
+          "x": "Las cuentas nuevas empiezan ahora con el renderizado WebGL activado. Es más rápido en archivos complejos, y exportar formas y tableros ya no congela la interfaz mientras trabaja."
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+          "cap": "02-webgl-render"
+        },
+        {
+          "t": "p",
+          "x": "Flujos de trabajo con tokens de diseño más fluidos: los tokens tipográficos que hacen referencia a otro token ya pueden desvincularse, la pestaña de tokens de color coloca el cursor en el campo de búsqueda y un nuevo método get-file-tokens lee los tokens de diseño de un archivo, listos para alimentar tu pipeline de CI. Guardar archivos grandes es más rápido, se reintenta automáticamente tras un breve fallo del servidor y el espacio de trabajo pasa a modo de solo lectura si un archivo de verdad no se puede guardar."
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+          "cap": "03-tokens-typo"
+        }
+      ]
+    },
+    "design/vercel-aisdk-71-steering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
+        },
+        {
+          "t": "p",
+          "x": "Hoy anunciamos el lanzamiento de AI SDK 7.1. AI SDK 7 ofreció las primitivas para crear agentes y frameworks de producción de extremo a extremo, y 7.1 añade los controles necesarios para gestionar las tareas de larga duración y los bucles que ejecutan a escala. Eso incluye dirigir turnos en curso, escalar a grandes conjuntos de herramientas, recuperarse de errores a mitad del stream y trazar flujos de trabajo multiproceso como una sola ejecución."
+        },
+        {
+          "t": "p",
+          "x": "Novedades en 9 categorías: cinco nuevos adaptadores de harness (Cline, Cursor, fx, GitHub Copilot y Grok Build) y dirección a mitad de turno para Codex; decisiones tipadas con experimental_decide; procesamiento por lotes con generación de texto e imágenes en segundo plano; dirección de agentes en ejecución mediante correcciones e instrucciones de seguimiento en cola; voz, transcripción y traducción en streaming, sesiones continuas en tiempo real y un transporte WebSocket para useChat; modo de código y búsqueda de herramientas; generación asíncrona de video con funciones de inicio y estado, imágenes de fotogramas y entradas de referencia; controles de agentes y de streaming; y agentes duraderos con WorkflowAgent.generate() y una traza de OpenTelemetry por cada ejecución duradera."
+        },
+        {
+          "t": "p",
+          "x": "AI SDK también pasa a un calendario de lanzamientos fijo: versiones menores cada mes y una versión mayor al año. El soporte de AI SDK 5 termina a finales de 2026. El soporte de AI SDK 6 termina el 1 de junio de 2027."
+        }
+      ]
+    },
+    "design/automattic-miles-wordpress": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+          "cap": "Image Credits: Bryce Durbin / TechCrunch"
+        },
+        {
+          "t": "p",
+          "x": "Automattic, empresa matriz de WordPress.com, anunció el jueves que adquirió Miles, una herramienta de agente de diseño con AI para WordPress."
+        },
+        {
+          "t": "p",
+          "x": "Miles es obra de Andy Peatling, cuya startup BuddyPress también fue adquirida por Automattic en 2008. Peatling ocupó varios puestos en la compañía durante más de 17 años tras la adquisición y se marchó en 2025 para crear Miles."
+        },
+        {
+          "t": "p",
+          "x": "La herramienta puede partir de instrucciones de texto, un sitio web existente o un documento para crear un brief de diseño y una dirección para construir un sitio web. El agente puede sugerir distintos temas, tonos, imágenes y maquetaciones, y los usuarios pueden seguir iterando hasta llegar al diseño final. Después pueden exportar ese diseño como un tema de bloques de WordPress y seguir editándolo."
+        },
+        {
+          "t": "p",
+          "x": "En una entrada de blog, el CEO de Automattic, Matt Mullenweg, dijo que Peatling seguirá desarrollando Miles mientras contribuye a otros productos."
+        },
+        {
+          "t": "p",
+          "x": "Automattic se ha centrado en crear productos de AI a medida que la web cambia por la creciente actividad de los agentes de AI. A principios de este mes lanzó Spacefast, una herramienta de infraestructura para desplegar apps y sitios web vibe-coded creados con cualquier agente de AI."
+        },
+        {
+          "t": "p",
+          "x": "La adquisición llega en un momento turbulento para Automattic, que en los últimos meses ha vivido salidas de directivos, tensiones en el consejo y varias rondas de despidos en toda la empresa."
+        }
+      ]
+    },
+    "design/mistral-crashtral-physics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+          "cap": "GPT-Image-2 prompted by THE DECODER"
+        },
+        {
+          "t": "p",
+          "x": "Mistral AI presentó «Mistral Crash Dynamics», o Crashtral, su primer modelo fundacional de física. Según la empresa, el modelo calcula en apenas segundos cómo se deforma un vehículo durante un choque frontal. Una sola simulación detallada suele tardar varias horas en grandes clústeres de cómputo. Crashtral no sustituirá esos métodos ni las certificaciones oficiales. El objetivo es que los ingenieros prueben más variantes de diseño en fases más tempranas del proceso."
+        },
+        {
+          "t": "video",
+          "yt": "mx3PYbXOKj8"
+        },
+        {
+          "t": "p",
+          "x": "Crashtral usa una arquitectura transformer, la misma que impulsa los grandes modelos de lenguaje. Descompone mallas digitales de vehículos formadas por millones de nodos en unos pocos miles de tokens; tokens específicos representan soldaduras, uniones y anclajes. El modelo calcula la deformación de cada nodo con precisión milimétrica y sigue la tensión del material a intervalos de cinco milisegundos."
+        },
+        {
+          "t": "p",
+          "x": "Para el entrenamiento, Mistral generó más de 40,000 simulaciones de vehículos completos a partir de ocho diseños distintos y probó tamaños de modelo de 29 millones a 1.5 mil millones de parámetros. Stellantis está probando el modelo con sus propios datos de referencia. A partir de enero de 2027, Mistral prevé publicar los pesos del modelo en Hugging Face."
+        }
+      ]
+    },
+    "design/arkio-3-browser-vr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "Cinco años después de su lanzamiento como aplicación de referencia para la VR colaborativa en arquitectura, Arkio ha reconocido los límites actuales de la adopción de visores y ha trasladado su espacio de trabajo principal a un navegador web. “Bueno, no va bien porque la adopción de la VR realmente no despega”, dijo su cofundador y CEO, Hilmar Gunnarsson."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "Anunciado formalmente el 3 de noviembre, Arkio 3.0 coloca un agente de diseño AI multimodal sobre su núcleo volumétrico propio, que representa la geometría como celdas 3D convexas en un grafo paramétrico. Los usuarios pueden alternar entre GPT-6 Astra y GPT-6 Sol, y subir plantas, secciones, briefs en PDF o un boceto en una servilleta; después, diseñador y agente editan la misma escena en vivo, también mediante anotaciones sobre bocetos y voz en tiempo real."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "Un agente de renderizado genera una vista previa ‘Live render’, imágenes fijas y vídeos de recorrido de diez segundos. La plataforma web y las aplicaciones instaladas 2.3 para VR, escritorio y móvil son por ahora independientes; después llegará una aplicación nativa para iPad y, más tarde, una versión para VR y gafas inteligentes centrada en el agente. Exporta a GLB, OBJ e IFC."
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "Los precios pasan a un modelo web freemium con créditos de AI: Plus a $18/mes, Pro a $35/mes y Team a $55 por puesto al mes, con facturación anual."
+        }
+      ]
     }
   }
 }

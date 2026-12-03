@@ -12620,6 +12620,125 @@
           "x": "Oxford University Press (OUP) ha nombrado ‘slopaganda’ Oxford Word of the Year 2026. Definida como “propaganda de baja calidad producida con inteligencia artificial generativa y ampliamente distribuida en línea, especialmente a través de las redes sociales”, su uso ha aumentado un 1,300% en los últimos 12 meses, según la editorial."
         }
       ]
+    },
+    "books/books-cambridge-copyright-watchdog": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/622/CLementine-Collett-credit-Gemma-Turnbull-Photography1.jpg",
+          "cap": "Clementine Collett realizó la investigación de Mapping the Licensing of Creative Content for GenAI © Gemma Turnbull"
+        },
+        {
+          "t": "p",
+          "x": "Un nuevo informe de la University of Cambridge pide al gobierno del Reino Unido (UK) que obligue a las empresas de AI a ofrecer «detalles pormenorizados» (“granular details”) sobre los datos usados para entrenar modelos de AI, e insta al gobierno a nombrar un regulador de copyright."
+        }
+      ]
+    },
+    "books/books-webtoon-ai-audio-description": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.newsis.com/2026/12/03/NISI20261203_0002310128_web.jpg",
+          "cap": "Webtoon sin barreras. (Cortesía de la Biblioteca Nacional para Personas con Discapacidad)"
+        },
+        {
+          "t": "p",
+          "x": "Llegan webtoons que transmiten con sonido las expresiones y los movimientos de los personajes, e incluso los dibujos de fondo. Las personas con discapacidad visual, que tenían dificultades para acceder a la información de las imágenes, ahora también pueden disfrutar de los webtoons."
+        },
+        {
+          "t": "p",
+          "x": "La Biblioteca Nacional para Personas con Discapacidad, dependiente del Ministerio de Cultura, Deportes y Turismo, ofrece desde el día 30 del mes pasado un servicio piloto con 6 webtoons populares adaptados como contenido sin barreras."
+        },
+        {
+          "t": "p",
+          "x": "Los «webtoons sin barreras» describen por voz las escenas y las acciones de los personajes, y añaden los diálogos de cada personaje y efectos de sonido, para que las personas con discapacidad visual puedan seguir el hilo y las emociones de la historia y disfrutar de la obra. Su rasgo distintivo es que no se limitan a leer el texto de los bocadillos, sino que expresan con sonido incluso la información que transmiten los dibujos."
+        },
+        {
+          "t": "p",
+          "x": "Las obras del servicio son 6 webtoons populares, con un total de 300 episodios, entre ellos 'Héroe débil', 'El nigromante de la estación de Seúl', 'Goong (edición en color)', 'Flor de juventud', 'Jo Deul-ho, abogado de barrio, temporada 2' y 'La villana debuta con esplendor'."
+        },
+        {
+          "t": "p",
+          "x": "La biblioteca usó tecnología de inteligencia artificial (AI) para analizar las escenas y los personajes de los webtoons originales y produjo descripciones de escenas, voces para cada personaje y efectos de sonido. Los productores revisaron íntegramente el contenido generado por la AI, que después se completó con revisiones de expertos y usuarios con discapacidad."
+        },
+        {
+          "t": "p",
+          "x": "El proyecto se impulsó en colaboración entre la biblioteca y la industria del webtoon. Jaedam Media, Naver Webtoon y Kakao Entertainment, entre otras, colaboraron en el uso de los contenidos."
+        },
+        {
+          "t": "p",
+          "x": "El servicio piloto se ofrece a los socios con discapacidad, entre otros, a través del sitio web de la biblioteca."
+        }
+      ]
+    },
+    "books/books-ridi-ai-piracy-agent": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tras automatizar la detección y la denuncia de contenido distribuido ilegalmente con un agente de AI de desarrollo propio, RIDI ha multiplicado por más de 12 el número de obras que vigila al mes. RIDI anunció el día 3 que, por estas acciones contra la distribución ilegal, recibió una mención del presidente de la Agencia Coreana de Protección del Copyright en los ‘Premios de Protección del Copyright de Corea 2026’. Tras la mención del ministro de Cultura, Deportes y Turismo del año pasado, es el segundo galardón en 2 años consecutivos. Estos premios se conceden a empresas y personas que han contribuido a proteger el copyright del K-content."
+        },
+        {
+          "t": "p",
+          "x": "Desde 2023, RIDI cuenta con un equipo dedicado a combatir la distribución ilegal que vigila contenidos, rastrea a los operadores de sitios ilegales y actúa sobre el terreno en el extranjero. También ha reforzado su capacidad para identificar a los operadores de sitios ilegales mediante una técnica que recopila y analiza información pública de internet (OSINT)."
+        },
+        {
+          "t": "p",
+          "x": "También ha ampliado la cooperación con organismos externos. Junto con la Agencia Coreana de Protección del Copyright, el Consejo de Respuesta a la Distribución Ilegal de Webtoons y la Asociación de Promoción del Copyright en el Extranjero (COA), ha cerrado grandes sitios piratas en el extranjero y refuerza su respuesta ante traducciones no autorizadas y herramientas de copia. En la segunda mitad de este año fue elegida socio oficial del programa de protección del copyright de Google, TCRP (Trusted Copyright Removal Program). Gracias a ello, sus denuncias de infracción ante Google se tramitan con mayor rapidez."
+        },
+        {
+          "t": "p",
+          "x": "Según RIDI, el contenido ilegal retirado hasta ahora suma 1억2,600만 (ciento veintiséis millones) de piezas. La tasa de bloqueo del contenido infractor denunciado es del 99.9%, y la empresa estima el daño potencial evitado en unos 1조원 (un billón de wones)."
+        },
+        {
+          "t": "p",
+          "x": "«La protección del copyright es una tarea imprescindible para el crecimiento sostenido de la industria de contenidos», afirmó Bae Ki-sik, consejero delegado de RIDI. «Reforzaremos nuestra capacidad de respuesta basada en la tecnología, colaboraremos con organismos nacionales e internacionales para combatir la distribución ilegal y crearemos un entorno en el que los creadores puedan proteger legítimamente sus derechos»."
+        }
+      ]
+    },
+    "books/books-vellum-automation-reinstated": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A menudo parece que las noticias van y vienen más rápido que en un partido de tenis, y a mediados de la semana pasada supe que había vuelto a ocurrir. Esta vez, el cambio de rumbo sobre el cambio de rumbo llega de Vellum, el software de maquetación de e-book."
+        },
+        {
+          "t": "p",
+          "x": "Recordarán que Vellum lanzó a principios de noviembre una función que permitía a los escritores conectar su asistente de AI al software de Vellum para que realizara tareas por lotes, como convertir varios archivos. Al día siguiente, ante el rechazo de la comunidad de usuarios, la función se retiró. Ahora se ha vuelto a introducir."
+        },
+        {
+          "t": "p",
+          "x": "Este último giro parece deberse sobre todo a las conversaciones que el pequeño equipo de la empresa mantuvo con autores en el reciente evento Author Nation. Indie Author Magazine ofrece un buen resumen tanto de la historia como de las reflexiones de Brad West, de Vellum. En resumen, la reacción negativa inicial vino, de forma muy ruidosa y muy pública, de los creadores que se oponen a cualquier uso de la AI. Pero los autores que acudieron a Author Nation se acercaron para decir lo valiosa que les habría resultado una función que les permitiera automatizar las tareas que más tiempo consumen al publicar un libro y dedicar más tiempo a la escritura en sí."
+        },
+        {
+          "t": "p",
+          "x": "La función, llamada Automation, vuelve a estar disponible. Vellum ha reiterado que no ha convertido la AI en parte de su plataforma, sino que solo permite a quienes ya usan un asistente de AI (AI-assistant) hacerlo en ella. También ha ofrecido un reembolso a quien haya comprado Vellum después del 1 de septiembre de este año y, por su descontento con el cambio, ya no quiera usarlo."
+        }
+      ]
+    },
+    "books/books-idf-manuels-ia-tender": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Lyce%CC%81e%20Fe%CC%81nelon%20%28c%29%20Olivier%20Dion.jpg",
+          "cap": "El liceo Fénelon, en Paris - Foto Olivier Dion"
+        },
+        {
+          "t": "p",
+          "x": "En la licitación lanzada a principios de noviembre por la Région Île-de-France para suministrar libros de texto y recursos a los liceos a partir de marzo de 2027, todo libro o material digital incluido en el catálogo deberá ser «compatible IA»: un contenido «expresamente abierto» en un 90% al análisis, la indexación y la minería por parte de la IA del métaplayer, que también deberá poder reproducirlo, extraer pasajes, adaptarlo, modificarlo, traducirlo o integrarlo en otros documentos."
+        },
+        {
+          "t": "p",
+          "x": "12 meses después de la notificación, el 100% de los libros digitales del catálogo deberá cumplirlo: los demás dejarán de estar en el catálogo y no podrán pedirse. Los derechos deberán cederse «con independencia de las excepciones» del Code de la propriété intellectuelle, sin reserva legible por máquina."
+        },
+        {
+          "t": "p",
+          "x": "«Para que se compre un libro de texto, la editorial debe aceptar que una máquina pueda leerlo, fragmentarlo y reescribirlo», afirma Me Cédric Dubucq. «Antes, la Région compraba el derecho a leer un libro de texto. Hoy pide el derecho a transformarlo.» La lista de precios del lote 1 no incluye ninguna unidad de obra dedicada a estos derechos. Salvaguardas: el contenido no servirá para entrenar la IA del lote 2 y las fuentes deberán figurar en los materiales generados."
+        },
+        {
+          "t": "p",
+          "x": "El contrato se estima, en millones de euros, en 20 sin impuestos (HT) para el lote 1 y 11 para el lote 2. Las ofertas se esperan el 11 de diciembre."
+        }
+      ]
     }
   }
 }

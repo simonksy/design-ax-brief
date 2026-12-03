@@ -12568,6 +12568,131 @@
           "x": "欧盟委员会尚未公布法律草案，但其工作计划中包含一项将于2027年第二季度推出、涉及版权的立法方案。在德国，集体管理组织GEMA已在慕尼黑地区法院赢得针对AI音乐生成器Suno的版权诉讼。"
         }
       ]
+    },
+    "music/prs-koda-suno-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+        },
+        {
+          "t": "p",
+          "x": "UK词曲作者版权集体管理组织PRS宣布，将加入丹麦同类组织Koda通过丹麦法院对Suno提起的版权侵权诉讼。"
+        },
+        {
+          "t": "p",
+          "x": "两家组织表示，合作将“增强”针对Suno的证据。这些证据现已包括在该AI平台上生成、抄袭PRS会员创作歌曲的曲目，涉及A-ha的'Take On Me'、Coldplay的'Fix You'、Oasis的'Wonderwall'以及Wham!的'Last Christmas'。"
+        },
+        {
+          "t": "p",
+          "x": "PRS CEO Ben McOwen Wilson表示：“Suno的寄生性产品依靠一项完全依赖人类创作者作品的技术，创造了数十亿美元的价值。”Koda负责人Gorm Arildsen补充说：“靠玩世不恭的掠夺，无法走向一个运转良好的AI市场。”"
+        },
+        {
+          "t": "p",
+          "x": "Koda去年首次起诉Suno，理由涉及模型训练、在欧洲提供模型以及生成模仿曲目。Suno还在德国被GEMA起诉、在加拿大被SOCAN起诉；GEMA案已进入审理，目前该组织处于胜诉一方。"
+        }
+      ]
+    },
+    "music/giglab-venue-booking": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+        },
+        {
+          "t": "p",
+          "x": "总部位于Sunderland的现场音乐平台Gig Lab已获得Innovate UK的资助，为独立演出推广人和音乐场馆开发AI-assisted工具。公司将与Northumbria University及技术合作伙伴Sauce合作，于2027年开展为期12个月的开发与测试项目，探索人工智能如何帮助场馆做出更有依据的订场决策、降低财务风险，并扩大UK的巡演网络。"
+        },
+        {
+          "t": "p",
+          "x": "根据Music Venue Trust的2025年年度报告，UK基层音乐场馆的平均利润率仅为2.5%，超过半数未能实现盈利。Gig Lab提出的技术希望借助智能的艺人与场馆匹配以及一体化活动管理工具，减少部分不确定性。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+        },
+        {
+          "t": "p",
+          "x": "主要依据历史票房、流媒体数据和观众行为训练的算法，可能会无意中偏向成名艺人、熟悉的曲风和成熟市场。令人欣慰的是，Gig Lab强调以人为主导的人工智能，将这项技术定位为行业专业经验的补充，而非替代。"
+        },
+        {
+          "t": "p",
+          "x": "最优秀的演出采购人一直明白一件仅凭数据无法告诉我们的事：有时，艺人在能填满一个场地之前，就值得拥有登台的机会。"
+        }
+      ]
+    },
+    "music/djay-tracksense-pro6": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Algoriddim的djay Pro 6新增了一系列AI-powered功能。TrackSense可分析你的所有歌曲，无论是本地存储，还是来自Apple Music或Spotify的流媒体，并能识别单个乐句、主歌、副歌、drop等。所有分析都在本地运行，而非云端。"
+        },
+        {
+          "t": "p",
+          "x": "Magic Cue Points会自动识别曲目中的关键时刻并放置cue点。歌曲结构现在会以颜色区分显示在波形中。Live Edits和Track Slice可让你即时创作新的编排和混音，Pre-Triggering则可让你提前决定接下来播放哪个歌曲段落。"
+        },
+        {
+          "t": "p",
+          "x": "Phrase Sync可对齐特定乐句，并围绕它们安排自动过渡的时机。Automix已基于TrackSense重建；Automix 2.0甚至能完全接管，挑选并混音下一批歌曲。"
+        },
+        {
+          "t": "p",
+          "x": "djay Pro 6支持macOS和Windows，提供功能受限的免费版，以及每月$6.99或每年$49.99的Pro订阅。"
+        }
+      ]
+    },
+    "music/taylor-swift-ai-guardrails": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "Taylor Swift在由演员Julia Roberts主持的The Hollywood Reporter罕见封面访谈中，表达了对AI音乐的担忧，称这项技术“怪异”。"
+        },
+        {
+          "t": "p",
+          "x": "“我会尽一切努力，保护我的音乐不被AI或他人挪作他用，”Swift说，“无论是我婚礼的假照片，还是用我的音乐作提示生成的奇怪歌曲，都很怪异。我认为人类的体验终将胜出，但我们仍然需要护栏和把关。”"
+        },
+        {
+          "t": "p",
+          "x": "Swift本人曾是AI深度伪造的受害者，并已为自己的声音和肖像提交商标申请。她的唱片公司Universal Music Group正与Suno进行版权诉讼，同时与Spotify、Udio、KLAY和ElevenLabs达成AI授权协议，由每位艺人自行决定是否加入。"
+        }
+      ]
+    },
+    "music/udio-sony-log-sample-order": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+          "cap": "Credit: Robert Way/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Udio被责令在12月18日前向Sony Music提交其“提示词与输出日志”样本。该期限由US（美国）纽约南区联邦地区法院法官Jeannette A. Vargas设定，相关命令于周二（12月1日）录入案卷。"
+        },
+        {
+          "t": "p",
+          "x": "这些日志记录了用户在Udio的AI音乐生成器中输入的提示词，以及系统据此生成的曲目。此前，Sony与Udio于11月18日提交联合信函，请求法院将原定11月20日的期限延后。"
+        },
+        {
+          "t": "p",
+          "x": "信中写道：“正如双方此前向法院报告的那样，双方已共同聘请一名中立统计学家，协助确定用于提交的Udio提示词与输出日志代表性样本。”信中未说明样本规模。"
+        },
+        {
+          "t": "p",
+          "x": "Sony Music Entertainment及旗下厂牌Arista Music和Arista Records指控Udio未经许可复制其录音用于训练AI模型；Udio则辩称训练属于“合理使用”（fair use）。原案涉及333首录音，Sony的第二起诉讼则主张30,117首。"
+        },
+        {
+          "t": "p",
+          "x": "自2024年起主审原案的Hellerstein法官已于10月28日去世，享年92岁。Sony是目前唯一仍在起诉Udio的主要唱片公司。"
+        }
+      ]
     }
   }
 }

@@ -1,7 +1,31 @@
-{"date":"2026-12-03","section":"medicine","media":[
-{"id":"caristo-cariheart-nice","type":"image","src":"pipeline/media/caristo-cariheart-nice.jpg"},
-{"id":"mfds-simbi-exaone-launch","type":"image","src":"pipeline/media/mfds-simbi-exaone-launch.jpg"},
-{"id":"qureai-qct-fda-clearances","type":"svg"},
-{"id":"nccn-guidelines-ai-search","type":"image","src":"pipeline/media/nccn-guidelines-ai-search.jpg"},
-{"id":"carrot-good-answers-agent","type":"image","src":"pipeline/media/carrot-good-answers-agent.jpg"}
-]}
+{
+  "date": "2026-12-04",
+  "section": "medicine",
+  "media": [
+    {
+      "id": "openevidence-free-ehr-enterprise",
+      "type": "image",
+      "src": "pipeline/media/openevidence-free-ehr-enterprise.jpg"
+    },
+    {
+      "id": "medgemma2-google-open-model",
+      "type": "image",
+      "src": "pipeline/media/medgemma2-google-open-model.jpg"
+    },
+    {
+      "id": "hca-timpani-nurses-protest",
+      "type": "image",
+      "src": "pipeline/media/hca-timpani-nurses-protest.jpg"
+    },
+    {
+      "id": "oracle-anaesthesia-foundation-model",
+      "type": "image",
+      "src": "pipeline/media/oracle-anaesthesia-foundation-model.png"
+    },
+    {
+      "id": "duke-sage-triage-voice-agent",
+      "type": "image",
+      "src": "pipeline/media/duke-sage-triage-voice-agent.jpg"
+    }
+  ]
+}

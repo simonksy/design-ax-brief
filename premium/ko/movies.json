@@ -18566,6 +18566,129 @@
           "x": "이 회사의 최신 AI 영상 모델로 만든 샷은 업스케일링을 거치지 않고 곧장 납품 해상도로 나오며, 그레이딩에 쓸 색 심도도 더 깊다. 하이 다이내믹 레인지는 1080p에서도 지원한다."
         }
       ]
+    },
+    "movies/adobe-cornell-microedits": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "거시 편집이 영화 전체의 이야기 구조를 잡는다면, 대개 몇 프레임에 그치는 미세 조정은 호흡과 정서적 울림, 관객의 시선이 머무는 곳을 좌우한다. Cornell University와 Adobe Research 연구진은 편집자가 더 자유롭게 실험하도록 계산 기반 편집 시스템 Micro-Edits를 만들어 ACM Symposium on User Interface Software and Technology(UIST 2026)에서 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "프로젝트는 Cornell 컴퓨터과학 연구자 Nhan (Nathan) Tran이 Hijung Valentina Shin, Abe Davis, Mackenzie Leake와 함께 이끌었다. 연구진은 미세 편집을 시청각 동기화 구간 안에서 이뤄지는 연속 조정으로 모델링했다. 시스템은 러프컷을 출발점 삼아 미세 조정을 두 갈래로 나눈다."
+        },
+        {
+          "t": "p",
+          "x": "리듬 편집은 시간의 호흡을 다룬다. 편집자는 재생하면서 프리롤과 트림·연장 단축키로 타임라인의 컷을 옮겨 쉼을 줄이거나 늘리고 대사 흐름을 다듬는다."
+        },
+        {
+          "t": "video",
+          "yt": "fQ0H7zXTITc"
+        },
+        {
+          "t": "p",
+          "x": "뷰 편집은 관객의 시선을 이끈다. 영상과 오디오를 분리해 L컷과 J컷을 지원하는 작업 공간에서 AI와 최적화 기법이 인물별 화면 노출 시간의 균형을 맞추고 지각 단서를 찾는 일을 돕는다. 동작 중 컷(cut-on-action)과 깜빡임 전 컷(cut-before-blink), 인물·감정·숏 유형으로 거르는 리액션 숏 브라우저도 들어 있다."
+        }
+      ]
+    },
+    "movies/gist-spell-3dvfx": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+          "cap": "SpeLL은 대규모 언어 모델로 텍스트 프롬프트를 편집 가능한 3D 시각 효과로 바꾼다. 디자이너는 창작 통제권을 쥔 채 AI가 만든 초안을 다듬는다. 출처: 저자"
+        },
+        {
+          "t": "p",
+          "x": "한국 광주과학기술원(GIST) SeungJun Kim 교수와 Ph.D. 과정생 Jeongseok Oh가 이끈 연구팀이 3D 시각 효과 제작을 돕는 AI 기반(AI-based) 프레임워크 \"SpeLL\"을 개발했다. 대규모 언어 모델(LLMs)로 짧은 텍스트 설명을 편집 가능한 3D 시각 효과 초안으로 바꾸는 시스템이다."
+        },
+        {
+          "t": "p",
+          "x": "\"SpeLL은 VFX 아티스트를 대체하려는 것이 아니라, 창작 아이디어를 편집 가능한 시각 효과로 바꾸도록 도와 그들을 지원하도록 설계됐다\"고 Kim은 설명했다."
+        },
+        {
+          "t": "p",
+          "x": "SpeLL은 \"초록색 마법 오라\" 같은 프롬프트를 해석해 시각 참조를 만들고, 구성 요소 설명·공간 배치·타이밍 단서를 뽑아낸다. 이어 전문가가 만든 VFX 에셋 라이브러리에서 요소를 골라 공간과 시간 위에 배치한다. 디자이너는 요소마다 위치, 크기, 색상, 질감, 지속 시간을 조정한다."
+        },
+        {
+          "t": "p",
+          "x": "VFX 전문 디자이너 20명이 참여한 연구에서 SpeLL은 디자이너의 의도에 더 잘 맞았고, 공간·시간 배치 품질과 편집성에서도 더 높은 평가를 받았다. 작업은 수작업 워크플로보다 평균 약 네 배 빨리 끝났다. 이 연구는 UIST에서 Best Paper Award를 받았다."
+        }
+      ]
+    },
+    "movies/imagevault-likeness-audit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+        },
+        {
+          "t": "p",
+          "x": "VFX 슈퍼바이저 Martin Davison과 금융 서비스 엔지니어링 리더 Luke Fieldsend가 배우 디지털 더블의 접근을 관리하는 ImageVault를 내놓았다. 디지털 스캔마다 연기자와 합의한 권한을 연결해, 누가 얼마 동안 데이터에 접근할지 통제하는 방식이다."
+        },
+        {
+          "t": "p",
+          "x": "출시는 Equity 조합원들이 Pact와의 3년 협약을 찬성 88%로 비준한 뒤 나왔다. 이 협약으로 영국 영화·TV 연기자들은 처음으로 자신의 디지털 초상을 집단적으로 보호받게 됐다."
+        },
+        {
+          "t": "p",
+          "x": "\"배우라면 자기 얼굴과 몸의 스캔을 누가 갖고 있고 무엇에 쓰이는지 알 수 있어야 한다\"고 ImageVault 공동창업자이자 CTO인 Fieldsend는 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Vault는 연기자의 디지털 초상 데이터 원본을 동의 기록, 라이선스, 접근 이력과 함께 보관한다. Bridge는 VFX 업체의 기존 네트워크 안에서 돌아가며 작업용 사본 접근을 관리한다. 접근은 합의한 기간과 권한 안에서만 허용되고, 활동 내역은 감사 기록(audit trail)에 남는다."
+        }
+      ]
+    },
+    "movies/ichi-killer-ai-anime": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+          "cap": "원작 만화 '이치 더 킬러(Ichi the Killer)'의 한 장면. Hideo Yamamoto"
+        },
+        {
+          "t": "p",
+          "x": "Hideo Yamamoto의 '이치 더 킬러(Ichi the Killer)'가 다시 스크린에 돌아온다. 로스앤젤레스의 Stars Collective와 일본 C-C Entertainment가 이 만화를 애니메이션으로 옮기고 있다. 미이케 다카시(Takashi Miike) 감독이 2001년 내놓은, 잔혹하기로 악명 높은 야쿠자 영화의 원작이다."
+        },
+        {
+          "t": "p",
+          "x": "두 회사는 아직 창작 방향과 애니메이션 스타일을 찾는 중이지만, Yamamoto의 만화를 그대로 바탕으로 삼고 제작 전 단계에 AI 도구를 쓰겠다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "\"그리고 이제 그 오랜 세월이 지나 AI를 통해 다시 태어나는 모습을 보니… 정말 설렌다!\" Yamamoto가 성명에서 밝힌 소감이다."
+        },
+        {
+          "t": "p",
+          "x": "최근작으로 The Monkey와 Netflix의 The Rip이 있는 Stars Collective는 생성형 AI 중심 스튜디오를 꾸리는 중이다."
+        }
+      ]
+    },
+    "movies/equity-pact-ai-ratified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
+          "cap": "Equity 사무총장 Paul W Fleming"
+        },
+        {
+          "t": "p",
+          "x": "영국(UK) 배우 노조 Equity 조합원들이 제작사 단체 Pact와의 새 계약안을 압도적 찬성으로 받아들였다. Equity의 영화·TV 배우 조합원 8,000명 가운데 거의 전원(98%)이 \"찬성\"에 표를 던졌다. 계약은 2027년 1월 1일부터 3년간 효력을 갖는다."
+        },
+        {
+          "t": "p",
+          "x": "새 계약에는 \"판도를 바꿀\" AI 조항이 담겼다. 제작비 £50M ($66M) 이상 영화의 배우 출연료는 24%, £30M ~ £50M 영화는 13%, TV 프로그램은 9% 오른다. Equity는 \"스트리밍 플랫폼 사용료\"를 3퍼센트포인트 올리기로 합의했고, Netflix, Disney, Apple과는 별도 \"사이드 레터\" 협약을 따로 협상할 계획이다. Self-tape(셀프 테이프) 규정에는 72시간 사전 통지 기간이 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "걸림돌도 하나 남았다. 촬영하지 않은 리허설의 스턴트 연기자 사용료를 둘러싼 오랜 분쟁은 독립 중재로 넘어간다."
+        },
+        {
+          "t": "p",
+          "x": "Pact의 Max Rumney Deputy CEO는 이번 조건을 \"영화·TV 제작에서 아티스트와 제작사 사이에 맺은 UK 최초의 AI 조항\"이라고 설명했다. Equity의 Paul Fleming 사무총장은 \"연기자를 위한 첫 UK-wide AI 보호 장치로, 제작 현장의 AI 사용에서 동의와 투명성을 핵심에 둔다\"고 평가했다."
+        }
+      ]
     }
   }
 }

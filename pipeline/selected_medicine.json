@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "medicine",
   "items": [
     {
-      "url": "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o",
-      "title": "AI heart attack predictor developed in Oxford approved for NHS use",
-      "source": "BBC News",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
+      "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
+      "source": "Fierce Healthcare",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-12-02T06:10:18Z",
-      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
-      "excerpt": "NICE has approved Caristo Diagnostics' CaRi-Heart AI, which reads coronary inflammation on cardiac CT to predict heart attacks a decade ahead, for all patients in England who have chest pain and a cardiac CT. Oxford data project 129 fewer cardiac deaths and 96 fewer heart attacks per 5,000 patients scanned.",
-      "rationale": "NICE approved CaRi-Heart for NHS use. A regulator decision now puts AI coronary-inflammation scoring on every chest-pain cardiac CT in England, with projected outcome gains."
+      "published_iso": "2026-12-03T15:05:00-05:00",
+      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+      "excerpt": "OpenEvidence is making its enterprise clinical AI platform available to health systems and practices nationwide, compatible with any certified EHR and free of license and integration fees.",
+      "rationale": "OpenEvidence has dropped license and integration fees for its EHR-embedded clinical AI. Any practice on a certified EHR can now add it at no cost, which changes how health systems decide whether to adopt."
     },
     {
-      "url": "https://www.dailypharm.com/user/news/345295",
-      "title": "AI '심비' 가동…엑사원4.5 기반 검토서 13종 우선 구현",
-      "source": "데일리팜",
+      "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+      "title": "Google deepens clinical AI push with new open model for developers (MedGemma 2)",
+      "source": "Healthcare Dive",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-12-03T06:00:33+09:00",
-      "og_image": "https://vod.dailypharm.com/new_dailypharm/editor/content/2026/12/02/a5dfa2fb-8515-4483-8613-7c6956fcad25.jpg",
-      "excerpt": "식약처가 의약품 AI 심사 보조시스템 '심비'를 정식 가동하며 최대 20명 TF 운영, 국산 모델 엑사원 4.5 채택, 검토서 초안 13종 우선 구현 등 구체적 운영 윤곽을 공개했다.",
-      "rationale": "Korea's drug regulator has put its AI review assistant into operation. The announcement names the model (EXAONE 4.5), a task force of up to 20 people and 13 review-report drafts built first, so it is now a live system rather than a preview."
+      "published_iso": "2026-12-03T18:04:00Z",
+      "og_image": "https://imgproxy.divecdn.com/WLZbeXQ3wtJ2Y2PvROW_hcG-8uUt_OVeslH3fLP7RLQ/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+      "excerpt": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools, runnable on servers or offline devices.",
+      "rationale": "Google released MedGemma 2, a new open clinical model that reads EHRs and medical literature. Because it can run offline on local devices, clinical-tool builders can keep patient data on site."
     },
     {
-      "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
-      "title": "Qure.ai Adds Two FDA Clearances, Making Its Platform the Industry's Most Comprehensive AI for Chest Care",
-      "source": "PR Newswire (Qure.ai)",
+      "url": "https://www.medpagetoday.com/nursing/nursing/124125",
+      "title": "Nurses Want Health System to Drop AI Scheduling Software",
+      "source": "MedPage Today",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-11-30T17:41:00Z",
-      "og_image": null,
-      "excerpt": "FDA 510(k) clearances for qCT Lung (CADe/CADx, 10 findings for 4-30 mm nodules) and qCT CAC (coronary calcium on chest CT) take Qure.ai past 40 FDA-cleared findings as it expands to 250+ U.S. sites.",
-      "rationale": "Two new FDA 510(k) clearances: lung-nodule detection and characterisation, plus coronary calcium scoring on chest CT. The platform passes 40 cleared findings across 250+ U.S. sites."
+      "published_iso": "2026-12-03T15:39:04-05:00",
+      "og_image": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
+      "excerpt": "Nurses at several HCA Healthcare hospitals protested in Tampa against Timpani, a Palantir Foundry-based AI scheduling program; in an NNOC/NNU survey of 256 nurses, nearly three-quarters said schedules became less manageable and 60% said its skills-mix formula created unsafe staffing.",
+      "rationale": "HCA nurses protested against Palantir-based AI staffing software, and a union survey of 256 nurses ties it to unsafe skill mix. It is a frontline patient-safety pushback against an operational AI tool."
     },
     {
-      "url": "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html",
-      "title": "NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance",
-      "source": "PR Newswire (NCCN)",
+      "url": "https://www.nature.com/articles/s41551-026-01847-9",
+      "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care (ORacle)",
+      "source": "Nature Biomedical Engineering",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-01T14:04:00Z",
-      "og_image": "https://mmx.prnewswire.com/media/MS842165/NCCN-Logo.jpg?id=OA3105401&p=facebook",
-      "excerpt": "The National Comprehensive Cancer Network released AI-powered search across its online NCCN Guidelines, the next step in how clinicians query the oncology treatment standards.",
-      "rationale": "The body that publishes the U.S. oncology treatment standard has added AI search to its guidelines. This changes how oncologists look up care pathways from now on."
+      "published_iso": "2026-12-02T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
+      "excerpt": "The ORacle foundation model for anaesthesiology learns patient-specific drug responses, anticipates instability before clinical deterioration and links intraoperative dynamics to postoperative outcomes, performing on par with anaesthesiologists.",
+      "rationale": "ORacle is a peer-reviewed anaesthesiology foundation model. It predicts intraoperative instability before deterioration and matched anaesthesiologists, a new kind of decision support inside the OR."
     },
     {
-      "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
-      "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
-      "source": "MedCity News",
+      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
+      "title": "Duke Cancer Institute to roll out AI agent to nurse triage line",
+      "source": "Healthcare Dive",
       "tool": "Medicine",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-12-01T23:08:55Z",
-      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2021/05/Maternity-app.jpg",
-      "excerpt": "Fertility-benefits company Carrot launched Good Answers, an AI agent that finds and grades clinical evidence to answer pregnancy and postpartum questions.",
-      "rationale": "A new patient-facing AI agent for pregnancy and postpartum questions. It grades the clinical evidence behind each answer, an approach meant to address the safety worry about consumer health chatbots."
+      "published_iso": "2026-12-03T15:36:20Z",
+      "og_image": "https://imgproxy.divecdn.com/gkfmmucsIwPTxoEAyWZoPhd8obVZ6K91-nxbJEz8wO8/g:nowe:0:323/c:3200:1807/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
+      "excerpt": "Duke Cancer Institute is scaling Ellipsis' Sage AI voice agent to all eight North Carolina locations after a three-month pilot cut the share of calls routed directly to triage nurses by nearly two-thirds; the line fields about 45,000 calls a year.",
+      "rationale": "A cancer center is expanding an AI voice agent to all 8 sites after a pilot cut calls routed to triage nurses by nearly two-thirds. It is a concrete deployment with measured results on a line handling 45,000 calls a year."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.bbc.co.uk/news/articles/cmpw4k8ve8z8o": {
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices": {
         "verdict": "new",
-        "nearest": "https://www.auntminnie.com/clinical-news/ct/article/16424554/deeplearning-model-predicts-mortality-from-cta-scans",
+        "nearest": "https://www.healthcaredive.com/news/apple-openevidence-conversational-health-ai-study-app/874714/",
         "new_action": ""
       },
-      "https://www.dailypharm.com/user/news/345295": {
-        "verdict": "follow-up",
-        "nearest": "https://www.dailypharm.com/user/news/345117",
-        "new_action": "MFDS formally launched Simbi (operation started, not announced): EXAONE 4.5 adopted, TF of up to 20 people, 13 review-report drafts implemented first"
-      },
-      "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html": {
+      "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/": {
         "verdict": "new",
-        "nearest": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
+        "nearest": "https://www.fiercehealthcare.com/ai-and-machine-learning/google-cloud-rolls-out-gemini-healthcare",
         "new_action": ""
       },
-      "https://www.prnewswire.com/news-releases/nccn-adds-artificial-intelligence-ai-searching-to-online-cancer-care-guidance-302954048.html": {
+      "https://www.medpagetoday.com/nursing/nursing/124125": {
         "verdict": "new",
-        "nearest": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-platforms-new-clinical-decision-support-solution-provides-trusted-medical-information-to-enhance-individualized-patient-care/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/": {
+      "https://www.nature.com/articles/s41551-026-01847-9": {
         "verdict": "new",
-        "nearest": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.41062",
+        "nearest": "https://jamanetwork.com/journals/jamasurgery/fullarticle/10.1001/jamasurg.2026.5500",
+        "new_action": ""
+      },
+      "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/": {
+        "verdict": "new",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "The pool had 11 items; story_dedup dropped nothing and found no clusters. REPLACEMENT: #3 npj 'Large language models for medical history-taking' (s41746-026-03626-x) was dropped after the orchestrator's archive scan. It is an editorial on the same Luo et al. ophthalmology RCT already carded in medicine on 2026-10-11 (llm-ophtho-preconsult-rct, s41746-026-03232-x) and reports no new action. #10 Carrot Good Answers (MedCity News) replaces it. It is a new product release. Its nearest is the 11-05 JAMA maternal-health chatbot RCT, which is a different study and a different product. Why not the other suggestions: #9 Legion and #5/#6 Dailypharm would each be a third card from one outlet, and #6 is also only a workshop with no decision. #2 STAT codemaxxing ('related' tag to 11-13 FDA/CMS state collaboration) is newsletter commentary with no new decision. #4 Simbi is kept as a follow-up of 11-30 dailypharm/345117 (and 11-09 344134). The Qure.ai pick is the FDA clearances, a different event from the qTrack RSNA launch passed over on 12-01 and from Memorial's 12-02 nodule card. Also passed over: #11 CHAI CEO interview (commentary). Outlets: BBC, Dailypharm, PR Newswire x2, MedCity News (4 distinct, at most 2 per outlet). I had no grep tool, so the orchestrator should exact-grep the 5 URLs plus 'CaRi-Heart', 'Caristo', '심비', 'qCT', 'NCCN' and 'Carrot'/'Good Answers' across sections before roll."
+    "note": "The pool had 12 items. story_dedup dropped nothing and found no clusters. MedGemma 2 has a 'related' tag pointing to the 11-11 Google Cloud Gemini for healthcare card. That card was a different product (a cloud Gemini rollout), and MedGemma 2 is a new open-model release, so it counts as new. OpenEvidence's enterprise free-integration offer is a different announcement from the 11-17 Apple/OpenEvidence study app. Dropped or passed over: #3 STAT 'Hospital use of generative AI explodes' is a newsletter roundup and repeats the 12-02 STAT FDA-radiology card (related tag). #7 MedTech Dive FDA robotics workshop is the same running story as the 11-11 'FDA seeks input on telesurgery, autonomous robotics' card; it is director remarks at the workshop, with no decision or guidance, and AI is incidental. #4 STAT codemaxxing is AI Prognosis commentary (also passed over on 12-03). #10 Nature AI-designed molecules is an editorial and leans toward science. #11 Ambience CEO interview and #12 Endpoints roundup are commentary or recaps. #9 AVA vaccination RCT pilot (Sci Reports) is fresh and is the next backfill; it was left out because of the outlet and diversity balance. Outlets: Fierce Healthcare, Healthcare Dive x2, MedPage Today, Nature BME (4 distinct, at most 2 per outlet). I had no grep tool, so the orchestrator should exact-grep these 5 URLs plus 'MedGemma 2', 'OpenEvidence', 'Timpani'/'HCA', 'ORacle' and 'Ellipsis'/'Sage' across all sections in published_urls.json before roll."
   }
 }

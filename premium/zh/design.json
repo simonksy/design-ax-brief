@@ -14444,6 +14444,163 @@
           "x": "这些功能正在12月1–2日的PTC NEXT Barcelona上展示。"
         }
       ]
+    },
+    "design/penpot-220-mcp-oauth": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Penpot 2.20 正式发布，对所有使用 AI 智能体的人来说都是一次重要更新。Penpot MCP 服务器现在可以从仪表盘使用，并能同时跨多个文件工作，只需点击几下即可通过 OAuth 完成连接。"
+        },
+        {
+          "t": "p",
+          "x": "这是 Penpot MCP 服务器迄今最大的一步。AI 智能体不再局限于你打开的那一个文件。同时处理多个文件：将设计系统、产品文件和组件库连接在一起，让智能体在它们之间切换。从仪表盘工作：智能体可以查找、创建、复制和整理你的项目与文件，并始终遵循你自己的权限。点击几下即可连接：MCP 客户端现在通过 OAuth 连接，你只需在 Penpot 中批准访问。智能体还可以通过新的反馈渠道，直接向 Penpot 团队发送反馈。"
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
+          "cap": "01-mcp-dashboard"
+        },
+        {
+          "t": "p",
+          "x": "新账户现在默认开启 WebGL 渲染。处理复杂文件时速度更快，导出形状和画板时界面也不再卡住。"
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
+          "cap": "02-webgl-render"
+        },
+        {
+          "t": "p",
+          "x": "设计令牌工作流更加顺畅：引用其他令牌的排版令牌现在可以解除关联，颜色令牌标签页会把光标放在搜索框中，新的 get-file-tokens 方法可读取文件的设计令牌，直接接入你的 CI 流水线。大文件保存更快，在服务器短暂故障后会自动重试，若文件确实无法保存，工作区会切换为只读模式。"
+        },
+        {
+          "t": "img",
+          "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
+          "cap": "03-tokens-typo"
+        }
+      ]
+    },
+    "design/vercel-aisdk-71-steering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
+        },
+        {
+          "t": "p",
+          "x": "今天我们宣布发布 AI SDK 7.1。AI SDK 7 为构建端到端生产级智能体和框架提供了基础组件，7.1 则加入了管理它们大规模运行的长时任务与循环所需的控制能力，包括引导进行中的轮次、扩展到大型工具集、从流式传输中途的错误中恢复，以及将多进程工作流作为单次运行进行追踪。"
+        },
+        {
+          "t": "p",
+          "x": "9 个类别的亮点：五个新的 harness 适配器（Cline、Cursor、fx、GitHub Copilot 和 Grok Build）以及面向 Codex 的轮次中途引导；通过 experimental_decide 实现类型化决策；借助后台文本与图像生成进行批处理；通过修正和排队的后续指令引导运行中的智能体；流式语音、转写和翻译，连续实时会话，以及面向 useChat 的 WebSocket 传输；代码模式与工具搜索；支持启动与状态函数、帧图像和参考输入的异步视频生成；智能体与流式控制；以及基于 WorkflowAgent.generate() 的持久化智能体，每次持久化运行对应一个 OpenTelemetry 追踪。"
+        },
+        {
+          "t": "p",
+          "x": "AI SDK 还将采用固定的发布节奏：每月发布次要版本，每年发布一次主要版本。AI SDK 5 的支持将于 2026 年底结束，AI SDK 6 的支持将于 2027 年 6 月 1 日结束。"
+        }
+      ]
+    },
+    "design/automattic-miles-wordpress": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+          "cap": "Image Credits: Bryce Durbin / TechCrunch"
+        },
+        {
+          "t": "p",
+          "x": "WordPress.com母公司Automattic周四表示，已收购面向WordPress的AI设计代理工具Miles。"
+        },
+        {
+          "t": "p",
+          "x": "Miles由Andy Peatling打造，他创办的初创公司BuddyPress早在2008年也被Automattic收购。收购之后，Peatling在Automattic担任多个职务超过17年，并于2025年离职创办Miles。"
+        },
+        {
+          "t": "p",
+          "x": "该工具可以文本提示、现有网站或文档为起点，生成建站所需的设计简报和方向。代理可以推荐不同的主题、风格、图像和布局，用户可不断迭代直至得到最终设计，随后可将最终设计导出为区块WordPress主题并继续编辑。"
+        },
+        {
+          "t": "p",
+          "x": "Automattic CEO Matt Mullenweg在一篇博客文章中表示，Peatling将在参与其他产品的同时继续开发Miles。"
+        },
+        {
+          "t": "p",
+          "x": "随着AI代理日益活跃、网络随之改变，Automattic一直专注于打造AI产品。本月早些时候，公司发布了基础设施工具Spacefast，用于部署由任意AI代理构建的vibe-coded应用和网站。"
+        },
+        {
+          "t": "p",
+          "x": "此次收购正值Automattic的动荡时期，过去几个月里，公司经历了高管离职、董事会风波以及多轮全公司范围的裁员。"
+        }
+      ]
+    },
+    "design/mistral-crashtral-physics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+          "cap": "GPT-Image-2 prompted by THE DECODER"
+        },
+        {
+          "t": "p",
+          "x": "Mistral AI 发布了其首个物理基础模型“Mistral Crash Dynamics”，又称 Crashtral。该公司表示，这一模型只需几秒就能算出车辆在正面碰撞中的变形情况。而一次精细仿真在大型计算集群上往往需要数小时。Crashtral 不会取代这些方法或官方认证，目标是让工程师在流程早期测试更多设计方案。"
+        },
+        {
+          "t": "video",
+          "yt": "mx3PYbXOKj8"
+        },
+        {
+          "t": "p",
+          "x": "Crashtral 采用与大语言模型相同的 transformer 架构。它将由数百万个节点组成的数字车辆网格拆分为几千个 token，并用专门的 token 表示焊点、接头和支座。模型可将节点级变形计算到毫米级，并以五毫秒为间隔追踪材料应力。"
+        },
+        {
+          "t": "p",
+          "x": "Mistral 为训练生成了覆盖八种车型设计的超过 40,000 次整车仿真，并测试了从 29M 到 1.5B 参数的不同模型规模。Stellantis 正在用自己的参考数据测试该模型。Mistral 计划从 2027 年 1 月起在 Hugging Face 上公开模型权重。"
+        }
+      ]
+    },
+    "design/arkio-3-browser-vr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_1_Apartment_Exterior.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "Arkio以建筑协作VR展示应用的身份推出五年后，承认了头显普及目前的局限，并将主要工作空间搬进网页浏览器。联合创始人兼CEO Hilmar Gunnarsson说：“哦，进展并不顺利，因为VR普及确实没有起来。”"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_2_Villa_cut_by_void.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "Arkio 3.0于11月3日正式发布，在其自研体积内核之上加入多模态AI设计智能体；该内核把几何体表示为参数化图中的凸3D单元。用户可在GPT-6 Astra和GPT-6 Sol之间切换，并上传平面图、剖面图、PDF任务书或餐巾纸草图；随后设计师与智能体编辑同一个实时场景，也可通过草图标注和实时语音进行。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_4_Cement_plant_editing.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "渲染智能体可生成“Live render”预览、静帧以及十秒漫游视频。网页平台与已安装的2.3版VR、桌面和移动应用目前相互独立；下一步是原生iPad应用，随后是以智能体为中心的VR与智能眼镜版本。导出格式包括GLB、OBJ和IFC。"
+        },
+        {
+          "t": "img",
+          "src": "https://aecmag.com/wp-content/uploads/2026/12/3.0_5_Revit_live_collaboration-with-chat.jpg",
+          "cap": "Arkio"
+        },
+        {
+          "t": "p",
+          "x": "定价改为含AI点数的免费增值网页模式，按年计费：Plus每月$18，Pro每月$35，Team每席位每月$55。"
+        }
+      ]
     }
   }
 }

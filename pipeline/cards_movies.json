@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "section": "movies",
   "cards": [
     {
-      "id": "equity-pact-ai-ratified",
+      "id": "higgsline-2d-inbetween",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Equity 첫 TV·영화\nUK AI 조항 비준",
-      "body": "Equity가 98% 찬성한 Pact 협약 UK AI 조항은 2027년 시행된다.",
-      "mini_headline": "Equity, UK AI 조항 비준",
+      "headline": "AI 중간 프레임,\nHiggsline으로 수정",
+      "body": "AI 중간 프레임을 손으로 고쳐 그리는 Higgsline이 12월 11일 나온다.",
+      "mini_headline": "Higgsline, AI 중간 프레임 수정",
       "tool": "Movies",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287/",
+      "source": "Animation World Network",
+      "url": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,179 +19,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-            "cap": "Equity 사무총장 Paul W Fleming"
+            "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
           },
           {
             "t": "p",
-            "x": "영국(UK) 배우 노조 Equity 조합원들이 제작사 단체 Pact와의 새 계약안을 압도적 찬성으로 받아들였다. Equity의 영화·TV 배우 조합원 8,000명 가운데 거의 전원(98%)이 \"찬성\"에 표를 던졌다. 계약은 2027년 1월 1일부터 3년간 효력을 갖는다."
+            "x": "Higgsfield의 Higgsline을 쓰면 2D 애니메이터는 AI가 만든 중간 프레임(in-between)을 하나하나 다시 그릴 수 있다. 아티스트가 키 프레임을 그리면 AI 모델이 사이 프레임을 채우고, 어느 프레임이든 손으로 고쳐 그리면 된다."
           },
           {
             "t": "p",
-            "x": "새 계약에는 \"판도를 바꿀\" AI 조항이 담겼다. 제작비 £50M ($66M) 이상 영화의 배우 출연료는 24%, £30M ~ £50M 영화는 13%, TV 프로그램은 9% 오른다. Equity는 \"스트리밍 플랫폼 사용료\"를 3퍼센트포인트 올리기로 합의했고, Netflix, Disney, Apple과는 별도 \"사이드 레터\" 협약을 따로 협상할 계획이다. Self-tape(셀프 테이프) 규정에는 72시간 사전 통지 기간이 들어갔다."
+            "x": "도구는 사내 애니메이터들이 직접 만들었다. 이들은 이 도구로 스케치북 스타일의 9분짜리 단편 'REC'를 3주 만에, 약 $90,000를 들여 완성했다. Higgsfield는 Stepan Abramov와 Shakhnazar Borboev가 연출한 'REC'와 Higgsline을 쿠알라룸푸르 SIGGRAPH Asia에서 함께 공개했다."
           },
           {
             "t": "p",
-            "x": "걸림돌도 하나 남았다. 촬영하지 않은 리허설의 스턴트 연기자 사용료를 둘러싼 오랜 분쟁은 독립 중재로 넘어간다."
-          },
-          {
-            "t": "p",
-            "x": "Pact의 Max Rumney Deputy CEO는 이번 조건을 \"영화·TV 제작에서 아티스트와 제작사 사이에 맺은 UK 최초의 AI 조항\"이라고 설명했다. Equity의 Paul Fleming 사무총장은 \"연기자를 위한 첫 UK-wide AI 보호 장치로, 제작 현장의 AI 사용에서 동의와 투명성을 핵심에 둔다\"고 평가했다."
+            "x": "Higgsline은 'REC'가 YouTube에 올라가는 12월 11일 웹과 데스크톱으로 나오고, iPad 버전은 그 뒤에 나온다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Equity members ratify first\nUK film and TV AI terms",
-          "body": "Equity actors voted 98% for Pact's deal, putting AI consent and transparency into UK productions from 2027.",
-          "mini_headline": "Equity ratifies UK AI terms",
+          "headline": "Higgsfield's Higgsline lets\nanimators redraw AI in-betweens",
+          "body": "Higgsline lets animators redraw every AI in-between and launches on web and desktop on Dec. 11.",
+          "mini_headline": "Higgsline redraws AI in-betweens",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-                "cap": "Equity General Secretary Paul W Fleming"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
               },
               {
                 "t": "p",
-                "x": "Members of UK actors union Equity have voted overwhelmingly to accept a new set of contracts with producer trade body Pact. Almost all (98%) of Equity's 8,000-strong film and TV actor member base voted \"yes\" and the contracts, effective from January 1 2027 for three years, will now be taken up."
+                "x": "Higgsfield's Higgsline lets 2D animators redraw every AI in-between: artists draw the key frames, an AI model generates the in-betweens, and any frame can be redrawn by hand."
               },
               {
                 "t": "p",
-                "x": "The new deal includes \"gamechanging\" AI provisions. There is also a 24% rise in pay rates for actors on movies budgeted over £50M ($66M), a 13% uplift for movies budgeted between £30M and £50M, and a 9% increase on TV shows. Equity negotiated a 3 percentage point uplift to \"streaming platform use fees\" and plans to negotiate separate \"side letter\" agreements with Netflix, Disney and Apple. Self-tape rules include a 72-hour notice period."
+                "x": "The company's own animators built the tool and used it to make the 9-minute sketchbook-style short 'REC' in 3 weeks for about $90,000. Higgsfield presented Higgsline and 'REC', directed by Stepan Abramov and Shakhnazar Borboev, at SIGGRAPH Asia in Kuala Lumpur."
               },
               {
                 "t": "p",
-                "x": "One snag: a long-running dispute over stunt performers' usage royalties for un-filmed rehearsals is set for independent arbitration."
-              },
-              {
-                "t": "p",
-                "x": "Pact Deputy CEO Max Rumney said the terms provide \"the first UK AI provisions between artists and producers on film and TV productions.\" Equity General Secretary Paul Fleming called them \"the first UK-wide AI protections for performers – putting consent and transparency at the heart of AI use in productions.\""
+                "x": "Higgsline launches on web and desktop December 11, the day 'REC' premieres on YouTube; an iPad edition will follow."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Equity 첫 TV·영화\nUK AI 조항 비준",
-          "body": "Equity가 98% 찬성한 Pact 협약 UK AI 조항은 2027년 시행된다.",
-          "mini_headline": "Equity, UK AI 조항 비준",
+          "headline": "AI 중간 프레임,\nHiggsline으로 수정",
+          "body": "AI 중간 프레임을 손으로 고쳐 그리는 Higgsline이 12월 11일 나온다.",
+          "mini_headline": "Higgsline, AI 중간 프레임 수정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-                "cap": "Equity 사무총장 Paul W Fleming"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
               },
               {
                 "t": "p",
-                "x": "영국(UK) 배우 노조 Equity 조합원들이 제작사 단체 Pact와의 새 계약안을 압도적 찬성으로 받아들였다. Equity의 영화·TV 배우 조합원 8,000명 가운데 거의 전원(98%)이 \"찬성\"에 표를 던졌다. 계약은 2027년 1월 1일부터 3년간 효력을 갖는다."
+                "x": "Higgsfield의 Higgsline을 쓰면 2D 애니메이터는 AI가 만든 중간 프레임(in-between)을 하나하나 다시 그릴 수 있다. 아티스트가 키 프레임을 그리면 AI 모델이 사이 프레임을 채우고, 어느 프레임이든 손으로 고쳐 그리면 된다."
               },
               {
                 "t": "p",
-                "x": "새 계약에는 \"판도를 바꿀\" AI 조항이 담겼다. 제작비 £50M ($66M) 이상 영화의 배우 출연료는 24%, £30M ~ £50M 영화는 13%, TV 프로그램은 9% 오른다. Equity는 \"스트리밍 플랫폼 사용료\"를 3퍼센트포인트 올리기로 합의했고, Netflix, Disney, Apple과는 별도 \"사이드 레터\" 협약을 따로 협상할 계획이다. Self-tape(셀프 테이프) 규정에는 72시간 사전 통지 기간이 들어갔다."
+                "x": "도구는 사내 애니메이터들이 직접 만들었다. 이들은 이 도구로 스케치북 스타일의 9분짜리 단편 'REC'를 3주 만에, 약 $90,000를 들여 완성했다. Higgsfield는 Stepan Abramov와 Shakhnazar Borboev가 연출한 'REC'와 Higgsline을 쿠알라룸푸르 SIGGRAPH Asia에서 함께 공개했다."
               },
               {
                 "t": "p",
-                "x": "걸림돌도 하나 남았다. 촬영하지 않은 리허설의 스턴트 연기자 사용료를 둘러싼 오랜 분쟁은 독립 중재로 넘어간다."
-              },
-              {
-                "t": "p",
-                "x": "Pact의 Max Rumney Deputy CEO는 이번 조건을 \"영화·TV 제작에서 아티스트와 제작사 사이에 맺은 UK 최초의 AI 조항\"이라고 설명했다. Equity의 Paul Fleming 사무총장은 \"연기자를 위한 첫 UK-wide AI 보호 장치로, 제작 현장의 AI 사용에서 동의와 투명성을 핵심에 둔다\"고 평가했다."
+                "x": "Higgsline은 'REC'가 YouTube에 올라가는 12월 11일 웹과 데스크톱으로 나오고, iPad 버전은 그 뒤에 나온다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Equity、UK初の\n映画・TV AI条項を批准",
-          "body": "Equity俳優の98%がPact協定に賛成し、2027年からUKでAI同意を導入する。",
-          "mini_headline": "Equity、UK AI条項を批准",
+          "headline": "Higgsline、\nAI中割りを描き直せる",
+          "body": "HiggslineはAI中割りを全て描き直せ、12月11日にWebとデスクトップで出る。",
+          "mini_headline": "HiggslineでAI中割りを修正",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-                "cap": "Equity書記長 Paul W Fleming"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
               },
               {
                 "t": "p",
-                "x": "英国(UK)の俳優組合Equityの組合員は、制作会社団体Pactとの新たな契約を圧倒的多数で承認した。Equityの映画・TV俳優組合員8,000人のほぼ全員(98%)が「賛成」に投票し、2027年1月1日から3年間有効となる契約がこれから適用される。"
+                "x": "HiggsfieldのHiggslineは、2DアニメーターがAIによる中割り(in-between)をすべて描き直せるツールだ。アーティストがキーフレームを描き、AIモデルが中割りを生成し、どのフレームも手で描き直せる。"
               },
               {
                 "t": "p",
-                "x": "新協定には「画期的な」AI条項が盛り込まれた。製作費£50M ($66M) 超の映画に出演する俳優の報酬は24%、製作費£30M〜£50M の映画は13%、TV番組は9%引き上げられる。Equityは「ストリーミングプラットフォーム使用料」の3パーセントポイント引き上げを勝ち取り、Netflix、Disney、Appleとは個別の「サイドレター」協定を交渉する予定だ。Self-tape(セルフテープ)の規定には72時間の事前通知期間が含まれる。"
+                "x": "同社のアニメーター自身がこのツールを開発し、それを使って9分のスケッチブック風短編『REC』を3週間、約$90,000で制作した。HiggsfieldはクアラルンプールのSIGGRAPH Asiaで、Stepan AbramovとShakhnazar Borboevが監督した『REC』とHiggslineを発表した。"
               },
               {
                 "t": "p",
-                "x": "懸案も一つある。撮影されなかったリハーサルに対するスタント出演者の使用料をめぐる長年の争いは、独立した仲裁に委ねられる。"
-              },
-              {
-                "t": "p",
-                "x": "PactのMax Rumney副CEOは、この条件が「映画・TV制作におけるアーティストとプロデューサー間のUK初のAI条項」だと述べた。EquityのPaul Fleming書記長は「出演者のための初のUK-wideなAI保護であり、制作におけるAI利用の中心に同意と透明性を据えるものだ」と評価した。"
+                "x": "Higgslineは『REC』がYouTubeで公開される12月11日にWebとデスクトップで提供が始まり、iPad版も続く予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Equity批准UK首个\n电影与TV AI条款",
-          "body": "Equity演员以98%赞成Pact协议，2027年起UK制作将纳入AI同意与透明原则。",
-          "mini_headline": "Equity批准UK AI条款",
+          "headline": "Higgsline让动画师\n重绘AI中间帧",
+          "body": "Higgsline让动画师重绘每个AI中间帧，12月11日上线网页版和桌面版。",
+          "mini_headline": "Higgsline重绘AI中间帧",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-                "cap": "Equity总书记Paul W Fleming"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
               },
               {
                 "t": "p",
-                "x": "英国(UK)演员工会Equity的会员以压倒性多数投票通过了与制片行业组织Pact签订的一系列新合同。Equity旗下8,000名电影和TV演员会员中，几乎全部(98%)投了“赞成”票。这些合同自2027年1月1日起生效，为期三年，现将正式实施。"
+                "x": "Higgsfield推出的Higgsline让2D动画师可以重绘每一个AI生成的中间帧：美术师绘制关键帧，AI模型生成中间帧，任何一帧都可以手工重绘。"
               },
               {
                 "t": "p",
-                "x": "新协议包含“颠覆性”的AI条款。预算超过£50M ($66M) 的电影，演员薪酬上调24%；预算在£30M 至£50M 之间的电影上调13%；TV节目上调9%。Equity还争取到将“流媒体平台使用费”提高3个百分点，并计划与Netflix、Disney和Apple另行谈判“附函”协议。Self-tape(自录试镜)规则包括72小时的提前通知期。"
+                "x": "该工具由公司自己的动画师打造，他们用它在3周内以约$90,000制作了9分钟的素描本风格短片《REC》。Higgsfield在吉隆坡举行的SIGGRAPH Asia上发布了Higgsline以及由Stepan Abramov和Shakhnazar Borboev执导的《REC》。"
               },
               {
                 "t": "p",
-                "x": "仍有一个症结：围绕未拍摄排练的特技演员使用费的长期纠纷，将交由独立仲裁解决。"
-              },
-              {
-                "t": "p",
-                "x": "Pact副CEO Max Rumney表示，这些条款是“电影和TV制作中艺术家与制片方之间首批UK AI条款”。Equity总书记Paul Fleming称其为“首个面向表演者的UK-wide AI保护——将同意和透明度置于制作中AI使用的核心”。"
+                "x": "Higgsline将于12月11日上线网页版和桌面版，当天《REC》也将在YouTube首映；iPad版随后推出。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Equity ratifica las primeras\nnormas de IA de cine y TV en UK",
-          "body": "El 98% de los actores de Equity apoyó el acuerdo con Pact: consentimiento y transparencia en IA en UK desde 2027.",
-          "mini_headline": "Equity ratifica normas de IA en UK",
+          "headline": "Higgsline permite redibujar\nlos intercalados hechos con IA",
+          "body": "Higgsline permite a los animadores redibujar cada intercalado de IA y llega a web y escritorio el 11 de diciembre.",
+          "mini_headline": "Higgsline redibuja intercalados de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-                "cap": "Paul W Fleming, secretario general de Equity"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
               },
               {
                 "t": "p",
-                "x": "Los miembros de Equity, el sindicato de actores de UK, votaron de forma abrumadora a favor de aceptar un nuevo conjunto de contratos con Pact, la asociación de productores. Casi todos (98%) los 8,000 actores de cine y TV afiliados a Equity votaron \"sí\", y los contratos, vigentes desde el 1 de enero de 2027 durante tres años, se aplicarán ahora."
+                "x": "Higgsline, de Higgsfield, permite a los animadores 2D redibujar cada intercalado generado por IA: los artistas dibujan los fotogramas clave, un modelo de IA genera los intercalados y cualquier fotograma puede redibujarse a mano."
               },
               {
                 "t": "p",
-                "x": "El nuevo acuerdo incluye disposiciones sobre IA que \"cambian las reglas del juego\". Además, hay un aumento del 24% en las tarifas de los actores en películas con presupuestos superiores a £50M ($66M), un incremento del 13% para películas con presupuestos de entre £30M y £50M, y una subida del 9% en series de TV. Equity negoció un aumento de 3 puntos porcentuales en las \"tarifas por uso en plataformas de streaming\" y prevé negociar acuerdos \"side letter\" independientes con Netflix, Disney y Apple. Las normas de Self-tape incluyen un plazo de aviso de 72 horas."
+                "x": "Los propios animadores de la empresa crearon la herramienta y la usaron para realizar en 3 semanas, por unos $90,000, el cortometraje 'REC', de 9 minutos y estilo cuaderno de bocetos. Higgsfield presentó Higgsline y 'REC', dirigido por Stepan Abramov y Shakhnazar Borboev, en SIGGRAPH Asia, en Kuala Lumpur."
               },
               {
                 "t": "p",
-                "x": "Queda un escollo: una larga disputa sobre las regalías por uso de los especialistas en ensayos no filmados se resolverá mediante arbitraje independiente."
-              },
-              {
-                "t": "p",
-                "x": "Max Rumney, Deputy CEO de Pact, dijo que los términos establecen \"las primeras disposiciones de IA en UK entre artistas y productores en producciones de cine y TV\". El secretario general de Equity, Paul Fleming, las calificó como \"las primeras protecciones de IA UK-wide para intérpretes, que sitúan el consentimiento y la transparencia en el centro del uso de la IA en las producciones\"."
+                "x": "Higgsline llega a web y escritorio el 11 de diciembre, el día en que 'REC' se estrena en YouTube; después llegará una edición para iPad."
               }
             ]
           }
@@ -199,125 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Equity 첫 TV·영화\nUK AI 조항 비준",
-          "body": "Equity 98% 찬성으로 Pact 협약의 UK AI 조항이 2027년 시행된다.",
-          "mini_headline": "Equity, UK AI 조항 비준",
+          "headline": "AI 중간 프레임,\nHiggsline으로 수정",
+          "body": "Higgsline은 AI 중간 프레임을 다시 그리게 하며 12월 11일 출시된다.",
+          "mini_headline": "Higgsline, AI 중간 프레임 수정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-                "cap": "Equity 사무총장 Paul W Fleming"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
               },
               {
                 "t": "p",
-                "x": "영국(UK) 배우 노조 Equity 조합원들이 제작사 단체 Pact와의 새 계약안을 압도적 찬성으로 받아들였다. Equity의 영화·TV 배우 조합원 8,000명 가운데 거의 전원(98%)이 \"찬성\"에 표를 던졌고, 2027년 1월 1일부터 3년간 효력을 갖는 계약이 이제 시행된다."
+                "x": "Higgsfield의 Higgsline은 2D 애니메이터가 AI가 만든 중간 프레임(in-between)을 모두 다시 그릴 수 있게 한다. 아티스트가 키 프레임을 그리면 AI 모델이 중간 프레임을 생성하고, 어떤 프레임이든 손으로 다시 그릴 수 있다."
               },
               {
                 "t": "p",
-                "x": "새 계약에는 \"판도를 바꿀\" AI 조항이 담겼다. 제작비 £50M ($66M) 이상 영화의 배우 출연료는 24% 오르고, 제작비 £30M ~ £50M 영화는 13%, TV 프로그램은 9% 인상된다. Equity는 \"스트리밍 플랫폼 사용료\"를 3퍼센트포인트 올리는 데 합의했고, Netflix, Disney, Apple과는 별도의 \"사이드 레터\" 협약을 협상할 계획이다. Self-tape(셀프 테이프) 규정에는 72시간 사전 통지 기간이 포함됐다."
+                "x": "이 도구는 회사 소속 애니메이터들이 직접 만들었고, 이를 써서 9분 길이의 스케치북 스타일 단편 'REC'를 3주 만에 약 $90,000로 완성했다. Higgsfield는 Stepan Abramov와 Shakhnazar Borboev가 연출한 'REC'와 Higgsline을 쿠알라룸푸르에서 열린 SIGGRAPH Asia에서 공개했다."
               },
               {
                 "t": "p",
-                "x": "걸림돌도 하나 있다. 촬영되지 않은 리허설에 대한 스턴트 연기자 사용료를 둘러싼 오랜 분쟁은 독립 중재로 넘어간다."
-              },
-              {
-                "t": "p",
-                "x": "Pact의 Max Rumney Deputy CEO는 이번 조건이 \"영화·TV 제작에서 아티스트와 제작사 사이에 맺은 UK 최초의 AI 조항\"이라고 말했다. Equity의 Paul Fleming 사무총장은 \"연기자를 위한 첫 UK-wide AI 보호 장치로, 제작 현장의 AI 사용에서 동의와 투명성을 핵심에 둔다\"고 평가했다."
+                "x": "Higgsline은 'REC'가 YouTube에서 공개되는 12월 11일 웹과 데스크톱으로 출시되며, iPad 버전도 뒤이어 나온다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Equity、UK初の\n映画・TV AI条項を批准",
-          "body": "Equity俳優の98%がPact協定に賛成し、2027年からUKでAI同意を導入する。",
-          "mini_headline": "Equity、UK AI条項を批准",
+          "headline": "Higgsline、\nAI中割りを描き直せる",
+          "body": "HiggslineはAI中割りを全て描き直せ、12月11日にWebとデスクトップで出る。",
+          "mini_headline": "HiggslineでAI中割りを修正",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-                "cap": "Equity書記長 Paul W Fleming"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
               },
               {
                 "t": "p",
-                "x": "英国(UK)の俳優組合Equityの組合員は、制作会社団体Pactとの新たな契約を圧倒的多数で承認した。Equityの映画・TV俳優組合員8,000人のほぼ全員(98%)が「賛成」に投票し、2027年1月1日から3年間有効となる契約がこれから適用される。"
+                "x": "HiggsfieldのHiggslineは、2DアニメーターがAIによる中割り(in-between)をすべて描き直せるツールだ。アーティストがキーフレームを描き、AIモデルが中割りを生成し、どのフレームも手で描き直せる。"
               },
               {
                 "t": "p",
-                "x": "新協定には「画期的な」AI条項が盛り込まれた。製作費£50M ($66M) 超の映画に出演する俳優の報酬は24%、製作費£30M〜£50M の映画は13%、TV番組は9%引き上げられる。Equityは「ストリーミングプラットフォーム使用料」の3パーセントポイント引き上げを勝ち取り、Netflix、Disney、Appleとは個別の「サイドレター」協定を交渉する予定だ。Self-tape(セルフテープ)の規定には72時間の事前通知期間が含まれる。"
+                "x": "同社のアニメーター自身がこのツールを開発し、それを使って9分のスケッチブック風短編『REC』を3週間、約$90,000で制作した。HiggsfieldはクアラルンプールのSIGGRAPH Asiaで、Stepan AbramovとShakhnazar Borboevが監督した『REC』とHiggslineを発表した。"
               },
               {
                 "t": "p",
-                "x": "懸案も一つある。撮影されなかったリハーサルに対するスタント出演者の使用料をめぐる長年の争いは、独立した仲裁に委ねられる。"
-              },
-              {
-                "t": "p",
-                "x": "PactのMax Rumney副CEOは、この条件が「映画・TV制作におけるアーティストとプロデューサー間のUK初のAI条項」だと述べた。EquityのPaul Fleming書記長は「出演者のための初のUK-wideなAI保護であり、制作におけるAI利用の中心に同意と透明性を据えるものだ」と評価した。"
+                "x": "Higgslineは『REC』がYouTubeで公開される12月11日にWebとデスクトップで提供が始まり、iPad版も続く予定だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Equity批准UK首个\n电影与TV AI条款",
-          "body": "Equity演员以98%赞成Pact协议，2027年起UK制作将纳入AI同意与透明原则。",
-          "mini_headline": "Equity批准UK AI条款",
+          "headline": "Higgsline让动画师\n重绘AI中间帧",
+          "body": "Higgsline让动画师重绘每个AI中间帧，12月11日上线网页版和桌面版。",
+          "mini_headline": "Higgsline重绘AI中间帧",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-                "cap": "Equity总书记Paul W Fleming"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
               },
               {
                 "t": "p",
-                "x": "英国(UK)演员工会Equity的会员以压倒性多数投票通过了与制片行业组织Pact签订的一系列新合同。Equity旗下8,000名电影和TV演员会员中，几乎全部(98%)投了“赞成”票。这些合同自2027年1月1日起生效，为期三年，现将正式实施。"
+                "x": "Higgsfield推出的Higgsline让2D动画师可以重绘每一个AI生成的中间帧：美术师绘制关键帧，AI模型生成中间帧，任何一帧都可以手工重绘。"
               },
               {
                 "t": "p",
-                "x": "新协议包含“颠覆性”的AI条款。预算超过£50M ($66M) 的电影，演员薪酬上调24%；预算在£30M 至£50M 之间的电影上调13%；TV节目上调9%。Equity还争取到将“流媒体平台使用费”提高3个百分点，并计划与Netflix、Disney和Apple另行谈判“附函”协议。Self-tape(自录试镜)规则包括72小时的提前通知期。"
+                "x": "该工具由公司自己的动画师打造，他们用它在3周内以约$90,000制作了9分钟的素描本风格短片《REC》。Higgsfield在吉隆坡举行的SIGGRAPH Asia上发布了Higgsline以及由Stepan Abramov和Shakhnazar Borboev执导的《REC》。"
               },
               {
                 "t": "p",
-                "x": "仍有一个症结：围绕未拍摄排练的特技演员使用费的长期纠纷，将交由独立仲裁解决。"
-              },
-              {
-                "t": "p",
-                "x": "Pact副CEO Max Rumney表示，这些条款是“电影和TV制作中艺术家与制片方之间首批UK AI条款”。Equity总书记Paul Fleming称其为“首个面向表演者的UK-wide AI保护——将同意和透明度置于制作中AI使用的核心”。"
+                "x": "Higgsline将于12月11日上线网页版和桌面版，当天《REC》也将在YouTube首映；iPad版随后推出。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Equity ratifica las primeras\nnormas de IA de cine y TV en UK",
-          "body": "El 98% de los actores de Equity apoyó el acuerdo con Pact: consentimiento y transparencia en IA en UK desde 2027.",
-          "mini_headline": "Equity ratifica normas de IA en UK",
+          "headline": "Higgsline permite redibujar\nlos intercalados hechos con IA",
+          "body": "Higgsline permite a los animadores redibujar cada intercalado de IA y llega a web y escritorio el 11 de diciembre.",
+          "mini_headline": "Higgsline redibuja intercalados de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2025/12/0G0A7319.jpg?w=1024",
-                "cap": "Paul W Fleming, secretario general de Equity"
+                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
               },
               {
                 "t": "p",
-                "x": "Los miembros de Equity, el sindicato de actores de UK, votaron de forma abrumadora a favor de aceptar un nuevo conjunto de contratos con Pact, la asociación de productores. Casi todos (98%) los 8,000 actores de cine y TV afiliados a Equity votaron \"sí\", y los contratos, vigentes desde el 1 de enero de 2027 durante tres años, se aplicarán ahora."
+                "x": "Higgsline, de Higgsfield, permite a los animadores 2D redibujar cada intercalado generado por IA: los artistas dibujan los fotogramas clave, un modelo de IA genera los intercalados y cualquier fotograma puede redibujarse a mano."
               },
               {
                 "t": "p",
-                "x": "El nuevo acuerdo incluye disposiciones sobre IA que \"cambian las reglas del juego\". Además, hay un aumento del 24% en las tarifas de los actores en películas con presupuestos superiores a £50M ($66M), un incremento del 13% para películas con presupuestos de entre £30M y £50M, y una subida del 9% en series de TV. Equity negoció un aumento de 3 puntos porcentuales en las \"tarifas por uso en plataformas de streaming\" y prevé negociar acuerdos \"side letter\" independientes con Netflix, Disney y Apple. Las normas de Self-tape incluyen un plazo de aviso de 72 horas."
+                "x": "Los propios animadores de la empresa crearon la herramienta y la usaron para realizar en 3 semanas, por unos $90,000, el cortometraje 'REC', de 9 minutos y estilo cuaderno de bocetos. Higgsfield presentó Higgsline y 'REC', dirigido por Stepan Abramov y Shakhnazar Borboev, en SIGGRAPH Asia, en Kuala Lumpur."
               },
               {
                 "t": "p",
-                "x": "Queda un escollo: una larga disputa sobre las regalías por uso de los especialistas en ensayos no filmados se resolverá mediante arbitraje independiente."
-              },
-              {
-                "t": "p",
-                "x": "Max Rumney, Deputy CEO de Pact, dijo que los términos establecen \"las primeras disposiciones de IA en UK entre artistas y productores en producciones de cine y TV\". El secretario general de Equity, Paul Fleming, las calificó como \"las primeras protecciones de IA UK-wide para intérpretes, que sitúan el consentimiento y la transparencia en el centro del uso de la IA en las producciones\"."
+                "x": "Higgsline llega a web y escritorio el 11 de diciembre, el día en que 'REC' se estrena en YouTube; después llegará una edición para iPad."
               }
             ]
           }
@@ -325,189 +275,189 @@
       }
     },
     {
-      "id": "massif-ai-locations-db",
+      "id": "adobe-cornell-microedits",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Massif, 촬영지를\n자연어로 찾는다",
-      "body": "Massif 플랫폼은 AI로 유럽·북미 촬영지 사진·허가·문서를 색인해 검색한다.",
-      "mini_headline": "Massif AI 촬영지 검색",
+      "headline": "Micro-Edits로\n러프컷 호흡 다듬는다",
+      "body": "Micro-Edits를 쓰면 프레임 단위로 편집 호흡을 더 빨리 시험할 수 있다.",
+      "mini_headline": "Micro-Edits, 컷 호흡 조정",
       "tool": "Movies",
-      "source": "Broadcast",
-      "url": "https://www.broadcastnow.co.uk/tech-innovation/massif-launches-ai-powered-locations-database-solution/5222861.article",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/home-theater/adobe-and-cornell-experimental-ai-tool-handles-tedious-video-cuts-so-that-you-can-focus-on-creativity/",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+            "t": "p",
+            "x": "거시 편집이 영화 전체의 이야기 구조를 잡는다면, 대개 몇 프레임에 그치는 미세 조정은 호흡과 정서적 울림, 관객의 시선이 머무는 곳을 좌우한다. Cornell University와 Adobe Research 연구진은 편집자가 더 자유롭게 실험하도록 계산 기반 편집 시스템 Micro-Edits를 만들어 ACM Symposium on User Interface Software and Technology(UIST 2026)에서 발표했다."
           },
           {
             "t": "p",
-            "x": "Massif가 AI-powered 로케이션 데이터베이스 솔루션이자 제작 플랫폼을 내놓았다. 유럽과 북미 전역의 촬영지를 담았고, 자연어로 찾을 수 있다. 촬영지 사진, 조사 자료, 허가, 연락처, 제작 노하우까지 한곳에 저장한다."
+            "x": "프로젝트는 Cornell 컴퓨터과학 연구자 Nhan (Nathan) Tran이 Hijung Valentina Shin, Abe Davis, Mackenzie Leake와 함께 이끌었다. 연구진은 미세 편집을 시청각 동기화 구간 안에서 이뤄지는 연속 조정으로 모델링했다. 시스템은 러프컷을 출발점 삼아 미세 조정을 두 갈래로 나눈다."
           },
           {
             "t": "p",
-            "x": "팀은 기존 폴더와 아카이브를 비공개 구조화 데이터베이스로 옮길 수 있다. AI가 이미지와 문서, 촬영지 정보를 자동으로 색인·분석하므로 일상 언어로 검색하고, 시각적으로 비슷한 장소를 찾고, 지역별로 후보를 훑어볼 수 있다. 발표용 촬영지 셀렉션은 몇 분이면 나온다. 한 작업 공간에서 후보를 추리고 의견을 달고 함께 투표하면 된다."
+            "x": "리듬 편집은 시간의 호흡을 다룬다. 편집자는 재생하면서 프리롤과 트림·연장 단축키로 타임라인의 컷을 옮겨 쉼을 줄이거나 늘리고 대사 흐름을 다듬는다."
+          },
+          {
+            "t": "video",
+            "yt": "fQ0H7zXTITc"
           },
           {
             "t": "p",
-            "x": "제품은 프로듀서와 로케이션 전문가를 상대로 한 인터뷰 100건 이상을 거쳐 나왔다. 아이슬란드 국가 혁신·연구 지원 기관 Rannís와 영화·관광 업계 민간 투자자들이 Massif를 지원한다. 무료 플랜과 유료 구독이 있다."
-          },
-          {
-            "t": "p",
-            "x": "CEO이자 공동 창업자인 Lilja Ósk Diðriksdóttir는 \"영화 제작의 마법은 촬영 현장에서 일어난다. Massif는 그 창의성을 대체하려는 것이 아니라 뒷받침하려고 만들었다\"고 말했다."
+            "x": "뷰 편집은 관객의 시선을 이끈다. 영상과 오디오를 분리해 L컷과 J컷을 지원하는 작업 공간에서 AI와 최적화 기법이 인물별 화면 노출 시간의 균형을 맞추고 지각 단서를 찾는 일을 돕는다. 동작 중 컷(cut-on-action)과 깜빡임 전 컷(cut-before-blink), 인물·감정·숏 유형으로 거르는 리액션 숏 브라우저도 들어 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Massif indexes film locations\nfor natural-language search",
-          "body": "Massif's platform uses AI to index location photos, permits and documents across Europe and North America for search.",
-          "mini_headline": "Massif AI location search",
+          "headline": "Adobe and Cornell's Micro-Edits\ntunes rough-cut pacing",
+          "body": "Micro-Edits models frame-level timing tweaks within audio-visual sync windows so editors can test pacing faster.",
+          "mini_headline": "Micro-Edits tunes cut pacing",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+                "t": "p",
+                "x": "While macro-level edits shape a film's overall story structure, fine-scale adjustments, often spanning just a few frames, govern pacing, emotional resonance, and where viewers look on screen. To give editors more room to experiment, researchers at Cornell University and Adobe Research developed Micro-Edits, a computational editing system presented at the ACM Symposium on User Interface Software and Technology (UIST 2026)."
               },
               {
                 "t": "p",
-                "x": "Massif has launched an AI-powered locations database solution and production platform. It currently has locations from across Europe and North America, which are searchable with natural language. Information stored includes location photographs, research, permits, contacts and production knowledge."
+                "x": "Led by Cornell computer science researcher Nhan (Nathan) Tran alongside Hijung Valentina Shin, Abe Davis, and Mackenzie Leake, the project models micro-edits as continuous adjustments within audio-visual synchrony windows. Starting from a rough cut, the system organizes fine-scale refinements into two categories."
               },
               {
                 "t": "p",
-                "x": "Teams can upload their existing folders and archives into a private, structured database. AI automatically indexes and analyses images, documents and location information, enabling users to search in plain language, find visually similar locations, and explore options geographically. Presentation-ready location selections can be created in minutes, with teams able to shortlist, comment and vote together in one workspace."
+                "x": "Rhythm edits focus on temporal pacing. Editors can shift cuts along the timeline to shorten or lengthen pauses and shape dialogue flow, using pre-roll and trim or extend hotkeys during playback."
+              },
+              {
+                "t": "video",
+                "yt": "fQ0H7zXTITc"
               },
               {
                 "t": "p",
-                "x": "The product was developed through more than 100 interviews with producers and location professionals. Massif is backed by Rannís, Iceland's national innovation and research funding agency, alongside private investors from the film and tourism industries. There is a free plan as well as paid subscriptions."
-              },
-              {
-                "t": "p",
-                "x": "CEO and co-founder Lilja Ósk Diðriksdóttir said: \"The magic of filmmaking happens on location. Massif was built to support that creativity, not to replace it.\""
+                "x": "View edits direct viewer attention. By decoupling video from audio to support L- and J-cuts, the workspace uses AI and optimization to help editors balance character screen time and spot perceptual cues, with cut-on-action, cut-before-blink, and a reaction-shot browser filtered by character, emotion, and shot type."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Massif, 촬영지를\n자연어로 찾는다",
-          "body": "Massif 플랫폼은 AI로 유럽·북미 촬영지 사진·허가·문서를 색인해 검색한다.",
-          "mini_headline": "Massif AI 촬영지 검색",
+          "headline": "Micro-Edits로\n러프컷 호흡 다듬는다",
+          "body": "Micro-Edits를 쓰면 프레임 단위로 편집 호흡을 더 빨리 시험할 수 있다.",
+          "mini_headline": "Micro-Edits, 컷 호흡 조정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+                "t": "p",
+                "x": "거시 편집이 영화 전체의 이야기 구조를 잡는다면, 대개 몇 프레임에 그치는 미세 조정은 호흡과 정서적 울림, 관객의 시선이 머무는 곳을 좌우한다. Cornell University와 Adobe Research 연구진은 편집자가 더 자유롭게 실험하도록 계산 기반 편집 시스템 Micro-Edits를 만들어 ACM Symposium on User Interface Software and Technology(UIST 2026)에서 발표했다."
               },
               {
                 "t": "p",
-                "x": "Massif가 AI-powered 로케이션 데이터베이스 솔루션이자 제작 플랫폼을 내놓았다. 유럽과 북미 전역의 촬영지를 담았고, 자연어로 찾을 수 있다. 촬영지 사진, 조사 자료, 허가, 연락처, 제작 노하우까지 한곳에 저장한다."
+                "x": "프로젝트는 Cornell 컴퓨터과학 연구자 Nhan (Nathan) Tran이 Hijung Valentina Shin, Abe Davis, Mackenzie Leake와 함께 이끌었다. 연구진은 미세 편집을 시청각 동기화 구간 안에서 이뤄지는 연속 조정으로 모델링했다. 시스템은 러프컷을 출발점 삼아 미세 조정을 두 갈래로 나눈다."
               },
               {
                 "t": "p",
-                "x": "팀은 기존 폴더와 아카이브를 비공개 구조화 데이터베이스로 옮길 수 있다. AI가 이미지와 문서, 촬영지 정보를 자동으로 색인·분석하므로 일상 언어로 검색하고, 시각적으로 비슷한 장소를 찾고, 지역별로 후보를 훑어볼 수 있다. 발표용 촬영지 셀렉션은 몇 분이면 나온다. 한 작업 공간에서 후보를 추리고 의견을 달고 함께 투표하면 된다."
+                "x": "리듬 편집은 시간의 호흡을 다룬다. 편집자는 재생하면서 프리롤과 트림·연장 단축키로 타임라인의 컷을 옮겨 쉼을 줄이거나 늘리고 대사 흐름을 다듬는다."
+              },
+              {
+                "t": "video",
+                "yt": "fQ0H7zXTITc"
               },
               {
                 "t": "p",
-                "x": "제품은 프로듀서와 로케이션 전문가를 상대로 한 인터뷰 100건 이상을 거쳐 나왔다. 아이슬란드 국가 혁신·연구 지원 기관 Rannís와 영화·관광 업계 민간 투자자들이 Massif를 지원한다. 무료 플랜과 유료 구독이 있다."
-              },
-              {
-                "t": "p",
-                "x": "CEO이자 공동 창업자인 Lilja Ósk Diðriksdóttir는 \"영화 제작의 마법은 촬영 현장에서 일어난다. Massif는 그 창의성을 대체하려는 것이 아니라 뒷받침하려고 만들었다\"고 말했다."
+                "x": "뷰 편집은 관객의 시선을 이끈다. 영상과 오디오를 분리해 L컷과 J컷을 지원하는 작업 공간에서 AI와 최적화 기법이 인물별 화면 노출 시간의 균형을 맞추고 지각 단서를 찾는 일을 돕는다. 동작 중 컷(cut-on-action)과 깜빡임 전 컷(cut-before-blink), 인물·감정·숏 유형으로 거르는 리액션 숏 브라우저도 들어 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Massif、ロケ地を\n自然言語で検索",
-          "body": "MassifはAIで欧州と北米のロケ地写真や許可、資料を索引化し検索可能にする。",
-          "mini_headline": "Massif AIロケ地検索",
+          "headline": "Micro-Editsで\nラフカットの間を調整",
+          "body": "Micro-Editsはフレーム単位の微調整をモデル化し、編集のテンポ検証を速める。",
+          "mini_headline": "Micro-Editsでカットのテンポ調整",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+                "t": "p",
+                "x": "マクロな編集が映画全体の物語構造を形づくる一方、数フレーム程度のことが多い細かな調整は、テンポや感情的な響き、観客が画面のどこを見るかを左右する。編集者が試行錯誤しやすいよう、Cornell UniversityとAdobe Researchの研究者は計算編集システムMicro-Editsを開発し、ACM Symposium on User Interface Software and Technology(UIST 2026)で発表した。"
               },
               {
                 "t": "p",
-                "x": "MassifがAI-poweredのロケーションデータベースソリューション兼制作プラットフォームを公開した。現在は欧州と北米各地のロケ地を収録し、自然言語で検索できる。保存される情報にはロケ地の写真、リサーチ、許可、連絡先、制作ノウハウが含まれる。"
+                "x": "Cornellのコンピューターサイエンス研究者Nhan (Nathan) Tranが、Hijung Valentina Shin、Abe Davis、Mackenzie Leakeとともに率いたこのプロジェクトは、マイクロ編集を視聴覚同期ウィンドウ内の連続的な調整としてモデル化する。システムはラフカットを出発点に、細かな調整を二つのカテゴリーに整理する。"
               },
               {
                 "t": "p",
-                "x": "チームは既存のフォルダやアーカイブを、非公開の構造化データベースにアップロードできる。AIが画像や文書、ロケ地情報を自動で索引化・分析し、ふだんの言葉での検索、見た目の似た場所の発見、地理的な候補の確認を可能にする。プレゼン用のロケ地セレクションは数分で作成でき、チームは一つのワークスペースで候補の絞り込み、コメント、投票を共同で行える。"
+                "x": "リズム編集は時間的なテンポに焦点を当てる。編集者は再生中にプリロールやトリム・延長のホットキーを使ってタイムライン上でカットを動かし、間を短くしたり長くしたりして会話の流れを整えられる。"
+              },
+              {
+                "t": "video",
+                "yt": "fQ0H7zXTITc"
               },
               {
                 "t": "p",
-                "x": "製品はプロデューサーやロケーション専門家への100件以上のインタビューを通じて開発された。Massifはアイスランドの国立イノベーション・研究資金機関Rannísのほか、映画・観光業界の民間投資家から支援を受けている。無料プランと有料サブスクリプションがある。"
-              },
-              {
-                "t": "p",
-                "x": "CEO兼共同創業者のLilja Ósk Diðriksdóttirは「映画づくりの魔法はロケ地で起きる。Massifはその創造性を置き換えるためではなく、支えるために作られた」と語った。"
+                "x": "ビュー編集は観客の視線を導く。映像と音声を切り離してLカットとJカットに対応するこのワークスペースは、AIと最適化を用いて、編集者がキャラクターの画面登場時間のバランスを取り、知覚的な手がかりを見つけるのを助ける。アクションつなぎ(cut-on-action)、まばたき前のカット(cut-before-blink)、キャラクター・感情・ショットの種類で絞り込めるリアクションショットブラウザも備える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Massif为取景地建索引\n支持自然语言搜索",
-          "body": "Massif平台用AI为欧洲和北美的取景地照片、许可与文件建立索引以供检索。",
-          "mini_headline": "Massif AI取景地搜索",
+          "headline": "Micro-Edits\n帮剪辑师微调粗剪节奏",
+          "body": "Micro-Edits在音画同步窗口内建模帧级时间微调，让剪辑师更快测试节奏。",
+          "mini_headline": "Micro-Edits微调剪辑节奏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+                "t": "p",
+                "x": "宏观剪辑决定影片的整体叙事结构，而往往只涉及几帧的细微调整则左右着节奏、情感共鸣以及观众在画面上的视线落点。为了给剪辑师更多实验空间，Cornell University和Adobe Research的研究人员开发了计算式剪辑系统Micro-Edits，并在ACM Symposium on User Interface Software and Technology（UIST 2026）上发表。"
               },
               {
                 "t": "p",
-                "x": "Massif推出了AI-powered 取景地数据库解决方案及制作平台。目前收录了欧洲和北美各地的取景地，可用自然语言搜索。存储的信息包括取景地照片、调研资料、许可、联系人和制作经验。"
+                "x": "该项目由Cornell计算机科学研究员Nhan (Nathan) Tran与Hijung Valentina Shin、Abe Davis和Mackenzie Leake共同主导，将微剪辑建模为音画同步窗口内的连续调整。系统从粗剪出发，把细微调整归为两类。"
               },
               {
                 "t": "p",
-                "x": "团队可将现有文件夹和档案上传至私有的结构化数据库。AI会自动索引并分析图像、文件和取景地信息，让用户用日常语言搜索、查找视觉上相似的取景地，并按地理位置浏览选项。几分钟内即可生成便于展示的取景地方案，团队可在同一工作空间内共同筛选、评论和投票。"
+                "x": "节奏剪辑关注时间上的节奏。剪辑师可在播放时借助预卷以及修剪或延长快捷键，沿时间线移动剪切点，缩短或延长停顿，塑造对白的流动。"
+              },
+              {
+                "t": "video",
+                "yt": "fQ0H7zXTITc"
               },
               {
                 "t": "p",
-                "x": "该产品是在与制片人和取景专业人士进行100多次访谈后开发的。Massif获得冰岛国家创新与研究资助机构Rannís以及电影和旅游行业私人投资者的支持。平台提供免费方案和付费订阅。"
-              },
-              {
-                "t": "p",
-                "x": "CEO兼联合创始人Lilja Ósk Diðriksdóttir表示：“电影制作的魔力发生在取景现场。打造Massif是为了支持这种创造力，而不是取代它。”"
+                "x": "视角剪辑引导观众注意力。该工作区将视频与音频分离以支持L剪辑和J剪辑，并利用AI和优化帮助剪辑师平衡角色出镜时长、发现感知线索，还提供动作剪辑（cut-on-action）、眨眼前剪辑（cut-before-blink），以及可按角色、情绪和镜头类型筛选的反应镜头浏览器。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Massif indexa lugares de rodaje\ncon búsqueda en lenguaje natural",
-          "body": "La plataforma de Massif usa IA para indexar fotos, permisos y documentos de lugares de rodaje en Europa y Norteamérica.",
-          "mini_headline": "Massif: búsqueda de locaciones con IA",
+          "headline": "Micro-Edits de Adobe y Cornell\najusta el ritmo del premontaje",
+          "body": "Micro-Edits modela ajustes por fotograma en ventanas de sincronía audiovisual para probar el ritmo con más rapidez.",
+          "mini_headline": "Micro-Edits ajusta el ritmo del corte",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+                "t": "p",
+                "x": "Mientras las ediciones a nivel macro dan forma a la estructura narrativa general de una película, los ajustes finos, que a menudo abarcan apenas unos pocos fotogramas, determinan el ritmo, la resonancia emocional y hacia dónde mira el espectador en la pantalla. Para dar a los editores más margen para experimentar, investigadores de Cornell University y Adobe Research desarrollaron Micro-Edits, un sistema de edición computacional presentado en el ACM Symposium on User Interface Software and Technology (UIST 2026)."
               },
               {
                 "t": "p",
-                "x": "Massif lanzó una solución de base de datos de locaciones y una plataforma de producción impulsadas por IA (AI-powered). Actualmente reúne locaciones de toda Europa y Norteamérica, que pueden buscarse en lenguaje natural. La información almacenada incluye fotografías de locaciones, investigación, permisos, contactos y conocimiento de producción."
+                "x": "Dirigido por el investigador en informática de Cornell Nhan (Nathan) Tran junto con Hijung Valentina Shin, Abe Davis y Mackenzie Leake, el proyecto modela las microediciones como ajustes continuos dentro de ventanas de sincronía audiovisual. A partir de un premontaje, el sistema organiza los ajustes finos en dos categorías."
               },
               {
                 "t": "p",
-                "x": "Los equipos pueden subir sus carpetas y archivos existentes a una base de datos privada y estructurada. La IA indexa y analiza automáticamente imágenes, documentos e información de locaciones, lo que permite buscar en lenguaje cotidiano, encontrar lugares visualmente similares y explorar opciones geográficamente. Las selecciones de locaciones listas para presentar se crean en minutos, y los equipos pueden preseleccionar, comentar y votar juntos en un mismo espacio de trabajo."
+                "x": "Las ediciones de ritmo se centran en la cadencia temporal. Los editores pueden desplazar los cortes a lo largo de la línea de tiempo para acortar o alargar pausas y dar forma al flujo del diálogo, con atajos de preroll y de recortar o extender durante la reproducción."
+              },
+              {
+                "t": "video",
+                "yt": "fQ0H7zXTITc"
               },
               {
                 "t": "p",
-                "x": "El producto se desarrolló a partir de más de 100 entrevistas con productores y profesionales de locaciones. Massif cuenta con el respaldo de Rannís, la agencia nacional de financiación de la innovación y la investigación de Islandia, además de inversores privados de las industrias del cine y el turismo. Ofrece un plan gratuito y suscripciones de pago."
-              },
-              {
-                "t": "p",
-                "x": "Lilja Ósk Diðriksdóttir, CEO y cofundadora, dijo: \"La magia del cine ocurre en la locación. Massif se creó para apoyar esa creatividad, no para reemplazarla\"."
+                "x": "Las ediciones de vista dirigen la atención del espectador. Al desacoplar el video del audio para admitir cortes L y J, el espacio de trabajo usa IA y optimización para ayudar a los editores a equilibrar el tiempo en pantalla de los personajes y detectar señales perceptivas, con corte en acción (cut-on-action), corte antes del parpadeo (cut-before-blink) y un navegador de planos de reacción filtrado por personaje, emoción y tipo de plano."
               }
             ]
           }
@@ -515,121 +465,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Massif, 촬영지를\n자연어로 찾는다",
-          "body": "Massif 플랫폼은 AI로 유럽·북미 촬영지 사진·허가·문서를 색인해 검색한다.",
-          "mini_headline": "Massif AI 촬영지 검색",
+          "headline": "Micro-Edits로\n러프컷 호흡 다듬는다",
+          "body": "Micro-Edits는 프레임 단위 조정으로 편집 호흡을 더 빨리 시험하게 한다.",
+          "mini_headline": "Micro-Edits, 컷 호흡 조정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+                "t": "p",
+                "x": "거시적 편집이 영화 전체의 이야기 구조를 잡는다면, 대개 몇 프레임에 불과한 미세 조정은 호흡과 정서적 울림, 관객이 화면에서 시선을 두는 곳을 좌우한다. 편집자가 더 자유롭게 실험할 수 있도록 Cornell University와 Adobe Research 연구진은 계산 기반 편집 시스템 Micro-Edits를 개발해 ACM Symposium on User Interface Software and Technology(UIST 2026)에서 발표했다."
               },
               {
                 "t": "p",
-                "x": "Massif가 AI-powered 로케이션 데이터베이스 솔루션이자 제작 플랫폼을 내놓았다. 현재 유럽과 북미 전역의 촬영지를 담고 있으며 자연어로 검색할 수 있다. 저장되는 정보에는 촬영지 사진, 조사 자료, 허가, 연락처, 제작 노하우가 포함된다."
+                "x": "Cornell 컴퓨터과학 연구자 Nhan (Nathan) Tran이 Hijung Valentina Shin, Abe Davis, Mackenzie Leake와 함께 이끈 이 프로젝트는 미세 편집을 시청각 동기화 구간 안의 연속적 조정으로 모델링한다. 시스템은 러프컷에서 출발해 미세 조정을 두 범주로 정리한다."
               },
               {
                 "t": "p",
-                "x": "팀은 기존 폴더와 아카이브를 비공개 구조화 데이터베이스에 올릴 수 있다. AI가 이미지와 문서, 촬영지 정보를 자동으로 색인·분석해 일상 언어로 검색하고, 시각적으로 비슷한 장소를 찾고, 지리적으로 후보를 살펴볼 수 있게 한다. 발표용 촬영지 셀렉션은 몇 분 만에 만들 수 있으며, 팀은 한 작업 공간에서 후보를 추리고 의견을 달고 함께 투표할 수 있다."
+                "x": "리듬 편집은 시간적 호흡에 초점을 둔다. 편집자는 재생 중 프리롤과 트림·연장 단축키로 타임라인 위의 컷을 옮겨 쉼을 줄이거나 늘리고 대사 흐름을 다듬을 수 있다."
+              },
+              {
+                "t": "video",
+                "yt": "fQ0H7zXTITc"
               },
               {
                 "t": "p",
-                "x": "이 제품은 프로듀서와 로케이션 전문가를 상대로 한 100건 이상의 인터뷰를 거쳐 개발됐다. Massif는 아이슬란드 국가 혁신·연구 지원 기관인 Rannís와 영화·관광 업계 민간 투자자들의 지원을 받는다. 무료 플랜과 유료 구독이 있다."
-              },
-              {
-                "t": "p",
-                "x": "CEO이자 공동 창업자인 Lilja Ósk Diðriksdóttir는 \"영화 제작의 마법은 촬영 현장에서 일어난다. Massif는 그 창의성을 대체하려는 것이 아니라 뒷받침하려고 만들었다\"고 말했다."
+                "x": "뷰 편집은 관객의 시선을 이끈다. 영상과 오디오를 분리해 L컷과 J컷을 지원하는 이 작업 공간은 AI와 최적화를 활용해 편집자가 인물별 화면 노출 시간의 균형을 맞추고 지각적 단서를 찾도록 돕는다. 동작 중 컷(cut-on-action), 깜빡임 전 컷(cut-before-blink), 인물·감정·숏 유형별로 거르는 리액션 숏 브라우저도 갖췄다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Massif、ロケ地を\n自然言語で検索",
-          "body": "MassifはAIで欧州と北米のロケ地写真や許可、資料を索引化し検索可能にする。",
-          "mini_headline": "Massif AIロケ地検索",
+          "headline": "Micro-Editsで\nラフカットの間を調整",
+          "body": "Micro-Editsはフレーム単位の微調整をモデル化し、編集のテンポ検証を速める。",
+          "mini_headline": "Micro-Editsでカットのテンポ調整",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+                "t": "p",
+                "x": "マクロな編集が映画全体の物語構造を形づくる一方、数フレーム程度のことが多い細かな調整は、テンポや感情的な響き、観客が画面のどこを見るかを左右する。編集者が試行錯誤しやすいよう、Cornell UniversityとAdobe Researchの研究者は計算編集システムMicro-Editsを開発し、ACM Symposium on User Interface Software and Technology(UIST 2026)で発表した。"
               },
               {
                 "t": "p",
-                "x": "MassifがAI-poweredのロケーションデータベースソリューション兼制作プラットフォームを公開した。現在は欧州と北米各地のロケ地を収録し、自然言語で検索できる。保存される情報にはロケ地の写真、リサーチ、許可、連絡先、制作ノウハウが含まれる。"
+                "x": "Cornellのコンピューターサイエンス研究者Nhan (Nathan) Tranが、Hijung Valentina Shin、Abe Davis、Mackenzie Leakeとともに率いたこのプロジェクトは、マイクロ編集を視聴覚同期ウィンドウ内の連続的な調整としてモデル化する。システムはラフカットを出発点に、細かな調整を二つのカテゴリーに整理する。"
               },
               {
                 "t": "p",
-                "x": "チームは既存のフォルダやアーカイブを、非公開の構造化データベースにアップロードできる。AIが画像や文書、ロケ地情報を自動で索引化・分析し、ふだんの言葉での検索、見た目の似た場所の発見、地理的な候補の確認を可能にする。プレゼン用のロケ地セレクションは数分で作成でき、チームは一つのワークスペースで候補の絞り込み、コメント、投票を共同で行える。"
+                "x": "リズム編集は時間的なテンポに焦点を当てる。編集者は再生中にプリロールやトリム・延長のホットキーを使ってタイムライン上でカットを動かし、間を短くしたり長くしたりして会話の流れを整えられる。"
+              },
+              {
+                "t": "video",
+                "yt": "fQ0H7zXTITc"
               },
               {
                 "t": "p",
-                "x": "製品はプロデューサーやロケーション専門家への100件以上のインタビューを通じて開発された。Massifはアイスランドの国立イノベーション・研究資金機関Rannísのほか、映画・観光業界の民間投資家から支援を受けている。無料プランと有料サブスクリプションがある。"
-              },
-              {
-                "t": "p",
-                "x": "CEO兼共同創業者のLilja Ósk Diðriksdóttirは「映画づくりの魔法はロケ地で起きる。Massifはその創造性を置き換えるためではなく、支えるために作られた」と語った。"
+                "x": "ビュー編集は観客の視線を導く。映像と音声を切り離してLカットとJカットに対応するこのワークスペースは、AIと最適化を用いて、編集者がキャラクターの画面登場時間のバランスを取り、知覚的な手がかりを見つけるのを助ける。アクションつなぎ(cut-on-action)、まばたき前のカット(cut-before-blink)、キャラクター・感情・ショットの種類で絞り込めるリアクションショットブラウザも備える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Massif为取景地建索引\n支持自然语言搜索",
-          "body": "Massif平台用AI为欧洲和北美的取景地照片、许可与文件建立索引以供检索。",
-          "mini_headline": "Massif AI取景地搜索",
+          "headline": "Micro-Edits\n帮剪辑师微调粗剪节奏",
+          "body": "Micro-Edits在音画同步窗口内建模帧级时间微调，让剪辑师更快测试节奏。",
+          "mini_headline": "Micro-Edits微调剪辑节奏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+                "t": "p",
+                "x": "宏观剪辑决定影片的整体叙事结构，而往往只涉及几帧的细微调整则左右着节奏、情感共鸣以及观众在画面上的视线落点。为了给剪辑师更多实验空间，Cornell University和Adobe Research的研究人员开发了计算式剪辑系统Micro-Edits，并在ACM Symposium on User Interface Software and Technology（UIST 2026）上发表。"
               },
               {
                 "t": "p",
-                "x": "Massif推出了AI-powered 取景地数据库解决方案及制作平台。目前收录了欧洲和北美各地的取景地，可用自然语言搜索。存储的信息包括取景地照片、调研资料、许可、联系人和制作经验。"
+                "x": "该项目由Cornell计算机科学研究员Nhan (Nathan) Tran与Hijung Valentina Shin、Abe Davis和Mackenzie Leake共同主导，将微剪辑建模为音画同步窗口内的连续调整。系统从粗剪出发，把细微调整归为两类。"
               },
               {
                 "t": "p",
-                "x": "团队可将现有文件夹和档案上传至私有的结构化数据库。AI会自动索引并分析图像、文件和取景地信息，让用户用日常语言搜索、查找视觉上相似的取景地，并按地理位置浏览选项。几分钟内即可生成便于展示的取景地方案，团队可在同一工作空间内共同筛选、评论和投票。"
+                "x": "节奏剪辑关注时间上的节奏。剪辑师可在播放时借助预卷以及修剪或延长快捷键，沿时间线移动剪切点，缩短或延长停顿，塑造对白的流动。"
+              },
+              {
+                "t": "video",
+                "yt": "fQ0H7zXTITc"
               },
               {
                 "t": "p",
-                "x": "该产品是在与制片人和取景专业人士进行100多次访谈后开发的。Massif获得冰岛国家创新与研究资助机构Rannís以及电影和旅游行业私人投资者的支持。平台提供免费方案和付费订阅。"
-              },
-              {
-                "t": "p",
-                "x": "CEO兼联合创始人Lilja Ósk Diðriksdóttir表示：“电影制作的魔力发生在取景现场。打造Massif是为了支持这种创造力，而不是取代它。”"
+                "x": "视角剪辑引导观众注意力。该工作区将视频与音频分离以支持L剪辑和J剪辑，并利用AI和优化帮助剪辑师平衡角色出镜时长、发现感知线索，还提供动作剪辑（cut-on-action）、眨眼前剪辑（cut-before-blink），以及可按角色、情绪和镜头类型筛选的反应镜头浏览器。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Massif indexa lugares de rodaje\ncon búsqueda en lenguaje natural",
-          "body": "La plataforma de Massif usa IA para indexar fotos, permisos y documentos de lugares de rodaje en Europa y Norteamérica.",
-          "mini_headline": "Massif: búsqueda de locaciones con IA",
+          "headline": "Micro-Edits de Adobe y Cornell\najusta el ritmo del premontaje",
+          "body": "Micro-Edits modela ajustes por fotograma en ventanas de sincronía audiovisual para probar el ritmo con más rapidez.",
+          "mini_headline": "Micro-Edits ajusta el ritmo del corte",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/3/4/6/1493346_massifailocations_507833.jpg"
+                "t": "p",
+                "x": "Mientras las ediciones a nivel macro dan forma a la estructura narrativa general de una película, los ajustes finos, que a menudo abarcan apenas unos pocos fotogramas, determinan el ritmo, la resonancia emocional y hacia dónde mira el espectador en la pantalla. Para dar a los editores más margen para experimentar, investigadores de Cornell University y Adobe Research desarrollaron Micro-Edits, un sistema de edición computacional presentado en el ACM Symposium on User Interface Software and Technology (UIST 2026)."
               },
               {
                 "t": "p",
-                "x": "Massif lanzó una solución de base de datos de locaciones y una plataforma de producción impulsadas por IA (AI-powered). Actualmente reúne locaciones de toda Europa y Norteamérica, que pueden buscarse en lenguaje natural. La información almacenada incluye fotografías de locaciones, investigación, permisos, contactos y conocimiento de producción."
+                "x": "Dirigido por el investigador en informática de Cornell Nhan (Nathan) Tran junto con Hijung Valentina Shin, Abe Davis y Mackenzie Leake, el proyecto modela las microediciones como ajustes continuos dentro de ventanas de sincronía audiovisual. A partir de un premontaje, el sistema organiza los ajustes finos en dos categorías."
               },
               {
                 "t": "p",
-                "x": "Los equipos pueden subir sus carpetas y archivos existentes a una base de datos privada y estructurada. La IA indexa y analiza automáticamente imágenes, documentos e información de locaciones, lo que permite buscar en lenguaje cotidiano, encontrar lugares visualmente similares y explorar opciones geográficamente. Las selecciones de locaciones listas para presentar se crean en minutos, y los equipos pueden preseleccionar, comentar y votar juntos en un mismo espacio de trabajo."
+                "x": "Las ediciones de ritmo se centran en la cadencia temporal. Los editores pueden desplazar los cortes a lo largo de la línea de tiempo para acortar o alargar pausas y dar forma al flujo del diálogo, con atajos de preroll y de recortar o extender durante la reproducción."
+              },
+              {
+                "t": "video",
+                "yt": "fQ0H7zXTITc"
               },
               {
                 "t": "p",
-                "x": "El producto se desarrolló a partir de más de 100 entrevistas con productores y profesionales de locaciones. Massif cuenta con el respaldo de Rannís, la agencia nacional de financiación de la innovación y la investigación de Islandia, además de inversores privados de las industrias del cine y el turismo. Ofrece un plan gratuito y suscripciones de pago."
-              },
-              {
-                "t": "p",
-                "x": "Lilja Ósk Diðriksdóttir, CEO y cofundadora, dijo: \"La magia del cine ocurre en la locación. Massif se creó para apoyar esa creatividad, no para reemplazarla\"."
+                "x": "Las ediciones de vista dirigen la atención del espectador. Al desacoplar el video del audio para admitir cortes L y J, el espacio de trabajo usa IA y optimización para ayudar a los editores a equilibrar el tiempo en pantalla de los personajes y detectar señales perceptivas, con corte en acción (cut-on-action), corte antes del parpadeo (cut-before-blink) y un navegador de planos de reacción filtrado por personaje, emoción y tipo de plano."
               }
             ]
           }
@@ -637,15 +587,337 @@
       }
     },
     {
-      "id": "gengis-yam-writers-room",
+      "id": "gist-spell-3dvfx",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Gengis AI 각본 툴\n마이크로드라마 작가용",
-      "body": "싱가포르 Gengis AI가 YAM Writer's Room 베타를 열었다.",
-      "mini_headline": "Gengis AI 각본 베타",
+      "headline": "SpeLL, 텍스트를\n편집 가능한 3D 효과로",
+      "body": "디자이너 20명은 SpeLL이 만든 편집 가능한 3D VFX를 더 높이 쳤다.",
+      "mini_headline": "SpeLL, 편집 가능한 3D VFX 생성",
       "tool": "Movies",
-      "source": "Variety",
-      "url": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/",
+      "source": "Tech Xplore",
+      "url": "https://techxplore.com/news/2026-12-ai-framework-3d-visual-effects.html",
+      "accent": "#7928ca",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+            "cap": "SpeLL은 대규모 언어 모델로 텍스트 프롬프트를 편집 가능한 3D 시각 효과로 바꾼다. 디자이너는 창작 통제권을 쥔 채 AI가 만든 초안을 다듬는다. 출처: 저자"
+          },
+          {
+            "t": "p",
+            "x": "한국 광주과학기술원(GIST) SeungJun Kim 교수와 Ph.D. 과정생 Jeongseok Oh가 이끈 연구팀이 3D 시각 효과 제작을 돕는 AI 기반(AI-based) 프레임워크 \"SpeLL\"을 개발했다. 대규모 언어 모델(LLMs)로 짧은 텍스트 설명을 편집 가능한 3D 시각 효과 초안으로 바꾸는 시스템이다."
+          },
+          {
+            "t": "p",
+            "x": "\"SpeLL은 VFX 아티스트를 대체하려는 것이 아니라, 창작 아이디어를 편집 가능한 시각 효과로 바꾸도록 도와 그들을 지원하도록 설계됐다\"고 Kim은 설명했다."
+          },
+          {
+            "t": "p",
+            "x": "SpeLL은 \"초록색 마법 오라\" 같은 프롬프트를 해석해 시각 참조를 만들고, 구성 요소 설명·공간 배치·타이밍 단서를 뽑아낸다. 이어 전문가가 만든 VFX 에셋 라이브러리에서 요소를 골라 공간과 시간 위에 배치한다. 디자이너는 요소마다 위치, 크기, 색상, 질감, 지속 시간을 조정한다."
+          },
+          {
+            "t": "p",
+            "x": "VFX 전문 디자이너 20명이 참여한 연구에서 SpeLL은 디자이너의 의도에 더 잘 맞았고, 공간·시간 배치 품질과 편집성에서도 더 높은 평가를 받았다. 작업은 수작업 워크플로보다 평균 약 네 배 빨리 끝났다. 이 연구는 UIST에서 Best Paper Award를 받았다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "SpeLL turns text prompts\ninto editable 3D effects",
+          "body": "GIST's SpeLL builds editable 3D VFX from professional assets, and 20 VFX designers rated it higher on editability.",
+          "mini_headline": "SpeLL writes editable 3D VFX",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+                "cap": "SpeLL uses large language models to transform text prompts into editable 3D visual effects, allowing designers to refine AI-generated drafts while retaining creative control. Credit: The authors"
+              },
+              {
+                "t": "p",
+                "x": "A research team led by Professor SeungJun Kim along with Ph.D. candidate Jeongseok Oh from Gwangju Institute of Science and Technology (GIST) in South Korea developed an AI-based framework called \"SpeLL\" to support the creation of 3D visual effects. The system uses large language models (LLMs) to transform simple text descriptions into editable 3D visual effects drafts."
+              },
+              {
+                "t": "p",
+                "x": "\"SpeLL is designed to support VFX artists, not replace them, by helping turn creative ideas into editable visual effects,\" explains Kim."
+              },
+              {
+                "t": "p",
+                "x": "SpeLL interprets a prompt such as a \"green magic aura\", generates a visual reference, extracts component descriptions, spatial arrangements and timing cues, then selects elements from a library of professionally created VFX assets and arranges them in space and time. Designers can adjust each element's position, size, color, texture and duration."
+              },
+              {
+                "t": "p",
+                "x": "In a study involving 20 professional VFX designers, SpeLL achieved better alignment with designers' intentions and higher ratings for spatial and temporal layout quality and editability; designers completed the task about four times faster on average than with manual workflows. The study received the Best Paper Award at UIST."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "SpeLL, 텍스트를\n편집 가능한 3D 효과로",
+          "body": "디자이너 20명은 SpeLL이 만든 편집 가능한 3D VFX를 더 높이 쳤다.",
+          "mini_headline": "SpeLL, 편집 가능한 3D VFX 생성",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+                "cap": "SpeLL은 대규모 언어 모델로 텍스트 프롬프트를 편집 가능한 3D 시각 효과로 바꾼다. 디자이너는 창작 통제권을 쥔 채 AI가 만든 초안을 다듬는다. 출처: 저자"
+              },
+              {
+                "t": "p",
+                "x": "한국 광주과학기술원(GIST) SeungJun Kim 교수와 Ph.D. 과정생 Jeongseok Oh가 이끈 연구팀이 3D 시각 효과 제작을 돕는 AI 기반(AI-based) 프레임워크 \"SpeLL\"을 개발했다. 대규모 언어 모델(LLMs)로 짧은 텍스트 설명을 편집 가능한 3D 시각 효과 초안으로 바꾸는 시스템이다."
+              },
+              {
+                "t": "p",
+                "x": "\"SpeLL은 VFX 아티스트를 대체하려는 것이 아니라, 창작 아이디어를 편집 가능한 시각 효과로 바꾸도록 도와 그들을 지원하도록 설계됐다\"고 Kim은 설명했다."
+              },
+              {
+                "t": "p",
+                "x": "SpeLL은 \"초록색 마법 오라\" 같은 프롬프트를 해석해 시각 참조를 만들고, 구성 요소 설명·공간 배치·타이밍 단서를 뽑아낸다. 이어 전문가가 만든 VFX 에셋 라이브러리에서 요소를 골라 공간과 시간 위에 배치한다. 디자이너는 요소마다 위치, 크기, 색상, 질감, 지속 시간을 조정한다."
+              },
+              {
+                "t": "p",
+                "x": "VFX 전문 디자이너 20명이 참여한 연구에서 SpeLL은 디자이너의 의도에 더 잘 맞았고, 공간·시간 배치 품질과 편집성에서도 더 높은 평가를 받았다. 작업은 수작업 워크플로보다 평균 약 네 배 빨리 끝났다. 이 연구는 UIST에서 Best Paper Award를 받았다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "SpeLL、テキストを\n編集可能な3D効果に",
+          "body": "SpeLLは編集可能な3D VFXを作り、VFXデザイナー20人がより高く評価した。",
+          "mini_headline": "SpeLLが編集可能な3D VFXを生成",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+                "cap": "SpeLLは大規模言語モデルでテキストプロンプトを編集可能な3D視覚効果に変換し、デザイナーは創作の主導権を保ったままAI生成の下書きを調整できる。クレジット:著者"
+              },
+              {
+                "t": "p",
+                "x": "韓国の光州科学技術院(GIST)のSeungJun Kim教授とPh.D.候補生Jeongseok Ohらの研究チームは、3D視覚効果の制作を支援するAIベース(AI-based)のフレームワーク「SpeLL」を開発した。このシステムは大規模言語モデル(LLMs)を使い、簡単なテキスト記述を編集可能な3D視覚効果の下書きに変換する。"
+              },
+              {
+                "t": "p",
+                "x": "「SpeLLはVFXアーティストを置き換えるのではなく、創作のアイデアを編集可能な視覚効果にする手助けをすることで彼らを支えるよう設計されている」とKimは説明する。"
+              },
+              {
+                "t": "p",
+                "x": "SpeLLは「緑の魔法のオーラ」のようなプロンプトを解釈して視覚的な参照を生成し、構成要素の説明、空間配置、タイミングの手がかりを抽出したうえで、プロが制作したVFXアセットのライブラリから要素を選び、空間と時間の中に配置する。デザイナーは各要素の位置、サイズ、色、テクスチャ、持続時間を調整できる。"
+              },
+              {
+                "t": "p",
+                "x": "プロのVFXデザイナー20人が参加した研究で、SpeLLはデザイナーの意図により合致し、空間的・時間的なレイアウトの質と編集しやすさでより高い評価を得た。デザイナーは手作業のワークフローより平均で約四倍速く作業を終えた。この研究はUISTでBest Paper Awardを受賞した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "SpeLL把文本提示\n变成可编辑3D特效",
+          "body": "GIST的SpeLL用专业素材生成可编辑3D VFX，20名VFX设计师给出更高评价。",
+          "mini_headline": "SpeLL生成可编辑3D VFX",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+                "cap": "SpeLL利用大语言模型将文本提示转化为可编辑的3D视觉特效，让设计师在保留创作控制权的同时打磨AI生成的草稿。图片来源：作者"
+              },
+              {
+                "t": "p",
+                "x": "韩国光州科学技术院（GIST）SeungJun Kim教授与Ph.D.候选人Jeongseok Oh领导的研究团队开发了一个名为“SpeLL”的AI-based（基于AI的）框架，用于支持3D视觉特效的创作。该系统利用大语言模型（LLMs）将简单的文本描述转化为可编辑的3D视觉特效草稿。"
+              },
+              {
+                "t": "p",
+                "x": "“SpeLL旨在支持VFX艺术家，而不是取代他们，帮助把创意转化为可编辑的视觉特效。”Kim解释说。"
+              },
+              {
+                "t": "p",
+                "x": "SpeLL会解读诸如“绿色魔法光环”之类的提示，生成视觉参考，提取组件描述、空间布局和时间线索，然后从专业制作的VFX素材库中挑选元素，并在空间和时间上进行编排。设计师可以调整每个元素的位置、大小、颜色、纹理和持续时间。"
+              },
+              {
+                "t": "p",
+                "x": "在一项有20名专业VFX设计师参与的研究中，SpeLL更符合设计师的意图，在空间与时间布局质量和可编辑性方面获得更高评分；与手动工作流程相比，设计师完成任务的速度平均快约四倍。该研究获得了UIST的Best Paper Award。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "SpeLL convierte texto en\nefectos 3D editables",
+          "body": "SpeLL, de GIST, crea VFX 3D editables con recursos profesionales y 20 diseñadores de VFX lo valoraron mejor.",
+          "mini_headline": "SpeLL crea VFX 3D editables",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+                "cap": "SpeLL usa grandes modelos de lenguaje para transformar prompts de texto en efectos visuales 3D editables, lo que permite a los diseñadores pulir borradores generados por IA sin perder el control creativo. Crédito: los autores"
+              },
+              {
+                "t": "p",
+                "x": "Un equipo de investigación dirigido por el profesor SeungJun Kim, junto con el candidato a Ph.D. Jeongseok Oh, del Gwangju Institute of Science and Technology (GIST) de Corea del Sur, desarrolló un marco basado en IA (AI-based) llamado \"SpeLL\" para apoyar la creación de efectos visuales 3D. El sistema usa grandes modelos de lenguaje (LLMs) para transformar descripciones de texto sencillas en borradores editables de efectos visuales 3D."
+              },
+              {
+                "t": "p",
+                "x": "\"SpeLL está diseñado para apoyar a los artistas de VFX, no para reemplazarlos, ayudándoles a convertir ideas creativas en efectos visuales editables\", explica Kim."
+              },
+              {
+                "t": "p",
+                "x": "SpeLL interpreta una instrucción como \"aura mágica verde\", genera una referencia visual, extrae descripciones de componentes, disposiciones espaciales y pautas de tiempo, y luego selecciona elementos de una biblioteca de recursos de VFX creados por profesionales y los dispone en el espacio y el tiempo. Los diseñadores pueden ajustar la posición, el tamaño, el color, la textura y la duración de cada elemento."
+              },
+              {
+                "t": "p",
+                "x": "En un estudio con 20 diseñadores profesionales de VFX, SpeLL logró una mejor alineación con las intenciones de los diseñadores y valoraciones más altas en calidad de disposición espacial y temporal y en editabilidad; los diseñadores completaron la tarea en promedio unas cuatro veces más rápido que con flujos de trabajo manuales. El estudio recibió el Best Paper Award en UIST."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "SpeLL, 텍스트를\n편집 가능한 3D 효과로",
+          "body": "SpeLL이 만든 편집 가능한 3D VFX를 디자이너 20명이 더 높이 평가했다.",
+          "mini_headline": "SpeLL, 편집 가능한 3D VFX 생성",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+                "cap": "SpeLL은 대규모 언어 모델로 텍스트 프롬프트를 편집 가능한 3D 시각 효과로 바꿔, 디자이너가 창작 통제권을 유지한 채 AI가 생성한 초안을 다듬게 한다. 출처: 저자"
+              },
+              {
+                "t": "p",
+                "x": "한국 광주과학기술원(GIST)의 SeungJun Kim 교수와 Ph.D. 과정생 Jeongseok Oh가 이끈 연구팀은 3D 시각 효과 제작을 돕는 AI 기반(AI-based) 프레임워크 \"SpeLL\"을 개발했다. 이 시스템은 대규모 언어 모델(LLMs)을 활용해 간단한 텍스트 설명을 편집 가능한 3D 시각 효과 초안으로 바꾼다."
+              },
+              {
+                "t": "p",
+                "x": "\"SpeLL은 VFX 아티스트를 대체하려는 것이 아니라, 창작 아이디어를 편집 가능한 시각 효과로 바꾸도록 도와 그들을 지원하도록 설계됐다\"고 Kim은 설명한다."
+              },
+              {
+                "t": "p",
+                "x": "SpeLL은 \"초록색 마법 오라\" 같은 프롬프트를 해석해 시각 참조를 생성하고, 구성 요소 설명과 공간 배치, 타이밍 단서를 추출한 뒤 전문가가 만든 VFX 에셋 라이브러리에서 요소를 골라 공간과 시간 속에 배치한다. 디자이너는 각 요소의 위치, 크기, 색상, 질감, 지속 시간을 조정할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "VFX 전문 디자이너 20명이 참여한 연구에서 SpeLL은 디자이너의 의도에 더 잘 부합했고, 공간·시간 배치 품질과 편집성에서 더 높은 평가를 받았다. 디자이너들은 수작업 워크플로보다 평균 약 네 배 빠르게 작업을 마쳤다. 이 연구는 UIST에서 Best Paper Award를 받았다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "SpeLL、テキストを\n編集可能な3D効果に",
+          "body": "SpeLLは編集可能な3D VFXを作り、VFXデザイナー20人がより高く評価した。",
+          "mini_headline": "SpeLLが編集可能な3D VFXを生成",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+                "cap": "SpeLLは大規模言語モデルでテキストプロンプトを編集可能な3D視覚効果に変換し、デザイナーは創作の主導権を保ったままAI生成の下書きを調整できる。クレジット:著者"
+              },
+              {
+                "t": "p",
+                "x": "韓国の光州科学技術院(GIST)のSeungJun Kim教授とPh.D.候補生Jeongseok Ohらの研究チームは、3D視覚効果の制作を支援するAIベース(AI-based)のフレームワーク「SpeLL」を開発した。このシステムは大規模言語モデル(LLMs)を使い、簡単なテキスト記述を編集可能な3D視覚効果の下書きに変換する。"
+              },
+              {
+                "t": "p",
+                "x": "「SpeLLはVFXアーティストを置き換えるのではなく、創作のアイデアを編集可能な視覚効果にする手助けをすることで彼らを支えるよう設計されている」とKimは説明する。"
+              },
+              {
+                "t": "p",
+                "x": "SpeLLは「緑の魔法のオーラ」のようなプロンプトを解釈して視覚的な参照を生成し、構成要素の説明、空間配置、タイミングの手がかりを抽出したうえで、プロが制作したVFXアセットのライブラリから要素を選び、空間と時間の中に配置する。デザイナーは各要素の位置、サイズ、色、テクスチャ、持続時間を調整できる。"
+              },
+              {
+                "t": "p",
+                "x": "プロのVFXデザイナー20人が参加した研究で、SpeLLはデザイナーの意図により合致し、空間的・時間的なレイアウトの質と編集しやすさでより高い評価を得た。デザイナーは手作業のワークフローより平均で約四倍速く作業を終えた。この研究はUISTでBest Paper Awardを受賞した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "SpeLL把文本提示\n变成可编辑3D特效",
+          "body": "GIST的SpeLL用专业素材生成可编辑3D VFX，20名VFX设计师给出更高评价。",
+          "mini_headline": "SpeLL生成可编辑3D VFX",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+                "cap": "SpeLL利用大语言模型将文本提示转化为可编辑的3D视觉特效，让设计师在保留创作控制权的同时打磨AI生成的草稿。图片来源：作者"
+              },
+              {
+                "t": "p",
+                "x": "韩国光州科学技术院（GIST）SeungJun Kim教授与Ph.D.候选人Jeongseok Oh领导的研究团队开发了一个名为“SpeLL”的AI-based（基于AI的）框架，用于支持3D视觉特效的创作。该系统利用大语言模型（LLMs）将简单的文本描述转化为可编辑的3D视觉特效草稿。"
+              },
+              {
+                "t": "p",
+                "x": "“SpeLL旨在支持VFX艺术家，而不是取代他们，帮助把创意转化为可编辑的视觉特效。”Kim解释说。"
+              },
+              {
+                "t": "p",
+                "x": "SpeLL会解读诸如“绿色魔法光环”之类的提示，生成视觉参考，提取组件描述、空间布局和时间线索，然后从专业制作的VFX素材库中挑选元素，并在空间和时间上进行编排。设计师可以调整每个元素的位置、大小、颜色、纹理和持续时间。"
+              },
+              {
+                "t": "p",
+                "x": "在一项有20名专业VFX设计师参与的研究中，SpeLL更符合设计师的意图，在空间与时间布局质量和可编辑性方面获得更高评分；与手动工作流程相比，设计师完成任务的速度平均快约四倍。该研究获得了UIST的Best Paper Award。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "SpeLL convierte texto en\nefectos 3D editables",
+          "body": "SpeLL, de GIST, crea VFX 3D editables con recursos profesionales y 20 diseñadores de VFX lo valoraron mejor.",
+          "mini_headline": "SpeLL crea VFX 3D editables",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
+                "cap": "SpeLL usa grandes modelos de lenguaje para transformar prompts de texto en efectos visuales 3D editables, lo que permite a los diseñadores pulir borradores generados por IA sin perder el control creativo. Crédito: los autores"
+              },
+              {
+                "t": "p",
+                "x": "Un equipo de investigación dirigido por el profesor SeungJun Kim, junto con el candidato a Ph.D. Jeongseok Oh, del Gwangju Institute of Science and Technology (GIST) de Corea del Sur, desarrolló un marco basado en IA (AI-based) llamado \"SpeLL\" para apoyar la creación de efectos visuales 3D. El sistema usa grandes modelos de lenguaje (LLMs) para transformar descripciones de texto sencillas en borradores editables de efectos visuales 3D."
+              },
+              {
+                "t": "p",
+                "x": "\"SpeLL está diseñado para apoyar a los artistas de VFX, no para reemplazarlos, ayudándoles a convertir ideas creativas en efectos visuales editables\", explica Kim."
+              },
+              {
+                "t": "p",
+                "x": "SpeLL interpreta una instrucción como \"aura mágica verde\", genera una referencia visual, extrae descripciones de componentes, disposiciones espaciales y pautas de tiempo, y luego selecciona elementos de una biblioteca de recursos de VFX creados por profesionales y los dispone en el espacio y el tiempo. Los diseñadores pueden ajustar la posición, el tamaño, el color, la textura y la duración de cada elemento."
+              },
+              {
+                "t": "p",
+                "x": "En un estudio con 20 diseñadores profesionales de VFX, SpeLL logró una mejor alineación con las intenciones de los diseñadores y valoraciones más altas en calidad de disposición espacial y temporal y en editabilidad; los diseñadores completaron la tarea en promedio unas cuatro veces más rápido que con flujos de trabajo manuales. El estudio recibió el Best Paper Award en UIST."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "imagevault-likeness-audit",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "ImageVault,\n배우 스캔 접근을 추적",
+      "body": "ImageVault는 배우 스캔마다 합의한 권한을 붙여 접근자와 기간을 통제한다.",
+      "mini_headline": "ImageVault, 디지털 더블 감사",
+      "tool": "Movies",
+      "source": "Broadcast",
+      "url": "https://www.broadcastnow.co.uk/tech-innovation/imagevault-launches-to-protect-actors-digital-likeness-data/5222949.article",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -653,173 +925,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
           },
           {
             "t": "p",
-            "x": "영화·TV 제작자용 AI 도구를 만드는 싱가포르 기업 Gengis AI가 Asia TV Forum & Market (ATF) 개막에 맞춰 12월 1일 YAM Writer's Room을 비공개 베타로 내놓았다. 초기 이용자는 마이크로드라마와 숏폼 브랜디드 콘텐츠를 쓰는 시나리오 작가와 프로듀서로 한정된다."
+            "x": "VFX 슈퍼바이저 Martin Davison과 금융 서비스 엔지니어링 리더 Luke Fieldsend가 배우 디지털 더블의 접근을 관리하는 ImageVault를 내놓았다. 디지털 스캔마다 연기자와 합의한 권한을 연결해, 누가 얼마 동안 데이터에 접근할지 통제하는 방식이다."
           },
           {
             "t": "p",
-            "x": "이 도구는 회사의 AI 제작 플랫폼 YAM에 들어갈 일곱 개 모듈('스테이션') 가운데 첫 번째다. 회사는 2027년 3월까지 일곱 개를 모두 갖출 계획이다. 로그라인만 있는 작가는 AI 에이전트와 이야기를 넓혀 가고, 대본을 완성한 작가는 올려서 고치면 된다. 도구는 대본마다 평가해 수정안을 내놓고 테이블 리딩을 연출하며, 사용자가 등장인물에게 직접 질문하게 해 준다."
+            "x": "출시는 Equity 조합원들이 Pact와의 3년 협약을 찬성 88%로 비준한 뒤 나왔다. 이 협약으로 영국 영화·TV 연기자들은 처음으로 자신의 디지털 초상을 집단적으로 보호받게 됐다."
           },
           {
             "t": "p",
-            "x": "자매회사 Refinery Media는 \"SupermodelMe\", \"No-Volley Zone\" 등 마이크로드라마 네 편을 YAM으로 만들었고, 이 작품들은 TikTok에서 조회수 85M 회를 올렸다."
+            "x": "\"배우라면 자기 얼굴과 몸의 스캔을 누가 갖고 있고 무엇에 쓰이는지 알 수 있어야 한다\"고 ImageVault 공동창업자이자 CTO인 Fieldsend는 말했다."
           },
           {
             "t": "p",
-            "x": "Gengis AI 공동 창업자 겸 CEO Karen Seah는 \"마이크로드라마의 성패는 대본에 달려 있다\"며 \"Writer's Room은 작가들에게 이 포맷을 이해하는 파트너를 준다... 이야기의 주도권은 작가가 그대로 쥔 채로\"라고 말했다."
+            "x": "Vault는 연기자의 디지털 초상 데이터 원본을 동의 기록, 라이선스, 접근 이력과 함께 보관한다. Bridge는 VFX 업체의 기존 네트워크 안에서 돌아가며 작업용 사본 접근을 관리한다. 접근은 합의한 기간과 권한 안에서만 허용되고, 활동 내역은 감사 기록(audit trail)에 남는다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Gengis AI opens a script tool\nfor microdrama writers",
-          "body": "Singapore's Gengis AI opened a beta of YAM Writer's Room, a first step toward turning microdrama scripts into AI films.",
-          "mini_headline": "Gengis AI script beta",
+          "headline": "ImageVault tracks who\ntouches actors' digital scans",
+          "body": "ImageVault ties each actor scan to agreed permissions and controls who can access digital-double data, and for how long.",
+          "mini_headline": "ImageVault audits digital doubles",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
               },
               {
                 "t": "p",
-                "x": "Gengis AI, a Singapore company that builds AI tools for film and TV producers, launched YAM Writer's Room in private beta on Dec. 1, as the Asia TV Forum & Market (ATF) got underway. Access is initially limited to screenwriters and producers from the microdrama and short-form branded content space."
+                "x": "VFX supervisor Martin Davison and financial services engineering leader Luke Fieldsend have launched ImageVault, which manages access to actors' digital doubles. ImageVault links each digital scan to the permissions agreed with the performer and controls who can access the data and for how long."
               },
               {
                 "t": "p",
-                "x": "The tool is the first of seven planned modules, or stations, in YAM, its AI production platform; the goal is to have all seven in place by March 2027. Writers with a logline build out the story with an AI agent; those with a full script can upload it for revisions. The tool rates each script and proposes fixes, stages a table read and lets users question their characters."
+                "x": "The launch follows Equity members' vote to ratify a three-year agreement with Pact, with 88% in favour, giving UK film and television performers their first collective protections over their digital likenesses."
               },
               {
                 "t": "p",
-                "x": "Sister company Refinery Media has deployed YAM on four microdramas, including \"SupermodelMe\" and \"No-Volley Zone,\" which have racked up 85 million TikTok views."
+                "x": "\"An actor should be able to find out who holds the scan of their own face and body, and what it is being used for,\" said Fieldsend, co-founder and CTO of ImageVault."
               },
               {
                 "t": "p",
-                "x": "\"Microdrama lives or dies on its script,\" said Karen Seah, co-founder and CEO of Gengis AI. \"The Writer's Room gives writers a partner that understands the format... while they keep control of the story.\""
+                "x": "The Vault holds the master copy of a performer's digital likeness data alongside consent records, licences and access history; the Bridge runs inside a VFX vendor's existing network and governs access to working copies. Access is limited to the term and permissions agreed, and activity is recorded in an audit trail."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Gengis AI 각본 툴\n마이크로드라마 작가용",
-          "body": "싱가포르 Gengis AI가 YAM Writer's Room 베타를 열었다.",
-          "mini_headline": "Gengis AI 각본 베타",
+          "headline": "ImageVault,\n배우 스캔 접근을 추적",
+          "body": "ImageVault는 배우 스캔마다 합의한 권한을 붙여 접근자와 기간을 통제한다.",
+          "mini_headline": "ImageVault, 디지털 더블 감사",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
               },
               {
                 "t": "p",
-                "x": "영화·TV 제작자용 AI 도구를 만드는 싱가포르 기업 Gengis AI가 Asia TV Forum & Market (ATF) 개막에 맞춰 12월 1일 YAM Writer's Room을 비공개 베타로 내놓았다. 초기 이용자는 마이크로드라마와 숏폼 브랜디드 콘텐츠를 쓰는 시나리오 작가와 프로듀서로 한정된다."
+                "x": "VFX 슈퍼바이저 Martin Davison과 금융 서비스 엔지니어링 리더 Luke Fieldsend가 배우 디지털 더블의 접근을 관리하는 ImageVault를 내놓았다. 디지털 스캔마다 연기자와 합의한 권한을 연결해, 누가 얼마 동안 데이터에 접근할지 통제하는 방식이다."
               },
               {
                 "t": "p",
-                "x": "이 도구는 회사의 AI 제작 플랫폼 YAM에 들어갈 일곱 개 모듈('스테이션') 가운데 첫 번째다. 회사는 2027년 3월까지 일곱 개를 모두 갖출 계획이다. 로그라인만 있는 작가는 AI 에이전트와 이야기를 넓혀 가고, 대본을 완성한 작가는 올려서 고치면 된다. 도구는 대본마다 평가해 수정안을 내놓고 테이블 리딩을 연출하며, 사용자가 등장인물에게 직접 질문하게 해 준다."
+                "x": "출시는 Equity 조합원들이 Pact와의 3년 협약을 찬성 88%로 비준한 뒤 나왔다. 이 협약으로 영국 영화·TV 연기자들은 처음으로 자신의 디지털 초상을 집단적으로 보호받게 됐다."
               },
               {
                 "t": "p",
-                "x": "자매회사 Refinery Media는 \"SupermodelMe\", \"No-Volley Zone\" 등 마이크로드라마 네 편을 YAM으로 만들었고, 이 작품들은 TikTok에서 조회수 85M 회를 올렸다."
+                "x": "\"배우라면 자기 얼굴과 몸의 스캔을 누가 갖고 있고 무엇에 쓰이는지 알 수 있어야 한다\"고 ImageVault 공동창업자이자 CTO인 Fieldsend는 말했다."
               },
               {
                 "t": "p",
-                "x": "Gengis AI 공동 창업자 겸 CEO Karen Seah는 \"마이크로드라마의 성패는 대본에 달려 있다\"며 \"Writer's Room은 작가들에게 이 포맷을 이해하는 파트너를 준다... 이야기의 주도권은 작가가 그대로 쥔 채로\"라고 말했다."
+                "x": "Vault는 연기자의 디지털 초상 데이터 원본을 동의 기록, 라이선스, 접근 이력과 함께 보관한다. Bridge는 VFX 업체의 기존 네트워크 안에서 돌아가며 작업용 사본 접근을 관리한다. 접근은 합의한 기간과 권한 안에서만 허용되고, 활동 내역은 감사 기록(audit trail)에 남는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gengis AIが公開\nマイクロドラマ脚本ツール",
-          "body": "シンガポールのGengis AIがYAM Writer's Roomのベータ版を公開した。",
-          "mini_headline": "Gengis AI脚本ベータ",
+          "headline": "ImageVault、\n俳優スキャンの利用者を追跡",
+          "body": "ImageVaultは俳優スキャンを合意済み権限にひも付け、アクセス者と期間を管理する。",
+          "mini_headline": "ImageVaultがデジタルダブルを監査",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
               },
               {
                 "t": "p",
-                "x": "映画・TVプロデューサー向けのAIツールを開発するシンガポール企業Gengis AIは、Asia TV Forum & Market (ATF) の開幕に合わせ、12月1日にYAM Writer's Roomをプライベートベータとして公開した。当初の利用はマイクロドラマとショートフォームのブランデッドコンテンツ分野の脚本家とプロデューサーに限られる。"
+                "x": "VFXスーパーバイザーのMartin Davisonと金融サービスのエンジニアリングリーダーLuke Fieldsendが、俳優のデジタルダブルへのアクセスを管理するImageVaultを立ち上げた。ImageVaultは各デジタルスキャンを出演者と合意した権限にひも付け、誰がどれだけの期間データにアクセスできるかを管理する。"
               },
               {
                 "t": "p",
-                "x": "このツールは同社のAI制作プラットフォームYAMで計画される七つのモジュール(ステーション)の最初のもので、2027年3月までに七つすべてをそろえることを目指す。ログラインを持つ脚本家はAIエージェントと物語を練り上げ、完成した脚本がある場合はアップロードして改稿できる。ツールは各脚本を評価して修正案を示し、本読みを再現し、ユーザーが登場人物に質問できるようにする。"
+                "x": "今回の立ち上げは、Equityの組合員がPactとの3年間の協約を88%の賛成で批准したことを受けたもので、英国の映画・テレビの出演者は自らのデジタル肖像について初めて集団的な保護を得た。"
               },
               {
                 "t": "p",
-                "x": "姉妹会社のRefinery Mediaは「SupermodelMe」や「No-Volley Zone」を含む四本のマイクロドラマにYAMを導入し、これらはTikTokで85M 回の再生を記録した。"
+                "x": "「俳優は、自分の顔と体のスキャンを誰が持ち、何に使われているのかを知ることができるべきだ」と、ImageVaultの共同創業者でCTOのFieldsendは語った。"
               },
               {
                 "t": "p",
-                "x": "Gengis AIの共同創業者兼CEOのKaren Seahは「マイクロドラマは脚本で生きるか死ぬかが決まる」と語り、「Writer's Roomは、このフォーマットを理解するパートナーを脚本家に与える……物語の主導権は脚本家が握ったままで」と述べた。"
+                "x": "Vaultは出演者のデジタル肖像データのマスターコピーを同意記録、ライセンス、アクセス履歴とともに保管し、BridgeはVFXベンダーの既存ネットワーク内で動作して作業用コピーへのアクセスを管理する。アクセスは合意した期間と権限に限られ、操作は監査証跡に記録される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gengis AI推出\n微短剧剧本工具",
-          "body": "Gengis AI开放YAM Writer's Room测试版，迈出微短剧AI成片第一步。",
-          "mini_headline": "Gengis AI剧本测试版",
+          "headline": "ImageVault追踪\n谁动过演员数字扫描",
+          "body": "ImageVault将每份演员扫描与约定权限绑定，并控制谁能访问数字替身数据及访问多久。",
+          "mini_headline": "ImageVault审计数字替身",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
               },
               {
                 "t": "p",
-                "x": "Gengis AI是一家为电影和TV制作人开发AI工具的新加坡公司。12月1日，在Asia TV Forum & Market (ATF) 开幕之际，该公司以私测形式推出YAM Writer's Room。初期仅向微短剧和短视频品牌内容领域的编剧与制片人开放。"
+                "x": "VFX总监Martin Davison与金融服务工程负责人Luke Fieldsend推出了ImageVault，用于管理对演员数字替身的访问。ImageVault将每份数字扫描与和表演者约定的权限绑定，并控制谁可以访问这些数据以及可访问多长时间。"
               },
               {
                 "t": "p",
-                "x": "该工具是其AI制作平台YAM计划推出的七个模块(即“工作站”)中的第一个，目标是在2027年3月前全部到位。只有故事梗概(logline)的编剧可借助AI智能体扩展故事；已有完整剧本的编剧可上传剧本进行修改。该工具会为每部剧本打分并提出修改建议，组织围读，还能让用户向角色提问。"
+                "x": "此前，Equity会员以88%的赞成票批准了与Pact达成的三年协议，英国影视演员由此首次就其数字肖像获得集体保护。"
               },
               {
                 "t": "p",
-                "x": "姐妹公司Refinery Media已将YAM用于四部微短剧，其中包括《SupermodelMe》和《No-Volley Zone》，这些作品在TikTok上累计获得85M 次播放。"
+                "x": "“演员应该能够知道谁持有自己面部和身体的扫描，以及这些扫描被用于什么。”ImageVault联合创始人兼CTO Fieldsend说。"
               },
               {
                 "t": "p",
-                "x": "Gengis AI联合创始人兼CEO Karen Seah表示：“微短剧成败系于剧本。Writer's Room为编剧提供了一个懂这种形式的伙伴……同时让他们牢牢掌控故事。”"
+                "x": "Vault保存表演者数字肖像数据的主副本，以及同意记录、许可和访问历史；Bridge在VFX供应商现有网络内运行，管理对工作副本的访问。访问仅限于约定的期限和权限，相关活动会记录在审计追踪中。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gengis AI lanza una herramienta\nde guiones para microdramas",
-          "body": "La singapurense Gengis AI abrió una beta de YAM Writer's Room, primer paso para convertir microdramas en filmes con IA.",
-          "mini_headline": "Gengis AI: beta de guiones",
+          "headline": "ImageVault registra quién usa\nlos escaneos de los actores",
+          "body": "ImageVault vincula cada escaneo de actor a permisos acordados y controla quién accede a sus datos y por cuánto tiempo.",
+          "mini_headline": "ImageVault audita dobles digitales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
               },
               {
                 "t": "p",
-                "x": "Gengis AI, una empresa de Singapur que desarrolla herramientas de IA para productores de cine y TV, lanzó YAM Writer's Room en beta privada el 1 de diciembre, coincidiendo con el inicio del Asia TV Forum & Market (ATF). En un principio, el acceso se limita a guionistas y productores de microdramas y contenido de marca de formato corto."
+                "x": "El supervisor de VFX Martin Davison y el responsable de ingeniería de servicios financieros Luke Fieldsend han lanzado ImageVault, que gestiona el acceso a los dobles digitales de los actores. ImageVault vincula cada escaneo digital a los permisos acordados con el intérprete y controla quién puede acceder a los datos y durante cuánto tiempo."
               },
               {
                 "t": "p",
-                "x": "La herramienta es el primero de siete módulos, o estaciones, previstos para YAM, su plataforma de producción con IA; el objetivo es tener los siete listos para marzo de 2027. Los guionistas con una logline desarrollan la historia con un agente de IA; quienes tienen un guion completo pueden subirlo para revisarlo. La herramienta califica cada guion y propone correcciones, organiza una lectura de mesa y permite a los usuarios interrogar a sus personajes."
+                "x": "El lanzamiento llega después de que los miembros de Equity votaran ratificar un acuerdo de tres años con Pact, con un 88% a favor, lo que otorga a los intérpretes de cine y televisión del Reino Unido sus primeras protecciones colectivas sobre su imagen digital."
               },
               {
                 "t": "p",
-                "x": "La empresa hermana Refinery Media ha usado YAM en cuatro microdramas, entre ellos \"SupermodelMe\" y \"No-Volley Zone\", que suman 85 millones de visualizaciones en TikTok."
+                "x": "\"Un actor debería poder averiguar quién tiene el escaneo de su propia cara y su cuerpo, y para qué se está usando\", dijo Fieldsend, cofundador y CTO de ImageVault."
               },
               {
                 "t": "p",
-                "x": "\"Un microdrama vive o muere por su guion\", dijo Karen Seah, cofundadora y CEO de Gengis AI. \"Writer's Room ofrece a los guionistas un socio que entiende el formato... mientras ellos mantienen el control de la historia\"."
+                "x": "Vault guarda la copia maestra de los datos de imagen digital de un intérprete junto con los registros de consentimiento, las licencias y el historial de acceso; Bridge funciona dentro de la red existente de un proveedor de VFX y regula el acceso a las copias de trabajo. El acceso se limita al plazo y los permisos acordados, y la actividad queda registrada en un registro de auditoría."
               }
             ]
           }
@@ -827,121 +1099,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Gengis AI 각본 툴\n마이크로드라마 작가용",
-          "body": "싱가포르 Gengis AI가 YAM Writer's Room 베타를 열었다.",
-          "mini_headline": "Gengis AI 각본 베타",
+          "headline": "ImageVault,\n배우 스캔 접근을 추적",
+          "body": "ImageVault는 배우 스캔마다 합의된 권한을 묶어 접근자와 기간을 통제한다.",
+          "mini_headline": "ImageVault, 디지털 더블 감사",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
               },
               {
                 "t": "p",
-                "x": "영화·TV 제작자를 위한 AI 도구를 만드는 싱가포르 기업 Gengis AI가 Asia TV Forum & Market (ATF) 개막에 맞춰 12월 1일 YAM Writer's Room을 비공개 베타로 출시했다. 초기 이용 대상은 마이크로드라마와 숏폼 브랜디드 콘텐츠 분야의 시나리오 작가와 프로듀서로 제한된다."
+                "x": "VFX 슈퍼바이저 Martin Davison과 금융 서비스 엔지니어링 리더 Luke Fieldsend가 배우의 디지털 더블 접근을 관리하는 ImageVault를 출시했다. ImageVault는 각 디지털 스캔을 연기자와 합의한 권한에 연결하고, 누가 얼마 동안 데이터에 접근할 수 있는지 통제한다."
               },
               {
                 "t": "p",
-                "x": "이 도구는 회사의 AI 제작 플랫폼 YAM에 계획된 일곱 개 모듈, 즉 '스테이션' 가운데 첫 번째로, 2027년 3월까지 일곱 개를 모두 갖추는 것이 목표다. 로그라인만 있는 작가는 AI 에이전트와 함께 이야기를 확장하고, 완성된 대본이 있는 작가는 이를 올려 수정할 수 있다. 도구는 각 대본을 평가해 수정안을 제안하고, 테이블 리딩을 연출하며, 사용자가 등장인물에게 질문할 수 있게 한다."
+                "x": "이번 출시는 Equity 조합원들이 Pact와의 3년 협약을 찬성 88%로 비준한 뒤 이뤄졌다. 이 협약으로 영국 영화·TV 연기자들은 자신의 디지털 초상에 대해 처음으로 집단적 보호를 받게 됐다."
               },
               {
                 "t": "p",
-                "x": "자매회사 Refinery Media는 \"SupermodelMe\", \"No-Volley Zone\" 등 마이크로드라마 네 편에 YAM을 적용했으며, 이 작품들은 TikTok 조회수 85M 회를 기록했다."
+                "x": "\"배우라면 자기 얼굴과 몸의 스캔을 누가 갖고 있고 무엇에 쓰이는지 알 수 있어야 한다\"고 ImageVault 공동창업자이자 CTO인 Fieldsend는 말했다."
               },
               {
                 "t": "p",
-                "x": "Gengis AI 공동 창업자 겸 CEO Karen Seah는 \"마이크로드라마의 성패는 대본에 달려 있다\"며 \"Writer's Room은 작가들에게 이 포맷을 이해하는 파트너를 준다... 이야기의 주도권은 작가가 그대로 쥔 채로\"라고 말했다."
+                "x": "Vault는 연기자의 디지털 초상 데이터 원본을 동의 기록, 라이선스, 접근 이력과 함께 보관하고, Bridge는 VFX 업체의 기존 네트워크 안에서 작동하며 작업용 사본 접근을 관리한다. 접근은 합의된 기간과 권한으로 제한되고, 활동은 감사 기록(audit trail)에 남는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gengis AIが公開\nマイクロドラマ脚本ツール",
-          "body": "シンガポールのGengis AIがYAM Writer's Roomのベータ版を公開した。",
-          "mini_headline": "Gengis AI脚本ベータ",
+          "headline": "ImageVault、\n俳優スキャンの利用者を追跡",
+          "body": "ImageVaultは俳優スキャンを合意済み権限にひも付け、アクセス者と期間を管理する。",
+          "mini_headline": "ImageVaultがデジタルダブルを監査",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
               },
               {
                 "t": "p",
-                "x": "映画・TVプロデューサー向けのAIツールを開発するシンガポール企業Gengis AIは、Asia TV Forum & Market (ATF) の開幕に合わせ、12月1日にYAM Writer's Roomをプライベートベータとして公開した。当初の利用はマイクロドラマとショートフォームのブランデッドコンテンツ分野の脚本家とプロデューサーに限られる。"
+                "x": "VFXスーパーバイザーのMartin Davisonと金融サービスのエンジニアリングリーダーLuke Fieldsendが、俳優のデジタルダブルへのアクセスを管理するImageVaultを立ち上げた。ImageVaultは各デジタルスキャンを出演者と合意した権限にひも付け、誰がどれだけの期間データにアクセスできるかを管理する。"
               },
               {
                 "t": "p",
-                "x": "このツールは同社のAI制作プラットフォームYAMで計画される七つのモジュール(ステーション)の最初のもので、2027年3月までに七つすべてをそろえることを目指す。ログラインを持つ脚本家はAIエージェントと物語を練り上げ、完成した脚本がある場合はアップロードして改稿できる。ツールは各脚本を評価して修正案を示し、本読みを再現し、ユーザーが登場人物に質問できるようにする。"
+                "x": "今回の立ち上げは、Equityの組合員がPactとの3年間の協約を88%の賛成で批准したことを受けたもので、英国の映画・テレビの出演者は自らのデジタル肖像について初めて集団的な保護を得た。"
               },
               {
                 "t": "p",
-                "x": "姉妹会社のRefinery Mediaは「SupermodelMe」や「No-Volley Zone」を含む四本のマイクロドラマにYAMを導入し、これらはTikTokで85M 回の再生を記録した。"
+                "x": "「俳優は、自分の顔と体のスキャンを誰が持ち、何に使われているのかを知ることができるべきだ」と、ImageVaultの共同創業者でCTOのFieldsendは語った。"
               },
               {
                 "t": "p",
-                "x": "Gengis AIの共同創業者兼CEOのKaren Seahは「マイクロドラマは脚本で生きるか死ぬかが決まる」と語り、「Writer's Roomは、このフォーマットを理解するパートナーを脚本家に与える……物語の主導権は脚本家が握ったままで」と述べた。"
+                "x": "Vaultは出演者のデジタル肖像データのマスターコピーを同意記録、ライセンス、アクセス履歴とともに保管し、BridgeはVFXベンダーの既存ネットワーク内で動作して作業用コピーへのアクセスを管理する。アクセスは合意した期間と権限に限られ、操作は監査証跡に記録される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gengis AI推出\n微短剧剧本工具",
-          "body": "Gengis AI开放YAM Writer's Room测试版，迈出微短剧AI成片第一步。",
-          "mini_headline": "Gengis AI剧本测试版",
+          "headline": "ImageVault追踪\n谁动过演员数字扫描",
+          "body": "ImageVault将每份演员扫描与约定权限绑定，并控制谁能访问数字替身数据及访问多久。",
+          "mini_headline": "ImageVault审计数字替身",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
               },
               {
                 "t": "p",
-                "x": "Gengis AI是一家为电影和TV制作人开发AI工具的新加坡公司。12月1日，在Asia TV Forum & Market (ATF) 开幕之际，该公司以私测形式推出YAM Writer's Room。初期仅向微短剧和短视频品牌内容领域的编剧与制片人开放。"
+                "x": "VFX总监Martin Davison与金融服务工程负责人Luke Fieldsend推出了ImageVault，用于管理对演员数字替身的访问。ImageVault将每份数字扫描与和表演者约定的权限绑定，并控制谁可以访问这些数据以及可访问多长时间。"
               },
               {
                 "t": "p",
-                "x": "该工具是其AI制作平台YAM计划推出的七个模块(即“工作站”)中的第一个，目标是在2027年3月前全部到位。只有故事梗概(logline)的编剧可借助AI智能体扩展故事；已有完整剧本的编剧可上传剧本进行修改。该工具会为每部剧本打分并提出修改建议，组织围读，还能让用户向角色提问。"
+                "x": "此前，Equity会员以88%的赞成票批准了与Pact达成的三年协议，英国影视演员由此首次就其数字肖像获得集体保护。"
               },
               {
                 "t": "p",
-                "x": "姐妹公司Refinery Media已将YAM用于四部微短剧，其中包括《SupermodelMe》和《No-Volley Zone》，这些作品在TikTok上累计获得85M 次播放。"
+                "x": "“演员应该能够知道谁持有自己面部和身体的扫描，以及这些扫描被用于什么。”ImageVault联合创始人兼CTO Fieldsend说。"
               },
               {
                 "t": "p",
-                "x": "Gengis AI联合创始人兼CEO Karen Seah表示：“微短剧成败系于剧本。Writer's Room为编剧提供了一个懂这种形式的伙伴……同时让他们牢牢掌控故事。”"
+                "x": "Vault保存表演者数字肖像数据的主副本，以及同意记录、许可和访问历史；Bridge在VFX供应商现有网络内运行，管理对工作副本的访问。访问仅限于约定的期限和权限，相关活动会记录在审计追踪中。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gengis AI lanza una herramienta\nde guiones para microdramas",
-          "body": "La singapurense Gengis AI abrió una beta de YAM Writer's Room, primer paso para convertir microdramas en filmes con IA.",
-          "mini_headline": "Gengis AI: beta de guiones",
+          "headline": "ImageVault registra quién usa\nlos escaneos de los actores",
+          "body": "ImageVault vincula cada escaneo de actor a permisos acordados y controla quién accede a sus datos y por cuánto tiempo.",
+          "mini_headline": "ImageVault audita dobles digitales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg?w=1000&h=563&crop=1"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
               },
               {
                 "t": "p",
-                "x": "Gengis AI, una empresa de Singapur que desarrolla herramientas de IA para productores de cine y TV, lanzó YAM Writer's Room en beta privada el 1 de diciembre, coincidiendo con el inicio del Asia TV Forum & Market (ATF). En un principio, el acceso se limita a guionistas y productores de microdramas y contenido de marca de formato corto."
+                "x": "El supervisor de VFX Martin Davison y el responsable de ingeniería de servicios financieros Luke Fieldsend han lanzado ImageVault, que gestiona el acceso a los dobles digitales de los actores. ImageVault vincula cada escaneo digital a los permisos acordados con el intérprete y controla quién puede acceder a los datos y durante cuánto tiempo."
               },
               {
                 "t": "p",
-                "x": "La herramienta es el primero de siete módulos, o estaciones, previstos para YAM, su plataforma de producción con IA; el objetivo es tener los siete listos para marzo de 2027. Los guionistas con una logline desarrollan la historia con un agente de IA; quienes tienen un guion completo pueden subirlo para revisarlo. La herramienta califica cada guion y propone correcciones, organiza una lectura de mesa y permite a los usuarios interrogar a sus personajes."
+                "x": "El lanzamiento llega después de que los miembros de Equity votaran ratificar un acuerdo de tres años con Pact, con un 88% a favor, lo que otorga a los intérpretes de cine y televisión del Reino Unido sus primeras protecciones colectivas sobre su imagen digital."
               },
               {
                 "t": "p",
-                "x": "La empresa hermana Refinery Media ha usado YAM en cuatro microdramas, entre ellos \"SupermodelMe\" y \"No-Volley Zone\", que suman 85 millones de visualizaciones en TikTok."
+                "x": "\"Un actor debería poder averiguar quién tiene el escaneo de su propia cara y su cuerpo, y para qué se está usando\", dijo Fieldsend, cofundador y CTO de ImageVault."
               },
               {
                 "t": "p",
-                "x": "\"Un microdrama vive o muere por su guion\", dijo Karen Seah, cofundadora y CEO de Gengis AI. \"Writer's Room ofrece a los guionistas un socio que entiende el formato... mientras ellos mantienen el control de la historia\"."
+                "x": "Vault guarda la copia maestra de los datos de imagen digital de un intérprete junto con los registros de consentimiento, las licencias y el historial de acceso; Bridge funciona dentro de la red existente de un proveedor de VFX y regula el acceso a las copias de trabajo. El acceso se limita al plazo y los permisos acordados, y la actividad queda registrada en un registro de auditoría."
               }
             ]
           }
@@ -949,843 +1221,321 @@
       }
     },
     {
-      "id": "kaix-2026-ai-films",
-      "source_lang": "ko",
+      "id": "ichi-killer-ai-anime",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "추창민·홍의정 감독\nKAIX서 AI영화 공개",
-      "body": "KAIX 2026이 3~5일 창작자 43명의 실험적 AI 영화를 상영한다.",
-      "mini_headline": "KAIX AI영화 공개",
+      "headline": "이치 더 킬러,\nAI-driven 애니화",
+      "body": "두 제작사는 이치 더 킬러 새 애니 제작 전 과정에 AI 도구를 쓸 계획이다.",
+      "mini_headline": "이치 더 킬러, AI 애니메이션으로",
       "tool": "Movies",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261202148400005",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/manga-classic-ichi-the-killer-new-animated-adaptation-1236768464/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-            "cap": "국제 AI·XR 컨퍼런스 'KAIX 2026'"
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+            "cap": "원작 만화 '이치 더 킬러(Ichi the Killer)'의 한 장면. Hideo Yamamoto"
           },
           {
             "t": "p",
-            "x": "(서울=연합뉴스) 박원희 기자 = 인공지능(AI)과 확장현실(XR) 시대를 맞아 콘텐츠 산업을 조명하는 국제 콘퍼런스 '코리아 AI XR 콘퍼런스'(KAIX)가 오는 3∼5일 서울 CGV대학로 일대에서 개최된다."
+            "x": "Hideo Yamamoto의 '이치 더 킬러(Ichi the Killer)'가 다시 스크린에 돌아온다. 로스앤젤레스의 Stars Collective와 일본 C-C Entertainment가 이 만화를 애니메이션으로 옮기고 있다. 미이케 다카시(Takashi Miike) 감독이 2001년 내놓은, 잔혹하기로 악명 높은 야쿠자 영화의 원작이다."
           },
           {
             "t": "p",
-            "x": "콘퍼런스는 과학과 예술의 융합을 목표로 하는 창작·제작 연구소 '한국예술종합학교 아크앤테크놀로지랩'(AT랩)과 한예종 AI 연구소 '카이랩'(KKAI랩)이 공동 주최하는 행사로, 첨단 기술과 예술 창작을 다루던 한예종 국제 행사 '이머시브 데이'를 확장했다."
+            "x": "두 회사는 아직 창작 방향과 애니메이션 스타일을 찾는 중이지만, Yamamoto의 만화를 그대로 바탕으로 삼고 제작 전 단계에 AI 도구를 쓰겠다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "영화 '광해, 왕이 된 남자'(2012)의 추창민 감독을 비롯해 '폭설'의 홍의정 감독, '해적: 바다로 간 산적'(2014)의 이석훈 감독, 드라마 '선재 업고 튀어'(2024)의 김태엽 감독, 배우 차서원 등 현업 창작자 43인이 참여했다. 창작자들은 상영 후 관객들과 만나 작품에 관한 얘기를 나눈다."
+            "x": "\"그리고 이제 그 오랜 세월이 지나 AI를 통해 다시 태어나는 모습을 보니… 정말 설렌다!\" Yamamoto가 성명에서 밝힌 소감이다."
           },
           {
             "t": "p",
-            "x": "주요 영화제에서 성과를 거둔 해외 작품도 상영한다. 일본 국제 AI 영화제에서 상을 받은 '더 파인딩'(The Finding)과 '도쿄 비'(TOKYO 雨) 등 5편이 초청됐다."
-          },
-          {
-            "t": "p",
-            "x": "한예종 학생과 연구진이 만든 4편도 관객을 만난다. 허민·손민호·김한인 감독의 '티켓 투 네버랜드', 오세아 감독의 '에로스!'(EROS!) 등이다."
-          },
-          {
-            "t": "p",
-            "x": "AI 기술과 관련 콘텐츠 산업의 전문가들은 'AI가 바꾸는 콘텐츠 산업'을 주제로 의견을 나눈다. 에릭 위버 서던캘리포니아대학교(USC) 엔터테인먼트 테크놀로지 센터 의장과 정근욱 KT 스튜디오 지니 대표가 참여한다."
-          },
-          {
-            "t": "p",
-            "x": "'더 파인딩'의 빈첸조 로 레 감독과 선선 뤄 베이징 영화학교 지능영상공학원 부교수, 프레드 그린스타인 USC 영화예술대학 겸임교수 등은 'AI 시대의 창의성'을 주제로 대담한다."
-          },
-          {
-            "t": "p",
-            "x": "3일 JCC아트센터에서 막을 여는 전시 '다시 열린 세계'는 AI 영상, 게임, 시뮬레이션 등으로 구성돼 관객이 참여하고 체험하도록 했다. 전시는 6일까지다."
-          },
-          {
-            "t": "p",
-            "x": "폐막공연 '사람을 찾습니다'는 5일 CGV대학로에서 진행된다. 막대 인형, 국악, 크로마키(화면 합성 기술) 등을 활용한 관객 참여형 공연이다."
-          },
-          {
-            "t": "p",
-            "x": "이승무 한예종 AT랩 소장은 \"이번 'KAIX 2026'은 대한민국을 대표하는 창작자 43인의 실험적 AI 신작과 세계 주요 교육·산업 기관의 통찰을 한자리에서 만나는 뜻깊은 무대\"라며 \"작품 상영과 전시, 학술 논의를 아우르며 AI 시대의 창의성과 콘텐츠 산업의 새로운 미래를 제시할 것\"이라고 말했다."
+            "x": "최근작으로 The Monkey와 Netflix의 The Rip이 있는 Stars Collective는 생성형 AI 중심 스튜디오를 꾸리는 중이다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "추창민·홍의정 감독\nKAIX서 AI영화 공개",
-          "body": "KAIX 2026이 3~5일 창작자 43명의 실험적 AI 영화를 상영한다.",
-          "mini_headline": "KAIX AI영화 공개",
+        "en": {
+          "headline": "Ichi the Killer gets an\nAI-driven animated adaptation",
+          "body": "Stars Collective and C-C Entertainment plan to use AI tools at every stage of the new Ichi the Killer adaptation.",
+          "mini_headline": "Ichi the Killer goes AI-animated",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-                "cap": "국제 AI·XR 컨퍼런스 'KAIX 2026'"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+                "cap": "A panel from the original 'Ichi the Killer' manga. Hideo Yamamoto"
               },
               {
                 "t": "p",
-                "x": "(서울=연합뉴스) 박원희 기자 = 인공지능(AI)과 확장현실(XR) 시대를 맞아 콘텐츠 산업을 조명하는 국제 콘퍼런스 '코리아 AI XR 콘퍼런스'(KAIX)가 오는 3∼5일 서울 CGV대학로 일대에서 개최된다."
+                "x": "Hideo Yamamoto's Ichi the Killer is headed back to the screen. Los Angeles-based Stars Collective and Japan's C-C Entertainment are developing an animated adaptation of the manga that inspired Takashi Miike's notoriously bloody 2001 yakuza film."
               },
               {
                 "t": "p",
-                "x": "콘퍼런스는 과학과 예술의 융합을 목표로 하는 창작·제작 연구소 '한국예술종합학교 아크앤테크놀로지랩'(AT랩)과 한예종 AI 연구소 '카이랩'(KKAI랩)이 공동 주최하는 행사로, 첨단 기술과 예술 창작을 다루던 한예종 국제 행사 '이머시브 데이'를 확장했다."
+                "x": "The partners say they are currently exploring the project's creative approach and animation style, but that they will draw directly from Yamamoto's manga and plan to use AI tools at all stages of production."
               },
               {
                 "t": "p",
-                "x": "영화 '광해, 왕이 된 남자'(2012)의 추창민 감독을 비롯해 '폭설'의 홍의정 감독, '해적: 바다로 간 산적'(2014)의 이석훈 감독, 드라마 '선재 업고 튀어'(2024)의 김태엽 감독, 배우 차서원 등 현업 창작자 43인이 참여했다. 창작자들은 상영 후 관객들과 만나 작품에 관한 얘기를 나눈다."
+                "x": "\"And now, seeing them reborn through AI after all these years… I'm genuinely excited!\" Yamamoto said in a statement."
               },
               {
                 "t": "p",
-                "x": "주요 영화제에서 성과를 거둔 해외 작품도 상영한다. 일본 국제 AI 영화제에서 상을 받은 '더 파인딩'(The Finding)과 '도쿄 비'(TOKYO 雨) 등 5편이 초청됐다."
-              },
-              {
-                "t": "p",
-                "x": "한예종 학생과 연구진이 만든 4편도 관객을 만난다. 허민·손민호·김한인 감독의 '티켓 투 네버랜드', 오세아 감독의 '에로스!'(EROS!) 등이다."
-              },
-              {
-                "t": "p",
-                "x": "AI 기술과 관련 콘텐츠 산업의 전문가들은 'AI가 바꾸는 콘텐츠 산업'을 주제로 의견을 나눈다. 에릭 위버 서던캘리포니아대학교(USC) 엔터테인먼트 테크놀로지 센터 의장과 정근욱 KT 스튜디오 지니 대표가 참여한다."
-              },
-              {
-                "t": "p",
-                "x": "'더 파인딩'의 빈첸조 로 레 감독과 선선 뤄 베이징 영화학교 지능영상공학원 부교수, 프레드 그린스타인 USC 영화예술대학 겸임교수 등은 'AI 시대의 창의성'을 주제로 대담한다."
-              },
-              {
-                "t": "p",
-                "x": "3일 JCC아트센터에서 막을 여는 전시 '다시 열린 세계'는 AI 영상, 게임, 시뮬레이션 등으로 구성돼 관객이 참여하고 체험하도록 했다. 전시는 6일까지다."
-              },
-              {
-                "t": "p",
-                "x": "폐막공연 '사람을 찾습니다'는 5일 CGV대학로에서 진행된다. 막대 인형, 국악, 크로마키(화면 합성 기술) 등을 활용한 관객 참여형 공연이다."
-              },
-              {
-                "t": "p",
-                "x": "이승무 한예종 AT랩 소장은 \"이번 'KAIX 2026'은 대한민국을 대표하는 창작자 43인의 실험적 AI 신작과 세계 주요 교육·산업 기관의 통찰을 한자리에서 만나는 뜻깊은 무대\"라며 \"작품 상영과 전시, 학술 논의를 아우르며 AI 시대의 창의성과 콘텐츠 산업의 새로운 미래를 제시할 것\"이라고 말했다."
+                "x": "Stars Collective, whose recent credits include The Monkey and Netflix's The Rip, is building a studio focused on generative AI."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Choo Chang-min, Hong Eui-jeong\nshow AI films at KAIX",
-          "body": "KAIX 2026 screens experimental AI films by 43 creators from the 3rd to the 5th.",
-          "mini_headline": "KAIX shows AI films",
+        "ko": {
+          "headline": "이치 더 킬러,\nAI-driven 애니화",
+          "body": "두 제작사는 이치 더 킬러 새 애니 제작 전 과정에 AI 도구를 쓸 계획이다.",
+          "mini_headline": "이치 더 킬러, AI 애니메이션으로",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-                "cap": "International AI and XR conference 'KAIX 2026'"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+                "cap": "원작 만화 '이치 더 킬러(Ichi the Killer)'의 한 장면. Hideo Yamamoto"
               },
               {
                 "t": "p",
-                "x": "(Seoul=Yonhap News) Reporter Park Won-hee = The Korea AI XR Conference (KAIX), an international conference spotlighting the content industry in the age of artificial intelligence (AI) and extended reality (XR), will be held from the 3rd to the 5th around CGV Daehangno in Seoul."
+                "x": "Hideo Yamamoto의 '이치 더 킬러(Ichi the Killer)'가 다시 스크린에 돌아온다. 로스앤젤레스의 Stars Collective와 일본 C-C Entertainment가 이 만화를 애니메이션으로 옮기고 있다. 미이케 다카시(Takashi Miike) 감독이 2001년 내놓은, 잔혹하기로 악명 높은 야쿠자 영화의 원작이다."
               },
               {
                 "t": "p",
-                "x": "The conference is co-hosted by the Korea National University of Arts' Art & Technology Lab (AT Lab), a creation and production lab that aims to fuse science and art, and KKAI Lab, the university's AI research institute. It expands Immersive Day, the university's international event on advanced technology and artistic creation."
+                "x": "두 회사는 아직 창작 방향과 애니메이션 스타일을 찾는 중이지만, Yamamoto의 만화를 그대로 바탕으로 삼고 제작 전 단계에 AI 도구를 쓰겠다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Some 43 working creators took part, including director Choo Chang-min of \"Masquerade\" (2012), director Hong Eui-jeong of \"Heavy Snow,\" director Lee Seok-hoon of \"The Pirates\" (2014), director Kim Tae-yeop of the drama series \"Lovely Runner\" (2024) and actor Cha Seo-won. The creators will meet audiences after the screenings to talk about their work."
+                "x": "\"그리고 이제 그 오랜 세월이 지나 AI를 통해 다시 태어나는 모습을 보니… 정말 설렌다!\" Yamamoto가 성명에서 밝힌 소감이다."
               },
               {
                 "t": "p",
-                "x": "Overseas works that have done well at major film festivals will also be screened. 5 titles were invited, including \"The Finding\" and \"TOKYO 雨,\" which won awards at the Japan International AI Film Festival."
-              },
-              {
-                "t": "p",
-                "x": "4 films made by the university's students and researchers will also meet audiences, including \"Ticket to Neverland\" by directors Heo Min, Son Min-ho and Kim Han-in, and \"EROS!\" by director Oh Se-a."
-              },
-              {
-                "t": "p",
-                "x": "Experts in AI technology and the related content industry will share views on the theme 'How AI Is Changing the Content Industry.' Participants include Erik Weaver, chair of the Entertainment Technology Center at the University of Southern California (USC), and Jung Keun-wook, CEO of KT Studio Genie."
-              },
-              {
-                "t": "p",
-                "x": "Vincenzo Lo Re, director of \"The Finding\"; Shenshen Luo, associate professor at the School of Intelligent Imaging Engineering at the Beijing Film Academy; and Fred Greenstein, adjunct professor at the USC School of Cinematic Arts, will hold a talk on 'Creativity in the Age of AI.'"
-              },
-              {
-                "t": "p",
-                "x": "The exhibition 'The World Reopened,' opening on the 3rd at the JCC Art Center, is made up of AI video, games, simulations and more, designed for audiences to take part and experience. The exhibition runs through the 6th."
-              },
-              {
-                "t": "p",
-                "x": "The closing performance, 'Looking for a Person,' takes place on the 5th at CGV Daehangno. It is an audience-participation performance using rod puppets, traditional Korean music (gugak) and chroma key (screen compositing technology)."
-              },
-              {
-                "t": "p",
-                "x": "Lee Seung-mu, head of the university's AT Lab, said, \"This 'KAIX 2026' is a meaningful stage where new experimental AI works by 43 creators representing South Korea and insights from leading educational and industry institutions around the world come together in one place,\" adding, \"Spanning screenings, exhibitions and academic discussion, it will present creativity in the AI era and a new future for the content industry.\""
+                "x": "최근작으로 The Monkey와 Netflix의 The Rip이 있는 Stars Collective는 생성형 AI 중심 스튜디오를 꾸리는 중이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "チュ・チャンミンら監督\nKAIXでAI映画を公開",
-          "body": "KAIX 2026が3〜5日、創作者43人の実験的AI映画を上映する。",
-          "mini_headline": "KAIXでAI映画公開",
+          "headline": "『殺し屋1』が\nAI-drivenでアニメ化",
+          "body": "両社は『殺し屋1』の新たなアニメ化で、制作の全段階にAIツールを使う計画だ。",
+          "mini_headline": "『殺し屋1』がAIアニメに",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-                "cap": "国際AI・XRカンファレンス「KAIX 2026」"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+                "cap": "原作漫画『殺し屋1(Ichi the Killer)』の一コマ。Hideo Yamamoto"
               },
               {
                 "t": "p",
-                "x": "(ソウル=聯合ニュース)パク・ウォニ記者 = 人工知能(AI)と拡張現実(XR)の時代を迎え、コンテンツ産業に光を当てる国際カンファレンス「コリア AI XR カンファレンス」(KAIX)が、3〜5日にソウルのCGV大学路一帯で開催される。"
+                "x": "Hideo Yamamotoの『殺し屋1(Ichi the Killer)』が再び映像化される。ロサンゼルスを拠点とするStars Collectiveと日本のC-C Entertainmentが、三池崇史(Takashi Miike)監督による悪名高い血みどろの2001年のヤクザ映画の原作となったこの漫画のアニメ化を進めている。"
               },
               {
                 "t": "p",
-                "x": "同カンファレンスは、科学と芸術の融合を目指す創作・制作研究所「韓国芸術総合学校アーク・アンド・テクノロジーラボ」(ATラボ)と、同校のAI研究所「カイラボ」(KKAIラボ)が共同主催するもので、先端技術と芸術創作を扱ってきた同校の国際イベント「イマーシブ・デイ」を拡大した。"
+                "x": "両社は現在、作品のクリエイティブな方向性とアニメーションのスタイルを検討中だが、Yamamotoの漫画を直接の下敷きとし、制作の全段階でAIツールを使う計画だという。"
               },
               {
                 "t": "p",
-                "x": "映画『王になった男』(2012)のチュ・チャンミン監督をはじめ、『暴雪』のホン・ウィジョン監督、『パイレーツ』(2014)のイ・ソクフン監督、ドラマ『ソンジェ背負って走れ』(2024)のキム・テヨプ監督、俳優チャ・ソウォンら現役クリエイター43人が参加した。クリエイターたちは上映後に観客と会い、作品について語り合う。"
+                "x": "「そして今、長い年月を経てAIによって彼らが生まれ変わるのを見て…本当にワクワクしている!」とYamamotoは声明で述べた。"
               },
               {
                 "t": "p",
-                "x": "主要映画祭で実績を残した海外作品も上映する。日本国際AI映画祭で受賞した『ザ・ファインディング』(The Finding)や『東京雨』(TOKYO 雨)など5本が招待された。"
-              },
-              {
-                "t": "p",
-                "x": "同校の学生と研究陣が制作した4本も観客と出会う。ホ・ミン、ソン・ミンホ、キム・ハニン監督の『チケット・トゥ・ネバーランド』、オ・セア監督の『エロス!』(EROS!)などだ。"
-              },
-              {
-                "t": "p",
-                "x": "AI技術と関連コンテンツ産業の専門家は「AIが変えるコンテンツ産業」をテーマに意見を交わす。南カリフォルニア大学(USC)エンターテインメント・テクノロジー・センターのエリック・ウィーバー議長と、KTスタジオジーニのチョン・グヌク代表が参加する。"
-              },
-              {
-                "t": "p",
-                "x": "『ザ・ファインディング』のヴィンチェンツォ・ロ・レ監督、北京電影学院知能映像工学院のルオ・シェンシェン准教授、USC映画芸術学部のフレッド・グリーンスタイン兼任教授らは「AI時代の創造性」をテーマに対談する。"
-              },
-              {
-                "t": "p",
-                "x": "3日にJCCアートセンターで開幕する展示「再び開かれた世界」は、AI映像、ゲーム、シミュレーションなどで構成され、観客が参加し体験できるようにした。展示は6日までだ。"
-              },
-              {
-                "t": "p",
-                "x": "閉幕公演「人を探しています」は5日にCGV大学路で行われる。棒人形、国楽、クロマキー(画面合成技術)などを活用した観客参加型の公演だ。"
-              },
-              {
-                "t": "p",
-                "x": "イ・スンム韓国芸術総合学校ATラボ所長は「今回の『KAIX 2026』は、韓国を代表するクリエイター43人の実験的なAI新作と、世界の主要な教育・産業機関の知見に一度に出会える意義深い舞台だ」とし、「作品上映と展示、学術的な議論を網羅し、AI時代の創造性とコンテンツ産業の新たな未来を示す」と述べた。"
+                "x": "最近の作品に『The Monkey』やNetflixの『The Rip』があるStars Collectiveは、生成AIに特化したスタジオを構築している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "秋昌民、洪义正等导演\n在KAIX发布AI电影",
-          "body": "KAIX 2026将于3日至5日放映43位创作者的实验性AI电影。",
-          "mini_headline": "KAIX发布AI电影",
+          "headline": "《杀手阿一》将由\nAI-driven动画改编",
+          "body": "两家公司计划在《杀手阿一》新动画改编的每个制作阶段使用AI工具。",
+          "mini_headline": "《杀手阿一》改编为AI动画",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-                "cap": "国际AI·XR大会“KAIX 2026”"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+                "cap": "原作漫画《杀手阿一》（Ichi the Killer）中的一格画面。Hideo Yamamoto"
               },
               {
                 "t": "p",
-                "x": "(首尔=韩联社)记者Park Won-hee = 聚焦人工智能(AI)与扩展现实(XR)时代内容产业的国际会议“韩国AI XR大会”(KAIX)将于3日至5日在首尔CGV大学路一带举行。"
+                "x": "Hideo Yamamoto的《杀手阿一》（Ichi the Killer）将重返银幕。总部位于洛杉矶的Stars Collective与日本的C-C Entertainment正在开发这部漫画的动画改编版本，该漫画曾催生三池崇史（Takashi Miike）2001年那部以血腥著称的黑帮电影。"
               },
               {
                 "t": "p",
-                "x": "本次大会由以科学与艺术融合为目标的创作与制作研究所“韩国艺术综合学校艺术与技术实验室”(AT实验室)和韩艺综AI研究所“KKAI实验室”联合主办，是韩艺综探讨尖端技术与艺术创作的国际活动“沉浸日”的扩展版。"
+                "x": "两家公司表示，目前仍在探索项目的创作方向和动画风格，但将直接取材于Yamamoto的漫画，并计划在制作的所有阶段使用AI工具。"
               },
               {
                 "t": "p",
-                "x": "参与者包括电影《光海，成为王的男人》(2012)导演秋昌民、《暴雪》导演洪义正、《海盗：下海的山贼》(2014)导演李锡勋、电视剧《背着善宰跑》(2024)导演金泰烨、演员Cha Seo-won等43位一线创作者。创作者们将在放映后与观众见面，畅谈作品。"
+                "x": "“而现在，时隔多年看到他们借助AI重生……我真的很兴奋！”Yamamoto在声明中说。"
               },
               {
                 "t": "p",
-                "x": "在主要电影节上取得佳绩的海外作品也将放映。包括在日本国际AI电影节获奖的《The Finding》和《TOKYO 雨》在内的5部作品受邀参展。"
-              },
-              {
-                "t": "p",
-                "x": "韩艺综学生与研究团队制作的4部作品也将与观众见面，包括Heo Min、Son Min-ho、Kim Han-in执导的《梦幻岛门票》、Oh Se-a执导的《EROS!》等。"
-              },
-              {
-                "t": "p",
-                "x": "AI技术及相关内容产业专家将围绕“AI改变的内容产业”主题交流观点。南加州大学(USC)娱乐科技中心主席Erik Weaver和KT Studio Genie代表Jung Keun-wook将出席。"
-              },
-              {
-                "t": "p",
-                "x": "《The Finding》导演Vincenzo Lo Re、北京电影学院智能影像工程学院副教授Shenshen Luo、USC电影艺术学院兼职教授Fred Greenstein等将以“AI时代的创造力”为题进行对谈。"
-              },
-              {
-                "t": "p",
-                "x": "3日在JCC艺术中心开幕的展览“重新开启的世界”由AI影像、游戏、模拟等内容构成，让观众参与和体验。展览持续至6日。"
-              },
-              {
-                "t": "p",
-                "x": "闭幕演出“寻人启事”将于5日在CGV大学路举行，是一场运用杖头木偶、国乐和色键(画面合成技术)等元素的观众参与型演出。"
-              },
-              {
-                "t": "p",
-                "x": "韩艺综AT实验室所长Lee Seung-mu表示：“此次‘KAIX 2026’是一个意义非凡的舞台，可以在同一场合看到代表韩国的43位创作者的实验性AI新作，以及全球主要教育和产业机构的洞见。”他还说：“活动将涵盖作品放映、展览和学术讨论，展现AI时代的创造力和内容产业的新未来。”"
+                "x": "Stars Collective近期作品包括《The Monkey》和Netflix的《The Rip》，正在打造一家专注于生成式AI的工作室。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Choo Chang-min y Hong Eui-jeong\npresentan cine con IA en KAIX",
-          "body": "Del 3 al 5, KAIX 2026 proyecta películas experimentales de IA de 43 creadores.",
-          "mini_headline": "KAIX estrena cine con IA",
+          "headline": "Ichi the Killer tendrá una\nadaptación con IA (AI-driven)",
+          "body": "Stars Collective y C-C Entertainment planean usar IA en cada etapa de la nueva adaptación de Ichi the Killer.",
+          "mini_headline": "Ichi the Killer pasa a animación con IA",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-                "cap": "Conferencia internacional de IA y XR 'KAIX 2026'"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+                "cap": "Una viñeta del manga original 'Ichi the Killer'. Hideo Yamamoto"
               },
               {
                 "t": "p",
-                "x": "(Seúl=Yonhap) Por Park Won-hee = La conferencia internacional Korea AI XR Conference (KAIX), que pone el foco en la industria de contenidos en la era de la inteligencia artificial (IA) y la realidad extendida (XR), se celebrará del 3 al 5 en los alrededores de CGV Daehangno, en Seúl."
+                "x": "Ichi the Killer, de Hideo Yamamoto, vuelve a la pantalla. Stars Collective, con sede en Los Ángeles, y la japonesa C-C Entertainment desarrollan una adaptación animada del manga que inspiró la película de yakuzas de 2001 de Takashi Miike, notoriamente sangrienta."
               },
               {
                 "t": "p",
-                "x": "La conferencia está coorganizada por el Art & Technology Lab (AT Lab) de la Universidad Nacional de Artes de Corea, un laboratorio de creación y producción que busca fusionar ciencia y arte, y por KKAI Lab, el instituto de investigación en IA de la universidad. Amplía Immersive Day, el evento internacional de la universidad sobre tecnología avanzada y creación artística."
+                "x": "Los socios afirman que por ahora exploran el enfoque creativo y el estilo de animación del proyecto, pero que se basarán directamente en el manga de Yamamoto y planean usar herramientas de IA en todas las etapas de la producción."
               },
               {
                 "t": "p",
-                "x": "Participan 43 creadores en activo, entre ellos el director Choo Chang-min, de \"Masquerade\" (2012); el director Hong Eui-jeong, de \"Heavy Snow\"; el director Lee Seok-hoon, de \"The Pirates\" (2014); el director Kim Tae-yeop, de la serie \"Lovely Runner\" (2024), y el actor Cha Seo-won. Tras las proyecciones, los creadores conversarán con el público sobre sus obras."
+                "x": "\"Y ahora, verlos renacer a través de la IA después de todos estos años… ¡estoy realmente emocionado!\", dijo Yamamoto en un comunicado."
               },
               {
                 "t": "p",
-                "x": "También se proyectarán obras extranjeras que han destacado en festivales importantes. Se invitaron 5 títulos, entre ellos \"The Finding\" y \"TOKYO 雨\", premiados en el Festival Internacional de Cine de IA de Japón."
-              },
-              {
-                "t": "p",
-                "x": "También llegarán al público 4 obras realizadas por estudiantes e investigadores de la universidad, como \"Ticket to Neverland\", de Heo Min, Son Min-ho y Kim Han-in, y \"EROS!\", de Oh Se-a."
-              },
-              {
-                "t": "p",
-                "x": "Expertos en tecnología de IA y en la industria de contenidos debatirán sobre el tema 'La industria de contenidos que transforma la IA'. Participarán Erik Weaver, presidente del Entertainment Technology Center de la Universidad del Sur de California (USC), y Jung Keun-wook, director ejecutivo de KT Studio Genie."
-              },
-              {
-                "t": "p",
-                "x": "Vincenzo Lo Re, director de \"The Finding\"; Shenshen Luo, profesor asociado de la Escuela de Ingeniería de Imagen Inteligente de la Academia de Cine de Pekín, y Fred Greenstein, profesor adjunto de la Escuela de Artes Cinematográficas de USC, conversarán sobre 'La creatividad en la era de la IA'."
-              },
-              {
-                "t": "p",
-                "x": "La exposición 'El mundo reabierto', que se inaugura el 3 en el JCC Art Center, reúne video con IA, juegos, simulaciones y otras piezas pensadas para que el público participe y experimente. Estará abierta hasta el 6."
-              },
-              {
-                "t": "p",
-                "x": "El espectáculo de clausura, 'Se busca a una persona', tendrá lugar el 5 en CGV Daehangno. Es una función participativa que emplea títeres de varilla, gugak (música tradicional coreana) y croma (técnica de composición de imagen)."
-              },
-              {
-                "t": "p",
-                "x": "Lee Seung-mu, director del AT Lab de la universidad, afirmó: \"Esta 'KAIX 2026' es un escenario significativo que reúne en un solo lugar nuevas obras experimentales de IA de 43 creadores representativos de Corea del Sur y la visión de las principales instituciones educativas e industriales del mundo\". Y añadió: \"Abarcando proyecciones, exposiciones y debate académico, presentará la creatividad en la era de la IA y un nuevo futuro para la industria de contenidos\"."
+                "x": "Stars Collective, cuyos créditos recientes incluyen The Monkey y The Rip de Netflix, está construyendo un estudio centrado en la IA generativa."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Choo Chang-min, Hong Eui-jeong\nshow AI films at KAIX",
-          "body": "KAIX 2026 screens experimental AI films by 43 creators from the 3rd to the 5th.",
-          "mini_headline": "KAIX shows AI films",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-                "cap": "International AI and XR conference 'KAIX 2026'"
-              },
-              {
-                "t": "p",
-                "x": "(Seoul=Yonhap News) Reporter Park Won-hee = The Korea AI XR Conference (KAIX), an international conference spotlighting the content industry in the age of artificial intelligence (AI) and extended reality (XR), will be held from the 3rd to the 5th around CGV Daehangno in Seoul."
-              },
-              {
-                "t": "p",
-                "x": "The conference is co-hosted by the Korea National University of Arts' Art & Technology Lab (AT Lab), a creation and production lab that aims to fuse science and art, and KKAI Lab, the university's AI research institute. It expands Immersive Day, the university's international event on advanced technology and artistic creation."
-              },
-              {
-                "t": "p",
-                "x": "Some 43 working creators took part, including director Choo Chang-min of \"Masquerade\" (2012), director Hong Eui-jeong of \"Heavy Snow,\" director Lee Seok-hoon of \"The Pirates\" (2014), director Kim Tae-yeop of the drama series \"Lovely Runner\" (2024) and actor Cha Seo-won. The creators will meet audiences after the screenings to talk about their work."
-              },
-              {
-                "t": "p",
-                "x": "Overseas works that have done well at major film festivals will also be screened. 5 titles were invited, including \"The Finding\" and \"TOKYO 雨,\" which won awards at the Japan International AI Film Festival."
-              },
-              {
-                "t": "p",
-                "x": "4 films made by the university's students and researchers will also meet audiences, including \"Ticket to Neverland\" by directors Heo Min, Son Min-ho and Kim Han-in, and \"EROS!\" by director Oh Se-a."
-              },
-              {
-                "t": "p",
-                "x": "Experts in AI technology and the related content industry will share views on the theme 'How AI Is Changing the Content Industry.' Participants include Erik Weaver, chair of the Entertainment Technology Center at the University of Southern California (USC), and Jung Keun-wook, CEO of KT Studio Genie."
-              },
-              {
-                "t": "p",
-                "x": "Vincenzo Lo Re, director of \"The Finding\"; Shenshen Luo, associate professor at the School of Intelligent Imaging Engineering at the Beijing Film Academy; and Fred Greenstein, adjunct professor at the USC School of Cinematic Arts, will hold a talk on 'Creativity in the Age of AI.'"
-              },
-              {
-                "t": "p",
-                "x": "The exhibition 'The World Reopened,' opening on the 3rd at the JCC Art Center, is made up of AI video, games, simulations and more, designed for audiences to take part and experience. The exhibition runs through the 6th."
-              },
-              {
-                "t": "p",
-                "x": "The closing performance, 'Looking for a Person,' takes place on the 5th at CGV Daehangno. It is an audience-participation performance using rod puppets, traditional Korean music (gugak) and chroma key (screen compositing technology)."
-              },
-              {
-                "t": "p",
-                "x": "Lee Seung-mu, head of the university's AT Lab, said, \"This 'KAIX 2026' is a meaningful stage where new experimental AI works by 43 creators representing South Korea and insights from leading educational and industry institutions around the world come together in one place,\" adding, \"Spanning screenings, exhibitions and academic discussion, it will present creativity in the AI era and a new future for the content industry.\""
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "チュ・チャンミンら監督\nKAIXでAI映画を公開",
-          "body": "KAIX 2026が3〜5日、創作者43人の実験的AI映画を上映する。",
-          "mini_headline": "KAIXでAI映画公開",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-                "cap": "国際AI・XRカンファレンス「KAIX 2026」"
-              },
-              {
-                "t": "p",
-                "x": "(ソウル=聯合ニュース)パク・ウォニ記者 = 人工知能(AI)と拡張現実(XR)の時代を迎え、コンテンツ産業に光を当てる国際カンファレンス「コリア AI XR カンファレンス」(KAIX)が、3〜5日にソウルのCGV大学路一帯で開催される。"
-              },
-              {
-                "t": "p",
-                "x": "同カンファレンスは、科学と芸術の融合を目指す創作・制作研究所「韓国芸術総合学校アーク・アンド・テクノロジーラボ」(ATラボ)と、同校のAI研究所「カイラボ」(KKAIラボ)が共同主催するもので、先端技術と芸術創作を扱ってきた同校の国際イベント「イマーシブ・デイ」を拡大した。"
-              },
-              {
-                "t": "p",
-                "x": "映画『王になった男』(2012)のチュ・チャンミン監督をはじめ、『暴雪』のホン・ウィジョン監督、『パイレーツ』(2014)のイ・ソクフン監督、ドラマ『ソンジェ背負って走れ』(2024)のキム・テヨプ監督、俳優チャ・ソウォンら現役クリエイター43人が参加した。クリエイターたちは上映後に観客と会い、作品について語り合う。"
-              },
-              {
-                "t": "p",
-                "x": "主要映画祭で実績を残した海外作品も上映する。日本国際AI映画祭で受賞した『ザ・ファインディング』(The Finding)や『東京雨』(TOKYO 雨)など5本が招待された。"
-              },
-              {
-                "t": "p",
-                "x": "同校の学生と研究陣が制作した4本も観客と出会う。ホ・ミン、ソン・ミンホ、キム・ハニン監督の『チケット・トゥ・ネバーランド』、オ・セア監督の『エロス!』(EROS!)などだ。"
-              },
-              {
-                "t": "p",
-                "x": "AI技術と関連コンテンツ産業の専門家は「AIが変えるコンテンツ産業」をテーマに意見を交わす。南カリフォルニア大学(USC)エンターテインメント・テクノロジー・センターのエリック・ウィーバー議長と、KTスタジオジーニのチョン・グヌク代表が参加する。"
-              },
-              {
-                "t": "p",
-                "x": "『ザ・ファインディング』のヴィンチェンツォ・ロ・レ監督、北京電影学院知能映像工学院のルオ・シェンシェン准教授、USC映画芸術学部のフレッド・グリーンスタイン兼任教授らは「AI時代の創造性」をテーマに対談する。"
-              },
-              {
-                "t": "p",
-                "x": "3日にJCCアートセンターで開幕する展示「再び開かれた世界」は、AI映像、ゲーム、シミュレーションなどで構成され、観客が参加し体験できるようにした。展示は6日までだ。"
-              },
-              {
-                "t": "p",
-                "x": "閉幕公演「人を探しています」は5日にCGV大学路で行われる。棒人形、国楽、クロマキー(画面合成技術)などを活用した観客参加型の公演だ。"
-              },
-              {
-                "t": "p",
-                "x": "イ・スンム韓国芸術総合学校ATラボ所長は「今回の『KAIX 2026』は、韓国を代表するクリエイター43人の実験的なAI新作と、世界の主要な教育・産業機関の知見に一度に出会える意義深い舞台だ」とし、「作品上映と展示、学術的な議論を網羅し、AI時代の創造性とコンテンツ産業の新たな未来を示す」と述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "秋昌民、洪义正等导演\n在KAIX发布AI电影",
-          "body": "KAIX 2026将于3日至5日放映43位创作者的实验性AI电影。",
-          "mini_headline": "KAIX发布AI电影",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-                "cap": "国际AI·XR大会“KAIX 2026”"
-              },
-              {
-                "t": "p",
-                "x": "(首尔=韩联社)记者Park Won-hee = 聚焦人工智能(AI)与扩展现实(XR)时代内容产业的国际会议“韩国AI XR大会”(KAIX)将于3日至5日在首尔CGV大学路一带举行。"
-              },
-              {
-                "t": "p",
-                "x": "本次大会由以科学与艺术融合为目标的创作与制作研究所“韩国艺术综合学校艺术与技术实验室”(AT实验室)和韩艺综AI研究所“KKAI实验室”联合主办，是韩艺综探讨尖端技术与艺术创作的国际活动“沉浸日”的扩展版。"
-              },
-              {
-                "t": "p",
-                "x": "参与者包括电影《光海，成为王的男人》(2012)导演秋昌民、《暴雪》导演洪义正、《海盗：下海的山贼》(2014)导演李锡勋、电视剧《背着善宰跑》(2024)导演金泰烨、演员Cha Seo-won等43位一线创作者。创作者们将在放映后与观众见面，畅谈作品。"
-              },
-              {
-                "t": "p",
-                "x": "在主要电影节上取得佳绩的海外作品也将放映。包括在日本国际AI电影节获奖的《The Finding》和《TOKYO 雨》在内的5部作品受邀参展。"
-              },
-              {
-                "t": "p",
-                "x": "韩艺综学生与研究团队制作的4部作品也将与观众见面，包括Heo Min、Son Min-ho、Kim Han-in执导的《梦幻岛门票》、Oh Se-a执导的《EROS!》等。"
-              },
-              {
-                "t": "p",
-                "x": "AI技术及相关内容产业专家将围绕“AI改变的内容产业”主题交流观点。南加州大学(USC)娱乐科技中心主席Erik Weaver和KT Studio Genie代表Jung Keun-wook将出席。"
-              },
-              {
-                "t": "p",
-                "x": "《The Finding》导演Vincenzo Lo Re、北京电影学院智能影像工程学院副教授Shenshen Luo、USC电影艺术学院兼职教授Fred Greenstein等将以“AI时代的创造力”为题进行对谈。"
-              },
-              {
-                "t": "p",
-                "x": "3日在JCC艺术中心开幕的展览“重新开启的世界”由AI影像、游戏、模拟等内容构成，让观众参与和体验。展览持续至6日。"
-              },
-              {
-                "t": "p",
-                "x": "闭幕演出“寻人启事”将于5日在CGV大学路举行，是一场运用杖头木偶、国乐和色键(画面合成技术)等元素的观众参与型演出。"
-              },
-              {
-                "t": "p",
-                "x": "韩艺综AT实验室所长Lee Seung-mu表示：“此次‘KAIX 2026’是一个意义非凡的舞台，可以在同一场合看到代表韩国的43位创作者的实验性AI新作，以及全球主要教育和产业机构的洞见。”他还说：“活动将涵盖作品放映、展览和学术讨论，展现AI时代的创造力和内容产业的新未来。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Choo Chang-min y Hong Eui-jeong\npresentan cine con IA en KAIX",
-          "body": "Del 3 al 5, KAIX 2026 proyecta películas experimentales de IA de 43 creadores.",
-          "mini_headline": "KAIX estrena cine con IA",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202148400005_01_i_P4.jpg",
-                "cap": "Conferencia internacional de IA y XR 'KAIX 2026'"
-              },
-              {
-                "t": "p",
-                "x": "(Seúl=Yonhap) Por Park Won-hee = La conferencia internacional Korea AI XR Conference (KAIX), que pone el foco en la industria de contenidos en la era de la inteligencia artificial (IA) y la realidad extendida (XR), se celebrará del 3 al 5 en los alrededores de CGV Daehangno, en Seúl."
-              },
-              {
-                "t": "p",
-                "x": "La conferencia está coorganizada por el Art & Technology Lab (AT Lab) de la Universidad Nacional de Artes de Corea, un laboratorio de creación y producción que busca fusionar ciencia y arte, y por KKAI Lab, el instituto de investigación en IA de la universidad. Amplía Immersive Day, el evento internacional de la universidad sobre tecnología avanzada y creación artística."
-              },
-              {
-                "t": "p",
-                "x": "Participan 43 creadores en activo, entre ellos el director Choo Chang-min, de \"Masquerade\" (2012); el director Hong Eui-jeong, de \"Heavy Snow\"; el director Lee Seok-hoon, de \"The Pirates\" (2014); el director Kim Tae-yeop, de la serie \"Lovely Runner\" (2024), y el actor Cha Seo-won. Tras las proyecciones, los creadores conversarán con el público sobre sus obras."
-              },
-              {
-                "t": "p",
-                "x": "También se proyectarán obras extranjeras que han destacado en festivales importantes. Se invitaron 5 títulos, entre ellos \"The Finding\" y \"TOKYO 雨\", premiados en el Festival Internacional de Cine de IA de Japón."
-              },
-              {
-                "t": "p",
-                "x": "También llegarán al público 4 obras realizadas por estudiantes e investigadores de la universidad, como \"Ticket to Neverland\", de Heo Min, Son Min-ho y Kim Han-in, y \"EROS!\", de Oh Se-a."
-              },
-              {
-                "t": "p",
-                "x": "Expertos en tecnología de IA y en la industria de contenidos debatirán sobre el tema 'La industria de contenidos que transforma la IA'. Participarán Erik Weaver, presidente del Entertainment Technology Center de la Universidad del Sur de California (USC), y Jung Keun-wook, director ejecutivo de KT Studio Genie."
-              },
-              {
-                "t": "p",
-                "x": "Vincenzo Lo Re, director de \"The Finding\"; Shenshen Luo, profesor asociado de la Escuela de Ingeniería de Imagen Inteligente de la Academia de Cine de Pekín, y Fred Greenstein, profesor adjunto de la Escuela de Artes Cinematográficas de USC, conversarán sobre 'La creatividad en la era de la IA'."
-              },
-              {
-                "t": "p",
-                "x": "La exposición 'El mundo reabierto', que se inaugura el 3 en el JCC Art Center, reúne video con IA, juegos, simulaciones y otras piezas pensadas para que el público participe y experimente. Estará abierta hasta el 6."
-              },
-              {
-                "t": "p",
-                "x": "El espectáculo de clausura, 'Se busca a una persona', tendrá lugar el 5 en CGV Daehangno. Es una función participativa que emplea títeres de varilla, gugak (música tradicional coreana) y croma (técnica de composición de imagen)."
-              },
-              {
-                "t": "p",
-                "x": "Lee Seung-mu, director del AT Lab de la universidad, afirmó: \"Esta 'KAIX 2026' es un escenario significativo que reúne en un solo lugar nuevas obras experimentales de IA de 43 creadores representativos de Corea del Sur y la visión de las principales instituciones educativas e industriales del mundo\". Y añadió: \"Abarcando proyecciones, exposiciones y debate académico, presentará la creatividad en la era de la IA y un nuevo futuro para la industria de contenidos\"."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "bytedance-seed-tts-3",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "ByteDance TTS는\n100+ 언어에 한 목소리",
-      "body": "Seed TTS 3.0은 언어를 바꿔도 목소리를 지키고, 몇 초 녹음으로 복제한다.",
-      "mini_headline": "Seed TTS 3.0, 1,000+ 음성 추가",
-      "tool": "Movies",
-      "source": "TechNode",
-      "url": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
-      "accent": "#7928ca",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "ByteDance가 음성 합성(text-to-speech) 모델 Seed TTS 3.0을 내놓았다. 음성은 1,000개가 넘고, 100개 이상의 언어와 17개 중국어 방언을 지원한다. 개발자는 Volcano Engine에서 이 모델을 쓸 수 있고, 콘텐츠 제작(content-creation) 서비스에도 붙고 있다."
-          },
-          {
-            "t": "img",
-            "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-            "cap": "감정, 비언어적 소리, 음색을 제어하는 Seed TTS 3.0 태그 (Volcano Engine, ITHome 경유)"
-          },
-          {
-            "t": "p",
-            "x": "이번 업데이트로 감정, 비언어적 소리, 음색을 제어하는 태그가 80개 넘게 늘었다. 제작자는 고정된 톤 하나로 음성을 뽑는 대신 텍스트 안에 지시를 넣어 전달 방식을 다듬으면 된다. 화자 목소리를 유지한 채 언어를 바꾸는 기능도 있어, 영상의 여러 현지화 버전에 같은 목소리를 쓸 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Seed TTS 3.0은 몇 초 분량의 녹음만으로 목소리를 복제하고, 배경 소음을 줄이고 전달력을 높이는 처리도 거친다. 오디오북, 브랜드 캐릭터, 디지털 진행자 같은 용도에 맞춰 더 많이 학습시킨 맞춤형 음성도 ByteDance가 따로 제공한다. Jimeng, Jianying, LibTV, TapNow가 이 모델을 지원한다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "ByteDance Seed TTS 3.0 keeps\none voice across 100+ languages",
-          "body": "Seed TTS 3.0 keeps a speaker's own voice across languages for localized video and clones voices from seconds of audio.",
-          "mini_headline": "Seed TTS 3.0\nadds 1,000+ voices",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "ByteDance has released Seed TTS 3.0, a text-to-speech model offering more than 1,000 voices and support for over 100 languages and 17 Chinese dialects. The model is available to developers through Volcano Engine and is being integrated into content-creation services."
-              },
-              {
-                "t": "img",
-                "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-                "cap": "Seed TTS 3.0 control tags for emotion, nonverbal sounds and vocal characteristics (Volcano Engine, via ITHome)"
-              },
-              {
-                "t": "p",
-                "x": "The update adds more than 80 tags for controlling emotion, nonverbal sounds and vocal characteristics. Creators can insert instructions directly into text to shape delivery, rather than generating speech with a single fixed tone. The model also supports switching languages while retaining a speaker’s voice, allowing the same voice identity to be used across localized versions of a video."
-              },
-              {
-                "t": "p",
-                "x": "Seed TTS 3.0 offers voice cloning from a few seconds of recorded audio, with processing intended to reduce background noise and improve delivery. ByteDance is also offering more extensively trained custom voices for uses such as audiobooks, branded characters and digital presenters. Supported services include Jimeng, Jianying, LibTV and TapNow."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "ByteDance Seed TTS 3.0 mantiene\nuna voz en más de 100 idiomas",
-          "body": "Seed TTS 3.0 conserva la voz del hablante entre idiomas para videos localizados y clona voces con segundos de audio.",
-          "mini_headline": "Seed TTS 3.0\nsuma más de 1,000 voces",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "ByteDance lanzó Seed TTS 3.0, un modelo de texto a voz (text-to-speech) que ofrece más de 1,000 voces y admite más de 100 idiomas y 17 dialectos chinos. Los desarrolladores pueden acceder al modelo a través de Volcano Engine, y se está integrando en servicios de creación de contenido."
-              },
-              {
-                "t": "img",
-                "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-                "cap": "Etiquetas de Seed TTS 3.0 para controlar emoción, sonidos no verbales y rasgos vocales (Volcano Engine, vía ITHome)"
-              },
-              {
-                "t": "p",
-                "x": "La actualización añade más de 80 etiquetas para controlar la emoción, los sonidos no verbales y los rasgos vocales. Los creadores pueden insertar instrucciones directamente en el texto para moldear la interpretación, en lugar de generar voz con un único tono fijo. El modelo también permite cambiar de idioma sin perder la voz del hablante, de modo que la misma identidad vocal puede usarse en las versiones localizadas de un video."
-              },
-              {
-                "t": "p",
-                "x": "Seed TTS 3.0 clona voces a partir de unos segundos de audio grabado, con un procesamiento pensado para reducir el ruido de fondo y mejorar la interpretación. ByteDance también ofrece voces personalizadas con un entrenamiento más amplio para usos como audiolibros, personajes de marca y presentadores digitales. Entre los servicios compatibles están Jimeng, Jianying, LibTV y TapNow."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "ByteDance TTS는\n100+ 언어에 한 목소리",
-          "body": "Seed TTS 3.0은 언어를 바꿔도 목소리를 지키고, 몇 초 녹음으로 복제한다.",
-          "mini_headline": "Seed TTS 3.0, 1,000+ 음성 추가",
+          "headline": "이치 더 킬러,\nAI-driven 애니화",
+          "body": "두 제작사는 새 이치 더 킬러 애니 제작의 모든 단계에 AI 도구를 쓸 계획이다.",
+          "mini_headline": "이치 더 킬러, AI 애니메이션으로",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ByteDance가 음성 합성(text-to-speech) 모델 Seed TTS 3.0을 내놓았다. 음성은 1,000개가 넘고, 100개 이상의 언어와 17개 중국어 방언을 지원한다. 개발자는 Volcano Engine에서 이 모델을 쓸 수 있고, 콘텐츠 제작(content-creation) 서비스에도 붙고 있다."
-              },
-              {
                 "t": "img",
-                "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-                "cap": "감정, 비언어적 소리, 음색을 제어하는 Seed TTS 3.0 태그 (Volcano Engine, ITHome 경유)"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+                "cap": "원작 만화 '이치 더 킬러(Ichi the Killer)'의 한 장면. Hideo Yamamoto"
               },
               {
                 "t": "p",
-                "x": "이번 업데이트로 감정, 비언어적 소리, 음색을 제어하는 태그가 80개 넘게 늘었다. 제작자는 고정된 톤 하나로 음성을 뽑는 대신 텍스트 안에 지시를 넣어 전달 방식을 다듬으면 된다. 화자 목소리를 유지한 채 언어를 바꾸는 기능도 있어, 영상의 여러 현지화 버전에 같은 목소리를 쓸 수 있다."
+                "x": "Hideo Yamamoto의 '이치 더 킬러(Ichi the Killer)'가 다시 스크린으로 돌아온다. 로스앤젤레스에 기반을 둔 Stars Collective와 일본의 C-C Entertainment는 미이케 다카시(Takashi Miike) 감독의 잔혹하기로 악명 높은 2001년 야쿠자 영화의 원작이 된 이 만화를 애니메이션으로 각색하고 있다."
               },
               {
                 "t": "p",
-                "x": "Seed TTS 3.0은 몇 초 분량의 녹음만으로 목소리를 복제하고, 배경 소음을 줄이고 전달력을 높이는 처리도 거친다. 오디오북, 브랜드 캐릭터, 디지털 진행자 같은 용도에 맞춰 더 많이 학습시킨 맞춤형 음성도 ByteDance가 따로 제공한다. Jimeng, Jianying, LibTV, TapNow가 이 모델을 지원한다."
+                "x": "두 회사는 현재 프로젝트의 창작 방향과 애니메이션 스타일을 모색하고 있지만, Yamamoto의 만화를 직접 바탕으로 삼고 제작 전 단계에 AI 도구를 쓸 계획이라고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "\"그리고 이제 그 오랜 세월이 지나 AI를 통해 다시 태어나는 모습을 보니… 정말 설렌다!\" Yamamoto는 성명에서 이렇게 말했다."
+              },
+              {
+                "t": "p",
+                "x": "최근작으로 The Monkey와 Netflix의 The Rip을 둔 Stars Collective는 생성형 AI 중심 스튜디오를 구축하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ByteDanceのTTS、\n100+言語で同じ声を保つ",
-          "body": "Seed TTS 3.0は言語をまたいで話者の声を保ち、数秒の音声から声を複製する。",
-          "mini_headline": "Seed TTS 3.0、1,000+ の音声を追加",
+          "headline": "『殺し屋1』が\nAI-drivenでアニメ化",
+          "body": "両社は『殺し屋1』の新たなアニメ化で、制作の全段階にAIツールを使う計画だ。",
+          "mini_headline": "『殺し屋1』がAIアニメに",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ByteDanceは音声合成（text-to-speech）モデル「Seed TTS 3.0」を公開した。1,000を超える音声を備え、100以上の言語と17の中国語方言に対応する。開発者はVolcano Engineを通じて利用でき、コンテンツ制作（content-creation）サービスへの組み込みも進んでいる。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-                "cap": "感情、非言語音、声質を制御するSeed TTS 3.0のタグ（Volcano Engine、ITHome経由）"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+                "cap": "原作漫画『殺し屋1(Ichi the Killer)』の一コマ。Hideo Yamamoto"
               },
               {
                 "t": "p",
-                "x": "今回の更新では、感情、非言語音、声質を制御するタグが80以上追加された。制作者は一つの固定されたトーンで音声を生成するのではなく、テキストに指示を直接書き込んで話し方を調整できる。話者の声を保ったまま言語を切り替える機能もあり、動画の各ローカライズ版で同じ声のアイデンティティを使える。"
+                "x": "Hideo Yamamotoの『殺し屋1(Ichi the Killer)』が再び映像化される。ロサンゼルスを拠点とするStars Collectiveと日本のC-C Entertainmentが、三池崇史(Takashi Miike)監督による悪名高い血みどろの2001年のヤクザ映画の原作となったこの漫画のアニメ化を進めている。"
               },
               {
                 "t": "p",
-                "x": "Seed TTS 3.0は数秒の録音から声を複製でき、背景ノイズを抑えて話し方を改善する処理を施す。ByteDanceはオーディオブック、ブランドキャラクター、デジタルプレゼンターなどの用途に向け、より多く学習させたカスタム音声も提供する。対応サービスはJimeng、Jianying、LibTV、TapNowである。"
+                "x": "両社は現在、作品のクリエイティブな方向性とアニメーションのスタイルを検討中だが、Yamamotoの漫画を直接の下敷きとし、制作の全段階でAIツールを使う計画だという。"
+              },
+              {
+                "t": "p",
+                "x": "「そして今、長い年月を経てAIによって彼らが生まれ変わるのを見て…本当にワクワクしている!」とYamamotoは声明で述べた。"
+              },
+              {
+                "t": "p",
+                "x": "最近の作品に『The Monkey』やNetflixの『The Rip』があるStars Collectiveは、生成AIに特化したスタジオを構築している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ByteDance TTS\n100+ 种语言保持同一音色",
-          "body": "Seed TTS 3.0可在多语言间保留说话人原声，并能凭几秒音频克隆声音。",
-          "mini_headline": "Seed TTS 3.0 新增 1,000+ 种音色",
+          "headline": "《杀手阿一》将由\nAI-driven动画改编",
+          "body": "两家公司计划在《杀手阿一》新动画改编的每个制作阶段使用AI工具。",
+          "mini_headline": "《杀手阿一》改编为AI动画",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ByteDance发布了语音合成（text-to-speech）模型Seed TTS 3.0，提供超过1,000 种音色，支持100 多种语言和17 种中国方言。开发者可通过Volcano Engine使用该模型，它也正被整合进内容创作（content-creation）服务。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-                "cap": "Seed TTS 3.0用于控制情绪、非语言声音和嗓音特征的标签（Volcano Engine，来源ITHome）"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+                "cap": "原作漫画《杀手阿一》（Ichi the Killer）中的一格画面。Hideo Yamamoto"
               },
               {
                 "t": "p",
-                "x": "此次更新新增了80 多个用于控制情绪、非语言声音和嗓音特征的标签。创作者可以直接在文本中插入指令来调整表达方式，而不是以单一固定语调生成语音。该模型还支持在保留说话人声音的同时切换语言，让同一声音身份可用于视频的各个本地化版本。"
+                "x": "Hideo Yamamoto的《杀手阿一》（Ichi the Killer）将重返银幕。总部位于洛杉矶的Stars Collective与日本的C-C Entertainment正在开发这部漫画的动画改编版本，该漫画曾催生三池崇史（Takashi Miike）2001年那部以血腥著称的黑帮电影。"
               },
               {
                 "t": "p",
-                "x": "Seed TTS 3.0可凭几秒录音克隆声音，并通过处理减少背景噪音、改善表达。ByteDance还为有声书、品牌角色和数字主持人等用途提供经过更充分训练的定制音色。支持的服务包括Jimeng、Jianying、LibTV和TapNow。"
+                "x": "两家公司表示，目前仍在探索项目的创作方向和动画风格，但将直接取材于Yamamoto的漫画，并计划在制作的所有阶段使用AI工具。"
+              },
+              {
+                "t": "p",
+                "x": "“而现在，时隔多年看到他们借助AI重生……我真的很兴奋！”Yamamoto在声明中说。"
+              },
+              {
+                "t": "p",
+                "x": "Stars Collective近期作品包括《The Monkey》和Netflix的《The Rip》，正在打造一家专注于生成式AI的工作室。"
               }
             ]
           }
-        }
-      },
-      "_i18n_passed": {
+        },
         "es": {
-          "headline": "ByteDance Seed TTS 3.0 mantiene\nuna voz en más de 100 idiomas",
-          "body": "Seed TTS 3.0 conserva la voz del hablante entre idiomas para videos localizados y clona voces con segundos de audio.",
-          "mini_headline": "Seed TTS 3.0\nsuma más de 1,000 voces",
+          "headline": "Ichi the Killer tendrá una\nadaptación con IA (AI-driven)",
+          "body": "Stars Collective y C-C Entertainment planean usar IA en cada etapa de la nueva adaptación de Ichi the Killer.",
+          "mini_headline": "Ichi the Killer pasa a animación con IA",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ByteDance lanzó Seed TTS 3.0, un modelo de texto a voz (text-to-speech) que ofrece más de 1,000 voces y admite más de 100 idiomas y 17 dialectos chinos. Los desarrolladores pueden acceder al modelo a través de Volcano Engine, y se está integrando en servicios de creación de contenido."
-              },
-              {
                 "t": "img",
-                "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-                "cap": "Etiquetas de Seed TTS 3.0 para controlar emoción, sonidos no verbales y rasgos vocales (Volcano Engine, vía ITHome)"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
+                "cap": "Una viñeta del manga original 'Ichi the Killer'. Hideo Yamamoto"
               },
               {
                 "t": "p",
-                "x": "La actualización añade más de 80 etiquetas para controlar la emoción, los sonidos no verbales y los rasgos vocales. Los creadores pueden insertar instrucciones directamente en el texto para moldear la interpretación, en lugar de generar voz con un único tono fijo. El modelo también permite cambiar de idioma sin perder la voz del hablante, de modo que la misma identidad vocal puede usarse en las versiones localizadas de un video."
+                "x": "Ichi the Killer, de Hideo Yamamoto, vuelve a la pantalla. Stars Collective, con sede en Los Ángeles, y la japonesa C-C Entertainment desarrollan una adaptación animada del manga que inspiró la película de yakuzas de 2001 de Takashi Miike, notoriamente sangrienta."
               },
               {
                 "t": "p",
-                "x": "Seed TTS 3.0 clona voces a partir de unos segundos de audio grabado, con un procesamiento pensado para reducir el ruido de fondo y mejorar la interpretación. ByteDance también ofrece voces personalizadas con un entrenamiento más amplio para usos como audiolibros, personajes de marca y presentadores digitales. Entre los servicios compatibles están Jimeng, Jianying, LibTV y TapNow."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "ByteDance TTS는\n100+ 언어에 한 목소리",
-          "body": "Seed TTS 3.0은 다국어에서 목소리를 지키고 몇 초 음성으로 복제한다.",
-          "mini_headline": "Seed TTS 3.0, 1,000+ 음성 추가",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "ByteDance가 음성 합성(text-to-speech) 모델 Seed TTS 3.0을 내놓았다. 1,000개가 넘는 음성을 제공하고 100개 이상의 언어와 17개 중국어 방언을 지원한다. 개발자는 Volcano Engine을 통해 이 모델을 쓸 수 있으며, 콘텐츠 제작(content-creation) 서비스에도 통합되고 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-                "cap": "감정, 비언어적 소리, 음색을 제어하는 Seed TTS 3.0 태그 (Volcano Engine, ITHome 경유)"
+                "x": "Los socios afirman que por ahora exploran el enfoque creativo y el estilo de animación del proyecto, pero que se basarán directamente en el manga de Yamamoto y planean usar herramientas de IA en todas las etapas de la producción."
               },
               {
                 "t": "p",
-                "x": "이번 업데이트는 감정, 비언어적 소리, 음색을 제어하는 태그를 80개 넘게 더했다. 제작자는 하나의 고정된 톤으로 음성을 만드는 대신 텍스트 안에 지시를 직접 넣어 전달 방식을 다듬을 수 있다. 화자의 목소리를 유지한 채 언어를 바꾸는 기능도 지원해, 영상의 여러 현지화 버전에서 같은 목소리 정체성을 쓸 수 있다."
+                "x": "\"Y ahora, verlos renacer a través de la IA después de todos estos años… ¡estoy realmente emocionado!\", dijo Yamamoto en un comunicado."
               },
               {
                 "t": "p",
-                "x": "Seed TTS 3.0은 몇 초 분량의 녹음만으로 목소리를 복제하며, 배경 소음을 줄이고 전달력을 높이는 처리 과정을 거친다. ByteDance는 오디오북, 브랜드 캐릭터, 디지털 진행자 같은 용도를 위해 더 많이 학습한 맞춤형 음성도 제공한다. 지원 서비스로는 Jimeng, Jianying, LibTV, TapNow가 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ByteDanceのTTS、\n100+言語で同じ声を保つ",
-          "body": "Seed TTS 3.0は言語をまたいで話者の声を保ち、数秒の音声から声を複製する。",
-          "mini_headline": "Seed TTS 3.0、1,000+ の音声を追加",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "ByteDanceは音声合成（text-to-speech）モデル「Seed TTS 3.0」を公開した。1,000を超える音声を備え、100以上の言語と17の中国語方言に対応する。開発者はVolcano Engineを通じて利用でき、コンテンツ制作（content-creation）サービスへの組み込みも進んでいる。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-                "cap": "感情、非言語音、声質を制御するSeed TTS 3.0のタグ（Volcano Engine、ITHome経由）"
-              },
-              {
-                "t": "p",
-                "x": "今回の更新では、感情、非言語音、声質を制御するタグが80以上追加された。制作者は一つの固定されたトーンで音声を生成するのではなく、テキストに指示を直接書き込んで話し方を調整できる。話者の声を保ったまま言語を切り替える機能もあり、動画の各ローカライズ版で同じ声のアイデンティティを使える。"
-              },
-              {
-                "t": "p",
-                "x": "Seed TTS 3.0は数秒の録音から声を複製でき、背景ノイズを抑えて話し方を改善する処理を施す。ByteDanceはオーディオブック、ブランドキャラクター、デジタルプレゼンターなどの用途に向け、より多く学習させたカスタム音声も提供する。対応サービスはJimeng、Jianying、LibTV、TapNowである。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "ByteDance TTS\n100+ 种语言保持同一音色",
-          "body": "Seed TTS 3.0可在多语言间保留说话人原声，并能凭几秒音频克隆声音。",
-          "mini_headline": "Seed TTS 3.0 新增 1,000+ 种音色",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "ByteDance发布了语音合成（text-to-speech）模型Seed TTS 3.0，提供超过1,000 种音色，支持100 多种语言和17 种中国方言。开发者可通过Volcano Engine使用该模型，它也正被整合进内容创作（content-creation）服务。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.ithome.com/newsuploadfiles/2026/12/a276537f-869d-4003-8b6f-a16fcf0d2415.png",
-                "cap": "Seed TTS 3.0用于控制情绪、非语言声音和嗓音特征的标签（Volcano Engine，来源ITHome）"
-              },
-              {
-                "t": "p",
-                "x": "此次更新新增了80 多个用于控制情绪、非语言声音和嗓音特征的标签。创作者可以直接在文本中插入指令来调整表达方式，而不是以单一固定语调生成语音。该模型还支持在保留说话人声音的同时切换语言，让同一声音身份可用于视频的各个本地化版本。"
-              },
-              {
-                "t": "p",
-                "x": "Seed TTS 3.0可凭几秒录音克隆声音，并通过处理减少背景噪音、改善表达。ByteDance还为有声书、品牌角色和数字主持人等用途提供经过更充分训练的定制音色。支持的服务包括Jimeng、Jianying、LibTV和TapNow。"
+                "x": "Stars Collective, cuyos créditos recientes incluyen The Monkey y The Rip de Netflix, está construyendo un estudio centrado en la IA generativa."
               }
             ]
           }
