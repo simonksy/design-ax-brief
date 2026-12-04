@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "music",
   "items": [
     {
       "tool": "Music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "title": "CD Baby relaunches distribution platform with AI-powered release checks",
-      "url": "https://www.musicweek.com/digital/read/cd-baby-relaunches-distribution-platform-with-ai-powered-release-checks",
-      "source": "Music Week",
-      "published_iso": "2026-12-03T14:30:00Z",
-      "og_image": "https://www.musicweek.com/cimages/08866a8d088582b7c8c16fe592fecf57.jpg",
-      "excerpt": "CD Baby has relaunched its distribution platform with AI checks built into the submission process that flag potential issues before a release reaches human review, plus a new analytics dashboard.",
-      "rationale": "New release that changes how indie artists ship music: AI pre-checks flag metadata/asset problems before human review."
+      "title": "How we're protecting and rewarding artists as AI changes music",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "source": "YouTube Official Blog",
+      "published_iso": "2026-12-04T21:40:00+00:00",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png",
+      "excerpt": "YouTube says it now detects AI-simulated singing voices and excludes fully AI-generated tracks from subscription payouts, laying out its new protections for human artists.",
+      "rationale": "Primary-source policy change from the biggest music platform: fully AI tracks lose Premium payouts and a vocal-deepfake detector ships; Variety's same-story coverage (#1) dropped in favour of the primary."
     },
     {
       "tool": "Music",
       "accent": "#0070f3",
       "motif": "sphere",
-      "title": "PRS joins Denmark's Koda in its legal battle against Suno's \"parasitic product\"",
-      "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
-      "source": "Complete Music Update",
-      "published_iso": "2026-12-03T15:58:45Z",
-      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png",
-      "excerpt": "UK collecting society PRS for Music has joined Danish counterpart Koda's copyright lawsuit against Suno, adding evidence of Suno-generated soundalikes of songs by A-ha, Coldplay, Oasis and Wham!",
-      "rationale": "Follow-up with a new filing-level action: the UK's PRS formally joins Koda's Suno suit and adds soundalike evidence."
+      "title": "DistroKid asks court to throw out UMG's 'AI slop' lawsuit, claiming Universal filed it to 'hobble' a rival",
+      "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+      "source": "Music Business Worldwide",
+      "published_iso": "2026-12-04T17:29:59+00:00",
+      "og_image": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg",
+      "excerpt": "DistroKid filed a motion to dismiss Universal Music Group's lawsuit accusing it of feeding streaming services AI-generated 'slop', arguing UMG brought the case to hobble a lower-cost rival distributor.",
+      "rationale": "Follow-up with a new court filing: DistroKid's motion to dismiss UMG's AI-slop suit (distinct from the 11-29 data-production card); Variety duplicate (#4) dropped."
     },
     {
       "tool": "Music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Could AI Save Small Music Venues From Bad Booking Decisions?",
-      "url": "https://www.hypebot.com/could-ai-save-small-music-venues-from-bad-booking-decisions/",
-      "source": "Hypebot",
-      "published_iso": "2026-12-02T17:32:00Z",
-      "og_image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg",
-      "excerpt": "UK music technology platform Gig Lab is developing AI-assisted booking tools to help grassroots venues reduce the financial risk of booking shows.",
-      "rationale": "Concrete AI tool aimed at a real pain point for grassroots venues (booking risk); new company and use case not covered before. Development-stage, so copy should not claim a shipped product."
+      "title": "AI 활용곡이 1위하는 시대…저작권법 개정 논의 토론회",
+      "url": "https://www.yna.co.kr/view/AKR20261204147800005",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-04T17:15:15+09:00",
+      "og_image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+      "excerpt": "AI를 활용한 노래가 음악 차트 1위를 하는 시대에 맞춰 AI 활용 저작물의 저작권 인정 기준과 저작권법 개정을 논의하는 토론회가 4일 국회에서 열렸다.",
+      "rationale": "New Korean legislative-track event: National Assembly forum on copyright standards for AI-assisted works after an AI-assisted song topped Korean charts; Newsis same-event piece (#9) dropped."
     },
     {
       "tool": "Music",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Algoriddim djay Pro's TrackSense takes the guesswork out of DJing",
-      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
-      "source": "The Verge",
-      "published_iso": "2026-12-02T15:40:16Z",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=0%2C8.1151832460733%2C100%2C83.769633507853&w=1200",
-      "excerpt": "djay Pro 6 adds TrackSense, on-device AI analysis that splits tracks into sections so DJs can anticipate mixes, rearrange songs live and trigger loops and jumps.",
-      "rationale": "Hands-on DJ tool: on-device AI section analysis for live rearranging and loop triggering; enrichment should confirm the release date of TrackSense."
+      "title": "Waves, 빈티지 아날로그 질감 재현한 이펙트 모듈 6종 'Rogue Modules' 출시...뉴럴 네트워크 모델링",
+      "url": "https://mixing.co.kr/44912",
+      "source": "월간 믹싱",
+      "published_iso": "2026-12-03T14:02:35+09:00",
+      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+      "excerpt": "Waves가 뉴럴 네트워크 모델링으로 빈티지 아날로그 장비의 질감을 재현한 이펙트 모듈 컬렉션 'Rogue Modules' 6종을 출시했다.",
+      "rationale": "Shipping producer tool: six neural-network-modelled analog effect modules from Waves, usable in a session tomorrow; distinct from the 11-10 ILLUGEN 2.5 release."
     },
     {
       "tool": "Music",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "Taylor Swift Weighs in on AI: 'I'll Do Whatever I Need to Protect My Music'",
-      "url": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
-      "source": "Billboard",
-      "published_iso": "2026-12-02T22:45:23Z",
-      "og_image": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024",
-      "excerpt": "In a Hollywood Reporter interview with Julia Roberts, Taylor Swift says the industry still needs guardrails and gatekeeping around AI music and deepfakes and that she will do whatever it takes to protect her music.",
-      "rationale": "First substantive AI-music stance from the industry's biggest artist, calling for guardrails on AI music and deepfakes."
+      "title": "Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments",
+      "url": "https://arxiv.org/abs/2612.01613",
+      "source": "arXiv",
+      "published_iso": "2026-12-01T11:50:41Z",
+      "og_image": null,
+      "excerpt": "Mureka-Synth is a 1B-parameter Diffusion Transformer that unifies score-driven singing-voice and solo-instrument synthesis with zero-shot timbre cloning from short references.",
+      "rationale": "Research from a commercial AI-music developer: one 1B DiT model for score-driven singing and instrument synthesis with zero-shot timbre cloning; adds a research card to an otherwise industry/tool mix."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.musicweek.com/digital/read/cd-baby-relaunches-distribution-platform-with-ai-powered-release-checks": {
+      "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/": {
         "verdict": "new",
-        "nearest": "https://www.musicweek.com/digital/read/musixmatch-launches-enhanced-musixmatch-pro-for-artists-platform/095588",
+        "nearest": "https://www.neowin.net/news/more-youtube-creators-can-now-use-ai-to-replace-copyrighted-songs/",
         "new_action": ""
       },
-      "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/": {
+      "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/": {
         "verdict": "follow-up",
-        "nearest": "https://completemusicupdate.com/judge-declines-to-dismiss-suno-publicity-rights-case-as-sixteen-more-musicians-join-the-legal-battle/",
-        "new_action": "PRS for Music formally joins Koda's copyright lawsuit against Suno, adding soundalike evidence (A-ha, Coldplay, Oasis, Wham!)"
+        "nearest": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
+        "new_action": "DistroKid filed a motion to dismiss UMG's AI-slop lawsuit (new court filing)"
       },
-      "https://www.hypebot.com/could-ai-save-small-music-venues-from-bad-booking-decisions/": {
+      "https://www.yna.co.kr/view/AKR20261204147800005": {
         "verdict": "new",
-        "nearest": "https://www.hypebot.com/hive-launches-ai-assistants-to-help-venues-and-promoters-sell-more-tickets/",
+        "nearest": "https://www.yna.co.kr/view/AKR20261130119051005",
         "new_action": ""
       },
-      "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai": {
+      "https://mixing.co.kr/44912": {
         "verdict": "new",
-        "nearest": "https://www.wired.com/story/ai-djs-completely-kill-my-groove/",
+        "nearest": "https://sonicstate.com/news/2026/11/09/waves-releases-illugen-25-/",
         "new_action": ""
       },
-      "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/": {
+      "https://arxiv.org/abs/2612.01613": {
         "verdict": "new",
-        "nearest": "https://americansongwriter.com/travis-tritt-slams-obviously-fake-ai-video-that-appeared-to-show-him-criticizing-taylor-swift-at-the-cmas/",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Pool 14, no URL repeats. Dropped as duplicates: #5 Instagram unlabeled-AI recommendation ban (orchestrator: same story design carded 12-03; neither music nor movies may pick); #9 Hypebot 'TIDAL Figured Out AI Was the Problem' (analysis of the Tidal AI ban already carded 11-25 via Rolling Stone, no new action). PRS/Koda kept as follow-up (new party joining the suit). Swift interview tagged related to 11-23 Tritt deepfake card: different event (her own interview), kept as new. REPLACEMENT pass: #4 Influur Pulse 2.0 (MBW) removed after fact-check: paid advertorial (cpc-tagged demo link) and stale (Pulse 2.0 launched Nov 11). Replaced by #8 Hypebot Gig Lab AI venue booking: different company/use case from the 11-22 Hive venue ticketing card (Hive = ticket-sales assistants for promoters; Gig Lab = booking-risk tool for grassroots venues), so new. Gig Lab chosen on merit over remaining pool: #7 Billboard year-end list (roundup), #13 국악 conference (event notice), #10 YouTube Recap (not music), #12 Music Ally WEF jobs read (report commentary, music angle inferred), #11 WIRED fan-backlash commentary, #14 Lil Wayne fake video (single viral hoax). Outlets now Music Week, CMU, Hypebot, The Verge, Billboard (5 distinct, max 1 each)."
+    "note": "Pool 17, no URL repeats against history_digest. Dropped: #7 Instagram unlabeled-AI recommendation ban (orchestrator: design carded 12-03; music may not pick). #6 Music Ally AI Song Contest piece (commentary on the contest already carded 12-01 via escxtra, no new action). #15 Hypebot Tidal analysis (commentary on the 11-25 Tidal ban). #14 DMN UMG reply on Nvidia subpoena (follows 11-12 quash motion; opposition brief in a discovery fight, low). Same-story pairs, kept one each: #1 Variety vs #2 YouTube blog (kept primary #2); #3 MBW vs #4 Variety DistroKid (kept #3); #8 Yonhap vs #9 Newsis forum (kept #8). #5 Influur Pulse 2.0 excluded: yesterday's fact-check found it a paid advertorial and stale (Pulse 2.0 launched Nov 11). Not chosen on merit: #10 NAM evergreen explainer, #11/#13 arXiv (one research card is enough), #16 Hypebot Google Favorites guide (AI only partially central). Cross-section: no grep tool available here; all picks except Waves postdate the 12-04 run, and none matches the orchestrator's cross-section list. Outlets: YouTube blog, MBW, Yonhap, Monthly Mixing, arXiv (5 distinct)."
   }
 }

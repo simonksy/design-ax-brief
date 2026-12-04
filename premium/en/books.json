@@ -12973,6 +12973,128 @@
           "x": "The contract is estimated, in millions of euros, at 20 excluding tax (HT) for lot 1 and 11 for lot 2. Bids are due on 11 December."
         }
       ]
+    },
+    "books/books-imart-manga-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The session “AI that works for editorial departments and publishers: proofreading, typesetting, translation, data management/use and more” was streamed at IMART2026, an international conference on manga and IP. The speakers were Ryohei Sekino of Mantra Inc., Hayato Yoshizumi of DADAN Inc. and Takuya Ogushi of Link-U Technologies Inc., with Takeshi Kikuchi of the MANGA Research Institute as moderator."
+        },
+        {
+          "t": "p",
+          "x": "Mantra's “Mantra Typesetting” has AI read the manuscript and suggest typesetting specifications, which editors can check and adjust in a browser. For translation, DADAN's “DEDEN” uses OCR and AI to produce a first draft that professional translators then revise, and it uses multiple AI agents for quality checks. On AI proofreading, the panel said, “Whether something is interesting just because it is correct Japanese is an entirely separate issue.”"
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Sekino recalled that in working with publishers, “who absorbs the variability in AI output” became an issue. Kikuchi used the catchphrase “dattebayo” from “NARUTO” as an example of how hard it is to convey nuance in another language."
+        },
+        {
+          "t": "p",
+          "x": "Yoshizumi said that, reflecting publishers' wish that “we don't want our works used to train AI,” the company does not additionally train AI models on past translation rules or revision histories, but stores them in the system as something like “reference books or textbooks” and refers to them. Sekino also said his company reviewed how it handles training following a joint statement in October 2025."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Kikuchi said that “in the end, AI is probably always just a tool,” and that works will not be interesting unless people who can make interesting things use it."
+        }
+      ]
+    },
+    "books/bookseller-entrylevel-ai-jobs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Entry-level publishing jobs are ‘fundamentally changing’ in the age of AI, with job titles, descriptions and responsibilities becoming more ‘specialised’ and ‘digital first’."
+        }
+      ]
+    },
+    "books/books-webnovel-livestream-proof": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
+          "cap": "Author Dalrogansudal (pen name) livestreams the process of writing a novel on YouTube on the 2nd. / YouTube capture"
+        },
+        {
+          "t": "p",
+          "x": "At 4 p.m. on the 2nd, Dalrogansudal (pen name), author of the web novel ‘The Genius Actor Hid the Twins,’ livestreamed the writing process on YouTube. After some readers suspected, based on the writing style, that the novel had been written by artificial intelligence (AI), the author showed the writing of the next episode directly. The author even worked words that viewers posted in the chat into the manuscript in real time, and the broadcast ran for about 4 hours. More than 260 viewers watched."
+        },
+        {
+          "t": "p",
+          "x": "The work began serialization on KakaoPage in September this year and reached No. 1 on the daily web novel chart. The controversy arose from criticism of translationese phrases such as ‘solve a problem’ and ‘tie hands,’ and of a so-called ‘metallic-tasting’ style."
+        },
+        {
+          "t": "img",
+          "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
+          "cap": "Livestream announcement / KakaoPage capture"
+        },
+        {
+          "t": "p",
+          "x": "With a flood of AI creations, an era of ‘proof of creation,’ in which creators must prove their own work, is beginning. Last year an American authors' guild introduced a ‘Human Authored’ certification, and in October last year Ridi pulled the web novel ‘Suspended Sentence,’ which faced growing suspicion of AI writing, from sale 3 weeks after publication."
+        },
+        {
+          "t": "p",
+          "x": "The problem is that there is still no objective standard for identifying text written by AI. In September, a novel that had made the 1st-round list for the Prix Goncourt was removed from contention over claims surrounding results from the AI detection tool ‘Pangram,’ but other detection tools gave mixed verdicts."
+        }
+      ]
+    },
+    "books/greenbook-ai-environment": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+        },
+        {
+          "t": "p",
+          "x": "As publishers continue adding AI to their workflows, the face a new sustainability challenge: how to measure the environmental costs of AI when much of the data needed to analyze it remains out of reach. That was one of the issues raised during a December 2 webinar hosted by the Green Book Alliance."
+        },
+        {
+          "t": "p",
+          "x": "Rachel Martin, who leads the sustainability committee of the International Publishers Association (IPA), said a coalition of media companies and publishers has started examining AI’s environmental impacts. Some estimates can be made based on the energy use of cloud services and data centers, but the industry lacks reliable information on the environmental costs of training AI models. “We’re a little bit beholden to the tech companies actually disclosing this,” Martin said."
+        },
+        {
+          "t": "p",
+          "x": "For academic publishers, STM has developed a digital carbon calculator. Martin cautioned that while AI may make some publishing tasks more efficient, those gains could lead to increased workloads that offset the savings."
+        },
+        {
+          "t": "p",
+          "x": "Antje Kristin Watermann, publishing officer at the United Nations, said member states are considering what should follow the 2030 agenda, possibly addressing emerging areas such as artificial intelligence and culture."
+        }
+      ]
+    },
+    "books/books-editis-illia-works": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "After more than eight years of investment in audiobooks, Editis is launching Illia Works. This new structure, separate from Lizzie, the group's audio publishing house, will offer books read by voices generated through speech synthesis. The initiative responds to an economic reality: many books remain absent from the audio market because their potential sales are not enough to cover the costs of a traditional production."
+        },
+        {
+          "t": "p",
+          "x": "The new house publishes its first titles on Thursday, December 3 and plans around twenty releases by the end of 2026, with a target of 200 titles in 2027, mainly non-fiction: history, essays on society, personal development and true crime."
+        },
+        {
+          "t": "p",
+          "x": "“Illia Works is an ambitious project, carried out with all the rigor that has built the reputation of our publishing houses and all the transparency this project calls for,” explains Liza Faja, director of audio at Editis. The productions will be made with the authors' agreement and will be checked by humans; listeners will be told when a virtual voice is used."
+        },
+        {
+          "t": "p",
+          "x": "Editis says it wants to complement, not replace, its range of audiobooks performed by actors, and announces a 40% increase in Lizzie releases in 2027, with more than 650 titles planned."
+        }
+      ]
     }
   }
 }

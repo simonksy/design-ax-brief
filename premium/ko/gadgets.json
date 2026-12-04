@@ -20302,6 +20302,117 @@
           "x": "형광펜을 칠하거나 밑줄을 긋거나 동그라미를 치면 Scribe가 주석을 반듯하게 펴 제자리에 맞추므로 PDFs도 깔끔하게 남는다. 오늘 업데이트에는 손글씨 스티키 노트와, PDFs 여백을 넓혀 메모할 자리를 늘리는 핀치 줌 제스처도 함께 들어간다."
         }
       ]
+    },
+    "gadgets/china-robot-emotion-offswitch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "중국이 휴머노이드 로봇의 감정을 버튼 하나로 끌 수 있게 하려 한다. 중국 공업정보화부(Ministry of Industry and Information Technology)는 12월 2일 가정 돌봄·육아·노인 돌봄용 휴머노이드 동반자 로봇에 적용할 윤리 지침을 새 강제 표준으로 제안했다."
+        },
+        {
+          "t": "p",
+          "x": "로봇은 전원이 켜진 순간부터 자신이 로봇임을 사람들에게 계속 알려야 한다. 모든 “친밀한 신체적 상호작용”에는 명시적 동의를 받아야 하고 정서적 의존을 유도하도록 설계해서도 안 된다. “원클릭 감정 모드 종료 기능”도 반드시 갖춰야 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+          "cap": "Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "데이터를 수집하기 전에는 동의를 받아야 한다. 얼굴·음성 인식 같은 생체 데이터는 암호화하고 저장 데이터는 주기적으로 지워야 하며, 폐기할 때는 영구 삭제해야 한다."
+        },
+        {
+          "t": "p",
+          "x": "중국은 올여름 초 아동용 AI 동반자를 금지했다. 2024년 Tencent 조사에서는 응답자의 98%가 AI 동반자를 써볼 의향이 있다고 답했다. Counterpoint Research에 따르면 세계 휴머노이드 시장의 90% 이상을 중국이 차지한다. 초안 의견은 12월 9일까지 받는다."
+        }
+      ]
+    },
+    "gadgets/meta-muse-smartphone-weigh": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Bloomberg의 Mark Gurman에 따르면 Meta는 이제 Muse AI 에이전트를 중심에 둔 “스마트폰 같은” 기기 가능성도 열어 두고 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+          "cap": "Meta의 Muse Charm"
+        },
+        {
+          "t": "p",
+          "x": "Meta는 이번 주 약 2인치 화면을 단 $299짜리 Muse Charm을 출시했다. 휴대폰처럼 화면이 달린 더 큰 직사각형 기기를 묻자 Meta CTO Andrew Bosworth는 “고려해 보겠다”고 답했다. 그는 Meta의 계획을 AI 에이전트를 중심으로 한 기기들의 “별자리”라고 부른다."
+        },
+        {
+          "t": "p",
+          "x": "Meta는 수년 동안 스마트워치 개발을 시작했다가 접기를 되풀이했다. Bosworth는 Muse가 생긴 지금 이 구상이 “완전히 말이 된다”고 했다. 단종된 Portal 역시 “Muse에 딱 맞을 것”이라고 덧붙였다."
+        },
+        {
+          "t": "p",
+          "x": "Bosworth는 Meta가 AI에서 타이밍을 잘못 잡았다고 인정했다. 다만 Muse의 방향이 정해지면서 만들어 놓고 내놓지 않은 제품들이 다시 일정에 올랐다. 그는 “2027: It's All About Muse”라는 제목의 직원용 메모를 준비 중이다."
+        }
+      ]
+    },
+    "gadgets/eth-apple-roam-robotdog-alps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+          "cap": "출처=유튜브(leggedrobotics)"
+        },
+        {
+          "t": "video",
+          "yt": "FG5OOvb7YL0"
+        },
+        {
+          "t": "p",
+          "x": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다."
+        },
+        {
+          "t": "p",
+          "x": "스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다. 기존 로봇이 지형의 높낮이와 형태를 중심으로 이동 가능 여부를 판단했다면, 로암은 AI를 이용해 주변 상황과 잠재적인 위험 요소까지 파악합니다."
+        },
+        {
+          "t": "p",
+          "x": "카메라로 촬영한 이미지에서 자갈길과 바위, 물 등을 구분하고 각각의 위험도를 지형 지도에 반영해 안전한 이동 경로와 발을 디딜 위치를 결정합니다. 이를 통해 마네킹을 사람으로 인식해 피해 가거나 공사 안내 표지판을 읽고 우회할 수 있습니다."
+        },
+        {
+          "t": "p",
+          "x": "실제 알프스산맥에서는 해발 3000m가 넘는 지점에서 출발해 고도차 1220m에 달하는 산길 10.1km를 이동했습니다. 공사 구간에서 두 차례 사람의 개입이 필요했으나 전체 임무 수행 시간의 96.7%를 자율적으로 이동했습니다. 연구진은 '로암'이 환경에 따른 추가 학습 없이 작동할 수 있는 만큼, 복잡하고 예측하기 어려운 실제 환경에서 로봇의 안전한 자율주행에 기여할 것으로 기대하고 있습니다."
+        }
+      ]
+    },
+    "gadgets/snap-specs-us-shipping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Snap은 $2,195짜리 Specs AR 스마트 글래스의 예약 물량을 오늘부터 출고하며, LA 팝업 스토어에서는 “한정 수량”을 바로 살 수 있다고 밝혔다. 컴퓨팅 플랫폼 전체를 안경 본체에 담아 컬러 디스플레이를 투사하고, 음성이나 핸드 트래킹으로 조작한다. 크기는 두 가지인데, 138그램, 52mm 모델이 먼저 나간다."
+        },
+        {
+          "t": "p",
+          "x": "12MP 카메라도 달렸다. 다만 Snap은 얼굴 인식을 쓰지 않고, 촬영이나 녹화 중에는 “프레임 중앙의 눈에 띄는 외부 LED가 켜진다”고 설명했다. 셀룰러 모델은 충전 케이스가 US의 Verizon, UK의 EE, 프랑스의 Orange 같은 통신사에 바로 연결된다."
+        },
+        {
+          "t": "p",
+          "x": "The Verge가 앞서 해 본 핸즈온에서는 51도 시야각이 조금 답답했다. 내장 브라우저로 YouTube를 보거나 NBA Hoops Lab AR 렌즈를 쓸 수 있다. 파트너로는 Spotify와 Tripadvisor가 있고, 새 Avengers 영화를 홍보하는 렌즈도 있다. Meta와 Google의 스마트 글래스처럼 Specs도 “Hey Specs” 같은 음성 명령으로 부르는 AI 비서를 갖췄지만, 핸즈온 때는 반응이 다소 굼떴다."
+        },
+        {
+          "t": "p",
+          "x": "Snap은 신규 주문 물량을 2027년 초부터 출고할 것으로 본다. Snap에 따르면 안경에는 듀얼 Snapdragon 프로세서와 카메라 여섯 대, 128GB 저장공간이 들어갔고, 혼합 사용 기준 최대 네 시간 쓸 수 있다."
+        }
+      ]
     }
   }
 }

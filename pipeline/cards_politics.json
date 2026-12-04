@@ -1,493 +1,143 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "politics",
   "cards": [
     {
-      "id": "politics-cisa-postquantum-statement",
+      "id": "politics-raw-story-openai-dmca",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "US 기관, 양자내성\n암호 조속 전환 촉구",
-      "body": "ONCD·NSA·CISA는 당장 AI 위협은 없다면서도 양자내성 전환을 주문했다.",
-      "mini_headline": "양자내성 암호 전환 촉구",
+      "headline": "언론사 OpenAI 상대\nDMCA 소송 되살아나",
+      "body": "항소법원은 ChatGPT 학습 때 저작권 관리 정보를 지운 것도 법적 피해로 봤다.",
+      "mini_headline": "OpenAI DMCA 소송 부활",
       "tool": "Politics",
-      "source": "CISA",
-      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
-      "accent": "#3b6bff",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "국가사이버국장실(Office of the National Cyber Director)과 국가안보국(National Security Agency), 사이버보안·인프라보안청(Cybersecurity and Infrastructure Security Agency)은 최근 초지능(Super Intelligence, SI)의 발전이 산업혁명 이후 가장 중대하고 빠른 기술 전환을 이끌고 있다고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "U.S. 기업들이 만든 최신 세대 SI 모델, 이른바 ‘프런티어(frontier)’ 모델은 수학에서 가장 복잡하고 그동안 풀리지 않던 난제 일부를 풀 수 있음을 보여 줬다. 통신을 비롯한 디지털 인프라를 지키는 ‘암호’ 체계도 그 영향을 직접 받는다."
-          },
-          {
-            "t": "p",
-            "x": "최근 미국 SI 기업들은 지금 쓰이는 일부 암호의 보안에 영향을 주는 발견을 공개했다. 이들 기업과 협의한 기관들은 최근의 SI 발전이 해당 암호에 당장 광범위한 위협이 되지는 않는다고 본다. 다만 산업계와 정부가 함께 디지털 인프라와 사이버보안 역량을 서둘러 끌어올려야 한다."
-          },
-          {
-            "t": "p",
-            "x": "트럼프(Trump) 대통령은 6월, 국가 차원의 양자내성 암호 대비를 앞당기려고 행정명령 14412호(“Securing the Nation Against Advanced Cryptographic Attacks”, 첨단 암호 공격으로부터 국가 보호)에 서명했다. 행정부는 이후 SI 개발사와 클라우드 사업자, 반도체 기업, 핵심 인프라 사업자를 한데 모아 작업에 더 속도를 붙였다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "US agencies urge fast shift\nto post-quantum encryption",
-          "body": "ONCD, NSA and CISA say AI advances pose no immediate threat to encryption but urge a faster post-quantum shift.",
-          "mini_headline": "Post-quantum migration urged",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency: Recent advancements in Super Intelligence (SI) are ushering in the most significant and rapid technological transformation since the Industrial Revolution."
-              },
-              {
-                "t": "p",
-                "x": "The latest generation of SI models—so-called “frontier” models—developed by U.S. companies has demonstrated the capability to solve some of the most complex and previously unsolved problems in mathematics, with real implications for the “cryptographic” systems that secure communications and other digital infrastructure."
-              },
-              {
-                "t": "p",
-                "x": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use. The agencies' current assessment, in consultation with these companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, industry and the government must work together to expeditiously upgrade digital infrastructure and cybersecurity capabilities."
-              },
-              {
-                "t": "p",
-                "x": "In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture; the Administration has since further accelerated this effort, bringing together SI developers, cloud providers, chipmakers and critical infrastructure providers."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "US 기관, 양자내성\n암호 조속 전환 촉구",
-          "body": "ONCD·NSA·CISA는 당장 AI 위협은 없다면서도 양자내성 전환을 주문했다.",
-          "mini_headline": "양자내성 암호 전환 촉구",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "국가사이버국장실(Office of the National Cyber Director)과 국가안보국(National Security Agency), 사이버보안·인프라보안청(Cybersecurity and Infrastructure Security Agency)은 최근 초지능(Super Intelligence, SI)의 발전이 산업혁명 이후 가장 중대하고 빠른 기술 전환을 이끌고 있다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "U.S. 기업들이 만든 최신 세대 SI 모델, 이른바 ‘프런티어(frontier)’ 모델은 수학에서 가장 복잡하고 그동안 풀리지 않던 난제 일부를 풀 수 있음을 보여 줬다. 통신을 비롯한 디지털 인프라를 지키는 ‘암호’ 체계도 그 영향을 직접 받는다."
-              },
-              {
-                "t": "p",
-                "x": "최근 미국 SI 기업들은 지금 쓰이는 일부 암호의 보안에 영향을 주는 발견을 공개했다. 이들 기업과 협의한 기관들은 최근의 SI 발전이 해당 암호에 당장 광범위한 위협이 되지는 않는다고 본다. 다만 산업계와 정부가 함께 디지털 인프라와 사이버보안 역량을 서둘러 끌어올려야 한다."
-              },
-              {
-                "t": "p",
-                "x": "트럼프(Trump) 대통령은 6월, 국가 차원의 양자내성 암호 대비를 앞당기려고 행정명령 14412호(“Securing the Nation Against Advanced Cryptographic Attacks”, 첨단 암호 공격으로부터 국가 보호)에 서명했다. 행정부는 이후 SI 개발사와 클라우드 사업자, 반도체 기업, 핵심 인프라 사업자를 한데 모아 작업에 더 속도를 붙였다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "US機関、耐量子暗号へ\n早期移行を促す",
-          "body": "ONCD・NSA・CISAは、AIの脅威は差し迫っていないとしつつ耐量子移行を促した。",
-          "mini_headline": "耐量子暗号への移行を要請",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "国家サイバー長官室（Office of the National Cyber Director）、国家安全保障局（National Security Agency）、サイバーセキュリティ・インフラストラクチャー安全保障庁（Cybersecurity and Infrastructure Security Agency）：超知能（Super Intelligence、SI）の近年の進歩は、産業革命以来もっとも重大かつ急速な技術的変革をもたらしつつある。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.企業が開発した最新世代のSIモデル、いわゆる「フロンティア（frontier）」モデルは、数学で最も複雑かつ未解決だった問題の一部を解く能力を示しており、通信やその他のデジタルインフラを守る「暗号」システムに現実的な影響を及ぼす。"
-              },
-              {
-                "t": "p",
-                "x": "最近、米国のSI企業は、現在使われている一部の暗号の安全性に影響する発見を公表した。各機関がこれらの企業と協議したうえでの現時点の評価は、最近のSIの進歩はその暗号にとって差し迫った広範な脅威ではない、というものだ。ただし産業界と政府は協力し、デジタルインフラとサイバーセキュリティ能力を迅速に高度化しなければならない。"
-              },
-              {
-                "t": "p",
-                "x": "トランプ（Trump）大統領は6月、耐量子暗号への備えに向けた国の移行を加速するため、大統領令14412号（“Securing the Nation Against Advanced Cryptographic Attacks”、高度な暗号攻撃から国家を守る）に署名した。政権はその後、SI開発企業、クラウド事業者、半導体メーカー、重要インフラ事業者を結集し、この取り組みをさらに加速させている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "US机构敦促加快\n转向后量子加密",
-          "body": "ONCD、NSA和CISA称AI进展对加密尚无紧迫威胁，但敦促加快后量子迁移。",
-          "mini_headline": "敦促后量子迁移",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "国家网络总监办公室（Office of the National Cyber Director）、国家安全局（National Security Agency）、网络安全和基础设施安全局（Cybersecurity and Infrastructure Security Agency）：超级智能（Super Intelligence，SI）的最新进展正在带来自工业革命以来最重大、最迅速的技术变革。"
-              },
-              {
-                "t": "p",
-                "x": "由U.S.企业开发的最新一代SI模型，即所谓“前沿”（frontier）模型，已展现出解决数学领域部分最复杂、此前悬而未决难题的能力，对保护通信及其他数字基础设施的“密码”系统具有现实影响。"
-              },
-              {
-                "t": "p",
-                "x": "近期，美国SI企业披露了影响当前所用部分密码安全性的发现。各机构在与这些企业磋商后作出的当前评估是：近期SI进展并未对该类密码构成即时且广泛的威胁。不过，产业界与政府必须携手，迅速升级数字基础设施和网络安全能力。"
-              },
-              {
-                "t": "p",
-                "x": "6月，特朗普（Trump）总统签署第14412号行政令（“Securing the Nation Against Advanced Cryptographic Attacks”，《保护国家免受高级密码攻击》），以加快国家向后量子密码就绪状态的转型；此后政府进一步加速这项工作，召集SI开发商、云服务商、芯片制造商和关键基础设施提供商共同参与。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Agencias US piden acelerar\nel paso al cifrado poscuántico",
-          "body": "ONCD, NSA y CISA dicen que los avances de AI no amenazan aún el cifrado, pero piden acelerar el paso poscuántico.",
-          "mini_headline": "Piden migrar al cifrado poscuántico",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency: los recientes avances en Super Intelligence (SI) están dando paso a la transformación tecnológica más significativa y rápida desde la Revolución Industrial."
-              },
-              {
-                "t": "p",
-                "x": "La última generación de modelos de SI —los llamados modelos “frontier”— desarrollados por empresas estadounidenses (U.S.) ha demostrado capacidad para resolver algunos de los problemas matemáticos más complejos y hasta ahora sin solución, con implicaciones reales para los sistemas “criptográficos” que protegen las comunicaciones y otras infraestructuras digitales."
-              },
-              {
-                "t": "p",
-                "x": "Recientemente, empresas estadounidenses de SI han revelado hallazgos que afectan a la seguridad de parte de la criptografía en uso. La evaluación actual de las agencias, elaborada en consulta con estas empresas, es que los avances recientes de SI no representan una amenaza inmediata y generalizada para esa criptografía. Sin embargo, la industria y el Gobierno deben colaborar para modernizar con rapidez la infraestructura digital y las capacidades de ciberseguridad."
-              },
-              {
-                "t": "p",
-                "x": "En junio, el presidente Trump firmó la Orden Ejecutiva 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) para acelerar la transición del país hacia una postura de preparación en criptografía poscuántica; desde entonces, la Administración ha acelerado aún más este esfuerzo, reuniendo a desarrolladores de SI, proveedores de nube, fabricantes de chips y proveedores de infraestructura crítica."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "US 기관, 양자내성\n암호 조속 전환 촉구",
-          "body": "ONCD·NSA·CISA가 AI 위협은 당장 없다며 양자내성 전환을 촉구했다.",
-          "mini_headline": "양자내성 암호 전환 촉구",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "국가사이버국장실(Office of the National Cyber Director), 국가안보국(National Security Agency), 사이버보안·인프라보안청(Cybersecurity and Infrastructure Security Agency): 최근 초지능(Super Intelligence, SI)의 발전은 산업혁명 이후 가장 중대하고 빠른 기술 전환을 이끌고 있다."
-              },
-              {
-                "t": "p",
-                "x": "U.S. 기업들이 개발한 최신 세대 SI 모델, 이른바 ‘프런티어(frontier)’ 모델은 수학에서 가장 복잡하고 그동안 풀리지 않던 일부 난제를 풀 수 있는 능력을 보여 줬다. 이는 통신과 기타 디지털 인프라를 보호하는 ‘암호’ 체계에 실질적인 영향을 미친다."
-              },
-              {
-                "t": "p",
-                "x": "최근 미국 SI 기업들은 현재 쓰이는 일부 암호의 보안에 영향을 주는 발견을 공개했다. 이들 기업과 협의한 각 기관의 현재 평가는 최근의 SI 발전이 해당 암호에 즉각적이고 광범위한 위협이 되지는 않는다는 것이다. 다만 산업계와 정부는 함께 디지털 인프라와 사이버보안 역량을 신속히 고도화해야 한다."
-              },
-              {
-                "t": "p",
-                "x": "트럼프(Trump) 대통령은 6월 국가의 양자내성 암호 대비 태세 전환을 앞당기기 위해 행정명령 14412호(“Securing the Nation Against Advanced Cryptographic Attacks”, 첨단 암호 공격으로부터 국가 보호)에 서명했다. 이후 행정부는 SI 개발사, 클라우드 사업자, 반도체 기업, 핵심 인프라 사업자를 한데 모아 이 작업에 더욱 속도를 내고 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "US機関、耐量子暗号へ\n早期移行を促す",
-          "body": "ONCD・NSA・CISAは、AIの脅威は差し迫っていないとしつつ耐量子移行を促した。",
-          "mini_headline": "耐量子暗号への移行を要請",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "国家サイバー長官室（Office of the National Cyber Director）、国家安全保障局（National Security Agency）、サイバーセキュリティ・インフラストラクチャー安全保障庁（Cybersecurity and Infrastructure Security Agency）：超知能（Super Intelligence、SI）の近年の進歩は、産業革命以来もっとも重大かつ急速な技術的変革をもたらしつつある。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.企業が開発した最新世代のSIモデル、いわゆる「フロンティア（frontier）」モデルは、数学で最も複雑かつ未解決だった問題の一部を解く能力を示しており、通信やその他のデジタルインフラを守る「暗号」システムに現実的な影響を及ぼす。"
-              },
-              {
-                "t": "p",
-                "x": "最近、米国のSI企業は、現在使われている一部の暗号の安全性に影響する発見を公表した。各機関がこれらの企業と協議したうえでの現時点の評価は、最近のSIの進歩はその暗号にとって差し迫った広範な脅威ではない、というものだ。ただし産業界と政府は協力し、デジタルインフラとサイバーセキュリティ能力を迅速に高度化しなければならない。"
-              },
-              {
-                "t": "p",
-                "x": "トランプ（Trump）大統領は6月、耐量子暗号への備えに向けた国の移行を加速するため、大統領令14412号（“Securing the Nation Against Advanced Cryptographic Attacks”、高度な暗号攻撃から国家を守る）に署名した。政権はその後、SI開発企業、クラウド事業者、半導体メーカー、重要インフラ事業者を結集し、この取り組みをさらに加速させている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "US机构敦促加快\n转向后量子加密",
-          "body": "ONCD、NSA和CISA称AI进展对加密尚无紧迫威胁，但敦促加快后量子迁移。",
-          "mini_headline": "敦促后量子迁移",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "国家网络总监办公室（Office of the National Cyber Director）、国家安全局（National Security Agency）、网络安全和基础设施安全局（Cybersecurity and Infrastructure Security Agency）：超级智能（Super Intelligence，SI）的最新进展正在带来自工业革命以来最重大、最迅速的技术变革。"
-              },
-              {
-                "t": "p",
-                "x": "由U.S.企业开发的最新一代SI模型，即所谓“前沿”（frontier）模型，已展现出解决数学领域部分最复杂、此前悬而未决难题的能力，对保护通信及其他数字基础设施的“密码”系统具有现实影响。"
-              },
-              {
-                "t": "p",
-                "x": "近期，美国SI企业披露了影响当前所用部分密码安全性的发现。各机构在与这些企业磋商后作出的当前评估是：近期SI进展并未对该类密码构成即时且广泛的威胁。不过，产业界与政府必须携手，迅速升级数字基础设施和网络安全能力。"
-              },
-              {
-                "t": "p",
-                "x": "6月，特朗普（Trump）总统签署第14412号行政令（“Securing the Nation Against Advanced Cryptographic Attacks”，《保护国家免受高级密码攻击》），以加快国家向后量子密码就绪状态的转型；此后政府进一步加速这项工作，召集SI开发商、云服务商、芯片制造商和关键基础设施提供商共同参与。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Agencias US piden acelerar\nel paso al cifrado poscuántico",
-          "body": "ONCD, NSA y CISA dicen que los avances de AI no amenazan aún el cifrado, pero piden acelerar el paso poscuántico.",
-          "mini_headline": "Piden migrar al cifrado poscuántico",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency: los recientes avances en Super Intelligence (SI) están dando paso a la transformación tecnológica más significativa y rápida desde la Revolución Industrial."
-              },
-              {
-                "t": "p",
-                "x": "La última generación de modelos de SI —los llamados modelos “frontier”— desarrollados por empresas estadounidenses (U.S.) ha demostrado capacidad para resolver algunos de los problemas matemáticos más complejos y hasta ahora sin solución, con implicaciones reales para los sistemas “criptográficos” que protegen las comunicaciones y otras infraestructuras digitales."
-              },
-              {
-                "t": "p",
-                "x": "Recientemente, empresas estadounidenses de SI han revelado hallazgos que afectan a la seguridad de parte de la criptografía en uso. La evaluación actual de las agencias, elaborada en consulta con estas empresas, es que los avances recientes de SI no representan una amenaza inmediata y generalizada para esa criptografía. Sin embargo, la industria y el Gobierno deben colaborar para modernizar con rapidez la infraestructura digital y las capacidades de ciberseguridad."
-              },
-              {
-                "t": "p",
-                "x": "En junio, el presidente Trump firmó la Orden Ejecutiva 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) para acelerar la transición del país hacia una postura de preparación en criptografía poscuántica; desde entonces, la Administración ha acelerado aún más este esfuerzo, reuniendo a desarrolladores de SI, proveedores de nube, fabricantes de chips y proveedores de infraestructura crítica."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "politics-nvidia-huang-senate-testimony",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Huang, AI 칩\n중국 밀반입됐다고 본다",
-      "body": "Nvidia의 황은 상원 청문회에서 AI 칩의 중국 밀반입을 사실로 본다고 했다.",
-      "mini_headline": "Huang \"칩 밀반입됐다고 본다\"",
-      "tool": "Politics",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+      "source": "Courthouse News Service",
+      "url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-            "cap": "NVIDIA CEO 젠슨 황(Jensen Huang)이 상원 은행위원회(Senate Banking Committee) 청문회에서 굳은 표정으로 증언하고 있다."
+            "t": "p",
+            "x": "연방 항소법원이 금요일 뉴스 발행사 Raw Story와 자회사 AlterNet의 소송을 되살렸다. 두 매체는 OpenAI가 자사 기사를 ChatGPT 학습에 불법으로 썼다며 소송을 냈다. Second Circuit 항소법원은 25쪽짜리 판결에서 하급심이 두 매체의 2024년 소장을 잘못 기각했다고 판단했다. 소장은 OpenAI가 기사 제목과 저자 이름 같은 저작권 관리 정보(CMI)를 지워 디지털 밀레니엄 저작권법(Digital Millennium Copyright Act)을 어겼다고 주장한다."
           },
           {
             "t": "p",
-            "x": "Nvidia의 젠슨 황(Jensen Huang) 최고경영자가 의회(Capitol Hill)에서 세 시간 동안 거센 추궁을 받은 끝에 US 상원의원들에게 자사 AI 칩이 중국으로 밀반입됐다고 본다고 말했다."
+            "x": "법원은 CMI 삭제 자체가 DMCA상 피해에 해당하므로 발행사들에게 소송 자격이 있다고 봤다. 본안 최종 판결은 아니며 사건은 뉴욕 남부지방법원(Southern District of New York)으로 환송된다. Raw Story 발행인 웬디 그린로(Wendy Greenlaw)는 “Raw Story만이 아니라 독립 저널리즘의 승리”라고 말했다. OpenAI는 논평 요청에 바로 답하지 않았다."
           },
           {
             "t": "p",
-            "x": "황은 \"유감스럽게도, 우리 칩이 들어간 컴퓨터가 밀반입되고 있다고 분명히 생각한다\"고 했다. 다만 밀반입은 회사가 아니라 고객 쪽에서 벌어진 일이라고 주장했다."
-          },
-          {
-            "t": "p",
-            "x": "앨리스 황(Alice Huang)과 연관된 Megaspeed가 중국 기업들에 칩을 넘겼느냐는 질문에는 \"자체 조사 결과, 그 주장이 사실이라는 증거를 찾지 못했다\"고 답했다. Megaspeed는 동남아시아(South East Asia)에서 Nvidia 칩을 가장 많이 사들이는 곳으로, US 당국이 2024년부터 조사하고 있다."
-          },
-          {
-            "t": "p",
-            "x": "공화당과 민주당 의원들은 한목소리로 황을 몰아세웠다. 거짓말과 부패, 순진함을 지적했고 국가 안보를 위태롭게 했다고 비난했다. Nvidia는 이번 증언이 \"국가 안보와 미국의 기술 리더십을 증진하기 위해 정부와 협력하겠다는 회사의 폭넓은 의지\"를 보여 줬다고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "위원회 지도부는 Nvidia 이사회 소환 가능성을 내비쳤다. 하워드 러트닉(Howard Lutnick) 상무장관에게는 12월 17일에 나오지 않으면 소환장을 보내기로 합의했다."
+            "x": "판결문은 U.S. 순회판사 리처드 웨슬리(Richard Wesley)가 썼고 데니스 제이콥스(Dennis Jacobs)·유니스 리(Eunice Lee) 판사가 함께했다. 앞서 2024년 11월 U.S. 지방판사 콜린 맥마흔(Colleen McMahon)이 이 소장을 기각했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Huang says he believes AI chips\nwere smuggled into China",
-          "body": "At a Senate hearing, Nvidia's Jensen Huang said he believes the firm's AI chips were smuggled into China.",
-          "mini_headline": "Huang believes chips smuggled",
+          "headline": "Appeals court revives news\nsites' DMCA suit against OpenAI",
+          "body": "The Second Circuit ruled that stripping copyright management information in ChatGPT training is a cognizable injury.",
+          "mini_headline": "Court revives OpenAI DMCA suit",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-                "cap": "NVIDIA CEO Jensen Huang looks serious as he testifies before a Senate Banking Committee hearing."
+                "t": "p",
+                "x": "A federal appeals court on Friday revived a lawsuit from news publisher Raw Story and its subsidiary AlterNet accusing OpenAI of unlawfully using their stories to train ChatGPT. In a 25-page ruling, the Second Circuit found that a lower court erroneously dismissed the outlets’ 2024 complaint, which claims OpenAI removed copyright management information (CMI), including article titles and authors’ names, in violation of the Digital Millennium Copyright Act."
               },
               {
                 "t": "p",
-                "x": "Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill."
+                "x": "The court found that removing CMI is itself an injury under the DMCA, giving the publishers standing to sue. The order is not a final ruling on the merits; it remands the case to the Southern District of New York. Raw Story publisher Wendy Greenlaw called it “a victory not only for Raw Story, but for independent journalism.” OpenAI didn’t immediately respond to a request for comment."
               },
               {
                 "t": "p",
-                "x": "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers."
-              },
-              {
-                "t": "p",
-                "x": "Asked if he believed Megaspeed, the company linked to Alice Huang, had transferred chips to companies in China, Huang replied: \"Based on our investigation, we found no evidence that the claims were true.\" US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024."
-              },
-              {
-                "t": "p",
-                "x": "Republicans and Democrats alike strongly criticised Huang; lawmakers accused him of lying, corruption, naivety and endangering national security. Nvidia said the testimony showed \"the company's broad commitment to partner with government to promote national security and American technology leadership\"."
-              },
-              {
-                "t": "p",
-                "x": "Committee leaders indicated they would subpoena Nvidia's board, and agreed to subpoena Commerce Secretary Howard Lutnick if he did not appear on 17 December."
+                "x": "U.S. Circuit Judge Richard Wesley wrote the ruling, joined by Judges Dennis Jacobs and Eunice Lee. U.S. District Judge Colleen McMahon had dismissed the complaint in November 2024."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Huang, AI 칩\n중국 밀반입됐다고 본다",
-          "body": "Nvidia의 황은 상원 청문회에서 AI 칩의 중국 밀반입을 사실로 본다고 했다.",
-          "mini_headline": "Huang \"칩 밀반입됐다고 본다\"",
+          "headline": "언론사 OpenAI 상대\nDMCA 소송 되살아나",
+          "body": "항소법원은 ChatGPT 학습 때 저작권 관리 정보를 지운 것도 법적 피해로 봤다.",
+          "mini_headline": "OpenAI DMCA 소송 부활",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-                "cap": "NVIDIA CEO 젠슨 황(Jensen Huang)이 상원 은행위원회(Senate Banking Committee) 청문회에서 굳은 표정으로 증언하고 있다."
+                "t": "p",
+                "x": "연방 항소법원이 금요일 뉴스 발행사 Raw Story와 자회사 AlterNet의 소송을 되살렸다. 두 매체는 OpenAI가 자사 기사를 ChatGPT 학습에 불법으로 썼다며 소송을 냈다. Second Circuit 항소법원은 25쪽짜리 판결에서 하급심이 두 매체의 2024년 소장을 잘못 기각했다고 판단했다. 소장은 OpenAI가 기사 제목과 저자 이름 같은 저작권 관리 정보(CMI)를 지워 디지털 밀레니엄 저작권법(Digital Millennium Copyright Act)을 어겼다고 주장한다."
               },
               {
                 "t": "p",
-                "x": "Nvidia의 젠슨 황(Jensen Huang) 최고경영자가 의회(Capitol Hill)에서 세 시간 동안 거센 추궁을 받은 끝에 US 상원의원들에게 자사 AI 칩이 중국으로 밀반입됐다고 본다고 말했다."
+                "x": "법원은 CMI 삭제 자체가 DMCA상 피해에 해당하므로 발행사들에게 소송 자격이 있다고 봤다. 본안 최종 판결은 아니며 사건은 뉴욕 남부지방법원(Southern District of New York)으로 환송된다. Raw Story 발행인 웬디 그린로(Wendy Greenlaw)는 “Raw Story만이 아니라 독립 저널리즘의 승리”라고 말했다. OpenAI는 논평 요청에 바로 답하지 않았다."
               },
               {
                 "t": "p",
-                "x": "황은 \"유감스럽게도, 우리 칩이 들어간 컴퓨터가 밀반입되고 있다고 분명히 생각한다\"고 했다. 다만 밀반입은 회사가 아니라 고객 쪽에서 벌어진 일이라고 주장했다."
-              },
-              {
-                "t": "p",
-                "x": "앨리스 황(Alice Huang)과 연관된 Megaspeed가 중국 기업들에 칩을 넘겼느냐는 질문에는 \"자체 조사 결과, 그 주장이 사실이라는 증거를 찾지 못했다\"고 답했다. Megaspeed는 동남아시아(South East Asia)에서 Nvidia 칩을 가장 많이 사들이는 곳으로, US 당국이 2024년부터 조사하고 있다."
-              },
-              {
-                "t": "p",
-                "x": "공화당과 민주당 의원들은 한목소리로 황을 몰아세웠다. 거짓말과 부패, 순진함을 지적했고 국가 안보를 위태롭게 했다고 비난했다. Nvidia는 이번 증언이 \"국가 안보와 미국의 기술 리더십을 증진하기 위해 정부와 협력하겠다는 회사의 폭넓은 의지\"를 보여 줬다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "위원회 지도부는 Nvidia 이사회 소환 가능성을 내비쳤다. 하워드 러트닉(Howard Lutnick) 상무장관에게는 12월 17일에 나오지 않으면 소환장을 보내기로 합의했다."
+                "x": "판결문은 U.S. 순회판사 리처드 웨슬리(Richard Wesley)가 썼고 데니스 제이콥스(Dennis Jacobs)·유니스 리(Eunice Lee) 판사가 함께했다. 앞서 2024년 11월 U.S. 지방판사 콜린 맥마흔(Colleen McMahon)이 이 소장을 기각했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Huang氏、AIチップが\n中国に密輸されたとの見方",
-          "body": "NvidiaのHuang氏は上院公聴会で、AIチップが中国に密輸されたと思うと述べた。",
-          "mini_headline": "Huang氏、チップ密輸を認識",
+          "headline": "控訴裁、OpenAI相手\n報道社のDMCA訴訟復活",
+          "body": "控訴裁は、ChatGPTの学習で著作権管理情報を消すことも法的損害だと判断した。",
+          "mini_headline": "OpenAI DMCA訴訟が復活",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-                "cap": "上院銀行委員会（Senate Banking Committee）の公聴会で証言する、厳しい表情のNVIDIA CEO ジェンスン・フアン（Jensen Huang）氏。"
+                "t": "p",
+                "x": "連邦控訴裁判所は金曜日、ニュース発行元のRaw Storyと子会社AlterNetが、OpenAIが自社記事をChatGPTの学習に違法に使ったとして起こした訴訟を復活させた。Second Circuit(連邦第二巡回区控訴裁判所)は25ページの判決で、下級審が両社の2024年の訴状を誤って棄却したと判断した。訴状は、OpenAIが記事タイトルや著者名を含む著作権管理情報(CMI)を削除し、Digital Millennium Copyright Act(デジタルミレニアム著作権法)に違反したと主張している。"
               },
               {
                 "t": "p",
-                "x": "Nvidiaのジェンスン・フアン（Jensen Huang）CEOは、連邦議会（Capitol Hill）での三時間に及ぶ厳しい追及の中で、US上院議員らに対し、同社のAIチップが中国に密輸されたと考えていると述べた。"
+                "x": "裁判所は、CMIの削除自体がDMCA上の損害にあたり、発行元に原告適格があると認めた。今回の命令は本案についての最終判断ではなく、事件はSouthern District of New York(ニューヨーク南部地区連邦地裁)に差し戻される。Raw Storyの発行人ウェンディ・グリーンロー(Wendy Greenlaw)は「Raw Storyだけでなく、独立系ジャーナリズムにとっての勝利だ」と述べた。OpenAIはコメント要請にすぐには応じなかった。"
               },
               {
                 "t": "p",
-                "x": "フアン氏は公聴会で「残念ながら、当社のチップを搭載したコンピューターが密輸されていると確かに考えている」と述べたが、そうした行為は会社から直接生じたものではなく、顧客によるものだと主張した。"
-              },
-              {
-                "t": "p",
-                "x": "アリス・フアン（Alice Huang）氏と関係のある企業Megaspeedが中国の企業にチップを移転したと考えるかと問われると、フアン氏は「当社の調査に基づけば、その主張が事実であるという証拠は見つからなかった」と答えた。US当局は、東南アジア（South East Asia）におけるNvidiaチップの最大の購入者であるMegaspeedを2024年から調査している。"
-              },
-              {
-                "t": "p",
-                "x": "共和党と民主党はそろってフアン氏を強く批判し、議員らは虚偽、腐敗、甘さ、そして国家安全保障を危険にさらしたとして同氏を非難した。Nvidiaは、今回の証言が「国家安全保障と米国の技術的リーダーシップを推進するため政府と連携するという、当社の幅広いコミットメント」を示したとしている。"
-              },
-              {
-                "t": "p",
-                "x": "委員会の幹部はNvidiaの取締役会に召喚状を出す意向を示し、ハワード・ラトニック（Howard Lutnick）商務長官が12月17日に出席しなければ召喚状を出すことで合意した。"
+                "x": "判決はU.S.巡回区判事リチャード・ウェズリー(Richard Wesley)が執筆し、デニス・ジェイコブス(Dennis Jacobs)判事とユーニス・リー(Eunice Lee)判事が加わった。U.S.地区判事コリーン・マクマホン(Colleen McMahon)は2024年11月に訴状を棄却していた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Huang称相信AI芯片\n已被走私到中国",
-          "body": "Nvidia的黄仁勋在参议院听证会上表示，他相信公司的AI芯片被走私到了中国。",
-          "mini_headline": "黄仁勋称芯片遭走私",
+          "headline": "上诉法院恢复新闻网站\n对OpenAI的DMCA诉讼",
+          "body": "上诉法院裁定，在ChatGPT训练中删除版权管理信息构成可诉的损害。",
+          "mini_headline": "OpenAI DMCA诉讼恢复",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-                "cap": "NVIDIA CEO黄仁勋（Jensen Huang）在参议院银行委员会（Senate Banking Committee）听证会上作证时神情严肃。"
+                "t": "p",
+                "x": "一家联邦上诉法院周五恢复了新闻出版商Raw Story及其子公司AlterNet提起的诉讼，该诉讼指控OpenAI非法使用其报道训练ChatGPT。在一份25页的裁决中，Second Circuit（联邦第二巡回上诉法院）认定下级法院错误驳回了两家媒体2024年的起诉。起诉称OpenAI删除了包括文章标题和作者姓名在内的版权管理信息（CMI），违反了Digital Millennium Copyright Act（《数字千年版权法》）。"
               },
               {
                 "t": "p",
-                "x": "Nvidia掌门人黄仁勋（Jensen Huang）在国会山（Capitol Hill）接受长达三小时的激烈质询时对US参议员表示，他相信公司的AI芯片被走私到了中国。"
+                "x": "法院认定，删除CMI本身即构成DMCA下的损害，因此出版商具有起诉资格。该命令并非对案件实体问题的最终裁决，案件被发回Southern District of New York（纽约南区联邦地区法院）。Raw Story发行人Wendy Greenlaw称这“不仅是Raw Story的胜利，也是独立新闻业的胜利”。OpenAI未立即回应置评请求。"
               },
               {
                 "t": "p",
-                "x": "黄仁勋在听证会上说：“遗憾的是，我确实认为装有我们芯片的电脑正在被走私。”但他辩称，此类行为并非直接源自公司，而是来自客户。"
-              },
-              {
-                "t": "p",
-                "x": "被问及是否认为与Alice Huang有关联的公司Megaspeed曾将芯片转移给中国企业时，黄仁勋回答：“根据我们的调查，我们没有发现证据表明这些说法属实。”US当局自2024年以来一直在调查Megaspeed，该公司是东南亚（South East Asia）最大的Nvidia芯片买家。"
-              },
-              {
-                "t": "p",
-                "x": "共和党人和民主党人都对黄仁勋提出强烈批评；议员们指责他撒谎、腐败、天真并危害国家安全。Nvidia表示，此次证词体现了“公司与政府合作、促进国家安全和美国技术领导地位的广泛承诺”。"
-              },
-              {
-                "t": "p",
-                "x": "委员会领导层表示将向Nvidia董事会发出传票，并同意若商务部长Howard Lutnick未于12月17日出席，将对其发出传票。"
+                "x": "裁决由U.S.巡回法官Richard Wesley撰写，法官Dennis Jacobs和Eunice Lee附议。U.S.地区法官Colleen McMahon曾于2024年11月驳回该起诉。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Huang cree que chips de AI\nllegaron de contrabando a China",
-          "body": "En una audiencia del Senado, Jensen Huang, de Nvidia, dijo creer que sus chips de AI llegaron de contrabando a China.",
-          "mini_headline": "Huang cree que hubo contrabando",
+          "headline": "Un tribunal reactiva la demanda\nDMCA de medios contra OpenAI",
+          "body": "El Second Circuit dictaminó que borrar información de gestión de derechos al entrenar ChatGPT es un daño reconocible.",
+          "mini_headline": "Reactivan demanda DMCA a OpenAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-                "cap": "El CEO de NVIDIA, Jensen Huang, con gesto serio mientras testifica en una audiencia del Comité Bancario del Senado (Senate Banking Committee)."
+                "t": "p",
+                "x": "Un tribunal federal de apelaciones reactivó el viernes una demanda de la editorial de noticias Raw Story y su filial AlterNet que acusa a OpenAI de usar ilegalmente sus artículos para entrenar ChatGPT. En un fallo de 25 páginas, el Second Circuit concluyó que un tribunal inferior desestimó por error la demanda de 2024 de los medios, que sostiene que OpenAI eliminó información de gestión de derechos de autor (CMI), como los títulos de los artículos y los nombres de los autores, en violación de la Digital Millennium Copyright Act."
               },
               {
                 "t": "p",
-                "x": "El jefe de Nvidia, Jensen Huang, dijo a senadores estadounidenses (US) que cree que los chips de AI de la empresa se introdujeron de contrabando en China, durante un duro interrogatorio de tres horas en Capitol Hill."
+                "x": "El tribunal concluyó que eliminar la CMI es en sí mismo un daño según la DMCA, lo que da a las editoriales legitimación para demandar. La orden no es un fallo definitivo sobre el fondo; devuelve el caso al Southern District of New York. La editora de Raw Story, Wendy Greenlaw, lo calificó como “una victoria no solo para Raw Story, sino para el periodismo independiente”. OpenAI no respondió de inmediato a una solicitud de comentarios."
               },
               {
                 "t": "p",
-                "x": "Huang dijo en la audiencia que \"lamentablemente, sí creo que se están pasando de contrabando equipos informáticos con nuestros chips dentro\", pero sostuvo que esa actividad no provenía directamente de la empresa, sino de sus clientes."
-              },
-              {
-                "t": "p",
-                "x": "Al preguntarle si creía que Megaspeed, la empresa vinculada a Alice Huang, había transferido chips a compañías en China, Huang respondió: \"Según nuestra investigación, no encontramos pruebas de que las acusaciones fueran ciertas\". Las autoridades de US investigan desde 2024 a Megaspeed, el mayor comprador de chips de Nvidia en el Sudeste Asiático (South East Asia)."
-              },
-              {
-                "t": "p",
-                "x": "Republicanos y demócratas criticaron con dureza a Huang; los legisladores lo acusaron de mentir, de corrupción, de ingenuidad y de poner en peligro la seguridad nacional. Nvidia afirmó que el testimonio mostró \"el amplio compromiso de la empresa de colaborar con el gobierno para promover la seguridad nacional y el liderazgo tecnológico estadounidense\"."
-              },
-              {
-                "t": "p",
-                "x": "Los líderes del comité indicaron que citarían a la junta directiva de Nvidia y acordaron citar al secretario de Comercio, Howard Lutnick, si no comparecía el 17 de diciembre."
+                "x": "El juez federal de circuito (U.S. Circuit Judge) Richard Wesley redactó el fallo, al que se sumaron los jueces Dennis Jacobs y Eunice Lee. La jueza federal de distrito (U.S. District Judge) Colleen McMahon había desestimado la demanda en noviembre de 2024."
               }
             ]
           }
@@ -495,141 +145,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Huang, AI 칩\n중국 밀반입됐다고 본다",
-          "body": "Nvidia의 황은 상원 청문회서 AI 칩이 중국에 밀반입됐다고 본다고 했다.",
-          "mini_headline": "Huang \"칩 밀반입됐다고 본다\"",
+          "headline": "언론사 OpenAI 상대\nDMCA 소송 되살아나",
+          "body": "항소법원은 ChatGPT 학습 중 저작권 관리 정보 삭제도 법적 피해라고 봤다.",
+          "mini_headline": "OpenAI DMCA 소송 부활",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-                "cap": "NVIDIA CEO 젠슨 황(Jensen Huang)이 상원 은행위원회(Senate Banking Committee) 청문회에서 증언하며 심각한 표정을 짓고 있다."
+                "t": "p",
+                "x": "연방 항소법원이 금요일, 뉴스 발행사 Raw Story와 자회사 AlterNet이 OpenAI가 자사 기사를 ChatGPT 학습에 불법으로 사용했다며 낸 소송을 되살렸다. Second Circuit 항소법원은 25쪽 분량의 판결에서 하급심이 두 매체의 2024년 소장을 잘못 기각했다고 판단했다. 소장은 OpenAI가 기사 제목과 저자 이름 등 저작권 관리 정보(CMI)를 삭제해 디지털 밀레니엄 저작권법(Digital Millennium Copyright Act)을 위반했다고 주장한다."
               },
               {
                 "t": "p",
-                "x": "Nvidia의 젠슨 황(Jensen Huang) 최고경영자는 의회(Capitol Hill)에서 세 시간 동안 이어진 거센 추궁 속에 US 상원의원들에게 자사 AI 칩이 중국으로 밀반입됐다고 생각한다고 말했다."
+                "x": "법원은 CMI 삭제 자체가 DMCA상 피해에 해당하므로 발행사들에게 소송 자격이 있다고 봤다. 이번 결정은 본안에 대한 최종 판결이 아니며, 사건은 뉴욕 남부지방법원(Southern District of New York)으로 환송된다. Raw Story 발행인 웬디 그린로(Wendy Greenlaw)는 “Raw Story만이 아니라 독립 저널리즘의 승리”라고 말했다. OpenAI는 논평 요청에 바로 답하지 않았다."
               },
               {
                 "t": "p",
-                "x": "황은 청문회에서 \"유감스럽게도, 우리 칩이 들어간 컴퓨터가 밀반입되고 있다고 분명히 생각한다\"고 말했다. 다만 이런 행위는 회사에서 직접 비롯된 것이 아니라 고객에게서 비롯됐다고 주장했다."
-              },
-              {
-                "t": "p",
-                "x": "앨리스 황(Alice Huang)과 연관된 기업 Megaspeed가 중국 기업들에 칩을 넘겼다고 보느냐는 질문에 황은 \"자체 조사 결과, 그 주장이 사실이라는 증거를 찾지 못했다\"고 답했다. US 당국은 동남아시아(South East Asia) 최대의 Nvidia 칩 구매자인 Megaspeed를 2024년부터 조사해 왔다."
-              },
-              {
-                "t": "p",
-                "x": "공화당과 민주당 모두 황을 강하게 비판했다. 의원들은 그를 거짓말, 부패, 순진함, 국가 안보를 위태롭게 한 점을 들어 비난했다. Nvidia는 이번 증언이 \"국가 안보와 미국의 기술 리더십을 증진하기 위해 정부와 협력하겠다는 회사의 폭넓은 의지\"를 보여 줬다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "위원회 지도부는 Nvidia 이사회에 소환장을 발부하겠다는 뜻을 내비쳤고, 하워드 러트닉(Howard Lutnick) 상무장관이 12월 17일에 출석하지 않으면 소환장을 발부하기로 합의했다."
+                "x": "판결문은 U.S. 순회판사 리처드 웨슬리(Richard Wesley)가 썼고, 데니스 제이콥스(Dennis Jacobs) 판사와 유니스 리(Eunice Lee) 판사가 함께했다. U.S. 지방판사 콜린 맥마흔(Colleen McMahon)은 2024년 11월 이 소장을 기각한 바 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Huang氏、AIチップが\n中国に密輸されたとの見方",
-          "body": "NvidiaのHuang氏は上院公聴会で、AIチップが中国に密輸されたと思うと述べた。",
-          "mini_headline": "Huang氏、チップ密輸を認識",
+          "headline": "控訴裁、OpenAI相手\n報道社のDMCA訴訟復活",
+          "body": "控訴裁は、ChatGPTの学習で著作権管理情報を消すことも法的損害だと判断した。",
+          "mini_headline": "OpenAI DMCA訴訟が復活",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-                "cap": "上院銀行委員会（Senate Banking Committee）の公聴会で証言する、厳しい表情のNVIDIA CEO ジェンスン・フアン（Jensen Huang）氏。"
+                "t": "p",
+                "x": "連邦控訴裁判所は金曜日、ニュース発行元のRaw Storyと子会社AlterNetが、OpenAIが自社記事をChatGPTの学習に違法に使ったとして起こした訴訟を復活させた。Second Circuit(連邦第二巡回区控訴裁判所)は25ページの判決で、下級審が両社の2024年の訴状を誤って棄却したと判断した。訴状は、OpenAIが記事タイトルや著者名を含む著作権管理情報(CMI)を削除し、Digital Millennium Copyright Act(デジタルミレニアム著作権法)に違反したと主張している。"
               },
               {
                 "t": "p",
-                "x": "Nvidiaのジェンスン・フアン（Jensen Huang）CEOは、連邦議会（Capitol Hill）での三時間に及ぶ厳しい追及の中で、US上院議員らに対し、同社のAIチップが中国に密輸されたと考えていると述べた。"
+                "x": "裁判所は、CMIの削除自体がDMCA上の損害にあたり、発行元に原告適格があると認めた。今回の命令は本案についての最終判断ではなく、事件はSouthern District of New York(ニューヨーク南部地区連邦地裁)に差し戻される。Raw Storyの発行人ウェンディ・グリーンロー(Wendy Greenlaw)は「Raw Storyだけでなく、独立系ジャーナリズムにとっての勝利だ」と述べた。OpenAIはコメント要請にすぐには応じなかった。"
               },
               {
                 "t": "p",
-                "x": "フアン氏は公聴会で「残念ながら、当社のチップを搭載したコンピューターが密輸されていると確かに考えている」と述べたが、そうした行為は会社から直接生じたものではなく、顧客によるものだと主張した。"
-              },
-              {
-                "t": "p",
-                "x": "アリス・フアン（Alice Huang）氏と関係のある企業Megaspeedが中国の企業にチップを移転したと考えるかと問われると、フアン氏は「当社の調査に基づけば、その主張が事実であるという証拠は見つからなかった」と答えた。US当局は、東南アジア（South East Asia）におけるNvidiaチップの最大の購入者であるMegaspeedを2024年から調査している。"
-              },
-              {
-                "t": "p",
-                "x": "共和党と民主党はそろってフアン氏を強く批判し、議員らは虚偽、腐敗、甘さ、そして国家安全保障を危険にさらしたとして同氏を非難した。Nvidiaは、今回の証言が「国家安全保障と米国の技術的リーダーシップを推進するため政府と連携するという、当社の幅広いコミットメント」を示したとしている。"
-              },
-              {
-                "t": "p",
-                "x": "委員会の幹部はNvidiaの取締役会に召喚状を出す意向を示し、ハワード・ラトニック（Howard Lutnick）商務長官が12月17日に出席しなければ召喚状を出すことで合意した。"
+                "x": "判決はU.S.巡回区判事リチャード・ウェズリー(Richard Wesley)が執筆し、デニス・ジェイコブス(Dennis Jacobs)判事とユーニス・リー(Eunice Lee)判事が加わった。U.S.地区判事コリーン・マクマホン(Colleen McMahon)は2024年11月に訴状を棄却していた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Huang称相信AI芯片\n已被走私到中国",
-          "body": "Nvidia的黄仁勋在参议院听证会上表示，他相信公司的AI芯片被走私到了中国。",
-          "mini_headline": "黄仁勋称芯片遭走私",
+          "headline": "上诉法院恢复新闻网站\n对OpenAI的DMCA诉讼",
+          "body": "上诉法院裁定，在ChatGPT训练中删除版权管理信息构成可诉的损害。",
+          "mini_headline": "OpenAI DMCA诉讼恢复",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-                "cap": "NVIDIA CEO黄仁勋（Jensen Huang）在参议院银行委员会（Senate Banking Committee）听证会上作证时神情严肃。"
+                "t": "p",
+                "x": "一家联邦上诉法院周五恢复了新闻出版商Raw Story及其子公司AlterNet提起的诉讼，该诉讼指控OpenAI非法使用其报道训练ChatGPT。在一份25页的裁决中，Second Circuit（联邦第二巡回上诉法院）认定下级法院错误驳回了两家媒体2024年的起诉。起诉称OpenAI删除了包括文章标题和作者姓名在内的版权管理信息（CMI），违反了Digital Millennium Copyright Act（《数字千年版权法》）。"
               },
               {
                 "t": "p",
-                "x": "Nvidia掌门人黄仁勋（Jensen Huang）在国会山（Capitol Hill）接受长达三小时的激烈质询时对US参议员表示，他相信公司的AI芯片被走私到了中国。"
+                "x": "法院认定，删除CMI本身即构成DMCA下的损害，因此出版商具有起诉资格。该命令并非对案件实体问题的最终裁决，案件被发回Southern District of New York（纽约南区联邦地区法院）。Raw Story发行人Wendy Greenlaw称这“不仅是Raw Story的胜利，也是独立新闻业的胜利”。OpenAI未立即回应置评请求。"
               },
               {
                 "t": "p",
-                "x": "黄仁勋在听证会上说：“遗憾的是，我确实认为装有我们芯片的电脑正在被走私。”但他辩称，此类行为并非直接源自公司，而是来自客户。"
-              },
-              {
-                "t": "p",
-                "x": "被问及是否认为与Alice Huang有关联的公司Megaspeed曾将芯片转移给中国企业时，黄仁勋回答：“根据我们的调查，我们没有发现证据表明这些说法属实。”US当局自2024年以来一直在调查Megaspeed，该公司是东南亚（South East Asia）最大的Nvidia芯片买家。"
-              },
-              {
-                "t": "p",
-                "x": "共和党人和民主党人都对黄仁勋提出强烈批评；议员们指责他撒谎、腐败、天真并危害国家安全。Nvidia表示，此次证词体现了“公司与政府合作、促进国家安全和美国技术领导地位的广泛承诺”。"
-              },
-              {
-                "t": "p",
-                "x": "委员会领导层表示将向Nvidia董事会发出传票，并同意若商务部长Howard Lutnick未于12月17日出席，将对其发出传票。"
+                "x": "裁决由U.S.巡回法官Richard Wesley撰写，法官Dennis Jacobs和Eunice Lee附议。U.S.地区法官Colleen McMahon曾于2024年11月驳回该起诉。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Huang cree que chips de AI\nllegaron de contrabando a China",
-          "body": "En una audiencia del Senado, Jensen Huang, de Nvidia, dijo creer que sus chips de AI llegaron de contrabando a China.",
-          "mini_headline": "Huang cree que hubo contrabando",
+          "headline": "Un tribunal reactiva la demanda\nDMCA de medios contra OpenAI",
+          "body": "El Second Circuit dictaminó que borrar información de gestión de derechos al entrenar ChatGPT es un daño reconocible.",
+          "mini_headline": "Reactivan demanda DMCA a OpenAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-                "cap": "El CEO de NVIDIA, Jensen Huang, con gesto serio mientras testifica en una audiencia del Comité Bancario del Senado (Senate Banking Committee)."
+                "t": "p",
+                "x": "Un tribunal federal de apelaciones reactivó el viernes una demanda de la editorial de noticias Raw Story y su filial AlterNet que acusa a OpenAI de usar ilegalmente sus artículos para entrenar ChatGPT. En un fallo de 25 páginas, el Second Circuit concluyó que un tribunal inferior desestimó por error la demanda de 2024 de los medios, que sostiene que OpenAI eliminó información de gestión de derechos de autor (CMI), como los títulos de los artículos y los nombres de los autores, en violación de la Digital Millennium Copyright Act."
               },
               {
                 "t": "p",
-                "x": "El jefe de Nvidia, Jensen Huang, dijo a senadores estadounidenses (US) que cree que los chips de AI de la empresa se introdujeron de contrabando en China, durante un duro interrogatorio de tres horas en Capitol Hill."
+                "x": "El tribunal concluyó que eliminar la CMI es en sí mismo un daño según la DMCA, lo que da a las editoriales legitimación para demandar. La orden no es un fallo definitivo sobre el fondo; devuelve el caso al Southern District of New York. La editora de Raw Story, Wendy Greenlaw, lo calificó como “una victoria no solo para Raw Story, sino para el periodismo independiente”. OpenAI no respondió de inmediato a una solicitud de comentarios."
               },
               {
                 "t": "p",
-                "x": "Huang dijo en la audiencia que \"lamentablemente, sí creo que se están pasando de contrabando equipos informáticos con nuestros chips dentro\", pero sostuvo que esa actividad no provenía directamente de la empresa, sino de sus clientes."
-              },
-              {
-                "t": "p",
-                "x": "Al preguntarle si creía que Megaspeed, la empresa vinculada a Alice Huang, había transferido chips a compañías en China, Huang respondió: \"Según nuestra investigación, no encontramos pruebas de que las acusaciones fueran ciertas\". Las autoridades de US investigan desde 2024 a Megaspeed, el mayor comprador de chips de Nvidia en el Sudeste Asiático (South East Asia)."
-              },
-              {
-                "t": "p",
-                "x": "Republicanos y demócratas criticaron con dureza a Huang; los legisladores lo acusaron de mentir, de corrupción, de ingenuidad y de poner en peligro la seguridad nacional. Nvidia afirmó que el testimonio mostró \"el amplio compromiso de la empresa de colaborar con el gobierno para promover la seguridad nacional y el liderazgo tecnológico estadounidense\"."
-              },
-              {
-                "t": "p",
-                "x": "Los líderes del comité indicaron que citarían a la junta directiva de Nvidia y acordaron citar al secretario de Comercio, Howard Lutnick, si no comparecía el 17 de diciembre."
+                "x": "El juez federal de circuito (U.S. Circuit Judge) Richard Wesley redactó el fallo, al que se sumaron los jueces Dennis Jacobs y Eunice Lee. La jueza federal de distrito (U.S. District Judge) Colleen McMahon había desestimado la demanda en noviembre de 2024."
               }
             ]
           }
@@ -637,641 +235,603 @@
       }
     },
     {
-      "id": "msit-budget-2027-ai",
-      "source_lang": "ko",
+      "id": "politics-dumfries-ai-principles",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "과기정통부 예산 29.7조\nAI 대전환에 무게",
-      "body": "국회가 확정한 과기정통부 내년 예산 29.7조원 중 9.4조원이 AI에 배정됐다.",
-      "mini_headline": "과기정통부 29.7조 확정",
+      "headline": "빅테크, 국왕 회동 뒤\nAI 원칙 10개 지지",
+      "body": "9월 회의 이름을 딴 Dumfries House 원칙은 인간 중심 AI를 겨냥한다.",
+      "mini_headline": "빅테크, AI 원칙 10개 지지",
       "tool": "Politics",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203060800017",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
       "accent": "#7928ca",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+            "cap": "Google의 데미스 하사비스 경(Sir Demis Hassabis, 왼쪽)은 앤디 버넘(Andy Burnham) 총리(오른쪽)와 함께 버킹엄궁(Buckingham Palace)에서 국왕을 만난 테크 리더 가운데 한 명이다"
+          },
+          {
+            "t": "p",
+            "x": "Nvidia, Google, Microsoft 등 빅테크 기업이 Charles III 국왕을 만난 뒤 인공지능(AI) 개발을 이끌 원칙 10가지에 합의했다. Dumfries House 원칙(Dumfries House Principles)은 The Ditchley Foundation이 빅테크 기업·정부·학계 인사들과 함께 만들었다. 이름은 국왕이 9월 에어셔(Ayrshire)의 Dumfries House에서 소집한 정상회의에서 따왔다."
+          },
+          {
+            "t": "p",
+            "x": "국왕은 금요일 버킹엄궁(Buckingham Palace) 연설에서 AI로부터 인류의 안전과 보안을 지키는 데 “지체할 시간이 거의 없다”고 경고했다. 원칙에는 “권력에는 책임이 따르며, 책임을 지지 않는 권력이어서는 안 된다”와 “AI는 설계 단계부터 안전하고 정직하며 투명해야 한다”가 담겼다."
+          },
+          {
+            "t": "img",
+            "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+            "cap": "젠슨 황(Jensen Huang)도 9월 Dumfries House에서 열린 국왕의 회의에 참석한 AI 인사 가운데 한 명이다"
+          },
+          {
+            "t": "p",
+            "x": "Google DeepMind 대표 데미스 하사비스 경(Sir Demis Hassabis)은 이 기술을 언제나 인간이 통제해야 한다고 말했다. International Association for Safe and Ethical AI 회장 스튜어트 러셀(Stuart Russell)은 원칙을 반기며 “이제는 정부가 귀를 기울일 때”라고 말했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Tech giants back 10 AI rules\nafter session with the King",
+          "body": "The Dumfries House Principles, named after the King's AI summit there in September, aim for human-centred AI.",
+          "mini_headline": "Tech giants back 10 AI rules",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+                "cap": "Google's Sir Demis Hassabis (left) was one of the tech leaders who met the King at Buckingham Palace with Prime Minister Andy Burnham (right)"
+              },
+              {
+                "t": "p",
+                "x": "Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding artificial intelligence (AI) development after meeting King Charles III. The Dumfries House Principles were drawn up by The Ditchley Foundation with big tech companies, government and academic figures, and are named after a summit the King convened at Dumfries House in Ayrshire in September."
+              },
+              {
+                "t": "p",
+                "x": "In a speech at Buckingham Palace on Friday, the King warned the world had \"little time to lose\" in ensuring the safety and security of humanity from AI. The principles include \"Power carries responsibility and should not be unaccountable\" and \"AI should be safe, honest, and transparent by design\"."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+                "cap": "Jensen Huang was one of the AI figures at the King's Dumfries House meeting in September"
+              },
+              {
+                "t": "p",
+                "x": "Google DeepMind boss Sir Demis Hassabis said humans should always be in control of the technology. Stuart Russell, president of the International Association for Safe and Ethical AI, welcomed the principles, saying \"it's about time that governments listen\"."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "빅테크, 국왕 회동 뒤\nAI 원칙 10개 지지",
+          "body": "9월 회의 이름을 딴 Dumfries House 원칙은 인간 중심 AI를 겨냥한다.",
+          "mini_headline": "빅테크, AI 원칙 10개 지지",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+                "cap": "Google의 데미스 하사비스 경(Sir Demis Hassabis, 왼쪽)은 앤디 버넘(Andy Burnham) 총리(오른쪽)와 함께 버킹엄궁(Buckingham Palace)에서 국왕을 만난 테크 리더 가운데 한 명이다"
+              },
+              {
+                "t": "p",
+                "x": "Nvidia, Google, Microsoft 등 빅테크 기업이 Charles III 국왕을 만난 뒤 인공지능(AI) 개발을 이끌 원칙 10가지에 합의했다. Dumfries House 원칙(Dumfries House Principles)은 The Ditchley Foundation이 빅테크 기업·정부·학계 인사들과 함께 만들었다. 이름은 국왕이 9월 에어셔(Ayrshire)의 Dumfries House에서 소집한 정상회의에서 따왔다."
+              },
+              {
+                "t": "p",
+                "x": "국왕은 금요일 버킹엄궁(Buckingham Palace) 연설에서 AI로부터 인류의 안전과 보안을 지키는 데 “지체할 시간이 거의 없다”고 경고했다. 원칙에는 “권력에는 책임이 따르며, 책임을 지지 않는 권력이어서는 안 된다”와 “AI는 설계 단계부터 안전하고 정직하며 투명해야 한다”가 담겼다."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+                "cap": "젠슨 황(Jensen Huang)도 9월 Dumfries House에서 열린 국왕의 회의에 참석한 AI 인사 가운데 한 명이다"
+              },
+              {
+                "t": "p",
+                "x": "Google DeepMind 대표 데미스 하사비스 경(Sir Demis Hassabis)은 이 기술을 언제나 인간이 통제해야 한다고 말했다. International Association for Safe and Ethical AI 회장 스튜어트 러셀(Stuart Russell)은 원칙을 반기며 “이제는 정부가 귀를 기울일 때”라고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "巨大テック、国王と会談後\nAI原則10項目を支持",
+          "body": "9月の国王のAIサミットにちなむDumfries House原則は人間中心のAIを目指す。",
+          "mini_headline": "巨大テック、AI原則10項目を支持",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+                "cap": "Googleのデミス・ハサビス卿(Sir Demis Hassabis、左)は、アンディ・バーナム(Andy Burnham)首相(右)とともにBuckingham Palaceで国王と面会したテック業界のリーダーの一人だ"
+              },
+              {
+                "t": "p",
+                "x": "Nvidia、Google、Microsoftなどの大手テック企業が、国王Charles IIIとの面会後、人工知能(AI)開発の指針となる10の原則に合意した。Dumfries House Principlesは、The Ditchley Foundationが大手テック企業、政府、学術界の関係者とともに策定したもので、国王が9月にAyrshireのDumfries Houseで招集したサミットにちなんで名付けられた。"
+              },
+              {
+                "t": "p",
+                "x": "国王は金曜日のBuckingham Palaceでの演説で、AIから人類の安全と安全保障を確保するうえで「失っている時間はほとんどない」と警告した。原則には「権力には責任が伴い、説明責任を免れてはならない」「AIは設計段階から安全で、誠実で、透明であるべきだ」が含まれる。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+                "cap": "ジェンスン・フアン(Jensen Huang)は、9月にDumfries Houseで開かれた国王の会合に参加したAI関係者の一人だ"
+              },
+              {
+                "t": "p",
+                "x": "Google DeepMindトップのデミス・ハサビス卿(Sir Demis Hassabis)は、人間が常にこの技術を制御すべきだと述べた。International Association for Safe and Ethical AIの会長スチュアート・ラッセル(Stuart Russell)は原則を歓迎し、「そろそろ政府が耳を傾けるべき時だ」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "科技巨头与国王会面后\n支持10条AI原则",
+          "body": "以国王9月AI峰会举办地命名的Dumfries House原则，旨在实现以人为本的AI。",
+          "mini_headline": "科技巨头支持10条AI原则",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+                "cap": "Google的Sir Demis Hassabis（左）是与首相Andy Burnham（右）一同在Buckingham Palace会见国王的科技领袖之一"
+              },
+              {
+                "t": "p",
+                "x": "Nvidia、Google和Microsoft等大型科技公司在会见国王Charles III后，同意了指导人工智能（AI）发展的10条原则。Dumfries House Principles由The Ditchley Foundation与大型科技公司、政府及学术界人士共同起草，并以国王9月在Ayrshire的Dumfries House召集的峰会命名。"
+              },
+              {
+                "t": "p",
+                "x": "国王周五在Buckingham Palace发表讲话时警告称，在确保人类免受AI威胁的安全与保障方面，世界“已没有多少时间可以浪费”。这些原则包括“权力伴随责任，不应不受问责”以及“AI应在设计上做到安全、诚实和透明”。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+                "cap": "Jensen Huang是9月出席国王Dumfries House会议的AI人士之一"
+              },
+              {
+                "t": "p",
+                "x": "Google DeepMind负责人Sir Demis Hassabis表示，人类应始终掌控这项技术。International Association for Safe and Ethical AI主席Stuart Russell对这些原则表示欢迎，称“政府早该倾听了”。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Gigantes tecnológicos respaldan\n10 reglas de AI tras ver al Rey",
+          "body": "Los Principios de Dumfries House, por la cumbre de AI del Rey allí en septiembre, buscan una AI centrada en lo humano.",
+          "mini_headline": "Tecnológicas apoyan 10 reglas de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+                "cap": "Sir Demis Hassabis, de Google (izquierda), fue uno de los líderes tecnológicos que se reunieron con el Rey en Buckingham Palace junto al primer ministro Andy Burnham (derecha)"
+              },
+              {
+                "t": "p",
+                "x": "Grandes tecnológicas como Nvidia, Google y Microsoft han acordado 10 principios para guiar el desarrollo de la inteligencia artificial (AI) tras reunirse con el rey Charles III. Los Dumfries House Principles fueron elaborados por The Ditchley Foundation con grandes tecnológicas, el gobierno y figuras académicas, y llevan el nombre de una cumbre que el Rey convocó en Dumfries House, en Ayrshire, en septiembre."
+              },
+              {
+                "t": "p",
+                "x": "En un discurso en Buckingham Palace el viernes, el Rey advirtió que el mundo tenía \"poco tiempo que perder\" para garantizar la seguridad y protección de la humanidad frente a la AI. Los principios incluyen \"El poder conlleva responsabilidad y no debe estar exento de rendir cuentas\" y \"La AI debe ser segura, honesta y transparente desde su diseño\"."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+                "cap": "Jensen Huang fue una de las figuras de la AI presentes en la reunión del Rey en Dumfries House en septiembre"
+              },
+              {
+                "t": "p",
+                "x": "Sir Demis Hassabis, jefe de Google DeepMind, dijo que los humanos siempre deben tener el control de la tecnología. Stuart Russell, presidente de la International Association for Safe and Ethical AI, celebró los principios y dijo que \"ya es hora de que los gobiernos escuchen\"."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "빅테크, 국왕 회동 뒤\nAI 원칙 10개 지지",
+          "body": "9월 회의 이름을 딴 Dumfries House 원칙은 인간 중심 AI가 목표다.",
+          "mini_headline": "빅테크, AI 원칙 10개 지지",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+                "cap": "Google의 데미스 하사비스 경(Sir Demis Hassabis, 왼쪽)은 앤디 버넘(Andy Burnham) 총리(오른쪽)와 함께 버킹엄궁(Buckingham Palace)에서 국왕을 만난 테크 리더 중 한 명이다"
+              },
+              {
+                "t": "p",
+                "x": "Nvidia, Google, Microsoft 같은 빅테크 기업들이 Charles III 국왕을 만난 뒤 인공지능(AI) 개발을 이끌 10가지 원칙에 합의했다. Dumfries House 원칙(Dumfries House Principles)은 The Ditchley Foundation이 빅테크 기업, 정부, 학계 인사들과 함께 마련했으며, 국왕이 9월 에어셔(Ayrshire)의 Dumfries House에서 소집한 정상회의에서 이름을 따왔다."
+              },
+              {
+                "t": "p",
+                "x": "국왕은 금요일 버킹엄궁(Buckingham Palace) 연설에서 AI로부터 인류의 안전과 보안을 지키는 데 “지체할 시간이 거의 없다”고 경고했다. 원칙에는 “권력에는 책임이 따르며, 책임을 지지 않는 권력이어서는 안 된다”와 “AI는 설계 단계부터 안전하고 정직하며 투명해야 한다”가 포함됐다."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+                "cap": "젠슨 황(Jensen Huang)은 9월 Dumfries House에서 열린 국왕의 회의에 참석한 AI 인사 중 한 명이다"
+              },
+              {
+                "t": "p",
+                "x": "Google DeepMind 대표 데미스 하사비스 경(Sir Demis Hassabis)은 인간이 언제나 이 기술을 통제해야 한다고 말했다. International Association for Safe and Ethical AI 회장 스튜어트 러셀(Stuart Russell)은 원칙을 환영하며 “이제는 정부가 귀를 기울일 때”라고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "巨大テック、国王と会談後\nAI原則10項目を支持",
+          "body": "9月の国王のAIサミットにちなむDumfries House原則は人間中心のAIを目指す。",
+          "mini_headline": "巨大テック、AI原則10項目を支持",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+                "cap": "Googleのデミス・ハサビス卿(Sir Demis Hassabis、左)は、アンディ・バーナム(Andy Burnham)首相(右)とともにBuckingham Palaceで国王と面会したテック業界のリーダーの一人だ"
+              },
+              {
+                "t": "p",
+                "x": "Nvidia、Google、Microsoftなどの大手テック企業が、国王Charles IIIとの面会後、人工知能(AI)開発の指針となる10の原則に合意した。Dumfries House Principlesは、The Ditchley Foundationが大手テック企業、政府、学術界の関係者とともに策定したもので、国王が9月にAyrshireのDumfries Houseで招集したサミットにちなんで名付けられた。"
+              },
+              {
+                "t": "p",
+                "x": "国王は金曜日のBuckingham Palaceでの演説で、AIから人類の安全と安全保障を確保するうえで「失っている時間はほとんどない」と警告した。原則には「権力には責任が伴い、説明責任を免れてはならない」「AIは設計段階から安全で、誠実で、透明であるべきだ」が含まれる。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+                "cap": "ジェンスン・フアン(Jensen Huang)は、9月にDumfries Houseで開かれた国王の会合に参加したAI関係者の一人だ"
+              },
+              {
+                "t": "p",
+                "x": "Google DeepMindトップのデミス・ハサビス卿(Sir Demis Hassabis)は、人間が常にこの技術を制御すべきだと述べた。International Association for Safe and Ethical AIの会長スチュアート・ラッセル(Stuart Russell)は原則を歓迎し、「そろそろ政府が耳を傾けるべき時だ」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "科技巨头与国王会面后\n支持10条AI原则",
+          "body": "以国王9月AI峰会举办地命名的Dumfries House原则，旨在实现以人为本的AI。",
+          "mini_headline": "科技巨头支持10条AI原则",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+                "cap": "Google的Sir Demis Hassabis（左）是与首相Andy Burnham（右）一同在Buckingham Palace会见国王的科技领袖之一"
+              },
+              {
+                "t": "p",
+                "x": "Nvidia、Google和Microsoft等大型科技公司在会见国王Charles III后，同意了指导人工智能（AI）发展的10条原则。Dumfries House Principles由The Ditchley Foundation与大型科技公司、政府及学术界人士共同起草，并以国王9月在Ayrshire的Dumfries House召集的峰会命名。"
+              },
+              {
+                "t": "p",
+                "x": "国王周五在Buckingham Palace发表讲话时警告称，在确保人类免受AI威胁的安全与保障方面，世界“已没有多少时间可以浪费”。这些原则包括“权力伴随责任，不应不受问责”以及“AI应在设计上做到安全、诚实和透明”。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+                "cap": "Jensen Huang是9月出席国王Dumfries House会议的AI人士之一"
+              },
+              {
+                "t": "p",
+                "x": "Google DeepMind负责人Sir Demis Hassabis表示，人类应始终掌控这项技术。International Association for Safe and Ethical AI主席Stuart Russell对这些原则表示欢迎，称“政府早该倾听了”。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Gigantes tecnológicos respaldan\n10 reglas de AI tras ver al Rey",
+          "body": "Los Principios de Dumfries House, por la cumbre de AI del Rey allí en septiembre, buscan una AI centrada en lo humano.",
+          "mini_headline": "Tecnológicas apoyan 10 reglas de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+                "cap": "Sir Demis Hassabis, de Google (izquierda), fue uno de los líderes tecnológicos que se reunieron con el Rey en Buckingham Palace junto al primer ministro Andy Burnham (derecha)"
+              },
+              {
+                "t": "p",
+                "x": "Grandes tecnológicas como Nvidia, Google y Microsoft han acordado 10 principios para guiar el desarrollo de la inteligencia artificial (AI) tras reunirse con el rey Charles III. Los Dumfries House Principles fueron elaborados por The Ditchley Foundation con grandes tecnológicas, el gobierno y figuras académicas, y llevan el nombre de una cumbre que el Rey convocó en Dumfries House, en Ayrshire, en septiembre."
+              },
+              {
+                "t": "p",
+                "x": "En un discurso en Buckingham Palace el viernes, el Rey advirtió que el mundo tenía \"poco tiempo que perder\" para garantizar la seguridad y protección de la humanidad frente a la AI. Los principios incluyen \"El poder conlleva responsabilidad y no debe estar exento de rendir cuentas\" y \"La AI debe ser segura, honesta y transparente desde su diseño\"."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
+                "cap": "Jensen Huang fue una de las figuras de la AI presentes en la reunión del Rey en Dumfries House en septiembre"
+              },
+              {
+                "t": "p",
+                "x": "Sir Demis Hassabis, jefe de Google DeepMind, dijo que los humanos siempre deben tener el control de la tecnología. Stuart Russell, presidente de la International Association for Safe and Ethical AI, celebró los principios y dijo que \"ya es hora de que los gobiernos escuchen\"."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "politics-eu-chip-industrial-ai",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "EU와 기업 여덟 곳\n반도체·산업 AI 시동",
+      "body": "ASML 등 기업은 반도체·AI 사업 효과를 연 최대 €150bn 규모로 본다.",
+      "mini_headline": "EU·기업, 반도체 AI 추진",
+      "tool": "Politics",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
         "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-            "cap": "과학기술정보통신부 [과학기술정보통신부 제공]"
+            "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
           },
           {
             "t": "p",
-            "x": "과학기술정보통신부는 3일 정부안에서 815억원 증액된 29조7천290억원 규모의 내년 예산과 기금운용계획이 전날 국회 본회의 의결을 통해 최종 확정됐다고 밝혔다."
+            "x": "EU와 유럽 기업 여덟 곳이 반도체, 컴퓨팅 인프라, 산업 AI에서 US(미국)·중국과의 격차를 좁히려 프로젝트 여덟 개를 지원한다. Reuters에 따르면 우르줄라 폰데어라이엔(Ursula von der Leyen) 유럽연합 집행위원장은 12월 2일 Paris Tech Creators Summit에서 ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, Siemens의 CEOs와 함께 이 프로젝트들에 힘을 실었다. ASML CEO 크리스토프 푸케(Christophe Fouquet)는 기업들이 연설을 넘어 행동으로 옮겨 가는 중이라고 했다."
           },
           {
             "t": "p",
-            "x": "다만 지난해에 이어 올해도 예산안 통과 이후 공개된 과기정통부 예산 관련 자료는 2페이지 남짓의 개략적인 설명에 그쳐, '깜깜이 예산'이라는 지적도 나올 것으로 보인다."
+            "x": "지금까지 이름이 공개된 프로젝트는 업계가 자금을 대는 반도체 설계 회사 하나뿐이다. 이 회사는 2028년까지 자동차·항공우주·방위·로봇 제조사를 위한 첫 설계를 내놓을 계획이다. 나머지 일곱 개는 컴퓨팅 인프라와 산업 AI에 집중한다. 밑그림은 EU 특사 짐 하게만 스나베(Jim Hagemann Snabe)의 계획으로, 집행위원회가 아직 검토하고 있다. 계획은 제조, 운송, 의료, 농업 등 여섯 개 우선 분야와 반도체, 컴퓨팅 역량, AI 모델 등 네 개 기술 계층을 아우른다."
           },
           {
             "t": "p",
-            "x": "과기정통부에 따르면 내년 예산은 올해 추경 예산 23조8천204억원을 기준으로 5조9천86억원(24.8%↑) 증액됐다."
-          },
-          {
-            "t": "p",
-            "x": "인공지능(AI)과 과학기술을 국가 혁신 엔진으로 삼기 위해 ▲ AI 대전환 ▲ 넥스트(NEXT) 첨단기술 확보 ▲ 과학기술·디지털 기반 균형 성장에 주로 투자한다."
-          },
-          {
-            "t": "p",
-            "x": "내년도 AI 대전환에는 9조4천억원을 투입하게 된다."
-          },
-          {
-            "t": "p",
-            "x": "AI 3대 강국을 목표로 AI 데이터센터 핵심 설루션 국산화, 핵심 분야 피지컬 AI 파운데이션 모델 개발, 차세대 AI 반도체 핵심기술 개발 및 조기 실증 3대 메가프로젝트에 전년 대비 약 5천억원 늘어난 8천억원을 투입한다."
-          },
-          {
-            "t": "p",
-            "x": "그래픽처리장치(GPU)와 고품질 데이터 인프라, 인재 등 지원에는 4조6천억원을 배정했다."
-          },
-          {
-            "t": "p",
-            "x": "소형모듈원자로(SMR) 등 7대 시드 프로젝트에 올해보다 4천억원 늘어난 1조3천억원을 투자하기로 했다."
-          },
-          {
-            "t": "p",
-            "x": "정부출연연구기관 예산은 연구과제중심제도(PBS) 폐지로 늘어난 인건비 예산에 따라 올해 2조6천억원에서 내년 3조2천억원으로 늘어나며, 기초연구에도 2조9천억원을 투입할 예정이다."
-          },
-          {
-            "t": "p",
-            "x": "AI 중심대학 전환 및 육성, 4대 과학기술원 AI 단과대 확충, 국가과학자 지원 및 대통령과학장학금 확대에도 예산이 들어간다."
-          },
-          {
-            "t": "p",
-            "x": "과학기술·디지털 기반 균형성장에는 9천억원을 투자한다."
-          },
-          {
-            "t": "p",
-            "x": "지역 연구개발(R&D)은 올해 대비 1천억원 늘어난 4천억원을 투입하고, 첨단 과학기술 기반 재난·재해 예방, 과학문화 서비스 및 정보통신 보조기기·디지털 배움터 보급 확대 등도 진행하기로 했다."
+            "x": "기업들은 프로젝트별 자금 규모나 후원자를 밝히지 않았다. 이들은 2030년부터 2035년까지 이 노력으로 유럽의 경제 산출이 연간 최대 €150 billion 늘어날 수 있다고 추산한다. 집행위원회는 2027년 3월 다음 단계를 검토한다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "과기정통부 예산 29.7조\nAI 대전환에 무게",
-          "body": "국회가 확정한 과기정통부 내년 예산 29.7조원 중 9.4조원이 AI에 배정됐다.",
-          "mini_headline": "과기정통부 29.7조 확정",
+        "en": {
+          "headline": "EU and eight firms launch\nchip and industrial AI push",
+          "body": "The EU and eight firms including ASML backed eight chip and AI projects the firms say could add up to €150bn a year.",
+          "mini_headline": "EU, firms launch chip AI push",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-                "cap": "과학기술정보통신부 [과학기술정보통신부 제공]"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
               },
               {
                 "t": "p",
-                "x": "과학기술정보통신부는 3일 정부안에서 815억원 증액된 29조7천290억원 규모의 내년 예산과 기금운용계획이 전날 국회 본회의 의결을 통해 최종 확정됐다고 밝혔다."
+                "x": "The EU and eight European companies are backing eight projects to narrow Europe’s gap with the US and China in chips, computing infrastructure, and industrial AI. At the December 2 Paris Tech Creators Summit, European Commission President Ursula von der Leyen endorsed the projects alongside the CEOs of ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, and Siemens, Reuters reported. ASML CEO Christophe Fouquet said the companies were moving from speeches to action."
               },
               {
                 "t": "p",
-                "x": "다만 지난해에 이어 올해도 예산안 통과 이후 공개된 과기정통부 예산 관련 자료는 2페이지 남짓의 개략적인 설명에 그쳐, '깜깜이 예산'이라는 지적도 나올 것으로 보인다."
+                "x": "The only project named so far is an industry-funded chip design firm expected to deliver its first designs by 2028 for automotive, aerospace, defense, and robotics manufacturers. The other seven focus on computing infrastructure and industrial AI. They draw on EU special envoy Jim Hagemann Snabe’s plan, still under Commission review. It covers six priority sectors, including manufacturing, transportation, medicine, and agriculture, and four technology layers, including semiconductors, computing capacity, and AI models."
               },
               {
                 "t": "p",
-                "x": "과기정통부에 따르면 내년 예산은 올해 추경 예산 23조8천204억원을 기준으로 5조9천86억원(24.8%↑) 증액됐다."
-              },
-              {
-                "t": "p",
-                "x": "인공지능(AI)과 과학기술을 국가 혁신 엔진으로 삼기 위해 ▲ AI 대전환 ▲ 넥스트(NEXT) 첨단기술 확보 ▲ 과학기술·디지털 기반 균형 성장에 주로 투자한다."
-              },
-              {
-                "t": "p",
-                "x": "내년도 AI 대전환에는 9조4천억원을 투입하게 된다."
-              },
-              {
-                "t": "p",
-                "x": "AI 3대 강국을 목표로 AI 데이터센터 핵심 설루션 국산화, 핵심 분야 피지컬 AI 파운데이션 모델 개발, 차세대 AI 반도체 핵심기술 개발 및 조기 실증 3대 메가프로젝트에 전년 대비 약 5천억원 늘어난 8천억원을 투입한다."
-              },
-              {
-                "t": "p",
-                "x": "그래픽처리장치(GPU)와 고품질 데이터 인프라, 인재 등 지원에는 4조6천억원을 배정했다."
-              },
-              {
-                "t": "p",
-                "x": "소형모듈원자로(SMR) 등 7대 시드 프로젝트에 올해보다 4천억원 늘어난 1조3천억원을 투자하기로 했다."
-              },
-              {
-                "t": "p",
-                "x": "정부출연연구기관 예산은 연구과제중심제도(PBS) 폐지로 늘어난 인건비 예산에 따라 올해 2조6천억원에서 내년 3조2천억원으로 늘어나며, 기초연구에도 2조9천억원을 투입할 예정이다."
-              },
-              {
-                "t": "p",
-                "x": "AI 중심대학 전환 및 육성, 4대 과학기술원 AI 단과대 확충, 국가과학자 지원 및 대통령과학장학금 확대에도 예산이 들어간다."
-              },
-              {
-                "t": "p",
-                "x": "과학기술·디지털 기반 균형성장에는 9천억원을 투자한다."
-              },
-              {
-                "t": "p",
-                "x": "지역 연구개발(R&D)은 올해 대비 1천억원 늘어난 4천억원을 투입하고, 첨단 과학기술 기반 재난·재해 예방, 과학문화 서비스 및 정보통신 보조기기·디지털 배움터 보급 확대 등도 진행하기로 했다."
+                "x": "The companies haven’t disclosed funding amounts or backers for individual projects. They estimate the effort could add up to €150 billion a year to Europe’s economic output from 2030 to 2035. The Commission will consider next steps in March 2027."
               }
             ]
           }
         },
-        "en": {
-          "headline": "MSIT budget: 29.7 trillion won\nFocus on AI transformation",
-          "body": "Of the 29.7 trillion won MSIT budget for next year approved by the National Assembly, 9.4 trillion won goes to AI.",
-          "mini_headline": "MSIT budget of 29.7 trillion won set",
+        "ko": {
+          "headline": "EU와 기업 여덟 곳\n반도체·산업 AI 시동",
+          "body": "ASML 등 기업은 반도체·AI 사업 효과를 연 최대 €150bn 규모로 본다.",
+          "mini_headline": "EU·기업, 반도체 AI 추진",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-                "cap": "Ministry of Science and ICT [Courtesy of the Ministry of Science and ICT]"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
               },
               {
                 "t": "p",
-                "x": "The Ministry of Science and ICT said on the 3rd that its budget and fund management plan for next year, totaling 29조7천290억원 after an increase of 815억원 over the government's proposal, was finalized by a vote of the National Assembly plenary session the previous day."
+                "x": "EU와 유럽 기업 여덟 곳이 반도체, 컴퓨팅 인프라, 산업 AI에서 US(미국)·중국과의 격차를 좁히려 프로젝트 여덟 개를 지원한다. Reuters에 따르면 우르줄라 폰데어라이엔(Ursula von der Leyen) 유럽연합 집행위원장은 12월 2일 Paris Tech Creators Summit에서 ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, Siemens의 CEOs와 함께 이 프로젝트들에 힘을 실었다. ASML CEO 크리스토프 푸케(Christophe Fouquet)는 기업들이 연설을 넘어 행동으로 옮겨 가는 중이라고 했다."
               },
               {
                 "t": "p",
-                "x": "However, as last year, the ministry's budget materials released after the bill passed amounted to a rough outline of just over 2 pages, which is likely to draw criticism of a 'black-box budget.'"
+                "x": "지금까지 이름이 공개된 프로젝트는 업계가 자금을 대는 반도체 설계 회사 하나뿐이다. 이 회사는 2028년까지 자동차·항공우주·방위·로봇 제조사를 위한 첫 설계를 내놓을 계획이다. 나머지 일곱 개는 컴퓨팅 인프라와 산업 AI에 집중한다. 밑그림은 EU 특사 짐 하게만 스나베(Jim Hagemann Snabe)의 계획으로, 집행위원회가 아직 검토하고 있다. 계획은 제조, 운송, 의료, 농업 등 여섯 개 우선 분야와 반도체, 컴퓨팅 역량, AI 모델 등 네 개 기술 계층을 아우른다."
               },
               {
                 "t": "p",
-                "x": "According to the ministry, next year's budget is up 5조9천86억원 (24.8%↑) from this year's supplementary budget of 23조8천204억원."
-              },
-              {
-                "t": "p",
-                "x": "To make artificial intelligence (AI) and science and technology the engines of national innovation, it will invest mainly in ▲ AI transformation ▲ securing NEXT advanced technologies ▲ balanced growth based on science, technology and digital."
-              },
-              {
-                "t": "p",
-                "x": "Next year, 9조4천억원 will go to AI transformation."
-              },
-              {
-                "t": "p",
-                "x": "With the goal of becoming one of the top 3 AI powers, it will put 8천억원, about 5천억원 more than the previous year, into 3 mega-projects: localizing core AI data center solutions, developing physical AI foundation models in key fields, and developing and quickly demonstrating core next-generation AI chip technologies."
-              },
-              {
-                "t": "p",
-                "x": "It allocated 4조6천억원 to support for graphics processing units (GPU), high-quality data infrastructure and talent."
-              },
-              {
-                "t": "p",
-                "x": "It will invest 1조3천억원, 4천억원 more than this year, in 7 seed projects including small modular reactors (SMR)."
-              },
-              {
-                "t": "p",
-                "x": "The budget for government-funded research institutes will rise from 2조6천억원 this year to 3조2천억원 next year, reflecting higher personnel costs after the abolition of the project-based system (PBS), and 2조9천억원 will go to basic research."
-              },
-              {
-                "t": "p",
-                "x": "Funding will also go to converting and fostering AI-focused universities, expanding AI colleges at the 4 science and technology institutes, supporting national scientists, and expanding the Presidential Science Scholarship."
-              },
-              {
-                "t": "p",
-                "x": "9천억원 will be invested in balanced growth based on science, technology and digital."
-              },
-              {
-                "t": "p",
-                "x": "Regional research and development (R&D) will receive 4천억원, up 1천억원 from this year, and the ministry will also expand disaster prevention based on advanced science and technology, science culture services, and the distribution of information and communications assistive devices and digital learning centers."
+                "x": "기업들은 프로젝트별 자금 규모나 후원자를 밝히지 않았다. 이들은 2030년부터 2035년까지 이 노력으로 유럽의 경제 산출이 연간 최대 €150 billion 늘어날 수 있다고 추산한다. 집행위원회는 2027년 3월 다음 단계를 검토한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "科技情通部予算29.7兆\nAI大転換に重点",
-          "body": "科技情通部の来年度予算29.7兆ウォンが国会で確定し、9.4兆ウォンをAIに配分した。",
-          "mini_headline": "科技情通部予算29.7兆ウォン確定",
+          "headline": "EUと八社、半導体と\n産業AIの推進に着手",
+          "body": "EUとASMLなど八社が、年最大€150bn の効果を見込む半導体・AI計画を支援する。",
+          "mini_headline": "EUと企業、半導体AI推進",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-                "cap": "科学技術情報通信部［科学技術情報通信部提供］"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
               },
               {
                 "t": "p",
-                "x": "科学技術情報通信部は3日、政府案から 815억원 増額された 29조7천290억원 規模の来年度予算と基金運用計画が、前日の国会本会議での議決を経て最終確定したと明らかにした。"
+                "x": "EUと欧州企業八社は、半導体、コンピューティング基盤、産業AIの分野でUSや中国との差を縮めるため、八つのプロジェクトを支援する。Reutersによると、12月2日のParis Tech Creators Summitで、欧州委員会のウルズラ・フォンデアライエン(Ursula von der Leyen)委員長がASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP、SiemensのCEOsとともにこれらのプロジェクトを支持した。ASMLのCEOクリストフ・フーケ(Christophe Fouquet)は、各社が演説から行動に移りつつあると述べた。"
               },
               {
                 "t": "p",
-                "x": "ただし昨年に続き今年も、予算案可決後に公開された同部の予算関連資料は2ページ余りの概略的な説明にとどまり、「ブラックボックス予算」との指摘も出るとみられる。"
+                "x": "これまでに名前が明らかになったのは業界出資の半導体設計会社だけで、2028年までに自動車、航空宇宙、防衛、ロボットの各メーカー向けに最初の設計を提供する見通しだ。残る七つはコンピューティング基盤と産業AIに焦点を当てる。いずれも、欧州委員会がなお検討中のEU特使ジム・ハーゲマン・スナーベ(Jim Hagemann Snabe)の計画に基づく。計画は製造、運輸、医療、農業など六つの優先分野と、半導体、計算能力、AIモデルなど四つの技術レイヤーを対象とする。"
               },
               {
                 "t": "p",
-                "x": "同部によると、来年度予算は今年の補正予算 23조8천204억원 を基準に 5조9천86억원（24.8%↑）増額された。"
-              },
-              {
-                "t": "p",
-                "x": "人工知能（AI）と科学技術を国家革新のエンジンとするため、▲AI大転換 ▲ネクスト（NEXT）先端技術の確保 ▲科学技術・デジタル基盤の均衡成長に主に投資する。"
-              },
-              {
-                "t": "p",
-                "x": "来年度のAI大転換には 9조4천억원 を投じる。"
-              },
-              {
-                "t": "p",
-                "x": "AI 3大強国を目標に、AIデータセンターの中核ソリューション国産化、中核分野のフィジカルAI基盤モデル開発、次世代AI半導体の中核技術開発と早期実証という3大メガプロジェクトに、前年比約 5천억원 増の 8천억원 を投じる。"
-              },
-              {
-                "t": "p",
-                "x": "グラフィックス処理装置（GPU）と高品質データインフラ、人材などの支援には 4조6천억원 を配分した。"
-              },
-              {
-                "t": "p",
-                "x": "小型モジュール炉（SMR）など7大シードプロジェクトには、今年より 4천억원 多い 1조3천억원 を投資することにした。"
-              },
-              {
-                "t": "p",
-                "x": "政府出資研究機関の予算は、研究課題中心制度（PBS）廃止に伴う人件費予算の増加により、今年の 2조6천억원 から来年は 3조2천억원 に増え、基礎研究にも 2조9천억원 を投じる予定だ。"
-              },
-              {
-                "t": "p",
-                "x": "AI中心大学への転換・育成、4大科学技術院のAI単科大学の拡充、国家科学者の支援、大統領科学奨学金の拡大にも予算が充てられる。"
-              },
-              {
-                "t": "p",
-                "x": "科学技術・デジタル基盤の均衡成長には 9천억원 を投資する。"
-              },
-              {
-                "t": "p",
-                "x": "地域研究開発（R&D）には今年比 1천억원 増の 4천억원 を投じ、先端科学技術に基づく災害予防、科学文化サービス、情報通信補助機器・デジタル学習拠点の普及拡大なども進める。"
+                "x": "各社は個別プロジェクトの資金額や出資者を明らかにしていない。この取り組みにより、2030年から2035年にかけて欧州の経済生産を年最大€150 billion 押し上げられると見積もっている。欧州委員会は2027年3月に次の段階を検討する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "科技部预算29.7万亿\n重点投向AI大转型",
-          "body": "国会确定的科技部明年预算29.7万亿韩元中，9.4万亿韩元用于AI。",
-          "mini_headline": "科技部29.7万亿预算获批",
+          "headline": "EU与八家企业启动\n芯片和工业AI计划",
+          "body": "EU与ASML等八家企业支持八个芯片和AI项目，企业称每年最多可带来€150bn 产出。",
+          "mini_headline": "EU与企业推动芯片AI",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-                "cap": "科学技术信息通信部［科学技术信息通信部提供］"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
               },
               {
                 "t": "p",
-                "x": "科学技术信息通信部3日表示，在政府案基础上增加 815억원、规模达 29조7천290억원 的明年预算和基金运用计划，已于前一天经国会全体会议表决最终确定。"
+                "x": "EU与八家欧洲企业正在支持八个项目，以缩小欧洲在芯片、计算基础设施和工业AI领域与US和中国的差距。据Reuters报道，在12月2日的Paris Tech Creators Summit上，欧盟委员会主席Ursula von der Leyen与ASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP和Siemens的CEOs一同为这些项目背书。ASML CEO Christophe Fouquet表示，各公司正从发表讲话转向付诸行动。"
               },
               {
                 "t": "p",
-                "x": "不过，与去年一样，今年预算案通过后公布的科技部预算相关资料仅为2页多的概要说明，预计会招致“暗箱预算”的批评。"
+                "x": "目前唯一公布名称的项目是一家由业界出资的芯片设计公司，预计在2028年前为汽车、航空航天、国防和机器人制造商交付首批设计。其余七个项目聚焦计算基础设施和工业AI。这些项目借鉴了EU特使Jim Hagemann Snabe的计划，该计划仍在欧盟委员会审议中。计划涵盖制造、交通、医疗和农业等六个优先领域，以及半导体、算力和AI模型等四个技术层。"
               },
               {
                 "t": "p",
-                "x": "据科技部介绍，明年预算以今年追加预算 23조8천204억원 为基准，增加了 5조9천86억원（24.8%↑）。"
-              },
-              {
-                "t": "p",
-                "x": "为使人工智能（AI）和科学技术成为国家创新引擎，主要投资于▲AI大转型 ▲确保NEXT尖端技术 ▲以科学技术和数字为基础的均衡增长。"
-              },
-              {
-                "t": "p",
-                "x": "明年AI大转型将投入 9조4천억원。"
-              },
-              {
-                "t": "p",
-                "x": "以跻身AI 3大强国为目标，将向AI数据中心核心解决方案国产化、核心领域物理AI基础模型开发、下一代AI半导体核心技术开发及早期验证这3大超大型项目投入 8천억원，比上年增加约 5천억원。"
-              },
-              {
-                "t": "p",
-                "x": "对图形处理器（GPU）、高质量数据基础设施和人才等的支持拨款 4조6천억원。"
-              },
-              {
-                "t": "p",
-                "x": "决定向小型模块化反应堆（SMR）等7大种子项目投资 1조3천억원，比今年增加 4천억원。"
-              },
-              {
-                "t": "p",
-                "x": "由于废除研究课题中心制度（PBS）导致人员经费预算增加，政府出资研究机构预算将从今年的 2조6천억원 增至明年的 3조2천억원，基础研究也将投入 2조9천억원。"
-              },
-              {
-                "t": "p",
-                "x": "预算还将用于AI中心大学的转型和培育、扩充4大科学技术院的AI学院、支持国家科学家以及扩大总统科学奖学金。"
-              },
-              {
-                "t": "p",
-                "x": "以科学技术和数字为基础的均衡增长将投资 9천억원。"
-              },
-              {
-                "t": "p",
-                "x": "地区研发（R&D）将投入 4천억원，比今年增加 1천억원，并推进基于尖端科技的灾害预防、科学文化服务以及信息通信辅助设备和数字学习场所的普及扩大等。"
+                "x": "各公司尚未披露单个项目的资金数额或出资方。它们估计，这一行动在2030年至2035年间每年最多可为欧洲经济产出增加€150 billion 。欧盟委员会将于2027年3月考虑下一步行动。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El MSIT fija 29.7 billones\nde presupuesto, con foco en AI",
-          "body": "Del presupuesto de 29.7 billones de wones del MSIT aprobado por la Asamblea Nacional, 9.4 billones van a la AI.",
-          "mini_headline": "MSIT: presupuesto de 29.7 billones",
+          "headline": "La EU y ocho empresas impulsan\nchips y AI industrial",
+          "body": "La EU y ocho firmas como ASML respaldan ocho proyectos de chips y AI que, dicen, sumarían hasta €150bn al año.",
+          "mini_headline": "La EU y empresas impulsan chips y AI",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-                "cap": "Ministerio de Ciencia y TIC [Cortesía del Ministerio de Ciencia y TIC]"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Ciencia y TIC informó el día 3 que su presupuesto y su plan de gestión de fondos para el próximo año, por 29조7천290억원 tras un aumento de 815억원 respecto a la propuesta del Gobierno, quedaron aprobados definitivamente en la sesión plenaria de la Asamblea Nacional del día anterior."
+                "x": "La EU y ocho empresas europeas respaldan ocho proyectos para reducir la brecha de Europa con Estados Unidos (US) y China en chips, infraestructura de computación y AI industrial. En la Paris Tech Creators Summit del 2 de diciembre, la presidenta de la Comisión Europea, Ursula von der Leyen, respaldó los proyectos junto a los CEOs de ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP y Siemens, informó Reuters. El CEO de ASML, Christophe Fouquet, dijo que las empresas pasaban de los discursos a la acción."
               },
               {
                 "t": "p",
-                "x": "No obstante, al igual que el año pasado, los documentos sobre el presupuesto del ministerio publicados tras la aprobación se limitaron a una explicación general de poco más de 2 páginas, por lo que se prevén críticas de 'presupuesto opaco'."
+                "x": "El único proyecto identificado hasta ahora es una empresa de diseño de chips financiada por la industria que debería entregar sus primeros diseños en 2028 a fabricantes de automoción, aeroespacial, defensa y robótica. Los otros siete se centran en infraestructura de computación y AI industrial. Se basan en el plan del enviado especial de la EU Jim Hagemann Snabe, aún en revisión por la Comisión. Abarca seis sectores prioritarios, entre ellos manufactura, transporte, medicina y agricultura, y cuatro capas tecnológicas, entre ellas semiconductores, capacidad de cómputo y modelos de AI."
               },
               {
                 "t": "p",
-                "x": "Según el ministerio, el presupuesto del próximo año aumenta en 5조9천86억원 (24.8%↑) respecto al presupuesto suplementario de este año, de 23조8천204억원."
-              },
-              {
-                "t": "p",
-                "x": "Para convertir la inteligencia artificial (AI) y la ciencia y la tecnología en motores de la innovación nacional, invertirá principalmente en ▲ la gran transformación hacia la AI ▲ la obtención de tecnologías avanzadas NEXT ▲ el crecimiento equilibrado basado en la ciencia, la tecnología y lo digital."
-              },
-              {
-                "t": "p",
-                "x": "El próximo año se destinarán 9조4천억원 a la gran transformación hacia la AI."
-              },
-              {
-                "t": "p",
-                "x": "Con el objetivo de situarse entre las 3 mayores potencias de AI, invertirá 8천억원, unos 5천억원 más que el año anterior, en 3 megaproyectos: la localización de soluciones clave para centros de datos de AI, el desarrollo de modelos fundacionales de AI física en áreas clave y el desarrollo y la validación temprana de tecnologías clave de semiconductores de AI de próxima generación."
-              },
-              {
-                "t": "p",
-                "x": "Asignó 4조6천억원 al apoyo a unidades de procesamiento gráfico (GPU), infraestructura de datos de alta calidad y talento."
-              },
-              {
-                "t": "p",
-                "x": "Invertirá 1조3천억원, 4천억원 más que este año, en 7 proyectos semilla, entre ellos los pequeños reactores modulares (SMR)."
-              },
-              {
-                "t": "p",
-                "x": "El presupuesto de los institutos de investigación financiados por el Gobierno pasará de 2조6천억원 este año a 3조2천억원 el próximo, por el aumento de los gastos de personal tras la abolición del sistema basado en proyectos (PBS), y la investigación básica recibirá 2조9천억원."
-              },
-              {
-                "t": "p",
-                "x": "También habrá fondos para la transformación y el fomento de universidades centradas en AI, la ampliación de facultades de AI en los 4 institutos de ciencia y tecnología, el apoyo a científicos nacionales y la ampliación de la Beca Presidencial de Ciencias."
-              },
-              {
-                "t": "p",
-                "x": "Se invertirán 9천억원 en el crecimiento equilibrado basado en la ciencia, la tecnología y lo digital."
-              },
-              {
-                "t": "p",
-                "x": "La investigación y desarrollo regional (R&D) recibirá 4천억원, 1천억원 más que este año, y también se ampliarán la prevención de desastres basada en ciencia y tecnología avanzadas, los servicios de cultura científica y la distribución de dispositivos de asistencia en información y comunicaciones y de espacios de aprendizaje digital."
+                "x": "Las empresas no han revelado montos de financiación ni patrocinadores de cada proyecto. Estiman que el esfuerzo podría sumar hasta €150 billion al año a la producción económica de Europa entre 2030 y 2035. La Comisión estudiará los próximos pasos en marzo de 2027."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "MSIT budget: 29.7 trillion won\nFocus on AI transformation",
-          "body": "Of the 29.7 trillion won MSIT budget for next year approved by the National Assembly, 9.4 trillion won goes to AI.",
-          "mini_headline": "MSIT budget of 29.7 trillion won set",
+        "ko": {
+          "headline": "EU와 기업 여덟 곳\n반도체·산업 AI 시동",
+          "body": "ASML 등 기업은 반도체·AI 사업이 연 최대 €150bn 효과를 낸다고 본다.",
+          "mini_headline": "EU·기업, 반도체 AI 추진",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-                "cap": "Ministry of Science and ICT [Courtesy of the Ministry of Science and ICT]"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
               },
               {
                 "t": "p",
-                "x": "The Ministry of Science and ICT said on the 3rd that its budget and fund management plan for next year, totaling 29조7천290억원 after an increase of 815억원 over the government's proposal, was finalized by a vote of the National Assembly plenary session the previous day."
+                "x": "EU와 유럽 기업 여덟 곳이 반도체, 컴퓨팅 인프라, 산업 AI에서 US(미국)·중국과의 격차를 줄이기 위한 프로젝트 여덟 개를 지원한다. Reuters에 따르면 우르줄라 폰데어라이엔(Ursula von der Leyen) 유럽연합 집행위원장은 12월 2일 Paris Tech Creators Summit에서 ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, Siemens의 CEOs와 함께 이 프로젝트들을 지지했다. ASML CEO 크리스토프 푸케(Christophe Fouquet)는 기업들이 연설에서 행동으로 옮겨 가고 있다고 말했다."
               },
               {
                 "t": "p",
-                "x": "However, as last year, the ministry's budget materials released after the bill passed amounted to a rough outline of just over 2 pages, which is likely to draw criticism of a 'black-box budget.'"
+                "x": "지금까지 이름이 공개된 프로젝트는 업계가 자금을 대는 반도체 설계 회사 하나뿐이며, 2028년까지 자동차·항공우주·방위·로봇 제조사를 위한 첫 설계를 내놓을 예정이다. 나머지 일곱 개는 컴퓨팅 인프라와 산업 AI에 초점을 맞춘다. 이들 프로젝트는 집행위원회가 아직 검토 중인 EU 특사 짐 하게만 스나베(Jim Hagemann Snabe)의 계획을 바탕으로 한다. 이 계획은 제조, 운송, 의료, 농업 등 여섯 개 우선 분야와 반도체, 컴퓨팅 역량, AI 모델 등 네 개 기술 계층을 다룬다."
               },
               {
                 "t": "p",
-                "x": "According to the ministry, next year's budget is up 5조9천86억원 (24.8%↑) from this year's supplementary budget of 23조8천204억원."
-              },
-              {
-                "t": "p",
-                "x": "To make artificial intelligence (AI) and science and technology the engines of national innovation, it will invest mainly in ▲ AI transformation ▲ securing NEXT advanced technologies ▲ balanced growth based on science, technology and digital."
-              },
-              {
-                "t": "p",
-                "x": "Next year, 9조4천억원 will go to AI transformation."
-              },
-              {
-                "t": "p",
-                "x": "With the goal of becoming one of the top 3 AI powers, it will put 8천억원, about 5천억원 more than the previous year, into 3 mega-projects: localizing core AI data center solutions, developing physical AI foundation models in key fields, and developing and quickly demonstrating core next-generation AI chip technologies."
-              },
-              {
-                "t": "p",
-                "x": "It allocated 4조6천억원 to support for graphics processing units (GPU), high-quality data infrastructure and talent."
-              },
-              {
-                "t": "p",
-                "x": "It will invest 1조3천억원, 4천억원 more than this year, in 7 seed projects including small modular reactors (SMR)."
-              },
-              {
-                "t": "p",
-                "x": "The budget for government-funded research institutes will rise from 2조6천억원 this year to 3조2천억원 next year, reflecting higher personnel costs after the abolition of the project-based system (PBS), and 2조9천억원 will go to basic research."
-              },
-              {
-                "t": "p",
-                "x": "Funding will also go to converting and fostering AI-focused universities, expanding AI colleges at the 4 science and technology institutes, supporting national scientists, and expanding the Presidential Science Scholarship."
-              },
-              {
-                "t": "p",
-                "x": "9천억원 will be invested in balanced growth based on science, technology and digital."
-              },
-              {
-                "t": "p",
-                "x": "Regional research and development (R&D) will receive 4천억원, up 1천억원 from this year, and the ministry will also expand disaster prevention based on advanced science and technology, science culture services, and the distribution of information and communications assistive devices and digital learning centers."
+                "x": "기업들은 개별 프로젝트의 자금 규모나 후원자를 공개하지 않았다. 이들은 이 노력이 2030년부터 2035년까지 유럽의 경제 산출을 연간 최대 €150 billion 늘릴 수 있다고 추산한다. 집행위원회는 2027년 3월 다음 단계를 검토한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "科技情通部予算29.7兆\nAI大転換に重点",
-          "body": "科技情通部の来年度予算29.7兆ウォンが国会で確定し、9.4兆ウォンをAIに配分した。",
-          "mini_headline": "科技情通部予算29.7兆ウォン確定",
+          "headline": "EUと八社、半導体と\n産業AIの推進に着手",
+          "body": "EUとASMLなど八社が、年最大€150bn の効果を見込む半導体・AI計画を支援する。",
+          "mini_headline": "EUと企業、半導体AI推進",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-                "cap": "科学技術情報通信部［科学技術情報通信部提供］"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
               },
               {
                 "t": "p",
-                "x": "科学技術情報通信部は3日、政府案から 815억원 増額された 29조7천290억원 規模の来年度予算と基金運用計画が、前日の国会本会議での議決を経て最終確定したと明らかにした。"
+                "x": "EUと欧州企業八社は、半導体、コンピューティング基盤、産業AIの分野でUSや中国との差を縮めるため、八つのプロジェクトを支援する。Reutersによると、12月2日のParis Tech Creators Summitで、欧州委員会のウルズラ・フォンデアライエン(Ursula von der Leyen)委員長がASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP、SiemensのCEOsとともにこれらのプロジェクトを支持した。ASMLのCEOクリストフ・フーケ(Christophe Fouquet)は、各社が演説から行動に移りつつあると述べた。"
               },
               {
                 "t": "p",
-                "x": "ただし昨年に続き今年も、予算案可決後に公開された同部の予算関連資料は2ページ余りの概略的な説明にとどまり、「ブラックボックス予算」との指摘も出るとみられる。"
+                "x": "これまでに名前が明らかになったのは業界出資の半導体設計会社だけで、2028年までに自動車、航空宇宙、防衛、ロボットの各メーカー向けに最初の設計を提供する見通しだ。残る七つはコンピューティング基盤と産業AIに焦点を当てる。いずれも、欧州委員会がなお検討中のEU特使ジム・ハーゲマン・スナーベ(Jim Hagemann Snabe)の計画に基づく。計画は製造、運輸、医療、農業など六つの優先分野と、半導体、計算能力、AIモデルなど四つの技術レイヤーを対象とする。"
               },
               {
                 "t": "p",
-                "x": "同部によると、来年度予算は今年の補正予算 23조8천204억원 を基準に 5조9천86억원（24.8%↑）増額された。"
-              },
-              {
-                "t": "p",
-                "x": "人工知能（AI）と科学技術を国家革新のエンジンとするため、▲AI大転換 ▲ネクスト（NEXT）先端技術の確保 ▲科学技術・デジタル基盤の均衡成長に主に投資する。"
-              },
-              {
-                "t": "p",
-                "x": "来年度のAI大転換には 9조4천억원 を投じる。"
-              },
-              {
-                "t": "p",
-                "x": "AI 3大強国を目標に、AIデータセンターの中核ソリューション国産化、中核分野のフィジカルAI基盤モデル開発、次世代AI半導体の中核技術開発と早期実証という3大メガプロジェクトに、前年比約 5천억원 増の 8천억원 を投じる。"
-              },
-              {
-                "t": "p",
-                "x": "グラフィックス処理装置（GPU）と高品質データインフラ、人材などの支援には 4조6천억원 を配分した。"
-              },
-              {
-                "t": "p",
-                "x": "小型モジュール炉（SMR）など7大シードプロジェクトには、今年より 4천억원 多い 1조3천억원 を投資することにした。"
-              },
-              {
-                "t": "p",
-                "x": "政府出資研究機関の予算は、研究課題中心制度（PBS）廃止に伴う人件費予算の増加により、今年の 2조6천억원 から来年は 3조2천억원 に増え、基礎研究にも 2조9천억원 を投じる予定だ。"
-              },
-              {
-                "t": "p",
-                "x": "AI中心大学への転換・育成、4大科学技術院のAI単科大学の拡充、国家科学者の支援、大統領科学奨学金の拡大にも予算が充てられる。"
-              },
-              {
-                "t": "p",
-                "x": "科学技術・デジタル基盤の均衡成長には 9천억원 を投資する。"
-              },
-              {
-                "t": "p",
-                "x": "地域研究開発（R&D）には今年比 1천억원 増の 4천억원 を投じ、先端科学技術に基づく災害予防、科学文化サービス、情報通信補助機器・デジタル学習拠点の普及拡大なども進める。"
+                "x": "各社は個別プロジェクトの資金額や出資者を明らかにしていない。この取り組みにより、2030年から2035年にかけて欧州の経済生産を年最大€150 billion 押し上げられると見積もっている。欧州委員会は2027年3月に次の段階を検討する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "科技部预算29.7万亿\n重点投向AI大转型",
-          "body": "国会确定的科技部明年预算29.7万亿韩元中，9.4万亿韩元用于AI。",
-          "mini_headline": "科技部29.7万亿预算获批",
+          "headline": "EU与八家企业启动\n芯片和工业AI计划",
+          "body": "EU与ASML等八家企业支持八个芯片和AI项目，企业称每年最多可带来€150bn 产出。",
+          "mini_headline": "EU与企业推动芯片AI",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-                "cap": "科学技术信息通信部［科学技术信息通信部提供］"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
               },
               {
                 "t": "p",
-                "x": "科学技术信息通信部3日表示，在政府案基础上增加 815억원、规模达 29조7천290억원 的明年预算和基金运用计划，已于前一天经国会全体会议表决最终确定。"
+                "x": "EU与八家欧洲企业正在支持八个项目，以缩小欧洲在芯片、计算基础设施和工业AI领域与US和中国的差距。据Reuters报道，在12月2日的Paris Tech Creators Summit上，欧盟委员会主席Ursula von der Leyen与ASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP和Siemens的CEOs一同为这些项目背书。ASML CEO Christophe Fouquet表示，各公司正从发表讲话转向付诸行动。"
               },
               {
                 "t": "p",
-                "x": "不过，与去年一样，今年预算案通过后公布的科技部预算相关资料仅为2页多的概要说明，预计会招致“暗箱预算”的批评。"
+                "x": "目前唯一公布名称的项目是一家由业界出资的芯片设计公司，预计在2028年前为汽车、航空航天、国防和机器人制造商交付首批设计。其余七个项目聚焦计算基础设施和工业AI。这些项目借鉴了EU特使Jim Hagemann Snabe的计划，该计划仍在欧盟委员会审议中。计划涵盖制造、交通、医疗和农业等六个优先领域，以及半导体、算力和AI模型等四个技术层。"
               },
               {
                 "t": "p",
-                "x": "据科技部介绍，明年预算以今年追加预算 23조8천204억원 为基准，增加了 5조9천86억원（24.8%↑）。"
-              },
-              {
-                "t": "p",
-                "x": "为使人工智能（AI）和科学技术成为国家创新引擎，主要投资于▲AI大转型 ▲确保NEXT尖端技术 ▲以科学技术和数字为基础的均衡增长。"
-              },
-              {
-                "t": "p",
-                "x": "明年AI大转型将投入 9조4천억원。"
-              },
-              {
-                "t": "p",
-                "x": "以跻身AI 3大强国为目标，将向AI数据中心核心解决方案国产化、核心领域物理AI基础模型开发、下一代AI半导体核心技术开发及早期验证这3大超大型项目投入 8천억원，比上年增加约 5천억원。"
-              },
-              {
-                "t": "p",
-                "x": "对图形处理器（GPU）、高质量数据基础设施和人才等的支持拨款 4조6천억원。"
-              },
-              {
-                "t": "p",
-                "x": "决定向小型模块化反应堆（SMR）等7大种子项目投资 1조3천억원，比今年增加 4천억원。"
-              },
-              {
-                "t": "p",
-                "x": "由于废除研究课题中心制度（PBS）导致人员经费预算增加，政府出资研究机构预算将从今年的 2조6천억원 增至明年的 3조2천억원，基础研究也将投入 2조9천억원。"
-              },
-              {
-                "t": "p",
-                "x": "预算还将用于AI中心大学的转型和培育、扩充4大科学技术院的AI学院、支持国家科学家以及扩大总统科学奖学金。"
-              },
-              {
-                "t": "p",
-                "x": "以科学技术和数字为基础的均衡增长将投资 9천억원。"
-              },
-              {
-                "t": "p",
-                "x": "地区研发（R&D）将投入 4천억원，比今年增加 1천억원，并推进基于尖端科技的灾害预防、科学文化服务以及信息通信辅助设备和数字学习场所的普及扩大等。"
+                "x": "各公司尚未披露单个项目的资金数额或出资方。它们估计，这一行动在2030年至2035年间每年最多可为欧洲经济产出增加€150 billion 。欧盟委员会将于2027年3月考虑下一步行动。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El MSIT fija 29.7 billones\nde presupuesto, con foco en AI",
-          "body": "Del presupuesto de 29.7 billones de wones del MSIT aprobado por la Asamblea Nacional, 9.4 billones van a la AI.",
-          "mini_headline": "MSIT: presupuesto de 29.7 billones",
+          "headline": "La EU y ocho empresas impulsan\nchips y AI industrial",
+          "body": "La EU y ocho firmas como ASML respaldan ocho proyectos de chips y AI que, dicen, sumarían hasta €150bn al año.",
+          "mini_headline": "La EU y empresas impulsan chips y AI",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-                "cap": "Ministerio de Ciencia y TIC [Cortesía del Ministerio de Ciencia y TIC]"
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Ciencia y TIC informó el día 3 que su presupuesto y su plan de gestión de fondos para el próximo año, por 29조7천290억원 tras un aumento de 815억원 respecto a la propuesta del Gobierno, quedaron aprobados definitivamente en la sesión plenaria de la Asamblea Nacional del día anterior."
+                "x": "La EU y ocho empresas europeas respaldan ocho proyectos para reducir la brecha de Europa con Estados Unidos (US) y China en chips, infraestructura de computación y AI industrial. En la Paris Tech Creators Summit del 2 de diciembre, la presidenta de la Comisión Europea, Ursula von der Leyen, respaldó los proyectos junto a los CEOs de ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP y Siemens, informó Reuters. El CEO de ASML, Christophe Fouquet, dijo que las empresas pasaban de los discursos a la acción."
               },
               {
                 "t": "p",
-                "x": "No obstante, al igual que el año pasado, los documentos sobre el presupuesto del ministerio publicados tras la aprobación se limitaron a una explicación general de poco más de 2 páginas, por lo que se prevén críticas de 'presupuesto opaco'."
+                "x": "El único proyecto identificado hasta ahora es una empresa de diseño de chips financiada por la industria que debería entregar sus primeros diseños en 2028 a fabricantes de automoción, aeroespacial, defensa y robótica. Los otros siete se centran en infraestructura de computación y AI industrial. Se basan en el plan del enviado especial de la EU Jim Hagemann Snabe, aún en revisión por la Comisión. Abarca seis sectores prioritarios, entre ellos manufactura, transporte, medicina y agricultura, y cuatro capas tecnológicas, entre ellas semiconductores, capacidad de cómputo y modelos de AI."
               },
               {
                 "t": "p",
-                "x": "Según el ministerio, el presupuesto del próximo año aumenta en 5조9천86억원 (24.8%↑) respecto al presupuesto suplementario de este año, de 23조8천204억원."
-              },
-              {
-                "t": "p",
-                "x": "Para convertir la inteligencia artificial (AI) y la ciencia y la tecnología en motores de la innovación nacional, invertirá principalmente en ▲ la gran transformación hacia la AI ▲ la obtención de tecnologías avanzadas NEXT ▲ el crecimiento equilibrado basado en la ciencia, la tecnología y lo digital."
-              },
-              {
-                "t": "p",
-                "x": "El próximo año se destinarán 9조4천억원 a la gran transformación hacia la AI."
-              },
-              {
-                "t": "p",
-                "x": "Con el objetivo de situarse entre las 3 mayores potencias de AI, invertirá 8천억원, unos 5천억원 más que el año anterior, en 3 megaproyectos: la localización de soluciones clave para centros de datos de AI, el desarrollo de modelos fundacionales de AI física en áreas clave y el desarrollo y la validación temprana de tecnologías clave de semiconductores de AI de próxima generación."
-              },
-              {
-                "t": "p",
-                "x": "Asignó 4조6천억원 al apoyo a unidades de procesamiento gráfico (GPU), infraestructura de datos de alta calidad y talento."
-              },
-              {
-                "t": "p",
-                "x": "Invertirá 1조3천억원, 4천억원 más que este año, en 7 proyectos semilla, entre ellos los pequeños reactores modulares (SMR)."
-              },
-              {
-                "t": "p",
-                "x": "El presupuesto de los institutos de investigación financiados por el Gobierno pasará de 2조6천억원 este año a 3조2천억원 el próximo, por el aumento de los gastos de personal tras la abolición del sistema basado en proyectos (PBS), y la investigación básica recibirá 2조9천억원."
-              },
-              {
-                "t": "p",
-                "x": "También habrá fondos para la transformación y el fomento de universidades centradas en AI, la ampliación de facultades de AI en los 4 institutos de ciencia y tecnología, el apoyo a científicos nacionales y la ampliación de la Beca Presidencial de Ciencias."
-              },
-              {
-                "t": "p",
-                "x": "Se invertirán 9천억원 en el crecimiento equilibrado basado en la ciencia, la tecnología y lo digital."
-              },
-              {
-                "t": "p",
-                "x": "La investigación y desarrollo regional (R&D) recibirá 4천억원, 1천억원 más que este año, y también se ampliarán la prevención de desastres basada en ciencia y tecnología avanzadas, los servicios de cultura científica y la distribución de dispositivos de asistencia en información y comunicaciones y de espacios de aprendizaje digital."
+                "x": "Las empresas no han revelado montos de financiación ni patrocinadores de cada proyecto. Estiman que el esfuerzo podría sumar hasta €150 billion al año a la producción económica de Europa entre 2030 y 2035. La Comisión estudiará los próximos pasos en marzo de 2027."
               }
             ]
           }
@@ -1279,517 +839,171 @@
       }
     },
     {
-      "id": "politics-amazon-perplexity-agent-suit",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Perplexity 상대\nAmazon iPhone건",
-      "body": "Amazon의 Perplexity 브라우저 청구는 기각, iPhone 건은 남았다.",
-      "mini_headline": "Amazon v. Perplexity 소송 계속",
-      "tool": "Politics",
-      "source": "Courthouse News Service",
-      "url": "https://www.courthousenews.com/amazons-suit-against-perplexity-over-iphone-ai-shopping-assistant-continues/",
-      "accent": "#2ec5c5",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-            "cap": "2022년 3월 18일 독일(Germany) 베를린(Berlin) 인근 Schoenefeld의 Amazon 건물에 Amazon 로고가 걸려 있다. (AP Photo/Michael Sohn, File)"
-          },
-          {
-            "t": "p",
-            "x": "연방 판사가 월요일, Perplexity의 iPhones·iPads용 AI 쇼핑 어시스턴트를 둘러싼 Amazon의 소송을 계속 진행해도 된다고 판결했다. AI-powered(AI 기반) 검색엔진인 Perplexity의 서버가 허가 없이 고객 계정에 접속한다는 Amazon의 주장이 성립한다고 봤다."
-          },
-          {
-            "t": "p",
-            "x": "U.S. 연방지방법원 Maxine Chesney 판사는 연방 컴퓨터 사기·남용법(Computer Fraud and Abuse Act)에 근거한 Amazon의 나머지 청구를 Perplexity 데스크톱 브라우저 부분까지 포함해 기각했다. iPhone 관련 청구는 Amazon의 캘리포니아(California) 주 컴퓨터 사기 청구, 계약 방해(contract-interference) 청구와 함께 살려 뒀다."
-          },
-          {
-            "t": "p",
-            "x": "Chesney 판사는 “Perplexity가 지적하듯 Comet for iOS는 사용자의 프롬프트에 따라 작동하지만, Amazon 서버와 직접 맞닿는 지점은 사용자의 iPhone이나 iPad가 아니라 Perplexity의 서버”라고 판결문에 적었다. Ninth Circuit 연방항소법원은 앞서 8월, Chesney 판사가 3월에 내린 예비적 금지명령을 뒤집은 바 있다."
-          },
-          {
-            "t": "p",
-            "x": "Amazon은 Perplexity가 소송 기간에 Comet for iOS의 AI 에이전트 기능을 꺼 두었다고 밝혔다. 이번 판결로 멈춰 있던 증거개시(discovery) 절차도 다시 열렸다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Amazon suit over Perplexity's\niPhone shopping agent proceeds",
-          "body": "A judge tossed Amazon's claims over Perplexity's desktop browser but let its iPhone shopping agent case proceed.",
-          "mini_headline": "Amazon v. Perplexity proceeds",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-                "cap": "An Amazon logo on the company's building in Schoenefeld near Berlin, Germany, March 18, 2022. (AP Photo/Michael Sohn, File)"
-              },
-              {
-                "t": "p",
-                "x": "Amazon can keep suing Perplexity over its AI shopping assistant on iPhones and iPads, a federal judge ruled Monday, saying the retailer made a case that the AI-powered search engine’s own servers are entering customer accounts without permission."
-              },
-              {
-                "t": "p",
-                "x": "U.S. District Judge Maxine Chesney threw out the rest of Amazon’s claim under the federal Computer Fraud and Abuse Act, including the part covering Perplexity’s desktop browser, but let the iPhone claim proceed, along with Amazon’s California computer fraud claim and its contract-interference claim."
-              },
-              {
-                "t": "p",
-                "x": "“Although, as Perplexity notes, Comet for iOS acts upon prompts from the user, it is Perplexity’s servers — not the user’s iPhone or iPad — that are the direct point of contact with Amazon’s servers,” Chesney wrote. The Ninth Circuit had reversed her March preliminary injunction in August."
-              },
-              {
-                "t": "p",
-                "x": "Amazon says Perplexity has turned off the AI agent features in Comet for iOS while the case is pending. The ruling also lifts a stay on discovery."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Amazon sigue contra Perplexity\npor su agente de compras iPhone",
-          "body": "Un juez archivó la parte del navegador de Perplexity, pero dejó avanzar el caso de Amazon sobre su agente de iPhone.",
-          "mini_headline": "Amazon v. Perplexity sigue adelante",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-                "cap": "Un logotipo de Amazon en el edificio de la empresa en Schoenefeld, cerca de Berlín, Alemania, el 18 de marzo de 2022. (AP Photo/Michael Sohn, File)"
-              },
-              {
-                "t": "p",
-                "x": "Amazon puede seguir demandando a Perplexity por su asistente de compras con AI en iPhones y iPads, dictaminó el lunes un juez federal, al considerar que la minorista argumentó de forma plausible que los propios servidores del buscador AI-powered acceden a cuentas de clientes sin permiso."
-              },
-              {
-                "t": "p",
-                "x": "La jueza de distrito de U.S. Maxine Chesney desestimó el resto de la reclamación de Amazon bajo la ley federal Computer Fraud and Abuse Act, incluida la parte relativa al navegador de escritorio de Perplexity, pero permitió que siguiera la reclamación sobre el iPhone, junto con la reclamación de Amazon por fraude informático en California y la de interferencia contractual."
-              },
-              {
-                "t": "p",
-                "x": "“Aunque, como señala Perplexity, Comet for iOS actúa a partir de las instrucciones del usuario, son los servidores de Perplexity —no el iPhone o el iPad del usuario— el punto de contacto directo con los servidores de Amazon”, escribió Chesney. El Ninth Circuit había revocado en agosto la medida cautelar que ella dictó en marzo."
-              },
-              {
-                "t": "p",
-                "x": "Amazon afirma que Perplexity ha desactivado las funciones de agente de AI de Comet for iOS mientras el caso está pendiente. El fallo también levanta la suspensión de la fase de exhibición de pruebas (discovery)."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Perplexity 상대\nAmazon iPhone건",
-          "body": "Amazon의 Perplexity 브라우저 청구는 기각, iPhone 건은 남았다.",
-          "mini_headline": "Amazon v. Perplexity 소송 계속",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-                "cap": "2022년 3월 18일 독일(Germany) 베를린(Berlin) 인근 Schoenefeld의 Amazon 건물에 Amazon 로고가 걸려 있다. (AP Photo/Michael Sohn, File)"
-              },
-              {
-                "t": "p",
-                "x": "연방 판사가 월요일, Perplexity의 iPhones·iPads용 AI 쇼핑 어시스턴트를 둘러싼 Amazon의 소송을 계속 진행해도 된다고 판결했다. AI-powered(AI 기반) 검색엔진인 Perplexity의 서버가 허가 없이 고객 계정에 접속한다는 Amazon의 주장이 성립한다고 봤다."
-              },
-              {
-                "t": "p",
-                "x": "U.S. 연방지방법원 Maxine Chesney 판사는 연방 컴퓨터 사기·남용법(Computer Fraud and Abuse Act)에 근거한 Amazon의 나머지 청구를 Perplexity 데스크톱 브라우저 부분까지 포함해 기각했다. iPhone 관련 청구는 Amazon의 캘리포니아(California) 주 컴퓨터 사기 청구, 계약 방해(contract-interference) 청구와 함께 살려 뒀다."
-              },
-              {
-                "t": "p",
-                "x": "Chesney 판사는 “Perplexity가 지적하듯 Comet for iOS는 사용자의 프롬프트에 따라 작동하지만, Amazon 서버와 직접 맞닿는 지점은 사용자의 iPhone이나 iPad가 아니라 Perplexity의 서버”라고 판결문에 적었다. Ninth Circuit 연방항소법원은 앞서 8월, Chesney 판사가 3월에 내린 예비적 금지명령을 뒤집은 바 있다."
-              },
-              {
-                "t": "p",
-                "x": "Amazon은 Perplexity가 소송 기간에 Comet for iOS의 AI 에이전트 기능을 꺼 두었다고 밝혔다. 이번 판결로 멈춰 있던 증거개시(discovery) 절차도 다시 열렸다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "iPhone巡るAmazon\n対Perplexity訴訟",
-          "body": "AmazonのPerplexity提訴、ブラウザ分は棄却されiPhone分は継続した。",
-          "mini_headline": "Amazon v. Perplexity訴訟が継続",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-                "cap": "2022年3月18日、ドイツ（Germany）・ベルリン（Berlin）近郊SchoenefeldにあるAmazonの建物に掲げられたAmazonのロゴ。（AP Photo/Michael Sohn, File）"
-              },
-              {
-                "t": "p",
-                "x": "連邦判事は月曜日、iPhonesとiPads向けのAIショッピングアシスタントを巡るAmazonのPerplexityに対する訴訟の継続を認める判断を示した。このAI-powered（AI搭載）検索エンジン自身のサーバーが許可なく顧客アカウントに入り込んでいるという同小売大手の主張に、根拠があるとした。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.連邦地裁のMaxine Chesney判事は、連邦コンピューター詐欺・不正利用防止法（Computer Fraud and Abuse Act）に基づくAmazonの請求のうち、Perplexityのデスクトップブラウザに関する部分を含む残りを退けた。一方でiPhoneに関する請求は、Amazonのカリフォルニア（California）州法上のコンピューター詐欺の請求、契約妨害（contract-interference）の請求とともに継続を認めた。"
-              },
-              {
-                "t": "p",
-                "x": "Chesney判事は「Perplexityが指摘するように、Comet for iOSはユーザーのプロンプトに応じて動作するが、Amazonのサーバーと直接接するのはユーザーのiPhoneやiPadではなく、Perplexityのサーバーである」と記した。第九巡回区控訴裁判所（Ninth Circuit）は8月、同判事が3月に出した仮差し止め命令を覆していた。"
-              },
-              {
-                "t": "p",
-                "x": "Amazonによると、Perplexityは訴訟係属中、Comet for iOSのAIエージェント機能を停止している。今回の判断で証拠開示（discovery）手続きの停止も解除された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Amazon就iPhone\n诉Perplexity继续",
-          "body": "法官驳回Amazon对Perplexity桌面浏览器的诉求，iPhone代理部分继续。",
-          "mini_headline": "Amazon v. Perplexity案继续",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-                "cap": "2022年3月18日，德国（Germany）柏林（Berlin）附近Schoenefeld的Amazon大楼上的Amazon标志。（AP Photo/Michael Sohn, File）"
-              },
-              {
-                "t": "p",
-                "x": "一名联邦法官周一裁定，Amazon可继续就Perplexity在iPhones和iPads上的AI购物助手起诉对方，理由是这家零售商已证明，这款AI-powered（AI驱动）搜索引擎自身的服务器在未经许可的情况下进入客户账户。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.联邦地区法官Maxine Chesney驳回了Amazon依据联邦《计算机欺诈和滥用法》（Computer Fraud and Abuse Act）提出的其余诉求，包括涉及Perplexity桌面浏览器的部分，但允许iPhone相关诉求继续，同时保留Amazon依据加州（California）法律提出的计算机欺诈诉求及干扰合同（contract-interference）诉求。"
-              },
-              {
-                "t": "p",
-                "x": "Chesney写道：“尽管正如Perplexity所指出的，Comet for iOS依据用户的提示行事，但与Amazon服务器直接接触的是Perplexity的服务器，而非用户的iPhone或iPad。”第九巡回上诉法院（Ninth Circuit）曾于8月推翻她3月发出的初步禁令。"
-              },
-              {
-                "t": "p",
-                "x": "Amazon称，案件审理期间Perplexity已关闭Comet for iOS中的AI代理功能。该裁决还解除了对证据开示（discovery）程序的中止。"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "es": {
-          "headline": "Amazon sigue contra Perplexity\npor su agente de compras iPhone",
-          "body": "Un juez archivó la parte del navegador de Perplexity, pero dejó avanzar el caso de Amazon sobre su agente de iPhone.",
-          "mini_headline": "Amazon v. Perplexity sigue adelante",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-                "cap": "Un logotipo de Amazon en el edificio de la empresa en Schoenefeld, cerca de Berlín, Alemania, el 18 de marzo de 2022. (AP Photo/Michael Sohn, File)"
-              },
-              {
-                "t": "p",
-                "x": "Amazon puede seguir demandando a Perplexity por su asistente de compras con AI en iPhones y iPads, dictaminó el lunes un juez federal, al considerar que la minorista argumentó de forma plausible que los propios servidores del buscador AI-powered acceden a cuentas de clientes sin permiso."
-              },
-              {
-                "t": "p",
-                "x": "La jueza de distrito de U.S. Maxine Chesney desestimó el resto de la reclamación de Amazon bajo la ley federal Computer Fraud and Abuse Act, incluida la parte relativa al navegador de escritorio de Perplexity, pero permitió que siguiera la reclamación sobre el iPhone, junto con la reclamación de Amazon por fraude informático en California y la de interferencia contractual."
-              },
-              {
-                "t": "p",
-                "x": "“Aunque, como señala Perplexity, Comet for iOS actúa a partir de las instrucciones del usuario, son los servidores de Perplexity —no el iPhone o el iPad del usuario— el punto de contacto directo con los servidores de Amazon”, escribió Chesney. El Ninth Circuit había revocado en agosto la medida cautelar que ella dictó en marzo."
-              },
-              {
-                "t": "p",
-                "x": "Amazon afirma que Perplexity ha desactivado las funciones de agente de AI de Comet for iOS mientras el caso está pendiente. El fallo también levanta la suspensión de la fase de exhibición de pruebas (discovery)."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Perplexity 상대\nAmazon iPhone건",
-          "body": "Amazon의 Perplexity 브라우저 청구는 기각, iPhone 건은 남았다.",
-          "mini_headline": "Amazon v. Perplexity 소송 계속",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-                "cap": "2022년 3월 18일, 독일(Germany) 베를린(Berlin) 인근 Schoenefeld의 Amazon 건물에 걸린 Amazon 로고. (AP Photo/Michael Sohn, File)"
-              },
-              {
-                "t": "p",
-                "x": "연방 판사는 월요일, Perplexity의 iPhones·iPads용 AI 쇼핑 어시스턴트를 둘러싼 Amazon의 소송을 계속할 수 있다고 판결했다. 이 AI-powered(AI 기반) 검색엔진의 자체 서버가 허가 없이 고객 계정에 들어간다는 이 유통업체의 주장이 성립한다는 이유다."
-              },
-              {
-                "t": "p",
-                "x": "U.S. 연방지방법원의 Maxine Chesney 판사는 연방 컴퓨터 사기·남용법(Computer Fraud and Abuse Act)에 따른 Amazon의 나머지 청구를 Perplexity 데스크톱 브라우저 부분까지 포함해 기각했다. 다만 iPhone 관련 청구는 Amazon의 캘리포니아(California) 주 컴퓨터 사기 청구, 계약 방해(contract-interference) 청구와 함께 유지했다."
-              },
-              {
-                "t": "p",
-                "x": "Chesney 판사는 “Perplexity가 지적하듯 Comet for iOS는 사용자의 프롬프트에 따라 작동하지만, Amazon 서버와 직접 맞닿는 지점은 사용자의 iPhone이나 iPad가 아니라 Perplexity의 서버”라고 썼다. 앞서 Ninth Circuit 연방항소법원은 8월, 그가 3월에 내린 예비적 금지명령을 뒤집었다."
-              },
-              {
-                "t": "p",
-                "x": "Amazon에 따르면 Perplexity는 소송이 진행되는 동안 Comet for iOS의 AI 에이전트 기능을 꺼 두었다. 이번 판결로 증거개시(discovery) 절차 정지도 풀렸다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "iPhone巡るAmazon\n対Perplexity訴訟",
-          "body": "AmazonのPerplexity提訴、ブラウザ分は棄却されiPhone分は継続した。",
-          "mini_headline": "Amazon v. Perplexity訴訟が継続",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-                "cap": "2022年3月18日、ドイツ（Germany）・ベルリン（Berlin）近郊SchoenefeldにあるAmazonの建物に掲げられたAmazonのロゴ。（AP Photo/Michael Sohn, File）"
-              },
-              {
-                "t": "p",
-                "x": "連邦判事は月曜日、iPhonesとiPads向けのAIショッピングアシスタントを巡るAmazonのPerplexityに対する訴訟の継続を認める判断を示した。このAI-powered（AI搭載）検索エンジン自身のサーバーが許可なく顧客アカウントに入り込んでいるという同小売大手の主張に、根拠があるとした。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.連邦地裁のMaxine Chesney判事は、連邦コンピューター詐欺・不正利用防止法（Computer Fraud and Abuse Act）に基づくAmazonの請求のうち、Perplexityのデスクトップブラウザに関する部分を含む残りを退けた。一方でiPhoneに関する請求は、Amazonのカリフォルニア（California）州法上のコンピューター詐欺の請求、契約妨害（contract-interference）の請求とともに継続を認めた。"
-              },
-              {
-                "t": "p",
-                "x": "Chesney判事は「Perplexityが指摘するように、Comet for iOSはユーザーのプロンプトに応じて動作するが、Amazonのサーバーと直接接するのはユーザーのiPhoneやiPadではなく、Perplexityのサーバーである」と記した。第九巡回区控訴裁判所（Ninth Circuit）は8月、同判事が3月に出した仮差し止め命令を覆していた。"
-              },
-              {
-                "t": "p",
-                "x": "Amazonによると、Perplexityは訴訟係属中、Comet for iOSのAIエージェント機能を停止している。今回の判断で証拠開示（discovery）手続きの停止も解除された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Amazon就iPhone\n诉Perplexity继续",
-          "body": "法官驳回Amazon对Perplexity桌面浏览器的诉求，iPhone代理部分继续。",
-          "mini_headline": "Amazon v. Perplexity案继续",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-                "cap": "2022年3月18日，德国（Germany）柏林（Berlin）附近Schoenefeld的Amazon大楼上的Amazon标志。（AP Photo/Michael Sohn, File）"
-              },
-              {
-                "t": "p",
-                "x": "一名联邦法官周一裁定，Amazon可继续就Perplexity在iPhones和iPads上的AI购物助手起诉对方，理由是这家零售商已证明，这款AI-powered（AI驱动）搜索引擎自身的服务器在未经许可的情况下进入客户账户。"
-              },
-              {
-                "t": "p",
-                "x": "U.S.联邦地区法官Maxine Chesney驳回了Amazon依据联邦《计算机欺诈和滥用法》（Computer Fraud and Abuse Act）提出的其余诉求，包括涉及Perplexity桌面浏览器的部分，但允许iPhone相关诉求继续，同时保留Amazon依据加州（California）法律提出的计算机欺诈诉求及干扰合同（contract-interference）诉求。"
-              },
-              {
-                "t": "p",
-                "x": "Chesney写道：“尽管正如Perplexity所指出的，Comet for iOS依据用户的提示行事，但与Amazon服务器直接接触的是Perplexity的服务器，而非用户的iPhone或iPad。”第九巡回上诉法院（Ninth Circuit）曾于8月推翻她3月发出的初步禁令。"
-              },
-              {
-                "t": "p",
-                "x": "Amazon称，案件审理期间Perplexity已关闭Comet for iOS中的AI代理功能。该裁决还解除了对证据开示（discovery）程序的中止。"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "politics-ulsan-deepfake-candidate-fine",
+      "id": "politics-ai-campaign-song",
       "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "딥페이크 표지 영상 유포\n입후보 예정자 벌금형",
-      "body": "울산지법이 AI 표시 없이 딥페이크를 퍼뜨린 입후보 예정자에게 벌금형을 선고했다.",
-      "mini_headline": "딥페이크 유포 벌금형",
+      "headline": "공소청, AI 선거송\n기소유예 처분",
+      "body": "공소청은 AI를 음원 제작 수단으로만 쓴 경우 처벌 필요성이 낮다고 봤다.",
+      "mini_headline": "AI 선거송 기소유예",
       "tool": "Politics",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203048600057",
-      "accent": "#f5a623",
+      "source": "매일경제",
+      "url": "https://m.mk.co.kr/amp/12226144",
+      "accent": "#eb367f",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-            "cap": "울산지법 [연합뉴스 자료사진]"
+            "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+            "cap": "서울 서초구 공소청 깃발이 휘날리고 있다. [사진=연합뉴스]"
           },
           {
             "t": "p",
-            "x": "올해 6·3 지방선거를 앞두고 인공지능(AI) 딥페이크 기술로 자신이 유명 해외 시사주간지 표지 인물로 선정된 것처럼 영상을 제작해 유포한 입후보 예정자에게 벌금형이 선고됐다. 울산지법 형사12부(이영제 부장판사)는 공직선거법 위반 혐의로 재판에 넘겨진 A씨에게 벌금 200만원을 선고했다."
+            "x": "공소청이 6·3 지방선거 당시 인공지능(AI)으로 선거송을 제작·유포해 공직선거법 위반 혐의로 고발된 사건 가운데 AI 기술을 악용하지 않은 경우 원칙적으로 기소유예 처분을 내린 것으로 파악됐다. 공소청도 선관위와 마찬가지로 선거법 위반 혐의가 인정된다고 봤으나, AI를 음원 제작 수단으로 활용하는 데 그쳤다면 형사처벌의 필요성은 낮다고 판단했다."
           },
           {
             "t": "p",
-            "x": "울산 모 구청장 선거 입후보 예정자였던 A씨는 올해 1월 휴대전화 앱으로 미국 유명 주간지 표지에 자기 얼굴을 합성하고 '세계를 주목시킨 울산의 리더'라는 문구를 써넣었다. 딥페이크 영상물은 '인공지능 기술 등을 이용해 만든 가상의 정보'라는 문구를 상시 표기해야 하는데도, A씨는 아무 표시 없이 SNS에 열흘가량 영상을 게시했다."
+            "x": "선관위는 AI로 만든 음성이 실제 사람의 목소리와 구별하기 어려울 경우 딥페이크 선거운동에 해당한다고 보고 관련 사건을 고발했다. 공직선거법 제82조의8은 선거일 90일 전부터 선거일까지 이런 행위를 금지하며, 위반 시 법정형은 7년 이하의 징역 또는 1000만원 이상 5000만원 이하의 벌금이다."
           },
           {
             "t": "p",
-            "x": "선관위는 올해 2월 A씨를 경찰에 고발했는데, 딥페이크 허위사실 공표 가중 처벌 규정이 2023년 12월 28일 신설된 후 첫 고발 사례였다. 선관위는 과태료 500만원도 부과했다."
-          },
-          {
-            "t": "p",
-            "x": "재판부는 \"딥페이크 영상은 유권자가 그 진위를 판별하기 매우 어렵고 ... 선거 결과에 치명적 왜곡을 초래할 수 있다\"고 양형 이유를 밝혔다. 다만 A씨가 직후 선거 출마를 포기한 점은 참작했다."
+            "x": "공소청은 특정 가수의 목소리를 모방해 해당 가수가 후보자를 지지하는 것처럼 꾸몄다면 유권자의 판단을 왜곡할 수 있지만, 가수나 성우 대신 AI로 음원을 제작한 경우에는 선거의 공정성을 훼손할 우려가 상대적으로 작다고 봤다. 공소청 내부에서는 AI 기술의 발전을 반영해 공직선거법을 개정할 필요가 있다는 의견도 제기된 것으로 전해졌다."
           }
         ]
       },
       "text": {
         "ko": {
-          "headline": "딥페이크 표지 영상 유포\n입후보 예정자 벌금형",
-          "body": "울산지법이 AI 표시 없이 딥페이크를 퍼뜨린 입후보 예정자에게 벌금형을 선고했다.",
-          "mini_headline": "딥페이크 유포 벌금형",
+          "headline": "공소청, AI 선거송\n기소유예 처분",
+          "body": "공소청은 AI를 음원 제작 수단으로만 쓴 경우 처벌 필요성이 낮다고 봤다.",
+          "mini_headline": "AI 선거송 기소유예",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-                "cap": "울산지법 [연합뉴스 자료사진]"
+                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+                "cap": "서울 서초구 공소청 깃발이 휘날리고 있다. [사진=연합뉴스]"
               },
               {
                 "t": "p",
-                "x": "올해 6·3 지방선거를 앞두고 인공지능(AI) 딥페이크 기술로 자신이 유명 해외 시사주간지 표지 인물로 선정된 것처럼 영상을 제작해 유포한 입후보 예정자에게 벌금형이 선고됐다. 울산지법 형사12부(이영제 부장판사)는 공직선거법 위반 혐의로 재판에 넘겨진 A씨에게 벌금 200만원을 선고했다."
+                "x": "공소청이 6·3 지방선거 당시 인공지능(AI)으로 선거송을 제작·유포해 공직선거법 위반 혐의로 고발된 사건 가운데 AI 기술을 악용하지 않은 경우 원칙적으로 기소유예 처분을 내린 것으로 파악됐다. 공소청도 선관위와 마찬가지로 선거법 위반 혐의가 인정된다고 봤으나, AI를 음원 제작 수단으로 활용하는 데 그쳤다면 형사처벌의 필요성은 낮다고 판단했다."
               },
               {
                 "t": "p",
-                "x": "울산 모 구청장 선거 입후보 예정자였던 A씨는 올해 1월 휴대전화 앱으로 미국 유명 주간지 표지에 자기 얼굴을 합성하고 '세계를 주목시킨 울산의 리더'라는 문구를 써넣었다. 딥페이크 영상물은 '인공지능 기술 등을 이용해 만든 가상의 정보'라는 문구를 상시 표기해야 하는데도, A씨는 아무 표시 없이 SNS에 열흘가량 영상을 게시했다."
+                "x": "선관위는 AI로 만든 음성이 실제 사람의 목소리와 구별하기 어려울 경우 딥페이크 선거운동에 해당한다고 보고 관련 사건을 고발했다. 공직선거법 제82조의8은 선거일 90일 전부터 선거일까지 이런 행위를 금지하며, 위반 시 법정형은 7년 이하의 징역 또는 1000만원 이상 5000만원 이하의 벌금이다."
               },
               {
                 "t": "p",
-                "x": "선관위는 올해 2월 A씨를 경찰에 고발했는데, 딥페이크 허위사실 공표 가중 처벌 규정이 2023년 12월 28일 신설된 후 첫 고발 사례였다. 선관위는 과태료 500만원도 부과했다."
-              },
-              {
-                "t": "p",
-                "x": "재판부는 \"딥페이크 영상은 유권자가 그 진위를 판별하기 매우 어렵고 ... 선거 결과에 치명적 왜곡을 초래할 수 있다\"고 양형 이유를 밝혔다. 다만 A씨가 직후 선거 출마를 포기한 점은 참작했다."
+                "x": "공소청은 특정 가수의 목소리를 모방해 해당 가수가 후보자를 지지하는 것처럼 꾸몄다면 유권자의 판단을 왜곡할 수 있지만, 가수나 성우 대신 AI로 음원을 제작한 경우에는 선거의 공정성을 훼손할 우려가 상대적으로 작다고 봤다. 공소청 내부에서는 AI 기술의 발전을 반영해 공직선거법을 개정할 필요가 있다는 의견도 제기된 것으로 전해졌다."
               }
             ]
           }
         },
         "en": {
-          "headline": "Would-be candidate fined over\ndeepfake magazine-cover video",
-          "body": "The Ulsan District Court fined a would-be candidate who spread a deepfake without an AI label.",
-          "mini_headline": "Fine for spreading deepfake",
+          "headline": "Prosecutors defer charges over\nAI campaign songs",
+          "body": "The prosecution service saw little need to punish cases where AI was used only as a tool to produce music.",
+          "mini_headline": "AI campaign song charges deferred",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-                "cap": "Ulsan District Court [Yonhap News file photo]"
+                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+                "cap": "The flag of the Public Prosecution Service flies in Seocho-gu, Seoul. [Photo=Yonhap News]"
               },
               {
                 "t": "p",
-                "x": "A would-be candidate who, ahead of this year's June 3 local elections, used artificial intelligence (AI) deepfake technology to make and spread a video presenting themselves as the cover figure of a famous foreign current-affairs weekly has been fined. Criminal Division 12 of the Ulsan District Court (presiding judge Lee Young-je) sentenced A, who was indicted for violating the Public Official Election Act, to a fine of 200만원."
+                "x": "The Public Prosecution Service has, as a rule, suspended indictment in cases filed under the Public Official Election Act over campaign songs made and spread with artificial intelligence (AI) during the 6·3 local elections, where AI technology was not abused. Like the National Election Commission, the service found the election-law violations were established, but judged there was little need for criminal punishment if AI was merely used as a means of producing the music."
               },
               {
                 "t": "p",
-                "x": "A, then a prospective candidate for head of a district office in Ulsan, used a mobile phone app in January this year to put A's own face on the cover of a famous American weekly and add the phrase 'Ulsan's leader who caught the world's attention.' Although deepfake videos must always carry the phrase 'virtual information created using artificial intelligence technology, etc.,' A posted the video on SNS for about ten days without any label."
+                "x": "The National Election Commission filed the complaints on the view that AI-made voices that are hard to tell apart from a real person's voice amount to deepfake campaigning. Article 82-8 of the Public Official Election Act bans such acts from 90 days before an election through election day, with a statutory penalty of up to 7 years in prison or a fine of between 1000만원 and 5000만원."
               },
               {
                 "t": "p",
-                "x": "The election commission reported A to the police in February this year, the first such complaint since a provision imposing heavier penalties for publishing false information via deepfakes was introduced on December 28, 2023. The commission also imposed an administrative fine of 500만원."
-              },
-              {
-                "t": "p",
-                "x": "Explaining the sentence, the court said \"deepfake videos are very difficult for voters to judge as true or false ... and can cause fatal distortion of election results.\" It did, however, take into account that A gave up running in the election shortly afterward."
+                "x": "The service held that imitating a particular singer's voice to make it look as if the singer backs a candidate could distort voters' judgment, but that producing music with AI in place of a singer or voice actor poses a relatively small risk to election fairness. Some within the service have reportedly argued that the Public Official Election Act should be amended to reflect advances in AI technology."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ディープフェイク表紙動画\n立候補予定者に罰金刑",
-          "body": "蔚山地裁は、AI表示なしでディープフェイクを広めた立候補予定者に罰金刑を言い渡した。",
-          "mini_headline": "ディープフェイク拡散で罰金刑",
+          "headline": "AI選挙ソングを\n公訴庁が起訴猶予",
+          "body": "公訴庁は、AIを音源制作の手段としてのみ使った場合は処罰の必要性が低いと判断した。",
+          "mini_headline": "AI選挙ソング起訴猶予",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-                "cap": "蔚山地裁［聯合ニュース資料写真］"
+                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+                "cap": "ソウル・瑞草区の公訴庁の旗がはためいている。[写真=聯合ニュース]"
               },
               {
                 "t": "p",
-                "x": "今年の6・3地方選挙を前に、人工知能（AI）のディープフェイク技術を使い、自身が有名な海外時事週刊誌の表紙人物に選ばれたかのような動画を作成・拡散した立候補予定者に罰金刑が言い渡された。蔚山地裁刑事12部（イ・ヨンジェ裁判長）は、公職選挙法違反の罪で起訴されたA氏に罰金 200만원 を言い渡した。"
+                "x": "公訴庁は、6·3地方選挙の際に人工知能(AI)で選挙ソングを制作・拡散したとして公職選挙法違反の疑いで告発された事件のうち、AI技術を悪用していないケースについて、原則として起訴猶予処分としたことが分かった。公訴庁も選管と同様に選挙法違反の疑いは認められるとみたが、AIを音源制作の手段として使ったにとどまるなら、刑事処罰の必要性は低いと判断した。"
               },
               {
                 "t": "p",
-                "x": "蔚山のある区長選挙の立候補予定者だったA氏は今年1月、スマートフォンのアプリで米国の有名週刊誌の表紙に自分の顔を合成し、「世界を注目させた蔚山のリーダー」という文言を書き入れた。ディープフェイク動画には「人工知能技術などを用いて作成された仮想の情報」という文言を常時表示しなければならないにもかかわらず、A氏は何の表示もないままSNSに十日ほど動画を掲載した。"
+                "x": "選管は、AIで作った音声が実在の人物の声と区別しにくい場合はディープフェイク選挙運動にあたるとして、関連事件を告発した。公職選挙法第82条の8は選挙日の90日前から選挙日までこうした行為を禁じており、違反時の法定刑は7年以下の懲役または1000만원以上5000만원以下の罰金だ。"
               },
               {
                 "t": "p",
-                "x": "選挙管理委員会は今年2月にA氏を警察に告発したが、これはディープフェイクによる虚偽事実公表の加重処罰規定が2023年12月28日に新設されて以降、初の告発事例だった。選管は過料 500만원 も科した。"
-              },
-              {
-                "t": "p",
-                "x": "裁判部は「ディープフェイク動画は有権者がその真偽を見分けるのが非常に難しく ... 選挙結果に致命的な歪みをもたらしかねない」と量刑理由を述べた。ただし、A氏がその直後に出馬を断念した点は考慮した。"
+                "x": "公訴庁は、特定の歌手の声をまねてその歌手が候補者を支持しているように装えば有権者の判断をゆがめうるが、歌手や声優の代わりにAIで音源を制作した場合は、選挙の公正性を損なうおそれは相対的に小さいとみた。公訴庁内部では、AI技術の発展を反映して公職選挙法を改正する必要があるとの意見も出ているという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "散布深度伪造封面视频\n准候选人被判罚金",
-          "body": "蔚山地方法院对未标注AI而散布深度伪造内容的准候选人判处罚金。",
-          "mini_headline": "散布深度伪造被判罚金",
+          "headline": "公诉厅对AI竞选歌曲\n作出缓起诉处分",
+          "body": "公诉厅认为，仅将AI用作音源制作手段的情形，处罚必要性较低。",
+          "mini_headline": "AI竞选歌曲获缓起诉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-                "cap": "蔚山地方法院［韩联社资料图片］"
+                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+                "cap": "首尔瑞草区公诉厅的旗帜在飘扬。[图片=韩联社]"
               },
               {
                 "t": "p",
-                "x": "今年6·3地方选举前夕，一名准候选人利用人工智能（AI）深度伪造技术制作并散布视频，使自己看似被选为某知名海外时事周刊的封面人物，被判处罚金。蔚山地方法院刑事12部（审判长이영제）以违反《公职选举法》罪，对被起诉的A某判处罚金 200만원。"
+                "x": "据了解，在6·3地方选举期间因使用人工智能（AI）制作并传播竞选歌曲、被以涉嫌违反《公职选举法》举报的案件中，对于未滥用AI技术的情形，公诉厅原则上作出了缓起诉处分。公诉厅与选举管理委员会一样，认为违反选举法的嫌疑成立，但判断如果只是把AI用作音源制作手段，刑事处罚的必要性较低。"
               },
               {
                 "t": "p",
-                "x": "A某曾是蔚山某区厅长选举的准候选人，今年1月用手机应用将自己的脸合成到美国某知名周刊封面上，并写上“令世界瞩目的蔚山领袖”字样。按规定，深度伪造视频须始终标注“利用人工智能技术等制作的虚拟信息”字样，但A某未作任何标注，在SNS上发布该视频约十天。"
+                "x": "选举管理委员会认为，若AI生成的声音难以与真人声音区分，即属于深度伪造竞选活动，并据此举报了相关案件。《公职选举法》第82条之8禁止在选举日前90日至选举日期间实施此类行为，违者法定刑为7年以下有期徒刑或1000만원以上5000만원以下罚金。"
               },
               {
                 "t": "p",
-                "x": "选举管理委员会于今年2月向警方举报A某，这是2023年12月28日新设深度伪造发布虚假事实加重处罚规定后的首起举报案例。选管委还对其处以 500만원 罚款。"
-              },
-              {
-                "t": "p",
-                "x": "法院在说明量刑理由时表示：“深度伪造视频让选民极难辨别真伪 ... 可能导致选举结果遭到致命扭曲。”不过，法院也考虑了A某随即放弃参选这一情节。"
+                "x": "公诉厅认为，如果模仿特定歌手的声音、伪装成该歌手支持候选人，可能扭曲选民的判断；但用AI代替歌手或配音演员制作音源的情形，损害选举公正性的风险相对较小。据悉，公诉厅内部也有意见认为，有必要修改《公职选举法》以反映AI技术的发展。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Multan a aspirante por difundir\nun video deepfake de portada",
-          "body": "El Tribunal de Distrito de Ulsan multó a un aspirante a candidato que difundió un deepfake sin la etiqueta de AI.",
-          "mini_headline": "Multa por difundir un deepfake",
+          "headline": "La Fiscalía suspende cargos por\ncanciones electorales con AI",
+          "body": "La Fiscalía consideró poco necesario castigar los casos en que la AI solo se usó como herramienta para producir música.",
+          "mini_headline": "Suspensión de cargos por canciones con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-                "cap": "Tribunal de Distrito de Ulsan [Foto de archivo de Yonhap News]"
+                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+                "cap": "La bandera de la Fiscalía ondea en Seocho-gu, Seúl. [Foto=Yonhap News]"
               },
               {
                 "t": "p",
-                "x": "Un aspirante a candidato que, antes de las elecciones locales del 3 de junio (6·3) de este año, creó y difundió con tecnología deepfake de inteligencia artificial (AI) un video en el que aparecía como si hubiera sido elegido figura de portada de un conocido semanario internacional de actualidad ha sido condenado a una multa. La Sala Penal 12 del Tribunal de Distrito de Ulsan (presidida por el juez Lee Young-je) impuso una multa de 200만원 a A, procesado por infringir la Ley de Elecciones de Cargos Públicos."
+                "x": "Se ha sabido que la Fiscalía suspendió, como norma general, la acusación en los casos denunciados por presunta infracción de la Ley de Elecciones para Cargos Públicos por crear y difundir canciones electorales con inteligencia artificial (AI) durante las elecciones locales del 6·3, cuando no hubo un uso abusivo de la tecnología de AI. Al igual que la Comisión Electoral, la Fiscalía consideró acreditada la presunta infracción de la ley electoral, pero juzgó que la necesidad de una sanción penal era baja si la AI se limitó a ser un medio para producir la música."
               },
               {
                 "t": "p",
-                "x": "A, que aspiraba a la jefatura de un distrito de Ulsan, usó en enero de este año una aplicación del teléfono móvil para colocar su propio rostro en la portada de un conocido semanario estadounidense y añadir la frase 'el líder de Ulsan que atrajo la atención del mundo'. Aunque los videos deepfake deben llevar siempre la leyenda 'información virtual creada mediante tecnología de inteligencia artificial, etc.', A publicó el video en SNS durante unos diez días sin ninguna indicación."
+                "x": "La Comisión Electoral denunció los casos al considerar que, si una voz creada con AI es difícil de distinguir de la voz de una persona real, constituye una campaña electoral con deepfake. El artículo 82-8 de la Ley de Elecciones para Cargos Públicos prohíbe estos actos desde 90 días antes de la elección hasta el día de la votación, y la pena prevista es de hasta 7 años de prisión o una multa de entre 1000만원 y 5000만원."
               },
               {
                 "t": "p",
-                "x": "La comisión electoral denunció a A ante la policía en febrero de este año, el primer caso de denuncia desde que el 28 de diciembre de 2023 se creó la norma que agrava las penas por difundir hechos falsos mediante deepfakes. La comisión también le impuso una sanción administrativa de 500만원."
-              },
-              {
-                "t": "p",
-                "x": "El tribunal explicó su sentencia señalando que \"los videos deepfake hacen muy difícil que los votantes distingan su veracidad ... y pueden causar una distorsión fatal en los resultados electorales\". No obstante, tuvo en cuenta que A renunció a presentarse a las elecciones poco después."
+                "x": "La Fiscalía consideró que imitar la voz de un cantante concreto para simular que apoya a un candidato podría distorsionar el juicio de los votantes, pero que producir música con AI en lugar de un cantante o un actor de doblaje supone un riesgo relativamente menor para la equidad electoral. Según se informó, dentro de la Fiscalía también se planteó la necesidad de reformar la Ley de Elecciones para Cargos Públicos para reflejar el avance de la tecnología de AI."
               }
             ]
           }
@@ -1797,125 +1011,561 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "Would-be candidate fined over\ndeepfake magazine-cover video",
-          "body": "The Ulsan District Court fined a would-be candidate who spread a deepfake without an AI label.",
-          "mini_headline": "Fine for spreading deepfake",
+          "headline": "Prosecutors defer charges over\nAI campaign songs",
+          "body": "The prosecution service saw little need to punish cases where AI was used only as a tool to produce music.",
+          "mini_headline": "AI campaign song charges deferred",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-                "cap": "Ulsan District Court [Yonhap News file photo]"
+                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+                "cap": "The flag of the Public Prosecution Service flies in Seocho-gu, Seoul. [Photo=Yonhap News]"
               },
               {
                 "t": "p",
-                "x": "A would-be candidate who, ahead of this year's June 3 local elections, used artificial intelligence (AI) deepfake technology to make and spread a video presenting themselves as the cover figure of a famous foreign current-affairs weekly has been fined. Criminal Division 12 of the Ulsan District Court (presiding judge Lee Young-je) sentenced A, who was indicted for violating the Public Official Election Act, to a fine of 200만원."
+                "x": "The Public Prosecution Service has, as a rule, suspended indictment in cases filed under the Public Official Election Act over campaign songs made and spread with artificial intelligence (AI) during the 6·3 local elections, where AI technology was not abused. Like the National Election Commission, the service found the election-law violations were established, but judged there was little need for criminal punishment if AI was merely used as a means of producing the music."
               },
               {
                 "t": "p",
-                "x": "A, then a prospective candidate for head of a district office in Ulsan, used a mobile phone app in January this year to put A's own face on the cover of a famous American weekly and add the phrase 'Ulsan's leader who caught the world's attention.' Although deepfake videos must always carry the phrase 'virtual information created using artificial intelligence technology, etc.,' A posted the video on SNS for about ten days without any label."
+                "x": "The National Election Commission filed the complaints on the view that AI-made voices that are hard to tell apart from a real person's voice amount to deepfake campaigning. Article 82-8 of the Public Official Election Act bans such acts from 90 days before an election through election day, with a statutory penalty of up to 7 years in prison or a fine of between 1000만원 and 5000만원."
               },
               {
                 "t": "p",
-                "x": "The election commission reported A to the police in February this year, the first such complaint since a provision imposing heavier penalties for publishing false information via deepfakes was introduced on December 28, 2023. The commission also imposed an administrative fine of 500만원."
-              },
-              {
-                "t": "p",
-                "x": "Explaining the sentence, the court said \"deepfake videos are very difficult for voters to judge as true or false ... and can cause fatal distortion of election results.\" It did, however, take into account that A gave up running in the election shortly afterward."
+                "x": "The service held that imitating a particular singer's voice to make it look as if the singer backs a candidate could distort voters' judgment, but that producing music with AI in place of a singer or voice actor poses a relatively small risk to election fairness. Some within the service have reportedly argued that the Public Official Election Act should be amended to reflect advances in AI technology."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ディープフェイク表紙動画\n立候補予定者に罰金刑",
-          "body": "蔚山地裁は、AI表示なしでディープフェイクを広めた立候補予定者に罰金刑を言い渡した。",
-          "mini_headline": "ディープフェイク拡散で罰金刑",
+          "headline": "AI選挙ソングを\n公訴庁が起訴猶予",
+          "body": "公訴庁は、AIを音源制作の手段としてのみ使った場合は処罰の必要性が低いと判断した。",
+          "mini_headline": "AI選挙ソング起訴猶予",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-                "cap": "蔚山地裁［聯合ニュース資料写真］"
+                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+                "cap": "ソウル・瑞草区の公訴庁の旗がはためいている。[写真=聯合ニュース]"
               },
               {
                 "t": "p",
-                "x": "今年の6・3地方選挙を前に、人工知能（AI）のディープフェイク技術を使い、自身が有名な海外時事週刊誌の表紙人物に選ばれたかのような動画を作成・拡散した立候補予定者に罰金刑が言い渡された。蔚山地裁刑事12部（イ・ヨンジェ裁判長）は、公職選挙法違反の罪で起訴されたA氏に罰金 200만원 を言い渡した。"
+                "x": "公訴庁は、6·3地方選挙の際に人工知能(AI)で選挙ソングを制作・拡散したとして公職選挙法違反の疑いで告発された事件のうち、AI技術を悪用していないケースについて、原則として起訴猶予処分としたことが分かった。公訴庁も選管と同様に選挙法違反の疑いは認められるとみたが、AIを音源制作の手段として使ったにとどまるなら、刑事処罰の必要性は低いと判断した。"
               },
               {
                 "t": "p",
-                "x": "蔚山のある区長選挙の立候補予定者だったA氏は今年1月、スマートフォンのアプリで米国の有名週刊誌の表紙に自分の顔を合成し、「世界を注目させた蔚山のリーダー」という文言を書き入れた。ディープフェイク動画には「人工知能技術などを用いて作成された仮想の情報」という文言を常時表示しなければならないにもかかわらず、A氏は何の表示もないままSNSに十日ほど動画を掲載した。"
+                "x": "選管は、AIで作った音声が実在の人物の声と区別しにくい場合はディープフェイク選挙運動にあたるとして、関連事件を告発した。公職選挙法第82条の8は選挙日の90日前から選挙日までこうした行為を禁じており、違反時の法定刑は7年以下の懲役または1000만원以上5000만원以下の罰金だ。"
               },
               {
                 "t": "p",
-                "x": "選挙管理委員会は今年2月にA氏を警察に告発したが、これはディープフェイクによる虚偽事実公表の加重処罰規定が2023年12月28日に新設されて以降、初の告発事例だった。選管は過料 500만원 も科した。"
-              },
-              {
-                "t": "p",
-                "x": "裁判部は「ディープフェイク動画は有権者がその真偽を見分けるのが非常に難しく ... 選挙結果に致命的な歪みをもたらしかねない」と量刑理由を述べた。ただし、A氏がその直後に出馬を断念した点は考慮した。"
+                "x": "公訴庁は、特定の歌手の声をまねてその歌手が候補者を支持しているように装えば有権者の判断をゆがめうるが、歌手や声優の代わりにAIで音源を制作した場合は、選挙の公正性を損なうおそれは相対的に小さいとみた。公訴庁内部では、AI技術の発展を反映して公職選挙法を改正する必要があるとの意見も出ているという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "散布深度伪造封面视频\n准候选人被判罚金",
-          "body": "蔚山地方法院对未标注AI而散布深度伪造内容的准候选人判处罚金。",
-          "mini_headline": "散布深度伪造被判罚金",
+          "headline": "公诉厅对AI竞选歌曲\n作出缓起诉处分",
+          "body": "公诉厅认为，仅将AI用作音源制作手段的情形，处罚必要性较低。",
+          "mini_headline": "AI竞选歌曲获缓起诉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-                "cap": "蔚山地方法院［韩联社资料图片］"
+                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+                "cap": "首尔瑞草区公诉厅的旗帜在飘扬。[图片=韩联社]"
               },
               {
                 "t": "p",
-                "x": "今年6·3地方选举前夕，一名准候选人利用人工智能（AI）深度伪造技术制作并散布视频，使自己看似被选为某知名海外时事周刊的封面人物，被判处罚金。蔚山地方法院刑事12部（审判长이영제）以违反《公职选举法》罪，对被起诉的A某判处罚金 200만원。"
+                "x": "据了解，在6·3地方选举期间因使用人工智能（AI）制作并传播竞选歌曲、被以涉嫌违反《公职选举法》举报的案件中，对于未滥用AI技术的情形，公诉厅原则上作出了缓起诉处分。公诉厅与选举管理委员会一样，认为违反选举法的嫌疑成立，但判断如果只是把AI用作音源制作手段，刑事处罚的必要性较低。"
               },
               {
                 "t": "p",
-                "x": "A某曾是蔚山某区厅长选举的准候选人，今年1月用手机应用将自己的脸合成到美国某知名周刊封面上，并写上“令世界瞩目的蔚山领袖”字样。按规定，深度伪造视频须始终标注“利用人工智能技术等制作的虚拟信息”字样，但A某未作任何标注，在SNS上发布该视频约十天。"
+                "x": "选举管理委员会认为，若AI生成的声音难以与真人声音区分，即属于深度伪造竞选活动，并据此举报了相关案件。《公职选举法》第82条之8禁止在选举日前90日至选举日期间实施此类行为，违者法定刑为7年以下有期徒刑或1000만원以上5000만원以下罚金。"
               },
               {
                 "t": "p",
-                "x": "选举管理委员会于今年2月向警方举报A某，这是2023年12月28日新设深度伪造发布虚假事实加重处罚规定后的首起举报案例。选管委还对其处以 500만원 罚款。"
-              },
-              {
-                "t": "p",
-                "x": "法院在说明量刑理由时表示：“深度伪造视频让选民极难辨别真伪 ... 可能导致选举结果遭到致命扭曲。”不过，法院也考虑了A某随即放弃参选这一情节。"
+                "x": "公诉厅认为，如果模仿特定歌手的声音、伪装成该歌手支持候选人，可能扭曲选民的判断；但用AI代替歌手或配音演员制作音源的情形，损害选举公正性的风险相对较小。据悉，公诉厅内部也有意见认为，有必要修改《公职选举法》以反映AI技术的发展。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Multan a aspirante por difundir\nun video deepfake de portada",
-          "body": "El Tribunal de Distrito de Ulsan multó a un aspirante a candidato que difundió un deepfake sin la etiqueta de AI.",
-          "mini_headline": "Multa por difundir un deepfake",
+          "headline": "La Fiscalía suspende cargos por\ncanciones electorales con AI",
+          "body": "La Fiscalía consideró poco necesario castigar los casos en que la AI solo se usó como herramienta para producir música.",
+          "mini_headline": "Suspensión de cargos por canciones con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-                "cap": "Tribunal de Distrito de Ulsan [Foto de archivo de Yonhap News]"
+                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
+                "cap": "La bandera de la Fiscalía ondea en Seocho-gu, Seúl. [Foto=Yonhap News]"
               },
               {
                 "t": "p",
-                "x": "Un aspirante a candidato que, antes de las elecciones locales del 3 de junio (6·3) de este año, creó y difundió con tecnología deepfake de inteligencia artificial (AI) un video en el que aparecía como si hubiera sido elegido figura de portada de un conocido semanario internacional de actualidad ha sido condenado a una multa. La Sala Penal 12 del Tribunal de Distrito de Ulsan (presidida por el juez Lee Young-je) impuso una multa de 200만원 a A, procesado por infringir la Ley de Elecciones de Cargos Públicos."
+                "x": "Se ha sabido que la Fiscalía suspendió, como norma general, la acusación en los casos denunciados por presunta infracción de la Ley de Elecciones para Cargos Públicos por crear y difundir canciones electorales con inteligencia artificial (AI) durante las elecciones locales del 6·3, cuando no hubo un uso abusivo de la tecnología de AI. Al igual que la Comisión Electoral, la Fiscalía consideró acreditada la presunta infracción de la ley electoral, pero juzgó que la necesidad de una sanción penal era baja si la AI se limitó a ser un medio para producir la música."
               },
               {
                 "t": "p",
-                "x": "A, que aspiraba a la jefatura de un distrito de Ulsan, usó en enero de este año una aplicación del teléfono móvil para colocar su propio rostro en la portada de un conocido semanario estadounidense y añadir la frase 'el líder de Ulsan que atrajo la atención del mundo'. Aunque los videos deepfake deben llevar siempre la leyenda 'información virtual creada mediante tecnología de inteligencia artificial, etc.', A publicó el video en SNS durante unos diez días sin ninguna indicación."
+                "x": "La Comisión Electoral denunció los casos al considerar que, si una voz creada con AI es difícil de distinguir de la voz de una persona real, constituye una campaña electoral con deepfake. El artículo 82-8 de la Ley de Elecciones para Cargos Públicos prohíbe estos actos desde 90 días antes de la elección hasta el día de la votación, y la pena prevista es de hasta 7 años de prisión o una multa de entre 1000만원 y 5000만원."
               },
               {
                 "t": "p",
-                "x": "La comisión electoral denunció a A ante la policía en febrero de este año, el primer caso de denuncia desde que el 28 de diciembre de 2023 se creó la norma que agrava las penas por difundir hechos falsos mediante deepfakes. La comisión también le impuso una sanción administrativa de 500만원."
+                "x": "La Fiscalía consideró que imitar la voz de un cantante concreto para simular que apoya a un candidato podría distorsionar el juicio de los votantes, pero que producir música con AI en lugar de un cantante o un actor de doblaje supone un riesgo relativamente menor para la equidad electoral. Según se informó, dentro de la Fiscalía también se planteó la necesidad de reformar la Ley de Elecciones para Cargos Públicos para reflejar el avance de la tecnología de AI."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "politics-school-ai-use-guide",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "교육부, 초중고교에\nAI 활용 가이드 배포",
+      "body": "2027학년도 1학기부터 초·중·고 교사와 학생은 정부 AI 안내서를 참고한다.",
+      "mini_headline": "초중고 AI 가이드 배포",
+      "tool": "Politics",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204061300530",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+            "cap": "인공지능 (PG)"
+          },
+          {
+            "t": "p",
+            "x": "2027학년도 1학기부터 전국 초·중·고교 교사와 학생들은 인공지능(AI)을 활용할 때 정부가 마련한 안내서를 참고하게 된다."
+          },
+          {
+            "t": "p",
+            "x": "교육부와 과학기술정보통신부는 4일 서울 중구 서울스퀘어에서 양 부처 차관 공동 주재로 'AI 인재 양성 협력 전담팀(TF)' 제2차 회의를 열고 '초·중등 생성형 AI 활용 가이드'의 개발 추진 현황과 향후 배포 계획을 공유했다. 이 안내서는 학교에서 학생과 교사가 안전하고 효과적으로 생성형 AI를 활용할 수 있도록 지원하기 위해 개발 중인 자료다."
+          },
+          {
+            "t": "p",
+            "x": "안내서는 학생용과 교사용이 각각 마련된다. 학생용은 학생들이 생성형 AI를 주체적이고 안전하게 사용하는 사례 중심의 내용으로 구성되고, 교사용은 교원이 수업 등 교육 활동에 AI를 적용할 때 고려 사항을 제시하는 데 중점을 뒀다."
+          },
+          {
+            "t": "p",
+            "x": "교육부 관계자는 \"학생과 교사를 위한 안내서가 AI 환각(할루시네이션·잘못된 정보를 그럴듯하게 제시하는 것) 현상 등 문제 상황을 예방하고 대처하는 데 도움이 될 것\"이라고 말했다. 양 부처는 올해 안으로 최종안을 확정한 뒤 학교 현장에 배포할 계획이다."
+          },
+          {
+            "t": "img",
+            "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+            "cap": "인간 - AI 조화 (PG)"
+          },
+          {
+            "t": "p",
+            "x": "양 부처는 교육부의 AI 거점대학(3개교)과 과기정통부의 AI 중심대학(18개교), 과학기술원의 AI 단과대학(4개교) 등의 사업과 '국가 AI 인재 양성 전략(안)'의 방향도 논의했다."
+          },
+          {
+            "t": "p",
+            "x": "최은옥 교육부 장관 직무대행은 \"AI 시대의 인재 양성은 학생들이 기술을 안전하고 책임 있게 활용하는 것에서 시작해 대학의 전문적인 교육·연구로 이어져야 한다\"고 말했다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "교육부, 초중고교에\nAI 활용 가이드 배포",
+          "body": "2027학년도 1학기부터 초·중·고 교사와 학생은 정부 AI 안내서를 참고한다.",
+          "mini_headline": "초중고 AI 가이드 배포",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+                "cap": "인공지능 (PG)"
               },
               {
                 "t": "p",
-                "x": "El tribunal explicó su sentencia señalando que \"los videos deepfake hacen muy difícil que los votantes distingan su veracidad ... y pueden causar una distorsión fatal en los resultados electorales\". No obstante, tuvo en cuenta que A renunció a presentarse a las elecciones poco después."
+                "x": "2027학년도 1학기부터 전국 초·중·고교 교사와 학생들은 인공지능(AI)을 활용할 때 정부가 마련한 안내서를 참고하게 된다."
+              },
+              {
+                "t": "p",
+                "x": "교육부와 과학기술정보통신부는 4일 서울 중구 서울스퀘어에서 양 부처 차관 공동 주재로 'AI 인재 양성 협력 전담팀(TF)' 제2차 회의를 열고 '초·중등 생성형 AI 활용 가이드'의 개발 추진 현황과 향후 배포 계획을 공유했다. 이 안내서는 학교에서 학생과 교사가 안전하고 효과적으로 생성형 AI를 활용할 수 있도록 지원하기 위해 개발 중인 자료다."
+              },
+              {
+                "t": "p",
+                "x": "안내서는 학생용과 교사용이 각각 마련된다. 학생용은 학생들이 생성형 AI를 주체적이고 안전하게 사용하는 사례 중심의 내용으로 구성되고, 교사용은 교원이 수업 등 교육 활동에 AI를 적용할 때 고려 사항을 제시하는 데 중점을 뒀다."
+              },
+              {
+                "t": "p",
+                "x": "교육부 관계자는 \"학생과 교사를 위한 안내서가 AI 환각(할루시네이션·잘못된 정보를 그럴듯하게 제시하는 것) 현상 등 문제 상황을 예방하고 대처하는 데 도움이 될 것\"이라고 말했다. 양 부처는 올해 안으로 최종안을 확정한 뒤 학교 현장에 배포할 계획이다."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+                "cap": "인간 - AI 조화 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "양 부처는 교육부의 AI 거점대학(3개교)과 과기정통부의 AI 중심대학(18개교), 과학기술원의 AI 단과대학(4개교) 등의 사업과 '국가 AI 인재 양성 전략(안)'의 방향도 논의했다."
+              },
+              {
+                "t": "p",
+                "x": "최은옥 교육부 장관 직무대행은 \"AI 시대의 인재 양성은 학생들이 기술을 안전하고 책임 있게 활용하는 것에서 시작해 대학의 전문적인 교육·연구로 이어져야 한다\"고 말했다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Education ministry to issue\nAI guide for schools",
+          "body": "From semester 1 of the 2027 school year, school teachers and students will consult a government AI guide.",
+          "mini_headline": "AI guide for schools",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+                "cap": "Artificial intelligence (PG)"
+              },
+              {
+                "t": "p",
+                "x": "From semester 1 of the 2027 school year, teachers and students at elementary, middle and high schools nationwide will refer to a government-prepared guide when using artificial intelligence (AI)."
+              },
+              {
+                "t": "p",
+                "x": "The Ministry of Education and the Ministry of Science and ICT held the 2nd meeting of the 'AI talent development cooperation task force (TF)' on the 4th at Seoul Square in Jung-gu, Seoul, co-chaired by the vice ministers of both ministries, and shared the development status and future distribution plan of the 'Generative AI Use Guide for Elementary and Secondary Schools.' The guide is being developed to help students and teachers use generative AI safely and effectively at school."
+              },
+              {
+                "t": "p",
+                "x": "Separate versions are being prepared for students and teachers. The student version centers on examples of students using generative AI independently and safely, while the teacher version focuses on points educators should consider when applying AI to classes and other educational activities."
+              },
+              {
+                "t": "p",
+                "x": "An Education Ministry official said, \"The guides for students and teachers will help prevent and respond to problems such as AI hallucination (presenting incorrect information in a plausible way).\" The two ministries plan to finalize the guide within this year and then distribute it to schools."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+                "cap": "Human - AI harmony (PG)"
+              },
+              {
+                "t": "p",
+                "x": "The two ministries also discussed programs including the Education Ministry's AI hub universities (3 schools), the Science Ministry's AI-centered universities (18 schools) and the science and technology institutes' AI colleges (4 schools), as well as the direction of the 'National AI Talent Development Strategy (draft).'"
+              },
+              {
+                "t": "p",
+                "x": "Choi Eun-ok, acting Minister of Education, said, \"Talent development in the AI era should begin with students using technology safely and responsibly, and lead on to specialized education and research at universities.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "韓国教育部、小中高に\nAI活用ガイド配布",
+          "body": "2027学年度1学期から、小中高の教師と生徒は政府のAI案内書を参考にする。",
+          "mini_headline": "小中高AIガイド配布",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+                "cap": "人工知能 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "2027学年度1学期から、全国の小・中・高校の教師と生徒は、人工知能(AI)を活用する際に政府が用意した案内書を参考にすることになる。"
+              },
+              {
+                "t": "p",
+                "x": "教育部と科学技術情報通信部は4日、ソウル中区のソウルスクエアで両省の次官が共同主宰する「AI人材育成協力専担チーム(TF)」第2回会議を開き、「小・中等生成AI活用ガイド」の開発推進状況と今後の配布計画を共有した。この案内書は、学校で生徒と教師が安全かつ効果的に生成AIを活用できるよう支援するために開発中の資料だ。"
+              },
+              {
+                "t": "p",
+                "x": "案内書は生徒用と教師用がそれぞれ用意される。生徒用は生徒が生成AIを主体的かつ安全に使う事例を中心とした内容で構成され、教師用は教員が授業など教育活動にAIを適用する際の考慮事項を示すことに重点を置いた。"
+              },
+              {
+                "t": "p",
+                "x": "教育部の関係者は「生徒と教師のための案内書が、AIのハルシネーション(誤った情報をもっともらしく提示すること)現象など問題状況の予防と対処に役立つだろう」と述べた。両省は年内に最終案を確定した後、学校現場に配布する計画だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+                "cap": "人間 - AI調和 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "両省は教育部のAI拠点大学(3校)と科学技術情報通信部のAI中心大学(18校)、科学技術院のAI単科大学(4校)などの事業と、「国家AI人材育成戦略(案)」の方向性についても議論した。"
+              },
+              {
+                "t": "p",
+                "x": "チェ・ウンオク教育部長官職務代行は「AI時代の人材育成は、学生が技術を安全かつ責任をもって活用することから始まり、大学の専門的な教育・研究へとつながるべきだ」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "韩国教育部向中小学\n发布AI使用指南",
+          "body": "自2027学年度第1学期起，中小学师生将参考政府编制的AI指南。",
+          "mini_headline": "中小学AI指南发布",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+                "cap": "人工智能 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "自2027学年度第1学期起，全国中小学师生在使用人工智能(AI)时，将参考政府编制的指南。"
+              },
+              {
+                "t": "p",
+                "x": "韩国教育部与科学技术信息通信部4日在首尔中区首尔广场召开由两部次官共同主持的“AI人才培养合作专责小组(TF)”第2次会议，通报了《中小学生成式AI使用指南》的开发进展及今后的发放计划。该指南是为帮助学校师生安全、有效地使用生成式AI而正在开发的材料。"
+              },
+              {
+                "t": "p",
+                "x": "指南分为学生版和教师版。学生版以学生自主、安全使用生成式AI的案例为主要内容，教师版则侧重于提示教师在课堂等教育活动中应用AI时的注意事项。"
+              },
+              {
+                "t": "p",
+                "x": "教育部相关人士表示：“面向学生和教师的指南将有助于预防和应对AI幻觉（以看似合理的方式呈现错误信息）等问题情况。”两部计划在年内确定最终方案后发放至学校。"
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+                "cap": "人类 - AI和谐 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "两部还讨论了教育部的AI据点大学(3所)、科学技术信息通信部的AI中心大学(18所)、科学技术院的AI单科学院(4所)等项目，以及《国家AI人才培养战略(草案)》的方向。"
+              },
+              {
+                "t": "p",
+                "x": "韩国教育部长官职务代理崔恩玉表示：“AI时代的人才培养应从学生安全、负责任地使用技术开始，并延伸至大学的专业教育与研究。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Ministerio de Educación lanza\nguía de uso de AI en escuelas",
+          "body": "Desde el semestre 1 del curso 2027, docentes y alumnos de primaria y secundaria consultarán una guía oficial de AI.",
+          "mini_headline": "Guía de AI para escuelas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+                "cap": "Inteligencia artificial (PG)"
+              },
+              {
+                "t": "p",
+                "x": "Desde el semestre 1 del curso 2027, los docentes y alumnos de primaria y secundaria de todo el país consultarán una guía elaborada por el Gobierno cuando utilicen inteligencia artificial (AI)."
+              },
+              {
+                "t": "p",
+                "x": "El Ministerio de Educación y el Ministerio de Ciencia y TIC celebraron el día 4 en Seoul Square, en el distrito de Jung-gu de Seúl, la 2.ª reunión del 'equipo de trabajo de cooperación para la formación de talento en AI (TF)', copresidida por los viceministros de ambas carteras, y compartieron el estado de desarrollo y el plan de distribución de la 'Guía de uso de AI generativa para primaria y secundaria'. La guía se elabora para ayudar a alumnos y docentes a usar la AI generativa de forma segura y eficaz en la escuela."
+              },
+              {
+                "t": "p",
+                "x": "Habrá una versión para alumnos y otra para docentes. La de alumnos se centra en casos de uso autónomo y seguro de la AI generativa, mientras que la de docentes pone el acento en los aspectos que el profesorado debe considerar al aplicar la AI en clase y otras actividades educativas."
+              },
+              {
+                "t": "p",
+                "x": "Un funcionario del Ministerio de Educación afirmó: \"Las guías para alumnos y docentes ayudarán a prevenir y afrontar problemas como las alucinaciones de la AI (presentar información errónea de forma verosímil)\". Ambos ministerios prevén aprobar la versión final dentro de este año y distribuirla después en los centros escolares."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+                "cap": "Armonía humano - AI (PG)"
+              },
+              {
+                "t": "p",
+                "x": "Ambos ministerios debatieron además programas como las universidades de referencia en AI del Ministerio de Educación (3 centros), las universidades centradas en AI del Ministerio de Ciencia (18 centros) y las facultades de AI de los institutos de ciencia y tecnología (4 centros), así como la orientación de la 'Estrategia nacional de formación de talento en AI (borrador)'."
+              },
+              {
+                "t": "p",
+                "x": "Choi Eun-ok, responsable en funciones del Ministerio de Educación, dijo: \"La formación de talento en la era de la AI debe empezar por que los alumnos usen la tecnología de forma segura y responsable, y continuar con la educación e investigación especializadas en las universidades\"."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Education ministry to issue\nAI guide for schools",
+          "body": "From semester 1 of the 2027 school year, school teachers and students will consult a government AI guide.",
+          "mini_headline": "AI guide for schools",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+                "cap": "Artificial intelligence (PG)"
+              },
+              {
+                "t": "p",
+                "x": "From semester 1 of the 2027 school year, teachers and students at elementary, middle and high schools nationwide will refer to a government-prepared guide when using artificial intelligence (AI)."
+              },
+              {
+                "t": "p",
+                "x": "The Ministry of Education and the Ministry of Science and ICT held the 2nd meeting of the 'AI talent development cooperation task force (TF)' on the 4th at Seoul Square in Jung-gu, Seoul, co-chaired by the vice ministers of both ministries, and shared the development status and future distribution plan of the 'Generative AI Use Guide for Elementary and Secondary Schools.' The guide is being developed to help students and teachers use generative AI safely and effectively at school."
+              },
+              {
+                "t": "p",
+                "x": "Separate versions are being prepared for students and teachers. The student version centers on examples of students using generative AI independently and safely, while the teacher version focuses on points educators should consider when applying AI to classes and other educational activities."
+              },
+              {
+                "t": "p",
+                "x": "An Education Ministry official said, \"The guides for students and teachers will help prevent and respond to problems such as AI hallucination (presenting incorrect information in a plausible way).\" The two ministries plan to finalize the guide within this year and then distribute it to schools."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+                "cap": "Human - AI harmony (PG)"
+              },
+              {
+                "t": "p",
+                "x": "The two ministries also discussed programs including the Education Ministry's AI hub universities (3 schools), the Science Ministry's AI-centered universities (18 schools) and the science and technology institutes' AI colleges (4 schools), as well as the direction of the 'National AI Talent Development Strategy (draft).'"
+              },
+              {
+                "t": "p",
+                "x": "Choi Eun-ok, acting Minister of Education, said, \"Talent development in the AI era should begin with students using technology safely and responsibly, and lead on to specialized education and research at universities.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "韓国教育部、小中高に\nAI活用ガイド配布",
+          "body": "2027学年度1学期から、小中高の教師と生徒は政府のAI案内書を参考にする。",
+          "mini_headline": "小中高AIガイド配布",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+                "cap": "人工知能 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "2027学年度1学期から、全国の小・中・高校の教師と生徒は、人工知能(AI)を活用する際に政府が用意した案内書を参考にすることになる。"
+              },
+              {
+                "t": "p",
+                "x": "教育部と科学技術情報通信部は4日、ソウル中区のソウルスクエアで両省の次官が共同主宰する「AI人材育成協力専担チーム(TF)」第2回会議を開き、「小・中等生成AI活用ガイド」の開発推進状況と今後の配布計画を共有した。この案内書は、学校で生徒と教師が安全かつ効果的に生成AIを活用できるよう支援するために開発中の資料だ。"
+              },
+              {
+                "t": "p",
+                "x": "案内書は生徒用と教師用がそれぞれ用意される。生徒用は生徒が生成AIを主体的かつ安全に使う事例を中心とした内容で構成され、教師用は教員が授業など教育活動にAIを適用する際の考慮事項を示すことに重点を置いた。"
+              },
+              {
+                "t": "p",
+                "x": "教育部の関係者は「生徒と教師のための案内書が、AIのハルシネーション(誤った情報をもっともらしく提示すること)現象など問題状況の予防と対処に役立つだろう」と述べた。両省は年内に最終案を確定した後、学校現場に配布する計画だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+                "cap": "人間 - AI調和 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "両省は教育部のAI拠点大学(3校)と科学技術情報通信部のAI中心大学(18校)、科学技術院のAI単科大学(4校)などの事業と、「国家AI人材育成戦略(案)」の方向性についても議論した。"
+              },
+              {
+                "t": "p",
+                "x": "チェ・ウンオク教育部長官職務代行は「AI時代の人材育成は、学生が技術を安全かつ責任をもって活用することから始まり、大学の専門的な教育・研究へとつながるべきだ」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "韩国教育部向中小学\n发布AI使用指南",
+          "body": "自2027学年度第1学期起，中小学师生将参考政府编制的AI指南。",
+          "mini_headline": "中小学AI指南发布",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+                "cap": "人工智能 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "自2027学年度第1学期起，全国中小学师生在使用人工智能(AI)时，将参考政府编制的指南。"
+              },
+              {
+                "t": "p",
+                "x": "韩国教育部与科学技术信息通信部4日在首尔中区首尔广场召开由两部次官共同主持的“AI人才培养合作专责小组(TF)”第2次会议，通报了《中小学生成式AI使用指南》的开发进展及今后的发放计划。该指南是为帮助学校师生安全、有效地使用生成式AI而正在开发的材料。"
+              },
+              {
+                "t": "p",
+                "x": "指南分为学生版和教师版。学生版以学生自主、安全使用生成式AI的案例为主要内容，教师版则侧重于提示教师在课堂等教育活动中应用AI时的注意事项。"
+              },
+              {
+                "t": "p",
+                "x": "教育部相关人士表示：“面向学生和教师的指南将有助于预防和应对AI幻觉（以看似合理的方式呈现错误信息）等问题情况。”两部计划在年内确定最终方案后发放至学校。"
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+                "cap": "人类 - AI和谐 (PG)"
+              },
+              {
+                "t": "p",
+                "x": "两部还讨论了教育部的AI据点大学(3所)、科学技术信息通信部的AI中心大学(18所)、科学技术院的AI单科学院(4所)等项目，以及《国家AI人才培养战略(草案)》的方向。"
+              },
+              {
+                "t": "p",
+                "x": "韩国教育部长官职务代理崔恩玉表示：“AI时代的人才培养应从学生安全、负责任地使用技术开始，并延伸至大学的专业教育与研究。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Ministerio de Educación lanza\nguía de uso de AI en escuelas",
+          "body": "Desde el semestre 1 del curso 2027, docentes y alumnos de primaria y secundaria consultarán una guía oficial de AI.",
+          "mini_headline": "Guía de AI para escuelas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+                "cap": "Inteligencia artificial (PG)"
+              },
+              {
+                "t": "p",
+                "x": "Desde el semestre 1 del curso 2027, los docentes y alumnos de primaria y secundaria de todo el país consultarán una guía elaborada por el Gobierno cuando utilicen inteligencia artificial (AI)."
+              },
+              {
+                "t": "p",
+                "x": "El Ministerio de Educación y el Ministerio de Ciencia y TIC celebraron el día 4 en Seoul Square, en el distrito de Jung-gu de Seúl, la 2.ª reunión del 'equipo de trabajo de cooperación para la formación de talento en AI (TF)', copresidida por los viceministros de ambas carteras, y compartieron el estado de desarrollo y el plan de distribución de la 'Guía de uso de AI generativa para primaria y secundaria'. La guía se elabora para ayudar a alumnos y docentes a usar la AI generativa de forma segura y eficaz en la escuela."
+              },
+              {
+                "t": "p",
+                "x": "Habrá una versión para alumnos y otra para docentes. La de alumnos se centra en casos de uso autónomo y seguro de la AI generativa, mientras que la de docentes pone el acento en los aspectos que el profesorado debe considerar al aplicar la AI en clase y otras actividades educativas."
+              },
+              {
+                "t": "p",
+                "x": "Un funcionario del Ministerio de Educación afirmó: \"Las guías para alumnos y docentes ayudarán a prevenir y afrontar problemas como las alucinaciones de la AI (presentar información errónea de forma verosímil)\". Ambos ministerios prevén aprobar la versión final dentro de este año y distribuirla después en los centros escolares."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
+                "cap": "Armonía humano - AI (PG)"
+              },
+              {
+                "t": "p",
+                "x": "Ambos ministerios debatieron además programas como las universidades de referencia en AI del Ministerio de Educación (3 centros), las universidades centradas en AI del Ministerio de Ciencia (18 centros) y las facultades de AI de los institutos de ciencia y tecnología (4 centros), así como la orientación de la 'Estrategia nacional de formación de talento en AI (borrador)'."
+              },
+              {
+                "t": "p",
+                "x": "Choi Eun-ok, responsable en funciones del Ministerio de Educación, dijo: \"La formación de talento en la era de la AI debe empezar por que los alumnos usen la tecnología de forma segura y responsable, y continuar con la educación e investigación especializadas en las universidades\"."
               }
             ]
           }

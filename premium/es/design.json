@@ -14697,6 +14697,138 @@
           "x": "Los precios pasan a un modelo web freemium con créditos de AI: Plus a $18/mes, Pro a $35/mes y Team a $55 por puesto al mes, con facturación anual."
         }
       ]
+    },
+    "design/design-miricanvas-ai-connector": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "MiriCanvas, la plataforma de comunicación visual operada por Miridih, lanzó oficialmente 'AI Connector', que permite crear y editar diseños con plantillas de MiriCanvas desde herramientas de AI."
+        },
+        {
+          "t": "p",
+          "x": "Según informó la empresa el día 3, AI Connector, basado en MCP (Model Context Protocol), completó su registro oficial en ChatGPT y puede conectarse directamente desde los plugins. Tras conectar MiriCanvas en ChatGPT, Claude u otras herramientas, el usuario introduce el contenido de una presentación, noticia en tarjetas o póster, y la AI entiende el contexto de la conversación, planifica la estructura y recomienda plantillas."
+        },
+        {
+          "t": "p",
+          "x": "Cuando el usuario elige una plantilla, se completa automáticamente un borrador de diseño basado en plantillas creadas por diseñadores. Los cambios sencillos se resuelven con 'Editar ahora' dentro del chat, y las tareas complejas, como cambiar la estructura o la extensión, pueden pulirse escribiendo en el chat de AI o en el editor de MiriCanvas. El motor de AI desarrollado por la propia empresa analiza unos 5000만 (unos cincuenta millones) de elementos de diseño, como iconos e ilustraciones, además del tono y estilo, para recomendar elementos a medida."
+        },
+        {
+          "t": "img",
+          "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+          "cap": "MiriCanvas lanza oficialmente ‘AI Connector’, integrado con ChatGPT y Claude"
+        },
+        {
+          "t": "p",
+          "x": "La función principal, la creación de presentaciones, permite ▲extraer los puntos clave al adjuntar texto o enlaces de notas, actas o propuestas, o archivos PPTX·PDF·CSV, y organizarlos en secciones y diagramas ▲visualizar tablas y cifras en gráficos ▲comprimir las páginas a la extensión deseada. Los suscriptores del plan Pro pueden registrar formatos de su empresa o institución para obtener diseños adaptados a su marca. Según el análisis de datos de uso de Miridih, la mediana del tiempo desde generar un borrador de presentación hasta descargarlo con AI Connector fue de unos 9 minutos, alrededor de 1/8 del tiempo necesario al empezar con una plantilla en el editor (unos 73 minutos)."
+        },
+        {
+          "t": "p",
+          "x": "MiriCanvas planea seguir ampliando los servicios de AI integrados y extender las funciones para que los diseños de AI Connector también se apliquen a impresos y productos físicos. También permitirá conectarse desde Claude solo con una búsqueda, sin introducir una dirección. AI Connector está disponible para cualquier usuario registrado en MiriCanvas, sin importar su plan, y el método de conexión puede consultarse en la sección 'Funciones recomendadas' del sitio oficial."
+        },
+        {
+          "t": "p",
+          "x": "Kang Chang-seok, director ejecutivo de Miridih, afirmó: “Aunque el rendimiento de la AI mejore, sigue siendo difícil expresar con precisión en palabras el diseño que uno imagina”, y añadió: “Con una automatización del diseño en la que la AI hace el borrador sobre plantillas creadas por personas y el usuario lo pule, haremos que cualquiera pueda crear resultados naturales con facilidad”."
+        }
+      ]
+    },
+    "design/figma-design-system-drift": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "El código generado puede parecer correcto y, aun así, perder las conexiones que hacen mantenible un sistema de diseño. TJ Pitre, arquitecto de producto para AI & sistemas de diseño en Figma, dice que la mayoría de las bibliotecas esconden una instancia desvinculada o un color que debía ser un token y ahora es un valor hex, y que esa deriva avanza mucho más rápido cuando interviene un agente."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+          "cap": "Ambos botones son instancias del mismo componente y se ven idénticos. Para este ejemplo, se eliminó a propósito el enlace de relleno del botón derecho, lo que dejó un color fijo en el código."
+        },
+        {
+          "t": "p",
+          "x": "Un agente es como un ingeniero nuevo que no hace preguntas, así que él documenta el contexto en cinco capas: tokens, componentes, composición, política de producto y convenciones de ingeniería. Sin una referencia clara a tus componentes, un agente puede crear un botón nuevo en lugar de importar el que ya existe."
+        },
+        {
+          "t": "p",
+          "x": "Revisa ambos extremos: los enlaces de variables en cada variante y estado en Figma, y las importaciones y referencias a tokens en el código. Los tipos, las reglas de lint y las pruebas pueden detectar gran parte; las decisiones de criterio van en las directrices para el agente de Figma. Su consejo: empezar con un componente, generar un ejemplo pequeño y convertir un error recurrente en una comprobación."
+        }
+      ]
+    },
+    "design/google-gradient-energy-redesign": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "El icono ‘G’ en degradado rediseñado se presentó en mayo de 2025, y esta nueva identidad se ha ido extendiendo poco a poco a todos los productos de Google. Esta semana, Google Design detalló por completo su “renovación de diseño más completa en una década”, con el objetivo de actualizar su “identidad global para la era de la AI sin perder la familiaridad en la que confía la gente”."
+        },
+        {
+          "t": "p",
+          "x": "La metáfora unificadora es la energía: “capas translúcidas, color luminoso y degradados que responden para indicar cuándo el software está escuchando, razonando y listo para ayudar”, como se ve en la app Gemini, el indicador de carga de AI Mode y Circle to Search. Los colores principales de la marca se emparejaron con equivalentes de alta luminancia mediante desplazamiento de tono (hue-shifting): “Los rojos se curvan hacia rosas cálidos y los azules se inclinan hacia cianes eléctricos”."
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+        },
+        {
+          "t": "p",
+          "x": "Google dejó de exigir el tratamiento de cuatro colores en todas las apps; las pruebas con usuarios mostraron que un color dominante aislado ayudaba a identificar las apps de Google Workspace un 20% más rápido. Las siluetas de los iconos evocan las curvas del hardware Pixel y de la barra de Search, y el logotipo “Google” usa ahora Google Sans Flex con colores distintivos más brillantes."
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+        }
+      ]
+    },
+    "design/figma-multiplayer-agent-security": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "Aislar código no confiable en un sandbox es algo conocido, pero darle autoridad para actuar en nombre de un usuario en un archivo compartido no lo es. Figma explica cómo aísla y limita a los agentes en Figma Make y en el agente de Figma frente a dos amenazas: un agente desalineado que actúa contra la intención de su usuario y un colaborador malicioso que usa el contenido del archivo compartido para llegar a las credenciales de otro editor."
+        },
+        {
+          "t": "p",
+          "x": "Cada prompt recibe un FigJWT de alcance limitado, un token firmado emitido por AgentControl, cuyo perfil restringe capacidades como el acceso a LLM, MCP y al backend; el alcance de archivo limita al agente al archivo activo."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+          "cap": "Cada prompt recibe un FigJWT de alcance limitado"
+        },
+        {
+          "t": "p",
+          "x": "Por defecto, los sandboxes solo pueden enviar el cuerpo de una solicitud a hosts de una lista permitida; las demás solicitudes se limitan a GET, HEAD u OPTIONS, con URLs de hasta 10 KB. Los FigJWTs del gateway de AI caducan a las dos horas. Cada usuario tiene su propio sandbox para un archivo compartido, de modo que el agente de un editor solo puede usar las conexiones OAuth de ese mismo editor."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+          "cap": "Archivo compartido, autoridad separada"
+        }
+      ]
+    },
+    "design/figma-chatgpt-canvas": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "nN06-Rq774Y"
+        },
+        {
+          "t": "p",
+          "x": "El lienzo de Figma ya está directamente en ChatGPT"
+        },
+        {
+          "t": "p",
+          "x": "→ Colabora en vivo con tu equipo sobre el lienzo sin salir de ChatGPT\n→ Selecciona cualquier elemento y construye con contexto\n→ Haz tus propios cambios directamente en Figma"
+        }
+      ]
     }
   }
 }

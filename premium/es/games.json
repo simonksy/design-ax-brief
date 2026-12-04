@@ -14050,6 +14050,127 @@
           "x": "Van Vliet dijo que los cambios son \"un comienzo\" y que se esperan más mejoras en los próximos meses."
         }
       ]
+    },
+    "games/openmoss-zeta-gta6-xbox": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+        },
+        {
+          "t": "p",
+          "x": "OpenMOSS, un equipo chino de investigación en AI de código abierto, ha presentado ZETA (Zeroth Embodied Task Agent), un sistema de agente autónomo capaz de jugar en tiempo real a juegos AAA de mundo abierto."
+        },
+        {
+          "t": "p",
+          "x": "Según la página del proyecto y las publicaciones en su cuenta oficial de X, para el desarrollo se usaron en el entrenamiento unas 4,000 horas de grabaciones de partidas de Grand Theft Auto V y datos de manejo del mando, y ahora puede completar diversas tareas, como ejecutar la misión del atraco a una joyería o huir por el agua con un nivel de búsqueda alto. Los videos de demostración muestran cómo supera las largas misiones del juego."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+        },
+        {
+          "t": "p",
+          "x": "El rasgo principal de la tecnología es un sistema que, según se explica, imita los procesos de pensamiento humanos y conecta 2 escalas de tiempo: el control rápido y la estrategia y la memoria. Igual que una persona, recibe solo la pantalla del juego como información visual y emite directamente las órdenes del mando. Como paso adicional, está en marcha el uso de la misma tecnología para jugar a Grand Theft Auto 6, y los videos de demostración muestran que también maneja tiroteos e incluso saltos en paracaídas."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+        },
+        {
+          "t": "p",
+          "x": "Para el paso a GTA6, que no ha salido en PC, también se construyó un sistema de mando dedicado para operar de forma física y directa una consola Xbox real. El código fuente de ZETA, una nueva tecnología que se toma muy en serio el juego, está publicado como código abierto en Github."
+        }
+      ]
+    },
+    "games/devin-for-gaming-cognition": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
+          "cap": "Iniciativa Devin for Gaming. Fuente: Cognition"
+        },
+        {
+          "t": "video",
+          "yt": "XLImAbcIowo"
+        },
+        {
+          "t": "p",
+          "x": "Jenny Xu, CEO de Talofa Games, creadora de juegos de fitness, vendió su empresa a Cognition y ahora dirige su nueva iniciativa, Devin for Gaming. Usó el agente de AI Devin para automatizar por completo Talofa y mantener en marcha su juego Monster Walk; los ingresos se multiplicaron por seis, el tiempo de interacción subió cerca de un 50% y el tiempo de carga bajó de unos tres minutos a 10 segundos."
+        },
+        {
+          "t": "p",
+          "x": "Devin contará con máquinas virtuales con GPU, empezando por las Nvidia T4s. Sin una GPU, Devin podía escribir código de juegos, pero no jugar realmente a lo que creaba; ahora crea, ejecuta y prueba el juego de principio a fin en su propia máquina en la nube. Devin for Gaming ofrece a los desarrolladores indie acceso a GPU y hasta $65,000 en créditos de Devin."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
+          "cap": "Monster Walk funciona con Devin for Gaming, de Cognition."
+        },
+        {
+          "t": "p",
+          "x": "Xu dirige un equipo de 20 bots que abarca desarrollo, diseño, pruebas y atención a jugadores, aunque afirma que la revisión humana sigue siendo importante para la calidad y el gusto. Entre los desarrolladores con acceso anticipado están Pitch Labs, Hyperbond, Keeno Corp, Hidden Door y Talofa Games."
+        }
+      ]
+    },
+    "games/amd-neural-rendering-fsr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "La solución de renderizado neuronal de Nvidia lleva ya unos meses disponible en forma de DLSS 5. Jack Huynh, VP sénior y GM de computación y gráficos de AMD, ha confirmado ahora que AMD trabaja en ello: \"Por supuesto, estamos trabajando en renderizado neuronal y gráficos avanzados, y para mí la cuestión es: '¿Cómo mantenemos esa experiencia inmersiva y fotorrealista, pero con la tasa de fotogramas que esperan los jugadores?'\""
+        },
+        {
+          "t": "p",
+          "x": "El renderizado neuronal se centra en mejorar la imagen más que la tasa de fotogramas; DLSS 5 usa un modelo de AI para dotar a la escena de iluminación y materiales fotorrealistas. Hasta ahora, los usuarios de AMD han tenido que inyectar DLSS 5 con mods de terceros."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
+          "cap": "Antes"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
+          "cap": "Después"
+        },
+        {
+          "t": "p",
+          "x": "Huynh también afirma que AMD llevará FSR a más productos: \"Cuando volvimos a FSR y lo portamos a RDNA 2, RDNA 3... hardware que ya tenían, ahora reciben una mejora gratuita. Y lo hicimos por cariño, porque ya habían comprado el producto\"."
+        }
+      ]
+    },
+    "games/google-pillowfort-gamelab": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "Imagen: Google"
+        },
+        {
+          "t": "p",
+          "x": "Google presenta otra iniciativa \"experimental\" de desarrollo de juegos con IA generativa, apenas semanas después de lanzar Google Playground, una plataforma para jugar y crear juegos generados por IA (AI-generated). Su nueva herramienta, llamada \"Pillowfort\", es un \"lienzo experimental de Google Labs para crear, iterar y exportar juegos jugables en 2D y 3D\"."
+        },
+        {
+          "t": "p",
+          "x": "El gerente de producto de Google Labs Elliott Breece explicó que la herramienta, basada en Gemini 4, se construyó a partir de conversaciones con desarrolladores de juegos profesionales e independientes, y que Ustwo Studios y plai crearon juegos originales en la plataforma para documentar \"lo que funciona\"."
+        },
+        {
+          "t": "p",
+          "x": "\"Los motores tradicionales exigen horas de código repetitivo solo para probar una idea sencilla, y los generadores de juegos con IA basados solo en texto pueden parecer una tragamonedas: rompen lo que ya funciona en cuanto pides un ajuste\", dijo Breece. Pillowfort es \"un lienzo web de creación de juegos en el que puedes partir de una idea o un boceto y dar forma a un juego jugable en 2D o 3D en minutos\"."
+        },
+        {
+          "t": "p",
+          "x": "Google promete que los datos que suben los usuarios de Pillowfort nunca se usan para entrenar sus modelos. Los usuarios pueden pausar una partida en curso para marcar con círculos, dibujar o fijar comentarios en pantalla, junto con ediciones conversacionales, y alternar entre pruebas de juego y edición en tiempo real. Los juegos pueden jugarse mediante un enlace en el navegador o exportarse como archivo ZIP."
+        },
+        {
+          "t": "video",
+          "yt": "3Jp1vckrxhs"
+        }
+      ]
     }
   }
 }

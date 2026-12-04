@@ -15037,6 +15037,117 @@
           "x": "The Scribe will keep PDFs looking neat and tidy as well by straightening and snapping annotations into place when you highlight, underline, or circle text. Today’s update also adds handwritten sticky notes and a pinch-to-zoom gesture that increases the size of the margin on PDFs so you have more room to add notes."
         }
       ]
+    },
+    "gadgets/china-robot-emotion-offswitch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "China wants its humanoid robots to be able to switch their feelings off with a button. The country’s Ministry of Industry and Information Technology proposed a new mandatory standard on December 2 that would lay down ethical guidelines for humanoid companion robots used for family care, childcare and elder care."
+        },
+        {
+          "t": "p",
+          "x": "Robots must continually remind people that they are robots, from the moment they are powered on. They must obtain explicit consent for any “intimate physical interactions,” must not be designed to create emotional dependence, and must have a “one-click emotional mode shutdown function.”"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+          "cap": "Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "Robots must obtain consent before collecting any data, encrypt biometric data such as facial and voice recognition, delete stored data periodically, and permanently erase it when scrapped."
+        },
+        {
+          "t": "p",
+          "x": "China banned AI companions for children earlier this summer. A 2024 Tencent survey found that 98% of respondents were willing to try an AI companion. China accounts for over 90% of the global humanoid market, according to Counterpoint Research. Public comments on the draft are open until December 9."
+        }
+      ]
+    },
+    "gadgets/meta-muse-smartphone-weigh": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Bloomberg's Mark Gurman reports that Meta is now open to a \"smartphone-like\" device, with its Muse AI agent at its center."
+        },
+        {
+          "t": "img",
+          "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+          "cap": "Meta's Muse Charm"
+        },
+        {
+          "t": "p",
+          "x": "This week the company launched the $299 Muse Charm, which has a roughly 2-inch screen. Asked about a larger rectangular device with a screen, like a phone, Meta CTO Andrew Bosworth said \"I'd consider it.\" He describes Meta's plan as a \"constellation\" of devices with the AI agent at the center."
+        },
+        {
+          "t": "p",
+          "x": "Meta has worked on smartwatches on and off for years; with Muse, Bosworth said, the idea \"makes total sense.\" He also said the discontinued Portal \"would be perfect for Muse.\""
+        },
+        {
+          "t": "p",
+          "x": "Bosworth admitted Meta got the timing wrong on AI, but once Muse came into focus, products the company had built and never released were put back on the calendar. He is preparing a staff memo titled \"2027: It's All About Muse.\""
+        }
+      ]
+    },
+    "gadgets/eth-apple-roam-robotdog-alps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+          "cap": "Source: YouTube (leggedrobotics)"
+        },
+        {
+          "t": "video",
+          "yt": "FG5OOvb7YL0"
+        },
+        {
+          "t": "p",
+          "x": "A robot dog has emerged that uses artificial intelligence (AI) to judge its own path, traveling more than 10km along rugged mountain trails in the Alps."
+        },
+        {
+          "t": "p",
+          "x": "ROAM, an autonomous navigation technology developed by a joint research team from ETH Zurich in Switzerland and Apple, combines OpenAI's GPT-4 with robot control technology based on reinforcement learning. Where earlier robots judged whether terrain was passable mainly by its height and shape, ROAM uses AI to grasp its surroundings and even potential hazards."
+        },
+        {
+          "t": "p",
+          "x": "It distinguishes gravel paths, rocks, water and more in camera images, reflects the risk level of each on a terrain map, and decides a safe route and where to place its feet. This lets it recognize a mannequin as a person and walk around it, or read a construction notice sign and take a detour."
+        },
+        {
+          "t": "p",
+          "x": "In the actual Alps, it set off from a point more than 3000 meters above sea level and traveled 10.1km along a mountain trail with an elevation difference of 1220 meters. Human intervention was needed twice in a construction zone, but it moved autonomously for 96.7% of the total mission time. The researchers expect that because ROAM can work without additional training for each environment, it will contribute to safe autonomous navigation for robots in complex, unpredictable real-world settings."
+        }
+      ]
+    },
+    "gadgets/snap-specs-us-shipping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Snap announced preorders for its $2,195 Specs AR smart glasses are starting to ship today, with a “limited number” available immediately at its LA pop-up store. They pack an entire computing platform directly into the glasses themselves, capable of projecting a color display with control possible via voice or hand-tracking, and will be available in two sizes, although the 138-gram, 52mm edition is shipping first."
+        },
+        {
+          "t": "p",
+          "x": "They also have a 12MP camera, but Snap points out that they don’t use facial recognition, and says that a “prominent external LED in the center of the frame lights up” when they’re recording or taking a picture. On cellular models, the charging case connects directly to carriers including Verizon in the US, EE in the UK, and Orange in France."
+        },
+        {
+          "t": "p",
+          "x": "The 51-degree field of view was a bit limiting in The Verge’s earlier hands-on. Owners can use YouTube on the built-in browser or the NBA Hoops Lab AR lens; partners also include Spotify, Tripadvisor, and a lens promoting the new Avengers movie. Like Meta and Google’s smart glasses, Specs have an AI assistant you can prompt with voice commands like “Hey Specs,” although it was a bit slow to respond in the hands-on."
+        },
+        {
+          "t": "p",
+          "x": "Snap says it’s expecting to start shipping new orders in early 2027. Per Snap, the glasses use dual Snapdragon processors, a six-camera suite, 128GB of storage, and up to four hours of mixed use."
+        }
+      ]
     }
   }
 }

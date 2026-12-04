@@ -7380,6 +7380,129 @@
           "x": "Similarweb正在接受抢先体验申请，平台将于2027年初上线。Puma和Graphite作为早期用户被引述，但没有给出效果数据。价格尚未公布，Similarweb的数据仍为估算值。"
         }
       ]
+    },
+    "marketing/instacart-clementine-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
+          "cap": "Instacart的Clementine现已开始展示广告。"
+        },
+        {
+          "t": "p",
+          "x": "Instacart正在其AI助手Clementine中推出广告，该助手已于9月在U.S.（美国）和加拿大全面上线。Clementine帮助购物者查找食谱、制作购物清单、复购常买商品，以及寻找优惠和折扣。它包含Instacart关于累计1.6B 笔订单以及平台上所售2B 件商品的数据。"
+        },
+        {
+          "t": "p",
+          "x": "Instacart表示，自全面上线以来，消息中的AI会话增长了4X，含订单的每日会话增长了5X。公司此前推迟在Clementine中引入广告，以先观察消费者的使用情况，并计划将Clementine的广告扩展到其他形式。"
+        },
+        {
+          "t": "p",
+          "x": "Instacart是最新一家将广告引入AI购物助手的零售企业。"
+        }
+      ]
+    },
+    "marketing/emergent-google-ads-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+        },
+        {
+          "t": "p",
+          "x": "Google是Emergent的早期投资者之一。Emergent于周四推出一款可创建、运营并优化Google Ads广告系列的AI智能体。此前，Replit上个月开始允许用户直接在其平台上运行Google Ads广告系列，Emergent此举与之类似。"
+        },
+        {
+          "t": "p",
+          "x": "联合创始人兼CEO Mukund Jha表示，Emergent希望成为“小企业的操作系统”。公司计划对广告系列运营收费，并从其智能体消耗的AI token中获利。该服务起初仅限于在Emergent上构建的网站和应用，但最早可能在2027年第一季度向外部企业开放。Emergent初期不会与Google分成。"
+        },
+        {
+          "t": "p",
+          "x": "建站和获取流量变得更容易，也可能催生大量低质量企业。Jha说：“这种风险确实存在，作为一个行业，我们有责任应对。”广告欺诈研究者Augustine Fou警告：“如果在没有新的或改进的信号的情况下自动化购买，你只是在把浪费金钱自动化。”"
+        },
+        {
+          "t": "p",
+          "x": "Emergent于7月以$1.5B 估值融资$130M，融资总额达到$230M。"
+        }
+      ]
+    },
+    "marketing/australia-ad-code-ai-deepfakes": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
+          "cap": "澳大利亚新版广告准则自2027年5月起允许公众投诉深度伪造和虚假AI推荐广告"
+        },
+        {
+          "t": "p",
+          "x": "Marketing Association of Australia（澳大利亚营销协会）于2026年11月24日发布了重写的Code of Ethics（道德准则），将于2027年5月1日生效，取代自2021年2月起施行的版本。"
+        },
+        {
+          "t": "p",
+          "x": "新增的第3.1条禁止误导或可能误导目标消费者的广告，且如今不仅竞争对手、普通公众也可向Ad Standards的Community Panel投诉。2024年，有307起投诉涉及误导和欺骗性广告，但不在Code of Ethics的适用范围内。"
+        },
+        {
+          "t": "p",
+          "x": "准则本身并未提及AI，但配套的实务说明（practice note）指出：“与真实人物或事件相似的欺骗性AI-generated推荐、虚假消费者评论，以及AI-generated照片、音频和视频，很可能违反这一规则。”与EU AI Act第50条不同，两份文件都未要求对AI进行标注或披露。"
+        },
+        {
+          "t": "p",
+          "x": "其他修改包括重写暴力及健康与安全条款、将网红信息披露移入实务说明，并将政治广告排除在外。"
+        }
+      ]
+    },
+    "marketing/clarity-black-friday-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
+          "cap": "黑色星期五AI智能体大多只是浏览：每500个会话中1个下单，Microsoft Clarity发现"
+        },
+        {
+          "t": "p",
+          "x": "Microsoft Clarity分析了2026年11月18日至30日期间979个电商项目（1,047个域名）的AI智能体会话。约每500个智能体会话中有1个检测到购买，共计10,251个会话。"
+        },
+        {
+          "t": "p",
+          "x": "在约5.1M 个智能体会话中，Meta的Muse贡献约3.0M 个，OpenAI约1.9M 个。Microsoft的Copilot购买率最高（0.90%），但基数较小。智能体流量在11月28日星期六达到峰值，与人类流量的假日规律一致。"
+        },
+        {
+          "t": "p",
+          "x": "智能体主要浏览Apple等电子品牌，而人类访客更偏向服装，以Nike为首。Clarity得出结论，智能体主要用于浏览和调研，并提醒检测到购买并不能证明是智能体独立完成了交易。"
+        }
+      ]
+    },
+    "marketing/iab-ai-signal-loss-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/yc5Z2dgVGP4t4yOFxhyoOKu2WSfny5uOKoLQW48do14/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk2ODE1MjU4LmpwZw==.webp"
+        },
+        {
+          "t": "p",
+          "x": "随着越来越多消费者借助Meta的Muse等AI智能体搜寻和比较商品，78%的广告主表示，智能体热潮削弱了他们从首次客户互动到购买之间画出清晰路径的能力。"
+        },
+        {
+          "t": "p",
+          "x": "转化数据受到的冲击没那么明显：19%的受访者在这方面遇到信号流失，而搜索查询数据为39%。如果不了解从发现到交易之间发生了什么，就可能高估最后点击渠道的功劳，同时低估AI的作用。"
+        },
+        {
+          "t": "p",
+          "x": "IAB研究与洞察高级副总裁（SVP）Jack Koch表示：“最重要的发现不是广告主在丢失数据，而是他们丢失的是哪些数据。”“知道一笔销售发生了，并不等于知道是什么促成了它。”"
+        },
+        {
+          "t": "p",
+          "x": "百分之六十一（Sixty-one percent）的受访者表示，AI平台会剥离或未能共享重要的消费者信号；38%使用的追踪系统无法完整捕捉转化和互动数据。63%认为页面浏览量等指标不如以前可靠。"
+        },
+        {
+          "t": "p",
+          "x": "56%的广告主认为付费搜索受AI冲击最大，54%认为是自然搜索，32%认为是社交媒体。尽管如此，65%认为向AI-powered发现的转变对衡量和归因是利好；只有7%视其为重大冲击。"
+        },
+        {
+          "t": "p",
+          "x": "Advertiser Perceptions于7月30日至8月19日，调查了年广告预算达$1 million+ 的U.S.（美国）品牌和代理商中的350名衡量决策者。"
+        }
+      ]
     }
   }
 }

@@ -13923,6 +13923,127 @@
           "x": "Van Vliet表示这些变化只是“一个开始”，未来几个月还将有更多改进。"
         }
       ]
+    },
+    "games/openmoss-zeta-gta6-xbox": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+        },
+        {
+          "t": "p",
+          "x": "中国开源AI研究团队OpenMOSS发布了可实时游玩AAA开放世界游戏的自主智能体系统“ZETA（Zeroth Embodied Task Agent）”。"
+        },
+        {
+          "t": "p",
+          "x": "据项目页面和官方X账号的帖子介绍，开发中使用了约4,000小时的《侠盗猎车手 V》游戏录像和手柄操作数据进行训练，如今已能完成珠宝店抢劫任务、在高通缉等级下从水上逃脱等多种任务。演示视频展示了它攻略该作长篇任务的过程。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+        },
+        {
+          "t": "p",
+          "x": "这项技术最大的特点，是据称模仿人类思维过程打造的系统，将高速控制与策略·记忆这2条时间轴联动起来。它像人一样只把游戏画面作为视觉信息输入，并直接输出手柄操作。作为进一步尝试，团队正在用同一技术攻略《侠盗猎车手6》，演示视频中同样可以看到它完成枪战乃至跳伞降落。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+        },
+        {
+          "t": "p",
+          "x": "为了转向尚未推出PC版的《GTA6》，团队还搭建了一套用于物理、直接操控实体Xbox主机的专用控制器系统。这项玩游戏极其认真的新技术“ZETA”已在Github上开源其源代码。"
+        }
+      ]
+    },
+    "games/devin-for-gaming-cognition": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
+          "cap": "Devin for Gaming计划。来源：Cognition"
+        },
+        {
+          "t": "video",
+          "yt": "XLImAbcIowo"
+        },
+        {
+          "t": "p",
+          "x": "健身游戏开发商Talofa Games的CEO Jenny Xu已将公司出售给Cognition，现负责其新计划Devin for Gaming。她借助AI智能体Devin将Talofa完全自动化，并维持旗下游戏Monster Walk的运营；收入增长了六倍，参与时长增加约50%，加载时间从约三分钟缩短至10秒。"
+        },
+        {
+          "t": "p",
+          "x": "Devin将获得GPU虚拟机，首批采用Nvidia T4s。没有GPU时，Devin能编写游戏代码，却无法真正试玩自己做出的东西；如今它可以在自己的云端机器中端到端地构建、运行和试玩游戏。Devin for Gaming为独立开发者提供GPU访问权限，外加最高$65,000的Devin积分。"
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
+          "cap": "Monster Walk运行于Cognition的Devin for Gaming之上。"
+        },
+        {
+          "t": "p",
+          "x": "Xu管理着一支由20个机器人组成的团队，覆盖开发、设计、测试和玩家支持，同时她表示，在质量和品味上，人工审核依然重要。抢先体验的开发者包括Pitch Labs、Hyperbond、Keeno Corp、Hidden Door和Talofa Games。"
+        }
+      ]
+    },
+    "games/amd-neural-rendering-fsr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Nvidia的神经渲染方案以DLSS 5的形式问世已有几个月。AMD计算与图形事业部高级VP兼GM Jack Huynh现已确认AMD正在开发该技术：“当然，我们正在研究神经渲染和先进图形。对我来说，问题在于‘如何在保持沉浸式、照片级真实体验的同时，达到玩家期望的帧率？’”"
+        },
+        {
+          "t": "p",
+          "x": "神经渲染侧重提升画面而非帧率；DLSS 5利用AI模型为场景注入照片级的光照和材质。到目前为止，AMD用户只能通过第三方模组来注入DLSS 5。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
+          "cap": "之前"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
+          "cap": "之后"
+        },
+        {
+          "t": "p",
+          "x": "Huynh还表示，AMD将把FSR带到更多产品上：“当我们回到FSR，把它向后移植到RDNA 2、RDNA 3……用户已拥有的硬件就能免费升级。我们这么做是出于热爱，因为他们已经买了产品。”"
+        }
+      ]
+    },
+    "games/google-pillowfort-gamelab": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "图片来源：Google"
+        },
+        {
+          "t": "p",
+          "x": "Google正在推出又一个“实验性”的生成式AI游戏开发项目，距其推出用于游玩和制作AI-generated游戏的平台Google Playground仅过去几周。这款名为“Pillowfort”的新工具是“Google Labs推出的实验性画布，用于构建、迭代和导出可游玩的2D与3D游戏”。"
+        },
+        {
+          "t": "p",
+          "x": "Google Labs产品经理Elliott Breece解释说，这款基于Gemini 4的工具是在与专业及独立游戏开发者交流的基础上打造的，Ustwo Studios和plai已在该平台上制作原创游戏，以记录“哪些做法行之有效”。"
+        },
+        {
+          "t": "p",
+          "x": "Breece表示：“传统引擎仅仅为了测试一个简单想法，就需要数小时的样板代码编写；而纯文本的AI游戏生成器又像老虎机一样——你一要求微调，原本能用的部分就被破坏了。”Pillowfort是“一个基于网页的游戏创作画布，你可以从一个想法或草图出发，在几分钟内塑造出可游玩的2D或3D游戏”。"
+        },
+        {
+          "t": "p",
+          "x": "Google承诺，Pillowfort用户上传的数据绝不会被用于训练其模型。用户可以暂停正在运行的游戏，在屏幕上圈画、绘制草图或钉选评论，并结合对话式编辑，在试玩与编辑之间实时切换。游戏可通过浏览器链接游玩，也可导出为ZIP文件。"
+        },
+        {
+          "t": "video",
+          "yt": "3Jp1vckrxhs"
+        }
+      ]
     }
   }
 }

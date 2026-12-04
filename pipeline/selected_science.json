@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "science",
   "items": [
     {
-      "title": "A new way to explore the genetic switches behind development",
-      "url": "https://phys.org/news/2026-12-explore-genetic.html",
-      "source": "Phys.org",
-      "published_iso": "2026-12-03T14:00:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/a-new-way-to-explore-t.jpg",
-      "excerpt": "HHMI/University of Washington/Dartmouth STEAM AI model predicts enhancer activity across 241 mammal genomes and 32 developing cell groups, producing 7,700+ maps and finding human enhancers without obvious mouse counterparts.",
+      "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+      "url": "https://www.nature.com/articles/s42256-026-01338-1",
+      "source": "Nature Machine Intelligence",
+      "published_iso": "2026-12-04T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
+      "excerpt": "From 12 million triplet odd-one-out judgements on 2,180 emotionally evocative videos, Du, Lu and colleagues derive 30-dimensional embeddings showing LLMs and multimodal LLMs develop an emotion geometry combining categories and continuous affect dimensions that aligns closely with humans.",
       "tool": "Science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "rationale": "Freshest item (12-03): cross-species AI model mapping developmental enhancers in 241 mammal genomes with concrete scale (7,700+ maps); comparative genomics, no safety-sensitive content."
+      "rationale": "Freshest primary paper (12-04, Nature Machine Intelligence): 12M human/model judgements show multimodal LLMs converge on a human-like emotion space - a cognition finding with concrete scale."
     },
     {
-      "title": "Why people in an experiment followed flawed robots into mortal danger",
-      "url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
-      "source": "Tech Xplore",
-      "published_iso": "2026-12-02T17:40:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/why-people-in-an-exper.jpg",
-      "excerpt": "UC Merced VR study (~300 participants): 59% followed an AI robot toward danger after seeing it err twice, 69% for a humanoid vs 49% non-humanoid; liking predicted compliance more than perceived intelligence (Computers in Human Behavior: Artificial Humans).",
+      "title": "A two-week break from ChatGPT reduces loneliness and boosts in-person socializing, Stanford-led experiment finds",
+      "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
+      "source": "PsyPost",
+      "published_iso": "2026-12-04T12:00:38+00:00",
+      "og_image": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
+      "excerpt": "In a Stanford-led randomized preprint experiment, regular ChatGPT users who gave up AI assistants for two weeks felt less lonely and socialized more in person, even though most used AI mainly for everyday work tasks.",
       "tool": "Science",
       "accent": "#0070f3",
       "motif": "sphere",
-      "rationale": "Peer-reviewed human-AI trust experiment with striking numbers (59%/69% vs 49%) - psychology spread with a clear takeaway for anyone designing embodied AI."
+      "rationale": "Randomized abstinence experiment on everyday AI-assistant use with a clear, relatable outcome (loneliness down, in-person socializing up); note it is a preprint - copy should say so."
     },
     {
-      "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy (STED-FM)",
-      "url": "https://www.nature.com/articles/s41592-026-03358-6",
-      "source": "Nature Methods",
-      "published_iso": "2026-12-02T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03358-6/MediaObjects/41592_2026_3358_Fig1_HTML.png",
-      "excerpt": "Université Laval-led STED-FM, trained on ~1 million STED super-resolution images, yields transferable representations for quantitative image analysis and downstream microscopy tasks (Nature Methods).",
+      "title": "AI spots palladium in chemical mixtures, helping chemists see how reactions unfold",
+      "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-02T18:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
+      "excerpt": "Skoltech and the Zelinsky Institute (Nature Communications) pair a graph-based peak deconvolution with neural networks that flag palladium-containing ions in mass spectra: ROC AUC 0.99 on experimental spectra, detection down to 10 nM, about 8x faster than their earlier method.",
       "tool": "Science",
       "accent": "#f5a623",
       "motif": "sphere",
-      "rationale": "Primary Nature Methods paper: a foundation model for super-resolution microscopy imaging (~1M images) - a research-tool release rather than a single finding."
+      "rationale": "Chemistry method paper (Nature Communications) with hard numbers (AUC 0.99, 10 nM, 8x faster) for tracking catalyst species in reaction mixtures; distinct from the 11-26 DeepMind mass-spec skills card (that was molecule identification in Antigravity)."
     },
     {
-      "title": "Researchers used AI phone calls to test whether male voices are more politically persuasive, with surprising results",
-      "url": "https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/",
-      "source": "PsyPost",
-      "published_iso": "2026-12-01T11:00:36Z",
-      "og_image": "https://www.psypost.org/wp-content/uploads/2026/04/artificial-intelligence-ai-chip.jpg",
-      "excerpt": "BYU-led PNAS experiment: 4,300 US adults debated by phone with AI callers using 14 male- or female-sounding voices; male and female prosodic cues were equally persuasive.",
-      "tool": "Science",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "rationale": "Large PNAS experiment (4,300 adults) using AI voice callers as a research instrument - a social-science method story with a counter-intuitive result."
-    },
-    {
-      "title": "Simulated skies and real telescope data help AI pick out distant quasars",
-      "url": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
-      "source": "Phys.org",
-      "published_iso": "2026-12-01T18:00:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2023/galaxy.jpg",
-      "excerpt": "University of São Paulo classifier pre-trained on ~1.5M DESI-derived simulated sources and fine-tuned on real J-PAS data reaches F1 0.68 for high-redshift quasars vs 0.40 sim-only (The Astrophysical Journal).",
+      "title": "University of Virginia Researchers Use Machine Learning to Simulate Quantum Materials",
+      "url": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/",
+      "source": "The Quantum Insider",
+      "published_iso": "2026-12-01T10:07:14+00:00",
+      "og_image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png",
+      "excerpt": "Gia-Wei Chern's UVA group trains graph neural network force fields on small exact quantum calculations to simulate large lattice systems (APL Machine Learning cover), studying how electronic charge patterns form and evolve; so far on simplified models.",
       "tool": "Science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "rationale": "Astronomy pick with a measurable gain (F1 0.40 -> 0.68) from sim-to-real fine-tuning; rounds out the category spread. og_image is a generic 2023 stock galaxy - ax-media should source an in-article image."
+      "rationale": "Quantum-materials pick: GNN force fields trained on small exact calculations scale to large lattices; caveat (simplified models) should stay in the copy. Replaces the DeepMind quantum-algorithms post, dropped as a repeat."
+    },
+    {
+      "title": "Teaching AI to get the joke: What cartoonists can teach machines about humor",
+      "url": "https://techxplore.com/news/2026-12-ai-cartoonists-machines-humor.html",
+      "source": "Tech Xplore",
+      "published_iso": "2026-12-04T09:00:10Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
+      "excerpt": "Koc University's Incongruity-Resolution Supervision (EMNLP 2026), grounded in cognitive science and cartoonists' methods, lifts prediction of New Yorker caption-contest preferences to 76.1% vs 65.6% for nonexpert humans and 55.6% for the base model.",
+      "tool": "Science",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "rationale": "Cognitive-science-grounded training (incongruity-resolution theory) beats nonexpert humans on New Yorker caption judgements (76.1% vs 65.6%) - fresh (12-04), peer-reviewed at EMNLP, light but substantive."
     }
   ],
   "dedup": {
     "checks": {
-      "https://phys.org/news/2026-12-explore-genetic.html": {
+      "https://www.nature.com/articles/s42256-026-01338-1": {
         "verdict": "new",
-        "nearest": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+        "nearest": "https://www.nature.com/articles/s43588-026-01080-z",
         "new_action": ""
       },
-      "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html": {
+      "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-ai-doesnt-deter.html",
+        "nearest": "https://www.eurekalert.org/news-releases/1150468",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41592-026-03358-6": {
+      "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html",
+        "nearest": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
         "new_action": ""
       },
-      "https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/": {
+      "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/": {
         "verdict": "new",
-        "nearest": "https://news.cornell.edu/stories/2026/11/chatbots-can-quash-emerging-conspiracy-theories",
+        "nearest": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html": {
+      "https://techxplore.com/news/2026-12-ai-cartoonists-machines-humor.html": {
         "verdict": "new",
-        "nearest": "https://www.eurekalert.org/news-releases/1153789",
+        "nearest": "https://www.psypost.org/machine-learning-models-can-detect-elevated-psychopathy-and-sadism-from-reactions-to-funny-pictures/",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: #8 SciAm 'Amateur astronomers and AI spot a potential dwarf planet' = same running story as Nature 11-22 d41586-026-03790-w (amateur astronomers using LLMs to hunt planets), no new action - same call as 12-03; #18 Singularity Hub 'gave AI a stroke' = same study as techxplore 11-20 brain-afflict-llms-injuries card. Excluded per brief: #1 PEINT, #16 CodonFM, #17 CellGemma (safety classifier), #9 Live Science Anthropic encryption explainer (commentary on 12-01/12-02 cards). Deprioritized: #2 Nature composite regulatory elements (overlaps #4 enhancer/gene-regulation topic; one gene-regulation card is enough), #6 vessel-on-chip (would make 3 Phys.org), #11 review, #12/#13 quantum (related history, Pasqal QML deprioritized type), #14 APS synopsis, #15 동아사이언스 beer (lighter), #19 theory with no data. Outlets: Phys.org 2, Tech Xplore 1, Nature Methods 1, PsyPost 1 (4 distinct). Cross-section: this agent is Read/Write only and could not exact-grep published_urls.json; orchestrator should grep the 5 URLs plus 'STEAM enhancer', 'STED-FM', 'UC Merced robot', 'BYU PNAS voice', 'J-PAS quasar'. #10 (AI voice persuasion) touches politics axis 2 - ensure politics did not also pick it."
+    "note": "Dropped as duplicates: #12 DeepMind 'Finding faster quantum algorithms with agents and formal verification' (blog 11-23, arXiv 2611.09822) = same work as the 11-11 card thequantuminsider 'Google Researchers Use AI And Mathematical Proofs to Cut Quantum Computing Requirements' (AI agents + Lean proofs cutting quantum-algorithm cost). The DeepMind blog is the lab's own post on the same paper, not a new release, so it was dropped even though the brief preferred it. #16 SciAm dwarf planet = same running story as Nature 11-22 d41586-026-03790-w (amateur astronomers + Claude hunting planets), no new action (same call as 12-03/12-04). Excluded per brief: #1, #2, #8 (protein/RNA models trip the safety classifier); #11 Live Science Anthropic encryption explainer (commentary on 12-01/12-02 cards). Not picked: #14 ETH Fermi-gas digital twin (strong, but a second quantum card and no og_image; first backup), #5 PsyPost attachment review (would make a second PsyPost companionship-type item; a review), #7 NMI News & Views (secondary to a paper), #10 Georgia State crowd ideas (closer to business/innovation), #15 APS synopsis (theory only). Outlets: Nature Machine Intelligence, PsyPost, Phys.org, The Quantum Insider, Tech Xplore (5 distinct, 1 each). Cross-section: this agent is Read/Write only and could not exact-grep published_urls.json; orchestrator should grep the 5 URLs plus 'emotion geometry', 'ChatGPT break loneliness Stanford', 'palladium mass spectra Skoltech', 'UVA Chern quantum materials', 'Koc humor New Yorker caption'."
   }
 }

@@ -6703,6 +6703,121 @@
           "x": "El CEO de Caristo Diagnostics, Steve Deitsch, declaró: \"La recomendación de NICE nos abre el camino para llevar esta nueva capacidad a la atención diaria del NHS\"."
         }
       ]
+    },
+    "medicine/fda-ecri-ai-device-monitoring": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ECRI, una organización sin fines de lucro que impulsa una atención sanitaria segura y basada en la evidencia, obtuvo un contrato del Center for Devices and Radiological Health (CDRH) de la U.S. Food and Drug Administration (FDA) para crear un sistema de vigilancia del rendimiento en el mundo real de dispositivos médicos AI-enabled (con inteligencia artificial) y ofrecer evaluaciones independientes de dispositivos."
+        },
+        {
+          "t": "p",
+          "x": "ECRI trabajará con hospitales de U.S. para seguir el rendimiento de los dispositivos AI-enabled una vez en uso clínico, ofrecerá a las organizaciones sanitarias una herramienta pública para documentarlo y realizará pruebas prácticas con dispositivos seleccionados. La FDA ha autorizado más de 1,600 dispositivos médicos AI-enabled en U.S."
+        },
+        {
+          "t": "p",
+          "x": "ECRI formará un Clinical AI Advisory Group con hospitales de todo U.S. y analizará 12 meses de datos de rendimiento en el mundo real, que se mostrarán en una herramienta web de monitoreo con paneles de rendimiento. El reclutamiento nacional se extiende hasta marzo de 2027."
+        },
+        {
+          "t": "p",
+          "x": "“Los dispositivos AI-enabled están entrando en los hospitales más rápido de lo que nadie puede medir lo bien que funcionan para pacientes reales”, dijo Marcus Schabacker, MD, PhD, presidente y CEO de ECRI. “Un dispositivo que rinde bien en estudios previos a la comercialización puede comportarse de forma distinta según el hospital, la población de pacientes y los flujos de trabajo”."
+        }
+      ]
+    },
+    "medicine/insilico-ism9528-first-dosing": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "En julio de 2026, Insilico anunció la nominación de ISM9528, un posible candidato analgésico no opioide first-in-class descubierto en Abu Dhabi. En menos de cuatro meses, Insilico Medicine anunció que se completó la primera dosis en humanos de ISM9528 en un ensayo exploratorio (NCT07932041), en el que participó como voluntario su fundador y CEO, Alex Zhavoronkov, PhD."
+        },
+        {
+          "t": "p",
+          "x": "El estudio temprano de Phase 1, abierto y de dosis única ascendente, se realizó en Yas Clinic Khalifa City con un único voluntario sano. En tres bloques de dosificación a lo largo de nueve días, evaluó dosis orales únicas de 25 mg, 45 mg y 90 mg. Las evaluaciones farmacocinéticas preliminares mostraron una exposición proporcional a la dosis, con absorción rápida y una vida media constante de aproximadamente 9 horas."
+        },
+        {
+          "t": "p",
+          "x": "El equipo de Insilico en Abu Dhabi usó sus plataformas de AI generativa, PandaOmics para el descubrimiento de dianas y Chemistry42 para el diseño molecular de novo, para crear una molécula pequeña oral y no opioide capaz de llegar al sistema nervioso central."
+        },
+        {
+          "t": "p",
+          "x": "“El dolor ofrece una ventana única para obtener información temprana en humanos, porque los modelos sensoriales validados nos permiten medir respuestas farmacodinámicas en horas, en lugar de esperar años a los resultados de pacientes crónicos”, dijo Zhavoronkov."
+        }
+      ]
+    },
+    "medicine/humana-ochsner-priorauth-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+          "cap": "Sede de la aseguradora de salud Humana en Louisville, Ky."
+        },
+        {
+          "t": "p",
+          "x": "Un nuevo piloto de Humana con Ochsner Health usa AI en el historial clínico electrónico y el flujo de autorización previa del sistema con sede en Louisiana para extraer información clínica relevante y compararla con las políticas de cobertura de Humana, lo que automatiza en gran parte el proceso de solicitud. Humana mantiene conversaciones con otros sistemas y apunta a extenderlo a nuevos centros en el primer trimestre del próximo año."
+        },
+        {
+          "t": "p",
+          "x": "En lugar de que el personal reúna a mano la información de su EHR, la AI del sistema Epic de Ochsner compila los datos necesarios para una autorización previa y señala la información faltante antes del envío. Una vez enviada a Humana, la AI de Cohere Health compara la documentación con las políticas de cobertura de Humana, y las solicitudes que cumplen los criterios pueden aprobarse automáticamente."
+        },
+        {
+          "t": "p",
+          "x": "Por ahora, el piloto abarca cirugías musculoesqueléticas, inyecciones para el dolor, estimuladores de la médula espinal y cateterismo cardíaco diagnóstico, y solo funciona en Ochsner. Humana dará prioridad a los sistemas que ya usan la autorización previa electrónica a través de la plataforma para pagadores de Epic."
+        }
+      ]
+    },
+    "medicine/ava-vaccination-assistant-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Las tasas de vacunación contra la gripe estacional en personas mayores de 60 años son insuficientes. Alrededor del 20% de los pacientes de atención primaria mayores de 60 años muestran síntomas de deterioro cognitivo leve (MCI). Este estudio piloto controlado y aleatorizado, realizado en cinco consultas de atención primaria alemanas, evaluó un asistente de vacunación AI-supported (AVA), un LLM basado en voz con generación aumentada por recuperación."
+        },
+        {
+          "t": "p",
+          "x": "El grupo de intervención recibió asesoramiento telefónico sobre vacunación a través de AVA, mientras que el grupo de control recibió asesoramiento telefónico de enfermeras de atención primaria. La edad media de los 93 participantes fue de 74.9 años y el 41% eran hombres."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+          "cap": "Diagrama de flujo del estudio piloto."
+        },
+        {
+          "t": "p",
+          "x": "La interacción con AVA mejoró la Complacency (diferencia media = 0.89; 95% CI [0.24;1.54]). La vacunación contra la gripe estacional aumentó 14.6% puntos en el grupo de intervención (del 34.1% al 48.8%) y 11.6% puntos en el grupo de control (del 51.2% al 62.8%; diferencia en diferencias, 3.0% puntos)."
+        },
+        {
+          "t": "p",
+          "x": "Este estudio piloto aporta evidencia exploratoria de que AVA podría mejorar la disposición a vacunarse y las tasas de vacunación en pacientes de atención primaria mayores de 60 años con MCI. Se necesita investigación confirmatoria; el ensayo confirmatorio posterior está en curso (DRKS00038562)."
+        }
+      ]
+    },
+    "medicine/openevidence-free-ehr-enterprise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+          "cap": "El producto empresarial de OpenEvidence combina evidencia médica externa con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de cada organización. (ismagilov/GettyImages)"
+        },
+        {
+          "t": "p",
+          "x": "OpenEvidence pone su plataforma empresarial de AI a disposición de sistemas de salud y consultorios de todo el país, compatible con cualquier sistema certificado de historia clínica electrónica (EHR) y sin cuotas de licencia ni de integración."
+        },
+        {
+          "t": "p",
+          "x": "La empresa lanzó un portal de autoservicio, portal.openevidence.com, donde los sistemas de salud y los consultorios pueden configurar sus integraciones con el EHR, establecer el acceso institucional y formalizar acuerdos de asociado comercial. Se ha asociado con 500 sistemas de salud y grupos de proveedores; Johns Hopkins Medicine, Mount Sinai Health System y Cedars Sinai fueron socios de implantación tempranos."
+        },
+        {
+          "t": "p",
+          "x": "El producto empresarial combina evidencia médica externa, sintetizada a partir de más de 35 millones de artículos revisados por pares, revistas a texto completo con licencia, guías de práctica clínica y bases de datos regulatorias, con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de la organización."
+        },
+        {
+          "t": "p",
+          "x": "La empresa afirma que aproximadamente dos tercios de los médicos de Estados Unidos (U.S.) usan su plataforma; en octubre, 1.2 millones de profesionales clínicos de U.S. con licencia médica verificada usaban OpenEvidence, y lo consultaron 45 millones de veces solo en octubre."
+        },
+        {
+          "t": "p",
+          "x": "En Cedars-Sinai, que integró la plataforma con Epic en mayo, más del 60% de las consultas a OpenEvidence se basan ya en evidencia contextual del EHR, apenas seis meses después del lanzamiento."
+        }
+      ]
     }
   }
 }

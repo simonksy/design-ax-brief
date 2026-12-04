@@ -18743,6 +18743,127 @@
           "x": "Van Vliet은 이번 변경이 \"시작\"이라며 몇 달에 걸쳐 개선이 더 이어진다고 말했다."
         }
       ]
+    },
+    "games/openmoss-zeta-gta6-xbox": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+        },
+        {
+          "t": "p",
+          "x": "중국 오픈소스 AI 연구팀 OpenMOSS가 AAA 오픈월드 게임을 실시간으로 플레이하는 자율 에이전트 시스템 'ZETA(Zeroth Embodied Task Agent)'를 공개했다."
+        },
+        {
+          "t": "p",
+          "x": "프로젝트 페이지와 공식 X 게시물에 따르면 개발팀은 『그랜드 테프트 오토 V』 플레이 녹화 영상 약 4,000시간 분량과 컨트롤러 조작 데이터를 학습에 썼다. 그 결과 보석상 강도 미션이나 높은 수배 단계에서 물 위로 달아나기 같은 다양한 과제를 해낸다고 한다. 긴 미션을 공략하는 모습은 시연 영상으로 공개됐다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+        },
+        {
+          "t": "p",
+          "x": "가장 큰 특징은 사람의 사고 과정을 본뜬 시스템 구조다. 고속 제어와 전략·기억, 2개의 시간축을 서로 잇는다. 사람처럼 게임 화면만 시각 정보로 받아들이고 게임패드 조작을 직접 내보낸다. 같은 기술로 『그랜드 테프트 오토 6』 공략에도 나섰는데, 총격전부터 낙하산 강하까지 해내는 플레이가 역시 시연 영상에 담겼다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+        },
+        {
+          "t": "p",
+          "x": "『GTA6』는 아직 PC판이 없어서, 팀은 실제 Xbox 콘솔을 물리적으로 직접 조작하는 전용 컨트롤러 시스템까지 만들었다. 노는 데 진심인 신기술 'ZETA'의 소스 코드는 Github에 오픈소스로 올라와 있다."
+        }
+      ]
+    },
+    "games/devin-for-gaming-cognition": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
+          "cap": "Devin for Gaming 이니셔티브. 출처: Cognition"
+        },
+        {
+          "t": "video",
+          "yt": "XLImAbcIowo"
+        },
+        {
+          "t": "p",
+          "x": "피트니스 게임 개발사 Talofa Games의 CEO Jenny Xu는 회사를 Cognition에 매각했고, 지금은 새 이니셔티브 Devin for Gaming을 이끈다. AI 에이전트 Devin으로 Talofa를 통째로 자동화해 게임 Monster Walk를 운영해 왔는데, 매출은 여섯 배가 됐고 참여 시간은 약 50% 늘었다. 로딩 시간은 약 삼 분에서 10초로 짧아졌다."
+        },
+        {
+          "t": "p",
+          "x": "Devin에는 Nvidia T4s부터 GPU 가상 머신이 붙는다. GPU가 없던 때 Devin은 게임 코드는 써도 자기가 만든 게임을 제대로 플레이하지 못했다. 이제는 자체 클라우드 머신에서 게임을 처음부터 끝까지 빌드·실행하고 플레이테스트까지 한다. Devin for Gaming은 인디 개발자에게 GPU 접근 권한과 최대 $65,000 상당의 Devin 크레딧을 준다."
+        },
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
+          "cap": "Monster Walk는 Cognition의 Devin for Gaming으로 운영된다."
+        },
+        {
+          "t": "p",
+          "x": "Xu는 개발·디자인·테스트·플레이어 지원을 맡은 봇 20개로 팀을 꾸렸지만, 품질과 취향만큼은 여전히 사람이 검토해야 한다고 말한다. 얼리 액세스에 참여한 개발사는 Pitch Labs, Hyperbond, Keeno Corp, Hidden Door, Talofa Games다."
+        }
+      ]
+    },
+    "games/amd-neural-rendering-fsr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Nvidia가 뉴럴 렌더링 솔루션 DLSS 5를 내놓은 지 벌써 몇 달이 됐다. AMD 컴퓨팅·그래픽 부문 수석 VP 겸 GM Jack Huynh는 AMD도 이 기술을 개발하고 있다고 확인했다. \"물론 우리는 뉴럴 렌더링과 고급 그래픽을 개발하고 있습니다. 제게 중요한 건 '몰입감 있고 사실적인 경험을 유지하면서도 게이머가 기대하는 프레임 레이트를 어떻게 낼 것인가'입니다.\""
+        },
+        {
+          "t": "p",
+          "x": "뉴럴 렌더링은 프레임 레이트보다 화질을 끌어올리는 데 초점을 둔다. DLSS 5는 AI 모델로 장면에 사실적인 조명과 재질을 입힌다. AMD 사용자는 지금껏 서드파티 모드로 DLSS 5를 따로 주입해야 했다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
+          "cap": "적용 전"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
+          "cap": "적용 후"
+        },
+        {
+          "t": "p",
+          "x": "Huynh는 FSR 적용 제품도 늘리겠다고 밝혔다. \"FSR로 돌아가 RDNA 2, RDNA 3까지 백포트했을 때... 사용자가 이미 가진 하드웨어가 무료로 업그레이드됐습니다. 이미 제품을 사 주셨으니, 애정으로 한 일입니다.\""
+        }
+      ]
+    },
+    "games/google-pillowfort-gamelab": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "이미지: Google"
+        },
+        {
+          "t": "p",
+          "x": "Google이 '실험적' 생성형 AI 게임 개발 프로젝트를 또 하나 공개했다. AI-generated 게임을 플레이하고 만드는 플랫폼 Google Playground를 내놓은 지 불과 몇 주 만이다. 새 도구의 이름은 'Pillowfort'로, '플레이 가능한 2D와 3D 게임을 만들고, 반복해 다듬고, 내보내기 위한 Google Labs의 실험적 캔버스'를 표방한다."
+        },
+        {
+          "t": "p",
+          "x": "Google Labs 제품 매니저 Elliott Breece에 따르면 Gemini 4로 돌아가는 이 도구는 전문 개발자, 인디 게임 개발자와 나눈 대화에서 출발했다. Ustwo Studios와 plai는 여기서 오리지널 게임을 만들며 '무엇이 효과가 있는지' 기록했다."
+        },
+        {
+          "t": "p",
+          "x": "Breece는 \"기존 엔진은 간단한 아이디어 하나를 시험하는 데도 몇 시간씩 보일러플레이트 코딩을 요구하고, 텍스트만 쓰는 AI 게임 생성기는 슬롯머신처럼 느껴질 수 있다. 조금만 고쳐 달라고 해도 이미 잘 돌아가던 부분이 망가진다\"고 말했다. Pillowfort는 '아이디어나 스케치에서 출발해 몇 분 만에 플레이 가능한 2D 또는 3D 게임을 빚어낼 수 있는 웹 기반 게임 제작 캔버스'다."
+        },
+        {
+          "t": "p",
+          "x": "Google은 Pillowfort에 사용자가 올린 데이터를 자사 모델 학습에 절대 쓰지 않겠다고 약속했다. 사용자는 실행 중인 게임을 멈추고 화면에 동그라미를 치거나 스케치를 하거나 코멘트를 고정한다. 여기에 대화형 편집을 더하면 플레이테스트와 편집을 실시간으로 오갈 수 있다. 완성한 게임은 브라우저 링크로 플레이하거나 ZIP 파일로 내보내면 된다."
+        },
+        {
+          "t": "video",
+          "yt": "3Jp1vckrxhs"
+        }
+      ]
     }
   }
 }

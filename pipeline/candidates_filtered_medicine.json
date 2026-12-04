@@ -1,32 +1,159 @@
 {
   "section": "medicine",
-  "now_iso": "2026-12-03T22:01:29Z",
+  "now_iso": "2026-12-04T22:00:50Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Google deepens clinical AI push with new open model for developers (MedGemma 2)",
-      "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
-      "source": "Healthcare Dive",
-      "published_iso": "2026-12-03T18:04:00Z",
-      "excerpt": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools, runnable on servers or offline devices.",
-      "og_image": "https://imgproxy.divecdn.com/WLZbeXQ3wtJ2Y2PvROW_hcG-8uUt_OVeslH3fLP7RLQ/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
+      "title": "Kidney cancer AI detection tool tested by Cambridge experts",
+      "url": "https://www.bbc.com/news/articles/c6z0kp2k2nmro",
+      "source": "BBC",
       "category": "medicine",
+      "published_iso": "2026-12-04T11:08:01Z",
+      "excerpt": "A University of Cambridge AI tool found every confirmed kidney cancer on non-contrast CT scans taken during a real-world UK screening trial, raising the prospect of kidney cancer checks alongside existing lung screening.",
+      "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg",
       "history_match": {
-        "score": 0.15,
-        "date": "2026-11-11",
-        "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/google-cloud-rolls-out-gemini-healthcare",
-        "title": "Google Cloud rolls out Gemini for healthcare",
+        "score": 0.179,
+        "date": "2026-12-02",
+        "url": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
+        "title": "Artificial Intelligence Used to Find Potential Lung Cancers in Patients Not Being Screened",
+        "band": "related"
+      },
+      "cluster": "c0"
+    },
+    {
+      "title": "Deep learning for kidney cancer screening using non-contrast computed tomography",
+      "url": "https://www.nature.com/articles/s44360-026-00223-w",
+      "source": "Nature Portfolio",
+      "category": "medicine",
+      "published_iso": "2026-12-04T00:00:00Z",
+      "excerpt": "An AI framework trained on 1,300 CT scans and validated in 3,999 screening-trial participants identified 100% of kidney cancers with 93.4% specificity on non-contrast CT.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44360-026-00223-w/MediaObjects/44360_2026_223_Fig1_HTML.png",
+      "history_match": {
+        "score": 0.275,
+        "date": "2026-11-06",
+        "url": "https://www.nature.com/articles/s41746-026-03447-y",
+        "title": "Collaborative generalist-specialist AI for safe worklist deprioritization of non-contrast brain computed tomography",
+        "band": "related"
+      },
+      "cluster": "c0"
+    },
+    {
+      "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
+      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+      "source": "PR Newswire",
+      "category": "medicine",
+      "published_iso": "2026-12-03T15:30:00Z",
+      "excerpt": "The FDA has contracted patient-safety nonprofit ECRI to build a system tracking how AI-enabled medical devices perform once deployed in hospitals, covering the 1,600-plus AI devices the agency has authorized.",
+      "og_image": "https://mmx.prnewswire.com/media/MS539427/ECRI-Logo-2025.jpg?id=OA3113257&p=facebook",
+      "history_match": {
+        "score": 0.175,
+        "date": "2026-11-20",
+        "url": "https://www.nature.com/articles/s41746-026-03475-8",
+        "title": "The proposed reform of the Medical Device Regulation and its implications for AI-enabled medical devices in the EU",
         "band": "related"
       }
     },
     {
-      "title": "Duke Cancer Institute to roll out AI agent to nurse triage line",
-      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
+      "title": "Insilico Medicine completes first-in-human dosing for AI-discovered non-opioid pain candidate ISM9528",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217",
+      "source": "PR Newswire (via The Manila Times)",
+      "category": "medicine",
+      "published_iso": "2026-12-02T22:39:13+08:00",
+      "excerpt": "Four months after nominating ISM9528, a generative-AI-discovered first-in-class non-opioid pain candidate, Insilico completed first-in-human dosing in an exploratory Abu Dhabi trial (NCT07932041) with CEO Alex Zhavoronkov as a volunteer.",
+      "og_image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1"
+    },
+    {
+      "title": "Photocure presents AI-assisted detection during blue light cystoscopy for bladder cancer at SUO 2026",
+      "url": "https://www.prnewswire.com/news-releases/complementary-technologies-to-advance-precision-bladder-cancer-care-with-blc-new-abstracts-presented-at-suo-2026-302957811.html",
+      "source": "PR Newswire",
+      "category": "medicine",
+      "published_iso": "2026-12-04T07:24:00Z",
+      "excerpt": "A Moffitt-led SUO 2026 abstract tested AI for real-time tumor detection during blue light cystoscopy in non-muscle-invasive bladder cancer, using 266 pathology-matched lesions and 82,000 image frames.",
+      "og_image": null
+    },
+    {
+      "title": "Humana, Ochsner partner on AI prior authorization pilot",
+      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
       "source": "Healthcare Dive",
-      "published_iso": "2026-12-03T15:36:20Z",
-      "excerpt": "Duke Cancer Institute is scaling Ellipsis' Sage AI voice agent to all eight North Carolina locations after a three-month pilot cut the share of calls routed directly to triage nurses by nearly two-thirds; the line fields about 45,000 calls a year.",
-      "og_image": "https://imgproxy.divecdn.com/gkfmmucsIwPTxoEAyWZoPhd8obVZ6K91-nxbJEz8wO8/g:nowe:0:323/c:3200:1807/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-      "category": "medicine"
+      "category": "medicine",
+      "published_iso": "2026-12-04T08:35:57-05:00",
+      "excerpt": "Humana and Ochsner Health are piloting AI that largely automates prior-authorization requests inside the Epic workflow; Humana says other health systems are interested in the technology.",
+      "og_image": null,
+      "history_match": {
+        "score": 0.235,
+        "date": "2026-11-13",
+        "url": "https://www.statnews.com/2026/11/12/new-documents-raise-more-questions-about-medicares-ai-prior-authorization-experiment/",
+        "title": "New documents raise more questions about Medicare's AI prior-authorization experiment",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Here's how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
+      "category": "medicine",
+      "published_iso": "2026-12-04T05:00:00-05:00",
+      "excerpt": "Pfizer says AI is already affecting every part of its drug development process, from target selection to trial design; the feature tracks how far AI-discovered drugs have actually reached in the clinic.",
+      "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600"
+    },
+    {
+      "title": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "source": "MIT News",
+      "category": "medicine",
+      "published_iso": "2026-12-03T22:00:00Z",
+      "excerpt": "MIT Jameel Clinic and Kaiser Permanente researchers tested how AI models trained on health-record data might predict pregnancy complications such as preeclampsia and gestational diabetes.",
+      "og_image": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg",
+      "history_match": {
+        "score": 0.169,
+        "date": "2026-12-03",
+        "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+        "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
+      "url": "https://www.nature.com/articles/s41551-026-01830-4",
+      "source": "Nature Biomedical Engineering",
+      "category": "medicine",
+      "published_iso": "2026-12-01T00:00:00Z",
+      "excerpt": "A transformer model reads a single night of sleep data to detect antidepressant exposure, enabling remote daily monitoring of real-world adherence.",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01830-4/MediaObjects/41551_2026_1830_Fig1_HTML.png",
+      "history_match": {
+        "score": 0.171,
+        "date": "2026-11-29",
+        "url": "https://www.nature.com/articles/s41440-026-02876-2",
+        "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Tampa General Hospital selects K Health to launch AI-enabled virtual primary care across Florida",
+      "url": "https://hitconsultant.net/2026/12/03/tampa-general-hospital-k-health-ai-enabled-virtual-primary-care-florida/",
+      "source": "HIT Consultant",
+      "category": "medicine",
+      "published_iso": "2026-12-03T16:11:00+00:00",
+      "excerpt": "Tampa General Hospital and K Health will launch AI-enabled virtual primary care statewide in Florida in early 2027, pairing K Health's AI intake with TGMG physicians to address the doctor shortage.",
+      "og_image": "https://hitconsultant.net/wp-content/uploads/2024/06/TGH_Tampa_General_Hospital_Logo.jpg"
+    },
+    {
+      "title": "Leica Biosystems and Ibex sign agreement to bring Ibex AI applications to the Aperio AI Store",
+      "url": "https://www.news-medical.net/news/20261203/Leica-Biosystems-and-Ibex-Medical-Analytics-sign-agreement-to-bring-Ibex-AI-applications-to-the-Aperio-AI-Store-for-cancer-diagnostics.aspx",
+      "source": "News-Medical",
+      "category": "medicine",
+      "published_iso": "2026-12-03T09:57:00-05:00",
+      "excerpt": "Leica Biosystems will offer Ibex's clinical-grade cancer pathology AI apps through its Aperio AI Store, putting multiple cancer algorithms in one digital pathology viewer.",
+      "og_image": "https://www.news-medical.net/images/news/ImageForNews_853415_17963098831964479.png"
+    },
+    {
+      "title": "New study finds radiologists using AI are more accurate than those not using AI tools",
+      "url": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/",
+      "source": "MedCity News",
+      "category": "medicine",
+      "published_iso": "2026-12-02T00:04:28+00:00",
+      "excerpt": "A new study reports radiologists working with AI tools achieved higher diagnostic accuracy than those reading without AI.",
+      "og_image": null
     },
     {
       "title": "Hospital use of generative AI explodes, data show",
@@ -37,7 +164,7 @@
       "og_image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
       "category": "medicine",
       "history_match": {
-        "score": 0.201,
+        "score": 0.197,
         "date": "2026-12-02",
         "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
         "title": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
@@ -51,24 +178,6 @@
       "published_iso": "2026-12-02T15:00:10+00:00",
       "excerpt": "STAT's AI Prognosis on AI-driven coding inflation from ambient documentation tools and whether payers penalizing physicians will fix it.",
       "og_image": "https://www.statnews.com/wp-content/uploads/2026/11/AIPrognosis_Wordpress_Snezana-Mahon-1024x576.jpg",
-      "category": "medicine"
-    },
-    {
-      "title": "Nurses Want Health System to Drop AI Scheduling Software",
-      "url": "https://www.medpagetoday.com/nursing/nursing/124125",
-      "source": "MedPage Today",
-      "published_iso": "2026-12-03T15:39:04-05:00",
-      "excerpt": "Nurses at several HCA Healthcare hospitals protested in Tampa against Timpani, a Palantir Foundry-based AI scheduling program; in an NNOC/NNU survey of 256 nurses, nearly three-quarters said schedules became less manageable and 60% said its skills-mix formula created unsafe staffing.",
-      "og_image": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-      "category": "medicine"
-    },
-    {
-      "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
-      "source": "Fierce Healthcare",
-      "published_iso": "2026-12-03T15:05:00-05:00",
-      "excerpt": "OpenEvidence is making its enterprise clinical AI platform available to health systems and practices nationwide, compatible with any certified EHR and free of license and integration fees.",
-      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
       "category": "medicine"
     },
     {
@@ -88,15 +197,6 @@
       }
     },
     {
-      "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care (ORacle)",
-      "url": "https://www.nature.com/articles/s41551-026-01847-9",
-      "source": "Nature Biomedical Engineering",
-      "published_iso": "2026-12-02T00:00:00Z",
-      "excerpt": "The ORacle foundation model for anaesthesiology learns patient-specific drug responses, anticipates instability before clinical deterioration and links intraoperative dynamics to postoperative outcomes, performing on par with anaesthesiologists.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-      "category": "medicine"
-    },
-    {
       "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study",
       "url": "https://www.nature.com/articles/s41598-026-80800-x",
       "source": "Scientific Reports",
@@ -105,26 +205,10 @@
       "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
       "category": "medicine",
       "history_match": {
-        "score": 0.17,
+        "score": 0.168,
         "date": "2026-11-29",
         "url": "https://www.nature.com/articles/s41440-026-02876-2",
         "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence",
-        "band": "related"
-      }
-    },
-    {
-      "title": "AI-designed molecules look impressive. How often do they work?",
-      "url": "https://www.nature.com/articles/d41586-026-03887-2",
-      "source": "Nature",
-      "published_iso": "2026-12-01T00:00:00Z",
-      "excerpt": "The gap between computational prediction and how an AI-designed molecule functions in a living system needs better measurement and reporting, Nature argues.",
-      "og_image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03887-2/d41586-026-03887-2_54030646.jpg",
-      "category": "medicine",
-      "history_match": {
-        "score": 0.159,
-        "date": "2026-11-13",
-        "url": "https://www.statnews.com/2026/11/03/fda-cms-collaborate-with-states-on-ai-heath-tech/",
-        "title": "FDA, CMS look to collaborate with states on health AI",
         "band": "related"
       }
     },
@@ -148,42 +232,23 @@
     }
   ],
   "dedup": {
-    "dropped": 4,
-    "kept": 12,
+    "dropped": 5,
+    "kept": 18,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 5,
-    "same_story_pairs": []
+    "review": 9,
+    "same_story_pairs": [
+      [
+        "https://www.bbc.com/news/articles/c6z0kp2k2nmro",
+        "https://www.nature.com/articles/s44360-026-00223-w",
+        0.364
+      ]
+    ]
   },
   "history_digest": [
-    {
-      "date": "2026-11-04",
-      "title": "AI-Generated Draft Response Tool, Message Turnaround Time, and After-Hours Replies Among Health Care Clinicians",
-      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.41364"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "'Digital twins' of immune system in pregnancy identify drugs to prevent early labor, Stanford Medicine-led study finds",
-      "url": "https://med.stanford.edu/news/all-news/2026/10/preterm-labor-drug.html"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Looser Health IT Certification Requirements Shift Oversight to Health Systems",
-      "url": "https://medcitynews.com/2026/11/looser-health-it-certification-requirements-shift-oversight-to-health-systems/"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "GEHC adds lung, aortic stenosis AI tools to Vscan Air",
-      "url": "https://www.auntminnie.com/clinical-news/ultrasound/news/16349404/ge-healthcare-gehc-adds-lung-aortic-stenosis-ai-tools-to-vscan-air"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "AI-based precision prognostics and therapy personalization for childhood brain tumors",
-      "url": "https://www.nature.com/articles/s41588-026-02815-4"
-    },
     {
       "date": "2026-11-05",
       "title": "Physical limits to AI substitution across physician specialties",
@@ -908,6 +973,31 @@
       "date": "2026-12-03",
       "title": "Qure.ai Adds Two FDA Clearances, Making Its Platform the Industry's Most Comprehensive AI for Chest Care",
       "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Duke Cancer Institute to roll out AI agent to nurse triage line",
+      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Google deepens clinical AI push with new open model for developers (MedGemma 2)",
+      "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Nurses Want Health System to Drop AI Scheduling Software",
+      "url": "https://www.medpagetoday.com/nursing/nursing/124125"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care (ORacle)",
+      "url": "https://www.nature.com/articles/s41551-026-01847-9"
     }
   ]
 }

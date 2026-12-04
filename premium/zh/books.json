@@ -12506,6 +12506,128 @@
           "x": "该合同估值以百万欧元计，第1标段为20（不含税，HT），第2标段为11。投标截止日期为12月11日。"
         }
       ]
+    },
+    "books/books-imart-manga-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
+        },
+        {
+          "t": "p",
+          "x": "在漫画与IP国际会议“IMART2026”上，播出了题为“对编辑部与出版社业务有效的AI——校对、排字、翻译、数据管理／活用等”的专题环节。Mantra株式会社的关野辽平、DADAN株式会社的吉住勇人、株式会社Link-U Technologies的大串拓也登台发言，主持人由MANGA综合研究所的菊池健担任。"
+        },
+        {
+          "t": "p",
+          "x": "Mantra的“Mantra Typesetting”由AI读取原稿并提出排字指定建议，编辑可在浏览器上确认和调整。DADAN的“DEDEN”在翻译中用OCR和AI生成初稿，再由专业译者修改，质量检查则借助多个AI代理。关于AI校对，发言者表示：“作为日语正确，是否就有趣，这完全是另一个问题。”"
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
+        },
+        {
+          "t": "p",
+          "x": "关野回顾称，在与出版社合作的过程中，“由谁来消化AI输出的波动”成了一大课题。菊池以《NARUTO -火影忍者-》中的口头禅“だってばよ”为例，谈到用其他语言传达细微语感的难度。"
+        },
+        {
+          "t": "p",
+          "x": "吉住表示，考虑到出版社“不希望作品被AI学习”的意愿，他们不用过去的翻译规则和修改记录对AI模型进行追加训练，而是以类似“参考书或教科书”的形式存储在系统中加以参照。关野也表示，以2025年10月的联合声明为契机，重新审视了对学习的处理方式。"
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
+        },
+        {
+          "t": "p",
+          "x": "菊池认为，“说到底AI恐怕始终只是工具”，如果不是由能创作出有趣作品的人来使用，就不会产生有趣的作品。"
+        }
+      ]
+    },
+    "books/bookseller-entrylevel-ai-jobs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+        },
+        {
+          "t": "p",
+          "x": "在AI时代，出版业入门岗位正在“根本性地改变”，职位名称、职位描述和职责都变得更加“专业化”和“数字优先”。"
+        }
+      ]
+    },
+    "books/books-webnovel-livestream-proof": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
+          "cap": "2日，作家달로간수달（笔名）正通过YouTube直播创作小说的过程。／YouTube截图"
+        },
+        {
+          "t": "p",
+          "x": "2日下午4点，网络小说《天才演员藏起了双胞胎》的作者달로간수달（笔名）通过YouTube直播了写作现场。由于部分读者以文风为由，怀疑这是人工智能（AI）写的小说，作者便亲自公开了下一章的写作过程。作者甚至把观众在聊天框里发的词实时写进稿子，直播持续约4小时，超过260名观众观看。"
+        },
+        {
+          "t": "p",
+          "x": "该作品今年9月在KakaoPage开始连载，登上网络小说日榜第1名。争议源于读者指出其中有“解开问题”“结起手”等翻译腔句子，以及所谓带有“铁味”的文风。"
+        },
+        {
+          "t": "img",
+          "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
+          "cap": "直播公告内容／KakaoPage截图"
+        },
+        {
+          "t": "p",
+          "x": "随着AI创作内容大量涌现，创作者必须自证的“创作证明”时代正在到来。去年美国作家协会推出了“人类创作（Human Authored）”认证制度；去年10月，Ridi平台上一部AI代写嫌疑不断扩大的网络小说《缓刑》在出版3周后下架。"
+        },
+        {
+          "t": "p",
+          "x": "问题在于，目前仍没有甄别AI所写文字的客观标准。9月入围龚古尔文学奖第1轮候选名单的一部小说，因围绕AI检测工具“Pangram”结果的说法而被移出候选，但其他检测工具的判定结果却各不相同。"
+        }
+      ]
+    },
+    "books/greenbook-ai-environment": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+        },
+        {
+          "t": "p",
+          "x": "随着出版商不断将AI纳入工作流程，他们面临新的可持续发展挑战：在分析所需的大量数据仍无从获取的情况下，如何衡量AI的环境成本。这是绿色图书联盟（Green Book Alliance）12月2日主办的网络研讨会上提出的议题之一。"
+        },
+        {
+          "t": "p",
+          "x": "领导国际出版商协会（IPA）可持续发展委员会的瑞秋·马丁（Rachel Martin）表示，一个由媒体公司和出版商组成的联盟已开始研究AI对环境的影响。根据云服务和数据中心的能耗可以做出一些估算，但业界缺乏关于训练AI模型环境成本的可靠信息。马丁说：“我们在某种程度上要仰仗科技公司真正披露这些信息。”"
+        },
+        {
+          "t": "p",
+          "x": "针对学术出版商，STM开发了一款数字碳计算器。马丁提醒，AI虽可能让部分出版工作更高效，但这些收益可能带来工作量增加，从而抵消节省的部分。"
+        },
+        {
+          "t": "p",
+          "x": "联合国出版官员安特耶·克里斯廷·瓦特曼（Antje Kristin Watermann）表示，成员国正在考虑2030年议程之后的安排，可能会涉及人工智能和文化等新兴领域。"
+        }
+      ]
+    },
+    "books/books-editis-illia-works": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "在有声书领域投入八年多之后，Editis推出Illia Works。这一新机构独立于集团旗下的有声出版社Lizzie，将提供由语音合成声音朗读的图书。此举出于经济考量：许多图书的预期销量不足以覆盖传统制作成本，因而一直缺席有声书市场。"
+        },
+        {
+          "t": "p",
+          "x": "新出版社于本月3日（周四）推出首批作品，计划到2026年底出版约二十部，2027年的目标为200部，以非虚构类（non-fiction）为主，包括历史、社会随笔、个人成长和true crime。"
+        },
+        {
+          "t": "p",
+          "x": "Editis有声书总监Liza Faja表示：“Illia Works是一个雄心勃勃的项目，我们将以成就旗下出版社声誉的严谨态度，以及这一项目所需的充分透明来推进。”作品将在作者同意下制作，并经过人工审核；使用虚拟声音一事会告知听众。"
+        },
+        {
+          "t": "p",
+          "x": "Editis表示，此举是补充而非取代其由演员演绎的有声书，并宣布2027年Lizzie的出版量将增加40%，计划推出650部以上。"
+        }
+      ]
     }
   }
 }

@@ -1,31 +1,30 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "medicine",
   "media": [
     {
-      "id": "openevidence-free-ehr-enterprise",
+      "id": "cambridge-kidney-ct-ai",
       "type": "image",
-      "src": "pipeline/media/openevidence-free-ehr-enterprise.jpg"
+      "src": "pipeline/media/cambridge-kidney-ct-ai.jpg"
     },
     {
-      "id": "medgemma2-google-open-model",
+      "id": "fda-ecri-ai-device-monitoring",
       "type": "image",
-      "src": "pipeline/media/medgemma2-google-open-model.jpg"
+      "src": "pipeline/media/fda-ecri-ai-device-monitoring.jpg"
     },
     {
-      "id": "hca-timpani-nurses-protest",
-      "type": "image",
-      "src": "pipeline/media/hca-timpani-nurses-protest.jpg"
+      "id": "insilico-ism9528-first-dosing",
+      "type": "svg"
     },
     {
-      "id": "oracle-anaesthesia-foundation-model",
+      "id": "humana-ochsner-priorauth-pilot",
       "type": "image",
-      "src": "pipeline/media/oracle-anaesthesia-foundation-model.png"
+      "src": "pipeline/media/humana-ochsner-priorauth-pilot.jpg"
     },
     {
-      "id": "duke-sage-triage-voice-agent",
+      "id": "ava-vaccination-assistant-rct",
       "type": "image",
-      "src": "pipeline/media/duke-sage-triage-voice-agent.jpg"
+      "src": "pipeline/media/ava-vaccination-assistant-rct.png"
     }
   ]
 }

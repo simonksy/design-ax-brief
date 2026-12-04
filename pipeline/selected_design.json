@@ -1,102 +1,102 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "design",
   "selected_by": "curator (user deferred)",
   "items": [
     {
-      "title": "The Figma canvas is now in ChatGPT",
-      "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
-      "source": "Figma (YouTube)",
-      "category": "social",
-      "tool": "Social",
-      "accent": "#ff2d55",
-      "motif": "frame",
-      "published_iso": "2026-12-03T12:17:10-08:00",
-      "og_image": "https://i.ytimg.com/vi/nN06-Rq774Y/maxresdefault.jpg",
-      "excerpt": "Figma's official channel shows its canvas running directly inside ChatGPT: teams collaborate live on the canvas, select any element to build with context, and keep editing in Figma.",
-      "rationale": "Primary-source launch: the live Figma canvas now runs inside ChatGPT, so designers can select elements and build with context without leaving the chat. This changes where design work happens starting today."
+      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "source": "The Decoder",
+      "category": "render",
+      "tool": "KeyShot",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "published_iso": "2026-12-04T17:56:52+00:00",
+      "og_image": null,
+      "excerpt": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds, with pricing starting at $0.015 per image.",
+      "rationale": "New model release: FLUX 3.1 edits a 1MP image in about three seconds and goes up to 16MP, starting at $0.015 per image. That changes the speed and cost of image iteration for designers right away. It is a different release from the 12-03 TEXTUR 1 garment model."
     },
     {
-      "title": "Penpot 2.20 release: Harder, better, faster, stronger",
-      "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
-      "source": "Penpot",
+      "title": "프레젠테이션 제작 73분→9분…미리캔버스, ‘AI 커넥터’ 출시",
+      "url": "https://zdnet.co.kr/view/?no=20261203102438",
+      "source": "ZDNet Korea",
+      "category": "workflow",
+      "tool": "AI Workflow",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "published_iso": "2026-12-03T10:24:38+09:00",
+      "og_image": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+      "excerpt": "미리디의 미리캔버스가 MCP 기반 ‘AI 커넥터’를 정식 출시해 챗GPT·클로드 대화창에서 미리캔버스 템플릿으로 디자인을 제작·편집할 수 있게 했다. 회사는 프레젠테이션 제작 시간이 73분에서 9분으로 줄었다고 밝혔다.",
+      "rationale": "GA launch: Korea's major template design tool now works inside ChatGPT and Claude through an MCP connector, letting users build and edit designs from the chat window. The company says presentation work drops from 73 to 9 minutes."
+    },
+    {
+      "title": "How to prevent drift in your design system",
+      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "source": "Figma Blog",
       "category": "tokens",
       "tool": "Design Tokens",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "published_iso": "2026-12-03T14:57:12+00:00",
-      "og_image": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg",
-      "excerpt": "Penpot 2.20 lets its MCP server work from the dashboard and across several files at once with OAuth connection, so agents can move between design system and product files; WebGL rendering becomes default and token workflows get smoother.",
-      "rationale": "New open-source release: Penpot's MCP server now spans multiple files over OAuth, so agents can work across design-system and product files, and token workflows get smoother. A concrete, usable upgrade for design-system teams."
+      "published_iso": "2026-12-03T15:46:47+00:00",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format",
+      "excerpt": "Generated code can look right while losing the connections that make a design system maintainable; Figma lays out how to make sure coding agents use your actual components, variables and tokens.",
+      "rationale": "Primary-source guidance from Figma on keeping coding agents tied to the real components, variables and tokens. Design-system teams can act on it tomorrow."
     },
     {
-      "title": "AI SDK 7.1 is now available",
-      "url": "https://vercel.com/blog/ai-sdk-7-1",
-      "source": "Vercel",
+      "title": "Google explains how its gradient redesign is focused on ‘energy’",
+      "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/",
+      "source": "9to5Google",
+      "category": "tokens",
+      "tool": "Design Tokens",
+      "accent": "#3b6bff",
+      "motif": "swatch",
+      "published_iso": "2026-12-02T23:15:23+00:00",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&resize=1200,628",
+      "excerpt": "Google Design detailed its “most comprehensive design overhaul in a decade,” a unified visual language for the AI era built on hue-shifted gradients, dynamic icons and refined typography led by the new gradient G.",
+      "rationale": "Google Design's largest overhaul in a decade is a visual language built for the AI era, with hue-shifted gradients, dynamic icons and new typography. It is a reference system that will shape how designers treat AI surfaces. Second tokens card, so it uses palette accent #3b6bff."
+    },
+    {
+      "title": "How we secure Figma’s multiplayer agent platform",
+      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "source": "Figma Blog",
       "category": "figma",
       "tool": "Figma",
       "accent": "#0070f3",
       "motif": "frame",
-      "published_iso": "2026-12-03T00:00:00+00:00",
-      "og_image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png",
-      "excerpt": "Vercel's AI SDK 7.1 adds harness adapters, typed decisions, mid-run steering, streaming audio, code mode, async video and durable agent tracing for teams building AI interfaces.",
-      "rationale": "New version release: AI SDK 7.1 adds mid-run steering, streaming audio, async video and agent tracing, the building blocks that design engineers use for AI interfaces. This is a separate release from the 11-08 json-render changelog."
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "source": "TechCrunch",
-      "category": "figma",
-      "tool": "Figma",
-      "accent": "#3b6bff",
-      "motif": "frame",
-      "published_iso": "2026-12-03T14:20:33+00:00",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-      "excerpt": "Automattic acquired Miles, an AI design agent for WordPress sites built by BuddyPress creator Andy Peatling, folding AI site design into its product push.",
-      "rationale": "WordPress's parent is bringing an AI site-design agent (Miles) into the platform. The product, not the deal, is the angle: AI-driven site design is coming to WordPress. Second figma-category card, so it gets palette accent #3b6bff."
-    },
-    {
-      "title": "Mistral AI applies language model architecture to vehicle crash physics",
-      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-      "source": "The Decoder",
-      "category": "cad",
-      "tool": "Text-to-CAD",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "published_iso": "2026-12-03T14:00:08+00:00",
-      "og_image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
-      "excerpt": "Mistral's 'Crashtral' physics foundation model predicts full-vehicle front-impact deformation in seconds instead of hours, trained on 40,000+ simulations, with weights to be released.",
-      "rationale": "New model announcement: Crashtral predicts full-vehicle crash deformation in seconds rather than hours, so industrial and vehicle designers could iterate on crash performance early. It covers the cad/engineering category."
+      "published_iso": "2026-12-02T22:45:00+00:00",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+      "excerpt": "Figma explains how it sandboxes and limits AI agents that act on behalf of users inside shared, multiplayer design files, isolating untrusted agent code while letting it edit the canvas.",
+      "rationale": "Primary-source disclosure of how Figma isolates and limits agents editing shared files, which is what teams need to know before letting agents loose on a multiplayer canvas. This is the backfill for the Verge reframing explainer, which the cross-section scan flagged (World Labs Atlas ran in games on 11-08). It makes a second Figma Blog card, the outlet maximum."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.youtube.com/watch?v=nN06-Rq774Y": {
+      "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/": {
         "verdict": "new",
-        "nearest": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6",
+        "nearest": "https://bfl.ai/blog/textur1-graswald",
         "new_action": ""
       },
-      "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301": {
+      "https://zdnet.co.kr/view/?no=20261203102438": {
+        "verdict": "new",
+        "nearest": "https://dataconomy.com/2026/11/25/canva-opens-design-tools-to-ai-agents-and-developers/",
+        "new_action": ""
+      },
+      "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/": {
+        "verdict": "new",
+        "nearest": "https://uxdesign.cc/ai-prototyping-inside-your-design-system-a-hands-on-guide-for-design-product-teams-44825904c08d",
+        "new_action": ""
+      },
+      "https://9to5google.com/2026/12/02/google-gradient-redesign/": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/": {
         "verdict": "new",
         "nearest": "https://www.figma.com/release-notes/?title=manage-an-allowlist-of-approved-oauth-apps-including-mcp-clients",
         "new_action": ""
-      },
-      "https://vercel.com/blog/ai-sdk-7-1": {
-        "verdict": "new",
-        "nearest": "https://vercel.com/changelog/json-render-and-chat-sdk-agents",
-        "new_action": ""
-      },
-      "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/": {
-        "verdict": "new",
-        "nearest": "https://dev.ua/en/news/ukrainskyi-dyzainer-stvoryv-shi-redaktor-modulebuild-1795684607",
-        "new_action": ""
-      },
-      "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/": {
-        "verdict": "new",
-        "nearest": "https://www.engineering.com/simscale-launches-engineering-ai-blueprint/",
-        "new_action": ""
       }
     },
-    "note": "Dropped per the binding brief: #10 Adobe/Cornell Micro-Edits (movies only), #18/#19 Snap Specs (gadgets only), #20 Google Pillowfort (games only). Dropped as a cross-section duplicate: #13 Creative Bloq 'free anti-AI font' (Sans AI). The anti-scraper font story already ran in books: arstechnica 'new font turns ordinary webpages into nonsense for AI scrapers' on 08-14 and lithub 'a new font promises to hide your text from AI' on 09-04. No new release is shown, so it is treated as the same story. Skipped on score: #1 Figma multiplayer agent security (engineering explainer), #2 Figma design-system drift (guidance post; Figma already has 1 card and the tokens slot went to Penpot), #3 Figma Australia survey (vendor survey), #8/#9 UX Collective opinion pieces, #11 Molmo 3 (general VLM), #12 dev.to lettering tutorial, #14 Spotify Wrapped opinion, #15 Epoch AI detection stat (good, but a data insight rather than a tool change; first backfill), #17 Odyssey world model (robotics), #21 AWS Amplify/Kiro (developer-leaning; AWS Quick ran 12-01), #22 Mistral content authenticity (low designer actionability). Outlets: Figma YouTube, Penpot, Vercel, TechCrunch, The Decoder (5 distinct). Categories: social, tokens, figma x2 (second gets #3b6bff), cad. Cross-section: published_urls.json (5380 lines) is too large for the curator to scan in full without grep. Orchestrator please exact-grep these terms: 'Figma' + 'ChatGPT' (check for an earlier Figma-in-ChatGPT app card), 'Penpot 2.20', 'AI SDK 7.1', 'Automattic'/'Miles', 'Crashtral'."
+    "note": "Dropped per the binding brief: #3 BOT VFX 'Young Washington' (movies, 11-25) and #13 Meta Muse Charm (gadgets, 12-02). Dropped as a cross-section duplicate: #15 Creative Bloq Sans AI anti-AI font, already run in books (arstechnica 08-14, lithub 09-04). Swapped out after the orchestrator's cross-section scan: #2 The Verge 'AI video can now reframe reality'. World Labs Atlas was carded in games on 11-08 (worldlabs-frameboy-atlas), and this explainer has no new action. Replaced with the first backfill, #6 Figma multiplayer agent security (history_match was Qonic 11-07; the nearest is set to the closer Figma MCP OAuth allowlist card from 11-18). Skipped on score: #14 PTC NEXT Orion (follows the 12-02 PTC card; low designer actionability), #4 Molmo 3, #5 dev.to infographic test (close to Simon Willison 11-29), #9/#10 UX Collective opinion, #12 Hancom Nomadian, #16 D&AD report, #17 Spotify Wrapped opinion, #18 Gemini 4 builders. Outlets: The Decoder, ZDNet Korea, Figma Blog x2, 9to5Google (4 distinct, at most 2 per outlet). Categories: render, workflow, tokens x2 (second gets #3b6bff), figma. Orchestrator scan: FLUX 3.1, 미리캔버스, gradient redesign and Figma drift have no cross-section hits."
   }
 }

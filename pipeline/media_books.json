@@ -1,7 +1,31 @@
-{"date":"2026-12-04","section":"books","media":[
-{"id":"books-editis-illia-works","type":"svg"},
-{"id":"books-cambridge-copyright-watchdog","type":"image","src":"pipeline/media/books-cambridge-copyright-watchdog.jpg"},
-{"id":"books-webtoon-ai-audio-description","type":"image","src":"pipeline/media/books-webtoon-ai-audio-description.jpg"},
-{"id":"books-ridi-ai-piracy-agent","type":"svg"},
-{"id":"books-vellum-automation-reinstated","type":"svg"}
-]}
+{
+ "date": "2026-12-05",
+ "section": "books",
+ "media": [
+  {
+   "id": "books-mcst-wipo-bulkscan",
+   "type": "image",
+   "src": "pipeline/media/books-mcst-wipo-bulkscan.jpg"
+  },
+  {
+   "id": "books-imart-manga-ai",
+   "type": "image",
+   "src": "pipeline/media/books-imart-manga-ai.jpg"
+  },
+  {
+   "id": "bookseller-entrylevel-ai-jobs",
+   "type": "image",
+   "src": "pipeline/media/bookseller-entrylevel-ai-jobs.jpg"
+  },
+  {
+   "id": "books-webnovel-livestream-proof",
+   "type": "image",
+   "src": "pipeline/media/books-webnovel-livestream-proof.jpg"
+  },
+  {
+   "id": "greenbook-ai-environment",
+   "type": "image",
+   "src": "pipeline/media/greenbook-ai-environment.jpg"
+  }
+ ]
+}

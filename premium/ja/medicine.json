@@ -6703,6 +6703,121 @@
           "x": "Caristo DiagnosticsのCEO、Steve Deitsch氏は「NICEの推奨により、この新たな機能をNHSの日常診療に導入する道が開けた」と述べた。"
         }
       ]
+    },
+    "medicine/fda-ecri-ai-device-monitoring": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "安全でエビデンスに基づく医療を推進する非営利団体ECRIは、U.S. Food and Drug Administration（FDA）のCenter for Devices and Radiological Health（CDRH）から契約を獲得した。人工知能を用いたAI-enabled医療機器の実臨床での性能監視システムを構築し、独立した機器評価を提供する。"
+        },
+        {
+          "t": "p",
+          "x": "ECRIはU.S.の病院と連携し、AI-enabled機器が臨床で使われ始めた後の性能を追跡するほか、医療機関が性能を記録できる公開ツールを提供し、一部の機器を実地で試験する。FDAがU.S.で承認したAI-enabled医療機器は1,600を超える。"
+        },
+        {
+          "t": "p",
+          "x": "ECRIはU.S.全土の病院でClinical AI Advisory Groupを結成し、12カ月分の実臨床性能データを分析する。データは性能ダッシュボードを備えたウェブ型モニタリングツールで公開される。全国での参加募集は2027年三月まで続く。"
+        },
+        {
+          "t": "p",
+          "x": "ECRIの社長兼CEOであるMarcus Schabacker, MD, PhDは「AI-enabled機器は、実際の患者にどれほど有効かを誰かが測定できるよりも速く病院に入ってきている」と述べ、「市販前の研究で良好な性能を示した機器でも、病院や患者集団、ワークフローによって挙動が異なり得る」と語った。"
+        }
+      ]
+    },
+    "medicine/insilico-ism9528-first-dosing": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Insilicoは2026年七月、Abu Dhabiで発見した、ファーストインクラスとなり得る非オピオイド鎮痛薬候補ISM9528の選定を発表した。それから四カ月以内に、Insilico Medicineは探索的試験（NCT07932041）でISM9528のヒト初回投与を完了したと発表した。創業者でCEOのAlex Zhavoronkov, PhDがボランティアとして参加した。"
+        },
+        {
+          "t": "p",
+          "x": "初期Phase 1の非盲検・単回漸増用量試験は、Yas Clinic Khalifa Cityで健康なボランティア一人を対象に実施された。九日間にわたる三つの投与ブロックで、25 mg、45 mg、90 mgの単回経口投与を評価した。予備的な薬物動態評価では、曝露は用量に比例し、吸収は速く、半減期は約9時間で一貫していた。"
+        },
+        {
+          "t": "p",
+          "x": "InsilicoのAbu Dhabiチームは、標的探索のPandaOmicsとde novo分子設計のChemistry42という生成AIプラットフォームを用い、中枢神経系に到達できる経口の非オピオイド低分子を設計した。"
+        },
+        {
+          "t": "p",
+          "x": "Zhavoronkovは「痛みは、検証済みの感覚モデルによって、慢性患者の結果を何年も待つのではなく数時間以内に薬力学的反応を測定できるため、早期にヒトからのフィードバックを得る独自の窓口になる」と語った。"
+        }
+      ]
+    },
+    "medicine/humana-ochsner-priorauth-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+          "cap": "Louisville, Ky.にある医療保険会社Humanaの本社。"
+        },
+        {
+          "t": "p",
+          "x": "HumanaがOchsner Healthと始めた新たな試験事業では、Louisianaを拠点とする同システムの電子カルテと事前承認ワークフローにAIを組み込み、関連する臨床情報を抽出してHumanaの保険適用方針と照合することで、申請プロセスの大部分を自動化する。Humanaは他の医療システムとも協議しており、来年の第一四半期に新たな拠点への展開を目指している。"
+        },
+        {
+          "t": "p",
+          "x": "スタッフがEHRから手作業で情報をまとめる代わりに、OchsnerのEpicシステム内のAIが事前承認に必要なデータを集め、提出前に不足情報を指摘する。Humanaに送られると、Cohere HealthのAIが書類をHumanaの保険適用方針と照合し、基準を満たす申請は自動承認され得る。"
+        },
+        {
+          "t": "p",
+          "x": "試験事業は現在、筋骨格系の手術、疼痛治療の注射、脊髄刺激装置、診断目的の心臓カテーテル検査を対象とし、Ochsnerでのみ稼働している。HumanaはEpicの支払者向けプラットフォームを通じてすでに電子事前承認を利用しているシステムを優先する。"
+        }
+      ]
+    },
+    "medicine/ava-vaccination-assistant-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "60歳以上の季節性インフルエンザのワクチン接種率は不十分だ。60歳以上のプライマリケア患者の約20%に軽度認知障害（MCI）の症状がみられる。ドイツの五つのプライマリケア診療所で行われたこのランダム化比較パイロット研究は、検索拡張生成を備えた音声ベースのLLMであるAI-supportedワクチン接種アシスタント（AVA）を評価した。"
+        },
+        {
+          "t": "p",
+          "x": "介入群はAVAによる電話でのワクチン接種相談を、対照群はプライマリケア看護師による電話相談を受けた。参加者93人の平均年齢は74.9歳で、41%が男性だった。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+          "cap": "パイロット研究のフローチャート。"
+        },
+        {
+          "t": "p",
+          "x": "AVAとの対話によりComplacency（油断）が改善した（平均差 = 0.89; 95% CI [0.24;1.54]）。季節性インフルエンザの接種率は介入群で14.6%ポイント（34.1%から48.8%）、対照群で11.6%ポイント（51.2%から62.8%）上昇した（差の差、3.0%ポイント）。"
+        },
+        {
+          "t": "p",
+          "x": "本パイロット研究は、AVAがMCIのある60歳以上のプライマリケア患者で接種への準備性と接種率を改善し得るという探索的なエビデンスを示す。検証的研究が必要であり、後続の検証的試験が進行中だ（DRKS00038562）。"
+        }
+      ]
+    },
+    "medicine/openevidence-free-ehr-enterprise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+          "cap": "OpenEvidenceのエンタープライズ製品は、外部の医学エビデンスに、EHRから取得した患者情報と組織独自のガイドライン・診療パス・プロトコルを組み合わせる。(ismagilov/GettyImages)"
+        },
+        {
+          "t": "p",
+          "x": "OpenEvidenceは、エンタープライズAIプラットフォームを全米の医療システムと診療所に提供する。認証済みのあらゆる電子カルテ(EHR)システムに対応し、ライセンス料や連携費用はかからない。"
+        },
+        {
+          "t": "p",
+          "x": "同社はセルフサービスのポータル portal.openevidence.com を開設した。医療システムや診療所はここでEHR連携の設定、組織単位のアクセス設定、業務提携契約の締結を行える。同社は500の医療システムや医療者グループと提携しており、Johns Hopkins Medicine、Mount Sinai Health System、Cedars Sinaiが初期導入パートナーを務めた。"
+        },
+        {
+          "t": "p",
+          "x": "エンタープライズ製品は、3500万本を超える査読論文、ライセンス取得済みの全文ジャーナル、臨床診療ガイドライン、規制データベースから統合した外部の医学エビデンスを、EHRから取得した患者情報や組織独自のガイドライン・診療パス・プロトコルと組み合わせる。"
+        },
+        {
+          "t": "p",
+          "x": "同社によると、米国(U.S.)の医師の約三分の二がこのプラットフォームを利用している。10月時点で、医師免許の確認を経たU.S.の臨床医120万人がOpenEvidenceを使い、10月だけで4500万回参照した。"
+        },
+        {
+          "t": "p",
+          "x": "5月にEpicとプラットフォームを統合したCedars-Sinaiでは、導入からわずか六か月で、OpenEvidenceへの問い合わせの60%超がEHRの文脈的エビデンスに基づいて処理されている。"
+        }
+      ]
     }
   }
 }

@@ -1,32 +1,7 @@
-{
-  "date": "2026-12-04",
-  "section": "music",
-  "media": [
-    {
-      "id": "cdbaby-ai-release-checks",
-      "type": "image",
-      "src": "pipeline/media/cdbaby-ai-release-checks.jpg"
-    },
-    {
-      "id": "prs-koda-suno-suit",
-      "type": "image",
-      "src": "pipeline/media/prs-koda-suno-suit.png"
-    },
-    {
-      "id": "giglab-venue-booking",
-      "type": "image",
-      "src": "pipeline/media/giglab-venue-booking.jpg"
-    },
-    {
-      "id": "djay-tracksense-pro6",
-      "type": "video",
-      "src": "pipeline/media/djay-tracksense-pro6.mp4",
-      "poster": "pipeline/media/djay-tracksense-pro6.jpg"
-    },
-    {
-      "id": "taylor-swift-ai-guardrails",
-      "type": "image",
-      "src": "pipeline/media/taylor-swift-ai-guardrails.jpg"
-    }
-  ]
-}
+{"date":"2026-12-05","section":"music","media":[
+{"id":"youtube-ai-payout-policy","type":"image","src":"pipeline/media/youtube-ai-payout-policy.png"},
+{"id":"distrokid-umg-dismiss-motion","type":"image","src":"pipeline/media/distrokid-umg-dismiss-motion.jpg"},
+{"id":"yna-ai-copyright-forum","type":"image","src":"pipeline/media/yna-ai-copyright-forum.jpg"},
+{"id":"waves-rogue-modules","type":"image","src":"pipeline/media/waves-rogue-modules.jpg"},
+{"id":"mureka-synth-arxiv","type":"svg"}
+]}

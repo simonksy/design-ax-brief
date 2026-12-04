@@ -1,33 +1,7 @@
-{
-  "date": "2026-12-04",
-  "section": "design",
-  "media": [
-    {
-      "id": "figma-chatgpt-canvas",
-      "type": "video",
-      "src": "pipeline/media/figma-chatgpt-canvas.mp4",
-      "poster": "pipeline/media/figma-chatgpt-canvas.jpg"
-    },
-    {
-      "id": "penpot-220-mcp-oauth",
-      "type": "image",
-      "src": "pipeline/media/penpot-220-mcp-oauth.jpg"
-    },
-    {
-      "id": "vercel-aisdk-71-steering",
-      "type": "image",
-      "src": "pipeline/media/vercel-aisdk-71-steering.jpg"
-    },
-    {
-      "id": "automattic-miles-wordpress",
-      "type": "image",
-      "src": "pipeline/media/automattic-miles-wordpress.jpg"
-    },
-    {
-      "id": "mistral-crashtral-physics",
-      "type": "video",
-      "src": "pipeline/media/mistral-crashtral-physics.mp4",
-      "poster": "pipeline/media/mistral-crashtral-physics.jpg"
-    }
-  ]
-}
+{"date":"2026-12-05","section":"design","media":[
+{"id":"bfl-flux31-image-speed","type":"image","src":"pipeline/media/bfl-flux31-image-speed.png"},
+{"id":"design-miricanvas-ai-connector","type":"svg"},
+{"id":"figma-design-system-drift","type":"image","src":"pipeline/media/figma-design-system-drift.jpg"},
+{"id":"google-gradient-energy-redesign","type":"video","src":"pipeline/media/google-gradient-energy-redesign.mp4","poster":"pipeline/media/google-gradient-energy-redesign.jpg"},
+{"id":"figma-multiplayer-agent-security","type":"image","src":"pipeline/media/figma-multiplayer-agent-security.jpg"}
+]}

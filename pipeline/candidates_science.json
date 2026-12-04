@@ -1,197 +1,167 @@
 {
  "section": "science",
- "now_iso": "2026-12-03T22:01:29Z",
+ "now_iso": "2026-12-04T22:00:50Z",
  "window_hours": 336,
  "items": [
   {
-   "title": "A general framework for modelling realistic protein evolution in time (PEINT)",
-   "url": "https://www.nature.com/articles/s41586-026-11370-1",
-   "source": "Nature",
-   "category": "science",
-   "subcategory": "life_science",
-   "published_iso": "2026-12-02T00:00:00Z",
-   "excerpt": "PEINT is a deep learning framework that models how an entire protein sequence evolves over time, a new tool for phylogenetic inference and protein engineering (Nature, 12-02).",
-   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11370-1/MediaObjects/41586_2026_11370_Fig1_HTML.png"
-  },
-  {
-   "title": "Expanding the lexicon of composite elements in the gene regulatory code",
-   "url": "https://www.nature.com/articles/s41586-026-11356-z",
-   "source": "Nature",
-   "category": "science",
-   "subcategory": "life_science",
-   "published_iso": "2026-12-02T00:00:00Z",
-   "excerpt": "Genome-wide identification and functional validation of composite transcription-factor elements, combined with deep learning, reveal a cell-type-specific higher-order regulatory lexicon that improves interpretation of disease-associated non-coding variants.",
-   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11356-z/MediaObjects/41586_2026_11356_Fig1_HTML.png"
-  },
-  {
-   "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy (STED-FM)",
-   "url": "https://www.nature.com/articles/s41592-026-03358-6",
-   "source": "Nature Methods",
-   "category": "science",
-   "subcategory": "life_science",
-   "published_iso": "2026-12-02T00:00:00Z",
-   "excerpt": "Université Laval-led STED-FM, trained on ~1 million STED super-resolution images, yields transferable representations for quantitative image analysis and downstream microscopy tasks (Nature Methods).",
-   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03358-6/MediaObjects/41592_2026_3358_Fig1_HTML.png"
-  },
-  {
-   "title": "A new way to explore the genetic switches behind development",
-   "url": "https://phys.org/news/2026-12-explore-genetic.html",
+   "title": "New AI tool can reveal the functions of unknown bacterial proteins",
+   "url": "https://phys.org/news/2026-12-ai-tool-reveal-functions-unknown.html",
    "source": "Phys.org",
    "category": "science",
-   "subcategory": "life_science",
-   "published_iso": "2026-12-03T14:00:00Z",
-   "excerpt": "HHMI/University of Washington/Dartmouth STEAM AI model predicts enhancer activity across 241 mammal genomes and 32 developing cell groups, producing 7,700+ maps and finding human enhancers without obvious mouse counterparts.",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/a-new-way-to-explore-t.jpg"
+   "subtopic": "life_science",
+   "published_iso": "2026-12-04T13:20:08Z",
+   "excerpt": "Umea University's DeepEST (Genome Research) predicts bacterial protein functions by combining AI-predicted 3D structures with chromosome/plasmid location and expression across 11 stress conditions; it beat sequence- and structure-based methods across 25 pathogens and assigned specific functions to hundreds of ~7,000 uncharacterized proteins.",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-tool-can-reveal.jpg"
   },
   {
-   "title": "Simulated skies and real telescope data help AI pick out distant quasars",
-   "url": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
+   "title": "Free tool uses clues from evolution to check AI predictions of protein shapes",
+   "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
    "source": "Phys.org",
    "category": "science",
-   "subcategory": "astronomy",
-   "published_iso": "2026-12-01T18:00:00Z",
-   "excerpt": "University of São Paulo classifier pre-trained on ~1.5M DESI-derived simulated sources and fine-tuned on real J-PAS data reaches F1 0.68 for high-redshift quasars vs 0.40 sim-only (The Astrophysical Journal).",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2023/galaxy.jpg"
+   "subtopic": "life_science",
+   "published_iso": "2026-12-03T19:00:06Z",
+   "excerpt": "University of Warwick's browser-based CoEVFold suite (PLOS Computational Biology) maps co-evolving residue pairs from thousands of species to judge how far to trust AlphaFold-style structure predictions; combined with AlphaFold 3 it pointed to a 30-unit ring matching the experimental structure.",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg"
   },
   {
-   "title": "Machine learning reveals three stages of blood vessel formation on a chip",
-   "url": "https://phys.org/news/2026-12-machine-reveals-stages-blood-vessel.html",
+   "title": "AI spots palladium in chemical mixtures, helping chemists see how reactions unfold",
+   "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
    "source": "Phys.org",
    "category": "science",
-   "subcategory": "life_science",
-   "published_iso": "2026-12-01T10:00:00Z",
-   "excerpt": "Kyoto University applied classification, clustering and CNNs to time-lapse images of vessel-on-chip endothelial cells, splitting vasculogenesis into three phases confirmed by gene expression (Small).",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/vasculogenesis-on-a-ch.jpg"
+   "subtopic": "materials_chemistry",
+   "published_iso": "2026-12-02T18:00:00Z",
+   "excerpt": "Skoltech and the Zelinsky Institute (Nature Communications) pair a graph-based peak deconvolution with neural networks that flag palladium-containing ions in mass spectra: ROC AUC 0.99 on experimental spectra, detection down to 10 nM, about 8x faster than their earlier method.",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg"
   },
   {
-   "title": "Why people in an experiment followed flawed robots into mortal danger",
-   "url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
-   "source": "Tech Xplore",
-   "category": "science",
-   "subcategory": "psychology",
-   "published_iso": "2026-12-02T17:40:00Z",
-   "excerpt": "UC Merced VR study (~300 participants): 59% followed an AI robot toward danger after seeing it err twice, 69% for a humanoid vs 49% non-humanoid; liking predicted compliance more than perceived intelligence (Computers in Human Behavior: Artificial Humans).",
-   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/why-people-in-an-exper.jpg"
-  },
-  {
-   "title": "Amateur astronomers and AI spot a potential dwarf planet",
-   "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
-   "source": "Scientific American",
-   "category": "science",
-   "subcategory": "astronomy",
-   "published_iso": "2026-11-29T06:00:00-05:00",
-   "excerpt": "A software engineer and his colleagues used large language models to find what could be a hidden world, a potential dwarf planet in the outer solar system.",
-   "og_image": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200"
-  },
-  {
-   "title": "No, Anthropic didn't break encryption. Here's why cryptographers are still worried.",
-   "url": "https://www.livescience.com/technology/artificial-intelligence/no-anthropic-didnt-break-encryption-heres-why-cryptographers-are-still-worried",
-   "source": "Live Science",
-   "category": "science",
-   "subcategory": "research_automation",
-   "published_iso": "2026-12-03T17:40:05Z",
-   "excerpt": "Explainer on Anthropic's AI-found module-LWE algorithm: why it does not break deployed post-quantum cryptography yet still worries experts. Follow-up to 12-02 card — curator should check for a concrete new action.",
-   "og_image": "https://cdn.mos.cms.futurecdn.net/YdByVsGeAkbJ5iCWFSPBvW-2400-80.jpg"
-  },
-  {
-   "title": "Researchers used AI phone calls to test whether male voices are more politically persuasive, with surprising results",
-   "url": "https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/",
+   "title": "A two-week break from ChatGPT reduces loneliness and boosts in-person socializing, Stanford-led experiment finds",
+   "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
    "source": "PsyPost",
    "category": "science",
-   "subcategory": "psychology",
-   "published_iso": "2026-12-01T11:00:36Z",
-   "excerpt": "BYU-led PNAS experiment: 4,300 US adults debated by phone with AI callers using 14 male- or female-sounding voices; male and female prosodic cues were equally persuasive.",
-   "og_image": "https://www.psypost.org/wp-content/uploads/2026/04/artificial-intelligence-ai-chip.jpg"
+   "subtopic": "psychology",
+   "published_iso": "2026-12-04T12:00:38+00:00",
+   "excerpt": "In a Stanford-led randomized preprint experiment, regular ChatGPT users who gave up AI assistants for two weeks felt less lonely and socialized more in person, even though most used AI mainly for everyday work tasks.",
+   "og_image": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg"
   },
   {
    "title": "Psychologists challenge a common assumption about how people get attached to AI chatbots",
    "url": "https://www.psypost.org/psychologists-challenge-a-common-assumption-about-how-people-get-attached-to-ai-chatbots/",
    "source": "PsyPost",
    "category": "science",
-   "subcategory": "psychology",
+   "subtopic": "psychology",
    "published_iso": "2026-12-02T17:00:20+00:00",
-   "excerpt": "A review of 12 studies finds people form meaningful bonds with robots and chatbots but evidence falls short of true attachment or behavioral addiction (review — deprioritized type).",
+   "excerpt": "A review of 12 studies finds people form meaningful bonds with robots and AI chatbots but evidence falls short of true attachment or behavioral addiction; involvement spans a wide spectrum. (Review; companionship deprioritized.)",
    "og_image": "https://www.psypost.org/wp-content/uploads/2026/07/ai-chatbot-on-phone.jpg"
+  },
+  {
+   "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+   "url": "https://www.nature.com/articles/s42256-026-01338-1",
+   "source": "Nature Machine Intelligence",
+   "category": "science",
+   "subtopic": "cognition",
+   "published_iso": "2026-12-04T00:00:00Z",
+   "excerpt": "From 12 million triplet odd-one-out judgements on 2,180 emotionally evocative videos, Du, Lu and colleagues derive 30-dimensional embeddings showing LLMs and multimodal LLMs develop an emotion geometry combining categories and continuous affect dimensions that aligns closely with humans.",
+   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png"
+  },
+  {
+   "title": "AI in materials science: universal charge densities for electronic structure calculations",
+   "url": "https://www.nature.com/articles/s42256-026-01365-y",
+   "source": "Nature Machine Intelligence",
+   "category": "science",
+   "subtopic": "quantum_chemistry",
+   "published_iso": "2026-12-03T00:00:00Z",
+   "excerpt": "News & Views: a graph neural network predicts the charge-density inputs for Kohn-Sham DFT, so band structures across diverse crystalline materials can be computed without repeated self-consistent iterations.",
+   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01365-y/MediaObjects/42256_2026_1365_Fig1_HTML.png"
+  },
+  {
+   "title": "A long-context generative foundation model for versatile RNA design",
+   "url": "https://www.nature.com/articles/s42256-026-01321-w",
+   "source": "Nature Machine Intelligence",
+   "category": "science",
+   "subtopic": "life_science",
+   "published_iso": "2026-11-27T00:00:00Z",
+   "excerpt": "EVA, a mixture-of-experts RNA foundation model with an 8,192-token context trained on 114 million full-length RNA sequences, studies RNA scaling laws and supports function prediction and controllable RNA design, with experimental validation.",
+   "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01321-w/MediaObjects/42256_2026_1321_Fig1_HTML.png"
+  },
+  {
+   "title": "Teaching AI to get the joke: What cartoonists can teach machines about humor",
+   "url": "https://techxplore.com/news/2026-12-ai-cartoonists-machines-humor.html",
+   "source": "Tech Xplore",
+   "category": "science",
+   "subtopic": "cognition",
+   "published_iso": "2026-12-04T09:00:10Z",
+   "excerpt": "Koc University's Incongruity-Resolution Supervision (EMNLP 2026), grounded in cognitive science and cartoonists' methods, lifts prediction of New Yorker caption-contest preferences to 76.1% vs 65.6% for nonexpert humans and 55.6% for the base model.",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg"
+  },
+  {
+   "title": "Can AI replace the crowd for ideas? Research finds human experience still matters",
+   "url": "https://techxplore.com/news/2026-12-ai-crowd-ideas-human.html",
+   "source": "Tech Xplore",
+   "category": "science",
+   "subtopic": "psychology",
+   "published_iso": "2026-12-04T10:20:01Z",
+   "excerpt": "Georgia State (Decision Support Systems) compared 5,738 Salesforce customer ideas with ideas from six AI models across 3,536 apps; apps resembling crowd ideas gained more in price premium and ratings, while AI ideas did well on technical problems.",
+   "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ideas.jpg"
+  },
+  {
+   "title": "No, Anthropic didn't break encryption. Here's why cryptographers are still worried.",
+   "url": "https://www.livescience.com/technology/artificial-intelligence/no-anthropic-didnt-break-encryption-heres-why-cryptographers-are-still-worried",
+   "source": "Live Science",
+   "category": "science",
+   "subtopic": "research_automation",
+   "published_iso": "2026-12-03T17:40:05Z",
+   "excerpt": "Explainer follow-up on Anthropic's AI-found module-LWE algorithm (covered 12-02): experts explain why the result challenges post-quantum cryptography's foundations yet leaves encrypted data safe. Follow-up only if it carries a concrete new action.",
+   "og_image": "https://cdn.mos.cms.futurecdn.net/YdByVsGeAkbJ5iCWFSPBvW-2400-80.jpg"
+  },
+  {
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "source": "Google DeepMind",
+   "category": "science",
+   "subtopic": "quantum",
+   "published_iso": "2026-11-23T17:00:00+00:00",
+   "excerpt": "Teams of Gemini 4 agents improved several quantum algorithms with every result checked in Lean: 11.8x cost cut for a fusion-energy circuit, 8x for a light-sensitive molecule, 2.5x for Cytochrome P450, 2.57x for a Grover implementation and 290x for arcsin (arXiv 2611.09822).",
+   "og_image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w1200-h630-n-nu-rw"
   },
   {
    "title": "University of Virginia Researchers Use Machine Learning to Simulate Quantum Materials",
    "url": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/",
    "source": "The Quantum Insider",
    "category": "science",
-   "subcategory": "quantum",
+   "subtopic": "quantum",
    "published_iso": "2026-12-01T10:07:14+00:00",
-   "excerpt": "UVA researchers use graph neural networks to speed up large-scale quantum-materials simulations and study emerging electronic patterns.",
+   "excerpt": "Gia-Wei Chern's UVA group trains graph neural network force fields on small exact quantum calculations to simulate large lattice systems (APL Machine Learning cover), studying how electronic charge patterns form and evolve; so far on simplified models.",
    "og_image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
   },
   {
-   "title": "Pasqal Uses Neutral-Atom Quantum Processor to Improve Molecular AI Models",
-   "url": "https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules/",
-   "source": "The Quantum Insider",
+   "title": "A digital twin of non-equilibrium flow in a strongly interacting Fermi gas",
+   "url": "https://arxiv.org/abs/2612.04514",
+   "source": "arXiv",
    "category": "science",
-   "subcategory": "quantum",
-   "published_iso": "2026-12-01T14:37:22+00:00",
-   "excerpt": "Pasqal used a neutral-atom quantum processor to generate molecular features that improved ML models when combined with classical methods (QML-on-hardware — deprioritized type).",
-   "og_image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_19-35.png"
+   "subtopic": "quantum",
+   "published_iso": "2026-12-02T00:00:00Z",
+   "excerpt": "ETH Zurich (Esslinger) with Carrasquilla train a deep-learning digital twin directly on quantum-simulator data of a unitary Fermi gas flowing through a tunable channel; it reproduces fast entropy flow and exotic non-equilibrium steady states and predicts unseen experiments.",
+   "og_image": null
   },
   {
    "title": "Learning Without Being Taught",
    "url": "https://physics.aps.org/articles/v19/s153",
    "source": "Physics (APS)",
    "category": "science",
-   "subcategory": "physics",
-   "published_iso": "2026-12-01T10:00:00+00:00",
-   "excerpt": "A physical model shows how learning can emerge spontaneously in a system driven solely by exposure to data, without a teacher signal (Physical Review synopsis).",
+   "subtopic": "physics",
+   "published_iso": "2026-12-01T10:00:00Z",
+   "excerpt": "APS synopsis: Sebastiano Ariosto and colleagues at Bocconi University build a statistical-physics model showing learning in biological or artificial systems can emerge and sustain itself from data exposure alone, as a self-organizing process.",
    "og_image": "https://physics.aps.org/assets/a9f3725e-3a6c-40bd-93d3-6f66fb95768a/e153_1_thumb.png"
   },
   {
-   "title": "무알코올 맥주서 부족한 '술맛' AI 도움받아 살렸다",
-   "url": "https://www.dongascience.com/news/81166",
-   "source": "동아사이언스",
+   "title": "Amateur astronomers and AI spot a potential dwarf planet",
+   "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+   "source": "Scientific American",
    "category": "science",
-   "subcategory": "life_science",
-   "published_iso": "2026-12-02T05:00:00+09:00",
-   "excerpt": "맥주 174종을 분석한 AI로 술맛을 흉내 내는 화합물 조합을 찾아 무알코올 음료의 부족한 맛을 살린 연구.",
-   "og_image": "https://image.dongascience.com/Photo/2026/12/17961087963586.jpg"
-  },
-  {
-   "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
-   "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
-   "source": "NVIDIA Technical Blog",
-   "category": "science",
-   "subcategory": "research_automation",
-   "published_iso": "2026-12-02T18:00:00+00:00",
-   "excerpt": "NVIDIA releases CodonFM 5B, an open RNA/codon foundation model for predicting expression and variant effects (off-list domain; science foundation model release).",
-   "og_image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/codonfm-5b-featured.webp"
-  },
-  {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "source": "Google DeepMind",
-   "category": "science",
-   "subcategory": "life_science",
-   "published_iso": "2026-12-01T17:01:46+00:00",
-   "excerpt": "DeepMind's CellGemma predicts how human cells respond to candidate treatments to prioritize cancer therapy strategies (virtual-cell / cancer — may belong to medicine).",
-   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png"
-  },
-  {
-   "title": "Scientists Gave AI a 'Stroke' to Map Its Language Circuits",
-   "url": "https://singularityhub.com/2026/11/26/scientists-gave-ai-a-stroke-to-map-its-language-circuits/",
-   "source": "Singularity Hub",
-   "category": "science",
-   "subcategory": "cognition",
-   "published_iso": "2026-11-26T07:00:00-08:00",
-   "excerpt": "Researchers induced a simulated 'stroke' by knocking out parts of a language model to map which internal circuits carry its language abilities.",
-   "og_image": "https://singularityhub.com/uploads/2026/11/brains-with-regions-highlighted-in-red.jpeg?auto=webp"
-  },
-  {
-   "title": "What is a thought made of? Why human consciousness may be beyond AI's reach",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-   "source": "ScienceDaily",
-   "category": "science",
-   "subcategory": "cognition",
-   "published_iso": "2026-11-25T04:30:54-05:00",
-   "excerpt": "A new theory proposes the brain chemically encodes and retrieves memories via interactions between cells and their molecular surroundings, arguing human consciousness may lie beyond AI's reach (theory, no new data).",
-   "og_image": null
+   "subtopic": "astronomy",
+   "published_iso": "2026-11-29T06:00:00-05:00",
+   "excerpt": "Software engineers Joshua Wolk and Luke Farritor with Will DePue used LLM-written code (incl. Claude) to search early Rubin Observatory data, finding a ~590 km object at 32-79 AU matched against ~50 billion orbits in archival surveys; Rubin's Mario Juric calls it probably real, not yet IAU-recognized.",
+   "og_image": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200"
   }
  ]
 }

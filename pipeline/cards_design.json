@@ -1,143 +1,227 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "design",
   "cards": [
     {
-      "id": "figma-chatgpt-canvas",
+      "id": "bfl-flux31-image-speed",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Figma 라이브 캔버스\nChatGPT 안에서 실행",
-      "body": "ChatGPT 속 Figma 캔버스에서 팀이 요소를 골라 실시간으로 작업한다.",
-      "mini_headline": "ChatGPT 속 Figma 캔버스",
-      "tool": "Social",
-      "source": "Figma (YouTube)",
-      "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
-      "accent": "#ff2d55",
-      "motif": "frame",
+      "headline": "FLUX 3.1 Image\n1MP 편집에 3초",
+      "body": "FLUX 3.1 Image는 1MP 생성·편집에 3초, 장당 $0.015부터다.",
+      "mini_headline": "FLUX 3.1, 1MP 편집 3초",
+      "tool": "KeyShot",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "accent": "#f5a623",
+      "motif": "sphere",
       "full": {
         "mode": "full",
         "blocks": [
           {
-            "t": "video",
-            "yt": "nN06-Rq774Y"
+            "t": "p",
+            "x": "Black Forest Labs에 따르면 새 FLUX 3.1 Image 모델은 1-megapixel 이미지를 3초 만에 만들거나 고친다. 최대 16메가픽셀 해상도도 15초면 처리한다. 외부 벤치마크 순위는 FLUX 3 Image보다 14계단 높고, Nano Banana 2.1도 앞섰다는 게 회사 설명이다."
           },
           {
             "t": "p",
-            "x": "이제 ChatGPT 안에서 Figma 캔버스를 바로 쓴다"
+            "x": "Fast 모드는 1-megapixel 이미지 한 장에 1.5센트, Quality 모드는 3센트다. 기능은 두 모드가 같다. 비싼 쪽은 세밀한 디테일과 텍스트, 여러 장의 참조 이미지가 들어가는 작업에 맞췄다. 두 가격 모두 입력 이미지가 포함된다."
+          },
+          {
+            "t": "img",
+            "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+            "cap": "FLUX 3.1 Image 편집 예시 | 이미지: Black Forest Labs"
+          },
+          {
+            "t": "img",
+            "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+            "cap": "FLUX 3.1 Image 편집 추가 예시. | 이미지: Black Forest Labs"
           },
           {
             "t": "p",
-            "x": "→ ChatGPT 안 캔버스에서 팀과 실시간으로 협업한다\n→ 원하는 요소를 골라 맥락을 살린 채 만든다\n→ 수정은 Figma에서 바로 한다"
+            "x": "편집할 영역은 마스크로 지정하고, 색상 코드를 정확히 입력하거나 바운딩 박스로 객체 위치를 정할 수도 있다. Black Forest Labs가 겨냥한 고객은 광고주다. 참조 이미지를 여러 장 써도 인물과 제품이 이미지마다 똑같이 보여야 하는 곳들이다."
+          },
+          {
+            "t": "p",
+            "x": "기업은 모델 라이선스를 받아 자체 데이터로 파인튜닝할 수 있다. 일반 사용자는 무료로 써 볼 수 있고, 개발자에게는 API와 문서가 열려 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Figma's live canvas now\nruns inside ChatGPT",
-          "body": "Teams can work live on the Figma canvas inside ChatGPT, selecting any element to build with context.",
-          "mini_headline": "Figma canvas in ChatGPT",
+          "headline": "Black Forest Labs FLUX 3.1\nedits 1MP images in 3 seconds",
+          "body": "Black Forest Labs says FLUX 3.1 Image makes or edits a 1-megapixel image in three seconds, from $0.015 per image.",
+          "mini_headline": "FLUX 3.1 edits 1MP in 3 seconds",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "nN06-Rq774Y"
+                "t": "p",
+                "x": "Black Forest Labs says its new FLUX 3.1 Image model can generate or edit a 1-megapixel image in three seconds and handle resolutions up to 16 megapixels in under 15 seconds. In external benchmarks, the model ranks 14 places higher than FLUX 3 Image and ahead of Nano Banana 2.1, according to the company."
               },
               {
                 "t": "p",
-                "x": "The Figma canvas is now directly in ChatGPT"
+                "x": "Both modes offer the same features. Fast mode costs 1.5 cents per 1-megapixel image. Quality mode costs 3 cents and is designed for fine detail, text, and work with multiple reference images. Both prices include input images."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+                "cap": "Sample edits from FLUX 3.1 Image | Image: Black Forest Labs"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+                "cap": "Additional FLUX 3.1 Image editing examples. | Image: Black Forest Labs"
               },
               {
                 "t": "p",
-                "x": "→ Collaborate with your team live on the canvas while in ChatGPT\n→ Select any element and build with context\n→ Make your own edits right in Figma"
+                "x": "Users can mask the area they want to edit, specify exact color codes, and use bounding boxes to position objects. Black Forest Labs is pitching the model to advertisers who need people and products to look consistent across images, even when working with multiple references."
+              },
+              {
+                "t": "p",
+                "x": "Companies can license the model and fine-tune it on their own data. Users can try it for free, and developers can access the API and documentation."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Figma 라이브 캔버스\nChatGPT 안에서 실행",
-          "body": "ChatGPT 속 Figma 캔버스에서 팀이 요소를 골라 실시간으로 작업한다.",
-          "mini_headline": "ChatGPT 속 Figma 캔버스",
+          "headline": "FLUX 3.1 Image\n1MP 편집에 3초",
+          "body": "FLUX 3.1 Image는 1MP 생성·편집에 3초, 장당 $0.015부터다.",
+          "mini_headline": "FLUX 3.1, 1MP 편집 3초",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "nN06-Rq774Y"
+                "t": "p",
+                "x": "Black Forest Labs에 따르면 새 FLUX 3.1 Image 모델은 1-megapixel 이미지를 3초 만에 만들거나 고친다. 최대 16메가픽셀 해상도도 15초면 처리한다. 외부 벤치마크 순위는 FLUX 3 Image보다 14계단 높고, Nano Banana 2.1도 앞섰다는 게 회사 설명이다."
               },
               {
                 "t": "p",
-                "x": "이제 ChatGPT 안에서 Figma 캔버스를 바로 쓴다"
+                "x": "Fast 모드는 1-megapixel 이미지 한 장에 1.5센트, Quality 모드는 3센트다. 기능은 두 모드가 같다. 비싼 쪽은 세밀한 디테일과 텍스트, 여러 장의 참조 이미지가 들어가는 작업에 맞췄다. 두 가격 모두 입력 이미지가 포함된다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+                "cap": "FLUX 3.1 Image 편집 예시 | 이미지: Black Forest Labs"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+                "cap": "FLUX 3.1 Image 편집 추가 예시. | 이미지: Black Forest Labs"
               },
               {
                 "t": "p",
-                "x": "→ ChatGPT 안 캔버스에서 팀과 실시간으로 협업한다\n→ 원하는 요소를 골라 맥락을 살린 채 만든다\n→ 수정은 Figma에서 바로 한다"
+                "x": "편집할 영역은 마스크로 지정하고, 색상 코드를 정확히 입력하거나 바운딩 박스로 객체 위치를 정할 수도 있다. Black Forest Labs가 겨냥한 고객은 광고주다. 참조 이미지를 여러 장 써도 인물과 제품이 이미지마다 똑같이 보여야 하는 곳들이다."
+              },
+              {
+                "t": "p",
+                "x": "기업은 모델 라이선스를 받아 자체 데이터로 파인튜닝할 수 있다. 일반 사용자는 무료로 써 볼 수 있고, 개발자에게는 API와 문서가 열려 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Figmaライブキャンバス\nChatGPT内で稼働",
-          "body": "チームはChatGPT内のFigmaキャンバスで要素を選び、リアルタイムで協働できる。",
-          "mini_headline": "ChatGPTにFigmaキャンバス",
+          "headline": "FLUX 3.1 Image\n1MP編集を3秒で",
+          "body": "FLUX 3.1 Imageは1MP画像の生成・編集が3秒、1枚$0.015からだ。",
+          "mini_headline": "FLUX 3.1、1MPを3秒で編集",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "nN06-Rq774Y"
+                "t": "p",
+                "x": "Black Forest Labsによると、新モデルFLUX 3.1 Imageは1-megapixelの画像を3秒で生成・編集でき、最大16メガピクセルの解像度も15秒未満で処理する。同社によれば、外部ベンチマークではFLUX 3 Imageより14位高い順位につけ、Nano Banana 2.1も上回った。"
               },
               {
                 "t": "p",
-                "x": "FigmaのキャンバスがChatGPTの中で直接使えるようになった"
+                "x": "両モードの機能は同じだ。Fastモードは1-megapixel画像1枚あたり1.5セント。Qualityモードは3セントで、細部の描写やテキスト、複数の参照画像を使う作業向けに設計されている。いずれの価格も入力画像を含む。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+                "cap": "FLUX 3.1 Imageによる編集例 | 画像: Black Forest Labs"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+                "cap": "FLUX 3.1 Imageのその他の編集例。 | 画像: Black Forest Labs"
               },
               {
                 "t": "p",
-                "x": "→ ChatGPTを使いながら、キャンバス上でチームとリアルタイムに共同作業する\n→ 任意の要素を選び、文脈を踏まえて構築する\n→ Figmaで直接自分の手で編集する"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Figma实时画布\n现已在ChatGPT中运行",
-          "body": "团队可在ChatGPT内的Figma画布上实时协作，选中任意元素并结合上下文进行构建。",
-          "mini_headline": "ChatGPT中的Figma画布",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "nN06-Rq774Y"
+                "x": "ユーザーは編集したい領域をマスクで指定し、正確なカラーコードを指定し、バウンディングボックスでオブジェクトの位置を決められる。Black Forest Labsは、複数の参照画像を使う場合でも人物や製品の見た目を画像間でそろえたい広告主に向けて、このモデルを売り込んでいる。"
               },
               {
                 "t": "p",
-                "x": "Figma 画布现已直接进入 ChatGPT"
-              },
-              {
-                "t": "p",
-                "x": "→ 在 ChatGPT 中与团队在画布上实时协作\n→ 选中任意元素，结合上下文进行构建\n→ 直接在 Figma 中自行编辑"
+                "x": "企業はモデルのライセンスを取得し、自社データでファインチューニングできる。ユーザーは無料で試せ、開発者はAPIとドキュメントを利用できる。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El lienzo en vivo de Figma\nya funciona dentro de ChatGPT",
-          "body": "Los equipos trabajan en vivo en el lienzo de Figma dentro de ChatGPT y eligen elementos para construir con contexto.",
-          "mini_headline": "El lienzo de Figma en ChatGPT",
+          "headline": "FLUX 3.1 de Black Forest Labs\nedita imágenes 1MP en 3 segundos",
+          "body": "FLUX 3.1 Image, de Black Forest Labs, crea o edita una imagen de 1-megapixel en tres segundos, desde $0.015 por imagen.",
+          "mini_headline": "FLUX 3.1 edita 1MP en 3 segundos",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "nN06-Rq774Y"
+                "t": "p",
+                "x": "Black Forest Labs afirma que su nuevo modelo FLUX 3.1 Image puede generar o editar una imagen de 1-megapixel en tres segundos y manejar resoluciones de hasta 16 megapíxeles en menos de 15 segundos. En pruebas de referencia externas, el modelo se sitúa 14 puestos por encima de FLUX 3 Image y por delante de Nano Banana 2.1, según la empresa."
               },
               {
                 "t": "p",
-                "x": "El lienzo de Figma ya está directamente en ChatGPT"
+                "x": "Ambos modos ofrecen las mismas funciones. El modo Fast cuesta 1.5 centavos por imagen de 1-megapixel. El modo Quality cuesta 3 centavos y está pensado para detalles finos, texto y trabajo con varias imágenes de referencia. Ambos precios incluyen las imágenes de entrada."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+                "cap": "Ejemplos de edición con FLUX 3.1 Image | Imagen: Black Forest Labs"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+                "cap": "Más ejemplos de edición con FLUX 3.1 Image. | Imagen: Black Forest Labs"
               },
               {
                 "t": "p",
-                "x": "→ Colabora en vivo con tu equipo sobre el lienzo sin salir de ChatGPT\n→ Selecciona cualquier elemento y construye con contexto\n→ Haz tus propios cambios directamente en Figma"
+                "x": "Los usuarios pueden enmascarar la zona que quieren editar, indicar códigos de color exactos y usar cuadros delimitadores para situar objetos. Black Forest Labs dirige el modelo a anunciantes que necesitan que personas y productos se vean coherentes entre imágenes, incluso al trabajar con varias referencias."
+              },
+              {
+                "t": "p",
+                "x": "Las empresas pueden licenciar el modelo y ajustarlo con sus propios datos. Los usuarios pueden probarlo gratis y los desarrolladores tienen acceso a la API y a la documentación."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "FLUX 3.1 快速修图\n1MP图像3秒完成编辑",
+          "body": "FLUX 3.1 Image三秒生成或编辑1MP图像，每张$0.015起。",
+          "mini_headline": "FLUX 3.1 3秒编辑1MP图像",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Black Forest Labs表示，其新款FLUX 3.1 Image模型可在三秒内生成或编辑一张1-megapixel图像，并能在15秒内处理最高16 megapixels的分辨率。公司称，在外部基准测试中，该模型的排名比FLUX 3 Image高出14位，并领先于Nano Banana 2.1。"
+              },
+              {
+                "t": "p",
+                "x": "两种模式功能相同。Fast模式每张1-megapixel图像收费1.5美分；Quality模式收费3美分，专为精细细节、文字以及多参考图像的工作而设计。两种价格均已包含输入图像。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+                "cap": "FLUX 3.1 Image的编辑示例 | Image: Black Forest Labs"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+                "cap": "更多FLUX 3.1 Image编辑示例。 | Image: Black Forest Labs"
+              },
+              {
+                "t": "p",
+                "x": "用户可以遮罩想要编辑的区域、指定精确的色彩代码，并用边界框来定位物体。Black Forest Labs正向广告主推广该模型，这些客户需要人物和产品在多张图像中保持一致，即便使用多张参考图像也是如此。"
+              },
+              {
+                "t": "p",
+                "x": "企业可以获得该模型的授权，并用自有数据进行微调。用户可以免费试用，开发者可以访问API和文档。"
               }
             ]
           }
@@ -145,89 +229,145 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Figma 라이브 캔버스\nChatGPT 안에서 실행",
-          "body": "팀은 ChatGPT 속 Figma 캔버스에서 요소를 골라 실시간 작업한다.",
-          "mini_headline": "ChatGPT 속 Figma 캔버스",
+          "headline": "FLUX 3.1 Image\n1MP 편집에 3초",
+          "body": "FLUX 3.1 Image는 1MP 생성·편집에 3초, 장당 $0.015부터다.",
+          "mini_headline": "FLUX 3.1, 1MP 편집 3초",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "nN06-Rq774Y"
+                "t": "p",
+                "x": "Black Forest Labs는 새 FLUX 3.1 Image 모델이 1-megapixel 이미지를 3초 만에 생성하거나 편집하고, 최대 16메가픽셀 해상도도 15초 안에 처리한다고 밝혔다. 회사에 따르면 이 모델은 외부 벤치마크에서 FLUX 3 Image보다 14계단 높은 순위에 올랐고 Nano Banana 2.1도 앞섰다."
               },
               {
                 "t": "p",
-                "x": "Figma 캔버스가 이제 ChatGPT 안으로 바로 들어왔다"
+                "x": "두 모드의 기능은 같다. Fast 모드는 1-megapixel 이미지 한 장에 1.5센트다. Quality 모드는 3센트이며 세밀한 디테일과 텍스트, 여러 장의 참조 이미지를 쓰는 작업에 맞춰 설계됐다. 두 가격 모두 입력 이미지를 포함한다."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+                "cap": "FLUX 3.1 Image 편집 예시 | 이미지: Black Forest Labs"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+                "cap": "FLUX 3.1 Image 편집 추가 예시. | 이미지: Black Forest Labs"
               },
               {
                 "t": "p",
-                "x": "→ ChatGPT 안에서 팀과 함께 캔버스 위에서 실시간으로 협업한다\n→ 원하는 요소를 골라 맥락을 살려 만든다\n→ Figma에서 직접 수정한다"
+                "x": "사용자는 편집할 영역을 마스크로 지정하고, 정확한 색상 코드를 입력하고, 바운딩 박스로 객체 위치를 정할 수 있다. Black Forest Labs는 여러 참조 이미지를 쓰더라도 인물과 제품이 이미지마다 일관되게 보여야 하는 광고주를 겨냥해 이 모델을 내세우고 있다."
+              },
+              {
+                "t": "p",
+                "x": "기업은 모델 라이선스를 받아 자체 데이터로 파인튜닝할 수 있다. 사용자는 무료로 써 볼 수 있고, 개발자는 API와 문서를 이용할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Figmaライブキャンバス\nChatGPT内で稼働",
-          "body": "チームはChatGPT内のFigmaキャンバスで要素を選び、リアルタイムで協働できる。",
-          "mini_headline": "ChatGPTにFigmaキャンバス",
+          "headline": "FLUX 3.1 Image\n1MP編集を3秒で",
+          "body": "FLUX 3.1 Imageは1MP画像の生成・編集が3秒、1枚$0.015からだ。",
+          "mini_headline": "FLUX 3.1、1MPを3秒で編集",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "nN06-Rq774Y"
+                "t": "p",
+                "x": "Black Forest Labsによると、新モデルFLUX 3.1 Imageは1-megapixelの画像を3秒で生成・編集でき、最大16メガピクセルの解像度も15秒未満で処理する。同社によれば、外部ベンチマークではFLUX 3 Imageより14位高い順位につけ、Nano Banana 2.1も上回った。"
               },
               {
                 "t": "p",
-                "x": "FigmaのキャンバスがChatGPTの中で直接使えるようになった"
+                "x": "両モードの機能は同じだ。Fastモードは1-megapixel画像1枚あたり1.5セント。Qualityモードは3セントで、細部の描写やテキスト、複数の参照画像を使う作業向けに設計されている。いずれの価格も入力画像を含む。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+                "cap": "FLUX 3.1 Imageによる編集例 | 画像: Black Forest Labs"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+                "cap": "FLUX 3.1 Imageのその他の編集例。 | 画像: Black Forest Labs"
               },
               {
                 "t": "p",
-                "x": "→ ChatGPTを使いながら、キャンバス上でチームとリアルタイムに共同作業する\n→ 任意の要素を選び、文脈を踏まえて構築する\n→ Figmaで直接自分の手で編集する"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Figma实时画布\n现已在ChatGPT中运行",
-          "body": "团队可在ChatGPT内的Figma画布上实时协作，选中任意元素并结合上下文进行构建。",
-          "mini_headline": "ChatGPT中的Figma画布",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "video",
-                "yt": "nN06-Rq774Y"
+                "x": "ユーザーは編集したい領域をマスクで指定し、正確なカラーコードを指定し、バウンディングボックスでオブジェクトの位置を決められる。Black Forest Labsは、複数の参照画像を使う場合でも人物や製品の見た目を画像間でそろえたい広告主に向けて、このモデルを売り込んでいる。"
               },
               {
                 "t": "p",
-                "x": "Figma 画布现已直接进入 ChatGPT"
-              },
-              {
-                "t": "p",
-                "x": "→ 在 ChatGPT 中与团队在画布上实时协作\n→ 选中任意元素，结合上下文进行构建\n→ 直接在 Figma 中自行编辑"
+                "x": "企業はモデルのライセンスを取得し、自社データでファインチューニングできる。ユーザーは無料で試せ、開発者はAPIとドキュメントを利用できる。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El lienzo en vivo de Figma\nya funciona dentro de ChatGPT",
-          "body": "Los equipos trabajan en vivo en el lienzo de Figma dentro de ChatGPT y eligen elementos para construir con contexto.",
-          "mini_headline": "El lienzo de Figma en ChatGPT",
+          "headline": "FLUX 3.1 de Black Forest Labs\nedita imágenes 1MP en 3 segundos",
+          "body": "FLUX 3.1 Image, de Black Forest Labs, crea o edita una imagen de 1-megapixel en tres segundos, desde $0.015 por imagen.",
+          "mini_headline": "FLUX 3.1 edita 1MP en 3 segundos",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "nN06-Rq774Y"
+                "t": "p",
+                "x": "Black Forest Labs afirma que su nuevo modelo FLUX 3.1 Image puede generar o editar una imagen de 1-megapixel en tres segundos y manejar resoluciones de hasta 16 megapíxeles en menos de 15 segundos. En pruebas de referencia externas, el modelo se sitúa 14 puestos por encima de FLUX 3 Image y por delante de Nano Banana 2.1, según la empresa."
               },
               {
                 "t": "p",
-                "x": "El lienzo de Figma ya está directamente en ChatGPT"
+                "x": "Ambos modos ofrecen las mismas funciones. El modo Fast cuesta 1.5 centavos por imagen de 1-megapixel. El modo Quality cuesta 3 centavos y está pensado para detalles finos, texto y trabajo con varias imágenes de referencia. Ambos precios incluyen las imágenes de entrada."
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+                "cap": "Ejemplos de edición con FLUX 3.1 Image | Imagen: Black Forest Labs"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+                "cap": "Más ejemplos de edición con FLUX 3.1 Image. | Imagen: Black Forest Labs"
               },
               {
                 "t": "p",
-                "x": "→ Colabora en vivo con tu equipo sobre el lienzo sin salir de ChatGPT\n→ Selecciona cualquier elemento y construye con contexto\n→ Haz tus propios cambios directamente en Figma"
+                "x": "Los usuarios pueden enmascarar la zona que quieren editar, indicar códigos de color exactos y usar cuadros delimitadores para situar objetos. Black Forest Labs dirige el modelo a anunciantes que necesitan que personas y productos se vean coherentes entre imágenes, incluso al trabajar con varias referencias."
+              },
+              {
+                "t": "p",
+                "x": "Las empresas pueden licenciar el modelo y ajustarlo con sus propios datos. Los usuarios pueden probarlo gratis y los desarrolladores tienen acceso a la API y a la documentación."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "FLUX 3.1 快速修图\n1MP图像3秒完成编辑",
+          "body": "FLUX 3.1 Image三秒生成或编辑1MP图像，每张$0.015起。",
+          "mini_headline": "FLUX 3.1 3秒编辑1MP图像",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Black Forest Labs表示，其新款FLUX 3.1 Image模型可在三秒内生成或编辑一张1-megapixel图像，并能在15秒内处理最高16 megapixels的分辨率。公司称，在外部基准测试中，该模型的排名比FLUX 3 Image高出14位，并领先于Nano Banana 2.1。"
+              },
+              {
+                "t": "p",
+                "x": "两种模式功能相同。Fast模式每张1-megapixel图像收费1.5美分；Quality模式收费3美分，专为精细细节、文字以及多参考图像的工作而设计。两种价格均已包含输入图像。"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+                "cap": "FLUX 3.1 Image的编辑示例 | Image: Black Forest Labs"
+              },
+              {
+                "t": "img",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+                "cap": "更多FLUX 3.1 Image编辑示例。 | Image: Black Forest Labs"
+              },
+              {
+                "t": "p",
+                "x": "用户可以遮罩想要编辑的区域、指定精确的色彩代码，并用边界框来定位物体。Black Forest Labs正向广告主推广该模型，这些客户需要人物和产品在多张图像中保持一致，即便使用多张参考图像也是如此。"
+              },
+              {
+                "t": "p",
+                "x": "企业可以获得该模型的授权，并用自有数据进行微调。用户可以免费试用，开发者可以访问API和文档。"
               }
             ]
           }
@@ -235,15 +375,417 @@
       }
     },
     {
-      "id": "penpot-220-mcp-oauth",
+      "id": "design-miricanvas-ai-connector",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "미리캔버스 AI 커넥터\n챗GPT·클로드서 디자인",
+      "body": "미리캔버스가 AI 커넥터로 챗GPT·클로드 대화창에서 디자인을 만들게 했다.",
+      "mini_headline": "미리캔버스, AI 커넥터 출시",
+      "tool": "AI Workflow",
+      "source": "ZDNet Korea",
+      "url": "https://zdnet.co.kr/view/?no=20261203102438",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "미리디가 운영하는 비주얼 커뮤니케이션 플랫폼 '미리캔버스'가 AI 도구에서 미리캔버스 템플릿으로 디자인을 제작·편집하는 'AI 커넥터'를 공식 출시했다."
+          },
+          {
+            "t": "p",
+            "x": "3일 회사에 따르면, MCP(Model Context Protocol) 기반의 AI 커넥터는 챗GPT 공식 등재를 마쳐 플러그인에서 바로 연결할 수 있다. 챗GPT·클로드 등에서 미리캔버스를 연결한 뒤 프레젠테이션·카드뉴스·포스터 내용을 입력하면 AI가 대화 맥락을 파악해 구조를 기획하고 템플릿을 추천한다."
+          },
+          {
+            "t": "p",
+            "x": "이용자가 템플릿을 선택하면 디자이너가 제작한 템플릿을 바탕으로 디자인 초안이 자동 완성된다. 간단한 수정은 대화창 내 '바로 편집'으로 처리하고, 구성·분량 변경 등 복잡한 작업은 AI 대화창 입력이나 미리캔버스 에디터에서 다듬을 수 있다. 에디터의 자체 개발 AI 엔진은 아이콘·일러스트 등 약 5000만개 디자인 요소와 톤앤매너를 분석해 맞춤형 요소를 추천한다."
+          },
+          {
+            "t": "img",
+            "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+            "cap": "미리캔버스, 챗GPT·클로드 연동 ‘AI 커넥터’ 공식 출시"
+          },
+          {
+            "t": "p",
+            "x": "핵심 기능인 프레젠테이션 제작은 ▲메모·회의록·기획서 텍스트·링크 또는 PPTX·PDF·CSV 파일 첨부 시 요점을 추려 섹션·도식 구성 ▲표·수치의 차트 시각화 ▲원하는 분량에 맞춘 페이지 압축 등을 지원한다. 프로 요금제 구독자는 회사·기관 양식을 등록해 브랜드 맞춤형 디자인도 가능하다. 미리디 이용 데이터 분석 결과 AI 커넥터로 프레젠테이션 초안 생성부터 다운로드까지 걸린 시간은 중앙값 기준 약 9분으로, 에디터에서 템플릿으로 시작한 경우(약 73분)의 8분의 1 수준으로 줄었다."
+          },
+          {
+            "t": "p",
+            "x": "미리캔버스는 연동 AI 서비스를 지속 확대하고, 인쇄·실물 상품 제작에도 AI 커넥터 디자인을 적용할 수 있도록 기능을 넓힐 계획이다. 클로드에서도 주소 입력 없이 검색만으로 연결하도록 지원할 예정이다. AI 커넥터는 미리캔버스 가입자라면 요금제와 무관하게 누구나 이용할 수 있으며, 연결 방법은 공식 홈페이지 '추천 기능'에서 확인할 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "강창석 미리디 대표는 “AI 성능이 좋아져도 머릿속에 그린 디자인을 정확하게 말로 옮기는 일은 여전히 어렵다”며 “사람이 만든 템플릿 위에서 AI가 초안을 잡고 이용자가 직접 다듬는 디자인 자동화로, 누구나 자연스러운 결과물을 쉽게 만들 수 있도록 하겠다”고 말했다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "미리캔버스 AI 커넥터\n챗GPT·클로드서 디자인",
+          "body": "미리캔버스가 AI 커넥터로 챗GPT·클로드 대화창에서 디자인을 만들게 했다.",
+          "mini_headline": "미리캔버스, AI 커넥터 출시",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "미리디가 운영하는 비주얼 커뮤니케이션 플랫폼 '미리캔버스'가 AI 도구에서 미리캔버스 템플릿으로 디자인을 제작·편집하는 'AI 커넥터'를 공식 출시했다."
+              },
+              {
+                "t": "p",
+                "x": "3일 회사에 따르면, MCP(Model Context Protocol) 기반의 AI 커넥터는 챗GPT 공식 등재를 마쳐 플러그인에서 바로 연결할 수 있다. 챗GPT·클로드 등에서 미리캔버스를 연결한 뒤 프레젠테이션·카드뉴스·포스터 내용을 입력하면 AI가 대화 맥락을 파악해 구조를 기획하고 템플릿을 추천한다."
+              },
+              {
+                "t": "p",
+                "x": "이용자가 템플릿을 선택하면 디자이너가 제작한 템플릿을 바탕으로 디자인 초안이 자동 완성된다. 간단한 수정은 대화창 내 '바로 편집'으로 처리하고, 구성·분량 변경 등 복잡한 작업은 AI 대화창 입력이나 미리캔버스 에디터에서 다듬을 수 있다. 에디터의 자체 개발 AI 엔진은 아이콘·일러스트 등 약 5000만개 디자인 요소와 톤앤매너를 분석해 맞춤형 요소를 추천한다."
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+                "cap": "미리캔버스, 챗GPT·클로드 연동 ‘AI 커넥터’ 공식 출시"
+              },
+              {
+                "t": "p",
+                "x": "핵심 기능인 프레젠테이션 제작은 ▲메모·회의록·기획서 텍스트·링크 또는 PPTX·PDF·CSV 파일 첨부 시 요점을 추려 섹션·도식 구성 ▲표·수치의 차트 시각화 ▲원하는 분량에 맞춘 페이지 압축 등을 지원한다. 프로 요금제 구독자는 회사·기관 양식을 등록해 브랜드 맞춤형 디자인도 가능하다. 미리디 이용 데이터 분석 결과 AI 커넥터로 프레젠테이션 초안 생성부터 다운로드까지 걸린 시간은 중앙값 기준 약 9분으로, 에디터에서 템플릿으로 시작한 경우(약 73분)의 8분의 1 수준으로 줄었다."
+              },
+              {
+                "t": "p",
+                "x": "미리캔버스는 연동 AI 서비스를 지속 확대하고, 인쇄·실물 상품 제작에도 AI 커넥터 디자인을 적용할 수 있도록 기능을 넓힐 계획이다. 클로드에서도 주소 입력 없이 검색만으로 연결하도록 지원할 예정이다. AI 커넥터는 미리캔버스 가입자라면 요금제와 무관하게 누구나 이용할 수 있으며, 연결 방법은 공식 홈페이지 '추천 기능'에서 확인할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "강창석 미리디 대표는 “AI 성능이 좋아져도 머릿속에 그린 디자인을 정확하게 말로 옮기는 일은 여전히 어렵다”며 “사람이 만든 템플릿 위에서 AI가 초안을 잡고 이용자가 직접 다듬는 디자인 자동화로, 누구나 자연스러운 결과물을 쉽게 만들 수 있도록 하겠다”고 말했다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "MiriCanvas AI Connector brings\ndesign to ChatGPT and Claude",
+          "body": "MiriCanvas's AI Connector lets users create designs inside ChatGPT and Claude chat windows.",
+          "mini_headline": "MiriCanvas launches AI Connector",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "MiriCanvas, the visual communication platform run by Miridih, has officially launched 'AI Connector,' which lets users create and edit designs with MiriCanvas templates from AI tools."
+              },
+              {
+                "t": "p",
+                "x": "According to the company on the 3rd, AI Connector, built on MCP (Model Context Protocol), has completed its official listing on ChatGPT and can be connected directly from plugins. After connecting MiriCanvas in ChatGPT, Claude and other tools, users enter the content for a presentation, card news or poster, and the AI reads the conversation context to plan the structure and recommend templates."
+              },
+              {
+                "t": "p",
+                "x": "When a user picks a template, a design draft is completed automatically based on templates made by designers. Simple fixes can be handled with 'Edit Now' inside the chat window, while complex work such as changing the structure or length can be refined through AI chat input or in the MiriCanvas editor. The editor's in-house AI engine analyzes about 5000만 (roughly fifty million) design elements, including icons and illustrations, along with tone and manner, to recommend tailored elements."
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+                "cap": "MiriCanvas officially launches ‘AI Connector’ linked with ChatGPT and Claude"
+              },
+              {
+                "t": "p",
+                "x": "The core presentation feature supports ▲pulling key points from memo, meeting-minute or planning text and links, or from attached PPTX·PDF·CSV files, and organizing them into sections and diagrams ▲visualizing tables and figures as charts ▲compressing pages to a desired length. Pro plan subscribers can also register company or institutional templates for brand-tailored designs. According to Miridih's analysis of usage data, the median time from generating a presentation draft to downloading it with AI Connector was about 9 minutes, roughly 1/8 of the time when starting from a template in the editor (about 73 minutes)."
+              },
+              {
+                "t": "p",
+                "x": "MiriCanvas plans to keep expanding the AI services it connects with and to broaden features so AI Connector designs can also be applied to print and physical products. It will also support connecting from Claude by search alone, without entering an address. AI Connector is available to any MiriCanvas member regardless of plan, and connection instructions are on the official website under 'Recommended Features.'"
+              },
+              {
+                "t": "p",
+                "x": "Kang Chang-seok, CEO of Miridih, said, “Even as AI performance improves, it is still hard to put the design you picture in your head into exact words,” adding, “Through design automation in which AI drafts on top of human-made templates and users refine the result themselves, we will make it easy for anyone to create natural-looking results.”"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MiriCanvas AI\nChatGPTでデザイン",
+          "body": "MiriCanvasのAIコネクタで、ChatGPTやClaude上でデザインを作れる。",
+          "mini_headline": "MiriCanvas、AIコネクタを公開",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Miridihが運営するビジュアルコミュニケーションプラットフォーム「MiriCanvas」が、AIツール上でMiriCanvasのテンプレートを使ってデザインを制作・編集できる「AIコネクタ」を正式にリリースした。"
+              },
+              {
+                "t": "p",
+                "x": "同社が3日に明らかにしたところによると、MCP(Model Context Protocol)ベースのAIコネクタはChatGPTへの公式登録を終え、プラグインから直接接続できる。ChatGPTやClaudeなどでMiriCanvasを接続し、プレゼンテーション、カードニュース、ポスターの内容を入力すると、AIが会話の文脈を把握して構成を企画し、テンプレートを推薦する。"
+              },
+              {
+                "t": "p",
+                "x": "ユーザーがテンプレートを選ぶと、デザイナーが制作したテンプレートをもとにデザインの下書きが自動で仕上がる。簡単な修正は対話画面内の「すぐ編集」で処理し、構成や分量の変更など複雑な作業はAIの対話画面への入力やMiriCanvasのエディターで整えられる。エディターの独自開発AIエンジンは、アイコンやイラストなど約5000万個のデザイン要素とトーン&マナーを分析し、最適な要素を推薦する。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+                "cap": "MiriCanvas、ChatGPT・Claude連携の「AIコネクタ」を正式リリース"
+              },
+              {
+                "t": "p",
+                "x": "中核機能であるプレゼンテーション制作は、▲メモ・議事録・企画書のテキストやリンク、またはPPTX·PDF·CSVファイルを添付すると要点を抽出してセクションや図式を構成 ▲表や数値のチャート化 ▲希望の分量に合わせたページ圧縮などに対応する。Proプランの加入者は会社や機関の書式を登録し、ブランドに合わせたデザインも作れる。Miridihの利用データ分析によると、AIコネクタでプレゼンテーションの下書き生成からダウンロードまでにかかった時間は中央値で約9分で、エディターでテンプレートから始めた場合(約73分)の8分の1程度に短縮された。"
+              },
+              {
+                "t": "p",
+                "x": "MiriCanvasは連携するAIサービスを引き続き拡大し、印刷物や実物商品の制作にもAIコネクタのデザインを適用できるよう機能を広げる計画だ。Claudeでもアドレスを入力せず検索だけで接続できるよう対応する予定だ。AIコネクタはMiriCanvasの会員であればプランに関係なく誰でも利用でき、接続方法は公式サイトの「おすすめ機能」で確認できる。"
+              },
+              {
+                "t": "p",
+                "x": "Miridihのカン・チャンソク(Kang Chang-seok)代表は「AIの性能が上がっても、頭の中に描いたデザインを正確に言葉にするのは依然として難しい」とし、「人が作ったテンプレートの上でAIが下書きを作り、ユーザーが自ら仕上げるデザイン自動化によって、誰もが自然な仕上がりを簡単に作れるようにしたい」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "MiriCanvas AI\n在ChatGPT里做设计",
+          "body": "MiriCanvas推出AI连接器，可在ChatGPT和Claude对话框中做设计。",
+          "mini_headline": "MiriCanvas推出AI连接器",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Miridih旗下视觉传播平台“MiriCanvas”正式推出“AI连接器”，用户可在AI工具中使用MiriCanvas模板制作和编辑设计。"
+              },
+              {
+                "t": "p",
+                "x": "据该公司3日介绍，基于MCP(Model Context Protocol)的AI连接器已完成在ChatGPT的官方上架，可直接从插件连接。在ChatGPT、Claude等工具中连接MiriCanvas后，输入演示文稿、卡片新闻、海报的内容，AI会理解对话语境、规划结构并推荐模板。"
+              },
+              {
+                "t": "p",
+                "x": "用户选择模板后，系统会以设计师制作的模板为基础自动完成设计初稿。简单修改可通过对话框内的“即时编辑”完成，调整结构、篇幅等复杂操作则可通过在AI对话框中输入或在MiriCanvas编辑器中完善。编辑器自主研发的AI引擎会分析图标、插画等约5000万个设计元素及风格调性，推荐合适的元素。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+                "cap": "MiriCanvas正式推出联动ChatGPT·Claude的“AI连接器”"
+              },
+              {
+                "t": "p",
+                "x": "核心功能演示文稿制作支持：▲附上备忘录、会议记录、策划书的文本或链接，或PPTX·PDF·CSV文件后，提炼要点并构成章节和图示 ▲将表格和数据可视化为图表 ▲按所需篇幅压缩页数等。Pro套餐订阅用户还可登记公司或机构的模板，制作符合品牌的设计。Miridih的使用数据分析显示，使用AI连接器从生成演示文稿初稿到下载所需时间的中位数约为9分钟，缩短至在编辑器中从模板开始时（约73分钟）的1/8左右。"
+              },
+              {
+                "t": "p",
+                "x": "MiriCanvas计划持续扩大联动的AI服务，并拓展功能，使AI连接器的设计也能用于印刷品和实物商品制作。Claude中也将支持无需输入地址、仅通过搜索即可连接。AI连接器面向所有MiriCanvas注册用户开放，与套餐无关，连接方法可在官网“推荐功能”中查看。"
+              },
+              {
+                "t": "p",
+                "x": "Miridih代表Kang Chang-seok表示：“即使AI性能不断提升，把脑海中构想的设计准确地用语言表达出来依然很难。”他还说：“我们将通过由AI在人工制作的模板上起草初稿、再由用户亲自完善的设计自动化，让任何人都能轻松做出自然的成果。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "MiriCanvas lanza AI Connector\npara diseñar en ChatGPT y Claude",
+          "body": "MiriCanvas permite crear diseños desde la ventana de chat de ChatGPT y Claude con su AI Connector.",
+          "mini_headline": "MiriCanvas lanza AI Connector",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "MiriCanvas, la plataforma de comunicación visual operada por Miridih, lanzó oficialmente 'AI Connector', que permite crear y editar diseños con plantillas de MiriCanvas desde herramientas de AI."
+              },
+              {
+                "t": "p",
+                "x": "Según informó la empresa el día 3, AI Connector, basado en MCP (Model Context Protocol), completó su registro oficial en ChatGPT y puede conectarse directamente desde los plugins. Tras conectar MiriCanvas en ChatGPT, Claude u otras herramientas, el usuario introduce el contenido de una presentación, noticia en tarjetas o póster, y la AI entiende el contexto de la conversación, planifica la estructura y recomienda plantillas."
+              },
+              {
+                "t": "p",
+                "x": "Cuando el usuario elige una plantilla, se completa automáticamente un borrador de diseño basado en plantillas creadas por diseñadores. Los cambios sencillos se resuelven con 'Editar ahora' dentro del chat, y las tareas complejas, como cambiar la estructura o la extensión, pueden pulirse escribiendo en el chat de AI o en el editor de MiriCanvas. El motor de AI desarrollado por la propia empresa analiza unos 5000만 (unos cincuenta millones) de elementos de diseño, como iconos e ilustraciones, además del tono y estilo, para recomendar elementos a medida."
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+                "cap": "MiriCanvas lanza oficialmente ‘AI Connector’, integrado con ChatGPT y Claude"
+              },
+              {
+                "t": "p",
+                "x": "La función principal, la creación de presentaciones, permite ▲extraer los puntos clave al adjuntar texto o enlaces de notas, actas o propuestas, o archivos PPTX·PDF·CSV, y organizarlos en secciones y diagramas ▲visualizar tablas y cifras en gráficos ▲comprimir las páginas a la extensión deseada. Los suscriptores del plan Pro pueden registrar formatos de su empresa o institución para obtener diseños adaptados a su marca. Según el análisis de datos de uso de Miridih, la mediana del tiempo desde generar un borrador de presentación hasta descargarlo con AI Connector fue de unos 9 minutos, alrededor de 1/8 del tiempo necesario al empezar con una plantilla en el editor (unos 73 minutos)."
+              },
+              {
+                "t": "p",
+                "x": "MiriCanvas planea seguir ampliando los servicios de AI integrados y extender las funciones para que los diseños de AI Connector también se apliquen a impresos y productos físicos. También permitirá conectarse desde Claude solo con una búsqueda, sin introducir una dirección. AI Connector está disponible para cualquier usuario registrado en MiriCanvas, sin importar su plan, y el método de conexión puede consultarse en la sección 'Funciones recomendadas' del sitio oficial."
+              },
+              {
+                "t": "p",
+                "x": "Kang Chang-seok, director ejecutivo de Miridih, afirmó: “Aunque el rendimiento de la AI mejore, sigue siendo difícil expresar con precisión en palabras el diseño que uno imagina”, y añadió: “Con una automatización del diseño en la que la AI hace el borrador sobre plantillas creadas por personas y el usuario lo pule, haremos que cualquiera pueda crear resultados naturales con facilidad”."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "MiriCanvas AI Connector brings\ndesign to ChatGPT and Claude",
+          "body": "MiriCanvas's AI Connector lets users create designs inside ChatGPT and Claude chat windows.",
+          "mini_headline": "MiriCanvas launches AI Connector",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "MiriCanvas, the visual communication platform run by Miridih, has officially launched 'AI Connector,' which lets users create and edit designs with MiriCanvas templates from AI tools."
+              },
+              {
+                "t": "p",
+                "x": "According to the company on the 3rd, AI Connector, built on MCP (Model Context Protocol), has completed its official listing on ChatGPT and can be connected directly from plugins. After connecting MiriCanvas in ChatGPT, Claude and other tools, users enter the content for a presentation, card news or poster, and the AI reads the conversation context to plan the structure and recommend templates."
+              },
+              {
+                "t": "p",
+                "x": "When a user picks a template, a design draft is completed automatically based on templates made by designers. Simple fixes can be handled with 'Edit Now' inside the chat window, while complex work such as changing the structure or length can be refined through AI chat input or in the MiriCanvas editor. The editor's in-house AI engine analyzes about 5000만 (roughly fifty million) design elements, including icons and illustrations, along with tone and manner, to recommend tailored elements."
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+                "cap": "MiriCanvas officially launches ‘AI Connector’ linked with ChatGPT and Claude"
+              },
+              {
+                "t": "p",
+                "x": "The core presentation feature supports ▲pulling key points from memo, meeting-minute or planning text and links, or from attached PPTX·PDF·CSV files, and organizing them into sections and diagrams ▲visualizing tables and figures as charts ▲compressing pages to a desired length. Pro plan subscribers can also register company or institutional templates for brand-tailored designs. According to Miridih's analysis of usage data, the median time from generating a presentation draft to downloading it with AI Connector was about 9 minutes, roughly 1/8 of the time when starting from a template in the editor (about 73 minutes)."
+              },
+              {
+                "t": "p",
+                "x": "MiriCanvas plans to keep expanding the AI services it connects with and to broaden features so AI Connector designs can also be applied to print and physical products. It will also support connecting from Claude by search alone, without entering an address. AI Connector is available to any MiriCanvas member regardless of plan, and connection instructions are on the official website under 'Recommended Features.'"
+              },
+              {
+                "t": "p",
+                "x": "Kang Chang-seok, CEO of Miridih, said, “Even as AI performance improves, it is still hard to put the design you picture in your head into exact words,” adding, “Through design automation in which AI drafts on top of human-made templates and users refine the result themselves, we will make it easy for anyone to create natural-looking results.”"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MiriCanvas AI\nChatGPTでデザイン",
+          "body": "MiriCanvasのAIコネクタで、ChatGPTやClaude上でデザインを作れる。",
+          "mini_headline": "MiriCanvas、AIコネクタを公開",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Miridihが運営するビジュアルコミュニケーションプラットフォーム「MiriCanvas」が、AIツール上でMiriCanvasのテンプレートを使ってデザインを制作・編集できる「AIコネクタ」を正式にリリースした。"
+              },
+              {
+                "t": "p",
+                "x": "同社が3日に明らかにしたところによると、MCP(Model Context Protocol)ベースのAIコネクタはChatGPTへの公式登録を終え、プラグインから直接接続できる。ChatGPTやClaudeなどでMiriCanvasを接続し、プレゼンテーション、カードニュース、ポスターの内容を入力すると、AIが会話の文脈を把握して構成を企画し、テンプレートを推薦する。"
+              },
+              {
+                "t": "p",
+                "x": "ユーザーがテンプレートを選ぶと、デザイナーが制作したテンプレートをもとにデザインの下書きが自動で仕上がる。簡単な修正は対話画面内の「すぐ編集」で処理し、構成や分量の変更など複雑な作業はAIの対話画面への入力やMiriCanvasのエディターで整えられる。エディターの独自開発AIエンジンは、アイコンやイラストなど約5000万個のデザイン要素とトーン&マナーを分析し、最適な要素を推薦する。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+                "cap": "MiriCanvas、ChatGPT・Claude連携の「AIコネクタ」を正式リリース"
+              },
+              {
+                "t": "p",
+                "x": "中核機能であるプレゼンテーション制作は、▲メモ・議事録・企画書のテキストやリンク、またはPPTX·PDF·CSVファイルを添付すると要点を抽出してセクションや図式を構成 ▲表や数値のチャート化 ▲希望の分量に合わせたページ圧縮などに対応する。Proプランの加入者は会社や機関の書式を登録し、ブランドに合わせたデザインも作れる。Miridihの利用データ分析によると、AIコネクタでプレゼンテーションの下書き生成からダウンロードまでにかかった時間は中央値で約9分で、エディターでテンプレートから始めた場合(約73分)の8分の1程度に短縮された。"
+              },
+              {
+                "t": "p",
+                "x": "MiriCanvasは連携するAIサービスを引き続き拡大し、印刷物や実物商品の制作にもAIコネクタのデザインを適用できるよう機能を広げる計画だ。Claudeでもアドレスを入力せず検索だけで接続できるよう対応する予定だ。AIコネクタはMiriCanvasの会員であればプランに関係なく誰でも利用でき、接続方法は公式サイトの「おすすめ機能」で確認できる。"
+              },
+              {
+                "t": "p",
+                "x": "Miridihのカン・チャンソク(Kang Chang-seok)代表は「AIの性能が上がっても、頭の中に描いたデザインを正確に言葉にするのは依然として難しい」とし、「人が作ったテンプレートの上でAIが下書きを作り、ユーザーが自ら仕上げるデザイン自動化によって、誰もが自然な仕上がりを簡単に作れるようにしたい」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "MiriCanvas AI\n在ChatGPT里做设计",
+          "body": "MiriCanvas推出AI连接器，可在ChatGPT和Claude对话框中做设计。",
+          "mini_headline": "MiriCanvas推出AI连接器",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Miridih旗下视觉传播平台“MiriCanvas”正式推出“AI连接器”，用户可在AI工具中使用MiriCanvas模板制作和编辑设计。"
+              },
+              {
+                "t": "p",
+                "x": "据该公司3日介绍，基于MCP(Model Context Protocol)的AI连接器已完成在ChatGPT的官方上架，可直接从插件连接。在ChatGPT、Claude等工具中连接MiriCanvas后，输入演示文稿、卡片新闻、海报的内容，AI会理解对话语境、规划结构并推荐模板。"
+              },
+              {
+                "t": "p",
+                "x": "用户选择模板后，系统会以设计师制作的模板为基础自动完成设计初稿。简单修改可通过对话框内的“即时编辑”完成，调整结构、篇幅等复杂操作则可通过在AI对话框中输入或在MiriCanvas编辑器中完善。编辑器自主研发的AI引擎会分析图标、插画等约5000万个设计元素及风格调性，推荐合适的元素。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+                "cap": "MiriCanvas正式推出联动ChatGPT·Claude的“AI连接器”"
+              },
+              {
+                "t": "p",
+                "x": "核心功能演示文稿制作支持：▲附上备忘录、会议记录、策划书的文本或链接，或PPTX·PDF·CSV文件后，提炼要点并构成章节和图示 ▲将表格和数据可视化为图表 ▲按所需篇幅压缩页数等。Pro套餐订阅用户还可登记公司或机构的模板，制作符合品牌的设计。Miridih的使用数据分析显示，使用AI连接器从生成演示文稿初稿到下载所需时间的中位数约为9分钟，缩短至在编辑器中从模板开始时（约73分钟）的1/8左右。"
+              },
+              {
+                "t": "p",
+                "x": "MiriCanvas计划持续扩大联动的AI服务，并拓展功能，使AI连接器的设计也能用于印刷品和实物商品制作。Claude中也将支持无需输入地址、仅通过搜索即可连接。AI连接器面向所有MiriCanvas注册用户开放，与套餐无关，连接方法可在官网“推荐功能”中查看。"
+              },
+              {
+                "t": "p",
+                "x": "Miridih代表Kang Chang-seok表示：“即使AI性能不断提升，把脑海中构想的设计准确地用语言表达出来依然很难。”他还说：“我们将通过由AI在人工制作的模板上起草初稿、再由用户亲自完善的设计自动化，让任何人都能轻松做出自然的成果。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "MiriCanvas lanza AI Connector\npara diseñar en ChatGPT y Claude",
+          "body": "MiriCanvas permite crear diseños desde la ventana de chat de ChatGPT y Claude con su AI Connector.",
+          "mini_headline": "MiriCanvas lanza AI Connector",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "MiriCanvas, la plataforma de comunicación visual operada por Miridih, lanzó oficialmente 'AI Connector', que permite crear y editar diseños con plantillas de MiriCanvas desde herramientas de AI."
+              },
+              {
+                "t": "p",
+                "x": "Según informó la empresa el día 3, AI Connector, basado en MCP (Model Context Protocol), completó su registro oficial en ChatGPT y puede conectarse directamente desde los plugins. Tras conectar MiriCanvas en ChatGPT, Claude u otras herramientas, el usuario introduce el contenido de una presentación, noticia en tarjetas o póster, y la AI entiende el contexto de la conversación, planifica la estructura y recomienda plantillas."
+              },
+              {
+                "t": "p",
+                "x": "Cuando el usuario elige una plantilla, se completa automáticamente un borrador de diseño basado en plantillas creadas por diseñadores. Los cambios sencillos se resuelven con 'Editar ahora' dentro del chat, y las tareas complejas, como cambiar la estructura o la extensión, pueden pulirse escribiendo en el chat de AI o en el editor de MiriCanvas. El motor de AI desarrollado por la propia empresa analiza unos 5000만 (unos cincuenta millones) de elementos de diseño, como iconos e ilustraciones, además del tono y estilo, para recomendar elementos a medida."
+              },
+              {
+                "t": "img",
+                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+                "cap": "MiriCanvas lanza oficialmente ‘AI Connector’, integrado con ChatGPT y Claude"
+              },
+              {
+                "t": "p",
+                "x": "La función principal, la creación de presentaciones, permite ▲extraer los puntos clave al adjuntar texto o enlaces de notas, actas o propuestas, o archivos PPTX·PDF·CSV, y organizarlos en secciones y diagramas ▲visualizar tablas y cifras en gráficos ▲comprimir las páginas a la extensión deseada. Los suscriptores del plan Pro pueden registrar formatos de su empresa o institución para obtener diseños adaptados a su marca. Según el análisis de datos de uso de Miridih, la mediana del tiempo desde generar un borrador de presentación hasta descargarlo con AI Connector fue de unos 9 minutos, alrededor de 1/8 del tiempo necesario al empezar con una plantilla en el editor (unos 73 minutos)."
+              },
+              {
+                "t": "p",
+                "x": "MiriCanvas planea seguir ampliando los servicios de AI integrados y extender las funciones para que los diseños de AI Connector también se apliquen a impresos y productos físicos. También permitirá conectarse desde Claude solo con una búsqueda, sin introducir una dirección. AI Connector está disponible para cualquier usuario registrado en MiriCanvas, sin importar su plan, y el método de conexión puede consultarse en la sección 'Funciones recomendadas' del sitio oficial."
+              },
+              {
+                "t": "p",
+                "x": "Kang Chang-seok, director ejecutivo de Miridih, afirmó: “Aunque el rendimiento de la AI mejore, sigue siendo difícil expresar con precisión en palabras el diseño que uno imagina”, y añadió: “Con una automatización del diseño en la que la AI hace el borrador sobre plantillas creadas por personas y el usuario lo pule, haremos que cualquiera pueda crear resultados naturales con facilidad”."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "figma-design-system-drift",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Penpot 2.20의\nMCP 서버 여러 파일로",
-      "body": "Penpot 2.20 MCP 서버는 OAuth로 붙어 여러 파일을 오간다.",
-      "mini_headline": "Penpot 2.20 다중 파일 MCP",
+      "headline": "Figma, 에이전트를\n디자인 시스템에 묶기",
+      "body": "Figma가 코딩 에이전트를 실제 컴포넌트·변수·토큰에 묶는 법을 설명했다.",
+      "mini_headline": "Figma, 디자인 시스템 드리프트",
       "tool": "Design Tokens",
-      "source": "Penpot",
-      "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
+      "source": "Figma Blog",
+      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
@@ -251,263 +793,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
           },
           {
             "t": "p",
-            "x": "Penpot 2.20이 나왔다. AI 에이전트와 일하는 사람이라면 반길 큰 업데이트다. Penpot MCP 서버가 이제 대시보드에서도, 여러 파일에 걸쳐서도 동시에 돌아가고 클릭 몇 번이면 OAuth로 연결된다."
-          },
-          {
-            "t": "p",
-            "x": "Penpot MCP 서버가 나온 뒤 가장 큰 진전이다. AI 에이전트는 더는 열어 둔 파일 하나에 묶이지 않는다. 여러 파일 동시 작업: 디자인 시스템과 제품 파일, 라이브러리를 함께 연결해 두면 에이전트가 그 사이를 오간다. 대시보드 작업: 에이전트가 프로젝트와 파일을 찾고 만들고 복제하고 정리하되, 늘 사용자 본인의 권한 안에서만 움직인다. 클릭 몇 번으로 연결: MCP 클라이언트가 이제 OAuth로 연결되니 Penpot에서 접근을 승인하면 끝이다. 새 피드백 채널이 생겨 에이전트가 Penpot 팀에 직접 의견을 보낼 수도 있다."
+            "x": "생성된 코드는 겉으로는 멀쩡해 보여도, 디자인 시스템을 계속 관리할 수 있게 해 주는 연결이 끊겨 있을 수 있다. Figma의 AI & 디자인 시스템 제품 아키텍트 TJ Pitre는 라이브러리 대부분에 분리된 인스턴스나, 원래 토큰이어야 했는데 hex 값으로 굳은 색상이 숨어 있다고 말한다. 에이전트가 끼어들면 이런 드리프트가 훨씬 빨리 번진다."
           },
           {
             "t": "img",
-            "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-            "cap": "01-mcp-dashboard"
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+            "cap": "두 버튼은 같은 컴포넌트의 인스턴스라 똑같아 보인다. 이 예시에서는 오른쪽 버튼의 채우기 바인딩을 일부러 지워 하드코딩된 색상만 남겼다."
           },
           {
             "t": "p",
-            "x": "새 계정은 이제 WebGL 렌더링을 켠 채로 시작한다. 복잡한 파일에서도 더 빠르고, 도형이나 보드를 내보내는 동안 인터페이스가 멈추지 않는다."
-          },
-          {
-            "t": "img",
-            "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-            "cap": "02-webgl-render"
+            "x": "에이전트는 질문을 하지 않는 신입 엔지니어나 마찬가지다. 그래서 그는 맥락을 토큰, 컴포넌트, 구성, 제품 정책, 엔지니어링 컨벤션 다섯 층으로 나눠 문서로 남긴다. 컴포넌트를 분명히 가리키는 참조가 없으면 에이전트는 있는 버튼을 가져다 쓰지 않고 새 버튼을 만들어 버리기도 한다."
           },
           {
             "t": "p",
-            "x": "디자인 토큰 워크플로도 한결 매끄러워졌다. 다른 토큰을 참조하는 타이포그래피 토큰을 분리할 수 있게 됐고, 색상 토큰 탭을 열면 커서가 검색 필드에 놓인다. 새 get-file-tokens 메서드로는 파일의 디자인 토큰을 읽어 CI 파이프라인에 곧바로 넘긴다. 대용량 파일 저장도 빨라졌다. 서버가 잠시 멈추면 알아서 다시 시도하고, 끝내 저장하지 못하면 작업 공간을 읽기 전용 모드로 돌린다."
-          },
-          {
-            "t": "img",
-            "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-            "cap": "03-tokens-typo"
+            "x": "점검은 양쪽 끝에서 한다. Figma에서는 모든 배리언트와 상태의 변수 바인딩을, 코드에서는 import와 토큰 참조를 본다. 상당 부분은 타입, 린트 규칙, 테스트로 걸러지고, 판단이 필요한 부분은 Figma 에이전트용 가이드라인에 적어 둔다. 그는 컴포넌트 하나로 시작해 작은 예시를 만들어 보고, 되풀이되는 실수는 검사 항목으로 바꾸라고 조언한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Penpot 2.20 takes its MCP\nserver across files",
-          "body": "Penpot 2.20 connects its MCP server over OAuth so agents can work across design system and product files.",
-          "mini_headline": "Penpot 2.20 multi-file MCP",
+          "headline": "Figma on keeping coding agents\ntied to your design system",
+          "body": "Figma explains how to keep coding agents on your real components, variables and tokens so generated code won't drift.",
+          "mini_headline": "Figma on design system drift",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Penpot 2.20 is here, and it’s a big one for anyone working with AI agents. The Penpot MCP server now works from the dashboard and across several files at once, and connects through OAuth in a few clicks."
-              },
-              {
-                "t": "p",
-                "x": "This is the biggest step yet for the Penpot MCP server. Your AI agent is no longer tied to the one file you have open. Several files at once: keep your design system, product files and libraries connected together, and let the agent move between them. Work from the dashboard: the agent can find, create, duplicate and organize your projects and files, always with your own permissions. Connect in a few clicks: MCP clients now connect with OAuth, so you just approve access in Penpot. Your agent can also send feedback straight to the Penpot team through a new feedback channel."
+                "x": "Generated code can look right while losing the connections that make a design system maintainable. TJ Pitre, product architect for AI & design systems at Figma, says most libraries hide a detached instance or a color that was supposed to be a token and is now a hex value — and that drift travels a lot faster when an agent is involved."
               },
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-                "cap": "01-mcp-dashboard"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+                "cap": "Both buttons are instances of the same component and look identical. For this example, the right-hand fill binding was deliberately removed, leaving a hardcoded color."
               },
               {
                 "t": "p",
-                "x": "New accounts now start with WebGL rendering switched on. It’s faster on complex files, and exporting shapes and boards no longer freezes the interface while it works."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-                "cap": "02-webgl-render"
+                "x": "An agent is like a new engineer who won't ask questions, so he documents context in five layers: tokens, components, composition, product policy and engineering conventions. Without a clear reference to your components, an agent may build a new button instead of importing the one that already exists."
               },
               {
                 "t": "p",
-                "x": "Smoother design token workflows: typography tokens that reference another token can now be detached, the color tokens tab puts the cursor in the search field, and a new get-file-tokens method reads a file’s design tokens, ready to feed your CI pipeline. Saves on large files are faster, retry automatically after a short server hiccup, and switch the workspace to read-only mode if a file really can’t be saved."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-                "cap": "03-tokens-typo"
+                "x": "He checks both ends: variable bindings across every variant and state in Figma, and imports and token references in the code. Types, lint rules and tests can catch much of it; judgment calls belong in guidelines for Figma's agent. His advice: start with one component, generate a small example, and turn a recurring mistake into a check."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Penpot 2.20의\nMCP 서버 여러 파일로",
-          "body": "Penpot 2.20 MCP 서버는 OAuth로 붙어 여러 파일을 오간다.",
-          "mini_headline": "Penpot 2.20 다중 파일 MCP",
+          "headline": "Figma, 에이전트를\n디자인 시스템에 묶기",
+          "body": "Figma가 코딩 에이전트를 실제 컴포넌트·변수·토큰에 묶는 법을 설명했다.",
+          "mini_headline": "Figma, 디자인 시스템 드리프트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Penpot 2.20이 나왔다. AI 에이전트와 일하는 사람이라면 반길 큰 업데이트다. Penpot MCP 서버가 이제 대시보드에서도, 여러 파일에 걸쳐서도 동시에 돌아가고 클릭 몇 번이면 OAuth로 연결된다."
-              },
-              {
-                "t": "p",
-                "x": "Penpot MCP 서버가 나온 뒤 가장 큰 진전이다. AI 에이전트는 더는 열어 둔 파일 하나에 묶이지 않는다. 여러 파일 동시 작업: 디자인 시스템과 제품 파일, 라이브러리를 함께 연결해 두면 에이전트가 그 사이를 오간다. 대시보드 작업: 에이전트가 프로젝트와 파일을 찾고 만들고 복제하고 정리하되, 늘 사용자 본인의 권한 안에서만 움직인다. 클릭 몇 번으로 연결: MCP 클라이언트가 이제 OAuth로 연결되니 Penpot에서 접근을 승인하면 끝이다. 새 피드백 채널이 생겨 에이전트가 Penpot 팀에 직접 의견을 보낼 수도 있다."
+                "x": "생성된 코드는 겉으로는 멀쩡해 보여도, 디자인 시스템을 계속 관리할 수 있게 해 주는 연결이 끊겨 있을 수 있다. Figma의 AI & 디자인 시스템 제품 아키텍트 TJ Pitre는 라이브러리 대부분에 분리된 인스턴스나, 원래 토큰이어야 했는데 hex 값으로 굳은 색상이 숨어 있다고 말한다. 에이전트가 끼어들면 이런 드리프트가 훨씬 빨리 번진다."
               },
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-                "cap": "01-mcp-dashboard"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+                "cap": "두 버튼은 같은 컴포넌트의 인스턴스라 똑같아 보인다. 이 예시에서는 오른쪽 버튼의 채우기 바인딩을 일부러 지워 하드코딩된 색상만 남겼다."
               },
               {
                 "t": "p",
-                "x": "새 계정은 이제 WebGL 렌더링을 켠 채로 시작한다. 복잡한 파일에서도 더 빠르고, 도형이나 보드를 내보내는 동안 인터페이스가 멈추지 않는다."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-                "cap": "02-webgl-render"
+                "x": "에이전트는 질문을 하지 않는 신입 엔지니어나 마찬가지다. 그래서 그는 맥락을 토큰, 컴포넌트, 구성, 제품 정책, 엔지니어링 컨벤션 다섯 층으로 나눠 문서로 남긴다. 컴포넌트를 분명히 가리키는 참조가 없으면 에이전트는 있는 버튼을 가져다 쓰지 않고 새 버튼을 만들어 버리기도 한다."
               },
               {
                 "t": "p",
-                "x": "디자인 토큰 워크플로도 한결 매끄러워졌다. 다른 토큰을 참조하는 타이포그래피 토큰을 분리할 수 있게 됐고, 색상 토큰 탭을 열면 커서가 검색 필드에 놓인다. 새 get-file-tokens 메서드로는 파일의 디자인 토큰을 읽어 CI 파이프라인에 곧바로 넘긴다. 대용량 파일 저장도 빨라졌다. 서버가 잠시 멈추면 알아서 다시 시도하고, 끝내 저장하지 못하면 작업 공간을 읽기 전용 모드로 돌린다."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-                "cap": "03-tokens-typo"
+                "x": "점검은 양쪽 끝에서 한다. Figma에서는 모든 배리언트와 상태의 변수 바인딩을, 코드에서는 import와 토큰 참조를 본다. 상당 부분은 타입, 린트 규칙, 테스트로 걸러지고, 판단이 필요한 부분은 Figma 에이전트용 가이드라인에 적어 둔다. 그는 컴포넌트 하나로 시작해 작은 예시를 만들어 보고, 되풀이되는 실수는 검사 항목으로 바꾸라고 조언한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Penpot 2.20の\nMCPが複数ファイル対応",
-          "body": "Penpot 2.20はOAuthでMCPを接続し、エージェントが複数ファイルを扱う。",
-          "mini_headline": "Penpot 2.20 複数ファイルMCP",
+          "headline": "Figma流、エージェントを\nデザインシステムにつなぐ",
+          "body": "Figmaがエージェントのコードを実際のコンポーネントや変数、トークンに保つ方法を示した。",
+          "mini_headline": "Figma、デザインシステムのドリフト",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Penpot 2.20が登場した。AIエージェントを使うすべての人にとって大きなアップデートだ。Penpot MCPサーバーはダッシュボードから、しかも複数のファイルにまたがって同時に動作するようになり、数クリックでOAuth経由で接続できる。"
-              },
-              {
-                "t": "p",
-                "x": "これはPenpot MCPサーバーにとってこれまでで最大の前進だ。AIエージェントは、開いている一つのファイルに縛られなくなった。複数ファイルを同時に:デザインシステム、プロダクトファイル、ライブラリをまとめて接続し、エージェントにその間を行き来させられる。ダッシュボードから作業:エージェントはプロジェクトやファイルを検索、作成、複製、整理でき、常にユーザー自身の権限の範囲で動く。数クリックで接続:MCPクライアントはOAuthで接続するようになったため、Penpotでアクセスを承認するだけでよい。エージェントは新しいフィードバックチャネルを通じて、Penpotチームに直接フィードバックを送ることもできる。"
+                "x": "生成されたコードは正しく見えても、デザインシステムの保守性を支えるつながりを失っていることがある。FigmaでAI & デザインシステムのプロダクトアーキテクトを務めるTJ Pitreによれば、多くのライブラリには、切り離されたインスタンスや、本来トークンであるべきなのにhex値になった色が潜んでいる。そしてエージェントが関わると、そのドリフトははるかに速く広がるという。"
               },
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-                "cap": "01-mcp-dashboard"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+                "cap": "どちらのボタンも同じコンポーネントのインスタンスで、見た目は同一だ。この例では右側の塗りのバインディングを意図的に外し、ハードコードされた色を残している。"
               },
               {
                 "t": "p",
-                "x": "新規アカウントでは、WebGLレンダリングが最初から有効になった。複雑なファイルでも高速で、シェイプやボードの書き出し中にインターフェースが固まることもなくなった。"
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-                "cap": "02-webgl-render"
+                "x": "エージェントは質問をしない新人エンジニアのようなものだ。そこで彼は、トークン、コンポーネント、構成、プロダクトポリシー、エンジニアリング規約という五つの層でコンテキストを文書化している。コンポーネントへの明確な参照がなければ、エージェントは既存のボタンをインポートせずに新しいボタンを作ってしまうかもしれない。"
               },
               {
                 "t": "p",
-                "x": "デザイントークンのワークフローも滑らかになった。別のトークンを参照するタイポグラフィトークンを切り離せるようになり、カラートークンのタブでは検索フィールドにカーソルが置かれ、新しいget-file-tokensメソッドはファイルのデザイントークンを読み取ってCIパイプラインにそのまま渡せる。大きなファイルの保存は速くなり、サーバーが一時的に不調なときは自動で再試行し、どうしても保存できない場合はワークスペースを読み取り専用モードに切り替える。"
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-                "cap": "03-tokens-typo"
+                "x": "彼は両端を確認する。Figmaではすべてのバリアントと状態にわたる変数のバインディングを、コードではインポートとトークン参照を見る。型、lintルール、テストで多くは検出でき、判断が必要な事柄はFigmaのエージェント向けガイドラインに書く。彼の助言は、まず一つのコンポーネントから始め、小さな例を生成し、繰り返し起きるミスをチェックに変えることだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Penpot 2.20\nMCP服务器跨文件工作",
-          "body": "Penpot 2.20通过OAuth连接MCP服务器，让智能体跨设计系统与产品文件工作。",
-          "mini_headline": "Penpot 2.20 多文件 MCP",
+          "headline": "Figma谈如何让编码智能体\n紧贴你的设计系统",
+          "body": "Figma讲解如何让编码智能体紧扣真实的组件、变量和令牌，避免生成代码走样。",
+          "mini_headline": "Figma谈设计系统漂移",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Penpot 2.20 正式发布，对所有使用 AI 智能体的人来说都是一次重要更新。Penpot MCP 服务器现在可以从仪表盘使用，并能同时跨多个文件工作，只需点击几下即可通过 OAuth 完成连接。"
-              },
-              {
-                "t": "p",
-                "x": "这是 Penpot MCP 服务器迄今最大的一步。AI 智能体不再局限于你打开的那一个文件。同时处理多个文件：将设计系统、产品文件和组件库连接在一起，让智能体在它们之间切换。从仪表盘工作：智能体可以查找、创建、复制和整理你的项目与文件，并始终遵循你自己的权限。点击几下即可连接：MCP 客户端现在通过 OAuth 连接，你只需在 Penpot 中批准访问。智能体还可以通过新的反馈渠道，直接向 Penpot 团队发送反馈。"
+                "x": "生成的代码看起来可能没问题，却丢失了让设计系统可维护的那些关联。Figma的AI & 设计系统产品架构师TJ Pitre表示，大多数组件库里都藏着脱离的实例，或本应是令牌、如今却成了hex值的颜色——而一旦有智能体参与，这种漂移会扩散得快得多。"
               },
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-                "cap": "01-mcp-dashboard"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+                "cap": "两个按钮是同一组件的实例，看起来完全相同。在这个示例中，右侧按钮的填充绑定被刻意移除，留下了硬编码的颜色。"
               },
               {
                 "t": "p",
-                "x": "新账户现在默认开启 WebGL 渲染。处理复杂文件时速度更快，导出形状和画板时界面也不再卡住。"
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-                "cap": "02-webgl-render"
+                "x": "智能体就像一位不会提问的新工程师，因此他把上下文分为五层来记录：令牌、组件、组合、产品政策和工程规范。如果没有对组件的明确引用，智能体可能会新建一个按钮，而不是导入已有的那个。"
               },
               {
                 "t": "p",
-                "x": "设计令牌工作流更加顺畅：引用其他令牌的排版令牌现在可以解除关联，颜色令牌标签页会把光标放在搜索框中，新的 get-file-tokens 方法可读取文件的设计令牌，直接接入你的 CI 流水线。大文件保存更快，在服务器短暂故障后会自动重试，若文件确实无法保存，工作区会切换为只读模式。"
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-                "cap": "03-tokens-typo"
+                "x": "他会检查两端：在Figma中检查所有变体和状态的变量绑定，在代码中检查导入和令牌引用。类型、lint规则和测试能发现其中大部分问题；需要判断的部分则写进面向Figma智能体的指南。他的建议是：从一个组件开始，生成一个小示例，再把反复出现的错误变成一项检查。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Penpot 2.20 lleva su servidor\nMCP a varios archivos",
-          "body": "Penpot 2.20 conecta su servidor MCP con OAuth y los agentes trabajan entre archivos de sistema de diseño y producto.",
-          "mini_headline": "Penpot 2.20: MCP multiarchivo",
+          "headline": "Figma: cómo atar a los agentes\nde código al sistema de diseño",
+          "body": "Figma explica cómo ceñir los agentes de código a tus componentes, variables y tokens reales para evitar desvíos.",
+          "mini_headline": "Figma y la deriva del sistema de diseño",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Ya está aquí Penpot 2.20, una versión importante para quien trabaja con agentes de AI. El servidor MCP de Penpot ahora funciona desde el panel y en varios archivos a la vez, y se conecta mediante OAuth en unos pocos clics."
-              },
-              {
-                "t": "p",
-                "x": "Es el mayor paso hasta ahora para el servidor MCP de Penpot. Tu agente de AI ya no está atado al único archivo que tienes abierto. Varios archivos a la vez: mantén conectados tu sistema de diseño, tus archivos de producto y tus bibliotecas, y deja que el agente se mueva entre ellos. Trabajo desde el panel: el agente puede buscar, crear, duplicar y organizar tus proyectos y archivos, siempre con tus propios permisos. Conexión en unos pocos clics: los clientes MCP ahora se conectan con OAuth, así que solo tienes que aprobar el acceso en Penpot. Tu agente también puede enviar comentarios directamente al equipo de Penpot a través de un nuevo canal de feedback."
+                "x": "El código generado puede parecer correcto y, aun así, perder las conexiones que hacen mantenible un sistema de diseño. TJ Pitre, arquitecto de producto para AI & sistemas de diseño en Figma, dice que la mayoría de las bibliotecas esconden una instancia desvinculada o un color que debía ser un token y ahora es un valor hex, y que esa deriva avanza mucho más rápido cuando interviene un agente."
               },
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-                "cap": "01-mcp-dashboard"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+                "cap": "Ambos botones son instancias del mismo componente y se ven idénticos. Para este ejemplo, se eliminó a propósito el enlace de relleno del botón derecho, lo que dejó un color fijo en el código."
               },
               {
                 "t": "p",
-                "x": "Las cuentas nuevas empiezan ahora con el renderizado WebGL activado. Es más rápido en archivos complejos, y exportar formas y tableros ya no congela la interfaz mientras trabaja."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-                "cap": "02-webgl-render"
+                "x": "Un agente es como un ingeniero nuevo que no hace preguntas, así que él documenta el contexto en cinco capas: tokens, componentes, composición, política de producto y convenciones de ingeniería. Sin una referencia clara a tus componentes, un agente puede crear un botón nuevo en lugar de importar el que ya existe."
               },
               {
                 "t": "p",
-                "x": "Flujos de trabajo con tokens de diseño más fluidos: los tokens tipográficos que hacen referencia a otro token ya pueden desvincularse, la pestaña de tokens de color coloca el cursor en el campo de búsqueda y un nuevo método get-file-tokens lee los tokens de diseño de un archivo, listos para alimentar tu pipeline de CI. Guardar archivos grandes es más rápido, se reintenta automáticamente tras un breve fallo del servidor y el espacio de trabajo pasa a modo de solo lectura si un archivo de verdad no se puede guardar."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-                "cap": "03-tokens-typo"
+                "x": "Revisa ambos extremos: los enlaces de variables en cada variante y estado en Figma, y las importaciones y referencias a tokens en el código. Los tipos, las reglas de lint y las pruebas pueden detectar gran parte; las decisiones de criterio van en las directrices para el agente de Figma. Su consejo: empezar con un componente, generar un ejemplo pequeño y convertir un error recurrente en una comprobación."
               }
             ]
           }
@@ -515,181 +973,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Penpot 2.20의\nMCP 서버 여러 파일로",
-          "body": "Penpot 2.20 MCP 서버가 OAuth로 연결돼 여러 파일을 오간다.",
-          "mini_headline": "Penpot 2.20 다중 파일 MCP",
+          "headline": "Figma, 에이전트를\n디자인 시스템에 묶기",
+          "body": "Figma가 코딩 에이전트를 실제 컴포넌트·변수·토큰에 묶는 법을 설명했다.",
+          "mini_headline": "Figma, 디자인 시스템 드리프트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Penpot 2.20이 나왔다. AI 에이전트와 함께 일하는 모든 이에게 큰 업데이트다. Penpot MCP 서버는 이제 대시보드에서, 그리고 여러 파일에 걸쳐 동시에 작동하며, 몇 번의 클릭으로 OAuth를 통해 연결된다."
-              },
-              {
-                "t": "p",
-                "x": "Penpot MCP 서버로서는 지금까지 가장 큰 진전이다. AI 에이전트는 더 이상 열어 둔 파일 하나에 묶이지 않는다. 여러 파일 동시 작업: 디자인 시스템, 제품 파일, 라이브러리를 함께 연결해 두고 에이전트가 그 사이를 오가게 할 수 있다. 대시보드에서 작업: 에이전트가 프로젝트와 파일을 찾고, 만들고, 복제하고, 정리할 수 있으며, 언제나 사용자 본인의 권한 안에서 움직인다. 몇 번의 클릭으로 연결: 이제 MCP 클라이언트는 OAuth로 연결되므로 Penpot에서 접근을 승인하기만 하면 된다. 에이전트는 새 피드백 채널을 통해 Penpot 팀에 직접 피드백을 보낼 수도 있다."
+                "x": "생성된 코드는 겉보기에 맞아 보여도 디자인 시스템을 유지 가능하게 하는 연결을 잃을 수 있다. Figma의 AI & 디자인 시스템 제품 아키텍트 TJ Pitre는 대부분의 라이브러리에 분리된 인스턴스나, 토큰이어야 했지만 지금은 hex 값이 된 색상이 숨어 있다고 말한다. 에이전트가 개입하면 이런 드리프트는 훨씬 빠르게 퍼진다."
               },
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-                "cap": "01-mcp-dashboard"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+                "cap": "두 버튼은 같은 컴포넌트의 인스턴스이고 똑같아 보인다. 이 예시에서는 오른쪽 버튼의 채우기 바인딩을 일부러 제거해 하드코딩된 색상이 남았다."
               },
               {
                 "t": "p",
-                "x": "새 계정은 이제 WebGL 렌더링이 켜진 상태로 시작한다. 복잡한 파일에서 더 빠르고, 도형과 보드를 내보내는 동안에도 인터페이스가 멈추지 않는다."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-                "cap": "02-webgl-render"
+                "x": "에이전트는 질문하지 않는 신입 엔지니어와 같다. 그래서 그는 맥락을 토큰, 컴포넌트, 구성, 제품 정책, 엔지니어링 컨벤션의 다섯 층으로 문서화한다. 컴포넌트에 대한 명확한 참조가 없으면 에이전트는 이미 있는 버튼을 가져오는 대신 새 버튼을 만들 수 있다."
               },
               {
                 "t": "p",
-                "x": "디자인 토큰 워크플로도 한층 매끄러워졌다. 다른 토큰을 참조하는 타이포그래피 토큰을 이제 분리할 수 있고, 색상 토큰 탭은 커서를 검색 필드에 놓으며, 새 get-file-tokens 메서드는 파일의 디자인 토큰을 읽어 CI 파이프라인에 바로 넘길 수 있다. 대용량 파일 저장은 더 빨라졌고, 서버가 잠시 멈추면 자동으로 다시 시도하며, 파일을 끝내 저장할 수 없으면 작업 공간을 읽기 전용 모드로 바꾼다."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-                "cap": "03-tokens-typo"
+                "x": "그는 양쪽 끝을 모두 확인한다. Figma에서는 모든 배리언트와 상태에 걸친 변수 바인딩을, 코드에서는 import와 토큰 참조를 본다. 타입, 린트 규칙, 테스트로 상당 부분을 잡을 수 있고, 판단이 필요한 부분은 Figma 에이전트용 가이드라인에 담는다. 그의 조언은 컴포넌트 하나로 시작해 작은 예시를 생성하고, 반복되는 실수를 검사 항목으로 바꾸라는 것이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Penpot 2.20の\nMCPが複数ファイル対応",
-          "body": "Penpot 2.20はOAuthでMCPを接続し、エージェントが複数ファイルを扱う。",
-          "mini_headline": "Penpot 2.20 複数ファイルMCP",
+          "headline": "Figma流、エージェントを\nデザインシステムにつなぐ",
+          "body": "Figmaがエージェントのコードを実際のコンポーネントや変数、トークンに保つ方法を示した。",
+          "mini_headline": "Figma、デザインシステムのドリフト",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Penpot 2.20が登場した。AIエージェントを使うすべての人にとって大きなアップデートだ。Penpot MCPサーバーはダッシュボードから、しかも複数のファイルにまたがって同時に動作するようになり、数クリックでOAuth経由で接続できる。"
-              },
-              {
-                "t": "p",
-                "x": "これはPenpot MCPサーバーにとってこれまでで最大の前進だ。AIエージェントは、開いている一つのファイルに縛られなくなった。複数ファイルを同時に:デザインシステム、プロダクトファイル、ライブラリをまとめて接続し、エージェントにその間を行き来させられる。ダッシュボードから作業:エージェントはプロジェクトやファイルを検索、作成、複製、整理でき、常にユーザー自身の権限の範囲で動く。数クリックで接続:MCPクライアントはOAuthで接続するようになったため、Penpotでアクセスを承認するだけでよい。エージェントは新しいフィードバックチャネルを通じて、Penpotチームに直接フィードバックを送ることもできる。"
+                "x": "生成されたコードは正しく見えても、デザインシステムの保守性を支えるつながりを失っていることがある。FigmaでAI & デザインシステムのプロダクトアーキテクトを務めるTJ Pitreによれば、多くのライブラリには、切り離されたインスタンスや、本来トークンであるべきなのにhex値になった色が潜んでいる。そしてエージェントが関わると、そのドリフトははるかに速く広がるという。"
               },
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-                "cap": "01-mcp-dashboard"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+                "cap": "どちらのボタンも同じコンポーネントのインスタンスで、見た目は同一だ。この例では右側の塗りのバインディングを意図的に外し、ハードコードされた色を残している。"
               },
               {
                 "t": "p",
-                "x": "新規アカウントでは、WebGLレンダリングが最初から有効になった。複雑なファイルでも高速で、シェイプやボードの書き出し中にインターフェースが固まることもなくなった。"
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-                "cap": "02-webgl-render"
+                "x": "エージェントは質問をしない新人エンジニアのようなものだ。そこで彼は、トークン、コンポーネント、構成、プロダクトポリシー、エンジニアリング規約という五つの層でコンテキストを文書化している。コンポーネントへの明確な参照がなければ、エージェントは既存のボタンをインポートせずに新しいボタンを作ってしまうかもしれない。"
               },
               {
                 "t": "p",
-                "x": "デザイントークンのワークフローも滑らかになった。別のトークンを参照するタイポグラフィトークンを切り離せるようになり、カラートークンのタブでは検索フィールドにカーソルが置かれ、新しいget-file-tokensメソッドはファイルのデザイントークンを読み取ってCIパイプラインにそのまま渡せる。大きなファイルの保存は速くなり、サーバーが一時的に不調なときは自動で再試行し、どうしても保存できない場合はワークスペースを読み取り専用モードに切り替える。"
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-                "cap": "03-tokens-typo"
+                "x": "彼は両端を確認する。Figmaではすべてのバリアントと状態にわたる変数のバインディングを、コードではインポートとトークン参照を見る。型、lintルール、テストで多くは検出でき、判断が必要な事柄はFigmaのエージェント向けガイドラインに書く。彼の助言は、まず一つのコンポーネントから始め、小さな例を生成し、繰り返し起きるミスをチェックに変えることだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Penpot 2.20\nMCP服务器跨文件工作",
-          "body": "Penpot 2.20通过OAuth连接MCP服务器，让智能体跨设计系统与产品文件工作。",
-          "mini_headline": "Penpot 2.20 多文件 MCP",
+          "headline": "Figma谈如何让编码智能体\n紧贴你的设计系统",
+          "body": "Figma讲解如何让编码智能体紧扣真实的组件、变量和令牌，避免生成代码走样。",
+          "mini_headline": "Figma谈设计系统漂移",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Penpot 2.20 正式发布，对所有使用 AI 智能体的人来说都是一次重要更新。Penpot MCP 服务器现在可以从仪表盘使用，并能同时跨多个文件工作，只需点击几下即可通过 OAuth 完成连接。"
-              },
-              {
-                "t": "p",
-                "x": "这是 Penpot MCP 服务器迄今最大的一步。AI 智能体不再局限于你打开的那一个文件。同时处理多个文件：将设计系统、产品文件和组件库连接在一起，让智能体在它们之间切换。从仪表盘工作：智能体可以查找、创建、复制和整理你的项目与文件，并始终遵循你自己的权限。点击几下即可连接：MCP 客户端现在通过 OAuth 连接，你只需在 Penpot 中批准访问。智能体还可以通过新的反馈渠道，直接向 Penpot 团队发送反馈。"
+                "x": "生成的代码看起来可能没问题，却丢失了让设计系统可维护的那些关联。Figma的AI & 设计系统产品架构师TJ Pitre表示，大多数组件库里都藏着脱离的实例，或本应是令牌、如今却成了hex值的颜色——而一旦有智能体参与，这种漂移会扩散得快得多。"
               },
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-                "cap": "01-mcp-dashboard"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+                "cap": "两个按钮是同一组件的实例，看起来完全相同。在这个示例中，右侧按钮的填充绑定被刻意移除，留下了硬编码的颜色。"
               },
               {
                 "t": "p",
-                "x": "新账户现在默认开启 WebGL 渲染。处理复杂文件时速度更快，导出形状和画板时界面也不再卡住。"
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-                "cap": "02-webgl-render"
+                "x": "智能体就像一位不会提问的新工程师，因此他把上下文分为五层来记录：令牌、组件、组合、产品政策和工程规范。如果没有对组件的明确引用，智能体可能会新建一个按钮，而不是导入已有的那个。"
               },
               {
                 "t": "p",
-                "x": "设计令牌工作流更加顺畅：引用其他令牌的排版令牌现在可以解除关联，颜色令牌标签页会把光标放在搜索框中，新的 get-file-tokens 方法可读取文件的设计令牌，直接接入你的 CI 流水线。大文件保存更快，在服务器短暂故障后会自动重试，若文件确实无法保存，工作区会切换为只读模式。"
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-                "cap": "03-tokens-typo"
+                "x": "他会检查两端：在Figma中检查所有变体和状态的变量绑定，在代码中检查导入和令牌引用。类型、lint规则和测试能发现其中大部分问题；需要判断的部分则写进面向Figma智能体的指南。他的建议是：从一个组件开始，生成一个小示例，再把反复出现的错误变成一项检查。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Penpot 2.20 lleva su servidor\nMCP a varios archivos",
-          "body": "Penpot 2.20 conecta su servidor MCP con OAuth y los agentes trabajan entre archivos de sistema de diseño y producto.",
-          "mini_headline": "Penpot 2.20: MCP multiarchivo",
+          "headline": "Figma: cómo atar a los agentes\nde código al sistema de diseño",
+          "body": "Figma explica cómo ceñir los agentes de código a tus componentes, variables y tokens reales para evitar desvíos.",
+          "mini_headline": "Figma y la deriva del sistema de diseño",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Ya está aquí Penpot 2.20, una versión importante para quien trabaja con agentes de AI. El servidor MCP de Penpot ahora funciona desde el panel y en varios archivos a la vez, y se conecta mediante OAuth en unos pocos clics."
-              },
-              {
-                "t": "p",
-                "x": "Es el mayor paso hasta ahora para el servidor MCP de Penpot. Tu agente de AI ya no está atado al único archivo que tienes abierto. Varios archivos a la vez: mantén conectados tu sistema de diseño, tus archivos de producto y tus bibliotecas, y deja que el agente se mueva entre ellos. Trabajo desde el panel: el agente puede buscar, crear, duplicar y organizar tus proyectos y archivos, siempre con tus propios permisos. Conexión en unos pocos clics: los clientes MCP ahora se conectan con OAuth, así que solo tienes que aprobar el acceso en Penpot. Tu agente también puede enviar comentarios directamente al equipo de Penpot a través de un nuevo canal de feedback."
+                "x": "El código generado puede parecer correcto y, aun así, perder las conexiones que hacen mantenible un sistema de diseño. TJ Pitre, arquitecto de producto para AI & sistemas de diseño en Figma, dice que la mayoría de las bibliotecas esconden una instancia desvinculada o un color que debía ser un token y ahora es un valor hex, y que esa deriva avanza mucho más rápido cuando interviene un agente."
               },
               {
                 "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/a/a59886614db929f938cee9d2c78b4343bea5741e_2_690x249.jpeg",
-                "cap": "01-mcp-dashboard"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+                "cap": "Ambos botones son instancias del mismo componente y se ven idénticos. Para este ejemplo, se eliminó a propósito el enlace de relleno del botón derecho, lo que dejó un color fijo en el código."
               },
               {
                 "t": "p",
-                "x": "Las cuentas nuevas empiezan ahora con el renderizado WebGL activado. Es más rápido en archivos complejos, y exportar formas y tableros ya no congela la interfaz mientras trabaja."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/2/26273adb572c5712e59bbaa7716bf2ce299feb83_2_690x382.jpeg",
-                "cap": "02-webgl-render"
+                "x": "Un agente es como un ingeniero nuevo que no hace preguntas, así que él documenta el contexto en cinco capas: tokens, componentes, composición, política de producto y convenciones de ingeniería. Sin una referencia clara a tus componentes, un agente puede crear un botón nuevo en lugar de importar el que ya existe."
               },
               {
                 "t": "p",
-                "x": "Flujos de trabajo con tokens de diseño más fluidos: los tokens tipográficos que hacen referencia a otro token ya pueden desvincularse, la pestaña de tokens de color coloca el cursor en el campo de búsqueda y un nuevo método get-file-tokens lee los tokens de diseño de un archivo, listos para alimentar tu pipeline de CI. Guardar archivos grandes es más rápido, se reintenta automáticamente tras un breve fallo del servidor y el espacio de trabajo pasa a modo de solo lectura si un archivo de verdad no se puede guardar."
-              },
-              {
-                "t": "img",
-                "src": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/c/c6377ef655fe4aa2af951a6ab6d86aef796d9608_2_690x395.jpeg",
-                "cap": "03-tokens-typo"
+                "x": "Revisa ambos extremos: los enlaces de variables en cada variante y estado en Figma, y las importaciones y referencias a tokens en el código. Los tipos, las reglas de lint y las pruebas pueden detectar gran parte; las decisiones de criterio van en las directrices para el agente de Figma. Su consejo: empezar con un componente, generar un ejemplo pequeño y convertir un error recurrente en una comprobación."
               }
             ]
           }
@@ -697,15 +1099,367 @@
       }
     },
     {
-      "id": "vercel-aisdk-71-steering",
+      "id": "google-gradient-energy-redesign",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Vercel AI SDK\n7.1 실행 중 조정 추가",
-      "body": "AI SDK 7.1이 AI 인터페이스에 실행 중 조정과 오디오 스트리밍을 더했다.",
-      "mini_headline": "AI SDK 7.1 출시",
+      "headline": "Google의 그라데이션\n개편, 핵심은 에너지",
+      "body": "Google Design의 AI-era 시각 언어는 십 년 만의 최대 개편이다.",
+      "mini_headline": "Google의 그라데이션 리디자인",
+      "tool": "Design Tokens",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/",
+      "accent": "#3b6bff",
+      "motif": "swatch",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+          },
+          {
+            "t": "p",
+            "x": "그라데이션을 입힌 새 ‘G’ 아이콘이 처음 나온 건 2025년 5월이다. 새 브랜딩은 그 뒤 Google의 모든 제품으로 조금씩 번졌다. Google Design은 이번 주 “십 년 만의 가장 포괄적인 디자인 개편”의 전모를 공개했다. 목표는 “사람들이 신뢰하는 친숙함을 잃지 않으면서 AI 시대에 맞게 글로벌 아이덴티티를 새롭게 하는 것”이다."
+          },
+          {
+            "t": "p",
+            "x": "전체를 꿰는 은유는 에너지다. Gemini 앱, AI Mode의 로딩 표시, Circle to Search에 보이는 “소프트웨어가 듣고, 추론하고, 도울 준비가 됐음을 알리는 반투명 레이어, 빛나는 색, 반응하는 그라데이션”이 그 예다. 핵심 브랜드 색마다 색조 이동(hue-shifting)으로 고휘도 짝을 붙였다. “빨강은 따뜻한 분홍으로 휘고, 파랑은 전기 같은 시안으로 기운다.”"
+          },
+          {
+            "t": "img",
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+          },
+          {
+            "t": "p",
+            "x": "Google은 모든 앱에 네 가지 색을 다 쓰게 하던 방침을 접었다. 사용자 테스트에서 지배적인 색 하나를 따로 쓰자 사람들이 Google Workspace 앱을 20% 더 빨리 알아봤다. 아이콘 실루엣은 Pixel 하드웨어와 Search 바의 곡선을 닮았다. “Google” 워드마크는 한층 밝아진 시그니처 색에 Google Sans Flex를 쓴다."
+          },
+          {
+            "t": "img",
+            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Google's gradient redesign\nis built around energy",
+          "body": "Google Design's AI-era visual language, led by the gradient G, is its most comprehensive overhaul in a decade.",
+          "mini_headline": "Google's gradient redesign",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "The redesigned gradient ‘G’ icon was introduced in May 2025, and this updated branding has slowly expanded to all Google products. Google Design this week fully detailed its “most comprehensive design overhaul in a decade,” aiming to update its “global identity for the AI era without losing the familiarity people trust.”"
+              },
+              {
+                "t": "p",
+                "x": "The unifying metaphor is energy: “translucent layers, luminous color, and responsive gradients to signal when software is listening, reasoning, and ready to help,” as seen in the Gemini app, AI Mode’s loading indicator and Circle to Search. Core brand colors were paired with high-luminance counterparts through hue-shifting — “Reds curve into warm pinks, and blues bend toward electric cyans.”"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+              },
+              {
+                "t": "p",
+                "x": "Google stopped mandating the four-color treatment for every app; user testing showed an isolated dominant color helped people identify Google Workspace apps 20% faster. Icon silhouettes echo the curves of Pixel hardware and the Search bar, and the “Google” wordmark now uses Google Sans Flex with brightened signature colors."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Google의 그라데이션\n개편, 핵심은 에너지",
+          "body": "Google Design의 AI-era 시각 언어는 십 년 만의 최대 개편이다.",
+          "mini_headline": "Google의 그라데이션 리디자인",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "그라데이션을 입힌 새 ‘G’ 아이콘이 처음 나온 건 2025년 5월이다. 새 브랜딩은 그 뒤 Google의 모든 제품으로 조금씩 번졌다. Google Design은 이번 주 “십 년 만의 가장 포괄적인 디자인 개편”의 전모를 공개했다. 목표는 “사람들이 신뢰하는 친숙함을 잃지 않으면서 AI 시대에 맞게 글로벌 아이덴티티를 새롭게 하는 것”이다."
+              },
+              {
+                "t": "p",
+                "x": "전체를 꿰는 은유는 에너지다. Gemini 앱, AI Mode의 로딩 표시, Circle to Search에 보이는 “소프트웨어가 듣고, 추론하고, 도울 준비가 됐음을 알리는 반투명 레이어, 빛나는 색, 반응하는 그라데이션”이 그 예다. 핵심 브랜드 색마다 색조 이동(hue-shifting)으로 고휘도 짝을 붙였다. “빨강은 따뜻한 분홍으로 휘고, 파랑은 전기 같은 시안으로 기운다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+              },
+              {
+                "t": "p",
+                "x": "Google은 모든 앱에 네 가지 색을 다 쓰게 하던 방침을 접었다. 사용자 테스트에서 지배적인 색 하나를 따로 쓰자 사람들이 Google Workspace 앱을 20% 더 빨리 알아봤다. 아이콘 실루엣은 Pixel 하드웨어와 Search 바의 곡선을 닮았다. “Google” 워드마크는 한층 밝아진 시그니처 색에 Google Sans Flex를 쓴다."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Googleのグラデーション\n刷新、軸はエネルギー",
+          "body": "Google DesignのAI-eraの視覚言語は、この十年で最も包括的な刷新だ。",
+          "mini_headline": "Googleのグラデーション刷新",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "刷新されたグラデーションの‘G’アイコンは2025年5月に登場し、この新しいブランディングは徐々にGoogleの全製品へ広がってきた。Google Designは今週、「この十年で最も包括的なデザイン刷新」の詳細を明らかにした。狙いは「人々が信頼する親しみやすさを失わずに、AI時代に向けてグローバルなアイデンティティを更新すること」だ。"
+              },
+              {
+                "t": "p",
+                "x": "全体をまとめる比喩はエネルギーだ。Geminiアプリ、AI Modeの読み込み表示、Circle to Searchに見られるように、「ソフトウェアが聞いている、推論している、手助けの準備ができていることを示す、半透明のレイヤー、発光する色、反応するグラデーション」を用いる。中核のブランドカラーは色相シフト(hue-shifting)によって高輝度の色と組み合わされた。「赤は温かなピンクへと曲がり、青はエレクトリックなシアンへと傾く」。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+              },
+              {
+                "t": "p",
+                "x": "Googleはすべてのアプリに四色の処理を義務づけるのをやめた。ユーザーテストでは、支配的な一色を際立たせることで、人々がGoogle Workspaceのアプリを20%速く識別できたためだ。アイコンのシルエットはPixelのハードウェアやSearchバーの曲線を反映し、「Google」のワードマークは明るくしたシグネチャーカラーとともにGoogle Sans Flexを使う。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google渐变新设计\n以“能量”为核心",
+          "body": "Google Design以渐变G为首的AI-era视觉语言，是其十年来最全面的改版。",
+          "mini_headline": "Google渐变设计改版",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "重新设计的渐变‘G’图标于2025年5月推出，这套新品牌形象已逐步扩展到Google的所有产品。Google Design本周全面介绍了其“十年来最全面的设计改版”，目标是“在不失去人们所信任的熟悉感的前提下，为AI时代更新其全球形象”。"
+              },
+              {
+                "t": "p",
+                "x": "统一的隐喻是能量：“用半透明图层、明亮的色彩和响应式渐变来提示软件何时在聆听、推理并准备好提供帮助”，这在Gemini应用、AI Mode的加载指示器和Circle to Search中都能看到。核心品牌色通过色相偏移（hue-shifting）与高亮度的对应色搭配——“红色弯向温暖的粉色，蓝色转向电光青色。”"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+              },
+              {
+                "t": "p",
+                "x": "Google不再要求每个应用都使用四色处理；用户测试显示，单独突出一种主导色能让人们识别Google Workspace应用的速度快20%。图标轮廓呼应了Pixel硬件和Search栏的曲线，“Google”文字标识现在使用Google Sans Flex，并搭配更明亮的标志性色彩。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El degradado de Google gira\nen torno a la energía",
+          "body": "El lenguaje visual de Google Design para la AI-era, con la G en degradado, es su mayor renovación en una década.",
+          "mini_headline": "El rediseño en degradado de Google",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "El icono ‘G’ en degradado rediseñado se presentó en mayo de 2025, y esta nueva identidad se ha ido extendiendo poco a poco a todos los productos de Google. Esta semana, Google Design detalló por completo su “renovación de diseño más completa en una década”, con el objetivo de actualizar su “identidad global para la era de la AI sin perder la familiaridad en la que confía la gente”."
+              },
+              {
+                "t": "p",
+                "x": "La metáfora unificadora es la energía: “capas translúcidas, color luminoso y degradados que responden para indicar cuándo el software está escuchando, razonando y listo para ayudar”, como se ve en la app Gemini, el indicador de carga de AI Mode y Circle to Search. Los colores principales de la marca se emparejaron con equivalentes de alta luminancia mediante desplazamiento de tono (hue-shifting): “Los rojos se curvan hacia rosas cálidos y los azules se inclinan hacia cianes eléctricos”."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+              },
+              {
+                "t": "p",
+                "x": "Google dejó de exigir el tratamiento de cuatro colores en todas las apps; las pruebas con usuarios mostraron que un color dominante aislado ayudaba a identificar las apps de Google Workspace un 20% más rápido. Las siluetas de los iconos evocan las curvas del hardware Pixel y de la barra de Search, y el logotipo “Google” usa ahora Google Sans Flex con colores distintivos más brillantes."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Google의 그라데이션\n개편, 핵심은 에너지",
+          "body": "Google Design의 AI-era 시각 언어는 십 년 만의 최대 개편이다.",
+          "mini_headline": "Google의 그라데이션 리디자인",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "새로 디자인된 그라데이션 ‘G’ 아이콘은 2025년 5월 처음 공개됐고, 이 새 브랜딩은 이후 Google의 모든 제품으로 서서히 퍼졌다. Google Design은 이번 주 “십 년 만의 가장 포괄적인 디자인 개편”의 전모를 공개했다. 목표는 “사람들이 신뢰하는 친숙함을 잃지 않으면서 AI 시대에 맞게 글로벌 아이덴티티를 새롭게 하는 것”이다."
+              },
+              {
+                "t": "p",
+                "x": "전체를 묶는 은유는 에너지다. Gemini 앱, AI Mode의 로딩 표시, Circle to Search에서 볼 수 있듯 “소프트웨어가 듣고, 추론하고, 도울 준비가 됐음을 알리는 반투명 레이어, 빛나는 색, 반응하는 그라데이션”을 쓴다. 핵심 브랜드 색은 색조 이동(hue-shifting)으로 고휘도 짝과 묶였다. “빨강은 따뜻한 분홍으로 휘고, 파랑은 전기 같은 시안으로 기운다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+              },
+              {
+                "t": "p",
+                "x": "Google은 모든 앱에 네 가지 색 처리를 요구하던 방침을 접었다. 사용자 테스트에서 지배적인 색 하나를 따로 쓰면 사람들이 Google Workspace 앱을 20% 더 빨리 알아봤기 때문이다. 아이콘 실루엣은 Pixel 하드웨어와 Search 바의 곡선을 닮았고, “Google” 워드마크는 이제 더 밝아진 시그니처 색과 함께 Google Sans Flex를 쓴다."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Googleのグラデーション\n刷新、軸はエネルギー",
+          "body": "Google DesignのAI-eraの視覚言語は、この十年で最も包括的な刷新だ。",
+          "mini_headline": "Googleのグラデーション刷新",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "刷新されたグラデーションの‘G’アイコンは2025年5月に登場し、この新しいブランディングは徐々にGoogleの全製品へ広がってきた。Google Designは今週、「この十年で最も包括的なデザイン刷新」の詳細を明らかにした。狙いは「人々が信頼する親しみやすさを失わずに、AI時代に向けてグローバルなアイデンティティを更新すること」だ。"
+              },
+              {
+                "t": "p",
+                "x": "全体をまとめる比喩はエネルギーだ。Geminiアプリ、AI Modeの読み込み表示、Circle to Searchに見られるように、「ソフトウェアが聞いている、推論している、手助けの準備ができていることを示す、半透明のレイヤー、発光する色、反応するグラデーション」を用いる。中核のブランドカラーは色相シフト(hue-shifting)によって高輝度の色と組み合わされた。「赤は温かなピンクへと曲がり、青はエレクトリックなシアンへと傾く」。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+              },
+              {
+                "t": "p",
+                "x": "Googleはすべてのアプリに四色の処理を義務づけるのをやめた。ユーザーテストでは、支配的な一色を際立たせることで、人々がGoogle Workspaceのアプリを20%速く識別できたためだ。アイコンのシルエットはPixelのハードウェアやSearchバーの曲線を反映し、「Google」のワードマークは明るくしたシグネチャーカラーとともにGoogle Sans Flexを使う。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google渐变新设计\n以“能量”为核心",
+          "body": "Google Design以渐变G为首的AI-era视觉语言，是其十年来最全面的改版。",
+          "mini_headline": "Google渐变设计改版",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "重新设计的渐变‘G’图标于2025年5月推出，这套新品牌形象已逐步扩展到Google的所有产品。Google Design本周全面介绍了其“十年来最全面的设计改版”，目标是“在不失去人们所信任的熟悉感的前提下，为AI时代更新其全球形象”。"
+              },
+              {
+                "t": "p",
+                "x": "统一的隐喻是能量：“用半透明图层、明亮的色彩和响应式渐变来提示软件何时在聆听、推理并准备好提供帮助”，这在Gemini应用、AI Mode的加载指示器和Circle to Search中都能看到。核心品牌色通过色相偏移（hue-shifting）与高亮度的对应色搭配——“红色弯向温暖的粉色，蓝色转向电光青色。”"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+              },
+              {
+                "t": "p",
+                "x": "Google不再要求每个应用都使用四色处理；用户测试显示，单独突出一种主导色能让人们识别Google Workspace应用的速度快20%。图标轮廓呼应了Pixel硬件和Search栏的曲线，“Google”文字标识现在使用Google Sans Flex，并搭配更明亮的标志性色彩。"
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El degradado de Google gira\nen torno a la energía",
+          "body": "El lenguaje visual de Google Design para la AI-era, con la G en degradado, es su mayor renovación en una década.",
+          "mini_headline": "El rediseño en degradado de Google",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+              },
+              {
+                "t": "p",
+                "x": "El icono ‘G’ en degradado rediseñado se presentó en mayo de 2025, y esta nueva identidad se ha ido extendiendo poco a poco a todos los productos de Google. Esta semana, Google Design detalló por completo su “renovación de diseño más completa en una década”, con el objetivo de actualizar su “identidad global para la era de la AI sin perder la familiaridad en la que confía la gente”."
+              },
+              {
+                "t": "p",
+                "x": "La metáfora unificadora es la energía: “capas translúcidas, color luminoso y degradados que responden para indicar cuándo el software está escuchando, razonando y listo para ayudar”, como se ve en la app Gemini, el indicador de carga de AI Mode y Circle to Search. Los colores principales de la marca se emparejaron con equivalentes de alta luminancia mediante desplazamiento de tono (hue-shifting): “Los rojos se curvan hacia rosas cálidos y los azules se inclinan hacia cianes eléctricos”."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+              },
+              {
+                "t": "p",
+                "x": "Google dejó de exigir el tratamiento de cuatro colores en todas las apps; las pruebas con usuarios mostraron que un color dominante aislado ayudaba a identificar las apps de Google Workspace un 20% más rápido. Las siluetas de los iconos evocan las curvas del hardware Pixel y de la barra de Search, y el logotipo “Google” usa ahora Google Sans Flex con colores distintivos más brillantes."
+              },
+              {
+                "t": "img",
+                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "figma-multiplayer-agent-security",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Figma, 멀티플레이어\n파일 속 에이전트 보안",
+      "body": "Figma가 공유 파일에서 에이전트 코드를 샌드박스에 가두는 방식을 설명했다.",
+      "mini_headline": "Figma의 에이전트 샌드박싱",
       "tool": "Figma",
-      "source": "Vercel",
-      "url": "https://vercel.com/blog/ai-sdk-7-1",
+      "source": "Figma Blog",
+      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -713,853 +1467,209 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
           },
           {
             "t": "p",
-            "x": "AI SDK 7.1을 오늘 내놓는다. AI SDK 7이 엔드투엔드 프로덕션 에이전트와 프레임워크를 만드는 기본 요소를 줬다면, 7.1은 이들이 대규모로 돌리는 장기 실행 작업과 루프를 다룰 제어 기능을 더한다. 진행 중인 턴의 방향을 바꾸고, 대규모 도구 세트로 넓히고, 스트림 도중 난 오류를 복구하고, 다중 프로세스 워크플로를 한 번의 실행으로 추적하는 기능이 들어갔다."
+            "x": "믿을 수 없는 코드를 샌드박스에 가두는 건 익숙한 일이다. 하지만 공유 파일 안에서 사용자 대신 움직일 권한까지 쥐여 주는 건 다른 문제다. Figma는 Figma Make와 Figma 에이전트에 들어간 에이전트를 두 가지 위협으로부터 어떻게 격리하고 묶어 두는지 설명했다. 하나는 사용자의 의도를 벗어나 움직이는 잘못 정렬된 에이전트, 다른 하나는 공유 파일 콘텐츠로 다른 편집자의 자격 증명을 노리는 악의적 협업자다."
           },
           {
             "t": "p",
-            "x": "주요 내용은 9개 범주로 나뉜다. 새 하네스 어댑터 다섯 개(Cline, Cursor, fx, GitHub Copilot, Grok Build)와 Codex용 턴 중간 조정, experimental_decide로 하는 타입 지정 결정, 백그라운드 텍스트·이미지 생성을 쓰는 배치 처리, 실행 중인 에이전트 수정과 후속 지시 대기열로 하는 조정, 음성 스트리밍·전사·번역과 연속 실시간 세션, useChat용 WebSocket 전송, 코드 모드와 도구 검색, 시작·상태 함수와 프레임 이미지·참조 입력을 갖춘 비동기 비디오 생성, 에이전트·스트리밍 제어, 끝으로 WorkflowAgent.generate()와 내구성 실행마다 OpenTelemetry 트레이스 하나를 남기는 내구성 에이전트다."
+            "x": "프롬프트마다 범위를 좁게 잡은 FigJWT가 하나씩 붙는다. AgentControl이 발급하는 서명 토큰이다. 토큰의 프로필이 LLM, MCP, 백엔드 접근 같은 기능을 제한하고, 파일 범위가 에이전트를 지금 열린 파일에 묶어 둔다."
           },
-          {
-            "t": "p",
-            "x": "AI SDK는 출시 주기도 고정한다. 마이너 릴리스는 매달, 메이저 릴리스는 해마다 한 번 나온다. AI SDK 5 지원은 2026년 말에, AI SDK 6 지원은 2027년 6월 1일에 끝난다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Vercel AI SDK 7.1 adds\nmid-run steering",
-          "body": "AI SDK 7.1 adds mid-run steering, streaming audio, async video and agent tracing for teams building AI interfaces.",
-          "mini_headline": "AI SDK 7.1 ships",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
-              },
-              {
-                "t": "p",
-                "x": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process workflows as a single run."
-              },
-              {
-                "t": "p",
-                "x": "Highlights across 9 categories: five new harness adapters (Cline, Cursor, fx, GitHub Copilot, and Grok Build) and mid-turn steering for Codex; typed decisions with experimental_decide; batch processing with background text and image generation; steering with corrections and queued follow-ups for running agents; streaming speech, transcription, and translation, continuous realtime sessions, and a WebSocket transport for useChat; code mode and tool search; async video generation with start and status functions, frame images, and reference inputs; agent and streaming controls; and durable agents with WorkflowAgent.generate() and one OpenTelemetry trace per durable run."
-              },
-              {
-                "t": "p",
-                "x": "AI SDK also moves to a fixed release cadence: monthly minor releases and one major release per year. AI SDK 5 support ends at the end of 2026. AI SDK 6 support ends on June 1, 2027."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Vercel AI SDK\n7.1 실행 중 조정 추가",
-          "body": "AI SDK 7.1이 AI 인터페이스에 실행 중 조정과 오디오 스트리밍을 더했다.",
-          "mini_headline": "AI SDK 7.1 출시",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
-              },
-              {
-                "t": "p",
-                "x": "AI SDK 7.1을 오늘 내놓는다. AI SDK 7이 엔드투엔드 프로덕션 에이전트와 프레임워크를 만드는 기본 요소를 줬다면, 7.1은 이들이 대규모로 돌리는 장기 실행 작업과 루프를 다룰 제어 기능을 더한다. 진행 중인 턴의 방향을 바꾸고, 대규모 도구 세트로 넓히고, 스트림 도중 난 오류를 복구하고, 다중 프로세스 워크플로를 한 번의 실행으로 추적하는 기능이 들어갔다."
-              },
-              {
-                "t": "p",
-                "x": "주요 내용은 9개 범주로 나뉜다. 새 하네스 어댑터 다섯 개(Cline, Cursor, fx, GitHub Copilot, Grok Build)와 Codex용 턴 중간 조정, experimental_decide로 하는 타입 지정 결정, 백그라운드 텍스트·이미지 생성을 쓰는 배치 처리, 실행 중인 에이전트 수정과 후속 지시 대기열로 하는 조정, 음성 스트리밍·전사·번역과 연속 실시간 세션, useChat용 WebSocket 전송, 코드 모드와 도구 검색, 시작·상태 함수와 프레임 이미지·참조 입력을 갖춘 비동기 비디오 생성, 에이전트·스트리밍 제어, 끝으로 WorkflowAgent.generate()와 내구성 실행마다 OpenTelemetry 트레이스 하나를 남기는 내구성 에이전트다."
-              },
-              {
-                "t": "p",
-                "x": "AI SDK는 출시 주기도 고정한다. 마이너 릴리스는 매달, 메이저 릴리스는 해마다 한 번 나온다. AI SDK 5 지원은 2026년 말에, AI SDK 6 지원은 2027년 6월 1일에 끝난다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Vercel AI SDK\n7.1が実行中の制御を追加",
-          "body": "AI SDK 7.1はAIインターフェース向けに実行中の制御や非同期動画を加えた。",
-          "mini_headline": "AI SDK 7.1リリース",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
-              },
-              {
-                "t": "p",
-                "x": "本日、AI SDK 7.1のリリースを発表する。AI SDK 7はエンドツーエンドの本番用エージェントやフレームワークを構築するための基本要素を提供した。7.1は、それらが大規模に実行する長時間タスクやループを管理するのに必要な制御を加える。進行中のターンの舵取り、大規模なツールセットへのスケール、ストリーム途中のエラーからの復旧、マルチプロセスのワークフローを単一の実行としてトレースする機能が含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "9カテゴリーにわたる主な内容は次のとおりだ。五つの新しいハーネスアダプター(Cline、Cursor、fx、GitHub Copilot、Grok Build)とCodex向けのターン途中の舵取り、experimental_decideによる型付きの判断、バックグラウンドでのテキスト・画像生成によるバッチ処理、実行中のエージェントへの修正やキューに入れたフォローアップによる舵取り、音声のストリーミング・文字起こし・翻訳と継続的なリアルタイムセッション、useChat向けのWebSocketトランスポート、コードモードとツール検索、開始・ステータス関数やフレーム画像、参照入力を備えた非同期動画生成、エージェントとストリーミングの制御、そしてWorkflowAgent.generate()と、耐久実行ごとに一つのOpenTelemetryトレースを備えた耐久エージェントである。"
-              },
-              {
-                "t": "p",
-                "x": "AI SDKは固定のリリースサイクルにも移行する。マイナーリリースは毎月、メジャーリリースは年に一度だ。AI SDK 5のサポートは2026年末に、AI SDK 6のサポートは2027年6月1日に終了する。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Vercel AI SDK\n7.1新增运行中引导",
-          "body": "AI SDK 7.1为构建AI界面的团队新增运行中引导、流式音频、异步视频和智能体追踪。",
-          "mini_headline": "AI SDK 7.1 发布",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
-              },
-              {
-                "t": "p",
-                "x": "今天我们宣布发布 AI SDK 7.1。AI SDK 7 为构建端到端生产级智能体和框架提供了基础组件，7.1 则加入了管理它们大规模运行的长时任务与循环所需的控制能力，包括引导进行中的轮次、扩展到大型工具集、从流式传输中途的错误中恢复，以及将多进程工作流作为单次运行进行追踪。"
-              },
-              {
-                "t": "p",
-                "x": "9 个类别的亮点：五个新的 harness 适配器（Cline、Cursor、fx、GitHub Copilot 和 Grok Build）以及面向 Codex 的轮次中途引导；通过 experimental_decide 实现类型化决策；借助后台文本与图像生成进行批处理；通过修正和排队的后续指令引导运行中的智能体；流式语音、转写和翻译，连续实时会话，以及面向 useChat 的 WebSocket 传输；代码模式与工具搜索；支持启动与状态函数、帧图像和参考输入的异步视频生成；智能体与流式控制；以及基于 WorkflowAgent.generate() 的持久化智能体，每次持久化运行对应一个 OpenTelemetry 追踪。"
-              },
-              {
-                "t": "p",
-                "x": "AI SDK 还将采用固定的发布节奏：每月发布次要版本，每年发布一次主要版本。AI SDK 5 的支持将于 2026 年底结束，AI SDK 6 的支持将于 2027 年 6 月 1 日结束。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Vercel AI SDK 7.1 incorpora\ncontrol a mitad de ejecución",
-          "body": "AI SDK 7.1 suma control en plena ejecución, video asíncrono y trazas de agentes para interfaces de AI.",
-          "mini_headline": "Llega AI SDK 7.1",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
-              },
-              {
-                "t": "p",
-                "x": "Hoy anunciamos el lanzamiento de AI SDK 7.1. AI SDK 7 ofreció las primitivas para crear agentes y frameworks de producción de extremo a extremo, y 7.1 añade los controles necesarios para gestionar las tareas de larga duración y los bucles que ejecutan a escala. Eso incluye dirigir turnos en curso, escalar a grandes conjuntos de herramientas, recuperarse de errores a mitad del stream y trazar flujos de trabajo multiproceso como una sola ejecución."
-              },
-              {
-                "t": "p",
-                "x": "Novedades en 9 categorías: cinco nuevos adaptadores de harness (Cline, Cursor, fx, GitHub Copilot y Grok Build) y dirección a mitad de turno para Codex; decisiones tipadas con experimental_decide; procesamiento por lotes con generación de texto e imágenes en segundo plano; dirección de agentes en ejecución mediante correcciones e instrucciones de seguimiento en cola; voz, transcripción y traducción en streaming, sesiones continuas en tiempo real y un transporte WebSocket para useChat; modo de código y búsqueda de herramientas; generación asíncrona de video con funciones de inicio y estado, imágenes de fotogramas y entradas de referencia; controles de agentes y de streaming; y agentes duraderos con WorkflowAgent.generate() y una traza de OpenTelemetry por cada ejecución duradera."
-              },
-              {
-                "t": "p",
-                "x": "AI SDK también pasa a un calendario de lanzamientos fijo: versiones menores cada mes y una versión mayor al año. El soporte de AI SDK 5 termina a finales de 2026. El soporte de AI SDK 6 termina el 1 de junio de 2027."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Vercel AI SDK\n7.1 실행 중 조정 추가",
-          "body": "AI SDK 7.1은 AI 인터페이스용 실행 중 조정·오디오 스트리밍을 더했다.",
-          "mini_headline": "AI SDK 7.1 출시",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
-              },
-              {
-                "t": "p",
-                "x": "오늘 AI SDK 7.1 출시를 발표한다. AI SDK 7은 엔드투엔드 프로덕션 에이전트와 프레임워크를 만드는 기본 요소를 제공했고, 7.1은 이들이 대규모로 돌리는 장기 실행 작업과 루프를 관리하는 데 필요한 제어 기능을 더한다. 진행 중인 턴의 방향 조정, 대규모 도구 세트로의 확장, 스트림 도중 발생한 오류 복구, 다중 프로세스 워크플로를 하나의 실행으로 추적하는 기능이 여기에 포함된다."
-              },
-              {
-                "t": "p",
-                "x": "9개 범주에 걸친 주요 내용은 다음과 같다. 새 하네스 어댑터 다섯 개(Cline, Cursor, fx, GitHub Copilot, Grok Build)와 Codex용 턴 중간 조정, experimental_decide를 이용한 타입 지정 결정, 백그라운드 텍스트·이미지 생성을 활용한 배치 처리, 실행 중인 에이전트에 대한 수정과 대기열 후속 지시를 통한 조정, 음성 스트리밍·전사·번역과 연속 실시간 세션, useChat용 WebSocket 전송, 코드 모드와 도구 검색, 시작·상태 함수와 프레임 이미지, 참조 입력을 갖춘 비동기 비디오 생성, 에이전트 및 스트리밍 제어, 그리고 WorkflowAgent.generate()와 내구성 실행마다 하나의 OpenTelemetry 트레이스를 제공하는 내구성 에이전트다."
-              },
-              {
-                "t": "p",
-                "x": "AI SDK는 고정된 출시 주기로도 전환한다. 마이너 릴리스는 매달, 메이저 릴리스는 매년 한 번 나온다. AI SDK 5 지원은 2026년 말에 끝나고, AI SDK 6 지원은 2027년 6월 1일에 끝난다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Vercel AI SDK\n7.1が実行中の制御を追加",
-          "body": "AI SDK 7.1はAIインターフェース向けに実行中の制御や非同期動画を加えた。",
-          "mini_headline": "AI SDK 7.1リリース",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
-              },
-              {
-                "t": "p",
-                "x": "本日、AI SDK 7.1のリリースを発表する。AI SDK 7はエンドツーエンドの本番用エージェントやフレームワークを構築するための基本要素を提供した。7.1は、それらが大規模に実行する長時間タスクやループを管理するのに必要な制御を加える。進行中のターンの舵取り、大規模なツールセットへのスケール、ストリーム途中のエラーからの復旧、マルチプロセスのワークフローを単一の実行としてトレースする機能が含まれる。"
-              },
-              {
-                "t": "p",
-                "x": "9カテゴリーにわたる主な内容は次のとおりだ。五つの新しいハーネスアダプター(Cline、Cursor、fx、GitHub Copilot、Grok Build)とCodex向けのターン途中の舵取り、experimental_decideによる型付きの判断、バックグラウンドでのテキスト・画像生成によるバッチ処理、実行中のエージェントへの修正やキューに入れたフォローアップによる舵取り、音声のストリーミング・文字起こし・翻訳と継続的なリアルタイムセッション、useChat向けのWebSocketトランスポート、コードモードとツール検索、開始・ステータス関数やフレーム画像、参照入力を備えた非同期動画生成、エージェントとストリーミングの制御、そしてWorkflowAgent.generate()と、耐久実行ごとに一つのOpenTelemetryトレースを備えた耐久エージェントである。"
-              },
-              {
-                "t": "p",
-                "x": "AI SDKは固定のリリースサイクルにも移行する。マイナーリリースは毎月、メジャーリリースは年に一度だ。AI SDK 5のサポートは2026年末に、AI SDK 6のサポートは2027年6月1日に終了する。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Vercel AI SDK\n7.1新增运行中引导",
-          "body": "AI SDK 7.1为构建AI界面的团队新增运行中引导、流式音频、异步视频和智能体追踪。",
-          "mini_headline": "AI SDK 7.1 发布",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
-              },
-              {
-                "t": "p",
-                "x": "今天我们宣布发布 AI SDK 7.1。AI SDK 7 为构建端到端生产级智能体和框架提供了基础组件，7.1 则加入了管理它们大规模运行的长时任务与循环所需的控制能力，包括引导进行中的轮次、扩展到大型工具集、从流式传输中途的错误中恢复，以及将多进程工作流作为单次运行进行追踪。"
-              },
-              {
-                "t": "p",
-                "x": "9 个类别的亮点：五个新的 harness 适配器（Cline、Cursor、fx、GitHub Copilot 和 Grok Build）以及面向 Codex 的轮次中途引导；通过 experimental_decide 实现类型化决策；借助后台文本与图像生成进行批处理；通过修正和排队的后续指令引导运行中的智能体；流式语音、转写和翻译，连续实时会话，以及面向 useChat 的 WebSocket 传输；代码模式与工具搜索；支持启动与状态函数、帧图像和参考输入的异步视频生成；智能体与流式控制；以及基于 WorkflowAgent.generate() 的持久化智能体，每次持久化运行对应一个 OpenTelemetry 追踪。"
-              },
-              {
-                "t": "p",
-                "x": "AI SDK 还将采用固定的发布节奏：每月发布次要版本，每年发布一次主要版本。AI SDK 5 的支持将于 2026 年底结束，AI SDK 6 的支持将于 2027 年 6 月 1 日结束。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Vercel AI SDK 7.1 incorpora\ncontrol a mitad de ejecución",
-          "body": "AI SDK 7.1 suma control en plena ejecución, video asíncrono y trazas de agentes para interfaces de AI.",
-          "mini_headline": "Llega AI SDK 7.1",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
-              },
-              {
-                "t": "p",
-                "x": "Hoy anunciamos el lanzamiento de AI SDK 7.1. AI SDK 7 ofreció las primitivas para crear agentes y frameworks de producción de extremo a extremo, y 7.1 añade los controles necesarios para gestionar las tareas de larga duración y los bucles que ejecutan a escala. Eso incluye dirigir turnos en curso, escalar a grandes conjuntos de herramientas, recuperarse de errores a mitad del stream y trazar flujos de trabajo multiproceso como una sola ejecución."
-              },
-              {
-                "t": "p",
-                "x": "Novedades en 9 categorías: cinco nuevos adaptadores de harness (Cline, Cursor, fx, GitHub Copilot y Grok Build) y dirección a mitad de turno para Codex; decisiones tipadas con experimental_decide; procesamiento por lotes con generación de texto e imágenes en segundo plano; dirección de agentes en ejecución mediante correcciones e instrucciones de seguimiento en cola; voz, transcripción y traducción en streaming, sesiones continuas en tiempo real y un transporte WebSocket para useChat; modo de código y búsqueda de herramientas; generación asíncrona de video con funciones de inicio y estado, imágenes de fotogramas y entradas de referencia; controles de agentes y de streaming; y agentes duraderos con WorkflowAgent.generate() y una traza de OpenTelemetry por cada ejecución duradera."
-              },
-              {
-                "t": "p",
-                "x": "AI SDK también pasa a un calendario de lanzamientos fijo: versiones menores cada mes y una versión mayor al año. El soporte de AI SDK 5 termina a finales de 2026. El soporte de AI SDK 6 termina el 1 de junio de 2027."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "automattic-miles-wordpress",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "WordPress용 AI를\nAutomattic이 인수",
-      "body": "Automattic이 WordPress AI 디자인 툴 Miles를 인수했다.",
-      "mini_headline": "Automattic, Miles 인수",
-      "tool": "Figma",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "accent": "#3b6bff",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
           {
             "t": "img",
-            "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-            "cap": "Image Credits: Bryce Durbin / TechCrunch"
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+            "cap": "프롬프트마다 범위를 좁게 잡은 FigJWT가 붙는다"
           },
           {
             "t": "p",
-            "x": "WordPress.com 모회사 Automattic이 목요일, WordPress용 AI 디자인 에이전트 툴 Miles를 인수했다고 밝혔다."
+            "x": "샌드박스는 기본적으로 허용 목록에 오른 호스트에만 요청 본문을 보낸다. 나머지 요청은 GET, HEAD, OPTIONS만 허용되고 URLs 길이도 10 KB로 묶인다. AI 게이트웨이 FigJWTs는 두 시간이 지나면 만료된다. 공유 파일용 샌드박스는 사용자마다 따로 주어지기 때문에, 한 편집자의 에이전트는 그 편집자 본인의 OAuth 연결만 쓸 수 있다."
           },
-          {
-            "t": "p",
-            "x": "Miles를 만든 사람은 Andy Peatling이다. 그가 세운 스타트업 BuddyPress도 2008년 Automattic에 인수됐다. Peatling은 이후 17년 넘게 Automattic에서 여러 역할을 맡다가 2025년 회사를 나와 Miles를 만들었다."
-          },
-          {
-            "t": "p",
-            "x": "툴은 텍스트 프롬프트나 기존 웹사이트, 문서에서 출발해 웹사이트 제작용 디자인 브리프와 방향을 잡아 준다. 에이전트가 테마와 톤, 이미지, 레이아웃을 여러 갈래로 제안하면 사용자는 최종 디자인이 나올 때까지 계속 다듬는다. 완성본은 블록 WordPress 테마로 내보내 편집을 이어 간다."
-          },
-          {
-            "t": "p",
-            "x": "Automattic CEO Matt Mullenweg는 블로그 글에서 Peatling이 Miles 개발을 이어 가며 다른 제품에도 힘을 보탠다고 전했다."
-          },
-          {
-            "t": "p",
-            "x": "Automattic은 AI 에이전트 활동이 늘면서 달라지는 웹에 맞춰 AI 제품 개발에 공을 들이고 있다. 이달 초에는 어떤 AI 에이전트로 만들었든 vibe-coded 앱과 웹사이트를 배포할 수 있는 인프라 툴 Spacefast를 내놨다."
-          },
-          {
-            "t": "p",
-            "x": "인수는 Automattic이 혼란스러운 시기에 이뤄졌다. 지난 몇 달 동안 임원이 잇따라 떠났고 이사회 내홍이 불거졌으며 전사 감원도 여러 차례 있었다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Automattic buys Miles, an AI\nsite designer for WordPress",
-          "body": "Automattic acquired Miles, an AI design agent for WordPress sites built by BuddyPress creator Andy Peatling.",
-          "mini_headline": "Automattic buys Miles",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-                "cap": "Image Credits: Bryce Durbin / TechCrunch"
-              },
-              {
-                "t": "p",
-                "x": "WordPress.com parent Automattic said on Thursday that it has acquired Miles, an AI design agent tool for WordPress."
-              },
-              {
-                "t": "p",
-                "x": "Miles is built by Andy Peatling, whose startup BuddyPress was also acquired by Automattic back in 2008. Peatling worked in various roles at the larger company for over 17 years after the acquisition and left in 2025 to create Miles."
-              },
-              {
-                "t": "p",
-                "x": "The tool can use text prompts, an existing website, or a document as a starting point to create a design brief and direction to build a website. The agent can suggest different themes, tones, imagery, and layout, and users can keep iterating till they get to the final design. Users can then export the final design as a block WordPress theme and continue editing it."
-              },
-              {
-                "t": "p",
-                "x": "In a blog post, Automattic CEO Matt Mullenweg said that Peatling will keep building Miles alongside contributing to other products."
-              },
-              {
-                "t": "p",
-                "x": "Automattic has been focusing on building AI products as the web changes thanks to the growing activity of AI agents. Earlier this month, it released an infrastructure tool called Spacefast to deploy vibe-coded apps and websites built with any AI agent."
-              },
-              {
-                "t": "p",
-                "x": "The acquisition comes during a tumultuous time for Automattic, which has seen executive departures, boardroom drama, and multiple layoffs across the company over the past few months."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Automattic compra Miles,\ndiseñador AI para WordPress",
-          "body": "Automattic adquirió Miles, un agente AI de diseño para sitios WordPress de Andy Peatling, creador de BuddyPress.",
-          "mini_headline": "Automattic compra Miles",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-                "cap": "Image Credits: Bryce Durbin / TechCrunch"
-              },
-              {
-                "t": "p",
-                "x": "Automattic, empresa matriz de WordPress.com, anunció el jueves que adquirió Miles, una herramienta de agente de diseño con AI para WordPress."
-              },
-              {
-                "t": "p",
-                "x": "Miles es obra de Andy Peatling, cuya startup BuddyPress también fue adquirida por Automattic en 2008. Peatling ocupó varios puestos en la compañía durante más de 17 años tras la adquisición y se marchó en 2025 para crear Miles."
-              },
-              {
-                "t": "p",
-                "x": "La herramienta puede partir de instrucciones de texto, un sitio web existente o un documento para crear un brief de diseño y una dirección para construir un sitio web. El agente puede sugerir distintos temas, tonos, imágenes y maquetaciones, y los usuarios pueden seguir iterando hasta llegar al diseño final. Después pueden exportar ese diseño como un tema de bloques de WordPress y seguir editándolo."
-              },
-              {
-                "t": "p",
-                "x": "En una entrada de blog, el CEO de Automattic, Matt Mullenweg, dijo que Peatling seguirá desarrollando Miles mientras contribuye a otros productos."
-              },
-              {
-                "t": "p",
-                "x": "Automattic se ha centrado en crear productos de AI a medida que la web cambia por la creciente actividad de los agentes de AI. A principios de este mes lanzó Spacefast, una herramienta de infraestructura para desplegar apps y sitios web vibe-coded creados con cualquier agente de AI."
-              },
-              {
-                "t": "p",
-                "x": "La adquisición llega en un momento turbulento para Automattic, que en los últimos meses ha vivido salidas de directivos, tensiones en el consejo y varias rondas de despidos en toda la empresa."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "WordPress용 AI를\nAutomattic이 인수",
-          "body": "Automattic이 WordPress AI 디자인 툴 Miles를 인수했다.",
-          "mini_headline": "Automattic, Miles 인수",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-                "cap": "Image Credits: Bryce Durbin / TechCrunch"
-              },
-              {
-                "t": "p",
-                "x": "WordPress.com 모회사 Automattic이 목요일, WordPress용 AI 디자인 에이전트 툴 Miles를 인수했다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "Miles를 만든 사람은 Andy Peatling이다. 그가 세운 스타트업 BuddyPress도 2008년 Automattic에 인수됐다. Peatling은 이후 17년 넘게 Automattic에서 여러 역할을 맡다가 2025년 회사를 나와 Miles를 만들었다."
-              },
-              {
-                "t": "p",
-                "x": "툴은 텍스트 프롬프트나 기존 웹사이트, 문서에서 출발해 웹사이트 제작용 디자인 브리프와 방향을 잡아 준다. 에이전트가 테마와 톤, 이미지, 레이아웃을 여러 갈래로 제안하면 사용자는 최종 디자인이 나올 때까지 계속 다듬는다. 완성본은 블록 WordPress 테마로 내보내 편집을 이어 간다."
-              },
-              {
-                "t": "p",
-                "x": "Automattic CEO Matt Mullenweg는 블로그 글에서 Peatling이 Miles 개발을 이어 가며 다른 제품에도 힘을 보탠다고 전했다."
-              },
-              {
-                "t": "p",
-                "x": "Automattic은 AI 에이전트 활동이 늘면서 달라지는 웹에 맞춰 AI 제품 개발에 공을 들이고 있다. 이달 초에는 어떤 AI 에이전트로 만들었든 vibe-coded 앱과 웹사이트를 배포할 수 있는 인프라 툴 Spacefast를 내놨다."
-              },
-              {
-                "t": "p",
-                "x": "인수는 Automattic이 혼란스러운 시기에 이뤄졌다. 지난 몇 달 동안 임원이 잇따라 떠났고 이사회 내홍이 불거졌으며 전사 감원도 여러 차례 있었다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Automatticが\nWordPress用AI買収",
-          "body": "AutomatticがWordPress用AIデザインエージェントのMilesを買収した。",
-          "mini_headline": "AutomatticがMilesを買収",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-                "cap": "Image Credits: Bryce Durbin / TechCrunch"
-              },
-              {
-                "t": "p",
-                "x": "WordPress.comの親会社Automatticは木曜日、WordPress向けのAIデザインエージェントツールMilesを買収したと発表した。"
-              },
-              {
-                "t": "p",
-                "x": "Milesを開発したのはAndy Peatlingである。彼が立ち上げたスタートアップBuddyPressも2008年にAutomatticに買収されている。Peatlingは買収後17年以上にわたりAutomatticでさまざまな役割を担い、2025年に退社してMilesを立ち上げた。"
-              },
-              {
-                "t": "p",
-                "x": "このツールはテキストプロンプト、既存のウェブサイト、あるいは文書を出発点に、ウェブサイト構築のためのデザインブリーフと方向性を作成する。エージェントはテーマ、トーン、画像、レイアウトをさまざまに提案し、ユーザーは最終デザインに至るまで改良を重ねられる。完成したデザインはブロック型のWordPressテーマとして書き出し、さらに編集を続けられる。"
-              },
-              {
-                "t": "p",
-                "x": "Automattic CEOのMatt Mullenwegはブログ投稿で、Peatlingは他の製品にも貢献しながらMilesの開発を続けると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "AutomatticはAIエージェントの活動拡大でウェブが変わるなか、AI製品の開発に注力している。今月初めには、任意のAIエージェントで作ったvibe-codedのアプリやウェブサイトをデプロイできるインフラツールSpacefastを公開した。"
-              },
-              {
-                "t": "p",
-                "x": "今回の買収は、Automatticにとって混乱の時期に行われた。同社はここ数カ月、幹部の離脱や取締役会をめぐる騒動、全社的な複数回のレイオフに見舞われている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Automattic收购\nWordPress AI工具",
-          "body": "Automattic收购了WordPress网站AI设计代理Miles。",
-          "mini_headline": "Automattic收购Miles",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-                "cap": "Image Credits: Bryce Durbin / TechCrunch"
-              },
-              {
-                "t": "p",
-                "x": "WordPress.com母公司Automattic周四表示，已收购面向WordPress的AI设计代理工具Miles。"
-              },
-              {
-                "t": "p",
-                "x": "Miles由Andy Peatling打造，他创办的初创公司BuddyPress早在2008年也被Automattic收购。收购之后，Peatling在Automattic担任多个职务超过17年，并于2025年离职创办Miles。"
-              },
-              {
-                "t": "p",
-                "x": "该工具可以文本提示、现有网站或文档为起点，生成建站所需的设计简报和方向。代理可以推荐不同的主题、风格、图像和布局，用户可不断迭代直至得到最终设计，随后可将最终设计导出为区块WordPress主题并继续编辑。"
-              },
-              {
-                "t": "p",
-                "x": "Automattic CEO Matt Mullenweg在一篇博客文章中表示，Peatling将在参与其他产品的同时继续开发Miles。"
-              },
-              {
-                "t": "p",
-                "x": "随着AI代理日益活跃、网络随之改变，Automattic一直专注于打造AI产品。本月早些时候，公司发布了基础设施工具Spacefast，用于部署由任意AI代理构建的vibe-coded应用和网站。"
-              },
-              {
-                "t": "p",
-                "x": "此次收购正值Automattic的动荡时期，过去几个月里，公司经历了高管离职、董事会风波以及多轮全公司范围的裁员。"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "es": {
-          "headline": "Automattic compra Miles,\ndiseñador AI para WordPress",
-          "body": "Automattic adquirió Miles, un agente AI de diseño para sitios WordPress de Andy Peatling, creador de BuddyPress.",
-          "mini_headline": "Automattic compra Miles",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-                "cap": "Image Credits: Bryce Durbin / TechCrunch"
-              },
-              {
-                "t": "p",
-                "x": "Automattic, empresa matriz de WordPress.com, anunció el jueves que adquirió Miles, una herramienta de agente de diseño con AI para WordPress."
-              },
-              {
-                "t": "p",
-                "x": "Miles es obra de Andy Peatling, cuya startup BuddyPress también fue adquirida por Automattic en 2008. Peatling ocupó varios puestos en la compañía durante más de 17 años tras la adquisición y se marchó en 2025 para crear Miles."
-              },
-              {
-                "t": "p",
-                "x": "La herramienta puede partir de instrucciones de texto, un sitio web existente o un documento para crear un brief de diseño y una dirección para construir un sitio web. El agente puede sugerir distintos temas, tonos, imágenes y maquetaciones, y los usuarios pueden seguir iterando hasta llegar al diseño final. Después pueden exportar ese diseño como un tema de bloques de WordPress y seguir editándolo."
-              },
-              {
-                "t": "p",
-                "x": "En una entrada de blog, el CEO de Automattic, Matt Mullenweg, dijo que Peatling seguirá desarrollando Miles mientras contribuye a otros productos."
-              },
-              {
-                "t": "p",
-                "x": "Automattic se ha centrado en crear productos de AI a medida que la web cambia por la creciente actividad de los agentes de AI. A principios de este mes lanzó Spacefast, una herramienta de infraestructura para desplegar apps y sitios web vibe-coded creados con cualquier agente de AI."
-              },
-              {
-                "t": "p",
-                "x": "La adquisición llega en un momento turbulento para Automattic, que en los últimos meses ha vivido salidas de directivos, tensiones en el consejo y varias rondas de despidos en toda la empresa."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "WordPress용 AI를\nAutomattic이 인수",
-          "body": "Automattic이 WordPress AI 디자인 툴 Miles를 인수했다.",
-          "mini_headline": "Automattic, Miles 인수",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-                "cap": "Image Credits: Bryce Durbin / TechCrunch"
-              },
-              {
-                "t": "p",
-                "x": "WordPress.com의 모회사 Automattic은 목요일 WordPress용 AI 디자인 에이전트 툴 Miles를 인수했다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "Miles는 Andy Peatling이 만들었다. 그가 세운 스타트업 BuddyPress 역시 2008년 Automattic에 인수됐다. Peatling은 인수 이후 17년 넘게 Automattic에서 여러 역할을 맡았고, 2025년 회사를 떠나 Miles를 만들었다."
-              },
-              {
-                "t": "p",
-                "x": "이 툴은 텍스트 프롬프트나 기존 웹사이트, 문서를 출발점 삼아 웹사이트 제작을 위한 디자인 브리프와 방향을 만든다. 에이전트는 테마와 톤, 이미지, 레이아웃을 다양하게 제안하고, 사용자는 최종 디자인에 이를 때까지 계속 다듬을 수 있다. 완성된 디자인은 블록 WordPress 테마로 내보내 이어서 편집할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Automattic CEO Matt Mullenweg는 블로그 글에서 Peatling이 다른 제품에도 기여하면서 Miles 개발을 이어 간다고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Automattic은 AI 에이전트 활동이 늘며 웹이 바뀌는 흐름에 맞춰 AI 제품 개발에 힘을 쏟고 있다. 이달 초에는 어떤 AI 에이전트로 만든 vibe-coded 앱과 웹사이트든 배포할 수 있는 인프라 툴 Spacefast를 내놓았다."
-              },
-              {
-                "t": "p",
-                "x": "이번 인수는 Automattic이 혼란을 겪는 시기에 이뤄졌다. 회사는 지난 몇 달 동안 임원 이탈과 이사회 내홍, 전사에 걸친 여러 차례의 감원을 겪었다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Automatticが\nWordPress用AI買収",
-          "body": "AutomatticがWordPress用AIデザインエージェントのMilesを買収した。",
-          "mini_headline": "AutomatticがMilesを買収",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-                "cap": "Image Credits: Bryce Durbin / TechCrunch"
-              },
-              {
-                "t": "p",
-                "x": "WordPress.comの親会社Automatticは木曜日、WordPress向けのAIデザインエージェントツールMilesを買収したと発表した。"
-              },
-              {
-                "t": "p",
-                "x": "Milesを開発したのはAndy Peatlingである。彼が立ち上げたスタートアップBuddyPressも2008年にAutomatticに買収されている。Peatlingは買収後17年以上にわたりAutomatticでさまざまな役割を担い、2025年に退社してMilesを立ち上げた。"
-              },
-              {
-                "t": "p",
-                "x": "このツールはテキストプロンプト、既存のウェブサイト、あるいは文書を出発点に、ウェブサイト構築のためのデザインブリーフと方向性を作成する。エージェントはテーマ、トーン、画像、レイアウトをさまざまに提案し、ユーザーは最終デザインに至るまで改良を重ねられる。完成したデザインはブロック型のWordPressテーマとして書き出し、さらに編集を続けられる。"
-              },
-              {
-                "t": "p",
-                "x": "Automattic CEOのMatt Mullenwegはブログ投稿で、Peatlingは他の製品にも貢献しながらMilesの開発を続けると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "AutomatticはAIエージェントの活動拡大でウェブが変わるなか、AI製品の開発に注力している。今月初めには、任意のAIエージェントで作ったvibe-codedのアプリやウェブサイトをデプロイできるインフラツールSpacefastを公開した。"
-              },
-              {
-                "t": "p",
-                "x": "今回の買収は、Automatticにとって混乱の時期に行われた。同社はここ数カ月、幹部の離脱や取締役会をめぐる騒動、全社的な複数回のレイオフに見舞われている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Automattic收购\nWordPress AI工具",
-          "body": "Automattic收购了WordPress网站AI设计代理Miles。",
-          "mini_headline": "Automattic收购Miles",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-                "cap": "Image Credits: Bryce Durbin / TechCrunch"
-              },
-              {
-                "t": "p",
-                "x": "WordPress.com母公司Automattic周四表示，已收购面向WordPress的AI设计代理工具Miles。"
-              },
-              {
-                "t": "p",
-                "x": "Miles由Andy Peatling打造，他创办的初创公司BuddyPress早在2008年也被Automattic收购。收购之后，Peatling在Automattic担任多个职务超过17年，并于2025年离职创办Miles。"
-              },
-              {
-                "t": "p",
-                "x": "该工具可以文本提示、现有网站或文档为起点，生成建站所需的设计简报和方向。代理可以推荐不同的主题、风格、图像和布局，用户可不断迭代直至得到最终设计，随后可将最终设计导出为区块WordPress主题并继续编辑。"
-              },
-              {
-                "t": "p",
-                "x": "Automattic CEO Matt Mullenweg在一篇博客文章中表示，Peatling将在参与其他产品的同时继续开发Miles。"
-              },
-              {
-                "t": "p",
-                "x": "随着AI代理日益活跃、网络随之改变，Automattic一直专注于打造AI产品。本月早些时候，公司发布了基础设施工具Spacefast，用于部署由任意AI代理构建的vibe-coded应用和网站。"
-              },
-              {
-                "t": "p",
-                "x": "此次收购正值Automattic的动荡时期，过去几个月里，公司经历了高管离职、董事会风波以及多轮全公司范围的裁员。"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "mistral-crashtral-physics",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Mistral 충돌 해석\nCrashtral로 수초에",
-      "body": "Mistral의 Crashtral은 정면 충돌 차량 변형을 수 초에 예측한다.",
-      "mini_headline": "Mistral의 Crashtral",
-      "tool": "Text-to-CAD",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
           {
             "t": "img",
-            "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-            "cap": "GPT-Image-2 prompted by THE DECODER"
-          },
-          {
-            "t": "p",
-            "x": "Mistral AI가 첫 물리 파운데이션 모델 “Mistral Crash Dynamics”, 일명 Crashtral을 공개했다. 회사 설명으로는 정면 충돌 때 차량이 어떻게 변형되는지를 단 몇 초 만에 계산한다. 정밀 시뮬레이션은 대형 컴퓨팅 클러스터에서도 한 번에 몇 시간씩 걸리곤 한다. Crashtral이 이런 방법이나 공식 인증을 대신하지는 않는다. 엔지니어가 개발 초기에 설계안을 더 많이 시험하게 돕는 게 목표다."
-          },
-          {
-            "t": "video",
-            "yt": "mx3PYbXOKj8"
-          },
-          {
-            "t": "p",
-            "x": "Crashtral은 대규모 언어 모델과 같은 트랜스포머 아키텍처를 쓴다. 노드 수백만 개로 된 디지털 차량 메시를 토큰 수천 개로 나누고, 용접부·조인트·마운트에는 전용 토큰을 따로 둔다. 모델은 노드 단위 변형을 밀리미터 수준까지 계산하고 재료 응력을 다섯 밀리초 간격으로 추적한다."
-          },
-          {
-            "t": "p",
-            "x": "Mistral은 학습용으로 차량 설계 여덟 가지에 걸쳐 전체 차량 시뮬레이션을 40,000건 넘게 만들었고, 모델 크기는 29M 개에서 1.5B 개 파라미터까지 시험했다. Stellantis가 자체 기준 데이터로 이 모델을 검증하는 중이다. Mistral은 2027년 1월부터 Hugging Face에 모델 가중치를 공개할 계획이다."
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+            "cap": "공유 파일, 분리된 권한"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Mistral's Crashtral models\ncrash physics in seconds",
-          "body": "Mistral's Crashtral predicts full-vehicle front-impact deformation in seconds instead of hours.",
-          "mini_headline": "Mistral's Crashtral",
+          "headline": "How Figma secures agents\nin multiplayer files",
+          "body": "Figma details how it sandboxes untrusted agent code in shared design files while still letting agents edit the canvas.",
+          "mini_headline": "Figma's agent sandboxing",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-                "cap": "GPT-Image-2 prompted by THE DECODER"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Mistral AI has unveiled \"Mistral Crash Dynamics,\" or Crashtral, its first physics foundation model. The model calculates how a vehicle deforms during a frontal crash in just seconds, the company says. A single detailed simulation often takes several hours on large compute clusters. Crashtral won't replace these methods or official certifications. The goal is to let engineers test more design variants earlier in the process."
-              },
-              {
-                "t": "video",
-                "yt": "mx3PYbXOKj8"
+                "x": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Figma explains how it isolates and limits agents in Figma Make and the Figma agent against two threats: a misaligned agent acting against its user’s intent, and a malicious collaborator using shared file content to reach another editor’s credentials."
               },
               {
                 "t": "p",
-                "x": "Crashtral uses a transformer architecture, the same kind that powers large language models. It breaks down digital vehicle meshes made up of millions of nodes into a few thousand tokens; dedicated tokens represent welds, joints, and mounts. The model calculates node-level deformation down to the millimeter and tracks material stress at five-millisecond intervals."
+                "x": "Each prompt gets a narrowly scoped FigJWT, a signed token minted by AgentControl, whose profile limits capabilities such as LLM, MCP and backend access; file scope restricts the agent to the active file."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "Each prompt gets a narrowly scoped FigJWT"
               },
               {
                 "t": "p",
-                "x": "Mistral generated over 40,000 full-vehicle simulations across eight different vehicle designs for training, testing model sizes from 29 million to 1.5 billion parameters. Stellantis is testing the model against its own reference data. Starting in January 2027, Mistral plans to publish the model weights on Hugging Face."
+                "x": "By default, sandboxes can send a request body only to allowlisted hosts; other requests are limited to GET, HEAD or OPTIONS with URLs capped at 10 KB. AI gateway FigJWTs expire after two hours. Each user gets their own sandbox for a shared file, so an editor’s agent can only ever use that editor’s own OAuth connections."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "Shared file, separate authority"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Mistral 충돌 해석\nCrashtral로 수초에",
-          "body": "Mistral의 Crashtral은 정면 충돌 차량 변형을 수 초에 예측한다.",
-          "mini_headline": "Mistral의 Crashtral",
+          "headline": "Figma, 멀티플레이어\n파일 속 에이전트 보안",
+          "body": "Figma가 공유 파일에서 에이전트 코드를 샌드박스에 가두는 방식을 설명했다.",
+          "mini_headline": "Figma의 에이전트 샌드박싱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-                "cap": "GPT-Image-2 prompted by THE DECODER"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Mistral AI가 첫 물리 파운데이션 모델 “Mistral Crash Dynamics”, 일명 Crashtral을 공개했다. 회사 설명으로는 정면 충돌 때 차량이 어떻게 변형되는지를 단 몇 초 만에 계산한다. 정밀 시뮬레이션은 대형 컴퓨팅 클러스터에서도 한 번에 몇 시간씩 걸리곤 한다. Crashtral이 이런 방법이나 공식 인증을 대신하지는 않는다. 엔지니어가 개발 초기에 설계안을 더 많이 시험하게 돕는 게 목표다."
-              },
-              {
-                "t": "video",
-                "yt": "mx3PYbXOKj8"
+                "x": "믿을 수 없는 코드를 샌드박스에 가두는 건 익숙한 일이다. 하지만 공유 파일 안에서 사용자 대신 움직일 권한까지 쥐여 주는 건 다른 문제다. Figma는 Figma Make와 Figma 에이전트에 들어간 에이전트를 두 가지 위협으로부터 어떻게 격리하고 묶어 두는지 설명했다. 하나는 사용자의 의도를 벗어나 움직이는 잘못 정렬된 에이전트, 다른 하나는 공유 파일 콘텐츠로 다른 편집자의 자격 증명을 노리는 악의적 협업자다."
               },
               {
                 "t": "p",
-                "x": "Crashtral은 대규모 언어 모델과 같은 트랜스포머 아키텍처를 쓴다. 노드 수백만 개로 된 디지털 차량 메시를 토큰 수천 개로 나누고, 용접부·조인트·마운트에는 전용 토큰을 따로 둔다. 모델은 노드 단위 변형을 밀리미터 수준까지 계산하고 재료 응력을 다섯 밀리초 간격으로 추적한다."
+                "x": "프롬프트마다 범위를 좁게 잡은 FigJWT가 하나씩 붙는다. AgentControl이 발급하는 서명 토큰이다. 토큰의 프로필이 LLM, MCP, 백엔드 접근 같은 기능을 제한하고, 파일 범위가 에이전트를 지금 열린 파일에 묶어 둔다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "프롬프트마다 범위를 좁게 잡은 FigJWT가 붙는다"
               },
               {
                 "t": "p",
-                "x": "Mistral은 학습용으로 차량 설계 여덟 가지에 걸쳐 전체 차량 시뮬레이션을 40,000건 넘게 만들었고, 모델 크기는 29M 개에서 1.5B 개 파라미터까지 시험했다. Stellantis가 자체 기준 데이터로 이 모델을 검증하는 중이다. Mistral은 2027년 1월부터 Hugging Face에 모델 가중치를 공개할 계획이다."
+                "x": "샌드박스는 기본적으로 허용 목록에 오른 호스트에만 요청 본문을 보낸다. 나머지 요청은 GET, HEAD, OPTIONS만 허용되고 URLs 길이도 10 KB로 묶인다. AI 게이트웨이 FigJWTs는 두 시간이 지나면 만료된다. 공유 파일용 샌드박스는 사용자마다 따로 주어지기 때문에, 한 편집자의 에이전트는 그 편집자 본인의 OAuth 연결만 쓸 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "공유 파일, 분리된 권한"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mistral、衝突解析を\nCrashtralで数秒に",
-          "body": "MistralのCrashtralは車両の正面衝突変形を数時間ではなく数秒で予測する。",
-          "mini_headline": "MistralのCrashtral",
+          "headline": "Figmaのエージェント\n共同編集ファイルでの防御",
+          "body": "Figmaは共有ファイルで信頼できないエージェントコードを隔離する方法を示した。",
+          "mini_headline": "Figmaのエージェント・サンドボックス",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-                "cap": "GPT-Image-2 prompted by THE DECODER"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics」、通称Crashtralを発表した。同社によると、このモデルは正面衝突時に車両がどう変形するかをわずか数秒で計算する。詳細なシミュレーションは、大規模な計算クラスターでも一回あたり数時間かかることが多い。Crashtralはこうした手法や公式認証を置き換えるものではない。狙いは、エンジニアが開発の早い段階でより多くの設計案を試せるようにすることだ。"
-              },
-              {
-                "t": "video",
-                "yt": "mx3PYbXOKj8"
+                "x": "信頼できないコードをサンドボックス化するのはおなじみの手法だが、共有ファイルの中でユーザーに代わって行動する権限まで与えるとなると話は別だ。Figmaは、Figma MakeとFigmaエージェントのエージェントを二つの脅威に対してどう隔離・制限しているかを説明している。ユーザーの意図に反して動くミスアラインしたエージェントと、共有ファイルのコンテンツを使って別の編集者の認証情報に手を伸ばす悪意ある共同作業者だ。"
               },
               {
                 "t": "p",
-                "x": "Crashtralは、大規模言語モデルを動かすのと同じトランスフォーマーアーキテクチャを採用している。数百万のノードからなるデジタル車両メッシュを数千のトークンに分解し、溶接部、ジョイント、マウントは専用のトークンで表現する。モデルはノード単位の変形をミリ単位まで計算し、五ミリ秒間隔で材料の応力を追跡する。"
+                "x": "各プロンプトには、AgentControlが発行する署名付きトークンで、範囲を狭く絞ったFigJWTが付与される。そのプロファイルがLLM、MCP、バックエンドへのアクセスといった機能を制限し、ファイルスコープがエージェントの対象をアクティブなファイルに限定する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "各プロンプトには範囲を狭く絞ったFigJWTが付与される"
               },
               {
                 "t": "p",
-                "x": "Mistralは学習用に、八種類の車両設計にわたって40,000件を超える車両全体のシミュレーションを生成し、29M から1.5B までのパラメータ数でモデルサイズを検証した。Stellantisは自社の参照データを使ってこのモデルを検証している。Mistralは2027年1月から、Hugging Faceでモデルの重みを公開する予定だ。"
+                "x": "初期設定では、サンドボックスがリクエストボディを送れるのは許可リストにあるホストだけで、それ以外のリクエストはGET、HEAD、OPTIONSに限られ、URLsの長さは10 KBが上限だ。AIゲートウェイのFigJWTsは二時間で失効する。ユーザーごとに共有ファイル用の専用サンドボックスが割り当てられるため、ある編集者のエージェントが使えるのはその編集者自身のOAuth接続だけだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "共有ファイル、分離された権限"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mistral碰撞物理\nCrashtral秒级完成",
-          "body": "Mistral的Crashtral能在数秒而非数小时内预测整车正面碰撞变形。",
-          "mini_headline": "Mistral 的 Crashtral",
+          "headline": "Figma如何保障\n多人协作文件中的智能体",
+          "body": "Figma介绍如何在共享设计文件中沙箱隔离不可信的智能体代码，同时让其编辑画布。",
+          "mini_headline": "Figma的智能体沙箱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-                "cap": "GPT-Image-2 prompted by THE DECODER"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Mistral AI 发布了其首个物理基础模型“Mistral Crash Dynamics”，又称 Crashtral。该公司表示，这一模型只需几秒就能算出车辆在正面碰撞中的变形情况。而一次精细仿真在大型计算集群上往往需要数小时。Crashtral 不会取代这些方法或官方认证，目标是让工程师在流程早期测试更多设计方案。"
-              },
-              {
-                "t": "video",
-                "yt": "mx3PYbXOKj8"
+                "x": "对不可信代码做沙箱隔离并不新鲜，但赋予它在共享文件中代表用户行事的权限却是另一回事。Figma介绍了它如何针对两类威胁，对Figma Make和Figma智能体中的智能体进行隔离和限制：一是违背用户意图行事的未对齐智能体，二是利用共享文件内容获取其他编辑者凭据的恶意协作者。"
               },
               {
                 "t": "p",
-                "x": "Crashtral 采用与大语言模型相同的 transformer 架构。它将由数百万个节点组成的数字车辆网格拆分为几千个 token，并用专门的 token 表示焊点、接头和支座。模型可将节点级变形计算到毫米级，并以五毫秒为间隔追踪材料应力。"
+                "x": "每个提示都会获得一个范围严格限定的FigJWT，这是由AgentControl签发的签名令牌，其配置文件限制LLM、MCP和后端访问等能力；文件范围则把智能体限定在当前活动文件内。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "每个提示都会获得一个范围严格限定的FigJWT"
               },
               {
                 "t": "p",
-                "x": "Mistral 为训练生成了覆盖八种车型设计的超过 40,000 次整车仿真，并测试了从 29M 到 1.5B 参数的不同模型规模。Stellantis 正在用自己的参考数据测试该模型。Mistral 计划从 2027 年 1 月起在 Hugging Face 上公开模型权重。"
+                "x": "默认情况下，沙箱只能向允许列表中的主机发送请求体；其他请求仅限GET、HEAD或OPTIONS，且URLs上限为10 KB。AI网关的FigJWTs在两小时后过期。每位用户在共享文件中都有各自的沙箱，因此某位编辑者的智能体只能使用该编辑者本人的OAuth连接。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "共享文件，权限分离"
               }
             ]
           }
         },
         "es": {
-          "headline": "Crashtral de Mistral modela\nfísica de choques en segundos",
-          "body": "Crashtral de Mistral predice la deformación de un vehículo completo en un impacto frontal en segundos, no en horas.",
-          "mini_headline": "Crashtral de Mistral",
+          "headline": "Así protege Figma a los agentes\nen archivos multijugador",
+          "body": "Figma detalla cómo aísla el código de agentes no confiables en archivos compartidos sin impedirles editar el lienzo.",
+          "mini_headline": "El sandboxing de agentes de Figma",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-                "cap": "GPT-Image-2 prompted by THE DECODER"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Mistral AI presentó «Mistral Crash Dynamics», o Crashtral, su primer modelo fundacional de física. Según la empresa, el modelo calcula en apenas segundos cómo se deforma un vehículo durante un choque frontal. Una sola simulación detallada suele tardar varias horas en grandes clústeres de cómputo. Crashtral no sustituirá esos métodos ni las certificaciones oficiales. El objetivo es que los ingenieros prueben más variantes de diseño en fases más tempranas del proceso."
-              },
-              {
-                "t": "video",
-                "yt": "mx3PYbXOKj8"
+                "x": "Aislar código no confiable en un sandbox es algo conocido, pero darle autoridad para actuar en nombre de un usuario en un archivo compartido no lo es. Figma explica cómo aísla y limita a los agentes en Figma Make y en el agente de Figma frente a dos amenazas: un agente desalineado que actúa contra la intención de su usuario y un colaborador malicioso que usa el contenido del archivo compartido para llegar a las credenciales de otro editor."
               },
               {
                 "t": "p",
-                "x": "Crashtral usa una arquitectura transformer, la misma que impulsa los grandes modelos de lenguaje. Descompone mallas digitales de vehículos formadas por millones de nodos en unos pocos miles de tokens; tokens específicos representan soldaduras, uniones y anclajes. El modelo calcula la deformación de cada nodo con precisión milimétrica y sigue la tensión del material a intervalos de cinco milisegundos."
+                "x": "Cada prompt recibe un FigJWT de alcance limitado, un token firmado emitido por AgentControl, cuyo perfil restringe capacidades como el acceso a LLM, MCP y al backend; el alcance de archivo limita al agente al archivo activo."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "Cada prompt recibe un FigJWT de alcance limitado"
               },
               {
                 "t": "p",
-                "x": "Para el entrenamiento, Mistral generó más de 40,000 simulaciones de vehículos completos a partir de ocho diseños distintos y probó tamaños de modelo de 29 millones a 1.5 mil millones de parámetros. Stellantis está probando el modelo con sus propios datos de referencia. A partir de enero de 2027, Mistral prevé publicar los pesos del modelo en Hugging Face."
+                "x": "Por defecto, los sandboxes solo pueden enviar el cuerpo de una solicitud a hosts de una lista permitida; las demás solicitudes se limitan a GET, HEAD u OPTIONS, con URLs de hasta 10 KB. Los FigJWTs del gateway de AI caducan a las dos horas. Cada usuario tiene su propio sandbox para un archivo compartido, de modo que el agente de un editor solo puede usar las conexiones OAuth de ese mismo editor."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "Archivo compartido, autoridad separada"
               }
             ]
           }
@@ -1567,125 +1677,145 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Mistral 충돌 해석\nCrashtral로 수초에",
-          "body": "Mistral의 Crashtral은 정면 충돌 차량 변형을 수 초에 예측한다.",
-          "mini_headline": "Mistral의 Crashtral",
+          "headline": "Figma, 멀티플레이어\n파일 속 에이전트 보안",
+          "body": "Figma가 공유 파일에서 에이전트 코드를 샌드박스에 가두는 방식을 설명했다.",
+          "mini_headline": "Figma의 에이전트 샌드박싱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-                "cap": "GPT-Image-2 prompted by THE DECODER"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Mistral AI가 첫 물리 파운데이션 모델 “Mistral Crash Dynamics”, 일명 Crashtral을 공개했다. 회사에 따르면 이 모델은 정면 충돌 때 차량이 어떻게 변형되는지를 단 몇 초 만에 계산한다. 정밀한 시뮬레이션 한 번에는 대형 컴퓨팅 클러스터에서 흔히 몇 시간이 걸린다. Crashtral이 이런 방법이나 공식 인증을 대체하지는 않는다. 목표는 엔지니어가 개발 초기에 더 많은 설계안을 시험하도록 돕는 것이다."
-              },
-              {
-                "t": "video",
-                "yt": "mx3PYbXOKj8"
+                "x": "신뢰할 수 없는 코드를 샌드박스에 가두는 일은 익숙하지만, 공유 파일에서 사용자를 대신해 행동할 권한까지 주는 일은 그렇지 않다. Figma는 Figma Make와 Figma 에이전트의 에이전트를 두 가지 위협에 맞서 어떻게 격리하고 제한하는지 설명한다. 하나는 사용자의 의도에 어긋나게 움직이는 잘못 정렬된 에이전트이고, 다른 하나는 공유 파일 콘텐츠를 이용해 다른 편집자의 자격 증명에 닿으려는 악의적 협업자다."
               },
               {
                 "t": "p",
-                "x": "Crashtral은 대규모 언어 모델을 구동하는 것과 같은 트랜스포머 아키텍처를 쓴다. 수백만 개 노드로 이뤄진 디지털 차량 메시를 수천 개 토큰으로 나누고, 용접부·조인트·마운트는 전용 토큰으로 표현한다. 모델은 노드 단위 변형을 밀리미터 수준까지 계산하고, 다섯 밀리초 간격으로 재료 응력을 추적한다."
+                "x": "각 프롬프트는 AgentControl이 발급하는 서명 토큰으로, 범위를 좁게 지정한 FigJWT를 받는다. 이 토큰의 프로필은 LLM, MCP, 백엔드 접근 같은 기능을 제한하고, 파일 범위는 에이전트를 현재 활성 파일로 묶는다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "각 프롬프트는 범위를 좁게 지정한 FigJWT를 받는다"
               },
               {
                 "t": "p",
-                "x": "Mistral은 학습을 위해 여덟 가지 차량 설계에 걸쳐 40,000건이 넘는 전체 차량 시뮬레이션을 생성했고, 29M 개에서 1.5B 개 파라미터까지 모델 크기를 시험했다. Stellantis는 자체 기준 데이터로 이 모델을 검증하고 있다. Mistral은 2027년 1월부터 Hugging Face에 모델 가중치를 공개할 계획이다."
+                "x": "기본적으로 샌드박스는 허용 목록에 있는 호스트에만 요청 본문을 보낼 수 있고, 그 밖의 요청은 GET, HEAD, OPTIONS로 제한되며 URLs 길이는 10 KB까지다. AI 게이트웨이 FigJWTs는 두 시간 뒤 만료된다. 사용자마다 공유 파일용 샌드박스를 따로 받으므로, 한 편집자의 에이전트는 오직 그 편집자 자신의 OAuth 연결만 쓸 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "공유 파일, 분리된 권한"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mistral、衝突解析を\nCrashtralで数秒に",
-          "body": "MistralのCrashtralは車両の正面衝突変形を数時間ではなく数秒で予測する。",
-          "mini_headline": "MistralのCrashtral",
+          "headline": "Figmaのエージェント\n共同編集ファイルでの防御",
+          "body": "Figmaは共有ファイルで信頼できないエージェントコードを隔離する方法を示した。",
+          "mini_headline": "Figmaのエージェント・サンドボックス",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-                "cap": "GPT-Image-2 prompted by THE DECODER"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Mistral AIは、同社初の物理基盤モデル「Mistral Crash Dynamics」、通称Crashtralを発表した。同社によると、このモデルは正面衝突時に車両がどう変形するかをわずか数秒で計算する。詳細なシミュレーションは、大規模な計算クラスターでも一回あたり数時間かかることが多い。Crashtralはこうした手法や公式認証を置き換えるものではない。狙いは、エンジニアが開発の早い段階でより多くの設計案を試せるようにすることだ。"
-              },
-              {
-                "t": "video",
-                "yt": "mx3PYbXOKj8"
+                "x": "信頼できないコードをサンドボックス化するのはおなじみの手法だが、共有ファイルの中でユーザーに代わって行動する権限まで与えるとなると話は別だ。Figmaは、Figma MakeとFigmaエージェントのエージェントを二つの脅威に対してどう隔離・制限しているかを説明している。ユーザーの意図に反して動くミスアラインしたエージェントと、共有ファイルのコンテンツを使って別の編集者の認証情報に手を伸ばす悪意ある共同作業者だ。"
               },
               {
                 "t": "p",
-                "x": "Crashtralは、大規模言語モデルを動かすのと同じトランスフォーマーアーキテクチャを採用している。数百万のノードからなるデジタル車両メッシュを数千のトークンに分解し、溶接部、ジョイント、マウントは専用のトークンで表現する。モデルはノード単位の変形をミリ単位まで計算し、五ミリ秒間隔で材料の応力を追跡する。"
+                "x": "各プロンプトには、AgentControlが発行する署名付きトークンで、範囲を狭く絞ったFigJWTが付与される。そのプロファイルがLLM、MCP、バックエンドへのアクセスといった機能を制限し、ファイルスコープがエージェントの対象をアクティブなファイルに限定する。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "各プロンプトには範囲を狭く絞ったFigJWTが付与される"
               },
               {
                 "t": "p",
-                "x": "Mistralは学習用に、八種類の車両設計にわたって40,000件を超える車両全体のシミュレーションを生成し、29M から1.5B までのパラメータ数でモデルサイズを検証した。Stellantisは自社の参照データを使ってこのモデルを検証している。Mistralは2027年1月から、Hugging Faceでモデルの重みを公開する予定だ。"
+                "x": "初期設定では、サンドボックスがリクエストボディを送れるのは許可リストにあるホストだけで、それ以外のリクエストはGET、HEAD、OPTIONSに限られ、URLsの長さは10 KBが上限だ。AIゲートウェイのFigJWTsは二時間で失効する。ユーザーごとに共有ファイル用の専用サンドボックスが割り当てられるため、ある編集者のエージェントが使えるのはその編集者自身のOAuth接続だけだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "共有ファイル、分離された権限"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mistral碰撞物理\nCrashtral秒级完成",
-          "body": "Mistral的Crashtral能在数秒而非数小时内预测整车正面碰撞变形。",
-          "mini_headline": "Mistral 的 Crashtral",
+          "headline": "Figma如何保障\n多人协作文件中的智能体",
+          "body": "Figma介绍如何在共享设计文件中沙箱隔离不可信的智能体代码，同时让其编辑画布。",
+          "mini_headline": "Figma的智能体沙箱",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-                "cap": "GPT-Image-2 prompted by THE DECODER"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Mistral AI 发布了其首个物理基础模型“Mistral Crash Dynamics”，又称 Crashtral。该公司表示，这一模型只需几秒就能算出车辆在正面碰撞中的变形情况。而一次精细仿真在大型计算集群上往往需要数小时。Crashtral 不会取代这些方法或官方认证，目标是让工程师在流程早期测试更多设计方案。"
-              },
-              {
-                "t": "video",
-                "yt": "mx3PYbXOKj8"
+                "x": "对不可信代码做沙箱隔离并不新鲜，但赋予它在共享文件中代表用户行事的权限却是另一回事。Figma介绍了它如何针对两类威胁，对Figma Make和Figma智能体中的智能体进行隔离和限制：一是违背用户意图行事的未对齐智能体，二是利用共享文件内容获取其他编辑者凭据的恶意协作者。"
               },
               {
                 "t": "p",
-                "x": "Crashtral 采用与大语言模型相同的 transformer 架构。它将由数百万个节点组成的数字车辆网格拆分为几千个 token，并用专门的 token 表示焊点、接头和支座。模型可将节点级变形计算到毫米级，并以五毫秒为间隔追踪材料应力。"
+                "x": "每个提示都会获得一个范围严格限定的FigJWT，这是由AgentControl签发的签名令牌，其配置文件限制LLM、MCP和后端访问等能力；文件范围则把智能体限定在当前活动文件内。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "每个提示都会获得一个范围严格限定的FigJWT"
               },
               {
                 "t": "p",
-                "x": "Mistral 为训练生成了覆盖八种车型设计的超过 40,000 次整车仿真，并测试了从 29M 到 1.5B 参数的不同模型规模。Stellantis 正在用自己的参考数据测试该模型。Mistral 计划从 2027 年 1 月起在 Hugging Face 上公开模型权重。"
+                "x": "默认情况下，沙箱只能向允许列表中的主机发送请求体；其他请求仅限GET、HEAD或OPTIONS，且URLs上限为10 KB。AI网关的FigJWTs在两小时后过期。每位用户在共享文件中都有各自的沙箱，因此某位编辑者的智能体只能使用该编辑者本人的OAuth连接。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "共享文件，权限分离"
               }
             ]
           }
         },
         "es": {
-          "headline": "Crashtral de Mistral modela\nfísica de choques en segundos",
-          "body": "Crashtral de Mistral predice la deformación de un vehículo completo en un impacto frontal en segundos, no en horas.",
-          "mini_headline": "Crashtral de Mistral",
+          "headline": "Así protege Figma a los agentes\nen archivos multijugador",
+          "body": "Figma detalla cómo aísla el código de agentes no confiables en archivos compartidos sin impedirles editar el lienzo.",
+          "mini_headline": "El sandboxing de agentes de Figma",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-                "cap": "GPT-Image-2 prompted by THE DECODER"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "Mistral AI presentó «Mistral Crash Dynamics», o Crashtral, su primer modelo fundacional de física. Según la empresa, el modelo calcula en apenas segundos cómo se deforma un vehículo durante un choque frontal. Una sola simulación detallada suele tardar varias horas en grandes clústeres de cómputo. Crashtral no sustituirá esos métodos ni las certificaciones oficiales. El objetivo es que los ingenieros prueben más variantes de diseño en fases más tempranas del proceso."
-              },
-              {
-                "t": "video",
-                "yt": "mx3PYbXOKj8"
+                "x": "Aislar código no confiable en un sandbox es algo conocido, pero darle autoridad para actuar en nombre de un usuario en un archivo compartido no lo es. Figma explica cómo aísla y limita a los agentes en Figma Make y en el agente de Figma frente a dos amenazas: un agente desalineado que actúa contra la intención de su usuario y un colaborador malicioso que usa el contenido del archivo compartido para llegar a las credenciales de otro editor."
               },
               {
                 "t": "p",
-                "x": "Crashtral usa una arquitectura transformer, la misma que impulsa los grandes modelos de lenguaje. Descompone mallas digitales de vehículos formadas por millones de nodos en unos pocos miles de tokens; tokens específicos representan soldaduras, uniones y anclajes. El modelo calcula la deformación de cada nodo con precisión milimétrica y sigue la tensión del material a intervalos de cinco milisegundos."
+                "x": "Cada prompt recibe un FigJWT de alcance limitado, un token firmado emitido por AgentControl, cuyo perfil restringe capacidades como el acceso a LLM, MCP y al backend; el alcance de archivo limita al agente al archivo activo."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "Cada prompt recibe un FigJWT de alcance limitado"
               },
               {
                 "t": "p",
-                "x": "Para el entrenamiento, Mistral generó más de 40,000 simulaciones de vehículos completos a partir de ocho diseños distintos y probó tamaños de modelo de 29 millones a 1.5 mil millones de parámetros. Stellantis está probando el modelo con sus propios datos de referencia. A partir de enero de 2027, Mistral prevé publicar los pesos del modelo en Hugging Face."
+                "x": "Por defecto, los sandboxes solo pueden enviar el cuerpo de una solicitud a hosts de una lista permitida; las demás solicitudes se limitan a GET, HEAD u OPTIONS, con URLs de hasta 10 KB. Los FigJWTs del gateway de AI caducan a las dos horas. Cada usuario tiene su propio sandbox para un archivo compartido, de modo que el agente de un editor solo puede usar las conexiones OAuth de ese mismo editor."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+                "cap": "Archivo compartido, autoridad separada"
               }
             ]
           }

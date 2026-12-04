@@ -1,34 +1,29 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "games",
   "media": [
     {
-      "id": "google-pillowfort-gamelab",
+      "id": "games-ck3-ai-events-rewrite",
       "type": "video",
-      "src": "pipeline/media/google-pillowfort-gamelab.mp4",
-      "poster": "pipeline/media/google-pillowfort-gamelab.jpg"
+      "src": "pipeline/media/games-ck3-ai-events-rewrite.mp4",
+      "poster": "pipeline/media/games-ck3-ai-events-rewrite.jpg"
     },
     {
-      "id": "overseeker-ai-voice-face",
-      "type": "video",
-      "src": "pipeline/media/overseeker-ai-voice-face.mp4",
-      "poster": "pipeline/media/overseeker-ai-voice-face.jpg"
-    },
-    {
-      "id": "subnautica2-ai-ad-pulled",
+      "id": "openmoss-zeta-gta6-xbox",
       "type": "image",
-      "src": "pipeline/media/subnautica2-ai-ad-pulled.jpg"
+      "src": "pipeline/media/openmoss-zeta-gta6-xbox.png"
     },
     {
-      "id": "lumine2-cyberpunk-agent",
+      "id": "devin-for-gaming-cognition",
       "type": "video",
-      "src": "pipeline/media/lumine2-cyberpunk-agent.mp4",
-      "poster": "pipeline/media/lumine2-cyberpunk-agent.jpg"
+      "src": "pipeline/media/devin-for-gaming-cognition.mp4",
+      "poster": "pipeline/media/devin-for-gaming-cognition.jpg"
     },
     {
-      "id": "horidashi-ai-filter-search",
-      "type": "image",
-      "src": "pipeline/media/horidashi-ai-filter-search.jpg"
+      "id": "amd-neural-rendering-fsr",
+      "type": "video",
+      "src": "pipeline/media/amd-neural-rendering-fsr.mp4",
+      "poster": "pipeline/media/amd-neural-rendering-fsr.jpg"
     }
   ]
 }

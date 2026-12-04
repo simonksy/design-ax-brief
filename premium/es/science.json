@@ -13491,6 +13491,126 @@
           "x": "En un modelo murino de la enfermedad de Parkinson, el modelo ayudó a identificar regiones con expresión génica alterada; los experimentos de laboratorio confirmaron allí niveles más altos de alfa-sinucleína anómala. Por ahora LUNA trabaja con cortes bidimensionales, y el equipo explora la reconstrucción tridimensional."
         }
       ]
+    },
+    "science/stanford-chatgpt-break-loneliness": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
+          "cap": "[Adobe Stock]"
+        },
+        {
+          "t": "p",
+          "x": "Tomarse un descanso de dos semanas de asistentes de AI como ChatGPT hizo que los usuarios habituales se sintieran menos solos e interactuaran en persona con más gente, según un nuevo experimento publicado como preprint en arXiv. Esa reducción de la soledad persistió dos semanas después de que los participantes volvieran a usar la AI."
+        },
+        {
+          "t": "p",
+          "x": "La autora principal, Dora Zhao, del SALT Lab de Diyi Yang en Stanford, trabajó con colegas de Oxford y Carnegie Mellon en este estudio dirigido por Stanford (Stanford-led). Entre mayo y julio de 2026 reclutaron a 625 usuarios de ChatGPT radicados en EE. UU. (U.S.-based); 306 se abstuvieron durante 14 días y 319 del grupo de control durante un día, con una extensión de Chrome que bloqueaba 36 sitios web de AI. El 84.4% señaló la productividad como su uso principal."
+        },
+        {
+          "t": "p",
+          "x": "El grupo de dos semanas registró una mayor disminución de la soledad (unas 0.10 desviaciones estándar), más apoyo social y más contacto en persona (in-person); las horas de trabajo no difirieron de forma significativa. “Los efectos que observamos son relativamente modestos en promedio”, señaló Zhao. En el seguimiento, la diferencia llegó a unas 0.16 desviaciones estándar."
+        },
+        {
+          "t": "p",
+          "x": "Advertencias: el estudio es un preprint sin revisión por pares, el abandono fue desigual y los pagos se financiaron en parte con una OpenAI Mental Health Grant. Los autores proponen diseñar sistemas de AI que apoyen la colaboración humana en lugar de la realización de tareas en solitario."
+        }
+      ]
+    },
+    "science/skoltech-palladium-massspec": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
+          "cap": "Los datos de espectrometría de masas de alta resolución se procesan con un algoritmo de desisotopado basado en grafos y luego una red neuronal identifica los elementos. Crédito: Nature Communications (2026)."
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de Skoltech y del Zelinsky Institute of Organic Chemistry desarrollaron un algoritmo que encuentra automáticamente iones con paladio (palladium-containing) en datos de espectrometría de masas. Los seis isótopos del paladio producen grupos de picos superpuestos difíciles de distinguir. “Identificarlos a mano exige mucha experiencia y esfuerzo humano”, dijo Pavel Gurevich. “Entrenamos una red neuronal para encontrar paladio en espectros de masas de forma automática”."
+        },
+        {
+          "t": "p",
+          "x": "Primero, un algoritmo basado en grafos separa el espectro en iones individuales, incluidos los de carga múltiple; el método de aprendizaje automático anterior del equipo solo manejaba iones de carga única y era lento. En pruebas con espectros simulados, el nuevo algoritmo fue unas ocho veces más rápido (8x) y bastante más preciso. Después, una red neuronal predice qué iones contienen paladio."
+        },
+        {
+          "t": "p",
+          "x": "En espectros experimentales reales, los mejores modelos alcanzaron un ROC AUC de 0.99. El método detectó paladio en concentraciones de apenas 10 nanomoles por litro (10 nM) y siguió las especies con paladio durante una reacción con yoduro de potasio. El estudio se publica en Nature Communications."
+        }
+      ]
+    },
+    "science/uva-gnn-quantum-materials": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+        },
+        {
+          "t": "p",
+          "x": "Simular un material cuántico como un superconductor plantea un dilema: los cálculos microscópicos son costosos, mientras que modelar patrones en sistemas más grandes exige una enorme capacidad de cómputo. El físico de la University of Virginia Gia-Wei Chern usa aprendizaje automático para construir un modelo sustituto, entrenado con cálculos precisos de sistemas más pequeños, para simular otros mucho mayores."
+        },
+        {
+          "t": "p",
+          "x": "“Una simulación a gran escala con cálculos microscópicos exactos podría tardar varios meses, pero con un modelo sustituto entrenado podemos hacer la misma simulación en solo unas horas”, dijo Chern."
+        },
+        {
+          "t": "p",
+          "x": "Junto con el doctorando Yunhao Fan, aplica redes neuronales de grafos (GNNs), que representan la red cristalina como una red de sitios conectados e incorporan de forma natural las simetrías mediante el paso de mensajes. Su estudio, “Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians”, que ocupó la portada de APL Machine Learning, investiga cómo se forman y evolucionan en el tiempo los patrones de carga electrónica."
+        },
+        {
+          "t": "p",
+          "x": "“Hasta ahora hemos trabajado sobre todo con modelos simplificados”, dijo Chern. “El siguiente paso es aplicar estos métodos a materiales reales”."
+        }
+      ]
+    },
+    "science/koc-humor-caption-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
+          "cap": "Crédito: Mike Twohy, The New Yorker, 13 de agosto de 2007."
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de la Koç University, el KUIS AI Center y la Hacettepe University, junto con Bob Mankoff, exeditor de viñetas de New Yorker, desarrollaron Incongruity–Resolution Supervision (IRS), un marco de entrenamiento para la comprensión del humor en AI presentado en EMNLP 2026. Se basa en la teoría de la incongruencia-resolución (Incongruity-resolution): el humor surge cuando se rompe una expectativa y luego se reinterpreta de forma significativa."
+        },
+        {
+          "t": "p",
+          "x": "IRS entrena a los modelos para identificar las incongruencias de una viñeta, resolverlas y alinearse con las preferencias humanas, con aprendizaje por refuerzo que premia las explicaciones basadas en detalles visuales y juegos de palabras."
+        },
+        {
+          "t": "p",
+          "x": "En la tarea del New Yorker Cartoon Caption Contest de predecir cuál de dos leyendas preferían los lectores, el mejor modelo IRS obtuvo un 76.1%, frente al 65.6% de los humanos no expertos y el 55.6% del modelo sin modificar. Los modelos IRS también mejoraron en los benchmarks YesBut y DeepEval sin haber sido entrenados en ellos."
+        },
+        {
+          "t": "p",
+          "x": "Los autores advierten que predecir las preferencias del público no equivale a una comprensión del humor similar a la humana; los modelos pueden malinterpretar lo visual o pasar por alto referencias culturales, y los datos son mayoritariamente en inglés (English-language) y estadounidenses."
+        }
+      ]
+    },
+    "science/steam-enhancer-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/a-new-way-to-explore-t.jpg",
+          "cap": "Timelapse de accesibilidad de la cromatina en células individuales durante el desarrollo del ratón, de E10 a P0. Crédito: Chengxiang Qiu et al., DOI: 10.62329/hxkk6249"
+        },
+        {
+          "t": "p",
+          "x": "El laboratorio de Jay Shendure, investigador del HHMI en la Universidad de Washington, creó STEAM, una herramienta computacional que predice cuándo y dónde se activan los potenciadores —segmentos de ADN que encienden genes— en distintas especies de mamíferos."
+        },
+        {
+          "t": "p",
+          "x": "El modelo se entrenó con datos del desarrollo del ratón que incluían información de 3,9 millones de núcleos celulares de 140 tipos celulares distintos, recogidos durante el desarrollo del ratón. Después, genomas del Zoonomia Project le ayudaron a separar los patrones propios del ratón de los compartidos entre mamíferos. \"Llevábamos un par de años sentados sobre los datos\", dice Shendure."
+        },
+        {
+          "t": "p",
+          "x": "Al final, el equipo usó STEAM para hacer predicciones en 241 genomas de mamíferos. Analizó 32 grupos de células en desarrollo y produjo más de 7.700 mapas de posibles interruptores de control génico; incluso pudo predecir potenciadores humanos sin un equivalente evidente en ratones."
+        },
+        {
+          "t": "p",
+          "x": "En colaboración con una plataforma de publicación interactiva, el equipo de Shendure hizo que las figuras pudieran explorarse, enlazadas al código y los datos subyacentes. \"Con STEAM queremos crear un espacio de juego para explorar potenciadores\", dice Shendure. \"No solo algo sobre lo que se pueda leer, sino algo que se pueda usar para seguir las propias preguntas\". El primer autor, Chengxiang Qiu, es ahora profesor adjunto en Dartmouth College."
+        }
+      ]
     }
   }
 }

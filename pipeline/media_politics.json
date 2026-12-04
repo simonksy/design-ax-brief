@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "politics",
   "media": [
     {
-      "id": "politics-cisa-postquantum-statement",
+      "id": "politics-raw-story-openai-dmca",
       "type": "svg"
     },
     {
-      "id": "politics-nvidia-huang-senate-testimony",
+      "id": "politics-dumfries-ai-principles",
       "type": "image",
-      "src": "pipeline/media/politics-nvidia-huang-senate-testimony.jpg"
+      "src": "pipeline/media/politics-dumfries-ai-principles.jpg"
     },
     {
-      "id": "msit-budget-2027-ai",
+      "id": "politics-eu-chip-industrial-ai",
       "type": "image",
-      "src": "pipeline/media/msit-budget-2027-ai.jpg"
+      "src": "pipeline/media/politics-eu-chip-industrial-ai.png"
     },
     {
-      "id": "politics-amazon-perplexity-agent-suit",
+      "id": "politics-ai-campaign-song",
       "type": "image",
-      "src": "pipeline/media/politics-amazon-perplexity-agent-suit.jpg"
+      "src": "pipeline/media/politics-ai-campaign-song.jpg"
     },
     {
-      "id": "politics-ulsan-deepfake-candidate-fine",
+      "id": "politics-school-ai-use-guide",
       "type": "image",
-      "src": "pipeline/media/politics-ulsan-deepfake-candidate-fine.jpg"
+      "src": "pipeline/media/politics-school-ai-use-guide.jpg"
     }
   ]
 }

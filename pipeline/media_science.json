@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "science",
   "media": [
     {
-      "id": "steam-enhancer-atlas",
+      "id": "nmi-emotion-geometry-mllm",
       "type": "image",
-      "src": "pipeline/media/steam-enhancer-atlas.jpg"
+      "src": "pipeline/media/nmi-emotion-geometry-mllm.png"
     },
     {
-      "id": "ucmerced-robot-trust-vr",
+      "id": "stanford-chatgpt-break-loneliness",
       "type": "image",
-      "src": "pipeline/media/ucmerced-robot-trust-vr.jpg"
+      "src": "pipeline/media/stanford-chatgpt-break-loneliness.jpg"
     },
     {
-      "id": "sted-fm-microscopy-model",
+      "id": "skoltech-palladium-massspec",
       "type": "image",
-      "src": "pipeline/media/sted-fm-microscopy-model.png"
+      "src": "pipeline/media/skoltech-palladium-massspec.jpg"
     },
     {
-      "id": "byu-ai-voice-persuasion",
+      "id": "uva-gnn-quantum-materials",
       "type": "image",
-      "src": "pipeline/media/byu-ai-voice-persuasion.jpg"
+      "src": "pipeline/media/uva-gnn-quantum-materials.png"
     },
     {
-      "id": "jpas-quasar-sim-finetune",
+      "id": "koc-humor-caption-ai",
       "type": "image",
-      "src": "pipeline/media/jpas-quasar-sim-finetune.jpg"
+      "src": "pipeline/media/koc-humor-caption-ai.jpg"
     }
   ]
 }

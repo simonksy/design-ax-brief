@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "medicine",
   "items": [
     {
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
-      "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
-      "source": "Fierce Healthcare",
+      "url": "https://www.bbc.com/news/articles/c6z0kp2k2nmro",
+      "title": "Kidney cancer AI detection tool tested by Cambridge experts",
+      "source": "BBC",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-12-03T15:05:00-05:00",
-      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-      "excerpt": "OpenEvidence is making its enterprise clinical AI platform available to health systems and practices nationwide, compatible with any certified EHR and free of license and integration fees.",
-      "rationale": "OpenEvidence has dropped license and integration fees for its EHR-embedded clinical AI. Any practice on a certified EHR can now add it at no cost, which changes how health systems decide whether to adopt."
+      "published_iso": "2026-12-04T11:08:01Z",
+      "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg",
+      "excerpt": "A University of Cambridge AI tool found every confirmed kidney cancer on non-contrast CT scans taken during a real-world UK screening trial, raising the prospect of kidney cancer checks alongside existing lung screening.",
+      "rationale": "In a real UK screening trial, a Cambridge AI caught every confirmed kidney cancer on non-contrast CT. That could let the same scans used for lung screening also check for kidney cancer. The underlying paper is in Nature (s44360-026-00223-w): 100% sensitivity and 93.4% specificity across 3,999 participants."
     },
     {
-      "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
-      "title": "Google deepens clinical AI push with new open model for developers (MedGemma 2)",
-      "source": "Healthcare Dive",
+      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+      "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
+      "source": "PR Newswire",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-12-03T18:04:00Z",
-      "og_image": "https://imgproxy.divecdn.com/WLZbeXQ3wtJ2Y2PvROW_hcG-8uUt_OVeslH3fLP7RLQ/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-      "excerpt": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools, runnable on servers or offline devices.",
-      "rationale": "Google released MedGemma 2, a new open clinical model that reads EHRs and medical literature. Because it can run offline on local devices, clinical-tool builders can keep patient data on site."
+      "published_iso": "2026-12-03T15:30:00Z",
+      "og_image": "https://mmx.prnewswire.com/media/MS539427/ECRI-Logo-2025.jpg?id=OA3113257&p=facebook",
+      "excerpt": "The FDA has contracted patient-safety nonprofit ECRI to build a system tracking how AI-enabled medical devices perform once deployed in hospitals, covering the 1,600-plus AI devices the agency has authorized.",
+      "rationale": "The FDA has hired ECRI to build postmarket monitoring for more than 1,600 authorized AI devices. This is a concrete regulator action that affects every hospital already running cleared AI."
     },
     {
-      "url": "https://www.medpagetoday.com/nursing/nursing/124125",
-      "title": "Nurses Want Health System to Drop AI Scheduling Software",
-      "source": "MedPage Today",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217",
+      "title": "Insilico Medicine completes first-in-human dosing for AI-discovered non-opioid pain candidate ISM9528",
+      "source": "PR Newswire (via The Manila Times)",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-03T15:39:04-05:00",
-      "og_image": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-      "excerpt": "Nurses at several HCA Healthcare hospitals protested in Tampa against Timpani, a Palantir Foundry-based AI scheduling program; in an NNOC/NNU survey of 256 nurses, nearly three-quarters said schedules became less manageable and 60% said its skills-mix formula created unsafe staffing.",
-      "rationale": "HCA nurses protested against Palantir-based AI staffing software, and a union survey of 256 nurses ties it to unsafe skill mix. It is a frontline patient-safety pushback against an operational AI tool."
+      "published_iso": "2026-12-02T22:39:13+08:00",
+      "og_image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "excerpt": "Four months after nominating ISM9528, a generative-AI-discovered first-in-class non-opioid pain candidate, Insilico completed first-in-human dosing in an exploratory Abu Dhabi trial (NCT07932041) with CEO Alex Zhavoronkov as a volunteer.",
+      "rationale": "Insilico's generative-AI-discovered non-opioid pain drug went from nomination to first human dosing in four months, and the trial is registered as NCT07932041. That is a clinical milestone for an AI-designed drug aimed at a named indication."
     },
     {
-      "url": "https://www.nature.com/articles/s41551-026-01847-9",
-      "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care (ORacle)",
-      "source": "Nature Biomedical Engineering",
+      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+      "title": "Humana, Ochsner partner on AI prior authorization pilot",
+      "source": "Healthcare Dive",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-02T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-      "excerpt": "The ORacle foundation model for anaesthesiology learns patient-specific drug responses, anticipates instability before clinical deterioration and links intraoperative dynamics to postoperative outcomes, performing on par with anaesthesiologists.",
-      "rationale": "ORacle is a peer-reviewed anaesthesiology foundation model. It predicts intraoperative instability before deterioration and matched anaesthesiologists, a new kind of decision support inside the OR."
+      "published_iso": "2026-12-04T08:35:57-05:00",
+      "og_image": null,
+      "excerpt": "Humana and Ochsner Health are piloting AI that largely automates prior-authorization requests inside the Epic workflow; Humana says other health systems are interested in the technology.",
+      "rationale": "A major insurer and a health system are jointly automating prior authorization inside Epic. Payer and provider are working on the same tool here, which is different from the Medicare WISeR denial-side story."
     },
     {
-      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
-      "title": "Duke Cancer Institute to roll out AI agent to nurse triage line",
-      "source": "Healthcare Dive",
+      "url": "https://www.nature.com/articles/s41598-026-80800-x",
+      "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study",
+      "source": "Scientific Reports",
       "tool": "Medicine",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-12-03T15:36:20Z",
-      "og_image": "https://imgproxy.divecdn.com/gkfmmucsIwPTxoEAyWZoPhd8obVZ6K91-nxbJEz8wO8/g:nowe:0:323/c:3200:1807/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-      "excerpt": "Duke Cancer Institute is scaling Ellipsis' Sage AI voice agent to all eight North Carolina locations after a three-month pilot cut the share of calls routed directly to triage nurses by nearly two-thirds; the line fields about 45,000 calls a year.",
-      "rationale": "A cancer center is expanding an AI voice agent to all 8 sites after a pilot cut calls routed to triage nurses by nearly two-thirds. It is a concrete deployment with measured results on a line handling 45,000 calls a year."
+      "published_iso": "2026-12-02T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+      "excerpt": "In a randomized pilot across five German primary care practices (93 patients over 60, many with mild cognitive impairment), telephone counselling by an AI vaccination assistant improved complacency scores; flu vaccination rose 14.6 points vs 11.6 with nurse counselling. A confirmatory trial is under way.",
+      "rationale": "In a randomized pilot, an AI phone assistant matched or beat nurse counselling at moving older primary-care patients toward vaccination. It is a patient-facing RCT, and a confirmatory trial is already under way."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices": {
+      "https://www.bbc.com/news/articles/c6z0kp2k2nmro": {
         "verdict": "new",
-        "nearest": "https://www.healthcaredive.com/news/apple-openevidence-conversational-health-ai-study-app/874714/",
+        "nearest": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
         "new_action": ""
       },
-      "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/": {
+      "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html": {
         "verdict": "new",
-        "nearest": "https://www.fiercehealthcare.com/ai-and-machine-learning/google-cloud-rolls-out-gemini-healthcare",
+        "nearest": "https://www.publictechnology.net/2026/11/13/health-and-social-care/nhs-launches-200k-project-to-shape-how-safety-and-performance-of-ai-diagnostic-tools-are-monitored/",
         "new_action": ""
       },
-      "https://www.medpagetoday.com/nursing/nursing/124125": {
+      "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.biopharminternational.com/view/fda-clears-ind-for-biolojic-s-bd200-the-first-ai-designed-multibody-adc-to-enter-clinical-trials",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41551-026-01847-9": {
+      "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/": {
         "verdict": "new",
-        "nearest": "https://jamanetwork.com/journals/jamasurgery/fullarticle/10.1001/jamasurg.2026.5500",
+        "nearest": "https://www.statnews.com/2026/11/12/new-documents-raise-more-questions-about-medicares-ai-prior-authorization-experiment/",
         "new_action": ""
       },
-      "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/": {
+      "https://www.nature.com/articles/s41598-026-80800-x": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.nature.com/articles/s41440-026-02876-2",
         "new_action": ""
       }
     },
-    "note": "The pool had 12 items. story_dedup dropped nothing and found no clusters. MedGemma 2 has a 'related' tag pointing to the 11-11 Google Cloud Gemini for healthcare card. That card was a different product (a cloud Gemini rollout), and MedGemma 2 is a new open-model release, so it counts as new. OpenEvidence's enterprise free-integration offer is a different announcement from the 11-17 Apple/OpenEvidence study app. Dropped or passed over: #3 STAT 'Hospital use of generative AI explodes' is a newsletter roundup and repeats the 12-02 STAT FDA-radiology card (related tag). #7 MedTech Dive FDA robotics workshop is the same running story as the 11-11 'FDA seeks input on telesurgery, autonomous robotics' card; it is director remarks at the workshop, with no decision or guidance, and AI is incidental. #4 STAT codemaxxing is AI Prognosis commentary (also passed over on 12-03). #10 Nature AI-designed molecules is an editorial and leans toward science. #11 Ambience CEO interview and #12 Endpoints roundup are commentary or recaps. #9 AVA vaccination RCT pilot (Sci Reports) is fresh and is the next backfill; it was left out because of the outlet and diversity balance. Outlets: Fierce Healthcare, Healthcare Dive x2, MedPage Today, Nature BME (4 distinct, at most 2 per outlet). I had no grep tool, so the orchestrator should exact-grep these 5 URLs plus 'MedGemma 2', 'OpenEvidence', 'Timpani'/'HCA', 'ORacle' and 'Ellipsis'/'Sage' across all sections in published_urls.json before roll."
+    "note": "The pool had 18 items, and story_dedup dropped nothing. Cluster c0 (#1 BBC, #2 Nature paper) is one kidney-cancer screening story, so I kept only BBC #1. Picking it over the primary paper gives more outlet spread (Nature is already used for AVA), and BBC has a real photo og_image. The rationale cites the paper. Its 'related' tag points to the 12-02 lung-cancer PR, which is a different cancer and a different tool, so it counts as new. ECRI's 'related' tag points to the EU MDR reform (11-20). The closest published story is the NHS £200k AI monitoring project (11-15), but that one is UK. This is a new FDA contract award. Humana/Ochsner's tag points to the Medicare WISeR documents story (11-13), which is a different program and different parties. AVA's tag points to the 11-29 hypertension RCT, which is a different intervention. Insilico ISM9528 first-in-human dosing has no card in the 30-day digest. The ISM9528 nomination about four months ago, if it was carded, is a separate earlier event, and the dosing is a new clinical milestone. Passed over: #13 STAT 'Hospital use of generative AI explodes' (newsletter roundup, repeats the 12-02 STAT FDA-radiology card). #15 MedTech Dive FDA robotics workshop (same running story as the 11-11 telesurgery card; director remarks, no new decision). #14 STAT codemaxxing and #17 Ambience CEO interview (commentary, passed over on earlier days too). #18 Endpoints roundup (a recap; Doctronic and ElevenLabs items are secondhand). #7 MIT TR Pfizer feature (analysis). #8 MIT pregnancy prediction (the closest backfill; left out because it overlaps the 12-03 Carrot pregnancy card and the 11-18 preeclampsia card). #10 Tampa General/K Health (backfill; launch is in 2027). #11 Leica/Ibex (distribution deal). #12 MedCity radiologist study (no og_image, thin source detail). #5 Photocure SUO abstract (no og_image). #9 antidepressant sleep biomarker (backfill). Outlets: BBC, PR Newswire, Manila Times (PR Newswire syndication), Healthcare Dive, Nature/Sci Reports. That is 4 or more distinct outlets, with at most 2 per wire. I have no grep tool. Before roll, the orchestrator should exact-grep these 5 URLs plus 'ECRI', 'ISM9528'/'Insilico', 'Ochsner', 'AVA vaccination' and 'kidney cancer' across all sections in published_urls.json. Science may have carded Insilico."
   }
 }
