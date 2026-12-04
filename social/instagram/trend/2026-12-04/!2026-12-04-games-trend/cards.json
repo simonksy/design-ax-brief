@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "issue": "AI를 썼나, 그게 기준이 됐다",
+    "date": "2026.12.04",
+    "section": "GAMES",
+    "accent": "#2ec5c5",
+    "note": "원문 5건 재대조(12-04, curl): 카드 날짜를 원문 게재일로 고침 — Eurogamer 11.26, Game Developer 12.01, RPS 12.01, GamesRadar 12.02·12.03(UTC). 인용(Martin \"the only good thing\", GameMaker \"first and last stop\", Itch FAQ \"all pages must include an AI disclosure\", Unknown Worlds \"strict measures\"), Valve 2027년 초 업데이트·분기 행사 확인. Valve 카드: Steamworks 블로그는 AI를 원인으로 꼽지 않았으므로(Game Developer 명시) 제목·화살표를 '신청작 폭증'으로, AI는 Game Developer 서술로만. Subnautica 광고 교체 트윗은 12.01, 카드 날짜는 기사 게재일 12.03. 미디어: Citizen Sleeper 영상은 Signet City 공식 발표 트레일러지만 받은 사본이 GameTrailers(매체 채널) 재업로드라 quote로 바꿈. Subnautica 사진은 GamesRadar 표기 'Image credit: Unknown Worlds'(개발사 트레일러 스틸, 오버레이 없음)라 유지.",
+    "sources": [
+      "Eurogamer — We are already in a world where people think about promoting games as human-made, Citizen Sleeper creator says (2026.11.26)",
+      "Game Developer — Valve cancels upcoming Steam Next Fest after AI submission surge (2026.12.01)",
+      "Rock Paper Shotgun — The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions (2026.12.01)",
+      "GamesRadar+ — Itch.io announces its own Steam Next Fest, but games made with AI aren't entirely banned despite user feedback (2026.12.02)",
+      "GamesRadar+ — Subnautica 2 Tar Trek ad sparks backlash over AI, leading Unknown Worlds to swiftly take it down (2026.12.03)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 게임 · 11.26~12.03",
+      "thread": [
+        {
+          "d": "11.26",
+          "t": "사람 제작",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.01",
+          "t": "축제 취소",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.01",
+          "t": "기여 규칙",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.02",
+          "t": "AI 고지",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.03",
+          "t": "광고 철회",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        }
+      ],
+      "thread_note": "게임판에서 AI를 썼느냐가 작품을 가르는 기준이 되고 있다",
+      "eyebrow": "흐름 · 게임",
+      "headline": "AI를 썼나,\n그게 기준이 됐다",
+      "body": "하나씩 보면 홍보 전략, 행사 공지, 규칙, 광고 사고다. 한 주 사이 모아 보면 AI 사용 여부가 선이 됐다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "quote",
+      "eyebrow": "2026.11.26",
+      "headline": "'사람이 만든 게임'을\n파는 시대",
+      "body": "Citizen Sleeper 제작자는 신작 Signet City를 생성형 AI 없이 직접 그린다. 퍼블리셔도 이 점을 더 알리려 한다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
+      "_id": "citizen-sleeper-human-made",
+      "quote": "AI가 사람이 만든 것의\n가치를 일깨운다면,\n그게 유일한 좋은 점",
+      "quote_by": "Gareth Damian Martin · Citizen Sleeper 제작자"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "신청작 홍수에\nNext Fest 취소",
+      "body": "신청작이 몰리자 Valve가 2월 행사를 취소했다. 상당수가 생성형 AI로 급히 만든 게임이다. 계획은 2027년 초에 알린다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+      "_id": "valve-nextfest-cancel-feb27",
+      "stat_top": "분기마다 열던 행사",
+      "stat_arrow": "신청작 폭증",
+      "stat_bottom": "2월 취소",
+      "stat_strike": true
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.01",
+      "headline": "GameMaker,\n기여는 사람이",
+      "body": "AI 에이전트의 풀 리퀘스트도, AI로 만든 상당한 분량의 코드도 받지 않는다. 사용자에게 AI도 강요하지 않는다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
+      "_id": "gamemaker-ai-contrib-rules",
+      "quote": "GameMaker 기여의\n처음과 끝은\n사람이어야 한다",
+      "quote_by": "GameMaker 개발진 · 공식 블로그"
+    },
+    {
+      "n": 5,
+      "kind": "quote",
+      "eyebrow": "2026.12.02",
+      "headline": "Itch.io는\n금지 대신 고지",
+      "body": "Next Fest 취소 직후 2월 자체 축제를 발표했다. AI 대량 생성 페이지는 막되, 반대 의견에도 AI 게임은 받는다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
+      "_id": "itchio-demo-fest-ai-rules",
+      "quote": "모든 페이지에\nAI 사용 고지를\n포함해야 한다",
+      "quote_by": "Itch.io · 페스티벌 FAQ"
+    },
+    {
+      "n": 6,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "Subnautica 2,\nAI 광고 내렸다",
+      "body": "광고 로고의 'update'를 AI로 넣은 게 드러나자 Unknown Worlds가 곧바로 바꿨다. 이제 AI 한 글자도 사과할 일이다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/",
+      "_id": "subnautica2-ai-ad-pulled",
+      "media": "pipeline/media/subnautica2-ai-ad-pulled.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

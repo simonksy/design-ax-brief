@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "issue": "Snap 광고 AI 비서, 전 세계 모든 광고주에게",
+    "date": "2026.12.02",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "Social Media Today(Andrew Hutchinson, 2026.12.02 게재) 원문을 Snap 공식 비즈니스 블로그 'Snap Smart Assistant Is Now Available Globally'(forbusiness.snapchat.com, 2026.12.02)로 대조. 확인: Ads Manager 안의 AI 비서, 전 세계 모든 광고주 대상 출시, 평이한 말로 묻고 단계별 안내·막힘 감지 시 맥락 안내·지난 대화 다시 보기·상담원 연결, 사업 목표 기반 캠페인 설정 안내·개인화 온보딩 체크리스트·Signals Onboarding Assistant(Snap Pixel 설치·이벤트 테스트), '완전한 에이전트형 비서로 가는 로드맵의 한 단계' 인용. 정정: SMT의 '9월~10월 사이 상담원 채팅이 절반 가까이 감소'는 Snap 블로그 각주상 내부 데이터 2026.09.17~10.11, 초기 시험 결과 — 기간을 정확히 적고 Snap 집계로 귀속. SMT 본문의 'Snap Assistant'는 공식 명칭 'Snap Smart Assistant'로 통일. '6월 일부 광고주에게 먼저 출시'는 Snap 블로그엔 없고 SMT 보도(2026.06.21 기사 'Snapchat launches AI-powered ad creation tools'에서 Ads Manager 내 AI 챗봇 출시를 다룸)로만 확인돼 SMT 출처로 둠. '캠페인 완전 자동화가 다가온다'는 SMT의 해석으로 귀속. 초안 날짜 12.04 → 기사·발표일 12.02. 사진: 초안 썸네일(pipeline/media, 600px 저해상 사본) 대신 Snap 블로그의 공식 이미지 Snap_Ad_Assistant.jpg(8000px 원본, 2000px로 축소) 한 장을 표지에만 쓰고 나머지는 stat·quote.",
+    "sources": [
+      "Social Media Today — Snapchat expands AI-powered bot assistance to all advertisers (2026.12.02)",
+      "Snapchat for Business — Snap Smart Assistant Is Now Available Globally (2026.12.02)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "eyebrow": "AI × 마케팅 · 2026.12.02",
+      "headline": "광고 AI 비서, 전 세계로",
+      "body": "Snap이 Ads Manager에 들인 AI 비서 Snap Smart Assistant를 전 세계 모든 광고주에게 열었다.",
+      "foot": "밀어서 보기 →",
+      "media": "src/smart-assistant.jpg",
+      "n": 1
+    },
+    {
+      "kind": "quote",
+      "quote": "평범한 말로 물으면 관련 정보를 찾아\n단계별로 또렷하게 안내한다.",
+      "quote_by": "Snap · 공식 비즈니스 블로그",
+      "eyebrow": "무엇을 하나",
+      "headline": "말로 묻는 광고 설정",
+      "body": "사업 목표에 맞춘 캠페인 설정, 남은 설정 체크리스트, Snap Pixel 설치와 이벤트 테스트까지 대화 안에서 돕는다.",
+      "foot": "2026.12.02",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "상담원 채팅",
+      "stat_arrow": "초기 시험 9.17~10.11",
+      "stat_bottom": "절반 가까이 감소",
+      "stat_strike": false,
+      "eyebrow": "효과는 있었나",
+      "headline": "상담 채팅 거의 반토막",
+      "body": "Snap 내부 집계다. 광고주가 사람에게 묻기 전에 플랫폼 안에서 답을 찾는 경우가 늘었다는 설명이다.",
+      "foot": "2026.12.02",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "6월 일부 광고주",
+      "stat_arrow": "12월 2일부터",
+      "stat_bottom": "전 세계 모든 광고주",
+      "stat_strike": false,
+      "eyebrow": "어디까지 열렸나",
+      "headline": "반년 만에 전면 개방",
+      "body": "막히는 지점을 감지하면 그 자리에서 도움을 띄운다. 지난 대화를 다시 볼 수 있고, 상담원 연결도 된다.",
+      "foot": "2026.12.02",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "완전한 에이전트형 비서로 가는\n로드맵의 한 단계다.",
+      "quote_by": "Snap · 공식 비즈니스 블로그",
+      "eyebrow": "그래서 지금",
+      "headline": "다음은 에이전트 비서",
+      "body": "설정은 덜, 성과엔 더 시간을 쓰게 하겠다는 것. 캠페인 자동화가 머지않았다는 게 Social Media Today의 해석이다.",
+      "foot": "2026.12.02",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
