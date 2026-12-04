@@ -14860,6 +14860,138 @@
           "x": "Pricing moves to a freemium web model with AI credits: Plus $18/month, Pro $35/month and Team $55 per seat per month, billed annually."
         }
       ]
+    },
+    "design/design-miricanvas-ai-connector": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "MiriCanvas, the visual communication platform run by Miridih, has officially launched 'AI Connector,' which lets users create and edit designs with MiriCanvas templates from AI tools."
+        },
+        {
+          "t": "p",
+          "x": "According to the company on the 3rd, AI Connector, built on MCP (Model Context Protocol), has completed its official listing on ChatGPT and can be connected directly from plugins. After connecting MiriCanvas in ChatGPT, Claude and other tools, users enter the content for a presentation, card news or poster, and the AI reads the conversation context to plan the structure and recommend templates."
+        },
+        {
+          "t": "p",
+          "x": "When a user picks a template, a design draft is completed automatically based on templates made by designers. Simple fixes can be handled with 'Edit Now' inside the chat window, while complex work such as changing the structure or length can be refined through AI chat input or in the MiriCanvas editor. The editor's in-house AI engine analyzes about 5000만 (roughly fifty million) design elements, including icons and illustrations, along with tone and manner, to recommend tailored elements."
+        },
+        {
+          "t": "img",
+          "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+          "cap": "MiriCanvas officially launches ‘AI Connector’ linked with ChatGPT and Claude"
+        },
+        {
+          "t": "p",
+          "x": "The core presentation feature supports ▲pulling key points from memo, meeting-minute or planning text and links, or from attached PPTX·PDF·CSV files, and organizing them into sections and diagrams ▲visualizing tables and figures as charts ▲compressing pages to a desired length. Pro plan subscribers can also register company or institutional templates for brand-tailored designs. According to Miridih's analysis of usage data, the median time from generating a presentation draft to downloading it with AI Connector was about 9 minutes, roughly 1/8 of the time when starting from a template in the editor (about 73 minutes)."
+        },
+        {
+          "t": "p",
+          "x": "MiriCanvas plans to keep expanding the AI services it connects with and to broaden features so AI Connector designs can also be applied to print and physical products. It will also support connecting from Claude by search alone, without entering an address. AI Connector is available to any MiriCanvas member regardless of plan, and connection instructions are on the official website under 'Recommended Features.'"
+        },
+        {
+          "t": "p",
+          "x": "Kang Chang-seok, CEO of Miridih, said, “Even as AI performance improves, it is still hard to put the design you picture in your head into exact words,” adding, “Through design automation in which AI drafts on top of human-made templates and users refine the result themselves, we will make it easy for anyone to create natural-looking results.”"
+        }
+      ]
+    },
+    "design/figma-design-system-drift": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "Generated code can look right while losing the connections that make a design system maintainable. TJ Pitre, product architect for AI & design systems at Figma, says most libraries hide a detached instance or a color that was supposed to be a token and is now a hex value — and that drift travels a lot faster when an agent is involved."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+          "cap": "Both buttons are instances of the same component and look identical. For this example, the right-hand fill binding was deliberately removed, leaving a hardcoded color."
+        },
+        {
+          "t": "p",
+          "x": "An agent is like a new engineer who won't ask questions, so he documents context in five layers: tokens, components, composition, product policy and engineering conventions. Without a clear reference to your components, an agent may build a new button instead of importing the one that already exists."
+        },
+        {
+          "t": "p",
+          "x": "He checks both ends: variable bindings across every variant and state in Figma, and imports and token references in the code. Types, lint rules and tests can catch much of it; judgment calls belong in guidelines for Figma's agent. His advice: start with one component, generate a small example, and turn a recurring mistake into a check."
+        }
+      ]
+    },
+    "design/google-gradient-energy-redesign": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "The redesigned gradient ‘G’ icon was introduced in May 2025, and this updated branding has slowly expanded to all Google products. Google Design this week fully detailed its “most comprehensive design overhaul in a decade,” aiming to update its “global identity for the AI era without losing the familiarity people trust.”"
+        },
+        {
+          "t": "p",
+          "x": "The unifying metaphor is energy: “translucent layers, luminous color, and responsive gradients to signal when software is listening, reasoning, and ready to help,” as seen in the Gemini app, AI Mode’s loading indicator and Circle to Search. Core brand colors were paired with high-luminance counterparts through hue-shifting — “Reds curve into warm pinks, and blues bend toward electric cyans.”"
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+        },
+        {
+          "t": "p",
+          "x": "Google stopped mandating the four-color treatment for every app; user testing showed an isolated dominant color helped people identify Google Workspace apps 20% faster. Icon silhouettes echo the curves of Pixel hardware and the Search bar, and the “Google” wordmark now uses Google Sans Flex with brightened signature colors."
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+        }
+      ]
+    },
+    "design/figma-multiplayer-agent-security": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Figma explains how it isolates and limits agents in Figma Make and the Figma agent against two threats: a misaligned agent acting against its user’s intent, and a malicious collaborator using shared file content to reach another editor’s credentials."
+        },
+        {
+          "t": "p",
+          "x": "Each prompt gets a narrowly scoped FigJWT, a signed token minted by AgentControl, whose profile limits capabilities such as LLM, MCP and backend access; file scope restricts the agent to the active file."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+          "cap": "Each prompt gets a narrowly scoped FigJWT"
+        },
+        {
+          "t": "p",
+          "x": "By default, sandboxes can send a request body only to allowlisted hosts; other requests are limited to GET, HEAD or OPTIONS with URLs capped at 10 KB. AI gateway FigJWTs expire after two hours. Each user gets their own sandbox for a shared file, so an editor’s agent can only ever use that editor’s own OAuth connections."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+          "cap": "Shared file, separate authority"
+        }
+      ]
+    },
+    "design/figma-chatgpt-canvas": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "nN06-Rq774Y"
+        },
+        {
+          "t": "p",
+          "x": "The Figma canvas is now directly in ChatGPT"
+        },
+        {
+          "t": "p",
+          "x": "→ Collaborate with your team live on the canvas while in ChatGPT\n→ Select any element and build with context\n→ Make your own edits right in Figma"
+        }
+      ]
     }
   }
 }

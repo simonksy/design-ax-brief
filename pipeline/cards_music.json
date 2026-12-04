@@ -1,191 +1,167 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "music",
   "cards": [
     {
-      "id": "cdbaby-ai-release-checks",
+      "id": "youtube-ai-payout-policy",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "CD Baby 발매에\nAI 검수 먼저 거친다",
-      "body": "CD Baby 새 플랫폼에선 사람이 보기 전에 AI가 발매 문제를 먼저 짚는다.",
-      "mini_headline": "CD Baby AI 발매 검수",
+      "headline": "YouTube 완전 AI곡\n구독 수익 배분서 제외",
+      "body": "YouTube가 AI 음성을 탐지하고 AI-generated 곡을 정산에서 뺀다.",
+      "mini_headline": "YouTube, AI 전용곡 정산 제외",
       "tool": "Music",
-      "source": "Music Week",
-      "url": "https://www.musicweek.com/digital/read/cd-baby-relaunches-distribution-platform-with-ai-powered-release-checks",
+      "source": "YouTube Official Blog",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+            "t": "p",
+            "x": "AI가 음악 판도를 바꾸는 가운데 YouTube가 아티스트 보호·보상 방식을 손본 세 가지 업데이트를 내놨다. Universal Music Group의 EVP & Chief Digital Officer인 Michael Nash는 “YouTube가 완전히 AI-generated 곡을 구독 수익 배분에서 제외하는 것은 매우 의미 있는 진전이다. 새 도구는 옵트인한 아티스트가 자기 가창 음성을 속여 흉내 낸 콘텐츠를 찾아 삭제를 요청하도록 돕는다”고 말했다."
           },
           {
             "t": "p",
-            "x": "CD Baby가 AI-powered 발매 검수 기능과 새 분석 대시보드를 갖춘 플랫폼을 다시 선보였다. AI 검수는 제출 과정에 들어가 있어 발매작이 사람 검토 단계에 닿기 전에 잠재적 문제를 걸러낸다."
+            "x": "유사성 탐지 범위는 아티스트 목소리까지 넓어졌다. 이미 많은 아티스트가 YouTube의 유사성 탐지 도구로 자기 얼굴이 쓰인 AI-generated 영상을 찾고 있다. 여기에 YouTube는 아티스트와 대리인이 쓸 가창 음성 탐지 도구를 배포하기 시작했다. 참여 아티스트의 목소리를 흉내 낸 AI-generated 콘텐츠를 YouTube에서 자동으로 찾아내며, 일치 항목이 나오면 삭제를 요청할지 그대로 둘지는 아티스트가 정한다."
           },
           {
             "t": "p",
-            "x": "D2C 전문 기업 CD Baby는 \"발매 과정을 대폭 간소화한\" 이 플랫폼이 전문 뮤지션과 크리에이터가 더 쉽게 커리어를 쌓도록 설계됐다고 밝혔다. 이번 재출시는 회사가 IFPI의 Streaming Integrity Initiative(SII)를 지지한 데 이어 나왔다. SII는 스트리밍 사기를 막을 기본 관행을 세우려고 2026년 9월 출범했다."
+            "x": "구독 정산도 인간 아티스트 쪽으로 기운다. YouTube는 완전히 AI로 만든 곡을 구독 수익 배분에서 빼는 변경을 배포 중이다. 팬이 낸 돈이 인간 아티스트에게 더 많이 돌아가게 하려는 조치다."
           },
           {
             "t": "p",
-            "x": "CD Baby 대표 Molly Neuman은 \"아티스트는 그런 약속을 중심에 둔 플랫폼, 그리고 지속 가능한 커리어를 쌓도록 돕는 도구와 인프라, 제때 이뤄지는 정산을 누릴 자격이 있다\"며 \"목적을 갖고 발매하고 팬과 연결되는 아티스트를 위해 CD Baby를 다시 만들었고, 그들이 자신의 방식으로 성공하도록 돕고 싶다\"고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "CD Baby는 150곳이 넘는 DSPs에 음원을 공급한다. 아티스트는 권리 100%를 그대로 갖고 발매 건당 수수료를 낸다. UMG 계열사가 올해 초 Downtown을 인수하면서 CD Baby는 Virgin Music Group 소속이 됐다. 유통, 트렌드, 분석은 Fuga가 지원한다."
+            "x": "추천도 아티스트를 앞세운다. YouTube와 YouTube Music의 추천은 팬을 사람이 만든 고품질 음악으로 이끌고, AI가 생성한 저품질 곡은 덜 퍼지게 한다. YouTube는 이제 AI가 제작에 상당 부분 관여한 곡에 표시를 붙인다. Daddy Yankee는 “내 목소리는 나의 이야기”라고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "CD Baby adds AI checks\nbefore human review",
-          "body": "CD Baby's relaunched platform runs AI checks that flag potential release issues before a human reviews them.",
-          "mini_headline": "CD Baby's AI release checks",
+          "headline": "YouTube drops fully AI tracks\nfrom subscription payouts",
+          "body": "YouTube is rolling out AI singing-voice detection and excluding fully AI-generated tracks from subscription payouts.",
+          "mini_headline": "YouTube cuts AI-only payouts",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+                "t": "p",
+                "x": "YouTube is sharing three updates on how it is protecting and rewarding artists as AI changes music. “YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool will also help artists who opt in flag deceptive imitations of their singing voices for removal,” said Michael Nash, EVP & Chief Digital Officer, Universal Music Group."
               },
               {
                 "t": "p",
-                "x": "CD Baby has relaunched its platform with AI-powered release checks and a new analytics dashboard. The AI checks are built into the submission process and flag potential issues before a release reaches human review."
+                "x": "Likeness detection, now for an artist's voice: many artists already use YouTube's likeness detection tool to find AI-generated videos that use their face, and YouTube is starting to roll out a new tool for artists and their representatives that detects singing voices. It automatically scans YouTube for AI-generated content that simulates a participating artist's voice; when it finds a match, the artist chooses whether to request removal or leave it up."
               },
               {
                 "t": "p",
-                "x": "The D2C specialist says the platform, which features a \"dramatically streamlined release process\", is designed to help professional musicians and creators build their careers more easily. The relaunch follows the company's support for IFPI's Streaming Integrity Initiative (SII), launched in September 2026 to establish baseline practices for preventing streaming fraud."
+                "x": "Subscription payouts favor human artists: YouTube is currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists."
               },
               {
                 "t": "p",
-                "x": "\"Artists deserve a platform built around that commitment, with the tools, infrastructure, and timely payments to help them build sustainable careers,\" said CD Baby president Molly Neuman. \"We rebuilt CD Baby for artists who release with purpose and connect with fans, and we want to help them succeed on their own terms.\""
-              },
-              {
-                "t": "p",
-                "x": "CD Baby delivers to more than 150 DSPs. Artists keep 100% ownership of their rights and pay a per-release fee. Part of Virgin Music Group since the UMG company's acquisition of Downtown earlier this year, CD Baby's distribution, trends and analytics are supported by Fuga."
+                "x": "Discovery that puts artists first: recommendations on YouTube and YouTube Music connect fans with high quality music made by humans and reduce the spread of low quality tracks generated by AI, and YouTube now labels songs when AI plays a significant part in making them. “My voice is my story,” said Daddy Yankee."
               }
             ]
           }
         },
         "ko": {
-          "headline": "CD Baby 발매에\nAI 검수 먼저 거친다",
-          "body": "CD Baby 새 플랫폼에선 사람이 보기 전에 AI가 발매 문제를 먼저 짚는다.",
-          "mini_headline": "CD Baby AI 발매 검수",
+          "headline": "YouTube 완전 AI곡\n구독 수익 배분서 제외",
+          "body": "YouTube가 AI 음성을 탐지하고 AI-generated 곡을 정산에서 뺀다.",
+          "mini_headline": "YouTube, AI 전용곡 정산 제외",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+                "t": "p",
+                "x": "AI가 음악 판도를 바꾸는 가운데 YouTube가 아티스트 보호·보상 방식을 손본 세 가지 업데이트를 내놨다. Universal Music Group의 EVP & Chief Digital Officer인 Michael Nash는 “YouTube가 완전히 AI-generated 곡을 구독 수익 배분에서 제외하는 것은 매우 의미 있는 진전이다. 새 도구는 옵트인한 아티스트가 자기 가창 음성을 속여 흉내 낸 콘텐츠를 찾아 삭제를 요청하도록 돕는다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "CD Baby가 AI-powered 발매 검수 기능과 새 분석 대시보드를 갖춘 플랫폼을 다시 선보였다. AI 검수는 제출 과정에 들어가 있어 발매작이 사람 검토 단계에 닿기 전에 잠재적 문제를 걸러낸다."
+                "x": "유사성 탐지 범위는 아티스트 목소리까지 넓어졌다. 이미 많은 아티스트가 YouTube의 유사성 탐지 도구로 자기 얼굴이 쓰인 AI-generated 영상을 찾고 있다. 여기에 YouTube는 아티스트와 대리인이 쓸 가창 음성 탐지 도구를 배포하기 시작했다. 참여 아티스트의 목소리를 흉내 낸 AI-generated 콘텐츠를 YouTube에서 자동으로 찾아내며, 일치 항목이 나오면 삭제를 요청할지 그대로 둘지는 아티스트가 정한다."
               },
               {
                 "t": "p",
-                "x": "D2C 전문 기업 CD Baby는 \"발매 과정을 대폭 간소화한\" 이 플랫폼이 전문 뮤지션과 크리에이터가 더 쉽게 커리어를 쌓도록 설계됐다고 밝혔다. 이번 재출시는 회사가 IFPI의 Streaming Integrity Initiative(SII)를 지지한 데 이어 나왔다. SII는 스트리밍 사기를 막을 기본 관행을 세우려고 2026년 9월 출범했다."
+                "x": "구독 정산도 인간 아티스트 쪽으로 기운다. YouTube는 완전히 AI로 만든 곡을 구독 수익 배분에서 빼는 변경을 배포 중이다. 팬이 낸 돈이 인간 아티스트에게 더 많이 돌아가게 하려는 조치다."
               },
               {
                 "t": "p",
-                "x": "CD Baby 대표 Molly Neuman은 \"아티스트는 그런 약속을 중심에 둔 플랫폼, 그리고 지속 가능한 커리어를 쌓도록 돕는 도구와 인프라, 제때 이뤄지는 정산을 누릴 자격이 있다\"며 \"목적을 갖고 발매하고 팬과 연결되는 아티스트를 위해 CD Baby를 다시 만들었고, 그들이 자신의 방식으로 성공하도록 돕고 싶다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "CD Baby는 150곳이 넘는 DSPs에 음원을 공급한다. 아티스트는 권리 100%를 그대로 갖고 발매 건당 수수료를 낸다. UMG 계열사가 올해 초 Downtown을 인수하면서 CD Baby는 Virgin Music Group 소속이 됐다. 유통, 트렌드, 분석은 Fuga가 지원한다."
+                "x": "추천도 아티스트를 앞세운다. YouTube와 YouTube Music의 추천은 팬을 사람이 만든 고품질 음악으로 이끌고, AI가 생성한 저품질 곡은 덜 퍼지게 한다. YouTube는 이제 AI가 제작에 상당 부분 관여한 곡에 표시를 붙인다. Daddy Yankee는 “내 목소리는 나의 이야기”라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CD BabyがAI審査\n人の確認前に問題を検出",
-          "body": "再始動したCD Babyの新基盤は、人が確認する前にAIでリリースの問題を洗い出す。",
-          "mini_headline": "CD BabyのAIリリースチェック",
+          "headline": "YouTube、完全AI曲を\nサブスク分配から除外",
+          "body": "YouTubeはAI歌声検出を導入し、AI-generated曲をサブスク分配から外す。",
+          "mini_headline": "YouTube、完全AI曲を分配対象外に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+                "t": "p",
+                "x": "AIが音楽を変えるなか、YouTubeはアーティストを守り、報いるための三つの更新を発表した。Universal Music GroupのEVP & Chief Digital OfficerであるMichael Nashは「YouTubeが完全にAI-generatedな楽曲をサブスクリプションの収益分配から除外するのは、非常に意義ある一歩だ。新ツールは、オプトインしたアーティストが自分の歌声を欺く模倣を見つけ、削除を求める助けにもなる」と述べた。"
               },
               {
                 "t": "p",
-                "x": "CD BabyはAI-poweredのリリースチェックと新しい分析ダッシュボードを備えたプラットフォームを再始動した。AIチェックは提出プロセスに組み込まれ、リリースが人による審査に届く前に潜在的な問題を指摘する。"
+                "x": "アーティストの声にも広がる肖像検出：多くのアーティストはすでにYouTubeの肖像検出ツールで、自分の顔を使ったAI-generatedな動画を探している。YouTubeはアーティストとその代理人向けに、歌声を検出する新ツールの提供を始めた。参加アーティストの声を模したAI-generatedなコンテンツをYouTube上で自動的に探し、一致が見つかると、アーティストが削除を求めるか残すかを選ぶ。"
               },
               {
                 "t": "p",
-                "x": "D2Cを専門とする同社によると、「リリースプロセスを大幅に簡素化した」このプラットフォームは、プロのミュージシャンやクリエイターがより容易にキャリアを築けるよう設計されている。今回の再始動は、ストリーミング不正を防ぐ基本的な慣行を確立するため2026年9月に始まったIFPIのStreaming Integrity Initiative(SII)を同社が支持したことに続くものだ。"
+                "x": "人間のアーティストを優先するサブスク分配：YouTubeは完全にAIによる楽曲をサブスクリプション収益分配から外す変更を展開中で、ファンが払うお金のより多くが人間のアーティストに届くようにする。"
               },
               {
                 "t": "p",
-                "x": "CD Baby社長のMolly Neumanは「アーティストには、その約束を軸に築かれ、持続可能なキャリアを築くためのツール、インフラ、そして適時の支払いを備えたプラットフォームがふさわしい」と述べた。「目的を持ってリリースし、ファンとつながるアーティストのためにCD Babyを作り直した。彼らが自分らしいやり方で成功できるよう支えたい」"
-              },
-              {
-                "t": "p",
-                "x": "CD Babyは150を超えるDSPsに配信している。アーティストは権利を100%保持し、リリースごとに料金を支払う。UMG傘下企業による今年初めのDowntown買収以来Virgin Music Groupの一員となったCD Babyの配信、トレンド、分析はFugaが支えている。"
+                "x": "アーティスト第一の発見：YouTubeとYouTube Musicのレコメンドは、人間が作った高品質な音楽にファンをつなぎ、AIが生成した低品質な楽曲の拡散を抑える。YouTubeは、制作にAIが大きく関わった楽曲にラベルを付けるようにもなった。Daddy Yankeeは「私の声は私の物語だ」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CD Baby加入AI检查\n先于人工审核把关",
-          "body": "CD Baby重新上线的平台会在人工审核前，用AI检查标记潜在发行问题。",
-          "mini_headline": "CD Baby的AI发行检查",
+          "headline": "YouTube将纯AI歌曲\n移出订阅分成",
+          "body": "YouTube推出AI歌声检测，并把纯AI-generated曲目移出订阅分成。",
+          "mini_headline": "YouTube取消纯AI曲目分成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+                "t": "p",
+                "x": "在AI改变音乐之际，YouTube公布了三项保护和回报艺人的更新。Universal Music Group的EVP & Chief Digital Officer Michael Nash表示：“YouTube将完全AI-generated的曲目排除在订阅分成之外，是非常有意义的一步。其新工具还将帮助选择加入的艺人标记欺骗性模仿其歌声的内容并申请删除。”"
               },
               {
                 "t": "p",
-                "x": "CD Baby重新推出平台，加入AI-powered发行检查和全新数据分析面板。AI检查内置于提交流程中，会在发行作品进入人工审核前标记潜在问题。"
+                "x": "肖像检测扩展到艺人声音：许多艺人已在使用YouTube的肖像检测工具，查找使用其面孔的AI-generated视频。YouTube正开始为艺人及其代表推出一款检测歌声的新工具。它会在YouTube上自动扫描模仿参与艺人声音的AI-generated内容；一旦发现匹配，由艺人决定申请删除还是保留。"
               },
               {
                 "t": "p",
-                "x": "这家D2C专业公司表示，该平台具备“大幅简化的发行流程”，旨在帮助专业音乐人和创作者更轻松地发展事业。此次重新推出之前，公司已表态支持IFPI于2026年9月发起的Streaming Integrity Initiative（SII），该倡议旨在建立防范流媒体欺诈的基本做法。"
+                "x": "订阅分成向人类艺人倾斜：YouTube正在推行调整，将完全由AI制作的曲目排除在订阅分成之外，让粉丝支付的更多费用流向人类艺人。"
               },
               {
                 "t": "p",
-                "x": "CD Baby总裁Molly Neuman表示：“艺人理应拥有一个围绕这一承诺打造的平台，配备帮助他们建立可持续事业的工具、基础设施和及时付款。”“我们为有目标地发行作品、与粉丝建立联系的艺人重建了CD Baby，希望帮助他们按自己的方式取得成功。”"
-              },
-              {
-                "t": "p",
-                "x": "CD Baby向超过150个DSPs分发音乐。艺人保留100%的权利，并按每次发行支付费用。自今年早些时候UMG旗下公司收购Downtown以来，CD Baby成为Virgin Music Group的一部分，其发行、趋势和数据分析由Fuga提供支持。"
+                "x": "以艺人为先的发现机制：YouTube和YouTube Music的推荐会把粉丝引向人类创作的高质量音乐，并减少AI生成的低质量曲目传播；YouTube现在还会为AI在创作中发挥重要作用的歌曲加注标签。Daddy Yankee说：“我的声音就是我的故事。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "CD Baby suma controles de AI\nantes de la revisión humana",
-          "body": "La plataforma relanzada de CD Baby aplica controles de AI que señalan posibles problemas antes de la revisión humana.",
-          "mini_headline": "Los controles de AI de CD Baby",
+          "headline": "YouTube excluye las pistas de AI\nde los pagos por suscripción",
+          "body": "YouTube despliega detección de voz cantada por AI y saca las pistas AI-generated de los pagos por suscripción.",
+          "mini_headline": "YouTube recorta pagos a pistas solo AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+                "t": "p",
+                "x": "YouTube comparte tres novedades sobre cómo protege y recompensa a los artistas mientras la AI transforma la música. “YouTube está dando un paso muy significativo al excluir las pistas totalmente AI-generated de los pagos por suscripción. Su nueva herramienta también ayudará a los artistas que se adhieran a señalar imitaciones engañosas de su voz cantada para que se retiren”, dijo Michael Nash, EVP & Chief Digital Officer de Universal Music Group."
               },
               {
                 "t": "p",
-                "x": "CD Baby ha relanzado su plataforma con controles de lanzamiento AI-powered y un nuevo panel de analítica. Los controles de AI están integrados en el proceso de envío y señalan posibles problemas antes de que un lanzamiento llegue a la revisión humana."
+                "x": "Detección de semejanza, ahora para la voz del artista: muchos artistas ya usan la herramienta de detección de semejanza de YouTube para encontrar videos AI-generated que usan su rostro, y YouTube empieza a desplegar una nueva herramienta para artistas y sus representantes que detecta voces cantadas. Rastrea automáticamente YouTube en busca de contenido AI-generated que simule la voz de un artista participante; cuando encuentra una coincidencia, el artista decide si solicita la retirada o lo deja publicado."
               },
               {
                 "t": "p",
-                "x": "La especialista en D2C afirma que la plataforma, que ofrece un \"proceso de lanzamiento drásticamente simplificado\", está pensada para ayudar a músicos profesionales y creadores a desarrollar sus carreras con más facilidad. El relanzamiento llega después de que la compañía respaldara la Streaming Integrity Initiative (SII) de IFPI, lanzada en septiembre de 2026 para establecer prácticas básicas contra el fraude en streaming."
+                "x": "Pagos por suscripción que favorecen a los artistas humanos: YouTube está desplegando cambios para excluir de los pagos por suscripción las pistas hechas íntegramente con AI, de modo que una mayor parte de lo que pagan los fans llegue a artistas humanos."
               },
               {
                 "t": "p",
-                "x": "\"Los artistas merecen una plataforma construida en torno a ese compromiso, con las herramientas, la infraestructura y los pagos puntuales que les ayuden a construir carreras sostenibles\", dijo la presidenta de CD Baby, Molly Neuman. \"Reconstruimos CD Baby para artistas que publican con un propósito y conectan con sus fans, y queremos ayudarlos a triunfar en sus propios términos\"."
-              },
-              {
-                "t": "p",
-                "x": "CD Baby distribuye a más de 150 DSPs. Los artistas conservan el 100% de la propiedad de sus derechos y pagan una tarifa por lanzamiento. Parte de Virgin Music Group desde que la compañía de UMG adquirió Downtown a principios de este año, CD Baby cuenta con el apoyo de Fuga en distribución, tendencias y analítica."
+                "x": "Un descubrimiento que prioriza a los artistas: las recomendaciones de YouTube y YouTube Music conectan a los fans con música de alta calidad hecha por personas y reducen la difusión de pistas de baja calidad generadas por AI, y YouTube ahora etiqueta las canciones en cuya creación la AI tiene un papel significativo. “Mi voz es mi historia”, dijo Daddy Yankee."
               }
             ]
           }
@@ -193,121 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "CD Baby에 AI 검수\n사람 검토 전 단계",
-          "body": "CD Baby 새 플랫폼은 사람이 검토하기 전에 AI로 발매 문제를 짚어낸다.",
-          "mini_headline": "CD Baby AI 발매 검수",
+          "headline": "YouTube 완전 AI곡\n구독 수익 배분서 제외",
+          "body": "YouTube가 AI 음성을 탐지하고 AI-generated 곡을 정산에서 뺀다.",
+          "mini_headline": "YouTube, AI 전용곡 정산 제외",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+                "t": "p",
+                "x": "AI가 음악을 바꾸는 가운데 YouTube가 아티스트를 보호하고 보상하는 방식에 관한 세 가지 업데이트를 공개했다. Universal Music Group의 EVP & Chief Digital Officer인 Michael Nash는 “YouTube가 완전히 AI-generated 곡을 구독 수익 배분에서 제외하는 것은 매우 의미 있는 진전이다. 새 도구는 옵트인한 아티스트가 자기 가창 음성을 속여 흉내 낸 콘텐츠를 찾아 삭제를 요청하도록 돕는다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "CD Baby가 AI-powered 발매 검수 기능과 새 분석 대시보드를 갖춘 플랫폼을 다시 선보였다. AI 검수는 제출 과정에 들어가 있으며, 발매작이 사람의 검토 단계에 이르기 전에 잠재적 문제를 짚어낸다."
+                "x": "아티스트 목소리까지 넓힌 유사성 탐지: 이미 많은 아티스트가 YouTube의 유사성 탐지 도구로 자기 얼굴을 쓴 AI-generated 영상을 찾고 있다. YouTube는 아티스트와 대리인을 위해 가창 음성을 탐지하는 새 도구를 배포하기 시작했다. 이 도구는 참여 아티스트의 목소리를 흉내 낸 AI-generated 콘텐츠를 YouTube에서 자동으로 찾아내고, 일치 항목이 나오면 아티스트가 삭제를 요청할지 그대로 둘지 정한다."
               },
               {
                 "t": "p",
-                "x": "D2C 전문 기업인 CD Baby는 \"발매 과정을 대폭 간소화한\" 이 플랫폼이 전문 뮤지션과 크리에이터가 더 쉽게 커리어를 쌓도록 돕기 위해 설계됐다고 밝혔다. 이번 재출시는 스트리밍 사기 방지를 위한 기본 관행을 세우려고 2026년 9월 출범한 IFPI의 Streaming Integrity Initiative(SII)를 회사가 지지한 데 이은 것이다."
+                "x": "인간 아티스트에게 유리한 구독 정산: YouTube는 완전히 AI로 만든 곡을 구독 수익 배분에서 제외하는 변경을 배포하고 있다. 팬이 낸 돈이 더 많이 인간 아티스트에게 돌아가게 하려는 조치다."
               },
               {
                 "t": "p",
-                "x": "CD Baby 대표 Molly Neuman은 \"아티스트는 그런 약속을 중심에 둔 플랫폼, 그리고 지속 가능한 커리어를 쌓도록 돕는 도구와 인프라, 제때 이뤄지는 정산을 누릴 자격이 있다\"며 \"목적을 갖고 발매하고 팬과 연결되는 아티스트를 위해 CD Baby를 다시 만들었고, 그들이 자신의 방식으로 성공하도록 돕고 싶다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "CD Baby는 150곳이 넘는 DSPs에 음원을 공급한다. 아티스트는 권리의 100%를 그대로 보유하고 발매 건당 수수료를 낸다. UMG 계열사가 올해 초 Downtown을 인수한 뒤 Virgin Music Group 소속이 된 CD Baby의 유통, 트렌드, 분석은 Fuga가 지원한다."
+                "x": "아티스트를 우선하는 추천: YouTube와 YouTube Music의 추천은 팬을 사람이 만든 고품질 음악으로 이끌고 AI가 생성한 저품질 곡의 확산을 줄인다. YouTube는 이제 AI가 제작에 상당 부분 관여한 곡에 표시를 붙인다. Daddy Yankee는 “내 목소리는 나의 이야기”라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CD BabyがAI審査\n人の確認前に問題を検出",
-          "body": "再始動したCD Babyの新基盤は、人が確認する前にAIでリリースの問題を洗い出す。",
-          "mini_headline": "CD BabyのAIリリースチェック",
+          "headline": "YouTube、完全AI曲を\nサブスク分配から除外",
+          "body": "YouTubeはAI歌声検出を導入し、AI-generated曲をサブスク分配から外す。",
+          "mini_headline": "YouTube、完全AI曲を分配対象外に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+                "t": "p",
+                "x": "AIが音楽を変えるなか、YouTubeはアーティストを守り、報いるための三つの更新を発表した。Universal Music GroupのEVP & Chief Digital OfficerであるMichael Nashは「YouTubeが完全にAI-generatedな楽曲をサブスクリプションの収益分配から除外するのは、非常に意義ある一歩だ。新ツールは、オプトインしたアーティストが自分の歌声を欺く模倣を見つけ、削除を求める助けにもなる」と述べた。"
               },
               {
                 "t": "p",
-                "x": "CD BabyはAI-poweredのリリースチェックと新しい分析ダッシュボードを備えたプラットフォームを再始動した。AIチェックは提出プロセスに組み込まれ、リリースが人による審査に届く前に潜在的な問題を指摘する。"
+                "x": "アーティストの声にも広がる肖像検出：多くのアーティストはすでにYouTubeの肖像検出ツールで、自分の顔を使ったAI-generatedな動画を探している。YouTubeはアーティストとその代理人向けに、歌声を検出する新ツールの提供を始めた。参加アーティストの声を模したAI-generatedなコンテンツをYouTube上で自動的に探し、一致が見つかると、アーティストが削除を求めるか残すかを選ぶ。"
               },
               {
                 "t": "p",
-                "x": "D2Cを専門とする同社によると、「リリースプロセスを大幅に簡素化した」このプラットフォームは、プロのミュージシャンやクリエイターがより容易にキャリアを築けるよう設計されている。今回の再始動は、ストリーミング不正を防ぐ基本的な慣行を確立するため2026年9月に始まったIFPIのStreaming Integrity Initiative(SII)を同社が支持したことに続くものだ。"
+                "x": "人間のアーティストを優先するサブスク分配：YouTubeは完全にAIによる楽曲をサブスクリプション収益分配から外す変更を展開中で、ファンが払うお金のより多くが人間のアーティストに届くようにする。"
               },
               {
                 "t": "p",
-                "x": "CD Baby社長のMolly Neumanは「アーティストには、その約束を軸に築かれ、持続可能なキャリアを築くためのツール、インフラ、そして適時の支払いを備えたプラットフォームがふさわしい」と述べた。「目的を持ってリリースし、ファンとつながるアーティストのためにCD Babyを作り直した。彼らが自分らしいやり方で成功できるよう支えたい」"
-              },
-              {
-                "t": "p",
-                "x": "CD Babyは150を超えるDSPsに配信している。アーティストは権利を100%保持し、リリースごとに料金を支払う。UMG傘下企業による今年初めのDowntown買収以来Virgin Music Groupの一員となったCD Babyの配信、トレンド、分析はFugaが支えている。"
+                "x": "アーティスト第一の発見：YouTubeとYouTube Musicのレコメンドは、人間が作った高品質な音楽にファンをつなぎ、AIが生成した低品質な楽曲の拡散を抑える。YouTubeは、制作にAIが大きく関わった楽曲にラベルを付けるようにもなった。Daddy Yankeeは「私の声は私の物語だ」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CD Baby加入AI检查\n先于人工审核把关",
-          "body": "CD Baby重新上线的平台会在人工审核前，用AI检查标记潜在发行问题。",
-          "mini_headline": "CD Baby的AI发行检查",
+          "headline": "YouTube将纯AI歌曲\n移出订阅分成",
+          "body": "YouTube推出AI歌声检测，并把纯AI-generated曲目移出订阅分成。",
+          "mini_headline": "YouTube取消纯AI曲目分成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+                "t": "p",
+                "x": "在AI改变音乐之际，YouTube公布了三项保护和回报艺人的更新。Universal Music Group的EVP & Chief Digital Officer Michael Nash表示：“YouTube将完全AI-generated的曲目排除在订阅分成之外，是非常有意义的一步。其新工具还将帮助选择加入的艺人标记欺骗性模仿其歌声的内容并申请删除。”"
               },
               {
                 "t": "p",
-                "x": "CD Baby重新推出平台，加入AI-powered发行检查和全新数据分析面板。AI检查内置于提交流程中，会在发行作品进入人工审核前标记潜在问题。"
+                "x": "肖像检测扩展到艺人声音：许多艺人已在使用YouTube的肖像检测工具，查找使用其面孔的AI-generated视频。YouTube正开始为艺人及其代表推出一款检测歌声的新工具。它会在YouTube上自动扫描模仿参与艺人声音的AI-generated内容；一旦发现匹配，由艺人决定申请删除还是保留。"
               },
               {
                 "t": "p",
-                "x": "这家D2C专业公司表示，该平台具备“大幅简化的发行流程”，旨在帮助专业音乐人和创作者更轻松地发展事业。此次重新推出之前，公司已表态支持IFPI于2026年9月发起的Streaming Integrity Initiative（SII），该倡议旨在建立防范流媒体欺诈的基本做法。"
+                "x": "订阅分成向人类艺人倾斜：YouTube正在推行调整，将完全由AI制作的曲目排除在订阅分成之外，让粉丝支付的更多费用流向人类艺人。"
               },
               {
                 "t": "p",
-                "x": "CD Baby总裁Molly Neuman表示：“艺人理应拥有一个围绕这一承诺打造的平台，配备帮助他们建立可持续事业的工具、基础设施和及时付款。”“我们为有目标地发行作品、与粉丝建立联系的艺人重建了CD Baby，希望帮助他们按自己的方式取得成功。”"
-              },
-              {
-                "t": "p",
-                "x": "CD Baby向超过150个DSPs分发音乐。艺人保留100%的权利，并按每次发行支付费用。自今年早些时候UMG旗下公司收购Downtown以来，CD Baby成为Virgin Music Group的一部分，其发行、趋势和数据分析由Fuga提供支持。"
+                "x": "以艺人为先的发现机制：YouTube和YouTube Music的推荐会把粉丝引向人类创作的高质量音乐，并减少AI生成的低质量曲目传播；YouTube现在还会为AI在创作中发挥重要作用的歌曲加注标签。Daddy Yankee说：“我的声音就是我的故事。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "CD Baby suma controles de AI\nantes de la revisión humana",
-          "body": "La plataforma relanzada de CD Baby aplica controles de AI que señalan posibles problemas antes de la revisión humana.",
-          "mini_headline": "Los controles de AI de CD Baby",
+          "headline": "YouTube excluye las pistas de AI\nde los pagos por suscripción",
+          "body": "YouTube despliega detección de voz cantada por AI y saca las pistas AI-generated de los pagos por suscripción.",
+          "mini_headline": "YouTube recorta pagos a pistas solo AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+                "t": "p",
+                "x": "YouTube comparte tres novedades sobre cómo protege y recompensa a los artistas mientras la AI transforma la música. “YouTube está dando un paso muy significativo al excluir las pistas totalmente AI-generated de los pagos por suscripción. Su nueva herramienta también ayudará a los artistas que se adhieran a señalar imitaciones engañosas de su voz cantada para que se retiren”, dijo Michael Nash, EVP & Chief Digital Officer de Universal Music Group."
               },
               {
                 "t": "p",
-                "x": "CD Baby ha relanzado su plataforma con controles de lanzamiento AI-powered y un nuevo panel de analítica. Los controles de AI están integrados en el proceso de envío y señalan posibles problemas antes de que un lanzamiento llegue a la revisión humana."
+                "x": "Detección de semejanza, ahora para la voz del artista: muchos artistas ya usan la herramienta de detección de semejanza de YouTube para encontrar videos AI-generated que usan su rostro, y YouTube empieza a desplegar una nueva herramienta para artistas y sus representantes que detecta voces cantadas. Rastrea automáticamente YouTube en busca de contenido AI-generated que simule la voz de un artista participante; cuando encuentra una coincidencia, el artista decide si solicita la retirada o lo deja publicado."
               },
               {
                 "t": "p",
-                "x": "La especialista en D2C afirma que la plataforma, que ofrece un \"proceso de lanzamiento drásticamente simplificado\", está pensada para ayudar a músicos profesionales y creadores a desarrollar sus carreras con más facilidad. El relanzamiento llega después de que la compañía respaldara la Streaming Integrity Initiative (SII) de IFPI, lanzada en septiembre de 2026 para establecer prácticas básicas contra el fraude en streaming."
+                "x": "Pagos por suscripción que favorecen a los artistas humanos: YouTube está desplegando cambios para excluir de los pagos por suscripción las pistas hechas íntegramente con AI, de modo que una mayor parte de lo que pagan los fans llegue a artistas humanos."
               },
               {
                 "t": "p",
-                "x": "\"Los artistas merecen una plataforma construida en torno a ese compromiso, con las herramientas, la infraestructura y los pagos puntuales que les ayuden a construir carreras sostenibles\", dijo la presidenta de CD Baby, Molly Neuman. \"Reconstruimos CD Baby para artistas que publican con un propósito y conectan con sus fans, y queremos ayudarlos a triunfar en sus propios términos\"."
-              },
-              {
-                "t": "p",
-                "x": "CD Baby distribuye a más de 150 DSPs. Los artistas conservan el 100% de la propiedad de sus derechos y pagan una tarifa por lanzamiento. Parte de Virgin Music Group desde que la compañía de UMG adquirió Downtown a principios de este año, CD Baby cuenta con el apoyo de Fuga en distribución, tendencias y analítica."
+                "x": "Un descubrimiento que prioriza a los artistas: las recomendaciones de YouTube y YouTube Music conectan a los fans con música de alta calidad hecha por personas y reducen la difusión de pistas de baja calidad generadas por AI, y YouTube ahora etiqueta las canciones en cuya creación la AI tiene un papel significativo. “Mi voz es mi historia”, dijo Daddy Yankee."
               }
             ]
           }
@@ -315,15 +275,15 @@
       }
     },
     {
-      "id": "prs-koda-suno-suit",
+      "id": "distrokid-umg-dismiss-motion",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "PRS, Koda의\nSuno 소송에 합류",
-      "body": "UK PRS for Music가 Koda와 손잡고 Suno 소송에 뛰어들었다.",
-      "mini_headline": "PRS, Suno 소송 합류",
+      "headline": "DistroKid UMG의\nAI 슬롭 소송 기각 신청",
+      "body": "DistroKid는 UMG AI-slop 소송이 경쟁 견제용이라며 기각을 청했다.",
+      "mini_headline": "DistroKid, UMG 소송 기각 신청",
       "tool": "Music",
-      "source": "Complete Music Update",
-      "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
+      "source": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -331,173 +291,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+            "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
           },
           {
             "t": "p",
-            "x": "UK 작곡가 저작권 관리 단체 PRS가 덴마크의 동종 단체 Koda가 덴마크 법원에서 Suno를 상대로 낸 저작권 침해 소송에 합류한다고 발표했다."
+            "x": "DistroKid가 Universal Music Group이 낸 소송을 기각해 달라고 US 연방법원에 요청했다. 금요일(December 4) Delaware 연방법원에 낸 신청서에서 UMG가 경쟁사를 해치려고 소송을 쓴다고 비판했다. UMG 자체 유통 사업도 같은 비판을 피할 수 없고, New York 법원이 비슷한 저작권 사건에서 이미 DistroKid의 손을 들어줬다는 점도 짚었다."
           },
           {
             "t": "p",
-            "x": "두 단체는 힘을 합쳐 Suno에 맞설 \"증거를 강화\"하겠다고 밝혔다. 증거에는 이제 이 AI 플랫폼이 PRS 회원의 곡을 베껴 생성한 트랙들도 들어간다. A-ha의 'Take On Me', Coldplay의 'Fix You', Oasis의 'Wonderwall', Wham!의 'Last Christmas' 등이다."
+            "x": "DistroKid는 독립 아티스트 사백만 명 이상의 곡을 맡아 전체 신곡의 약 30–40%를 유통한다고 밝혔다. “DistroKid의 뛰어난 가치 제안을 꺾고 소속 아티스트의 로열티를 빼앗으려고 UMG가 이 소송을 냈다.”"
           },
           {
             "t": "p",
-            "x": "PRS CEO Ben McOwen Wilson은 \"Suno의 기생적 제품은 전적으로 인간 창작자의 작품에 기대는 기술로 수십억 달러의 가치를 만들어냈다\"고 말했다. Koda 대표 Gorm Arildsen은 \"냉소적으로 약탈해서는 제대로 작동하는 AI 시장에 이를 수 없다\"고 덧붙였다."
-          },
-          {
-            "t": "p",
-            "x": "Koda는 지난해 학습, 유럽 내 모델 제공, 모방 트랙 생성을 문제 삼아 처음 Suno를 고소했다. Suno는 독일 GEMA와 캐나다 SOCAN에게도 소송을 당했다. GEMA 사건은 이미 재판에 들어갔고 지금까지는 GEMA가 앞서 있다."
+            "x": "UMG는 September 15 소송을 내면서 이 유통사가 “AI-generated ‘slop’으로 플랫폼을 뒤덮는다”고 비판했고, 침해 저작물 한 건당 최대 USD $150,000를 청구했다. DistroKid는 소장이 12개월 동안 약 8,000곡을 낸 계정 보유자 세 명을 지목했지만 AI 생성 혐의는 그중 두 명에게만 걸었고, 어느 쪽도 UMG 음원을 침해했다고 주장하지 않았다고 반박한다. 자동화된 배포 시스템은 ‘volitional(의도적)’ 침해 행위가 아니고, UMG 계열사인 CD Baby, FUGA, Soundrop도 비슷한 플랫폼을 운영한다는 주장도 폈다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "PRS joins Koda in\nits lawsuit against Suno",
-          "body": "UK society PRS for Music joined Koda's suit against Suno, adding evidence of soundalikes of Coldplay and Oasis songs.",
-          "mini_headline": "PRS joins Suno lawsuit",
+          "headline": "DistroKid moves to dismiss\nUMG's AI slop lawsuit",
+          "body": "DistroKid moved to dismiss UMG's AI-slop lawsuit, arguing Universal filed it to hobble a competing distributor.",
+          "mini_headline": "DistroKid seeks UMG suit dismissal",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
               },
               {
                 "t": "p",
-                "x": "UK songwriter collecting society PRS has announced it is joining its Danish counterpart Koda in its copyright infringement lawsuit against Suno through the courts in Denmark."
+                "x": "DistroKid has asked a US federal court to throw out the lawsuit filed against it by Universal Music Group, filing its motion to dismiss in Delaware federal court on Friday (December 4). Its brief accuses UMG of using the lawsuit to hurt a competitor, argues UMG's own distribution businesses are open to the same criticisms, and notes a New York court already sided with it in a similar copyright case."
               },
               {
                 "t": "p",
-                "x": "The two organisations say collaborating will \"enhance the evidence\" against Suno. That evidence now includes tracks generated on the AI platform that copy songs written by PRS members, including 'Take On Me' by A-ha, 'Fix You' by Coldplay, 'Wonderwall' by Oasis and 'Last Christmas' by Wham!"
+                "x": "DistroKid says it distributes about 30–40% of all new music, for more than four million independent artists. “To hobble DistroKid's superior value proposition and take royalties away from its artists, UMG filed this lawsuit.”"
               },
               {
                 "t": "p",
-                "x": "PRS CEO Ben McOwen Wilson says \"Suno's parasitic product has generated billions of dollars in value from a technology entirely dependent on the works of human creators\". Koda chief Gorm Arildsen adds: \"you can't cynically loot your way to a functioning AI market.\""
-              },
-              {
-                "t": "p",
-                "x": "Koda first sued Suno last year over training, making its model available in Europe and generating copycat tracks. Suno has also been sued by GEMA in Germany and SOCAN in Canada; the GEMA case has already got to trial, with the society so far winning."
+                "x": "UMG sued on September 15, accusing the distributor of “flooding platforms with AI-generated ‘slop’” and seeking up to USD $150,000 per infringed work. DistroKid counters that the complaint identifies three account holders who released roughly 8,000 tracks in 12 months, alleges AI generation by only two, and does not allege either infringed UMG's recordings. It also argues its automated delivery systems are not ‘volitional’ acts of infringement, and that UMG affiliates CD Baby, FUGA and Soundrop run similar platforms."
               }
             ]
           }
         },
         "ko": {
-          "headline": "PRS, Koda의\nSuno 소송에 합류",
-          "body": "UK PRS for Music가 Koda와 손잡고 Suno 소송에 뛰어들었다.",
-          "mini_headline": "PRS, Suno 소송 합류",
+          "headline": "DistroKid UMG의\nAI 슬롭 소송 기각 신청",
+          "body": "DistroKid는 UMG AI-slop 소송이 경쟁 견제용이라며 기각을 청했다.",
+          "mini_headline": "DistroKid, UMG 소송 기각 신청",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
               },
               {
                 "t": "p",
-                "x": "UK 작곡가 저작권 관리 단체 PRS가 덴마크의 동종 단체 Koda가 덴마크 법원에서 Suno를 상대로 낸 저작권 침해 소송에 합류한다고 발표했다."
+                "x": "DistroKid가 Universal Music Group이 낸 소송을 기각해 달라고 US 연방법원에 요청했다. 금요일(December 4) Delaware 연방법원에 낸 신청서에서 UMG가 경쟁사를 해치려고 소송을 쓴다고 비판했다. UMG 자체 유통 사업도 같은 비판을 피할 수 없고, New York 법원이 비슷한 저작권 사건에서 이미 DistroKid의 손을 들어줬다는 점도 짚었다."
               },
               {
                 "t": "p",
-                "x": "두 단체는 힘을 합쳐 Suno에 맞설 \"증거를 강화\"하겠다고 밝혔다. 증거에는 이제 이 AI 플랫폼이 PRS 회원의 곡을 베껴 생성한 트랙들도 들어간다. A-ha의 'Take On Me', Coldplay의 'Fix You', Oasis의 'Wonderwall', Wham!의 'Last Christmas' 등이다."
+                "x": "DistroKid는 독립 아티스트 사백만 명 이상의 곡을 맡아 전체 신곡의 약 30–40%를 유통한다고 밝혔다. “DistroKid의 뛰어난 가치 제안을 꺾고 소속 아티스트의 로열티를 빼앗으려고 UMG가 이 소송을 냈다.”"
               },
               {
                 "t": "p",
-                "x": "PRS CEO Ben McOwen Wilson은 \"Suno의 기생적 제품은 전적으로 인간 창작자의 작품에 기대는 기술로 수십억 달러의 가치를 만들어냈다\"고 말했다. Koda 대표 Gorm Arildsen은 \"냉소적으로 약탈해서는 제대로 작동하는 AI 시장에 이를 수 없다\"고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "Koda는 지난해 학습, 유럽 내 모델 제공, 모방 트랙 생성을 문제 삼아 처음 Suno를 고소했다. Suno는 독일 GEMA와 캐나다 SOCAN에게도 소송을 당했다. GEMA 사건은 이미 재판에 들어갔고 지금까지는 GEMA가 앞서 있다."
+                "x": "UMG는 September 15 소송을 내면서 이 유통사가 “AI-generated ‘slop’으로 플랫폼을 뒤덮는다”고 비판했고, 침해 저작물 한 건당 최대 USD $150,000를 청구했다. DistroKid는 소장이 12개월 동안 약 8,000곡을 낸 계정 보유자 세 명을 지목했지만 AI 생성 혐의는 그중 두 명에게만 걸었고, 어느 쪽도 UMG 음원을 침해했다고 주장하지 않았다고 반박한다. 자동화된 배포 시스템은 ‘volitional(의도적)’ 침해 행위가 아니고, UMG 계열사인 CD Baby, FUGA, Soundrop도 비슷한 플랫폼을 운영한다는 주장도 폈다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "PRSがKodaの\nSuno訴訟に合流",
-          "body": "UK PRS for MusicがKodaのSuno訴訟に加わり証拠を補強した。",
-          "mini_headline": "PRSがSuno訴訟に参加",
+          "headline": "DistroKid、UMGの\nAIスロップ訴訟で却下申立て",
+          "body": "DistroKidはUMGのAI-slop訴訟を競合つぶしと主張し、却下を申し立てた。",
+          "mini_headline": "DistroKid、UMG訴訟の却下を申立て",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
               },
               {
                 "t": "p",
-                "x": "UKの作詞作曲家著作権管理団体PRSは、デンマークの同種団体KodaがデンマークでSunoを相手取って起こした著作権侵害訴訟に加わると発表した。"
+                "x": "DistroKidは、Universal Music Groupに起こされた訴訟を退けるようUS連邦裁判所に求め、金曜日（December 4）にDelaware連邦裁判所へ却下申立てを提出した。申立書は、UMGが競合を傷つけるために訴訟を利用していると非難し、UMG自身の流通事業も同じ批判を免れないと主張したうえで、New Yorkの裁判所が類似の著作権訴訟ですでにDistroKid側に立つ判断を示したと指摘している。"
               },
               {
                 "t": "p",
-                "x": "両団体は、連携によってSunoに対する「証拠を強化」できるとしている。証拠には現在、PRS会員が書いた楽曲を模倣した、このAIプラットフォームで生成されたトラックが含まれる。A-haの'Take On Me'、Coldplayの'Fix You'、Oasisの'Wonderwall'、Wham!の'Last Christmas'などだ。"
+                "x": "DistroKidは、四百万を超えるインディペンデントアーティストのために、全新曲の約30–40%を配信していると述べる。「DistroKidの優れた価値提案をくじき、所属アーティストからロイヤルティを奪うために、UMGはこの訴訟を起こした」"
               },
               {
                 "t": "p",
-                "x": "PRS CEOのBen McOwen Wilsonは「Sunoの寄生的な製品は、人間のクリエイターの作品に完全に依存した技術から数十億ドルの価値を生み出してきた」と述べた。Koda代表のGorm Arildsenは「冷笑的な略奪によって、機能するAI市場にたどり着くことはできない」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "Kodaは昨年、学習、欧州でのモデル提供、模倣トラックの生成をめぐって初めてSunoを提訴した。SunoはドイツのGEMAとカナダのSOCANからも提訴されている。GEMAの訴訟はすでに審理に入り、これまでのところ同団体が勝訴している。"
+                "x": "UMGはSeptember 15に提訴し、同社が「AI-generatedな『slop』でプラットフォームをあふれさせている」と非難して、侵害作品ごとに最大USD $150,000を求めた。DistroKidは、訴状が12か月で約8,000曲を出した三人のアカウント保有者を挙げながら、AI生成を主張したのは二人だけで、いずれもUMGの録音を侵害したとは主張していないと反論する。さらに、自動配信システムは『volitional（意図的）』な侵害行為ではなく、UMG傘下のCD Baby、FUGA、Soundropも同様のプラットフォームを運営していると主張している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "PRS加入Koda\n对Suno的诉讼",
-          "body": "UK PRS for Music加入Koda对Suno的诉讼，并补充新证据。",
-          "mini_headline": "PRS加入Suno诉讼",
+          "headline": "DistroKid请求驳回\nUMG的AI垃圾曲诉讼",
+          "body": "DistroKid请求驳回UMG的AI-slop诉讼，称Universal意在打压对手。",
+          "mini_headline": "DistroKid请求驳回UMG诉讼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
               },
               {
                 "t": "p",
-                "x": "UK词曲作者版权集体管理组织PRS宣布，将加入丹麦同类组织Koda通过丹麦法院对Suno提起的版权侵权诉讼。"
+                "x": "DistroKid已请求US联邦法院驳回Universal Music Group对其提起的诉讼，并于周五（December 4）向Delaware联邦法院提交驳回动议。其书状指责UMG利用诉讼打击竞争对手，认为UMG自身的发行业务同样难逃类似批评，并指出New York一家法院此前已在一宗类似版权案中站在DistroKid一边。"
               },
               {
                 "t": "p",
-                "x": "两家组织表示，合作将“增强”针对Suno的证据。这些证据现已包括在该AI平台上生成、抄袭PRS会员创作歌曲的曲目，涉及A-ha的'Take On Me'、Coldplay的'Fix You'、Oasis的'Wonderwall'以及Wham!的'Last Christmas'。"
+                "x": "DistroKid称，其为四百多万独立艺人发行了全部新音乐的约30–40%。“为了打压DistroKid更优的价值主张、夺走其艺人的版税，UMG提起了这起诉讼。”"
               },
               {
                 "t": "p",
-                "x": "PRS CEO Ben McOwen Wilson表示：“Suno的寄生性产品依靠一项完全依赖人类创作者作品的技术，创造了数十亿美元的价值。”Koda负责人Gorm Arildsen补充说：“靠玩世不恭的掠夺，无法走向一个运转良好的AI市场。”"
-              },
-              {
-                "t": "p",
-                "x": "Koda去年首次起诉Suno，理由涉及模型训练、在欧洲提供模型以及生成模仿曲目。Suno还在德国被GEMA起诉、在加拿大被SOCAN起诉；GEMA案已进入审理，目前该组织处于胜诉一方。"
+                "x": "UMG于September 15起诉，指控这家发行商“用AI-generated的‘slop’淹没各平台”，并就每件侵权作品索赔最高USD $150,000。DistroKid反驳称，起诉书点名的三名账户持有人在12个月内发行了约8,000首曲目，其中仅指控两人使用AI生成，且未指控任何一人侵犯UMG的录音。它还主张，其自动化分发系统并非‘volitional’（有意）的侵权行为，而UMG旗下的CD Baby、FUGA和Soundrop也在运营类似平台。"
               }
             ]
           }
         },
         "es": {
-          "headline": "PRS se suma a Koda en\nsu demanda contra Suno",
-          "body": "PRS for Music (UK) se sumó a la demanda de Koda contra Suno con pruebas de copias de Coldplay y Oasis.",
-          "mini_headline": "PRS se suma a la demanda contra Suno",
+          "headline": "DistroKid pide desestimar la\ndemanda de UMG por AI slop",
+          "body": "DistroKid pidió desestimar la demanda de UMG por AI-slop: dice que Universal busca frenar a un rival.",
+          "mini_headline": "DistroKid pide desestimar la demanda de UMG",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
               },
               {
                 "t": "p",
-                "x": "La sociedad de gestión de derechos de compositores de UK, PRS, ha anunciado que se une a su homóloga danesa Koda en su demanda por infracción de derechos de autor contra Suno ante los tribunales de Dinamarca."
+                "x": "DistroKid pidió a un tribunal federal de Estados Unidos (US) que desestime la demanda presentada en su contra por Universal Music Group, con una moción de desestimación registrada el viernes (4 de diciembre) ante el tribunal federal de Delaware. Su escrito acusa a UMG de usar la demanda para perjudicar a un competidor, sostiene que los propios negocios de distribución de UMG están expuestos a las mismas críticas y recuerda que un tribunal de New York ya le dio la razón en un caso similar de derechos de autor."
               },
               {
                 "t": "p",
-                "x": "Las dos organizaciones afirman que colaborar \"reforzará las pruebas\" contra Suno. Esas pruebas incluyen ahora pistas generadas en la plataforma de AI que copian canciones escritas por miembros de PRS, como 'Take On Me' de A-ha, 'Fix You' de Coldplay, 'Wonderwall' de Oasis y 'Last Christmas' de Wham!"
+                "x": "DistroKid afirma que distribuye cerca del 30–40% de toda la música nueva, para más de cuatro millones de artistas independientes. “Para frenar la propuesta de valor superior de DistroKid y quitar regalías a sus artistas, UMG presentó esta demanda”."
               },
               {
                 "t": "p",
-                "x": "El CEO de PRS, Ben McOwen Wilson, afirma que \"el producto parasitario de Suno ha generado miles de millones de dólares en valor a partir de una tecnología que depende por completo de las obras de creadores humanos\". El responsable de Koda, Gorm Arildsen, añade: \"no se puede llegar a un mercado de AI que funcione saqueando con cinismo\"."
-              },
-              {
-                "t": "p",
-                "x": "Koda demandó por primera vez a Suno el año pasado por el entrenamiento, por ofrecer su modelo en Europa y por generar pistas imitadoras. Suno también ha sido demandada por GEMA en Alemania y SOCAN en Canadá; el caso de GEMA ya ha llegado a juicio y, por ahora, la sociedad va ganando."
+                "x": "UMG demandó el 15 de septiembre, acusó a la distribuidora de “inundar las plataformas con ‘slop’ AI-generated” y reclama hasta USD $150,000 por obra infringida. DistroKid replica que la demanda identifica a tres titulares de cuentas que publicaron unas 8,000 pistas en 12 meses, atribuye generación con AI solo a dos y no alega que ninguno infringiera grabaciones de UMG. También sostiene que sus sistemas automatizados de entrega no son actos ‘volitional’ (voluntarios) de infracción, y que las filiales de UMG CD Baby, FUGA y Soundrop operan plataformas similares."
               }
             ]
           }
@@ -505,121 +441,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "PRS, Koda의\nSuno 소송에 합류",
-          "body": "UK PRS for Music가 Koda의 Suno 저작권 소송에 합류했다.",
-          "mini_headline": "PRS, Suno 소송 합류",
+          "headline": "DistroKid UMG의\nAI 슬롭 소송 기각 신청",
+          "body": "DistroKid는 UMG AI-slop 소송이 경쟁 견제용이라며 기각을 청했다.",
+          "mini_headline": "DistroKid, UMG 소송 기각 신청",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
               },
               {
                 "t": "p",
-                "x": "UK 작곡가 저작권 관리 단체 PRS가 덴마크의 같은 성격 단체 Koda가 덴마크 법원에서 Suno를 상대로 진행 중인 저작권 침해 소송에 합류한다고 발표했다."
+                "x": "DistroKid가 US 연방법원에 Universal Music Group이 제기한 소송을 기각해 달라고 요청했다. 금요일(December 4) Delaware 연방법원에 기각 신청서를 냈다. 신청서는 UMG가 경쟁사를 해치려고 소송을 이용한다고 비판하고, UMG 자체 유통 사업도 같은 비판에서 자유롭지 않다고 주장하며, New York 법원이 이미 비슷한 저작권 사건에서 DistroKid의 손을 들어줬다고 짚었다."
               },
               {
                 "t": "p",
-                "x": "두 단체는 협력으로 Suno에 대한 \"증거를 강화\"하겠다고 밝혔다. 증거에는 이제 PRS 회원이 쓴 곡을 베낀, 이 AI 플랫폼에서 생성된 트랙들이 포함된다. A-ha의 'Take On Me', Coldplay의 'Fix You', Oasis의 'Wonderwall', Wham!의 'Last Christmas' 등이다."
+                "x": "DistroKid는 사백만 명이 넘는 독립 아티스트를 위해 전체 신곡의 약 30–40%를 유통한다고 밝혔다. “DistroKid의 뛰어난 가치 제안을 꺾고 소속 아티스트의 로열티를 빼앗으려고 UMG가 이 소송을 냈다.”"
               },
               {
                 "t": "p",
-                "x": "PRS CEO Ben McOwen Wilson은 \"Suno의 기생적 제품은 전적으로 인간 창작자의 작품에 기대는 기술로 수십억 달러의 가치를 만들어냈다\"고 말했다. Koda 대표 Gorm Arildsen은 \"냉소적으로 약탈해서는 제대로 작동하는 AI 시장에 이를 수 없다\"고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "Koda는 지난해 학습, 유럽 내 모델 제공, 모방 트랙 생성을 문제 삼아 처음 Suno를 고소했다. Suno는 독일의 GEMA와 캐나다의 SOCAN에게도 소송을 당했다. GEMA 사건은 이미 재판에 들어갔고, 지금까지는 GEMA가 이기고 있다."
+                "x": "UMG는 September 15에 소송을 내며 이 유통사가 “AI-generated ‘slop’으로 플랫폼을 뒤덮는다”고 비판했고, 침해 저작물마다 최대 USD $150,000를 청구했다. DistroKid는 소장이 12개월 동안 약 8,000곡을 낸 계정 보유자 세 명을 지목했지만 AI 생성 혐의는 그중 두 명에게만 제기했고, 어느 쪽도 UMG 음원을 침해했다고 주장하지 않았다고 반박한다. 또 자동화된 배포 시스템은 ‘volitional(의도적)’ 침해 행위가 아니며, UMG 계열사인 CD Baby, FUGA, Soundrop도 비슷한 플랫폼을 운영한다고 주장한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "PRSがKodaの\nSuno訴訟に合流",
-          "body": "UK PRS for MusicがKodaのSuno訴訟に加わり証拠を補強した。",
-          "mini_headline": "PRSがSuno訴訟に参加",
+          "headline": "DistroKid、UMGの\nAIスロップ訴訟で却下申立て",
+          "body": "DistroKidはUMGのAI-slop訴訟を競合つぶしと主張し、却下を申し立てた。",
+          "mini_headline": "DistroKid、UMG訴訟の却下を申立て",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
               },
               {
                 "t": "p",
-                "x": "UKの作詞作曲家著作権管理団体PRSは、デンマークの同種団体KodaがデンマークでSunoを相手取って起こした著作権侵害訴訟に加わると発表した。"
+                "x": "DistroKidは、Universal Music Groupに起こされた訴訟を退けるようUS連邦裁判所に求め、金曜日（December 4）にDelaware連邦裁判所へ却下申立てを提出した。申立書は、UMGが競合を傷つけるために訴訟を利用していると非難し、UMG自身の流通事業も同じ批判を免れないと主張したうえで、New Yorkの裁判所が類似の著作権訴訟ですでにDistroKid側に立つ判断を示したと指摘している。"
               },
               {
                 "t": "p",
-                "x": "両団体は、連携によってSunoに対する「証拠を強化」できるとしている。証拠には現在、PRS会員が書いた楽曲を模倣した、このAIプラットフォームで生成されたトラックが含まれる。A-haの'Take On Me'、Coldplayの'Fix You'、Oasisの'Wonderwall'、Wham!の'Last Christmas'などだ。"
+                "x": "DistroKidは、四百万を超えるインディペンデントアーティストのために、全新曲の約30–40%を配信していると述べる。「DistroKidの優れた価値提案をくじき、所属アーティストからロイヤルティを奪うために、UMGはこの訴訟を起こした」"
               },
               {
                 "t": "p",
-                "x": "PRS CEOのBen McOwen Wilsonは「Sunoの寄生的な製品は、人間のクリエイターの作品に完全に依存した技術から数十億ドルの価値を生み出してきた」と述べた。Koda代表のGorm Arildsenは「冷笑的な略奪によって、機能するAI市場にたどり着くことはできない」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "Kodaは昨年、学習、欧州でのモデル提供、模倣トラックの生成をめぐって初めてSunoを提訴した。SunoはドイツのGEMAとカナダのSOCANからも提訴されている。GEMAの訴訟はすでに審理に入り、これまでのところ同団体が勝訴している。"
+                "x": "UMGはSeptember 15に提訴し、同社が「AI-generatedな『slop』でプラットフォームをあふれさせている」と非難して、侵害作品ごとに最大USD $150,000を求めた。DistroKidは、訴状が12か月で約8,000曲を出した三人のアカウント保有者を挙げながら、AI生成を主張したのは二人だけで、いずれもUMGの録音を侵害したとは主張していないと反論する。さらに、自動配信システムは『volitional（意図的）』な侵害行為ではなく、UMG傘下のCD Baby、FUGA、Soundropも同様のプラットフォームを運営していると主張している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "PRS加入Koda\n对Suno的诉讼",
-          "body": "UK PRS for Music加入Koda对Suno的诉讼，并补充新证据。",
-          "mini_headline": "PRS加入Suno诉讼",
+          "headline": "DistroKid请求驳回\nUMG的AI垃圾曲诉讼",
+          "body": "DistroKid请求驳回UMG的AI-slop诉讼，称Universal意在打压对手。",
+          "mini_headline": "DistroKid请求驳回UMG诉讼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
               },
               {
                 "t": "p",
-                "x": "UK词曲作者版权集体管理组织PRS宣布，将加入丹麦同类组织Koda通过丹麦法院对Suno提起的版权侵权诉讼。"
+                "x": "DistroKid已请求US联邦法院驳回Universal Music Group对其提起的诉讼，并于周五（December 4）向Delaware联邦法院提交驳回动议。其书状指责UMG利用诉讼打击竞争对手，认为UMG自身的发行业务同样难逃类似批评，并指出New York一家法院此前已在一宗类似版权案中站在DistroKid一边。"
               },
               {
                 "t": "p",
-                "x": "两家组织表示，合作将“增强”针对Suno的证据。这些证据现已包括在该AI平台上生成、抄袭PRS会员创作歌曲的曲目，涉及A-ha的'Take On Me'、Coldplay的'Fix You'、Oasis的'Wonderwall'以及Wham!的'Last Christmas'。"
+                "x": "DistroKid称，其为四百多万独立艺人发行了全部新音乐的约30–40%。“为了打压DistroKid更优的价值主张、夺走其艺人的版税，UMG提起了这起诉讼。”"
               },
               {
                 "t": "p",
-                "x": "PRS CEO Ben McOwen Wilson表示：“Suno的寄生性产品依靠一项完全依赖人类创作者作品的技术，创造了数十亿美元的价值。”Koda负责人Gorm Arildsen补充说：“靠玩世不恭的掠夺，无法走向一个运转良好的AI市场。”"
-              },
-              {
-                "t": "p",
-                "x": "Koda去年首次起诉Suno，理由涉及模型训练、在欧洲提供模型以及生成模仿曲目。Suno还在德国被GEMA起诉、在加拿大被SOCAN起诉；GEMA案已进入审理，目前该组织处于胜诉一方。"
+                "x": "UMG于September 15起诉，指控这家发行商“用AI-generated的‘slop’淹没各平台”，并就每件侵权作品索赔最高USD $150,000。DistroKid反驳称，起诉书点名的三名账户持有人在12个月内发行了约8,000首曲目，其中仅指控两人使用AI生成，且未指控任何一人侵犯UMG的录音。它还主张，其自动化分发系统并非‘volitional’（有意）的侵权行为，而UMG旗下的CD Baby、FUGA和Soundrop也在运营类似平台。"
               }
             ]
           }
         },
         "es": {
-          "headline": "PRS se suma a Koda en\nsu demanda contra Suno",
-          "body": "PRS for Music (UK) se sumó a la demanda de Koda contra Suno con pruebas de copias de Coldplay y Oasis.",
-          "mini_headline": "PRS se suma a la demanda contra Suno",
+          "headline": "DistroKid pide desestimar la\ndemanda de UMG por AI slop",
+          "body": "DistroKid pidió desestimar la demanda de UMG por AI-slop: dice que Universal busca frenar a un rival.",
+          "mini_headline": "DistroKid pide desestimar la demanda de UMG",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/suno-anthropic-roundhill.png"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
               },
               {
                 "t": "p",
-                "x": "La sociedad de gestión de derechos de compositores de UK, PRS, ha anunciado que se une a su homóloga danesa Koda en su demanda por infracción de derechos de autor contra Suno ante los tribunales de Dinamarca."
+                "x": "DistroKid pidió a un tribunal federal de Estados Unidos (US) que desestime la demanda presentada en su contra por Universal Music Group, con una moción de desestimación registrada el viernes (4 de diciembre) ante el tribunal federal de Delaware. Su escrito acusa a UMG de usar la demanda para perjudicar a un competidor, sostiene que los propios negocios de distribución de UMG están expuestos a las mismas críticas y recuerda que un tribunal de New York ya le dio la razón en un caso similar de derechos de autor."
               },
               {
                 "t": "p",
-                "x": "Las dos organizaciones afirman que colaborar \"reforzará las pruebas\" contra Suno. Esas pruebas incluyen ahora pistas generadas en la plataforma de AI que copian canciones escritas por miembros de PRS, como 'Take On Me' de A-ha, 'Fix You' de Coldplay, 'Wonderwall' de Oasis y 'Last Christmas' de Wham!"
+                "x": "DistroKid afirma que distribuye cerca del 30–40% de toda la música nueva, para más de cuatro millones de artistas independientes. “Para frenar la propuesta de valor superior de DistroKid y quitar regalías a sus artistas, UMG presentó esta demanda”."
               },
               {
                 "t": "p",
-                "x": "El CEO de PRS, Ben McOwen Wilson, afirma que \"el producto parasitario de Suno ha generado miles de millones de dólares en valor a partir de una tecnología que depende por completo de las obras de creadores humanos\". El responsable de Koda, Gorm Arildsen, añade: \"no se puede llegar a un mercado de AI que funcione saqueando con cinismo\"."
-              },
-              {
-                "t": "p",
-                "x": "Koda demandó por primera vez a Suno el año pasado por el entrenamiento, por ofrecer su modelo en Europa y por generar pistas imitadoras. Suno también ha sido demandada por GEMA en Alemania y SOCAN en Canadá; el caso de GEMA ya ha llegado a juicio y, por ahora, la sociedad va ganando."
+                "x": "UMG demandó el 15 de septiembre, acusó a la distribuidora de “inundar las plataformas con ‘slop’ AI-generated” y reclama hasta USD $150,000 por obra infringida. DistroKid replica que la demanda identifica a tres titulares de cuentas que publicaron unas 8,000 pistas en 12 meses, atribuye generación con AI solo a dos y no alega que ninguno infringiera grabaciones de UMG. También sostiene que sus sistemas automatizados de entrega no son actos ‘volitional’ (voluntarios) de infracción, y que las filiales de UMG CD Baby, FUGA y Soundrop operan plataformas similares."
               }
             ]
           }
@@ -627,351 +547,321 @@
       }
     },
     {
-      "id": "giglab-venue-booking",
-      "source_lang": "en",
+      "id": "yna-ai-copyright-forum",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Gig Lab, 공연 예약\n위험 줄일 AI 개발",
-      "body": "UK 플랫폼 Gig Lab이 소규모 공연장 예약 위험을 덜 AI 도구를 만든다.",
-      "mini_headline": "공연 예약 위험 줄이는 AI",
+      "headline": "AI 활용곡 1위 시대\n저작권법 개정 논의",
+      "body": "국회에서 AI 활용 저작물의 저작권 인정 기준을 논의하는 토론회가 열렸다.",
+      "mini_headline": "AI곡 저작권법 개정 논의",
       "tool": "Music",
-      "source": "Hypebot",
-      "url": "https://www.hypebot.com/could-ai-save-small-music-venues-from-bad-booking-decisions/",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204147800005",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+            "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+            "cap": "'AI 활용 저작물의 저작권 인정 기준과 입법 과제' 토론회 [한국음악저작권협회 제공. 재판매 및 DB 금지]"
           },
           {
             "t": "p",
-            "x": "Sunderland의 라이브 음악 플랫폼 Gig Lab이 Innovate UK 자금을 받아 독립 프로모터와 공연장용 AI-assisted 도구를 개발한다. 회사는 2027년 Northumbria University, 기술 파트너 Sauce와 12개월간 개발·테스트 프로그램을 진행한다. 인공지능이 공연장의 근거 있는 예약 결정을 돕고 재정 위험을 줄이며 UK 투어 순회망을 넓히는 데 어떻게 쓰일지 살핀다."
+            "x": "인공지능(AI)을 활용한 노래가 각종 음악 차트에서 1위를 하는 시대, 이에 걸맞은 저작권법 개정을 논의하는 자리가 마련됐다. 한국음악저작권협회(음저협)는 4일 오후 서울 국회의원회관에서 무소속 최혁진 의원 주최로 'AI 활용 저작물의 저작권 인정 기준과 입법 과제' 토론회가 열렸다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "Music Venue Trust의 2025년 연례 보고서를 보면 UK 풀뿌리 공연장의 평균 이익률은 2.5%에 그쳤고 절반 이상은 이익을 내지 못했다. Gig Lab이 내놓은 기술은 지능형 아티스트-공연장 매칭과 통합 이벤트 관리 도구로 이런 불확실성을 얼마간 덜어 보려 한다."
-          },
-          {
-            "t": "img",
-            "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+            "x": "음저협 등 국내 6개 음악 권리자단체로 구성된 'K-음악 권리자단체 상생위원회'가 행사를 주관했다. 이번 토론회는 음악산업계와 창작자·전문가를 중심으로 이어 온 AI 활용 음악의 저작권 관련 논의를 구체적인 입법 과제로 발전시키고자 마련됐다. 최혁진 의원은 AI 활용 저작물의 저작권 인정 기준을 명확히 하는 저작권법 개정안, 이른바 '머무르법'의 입법을 추진하고 있다."
           },
           {
             "t": "p",
-            "x": "과거 티켓 판매량, 스트리밍 수치, 관객 행동을 주로 학습한 알고리즘은 이미 자리 잡은 아티스트와 익숙한 장르, 검증된 시장 쪽으로 기울기 쉽다. 다행히 Gig Lab은 사람이 이끄는 인공지능을 내세우며 이 기술을 업계 전문성의 대체재가 아닌 보완재로 본다."
+            "x": "이시하 음저협 회장은 'AI 활용 음악의 저작권 인정 기준에 대한 고찰'을 주제로 한 발제에서 기존 음악 제작 방식과 AI를 활용한 방식을 비교해 인간의 창작적 기여를 어디까지 인정할 수 있는지 짚어보고, 음악산업 현장에 적용할 수 있는 저작권 인정 기준을 제안했다. 이와 함께 인간이 주도적으로 창작한 AI 활용 음악의 저작권 신탁 허용, 저작권료 징수·분배 방식, AI 탐지 기술과 전문가 심사를 결합한 이중 검증 체계, 허위 등록에 대한 제재 등 음저협이 검토 중인 방안에 관해서도 소개했다."
           },
           {
             "t": "p",
-            "x": "최고의 섭외 담당자들은 데이터만으로는 알 수 없는 사실을 늘 알았다. 아티스트가 공연장을 채우기 전에 먼저 그 무대에 설 자격을 갖출 때도 있다는 사실 말이다."
+            "x": "최혁진 의원은 \"AI 산업이 지속해서 성장하려면 기술 혁신을 촉진하는 동시에 기술 발전에 따른 권리 보호 체계도 함께 정비돼야 한다\"며 \"토론회에서 제시된 의견을 저작권법 개정안에 충실히 반영하겠다\"고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Gig Lab is building AI to\nde-risk grassroots gig booking",
-          "body": "UK platform Gig Lab is developing AI booking tools to help grassroots venues cut the financial risk of booking shows.",
-          "mini_headline": "AI to de-risk venue booking",
+        "ko": {
+          "headline": "AI 활용곡 1위 시대\n저작권법 개정 논의",
+          "body": "국회에서 AI 활용 저작물의 저작권 인정 기준을 논의하는 토론회가 열렸다.",
+          "mini_headline": "AI곡 저작권법 개정 논의",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+                "cap": "'AI 활용 저작물의 저작권 인정 기준과 입법 과제' 토론회 [한국음악저작권협회 제공. 재판매 및 DB 금지]"
               },
               {
                 "t": "p",
-                "x": "Sunderland-based live music platform Gig Lab has secured funding from Innovate UK to develop AI-assisted tools for independent promoters and music venues. Working alongside Northumbria University and technology partner Sauce, the company will undertake a 12-month development and testing program in 2027, exploring how artificial intelligence can help venues make more informed booking decisions, reduce financial risk and expand the UK's touring circuit."
+                "x": "인공지능(AI)을 활용한 노래가 각종 음악 차트에서 1위를 하는 시대, 이에 걸맞은 저작권법 개정을 논의하는 자리가 마련됐다. 한국음악저작권협회(음저협)는 4일 오후 서울 국회의원회관에서 무소속 최혁진 의원 주최로 'AI 활용 저작물의 저작권 인정 기준과 입법 과제' 토론회가 열렸다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "According to Music Venue Trust's 2025 annual report, UK grassroots music venues operated on average profit margins of just 2.5%, with more than half failing to generate a profit. Gig Lab's proposed technology aims to reduce some of that uncertainty through intelligent artist-venue matching and integrated event management tools."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+                "x": "음저협 등 국내 6개 음악 권리자단체로 구성된 'K-음악 권리자단체 상생위원회'가 행사를 주관했다. 이번 토론회는 음악산업계와 창작자·전문가를 중심으로 이어 온 AI 활용 음악의 저작권 관련 논의를 구체적인 입법 과제로 발전시키고자 마련됐다. 최혁진 의원은 AI 활용 저작물의 저작권 인정 기준을 명확히 하는 저작권법 개정안, 이른바 '머무르법'의 입법을 추진하고 있다."
               },
               {
                 "t": "p",
-                "x": "An algorithm trained primarily on historical ticket sales, streaming figures, and audience behavior could inadvertently favor established artists, familiar genres, and proven markets. Encouragingly, Gig Lab is emphasizing human-led artificial intelligence, positioning the technology as a complement to industry expertise rather than a substitute for it."
+                "x": "이시하 음저협 회장은 'AI 활용 음악의 저작권 인정 기준에 대한 고찰'을 주제로 한 발제에서 기존 음악 제작 방식과 AI를 활용한 방식을 비교해 인간의 창작적 기여를 어디까지 인정할 수 있는지 짚어보고, 음악산업 현장에 적용할 수 있는 저작권 인정 기준을 제안했다. 이와 함께 인간이 주도적으로 창작한 AI 활용 음악의 저작권 신탁 허용, 저작권료 징수·분배 방식, AI 탐지 기술과 전문가 심사를 결합한 이중 검증 체계, 허위 등록에 대한 제재 등 음저협이 검토 중인 방안에 관해서도 소개했다."
               },
               {
                 "t": "p",
-                "x": "The best talent buyers have always known something that data alone cannot tell us: sometimes, an artist deserves a room before they can fill it."
+                "x": "최혁진 의원은 \"AI 산업이 지속해서 성장하려면 기술 혁신을 촉진하는 동시에 기술 발전에 따른 권리 보호 체계도 함께 정비돼야 한다\"며 \"토론회에서 제시된 의견을 저작권법 개정안에 충실히 반영하겠다\"고 말했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Gig Lab, 공연 예약\n위험 줄일 AI 개발",
-          "body": "UK 플랫폼 Gig Lab이 소규모 공연장 예약 위험을 덜 AI 도구를 만든다.",
-          "mini_headline": "공연 예약 위험 줄이는 AI",
+        "en": {
+          "headline": "AI songs hit No. 1 on charts\nCopyright law revision debated",
+          "body": "A forum at the National Assembly discussed standards for recognizing copyright in works made with AI.",
+          "mini_headline": "Copyright reform debated for AI songs",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+                "cap": "Forum on 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' [Provided by the Korea Music Copyright Association. No resale or DB use]"
               },
               {
                 "t": "p",
-                "x": "Sunderland의 라이브 음악 플랫폼 Gig Lab이 Innovate UK 자금을 받아 독립 프로모터와 공연장용 AI-assisted 도구를 개발한다. 회사는 2027년 Northumbria University, 기술 파트너 Sauce와 12개월간 개발·테스트 프로그램을 진행한다. 인공지능이 공연장의 근거 있는 예약 결정을 돕고 재정 위험을 줄이며 UK 투어 순회망을 넓히는 데 어떻게 쓰일지 살핀다."
+                "x": "In an era when songs made with artificial intelligence (AI) reach No. 1 on music charts, a forum was held to discuss revising copyright law accordingly. The Korea Music Copyright Association (KOMCA) said the forum 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' was held on the afternoon of the 4th at the National Assembly Members' Office Building in Seoul, hosted by independent lawmaker Choi Hyuk-jin."
               },
               {
                 "t": "p",
-                "x": "Music Venue Trust의 2025년 연례 보고서를 보면 UK 풀뿌리 공연장의 평균 이익률은 2.5%에 그쳤고 절반 이상은 이익을 내지 못했다. Gig Lab이 내놓은 기술은 지능형 아티스트-공연장 매칭과 통합 이벤트 관리 도구로 이런 불확실성을 얼마간 덜어 보려 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+                "x": "The 'K-Music Rights Holders Coexistence Committee', made up of 6 domestic music rights holder groups including KOMCA, organized the event. The forum was set up to turn the ongoing discussion on copyright for AI-assisted music, led by the music industry, creators and experts, into concrete legislative tasks. Choi is pushing to legislate an amendment to the Copyright Act, the so-called 'Meomureu Act', which would clarify the standards for recognizing copyright in AI-assisted works."
               },
               {
                 "t": "p",
-                "x": "과거 티켓 판매량, 스트리밍 수치, 관객 행동을 주로 학습한 알고리즘은 이미 자리 잡은 아티스트와 익숙한 장르, 검증된 시장 쪽으로 기울기 쉽다. 다행히 Gig Lab은 사람이 이끄는 인공지능을 내세우며 이 기술을 업계 전문성의 대체재가 아닌 보완재로 본다."
+                "x": "In a presentation titled 'A Study on Copyright Recognition Standards for AI-Assisted Music', KOMCA chairman Lee Si-ha compared conventional music production with AI-assisted methods, examined how far human creative contribution can be recognized, and proposed copyright recognition standards that can be applied in the music industry. Lee also introduced measures KOMCA is reviewing, including allowing copyright trust management for AI-assisted music created primarily by humans, methods for collecting and distributing royalties, a dual verification system combining AI detection technology and expert review, and sanctions on false registrations."
               },
               {
                 "t": "p",
-                "x": "최고의 섭외 담당자들은 데이터만으로는 알 수 없는 사실을 늘 알았다. 아티스트가 공연장을 채우기 전에 먼저 그 무대에 설 자격을 갖출 때도 있다는 사실 말이다."
+                "x": "“For the AI industry to keep growing, we must promote technological innovation while also overhauling the rights protection system in step with technological progress,” Choi said. “I will faithfully reflect the opinions presented at the forum in the Copyright Act amendment.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gig Lab、AIで\n小規模公演の予約リスク減へ",
-          "body": "UKのGig Labが、小規模会場の公演予約に伴う財務リスクを減らすAIツールを開発中だ。",
-          "mini_headline": "公演予約リスクを減らすAI",
+          "headline": "AI活用曲が1位の時代\n著作権法改正を議論",
+          "body": "国会でAI活用著作物の著作権認定基準を議論する討論会が開かれた。",
+          "mini_headline": "AI曲の著作権法改正を議論",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+                "cap": "「AI活用著作物の著作権認定基準と立法課題」討論会［韓国音楽著作権協会提供。転売およびDB禁止］"
               },
               {
                 "t": "p",
-                "x": "Sunderlandを拠点とするライブ音楽プラットフォームGig Labは、Innovate UKから資金を確保し、独立系プロモーターとライブ会場向けのAI-assistedツールを開発する。同社はNorthumbria University、技術パートナーのSauceと組み、2027年に12か月の開発・試験プログラムを実施する。人工知能が会場のより情報に基づいたブッキング判断、財務リスクの軽減、UKのツアー網の拡大にどう役立つかを探る。"
+                "x": "人工知能（AI）を活用した歌が各種音楽チャートで1位を獲得する時代に合わせ、著作権法の改正を議論する場が設けられた。韓国音楽著作権協会（音著協）は、4日午後、ソウルの国会議員会館で無所属のチェ・ヒョクジン議員の主催により「AI活用著作物の著作権認定基準と立法課題」討論会が開かれたと明らかにした。"
               },
               {
                 "t": "p",
-                "x": "Music Venue Trustの2025年年次報告によると、UKの草の根ライブ会場の平均利益率はわずか2.5%で、半数以上が利益を出せなかった。Gig Labが提案する技術は、アーティストと会場の賢いマッチングと統合イベント管理ツールで、その不確実性の一部を減らすことを狙う。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+                "x": "音著協など国内6つの音楽権利者団体で構成する「K-音楽権利者団体共生委員会」が主管した。今回の討論会は、音楽業界と創作者・専門家を中心に続いてきたAI活用音楽の著作権をめぐる議論を、具体的な立法課題へ発展させるために設けられた。チェ・ヒョクジン議員は、AI活用著作物の著作権認定基準を明確にする著作権法改正案、いわゆる「モムルル法」の立法を進めている。"
               },
               {
                 "t": "p",
-                "x": "過去のチケット販売、ストリーミングの数値、観客の行動を主に学習したアルゴリズムは、知らず知らずのうちに実績あるアーティスト、なじみのあるジャンル、確立された市場を優遇しかねない。心強いことに、Gig Labは人間主導の人工知能を重視し、この技術を業界の専門性の代わりではなく補完として位置づけている。"
+                "x": "イ・シハ音著協会長は「AI活用音楽の著作権認定基準に関する考察」と題した発表で、従来の音楽制作方式とAIを活用した方式を比較し、人間の創作的寄与をどこまで認められるかを検討したうえで、音楽産業の現場に適用できる著作権認定基準を提案した。あわせて、人間が主導して創作したAI活用音楽の著作権信託の許容、著作権料の徴収・分配方式、AI検出技術と専門家審査を組み合わせた二重検証体制、虚偽登録への制裁など、音著協が検討中の方策も紹介した。"
               },
               {
                 "t": "p",
-                "x": "優れたブッキング担当者は、データだけでは分からないことを常に知っていた。アーティストは、会場を満員にできるようになる前に、その舞台に立つべき時があるということだ。"
+                "x": "チェ・ヒョクジン議員は「AI産業が成長し続けるには、技術革新を促すと同時に、技術の発展に応じた権利保護体制も整えなければならない」と述べ、「討論会で示された意見を著作権法改正案に忠実に反映させる」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gig Lab开发AI\n降低小型演出订场风险",
-          "body": "UK平台Gig Lab正开发AI订场工具，帮助小型场馆降低演出预订的财务风险。",
-          "mini_headline": "降低订场风险的AI",
+          "headline": "AI歌曲夺得第1名的时代\n研讨修改著作权法",
+          "body": "韩国国会举办研讨会，讨论利用AI创作作品的著作权认定标准。",
+          "mini_headline": "AI歌曲著作权法修订讨论",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+                "cap": "“AI创作作品的著作权认定标准与立法课题”研讨会［韩国音乐著作权协会提供，禁止转售及DB收录］"
               },
               {
                 "t": "p",
-                "x": "总部位于Sunderland的现场音乐平台Gig Lab已获得Innovate UK的资助，为独立演出推广人和音乐场馆开发AI-assisted工具。公司将与Northumbria University及技术合作伙伴Sauce合作，于2027年开展为期12个月的开发与测试项目，探索人工智能如何帮助场馆做出更有依据的订场决策、降低财务风险，并扩大UK的巡演网络。"
+                "x": "在利用人工智能（AI）创作的歌曲登上各大音乐榜第1名的时代，一场讨论相应修改著作权法的研讨会召开。韩国音乐著作权协会（音著协）表示，4日下午，由无党派议员Choi Hyuk-jin主办的“AI创作作品的著作权认定标准与立法课题”研讨会在首尔国会议员会馆举行。"
               },
               {
                 "t": "p",
-                "x": "根据Music Venue Trust的2025年年度报告，UK基层音乐场馆的平均利润率仅为2.5%，超过半数未能实现盈利。Gig Lab提出的技术希望借助智能的艺人与场馆匹配以及一体化活动管理工具，减少部分不确定性。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+                "x": "由音著协等国内6个音乐权利人团体组成的“K-音乐权利人团体共生委员会”主办了此次活动。本次研讨会旨在把音乐产业界与创作者、专家围绕AI创作音乐著作权持续展开的讨论，推进为具体的立法课题。Choi Hyuk-jin议员正推动立法，制定明确AI创作作品著作权认定标准的著作权法修正案，即所谓“Meomureu法”。"
               },
               {
                 "t": "p",
-                "x": "主要依据历史票房、流媒体数据和观众行为训练的算法，可能会无意中偏向成名艺人、熟悉的曲风和成熟市场。令人欣慰的是，Gig Lab强调以人为主导的人工智能，将这项技术定位为行业专业经验的补充，而非替代。"
+                "x": "音著协会长Lee Si-ha以“关于AI创作音乐著作权认定标准的考察”为题发言，比较了传统音乐制作方式与利用AI的方式，探讨人类的创作贡献可以认定到何种程度，并提出可应用于音乐产业现场的著作权认定标准。Lee Si-ha还介绍了音著协正在研究的方案，包括允许由人类主导创作的AI音乐进行著作权信托、著作权费的征收与分配方式、结合AI检测技术与专家审查的双重验证体系，以及对虚假登记的制裁等。"
               },
               {
                 "t": "p",
-                "x": "最优秀的演出采购人一直明白一件仅凭数据无法告诉我们的事：有时，艺人在能填满一个场地之前，就值得拥有登台的机会。"
+                "x": "Choi Hyuk-jin议员表示：“AI产业要持续发展，就必须在促进技术创新的同时，完善与技术发展相适应的权利保护体系。”并表示：“将把研讨会上提出的意见充分反映到著作权法修正案中。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gig Lab crea AI para reducir\nel riesgo de programar en salas",
-          "body": "Gig Lab, plataforma de UK, desarrolla herramientas de AI para reducir el riesgo financiero de las salas pequeñas.",
-          "mini_headline": "AI para reducir el riesgo de programar",
+          "headline": "Canciones con AI llegan al n.º 1\nSe debate reformar el copyright",
+          "body": "Un foro en la Asamblea Nacional debatió los criterios para reconocer derechos de autor en obras creadas con AI.",
+          "mini_headline": "Debate sobre derechos de autor de canciones con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+                "cap": "Foro 'Criterios de reconocimiento de derechos de autor para obras creadas con AI y tareas legislativas' [Cedida por la Asociación de Derechos de Autor de Música de Corea. Prohibida su reventa y uso en DB]"
               },
               {
                 "t": "p",
-                "x": "Gig Lab, plataforma de música en vivo con sede en Sunderland, ha obtenido financiación de Innovate UK para desarrollar herramientas AI-assisted para promotores independientes y salas de música. Junto a Northumbria University y el socio tecnológico Sauce, la empresa llevará a cabo en 2027 un programa de desarrollo y pruebas de 12 meses para explorar cómo la inteligencia artificial puede ayudar a las salas a tomar decisiones de programación mejor informadas, reducir el riesgo financiero y ampliar el circuito de giras de UK."
+                "x": "En una época en la que canciones creadas con inteligencia artificial (AI) alcanzan el n.º 1 en diversas listas musicales, se celebró un encuentro para debatir una reforma de la ley de derechos de autor acorde con esa realidad. La Asociación de Derechos de Autor de Música de Corea (KOMCA) informó de que el día 4 por la tarde se celebró en el edificio de oficinas de la Asamblea Nacional, en Seúl, el foro 'Criterios de reconocimiento de derechos de autor para obras creadas con AI y tareas legislativas', organizado por el diputado independiente Choi Hyuk-jin."
               },
               {
                 "t": "p",
-                "x": "Según el informe anual 2025 de Music Venue Trust, las salas de base de UK operaron con márgenes de beneficio medios de solo el 2.5%, y más de la mitad no logró obtener beneficios. La tecnología propuesta por Gig Lab busca reducir parte de esa incertidumbre mediante un emparejamiento inteligente entre artistas y salas y herramientas integradas de gestión de eventos."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+                "x": "El 'Comité de Cooperación de Titulares de Derechos de K-Music', formado por 6 organizaciones nacionales de titulares de derechos musicales, entre ellas KOMCA, coordinó el evento. El foro buscó convertir en tareas legislativas concretas el debate sobre los derechos de autor de la música creada con AI que vienen manteniendo la industria musical, los creadores y los expertos. Choi impulsa una reforma de la ley de derechos de autor, la llamada 'ley Meomureu', que aclara los criterios para reconocer derechos de autor en obras creadas con AI."
               },
               {
                 "t": "p",
-                "x": "Un algoritmo entrenado sobre todo con ventas históricas de entradas, cifras de streaming y comportamiento del público podría favorecer sin querer a artistas consolidados, géneros conocidos y mercados probados. Es alentador que Gig Lab ponga el acento en una inteligencia artificial dirigida por personas y presente la tecnología como complemento de la experiencia del sector, no como sustituto."
+                "x": "Lee Si-ha, presidente de KOMCA, en una ponencia titulada 'Reflexiones sobre los criterios de reconocimiento de derechos de autor de la música creada con AI', comparó los métodos tradicionales de producción musical con los que usan AI, analizó hasta dónde puede reconocerse la contribución creativa humana y propuso criterios aplicables en la industria musical. También presentó medidas que KOMCA estudia, como permitir la gestión fiduciaria de derechos de la música creada con AI bajo la dirección creativa de personas, los métodos de recaudación y reparto de regalías, un sistema de doble verificación que combina tecnología de detección de AI y revisión de expertos, y sanciones contra los registros falsos."
               },
               {
                 "t": "p",
-                "x": "Los mejores programadores siempre han sabido algo que los datos por sí solos no pueden decirnos: a veces, un artista merece una sala antes de poder llenarla."
+                "x": "“Para que la industria de la AI siga creciendo, hay que impulsar la innovación tecnológica y, al mismo tiempo, adecuar el sistema de protección de derechos al avance de la tecnología”, dijo Choi, quien añadió: “Reflejaré fielmente en la reforma de la ley de derechos de autor las opiniones planteadas en el foro”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Gig Lab, 공연 예약\n위험 줄일 AI 개발",
-          "body": "UK 플랫폼 Gig Lab이 소규모 공연장 예약 위험을 줄일 AI 도구를 만든다.",
-          "mini_headline": "공연 예약 위험 줄이는 AI",
+        "en": {
+          "headline": "AI songs hit No. 1 on charts\nCopyright law revision debated",
+          "body": "A forum at the National Assembly discussed standards for recognizing copyright in works made with AI.",
+          "mini_headline": "Copyright reform debated for AI songs",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+                "cap": "Forum on 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' [Provided by the Korea Music Copyright Association. No resale or DB use]"
               },
               {
                 "t": "p",
-                "x": "Sunderland에 기반을 둔 라이브 음악 플랫폼 Gig Lab이 Innovate UK로부터 자금을 확보해 독립 프로모터와 공연장을 위한 AI-assisted 도구를 개발한다. 회사는 Northumbria University, 기술 파트너 Sauce와 함께 2027년 12개월간 개발·테스트 프로그램을 진행하며, 인공지능이 공연장의 정보에 기반한 예약 결정, 재정 위험 감소, UK 투어 순회망 확대에 어떻게 도움이 될지 살핀다."
+                "x": "In an era when songs made with artificial intelligence (AI) reach No. 1 on music charts, a forum was held to discuss revising copyright law accordingly. The Korea Music Copyright Association (KOMCA) said the forum 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' was held on the afternoon of the 4th at the National Assembly Members' Office Building in Seoul, hosted by independent lawmaker Choi Hyuk-jin."
               },
               {
                 "t": "p",
-                "x": "Music Venue Trust의 2025년 연례 보고서에 따르면 UK의 풀뿌리 공연장은 평균 이익률이 2.5%에 그쳤고, 절반 이상이 이익을 내지 못했다. Gig Lab이 제안한 기술은 지능형 아티스트-공연장 매칭과 통합 이벤트 관리 도구로 이런 불확실성을 일부 줄이는 것을 목표로 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+                "x": "The 'K-Music Rights Holders Coexistence Committee', made up of 6 domestic music rights holder groups including KOMCA, organized the event. The forum was set up to turn the ongoing discussion on copyright for AI-assisted music, led by the music industry, creators and experts, into concrete legislative tasks. Choi is pushing to legislate an amendment to the Copyright Act, the so-called 'Meomureu Act', which would clarify the standards for recognizing copyright in AI-assisted works."
               },
               {
                 "t": "p",
-                "x": "주로 과거 티켓 판매량, 스트리밍 수치, 관객 행동으로 학습한 알고리즘은 자칫 이미 자리 잡은 아티스트, 익숙한 장르, 검증된 시장을 편애할 수 있다. 다행히 Gig Lab은 사람이 이끄는 인공지능을 강조하며, 이 기술을 업계 전문성의 대체재가 아닌 보완재로 자리매김하고 있다."
+                "x": "In a presentation titled 'A Study on Copyright Recognition Standards for AI-Assisted Music', KOMCA chairman Lee Si-ha compared conventional music production with AI-assisted methods, examined how far human creative contribution can be recognized, and proposed copyright recognition standards that can be applied in the music industry. Lee also introduced measures KOMCA is reviewing, including allowing copyright trust management for AI-assisted music created primarily by humans, methods for collecting and distributing royalties, a dual verification system combining AI detection technology and expert review, and sanctions on false registrations."
               },
               {
                 "t": "p",
-                "x": "최고의 섭외 담당자들은 데이터만으로는 알 수 없는 사실을 늘 알고 있었다. 때로 아티스트는 공연장을 채우기 전에 먼저 그 무대에 설 자격이 있다는 것이다."
+                "x": "“For the AI industry to keep growing, we must promote technological innovation while also overhauling the rights protection system in step with technological progress,” Choi said. “I will faithfully reflect the opinions presented at the forum in the Copyright Act amendment.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gig Lab、AIで\n小規模公演の予約リスク減へ",
-          "body": "UKのGig Labが、小規模会場の公演予約に伴う財務リスクを減らすAIツールを開発中だ。",
-          "mini_headline": "公演予約リスクを減らすAI",
+          "headline": "AI活用曲が1位の時代\n著作権法改正を議論",
+          "body": "国会でAI活用著作物の著作権認定基準を議論する討論会が開かれた。",
+          "mini_headline": "AI曲の著作権法改正を議論",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+                "cap": "「AI活用著作物の著作権認定基準と立法課題」討論会［韓国音楽著作権協会提供。転売およびDB禁止］"
               },
               {
                 "t": "p",
-                "x": "Sunderlandを拠点とするライブ音楽プラットフォームGig Labは、Innovate UKから資金を確保し、独立系プロモーターとライブ会場向けのAI-assistedツールを開発する。同社はNorthumbria University、技術パートナーのSauceと組み、2027年に12か月の開発・試験プログラムを実施する。人工知能が会場のより情報に基づいたブッキング判断、財務リスクの軽減、UKのツアー網の拡大にどう役立つかを探る。"
+                "x": "人工知能（AI）を活用した歌が各種音楽チャートで1位を獲得する時代に合わせ、著作権法の改正を議論する場が設けられた。韓国音楽著作権協会（音著協）は、4日午後、ソウルの国会議員会館で無所属のチェ・ヒョクジン議員の主催により「AI活用著作物の著作権認定基準と立法課題」討論会が開かれたと明らかにした。"
               },
               {
                 "t": "p",
-                "x": "Music Venue Trustの2025年年次報告によると、UKの草の根ライブ会場の平均利益率はわずか2.5%で、半数以上が利益を出せなかった。Gig Labが提案する技術は、アーティストと会場の賢いマッチングと統合イベント管理ツールで、その不確実性の一部を減らすことを狙う。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+                "x": "音著協など国内6つの音楽権利者団体で構成する「K-音楽権利者団体共生委員会」が主管した。今回の討論会は、音楽業界と創作者・専門家を中心に続いてきたAI活用音楽の著作権をめぐる議論を、具体的な立法課題へ発展させるために設けられた。チェ・ヒョクジン議員は、AI活用著作物の著作権認定基準を明確にする著作権法改正案、いわゆる「モムルル法」の立法を進めている。"
               },
               {
                 "t": "p",
-                "x": "過去のチケット販売、ストリーミングの数値、観客の行動を主に学習したアルゴリズムは、知らず知らずのうちに実績あるアーティスト、なじみのあるジャンル、確立された市場を優遇しかねない。心強いことに、Gig Labは人間主導の人工知能を重視し、この技術を業界の専門性の代わりではなく補完として位置づけている。"
+                "x": "イ・シハ音著協会長は「AI活用音楽の著作権認定基準に関する考察」と題した発表で、従来の音楽制作方式とAIを活用した方式を比較し、人間の創作的寄与をどこまで認められるかを検討したうえで、音楽産業の現場に適用できる著作権認定基準を提案した。あわせて、人間が主導して創作したAI活用音楽の著作権信託の許容、著作権料の徴収・分配方式、AI検出技術と専門家審査を組み合わせた二重検証体制、虚偽登録への制裁など、音著協が検討中の方策も紹介した。"
               },
               {
                 "t": "p",
-                "x": "優れたブッキング担当者は、データだけでは分からないことを常に知っていた。アーティストは、会場を満員にできるようになる前に、その舞台に立つべき時があるということだ。"
+                "x": "チェ・ヒョクジン議員は「AI産業が成長し続けるには、技術革新を促すと同時に、技術の発展に応じた権利保護体制も整えなければならない」と述べ、「討論会で示された意見を著作権法改正案に忠実に反映させる」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gig Lab开发AI\n降低小型演出订场风险",
-          "body": "UK平台Gig Lab正开发AI订场工具，帮助小型场馆降低演出预订的财务风险。",
-          "mini_headline": "降低订场风险的AI",
+          "headline": "AI歌曲夺得第1名的时代\n研讨修改著作权法",
+          "body": "韩国国会举办研讨会，讨论利用AI创作作品的著作权认定标准。",
+          "mini_headline": "AI歌曲著作权法修订讨论",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+                "cap": "“AI创作作品的著作权认定标准与立法课题”研讨会［韩国音乐著作权协会提供，禁止转售及DB收录］"
               },
               {
                 "t": "p",
-                "x": "总部位于Sunderland的现场音乐平台Gig Lab已获得Innovate UK的资助，为独立演出推广人和音乐场馆开发AI-assisted工具。公司将与Northumbria University及技术合作伙伴Sauce合作，于2027年开展为期12个月的开发与测试项目，探索人工智能如何帮助场馆做出更有依据的订场决策、降低财务风险，并扩大UK的巡演网络。"
+                "x": "在利用人工智能（AI）创作的歌曲登上各大音乐榜第1名的时代，一场讨论相应修改著作权法的研讨会召开。韩国音乐著作权协会（音著协）表示，4日下午，由无党派议员Choi Hyuk-jin主办的“AI创作作品的著作权认定标准与立法课题”研讨会在首尔国会议员会馆举行。"
               },
               {
                 "t": "p",
-                "x": "根据Music Venue Trust的2025年年度报告，UK基层音乐场馆的平均利润率仅为2.5%，超过半数未能实现盈利。Gig Lab提出的技术希望借助智能的艺人与场馆匹配以及一体化活动管理工具，减少部分不确定性。"
-              },
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+                "x": "由音著协等国内6个音乐权利人团体组成的“K-音乐权利人团体共生委员会”主办了此次活动。本次研讨会旨在把音乐产业界与创作者、专家围绕AI创作音乐著作权持续展开的讨论，推进为具体的立法课题。Choi Hyuk-jin议员正推动立法，制定明确AI创作作品著作权认定标准的著作权法修正案，即所谓“Meomureu法”。"
               },
               {
                 "t": "p",
-                "x": "主要依据历史票房、流媒体数据和观众行为训练的算法，可能会无意中偏向成名艺人、熟悉的曲风和成熟市场。令人欣慰的是，Gig Lab强调以人为主导的人工智能，将这项技术定位为行业专业经验的补充，而非替代。"
+                "x": "音著协会长Lee Si-ha以“关于AI创作音乐著作权认定标准的考察”为题发言，比较了传统音乐制作方式与利用AI的方式，探讨人类的创作贡献可以认定到何种程度，并提出可应用于音乐产业现场的著作权认定标准。Lee Si-ha还介绍了音著协正在研究的方案，包括允许由人类主导创作的AI音乐进行著作权信托、著作权费的征收与分配方式、结合AI检测技术与专家审查的双重验证体系，以及对虚假登记的制裁等。"
               },
               {
                 "t": "p",
-                "x": "最优秀的演出采购人一直明白一件仅凭数据无法告诉我们的事：有时，艺人在能填满一个场地之前，就值得拥有登台的机会。"
+                "x": "Choi Hyuk-jin议员表示：“AI产业要持续发展，就必须在促进技术创新的同时，完善与技术发展相适应的权利保护体系。”并表示：“将把研讨会上提出的意见充分反映到著作权法修正案中。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gig Lab crea AI para reducir\nel riesgo de programar en salas",
-          "body": "Gig Lab, plataforma de UK, desarrolla herramientas de AI para reducir el riesgo financiero de las salas pequeñas.",
-          "mini_headline": "AI para reducir el riesgo de programar",
+          "headline": "Canciones con AI llegan al n.º 1\nSe debate reformar el copyright",
+          "body": "Un foro en la Asamblea Nacional debatió los criterios para reconocer derechos de autor en obras creadas con AI.",
+          "mini_headline": "Debate sobre derechos de autor de canciones con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/12/pexels-saso-vukadinovic-814183799-33094348.jpg"
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+                "cap": "Foro 'Criterios de reconocimiento de derechos de autor para obras creadas con AI y tareas legislativas' [Cedida por la Asociación de Derechos de Autor de Música de Corea. Prohibida su reventa y uso en DB]"
               },
               {
                 "t": "p",
-                "x": "Gig Lab, plataforma de música en vivo con sede en Sunderland, ha obtenido financiación de Innovate UK para desarrollar herramientas AI-assisted para promotores independientes y salas de música. Junto a Northumbria University y el socio tecnológico Sauce, la empresa llevará a cabo en 2027 un programa de desarrollo y pruebas de 12 meses para explorar cómo la inteligencia artificial puede ayudar a las salas a tomar decisiones de programación mejor informadas, reducir el riesgo financiero y ampliar el circuito de giras de UK."
+                "x": "En una época en la que canciones creadas con inteligencia artificial (AI) alcanzan el n.º 1 en diversas listas musicales, se celebró un encuentro para debatir una reforma de la ley de derechos de autor acorde con esa realidad. La Asociación de Derechos de Autor de Música de Corea (KOMCA) informó de que el día 4 por la tarde se celebró en el edificio de oficinas de la Asamblea Nacional, en Seúl, el foro 'Criterios de reconocimiento de derechos de autor para obras creadas con AI y tareas legislativas', organizado por el diputado independiente Choi Hyuk-jin."
               },
               {
                 "t": "p",
-                "x": "Según el informe anual 2025 de Music Venue Trust, las salas de base de UK operaron con márgenes de beneficio medios de solo el 2.5%, y más de la mitad no logró obtener beneficios. La tecnología propuesta por Gig Lab busca reducir parte de esa incertidumbre mediante un emparejamiento inteligente entre artistas y salas y herramientas integradas de gestión de eventos."
-              },
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/2026/12/Screenshot-2026-12-02-at-12.21.10---PM.png"
+                "x": "El 'Comité de Cooperación de Titulares de Derechos de K-Music', formado por 6 organizaciones nacionales de titulares de derechos musicales, entre ellas KOMCA, coordinó el evento. El foro buscó convertir en tareas legislativas concretas el debate sobre los derechos de autor de la música creada con AI que vienen manteniendo la industria musical, los creadores y los expertos. Choi impulsa una reforma de la ley de derechos de autor, la llamada 'ley Meomureu', que aclara los criterios para reconocer derechos de autor en obras creadas con AI."
               },
               {
                 "t": "p",
-                "x": "Un algoritmo entrenado sobre todo con ventas históricas de entradas, cifras de streaming y comportamiento del público podría favorecer sin querer a artistas consolidados, géneros conocidos y mercados probados. Es alentador que Gig Lab ponga el acento en una inteligencia artificial dirigida por personas y presente la tecnología como complemento de la experiencia del sector, no como sustituto."
+                "x": "Lee Si-ha, presidente de KOMCA, en una ponencia titulada 'Reflexiones sobre los criterios de reconocimiento de derechos de autor de la música creada con AI', comparó los métodos tradicionales de producción musical con los que usan AI, analizó hasta dónde puede reconocerse la contribución creativa humana y propuso criterios aplicables en la industria musical. También presentó medidas que KOMCA estudia, como permitir la gestión fiduciaria de derechos de la música creada con AI bajo la dirección creativa de personas, los métodos de recaudación y reparto de regalías, un sistema de doble verificación que combina tecnología de detección de AI y revisión de expertos, y sanciones contra los registros falsos."
               },
               {
                 "t": "p",
-                "x": "Los mejores programadores siempre han sabido algo que los datos por sí solos no pueden decirnos: a veces, un artista merece una sala antes de poder llenarla."
+                "x": "“Para que la industria de la AI siga creciendo, hay que impulsar la innovación tecnológica y, al mismo tiempo, adecuar el sistema de protección de derechos al avance de la tecnología”, dijo Choi, quien añadió: “Reflejaré fielmente en la reforma de la ley de derechos de autor las opiniones planteadas en el foro”."
               }
             ]
           }
@@ -979,311 +869,361 @@
       }
     },
     {
-      "id": "djay-tracksense-pro6",
-      "source_lang": "en",
+      "id": "waves-rogue-modules",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "djay Pro 6\n온디바이스 AI로 곡 분석",
-      "body": "TrackSense는 온디바이스 AI로 곡을 쪼개 DJs가 즉석 재배열하게 돕는다.",
-      "mini_headline": "djay Pro 6 TrackSense",
+      "headline": "Waves, 뉴럴 모델링\n아날로그 모듈 6종 출시",
+      "body": "Waves가 뉴럴 네트워크로 빈티지 아날로그 질감을 재현한 모듈 6종을 내놨다.",
+      "mini_headline": "Waves 뉴럴 아날로그 모듈",
       "tool": "Music",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+      "source": "월간 믹싱",
+      "url": "https://mixing.co.kr/44912",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+            "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+            "cap": "사진=Waves"
           },
           {
             "t": "p",
-            "x": "Algoriddim의 djay Pro 6에 AI-powered(AI 기반) 새 기능이 대거 들어갔다. TrackSense는 로컬에 저장한 곡이든 Apple Music이나 Spotify에서 스트리밍하는 곡이든 모두 분석해 개별 음악 프레이즈와 벌스, 코러스, 드롭 등을 가려낸다. 분석은 전부 클라우드가 아닌 기기 안에서 돌아간다."
+            "x": "Waves에서 빈티지 아날로그 장비의 질감을 재현한 이펙트 모듈 컬렉션 'Rogue Modules'를 출시했다. 이 플러그인은 빈티지 장비 특유의 사운드와 불완전함을 신경망 모델링 기술로 재현한다. 질감, 따뜻함, 드리프트, 포화감 같은 요소가 재현됐다. 미묘한 색채부터 강한 왜곡까지 폭넓은 용도로 사용할 수 있다."
           },
           {
             "t": "p",
-            "x": "Magic Cue Points는 곡의 핵심 순간을 알아서 찾아 큐 포인트를 찍는다. 곡 구조는 이제 파형 위에 색으로 구분돼 보인다. Live Edits와 Track Slice로 새 편곡과 리믹스를 즉석에서 만들고, Pre-Triggering으로 다음에 이어질 곡 구간을 미리 정해 둘 수 있다."
+            "x": "Rogue Modules는 6개 모듈로 구성된다. 'Brutewall'은 1970년대 아날로그 콘솔 모듈에서 영감을 받은 프리앰프, EQ, 리미터 조합이다. 'Overdrive'는 Rough, Gentle, Nasty, Fat '65 네 가지 드라이브 캐릭터와 Low, High 게인 모드를 제공한다. 'SampTone'은 빈티지 샘플러의 아날로그-디지털 변환기에서 영감을 받은 여섯 가지 모델로 구성된다."
+          },
+          {
+            "t": "video",
+            "yt": "7FPJzwUMwBI"
           },
           {
             "t": "p",
-            "x": "Phrase Sync는 특정 음악 프레이즈를 맞춰 자동 전환 시점을 잡는다. Automix는 TrackSense를 토대로 새로 만들어졌고 Automix 2.0은 다음 곡 선택과 믹싱까지 통째로 맡을 수 있다."
+            "x": "'BBD'는 4096단 버킷 브리게이드 회로를 기반으로 한 아날로그 스타일 딜레이다. 'Dimension'은 80년대 FX 사운드에서 영감을 받은 스테레오 코러스 및 폭 처리기다. 'Pre-Focus'는 희귀 하드웨어에서 영감을 받은 여섯 가지 프리앰프 모델을 담았다. 'Rogue Rack'은 모듈을 조합해 사용자 정의 이펙트 체인을 만들 수 있는 독립형 호스트 플러그인이다."
           },
           {
             "t": "p",
-            "x": "djay Pro 6는 macOS와 Windows용이다. 기능을 제한한 무료 버전과 월 $6.99 또는 연 $49.99짜리 Pro 구독이 있다."
+            "x": "번들 출시 기념 가격은 99.98달러이며 정가는 249달러다. 개별 모듈은 할인가 29.99~34.99달러에 구매할 수 있고 정가는 59~79달러다. Windows 10 이상과 macOS 14 이상을 지원하며 VST3, AU, AAX 포맷으로 사용할 수 있다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "djay Pro 6 maps tracks\nwith on-device AI",
-          "body": "djay Pro 6's TrackSense uses on-device AI to split tracks into sections so DJs can rearrange songs live.",
-          "mini_headline": "djay Pro 6 TrackSense",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "Algoriddim's djay Pro 6 adds a host of new AI-powered features. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in the cloud."
-              },
-              {
-                "t": "p",
-                "x": "Magic Cue Points automatically identifies key moments in a track and places cue points for you. Song structures are now shown and color-coded in the waveform. Live Edits and Track Slice let you create new arrangements and remixes on the fly, and Pre-Triggering lets you decide in advance which song section should come next."
-              },
-              {
-                "t": "p",
-                "x": "Phrase Sync lets you line up specific musical phrases and time automatic transitions around them. Automix has been rebuilt using TrackSense; Automix 2.0 can even fully take over, choosing and mixing the next batch of songs."
-              },
-              {
-                "t": "p",
-                "x": "djay Pro 6 is available for macOS and Windows in both a free, limited version and as a Pro subscription for $6.99 per month or $49.99 per year."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "djay Pro 6用\n端侧AI解析曲目结构",
-          "body": "djay Pro 6的TrackSense用端侧AI将曲目分段，让DJs现场重新编排。",
-          "mini_headline": "djay Pro 6 TrackSense",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "Algoriddim的djay Pro 6新增了一系列AI-powered功能。TrackSense可分析你的所有歌曲，无论是本地存储，还是来自Apple Music或Spotify的流媒体，并能识别单个乐句、主歌、副歌、drop等。所有分析都在本地运行，而非云端。"
-              },
-              {
-                "t": "p",
-                "x": "Magic Cue Points会自动识别曲目中的关键时刻并放置cue点。歌曲结构现在会以颜色区分显示在波形中。Live Edits和Track Slice可让你即时创作新的编排和混音，Pre-Triggering则可让你提前决定接下来播放哪个歌曲段落。"
-              },
-              {
-                "t": "p",
-                "x": "Phrase Sync可对齐特定乐句，并围绕它们安排自动过渡的时机。Automix已基于TrackSense重建；Automix 2.0甚至能完全接管，挑选并混音下一批歌曲。"
-              },
-              {
-                "t": "p",
-                "x": "djay Pro 6支持macOS和Windows，提供功能受限的免费版，以及每月$6.99或每年$49.99的Pro订阅。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "djay Pro 6 analiza las pistas\ncon AI en el dispositivo",
-          "body": "El TrackSense de djay Pro 6 divide las pistas en secciones con AI local para que los DJs las reordenen en vivo.",
-          "mini_headline": "djay Pro 6 TrackSense",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "djay Pro 6 de Algoriddim añade una serie de nuevas funciones AI-powered. TrackSense analiza todas tus canciones, ya estén guardadas en local o se reproduzcan en streaming desde Apple Music o Spotify, y puede identificar frases musicales concretas, estrofas, estribillos, drops y más. Todo este análisis se ejecuta en local, no en la nube."
-              },
-              {
-                "t": "p",
-                "x": "Magic Cue Points identifica automáticamente los momentos clave de una pista y coloca los puntos de cue por ti. Las estructuras de las canciones ahora se muestran con códigos de color en la forma de onda. Live Edits y Track Slice permiten crear nuevos arreglos y remezclas sobre la marcha, y Pre-Triggering permite decidir de antemano qué sección de la canción viene después."
-              },
-              {
-                "t": "p",
-                "x": "Phrase Sync permite alinear frases musicales concretas y sincronizar transiciones automáticas en torno a ellas. Automix se ha reconstruido con TrackSense; Automix 2.0 puede incluso tomar el control por completo, eligiendo y mezclando la siguiente tanda de canciones."
-              },
-              {
-                "t": "p",
-                "x": "djay Pro 6 está disponible para macOS y Windows en una versión gratuita y limitada y como suscripción Pro por $6.99 al mes o $49.99 al año."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "djay Pro 6\n온디바이스 AI로 곡 분석",
-          "body": "TrackSense는 온디바이스 AI로 곡을 쪼개 DJs가 즉석 재배열하게 돕는다.",
-          "mini_headline": "djay Pro 6 TrackSense",
+          "headline": "Waves, 뉴럴 모델링\n아날로그 모듈 6종 출시",
+          "body": "Waves가 뉴럴 네트워크로 빈티지 아날로그 질감을 재현한 모듈 6종을 내놨다.",
+          "mini_headline": "Waves 뉴럴 아날로그 모듈",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+                "cap": "사진=Waves"
               },
               {
                 "t": "p",
-                "x": "Algoriddim의 djay Pro 6에 AI-powered(AI 기반) 새 기능이 대거 들어갔다. TrackSense는 로컬에 저장한 곡이든 Apple Music이나 Spotify에서 스트리밍하는 곡이든 모두 분석해 개별 음악 프레이즈와 벌스, 코러스, 드롭 등을 가려낸다. 분석은 전부 클라우드가 아닌 기기 안에서 돌아간다."
+                "x": "Waves에서 빈티지 아날로그 장비의 질감을 재현한 이펙트 모듈 컬렉션 'Rogue Modules'를 출시했다. 이 플러그인은 빈티지 장비 특유의 사운드와 불완전함을 신경망 모델링 기술로 재현한다. 질감, 따뜻함, 드리프트, 포화감 같은 요소가 재현됐다. 미묘한 색채부터 강한 왜곡까지 폭넓은 용도로 사용할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Magic Cue Points는 곡의 핵심 순간을 알아서 찾아 큐 포인트를 찍는다. 곡 구조는 이제 파형 위에 색으로 구분돼 보인다. Live Edits와 Track Slice로 새 편곡과 리믹스를 즉석에서 만들고, Pre-Triggering으로 다음에 이어질 곡 구간을 미리 정해 둘 수 있다."
+                "x": "Rogue Modules는 6개 모듈로 구성된다. 'Brutewall'은 1970년대 아날로그 콘솔 모듈에서 영감을 받은 프리앰프, EQ, 리미터 조합이다. 'Overdrive'는 Rough, Gentle, Nasty, Fat '65 네 가지 드라이브 캐릭터와 Low, High 게인 모드를 제공한다. 'SampTone'은 빈티지 샘플러의 아날로그-디지털 변환기에서 영감을 받은 여섯 가지 모델로 구성된다."
+              },
+              {
+                "t": "video",
+                "yt": "7FPJzwUMwBI"
               },
               {
                 "t": "p",
-                "x": "Phrase Sync는 특정 음악 프레이즈를 맞춰 자동 전환 시점을 잡는다. Automix는 TrackSense를 토대로 새로 만들어졌고 Automix 2.0은 다음 곡 선택과 믹싱까지 통째로 맡을 수 있다."
+                "x": "'BBD'는 4096단 버킷 브리게이드 회로를 기반으로 한 아날로그 스타일 딜레이다. 'Dimension'은 80년대 FX 사운드에서 영감을 받은 스테레오 코러스 및 폭 처리기다. 'Pre-Focus'는 희귀 하드웨어에서 영감을 받은 여섯 가지 프리앰프 모델을 담았다. 'Rogue Rack'은 모듈을 조합해 사용자 정의 이펙트 체인을 만들 수 있는 독립형 호스트 플러그인이다."
               },
               {
                 "t": "p",
-                "x": "djay Pro 6는 macOS와 Windows용이다. 기능을 제한한 무료 버전과 월 $6.99 또는 연 $49.99짜리 Pro 구독이 있다."
+                "x": "번들 출시 기념 가격은 99.98달러이며 정가는 249달러다. 개별 모듈은 할인가 29.99~34.99달러에 구매할 수 있고 정가는 59~79달러다. Windows 10 이상과 macOS 14 이상을 지원하며 VST3, AU, AAX 포맷으로 사용할 수 있다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Waves releases 6 analog modules\nbuilt with neural modeling",
+          "body": "Waves has released 6 modules that use neural networks to recreate the texture of vintage analog gear.",
+          "mini_headline": "Waves neural analog modules",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+                "cap": "Photo: Waves"
+              },
+              {
+                "t": "p",
+                "x": "Waves has released 'Rogue Modules', a collection of effect modules that recreates the texture of vintage analog gear. The plug-in uses neural network modeling to reproduce the distinctive sound and imperfections of vintage equipment, including texture, warmth, drift and saturation. It can be used for a wide range of purposes, from subtle coloration to heavy distortion."
+              },
+              {
+                "t": "p",
+                "x": "Rogue Modules consists of 6 modules. 'Brutewall' is a preamp, EQ and limiter combination inspired by 1970s analog console modules. 'Overdrive' offers four drive characters, Rough, Gentle, Nasty and Fat '65, plus Low and High gain modes. 'SampTone' consists of six models inspired by the analog-to-digital converters of vintage samplers."
+              },
+              {
+                "t": "video",
+                "yt": "7FPJzwUMwBI"
+              },
+              {
+                "t": "p",
+                "x": "'BBD' is an analog-style delay based on a 4096-stage bucket brigade circuit. 'Dimension' is a stereo chorus and width processor inspired by '80s FX sounds. 'Pre-Focus' contains six preamp models inspired by rare hardware. 'Rogue Rack' is a standalone host plug-in that lets users combine modules into custom effect chains."
+              },
+              {
+                "t": "p",
+                "x": "The bundle's introductory price is $99.98, with a regular price of $249. Individual modules are available at a discounted $29.99 to $34.99, with regular prices of $59 to $79. It supports Windows 10 or later and macOS 14 or later, and is available in VST3, AU and AAX formats."
               }
             ]
           }
         },
         "ja": {
-          "headline": "djay Pro 6が\nオンデバイスAIで曲を解析",
-          "body": "TrackSenseはオンデバイスAIで曲を区間に分け、DJsがライブで再構成できる。",
-          "mini_headline": "djay Pro 6 TrackSense",
+          "headline": "Waves、ニューラル技術の\nアナログモジュール6種発売",
+          "body": "Wavesがニューラルネットでヴィンテージアナログの質感を再現するモジュール6種を出した。",
+          "mini_headline": "Wavesのニューラル・アナログモジュール",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+                "cap": "写真=Waves"
               },
               {
                 "t": "p",
-                "x": "Algoriddimのdjay Pro 6には、AI-powered(AI活用)の新機能が多数加わった。TrackSenseはローカルに保存した曲もApple MusicやSpotifyからストリーミングする曲もすべて分析し、個々の音楽フレーズやヴァース、コーラス、ドロップなどを識別できる。この分析はすべてクラウドではなく端末上で行われる。"
+                "x": "Wavesは、ヴィンテージのアナログ機材の質感を再現したエフェクトモジュール集「Rogue Modules」を発売した。このプラグインは、ヴィンテージ機材ならではのサウンドと不完全さをニューラルネットワークによるモデリング技術で再現する。質感、温かみ、ドリフト、飽和感といった要素を再現しており、繊細な色付けから強い歪みまで幅広い用途に使える。"
               },
               {
                 "t": "p",
-                "x": "Magic Cue Pointsは曲の重要な瞬間を自動で見つけ、キューポイントを置いてくれる。曲の構成は波形上に色分けして表示されるようになった。Live EditsとTrack Sliceを使えば新しいアレンジやリミックスをその場で作れ、Pre-Triggeringでは次にどの曲セクションへ進むかを前もって決められる。"
+                "x": "Rogue Modulesは6つのモジュールで構成される。「Brutewall」は1970年代のアナログコンソールモジュールに着想を得たプリアンプ、EQ、リミッターの組み合わせだ。「Overdrive」はRough、Gentle、Nasty、Fat '65の四つのドライブキャラクターと、Low、Highのゲインモードを備える。「SampTone」はヴィンテージサンプラーのアナログ-デジタル変換器に着想を得た六つのモデルで構成される。"
+              },
+              {
+                "t": "video",
+                "yt": "7FPJzwUMwBI"
               },
               {
                 "t": "p",
-                "x": "Phrase Syncは特定の音楽フレーズをそろえ、それに合わせて自動トランジションのタイミングを取る。AutomixはTrackSenseを用いて作り直され、Automix 2.0は次の曲群の選曲とミックスまで完全に任せられる。"
+                "x": "「BBD」は4096段のバケツリレー回路をベースにしたアナログスタイルのディレイだ。「Dimension」は80年代のFXサウンドに着想を得たステレオコーラス兼ステレオ幅プロセッサーだ。「Pre-Focus」は希少なハードウェアに着想を得た六つのプリアンプモデルを収める。「Rogue Rack」はモジュールを組み合わせて独自のエフェクトチェーンを作れる単体のホストプラグインだ。"
               },
               {
                 "t": "p",
-                "x": "djay Pro 6はmacOSとWindows向けに提供され、機能制限付きの無料版と、月額$6.99または年額$49.99のPro サブスクリプションがある。"
+                "x": "バンドルの発売記念価格は99.98ドルで、通常価格は249ドルだ。個別モジュールは割引価格29.99~34.99ドルで購入でき、通常価格は59~79ドルだ。Windows 10以降とmacOS 14以降に対応し、VST3、AU、AAXフォーマットで使える。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Waves以神经网络建模\n推出6款模拟效果模块",
+          "body": "Waves推出6款模块，用神经网络重现复古模拟设备的质感。",
+          "mini_headline": "Waves神经网络模拟模块",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+                "cap": "图片=Waves"
+              },
+              {
+                "t": "p",
+                "x": "Waves推出了重现复古模拟设备质感的效果器模块合集“Rogue Modules”。该插件以神经网络建模技术，重现复古设备特有的声音与不完美之处，包括质感、温暖感、漂移和饱和感等元素，可广泛用于从细腻染色到强烈失真的各种场景。"
+              },
+              {
+                "t": "p",
+                "x": "Rogue Modules由6个模块组成。“Brutewall”是受1970年代模拟调音台模块启发的前级放大、EQ与限幅器组合。“Overdrive”提供Rough、Gentle、Nasty、Fat '65四种驱动特性，以及Low、High增益模式。“SampTone”由六种模型构成，灵感来自复古采样器的模数转换器。"
+              },
+              {
+                "t": "video",
+                "yt": "7FPJzwUMwBI"
+              },
+              {
+                "t": "p",
+                "x": "“BBD”是基于4096级斗链电路的模拟风格延迟。“Dimension”是受80年代FX音色启发的立体声合唱与声场宽度处理器。“Pre-Focus”收录了受稀有硬件启发的六种前级放大模型。“Rogue Rack”是一款独立宿主插件，可组合模块打造自定义效果链。"
+              },
+              {
+                "t": "p",
+                "x": "套装首发优惠价为99.98美元，原价249美元。单个模块折扣价为29.99~34.99美元，原价59~79美元。支持Windows 10及以上和macOS 14及以上，提供VST3、AU、AAX格式。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Waves lanza 6 módulos\nanalógicos de modelado neuronal",
+          "body": "Waves lanzó 6 módulos que recrean con redes neuronales la textura del equipo analógico vintage.",
+          "mini_headline": "Módulos analógicos neuronales de Waves",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+                "cap": "Foto: Waves"
+              },
+              {
+                "t": "p",
+                "x": "Waves lanzó 'Rogue Modules', una colección de módulos de efectos que recrea la textura del equipo analógico vintage. El plugin reproduce con modelado de redes neuronales el sonido característico y las imperfecciones de los equipos vintage, como la textura, la calidez, la deriva y la saturación. Sirve para usos muy diversos, desde una coloración sutil hasta una distorsión intensa."
+              },
+              {
+                "t": "p",
+                "x": "Rogue Modules se compone de 6 módulos. 'Brutewall' combina preamplificador, EQ y limitador, inspirado en módulos de consolas analógicas de la década de 1970. 'Overdrive' ofrece cuatro caracteres de saturación, Rough, Gentle, Nasty y Fat '65, además de los modos de ganancia Low y High. 'SampTone' reúne seis modelos inspirados en los convertidores analógico-digitales de samplers vintage."
+              },
+              {
+                "t": "video",
+                "yt": "7FPJzwUMwBI"
+              },
+              {
+                "t": "p",
+                "x": "'BBD' es un delay de estilo analógico basado en un circuito bucket brigade de 4096 etapas. 'Dimension' es un procesador de chorus estéreo y amplitud inspirado en el sonido FX de los años 80. 'Pre-Focus' incluye seis modelos de preamplificador inspirados en hardware poco común. 'Rogue Rack' es un plugin anfitrión independiente que permite combinar módulos para crear cadenas de efectos personalizadas."
+              },
+              {
+                "t": "p",
+                "x": "El precio de lanzamiento del paquete es de 99.98 dólares y el precio regular, de 249 dólares. Los módulos individuales cuestan entre 29.99 y 34.99 dólares con descuento, frente a un precio regular de 59 a 79 dólares. Es compatible con Windows 10 o posterior y macOS 14 o posterior, en formatos VST3, AU y AAX."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "zh": {
-          "headline": "djay Pro 6用\n端侧AI解析曲目结构",
-          "body": "djay Pro 6的TrackSense用端侧AI将曲目分段，让DJs现场重新编排。",
-          "mini_headline": "djay Pro 6 TrackSense",
+        "en": {
+          "headline": "Waves releases 6 analog modules\nbuilt with neural modeling",
+          "body": "Waves has released 6 modules that use neural networks to recreate the texture of vintage analog gear.",
+          "mini_headline": "Waves neural analog modules",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+                "cap": "Photo: Waves"
               },
               {
                 "t": "p",
-                "x": "Algoriddim的djay Pro 6新增了一系列AI-powered功能。TrackSense可分析你的所有歌曲，无论是本地存储，还是来自Apple Music或Spotify的流媒体，并能识别单个乐句、主歌、副歌、drop等。所有分析都在本地运行，而非云端。"
+                "x": "Waves has released 'Rogue Modules', a collection of effect modules that recreates the texture of vintage analog gear. The plug-in uses neural network modeling to reproduce the distinctive sound and imperfections of vintage equipment, including texture, warmth, drift and saturation. It can be used for a wide range of purposes, from subtle coloration to heavy distortion."
               },
               {
                 "t": "p",
-                "x": "Magic Cue Points会自动识别曲目中的关键时刻并放置cue点。歌曲结构现在会以颜色区分显示在波形中。Live Edits和Track Slice可让你即时创作新的编排和混音，Pre-Triggering则可让你提前决定接下来播放哪个歌曲段落。"
+                "x": "Rogue Modules consists of 6 modules. 'Brutewall' is a preamp, EQ and limiter combination inspired by 1970s analog console modules. 'Overdrive' offers four drive characters, Rough, Gentle, Nasty and Fat '65, plus Low and High gain modes. 'SampTone' consists of six models inspired by the analog-to-digital converters of vintage samplers."
+              },
+              {
+                "t": "video",
+                "yt": "7FPJzwUMwBI"
               },
               {
                 "t": "p",
-                "x": "Phrase Sync可对齐特定乐句，并围绕它们安排自动过渡的时机。Automix已基于TrackSense重建；Automix 2.0甚至能完全接管，挑选并混音下一批歌曲。"
+                "x": "'BBD' is an analog-style delay based on a 4096-stage bucket brigade circuit. 'Dimension' is a stereo chorus and width processor inspired by '80s FX sounds. 'Pre-Focus' contains six preamp models inspired by rare hardware. 'Rogue Rack' is a standalone host plug-in that lets users combine modules into custom effect chains."
               },
               {
                 "t": "p",
-                "x": "djay Pro 6支持macOS和Windows，提供功能受限的免费版，以及每月$6.99或每年$49.99的Pro订阅。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "djay Pro 6 analiza las pistas\ncon AI en el dispositivo",
-          "body": "El TrackSense de djay Pro 6 divide las pistas en secciones con AI local para que los DJs las reordenen en vivo.",
-          "mini_headline": "djay Pro 6 TrackSense",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "djay Pro 6 de Algoriddim añade una serie de nuevas funciones AI-powered. TrackSense analiza todas tus canciones, ya estén guardadas en local o se reproduzcan en streaming desde Apple Music o Spotify, y puede identificar frases musicales concretas, estrofas, estribillos, drops y más. Todo este análisis se ejecuta en local, no en la nube."
-              },
-              {
-                "t": "p",
-                "x": "Magic Cue Points identifica automáticamente los momentos clave de una pista y coloca los puntos de cue por ti. Las estructuras de las canciones ahora se muestran con códigos de color en la forma de onda. Live Edits y Track Slice permiten crear nuevos arreglos y remezclas sobre la marcha, y Pre-Triggering permite decidir de antemano qué sección de la canción viene después."
-              },
-              {
-                "t": "p",
-                "x": "Phrase Sync permite alinear frases musicales concretas y sincronizar transiciones automáticas en torno a ellas. Automix se ha reconstruido con TrackSense; Automix 2.0 puede incluso tomar el control por completo, eligiendo y mezclando la siguiente tanda de canciones."
-              },
-              {
-                "t": "p",
-                "x": "djay Pro 6 está disponible para macOS y Windows en una versión gratuita y limitada y como suscripción Pro por $6.99 al mes o $49.99 al año."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "djay Pro 6\n온디바이스 AI로 곡 분석",
-          "body": "TrackSense는 온디바이스 AI로 곡을 나눠 DJs가 즉석 재배열하게 한다.",
-          "mini_headline": "djay Pro 6 TrackSense",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "Algoriddim의 djay Pro 6에 AI-powered(AI 기반) 새 기능이 대거 더해졌다. TrackSense는 로컬에 저장했든 Apple Music이나 Spotify에서 스트리밍하든 모든 곡을 분석해 개별 음악 프레이즈와 벌스, 코러스, 드롭 등을 식별한다. 이 분석은 모두 클라우드가 아닌 기기 안에서 이뤄진다."
-              },
-              {
-                "t": "p",
-                "x": "Magic Cue Points는 곡의 핵심 순간을 자동으로 찾아 큐 포인트를 찍어 준다. 이제 곡 구조가 파형에 색으로 구분돼 표시된다. Live Edits와 Track Slice로는 새 편곡과 리믹스를 즉석에서 만들 수 있고, Pre-Triggering으로는 다음에 이어질 곡 구간을 미리 정할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Phrase Sync는 특정 음악 프레이즈를 맞추고 그에 맞춰 자동 전환 시점을 잡아 준다. Automix는 TrackSense를 바탕으로 새로 만들어졌고, Automix 2.0은 다음 곡들을 고르고 믹싱하는 일까지 완전히 맡을 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "djay Pro 6는 macOS와 Windows용으로 제공되며, 기능이 제한된 무료 버전과 월 $6.99 또는 연 $49.99의 Pro 구독으로 나뉜다."
+                "x": "The bundle's introductory price is $99.98, with a regular price of $249. Individual modules are available at a discounted $29.99 to $34.99, with regular prices of $59 to $79. It supports Windows 10 or later and macOS 14 or later, and is available in VST3, AU and AAX formats."
               }
             ]
           }
         },
         "ja": {
-          "headline": "djay Pro 6が\nオンデバイスAIで曲を解析",
-          "body": "TrackSenseはオンデバイスAIで曲を区間に分け、DJsがライブで再構成できる。",
-          "mini_headline": "djay Pro 6 TrackSense",
+          "headline": "Waves、ニューラル技術の\nアナログモジュール6種発売",
+          "body": "Wavesがニューラルネットでヴィンテージアナログの質感を再現するモジュール6種を出した。",
+          "mini_headline": "Wavesのニューラル・アナログモジュール",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=3.125%2C0%2C93.75%2C100&w=2400"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+                "cap": "写真=Waves"
               },
               {
                 "t": "p",
-                "x": "Algoriddimのdjay Pro 6には、AI-powered(AI活用)の新機能が多数加わった。TrackSenseはローカルに保存した曲もApple MusicやSpotifyからストリーミングする曲もすべて分析し、個々の音楽フレーズやヴァース、コーラス、ドロップなどを識別できる。この分析はすべてクラウドではなく端末上で行われる。"
+                "x": "Wavesは、ヴィンテージのアナログ機材の質感を再現したエフェクトモジュール集「Rogue Modules」を発売した。このプラグインは、ヴィンテージ機材ならではのサウンドと不完全さをニューラルネットワークによるモデリング技術で再現する。質感、温かみ、ドリフト、飽和感といった要素を再現しており、繊細な色付けから強い歪みまで幅広い用途に使える。"
               },
               {
                 "t": "p",
-                "x": "Magic Cue Pointsは曲の重要な瞬間を自動で見つけ、キューポイントを置いてくれる。曲の構成は波形上に色分けして表示されるようになった。Live EditsとTrack Sliceを使えば新しいアレンジやリミックスをその場で作れ、Pre-Triggeringでは次にどの曲セクションへ進むかを前もって決められる。"
+                "x": "Rogue Modulesは6つのモジュールで構成される。「Brutewall」は1970年代のアナログコンソールモジュールに着想を得たプリアンプ、EQ、リミッターの組み合わせだ。「Overdrive」はRough、Gentle、Nasty、Fat '65の四つのドライブキャラクターと、Low、Highのゲインモードを備える。「SampTone」はヴィンテージサンプラーのアナログ-デジタル変換器に着想を得た六つのモデルで構成される。"
+              },
+              {
+                "t": "video",
+                "yt": "7FPJzwUMwBI"
               },
               {
                 "t": "p",
-                "x": "Phrase Syncは特定の音楽フレーズをそろえ、それに合わせて自動トランジションのタイミングを取る。AutomixはTrackSenseを用いて作り直され、Automix 2.0は次の曲群の選曲とミックスまで完全に任せられる。"
+                "x": "「BBD」は4096段のバケツリレー回路をベースにしたアナログスタイルのディレイだ。「Dimension」は80年代のFXサウンドに着想を得たステレオコーラス兼ステレオ幅プロセッサーだ。「Pre-Focus」は希少なハードウェアに着想を得た六つのプリアンプモデルを収める。「Rogue Rack」はモジュールを組み合わせて独自のエフェクトチェーンを作れる単体のホストプラグインだ。"
               },
               {
                 "t": "p",
-                "x": "djay Pro 6はmacOSとWindows向けに提供され、機能制限付きの無料版と、月額$6.99または年額$49.99のPro サブスクリプションがある。"
+                "x": "バンドルの発売記念価格は99.98ドルで、通常価格は249ドルだ。個別モジュールは割引価格29.99~34.99ドルで購入でき、通常価格は59~79ドルだ。Windows 10以降とmacOS 14以降に対応し、VST3、AU、AAXフォーマットで使える。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Waves以神经网络建模\n推出6款模拟效果模块",
+          "body": "Waves推出6款模块，用神经网络重现复古模拟设备的质感。",
+          "mini_headline": "Waves神经网络模拟模块",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+                "cap": "图片=Waves"
+              },
+              {
+                "t": "p",
+                "x": "Waves推出了重现复古模拟设备质感的效果器模块合集“Rogue Modules”。该插件以神经网络建模技术，重现复古设备特有的声音与不完美之处，包括质感、温暖感、漂移和饱和感等元素，可广泛用于从细腻染色到强烈失真的各种场景。"
+              },
+              {
+                "t": "p",
+                "x": "Rogue Modules由6个模块组成。“Brutewall”是受1970年代模拟调音台模块启发的前级放大、EQ与限幅器组合。“Overdrive”提供Rough、Gentle、Nasty、Fat '65四种驱动特性，以及Low、High增益模式。“SampTone”由六种模型构成，灵感来自复古采样器的模数转换器。"
+              },
+              {
+                "t": "video",
+                "yt": "7FPJzwUMwBI"
+              },
+              {
+                "t": "p",
+                "x": "“BBD”是基于4096级斗链电路的模拟风格延迟。“Dimension”是受80年代FX音色启发的立体声合唱与声场宽度处理器。“Pre-Focus”收录了受稀有硬件启发的六种前级放大模型。“Rogue Rack”是一款独立宿主插件，可组合模块打造自定义效果链。"
+              },
+              {
+                "t": "p",
+                "x": "套装首发优惠价为99.98美元，原价249美元。单个模块折扣价为29.99~34.99美元，原价59~79美元。支持Windows 10及以上和macOS 14及以上，提供VST3、AU、AAX格式。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Waves lanza 6 módulos\nanalógicos de modelado neuronal",
+          "body": "Waves lanzó 6 módulos que recrean con redes neuronales la textura del equipo analógico vintage.",
+          "mini_headline": "Módulos analógicos neuronales de Waves",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+                "cap": "Foto: Waves"
+              },
+              {
+                "t": "p",
+                "x": "Waves lanzó 'Rogue Modules', una colección de módulos de efectos que recrea la textura del equipo analógico vintage. El plugin reproduce con modelado de redes neuronales el sonido característico y las imperfecciones de los equipos vintage, como la textura, la calidez, la deriva y la saturación. Sirve para usos muy diversos, desde una coloración sutil hasta una distorsión intensa."
+              },
+              {
+                "t": "p",
+                "x": "Rogue Modules se compone de 6 módulos. 'Brutewall' combina preamplificador, EQ y limitador, inspirado en módulos de consolas analógicas de la década de 1970. 'Overdrive' ofrece cuatro caracteres de saturación, Rough, Gentle, Nasty y Fat '65, además de los modos de ganancia Low y High. 'SampTone' reúne seis modelos inspirados en los convertidores analógico-digitales de samplers vintage."
+              },
+              {
+                "t": "video",
+                "yt": "7FPJzwUMwBI"
+              },
+              {
+                "t": "p",
+                "x": "'BBD' es un delay de estilo analógico basado en un circuito bucket brigade de 4096 etapas. 'Dimension' es un procesador de chorus estéreo y amplitud inspirado en el sonido FX de los años 80. 'Pre-Focus' incluye seis modelos de preamplificador inspirados en hardware poco común. 'Rogue Rack' es un plugin anfitrión independiente que permite combinar módulos para crear cadenas de efectos personalizadas."
+              },
+              {
+                "t": "p",
+                "x": "El precio de lanzamiento del paquete es de 99.98 dólares y el precio regular, de 249 dólares. Los módulos individuales cuestan entre 29.99 y 34.99 dólares con descuento, frente a un precio regular de 59 a 79 dólares. Es compatible con Windows 10 o posterior y macOS 14 o posterior, en formatos VST3, AU y AAX."
               }
             ]
           }
@@ -1291,165 +1231,141 @@
       }
     },
     {
-      "id": "taylor-swift-ai-guardrails",
+      "id": "mureka-synth-arxiv",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Taylor Swift\nAI 음악 안전장치 촉구",
-      "body": "Taylor Swift가 Julia Roberts와 만나 AI 안전장치를 요구했다.",
-      "mini_headline": "Swift, AI 안전장치 요구",
+      "headline": "Mureka-Synth\n노래·악기 합성 하나로",
+      "body": "Mureka-Synth는 1B-parameter 모델로 노래·악기를 함께 합성한다.",
+      "mini_headline": "Mureka-Synth, 노래·악기 합성 통합",
       "tool": "Music",
-      "source": "Billboard",
-      "url": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.01613",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+            "t": "p",
+            "x": "노래 목소리용과 솔로 악기용 악보 기반 신경망 신시사이저는 그동안 따로 다른 파이프라인으로 발전해 왔다. Mureka-Synth는 이산적인 MIDI 음표나 연속적인 기본 주파수(F0) 윤곽을 조건으로 받는 1B-parameter Diffusion Transformer(DiT)로, 연속 VAE 잠재 표현 위에서 조건부 flow matching으로 학습했다. zero-shot 모델 하나로 두 영역을 아우르며, 짧은 참조 음원만 있으면 표현력 있는 음색 복제가 된다."
           },
           {
             "t": "p",
-            "x": "Taylor Swift가 배우 Julia Roberts가 진행한 The Hollywood Reporter의 이례적인 커버 인터뷰에서 AI 음악을 향한 우려를 내비치며 이 기술이 \"이상하다\"고 했다."
+            "x": "노래, 말소리, 악기가 잠재 공간 하나와 F0 인터페이스를 함께 쓴다. 그래서 MIDI를 따로 작성하지 않아도 악기 연주를 노래로, 허밍을 악기 트랙으로, 말을 노래로 바꾸고 음성 변환까지 한다."
           },
           {
             "t": "p",
-            "x": "Swift는 \"내 음악이 AI나 다른 사람에 의해 다른 용도로 쓰이지 않도록 필요한 일은 무엇이든 하겠다\"고 말했다. 이어 \"내 결혼식의 가짜 사진이든 내 음악을 프롬프트로 만든 이상한 노래든, 모두 이상하다. 인간의 경험이 언제나 이길 것이라고 생각하지만, 그래도 안전장치와 관문 관리는 필요하다\"고 했다."
-          },
-          {
-            "t": "p",
-            "x": "Swift 자신도 AI 딥페이크 피해를 겪었고 자기 목소리와 초상에 대한 상표를 출원했다. 그의 레이블 Universal Music Group은 Suno와 저작권 소송을 벌이면서도 Spotify, Udio, KLAY, ElevenLabs와 AI 라이선스 계약을 맺어 아티스트마다 참여 여부를 정하게 했다."
+            "x": "이중 언어 zero-shot 곡 92개(청취자 24명) 평가에서 Mureka-Synth는 SoulX-Singer(3.17, 3.54, 3.45)와 비교해 음색 유사도 4.05, 음질 4.21, 종합 MOS 4.14를 기록했다. 처음 접하는 단선율 악기 클립 60개(청취자 13명)에서는 TokenSynth와 비교해 MOS 4.39, 4.35, 4.29를 기록했고 음색 일관성은 100.0%였다. Mureka-Synth (Distilled)는 single-GPU 실시간 계수를 11.9x 줄인다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Taylor Swift calls for\nguardrails on AI music",
-          "body": "Speaking with Julia Roberts, Taylor Swift said AI music and deepfakes need guardrails and vowed to protect her music.",
-          "mini_headline": "Swift wants AI guardrails",
+          "headline": "Mureka-Synth unifies singing\nand instrument synthesis",
+          "body": "Mureka-Synth uses a 1B-parameter model for score-driven singing and instrument synthesis with zero-shot timbre cloning.",
+          "mini_headline": "Mureka-Synth unifies voice and instruments",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+                "t": "p",
+                "x": "Score-driven neural synthesizers for singing voices and solo instruments have evolved as separate pipelines. Mureka-Synth is a 1B-parameter Diffusion Transformer (DiT) trained with conditional flow matching over continuous VAE latents under discrete MIDI notes or continuous fundamental frequency (F0) contours, unifying both in one zero-shot model with expressive timbre cloning from short references."
               },
               {
                 "t": "p",
-                "x": "Taylor Swift has voiced apprehension about AI music, calling the technology \"weird\" in a rare cover interview with The Hollywood Reporter, conducted by actress Julia Roberts."
+                "x": "Sharing one latent space and F0 interface across singing, speech, and instruments enables playing an instrument into singing without MIDI authoring, humming into an instrument track, speech-to-singing, and voice conversion."
               },
               {
                 "t": "p",
-                "x": "\"I'll do whatever I need to protect my music from being repurposed by AI or by other people,\" said Swift. \"Whether it's a fake picture of my wedding or a strange song prompted by my music, it's all weird. I think the human experience will always prevail, but we still need guardrails and gatekeeping.\""
-              },
-              {
-                "t": "p",
-                "x": "Swift herself has been a victim of AI deepfakes and has filed trademark applications for her voice and likeness. Her label, Universal Music Group, is in copyright litigation against Suno, while doing AI licensing deals with Spotify, Udio, KLAY and ElevenLabs that let each artist decide whether to opt in."
+                "x": "On 92 bilingual zero-shot songs (24 listeners), Mureka-Synth reaches 4.05 timbre similarity, 4.21 audio quality, and 4.14 overall MOS against SoulX-Singer (3.17, 3.54, and 3.45). On 60 unseen monophonic instrument clips (13 listeners), it achieves 4.39, 4.35, and 4.29 MOS against TokenSynth, with 100.0% timbre consistency. Mureka-Synth (Distilled) cuts single-GPU real-time factor by 11.9x."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Taylor Swift\nAI 음악 안전장치 촉구",
-          "body": "Taylor Swift가 Julia Roberts와 만나 AI 안전장치를 요구했다.",
-          "mini_headline": "Swift, AI 안전장치 요구",
+          "headline": "Mureka-Synth\n노래·악기 합성 하나로",
+          "body": "Mureka-Synth는 1B-parameter 모델로 노래·악기를 함께 합성한다.",
+          "mini_headline": "Mureka-Synth, 노래·악기 합성 통합",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+                "t": "p",
+                "x": "노래 목소리용과 솔로 악기용 악보 기반 신경망 신시사이저는 그동안 따로 다른 파이프라인으로 발전해 왔다. Mureka-Synth는 이산적인 MIDI 음표나 연속적인 기본 주파수(F0) 윤곽을 조건으로 받는 1B-parameter Diffusion Transformer(DiT)로, 연속 VAE 잠재 표현 위에서 조건부 flow matching으로 학습했다. zero-shot 모델 하나로 두 영역을 아우르며, 짧은 참조 음원만 있으면 표현력 있는 음색 복제가 된다."
               },
               {
                 "t": "p",
-                "x": "Taylor Swift가 배우 Julia Roberts가 진행한 The Hollywood Reporter의 이례적인 커버 인터뷰에서 AI 음악을 향한 우려를 내비치며 이 기술이 \"이상하다\"고 했다."
+                "x": "노래, 말소리, 악기가 잠재 공간 하나와 F0 인터페이스를 함께 쓴다. 그래서 MIDI를 따로 작성하지 않아도 악기 연주를 노래로, 허밍을 악기 트랙으로, 말을 노래로 바꾸고 음성 변환까지 한다."
               },
               {
                 "t": "p",
-                "x": "Swift는 \"내 음악이 AI나 다른 사람에 의해 다른 용도로 쓰이지 않도록 필요한 일은 무엇이든 하겠다\"고 말했다. 이어 \"내 결혼식의 가짜 사진이든 내 음악을 프롬프트로 만든 이상한 노래든, 모두 이상하다. 인간의 경험이 언제나 이길 것이라고 생각하지만, 그래도 안전장치와 관문 관리는 필요하다\"고 했다."
-              },
-              {
-                "t": "p",
-                "x": "Swift 자신도 AI 딥페이크 피해를 겪었고 자기 목소리와 초상에 대한 상표를 출원했다. 그의 레이블 Universal Music Group은 Suno와 저작권 소송을 벌이면서도 Spotify, Udio, KLAY, ElevenLabs와 AI 라이선스 계약을 맺어 아티스트마다 참여 여부를 정하게 했다."
+                "x": "이중 언어 zero-shot 곡 92개(청취자 24명) 평가에서 Mureka-Synth는 SoulX-Singer(3.17, 3.54, 3.45)와 비교해 음색 유사도 4.05, 음질 4.21, 종합 MOS 4.14를 기록했다. 처음 접하는 단선율 악기 클립 60개(청취자 13명)에서는 TokenSynth와 비교해 MOS 4.39, 4.35, 4.29를 기록했고 음색 일관성은 100.0%였다. Mureka-Synth (Distilled)는 single-GPU 실시간 계수를 11.9x 줄인다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Taylor Swift、\nAI音楽に歯止め求める",
-          "body": "Taylor SwiftがJulia Robertsとの対談でAIへの歯止めを求めた。",
-          "mini_headline": "SwiftがAIの歯止め求める",
+          "headline": "Mureka-Synth、\n歌声と楽器の合成を統合",
+          "body": "Mureka-Synthは1B-parameter モデルで歌声と楽器を合成する。",
+          "mini_headline": "Mureka-Synth、歌声と楽器を統合",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+                "t": "p",
+                "x": "歌声とソロ楽器のための楽譜駆動型ニューラルシンセサイザーは、これまで別々のパイプラインとして発展してきた。Mureka-Synthは、離散的なMIDI ノートまたは連続的な基本周波数（F0）輪郭を条件に、連続VAE 潜在表現上でconditional flow matchingにより学習した1B-parameter Diffusion Transformer（DiT）だ。両者を一つのzero-shot モデルに統合し、短い参照音声から表現力豊かな音色クローンを行う。"
               },
               {
                 "t": "p",
-                "x": "Taylor Swiftは、俳優Julia Robertsが聞き手を務めたThe Hollywood Reporterの異例のカバーインタビューで、AI音楽への懸念を示し、この技術を「奇妙」と表現した。"
+                "x": "歌声、話し声、楽器で一つの潜在空間とF0 インターフェースを共有することで、MIDI を打ち込まずに楽器演奏を歌声に変えたり、ハミングを楽器トラックにしたり、話し声を歌に変換したり、声質変換を行ったりできる。"
               },
               {
                 "t": "p",
-                "x": "「私の音楽がAIや他人によって転用されないよう、必要なことは何でもする」とSwiftは語った。「私の結婚式の偽の写真であれ、私の音楽をプロンプトにした奇妙な曲であれ、すべて奇妙だ。人間の経験は常に勝つと思うが、それでもガードレールとゲートキーピングは必要だ」"
-              },
-              {
-                "t": "p",
-                "x": "Swift自身もAIディープフェイクの被害を受けており、自身の声と肖像について商標出願を行っている。所属レーベルのUniversal Music GroupはSunoと著作権訴訟を争う一方、Spotify、Udio、KLAY、ElevenLabsとAIライセンス契約を結び、各アーティストが参加するかどうかを決められるようにしている。"
+                "x": "二言語のzero-shot 楽曲92曲（聴取者24人）で、Mureka-SynthはSoulX-Singer（3.17、3.54、3.45）に対し、音色類似度4.05、音質4.21、総合MOS 4.14を達成した。未知の単旋律楽器クリップ60本（聴取者13人）では、TokenSynthに対しMOS 4.39、4.35、4.29を達成し、音色一貫性は100.0%だった。Mureka-Synth (Distilled)はsingle-GPU でのリアルタイム係数を11.9x 削減する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Taylor Swift\n呼吁为AI音乐设护栏",
-          "body": "Taylor Swift对话Julia Roberts时表示，AI音乐与深度伪造需要护栏。",
-          "mini_headline": "Swift呼吁AI护栏",
+          "headline": "Mureka-Synth\n统一歌声与乐器合成",
+          "body": "Mureka-Synth用1B-parameter 模型统一合成歌声与乐器。",
+          "mini_headline": "Mureka-Synth统一人声与乐器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+                "t": "p",
+                "x": "面向歌声与独奏乐器的乐谱驱动神经合成器，一直沿着各自独立的流程发展。Mureka-Synth是一个1B-parameter Diffusion Transformer（DiT），以离散MIDI 音符或连续基频（F0）轮廓为条件，在连续VAE 潜变量上通过条件流匹配训练而成，将二者统一到一个zero-shot 模型中，并能凭借简短参考音频实现富有表现力的音色克隆。"
               },
               {
                 "t": "p",
-                "x": "Taylor Swift在由演员Julia Roberts主持的The Hollywood Reporter罕见封面访谈中，表达了对AI音乐的担忧，称这项技术“怪异”。"
+                "x": "歌声、语音和乐器共享同一潜空间与F0 接口，因而无需编写MIDI 即可把乐器演奏转成歌声、把哼唱转成乐器音轨，还能实现语音转歌声和声音转换。"
               },
               {
                 "t": "p",
-                "x": "“我会尽一切努力，保护我的音乐不被AI或他人挪作他用，”Swift说，“无论是我婚礼的假照片，还是用我的音乐作提示生成的奇怪歌曲，都很怪异。我认为人类的体验终将胜出，但我们仍然需要护栏和把关。”"
-              },
-              {
-                "t": "p",
-                "x": "Swift本人曾是AI深度伪造的受害者，并已为自己的声音和肖像提交商标申请。她的唱片公司Universal Music Group正与Suno进行版权诉讼，同时与Spotify、Udio、KLAY和ElevenLabs达成AI授权协议，由每位艺人自行决定是否加入。"
+                "x": "在92首双语zero-shot 歌曲（24名听众）上，Mureka-Synth的音色相似度、音质和总体MOS 分别为4.05、4.21和4.14，对比SoulX-Singer为3.17、3.54和3.45。在60段未见过的单音乐器片段（13名听众）上，其MOS 分别为4.39、4.35和4.29，对比对象为TokenSynth，音色一致性达100.0%。Mureka-Synth (Distilled)将single-GPU 实时率降低11.9x 。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Taylor Swift pide límites\npara la música hecha con AI",
-          "body": "En charla con Julia Roberts, Taylor Swift pidió límites a la música con AI y a los deepfakes.",
-          "mini_headline": "Swift pide límites a la AI",
+          "headline": "Mureka-Synth unifica la\nsíntesis de canto e instrumentos",
+          "body": "Mureka-Synth usa un modelo de 1B-parameter para sintetizar canto e instrumentos con clonación de timbre zero-shot.",
+          "mini_headline": "Mureka-Synth une voz e instrumentos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+                "t": "p",
+                "x": "Los sintetizadores neuronales guiados por partitura para voces cantadas e instrumentos solistas han evolucionado como canales separados. Mureka-Synth es un Diffusion Transformer (DiT) de 1B-parameter entrenado con conditional flow matching sobre latentes VAE continuos, condicionado por notas MIDI discretas o contornos continuos de frecuencia fundamental (F0), que unifica ambos en un único modelo zero-shot con clonación expresiva del timbre a partir de referencias breves."
               },
               {
                 "t": "p",
-                "x": "Taylor Swift ha expresado su inquietud ante la música hecha con AI y ha calificado la tecnología de \"rara\" en una inusual entrevista de portada con The Hollywood Reporter, realizada por la actriz Julia Roberts."
+                "x": "Al compartir un espacio latente y una interfaz F0 entre canto, habla e instrumentos, permite convertir la interpretación de un instrumento en canto sin escribir MIDI, transformar un tarareo en una pista instrumental, pasar del habla al canto y convertir voces."
               },
               {
                 "t": "p",
-                "x": "\"Haré lo que sea necesario para evitar que la AI u otras personas reutilicen mi música\", dijo Swift. \"Ya sea una foto falsa de mi boda o una canción extraña generada a partir de mi música, todo es raro. Creo que la experiencia humana siempre prevalecerá, pero aun así necesitamos límites y filtros\"."
-              },
-              {
-                "t": "p",
-                "x": "La propia Swift ha sido víctima de deepfakes de AI y ha solicitado el registro de marca de su voz y su imagen. Su sello, Universal Music Group, mantiene un litigio por derechos de autor contra Suno, mientras cierra acuerdos de licencias de AI con Spotify, Udio, KLAY y ElevenLabs que permiten a cada artista decidir si participa."
+                "x": "En 92 canciones bilingües zero-shot (24 oyentes), Mureka-Synth alcanza 4.05 en similitud de timbre, 4.21 en calidad de audio y 4.14 en MOS general, frente a SoulX-Singer (3.17, 3.54 y 3.45). En 60 clips inéditos de instrumentos monofónicos (13 oyentes), logra un MOS de 4.39, 4.35 y 4.29 frente a TokenSynth, con un 100.0% de consistencia de timbre. Mureka-Synth (Distilled) reduce 11.9x el factor de tiempo real en single-GPU."
               }
             ]
           }
@@ -1457,105 +1373,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Taylor Swift\nAI 음악 안전장치 촉구",
-          "body": "Taylor Swift가 Julia Roberts와 만나 AI 안전장치를 촉구했다.",
-          "mini_headline": "Swift, AI 안전장치 요구",
+          "headline": "Mureka-Synth\n노래·악기 합성을 통합",
+          "body": "Mureka-Synth는 1B-parameter 모델로 노래와 악기를 합성한다.",
+          "mini_headline": "Mureka-Synth, 노래·악기 합성 통합",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+                "t": "p",
+                "x": "노래 목소리와 솔로 악기를 위한 악보 기반 신경망 신시사이저는 그동안 별개의 파이프라인으로 발전해 왔다. Mureka-Synth는 이산적인 MIDI 음표나 연속적인 기본 주파수(F0) 윤곽을 조건으로, 연속 VAE 잠재 표현 위에서 조건부 flow matching으로 학습한 1B-parameter Diffusion Transformer(DiT)다. 두 영역을 zero-shot 모델 하나로 통합하고, 짧은 참조 음원만으로 표현력 있는 음색 복제를 해낸다."
               },
               {
                 "t": "p",
-                "x": "Taylor Swift가 배우 Julia Roberts가 진행한 The Hollywood Reporter의 이례적인 커버 인터뷰에서 AI 음악에 대한 우려를 드러내며 이 기술을 \"이상하다\"고 표현했다."
+                "x": "노래, 말소리, 악기가 하나의 잠재 공간과 F0 인터페이스를 공유하므로, MIDI 작성 없이 악기 연주를 노래로 바꾸거나 허밍을 악기 트랙으로 바꾸고, 말을 노래로 바꾸며, 음성 변환까지 할 수 있다."
               },
               {
                 "t": "p",
-                "x": "Swift는 \"내 음악이 AI나 다른 사람에 의해 다른 용도로 쓰이지 않도록 필요한 일은 무엇이든 하겠다\"고 말했다. 이어 \"내 결혼식의 가짜 사진이든 내 음악을 프롬프트로 만든 이상한 노래든, 모두 이상하다. 인간의 경험이 언제나 이길 것이라고 생각하지만, 그래도 안전장치와 관문 관리는 필요하다\"고 했다."
-              },
-              {
-                "t": "p",
-                "x": "Swift 자신도 AI 딥페이크의 피해자였으며, 자신의 목소리와 초상에 대한 상표 출원을 냈다. 그의 레이블 Universal Music Group은 Suno와 저작권 소송을 벌이는 한편, Spotify, Udio, KLAY, ElevenLabs와 AI 라이선스 계약을 맺고 아티스트마다 참여 여부를 정하도록 하고 있다."
+                "x": "이중 언어 zero-shot 곡 92개(청취자 24명)에서 Mureka-Synth는 SoulX-Singer(3.17, 3.54, 3.45)와 비교해 음색 유사도 4.05, 음질 4.21, 종합 MOS 4.14를 기록했다. 처음 접하는 단선율 악기 클립 60개(청취자 13명)에서는 TokenSynth와 비교해 MOS 4.39, 4.35, 4.29를 기록했고, 음색 일관성은 100.0%였다. Mureka-Synth (Distilled)는 single-GPU 실시간 계수를 11.9x 줄인다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Taylor Swift、\nAI音楽に歯止め求める",
-          "body": "Taylor SwiftがJulia Robertsとの対談でAIへの歯止めを求めた。",
-          "mini_headline": "SwiftがAIの歯止め求める",
+          "headline": "Mureka-Synth、\n歌声と楽器の合成を統合",
+          "body": "Mureka-Synthは1B-parameter モデルで歌声と楽器を合成する。",
+          "mini_headline": "Mureka-Synth、歌声と楽器を統合",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+                "t": "p",
+                "x": "歌声とソロ楽器のための楽譜駆動型ニューラルシンセサイザーは、これまで別々のパイプラインとして発展してきた。Mureka-Synthは、離散的なMIDI ノートまたは連続的な基本周波数（F0）輪郭を条件に、連続VAE 潜在表現上でconditional flow matchingにより学習した1B-parameter Diffusion Transformer（DiT）だ。両者を一つのzero-shot モデルに統合し、短い参照音声から表現力豊かな音色クローンを行う。"
               },
               {
                 "t": "p",
-                "x": "Taylor Swiftは、俳優Julia Robertsが聞き手を務めたThe Hollywood Reporterの異例のカバーインタビューで、AI音楽への懸念を示し、この技術を「奇妙」と表現した。"
+                "x": "歌声、話し声、楽器で一つの潜在空間とF0 インターフェースを共有することで、MIDI を打ち込まずに楽器演奏を歌声に変えたり、ハミングを楽器トラックにしたり、話し声を歌に変換したり、声質変換を行ったりできる。"
               },
               {
                 "t": "p",
-                "x": "「私の音楽がAIや他人によって転用されないよう、必要なことは何でもする」とSwiftは語った。「私の結婚式の偽の写真であれ、私の音楽をプロンプトにした奇妙な曲であれ、すべて奇妙だ。人間の経験は常に勝つと思うが、それでもガードレールとゲートキーピングは必要だ」"
-              },
-              {
-                "t": "p",
-                "x": "Swift自身もAIディープフェイクの被害を受けており、自身の声と肖像について商標出願を行っている。所属レーベルのUniversal Music GroupはSunoと著作権訴訟を争う一方、Spotify、Udio、KLAY、ElevenLabsとAIライセンス契約を結び、各アーティストが参加するかどうかを決められるようにしている。"
+                "x": "二言語のzero-shot 楽曲92曲（聴取者24人）で、Mureka-SynthはSoulX-Singer（3.17、3.54、3.45）に対し、音色類似度4.05、音質4.21、総合MOS 4.14を達成した。未知の単旋律楽器クリップ60本（聴取者13人）では、TokenSynthに対しMOS 4.39、4.35、4.29を達成し、音色一貫性は100.0%だった。Mureka-Synth (Distilled)はsingle-GPU でのリアルタイム係数を11.9x 削減する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Taylor Swift\n呼吁为AI音乐设护栏",
-          "body": "Taylor Swift对话Julia Roberts时表示，AI音乐与深度伪造需要护栏。",
-          "mini_headline": "Swift呼吁AI护栏",
+          "headline": "Mureka-Synth\n统一歌声与乐器合成",
+          "body": "Mureka-Synth用1B-parameter 模型统一合成歌声与乐器。",
+          "mini_headline": "Mureka-Synth统一人声与乐器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+                "t": "p",
+                "x": "面向歌声与独奏乐器的乐谱驱动神经合成器，一直沿着各自独立的流程发展。Mureka-Synth是一个1B-parameter Diffusion Transformer（DiT），以离散MIDI 音符或连续基频（F0）轮廓为条件，在连续VAE 潜变量上通过条件流匹配训练而成，将二者统一到一个zero-shot 模型中，并能凭借简短参考音频实现富有表现力的音色克隆。"
               },
               {
                 "t": "p",
-                "x": "Taylor Swift在由演员Julia Roberts主持的The Hollywood Reporter罕见封面访谈中，表达了对AI音乐的担忧，称这项技术“怪异”。"
+                "x": "歌声、语音和乐器共享同一潜空间与F0 接口，因而无需编写MIDI 即可把乐器演奏转成歌声、把哼唱转成乐器音轨，还能实现语音转歌声和声音转换。"
               },
               {
                 "t": "p",
-                "x": "“我会尽一切努力，保护我的音乐不被AI或他人挪作他用，”Swift说，“无论是我婚礼的假照片，还是用我的音乐作提示生成的奇怪歌曲，都很怪异。我认为人类的体验终将胜出，但我们仍然需要护栏和把关。”"
-              },
-              {
-                "t": "p",
-                "x": "Swift本人曾是AI深度伪造的受害者，并已为自己的声音和肖像提交商标申请。她的唱片公司Universal Music Group正与Suno进行版权诉讼，同时与Spotify、Udio、KLAY和ElevenLabs达成AI授权协议，由每位艺人自行决定是否加入。"
+                "x": "在92首双语zero-shot 歌曲（24名听众）上，Mureka-Synth的音色相似度、音质和总体MOS 分别为4.05、4.21和4.14，对比SoulX-Singer为3.17、3.54和3.45。在60段未见过的单音乐器片段（13名听众）上，其MOS 分别为4.39、4.35和4.29，对比对象为TokenSynth，音色一致性达100.0%。Mureka-Synth (Distilled)将single-GPU 实时率降低11.9x 。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Taylor Swift pide límites\npara la música hecha con AI",
-          "body": "En charla con Julia Roberts, Taylor Swift pidió límites a la música con AI y a los deepfakes.",
-          "mini_headline": "Swift pide límites a la AI",
+          "headline": "Mureka-Synth unifica la\nsíntesis de canto e instrumentos",
+          "body": "Mureka-Synth usa un modelo de 1B-parameter para sintetizar canto e instrumentos con clonación de timbre zero-shot.",
+          "mini_headline": "Mureka-Synth une voz e instrumentos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024"
+                "t": "p",
+                "x": "Los sintetizadores neuronales guiados por partitura para voces cantadas e instrumentos solistas han evolucionado como canales separados. Mureka-Synth es un Diffusion Transformer (DiT) de 1B-parameter entrenado con conditional flow matching sobre latentes VAE continuos, condicionado por notas MIDI discretas o contornos continuos de frecuencia fundamental (F0), que unifica ambos en un único modelo zero-shot con clonación expresiva del timbre a partir de referencias breves."
               },
               {
                 "t": "p",
-                "x": "Taylor Swift ha expresado su inquietud ante la música hecha con AI y ha calificado la tecnología de \"rara\" en una inusual entrevista de portada con The Hollywood Reporter, realizada por la actriz Julia Roberts."
+                "x": "Al compartir un espacio latente y una interfaz F0 entre canto, habla e instrumentos, permite convertir la interpretación de un instrumento en canto sin escribir MIDI, transformar un tarareo en una pista instrumental, pasar del habla al canto y convertir voces."
               },
               {
                 "t": "p",
-                "x": "\"Haré lo que sea necesario para evitar que la AI u otras personas reutilicen mi música\", dijo Swift. \"Ya sea una foto falsa de mi boda o una canción extraña generada a partir de mi música, todo es raro. Creo que la experiencia humana siempre prevalecerá, pero aun así necesitamos límites y filtros\"."
-              },
-              {
-                "t": "p",
-                "x": "La propia Swift ha sido víctima de deepfakes de AI y ha solicitado el registro de marca de su voz y su imagen. Su sello, Universal Music Group, mantiene un litigio por derechos de autor contra Suno, mientras cierra acuerdos de licencias de AI con Spotify, Udio, KLAY y ElevenLabs que permiten a cada artista decidir si participa."
+                "x": "En 92 canciones bilingües zero-shot (24 oyentes), Mureka-Synth alcanza 4.05 en similitud de timbre, 4.21 en calidad de audio y 4.14 en MOS general, frente a SoulX-Singer (3.17, 3.54 y 3.45). En 60 clips inéditos de instrumentos monofónicos (13 oyentes), logra un MOS de 4.39, 4.35 y 4.29 frente a TokenSynth, con un 100.0% de consistencia de timbre. Mureka-Synth (Distilled) reduce 11.9x el factor de tiempo real en single-GPU."
               }
             ]
           }

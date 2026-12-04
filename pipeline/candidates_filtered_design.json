@@ -1,18 +1,77 @@
 {
   "section": "design",
-  "now_iso": "2026-12-03T22:01:29Z",
+  "now_iso": "2026-12-04T22:00:50Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "How we secure Figma's multiplayer agent platform",
+      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "source": "The Decoder",
+      "category": "render",
+      "published_iso": "2026-12-04T17:56:52+00:00",
+      "excerpt": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds, with pricing starting at $0.015 per image.",
+      "og_image": null,
+      "history_match": {
+        "score": 0.187,
+        "date": "2026-12-03",
+        "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
+        "title": "Arkio 3.0: VR’s second act starts in the browser",
+        "band": "related"
+      }
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge",
+      "category": "vr",
+      "published_iso": "2026-12-04T12:00:00+00:00",
+      "excerpt": "A look at tools like World Labs Atlas, Higgsfield and Seedance plus Gaussian splatting that let creators generate new camera angles and reframe real footage after the fact, blurring the line between captured and synthetic video.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200",
+      "history_match": {
+        "score": 0.166,
+        "date": "2026-11-09",
+        "url": "https://www.youtube.com/watch?v=dGEv6re6uYI",
+        "title": "Tell Your Story with Seedance 2.5 | Adobe Firefly",
+        "band": "related"
+      }
+    },
+    {
+      "title": "BOT VFX Pairs Generative AI With CG on 'Young Washington'",
+      "url": "https://www.awn.com/news/bot-vfx-pairs-generative-ai-cg-young-washington",
+      "source": "Animation World Network",
+      "category": "render",
+      "published_iso": "2026-12-02T22:56:44+00:00",
+      "excerpt": "VFX supervisor Caine Dickinson's team delivered more than 300 shots in 17 weeks for the George Washington origin story, from AI-built battalions to an icy river sequence generated almost entirely by AI.",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081957-ywashington1-1280.jpg?itok=vgaYtkps"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face (Ai2)",
+      "category": "render",
+      "published_iso": "2026-12-03T15:55:32+00:00",
+      "excerpt": "Ai2 releases Molmo 3, an open vision-language model that adds 3D understanding and spatial grounding, letting the model point to and reason about objects in 3D scenes.",
+      "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
+    },
+    {
+      "title": "Why Diffusion Models Still Break Math in Infographics: We Tested 8 AI Generators on the Same Brief",
+      "url": "https://dev.to/yinghao_zhu_e7da7e716d789/why-diffusion-models-still-break-math-in-infographics-we-tested-8-ai-generators-on-the-same-460b",
+      "source": "DEV Community",
+      "category": "render",
+      "published_iso": "2026-12-04T16:21:39+00:00",
+      "excerpt": "A hands-on test of eight AI infographic generators on an identical brief finds diffusion-based image models still garble numbers, charts and text, while code-rendered layouts keep the data accurate.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm3kst7o8erj2jrzucvf9.png"
+    },
+    {
+      "title": "How we secure Figma’s multiplayer agent platform",
       "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
       "source": "Figma Blog",
       "category": "figma",
-      "published_iso": "2026-12-02T22:45:00Z",
-      "excerpt": "Figma explains how it sandboxes and limits the agents in Figma Make and the Figma agent so they can act on a user's behalf inside shared, multiplayer files.",
+      "published_iso": "2026-12-02T22:45:00+00:00",
+      "excerpt": "Figma explains how it sandboxes and limits AI agents that act on behalf of users inside shared, multiplayer design files, isolating untrusted agent code while letting it edit the canvas.",
       "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
       "history_match": {
-        "score": 0.152,
+        "score": 0.166,
         "date": "2026-11-07",
         "url": "https://aecmag.com/bim/qonic-ai-launches-inside-bim-platform/",
         "title": "Qonic AI launches inside BIM platform",
@@ -24,11 +83,11 @@
       "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
       "source": "Figma Blog",
       "category": "tokens",
-      "published_iso": "2026-12-03T15:46:47Z",
-      "excerpt": "Generated code can look right while losing the links that keep a design system maintainable; Figma lays out how to make sure coding agents use your components the way they should.",
+      "published_iso": "2026-12-03T15:46:47+00:00",
+      "excerpt": "Generated code can look right while losing the connections that make a design system maintainable; Figma lays out how to make sure coding agents use your actual components, variables and tokens.",
       "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format",
       "history_match": {
-        "score": 0.161,
+        "score": 0.15,
         "date": "2026-11-12",
         "url": "https://uxdesign.cc/ai-prototyping-inside-your-design-system-a-hands-on-guide-for-design-product-teams-44825904c08d",
         "title": "AI prototyping inside your design system: a hands-on guide for design & product teams",
@@ -36,266 +95,145 @@
       }
     },
     {
-      "title": "Australia is one of Figma's most collaborative and AI-forward markets",
-      "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
-      "source": "Figma Blog",
-      "category": "workflow",
-      "published_iso": "2026-12-01T15:00:00Z",
-      "excerpt": "Figma research finds Australian teams ahead of the global average on collaboration and AI adoption, with AI output quality now the main hurdle.",
-      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
-    },
-    {
-      "title": "The Figma canvas is now in ChatGPT",
-      "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
-      "source": "Figma (YouTube)",
-      "category": "social",
-      "published_iso": "2026-12-03T12:17:10-08:00",
-      "excerpt": "Figma's official channel shows its canvas running directly inside ChatGPT: teams collaborate live on the canvas, select any element to build with context, and keep editing in Figma.",
-      "og_image": "https://i.ytimg.com/vi/nN06-Rq774Y/maxresdefault.jpg",
-      "history_match": {
-        "score": 0.221,
-        "date": "2026-11-05",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6",
-        "title": "ChatGPT will now make you animated GIFs",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "source": "TechCrunch",
-      "category": "figma",
-      "published_iso": "2026-12-03T14:20:33+00:00",
-      "excerpt": "Automattic acquired Miles, an AI design agent for WordPress sites built by BuddyPress creator Andy Peatling, folding AI site design into its product push.",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675"
-    },
-    {
-      "title": "AI SDK 7.1 is now available",
-      "url": "https://vercel.com/blog/ai-sdk-7-1",
-      "source": "Vercel",
-      "category": "figma",
-      "published_iso": "2026-12-03T00:00:00+00:00",
-      "excerpt": "Vercel's AI SDK 7.1 adds harness adapters, typed decisions, mid-run steering, streaming audio, code mode, async video and durable agent tracing for teams building AI interfaces.",
-      "og_image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png",
-      "history_match": {
-        "score": 0.316,
-        "date": "2026-11-08",
-        "url": "https://vercel.com/changelog/json-render-and-chat-sdk-agents",
-        "title": "Chat SDK agents can now stream generative UI with json-render",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Penpot 2.20 release: Harder, better, faster, stronger",
-      "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301",
-      "source": "Penpot",
+      "title": "Google explains how its gradient redesign is focused on ‘energy’",
+      "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/",
+      "source": "9to5Google",
       "category": "tokens",
-      "published_iso": "2026-12-03T14:57:12+00:00",
-      "excerpt": "Penpot 2.20 lets its MCP server work from the dashboard and across several files at once with OAuth connection, so agents can move between design system and product files; WebGL rendering becomes default and token workflows get smoother.",
-      "og_image": "https://europe1.discourse-cdn.com/flex017/uploads/penpot/optimized/2X/9/9829748260e2af6fe1b5f21f37ab9e80ca66ab1c_2_1024x576.jpeg"
+      "published_iso": "2026-12-02T23:15:23+00:00",
+      "excerpt": "Google Design detailed its “most comprehensive design overhaul in a decade,” a unified visual language for the AI era built on hue-shifted gradients, dynamic icons and refined typography led by the new gradient G.",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
-      "title": "The designer you can't afford to cut",
+      "title": "The designer you can’t afford to cut",
       "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
       "source": "UX Collective",
       "category": "tokens",
-      "published_iso": "2026-12-02T22:16:00Z",
-      "excerpt": "A designer tests an AI design-system auditor in Stanford coursework (7 of 8 cases right, missing a white-on-white link) and argues someone with design judgment still has to write the test cases.",
-      "og_image": "https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg"
-    },
-    {
-      "title": "We trust AI now. We just want someone to blame when it's wrong.",
-      "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
-      "source": "UX Collective",
-      "category": "workflow",
-      "published_iso": "2026-12-03T11:49:00Z",
-      "excerpt": "Repeating a 2025 user study at the end of 2026, a UX researcher finds AI usage up and trust down, with users keeping a human in the loop mainly so blame has somewhere to land.",
-      "og_image": "https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg",
+      "published_iso": "2026-12-02T22:16:37+00:00",
+      "excerpt": "A designer tests an AI design-system auditor in a Stanford course: the revised version got seven of eight accessibility cases right but missed a white-on-white link the first caught, arguing human design judgment still matters.",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
       "history_match": {
-        "score": 0.15,
-        "date": "2026-11-17",
-        "url": "https://www.figma.com/blog/1password-figma-make/",
-        "title": "How 1Password uses Figma Make to design for trust and certainty",
+        "score": 0.153,
+        "date": "2026-11-30",
+        "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+        "title": "How I cut the code Claude writes by up to 16x and 97% per coded section",
         "band": "related"
       }
     },
     {
-      "title": "Adobe's experimental AI tool handles tedious video cuts so that you can focus on creativity",
-      "url": "https://www.digitaltrends.com/home-theater/adobe-and-cornell-experimental-ai-tool-handles-tedious-video-cuts-so-that-you-can-focus-on-creativity/",
-      "source": "Digital Trends",
-      "category": "render",
-      "published_iso": "2026-12-03T05:58:32-08:00",
-      "excerpt": "Cornell and Adobe Research unveiled Micro-Edits, a computational editing system that cuts the mechanical friction of testing fine timing, pacing and visual-focus tweaks in a rough cut.",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2022/03/editor-working-on-a-desktop-pc.jpg?resize=1200%2C630&ssl=1"
+      "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+      "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
+      "source": "UX Collective",
+      "category": "workflow",
+      "published_iso": "2026-12-03T11:49:19+00:00",
+      "excerpt": "A UX researcher revisits a 2025 study on where people let AI decide: usage went up and trust went down, and human-in-the-loop design increasingly exists to give accountability a body to land on.",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg"
     },
     {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face (Ai2)",
-      "category": "render",
-      "published_iso": "2026-12-03T15:55:32Z",
-      "excerpt": "Ai2's Molmo 3 adds 3D understanding and spatial grounding to its open vision-language model family, released with open weights on Hugging Face.",
-      "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
+      "title": "프레젠테이션 제작 73분→9분…미리캔버스, ‘AI 커넥터’ 출시",
+      "url": "https://zdnet.co.kr/view/?no=20261203102438",
+      "source": "ZDNet Korea",
+      "category": "workflow",
+      "published_iso": "2026-12-03T10:24:38+09:00",
+      "excerpt": "미리디의 미리캔버스가 MCP 기반 ‘AI 커넥터’를 정식 출시해 챗GPT·클로드 대화창에서 미리캔버스 템플릿으로 디자인을 제작·편집할 수 있게 했다. 회사는 프레젠테이션 제작 시간이 73분에서 9분으로 줄었다고 밝혔다.",
+      "og_image": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png"
     },
     {
-      "title": "How to Make Lettering With AI: Why Only 2 of 5 Tools Gave an SVG",
-      "url": "https://dev.to/usman_basheers/how-to-make-lettering-with-ai-why-only-2-of-5-tools-gave-an-svg-2m5c",
-      "source": "DEV Community",
-      "category": "render",
-      "published_iso": "2026-12-03T17:46:51Z",
-      "excerpt": "One lettering prompt run through five AI tools: only Ideogram and SVG Lab returned an editable SVG, and Adobe Express returned nothing.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsvglab.app%2Fblog%2Fassets%2Fog-how-to-make-lettering-with-ai.png"
+      "title": "한컴, AI 팀 서비스 ‘노마디안’ 美 베타 15일 출시",
+      "url": "https://zdnet.co.kr/view/?no=20261204145042",
+      "source": "ZDNet Korea",
+      "category": "workflow",
+      "published_iso": "2026-12-04T14:50:54+09:00",
+      "excerpt": "한컴이 디자인, 마케팅, 시장조사, 고객 응대 업무를 AI 팀에 맡기는 서비스 ‘노마디안’을 15일 미국에서 베타 출시한다. 이용자는 직무별 AI를 골라 팀을 꾸리고 AI 팀장을 통해 업무 배분과 결과 검토를 한다.",
+      "og_image": "https://image.zdnet.co.kr/2026/12/04/5c7c5355b96bde4b09c86fa02e23c4f3.png"
+    },
+    {
+      "title": "Apple’s design brain trust went to Meta—then made the Muse Charm",
+      "url": "https://www.fastcompany.com/91651799/meta-muse-design-apple-brainstrust",
+      "source": "Fast Company",
+      "category": "cad",
+      "published_iso": "2026-12-03T19:00:00+00:00",
+      "excerpt": "Former Apple interface design head Alan Dye and Billy Sorrentino joined Meta Superintelligence Labs to design AI hardware; Fast Company goes inside how the team shaped the Muse Charm AI agent gadget.",
+      "og_image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/i-2-91651799-meta-muse-charm.jpg",
+      "history_match": {
+        "score": 0.191,
+        "date": "2026-11-07",
+        "url": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
+        "title": "Meta's Muse AI can create custom 'spaces' for the version of the app you need right now",
+        "band": "related"
+      }
+    },
+    {
+      "title": "PTC adds AI platform, new products at NEXT Barcelona",
+      "url": "https://www.engineering.com/ptc-adds-ai-platform-new-products-at-next-barcelona/",
+      "source": "Engineering.com",
+      "category": "cad",
+      "published_iso": "2026-12-04T14:23:08+00:00",
+      "excerpt": "At PTC NEXT, PTC introduced the Orion AI platform, 10+ AI agents and MCP tools, PTC Jetstream GA and more than 20 new product versions aimed at giving AI tools full product-data context across engineering teams.",
+      "og_image": null,
+      "history_match": {
+        "score": 0.314,
+        "date": "2026-12-02",
+        "url": "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/",
+        "title": "PTC adds AI tools to Creo and Onshape workflows",
+        "band": "related"
+      }
     },
     {
       "title": "This free anti-AI font was designed to fool the bots",
       "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
       "source": "Creative Bloq",
-      "category": "render",
-      "published_iso": "2026-12-03T08:00:00Z",
-      "excerpt": "Sans AI is a free typeface that looks like Courier to human readers but turns into nonsense when scraped by AI crawlers.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/ikfd2i9MwTjvukaFcGLGh9-1920-80.jpg",
-      "history_match": {
-        "score": 0.191,
-        "date": "2026-11-04",
-        "url": "https://www.creativebloq.com/news/is-this-the-most-controversial-font-since-comic-sans",
-        "title": "Is this the most controversial font since Comic Sans?",
-        "band": "related"
-      }
+      "category": "figma",
+      "published_iso": "2026-12-03T08:00:00+00:00",
+      "excerpt": "Sans AI looks like Courier to human readers but turns into nonsense when scraped, a free typeface designed to keep text out of AI training data.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/ikfd2i9MwTjvukaFcGLGh9-1920-80.jpg"
     },
     {
-      "title": "Spotify's Wrapped BTS wants to stamp out AI slop allegations",
-      "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
+      "title": "Creative jobs are changing faster than students can prepare for them, a new report finds",
+      "url": "https://www.creativebloq.com/news/creative-jobs-are-changing-faster-than-students-can-prepare-for-them-a-new-report-finds",
       "source": "Creative Bloq",
       "category": "workflow",
-      "published_iso": "2026-12-02T11:00:00Z",
-      "excerpt": "Spotify published a behind-the-scenes look at how Wrapped's visuals were made, which Creative Bloq reads as brands pre-empting accusations of AI slop.",
+      "published_iso": "2026-12-03T07:00:00+00:00",
+      "excerpt": "A D&AD report says AI is changing creative jobs faster than education can keep up and that young creatives need new ways to prepare for work.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/8w9Pje4rApQi69JC6Jj3YF-1920-80.jpg"
+    },
+    {
+      "title": "Is Spotify’s Wrapped BTS a sign that brands are terrified of AI slop allegations?",
+      "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
+      "source": "Creative Bloq",
+      "category": "render",
+      "published_iso": "2026-12-02T11:00:00+00:00",
+      "excerpt": "Spotify released behind-the-scenes footage of how Wrapped 2026 was designed, which Creative Bloq reads as a brand pre-empting accusations that its visuals are AI slop.",
       "og_image": "https://cdn.mos.cms.futurecdn.net/QBJJgxayiGjMzPtSWSEvNB-1920-80.jpg"
     },
     {
-      "title": "People spot AI-generated images from recent models 54% of the time, close to chance",
-      "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy",
-      "source": "Epoch AI",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "source": "Google Blog",
       "category": "render",
-      "published_iso": "2026-12-03T00:00:00Z",
-      "excerpt": "US adults identified early Midjourney images as AI about 71% of the time but only 54% for models released since 2025, near chance.",
-      "og_image": "https://epoch.ai/assets/images/data-insights/ai-image-detection-accuracy/t-ai-image-detection-accuracy.png"
-    },
-    {
-      "title": "Mistral AI applies language model architecture to vehicle crash physics",
-      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-      "source": "The Decoder",
-      "category": "cad",
-      "published_iso": "2026-12-03T14:00:08+00:00",
-      "excerpt": "Mistral's 'Crashtral' physics foundation model predicts full-vehicle front-impact deformation in seconds instead of hours, trained on 40,000+ simulations, with weights to be released.",
-      "og_image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png"
-    },
-    {
-      "title": "로봇·자율주행 AI 모델 하나로…오디세이, '월드 모델' 공개",
-      "url": "https://zdnet.co.kr/view/?no=20261204035152",
-      "source": "ZDNet Korea",
-      "category": "cad",
-      "published_iso": "2026-12-04T03:52:36+09:00",
-      "excerpt": "AI 스타트업 오디세이가 로봇팔·휴머노이드·자율주행차를 단일 모델로 제어하는 '월드 모델'을 AWS 트레이니움 기반으로 공개했다.",
-      "og_image": "https://image.zdnet.co.kr/2026/12/04/79bac1ea09c185ba8230e6e1870015e3.jpg"
-    },
-    {
-      "title": "SPECS AR Glasses Now Shipping in the US, New Orders Expected in Early 2027",
-      "url": "https://roadtovr.com/specs-ar-glasses-shipping-date-us-uk-france-2027/",
-      "source": "Road to VR",
-      "category": "vr",
-      "published_iso": "2026-12-03T13:59:00+00:00",
-      "excerpt": "Snap's first consumer AR glasses, Specs, are now shipping in the US, with new orders to be fulfilled in early 2027.",
-      "og_image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/snap-specs-img.jpg?fit=1800%2C1200&quality=89&ssl=1",
-      "cluster": "c17"
-    },
-    {
-      "title": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
-      "url": "https://www.engadget.com/2334218/snap-specs-review/",
-      "source": "Engadget",
-      "category": "vr",
-      "published_iso": "2026-12-03T14:00:00+00:00",
-      "excerpt": "Engadget's review of Snap's $2,000+ standalone AR glasses finds the concept neat but hand-tracking failures frustrating.",
-      "og_image": "https://www.engadget.com/img/gallery/snap-specs-review-standalone-ar-glasses-are-neat-all-the-bugs-are-not/l-intro-1796245294.jpg",
-      "cluster": "c17"
-    },
-    {
-      "title": "Google has a new game-making tool for 'co-creation' with AI",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge",
-      "category": "vr",
-      "published_iso": "2026-12-03T18:00:00+00:00",
-      "excerpt": "Google Labs launched Pillowfort in the US, an experimental AI canvas for building, iterating on and exporting playable 2D and 3D games from ideas and sketches.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
-    },
-    {
-      "title": "AWS builds new paths from idea to app for developers",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
-      "source": "AWS News Blog",
-      "category": "workflow",
-      "published_iso": "2026-11-30T19:30:48-08:00",
-      "excerpt": "At re:Invent AWS introduced the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator and Lambda Web Functions to take coding agents from idea to app.",
-      "og_image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/27/faster-path.png",
+      "published_iso": "2026-12-02T17:00:00+00:00",
+      "excerpt": "Google showcases 14 projects built with Gemini 4 Carbon, Hydrogen and Neon, including a glowing interactive 3D Earth and a Parisian optics lab, generated as interactive visual experiences.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.width-1300.png",
       "history_match": {
-        "score": 0.177,
-        "date": "2026-11-20",
-        "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-        "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "score": 0.212,
+        "date": "2026-11-17",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/",
+        "title": "Transform notes, research, and sources into interactive sites with Gemini Notebook",
         "band": "related"
       }
-    },
-    {
-      "title": "Content authenticity and detection tools for generative AI transparency",
-      "url": "https://mistral.ai/news/content-authenticity/",
-      "source": "Mistral AI",
-      "category": "workflow",
-      "published_iso": "2026-12-02T10:43:32Z",
-      "excerpt": "Mistral details content-authenticity and detection tooling, including watermarking for generated content, aimed at generative AI transparency.",
-      "og_image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
     }
   ],
   "dedup": {
-    "dropped": 2,
-    "kept": 22,
+    "dropped": 0,
+    "kept": 18,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 7,
-    "same_story_pairs": [
-      [
-        "https://roadtovr.com/specs-ar-glasses-shipping-date-us-uk-france-2027/",
-        "https://www.engadget.com/2334218/snap-specs-review/",
-        0.345
-      ]
-    ]
+    "review": 8,
+    "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-04",
-      "title": "Autom8Labs launches AEC skills for AI agents",
-      "url": "https://aecmag.com/automation/autom8labs-launches-aec-skills-for-ai-agents/"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "From a Figma frame to an AEM EDS block in one command",
-      "url": "https://dev.to/piotrgodycki/from-a-figma-frame-to-an-aem-eds-block-in-one-command-2m6"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Vercel MCP now renders deployments as an interactive card",
-      "url": "https://vercel.com/changelog/monitor-vercel-deployments-in-chatgpt"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Is this the most controversial font since Comic Sans?",
-      "url": "https://www.creativebloq.com/news/is-this-the-most-controversial-font-since-comic-sans"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Code-based prototyping: When it's worth the setup",
-      "url": "https://www.eleken.co/blog-posts/code-based-prototyping"
-    },
     {
       "date": "2026-11-05",
       "title": "nCircle Tech launches nVibe AI app builder",
@@ -1020,6 +958,31 @@
       "date": "2026-12-03",
       "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
       "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Penpot 2.20 release: Harder, better, faster, stronger",
+      "url": "https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "AI SDK 7.1 is now available",
+      "url": "https://vercel.com/blog/ai-sdk-7-1"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "The Figma canvas is now in ChatGPT",
+      "url": "https://www.youtube.com/watch?v=nN06-Rq774Y"
     }
   ]
 }

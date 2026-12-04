@@ -6703,6 +6703,121 @@
           "x": "Caristo Diagnostics CEO Steve Deitsch는 \"NICE의 권고로 이 새로운 기능을 NHS의 일상 진료에 들여올 길이 열렸다\"고 말했다."
         }
       ]
+    },
+    "medicine/fda-ecri-ai-device-monitoring": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "안전하고 근거에 기반한 의료를 내건 비영리 기관 ECRI가 U.S. Food and Drug Administration(FDA) 산하 Center for Devices and Radiological Health(CDRH)와 계약을 맺었다. 인공지능 AI-enabled 의료기기가 실제 현장에서 내는 성능을 감시할 체계를 만들고, 기기를 독립적으로 평가하는 일이다."
+        },
+        {
+          "t": "p",
+          "x": "ECRI는 U.S. 병원들과 손잡고 AI-enabled 기기가 임상에 투입된 뒤 어떤 성능을 내는지 추적한다. 의료기관이 성능을 기록할 공개 도구를 내놓고, 일부 기기는 직접 시험한다. FDA가 U.S.에서 승인한 AI-enabled 의료기기는 1,600개를 넘는다."
+        },
+        {
+          "t": "p",
+          "x": "ECRI는 U.S. 전역 병원으로 Clinical AI Advisory Group을 꾸린다. 12개월치 실사용 성능 데이터를 분석해 성능 대시보드가 달린 웹 기반 모니터링 도구로 공개할 계획이다. 전국 모집은 2027년 삼월까지 이어진다."
+        },
+        {
+          "t": "p",
+          "x": "ECRI 회장 겸 CEO인 Marcus Schabacker, MD, PhD는 “AI-enabled 기기는 실제 환자에게 얼마나 잘 작동하는지 누구도 측정하기 전에 빠르게 병원에 들어오고 있다”며 “시판 전 연구에서 성능이 좋던 기기도 병원, 환자 집단, 업무 흐름에 따라 다르게 작동할 수 있다”고 말했다."
+        }
+      ]
+    },
+    "medicine/insilico-ism9528-first-dosing": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Insilico는 2026년 칠월 Abu Dhabi에서 발굴한 비오피오이드 진통 후보물질 ISM9528을 지명했다. 계열 내 최초(first-in-class)가 될 가능성이 있는 물질이다. 그로부터 넉 달 안에 Insilico Medicine은 탐색 임상(NCT07932041)에서 ISM9528의 첫 인체 투여를 마쳤다고 밝혔다. 창업자이자 CEO인 Alex Zhavoronkov, PhD가 직접 자원자로 나섰다."
+        },
+        {
+          "t": "p",
+          "x": "초기 Phase 1 공개 단회 용량 증량 연구는 Yas Clinic Khalifa City에서 건강한 자원자 한 명을 대상으로 진행했다. 아흐레 동안 세 차례 투여 구간을 두고 25 mg, 45 mg, 90 mg을 한 번씩 경구 투여해 평가했다. 예비 약동학 평가 결과 노출은 용량에 비례했다. 흡수는 빨랐고 반감기는 약 9시간으로 일정했다."
+        },
+        {
+          "t": "p",
+          "x": "Insilico의 Abu Dhabi 팀은 표적 발굴용 PandaOmics와 신규(de novo) 분자 설계용 Chemistry42 같은 생성형 AI 플랫폼을 써서, 중추신경계까지 닿을 수 있는 경구용 비오피오이드 저분자 화합물을 설계했다."
+        },
+        {
+          "t": "p",
+          "x": "Zhavoronkov는 “통증은 검증된 감각 모델 덕분에 만성 환자 결과를 몇 년씩 기다리지 않고 몇 시간 안에 약력학 반응을 측정할 수 있어, 초기 인체 피드백을 얻는 독특한 창구가 된다”고 말했다."
+        }
+      ]
+    },
+    "medicine/humana-ochsner-priorauth-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+          "cap": "Louisville, Ky.에 있는 건강보험사 Humana 본사."
+        },
+        {
+          "t": "p",
+          "x": "Humana가 Ochsner Health와 새 시범 사업을 진행한다. Louisiana 기반 의료 시스템인 Ochsner의 전자건강기록과 사전승인 업무 흐름에 AI를 붙여, 관련 임상 정보를 끌어오고 Humana의 보장 정책과 맞춰 보는 식으로 요청 과정 대부분을 자동화한다. Humana는 다른 의료 시스템과도 논의하고 있으며, 내년 첫 분기에 새 기관으로 넓히는 게 목표다."
+        },
+        {
+          "t": "p",
+          "x": "직원이 EHR에서 정보를 일일이 모으던 일은 Ochsner의 Epic 시스템 안 AI가 맡는다. AI는 사전승인에 필요한 데이터를 모으고 제출 전에 빠진 정보를 짚어 준다. 요청이 Humana로 넘어가면 Cohere Health의 AI가 서류를 Humana의 보장 정책과 대조하고, 기준을 충족한 요청은 자동 승인될 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "시범 사업 대상은 현재 근골격계 수술, 통증 주사, 척수 자극기, 진단용 심도자술이며 Ochsner에서만 돌아간다. Humana는 Epic의 보험자 플랫폼으로 이미 전자 사전승인을 쓰는 의료 시스템부터 끌어들일 계획이다."
+        }
+      ]
+    },
+    "medicine/ava-vaccination-assistant-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "60세 이상의 계절 인플루엔자 예방접종률은 아직 부족하다. 60세 이상 일차 진료 환자 약 20%에게서는 경도인지장애(MCI) 증상이 나타난다. 연구진은 독일 일차 진료 기관 다섯 곳에서 무작위 대조 예비 연구를 진행해, 검색 증강 생성을 붙인 음성 기반 LLM인 AI-supported 예방접종 비서(AVA)를 평가했다."
+        },
+        {
+          "t": "p",
+          "x": "중재군은 AVA와 전화로 예방접종 상담을 했고, 대조군은 일차 진료 간호사와 전화 상담을 했다. 참여자 93명은 평균 74.9세였고 41%가 남성이었다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+          "cap": "예비 연구의 연구 흐름도."
+        },
+        {
+          "t": "p",
+          "x": "AVA와 대화한 뒤 Complacency(안일함) 점수가 나아졌다(평균 차이 = 0.89; 95% CI [0.24;1.54]). 계절 인플루엔자 접종률은 중재군에서 14.6% 포인트(34.1%에서 48.8%로), 대조군에서 11.6% 포인트(51.2%에서 62.8%로) 높아졌다(이중차분, 3.0% 포인트)."
+        },
+        {
+          "t": "p",
+          "x": "이번 예비 연구로 AVA가 MCI가 있는 60세 이상 일차 진료 환자의 접종 준비도와 접종률을 높일 수 있다는 탐색적 근거가 나왔다. 확증 연구가 필요하고, 후속 확증 시험은 이미 진행 중이다(DRKS00038562)."
+        }
+      ]
+    },
+    "medicine/openevidence-free-ehr-enterprise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+          "cap": "OpenEvidence의 엔터프라이즈 제품은 외부 의학 근거에 EHR 환자 정보와 기관 자체 가이드라인·진료 경로·프로토콜을 더한다. (ismagilov/GettyImages)"
+        },
+        {
+          "t": "p",
+          "x": "OpenEvidence가 엔터프라이즈 AI 플랫폼을 전국 의료 시스템과 진료 기관에 연다. 인증받은 전자건강기록(EHR) 시스템이면 어디든 호환되며 라이선스 비용도 연동 비용도 받지 않는다."
+        },
+        {
+          "t": "p",
+          "x": "셀프서비스 포털 portal.openevidence.com도 열었다. 의료 시스템과 진료 기관은 여기서 EHR 연동을 설정하고 기관 단위 접근 권한과 업무 제휴 계약을 갖출 수 있다. 회사와 협력하는 의료 시스템·의료진 그룹은 500곳이며, Johns Hopkins Medicine, Mount Sinai Health System, Cedars Sinai가 초기 도입 파트너로 참여했다."
+        },
+        {
+          "t": "p",
+          "x": "엔터프라이즈 제품은 외부 의학 근거와 EHR에서 가져온 환자 정보, 기관 자체의 가이드라인·진료 경로·프로토콜을 한데 묶는다. 외부 근거는 3500만 편이 넘는 동료 심사 논문과 라이선스를 받은 전문 학술지, 임상 진료 가이드라인, 규제 데이터베이스를 종합한 것이다."
+        },
+        {
+          "t": "p",
+          "x": "회사에 따르면 미국(U.S.) 의사 약 삼분의 이가 이 플랫폼을 쓴다. 10월 기준으로 의료 면허 인증을 거친 U.S. 임상의 120만 명이 OpenEvidence를 썼다. 조회는 10월 한 달에만 4500만 회였다."
+        },
+        {
+          "t": "p",
+          "x": "Cedars-Sinai는 5월 Epic과 플랫폼을 통합했다. 도입 여섯 달 만에 OpenEvidence 질의의 60% 이상이 EHR의 맥락 근거로 처리된다."
+        }
+      ]
     }
   }
 }

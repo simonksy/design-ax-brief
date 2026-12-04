@@ -13415,6 +13415,125 @@
           "x": "Max Rumney, Deputy CEO de Pact, dijo que los términos establecen \"las primeras disposiciones de IA en UK entre artistas y productores en producciones de cine y TV\". El secretario general de Equity, Paul Fleming, las calificó como \"las primeras protecciones de IA UK-wide para intérpretes, que sitúan el consentimiento y la transparencia en el centro del uso de la IA en las producciones\"."
         }
       ]
+    },
+    "movies/neural4d-n4d3-preview": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Neural4D presentó el 4 de diciembre un adelanto de N4D 3.0, la próxima versión de su generador image-to-3D. N4D genera modelos 3D a partir de fotos, ilustraciones o instrucciones de texto."
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+          "cap": "Una imagen promocional de N4D 3.0 muestra un símbolo morado brillante sobre una superficie de piedra tallada."
+        },
+        {
+          "t": "p",
+          "x": "La función de texto prevista convertirá inscripciones, etiquetas grabadas y letras en relieve en formas 3D legibles, integrándolas en la geometría del modelo en lugar de pintarlas sobre la superficie. Neural4D afirma que admitirá escrituras modernas y antiguas, incluidas la cuneiforme y la escritura china de huesos oraculares, así como la caligrafía árabe ligada."
+        },
+        {
+          "t": "p",
+          "x": "N4D 3.0 esculpirá modelos con una resolución espacial de 4K³, con texturas de 4K a 8K. Los usuarios obtendrán primero un modelo de detalle estándar para revisar la forma y la pose, y después refinarán ese mismo modelo paso a paso hasta 4K³."
+        },
+        {
+          "t": "p",
+          "x": "El flujo de trabajo multivista parte de una foto frontal y acepta tomas adicionales desde cualquier ángulo; los modos anteriores exigían posiciones fijas. Neural4D explica que el software compone una vista fluida de 360 grados antes de construir el modelo, de modo que la parte trasera y los laterales se basan en el objeto real y no en suposiciones. N4D 3.0 llegará pronto a Neural4D Studio."
+        }
+      ]
+    },
+    "movies/wonder-platform-ai-filmmakers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+          "cap": "Wonder Platform"
+        },
+        {
+          "t": "p",
+          "x": "Wonder Studios ha creado Wonder Platform, que aspira a convertirse en un equivalente de Substack para cineastas de AI. Directores creativos, productores y cineastas que usan AI pueden crear perfiles gratuitos y mostrar su trabajo; las suscripciones, el contenido de pago y las tiendas están previstos para un futuro próximo."
+        },
+        {
+          "t": "p",
+          "x": "Los proyectos pueden ser elegidos para Wonder Selections, una muestra mensual “antialgoritmo” en el espíritu de Vimeo Staff Picks, donde los fans pueden dar propinas directamente a los creadores. Wonder Selections puede verse gratis sin cuenta."
+        },
+        {
+          "t": "p",
+          "x": "Wonder Platform ha estado un año en beta y ya está disponible para el público. Más de 4,000 personas de más de 120 países se unieron durante la beta, dos tercios de ellas con trayectoria en el cine tradicional. Los miembros reciben sesiones semanales en directo con el responsable de formación y contenidos, Marcus Grip, y socios de herramientas como CapCut, Artlist e invideo han aportado millones de créditos gratuitos."
+        },
+        {
+          "t": "p",
+          "x": "El cofundador y CEO Xavier Collins afirmó: “Substack revolucionó el periodismo al dar a los escritores independientes los medios para construir sus propias marcas y audiencias, y nosotros llevamos esa misma revolución al cine”."
+        }
+      ]
+    },
+    "movies/iconic-digital-actor-tts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+          "cap": "Fracture, actor digital de Iconic"
+        },
+        {
+          "t": "p",
+          "x": "Iconic ha incorporado un nuevo modelo de AI text-to-speech (texto a voz) a su tecnología de actores digitales AI-powered, que combina reconocimiento automático del habla, un gran modelo de lenguaje que decide cómo responde el actor y el modelo TTS que pone voz a la respuesta."
+        },
+        {
+          "t": "p",
+          "x": "Iconic cree ahora que sus actores digitales pueden expresar una gama más amplia de emociones humanas, como alegría, sorpresa, tristeza, miedo, ira y asco, con distintas intensidades, y pueden enfatizar palabras, hacer pausas, suspirar, reír, llorar, susurrar y gritar. Los avances también buscan dotar de memoria a los actores."
+        },
+        {
+          "t": "p",
+          "x": "Su obra de demostración, Fracture, sitúa a los usuarios en una sala de entrevistas de HMP Scudworth frente al actor digital Adam Benson, un asesino en serie emocionalmente inestable. No hay rutas fijas; los usuarios hablan libremente y pueden interrumpir, con un tiempo medio de respuesta de un segundo. Un guionista profesional definió el personaje y un actor profesional grabó frases con guion e improvisadas que se usaron como datos de entrenamiento."
+        },
+        {
+          "t": "p",
+          "x": "El CEO Andrew Bowell afirmó: “Creemos que la AI en el entretenimiento inmersivo debe tratarse de innovación, no de sustitución”."
+        }
+      ]
+    },
+    "movies/animaj-flipmove-3d-assets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Animaj ha ampliado FlipMove, su flujo de trabajo propio de animación con AI dirigido por artistas, con una nueva función de 3D Asset Generation diseñada para agilizar los procesos de producción sin que los creadores pierdan el control."
+        },
+        {
+          "t": "p",
+          "x": "Funcionando directamente dentro de Blender, el agente del sistema convierte diseños 2D originales en modelos 3D editables con topología limpia, mapeado UV preciso, texturas de alta calidad y coherencia visual con la dirección artística específica de cada serie. Según la empresa de medios de nueva generación, esta tecnología reduce en más de un 90% el tiempo necesario para transformar un concepto 2D existente en un activo 3D terminado."
+        },
+        {
+          "t": "p",
+          "x": "Mientras que los generadores image-to-3D convencionales suelen producir mallas densas y desestructuradas, con iluminación integrada y una estética genérica —lo que obliga a los animadores a reconstruir los modelos desde cero—, FlipMove automatiza las complejas etapas de modelado, retopología, texturizado y revisión para cumplir los estándares de un estudio profesional. Al acortar estos ciclos de producción, la herramienta permite a los equipos creativos iterar más rápido y dedicar más esfuerzo a la interpretación de los personajes y a la construcción de mundos."
+        },
+        {
+          "t": "p",
+          "x": "La actualización amplía el lanzamiento inicial de FlipMove el mes pasado, cuando Animaj presentó el sistema unificado para conectar las fases de producción desde un animatic aprobado hasta la animación final. Además de integrar herramientas anteriores como Sketch-to-Pose y Motion-In-Betweening, la plataforma ofrece funciones de Animatic-to-Layout y retomas automatizadas que convierten las notas del director en escenas 3D de Blender revisadas en dos minutos en lugar de veinte."
+        }
+      ]
+    },
+    "movies/higgsline-2d-inbetween": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+        },
+        {
+          "t": "p",
+          "x": "Higgsline, de Higgsfield, permite a los animadores 2D redibujar cada intercalado generado por IA: los artistas dibujan los fotogramas clave, un modelo de IA genera los intercalados y cualquier fotograma puede redibujarse a mano."
+        },
+        {
+          "t": "p",
+          "x": "Los propios animadores de la empresa crearon la herramienta y la usaron para realizar en 3 semanas, por unos $90,000, el cortometraje 'REC', de 9 minutos y estilo cuaderno de bocetos. Higgsfield presentó Higgsline y 'REC', dirigido por Stepan Abramov y Shakhnazar Borboev, en SIGGRAPH Asia, en Kuala Lumpur."
+        },
+        {
+          "t": "p",
+          "x": "Higgsline llega a web y escritorio el 11 de diciembre, el día en que 'REC' se estrena en YouTube; después llegará una edición para iPad."
+        }
+      ]
     }
   }
 }

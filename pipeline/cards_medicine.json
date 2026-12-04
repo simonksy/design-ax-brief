@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "medicine",
   "cards": [
     {
-      "id": "openevidence-free-ehr-enterprise",
+      "id": "cambridge-kidney-ct-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "OpenEvidence\nEHR AI 무료 개방",
-      "body": "인증 EHR을 쓰는 기관은 OpenEvidence 임상 AI를 무료로 쓴다.",
-      "mini_headline": "OpenEvidence EHR AI 무료화",
+      "headline": "Cambridge AI\nCT로 신장암 모두 찾아",
+      "body": "Cambridge AI가 3,999명의 CT에서 신장암 13건을 빠짐없이 찾았다.",
+      "mini_headline": "Cambridge AI, CT로 신장암 포착",
       "tool": "Medicine",
-      "source": "Fierce Healthcare",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6z0kp2k2nmro",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,203 +19,233 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-            "cap": "OpenEvidence의 엔터프라이즈 제품은 외부 의학 근거에 EHR 환자 정보와 기관 자체 가이드라인·진료 경로·프로토콜을 더한다. (ismagilov/GettyImages)"
+            "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+            "cap": "연구진은 이 AI 도구가 “사람들이 이미 다른 이유로 스캔을 받을 때 신장암을 기회 검진 방식으로 찾는 일을 가능하게 할 수 있다”고 말했다."
           },
           {
             "t": "p",
-            "x": "OpenEvidence가 엔터프라이즈 AI 플랫폼을 전국 의료 시스템과 진료 기관에 연다. 인증받은 전자건강기록(EHR) 시스템이면 어디든 호환되며 라이선스 비용도 연동 비용도 받지 않는다."
+            "x": "새 인공지능(AI) 도구가 증상이 나타나기 전에 신장암을 찾아낼 수 있다고 연구진은 밝혔다. UK에서 해마다 약 14,500명이 이 병을 진단받지만 아직 검진 도구가 없고, 환자의 87%는 증상이 없다."
           },
           {
             "t": "p",
-            "x": "셀프서비스 포털 portal.openevidence.com도 열었다. 의료 시스템과 진료 기관은 여기서 EHR 연동을 설정하고 기관 단위 접근 권한과 업무 제휴 계약을 갖출 수 있다. 회사와 협력하는 의료 시스템·의료진 그룹은 500곳이며, Johns Hopkins Medicine, Mount Sinai Health System, Cedars Sinai가 초기 도입 파트너로 참여했다."
+            "x": "University of Cambridge 연구진이 개발한 AI 도구는 시험 CT 스캔에서 신장암 사례를 하나도 놓치지 않았다. 의사들은 보통 조영제를 주사한 조영증강 CT를 쓰지만, 새 도구는 일반 CT 스캔으로도 신장암을 정확히 짚어 내 검사가 더 빠르고 싸진다."
           },
           {
             "t": "p",
-            "x": "엔터프라이즈 제품은 외부 의학 근거와 EHR에서 가져온 환자 정보, 기관 자체의 가이드라인·진료 경로·프로토콜을 한데 묶는다. 외부 근거는 3500만 편이 넘는 동료 심사 논문과 라이선스를 받은 전문 학술지, 임상 진료 가이드라인, 규제 데이터베이스를 종합한 것이다."
+            "x": "Nature Health에 실린 연구를 보면, 연구진은 CT 스캔 1,300건으로 도구를 학습시킨 뒤 증상 없는 3,999명의 스캔에 적용했다. 이 중 열세 명이 신장암으로 확인됐는데, AI는 13건을 모두 맞혔다."
           },
           {
             "t": "p",
-            "x": "회사에 따르면 미국(U.S.) 의사 약 삼분의 이가 이 플랫폼을 쓴다. 10월 기준으로 의료 면허 인증을 거친 U.S. 임상의 120만 명이 OpenEvidence를 썼다. 조회는 10월 한 달에만 4500만 회였다."
+            "x": "Early Cancer Institute의 Dr Zeyu Gao는 “초기 신장암은 대부분 증상이 없어 일찍 발견하기 어렵지만, 우리 접근법은 AI가 너무 늦기 전에 이를 찾는 데 도움이 될 수 있음을 보여 준다”고 말했다."
+          },
+          {
+            "t": "img",
+            "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+            "cap": "Dr Mireia Crispin-Ortuzar는 다른 건강 문제로 찍은 스캔이 앞으로 신장 스캔 구실까지 할 수 있다고 말했다."
           },
           {
             "t": "p",
-            "x": "Cedars-Sinai는 5월 Epic과 플랫폼을 통합했다. 도입 여섯 달 만에 OpenEvidence 질의의 60% 이상이 EHR의 맥락 근거로 처리된다."
+            "x": "Prof Grant Stewart는 AI를 분류(트리아지) 도구로 쓰면 “의사가 암이 의심되는 스캔에 집중할 수 있다”고 말했다. Kidney Cancer UK는 널리 도입하기 전에 검증이 더 필요하다는 입장이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "OpenEvidence opens its EHR AI\nfree to health systems",
-          "body": "OpenEvidence is offering its clinical AI to practices on any certified EHR, with no license or integration fees.",
-          "mini_headline": "OpenEvidence EHR AI goes free",
+          "headline": "Cambridge AI finds every kidney\ncancer in CT screening trial",
+          "body": "In a screening trial, the Cambridge AI tool flagged all 13 kidney cancers on non-contrast CT scans of 3,999 people.",
+          "mini_headline": "Cambridge AI spots kidney cancer on CT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-                "cap": "OpenEvidence's enterprise product combines outside medical evidence with patient information pulled from the EHR and an organization's own guidelines, pathways and protocols. (ismagilov/GettyImages)"
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+                "cap": "Researchers said the AI tool \"could make it feasible to look for kidney cancers opportunistically when people are already having scans for other reasons\""
               },
               {
                 "t": "p",
-                "x": "OpenEvidence is making its enterprise AI platform available to health systems and practices nationwide, compatible with any certified electronic health record system and free of license and integration fees."
+                "x": "A new artificial intelligence (AI) tool can detect kidney cancer before symptoms appear, researchers have said. About 14,500 people are diagnosed with the disease every year in the UK but there is currently no screening tool to identify it; 87% of people show no symptoms."
               },
               {
                 "t": "p",
-                "x": "The company launched a self-service portal, portal.openevidence.com, where health systems and practices can configure their EHR integrations, set up institutional access and business associate agreements. It has partnered with 500 health systems and provider groups; Johns Hopkins Medicine, Mount Sinai Health System and Cedars Sinai served as early deployment partners."
+                "x": "Scientists at the University of Cambridge said they had developed an AI tool that identified every case of kidney cancer from CT scans taken during a trial. Doctors usually use contrast-enhanced CT, which involves injecting a dye, but the new tool could correctly identify kidney cancers from normal CT scans, making the process quicker and cheaper."
               },
               {
                 "t": "p",
-                "x": "The enterprise product combines outside medical evidence, synthesized from over 35 million peer-reviewed papers, licensed full-text journals, clinical practice guidelines and regulatory databases, with patient information pulled from the EHR and an organization's own guidelines, pathways and protocols."
+                "x": "As set out in the research published on Nature Health, the tool was trained using 1,300 CT scans, then tested on the scans of 3,999 people who did not have symptoms. Thirteen were found to have kidney cancer, with the AI correctly identifying all 13 cases."
               },
               {
                 "t": "p",
-                "x": "The company says roughly two-thirds of U.S. physicians use its platform; as of October, 1.2 million medical license-verified U.S. clinicians were using OpenEvidence, consulting it 45 million times in October alone."
+                "x": "Dr Zeyu Gao, from the Early Cancer Institute, said: \"Most early kidney cancers are silent, which makes them hard to catch at an early stage, but our approach shows that AI may help find them before it's too late.\""
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+                "cap": "Dr Mireia Crispin-Ortuzar said scans for other health issues could double up as kidney scans in the future"
               },
               {
                 "t": "p",
-                "x": "At Cedars-Sinai, which integrated the platform with Epic in May, more than 60% of OpenEvidence queries are now powered by contextual evidence from the EHR just six months after launch."
+                "x": "Prof Grant Stewart said using the AI as a triage tool \"allows doctors to focus on those scans where there's a suspected cancer\", while Kidney Cancer UK said further validation is needed before wider adoption."
               }
             ]
           }
         },
         "ko": {
-          "headline": "OpenEvidence\nEHR AI 무료 개방",
-          "body": "인증 EHR을 쓰는 기관은 OpenEvidence 임상 AI를 무료로 쓴다.",
-          "mini_headline": "OpenEvidence EHR AI 무료화",
+          "headline": "Cambridge AI\nCT로 신장암 모두 찾아",
+          "body": "Cambridge AI가 3,999명의 CT에서 신장암 13건을 빠짐없이 찾았다.",
+          "mini_headline": "Cambridge AI, CT로 신장암 포착",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-                "cap": "OpenEvidence의 엔터프라이즈 제품은 외부 의학 근거에 EHR 환자 정보와 기관 자체 가이드라인·진료 경로·프로토콜을 더한다. (ismagilov/GettyImages)"
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+                "cap": "연구진은 이 AI 도구가 “사람들이 이미 다른 이유로 스캔을 받을 때 신장암을 기회 검진 방식으로 찾는 일을 가능하게 할 수 있다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "OpenEvidence가 엔터프라이즈 AI 플랫폼을 전국 의료 시스템과 진료 기관에 연다. 인증받은 전자건강기록(EHR) 시스템이면 어디든 호환되며 라이선스 비용도 연동 비용도 받지 않는다."
+                "x": "새 인공지능(AI) 도구가 증상이 나타나기 전에 신장암을 찾아낼 수 있다고 연구진은 밝혔다. UK에서 해마다 약 14,500명이 이 병을 진단받지만 아직 검진 도구가 없고, 환자의 87%는 증상이 없다."
               },
               {
                 "t": "p",
-                "x": "셀프서비스 포털 portal.openevidence.com도 열었다. 의료 시스템과 진료 기관은 여기서 EHR 연동을 설정하고 기관 단위 접근 권한과 업무 제휴 계약을 갖출 수 있다. 회사와 협력하는 의료 시스템·의료진 그룹은 500곳이며, Johns Hopkins Medicine, Mount Sinai Health System, Cedars Sinai가 초기 도입 파트너로 참여했다."
+                "x": "University of Cambridge 연구진이 개발한 AI 도구는 시험 CT 스캔에서 신장암 사례를 하나도 놓치지 않았다. 의사들은 보통 조영제를 주사한 조영증강 CT를 쓰지만, 새 도구는 일반 CT 스캔으로도 신장암을 정확히 짚어 내 검사가 더 빠르고 싸진다."
               },
               {
                 "t": "p",
-                "x": "엔터프라이즈 제품은 외부 의학 근거와 EHR에서 가져온 환자 정보, 기관 자체의 가이드라인·진료 경로·프로토콜을 한데 묶는다. 외부 근거는 3500만 편이 넘는 동료 심사 논문과 라이선스를 받은 전문 학술지, 임상 진료 가이드라인, 규제 데이터베이스를 종합한 것이다."
+                "x": "Nature Health에 실린 연구를 보면, 연구진은 CT 스캔 1,300건으로 도구를 학습시킨 뒤 증상 없는 3,999명의 스캔에 적용했다. 이 중 열세 명이 신장암으로 확인됐는데, AI는 13건을 모두 맞혔다."
               },
               {
                 "t": "p",
-                "x": "회사에 따르면 미국(U.S.) 의사 약 삼분의 이가 이 플랫폼을 쓴다. 10월 기준으로 의료 면허 인증을 거친 U.S. 임상의 120만 명이 OpenEvidence를 썼다. 조회는 10월 한 달에만 4500만 회였다."
+                "x": "Early Cancer Institute의 Dr Zeyu Gao는 “초기 신장암은 대부분 증상이 없어 일찍 발견하기 어렵지만, 우리 접근법은 AI가 너무 늦기 전에 이를 찾는 데 도움이 될 수 있음을 보여 준다”고 말했다."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+                "cap": "Dr Mireia Crispin-Ortuzar는 다른 건강 문제로 찍은 스캔이 앞으로 신장 스캔 구실까지 할 수 있다고 말했다."
               },
               {
                 "t": "p",
-                "x": "Cedars-Sinai는 5월 Epic과 플랫폼을 통합했다. 도입 여섯 달 만에 OpenEvidence 질의의 60% 이상이 EHR의 맥락 근거로 처리된다."
+                "x": "Prof Grant Stewart는 AI를 분류(트리아지) 도구로 쓰면 “의사가 암이 의심되는 스캔에 집중할 수 있다”고 말했다. Kidney Cancer UK는 널리 도입하기 전에 검증이 더 필요하다는 입장이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenEvidence\nEHR AIを無償提供",
-          "body": "OpenEvidenceが認証済みEHRを使う医療機関に臨床AIを無償で開放する。",
-          "mini_headline": "OpenEvidence EHR AIが無償に",
+          "headline": "Cambridge AI\nCTで腎臓がんを全て検出",
+          "body": "Cambridge AIが検診試験で3,999人のCTから腎臓がん13件を全て検出した。",
+          "mini_headline": "Cambridge AI、CTで腎臓がんを検出",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-                "cap": "OpenEvidenceのエンタープライズ製品は、外部の医学エビデンスに、EHRから取得した患者情報と組織独自のガイドライン・診療パス・プロトコルを組み合わせる。(ismagilov/GettyImages)"
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+                "cap": "研究チームは、このAIツールによって「人々が別の理由ですでにスキャンを受けている機会に、腎臓がんを探すことが可能になり得る」と述べた。"
               },
               {
                 "t": "p",
-                "x": "OpenEvidenceは、エンタープライズAIプラットフォームを全米の医療システムと診療所に提供する。認証済みのあらゆる電子カルテ(EHR)システムに対応し、ライセンス料や連携費用はかからない。"
+                "x": "新しい人工知能（AI）ツールが、症状の出る前に腎臓がんを検出できると研究者らが明らかにした。UKでは毎年約14,500人がこの病気と診断されるが、現在それを見つけるスクリーニング手段はなく、87%の人には症状がない。"
               },
               {
                 "t": "p",
-                "x": "同社はセルフサービスのポータル portal.openevidence.com を開設した。医療システムや診療所はここでEHR連携の設定、組織単位のアクセス設定、業務提携契約の締結を行える。同社は500の医療システムや医療者グループと提携しており、Johns Hopkins Medicine、Mount Sinai Health System、Cedars Sinaiが初期導入パートナーを務めた。"
+                "x": "University of Cambridgeの科学者らは、試験で撮影したCTスキャンから腎臓がんを全例特定したAIツールを開発したと述べた。医師は通常、造影剤を注射する造影CTを用いるが、新ツールは通常のCTスキャンから腎臓がんを正しく特定でき、検査をより速く安価にする。"
               },
               {
                 "t": "p",
-                "x": "エンタープライズ製品は、3500万本を超える査読論文、ライセンス取得済みの全文ジャーナル、臨床診療ガイドライン、規制データベースから統合した外部の医学エビデンスを、EHRから取得した患者情報や組織独自のガイドライン・診療パス・プロトコルと組み合わせる。"
+                "x": "Nature Healthに掲載された研究によると、このツールは1,300件のCTスキャンで学習し、その後、症状のない3,999人のスキャンで検証された。十三人に腎臓がんが見つかり、AIは13例すべてを正しく特定した。"
               },
               {
                 "t": "p",
-                "x": "同社によると、米国(U.S.)の医師の約三分の二がこのプラットフォームを利用している。10月時点で、医師免許の確認を経たU.S.の臨床医120万人がOpenEvidenceを使い、10月だけで4500万回参照した。"
+                "x": "Early Cancer InstituteのDr Zeyu Gaoは「早期の腎臓がんの多くは無症状で、早い段階で見つけにくいが、私たちの手法は手遅れになる前にAIがそれを見つける助けになり得ることを示している」と述べた。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+                "cap": "Dr Mireia Crispin-Ortuzarは、将来は他の健康問題のためのスキャンが腎臓スキャンを兼ねる可能性があると述べた。"
               },
               {
                 "t": "p",
-                "x": "5月にEpicとプラットフォームを統合したCedars-Sinaiでは、導入からわずか六か月で、OpenEvidenceへの問い合わせの60%超がEHRの文脈的エビデンスに基づいて処理されている。"
+                "x": "Prof Grant Stewartは、AIをトリアージに使えば「がんが疑われるスキャンに医師が集中できる」と述べた。一方、Kidney Cancer UKは、より広く導入する前にさらなる検証が必要だとした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenEvidence\n向医院免费开放EHR AI",
-          "body": "OpenEvidence向使用任何认证EHR的机构免费提供临床AI，不收许可和集成费。",
-          "mini_headline": "OpenEvidence EHR AI免费开放",
+          "headline": "Cambridge AI\n在CT筛查中检出全部肾癌",
+          "body": "Cambridge AI在筛查试验中从3,999人的平扫CT中检出全部13例肾癌。",
+          "mini_headline": "Cambridge AI借CT发现肾癌",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-                "cap": "OpenEvidence的企业版产品将外部医学证据与从EHR提取的患者信息及机构自身的指南、路径和规程相结合。(ismagilov/GettyImages)"
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+                "cap": "研究人员表示，这款AI工具“可能让人们在因其他原因接受扫描时顺带筛查肾癌成为可行”。"
               },
               {
                 "t": "p",
-                "x": "OpenEvidence正向全美医疗系统和诊所开放其企业级AI平台，该平台兼容任何经认证的电子健康记录（EHR）系统，且不收取许可费和集成费。"
+                "x": "研究人员称，一款新的人工智能（AI）工具可在症状出现前检测出肾癌。UK每年约有14,500人被确诊该病，但目前尚无可识别它的筛查工具，且87%的患者没有症状。"
               },
               {
                 "t": "p",
-                "x": "公司上线了自助服务门户portal.openevidence.com，医疗系统和诊所可在此配置EHR集成、设置机构访问权限并签署业务伙伴协议。公司已与500家医疗系统和医疗服务团体合作，Johns Hopkins Medicine、Mount Sinai Health System和Cedars Sinai是首批部署伙伴。"
+                "x": "University of Cambridge的科学家表示，他们开发的AI工具从一项试验拍摄的CT扫描中识别出了全部肾癌病例。医生通常使用需注射造影剂的增强CT，而新工具能从普通CT扫描中准确识别肾癌，让流程更快、更便宜。"
               },
               {
                 "t": "p",
-                "x": "企业版产品将外部医学证据与从EHR提取的患者信息以及机构自身的指南、路径和规程相结合；这些外部证据综合自逾3500万篇同行评审论文、获授权的全文期刊、临床实践指南和监管数据库。"
+                "x": "据发表于Nature Health的研究，该工具先用1,300份CT扫描训练，再用3,999名无症状者的扫描进行测试。其中十三人被发现患有肾癌，AI准确识别出全部13例。"
               },
               {
                 "t": "p",
-                "x": "公司称，约三分之二的美国（U.S.）医生使用其平台；截至10月，已有120万名经医疗执照验证的U.S.临床医生使用OpenEvidence，仅10月就查询了4500万次。"
+                "x": "Early Cancer Institute的Dr Zeyu Gao说：“多数早期肾癌没有症状，很难在早期发现，但我们的方法表明，AI或许能在为时已晚之前找到它们。”"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+                "cap": "Dr Mireia Crispin-Ortuzar表示，未来针对其他健康问题的扫描可兼作肾脏扫描。"
               },
               {
                 "t": "p",
-                "x": "Cedars-Sinai于5月将该平台与Epic集成，上线仅六个月后，OpenEvidence超过60%的查询已由来自EHR的情境证据驱动。"
+                "x": "Prof Grant Stewart表示，把AI用作分诊工具“能让医生专注于疑似癌症的扫描”；Kidney Cancer UK则称，在更广泛采用前还需进一步验证。"
               }
             ]
           }
         },
         "es": {
-          "headline": "OpenEvidence abre su AI de EHR\ngratis a los sistemas de salud",
-          "body": "OpenEvidence ofrece su AI clínica a centros con cualquier EHR certificado, sin cuotas de licencia ni de integración.",
-          "mini_headline": "La AI de EHR de OpenEvidence, gratis",
+          "headline": "La AI de Cambridge halla todos\nlos cánceres renales en CT",
+          "body": "En un cribado, la herramienta Cambridge AI detectó los 13 cánceres renales en CT sin contraste de 3,999 personas.",
+          "mini_headline": "Cambridge AI detecta cáncer renal en CT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-                "cap": "El producto empresarial de OpenEvidence combina evidencia médica externa con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de cada organización. (ismagilov/GettyImages)"
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+                "cap": "Los investigadores afirmaron que la herramienta de AI “podría hacer viable buscar cánceres de riñón de forma oportunista cuando las personas ya se hacen escáneres por otros motivos”."
               },
               {
                 "t": "p",
-                "x": "OpenEvidence pone su plataforma empresarial de AI a disposición de sistemas de salud y consultorios de todo el país, compatible con cualquier sistema certificado de historia clínica electrónica (EHR) y sin cuotas de licencia ni de integración."
+                "x": "Una nueva herramienta de inteligencia artificial (AI) puede detectar el cáncer de riñón antes de que aparezcan síntomas, según los investigadores. Unas 14,500 personas reciben este diagnóstico cada año en el UK, pero hoy no existe una herramienta de cribado para identificarlo; el 87% de las personas no presenta síntomas."
               },
               {
                 "t": "p",
-                "x": "La empresa lanzó un portal de autoservicio, portal.openevidence.com, donde los sistemas de salud y los consultorios pueden configurar sus integraciones con el EHR, establecer el acceso institucional y formalizar acuerdos de asociado comercial. Se ha asociado con 500 sistemas de salud y grupos de proveedores; Johns Hopkins Medicine, Mount Sinai Health System y Cedars Sinai fueron socios de implantación tempranos."
+                "x": "Científicos de la University of Cambridge dijeron haber desarrollado una herramienta de AI que identificó todos los casos de cáncer de riñón en los CT realizados durante un ensayo. Los médicos suelen usar CT con contraste, que requiere inyectar un tinte, pero la nueva herramienta identificó correctamente los cánceres renales en CT normales, lo que hace el proceso más rápido y barato."
               },
               {
                 "t": "p",
-                "x": "El producto empresarial combina evidencia médica externa, sintetizada a partir de más de 35 millones de artículos revisados por pares, revistas a texto completo con licencia, guías de práctica clínica y bases de datos regulatorias, con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de la organización."
+                "x": "Según la investigación publicada en Nature Health, la herramienta se entrenó con 1,300 CT y luego se probó con los escáneres de 3,999 personas sin síntomas. Trece tenían cáncer de riñón, y la AI identificó correctamente los 13 casos."
               },
               {
                 "t": "p",
-                "x": "La empresa afirma que aproximadamente dos tercios de los médicos de Estados Unidos (U.S.) usan su plataforma; en octubre, 1.2 millones de profesionales clínicos de U.S. con licencia médica verificada usaban OpenEvidence, y lo consultaron 45 millones de veces solo en octubre."
+                "x": "Dr Zeyu Gao, del Early Cancer Institute, afirmó: “La mayoría de los cánceres de riñón tempranos son silenciosos, lo que los hace difíciles de detectar en una fase inicial, pero nuestro enfoque muestra que la AI puede ayudar a encontrarlos antes de que sea demasiado tarde”."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+                "cap": "Dr Mireia Crispin-Ortuzar señaló que en el futuro los escáneres por otros problemas de salud podrían servir también como escáneres renales."
               },
               {
                 "t": "p",
-                "x": "En Cedars-Sinai, que integró la plataforma con Epic en mayo, más del 60% de las consultas a OpenEvidence se basan ya en evidencia contextual del EHR, apenas seis meses después del lanzamiento."
+                "x": "Prof Grant Stewart dijo que usar la AI como herramienta de triaje “permite a los médicos centrarse en los escáneres en los que se sospecha un cáncer”, mientras que Kidney Cancer UK indicó que se necesita más validación antes de una adopción más amplia."
               }
             ]
           }
@@ -223,141 +253,161 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "OpenEvidence\nEHR AI 무료 개방",
-          "body": "OpenEvidence가 인증 EHR 쓰는 기관에 임상 AI를 무료로 연다.",
-          "mini_headline": "OpenEvidence EHR AI 무료화",
+          "headline": "Cambridge AI\nCT로 신장암 모두 찾아",
+          "body": "Cambridge AI가 3,999명의 CT에서 신장암 13건을 모두 찾았다.",
+          "mini_headline": "Cambridge AI, CT로 신장암 포착",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-                "cap": "OpenEvidence의 엔터프라이즈 제품은 외부 의학 근거에 EHR에서 가져온 환자 정보와 기관 자체의 가이드라인·진료 경로·프로토콜을 결합한다. (ismagilov/GettyImages)"
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+                "cap": "연구진은 이 AI 도구가 “사람들이 이미 다른 이유로 스캔을 받을 때 신장암을 기회 검진 방식으로 찾는 일을 가능하게 할 수 있다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "OpenEvidence가 엔터프라이즈 AI 플랫폼을 전국의 의료 시스템과 진료 기관에 개방한다. 인증받은 모든 전자건강기록(EHR) 시스템과 호환되며 라이선스 비용과 연동 비용은 받지 않는다."
+                "x": "연구진에 따르면 새로운 인공지능(AI) 도구가 증상이 나타나기 전에 신장암을 찾아낼 수 있다. UK에서는 해마다 약 14,500명이 이 병을 진단받지만 아직 이를 가려낼 검진 도구가 없고, 환자의 87%는 증상이 없다."
               },
               {
                 "t": "p",
-                "x": "회사는 셀프서비스 포털 portal.openevidence.com을 열었다. 의료 시스템과 진료 기관은 이곳에서 EHR 연동을 설정하고 기관 단위 접근 권한과 업무 제휴 계약을 마련할 수 있다. 회사는 500개 의료 시스템·의료진 그룹과 협력하고 있으며, Johns Hopkins Medicine, Mount Sinai Health System, Cedars Sinai가 초기 도입 파트너로 참여했다."
+                "x": "University of Cambridge 연구진은 시험에서 촬영한 CT 스캔으로 신장암 사례를 모두 찾아낸 AI 도구를 개발했다고 밝혔다. 의사들은 보통 조영제를 주사하는 조영증강 CT를 쓰지만, 새 도구는 일반 CT 스캔에서도 신장암을 정확히 찾아내 과정을 더 빠르고 저렴하게 만든다."
               },
               {
                 "t": "p",
-                "x": "엔터프라이즈 제품은 3500만 편이 넘는 동료 심사 논문, 라이선스를 받은 전문 학술지, 임상 진료 가이드라인, 규제 데이터베이스를 종합한 외부 의학 근거를 EHR에서 가져온 환자 정보, 그리고 기관 자체의 가이드라인·진료 경로·프로토콜과 결합한다."
+                "x": "Nature Health에 실린 연구에 따르면 이 도구는 CT 스캔 1,300건으로 학습한 뒤 증상이 없는 3,999명의 스캔으로 시험했다. 이 가운데 열세 명이 신장암으로 확인됐고, AI는 13건을 모두 정확히 찾아냈다."
               },
               {
                 "t": "p",
-                "x": "회사에 따르면 미국(U.S.) 의사의 약 삼분의 이가 이 플랫폼을 쓴다. 10월 기준 의료 면허 인증을 거친 U.S. 임상의 120만 명이 OpenEvidence를 사용했으며, 10월 한 달에만 4500만 회 조회했다."
+                "x": "Early Cancer Institute의 Dr Zeyu Gao는 “초기 신장암은 대부분 증상이 없어 일찍 발견하기 어렵지만, 우리 접근법은 AI가 너무 늦기 전에 이를 찾는 데 도움이 될 수 있음을 보여 준다”고 말했다."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+                "cap": "Dr Mireia Crispin-Ortuzar는 앞으로 다른 건강 문제로 받는 스캔이 신장 스캔 역할까지 겸할 수 있다고 말했다."
               },
               {
                 "t": "p",
-                "x": "5월 Epic과 플랫폼을 통합한 Cedars-Sinai에서는 도입 여섯 달 만에 OpenEvidence 질의의 60% 이상이 EHR의 맥락 근거를 바탕으로 처리된다."
+                "x": "Prof Grant Stewart는 AI를 분류(트리아지) 도구로 쓰면 “의사가 암이 의심되는 스캔에 집중할 수 있다”고 말했고, Kidney Cancer UK는 더 넓게 도입하려면 추가 검증이 필요하다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenEvidence\nEHR AIを無償提供",
-          "body": "OpenEvidenceが認証済みEHRを使う医療機関に臨床AIを無償で開放する。",
-          "mini_headline": "OpenEvidence EHR AIが無償に",
+          "headline": "Cambridge AI\nCTで腎臓がんを全て検出",
+          "body": "Cambridge AIが検診試験で3,999人のCTから腎臓がん13件を全て検出した。",
+          "mini_headline": "Cambridge AI、CTで腎臓がんを検出",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-                "cap": "OpenEvidenceのエンタープライズ製品は、外部の医学エビデンスに、EHRから取得した患者情報と組織独自のガイドライン・診療パス・プロトコルを組み合わせる。(ismagilov/GettyImages)"
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+                "cap": "研究チームは、このAIツールによって「人々が別の理由ですでにスキャンを受けている機会に、腎臓がんを探すことが可能になり得る」と述べた。"
               },
               {
                 "t": "p",
-                "x": "OpenEvidenceは、エンタープライズAIプラットフォームを全米の医療システムと診療所に提供する。認証済みのあらゆる電子カルテ(EHR)システムに対応し、ライセンス料や連携費用はかからない。"
+                "x": "新しい人工知能（AI）ツールが、症状の出る前に腎臓がんを検出できると研究者らが明らかにした。UKでは毎年約14,500人がこの病気と診断されるが、現在それを見つけるスクリーニング手段はなく、87%の人には症状がない。"
               },
               {
                 "t": "p",
-                "x": "同社はセルフサービスのポータル portal.openevidence.com を開設した。医療システムや診療所はここでEHR連携の設定、組織単位のアクセス設定、業務提携契約の締結を行える。同社は500の医療システムや医療者グループと提携しており、Johns Hopkins Medicine、Mount Sinai Health System、Cedars Sinaiが初期導入パートナーを務めた。"
+                "x": "University of Cambridgeの科学者らは、試験で撮影したCTスキャンから腎臓がんを全例特定したAIツールを開発したと述べた。医師は通常、造影剤を注射する造影CTを用いるが、新ツールは通常のCTスキャンから腎臓がんを正しく特定でき、検査をより速く安価にする。"
               },
               {
                 "t": "p",
-                "x": "エンタープライズ製品は、3500万本を超える査読論文、ライセンス取得済みの全文ジャーナル、臨床診療ガイドライン、規制データベースから統合した外部の医学エビデンスを、EHRから取得した患者情報や組織独自のガイドライン・診療パス・プロトコルと組み合わせる。"
+                "x": "Nature Healthに掲載された研究によると、このツールは1,300件のCTスキャンで学習し、その後、症状のない3,999人のスキャンで検証された。十三人に腎臓がんが見つかり、AIは13例すべてを正しく特定した。"
               },
               {
                 "t": "p",
-                "x": "同社によると、米国(U.S.)の医師の約三分の二がこのプラットフォームを利用している。10月時点で、医師免許の確認を経たU.S.の臨床医120万人がOpenEvidenceを使い、10月だけで4500万回参照した。"
+                "x": "Early Cancer InstituteのDr Zeyu Gaoは「早期の腎臓がんの多くは無症状で、早い段階で見つけにくいが、私たちの手法は手遅れになる前にAIがそれを見つける助けになり得ることを示している」と述べた。"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+                "cap": "Dr Mireia Crispin-Ortuzarは、将来は他の健康問題のためのスキャンが腎臓スキャンを兼ねる可能性があると述べた。"
               },
               {
                 "t": "p",
-                "x": "5月にEpicとプラットフォームを統合したCedars-Sinaiでは、導入からわずか六か月で、OpenEvidenceへの問い合わせの60%超がEHRの文脈的エビデンスに基づいて処理されている。"
+                "x": "Prof Grant Stewartは、AIをトリアージに使えば「がんが疑われるスキャンに医師が集中できる」と述べた。一方、Kidney Cancer UKは、より広く導入する前にさらなる検証が必要だとした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenEvidence\n向医院免费开放EHR AI",
-          "body": "OpenEvidence向使用任何认证EHR的机构免费提供临床AI，不收许可和集成费。",
-          "mini_headline": "OpenEvidence EHR AI免费开放",
+          "headline": "Cambridge AI\n在CT筛查中检出全部肾癌",
+          "body": "Cambridge AI在筛查试验中从3,999人的平扫CT中检出全部13例肾癌。",
+          "mini_headline": "Cambridge AI借CT发现肾癌",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-                "cap": "OpenEvidence的企业版产品将外部医学证据与从EHR提取的患者信息及机构自身的指南、路径和规程相结合。(ismagilov/GettyImages)"
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+                "cap": "研究人员表示，这款AI工具“可能让人们在因其他原因接受扫描时顺带筛查肾癌成为可行”。"
               },
               {
                 "t": "p",
-                "x": "OpenEvidence正向全美医疗系统和诊所开放其企业级AI平台，该平台兼容任何经认证的电子健康记录（EHR）系统，且不收取许可费和集成费。"
+                "x": "研究人员称，一款新的人工智能（AI）工具可在症状出现前检测出肾癌。UK每年约有14,500人被确诊该病，但目前尚无可识别它的筛查工具，且87%的患者没有症状。"
               },
               {
                 "t": "p",
-                "x": "公司上线了自助服务门户portal.openevidence.com，医疗系统和诊所可在此配置EHR集成、设置机构访问权限并签署业务伙伴协议。公司已与500家医疗系统和医疗服务团体合作，Johns Hopkins Medicine、Mount Sinai Health System和Cedars Sinai是首批部署伙伴。"
+                "x": "University of Cambridge的科学家表示，他们开发的AI工具从一项试验拍摄的CT扫描中识别出了全部肾癌病例。医生通常使用需注射造影剂的增强CT，而新工具能从普通CT扫描中准确识别肾癌，让流程更快、更便宜。"
               },
               {
                 "t": "p",
-                "x": "企业版产品将外部医学证据与从EHR提取的患者信息以及机构自身的指南、路径和规程相结合；这些外部证据综合自逾3500万篇同行评审论文、获授权的全文期刊、临床实践指南和监管数据库。"
+                "x": "据发表于Nature Health的研究，该工具先用1,300份CT扫描训练，再用3,999名无症状者的扫描进行测试。其中十三人被发现患有肾癌，AI准确识别出全部13例。"
               },
               {
                 "t": "p",
-                "x": "公司称，约三分之二的美国（U.S.）医生使用其平台；截至10月，已有120万名经医疗执照验证的U.S.临床医生使用OpenEvidence，仅10月就查询了4500万次。"
+                "x": "Early Cancer Institute的Dr Zeyu Gao说：“多数早期肾癌没有症状，很难在早期发现，但我们的方法表明，AI或许能在为时已晚之前找到它们。”"
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+                "cap": "Dr Mireia Crispin-Ortuzar表示，未来针对其他健康问题的扫描可兼作肾脏扫描。"
               },
               {
                 "t": "p",
-                "x": "Cedars-Sinai于5月将该平台与Epic集成，上线仅六个月后，OpenEvidence超过60%的查询已由来自EHR的情境证据驱动。"
+                "x": "Prof Grant Stewart表示，把AI用作分诊工具“能让医生专注于疑似癌症的扫描”；Kidney Cancer UK则称，在更广泛采用前还需进一步验证。"
               }
             ]
           }
         },
         "es": {
-          "headline": "OpenEvidence abre su AI de EHR\ngratis a los sistemas de salud",
-          "body": "OpenEvidence ofrece su AI clínica a centros con cualquier EHR certificado, sin cuotas de licencia ni de integración.",
-          "mini_headline": "La AI de EHR de OpenEvidence, gratis",
+          "headline": "La AI de Cambridge halla todos\nlos cánceres renales en CT",
+          "body": "En un cribado, la herramienta Cambridge AI detectó los 13 cánceres renales en CT sin contraste de 3,999 personas.",
+          "mini_headline": "Cambridge AI detecta cáncer renal en CT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
-                "cap": "El producto empresarial de OpenEvidence combina evidencia médica externa con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de cada organización. (ismagilov/GettyImages)"
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+                "cap": "Los investigadores afirmaron que la herramienta de AI “podría hacer viable buscar cánceres de riñón de forma oportunista cuando las personas ya se hacen escáneres por otros motivos”."
               },
               {
                 "t": "p",
-                "x": "OpenEvidence pone su plataforma empresarial de AI a disposición de sistemas de salud y consultorios de todo el país, compatible con cualquier sistema certificado de historia clínica electrónica (EHR) y sin cuotas de licencia ni de integración."
+                "x": "Una nueva herramienta de inteligencia artificial (AI) puede detectar el cáncer de riñón antes de que aparezcan síntomas, según los investigadores. Unas 14,500 personas reciben este diagnóstico cada año en el UK, pero hoy no existe una herramienta de cribado para identificarlo; el 87% de las personas no presenta síntomas."
               },
               {
                 "t": "p",
-                "x": "La empresa lanzó un portal de autoservicio, portal.openevidence.com, donde los sistemas de salud y los consultorios pueden configurar sus integraciones con el EHR, establecer el acceso institucional y formalizar acuerdos de asociado comercial. Se ha asociado con 500 sistemas de salud y grupos de proveedores; Johns Hopkins Medicine, Mount Sinai Health System y Cedars Sinai fueron socios de implantación tempranos."
+                "x": "Científicos de la University of Cambridge dijeron haber desarrollado una herramienta de AI que identificó todos los casos de cáncer de riñón en los CT realizados durante un ensayo. Los médicos suelen usar CT con contraste, que requiere inyectar un tinte, pero la nueva herramienta identificó correctamente los cánceres renales en CT normales, lo que hace el proceso más rápido y barato."
               },
               {
                 "t": "p",
-                "x": "El producto empresarial combina evidencia médica externa, sintetizada a partir de más de 35 millones de artículos revisados por pares, revistas a texto completo con licencia, guías de práctica clínica y bases de datos regulatorias, con información del paciente extraída del EHR y con las guías, rutas y protocolos propios de la organización."
+                "x": "Según la investigación publicada en Nature Health, la herramienta se entrenó con 1,300 CT y luego se probó con los escáneres de 3,999 personas sin síntomas. Trece tenían cáncer de riñón, y la AI identificó correctamente los 13 casos."
               },
               {
                 "t": "p",
-                "x": "La empresa afirma que aproximadamente dos tercios de los médicos de Estados Unidos (U.S.) usan su plataforma; en octubre, 1.2 millones de profesionales clínicos de U.S. con licencia médica verificada usaban OpenEvidence, y lo consultaron 45 millones de veces solo en octubre."
+                "x": "Dr Zeyu Gao, del Early Cancer Institute, afirmó: “La mayoría de los cánceres de riñón tempranos son silenciosos, lo que los hace difíciles de detectar en una fase inicial, pero nuestro enfoque muestra que la AI puede ayudar a encontrarlos antes de que sea demasiado tarde”."
+              },
+              {
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+                "cap": "Dr Mireia Crispin-Ortuzar señaló que en el futuro los escáneres por otros problemas de salud podrían servir también como escáneres renales."
               },
               {
                 "t": "p",
-                "x": "En Cedars-Sinai, que integró la plataforma con Epic en mayo, más del 60% de las consultas a OpenEvidence se basan ya en evidencia contextual del EHR, apenas seis meses después del lanzamiento."
+                "x": "Prof Grant Stewart dijo que usar la AI como herramienta de triaje “permite a los médicos centrarse en los escáneres en los que se sospecha un cáncer”, mientras que Kidney Cancer UK indicó que se necesita más validación antes de una adopción más amplia."
               }
             ]
           }
@@ -365,219 +415,165 @@
       }
     },
     {
-      "id": "medgemma2-google-open-model",
+      "id": "fda-ecri-ai-device-monitoring",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google, 임상용\nMedGemma 2 공개",
-      "body": "MedGemma 2는 의료 기록·문헌을 읽고 자체 장비에서 도는 개방형 모델이다.",
-      "mini_headline": "Google, MedGemma 2 공개",
+      "headline": "FDA, ECRI에 AI\n기기 실사용 감시 맡겨",
+      "body": "FDA가 1,600여 U.S. AI-enabled 기기 감시를 ECRI에 맡겼다.",
+      "mini_headline": "FDA, ECRI에 AI 기기 감시 맡겨",
       "tool": "Medicine",
-      "source": "Healthcare Dive",
-      "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-            "cap": "2023년 2월 2일 캘리포니아주 Mountain View의 Google 본사 앞 표지판. Justin Sullivan via Getty Images"
+            "t": "p",
+            "x": "안전하고 근거에 기반한 의료를 내건 비영리 기관 ECRI가 U.S. Food and Drug Administration(FDA) 산하 Center for Devices and Radiological Health(CDRH)와 계약을 맺었다. 인공지능 AI-enabled 의료기기가 실제 현장에서 내는 성능을 감시할 체계를 만들고, 기기를 독립적으로 평가하는 일이다."
           },
           {
             "t": "p",
-            "x": "Google이 의료 AI 개발자용 개방형 모델의 최신 버전 MedGemma 2를 출시했다고 목요일 밝혔다."
+            "x": "ECRI는 U.S. 병원들과 손잡고 AI-enabled 기기가 임상에 투입된 뒤 어떤 성능을 내는지 추적한다. 의료기관이 성능을 기록할 공개 도구를 내놓고, 일부 기기는 직접 시험한다. FDA가 U.S.에서 승인한 AI-enabled 의료기기는 1,600개를 넘는다."
           },
           {
             "t": "p",
-            "x": "첫 버전이 나오고 18개월 동안 MedGemma는 1000만 회 넘게 다운로드됐다. 개발자들이 만든 파생 모델도 1,000개가 넘는다. 우간다 농촌 지역의 임상 의사결정 지원 앱부터 인도 대형 병원의 피부과 선별 도구까지 쓰임새도 다양하다."
+            "x": "ECRI는 U.S. 전역 병원으로 Clinical AI Advisory Group을 꾸린다. 12개월치 실사용 성능 데이터를 분석해 성능 대시보드가 달린 웹 기반 모니터링 도구로 공개할 계획이다. 전국 모집은 2027년 삼월까지 이어진다."
           },
           {
             "t": "p",
-            "x": "최신 버전으로는 환자 기록을 조회하고 의학 문헌을 분석하며 임상 위험도·중증도 점수를 산출하는 애플리케이션을 만들 수 있다. 학습에는 이전 버전보다 폭넓은 임상 데이터를 썼다."
-          },
-          {
-            "t": "p",
-            "x": "MedGemma 2는 아키텍처와 지원 코드를 공개한 개방형 모델이다. 사용자는 자체 하드웨어에서 AI를 호스팅하고 필요에 맞게 고쳐 쓰면서도 데이터와 인프라를 그대로 유지한다."
-          },
-          {
-            "t": "p",
-            "x": "Google은 지난달 Gemini for Healthcare를 내놨다. OpenAI와 Anthropic도 헬스케어 시장에 뛰어들었지만 이 산업 전용 개방형 모델을 낸 곳은 없다."
+            "x": "ECRI 회장 겸 CEO인 Marcus Schabacker, MD, PhD는 “AI-enabled 기기는 실제 환자에게 얼마나 잘 작동하는지 누구도 측정하기 전에 빠르게 병원에 들어오고 있다”며 “시판 전 연구에서 성능이 좋던 기기도 병원, 환자 집단, 업무 흐름에 따라 다르게 작동할 수 있다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google opens MedGemma 2\nfor clinical developers",
-          "body": "MedGemma 2 is an open model that parses health records and medical literature and can run on users' own hardware.",
-          "mini_headline": "Google opens MedGemma 2",
+          "headline": "FDA taps ECRI to watch AI\ndevices in real-world use",
+          "body": "The FDA has contracted ECRI to track how AI-enabled devices perform in U.S. hospitals, with over 1,600 now authorized.",
+          "mini_headline": "FDA hires ECRI to monitor AI devices",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-                "cap": "A sign outside Google headquarters on Feb. 2, 2023, in Mountain View, California. Justin Sullivan via Getty Images"
+                "t": "p",
+                "x": "ECRI, a nonprofit organization advancing safe, evidence-based healthcare, has been awarded a contract from the U.S. Food and Drug Administration (FDA) Center for Devices and Radiological Health (CDRH) to build a real-world performance surveillance system for artificial intelligence (AI)-enabled medical devices and to provide independent device evaluations."
               },
               {
                 "t": "p",
-                "x": "Google has launched MedGemma 2, the latest iteration of its open model designed for health AI developers, the tech giant announced Thursday."
+                "x": "ECRI will work with U.S. hospitals to track how AI-enabled devices perform once they are in clinical use, give healthcare organizations a public tool to document the performance, and conduct hands-on testing of select devices. FDA has authorized more than 1,600 AI-enabled medical devices in the U.S."
               },
               {
                 "t": "p",
-                "x": "In the 18 months since the first version was released, MedGemma has been downloaded more than 10 million times, and developers have created more than 1,000 derivative models, from a clinical decision support app in rural Uganda to a dermatology screening tool at a large clinic in India."
+                "x": "ECRI will form a Clinical AI Advisory Group of hospitals from across the U.S. and analyze 12 months of real-world performance data, featured in a web-based monitoring tool with performance dashboards. National recruitment extends through March 2027."
               },
               {
                 "t": "p",
-                "x": "The latest iteration lets developers build applications that can query patient records, parse medical literature and determine clinical risk or severity scores. Google trained the model on a broader body of clinical data compared to the prior version."
-              },
-              {
-                "t": "p",
-                "x": "As an open model, MedGemma 2's architecture and supporting code are publicly available, enabling users to host the AI on their own hardware and adapt it to specific needs while retaining their own data and infrastructure."
-              },
-              {
-                "t": "p",
-                "x": "Last month, Google launched Gemini for Healthcare. OpenAI and Anthropic have also forayed into healthcare, though neither offers a dedicated open model built exclusively for the industry."
+                "x": "\"AI-enabled devices are entering hospitals faster than anyone can measure how well they work for real patients,\" said Marcus Schabacker, MD, PhD, President and CEO of ECRI. \"A device that performs well in premarket studies can behave differently across hospitals, patient populations, and workflows.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google, 임상용\nMedGemma 2 공개",
-          "body": "MedGemma 2는 의료 기록·문헌을 읽고 자체 장비에서 도는 개방형 모델이다.",
-          "mini_headline": "Google, MedGemma 2 공개",
+          "headline": "FDA, ECRI에 AI\n기기 실사용 감시 맡겨",
+          "body": "FDA가 1,600여 U.S. AI-enabled 기기 감시를 ECRI에 맡겼다.",
+          "mini_headline": "FDA, ECRI에 AI 기기 감시 맡겨",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-                "cap": "2023년 2월 2일 캘리포니아주 Mountain View의 Google 본사 앞 표지판. Justin Sullivan via Getty Images"
+                "t": "p",
+                "x": "안전하고 근거에 기반한 의료를 내건 비영리 기관 ECRI가 U.S. Food and Drug Administration(FDA) 산하 Center for Devices and Radiological Health(CDRH)와 계약을 맺었다. 인공지능 AI-enabled 의료기기가 실제 현장에서 내는 성능을 감시할 체계를 만들고, 기기를 독립적으로 평가하는 일이다."
               },
               {
                 "t": "p",
-                "x": "Google이 의료 AI 개발자용 개방형 모델의 최신 버전 MedGemma 2를 출시했다고 목요일 밝혔다."
+                "x": "ECRI는 U.S. 병원들과 손잡고 AI-enabled 기기가 임상에 투입된 뒤 어떤 성능을 내는지 추적한다. 의료기관이 성능을 기록할 공개 도구를 내놓고, 일부 기기는 직접 시험한다. FDA가 U.S.에서 승인한 AI-enabled 의료기기는 1,600개를 넘는다."
               },
               {
                 "t": "p",
-                "x": "첫 버전이 나오고 18개월 동안 MedGemma는 1000만 회 넘게 다운로드됐다. 개발자들이 만든 파생 모델도 1,000개가 넘는다. 우간다 농촌 지역의 임상 의사결정 지원 앱부터 인도 대형 병원의 피부과 선별 도구까지 쓰임새도 다양하다."
+                "x": "ECRI는 U.S. 전역 병원으로 Clinical AI Advisory Group을 꾸린다. 12개월치 실사용 성능 데이터를 분석해 성능 대시보드가 달린 웹 기반 모니터링 도구로 공개할 계획이다. 전국 모집은 2027년 삼월까지 이어진다."
               },
               {
                 "t": "p",
-                "x": "최신 버전으로는 환자 기록을 조회하고 의학 문헌을 분석하며 임상 위험도·중증도 점수를 산출하는 애플리케이션을 만들 수 있다. 학습에는 이전 버전보다 폭넓은 임상 데이터를 썼다."
-              },
-              {
-                "t": "p",
-                "x": "MedGemma 2는 아키텍처와 지원 코드를 공개한 개방형 모델이다. 사용자는 자체 하드웨어에서 AI를 호스팅하고 필요에 맞게 고쳐 쓰면서도 데이터와 인프라를 그대로 유지한다."
-              },
-              {
-                "t": "p",
-                "x": "Google은 지난달 Gemini for Healthcare를 내놨다. OpenAI와 Anthropic도 헬스케어 시장에 뛰어들었지만 이 산업 전용 개방형 모델을 낸 곳은 없다."
+                "x": "ECRI 회장 겸 CEO인 Marcus Schabacker, MD, PhD는 “AI-enabled 기기는 실제 환자에게 얼마나 잘 작동하는지 누구도 측정하기 전에 빠르게 병원에 들어오고 있다”며 “시판 전 연구에서 성능이 좋던 기기도 병원, 환자 집단, 업무 흐름에 따라 다르게 작동할 수 있다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google、臨床向け\nMedGemma 2を公開",
-          "body": "MedGemma 2は医療記録と医学文献を解析し、自前のハードで動くオープンモデルだ。",
-          "mini_headline": "Google、MedGemma 2を公開",
+          "headline": "FDA、ECRIに委託\nAI機器を実臨床で監視",
+          "body": "FDAはECRIに、承認1,600超のAI-enabled機器のU.S.での監視を委ねた。",
+          "mini_headline": "FDA、AI機器の監視をECRIに委託",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-                "cap": "2023年2月2日、カリフォルニア州Mountain ViewのGoogle本社前の看板。Justin Sullivan via Getty Images"
+                "t": "p",
+                "x": "安全でエビデンスに基づく医療を推進する非営利団体ECRIは、U.S. Food and Drug Administration（FDA）のCenter for Devices and Radiological Health（CDRH）から契約を獲得した。人工知能を用いたAI-enabled医療機器の実臨床での性能監視システムを構築し、独立した機器評価を提供する。"
               },
               {
                 "t": "p",
-                "x": "Googleは木曜日、医療AI開発者向けオープンモデルの最新版MedGemma 2をリリースしたと発表した。"
+                "x": "ECRIはU.S.の病院と連携し、AI-enabled機器が臨床で使われ始めた後の性能を追跡するほか、医療機関が性能を記録できる公開ツールを提供し、一部の機器を実地で試験する。FDAがU.S.で承認したAI-enabled医療機器は1,600を超える。"
               },
               {
                 "t": "p",
-                "x": "初版の公開から18か月で、MedGemmaのダウンロード数は1000万回を超え、開発者はウガンダ農村部の臨床意思決定支援アプリからインドの大規模クリニックの皮膚科スクリーニングツールまで、1,000を超える派生モデルを作った。"
+                "x": "ECRIはU.S.全土の病院でClinical AI Advisory Groupを結成し、12カ月分の実臨床性能データを分析する。データは性能ダッシュボードを備えたウェブ型モニタリングツールで公開される。全国での参加募集は2027年三月まで続く。"
               },
               {
                 "t": "p",
-                "x": "最新版では、患者記録の照会、医学文献の解析、臨床リスクや重症度スコアの算出ができるアプリケーションを開発者が構築できる。Googleは前版より幅広い臨床データでモデルを学習させた。"
-              },
-              {
-                "t": "p",
-                "x": "オープンモデルであるMedGemma 2はアーキテクチャと関連コードが公開されており、ユーザーは自前のハードウェアでAIをホストし、独自のデータとインフラを保持したまま用途に合わせて調整できる。"
-              },
-              {
-                "t": "p",
-                "x": "Googleは先月、Gemini for Healthcareを投入した。OpenAIとAnthropicもヘルスケア分野に進出しているが、いずれもこの業界専用のオープンモデルは提供していない。"
+                "x": "ECRIの社長兼CEOであるMarcus Schabacker, MD, PhDは「AI-enabled機器は、実際の患者にどれほど有効かを誰かが測定できるよりも速く病院に入ってきている」と述べ、「市販前の研究で良好な性能を示した機器でも、病院や患者集団、ワークフローによって挙動が異なり得る」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google向临床开发者\n开放MedGemma 2",
-          "body": "MedGemma 2是一款开放模型，可解析健康记录和医学文献，并能在用户自有硬件上运行。",
-          "mini_headline": "Google开放MedGemma 2",
+          "headline": "FDA委托ECRI\n监测AI器械真实使用",
+          "body": "FDA委托ECRI追踪AI-enabled器械在U.S.医院的表现，获批已超1,600款。",
+          "mini_headline": "FDA委托ECRI监测AI器械",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-                "cap": "2023年2月2日，加利福尼亚州Mountain View的Google总部外的标识。Justin Sullivan via Getty Images"
+                "t": "p",
+                "x": "致力于推动安全、循证医疗的非营利组织ECRI获得U.S. Food and Drug Administration（FDA）Center for Devices and Radiological Health（CDRH）的合同，将为人工智能AI-enabled医疗器械建立真实世界性能监测系统，并提供独立的器械评估。"
               },
               {
                 "t": "p",
-                "x": "Google周四宣布推出MedGemma 2，这是其面向医疗AI开发者的开放模型的最新版本。"
+                "x": "ECRI将与U.S.医院合作，追踪AI-enabled器械投入临床使用后的表现，为医疗机构提供记录性能的公开工具，并对部分器械开展实测。FDA已在U.S.批准超过1,600款AI-enabled医疗器械。"
               },
               {
                 "t": "p",
-                "x": "自首个版本发布以来的18个月里，MedGemma下载量已超过1000万次，开发者打造了超过1,000个衍生模型，从乌干达农村的临床决策支持应用，到印度一家大型诊所的皮肤科筛查工具。"
+                "x": "ECRI将组建由U.S.各地医院组成的Clinical AI Advisory Group，分析12个月的真实世界性能数据，并通过带性能仪表盘的网页监测工具呈现。全国招募将持续到2027年三月。"
               },
               {
                 "t": "p",
-                "x": "新版本让开发者能够构建可查询患者记录、解析医学文献并确定临床风险或严重程度评分的应用。与上一版本相比，Google用更广泛的临床数据训练了该模型。"
-              },
-              {
-                "t": "p",
-                "x": "作为开放模型，MedGemma 2的架构和配套代码均已公开，用户可在自有硬件上托管该AI并按具体需求调整，同时保留自己的数据和基础设施。"
-              },
-              {
-                "t": "p",
-                "x": "上个月，Google推出了Gemini for Healthcare。OpenAI和Anthropic也已进军医疗领域，但两者都没有提供专为该行业打造的开放模型。"
+                "x": "ECRI总裁兼CEO Marcus Schabacker, MD, PhD表示：“AI-enabled器械进入医院的速度，快过任何人衡量其对真实患者效果的速度。”他说：“在上市前研究中表现良好的器械，在不同医院、患者群体和工作流程中可能表现不同。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google abre MedGemma 2\na desarrolladores clínicos",
-          "body": "MedGemma 2 es un modelo abierto que analiza historias clínicas y literatura médica y funciona en hardware propio.",
-          "mini_headline": "Google abre MedGemma 2",
+          "headline": "La FDA encarga a ECRI vigilar\ndispositivos AI en uso real",
+          "body": "La FDA contrató a ECRI para vigilar los dispositivos AI-enabled en hospitales de U.S., con más de 1,600 ya autorizados.",
+          "mini_headline": "La FDA contrata a ECRI para vigilar dispositivos AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-                "cap": "Un cartel frente a la sede de Google el 2 de febrero de 2023 en Mountain View, California. Justin Sullivan via Getty Images"
+                "t": "p",
+                "x": "ECRI, una organización sin fines de lucro que impulsa una atención sanitaria segura y basada en la evidencia, obtuvo un contrato del Center for Devices and Radiological Health (CDRH) de la U.S. Food and Drug Administration (FDA) para crear un sistema de vigilancia del rendimiento en el mundo real de dispositivos médicos AI-enabled (con inteligencia artificial) y ofrecer evaluaciones independientes de dispositivos."
               },
               {
                 "t": "p",
-                "x": "Google lanzó MedGemma 2, la versión más reciente de su modelo abierto diseñado para desarrolladores de AI en salud, según anunció el gigante tecnológico el jueves."
+                "x": "ECRI trabajará con hospitales de U.S. para seguir el rendimiento de los dispositivos AI-enabled una vez en uso clínico, ofrecerá a las organizaciones sanitarias una herramienta pública para documentarlo y realizará pruebas prácticas con dispositivos seleccionados. La FDA ha autorizado más de 1,600 dispositivos médicos AI-enabled en U.S."
               },
               {
                 "t": "p",
-                "x": "En los 18 meses transcurridos desde el lanzamiento de la primera versión, MedGemma se ha descargado más de 10 millones de veces y los desarrolladores han creado más de 1,000 modelos derivados, desde una aplicación de apoyo a la decisión clínica en zonas rurales de Uganda hasta una herramienta de cribado dermatológico en una gran clínica de India."
+                "x": "ECRI formará un Clinical AI Advisory Group con hospitales de todo U.S. y analizará 12 meses de datos de rendimiento en el mundo real, que se mostrarán en una herramienta web de monitoreo con paneles de rendimiento. El reclutamiento nacional se extiende hasta marzo de 2027."
               },
               {
                 "t": "p",
-                "x": "La nueva versión permite a los desarrolladores crear aplicaciones capaces de consultar historias clínicas, analizar literatura médica y determinar puntuaciones de riesgo clínico o de gravedad. Google entrenó el modelo con un conjunto de datos clínicos más amplio que el de la versión anterior."
-              },
-              {
-                "t": "p",
-                "x": "Al ser un modelo abierto, la arquitectura y el código de soporte de MedGemma 2 están disponibles públicamente, lo que permite a los usuarios alojar la AI en su propio hardware y adaptarla a necesidades concretas sin renunciar a sus propios datos e infraestructura."
-              },
-              {
-                "t": "p",
-                "x": "El mes pasado, Google lanzó Gemini for Healthcare. OpenAI y Anthropic también han entrado en el sector sanitario, aunque ninguna ofrece un modelo abierto dedicado y creado exclusivamente para esta industria."
+                "x": "“Los dispositivos AI-enabled están entrando en los hospitales más rápido de lo que nadie puede medir lo bien que funcionan para pacientes reales”, dijo Marcus Schabacker, MD, PhD, presidente y CEO de ECRI. “Un dispositivo que rinde bien en estudios previos a la comercialización puede comportarse de forma distinta según el hospital, la población de pacientes y los flujos de trabajo”."
               }
             ]
           }
@@ -585,141 +581,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google, 임상용\nMedGemma 2 공개",
-          "body": "MedGemma 2는 의료 기록·문헌을 읽고 자체 장비에서 도는 개방형 모델이다.",
-          "mini_headline": "Google, MedGemma 2 공개",
+          "headline": "FDA, ECRI에 AI\n기기 실사용 감시 맡겨",
+          "body": "FDA는 ECRI에 1,600여 U.S. AI-enabled 기기 감시를 맡겼다.",
+          "mini_headline": "FDA, ECRI에 AI 기기 감시 맡겨",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-                "cap": "2023년 2월 2일 캘리포니아주 Mountain View의 Google 본사 앞 표지판. Justin Sullivan via Getty Images"
+                "t": "p",
+                "x": "안전하고 근거 기반의 의료를 추진하는 비영리 기관 ECRI가 U.S. Food and Drug Administration(FDA) 산하 Center for Devices and Radiological Health(CDRH)와 계약을 맺었다. 인공지능 AI-enabled 의료기기의 실사용 성능 감시 체계를 구축하고 독립적인 기기 평가를 제공하는 내용이다."
               },
               {
                 "t": "p",
-                "x": "Google이 의료 AI 개발자를 위한 개방형 모델의 최신 버전 MedGemma 2를 출시했다고 목요일 발표했다."
+                "x": "ECRI는 U.S. 병원들과 함께 AI-enabled 기기가 임상에 쓰인 뒤 어떤 성능을 내는지 추적하고, 의료기관이 성능을 기록할 수 있는 공개 도구를 제공하며, 일부 기기를 직접 시험한다. FDA가 U.S.에서 승인한 AI-enabled 의료기기는 1,600개가 넘는다."
               },
               {
                 "t": "p",
-                "x": "첫 버전이 나온 뒤 18개월 동안 MedGemma는 1000만 회 넘게 다운로드됐고, 개발자들은 우간다 농촌 지역의 임상 의사결정 지원 앱부터 인도 대형 병원의 피부과 선별 도구까지 1,000개가 넘는 파생 모델을 만들었다."
+                "x": "ECRI는 U.S. 전역의 병원으로 Clinical AI Advisory Group을 꾸리고 12개월간의 실사용 성능 데이터를 분석해, 성능 대시보드를 갖춘 웹 기반 모니터링 도구로 보여 줄 예정이다. 전국 모집은 2027년 삼월까지 이어진다."
               },
               {
                 "t": "p",
-                "x": "최신 버전으로 개발자는 환자 기록을 조회하고 의학 문헌을 분석하며 임상 위험도나 중증도 점수를 산출하는 애플리케이션을 만들 수 있다. Google은 이전 버전보다 폭넓은 임상 데이터로 모델을 학습시켰다."
-              },
-              {
-                "t": "p",
-                "x": "개방형 모델인 MedGemma 2는 아키텍처와 지원 코드가 공개돼 있어, 사용자는 자체 하드웨어에서 AI를 호스팅하고 필요에 맞게 조정하면서 자신의 데이터와 인프라를 그대로 유지할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Google은 지난달 Gemini for Healthcare를 내놓았다. OpenAI와 Anthropic도 헬스케어 시장에 진출했지만, 이 산업 전용으로 만든 개방형 모델을 내놓은 곳은 없다."
+                "x": "ECRI 회장 겸 CEO인 Marcus Schabacker, MD, PhD는 “AI-enabled 기기는 실제 환자에게 얼마나 잘 작동하는지 누구도 측정하기 전에 빠르게 병원에 들어오고 있다”며 “시판 전 연구에서 성능이 좋던 기기도 병원, 환자 집단, 업무 흐름에 따라 다르게 작동할 수 있다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google、臨床向け\nMedGemma 2を公開",
-          "body": "MedGemma 2は医療記録と医学文献を解析し、自前のハードで動くオープンモデルだ。",
-          "mini_headline": "Google、MedGemma 2を公開",
+          "headline": "FDA、ECRIに委託\nAI機器を実臨床で監視",
+          "body": "FDAはECRIに、承認1,600超のAI-enabled機器のU.S.での監視を委ねた。",
+          "mini_headline": "FDA、AI機器の監視をECRIに委託",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-                "cap": "2023年2月2日、カリフォルニア州Mountain ViewのGoogle本社前の看板。Justin Sullivan via Getty Images"
+                "t": "p",
+                "x": "安全でエビデンスに基づく医療を推進する非営利団体ECRIは、U.S. Food and Drug Administration（FDA）のCenter for Devices and Radiological Health（CDRH）から契約を獲得した。人工知能を用いたAI-enabled医療機器の実臨床での性能監視システムを構築し、独立した機器評価を提供する。"
               },
               {
                 "t": "p",
-                "x": "Googleは木曜日、医療AI開発者向けオープンモデルの最新版MedGemma 2をリリースしたと発表した。"
+                "x": "ECRIはU.S.の病院と連携し、AI-enabled機器が臨床で使われ始めた後の性能を追跡するほか、医療機関が性能を記録できる公開ツールを提供し、一部の機器を実地で試験する。FDAがU.S.で承認したAI-enabled医療機器は1,600を超える。"
               },
               {
                 "t": "p",
-                "x": "初版の公開から18か月で、MedGemmaのダウンロード数は1000万回を超え、開発者はウガンダ農村部の臨床意思決定支援アプリからインドの大規模クリニックの皮膚科スクリーニングツールまで、1,000を超える派生モデルを作った。"
+                "x": "ECRIはU.S.全土の病院でClinical AI Advisory Groupを結成し、12カ月分の実臨床性能データを分析する。データは性能ダッシュボードを備えたウェブ型モニタリングツールで公開される。全国での参加募集は2027年三月まで続く。"
               },
               {
                 "t": "p",
-                "x": "最新版では、患者記録の照会、医学文献の解析、臨床リスクや重症度スコアの算出ができるアプリケーションを開発者が構築できる。Googleは前版より幅広い臨床データでモデルを学習させた。"
-              },
-              {
-                "t": "p",
-                "x": "オープンモデルであるMedGemma 2はアーキテクチャと関連コードが公開されており、ユーザーは自前のハードウェアでAIをホストし、独自のデータとインフラを保持したまま用途に合わせて調整できる。"
-              },
-              {
-                "t": "p",
-                "x": "Googleは先月、Gemini for Healthcareを投入した。OpenAIとAnthropicもヘルスケア分野に進出しているが、いずれもこの業界専用のオープンモデルは提供していない。"
+                "x": "ECRIの社長兼CEOであるMarcus Schabacker, MD, PhDは「AI-enabled機器は、実際の患者にどれほど有効かを誰かが測定できるよりも速く病院に入ってきている」と述べ、「市販前の研究で良好な性能を示した機器でも、病院や患者集団、ワークフローによって挙動が異なり得る」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google向临床开发者\n开放MedGemma 2",
-          "body": "MedGemma 2是一款开放模型，可解析健康记录和医学文献，并能在用户自有硬件上运行。",
-          "mini_headline": "Google开放MedGemma 2",
+          "headline": "FDA委托ECRI\n监测AI器械真实使用",
+          "body": "FDA委托ECRI追踪AI-enabled器械在U.S.医院的表现，获批已超1,600款。",
+          "mini_headline": "FDA委托ECRI监测AI器械",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-                "cap": "2023年2月2日，加利福尼亚州Mountain View的Google总部外的标识。Justin Sullivan via Getty Images"
+                "t": "p",
+                "x": "致力于推动安全、循证医疗的非营利组织ECRI获得U.S. Food and Drug Administration（FDA）Center for Devices and Radiological Health（CDRH）的合同，将为人工智能AI-enabled医疗器械建立真实世界性能监测系统，并提供独立的器械评估。"
               },
               {
                 "t": "p",
-                "x": "Google周四宣布推出MedGemma 2，这是其面向医疗AI开发者的开放模型的最新版本。"
+                "x": "ECRI将与U.S.医院合作，追踪AI-enabled器械投入临床使用后的表现，为医疗机构提供记录性能的公开工具，并对部分器械开展实测。FDA已在U.S.批准超过1,600款AI-enabled医疗器械。"
               },
               {
                 "t": "p",
-                "x": "自首个版本发布以来的18个月里，MedGemma下载量已超过1000万次，开发者打造了超过1,000个衍生模型，从乌干达农村的临床决策支持应用，到印度一家大型诊所的皮肤科筛查工具。"
+                "x": "ECRI将组建由U.S.各地医院组成的Clinical AI Advisory Group，分析12个月的真实世界性能数据，并通过带性能仪表盘的网页监测工具呈现。全国招募将持续到2027年三月。"
               },
               {
                 "t": "p",
-                "x": "新版本让开发者能够构建可查询患者记录、解析医学文献并确定临床风险或严重程度评分的应用。与上一版本相比，Google用更广泛的临床数据训练了该模型。"
-              },
-              {
-                "t": "p",
-                "x": "作为开放模型，MedGemma 2的架构和配套代码均已公开，用户可在自有硬件上托管该AI并按具体需求调整，同时保留自己的数据和基础设施。"
-              },
-              {
-                "t": "p",
-                "x": "上个月，Google推出了Gemini for Healthcare。OpenAI和Anthropic也已进军医疗领域，但两者都没有提供专为该行业打造的开放模型。"
+                "x": "ECRI总裁兼CEO Marcus Schabacker, MD, PhD表示：“AI-enabled器械进入医院的速度，快过任何人衡量其对真实患者效果的速度。”他说：“在上市前研究中表现良好的器械，在不同医院、患者群体和工作流程中可能表现不同。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google abre MedGemma 2\na desarrolladores clínicos",
-          "body": "MedGemma 2 es un modelo abierto que analiza historias clínicas y literatura médica y funciona en hardware propio.",
-          "mini_headline": "Google abre MedGemma 2",
+          "headline": "La FDA encarga a ECRI vigilar\ndispositivos AI en uso real",
+          "body": "La FDA contrató a ECRI para vigilar los dispositivos AI-enabled en hospitales de U.S., con más de 1,600 ya autorizados.",
+          "mini_headline": "La FDA contrata a ECRI para vigilar dispositivos AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/68USST_WpICWQESGuxWHN6pr-OD5LjggGhqrhlUY0OE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYxNzkyNDI2X0phNXZCQU8uanBn.webp",
-                "cap": "Un cartel frente a la sede de Google el 2 de febrero de 2023 en Mountain View, California. Justin Sullivan via Getty Images"
+                "t": "p",
+                "x": "ECRI, una organización sin fines de lucro que impulsa una atención sanitaria segura y basada en la evidencia, obtuvo un contrato del Center for Devices and Radiological Health (CDRH) de la U.S. Food and Drug Administration (FDA) para crear un sistema de vigilancia del rendimiento en el mundo real de dispositivos médicos AI-enabled (con inteligencia artificial) y ofrecer evaluaciones independientes de dispositivos."
               },
               {
                 "t": "p",
-                "x": "Google lanzó MedGemma 2, la versión más reciente de su modelo abierto diseñado para desarrolladores de AI en salud, según anunció el gigante tecnológico el jueves."
+                "x": "ECRI trabajará con hospitales de U.S. para seguir el rendimiento de los dispositivos AI-enabled una vez en uso clínico, ofrecerá a las organizaciones sanitarias una herramienta pública para documentarlo y realizará pruebas prácticas con dispositivos seleccionados. La FDA ha autorizado más de 1,600 dispositivos médicos AI-enabled en U.S."
               },
               {
                 "t": "p",
-                "x": "En los 18 meses transcurridos desde el lanzamiento de la primera versión, MedGemma se ha descargado más de 10 millones de veces y los desarrolladores han creado más de 1,000 modelos derivados, desde una aplicación de apoyo a la decisión clínica en zonas rurales de Uganda hasta una herramienta de cribado dermatológico en una gran clínica de India."
+                "x": "ECRI formará un Clinical AI Advisory Group con hospitales de todo U.S. y analizará 12 meses de datos de rendimiento en el mundo real, que se mostrarán en una herramienta web de monitoreo con paneles de rendimiento. El reclutamiento nacional se extiende hasta marzo de 2027."
               },
               {
                 "t": "p",
-                "x": "La nueva versión permite a los desarrolladores crear aplicaciones capaces de consultar historias clínicas, analizar literatura médica y determinar puntuaciones de riesgo clínico o de gravedad. Google entrenó el modelo con un conjunto de datos clínicos más amplio que el de la versión anterior."
-              },
-              {
-                "t": "p",
-                "x": "Al ser un modelo abierto, la arquitectura y el código de soporte de MedGemma 2 están disponibles públicamente, lo que permite a los usuarios alojar la AI en su propio hardware y adaptarla a necesidades concretas sin renunciar a sus propios datos e infraestructura."
-              },
-              {
-                "t": "p",
-                "x": "El mes pasado, Google lanzó Gemini for Healthcare. OpenAI y Anthropic también han entrado en el sector sanitario, aunque ninguna ofrece un modelo abierto dedicado y creado exclusivamente para esta industria."
+                "x": "“Los dispositivos AI-enabled están entrando en los hospitales más rápido de lo que nadie puede medir lo bien que funcionan para pacientes reales”, dijo Marcus Schabacker, MD, PhD, presidente y CEO de ECRI. “Un dispositivo que rinde bien en estudios previos a la comercialización puede comportarse de forma distinta según el hospital, la población de pacientes y los flujos de trabajo”."
               }
             ]
           }
@@ -727,195 +687,165 @@
       }
     },
     {
-      "id": "hca-timpani-nurses-protest",
+      "id": "insilico-ism9528-first-dosing",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Palantir-based\nAI 근무표에 HCA 반발",
-      "body": "노조 조사에서 간호사 256명 중 60%는 Timpani 배치가 위험하다고 답했다.",
-      "mini_headline": "간호사들, AI 근무표에 항의",
+      "headline": "AI-found 진통제,\nInsilico 첫 투여",
+      "body": "Insilico가 AI-discovered ISM9528 첫 인체 투여를 마쳤다.",
+      "mini_headline": "Insilico AI 진통제, 사람에 첫 투여",
       "tool": "Medicine",
-      "source": "MedPage Today",
-      "url": "https://www.medpagetoday.com/nursing/nursing/124125",
+      "source": "PR Newswire (via The Manila Times)",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-            "cap": "플로리다주 탬파 거리에서 시위하는 간호사들."
+            "t": "p",
+            "x": "Insilico는 2026년 칠월 Abu Dhabi에서 발굴한 비오피오이드 진통 후보물질 ISM9528을 지명했다. 계열 내 최초(first-in-class)가 될 가능성이 있는 물질이다. 그로부터 넉 달 안에 Insilico Medicine은 탐색 임상(NCT07932041)에서 ISM9528의 첫 인체 투여를 마쳤다고 밝혔다. 창업자이자 CEO인 Alex Zhavoronkov, PhD가 직접 자원자로 나섰다."
           },
           {
             "t": "p",
-            "x": "HCA Healthcare 산하 여러 병원 간호사들이 수요일 플로리다주 탬파에서 시위를 벌였다. 이들은 Palantir의 인공지능(AI) 기술로 만든 근무 일정 소프트웨어를 거둬들이라고 회사에 요구했다."
+            "x": "초기 Phase 1 공개 단회 용량 증량 연구는 Yas Clinic Khalifa City에서 건강한 자원자 한 명을 대상으로 진행했다. 아흐레 동안 세 차례 투여 구간을 두고 25 mg, 45 mg, 90 mg을 한 번씩 경구 투여해 평가했다. 예비 약동학 평가 결과 노출은 용량에 비례했다. 흡수는 빨랐고 반감기는 약 9시간으로 일정했다."
           },
           {
             "t": "p",
-            "x": "National Nurses Organizing Committee(NNOC)의 Marissa Lee(RN) 회장은 자신의 병원이 거의 일 년 전 Timpani를 들였다며 \"완전한 실패였다\"고 말했다. Timpani는 Palantir가 고객 데이터를 저장·분석하는 플랫폼 Foundry 위에 얹은 일정 관리 프로그램이다. 그는 이 프로그램이 선임 간호사와 신입 간호사의 \"일정 균형\"을 제대로 맞추지 못한다고 지적했다."
+            "x": "Insilico의 Abu Dhabi 팀은 표적 발굴용 PandaOmics와 신규(de novo) 분자 설계용 Chemistry42 같은 생성형 AI 플랫폼을 써서, 중추신경계까지 닿을 수 있는 경구용 비오피오이드 저분자 화합물을 설계했다."
           },
           {
             "t": "p",
-            "x": "NNOC/NNU가 간호사 256명에게 물은 조사에서 거의 사분의 삼은 HCA가 Timpani를 도입한 뒤 일정 관리가 더 어려워졌다고 답했다. 60%는 Timpani의 숙련도 배합 공식 때문에 인력 배치가 안전하지 않은 수준이 됐다고 했다. 근태 위반에 따른 징계가 늘었다는 응답도 56%였다."
-          },
-          {
-            "t": "p",
-            "x": "간호사들은 데이터 프라이버시 문제도 꺼냈다. NNOC는 내년 HCA 병원 18곳에서 새 계약을 협상한다. 간호사들은 HCA가 Palantir와 맺은 계약을 끝내라고 요구했다. HCA는 논평 요청에 답하지 않았다."
+            "x": "Zhavoronkov는 “통증은 검증된 감각 모델 덕분에 만성 환자 결과를 몇 년씩 기다리지 않고 몇 시간 안에 약력학 반응을 측정할 수 있어, 초기 인체 피드백을 얻는 독특한 창구가 된다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "HCA nurses push back on\nPalantir-based AI scheduling",
-          "body": "In a union survey of 256 nurses, 60% said the Timpani scheduler's skills-mix formula created unsafe staffing.",
-          "mini_headline": "Nurses protest AI scheduling",
+          "headline": "Insilico's AI-found pain drug\nenters first human dosing",
+          "body": "Insilico completed first-in-human dosing of ISM9528, its AI-discovered non-opioid pain candidate, in Abu Dhabi.",
+          "mini_headline": "Insilico AI pain drug reaches humans",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-                "cap": "A photo of nurses protesting on the street in Tampa, Florida."
+                "t": "p",
+                "x": "In July 2026, Insilico announced the nomination of ISM9528, a potential first-in-class non-opioid pain candidate discovered in Abu Dhabi. Within four months, Insilico Medicine announced that the first-in-human dosing of ISM9528 was completed in an exploratory trial (NCT07932041), with founder and CEO Alex Zhavoronkov, PhD, enrolled as a volunteer."
               },
               {
                 "t": "p",
-                "x": "Nurses from several HCA Healthcare hospitals protested in Tampa, Florida, on Wednesday, calling for the company to drop scheduling software that relies on artificial intelligence (AI) technology from Palantir."
+                "x": "The early Phase 1, open-label, single ascending dose study was conducted at Yas Clinic Khalifa City in a single healthy volunteer. Across three dosing blocks spanning nine days, it evaluated single oral doses of 25 mg, 45 mg, and 90 mg. Preliminary pharmacokinetic assessments showed exposure proportional to the dose, with rapid absorption and a consistent half-life of approximately 9 hours."
               },
               {
                 "t": "p",
-                "x": "Marissa Lee, RN, president of the National Nurses Organizing Committee (NNOC), said her hospital started using Timpani -- a scheduling program built on Foundry, Palantir's platform for storing and analyzing client data -- almost a year ago, and \"it has been an absolute failure.\" She said it does not appropriately \"balance the schedule\" of senior and junior nurses."
+                "x": "Insilico's Abu Dhabi team used its generative AI platforms, PandaOmics for target discovery and Chemistry42 for de novo molecular design, to engineer an oral, non-opioid small molecule capable of reaching the central nervous system."
               },
               {
                 "t": "p",
-                "x": "In a NNOC/NNU survey of 256 nurses, nearly three-quarters said their schedules have become less manageable since HCA implemented Timpani. Also, 60% said the skills mix formula assigned by Timpani created unsafe staffing levels, and 56% reported higher rates of disciplinary actions for time-keeping infractions."
-              },
-              {
-                "t": "p",
-                "x": "The nurses also raised data privacy concerns. NNOC is negotiating new contracts at 18 HCA hospitals next year, and they called on HCA to end its contracts with Palantir. HCA had not responded to a request for comment."
+                "x": "\"Pain offers a unique window for early human feedback because validated sensory models allow us to measure pharmacodynamic responses within hours rather than waiting years for chronic patient readouts,\" said Zhavoronkov."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Palantir-based\nAI 근무표에 HCA 반발",
-          "body": "노조 조사에서 간호사 256명 중 60%는 Timpani 배치가 위험하다고 답했다.",
-          "mini_headline": "간호사들, AI 근무표에 항의",
+          "headline": "AI-found 진통제,\nInsilico 첫 투여",
+          "body": "Insilico가 AI-discovered ISM9528 첫 인체 투여를 마쳤다.",
+          "mini_headline": "Insilico AI 진통제, 사람에 첫 투여",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-                "cap": "플로리다주 탬파 거리에서 시위하는 간호사들."
+                "t": "p",
+                "x": "Insilico는 2026년 칠월 Abu Dhabi에서 발굴한 비오피오이드 진통 후보물질 ISM9528을 지명했다. 계열 내 최초(first-in-class)가 될 가능성이 있는 물질이다. 그로부터 넉 달 안에 Insilico Medicine은 탐색 임상(NCT07932041)에서 ISM9528의 첫 인체 투여를 마쳤다고 밝혔다. 창업자이자 CEO인 Alex Zhavoronkov, PhD가 직접 자원자로 나섰다."
               },
               {
                 "t": "p",
-                "x": "HCA Healthcare 산하 여러 병원 간호사들이 수요일 플로리다주 탬파에서 시위를 벌였다. 이들은 Palantir의 인공지능(AI) 기술로 만든 근무 일정 소프트웨어를 거둬들이라고 회사에 요구했다."
+                "x": "초기 Phase 1 공개 단회 용량 증량 연구는 Yas Clinic Khalifa City에서 건강한 자원자 한 명을 대상으로 진행했다. 아흐레 동안 세 차례 투여 구간을 두고 25 mg, 45 mg, 90 mg을 한 번씩 경구 투여해 평가했다. 예비 약동학 평가 결과 노출은 용량에 비례했다. 흡수는 빨랐고 반감기는 약 9시간으로 일정했다."
               },
               {
                 "t": "p",
-                "x": "National Nurses Organizing Committee(NNOC)의 Marissa Lee(RN) 회장은 자신의 병원이 거의 일 년 전 Timpani를 들였다며 \"완전한 실패였다\"고 말했다. Timpani는 Palantir가 고객 데이터를 저장·분석하는 플랫폼 Foundry 위에 얹은 일정 관리 프로그램이다. 그는 이 프로그램이 선임 간호사와 신입 간호사의 \"일정 균형\"을 제대로 맞추지 못한다고 지적했다."
+                "x": "Insilico의 Abu Dhabi 팀은 표적 발굴용 PandaOmics와 신규(de novo) 분자 설계용 Chemistry42 같은 생성형 AI 플랫폼을 써서, 중추신경계까지 닿을 수 있는 경구용 비오피오이드 저분자 화합물을 설계했다."
               },
               {
                 "t": "p",
-                "x": "NNOC/NNU가 간호사 256명에게 물은 조사에서 거의 사분의 삼은 HCA가 Timpani를 도입한 뒤 일정 관리가 더 어려워졌다고 답했다. 60%는 Timpani의 숙련도 배합 공식 때문에 인력 배치가 안전하지 않은 수준이 됐다고 했다. 근태 위반에 따른 징계가 늘었다는 응답도 56%였다."
-              },
-              {
-                "t": "p",
-                "x": "간호사들은 데이터 프라이버시 문제도 꺼냈다. NNOC는 내년 HCA 병원 18곳에서 새 계약을 협상한다. 간호사들은 HCA가 Palantir와 맺은 계약을 끝내라고 요구했다. HCA는 논평 요청에 답하지 않았다."
+                "x": "Zhavoronkov는 “통증은 검증된 감각 모델 덕분에 만성 환자 결과를 몇 년씩 기다리지 않고 몇 시간 안에 약력학 반응을 측정할 수 있어, 초기 인체 피드백을 얻는 독특한 창구가 된다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Palantir-based\nHCA看護師、AIシフト反発",
-          "body": "組合調査で看護師256人の60%がTimpaniのスキル配分は危険な人員配置を生むと答えた。",
-          "mini_headline": "看護師がAIシフトに抗議",
+          "headline": "AI-found鎮痛薬、\nInsilicoがヒト初投与",
+          "body": "InsilicoはAI-discovered鎮痛薬ISM9528の初のヒト投与を終えた。",
+          "mini_headline": "Insilico AI鎮痛薬、ヒトに到達",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-                "cap": "フロリダ州タンパの路上で抗議する看護師たち。"
+                "t": "p",
+                "x": "Insilicoは2026年七月、Abu Dhabiで発見した、ファーストインクラスとなり得る非オピオイド鎮痛薬候補ISM9528の選定を発表した。それから四カ月以内に、Insilico Medicineは探索的試験（NCT07932041）でISM9528のヒト初回投与を完了したと発表した。創業者でCEOのAlex Zhavoronkov, PhDがボランティアとして参加した。"
               },
               {
                 "t": "p",
-                "x": "HCA Healthcare傘下の複数の病院の看護師が水曜日、フロリダ州タンパで抗議活動を行い、Palantirの人工知能(AI)技術に依存する勤務スケジュール作成ソフトの使用中止を同社に求めた。"
+                "x": "初期Phase 1の非盲検・単回漸増用量試験は、Yas Clinic Khalifa Cityで健康なボランティア一人を対象に実施された。九日間にわたる三つの投与ブロックで、25 mg、45 mg、90 mgの単回経口投与を評価した。予備的な薬物動態評価では、曝露は用量に比例し、吸収は速く、半減期は約9時間で一貫していた。"
               },
               {
                 "t": "p",
-                "x": "National Nurses Organizing Committee(NNOC)の会長を務めるMarissa Lee(RN)は、自身の病院がほぼ一年前にTimpaniの使用を始め、「完全な失敗だった」と述べた。TimpaniはPalantirの顧客データ保存・分析プラットフォームFoundry上に構築されたスケジュール作成プログラムだ。彼女は、ベテランと若手の看護師の「スケジュールのバランス」を適切に取れていないと指摘した。"
+                "x": "InsilicoのAbu Dhabiチームは、標的探索のPandaOmicsとde novo分子設計のChemistry42という生成AIプラットフォームを用い、中枢神経系に到達できる経口の非オピオイド低分子を設計した。"
               },
               {
                 "t": "p",
-                "x": "NNOC/NNUが看護師256人を対象に行った調査では、ほぼ四分の三が、HCAがTimpaniを導入してからスケジュールの管理が難しくなったと回答した。また60%がTimpaniの割り当てるスキル配分の算式によって安全でない人員配置が生じたと答え、56%が勤怠違反による懲戒処分が増えたと報告した。"
-              },
-              {
-                "t": "p",
-                "x": "看護師らはデータプライバシーへの懸念も示した。NNOCは来年、HCAの18病院で新たな契約の交渉に臨む予定で、看護師らはHCAにPalantirとの契約打ち切りを求めた。HCAはコメントの依頼に応じていない。"
+                "x": "Zhavoronkovは「痛みは、検証済みの感覚モデルによって、慢性患者の結果を何年も待つのではなく数時間以内に薬力学的反応を測定できるため、早期にヒトからのフィードバックを得る独自の窓口になる」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Palantir-based\nHCA护士抗议AI排班",
-          "body": "工会调查的256名护士中，60%称Timpani的技能配比公式导致人员配置不安全。",
-          "mini_headline": "护士抗议AI排班",
+          "headline": "AI-found镇痛药\nInsilico首次人体给药",
+          "body": "Insilico完成AI-discovered非阿片类镇痛药ISM9528的首次人体给药。",
+          "mini_headline": "Insilico AI镇痛药进入人体试验",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-                "cap": "佛罗里达州坦帕街头抗议的护士。"
+                "t": "p",
+                "x": "2026年七月，Insilico宣布提名在Abu Dhabi发现的潜在同类首创非阿片类镇痛候选药ISM9528。不到四个月，Insilico Medicine宣布已在一项探索性试验（NCT07932041）中完成ISM9528的首次人体给药，创始人兼CEO Alex Zhavoronkov, PhD以志愿者身份入组。"
               },
               {
                 "t": "p",
-                "x": "周三，HCA Healthcare旗下多家医院的护士在佛罗里达州坦帕举行抗议，要求公司停用依赖Palantir人工智能（AI）技术的排班软件。"
+                "x": "这项早期Phase 1开放标签单次递增剂量研究在Yas Clinic Khalifa City对一名健康志愿者开展。研究分三个给药阶段、历时九天，评估了25 mg、45 mg和90 mg的单次口服剂量。初步药代动力学评估显示，暴露量与剂量成比例，吸收迅速，半衰期稳定在约9小时。"
               },
               {
                 "t": "p",
-                "x": "National Nurses Organizing Committee（NNOC）主席Marissa Lee（RN）表示，她所在的医院将近一年前开始使用Timpani——一款基于Palantir客户数据存储与分析平台Foundry构建的排班程序——而且“这完全是失败的”。她说，该程序无法合理地为资深与资浅护士“平衡排班”。"
+                "x": "Insilico的Abu Dhabi团队利用其生成式AI平台——用于靶点发现的PandaOmics和用于从头（de novo）分子设计的Chemistry42——设计出一种可进入中枢神经系统的口服非阿片类小分子。"
               },
               {
                 "t": "p",
-                "x": "在NNOC/NNU对256名护士的调查中，近四分之三表示自HCA启用Timpani以来，排班变得更难应对。此外，60%表示Timpani设定的技能配比公式造成了不安全的人员配置水平，56%表示因考勤违规受到的纪律处分有所增加。"
-              },
-              {
-                "t": "p",
-                "x": "护士们还提出了数据隐私方面的担忧。NNOC明年将在18家HCA医院谈判新合同，护士们呼吁HCA终止与Palantir的合同。HCA尚未回应置评请求。"
+                "x": "Zhavoronkov表示：“借助经过验证的感觉模型，我们能在数小时内测量药效学反应，而不必等待多年的慢性患者数据，因此疼痛为早期获得人体反馈提供了独特窗口。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Enfermeras de HCA rechazan\nturnos con AI Palantir-based",
-          "body": "En una encuesta sindical a 256 enfermeras, el 60% dijo que la fórmula de Timpani generó plantillas inseguras.",
-          "mini_headline": "Enfermeras protestan contra la AI de turnos",
+          "headline": "El fármaco AI-found de Insilico\nllega a su primera dosis humana",
+          "body": "Insilico completó en Abu Dhabi la primera dosis humana de ISM9528, su candidato analgésico no opioide AI-discovered.",
+          "mini_headline": "El fármaco de AI de Insilico llega a humanos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-                "cap": "Enfermeras protestan en una calle de Tampa, Florida."
+                "t": "p",
+                "x": "En julio de 2026, Insilico anunció la nominación de ISM9528, un posible candidato analgésico no opioide first-in-class descubierto en Abu Dhabi. En menos de cuatro meses, Insilico Medicine anunció que se completó la primera dosis en humanos de ISM9528 en un ensayo exploratorio (NCT07932041), en el que participó como voluntario su fundador y CEO, Alex Zhavoronkov, PhD."
               },
               {
                 "t": "p",
-                "x": "Enfermeras de varios hospitales de HCA Healthcare protestaron el miércoles en Tampa, Florida, para pedir a la empresa que abandone un software de programación de turnos que se basa en tecnología de inteligencia artificial (AI) de Palantir."
+                "x": "El estudio temprano de Phase 1, abierto y de dosis única ascendente, se realizó en Yas Clinic Khalifa City con un único voluntario sano. En tres bloques de dosificación a lo largo de nueve días, evaluó dosis orales únicas de 25 mg, 45 mg y 90 mg. Las evaluaciones farmacocinéticas preliminares mostraron una exposición proporcional a la dosis, con absorción rápida y una vida media constante de aproximadamente 9 horas."
               },
               {
                 "t": "p",
-                "x": "Marissa Lee, RN, presidenta del National Nurses Organizing Committee (NNOC), dijo que su hospital empezó a usar Timpani —un programa de turnos construido sobre Foundry, la plataforma de Palantir para almacenar y analizar datos de clientes— hace casi un año, y que \"ha sido un fracaso absoluto\". Según ella, el programa no logra \"equilibrar el horario\" entre enfermeras veteranas y novatas como corresponde."
+                "x": "El equipo de Insilico en Abu Dhabi usó sus plataformas de AI generativa, PandaOmics para el descubrimiento de dianas y Chemistry42 para el diseño molecular de novo, para crear una molécula pequeña oral y no opioide capaz de llegar al sistema nervioso central."
               },
               {
                 "t": "p",
-                "x": "En una encuesta de NNOC/NNU a 256 enfermeras, casi tres cuartas partes dijeron que sus horarios se han vuelto menos manejables desde que HCA implantó Timpani. Además, el 60% afirmó que la fórmula de combinación de habilidades asignada por Timpani generó niveles de dotación inseguros, y el 56% informó de más sanciones disciplinarias por infracciones en el registro de horas."
-              },
-              {
-                "t": "p",
-                "x": "Las enfermeras también expresaron preocupación por la privacidad de los datos. NNOC negociará el próximo año nuevos contratos en 18 hospitales de HCA, y las enfermeras pidieron a HCA que ponga fin a sus contratos con Palantir. HCA no había respondido a una solicitud de comentarios."
+                "x": "“El dolor ofrece una ventana única para obtener información temprana en humanos, porque los modelos sensoriales validados nos permiten medir respuestas farmacodinámicas en horas, en lugar de esperar años a los resultados de pacientes crónicos”, dijo Zhavoronkov."
               }
             ]
           }
@@ -923,125 +853,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Palantir-based\nAI 근무표에 HCA 반발",
-          "body": "노조 조사에서 간호사 256명 중 60%가 Timpani 배치가 위험하다고 답했다.",
-          "mini_headline": "간호사들, AI 근무표에 항의",
+          "headline": "AI-found 진통제,\nInsilico 첫 투여",
+          "body": "Insilico가 AI-discovered ISM9528 첫 인체 투여를 마쳤다.",
+          "mini_headline": "Insilico AI 진통제, 사람에 첫 투여",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-                "cap": "플로리다주 탬파 거리에서 시위하는 간호사들."
+                "t": "p",
+                "x": "Insilico는 2026년 칠월 Abu Dhabi에서 발굴한 계열 내 최초(first-in-class) 가능성이 있는 비오피오이드 진통 후보물질 ISM9528의 지명을 발표했다. 그로부터 넉 달 안에 Insilico Medicine은 탐색 임상(NCT07932041)에서 ISM9528의 첫 인체 투여를 마쳤다고 밝혔으며, 창업자이자 CEO인 Alex Zhavoronkov, PhD가 자원자로 참여했다."
               },
               {
                 "t": "p",
-                "x": "HCA Healthcare 산하 여러 병원의 간호사들이 수요일 플로리다주 탬파에서 시위를 벌이고, 회사에 Palantir의 인공지능(AI) 기술에 기반한 근무 일정 소프트웨어를 철회하라고 요구했다."
+                "x": "초기 Phase 1 공개 단회 용량 증량 연구는 Yas Clinic Khalifa City에서 건강한 자원자 한 명을 대상으로 진행됐다. 아흐레에 걸친 세 번의 투여 구간에서 25 mg, 45 mg, 90 mg의 단회 경구 투여를 평가했다. 예비 약동학 평가에서 노출은 용량에 비례했고, 흡수가 빨랐으며 반감기는 약 9시간으로 일정했다."
               },
               {
                 "t": "p",
-                "x": "National Nurses Organizing Committee(NNOC)의 Marissa Lee(RN) 회장은 자신의 병원이 거의 일 년 전부터 Timpani를 쓰기 시작했으며 \"완전한 실패였다\"고 말했다. Timpani는 고객 데이터를 저장·분석하는 Palantir의 플랫폼 Foundry 위에 구축한 일정 관리 프로그램이다. 그는 이 프로그램이 선임 간호사와 신입 간호사의 \"일정 균형\"을 제대로 맞추지 못한다고 지적했다."
+                "x": "Insilico의 Abu Dhabi 팀은 표적 발굴용 PandaOmics와 신규(de novo) 분자 설계용 Chemistry42 등 생성형 AI 플랫폼으로 중추신경계에 도달할 수 있는 경구용 비오피오이드 저분자 화합물을 설계했다."
               },
               {
                 "t": "p",
-                "x": "NNOC/NNU가 간호사 256명을 대상으로 한 조사에서 거의 사분의 삼은 HCA가 Timpani를 도입한 뒤 일정 관리가 더 어려워졌다고 답했다. 또 60%는 Timpani가 정한 숙련도 배합 공식 탓에 인력 배치 수준이 안전하지 않게 됐다고 했고, 56%는 근태 위반에 따른 징계가 늘었다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "간호사들은 데이터 프라이버시 우려도 제기했다. NNOC는 내년 HCA 병원 18곳에서 새 계약을 협상하며, 간호사들은 HCA에 Palantir와의 계약을 끝내라고 요구했다. HCA는 논평 요청에 답하지 않았다."
+                "x": "Zhavoronkov는 “통증은 검증된 감각 모델 덕분에 만성 환자 결과를 몇 년씩 기다리지 않고 몇 시간 안에 약력학 반응을 측정할 수 있어, 초기 인체 피드백을 얻는 독특한 창구가 된다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Palantir-based\nHCA看護師、AIシフト反発",
-          "body": "組合調査で看護師256人の60%がTimpaniのスキル配分は危険な人員配置を生むと答えた。",
-          "mini_headline": "看護師がAIシフトに抗議",
+          "headline": "AI-found鎮痛薬、\nInsilicoがヒト初投与",
+          "body": "InsilicoはAI-discovered鎮痛薬ISM9528の初のヒト投与を終えた。",
+          "mini_headline": "Insilico AI鎮痛薬、ヒトに到達",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-                "cap": "フロリダ州タンパの路上で抗議する看護師たち。"
+                "t": "p",
+                "x": "Insilicoは2026年七月、Abu Dhabiで発見した、ファーストインクラスとなり得る非オピオイド鎮痛薬候補ISM9528の選定を発表した。それから四カ月以内に、Insilico Medicineは探索的試験（NCT07932041）でISM9528のヒト初回投与を完了したと発表した。創業者でCEOのAlex Zhavoronkov, PhDがボランティアとして参加した。"
               },
               {
                 "t": "p",
-                "x": "HCA Healthcare傘下の複数の病院の看護師が水曜日、フロリダ州タンパで抗議活動を行い、Palantirの人工知能(AI)技術に依存する勤務スケジュール作成ソフトの使用中止を同社に求めた。"
+                "x": "初期Phase 1の非盲検・単回漸増用量試験は、Yas Clinic Khalifa Cityで健康なボランティア一人を対象に実施された。九日間にわたる三つの投与ブロックで、25 mg、45 mg、90 mgの単回経口投与を評価した。予備的な薬物動態評価では、曝露は用量に比例し、吸収は速く、半減期は約9時間で一貫していた。"
               },
               {
                 "t": "p",
-                "x": "National Nurses Organizing Committee(NNOC)の会長を務めるMarissa Lee(RN)は、自身の病院がほぼ一年前にTimpaniの使用を始め、「完全な失敗だった」と述べた。TimpaniはPalantirの顧客データ保存・分析プラットフォームFoundry上に構築されたスケジュール作成プログラムだ。彼女は、ベテランと若手の看護師の「スケジュールのバランス」を適切に取れていないと指摘した。"
+                "x": "InsilicoのAbu Dhabiチームは、標的探索のPandaOmicsとde novo分子設計のChemistry42という生成AIプラットフォームを用い、中枢神経系に到達できる経口の非オピオイド低分子を設計した。"
               },
               {
                 "t": "p",
-                "x": "NNOC/NNUが看護師256人を対象に行った調査では、ほぼ四分の三が、HCAがTimpaniを導入してからスケジュールの管理が難しくなったと回答した。また60%がTimpaniの割り当てるスキル配分の算式によって安全でない人員配置が生じたと答え、56%が勤怠違反による懲戒処分が増えたと報告した。"
-              },
-              {
-                "t": "p",
-                "x": "看護師らはデータプライバシーへの懸念も示した。NNOCは来年、HCAの18病院で新たな契約の交渉に臨む予定で、看護師らはHCAにPalantirとの契約打ち切りを求めた。HCAはコメントの依頼に応じていない。"
+                "x": "Zhavoronkovは「痛みは、検証済みの感覚モデルによって、慢性患者の結果を何年も待つのではなく数時間以内に薬力学的反応を測定できるため、早期にヒトからのフィードバックを得る独自の窓口になる」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Palantir-based\nHCA护士抗议AI排班",
-          "body": "工会调查的256名护士中，60%称Timpani的技能配比公式导致人员配置不安全。",
-          "mini_headline": "护士抗议AI排班",
+          "headline": "AI-found镇痛药\nInsilico首次人体给药",
+          "body": "Insilico完成AI-discovered非阿片类镇痛药ISM9528的首次人体给药。",
+          "mini_headline": "Insilico AI镇痛药进入人体试验",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-                "cap": "佛罗里达州坦帕街头抗议的护士。"
+                "t": "p",
+                "x": "2026年七月，Insilico宣布提名在Abu Dhabi发现的潜在同类首创非阿片类镇痛候选药ISM9528。不到四个月，Insilico Medicine宣布已在一项探索性试验（NCT07932041）中完成ISM9528的首次人体给药，创始人兼CEO Alex Zhavoronkov, PhD以志愿者身份入组。"
               },
               {
                 "t": "p",
-                "x": "周三，HCA Healthcare旗下多家医院的护士在佛罗里达州坦帕举行抗议，要求公司停用依赖Palantir人工智能（AI）技术的排班软件。"
+                "x": "这项早期Phase 1开放标签单次递增剂量研究在Yas Clinic Khalifa City对一名健康志愿者开展。研究分三个给药阶段、历时九天，评估了25 mg、45 mg和90 mg的单次口服剂量。初步药代动力学评估显示，暴露量与剂量成比例，吸收迅速，半衰期稳定在约9小时。"
               },
               {
                 "t": "p",
-                "x": "National Nurses Organizing Committee（NNOC）主席Marissa Lee（RN）表示，她所在的医院将近一年前开始使用Timpani——一款基于Palantir客户数据存储与分析平台Foundry构建的排班程序——而且“这完全是失败的”。她说，该程序无法合理地为资深与资浅护士“平衡排班”。"
+                "x": "Insilico的Abu Dhabi团队利用其生成式AI平台——用于靶点发现的PandaOmics和用于从头（de novo）分子设计的Chemistry42——设计出一种可进入中枢神经系统的口服非阿片类小分子。"
               },
               {
                 "t": "p",
-                "x": "在NNOC/NNU对256名护士的调查中，近四分之三表示自HCA启用Timpani以来，排班变得更难应对。此外，60%表示Timpani设定的技能配比公式造成了不安全的人员配置水平，56%表示因考勤违规受到的纪律处分有所增加。"
-              },
-              {
-                "t": "p",
-                "x": "护士们还提出了数据隐私方面的担忧。NNOC明年将在18家HCA医院谈判新合同，护士们呼吁HCA终止与Palantir的合同。HCA尚未回应置评请求。"
+                "x": "Zhavoronkov表示：“借助经过验证的感觉模型，我们能在数小时内测量药效学反应，而不必等待多年的慢性患者数据，因此疼痛为早期获得人体反馈提供了独特窗口。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Enfermeras de HCA rechazan\nturnos con AI Palantir-based",
-          "body": "En una encuesta sindical a 256 enfermeras, el 60% dijo que la fórmula de Timpani generó plantillas inseguras.",
-          "mini_headline": "Enfermeras protestan contra la AI de turnos",
+          "headline": "El fármaco AI-found de Insilico\nllega a su primera dosis humana",
+          "body": "Insilico completó en Abu Dhabi la primera dosis humana de ISM9528, su candidato analgésico no opioide AI-discovered.",
+          "mini_headline": "El fármaco de AI de Insilico llega a humanos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://assets.medpagetoday.net/media/images/124xxx/124125.jpg",
-                "cap": "Enfermeras protestan en una calle de Tampa, Florida."
+                "t": "p",
+                "x": "En julio de 2026, Insilico anunció la nominación de ISM9528, un posible candidato analgésico no opioide first-in-class descubierto en Abu Dhabi. En menos de cuatro meses, Insilico Medicine anunció que se completó la primera dosis en humanos de ISM9528 en un ensayo exploratorio (NCT07932041), en el que participó como voluntario su fundador y CEO, Alex Zhavoronkov, PhD."
               },
               {
                 "t": "p",
-                "x": "Enfermeras de varios hospitales de HCA Healthcare protestaron el miércoles en Tampa, Florida, para pedir a la empresa que abandone un software de programación de turnos que se basa en tecnología de inteligencia artificial (AI) de Palantir."
+                "x": "El estudio temprano de Phase 1, abierto y de dosis única ascendente, se realizó en Yas Clinic Khalifa City con un único voluntario sano. En tres bloques de dosificación a lo largo de nueve días, evaluó dosis orales únicas de 25 mg, 45 mg y 90 mg. Las evaluaciones farmacocinéticas preliminares mostraron una exposición proporcional a la dosis, con absorción rápida y una vida media constante de aproximadamente 9 horas."
               },
               {
                 "t": "p",
-                "x": "Marissa Lee, RN, presidenta del National Nurses Organizing Committee (NNOC), dijo que su hospital empezó a usar Timpani —un programa de turnos construido sobre Foundry, la plataforma de Palantir para almacenar y analizar datos de clientes— hace casi un año, y que \"ha sido un fracaso absoluto\". Según ella, el programa no logra \"equilibrar el horario\" entre enfermeras veteranas y novatas como corresponde."
+                "x": "El equipo de Insilico en Abu Dhabi usó sus plataformas de AI generativa, PandaOmics para el descubrimiento de dianas y Chemistry42 para el diseño molecular de novo, para crear una molécula pequeña oral y no opioide capaz de llegar al sistema nervioso central."
               },
               {
                 "t": "p",
-                "x": "En una encuesta de NNOC/NNU a 256 enfermeras, casi tres cuartas partes dijeron que sus horarios se han vuelto menos manejables desde que HCA implantó Timpani. Además, el 60% afirmó que la fórmula de combinación de habilidades asignada por Timpani generó niveles de dotación inseguros, y el 56% informó de más sanciones disciplinarias por infracciones en el registro de horas."
-              },
-              {
-                "t": "p",
-                "x": "Las enfermeras también expresaron preocupación por la privacidad de los datos. NNOC negociará el próximo año nuevos contratos en 18 hospitales de HCA, y las enfermeras pidieron a HCA que ponga fin a sus contratos con Palantir. HCA no había respondido a una solicitud de comentarios."
+                "x": "“El dolor ofrece una ventana única para obtener información temprana en humanos, porque los modelos sensoriales validados nos permiten medir respuestas farmacodinámicas en horas, en lugar de esperar años a los resultados de pacientes crónicos”, dijo Zhavoronkov."
               }
             ]
           }
@@ -1049,15 +959,15 @@
       }
     },
     {
-      "id": "oracle-anaesthesia-foundation-model",
+      "id": "humana-ochsner-priorauth-pilot",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ORacle, 마취에\n파운데이션 모델 도입",
-      "body": "ORacle은 수술 중 불안정을 미리 잡아내며 마취과 의사와 성능이 대등하다.",
-      "mini_headline": "ORacle, 마취용 AI",
+      "headline": "Humana·Ochsner\n사전승인 AI 시범 도입",
+      "body": "Humana와 Ochsner가 Epic서 AI 사전승인 자동화를 시범 운영한다.",
+      "mini_headline": "Humana·Ochsner, AI 사전승인 시험",
       "tool": "Medicine",
-      "source": "Nature Biomedical Engineering",
-      "url": "https://www.nature.com/articles/s41551-026-01847-9",
+      "source": "Healthcare Dive",
+      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -1065,185 +975,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-            "cap": "Fig. 1: 수술 중 관리는 사후 대응적이고 시간에 쫓기며 복잡하다. 하지만 대규모 수술 전후 데이터에는 재현 가능한 생리학적·약리학적 패턴이 드러나므로 선제적이고 개인화된 진료가 가능해질 수 있다."
+            "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+            "cap": "Louisville, Ky.에 있는 건강보험사 Humana 본사."
           },
           {
             "t": "p",
-            "x": "연구진이 개발한 ORacle은 연속 생리 데이터와 투약 데이터를 통합한 생리학 파운데이션 모델로, 168,000건이 넘는 수술에서 모은 2900만 분 분량의 수술 중 데이터로 학습했다. 모델은 표준 약물–반응 곡선을 정확히 재구성했고 생리 예측에서 다른 벤치마크 모델을 앞섰다(Pearson r = 0.70–0.83). 독립 병원의 외부 검증 데이터에서도 일반화 성능을 보였다(r = 0.72–0.87)."
-          },
-          {
-            "t": "img",
-            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-            "cap": "Fig. 3: 통제된 실험 환경에서 ORacle은 수술 중 MAP 예측에서 현직 마취과 의사를 앞섰다."
+            "x": "Humana가 Ochsner Health와 새 시범 사업을 진행한다. Louisiana 기반 의료 시스템인 Ochsner의 전자건강기록과 사전승인 업무 흐름에 AI를 붙여, 관련 임상 정보를 끌어오고 Humana의 보장 정책과 맞춰 보는 식으로 요청 과정 대부분을 자동화한다. Humana는 다른 의료 시스템과도 논의하고 있으며, 내년 첫 분기에 새 기관으로 넓히는 게 목표다."
           },
           {
             "t": "p",
-            "x": "같은 예측 과제로 현직 마취과 의사와 맞붙인 결과, ORacle의 평균 동맥압 예측 오차가 더 낮았다(MAEmodel = 13.3 ± 8.0% 대 MAEclinician = 18.3 ± 11.5%, P < 0.001). 저혈압도 발생하기 전에 감지했다(AUROC = 0.90)."
+            "x": "직원이 EHR에서 정보를 일일이 모으던 일은 Ochsner의 Epic 시스템 안 AI가 맡는다. AI는 사전승인에 필요한 데이터를 모으고 제출 전에 빠진 정보를 짚어 준다. 요청이 Humana로 넘어가면 Cohere Health의 AI가 서류를 Humana의 보장 정책과 대조하고, 기준을 충족한 요청은 자동 승인될 수 있다."
           },
           {
             "t": "p",
-            "x": "학습된 임베딩은 급성 신손상 예측도 끌어올렸다(AUROC = 0.74). 후향적 반사실 승압제 시뮬레이션에서는 고위험 환자의 20.1%가 더 낮은 급성 신손상 위험 층으로 옮겨 갔다. 무작위 임상시험 검증을 거친다면 ORacle은 환자 맞춤형 선제적 수술 중 의사결정 지원의 토대가 될 수 있다."
+            "x": "시범 사업 대상은 현재 근골격계 수술, 통증 주사, 척수 자극기, 진단용 심도자술이며 Ochsner에서만 돌아간다. Humana는 Epic의 보험자 플랫폼으로 이미 전자 사전승인을 쓰는 의료 시스템부터 끌어들일 계획이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ORacle brings a foundation\nmodel to anaesthesia",
-          "body": "ORacle anticipates intraoperative instability before deterioration and performs on par with anaesthesiologists.",
-          "mini_headline": "ORacle AI for anaesthesia",
+          "headline": "Humana and Ochsner pilot AI\nfor prior authorization",
+          "body": "Humana and Ochsner Health are piloting AI that largely automates prior-authorization requests inside Epic workflows.",
+          "mini_headline": "Humana, Ochsner test AI prior auth",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-                "cap": "Fig. 1: Intraoperative management is reactive, time-critical and complex, yet large-scale perioperative data reveal reproducible physiologic and pharmacologic patterns that can enable proactive, personalized care."
+                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+                "cap": "The headquarters of health insurance company Humana in Louisville, Ky."
               },
               {
                 "t": "p",
-                "x": "We developed ORacle, a physiologic foundation model trained on 29 million intraoperative minutes from 168,000+ procedures that integrates continuous physiologic and medication data. The model accurately reconstructed canonical drug–response curves and outperformed alternative benchmark models in physiologic forecasting (Pearson r = 0.70–0.83), and generalized to external validation data from an independent hospital (r = 0.72–0.87)."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-                "cap": "Fig. 3: ORacle outperforms practicing anaesthesiologists in forecasting intraoperative MAP within a controlled experimental setting."
+                "x": "A new Humana pilot with Ochsner Health uses AI in the Louisiana-based system's electronic health record and prior authorization workflow to pull relevant clinical information and compare it with Humana's coverage policies, largely automating the request process. Humana is in discussions with other systems and is targeting a rollout in new sites in the first quarter of next year."
               },
               {
                 "t": "p",
-                "x": "When compared head to head with practicing anaesthesiologists on identical prediction tasks, ORacle achieved lower error in forecasting mean arterial pressure (MAEmodel = 13.3 ± 8.0% versus MAEclinician = 18.3 ± 11.5%, P < 0.001). It detected impending hypotension before onset (AUROC = 0.90)."
+                "x": "Instead of staff manually compiling information from their EHR, AI in Ochsner's Epic system assembles the data needed for a prior authorization, flagging missing information before submission. Once sent to Humana, AI from Cohere Health compares the documentation against Humana's coverage policies, and requests that meet the criteria can be automatically approved."
               },
               {
                 "t": "p",
-                "x": "Learned embeddings improved acute kidney injury prediction (AUROC = 0.74) and enabled retrospective counterfactual vasopressor simulations that shifted 20.1% of high-risk patients to lower acute kidney injury risk strata. ORacle provides a basis for proactive, patient-specific intraoperative decision support, pending validation in randomized trials."
+                "x": "The pilot currently covers musculoskeletal surgeries, pain injections, spinal cord stimulators and diagnostic cardiac catheterization, and is only live at Ochsner. Humana will prioritize systems already using electronic prior authorization through Epic's payer platform."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ORacle, 마취에\n파운데이션 모델 도입",
-          "body": "ORacle은 수술 중 불안정을 미리 잡아내며 마취과 의사와 성능이 대등하다.",
-          "mini_headline": "ORacle, 마취용 AI",
+          "headline": "Humana·Ochsner\n사전승인 AI 시범 도입",
+          "body": "Humana와 Ochsner가 Epic서 AI 사전승인 자동화를 시범 운영한다.",
+          "mini_headline": "Humana·Ochsner, AI 사전승인 시험",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-                "cap": "Fig. 1: 수술 중 관리는 사후 대응적이고 시간에 쫓기며 복잡하다. 하지만 대규모 수술 전후 데이터에는 재현 가능한 생리학적·약리학적 패턴이 드러나므로 선제적이고 개인화된 진료가 가능해질 수 있다."
+                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+                "cap": "Louisville, Ky.에 있는 건강보험사 Humana 본사."
               },
               {
                 "t": "p",
-                "x": "연구진이 개발한 ORacle은 연속 생리 데이터와 투약 데이터를 통합한 생리학 파운데이션 모델로, 168,000건이 넘는 수술에서 모은 2900만 분 분량의 수술 중 데이터로 학습했다. 모델은 표준 약물–반응 곡선을 정확히 재구성했고 생리 예측에서 다른 벤치마크 모델을 앞섰다(Pearson r = 0.70–0.83). 독립 병원의 외부 검증 데이터에서도 일반화 성능을 보였다(r = 0.72–0.87)."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-                "cap": "Fig. 3: 통제된 실험 환경에서 ORacle은 수술 중 MAP 예측에서 현직 마취과 의사를 앞섰다."
+                "x": "Humana가 Ochsner Health와 새 시범 사업을 진행한다. Louisiana 기반 의료 시스템인 Ochsner의 전자건강기록과 사전승인 업무 흐름에 AI를 붙여, 관련 임상 정보를 끌어오고 Humana의 보장 정책과 맞춰 보는 식으로 요청 과정 대부분을 자동화한다. Humana는 다른 의료 시스템과도 논의하고 있으며, 내년 첫 분기에 새 기관으로 넓히는 게 목표다."
               },
               {
                 "t": "p",
-                "x": "같은 예측 과제로 현직 마취과 의사와 맞붙인 결과, ORacle의 평균 동맥압 예측 오차가 더 낮았다(MAEmodel = 13.3 ± 8.0% 대 MAEclinician = 18.3 ± 11.5%, P < 0.001). 저혈압도 발생하기 전에 감지했다(AUROC = 0.90)."
+                "x": "직원이 EHR에서 정보를 일일이 모으던 일은 Ochsner의 Epic 시스템 안 AI가 맡는다. AI는 사전승인에 필요한 데이터를 모으고 제출 전에 빠진 정보를 짚어 준다. 요청이 Humana로 넘어가면 Cohere Health의 AI가 서류를 Humana의 보장 정책과 대조하고, 기준을 충족한 요청은 자동 승인될 수 있다."
               },
               {
                 "t": "p",
-                "x": "학습된 임베딩은 급성 신손상 예측도 끌어올렸다(AUROC = 0.74). 후향적 반사실 승압제 시뮬레이션에서는 고위험 환자의 20.1%가 더 낮은 급성 신손상 위험 층으로 옮겨 갔다. 무작위 임상시험 검증을 거친다면 ORacle은 환자 맞춤형 선제적 수술 중 의사결정 지원의 토대가 될 수 있다."
+                "x": "시범 사업 대상은 현재 근골격계 수술, 통증 주사, 척수 자극기, 진단용 심도자술이며 Ochsner에서만 돌아간다. Humana는 Epic의 보험자 플랫폼으로 이미 전자 사전승인을 쓰는 의료 시스템부터 끌어들일 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ORacle、麻酔に\n基盤モデルを導入",
-          "body": "ORacleは術中の不安定化を悪化前に予測し、麻酔科医と同等の性能を示す。",
-          "mini_headline": "ORacle、麻酔向けAI",
+          "headline": "HumanaとOchsner\n事前承認にAIを試験導入",
+          "body": "HumanaとOchsnerはEpic上で事前承認をほぼ自動化するAIを試験中だ。",
+          "mini_headline": "HumanaとOchsner、AI事前承認を試行",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-                "cap": "Fig. 1: 術中管理は事後対応的で、時間的制約が厳しく複雑だが、大規模な周術期データからは再現性のある生理学的・薬理学的パターンが明らかになり、先手を打った個別化医療を可能にしうる。"
+                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+                "cap": "Louisville, Ky.にある医療保険会社Humanaの本社。"
               },
               {
                 "t": "p",
-                "x": "研究チームは、168,000件超の手術から得た2900万分の術中データで学習し、連続的な生理データと投薬データを統合する生理学的基盤モデルORacleを開発した。モデルは標準的な薬物–反応曲線を正確に再構成し、生理学的予測で他のベンチマークモデルを上回り(Pearson r = 0.70–0.83)、独立した病院の外部検証データにも汎化した(r = 0.72–0.87)。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-                "cap": "Fig. 3: 管理された実験環境において、ORacleは術中MAPの予測で現役の麻酔科医を上回る。"
+                "x": "HumanaがOchsner Healthと始めた新たな試験事業では、Louisianaを拠点とする同システムの電子カルテと事前承認ワークフローにAIを組み込み、関連する臨床情報を抽出してHumanaの保険適用方針と照合することで、申請プロセスの大部分を自動化する。Humanaは他の医療システムとも協議しており、来年の第一四半期に新たな拠点への展開を目指している。"
               },
               {
                 "t": "p",
-                "x": "同一の予測課題で現役の麻酔科医と直接比較したところ、ORacleは平均動脈圧の予測誤差が小さかった(MAEmodel = 13.3 ± 8.0% 対 MAEclinician = 18.3 ± 11.5%, P < 0.001)。また低血圧の発生を事前に検出した(AUROC = 0.90)。"
+                "x": "スタッフがEHRから手作業で情報をまとめる代わりに、OchsnerのEpicシステム内のAIが事前承認に必要なデータを集め、提出前に不足情報を指摘する。Humanaに送られると、Cohere HealthのAIが書類をHumanaの保険適用方針と照合し、基準を満たす申請は自動承認され得る。"
               },
               {
                 "t": "p",
-                "x": "学習された埋め込みは急性腎障害の予測を改善し(AUROC = 0.74)、後ろ向きの反実仮想的な昇圧薬シミュレーションを可能にして、高リスク患者の20.1%をより低い急性腎障害リスク層へ移した。ORacleは、ランダム化試験での検証を待つ段階ながら、先手を打った患者個別の術中意思決定支援の基盤となる。"
+                "x": "試験事業は現在、筋骨格系の手術、疼痛治療の注射、脊髄刺激装置、診断目的の心臓カテーテル検査を対象とし、Ochsnerでのみ稼働している。HumanaはEpicの支払者向けプラットフォームを通じてすでに電子事前承認を利用しているシステムを優先する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ORacle将基础模型\n引入麻醉",
-          "body": "ORacle能在病情恶化前预判术中不稳定，表现与麻醉医生相当。",
-          "mini_headline": "ORacle：麻醉AI",
+          "headline": "Humana与Ochsner\n试点AI事前授权",
+          "body": "Humana与Ochsner Health正试点AI，在Epic流程中大幅自动化事前授权。",
+          "mini_headline": "Humana与Ochsner试点AI事前授权",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-                "cap": "Fig. 1: 术中管理具有被动应对、时间紧迫且复杂的特点，但大规模围术期数据揭示了可重复的生理与药理模式，有望实现主动、个性化的诊疗。"
+                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+                "cap": "位于Louisville, Ky.的医疗保险公司Humana总部。"
               },
               {
                 "t": "p",
-                "x": "我们开发了ORacle，这是一个生理基础模型，基于来自超过168,000例手术的2900万分钟术中数据训练，整合了连续的生理与用药数据。该模型准确重建了经典的药物–反应曲线，在生理预测上优于其他基准模型（Pearson r = 0.70–0.83），并可泛化到一家独立医院的外部验证数据（r = 0.72–0.87）。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-                "cap": "Fig. 3: 在受控实验环境中，ORacle在预测术中MAP方面优于执业麻醉医生。"
+                "x": "Humana与Ochsner Health开展的一项新试点，在这家总部位于Louisiana的医疗系统的电子健康记录和事前授权流程中使用AI，提取相关临床信息并与Humana的承保政策比对，使申请流程在很大程度上实现自动化。Humana正与其他医疗系统洽谈，目标是在明年第一季度推广到新站点。"
               },
               {
                 "t": "p",
-                "x": "在相同预测任务上与执业麻醉医生正面比较时，ORacle预测平均动脉压的误差更低（MAEmodel = 13.3 ± 8.0% 对比 MAEclinician = 18.3 ± 11.5%，P < 0.001），并能在低血压发生前将其识别（AUROC = 0.90）。"
+                "x": "员工无需再从EHR中手动汇总信息，Ochsner的Epic系统中的AI会整理事前授权所需数据，并在提交前标出缺失信息。提交给Humana后，Cohere Health的AI会将文件与Humana的承保政策比对，符合标准的申请可自动获批。"
               },
               {
                 "t": "p",
-                "x": "学习得到的嵌入改善了急性肾损伤预测（AUROC = 0.74），并支持回顾性的反事实升压药模拟，使20.1%的高风险患者转入更低的急性肾损伤风险层级。ORacle为主动、个体化的术中决策支持奠定了基础，但仍有待随机试验验证。"
+                "x": "该试点目前涵盖肌肉骨骼手术、疼痛注射、脊髓刺激器和诊断性心导管检查，且仅在Ochsner上线。Humana将优先考虑已通过Epic支付方平台使用电子事前授权的医疗系统。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ORacle lleva un modelo\nfundacional a la anestesia",
-          "body": "ORacle anticipa la inestabilidad intraoperatoria antes del deterioro y rinde al nivel de los anestesiólogos.",
-          "mini_headline": "ORacle, AI para anestesia",
+          "headline": "Humana y Ochsner prueban AI\npara la autorización previa",
+          "body": "Humana y Ochsner Health prueban una AI que automatiza en gran parte las solicitudes de autorización previa en Epic.",
+          "mini_headline": "Humana y Ochsner prueban AI en autorizaciones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-                "cap": "Fig. 1: El manejo intraoperatorio es reactivo, crítico en el tiempo y complejo; sin embargo, los datos perioperatorios a gran escala revelan patrones fisiológicos y farmacológicos reproducibles que pueden permitir una atención proactiva y personalizada."
+                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+                "cap": "Sede de la aseguradora de salud Humana en Louisville, Ky."
               },
               {
                 "t": "p",
-                "x": "Desarrollamos ORacle, un modelo fundacional fisiológico entrenado con 29 millones de minutos intraoperatorios procedentes de más de 168,000 procedimientos, que integra datos fisiológicos y de medicación continuos. El modelo reconstruyó con precisión curvas canónicas de fármaco–respuesta, superó a modelos de referencia alternativos en la predicción fisiológica (Pearson r = 0.70–0.83) y se generalizó a datos de validación externa de un hospital independiente (r = 0.72–0.87)."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-                "cap": "Fig. 3: ORacle supera a anestesiólogos en ejercicio al predecir la MAP intraoperatoria en un entorno experimental controlado."
+                "x": "Un nuevo piloto de Humana con Ochsner Health usa AI en el historial clínico electrónico y el flujo de autorización previa del sistema con sede en Louisiana para extraer información clínica relevante y compararla con las políticas de cobertura de Humana, lo que automatiza en gran parte el proceso de solicitud. Humana mantiene conversaciones con otros sistemas y apunta a extenderlo a nuevos centros en el primer trimestre del próximo año."
               },
               {
                 "t": "p",
-                "x": "En una comparación directa con anestesiólogos en ejercicio en tareas de predicción idénticas, ORacle logró un menor error al pronosticar la presión arterial media (MAEmodel = 13.3 ± 8.0% frente a MAEclinician = 18.3 ± 11.5%, P < 0.001). Detectó la hipotensión inminente antes de su aparición (AUROC = 0.90)."
+                "x": "En lugar de que el personal reúna a mano la información de su EHR, la AI del sistema Epic de Ochsner compila los datos necesarios para una autorización previa y señala la información faltante antes del envío. Una vez enviada a Humana, la AI de Cohere Health compara la documentación con las políticas de cobertura de Humana, y las solicitudes que cumplen los criterios pueden aprobarse automáticamente."
               },
               {
                 "t": "p",
-                "x": "Los embeddings aprendidos mejoraron la predicción de la lesión renal aguda (AUROC = 0.74) y permitieron simulaciones contrafactuales retrospectivas de vasopresores que desplazaron al 20.1% de los pacientes de alto riesgo a estratos de menor riesgo de lesión renal aguda. ORacle sienta las bases para un apoyo a la decisión intraoperatoria proactivo y específico para cada paciente, a la espera de su validación en ensayos aleatorizados."
+                "x": "Por ahora, el piloto abarca cirugías musculoesqueléticas, inyecciones para el dolor, estimuladores de la médula espinal y cateterismo cardíaco diagnóstico, y solo funciona en Ochsner. Humana dará prioridad a los sistemas que ya usan la autorización previa electrónica a través de la plataforma para pagadores de Epic."
               }
             ]
           }
@@ -1251,129 +1131,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ORacle, 마취에\n파운데이션 모델 도입",
-          "body": "ORacle은 수술 중 불안정을 악화 전에 예측하며 마취과 의사와 성능이 대등하다.",
-          "mini_headline": "ORacle, 마취용 AI",
+          "headline": "Humana·Ochsner\n사전승인 AI 시범 도입",
+          "body": "Humana와 Ochsner가 Epic서 AI 사전승인 자동화를 시범 운영한다.",
+          "mini_headline": "Humana·Ochsner, AI 사전승인 시험",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-                "cap": "Fig. 1: 수술 중 관리는 사후 대응적이고 시간이 촉박하며 복잡하다. 그러나 대규모 수술 전후 데이터에는 재현 가능한 생리학적·약리학적 패턴이 드러나며, 이를 통해 선제적이고 개인화된 진료가 가능해질 수 있다."
+                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+                "cap": "Louisville, Ky.에 있는 건강보험사 Humana 본사."
               },
               {
                 "t": "p",
-                "x": "연구진은 168,000건이 넘는 수술에서 얻은 2900만 분 분량의 수술 중 데이터로 학습하고 연속적인 생리 데이터와 투약 데이터를 통합한 생리학 파운데이션 모델 ORacle을 개발했다. 모델은 표준적인 약물–반응 곡선을 정확히 재구성했고, 생리 예측에서 다른 벤치마크 모델을 앞섰으며(Pearson r = 0.70–0.83), 독립 병원의 외부 검증 데이터에도 일반화됐다(r = 0.72–0.87)."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-                "cap": "Fig. 3: 통제된 실험 환경에서 ORacle은 수술 중 MAP 예측에서 현직 마취과 의사보다 뛰어났다."
+                "x": "Humana가 Ochsner Health와 진행하는 새 시범 사업은 Louisiana 기반 의료 시스템인 Ochsner의 전자건강기록과 사전승인 업무 흐름에 AI를 넣어, 관련 임상 정보를 끌어와 Humana의 보장 정책과 비교함으로써 요청 과정을 대부분 자동화한다. Humana는 다른 의료 시스템들과도 논의 중이며, 내년 첫 분기에 새 기관으로 확대하는 것을 목표로 한다."
               },
               {
                 "t": "p",
-                "x": "동일한 예측 과제로 현직 마취과 의사와 직접 비교한 결과, ORacle은 평균 동맥압 예측 오차가 더 낮았다(MAEmodel = 13.3 ± 8.0% 대 MAEclinician = 18.3 ± 11.5%, P < 0.001). 또 저혈압이 발생하기 전에 이를 감지했다(AUROC = 0.90)."
+                "x": "직원이 EHR에서 정보를 일일이 모으는 대신, Ochsner의 Epic 시스템 안의 AI가 사전승인에 필요한 데이터를 모으고 제출 전에 빠진 정보를 표시한다. Humana로 전송되면 Cohere Health의 AI가 서류를 Humana의 보장 정책과 대조하고, 기준을 충족한 요청은 자동으로 승인될 수 있다."
               },
               {
                 "t": "p",
-                "x": "학습된 임베딩은 급성 신손상 예측을 개선했고(AUROC = 0.74), 후향적 반사실 승압제 시뮬레이션을 가능하게 해 고위험 환자의 20.1%를 더 낮은 급성 신손상 위험 층으로 옮겼다. ORacle은 무작위 임상시험 검증을 전제로, 환자 맞춤형 선제적 수술 중 의사결정 지원의 기반을 제공한다."
+                "x": "시범 사업은 현재 근골격계 수술, 통증 주사, 척수 자극기, 진단용 심도자술을 대상으로 하며 Ochsner에서만 운영 중이다. Humana는 Epic의 보험자 플랫폼을 통해 이미 전자 사전승인을 쓰는 의료 시스템을 우선 대상으로 삼을 계획이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ORacle、麻酔に\n基盤モデルを導入",
-          "body": "ORacleは術中の不安定化を悪化前に予測し、麻酔科医と同等の性能を示す。",
-          "mini_headline": "ORacle、麻酔向けAI",
+          "headline": "HumanaとOchsner\n事前承認にAIを試験導入",
+          "body": "HumanaとOchsnerはEpic上で事前承認をほぼ自動化するAIを試験中だ。",
+          "mini_headline": "HumanaとOchsner、AI事前承認を試行",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-                "cap": "Fig. 1: 術中管理は事後対応的で、時間的制約が厳しく複雑だが、大規模な周術期データからは再現性のある生理学的・薬理学的パターンが明らかになり、先手を打った個別化医療を可能にしうる。"
+                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+                "cap": "Louisville, Ky.にある医療保険会社Humanaの本社。"
               },
               {
                 "t": "p",
-                "x": "研究チームは、168,000件超の手術から得た2900万分の術中データで学習し、連続的な生理データと投薬データを統合する生理学的基盤モデルORacleを開発した。モデルは標準的な薬物–反応曲線を正確に再構成し、生理学的予測で他のベンチマークモデルを上回り(Pearson r = 0.70–0.83)、独立した病院の外部検証データにも汎化した(r = 0.72–0.87)。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-                "cap": "Fig. 3: 管理された実験環境において、ORacleは術中MAPの予測で現役の麻酔科医を上回る。"
+                "x": "HumanaがOchsner Healthと始めた新たな試験事業では、Louisianaを拠点とする同システムの電子カルテと事前承認ワークフローにAIを組み込み、関連する臨床情報を抽出してHumanaの保険適用方針と照合することで、申請プロセスの大部分を自動化する。Humanaは他の医療システムとも協議しており、来年の第一四半期に新たな拠点への展開を目指している。"
               },
               {
                 "t": "p",
-                "x": "同一の予測課題で現役の麻酔科医と直接比較したところ、ORacleは平均動脈圧の予測誤差が小さかった(MAEmodel = 13.3 ± 8.0% 対 MAEclinician = 18.3 ± 11.5%, P < 0.001)。また低血圧の発生を事前に検出した(AUROC = 0.90)。"
+                "x": "スタッフがEHRから手作業で情報をまとめる代わりに、OchsnerのEpicシステム内のAIが事前承認に必要なデータを集め、提出前に不足情報を指摘する。Humanaに送られると、Cohere HealthのAIが書類をHumanaの保険適用方針と照合し、基準を満たす申請は自動承認され得る。"
               },
               {
                 "t": "p",
-                "x": "学習された埋め込みは急性腎障害の予測を改善し(AUROC = 0.74)、後ろ向きの反実仮想的な昇圧薬シミュレーションを可能にして、高リスク患者の20.1%をより低い急性腎障害リスク層へ移した。ORacleは、ランダム化試験での検証を待つ段階ながら、先手を打った患者個別の術中意思決定支援の基盤となる。"
+                "x": "試験事業は現在、筋骨格系の手術、疼痛治療の注射、脊髄刺激装置、診断目的の心臓カテーテル検査を対象とし、Ochsnerでのみ稼働している。HumanaはEpicの支払者向けプラットフォームを通じてすでに電子事前承認を利用しているシステムを優先する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ORacle将基础模型\n引入麻醉",
-          "body": "ORacle能在病情恶化前预判术中不稳定，表现与麻醉医生相当。",
-          "mini_headline": "ORacle：麻醉AI",
+          "headline": "Humana与Ochsner\n试点AI事前授权",
+          "body": "Humana与Ochsner Health正试点AI，在Epic流程中大幅自动化事前授权。",
+          "mini_headline": "Humana与Ochsner试点AI事前授权",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-                "cap": "Fig. 1: 术中管理具有被动应对、时间紧迫且复杂的特点，但大规模围术期数据揭示了可重复的生理与药理模式，有望实现主动、个性化的诊疗。"
+                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+                "cap": "位于Louisville, Ky.的医疗保险公司Humana总部。"
               },
               {
                 "t": "p",
-                "x": "我们开发了ORacle，这是一个生理基础模型，基于来自超过168,000例手术的2900万分钟术中数据训练，整合了连续的生理与用药数据。该模型准确重建了经典的药物–反应曲线，在生理预测上优于其他基准模型（Pearson r = 0.70–0.83），并可泛化到一家独立医院的外部验证数据（r = 0.72–0.87）。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-                "cap": "Fig. 3: 在受控实验环境中，ORacle在预测术中MAP方面优于执业麻醉医生。"
+                "x": "Humana与Ochsner Health开展的一项新试点，在这家总部位于Louisiana的医疗系统的电子健康记录和事前授权流程中使用AI，提取相关临床信息并与Humana的承保政策比对，使申请流程在很大程度上实现自动化。Humana正与其他医疗系统洽谈，目标是在明年第一季度推广到新站点。"
               },
               {
                 "t": "p",
-                "x": "在相同预测任务上与执业麻醉医生正面比较时，ORacle预测平均动脉压的误差更低（MAEmodel = 13.3 ± 8.0% 对比 MAEclinician = 18.3 ± 11.5%，P < 0.001），并能在低血压发生前将其识别（AUROC = 0.90）。"
+                "x": "员工无需再从EHR中手动汇总信息，Ochsner的Epic系统中的AI会整理事前授权所需数据，并在提交前标出缺失信息。提交给Humana后，Cohere Health的AI会将文件与Humana的承保政策比对，符合标准的申请可自动获批。"
               },
               {
                 "t": "p",
-                "x": "学习得到的嵌入改善了急性肾损伤预测（AUROC = 0.74），并支持回顾性的反事实升压药模拟，使20.1%的高风险患者转入更低的急性肾损伤风险层级。ORacle为主动、个体化的术中决策支持奠定了基础，但仍有待随机试验验证。"
+                "x": "该试点目前涵盖肌肉骨骼手术、疼痛注射、脊髓刺激器和诊断性心导管检查，且仅在Ochsner上线。Humana将优先考虑已通过Epic支付方平台使用电子事前授权的医疗系统。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ORacle lleva un modelo\nfundacional a la anestesia",
-          "body": "ORacle anticipa la inestabilidad intraoperatoria antes del deterioro y rinde al nivel de los anestesiólogos.",
-          "mini_headline": "ORacle, AI para anestesia",
+          "headline": "Humana y Ochsner prueban AI\npara la autorización previa",
+          "body": "Humana y Ochsner Health prueban una AI que automatiza en gran parte las solicitudes de autorización previa en Epic.",
+          "mini_headline": "Humana y Ochsner prueban AI en autorizaciones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig1_HTML.png",
-                "cap": "Fig. 1: El manejo intraoperatorio es reactivo, crítico en el tiempo y complejo; sin embargo, los datos perioperatorios a gran escala revelan patrones fisiológicos y farmacológicos reproducibles que pueden permitir una atención proactiva y personalizada."
+                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+                "cap": "Sede de la aseguradora de salud Humana en Louisville, Ky."
               },
               {
                 "t": "p",
-                "x": "Desarrollamos ORacle, un modelo fundacional fisiológico entrenado con 29 millones de minutos intraoperatorios procedentes de más de 168,000 procedimientos, que integra datos fisiológicos y de medicación continuos. El modelo reconstruyó con precisión curvas canónicas de fármaco–respuesta, superó a modelos de referencia alternativos en la predicción fisiológica (Pearson r = 0.70–0.83) y se generalizó a datos de validación externa de un hospital independiente (r = 0.72–0.87)."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41551-026-01847-9/MediaObjects/41551_2026_1847_Fig3_HTML.png",
-                "cap": "Fig. 3: ORacle supera a anestesiólogos en ejercicio al predecir la MAP intraoperatoria en un entorno experimental controlado."
+                "x": "Un nuevo piloto de Humana con Ochsner Health usa AI en el historial clínico electrónico y el flujo de autorización previa del sistema con sede en Louisiana para extraer información clínica relevante y compararla con las políticas de cobertura de Humana, lo que automatiza en gran parte el proceso de solicitud. Humana mantiene conversaciones con otros sistemas y apunta a extenderlo a nuevos centros en el primer trimestre del próximo año."
               },
               {
                 "t": "p",
-                "x": "En una comparación directa con anestesiólogos en ejercicio en tareas de predicción idénticas, ORacle logró un menor error al pronosticar la presión arterial media (MAEmodel = 13.3 ± 8.0% frente a MAEclinician = 18.3 ± 11.5%, P < 0.001). Detectó la hipotensión inminente antes de su aparición (AUROC = 0.90)."
+                "x": "En lugar de que el personal reúna a mano la información de su EHR, la AI del sistema Epic de Ochsner compila los datos necesarios para una autorización previa y señala la información faltante antes del envío. Una vez enviada a Humana, la AI de Cohere Health compara la documentación con las políticas de cobertura de Humana, y las solicitudes que cumplen los criterios pueden aprobarse automáticamente."
               },
               {
                 "t": "p",
-                "x": "Los embeddings aprendidos mejoraron la predicción de la lesión renal aguda (AUROC = 0.74) y permitieron simulaciones contrafactuales retrospectivas de vasopresores que desplazaron al 20.1% de los pacientes de alto riesgo a estratos de menor riesgo de lesión renal aguda. ORacle sienta las bases para un apoyo a la decisión intraoperatoria proactivo y específico para cada paciente, a la espera de su validación en ensayos aleatorizados."
+                "x": "Por ahora, el piloto abarca cirugías musculoesqueléticas, inyecciones para el dolor, estimuladores de la médula espinal y cateterismo cardíaco diagnóstico, y solo funciona en Ochsner. Humana dará prioridad a los sistemas que ya usan la autorización previa electrónica a través de la plataforma para pagadores de Epic."
               }
             ]
           }
@@ -1381,195 +1241,164 @@
       }
     },
     {
-      "id": "duke-sage-triage-voice-agent",
+      "id": "ava-vaccination-assistant-rct",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Duke 암연구소,\nAI 음성 분류 확대",
-      "body": "Ellipsis의 Sage 시범 뒤 간호사 직통 전화가 삼분의 이 가까이 줄었다.",
-      "mini_headline": "Duke, AI 분류 에이전트 확대",
+      "headline": "AI 전화 비서가\n고령 환자 접종 이끈다",
+      "body": "독일 RCT에서 AI 상담은 독감 접종을 14.6, 간호사는 11.6포인트 높였다.",
+      "mini_headline": "AI 전화 상담, 접종 의향 높여",
       "tool": "Medicine",
-      "source": "Healthcare Dive",
-      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
+      "source": "Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-026-80800-x",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "60세 이상의 계절 인플루엔자 예방접종률은 아직 부족하다. 60세 이상 일차 진료 환자 약 20%에게서는 경도인지장애(MCI) 증상이 나타난다. 연구진은 독일 일차 진료 기관 다섯 곳에서 무작위 대조 예비 연구를 진행해, 검색 증강 생성을 붙인 음성 기반 LLM인 AI-supported 예방접종 비서(AVA)를 평가했다."
+          },
+          {
+            "t": "p",
+            "x": "중재군은 AVA와 전화로 예방접종 상담을 했고, 대조군은 일차 진료 간호사와 전화 상담을 했다. 참여자 93명은 평균 74.9세였고 41%가 남성이었다."
+          },
+          {
             "t": "img",
-            "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-            "cap": "Durham, N.C.의 Duke Regional Hospital 안에 Duke Cancer Institute 소속 Duke Cancer Center North Durham이 있다."
+            "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+            "cap": "예비 연구의 연구 흐름도."
           },
           {
             "t": "p",
-            "x": "Duke Cancer Institute가 시범 사업에서 좋은 결과를 얻자 노스캐롤라이나주 여덟 곳 모든 지점의 간호사 분류 상담 전화에 대화형 AI 에이전트를 들이기로 했다."
+            "x": "AVA와 대화한 뒤 Complacency(안일함) 점수가 나아졌다(평균 차이 = 0.89; 95% CI [0.24;1.54]). 계절 인플루엔자 접종률은 중재군에서 14.6% 포인트(34.1%에서 48.8%로), 대조군에서 11.6% 포인트(51.2%에서 62.8%로) 높아졌다(이중차분, 3.0% 포인트)."
           },
           {
             "t": "p",
-            "x": "DCI는 간호사에게 걸려 오는 불필요한 전화를 줄이려고 지난가을 헬스테크 기업 Ellipsis Health의 AI 에이전트를 시범 도입했다. 그 결과 분류 간호사에게 곧장 연결되는 전화 비율이 75%에서 26%로 떨어졌다. 분류 담당 인력이 아끼는 시간은 연간 약 7,200시간으로 추산된다."
-          },
-          {
-            "t": "p",
-            "x": "DCI가 치료하는 환자는 연간 약 80,000명이며 간호사 분류 상담 전화는 한 해 약 45,000건이 들어온다. DCI 최고 연구정보책임자 Emily Norboge에 따르면 이 중 약 절반은 면허 간호사가 받을 필요가 없는 전화다."
-          },
-          {
-            "t": "p",
-            "x": "Sage는 첫 응대 창구 역할을 한다. 전화 용건을 묻고 해당 직원이나 자원으로 연결한다. Duke의 AI 거버넌스 심사와 외부 기관 심사를 모두 통과했고 업무 시간에만 돌아간다. DCI는 내년 2월 전 지점 가동을 목표로 도구를 구축하고 있다."
+            "x": "이번 예비 연구로 AVA가 MCI가 있는 60세 이상 일차 진료 환자의 접종 준비도와 접종률을 높일 수 있다는 탐색적 근거가 나왔다. 확증 연구가 필요하고, 후속 확증 시험은 이미 진행 중이다(DRKS00038562)."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Duke Cancer Institute scales\nan AI voice agent for triage",
-          "body": "A three-month pilot of Ellipsis' Sage cut the share of calls routed directly to triage nurses by nearly two-thirds.",
-          "mini_headline": "Duke expands AI triage agent",
+          "headline": "AI phone assistant nudges older\npatients toward vaccination",
+          "body": "In a German primary-care RCT, AI phone counselling raised flu vaccination 14.6 points vs 11.6 for nurses.",
+          "mini_headline": "AI caller lifts vaccine readiness",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Vaccination rates against seasonal influenza in persons above 60 years are insufficient. Around 20% of primary care patients above 60 years of age show symptoms of mild cognitive impairment (MCI). This randomized controlled pilot study, conducted in five German primary care practices, assessed an AI-supported vaccination assistant (AVA), a voice-based LLM with retrieval-augmented generation."
+              },
+              {
+                "t": "p",
+                "x": "The intervention group received telephone-based vaccination counseling via AVA, whereas the control group received telephone-based counseling via primary care nurses. The mean age of the 93 participants was 74.9 years and 41% were male."
+              },
+              {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-                "cap": "Duke Regional Hospital houses Duke Cancer Center North Durham, part of the Duke Cancer Institute, in Durham, N.C."
+                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+                "cap": "Study flowchart of the pilot study."
               },
               {
                 "t": "p",
-                "x": "After positive results from a pilot program, the Duke Cancer Institute plans to roll out a conversational AI agent to the nurse triage line at all eight of its North Carolina locations."
+                "x": "The interaction with AVA improved Complacency (mean difference = 0.89; 95% CI [0.24;1.54]). Seasonal influenza vaccination increased by 14.6% points in the intervention group (34.1% to 48.8%) and 11.6% points in the control group (51.2% to 62.8%; difference-in-differences, 3.0% points)."
               },
               {
                 "t": "p",
-                "x": "DCI started piloting health tech company Ellipsis Health's AI agent last fall to cut down on irrelevant calls reaching nurses. Pilot results show the tool reduced calls sent directly to triage nurses from 75% to 26%. The agent is estimated to save about 7,200 hours of triage staff time annually."
-              },
-              {
-                "t": "p",
-                "x": "The DCI treats about 80,000 patients annually, and its nurse triage line fields roughly 45,000 calls a year. About half the calls don't require a licensed nurse, according to Emily Norboge, chief research informatics officer at the DCI."
-              },
-              {
-                "t": "p",
-                "x": "Sage is the first point of contact: it asks about the nature of the call, then hands it off to the relevant staff member or resource. It passed Duke's AI governance review and a third-party review, and runs only during business hours. DCI is building out the tool to go live across its locations next year, with a target of February."
+                "x": "This pilot study provides exploratory evidence that AVA may improve vaccination readiness and vaccination rates in primary care patients above 60 with MCI. Confirmatory research is needed; the subsequent confirmatory trial is ongoing (DRKS00038562)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Duke 암연구소,\nAI 음성 분류 확대",
-          "body": "Ellipsis의 Sage 시범 뒤 간호사 직통 전화가 삼분의 이 가까이 줄었다.",
-          "mini_headline": "Duke, AI 분류 에이전트 확대",
+          "headline": "AI 전화 비서가\n고령 환자 접종 이끈다",
+          "body": "독일 RCT에서 AI 상담은 독감 접종을 14.6, 간호사는 11.6포인트 높였다.",
+          "mini_headline": "AI 전화 상담, 접종 의향 높여",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "60세 이상의 계절 인플루엔자 예방접종률은 아직 부족하다. 60세 이상 일차 진료 환자 약 20%에게서는 경도인지장애(MCI) 증상이 나타난다. 연구진은 독일 일차 진료 기관 다섯 곳에서 무작위 대조 예비 연구를 진행해, 검색 증강 생성을 붙인 음성 기반 LLM인 AI-supported 예방접종 비서(AVA)를 평가했다."
+              },
+              {
+                "t": "p",
+                "x": "중재군은 AVA와 전화로 예방접종 상담을 했고, 대조군은 일차 진료 간호사와 전화 상담을 했다. 참여자 93명은 평균 74.9세였고 41%가 남성이었다."
+              },
+              {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-                "cap": "Durham, N.C.의 Duke Regional Hospital 안에 Duke Cancer Institute 소속 Duke Cancer Center North Durham이 있다."
+                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+                "cap": "예비 연구의 연구 흐름도."
               },
               {
                 "t": "p",
-                "x": "Duke Cancer Institute가 시범 사업에서 좋은 결과를 얻자 노스캐롤라이나주 여덟 곳 모든 지점의 간호사 분류 상담 전화에 대화형 AI 에이전트를 들이기로 했다."
+                "x": "AVA와 대화한 뒤 Complacency(안일함) 점수가 나아졌다(평균 차이 = 0.89; 95% CI [0.24;1.54]). 계절 인플루엔자 접종률은 중재군에서 14.6% 포인트(34.1%에서 48.8%로), 대조군에서 11.6% 포인트(51.2%에서 62.8%로) 높아졌다(이중차분, 3.0% 포인트)."
               },
               {
                 "t": "p",
-                "x": "DCI는 간호사에게 걸려 오는 불필요한 전화를 줄이려고 지난가을 헬스테크 기업 Ellipsis Health의 AI 에이전트를 시범 도입했다. 그 결과 분류 간호사에게 곧장 연결되는 전화 비율이 75%에서 26%로 떨어졌다. 분류 담당 인력이 아끼는 시간은 연간 약 7,200시간으로 추산된다."
-              },
-              {
-                "t": "p",
-                "x": "DCI가 치료하는 환자는 연간 약 80,000명이며 간호사 분류 상담 전화는 한 해 약 45,000건이 들어온다. DCI 최고 연구정보책임자 Emily Norboge에 따르면 이 중 약 절반은 면허 간호사가 받을 필요가 없는 전화다."
-              },
-              {
-                "t": "p",
-                "x": "Sage는 첫 응대 창구 역할을 한다. 전화 용건을 묻고 해당 직원이나 자원으로 연결한다. Duke의 AI 거버넌스 심사와 외부 기관 심사를 모두 통과했고 업무 시간에만 돌아간다. DCI는 내년 2월 전 지점 가동을 목표로 도구를 구축하고 있다."
+                "x": "이번 예비 연구로 AVA가 MCI가 있는 60세 이상 일차 진료 환자의 접종 준비도와 접종률을 높일 수 있다는 탐색적 근거가 나왔다. 확증 연구가 필요하고, 후속 확증 시험은 이미 진행 중이다(DRKS00038562)."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Duke癌研究所、\nAI音声トリアージ拡大",
-          "body": "EllipsisのSageの三か月試験で、看護師に直接回る電話の割合が三分の二近く減った。",
-          "mini_headline": "Duke、AIトリアージを拡大",
+          "headline": "AI電話アシスタントが\n高齢患者の接種を後押し",
+          "body": "ドイツのRCTで、AI電話相談は接種率を14.6ポイント、看護師は11.6ポイント上げた。",
+          "mini_headline": "AI電話相談が接種意欲を高める",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-                "cap": "Durham, N.C.にあるDuke Regional Hospitalには、Duke Cancer Instituteの一部であるDuke Cancer Center North Durhamが入っている。"
+                "t": "p",
+                "x": "60歳以上の季節性インフルエンザのワクチン接種率は不十分だ。60歳以上のプライマリケア患者の約20%に軽度認知障害（MCI）の症状がみられる。ドイツの五つのプライマリケア診療所で行われたこのランダム化比較パイロット研究は、検索拡張生成を備えた音声ベースのLLMであるAI-supportedワクチン接種アシスタント（AVA）を評価した。"
               },
               {
                 "t": "p",
-                "x": "Duke Cancer Instituteは、試験導入で良好な結果が出たことを受け、ノースカロライナ州にある全八拠点の看護師トリアージ電話窓口に対話型AIエージェントを展開する計画だ。"
+                "x": "介入群はAVAによる電話でのワクチン接種相談を、対照群はプライマリケア看護師による電話相談を受けた。参加者93人の平均年齢は74.9歳で、41%が男性だった。"
               },
-              {
-                "t": "p",
-                "x": "DCIは、看護師に届く不要な電話を減らすため、昨秋ヘルステック企業Ellipsis HealthのAIエージェントの試験運用を始めた。試験の結果、トリアージ看護師に直接回される電話は75%から26%に減った。このエージェントにより、トリアージ担当者の時間を年間約7,200時間節約できると見込まれている。"
-              },
-              {
-                "t": "p",
-                "x": "DCIは年間約80,000人の患者を治療し、看護師トリアージ窓口は年に約45,000件の電話を受ける。DCIの最高研究情報責任者Emily Norbogeによると、電話の約半数は免許を持つ看護師の対応を必要としない。"
-              },
-              {
-                "t": "p",
-                "x": "Sageは最初の窓口として、電話の用件を尋ねたうえで担当職員や適切なリソースに引き継ぐ。DukeのAIガバナンス審査と第三者審査を通過しており、稼働は営業時間内に限られる。DCIは来年2月を目標に、全拠点での本格稼働に向けてツールの整備を進めている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Duke癌症研究所\n扩大AI分诊语音助手",
-          "body": "Ellipsis的Sage试点三个月，直接转给分诊护士的来电占比降了近三分之二。",
-          "mini_headline": "Duke扩大AI分诊助手",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-                "cap": "位于Durham, N.C.的Duke Regional Hospital内设有Duke Cancer Institute旗下的Duke Cancer Center North Durham。"
+                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+                "cap": "パイロット研究のフローチャート。"
               },
               {
                 "t": "p",
-                "x": "在试点项目取得积极成果后，Duke Cancer Institute计划在其北卡罗来纳州全部八个院区的护士分诊热线部署对话式AI代理。"
+                "x": "AVAとの対話によりComplacency（油断）が改善した（平均差 = 0.89; 95% CI [0.24;1.54]）。季節性インフルエンザの接種率は介入群で14.6%ポイント（34.1%から48.8%）、対照群で11.6%ポイント（51.2%から62.8%）上昇した（差の差、3.0%ポイント）。"
               },
               {
                 "t": "p",
-                "x": "DCI去年秋季开始试点健康科技公司Ellipsis Health的AI代理，以减少打到护士那里的无关来电。试点结果显示，该工具将直接转给分诊护士的来电比例从75%降至26%。据估计，该代理每年可为分诊人员节省约7,200小时。"
-              },
-              {
-                "t": "p",
-                "x": "DCI每年治疗约80,000名患者，其护士分诊热线每年接听约45,000通电话。DCI首席研究信息官Emily Norboge表示，约一半来电并不需要持证护士处理。"
-              },
-              {
-                "t": "p",
-                "x": "Sage是第一联系点：它会询问来电事由，再转交给相关工作人员或资源。它已通过Duke的AI治理审查和第三方审查，仅在工作时间运行。DCI正在完善该工具，目标是明年2月在各院区上线。"
+                "x": "本パイロット研究は、AVAがMCIのある60歳以上のプライマリケア患者で接種への準備性と接種率を改善し得るという探索的なエビデンスを示す。検証的研究が必要であり、後続の検証的試験が進行中だ（DRKS00038562）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Duke Cancer Institute amplía\nagente de voz de AI para triaje",
-          "body": "Un piloto de tres meses de Sage, de Ellipsis, redujo casi dos tercios las llamadas directas a enfermeras de triaje.",
-          "mini_headline": "Duke amplía su agente de triaje con AI",
+          "headline": "Un asistente telefónico de AI\nimpulsa a mayores a vacunarse",
+          "body": "En un RCT alemán, la AI telefónica subió la vacunación antigripal 14.6 puntos, frente a 11.6 con enfermeras.",
+          "mini_headline": "Una AI telefónica mejora la disposición a vacunarse",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Las tasas de vacunación contra la gripe estacional en personas mayores de 60 años son insuficientes. Alrededor del 20% de los pacientes de atención primaria mayores de 60 años muestran síntomas de deterioro cognitivo leve (MCI). Este estudio piloto controlado y aleatorizado, realizado en cinco consultas de atención primaria alemanas, evaluó un asistente de vacunación AI-supported (AVA), un LLM basado en voz con generación aumentada por recuperación."
+              },
+              {
+                "t": "p",
+                "x": "El grupo de intervención recibió asesoramiento telefónico sobre vacunación a través de AVA, mientras que el grupo de control recibió asesoramiento telefónico de enfermeras de atención primaria. La edad media de los 93 participantes fue de 74.9 años y el 41% eran hombres."
+              },
+              {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-                "cap": "El Duke Regional Hospital alberga el Duke Cancer Center North Durham, parte del Duke Cancer Institute, en Durham, N.C."
+                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+                "cap": "Diagrama de flujo del estudio piloto."
               },
               {
                 "t": "p",
-                "x": "Tras los resultados positivos de un programa piloto, el Duke Cancer Institute prevé implantar un agente conversacional de AI en la línea de triaje de enfermería de sus ocho centros en Carolina del Norte."
+                "x": "La interacción con AVA mejoró la Complacency (diferencia media = 0.89; 95% CI [0.24;1.54]). La vacunación contra la gripe estacional aumentó 14.6% puntos en el grupo de intervención (del 34.1% al 48.8%) y 11.6% puntos en el grupo de control (del 51.2% al 62.8%; diferencia en diferencias, 3.0% puntos)."
               },
               {
                 "t": "p",
-                "x": "El DCI empezó a probar el agente de AI de la empresa de tecnología sanitaria Ellipsis Health el otoño pasado para reducir las llamadas irrelevantes que llegaban a las enfermeras. Los resultados del piloto muestran que la herramienta redujo las llamadas enviadas directamente a las enfermeras de triaje del 75% al 26%. Se calcula que el agente ahorrará unas 7,200 horas anuales de tiempo del personal de triaje."
-              },
-              {
-                "t": "p",
-                "x": "El DCI atiende a unos 80,000 pacientes al año, y su línea de triaje de enfermería recibe aproximadamente 45,000 llamadas anuales. Cerca de la mitad de las llamadas no requieren una enfermera con licencia, según Emily Norboge, directora de informática de investigación del DCI."
-              },
-              {
-                "t": "p",
-                "x": "Sage es el primer punto de contacto: pregunta por el motivo de la llamada y luego la deriva al miembro del personal o al recurso correspondiente. Superó la revisión de gobernanza de AI de Duke y una revisión externa, y solo funciona en horario laboral. El DCI está desarrollando la herramienta para ponerla en marcha en todos sus centros el próximo año, con febrero como objetivo."
+                "x": "Este estudio piloto aporta evidencia exploratoria de que AVA podría mejorar la disposición a vacunarse y las tasas de vacunación en pacientes de atención primaria mayores de 60 años con MCI. Se necesita investigación confirmatoria; el ensayo confirmatorio posterior está en curso (DRKS00038562)."
               }
             ]
           }
@@ -1577,129 +1406,101 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Duke 암연구소,\nAI 음성 분류 확대",
-          "body": "Ellipsis의 Sage 시범에서 간호사 직통 전화가 삼분의 이 가까이 줄었다.",
-          "mini_headline": "Duke, AI 분류 에이전트 확대",
+          "headline": "AI 전화 비서가\n고령 환자 접종 이끈다",
+          "body": "독일 RCT에서 AI 상담은 독감 접종을 14.6, 간호사는 11.6포인트 높였다.",
+          "mini_headline": "AI 전화 상담, 접종 의향 높여",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "60세 이상의 계절 인플루엔자 예방접종률은 충분하지 않다. 60세 이상 일차 진료 환자의 약 20%는 경도인지장애(MCI) 증상을 보인다. 독일의 일차 진료 기관 다섯 곳에서 진행한 이 무작위 대조 예비 연구는 검색 증강 생성을 갖춘 음성 기반 LLM인 AI-supported 예방접종 비서(AVA)를 평가했다."
+              },
+              {
+                "t": "p",
+                "x": "중재군은 AVA를 통해 전화 예방접종 상담을 받았고, 대조군은 일차 진료 간호사에게 전화 상담을 받았다. 참여자 93명의 평균 나이는 74.9세였고 41%가 남성이었다."
+              },
+              {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-                "cap": "Durham, N.C.의 Duke Regional Hospital에는 Duke Cancer Institute 소속 Duke Cancer Center North Durham이 들어서 있다."
+                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+                "cap": "예비 연구의 연구 흐름도."
               },
               {
                 "t": "p",
-                "x": "Duke Cancer Institute는 시범 사업에서 긍정적인 결과를 얻은 뒤, 노스캐롤라이나주 여덟 곳 모든 지점의 간호사 분류 상담 전화에 대화형 AI 에이전트를 도입할 계획이다."
+                "x": "AVA와의 상호작용은 Complacency(안일함)를 개선했다(평균 차이 = 0.89; 95% CI [0.24;1.54]). 계절 인플루엔자 접종률은 중재군에서 14.6% 포인트(34.1%에서 48.8%로), 대조군에서 11.6% 포인트(51.2%에서 62.8%로) 높아졌다(이중차분, 3.0% 포인트)."
               },
               {
                 "t": "p",
-                "x": "DCI는 간호사에게 닿는 불필요한 전화를 줄이려고 지난가을 헬스테크 기업 Ellipsis Health의 AI 에이전트를 시범 도입했다. 시범 결과 이 도구는 분류 간호사에게 바로 연결되는 전화 비율을 75%에서 26%로 낮췄다. 에이전트는 분류 담당 인력의 시간을 연간 약 7,200시간 아낄 것으로 추산된다."
-              },
-              {
-                "t": "p",
-                "x": "DCI는 연간 약 80,000명의 환자를 치료하며, 간호사 분류 상담 전화는 한 해 약 45,000건을 받는다. DCI의 최고 연구정보책임자 Emily Norboge에 따르면 전화의 약 절반은 면허 간호사가 필요하지 않다."
-              },
-              {
-                "t": "p",
-                "x": "Sage는 첫 응대 창구다. 전화 용건을 물은 뒤 해당 직원이나 자원으로 넘긴다. Duke의 AI 거버넌스 심사와 외부 기관 심사를 통과했으며 업무 시간에만 작동한다. DCI는 내년 2월을 목표로 전 지점에서 가동할 수 있도록 도구를 구축하고 있다."
+                "x": "이 예비 연구는 AVA가 MCI가 있는 60세 이상 일차 진료 환자의 접종 준비도와 접종률을 높일 수 있다는 탐색적 근거를 제시한다. 확증 연구가 필요하며, 후속 확증 시험이 진행 중이다(DRKS00038562)."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Duke癌研究所、\nAI音声トリアージ拡大",
-          "body": "EllipsisのSageの三か月試験で、看護師に直接回る電話の割合が三分の二近く減った。",
-          "mini_headline": "Duke、AIトリアージを拡大",
+          "headline": "AI電話アシスタントが\n高齢患者の接種を後押し",
+          "body": "ドイツのRCTで、AI電話相談は接種率を14.6ポイント、看護師は11.6ポイント上げた。",
+          "mini_headline": "AI電話相談が接種意欲を高める",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-                "cap": "Durham, N.C.にあるDuke Regional Hospitalには、Duke Cancer Instituteの一部であるDuke Cancer Center North Durhamが入っている。"
+                "t": "p",
+                "x": "60歳以上の季節性インフルエンザのワクチン接種率は不十分だ。60歳以上のプライマリケア患者の約20%に軽度認知障害（MCI）の症状がみられる。ドイツの五つのプライマリケア診療所で行われたこのランダム化比較パイロット研究は、検索拡張生成を備えた音声ベースのLLMであるAI-supportedワクチン接種アシスタント（AVA）を評価した。"
               },
               {
                 "t": "p",
-                "x": "Duke Cancer Instituteは、試験導入で良好な結果が出たことを受け、ノースカロライナ州にある全八拠点の看護師トリアージ電話窓口に対話型AIエージェントを展開する計画だ。"
+                "x": "介入群はAVAによる電話でのワクチン接種相談を、対照群はプライマリケア看護師による電話相談を受けた。参加者93人の平均年齢は74.9歳で、41%が男性だった。"
               },
-              {
-                "t": "p",
-                "x": "DCIは、看護師に届く不要な電話を減らすため、昨秋ヘルステック企業Ellipsis HealthのAIエージェントの試験運用を始めた。試験の結果、トリアージ看護師に直接回される電話は75%から26%に減った。このエージェントにより、トリアージ担当者の時間を年間約7,200時間節約できると見込まれている。"
-              },
-              {
-                "t": "p",
-                "x": "DCIは年間約80,000人の患者を治療し、看護師トリアージ窓口は年に約45,000件の電話を受ける。DCIの最高研究情報責任者Emily Norbogeによると、電話の約半数は免許を持つ看護師の対応を必要としない。"
-              },
-              {
-                "t": "p",
-                "x": "Sageは最初の窓口として、電話の用件を尋ねたうえで担当職員や適切なリソースに引き継ぐ。DukeのAIガバナンス審査と第三者審査を通過しており、稼働は営業時間内に限られる。DCIは来年2月を目標に、全拠点での本格稼働に向けてツールの整備を進めている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Duke癌症研究所\n扩大AI分诊语音助手",
-          "body": "Ellipsis的Sage试点三个月，直接转给分诊护士的来电占比降了近三分之二。",
-          "mini_headline": "Duke扩大AI分诊助手",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-                "cap": "位于Durham, N.C.的Duke Regional Hospital内设有Duke Cancer Institute旗下的Duke Cancer Center North Durham。"
+                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+                "cap": "パイロット研究のフローチャート。"
               },
               {
                 "t": "p",
-                "x": "在试点项目取得积极成果后，Duke Cancer Institute计划在其北卡罗来纳州全部八个院区的护士分诊热线部署对话式AI代理。"
+                "x": "AVAとの対話によりComplacency（油断）が改善した（平均差 = 0.89; 95% CI [0.24;1.54]）。季節性インフルエンザの接種率は介入群で14.6%ポイント（34.1%から48.8%）、対照群で11.6%ポイント（51.2%から62.8%）上昇した（差の差、3.0%ポイント）。"
               },
               {
                 "t": "p",
-                "x": "DCI去年秋季开始试点健康科技公司Ellipsis Health的AI代理，以减少打到护士那里的无关来电。试点结果显示，该工具将直接转给分诊护士的来电比例从75%降至26%。据估计，该代理每年可为分诊人员节省约7,200小时。"
-              },
-              {
-                "t": "p",
-                "x": "DCI每年治疗约80,000名患者，其护士分诊热线每年接听约45,000通电话。DCI首席研究信息官Emily Norboge表示，约一半来电并不需要持证护士处理。"
-              },
-              {
-                "t": "p",
-                "x": "Sage是第一联系点：它会询问来电事由，再转交给相关工作人员或资源。它已通过Duke的AI治理审查和第三方审查，仅在工作时间运行。DCI正在完善该工具，目标是明年2月在各院区上线。"
+                "x": "本パイロット研究は、AVAがMCIのある60歳以上のプライマリケア患者で接種への準備性と接種率を改善し得るという探索的なエビデンスを示す。検証的研究が必要であり、後続の検証的試験が進行中だ（DRKS00038562）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Duke Cancer Institute amplía\nagente de voz de AI para triaje",
-          "body": "Un piloto de tres meses de Sage, de Ellipsis, redujo casi dos tercios las llamadas directas a enfermeras de triaje.",
-          "mini_headline": "Duke amplía su agente de triaje con AI",
+          "headline": "Un asistente telefónico de AI\nimpulsa a mayores a vacunarse",
+          "body": "En un RCT alemán, la AI telefónica subió la vacunación antigripal 14.6 puntos, frente a 11.6 con enfermeras.",
+          "mini_headline": "Una AI telefónica mejora la disposición a vacunarse",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Las tasas de vacunación contra la gripe estacional en personas mayores de 60 años son insuficientes. Alrededor del 20% de los pacientes de atención primaria mayores de 60 años muestran síntomas de deterioro cognitivo leve (MCI). Este estudio piloto controlado y aleatorizado, realizado en cinco consultas de atención primaria alemanas, evaluó un asistente de vacunación AI-supported (AVA), un LLM basado en voz con generación aumentada por recuperación."
+              },
+              {
+                "t": "p",
+                "x": "El grupo de intervención recibió asesoramiento telefónico sobre vacunación a través de AVA, mientras que el grupo de control recibió asesoramiento telefónico de enfermeras de atención primaria. La edad media de los 93 participantes fue de 74.9 años y el 41% eran hombres."
+              },
+              {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/SZpJC6mMaHJNgY4auN8DWzrYGWvOI9-d-8nj5FxP8R4/g:nowe:0:323/c:3200:1807/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdWtlX0NhbmNlcl9DZW50ZXJfTm9ydGhfRHVyaGFtLmpwZw==.webp",
-                "cap": "El Duke Regional Hospital alberga el Duke Cancer Center North Durham, parte del Duke Cancer Institute, en Durham, N.C."
+                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+                "cap": "Diagrama de flujo del estudio piloto."
               },
               {
                 "t": "p",
-                "x": "Tras los resultados positivos de un programa piloto, el Duke Cancer Institute prevé implantar un agente conversacional de AI en la línea de triaje de enfermería de sus ocho centros en Carolina del Norte."
+                "x": "La interacción con AVA mejoró la Complacency (diferencia media = 0.89; 95% CI [0.24;1.54]). La vacunación contra la gripe estacional aumentó 14.6% puntos en el grupo de intervención (del 34.1% al 48.8%) y 11.6% puntos en el grupo de control (del 51.2% al 62.8%; diferencia en diferencias, 3.0% puntos)."
               },
               {
                 "t": "p",
-                "x": "El DCI empezó a probar el agente de AI de la empresa de tecnología sanitaria Ellipsis Health el otoño pasado para reducir las llamadas irrelevantes que llegaban a las enfermeras. Los resultados del piloto muestran que la herramienta redujo las llamadas enviadas directamente a las enfermeras de triaje del 75% al 26%. Se calcula que el agente ahorrará unas 7,200 horas anuales de tiempo del personal de triaje."
-              },
-              {
-                "t": "p",
-                "x": "El DCI atiende a unos 80,000 pacientes al año, y su línea de triaje de enfermería recibe aproximadamente 45,000 llamadas anuales. Cerca de la mitad de las llamadas no requieren una enfermera con licencia, según Emily Norboge, directora de informática de investigación del DCI."
-              },
-              {
-                "t": "p",
-                "x": "Sage es el primer punto de contacto: pregunta por el motivo de la llamada y luego la deriva al miembro del personal o al recurso correspondiente. Superó la revisión de gobernanza de AI de Duke y una revisión externa, y solo funciona en horario laboral. El DCI está desarrollando la herramienta para ponerla en marcha en todos sus centros el próximo año, con febrero como objetivo."
+                "x": "Este estudio piloto aporta evidencia exploratoria de que AVA podría mejorar la disposición a vacunarse y las tasas de vacunación en pacientes de atención primaria mayores de 60 años con MCI. Se necesita investigación confirmatoria; el ensayo confirmatorio posterior está en curso (DRKS00038562)."
               }
             ]
           }
         }
+      },
+      "i18n_status": {
+        "zh": "fallback"
       }
     }
   ]

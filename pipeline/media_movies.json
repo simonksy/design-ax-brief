@@ -1,7 +1,31 @@
-{"date":"2026-12-04","section":"movies","media":[
-{"id":"higgsline-2d-inbetween","type":"image","src":"pipeline/media/higgsline-2d-inbetween.jpg"},
-{"id":"adobe-cornell-microedits","type":"image","src":"pipeline/media/adobe-cornell-microedits.jpg"},
-{"id":"gist-spell-3dvfx","type":"image","src":"pipeline/media/gist-spell-3dvfx.jpg"},
-{"id":"imagevault-likeness-audit","type":"image","src":"pipeline/media/imagevault-likeness-audit.jpg"},
-{"id":"ichi-killer-ai-anime","type":"image","src":"pipeline/media/ichi-killer-ai-anime.jpg"}
-]}
+{
+  "date": "2026-12-05",
+  "section": "movies",
+  "media": [
+    {
+      "id": "emmys-2027-genai-doc-rules",
+      "type": "image",
+      "src": "pipeline/media/emmys-2027-genai-doc-rules.jpg"
+    },
+    {
+      "id": "neural4d-n4d3-preview",
+      "type": "image",
+      "src": "pipeline/media/neural4d-n4d3-preview.jpg"
+    },
+    {
+      "id": "wonder-platform-ai-filmmakers",
+      "type": "image",
+      "src": "pipeline/media/wonder-platform-ai-filmmakers.jpg"
+    },
+    {
+      "id": "iconic-digital-actor-tts",
+      "type": "image",
+      "src": "pipeline/media/iconic-digital-actor-tts.jpg"
+    },
+    {
+      "id": "animaj-flipmove-3d-assets",
+      "type": "image",
+      "src": "pipeline/media/animaj-flipmove-3d-assets.jpg"
+    }
+  ]
+}

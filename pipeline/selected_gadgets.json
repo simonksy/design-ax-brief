@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "gadgets",
   "items": [
     {
@@ -7,95 +7,77 @@
       "accent": "#ff5a4d",
       "motif": "headset",
       "category": "gadgets",
-      "title": "Snap’s $2,195 augmented reality glasses are here — who wants some Specs?",
-      "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
-      "source": "The Verge",
-      "published_iso": "2026-12-03T15:21:54+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C10.749345549738%2C100%2C78.501308900524&w=1200",
-      "excerpt": "Snap's $2,195 Specs AR glasses begin shipping in the US; Snap OS runs AI lenses and assistant features on-device.",
-      "rationale": "Follow-up with a new action: Snap's standalone AR glasses with on-device AI lenses and assistant are now shipping in the US at $2,195. The 11-08 card was only a hands-on preview. The brief assigns this story to gadgets only, at most one card."
+      "title": "Qualcomm will announce AI companion chip for Android phones at MWC, bringing huge AI boost",
+      "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/",
+      "source": "Android Authority",
+      "published_iso": "2026-12-04T06:38:44+00:00",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+      "excerpt": "Qualcomm CEO Cristiano Amon has revealed that it will announce an AI coprocessor for phones and tablets at MWC 2027.",
+      "rationale": "Qualcomm's CEO confirmed a dedicated on-device AI coprocessor for phones and tablets, due at MWC 2027. This changes what local AI can run on Android. It is the one card for cluster #2/#9, using Android Authority's first report over GSMArena's version."
     },
     {
       "tool": "Gadgets",
       "accent": "#0070f3",
       "motif": "headset",
       "category": "gadgets",
-      "title": "Plaud One review: AI earbuds (almost) done right",
-      "url": "https://www.engadget.com/2331559/plaud-one-review/",
-      "source": "Engadget",
-      "published_iso": "2026-12-03T14:00:00+00:00",
-      "og_image": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/l-intro-1796073368.jpg",
-      "excerpt": "Plaud One AI earbuds reviewed at general availability.",
-      "rationale": "AI is the product here: Plaud's earbuds record, transcribe and summarise conversations. The 11-30 card explained the category in general; this is a full review of the shipping device. It is the one Plaud card allowed (cluster c15), chosen over the CNET review, and it adds a fifth outlet."
+      "title": "China wants your robot companion to come with an off switch for its feelings",
+      "url": "https://www.digitaltrends.com/computing/china-wants-your-robot-companion-to-come-with-an-off-switch-for-its-feelings/",
+      "source": "Digital Trends",
+      "published_iso": "2026-12-03T23:47:37-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "China wants humanoid robots to remind you they are robots, and to let you switch their feelings off with one click.",
+      "rationale": "New Chinese rules for humanoid and companion robots would require disclosure that the device is a robot and a one-click switch to turn off emotional behaviour. This is a design requirement for any AI companion hardware. The 11-27 Xpeng card was about a different product."
     },
     {
       "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
       "category": "gadgets",
-      "title": "New AI Voice Assistant Understands Casual Smart Blind Commands",
-      "url": "https://www.cnet.com/tech/hunter-douglas-ai-casual-commands-window-blinds/",
-      "source": "CNET",
-      "published_iso": "2026-12-03T11:00:01-05:00",
-      "og_image": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg",
-      "excerpt": "Now, you can use HunterDouglas' AI to speak more casually to your window coverings.",
-      "rationale": "A shipping smart-home feature where AI is the point: Hunter Douglas shades now take loose, natural-language voice requests instead of rigid commands. Nothing in the 30-day digest covers it."
-    },
-    {
-      "tool": "Gadgets",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "category": "gadgets",
-      "title": "A Smart Speaker That Understands Complaints, Not Commands",
-      "url": "https://the-gadgeteer.com/2026/12/03/xiaomi-smart-speaker-2-pro/",
-      "source": "The Gadgeteer",
-      "published_iso": "2026-12-03T07:45:00-06:00",
-      "og_image": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg",
-      "excerpt": "Xiaomi's Smart Speaker 2 Pro is a spherical 30W speaker with a 2.73-inch round display, Super XiaoAi expert mode, and infrared control for older appliances, launching in China this month.",
-      "rationale": "A new product launch: Xiaomi's Smart Speaker 2 Pro, whose Super XiaoAi expert mode acts on vague statements such as 'it's too hot' rather than exact commands. This is the one Xiaomi speaker card allowed (cluster c2); the Gizmochina version was dropped."
+      "title": "Meta is considering a smartphone as part of its Muse hardware plans",
+      "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
+      "source": "GSMArena",
+      "published_iso": "2026-12-04T10:14:02+01:00",
+      "og_image": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg",
+      "excerpt": "Shelved products like smartwatches are being put back on the calendar too. Meta has spent years building a computing platform to cut its reliance on Apple...",
+      "rationale": "New report that Meta is considering a phone-like device, and reviving a smartwatch, to carry its Muse AI agent. This is a different event from the 12-02 Muse Charm sale card. Per the brief, it is the only Muse card, ranked low, with GSMArena's news report preferred over CNET's analysis."
     },
     {
       "tool": "Gadgets",
       "accent": "#2ec5c5",
       "motif": "headset",
       "category": "gadgets",
-      "title": "Xiaomi announces new AI smart glasses slated to debut later this month",
-      "url": "https://www.notebookcheck.net/Xiaomi-announces-new-AI-smart-glasses-slated-to-debut-later-this-month.1466621.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-12-03T13:45:00+01:00",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg",
-      "excerpt": "Alongside the Xiaomi 18, Xiaomi is set to present a number of new products later this month. One of them will be its second-gen high-end smart glasses, with the Xiaomi AI Glasses set to arrive sporting cameras as well as a built-in display on one specific model—if rumors are anything to go by.",
-      "rationale": "Xiaomi has officially announced second-generation AI glasses for later this month, possibly including a model with a built-in display. Nothing in the digest covers it; the 11-16 Xiaomi 18 Pro rear-display card is a different product."
+      "title": "스스로 길 찾는 AI 로봇견…알프스산맥 10km 완주",
+      "url": "https://www.etnews.com/20261203000433",
+      "source": "전자신문",
+      "published_iso": "2026-12-05T06:00:00+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+      "excerpt": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다. 스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다.",
+      "rationale": "ETH Zurich and Apple's ROAM system combines GPT-4 scene reasoning with RL locomotion, and a robot dog using it hiked more than 10 km of Alpine trail on its own. AI is the substance here. It adds a robotics category and a Korean outlet, and no robot-dog story appears in the digest."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping": {
-        "verdict": "follow-up",
-        "nearest": "https://www.techradar.com/pro/i-went-hands-on-with-the-new-snap-specs-and-found-out-why-they-could-soon-be-a-useful-workplace-tool",
-        "new_action": "Snap Specs began shipping in the US at $2,195 (general availability). The 11-08 TechRadar card was a pre-release hands-on."
+      "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/": {
+        "verdict": "new",
+        "nearest": "https://www.sammobile.com/news/geminis-ai-task-automation-will-work-with-dozens-of-apps-on-galaxy-phones/",
+        "new_action": ""
       },
-      "https://www.engadget.com/2331559/plaud-one-review/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
-        "new_action": "Plaud One earbuds reached general availability and got their first full hands-on reviews (12-03). The 11-30 card was a generic explainer on the category, and the 09-05 IFA launch card is outside the 30-day digest."
+      "https://www.digitaltrends.com/computing/china-wants-your-robot-companion-to-come-with-an-off-switch-for-its-feelings/": {
+        "verdict": "new",
+        "nearest": "https://www.digitaltrends.com/cool-tech/xpeng-iron-humanoid-robot-ev-price-home/",
+        "new_action": ""
       },
-      "https://www.cnet.com/tech/hunter-douglas-ai-casual-commands-window-blinds/": {
+      "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php": {
+        "verdict": "new",
+        "nearest": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+        "new_action": ""
+      },
+      "https://www.etnews.com/20261203000433": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
-      },
-      "https://the-gadgeteer.com/2026/12/03/xiaomi-smart-speaker-2-pro/": {
-        "verdict": "new",
-        "nearest": "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down",
-        "new_action": ""
-      },
-      "https://www.notebookcheck.net/Xiaomi-announces-new-AI-smart-glasses-slated-to-debut-later-this-month.1466621.0.html": {
-        "verdict": "new",
-        "nearest": "https://9to5google.com/2026/11/13/the-xiaomi-18-pros-rear-displays-support-google-apps-spotify-and-custom-genai-apps/",
-        "new_action": ""
       }
     },
-    "note": "Pool of 17. No URL repeats against the 30-day digest. Replacement pass: the fact-check removed the Digital Trends UK Parliament smart-glasses ban because the article never mentions AI. Its replacement is #16, the Engadget Plaud One review (cluster c15; the CNET review #17 was dropped as the same story). Other candidates I rejected for the replacement: #2 Engadget Snap Specs review (Snap already has its one card), #3 Gizmochina Xiaomi speaker (cluster c2 already picked), #7 Apple Watch Siri Recap (repeat of the 11-04 macrumors card), #9 Tecno Future Lens (AI is incidental), #10 and #11 Muse (executive remarks and reports only; Muse Charm launched on 12-02), #12-14 Samsung First Look invitation (an event date with no concrete AI), and #15 HomePod mini 2 Siri AI vs classic (a video comparison of a beta; Siri AI has been carded repeatedly). Outlets: The Verge 1, Engadget 1, CNET 1, The Gadgeteer 1, Notebookcheck 1. With Read/Write-only tools I could not grep published_urls.json. The orchestrator should confirm that Plaud One and Hunter Douglas blinds have not run in another section."
+    "note": "Pool of 11; no URL repeats against the 30-day digest. Within-pool same-story drops: #9 GSMArena Qualcomm, the same story as #2 (Android Authority kept); #3 CNET Meta Muse phone, the same story as #8 and analysis only (GSMArena kept as the one Muse card); #5 etnews Samsung First Look, the same story as #11. Also dropped: #11 Samsung Newsroom First Look invitation, already rejected on 12-04 as an event date with no concrete AI, and still nothing new; #1 AirPods Pro 4 rumour roundup (weak, AI incidental); #10 Anker Liberty 5 Pro Max Tomorrowland edition (a colourway of an existing product); #7 Acer Googlebook 14 India launch (not a whitelisted outlet, and the excerpt shows no AI substance). That leaves 4 picks rather than padding to 5. Outlets: Android Authority, Digital Trends, GSMArena, 전자신문 (one each). With Read/Write-only tools I could not grep published_urls.json across sections. The orchestrator should confirm that the ETH/Apple ROAM robot dog and the China humanoid-robot rules have not run in science or politics."
   }
 }

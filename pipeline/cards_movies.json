@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "movies",
   "cards": [
     {
-      "id": "higgsline-2d-inbetween",
+      "id": "emmys-2027-genai-doc-rules",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 중간 프레임,\nHiggsline으로 수정",
-      "body": "AI 중간 프레임을 손으로 고쳐 그리는 Higgsline이 12월 11일 나온다.",
-      "mini_headline": "Higgsline, AI 중간 프레임 수정",
+      "headline": "Emmys, 다큐 출품작에\ngen-AI 규칙 추가",
+      "body": "TV Academy 2027 규칙상 다큐도 생성형 AI를 쓰되 공개해야 한다.",
+      "mini_headline": "Emmys, gen-AI 사용 공개 의무화",
       "tool": "Movies",
-      "source": "Animation World Network",
-      "url": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,149 +19,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
           },
           {
             "t": "p",
-            "x": "Higgsfield의 Higgsline을 쓰면 2D 애니메이터는 AI가 만든 중간 프레임(in-between)을 하나하나 다시 그릴 수 있다. 아티스트가 키 프레임을 그리면 AI 모델이 사이 프레임을 채우고, 어느 프레임이든 손으로 고쳐 그리면 된다."
+            "x": "TV Academy는 2027 Emmys를 앞두고 규칙 몇 가지를 바꾸고 내년 TV 시상식의 투표·후보 발표 일정을 공개했다. 게스트 연기자 부문에서는 “자격이 … 에피소드 수만이 아니라 연기의 비중에 따라 결정된다.”"
           },
           {
             "t": "p",
-            "x": "도구는 사내 애니메이터들이 직접 만들었다. 이들은 이 도구로 스케치북 스타일의 9분짜리 단편 'REC'를 3주 만에, 약 $90,000를 들여 완성했다. Higgsfield는 Stepan Abramov와 Shakhnazar Borboev가 연출한 'REC'와 Higgsline을 쿠알라룸푸르 SIGGRAPH Asia에서 함께 공개했다."
+            "x": "Emmys는 올해 초 규칙에 AI 조항을 넣어 Academy가 “출품작의 AI 사용에 대해 질의할 권리”를 갖도록 했다. 이번에는 다큐멘터리·논픽션 부문의 생성형 AI 사용을 다루는 구체적 문구를 더한다."
           },
           {
             "t": "p",
-            "x": "Higgsline은 'REC'가 YouTube에 올라가는 12월 11일 웹과 데스크톱으로 나오고, iPad 버전은 그 뒤에 나온다."
+            "x": "“다큐멘터리/논픽션 부문에서는 생성형 AI를 허용할 수 있다. 단, 생성형 AI를 사용한 프로그램은 그 사용을 밝혀야 하며 Peer Group Executive Committee의 재량에 따라 추가 심사를 받을 수 있다.” 출품작은 생성형 AI를 어디에 어떻게 썼는지 밝히고 생성한 이미지·소리·초상도 모두 공개해야 한다."
+          },
+          {
+            "t": "p",
+            "x": "새 출품 양식이 묻는 항목은 이렇다. 프로그램에 생성형 AI 요소가 있는지, 새 자료(재연, 목소리, 이미지, 오디오)를 만드는 데 썼는지 아니면 기존 자료를 크게 보강하는 데(화면비 변경, 정지 이미지 애니메이션화) 썼는지, 사용 사실을 공개했는지, 프로그램에서 생성형 AI가 차지하는 총 비율, 사용 위치를 타임코드로 적은 로그다."
+          },
+          {
+            "t": "p",
+            "x": "Emmys는 버라이어티 시리즈의 토크·각본 트랙 구분을 없애고 여러 부문의 출품 한도도 늘렸다. 후보 발표는 7월 14일 수요일이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Higgsfield's Higgsline lets\nanimators redraw AI in-betweens",
-          "body": "Higgsline lets animators redraw every AI in-between and launches on web and desktop on Dec. 11.",
-          "mini_headline": "Higgsline redraws AI in-betweens",
+          "headline": "Emmys add gen-AI rules\nfor documentary entries",
+          "body": "The TV Academy's 2027 rules may accept generative AI in documentary entries, but programs must disclose its use.",
+          "mini_headline": "Emmys require gen-AI disclosure",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Higgsfield's Higgsline lets 2D animators redraw every AI in-between: artists draw the key frames, an AI model generates the in-betweens, and any frame can be redrawn by hand."
+                "x": "The TV Academy has made a handful of rule changes ahead of the 2027 Emmys and announced the voting and nomination dates for next year’s TV awards. In the guest performer category, “eligibility … will be determined by the scope of the performance, rather than just the episode count alone.”"
               },
               {
                 "t": "p",
-                "x": "The company's own animators built the tool and used it to make the 9-minute sketchbook-style short 'REC' in 3 weeks for about $90,000. Higgsfield presented Higgsline and 'REC', directed by Stepan Abramov and Shakhnazar Borboev, at SIGGRAPH Asia in Kuala Lumpur."
+                "x": "After the Emmys earlier this year added a statement to the rules about AI, allowing the Academy to reserve the “right to inquire about the use of AI in submissions,” the Academy is now adding some specific language around the use of generative AI in the documentary and nonfiction categories."
               },
               {
                 "t": "p",
-                "x": "Higgsline launches on web and desktop December 11, the day 'REC' premieres on YouTube; an iPad edition will follow."
+                "x": "“Generative AI may be considered acceptable in documentary/nonfiction categories with the caveat that programs using generative AI must identify its use and may be subject to additional review at the discretion of the Peer Group Executive Committee.” Submissions must disclose and identify where and how generative AI was used, and any images, sounds or likenesses created."
+              },
+              {
+                "t": "p",
+                "x": "New submission-form questions ask whether the program contains generative AI elements, how it was used — to create new materials (re-enactments, voices, images, audio) or substantially enhance existing ones (changing aspect ratios, animating still images) — whether its use was disclosed, the total percentage of generative AI in the program, and a log with timecode identifying where it was used."
+              },
+              {
+                "t": "p",
+                "x": "The Emmys also eliminated the separate talk and scripted tracks for variety series and raised entrant caps in several categories. Nominations will be announced on Wednesday, July 14."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 중간 프레임,\nHiggsline으로 수정",
-          "body": "AI 중간 프레임을 손으로 고쳐 그리는 Higgsline이 12월 11일 나온다.",
-          "mini_headline": "Higgsline, AI 중간 프레임 수정",
+          "headline": "Emmys, 다큐 출품작에\ngen-AI 규칙 추가",
+          "body": "TV Academy 2027 규칙상 다큐도 생성형 AI를 쓰되 공개해야 한다.",
+          "mini_headline": "Emmys, gen-AI 사용 공개 의무화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Higgsfield의 Higgsline을 쓰면 2D 애니메이터는 AI가 만든 중간 프레임(in-between)을 하나하나 다시 그릴 수 있다. 아티스트가 키 프레임을 그리면 AI 모델이 사이 프레임을 채우고, 어느 프레임이든 손으로 고쳐 그리면 된다."
+                "x": "TV Academy는 2027 Emmys를 앞두고 규칙 몇 가지를 바꾸고 내년 TV 시상식의 투표·후보 발표 일정을 공개했다. 게스트 연기자 부문에서는 “자격이 … 에피소드 수만이 아니라 연기의 비중에 따라 결정된다.”"
               },
               {
                 "t": "p",
-                "x": "도구는 사내 애니메이터들이 직접 만들었다. 이들은 이 도구로 스케치북 스타일의 9분짜리 단편 'REC'를 3주 만에, 약 $90,000를 들여 완성했다. Higgsfield는 Stepan Abramov와 Shakhnazar Borboev가 연출한 'REC'와 Higgsline을 쿠알라룸푸르 SIGGRAPH Asia에서 함께 공개했다."
+                "x": "Emmys는 올해 초 규칙에 AI 조항을 넣어 Academy가 “출품작의 AI 사용에 대해 질의할 권리”를 갖도록 했다. 이번에는 다큐멘터리·논픽션 부문의 생성형 AI 사용을 다루는 구체적 문구를 더한다."
               },
               {
                 "t": "p",
-                "x": "Higgsline은 'REC'가 YouTube에 올라가는 12월 11일 웹과 데스크톱으로 나오고, iPad 버전은 그 뒤에 나온다."
+                "x": "“다큐멘터리/논픽션 부문에서는 생성형 AI를 허용할 수 있다. 단, 생성형 AI를 사용한 프로그램은 그 사용을 밝혀야 하며 Peer Group Executive Committee의 재량에 따라 추가 심사를 받을 수 있다.” 출품작은 생성형 AI를 어디에 어떻게 썼는지 밝히고 생성한 이미지·소리·초상도 모두 공개해야 한다."
+              },
+              {
+                "t": "p",
+                "x": "새 출품 양식이 묻는 항목은 이렇다. 프로그램에 생성형 AI 요소가 있는지, 새 자료(재연, 목소리, 이미지, 오디오)를 만드는 데 썼는지 아니면 기존 자료를 크게 보강하는 데(화면비 변경, 정지 이미지 애니메이션화) 썼는지, 사용 사실을 공개했는지, 프로그램에서 생성형 AI가 차지하는 총 비율, 사용 위치를 타임코드로 적은 로그다."
+              },
+              {
+                "t": "p",
+                "x": "Emmys는 버라이어티 시리즈의 토크·각본 트랙 구분을 없애고 여러 부문의 출품 한도도 늘렸다. 후보 발표는 7월 14일 수요일이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Higgsline、\nAI中割りを描き直せる",
-          "body": "HiggslineはAI中割りを全て描き直せ、12月11日にWebとデスクトップで出る。",
-          "mini_headline": "HiggslineでAI中割りを修正",
+          "headline": "Emmys、ドキュメンタリー\n部門にgen-AI規定",
+          "body": "TV Academyの2027年規則ではドキュメンタリーで生成AIを使えるが開示が必要だ。",
+          "mini_headline": "Emmys、gen-AI使用の開示を義務化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "HiggsfieldのHiggslineは、2DアニメーターがAIによる中割り(in-between)をすべて描き直せるツールだ。アーティストがキーフレームを描き、AIモデルが中割りを生成し、どのフレームも手で描き直せる。"
+                "x": "TV Academyは2027年のEmmysを前に複数の規則を改め、来年のTV賞の投票日程とノミネート発表日程を明らかにした。ゲスト出演者部門では「資格は…エピソード数だけでなく、演技の範囲によって決まる」。"
               },
               {
                 "t": "p",
-                "x": "同社のアニメーター自身がこのツールを開発し、それを使って9分のスケッチブック風短編『REC』を3週間、約$90,000で制作した。HiggsfieldはクアラルンプールのSIGGRAPH Asiaで、Stepan AbramovとShakhnazar Borboevが監督した『REC』とHiggslineを発表した。"
+                "x": "Emmysは今年初め、Academyが「応募作品におけるAI使用について問い合わせる権利」を留保できるよう、AIに関する一文を規則に加えていた。今回Academyは、ドキュメンタリーとノンフィクション部門での生成AI使用について具体的な文言を追加する。"
               },
               {
                 "t": "p",
-                "x": "Higgslineは『REC』がYouTubeで公開される12月11日にWebとデスクトップで提供が始まり、iPad版も続く予定だ。"
+                "x": "「生成AIはドキュメンタリー/ノンフィクション部門で容認され得る。ただし生成AIを使用する番組はその使用を明示しなければならず、Peer Group Executive Committeeの裁量で追加審査の対象となる場合がある」。応募作は、生成AIをどこでどのように使ったか、また生成した画像、音声、肖像をすべて開示・明示しなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "新たな応募フォームでは、番組に生成AI要素が含まれるか、その用途が新素材の制作(再現映像、声、画像、音声)か既存素材の大幅な強化(アスペクト比の変更、静止画のアニメーション化)か、使用を開示したか、番組に占める生成AIの総割合、そして使用箇所をタイムコードで示したログを問う。"
+              },
+              {
+                "t": "p",
+                "x": "Emmysはバラエティシリーズのトークと脚本の別トラックも廃止し、複数部門で応募上限を引き上げた。ノミネートは7月14日(水)に発表される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Higgsline让动画师\n重绘AI中间帧",
-          "body": "Higgsline让动画师重绘每个AI中间帧，12月11日上线网页版和桌面版。",
-          "mini_headline": "Higgsline重绘AI中间帧",
+          "headline": "Emmys为纪录片参评\n增设gen-AI规则",
+          "body": "TV Academy 2027年规则可接受纪录片使用生成式AI，但须披露其使用。",
+          "mini_headline": "Emmys要求披露gen-AI使用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Higgsfield推出的Higgsline让2D动画师可以重绘每一个AI生成的中间帧：美术师绘制关键帧，AI模型生成中间帧，任何一帧都可以手工重绘。"
+                "x": "TV Academy在2027年Emmys前作出若干规则调整，并公布了明年这一TV奖项的投票与提名日期。在客串演员类别中，“资格……将根据表演的分量而定，而不仅仅看出场集数。”"
               },
               {
                 "t": "p",
-                "x": "该工具由公司自己的动画师打造，他们用它在3周内以约$90,000制作了9分钟的素描本风格短片《REC》。Higgsfield在吉隆坡举行的SIGGRAPH Asia上发布了Higgsline以及由Stepan Abramov和Shakhnazar Borboev执导的《REC》。"
+                "x": "Emmys今年早些时候在规则中加入了一条有关AI的声明，使Academy保留“询问参评作品中AI使用情况的权利”；如今Academy又针对纪录片和非虚构类别中的生成式AI使用加入了具体条文。"
               },
               {
                 "t": "p",
-                "x": "Higgsline将于12月11日上线网页版和桌面版，当天《REC》也将在YouTube首映；iPad版随后推出。"
+                "x": "“生成式AI在纪录片/非虚构类别中可被视为可以接受，但使用生成式AI的节目必须标明其使用，并可能由Peer Group Executive Committee酌情进行额外审查。”参评作品须披露并标明生成式AI在何处、如何被使用，以及由其生成的任何图像、声音或肖像。"
+              },
+              {
+                "t": "p",
+                "x": "新的报名表问题包括：节目是否含有生成式AI元素；其用途是创造新素材（情景再现、声音、图像、音频），还是大幅增强已有素材（改变画幅比例、让静态图像动起来）；是否已披露使用情况；生成式AI在节目中所占的总比例；以及一份用时间码标明使用位置的记录。"
+              },
+              {
+                "t": "p",
+                "x": "Emmys还取消了综艺系列中谈话类与剧本类的分轨设置，并提高了多个类别的参评数量上限。提名将于7月14日星期三公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Higgsline permite redibujar\nlos intercalados hechos con IA",
-          "body": "Higgsline permite a los animadores redibujar cada intercalado de IA y llega a web y escritorio el 11 de diciembre.",
-          "mini_headline": "Higgsline redibuja intercalados de IA",
+          "headline": "Los Emmys añaden reglas gen-AI\npara documentales",
+          "body": "Las reglas de 2027 de la TV Academy pueden aceptar AI generativa en documentales, aunque su uso debe declararse.",
+          "mini_headline": "Los Emmys exigen declarar la gen-AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Higgsline, de Higgsfield, permite a los animadores 2D redibujar cada intercalado generado por IA: los artistas dibujan los fotogramas clave, un modelo de IA genera los intercalados y cualquier fotograma puede redibujarse a mano."
+                "x": "La TV Academy ha introducido varios cambios en las reglas de cara a los Emmys de 2027 y ha anunciado las fechas de votación y de nominaciones de los premios de TV del próximo año. En la categoría de intérprete invitado, “la elegibilidad … se determinará por el alcance de la interpretación, y no solo por el número de episodios”."
               },
               {
                 "t": "p",
-                "x": "Los propios animadores de la empresa crearon la herramienta y la usaron para realizar en 3 semanas, por unos $90,000, el cortometraje 'REC', de 9 minutos y estilo cuaderno de bocetos. Higgsfield presentó Higgsline y 'REC', dirigido por Stepan Abramov y Shakhnazar Borboev, en SIGGRAPH Asia, en Kuala Lumpur."
+                "x": "Después de que los Emmys añadieran a principios de este año una declaración sobre la AI en sus reglas, que permite a la Academy reservarse el “derecho a indagar sobre el uso de AI en las candidaturas”, la Academy incorpora ahora un lenguaje específico sobre el uso de AI generativa en las categorías de documental y no ficción."
               },
               {
                 "t": "p",
-                "x": "Higgsline llega a web y escritorio el 11 de diciembre, el día en que 'REC' se estrena en YouTube; después llegará una edición para iPad."
+                "x": "“La AI generativa puede considerarse aceptable en las categorías de documental/no ficción, con la salvedad de que los programas que la utilicen deben identificar su uso y pueden ser objeto de una revisión adicional a discreción del Peer Group Executive Committee”. Las candidaturas deben declarar e identificar dónde y cómo se usó la AI generativa, así como cualquier imagen, sonido o semejanza creados."
+              },
+              {
+                "t": "p",
+                "x": "Las nuevas preguntas del formulario de inscripción piden saber si el programa contiene elementos de AI generativa, cómo se usó —para crear materiales nuevos (recreaciones, voces, imágenes, audio) o para mejorar sustancialmente los existentes (cambiar la relación de aspecto, animar imágenes fijas)—, si se declaró su uso, el porcentaje total de AI generativa en el programa y un registro con código de tiempo que identifique dónde se utilizó."
+              },
+              {
+                "t": "p",
+                "x": "Los Emmys también eliminaron las vías separadas de talk y guion para las series de variedades y ampliaron el límite de candidaturas en varias categorías. Las nominaciones se anunciarán el miércoles 14 de julio."
               }
             ]
           }
@@ -169,105 +217,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 중간 프레임,\nHiggsline으로 수정",
-          "body": "Higgsline은 AI 중간 프레임을 다시 그리게 하며 12월 11일 출시된다.",
-          "mini_headline": "Higgsline, AI 중간 프레임 수정",
+          "headline": "Emmys, 다큐 출품작에\ngen-AI 규칙 추가",
+          "body": "TV Academy 2027 규칙상 다큐도 생성형 AI가 가능하나 공개해야 한다.",
+          "mini_headline": "Emmys, gen-AI 사용 공개 의무화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Higgsfield의 Higgsline은 2D 애니메이터가 AI가 만든 중간 프레임(in-between)을 모두 다시 그릴 수 있게 한다. 아티스트가 키 프레임을 그리면 AI 모델이 중간 프레임을 생성하고, 어떤 프레임이든 손으로 다시 그릴 수 있다."
+                "x": "TV Academy는 2027 Emmys를 앞두고 몇 가지 규칙을 바꾸고, 내년 TV 시상식의 투표 및 후보 발표 일정을 공개했다. 게스트 연기자 부문에서는 “자격이 … 에피소드 수만이 아니라 연기의 비중에 따라 결정된다.”"
               },
               {
                 "t": "p",
-                "x": "이 도구는 회사 소속 애니메이터들이 직접 만들었고, 이를 써서 9분 길이의 스케치북 스타일 단편 'REC'를 3주 만에 약 $90,000로 완성했다. Higgsfield는 Stepan Abramov와 Shakhnazar Borboev가 연출한 'REC'와 Higgsline을 쿠알라룸푸르에서 열린 SIGGRAPH Asia에서 공개했다."
+                "x": "Emmys는 올해 초 AI 관련 조항을 규칙에 넣어 Academy가 “출품작의 AI 사용에 대해 질의할 권리”를 갖도록 했다. 이번에는 다큐멘터리·논픽션 부문의 생성형 AI 사용에 관한 구체적 문구를 추가한다."
               },
               {
                 "t": "p",
-                "x": "Higgsline은 'REC'가 YouTube에서 공개되는 12월 11일 웹과 데스크톱으로 출시되며, iPad 버전도 뒤이어 나온다."
+                "x": "“다큐멘터리/논픽션 부문에서는 생성형 AI를 허용할 수 있다. 단, 생성형 AI를 사용한 프로그램은 그 사용을 밝혀야 하며 Peer Group Executive Committee의 재량에 따라 추가 심사를 받을 수 있다.” 출품작은 생성형 AI를 어디에 어떻게 썼는지, 그리고 생성한 이미지·소리·초상을 모두 공개하고 밝혀야 한다."
+              },
+              {
+                "t": "p",
+                "x": "새 출품 양식은 프로그램에 생성형 AI 요소가 있는지, 새 자료(재연, 목소리, 이미지, 오디오)를 만드는 데 썼는지 아니면 기존 자료를 크게 보강하는 데(화면비 변경, 정지 이미지 애니메이션화) 썼는지, 사용 사실을 공개했는지, 프로그램 속 생성형 AI의 총 비율, 그리고 사용 위치를 타임코드로 기록한 로그를 묻는다."
+              },
+              {
+                "t": "p",
+                "x": "Emmys는 버라이어티 시리즈의 토크·각본 트랙 구분도 없앴고 여러 부문의 출품 한도를 늘렸다. 후보는 7월 14일 수요일에 발표된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Higgsline、\nAI中割りを描き直せる",
-          "body": "HiggslineはAI中割りを全て描き直せ、12月11日にWebとデスクトップで出る。",
-          "mini_headline": "HiggslineでAI中割りを修正",
+          "headline": "Emmys、ドキュメンタリー\n部門にgen-AI規定",
+          "body": "TV Academyの2027年規則ではドキュメンタリーで生成AIを使えるが開示が必要だ。",
+          "mini_headline": "Emmys、gen-AI使用の開示を義務化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "HiggsfieldのHiggslineは、2DアニメーターがAIによる中割り(in-between)をすべて描き直せるツールだ。アーティストがキーフレームを描き、AIモデルが中割りを生成し、どのフレームも手で描き直せる。"
+                "x": "TV Academyは2027年のEmmysを前に複数の規則を改め、来年のTV賞の投票日程とノミネート発表日程を明らかにした。ゲスト出演者部門では「資格は…エピソード数だけでなく、演技の範囲によって決まる」。"
               },
               {
                 "t": "p",
-                "x": "同社のアニメーター自身がこのツールを開発し、それを使って9分のスケッチブック風短編『REC』を3週間、約$90,000で制作した。HiggsfieldはクアラルンプールのSIGGRAPH Asiaで、Stepan AbramovとShakhnazar Borboevが監督した『REC』とHiggslineを発表した。"
+                "x": "Emmysは今年初め、Academyが「応募作品におけるAI使用について問い合わせる権利」を留保できるよう、AIに関する一文を規則に加えていた。今回Academyは、ドキュメンタリーとノンフィクション部門での生成AI使用について具体的な文言を追加する。"
               },
               {
                 "t": "p",
-                "x": "Higgslineは『REC』がYouTubeで公開される12月11日にWebとデスクトップで提供が始まり、iPad版も続く予定だ。"
+                "x": "「生成AIはドキュメンタリー/ノンフィクション部門で容認され得る。ただし生成AIを使用する番組はその使用を明示しなければならず、Peer Group Executive Committeeの裁量で追加審査の対象となる場合がある」。応募作は、生成AIをどこでどのように使ったか、また生成した画像、音声、肖像をすべて開示・明示しなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "新たな応募フォームでは、番組に生成AI要素が含まれるか、その用途が新素材の制作(再現映像、声、画像、音声)か既存素材の大幅な強化(アスペクト比の変更、静止画のアニメーション化)か、使用を開示したか、番組に占める生成AIの総割合、そして使用箇所をタイムコードで示したログを問う。"
+              },
+              {
+                "t": "p",
+                "x": "Emmysはバラエティシリーズのトークと脚本の別トラックも廃止し、複数部門で応募上限を引き上げた。ノミネートは7月14日(水)に発表される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Higgsline让动画师\n重绘AI中间帧",
-          "body": "Higgsline让动画师重绘每个AI中间帧，12月11日上线网页版和桌面版。",
-          "mini_headline": "Higgsline重绘AI中间帧",
+          "headline": "Emmys为纪录片参评\n增设gen-AI规则",
+          "body": "TV Academy 2027年规则可接受纪录片使用生成式AI，但须披露其使用。",
+          "mini_headline": "Emmys要求披露gen-AI使用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Higgsfield推出的Higgsline让2D动画师可以重绘每一个AI生成的中间帧：美术师绘制关键帧，AI模型生成中间帧，任何一帧都可以手工重绘。"
+                "x": "TV Academy在2027年Emmys前作出若干规则调整，并公布了明年这一TV奖项的投票与提名日期。在客串演员类别中，“资格……将根据表演的分量而定，而不仅仅看出场集数。”"
               },
               {
                 "t": "p",
-                "x": "该工具由公司自己的动画师打造，他们用它在3周内以约$90,000制作了9分钟的素描本风格短片《REC》。Higgsfield在吉隆坡举行的SIGGRAPH Asia上发布了Higgsline以及由Stepan Abramov和Shakhnazar Borboev执导的《REC》。"
+                "x": "Emmys今年早些时候在规则中加入了一条有关AI的声明，使Academy保留“询问参评作品中AI使用情况的权利”；如今Academy又针对纪录片和非虚构类别中的生成式AI使用加入了具体条文。"
               },
               {
                 "t": "p",
-                "x": "Higgsline将于12月11日上线网页版和桌面版，当天《REC》也将在YouTube首映；iPad版随后推出。"
+                "x": "“生成式AI在纪录片/非虚构类别中可被视为可以接受，但使用生成式AI的节目必须标明其使用，并可能由Peer Group Executive Committee酌情进行额外审查。”参评作品须披露并标明生成式AI在何处、如何被使用，以及由其生成的任何图像、声音或肖像。"
+              },
+              {
+                "t": "p",
+                "x": "新的报名表问题包括：节目是否含有生成式AI元素；其用途是创造新素材（情景再现、声音、图像、音频），还是大幅增强已有素材（改变画幅比例、让静态图像动起来）；是否已披露使用情况；生成式AI在节目中所占的总比例；以及一份用时间码标明使用位置的记录。"
+              },
+              {
+                "t": "p",
+                "x": "Emmys还取消了综艺系列中谈话类与剧本类的分轨设置，并提高了多个类别的参评数量上限。提名将于7月14日星期三公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Higgsline permite redibujar\nlos intercalados hechos con IA",
-          "body": "Higgsline permite a los animadores redibujar cada intercalado de IA y llega a web y escritorio el 11 de diciembre.",
-          "mini_headline": "Higgsline redibuja intercalados de IA",
+          "headline": "Los Emmys añaden reglas gen-AI\npara documentales",
+          "body": "Las reglas de 2027 de la TV Academy pueden aceptar AI generativa en documentales, aunque su uso debe declararse.",
+          "mini_headline": "Los Emmys exigen declarar la gen-AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
               },
               {
                 "t": "p",
-                "x": "Higgsline, de Higgsfield, permite a los animadores 2D redibujar cada intercalado generado por IA: los artistas dibujan los fotogramas clave, un modelo de IA genera los intercalados y cualquier fotograma puede redibujarse a mano."
+                "x": "La TV Academy ha introducido varios cambios en las reglas de cara a los Emmys de 2027 y ha anunciado las fechas de votación y de nominaciones de los premios de TV del próximo año. En la categoría de intérprete invitado, “la elegibilidad … se determinará por el alcance de la interpretación, y no solo por el número de episodios”."
               },
               {
                 "t": "p",
-                "x": "Los propios animadores de la empresa crearon la herramienta y la usaron para realizar en 3 semanas, por unos $90,000, el cortometraje 'REC', de 9 minutos y estilo cuaderno de bocetos. Higgsfield presentó Higgsline y 'REC', dirigido por Stepan Abramov y Shakhnazar Borboev, en SIGGRAPH Asia, en Kuala Lumpur."
+                "x": "Después de que los Emmys añadieran a principios de este año una declaración sobre la AI en sus reglas, que permite a la Academy reservarse el “derecho a indagar sobre el uso de AI en las candidaturas”, la Academy incorpora ahora un lenguaje específico sobre el uso de AI generativa en las categorías de documental y no ficción."
               },
               {
                 "t": "p",
-                "x": "Higgsline llega a web y escritorio el 11 de diciembre, el día en que 'REC' se estrena en YouTube; después llegará una edición para iPad."
+                "x": "“La AI generativa puede considerarse aceptable en las categorías de documental/no ficción, con la salvedad de que los programas que la utilicen deben identificar su uso y pueden ser objeto de una revisión adicional a discreción del Peer Group Executive Committee”. Las candidaturas deben declarar e identificar dónde y cómo se usó la AI generativa, así como cualquier imagen, sonido o semejanza creados."
+              },
+              {
+                "t": "p",
+                "x": "Las nuevas preguntas del formulario de inscripción piden saber si el programa contiene elementos de AI generativa, cómo se usó —para crear materiales nuevos (recreaciones, voces, imágenes, audio) o para mejorar sustancialmente los existentes (cambiar la relación de aspecto, animar imágenes fijas)—, si se declaró su uso, el porcentaje total de AI generativa en el programa y un registro con código de tiempo que identifique dónde se utilizó."
+              },
+              {
+                "t": "p",
+                "x": "Los Emmys también eliminaron las vías separadas de talk y guion para las series de variedades y ampliaron el límite de candidaturas en varias categorías. Las nominaciones se anunciarán el miércoles 14 de julio."
               }
             ]
           }
@@ -275,15 +355,15 @@
       }
     },
     {
-      "id": "adobe-cornell-microedits",
+      "id": "neural4d-n4d3-preview",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Micro-Edits로\n러프컷 호흡 다듬는다",
-      "body": "Micro-Edits를 쓰면 프레임 단위로 편집 호흡을 더 빨리 시험할 수 있다.",
-      "mini_headline": "Micro-Edits, 컷 호흡 조정",
+      "headline": "Neural4D 선공개\n3D 생성기 N4D 3.0",
+      "body": "Neural4D가 3D 문자와 4K³ 조각을 지원할 N4D 3.0을 예고했다.",
+      "mini_headline": "Neural4D, N4D 3.0 선공개",
       "tool": "Movies",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/home-theater/adobe-and-cornell-experimental-ai-tool-handles-tedious-video-cuts-so-that-you-can-focus-on-creativity/",
+      "source": "ProVideo Coalition",
+      "url": "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator/",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
@@ -291,173 +371,179 @@
         "blocks": [
           {
             "t": "p",
-            "x": "거시 편집이 영화 전체의 이야기 구조를 잡는다면, 대개 몇 프레임에 그치는 미세 조정은 호흡과 정서적 울림, 관객의 시선이 머무는 곳을 좌우한다. Cornell University와 Adobe Research 연구진은 편집자가 더 자유롭게 실험하도록 계산 기반 편집 시스템 Micro-Edits를 만들어 ACM Symposium on User Interface Software and Technology(UIST 2026)에서 발표했다."
+            "x": "Neural4D는 12월 4일 image-to-3D 생성기의 다음 버전 N4D 3.0을 미리 공개했다. N4D는 사진, 일러스트, 텍스트 프롬프트로 3D 모델을 만든다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+            "cap": "N4D 3.0 홍보 그래픽. 조각된 돌 표면 위로 보라색 기호가 빛난다."
           },
           {
             "t": "p",
-            "x": "프로젝트는 Cornell 컴퓨터과학 연구자 Nhan (Nathan) Tran이 Hijung Valentina Shin, Abe Davis, Mackenzie Leake와 함께 이끌었다. 연구진은 미세 편집을 시청각 동기화 구간 안에서 이뤄지는 연속 조정으로 모델링했다. 시스템은 러프컷을 출발점 삼아 미세 조정을 두 갈래로 나눈다."
+            "x": "예정된 텍스트 기능은 비문, 새긴 라벨, 돋을새김 글자를 읽을 수 있는 3D 형태로 바꾼다. 표면에 칠하지 않고 모델의 지오메트리 안에 구현하는 방식이다. Neural4D는 쐐기문자와 중국 갑골문을 포함한 현대·고대 문자와 이어 쓰는 아랍어 서예까지 지원하겠다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "리듬 편집은 시간의 호흡을 다룬다. 편집자는 재생하면서 프리롤과 트림·연장 단축키로 타임라인의 컷을 옮겨 쉼을 줄이거나 늘리고 대사 흐름을 다듬는다."
-          },
-          {
-            "t": "video",
-            "yt": "fQ0H7zXTITc"
+            "x": "N4D 3.0은 4K³ 공간 해상도로 모델을 조각하고 4K ~ 8K 텍스처를 입힐 계획이다. 사용자는 먼저 표준 디테일 모델로 형태와 포즈를 확인한 다음 같은 모델을 단계적으로 4K³ 수준까지 다듬는다."
           },
           {
             "t": "p",
-            "x": "뷰 편집은 관객의 시선을 이끈다. 영상과 오디오를 분리해 L컷과 J컷을 지원하는 작업 공간에서 AI와 최적화 기법이 인물별 화면 노출 시간의 균형을 맞추고 지각 단서를 찾는 일을 돕는다. 동작 중 컷(cut-on-action)과 깜빡임 전 컷(cut-before-blink), 인물·감정·숏 유형으로 거르는 리액션 숏 브라우저도 들어 있다."
+            "x": "다중 시점 워크플로는 정면 사진에서 시작해 어느 각도에서 찍은 추가 사진이든 받는다. 이전 모드는 정해진 위치가 필요했다. Neural4D 설명으로는 소프트웨어가 모델을 만들기 전에 매끄러운 360도 뷰부터 조립하기 때문에 뒷면과 측면을 추측하지 않고 실제 사물에 근거해 만든다. N4D 3.0은 곧 Neural4D Studio에 들어간다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Adobe and Cornell's Micro-Edits\ntunes rough-cut pacing",
-          "body": "Micro-Edits models frame-level timing tweaks within audio-visual sync windows so editors can test pacing faster.",
-          "mini_headline": "Micro-Edits tunes cut pacing",
+          "headline": "Neural4D previews its\nN4D 3.0 3D generator",
+          "body": "Neural4D's N4D 3.0 preview plans readable 3D lettering, 4K³ sculpting and model building from photos at any angle.",
+          "mini_headline": "Neural4D previews N4D 3.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "While macro-level edits shape a film's overall story structure, fine-scale adjustments, often spanning just a few frames, govern pacing, emotional resonance, and where viewers look on screen. To give editors more room to experiment, researchers at Cornell University and Adobe Research developed Micro-Edits, a computational editing system presented at the ACM Symposium on User Interface Software and Technology (UIST 2026)."
+                "x": "Neural4D previewed N4D 3.0, the next version of its image-to-3D generator, on December 4. N4D generates 3D models from photos, illustrations or text prompts."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+                "cap": "A promotional graphic for N4D 3.0 shows a glowing purple symbol on a carved stone surface."
               },
               {
                 "t": "p",
-                "x": "Led by Cornell computer science researcher Nhan (Nathan) Tran alongside Hijung Valentina Shin, Abe Davis, and Mackenzie Leake, the project models micro-edits as continuous adjustments within audio-visual synchrony windows. Starting from a rough cut, the system organizes fine-scale refinements into two categories."
+                "x": "The planned text feature will turn inscriptions, engraved labels and raised lettering into readable 3D shapes, building them into the model’s geometry instead of painting them onto the surface. Neural4D says it will support modern and ancient scripts, including cuneiform and Chinese oracle bone script, and connected Arabic calligraphy."
               },
               {
                 "t": "p",
-                "x": "Rhythm edits focus on temporal pacing. Editors can shift cuts along the timeline to shorten or lengthen pauses and shape dialogue flow, using pre-roll and trim or extend hotkeys during playback."
-              },
-              {
-                "t": "video",
-                "yt": "fQ0H7zXTITc"
+                "x": "N4D 3.0 is planned to sculpt models at 4K³ spatial resolution, with 4K to 8K textures. Users will first get a standard-detail model to check shape and pose, then refine that same model step by step up to 4K³."
               },
               {
                 "t": "p",
-                "x": "View edits direct viewer attention. By decoupling video from audio to support L- and J-cuts, the workspace uses AI and optimization to help editors balance character screen time and spot perceptual cues, with cut-on-action, cut-before-blink, and a reaction-shot browser filtered by character, emotion, and shot type."
+                "x": "The multi-view workflow starts with a front photo and accepts additional shots from any angle; earlier modes required fixed positions. Neural4D says the software assembles a smooth 360-degree view before building the model, so the back and sides are based on the real object rather than guessed. N4D 3.0 will roll out in Neural4D Studio soon."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Micro-Edits로\n러프컷 호흡 다듬는다",
-          "body": "Micro-Edits를 쓰면 프레임 단위로 편집 호흡을 더 빨리 시험할 수 있다.",
-          "mini_headline": "Micro-Edits, 컷 호흡 조정",
+          "headline": "Neural4D 선공개\n3D 생성기 N4D 3.0",
+          "body": "Neural4D가 3D 문자와 4K³ 조각을 지원할 N4D 3.0을 예고했다.",
+          "mini_headline": "Neural4D, N4D 3.0 선공개",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "거시 편집이 영화 전체의 이야기 구조를 잡는다면, 대개 몇 프레임에 그치는 미세 조정은 호흡과 정서적 울림, 관객의 시선이 머무는 곳을 좌우한다. Cornell University와 Adobe Research 연구진은 편집자가 더 자유롭게 실험하도록 계산 기반 편집 시스템 Micro-Edits를 만들어 ACM Symposium on User Interface Software and Technology(UIST 2026)에서 발표했다."
+                "x": "Neural4D는 12월 4일 image-to-3D 생성기의 다음 버전 N4D 3.0을 미리 공개했다. N4D는 사진, 일러스트, 텍스트 프롬프트로 3D 모델을 만든다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+                "cap": "N4D 3.0 홍보 그래픽. 조각된 돌 표면 위로 보라색 기호가 빛난다."
               },
               {
                 "t": "p",
-                "x": "프로젝트는 Cornell 컴퓨터과학 연구자 Nhan (Nathan) Tran이 Hijung Valentina Shin, Abe Davis, Mackenzie Leake와 함께 이끌었다. 연구진은 미세 편집을 시청각 동기화 구간 안에서 이뤄지는 연속 조정으로 모델링했다. 시스템은 러프컷을 출발점 삼아 미세 조정을 두 갈래로 나눈다."
+                "x": "예정된 텍스트 기능은 비문, 새긴 라벨, 돋을새김 글자를 읽을 수 있는 3D 형태로 바꾼다. 표면에 칠하지 않고 모델의 지오메트리 안에 구현하는 방식이다. Neural4D는 쐐기문자와 중국 갑골문을 포함한 현대·고대 문자와 이어 쓰는 아랍어 서예까지 지원하겠다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "리듬 편집은 시간의 호흡을 다룬다. 편집자는 재생하면서 프리롤과 트림·연장 단축키로 타임라인의 컷을 옮겨 쉼을 줄이거나 늘리고 대사 흐름을 다듬는다."
-              },
-              {
-                "t": "video",
-                "yt": "fQ0H7zXTITc"
+                "x": "N4D 3.0은 4K³ 공간 해상도로 모델을 조각하고 4K ~ 8K 텍스처를 입힐 계획이다. 사용자는 먼저 표준 디테일 모델로 형태와 포즈를 확인한 다음 같은 모델을 단계적으로 4K³ 수준까지 다듬는다."
               },
               {
                 "t": "p",
-                "x": "뷰 편집은 관객의 시선을 이끈다. 영상과 오디오를 분리해 L컷과 J컷을 지원하는 작업 공간에서 AI와 최적화 기법이 인물별 화면 노출 시간의 균형을 맞추고 지각 단서를 찾는 일을 돕는다. 동작 중 컷(cut-on-action)과 깜빡임 전 컷(cut-before-blink), 인물·감정·숏 유형으로 거르는 리액션 숏 브라우저도 들어 있다."
+                "x": "다중 시점 워크플로는 정면 사진에서 시작해 어느 각도에서 찍은 추가 사진이든 받는다. 이전 모드는 정해진 위치가 필요했다. Neural4D 설명으로는 소프트웨어가 모델을 만들기 전에 매끄러운 360도 뷰부터 조립하기 때문에 뒷면과 측면을 추측하지 않고 실제 사물에 근거해 만든다. N4D 3.0은 곧 Neural4D Studio에 들어간다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Micro-Editsで\nラフカットの間を調整",
-          "body": "Micro-Editsはフレーム単位の微調整をモデル化し、編集のテンポ検証を速める。",
-          "mini_headline": "Micro-Editsでカットのテンポ調整",
+          "headline": "Neural4D、3D生成\nN4D 3.0を先行公開",
+          "body": "Neural4DのN4D 3.0は3D文字、4K³ 造形、全角度の写真から生成を予定する。",
+          "mini_headline": "Neural4D、N4D 3.0を先行公開",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "マクロな編集が映画全体の物語構造を形づくる一方、数フレーム程度のことが多い細かな調整は、テンポや感情的な響き、観客が画面のどこを見るかを左右する。編集者が試行錯誤しやすいよう、Cornell UniversityとAdobe Researchの研究者は計算編集システムMicro-Editsを開発し、ACM Symposium on User Interface Software and Technology(UIST 2026)で発表した。"
+                "x": "Neural4Dは12月4日、image-to-3D生成ツールの次期版N4D 3.0を先行公開した。N4Dは写真、イラスト、テキストプロンプトから3Dモデルを生成する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+                "cap": "N4D 3.0の告知画像。彫刻された石の表面に紫色に光る記号が浮かぶ。"
               },
               {
                 "t": "p",
-                "x": "Cornellのコンピューターサイエンス研究者Nhan (Nathan) Tranが、Hijung Valentina Shin、Abe Davis、Mackenzie Leakeとともに率いたこのプロジェクトは、マイクロ編集を視聴覚同期ウィンドウ内の連続的な調整としてモデル化する。システムはラフカットを出発点に、細かな調整を二つのカテゴリーに整理する。"
+                "x": "予定されているテキスト機能は、碑文や刻印ラベル、浮き彫り文字を読み取れる3D形状に変換し、表面に描くのではなくモデルのジオメトリそのものに組み込む。Neural4Dによると、楔形文字や中国の甲骨文字を含む現代・古代の文字、そしてつながったアラビア書道に対応する。"
               },
               {
                 "t": "p",
-                "x": "リズム編集は時間的なテンポに焦点を当てる。編集者は再生中にプリロールやトリム・延長のホットキーを使ってタイムライン上でカットを動かし、間を短くしたり長くしたりして会話の流れを整えられる。"
-              },
-              {
-                "t": "video",
-                "yt": "fQ0H7zXTITc"
+                "x": "N4D 3.0は4K³ の空間解像度でモデルを造形し、4K から 8K のテクスチャを備える計画だ。ユーザーはまず標準ディテールのモデルで形とポーズを確認し、同じモデルを段階的に4K³ まで仕上げていく。"
               },
               {
                 "t": "p",
-                "x": "ビュー編集は観客の視線を導く。映像と音声を切り離してLカットとJカットに対応するこのワークスペースは、AIと最適化を用いて、編集者がキャラクターの画面登場時間のバランスを取り、知覚的な手がかりを見つけるのを助ける。アクションつなぎ(cut-on-action)、まばたき前のカット(cut-before-blink)、キャラクター・感情・ショットの種類で絞り込めるリアクションショットブラウザも備える。"
+                "x": "マルチビューのワークフローは正面写真から始まり、任意の角度からの追加写真を受け付ける。従来のモードでは固定の位置が必要だった。Neural4Dによれば、ソフトウェアはモデル構築の前に滑らかな360度ビューを組み立てるため、背面や側面は推測ではなく実物に基づく。N4D 3.0は近くNeural4D Studioで提供が始まる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Micro-Edits\n帮剪辑师微调粗剪节奏",
-          "body": "Micro-Edits在音画同步窗口内建模帧级时间微调，让剪辑师更快测试节奏。",
-          "mini_headline": "Micro-Edits微调剪辑节奏",
+          "headline": "Neural4D预览\nN4D 3.0 3D生成器",
+          "body": "Neural4D的N4D 3.0预览计划支持可读3D文字、4K³ 雕刻及任意角度照片建模。",
+          "mini_headline": "Neural4D预览N4D 3.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "宏观剪辑决定影片的整体叙事结构，而往往只涉及几帧的细微调整则左右着节奏、情感共鸣以及观众在画面上的视线落点。为了给剪辑师更多实验空间，Cornell University和Adobe Research的研究人员开发了计算式剪辑系统Micro-Edits，并在ACM Symposium on User Interface Software and Technology（UIST 2026）上发表。"
+                "x": "Neural4D于12月4日预览了其image-to-3D生成器的下一版本N4D 3.0。N4D可根据照片、插画或文本提示生成3D模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+                "cap": "N4D 3.0的宣传图：雕刻石面上一个发出紫光的符号。"
               },
               {
                 "t": "p",
-                "x": "该项目由Cornell计算机科学研究员Nhan (Nathan) Tran与Hijung Valentina Shin、Abe Davis和Mackenzie Leake共同主导，将微剪辑建模为音画同步窗口内的连续调整。系统从粗剪出发，把细微调整归为两类。"
+                "x": "计划中的文字功能会把铭文、刻印标签和凸起字体转为可读的3D形状，并将其直接构建进模型几何结构，而不是绘制在表面上。Neural4D表示将支持现代与古代文字，包括楔形文字和中国甲骨文，以及连写的阿拉伯书法。"
               },
               {
                 "t": "p",
-                "x": "节奏剪辑关注时间上的节奏。剪辑师可在播放时借助预卷以及修剪或延长快捷键，沿时间线移动剪切点，缩短或延长停顿，塑造对白的流动。"
-              },
-              {
-                "t": "video",
-                "yt": "fQ0H7zXTITc"
+                "x": "N4D 3.0计划以4K³ 空间分辨率雕刻模型，并配以4K 至 8K 纹理。用户会先得到一个标准细节模型来检查形状和姿态，再将同一模型逐步细化到4K³。"
               },
               {
                 "t": "p",
-                "x": "视角剪辑引导观众注意力。该工作区将视频与音频分离以支持L剪辑和J剪辑，并利用AI和优化帮助剪辑师平衡角色出镜时长、发现感知线索，还提供动作剪辑（cut-on-action）、眨眼前剪辑（cut-before-blink），以及可按角色、情绪和镜头类型筛选的反应镜头浏览器。"
+                "x": "多视角工作流从一张正面照片开始，可接受任意角度的补充照片；此前的模式需要固定机位。Neural4D表示，软件会在建模前拼合出流畅的360度视图，因此背面和侧面基于真实物体而非猜测。N4D 3.0将很快在Neural4D Studio中推出。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Micro-Edits de Adobe y Cornell\najusta el ritmo del premontaje",
-          "body": "Micro-Edits modela ajustes por fotograma en ventanas de sincronía audiovisual para probar el ritmo con más rapidez.",
-          "mini_headline": "Micro-Edits ajusta el ritmo del corte",
+          "headline": "Neural4D presenta un adelanto\nde su generador 3D N4D 3.0",
+          "body": "El adelanto de N4D 3.0 de Neural4D prevé letras 3D legibles, esculpido a 4K³ y modelado con fotos de cualquier ángulo.",
+          "mini_headline": "Neural4D presenta un adelanto de N4D 3.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Mientras las ediciones a nivel macro dan forma a la estructura narrativa general de una película, los ajustes finos, que a menudo abarcan apenas unos pocos fotogramas, determinan el ritmo, la resonancia emocional y hacia dónde mira el espectador en la pantalla. Para dar a los editores más margen para experimentar, investigadores de Cornell University y Adobe Research desarrollaron Micro-Edits, un sistema de edición computacional presentado en el ACM Symposium on User Interface Software and Technology (UIST 2026)."
+                "x": "Neural4D presentó el 4 de diciembre un adelanto de N4D 3.0, la próxima versión de su generador image-to-3D. N4D genera modelos 3D a partir de fotos, ilustraciones o instrucciones de texto."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+                "cap": "Una imagen promocional de N4D 3.0 muestra un símbolo morado brillante sobre una superficie de piedra tallada."
               },
               {
                 "t": "p",
-                "x": "Dirigido por el investigador en informática de Cornell Nhan (Nathan) Tran junto con Hijung Valentina Shin, Abe Davis y Mackenzie Leake, el proyecto modela las microediciones como ajustes continuos dentro de ventanas de sincronía audiovisual. A partir de un premontaje, el sistema organiza los ajustes finos en dos categorías."
+                "x": "La función de texto prevista convertirá inscripciones, etiquetas grabadas y letras en relieve en formas 3D legibles, integrándolas en la geometría del modelo en lugar de pintarlas sobre la superficie. Neural4D afirma que admitirá escrituras modernas y antiguas, incluidas la cuneiforme y la escritura china de huesos oraculares, así como la caligrafía árabe ligada."
               },
               {
                 "t": "p",
-                "x": "Las ediciones de ritmo se centran en la cadencia temporal. Los editores pueden desplazar los cortes a lo largo de la línea de tiempo para acortar o alargar pausas y dar forma al flujo del diálogo, con atajos de preroll y de recortar o extender durante la reproducción."
-              },
-              {
-                "t": "video",
-                "yt": "fQ0H7zXTITc"
+                "x": "N4D 3.0 esculpirá modelos con una resolución espacial de 4K³, con texturas de 4K a 8K. Los usuarios obtendrán primero un modelo de detalle estándar para revisar la forma y la pose, y después refinarán ese mismo modelo paso a paso hasta 4K³."
               },
               {
                 "t": "p",
-                "x": "Las ediciones de vista dirigen la atención del espectador. Al desacoplar el video del audio para admitir cortes L y J, el espacio de trabajo usa IA y optimización para ayudar a los editores a equilibrar el tiempo en pantalla de los personajes y detectar señales perceptivas, con corte en acción (cut-on-action), corte antes del parpadeo (cut-before-blink) y un navegador de planos de reacción filtrado por personaje, emoción y tipo de plano."
+                "x": "El flujo de trabajo multivista parte de una foto frontal y acepta tomas adicionales desde cualquier ángulo; los modos anteriores exigían posiciones fijas. Neural4D explica que el software compone una vista fluida de 360 grados antes de construir el modelo, de modo que la parte trasera y los laterales se basan en el objeto real y no en suposiciones. N4D 3.0 llegará pronto a Neural4D Studio."
               }
             ]
           }
@@ -465,121 +551,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Micro-Edits로\n러프컷 호흡 다듬는다",
-          "body": "Micro-Edits는 프레임 단위 조정으로 편집 호흡을 더 빨리 시험하게 한다.",
-          "mini_headline": "Micro-Edits, 컷 호흡 조정",
+          "headline": "Neural4D 선공개\n3D 생성기 N4D 3.0",
+          "body": "Neural4D가 3D 문자와 4K³ 조각을 지원할 N4D 3.0을 예고했다.",
+          "mini_headline": "Neural4D, N4D 3.0 선공개",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "거시적 편집이 영화 전체의 이야기 구조를 잡는다면, 대개 몇 프레임에 불과한 미세 조정은 호흡과 정서적 울림, 관객이 화면에서 시선을 두는 곳을 좌우한다. 편집자가 더 자유롭게 실험할 수 있도록 Cornell University와 Adobe Research 연구진은 계산 기반 편집 시스템 Micro-Edits를 개발해 ACM Symposium on User Interface Software and Technology(UIST 2026)에서 발표했다."
+                "x": "Neural4D는 12월 4일 image-to-3D 생성기의 다음 버전인 N4D 3.0을 미리 공개했다. N4D는 사진, 일러스트, 텍스트 프롬프트로 3D 모델을 만든다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+                "cap": "N4D 3.0 홍보 그래픽. 조각된 돌 표면 위로 보라색 기호가 빛난다."
               },
               {
                 "t": "p",
-                "x": "Cornell 컴퓨터과학 연구자 Nhan (Nathan) Tran이 Hijung Valentina Shin, Abe Davis, Mackenzie Leake와 함께 이끈 이 프로젝트는 미세 편집을 시청각 동기화 구간 안의 연속적 조정으로 모델링한다. 시스템은 러프컷에서 출발해 미세 조정을 두 범주로 정리한다."
+                "x": "예정된 텍스트 기능은 비문, 새긴 라벨, 돋을새김 글자를 읽을 수 있는 3D 형태로 바꾸며, 표면에 칠하는 대신 모델의 지오메트리 안에 구현한다. Neural4D는 쐐기문자와 중국 갑골문을 포함한 현대·고대 문자, 그리고 이어 쓰는 아랍어 서예를 지원할 것이라고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "리듬 편집은 시간적 호흡에 초점을 둔다. 편집자는 재생 중 프리롤과 트림·연장 단축키로 타임라인 위의 컷을 옮겨 쉼을 줄이거나 늘리고 대사 흐름을 다듬을 수 있다."
-              },
-              {
-                "t": "video",
-                "yt": "fQ0H7zXTITc"
+                "x": "N4D 3.0은 4K³ 공간 해상도로 모델을 조각하고 4K ~ 8K 텍스처를 입힐 계획이다. 사용자는 먼저 표준 디테일 모델로 형태와 포즈를 확인한 뒤, 같은 모델을 단계적으로 4K³ 수준까지 다듬는다."
               },
               {
                 "t": "p",
-                "x": "뷰 편집은 관객의 시선을 이끈다. 영상과 오디오를 분리해 L컷과 J컷을 지원하는 이 작업 공간은 AI와 최적화를 활용해 편집자가 인물별 화면 노출 시간의 균형을 맞추고 지각적 단서를 찾도록 돕는다. 동작 중 컷(cut-on-action), 깜빡임 전 컷(cut-before-blink), 인물·감정·숏 유형별로 거르는 리액션 숏 브라우저도 갖췄다."
+                "x": "다중 시점 워크플로는 정면 사진에서 시작해 어떤 각도의 추가 사진도 받는다. 이전 모드는 정해진 위치가 필요했다. Neural4D는 소프트웨어가 모델을 만들기 전에 매끄러운 360도 뷰를 조립하므로 뒷면과 측면을 추측이 아니라 실제 사물에 근거해 만든다고 설명했다. N4D 3.0은 곧 Neural4D Studio에 적용된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Micro-Editsで\nラフカットの間を調整",
-          "body": "Micro-Editsはフレーム単位の微調整をモデル化し、編集のテンポ検証を速める。",
-          "mini_headline": "Micro-Editsでカットのテンポ調整",
+          "headline": "Neural4D、3D生成\nN4D 3.0を先行公開",
+          "body": "Neural4DのN4D 3.0は3D文字、4K³ 造形、全角度の写真から生成を予定する。",
+          "mini_headline": "Neural4D、N4D 3.0を先行公開",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "マクロな編集が映画全体の物語構造を形づくる一方、数フレーム程度のことが多い細かな調整は、テンポや感情的な響き、観客が画面のどこを見るかを左右する。編集者が試行錯誤しやすいよう、Cornell UniversityとAdobe Researchの研究者は計算編集システムMicro-Editsを開発し、ACM Symposium on User Interface Software and Technology(UIST 2026)で発表した。"
+                "x": "Neural4Dは12月4日、image-to-3D生成ツールの次期版N4D 3.0を先行公開した。N4Dは写真、イラスト、テキストプロンプトから3Dモデルを生成する。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+                "cap": "N4D 3.0の告知画像。彫刻された石の表面に紫色に光る記号が浮かぶ。"
               },
               {
                 "t": "p",
-                "x": "Cornellのコンピューターサイエンス研究者Nhan (Nathan) Tranが、Hijung Valentina Shin、Abe Davis、Mackenzie Leakeとともに率いたこのプロジェクトは、マイクロ編集を視聴覚同期ウィンドウ内の連続的な調整としてモデル化する。システムはラフカットを出発点に、細かな調整を二つのカテゴリーに整理する。"
+                "x": "予定されているテキスト機能は、碑文や刻印ラベル、浮き彫り文字を読み取れる3D形状に変換し、表面に描くのではなくモデルのジオメトリそのものに組み込む。Neural4Dによると、楔形文字や中国の甲骨文字を含む現代・古代の文字、そしてつながったアラビア書道に対応する。"
               },
               {
                 "t": "p",
-                "x": "リズム編集は時間的なテンポに焦点を当てる。編集者は再生中にプリロールやトリム・延長のホットキーを使ってタイムライン上でカットを動かし、間を短くしたり長くしたりして会話の流れを整えられる。"
-              },
-              {
-                "t": "video",
-                "yt": "fQ0H7zXTITc"
+                "x": "N4D 3.0は4K³ の空間解像度でモデルを造形し、4K から 8K のテクスチャを備える計画だ。ユーザーはまず標準ディテールのモデルで形とポーズを確認し、同じモデルを段階的に4K³ まで仕上げていく。"
               },
               {
                 "t": "p",
-                "x": "ビュー編集は観客の視線を導く。映像と音声を切り離してLカットとJカットに対応するこのワークスペースは、AIと最適化を用いて、編集者がキャラクターの画面登場時間のバランスを取り、知覚的な手がかりを見つけるのを助ける。アクションつなぎ(cut-on-action)、まばたき前のカット(cut-before-blink)、キャラクター・感情・ショットの種類で絞り込めるリアクションショットブラウザも備える。"
+                "x": "マルチビューのワークフローは正面写真から始まり、任意の角度からの追加写真を受け付ける。従来のモードでは固定の位置が必要だった。Neural4Dによれば、ソフトウェアはモデル構築の前に滑らかな360度ビューを組み立てるため、背面や側面は推測ではなく実物に基づく。N4D 3.0は近くNeural4D Studioで提供が始まる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Micro-Edits\n帮剪辑师微调粗剪节奏",
-          "body": "Micro-Edits在音画同步窗口内建模帧级时间微调，让剪辑师更快测试节奏。",
-          "mini_headline": "Micro-Edits微调剪辑节奏",
+          "headline": "Neural4D预览\nN4D 3.0 3D生成器",
+          "body": "Neural4D的N4D 3.0预览计划支持可读3D文字、4K³ 雕刻及任意角度照片建模。",
+          "mini_headline": "Neural4D预览N4D 3.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "宏观剪辑决定影片的整体叙事结构，而往往只涉及几帧的细微调整则左右着节奏、情感共鸣以及观众在画面上的视线落点。为了给剪辑师更多实验空间，Cornell University和Adobe Research的研究人员开发了计算式剪辑系统Micro-Edits，并在ACM Symposium on User Interface Software and Technology（UIST 2026）上发表。"
+                "x": "Neural4D于12月4日预览了其image-to-3D生成器的下一版本N4D 3.0。N4D可根据照片、插画或文本提示生成3D模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+                "cap": "N4D 3.0的宣传图：雕刻石面上一个发出紫光的符号。"
               },
               {
                 "t": "p",
-                "x": "该项目由Cornell计算机科学研究员Nhan (Nathan) Tran与Hijung Valentina Shin、Abe Davis和Mackenzie Leake共同主导，将微剪辑建模为音画同步窗口内的连续调整。系统从粗剪出发，把细微调整归为两类。"
+                "x": "计划中的文字功能会把铭文、刻印标签和凸起字体转为可读的3D形状，并将其直接构建进模型几何结构，而不是绘制在表面上。Neural4D表示将支持现代与古代文字，包括楔形文字和中国甲骨文，以及连写的阿拉伯书法。"
               },
               {
                 "t": "p",
-                "x": "节奏剪辑关注时间上的节奏。剪辑师可在播放时借助预卷以及修剪或延长快捷键，沿时间线移动剪切点，缩短或延长停顿，塑造对白的流动。"
-              },
-              {
-                "t": "video",
-                "yt": "fQ0H7zXTITc"
+                "x": "N4D 3.0计划以4K³ 空间分辨率雕刻模型，并配以4K 至 8K 纹理。用户会先得到一个标准细节模型来检查形状和姿态，再将同一模型逐步细化到4K³。"
               },
               {
                 "t": "p",
-                "x": "视角剪辑引导观众注意力。该工作区将视频与音频分离以支持L剪辑和J剪辑，并利用AI和优化帮助剪辑师平衡角色出镜时长、发现感知线索，还提供动作剪辑（cut-on-action）、眨眼前剪辑（cut-before-blink），以及可按角色、情绪和镜头类型筛选的反应镜头浏览器。"
+                "x": "多视角工作流从一张正面照片开始，可接受任意角度的补充照片；此前的模式需要固定机位。Neural4D表示，软件会在建模前拼合出流畅的360度视图，因此背面和侧面基于真实物体而非猜测。N4D 3.0将很快在Neural4D Studio中推出。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Micro-Edits de Adobe y Cornell\najusta el ritmo del premontaje",
-          "body": "Micro-Edits modela ajustes por fotograma en ventanas de sincronía audiovisual para probar el ritmo con más rapidez.",
-          "mini_headline": "Micro-Edits ajusta el ritmo del corte",
+          "headline": "Neural4D presenta un adelanto\nde su generador 3D N4D 3.0",
+          "body": "El adelanto de N4D 3.0 de Neural4D prevé letras 3D legibles, esculpido a 4K³ y modelado con fotos de cualquier ángulo.",
+          "mini_headline": "Neural4D presenta un adelanto de N4D 3.0",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Mientras las ediciones a nivel macro dan forma a la estructura narrativa general de una película, los ajustes finos, que a menudo abarcan apenas unos pocos fotogramas, determinan el ritmo, la resonancia emocional y hacia dónde mira el espectador en la pantalla. Para dar a los editores más margen para experimentar, investigadores de Cornell University y Adobe Research desarrollaron Micro-Edits, un sistema de edición computacional presentado en el ACM Symposium on User Interface Software and Technology (UIST 2026)."
+                "x": "Neural4D presentó el 4 de diciembre un adelanto de N4D 3.0, la próxima versión de su generador image-to-3D. N4D genera modelos 3D a partir de fotos, ilustraciones o instrucciones de texto."
+              },
+              {
+                "t": "img",
+                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+                "cap": "Una imagen promocional de N4D 3.0 muestra un símbolo morado brillante sobre una superficie de piedra tallada."
               },
               {
                 "t": "p",
-                "x": "Dirigido por el investigador en informática de Cornell Nhan (Nathan) Tran junto con Hijung Valentina Shin, Abe Davis y Mackenzie Leake, el proyecto modela las microediciones como ajustes continuos dentro de ventanas de sincronía audiovisual. A partir de un premontaje, el sistema organiza los ajustes finos en dos categorías."
+                "x": "La función de texto prevista convertirá inscripciones, etiquetas grabadas y letras en relieve en formas 3D legibles, integrándolas en la geometría del modelo en lugar de pintarlas sobre la superficie. Neural4D afirma que admitirá escrituras modernas y antiguas, incluidas la cuneiforme y la escritura china de huesos oraculares, así como la caligrafía árabe ligada."
               },
               {
                 "t": "p",
-                "x": "Las ediciones de ritmo se centran en la cadencia temporal. Los editores pueden desplazar los cortes a lo largo de la línea de tiempo para acortar o alargar pausas y dar forma al flujo del diálogo, con atajos de preroll y de recortar o extender durante la reproducción."
-              },
-              {
-                "t": "video",
-                "yt": "fQ0H7zXTITc"
+                "x": "N4D 3.0 esculpirá modelos con una resolución espacial de 4K³, con texturas de 4K a 8K. Los usuarios obtendrán primero un modelo de detalle estándar para revisar la forma y la pose, y después refinarán ese mismo modelo paso a paso hasta 4K³."
               },
               {
                 "t": "p",
-                "x": "Las ediciones de vista dirigen la atención del espectador. Al desacoplar el video del audio para admitir cortes L y J, el espacio de trabajo usa IA y optimización para ayudar a los editores a equilibrar el tiempo en pantalla de los personajes y detectar señales perceptivas, con corte en acción (cut-on-action), corte antes del parpadeo (cut-before-blink) y un navegador de planos de reacción filtrado por personaje, emoción y tipo de plano."
+                "x": "El flujo de trabajo multivista parte de una foto frontal y acepta tomas adicionales desde cualquier ángulo; los modos anteriores exigían posiciones fijas. Neural4D explica que el software compone una vista fluida de 360 grados antes de construir el modelo, de modo que la parte trasera y los laterales se basan en el objeto real y no en suposiciones. N4D 3.0 llegará pronto a Neural4D Studio."
               }
             ]
           }
@@ -587,15 +677,15 @@
       }
     },
     {
-      "id": "gist-spell-3dvfx",
+      "id": "wonder-platform-ai-filmmakers",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "SpeLL, 텍스트를\n편집 가능한 3D 효과로",
-      "body": "디자이너 20명은 SpeLL이 만든 편집 가능한 3D VFX를 더 높이 쳤다.",
-      "mini_headline": "SpeLL, 편집 가능한 3D VFX 생성",
+      "headline": "Wonder Studios\nAI 영화인 플랫폼 개설",
+      "body": "Wonder Platform은 AI 영화인에게 무료 프로필·쇼케이스·후원을 준다.",
+      "mini_headline": "AI 영화인을 위한 Wonder Platform",
       "tool": "Movies",
-      "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-12-ai-framework-3d-visual-effects.html",
+      "source": "Broadcast",
+      "url": "https://www.broadcastnow.co.uk/production-and-post/wonder-studios-creates-substack-for-ai-filmmakers/5223056.article",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -603,179 +693,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-            "cap": "SpeLL은 대규모 언어 모델로 텍스트 프롬프트를 편집 가능한 3D 시각 효과로 바꾼다. 디자이너는 창작 통제권을 쥔 채 AI가 만든 초안을 다듬는다. 출처: 저자"
+            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+            "cap": "Wonder Platform"
           },
           {
             "t": "p",
-            "x": "한국 광주과학기술원(GIST) SeungJun Kim 교수와 Ph.D. 과정생 Jeongseok Oh가 이끈 연구팀이 3D 시각 효과 제작을 돕는 AI 기반(AI-based) 프레임워크 \"SpeLL\"을 개발했다. 대규모 언어 모델(LLMs)로 짧은 텍스트 설명을 편집 가능한 3D 시각 효과 초안으로 바꾸는 시스템이다."
+            "x": "Wonder Studios가 Wonder Platform을 만들었다. 회사는 이곳이 AI 영화인의 Substack 같은 공간이 되길 기대한다. AI를 쓰는 크리에이티브 디렉터, 프로듀서, 영화인은 무료 프로필을 만들어 작품을 선보일 수 있다. 구독·유료 콘텐츠·스토어프런트는 가까운 시일 안에 도입할 계획이다."
           },
           {
             "t": "p",
-            "x": "\"SpeLL은 VFX 아티스트를 대체하려는 것이 아니라, 창작 아이디어를 편집 가능한 시각 효과로 바꾸도록 도와 그들을 지원하도록 설계됐다\"고 Kim은 설명했다."
+            "x": "프로젝트는 Vimeo Staff Picks의 정신을 이은 월간 ‘반(反)알고리즘’ 쇼케이스 Wonder Selections에 뽑힐 수 있으며 팬은 여기서 창작자를 직접 후원한다. Wonder Selections는 계정 없이 무료로 볼 수 있다."
           },
           {
             "t": "p",
-            "x": "SpeLL은 \"초록색 마법 오라\" 같은 프롬프트를 해석해 시각 참조를 만들고, 구성 요소 설명·공간 배치·타이밍 단서를 뽑아낸다. 이어 전문가가 만든 VFX 에셋 라이브러리에서 요소를 골라 공간과 시간 위에 배치한다. 디자이너는 요소마다 위치, 크기, 색상, 질감, 지속 시간을 조정한다."
+            "x": "Wonder Platform은 일 년간 베타를 거쳐 이제 일반에 공개됐다. 베타 기간에 120개 이상 국가에서 4,000명 넘게 합류했고 그중 삼분의 이가 전통 영화 제작 출신이다. 회원은 교육·콘텐츠 책임자 Marcus Grip이 진행하는 주간 라이브 세션을 들을 수 있다. CapCut, Artlist, invideo 등 툴 파트너는 수백만 무료 크레딧을 내놨다."
           },
           {
             "t": "p",
-            "x": "VFX 전문 디자이너 20명이 참여한 연구에서 SpeLL은 디자이너의 의도에 더 잘 맞았고, 공간·시간 배치 품질과 편집성에서도 더 높은 평가를 받았다. 작업은 수작업 워크플로보다 평균 약 네 배 빨리 끝났다. 이 연구는 UIST에서 Best Paper Award를 받았다."
+            "x": "공동창업자 겸 CEO Xavier Collins는 “Substack은 독립 작가에게 자기 브랜드와 독자를 키울 기반을 줘 저널리즘에 혁명을 일으켰고, 우리는 같은 혁명을 영화 제작에 가져오고 있다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "SpeLL turns text prompts\ninto editable 3D effects",
-          "body": "GIST's SpeLL builds editable 3D VFX from professional assets, and 20 VFX designers rated it higher on editability.",
-          "mini_headline": "SpeLL writes editable 3D VFX",
+          "headline": "Wonder Studios opens a home\nfor AI filmmakers",
+          "body": "Wonder Platform gives AI filmmakers free profiles, a monthly curated showcase and tipping, with subscriptions planned.",
+          "mini_headline": "Wonder Platform for AI filmmakers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-                "cap": "SpeLL uses large language models to transform text prompts into editable 3D visual effects, allowing designers to refine AI-generated drafts while retaining creative control. Credit: The authors"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+                "cap": "Wonder Platform"
               },
               {
                 "t": "p",
-                "x": "A research team led by Professor SeungJun Kim along with Ph.D. candidate Jeongseok Oh from Gwangju Institute of Science and Technology (GIST) in South Korea developed an AI-based framework called \"SpeLL\" to support the creation of 3D visual effects. The system uses large language models (LLMs) to transform simple text descriptions into editable 3D visual effects drafts."
+                "x": "Wonder Studios has created Wonder Platform, which it hopes will become a Substack equivalent for AI filmmakers. Creative directors, producers and filmmakers using AI can create free profiles and showcase their work; subscriptions, paid content and storefronts are planned for the near future."
               },
               {
                 "t": "p",
-                "x": "\"SpeLL is designed to support VFX artists, not replace them, by helping turn creative ideas into editable visual effects,\" explains Kim."
+                "x": "Projects can be selected for Wonder Selections, a monthly “anti-algorithm” showcase in the spirit of Vimeo Staff Picks, where fans can tip creators directly. Wonder Selections are free to watch without an account."
               },
               {
                 "t": "p",
-                "x": "SpeLL interprets a prompt such as a \"green magic aura\", generates a visual reference, extracts component descriptions, spatial arrangements and timing cues, then selects elements from a library of professionally created VFX assets and arranges them in space and time. Designers can adjust each element's position, size, color, texture and duration."
+                "x": "Wonder Platform has been in beta for a year and is now publicly available. More than 4,000 people from over 120 countries joined during the beta, two thirds from traditional filmmaking backgrounds. Members get weekly live sessions with education and content lead Marcus Grip, and tool partners including CapCut, Artlist and invideo have provided millions of free credits."
               },
               {
                 "t": "p",
-                "x": "In a study involving 20 professional VFX designers, SpeLL achieved better alignment with designers' intentions and higher ratings for spatial and temporal layout quality and editability; designers completed the task about four times faster on average than with manual workflows. The study received the Best Paper Award at UIST."
+                "x": "Co-founder and CEO Xavier Collins said: “Substack revolutionised journalism by giving independent writers the rails to build their own brands and audiences, and we’re bringing that same revolution to filmmaking.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "SpeLL, 텍스트를\n편집 가능한 3D 효과로",
-          "body": "디자이너 20명은 SpeLL이 만든 편집 가능한 3D VFX를 더 높이 쳤다.",
-          "mini_headline": "SpeLL, 편집 가능한 3D VFX 생성",
+          "headline": "Wonder Studios\nAI 영화인 플랫폼 개설",
+          "body": "Wonder Platform은 AI 영화인에게 무료 프로필·쇼케이스·후원을 준다.",
+          "mini_headline": "AI 영화인을 위한 Wonder Platform",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-                "cap": "SpeLL은 대규모 언어 모델로 텍스트 프롬프트를 편집 가능한 3D 시각 효과로 바꾼다. 디자이너는 창작 통제권을 쥔 채 AI가 만든 초안을 다듬는다. 출처: 저자"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+                "cap": "Wonder Platform"
               },
               {
                 "t": "p",
-                "x": "한국 광주과학기술원(GIST) SeungJun Kim 교수와 Ph.D. 과정생 Jeongseok Oh가 이끈 연구팀이 3D 시각 효과 제작을 돕는 AI 기반(AI-based) 프레임워크 \"SpeLL\"을 개발했다. 대규모 언어 모델(LLMs)로 짧은 텍스트 설명을 편집 가능한 3D 시각 효과 초안으로 바꾸는 시스템이다."
+                "x": "Wonder Studios가 Wonder Platform을 만들었다. 회사는 이곳이 AI 영화인의 Substack 같은 공간이 되길 기대한다. AI를 쓰는 크리에이티브 디렉터, 프로듀서, 영화인은 무료 프로필을 만들어 작품을 선보일 수 있다. 구독·유료 콘텐츠·스토어프런트는 가까운 시일 안에 도입할 계획이다."
               },
               {
                 "t": "p",
-                "x": "\"SpeLL은 VFX 아티스트를 대체하려는 것이 아니라, 창작 아이디어를 편집 가능한 시각 효과로 바꾸도록 도와 그들을 지원하도록 설계됐다\"고 Kim은 설명했다."
+                "x": "프로젝트는 Vimeo Staff Picks의 정신을 이은 월간 ‘반(反)알고리즘’ 쇼케이스 Wonder Selections에 뽑힐 수 있으며 팬은 여기서 창작자를 직접 후원한다. Wonder Selections는 계정 없이 무료로 볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "SpeLL은 \"초록색 마법 오라\" 같은 프롬프트를 해석해 시각 참조를 만들고, 구성 요소 설명·공간 배치·타이밍 단서를 뽑아낸다. 이어 전문가가 만든 VFX 에셋 라이브러리에서 요소를 골라 공간과 시간 위에 배치한다. 디자이너는 요소마다 위치, 크기, 색상, 질감, 지속 시간을 조정한다."
+                "x": "Wonder Platform은 일 년간 베타를 거쳐 이제 일반에 공개됐다. 베타 기간에 120개 이상 국가에서 4,000명 넘게 합류했고 그중 삼분의 이가 전통 영화 제작 출신이다. 회원은 교육·콘텐츠 책임자 Marcus Grip이 진행하는 주간 라이브 세션을 들을 수 있다. CapCut, Artlist, invideo 등 툴 파트너는 수백만 무료 크레딧을 내놨다."
               },
               {
                 "t": "p",
-                "x": "VFX 전문 디자이너 20명이 참여한 연구에서 SpeLL은 디자이너의 의도에 더 잘 맞았고, 공간·시간 배치 품질과 편집성에서도 더 높은 평가를 받았다. 작업은 수작업 워크플로보다 평균 약 네 배 빨리 끝났다. 이 연구는 UIST에서 Best Paper Award를 받았다."
+                "x": "공동창업자 겸 CEO Xavier Collins는 “Substack은 독립 작가에게 자기 브랜드와 독자를 키울 기반을 줘 저널리즘에 혁명을 일으켰고, 우리는 같은 혁명을 영화 제작에 가져오고 있다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SpeLL、テキストを\n編集可能な3D効果に",
-          "body": "SpeLLは編集可能な3D VFXを作り、VFXデザイナー20人がより高く評価した。",
-          "mini_headline": "SpeLLが編集可能な3D VFXを生成",
+          "headline": "Wonder Studios\nAI映像作家の拠点を開設",
+          "body": "Wonder PlatformはAI映像作家に無料プロフィールと月例選出、投げ銭を提供する。",
+          "mini_headline": "AI映像作家向けWonder Platform",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-                "cap": "SpeLLは大規模言語モデルでテキストプロンプトを編集可能な3D視覚効果に変換し、デザイナーは創作の主導権を保ったままAI生成の下書きを調整できる。クレジット:著者"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+                "cap": "Wonder Platform"
               },
               {
                 "t": "p",
-                "x": "韓国の光州科学技術院(GIST)のSeungJun Kim教授とPh.D.候補生Jeongseok Ohらの研究チームは、3D視覚効果の制作を支援するAIベース(AI-based)のフレームワーク「SpeLL」を開発した。このシステムは大規模言語モデル(LLMs)を使い、簡単なテキスト記述を編集可能な3D視覚効果の下書きに変換する。"
+                "x": "Wonder StudiosはWonder Platformを立ち上げた。同社はこれをAI映像作家にとってのSubstackのような存在にしたいとしている。AIを使うクリエイティブディレクター、プロデューサー、映像作家は無料でプロフィールを作って作品を発表でき、サブスクリプション、有料コンテンツ、ストアフロントも近く導入される予定だ。"
               },
               {
                 "t": "p",
-                "x": "「SpeLLはVFXアーティストを置き換えるのではなく、創作のアイデアを編集可能な視覚効果にする手助けをすることで彼らを支えるよう設計されている」とKimは説明する。"
+                "x": "プロジェクトは、Vimeo Staff Picksの精神を受け継ぐ月例の「反アルゴリズム」ショーケースWonder Selectionsに選ばれることがあり、ファンはクリエイターに直接投げ銭できる。Wonder Selectionsはアカウントなしで無料で視聴できる。"
               },
               {
                 "t": "p",
-                "x": "SpeLLは「緑の魔法のオーラ」のようなプロンプトを解釈して視覚的な参照を生成し、構成要素の説明、空間配置、タイミングの手がかりを抽出したうえで、プロが制作したVFXアセットのライブラリから要素を選び、空間と時間の中に配置する。デザイナーは各要素の位置、サイズ、色、テクスチャ、持続時間を調整できる。"
+                "x": "Wonder Platformは一年間のベータを経て一般公開された。ベータ期間中に120か国以上から4,000人超が参加し、その三分の二は従来の映画制作出身だ。会員は教育・コンテンツ責任者Marcus Gripによる毎週のライブセッションを受けられ、CapCut、Artlist、invideoなどのツールパートナーが数百万の無料クレジットを提供している。"
               },
               {
                 "t": "p",
-                "x": "プロのVFXデザイナー20人が参加した研究で、SpeLLはデザイナーの意図により合致し、空間的・時間的なレイアウトの質と編集しやすさでより高い評価を得た。デザイナーは手作業のワークフローより平均で約四倍速く作業を終えた。この研究はUISTでBest Paper Awardを受賞した。"
+                "x": "共同創業者兼CEOのXavier Collinsは「Substackは独立した書き手に自らのブランドと読者を築く基盤を与えてジャーナリズムに革命を起こした。私たちは同じ革命を映画制作にもたらす」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "SpeLL把文本提示\n变成可编辑3D特效",
-          "body": "GIST的SpeLL用专业素材生成可编辑3D VFX，20名VFX设计师给出更高评价。",
-          "mini_headline": "SpeLL生成可编辑3D VFX",
+          "headline": "Wonder Studios\n为AI电影人开设家园",
+          "body": "Wonder Platform为AI电影人提供免费主页、月度精选和打赏，并计划推出订阅。",
+          "mini_headline": "面向AI电影人的Wonder Platform",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-                "cap": "SpeLL利用大语言模型将文本提示转化为可编辑的3D视觉特效，让设计师在保留创作控制权的同时打磨AI生成的草稿。图片来源：作者"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+                "cap": "Wonder Platform"
               },
               {
                 "t": "p",
-                "x": "韩国光州科学技术院（GIST）SeungJun Kim教授与Ph.D.候选人Jeongseok Oh领导的研究团队开发了一个名为“SpeLL”的AI-based（基于AI的）框架，用于支持3D视觉特效的创作。该系统利用大语言模型（LLMs）将简单的文本描述转化为可编辑的3D视觉特效草稿。"
+                "x": "Wonder Studios推出了Wonder Platform，希望它成为AI电影人的Substack。使用AI的创意总监、制片人和电影人可以免费创建主页并展示作品；订阅、付费内容和店铺功能计划在近期推出。"
               },
               {
                 "t": "p",
-                "x": "“SpeLL旨在支持VFX艺术家，而不是取代他们，帮助把创意转化为可编辑的视觉特效。”Kim解释说。"
+                "x": "项目可入选Wonder Selections——一个秉承Vimeo Staff Picks精神的月度“反算法”展映，粉丝可在其中直接打赏创作者。Wonder Selections无需账号即可免费观看。"
               },
               {
                 "t": "p",
-                "x": "SpeLL会解读诸如“绿色魔法光环”之类的提示，生成视觉参考，提取组件描述、空间布局和时间线索，然后从专业制作的VFX素材库中挑选元素，并在空间和时间上进行编排。设计师可以调整每个元素的位置、大小、颜色、纹理和持续时间。"
+                "x": "Wonder Platform已进行了一年的测试，现已正式向公众开放。测试期间有来自逾120个国家的4,000多人加入，其中三分之二出身传统电影制作。会员每周可参加由教育与内容负责人Marcus Grip主持的直播课程，CapCut、Artlist和invideo等工具合作伙伴已提供数百万免费额度。"
               },
               {
                 "t": "p",
-                "x": "在一项有20名专业VFX设计师参与的研究中，SpeLL更符合设计师的意图，在空间与时间布局质量和可编辑性方面获得更高评分；与手动工作流程相比，设计师完成任务的速度平均快约四倍。该研究获得了UIST的Best Paper Award。"
+                "x": "联合创始人兼CEO Xavier Collins表示：“Substack为独立作者提供了打造个人品牌和受众的轨道，从而革新了新闻业；我们正把同样的革命带到电影制作中。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "SpeLL convierte texto en\nefectos 3D editables",
-          "body": "SpeLL, de GIST, crea VFX 3D editables con recursos profesionales y 20 diseñadores de VFX lo valoraron mejor.",
-          "mini_headline": "SpeLL crea VFX 3D editables",
+          "headline": "Wonder Studios abre un espacio\npara cineastas de AI",
+          "body": "Wonder Platform ofrece a cineastas de AI perfiles gratuitos, una selección mensual y propinas, y prevé suscripciones.",
+          "mini_headline": "Wonder Platform para cineastas de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-                "cap": "SpeLL usa grandes modelos de lenguaje para transformar prompts de texto en efectos visuales 3D editables, lo que permite a los diseñadores pulir borradores generados por IA sin perder el control creativo. Crédito: los autores"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+                "cap": "Wonder Platform"
               },
               {
                 "t": "p",
-                "x": "Un equipo de investigación dirigido por el profesor SeungJun Kim, junto con el candidato a Ph.D. Jeongseok Oh, del Gwangju Institute of Science and Technology (GIST) de Corea del Sur, desarrolló un marco basado en IA (AI-based) llamado \"SpeLL\" para apoyar la creación de efectos visuales 3D. El sistema usa grandes modelos de lenguaje (LLMs) para transformar descripciones de texto sencillas en borradores editables de efectos visuales 3D."
+                "x": "Wonder Studios ha creado Wonder Platform, que aspira a convertirse en un equivalente de Substack para cineastas de AI. Directores creativos, productores y cineastas que usan AI pueden crear perfiles gratuitos y mostrar su trabajo; las suscripciones, el contenido de pago y las tiendas están previstos para un futuro próximo."
               },
               {
                 "t": "p",
-                "x": "\"SpeLL está diseñado para apoyar a los artistas de VFX, no para reemplazarlos, ayudándoles a convertir ideas creativas en efectos visuales editables\", explica Kim."
+                "x": "Los proyectos pueden ser elegidos para Wonder Selections, una muestra mensual “antialgoritmo” en el espíritu de Vimeo Staff Picks, donde los fans pueden dar propinas directamente a los creadores. Wonder Selections puede verse gratis sin cuenta."
               },
               {
                 "t": "p",
-                "x": "SpeLL interpreta una instrucción como \"aura mágica verde\", genera una referencia visual, extrae descripciones de componentes, disposiciones espaciales y pautas de tiempo, y luego selecciona elementos de una biblioteca de recursos de VFX creados por profesionales y los dispone en el espacio y el tiempo. Los diseñadores pueden ajustar la posición, el tamaño, el color, la textura y la duración de cada elemento."
+                "x": "Wonder Platform ha estado un año en beta y ya está disponible para el público. Más de 4,000 personas de más de 120 países se unieron durante la beta, dos tercios de ellas con trayectoria en el cine tradicional. Los miembros reciben sesiones semanales en directo con el responsable de formación y contenidos, Marcus Grip, y socios de herramientas como CapCut, Artlist e invideo han aportado millones de créditos gratuitos."
               },
               {
                 "t": "p",
-                "x": "En un estudio con 20 diseñadores profesionales de VFX, SpeLL logró una mejor alineación con las intenciones de los diseñadores y valoraciones más altas en calidad de disposición espacial y temporal y en editabilidad; los diseñadores completaron la tarea en promedio unas cuatro veces más rápido que con flujos de trabajo manuales. El estudio recibió el Best Paper Award en UIST."
+                "x": "El cofundador y CEO Xavier Collins afirmó: “Substack revolucionó el periodismo al dar a los escritores independientes los medios para construir sus propias marcas y audiencias, y nosotros llevamos esa misma revolución al cine”."
               }
             ]
           }
@@ -783,125 +873,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "SpeLL, 텍스트를\n편집 가능한 3D 효과로",
-          "body": "SpeLL이 만든 편집 가능한 3D VFX를 디자이너 20명이 더 높이 평가했다.",
-          "mini_headline": "SpeLL, 편집 가능한 3D VFX 생성",
+          "headline": "Wonder Studios\nAI 영화인 플랫폼 개설",
+          "body": "Wonder Platform은 AI 영화인용 무료 프로필·쇼케이스·후원을 갖췄다.",
+          "mini_headline": "AI 영화인을 위한 Wonder Platform",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-                "cap": "SpeLL은 대규모 언어 모델로 텍스트 프롬프트를 편집 가능한 3D 시각 효과로 바꿔, 디자이너가 창작 통제권을 유지한 채 AI가 생성한 초안을 다듬게 한다. 출처: 저자"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+                "cap": "Wonder Platform"
               },
               {
                 "t": "p",
-                "x": "한국 광주과학기술원(GIST)의 SeungJun Kim 교수와 Ph.D. 과정생 Jeongseok Oh가 이끈 연구팀은 3D 시각 효과 제작을 돕는 AI 기반(AI-based) 프레임워크 \"SpeLL\"을 개발했다. 이 시스템은 대규모 언어 모델(LLMs)을 활용해 간단한 텍스트 설명을 편집 가능한 3D 시각 효과 초안으로 바꾼다."
+                "x": "Wonder Studios가 Wonder Platform을 만들었다. 회사는 이 플랫폼이 AI 영화인을 위한 Substack 같은 곳이 되기를 기대한다. AI를 쓰는 크리에이티브 디렉터, 프로듀서, 영화인은 무료 프로필을 만들어 작품을 선보일 수 있고, 구독·유료 콘텐츠·스토어프런트는 가까운 시일 안에 도입할 계획이다."
               },
               {
                 "t": "p",
-                "x": "\"SpeLL은 VFX 아티스트를 대체하려는 것이 아니라, 창작 아이디어를 편집 가능한 시각 효과로 바꾸도록 도와 그들을 지원하도록 설계됐다\"고 Kim은 설명한다."
+                "x": "프로젝트는 Vimeo Staff Picks의 정신을 이은 월간 ‘반(反)알고리즘’ 쇼케이스 Wonder Selections에 선정될 수 있으며, 팬은 여기서 창작자에게 직접 후원할 수 있다. Wonder Selections는 계정 없이 무료로 볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "SpeLL은 \"초록색 마법 오라\" 같은 프롬프트를 해석해 시각 참조를 생성하고, 구성 요소 설명과 공간 배치, 타이밍 단서를 추출한 뒤 전문가가 만든 VFX 에셋 라이브러리에서 요소를 골라 공간과 시간 속에 배치한다. 디자이너는 각 요소의 위치, 크기, 색상, 질감, 지속 시간을 조정할 수 있다."
+                "x": "Wonder Platform은 일 년간 베타를 거쳐 이제 일반에 공개됐다. 베타 기간에 120개 이상 국가에서 4,000명 넘게 합류했고, 그중 삼분의 이는 전통 영화 제작 출신이다. 회원은 교육·콘텐츠 책임자 Marcus Grip이 진행하는 주간 라이브 세션을 들을 수 있으며, CapCut, Artlist, invideo 등 툴 파트너가 수백만 무료 크레딧을 제공했다."
               },
               {
                 "t": "p",
-                "x": "VFX 전문 디자이너 20명이 참여한 연구에서 SpeLL은 디자이너의 의도에 더 잘 부합했고, 공간·시간 배치 품질과 편집성에서 더 높은 평가를 받았다. 디자이너들은 수작업 워크플로보다 평균 약 네 배 빠르게 작업을 마쳤다. 이 연구는 UIST에서 Best Paper Award를 받았다."
+                "x": "공동창업자 겸 CEO Xavier Collins는 “Substack은 독립 작가에게 자기 브랜드와 독자를 키울 기반을 줘 저널리즘에 혁명을 일으켰고, 우리는 같은 혁명을 영화 제작에 가져오고 있다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SpeLL、テキストを\n編集可能な3D効果に",
-          "body": "SpeLLは編集可能な3D VFXを作り、VFXデザイナー20人がより高く評価した。",
-          "mini_headline": "SpeLLが編集可能な3D VFXを生成",
+          "headline": "Wonder Studios\nAI映像作家の拠点を開設",
+          "body": "Wonder PlatformはAI映像作家に無料プロフィールと月例選出、投げ銭を提供する。",
+          "mini_headline": "AI映像作家向けWonder Platform",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-                "cap": "SpeLLは大規模言語モデルでテキストプロンプトを編集可能な3D視覚効果に変換し、デザイナーは創作の主導権を保ったままAI生成の下書きを調整できる。クレジット:著者"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+                "cap": "Wonder Platform"
               },
               {
                 "t": "p",
-                "x": "韓国の光州科学技術院(GIST)のSeungJun Kim教授とPh.D.候補生Jeongseok Ohらの研究チームは、3D視覚効果の制作を支援するAIベース(AI-based)のフレームワーク「SpeLL」を開発した。このシステムは大規模言語モデル(LLMs)を使い、簡単なテキスト記述を編集可能な3D視覚効果の下書きに変換する。"
+                "x": "Wonder StudiosはWonder Platformを立ち上げた。同社はこれをAI映像作家にとってのSubstackのような存在にしたいとしている。AIを使うクリエイティブディレクター、プロデューサー、映像作家は無料でプロフィールを作って作品を発表でき、サブスクリプション、有料コンテンツ、ストアフロントも近く導入される予定だ。"
               },
               {
                 "t": "p",
-                "x": "「SpeLLはVFXアーティストを置き換えるのではなく、創作のアイデアを編集可能な視覚効果にする手助けをすることで彼らを支えるよう設計されている」とKimは説明する。"
+                "x": "プロジェクトは、Vimeo Staff Picksの精神を受け継ぐ月例の「反アルゴリズム」ショーケースWonder Selectionsに選ばれることがあり、ファンはクリエイターに直接投げ銭できる。Wonder Selectionsはアカウントなしで無料で視聴できる。"
               },
               {
                 "t": "p",
-                "x": "SpeLLは「緑の魔法のオーラ」のようなプロンプトを解釈して視覚的な参照を生成し、構成要素の説明、空間配置、タイミングの手がかりを抽出したうえで、プロが制作したVFXアセットのライブラリから要素を選び、空間と時間の中に配置する。デザイナーは各要素の位置、サイズ、色、テクスチャ、持続時間を調整できる。"
+                "x": "Wonder Platformは一年間のベータを経て一般公開された。ベータ期間中に120か国以上から4,000人超が参加し、その三分の二は従来の映画制作出身だ。会員は教育・コンテンツ責任者Marcus Gripによる毎週のライブセッションを受けられ、CapCut、Artlist、invideoなどのツールパートナーが数百万の無料クレジットを提供している。"
               },
               {
                 "t": "p",
-                "x": "プロのVFXデザイナー20人が参加した研究で、SpeLLはデザイナーの意図により合致し、空間的・時間的なレイアウトの質と編集しやすさでより高い評価を得た。デザイナーは手作業のワークフローより平均で約四倍速く作業を終えた。この研究はUISTでBest Paper Awardを受賞した。"
+                "x": "共同創業者兼CEOのXavier Collinsは「Substackは独立した書き手に自らのブランドと読者を築く基盤を与えてジャーナリズムに革命を起こした。私たちは同じ革命を映画制作にもたらす」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "SpeLL把文本提示\n变成可编辑3D特效",
-          "body": "GIST的SpeLL用专业素材生成可编辑3D VFX，20名VFX设计师给出更高评价。",
-          "mini_headline": "SpeLL生成可编辑3D VFX",
+          "headline": "Wonder Studios\n为AI电影人开设家园",
+          "body": "Wonder Platform为AI电影人提供免费主页、月度精选和打赏，并计划推出订阅。",
+          "mini_headline": "面向AI电影人的Wonder Platform",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-                "cap": "SpeLL利用大语言模型将文本提示转化为可编辑的3D视觉特效，让设计师在保留创作控制权的同时打磨AI生成的草稿。图片来源：作者"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+                "cap": "Wonder Platform"
               },
               {
                 "t": "p",
-                "x": "韩国光州科学技术院（GIST）SeungJun Kim教授与Ph.D.候选人Jeongseok Oh领导的研究团队开发了一个名为“SpeLL”的AI-based（基于AI的）框架，用于支持3D视觉特效的创作。该系统利用大语言模型（LLMs）将简单的文本描述转化为可编辑的3D视觉特效草稿。"
+                "x": "Wonder Studios推出了Wonder Platform，希望它成为AI电影人的Substack。使用AI的创意总监、制片人和电影人可以免费创建主页并展示作品；订阅、付费内容和店铺功能计划在近期推出。"
               },
               {
                 "t": "p",
-                "x": "“SpeLL旨在支持VFX艺术家，而不是取代他们，帮助把创意转化为可编辑的视觉特效。”Kim解释说。"
+                "x": "项目可入选Wonder Selections——一个秉承Vimeo Staff Picks精神的月度“反算法”展映，粉丝可在其中直接打赏创作者。Wonder Selections无需账号即可免费观看。"
               },
               {
                 "t": "p",
-                "x": "SpeLL会解读诸如“绿色魔法光环”之类的提示，生成视觉参考，提取组件描述、空间布局和时间线索，然后从专业制作的VFX素材库中挑选元素，并在空间和时间上进行编排。设计师可以调整每个元素的位置、大小、颜色、纹理和持续时间。"
+                "x": "Wonder Platform已进行了一年的测试，现已正式向公众开放。测试期间有来自逾120个国家的4,000多人加入，其中三分之二出身传统电影制作。会员每周可参加由教育与内容负责人Marcus Grip主持的直播课程，CapCut、Artlist和invideo等工具合作伙伴已提供数百万免费额度。"
               },
               {
                 "t": "p",
-                "x": "在一项有20名专业VFX设计师参与的研究中，SpeLL更符合设计师的意图，在空间与时间布局质量和可编辑性方面获得更高评分；与手动工作流程相比，设计师完成任务的速度平均快约四倍。该研究获得了UIST的Best Paper Award。"
+                "x": "联合创始人兼CEO Xavier Collins表示：“Substack为独立作者提供了打造个人品牌和受众的轨道，从而革新了新闻业；我们正把同样的革命带到电影制作中。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "SpeLL convierte texto en\nefectos 3D editables",
-          "body": "SpeLL, de GIST, crea VFX 3D editables con recursos profesionales y 20 diseñadores de VFX lo valoraron mejor.",
-          "mini_headline": "SpeLL crea VFX 3D editables",
+          "headline": "Wonder Studios abre un espacio\npara cineastas de AI",
+          "body": "Wonder Platform ofrece a cineastas de AI perfiles gratuitos, una selección mensual y propinas, y prevé suscripciones.",
+          "mini_headline": "Wonder Platform para cineastas de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/gwangju-institute-of-s.jpg",
-                "cap": "SpeLL usa grandes modelos de lenguaje para transformar prompts de texto en efectos visuales 3D editables, lo que permite a los diseñadores pulir borradores generados por IA sin perder el control creativo. Crédito: los autores"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+                "cap": "Wonder Platform"
               },
               {
                 "t": "p",
-                "x": "Un equipo de investigación dirigido por el profesor SeungJun Kim, junto con el candidato a Ph.D. Jeongseok Oh, del Gwangju Institute of Science and Technology (GIST) de Corea del Sur, desarrolló un marco basado en IA (AI-based) llamado \"SpeLL\" para apoyar la creación de efectos visuales 3D. El sistema usa grandes modelos de lenguaje (LLMs) para transformar descripciones de texto sencillas en borradores editables de efectos visuales 3D."
+                "x": "Wonder Studios ha creado Wonder Platform, que aspira a convertirse en un equivalente de Substack para cineastas de AI. Directores creativos, productores y cineastas que usan AI pueden crear perfiles gratuitos y mostrar su trabajo; las suscripciones, el contenido de pago y las tiendas están previstos para un futuro próximo."
               },
               {
                 "t": "p",
-                "x": "\"SpeLL está diseñado para apoyar a los artistas de VFX, no para reemplazarlos, ayudándoles a convertir ideas creativas en efectos visuales editables\", explica Kim."
+                "x": "Los proyectos pueden ser elegidos para Wonder Selections, una muestra mensual “antialgoritmo” en el espíritu de Vimeo Staff Picks, donde los fans pueden dar propinas directamente a los creadores. Wonder Selections puede verse gratis sin cuenta."
               },
               {
                 "t": "p",
-                "x": "SpeLL interpreta una instrucción como \"aura mágica verde\", genera una referencia visual, extrae descripciones de componentes, disposiciones espaciales y pautas de tiempo, y luego selecciona elementos de una biblioteca de recursos de VFX creados por profesionales y los dispone en el espacio y el tiempo. Los diseñadores pueden ajustar la posición, el tamaño, el color, la textura y la duración de cada elemento."
+                "x": "Wonder Platform ha estado un año en beta y ya está disponible para el público. Más de 4,000 personas de más de 120 países se unieron durante la beta, dos tercios de ellas con trayectoria en el cine tradicional. Los miembros reciben sesiones semanales en directo con el responsable de formación y contenidos, Marcus Grip, y socios de herramientas como CapCut, Artlist e invideo han aportado millones de créditos gratuitos."
               },
               {
                 "t": "p",
-                "x": "En un estudio con 20 diseñadores profesionales de VFX, SpeLL logró una mejor alineación con las intenciones de los diseñadores y valoraciones más altas en calidad de disposición espacial y temporal y en editabilidad; los diseñadores completaron la tarea en promedio unas cuatro veces más rápido que con flujos de trabajo manuales. El estudio recibió el Best Paper Award en UIST."
+                "x": "El cofundador y CEO Xavier Collins afirmó: “Substack revolucionó el periodismo al dar a los escritores independientes los medios para construir sus propias marcas y audiencias, y nosotros llevamos esa misma revolución al cine”."
               }
             ]
           }
@@ -909,15 +999,15 @@
       }
     },
     {
-      "id": "imagevault-likeness-audit",
+      "id": "iconic-digital-actor-tts",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ImageVault,\n배우 스캔 접근을 추적",
-      "body": "ImageVault는 배우 스캔마다 합의한 권한을 붙여 접근자와 기간을 통제한다.",
-      "mini_headline": "ImageVault, 디지털 더블 감사",
+      "headline": "Iconic 디지털 배우\n감정 표현 폭 넓혀",
+      "body": "Iconic의 디지털 배우가 새 TTS 모델로 기쁨·공포·분노 등을 표현한다.",
+      "mini_headline": "Iconic, 디지털 배우에 감정 더해",
       "tool": "Movies",
       "source": "Broadcast",
-      "url": "https://www.broadcastnow.co.uk/tech-innovation/imagevault-launches-to-protect-actors-digital-likeness-data/5222949.article",
+      "url": "https://www.broadcastnow.co.uk/tech-innovation/iconic-adds-new-ai-model-to-digital-actors/5223059.article",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -925,173 +1015,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+            "cap": "Iconic 디지털 배우 Fracture"
           },
           {
             "t": "p",
-            "x": "VFX 슈퍼바이저 Martin Davison과 금융 서비스 엔지니어링 리더 Luke Fieldsend가 배우 디지털 더블의 접근을 관리하는 ImageVault를 내놓았다. 디지털 스캔마다 연기자와 합의한 권한을 연결해, 누가 얼마 동안 데이터에 접근할지 통제하는 방식이다."
+            "x": "Iconic은 AI 기반(AI-powered) 디지털 배우 기술에 새 text-to-speech AI 모델을 더했다. 자동 음성 인식, 배우의 반응을 정하는 대규모 언어 모델, 답변에 목소리를 입히는 TTS 모델을 한데 묶은 기술이다."
           },
           {
             "t": "p",
-            "x": "출시는 Equity 조합원들이 Pact와의 3년 협약을 찬성 88%로 비준한 뒤 나왔다. 이 협약으로 영국 영화·TV 연기자들은 처음으로 자신의 디지털 초상을 집단적으로 보호받게 됐다."
+            "x": "Iconic은 이제 자사 디지털 배우가 기쁨, 놀람, 슬픔, 두려움, 분노, 혐오 등 더 넓은 범위의 인간 감정을 여러 강도로 표현하고 단어 강조, 멈춤, 한숨, 웃음, 울음, 속삭임, 외침까지 해낸다고 본다. 배우에게 기억을 심는 것도 이번 개선의 목표다."
           },
           {
             "t": "p",
-            "x": "\"배우라면 자기 얼굴과 몸의 스캔을 누가 갖고 있고 무엇에 쓰이는지 알 수 있어야 한다\"고 ImageVault 공동창업자이자 CTO인 Fieldsend는 말했다."
+            "x": "쇼케이스 작품 Fracture에서 사용자는 HMP Scudworth의 면담실에 앉아 감정적으로 불안정한 연쇄살인범인 디지털 배우 Adam Benson과 마주한다. 정해진 경로는 없다. 사용자는 자유롭게 말하고 끼어들 수 있으며 평균 응답 시간은 일 초다. 캐릭터는 전문 작가가 설계했고, 학습 데이터로 쓴 대본 대사와 즉흥 대사는 전문 배우가 녹음했다."
           },
           {
             "t": "p",
-            "x": "Vault는 연기자의 디지털 초상 데이터 원본을 동의 기록, 라이선스, 접근 이력과 함께 보관한다. Bridge는 VFX 업체의 기존 네트워크 안에서 돌아가며 작업용 사본 접근을 관리한다. 접근은 합의한 기간과 권한 안에서만 허용되고, 활동 내역은 감사 기록(audit trail)에 남는다."
+            "x": "CEO Andrew Bowell은 “몰입형 엔터테인먼트에서 AI는 대체가 아니라 혁신이어야 한다고 믿는다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ImageVault tracks who\ntouches actors' digital scans",
-          "body": "ImageVault ties each actor scan to agreed permissions and controls who can access digital-double data, and for how long.",
-          "mini_headline": "ImageVault audits digital doubles",
+          "headline": "Iconic adds emotional range\nto its digital actors",
+          "body": "Iconic added a new text-to-speech model to its digital actors, which it says now express joy, fear, anger and more.",
+          "mini_headline": "Iconic adds emotion to digital actors",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+                "cap": "Iconic digital actor Fracture"
               },
               {
                 "t": "p",
-                "x": "VFX supervisor Martin Davison and financial services engineering leader Luke Fieldsend have launched ImageVault, which manages access to actors' digital doubles. ImageVault links each digital scan to the permissions agreed with the performer and controls who can access the data and for how long."
+                "x": "Iconic has added a new text-to-speech AI model to its AI-powered digital actor technology, which combines automated speech recognition, a large language model that decides how the actor responds, and the TTS model that voices the reply."
               },
               {
                 "t": "p",
-                "x": "The launch follows Equity members' vote to ratify a three-year agreement with Pact, with 88% in favour, giving UK film and television performers their first collective protections over their digital likenesses."
+                "x": "Iconic now believes its digital actors can express a wider range of human emotions, such as joy, surprise, sadness, fear, anger, and disgust across a range of intensities, and can stress words, pause, sigh, laugh, cry, whisper and shout. The advances also aim to give the actors memory."
               },
               {
                 "t": "p",
-                "x": "\"An actor should be able to find out who holds the scan of their own face and body, and what it is being used for,\" said Fieldsend, co-founder and CTO of ImageVault."
+                "x": "Its showcase, Fracture, puts users in an interview room at HMP Scudworth opposite digital actor Adam Benson, an emotionally unstable serial killer. There are no set paths; users speak freely and can interject, with an average response time of one second. A professional writer defined the character and a professional actor recorded scripted and improvised lines used as training data."
               },
               {
                 "t": "p",
-                "x": "The Vault holds the master copy of a performer's digital likeness data alongside consent records, licences and access history; the Bridge runs inside a VFX vendor's existing network and governs access to working copies. Access is limited to the term and permissions agreed, and activity is recorded in an audit trail."
+                "x": "CEO Andrew Bowell said: “We believe AI in immersive entertainment should be about innovation, not replacement.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "ImageVault,\n배우 스캔 접근을 추적",
-          "body": "ImageVault는 배우 스캔마다 합의한 권한을 붙여 접근자와 기간을 통제한다.",
-          "mini_headline": "ImageVault, 디지털 더블 감사",
+          "headline": "Iconic 디지털 배우\n감정 표현 폭 넓혀",
+          "body": "Iconic의 디지털 배우가 새 TTS 모델로 기쁨·공포·분노 등을 표현한다.",
+          "mini_headline": "Iconic, 디지털 배우에 감정 더해",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+                "cap": "Iconic 디지털 배우 Fracture"
               },
               {
                 "t": "p",
-                "x": "VFX 슈퍼바이저 Martin Davison과 금융 서비스 엔지니어링 리더 Luke Fieldsend가 배우 디지털 더블의 접근을 관리하는 ImageVault를 내놓았다. 디지털 스캔마다 연기자와 합의한 권한을 연결해, 누가 얼마 동안 데이터에 접근할지 통제하는 방식이다."
+                "x": "Iconic은 AI 기반(AI-powered) 디지털 배우 기술에 새 text-to-speech AI 모델을 더했다. 자동 음성 인식, 배우의 반응을 정하는 대규모 언어 모델, 답변에 목소리를 입히는 TTS 모델을 한데 묶은 기술이다."
               },
               {
                 "t": "p",
-                "x": "출시는 Equity 조합원들이 Pact와의 3년 협약을 찬성 88%로 비준한 뒤 나왔다. 이 협약으로 영국 영화·TV 연기자들은 처음으로 자신의 디지털 초상을 집단적으로 보호받게 됐다."
+                "x": "Iconic은 이제 자사 디지털 배우가 기쁨, 놀람, 슬픔, 두려움, 분노, 혐오 등 더 넓은 범위의 인간 감정을 여러 강도로 표현하고 단어 강조, 멈춤, 한숨, 웃음, 울음, 속삭임, 외침까지 해낸다고 본다. 배우에게 기억을 심는 것도 이번 개선의 목표다."
               },
               {
                 "t": "p",
-                "x": "\"배우라면 자기 얼굴과 몸의 스캔을 누가 갖고 있고 무엇에 쓰이는지 알 수 있어야 한다\"고 ImageVault 공동창업자이자 CTO인 Fieldsend는 말했다."
+                "x": "쇼케이스 작품 Fracture에서 사용자는 HMP Scudworth의 면담실에 앉아 감정적으로 불안정한 연쇄살인범인 디지털 배우 Adam Benson과 마주한다. 정해진 경로는 없다. 사용자는 자유롭게 말하고 끼어들 수 있으며 평균 응답 시간은 일 초다. 캐릭터는 전문 작가가 설계했고, 학습 데이터로 쓴 대본 대사와 즉흥 대사는 전문 배우가 녹음했다."
               },
               {
                 "t": "p",
-                "x": "Vault는 연기자의 디지털 초상 데이터 원본을 동의 기록, 라이선스, 접근 이력과 함께 보관한다. Bridge는 VFX 업체의 기존 네트워크 안에서 돌아가며 작업용 사본 접근을 관리한다. 접근은 합의한 기간과 권한 안에서만 허용되고, 활동 내역은 감사 기록(audit trail)에 남는다."
+                "x": "CEO Andrew Bowell은 “몰입형 엔터테인먼트에서 AI는 대체가 아니라 혁신이어야 한다고 믿는다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ImageVault、\n俳優スキャンの利用者を追跡",
-          "body": "ImageVaultは俳優スキャンを合意済み権限にひも付け、アクセス者と期間を管理する。",
-          "mini_headline": "ImageVaultがデジタルダブルを監査",
+          "headline": "Iconicのデジタル俳優\n感情表現の幅が拡大",
+          "body": "Iconicはデジタル俳優に新TTSモデルを加え、喜びや恐怖、怒りなどを表せるとする。",
+          "mini_headline": "Iconic、デジタル俳優に感情を追加",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+                "cap": "Iconicのデジタル俳優Fracture"
               },
               {
                 "t": "p",
-                "x": "VFXスーパーバイザーのMartin Davisonと金融サービスのエンジニアリングリーダーLuke Fieldsendが、俳優のデジタルダブルへのアクセスを管理するImageVaultを立ち上げた。ImageVaultは各デジタルスキャンを出演者と合意した権限にひも付け、誰がどれだけの期間データにアクセスできるかを管理する。"
+                "x": "IconicはAI搭載(AI-powered)のデジタル俳優技術に、新たなtext-to-speech AIモデルを追加した。この技術は自動音声認識、俳優の応答を決める大規模言語モデル、そして返答に声を与えるTTSモデルを組み合わせたものだ。"
               },
               {
                 "t": "p",
-                "x": "今回の立ち上げは、Equityの組合員がPactとの3年間の協約を88%の賛成で批准したことを受けたもので、英国の映画・テレビの出演者は自らのデジタル肖像について初めて集団的な保護を得た。"
+                "x": "Iconicは、自社のデジタル俳優が喜び、驚き、悲しみ、恐れ、怒り、嫌悪といったより幅広い人間の感情をさまざまな強さで表現でき、言葉の強調、間、ため息、笑い、泣き、ささやき、叫びもこなせると考えている。今回の進化は俳優に記憶を持たせることも目指す。"
               },
               {
                 "t": "p",
-                "x": "「俳優は、自分の顔と体のスキャンを誰が持ち、何に使われているのかを知ることができるべきだ」と、ImageVaultの共同創業者でCTOのFieldsendは語った。"
+                "x": "ショーケース作品のFractureでは、ユーザーはHMP Scudworthの面会室で、感情が不安定な連続殺人犯であるデジタル俳優Adam Bensonと向き合う。決められた筋道はなく、ユーザーは自由に話し、割り込むこともでき、平均応答時間は一秒だ。プロの脚本家がキャラクターを設計し、プロの俳優が学習データとして使われた台本どおりのセリフと即興のセリフを録音した。"
               },
               {
                 "t": "p",
-                "x": "Vaultは出演者のデジタル肖像データのマスターコピーを同意記録、ライセンス、アクセス履歴とともに保管し、BridgeはVFXベンダーの既存ネットワーク内で動作して作業用コピーへのアクセスを管理する。アクセスは合意した期間と権限に限られ、操作は監査証跡に記録される。"
+                "x": "CEOのAndrew Bowellは「没入型エンターテインメントにおけるAIは、置き換えではなくイノベーションであるべきだと考えている」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ImageVault追踪\n谁动过演员数字扫描",
-          "body": "ImageVault将每份演员扫描与约定权限绑定，并控制谁能访问数字替身数据及访问多久。",
-          "mini_headline": "ImageVault审计数字替身",
+          "headline": "Iconic数字演员\n情感表达更丰富",
+          "body": "Iconic为其数字演员加入新的文本转语音模型，称其现可表达喜悦、恐惧、愤怒等情绪。",
+          "mini_headline": "Iconic为数字演员增添情感",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+                "cap": "Iconic数字演员Fracture"
               },
               {
                 "t": "p",
-                "x": "VFX总监Martin Davison与金融服务工程负责人Luke Fieldsend推出了ImageVault，用于管理对演员数字替身的访问。ImageVault将每份数字扫描与和表演者约定的权限绑定，并控制谁可以访问这些数据以及可访问多长时间。"
+                "x": "Iconic在其AI-powered（AI驱动）数字演员技术中加入了新的text-to-speech（文本转语音）AI模型。该技术结合了自动语音识别、决定演员如何回应的大语言模型，以及为回复配音的TTS模型。"
               },
               {
                 "t": "p",
-                "x": "此前，Equity会员以88%的赞成票批准了与Pact达成的三年协议，英国影视演员由此首次就其数字肖像获得集体保护。"
+                "x": "Iconic认为，其数字演员如今能以不同强度表达更广泛的人类情感，如喜悦、惊讶、悲伤、恐惧、愤怒和厌恶，还能重读、停顿、叹气、笑、哭、低语和喊叫。这些进展还旨在让演员拥有记忆。"
               },
               {
                 "t": "p",
-                "x": "“演员应该能够知道谁持有自己面部和身体的扫描，以及这些扫描被用于什么。”ImageVault联合创始人兼CTO Fieldsend说。"
+                "x": "其展示作品Fracture让用户置身HMP Scudworth的一间审讯室，面对情绪不稳定的连环杀手、数字演员Adam Benson。没有预设路线；用户可以自由说话并随时插话，平均响应时间为一秒。角色由专业编剧设定，专业演员录制了用作训练数据的剧本台词和即兴台词。"
               },
               {
                 "t": "p",
-                "x": "Vault保存表演者数字肖像数据的主副本，以及同意记录、许可和访问历史；Bridge在VFX供应商现有网络内运行，管理对工作副本的访问。访问仅限于约定的期限和权限，相关活动会记录在审计追踪中。"
+                "x": "CEO Andrew Bowell表示：“我们相信，沉浸式娱乐中的AI应关乎创新，而非取代。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "ImageVault registra quién usa\nlos escaneos de los actores",
-          "body": "ImageVault vincula cada escaneo de actor a permisos acordados y controla quién accede a sus datos y por cuánto tiempo.",
-          "mini_headline": "ImageVault audita dobles digitales",
+          "headline": "Iconic amplía las emociones\nde sus actores digitales",
+          "body": "Iconic añadió un nuevo modelo TTS a sus actores digitales, que ahora expresan alegría, miedo, ira y más, según afirma.",
+          "mini_headline": "Iconic añade emoción a sus actores digitales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+                "cap": "Fracture, actor digital de Iconic"
               },
               {
                 "t": "p",
-                "x": "El supervisor de VFX Martin Davison y el responsable de ingeniería de servicios financieros Luke Fieldsend han lanzado ImageVault, que gestiona el acceso a los dobles digitales de los actores. ImageVault vincula cada escaneo digital a los permisos acordados con el intérprete y controla quién puede acceder a los datos y durante cuánto tiempo."
+                "x": "Iconic ha incorporado un nuevo modelo de AI text-to-speech (texto a voz) a su tecnología de actores digitales AI-powered, que combina reconocimiento automático del habla, un gran modelo de lenguaje que decide cómo responde el actor y el modelo TTS que pone voz a la respuesta."
               },
               {
                 "t": "p",
-                "x": "El lanzamiento llega después de que los miembros de Equity votaran ratificar un acuerdo de tres años con Pact, con un 88% a favor, lo que otorga a los intérpretes de cine y televisión del Reino Unido sus primeras protecciones colectivas sobre su imagen digital."
+                "x": "Iconic cree ahora que sus actores digitales pueden expresar una gama más amplia de emociones humanas, como alegría, sorpresa, tristeza, miedo, ira y asco, con distintas intensidades, y pueden enfatizar palabras, hacer pausas, suspirar, reír, llorar, susurrar y gritar. Los avances también buscan dotar de memoria a los actores."
               },
               {
                 "t": "p",
-                "x": "\"Un actor debería poder averiguar quién tiene el escaneo de su propia cara y su cuerpo, y para qué se está usando\", dijo Fieldsend, cofundador y CTO de ImageVault."
+                "x": "Su obra de demostración, Fracture, sitúa a los usuarios en una sala de entrevistas de HMP Scudworth frente al actor digital Adam Benson, un asesino en serie emocionalmente inestable. No hay rutas fijas; los usuarios hablan libremente y pueden interrumpir, con un tiempo medio de respuesta de un segundo. Un guionista profesional definió el personaje y un actor profesional grabó frases con guion e improvisadas que se usaron como datos de entrenamiento."
               },
               {
                 "t": "p",
-                "x": "Vault guarda la copia maestra de los datos de imagen digital de un intérprete junto con los registros de consentimiento, las licencias y el historial de acceso; Bridge funciona dentro de la red existente de un proveedor de VFX y regula el acceso a las copias de trabajo. El acceso se limita al plazo y los permisos acordados, y la actividad queda registrada en un registro de auditoría."
+                "x": "El CEO Andrew Bowell afirmó: “Creemos que la AI en el entretenimiento inmersivo debe tratarse de innovación, no de sustitución”."
               }
             ]
           }
@@ -1099,121 +1195,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ImageVault,\n배우 스캔 접근을 추적",
-          "body": "ImageVault는 배우 스캔마다 합의된 권한을 묶어 접근자와 기간을 통제한다.",
-          "mini_headline": "ImageVault, 디지털 더블 감사",
+          "headline": "Iconic 디지털 배우\n감정 표현 폭 넓혀",
+          "body": "Iconic의 디지털 배우가 새 TTS 모델로 기쁨·공포·분노 등을 표현한다.",
+          "mini_headline": "Iconic, 디지털 배우에 감정 더해",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+                "cap": "Iconic 디지털 배우 Fracture"
               },
               {
                 "t": "p",
-                "x": "VFX 슈퍼바이저 Martin Davison과 금융 서비스 엔지니어링 리더 Luke Fieldsend가 배우의 디지털 더블 접근을 관리하는 ImageVault를 출시했다. ImageVault는 각 디지털 스캔을 연기자와 합의한 권한에 연결하고, 누가 얼마 동안 데이터에 접근할 수 있는지 통제한다."
+                "x": "Iconic은 AI 기반(AI-powered) 디지털 배우 기술에 새로운 text-to-speech AI 모델을 더했다. 이 기술은 자동 음성 인식, 배우의 반응을 결정하는 대규모 언어 모델, 그리고 답변에 목소리를 입히는 TTS 모델을 결합한다."
               },
               {
                 "t": "p",
-                "x": "이번 출시는 Equity 조합원들이 Pact와의 3년 협약을 찬성 88%로 비준한 뒤 이뤄졌다. 이 협약으로 영국 영화·TV 연기자들은 자신의 디지털 초상에 대해 처음으로 집단적 보호를 받게 됐다."
+                "x": "Iconic은 이제 자사 디지털 배우가 기쁨, 놀람, 슬픔, 두려움, 분노, 혐오 등 더 넓은 범위의 인간 감정을 다양한 강도로 표현하고, 단어 강조, 멈춤, 한숨, 웃음, 울음, 속삭임, 외침도 해낼 수 있다고 본다. 이번 개선은 배우에게 기억을 부여하는 것도 목표로 한다."
               },
               {
                 "t": "p",
-                "x": "\"배우라면 자기 얼굴과 몸의 스캔을 누가 갖고 있고 무엇에 쓰이는지 알 수 있어야 한다\"고 ImageVault 공동창업자이자 CTO인 Fieldsend는 말했다."
+                "x": "쇼케이스 작품 Fracture는 사용자를 HMP Scudworth의 면담실에 앉혀 감정적으로 불안정한 연쇄살인범인 디지털 배우 Adam Benson과 마주하게 한다. 정해진 경로는 없고, 사용자는 자유롭게 말하고 끼어들 수 있으며 평균 응답 시간은 일 초다. 전문 작가가 캐릭터를 설계했고, 전문 배우가 학습 데이터로 쓰인 대본 대사와 즉흥 대사를 녹음했다."
               },
               {
                 "t": "p",
-                "x": "Vault는 연기자의 디지털 초상 데이터 원본을 동의 기록, 라이선스, 접근 이력과 함께 보관하고, Bridge는 VFX 업체의 기존 네트워크 안에서 작동하며 작업용 사본 접근을 관리한다. 접근은 합의된 기간과 권한으로 제한되고, 활동은 감사 기록(audit trail)에 남는다."
+                "x": "CEO Andrew Bowell은 “몰입형 엔터테인먼트에서 AI는 대체가 아니라 혁신이어야 한다고 믿는다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ImageVault、\n俳優スキャンの利用者を追跡",
-          "body": "ImageVaultは俳優スキャンを合意済み権限にひも付け、アクセス者と期間を管理する。",
-          "mini_headline": "ImageVaultがデジタルダブルを監査",
+          "headline": "Iconicのデジタル俳優\n感情表現の幅が拡大",
+          "body": "Iconicはデジタル俳優に新TTSモデルを加え、喜びや恐怖、怒りなどを表せるとする。",
+          "mini_headline": "Iconic、デジタル俳優に感情を追加",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+                "cap": "Iconicのデジタル俳優Fracture"
               },
               {
                 "t": "p",
-                "x": "VFXスーパーバイザーのMartin Davisonと金融サービスのエンジニアリングリーダーLuke Fieldsendが、俳優のデジタルダブルへのアクセスを管理するImageVaultを立ち上げた。ImageVaultは各デジタルスキャンを出演者と合意した権限にひも付け、誰がどれだけの期間データにアクセスできるかを管理する。"
+                "x": "IconicはAI搭載(AI-powered)のデジタル俳優技術に、新たなtext-to-speech AIモデルを追加した。この技術は自動音声認識、俳優の応答を決める大規模言語モデル、そして返答に声を与えるTTSモデルを組み合わせたものだ。"
               },
               {
                 "t": "p",
-                "x": "今回の立ち上げは、Equityの組合員がPactとの3年間の協約を88%の賛成で批准したことを受けたもので、英国の映画・テレビの出演者は自らのデジタル肖像について初めて集団的な保護を得た。"
+                "x": "Iconicは、自社のデジタル俳優が喜び、驚き、悲しみ、恐れ、怒り、嫌悪といったより幅広い人間の感情をさまざまな強さで表現でき、言葉の強調、間、ため息、笑い、泣き、ささやき、叫びもこなせると考えている。今回の進化は俳優に記憶を持たせることも目指す。"
               },
               {
                 "t": "p",
-                "x": "「俳優は、自分の顔と体のスキャンを誰が持ち、何に使われているのかを知ることができるべきだ」と、ImageVaultの共同創業者でCTOのFieldsendは語った。"
+                "x": "ショーケース作品のFractureでは、ユーザーはHMP Scudworthの面会室で、感情が不安定な連続殺人犯であるデジタル俳優Adam Bensonと向き合う。決められた筋道はなく、ユーザーは自由に話し、割り込むこともでき、平均応答時間は一秒だ。プロの脚本家がキャラクターを設計し、プロの俳優が学習データとして使われた台本どおりのセリフと即興のセリフを録音した。"
               },
               {
                 "t": "p",
-                "x": "Vaultは出演者のデジタル肖像データのマスターコピーを同意記録、ライセンス、アクセス履歴とともに保管し、BridgeはVFXベンダーの既存ネットワーク内で動作して作業用コピーへのアクセスを管理する。アクセスは合意した期間と権限に限られ、操作は監査証跡に記録される。"
+                "x": "CEOのAndrew Bowellは「没入型エンターテインメントにおけるAIは、置き換えではなくイノベーションであるべきだと考えている」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ImageVault追踪\n谁动过演员数字扫描",
-          "body": "ImageVault将每份演员扫描与约定权限绑定，并控制谁能访问数字替身数据及访问多久。",
-          "mini_headline": "ImageVault审计数字替身",
+          "headline": "Iconic数字演员\n情感表达更丰富",
+          "body": "Iconic为其数字演员加入新的文本转语音模型，称其现可表达喜悦、恐惧、愤怒等情绪。",
+          "mini_headline": "Iconic为数字演员增添情感",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+                "cap": "Iconic数字演员Fracture"
               },
               {
                 "t": "p",
-                "x": "VFX总监Martin Davison与金融服务工程负责人Luke Fieldsend推出了ImageVault，用于管理对演员数字替身的访问。ImageVault将每份数字扫描与和表演者约定的权限绑定，并控制谁可以访问这些数据以及可访问多长时间。"
+                "x": "Iconic在其AI-powered（AI驱动）数字演员技术中加入了新的text-to-speech（文本转语音）AI模型。该技术结合了自动语音识别、决定演员如何回应的大语言模型，以及为回复配音的TTS模型。"
               },
               {
                 "t": "p",
-                "x": "此前，Equity会员以88%的赞成票批准了与Pact达成的三年协议，英国影视演员由此首次就其数字肖像获得集体保护。"
+                "x": "Iconic认为，其数字演员如今能以不同强度表达更广泛的人类情感，如喜悦、惊讶、悲伤、恐惧、愤怒和厌恶，还能重读、停顿、叹气、笑、哭、低语和喊叫。这些进展还旨在让演员拥有记忆。"
               },
               {
                 "t": "p",
-                "x": "“演员应该能够知道谁持有自己面部和身体的扫描，以及这些扫描被用于什么。”ImageVault联合创始人兼CTO Fieldsend说。"
+                "x": "其展示作品Fracture让用户置身HMP Scudworth的一间审讯室，面对情绪不稳定的连环杀手、数字演员Adam Benson。没有预设路线；用户可以自由说话并随时插话，平均响应时间为一秒。角色由专业编剧设定，专业演员录制了用作训练数据的剧本台词和即兴台词。"
               },
               {
                 "t": "p",
-                "x": "Vault保存表演者数字肖像数据的主副本，以及同意记录、许可和访问历史；Bridge在VFX供应商现有网络内运行，管理对工作副本的访问。访问仅限于约定的期限和权限，相关活动会记录在审计追踪中。"
+                "x": "CEO Andrew Bowell表示：“我们相信，沉浸式娱乐中的AI应关乎创新，而非取代。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "ImageVault registra quién usa\nlos escaneos de los actores",
-          "body": "ImageVault vincula cada escaneo de actor a permisos acordados y controla quién accede a sus datos y por cuánto tiempo.",
-          "mini_headline": "ImageVault audita dobles digitales",
+          "headline": "Iconic amplía las emociones\nde sus actores digitales",
+          "body": "Iconic añadió un nuevo modelo TTS a sus actores digitales, que ahora expresan alegría, miedo, ira y más, según afirma.",
+          "mini_headline": "Iconic añade emoción a sus actores digitales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/1/8/1493518_imagevault_scan_record_graphic_660151.jpg"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+                "cap": "Fracture, actor digital de Iconic"
               },
               {
                 "t": "p",
-                "x": "El supervisor de VFX Martin Davison y el responsable de ingeniería de servicios financieros Luke Fieldsend han lanzado ImageVault, que gestiona el acceso a los dobles digitales de los actores. ImageVault vincula cada escaneo digital a los permisos acordados con el intérprete y controla quién puede acceder a los datos y durante cuánto tiempo."
+                "x": "Iconic ha incorporado un nuevo modelo de AI text-to-speech (texto a voz) a su tecnología de actores digitales AI-powered, que combina reconocimiento automático del habla, un gran modelo de lenguaje que decide cómo responde el actor y el modelo TTS que pone voz a la respuesta."
               },
               {
                 "t": "p",
-                "x": "El lanzamiento llega después de que los miembros de Equity votaran ratificar un acuerdo de tres años con Pact, con un 88% a favor, lo que otorga a los intérpretes de cine y televisión del Reino Unido sus primeras protecciones colectivas sobre su imagen digital."
+                "x": "Iconic cree ahora que sus actores digitales pueden expresar una gama más amplia de emociones humanas, como alegría, sorpresa, tristeza, miedo, ira y asco, con distintas intensidades, y pueden enfatizar palabras, hacer pausas, suspirar, reír, llorar, susurrar y gritar. Los avances también buscan dotar de memoria a los actores."
               },
               {
                 "t": "p",
-                "x": "\"Un actor debería poder averiguar quién tiene el escaneo de su propia cara y su cuerpo, y para qué se está usando\", dijo Fieldsend, cofundador y CTO de ImageVault."
+                "x": "Su obra de demostración, Fracture, sitúa a los usuarios en una sala de entrevistas de HMP Scudworth frente al actor digital Adam Benson, un asesino en serie emocionalmente inestable. No hay rutas fijas; los usuarios hablan libremente y pueden interrumpir, con un tiempo medio de respuesta de un segundo. Un guionista profesional definió el personaje y un actor profesional grabó frases con guion e improvisadas que se usaron como datos de entrenamiento."
               },
               {
                 "t": "p",
-                "x": "Vault guarda la copia maestra de los datos de imagen digital de un intérprete junto con los registros de consentimiento, las licencias y el historial de acceso; Bridge funciona dentro de la red existente de un proveedor de VFX y regula el acceso a las copias de trabajo. El acceso se limita al plazo y los permisos acordados, y la actividad queda registrada en un registro de auditoría."
+                "x": "El CEO Andrew Bowell afirmó: “Creemos que la AI en el entretenimiento inmersivo debe tratarse de innovación, no de sustitución”."
               }
             ]
           }
@@ -1221,195 +1321,189 @@
       }
     },
     {
-      "id": "ichi-killer-ai-anime",
+      "id": "animaj-flipmove-3d-assets",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "이치 더 킬러,\nAI-driven 애니화",
-      "body": "두 제작사는 이치 더 킬러 새 애니 제작 전 과정에 AI 도구를 쓸 계획이다.",
-      "mini_headline": "이치 더 킬러, AI 애니메이션으로",
+      "headline": "FlipMove 3D 에셋\nBlender에서 만든다",
+      "body": "FlipMove는 Blender에서 2D를 3D로 바꿔 시간을 90% 넘게 줄인다.",
+      "mini_headline": "Animaj FlipMove, 3D 에셋 생성 추가",
       "tool": "Movies",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/manga-classic-ichi-the-killer-new-animated-adaptation-1236768464/",
+      "source": "Señal News",
+      "url": "https://senalnews.com/en/content/animaj-adds-3d-asset-generation-to-its-flipmove-ai-animation-workflow",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-            "cap": "원작 만화 '이치 더 킬러(Ichi the Killer)'의 한 장면. Hideo Yamamoto"
+            "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
           },
           {
             "t": "p",
-            "x": "Hideo Yamamoto의 '이치 더 킬러(Ichi the Killer)'가 다시 스크린에 돌아온다. 로스앤젤레스의 Stars Collective와 일본 C-C Entertainment가 이 만화를 애니메이션으로 옮기고 있다. 미이케 다카시(Takashi Miike) 감독이 2001년 내놓은, 잔혹하기로 악명 높은 야쿠자 영화의 원작이다."
+            "x": "Animaj는 아티스트가 주도하는 자체 AI 애니메이션 워크플로 FlipMove에 새 3D Asset Generation 기능을 더했다. 창작자가 통제권을 온전히 쥔 채로 제작 파이프라인을 간소화하도록 설계했다."
           },
           {
             "t": "p",
-            "x": "두 회사는 아직 창작 방향과 애니메이션 스타일을 찾는 중이지만, Yamamoto의 만화를 그대로 바탕으로 삼고 제작 전 단계에 AI 도구를 쓰겠다고 밝혔다."
+            "x": "이 시스템은 Blender 안에서 바로 돌아간다. 시스템의 에이전트가 원본 2D 디자인을 편집 가능한 3D 모델로 바꾸는데, 모델은 깔끔한 토폴로지와 정확한 UV 매핑, 고품질 텍스처를 갖추고 시리즈 고유의 아트 디렉션에 시각적으로 맞춰진다. 이 차세대 미디어 기업은 기존 2D 콘셉트를 완성된 3D 에셋으로 만드는 시간이 90% 넘게 줄어든다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "\"그리고 이제 그 오랜 세월이 지나 AI를 통해 다시 태어나는 모습을 보니… 정말 설렌다!\" Yamamoto가 성명에서 밝힌 소감이다."
+            "x": "기존 image-to-3D 생성기는 조명이 구워진 조밀하고 구조 없는 메시에 평범한 미감을 내놓을 때가 많아 애니메이터가 모델을 처음부터 다시 만들어야 했다. FlipMove는 모델링, 리토폴로지, 텍스처링, 검수로 이어지는 복잡한 단계를 자동화해 전문 스튜디오 기준을 맞춘다. 제작 주기가 짧아지면 크리에이티브 팀은 더 빨리 반복하고 캐릭터 연기와 세계관 구축에 더 힘을 쏟을 수 있다."
           },
           {
             "t": "p",
-            "x": "최근작으로 The Monkey와 Netflix의 The Rip이 있는 Stars Collective는 생성형 AI 중심 스튜디오를 꾸리는 중이다."
+            "x": "이번 업데이트는 지난달 처음 나온 FlipMove의 후속이다. 당시 Animaj는 승인된 애니마틱에서 최종 애니메이션까지 제작 단계를 잇는 통합 시스템을 내놨다. Sketch-to-Pose, Motion-In-Betweening 같은 기존 도구를 합친 이 플랫폼에는 Animatic-to-Layout 기능과, 감독 노트를 수정된 3D Blender 장면으로 바꾸는 자동 리테이크도 있다. 리테이크는 이십 분이 아니라 이 분이면 끝난다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Ichi the Killer gets an\nAI-driven animated adaptation",
-          "body": "Stars Collective and C-C Entertainment plan to use AI tools at every stage of the new Ichi the Killer adaptation.",
-          "mini_headline": "Ichi the Killer goes AI-animated",
+          "headline": "Animaj's FlipMove now builds\n3D assets in Blender",
+          "body": "In Blender, Animaj's FlipMove turns 2D designs into production-ready 3D elements, cutting creation time by over 90%.",
+          "mini_headline": "FlipMove adds 3D asset generation",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-                "cap": "A panel from the original 'Ichi the Killer' manga. Hideo Yamamoto"
+                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
               },
               {
                 "t": "p",
-                "x": "Hideo Yamamoto's Ichi the Killer is headed back to the screen. Los Angeles-based Stars Collective and Japan's C-C Entertainment are developing an animated adaptation of the manga that inspired Takashi Miike's notoriously bloody 2001 yakuza film."
+                "x": "Animaj has expanded its proprietary, artist-led AI animation workflow, FlipMove, by introducing a new 3D Asset Generation capability designed to streamline production pipelines while keeping creators in full control."
               },
               {
                 "t": "p",
-                "x": "The partners say they are currently exploring the project's creative approach and animation style, but that they will draw directly from Yamamoto's manga and plan to use AI tools at all stages of production."
+                "x": "Operating directly inside Blender, the system’s agent converts original 2D designs into editable 3D models featuring clean topology, accurate UV mapping, high-grade textures, and visual alignment with a series' specific artistic direction. According to the next-generation media company, this technology slashes the time required to transform an existing 2D concept into a finished 3D asset by over 90%."
               },
               {
                 "t": "p",
-                "x": "\"And now, seeing them reborn through AI after all these years… I'm genuinely excited!\" Yamamoto said in a statement."
+                "x": "While conventional image-to-3D generators often yield dense, unstructured meshes with baked-in lighting and generic aesthetics—forcing animators to rebuild models from the ground up—FlipMove automates the complex stages of modeling, retopology, texturing, and review to meet professional studio standards. By shortening these production cycles, the tool allows creative teams to iterate faster and dedicate more effort to character performance and world-building."
               },
               {
                 "t": "p",
-                "x": "Stars Collective, whose recent credits include The Monkey and Netflix's The Rip, is building a studio focused on generative AI."
+                "x": "The update builds upon FlipMove’s initial launch last month, when Animaj introduced the unified system to link production phases from an approved animatic to final animation. Integrating earlier tools like Sketch-to-Pose and Motion-In-Betweening, the platform also features Animatic-to-Layout functions and automated retakes that convert director notes into revised 3D Blender scenes in two minutes instead of twenty."
               }
             ]
           }
         },
         "ko": {
-          "headline": "이치 더 킬러,\nAI-driven 애니화",
-          "body": "두 제작사는 이치 더 킬러 새 애니 제작 전 과정에 AI 도구를 쓸 계획이다.",
-          "mini_headline": "이치 더 킬러, AI 애니메이션으로",
+          "headline": "FlipMove 3D 에셋\nBlender에서 만든다",
+          "body": "FlipMove는 Blender에서 2D를 3D로 바꿔 시간을 90% 넘게 줄인다.",
+          "mini_headline": "Animaj FlipMove, 3D 에셋 생성 추가",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-                "cap": "원작 만화 '이치 더 킬러(Ichi the Killer)'의 한 장면. Hideo Yamamoto"
+                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
               },
               {
                 "t": "p",
-                "x": "Hideo Yamamoto의 '이치 더 킬러(Ichi the Killer)'가 다시 스크린에 돌아온다. 로스앤젤레스의 Stars Collective와 일본 C-C Entertainment가 이 만화를 애니메이션으로 옮기고 있다. 미이케 다카시(Takashi Miike) 감독이 2001년 내놓은, 잔혹하기로 악명 높은 야쿠자 영화의 원작이다."
+                "x": "Animaj는 아티스트가 주도하는 자체 AI 애니메이션 워크플로 FlipMove에 새 3D Asset Generation 기능을 더했다. 창작자가 통제권을 온전히 쥔 채로 제작 파이프라인을 간소화하도록 설계했다."
               },
               {
                 "t": "p",
-                "x": "두 회사는 아직 창작 방향과 애니메이션 스타일을 찾는 중이지만, Yamamoto의 만화를 그대로 바탕으로 삼고 제작 전 단계에 AI 도구를 쓰겠다고 밝혔다."
+                "x": "이 시스템은 Blender 안에서 바로 돌아간다. 시스템의 에이전트가 원본 2D 디자인을 편집 가능한 3D 모델로 바꾸는데, 모델은 깔끔한 토폴로지와 정확한 UV 매핑, 고품질 텍스처를 갖추고 시리즈 고유의 아트 디렉션에 시각적으로 맞춰진다. 이 차세대 미디어 기업은 기존 2D 콘셉트를 완성된 3D 에셋으로 만드는 시간이 90% 넘게 줄어든다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "\"그리고 이제 그 오랜 세월이 지나 AI를 통해 다시 태어나는 모습을 보니… 정말 설렌다!\" Yamamoto가 성명에서 밝힌 소감이다."
+                "x": "기존 image-to-3D 생성기는 조명이 구워진 조밀하고 구조 없는 메시에 평범한 미감을 내놓을 때가 많아 애니메이터가 모델을 처음부터 다시 만들어야 했다. FlipMove는 모델링, 리토폴로지, 텍스처링, 검수로 이어지는 복잡한 단계를 자동화해 전문 스튜디오 기준을 맞춘다. 제작 주기가 짧아지면 크리에이티브 팀은 더 빨리 반복하고 캐릭터 연기와 세계관 구축에 더 힘을 쏟을 수 있다."
               },
               {
                 "t": "p",
-                "x": "최근작으로 The Monkey와 Netflix의 The Rip이 있는 Stars Collective는 생성형 AI 중심 스튜디오를 꾸리는 중이다."
+                "x": "이번 업데이트는 지난달 처음 나온 FlipMove의 후속이다. 당시 Animaj는 승인된 애니마틱에서 최종 애니메이션까지 제작 단계를 잇는 통합 시스템을 내놨다. Sketch-to-Pose, Motion-In-Betweening 같은 기존 도구를 합친 이 플랫폼에는 Animatic-to-Layout 기능과, 감독 노트를 수정된 3D Blender 장면으로 바꾸는 자동 리테이크도 있다. 리테이크는 이십 분이 아니라 이 분이면 끝난다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "『殺し屋1』が\nAI-drivenでアニメ化",
-          "body": "両社は『殺し屋1』の新たなアニメ化で、制作の全段階にAIツールを使う計画だ。",
-          "mini_headline": "『殺し屋1』がAIアニメに",
+          "headline": "FlipMoveが3D資産\nBlender内で生成",
+          "body": "AnimajのFlipMoveはBlenderで2Dを3D化し、時間を90%超短縮する。",
+          "mini_headline": "FlipMoveに3Dアセット生成",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-                "cap": "原作漫画『殺し屋1(Ichi the Killer)』の一コマ。Hideo Yamamoto"
+                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
               },
               {
                 "t": "p",
-                "x": "Hideo Yamamotoの『殺し屋1(Ichi the Killer)』が再び映像化される。ロサンゼルスを拠点とするStars Collectiveと日本のC-C Entertainmentが、三池崇史(Takashi Miike)監督による悪名高い血みどろの2001年のヤクザ映画の原作となったこの漫画のアニメ化を進めている。"
+                "x": "Animajは、アーティスト主導の独自AIアニメーションワークフローFlipMoveに新機能3D Asset Generationを加えた。クリエイターが完全な主導権を保ったまま制作パイプラインを効率化するための機能だ。"
               },
               {
                 "t": "p",
-                "x": "両社は現在、作品のクリエイティブな方向性とアニメーションのスタイルを検討中だが、Yamamotoの漫画を直接の下敷きとし、制作の全段階でAIツールを使う計画だという。"
+                "x": "Blender内で直接動作するこのシステムのエージェントは、オリジナルの2Dデザインを編集可能な3Dモデルに変換する。モデルはクリーンなトポロジー、正確なUVマッピング、高品質なテクスチャを備え、シリーズ固有のアートディレクションと視覚的に揃う。この次世代メディア企業によると、既存の2Dコンセプトを完成した3Dアセットにする時間を90%以上短縮できる。"
               },
               {
                 "t": "p",
-                "x": "「そして今、長い年月を経てAIによって彼らが生まれ変わるのを見て…本当にワクワクしている!」とYamamotoは声明で述べた。"
+                "x": "従来のimage-to-3D生成ツールは、ライティングが焼き込まれた高密度で構造のないメッシュや没個性な見た目を生みがちで、アニメーターはモデルを一から作り直す必要があった。FlipMoveはモデリング、リトポロジー、テクスチャリング、レビューという複雑な工程を自動化し、プロのスタジオ基準を満たす。制作サイクルが短くなることで、クリエイティブチームはより速く試行を重ね、キャラクターの演技や世界観づくりにより力を注げる。"
               },
               {
                 "t": "p",
-                "x": "最近の作品に『The Monkey』やNetflixの『The Rip』があるStars Collectiveは、生成AIに特化したスタジオを構築している。"
+                "x": "今回のアップデートは、先月のFlipMove初公開を土台にしている。Animajはその際、承認済みのアニマティックから最終アニメーションまで制作工程をつなぐ統合システムを発表した。Sketch-to-PoseやMotion-In-Betweeningといった既存ツールを統合したこのプラットフォームは、Animatic-to-Layout機能や、監督のメモを修正済みの3D Blenderシーンに変換する自動リテイクも備え、その所要時間は二十分ではなく二分だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "《杀手阿一》将由\nAI-driven动画改编",
-          "body": "两家公司计划在《杀手阿一》新动画改编的每个制作阶段使用AI工具。",
-          "mini_headline": "《杀手阿一》改编为AI动画",
+          "headline": "FlipMove生成3D资产\n直接在Blender中",
+          "body": "Animaj的FlipMove在Blender中把2D设计转为3D元素，耗时缩短逾90%。",
+          "mini_headline": "FlipMove新增3D资产生成",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-                "cap": "原作漫画《杀手阿一》（Ichi the Killer）中的一格画面。Hideo Yamamoto"
+                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
               },
               {
                 "t": "p",
-                "x": "Hideo Yamamoto的《杀手阿一》（Ichi the Killer）将重返银幕。总部位于洛杉矶的Stars Collective与日本的C-C Entertainment正在开发这部漫画的动画改编版本，该漫画曾催生三池崇史（Takashi Miike）2001年那部以血腥著称的黑帮电影。"
+                "x": "Animaj扩展了其自研、以艺术家为主导的AI动画工作流FlipMove，推出全新3D Asset Generation功能，旨在简化制作流程，同时让创作者保有完全控制权。"
               },
               {
                 "t": "p",
-                "x": "两家公司表示，目前仍在探索项目的创作方向和动画风格，但将直接取材于Yamamoto的漫画，并计划在制作的所有阶段使用AI工具。"
+                "x": "该系统的智能体直接在Blender内运行，可将原始2D设计转换为可编辑的3D模型，具备干净的拓扑、精确的UV映射和高品质纹理，并在视觉上契合系列特定的美术方向。据这家新一代媒体公司称，这项技术可将现有2D概念转化为成品3D资产所需的时间缩短90%以上。"
               },
               {
                 "t": "p",
-                "x": "“而现在，时隔多年看到他们借助AI重生……我真的很兴奋！”Yamamoto在声明中说。"
+                "x": "传统image-to-3D生成器往往产出密集、无结构、烘焙了光照且风格平庸的网格，迫使动画师从头重建模型；FlipMove则将建模、重拓扑、贴图和审核等复杂环节自动化，以达到专业工作室标准。通过缩短制作周期，该工具让创意团队能更快迭代，把更多精力投入角色表演和世界观构建。"
               },
               {
                 "t": "p",
-                "x": "Stars Collective近期作品包括《The Monkey》和Netflix的《The Rip》，正在打造一家专注于生成式AI的工作室。"
+                "x": "此次更新建立在上月FlipMove首次发布的基础上，当时Animaj推出了这一统一系统，用于串联从已批准动态分镜到最终动画的各个制作阶段。该平台整合了Sketch-to-Pose和Motion-In-Betweening等早期工具，还提供Animatic-to-Layout功能和自动重拍功能，可将导演意见转化为修改后的3D Blender场景，用时两分钟而非二十分钟。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ichi the Killer tendrá una\nadaptación con IA (AI-driven)",
-          "body": "Stars Collective y C-C Entertainment planean usar IA en cada etapa de la nueva adaptación de Ichi the Killer.",
-          "mini_headline": "Ichi the Killer pasa a animación con IA",
+          "headline": "FlipMove de Animaj ya crea\nactivos 3D en Blender",
+          "body": "En Blender, FlipMove de Animaj convierte diseños 2D en elementos 3D y reduce el tiempo de creación más de un 90%.",
+          "mini_headline": "FlipMove suma generación de activos 3D",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-                "cap": "Una viñeta del manga original 'Ichi the Killer'. Hideo Yamamoto"
+                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
               },
               {
                 "t": "p",
-                "x": "Ichi the Killer, de Hideo Yamamoto, vuelve a la pantalla. Stars Collective, con sede en Los Ángeles, y la japonesa C-C Entertainment desarrollan una adaptación animada del manga que inspiró la película de yakuzas de 2001 de Takashi Miike, notoriamente sangrienta."
+                "x": "Animaj ha ampliado FlipMove, su flujo de trabajo propio de animación con AI dirigido por artistas, con una nueva función de 3D Asset Generation diseñada para agilizar los procesos de producción sin que los creadores pierdan el control."
               },
               {
                 "t": "p",
-                "x": "Los socios afirman que por ahora exploran el enfoque creativo y el estilo de animación del proyecto, pero que se basarán directamente en el manga de Yamamoto y planean usar herramientas de IA en todas las etapas de la producción."
+                "x": "Funcionando directamente dentro de Blender, el agente del sistema convierte diseños 2D originales en modelos 3D editables con topología limpia, mapeado UV preciso, texturas de alta calidad y coherencia visual con la dirección artística específica de cada serie. Según la empresa de medios de nueva generación, esta tecnología reduce en más de un 90% el tiempo necesario para transformar un concepto 2D existente en un activo 3D terminado."
               },
               {
                 "t": "p",
-                "x": "\"Y ahora, verlos renacer a través de la IA después de todos estos años… ¡estoy realmente emocionado!\", dijo Yamamoto en un comunicado."
+                "x": "Mientras que los generadores image-to-3D convencionales suelen producir mallas densas y desestructuradas, con iluminación integrada y una estética genérica —lo que obliga a los animadores a reconstruir los modelos desde cero—, FlipMove automatiza las complejas etapas de modelado, retopología, texturizado y revisión para cumplir los estándares de un estudio profesional. Al acortar estos ciclos de producción, la herramienta permite a los equipos creativos iterar más rápido y dedicar más esfuerzo a la interpretación de los personajes y a la construcción de mundos."
               },
               {
                 "t": "p",
-                "x": "Stars Collective, cuyos créditos recientes incluyen The Monkey y The Rip de Netflix, está construyendo un estudio centrado en la IA generativa."
+                "x": "La actualización amplía el lanzamiento inicial de FlipMove el mes pasado, cuando Animaj presentó el sistema unificado para conectar las fases de producción desde un animatic aprobado hasta la animación final. Además de integrar herramientas anteriores como Sketch-to-Pose y Motion-In-Betweening, la plataforma ofrece funciones de Animatic-to-Layout y retomas automatizadas que convierten las notas del director en escenas 3D de Blender revisadas en dos minutos en lugar de veinte."
               }
             ]
           }
@@ -1417,125 +1511,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "이치 더 킬러,\nAI-driven 애니화",
-          "body": "두 제작사는 새 이치 더 킬러 애니 제작의 모든 단계에 AI 도구를 쓸 계획이다.",
-          "mini_headline": "이치 더 킬러, AI 애니메이션으로",
+          "headline": "FlipMove 3D 에셋\nBlender에서 만든다",
+          "body": "FlipMove는 Blender에서 2D를 3D로 바꿔 시간을 90% 넘게 줄인다.",
+          "mini_headline": "Animaj FlipMove, 3D 에셋 생성 추가",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-                "cap": "원작 만화 '이치 더 킬러(Ichi the Killer)'의 한 장면. Hideo Yamamoto"
+                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
               },
               {
                 "t": "p",
-                "x": "Hideo Yamamoto의 '이치 더 킬러(Ichi the Killer)'가 다시 스크린으로 돌아온다. 로스앤젤레스에 기반을 둔 Stars Collective와 일본의 C-C Entertainment는 미이케 다카시(Takashi Miike) 감독의 잔혹하기로 악명 높은 2001년 야쿠자 영화의 원작이 된 이 만화를 애니메이션으로 각색하고 있다."
+                "x": "Animaj는 아티스트 주도의 자체 AI 애니메이션 워크플로 FlipMove에 새로운 3D Asset Generation 기능을 더했다. 창작자가 통제권을 온전히 쥔 채 제작 파이프라인을 간소화하도록 설계한 기능이다."
               },
               {
                 "t": "p",
-                "x": "두 회사는 현재 프로젝트의 창작 방향과 애니메이션 스타일을 모색하고 있지만, Yamamoto의 만화를 직접 바탕으로 삼고 제작 전 단계에 AI 도구를 쓸 계획이라고 밝혔다."
+                "x": "Blender 안에서 바로 작동하는 이 시스템의 에이전트는 원본 2D 디자인을 편집 가능한 3D 모델로 바꾼다. 모델은 깔끔한 토폴로지, 정확한 UV 매핑, 고품질 텍스처를 갖추고 시리즈 고유의 아트 디렉션과 시각적으로 맞춰진다. 이 차세대 미디어 기업에 따르면, 기존 2D 콘셉트를 완성된 3D 에셋으로 만드는 데 드는 시간이 90% 넘게 줄어든다."
               },
               {
                 "t": "p",
-                "x": "\"그리고 이제 그 오랜 세월이 지나 AI를 통해 다시 태어나는 모습을 보니… 정말 설렌다!\" Yamamoto는 성명에서 이렇게 말했다."
+                "x": "기존 image-to-3D 생성기는 조명이 구워진 조밀하고 구조 없는 메시와 평범한 미감을 내놓는 경우가 많아 애니메이터가 모델을 처음부터 다시 만들어야 했다. FlipMove는 모델링, 리토폴로지, 텍스처링, 검수라는 복잡한 단계를 자동화해 전문 스튜디오 기준을 맞춘다. 제작 주기를 줄여 크리에이티브 팀이 더 빠르게 반복하고 캐릭터 연기와 세계관 구축에 더 힘을 쏟게 한다."
               },
               {
                 "t": "p",
-                "x": "최근작으로 The Monkey와 Netflix의 The Rip을 둔 Stars Collective는 생성형 AI 중심 스튜디오를 구축하고 있다."
+                "x": "이번 업데이트는 지난달 FlipMove의 첫 출시를 잇는다. 당시 Animaj는 승인된 애니마틱부터 최종 애니메이션까지 제작 단계를 잇는 통합 시스템을 선보였다. Sketch-to-Pose, Motion-In-Betweening 같은 기존 도구를 통합한 이 플랫폼은 Animatic-to-Layout 기능과, 감독 노트를 수정된 3D Blender 장면으로 바꾸는 자동 리테이크도 갖췄다. 리테이크는 이십 분 대신 이 분 만에 끝난다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "『殺し屋1』が\nAI-drivenでアニメ化",
-          "body": "両社は『殺し屋1』の新たなアニメ化で、制作の全段階にAIツールを使う計画だ。",
-          "mini_headline": "『殺し屋1』がAIアニメに",
+          "headline": "FlipMoveが3D資産\nBlender内で生成",
+          "body": "AnimajのFlipMoveはBlenderで2Dを3D化し、時間を90%超短縮する。",
+          "mini_headline": "FlipMoveに3Dアセット生成",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-                "cap": "原作漫画『殺し屋1(Ichi the Killer)』の一コマ。Hideo Yamamoto"
+                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
               },
               {
                 "t": "p",
-                "x": "Hideo Yamamotoの『殺し屋1(Ichi the Killer)』が再び映像化される。ロサンゼルスを拠点とするStars Collectiveと日本のC-C Entertainmentが、三池崇史(Takashi Miike)監督による悪名高い血みどろの2001年のヤクザ映画の原作となったこの漫画のアニメ化を進めている。"
+                "x": "Animajは、アーティスト主導の独自AIアニメーションワークフローFlipMoveに新機能3D Asset Generationを加えた。クリエイターが完全な主導権を保ったまま制作パイプラインを効率化するための機能だ。"
               },
               {
                 "t": "p",
-                "x": "両社は現在、作品のクリエイティブな方向性とアニメーションのスタイルを検討中だが、Yamamotoの漫画を直接の下敷きとし、制作の全段階でAIツールを使う計画だという。"
+                "x": "Blender内で直接動作するこのシステムのエージェントは、オリジナルの2Dデザインを編集可能な3Dモデルに変換する。モデルはクリーンなトポロジー、正確なUVマッピング、高品質なテクスチャを備え、シリーズ固有のアートディレクションと視覚的に揃う。この次世代メディア企業によると、既存の2Dコンセプトを完成した3Dアセットにする時間を90%以上短縮できる。"
               },
               {
                 "t": "p",
-                "x": "「そして今、長い年月を経てAIによって彼らが生まれ変わるのを見て…本当にワクワクしている!」とYamamotoは声明で述べた。"
+                "x": "従来のimage-to-3D生成ツールは、ライティングが焼き込まれた高密度で構造のないメッシュや没個性な見た目を生みがちで、アニメーターはモデルを一から作り直す必要があった。FlipMoveはモデリング、リトポロジー、テクスチャリング、レビューという複雑な工程を自動化し、プロのスタジオ基準を満たす。制作サイクルが短くなることで、クリエイティブチームはより速く試行を重ね、キャラクターの演技や世界観づくりにより力を注げる。"
               },
               {
                 "t": "p",
-                "x": "最近の作品に『The Monkey』やNetflixの『The Rip』があるStars Collectiveは、生成AIに特化したスタジオを構築している。"
+                "x": "今回のアップデートは、先月のFlipMove初公開を土台にしている。Animajはその際、承認済みのアニマティックから最終アニメーションまで制作工程をつなぐ統合システムを発表した。Sketch-to-PoseやMotion-In-Betweeningといった既存ツールを統合したこのプラットフォームは、Animatic-to-Layout機能や、監督のメモを修正済みの3D Blenderシーンに変換する自動リテイクも備え、その所要時間は二十分ではなく二分だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "《杀手阿一》将由\nAI-driven动画改编",
-          "body": "两家公司计划在《杀手阿一》新动画改编的每个制作阶段使用AI工具。",
-          "mini_headline": "《杀手阿一》改编为AI动画",
+          "headline": "FlipMove生成3D资产\n直接在Blender中",
+          "body": "Animaj的FlipMove在Blender中把2D设计转为3D元素，耗时缩短逾90%。",
+          "mini_headline": "FlipMove新增3D资产生成",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-                "cap": "原作漫画《杀手阿一》（Ichi the Killer）中的一格画面。Hideo Yamamoto"
+                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
               },
               {
                 "t": "p",
-                "x": "Hideo Yamamoto的《杀手阿一》（Ichi the Killer）将重返银幕。总部位于洛杉矶的Stars Collective与日本的C-C Entertainment正在开发这部漫画的动画改编版本，该漫画曾催生三池崇史（Takashi Miike）2001年那部以血腥著称的黑帮电影。"
+                "x": "Animaj扩展了其自研、以艺术家为主导的AI动画工作流FlipMove，推出全新3D Asset Generation功能，旨在简化制作流程，同时让创作者保有完全控制权。"
               },
               {
                 "t": "p",
-                "x": "两家公司表示，目前仍在探索项目的创作方向和动画风格，但将直接取材于Yamamoto的漫画，并计划在制作的所有阶段使用AI工具。"
+                "x": "该系统的智能体直接在Blender内运行，可将原始2D设计转换为可编辑的3D模型，具备干净的拓扑、精确的UV映射和高品质纹理，并在视觉上契合系列特定的美术方向。据这家新一代媒体公司称，这项技术可将现有2D概念转化为成品3D资产所需的时间缩短90%以上。"
               },
               {
                 "t": "p",
-                "x": "“而现在，时隔多年看到他们借助AI重生……我真的很兴奋！”Yamamoto在声明中说。"
+                "x": "传统image-to-3D生成器往往产出密集、无结构、烘焙了光照且风格平庸的网格，迫使动画师从头重建模型；FlipMove则将建模、重拓扑、贴图和审核等复杂环节自动化，以达到专业工作室标准。通过缩短制作周期，该工具让创意团队能更快迭代，把更多精力投入角色表演和世界观构建。"
               },
               {
                 "t": "p",
-                "x": "Stars Collective近期作品包括《The Monkey》和Netflix的《The Rip》，正在打造一家专注于生成式AI的工作室。"
+                "x": "此次更新建立在上月FlipMove首次发布的基础上，当时Animaj推出了这一统一系统，用于串联从已批准动态分镜到最终动画的各个制作阶段。该平台整合了Sketch-to-Pose和Motion-In-Betweening等早期工具，还提供Animatic-to-Layout功能和自动重拍功能，可将导演意见转化为修改后的3D Blender场景，用时两分钟而非二十分钟。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ichi the Killer tendrá una\nadaptación con IA (AI-driven)",
-          "body": "Stars Collective y C-C Entertainment planean usar IA en cada etapa de la nueva adaptación de Ichi the Killer.",
-          "mini_headline": "Ichi the Killer pasa a animación con IA",
+          "headline": "FlipMove de Animaj ya crea\nactivos 3D en Blender",
+          "body": "En Blender, FlipMove de Animaj convierte diseños 2D en elementos 3D y reduce el tiempo de creación más de un 90%.",
+          "mini_headline": "FlipMove suma generación de activos 3D",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/image001.jpg?w=1296&h=730&crop=1",
-                "cap": "Una viñeta del manga original 'Ichi the Killer'. Hideo Yamamoto"
+                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
               },
               {
                 "t": "p",
-                "x": "Ichi the Killer, de Hideo Yamamoto, vuelve a la pantalla. Stars Collective, con sede en Los Ángeles, y la japonesa C-C Entertainment desarrollan una adaptación animada del manga que inspiró la película de yakuzas de 2001 de Takashi Miike, notoriamente sangrienta."
+                "x": "Animaj ha ampliado FlipMove, su flujo de trabajo propio de animación con AI dirigido por artistas, con una nueva función de 3D Asset Generation diseñada para agilizar los procesos de producción sin que los creadores pierdan el control."
               },
               {
                 "t": "p",
-                "x": "Los socios afirman que por ahora exploran el enfoque creativo y el estilo de animación del proyecto, pero que se basarán directamente en el manga de Yamamoto y planean usar herramientas de IA en todas las etapas de la producción."
+                "x": "Funcionando directamente dentro de Blender, el agente del sistema convierte diseños 2D originales en modelos 3D editables con topología limpia, mapeado UV preciso, texturas de alta calidad y coherencia visual con la dirección artística específica de cada serie. Según la empresa de medios de nueva generación, esta tecnología reduce en más de un 90% el tiempo necesario para transformar un concepto 2D existente en un activo 3D terminado."
               },
               {
                 "t": "p",
-                "x": "\"Y ahora, verlos renacer a través de la IA después de todos estos años… ¡estoy realmente emocionado!\", dijo Yamamoto en un comunicado."
+                "x": "Mientras que los generadores image-to-3D convencionales suelen producir mallas densas y desestructuradas, con iluminación integrada y una estética genérica —lo que obliga a los animadores a reconstruir los modelos desde cero—, FlipMove automatiza las complejas etapas de modelado, retopología, texturizado y revisión para cumplir los estándares de un estudio profesional. Al acortar estos ciclos de producción, la herramienta permite a los equipos creativos iterar más rápido y dedicar más esfuerzo a la interpretación de los personajes y a la construcción de mundos."
               },
               {
                 "t": "p",
-                "x": "Stars Collective, cuyos créditos recientes incluyen The Monkey y The Rip de Netflix, está construyendo un estudio centrado en la IA generativa."
+                "x": "La actualización amplía el lanzamiento inicial de FlipMove el mes pasado, cuando Animaj presentó el sistema unificado para conectar las fases de producción desde un animatic aprobado hasta la animación final. Además de integrar herramientas anteriores como Sketch-to-Pose y Motion-In-Betweening, la plataforma ofrece funciones de Animatic-to-Layout y retomas automatizadas que convierten las notas del director en escenas 3D de Blender revisadas en dos minutos en lugar de veinte."
               }
             ]
           }

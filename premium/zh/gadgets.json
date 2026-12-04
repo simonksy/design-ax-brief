@@ -14293,6 +14293,117 @@
           "x": "在你高亮、划线或圈选文字时，Scribe会把批注拉直并吸附到位，让PDFs也保持整洁。今天的更新还加入了手写便利贴，以及可扩大PDFs页边距、留出更多笔记空间的双指缩放手势。"
         }
       ]
+    },
+    "gadgets/china-robot-emotion-offswitch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "中国希望其人形机器人能够通过一个按钮关闭情感。中国工业和信息化部（Ministry of Industry and Information Technology）于12月2日提出一项新的强制性标准，将为用于家庭照护、育儿和养老的人形陪伴机器人制定伦理准则。"
+        },
+        {
+          "t": "p",
+          "x": "机器人从开机那一刻起，就必须持续提醒人们自己是机器人。它们在进行任何“亲密身体互动”前须获得明确同意，不得被设计成制造情感依赖，并且必须具备“一键关闭情感模式功能”。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+          "cap": "Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "机器人在收集任何数据前须获得同意，对人脸和声音识别等生物特征数据进行加密，定期删除存储的数据，并在报废时将其永久清除。"
+        },
+        {
+          "t": "p",
+          "x": "今年夏天早些时候，中国禁止了面向儿童的AI陪伴产品。Tencent在2024年的一项调查发现，98%的受访者愿意尝试AI陪伴。据Counterpoint Research称，中国占全球人形机器人市场的90%以上。草案公开征求意见截至12月9日。"
+        }
+      ]
+    },
+    "gadgets/meta-muse-smartphone-weigh": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Bloomberg的Mark Gurman报道称，Meta如今对一款以Muse AI代理为核心的“类智能手机”设备持开放态度。"
+        },
+        {
+          "t": "img",
+          "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+          "cap": "Meta的Muse Charm"
+        },
+        {
+          "t": "p",
+          "x": "该公司本周推出了售价$299的Muse Charm，配备约2英寸屏幕。在被问及像手机那样带屏幕的更大矩形设备时，Meta CTO Andrew Bosworth表示“我会考虑”。他将Meta的计划描述为以AI代理为核心的设备“星座”。"
+        },
+        {
+          "t": "p",
+          "x": "多年来，Meta断断续续地研发智能手表；Bosworth表示，有了Muse，这个想法“完全说得通”。他还表示，已停产的Portal“非常适合Muse”。"
+        },
+        {
+          "t": "p",
+          "x": "Bosworth承认Meta在AI上把握错了时机，但当Muse的方向明确后，公司此前打造却从未发布的产品被重新排上日程。他正在准备一份题为“2027: It's All About Muse”的员工备忘录。"
+        }
+      ]
+    },
+    "gadgets/eth-apple-roam-robotdog-alps": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+          "cap": "来源=YouTube(leggedrobotics)"
+        },
+        {
+          "t": "video",
+          "yt": "FG5OOvb7YL0"
+        },
+        {
+          "t": "p",
+          "x": "一款利用人工智能（AI）自主判断路线、在阿尔卑斯山脉崎岖山路上行进10km以上的机器狗亮相。"
+        },
+        {
+          "t": "p",
+          "x": "由瑞士苏黎世联邦理工学院与Apple联合研究团队开发的自主导航技术“ROAM”，结合了OpenAI的GPT-4与基于强化学习的机器人控制技术。以往的机器人主要依据地形的高低和形状判断能否通行，而ROAM则利用AI把握周边状况乃至潜在的危险因素。"
+        },
+        {
+          "t": "p",
+          "x": "它从摄像头拍摄的图像中区分碎石路、岩石、水等，并将各自的危险程度反映到地形图上，从而确定安全的移动路线和落脚位置。借此，它能把人体模型识别为人并绕开，或读懂施工告示牌后绕行。"
+        },
+        {
+          "t": "p",
+          "x": "在真实的阿尔卑斯山脉中，它从海拔3000m以上的地点出发，走完了高差达1220m的10.1km山路。在施工路段曾两次需要人工介入，但在整个任务执行时间中有96.7%是自主行进的。研究团队认为，由于ROAM无需针对不同环境进行额外训练即可运行，有望为机器人在复杂且难以预测的真实环境中的安全自主导航作出贡献。"
+        }
+      ]
+    },
+    "gadgets/snap-specs-us-shipping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Snap宣布，售价$2,195的Specs AR智能眼镜预订订单今天开始发货，其LA快闪店也即刻提供“有限数量”现货。眼镜本身集成了完整的计算平台，可投射彩色显示画面，支持语音或手势追踪操作。眼镜将提供两种尺寸，其中138克、52mm 版本率先发货。"
+        },
+        {
+          "t": "p",
+          "x": "眼镜还配备12MP 摄像头，但Snap强调其不使用人脸识别，并表示录像或拍照时“镜框中央醒目的外部LED会亮起”。蜂窝版的充电盒可直接连接运营商，包括US的Verizon、UK的EE和法国的Orange。"
+        },
+        {
+          "t": "p",
+          "x": "在The Verge此前的上手体验中，51度视场角略显局限。用户可通过内置浏览器使用YouTube，或使用NBA Hoops Lab AR滤镜；合作伙伴还包括Spotify、Tripadvisor，以及宣传新Avengers电影的滤镜。与Meta和Google的智能眼镜一样，Specs也配有AI助手，可用“Hey Specs”等语音指令唤起，但上手体验中响应略慢。"
+        },
+        {
+          "t": "p",
+          "x": "Snap预计将于2027年初开始发货新订单。据Snap介绍，眼镜采用双Snapdragon处理器、六摄像头组合、128GB 存储，混合使用续航最长四小时。"
+        }
+      ]
     }
   }
 }

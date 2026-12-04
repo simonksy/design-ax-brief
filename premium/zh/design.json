@@ -14601,6 +14601,138 @@
           "x": "定价改为含AI点数的免费增值网页模式，按年计费：Plus每月$18，Pro每月$35，Team每席位每月$55。"
         }
       ]
+    },
+    "design/design-miricanvas-ai-connector": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Miridih旗下视觉传播平台“MiriCanvas”正式推出“AI连接器”，用户可在AI工具中使用MiriCanvas模板制作和编辑设计。"
+        },
+        {
+          "t": "p",
+          "x": "据该公司3日介绍，基于MCP(Model Context Protocol)的AI连接器已完成在ChatGPT的官方上架，可直接从插件连接。在ChatGPT、Claude等工具中连接MiriCanvas后，输入演示文稿、卡片新闻、海报的内容，AI会理解对话语境、规划结构并推荐模板。"
+        },
+        {
+          "t": "p",
+          "x": "用户选择模板后，系统会以设计师制作的模板为基础自动完成设计初稿。简单修改可通过对话框内的“即时编辑”完成，调整结构、篇幅等复杂操作则可通过在AI对话框中输入或在MiriCanvas编辑器中完善。编辑器自主研发的AI引擎会分析图标、插画等约5000万个设计元素及风格调性，推荐合适的元素。"
+        },
+        {
+          "t": "img",
+          "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
+          "cap": "MiriCanvas正式推出联动ChatGPT·Claude的“AI连接器”"
+        },
+        {
+          "t": "p",
+          "x": "核心功能演示文稿制作支持：▲附上备忘录、会议记录、策划书的文本或链接，或PPTX·PDF·CSV文件后，提炼要点并构成章节和图示 ▲将表格和数据可视化为图表 ▲按所需篇幅压缩页数等。Pro套餐订阅用户还可登记公司或机构的模板，制作符合品牌的设计。Miridih的使用数据分析显示，使用AI连接器从生成演示文稿初稿到下载所需时间的中位数约为9分钟，缩短至在编辑器中从模板开始时（约73分钟）的1/8左右。"
+        },
+        {
+          "t": "p",
+          "x": "MiriCanvas计划持续扩大联动的AI服务，并拓展功能，使AI连接器的设计也能用于印刷品和实物商品制作。Claude中也将支持无需输入地址、仅通过搜索即可连接。AI连接器面向所有MiriCanvas注册用户开放，与套餐无关，连接方法可在官网“推荐功能”中查看。"
+        },
+        {
+          "t": "p",
+          "x": "Miridih代表Kang Chang-seok表示：“即使AI性能不断提升，把脑海中构想的设计准确地用语言表达出来依然很难。”他还说：“我们将通过由AI在人工制作的模板上起草初稿、再由用户亲自完善的设计自动化，让任何人都能轻松做出自然的成果。”"
+        }
+      ]
+    },
+    "design/figma-design-system-drift": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "生成的代码看起来可能没问题，却丢失了让设计系统可维护的那些关联。Figma的AI & 设计系统产品架构师TJ Pitre表示，大多数组件库里都藏着脱离的实例，或本应是令牌、如今却成了hex值的颜色——而一旦有智能体参与，这种漂移会扩散得快得多。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
+          "cap": "两个按钮是同一组件的实例，看起来完全相同。在这个示例中，右侧按钮的填充绑定被刻意移除，留下了硬编码的颜色。"
+        },
+        {
+          "t": "p",
+          "x": "智能体就像一位不会提问的新工程师，因此他把上下文分为五层来记录：令牌、组件、组合、产品政策和工程规范。如果没有对组件的明确引用，智能体可能会新建一个按钮，而不是导入已有的那个。"
+        },
+        {
+          "t": "p",
+          "x": "他会检查两端：在Figma中检查所有变体和状态的变量绑定，在代码中检查导入和令牌引用。类型、lint规则和测试能发现其中大部分问题；需要判断的部分则写进面向Figma智能体的指南。他的建议是：从一个组件开始，生成一个小示例，再把反复出现的错误变成一项检查。"
+        }
+      ]
+    },
+    "design/google-gradient-energy-redesign": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "重新设计的渐变‘G’图标于2025年5月推出，这套新品牌形象已逐步扩展到Google的所有产品。Google Design本周全面介绍了其“十年来最全面的设计改版”，目标是“在不失去人们所信任的熟悉感的前提下，为AI时代更新其全球形象”。"
+        },
+        {
+          "t": "p",
+          "x": "统一的隐喻是能量：“用半透明图层、明亮的色彩和响应式渐变来提示软件何时在聆听、推理并准备好提供帮助”，这在Gemini应用、AI Mode的加载指示器和Circle to Search中都能看到。核心品牌色通过色相偏移（hue-shifting）与高亮度的对应色搭配——“红色弯向温暖的粉色，蓝色转向电光青色。”"
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
+        },
+        {
+          "t": "p",
+          "x": "Google不再要求每个应用都使用四色处理；用户测试显示，单独突出一种主导色能让人们识别Google Workspace应用的速度快20%。图标轮廓呼应了Pixel硬件和Search栏的曲线，“Google”文字标识现在使用Google Sans Flex，并搭配更明亮的标志性色彩。"
+        },
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
+        }
+      ]
+    },
+    "design/figma-multiplayer-agent-security": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "对不可信代码做沙箱隔离并不新鲜，但赋予它在共享文件中代表用户行事的权限却是另一回事。Figma介绍了它如何针对两类威胁，对Figma Make和Figma智能体中的智能体进行隔离和限制：一是违背用户意图行事的未对齐智能体，二是利用共享文件内容获取其他编辑者凭据的恶意协作者。"
+        },
+        {
+          "t": "p",
+          "x": "每个提示都会获得一个范围严格限定的FigJWT，这是由AgentControl签发的签名令牌，其配置文件限制LLM、MCP和后端访问等能力；文件范围则把智能体限定在当前活动文件内。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+          "cap": "每个提示都会获得一个范围严格限定的FigJWT"
+        },
+        {
+          "t": "p",
+          "x": "默认情况下，沙箱只能向允许列表中的主机发送请求体；其他请求仅限GET、HEAD或OPTIONS，且URLs上限为10 KB。AI网关的FigJWTs在两小时后过期。每位用户在共享文件中都有各自的沙箱，因此某位编辑者的智能体只能使用该编辑者本人的OAuth连接。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
+          "cap": "共享文件，权限分离"
+        }
+      ]
+    },
+    "design/figma-chatgpt-canvas": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "nN06-Rq774Y"
+        },
+        {
+          "t": "p",
+          "x": "Figma 画布现已直接进入 ChatGPT"
+        },
+        {
+          "t": "p",
+          "x": "→ 在 ChatGPT 中与团队在画布上实时协作\n→ 选中任意元素，结合上下文进行构建\n→ 直接在 Figma 中自行编辑"
+        }
+      ]
     }
   }
 }

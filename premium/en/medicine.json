@@ -6703,6 +6703,121 @@
           "x": "Caristo Diagnostics CEO Steve Deitsch said: \"NICE's recommendation gives us a path to bring this new capability into everyday NHS care.\""
         }
       ]
+    },
+    "medicine/fda-ecri-ai-device-monitoring": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ECRI, a nonprofit organization advancing safe, evidence-based healthcare, has been awarded a contract from the U.S. Food and Drug Administration (FDA) Center for Devices and Radiological Health (CDRH) to build a real-world performance surveillance system for artificial intelligence (AI)-enabled medical devices and to provide independent device evaluations."
+        },
+        {
+          "t": "p",
+          "x": "ECRI will work with U.S. hospitals to track how AI-enabled devices perform once they are in clinical use, give healthcare organizations a public tool to document the performance, and conduct hands-on testing of select devices. FDA has authorized more than 1,600 AI-enabled medical devices in the U.S."
+        },
+        {
+          "t": "p",
+          "x": "ECRI will form a Clinical AI Advisory Group of hospitals from across the U.S. and analyze 12 months of real-world performance data, featured in a web-based monitoring tool with performance dashboards. National recruitment extends through March 2027."
+        },
+        {
+          "t": "p",
+          "x": "\"AI-enabled devices are entering hospitals faster than anyone can measure how well they work for real patients,\" said Marcus Schabacker, MD, PhD, President and CEO of ECRI. \"A device that performs well in premarket studies can behave differently across hospitals, patient populations, and workflows.\""
+        }
+      ]
+    },
+    "medicine/insilico-ism9528-first-dosing": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "In July 2026, Insilico announced the nomination of ISM9528, a potential first-in-class non-opioid pain candidate discovered in Abu Dhabi. Within four months, Insilico Medicine announced that the first-in-human dosing of ISM9528 was completed in an exploratory trial (NCT07932041), with founder and CEO Alex Zhavoronkov, PhD, enrolled as a volunteer."
+        },
+        {
+          "t": "p",
+          "x": "The early Phase 1, open-label, single ascending dose study was conducted at Yas Clinic Khalifa City in a single healthy volunteer. Across three dosing blocks spanning nine days, it evaluated single oral doses of 25 mg, 45 mg, and 90 mg. Preliminary pharmacokinetic assessments showed exposure proportional to the dose, with rapid absorption and a consistent half-life of approximately 9 hours."
+        },
+        {
+          "t": "p",
+          "x": "Insilico's Abu Dhabi team used its generative AI platforms, PandaOmics for target discovery and Chemistry42 for de novo molecular design, to engineer an oral, non-opioid small molecule capable of reaching the central nervous system."
+        },
+        {
+          "t": "p",
+          "x": "\"Pain offers a unique window for early human feedback because validated sensory models allow us to measure pharmacodynamic responses within hours rather than waiting years for chronic patient readouts,\" said Zhavoronkov."
+        }
+      ]
+    },
+    "medicine/humana-ochsner-priorauth-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+          "cap": "The headquarters of health insurance company Humana in Louisville, Ky."
+        },
+        {
+          "t": "p",
+          "x": "A new Humana pilot with Ochsner Health uses AI in the Louisiana-based system's electronic health record and prior authorization workflow to pull relevant clinical information and compare it with Humana's coverage policies, largely automating the request process. Humana is in discussions with other systems and is targeting a rollout in new sites in the first quarter of next year."
+        },
+        {
+          "t": "p",
+          "x": "Instead of staff manually compiling information from their EHR, AI in Ochsner's Epic system assembles the data needed for a prior authorization, flagging missing information before submission. Once sent to Humana, AI from Cohere Health compares the documentation against Humana's coverage policies, and requests that meet the criteria can be automatically approved."
+        },
+        {
+          "t": "p",
+          "x": "The pilot currently covers musculoskeletal surgeries, pain injections, spinal cord stimulators and diagnostic cardiac catheterization, and is only live at Ochsner. Humana will prioritize systems already using electronic prior authorization through Epic's payer platform."
+        }
+      ]
+    },
+    "medicine/ava-vaccination-assistant-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Vaccination rates against seasonal influenza in persons above 60 years are insufficient. Around 20% of primary care patients above 60 years of age show symptoms of mild cognitive impairment (MCI). This randomized controlled pilot study, conducted in five German primary care practices, assessed an AI-supported vaccination assistant (AVA), a voice-based LLM with retrieval-augmented generation."
+        },
+        {
+          "t": "p",
+          "x": "The intervention group received telephone-based vaccination counseling via AVA, whereas the control group received telephone-based counseling via primary care nurses. The mean age of the 93 participants was 74.9 years and 41% were male."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+          "cap": "Study flowchart of the pilot study."
+        },
+        {
+          "t": "p",
+          "x": "The interaction with AVA improved Complacency (mean difference = 0.89; 95% CI [0.24;1.54]). Seasonal influenza vaccination increased by 14.6% points in the intervention group (34.1% to 48.8%) and 11.6% points in the control group (51.2% to 62.8%; difference-in-differences, 3.0% points)."
+        },
+        {
+          "t": "p",
+          "x": "This pilot study provides exploratory evidence that AVA may improve vaccination readiness and vaccination rates in primary care patients above 60 with MCI. Confirmatory research is needed; the subsequent confirmatory trial is ongoing (DRKS00038562)."
+        }
+      ]
+    },
+    "medicine/openevidence-free-ehr-enterprise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+          "cap": "OpenEvidence's enterprise product combines outside medical evidence with patient information pulled from the EHR and an organization's own guidelines, pathways and protocols. (ismagilov/GettyImages)"
+        },
+        {
+          "t": "p",
+          "x": "OpenEvidence is making its enterprise AI platform available to health systems and practices nationwide, compatible with any certified electronic health record system and free of license and integration fees."
+        },
+        {
+          "t": "p",
+          "x": "The company launched a self-service portal, portal.openevidence.com, where health systems and practices can configure their EHR integrations, set up institutional access and business associate agreements. It has partnered with 500 health systems and provider groups; Johns Hopkins Medicine, Mount Sinai Health System and Cedars Sinai served as early deployment partners."
+        },
+        {
+          "t": "p",
+          "x": "The enterprise product combines outside medical evidence, synthesized from over 35 million peer-reviewed papers, licensed full-text journals, clinical practice guidelines and regulatory databases, with patient information pulled from the EHR and an organization's own guidelines, pathways and protocols."
+        },
+        {
+          "t": "p",
+          "x": "The company says roughly two-thirds of U.S. physicians use its platform; as of October, 1.2 million medical license-verified U.S. clinicians were using OpenEvidence, consulting it 45 million times in October alone."
+        },
+        {
+          "t": "p",
+          "x": "At Cedars-Sinai, which integrated the platform with Epic in May, more than 60% of OpenEvidence queries are now powered by contextual evidence from the EHR just six months after launch."
+        }
+      ]
     }
   }
 }

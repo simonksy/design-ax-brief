@@ -6703,6 +6703,121 @@
           "x": "Caristo Diagnostics首席执行官Steve Deitsch说：“NICE的推荐为我们把这项新能力引入NHS日常诊疗铺平了道路。”"
         }
       ]
+    },
+    "medicine/fda-ecri-ai-device-monitoring": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "致力于推动安全、循证医疗的非营利组织ECRI获得U.S. Food and Drug Administration（FDA）Center for Devices and Radiological Health（CDRH）的合同，将为人工智能AI-enabled医疗器械建立真实世界性能监测系统，并提供独立的器械评估。"
+        },
+        {
+          "t": "p",
+          "x": "ECRI将与U.S.医院合作，追踪AI-enabled器械投入临床使用后的表现，为医疗机构提供记录性能的公开工具，并对部分器械开展实测。FDA已在U.S.批准超过1,600款AI-enabled医疗器械。"
+        },
+        {
+          "t": "p",
+          "x": "ECRI将组建由U.S.各地医院组成的Clinical AI Advisory Group，分析12个月的真实世界性能数据，并通过带性能仪表盘的网页监测工具呈现。全国招募将持续到2027年三月。"
+        },
+        {
+          "t": "p",
+          "x": "ECRI总裁兼CEO Marcus Schabacker, MD, PhD表示：“AI-enabled器械进入医院的速度，快过任何人衡量其对真实患者效果的速度。”他说：“在上市前研究中表现良好的器械，在不同医院、患者群体和工作流程中可能表现不同。”"
+        }
+      ]
+    },
+    "medicine/insilico-ism9528-first-dosing": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "2026年七月，Insilico宣布提名在Abu Dhabi发现的潜在同类首创非阿片类镇痛候选药ISM9528。不到四个月，Insilico Medicine宣布已在一项探索性试验（NCT07932041）中完成ISM9528的首次人体给药，创始人兼CEO Alex Zhavoronkov, PhD以志愿者身份入组。"
+        },
+        {
+          "t": "p",
+          "x": "这项早期Phase 1开放标签单次递增剂量研究在Yas Clinic Khalifa City对一名健康志愿者开展。研究分三个给药阶段、历时九天，评估了25 mg、45 mg和90 mg的单次口服剂量。初步药代动力学评估显示，暴露量与剂量成比例，吸收迅速，半衰期稳定在约9小时。"
+        },
+        {
+          "t": "p",
+          "x": "Insilico的Abu Dhabi团队利用其生成式AI平台——用于靶点发现的PandaOmics和用于从头（de novo）分子设计的Chemistry42——设计出一种可进入中枢神经系统的口服非阿片类小分子。"
+        },
+        {
+          "t": "p",
+          "x": "Zhavoronkov表示：“借助经过验证的感觉模型，我们能在数小时内测量药效学反应，而不必等待多年的慢性患者数据，因此疼痛为早期获得人体反馈提供了独特窗口。”"
+        }
+      ]
+    },
+    "medicine/humana-ochsner-priorauth-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
+          "cap": "位于Louisville, Ky.的医疗保险公司Humana总部。"
+        },
+        {
+          "t": "p",
+          "x": "Humana与Ochsner Health开展的一项新试点，在这家总部位于Louisiana的医疗系统的电子健康记录和事前授权流程中使用AI，提取相关临床信息并与Humana的承保政策比对，使申请流程在很大程度上实现自动化。Humana正与其他医疗系统洽谈，目标是在明年第一季度推广到新站点。"
+        },
+        {
+          "t": "p",
+          "x": "员工无需再从EHR中手动汇总信息，Ochsner的Epic系统中的AI会整理事前授权所需数据，并在提交前标出缺失信息。提交给Humana后，Cohere Health的AI会将文件与Humana的承保政策比对，符合标准的申请可自动获批。"
+        },
+        {
+          "t": "p",
+          "x": "该试点目前涵盖肌肉骨骼手术、疼痛注射、脊髓刺激器和诊断性心导管检查，且仅在Ochsner上线。Humana将优先考虑已通过Epic支付方平台使用电子事前授权的医疗系统。"
+        }
+      ]
+    },
+    "medicine/ava-vaccination-assistant-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Vaccination rates against seasonal influenza in persons above 60 years are insufficient. Around 20% of primary care patients above 60 years of age show symptoms of mild cognitive impairment (MCI). This randomized controlled pilot study, conducted in five German primary care practices, assessed an AI-supported vaccination assistant (AVA), a voice-based LLM with retrieval-augmented generation."
+        },
+        {
+          "t": "p",
+          "x": "The intervention group received telephone-based vaccination counseling via AVA, whereas the control group received telephone-based counseling via primary care nurses. The mean age of the 93 participants was 74.9 years and 41% were male."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+          "cap": "Study flowchart of the pilot study."
+        },
+        {
+          "t": "p",
+          "x": "The interaction with AVA improved Complacency (mean difference = 0.89; 95% CI [0.24;1.54]). Seasonal influenza vaccination increased by 14.6% points in the intervention group (34.1% to 48.8%) and 11.6% points in the control group (51.2% to 62.8%; difference-in-differences, 3.0% points)."
+        },
+        {
+          "t": "p",
+          "x": "This pilot study provides exploratory evidence that AVA may improve vaccination readiness and vaccination rates in primary care patients above 60 with MCI. Confirmatory research is needed; the subsequent confirmatory trial is ongoing (DRKS00038562)."
+        }
+      ]
+    },
+    "medicine/openevidence-free-ehr-enterprise": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2152554500.jpg?VersionId=sRgXjDC.XT_Qk5G3gPh_gJLsyMr_r5v6",
+          "cap": "OpenEvidence的企业版产品将外部医学证据与从EHR提取的患者信息及机构自身的指南、路径和规程相结合。(ismagilov/GettyImages)"
+        },
+        {
+          "t": "p",
+          "x": "OpenEvidence正向全美医疗系统和诊所开放其企业级AI平台，该平台兼容任何经认证的电子健康记录（EHR）系统，且不收取许可费和集成费。"
+        },
+        {
+          "t": "p",
+          "x": "公司上线了自助服务门户portal.openevidence.com，医疗系统和诊所可在此配置EHR集成、设置机构访问权限并签署业务伙伴协议。公司已与500家医疗系统和医疗服务团体合作，Johns Hopkins Medicine、Mount Sinai Health System和Cedars Sinai是首批部署伙伴。"
+        },
+        {
+          "t": "p",
+          "x": "企业版产品将外部医学证据与从EHR提取的患者信息以及机构自身的指南、路径和规程相结合；这些外部证据综合自逾3500万篇同行评审论文、获授权的全文期刊、临床实践指南和监管数据库。"
+        },
+        {
+          "t": "p",
+          "x": "公司称，约三分之二的美国（U.S.）医生使用其平台；截至10月，已有120万名经医疗执照验证的U.S.临床医生使用OpenEvidence，仅10月就查询了4500万次。"
+        },
+        {
+          "t": "p",
+          "x": "Cedars-Sinai于5月将该平台与Epic集成，上线仅六个月后，OpenEvidence超过60%的查询已由来自EHR的情境证据驱动。"
+        }
+      ]
     }
   }
 }

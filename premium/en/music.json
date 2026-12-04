@@ -13544,6 +13544,120 @@
           "x": "Judge Hellerstein, who had overseen the original case since 2024, died on October 28, aged 92. Sony is the only major record company still suing Udio."
         }
       ]
+    },
+    "music/distrokid-umg-dismiss-motion": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+        },
+        {
+          "t": "p",
+          "x": "DistroKid has asked a US federal court to throw out the lawsuit filed against it by Universal Music Group, filing its motion to dismiss in Delaware federal court on Friday (December 4). Its brief accuses UMG of using the lawsuit to hurt a competitor, argues UMG's own distribution businesses are open to the same criticisms, and notes a New York court already sided with it in a similar copyright case."
+        },
+        {
+          "t": "p",
+          "x": "DistroKid says it distributes about 30–40% of all new music, for more than four million independent artists. “To hobble DistroKid's superior value proposition and take royalties away from its artists, UMG filed this lawsuit.”"
+        },
+        {
+          "t": "p",
+          "x": "UMG sued on September 15, accusing the distributor of “flooding platforms with AI-generated ‘slop’” and seeking up to USD $150,000 per infringed work. DistroKid counters that the complaint identifies three account holders who released roughly 8,000 tracks in 12 months, alleges AI generation by only two, and does not allege either infringed UMG's recordings. It also argues its automated delivery systems are not ‘volitional’ acts of infringement, and that UMG affiliates CD Baby, FUGA and Soundrop run similar platforms."
+        }
+      ]
+    },
+    "music/yna-ai-copyright-forum": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
+          "cap": "Forum on 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' [Provided by the Korea Music Copyright Association. No resale or DB use]"
+        },
+        {
+          "t": "p",
+          "x": "In an era when songs made with artificial intelligence (AI) reach No. 1 on music charts, a forum was held to discuss revising copyright law accordingly. The Korea Music Copyright Association (KOMCA) said the forum 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' was held on the afternoon of the 4th at the National Assembly Members' Office Building in Seoul, hosted by independent lawmaker Choi Hyuk-jin."
+        },
+        {
+          "t": "p",
+          "x": "The 'K-Music Rights Holders Coexistence Committee', made up of 6 domestic music rights holder groups including KOMCA, organized the event. The forum was set up to turn the ongoing discussion on copyright for AI-assisted music, led by the music industry, creators and experts, into concrete legislative tasks. Choi is pushing to legislate an amendment to the Copyright Act, the so-called 'Meomureu Act', which would clarify the standards for recognizing copyright in AI-assisted works."
+        },
+        {
+          "t": "p",
+          "x": "In a presentation titled 'A Study on Copyright Recognition Standards for AI-Assisted Music', KOMCA chairman Lee Si-ha compared conventional music production with AI-assisted methods, examined how far human creative contribution can be recognized, and proposed copyright recognition standards that can be applied in the music industry. Lee also introduced measures KOMCA is reviewing, including allowing copyright trust management for AI-assisted music created primarily by humans, methods for collecting and distributing royalties, a dual verification system combining AI detection technology and expert review, and sanctions on false registrations."
+        },
+        {
+          "t": "p",
+          "x": "“For the AI industry to keep growing, we must promote technological innovation while also overhauling the rights protection system in step with technological progress,” Choi said. “I will faithfully reflect the opinions presented at the forum in the Copyright Act amendment.”"
+        }
+      ]
+    },
+    "music/waves-rogue-modules": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
+          "cap": "Photo: Waves"
+        },
+        {
+          "t": "p",
+          "x": "Waves has released 'Rogue Modules', a collection of effect modules that recreates the texture of vintage analog gear. The plug-in uses neural network modeling to reproduce the distinctive sound and imperfections of vintage equipment, including texture, warmth, drift and saturation. It can be used for a wide range of purposes, from subtle coloration to heavy distortion."
+        },
+        {
+          "t": "p",
+          "x": "Rogue Modules consists of 6 modules. 'Brutewall' is a preamp, EQ and limiter combination inspired by 1970s analog console modules. 'Overdrive' offers four drive characters, Rough, Gentle, Nasty and Fat '65, plus Low and High gain modes. 'SampTone' consists of six models inspired by the analog-to-digital converters of vintage samplers."
+        },
+        {
+          "t": "video",
+          "yt": "7FPJzwUMwBI"
+        },
+        {
+          "t": "p",
+          "x": "'BBD' is an analog-style delay based on a 4096-stage bucket brigade circuit. 'Dimension' is a stereo chorus and width processor inspired by '80s FX sounds. 'Pre-Focus' contains six preamp models inspired by rare hardware. 'Rogue Rack' is a standalone host plug-in that lets users combine modules into custom effect chains."
+        },
+        {
+          "t": "p",
+          "x": "The bundle's introductory price is $99.98, with a regular price of $249. Individual modules are available at a discounted $29.99 to $34.99, with regular prices of $59 to $79. It supports Windows 10 or later and macOS 14 or later, and is available in VST3, AU and AAX formats."
+        }
+      ]
+    },
+    "music/mureka-synth-arxiv": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Score-driven neural synthesizers for singing voices and solo instruments have evolved as separate pipelines. Mureka-Synth is a 1B-parameter Diffusion Transformer (DiT) trained with conditional flow matching over continuous VAE latents under discrete MIDI notes or continuous fundamental frequency (F0) contours, unifying both in one zero-shot model with expressive timbre cloning from short references."
+        },
+        {
+          "t": "p",
+          "x": "Sharing one latent space and F0 interface across singing, speech, and instruments enables playing an instrument into singing without MIDI authoring, humming into an instrument track, speech-to-singing, and voice conversion."
+        },
+        {
+          "t": "p",
+          "x": "On 92 bilingual zero-shot songs (24 listeners), Mureka-Synth reaches 4.05 timbre similarity, 4.21 audio quality, and 4.14 overall MOS against SoulX-Singer (3.17, 3.54, and 3.45). On 60 unseen monophonic instrument clips (13 listeners), it achieves 4.39, 4.35, and 4.29 MOS against TokenSynth, with 100.0% timbre consistency. Mureka-Synth (Distilled) cuts single-GPU real-time factor by 11.9x."
+        }
+      ]
+    },
+    "music/cdbaby-ai-release-checks": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicweek.com/cimages/71abc0b18b6489644fe438ce0c74fc1c.jpg"
+        },
+        {
+          "t": "p",
+          "x": "CD Baby has relaunched its platform with AI-powered release checks and a new analytics dashboard. The AI checks are built into the submission process and flag potential issues before a release reaches human review."
+        },
+        {
+          "t": "p",
+          "x": "The D2C specialist says the platform, which features a \"dramatically streamlined release process\", is designed to help professional musicians and creators build their careers more easily. The relaunch follows the company's support for IFPI's Streaming Integrity Initiative (SII), launched in September 2026 to establish baseline practices for preventing streaming fraud."
+        },
+        {
+          "t": "p",
+          "x": "\"Artists deserve a platform built around that commitment, with the tools, infrastructure, and timely payments to help them build sustainable careers,\" said CD Baby president Molly Neuman. \"We rebuilt CD Baby for artists who release with purpose and connect with fans, and we want to help them succeed on their own terms.\""
+        },
+        {
+          "t": "p",
+          "x": "CD Baby delivers to more than 150 DSPs. Artists keep 100% ownership of their rights and pay a per-release fee. Part of Virgin Music Group since the UMG company's acquisition of Downtown earlier this year, CD Baby's distribution, trends and analytics are supported by Fuga."
+        }
+      ]
     }
   }
 }

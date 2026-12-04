@@ -12739,6 +12739,128 @@
           "x": "El contrato se estima, en millones de euros, en 20 sin impuestos (HT) para el lote 1 y 11 para el lote 2. Las ofertas se esperan el 11 de diciembre."
         }
       ]
+    },
+    "books/books-imart-manga-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En la conferencia internacional de manga e IP “IMART2026” se transmitió la sesión “AI eficaz para el trabajo de redacciones y editoriales: corrección, rotulado, traducción, gestión y uso de datos, entre otros”. Participaron Ryohei Sekino, de Mantra; Hayato Yoshizumi, de DADAN, y Takuya Ogushi, de Link-U Technologies, con Takeshi Kikuchi, del instituto de investigación MANGA, como moderador."
+        },
+        {
+          "t": "p",
+          "x": "Con “Mantra Typesetting”, de Mantra, la AI lee los originales y propone indicaciones de rotulado, que los editores pueden revisar y ajustar en el navegador. En traducción, “DEDEN”, de DADAN, genera un primer borrador con OCR y AI que luego corrigen traductores profesionales, y emplea varios agentes de AI para el control de calidad. Sobre la corrección con AI, se señaló que “que algo sea correcto en japonés y que sea interesante son cuestiones totalmente distintas”."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Sekino recordó que, al trabajar con editoriales, surgió el problema de “quién absorbe la variabilidad de los resultados de la AI”. Kikuchi puso como ejemplo la muletilla “dattebayo” de “NARUTO” para explicar lo difícil que es transmitir matices en otro idioma."
+        },
+        {
+          "t": "p",
+          "x": "Yoshizumi explicó que, atendiendo al deseo de las editoriales de que “no se entrene a la AI con sus obras”, no realizan entrenamiento adicional de los modelos de AI con reglas de traducción ni historiales de corrección anteriores, sino que los almacenan en el sistema como una especie de “libros de consulta o manuales” y los consultan. Sekino también dijo que revisaron el tratamiento del entrenamiento a raíz de una declaración conjunta de octubre de 2025."
+        },
+        {
+          "t": "img",
+          "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Kikuchi opinó que “al final, la AI probablemente siempre será una herramienta” y que, si no la usan personas capaces de crear cosas interesantes, no surgirán obras interesantes."
+        }
+      ]
+    },
+    "books/bookseller-entrylevel-ai-jobs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Los empleos editoriales de nivel inicial están ‘cambiando de forma fundamental’ en la era de la AI, con títulos, descripciones y responsabilidades cada vez más ‘especializados’ y ‘centrados en lo digital’."
+        }
+      ]
+    },
+    "books/books-webnovel-livestream-proof": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
+          "cap": "El autor Dalrogansudal (seudónimo) transmite en directo por YouTube el proceso de escritura de una novela el día 2. / Captura de YouTube"
+        },
+        {
+          "t": "p",
+          "x": "A las 4 de la tarde del día 2, Dalrogansudal (seudónimo), autor de la novela web ‘El actor genio escondió a los gemelos’, transmitió en directo por YouTube su proceso de escritura. Después de que algunos lectores sospecharan, por el estilo, que la novela la había escrito una inteligencia artificial (AI), el autor mostró directamente cómo escribía el siguiente episodio. Incluso incorporó al manuscrito, en tiempo real, palabras que los espectadores escribían en el chat, y la transmisión duró unas 4 horas. La siguieron más de 260 espectadores."
+        },
+        {
+          "t": "p",
+          "x": "La obra comenzó a publicarse por entregas en KakaoPage en septiembre de este año y llegó al puesto 1 del ranking diario de novelas web. La polémica surgió a raíz de críticas a frases con sabor a traducción, como ‘resolver el problema’ y ‘atar las manos’, y a un estilo de supuesto ‘sabor metálico’."
+        },
+        {
+          "t": "img",
+          "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
+          "cap": "Anuncio de la transmisión en directo / Captura de KakaoPage"
+        },
+        {
+          "t": "p",
+          "x": "Con la avalancha de creaciones de AI, comienza una era de ‘prueba de creación’ en la que los creadores deben demostrar por sí mismos su autoría. El año pasado, un gremio de escritores de Estados Unidos introdujo una certificación ‘Human Authored’ y, en octubre del año pasado, Ridi retiró de la venta la novela web ‘Suspensión de condena’, sobre la que crecían las sospechas de escritura con AI, 3 semanas después de su publicación."
+        },
+        {
+          "t": "p",
+          "x": "El problema es que todavía no existe un criterio objetivo para identificar los textos escritos por AI. En septiembre, una novela que figuraba en la 1.ª lista de candidatos al premio Goncourt fue excluida por las afirmaciones en torno a los resultados de la herramienta de detección de AI ‘Pangram’, pero los veredictos de otras herramientas fueron dispares."
+        }
+      ]
+    },
+    "books/greenbook-ai-environment": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+        },
+        {
+          "t": "p",
+          "x": "A medida que las editoriales siguen incorporando AI a sus flujos de trabajo, se enfrentan a un nuevo desafío de sostenibilidad: cómo medir los costos ambientales de la AI cuando gran parte de los datos necesarios para analizarlos sigue fuera de su alcance. Esa fue una de las cuestiones planteadas en un seminario web organizado por la Green Book Alliance el 2 de diciembre."
+        },
+        {
+          "t": "p",
+          "x": "Rachel Martin, que dirige el comité de sostenibilidad de la Unión Internacional de Editores (IPA), afirmó que una coalición de empresas de medios y editoriales ha comenzado a examinar los impactos ambientales de la AI. Se pueden hacer algunas estimaciones a partir del consumo energético de los servicios en la nube y los centros de datos, pero el sector carece de información fiable sobre los costos ambientales de entrenar modelos de AI. “Dependemos un poco de que las empresas tecnológicas lo divulguen realmente”, dijo Martin."
+        },
+        {
+          "t": "p",
+          "x": "Para las editoriales académicas, STM ha desarrollado una calculadora digital de carbono. Martin advirtió que, aunque la AI puede hacer más eficientes algunas tareas editoriales, esas mejoras podrían traducirse en mayores cargas de trabajo que anulen los ahorros."
+        },
+        {
+          "t": "p",
+          "x": "Antje Kristin Watermann, responsable de publicaciones de las Naciones Unidas, dijo que los Estados miembros están estudiando qué debe suceder a la agenda 2030, que podría abordar ámbitos emergentes como la inteligencia artificial y la cultura."
+        }
+      ]
+    },
+    "books/books-editis-illia-works": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tras más de ocho años de inversión en el audiolibro, Editis lanza Illia Works. Esta nueva estructura, distinta de Lizzie, la editorial de audio del grupo, ofrecerá libros leídos por voces generadas mediante síntesis de voz. La iniciativa responde a una constatación económica: muchas obras siguen ausentes del mercado del audio porque su nivel de ventas potencial no permite cubrir los costes de una producción tradicional."
+        },
+        {
+          "t": "p",
+          "x": "La nueva editorial publica sus primeros títulos el jueves 3 de diciembre y prevé una veintena de lanzamientos hasta finales de 2026, con un objetivo de 200 títulos en 2027, principalmente de no ficción: historia, ensayos sobre la sociedad, desarrollo personal y true crime."
+        },
+        {
+          "t": "p",
+          "x": "«Illia Works es un proyecto ambicioso, llevado a cabo con toda la exigencia que da fama a nuestras editoriales y con toda la transparencia que este proyecto requiere», explica Liza Faja, directora de audio de Editis. Las producciones se harán con el acuerdo de los autores y pasarán por una verificación humana; se indicará a los oyentes la presencia de una voz virtual."
+        },
+        {
+          "t": "p",
+          "x": "Editis precisa que quiere completar, y no sustituir, su oferta de audiolibros interpretados por actores, y anuncia un aumento del 40 % de los lanzamientos de Lizzie en 2027, con más de 650 títulos previstos."
+        }
+      ]
     }
   }
 }

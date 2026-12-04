@@ -1,47 +1,24 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "section": "politics",
   "cards": [
     {
-      "id": "doj-nvidia-smuggling-subpoenas",
-      "source_lang": "en",
+      "id": "politics-school-ai-use-guide",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "DOJ subpoenas Nvidia as witness\nin AI chip smuggling probes",
-      "body": "US prosecutors subpoenaed Nvidia as a witness in China AI chip smuggling probes, Reuters reported, citing one source.",
-      "mini_headline": "DOJ subpoenas Nvidia\nin chip smuggling probes",
+      "headline": "교육부, 초중고교에\nAI 활용 가이드 배포",
+      "body": "2027학년도 1학기부터 초·중·고 교사와 학생은 교육부 AI 안내서를 따른다.",
+      "mini_headline": "초중고 AI 가이드 배포",
       "tool": "Politics",
-      "source": "The Detroit News (Reuters)",
-      "url": "https://www.detroitnews.com/story/business/2026/12/02/nvidia-gets-federal-subpoenas-in-probe-of-chip-smuggling/93057534007/",
-      "accent": "#f5a623",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204061300530",
+      "accent": "#eb367f",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.detroitnews.com/gcdn/authoring/authoring-images/2026/12/02/PDTN/93057797007-20261202-t-193833-z-895958709-rc-2-vzoag-9-g-46-rtrmadp-3-nvidiaai.JPG?width=660&height=441&fit=crop&format=pjpg&auto=webp",
-            "cap": "A man visits the exhibition hall at the Nvidia’s GTC conference in Washington, D.C., on Wednesday, Dec. 2, 2026. Evelyn Hockstein, REUTERS"
-          },
-          {
-            "t": "p",
-            "x": "U.S. authorities sent subpoenas to Nvidia for help in ongoing criminal investigations, ramping up scrutiny of potential smuggling of advanced computer chips to China, a person familiar with the matter told Reuters."
-          },
-          {
-            "t": "p",
-            "x": "Nvidia is not the focus of those probes and instead, prosecutors are treating it as a witness to help investigate and potentially charge alleged criminal violations of U.S. export control laws, the person said. \"We cooperate with all government requests for information,\" Nvidia said in a statement."
-          },
-          {
-            "t": "p",
-            "x": "Attorney General Todd Blanche described Nvidia in a Fox News interview as a \"good corporate citizen. They're complying and they're cooperative, and they're not a target of an investigation.\""
-          },
-          {
-            "t": "p",
-            "x": "Bloomberg News, which first reported the development, said prosecutors sought information from Nvidia in relation to the alleged diversion of Super Micro Computer products and a probe of Singapore-based cloud company Megaspeed. Megaspeed, an Nvidia cloud partner, recorded $13.3 billion in contracts for the chipmaker's AI hardware subject to U.S. export controls on China, Reuters reported."
-          },
-          {
-            "t": "p",
-            "x": "While U.S. export controls largely barred direct sales of Nvidia's most advanced processors to China, Chinese firms could until recently access them through overseas data centers and cloud-computing arrangements that were not fully covered by earlier rules."
-          }
+          {"t": "img", "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg"},
+          {"t": "p", "x": "연합뉴스에 따르면 2027학년도 1학기부터 전국 초·중·고교 교사와 학생들은 AI를 활용할 때 정부(교육부)가 마련한 안내서를 따르게 된다. 'AI 활용 가이드'는 내년 학교 현장에 배포될 예정이다."}
         ]
       }
     }

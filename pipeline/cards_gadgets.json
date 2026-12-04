@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "gadgets",
   "cards": [
     {
-      "id": "snap-specs-us-shipping",
+      "id": "qualcomm-ai-coprocessor-mwc27",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Snap Specs AR\n$2,195 예약분 출고",
-      "body": "Hey Specs AI 비서를 단 $2,195 Snap Specs AR이 출고됐다.",
-      "mini_headline": "Snap Specs $2,195에 출고",
+      "headline": "Qualcomm, 폰에\nAI 코프로세서 단다",
+      "body": "Qualcomm이 MWC 2027에서 폰·태블릿용 AI 코프로세서를 내놓는다.",
+      "mini_headline": "Qualcomm AI 코프로세서",
       "tool": "Gadgets",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
@@ -19,173 +19,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+            "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+            "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 레퍼런스 기기와 칩"
           },
           {
             "t": "p",
-            "x": "Snap은 $2,195짜리 Specs AR 스마트 글래스의 예약 물량을 오늘부터 출고하며, LA 팝업 스토어에서는 “한정 수량”을 바로 살 수 있다고 밝혔다. 컴퓨팅 플랫폼 전체를 안경 본체에 담아 컬러 디스플레이를 투사하고, 음성이나 핸드 트래킹으로 조작한다. 크기는 두 가지인데, 138그램, 52mm 모델이 먼저 나간다."
+            "x": "Qualcomm CEO Cristiano Amon은 UBS Global Technology and AI Conference에서 2027년 3월 Mobile World Congress에서 AI 코프로세서를 발표하겠다고 밝혔다. 폰과 태블릿에 들어가는 보조 칩으로, 아직 자세히 공개되지 않은 가속기와 고대역폭 연산(HBC) 기능을 갖춘다. HBC는 연산 능력을 메모리 가까이 두는 방식이라 성능과 효율, 지연 시간이 나아질 전망이다."
           },
           {
             "t": "p",
-            "x": "12MP 카메라도 달렸다. 다만 Snap은 얼굴 인식을 쓰지 않고, 촬영이나 녹화 중에는 “프레임 중앙의 눈에 띄는 외부 LED가 켜진다”고 설명했다. 셀룰러 모델은 충전 케이스가 US의 Verizon, UK의 EE, 프랑스의 Orange 같은 통신사에 바로 연결된다."
+            "x": "“이 코프로세서를 만든 건(sic) AI 코프로세서를 원한다는 기업들이 있기 때문입니다. 실은 프런티어 기업들이 제게 2028년까지 폰 폼팩터에서 하루 종일 가는 배터리로 100 billion 개 파라미터 모델을 돌려야 한다고 말합니다.”"
           },
           {
             "t": "p",
-            "x": "The Verge가 앞서 해 본 핸즈온에서는 51도 시야각이 조금 답답했다. 내장 브라우저로 YouTube를 보거나 NBA Hoops Lab AR 렌즈를 쓸 수 있다. 파트너로는 Spotify와 Tripadvisor가 있고, 새 Avengers 영화를 홍보하는 렌즈도 있다. Meta와 Google의 스마트 글래스처럼 Specs도 “Hey Specs” 같은 음성 명령으로 부르는 AI 비서를 갖췄지만, 핸즈온 때는 반응이 다소 굼떴다."
+            "x": "“이것이 클라우드에서 무언가를 빼앗는 것은 아닙니다. 클라우드는 계속 성장하겠지만, 여러분 대신 폰을 조작해 주는 에이전트가 돌아가게 됩니다”라고 Amon은 설명했다. 지금 Mac Mini로 AI 오케스트레이션 등 에이전트 작업을 돌리는 사람들도 앞으로는 이를 폰에서 처리하게 될 것이라는 뜻도 내비쳤다."
           },
           {
             "t": "p",
-            "x": "Snap은 신규 주문 물량을 2027년 초부터 출고할 것으로 본다. Snap에 따르면 안경에는 듀얼 Snapdragon 프로세서와 카메라 여섯 대, 128GB 저장공간이 들어갔고, 혼합 사용 기준 최대 네 시간 쓸 수 있다."
+            "x": "Snapdragon 8 Elite Extreme Gen 6은 최대 30-billion 개 파라미터의 Mixture-Of-Experts AI 모델을 지원한다. 100-billion-parameter 모델을 적정한 성능과 효율로 돌리는 코프로세서라면 큰 폭의 업그레이드가 될 만하다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Snap’s $2,195 Specs AR glasses\nstart shipping to preorders",
-          "body": "Snap's $2,195 Specs AR glasses are shipping to preorder buyers, with an AI assistant you summon by saying “Hey Specs.”",
-          "mini_headline": "Snap Specs ship at $2,195",
+          "headline": "Qualcomm readies an AI\ncoprocessor for phones",
+          "body": "Qualcomm CEO Cristiano Amon says the company will announce an AI coprocessor for phones and tablets at MWC 2027.",
+          "mini_headline": "Qualcomm AI coprocessor",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 Reference Device with Chip"
               },
               {
                 "t": "p",
-                "x": "Snap announced preorders for its $2,195 Specs AR smart glasses are starting to ship today, with a “limited number” available immediately at its LA pop-up store. They pack an entire computing platform directly into the glasses themselves, capable of projecting a color display with control possible via voice or hand-tracking, and will be available in two sizes, although the 138-gram, 52mm edition is shipping first."
+                "x": "Qualcomm CEO Cristiano Amon revealed at the UBS Global Technology and AI Conference that the company will announce an AI coprocessor at Mobile World Congress in March 2027. This companion chip will be used in phones and tablets and has an unspecified accelerator and high-bandwidth compute (HBC) capabilities. HBC refers to placing computing power near memory, which should improve performance, efficiency, and latency."
               },
               {
                 "t": "p",
-                "x": "They also have a 12MP camera, but Snap points out that they don’t use facial recognition, and says that a “prominent external LED in the center of the frame lights up” when they’re recording or taking a picture. On cellular models, the charging case connects directly to carriers including Verizon in the US, EE in the UK, and Orange in France."
+                "x": "“I did this coprocessor (sic) because we have companies telling us they want an AI coprocessor. Actually, I got frontier companies telling me, I need to run 100 billion parameter model on a phone form factor with all-day battery life by 2028.”"
               },
               {
                 "t": "p",
-                "x": "The 51-degree field of view was a bit limiting in The Verge’s earlier hands-on. Owners can use YouTube on the built-in browser or the NBA Hoops Lab AR lens; partners also include Spotify, Tripadvisor, and a lens promoting the new Avengers movie. Like Meta and Google’s smart glasses, Specs have an AI assistant you can prompt with voice commands like “Hey Specs,” although it was a bit slow to respond in the hands-on."
+                "x": "“This doesn’t take away anything from the cloud. The cloud will continue to grow, but you have agents that run, operate your phone for you,” Amon explained. He also suggested that people who run AI orchestration and other agentic tasks on their Mac Mini would be able to run these types of tasks on phones."
               },
               {
                 "t": "p",
-                "x": "Snap says it’s expecting to start shipping new orders in early 2027. Per Snap, the glasses use dual Snapdragon processors, a six-camera suite, 128GB of storage, and up to four hours of mixed use."
+                "x": "The Snapdragon 8 Elite Extreme Gen 6 supports Mixture-Of-Experts AI models with up to 30-billion parameters, so a coprocessor that supports 100-billion-parameter models with reasonable performance and efficiency could be a huge upgrade."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Snap Specs AR\n$2,195 예약분 출고",
-          "body": "Hey Specs AI 비서를 단 $2,195 Snap Specs AR이 출고됐다.",
-          "mini_headline": "Snap Specs $2,195에 출고",
+          "headline": "Qualcomm, 폰에\nAI 코프로세서 단다",
+          "body": "Qualcomm이 MWC 2027에서 폰·태블릿용 AI 코프로세서를 내놓는다.",
+          "mini_headline": "Qualcomm AI 코프로세서",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 레퍼런스 기기와 칩"
               },
               {
                 "t": "p",
-                "x": "Snap은 $2,195짜리 Specs AR 스마트 글래스의 예약 물량을 오늘부터 출고하며, LA 팝업 스토어에서는 “한정 수량”을 바로 살 수 있다고 밝혔다. 컴퓨팅 플랫폼 전체를 안경 본체에 담아 컬러 디스플레이를 투사하고, 음성이나 핸드 트래킹으로 조작한다. 크기는 두 가지인데, 138그램, 52mm 모델이 먼저 나간다."
+                "x": "Qualcomm CEO Cristiano Amon은 UBS Global Technology and AI Conference에서 2027년 3월 Mobile World Congress에서 AI 코프로세서를 발표하겠다고 밝혔다. 폰과 태블릿에 들어가는 보조 칩으로, 아직 자세히 공개되지 않은 가속기와 고대역폭 연산(HBC) 기능을 갖춘다. HBC는 연산 능력을 메모리 가까이 두는 방식이라 성능과 효율, 지연 시간이 나아질 전망이다."
               },
               {
                 "t": "p",
-                "x": "12MP 카메라도 달렸다. 다만 Snap은 얼굴 인식을 쓰지 않고, 촬영이나 녹화 중에는 “프레임 중앙의 눈에 띄는 외부 LED가 켜진다”고 설명했다. 셀룰러 모델은 충전 케이스가 US의 Verizon, UK의 EE, 프랑스의 Orange 같은 통신사에 바로 연결된다."
+                "x": "“이 코프로세서를 만든 건(sic) AI 코프로세서를 원한다는 기업들이 있기 때문입니다. 실은 프런티어 기업들이 제게 2028년까지 폰 폼팩터에서 하루 종일 가는 배터리로 100 billion 개 파라미터 모델을 돌려야 한다고 말합니다.”"
               },
               {
                 "t": "p",
-                "x": "The Verge가 앞서 해 본 핸즈온에서는 51도 시야각이 조금 답답했다. 내장 브라우저로 YouTube를 보거나 NBA Hoops Lab AR 렌즈를 쓸 수 있다. 파트너로는 Spotify와 Tripadvisor가 있고, 새 Avengers 영화를 홍보하는 렌즈도 있다. Meta와 Google의 스마트 글래스처럼 Specs도 “Hey Specs” 같은 음성 명령으로 부르는 AI 비서를 갖췄지만, 핸즈온 때는 반응이 다소 굼떴다."
+                "x": "“이것이 클라우드에서 무언가를 빼앗는 것은 아닙니다. 클라우드는 계속 성장하겠지만, 여러분 대신 폰을 조작해 주는 에이전트가 돌아가게 됩니다”라고 Amon은 설명했다. 지금 Mac Mini로 AI 오케스트레이션 등 에이전트 작업을 돌리는 사람들도 앞으로는 이를 폰에서 처리하게 될 것이라는 뜻도 내비쳤다."
               },
               {
                 "t": "p",
-                "x": "Snap은 신규 주문 물량을 2027년 초부터 출고할 것으로 본다. Snap에 따르면 안경에는 듀얼 Snapdragon 프로세서와 카메라 여섯 대, 128GB 저장공간이 들어갔고, 혼합 사용 기준 최대 네 시간 쓸 수 있다."
+                "x": "Snapdragon 8 Elite Extreme Gen 6은 최대 30-billion 개 파라미터의 Mixture-Of-Experts AI 모델을 지원한다. 100-billion-parameter 모델을 적정한 성능과 효율로 돌리는 코프로세서라면 큰 폭의 업그레이드가 될 만하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Snap Specs AR\n$2,195で予約分出荷",
-          "body": "$2,195のSnap Specs ARがHey Specs対応AI付きで出荷を始めた。",
-          "mini_headline": "Snap Specs、$2,195で出荷",
+          "headline": "Qualcomm、スマホ向け\nAIコプロセッサーを準備",
+          "body": "QualcommはMWC 2027でスマホとタブレット向けのAIコプロセッサーを発表する。",
+          "mini_headline": "Qualcomm AIコプロセッサー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 リファレンス端末とチップ"
               },
               {
                 "t": "p",
-                "x": "Snapは、$2,195のSpecs AR スマートグラスの予約分を本日から出荷すると発表した。LAのポップアップストアでは「限定数」をすぐに購入できる。コンピューティングプラットフォーム全体をグラス本体に収め、カラーディスプレイを投影し、音声やハンドトラッキングで操作できる。サイズは二種類で、138グラム・52mm のモデルが先に出荷される。"
+                "x": "Qualcomm CEOのCristiano Amonは、UBS Global Technology and AI Conferenceで、同社が2027年3月のMobile World CongressでAIコプロセッサーを発表すると明らかにした。このコンパニオンチップはスマートフォンとタブレットに使われ、詳細未公表のアクセラレーターと高帯域幅コンピュート(HBC)機能を備える。HBCとは演算能力をメモリの近くに配置することを指し、性能、効率、レイテンシーの改善が見込まれる。"
               },
               {
                 "t": "p",
-                "x": "12MP カメラも搭載するが、Snapは顔認識を使っていないと強調し、録画や撮影の際には「フレーム中央の目立つ外部LEDが点灯する」と説明している。セルラーモデルでは、充電ケースがUSのVerizon、UKのEE、フランスのOrangeなどの通信事業者に直接つながる。"
+                "x": "「このコプロセッサーを作った(sic)のは、AIコプロセッサーが欲しいと言う企業があるからだ。実際、フロンティア企業から、2028年までに終日もつバッテリーでスマホのフォームファクターで100 billion パラメーターのモデルを動かす必要があると言われている」"
               },
               {
                 "t": "p",
-                "x": "The Vergeの先行ハンズオンでは、51度の視野角がやや窮屈に感じられた。内蔵ブラウザでYouTubeを使ったり、NBA Hoops Lab AR レンズを試したりできる。パートナーにはSpotify、Tripadvisor、新作Avengers映画を宣伝するレンズも並ぶ。MetaやGoogleのスマートグラスと同様、Specsにも「Hey Specs」のような音声コマンドで呼び出すAIアシスタントがあるが、ハンズオンでは反応がやや遅かった。"
+                "x": "「これはクラウドから何かを奪うものではない。クラウドは成長を続けるが、あなたに代わってスマホを操作するエージェントが動くようになる」とAmonは説明した。また、Mac MiniでAIオーケストレーションなどのエージェント的タスクを動かしている人々が、こうしたタスクをスマホで実行できるようになるとも示唆した。"
               },
               {
                 "t": "p",
-                "x": "Snapは新規注文分の出荷を2027年初めに始める見込みだとしている。Snapによれば、グラスはデュアルSnapdragonプロセッサー、六基のカメラ、128GB のストレージを備え、混合利用で最大四時間使える。"
+                "x": "Snapdragon 8 Elite Extreme Gen 6は最大30-billion パラメーターのMixture-Of-Experts AIモデルに対応しており、100-billion-parameter モデルを妥当な性能と効率で動かせるコプロセッサーは大きなアップグレードになり得る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Snap Specs AR\n$2,195 预订开始发货",
-          "body": "$2,195的Snap Specs AR眼镜已发货，内置“Hey Specs”AI助手。",
-          "mini_headline": "Snap Specs以$2,195发货",
+          "headline": "Qualcomm 筹备\n手机 AI 协处理器",
+          "body": "Qualcomm 称将在 MWC 2027 发布面向手机和平板的 AI 协处理器。",
+          "mini_headline": "Qualcomm AI 协处理器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 参考设备及芯片"
               },
               {
                 "t": "p",
-                "x": "Snap宣布，售价$2,195的Specs AR智能眼镜预订订单今天开始发货，其LA快闪店也即刻提供“有限数量”现货。眼镜本身集成了完整的计算平台，可投射彩色显示画面，支持语音或手势追踪操作。眼镜将提供两种尺寸，其中138克、52mm 版本率先发货。"
+                "x": "Qualcomm CEO Cristiano Amon 在 UBS Global Technology and AI Conference 上透露，公司将于2027年3月的 Mobile World Congress 上发布一款 AI 协处理器。这款配套芯片将用于手机和平板，配备未具体说明的加速器和高带宽计算（HBC）能力。HBC 指将计算能力放在靠近内存的位置，有望改善性能、效率和延迟。"
               },
               {
                 "t": "p",
-                "x": "眼镜还配备12MP 摄像头，但Snap强调其不使用人脸识别，并表示录像或拍照时“镜框中央醒目的外部LED会亮起”。蜂窝版的充电盒可直接连接运营商，包括US的Verizon、UK的EE和法国的Orange。"
+                "x": "“我做这款协处理器（sic），是因为有公司告诉我们他们想要 AI 协处理器。实际上，有前沿公司对我说，到2028年，我需要在手机形态上以全天续航运行 100 billion 参数的模型。”"
               },
               {
                 "t": "p",
-                "x": "在The Verge此前的上手体验中，51度视场角略显局限。用户可通过内置浏览器使用YouTube，或使用NBA Hoops Lab AR滤镜；合作伙伴还包括Spotify、Tripadvisor，以及宣传新Avengers电影的滤镜。与Meta和Google的智能眼镜一样，Specs也配有AI助手，可用“Hey Specs”等语音指令唤起，但上手体验中响应略慢。"
+                "x": "“这并不会从云端拿走任何东西。云端会继续增长，但会有代理替你运行、操作手机，”Amon 解释道。他还表示，在 Mac Mini 上运行 AI 编排及其他代理任务的人，将能在手机上运行这类任务。"
               },
               {
                 "t": "p",
-                "x": "Snap预计将于2027年初开始发货新订单。据Snap介绍，眼镜采用双Snapdragon处理器、六摄像头组合、128GB 存储，混合使用续航最长四小时。"
+                "x": "Snapdragon 8 Elite Extreme Gen 6 支持最高 30-billion 参数的 Mixture-Of-Experts AI 模型，因此一款能以合理性能和效率支持 100-billion-parameter 模型的协处理器，可能是一次巨大的升级。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las gafas Specs AR de Snap,\nde $2,195, empiezan a enviarse",
-          "body": "Snap envía sus gafas Specs AR de $2,195 a quienes las reservaron, con un asistente de AI que responde a “Hey Specs”.",
-          "mini_headline": "Snap envía las Specs a $2,195",
+          "headline": "Qualcomm prepara un coprocesador\nde AI para teléfonos",
+          "body": "Cristiano Amon, CEO de Qualcomm, dice que presentarán un coprocesador de AI para móviles y tabletas en MWC 2027.",
+          "mini_headline": "Qualcomm: coprocesador de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+                "cap": "Dispositivo de referencia Qualcomm Snapdragon 8 Elite Extreme Gen 6 con el chip"
               },
               {
                 "t": "p",
-                "x": "Snap anunció que las reservas de sus gafas inteligentes Specs AR de $2,195 empiezan a enviarse hoy, con un “número limitado” disponible de inmediato en su tienda temporal de LA. Integran una plataforma informática completa en las propias gafas, pueden proyectar una pantalla a color que se controla por voz o seguimiento de manos y estarán disponibles en dos tallas, aunque la edición de 138 gramos y 52mm se envía primero."
+                "x": "El CEO de Qualcomm, Cristiano Amon, reveló en la UBS Global Technology and AI Conference que la empresa anunciará un coprocesador de AI en el Mobile World Congress de marzo de 2027. Este chip complementario se usará en teléfonos y tabletas, y cuenta con un acelerador no especificado y capacidades de computación de alto ancho de banda (HBC). HBC se refiere a situar la capacidad de cómputo cerca de la memoria, lo que debería mejorar el rendimiento, la eficiencia y la latencia."
               },
               {
                 "t": "p",
-                "x": "También tienen una cámara de 12MP, pero Snap subraya que no usan reconocimiento facial y que un “LED externo visible en el centro de la montura se enciende” cuando graban o toman una foto. En los modelos con conexión celular, el estuche de carga se conecta directamente a operadores como Verizon en US, EE en UK y Orange en Francia."
+                "x": "“Hice este coprocesador (sic) porque hay empresas que nos dicen que quieren un coprocesador de AI. De hecho, tengo empresas de frontera que me dicen: necesito ejecutar un modelo de 100 billion parámetros en el formato de un teléfono, con batería para todo el día, para 2028.”"
               },
               {
                 "t": "p",
-                "x": "El campo de visión de 51 grados resultó algo limitado en la prueba previa de The Verge. Los usuarios pueden usar YouTube en el navegador integrado o la lente AR NBA Hoops Lab; entre los socios también figuran Spotify, Tripadvisor y una lente que promociona la nueva película de Avengers. Como las gafas inteligentes de Meta y Google, las Specs tienen un asistente de AI que responde a órdenes de voz como “Hey Specs”, aunque en la prueba tardó un poco en contestar."
+                "x": "“Esto no le quita nada a la nube. La nube seguirá creciendo, pero tendrás agentes que se ejecutan y manejan el teléfono por ti”, explicó Amon. También sugirió que quienes ejecutan orquestación de AI y otras tareas agénticas en su Mac Mini podrán ejecutar este tipo de tareas en teléfonos."
               },
               {
                 "t": "p",
-                "x": "Snap prevé empezar a enviar los nuevos pedidos a principios de 2027. Según Snap, las gafas usan dos procesadores Snapdragon, un conjunto de seis cámaras, 128GB de almacenamiento y hasta cuatro horas de uso mixto."
+                "x": "El Snapdragon 8 Elite Extreme Gen 6 admite modelos de AI Mixture-Of-Experts de hasta 30-billion parámetros, así que un coprocesador que admita modelos 100-billion-parameter con un rendimiento y una eficiencia razonables podría suponer una gran mejora."
               }
             ]
           }
@@ -193,121 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Snap Specs AR\n$2,195 예약분 출고",
-          "body": "$2,195 Snap Specs AR이 Hey Specs AI 비서와 출고됐다.",
-          "mini_headline": "Snap Specs $2,195에 출고",
+          "headline": "Qualcomm, 폰용\nAI 코프로세서 준비",
+          "body": "Qualcomm은 MWC 2027에서 폰·태블릿용 AI 코프로세서를 발표한다.",
+          "mini_headline": "Qualcomm AI 코프로세서",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 레퍼런스 기기와 칩"
               },
               {
                 "t": "p",
-                "x": "Snap은 $2,195짜리 Specs AR 스마트 글래스의 예약 물량이 오늘부터 출고되며, LA 팝업 스토어에서는 “한정 수량”을 바로 구입할 수 있다고 밝혔다. 컴퓨팅 플랫폼 전체를 안경 본체에 담아 컬러 디스플레이를 투사하고, 음성이나 핸드 트래킹으로 조작할 수 있다. 크기는 두 가지이며 138그램, 52mm 모델이 먼저 출고된다."
+                "x": "Qualcomm CEO Cristiano Amon은 UBS Global Technology and AI Conference에서 회사가 2027년 3월 Mobile World Congress에서 AI 코프로세서를 발표할 것이라고 밝혔다. 이 보조 칩은 폰과 태블릿에 쓰이며, 구체적으로 공개되지 않은 가속기와 고대역폭 연산(HBC) 기능을 갖춘다. HBC는 연산 능력을 메모리 가까이에 두는 방식으로, 성능과 효율, 지연 시간을 개선할 것으로 보인다."
               },
               {
                 "t": "p",
-                "x": "12MP 카메라도 달려 있지만, Snap은 얼굴 인식을 쓰지 않으며 촬영이나 녹화 중에는 “프레임 중앙의 눈에 띄는 외부 LED가 켜진다”고 설명했다. 셀룰러 모델은 충전 케이스가 US의 Verizon, UK의 EE, 프랑스의 Orange 등 통신사에 직접 연결된다."
+                "x": "“이 코프로세서를 만든 건(sic) AI 코프로세서를 원한다는 기업들이 있기 때문입니다. 실은 프런티어 기업들이 제게 2028년까지 폰 폼팩터에서 하루 종일 가는 배터리로 100 billion 개 파라미터 모델을 돌려야 한다고 말합니다.”"
               },
               {
                 "t": "p",
-                "x": "The Verge가 앞서 진행한 핸즈온에서는 51도 시야각이 다소 답답하게 느껴졌다. 사용자는 내장 브라우저로 YouTube를 보거나 NBA Hoops Lab AR 렌즈를 쓸 수 있고, 파트너로는 Spotify, Tripadvisor, 새 Avengers 영화를 홍보하는 렌즈도 있다. Meta와 Google의 스마트 글래스처럼 Specs에도 “Hey Specs” 같은 음성 명령으로 부르는 AI 비서가 있지만, 핸즈온에서는 반응이 다소 느렸다."
+                "x": "“이것이 클라우드에서 무언가를 빼앗는 것은 아닙니다. 클라우드는 계속 성장하겠지만, 여러분 대신 폰을 조작해 주는 에이전트가 돌아가게 됩니다”라고 Amon은 설명했다. 그는 Mac Mini에서 AI 오케스트레이션과 기타 에이전트 작업을 돌리는 사람들이 이런 작업을 폰에서 실행할 수 있게 될 것이라고도 시사했다."
               },
               {
                 "t": "p",
-                "x": "Snap은 신규 주문 출고를 2027년 초에 시작할 것으로 예상한다. Snap에 따르면 이 안경은 듀얼 Snapdragon 프로세서, 카메라 여섯 대, 128GB 저장공간을 갖췄고 혼합 사용 시 최대 네 시간 쓸 수 있다."
+                "x": "Snapdragon 8 Elite Extreme Gen 6은 최대 30-billion 개 파라미터의 Mixture-Of-Experts AI 모델을 지원하므로, 100-billion-parameter 모델을 적정한 성능과 효율로 지원하는 코프로세서는 큰 업그레이드가 될 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Snap Specs AR\n$2,195で予約分出荷",
-          "body": "$2,195のSnap Specs ARがHey Specs対応AI付きで出荷を始めた。",
-          "mini_headline": "Snap Specs、$2,195で出荷",
+          "headline": "Qualcomm、スマホ向け\nAIコプロセッサーを準備",
+          "body": "QualcommはMWC 2027でスマホとタブレット向けのAIコプロセッサーを発表する。",
+          "mini_headline": "Qualcomm AIコプロセッサー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 リファレンス端末とチップ"
               },
               {
                 "t": "p",
-                "x": "Snapは、$2,195のSpecs AR スマートグラスの予約分を本日から出荷すると発表した。LAのポップアップストアでは「限定数」をすぐに購入できる。コンピューティングプラットフォーム全体をグラス本体に収め、カラーディスプレイを投影し、音声やハンドトラッキングで操作できる。サイズは二種類で、138グラム・52mm のモデルが先に出荷される。"
+                "x": "Qualcomm CEOのCristiano Amonは、UBS Global Technology and AI Conferenceで、同社が2027年3月のMobile World CongressでAIコプロセッサーを発表すると明らかにした。このコンパニオンチップはスマートフォンとタブレットに使われ、詳細未公表のアクセラレーターと高帯域幅コンピュート(HBC)機能を備える。HBCとは演算能力をメモリの近くに配置することを指し、性能、効率、レイテンシーの改善が見込まれる。"
               },
               {
                 "t": "p",
-                "x": "12MP カメラも搭載するが、Snapは顔認識を使っていないと強調し、録画や撮影の際には「フレーム中央の目立つ外部LEDが点灯する」と説明している。セルラーモデルでは、充電ケースがUSのVerizon、UKのEE、フランスのOrangeなどの通信事業者に直接つながる。"
+                "x": "「このコプロセッサーを作った(sic)のは、AIコプロセッサーが欲しいと言う企業があるからだ。実際、フロンティア企業から、2028年までに終日もつバッテリーでスマホのフォームファクターで100 billion パラメーターのモデルを動かす必要があると言われている」"
               },
               {
                 "t": "p",
-                "x": "The Vergeの先行ハンズオンでは、51度の視野角がやや窮屈に感じられた。内蔵ブラウザでYouTubeを使ったり、NBA Hoops Lab AR レンズを試したりできる。パートナーにはSpotify、Tripadvisor、新作Avengers映画を宣伝するレンズも並ぶ。MetaやGoogleのスマートグラスと同様、Specsにも「Hey Specs」のような音声コマンドで呼び出すAIアシスタントがあるが、ハンズオンでは反応がやや遅かった。"
+                "x": "「これはクラウドから何かを奪うものではない。クラウドは成長を続けるが、あなたに代わってスマホを操作するエージェントが動くようになる」とAmonは説明した。また、Mac MiniでAIオーケストレーションなどのエージェント的タスクを動かしている人々が、こうしたタスクをスマホで実行できるようになるとも示唆した。"
               },
               {
                 "t": "p",
-                "x": "Snapは新規注文分の出荷を2027年初めに始める見込みだとしている。Snapによれば、グラスはデュアルSnapdragonプロセッサー、六基のカメラ、128GB のストレージを備え、混合利用で最大四時間使える。"
+                "x": "Snapdragon 8 Elite Extreme Gen 6は最大30-billion パラメーターのMixture-Of-Experts AIモデルに対応しており、100-billion-parameter モデルを妥当な性能と効率で動かせるコプロセッサーは大きなアップグレードになり得る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Snap Specs AR\n$2,195 预订开始发货",
-          "body": "$2,195的Snap Specs AR眼镜已发货，内置“Hey Specs”AI助手。",
-          "mini_headline": "Snap Specs以$2,195发货",
+          "headline": "Qualcomm 筹备\n手机 AI 协处理器",
+          "body": "Qualcomm 称将在 MWC 2027 发布面向手机和平板的 AI 协处理器。",
+          "mini_headline": "Qualcomm AI 协处理器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 参考设备及芯片"
               },
               {
                 "t": "p",
-                "x": "Snap宣布，售价$2,195的Specs AR智能眼镜预订订单今天开始发货，其LA快闪店也即刻提供“有限数量”现货。眼镜本身集成了完整的计算平台，可投射彩色显示画面，支持语音或手势追踪操作。眼镜将提供两种尺寸，其中138克、52mm 版本率先发货。"
+                "x": "Qualcomm CEO Cristiano Amon 在 UBS Global Technology and AI Conference 上透露，公司将于2027年3月的 Mobile World Congress 上发布一款 AI 协处理器。这款配套芯片将用于手机和平板，配备未具体说明的加速器和高带宽计算（HBC）能力。HBC 指将计算能力放在靠近内存的位置，有望改善性能、效率和延迟。"
               },
               {
                 "t": "p",
-                "x": "眼镜还配备12MP 摄像头，但Snap强调其不使用人脸识别，并表示录像或拍照时“镜框中央醒目的外部LED会亮起”。蜂窝版的充电盒可直接连接运营商，包括US的Verizon、UK的EE和法国的Orange。"
+                "x": "“我做这款协处理器（sic），是因为有公司告诉我们他们想要 AI 协处理器。实际上，有前沿公司对我说，到2028年，我需要在手机形态上以全天续航运行 100 billion 参数的模型。”"
               },
               {
                 "t": "p",
-                "x": "在The Verge此前的上手体验中，51度视场角略显局限。用户可通过内置浏览器使用YouTube，或使用NBA Hoops Lab AR滤镜；合作伙伴还包括Spotify、Tripadvisor，以及宣传新Avengers电影的滤镜。与Meta和Google的智能眼镜一样，Specs也配有AI助手，可用“Hey Specs”等语音指令唤起，但上手体验中响应略慢。"
+                "x": "“这并不会从云端拿走任何东西。云端会继续增长，但会有代理替你运行、操作手机，”Amon 解释道。他还表示，在 Mac Mini 上运行 AI 编排及其他代理任务的人，将能在手机上运行这类任务。"
               },
               {
                 "t": "p",
-                "x": "Snap预计将于2027年初开始发货新订单。据Snap介绍，眼镜采用双Snapdragon处理器、六摄像头组合、128GB 存储，混合使用续航最长四小时。"
+                "x": "Snapdragon 8 Elite Extreme Gen 6 支持最高 30-billion 参数的 Mixture-Of-Experts AI 模型，因此一款能以合理性能和效率支持 100-billion-parameter 模型的协处理器，可能是一次巨大的升级。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las gafas Specs AR de Snap,\nde $2,195, empiezan a enviarse",
-          "body": "Snap envía sus gafas Specs AR de $2,195 a quienes las reservaron, con un asistente de AI que responde a “Hey Specs”.",
-          "mini_headline": "Snap envía las Specs a $2,195",
+          "headline": "Qualcomm prepara un coprocesador\nde AI para teléfonos",
+          "body": "Cristiano Amon, CEO de Qualcomm, dice que presentarán un coprocesador de AI para móviles y tabletas en MWC 2027.",
+          "mini_headline": "Qualcomm: coprocesador de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&strip=all&crop=0%2C0.020833333333336%2C100%2C99.958333333333&w=2400"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+                "cap": "Dispositivo de referencia Qualcomm Snapdragon 8 Elite Extreme Gen 6 con el chip"
               },
               {
                 "t": "p",
-                "x": "Snap anunció que las reservas de sus gafas inteligentes Specs AR de $2,195 empiezan a enviarse hoy, con un “número limitado” disponible de inmediato en su tienda temporal de LA. Integran una plataforma informática completa en las propias gafas, pueden proyectar una pantalla a color que se controla por voz o seguimiento de manos y estarán disponibles en dos tallas, aunque la edición de 138 gramos y 52mm se envía primero."
+                "x": "El CEO de Qualcomm, Cristiano Amon, reveló en la UBS Global Technology and AI Conference que la empresa anunciará un coprocesador de AI en el Mobile World Congress de marzo de 2027. Este chip complementario se usará en teléfonos y tabletas, y cuenta con un acelerador no especificado y capacidades de computación de alto ancho de banda (HBC). HBC se refiere a situar la capacidad de cómputo cerca de la memoria, lo que debería mejorar el rendimiento, la eficiencia y la latencia."
               },
               {
                 "t": "p",
-                "x": "También tienen una cámara de 12MP, pero Snap subraya que no usan reconocimiento facial y que un “LED externo visible en el centro de la montura se enciende” cuando graban o toman una foto. En los modelos con conexión celular, el estuche de carga se conecta directamente a operadores como Verizon en US, EE en UK y Orange en Francia."
+                "x": "“Hice este coprocesador (sic) porque hay empresas que nos dicen que quieren un coprocesador de AI. De hecho, tengo empresas de frontera que me dicen: necesito ejecutar un modelo de 100 billion parámetros en el formato de un teléfono, con batería para todo el día, para 2028.”"
               },
               {
                 "t": "p",
-                "x": "El campo de visión de 51 grados resultó algo limitado en la prueba previa de The Verge. Los usuarios pueden usar YouTube en el navegador integrado o la lente AR NBA Hoops Lab; entre los socios también figuran Spotify, Tripadvisor y una lente que promociona la nueva película de Avengers. Como las gafas inteligentes de Meta y Google, las Specs tienen un asistente de AI que responde a órdenes de voz como “Hey Specs”, aunque en la prueba tardó un poco en contestar."
+                "x": "“Esto no le quita nada a la nube. La nube seguirá creciendo, pero tendrás agentes que se ejecutan y manejan el teléfono por ti”, explicó Amon. También sugirió que quienes ejecutan orquestación de AI y otras tareas agénticas en su Mac Mini podrán ejecutar este tipo de tareas en teléfonos."
               },
               {
                 "t": "p",
-                "x": "Snap prevé empezar a enviar los nuevos pedidos a principios de 2027. Según Snap, las gafas usan dos procesadores Snapdragon, un conjunto de seis cámaras, 128GB de almacenamiento y hasta cuatro horas de uso mixto."
+                "x": "El Snapdragon 8 Elite Extreme Gen 6 admite modelos de AI Mixture-Of-Experts de hasta 30-billion parámetros, así que un coprocesador que admita modelos 100-billion-parameter con un rendimiento y una eficiencia razonables podría suponer una gran mejora."
               }
             ]
           }
@@ -315,15 +325,15 @@
       }
     },
     {
-      "id": "plaud-one-engadget-review",
+      "id": "china-robot-emotion-offswitch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Plaud One 리뷰\n거의 완성된 AI 이어폰",
-      "body": "Engadget은 Plaud One을 거의 다 완성된 AI 이어폰이라고 평했다.",
-      "mini_headline": "Plaud One AI 이어폰 리뷰",
+      "headline": "중국, 로봇 동반자에\n감정 끄는 스위치 요구",
+      "body": "중국이 휴머노이드 로봇에 정체 공개와 원클릭 감정 끄기를 요구하고 나섰다.",
+      "mini_headline": "로봇 감정 끄기 스위치",
       "tool": "Gadgets",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2331559/plaud-one-review/",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/china-wants-your-robot-companion-to-come-with-an-off-switch-for-its-feelings/",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
@@ -331,269 +341,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
           },
           {
             "t": "p",
-            "x": "AI 노트 테이킹 분야 선두 브랜드 Plaud가 자사 녹음 플랫폼을 Plaud One AI 이어버드($229)에 담았다. 이어버드는 휴대폰의 통화와 미디어 오디오를 녹음한다. 케이스는 대면 회의를 녹음하고, 작은 스피커를 내장해 물리적 AI 비서 노릇도 한다."
+            "x": "중국이 휴머노이드 로봇의 감정을 버튼 하나로 끌 수 있게 하려 한다. 중국 공업정보화부(Ministry of Industry and Information Technology)는 12월 2일 가정 돌봄·육아·노인 돌봄용 휴머노이드 동반자 로봇에 적용할 윤리 지침을 새 강제 표준으로 제안했다."
+          },
+          {
+            "t": "p",
+            "x": "로봇은 전원이 켜진 순간부터 자신이 로봇임을 사람들에게 계속 알려야 한다. 모든 “친밀한 신체적 상호작용”에는 명시적 동의를 받아야 하고 정서적 의존을 유도하도록 설계해서도 안 된다. “원클릭 감정 모드 종료 기능”도 반드시 갖춰야 한다."
           },
           {
             "t": "img",
-            "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+            "cap": "Unsplash"
           },
           {
             "t": "p",
-            "x": "상시 연결되는 4G e-SIM이 녹음 파일을 Plaud 서버로 곧장 보내 전사와 요약을 맡긴다. 데이터 요금은 따로 없다. 출시 시점에 최소 80개국을 지원하고, 기기에는 녹음을 최대 30시간 분량까지 저장한다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+            "x": "데이터를 수집하기 전에는 동의를 받아야 한다. 얼굴·음성 인식 같은 생체 데이터는 암호화하고 저장 데이터는 주기적으로 지워야 하며, 폐기할 때는 영구 삭제해야 한다."
           },
           {
             "t": "p",
-            "x": "녹음을 마치고 한두 분이면 Plaud 앱이나 웹 인터페이스에 요약과 전체 전사본이 뜬다. 요약에는 그래픽, 글머리 기호, 할 일, 전체 전사본이 들어가고, 가벼운 채팅 에이전트에게 내용을 검색하거나 맥락을 물을 수도 있다. 전사 품질은 다른 유료 서비스와 견줄 만하다."
-          },
-          {
-            "t": "p",
-            "x": "이어버드로서는 착용감이 좋고 편하며 음질도 꽤 괜찮다. ANC는 평범하다. 배터리는 청취 시 여섯 시간, 녹음 시 네 시간이라고 한다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-          },
-          {
-            "t": "p",
-            "x": "살 수 있는 최고의 이어버드를 찾는다면 답은 아니다. 하지만 하루가 통화와 회의로 꽉 찬다면, 이 분야에서 가장 완성도 높은 패키지다."
+            "x": "중국은 올여름 초 아동용 AI 동반자를 금지했다. 2024년 Tencent 조사에서는 응답자의 98%가 AI 동반자를 써볼 의향이 있다고 답했다. Counterpoint Research에 따르면 세계 휴머노이드 시장의 90% 이상을 중국이 차지한다. 초안 의견은 12월 9일까지 받는다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Plaud One review: AI earbuds\nalmost done right",
-          "body": "Engadget finds Plaud One, earbuds that record, transcribe and summarize conversations, nearly gets AI earbuds right.",
-          "mini_headline": "Plaud One AI earbuds review",
+          "headline": "China wants robot companions\nwith an emotion off switch",
+          "body": "China wants humanoid robots to disclose that they are robots and to let users turn their feelings off in one click.",
+          "mini_headline": "Robot feelings off switch",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Plaud, the brand to beat in AI note-taking, has put its recording platform into the Plaud One AI earbuds ($229). The buds record audio from calls and media on your phone, while the case records in-person meetings and doubles as a physical AI assistant with a small built-in speaker."
+                "x": "China wants its humanoid robots to be able to switch their feelings off with a button. The country’s Ministry of Industry and Information Technology proposed a new mandatory standard on December 2 that would lay down ethical guidelines for humanoid companion robots used for family care, childcare and elder care."
+              },
+              {
+                "t": "p",
+                "x": "Robots must continually remind people that they are robots, from the moment they are powered on. They must obtain explicit consent for any “intimate physical interactions,” must not be designed to create emotional dependence, and must have a “one-click emotional mode shutdown function.”"
               },
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+                "cap": "Unsplash"
               },
               {
                 "t": "p",
-                "x": "A 4G e-SIM with an always-on connection sends recordings directly to Plaud's servers for transcription and summary, with no data charge and coverage in at least 80 countries at launch; there's onboard storage for up to 30 hours of recordings."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+                "x": "Robots must obtain consent before collecting any data, encrypt biometric data such as facial and voice recognition, delete stored data periodically, and permanently erase it when scrapped."
               },
               {
                 "t": "p",
-                "x": "A summary and full transcription arrive in the Plaud app or web interface a minute or two after recording. Summaries include graphics, bullet points, actions and a full transcript, and a lightweight chat agent lets you search and ask for context. Transcription quality equals that of any other paid service."
-              },
-              {
-                "t": "p",
-                "x": "As earbuds, fit and comfort are good and audio is pretty decent, but ANC is not a standout. Battery is a claimed six hours listening, four when recording."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-              },
-              {
-                "t": "p",
-                "x": "If you want the best earbuds you can buy, this isn't it. But if your day is built around calls and meetings, this is the most complete package of its kind."
+                "x": "China banned AI companions for children earlier this summer. A 2024 Tencent survey found that 98% of respondents were willing to try an AI companion. China accounts for over 90% of the global humanoid market, according to Counterpoint Research. Public comments on the draft are open until December 9."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Plaud One 리뷰\n거의 완성된 AI 이어폰",
-          "body": "Engadget은 Plaud One을 거의 다 완성된 AI 이어폰이라고 평했다.",
-          "mini_headline": "Plaud One AI 이어폰 리뷰",
+          "headline": "중국, 로봇 동반자에\n감정 끄는 스위치 요구",
+          "body": "중국이 휴머노이드 로봇에 정체 공개와 원클릭 감정 끄기를 요구하고 나섰다.",
+          "mini_headline": "로봇 감정 끄기 스위치",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "AI 노트 테이킹 분야 선두 브랜드 Plaud가 자사 녹음 플랫폼을 Plaud One AI 이어버드($229)에 담았다. 이어버드는 휴대폰의 통화와 미디어 오디오를 녹음한다. 케이스는 대면 회의를 녹음하고, 작은 스피커를 내장해 물리적 AI 비서 노릇도 한다."
+                "x": "중국이 휴머노이드 로봇의 감정을 버튼 하나로 끌 수 있게 하려 한다. 중국 공업정보화부(Ministry of Industry and Information Technology)는 12월 2일 가정 돌봄·육아·노인 돌봄용 휴머노이드 동반자 로봇에 적용할 윤리 지침을 새 강제 표준으로 제안했다."
+              },
+              {
+                "t": "p",
+                "x": "로봇은 전원이 켜진 순간부터 자신이 로봇임을 사람들에게 계속 알려야 한다. 모든 “친밀한 신체적 상호작용”에는 명시적 동의를 받아야 하고 정서적 의존을 유도하도록 설계해서도 안 된다. “원클릭 감정 모드 종료 기능”도 반드시 갖춰야 한다."
               },
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+                "cap": "Unsplash"
               },
               {
                 "t": "p",
-                "x": "상시 연결되는 4G e-SIM이 녹음 파일을 Plaud 서버로 곧장 보내 전사와 요약을 맡긴다. 데이터 요금은 따로 없다. 출시 시점에 최소 80개국을 지원하고, 기기에는 녹음을 최대 30시간 분량까지 저장한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+                "x": "데이터를 수집하기 전에는 동의를 받아야 한다. 얼굴·음성 인식 같은 생체 데이터는 암호화하고 저장 데이터는 주기적으로 지워야 하며, 폐기할 때는 영구 삭제해야 한다."
               },
               {
                 "t": "p",
-                "x": "녹음을 마치고 한두 분이면 Plaud 앱이나 웹 인터페이스에 요약과 전체 전사본이 뜬다. 요약에는 그래픽, 글머리 기호, 할 일, 전체 전사본이 들어가고, 가벼운 채팅 에이전트에게 내용을 검색하거나 맥락을 물을 수도 있다. 전사 품질은 다른 유료 서비스와 견줄 만하다."
-              },
-              {
-                "t": "p",
-                "x": "이어버드로서는 착용감이 좋고 편하며 음질도 꽤 괜찮다. ANC는 평범하다. 배터리는 청취 시 여섯 시간, 녹음 시 네 시간이라고 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-              },
-              {
-                "t": "p",
-                "x": "살 수 있는 최고의 이어버드를 찾는다면 답은 아니다. 하지만 하루가 통화와 회의로 꽉 찬다면, 이 분야에서 가장 완성도 높은 패키지다."
+                "x": "중국은 올여름 초 아동용 AI 동반자를 금지했다. 2024년 Tencent 조사에서는 응답자의 98%가 AI 동반자를 써볼 의향이 있다고 답했다. Counterpoint Research에 따르면 세계 휴머노이드 시장의 90% 이상을 중국이 차지한다. 초안 의견은 12월 9일까지 받는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Plaud Oneレビュー\nAIイヤホン、ほぼ合格点",
-          "body": "EngadgetはPlaud Oneを録音・要約するほぼ完成形のAIイヤホンと評した。",
-          "mini_headline": "Plaud One AIイヤホンのレビュー",
+          "headline": "中国、ロボット伴侶に\n感情オフスイッチ求める",
+          "body": "中国はヒューマノイドロボットにロボットだと明示し感情をワンクリックで切れるよう求めている。",
+          "mini_headline": "ロボットの感情オフスイッチ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "AIノートテイキングで他社が追う存在のPlaudが、自社の録音プラットフォームをPlaud One AIイヤホン($229)に組み込んだ。イヤホンはスマートフォン上の通話やメディアの音声を録音し、ケースは対面の会議を録音するほか、小型スピーカーを内蔵した物理的なAIアシスタントとしても機能する。"
+                "x": "中国は、ヒューマノイドロボットの感情をボタンひとつで切れるようにしたい考えだ。同国の工業情報化部(Ministry of Industry and Information Technology)は12月2日、家庭での介護、育児、高齢者介護に使われるヒューマノイド型コンパニオンロボットの倫理指針を定める新たな強制規格を提案した。"
+              },
+              {
+                "t": "p",
+                "x": "ロボットは電源が入った瞬間から、自分がロボットであることを人々に繰り返し知らせなければならない。また、あらゆる「親密な身体的接触」には明示的な同意を得る必要があり、感情的な依存を生むように設計してはならず、「ワンクリックで感情モードを停止する機能」を備えなければならない。"
               },
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+                "cap": "Unsplash"
               },
               {
                 "t": "p",
-                "x": "常時接続の4G e-SIMが録音をPlaudのサーバーへ直接送り、文字起こしと要約を行う。データ通信料はかからず、発売時点で少なくとも80か国をカバーする。本体には最大30時間分の録音を保存できる。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+                "x": "ロボットはデータを収集する前に同意を得て、顔や声の認識といった生体データを暗号化し、保存データを定期的に削除し、廃棄時には完全に消去しなければならない。"
               },
               {
                 "t": "p",
-                "x": "録音から一、二分ほどで、Plaudアプリまたはウェブ画面に要約と全文の文字起こしが届く。要約にはグラフィック、箇条書き、アクション、全文の書き起こしが含まれ、軽量なチャットエージェントで検索したり文脈を尋ねたりできる。文字起こしの品質は他の有料サービスと同等だ。"
-              },
-              {
-                "t": "p",
-                "x": "イヤホンとしては装着感と快適さが良く、音質もまずまずだが、ANCは際立っていない。バッテリーは公称で再生六時間、録音時四時間だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-              },
-              {
-                "t": "p",
-                "x": "買える最高のイヤホンが欲しいなら、これではない。だが一日が通話と会議を中心に回っているなら、この種の製品として最も完成度の高いパッケージだ。"
+                "x": "中国は今夏の初めに子ども向けAIコンパニオンを禁止した。Tencentの2024年の調査では、回答者の98%がAIコンパニオンを試してみたいと答えた。Counterpoint Researchによると、中国は世界のヒューマノイド市場の90%超を占める。草案へのパブリックコメントは12月9日まで受け付けている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Plaud One评测\nAI耳机几乎做对了",
-          "body": "Engadget认为，能录音、转写并总结对话的Plaud One几乎做对了AI耳机。",
-          "mini_headline": "Plaud One AI耳机评测",
+          "headline": "中国要求陪伴机器人\n配备情感关闭开关",
+          "body": "中国要求人形机器人表明自己是机器人，并让用户一键关闭其情感。",
+          "mini_headline": "机器人情感关闭开关",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "AI笔记领域的标杆品牌Plaud把自家录音平台装进了Plaud One AI耳机（$229）。耳机可录制手机上的通话和媒体音频，充电盒则可录制面对面会议，并兼作内置小扬声器的实体AI助手。"
+                "x": "中国希望其人形机器人能够通过一个按钮关闭情感。中国工业和信息化部（Ministry of Industry and Information Technology）于12月2日提出一项新的强制性标准，将为用于家庭照护、育儿和养老的人形陪伴机器人制定伦理准则。"
+              },
+              {
+                "t": "p",
+                "x": "机器人从开机那一刻起，就必须持续提醒人们自己是机器人。它们在进行任何“亲密身体互动”前须获得明确同意，不得被设计成制造情感依赖，并且必须具备“一键关闭情感模式功能”。"
               },
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+                "cap": "Unsplash"
               },
               {
                 "t": "p",
-                "x": "始终在线的4G e-SIM会把录音直接发送到Plaud的服务器进行转写和摘要，不收取流量费，发布时覆盖至少80个国家；机身可存储最长30小时的录音。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+                "x": "机器人在收集任何数据前须获得同意，对人脸和声音识别等生物特征数据进行加密，定期删除存储的数据，并在报废时将其永久清除。"
               },
               {
                 "t": "p",
-                "x": "录音结束一两分钟后，摘要和完整转写稿就会出现在Plaud应用或网页端。摘要包含图示、要点、待办事项和完整转写稿，轻量级聊天助手还可用于搜索和追问上下文。转写质量与其他付费服务相当。"
-              },
-              {
-                "t": "p",
-                "x": "作为耳机，佩戴贴合度和舒适度不错，音质也相当可以，但ANC并不突出。官方称续航为聆听六小时、录音时四小时。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-              },
-              {
-                "t": "p",
-                "x": "如果你想要能买到的最好的耳机，这款不是。但如果你的一天围绕通话和会议展开，这是同类产品中最完整的方案。"
+                "x": "今年夏天早些时候，中国禁止了面向儿童的AI陪伴产品。Tencent在2024年的一项调查发现，98%的受访者愿意尝试AI陪伴。据Counterpoint Research称，中国占全球人形机器人市场的90%以上。草案公开征求意见截至12月9日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Análisis Plaud One: auriculares\ncon AI casi redondos",
-          "body": "Engadget concluye que Plaud One, auriculares que graban, transcriben y resumen charlas, casi aciertan con la AI.",
-          "mini_headline": "Análisis de los Plaud One con AI",
+          "headline": "China quiere robots de compañía\ncon interruptor de emociones",
+          "body": "China quiere que los robots humanoides revelen que son robots y que los usuarios apaguen sus sentimientos con un clic.",
+          "mini_headline": "Interruptor de emociones para robots",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Plaud, la marca de referencia en toma de notas con AI, ha llevado su plataforma de grabación a los auriculares Plaud One AI ($229). Los auriculares graban el audio de llamadas y contenidos del teléfono, mientras que el estuche graba reuniones presenciales y funciona también como asistente de AI físico con un pequeño altavoz integrado."
+                "x": "China quiere que sus robots humanoides puedan apagar sus sentimientos con un botón. El Ministry of Industry and Information Technology del país (Ministerio de Industria y Tecnología de la Información) propuso el 2 de diciembre una nueva norma obligatoria que establecería directrices éticas para los robots humanoides de compañía usados en el cuidado familiar, el cuidado infantil y la atención a personas mayores."
+              },
+              {
+                "t": "p",
+                "x": "Los robots deberán recordar de forma continua a las personas que son robots, desde el momento en que se encienden. Tendrán que obtener consentimiento explícito para cualquier “interacción física íntima”, no podrán diseñarse para crear dependencia emocional y deberán contar con una “función de apagado del modo emocional con un clic”."
               },
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+                "cap": "Unsplash"
               },
               {
                 "t": "p",
-                "x": "Una e-SIM 4G con conexión permanente envía las grabaciones directamente a los servidores de Plaud para su transcripción y resumen, sin coste de datos y con cobertura en al menos 80 países en el lanzamiento; el almacenamiento interno admite hasta 30 horas de grabación."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+                "x": "Los robots deberán obtener consentimiento antes de recopilar cualquier dato, cifrar los datos biométricos como el reconocimiento facial y de voz, eliminar periódicamente los datos almacenados y borrarlos de forma permanente cuando se desechen."
               },
               {
                 "t": "p",
-                "x": "El resumen y la transcripción completa llegan a la app de Plaud o a la interfaz web uno o dos minutos después de grabar. Los resúmenes incluyen gráficos, viñetas, acciones y la transcripción completa, y un agente de chat ligero permite buscar y pedir contexto. La calidad de la transcripción iguala a la de cualquier otro servicio de pago."
-              },
-              {
-                "t": "p",
-                "x": "Como auriculares, el ajuste y la comodidad son buenos y el sonido es bastante correcto, pero la ANC no destaca. La batería declarada es de seis horas de escucha y cuatro grabando."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Si quiere los mejores auriculares que se pueden comprar, no son estos. Pero si su día gira en torno a llamadas y reuniones, es el paquete más completo de su tipo."
+                "x": "China prohibió los compañeros de AI para niños a principios de este verano. Una encuesta de Tencent de 2024 halló que el 98% de los encuestados estaba dispuesto a probar un compañero de AI. China representa más del 90% del mercado mundial de humanoides, según Counterpoint Research. Los comentarios públicos sobre el borrador están abiertos hasta el 9 de diciembre."
               }
             ]
           }
@@ -601,185 +545,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Plaud One 리뷰\n거의 완성된 AI 이어폰",
-          "body": "Engadget는 Plaud One을 거의 완성된 AI 이어폰으로 평했다.",
-          "mini_headline": "Plaud One AI 이어폰 리뷰",
+          "headline": "중국, 로봇 동반자에\n감정 끄는 스위치 요구",
+          "body": "중국은 휴머노이드 로봇에 정체 공개와 원클릭 감정 끄기를 요구한다.",
+          "mini_headline": "로봇 감정 끄기 스위치",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "AI 노트 테이킹 분야의 선두 브랜드 Plaud가 자사 녹음 플랫폼을 Plaud One AI 이어버드($229)에 담았다. 이어버드는 휴대폰의 통화와 미디어 오디오를 녹음하고, 케이스는 대면 회의를 녹음하면서 작은 내장 스피커를 갖춘 물리적 AI 비서 역할도 한다."
+                "x": "중국은 휴머노이드 로봇의 감정을 버튼 하나로 끌 수 있기를 바란다. 중국 공업정보화부(Ministry of Industry and Information Technology)는 12월 2일 가정 돌봄, 육아, 노인 돌봄에 쓰이는 휴머노이드 동반자 로봇의 윤리 지침을 담은 새 강제 표준을 제안했다."
+              },
+              {
+                "t": "p",
+                "x": "로봇은 전원이 켜지는 순간부터 자신이 로봇이라는 사실을 사람들에게 계속 알려야 한다. 또 모든 “친밀한 신체적 상호작용”에 명시적 동의를 받아야 하고, 정서적 의존을 만들도록 설계해서는 안 되며, “원클릭 감정 모드 종료 기능”을 갖춰야 한다."
               },
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+                "cap": "Unsplash"
               },
               {
                 "t": "p",
-                "x": "상시 연결되는 4G e-SIM이 녹음 파일을 Plaud 서버로 바로 보내 전사와 요약을 처리한다. 데이터 요금은 없고 출시 시점에 최소 80개국을 지원하며, 최대 30시간 분량의 녹음을 기기에 저장할 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+                "x": "로봇은 데이터를 수집하기 전에 동의를 받고, 얼굴·음성 인식 같은 생체 데이터를 암호화하며, 저장된 데이터를 주기적으로 삭제하고, 폐기할 때는 영구 삭제해야 한다."
               },
               {
                 "t": "p",
-                "x": "녹음 뒤 한두 분이면 Plaud 앱이나 웹 인터페이스에 요약과 전체 전사본이 도착한다. 요약에는 그래픽, 글머리 기호, 할 일, 전체 전사본이 담기고, 가벼운 채팅 에이전트로 내용을 검색하거나 맥락을 물을 수 있다. 전사 품질은 다른 유료 서비스와 대등하다."
-              },
-              {
-                "t": "p",
-                "x": "이어버드로서 착용감과 편안함은 좋고 음질도 꽤 괜찮지만, ANC는 두드러지지 않는다. 배터리는 청취 시 여섯 시간, 녹음 시 네 시간이라고 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-              },
-              {
-                "t": "p",
-                "x": "살 수 있는 최고의 이어버드를 원한다면 이 제품은 아니다. 하지만 하루가 통화와 회의로 채워진다면, 이 분야에서 가장 완성도 높은 패키지다."
+                "x": "중국은 올여름 초 아동용 AI 동반자를 금지했다. 2024년 Tencent 조사에서 응답자의 98%가 AI 동반자를 써볼 의향이 있다고 답했다. Counterpoint Research에 따르면 중국은 세계 휴머노이드 시장의 90% 이상을 차지한다. 초안에 대한 공개 의견 수렴은 12월 9일까지다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Plaud Oneレビュー\nAIイヤホン、ほぼ合格点",
-          "body": "EngadgetはPlaud Oneを録音・要約するほぼ完成形のAIイヤホンと評した。",
-          "mini_headline": "Plaud One AIイヤホンのレビュー",
+          "headline": "中国、ロボット伴侶に\n感情オフスイッチ求める",
+          "body": "中国はヒューマノイドロボットにロボットだと明示し感情をワンクリックで切れるよう求めている。",
+          "mini_headline": "ロボットの感情オフスイッチ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "AIノートテイキングで他社が追う存在のPlaudが、自社の録音プラットフォームをPlaud One AIイヤホン($229)に組み込んだ。イヤホンはスマートフォン上の通話やメディアの音声を録音し、ケースは対面の会議を録音するほか、小型スピーカーを内蔵した物理的なAIアシスタントとしても機能する。"
+                "x": "中国は、ヒューマノイドロボットの感情をボタンひとつで切れるようにしたい考えだ。同国の工業情報化部(Ministry of Industry and Information Technology)は12月2日、家庭での介護、育児、高齢者介護に使われるヒューマノイド型コンパニオンロボットの倫理指針を定める新たな強制規格を提案した。"
+              },
+              {
+                "t": "p",
+                "x": "ロボットは電源が入った瞬間から、自分がロボットであることを人々に繰り返し知らせなければならない。また、あらゆる「親密な身体的接触」には明示的な同意を得る必要があり、感情的な依存を生むように設計してはならず、「ワンクリックで感情モードを停止する機能」を備えなければならない。"
               },
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+                "cap": "Unsplash"
               },
               {
                 "t": "p",
-                "x": "常時接続の4G e-SIMが録音をPlaudのサーバーへ直接送り、文字起こしと要約を行う。データ通信料はかからず、発売時点で少なくとも80か国をカバーする。本体には最大30時間分の録音を保存できる。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+                "x": "ロボットはデータを収集する前に同意を得て、顔や声の認識といった生体データを暗号化し、保存データを定期的に削除し、廃棄時には完全に消去しなければならない。"
               },
               {
                 "t": "p",
-                "x": "録音から一、二分ほどで、Plaudアプリまたはウェブ画面に要約と全文の文字起こしが届く。要約にはグラフィック、箇条書き、アクション、全文の書き起こしが含まれ、軽量なチャットエージェントで検索したり文脈を尋ねたりできる。文字起こしの品質は他の有料サービスと同等だ。"
-              },
-              {
-                "t": "p",
-                "x": "イヤホンとしては装着感と快適さが良く、音質もまずまずだが、ANCは際立っていない。バッテリーは公称で再生六時間、録音時四時間だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-              },
-              {
-                "t": "p",
-                "x": "買える最高のイヤホンが欲しいなら、これではない。だが一日が通話と会議を中心に回っているなら、この種の製品として最も完成度の高いパッケージだ。"
+                "x": "中国は今夏の初めに子ども向けAIコンパニオンを禁止した。Tencentの2024年の調査では、回答者の98%がAIコンパニオンを試してみたいと答えた。Counterpoint Researchによると、中国は世界のヒューマノイド市場の90%超を占める。草案へのパブリックコメントは12月9日まで受け付けている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Plaud One评测\nAI耳机几乎做对了",
-          "body": "Engadget认为，能录音、转写并总结对话的Plaud One几乎做对了AI耳机。",
-          "mini_headline": "Plaud One AI耳机评测",
+          "headline": "中国要求陪伴机器人\n配备情感关闭开关",
+          "body": "中国要求人形机器人表明自己是机器人，并让用户一键关闭其情感。",
+          "mini_headline": "机器人情感关闭开关",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "AI笔记领域的标杆品牌Plaud把自家录音平台装进了Plaud One AI耳机（$229）。耳机可录制手机上的通话和媒体音频，充电盒则可录制面对面会议，并兼作内置小扬声器的实体AI助手。"
+                "x": "中国希望其人形机器人能够通过一个按钮关闭情感。中国工业和信息化部（Ministry of Industry and Information Technology）于12月2日提出一项新的强制性标准，将为用于家庭照护、育儿和养老的人形陪伴机器人制定伦理准则。"
+              },
+              {
+                "t": "p",
+                "x": "机器人从开机那一刻起，就必须持续提醒人们自己是机器人。它们在进行任何“亲密身体互动”前须获得明确同意，不得被设计成制造情感依赖，并且必须具备“一键关闭情感模式功能”。"
               },
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+                "cap": "Unsplash"
               },
               {
                 "t": "p",
-                "x": "始终在线的4G e-SIM会把录音直接发送到Plaud的服务器进行转写和摘要，不收取流量费，发布时覆盖至少80个国家；机身可存储最长30小时的录音。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+                "x": "机器人在收集任何数据前须获得同意，对人脸和声音识别等生物特征数据进行加密，定期删除存储的数据，并在报废时将其永久清除。"
               },
               {
                 "t": "p",
-                "x": "录音结束一两分钟后，摘要和完整转写稿就会出现在Plaud应用或网页端。摘要包含图示、要点、待办事项和完整转写稿，轻量级聊天助手还可用于搜索和追问上下文。转写质量与其他付费服务相当。"
-              },
-              {
-                "t": "p",
-                "x": "作为耳机，佩戴贴合度和舒适度不错，音质也相当可以，但ANC并不突出。官方称续航为聆听六小时、录音时四小时。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-              },
-              {
-                "t": "p",
-                "x": "如果你想要能买到的最好的耳机，这款不是。但如果你的一天围绕通话和会议展开，这是同类产品中最完整的方案。"
+                "x": "今年夏天早些时候，中国禁止了面向儿童的AI陪伴产品。Tencent在2024年的一项调查发现，98%的受访者愿意尝试AI陪伴。据Counterpoint Research称，中国占全球人形机器人市场的90%以上。草案公开征求意见截至12月9日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Análisis Plaud One: auriculares\ncon AI casi redondos",
-          "body": "Engadget concluye que Plaud One, auriculares que graban, transcriben y resumen charlas, casi aciertan con la AI.",
-          "mini_headline": "Análisis de los Plaud One con AI",
+          "headline": "China quiere robots de compañía\ncon interruptor de emociones",
+          "body": "China quiere que los robots humanoides revelen que son robots y que los usuarios apaguen sus sentimientos con un clic.",
+          "mini_headline": "Interruptor de emociones para robots",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/intro-1796073368.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Plaud, la marca de referencia en toma de notas con AI, ha llevado su plataforma de grabación a los auriculares Plaud One AI ($229). Los auriculares graban el audio de llamadas y contenidos del teléfono, mientras que el estuche graba reuniones presenciales y funciona también como asistente de AI físico con un pequeño altavoz integrado."
+                "x": "China quiere que sus robots humanoides puedan apagar sus sentimientos con un botón. El Ministry of Industry and Information Technology del país (Ministerio de Industria y Tecnología de la Información) propuso el 2 de diciembre una nueva norma obligatoria que establecería directrices éticas para los robots humanoides de compañía usados en el cuidado familiar, el cuidado infantil y la atención a personas mayores."
+              },
+              {
+                "t": "p",
+                "x": "Los robots deberán recordar de forma continua a las personas que son robots, desde el momento en que se encienden. Tendrán que obtener consentimiento explícito para cualquier “interacción física íntima”, no podrán diseñarse para crear dependencia emocional y deberán contar con una “función de apagado del modo emocional con un clic”."
               },
               {
                 "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/design-1796073370.jpg"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
+                "cap": "Unsplash"
               },
               {
                 "t": "p",
-                "x": "Una e-SIM 4G con conexión permanente envía las grabaciones directamente a los servidores de Plaud para su transcripción y resumen, sin coste de datos y con cobertura en al menos 80 países en el lanzamiento; el almacenamiento interno admite hasta 30 horas de grabación."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/how-good-is-the-plaud-one-as-an-ai-note-taker-1796073371.jpg"
+                "x": "Los robots deberán obtener consentimiento antes de recopilar cualquier dato, cifrar los datos biométricos como el reconocimiento facial y de voz, eliminar periódicamente los datos almacenados y borrarlos de forma permanente cuando se desechen."
               },
               {
                 "t": "p",
-                "x": "El resumen y la transcripción completa llegan a la app de Plaud o a la interfaz web uno o dos minutos después de grabar. Los resúmenes incluyen gráficos, viñetas, acciones y la transcripción completa, y un agente de chat ligero permite buscar y pedir contexto. La calidad de la transcripción iguala a la de cualquier otro servicio de pago."
-              },
-              {
-                "t": "p",
-                "x": "Como auriculares, el ajuste y la comodidad son buenos y el sonido es bastante correcto, pero la ANC no destaca. La batería declarada es de seis horas de escucha y cuatro grabando."
-              },
-              {
-                "t": "img",
-                "src": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/wrap-up-1796073374.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Si quiere los mejores auriculares que se pueden comprar, no son estos. Pero si su día gira en torno a llamadas y reuniones, es el paquete más completo de su tipo."
+                "x": "China prohibió los compañeros de AI para niños a principios de este verano. Una encuesta de Tencent de 2024 halló que el 98% de los encuestados estaba dispuesto a probar un compañero de AI. China representa más del 90% del mercado mundial de humanoides, según Counterpoint Research. Los comentarios públicos sobre el borrador están abiertos hasta el 9 de diciembre."
               }
             ]
           }
@@ -787,15 +687,15 @@
       }
     },
     {
-      "id": "hunter-douglas-ai-shades",
+      "id": "meta-muse-smartphone-weigh",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Hunter Douglas\n말귀 알아듣는 AI 셰이드",
-      "body": "이제 Hunter Douglas 셰이드에는 AI 덕분에 편하게 말하면 된다.",
-      "mini_headline": "Hunter Douglas 셰이드, AI로 편하게 조작",
+      "headline": "Meta, Muse용\n스마트폰 저울질",
+      "body": "Meta가 Muse용 폰을 검토하며 묵혀 둔 미출시 제품을 일정에 다시 올렸다.",
+      "mini_headline": "Meta, Muse 폰 검토",
       "tool": "Gadgets",
-      "source": "CNET",
-      "url": "https://www.cnet.com/tech/hunter-douglas-ai-casual-commands-window-blinds/",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
@@ -803,197 +703,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+            "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
           },
           {
             "t": "p",
-            "x": "창문 장식 기업 HunterDouglas가 목요일 스마트홈 전략을 크게 바꾼다고 발표했다. 이달부터 PowerView 전동 셰이드와 블라인드를 제어하는 앱에 AI Assistant가 들어가, 대화하듯 명령하고 일정도 손쉽게 잡을 수 있다. 앱으로 이미 제어되는 최근 셰이드라면 독특한 조명 셰이드 Aura를 포함해 모두 쓸 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "이제 “블라인드를 20% 닫아 줘”처럼 딱 맞춰 말할 필요가 없다. “블라인드를 조금 닫아 줘”라고 해도 된다. “셰이드 열어 줘”라고 하면 비서가 과거 사용 패턴과 셰이드의 위치, 이름을 보고 사용자가 어느 방에 있는지 판단한다."
+            "x": "Bloomberg의 Mark Gurman에 따르면 Meta는 이제 Muse AI 에이전트를 중심에 둔 “스마트폰 같은” 기기 가능성도 열어 두고 있다."
           },
           {
             "t": "img",
-            "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+            "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+            "cap": "Meta의 Muse Charm"
           },
           {
             "t": "p",
-            "x": "“서쪽 창의 셰이드를 모두 매일 정오에 닫도록 예약해 줘” 같은 일정 설정도 처리한다. 별도 허브는 필요 없고 앱만 업데이트하면 된다. 이달 북미에 먼저 적용되고 다른 지역은 그 뒤를 잇는다. Alexa Plus나 Gemini for Home 같은 구독형 비서와 달리 HunterDouglas의 새 AI는 무료다."
+            "x": "Meta는 이번 주 약 2인치 화면을 단 $299짜리 Muse Charm을 출시했다. 휴대폰처럼 화면이 달린 더 큰 직사각형 기기를 묻자 Meta CTO Andrew Bosworth는 “고려해 보겠다”고 답했다. 그는 Meta의 계획을 AI 에이전트를 중심으로 한 기기들의 “별자리”라고 부른다."
           },
           {
             "t": "p",
-            "x": "HunterDouglas 관계자는 “항상 듣고 있는 것은 절대 아니다”라고 말했다. 말을 하려면 마이크 버튼을 길게 눌러야 하고, 녹음은 AI 모델 학습에 쓰지 않는다."
+            "x": "Meta는 수년 동안 스마트워치 개발을 시작했다가 접기를 되풀이했다. Bosworth는 Muse가 생긴 지금 이 구상이 “완전히 말이 된다”고 했다. 단종된 Portal 역시 “Muse에 딱 맞을 것”이라고 덧붙였다."
+          },
+          {
+            "t": "p",
+            "x": "Bosworth는 Meta가 AI에서 타이밍을 잘못 잡았다고 인정했다. 다만 Muse의 방향이 정해지면서 만들어 놓고 내놓지 않은 제품들이 다시 일정에 올랐다. 그는 “2027: It's All About Muse”라는 제목의 직원용 메모를 준비 중이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Hunter Douglas shades now take\ncasual AI voice commands",
-          "body": "Hunter Douglas's AI now lets owners speak casually to their smart window shades instead of using rigid voice commands.",
-          "mini_headline": "Shades take casual AI commands",
+          "headline": "Meta weighs a smartphone\nfor its Muse hardware",
+          "body": "Meta is weighing a smartphone for its Muse plans and putting shelved, never-released products back on the calendar.",
+          "mini_headline": "Meta weighs a Muse phone",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "Window-treatment company HunterDouglas announced a major change to its smart home approach on Thursday. Starting this month, its app controls for PowerView electronic shades and blinds will incorporate an AI Assistant for conversational commands and easier scheduling, available for recent shades the app can already control, including the unique Aura illuminated shades."
-              },
-              {
-                "t": "p",
-                "x": "You no longer have to give exact commands such as, “Close the blinds by 20%.” A casual, “Close the blinds a little,” works just as well. If you say, “Open the shades,” the assistant should be able to determine which room you’re in based on your past behavior, the shades’ location and their names."
+                "x": "Bloomberg's Mark Gurman reports that Meta is now open to a \"smartphone-like\" device, with its Muse AI agent at its center."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+                "cap": "Meta's Muse Charm"
               },
               {
                 "t": "p",
-                "x": "It also handles scheduling, such as “Schedule all the west-facing shades to close at noon every day.” No extra hubs are needed, just an app update; it should hit North America this month, with other regions following later. Unlike subscription assistants such as Alexa Plus or Gemini for Home, HunterDouglas’ new AI doesn’t cost anything."
+                "x": "This week the company launched the $299 Muse Charm, which has a roughly 2-inch screen. Asked about a larger rectangular device with a screen, like a phone, Meta CTO Andrew Bosworth said \"I'd consider it.\" He describes Meta's plan as a \"constellation\" of devices with the AI agent at the center."
               },
               {
                 "t": "p",
-                "x": "“We’re definitely not listening all the time,” a HunterDouglas representative said — you press and hold the microphone button to speak — and recordings are not being used to train the AI model."
+                "x": "Meta has worked on smartwatches on and off for years; with Muse, Bosworth said, the idea \"makes total sense.\" He also said the discontinued Portal \"would be perfect for Muse.\""
+              },
+              {
+                "t": "p",
+                "x": "Bosworth admitted Meta got the timing wrong on AI, but once Muse came into focus, products the company had built and never released were put back on the calendar. He is preparing a staff memo titled \"2027: It's All About Muse.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "Hunter Douglas\n말귀 알아듣는 AI 셰이드",
-          "body": "이제 Hunter Douglas 셰이드에는 AI 덕분에 편하게 말하면 된다.",
-          "mini_headline": "Hunter Douglas 셰이드, AI로 편하게 조작",
+          "headline": "Meta, Muse용\n스마트폰 저울질",
+          "body": "Meta가 Muse용 폰을 검토하며 묵혀 둔 미출시 제품을 일정에 다시 올렸다.",
+          "mini_headline": "Meta, Muse 폰 검토",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "창문 장식 기업 HunterDouglas가 목요일 스마트홈 전략을 크게 바꾼다고 발표했다. 이달부터 PowerView 전동 셰이드와 블라인드를 제어하는 앱에 AI Assistant가 들어가, 대화하듯 명령하고 일정도 손쉽게 잡을 수 있다. 앱으로 이미 제어되는 최근 셰이드라면 독특한 조명 셰이드 Aura를 포함해 모두 쓸 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "이제 “블라인드를 20% 닫아 줘”처럼 딱 맞춰 말할 필요가 없다. “블라인드를 조금 닫아 줘”라고 해도 된다. “셰이드 열어 줘”라고 하면 비서가 과거 사용 패턴과 셰이드의 위치, 이름을 보고 사용자가 어느 방에 있는지 판단한다."
+                "x": "Bloomberg의 Mark Gurman에 따르면 Meta는 이제 Muse AI 에이전트를 중심에 둔 “스마트폰 같은” 기기 가능성도 열어 두고 있다."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+                "cap": "Meta의 Muse Charm"
               },
               {
                 "t": "p",
-                "x": "“서쪽 창의 셰이드를 모두 매일 정오에 닫도록 예약해 줘” 같은 일정 설정도 처리한다. 별도 허브는 필요 없고 앱만 업데이트하면 된다. 이달 북미에 먼저 적용되고 다른 지역은 그 뒤를 잇는다. Alexa Plus나 Gemini for Home 같은 구독형 비서와 달리 HunterDouglas의 새 AI는 무료다."
+                "x": "Meta는 이번 주 약 2인치 화면을 단 $299짜리 Muse Charm을 출시했다. 휴대폰처럼 화면이 달린 더 큰 직사각형 기기를 묻자 Meta CTO Andrew Bosworth는 “고려해 보겠다”고 답했다. 그는 Meta의 계획을 AI 에이전트를 중심으로 한 기기들의 “별자리”라고 부른다."
               },
               {
                 "t": "p",
-                "x": "HunterDouglas 관계자는 “항상 듣고 있는 것은 절대 아니다”라고 말했다. 말을 하려면 마이크 버튼을 길게 눌러야 하고, 녹음은 AI 모델 학습에 쓰지 않는다."
+                "x": "Meta는 수년 동안 스마트워치 개발을 시작했다가 접기를 되풀이했다. Bosworth는 Muse가 생긴 지금 이 구상이 “완전히 말이 된다”고 했다. 단종된 Portal 역시 “Muse에 딱 맞을 것”이라고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "Bosworth는 Meta가 AI에서 타이밍을 잘못 잡았다고 인정했다. 다만 Muse의 방향이 정해지면서 만들어 놓고 내놓지 않은 제품들이 다시 일정에 올랐다. 그는 “2027: It's All About Muse”라는 제목의 직원용 메모를 준비 중이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Hunter Douglas\nシェードにAIで気軽に指示",
-          "body": "Hunter DouglasのAIで、シェードに気軽な言葉で指示できるようになった。",
-          "mini_headline": "Hunter Douglasのシェード、AIに気軽に指示",
+          "headline": "Meta、Muse向け\nスマホを検討",
+          "body": "MetaはMuse向けスマホを検討し、未発売の保留製品を再び予定に載せた。",
+          "mini_headline": "Meta、Muse向けスマホ検討",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "窓まわり製品メーカーのHunterDouglasは木曜日、スマートホーム戦略の大きな転換を発表した。今月から、PowerView電動シェードとブラインドのアプリ操作に、会話型コマンドと簡単なスケジュール設定のためのAI Assistantが加わる。独特な照明付きシェードAuraを含め、アプリですでに操作できる最近のシェードで利用できる。"
-              },
-              {
-                "t": "p",
-                "x": "「ブラインドを20%閉めて」のような正確な指示はもう要らない。「ブラインドを少し閉めて」と気軽に言っても同じように動く。「シェードを開けて」と言えば、アシスタントが過去の行動やシェードの位置、名前から、ユーザーがいる部屋を判断できるはずだ。"
+                "x": "BloombergのMark Gurmanによると、MetaはMuse AIエージェントを中心に据えた「スマートフォンのような」デバイスに前向きになっている。"
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+                "cap": "MetaのMuse Charm"
               },
               {
                 "t": "p",
-                "x": "「西向きのシェードをすべて毎日正午に閉めるよう設定して」といったスケジュール設定にも対応する。追加のハブは不要でアプリの更新だけで済み、今月北米で提供が始まり、他の地域は後に続く。Alexa PlusやGemini for Homeのようなサブスクリプション型アシスタントと違い、HunterDouglasの新しいAIは無料だ。"
+                "x": "同社は今週、約2インチの画面を備えた$299のMuse Charmを発売した。スマートフォンのような画面付きの大きな長方形デバイスについて問われると、Meta CTOのAndrew Bosworthは「検討するだろう」と答えた。彼はMetaの構想を、AIエージェントを中心としたデバイスの「コンステレーション(星座)」と表現している。"
               },
               {
                 "t": "p",
-                "x": "HunterDouglasの担当者は「常に聞いているということは決してない」と語った。話すにはマイクボタンを長押しする必要があり、録音はAIモデルの学習に使われていない。"
+                "x": "Metaは何年もの間、スマートウォッチの開発を断続的に進めてきた。Bosworthによれば、Museがあることでその構想は「完全に理にかなう」という。また、販売終了したPortalについても「Museにぴったりだろう」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "BosworthはMetaがAIでタイミングを誤ったことを認めたが、Museの方向性が定まると、同社が開発しながら発売していなかった製品が再び予定に組み込まれた。彼は「2027: It's All About Muse」と題した社員向けメモを準備している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Hunter Douglas\n遮光帘支持AI随口指令",
-          "body": "Hunter Douglas的AI让用户能用随意的口语控制智能窗帘，无需死板的语音指令。",
-          "mini_headline": "Hunter Douglas遮光帘听懂随口AI指令",
+          "headline": "Meta考虑为Muse\n推出智能手机",
+          "body": "Meta正考虑为Muse推出智能手机，并让搁置未发布的产品重新排上日程。",
+          "mini_headline": "Meta考虑Muse手机",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "窗饰公司HunterDouglas周四宣布其智能家居策略迎来重大调整。从本月起，其PowerView电动遮光帘和百叶窗的应用控制将加入AI Assistant，支持对话式指令和更便捷的定时设置，适用于应用已可控制的近期遮光帘产品，包括独特的Aura发光遮光帘。"
-              },
-              {
-                "t": "p",
-                "x": "用户不再需要下达“把百叶窗关上20%”这样精确的指令，随口说一句“把百叶窗关小一点”同样有效。如果说“打开遮光帘”，助手应能根据用户过往的使用习惯、遮光帘的位置和名称，判断用户所在的房间。"
+                "x": "Bloomberg的Mark Gurman报道称，Meta如今对一款以Muse AI代理为核心的“类智能手机”设备持开放态度。"
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+                "cap": "Meta的Muse Charm"
               },
               {
                 "t": "p",
-                "x": "它还能处理定时任务，例如“让所有朝西的遮光帘每天中午关闭”。无需额外的网关，只需更新应用；本月将在北美上线，其他地区随后跟进。与Alexa Plus或Gemini for Home等订阅制助手不同，HunterDouglas的新AI完全免费。"
+                "x": "该公司本周推出了售价$299的Muse Charm，配备约2英寸屏幕。在被问及像手机那样带屏幕的更大矩形设备时，Meta CTO Andrew Bosworth表示“我会考虑”。他将Meta的计划描述为以AI代理为核心的设备“星座”。"
               },
               {
                 "t": "p",
-                "x": "HunterDouglas的一位代表表示：“我们绝对不会一直在听。”用户需要按住麦克风按钮才能说话，录音也不会用于训练AI模型。"
+                "x": "多年来，Meta断断续续地研发智能手表；Bosworth表示，有了Muse，这个想法“完全说得通”。他还表示，已停产的Portal“非常适合Muse”。"
+              },
+              {
+                "t": "p",
+                "x": "Bosworth承认Meta在AI上把握错了时机，但当Muse的方向明确后，公司此前打造却从未发布的产品被重新排上日程。他正在准备一份题为“2027: It's All About Muse”的员工备忘录。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las cortinas de Hunter Douglas\nentienden voz informal con AI",
-          "body": "La AI de Hunter Douglas permite hablar con naturalidad a las cortinas inteligentes en lugar de usar órdenes rígidas.",
-          "mini_headline": "Cortinas con órdenes informales por AI",
+          "headline": "Meta evalúa un smartphone\npara su hardware Muse",
+          "body": "Meta estudia un smartphone para sus planes de Muse y vuelve a programar productos archivados que nunca se lanzaron.",
+          "mini_headline": "Meta evalúa un teléfono Muse",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "La empresa de cortinas y persianas HunterDouglas anunció el jueves un cambio importante en su enfoque del hogar inteligente. A partir de este mes, el control por app de sus cortinas y persianas eléctricas PowerView incorporará un AI Assistant para dar órdenes conversacionales y programar con más facilidad, disponible para las cortinas recientes que la app ya controla, incluidas las singulares cortinas iluminadas Aura."
-              },
-              {
-                "t": "p",
-                "x": "Ya no hace falta dar órdenes exactas como “Cierra las persianas un 20%”. Un informal “Cierra un poco las persianas” funciona igual de bien. Si dice “Abre las cortinas”, el asistente debería poder deducir en qué habitación está a partir de su comportamiento anterior, la ubicación de las cortinas y sus nombres."
+                "x": "Mark Gurman, de Bloomberg, informa de que Meta está ahora abierta a un dispositivo “similar a un smartphone” con su agente de AI Muse en el centro."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+                "cap": "Muse Charm de Meta"
               },
               {
                 "t": "p",
-                "x": "También gestiona la programación, como “Programa todas las cortinas orientadas al oeste para que se cierren a mediodía todos los días”. No hacen falta hubs adicionales, solo una actualización de la app; debería llegar a Norteamérica este mes y a otras regiones más adelante. A diferencia de asistentes de suscripción como Alexa Plus o Gemini for Home, la nueva AI de HunterDouglas no cuesta nada."
+                "x": "Esta semana, la compañía lanzó el Muse Charm de $299, que tiene una pantalla de unas 2 pulgadas. Preguntado por un dispositivo rectangular más grande con pantalla, como un teléfono, el CTO de Meta, Andrew Bosworth, dijo: “Me lo plantearía”. Describe el plan de Meta como una “constelación” de dispositivos con el agente de AI en el centro."
               },
               {
                 "t": "p",
-                "x": "“Definitivamente no estamos escuchando todo el tiempo”, dijo un representante de HunterDouglas: hay que mantener pulsado el botón del micrófono para hablar, y las grabaciones no se usan para entrenar el modelo de AI."
+                "x": "Meta ha trabajado de forma intermitente en relojes inteligentes durante años; con Muse, dijo Bosworth, la idea “tiene todo el sentido”. También afirmó que el descontinuado Portal “sería perfecto para Muse”."
+              },
+              {
+                "t": "p",
+                "x": "Bosworth admitió que Meta se equivocó con los tiempos en AI, pero cuando Muse tomó forma, productos que la compañía había desarrollado y nunca lanzado volvieron al calendario. Está preparando un memorando para la plantilla titulado “2027: It's All About Muse”."
               }
             ]
           }
@@ -1001,137 +907,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Hunter Douglas\n편한 말 듣는 AI 셰이드",
-          "body": "Hunter Douglas의 AI로 이제 셰이드에 편하게 말하면 된다.",
-          "mini_headline": "Hunter Douglas 셰이드, AI로 편하게 조작",
+          "headline": "Meta, Muse용\n스마트폰 검토 중",
+          "body": "Meta는 Muse용 스마트폰을 검토하며 보류한 미출시 제품을 일정에 다시 올렸다.",
+          "mini_headline": "Meta, Muse 폰 검토",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "창문 장식 기업 HunterDouglas가 목요일 스마트홈 전략의 큰 변화를 발표했다. 이달부터 PowerView 전동 셰이드와 블라인드를 제어하는 앱에 대화형 명령과 손쉬운 일정 설정을 위한 AI Assistant가 들어간다. 독특한 조명 셰이드 Aura를 포함해, 앱으로 이미 제어할 수 있는 최근 셰이드에서 쓸 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "이제 “블라인드를 20% 닫아 줘”처럼 정확하게 명령할 필요가 없다. “블라인드를 조금 닫아 줘”라고 편하게 말해도 된다. “셰이드 열어 줘”라고 하면, 비서가 과거 사용 패턴과 셰이드의 위치, 이름을 바탕으로 사용자가 있는 방을 판단할 수 있다."
+                "x": "Bloomberg의 Mark Gurman은 Meta가 이제 Muse AI 에이전트를 중심에 둔 “스마트폰 같은” 기기에 열려 있다고 보도했다."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+                "cap": "Meta의 Muse Charm"
               },
               {
                 "t": "p",
-                "x": "“서쪽 창의 셰이드를 모두 매일 정오에 닫도록 예약해 줘” 같은 일정 설정도 처리한다. 별도 허브 없이 앱 업데이트만 하면 되며, 이달 북미에 먼저 적용되고 다른 지역은 나중에 뒤따른다. Alexa Plus나 Gemini for Home 같은 구독형 비서와 달리 HunterDouglas의 새 AI는 비용이 들지 않는다."
+                "x": "Meta는 이번 주 약 2인치 화면을 갖춘 $299짜리 Muse Charm을 출시했다. 휴대폰처럼 화면이 달린 더 큰 직사각형 기기에 대한 질문에 Meta CTO Andrew Bosworth는 “고려해 보겠다”고 답했다. 그는 Meta의 계획을 AI 에이전트를 중심에 둔 기기들의 “별자리”라고 설명한다."
               },
               {
                 "t": "p",
-                "x": "HunterDouglas 관계자는 “항상 듣고 있는 것은 절대 아니다”라고 말했다. 말하려면 마이크 버튼을 길게 눌러야 하며, 녹음은 AI 모델 학습에 쓰이지 않는다."
+                "x": "Meta는 수년간 스마트워치 개발을 진행했다 멈추기를 반복해 왔다. Bosworth는 Muse가 있으니 이 구상이 “완전히 말이 된다”고 말했다. 그는 단종된 Portal도 “Muse에 딱 맞을 것”이라고 했다."
+              },
+              {
+                "t": "p",
+                "x": "Bosworth는 Meta가 AI에서 타이밍을 잘못 잡았다고 인정했지만, Muse의 방향이 잡히자 회사가 만들어 두고 출시하지 않은 제품들이 다시 일정에 올랐다. 그는 “2027: It's All About Muse”라는 제목의 직원용 메모를 준비하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Hunter Douglas\nシェードにAIで気軽に指示",
-          "body": "Hunter DouglasのAIで、シェードに気軽な言葉で指示できるようになった。",
-          "mini_headline": "Hunter Douglasのシェード、AIに気軽に指示",
+          "headline": "Meta、Muse向け\nスマホを検討",
+          "body": "MetaはMuse向けスマホを検討し、未発売の保留製品を再び予定に載せた。",
+          "mini_headline": "Meta、Muse向けスマホ検討",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "窓まわり製品メーカーのHunterDouglasは木曜日、スマートホーム戦略の大きな転換を発表した。今月から、PowerView電動シェードとブラインドのアプリ操作に、会話型コマンドと簡単なスケジュール設定のためのAI Assistantが加わる。独特な照明付きシェードAuraを含め、アプリですでに操作できる最近のシェードで利用できる。"
-              },
-              {
-                "t": "p",
-                "x": "「ブラインドを20%閉めて」のような正確な指示はもう要らない。「ブラインドを少し閉めて」と気軽に言っても同じように動く。「シェードを開けて」と言えば、アシスタントが過去の行動やシェードの位置、名前から、ユーザーがいる部屋を判断できるはずだ。"
+                "x": "BloombergのMark Gurmanによると、MetaはMuse AIエージェントを中心に据えた「スマートフォンのような」デバイスに前向きになっている。"
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+                "cap": "MetaのMuse Charm"
               },
               {
                 "t": "p",
-                "x": "「西向きのシェードをすべて毎日正午に閉めるよう設定して」といったスケジュール設定にも対応する。追加のハブは不要でアプリの更新だけで済み、今月北米で提供が始まり、他の地域は後に続く。Alexa PlusやGemini for Homeのようなサブスクリプション型アシスタントと違い、HunterDouglasの新しいAIは無料だ。"
+                "x": "同社は今週、約2インチの画面を備えた$299のMuse Charmを発売した。スマートフォンのような画面付きの大きな長方形デバイスについて問われると、Meta CTOのAndrew Bosworthは「検討するだろう」と答えた。彼はMetaの構想を、AIエージェントを中心としたデバイスの「コンステレーション(星座)」と表現している。"
               },
               {
                 "t": "p",
-                "x": "HunterDouglasの担当者は「常に聞いているということは決してない」と語った。話すにはマイクボタンを長押しする必要があり、録音はAIモデルの学習に使われていない。"
+                "x": "Metaは何年もの間、スマートウォッチの開発を断続的に進めてきた。Bosworthによれば、Museがあることでその構想は「完全に理にかなう」という。また、販売終了したPortalについても「Museにぴったりだろう」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "BosworthはMetaがAIでタイミングを誤ったことを認めたが、Museの方向性が定まると、同社が開発しながら発売していなかった製品が再び予定に組み込まれた。彼は「2027: It's All About Muse」と題した社員向けメモを準備している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Hunter Douglas\n遮光帘支持AI随口指令",
-          "body": "Hunter Douglas的AI让用户能用随意的口语控制智能窗帘，无需死板的语音指令。",
-          "mini_headline": "Hunter Douglas遮光帘听懂随口AI指令",
+          "headline": "Meta考虑为Muse\n推出智能手机",
+          "body": "Meta正考虑为Muse推出智能手机，并让搁置未发布的产品重新排上日程。",
+          "mini_headline": "Meta考虑Muse手机",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "窗饰公司HunterDouglas周四宣布其智能家居策略迎来重大调整。从本月起，其PowerView电动遮光帘和百叶窗的应用控制将加入AI Assistant，支持对话式指令和更便捷的定时设置，适用于应用已可控制的近期遮光帘产品，包括独特的Aura发光遮光帘。"
-              },
-              {
-                "t": "p",
-                "x": "用户不再需要下达“把百叶窗关上20%”这样精确的指令，随口说一句“把百叶窗关小一点”同样有效。如果说“打开遮光帘”，助手应能根据用户过往的使用习惯、遮光帘的位置和名称，判断用户所在的房间。"
+                "x": "Bloomberg的Mark Gurman报道称，Meta如今对一款以Muse AI代理为核心的“类智能手机”设备持开放态度。"
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+                "cap": "Meta的Muse Charm"
               },
               {
                 "t": "p",
-                "x": "它还能处理定时任务，例如“让所有朝西的遮光帘每天中午关闭”。无需额外的网关，只需更新应用；本月将在北美上线，其他地区随后跟进。与Alexa Plus或Gemini for Home等订阅制助手不同，HunterDouglas的新AI完全免费。"
+                "x": "该公司本周推出了售价$299的Muse Charm，配备约2英寸屏幕。在被问及像手机那样带屏幕的更大矩形设备时，Meta CTO Andrew Bosworth表示“我会考虑”。他将Meta的计划描述为以AI代理为核心的设备“星座”。"
               },
               {
                 "t": "p",
-                "x": "HunterDouglas的一位代表表示：“我们绝对不会一直在听。”用户需要按住麦克风按钮才能说话，录音也不会用于训练AI模型。"
+                "x": "多年来，Meta断断续续地研发智能手表；Bosworth表示，有了Muse，这个想法“完全说得通”。他还表示，已停产的Portal“非常适合Muse”。"
+              },
+              {
+                "t": "p",
+                "x": "Bosworth承认Meta在AI上把握错了时机，但当Muse的方向明确后，公司此前打造却从未发布的产品被重新排上日程。他正在准备一份题为“2027: It's All About Muse”的员工备忘录。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las cortinas de Hunter Douglas\nentienden voz informal con AI",
-          "body": "La AI de Hunter Douglas permite hablar con naturalidad a las cortinas inteligentes en lugar de usar órdenes rígidas.",
-          "mini_headline": "Cortinas con órdenes informales por AI",
+          "headline": "Meta evalúa un smartphone\npara su hardware Muse",
+          "body": "Meta estudia un smartphone para sus planes de Muse y vuelve a programar productos archivados que nunca se lanzaron.",
+          "mini_headline": "Meta evalúa un teléfono Muse",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/HunterDouglas-Aura-Shades.jpg?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
               },
               {
                 "t": "p",
-                "x": "La empresa de cortinas y persianas HunterDouglas anunció el jueves un cambio importante en su enfoque del hogar inteligente. A partir de este mes, el control por app de sus cortinas y persianas eléctricas PowerView incorporará un AI Assistant para dar órdenes conversacionales y programar con más facilidad, disponible para las cortinas recientes que la app ya controla, incluidas las singulares cortinas iluminadas Aura."
-              },
-              {
-                "t": "p",
-                "x": "Ya no hace falta dar órdenes exactas como “Cierra las persianas un 20%”. Un informal “Cierra un poco las persianas” funciona igual de bien. Si dice “Abre las cortinas”, el asistente debería poder deducir en qué habitación está a partir de su comportamiento anterior, la ubicación de las cortinas y sus nombres."
+                "x": "Mark Gurman, de Bloomberg, informa de que Meta está ahora abierta a un dispositivo “similar a un smartphone” con su agente de AI Muse en el centro."
               },
               {
                 "t": "img",
-                "src": "https://www.cnet.com/wp-content/uploads/sites/2/660f9254-c869-4a08-9ba6-93c16106b001.png?w=864"
+                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
+                "cap": "Muse Charm de Meta"
               },
               {
                 "t": "p",
-                "x": "También gestiona la programación, como “Programa todas las cortinas orientadas al oeste para que se cierren a mediodía todos los días”. No hacen falta hubs adicionales, solo una actualización de la app; debería llegar a Norteamérica este mes y a otras regiones más adelante. A diferencia de asistentes de suscripción como Alexa Plus o Gemini for Home, la nueva AI de HunterDouglas no cuesta nada."
+                "x": "Esta semana, la compañía lanzó el Muse Charm de $299, que tiene una pantalla de unas 2 pulgadas. Preguntado por un dispositivo rectangular más grande con pantalla, como un teléfono, el CTO de Meta, Andrew Bosworth, dijo: “Me lo plantearía”. Describe el plan de Meta como una “constelación” de dispositivos con el agente de AI en el centro."
               },
               {
                 "t": "p",
-                "x": "“Definitivamente no estamos escuchando todo el tiempo”, dijo un representante de HunterDouglas: hay que mantener pulsado el botón del micrófono para hablar, y las grabaciones no se usan para entrenar el modelo de AI."
+                "x": "Meta ha trabajado de forma intermitente en relojes inteligentes durante años; con Muse, dijo Bosworth, la idea “tiene todo el sentido”. También afirmó que el descontinuado Portal “sería perfecto para Muse”."
+              },
+              {
+                "t": "p",
+                "x": "Bosworth admitió que Meta se equivocó con los tiempos en AI, pero cuando Muse tomó forma, productos que la compañía había desarrollado y nunca lanzado volvieron al calendario. Está preparando un memorando para la plantilla titulado “2027: It's All About Muse”."
               }
             ]
           }
@@ -1139,407 +1049,15 @@
       }
     },
     {
-      "id": "xiaomi-speaker2pro-xiaoai",
-      "source_lang": "en",
+      "id": "eth-apple-roam-robotdog-alps",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Xiaomi 스마트 스피커\n명령 대신 불평에 반응",
-      "body": "중국에 나오는 Xiaomi Smart Speaker 2 Pro는 불평에도 움직인다.",
-      "mini_headline": "Xiaomi 스피커, 불평을 알아듣다",
+      "headline": "AI 로봇견, 알프스\n산길 10km 자율 완주",
+      "body": "GPT-4와 강화학습을 결합한 로봇견이 알프스 10km 이상을 스스로 이동했다.",
+      "mini_headline": "AI 로봇견 알프스 완주",
       "tool": "Gadgets",
-      "source": "The Gadgeteer",
-      "url": "https://the-gadgeteer.com/2026/12/03/xiaomi-smart-speaker-2-pro/",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-          },
-          {
-            "t": "p",
-            "x": "Xiaomi Smart Speaker 2 Pro는 앞면에 원형 화면을 단 구 모양이다. 이달 말 Xiaomi 18과 함께 정식 출시되며, 중국 Xiaomi 자체 스토어에서는 벌써 예약을 받는다. Xiaomi는 가격도, 중국 밖 판매 여부도 밝히지 않았다."
-          },
-          {
-            "t": "p",
-            "x": "화면은 480 × 480 픽셀 해상도의 2.73인치 원형 LCD다. 대기 화면은 50개가 넘고, XiaoAi가 듣거나 생각할 때 그 상태를 보여 준다. 색상은 Space Gray, Moonlight Silver, Cherry Blossom Pink로 나온다."
-          },
-          {
-            "t": "img",
-            "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-          },
-          {
-            "t": "p",
-            "x": "3.5인치 우퍼와 1.5인치 트위터가 30와트를 내고, 마이크 네 개와 Wi-Fi 6, Bluetooth 5.4, AirPlay 2, Miplay를 지원한다."
-          },
-          {
-            "t": "img",
-            "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-          },
-          {
-            "t": "p",
-            "x": "핵심은 Super XiaoAi의 전문가 모드다. 바닥이 더러운 것 같다고 하면 로봇청소기를 보내고, 거실이 너무 덥다고 하면 에어컨 온도를 내린다. 기기 이름을 말하지 않아도 불평을 해당 가전과 짝지어 처리한다. 허브 역할도 해서 Xiaomi Mesh 2.0으로 7,000개 넘는 스마트 기기와 통신하고, 적외선 블래스터로 구형 기기까지 다룬다. XiaoAi는 중국용으로 만들어졌고, 당분간 중국에서만 나온다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Xiaomi’s smart speaker acts on\ncomplaints, not commands",
-          "body": "Xiaomi's Smart Speaker 2 Pro, launching in China, has a Super XiaoAi expert mode that acts on vague complaints.",
-          "mini_headline": "Xiaomi speaker hears complaints",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi’s Smart Speaker 2 Pro is a sphere with a round screen set into the front. The full launch lands alongside the Xiaomi 18 later this month, and reservations are already open on Xiaomi’s own store in China. Xiaomi hasn’t announced a price or said whether it’ll sell the speaker outside China."
-              },
-              {
-                "t": "p",
-                "x": "The screen is a 2.73-inch round LCD at 480 by 480 pixels with more than 50 standby faces, and it shows when XiaoAi is listening or thinking. It comes in Space Gray, Moonlight Silver, and Cherry Blossom Pink."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "A 3.5-inch woofer and 1.5-inch tweeter deliver 30 watts, with four microphones, Wi-Fi 6, Bluetooth 5.4, AirPlay 2 and Miplay."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The headline trick is Super XiaoAi’s expert mode: tell it the floor feels dirty and it sends the robot vacuum out, or say the living room is too hot and it turns the air conditioner down. You never name a device, and it still connects the complaint to the appliance. As a hub it speaks Xiaomi Mesh 2.0 to more than 7,000 smart devices, and an infrared blaster covers older gear. XiaoAi is built for China, and the launch is China-only for now."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Xiaomi 스마트 스피커\n명령 대신 불평에 반응",
-          "body": "중국에 나오는 Xiaomi Smart Speaker 2 Pro는 불평에도 움직인다.",
-          "mini_headline": "Xiaomi 스피커, 불평을 알아듣다",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi Smart Speaker 2 Pro는 앞면에 원형 화면을 단 구 모양이다. 이달 말 Xiaomi 18과 함께 정식 출시되며, 중국 Xiaomi 자체 스토어에서는 벌써 예약을 받는다. Xiaomi는 가격도, 중국 밖 판매 여부도 밝히지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "화면은 480 × 480 픽셀 해상도의 2.73인치 원형 LCD다. 대기 화면은 50개가 넘고, XiaoAi가 듣거나 생각할 때 그 상태를 보여 준다. 색상은 Space Gray, Moonlight Silver, Cherry Blossom Pink로 나온다."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3.5인치 우퍼와 1.5인치 트위터가 30와트를 내고, 마이크 네 개와 Wi-Fi 6, Bluetooth 5.4, AirPlay 2, Miplay를 지원한다."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-              },
-              {
-                "t": "p",
-                "x": "핵심은 Super XiaoAi의 전문가 모드다. 바닥이 더러운 것 같다고 하면 로봇청소기를 보내고, 거실이 너무 덥다고 하면 에어컨 온도를 내린다. 기기 이름을 말하지 않아도 불평을 해당 가전과 짝지어 처리한다. 허브 역할도 해서 Xiaomi Mesh 2.0으로 7,000개 넘는 스마트 기기와 통신하고, 적외선 블래스터로 구형 기기까지 다룬다. XiaoAi는 중국용으로 만들어졌고, 당분간 중국에서만 나온다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Xiaomiのスピーカー\n命令でなく不満に応える",
-          "body": "中国向けXiaomi Smart Speaker 2 Proは曖昧な不満にも反応する。",
-          "mini_headline": "Xiaomiスピーカーは不満を聞き取る",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi Smart Speaker 2 Proは、前面に円形の画面をはめ込んだ球体だ。正式発売は今月下旬のXiaomi 18と同時で、中国のXiaomi公式ストアではすでに予約を受け付けている。Xiaomiは価格も、中国以外で販売するかどうかも発表していない。"
-              },
-              {
-                "t": "p",
-                "x": "画面は480×480ピクセルの2.73インチ円形LCDで、50種類以上の待機画面を備え、XiaoAiが聞いているときや考えているときに表示する。カラーはSpace Gray、Moonlight Silver、Cherry Blossom Pinkだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3.5インチのウーファーと1.5インチのツイーターで30ワットを出力し、マイク四基、Wi-Fi 6、Bluetooth 5.4、AirPlay 2、Miplayに対応する。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-              },
-              {
-                "t": "p",
-                "x": "目玉はSuper XiaoAiのエキスパートモードだ。床が汚れている気がすると言えばロボット掃除機を出動させ、リビングが暑すぎると言えばエアコンの温度を下げる。機器名を一切言わなくても、不満を該当する家電に結びつける。ハブとしてはXiaomi Mesh 2.0で7,000台を超えるスマートデバイスとつながり、赤外線ブラスターで古い機器もカバーする。XiaoAiは中国向けに作られており、発売も当面は中国のみだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Xiaomi智能音箱\n听抱怨而非听指令",
-          "body": "Xiaomi Smart Speaker 2 Pro在中国推出，能听懂模糊的抱怨。",
-          "mini_headline": "Xiaomi音箱听得懂抱怨",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi Smart Speaker 2 Pro是一款球形音箱，正面嵌有圆形屏幕。它将于本月晚些时候与Xiaomi 18一同正式发布，Xiaomi中国官方商城已开放预约。Xiaomi尚未公布价格，也未说明是否会在中国以外销售。"
-              },
-              {
-                "t": "p",
-                "x": "屏幕为2.73英寸圆形LCD，分辨率480×480像素，提供50多款待机表盘，并会显示XiaoAi正在聆听或思考的状态。共有Space Gray、Moonlight Silver和Cherry Blossom Pink可选。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3.5英寸低音单元和1.5英寸高音单元可输出30瓦功率，配备四个麦克风，支持Wi-Fi 6、Bluetooth 5.4、AirPlay 2和Miplay。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-              },
-              {
-                "t": "p",
-                "x": "最大亮点是Super XiaoAi的专家模式：说一句地板好像脏了，它就会派出扫地机器人；说客厅太热，它就会调低空调温度。你无需说出设备名称，它也能把抱怨与对应家电联系起来。作为中枢，它通过Xiaomi Mesh 2.0连接7,000多款智能设备，红外遥控模块则可覆盖老旧设备。XiaoAi专为中国打造，目前也仅在中国发布。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El altavoz de Xiaomi responde a\nquejas, no a órdenes",
-          "body": "El Xiaomi Smart Speaker 2 Pro, que llega a China, tiene un modo experto Super XiaoAi que actúa ante quejas vagas.",
-          "mini_headline": "El altavoz de Xiaomi escucha quejas",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El Xiaomi Smart Speaker 2 Pro es una esfera con una pantalla redonda integrada en el frontal. El lanzamiento completo llegará junto al Xiaomi 18 a finales de este mes, y las reservas ya están abiertas en la tienda propia de Xiaomi en China. Xiaomi no ha anunciado el precio ni si venderá el altavoz fuera de China."
-              },
-              {
-                "t": "p",
-                "x": "La pantalla es un LCD redondo de 2.73 pulgadas con 480 por 480 píxeles y más de 50 esferas de reposo, y muestra cuándo XiaoAi está escuchando o pensando. Se ofrece en Space Gray, Moonlight Silver y Cherry Blossom Pink."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Un woofer de 3.5 pulgadas y un tweeter de 1.5 pulgadas entregan 30 vatios, con cuatro micrófonos, Wi-Fi 6, Bluetooth 5.4, AirPlay 2 y Miplay."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-              },
-              {
-                "t": "p",
-                "x": "La función estrella es el modo experto de Super XiaoAi: si dice que el suelo parece sucio, envía al robot aspirador; si dice que el salón está demasiado caluroso, baja el aire acondicionado. Nunca hay que nombrar un dispositivo, y aun así relaciona la queja con el electrodoméstico. Como hub, se comunica mediante Xiaomi Mesh 2.0 con más de 7,000 dispositivos inteligentes, y un emisor de infrarrojos cubre los equipos más antiguos. XiaoAi está pensado para China, y por ahora el lanzamiento es solo en China."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Xiaomi 스마트 스피커\n명령 아닌 불평에 반응",
-          "body": "중국 출시 Xiaomi Smart Speaker 2 Pro는 불평에도 반응한다.",
-          "mini_headline": "Xiaomi 스피커, 불평을 알아듣다",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi Smart Speaker 2 Pro는 앞면에 원형 화면을 넣은 구 형태다. 정식 출시는 이달 말 Xiaomi 18과 함께 이뤄지며, 중국 내 Xiaomi 자체 스토어에서는 이미 예약을 받고 있다. Xiaomi는 가격이나 중국 밖 판매 여부를 밝히지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "화면은 2.73인치 원형 LCD로 해상도는 480 × 480 픽셀이며, 50개가 넘는 대기 화면을 제공하고 XiaoAi가 듣거나 생각하는 중일 때 이를 표시한다. 색상은 Space Gray, Moonlight Silver, Cherry Blossom Pink로 나온다."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3.5인치 우퍼와 1.5인치 트위터가 30와트 출력을 내며, 마이크 네 개와 Wi-Fi 6, Bluetooth 5.4, AirPlay 2, Miplay를 지원한다."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-              },
-              {
-                "t": "p",
-                "x": "핵심 기능은 Super XiaoAi의 전문가 모드다. 바닥이 더러운 것 같다고 하면 로봇청소기를 보내고, 거실이 너무 덥다고 하면 에어컨 온도를 낮춘다. 기기 이름을 말하지 않아도 불평을 해당 가전과 연결한다. 허브로서 Xiaomi Mesh 2.0으로 7,000개가 넘는 스마트 기기와 통신하고, 적외선 블래스터로 구형 기기도 다룬다. XiaoAi는 중국용으로 만들어졌고, 출시도 당분간 중국에 한정된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Xiaomiのスピーカー\n命令でなく不満に応える",
-          "body": "中国向けXiaomi Smart Speaker 2 Proは曖昧な不満にも反応する。",
-          "mini_headline": "Xiaomiスピーカーは不満を聞き取る",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi Smart Speaker 2 Proは、前面に円形の画面をはめ込んだ球体だ。正式発売は今月下旬のXiaomi 18と同時で、中国のXiaomi公式ストアではすでに予約を受け付けている。Xiaomiは価格も、中国以外で販売するかどうかも発表していない。"
-              },
-              {
-                "t": "p",
-                "x": "画面は480×480ピクセルの2.73インチ円形LCDで、50種類以上の待機画面を備え、XiaoAiが聞いているときや考えているときに表示する。カラーはSpace Gray、Moonlight Silver、Cherry Blossom Pinkだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3.5インチのウーファーと1.5インチのツイーターで30ワットを出力し、マイク四基、Wi-Fi 6、Bluetooth 5.4、AirPlay 2、Miplayに対応する。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-              },
-              {
-                "t": "p",
-                "x": "目玉はSuper XiaoAiのエキスパートモードだ。床が汚れている気がすると言えばロボット掃除機を出動させ、リビングが暑すぎると言えばエアコンの温度を下げる。機器名を一切言わなくても、不満を該当する家電に結びつける。ハブとしてはXiaomi Mesh 2.0で7,000台を超えるスマートデバイスとつながり、赤外線ブラスターで古い機器もカバーする。XiaoAiは中国向けに作られており、発売も当面は中国のみだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Xiaomi智能音箱\n听抱怨而非听指令",
-          "body": "Xiaomi Smart Speaker 2 Pro在中国推出，能听懂模糊的抱怨。",
-          "mini_headline": "Xiaomi音箱听得懂抱怨",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Xiaomi Smart Speaker 2 Pro是一款球形音箱，正面嵌有圆形屏幕。它将于本月晚些时候与Xiaomi 18一同正式发布，Xiaomi中国官方商城已开放预约。Xiaomi尚未公布价格，也未说明是否会在中国以外销售。"
-              },
-              {
-                "t": "p",
-                "x": "屏幕为2.73英寸圆形LCD，分辨率480×480像素，提供50多款待机表盘，并会显示XiaoAi正在聆听或思考的状态。共有Space Gray、Moonlight Silver和Cherry Blossom Pink可选。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "3.5英寸低音单元和1.5英寸高音单元可输出30瓦功率，配备四个麦克风，支持Wi-Fi 6、Bluetooth 5.4、AirPlay 2和Miplay。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-              },
-              {
-                "t": "p",
-                "x": "最大亮点是Super XiaoAi的专家模式：说一句地板好像脏了，它就会派出扫地机器人；说客厅太热，它就会调低空调温度。你无需说出设备名称，它也能把抱怨与对应家电联系起来。作为中枢，它通过Xiaomi Mesh 2.0连接7,000多款智能设备，红外遥控模块则可覆盖老旧设备。XiaoAi专为中国打造，目前也仅在中国发布。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El altavoz de Xiaomi responde a\nquejas, no a órdenes",
-          "body": "El Xiaomi Smart Speaker 2 Pro, que llega a China, tiene un modo experto Super XiaoAi que actúa ante quejas vagas.",
-          "mini_headline": "El altavoz de Xiaomi escucha quejas",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-hero.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El Xiaomi Smart Speaker 2 Pro es una esfera con una pantalla redonda integrada en el frontal. El lanzamiento completo llegará junto al Xiaomi 18 a finales de este mes, y las reservas ya están abiertas en la tienda propia de Xiaomi en China. Xiaomi no ha anunciado el precio ni si venderá el altavoz fuera de China."
-              },
-              {
-                "t": "p",
-                "x": "La pantalla es un LCD redondo de 2.73 pulgadas con 480 por 480 píxeles y más de 50 esferas de reposo, y muestra cuándo XiaoAi está escuchando o pensando. Se ofrece en Space Gray, Moonlight Silver y Cherry Blossom Pink."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/xiaomi-smart-speaker-2-pro-three-colors-1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Un woofer de 3.5 pulgadas y un tweeter de 1.5 pulgadas entregan 30 vatios, con cuatro micrófonos, Wi-Fi 6, Bluetooth 5.4, AirPlay 2 y Miplay."
-              },
-              {
-                "t": "img",
-                "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/XIAOMI-Smart-Speaker-2-Pro-B-1280x500.jpg"
-              },
-              {
-                "t": "p",
-                "x": "La función estrella es el modo experto de Super XiaoAi: si dice que el suelo parece sucio, envía al robot aspirador; si dice que el salón está demasiado caluroso, baja el aire acondicionado. Nunca hay que nombrar un dispositivo, y aun así relaciona la queja con el electrodoméstico. Como hub, se comunica mediante Xiaomi Mesh 2.0 con más de 7,000 dispositivos inteligentes, y un emisor de infrarrojos cubre los equipos más antiguos. XiaoAi está pensado para China, y por ahora el lanzamiento es solo en China."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "xiaomi-aiglasses-gen2",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Xiaomi 두 번째\nAI 안경 이달 말 공개",
-      "body": "Xiaomi가 이달 말 새 AI 안경을 확정했는데, 세 버전으로 나온다는 소문이다.",
-      "mini_headline": "Xiaomi, 새 AI 안경 준비",
-      "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/Xiaomi-announces-new-AI-smart-glasses-slated-to-debut-later-this-month.1466621.0.html",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261203000433",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
@@ -1547,295 +1065,345 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+            "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+            "cap": "출처=유튜브(leggedrobotics)"
+          },
+          {
+            "t": "video",
+            "yt": "FG5OOvb7YL0"
           },
           {
             "t": "p",
-            "x": "Xiaomi가 이달 여러 신제품을 내놓겠다고 발표했다. Xiaomi 18 공개를 확정했고, 새 스마트 글래스를 비롯한 기기 몇 가지가 함께 나온다."
+            "x": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다."
           },
           {
             "t": "p",
-            "x": "회사의 첫 본격 스마트 글래스인 Xiaomi AI Glasses는 2025년 중반 Ray-Ban Meta Glasses 대항마로 데뷔했다. Xiaomi는 몇 주 안에 직접적인 후속작을 내놓겠다고 공식 발표했다. 티저 이미지는 출시가 임박했음을 확인해 줄 뿐, 그 이상은 알려 주지 않는다."
+            "x": "스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다. 기존 로봇이 지형의 높낮이와 형태를 중심으로 이동 가능 여부를 판단했다면, 로암은 AI를 이용해 주변 상황과 잠재적인 위험 요소까지 파악합니다."
           },
           {
             "t": "p",
-            "x": "다만 중국 루머에 따르면 Xiaomi AI Glasses 2는 세 가지 버전으로 나온다. 기본은 “Q95 Pro”로 알려진 표준 버전이다. 여기에 렌즈를 네 단계로 조절하는 전기변색 버전이 더해진다고 한다. 최상위는 Meta Ray-Ban Display Glasses처럼 디스플레이를 내장하고 시선 추적까지 지원할 수 있는 “Q95 Display” 버전이라고 전해진다."
+            "x": "카메라로 촬영한 이미지에서 자갈길과 바위, 물 등을 구분하고 각각의 위험도를 지형 지도에 반영해 안전한 이동 경로와 발을 디딜 위치를 결정합니다. 이를 통해 마네킹을 사람으로 인식해 피해 가거나 공사 안내 표지판을 읽고 우회할 수 있습니다."
           },
           {
             "t": "p",
-            "x": "Xiaomi는 지난 한 해 더 기본적인 스마트 글래스를 글로벌 시장에 내놓았지만, 카메라를 단 유일한 모델인 AI Glasses는 중국 전용으로 남겨 뒀다. AI Glasses 2도 같은 길을 갈지는 알 수 없다. 그래도 Ray-Ban Meta Glasses 라인업은 물론 Samsung과 Google이 함께 개발 중인 스마트 글래스와도 좋은 승부를 펼칠 수 있다."
+            "x": "실제 알프스산맥에서는 해발 3000m가 넘는 지점에서 출발해 고도차 1220m에 달하는 산길 10.1km를 이동했습니다. 공사 구간에서 두 차례 사람의 개입이 필요했으나 전체 임무 수행 시간의 96.7%를 자율적으로 이동했습니다. 연구진은 '로암'이 환경에 따른 추가 학습 없이 작동할 수 있는 만큼, 복잡하고 예측하기 어려운 실제 환경에서 로봇의 안전한 자율주행에 기여할 것으로 기대하고 있습니다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Xiaomi’s second-gen AI glasses\ndebut later this month",
-          "body": "Xiaomi confirmed new AI glasses for later this month; rumors point to three versions, one with a built-in display.",
-          "mini_headline": "Xiaomi readies new AI glasses",
+        "ko": {
+          "headline": "AI 로봇견, 알프스\n산길 10km 자율 완주",
+          "body": "GPT-4와 강화학습을 결합한 로봇견이 알프스 10km 이상을 스스로 이동했다.",
+          "mini_headline": "AI 로봇견 알프스 완주",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+                "cap": "출처=유튜브(leggedrobotics)"
+              },
+              {
+                "t": "video",
+                "yt": "FG5OOvb7YL0"
               },
               {
                 "t": "p",
-                "x": "Xiaomi has now announced its plans to launch a slew of new devices this month. The company has confirmed the upcoming debut of the Xiaomi 18 and it will be joined by a handful of other devices, including the company's new smart glasses."
+                "x": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다."
               },
               {
                 "t": "p",
-                "x": "The Xiaomi AI Glasses, the company's first proper smart glasses, debuted in mid 2025 as competition of sorts to the Ray-Ban Meta Glasses. The company is set to present a direct successor in the coming weeks, as it has now officially revealed. The teaser image confirms the imminent launch of the smart glasses but offers no further insight into what to expect."
+                "x": "스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다. 기존 로봇이 지형의 높낮이와 형태를 중심으로 이동 가능 여부를 판단했다면, 로암은 AI를 이용해 주변 상황과 잠재적인 위험 요소까지 파악합니다."
               },
               {
                 "t": "p",
-                "x": "According to reports in the Chinese rumor mill, however, the Xiaomi AI Glasses 2 will arrive in three flavors. The first will be the standard version, said to be identified as \"Q95 Pro\". It's claimed to be joined by an electrochromic version with four lens adjustment levels. At the top of the range, though, will be a reported \"Q95 Display\" version with a display baked in, not unlike the Meta Ray-Ban Display Glasses, and potentially with eye-tracking support as well."
+                "x": "카메라로 촬영한 이미지에서 자갈길과 바위, 물 등을 구분하고 각각의 위험도를 지형 지도에 반영해 안전한 이동 경로와 발을 디딜 위치를 결정합니다. 이를 통해 마네킹을 사람으로 인식해 피해 가거나 공사 안내 표지판을 읽고 우회할 수 있습니다."
               },
               {
                 "t": "p",
-                "x": "While Xiaomi has brought its more basic smart glasses to the global market over the past year, it has kept the AI Glasses—its only model with a camera—exclusive to the Chinese market. It's unknown if the AI Glasses 2 will tread a similar path, as it could provide good competition to the Ray-Ban Meta Glasses lineup, as well as the upcoming Samsung and Google co-developed smart glasses."
+                "x": "실제 알프스산맥에서는 해발 3000m가 넘는 지점에서 출발해 고도차 1220m에 달하는 산길 10.1km를 이동했습니다. 공사 구간에서 두 차례 사람의 개입이 필요했으나 전체 임무 수행 시간의 96.7%를 자율적으로 이동했습니다. 연구진은 '로암'이 환경에 따른 추가 학습 없이 작동할 수 있는 만큼, 복잡하고 예측하기 어려운 실제 환경에서 로봇의 안전한 자율주행에 기여할 것으로 기대하고 있습니다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Xiaomi 두 번째\nAI 안경 이달 말 공개",
-          "body": "Xiaomi가 이달 말 새 AI 안경을 확정했는데, 세 버전으로 나온다는 소문이다.",
-          "mini_headline": "Xiaomi, 새 AI 안경 준비",
+        "en": {
+          "headline": "AI robot dog autonomously hikes\n10km of Alpine trail",
+          "body": "A robot dog combining GPT-4 and reinforcement learning traveled more than 10km in the Alps on its own.",
+          "mini_headline": "AI robot dog completes Alps trek",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+                "cap": "Source: YouTube (leggedrobotics)"
+              },
+              {
+                "t": "video",
+                "yt": "FG5OOvb7YL0"
               },
               {
                 "t": "p",
-                "x": "Xiaomi가 이달 여러 신제품을 내놓겠다고 발표했다. Xiaomi 18 공개를 확정했고, 새 스마트 글래스를 비롯한 기기 몇 가지가 함께 나온다."
+                "x": "A robot dog has emerged that uses artificial intelligence (AI) to judge its own path, traveling more than 10km along rugged mountain trails in the Alps."
               },
               {
                 "t": "p",
-                "x": "회사의 첫 본격 스마트 글래스인 Xiaomi AI Glasses는 2025년 중반 Ray-Ban Meta Glasses 대항마로 데뷔했다. Xiaomi는 몇 주 안에 직접적인 후속작을 내놓겠다고 공식 발표했다. 티저 이미지는 출시가 임박했음을 확인해 줄 뿐, 그 이상은 알려 주지 않는다."
+                "x": "ROAM, an autonomous navigation technology developed by a joint research team from ETH Zurich in Switzerland and Apple, combines OpenAI's GPT-4 with robot control technology based on reinforcement learning. Where earlier robots judged whether terrain was passable mainly by its height and shape, ROAM uses AI to grasp its surroundings and even potential hazards."
               },
               {
                 "t": "p",
-                "x": "다만 중국 루머에 따르면 Xiaomi AI Glasses 2는 세 가지 버전으로 나온다. 기본은 “Q95 Pro”로 알려진 표준 버전이다. 여기에 렌즈를 네 단계로 조절하는 전기변색 버전이 더해진다고 한다. 최상위는 Meta Ray-Ban Display Glasses처럼 디스플레이를 내장하고 시선 추적까지 지원할 수 있는 “Q95 Display” 버전이라고 전해진다."
+                "x": "It distinguishes gravel paths, rocks, water and more in camera images, reflects the risk level of each on a terrain map, and decides a safe route and where to place its feet. This lets it recognize a mannequin as a person and walk around it, or read a construction notice sign and take a detour."
               },
               {
                 "t": "p",
-                "x": "Xiaomi는 지난 한 해 더 기본적인 스마트 글래스를 글로벌 시장에 내놓았지만, 카메라를 단 유일한 모델인 AI Glasses는 중국 전용으로 남겨 뒀다. AI Glasses 2도 같은 길을 갈지는 알 수 없다. 그래도 Ray-Ban Meta Glasses 라인업은 물론 Samsung과 Google이 함께 개발 중인 스마트 글래스와도 좋은 승부를 펼칠 수 있다."
+                "x": "In the actual Alps, it set off from a point more than 3000 meters above sea level and traveled 10.1km along a mountain trail with an elevation difference of 1220 meters. Human intervention was needed twice in a construction zone, but it moved autonomously for 96.7% of the total mission time. The researchers expect that because ROAM can work without additional training for each environment, it will contribute to safe autonomous navigation for robots in complex, unpredictable real-world settings."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Xiaomi第二世代\nAIグラス、今月下旬登場",
-          "body": "Xiaomiが今月下旬に新AIグラスを出すと認め、画面付きを含む三モデルの噂もある。",
-          "mini_headline": "Xiaomi、新AIグラスを準備",
+          "headline": "AIロボット犬、アルプス\n山道10kmを自律走破",
+          "body": "GPT-4と強化学習を組み合わせたロボット犬が、アルプスで10km以上を自ら移動した。",
+          "mini_headline": "AIロボット犬、アルプス踏破",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+                "cap": "出典=YouTube(leggedrobotics)"
+              },
+              {
+                "t": "video",
+                "yt": "FG5OOvb7YL0"
               },
               {
                 "t": "p",
-                "x": "Xiaomiは今月、多数の新製品を投入する計画を発表した。Xiaomi 18の登場を確定させ、新しいスマートグラスを含むいくつかのデバイスもそれに続く。"
+                "x": "人工知能(AI)を使って自ら道を判断し、アルプス山脈の険しい山道を10km以上移動したロボット犬が登場した。"
               },
               {
                 "t": "p",
-                "x": "同社初の本格的なスマートグラスであるXiaomi AI Glassesは、2025年半ばにRay-Ban Meta Glassesの対抗馬として登場した。同社は今後数週間のうちに直接の後継機を披露すると正式に明らかにした。ティーザー画像はスマートグラスの発売が近いことを示しているが、内容についてはそれ以上の手がかりはない。"
+                "x": "スイスのチューリッヒ工科大学とAppleの共同研究チームが開発した自律走行技術「ROAM」は、OpenAIのGPT-4と強化学習ベースのロボット制御技術を組み合わせたものだ。従来のロボットが地形の高低や形状を中心に移動できるかどうかを判断していたのに対し、ROAMはAIを使って周囲の状況や潜在的な危険要素まで把握する。"
               },
               {
                 "t": "p",
-                "x": "ただし中国のうわさによると、Xiaomi AI Glasses 2は三つのバージョンで登場する。一つ目は標準版で、「Q95 Pro」と呼ばれるという。これにレンズを四段階で調整できるエレクトロクロミック版が加わるとされる。最上位には、Meta Ray-Ban Display Glassesと同様にディスプレイを内蔵し、視線追跡にも対応する可能性がある「Q95 Display」版が位置するという。"
+                "x": "カメラで撮影した画像から砂利道や岩、水などを区別し、それぞれの危険度を地形マップに反映して、安全な移動経路と足を置く位置を決める。これにより、マネキンを人と認識して避けたり、工事案内の標識を読んで迂回したりできる。"
               },
               {
                 "t": "p",
-                "x": "Xiaomiはこの一年で、より基本的なスマートグラスをグローバル市場に投入してきたが、カメラを搭載する唯一のモデルであるAI Glassesは中国市場限定にとどめてきた。AI Glasses 2が同じ道をたどるかは不明だが、Ray-Ban Meta Glassesシリーズや、SamsungとGoogleが共同開発中のスマートグラスにとって手ごわい競合になり得る。"
+                "x": "実際のアルプス山脈では、標高3000mを超える地点から出発し、高低差1220mに及ぶ山道10.1kmを移動した。工事区間で二度、人の介入が必要だったが、ミッション全体の所要時間の96.7%を自律的に移動した。研究チームは、ROAMが環境ごとの追加学習なしで動作できることから、複雑で予測の難しい現実環境におけるロボットの安全な自律走行に貢献すると期待している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Xiaomi第二代AI眼镜\n本月晚些时候亮相",
-          "body": "Xiaomi确认本月晚些时候推出新AI眼镜，传闻有三个版本，其一内置显示屏。",
-          "mini_headline": "Xiaomi准备推出新款AI眼镜",
+          "headline": "AI机器狗自主走完\n阿尔卑斯山路10km",
+          "body": "结合GPT-4与强化学习的机器狗在阿尔卑斯山自主行进了10km以上。",
+          "mini_headline": "AI机器狗走完阿尔卑斯山路",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+                "cap": "来源=YouTube(leggedrobotics)"
+              },
+              {
+                "t": "video",
+                "yt": "FG5OOvb7YL0"
               },
               {
                 "t": "p",
-                "x": "Xiaomi宣布计划本月推出一系列新设备。公司已确认Xiaomi 18即将亮相，同时还将推出几款其他设备，其中包括新款智能眼镜。"
+                "x": "一款利用人工智能（AI）自主判断路线、在阿尔卑斯山脉崎岖山路上行进10km以上的机器狗亮相。"
               },
               {
                 "t": "p",
-                "x": "Xiaomi AI Glasses是该公司首款真正意义上的智能眼镜，于2025年中发布，可视为Ray-Ban Meta Glasses的竞品。公司已正式透露，将在未来几周推出其直接继任者。预告图证实这款智能眼镜即将发布，但未透露更多细节。"
+                "x": "由瑞士苏黎世联邦理工学院与Apple联合研究团队开发的自主导航技术“ROAM”，结合了OpenAI的GPT-4与基于强化学习的机器人控制技术。以往的机器人主要依据地形的高低和形状判断能否通行，而ROAM则利用AI把握周边状况乃至潜在的危险因素。"
               },
               {
                 "t": "p",
-                "x": "不过据中国传闻，Xiaomi AI Glasses 2将推出三个版本。第一款是标准版，据称代号为“Q95 Pro”；另有一款电致变色版本，镜片可四档调节。最高端的据称是内置显示屏的“Q95 Display”版本，与Meta Ray-Ban Display Glasses类似，还可能支持眼动追踪。"
+                "x": "它从摄像头拍摄的图像中区分碎石路、岩石、水等，并将各自的危险程度反映到地形图上，从而确定安全的移动路线和落脚位置。借此，它能把人体模型识别为人并绕开，或读懂施工告示牌后绕行。"
               },
               {
                 "t": "p",
-                "x": "过去一年里，Xiaomi已将更基础的智能眼镜推向全球市场，但其唯一带摄像头的机型AI Glasses一直仅限中国市场销售。目前尚不清楚AI Glasses 2是否会走同样的路线；它有望与Ray-Ban Meta Glasses系列以及Samsung和Google即将推出的联合开发智能眼镜展开有力竞争。"
+                "x": "在真实的阿尔卑斯山脉中，它从海拔3000m以上的地点出发，走完了高差达1220m的10.1km山路。在施工路段曾两次需要人工介入，但在整个任务执行时间中有96.7%是自主行进的。研究团队认为，由于ROAM无需针对不同环境进行额外训练即可运行，有望为机器人在复杂且难以预测的真实环境中的安全自主导航作出贡献。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La segunda generación de gafas\nAI de Xiaomi, a finales de mes",
-          "body": "Xiaomi confirmó nuevas gafas AI para finales de mes; se rumorea que habrá tres versiones, una con pantalla integrada.",
-          "mini_headline": "Xiaomi prepara nuevas gafas AI",
+          "headline": "Un perro robot con AI completa\n10km alpinos de forma autónoma",
+          "body": "Un perro robot que combina GPT-4 y aprendizaje por refuerzo recorrió por sí solo más de 10km en los Alpes.",
+          "mini_headline": "Perro robot con AI completa ruta alpina",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+                "cap": "Fuente: YouTube (leggedrobotics)"
+              },
+              {
+                "t": "video",
+                "yt": "FG5OOvb7YL0"
               },
               {
                 "t": "p",
-                "x": "Xiaomi ha anunciado sus planes de lanzar una serie de nuevos dispositivos este mes. La compañía ha confirmado el próximo debut del Xiaomi 18, al que se sumarán varios dispositivos más, entre ellos sus nuevas gafas inteligentes."
+                "x": "Ha aparecido un perro robot que, gracias a la inteligencia artificial (AI), decide por sí mismo su camino y ha recorrido más de 10km por escarpados senderos de montaña de los Alpes."
               },
               {
                 "t": "p",
-                "x": "Las Xiaomi AI Glasses, las primeras gafas inteligentes propiamente dichas de la compañía, debutaron a mediados de 2025 como una especie de rival de las Ray-Ban Meta Glasses. La compañía presentará un sucesor directo en las próximas semanas, según ha revelado oficialmente. La imagen promocional confirma el lanzamiento inminente de las gafas, pero no ofrece más pistas sobre lo que cabe esperar."
+                "x": "ROAM, una tecnología de navegación autónoma desarrollada por un equipo conjunto de ETH Zurich (Suiza) y Apple, combina GPT-4 de OpenAI con una tecnología de control robótico basada en aprendizaje por refuerzo. Mientras que los robots anteriores juzgaban si un terreno era transitable sobre todo por su altura y su forma, ROAM utiliza AI para comprender el entorno e incluso los posibles riesgos."
               },
               {
                 "t": "p",
-                "x": "Sin embargo, según los rumores en China, las Xiaomi AI Glasses 2 llegarán en tres versiones. La primera será la estándar, que se identificaría como “Q95 Pro”. La acompañaría una versión electrocrómica con cuatro niveles de ajuste de las lentes. En lo más alto de la gama estaría una versión “Q95 Display” con pantalla integrada, similar a las Meta Ray-Ban Display Glasses, y posiblemente con seguimiento ocular."
+                "x": "A partir de las imágenes captadas por la cámara, distingue caminos de grava, rocas, agua y otros elementos, refleja el nivel de riesgo de cada uno en un mapa del terreno y decide la ruta segura y dónde apoyar las patas. Así puede reconocer un maniquí como una persona y esquivarlo, o leer un cartel de aviso de obras y desviarse."
               },
               {
                 "t": "p",
-                "x": "Aunque Xiaomi ha llevado sus gafas inteligentes más básicas al mercado global durante el último año, ha mantenido las AI Glasses, su único modelo con cámara, en exclusiva para el mercado chino. No se sabe si las AI Glasses 2 seguirán el mismo camino, ya que podrían competir bien con la gama Ray-Ban Meta Glasses y con las futuras gafas inteligentes desarrolladas conjuntamente por Samsung y Google."
+                "x": "En los Alpes reales partió de un punto situado a más de 3000 metros sobre el nivel del mar y recorrió 10.1km de sendero de montaña con un desnivel de 1220 metros. Hubo que intervenir manualmente dos veces en un tramo en obras, pero se desplazó de forma autónoma durante el 96.7% del tiempo total de la misión. Los investigadores esperan que, como ROAM puede funcionar sin entrenamiento adicional para cada entorno, contribuya a la navegación autónoma segura de robots en entornos reales complejos e impredecibles."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Xiaomi 두 번째\nAI 안경 이달 말 공개",
-          "body": "Xiaomi가 이달 말 새 AI 안경을 확정했고, 세 버전이 나온다는 소문이다.",
-          "mini_headline": "Xiaomi, 새 AI 안경 준비",
+        "en": {
+          "headline": "AI robot dog autonomously hikes\n10km of Alpine trail",
+          "body": "A robot dog combining GPT-4 and reinforcement learning traveled more than 10km in the Alps on its own.",
+          "mini_headline": "AI robot dog completes Alps trek",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+                "cap": "Source: YouTube (leggedrobotics)"
+              },
+              {
+                "t": "video",
+                "yt": "FG5OOvb7YL0"
               },
               {
                 "t": "p",
-                "x": "Xiaomi가 이달 여러 신제품을 출시할 계획을 발표했다. Xiaomi 18 공개를 확정했으며, 새 스마트 글래스를 비롯한 몇몇 기기가 함께 나온다."
+                "x": "A robot dog has emerged that uses artificial intelligence (AI) to judge its own path, traveling more than 10km along rugged mountain trails in the Alps."
               },
               {
                 "t": "p",
-                "x": "회사의 첫 본격 스마트 글래스인 Xiaomi AI Glasses는 2025년 중반 Ray-Ban Meta Glasses의 경쟁작 격으로 데뷔했다. Xiaomi는 앞으로 몇 주 안에 직접적인 후속작을 선보일 예정이라고 공식 발표했다. 티저 이미지는 스마트 글래스의 출시가 임박했음을 확인해 주지만, 무엇을 기대할 수 있는지는 더 알려 주지 않는다."
+                "x": "ROAM, an autonomous navigation technology developed by a joint research team from ETH Zurich in Switzerland and Apple, combines OpenAI's GPT-4 with robot control technology based on reinforcement learning. Where earlier robots judged whether terrain was passable mainly by its height and shape, ROAM uses AI to grasp its surroundings and even potential hazards."
               },
               {
                 "t": "p",
-                "x": "다만 중국 루머에 따르면 Xiaomi AI Glasses 2는 세 가지 버전으로 나온다. 첫째는 “Q95 Pro”로 알려진 표준 버전이다. 여기에 렌즈를 네 단계로 조절하는 전기변색 버전이 더해진다고 한다. 최상위에는 Meta Ray-Ban Display Glasses처럼 디스플레이를 내장하고 시선 추적까지 지원할 수 있는 “Q95 Display” 버전이 자리한다고 전해진다."
+                "x": "It distinguishes gravel paths, rocks, water and more in camera images, reflects the risk level of each on a terrain map, and decides a safe route and where to place its feet. This lets it recognize a mannequin as a person and walk around it, or read a construction notice sign and take a detour."
               },
               {
                 "t": "p",
-                "x": "Xiaomi는 지난 한 해 동안 보다 기본적인 스마트 글래스를 글로벌 시장에 내놓았지만, 카메라를 단 유일한 모델인 AI Glasses는 중국 시장 전용으로 유지했다. AI Glasses 2가 같은 길을 걸을지는 알 수 없지만, Ray-Ban Meta Glasses 라인업은 물론 Samsung과 Google이 공동 개발 중인 스마트 글래스와도 좋은 경쟁을 펼칠 수 있다."
+                "x": "In the actual Alps, it set off from a point more than 3000 meters above sea level and traveled 10.1km along a mountain trail with an elevation difference of 1220 meters. Human intervention was needed twice in a construction zone, but it moved autonomously for 96.7% of the total mission time. The researchers expect that because ROAM can work without additional training for each environment, it will contribute to safe autonomous navigation for robots in complex, unpredictable real-world settings."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Xiaomi第二世代\nAIグラス、今月下旬登場",
-          "body": "Xiaomiが今月下旬に新AIグラスを出すと認め、画面付きを含む三モデルの噂もある。",
-          "mini_headline": "Xiaomi、新AIグラスを準備",
+          "headline": "AIロボット犬、アルプス\n山道10kmを自律走破",
+          "body": "GPT-4と強化学習を組み合わせたロボット犬が、アルプスで10km以上を自ら移動した。",
+          "mini_headline": "AIロボット犬、アルプス踏破",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+                "cap": "出典=YouTube(leggedrobotics)"
+              },
+              {
+                "t": "video",
+                "yt": "FG5OOvb7YL0"
               },
               {
                 "t": "p",
-                "x": "Xiaomiは今月、多数の新製品を投入する計画を発表した。Xiaomi 18の登場を確定させ、新しいスマートグラスを含むいくつかのデバイスもそれに続く。"
+                "x": "人工知能(AI)を使って自ら道を判断し、アルプス山脈の険しい山道を10km以上移動したロボット犬が登場した。"
               },
               {
                 "t": "p",
-                "x": "同社初の本格的なスマートグラスであるXiaomi AI Glassesは、2025年半ばにRay-Ban Meta Glassesの対抗馬として登場した。同社は今後数週間のうちに直接の後継機を披露すると正式に明らかにした。ティーザー画像はスマートグラスの発売が近いことを示しているが、内容についてはそれ以上の手がかりはない。"
+                "x": "スイスのチューリッヒ工科大学とAppleの共同研究チームが開発した自律走行技術「ROAM」は、OpenAIのGPT-4と強化学習ベースのロボット制御技術を組み合わせたものだ。従来のロボットが地形の高低や形状を中心に移動できるかどうかを判断していたのに対し、ROAMはAIを使って周囲の状況や潜在的な危険要素まで把握する。"
               },
               {
                 "t": "p",
-                "x": "ただし中国のうわさによると、Xiaomi AI Glasses 2は三つのバージョンで登場する。一つ目は標準版で、「Q95 Pro」と呼ばれるという。これにレンズを四段階で調整できるエレクトロクロミック版が加わるとされる。最上位には、Meta Ray-Ban Display Glassesと同様にディスプレイを内蔵し、視線追跡にも対応する可能性がある「Q95 Display」版が位置するという。"
+                "x": "カメラで撮影した画像から砂利道や岩、水などを区別し、それぞれの危険度を地形マップに反映して、安全な移動経路と足を置く位置を決める。これにより、マネキンを人と認識して避けたり、工事案内の標識を読んで迂回したりできる。"
               },
               {
                 "t": "p",
-                "x": "Xiaomiはこの一年で、より基本的なスマートグラスをグローバル市場に投入してきたが、カメラを搭載する唯一のモデルであるAI Glassesは中国市場限定にとどめてきた。AI Glasses 2が同じ道をたどるかは不明だが、Ray-Ban Meta Glassesシリーズや、SamsungとGoogleが共同開発中のスマートグラスにとって手ごわい競合になり得る。"
+                "x": "実際のアルプス山脈では、標高3000mを超える地点から出発し、高低差1220mに及ぶ山道10.1kmを移動した。工事区間で二度、人の介入が必要だったが、ミッション全体の所要時間の96.7%を自律的に移動した。研究チームは、ROAMが環境ごとの追加学習なしで動作できることから、複雑で予測の難しい現実環境におけるロボットの安全な自律走行に貢献すると期待している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Xiaomi第二代AI眼镜\n本月晚些时候亮相",
-          "body": "Xiaomi确认本月晚些时候推出新AI眼镜，传闻有三个版本，其一内置显示屏。",
-          "mini_headline": "Xiaomi准备推出新款AI眼镜",
+          "headline": "AI机器狗自主走完\n阿尔卑斯山路10km",
+          "body": "结合GPT-4与强化学习的机器狗在阿尔卑斯山自主行进了10km以上。",
+          "mini_headline": "AI机器狗走完阿尔卑斯山路",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+                "cap": "来源=YouTube(leggedrobotics)"
+              },
+              {
+                "t": "video",
+                "yt": "FG5OOvb7YL0"
               },
               {
                 "t": "p",
-                "x": "Xiaomi宣布计划本月推出一系列新设备。公司已确认Xiaomi 18即将亮相，同时还将推出几款其他设备，其中包括新款智能眼镜。"
+                "x": "一款利用人工智能（AI）自主判断路线、在阿尔卑斯山脉崎岖山路上行进10km以上的机器狗亮相。"
               },
               {
                 "t": "p",
-                "x": "Xiaomi AI Glasses是该公司首款真正意义上的智能眼镜，于2025年中发布，可视为Ray-Ban Meta Glasses的竞品。公司已正式透露，将在未来几周推出其直接继任者。预告图证实这款智能眼镜即将发布，但未透露更多细节。"
+                "x": "由瑞士苏黎世联邦理工学院与Apple联合研究团队开发的自主导航技术“ROAM”，结合了OpenAI的GPT-4与基于强化学习的机器人控制技术。以往的机器人主要依据地形的高低和形状判断能否通行，而ROAM则利用AI把握周边状况乃至潜在的危险因素。"
               },
               {
                 "t": "p",
-                "x": "不过据中国传闻，Xiaomi AI Glasses 2将推出三个版本。第一款是标准版，据称代号为“Q95 Pro”；另有一款电致变色版本，镜片可四档调节。最高端的据称是内置显示屏的“Q95 Display”版本，与Meta Ray-Ban Display Glasses类似，还可能支持眼动追踪。"
+                "x": "它从摄像头拍摄的图像中区分碎石路、岩石、水等，并将各自的危险程度反映到地形图上，从而确定安全的移动路线和落脚位置。借此，它能把人体模型识别为人并绕开，或读懂施工告示牌后绕行。"
               },
               {
                 "t": "p",
-                "x": "过去一年里，Xiaomi已将更基础的智能眼镜推向全球市场，但其唯一带摄像头的机型AI Glasses一直仅限中国市场销售。目前尚不清楚AI Glasses 2是否会走同样的路线；它有望与Ray-Ban Meta Glasses系列以及Samsung和Google即将推出的联合开发智能眼镜展开有力竞争。"
+                "x": "在真实的阿尔卑斯山脉中，它从海拔3000m以上的地点出发，走完了高差达1220m的10.1km山路。在施工路段曾两次需要人工介入，但在整个任务执行时间中有96.7%是自主行进的。研究团队认为，由于ROAM无需针对不同环境进行额外训练即可运行，有望为机器人在复杂且难以预测的真实环境中的安全自主导航作出贡献。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La segunda generación de gafas\nAI de Xiaomi, a finales de mes",
-          "body": "Xiaomi confirmó nuevas gafas AI para finales de mes; se rumorea que habrá tres versiones, una con pantalla integrada.",
-          "mini_headline": "Xiaomi prepara nuevas gafas AI",
+          "headline": "Un perro robot con AI completa\n10km alpinos de forma autónoma",
+          "body": "Un perro robot que combina GPT-4 y aprendizaje por refuerzo recorrió por sí solo más de 10km en los Alpes.",
+          "mini_headline": "Perro robot con AI completa ruta alpina",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-1.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
+                "cap": "Fuente: YouTube (leggedrobotics)"
+              },
+              {
+                "t": "video",
+                "yt": "FG5OOvb7YL0"
               },
               {
                 "t": "p",
-                "x": "Xiaomi ha anunciado sus planes de lanzar una serie de nuevos dispositivos este mes. La compañía ha confirmado el próximo debut del Xiaomi 18, al que se sumarán varios dispositivos más, entre ellos sus nuevas gafas inteligentes."
+                "x": "Ha aparecido un perro robot que, gracias a la inteligencia artificial (AI), decide por sí mismo su camino y ha recorrido más de 10km por escarpados senderos de montaña de los Alpes."
               },
               {
                 "t": "p",
-                "x": "Las Xiaomi AI Glasses, las primeras gafas inteligentes propiamente dichas de la compañía, debutaron a mediados de 2025 como una especie de rival de las Ray-Ban Meta Glasses. La compañía presentará un sucesor directo en las próximas semanas, según ha revelado oficialmente. La imagen promocional confirma el lanzamiento inminente de las gafas, pero no ofrece más pistas sobre lo que cabe esperar."
+                "x": "ROAM, una tecnología de navegación autónoma desarrollada por un equipo conjunto de ETH Zurich (Suiza) y Apple, combina GPT-4 de OpenAI con una tecnología de control robótico basada en aprendizaje por refuerzo. Mientras que los robots anteriores juzgaban si un terreno era transitable sobre todo por su altura y su forma, ROAM utiliza AI para comprender el entorno e incluso los posibles riesgos."
               },
               {
                 "t": "p",
-                "x": "Sin embargo, según los rumores en China, las Xiaomi AI Glasses 2 llegarán en tres versiones. La primera será la estándar, que se identificaría como “Q95 Pro”. La acompañaría una versión electrocrómica con cuatro niveles de ajuste de las lentes. En lo más alto de la gama estaría una versión “Q95 Display” con pantalla integrada, similar a las Meta Ray-Ban Display Glasses, y posiblemente con seguimiento ocular."
+                "x": "A partir de las imágenes captadas por la cámara, distingue caminos de grava, rocas, agua y otros elementos, refleja el nivel de riesgo de cada uno en un mapa del terreno y decide la ruta segura y dónde apoyar las patas. Así puede reconocer un maniquí como una persona y esquivarlo, o leer un cartel de aviso de obras y desviarse."
               },
               {
                 "t": "p",
-                "x": "Aunque Xiaomi ha llevado sus gafas inteligentes más básicas al mercado global durante el último año, ha mantenido las AI Glasses, su único modelo con cámara, en exclusiva para el mercado chino. No se sabe si las AI Glasses 2 seguirán el mismo camino, ya que podrían competir bien con la gama Ray-Ban Meta Glasses y con las futuras gafas inteligentes desarrolladas conjuntamente por Samsung y Google."
+                "x": "En los Alpes reales partió de un punto situado a más de 3000 metros sobre el nivel del mar y recorrió 10.1km de sendero de montaña con un desnivel de 1220 metros. Hubo que intervenir manualmente dos veces en un tramo en obras, pero se desplazó de forma autónoma durante el 96.7% del tiempo total de la misión. Los investigadores esperan que, como ROAM puede funcionar sin entrenamiento adicional para cada entorno, contribuya a la navegación autónoma segura de robots en entornos reales complejos e impredecibles."
               }
             ]
           }

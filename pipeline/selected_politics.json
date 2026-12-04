@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "section": "politics",
   "items": [
     {
-      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (ONCD, NSA, CISA)",
-      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
-      "source": "CISA",
+      "title": "News outlets score win in OpenAI copyright fight",
+      "url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/",
+      "source": "Courthouse News Service",
       "category": "politics",
       "tool": "Politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "published_iso": "2026-12-02T12:00:00Z",
+      "published_iso": "2026-12-04T21:21:57Z",
       "og_image": null,
-      "excerpt": "ONCD, NSA and CISA jointly warn that recent AI-driven advances in cryptanalysis and cyber capability threaten current encryption and urge immediate migration of national security systems to post-quantum cryptography; nine frontier/Big Tech firms (Anthropic, OpenAI, Google, Microsoft, Apple, Amazon...) backed the call.",
-      "rationale": "Primary US government release: three agencies tie AI cyber capability to an urgent post-quantum migration directive, backed by the frontier labs. It is the policy/security axis and preferred over the BSI follow-on (#2)."
+      "excerpt": "In a 25-page ruling the Second Circuit revived Raw Story and AlterNet's DMCA suit against OpenAI, holding that removing copyright management information during text extraction for ChatGPT training is itself a cognizable injury; case remanded to S.D.N.Y. (Judge Wesley, with Jacobs and Lee).",
+      "rationale": "New appellate ruling in AI-training litigation. The Second Circuit holds that stripping copyright management information during training is a cognizable injury, which changes the legal risk of training-data pipelines."
     },
     {
-      "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
       "source": "BBC News",
       "category": "politics",
       "tool": "Politics",
       "accent": "#0070f3",
       "motif": "cube",
-      "published_iso": "2026-12-03T20:11:57.045Z",
-      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-      "excerpt": "At a Senate Banking Committee hearing on AI export controls, Nvidia CEO Jensen Huang acknowledged it was possible AI chips were diverted/smuggled into China and faced bipartisan questioning on Megaspeed diversion and national security.",
-      "rationale": "Geopolitics axis: the summoned testimony actually happened. Under oath, Huang conceded that chips may have been diverted, the first on-record admission in the export-control saga. It is the only pick from the Huang cluster (#3/#4)."
+      "published_iso": "2026-12-04T12:39:42Z",
+      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+      "excerpt": "The Dumfries House Principles, agreed by tech leaders after the King's AI session (12-4), focus on responsibility and human-centred AI — the published formal output of the session flagged as a follow-up hook.",
+      "rationale": "A newly published governance text. The Dumfries House Principles are ten voluntary AI-development commitments signed by major tech firms. No earlier card covers the session or the principles."
     },
     {
-      "title": "내년 과기정통부 예산 29.7조 확정…'AI 대전환' 확대 초점",
-      "url": "https://www.yna.co.kr/view/AKR20261203060800017",
-      "source": "연합뉴스",
+      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "source": "The Decoder",
       "category": "politics",
       "tool": "Politics",
       "accent": "#7928ca",
       "motif": "cube",
-      "published_iso": "2026-12-03T11:01:59+09:00",
-      "og_image": "https://img2.yna.co.kr/photo/cms/2026/01/19/10/PCM20260119000010990_P4.jpg",
-      "excerpt": "국회 본회의 의결로 2027년 과기정통부 예산이 정부안보다 815억원 늘어난 29조7천290억원으로 확정됐다. AI에 9.4조원이 배정되는 등 GPU 확보·독자 AI 모델·AI 인프라 등 'AI 대전환' 항목이 최종 수치로 확정.",
-      "rationale": "Legislative decision: the National Assembly plenary passed the final 2027 ICT ministry budget, putting 9.4 trillion won into AI (GPUs, sovereign models, infrastructure). These are the final appropriated numbers, not a proposal. It replaces the paywalled, unverifiable Rapporteur MEPs pick."
+      "published_iso": "2026-12-04T17:01:32Z",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png",
+      "excerpt": "At the Paris Tech Creators Summit the EU and eight companies including ASML, SAP, Siemens and Mistral announced eight chip and industrial-AI projects, including an industry-funded chipmaker expecting first designs by 2028; participants project up to EUR150bn.",
+      "rationale": "Geopolitics axis, new announcement. The EU and ASML, SAP, Siemens and Mistral launched eight sovereign chip and industrial-AI projects. This is separate from the 11-11 Paris shutdown declaration."
     },
     {
-      "title": "Amazon's suit against Perplexity over iPhone AI shopping assistant continues",
-      "url": "https://www.courthousenews.com/amazons-suit-against-perplexity-over-iphone-ai-shopping-assistant-continues/",
-      "source": "Courthouse News Service",
+      "title": "공소청, 'AI 선거송' 기소유예…\"처벌 필요성 낮아\"",
+      "url": "https://m.mk.co.kr/amp/12226144",
+      "source": "매일경제",
       "category": "politics",
       "tool": "Politics",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "published_iso": "2026-11-30T22:07:25-05:00",
-      "og_image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2023/02/amazon-building-germany.jpg/w=1159,h=731,fit=scale-down",
-      "excerpt": "A federal judge dismissed Amazon's claims over Perplexity's Comet desktop browser but allowed the case to proceed over Perplexity's iPhone AI shopping agent — an early ruling on liability for agentic AI acting on users' behalf.",
-      "rationale": "Liability-litigation axis: a federal ruling that splits Comet (dismissed) from the iPhone shopping agent (proceeds). It is an early judicial line on agents acting for users, which matters directly to anyone shipping agentic features."
+      "published_iso": "2026-12-04T05:33:07Z",
+      "og_image": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "excerpt": "6·3 지방선거에서 확산된 생성형 AI 선거송에 대해 공소청이 기소유예 처분 — 가수가 후보를 지지하는 듯 꾸몄는지를 따졌으며, AI 음원 제작이 일상화돼 일률적 처벌은 과도하다고 판단.",
+      "rationale": "Elections axis, new prosecutorial decision. Prosecutors deferred indictment for generative-AI campaign songs. It is the first standard for when AI-made campaign media is punishable, and it does not overlap the Gyeongnam deepfake or the self-face-synthesis fine cards."
     },
     {
-      "title": "유명 주간지에 자기 얼굴 합성·유포한 입후보 예정자 벌금형",
-      "url": "https://www.yna.co.kr/view/AKR20261203048600057",
+      "title": "\"AI 안전하게 쓰자\"…내년 초중고에 'AI 활용 가이드' 배포",
+      "url": "https://www.yna.co.kr/view/AKR20261204061300530",
       "source": "연합뉴스",
       "category": "politics",
       "tool": "Politics",
-      "accent": "#f5a623",
+      "accent": "#eb367f",
       "motif": "cube",
-      "published_iso": "2026-12-03T09:33:32+09:00",
-      "og_image": "https://img7.yna.co.kr/photo/cms/2024/02/07/72/PCM20240207000172990_P4.jpg",
-      "excerpt": "울산지법은 6·3 지방선거를 앞두고 AI 딥페이크로 자신이 해외 시사주간지 표지 인물로 선정된 것처럼 꾸민 영상을 'AI 제작' 표시 없이 유포한 입후보 예정자에게 공직선거법 위반으로 벌금 200만원을 선고했다. 딥페이크 허위사실 공표 가중처벌 첫 고발 사례의 판결.",
-      "rationale": "Elections axis: a court ruling under Korea's election-law deepfake provision. It is the verdict in the first case filed under the aggravated-penalty rule, and it turns on the missing 'AI-made' label, so it sets a precedent on how the labelling duty is enforced."
+      "published_iso": "2026-12-04T02:30:00Z",
+      "og_image": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
+      "excerpt": "2027학년도 1학기부터 전국 초·중·고교 교사와 학생들은 AI를 활용할 때 정부(교육부)가 마련한 안내서를 따르게 된다.",
+      "rationale": "Policy axis, new official measure. The Ministry of Education will issue a national guide that governs AI use by K-12 teachers and students from the 2027 spring term. It replaces the DOJ pick and keeps the axis balance."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities": {
-        "verdict": "new",
-        "nearest": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-        "new_action": ""
-      },
-      "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo": {
+      "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/": {
         "verdict": "follow-up",
-        "nearest": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-jensen-huang-summoned-by-congress-over-chinese-espionage-concerns/",
-        "new_action": "Huang testified at the Senate Banking Committee hearing on AI export controls on 12-03 and acknowledged on record that chips may have been smuggled to China. The earlier cards covered the summons (11-07, the history_match) and the DOJ subpoenas (12-03, detroitnews), and neither was testimony."
+        "nearest": "https://www.thestar.com/business/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead/article_5e78ecd0-e974-554c-a739-662e0f68b658.html",
+        "new_action": "Second Circuit appellate ruling (12-04) reviving Raw Story/AlterNet DMCA claims against OpenAI and remanding to S.D.N.Y. — a new ruling in a different case/court than the 11-14 card."
       },
-      "https://www.yna.co.kr/view/AKR20261203060800017": {
-        "verdict": "new",
-        "nearest": "https://www.yna.co.kr/view/AKR20261123087300017",
-        "new_action": ""
-      },
-      "https://www.courthousenews.com/amazons-suit-against-perplexity-over-iphone-ai-shopping-assistant-continues/": {
+      "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.yna.co.kr/view/AKR20261203048600057": {
+      "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/": {
         "verdict": "new",
-        "nearest": "https://www.yna.co.kr/view/AKR20261127026700052",
+        "nearest": "https://the-decoder.com/eight-countries-and-top-ai-labs-agree-to-shutdown-mechanisms-in-new-paris-declaration/",
+        "new_action": ""
+      },
+      "https://m.mk.co.kr/amp/12226144": {
+        "verdict": "new",
+        "nearest": "https://www.yna.co.kr/view/AKR20261203048600057",
+        "new_action": ""
+      },
+      "https://www.yna.co.kr/view/AKR20261204061300530": {
+        "verdict": "new",
+        "nearest": "https://www.yna.co.kr/view/AKR20261128023900075",
         "new_action": ""
       }
     },
-    "note": "REPLACEMENT pass: removed #10 Rapporteur 'MEPs back separate AI rules for medical devices'. The fact-check could not verify it because the article is fully paywalled (only the headline and subtitle were readable). Replaced with backup #15, the Yonhap 2027 MSIT budget passage. It has no history_match, and no published politics card in the 30-day digest covers the 2027 budget passage. The nearest card is the 11-24 Yonhap piece on the national science-AI centre, which is a different event. #14 경남 indictment stays out because two Yonhap election-deepfake cards would be redundant. #11 and #12 stay out because they are Rapporteur and likely paywalled too. Outlet spread is now Yonhap 2, CISA 1, BBC 1, Courthouse 1, within the cap of 2 per outlet. Earlier drops still apply: #2 BSI (CISA cluster), #4 Axios Lutnick (Huang cluster), #7 Ross rehearing (cross-section duplicate of books 10-06), #18/#19 Taipei, #6 AISI, #9 OpenAI climate, #5 House Oversight. Cross-section: there is no grep available, so the orchestrator should check '과기정통부 예산' / '29.7조' / '2027 예산' against the other sections in archive.json. Earlier asks still stand: 'Perplexity'/'Comet', 'post-quantum', and 'Huang'/'Senate Banking'."
+    "note": "Replacement: the DOJ SITF guidance pick was removed after the roll.py story gate scored it REPEAT 0.505 against the 11-07 task-force launch card. It was replaced by #8 (교육부 K-12 AI 활용 가이드), which keeps the policy/geopolitics/elections spread. #10 (경남 deepfake indictment, likely-repeat 0.43) would have doubled the elections axis. #4 (NDAA chip bills) is only a reported tentative agreement. Dropped as duplicates or barred: #6 Instagram unlabeled-AI recommendations (design carded it 12-03); #9 보건의료 국시 AI 부정행위 (follows medicine 11-30); #23 JPost (unconfirmed). Ranked lower: #5 Dutch PM reaction (no new action since 12-01); #16 Character.AI analysis (of the 11-25 auction story); #14 WIRED UN emissions complaint; #17 Taiwan deepfake foreign IP; #12/#13 budgets (AI not the story); #22 permitting reform (AI incidental). Outlets: Courthouse News, BBC, The Decoder, 매일경제, 연합뉴스, all different."
   }
 }

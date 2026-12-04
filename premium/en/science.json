@@ -13741,6 +13741,126 @@
           "x": "In a mouse model of Parkinson's disease, the model helped identify regions with altered gene expression; laboratory experiments confirmed higher levels of abnormal alpha-synuclein there. LUNA currently works on two-dimensional slices, and the team is exploring three-dimensional reconstruction."
         }
       ]
+    },
+    "science/stanford-chatgpt-break-loneliness": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
+          "cap": "[Adobe Stock]"
+        },
+        {
+          "t": "p",
+          "x": "Taking a two-week break from AI assistants such as ChatGPT led regular users to feel less lonely and interact with more people in person, according to a new experiment posted as a preprint on arXiv. That drop in loneliness persisted two weeks after participants resumed using AI."
+        },
+        {
+          "t": "p",
+          "x": "Lead author Dora Zhao, in Diyi Yang's SALT Lab at Stanford, worked with colleagues at Oxford and Carnegie Mellon. Between May and July 2026 they recruited 625 U.S.-based ChatGPT users; 306 abstained for 14 days and 319 controls for one day, enforced by a Chrome extension blocking 36 AI websites. 84.4 percent named productivity as their primary use."
+        },
+        {
+          "t": "p",
+          "x": "The two-week group reported a larger decline in loneliness (about 0.10 standard deviations), stronger social support and more in-person contact; work hours did not differ significantly. “The effects we observe are relatively modest on average,” Zhao noted. At follow-up the gap reached roughly 0.16 standard deviations."
+        },
+        {
+          "t": "p",
+          "x": "Caveats: the study is an unreviewed preprint, dropout was uneven, and payments were funded in part by an OpenAI Mental Health Grant. The authors suggest designing AI systems to support human collaboration rather than solo task completion."
+        }
+      ]
+    },
+    "science/skoltech-palladium-massspec": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
+          "cap": "High-resolution mass spectrometry data are processed by a graph-based deisotoping algorithm, followed by a neural network that identifies elements. Credit: Nature Communications (2026)."
+        },
+        {
+          "t": "p",
+          "x": "Researchers from Skoltech and the Zelinsky Institute of Organic Chemistry developed an algorithm that automatically finds palladium-containing ions in mass spectrometry data. Palladium's six isotopes produce overlapping peak groups that are hard to pick out. “Picking them out by hand takes considerable expertise and human effort,” said Pavel Gurevich. “We trained a neural network to find palladium in mass spectra automatically.”"
+        },
+        {
+          "t": "p",
+          "x": "A graph-based algorithm first separates the spectrum into individual ions, including multiply charged ones; the team's earlier machine-learning method handled only singly charged ions and ran slowly. In tests on simulated spectra, the new algorithm was about eight times faster and considerably more accurate. A neural network then predicts which ions contain palladium."
+        },
+        {
+          "t": "p",
+          "x": "On real experimental spectra, the best-performing models achieved a ROC AUC of 0.99. The method detected palladium at concentrations as low as 10 nanomoles per liter and tracked palladium-containing species during a reaction featuring potassium iodide. The study appears in Nature Communications."
+        }
+      ]
+    },
+    "science/uva-gnn-quantum-materials": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+        },
+        {
+          "t": "p",
+          "x": "Simulating a quantum material like a superconductor presents a dilemma: microscopic calculations are expensive, while modeling patterns across larger systems requires enormous computing power. University of Virginia physicist Gia-Wei Chern uses machine learning to build a surrogate model, trained on precise calculations of smaller systems, to simulate much larger ones."
+        },
+        {
+          "t": "p",
+          "x": "“A large-scale simulation using exact microscopic calculations might take several months, but with a trained surrogate model, we can do the same simulation in just a few hours,” Chern said."
+        },
+        {
+          "t": "p",
+          "x": "With doctoral student Yunhao Fan, he applies graph neural networks, which represent the lattice as a network of connected sites and naturally incorporate symmetries via message passing. Their study, “Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians,” featured on the cover of APL Machine Learning, investigates how patterns of electronic charge develop and evolve over time."
+        },
+        {
+          "t": "p",
+          "x": "“So far, we’ve mostly worked with simplified models,” Chern said. “The next step is to apply these methods to real materials.”"
+        }
+      ]
+    },
+    "science/koc-humor-caption-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
+          "cap": "Credit: Mike Twohy, The New Yorker, Aug. 13, 2007."
+        },
+        {
+          "t": "p",
+          "x": "Researchers from Koç University, KUIS AI Center and Hacettepe University, working with former New Yorker cartoon editor Bob Mankoff, developed Incongruity–Resolution Supervision (IRS), a training framework for AI humor understanding presented at EMNLP 2026. It builds on incongruity–resolution theory: humor arises when an expectation is violated and then reinterpreted in a meaningful way."
+        },
+        {
+          "t": "p",
+          "x": "IRS trains models to identify incongruities in a cartoon, resolve them, and align with human preferences, with reinforcement learning rewarding explanations grounded in visual details and wordplay."
+        },
+        {
+          "t": "p",
+          "x": "On the New Yorker Cartoon Caption Contest task of predicting which of two captions readers preferred, the best IRS model scored 76.1%, versus 65.6% for nonexpert humans and 55.6% for the unmodified model. IRS models also improved on the YesBut and DeepEval benchmarks without training on them."
+        },
+        {
+          "t": "p",
+          "x": "The authors caution that predicting audience preferences is not the same as human-like humor understanding; models can misread visuals or miss cultural references, and the data is mostly English-language and American."
+        }
+      ]
+    },
+    "science/steam-enhancer-atlas": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/a-new-way-to-explore-t.jpg",
+          "cap": "A single-cell chromatin-accessibility timelapse of mouse development from E10 to P0. Credit: Chengxiang Qiu et al., DOI: 10.62329/hxkk6249"
+        },
+        {
+          "t": "p",
+          "x": "The lab of HHMI investigator Jay Shendure at the University of Washington built STEAM, a computational tool that predicts when and where enhancers — DNA segments that switch genes on — become active across mammal species."
+        },
+        {
+          "t": "p",
+          "x": "The model was trained on mouse developmental data that included information from 3.9 million cell nuclei from 140 different cell types collected during mouse development. Genomes from the Zoonomia Project then helped it separate mouse-specific patterns from those shared across mammals. \"We had been sitting on the data for a couple of years,\" Shendure says."
+        },
+        {
+          "t": "p",
+          "x": "The team ultimately used STEAM to make predictions for 241 mammal genomes. It looked across 32 groups of developing cells and produced more than 7,700 maps of possible gene control switches, and it could even predict human enhancers that did not have an obvious matching enhancer in mice."
+        },
+        {
+          "t": "p",
+          "x": "Working with an interactive publishing platform, Shendure's team made the figures explorable, linked to the underlying code and data. \"With STEAM we want to make a playground for exploring enhancers,\" Shendure says. \"Not just something someone can read about but that they can use to follow their own questions.\" First author Chengxiang Qiu is now an assistant professor at Dartmouth College."
+        }
+      ]
     }
   }
 }

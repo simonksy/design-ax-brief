@@ -13020,6 +13020,125 @@
           "x": "Pact副CEO Max Rumney表示，这些条款是“电影和TV制作中艺术家与制片方之间首批UK AI条款”。Equity总书记Paul Fleming称其为“首个面向表演者的UK-wide AI保护——将同意和透明度置于制作中AI使用的核心”。"
         }
       ]
+    },
+    "movies/neural4d-n4d3-preview": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Neural4D于12月4日预览了其image-to-3D生成器的下一版本N4D 3.0。N4D可根据照片、插画或文本提示生成3D模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+          "cap": "N4D 3.0的宣传图：雕刻石面上一个发出紫光的符号。"
+        },
+        {
+          "t": "p",
+          "x": "计划中的文字功能会把铭文、刻印标签和凸起字体转为可读的3D形状，并将其直接构建进模型几何结构，而不是绘制在表面上。Neural4D表示将支持现代与古代文字，包括楔形文字和中国甲骨文，以及连写的阿拉伯书法。"
+        },
+        {
+          "t": "p",
+          "x": "N4D 3.0计划以4K³ 空间分辨率雕刻模型，并配以4K 至 8K 纹理。用户会先得到一个标准细节模型来检查形状和姿态，再将同一模型逐步细化到4K³。"
+        },
+        {
+          "t": "p",
+          "x": "多视角工作流从一张正面照片开始，可接受任意角度的补充照片；此前的模式需要固定机位。Neural4D表示，软件会在建模前拼合出流畅的360度视图，因此背面和侧面基于真实物体而非猜测。N4D 3.0将很快在Neural4D Studio中推出。"
+        }
+      ]
+    },
+    "movies/wonder-platform-ai-filmmakers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+          "cap": "Wonder Platform"
+        },
+        {
+          "t": "p",
+          "x": "Wonder Studios推出了Wonder Platform，希望它成为AI电影人的Substack。使用AI的创意总监、制片人和电影人可以免费创建主页并展示作品；订阅、付费内容和店铺功能计划在近期推出。"
+        },
+        {
+          "t": "p",
+          "x": "项目可入选Wonder Selections——一个秉承Vimeo Staff Picks精神的月度“反算法”展映，粉丝可在其中直接打赏创作者。Wonder Selections无需账号即可免费观看。"
+        },
+        {
+          "t": "p",
+          "x": "Wonder Platform已进行了一年的测试，现已正式向公众开放。测试期间有来自逾120个国家的4,000多人加入，其中三分之二出身传统电影制作。会员每周可参加由教育与内容负责人Marcus Grip主持的直播课程，CapCut、Artlist和invideo等工具合作伙伴已提供数百万免费额度。"
+        },
+        {
+          "t": "p",
+          "x": "联合创始人兼CEO Xavier Collins表示：“Substack为独立作者提供了打造个人品牌和受众的轨道，从而革新了新闻业；我们正把同样的革命带到电影制作中。”"
+        }
+      ]
+    },
+    "movies/iconic-digital-actor-tts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+          "cap": "Iconic数字演员Fracture"
+        },
+        {
+          "t": "p",
+          "x": "Iconic在其AI-powered（AI驱动）数字演员技术中加入了新的text-to-speech（文本转语音）AI模型。该技术结合了自动语音识别、决定演员如何回应的大语言模型，以及为回复配音的TTS模型。"
+        },
+        {
+          "t": "p",
+          "x": "Iconic认为，其数字演员如今能以不同强度表达更广泛的人类情感，如喜悦、惊讶、悲伤、恐惧、愤怒和厌恶，还能重读、停顿、叹气、笑、哭、低语和喊叫。这些进展还旨在让演员拥有记忆。"
+        },
+        {
+          "t": "p",
+          "x": "其展示作品Fracture让用户置身HMP Scudworth的一间审讯室，面对情绪不稳定的连环杀手、数字演员Adam Benson。没有预设路线；用户可以自由说话并随时插话，平均响应时间为一秒。角色由专业编剧设定，专业演员录制了用作训练数据的剧本台词和即兴台词。"
+        },
+        {
+          "t": "p",
+          "x": "CEO Andrew Bowell表示：“我们相信，沉浸式娱乐中的AI应关乎创新，而非取代。”"
+        }
+      ]
+    },
+    "movies/animaj-flipmove-3d-assets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Animaj扩展了其自研、以艺术家为主导的AI动画工作流FlipMove，推出全新3D Asset Generation功能，旨在简化制作流程，同时让创作者保有完全控制权。"
+        },
+        {
+          "t": "p",
+          "x": "该系统的智能体直接在Blender内运行，可将原始2D设计转换为可编辑的3D模型，具备干净的拓扑、精确的UV映射和高品质纹理，并在视觉上契合系列特定的美术方向。据这家新一代媒体公司称，这项技术可将现有2D概念转化为成品3D资产所需的时间缩短90%以上。"
+        },
+        {
+          "t": "p",
+          "x": "传统image-to-3D生成器往往产出密集、无结构、烘焙了光照且风格平庸的网格，迫使动画师从头重建模型；FlipMove则将建模、重拓扑、贴图和审核等复杂环节自动化，以达到专业工作室标准。通过缩短制作周期，该工具让创意团队能更快迭代，把更多精力投入角色表演和世界观构建。"
+        },
+        {
+          "t": "p",
+          "x": "此次更新建立在上月FlipMove首次发布的基础上，当时Animaj推出了这一统一系统，用于串联从已批准动态分镜到最终动画的各个制作阶段。该平台整合了Sketch-to-Pose和Motion-In-Betweening等早期工具，还提供Animatic-to-Layout功能和自动重拍功能，可将导演意见转化为修改后的3D Blender场景，用时两分钟而非二十分钟。"
+        }
+      ]
+    },
+    "movies/higgsline-2d-inbetween": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+        },
+        {
+          "t": "p",
+          "x": "Higgsfield推出的Higgsline让2D动画师可以重绘每一个AI生成的中间帧：美术师绘制关键帧，AI模型生成中间帧，任何一帧都可以手工重绘。"
+        },
+        {
+          "t": "p",
+          "x": "该工具由公司自己的动画师打造，他们用它在3周内以约$90,000制作了9分钟的素描本风格短片《REC》。Higgsfield在吉隆坡举行的SIGGRAPH Asia上发布了Higgsline以及由Stepan Abramov和Shakhnazar Borboev执导的《REC》。"
+        },
+        {
+          "t": "p",
+          "x": "Higgsline将于12月11日上线网页版和桌面版，当天《REC》也将在YouTube首映；iPad版随后推出。"
+        }
+      ]
     }
   }
 }

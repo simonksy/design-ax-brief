@@ -18689,6 +18689,125 @@
           "x": "Pact의 Max Rumney Deputy CEO는 이번 조건을 \"영화·TV 제작에서 아티스트와 제작사 사이에 맺은 UK 최초의 AI 조항\"이라고 설명했다. Equity의 Paul Fleming 사무총장은 \"연기자를 위한 첫 UK-wide AI 보호 장치로, 제작 현장의 AI 사용에서 동의와 투명성을 핵심에 둔다\"고 평가했다."
         }
       ]
+    },
+    "movies/neural4d-n4d3-preview": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Neural4D는 12월 4일 image-to-3D 생성기의 다음 버전 N4D 3.0을 미리 공개했다. N4D는 사진, 일러스트, 텍스트 프롬프트로 3D 모델을 만든다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
+          "cap": "N4D 3.0 홍보 그래픽. 조각된 돌 표면 위로 보라색 기호가 빛난다."
+        },
+        {
+          "t": "p",
+          "x": "예정된 텍스트 기능은 비문, 새긴 라벨, 돋을새김 글자를 읽을 수 있는 3D 형태로 바꾼다. 표면에 칠하지 않고 모델의 지오메트리 안에 구현하는 방식이다. Neural4D는 쐐기문자와 중국 갑골문을 포함한 현대·고대 문자와 이어 쓰는 아랍어 서예까지 지원하겠다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "N4D 3.0은 4K³ 공간 해상도로 모델을 조각하고 4K ~ 8K 텍스처를 입힐 계획이다. 사용자는 먼저 표준 디테일 모델로 형태와 포즈를 확인한 다음 같은 모델을 단계적으로 4K³ 수준까지 다듬는다."
+        },
+        {
+          "t": "p",
+          "x": "다중 시점 워크플로는 정면 사진에서 시작해 어느 각도에서 찍은 추가 사진이든 받는다. 이전 모드는 정해진 위치가 필요했다. Neural4D 설명으로는 소프트웨어가 모델을 만들기 전에 매끄러운 360도 뷰부터 조립하기 때문에 뒷면과 측면을 추측하지 않고 실제 사물에 근거해 만든다. N4D 3.0은 곧 Neural4D Studio에 들어간다."
+        }
+      ]
+    },
+    "movies/wonder-platform-ai-filmmakers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
+          "cap": "Wonder Platform"
+        },
+        {
+          "t": "p",
+          "x": "Wonder Studios가 Wonder Platform을 만들었다. 회사는 이곳이 AI 영화인의 Substack 같은 공간이 되길 기대한다. AI를 쓰는 크리에이티브 디렉터, 프로듀서, 영화인은 무료 프로필을 만들어 작품을 선보일 수 있다. 구독·유료 콘텐츠·스토어프런트는 가까운 시일 안에 도입할 계획이다."
+        },
+        {
+          "t": "p",
+          "x": "프로젝트는 Vimeo Staff Picks의 정신을 이은 월간 ‘반(反)알고리즘’ 쇼케이스 Wonder Selections에 뽑힐 수 있으며 팬은 여기서 창작자를 직접 후원한다. Wonder Selections는 계정 없이 무료로 볼 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Wonder Platform은 일 년간 베타를 거쳐 이제 일반에 공개됐다. 베타 기간에 120개 이상 국가에서 4,000명 넘게 합류했고 그중 삼분의 이가 전통 영화 제작 출신이다. 회원은 교육·콘텐츠 책임자 Marcus Grip이 진행하는 주간 라이브 세션을 들을 수 있다. CapCut, Artlist, invideo 등 툴 파트너는 수백만 무료 크레딧을 내놨다."
+        },
+        {
+          "t": "p",
+          "x": "공동창업자 겸 CEO Xavier Collins는 “Substack은 독립 작가에게 자기 브랜드와 독자를 키울 기반을 줘 저널리즘에 혁명을 일으켰고, 우리는 같은 혁명을 영화 제작에 가져오고 있다”고 말했다."
+        }
+      ]
+    },
+    "movies/iconic-digital-actor-tts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
+          "cap": "Iconic 디지털 배우 Fracture"
+        },
+        {
+          "t": "p",
+          "x": "Iconic은 AI 기반(AI-powered) 디지털 배우 기술에 새 text-to-speech AI 모델을 더했다. 자동 음성 인식, 배우의 반응을 정하는 대규모 언어 모델, 답변에 목소리를 입히는 TTS 모델을 한데 묶은 기술이다."
+        },
+        {
+          "t": "p",
+          "x": "Iconic은 이제 자사 디지털 배우가 기쁨, 놀람, 슬픔, 두려움, 분노, 혐오 등 더 넓은 범위의 인간 감정을 여러 강도로 표현하고 단어 강조, 멈춤, 한숨, 웃음, 울음, 속삭임, 외침까지 해낸다고 본다. 배우에게 기억을 심는 것도 이번 개선의 목표다."
+        },
+        {
+          "t": "p",
+          "x": "쇼케이스 작품 Fracture에서 사용자는 HMP Scudworth의 면담실에 앉아 감정적으로 불안정한 연쇄살인범인 디지털 배우 Adam Benson과 마주한다. 정해진 경로는 없다. 사용자는 자유롭게 말하고 끼어들 수 있으며 평균 응답 시간은 일 초다. 캐릭터는 전문 작가가 설계했고, 학습 데이터로 쓴 대본 대사와 즉흥 대사는 전문 배우가 녹음했다."
+        },
+        {
+          "t": "p",
+          "x": "CEO Andrew Bowell은 “몰입형 엔터테인먼트에서 AI는 대체가 아니라 혁신이어야 한다고 믿는다”고 말했다."
+        }
+      ]
+    },
+    "movies/animaj-flipmove-3d-assets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Animaj는 아티스트가 주도하는 자체 AI 애니메이션 워크플로 FlipMove에 새 3D Asset Generation 기능을 더했다. 창작자가 통제권을 온전히 쥔 채로 제작 파이프라인을 간소화하도록 설계했다."
+        },
+        {
+          "t": "p",
+          "x": "이 시스템은 Blender 안에서 바로 돌아간다. 시스템의 에이전트가 원본 2D 디자인을 편집 가능한 3D 모델로 바꾸는데, 모델은 깔끔한 토폴로지와 정확한 UV 매핑, 고품질 텍스처를 갖추고 시리즈 고유의 아트 디렉션에 시각적으로 맞춰진다. 이 차세대 미디어 기업은 기존 2D 콘셉트를 완성된 3D 에셋으로 만드는 시간이 90% 넘게 줄어든다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "기존 image-to-3D 생성기는 조명이 구워진 조밀하고 구조 없는 메시에 평범한 미감을 내놓을 때가 많아 애니메이터가 모델을 처음부터 다시 만들어야 했다. FlipMove는 모델링, 리토폴로지, 텍스처링, 검수로 이어지는 복잡한 단계를 자동화해 전문 스튜디오 기준을 맞춘다. 제작 주기가 짧아지면 크리에이티브 팀은 더 빨리 반복하고 캐릭터 연기와 세계관 구축에 더 힘을 쏟을 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "이번 업데이트는 지난달 처음 나온 FlipMove의 후속이다. 당시 Animaj는 승인된 애니마틱에서 최종 애니메이션까지 제작 단계를 잇는 통합 시스템을 내놨다. Sketch-to-Pose, Motion-In-Betweening 같은 기존 도구를 합친 이 플랫폼에는 Animatic-to-Layout 기능과, 감독 노트를 수정된 3D Blender 장면으로 바꾸는 자동 리테이크도 있다. 리테이크는 이십 분이 아니라 이 분이면 끝난다."
+        }
+      ]
+    },
+    "movies/higgsline-2d-inbetween": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081963-higgs1.jpg?itok=ZJ2S_WBg"
+        },
+        {
+          "t": "p",
+          "x": "Higgsfield의 Higgsline을 쓰면 2D 애니메이터는 AI가 만든 중간 프레임(in-between)을 하나하나 다시 그릴 수 있다. 아티스트가 키 프레임을 그리면 AI 모델이 사이 프레임을 채우고, 어느 프레임이든 손으로 고쳐 그리면 된다."
+        },
+        {
+          "t": "p",
+          "x": "도구는 사내 애니메이터들이 직접 만들었다. 이들은 이 도구로 스케치북 스타일의 9분짜리 단편 'REC'를 3주 만에, 약 $90,000를 들여 완성했다. Higgsfield는 Stepan Abramov와 Shakhnazar Borboev가 연출한 'REC'와 Higgsline을 쿠알라룸푸르 SIGGRAPH Asia에서 함께 공개했다."
+        },
+        {
+          "t": "p",
+          "x": "Higgsline은 'REC'가 YouTube에 올라가는 12월 11일 웹과 데스크톱으로 나오고, iPad 버전은 그 뒤에 나온다."
+        }
+      ]
     }
   }
 }
