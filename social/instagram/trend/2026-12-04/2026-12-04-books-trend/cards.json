@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "issue": "책값 받을 창구가 아직 없다",
+    "date": "2026.12.04",
+    "section": "BOOKS",
+    "accent": "#f5a623",
+    "note": "원문 5건 대조: 날짜를 원문 게재일로 고침(닛케이 12.02→11.25, 한겨레 12.02→11.30, National Post 12.02→11.30, ActuaLitté 12.03→12.02, Bookseller 12.04→12.03). 수치 9.17·10.5·11.24 질의, 작품당 3천달러꼴, 저작물당 최소 $20,000, 6,710만→8억1,170만 유로(12배) 확인. 사진은 Bookseller 한 장만, 나머지는 stat·quote.",
+    "sources": [
+      "日本経済新聞 — アンソロピックへ書籍大量販売、出版社団体「著作者対応窓口設置を」 (2026.11.25)",
+      "한겨레 — [단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격” (2026.11.30)",
+      "National Post — Tech giant Meta fends off lawsuit by Canadian authors over the use of books in AI training (2026.11.30)",
+      "ActuaLitté — Intelligence artificielle : pourquoi le livre n’a-t-il pas encore sa Sacem ? (2026.12.02)",
+      "The Bookseller — Government urged to appoint copyright watchdog and force AI firms to reveal training data (2026.12.03)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 책 · 11.25~12.03",
+      "thread": [
+        {
+          "d": "11.25",
+          "t": "닛판 질의",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "11.30",
+          "t": "합의 거부",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "11.30",
+          "t": "소송 각하",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.02",
+          "t": "라이선스",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.03",
+          "t": "감독관",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        }
+      ],
+      "thread_note": "AI가 학습에 쓴 책, 그 값을 받을 창구가 아직 없다",
+      "eyebrow": "흐름 · 책",
+      "headline": "책값 받을 창구가\n아직 없다",
+      "body": "한 건씩 보면 소송 하나, 보고서 하나다. 이어 보면 열흘도 안 돼 다섯 나라에서 같은 빈칸이 드러났다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.25",
+      "headline": "판 책, 학습에 썼나",
+      "body": "일본서적출판협회가 Anthropic에 책을 대량으로 판 닛판에 재질의했다. 학습 이용 확인과 저작자 창구를 요구했다.",
+      "foot": "2026.11.25",
+      "_src": "https://www.hani.co.kr/arti/culture/book/1289768.html",
+      "_id": "books-minjinlee-anthropic-optout",
+      "stat_top": "9월 17일 첫 질의",
+      "stat_arrow": "10월 5일 닛판 답변 뒤",
+      "stat_bottom": "11월 24일 재질의",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.11.30",
+      "headline": "이민진, 합의 거부",
+      "body": "앤트로픽 합의안은 작품당 3천달러꼴이다. 이민진은 사과도 침해 인정도 없다며 빠졌고, 개별 소송은 아직 정하지 않았다.",
+      "foot": "2026.11.30",
+      "_src": "https://www.nikkei.com/article/DGXZQOUC2571K0V21C26A1000000/",
+      "_id": "books-jbpa-nippan-inquiry",
+      "quote": "이건 범죄예요.",
+      "quote_by": "이민진 · 11월 30일 서울 간담회"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.11.30",
+      "headline": "캐나다 법원은 각하",
+      "body": "Meta는 책 수집을 부인하지 않았다. 미국에서 내려받았다고 했고, 법원은 관할권이 없다고 봤다. 침해 판단은 없었다.",
+      "foot": "2026.11.30",
+      "_src": "https://nationalpost.com/news/crime-justice/meta-lawsuit-canadian-authors-books-ai/",
+      "_id": "books-meta-canada-authors-ruling",
+      "stat_top": "저작물당 최소 $20,000",
+      "stat_arrow": "작가 네 명이 청구했지만",
+      "stat_bottom": "관할권 없음",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "책에는 아직 없는 Sacem",
+      "body": "프랑스 저작권 단체 디지털 수입은 10년 새 12배. 그런데 책을 맡은 Sofia·CFC엔 아직 IA 학습 라이선스가 없다.",
+      "foot": "2026.12.02",
+      "_src": "https://actualitte.com/article/135623/economie/intelligence-artificielle-pourquoi-le-livre-n-a-t-il-pas-encore-sa-sacem",
+      "_id": "books-sacem-ia-livre",
+      "stat_top": "6,710만 유로",
+      "stat_arrow": "10년 새 디지털 수입 12배",
+      "stat_bottom": "8억 1,170만 유로",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "UK엔 감독관을 두라",
+      "body": "Cambridge 보고서는 UK 정부가 저작권 감독관을 임명하고, AI 기업이 학습 데이터를 세부까지 내놓게 하라고 했다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.thebookseller.com/news/government-urged-to-appoint-copyright-watchdog-and-force-ai-firms-to-reveal-training-data",
+      "_id": "books-cambridge-copyright-watchdog"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

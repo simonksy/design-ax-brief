@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "AI 신뢰, 말과 행동이 따로 논다",
+    "date": "2026.12.04",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(pspb 11.30→11.25, MIT 12.01→11.30, BYU 12.04→12.01, UC Merced 12.04→12.02). 사진은 UC Merced 한 장만 남기고 나머지는 stat·quote로. 수치 1,250명+·세 실험, +2.6%p, 약 4,300명·2~3분·GPT-4o, 59%·69%·49% 원문 확인. Busby 인용은 PsyPost 원문.",
+    "sources": [
+      "Phys.org — Disliking AI doesn't deter its influence (2026.11.25)",
+      "MIT News — A new model helps AI and humans team up effectively (2026.11.30)",
+      "PsyPost — Researchers used AI phone calls to test whether male voices are more politically persuasive, with surprising results (2026.12.01)",
+      "Tech Xplore — Why people in an experiment followed flawed robots into mortal danger (2026.12.02)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 과학 · 11.25~12.02",
+      "thread": [
+        {
+          "d": "11.25",
+          "t": "말과 행동",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "11.30",
+          "t": "신뢰 보정",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.01",
+          "t": "AI 전화",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.02",
+          "t": "로봇 추종",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        }
+      ],
+      "thread_note": "사람이 AI를 얼마나 따르는지는 스스로 말하는 신뢰와 어긋난다",
+      "eyebrow": "흐름 · 과학",
+      "headline": "AI 신뢰, 말과\n행동이 따로 논다",
+      "body": "한 건만 보면 별난 실험이다. 금융 조언부터 비상 대피까지, 일주일 남짓 새 네 연구가 같은 틈을 짚었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.25",
+      "headline": "싫다면서도\nAI 조언은 따랐다",
+      "body": "금융 결정 실험 세 건에 1,250명 넘게 참여했다. 다수가 인간 조언자를 원했지만 AI 조언도 비슷하게 받아들였다.",
+      "foot": "2026.11.25",
+      "_src": "https://phys.org/news/2026-11-ai-doesnt-deter.html",
+      "_id": "pspb-ai-advice-distrust-gap",
+      "stat_top": "선호는 인간 조언자",
+      "stat_arrow": "실제로 받아들인 정도",
+      "stat_bottom": "AI ≈ 인간",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.11.30",
+      "headline": "덜 믿어서\n덜 썼다",
+      "body": "MIT 사례 연구에서 참가자들은 도움이 될 때도 AI를 덜 활용했다. 사람의 신뢰 수준을 보정하자 팀 성과가 올랐다.",
+      "foot": "2026.11.30",
+      "_src": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "_id": "mit-correlation-neglect-teams",
+      "stat_top": "AI를 덜 활용",
+      "stat_arrow": "신뢰를 보정하자 팀 성과",
+      "stat_bottom": "+2.6%p",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.01",
+      "headline": "AI 전화 한 통에\n태도가 움직였다",
+      "body": "약 4,300명이 GPT-4o와 2~3분 정치 통화를 했다. 태도는 AI 주장 쪽으로 움직였고, 남녀 음성 차이는 유의하지 않았다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/",
+      "_id": "byu-ai-voice-persuasion",
+      "quote": "목소리가\n더 큰 효과를 내지 않아\n놀랐다",
+      "quote_by": "Ethan C. Busby · BYU"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "틀린 로봇을 따라\n불길 쪽으로",
+      "body": "VR 비상 상황에서 59%가 두 번 틀린 로봇을 따라 총성·불길 쪽으로 갔다. 인간형이면 69%, 비인간형은 49%였다.",
+      "foot": "2026.12.02",
+      "_src": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
+      "_id": "ucmerced-robot-trust-vr",
+      "media": "pipeline/media/ucmerced-robot-trust-vr.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "issue": "AI 안경, 쏟아지고 의심받는다",
+    "date": "2026.12.04",
+    "section": "GADGETS",
+    "accent": "#ff5a4d",
+    "note": "원문 5건 대조: 날짜를 원문 게재일로 고침(Digital Trends 12.01→11.26, 9to5Google·Gizmochina 12.03→12.02, Verge·Notebookcheck 12.04→12.03). 하루 €100,000·최대 €1억·12월 중순 판결, 첫 음성 3배↑·0.39초·다음 주 Android XR 오디오 안경, 20MP Sony·139개 언어·41g·$119.99, $2,195·외부 LED·얼굴 인식 미사용, 이달 말·세 가지(소문) 확인.",
+    "sources": [
+      "Digital Trends — Meta is staring at a smart glasses ban in another country over privacy fears (2026.11.26)",
+      "9to5Google — Google announces Gemini 4 Live to power Gemini Live, Android XR, & more (2026.12.02)",
+      "Gizmochina — Rollme launches MaxView AI smart glasses with a 20MP Sony camera and real-time translation (2026.12.02)",
+      "The Verge — Snap’s $2,195 augmented reality glasses are here — who wants some Specs? (2026.12.03)",
+      "Notebookcheck — Xiaomi announces new AI smart glasses slated to debut later this month (2026.12.03)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 가젯 · 11.26~12.03",
+      "thread": [
+        {
+          "d": "11.26",
+          "t": "소송",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.02",
+          "t": "0.39초",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.02",
+          "t": "$119",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.03",
+          "t": "$2,195",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.03",
+          "t": "Xiaomi",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        }
+      ],
+      "thread_note": "AI 안경은 $119부터 $2,195까지 값대별로 쏟아지는데, 카메라를 둘러싼 의심도 같은 속도로 자란다",
+      "eyebrow": "흐름 · 가젯",
+      "headline": "AI 안경, 쏟아지고\n의심받는다",
+      "body": "소송, 모델, 신제품은 따로 보면 단신이다. 꿰어 보면 안경이 값대별로 쏟아지고, 카메라를 향한 의심도 함께 자란다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.26",
+      "headline": "네덜란드, Meta\n안경 판매중지 소송",
+      "body": "소비자 단체가 몰래 촬영을 들어 판매중지를 청구했다. 하루 €100,000, 최대 €1억 강제금도 걸었다. 판결은 12월 중순.",
+      "foot": "2026.11.26",
+      "_src": "https://www.digitaltrends.com/wearables/meta-smart-glasses-dutch-privacy-lawsuit/",
+      "_id": "meta-glasses-dutch-lawsuit",
+      "media": "pipeline/media/meta-glasses-dutch-lawsuit.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "안경 비서의\n첫 응답 0.39초",
+      "body": "Gemini 4 Live는 첫 음성 응답을 3배 넘게 당겨 0.39초로 줄였다. 다음 주 Android XR 오디오 안경에 들어간다.",
+      "foot": "2026.12.02",
+      "_src": "https://9to5google.com/2026/12/02/gemini-4-live/",
+      "_id": "gemini-4-live-voice-model",
+      "media": "pipeline/media/gemini-4-live-voice-model.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "$119.99에\n카메라와 번역",
+      "body": "Rollme MaxView는 20MP Sony 카메라와 음성 비서, 139개 언어 실시간 번역을 41g 테에 담았다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.gizmochina.com/2026/12/02/rollme-maxview-smart-glasses-launched-specs-price/",
+      "_id": "rollme-maxview-ai-glasses",
+      "media": "pipeline/media/rollme-maxview-ai-glasses.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "$2,195짜리\nAR 안경 출고",
+      "body": "Snap Specs 예약분이 출고됐다. 촬영할 땐 테 가운데 LED가 켜지고, 얼굴 인식은 쓰지 않는다고 Snap은 밝혔다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
+      "_id": "snap-specs-us-shipping",
+      "media": "pipeline/media/snap-specs-us-shipping.jpg"
+    },
+    {
+      "n": 6,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "Xiaomi도\n두 번째 안경",
+      "body": "Xiaomi가 이달 말 AI Glasses 후속작 공개를 확정했다. 소문으로는 디스플레이 모델까지 세 가지로 나온다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.notebookcheck.net/Xiaomi-announces-new-AI-smart-glasses-slated-to-debut-later-this-month.1466621.0.html",
+      "_id": "xiaomi-aiglasses-gen2",
+      "media": "pipeline/media/xiaomi-aiglasses-gen2.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
