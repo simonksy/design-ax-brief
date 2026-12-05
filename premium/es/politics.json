@@ -9090,6 +9090,97 @@
           "x": "En junio, el presidente Trump firmó la Orden Ejecutiva 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) para acelerar la transición del país hacia una postura de preparación en criptografía poscuántica; desde entonces, la Administración ha acelerado aún más este esfuerzo, reuniendo a desarrolladores de SI, proveedores de nube, fabricantes de chips y proveedores de infraestructura crítica."
         }
       ]
+    },
+    "politics/openai-anthropic-nsa-crypto-disclosure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+          "cap": "Un teléfono inteligente con los logotipos de OpenAI y Anthropic"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI y Anthropic afirmaron que fueron responsables de los hallazgos que llevaron a la Agencia de Seguridad Nacional (NSA) de EE. UU. a emitir una advertencia sobre el cifrado. En un comunicado conjunto, las dos empresas dijeron que identificaron por separado debilidades en algunos de los sistemas que protegen datos sensibles, que según la NSA podrían suponer \"una amenaza significativa\" para la seguridad en línea, aunque subrayó que no existe una \"amenaza inmediata y generalizada\"."
+        },
+        {
+          "t": "p",
+          "x": "Las empresas no revelaron cómo podría vulnerarse el cifrado existente, pero dijeron que las debilidades, que están en las matemáticas subyacentes y siempre han existido, se descubrieron al probar modelos de IA no lanzados. Afirmaron que respaldan firmemente el llamado de la NSA a acelerar la migración a la criptografía poscuántica, que adelantan su propia migración al primer semestre de 2027 y que han reforzado la seguridad de sus modelos más capaces."
+        },
+        {
+          "t": "p",
+          "x": "Downing Street dijo que no había \"ningún riesgo inminente\", y el primer ministro Andy Burnham dijo que \"todos debemos estar preocupados\" por la velocidad del desarrollo de la IA, pero no \"alarmados\"."
+        }
+      ]
+    },
+    "politics/nvidia-taiwan-export-review": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nvidia Corp dijo que está reevaluando algunos envíos de productos en Taiwán para verificar que cumplen la ley de EE. UU., mientras el fabricante de chips afronta un escrutinio creciente sobre cómo sus chips de IA más avanzados llegaron a China pese a las restricciones de exportación estadounidenses. En un documento regulatorio, Nvidia dijo que retrasaba su informe financiero trimestral tras identificar \"debilidades materiales\" en sus controles internos."
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+          "cap": "Foto: Reuters"
+        },
+        {
+          "t": "p",
+          "x": "Bloomberg News informó el mes pasado que semiconductores Blackwell, incluido un rack GB300 NVL72 que rastreó hasta Gigabyte Technology Co, estaban instalados en un centro de datos de Shanghái. Gigabyte dijo que el rack se envió a un cliente de Malasia con una licencia de exportación de Taiwán. El Ministerio de Asuntos Económicos de Taiwán dijo que estudia ampliar los controles de exportación de chips avanzados. Nvidia registró ingresos de 30.300 millones de dólares procedentes de clientes con sede en Taiwán en los tres meses terminados el 25 de octubre."
+        }
+      ]
+    },
+    "politics/tumbler-ridge-chatgpt-logs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+          "cap": "Un hombre con la cabeza inclinada ante un memorial improvisado con ramos de flores en el suelo alrededor de un árbol."
+        },
+        {
+          "t": "p",
+          "x": "Una jueza federal de EE. UU. en las demandas por el tiroteo masivo de Tumbler Ridge, B.C., rechazó la petición de OpenAI de mantener confidenciales las comunicaciones de ChatGPT con el tirador, Jesse Van Rootselaar. OpenAI había invocado una investigación en curso de la RCMP, la U.S. Stored Communications Act y la ley de privacidad de B.C."
+        },
+        {
+          "t": "p",
+          "x": "La jueza Jacqueline Corley dijo que OpenAI no demostró razones de peso para un \"secreto continuado\" que superaran el interés público, y que solo se permitirían tachaduras limitadas. Podrán seguir selladas las orientaciones operativas y tácticas relacionadas con la fabricación de armas y explosivos, así como ciertas referencias identificativas a terceros, en particular menores. Corley dijo que ni la RCMP ni ninguna otra entidad del gobierno de B.C. solicitó el sellado; el gobierno provincial se opuso."
+        },
+        {
+          "t": "p",
+          "x": "Los demandantes presentarán el 8 de diciembre en el expediente público demandas enmendadas que incluyen extensas citas de las comunicaciones de ChatGPT. Los registros completos pasarán por un proceso separado para determinar qué partes pueden seguir selladas."
+        }
+      ]
+    },
+    "politics/uk-mps-datacentre-planning-inquiry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "El Comité de la Declaración de Política Nacional para Centros de Datos (National Policy Statement for Data Centres Committee) de la Cámara de los Comunes ha abierto una convocatoria de pruebas mientras examina el marco de planificación propuesto por el Gobierno para los desarrollos de centros de datos de importancia nacional. Los diputados (MPs) preguntan si el umbral propuesto de 100 MW está fijado en el nivel adecuado y buscan pruebas sobre la capacidad de la red y las facturas eléctricas, el calor residual, el uso de agua y la protección de la fauna silvestre y del Green Belt."
+        },
+        {
+          "t": "p",
+          "x": "También quieren determinar si los empleos y los beneficios económicos que pregonan los promotores se sostienen. \"Los centros de datos serán cruciales para el crecimiento de la IA y de la economía digital del Reino Unido... Pero construir más de ellos implicará decisiones difíciles\", dijo el presidente del comité, Toby Perkins MP. Se aceptan pruebas escritas hasta el 21 de diciembre; la consulta del propio Gobierno cierra el 8 de enero."
+        }
+      ]
+    },
+    "politics/politics-raw-story-openai-dmca": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Un tribunal federal de apelaciones reactivó el viernes una demanda de la editorial de noticias Raw Story y su filial AlterNet que acusa a OpenAI de usar ilegalmente sus artículos para entrenar ChatGPT. En un fallo de 25 páginas, el Second Circuit concluyó que un tribunal inferior desestimó por error la demanda de 2024 de los medios, que sostiene que OpenAI eliminó información de gestión de derechos de autor (CMI), como los títulos de los artículos y los nombres de los autores, en violación de la Digital Millennium Copyright Act."
+        },
+        {
+          "t": "p",
+          "x": "El tribunal concluyó que eliminar la CMI es en sí mismo un daño según la DMCA, lo que da a las editoriales legitimación para demandar. La orden no es un fallo definitivo sobre el fondo; devuelve el caso al Southern District of New York. La editora de Raw Story, Wendy Greenlaw, lo calificó como “una victoria no solo para Raw Story, sino para el periodismo independiente”. OpenAI no respondió de inmediato a una solicitud de comentarios."
+        },
+        {
+          "t": "p",
+          "x": "El juez federal de circuito (U.S. Circuit Judge) Richard Wesley redactó el fallo, al que se sumaron los jueces Dennis Jacobs y Eunice Lee. La jueza federal de distrito (U.S. District Judge) Colleen McMahon había desestimado la demanda en noviembre de 2024."
+        }
+      ]
     }
   }
 }

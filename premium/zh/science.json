@@ -13172,6 +13172,128 @@
           "x": "Shendure团队与一个交互式出版平台合作，让图表可供探索，并链接到底层代码和数据。Shendure说：“我们希望借助STEAM打造一个探索增强子的游乐场。”“不只是供人阅读的东西，而是人们可以用来追寻自己问题的工具。”第一作者Chengxiang Qiu现为达特茅斯学院(Dartmouth College)助理教授。"
         }
       ]
+    },
+    "science/sciam-dwarf-planet-llm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+          "cap": "艺术家构想图：一颗昏暗的矮行星漂浮在太阳系外缘。"
+        },
+        {
+          "t": "p",
+          "x": "使用Anthropic旗下Claude的业余天文学家称，他们在公开的望远镜图像档案中发现了一颗可能的矮行星。软件工程师Joshua Wolk和Luke Farritor与AI研究员Will DePue合作，在Vera C. Rubin Observatory于2025年4月和5月获得的早期数据中发现了这颗候选天体。"
+        },
+        {
+          "t": "p",
+          "x": "团队利用商用AI模型编写代码，在银河面附近一片拥挤区域的数据中搜索缓慢移动的天体，随后将约500亿条可能轨道与早期巡天的存档图像进行比对，确认了这一探测结果。Rubin的Mario Jurić用Rubin的验证系统处理了这些数据，并表示该天体很可能真实存在。"
+        },
+        {
+          "t": "p",
+          "x": "根据亮度判断，它的直径约590公里，轨道距太阳32至79个天文单位。它尚未获得国际天文学联合会的正式认定。Harvard的Matthew Holman表示，Claude很可能使用了他本人开发的开源工具。"
+        }
+      ]
+    },
+    "science/mit-qm-rl-atom-cooling": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
+        },
+        {
+          "t": "p",
+          "x": "MIT的Vladan Vuletić教授课题组与Quantum Machines合作，首次利用直接在量子控制FPGA硬件上运行的深度强化学习（RL）策略，实现了单个中性原子的实时反馈冷却。团队通过sim-to-real迁移学习训练了Soft Actor-Critic神经网络，并将其中的actor网络部署在Quantum Machines OPX+控制器上，实现了7.3 μs的闭环计算延迟，并以388 μs的时间常数冷却了单个铯原子，约相当于两个运动振荡周期。"
+        },
+        {
+          "t": "p",
+          "x": "传统的基于模型的反馈冷却依赖解析状态估计器，而在实验漂移、未建模的多能级原子跃迁以及受散粒噪声限制的测量条件下，这类估计器的性能会下降。控制器将七帧归一化腔透射光子计数的历史数据直接输入驻留在FPGA上的（FPGA-resident）神经网络，就地（in situ）推断运动趋势，并通过声光偏转器调节光镊深度，无需与外部主机PC进行往返通信。"
+        },
+        {
+          "t": "p",
+          "x": "这一演示建立了一套从经典到量子的sim-to-real控制工作流程，可应用于微腔阵列、悬浮纳米颗粒以及多参数中性原子态制备等解析动力学模型不完备的场景。"
+        }
+      ]
+    },
+    "science/northeastern-dodo-beak-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+          "cap": "基因改造或许能让尼柯巴鸠显现出渡渡鸟的特征。图片来源：Renee Zhang/Northeastern University"
+        },
+        {
+          "t": "p",
+          "x": "Colossal正试图通过编辑渡渡鸟现存最近亲缘物种尼柯巴鸠的基因组，让渡渡鸟复活。该公司10月宣布，其AI平台GenoMorph帮助锁定了渡渡鸟粗厚弯钩状喙背后可能的遗传机制。"
+        },
+        {
+          "t": "p",
+          "x": "科学家们在面部发育的六个阶段中，将这种鸽子与其他鸟类进行比较，追踪各类基因何时开启和关闭，用收集到的数据训练AI模型给出预测，并将这些鸟的3D头骨测量数据纳入考量。Colossal科学家Beth Shapiro说：“机器在模式匹配方面比我们强得多。”"
+        },
+        {
+          "t": "p",
+          "x": "目标是培育出一种类似渡渡鸟的鸟，而非精确复制品；目前尚无雏鸟孵化，首只的目标时间是2030年代初。Northeastern的伦理学家Ronald Sandler表示，复活灭绝物种必须同时进行栖息地恢复和监测：“如果这些都做不到，那它不过是个科学项目。”"
+        }
+      ]
+    },
+    "science/quanta-snowfly-antifreeze": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+          "cap": "一项雪蝇基因组研究发现了与南极鱼类和冬眠北极哺乳动物相似的耐冻基因。"
+        },
+        {
+          "t": "p",
+          "x": "雪蝇直到被冻住之前都保持活跃，而且在可以选择时更偏爱零下温度。与Northwestern的Marco Gallio共同领导雪蝇基因组项目的Lund University遗传学家Marcus Stensmyr说：“无论怎么看，它们都应该已经死了。”"
+        },
+        {
+          "t": "p",
+          "x": "团队找到了一组在雪蝇体内高度表达的基因，但在数据库中找不到任何匹配。他们一度困惑不已，直到使用AI软件AlphaFold对这些基因编码的蛋白质结构进行建模，结果显示这些结构与南极鱼类的抗冻蛋白高度相似。"
+        },
+        {
+          "t": "video",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+        },
+        {
+          "t": "p",
+          "x": "基因组中还含有与冬眠哺乳动物产热相关的序列。科学家强调，这些机制仍属假说：经改造表达雪蝇抗冻基因的Drosophila在零下温度中存活得更好，但批评者希望看到直接测量结果。"
+        }
+      ]
+    },
+    "science/nmi-emotion-geometry-mllm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
+          "cap": "Fig. 1：实验与分析流程概览。"
+        },
+        {
+          "t": "p",
+          "x": "人工智能系统能否以类似人类的方式表征抽象概念，是可信AI的核心问题。作者通过对机器行为进行大规模、无标签的分析，揭示了大语言模型（LLMs）和多模态LLM（MLLMs）中涌现的情感几何结构。"
+        },
+        {
+          "t": "p",
+          "x": "他们基于对2,180段可唤起情绪的视频所作的超过1200万次三元组“找不同”（triplet odd-one-out）判断，推导出30维（30-dimensional）嵌入，揭示了一种兼具类别式组织与连续情感维度的几何结构。该结构在34个情绪类别和14个情感维度上与人类评分呈现强烈的选择性相关，调和了情感科学中长期存在的“类别还是维度”之争。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
+          "cap": "Fig. 3：在推导出的嵌入中出现了类似人类的情绪类别和情感维度。"
+        },
+        {
+          "t": "p",
+          "x": "操纵单个情感成分，可以以可预测、可被人类解读的方式引导生成的视频内容。在神经层面，MLLM-derived（源自MLLM的）情感空间能够预测人类在高级社会—情绪脑区（例如颞顶联合区）的fMRI活动，准确度与传统的人类自我报告评分相当甚至更高。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
+          "cap": "Fig. 6：模型推导的情感表征与人类评定的情感表征之间的神经对齐。"
+        },
+        {
+          "t": "p",
+          "x": "研究结果表明，MLLMs会收敛到一种在生物学上合理、与大脑对齐的抽象情绪表征方案，为人工社会智能建立了框架。"
+        }
+      ]
     }
   }
 }

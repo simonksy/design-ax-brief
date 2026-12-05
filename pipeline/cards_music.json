@@ -1,167 +1,239 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "music",
   "cards": [
     {
-      "id": "youtube-ai-payout-policy",
+      "id": "domoai-inkoai-musicvideo",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "YouTube 완전 AI곡\n구독 수익 배분서 제외",
-      "body": "YouTube가 AI 음성을 탐지하고 AI-generated 곡을 정산에서 뺀다.",
-      "mini_headline": "YouTube, AI 전용곡 정산 제외",
+      "headline": "DomoAI의 InkoAI\n대화로 뮤직비디오 제작",
+      "body": "곡을 올리면 스토리보드와 비트에 맞는 장면을 짜고 단계마다 승인을 받는다.",
+      "mini_headline": "InkoAI, 뮤직비디오 제작",
       "tool": "Music",
-      "source": "YouTube Official Blog",
-      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "source": "월간 믹싱 (Monthly Mixing)",
+      "url": "https://mixing.co.kr/en/45049",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "p",
-            "x": "AI가 음악 판도를 바꾸는 가운데 YouTube가 아티스트 보호·보상 방식을 손본 세 가지 업데이트를 내놨다. Universal Music Group의 EVP & Chief Digital Officer인 Michael Nash는 “YouTube가 완전히 AI-generated 곡을 구독 수익 배분에서 제외하는 것은 매우 의미 있는 진전이다. 새 도구는 옵트인한 아티스트가 자기 가창 음성을 속여 흉내 낸 콘텐츠를 찾아 삭제를 요청하도록 돕는다”고 말했다."
+            "t": "img",
+            "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
           },
           {
             "t": "p",
-            "x": "유사성 탐지 범위는 아티스트 목소리까지 넓어졌다. 이미 많은 아티스트가 YouTube의 유사성 탐지 도구로 자기 얼굴이 쓰인 AI-generated 영상을 찾고 있다. 여기에 YouTube는 아티스트와 대리인이 쓸 가창 음성 탐지 도구를 배포하기 시작했다. 참여 아티스트의 목소리를 흉내 낸 AI-generated 콘텐츠를 YouTube에서 자동으로 찾아내며, 일치 항목이 나오면 삭제를 요청할지 그대로 둘지는 아티스트가 정한다."
+            "x": "DomoAI가 AI 크리에이티브 어시스턴트 InkoAI Agent에 뮤직비디오 제작 기능을 더했다."
           },
           {
             "t": "p",
-            "x": "구독 정산도 인간 아티스트 쪽으로 기운다. YouTube는 완전히 AI로 만든 곡을 구독 수익 배분에서 빼는 변경을 배포 중이다. 팬이 낸 돈이 인간 아티스트에게 더 많이 돌아가게 하려는 조치다."
+            "x": "크리에이터는 곡을 올리고 대화창 하나에서 뮤직비디오를 만든다. InkoAI Agent가 콘셉트와 캐릭터, 장면을 구상한 뒤 스토리보드를 짠다."
           },
           {
             "t": "p",
-            "x": "추천도 아티스트를 앞세운다. YouTube와 YouTube Music의 추천은 팬을 사람이 만든 고품질 음악으로 이끌고, AI가 생성한 저품질 곡은 덜 퍼지게 한다. YouTube는 이제 AI가 제작에 상당 부분 관여한 곡에 표시를 붙인다. Daddy Yankee는 “내 목소리는 나의 이야기”라고 말했다."
+            "x": "비주얼 스타일은 애니메이션부터 실사풍까지 폭넓다. 샷 길이와 전환은 곡의 리듬에 맞춘다. 곡을 자르거나 반복하거나 속도를 바꿀 때는 크리에이터가 승인해야 한다."
+          },
+          {
+            "t": "p",
+            "x": "회사는 어느 언어로 부른 곡이든 립싱크가 된다고 밝혔다. 원하면 가사 자막도 넣는다."
+          },
+          {
+            "t": "p",
+            "x": "주도권은 끝까지 크리에이터가 쥔다. 단계마다 무엇이 나올지 먼저 보고 승인해야 다음 작업으로 넘어간다. 샷은 하나씩 다시 만들 수 있고 이전 버전도 남는다."
+          },
+          {
+            "t": "p",
+            "x": "새 Music Video 기능은 InkoAI Agent의 아홉 번째 Skill이다. 11월 출시 때 추가하겠다고 예고했던 기능으로, 지금 바로 쓸 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "YouTube drops fully AI tracks\nfrom subscription payouts",
-          "body": "YouTube is rolling out AI singing-voice detection and excluding fully AI-generated tracks from subscription payouts.",
-          "mini_headline": "YouTube cuts AI-only payouts",
+          "headline": "DomoAI's InkoAI agent now\nmakes music videos via chat",
+          "body": "Upload a song and the agent storyboards it and generates beat-timed shots, pausing for approval at each step.",
+          "mini_headline": "InkoAI makes music videos",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "YouTube is sharing three updates on how it is protecting and rewarding artists as AI changes music. “YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool will also help artists who opt in flag deceptive imitations of their singing voices for removal,” said Michael Nash, EVP & Chief Digital Officer, Universal Music Group."
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
               },
               {
                 "t": "p",
-                "x": "Likeness detection, now for an artist's voice: many artists already use YouTube's likeness detection tool to find AI-generated videos that use their face, and YouTube is starting to roll out a new tool for artists and their representatives that detects singing voices. It automatically scans YouTube for AI-generated content that simulates a participating artist's voice; when it finds a match, the artist chooses whether to request removal or leave it up."
+                "x": "DomoAI has added music video creation to InkoAI Agent, its AI creative assistant."
               },
               {
                 "t": "p",
-                "x": "Subscription payouts favor human artists: YouTube is currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists."
+                "x": "Creators can upload their own song and work on a music video within a single conversation. InkoAI Agent develops the concept, characters, and scenes, then creates a storyboard."
               },
               {
                 "t": "p",
-                "x": "Discovery that puts artists first: recommendations on YouTube and YouTube Music connect fans with high quality music made by humans and reduce the spread of low quality tracks generated by AI, and YouTube now labels songs when AI plays a significant part in making them. “My voice is my story,” said Daddy Yankee."
+                "x": "Visual styles range from anime to a realistic live-action look. Shot lengths and transitions are timed to the song's rhythm. Trimming, looping, or changing the speed of a song requires the creator's approval."
+              },
+              {
+                "t": "p",
+                "x": "According to the company, lip sync is supported for songs sung in any language. Lyric subtitles can also be added if desired."
+              },
+              {
+                "t": "p",
+                "x": "Creators stay in control of the process. At each step, they first review what will be generated, and the next task runs only after their approval. Individual shots can be redone, and previous versions are kept."
+              },
+              {
+                "t": "p",
+                "x": "The new Music Video feature is the ninth Skill in InkoAI Agent. Announced as a planned addition at the November launch, it is available now."
               }
             ]
           }
         },
         "ko": {
-          "headline": "YouTube 완전 AI곡\n구독 수익 배분서 제외",
-          "body": "YouTube가 AI 음성을 탐지하고 AI-generated 곡을 정산에서 뺀다.",
-          "mini_headline": "YouTube, AI 전용곡 정산 제외",
+          "headline": "DomoAI의 InkoAI\n대화로 뮤직비디오 제작",
+          "body": "곡을 올리면 스토리보드와 비트에 맞는 장면을 짜고 단계마다 승인을 받는다.",
+          "mini_headline": "InkoAI, 뮤직비디오 제작",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI가 음악 판도를 바꾸는 가운데 YouTube가 아티스트 보호·보상 방식을 손본 세 가지 업데이트를 내놨다. Universal Music Group의 EVP & Chief Digital Officer인 Michael Nash는 “YouTube가 완전히 AI-generated 곡을 구독 수익 배분에서 제외하는 것은 매우 의미 있는 진전이다. 새 도구는 옵트인한 아티스트가 자기 가창 음성을 속여 흉내 낸 콘텐츠를 찾아 삭제를 요청하도록 돕는다”고 말했다."
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
               },
               {
                 "t": "p",
-                "x": "유사성 탐지 범위는 아티스트 목소리까지 넓어졌다. 이미 많은 아티스트가 YouTube의 유사성 탐지 도구로 자기 얼굴이 쓰인 AI-generated 영상을 찾고 있다. 여기에 YouTube는 아티스트와 대리인이 쓸 가창 음성 탐지 도구를 배포하기 시작했다. 참여 아티스트의 목소리를 흉내 낸 AI-generated 콘텐츠를 YouTube에서 자동으로 찾아내며, 일치 항목이 나오면 삭제를 요청할지 그대로 둘지는 아티스트가 정한다."
+                "x": "DomoAI가 AI 크리에이티브 어시스턴트 InkoAI Agent에 뮤직비디오 제작 기능을 더했다."
               },
               {
                 "t": "p",
-                "x": "구독 정산도 인간 아티스트 쪽으로 기운다. YouTube는 완전히 AI로 만든 곡을 구독 수익 배분에서 빼는 변경을 배포 중이다. 팬이 낸 돈이 인간 아티스트에게 더 많이 돌아가게 하려는 조치다."
+                "x": "크리에이터는 곡을 올리고 대화창 하나에서 뮤직비디오를 만든다. InkoAI Agent가 콘셉트와 캐릭터, 장면을 구상한 뒤 스토리보드를 짠다."
               },
               {
                 "t": "p",
-                "x": "추천도 아티스트를 앞세운다. YouTube와 YouTube Music의 추천은 팬을 사람이 만든 고품질 음악으로 이끌고, AI가 생성한 저품질 곡은 덜 퍼지게 한다. YouTube는 이제 AI가 제작에 상당 부분 관여한 곡에 표시를 붙인다. Daddy Yankee는 “내 목소리는 나의 이야기”라고 말했다."
+                "x": "비주얼 스타일은 애니메이션부터 실사풍까지 폭넓다. 샷 길이와 전환은 곡의 리듬에 맞춘다. 곡을 자르거나 반복하거나 속도를 바꿀 때는 크리에이터가 승인해야 한다."
+              },
+              {
+                "t": "p",
+                "x": "회사는 어느 언어로 부른 곡이든 립싱크가 된다고 밝혔다. 원하면 가사 자막도 넣는다."
+              },
+              {
+                "t": "p",
+                "x": "주도권은 끝까지 크리에이터가 쥔다. 단계마다 무엇이 나올지 먼저 보고 승인해야 다음 작업으로 넘어간다. 샷은 하나씩 다시 만들 수 있고 이전 버전도 남는다."
+              },
+              {
+                "t": "p",
+                "x": "새 Music Video 기능은 InkoAI Agent의 아홉 번째 Skill이다. 11월 출시 때 추가하겠다고 예고했던 기능으로, 지금 바로 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "YouTube、完全AI曲を\nサブスク分配から除外",
-          "body": "YouTubeはAI歌声検出を導入し、AI-generated曲をサブスク分配から外す。",
-          "mini_headline": "YouTube、完全AI曲を分配対象外に",
+          "headline": "DomoAIのInkoAI\n対話でミュージックビデオ",
+          "body": "曲をアップロードすると、絵コンテとビートに合うショットを作り、各段階で承認を待つ。",
+          "mini_headline": "InkoAIでミュージックビデオ制作",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AIが音楽を変えるなか、YouTubeはアーティストを守り、報いるための三つの更新を発表した。Universal Music GroupのEVP & Chief Digital OfficerであるMichael Nashは「YouTubeが完全にAI-generatedな楽曲をサブスクリプションの収益分配から除外するのは、非常に意義ある一歩だ。新ツールは、オプトインしたアーティストが自分の歌声を欺く模倣を見つけ、削除を求める助けにもなる」と述べた。"
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
               },
               {
                 "t": "p",
-                "x": "アーティストの声にも広がる肖像検出：多くのアーティストはすでにYouTubeの肖像検出ツールで、自分の顔を使ったAI-generatedな動画を探している。YouTubeはアーティストとその代理人向けに、歌声を検出する新ツールの提供を始めた。参加アーティストの声を模したAI-generatedなコンテンツをYouTube上で自動的に探し、一致が見つかると、アーティストが削除を求めるか残すかを選ぶ。"
+                "x": "DomoAIは、AIクリエイティブアシスタントのInkoAI Agentにミュージックビデオ制作機能を追加した。"
               },
               {
                 "t": "p",
-                "x": "人間のアーティストを優先するサブスク分配：YouTubeは完全にAIによる楽曲をサブスクリプション収益分配から外す変更を展開中で、ファンが払うお金のより多くが人間のアーティストに届くようにする。"
+                "x": "クリエイターは自分の曲をアップロードし、ひとつの会話の中でミュージックビデオを制作できる。InkoAI Agentがコンセプト、キャラクター、シーンを練り、絵コンテを作成する。"
               },
               {
                 "t": "p",
-                "x": "アーティスト第一の発見：YouTubeとYouTube Musicのレコメンドは、人間が作った高品質な音楽にファンをつなぎ、AIが生成した低品質な楽曲の拡散を抑える。YouTubeは、制作にAIが大きく関わった楽曲にラベルを付けるようにもなった。Daddy Yankeeは「私の声は私の物語だ」と語った。"
+                "x": "映像スタイルはアニメからリアルな実写風まで幅広い。ショットの長さやトランジションは曲のリズムに合わせて決まる。曲のトリミング、ループ、速度変更にはクリエイターの承認が必要だ。"
+              },
+              {
+                "t": "p",
+                "x": "同社によると、どの言語で歌われた曲でもリップシンクに対応する。希望すれば歌詞字幕も追加できる。"
+              },
+              {
+                "t": "p",
+                "x": "制作の主導権はクリエイターにある。各段階で生成内容をまず確認し、承認して初めて次の作業が進む。ショット単位でやり直すことができ、以前のバージョンも残る。"
+              },
+              {
+                "t": "p",
+                "x": "新しいMusic Video機能は、InkoAI Agentの九つ目のSkillだ。11月のローンチ時に追加予定として発表されていたもので、現在利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "YouTube将纯AI歌曲\n移出订阅分成",
-          "body": "YouTube推出AI歌声检测，并把纯AI-generated曲目移出订阅分成。",
-          "mini_headline": "YouTube取消纯AI曲目分成",
+          "headline": "DomoAI旗下InkoAI\n聊天即可制作音乐视频",
+          "body": "上传歌曲后，智能体会绘制分镜、生成卡准节拍的镜头，并在每一步等待确认。",
+          "mini_headline": "InkoAI可制作音乐视频",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "在AI改变音乐之际，YouTube公布了三项保护和回报艺人的更新。Universal Music Group的EVP & Chief Digital Officer Michael Nash表示：“YouTube将完全AI-generated的曲目排除在订阅分成之外，是非常有意义的一步。其新工具还将帮助选择加入的艺人标记欺骗性模仿其歌声的内容并申请删除。”"
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
               },
               {
                 "t": "p",
-                "x": "肖像检测扩展到艺人声音：许多艺人已在使用YouTube的肖像检测工具，查找使用其面孔的AI-generated视频。YouTube正开始为艺人及其代表推出一款检测歌声的新工具。它会在YouTube上自动扫描模仿参与艺人声音的AI-generated内容；一旦发现匹配，由艺人决定申请删除还是保留。"
+                "x": "DomoAI为其AI创意助手InkoAI Agent新增了音乐视频制作功能。"
               },
               {
                 "t": "p",
-                "x": "订阅分成向人类艺人倾斜：YouTube正在推行调整，将完全由AI制作的曲目排除在订阅分成之外，让粉丝支付的更多费用流向人类艺人。"
+                "x": "创作者可以上传自己的歌曲，在同一段对话中完成音乐视频制作。InkoAI Agent会构思概念、角色和场景，再生成分镜脚本。"
               },
               {
                 "t": "p",
-                "x": "以艺人为先的发现机制：YouTube和YouTube Music的推荐会把粉丝引向人类创作的高质量音乐，并减少AI生成的低质量曲目传播；YouTube现在还会为AI在创作中发挥重要作用的歌曲加注标签。Daddy Yankee说：“我的声音就是我的故事。”"
+                "x": "视觉风格从动漫到逼真的实拍质感都有。镜头时长和转场会配合歌曲节奏。对歌曲进行剪裁、循环或变速，都需要创作者批准。"
+              },
+              {
+                "t": "p",
+                "x": "据该公司介绍，无论歌曲用哪种语言演唱都支持口型同步，也可按需添加歌词字幕。"
+              },
+              {
+                "t": "p",
+                "x": "创作者始终掌控整个流程。每一步都会先查看将要生成的内容，获得批准后才执行下一项任务。单个镜头可以重做，之前的版本也会保留。"
+              },
+              {
+                "t": "p",
+                "x": "新的Music Video功能是InkoAI Agent的第九个Skill。它在11月发布时被宣布为计划新增的功能，现已上线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "YouTube excluye las pistas de AI\nde los pagos por suscripción",
-          "body": "YouTube despliega detección de voz cantada por AI y saca las pistas AI-generated de los pagos por suscripción.",
-          "mini_headline": "YouTube recorta pagos a pistas solo AI",
+          "headline": "El agente InkoAI de DomoAI\ncrea videoclips por chat",
+          "body": "Al subir una canción, el agente crea un guion gráfico y planos al ritmo, y pide aprobación en cada paso.",
+          "mini_headline": "InkoAI crea videoclips",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "YouTube comparte tres novedades sobre cómo protege y recompensa a los artistas mientras la AI transforma la música. “YouTube está dando un paso muy significativo al excluir las pistas totalmente AI-generated de los pagos por suscripción. Su nueva herramienta también ayudará a los artistas que se adhieran a señalar imitaciones engañosas de su voz cantada para que se retiren”, dijo Michael Nash, EVP & Chief Digital Officer de Universal Music Group."
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
               },
               {
                 "t": "p",
-                "x": "Detección de semejanza, ahora para la voz del artista: muchos artistas ya usan la herramienta de detección de semejanza de YouTube para encontrar videos AI-generated que usan su rostro, y YouTube empieza a desplegar una nueva herramienta para artistas y sus representantes que detecta voces cantadas. Rastrea automáticamente YouTube en busca de contenido AI-generated que simule la voz de un artista participante; cuando encuentra una coincidencia, el artista decide si solicita la retirada o lo deja publicado."
+                "x": "DomoAI ha añadido la creación de videoclips a InkoAI Agent, su asistente creativo de AI."
               },
               {
                 "t": "p",
-                "x": "Pagos por suscripción que favorecen a los artistas humanos: YouTube está desplegando cambios para excluir de los pagos por suscripción las pistas hechas íntegramente con AI, de modo que una mayor parte de lo que pagan los fans llegue a artistas humanos."
+                "x": "Los creadores pueden subir su propia canción y trabajar en un videoclip dentro de una sola conversación. InkoAI Agent desarrolla el concepto, los personajes y las escenas, y después crea un guion gráfico."
               },
               {
                 "t": "p",
-                "x": "Un descubrimiento que prioriza a los artistas: las recomendaciones de YouTube y YouTube Music conectan a los fans con música de alta calidad hecha por personas y reducen la difusión de pistas de baja calidad generadas por AI, y YouTube ahora etiqueta las canciones en cuya creación la AI tiene un papel significativo. “Mi voz es mi historia”, dijo Daddy Yankee."
+                "x": "Los estilos visuales van del anime a un aspecto realista de imagen real. La duración de los planos y las transiciones se ajustan al ritmo de la canción. Recortar, repetir en bucle o cambiar la velocidad de una canción requiere la aprobación del creador."
+              },
+              {
+                "t": "p",
+                "x": "Según la empresa, la sincronización labial funciona con canciones cantadas en cualquier idioma. También se pueden añadir subtítulos con la letra si se desea."
+              },
+              {
+                "t": "p",
+                "x": "Los creadores mantienen el control del proceso. En cada paso revisan primero lo que se va a generar, y la siguiente tarea solo se ejecuta tras su aprobación. Se pueden rehacer planos individuales y se conservan las versiones anteriores."
+              },
+              {
+                "t": "p",
+                "x": "La nueva función Music Video es la novena Skill de InkoAI Agent. Anunciada como incorporación prevista en el lanzamiento de noviembre, ya está disponible."
               }
             ]
           }
@@ -169,105 +241,153 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "YouTube 완전 AI곡\n구독 수익 배분서 제외",
-          "body": "YouTube가 AI 음성을 탐지하고 AI-generated 곡을 정산에서 뺀다.",
-          "mini_headline": "YouTube, AI 전용곡 정산 제외",
+          "headline": "DomoAI의 InkoAI\n대화로 뮤직비디오 제작",
+          "body": "곡을 올리면 스토리보드와 비트에 맞춘 장면을 만들고 단계마다 승인을 거친다.",
+          "mini_headline": "InkoAI, 뮤직비디오 제작",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI가 음악을 바꾸는 가운데 YouTube가 아티스트를 보호하고 보상하는 방식에 관한 세 가지 업데이트를 공개했다. Universal Music Group의 EVP & Chief Digital Officer인 Michael Nash는 “YouTube가 완전히 AI-generated 곡을 구독 수익 배분에서 제외하는 것은 매우 의미 있는 진전이다. 새 도구는 옵트인한 아티스트가 자기 가창 음성을 속여 흉내 낸 콘텐츠를 찾아 삭제를 요청하도록 돕는다”고 말했다."
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
               },
               {
                 "t": "p",
-                "x": "아티스트 목소리까지 넓힌 유사성 탐지: 이미 많은 아티스트가 YouTube의 유사성 탐지 도구로 자기 얼굴을 쓴 AI-generated 영상을 찾고 있다. YouTube는 아티스트와 대리인을 위해 가창 음성을 탐지하는 새 도구를 배포하기 시작했다. 이 도구는 참여 아티스트의 목소리를 흉내 낸 AI-generated 콘텐츠를 YouTube에서 자동으로 찾아내고, 일치 항목이 나오면 아티스트가 삭제를 요청할지 그대로 둘지 정한다."
+                "x": "DomoAI가 AI 크리에이티브 어시스턴트 InkoAI Agent에 뮤직비디오 제작 기능을 더했다."
               },
               {
                 "t": "p",
-                "x": "인간 아티스트에게 유리한 구독 정산: YouTube는 완전히 AI로 만든 곡을 구독 수익 배분에서 제외하는 변경을 배포하고 있다. 팬이 낸 돈이 더 많이 인간 아티스트에게 돌아가게 하려는 조치다."
+                "x": "크리에이터는 자신의 곡을 올리고 하나의 대화 안에서 뮤직비디오 작업을 할 수 있다. InkoAI Agent가 콘셉트와 캐릭터, 장면을 구상한 뒤 스토리보드를 만든다."
               },
               {
                 "t": "p",
-                "x": "아티스트를 우선하는 추천: YouTube와 YouTube Music의 추천은 팬을 사람이 만든 고품질 음악으로 이끌고 AI가 생성한 저품질 곡의 확산을 줄인다. YouTube는 이제 AI가 제작에 상당 부분 관여한 곡에 표시를 붙인다. Daddy Yankee는 “내 목소리는 나의 이야기”라고 말했다."
+                "x": "비주얼 스타일은 애니메이션부터 사실적인 실사풍까지 폭넓다. 샷 길이와 전환은 곡의 리듬에 맞춘다. 곡을 자르거나 반복하거나 속도를 바꾸려면 크리에이터의 승인이 필요하다."
+              },
+              {
+                "t": "p",
+                "x": "회사에 따르면 어떤 언어로 부른 곡이든 립싱크를 지원한다. 원하면 가사 자막도 넣을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "과정의 주도권은 크리에이터에게 있다. 단계마다 무엇이 생성될지 먼저 확인하고, 승인한 뒤에야 다음 작업이 진행된다. 샷을 하나씩 다시 만들 수 있고 이전 버전도 남는다."
+              },
+              {
+                "t": "p",
+                "x": "새 Music Video 기능은 InkoAI Agent의 아홉 번째 Skill이다. 11월 출시 때 추가 예정으로 발표됐고, 지금 바로 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "YouTube、完全AI曲を\nサブスク分配から除外",
-          "body": "YouTubeはAI歌声検出を導入し、AI-generated曲をサブスク分配から外す。",
-          "mini_headline": "YouTube、完全AI曲を分配対象外に",
+          "headline": "DomoAIのInkoAI\n対話でミュージックビデオ",
+          "body": "曲をアップロードすると、絵コンテとビートに合うショットを作り、各段階で承認を待つ。",
+          "mini_headline": "InkoAIでミュージックビデオ制作",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AIが音楽を変えるなか、YouTubeはアーティストを守り、報いるための三つの更新を発表した。Universal Music GroupのEVP & Chief Digital OfficerであるMichael Nashは「YouTubeが完全にAI-generatedな楽曲をサブスクリプションの収益分配から除外するのは、非常に意義ある一歩だ。新ツールは、オプトインしたアーティストが自分の歌声を欺く模倣を見つけ、削除を求める助けにもなる」と述べた。"
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
               },
               {
                 "t": "p",
-                "x": "アーティストの声にも広がる肖像検出：多くのアーティストはすでにYouTubeの肖像検出ツールで、自分の顔を使ったAI-generatedな動画を探している。YouTubeはアーティストとその代理人向けに、歌声を検出する新ツールの提供を始めた。参加アーティストの声を模したAI-generatedなコンテンツをYouTube上で自動的に探し、一致が見つかると、アーティストが削除を求めるか残すかを選ぶ。"
+                "x": "DomoAIは、AIクリエイティブアシスタントのInkoAI Agentにミュージックビデオ制作機能を追加した。"
               },
               {
                 "t": "p",
-                "x": "人間のアーティストを優先するサブスク分配：YouTubeは完全にAIによる楽曲をサブスクリプション収益分配から外す変更を展開中で、ファンが払うお金のより多くが人間のアーティストに届くようにする。"
+                "x": "クリエイターは自分の曲をアップロードし、ひとつの会話の中でミュージックビデオを制作できる。InkoAI Agentがコンセプト、キャラクター、シーンを練り、絵コンテを作成する。"
               },
               {
                 "t": "p",
-                "x": "アーティスト第一の発見：YouTubeとYouTube Musicのレコメンドは、人間が作った高品質な音楽にファンをつなぎ、AIが生成した低品質な楽曲の拡散を抑える。YouTubeは、制作にAIが大きく関わった楽曲にラベルを付けるようにもなった。Daddy Yankeeは「私の声は私の物語だ」と語った。"
+                "x": "映像スタイルはアニメからリアルな実写風まで幅広い。ショットの長さやトランジションは曲のリズムに合わせて決まる。曲のトリミング、ループ、速度変更にはクリエイターの承認が必要だ。"
+              },
+              {
+                "t": "p",
+                "x": "同社によると、どの言語で歌われた曲でもリップシンクに対応する。希望すれば歌詞字幕も追加できる。"
+              },
+              {
+                "t": "p",
+                "x": "制作の主導権はクリエイターにある。各段階で生成内容をまず確認し、承認して初めて次の作業が進む。ショット単位でやり直すことができ、以前のバージョンも残る。"
+              },
+              {
+                "t": "p",
+                "x": "新しいMusic Video機能は、InkoAI Agentの九つ目のSkillだ。11月のローンチ時に追加予定として発表されていたもので、現在利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "YouTube将纯AI歌曲\n移出订阅分成",
-          "body": "YouTube推出AI歌声检测，并把纯AI-generated曲目移出订阅分成。",
-          "mini_headline": "YouTube取消纯AI曲目分成",
+          "headline": "DomoAI旗下InkoAI\n聊天即可制作音乐视频",
+          "body": "上传歌曲后，智能体会绘制分镜、生成卡准节拍的镜头，并在每一步等待确认。",
+          "mini_headline": "InkoAI可制作音乐视频",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "在AI改变音乐之际，YouTube公布了三项保护和回报艺人的更新。Universal Music Group的EVP & Chief Digital Officer Michael Nash表示：“YouTube将完全AI-generated的曲目排除在订阅分成之外，是非常有意义的一步。其新工具还将帮助选择加入的艺人标记欺骗性模仿其歌声的内容并申请删除。”"
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
               },
               {
                 "t": "p",
-                "x": "肖像检测扩展到艺人声音：许多艺人已在使用YouTube的肖像检测工具，查找使用其面孔的AI-generated视频。YouTube正开始为艺人及其代表推出一款检测歌声的新工具。它会在YouTube上自动扫描模仿参与艺人声音的AI-generated内容；一旦发现匹配，由艺人决定申请删除还是保留。"
+                "x": "DomoAI为其AI创意助手InkoAI Agent新增了音乐视频制作功能。"
               },
               {
                 "t": "p",
-                "x": "订阅分成向人类艺人倾斜：YouTube正在推行调整，将完全由AI制作的曲目排除在订阅分成之外，让粉丝支付的更多费用流向人类艺人。"
+                "x": "创作者可以上传自己的歌曲，在同一段对话中完成音乐视频制作。InkoAI Agent会构思概念、角色和场景，再生成分镜脚本。"
               },
               {
                 "t": "p",
-                "x": "以艺人为先的发现机制：YouTube和YouTube Music的推荐会把粉丝引向人类创作的高质量音乐，并减少AI生成的低质量曲目传播；YouTube现在还会为AI在创作中发挥重要作用的歌曲加注标签。Daddy Yankee说：“我的声音就是我的故事。”"
+                "x": "视觉风格从动漫到逼真的实拍质感都有。镜头时长和转场会配合歌曲节奏。对歌曲进行剪裁、循环或变速，都需要创作者批准。"
+              },
+              {
+                "t": "p",
+                "x": "据该公司介绍，无论歌曲用哪种语言演唱都支持口型同步，也可按需添加歌词字幕。"
+              },
+              {
+                "t": "p",
+                "x": "创作者始终掌控整个流程。每一步都会先查看将要生成的内容，获得批准后才执行下一项任务。单个镜头可以重做，之前的版本也会保留。"
+              },
+              {
+                "t": "p",
+                "x": "新的Music Video功能是InkoAI Agent的第九个Skill。它在11月发布时被宣布为计划新增的功能，现已上线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "YouTube excluye las pistas de AI\nde los pagos por suscripción",
-          "body": "YouTube despliega detección de voz cantada por AI y saca las pistas AI-generated de los pagos por suscripción.",
-          "mini_headline": "YouTube recorta pagos a pistas solo AI",
+          "headline": "El agente InkoAI de DomoAI\ncrea videoclips por chat",
+          "body": "Al subir una canción, el agente crea un guion gráfico y planos al ritmo, y pide aprobación en cada paso.",
+          "mini_headline": "InkoAI crea videoclips",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "YouTube comparte tres novedades sobre cómo protege y recompensa a los artistas mientras la AI transforma la música. “YouTube está dando un paso muy significativo al excluir las pistas totalmente AI-generated de los pagos por suscripción. Su nueva herramienta también ayudará a los artistas que se adhieran a señalar imitaciones engañosas de su voz cantada para que se retiren”, dijo Michael Nash, EVP & Chief Digital Officer de Universal Music Group."
+                "t": "img",
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
               },
               {
                 "t": "p",
-                "x": "Detección de semejanza, ahora para la voz del artista: muchos artistas ya usan la herramienta de detección de semejanza de YouTube para encontrar videos AI-generated que usan su rostro, y YouTube empieza a desplegar una nueva herramienta para artistas y sus representantes que detecta voces cantadas. Rastrea automáticamente YouTube en busca de contenido AI-generated que simule la voz de un artista participante; cuando encuentra una coincidencia, el artista decide si solicita la retirada o lo deja publicado."
+                "x": "DomoAI ha añadido la creación de videoclips a InkoAI Agent, su asistente creativo de AI."
               },
               {
                 "t": "p",
-                "x": "Pagos por suscripción que favorecen a los artistas humanos: YouTube está desplegando cambios para excluir de los pagos por suscripción las pistas hechas íntegramente con AI, de modo que una mayor parte de lo que pagan los fans llegue a artistas humanos."
+                "x": "Los creadores pueden subir su propia canción y trabajar en un videoclip dentro de una sola conversación. InkoAI Agent desarrolla el concepto, los personajes y las escenas, y después crea un guion gráfico."
               },
               {
                 "t": "p",
-                "x": "Un descubrimiento que prioriza a los artistas: las recomendaciones de YouTube y YouTube Music conectan a los fans con música de alta calidad hecha por personas y reducen la difusión de pistas de baja calidad generadas por AI, y YouTube ahora etiqueta las canciones en cuya creación la AI tiene un papel significativo. “Mi voz es mi historia”, dijo Daddy Yankee."
+                "x": "Los estilos visuales van del anime a un aspecto realista de imagen real. La duración de los planos y las transiciones se ajustan al ritmo de la canción. Recortar, repetir en bucle o cambiar la velocidad de una canción requiere la aprobación del creador."
+              },
+              {
+                "t": "p",
+                "x": "Según la empresa, la sincronización labial funciona con canciones cantadas en cualquier idioma. También se pueden añadir subtítulos con la letra si se desea."
+              },
+              {
+                "t": "p",
+                "x": "Los creadores mantienen el control del proceso. En cada paso revisan primero lo que se va a generar, y la siguiente tarea solo se ejecuta tras su aprobación. Se pueden rehacer planos individuales y se conservan las versiones anteriores."
+              },
+              {
+                "t": "p",
+                "x": "La nueva función Music Video es la novena Skill de InkoAI Agent. Anunciada como incorporación prevista en el lanzamiento de noviembre, ya está disponible."
               }
             ]
           }
@@ -275,15 +395,15 @@
       }
     },
     {
-      "id": "distrokid-umg-dismiss-motion",
+      "id": "bosher-personality-rights-petition",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "DistroKid UMG의\nAI 슬롭 소송 기각 신청",
-      "body": "DistroKid는 UMG AI-slop 소송이 경쟁 견제용이라며 기각을 청했다.",
-      "mini_headline": "DistroKid, UMG 소송 기각 신청",
+      "headline": "AI 복제 막을 인격권\nUK 정부에 도입 청원",
+      "body": "Hayleigh Bosher의 청원은 배우 5,000명의 권리 요구 뒤에 나왔다.",
+      "mini_headline": "UK 인격권 도입 청원",
       "tool": "Music",
-      "source": "Music Business Worldwide",
-      "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+      "source": "CMU",
+      "url": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -291,149 +411,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+            "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
           },
           {
             "t": "p",
-            "x": "DistroKid가 Universal Music Group이 낸 소송을 기각해 달라고 US 연방법원에 요청했다. 금요일(December 4) Delaware 연방법원에 낸 신청서에서 UMG가 경쟁사를 해치려고 소송을 쓴다고 비판했다. UMG 자체 유통 사업도 같은 비판을 피할 수 없고, New York 법원이 비슷한 저작권 사건에서 이미 DistroKid의 손을 들어줬다는 점도 짚었다."
+            "x": "이번 주 초 배우 5000명이 공개서한에 서명했다. AI 시대에도 자기 목소리와 외모를 통제하도록 법적 보호를 새로 마련하라는 요구다. 뒤이어 IP 전문가 Hayleigh Bosher가 청원을 시작했다. AI가 생성한(AI-generated) 디지털 복제물에서 목소리와 외모를 지키는 인격권을 UK 정부가 도입하라는 내용이다."
           },
           {
             "t": "p",
-            "x": "DistroKid는 독립 아티스트 사백만 명 이상의 곡을 맡아 전체 신곡의 약 30–40%를 유통한다고 밝혔다. “DistroKid의 뛰어난 가치 제안을 꺾고 소속 아티스트의 로열티를 빼앗으려고 UMG가 이 소송을 냈다.”"
+            "x": "Bosher는 CMU에 “무단 딥페이크는 창작 산업 종사자의 생계를 점점 더 위협하고 있다”며 새 인격권은 “모두가 자신의 디지털 자아를 소유한다는 뜻”이 될 것이라고 했다."
           },
           {
             "t": "p",
-            "x": "UMG는 September 15 소송을 내면서 이 유통사가 “AI-generated ‘slop’으로 플랫폼을 뒤덮는다”고 비판했고, 침해 저작물 한 건당 최대 USD $150,000를 청구했다. DistroKid는 소장이 12개월 동안 약 8,000곡을 낸 계정 보유자 세 명을 지목했지만 AI 생성 혐의는 그중 두 명에게만 걸었고, 어느 쪽도 UMG 음원을 침해했다고 주장하지 않았다고 반박한다. 자동화된 배포 시스템은 ‘volitional(의도적)’ 침해 행위가 아니고, UMG 계열사인 CD Baby, FUGA, Soundrop도 비슷한 플랫폼을 운영한다는 주장도 폈다."
+            "x": "정부는 디지털 복제물을 두고 의견을 수렴하겠다고 이미 약속했다. 하지만 청원은 “더 많은 조치가 필요하다고 본다”며 정부가 “동의 없는 딥페이크와 디지털 복제물, 인간 디지털 트윈으로부터 사람들을 보호하도록 UK 법에 인격권을 도입할 것”을 촉구한다."
+          },
+          {
+            "t": "p",
+            "x": "배우라고 해서 자신이 나오는 녹음물의 저작권을 꼭 갖는 건 아니다. UK에는 아직 인격권도 없다. Judi Dench, Cate Blanchett, Kate Winslet 등이 서명한 Equity의 공개서한은 시급한 조치를 요구한다."
+          },
+          {
+            "t": "p",
+            "x": "청원은 의회(Parliament) 웹사이트에 올라 있다. 여섯 달 안에 서명이 10,000명에 이르면 정부가 답해야 한다. 100,000명을 넘기면 토론 안건으로 검토된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "DistroKid moves to dismiss\nUMG's AI slop lawsuit",
-          "body": "DistroKid moved to dismiss UMG's AI-slop lawsuit, arguing Universal filed it to hobble a competing distributor.",
-          "mini_headline": "DistroKid seeks UMG suit dismissal",
+          "headline": "UK petition seeks personality\nrights against AI replicas",
+          "body": "Hayleigh Bosher's petition follows 5,000 performers asking for legal control over their voice and likeness.",
+          "mini_headline": "UK petition for personality rights",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
               },
               {
                 "t": "p",
-                "x": "DistroKid has asked a US federal court to throw out the lawsuit filed against it by Universal Music Group, filing its motion to dismiss in Delaware federal court on Friday (December 4). Its brief accuses UMG of using the lawsuit to hurt a competitor, argues UMG's own distribution businesses are open to the same criticisms, and notes a New York court already sided with it in a similar copyright case."
+                "x": "Earlier this week 5000 performers signed an open letter calling for new legal protections to help people control their voice and likeness in the context of AI. Now IP expert Hayleigh Bosher has set up a petition calling on the UK government to introduce a personality right to protect voice and likeness against AI-generated digital replicas."
               },
               {
                 "t": "p",
-                "x": "DistroKid says it distributes about 30–40% of all new music, for more than four million independent artists. “To hobble DistroKid's superior value proposition and take royalties away from its artists, UMG filed this lawsuit.”"
+                "x": "Bosher tells CMU that “unauthorised deepfakes are a growing threat to the livelihood of the creative industry workforce”, and that a new personality right “would mean that everyone owns their digital selves”."
               },
               {
                 "t": "p",
-                "x": "UMG sued on September 15, accusing the distributor of “flooding platforms with AI-generated ‘slop’” and seeking up to USD $150,000 per infringed work. DistroKid counters that the complaint identifies three account holders who released roughly 8,000 tracks in 12 months, alleges AI generation by only two, and does not allege either infringed UMG's recordings. It also argues its automated delivery systems are not ‘volitional’ acts of infringement, and that UMG affiliates CD Baby, FUGA and Soundrop run similar platforms."
+                "x": "The government has already committed to a consultation on digital replicas, but the petition says “we think more needs to be done” and calls on the government “to implement personality rights into UK law to protect people against non-consensual deepfakes, digital replicas and human digital twins”."
+              },
+              {
+                "t": "p",
+                "x": "Performers don’t necessarily own the copyright in recordings in which they appear, and personality rights don’t currently exist in the UK. Equity’s open letter, signed by the likes of Judi Dench, Cate Blanchett and Kate Winslet, calls for urgent action."
+              },
+              {
+                "t": "p",
+                "x": "The petition is on Parliament’s website: at 10,000 signatures over the next six months the government must respond; above 100,000 it will be considered for debate."
               }
             ]
           }
         },
         "ko": {
-          "headline": "DistroKid UMG의\nAI 슬롭 소송 기각 신청",
-          "body": "DistroKid는 UMG AI-slop 소송이 경쟁 견제용이라며 기각을 청했다.",
-          "mini_headline": "DistroKid, UMG 소송 기각 신청",
+          "headline": "AI 복제 막을 인격권\nUK 정부에 도입 청원",
+          "body": "Hayleigh Bosher의 청원은 배우 5,000명의 권리 요구 뒤에 나왔다.",
+          "mini_headline": "UK 인격권 도입 청원",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
               },
               {
                 "t": "p",
-                "x": "DistroKid가 Universal Music Group이 낸 소송을 기각해 달라고 US 연방법원에 요청했다. 금요일(December 4) Delaware 연방법원에 낸 신청서에서 UMG가 경쟁사를 해치려고 소송을 쓴다고 비판했다. UMG 자체 유통 사업도 같은 비판을 피할 수 없고, New York 법원이 비슷한 저작권 사건에서 이미 DistroKid의 손을 들어줬다는 점도 짚었다."
+                "x": "이번 주 초 배우 5000명이 공개서한에 서명했다. AI 시대에도 자기 목소리와 외모를 통제하도록 법적 보호를 새로 마련하라는 요구다. 뒤이어 IP 전문가 Hayleigh Bosher가 청원을 시작했다. AI가 생성한(AI-generated) 디지털 복제물에서 목소리와 외모를 지키는 인격권을 UK 정부가 도입하라는 내용이다."
               },
               {
                 "t": "p",
-                "x": "DistroKid는 독립 아티스트 사백만 명 이상의 곡을 맡아 전체 신곡의 약 30–40%를 유통한다고 밝혔다. “DistroKid의 뛰어난 가치 제안을 꺾고 소속 아티스트의 로열티를 빼앗으려고 UMG가 이 소송을 냈다.”"
+                "x": "Bosher는 CMU에 “무단 딥페이크는 창작 산업 종사자의 생계를 점점 더 위협하고 있다”며 새 인격권은 “모두가 자신의 디지털 자아를 소유한다는 뜻”이 될 것이라고 했다."
               },
               {
                 "t": "p",
-                "x": "UMG는 September 15 소송을 내면서 이 유통사가 “AI-generated ‘slop’으로 플랫폼을 뒤덮는다”고 비판했고, 침해 저작물 한 건당 최대 USD $150,000를 청구했다. DistroKid는 소장이 12개월 동안 약 8,000곡을 낸 계정 보유자 세 명을 지목했지만 AI 생성 혐의는 그중 두 명에게만 걸었고, 어느 쪽도 UMG 음원을 침해했다고 주장하지 않았다고 반박한다. 자동화된 배포 시스템은 ‘volitional(의도적)’ 침해 행위가 아니고, UMG 계열사인 CD Baby, FUGA, Soundrop도 비슷한 플랫폼을 운영한다는 주장도 폈다."
+                "x": "정부는 디지털 복제물을 두고 의견을 수렴하겠다고 이미 약속했다. 하지만 청원은 “더 많은 조치가 필요하다고 본다”며 정부가 “동의 없는 딥페이크와 디지털 복제물, 인간 디지털 트윈으로부터 사람들을 보호하도록 UK 법에 인격권을 도입할 것”을 촉구한다."
+              },
+              {
+                "t": "p",
+                "x": "배우라고 해서 자신이 나오는 녹음물의 저작권을 꼭 갖는 건 아니다. UK에는 아직 인격권도 없다. Judi Dench, Cate Blanchett, Kate Winslet 등이 서명한 Equity의 공개서한은 시급한 조치를 요구한다."
+              },
+              {
+                "t": "p",
+                "x": "청원은 의회(Parliament) 웹사이트에 올라 있다. 여섯 달 안에 서명이 10,000명에 이르면 정부가 답해야 한다. 100,000명을 넘기면 토론 안건으로 검토된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DistroKid、UMGの\nAIスロップ訴訟で却下申立て",
-          "body": "DistroKidはUMGのAI-slop訴訟を競合つぶしと主張し、却下を申し立てた。",
-          "mini_headline": "DistroKid、UMG訴訟の却下を申立て",
+          "headline": "AI複製に対抗する\n人格権をUKで請願",
+          "body": "Hayleigh Bosherの請願は、俳優5,000人の声と容姿の権利要求に続く。",
+          "mini_headline": "UKで人格権を求める請願",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
               },
               {
                 "t": "p",
-                "x": "DistroKidは、Universal Music Groupに起こされた訴訟を退けるようUS連邦裁判所に求め、金曜日（December 4）にDelaware連邦裁判所へ却下申立てを提出した。申立書は、UMGが競合を傷つけるために訴訟を利用していると非難し、UMG自身の流通事業も同じ批判を免れないと主張したうえで、New Yorkの裁判所が類似の著作権訴訟ですでにDistroKid側に立つ判断を示したと指摘している。"
+                "x": "今週初め、5000人の俳優が、AIの文脈で声と容姿を自らコントロールできるよう新たな法的保護を求める公開書簡に署名した。さらにIP専門家のHayleigh Bosherが、AI-generatedのデジタルレプリカから声と容姿を守る人格権の導入をUK政府に求める請願を立ち上げた。"
               },
               {
                 "t": "p",
-                "x": "DistroKidは、四百万を超えるインディペンデントアーティストのために、全新曲の約30–40%を配信していると述べる。「DistroKidの優れた価値提案をくじき、所属アーティストからロイヤルティを奪うために、UMGはこの訴訟を起こした」"
+                "x": "BosherはCMUに対し、「無許可のディープフェイクはクリエイティブ産業で働く人々の生計を脅かす、増大しつつある脅威だ」と述べ、新たな人格権は「誰もが自分のデジタルな自己を所有することを意味する」と語った。"
               },
               {
                 "t": "p",
-                "x": "UMGはSeptember 15に提訴し、同社が「AI-generatedな『slop』でプラットフォームをあふれさせている」と非難して、侵害作品ごとに最大USD $150,000を求めた。DistroKidは、訴状が12か月で約8,000曲を出した三人のアカウント保有者を挙げながら、AI生成を主張したのは二人だけで、いずれもUMGの録音を侵害したとは主張していないと反論する。さらに、自動配信システムは『volitional（意図的）』な侵害行為ではなく、UMG傘下のCD Baby、FUGA、Soundropも同様のプラットフォームを運営していると主張している。"
+                "x": "政府はすでにデジタルレプリカに関する意見公募を約束しているが、請願は「さらなる対応が必要だと考える」とし、「同意のないディープフェイク、デジタルレプリカ、人間のデジタルツインから人々を守るため、UK法に人格権を導入する」よう政府に求めている。"
+              },
+              {
+                "t": "p",
+                "x": "俳優は自分が出演する録音の著作権を必ずしも持っておらず、UKには現在人格権が存在しない。Judi Dench、Cate Blanchett、Kate Winsletらが署名したEquityの公開書簡は、緊急の対応を求めている。"
+              },
+              {
+                "t": "p",
+                "x": "請願は議会（Parliament）のウェブサイトに掲載されている。今後六か月で署名が10,000筆に達すれば政府は回答しなければならず、100,000筆を超えれば討論の対象として検討される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DistroKid请求驳回\nUMG的AI垃圾曲诉讼",
-          "body": "DistroKid请求驳回UMG的AI-slop诉讼，称Universal意在打压对手。",
-          "mini_headline": "DistroKid请求驳回UMG诉讼",
+          "headline": "UK请愿设立人格权\n抵御AI数字复制",
+          "body": "Hayleigh Bosher的请愿紧随5,000名表演者要求依法掌控声音与肖像之后。",
+          "mini_headline": "UK人格权请愿",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
               },
               {
                 "t": "p",
-                "x": "DistroKid已请求US联邦法院驳回Universal Music Group对其提起的诉讼，并于周五（December 4）向Delaware联邦法院提交驳回动议。其书状指责UMG利用诉讼打击竞争对手，认为UMG自身的发行业务同样难逃类似批评，并指出New York一家法院此前已在一宗类似版权案中站在DistroKid一边。"
+                "x": "本周早些时候，5000名表演者签署公开信，呼吁出台新的法律保护，让人们在AI背景下掌控自己的声音和肖像。如今，IP专家Hayleigh Bosher发起请愿，呼吁UK政府引入人格权，保护声音和肖像免受AI生成（AI-generated）的数字复制品侵害。"
               },
               {
                 "t": "p",
-                "x": "DistroKid称，其为四百多万独立艺人发行了全部新音乐的约30–40%。“为了打压DistroKid更优的价值主张、夺走其艺人的版税，UMG提起了这起诉讼。”"
+                "x": "Bosher对CMU表示，“未经授权的深度伪造正日益威胁创意产业从业者的生计”，而新的人格权“将意味着每个人都拥有自己的数字自我”。"
               },
               {
                 "t": "p",
-                "x": "UMG于September 15起诉，指控这家发行商“用AI-generated的‘slop’淹没各平台”，并就每件侵权作品索赔最高USD $150,000。DistroKid反驳称，起诉书点名的三名账户持有人在12个月内发行了约8,000首曲目，其中仅指控两人使用AI生成，且未指控任何一人侵犯UMG的录音。它还主张，其自动化分发系统并非‘volitional’（有意）的侵权行为，而UMG旗下的CD Baby、FUGA和Soundrop也在运营类似平台。"
+                "x": "政府已承诺就数字复制品开展咨询，但请愿书表示“我们认为还需要做更多”，并呼吁政府“将人格权纳入UK法律，保护人们免受未经同意的深度伪造、数字复制品和人类数字孪生的侵害”。"
+              },
+              {
+                "t": "p",
+                "x": "表演者并不一定拥有其参与录音的版权，而UK目前也不存在人格权。由Judi Dench、Cate Blanchett和Kate Winslet等人签署的Equity公开信呼吁紧急采取行动。"
+              },
+              {
+                "t": "p",
+                "x": "该请愿发布在议会（Parliament）网站上：未来六个月内若获得10,000个签名，政府必须作出回应；超过100,000个签名则将被考虑进行辩论。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DistroKid pide desestimar la\ndemanda de UMG por AI slop",
-          "body": "DistroKid pidió desestimar la demanda de UMG por AI-slop: dice que Universal busca frenar a un rival.",
-          "mini_headline": "DistroKid pide desestimar la demanda de UMG",
+          "headline": "Petición en UK pide derechos\nde personalidad ante la AI",
+          "body": "La petición de Hayleigh Bosher llega tras la de 5,000 intérpretes que exigen control legal sobre su voz e imagen.",
+          "mini_headline": "Petición en UK por derechos de personalidad",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
               },
               {
                 "t": "p",
-                "x": "DistroKid pidió a un tribunal federal de Estados Unidos (US) que desestime la demanda presentada en su contra por Universal Music Group, con una moción de desestimación registrada el viernes (4 de diciembre) ante el tribunal federal de Delaware. Su escrito acusa a UMG de usar la demanda para perjudicar a un competidor, sostiene que los propios negocios de distribución de UMG están expuestos a las mismas críticas y recuerda que un tribunal de New York ya le dio la razón en un caso similar de derechos de autor."
+                "x": "A principios de esta semana, 5000 intérpretes firmaron una carta abierta que pide nuevas protecciones legales para ayudar a las personas a controlar su voz e imagen en el contexto de la AI. Ahora, la experta en propiedad intelectual (IP) Hayleigh Bosher ha lanzado una petición que insta al gobierno de UK a introducir un derecho de personalidad que proteja la voz y la imagen frente a réplicas digitales generadas por AI (AI-generated)."
               },
               {
                 "t": "p",
-                "x": "DistroKid afirma que distribuye cerca del 30–40% de toda la música nueva, para más de cuatro millones de artistas independientes. “Para frenar la propuesta de valor superior de DistroKid y quitar regalías a sus artistas, UMG presentó esta demanda”."
+                "x": "Bosher dice a CMU que “los deepfakes no autorizados son una amenaza creciente para el sustento de los trabajadores de la industria creativa”, y que un nuevo derecho de personalidad “significaría que todos son dueños de su yo digital”."
               },
               {
                 "t": "p",
-                "x": "UMG demandó el 15 de septiembre, acusó a la distribuidora de “inundar las plataformas con ‘slop’ AI-generated” y reclama hasta USD $150,000 por obra infringida. DistroKid replica que la demanda identifica a tres titulares de cuentas que publicaron unas 8,000 pistas en 12 meses, atribuye generación con AI solo a dos y no alega que ninguno infringiera grabaciones de UMG. También sostiene que sus sistemas automatizados de entrega no son actos ‘volitional’ (voluntarios) de infracción, y que las filiales de UMG CD Baby, FUGA y Soundrop operan plataformas similares."
+                "x": "El gobierno ya se ha comprometido a realizar una consulta sobre réplicas digitales, pero la petición afirma que “creemos que hay que hacer más” e insta al gobierno “a incorporar los derechos de personalidad a la legislación de UK para proteger a las personas frente a deepfakes no consentidos, réplicas digitales y gemelos digitales humanos”."
+              },
+              {
+                "t": "p",
+                "x": "Los intérpretes no son necesariamente titulares de los derechos de autor de las grabaciones en las que aparecen, y los derechos de personalidad no existen actualmente en UK. La carta abierta de Equity, firmada por figuras como Judi Dench, Cate Blanchett y Kate Winslet, pide medidas urgentes."
+              },
+              {
+                "t": "p",
+                "x": "La petición está en el sitio web del Parlamento (Parliament): con 10,000 firmas en los próximos seis meses, el gobierno debe responder; por encima de 100,000, se considerará para debate."
               }
             ]
           }
@@ -441,105 +609,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "DistroKid UMG의\nAI 슬롭 소송 기각 신청",
-          "body": "DistroKid는 UMG AI-slop 소송이 경쟁 견제용이라며 기각을 청했다.",
-          "mini_headline": "DistroKid, UMG 소송 기각 신청",
+          "headline": "AI 복제 막을 인격권\nUK 정부에 도입 청원",
+          "body": "Hayleigh Bosher 청원은 배우 5,000명의 권리 요구에 이어졌다.",
+          "mini_headline": "UK 인격권 도입 청원",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
               },
               {
                 "t": "p",
-                "x": "DistroKid가 US 연방법원에 Universal Music Group이 제기한 소송을 기각해 달라고 요청했다. 금요일(December 4) Delaware 연방법원에 기각 신청서를 냈다. 신청서는 UMG가 경쟁사를 해치려고 소송을 이용한다고 비판하고, UMG 자체 유통 사업도 같은 비판에서 자유롭지 않다고 주장하며, New York 법원이 이미 비슷한 저작권 사건에서 DistroKid의 손을 들어줬다고 짚었다."
+                "x": "이번 주 초 배우 5000명이 AI 시대에 자신의 목소리와 외모를 통제할 수 있도록 새로운 법적 보호를 요구하는 공개서한에 서명했다. 이어 IP 전문가 Hayleigh Bosher가 AI가 생성한(AI-generated) 디지털 복제물로부터 목소리와 외모를 보호하는 인격권을 도입하라고 UK 정부에 촉구하는 청원을 시작했다."
               },
               {
                 "t": "p",
-                "x": "DistroKid는 사백만 명이 넘는 독립 아티스트를 위해 전체 신곡의 약 30–40%를 유통한다고 밝혔다. “DistroKid의 뛰어난 가치 제안을 꺾고 소속 아티스트의 로열티를 빼앗으려고 UMG가 이 소송을 냈다.”"
+                "x": "Bosher는 CMU에 “무단 딥페이크는 창작 산업 종사자의 생계를 점점 더 위협하고 있다”며, 새로운 인격권은 “모두가 자신의 디지털 자아를 소유한다는 뜻”이 될 것이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "UMG는 September 15에 소송을 내며 이 유통사가 “AI-generated ‘slop’으로 플랫폼을 뒤덮는다”고 비판했고, 침해 저작물마다 최대 USD $150,000를 청구했다. DistroKid는 소장이 12개월 동안 약 8,000곡을 낸 계정 보유자 세 명을 지목했지만 AI 생성 혐의는 그중 두 명에게만 제기했고, 어느 쪽도 UMG 음원을 침해했다고 주장하지 않았다고 반박한다. 또 자동화된 배포 시스템은 ‘volitional(의도적)’ 침해 행위가 아니며, UMG 계열사인 CD Baby, FUGA, Soundrop도 비슷한 플랫폼을 운영한다고 주장한다."
+                "x": "정부는 이미 디지털 복제물에 관한 의견 수렴을 약속했다. 그러나 청원은 “더 많은 조치가 필요하다고 본다”며, 정부가 “동의 없는 딥페이크와 디지털 복제물, 인간 디지털 트윈으로부터 사람들을 보호하도록 UK 법에 인격권을 도입할 것”을 촉구한다."
+              },
+              {
+                "t": "p",
+                "x": "배우가 자신이 등장하는 녹음물의 저작권을 반드시 갖는 것은 아니며, UK에는 현재 인격권이 없다. Judi Dench, Cate Blanchett, Kate Winslet 등이 서명한 Equity의 공개서한은 시급한 조치를 요구한다."
+              },
+              {
+                "t": "p",
+                "x": "청원은 의회(Parliament) 웹사이트에 올라 있다. 앞으로 여섯 달 안에 서명이 10,000명에 이르면 정부가 답해야 하고, 100,000명을 넘으면 토론 안건으로 검토된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "DistroKid、UMGの\nAIスロップ訴訟で却下申立て",
-          "body": "DistroKidはUMGのAI-slop訴訟を競合つぶしと主張し、却下を申し立てた。",
-          "mini_headline": "DistroKid、UMG訴訟の却下を申立て",
+          "headline": "AI複製に対抗する\n人格権をUKで請願",
+          "body": "Hayleigh Bosherの請願は、俳優5,000人の声と容姿の権利要求に続く。",
+          "mini_headline": "UKで人格権を求める請願",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
               },
               {
                 "t": "p",
-                "x": "DistroKidは、Universal Music Groupに起こされた訴訟を退けるようUS連邦裁判所に求め、金曜日（December 4）にDelaware連邦裁判所へ却下申立てを提出した。申立書は、UMGが競合を傷つけるために訴訟を利用していると非難し、UMG自身の流通事業も同じ批判を免れないと主張したうえで、New Yorkの裁判所が類似の著作権訴訟ですでにDistroKid側に立つ判断を示したと指摘している。"
+                "x": "今週初め、5000人の俳優が、AIの文脈で声と容姿を自らコントロールできるよう新たな法的保護を求める公開書簡に署名した。さらにIP専門家のHayleigh Bosherが、AI-generatedのデジタルレプリカから声と容姿を守る人格権の導入をUK政府に求める請願を立ち上げた。"
               },
               {
                 "t": "p",
-                "x": "DistroKidは、四百万を超えるインディペンデントアーティストのために、全新曲の約30–40%を配信していると述べる。「DistroKidの優れた価値提案をくじき、所属アーティストからロイヤルティを奪うために、UMGはこの訴訟を起こした」"
+                "x": "BosherはCMUに対し、「無許可のディープフェイクはクリエイティブ産業で働く人々の生計を脅かす、増大しつつある脅威だ」と述べ、新たな人格権は「誰もが自分のデジタルな自己を所有することを意味する」と語った。"
               },
               {
                 "t": "p",
-                "x": "UMGはSeptember 15に提訴し、同社が「AI-generatedな『slop』でプラットフォームをあふれさせている」と非難して、侵害作品ごとに最大USD $150,000を求めた。DistroKidは、訴状が12か月で約8,000曲を出した三人のアカウント保有者を挙げながら、AI生成を主張したのは二人だけで、いずれもUMGの録音を侵害したとは主張していないと反論する。さらに、自動配信システムは『volitional（意図的）』な侵害行為ではなく、UMG傘下のCD Baby、FUGA、Soundropも同様のプラットフォームを運営していると主張している。"
+                "x": "政府はすでにデジタルレプリカに関する意見公募を約束しているが、請願は「さらなる対応が必要だと考える」とし、「同意のないディープフェイク、デジタルレプリカ、人間のデジタルツインから人々を守るため、UK法に人格権を導入する」よう政府に求めている。"
+              },
+              {
+                "t": "p",
+                "x": "俳優は自分が出演する録音の著作権を必ずしも持っておらず、UKには現在人格権が存在しない。Judi Dench、Cate Blanchett、Kate Winsletらが署名したEquityの公開書簡は、緊急の対応を求めている。"
+              },
+              {
+                "t": "p",
+                "x": "請願は議会（Parliament）のウェブサイトに掲載されている。今後六か月で署名が10,000筆に達すれば政府は回答しなければならず、100,000筆を超えれば討論の対象として検討される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DistroKid请求驳回\nUMG的AI垃圾曲诉讼",
-          "body": "DistroKid请求驳回UMG的AI-slop诉讼，称Universal意在打压对手。",
-          "mini_headline": "DistroKid请求驳回UMG诉讼",
+          "headline": "UK请愿设立人格权\n抵御AI数字复制",
+          "body": "Hayleigh Bosher的请愿紧随5,000名表演者要求依法掌控声音与肖像之后。",
+          "mini_headline": "UK人格权请愿",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
               },
               {
                 "t": "p",
-                "x": "DistroKid已请求US联邦法院驳回Universal Music Group对其提起的诉讼，并于周五（December 4）向Delaware联邦法院提交驳回动议。其书状指责UMG利用诉讼打击竞争对手，认为UMG自身的发行业务同样难逃类似批评，并指出New York一家法院此前已在一宗类似版权案中站在DistroKid一边。"
+                "x": "本周早些时候，5000名表演者签署公开信，呼吁出台新的法律保护，让人们在AI背景下掌控自己的声音和肖像。如今，IP专家Hayleigh Bosher发起请愿，呼吁UK政府引入人格权，保护声音和肖像免受AI生成（AI-generated）的数字复制品侵害。"
               },
               {
                 "t": "p",
-                "x": "DistroKid称，其为四百多万独立艺人发行了全部新音乐的约30–40%。“为了打压DistroKid更优的价值主张、夺走其艺人的版税，UMG提起了这起诉讼。”"
+                "x": "Bosher对CMU表示，“未经授权的深度伪造正日益威胁创意产业从业者的生计”，而新的人格权“将意味着每个人都拥有自己的数字自我”。"
               },
               {
                 "t": "p",
-                "x": "UMG于September 15起诉，指控这家发行商“用AI-generated的‘slop’淹没各平台”，并就每件侵权作品索赔最高USD $150,000。DistroKid反驳称，起诉书点名的三名账户持有人在12个月内发行了约8,000首曲目，其中仅指控两人使用AI生成，且未指控任何一人侵犯UMG的录音。它还主张，其自动化分发系统并非‘volitional’（有意）的侵权行为，而UMG旗下的CD Baby、FUGA和Soundrop也在运营类似平台。"
+                "x": "政府已承诺就数字复制品开展咨询，但请愿书表示“我们认为还需要做更多”，并呼吁政府“将人格权纳入UK法律，保护人们免受未经同意的深度伪造、数字复制品和人类数字孪生的侵害”。"
+              },
+              {
+                "t": "p",
+                "x": "表演者并不一定拥有其参与录音的版权，而UK目前也不存在人格权。由Judi Dench、Cate Blanchett和Kate Winslet等人签署的Equity公开信呼吁紧急采取行动。"
+              },
+              {
+                "t": "p",
+                "x": "该请愿发布在议会（Parliament）网站上：未来六个月内若获得10,000个签名，政府必须作出回应；超过100,000个签名则将被考虑进行辩论。"
               }
             ]
           }
         },
         "es": {
-          "headline": "DistroKid pide desestimar la\ndemanda de UMG por AI slop",
-          "body": "DistroKid pidió desestimar la demanda de UMG por AI-slop: dice que Universal busca frenar a un rival.",
-          "mini_headline": "DistroKid pide desestimar la demanda de UMG",
+          "headline": "Petición en UK pide derechos\nde personalidad ante la AI",
+          "body": "La petición de Hayleigh Bosher llega tras la de 5,000 intérpretes que exigen control legal sobre su voz e imagen.",
+          "mini_headline": "Petición en UK por derechos de personalidad",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg"
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
               },
               {
                 "t": "p",
-                "x": "DistroKid pidió a un tribunal federal de Estados Unidos (US) que desestime la demanda presentada en su contra por Universal Music Group, con una moción de desestimación registrada el viernes (4 de diciembre) ante el tribunal federal de Delaware. Su escrito acusa a UMG de usar la demanda para perjudicar a un competidor, sostiene que los propios negocios de distribución de UMG están expuestos a las mismas críticas y recuerda que un tribunal de New York ya le dio la razón en un caso similar de derechos de autor."
+                "x": "A principios de esta semana, 5000 intérpretes firmaron una carta abierta que pide nuevas protecciones legales para ayudar a las personas a controlar su voz e imagen en el contexto de la AI. Ahora, la experta en propiedad intelectual (IP) Hayleigh Bosher ha lanzado una petición que insta al gobierno de UK a introducir un derecho de personalidad que proteja la voz y la imagen frente a réplicas digitales generadas por AI (AI-generated)."
               },
               {
                 "t": "p",
-                "x": "DistroKid afirma que distribuye cerca del 30–40% de toda la música nueva, para más de cuatro millones de artistas independientes. “Para frenar la propuesta de valor superior de DistroKid y quitar regalías a sus artistas, UMG presentó esta demanda”."
+                "x": "Bosher dice a CMU que “los deepfakes no autorizados son una amenaza creciente para el sustento de los trabajadores de la industria creativa”, y que un nuevo derecho de personalidad “significaría que todos son dueños de su yo digital”."
               },
               {
                 "t": "p",
-                "x": "UMG demandó el 15 de septiembre, acusó a la distribuidora de “inundar las plataformas con ‘slop’ AI-generated” y reclama hasta USD $150,000 por obra infringida. DistroKid replica que la demanda identifica a tres titulares de cuentas que publicaron unas 8,000 pistas en 12 meses, atribuye generación con AI solo a dos y no alega que ninguno infringiera grabaciones de UMG. También sostiene que sus sistemas automatizados de entrega no son actos ‘volitional’ (voluntarios) de infracción, y que las filiales de UMG CD Baby, FUGA y Soundrop operan plataformas similares."
+                "x": "El gobierno ya se ha comprometido a realizar una consulta sobre réplicas digitales, pero la petición afirma que “creemos que hay que hacer más” e insta al gobierno “a incorporar los derechos de personalidad a la legislación de UK para proteger a las personas frente a deepfakes no consentidos, réplicas digitales y gemelos digitales humanos”."
+              },
+              {
+                "t": "p",
+                "x": "Los intérpretes no son necesariamente titulares de los derechos de autor de las grabaciones en las que aparecen, y los derechos de personalidad no existen actualmente en UK. La carta abierta de Equity, firmada por figuras como Judi Dench, Cate Blanchett y Kate Winslet, pide medidas urgentes."
+              },
+              {
+                "t": "p",
+                "x": "La petición está en el sitio web del Parlamento (Parliament): con 10,000 firmas en los próximos seis meses, el gobierno debe responder; por encima de 100,000, se considerará para debate."
               }
             ]
           }
@@ -547,337 +747,15 @@
       }
     },
     {
-      "id": "yna-ai-copyright-forum",
-      "source_lang": "ko",
+      "id": "overloud-thu-ios-nam",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 활용곡 1위 시대\n저작권법 개정 논의",
-      "body": "국회에서 AI 활용 저작물의 저작권 인정 기준을 논의하는 토론회가 열렸다.",
-      "mini_headline": "AI곡 저작권법 개정 논의",
+      "headline": "Overloud THU\niOS판 NAM 지원",
+      "body": "실제 앰프·페달의 NAM 캡처를 THU에 넣고 Amp Tweaks로 다듬는다.",
+      "mini_headline": "THU iOS, NAM 지원",
       "tool": "Music",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204147800005",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-            "cap": "'AI 활용 저작물의 저작권 인정 기준과 입법 과제' 토론회 [한국음악저작권협회 제공. 재판매 및 DB 금지]"
-          },
-          {
-            "t": "p",
-            "x": "인공지능(AI)을 활용한 노래가 각종 음악 차트에서 1위를 하는 시대, 이에 걸맞은 저작권법 개정을 논의하는 자리가 마련됐다. 한국음악저작권협회(음저협)는 4일 오후 서울 국회의원회관에서 무소속 최혁진 의원 주최로 'AI 활용 저작물의 저작권 인정 기준과 입법 과제' 토론회가 열렸다고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "음저협 등 국내 6개 음악 권리자단체로 구성된 'K-음악 권리자단체 상생위원회'가 행사를 주관했다. 이번 토론회는 음악산업계와 창작자·전문가를 중심으로 이어 온 AI 활용 음악의 저작권 관련 논의를 구체적인 입법 과제로 발전시키고자 마련됐다. 최혁진 의원은 AI 활용 저작물의 저작권 인정 기준을 명확히 하는 저작권법 개정안, 이른바 '머무르법'의 입법을 추진하고 있다."
-          },
-          {
-            "t": "p",
-            "x": "이시하 음저협 회장은 'AI 활용 음악의 저작권 인정 기준에 대한 고찰'을 주제로 한 발제에서 기존 음악 제작 방식과 AI를 활용한 방식을 비교해 인간의 창작적 기여를 어디까지 인정할 수 있는지 짚어보고, 음악산업 현장에 적용할 수 있는 저작권 인정 기준을 제안했다. 이와 함께 인간이 주도적으로 창작한 AI 활용 음악의 저작권 신탁 허용, 저작권료 징수·분배 방식, AI 탐지 기술과 전문가 심사를 결합한 이중 검증 체계, 허위 등록에 대한 제재 등 음저협이 검토 중인 방안에 관해서도 소개했다."
-          },
-          {
-            "t": "p",
-            "x": "최혁진 의원은 \"AI 산업이 지속해서 성장하려면 기술 혁신을 촉진하는 동시에 기술 발전에 따른 권리 보호 체계도 함께 정비돼야 한다\"며 \"토론회에서 제시된 의견을 저작권법 개정안에 충실히 반영하겠다\"고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "AI 활용곡 1위 시대\n저작권법 개정 논의",
-          "body": "국회에서 AI 활용 저작물의 저작권 인정 기준을 논의하는 토론회가 열렸다.",
-          "mini_headline": "AI곡 저작권법 개정 논의",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-                "cap": "'AI 활용 저작물의 저작권 인정 기준과 입법 과제' 토론회 [한국음악저작권협회 제공. 재판매 및 DB 금지]"
-              },
-              {
-                "t": "p",
-                "x": "인공지능(AI)을 활용한 노래가 각종 음악 차트에서 1위를 하는 시대, 이에 걸맞은 저작권법 개정을 논의하는 자리가 마련됐다. 한국음악저작권협회(음저협)는 4일 오후 서울 국회의원회관에서 무소속 최혁진 의원 주최로 'AI 활용 저작물의 저작권 인정 기준과 입법 과제' 토론회가 열렸다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "음저협 등 국내 6개 음악 권리자단체로 구성된 'K-음악 권리자단체 상생위원회'가 행사를 주관했다. 이번 토론회는 음악산업계와 창작자·전문가를 중심으로 이어 온 AI 활용 음악의 저작권 관련 논의를 구체적인 입법 과제로 발전시키고자 마련됐다. 최혁진 의원은 AI 활용 저작물의 저작권 인정 기준을 명확히 하는 저작권법 개정안, 이른바 '머무르법'의 입법을 추진하고 있다."
-              },
-              {
-                "t": "p",
-                "x": "이시하 음저협 회장은 'AI 활용 음악의 저작권 인정 기준에 대한 고찰'을 주제로 한 발제에서 기존 음악 제작 방식과 AI를 활용한 방식을 비교해 인간의 창작적 기여를 어디까지 인정할 수 있는지 짚어보고, 음악산업 현장에 적용할 수 있는 저작권 인정 기준을 제안했다. 이와 함께 인간이 주도적으로 창작한 AI 활용 음악의 저작권 신탁 허용, 저작권료 징수·분배 방식, AI 탐지 기술과 전문가 심사를 결합한 이중 검증 체계, 허위 등록에 대한 제재 등 음저협이 검토 중인 방안에 관해서도 소개했다."
-              },
-              {
-                "t": "p",
-                "x": "최혁진 의원은 \"AI 산업이 지속해서 성장하려면 기술 혁신을 촉진하는 동시에 기술 발전에 따른 권리 보호 체계도 함께 정비돼야 한다\"며 \"토론회에서 제시된 의견을 저작권법 개정안에 충실히 반영하겠다\"고 말했다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "AI songs hit No. 1 on charts\nCopyright law revision debated",
-          "body": "A forum at the National Assembly discussed standards for recognizing copyright in works made with AI.",
-          "mini_headline": "Copyright reform debated for AI songs",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-                "cap": "Forum on 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' [Provided by the Korea Music Copyright Association. No resale or DB use]"
-              },
-              {
-                "t": "p",
-                "x": "In an era when songs made with artificial intelligence (AI) reach No. 1 on music charts, a forum was held to discuss revising copyright law accordingly. The Korea Music Copyright Association (KOMCA) said the forum 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' was held on the afternoon of the 4th at the National Assembly Members' Office Building in Seoul, hosted by independent lawmaker Choi Hyuk-jin."
-              },
-              {
-                "t": "p",
-                "x": "The 'K-Music Rights Holders Coexistence Committee', made up of 6 domestic music rights holder groups including KOMCA, organized the event. The forum was set up to turn the ongoing discussion on copyright for AI-assisted music, led by the music industry, creators and experts, into concrete legislative tasks. Choi is pushing to legislate an amendment to the Copyright Act, the so-called 'Meomureu Act', which would clarify the standards for recognizing copyright in AI-assisted works."
-              },
-              {
-                "t": "p",
-                "x": "In a presentation titled 'A Study on Copyright Recognition Standards for AI-Assisted Music', KOMCA chairman Lee Si-ha compared conventional music production with AI-assisted methods, examined how far human creative contribution can be recognized, and proposed copyright recognition standards that can be applied in the music industry. Lee also introduced measures KOMCA is reviewing, including allowing copyright trust management for AI-assisted music created primarily by humans, methods for collecting and distributing royalties, a dual verification system combining AI detection technology and expert review, and sanctions on false registrations."
-              },
-              {
-                "t": "p",
-                "x": "“For the AI industry to keep growing, we must promote technological innovation while also overhauling the rights protection system in step with technological progress,” Choi said. “I will faithfully reflect the opinions presented at the forum in the Copyright Act amendment.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI活用曲が1位の時代\n著作権法改正を議論",
-          "body": "国会でAI活用著作物の著作権認定基準を議論する討論会が開かれた。",
-          "mini_headline": "AI曲の著作権法改正を議論",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-                "cap": "「AI活用著作物の著作権認定基準と立法課題」討論会［韓国音楽著作権協会提供。転売およびDB禁止］"
-              },
-              {
-                "t": "p",
-                "x": "人工知能（AI）を活用した歌が各種音楽チャートで1位を獲得する時代に合わせ、著作権法の改正を議論する場が設けられた。韓国音楽著作権協会（音著協）は、4日午後、ソウルの国会議員会館で無所属のチェ・ヒョクジン議員の主催により「AI活用著作物の著作権認定基準と立法課題」討論会が開かれたと明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "音著協など国内6つの音楽権利者団体で構成する「K-音楽権利者団体共生委員会」が主管した。今回の討論会は、音楽業界と創作者・専門家を中心に続いてきたAI活用音楽の著作権をめぐる議論を、具体的な立法課題へ発展させるために設けられた。チェ・ヒョクジン議員は、AI活用著作物の著作権認定基準を明確にする著作権法改正案、いわゆる「モムルル法」の立法を進めている。"
-              },
-              {
-                "t": "p",
-                "x": "イ・シハ音著協会長は「AI活用音楽の著作権認定基準に関する考察」と題した発表で、従来の音楽制作方式とAIを活用した方式を比較し、人間の創作的寄与をどこまで認められるかを検討したうえで、音楽産業の現場に適用できる著作権認定基準を提案した。あわせて、人間が主導して創作したAI活用音楽の著作権信託の許容、著作権料の徴収・分配方式、AI検出技術と専門家審査を組み合わせた二重検証体制、虚偽登録への制裁など、音著協が検討中の方策も紹介した。"
-              },
-              {
-                "t": "p",
-                "x": "チェ・ヒョクジン議員は「AI産業が成長し続けるには、技術革新を促すと同時に、技術の発展に応じた権利保護体制も整えなければならない」と述べ、「討論会で示された意見を著作権法改正案に忠実に反映させる」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI歌曲夺得第1名的时代\n研讨修改著作权法",
-          "body": "韩国国会举办研讨会，讨论利用AI创作作品的著作权认定标准。",
-          "mini_headline": "AI歌曲著作权法修订讨论",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-                "cap": "“AI创作作品的著作权认定标准与立法课题”研讨会［韩国音乐著作权协会提供，禁止转售及DB收录］"
-              },
-              {
-                "t": "p",
-                "x": "在利用人工智能（AI）创作的歌曲登上各大音乐榜第1名的时代，一场讨论相应修改著作权法的研讨会召开。韩国音乐著作权协会（音著协）表示，4日下午，由无党派议员Choi Hyuk-jin主办的“AI创作作品的著作权认定标准与立法课题”研讨会在首尔国会议员会馆举行。"
-              },
-              {
-                "t": "p",
-                "x": "由音著协等国内6个音乐权利人团体组成的“K-音乐权利人团体共生委员会”主办了此次活动。本次研讨会旨在把音乐产业界与创作者、专家围绕AI创作音乐著作权持续展开的讨论，推进为具体的立法课题。Choi Hyuk-jin议员正推动立法，制定明确AI创作作品著作权认定标准的著作权法修正案，即所谓“Meomureu法”。"
-              },
-              {
-                "t": "p",
-                "x": "音著协会长Lee Si-ha以“关于AI创作音乐著作权认定标准的考察”为题发言，比较了传统音乐制作方式与利用AI的方式，探讨人类的创作贡献可以认定到何种程度，并提出可应用于音乐产业现场的著作权认定标准。Lee Si-ha还介绍了音著协正在研究的方案，包括允许由人类主导创作的AI音乐进行著作权信托、著作权费的征收与分配方式、结合AI检测技术与专家审查的双重验证体系，以及对虚假登记的制裁等。"
-              },
-              {
-                "t": "p",
-                "x": "Choi Hyuk-jin议员表示：“AI产业要持续发展，就必须在促进技术创新的同时，完善与技术发展相适应的权利保护体系。”并表示：“将把研讨会上提出的意见充分反映到著作权法修正案中。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Canciones con AI llegan al n.º 1\nSe debate reformar el copyright",
-          "body": "Un foro en la Asamblea Nacional debatió los criterios para reconocer derechos de autor en obras creadas con AI.",
-          "mini_headline": "Debate sobre derechos de autor de canciones con AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-                "cap": "Foro 'Criterios de reconocimiento de derechos de autor para obras creadas con AI y tareas legislativas' [Cedida por la Asociación de Derechos de Autor de Música de Corea. Prohibida su reventa y uso en DB]"
-              },
-              {
-                "t": "p",
-                "x": "En una época en la que canciones creadas con inteligencia artificial (AI) alcanzan el n.º 1 en diversas listas musicales, se celebró un encuentro para debatir una reforma de la ley de derechos de autor acorde con esa realidad. La Asociación de Derechos de Autor de Música de Corea (KOMCA) informó de que el día 4 por la tarde se celebró en el edificio de oficinas de la Asamblea Nacional, en Seúl, el foro 'Criterios de reconocimiento de derechos de autor para obras creadas con AI y tareas legislativas', organizado por el diputado independiente Choi Hyuk-jin."
-              },
-              {
-                "t": "p",
-                "x": "El 'Comité de Cooperación de Titulares de Derechos de K-Music', formado por 6 organizaciones nacionales de titulares de derechos musicales, entre ellas KOMCA, coordinó el evento. El foro buscó convertir en tareas legislativas concretas el debate sobre los derechos de autor de la música creada con AI que vienen manteniendo la industria musical, los creadores y los expertos. Choi impulsa una reforma de la ley de derechos de autor, la llamada 'ley Meomureu', que aclara los criterios para reconocer derechos de autor en obras creadas con AI."
-              },
-              {
-                "t": "p",
-                "x": "Lee Si-ha, presidente de KOMCA, en una ponencia titulada 'Reflexiones sobre los criterios de reconocimiento de derechos de autor de la música creada con AI', comparó los métodos tradicionales de producción musical con los que usan AI, analizó hasta dónde puede reconocerse la contribución creativa humana y propuso criterios aplicables en la industria musical. También presentó medidas que KOMCA estudia, como permitir la gestión fiduciaria de derechos de la música creada con AI bajo la dirección creativa de personas, los métodos de recaudación y reparto de regalías, un sistema de doble verificación que combina tecnología de detección de AI y revisión de expertos, y sanciones contra los registros falsos."
-              },
-              {
-                "t": "p",
-                "x": "“Para que la industria de la AI siga creciendo, hay que impulsar la innovación tecnológica y, al mismo tiempo, adecuar el sistema de protección de derechos al avance de la tecnología”, dijo Choi, quien añadió: “Reflejaré fielmente en la reforma de la ley de derechos de autor las opiniones planteadas en el foro”."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "AI songs hit No. 1 on charts\nCopyright law revision debated",
-          "body": "A forum at the National Assembly discussed standards for recognizing copyright in works made with AI.",
-          "mini_headline": "Copyright reform debated for AI songs",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-                "cap": "Forum on 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' [Provided by the Korea Music Copyright Association. No resale or DB use]"
-              },
-              {
-                "t": "p",
-                "x": "In an era when songs made with artificial intelligence (AI) reach No. 1 on music charts, a forum was held to discuss revising copyright law accordingly. The Korea Music Copyright Association (KOMCA) said the forum 'Copyright Recognition Standards and Legislative Tasks for AI-Assisted Works' was held on the afternoon of the 4th at the National Assembly Members' Office Building in Seoul, hosted by independent lawmaker Choi Hyuk-jin."
-              },
-              {
-                "t": "p",
-                "x": "The 'K-Music Rights Holders Coexistence Committee', made up of 6 domestic music rights holder groups including KOMCA, organized the event. The forum was set up to turn the ongoing discussion on copyright for AI-assisted music, led by the music industry, creators and experts, into concrete legislative tasks. Choi is pushing to legislate an amendment to the Copyright Act, the so-called 'Meomureu Act', which would clarify the standards for recognizing copyright in AI-assisted works."
-              },
-              {
-                "t": "p",
-                "x": "In a presentation titled 'A Study on Copyright Recognition Standards for AI-Assisted Music', KOMCA chairman Lee Si-ha compared conventional music production with AI-assisted methods, examined how far human creative contribution can be recognized, and proposed copyright recognition standards that can be applied in the music industry. Lee also introduced measures KOMCA is reviewing, including allowing copyright trust management for AI-assisted music created primarily by humans, methods for collecting and distributing royalties, a dual verification system combining AI detection technology and expert review, and sanctions on false registrations."
-              },
-              {
-                "t": "p",
-                "x": "“For the AI industry to keep growing, we must promote technological innovation while also overhauling the rights protection system in step with technological progress,” Choi said. “I will faithfully reflect the opinions presented at the forum in the Copyright Act amendment.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI活用曲が1位の時代\n著作権法改正を議論",
-          "body": "国会でAI活用著作物の著作権認定基準を議論する討論会が開かれた。",
-          "mini_headline": "AI曲の著作権法改正を議論",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-                "cap": "「AI活用著作物の著作権認定基準と立法課題」討論会［韓国音楽著作権協会提供。転売およびDB禁止］"
-              },
-              {
-                "t": "p",
-                "x": "人工知能（AI）を活用した歌が各種音楽チャートで1位を獲得する時代に合わせ、著作権法の改正を議論する場が設けられた。韓国音楽著作権協会（音著協）は、4日午後、ソウルの国会議員会館で無所属のチェ・ヒョクジン議員の主催により「AI活用著作物の著作権認定基準と立法課題」討論会が開かれたと明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "音著協など国内6つの音楽権利者団体で構成する「K-音楽権利者団体共生委員会」が主管した。今回の討論会は、音楽業界と創作者・専門家を中心に続いてきたAI活用音楽の著作権をめぐる議論を、具体的な立法課題へ発展させるために設けられた。チェ・ヒョクジン議員は、AI活用著作物の著作権認定基準を明確にする著作権法改正案、いわゆる「モムルル法」の立法を進めている。"
-              },
-              {
-                "t": "p",
-                "x": "イ・シハ音著協会長は「AI活用音楽の著作権認定基準に関する考察」と題した発表で、従来の音楽制作方式とAIを活用した方式を比較し、人間の創作的寄与をどこまで認められるかを検討したうえで、音楽産業の現場に適用できる著作権認定基準を提案した。あわせて、人間が主導して創作したAI活用音楽の著作権信託の許容、著作権料の徴収・分配方式、AI検出技術と専門家審査を組み合わせた二重検証体制、虚偽登録への制裁など、音著協が検討中の方策も紹介した。"
-              },
-              {
-                "t": "p",
-                "x": "チェ・ヒョクジン議員は「AI産業が成長し続けるには、技術革新を促すと同時に、技術の発展に応じた権利保護体制も整えなければならない」と述べ、「討論会で示された意見を著作権法改正案に忠実に反映させる」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI歌曲夺得第1名的时代\n研讨修改著作权法",
-          "body": "韩国国会举办研讨会，讨论利用AI创作作品的著作权认定标准。",
-          "mini_headline": "AI歌曲著作权法修订讨论",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-                "cap": "“AI创作作品的著作权认定标准与立法课题”研讨会［韩国音乐著作权协会提供，禁止转售及DB收录］"
-              },
-              {
-                "t": "p",
-                "x": "在利用人工智能（AI）创作的歌曲登上各大音乐榜第1名的时代，一场讨论相应修改著作权法的研讨会召开。韩国音乐著作权协会（音著协）表示，4日下午，由无党派议员Choi Hyuk-jin主办的“AI创作作品的著作权认定标准与立法课题”研讨会在首尔国会议员会馆举行。"
-              },
-              {
-                "t": "p",
-                "x": "由音著协等国内6个音乐权利人团体组成的“K-音乐权利人团体共生委员会”主办了此次活动。本次研讨会旨在把音乐产业界与创作者、专家围绕AI创作音乐著作权持续展开的讨论，推进为具体的立法课题。Choi Hyuk-jin议员正推动立法，制定明确AI创作作品著作权认定标准的著作权法修正案，即所谓“Meomureu法”。"
-              },
-              {
-                "t": "p",
-                "x": "音著协会长Lee Si-ha以“关于AI创作音乐著作权认定标准的考察”为题发言，比较了传统音乐制作方式与利用AI的方式，探讨人类的创作贡献可以认定到何种程度，并提出可应用于音乐产业现场的著作权认定标准。Lee Si-ha还介绍了音著协正在研究的方案，包括允许由人类主导创作的AI音乐进行著作权信托、著作权费的征收与分配方式、结合AI检测技术与专家审查的双重验证体系，以及对虚假登记的制裁等。"
-              },
-              {
-                "t": "p",
-                "x": "Choi Hyuk-jin议员表示：“AI产业要持续发展，就必须在促进技术创新的同时，完善与技术发展相适应的权利保护体系。”并表示：“将把研讨会上提出的意见充分反映到著作权法修正案中。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Canciones con AI llegan al n.º 1\nSe debate reformar el copyright",
-          "body": "Un foro en la Asamblea Nacional debatió los criterios para reconocer derechos de autor en obras creadas con AI.",
-          "mini_headline": "Debate sobre derechos de autor de canciones con AI",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-                "cap": "Foro 'Criterios de reconocimiento de derechos de autor para obras creadas con AI y tareas legislativas' [Cedida por la Asociación de Derechos de Autor de Música de Corea. Prohibida su reventa y uso en DB]"
-              },
-              {
-                "t": "p",
-                "x": "En una época en la que canciones creadas con inteligencia artificial (AI) alcanzan el n.º 1 en diversas listas musicales, se celebró un encuentro para debatir una reforma de la ley de derechos de autor acorde con esa realidad. La Asociación de Derechos de Autor de Música de Corea (KOMCA) informó de que el día 4 por la tarde se celebró en el edificio de oficinas de la Asamblea Nacional, en Seúl, el foro 'Criterios de reconocimiento de derechos de autor para obras creadas con AI y tareas legislativas', organizado por el diputado independiente Choi Hyuk-jin."
-              },
-              {
-                "t": "p",
-                "x": "El 'Comité de Cooperación de Titulares de Derechos de K-Music', formado por 6 organizaciones nacionales de titulares de derechos musicales, entre ellas KOMCA, coordinó el evento. El foro buscó convertir en tareas legislativas concretas el debate sobre los derechos de autor de la música creada con AI que vienen manteniendo la industria musical, los creadores y los expertos. Choi impulsa una reforma de la ley de derechos de autor, la llamada 'ley Meomureu', que aclara los criterios para reconocer derechos de autor en obras creadas con AI."
-              },
-              {
-                "t": "p",
-                "x": "Lee Si-ha, presidente de KOMCA, en una ponencia titulada 'Reflexiones sobre los criterios de reconocimiento de derechos de autor de la música creada con AI', comparó los métodos tradicionales de producción musical con los que usan AI, analizó hasta dónde puede reconocerse la contribución creativa humana y propuso criterios aplicables en la industria musical. También presentó medidas que KOMCA estudia, como permitir la gestión fiduciaria de derechos de la música creada con AI bajo la dirección creativa de personas, los métodos de recaudación y reparto de regalías, un sistema de doble verificación que combina tecnología de detección de AI y revisión de expertos, y sanciones contra los registros falsos."
-              },
-              {
-                "t": "p",
-                "x": "“Para que la industria de la AI siga creciendo, hay que impulsar la innovación tecnológica y, al mismo tiempo, adecuar el sistema de protección de derechos al avance de la tecnología”, dijo Choi, quien añadió: “Reflejaré fielmente en la reforma de la ley de derechos de autor las opiniones planteadas en el foro”."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "waves-rogue-modules",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "Waves, 뉴럴 모델링\n아날로그 모듈 6종 출시",
-      "body": "Waves가 뉴럴 네트워크로 빈티지 아날로그 질감을 재현한 모듈 6종을 내놨다.",
-      "mini_headline": "Waves 뉴럴 아날로그 모듈",
-      "tool": "Music",
-      "source": "월간 믹싱",
-      "url": "https://mixing.co.kr/44912",
+      "source": "월간 믹싱 (Monthly Mixing)",
+      "url": "https://mixing.co.kr/en/45055",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -885,345 +763,375 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-            "cap": "사진=Waves"
+            "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
           },
           {
             "t": "p",
-            "x": "Waves에서 빈티지 아날로그 장비의 질감을 재현한 이펙트 모듈 컬렉션 'Rogue Modules'를 출시했다. 이 플러그인은 빈티지 장비 특유의 사운드와 불완전함을 신경망 모델링 기술로 재현한다. 질감, 따뜻함, 드리프트, 포화감 같은 요소가 재현됐다. 미묘한 색채부터 강한 왜곡까지 폭넓은 용도로 사용할 수 있다."
+            "x": "Overloud가 iOS용 기타 앰프 시뮬레이터 THU에 NAM Player를 추가했다."
           },
           {
             "t": "p",
-            "x": "Rogue Modules는 6개 모듈로 구성된다. 'Brutewall'은 1970년대 아날로그 콘솔 모듈에서 영감을 받은 프리앰프, EQ, 리미터 조합이다. 'Overdrive'는 Rough, Gentle, Nasty, Fat '65 네 가지 드라이브 캐릭터와 Low, High 게인 모드를 제공한다. 'SampTone'은 빈티지 샘플러의 아날로그-디지털 변환기에서 영감을 받은 여섯 가지 모델로 구성된다."
-          },
-          {
-            "t": "video",
-            "yt": "7FPJzwUMwBI"
+            "x": "NAM(Neural Amp Modeler)은 머신러닝으로 실제 앰프와 페달의 소리를 재현하는 기술이다. NAM Player를 쓰면 NAM 프로필을 THU 사운드 체인에 불러온다. 데스크톱 버전에는 11월 v2.2 업데이트로 먼저 들어갔다."
           },
           {
             "t": "p",
-            "x": "'BBD'는 4096단 버킷 브리게이드 회로를 기반으로 한 아날로그 스타일 딜레이다. 'Dimension'은 80년대 FX 사운드에서 영감을 받은 스테레오 코러스 및 폭 처리기다. 'Pre-Focus'는 희귀 하드웨어에서 영감을 받은 여섯 가지 프리앰프 모델을 담았다. 'Rogue Rack'은 모듈을 조합해 사용자 정의 이펙트 체인을 만들 수 있는 독립형 호스트 플러그인이다."
+            "x": "NAM Player는 프로필만 불러오고 끝나지 않는다. Amp Tweaks, AIR(Amp In Room), Fluid Processing 같은 Overloud 고유 기술로 소리까지 다듬는다."
           },
           {
             "t": "p",
-            "x": "번들 출시 기념 가격은 99.98달러이며 정가는 249달러다. 개별 모듈은 할인가 29.99~34.99달러에 구매할 수 있고 정가는 59~79달러다. Windows 10 이상과 macOS 14 이상을 지원하며 VST3, AU, AAX 포맷으로 사용할 수 있다."
+            "x": "iOS Premium Bundle 보유자는 무료로 업데이트한다. App Store에서 앱을 업데이트하고 'PURCHASE HISTORY'와 'RESTORE ALL PURCHASES'를 차례로 누르면 된다."
+          },
+          {
+            "t": "p",
+            "x": "THU Premium Pack에는 NAM Player가 들어 있다. 기타 앰프 90종과 베이스 앰프 4종, 기타 캐비닛 50종과 베이스 캐비닛 2종, 마이크 모델 18종도 담겼다. 캐비닛마다 마이크는 최대 네 개까지 쓴다. 프리셋은 1,000개가 넘는다."
+          },
+          {
+            "t": "p",
+            "x": "THU Premium Pack은 지금 $139.99에서 내린 $79.99에 팔린다. 데스크톱 THU Premium 사용자는 $39.99에 라이선스를 확장할 수 있다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "Waves, 뉴럴 모델링\n아날로그 모듈 6종 출시",
-          "body": "Waves가 뉴럴 네트워크로 빈티지 아날로그 질감을 재현한 모듈 6종을 내놨다.",
-          "mini_headline": "Waves 뉴럴 아날로그 모듈",
+        "en": {
+          "headline": "Overloud THU for iOS adds\nNeural Amp Modeler support",
+          "body": "Guitarists can now load NAM captures of real amps and pedals into THU's chain and reshape them with Amp Tweaks.",
+          "mini_headline": "THU iOS gets NAM support",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-                "cap": "사진=Waves"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
               },
               {
                 "t": "p",
-                "x": "Waves에서 빈티지 아날로그 장비의 질감을 재현한 이펙트 모듈 컬렉션 'Rogue Modules'를 출시했다. 이 플러그인은 빈티지 장비 특유의 사운드와 불완전함을 신경망 모델링 기술로 재현한다. 질감, 따뜻함, 드리프트, 포화감 같은 요소가 재현됐다. 미묘한 색채부터 강한 왜곡까지 폭넓은 용도로 사용할 수 있다."
+                "x": "Overloud has added the NAM Player to THU, its guitar amp simulator for iOS."
               },
               {
                 "t": "p",
-                "x": "Rogue Modules는 6개 모듈로 구성된다. 'Brutewall'은 1970년대 아날로그 콘솔 모듈에서 영감을 받은 프리앰프, EQ, 리미터 조합이다. 'Overdrive'는 Rough, Gentle, Nasty, Fat '65 네 가지 드라이브 캐릭터와 Low, High 게인 모드를 제공한다. 'SampTone'은 빈티지 샘플러의 아날로그-디지털 변환기에서 영감을 받은 여섯 가지 모델로 구성된다."
-              },
-              {
-                "t": "video",
-                "yt": "7FPJzwUMwBI"
+                "x": "NAM (Neural Amp Modeler) is a technology that uses machine learning to recreate the sound of real amps and pedals. The NAM Player lets you load NAM profiles into THU's sound chain. It first arrived in the desktop version with the v2.2 update in November."
               },
               {
                 "t": "p",
-                "x": "'BBD'는 4096단 버킷 브리게이드 회로를 기반으로 한 아날로그 스타일 딜레이다. 'Dimension'은 80년대 FX 사운드에서 영감을 받은 스테레오 코러스 및 폭 처리기다. 'Pre-Focus'는 희귀 하드웨어에서 영감을 받은 여섯 가지 프리앰프 모델을 담았다. 'Rogue Rack'은 모듈을 조합해 사용자 정의 이펙트 체인을 만들 수 있는 독립형 호스트 플러그인이다."
+                "x": "Beyond loading profiles, the NAM Player lets you shape the sound with Overloud's proprietary technologies, including Amp Tweaks, AIR (Amp In Room), and Fluid Processing."
               },
               {
                 "t": "p",
-                "x": "번들 출시 기념 가격은 99.98달러이며 정가는 249달러다. 개별 모듈은 할인가 29.99~34.99달러에 구매할 수 있고 정가는 59~79달러다. Windows 10 이상과 macOS 14 이상을 지원하며 VST3, AU, AAX 포맷으로 사용할 수 있다."
+                "x": "Owners of the iOS Premium Bundle can update for free. After updating the app through the App Store, tap 'PURCHASE HISTORY' and then 'RESTORE ALL PURCHASES' in the app."
+              },
+              {
+                "t": "p",
+                "x": "The THU Premium Pack includes the NAM Player. It also offers 90 guitar amps and 4 bass amps, 50 guitar cabinets and 2 bass cabinets, and 18 microphone models. Up to four microphones can be used on each cabinet. More than 1,000 presets are also provided."
+              },
+              {
+                "t": "p",
+                "x": "The THU Premium Pack is currently on sale for $79.99, down from $139.99. Desktop THU Premium users can extend their license for $39.99."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Waves releases 6 analog modules\nbuilt with neural modeling",
-          "body": "Waves has released 6 modules that use neural networks to recreate the texture of vintage analog gear.",
-          "mini_headline": "Waves neural analog modules",
+        "ko": {
+          "headline": "Overloud THU\niOS판 NAM 지원",
+          "body": "실제 앰프·페달의 NAM 캡처를 THU에 넣고 Amp Tweaks로 다듬는다.",
+          "mini_headline": "THU iOS, NAM 지원",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-                "cap": "Photo: Waves"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
               },
               {
                 "t": "p",
-                "x": "Waves has released 'Rogue Modules', a collection of effect modules that recreates the texture of vintage analog gear. The plug-in uses neural network modeling to reproduce the distinctive sound and imperfections of vintage equipment, including texture, warmth, drift and saturation. It can be used for a wide range of purposes, from subtle coloration to heavy distortion."
+                "x": "Overloud가 iOS용 기타 앰프 시뮬레이터 THU에 NAM Player를 추가했다."
               },
               {
                 "t": "p",
-                "x": "Rogue Modules consists of 6 modules. 'Brutewall' is a preamp, EQ and limiter combination inspired by 1970s analog console modules. 'Overdrive' offers four drive characters, Rough, Gentle, Nasty and Fat '65, plus Low and High gain modes. 'SampTone' consists of six models inspired by the analog-to-digital converters of vintage samplers."
-              },
-              {
-                "t": "video",
-                "yt": "7FPJzwUMwBI"
+                "x": "NAM(Neural Amp Modeler)은 머신러닝으로 실제 앰프와 페달의 소리를 재현하는 기술이다. NAM Player를 쓰면 NAM 프로필을 THU 사운드 체인에 불러온다. 데스크톱 버전에는 11월 v2.2 업데이트로 먼저 들어갔다."
               },
               {
                 "t": "p",
-                "x": "'BBD' is an analog-style delay based on a 4096-stage bucket brigade circuit. 'Dimension' is a stereo chorus and width processor inspired by '80s FX sounds. 'Pre-Focus' contains six preamp models inspired by rare hardware. 'Rogue Rack' is a standalone host plug-in that lets users combine modules into custom effect chains."
+                "x": "NAM Player는 프로필만 불러오고 끝나지 않는다. Amp Tweaks, AIR(Amp In Room), Fluid Processing 같은 Overloud 고유 기술로 소리까지 다듬는다."
               },
               {
                 "t": "p",
-                "x": "The bundle's introductory price is $99.98, with a regular price of $249. Individual modules are available at a discounted $29.99 to $34.99, with regular prices of $59 to $79. It supports Windows 10 or later and macOS 14 or later, and is available in VST3, AU and AAX formats."
+                "x": "iOS Premium Bundle 보유자는 무료로 업데이트한다. App Store에서 앱을 업데이트하고 'PURCHASE HISTORY'와 'RESTORE ALL PURCHASES'를 차례로 누르면 된다."
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack에는 NAM Player가 들어 있다. 기타 앰프 90종과 베이스 앰프 4종, 기타 캐비닛 50종과 베이스 캐비닛 2종, 마이크 모델 18종도 담겼다. 캐비닛마다 마이크는 최대 네 개까지 쓴다. 프리셋은 1,000개가 넘는다."
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack은 지금 $139.99에서 내린 $79.99에 팔린다. 데스크톱 THU Premium 사용자는 $39.99에 라이선스를 확장할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Waves、ニューラル技術の\nアナログモジュール6種発売",
-          "body": "Wavesがニューラルネットでヴィンテージアナログの質感を再現するモジュール6種を出した。",
-          "mini_headline": "Wavesのニューラル・アナログモジュール",
+          "headline": "Overloud THU\niOS版がNAM対応",
+          "body": "実アンプやペダルのNAMキャプチャをTHUに読み込み、Amp Tweaksで調整できる。",
+          "mini_headline": "THU iOS版がNAMに対応",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-                "cap": "写真=Waves"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
               },
               {
                 "t": "p",
-                "x": "Wavesは、ヴィンテージのアナログ機材の質感を再現したエフェクトモジュール集「Rogue Modules」を発売した。このプラグインは、ヴィンテージ機材ならではのサウンドと不完全さをニューラルネットワークによるモデリング技術で再現する。質感、温かみ、ドリフト、飽和感といった要素を再現しており、繊細な色付けから強い歪みまで幅広い用途に使える。"
+                "x": "Overloudは、iOS向けギターアンプシミュレーター「THU」にNAM Playerを追加した。"
               },
               {
                 "t": "p",
-                "x": "Rogue Modulesは6つのモジュールで構成される。「Brutewall」は1970年代のアナログコンソールモジュールに着想を得たプリアンプ、EQ、リミッターの組み合わせだ。「Overdrive」はRough、Gentle、Nasty、Fat '65の四つのドライブキャラクターと、Low、Highのゲインモードを備える。「SampTone」はヴィンテージサンプラーのアナログ-デジタル変換器に着想を得た六つのモデルで構成される。"
-              },
-              {
-                "t": "video",
-                "yt": "7FPJzwUMwBI"
+                "x": "NAM（Neural Amp Modeler）は、機械学習で実際のアンプやペダルのサウンドを再現する技術だ。NAM Playerを使えば、NAMプロファイルをTHUのサウンドチェーンに読み込める。この機能は11月のv2.2アップデートでデスクトップ版に先行搭載された。"
               },
               {
                 "t": "p",
-                "x": "「BBD」は4096段のバケツリレー回路をベースにしたアナログスタイルのディレイだ。「Dimension」は80年代のFXサウンドに着想を得たステレオコーラス兼ステレオ幅プロセッサーだ。「Pre-Focus」は希少なハードウェアに着想を得た六つのプリアンプモデルを収める。「Rogue Rack」はモジュールを組み合わせて独自のエフェクトチェーンを作れる単体のホストプラグインだ。"
+                "x": "NAM Playerはプロファイルを読み込むだけでなく、Amp Tweaks、AIR（Amp In Room）、Fluid ProcessingといったOverloud独自の技術で音作りができる。"
               },
               {
                 "t": "p",
-                "x": "バンドルの発売記念価格は99.98ドルで、通常価格は249ドルだ。個別モジュールは割引価格29.99~34.99ドルで購入でき、通常価格は59~79ドルだ。Windows 10以降とmacOS 14以降に対応し、VST3、AU、AAXフォーマットで使える。"
+                "x": "iOS Premium Bundleの所有者は無料でアップデートできる。App Storeでアプリを更新した後、アプリ内で'PURCHASE HISTORY'、続いて'RESTORE ALL PURCHASES'をタップする。"
+              },
+              {
+                "t": "p",
+                "x": "THU Premium PackにはNAM Playerが含まれる。ギターアンプ90種とベースアンプ4種、ギターキャビネット50種とベースキャビネット2種、マイクモデル18種も備える。各キャビネットには最大四本のマイクを使える。プリセットも1,000以上用意されている。"
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Packは現在、$139.99から値下げされ$79.99で販売中だ。デスクトップ版THU Premiumのユーザーは$39.99でライセンスを延長できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Waves以神经网络建模\n推出6款模拟效果模块",
-          "body": "Waves推出6款模块，用神经网络重现复古模拟设备的质感。",
-          "mini_headline": "Waves神经网络模拟模块",
+          "headline": "Overloud THU\niOS版支持NAM",
+          "body": "吉他手现可将真实音箱与效果器的NAM捕捉载入THU信号链，并用Amp Tweaks调整。",
+          "mini_headline": "THU iOS版支持NAM",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-                "cap": "图片=Waves"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
               },
               {
                 "t": "p",
-                "x": "Waves推出了重现复古模拟设备质感的效果器模块合集“Rogue Modules”。该插件以神经网络建模技术，重现复古设备特有的声音与不完美之处，包括质感、温暖感、漂移和饱和感等元素，可广泛用于从细腻染色到强烈失真的各种场景。"
+                "x": "Overloud为其iOS版吉他音箱模拟器THU加入了NAM Player。"
               },
               {
                 "t": "p",
-                "x": "Rogue Modules由6个模块组成。“Brutewall”是受1970年代模拟调音台模块启发的前级放大、EQ与限幅器组合。“Overdrive”提供Rough、Gentle、Nasty、Fat '65四种驱动特性，以及Low、High增益模式。“SampTone”由六种模型构成，灵感来自复古采样器的模数转换器。"
-              },
-              {
-                "t": "video",
-                "yt": "7FPJzwUMwBI"
+                "x": "NAM（Neural Amp Modeler）是一项利用机器学习重现真实音箱和效果器声音的技术。借助NAM Player，用户可以把NAM配置文件载入THU的音色链。该功能最早于11月随v2.2更新登陆桌面版。"
               },
               {
                 "t": "p",
-                "x": "“BBD”是基于4096级斗链电路的模拟风格延迟。“Dimension”是受80年代FX音色启发的立体声合唱与声场宽度处理器。“Pre-Focus”收录了受稀有硬件启发的六种前级放大模型。“Rogue Rack”是一款独立宿主插件，可组合模块打造自定义效果链。"
+                "x": "除了载入配置文件，NAM Player还能借助Overloud的自有技术塑造声音，包括Amp Tweaks、AIR（Amp In Room）和Fluid Processing。"
               },
               {
                 "t": "p",
-                "x": "套装首发优惠价为99.98美元，原价249美元。单个模块折扣价为29.99~34.99美元，原价59~79美元。支持Windows 10及以上和macOS 14及以上，提供VST3、AU、AAX格式。"
+                "x": "iOS Premium Bundle用户可免费更新。通过App Store更新应用后，在应用内依次点击'PURCHASE HISTORY'和'RESTORE ALL PURCHASES'即可。"
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack包含NAM Player，另提供90款吉他音箱和4款贝斯音箱、50款吉他箱体和2款贝斯箱体，以及18款麦克风模型。每个箱体最多可使用四支麦克风。此外还提供超过1,000个预设。"
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack目前促销价为$79.99，原价$139.99。桌面版THU Premium用户可花$39.99扩展许可。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Waves lanza 6 módulos\nanalógicos de modelado neuronal",
-          "body": "Waves lanzó 6 módulos que recrean con redes neuronales la textura del equipo analógico vintage.",
-          "mini_headline": "Módulos analógicos neuronales de Waves",
+          "headline": "Overloud THU para iOS añade\nsoporte para Neural Amp Modeler",
+          "body": "Los guitarristas ya pueden cargar capturas NAM de amplificadores y pedales reales en THU y ajustarlas con Amp Tweaks.",
+          "mini_headline": "THU para iOS admite NAM",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-                "cap": "Foto: Waves"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
               },
               {
                 "t": "p",
-                "x": "Waves lanzó 'Rogue Modules', una colección de módulos de efectos que recrea la textura del equipo analógico vintage. El plugin reproduce con modelado de redes neuronales el sonido característico y las imperfecciones de los equipos vintage, como la textura, la calidez, la deriva y la saturación. Sirve para usos muy diversos, desde una coloración sutil hasta una distorsión intensa."
+                "x": "Overloud ha añadido NAM Player a THU, su simulador de amplificadores de guitarra para iOS."
               },
               {
                 "t": "p",
-                "x": "Rogue Modules se compone de 6 módulos. 'Brutewall' combina preamplificador, EQ y limitador, inspirado en módulos de consolas analógicas de la década de 1970. 'Overdrive' ofrece cuatro caracteres de saturación, Rough, Gentle, Nasty y Fat '65, además de los modos de ganancia Low y High. 'SampTone' reúne seis modelos inspirados en los convertidores analógico-digitales de samplers vintage."
-              },
-              {
-                "t": "video",
-                "yt": "7FPJzwUMwBI"
+                "x": "NAM (Neural Amp Modeler) es una tecnología que usa aprendizaje automático para recrear el sonido de amplificadores y pedales reales. NAM Player permite cargar perfiles NAM en la cadena de sonido de THU. Llegó primero a la versión de escritorio con la actualización v2.2 en noviembre."
               },
               {
                 "t": "p",
-                "x": "'BBD' es un delay de estilo analógico basado en un circuito bucket brigade de 4096 etapas. 'Dimension' es un procesador de chorus estéreo y amplitud inspirado en el sonido FX de los años 80. 'Pre-Focus' incluye seis modelos de preamplificador inspirados en hardware poco común. 'Rogue Rack' es un plugin anfitrión independiente que permite combinar módulos para crear cadenas de efectos personalizadas."
+                "x": "Además de cargar perfiles, NAM Player permite moldear el sonido con tecnologías propias de Overloud, como Amp Tweaks, AIR (Amp In Room) y Fluid Processing."
               },
               {
                 "t": "p",
-                "x": "El precio de lanzamiento del paquete es de 99.98 dólares y el precio regular, de 249 dólares. Los módulos individuales cuestan entre 29.99 y 34.99 dólares con descuento, frente a un precio regular de 59 a 79 dólares. Es compatible con Windows 10 o posterior y macOS 14 o posterior, en formatos VST3, AU y AAX."
+                "x": "Los propietarios del iOS Premium Bundle pueden actualizar gratis. Tras actualizar la app en la App Store, hay que tocar 'PURCHASE HISTORY' y luego 'RESTORE ALL PURCHASES' dentro de la app."
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack incluye NAM Player. También ofrece 90 amplificadores de guitarra y 4 de bajo, 50 cabinas de guitarra y 2 de bajo, y 18 modelos de micrófono. Se pueden usar hasta cuatro micrófonos por cabina. Además incluye más de 1,000 presets."
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack está rebajado a $79.99 desde $139.99. Los usuarios de THU Premium para escritorio pueden ampliar su licencia por $39.99."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Waves releases 6 analog modules\nbuilt with neural modeling",
-          "body": "Waves has released 6 modules that use neural networks to recreate the texture of vintage analog gear.",
-          "mini_headline": "Waves neural analog modules",
+        "ko": {
+          "headline": "Overloud THU\niOS판 NAM 지원",
+          "body": "실제 앰프·페달의 NAM 캡처를 THU에 넣고 Amp Tweaks로 다듬는다.",
+          "mini_headline": "THU iOS, NAM 지원",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-                "cap": "Photo: Waves"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
               },
               {
                 "t": "p",
-                "x": "Waves has released 'Rogue Modules', a collection of effect modules that recreates the texture of vintage analog gear. The plug-in uses neural network modeling to reproduce the distinctive sound and imperfections of vintage equipment, including texture, warmth, drift and saturation. It can be used for a wide range of purposes, from subtle coloration to heavy distortion."
+                "x": "Overloud가 iOS용 기타 앰프 시뮬레이터 THU에 NAM Player를 추가했다."
               },
               {
                 "t": "p",
-                "x": "Rogue Modules consists of 6 modules. 'Brutewall' is a preamp, EQ and limiter combination inspired by 1970s analog console modules. 'Overdrive' offers four drive characters, Rough, Gentle, Nasty and Fat '65, plus Low and High gain modes. 'SampTone' consists of six models inspired by the analog-to-digital converters of vintage samplers."
-              },
-              {
-                "t": "video",
-                "yt": "7FPJzwUMwBI"
+                "x": "NAM(Neural Amp Modeler)은 머신러닝으로 실제 앰프와 페달의 소리를 재현하는 기술이다. NAM Player로 NAM 프로필을 THU의 사운드 체인에 불러올 수 있다. 이 기능은 11월 v2.2 업데이트로 데스크톱 버전에 먼저 들어갔다."
               },
               {
                 "t": "p",
-                "x": "'BBD' is an analog-style delay based on a 4096-stage bucket brigade circuit. 'Dimension' is a stereo chorus and width processor inspired by '80s FX sounds. 'Pre-Focus' contains six preamp models inspired by rare hardware. 'Rogue Rack' is a standalone host plug-in that lets users combine modules into custom effect chains."
+                "x": "NAM Player는 프로필을 불러오는 데 그치지 않고 Amp Tweaks, AIR(Amp In Room), Fluid Processing 등 Overloud 고유 기술로 소리를 다듬게 해 준다."
               },
               {
                 "t": "p",
-                "x": "The bundle's introductory price is $99.98, with a regular price of $249. Individual modules are available at a discounted $29.99 to $34.99, with regular prices of $59 to $79. It supports Windows 10 or later and macOS 14 or later, and is available in VST3, AU and AAX formats."
+                "x": "iOS Premium Bundle 보유자는 무료로 업데이트할 수 있다. App Store에서 앱을 업데이트한 뒤 앱에서 'PURCHASE HISTORY'와 'RESTORE ALL PURCHASES'를 차례로 누르면 된다."
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack에는 NAM Player가 포함된다. 기타 앰프 90종과 베이스 앰프 4종, 기타 캐비닛 50종과 베이스 캐비닛 2종, 마이크 모델 18종도 제공한다. 캐비닛마다 마이크를 최대 네 개까지 쓸 수 있다. 프리셋도 1,000개 넘게 제공한다."
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack은 현재 $139.99에서 내린 $79.99에 판매 중이다. 데스크톱 THU Premium 사용자는 $39.99에 라이선스를 확장할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Waves、ニューラル技術の\nアナログモジュール6種発売",
-          "body": "Wavesがニューラルネットでヴィンテージアナログの質感を再現するモジュール6種を出した。",
-          "mini_headline": "Wavesのニューラル・アナログモジュール",
+          "headline": "Overloud THU\niOS版がNAM対応",
+          "body": "実アンプやペダルのNAMキャプチャをTHUに読み込み、Amp Tweaksで調整できる。",
+          "mini_headline": "THU iOS版がNAMに対応",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-                "cap": "写真=Waves"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
               },
               {
                 "t": "p",
-                "x": "Wavesは、ヴィンテージのアナログ機材の質感を再現したエフェクトモジュール集「Rogue Modules」を発売した。このプラグインは、ヴィンテージ機材ならではのサウンドと不完全さをニューラルネットワークによるモデリング技術で再現する。質感、温かみ、ドリフト、飽和感といった要素を再現しており、繊細な色付けから強い歪みまで幅広い用途に使える。"
+                "x": "Overloudは、iOS向けギターアンプシミュレーター「THU」にNAM Playerを追加した。"
               },
               {
                 "t": "p",
-                "x": "Rogue Modulesは6つのモジュールで構成される。「Brutewall」は1970年代のアナログコンソールモジュールに着想を得たプリアンプ、EQ、リミッターの組み合わせだ。「Overdrive」はRough、Gentle、Nasty、Fat '65の四つのドライブキャラクターと、Low、Highのゲインモードを備える。「SampTone」はヴィンテージサンプラーのアナログ-デジタル変換器に着想を得た六つのモデルで構成される。"
-              },
-              {
-                "t": "video",
-                "yt": "7FPJzwUMwBI"
+                "x": "NAM（Neural Amp Modeler）は、機械学習で実際のアンプやペダルのサウンドを再現する技術だ。NAM Playerを使えば、NAMプロファイルをTHUのサウンドチェーンに読み込める。この機能は11月のv2.2アップデートでデスクトップ版に先行搭載された。"
               },
               {
                 "t": "p",
-                "x": "「BBD」は4096段のバケツリレー回路をベースにしたアナログスタイルのディレイだ。「Dimension」は80年代のFXサウンドに着想を得たステレオコーラス兼ステレオ幅プロセッサーだ。「Pre-Focus」は希少なハードウェアに着想を得た六つのプリアンプモデルを収める。「Rogue Rack」はモジュールを組み合わせて独自のエフェクトチェーンを作れる単体のホストプラグインだ。"
+                "x": "NAM Playerはプロファイルを読み込むだけでなく、Amp Tweaks、AIR（Amp In Room）、Fluid ProcessingといったOverloud独自の技術で音作りができる。"
               },
               {
                 "t": "p",
-                "x": "バンドルの発売記念価格は99.98ドルで、通常価格は249ドルだ。個別モジュールは割引価格29.99~34.99ドルで購入でき、通常価格は59~79ドルだ。Windows 10以降とmacOS 14以降に対応し、VST3、AU、AAXフォーマットで使える。"
+                "x": "iOS Premium Bundleの所有者は無料でアップデートできる。App Storeでアプリを更新した後、アプリ内で'PURCHASE HISTORY'、続いて'RESTORE ALL PURCHASES'をタップする。"
+              },
+              {
+                "t": "p",
+                "x": "THU Premium PackにはNAM Playerが含まれる。ギターアンプ90種とベースアンプ4種、ギターキャビネット50種とベースキャビネット2種、マイクモデル18種も備える。各キャビネットには最大四本のマイクを使える。プリセットも1,000以上用意されている。"
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Packは現在、$139.99から値下げされ$79.99で販売中だ。デスクトップ版THU Premiumのユーザーは$39.99でライセンスを延長できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Waves以神经网络建模\n推出6款模拟效果模块",
-          "body": "Waves推出6款模块，用神经网络重现复古模拟设备的质感。",
-          "mini_headline": "Waves神经网络模拟模块",
+          "headline": "Overloud THU\niOS版支持NAM",
+          "body": "吉他手现可将真实音箱与效果器的NAM捕捉载入THU信号链，并用Amp Tweaks调整。",
+          "mini_headline": "THU iOS版支持NAM",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-                "cap": "图片=Waves"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
               },
               {
                 "t": "p",
-                "x": "Waves推出了重现复古模拟设备质感的效果器模块合集“Rogue Modules”。该插件以神经网络建模技术，重现复古设备特有的声音与不完美之处，包括质感、温暖感、漂移和饱和感等元素，可广泛用于从细腻染色到强烈失真的各种场景。"
+                "x": "Overloud为其iOS版吉他音箱模拟器THU加入了NAM Player。"
               },
               {
                 "t": "p",
-                "x": "Rogue Modules由6个模块组成。“Brutewall”是受1970年代模拟调音台模块启发的前级放大、EQ与限幅器组合。“Overdrive”提供Rough、Gentle、Nasty、Fat '65四种驱动特性，以及Low、High增益模式。“SampTone”由六种模型构成，灵感来自复古采样器的模数转换器。"
-              },
-              {
-                "t": "video",
-                "yt": "7FPJzwUMwBI"
+                "x": "NAM（Neural Amp Modeler）是一项利用机器学习重现真实音箱和效果器声音的技术。借助NAM Player，用户可以把NAM配置文件载入THU的音色链。该功能最早于11月随v2.2更新登陆桌面版。"
               },
               {
                 "t": "p",
-                "x": "“BBD”是基于4096级斗链电路的模拟风格延迟。“Dimension”是受80年代FX音色启发的立体声合唱与声场宽度处理器。“Pre-Focus”收录了受稀有硬件启发的六种前级放大模型。“Rogue Rack”是一款独立宿主插件，可组合模块打造自定义效果链。"
+                "x": "除了载入配置文件，NAM Player还能借助Overloud的自有技术塑造声音，包括Amp Tweaks、AIR（Amp In Room）和Fluid Processing。"
               },
               {
                 "t": "p",
-                "x": "套装首发优惠价为99.98美元，原价249美元。单个模块折扣价为29.99~34.99美元，原价59~79美元。支持Windows 10及以上和macOS 14及以上，提供VST3、AU、AAX格式。"
+                "x": "iOS Premium Bundle用户可免费更新。通过App Store更新应用后，在应用内依次点击'PURCHASE HISTORY'和'RESTORE ALL PURCHASES'即可。"
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack包含NAM Player，另提供90款吉他音箱和4款贝斯音箱、50款吉他箱体和2款贝斯箱体，以及18款麦克风模型。每个箱体最多可使用四支麦克风。此外还提供超过1,000个预设。"
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack目前促销价为$79.99，原价$139.99。桌面版THU Premium用户可花$39.99扩展许可。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Waves lanza 6 módulos\nanalógicos de modelado neuronal",
-          "body": "Waves lanzó 6 módulos que recrean con redes neuronales la textura del equipo analógico vintage.",
-          "mini_headline": "Módulos analógicos neuronales de Waves",
+          "headline": "Overloud THU para iOS añade\nsoporte para Neural Amp Modeler",
+          "body": "Los guitarristas ya pueden cargar capturas NAM de amplificadores y pedales reales en THU y ajustarlas con Amp Tweaks.",
+          "mini_headline": "THU para iOS admite NAM",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-                "cap": "Foto: Waves"
+                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
               },
               {
                 "t": "p",
-                "x": "Waves lanzó 'Rogue Modules', una colección de módulos de efectos que recrea la textura del equipo analógico vintage. El plugin reproduce con modelado de redes neuronales el sonido característico y las imperfecciones de los equipos vintage, como la textura, la calidez, la deriva y la saturación. Sirve para usos muy diversos, desde una coloración sutil hasta una distorsión intensa."
+                "x": "Overloud ha añadido NAM Player a THU, su simulador de amplificadores de guitarra para iOS."
               },
               {
                 "t": "p",
-                "x": "Rogue Modules se compone de 6 módulos. 'Brutewall' combina preamplificador, EQ y limitador, inspirado en módulos de consolas analógicas de la década de 1970. 'Overdrive' ofrece cuatro caracteres de saturación, Rough, Gentle, Nasty y Fat '65, además de los modos de ganancia Low y High. 'SampTone' reúne seis modelos inspirados en los convertidores analógico-digitales de samplers vintage."
-              },
-              {
-                "t": "video",
-                "yt": "7FPJzwUMwBI"
+                "x": "NAM (Neural Amp Modeler) es una tecnología que usa aprendizaje automático para recrear el sonido de amplificadores y pedales reales. NAM Player permite cargar perfiles NAM en la cadena de sonido de THU. Llegó primero a la versión de escritorio con la actualización v2.2 en noviembre."
               },
               {
                 "t": "p",
-                "x": "'BBD' es un delay de estilo analógico basado en un circuito bucket brigade de 4096 etapas. 'Dimension' es un procesador de chorus estéreo y amplitud inspirado en el sonido FX de los años 80. 'Pre-Focus' incluye seis modelos de preamplificador inspirados en hardware poco común. 'Rogue Rack' es un plugin anfitrión independiente que permite combinar módulos para crear cadenas de efectos personalizadas."
+                "x": "Además de cargar perfiles, NAM Player permite moldear el sonido con tecnologías propias de Overloud, como Amp Tweaks, AIR (Amp In Room) y Fluid Processing."
               },
               {
                 "t": "p",
-                "x": "El precio de lanzamiento del paquete es de 99.98 dólares y el precio regular, de 249 dólares. Los módulos individuales cuestan entre 29.99 y 34.99 dólares con descuento, frente a un precio regular de 59 a 79 dólares. Es compatible con Windows 10 o posterior y macOS 14 o posterior, en formatos VST3, AU y AAX."
+                "x": "Los propietarios del iOS Premium Bundle pueden actualizar gratis. Tras actualizar la app en la App Store, hay que tocar 'PURCHASE HISTORY' y luego 'RESTORE ALL PURCHASES' dentro de la app."
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack incluye NAM Player. También ofrece 90 amplificadores de guitarra y 4 de bajo, 50 cabinas de guitarra y 2 de bajo, y 18 modelos de micrófono. Se pueden usar hasta cuatro micrófonos por cabina. Además incluye más de 1,000 presets."
+              },
+              {
+                "t": "p",
+                "x": "THU Premium Pack está rebajado a $79.99 desde $139.99. Los usuarios de THU Premium para escritorio pueden ampliar su licencia por $39.99."
               }
             ]
           }
@@ -1231,15 +1139,15 @@
       }
     },
     {
-      "id": "mureka-synth-arxiv",
+      "id": "migumusic-v1-fullsong",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Mureka-Synth\n노래·악기 합성 하나로",
-      "body": "Mureka-Synth는 1B-parameter 모델로 노래·악기를 함께 합성한다.",
-      "mini_headline": "Mureka-Synth, 노래·악기 합성 통합",
+      "headline": "MiguMusic V1.0\n전곡 생성·편곡까지",
+      "body": "의미·음향 코드북 토크나이저로 가사와 스타일 문구에서 스테레오 곡을 만든다.",
+      "mini_headline": "MiguMusic V1.0 전곡 생성 모델",
       "tool": "Music",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.01613",
+      "source": "arXiv (cs.SD)",
+      "url": "https://arxiv.org/abs/2612.01638",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -1247,125 +1155,125 @@
         "blocks": [
           {
             "t": "p",
-            "x": "노래 목소리용과 솔로 악기용 악보 기반 신경망 신시사이저는 그동안 따로 다른 파이프라인으로 발전해 왔다. Mureka-Synth는 이산적인 MIDI 음표나 연속적인 기본 주파수(F0) 윤곽을 조건으로 받는 1B-parameter Diffusion Transformer(DiT)로, 연속 VAE 잠재 표현 위에서 조건부 flow matching으로 학습했다. zero-shot 모델 하나로 두 영역을 아우르며, 짧은 참조 음원만 있으면 표현력 있는 음색 복제가 된다."
+            "x": "가사와 스타일 설명으로 전곡을 생성하려면 오디오 토큰이 두 조건을 갖춰야 한다. 긴 시퀀스에서도 예측 가능해야 하고, 고음질 스테레오 합성에 필요한 음향 디테일도 충분히 담아야 한다. 저자들이 이를 한꺼번에 채우려고 내놓은 것이 Dual-Objective Music Tokenizer(DoMT)다. 다음 토큰 예측과 flow-matching 재구성을 함께 학습한 듀얼 코드북 코덱이다. DoMT는 음악적 내용을 의미 스트림에, 이를 보완하는 음향 디테일을 정렬된 잔차 스트림에 담는다. 두 스트림은 인과 언어 모델 하나가 공유해 병렬로 예측한다."
           },
           {
             "t": "p",
-            "x": "노래, 말소리, 악기가 잠재 공간 하나와 F0 인터페이스를 함께 쓴다. 그래서 MIDI를 따로 작성하지 않아도 악기 연주를 노래로, 허밍을 악기 트랙으로, 말을 노래로 바꾸고 음성 변환까지 한다."
+            "x": "생성한 스트림은 확산 트랜스포머 두 개를 이어 렌더링한다. 첫 번째는 연속적인 스테레오 오디오 잠재 공간으로 도메인 간 재구성을, 두 번째는 음색과 트랜지언트, 공간감을 끌어올리는 도메인 내 정제를 맡는다."
           },
           {
             "t": "p",
-            "x": "이중 언어 zero-shot 곡 92개(청취자 24명) 평가에서 Mureka-Synth는 SoulX-Singer(3.17, 3.54, 3.45)와 비교해 음색 유사도 4.05, 음질 4.21, 종합 MOS 4.14를 기록했다. 처음 접하는 단선율 악기 클립 60개(청취자 13명)에서는 TokenSynth와 비교해 MOS 4.39, 4.35, 4.29를 기록했고 음색 일관성은 100.0%였다. Mureka-Synth (Distilled)는 single-GPU 실시간 계수를 11.9x 줄인다."
+            "x": "SongBench, CMI-RM, AudioBox 점수를 합친 복합 보상으로 오프라인 직접 선호 최적화를 거친다. 편곡 단계에서는 음악 제작 하네스가 후보 편곡을 계획·렌더링하고 프롬프트 준수도와 음악적 품질을 평가한다. 수정 방향은 ABC 표기법으로 쓴 마스킹된 사고 사슬이 잡는다. 이 모델은 Artificial Analysis 음악 생성 리더보드에서 Mureka V9.5에 근접한 순위에 올랐다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Mureka-Synth unifies singing\nand instrument synthesis",
-          "body": "Mureka-Synth uses a 1B-parameter model for score-driven singing and instrument synthesis with zero-shot timbre cloning.",
-          "mini_headline": "Mureka-Synth unifies voice and instruments",
+          "headline": "MiguMusic V1.0 generates\nand rearranges full songs",
+          "body": "It builds stereo songs from lyrics and style text with a tokenizer pairing semantic and acoustic codebooks.",
+          "mini_headline": "MiguMusic V1.0 full-song model",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Score-driven neural synthesizers for singing voices and solo instruments have evolved as separate pipelines. Mureka-Synth is a 1B-parameter Diffusion Transformer (DiT) trained with conditional flow matching over continuous VAE latents under discrete MIDI notes or continuous fundamental frequency (F0) contours, unifying both in one zero-shot model with expressive timbre cloning from short references."
+                "x": "Full-song generation from lyrics and style descriptions requires audio tokens that are predictable over long sequences yet retain enough acoustic detail for high-fidelity stereo synthesis. To meet both requirements, the authors introduce the Dual-Objective Music Tokenizer (DoMT), a dual-codebook codec jointly trained for next-token prediction and flow-matching reconstruction. DoMT represents musical content in a semantic stream and complementary acoustic detail in an aligned residual stream; a shared causal language model predicts both streams in parallel."
               },
               {
                 "t": "p",
-                "x": "Sharing one latent space and F0 interface across singing, speech, and instruments enables playing an instrument into singing without MIDI authoring, humming into an instrument track, speech-to-singing, and voice conversion."
+                "x": "The generated streams are rendered with two cascaded diffusion transformers: the first performs cross-domain reconstruction to a continuous stereo audio latent, the second performs in-domain refinement to improve timbre, transients, and spatial detail."
               },
               {
                 "t": "p",
-                "x": "On 92 bilingual zero-shot songs (24 listeners), Mureka-Synth reaches 4.05 timbre similarity, 4.21 audio quality, and 4.14 overall MOS against SoulX-Singer (3.17, 3.54, and 3.45). On 60 unseen monophonic instrument clips (13 listeners), it achieves 4.39, 4.35, and 4.29 MOS against TokenSynth, with 100.0% timbre consistency. Mureka-Synth (Distilled) cuts single-GPU real-time factor by 11.9x."
+                "x": "Scores from SongBench, CMI-RM, and AudioBox are combined into a composite reward for offline direct preference optimization. For rearrangement, a music creation harness plans and renders candidate arrangements, evaluates prompt adherence and musical quality, and applies a masked chain of thought in ABC notation to guide edits. On the Artificial Analysis music generation leaderboard, the model ranks close to Mureka V9.5."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Mureka-Synth\n노래·악기 합성 하나로",
-          "body": "Mureka-Synth는 1B-parameter 모델로 노래·악기를 함께 합성한다.",
-          "mini_headline": "Mureka-Synth, 노래·악기 합성 통합",
+          "headline": "MiguMusic V1.0\n전곡 생성·편곡까지",
+          "body": "의미·음향 코드북 토크나이저로 가사와 스타일 문구에서 스테레오 곡을 만든다.",
+          "mini_headline": "MiguMusic V1.0 전곡 생성 모델",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "노래 목소리용과 솔로 악기용 악보 기반 신경망 신시사이저는 그동안 따로 다른 파이프라인으로 발전해 왔다. Mureka-Synth는 이산적인 MIDI 음표나 연속적인 기본 주파수(F0) 윤곽을 조건으로 받는 1B-parameter Diffusion Transformer(DiT)로, 연속 VAE 잠재 표현 위에서 조건부 flow matching으로 학습했다. zero-shot 모델 하나로 두 영역을 아우르며, 짧은 참조 음원만 있으면 표현력 있는 음색 복제가 된다."
+                "x": "가사와 스타일 설명으로 전곡을 생성하려면 오디오 토큰이 두 조건을 갖춰야 한다. 긴 시퀀스에서도 예측 가능해야 하고, 고음질 스테레오 합성에 필요한 음향 디테일도 충분히 담아야 한다. 저자들이 이를 한꺼번에 채우려고 내놓은 것이 Dual-Objective Music Tokenizer(DoMT)다. 다음 토큰 예측과 flow-matching 재구성을 함께 학습한 듀얼 코드북 코덱이다. DoMT는 음악적 내용을 의미 스트림에, 이를 보완하는 음향 디테일을 정렬된 잔차 스트림에 담는다. 두 스트림은 인과 언어 모델 하나가 공유해 병렬로 예측한다."
               },
               {
                 "t": "p",
-                "x": "노래, 말소리, 악기가 잠재 공간 하나와 F0 인터페이스를 함께 쓴다. 그래서 MIDI를 따로 작성하지 않아도 악기 연주를 노래로, 허밍을 악기 트랙으로, 말을 노래로 바꾸고 음성 변환까지 한다."
+                "x": "생성한 스트림은 확산 트랜스포머 두 개를 이어 렌더링한다. 첫 번째는 연속적인 스테레오 오디오 잠재 공간으로 도메인 간 재구성을, 두 번째는 음색과 트랜지언트, 공간감을 끌어올리는 도메인 내 정제를 맡는다."
               },
               {
                 "t": "p",
-                "x": "이중 언어 zero-shot 곡 92개(청취자 24명) 평가에서 Mureka-Synth는 SoulX-Singer(3.17, 3.54, 3.45)와 비교해 음색 유사도 4.05, 음질 4.21, 종합 MOS 4.14를 기록했다. 처음 접하는 단선율 악기 클립 60개(청취자 13명)에서는 TokenSynth와 비교해 MOS 4.39, 4.35, 4.29를 기록했고 음색 일관성은 100.0%였다. Mureka-Synth (Distilled)는 single-GPU 실시간 계수를 11.9x 줄인다."
+                "x": "SongBench, CMI-RM, AudioBox 점수를 합친 복합 보상으로 오프라인 직접 선호 최적화를 거친다. 편곡 단계에서는 음악 제작 하네스가 후보 편곡을 계획·렌더링하고 프롬프트 준수도와 음악적 품질을 평가한다. 수정 방향은 ABC 표기법으로 쓴 마스킹된 사고 사슬이 잡는다. 이 모델은 Artificial Analysis 음악 생성 리더보드에서 Mureka V9.5에 근접한 순위에 올랐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mureka-Synth、\n歌声と楽器の合成を統合",
-          "body": "Mureka-Synthは1B-parameter モデルで歌声と楽器を合成する。",
-          "mini_headline": "Mureka-Synth、歌声と楽器を統合",
+          "headline": "MiguMusic V1.0\n全曲生成と編曲に対応",
+          "body": "意味と音響のコードブックを組むトークナイザーで、歌詞とスタイル文からステレオ曲を作る。",
+          "mini_headline": "MiguMusic V1.0、全曲生成モデル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "歌声とソロ楽器のための楽譜駆動型ニューラルシンセサイザーは、これまで別々のパイプラインとして発展してきた。Mureka-Synthは、離散的なMIDI ノートまたは連続的な基本周波数（F0）輪郭を条件に、連続VAE 潜在表現上でconditional flow matchingにより学習した1B-parameter Diffusion Transformer（DiT）だ。両者を一つのzero-shot モデルに統合し、短い参照音声から表現力豊かな音色クローンを行う。"
+                "x": "歌詞とスタイル記述から全曲を生成するには、長い系列でも予測しやすく、かつ高音質ステレオ合成に十分な音響ディテールを保つオーディオトークンが必要だ。この二つの要件を満たすため、著者らはDual-Objective Music Tokenizer（DoMT）を提案する。次トークン予測とフローマッチング再構成を同時に学習したデュアルコードブックのコーデックである。DoMTは音楽内容をセマンティックストリームに、補完的な音響ディテールを整列した残差ストリームに表現し、共有の因果言語モデルが両ストリームを並列に予測する。"
               },
               {
                 "t": "p",
-                "x": "歌声、話し声、楽器で一つの潜在空間とF0 インターフェースを共有することで、MIDI を打ち込まずに楽器演奏を歌声に変えたり、ハミングを楽器トラックにしたり、話し声を歌に変換したり、声質変換を行ったりできる。"
+                "x": "生成されたストリームは、二段のカスケード拡散トランスフォーマーでレンダリングされる。一段目は連続的なステレオオーディオ潜在表現へのクロスドメイン再構成を、二段目は音色、トランジェント、空間的ディテールを高めるドメイン内リファインメントを担う。"
               },
               {
                 "t": "p",
-                "x": "二言語のzero-shot 楽曲92曲（聴取者24人）で、Mureka-SynthはSoulX-Singer（3.17、3.54、3.45）に対し、音色類似度4.05、音質4.21、総合MOS 4.14を達成した。未知の単旋律楽器クリップ60本（聴取者13人）では、TokenSynthに対しMOS 4.39、4.35、4.29を達成し、音色一貫性は100.0%だった。Mureka-Synth (Distilled)はsingle-GPU でのリアルタイム係数を11.9x 削減する。"
+                "x": "SongBench、CMI-RM、AudioBoxのスコアを組み合わせた複合報酬で、オフラインの直接選好最適化を行う。編曲では、音楽制作ハーネスが候補アレンジを計画・レンダリングし、プロンプトへの忠実度と音楽的品質を評価したうえで、ABC記譜法によるマスク付き思考連鎖で編集を導く。Artificial Analysisの音楽生成リーダーボードでは、Mureka V9.5に迫る順位につけている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mureka-Synth\n统一歌声与乐器合成",
-          "body": "Mureka-Synth用1B-parameter 模型统一合成歌声与乐器。",
-          "mini_headline": "Mureka-Synth统一人声与乐器",
+          "headline": "MiguMusic V1.0\n可生成并重编完整歌曲",
+          "body": "它借助语义与声学双码本分词器，根据歌词和风格文本生成立体声歌曲。",
+          "mini_headline": "MiguMusic V1.0全曲生成模型",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "面向歌声与独奏乐器的乐谱驱动神经合成器，一直沿着各自独立的流程发展。Mureka-Synth是一个1B-parameter Diffusion Transformer（DiT），以离散MIDI 音符或连续基频（F0）轮廓为条件，在连续VAE 潜变量上通过条件流匹配训练而成，将二者统一到一个zero-shot 模型中，并能凭借简短参考音频实现富有表现力的音色克隆。"
+                "x": "根据歌词和风格描述生成完整歌曲，需要音频词元既能在长序列上保持可预测性，又保留足够的声学细节以实现高保真立体声合成。为同时满足这两项要求，作者提出了Dual-Objective Music Tokenizer（DoMT），这是一种针对下一词元预测和流匹配重建联合训练的双码本编解码器。DoMT用语义流表示音乐内容，用对齐的残差流表示互补的声学细节；一个共享的因果语言模型并行预测两路流。"
               },
               {
                 "t": "p",
-                "x": "歌声、语音和乐器共享同一潜空间与F0 接口，因而无需编写MIDI 即可把乐器演奏转成歌声、把哼唱转成乐器音轨，还能实现语音转歌声和声音转换。"
+                "x": "生成的流由两个级联扩散变换器渲染：第一个执行跨域重建，得到连续的立体声音频潜变量；第二个执行域内精修，提升音色、瞬态和空间细节。"
               },
               {
                 "t": "p",
-                "x": "在92首双语zero-shot 歌曲（24名听众）上，Mureka-Synth的音色相似度、音质和总体MOS 分别为4.05、4.21和4.14，对比SoulX-Singer为3.17、3.54和3.45。在60段未见过的单音乐器片段（13名听众）上，其MOS 分别为4.39、4.35和4.29，对比对象为TokenSynth，音色一致性达100.0%。Mureka-Synth (Distilled)将single-GPU 实时率降低11.9x 。"
+                "x": "SongBench、CMI-RM和AudioBox的分数被组合为复合奖励，用于离线直接偏好优化。在重新编曲方面，音乐创作框架会规划并渲染候选编曲，评估提示遵循度和音乐质量，并运用基于ABC记谱法的掩码思维链来引导编辑。在Artificial Analysis音乐生成排行榜上，该模型排名接近Mureka V9.5。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Mureka-Synth unifica la\nsíntesis de canto e instrumentos",
-          "body": "Mureka-Synth usa un modelo de 1B-parameter para sintetizar canto e instrumentos con clonación de timbre zero-shot.",
-          "mini_headline": "Mureka-Synth une voz e instrumentos",
+          "headline": "MiguMusic V1.0 crea y rearregla\ncanciones completas",
+          "body": "Compone canciones estéreo a partir de letras y textos de estilo con un tokenizador de códigos semánticos y acústicos.",
+          "mini_headline": "MiguMusic V1.0, modelo de canción completa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los sintetizadores neuronales guiados por partitura para voces cantadas e instrumentos solistas han evolucionado como canales separados. Mureka-Synth es un Diffusion Transformer (DiT) de 1B-parameter entrenado con conditional flow matching sobre latentes VAE continuos, condicionado por notas MIDI discretas o contornos continuos de frecuencia fundamental (F0), que unifica ambos en un único modelo zero-shot con clonación expresiva del timbre a partir de referencias breves."
+                "x": "Generar canciones completas a partir de letras y descripciones de estilo requiere tokens de audio que sean predecibles en secuencias largas y que, a la vez, conserven suficiente detalle acústico para una síntesis estéreo de alta fidelidad. Para cumplir ambos requisitos, los autores presentan Dual-Objective Music Tokenizer (DoMT), un códec de doble libro de códigos entrenado conjuntamente para la predicción del siguiente token y la reconstrucción por flow matching. DoMT representa el contenido musical en un flujo semántico y el detalle acústico complementario en un flujo residual alineado; un modelo de lenguaje causal compartido predice ambos flujos en paralelo."
               },
               {
                 "t": "p",
-                "x": "Al compartir un espacio latente y una interfaz F0 entre canto, habla e instrumentos, permite convertir la interpretación de un instrumento en canto sin escribir MIDI, transformar un tarareo en una pista instrumental, pasar del habla al canto y convertir voces."
+                "x": "Los flujos generados se renderizan con dos transformers de difusión en cascada: el primero realiza una reconstrucción entre dominios hacia un latente de audio estéreo continuo, y el segundo, un refinamiento dentro del dominio para mejorar el timbre, los transitorios y el detalle espacial."
               },
               {
                 "t": "p",
-                "x": "En 92 canciones bilingües zero-shot (24 oyentes), Mureka-Synth alcanza 4.05 en similitud de timbre, 4.21 en calidad de audio y 4.14 en MOS general, frente a SoulX-Singer (3.17, 3.54 y 3.45). En 60 clips inéditos de instrumentos monofónicos (13 oyentes), logra un MOS de 4.39, 4.35 y 4.29 frente a TokenSynth, con un 100.0% de consistencia de timbre. Mureka-Synth (Distilled) reduce 11.9x el factor de tiempo real en single-GPU."
+                "x": "Las puntuaciones de SongBench, CMI-RM y AudioBox se combinan en una recompensa compuesta para la optimización directa de preferencias fuera de línea. Para los rearreglos, un entorno de creación musical planifica y renderiza arreglos candidatos, evalúa la fidelidad al prompt y la calidad musical, y aplica una cadena de pensamiento enmascarada en notación ABC para guiar las ediciones. En la clasificación de generación musical de Artificial Analysis, el modelo se sitúa cerca de Mureka V9.5."
               }
             ]
           }
@@ -1373,89 +1281,411 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Mureka-Synth\n노래·악기 합성을 통합",
-          "body": "Mureka-Synth는 1B-parameter 모델로 노래와 악기를 합성한다.",
-          "mini_headline": "Mureka-Synth, 노래·악기 합성 통합",
+          "headline": "MiguMusic V1.0\n전곡 생성·편곡까지",
+          "body": "의미·음향 코드북 토크나이저로 가사와 스타일 문구에서 스테레오 곡을 만든다.",
+          "mini_headline": "MiguMusic V1.0 전곡 생성 모델",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "노래 목소리와 솔로 악기를 위한 악보 기반 신경망 신시사이저는 그동안 별개의 파이프라인으로 발전해 왔다. Mureka-Synth는 이산적인 MIDI 음표나 연속적인 기본 주파수(F0) 윤곽을 조건으로, 연속 VAE 잠재 표현 위에서 조건부 flow matching으로 학습한 1B-parameter Diffusion Transformer(DiT)다. 두 영역을 zero-shot 모델 하나로 통합하고, 짧은 참조 음원만으로 표현력 있는 음색 복제를 해낸다."
+                "x": "가사와 스타일 설명으로 전곡을 생성하려면, 긴 시퀀스에서도 예측 가능하면서 고음질 스테레오 합성에 필요한 음향 디테일을 충분히 담은 오디오 토큰이 필요하다. 저자들은 두 요건을 함께 충족하려고 Dual-Objective Music Tokenizer(DoMT)를 제안한다. 다음 토큰 예측과 flow-matching 재구성을 함께 학습한 듀얼 코드북 코덱이다. DoMT는 음악적 내용을 의미 스트림에, 이를 보완하는 음향 디테일을 정렬된 잔차 스트림에 담는다. 공유된 인과 언어 모델이 두 스트림을 병렬로 예측한다."
               },
               {
                 "t": "p",
-                "x": "노래, 말소리, 악기가 하나의 잠재 공간과 F0 인터페이스를 공유하므로, MIDI 작성 없이 악기 연주를 노래로 바꾸거나 허밍을 악기 트랙으로 바꾸고, 말을 노래로 바꾸며, 음성 변환까지 할 수 있다."
+                "x": "생성된 스트림은 두 개의 연쇄 확산 트랜스포머로 렌더링한다. 첫 번째는 연속적인 스테레오 오디오 잠재 공간으로 도메인 간 재구성을, 두 번째는 음색과 트랜지언트, 공간감을 높이는 도메인 내 정제를 맡는다."
               },
               {
                 "t": "p",
-                "x": "이중 언어 zero-shot 곡 92개(청취자 24명)에서 Mureka-Synth는 SoulX-Singer(3.17, 3.54, 3.45)와 비교해 음색 유사도 4.05, 음질 4.21, 종합 MOS 4.14를 기록했다. 처음 접하는 단선율 악기 클립 60개(청취자 13명)에서는 TokenSynth와 비교해 MOS 4.39, 4.35, 4.29를 기록했고, 음색 일관성은 100.0%였다. Mureka-Synth (Distilled)는 single-GPU 실시간 계수를 11.9x 줄인다."
+                "x": "SongBench, CMI-RM, AudioBox 점수를 합친 복합 보상으로 오프라인 직접 선호 최적화를 수행한다. 편곡에서는 음악 제작 하네스가 후보 편곡을 계획·렌더링하고 프롬프트 준수도와 음악적 품질을 평가하며, ABC 표기법의 마스킹된 사고 사슬로 수정을 이끈다. Artificial Analysis 음악 생성 리더보드에서 이 모델은 Mureka V9.5에 근접한 순위를 기록했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mureka-Synth、\n歌声と楽器の合成を統合",
-          "body": "Mureka-Synthは1B-parameter モデルで歌声と楽器を合成する。",
-          "mini_headline": "Mureka-Synth、歌声と楽器を統合",
+          "headline": "MiguMusic V1.0\n全曲生成と編曲に対応",
+          "body": "意味と音響のコードブックを組むトークナイザーで、歌詞とスタイル文からステレオ曲を作る。",
+          "mini_headline": "MiguMusic V1.0、全曲生成モデル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "歌声とソロ楽器のための楽譜駆動型ニューラルシンセサイザーは、これまで別々のパイプラインとして発展してきた。Mureka-Synthは、離散的なMIDI ノートまたは連続的な基本周波数（F0）輪郭を条件に、連続VAE 潜在表現上でconditional flow matchingにより学習した1B-parameter Diffusion Transformer（DiT）だ。両者を一つのzero-shot モデルに統合し、短い参照音声から表現力豊かな音色クローンを行う。"
+                "x": "歌詞とスタイル記述から全曲を生成するには、長い系列でも予測しやすく、かつ高音質ステレオ合成に十分な音響ディテールを保つオーディオトークンが必要だ。この二つの要件を満たすため、著者らはDual-Objective Music Tokenizer（DoMT）を提案する。次トークン予測とフローマッチング再構成を同時に学習したデュアルコードブックのコーデックである。DoMTは音楽内容をセマンティックストリームに、補完的な音響ディテールを整列した残差ストリームに表現し、共有の因果言語モデルが両ストリームを並列に予測する。"
               },
               {
                 "t": "p",
-                "x": "歌声、話し声、楽器で一つの潜在空間とF0 インターフェースを共有することで、MIDI を打ち込まずに楽器演奏を歌声に変えたり、ハミングを楽器トラックにしたり、話し声を歌に変換したり、声質変換を行ったりできる。"
+                "x": "生成されたストリームは、二段のカスケード拡散トランスフォーマーでレンダリングされる。一段目は連続的なステレオオーディオ潜在表現へのクロスドメイン再構成を、二段目は音色、トランジェント、空間的ディテールを高めるドメイン内リファインメントを担う。"
               },
               {
                 "t": "p",
-                "x": "二言語のzero-shot 楽曲92曲（聴取者24人）で、Mureka-SynthはSoulX-Singer（3.17、3.54、3.45）に対し、音色類似度4.05、音質4.21、総合MOS 4.14を達成した。未知の単旋律楽器クリップ60本（聴取者13人）では、TokenSynthに対しMOS 4.39、4.35、4.29を達成し、音色一貫性は100.0%だった。Mureka-Synth (Distilled)はsingle-GPU でのリアルタイム係数を11.9x 削減する。"
+                "x": "SongBench、CMI-RM、AudioBoxのスコアを組み合わせた複合報酬で、オフラインの直接選好最適化を行う。編曲では、音楽制作ハーネスが候補アレンジを計画・レンダリングし、プロンプトへの忠実度と音楽的品質を評価したうえで、ABC記譜法によるマスク付き思考連鎖で編集を導く。Artificial Analysisの音楽生成リーダーボードでは、Mureka V9.5に迫る順位につけている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mureka-Synth\n统一歌声与乐器合成",
-          "body": "Mureka-Synth用1B-parameter 模型统一合成歌声与乐器。",
-          "mini_headline": "Mureka-Synth统一人声与乐器",
+          "headline": "MiguMusic V1.0\n可生成并重编完整歌曲",
+          "body": "它借助语义与声学双码本分词器，根据歌词和风格文本生成立体声歌曲。",
+          "mini_headline": "MiguMusic V1.0全曲生成模型",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "面向歌声与独奏乐器的乐谱驱动神经合成器，一直沿着各自独立的流程发展。Mureka-Synth是一个1B-parameter Diffusion Transformer（DiT），以离散MIDI 音符或连续基频（F0）轮廓为条件，在连续VAE 潜变量上通过条件流匹配训练而成，将二者统一到一个zero-shot 模型中，并能凭借简短参考音频实现富有表现力的音色克隆。"
+                "x": "根据歌词和风格描述生成完整歌曲，需要音频词元既能在长序列上保持可预测性，又保留足够的声学细节以实现高保真立体声合成。为同时满足这两项要求，作者提出了Dual-Objective Music Tokenizer（DoMT），这是一种针对下一词元预测和流匹配重建联合训练的双码本编解码器。DoMT用语义流表示音乐内容，用对齐的残差流表示互补的声学细节；一个共享的因果语言模型并行预测两路流。"
               },
               {
                 "t": "p",
-                "x": "歌声、语音和乐器共享同一潜空间与F0 接口，因而无需编写MIDI 即可把乐器演奏转成歌声、把哼唱转成乐器音轨，还能实现语音转歌声和声音转换。"
+                "x": "生成的流由两个级联扩散变换器渲染：第一个执行跨域重建，得到连续的立体声音频潜变量；第二个执行域内精修，提升音色、瞬态和空间细节。"
               },
               {
                 "t": "p",
-                "x": "在92首双语zero-shot 歌曲（24名听众）上，Mureka-Synth的音色相似度、音质和总体MOS 分别为4.05、4.21和4.14，对比SoulX-Singer为3.17、3.54和3.45。在60段未见过的单音乐器片段（13名听众）上，其MOS 分别为4.39、4.35和4.29，对比对象为TokenSynth，音色一致性达100.0%。Mureka-Synth (Distilled)将single-GPU 实时率降低11.9x 。"
+                "x": "SongBench、CMI-RM和AudioBox的分数被组合为复合奖励，用于离线直接偏好优化。在重新编曲方面，音乐创作框架会规划并渲染候选编曲，评估提示遵循度和音乐质量，并运用基于ABC记谱法的掩码思维链来引导编辑。在Artificial Analysis音乐生成排行榜上，该模型排名接近Mureka V9.5。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Mureka-Synth unifica la\nsíntesis de canto e instrumentos",
-          "body": "Mureka-Synth usa un modelo de 1B-parameter para sintetizar canto e instrumentos con clonación de timbre zero-shot.",
-          "mini_headline": "Mureka-Synth une voz e instrumentos",
+          "headline": "MiguMusic V1.0 crea y rearregla\ncanciones completas",
+          "body": "Compone canciones estéreo a partir de letras y textos de estilo con un tokenizador de códigos semánticos y acústicos.",
+          "mini_headline": "MiguMusic V1.0, modelo de canción completa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los sintetizadores neuronales guiados por partitura para voces cantadas e instrumentos solistas han evolucionado como canales separados. Mureka-Synth es un Diffusion Transformer (DiT) de 1B-parameter entrenado con conditional flow matching sobre latentes VAE continuos, condicionado por notas MIDI discretas o contornos continuos de frecuencia fundamental (F0), que unifica ambos en un único modelo zero-shot con clonación expresiva del timbre a partir de referencias breves."
+                "x": "Generar canciones completas a partir de letras y descripciones de estilo requiere tokens de audio que sean predecibles en secuencias largas y que, a la vez, conserven suficiente detalle acústico para una síntesis estéreo de alta fidelidad. Para cumplir ambos requisitos, los autores presentan Dual-Objective Music Tokenizer (DoMT), un códec de doble libro de códigos entrenado conjuntamente para la predicción del siguiente token y la reconstrucción por flow matching. DoMT representa el contenido musical en un flujo semántico y el detalle acústico complementario en un flujo residual alineado; un modelo de lenguaje causal compartido predice ambos flujos en paralelo."
               },
               {
                 "t": "p",
-                "x": "Al compartir un espacio latente y una interfaz F0 entre canto, habla e instrumentos, permite convertir la interpretación de un instrumento en canto sin escribir MIDI, transformar un tarareo en una pista instrumental, pasar del habla al canto y convertir voces."
+                "x": "Los flujos generados se renderizan con dos transformers de difusión en cascada: el primero realiza una reconstrucción entre dominios hacia un latente de audio estéreo continuo, y el segundo, un refinamiento dentro del dominio para mejorar el timbre, los transitorios y el detalle espacial."
               },
               {
                 "t": "p",
-                "x": "En 92 canciones bilingües zero-shot (24 oyentes), Mureka-Synth alcanza 4.05 en similitud de timbre, 4.21 en calidad de audio y 4.14 en MOS general, frente a SoulX-Singer (3.17, 3.54 y 3.45). En 60 clips inéditos de instrumentos monofónicos (13 oyentes), logra un MOS de 4.39, 4.35 y 4.29 frente a TokenSynth, con un 100.0% de consistencia de timbre. Mureka-Synth (Distilled) reduce 11.9x el factor de tiempo real en single-GPU."
+                "x": "Las puntuaciones de SongBench, CMI-RM y AudioBox se combinan en una recompensa compuesta para la optimización directa de preferencias fuera de línea. Para los rearreglos, un entorno de creación musical planifica y renderiza arreglos candidatos, evalúa la fidelidad al prompt y la calidad musical, y aplica una cadena de pensamiento enmascarada en notación ABC para guiar las ediciones. En la clasificación de generación musical de Artificial Analysis, el modelo se sitúa cerca de Mureka V9.5."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "umg-nventures-distrokid-filings",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "UMG·Sony 반대\nNVentures 증언거부",
+      "body": "레이블들은 NVentures가 가진 Suno 실사 자료가 사건과 관련 있다고 본다.",
+      "mini_headline": "UMG, NVentures 신청에 반박",
+      "tool": "Music",
+      "source": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+            "cap": "Photo Credit: Mariia Shalabaieva"
+          },
+          {
+            "t": "p",
+            "x": "Suno 관련 소환장을 취소해 달라는 Nvidia의 신청에 Universal Music이 반박했다. 별건인 UMG v. DistroKid 소송에서도 문서 제출 절차가 공식 개시됐다. 이 메이저 음반사는 “AI가 생성한(AI-generated) 저질 콘텐츠로 플랫폼을 뒤덮었다”는 혐의를 다투는 소송에서 유통사에 첫 문서 제출 요청을 보냈다고 확인했다."
+          },
+          {
+            "t": "p",
+            "x": "Suno Series C 투자에 참여한 NVentures는 앞서 Universal Music과 Sony Music의 증언 요구가 “부적절하다”고 반발했다. 메이저 음반사들은 NVentures의 Suno 실사, 투자 전 Suno 경영진과의 관계, 학습과 얽힌 사업·저작권 위험 정보가 중요하다며 물러서지 않는다. 이들은 “NVentures는 Suno 자체 파일에 없을 수도 있는 Suno의 인식에 관한 증거를 갖고 있다”고 적었다."
+          },
+          {
+            "t": "p",
+            "x": "NVentures가 낸 문서 6,324건도 “크게 부풀려졌다”고 지적했다. “제출된 6,324건 중 4,409건이 NVIDIA 내부 뉴스레터 이메일 한 통의 사본”이라는 것이다."
+          },
+          {
+            "t": "p",
+            "x": "Luke Evans 치안판사(Magistrate Judge)는 Mechanical Licensing Collective에서 스트리밍 수량 데이터를 받게 해 달라는 Suno의 신청을 받아들이라고 권고했다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "UMG and Sony oppose NVentures\nbid to quash Suno deposition",
+          "body": "The labels argue NVentures' Suno due diligence is relevant, while UMG served DistroKid its first document requests.",
+          "mini_headline": "UMG fights NVentures quash bid",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+                "cap": "Photo Credit: Mariia Shalabaieva"
+              },
+              {
+                "t": "p",
+                "x": "Universal Music has fired back against Nvidia’s motion to quash a Suno-related subpoena, and the distinct UMG v. DistroKid showdown’s document-production wheels are officially in motion: the major confirmed serving the distributor with an initial set of document-production requests in its suit over allegedly “flooding platforms with AI-generated slop.”"
+              },
+              {
+                "t": "p",
+                "x": "NVentures, a Suno Series C participant, had taken aim at Universal Music’s and Sony Music’s “inappropriate” deposition demand. The majors are adamant about the value of information concerning NVentures’ Suno due diligence, pre-investment relationship with Suno brass, and training-related business and copyright risks. “NVentures holds evidence of Suno’s state of mind that Suno’s own files may not contain,” they wrote."
+              },
+              {
+                "t": "p",
+                "x": "They called NVentures’ 6,324-document production “vastly overstated”: “4,409 of the 6,324 documents in the production are copies of one internal NVIDIA newsletter email.”"
+              },
+              {
+                "t": "p",
+                "x": "Separately, Magistrate Judge Luke Evans recommended approving Suno’s motion to compel stream-volume data from the Mechanical Licensing Collective."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "UMG·Sony 반대\nNVentures 증언거부",
+          "body": "레이블들은 NVentures가 가진 Suno 실사 자료가 사건과 관련 있다고 본다.",
+          "mini_headline": "UMG, NVentures 신청에 반박",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+                "cap": "Photo Credit: Mariia Shalabaieva"
+              },
+              {
+                "t": "p",
+                "x": "Suno 관련 소환장을 취소해 달라는 Nvidia의 신청에 Universal Music이 반박했다. 별건인 UMG v. DistroKid 소송에서도 문서 제출 절차가 공식 개시됐다. 이 메이저 음반사는 “AI가 생성한(AI-generated) 저질 콘텐츠로 플랫폼을 뒤덮었다”는 혐의를 다투는 소송에서 유통사에 첫 문서 제출 요청을 보냈다고 확인했다."
+              },
+              {
+                "t": "p",
+                "x": "Suno Series C 투자에 참여한 NVentures는 앞서 Universal Music과 Sony Music의 증언 요구가 “부적절하다”고 반발했다. 메이저 음반사들은 NVentures의 Suno 실사, 투자 전 Suno 경영진과의 관계, 학습과 얽힌 사업·저작권 위험 정보가 중요하다며 물러서지 않는다. 이들은 “NVentures는 Suno 자체 파일에 없을 수도 있는 Suno의 인식에 관한 증거를 갖고 있다”고 적었다."
+              },
+              {
+                "t": "p",
+                "x": "NVentures가 낸 문서 6,324건도 “크게 부풀려졌다”고 지적했다. “제출된 6,324건 중 4,409건이 NVIDIA 내부 뉴스레터 이메일 한 통의 사본”이라는 것이다."
+              },
+              {
+                "t": "p",
+                "x": "Luke Evans 치안판사(Magistrate Judge)는 Mechanical Licensing Collective에서 스트리밍 수량 데이터를 받게 해 달라는 Suno의 신청을 받아들이라고 권고했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "UMGとSonyが反論\nNVenturesの証言拒否",
+          "body": "NVenturesのSuno精査は重要とし、UMGはDistroKidに文書を請求した。",
+          "mini_headline": "UMG、NVenturesの申し立てに反対",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+                "cap": "Photo Credit: Mariia Shalabaieva"
+              },
+              {
+                "t": "p",
+                "x": "Universal Musicは、Suno関連の召喚状の取り消しを求めるNvidiaの申し立てに反論した。これとは別のUMG v. DistroKid訴訟でも、文書提出の手続きが正式に動き出した。同メジャーは「AI-generatedのスロップでプラットフォームをあふれさせた」とされる件をめぐる訴訟で、配信会社に最初の文書提出要求を送達したことを認めた。"
+              },
+              {
+                "t": "p",
+                "x": "SunoのSeries Cに参加したNVenturesは、Universal MusicとSony Musicによる証言録取の要求を「不適切」だと批判していた。メジャー側は、NVenturesによるSunoのデューデリジェンス、投資前のSuno幹部との関係、学習に関わる事業・著作権リスクについての情報の価値を強く主張している。「NVenturesは、Suno自身のファイルにはないかもしれないSunoの認識を示す証拠を持っている」と記した。"
+              },
+              {
+                "t": "p",
+                "x": "さらに、NVenturesの6,324件の文書提出は「大幅に誇張されている」とし、「提出された6,324件のうち4,409件は、NVIDIA社内ニュースレターのメール一通のコピーだ」と指摘した。"
+              },
+              {
+                "t": "p",
+                "x": "これとは別に、Luke Evans治安判事（Magistrate Judge）は、Mechanical Licensing Collectiveからストリーム数データの提出を求めるSunoの申し立てを認めるよう勧告した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "UMG与Sony反对\nNVentures免于作证",
+          "body": "厂牌称NVentures的Suno尽调相关，UMG向DistroKid提出首批文件请求。",
+          "mini_headline": "UMG反对NVentures撤销申请",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+                "cap": "Photo Credit: Mariia Shalabaieva"
+              },
+              {
+                "t": "p",
+                "x": "Universal Music对Nvidia撤销一项Suno相关传票的动议作出回击；另一桩UMG v. DistroKid诉讼的文件披露程序也已正式启动：这家主要唱片公司确认，已在其指控对方“用AI生成（AI-generated）的垃圾内容淹没平台”的诉讼中，向该发行商送达了首批文件披露请求。"
+              },
+              {
+                "t": "p",
+                "x": "作为Suno Series C轮投资参与方，NVentures此前抨击Universal Music和Sony Music的取证要求“不恰当”。几大唱片公司坚称，有关NVentures对Suno的尽职调查、投资前与Suno高层的关系，以及训练相关的商业和版权风险的信息具有价值。他们写道：“NVentures掌握着Suno自身文件中可能没有的、关于Suno主观意图的证据。”"
+              },
+              {
+                "t": "p",
+                "x": "他们称NVentures提交的6,324份文件“严重夸大”：“在提交的6,324份文件中，有4,409份是同一封NVIDIA内部通讯邮件的副本。”"
+              },
+              {
+                "t": "p",
+                "x": "另外，治安法官（Magistrate Judge）Luke Evans建议批准Suno的动议，要求Mechanical Licensing Collective提供流媒体播放量数据。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "UMG y Sony rechazan el intento\nde NVentures de evitar declarar",
+          "body": "Los sellos ven relevante la diligencia debida de NVentures sobre Suno; UMG envió a DistroKid sus primeras peticiones.",
+          "mini_headline": "UMG se opone a NVentures",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+                "cap": "Photo Credit: Mariia Shalabaieva"
+              },
+              {
+                "t": "p",
+                "x": "Universal Music ha respondido a la moción de Nvidia para anular una citación relacionada con Suno, y en el litigio independiente UMG v. DistroKid ya se ha puesto en marcha oficialmente la producción de documentos: la discográfica confirmó que entregó a la distribuidora una primera serie de solicitudes de documentos en su demanda por, supuestamente, “inundar las plataformas con basura generada por AI (AI-generated)”."
+              },
+              {
+                "t": "p",
+                "x": "NVentures, participante en la Series C de Suno, había criticado como “inapropiada” la solicitud de declaración de Universal Music y Sony Music. Las discográficas insisten en el valor de la información sobre la diligencia debida de NVentures respecto a Suno, su relación previa a la inversión con la cúpula de Suno y los riesgos empresariales y de derechos de autor vinculados al entrenamiento. “NVentures tiene pruebas del estado mental de Suno que quizá no contengan los propios archivos de Suno”, escribieron."
+              },
+              {
+                "t": "p",
+                "x": "Calificaron la producción de 6,324 documentos de NVentures como “muy exagerada”: “4,409 de los 6,324 documentos de la producción son copias de un único correo de un boletín interno de NVIDIA”."
+              },
+              {
+                "t": "p",
+                "x": "Por otra parte, el Magistrate Judge Luke Evans recomendó aprobar la moción de Suno para obligar al Mechanical Licensing Collective a entregar datos de volumen de streams."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "UMG·Sony 반대\nNVentures 증언거부",
+          "body": "레이블은 NVentures의 Suno 실사 자료가 사건과 관련 있다고 주장한다.",
+          "mini_headline": "UMG, NVentures 신청에 반박",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+                "cap": "Photo Credit: Mariia Shalabaieva"
+              },
+              {
+                "t": "p",
+                "x": "Universal Music이 Suno 관련 소환장을 취소해 달라는 Nvidia의 신청에 반박했다. 이와 별개인 UMG v. DistroKid 소송에서도 문서 제출 절차가 공식적으로 시작됐다. 이 메이저 음반사는 “AI가 생성한(AI-generated) 저질 콘텐츠로 플랫폼을 뒤덮었다”는 혐의를 다투는 소송에서 유통사에 첫 문서 제출 요청을 보냈다고 확인했다."
+              },
+              {
+                "t": "p",
+                "x": "Suno Series C 투자에 참여한 NVentures는 앞서 Universal Music과 Sony Music의 증언 요구가 “부적절하다”고 반발했다. 메이저 음반사들은 NVentures의 Suno 실사, 투자 전 Suno 경영진과의 관계, 학습 관련 사업·저작권 위험에 관한 정보가 중요하다는 입장을 굽히지 않는다. 이들은 “NVentures는 Suno 자체 파일에 없을 수도 있는 Suno의 인식에 관한 증거를 갖고 있다”고 적었다."
+              },
+              {
+                "t": "p",
+                "x": "이들은 NVentures가 제출한 6,324건의 문서가 “크게 부풀려졌다”며 “제출된 6,324건 중 4,409건이 NVIDIA 내부 뉴스레터 이메일 한 통의 사본”이라고 지적했다."
+              },
+              {
+                "t": "p",
+                "x": "한편 Luke Evans 치안판사(Magistrate Judge)는 Mechanical Licensing Collective에서 스트리밍 수량 데이터를 제출받게 해 달라는 Suno의 신청을 승인하라고 권고했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "UMGとSonyが反論\nNVenturesの証言拒否",
+          "body": "NVenturesのSuno精査は重要とし、UMGはDistroKidに文書を請求した。",
+          "mini_headline": "UMG、NVenturesの申し立てに反対",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+                "cap": "Photo Credit: Mariia Shalabaieva"
+              },
+              {
+                "t": "p",
+                "x": "Universal Musicは、Suno関連の召喚状の取り消しを求めるNvidiaの申し立てに反論した。これとは別のUMG v. DistroKid訴訟でも、文書提出の手続きが正式に動き出した。同メジャーは「AI-generatedのスロップでプラットフォームをあふれさせた」とされる件をめぐる訴訟で、配信会社に最初の文書提出要求を送達したことを認めた。"
+              },
+              {
+                "t": "p",
+                "x": "SunoのSeries Cに参加したNVenturesは、Universal MusicとSony Musicによる証言録取の要求を「不適切」だと批判していた。メジャー側は、NVenturesによるSunoのデューデリジェンス、投資前のSuno幹部との関係、学習に関わる事業・著作権リスクについての情報の価値を強く主張している。「NVenturesは、Suno自身のファイルにはないかもしれないSunoの認識を示す証拠を持っている」と記した。"
+              },
+              {
+                "t": "p",
+                "x": "さらに、NVenturesの6,324件の文書提出は「大幅に誇張されている」とし、「提出された6,324件のうち4,409件は、NVIDIA社内ニュースレターのメール一通のコピーだ」と指摘した。"
+              },
+              {
+                "t": "p",
+                "x": "これとは別に、Luke Evans治安判事（Magistrate Judge）は、Mechanical Licensing Collectiveからストリーム数データの提出を求めるSunoの申し立てを認めるよう勧告した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "UMG与Sony反对\nNVentures免于作证",
+          "body": "厂牌称NVentures的Suno尽调相关，UMG向DistroKid提出首批文件请求。",
+          "mini_headline": "UMG反对NVentures撤销申请",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+                "cap": "Photo Credit: Mariia Shalabaieva"
+              },
+              {
+                "t": "p",
+                "x": "Universal Music对Nvidia撤销一项Suno相关传票的动议作出回击；另一桩UMG v. DistroKid诉讼的文件披露程序也已正式启动：这家主要唱片公司确认，已在其指控对方“用AI生成（AI-generated）的垃圾内容淹没平台”的诉讼中，向该发行商送达了首批文件披露请求。"
+              },
+              {
+                "t": "p",
+                "x": "作为Suno Series C轮投资参与方，NVentures此前抨击Universal Music和Sony Music的取证要求“不恰当”。几大唱片公司坚称，有关NVentures对Suno的尽职调查、投资前与Suno高层的关系，以及训练相关的商业和版权风险的信息具有价值。他们写道：“NVentures掌握着Suno自身文件中可能没有的、关于Suno主观意图的证据。”"
+              },
+              {
+                "t": "p",
+                "x": "他们称NVentures提交的6,324份文件“严重夸大”：“在提交的6,324份文件中，有4,409份是同一封NVIDIA内部通讯邮件的副本。”"
+              },
+              {
+                "t": "p",
+                "x": "另外，治安法官（Magistrate Judge）Luke Evans建议批准Suno的动议，要求Mechanical Licensing Collective提供流媒体播放量数据。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "UMG y Sony rechazan el intento\nde NVentures de evitar declarar",
+          "body": "Los sellos ven relevante la diligencia debida de NVentures sobre Suno; UMG envió a DistroKid sus primeras peticiones.",
+          "mini_headline": "UMG se opone a NVentures",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+                "cap": "Photo Credit: Mariia Shalabaieva"
+              },
+              {
+                "t": "p",
+                "x": "Universal Music ha respondido a la moción de Nvidia para anular una citación relacionada con Suno, y en el litigio independiente UMG v. DistroKid ya se ha puesto en marcha oficialmente la producción de documentos: la discográfica confirmó que entregó a la distribuidora una primera serie de solicitudes de documentos en su demanda por, supuestamente, “inundar las plataformas con basura generada por AI (AI-generated)”."
+              },
+              {
+                "t": "p",
+                "x": "NVentures, participante en la Series C de Suno, había criticado como “inapropiada” la solicitud de declaración de Universal Music y Sony Music. Las discográficas insisten en el valor de la información sobre la diligencia debida de NVentures respecto a Suno, su relación previa a la inversión con la cúpula de Suno y los riesgos empresariales y de derechos de autor vinculados al entrenamiento. “NVentures tiene pruebas del estado mental de Suno que quizá no contengan los propios archivos de Suno”, escribieron."
+              },
+              {
+                "t": "p",
+                "x": "Calificaron la producción de 6,324 documentos de NVentures como “muy exagerada”: “4,409 de los 6,324 documentos de la producción son copias de un único correo de un boletín interno de NVIDIA”."
+              },
+              {
+                "t": "p",
+                "x": "Por otra parte, el Magistrate Judge Luke Evans recomendó aprobar la moción de Suno para obligar al Mechanical Licensing Collective a entregar datos de volumen de streams."
               }
             ]
           }

@@ -6818,6 +6818,137 @@
           "x": "Cedars-Sinai는 5월 Epic과 플랫폼을 통합했다. 도입 여섯 달 만에 OpenEvidence 질의의 60% 이상이 EHR의 맥락 근거로 처리된다."
         }
       ]
+    },
+    "medicine/mit-kaiser-pregnancy-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "MIT의 Abdul Latif Jameel Clinic for Machine Learning in Health와 Kaiser Permanente Northern California 연구팀이 AI로 임신 중 산모의 위험을 더 정확하게 감지할 수 있는지 살폈다. 초기 결과는 Nature Communications Health에 실렸다."
+        },
+        {
+          "t": "p",
+          "x": "모델은 Kaiser Permanente Northern California가 10년간 모은 400,000건 넘는 임신 데이터로 학습했다. 다루는 위험 범주는 전자간증, 임신성 고혈압, 임신성 당뇨, 조산, 사산, 태반 조기 박리, 부당경량아 등 일곱 가지다. 검증에는 NIH ‘All of Us’ 프로젝트의 더 작은 데이터셋을 썼다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 혈압을 꾸준히 재면 예측력이 크게 오를 수 있고, 임신성 당뇨·전자간증·임신성 고혈압 예측은 경제성과 임상 효과를 함께 갖출 수 있다고 봤다. 다만 일부 데이터는 흑인 여성의 임신성 고혈압처럼 특정 인구 집단의 합병증을 과소 예측했다."
+        },
+        {
+          "t": "p",
+          "x": "초기 모델은 아직 진료실에 들일 단계가 아니다. Marzyeh Ghassemi는 다음 단계로 병원 시스템 안에서 임상시험을 진행하길 기대한다."
+        }
+      ]
+    },
+    "medicine/llm-trial-recruitment-narratives": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+          "cap": "Fig. 1"
+        },
+        {
+          "t": "p",
+          "x": "임상시험은 새 치료법을 검증하는 주된 방법이지만, 상당수는 피험자를 충분히 모으지 못해 실패한다. 지금은 연구자가 환자 기록을 일일이 검토해 피험자를 찾는데, 느리고 시간이 많이 든다. 연구진은 임상 서술로 피험자 선별을 돕는 대규모 언어 모델을 개발하려 했다."
+        },
+        {
+          "t": "p",
+          "x": "긴 문서를 다룰 때 LLMs가 겪는 ‘Lost in the Middle’ 문제를 줄이려고 연구진은 원래의 긴 컨텍스트, 개체명 인식 기반 추출 요약, 검색 증강 생성(RAG) 세 가지 전략을 비교했다. 평가에는 2018 n2c2 Track 1 벤치마크 데이터셋을 썼다."
+        },
+        {
+          "t": "p",
+          "x": "가장 높은 micro-F1 점수는 RAG를 적용한 MedGemma-27B-it 모델의 91.2%였다. 전체 노트를 쓸 때보다 결정당 지연 시간은 47%, 총 GPU-hours는 61% 줄었다. 저자들은 RAG를 갖춘 생성형 LLMs가 임상시험 모집에 보탬이 될 수 있지만, 실제로 도입할 때는 효율과 컴퓨팅 비용을 함께 따져야 한다고 결론지었다."
+        }
+      ]
+    },
+    "medicine/darpa-triage-challenge-robots": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+          "cap": "Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "DARPA Triage Challenge는 사상자를 찾아 부상 정도를 평가하고, 인간 의료진이 누구부터 구할지 판단하도록 돕는 드론과 지상 로봇을 겨루는 대회였다. $1.5 million 대상은 맞춤형 드론과 Boston Dynamics의 Spot 로봇개 세 대를 묶은 University of Maryland 팀 RoboScout가 차지했다. 결선은 2026년 11월 5일부터 13일까지 텍사스주 College Station 인근 Disaster City에서 열렸다."
+        },
+        {
+          "t": "p",
+          "x": "드론은 사상자마다 색깔 핀을 찍어 현장 지도를 그리고, Spot 로봇개는 건물 안과 차량 아래를 뒤진다. 한 로봇개는 두 미터 떨어진 곳에서 4K 카메라로 피부색 변화를 읽어 심박수를 잰다. 모은 정보는 모두 실제 외상 통계로 학습한 팀의 트리아지 AI ‘Morty’로 들어간다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+          "cap": "대회 기간 로봇들은 인간 의료진과 함께 움직였다. Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "RoboScout와 의료진은 사상자를 하나도 빠짐없이 찾았지만, 의료진만으로는 절반가량을 찾는 데 그쳤다. 팀은 회차마다 40퍼센트 가까이를 수동 조종으로 진행했다. Derek Paley는 “자율 운용이라도 사람의 감독이 필요하다”고 말했다."
+        }
+      ]
+    },
+    "medicine/mayo-cholangio-rna-subtyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+          "cap": "Getty"
+        },
+        {
+          "t": "p",
+          "x": "Mayo Clinic 연구진이 담관암(cholangiocarcinoma)의 분자 아형을 가르는 방법을 내놨다. 이 방법을 쓰면 더 많은 환자 집단을 연구하고 더 효과적인 치료법을 찾기가 수월해질 수 있다. 연구 결과는 Mayo Clinic Proceedings에 실렸다."
+        },
+        {
+          "t": "p",
+          "x": "개념 증명 연구에서 모델은 Mayo Clinic과 중국 Fudan University에서 치료받은 환자 249명의 종양 데이터로, 기존에는 35,000개가 넘는 분자 측정값으로 밝혀내던 담관암 종양 유형을 RNA 측정값 20개로 근사했다. 정확도는 약 84%였다."
+        },
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+          "cap": "Rory Smoot, M.D."
+        },
+        {
+          "t": "p",
+          "x": "책임저자 Rory Smoot, M.D.는 “기존 정보를 단순화해 기관 간에 공유하도록 돕는 방법을 만들고 싶었다”고 말했다. 여러 연구 기관에서 널리 쓸 수 있을지는 추가 검증을 거쳐야 판단할 수 있다."
+        }
+      ]
+    },
+    "medicine/cambridge-kidney-ct-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+          "cap": "연구진은 이 AI 도구가 “사람들이 이미 다른 이유로 스캔을 받을 때 신장암을 기회 검진 방식으로 찾는 일을 가능하게 할 수 있다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "새 인공지능(AI) 도구가 증상이 나타나기 전에 신장암을 찾아낼 수 있다고 연구진은 밝혔다. UK에서 해마다 약 14,500명이 이 병을 진단받지만 아직 검진 도구가 없고, 환자의 87%는 증상이 없다."
+        },
+        {
+          "t": "p",
+          "x": "University of Cambridge 연구진이 개발한 AI 도구는 시험 CT 스캔에서 신장암 사례를 하나도 놓치지 않았다. 의사들은 보통 조영제를 주사한 조영증강 CT를 쓰지만, 새 도구는 일반 CT 스캔으로도 신장암을 정확히 짚어 내 검사가 더 빠르고 싸진다."
+        },
+        {
+          "t": "p",
+          "x": "Nature Health에 실린 연구를 보면, 연구진은 CT 스캔 1,300건으로 도구를 학습시킨 뒤 증상 없는 3,999명의 스캔에 적용했다. 이 중 열세 명이 신장암으로 확인됐는데, AI는 13건을 모두 맞혔다."
+        },
+        {
+          "t": "p",
+          "x": "Early Cancer Institute의 Dr Zeyu Gao는 “초기 신장암은 대부분 증상이 없어 일찍 발견하기 어렵지만, 우리 접근법은 AI가 너무 늦기 전에 이를 찾는 데 도움이 될 수 있음을 보여 준다”고 말했다."
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+          "cap": "Dr Mireia Crispin-Ortuzar는 다른 건강 문제로 찍은 스캔이 앞으로 신장 스캔 구실까지 할 수 있다고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Prof Grant Stewart는 AI를 분류(트리아지) 도구로 쓰면 “의사가 암이 의심되는 스캔에 집중할 수 있다”고 말했다. Kidney Cancer UK는 널리 도입하기 전에 검증이 더 필요하다는 입장이다."
+        }
+      ]
     }
   }
 }

@@ -1,6 +1,31 @@
-{"date":"2026-12-05","section":"gadgets","media":[
-{"id":"qualcomm-ai-coprocessor-mwc27","type":"image","src":"pipeline/media/qualcomm-ai-coprocessor-mwc27.jpg"},
-{"id":"china-robot-emotion-offswitch","type":"image","src":"pipeline/media/china-robot-emotion-offswitch.jpg"},
-{"id":"meta-muse-smartphone-weigh","type":"image","src":"pipeline/media/meta-muse-smartphone-weigh.jpg"},
-{"id":"eth-apple-roam-robotdog-alps","type":"video","src":"pipeline/media/eth-apple-roam-robotdog-alps.mp4","poster":"pipeline/media/eth-apple-roam-robotdog-alps.jpg"}
-]}
+{
+  "date": "2026-12-06",
+  "section": "gadgets",
+  "media": [
+    {
+      "id": "chamberlain-myq-ai-terms",
+      "type": "image",
+      "src": "pipeline/media/chamberlain-myq-ai-terms.jpg"
+    },
+    {
+      "id": "acer-googlebook14-glowbar",
+      "type": "image",
+      "src": "pipeline/media/acer-googlebook14-glowbar.jpg"
+    },
+    {
+      "id": "xda-26b-phone-assistant",
+      "type": "image",
+      "src": "pipeline/media/xda-26b-phone-assistant.jpg"
+    },
+    {
+      "id": "mercedes-meta-glasses-car",
+      "type": "image",
+      "src": "pipeline/media/mercedes-meta-glasses-car.jpg"
+    },
+    {
+      "id": "recomputer-rk3576-npu",
+      "type": "image",
+      "src": "pipeline/media/recomputer-rk3576-npu.jpg"
+    }
+  ]
+}

@@ -9090,6 +9090,97 @@
           "x": "6月，特朗普（Trump）总统签署第14412号行政令（“Securing the Nation Against Advanced Cryptographic Attacks”，《保护国家免受高级密码攻击》），以加快国家向后量子密码就绪状态的转型；此后政府进一步加速这项工作，召集SI开发商、云服务商、芯片制造商和关键基础设施提供商共同参与。"
         }
       ]
+    },
+    "politics/openai-anthropic-nsa-crypto-disclosure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+          "cap": "一部显示OpenAI和Anthropic标志的智能手机"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI和Anthropic表示，促使美国国家安全局（NSA）发布加密相关警告的发现出自它们之手。两家公司在联合声明中称，它们各自独立发现了部分保护敏感数据的系统存在弱点。NSA表示，这些弱点可能对网络安全构成“重大威胁”，但强调目前不存在“直接且广泛的威胁”。"
+        },
+        {
+          "t": "p",
+          "x": "两家公司未透露现有加密可能如何被攻破，但表示这些弱点存在于底层数学之中，且一直存在，是在测试尚未发布的AI模型时发现的。两家公司称，它们坚决支持NSA加快向后量子密码迁移的呼吁，正将自身的迁移提前至2027年上半年，并已加强对其能力最强模型的安全防护。"
+        },
+        {
+          "t": "p",
+          "x": "英国首相府（Downing Street）表示“没有迫在眉睫的风险”，首相安迪·伯纳姆则表示，对于AI的发展速度，“我们都需要关注”，但不必“惊慌”。"
+        }
+      ]
+    },
+    "politics/nvidia-taiwan-export-review": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nvidia Corp表示，正在重新评估在台湾的部分产品出货是否符合美国法律。目前，外界围绕其最先进的AI芯片如何在美国出口限制下流入中国的审视日益加强。Nvidia在一份监管文件中表示，由于发现内部控制存在“重大缺陷”，将推迟发布季度财报。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+          "cap": "图片：Reuters"
+        },
+        {
+          "t": "p",
+          "x": "Bloomberg News上月报道，包括一台被追溯至Gigabyte Technology Co的GB300 NVL72机架在内的Blackwell半导体，被安装在上海一处数据中心。Gigabyte表示，该机架凭台湾出口许可证运往一家马来西亚客户。台湾经济部表示，正考虑扩大对先进芯片的出口管制。Nvidia报告称，在截至10月25日的三个月里，来自总部位于台湾的客户的收入为303亿美元。"
+        }
+      ]
+    },
+    "politics/tumbler-ridge-chatgpt-logs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+          "cap": "一名男子在临时纪念点低头默哀，树周围的地上摆满了花束。"
+        },
+        {
+          "t": "p",
+          "x": "负责B.C.省坦布勒岭（Tumbler Ridge）大规模枪击案诉讼的一名U.S.联邦法官，驳回了OpenAI要求将ChatGPT与枪手杰西·范鲁特塞拉尔（Jesse Van Rootselaar）之间的通信保密的请求。OpenAI此前援引了RCMP正在进行的调查、U.S.《存储通信法》（Stored Communications Act）以及B.C.省的隐私法。"
+        },
+        {
+          "t": "p",
+          "x": "U.S.法官杰奎琳·科利（Jacqueline Corley）表示，OpenAI未能证明“继续保密”的充分理由足以压倒公共利益，因此只允许范围很小的删改。与制造武器和爆炸物有关的操作和战术指导，以及涉及第三方（尤其是未成年人）的某些可识别信息，可以继续封存。科利表示，RCMP和B.C.省其他任何政府机构都没有请求封存，省政府则表示反对。"
+        },
+        {
+          "t": "p",
+          "x": "原告将于12月8日在公开案卷中提交修改后的诉状，其中包括对ChatGPT通信内容的大量引用。完整记录将通过单独程序，确定哪些部分可以继续封存。"
+        }
+      ]
+    },
+    "politics/uk-mps-datacentre-planning-inquiry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "英国下议院数据中心国家政策声明委员会（National Policy Statement for Data Centres Committee）发起证据征集，审查政府针对具有国家重要意义的数据中心开发项目提出的规划框架。MPs正在询问拟议的100 MW门槛是否设定得当，并就电网容量与电费、余热、用水以及野生动物和绿化带（Green Belt）保护征集证据。"
+        },
+        {
+          "t": "p",
+          "x": "他们还希望确认开发商所宣传的就业和经济效益是否站得住脚。委员会主席Toby Perkins MP表示：“数据中心对于AI和英国数字经济的增长至关重要……但建设更多数据中心将面临艰难抉择。”书面证据的提交截止日期为12月21日；政府自身的咨询将于1月8日结束。"
+        }
+      ]
+    },
+    "politics/politics-raw-story-openai-dmca": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "一家联邦上诉法院周五恢复了新闻出版商Raw Story及其子公司AlterNet提起的诉讼，该诉讼指控OpenAI非法使用其报道训练ChatGPT。在一份25页的裁决中，Second Circuit（联邦第二巡回上诉法院）认定下级法院错误驳回了两家媒体2024年的起诉。起诉称OpenAI删除了包括文章标题和作者姓名在内的版权管理信息（CMI），违反了Digital Millennium Copyright Act（《数字千年版权法》）。"
+        },
+        {
+          "t": "p",
+          "x": "法院认定，删除CMI本身即构成DMCA下的损害，因此出版商具有起诉资格。该命令并非对案件实体问题的最终裁决，案件被发回Southern District of New York（纽约南区联邦地区法院）。Raw Story发行人Wendy Greenlaw称这“不仅是Raw Story的胜利，也是独立新闻业的胜利”。OpenAI未立即回应置评请求。"
+        },
+        {
+          "t": "p",
+          "x": "裁决由U.S.巡回法官Richard Wesley撰写，法官Dennis Jacobs和Eunice Lee附议。U.S.地区法官Colleen McMahon曾于2024年11月驳回该起诉。"
+        }
+      ]
     }
   }
 }

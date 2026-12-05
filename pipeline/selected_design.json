@@ -1,102 +1,101 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "design",
-  "selected_by": "curator (user deferred)",
   "items": [
     {
-      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-      "source": "The Decoder",
+      "title": "Free, fully local AI motion capture 'RGB MoCap' turns video into 3D animation with Blender/UE links (完全ローカルで動く無料AIモーションキャプチャ「RGB MoCap」)",
+      "url": "https://cginterest.com/2026/12/05/rgb-mocap/",
+      "source": "CGinterest",
       "category": "render",
       "tool": "KeyShot",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-04T17:56:52+00:00",
-      "og_image": null,
-      "excerpt": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds, with pricing starting at $0.015 per image.",
-      "rationale": "New model release: FLUX 3.1 edits a 1MP image in about three seconds and goes up to 16MP, starting at $0.015 per image. That changes the speed and cost of image iteration for designers right away. It is a different release from the 12-03 TEXTUR 1 garment model."
+      "published_iso": "2026-12-05T20:04:00+09:00",
+      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d.webp",
+      "excerpt": "toyxyz's free Windows app uses AI to convert ordinary camera footage of people into 3D animation, exporting to Blender and Unreal Engine (off-list outlet; render had no fresher on-list model).",
+      "rationale": "New free, local tool: designers and animators can get mocap from plain video into Blender/UE tomorrow, no suit or cloud fees."
     },
     {
-      "title": "프레젠테이션 제작 73분→9분…미리캔버스, ‘AI 커넥터’ 출시",
-      "url": "https://zdnet.co.kr/view/?no=20261203102438",
-      "source": "ZDNet Korea",
-      "category": "workflow",
-      "tool": "AI Workflow",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "published_iso": "2026-12-03T10:24:38+09:00",
-      "og_image": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-      "excerpt": "미리디의 미리캔버스가 MCP 기반 ‘AI 커넥터’를 정식 출시해 챗GPT·클로드 대화창에서 미리캔버스 템플릿으로 디자인을 제작·편집할 수 있게 했다. 회사는 프레젠테이션 제작 시간이 73분에서 9분으로 줄었다고 밝혔다.",
-      "rationale": "GA launch: Korea's major template design tool now works inside ChatGPT and Claude through an MCP connector, letting users build and edit designs from the chat window. The company says presentation work drops from 73 to 9 minutes."
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Ai2 / Hugging Face",
+      "category": "render",
+      "tool": "KeyShot",
+      "accent": "#3b6bff",
+      "motif": "sphere",
+      "published_iso": "2026-12-03T15:55:32Z",
+      "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+      "excerpt": "Ai2 released Molmo 3, an open VLM with training data and code that can ground and reason about 3D scenes from images (uncarded fallback per planner).",
+      "rationale": "Primary-source open release: a fully open VLM that grounds and reasons about 3D scenes, a new building block for spatial/3D design tooling."
     },
     {
-      "title": "How to prevent drift in your design system",
-      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-      "source": "Figma Blog",
+      "title": "AI drawing-check app built on veteran know-how deployed at Kanagawa Kiki (熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入)",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+      "source": "MONOist (ITmedia)",
+      "category": "cad",
+      "tool": "Text-to-CAD",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "published_iso": "2026-12-04T11:00:00Z",
+      "og_image": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg",
+      "excerpt": "Accela Technology's multimodal gen-AI app checks engineering drawings against approved past drawings, specs and expert judgement rules to speed design review (off-list; cad had no fresh on-list item).",
+      "rationale": "Real deployment of multimodal AI for engineering drawing review: a concrete case of AI encoding expert design-check rules."
+    },
+    {
+      "title": "The designer you can't afford to cut",
+      "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
+      "source": "UX Collective",
       "category": "tokens",
       "tool": "Design Tokens",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "published_iso": "2026-12-03T15:46:47+00:00",
-      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format",
-      "excerpt": "Generated code can look right while losing the connections that make a design system maintainable; Figma lays out how to make sure coding agents use your actual components, variables and tokens.",
-      "rationale": "Primary-source guidance from Figma on keeping coding agents tied to the real components, variables and tokens. Design-system teams can act on it tomorrow."
+      "published_iso": "2026-12-02T22:16:37Z",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+      "excerpt": "Author tested an AI design-system auditor (white-on-white approved colours, a correctly-working toggle) and argues its failures show which design judgement can't be cut. Date from RSS (site Cloudflare-blocked); barely inside window.",
+      "rationale": "Concrete test of an AI design-system auditor and its failure modes; tells teams where human review must stay in the token/system loop."
     },
     {
-      "title": "Google explains how its gradient redesign is focused on ‘energy’",
-      "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/",
-      "source": "9to5Google",
-      "category": "tokens",
-      "tool": "Design Tokens",
-      "accent": "#3b6bff",
-      "motif": "swatch",
-      "published_iso": "2026-12-02T23:15:23+00:00",
-      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&resize=1200,628",
-      "excerpt": "Google Design detailed its “most comprehensive design overhaul in a decade,” a unified visual language for the AI era built on hue-shifted gradients, dynamic icons and refined typography led by the new gradient G.",
-      "rationale": "Google Design's largest overhaul in a decade is a visual language built for the AI era, with hue-shifted gradients, dynamic icons and new typography. It is a reference system that will shape how designers treat AI surfaces. Second tokens card, so it uses palette accent #3b6bff."
-    },
-    {
-      "title": "How we secure Figma’s multiplayer agent platform",
-      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-      "source": "Figma Blog",
-      "category": "figma",
-      "tool": "Figma",
-      "accent": "#0070f3",
+      "title": "Handwritten fonts are making a comeback, and it's all thanks to AI",
+      "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+      "source": "Creative Bloq",
+      "category": "workflow",
+      "tool": "AI Workflow",
+      "accent": "#ff5a4d",
       "motif": "frame",
-      "published_iso": "2026-12-02T22:45:00+00:00",
-      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
-      "excerpt": "Figma explains how it sandboxes and limits AI agents that act on behalf of users inside shared, multiplayer design files, isolating untrusted agent code while letting it edit the canvas.",
-      "rationale": "Primary-source disclosure of how Figma isolates and limits agents editing shared files, which is what teams need to know before letting agents loose on a multiplayer canvas. This is the backfill for the Verge reframing explainer, which the cross-section scan flagged (World Labs Atlas ran in games on 11-08). It makes a second Figma Blog card, the outlet maximum."
+      "published_iso": "2026-12-05T12:00:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg",
+      "excerpt": "Monotype's Jordan Bell on how AI-generated sameness is driving demand for handwritten, imperfect typefaces.",
+      "rationale": "Monotype-sourced type-trend signal: AI sameness pushing brands toward handwritten faces; informs typeface choices now."
     }
   ],
   "dedup": {
     "checks": {
-      "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/": {
+      "https://cginterest.com/2026/12/05/rgb-mocap/": {
         "verdict": "new",
-        "nearest": "https://bfl.ai/blog/textur1-graswald",
+        "nearest": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
         "new_action": ""
       },
-      "https://zdnet.co.kr/view/?no=20261203102438": {
+      "https://huggingface.co/blog/allenai/molmo3": {
         "verdict": "new",
-        "nearest": "https://dataconomy.com/2026/11/25/canva-opens-design-tools-to-ai-agents-and-developers/",
+        "nearest": "https://huggingface.co/blog/3d-lora-finetuning",
         "new_action": ""
       },
-      "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/": {
+      "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html": {
         "verdict": "new",
-        "nearest": "https://uxdesign.cc/ai-prototyping-inside-your-design-system-a-hands-on-guide-for-design-product-teams-44825904c08d",
+        "nearest": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/",
         "new_action": ""
       },
-      "https://9to5google.com/2026/12/02/google-gradient-redesign/": {
+      "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb": {
+        "verdict": "new",
+        "nearest": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+        "new_action": ""
+      },
+      "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
-      },
-      "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/": {
-        "verdict": "new",
-        "nearest": "https://www.figma.com/release-notes/?title=manage-an-allowlist-of-approved-oauth-apps-including-mcp-clients",
-        "new_action": ""
       }
     },
-    "note": "Dropped per the binding brief: #3 BOT VFX 'Young Washington' (movies, 11-25) and #13 Meta Muse Charm (gadgets, 12-02). Dropped as a cross-section duplicate: #15 Creative Bloq Sans AI anti-AI font, already run in books (arstechnica 08-14, lithub 09-04). Swapped out after the orchestrator's cross-section scan: #2 The Verge 'AI video can now reframe reality'. World Labs Atlas was carded in games on 11-08 (worldlabs-frameboy-atlas), and this explainer has no new action. Replaced with the first backfill, #6 Figma multiplayer agent security (history_match was Qonic 11-07; the nearest is set to the closer Figma MCP OAuth allowlist card from 11-18). Skipped on score: #14 PTC NEXT Orion (follows the 12-02 PTC card; low designer actionability), #4 Molmo 3, #5 dev.to infographic test (close to Simon Willison 11-29), #9/#10 UX Collective opinion, #12 Hancom Nomadian, #16 D&AD report, #17 Spotify Wrapped opinion, #18 Gemini 4 builders. Outlets: The Decoder, ZDNet Korea, Figma Blog x2, 9to5Google (4 distinct, at most 2 per outlet). Categories: render, workflow, tokens x2 (second gets #3b6bff), figma. Orchestrator scan: FLUX 3.1, 미리캔버스, gradient redesign and Figma drift have no cross-section hits."
+    "note": "Swap: #6 DEV 'How to Make Lettering With AI' removed after enrichment found it is SVG Lab's own promotional post (advertorial); replaced by #3 Molmo 3 (Ai2 primary-source open release, no 30-day history match, nearest HF 3D LoRA fine-tuning guide 11-14 is a different topic). Dropped: #1 The Verge 'AI video can now reframe reality' (binding cross-section assignment to movies). #14 Creative Bloq anti-AI font (RMIT Sans AI) = same font story books already published (arstechnica 2026-08-14; lithub 2026-09-04). #16 PTC Orion = likely-repeat of design 12-02 'PTC adds AI tools to Creo and Onshape workflows'. #7 Builder.io Codex November recap = roundup of already-carded Codex releases. #8 Unity vibecoding skipped as games-section territory. Deprioritized: #2 Odyssey podcast (interview), #5 Google Phone APK teardown (unreleased), #18 ChatGPT Dots video, #9 Webflow CTO (engineering-side), #11/#12-#13/#15 lower actionability. Cross-section note: published_urls.json too large to scan fully; orchestrator should run its archive key-term scan for 'RGB MoCap'/'toyxyz', 'Molmo 3', 'Kanagawa Kiki/Accela', 'Monotype handwritten'. Diversity: 5 distinct outlets; render x2 (second accent from palette), cad, tokens, workflow."
   }
 }

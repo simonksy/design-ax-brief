@@ -1,96 +1,106 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "science",
   "items": [
     {
-      "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
-      "url": "https://www.nature.com/articles/s42256-026-01338-1",
-      "source": "Nature Machine Intelligence",
-      "published_iso": "2026-12-04T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-      "excerpt": "From 12 million triplet odd-one-out judgements on 2,180 emotionally evocative videos, Du, Lu and colleagues derive 30-dimensional embeddings showing LLMs and multimodal LLMs develop an emotion geometry combining categories and continuous affect dimensions that aligns closely with humans.",
+      "rank": 1,
       "tool": "Science",
+      "category": "science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "rationale": "Freshest primary paper (12-04, Nature Machine Intelligence): 12M human/model judgements show multimodal LLMs converge on a human-like emotion space - a cognition finding with concrete scale."
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "source": "Nature (news)",
+      "published_iso": "2026-12-05T00:00:00Z",
+      "og_image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+      "excerpt": "OpenAI says an AI model has overturned the smooth 4D Poincaré conjecture in topology (six manuscripts, ~177 pages), closing a century-old saga if verified; topologists have only begun checking.",
+      "rationale": "Freshest and highest-impact item: a new AI math claim on a century-old topology problem, distinct from the 12-02 matrix-multiplication card."
     },
     {
-      "title": "A two-week break from ChatGPT reduces loneliness and boosts in-person socializing, Stanford-led experiment finds",
-      "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
-      "source": "PsyPost",
-      "published_iso": "2026-12-04T12:00:38+00:00",
-      "og_image": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-      "excerpt": "In a Stanford-led randomized preprint experiment, regular ChatGPT users who gave up AI assistants for two weeks felt less lonely and socialized more in person, even though most used AI mainly for everyday work tasks.",
+      "rank": 2,
       "tool": "Science",
-      "accent": "#0070f3",
+      "category": "science",
+      "accent": "#3b6bff",
       "motif": "sphere",
-      "rationale": "Randomized abstinence experiment on everyday AI-assistant use with a clear, relatable outcome (loneliness down, in-person socializing up); note it is a preprint - copy should say so."
+      "title": "Amateur astronomers and AI spot a potential dwarf planet",
+      "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+      "source": "Scientific American",
+      "published_iso": "2026-11-29T06:00:00-05:00",
+      "og_image": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+      "excerpt": "A software engineer and colleagues used large language models (Claude) to help search survey data and found what could be a hidden distant world — a candidate dwarf planet awaiting confirmation.",
+      "rationale": "A distinct new find (outer-solar-system dwarf-planet candidate) from the 11-22 Nature card, which covered TESS exoplanet candidates around TIC 4206066."
     },
     {
-      "title": "AI spots palladium in chemical mixtures, helping chemists see how reactions unfold",
-      "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
-      "source": "Phys.org",
-      "published_iso": "2026-12-02T18:00:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-      "excerpt": "Skoltech and the Zelinsky Institute (Nature Communications) pair a graph-based peak deconvolution with neural networks that flag palladium-containing ions in mass spectra: ROC AUC 0.99 on experimental spectra, detection down to 10 nM, about 8x faster than their earlier method.",
+      "rank": 3,
       "tool": "Science",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "rationale": "Chemistry method paper (Nature Communications) with hard numbers (AUC 0.99, 10 nM, 8x faster) for tracking catalyst species in reaction mixtures; distinct from the 11-26 DeepMind mass-spec skills card (that was molecule identification in Antigravity)."
-    },
-    {
-      "title": "University of Virginia Researchers Use Machine Learning to Simulate Quantum Materials",
-      "url": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/",
-      "source": "The Quantum Insider",
-      "published_iso": "2026-12-01T10:07:14+00:00",
-      "og_image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png",
-      "excerpt": "Gia-Wei Chern's UVA group trains graph neural network force fields on small exact quantum calculations to simulate large lattice systems (APL Machine Learning cover), studying how electronic charge patterns form and evolve; so far on simplified models.",
-      "tool": "Science",
+      "category": "science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "rationale": "Quantum-materials pick: GNN force fields trained on small exact calculations scale to large lattices; caveat (simplified models) should stay in the copy. Replaces the DeepMind quantum-algorithms post, dropped as a repeat."
+      "title": "MIT and Quantum Machines Demonstrate Real-Time Reinforcement Learning Atom Cooling in 7.3 Microseconds on OPX+",
+      "url": "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/",
+      "source": "Quantum Computing Report",
+      "published_iso": "2026-12-02T03:59:14+00:00",
+      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14.png",
+      "excerpt": "MIT and Quantum Machines trained a neural network via sim-to-real reinforcement learning to cool a single cesium atom in real time, running in 7.3 microseconds on an FPGA-based controller — an ML control result on real atomic hardware.",
+      "rationale": "Concrete ML-on-hardware physics result with a hard number (7.3 µs); no overlap with prior quantum cards."
     },
     {
-      "title": "Teaching AI to get the joke: What cartoonists can teach machines about humor",
-      "url": "https://techxplore.com/news/2026-12-ai-cartoonists-machines-humor.html",
-      "source": "Tech Xplore",
-      "published_iso": "2026-12-04T09:00:10Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-      "excerpt": "Koc University's Incongruity-Resolution Supervision (EMNLP 2026), grounded in cognitive science and cartoonists' methods, lifts prediction of New Yorker caption-contest preferences to 76.1% vs 65.6% for nonexpert humans and 55.6% for the base model.",
+      "rank": 4,
       "tool": "Science",
+      "category": "science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "rationale": "Cognitive-science-grounded training (incongruity-resolution theory) beats nonexpert humans on New Yorker caption judgements (76.1% vs 65.6%) - fresh (12-04), peer-reviewed at EMNLP, light but substantive."
+      "title": "Can AI help the dodo have a comeback? Scientists are working on it",
+      "url": "https://phys.org/news/2026-12-ai-dodo-comeback-scientists.html",
+      "source": "Phys.org (Northeastern Global News)",
+      "published_iso": "2026-12-01T00:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+      "excerpt": "Northeastern researchers tracked gene switching across six stages of bird facial development, trained AI models to find likely beak-shaping regulatory sequences, and narrowed them with 3D skull measurements toward DNA that may shape the dodo's beak.",
+      "rationale": "Evolution/paleogenomics angle with broad appeal; different team and question from the 12-04 STEAM enhancer-atlas card."
+    },
+    {
+      "rank": 5,
+      "tool": "Science",
+      "category": "science",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "title": "'They Should Be Dead': How Snow Insects Survive Freezing Temps",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "source": "Quanta Magazine",
+      "published_iso": "2026-12-04T15:16:26+00:00",
+      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Social.jpg",
+      "excerpt": "Snow flies stay active below zero; researchers found highly expressed genes with no database matches until AlphaFold structure models revealed proteins resembling Antarctic-fish antifreeze proteins.",
+      "rationale": "AlphaFold structure prediction was what identified the unknown antifreeze proteins, so AI is the method that cracked the puzzle; a fifth outlet (Quanta). Borderline on AI relevance, so it ranks last."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.nature.com/articles/s42256-026-01338-1": {
+      "https://www.nature.com/articles/d41586-026-03994-0": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s43588-026-01080-z",
+        "nearest": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
         "new_action": ""
       },
-      "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/": {
+      "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/": {
         "verdict": "new",
-        "nearest": "https://www.eurekalert.org/news-releases/1150468",
+        "nearest": "https://www.nature.com/articles/d41586-026-03790-w",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html": {
+      "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/": {
         "verdict": "new",
-        "nearest": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/": {
+      "https://phys.org/news/2026-12-ai-dodo-comeback-scientists.html": {
         "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
+        "nearest": "https://phys.org/news/2026-12-explore-genetic.html",
         "new_action": ""
       },
-      "https://techxplore.com/news/2026-12-ai-cartoonists-machines-humor.html": {
+      "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/": {
         "verdict": "new",
-        "nearest": "https://www.psypost.org/machine-learning-models-can-detect-elevated-psychopathy-and-sadism-from-reactions-to-funny-pictures/",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: #12 DeepMind 'Finding faster quantum algorithms with agents and formal verification' (blog 11-23, arXiv 2611.09822) = same work as the 11-11 card thequantuminsider 'Google Researchers Use AI And Mathematical Proofs to Cut Quantum Computing Requirements' (AI agents + Lean proofs cutting quantum-algorithm cost). The DeepMind blog is the lab's own post on the same paper, not a new release, so it was dropped even though the brief preferred it. #16 SciAm dwarf planet = same running story as Nature 11-22 d41586-026-03790-w (amateur astronomers + Claude hunting planets), no new action (same call as 12-03/12-04). Excluded per brief: #1, #2, #8 (protein/RNA models trip the safety classifier); #11 Live Science Anthropic encryption explainer (commentary on 12-01/12-02 cards). Not picked: #14 ETH Fermi-gas digital twin (strong, but a second quantum card and no og_image; first backup), #5 PsyPost attachment review (would make a second PsyPost companionship-type item; a review), #7 NMI News & Views (secondary to a paper), #10 Georgia State crowd ideas (closer to business/innovation), #15 APS synopsis (theory only). Outlets: Nature Machine Intelligence, PsyPost, Phys.org, The Quantum Insider, Tech Xplore (5 distinct, 1 each). Cross-section: this agent is Read/Write only and could not exact-grep published_urls.json; orchestrator should grep the 5 URLs plus 'emotion geometry', 'ChatGPT break loneliness Stanford', 'palladium mass spectra Skoltech', 'UVA Chern quantum materials', 'Koc humor New Yorker caption'."
+    "note": "Checked against history_digest plus story_ledger excerpts. DROPPED as a duplicate: #10 DeepMind 'Finding faster quantum algorithms with agents and formal verification'. It is the same work as the 11-11 card (thequantuminsider 2026/11/10, Google DeepMind + Quantum AI agent teams with Lean-checked proofs cutting quantum program costs, arXiv 2611.09822). SKIPPED per the curator brief (classifier risk / medicine boundary): #2 PEINT, #3 EVA RNA, #4 CoEVFold, #5 DeepEST, #9 CellGemma, #12 insulin-receptor protein. Related-band checks: #1 Poincaré is a new claim; the 12-02 SciAm card was about matrix multiplication bounds. #7 dwarf planet is a different discovery from the 11-22 Nature TESS exoplanet piece. #6 dodo (Northeastern beak regulatory DNA) is a different study from the 12-04 STEAM enhancer atlas (HHMI/UW)."
   }
 }

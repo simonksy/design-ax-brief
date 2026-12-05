@@ -12807,6 +12807,127 @@
           "x": "CD Baby向超过150个DSPs分发音乐。艺人保留100%的权利，并按每次发行支付费用。自今年早些时候UMG旗下公司收购Downtown以来，CD Baby成为Virgin Music Group的一部分，其发行、趋势和数据分析由Fuga提供支持。"
         }
       ]
+    },
+    "music/bosher-personality-rights-petition": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+        },
+        {
+          "t": "p",
+          "x": "本周早些时候，5000名表演者签署公开信，呼吁出台新的法律保护，让人们在AI背景下掌控自己的声音和肖像。如今，IP专家Hayleigh Bosher发起请愿，呼吁UK政府引入人格权，保护声音和肖像免受AI生成（AI-generated）的数字复制品侵害。"
+        },
+        {
+          "t": "p",
+          "x": "Bosher对CMU表示，“未经授权的深度伪造正日益威胁创意产业从业者的生计”，而新的人格权“将意味着每个人都拥有自己的数字自我”。"
+        },
+        {
+          "t": "p",
+          "x": "政府已承诺就数字复制品开展咨询，但请愿书表示“我们认为还需要做更多”，并呼吁政府“将人格权纳入UK法律，保护人们免受未经同意的深度伪造、数字复制品和人类数字孪生的侵害”。"
+        },
+        {
+          "t": "p",
+          "x": "表演者并不一定拥有其参与录音的版权，而UK目前也不存在人格权。由Judi Dench、Cate Blanchett和Kate Winslet等人签署的Equity公开信呼吁紧急采取行动。"
+        },
+        {
+          "t": "p",
+          "x": "该请愿发布在议会（Parliament）网站上：未来六个月内若获得10,000个签名，政府必须作出回应；超过100,000个签名则将被考虑进行辩论。"
+        }
+      ]
+    },
+    "music/overloud-thu-ios-nam": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+        },
+        {
+          "t": "p",
+          "x": "Overloud为其iOS版吉他音箱模拟器THU加入了NAM Player。"
+        },
+        {
+          "t": "p",
+          "x": "NAM（Neural Amp Modeler）是一项利用机器学习重现真实音箱和效果器声音的技术。借助NAM Player，用户可以把NAM配置文件载入THU的音色链。该功能最早于11月随v2.2更新登陆桌面版。"
+        },
+        {
+          "t": "p",
+          "x": "除了载入配置文件，NAM Player还能借助Overloud的自有技术塑造声音，包括Amp Tweaks、AIR（Amp In Room）和Fluid Processing。"
+        },
+        {
+          "t": "p",
+          "x": "iOS Premium Bundle用户可免费更新。通过App Store更新应用后，在应用内依次点击'PURCHASE HISTORY'和'RESTORE ALL PURCHASES'即可。"
+        },
+        {
+          "t": "p",
+          "x": "THU Premium Pack包含NAM Player，另提供90款吉他音箱和4款贝斯音箱、50款吉他箱体和2款贝斯箱体，以及18款麦克风模型。每个箱体最多可使用四支麦克风。此外还提供超过1,000个预设。"
+        },
+        {
+          "t": "p",
+          "x": "THU Premium Pack目前促销价为$79.99，原价$139.99。桌面版THU Premium用户可花$39.99扩展许可。"
+        }
+      ]
+    },
+    "music/migumusic-v1-fullsong": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "根据歌词和风格描述生成完整歌曲，需要音频词元既能在长序列上保持可预测性，又保留足够的声学细节以实现高保真立体声合成。为同时满足这两项要求，作者提出了Dual-Objective Music Tokenizer（DoMT），这是一种针对下一词元预测和流匹配重建联合训练的双码本编解码器。DoMT用语义流表示音乐内容，用对齐的残差流表示互补的声学细节；一个共享的因果语言模型并行预测两路流。"
+        },
+        {
+          "t": "p",
+          "x": "生成的流由两个级联扩散变换器渲染：第一个执行跨域重建，得到连续的立体声音频潜变量；第二个执行域内精修，提升音色、瞬态和空间细节。"
+        },
+        {
+          "t": "p",
+          "x": "SongBench、CMI-RM和AudioBox的分数被组合为复合奖励，用于离线直接偏好优化。在重新编曲方面，音乐创作框架会规划并渲染候选编曲，评估提示遵循度和音乐质量，并运用基于ABC记谱法的掩码思维链来引导编辑。在Artificial Analysis音乐生成排行榜上，该模型排名接近Mureka V9.5。"
+        }
+      ]
+    },
+    "music/umg-nventures-distrokid-filings": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+          "cap": "Photo Credit: Mariia Shalabaieva"
+        },
+        {
+          "t": "p",
+          "x": "Universal Music对Nvidia撤销一项Suno相关传票的动议作出回击；另一桩UMG v. DistroKid诉讼的文件披露程序也已正式启动：这家主要唱片公司确认，已在其指控对方“用AI生成（AI-generated）的垃圾内容淹没平台”的诉讼中，向该发行商送达了首批文件披露请求。"
+        },
+        {
+          "t": "p",
+          "x": "作为Suno Series C轮投资参与方，NVentures此前抨击Universal Music和Sony Music的取证要求“不恰当”。几大唱片公司坚称，有关NVentures对Suno的尽职调查、投资前与Suno高层的关系，以及训练相关的商业和版权风险的信息具有价值。他们写道：“NVentures掌握着Suno自身文件中可能没有的、关于Suno主观意图的证据。”"
+        },
+        {
+          "t": "p",
+          "x": "他们称NVentures提交的6,324份文件“严重夸大”：“在提交的6,324份文件中，有4,409份是同一封NVIDIA内部通讯邮件的副本。”"
+        },
+        {
+          "t": "p",
+          "x": "另外，治安法官（Magistrate Judge）Luke Evans建议批准Suno的动议，要求Mechanical Licensing Collective提供流媒体播放量数据。"
+        }
+      ]
+    },
+    "music/youtube-ai-payout-policy": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "在AI改变音乐之际，YouTube公布了三项保护和回报艺人的更新。Universal Music Group的EVP & Chief Digital Officer Michael Nash表示：“YouTube将完全AI-generated的曲目排除在订阅分成之外，是非常有意义的一步。其新工具还将帮助选择加入的艺人标记欺骗性模仿其歌声的内容并申请删除。”"
+        },
+        {
+          "t": "p",
+          "x": "肖像检测扩展到艺人声音：许多艺人已在使用YouTube的肖像检测工具，查找使用其面孔的AI-generated视频。YouTube正开始为艺人及其代表推出一款检测歌声的新工具。它会在YouTube上自动扫描模仿参与艺人声音的AI-generated内容；一旦发现匹配，由艺人决定申请删除还是保留。"
+        },
+        {
+          "t": "p",
+          "x": "订阅分成向人类艺人倾斜：YouTube正在推行调整，将完全由AI制作的曲目排除在订阅分成之外，让粉丝支付的更多费用流向人类艺人。"
+        },
+        {
+          "t": "p",
+          "x": "以艺人为先的发现机制：YouTube和YouTube Music的推荐会把粉丝引向人类创作的高质量音乐，并减少AI生成的低质量曲目传播；YouTube现在还会为AI在创作中发挥重要作用的歌曲加注标签。Daddy Yankee说：“我的声音就是我的故事。”"
+        }
+      ]
     }
   }
 }

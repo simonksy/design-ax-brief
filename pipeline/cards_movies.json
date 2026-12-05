@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "movies",
   "cards": [
     {
-      "id": "emmys-2027-genai-doc-rules",
+      "id": "movies-video-reangle-tools",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Emmys, 다큐 출품작에\ngen-AI 규칙 추가",
-      "body": "TV Academy 2027 규칙상 다큐도 생성형 AI를 쓰되 공개해야 한다.",
-      "mini_headline": "Emmys, gen-AI 사용 공개 의무화",
+      "headline": "AI 영상, 촬영 후에\n현실 앵글을 바꾼다",
+      "body": "Higgsfield·Seedance·World Labs Atlas가 앵글을 바꾼다.",
+      "mini_headline": "AI 영상, 현실을 다시 짠다",
       "tool": "Movies",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,197 +19,251 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+            "cap": "필자 Bo Moore가 자기 거실에 있는 모습을 정확히 그려냈다. 실제 카메라는 없던 각도에서 본 장면이다."
           },
           {
             "t": "p",
-            "x": "TV Academy는 2027 Emmys를 앞두고 규칙 몇 가지를 바꾸고 내년 TV 시상식의 투표·후보 발표 일정을 공개했다. 게스트 연기자 부문에서는 “자격이 … 에피소드 수만이 아니라 연기의 비중에 따라 결정된다.”"
+            "x": "2026년의 최신 영상 도구는 실제로 찍은 영상을 기준 삼아 새 영상을 만든다. 결과물은 온전한 진짜도, 완전한 AI 가짜도 아니다. iPhone 한 대로 셀피 영상을 찍어 AI 영상 플랫폼에 넣으면 카메라를 한 번도 옮기지 않고 여러 앵글은 물론 항공 숏까지 뽑아낼 수 있다."
           },
           {
             "t": "p",
-            "x": "Emmys는 올해 초 규칙에 AI 조항을 넣어 Academy가 “출품작의 AI 사용에 대해 질의할 권리”를 갖도록 했다. 이번에는 다큐멘터리·논픽션 부문의 생성형 AI 사용을 다루는 구체적 문구를 더한다."
+            "x": "Higgsfield는 Seedance 등 여러 모델을 갖춘 AI 영상 제작 플랫폼이다. 휴대폰 클립 하나로 시작하자 첫 리프레임에서는 배경 글자가 뭉개졌지만, 방 사진을 한 장 더 넣으니 디테일이 대체로 맞아떨어졌다. 다만 보이지 않는 부분은 Higgsfield가 전부 지어내야 하고, 앵글을 바꿀 때마다 매번 “Generate”를 눌러야 했다."
+          },
+          {
+            "t": "img",
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
           },
           {
             "t": "p",
-            "x": "“다큐멘터리/논픽션 부문에서는 생성형 AI를 허용할 수 있다. 단, 생성형 AI를 사용한 프로그램은 그 사용을 밝혀야 하며 Peer Group Executive Committee의 재량에 따라 추가 심사를 받을 수 있다.” 출품작은 생성형 AI를 어디에 어떻게 썼는지 밝히고 생성한 이미지·소리·초상도 모두 공개해야 한다."
+            "x": "World Labs의 “차세대 옴니 모델” Atlas는 iPhones 네 대로 찍은 스틸 사진만 있으면 한순간을 멈춰 세우고 그 둘레로 카메라를 날린다. 예전엔 멀티 카메라 어레이가 있어야 찍던 숏이다. AMD는 최근 World Labs에 $8.2 billion을 투자했다."
           },
           {
             "t": "p",
-            "x": "새 출품 양식이 묻는 항목은 이렇다. 프로그램에 생성형 AI 요소가 있는지, 새 자료(재연, 목소리, 이미지, 오디오)를 만드는 데 썼는지 아니면 기존 자료를 크게 보강하는 데(화면비 변경, 정지 이미지 애니메이션화) 썼는지, 사용 사실을 공개했는지, 프로그램에서 생성형 AI가 차지하는 총 비율, 사용 위치를 타임코드로 적은 로그다."
+            "x": "반대편 끝에는 The Reids의 nine-iPhone 리그 “Medusa”가 있다. 영상을 “4D” Gaussian splat으로 재구성하는 장비다. Will Reid는 “생성하거나 빈틈을 채우는 게 아니다”라고 말한다."
           },
           {
             "t": "p",
-            "x": "Emmys는 버라이어티 시리즈의 토크·각본 트랙 구분을 없애고 여러 부문의 출품 한도도 늘렸다. 후보 발표는 7월 14일 수요일이다."
+            "x": "머지않아 질문은 “이 영상은 진짜인가”가 아니라 “얼마나 진짜였나?”가 될지도 모른다."
+          },
+          {
+            "t": "img",
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Emmys add gen-AI rules\nfor documentary entries",
-          "body": "The TV Academy's 2027 rules may accept generative AI in documentary entries, but programs must disclose its use.",
-          "mini_headline": "Emmys require gen-AI disclosure",
+          "headline": "AI video can now reframe\nreality after the shoot",
+          "body": "Tools like Higgsfield, Seedance and World Labs' Atlas let creators generate new camera angles from real footage.",
+          "mini_headline": "AI video reframes reality",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+                "cap": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists."
               },
               {
                 "t": "p",
-                "x": "The TV Academy has made a handful of rule changes ahead of the 2027 Emmys and announced the voting and nomination dates for next year’s TV awards. In the guest performer category, “eligibility … will be determined by the scope of the performance, rather than just the episode count alone.”"
+                "x": "In 2026, the latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can shoot selfie video, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera."
               },
               {
                 "t": "p",
-                "x": "After the Emmys earlier this year added a statement to the rules about AI, allowing the Academy to reserve the “right to inquire about the use of AI in submissions,” the Academy is now adding some specific language around the use of generative AI in the documentary and nonfiction categories."
+                "x": "Higgsfield is an AI video production platform that contains multiple models, including Seedance. Starting from a single phone clip, the first reframes had garbled background text; adding one more photo of the room produced mostly accurate details. But Higgsfield has to hallucinate anything it can't see, and each new angle still required pressing “Generate.”"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "“Generative AI may be considered acceptable in documentary/nonfiction categories with the caveat that programs using generative AI must identify its use and may be subject to additional review at the discretion of the Peer Group Executive Committee.” Submissions must disclose and identify where and how generative AI was used, and any images, sounds or likenesses created."
+                "x": "World Labs' Atlas, a “next-generation omni model,” can freeze a moment and fly a camera around it using stills from four iPhones — a shot that once took a multi-camera array. AMD just spent $8.2 billion on World Labs."
               },
               {
                 "t": "p",
-                "x": "New submission-form questions ask whether the program contains generative AI elements, how it was used — to create new materials (re-enactments, voices, images, audio) or substantially enhance existing ones (changing aspect ratios, animating still images) — whether its use was disclosed, the total percentage of generative AI in the program, and a log with timecode identifying where it was used."
+                "x": "At the other end, The Reids' nine-iPhone “Medusa” rig reconstructs footage as a “4D” Gaussian splat. “It's not generating or filling in the gaps,” says Will Reid."
               },
               {
                 "t": "p",
-                "x": "The Emmys also eliminated the separate talk and scripted tracks for variety series and raised entrant caps in several categories. Nominations will be announced on Wednesday, July 14."
+                "x": "Soon, the question might not be “is this video real,” but rather “how much was real?”"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Emmys, 다큐 출품작에\ngen-AI 규칙 추가",
-          "body": "TV Academy 2027 규칙상 다큐도 생성형 AI를 쓰되 공개해야 한다.",
-          "mini_headline": "Emmys, gen-AI 사용 공개 의무화",
+          "headline": "AI 영상, 촬영 후에\n현실 앵글을 바꾼다",
+          "body": "Higgsfield·Seedance·World Labs Atlas가 앵글을 바꾼다.",
+          "mini_headline": "AI 영상, 현실을 다시 짠다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+                "cap": "필자 Bo Moore가 자기 거실에 있는 모습을 정확히 그려냈다. 실제 카메라는 없던 각도에서 본 장면이다."
               },
               {
                 "t": "p",
-                "x": "TV Academy는 2027 Emmys를 앞두고 규칙 몇 가지를 바꾸고 내년 TV 시상식의 투표·후보 발표 일정을 공개했다. 게스트 연기자 부문에서는 “자격이 … 에피소드 수만이 아니라 연기의 비중에 따라 결정된다.”"
+                "x": "2026년의 최신 영상 도구는 실제로 찍은 영상을 기준 삼아 새 영상을 만든다. 결과물은 온전한 진짜도, 완전한 AI 가짜도 아니다. iPhone 한 대로 셀피 영상을 찍어 AI 영상 플랫폼에 넣으면 카메라를 한 번도 옮기지 않고 여러 앵글은 물론 항공 숏까지 뽑아낼 수 있다."
               },
               {
                 "t": "p",
-                "x": "Emmys는 올해 초 규칙에 AI 조항을 넣어 Academy가 “출품작의 AI 사용에 대해 질의할 권리”를 갖도록 했다. 이번에는 다큐멘터리·논픽션 부문의 생성형 AI 사용을 다루는 구체적 문구를 더한다."
+                "x": "Higgsfield는 Seedance 등 여러 모델을 갖춘 AI 영상 제작 플랫폼이다. 휴대폰 클립 하나로 시작하자 첫 리프레임에서는 배경 글자가 뭉개졌지만, 방 사진을 한 장 더 넣으니 디테일이 대체로 맞아떨어졌다. 다만 보이지 않는 부분은 Higgsfield가 전부 지어내야 하고, 앵글을 바꿀 때마다 매번 “Generate”를 눌러야 했다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "“다큐멘터리/논픽션 부문에서는 생성형 AI를 허용할 수 있다. 단, 생성형 AI를 사용한 프로그램은 그 사용을 밝혀야 하며 Peer Group Executive Committee의 재량에 따라 추가 심사를 받을 수 있다.” 출품작은 생성형 AI를 어디에 어떻게 썼는지 밝히고 생성한 이미지·소리·초상도 모두 공개해야 한다."
+                "x": "World Labs의 “차세대 옴니 모델” Atlas는 iPhones 네 대로 찍은 스틸 사진만 있으면 한순간을 멈춰 세우고 그 둘레로 카메라를 날린다. 예전엔 멀티 카메라 어레이가 있어야 찍던 숏이다. AMD는 최근 World Labs에 $8.2 billion을 투자했다."
               },
               {
                 "t": "p",
-                "x": "새 출품 양식이 묻는 항목은 이렇다. 프로그램에 생성형 AI 요소가 있는지, 새 자료(재연, 목소리, 이미지, 오디오)를 만드는 데 썼는지 아니면 기존 자료를 크게 보강하는 데(화면비 변경, 정지 이미지 애니메이션화) 썼는지, 사용 사실을 공개했는지, 프로그램에서 생성형 AI가 차지하는 총 비율, 사용 위치를 타임코드로 적은 로그다."
+                "x": "반대편 끝에는 The Reids의 nine-iPhone 리그 “Medusa”가 있다. 영상을 “4D” Gaussian splat으로 재구성하는 장비다. Will Reid는 “생성하거나 빈틈을 채우는 게 아니다”라고 말한다."
               },
               {
                 "t": "p",
-                "x": "Emmys는 버라이어티 시리즈의 토크·각본 트랙 구분을 없애고 여러 부문의 출품 한도도 늘렸다. 후보 발표는 7월 14일 수요일이다."
+                "x": "머지않아 질문은 “이 영상은 진짜인가”가 아니라 “얼마나 진짜였나?”가 될지도 모른다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Emmys、ドキュメンタリー\n部門にgen-AI規定",
-          "body": "TV Academyの2027年規則ではドキュメンタリーで生成AIを使えるが開示が必要だ。",
-          "mini_headline": "Emmys、gen-AI使用の開示を義務化",
+          "headline": "AI動画が撮影後に\n現実の視点を変える",
+          "body": "Higgsfield・Seedance・World Labs' Atlasで新視点を作る。",
+          "mini_headline": "AI動画が現実を再構成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+                "cap": "本記事の筆者Bo Mooreが自宅のリビングにいる姿を正確に描いたもの。実在のカメラが存在しない角度から見た映像だ。"
               },
               {
                 "t": "p",
-                "x": "TV Academyは2027年のEmmysを前に複数の規則を改め、来年のTV賞の投票日程とノミネート発表日程を明らかにした。ゲスト出演者部門では「資格は…エピソード数だけでなく、演技の範囲によって決まる」。"
+                "x": "2026年、最新の動画ツールは現実世界で実際に撮影した映像を土台にして動画を生成できる。その結果は、完全な本物でも完全なAIの偽物でもない。iPhoneを持った一人の人物がセルフィー動画を撮ってAI動画プラットフォームに放り込めば、カメラを一度も動かさずに複数のカメラアングル、さらには空撮ショットまで生成できる。"
               },
               {
                 "t": "p",
-                "x": "Emmysは今年初め、Academyが「応募作品におけるAI使用について問い合わせる権利」を留保できるよう、AIに関する一文を規則に加えていた。今回Academyは、ドキュメンタリーとノンフィクション部門での生成AI使用について具体的な文言を追加する。"
+                "x": "Higgsfieldは、Seedanceを含む複数のモデルを搭載したAI動画制作プラットフォームだ。スマートフォンのクリップ一本から始めると、最初のリフレームでは背景の文字が崩れていたが、部屋の写真をもう一枚加えると細部はおおむね正確になった。ただしHiggsfieldは見えない部分をすべて想像で補うしかなく、新しいアングルごとに相変わらず“Generate”を押す必要があった。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "「生成AIはドキュメンタリー/ノンフィクション部門で容認され得る。ただし生成AIを使用する番組はその使用を明示しなければならず、Peer Group Executive Committeeの裁量で追加審査の対象となる場合がある」。応募作は、生成AIをどこでどのように使ったか、また生成した画像、音声、肖像をすべて開示・明示しなければならない。"
+                "x": "World LabsのAtlasは「次世代オムニモデル」で、四台のiPhonesで撮った静止画を使って一瞬を止め、その周りをカメラが飛ぶように動くショットを作れる。かつてはマルチカメラアレイが必要だったショットだ。AMDは先ごろWorld Labsに$8.2 billion を投じた。"
               },
               {
                 "t": "p",
-                "x": "新たな応募フォームでは、番組に生成AI要素が含まれるか、その用途が新素材の制作(再現映像、声、画像、音声)か既存素材の大幅な強化(アスペクト比の変更、静止画のアニメーション化)か、使用を開示したか、番組に占める生成AIの総割合、そして使用箇所をタイムコードで示したログを問う。"
+                "x": "対極にあるのが、The Reidsのnine-iPhoneリグ“Medusa”で、映像を“4D”のGaussian splatとして再構成する。Will Reidは「生成しているわけでも、隙間を埋めているわけでもない」と語る。"
               },
               {
                 "t": "p",
-                "x": "Emmysはバラエティシリーズのトークと脚本の別トラックも廃止し、複数部門で応募上限を引き上げた。ノミネートは7月14日(水)に発表される。"
+                "x": "近いうちに、問いは「この動画は本物か」ではなく「どれだけが本物だったのか」になるかもしれない。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Emmys为纪录片参评\n增设gen-AI规则",
-          "body": "TV Academy 2027年规则可接受纪录片使用生成式AI，但须披露其使用。",
-          "mini_headline": "Emmys要求披露gen-AI使用",
+          "headline": "AI视频可在拍摄后\n重新构建现实视角",
+          "body": "Higgsfield、Seedance与World Labs的Atlas从实拍生成新机位。",
+          "mini_headline": "AI视频重构现实",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+                "cap": "本文作者Bo Moore在自家客厅中的样子被准确呈现——而这个角度上并不存在真实的摄像机。"
               },
               {
                 "t": "p",
-                "x": "TV Academy在2027年Emmys前作出若干规则调整，并公布了明年这一TV奖项的投票与提名日期。在客串演员类别中，“资格……将根据表演的分量而定，而不仅仅看出场集数。”"
+                "x": "2026年，最新的视频工具可以用现实世界中实拍的素材来锚定所生成的视频，结果既不完全真实，也不完全是AI伪造。一个拿着iPhone的人可以拍一段自拍视频，丢进AI视频平台，然后在完全不移动摄像机的情况下生成多个机位，甚至航拍镜头。"
               },
               {
                 "t": "p",
-                "x": "Emmys今年早些时候在规则中加入了一条有关AI的声明，使Academy保留“询问参评作品中AI使用情况的权利”；如今Academy又针对纪录片和非虚构类别中的生成式AI使用加入了具体条文。"
+                "x": "Higgsfield是一个集成了包括Seedance在内多个模型的AI视频制作平台。从一段手机片段起步时，最初的重构画面中背景文字是乱码；再加一张房间照片后，细节大体准确。但Higgsfield必须凭空臆造它看不到的一切，而且每个新角度仍需点击“Generate”。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "“生成式AI在纪录片/非虚构类别中可被视为可以接受，但使用生成式AI的节目必须标明其使用，并可能由Peer Group Executive Committee酌情进行额外审查。”参评作品须披露并标明生成式AI在何处、如何被使用，以及由其生成的任何图像、声音或肖像。"
+                "x": "World Labs的Atlas是一款“下一代全能模型”，能用四部iPhones拍摄的静帧定格某一瞬间，并让镜头绕其飞行——这种镜头过去需要多机位阵列才能完成。AMD刚刚向World Labs投入了$8.2 billion 的资金。"
               },
               {
                 "t": "p",
-                "x": "新的报名表问题包括：节目是否含有生成式AI元素；其用途是创造新素材（情景再现、声音、图像、音频），还是大幅增强已有素材（改变画幅比例、让静态图像动起来）；是否已披露使用情况；生成式AI在节目中所占的总比例；以及一份用时间码标明使用位置的记录。"
+                "x": "另一端，The Reids的nine-iPhone装置“Medusa”将素材重建为“4D” Gaussian splat。Will Reid说：“它不是在生成，也不是在填补空白。”"
               },
               {
                 "t": "p",
-                "x": "Emmys还取消了综艺系列中谈话类与剧本类的分轨设置，并提高了多个类别的参评数量上限。提名将于7月14日星期三公布。"
+                "x": "很快，问题可能不再是“这段视频是真的吗”，而是“有多少是真的？”"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los Emmys añaden reglas gen-AI\npara documentales",
-          "body": "Las reglas de 2027 de la TV Academy pueden aceptar AI generativa en documentales, aunque su uso debe declararse.",
-          "mini_headline": "Los Emmys exigen declarar la gen-AI",
+          "headline": "El video con AI ya reencuadra\nla realidad tras el rodaje",
+          "body": "Higgsfield, Seedance y Atlas de World Labs permiten crear nuevos ángulos de cámara a partir de metraje real.",
+          "mini_headline": "El video con AI reencuadra la realidad",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+                "cap": "Bo Moore, autor de este artículo, representado con precisión en su sala de estar, desde un ángulo donde no existe ninguna cámara real."
               },
               {
                 "t": "p",
-                "x": "La TV Academy ha introducido varios cambios en las reglas de cara a los Emmys de 2027 y ha anunciado las fechas de votación y de nominaciones de los premios de TV del próximo año. En la categoría de intérprete invitado, “la elegibilidad … se determinará por el alcance de la interpretación, y no solo por el número de episodios”."
+                "x": "En 2026, las herramientas de video más recientes pueden usar metraje grabado en el mundo real para anclar el video que generan, con un resultado que no es del todo real ni del todo una falsificación de AI. Una persona con un iPhone puede grabar un video selfie, subirlo a una plataforma de video con AI y generar varios ángulos de cámara e incluso tomas aéreas sin mover nunca la cámara."
               },
               {
                 "t": "p",
-                "x": "Después de que los Emmys añadieran a principios de este año una declaración sobre la AI en sus reglas, que permite a la Academy reservarse el “derecho a indagar sobre el uso de AI en las candidaturas”, la Academy incorpora ahora un lenguaje específico sobre el uso de AI generativa en las categorías de documental y no ficción."
+                "x": "Higgsfield es una plataforma de producción de video con AI que reúne varios modelos, entre ellos Seedance. Partiendo de un solo clip de teléfono, los primeros reencuadres mostraban texto de fondo ilegible; al añadir una foto más de la habitación, los detalles salieron en su mayoría correctos. Pero Higgsfield tiene que alucinar todo lo que no puede ver, y cada nuevo ángulo seguía exigiendo pulsar “Generate”."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "“La AI generativa puede considerarse aceptable en las categorías de documental/no ficción, con la salvedad de que los programas que la utilicen deben identificar su uso y pueden ser objeto de una revisión adicional a discreción del Peer Group Executive Committee”. Las candidaturas deben declarar e identificar dónde y cómo se usó la AI generativa, así como cualquier imagen, sonido o semejanza creados."
+                "x": "Atlas, de World Labs, un “modelo omni de nueva generación”, puede congelar un instante y mover una cámara a su alrededor con fotos fijas de cuatro iPhones, una toma que antes requería un conjunto de varias cámaras. AMD acaba de invertir $8.2 billion en World Labs."
               },
               {
                 "t": "p",
-                "x": "Las nuevas preguntas del formulario de inscripción piden saber si el programa contiene elementos de AI generativa, cómo se usó —para crear materiales nuevos (recreaciones, voces, imágenes, audio) o para mejorar sustancialmente los existentes (cambiar la relación de aspecto, animar imágenes fijas)—, si se declaró su uso, el porcentaje total de AI generativa en el programa y un registro con código de tiempo que identifique dónde se utilizó."
+                "x": "En el otro extremo, el rig nine-iPhone “Medusa” de The Reids reconstruye el metraje como un Gaussian splat en “4D”. “No está generando ni rellenando huecos”, dice Will Reid."
               },
               {
                 "t": "p",
-                "x": "Los Emmys también eliminaron las vías separadas de talk y guion para las series de variedades y ampliaron el límite de candidaturas en varias categorías. Las nominaciones se anunciarán el miércoles 14 de julio."
+                "x": "Pronto, la pregunta quizá no sea “¿es real este video?”, sino “¿cuánto era real?”"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               }
             ]
           }
@@ -217,137 +271,173 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Emmys, 다큐 출품작에\ngen-AI 규칙 추가",
-          "body": "TV Academy 2027 규칙상 다큐도 생성형 AI가 가능하나 공개해야 한다.",
-          "mini_headline": "Emmys, gen-AI 사용 공개 의무화",
+          "headline": "AI 영상, 촬영 후에\n현실 앵글을 바꾼다",
+          "body": "Higgsfield·Seedance·World Labs Atlas로 앵글을 바꾼다.",
+          "mini_headline": "AI 영상, 현실을 다시 짠다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+                "cap": "이 기사의 필자 Bo Moore가 자기 거실에 있는 모습을 정확하게 그려낸 장면이다. 실제 카메라가 존재하지 않는 각도에서 본 모습이다."
               },
               {
                 "t": "p",
-                "x": "TV Academy는 2027 Emmys를 앞두고 몇 가지 규칙을 바꾸고, 내년 TV 시상식의 투표 및 후보 발표 일정을 공개했다. 게스트 연기자 부문에서는 “자격이 … 에피소드 수만이 아니라 연기의 비중에 따라 결정된다.”"
+                "x": "2026년의 최신 영상 도구는 현실에서 실제로 촬영한 영상을 기준점 삼아 새 영상을 만든다. 그 결과물은 완전히 진짜도, 완전히 AI 가짜도 아니다. iPhone 한 대를 든 사람이 셀피 영상을 찍어 AI 영상 플랫폼에 넣으면, 카메라를 한 번도 옮기지 않고 여러 카메라 앵글은 물론 항공 숏까지 만들어낼 수 있다."
               },
               {
                 "t": "p",
-                "x": "Emmys는 올해 초 AI 관련 조항을 규칙에 넣어 Academy가 “출품작의 AI 사용에 대해 질의할 권리”를 갖도록 했다. 이번에는 다큐멘터리·논픽션 부문의 생성형 AI 사용에 관한 구체적 문구를 추가한다."
+                "x": "Higgsfield는 Seedance를 비롯한 여러 모델을 담은 AI 영상 제작 플랫폼이다. 휴대폰 클립 하나로 시작했을 때 첫 리프레임에서는 배경 글자가 뭉개졌지만, 방 사진을 한 장 더 넣자 디테일이 대체로 정확해졌다. 다만 Higgsfield는 보이지 않는 부분을 모두 지어내야 하고, 새 앵글마다 여전히 “Generate”를 눌러야 했다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "“다큐멘터리/논픽션 부문에서는 생성형 AI를 허용할 수 있다. 단, 생성형 AI를 사용한 프로그램은 그 사용을 밝혀야 하며 Peer Group Executive Committee의 재량에 따라 추가 심사를 받을 수 있다.” 출품작은 생성형 AI를 어디에 어떻게 썼는지, 그리고 생성한 이미지·소리·초상을 모두 공개하고 밝혀야 한다."
+                "x": "“차세대 옴니 모델”인 World Labs의 Atlas는 iPhones 네 대로 찍은 스틸 사진만으로 한순간을 멈춰 세우고 그 주위로 카메라를 날릴 수 있다. 예전에는 멀티 카메라 어레이가 있어야 가능했던 숏이다. AMD는 최근 World Labs에 $8.2 billion 규모를 투자했다."
               },
               {
                 "t": "p",
-                "x": "새 출품 양식은 프로그램에 생성형 AI 요소가 있는지, 새 자료(재연, 목소리, 이미지, 오디오)를 만드는 데 썼는지 아니면 기존 자료를 크게 보강하는 데(화면비 변경, 정지 이미지 애니메이션화) 썼는지, 사용 사실을 공개했는지, 프로그램 속 생성형 AI의 총 비율, 그리고 사용 위치를 타임코드로 기록한 로그를 묻는다."
+                "x": "반대쪽 끝에는 The Reids의 nine-iPhone 리그 “Medusa”가 있다. 이 리그는 영상을 “4D” Gaussian splat으로 재구성한다. Will Reid는 “생성하거나 빈틈을 채우는 게 아니다”라고 말한다."
               },
               {
                 "t": "p",
-                "x": "Emmys는 버라이어티 시리즈의 토크·각본 트랙 구분도 없앴고 여러 부문의 출품 한도를 늘렸다. 후보는 7월 14일 수요일에 발표된다."
+                "x": "머지않아 질문은 “이 영상은 진짜인가”가 아니라 “얼마나 진짜였나?”가 될지도 모른다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Emmys、ドキュメンタリー\n部門にgen-AI規定",
-          "body": "TV Academyの2027年規則ではドキュメンタリーで生成AIを使えるが開示が必要だ。",
-          "mini_headline": "Emmys、gen-AI使用の開示を義務化",
+          "headline": "AI動画が撮影後に\n現実の視点を変える",
+          "body": "Higgsfield・Seedance・World Labs' Atlasで新視点を作る。",
+          "mini_headline": "AI動画が現実を再構成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+                "cap": "本記事の筆者Bo Mooreが自宅のリビングにいる姿を正確に描いたもの。実在のカメラが存在しない角度から見た映像だ。"
               },
               {
                 "t": "p",
-                "x": "TV Academyは2027年のEmmysを前に複数の規則を改め、来年のTV賞の投票日程とノミネート発表日程を明らかにした。ゲスト出演者部門では「資格は…エピソード数だけでなく、演技の範囲によって決まる」。"
+                "x": "2026年、最新の動画ツールは現実世界で実際に撮影した映像を土台にして動画を生成できる。その結果は、完全な本物でも完全なAIの偽物でもない。iPhoneを持った一人の人物がセルフィー動画を撮ってAI動画プラットフォームに放り込めば、カメラを一度も動かさずに複数のカメラアングル、さらには空撮ショットまで生成できる。"
               },
               {
                 "t": "p",
-                "x": "Emmysは今年初め、Academyが「応募作品におけるAI使用について問い合わせる権利」を留保できるよう、AIに関する一文を規則に加えていた。今回Academyは、ドキュメンタリーとノンフィクション部門での生成AI使用について具体的な文言を追加する。"
+                "x": "Higgsfieldは、Seedanceを含む複数のモデルを搭載したAI動画制作プラットフォームだ。スマートフォンのクリップ一本から始めると、最初のリフレームでは背景の文字が崩れていたが、部屋の写真をもう一枚加えると細部はおおむね正確になった。ただしHiggsfieldは見えない部分をすべて想像で補うしかなく、新しいアングルごとに相変わらず“Generate”を押す必要があった。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "「生成AIはドキュメンタリー/ノンフィクション部門で容認され得る。ただし生成AIを使用する番組はその使用を明示しなければならず、Peer Group Executive Committeeの裁量で追加審査の対象となる場合がある」。応募作は、生成AIをどこでどのように使ったか、また生成した画像、音声、肖像をすべて開示・明示しなければならない。"
+                "x": "World LabsのAtlasは「次世代オムニモデル」で、四台のiPhonesで撮った静止画を使って一瞬を止め、その周りをカメラが飛ぶように動くショットを作れる。かつてはマルチカメラアレイが必要だったショットだ。AMDは先ごろWorld Labsに$8.2 billion を投じた。"
               },
               {
                 "t": "p",
-                "x": "新たな応募フォームでは、番組に生成AI要素が含まれるか、その用途が新素材の制作(再現映像、声、画像、音声)か既存素材の大幅な強化(アスペクト比の変更、静止画のアニメーション化)か、使用を開示したか、番組に占める生成AIの総割合、そして使用箇所をタイムコードで示したログを問う。"
+                "x": "対極にあるのが、The Reidsのnine-iPhoneリグ“Medusa”で、映像を“4D”のGaussian splatとして再構成する。Will Reidは「生成しているわけでも、隙間を埋めているわけでもない」と語る。"
               },
               {
                 "t": "p",
-                "x": "Emmysはバラエティシリーズのトークと脚本の別トラックも廃止し、複数部門で応募上限を引き上げた。ノミネートは7月14日(水)に発表される。"
+                "x": "近いうちに、問いは「この動画は本物か」ではなく「どれだけが本物だったのか」になるかもしれない。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Emmys为纪录片参评\n增设gen-AI规则",
-          "body": "TV Academy 2027年规则可接受纪录片使用生成式AI，但须披露其使用。",
-          "mini_headline": "Emmys要求披露gen-AI使用",
+          "headline": "AI视频可在拍摄后\n重新构建现实视角",
+          "body": "Higgsfield、Seedance与World Labs的Atlas从实拍生成新机位。",
+          "mini_headline": "AI视频重构现实",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+                "cap": "本文作者Bo Moore在自家客厅中的样子被准确呈现——而这个角度上并不存在真实的摄像机。"
               },
               {
                 "t": "p",
-                "x": "TV Academy在2027年Emmys前作出若干规则调整，并公布了明年这一TV奖项的投票与提名日期。在客串演员类别中，“资格……将根据表演的分量而定，而不仅仅看出场集数。”"
+                "x": "2026年，最新的视频工具可以用现实世界中实拍的素材来锚定所生成的视频，结果既不完全真实，也不完全是AI伪造。一个拿着iPhone的人可以拍一段自拍视频，丢进AI视频平台，然后在完全不移动摄像机的情况下生成多个机位，甚至航拍镜头。"
               },
               {
                 "t": "p",
-                "x": "Emmys今年早些时候在规则中加入了一条有关AI的声明，使Academy保留“询问参评作品中AI使用情况的权利”；如今Academy又针对纪录片和非虚构类别中的生成式AI使用加入了具体条文。"
+                "x": "Higgsfield是一个集成了包括Seedance在内多个模型的AI视频制作平台。从一段手机片段起步时，最初的重构画面中背景文字是乱码；再加一张房间照片后，细节大体准确。但Higgsfield必须凭空臆造它看不到的一切，而且每个新角度仍需点击“Generate”。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "“生成式AI在纪录片/非虚构类别中可被视为可以接受，但使用生成式AI的节目必须标明其使用，并可能由Peer Group Executive Committee酌情进行额外审查。”参评作品须披露并标明生成式AI在何处、如何被使用，以及由其生成的任何图像、声音或肖像。"
+                "x": "World Labs的Atlas是一款“下一代全能模型”，能用四部iPhones拍摄的静帧定格某一瞬间，并让镜头绕其飞行——这种镜头过去需要多机位阵列才能完成。AMD刚刚向World Labs投入了$8.2 billion 的资金。"
               },
               {
                 "t": "p",
-                "x": "新的报名表问题包括：节目是否含有生成式AI元素；其用途是创造新素材（情景再现、声音、图像、音频），还是大幅增强已有素材（改变画幅比例、让静态图像动起来）；是否已披露使用情况；生成式AI在节目中所占的总比例；以及一份用时间码标明使用位置的记录。"
+                "x": "另一端，The Reids的nine-iPhone装置“Medusa”将素材重建为“4D” Gaussian splat。Will Reid说：“它不是在生成，也不是在填补空白。”"
               },
               {
                 "t": "p",
-                "x": "Emmys还取消了综艺系列中谈话类与剧本类的分轨设置，并提高了多个类别的参评数量上限。提名将于7月14日星期三公布。"
+                "x": "很快，问题可能不再是“这段视频是真的吗”，而是“有多少是真的？”"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los Emmys añaden reglas gen-AI\npara documentales",
-          "body": "Las reglas de 2027 de la TV Academy pueden aceptar AI generativa en documentales, aunque su uso debe declararse.",
-          "mini_headline": "Los Emmys exigen declarar la gen-AI",
+          "headline": "El video con AI ya reencuadra\nla realidad tras el rodaje",
+          "body": "Higgsfield, Seedance y Atlas de World Labs permiten crear nuevos ángulos de cámara a partir de metraje real.",
+          "mini_headline": "El video con AI reencuadra la realidad",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
+                "cap": "Bo Moore, autor de este artículo, representado con precisión en su sala de estar, desde un ángulo donde no existe ninguna cámara real."
               },
               {
                 "t": "p",
-                "x": "La TV Academy ha introducido varios cambios en las reglas de cara a los Emmys de 2027 y ha anunciado las fechas de votación y de nominaciones de los premios de TV del próximo año. En la categoría de intérprete invitado, “la elegibilidad … se determinará por el alcance de la interpretación, y no solo por el número de episodios”."
+                "x": "En 2026, las herramientas de video más recientes pueden usar metraje grabado en el mundo real para anclar el video que generan, con un resultado que no es del todo real ni del todo una falsificación de AI. Una persona con un iPhone puede grabar un video selfie, subirlo a una plataforma de video con AI y generar varios ángulos de cámara e incluso tomas aéreas sin mover nunca la cámara."
               },
               {
                 "t": "p",
-                "x": "Después de que los Emmys añadieran a principios de este año una declaración sobre la AI en sus reglas, que permite a la Academy reservarse el “derecho a indagar sobre el uso de AI en las candidaturas”, la Academy incorpora ahora un lenguaje específico sobre el uso de AI generativa en las categorías de documental y no ficción."
+                "x": "Higgsfield es una plataforma de producción de video con AI que reúne varios modelos, entre ellos Seedance. Partiendo de un solo clip de teléfono, los primeros reencuadres mostraban texto de fondo ilegible; al añadir una foto más de la habitación, los detalles salieron en su mayoría correctos. Pero Higgsfield tiene que alucinar todo lo que no puede ver, y cada nuevo ángulo seguía exigiendo pulsar “Generate”."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               },
               {
                 "t": "p",
-                "x": "“La AI generativa puede considerarse aceptable en las categorías de documental/no ficción, con la salvedad de que los programas que la utilicen deben identificar su uso y pueden ser objeto de una revisión adicional a discreción del Peer Group Executive Committee”. Las candidaturas deben declarar e identificar dónde y cómo se usó la AI generativa, así como cualquier imagen, sonido o semejanza creados."
+                "x": "Atlas, de World Labs, un “modelo omni de nueva generación”, puede congelar un instante y mover una cámara a su alrededor con fotos fijas de cuatro iPhones, una toma que antes requería un conjunto de varias cámaras. AMD acaba de invertir $8.2 billion en World Labs."
               },
               {
                 "t": "p",
-                "x": "Las nuevas preguntas del formulario de inscripción piden saber si el programa contiene elementos de AI generativa, cómo se usó —para crear materiales nuevos (recreaciones, voces, imágenes, audio) o para mejorar sustancialmente los existentes (cambiar la relación de aspecto, animar imágenes fijas)—, si se declaró su uso, el porcentaje total de AI generativa en el programa y un registro con código de tiempo que identifique dónde se utilizó."
+                "x": "En el otro extremo, el rig nine-iPhone “Medusa” de The Reids reconstruye el metraje como un Gaussian splat en “4D”. “No está generando ni rellenando huecos”, dice Will Reid."
               },
               {
                 "t": "p",
-                "x": "Los Emmys también eliminaron las vías separadas de talk y guion para las series de variedades y ampliaron el límite de candidaturas en varias categorías. Las nominaciones se anunciarán el miércoles 14 de julio."
+                "x": "Pronto, la pregunta quizá no sea “¿es real este video?”, sino “¿cuánto era real?”"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
               }
             ]
           }
@@ -355,321 +445,311 @@
       }
     },
     {
-      "id": "neural4d-n4d3-preview",
+      "id": "dashverse-manto-emmay-slate",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Neural4D 선공개\n3D 생성기 N4D 3.0",
-      "body": "Neural4D가 3D 문자와 4K³ 조각을 지원할 N4D 3.0을 예고했다.",
-      "mini_headline": "Neural4D, N4D 3.0 선공개",
+      "headline": "Emmay, 영화·TV를\nAI-powered로 제작",
+      "body": "Emmay는 Dashverse AI Manto로 Ascendance부터 만든다.",
+      "mini_headline": "Emmay의 AI-powered 슬레이트",
       "tool": "Movies",
-      "source": "ProVideo Coalition",
-      "url": "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator/",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Neural4D는 12월 4일 image-to-3D 생성기의 다음 버전 N4D 3.0을 미리 공개했다. N4D는 사진, 일러스트, 텍스트 프롬프트로 3D 모델을 만든다."
-          },
-          {
             "t": "img",
-            "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-            "cap": "N4D 3.0 홍보 그래픽. 조각된 돌 표면 위로 보라색 기호가 빛난다."
+            "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
           },
           {
             "t": "p",
-            "x": "예정된 텍스트 기능은 비문, 새긴 라벨, 돋을새김 글자를 읽을 수 있는 3D 형태로 바꾼다. 표면에 칠하지 않고 모델의 지오메트리 안에 구현하는 방식이다. Neural4D는 쐐기문자와 중국 갑골문을 포함한 현대·고대 문자와 이어 쓰는 아랍어 서예까지 지원하겠다고 밝혔다."
+            "x": "'Rocket Boys'를 만든 Emmay Entertainment와 AI-native 엔터테인먼트 기업 Dashverse가 하이브리드 장편 영화와 시리즈 등 여러 포맷의 슬레이트를 공동 개발한다. 첫 세 편으로 출발해 IP를 “국제적으로 확장 가능한 엔터테인먼트”로 키우겠다는 계획이다."
           },
           {
             "t": "p",
-            "x": "N4D 3.0은 4K³ 공간 해상도로 모델을 조각하고 4K ~ 8K 텍스처를 입힐 계획이다. 사용자는 먼저 표준 디테일 모델로 형태와 포즈를 확인한 다음 같은 모델을 단계적으로 4K³ 수준까지 다듬는다."
+            "x": "제작은 Dashverse의 AI 영화 제작 에이전트 Manto(fka Frameo)가 맡는다. 회사 측은 Manto로 아이디어를 더 빨리, 더 큰 규모로, 더 싸게 구현하면서도 “완성도를 타협하지 않는다”고 설명한다."
           },
           {
             "t": "p",
-            "x": "다중 시점 워크플로는 정면 사진에서 시작해 어느 각도에서 찍은 추가 사진이든 받는다. 이전 모드는 정해진 위치가 필요했다. Neural4D 설명으로는 소프트웨어가 모델을 만들기 전에 매끄러운 360도 뷰부터 조립하기 때문에 뒷면과 측면을 추측하지 않고 실제 사물에 근거해 만든다. N4D 3.0은 곧 Neural4D Studio에 들어간다."
+            "x": "첫 프로젝트는 디스토피아 미래를 그린 Dr. Sadhna Shanker의 공상과학 삼부작 'Ascendance'다. Emmay 창립 파트너 Monisha Advani는 첫 각색작이 AI로 만드는 애니메이션풍 시리즈로, 지금 제작 중이며 2027년 여름 공개가 목표라고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "Dashverse의 Tanveer Ali는 “Manto의 프로덕션 인텔리전스는 훨씬 적은 시도로 이야기를 제대로 구현한다. 그만큼 제작은 빨라지고 비용은 훨씬 낮아진다”고 말했다. 계약 내용은 싱가포르에서 열리는 Asia TV Forum & Market에서 발표된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Neural4D previews its\nN4D 3.0 3D generator",
-          "body": "Neural4D's N4D 3.0 preview plans readable 3D lettering, 4K³ sculpting and model building from photos at any angle.",
-          "mini_headline": "Neural4D previews N4D 3.0",
+          "headline": "Emmay, Dashverse team on\nAI-powered film and TV slate",
+          "body": "Emmay will develop hybrid films and series with Dashverse's AI agent Manto, starting with anime-style 'Ascendance'.",
+          "mini_headline": "Emmay bets a slate on AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Neural4D previewed N4D 3.0, the next version of its image-to-3D generator, on December 4. N4D generates 3D models from photos, illustrations or text prompts."
-              },
-              {
                 "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-                "cap": "A promotional graphic for N4D 3.0 shows a glowing purple symbol on a carved stone surface."
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "The planned text feature will turn inscriptions, engraved labels and raised lettering into readable 3D shapes, building them into the model’s geometry instead of painting them onto the surface. Neural4D says it will support modern and ancient scripts, including cuneiform and Chinese oracle bone script, and connected Arabic calligraphy."
+                "x": "Rocket Boys producer Emmay Entertainment and AI-native entertainment company Dashverse will jointly develop a slate of hybrid feature films, series and other formats, initially three projects, aiming to turn the IP into “internationally scalable entertainment.”"
               },
               {
                 "t": "p",
-                "x": "N4D 3.0 is planned to sculpt models at 4K³ spatial resolution, with 4K to 8K textures. Users will first get a standard-detail model to check shape and pose, then refine that same model step by step up to 4K³."
+                "x": "The slate will be produced on Manto (fka Frameo), Dashverse's AI filmmaking agent, which the company says allows ideas to be made faster, at scale and at lower cost, “without compromising on the craft.”"
               },
               {
                 "t": "p",
-                "x": "The multi-view workflow starts with a front photo and accepts additional shots from any angle; earlier modes required fixed positions. Neural4D says the software assembles a smooth 360-degree view before building the model, so the back and sides are based on the real object rather than guessed. N4D 3.0 will roll out in Neural4D Studio soon."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Neural4D 선공개\n3D 생성기 N4D 3.0",
-          "body": "Neural4D가 3D 문자와 4K³ 조각을 지원할 N4D 3.0을 예고했다.",
-          "mini_headline": "Neural4D, N4D 3.0 선공개",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Neural4D는 12월 4일 image-to-3D 생성기의 다음 버전 N4D 3.0을 미리 공개했다. N4D는 사진, 일러스트, 텍스트 프롬프트로 3D 모델을 만든다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-                "cap": "N4D 3.0 홍보 그래픽. 조각된 돌 표면 위로 보라색 기호가 빛난다."
+                "x": "The first project is Ascendance, a science-fiction trilogy by Dr. Sadhna Shanker set in a dystopian future. Its first adaptation is an AI produced anime-style animated series, currently in production with a targeted release in summer 2027, according to Emmay founding partner Monisha Advani."
               },
               {
                 "t": "p",
-                "x": "예정된 텍스트 기능은 비문, 새긴 라벨, 돋을새김 글자를 읽을 수 있는 3D 형태로 바꾼다. 표면에 칠하지 않고 모델의 지오메트리 안에 구현하는 방식이다. Neural4D는 쐐기문자와 중국 갑골문을 포함한 현대·고대 문자와 이어 쓰는 아랍어 서예까지 지원하겠다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "N4D 3.0은 4K³ 공간 해상도로 모델을 조각하고 4K ~ 8K 텍스처를 입힐 계획이다. 사용자는 먼저 표준 디테일 모델로 형태와 포즈를 확인한 다음 같은 모델을 단계적으로 4K³ 수준까지 다듬는다."
-              },
-              {
-                "t": "p",
-                "x": "다중 시점 워크플로는 정면 사진에서 시작해 어느 각도에서 찍은 추가 사진이든 받는다. 이전 모드는 정해진 위치가 필요했다. Neural4D 설명으로는 소프트웨어가 모델을 만들기 전에 매끄러운 360도 뷰부터 조립하기 때문에 뒷면과 측면을 추측하지 않고 실제 사물에 근거해 만든다. N4D 3.0은 곧 Neural4D Studio에 들어간다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Neural4D、3D生成\nN4D 3.0を先行公開",
-          "body": "Neural4DのN4D 3.0は3D文字、4K³ 造形、全角度の写真から生成を予定する。",
-          "mini_headline": "Neural4D、N4D 3.0を先行公開",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Neural4Dは12月4日、image-to-3D生成ツールの次期版N4D 3.0を先行公開した。N4Dは写真、イラスト、テキストプロンプトから3Dモデルを生成する。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-                "cap": "N4D 3.0の告知画像。彫刻された石の表面に紫色に光る記号が浮かぶ。"
-              },
-              {
-                "t": "p",
-                "x": "予定されているテキスト機能は、碑文や刻印ラベル、浮き彫り文字を読み取れる3D形状に変換し、表面に描くのではなくモデルのジオメトリそのものに組み込む。Neural4Dによると、楔形文字や中国の甲骨文字を含む現代・古代の文字、そしてつながったアラビア書道に対応する。"
-              },
-              {
-                "t": "p",
-                "x": "N4D 3.0は4K³ の空間解像度でモデルを造形し、4K から 8K のテクスチャを備える計画だ。ユーザーはまず標準ディテールのモデルで形とポーズを確認し、同じモデルを段階的に4K³ まで仕上げていく。"
-              },
-              {
-                "t": "p",
-                "x": "マルチビューのワークフローは正面写真から始まり、任意の角度からの追加写真を受け付ける。従来のモードでは固定の位置が必要だった。Neural4Dによれば、ソフトウェアはモデル構築の前に滑らかな360度ビューを組み立てるため、背面や側面は推測ではなく実物に基づく。N4D 3.0は近くNeural4D Studioで提供が始まる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Neural4D预览\nN4D 3.0 3D生成器",
-          "body": "Neural4D的N4D 3.0预览计划支持可读3D文字、4K³ 雕刻及任意角度照片建模。",
-          "mini_headline": "Neural4D预览N4D 3.0",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Neural4D于12月4日预览了其image-to-3D生成器的下一版本N4D 3.0。N4D可根据照片、插画或文本提示生成3D模型。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-                "cap": "N4D 3.0的宣传图：雕刻石面上一个发出紫光的符号。"
-              },
-              {
-                "t": "p",
-                "x": "计划中的文字功能会把铭文、刻印标签和凸起字体转为可读的3D形状，并将其直接构建进模型几何结构，而不是绘制在表面上。Neural4D表示将支持现代与古代文字，包括楔形文字和中国甲骨文，以及连写的阿拉伯书法。"
-              },
-              {
-                "t": "p",
-                "x": "N4D 3.0计划以4K³ 空间分辨率雕刻模型，并配以4K 至 8K 纹理。用户会先得到一个标准细节模型来检查形状和姿态，再将同一模型逐步细化到4K³。"
-              },
-              {
-                "t": "p",
-                "x": "多视角工作流从一张正面照片开始，可接受任意角度的补充照片；此前的模式需要固定机位。Neural4D表示，软件会在建模前拼合出流畅的360度视图，因此背面和侧面基于真实物体而非猜测。N4D 3.0将很快在Neural4D Studio中推出。"
+                "x": "“Manto's production intelligence gets the story right in far fewer attempts, which means a faster production at a far lower cost,” said Dashverse's Tanveer Ali. The deal is being unveiled at the Asia TV Forum & Market in Singapore."
               }
             ]
           }
         },
         "es": {
-          "headline": "Neural4D presenta un adelanto\nde su generador 3D N4D 3.0",
-          "body": "El adelanto de N4D 3.0 de Neural4D prevé letras 3D legibles, esculpido a 4K³ y modelado con fotos de cualquier ángulo.",
-          "mini_headline": "Neural4D presenta un adelanto de N4D 3.0",
+          "headline": "Emmay y Dashverse se alían\npara cine y TV AI-powered",
+          "body": "Emmay desarrollará películas y series híbridas con Manto, el agente de AI de Dashverse, empezando por 'Ascendance'.",
+          "mini_headline": "Emmay apuesta por una cartera AI-powered",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Neural4D presentó el 4 de diciembre un adelanto de N4D 3.0, la próxima versión de su generador image-to-3D. N4D genera modelos 3D a partir de fotos, ilustraciones o instrucciones de texto."
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
               },
+              {
+                "t": "p",
+                "x": "Emmay Entertainment, productora de Rocket Boys, y Dashverse, compañía de entretenimiento AI-native, desarrollarán conjuntamente una cartera de largometrajes híbridos, series y otros formatos, inicialmente tres proyectos, con el objetivo de convertir la IP en “entretenimiento escalable a nivel internacional”."
+              },
+              {
+                "t": "p",
+                "x": "La cartera se producirá con Manto (fka Frameo), el agente de cine con AI de Dashverse, que según la compañía permite materializar ideas más rápido, a escala y a menor costo, “sin comprometer el oficio”."
+              },
+              {
+                "t": "p",
+                "x": "El primer proyecto es Ascendance, una trilogía de ciencia ficción de Dr. Sadhna Shanker ambientada en un futuro distópico. Su primera adaptación es una serie animada de estilo anime producida con AI, actualmente en producción y con estreno previsto para el verano de 2027, según Monisha Advani, socia fundadora de Emmay."
+              },
+              {
+                "t": "p",
+                "x": "“La inteligencia de producción de Manto acierta con la historia en muchos menos intentos, lo que significa una producción más rápida a un costo mucho menor”, dijo Tanveer Ali, de Dashverse. El acuerdo se presenta en el Asia TV Forum & Market de Singapur."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Emmay, 영화·TV를\nAI-powered로 제작",
+          "body": "Emmay는 Dashverse AI Manto로 Ascendance부터 만든다.",
+          "mini_headline": "Emmay의 AI-powered 슬레이트",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-                "cap": "Una imagen promocional de N4D 3.0 muestra un símbolo morado brillante sobre una superficie de piedra tallada."
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "La función de texto prevista convertirá inscripciones, etiquetas grabadas y letras en relieve en formas 3D legibles, integrándolas en la geometría del modelo en lugar de pintarlas sobre la superficie. Neural4D afirma que admitirá escrituras modernas y antiguas, incluidas la cuneiforme y la escritura china de huesos oraculares, así como la caligrafía árabe ligada."
+                "x": "'Rocket Boys'를 만든 Emmay Entertainment와 AI-native 엔터테인먼트 기업 Dashverse가 하이브리드 장편 영화와 시리즈 등 여러 포맷의 슬레이트를 공동 개발한다. 첫 세 편으로 출발해 IP를 “국제적으로 확장 가능한 엔터테인먼트”로 키우겠다는 계획이다."
               },
               {
                 "t": "p",
-                "x": "N4D 3.0 esculpirá modelos con una resolución espacial de 4K³, con texturas de 4K a 8K. Los usuarios obtendrán primero un modelo de detalle estándar para revisar la forma y la pose, y después refinarán ese mismo modelo paso a paso hasta 4K³."
+                "x": "제작은 Dashverse의 AI 영화 제작 에이전트 Manto(fka Frameo)가 맡는다. 회사 측은 Manto로 아이디어를 더 빨리, 더 큰 규모로, 더 싸게 구현하면서도 “완성도를 타협하지 않는다”고 설명한다."
               },
               {
                 "t": "p",
-                "x": "El flujo de trabajo multivista parte de una foto frontal y acepta tomas adicionales desde cualquier ángulo; los modos anteriores exigían posiciones fijas. Neural4D explica que el software compone una vista fluida de 360 grados antes de construir el modelo, de modo que la parte trasera y los laterales se basan en el objeto real y no en suposiciones. N4D 3.0 llegará pronto a Neural4D Studio."
+                "x": "첫 프로젝트는 디스토피아 미래를 그린 Dr. Sadhna Shanker의 공상과학 삼부작 'Ascendance'다. Emmay 창립 파트너 Monisha Advani는 첫 각색작이 AI로 만드는 애니메이션풍 시리즈로, 지금 제작 중이며 2027년 여름 공개가 목표라고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "Dashverse의 Tanveer Ali는 “Manto의 프로덕션 인텔리전스는 훨씬 적은 시도로 이야기를 제대로 구현한다. 그만큼 제작은 빨라지고 비용은 훨씬 낮아진다”고 말했다. 계약 내용은 싱가포르에서 열리는 Asia TV Forum & Market에서 발표된다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Emmayが映画・TVを\nAI-poweredで制作",
+          "body": "EmmayはDashverseのAI MantoでAscendanceから映像化する。",
+          "mini_headline": "EmmayがAI-poweredの作品群に賭ける",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "『Rocket Boys』のプロデューサーであるEmmay Entertainmentと、AI-nativeのエンターテインメント企業Dashverseが、ハイブリッドな長編映画やシリーズなど多様なフォーマットのスレートを共同開発する。まずは三作品から始め、IPを「国際的に拡大可能なエンターテインメント」に育てることを目指す。"
+              },
+              {
+                "t": "p",
+                "x": "スレートは、DashverseのAI映画制作エージェントManto(fka Frameo)で制作する。同社によれば、Mantoを使えばアイデアをより速く、大規模に、より低コストで形にでき、「クラフトを妥協することはない」という。"
+              },
+              {
+                "t": "p",
+                "x": "第一弾はDr. Sadhna ShankerによるSF三部作『Ascendance』で、ディストピア的な未来が舞台だ。Emmayの創業パートナーMonisha Advaniによると、最初の映像化はAIで制作するアニメ調のアニメーションシリーズで、現在制作中、2027年夏の公開を目指している。"
+              },
+              {
+                "t": "p",
+                "x": "DashverseのTanveer Aliは「Mantoのプロダクション・インテリジェンスは、はるかに少ない試行で物語を的確に仕上げる。つまり、はるかに低いコストでより速く制作できるということだ」と述べた。この契約はシンガポールで開かれるAsia TV Forum & Marketで発表される。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Emmay推出\nAI-powered影视片单",
+          "body": "Emmay用Dashverse的AI Manto开发影视，首作《Ascendance》。",
+          "mini_headline": "Emmay押注AI-powered片单",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+              },
+              {
+                "t": "p",
+                "x": "《Rocket Boys》的制作方Emmay Entertainment与AI-native娱乐公司Dashverse将联合开发一批混合型长片、剧集及其他形式的作品，首批为三个项目，目标是把这些IP打造成“可在国际上规模化的娱乐内容”。"
+              },
+              {
+                "t": "p",
+                "x": "这批作品将借助Dashverse的AI电影制作代理Manto（fka Frameo）制作。该公司表示，Manto能让创意更快、规模化且以更低成本落地，“同时不牺牲创作水准”。"
+              },
+              {
+                "t": "p",
+                "x": "首个项目是Dr. Sadhna Shanker创作的科幻三部曲《Ascendance》，故事设定在反乌托邦式的未来。据Emmay创始合伙人Monisha Advani介绍，其首个改编作品是一部由AI制作的动漫风格动画剧集，目前正在制作中，目标于2027年夏季上线。"
+              },
+              {
+                "t": "p",
+                "x": "Dashverse的Tanveer Ali表示：“Manto的制作智能能以少得多的尝试把故事做对，这意味着制作更快、成本低得多。”该合作将在新加坡举行的Asia TV Forum & Market上公布。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Neural4D 선공개\n3D 생성기 N4D 3.0",
-          "body": "Neural4D가 3D 문자와 4K³ 조각을 지원할 N4D 3.0을 예고했다.",
-          "mini_headline": "Neural4D, N4D 3.0 선공개",
+        "es": {
+          "headline": "Emmay y Dashverse se alían\npara cine y TV AI-powered",
+          "body": "Emmay desarrollará películas y series híbridas con Manto, el agente de AI de Dashverse, empezando por 'Ascendance'.",
+          "mini_headline": "Emmay apuesta por una cartera AI-powered",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Neural4D는 12월 4일 image-to-3D 생성기의 다음 버전인 N4D 3.0을 미리 공개했다. N4D는 사진, 일러스트, 텍스트 프롬프트로 3D 모델을 만든다."
+                "t": "img",
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
               },
+              {
+                "t": "p",
+                "x": "Emmay Entertainment, productora de Rocket Boys, y Dashverse, compañía de entretenimiento AI-native, desarrollarán conjuntamente una cartera de largometrajes híbridos, series y otros formatos, inicialmente tres proyectos, con el objetivo de convertir la IP en “entretenimiento escalable a nivel internacional”."
+              },
+              {
+                "t": "p",
+                "x": "La cartera se producirá con Manto (fka Frameo), el agente de cine con AI de Dashverse, que según la compañía permite materializar ideas más rápido, a escala y a menor costo, “sin comprometer el oficio”."
+              },
+              {
+                "t": "p",
+                "x": "El primer proyecto es Ascendance, una trilogía de ciencia ficción de Dr. Sadhna Shanker ambientada en un futuro distópico. Su primera adaptación es una serie animada de estilo anime producida con AI, actualmente en producción y con estreno previsto para el verano de 2027, según Monisha Advani, socia fundadora de Emmay."
+              },
+              {
+                "t": "p",
+                "x": "“La inteligencia de producción de Manto acierta con la historia en muchos menos intentos, lo que significa una producción más rápida a un costo mucho menor”, dijo Tanveer Ali, de Dashverse. El acuerdo se presenta en el Asia TV Forum & Market de Singapur."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Emmay, 영화·TV를\nAI-powered로 제작",
+          "body": "Emmay는 Dashverse AI Manto로 Ascendance부터 만든다.",
+          "mini_headline": "Emmay의 AI-powered 슬레이트",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-                "cap": "N4D 3.0 홍보 그래픽. 조각된 돌 표면 위로 보라색 기호가 빛난다."
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "예정된 텍스트 기능은 비문, 새긴 라벨, 돋을새김 글자를 읽을 수 있는 3D 형태로 바꾸며, 표면에 칠하는 대신 모델의 지오메트리 안에 구현한다. Neural4D는 쐐기문자와 중국 갑골문을 포함한 현대·고대 문자, 그리고 이어 쓰는 아랍어 서예를 지원할 것이라고 밝혔다."
+                "x": "'Rocket Boys'를 만든 Emmay Entertainment와 AI-native 엔터테인먼트 기업 Dashverse가 하이브리드 장편 영화, 시리즈 등 여러 포맷의 슬레이트를 함께 개발한다. 우선 세 편으로 시작하며, IP를 “국제적으로 확장 가능한 엔터테인먼트”로 키우는 것이 목표다."
               },
               {
                 "t": "p",
-                "x": "N4D 3.0은 4K³ 공간 해상도로 모델을 조각하고 4K ~ 8K 텍스처를 입힐 계획이다. 사용자는 먼저 표준 디테일 모델로 형태와 포즈를 확인한 뒤, 같은 모델을 단계적으로 4K³ 수준까지 다듬는다."
+                "x": "슬레이트 제작에는 Dashverse의 AI 영화 제작 에이전트 Manto(fka Frameo)를 쓴다. 회사 측은 Manto 덕분에 아이디어를 더 빠르게, 대규모로, 더 낮은 비용에 구현할 수 있으며 “완성도를 타협하지 않는다”고 설명한다."
               },
               {
                 "t": "p",
-                "x": "다중 시점 워크플로는 정면 사진에서 시작해 어떤 각도의 추가 사진도 받는다. 이전 모드는 정해진 위치가 필요했다. Neural4D는 소프트웨어가 모델을 만들기 전에 매끄러운 360도 뷰를 조립하므로 뒷면과 측면을 추측이 아니라 실제 사물에 근거해 만든다고 설명했다. N4D 3.0은 곧 Neural4D Studio에 적용된다."
+                "x": "첫 프로젝트는 Dr. Sadhna Shanker의 공상과학 삼부작 'Ascendance'로, 디스토피아적 미래가 배경이다. Emmay 창립 파트너 Monisha Advani에 따르면 첫 각색작은 AI로 제작하는 애니메이션풍 시리즈로, 현재 제작 중이며 2027년 여름 공개가 목표다."
+              },
+              {
+                "t": "p",
+                "x": "Dashverse의 Tanveer Ali는 “Manto의 프로덕션 인텔리전스는 훨씬 적은 시도로 이야기를 제대로 구현한다. 그만큼 제작은 빨라지고 비용은 훨씬 낮아진다”고 말했다. 이번 계약은 싱가포르에서 열리는 Asia TV Forum & Market에서 공개된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Neural4D、3D生成\nN4D 3.0を先行公開",
-          "body": "Neural4DのN4D 3.0は3D文字、4K³ 造形、全角度の写真から生成を予定する。",
-          "mini_headline": "Neural4D、N4D 3.0を先行公開",
+          "headline": "Emmayが映画・TVを\nAI-poweredで制作",
+          "body": "EmmayはDashverseのAI MantoでAscendanceから映像化する。",
+          "mini_headline": "EmmayがAI-poweredの作品群に賭ける",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Neural4Dは12月4日、image-to-3D生成ツールの次期版N4D 3.0を先行公開した。N4Dは写真、イラスト、テキストプロンプトから3Dモデルを生成する。"
-              },
-              {
                 "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-                "cap": "N4D 3.0の告知画像。彫刻された石の表面に紫色に光る記号が浮かぶ。"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "予定されているテキスト機能は、碑文や刻印ラベル、浮き彫り文字を読み取れる3D形状に変換し、表面に描くのではなくモデルのジオメトリそのものに組み込む。Neural4Dによると、楔形文字や中国の甲骨文字を含む現代・古代の文字、そしてつながったアラビア書道に対応する。"
+                "x": "『Rocket Boys』のプロデューサーであるEmmay Entertainmentと、AI-nativeのエンターテインメント企業Dashverseが、ハイブリッドな長編映画やシリーズなど多様なフォーマットのスレートを共同開発する。まずは三作品から始め、IPを「国際的に拡大可能なエンターテインメント」に育てることを目指す。"
               },
               {
                 "t": "p",
-                "x": "N4D 3.0は4K³ の空間解像度でモデルを造形し、4K から 8K のテクスチャを備える計画だ。ユーザーはまず標準ディテールのモデルで形とポーズを確認し、同じモデルを段階的に4K³ まで仕上げていく。"
+                "x": "スレートは、DashverseのAI映画制作エージェントManto(fka Frameo)で制作する。同社によれば、Mantoを使えばアイデアをより速く、大規模に、より低コストで形にでき、「クラフトを妥協することはない」という。"
               },
               {
                 "t": "p",
-                "x": "マルチビューのワークフローは正面写真から始まり、任意の角度からの追加写真を受け付ける。従来のモードでは固定の位置が必要だった。Neural4Dによれば、ソフトウェアはモデル構築の前に滑らかな360度ビューを組み立てるため、背面や側面は推測ではなく実物に基づく。N4D 3.0は近くNeural4D Studioで提供が始まる。"
+                "x": "第一弾はDr. Sadhna ShankerによるSF三部作『Ascendance』で、ディストピア的な未来が舞台だ。Emmayの創業パートナーMonisha Advaniによると、最初の映像化はAIで制作するアニメ調のアニメーションシリーズで、現在制作中、2027年夏の公開を目指している。"
+              },
+              {
+                "t": "p",
+                "x": "DashverseのTanveer Aliは「Mantoのプロダクション・インテリジェンスは、はるかに少ない試行で物語を的確に仕上げる。つまり、はるかに低いコストでより速く制作できるということだ」と述べた。この契約はシンガポールで開かれるAsia TV Forum & Marketで発表される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Neural4D预览\nN4D 3.0 3D生成器",
-          "body": "Neural4D的N4D 3.0预览计划支持可读3D文字、4K³ 雕刻及任意角度照片建模。",
-          "mini_headline": "Neural4D预览N4D 3.0",
+          "headline": "Emmay推出\nAI-powered影视片单",
+          "body": "Emmay用Dashverse的AI Manto开发影视，首作《Ascendance》。",
+          "mini_headline": "Emmay押注AI-powered片单",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Neural4D于12月4日预览了其image-to-3D生成器的下一版本N4D 3.0。N4D可根据照片、插画或文本提示生成3D模型。"
-              },
-              {
                 "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-                "cap": "N4D 3.0的宣传图：雕刻石面上一个发出紫光的符号。"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
               },
               {
                 "t": "p",
-                "x": "计划中的文字功能会把铭文、刻印标签和凸起字体转为可读的3D形状，并将其直接构建进模型几何结构，而不是绘制在表面上。Neural4D表示将支持现代与古代文字，包括楔形文字和中国甲骨文，以及连写的阿拉伯书法。"
+                "x": "《Rocket Boys》的制作方Emmay Entertainment与AI-native娱乐公司Dashverse将联合开发一批混合型长片、剧集及其他形式的作品，首批为三个项目，目标是把这些IP打造成“可在国际上规模化的娱乐内容”。"
               },
               {
                 "t": "p",
-                "x": "N4D 3.0计划以4K³ 空间分辨率雕刻模型，并配以4K 至 8K 纹理。用户会先得到一个标准细节模型来检查形状和姿态，再将同一模型逐步细化到4K³。"
+                "x": "这批作品将借助Dashverse的AI电影制作代理Manto（fka Frameo）制作。该公司表示，Manto能让创意更快、规模化且以更低成本落地，“同时不牺牲创作水准”。"
               },
               {
                 "t": "p",
-                "x": "多视角工作流从一张正面照片开始，可接受任意角度的补充照片；此前的模式需要固定机位。Neural4D表示，软件会在建模前拼合出流畅的360度视图，因此背面和侧面基于真实物体而非猜测。N4D 3.0将很快在Neural4D Studio中推出。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Neural4D presenta un adelanto\nde su generador 3D N4D 3.0",
-          "body": "El adelanto de N4D 3.0 de Neural4D prevé letras 3D legibles, esculpido a 4K³ y modelado con fotos de cualquier ángulo.",
-          "mini_headline": "Neural4D presenta un adelanto de N4D 3.0",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Neural4D presentó el 4 de diciembre un adelanto de N4D 3.0, la próxima versión de su generador image-to-3D. N4D genera modelos 3D a partir de fotos, ilustraciones o instrucciones de texto."
-              },
-              {
-                "t": "img",
-                "src": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-                "cap": "Una imagen promocional de N4D 3.0 muestra un símbolo morado brillante sobre una superficie de piedra tallada."
+                "x": "首个项目是Dr. Sadhna Shanker创作的科幻三部曲《Ascendance》，故事设定在反乌托邦式的未来。据Emmay创始合伙人Monisha Advani介绍，其首个改编作品是一部由AI制作的动漫风格动画剧集，目前正在制作中，目标于2027年夏季上线。"
               },
               {
                 "t": "p",
-                "x": "La función de texto prevista convertirá inscripciones, etiquetas grabadas y letras en relieve en formas 3D legibles, integrándolas en la geometría del modelo en lugar de pintarlas sobre la superficie. Neural4D afirma que admitirá escrituras modernas y antiguas, incluidas la cuneiforme y la escritura china de huesos oraculares, así como la caligrafía árabe ligada."
-              },
-              {
-                "t": "p",
-                "x": "N4D 3.0 esculpirá modelos con una resolución espacial de 4K³, con texturas de 4K a 8K. Los usuarios obtendrán primero un modelo de detalle estándar para revisar la forma y la pose, y después refinarán ese mismo modelo paso a paso hasta 4K³."
-              },
-              {
-                "t": "p",
-                "x": "El flujo de trabajo multivista parte de una foto frontal y acepta tomas adicionales desde cualquier ángulo; los modos anteriores exigían posiciones fijas. Neural4D explica que el software compone una vista fluida de 360 grados antes de construir el modelo, de modo que la parte trasera y los laterales se basan en el objeto real y no en suposiciones. N4D 3.0 llegará pronto a Neural4D Studio."
+                "x": "Dashverse的Tanveer Ali表示：“Manto的制作智能能以少得多的尝试把故事做对，这意味着制作更快、成本低得多。”该合作将在新加坡举行的Asia TV Forum & Market上公布。"
               }
             ]
           }
@@ -677,15 +757,15 @@
       }
     },
     {
-      "id": "wonder-platform-ai-filmmakers",
+      "id": "gossip-goblin-gods-theatrical",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Wonder Studios\nAI 영화인 플랫폼 개설",
-      "body": "Wonder Platform은 AI 영화인에게 무료 프로필·쇼케이스·후원을 준다.",
-      "mini_headline": "AI 영화인을 위한 Wonder Platform",
+      "headline": "THR: 첫 AI 장편\nLA 극장에 걸린다",
+      "body": "AI 장편 'Gods Don't Give Gifts'가 4일 LA서 개봉한다.",
+      "mini_headline": "AI 장편, LA 스크린에",
       "tool": "Movies",
-      "source": "Broadcast",
-      "url": "https://www.broadcastnow.co.uk/production-and-post/wonder-studios-creates-substack-for-ai-filmmakers/5223056.article",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -693,179 +773,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-            "cap": "Wonder Platform"
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
           },
           {
             "t": "p",
-            "x": "Wonder Studios가 Wonder Platform을 만들었다. 회사는 이곳이 AI 영화인의 Substack 같은 공간이 되길 기대한다. AI를 쓰는 크리에이티브 디렉터, 프로듀서, 영화인은 무료 프로필을 만들어 작품을 선보일 수 있다. 구독·유료 콘텐츠·스토어프런트는 가까운 시일 안에 도입할 계획이다."
+            "x": "Gossip Goblin은 L.A.-born 테크 인재에서 작가 감독으로 변신한 Zack London의 활동명이다. 수년간 AI-assisted 단편을 만들어 왔고, Instagram 팔로워는 1.5M 명을 넘는다."
           },
           {
             "t": "p",
-            "x": "프로젝트는 Vimeo Staff Picks의 정신을 이은 월간 ‘반(反)알고리즘’ 쇼케이스 Wonder Selections에 뽑힐 수 있으며 팬은 여기서 창작자를 직접 후원한다. Wonder Selections는 계정 없이 무료로 볼 수 있다."
+            "x": "그의 첫 장편 'Gods Don't Give Gifts'는 Edward Saatchi의 Fable Studios 지원을 받아 금요일 로스앤젤레스의 한 극장에 걸린다. 1월 말 개봉에 앞선 자격 요건 상영이다. 목소리 연기는 모두 사람 배우가 맡았고, Grimes가 실제 모습으로 잠깐 나온다."
           },
           {
             "t": "p",
-            "x": "Wonder Platform은 일 년간 베타를 거쳐 이제 일반에 공개됐다. 베타 기간에 120개 이상 국가에서 4,000명 넘게 합류했고 그중 삼분의 이가 전통 영화 제작 출신이다. 회원은 교육·콘텐츠 책임자 Marcus Grip이 진행하는 주간 라이브 세션을 들을 수 있다. CapCut, Artlist, invideo 등 툴 파트너는 수백만 무료 크레딧을 내놨다."
+            "x": "알려진 바로는 U.S. 극장에 걸리는 첫 대형 완전 AI-generated 장편이다. 아카데미는 지난주 이 영화에 애니메이션 부문 Oscar 후보 자격이 없다고 판정했다."
           },
           {
             "t": "p",
-            "x": "공동창업자 겸 CEO Xavier Collins는 “Substack은 독립 작가에게 자기 브랜드와 독자를 키울 기반을 줘 저널리즘에 혁명을 일으켰고, 우리는 같은 혁명을 영화 제작에 가져오고 있다”고 말했다."
+            "x": "Saatchi에 따르면 팀은 극장주들을 안심시키려고 이 작품을 애니메이션이라 부른다. Goblin은 “도발하고 싶지는 않다. 금기시되는 기술을 쓰다 보니 의도치 않게 도발자가 된 것 같다”고 말한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Wonder Studios opens a home\nfor AI filmmakers",
-          "body": "Wonder Platform gives AI filmmakers free profiles, a monthly curated showcase and tipping, with subscriptions planned.",
-          "mini_headline": "Wonder Platform for AI filmmakers",
+          "headline": "THR: first major AI feature\nheads to LA theaters",
+          "body": "'Gods Don't Give Gifts', an AI feature voiced by human actors, opens in LA on Dec. 4 as its director faces backlash.",
+          "mini_headline": "AI feature hits LA screens",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-                "cap": "Wonder Platform"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
               },
               {
                 "t": "p",
-                "x": "Wonder Studios has created Wonder Platform, which it hopes will become a Substack equivalent for AI filmmakers. Creative directors, producers and filmmakers using AI can create free profiles and showcase their work; subscriptions, paid content and storefronts are planned for the near future."
+                "x": "Gossip Goblin — the screen name of L.A.-born techie-turned-auteur Zack London — has been making AI-assisted shorts for years and has more than 1.5 million Instagram followers."
               },
               {
                 "t": "p",
-                "x": "Projects can be selected for Wonder Selections, a monthly “anti-algorithm” showcase in the spirit of Vimeo Staff Picks, where fans can tip creators directly. Wonder Selections are free to watch without an account."
+                "x": "On Friday his first full-length feature, Gods Don't Give Gifts, arrives in a theater in Los Angeles for a qualifying run ahead of a late January release, with the support of Edward Saatchi's Fable Studios. The voices are all performed by human actors; a physical Grimes makes a quick appearance."
               },
               {
                 "t": "p",
-                "x": "Wonder Platform has been in beta for a year and is now publicly available. More than 4,000 people from over 120 countries joined during the beta, two thirds from traditional filmmaking backgrounds. Members get weekly live sessions with education and content lead Marcus Grip, and tool partners including CapCut, Artlist and invideo have provided millions of free credits."
+                "x": "It is, as far as anyone can tell, the first major fully AI-generated feature to be released in U.S. theaters. The Academy last week ruled the movie ineligible for the animated Oscar."
               },
               {
                 "t": "p",
-                "x": "Co-founder and CEO Xavier Collins said: “Substack revolutionised journalism by giving independent writers the rails to build their own brands and audiences, and we’re bringing that same revolution to filmmaking.”"
+                "x": "Saatchi says the team is calling it animation to help exhibitors feel comfortable. “I don't want to be a provocateur. I guess I'm just inadvertently one by using a taboo technology,” Goblin says."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Wonder Studios\nAI 영화인 플랫폼 개설",
-          "body": "Wonder Platform은 AI 영화인에게 무료 프로필·쇼케이스·후원을 준다.",
-          "mini_headline": "AI 영화인을 위한 Wonder Platform",
+          "headline": "THR: 첫 AI 장편\nLA 극장에 걸린다",
+          "body": "AI 장편 'Gods Don't Give Gifts'가 4일 LA서 개봉한다.",
+          "mini_headline": "AI 장편, LA 스크린에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-                "cap": "Wonder Platform"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
               },
               {
                 "t": "p",
-                "x": "Wonder Studios가 Wonder Platform을 만들었다. 회사는 이곳이 AI 영화인의 Substack 같은 공간이 되길 기대한다. AI를 쓰는 크리에이티브 디렉터, 프로듀서, 영화인은 무료 프로필을 만들어 작품을 선보일 수 있다. 구독·유료 콘텐츠·스토어프런트는 가까운 시일 안에 도입할 계획이다."
+                "x": "Gossip Goblin은 L.A.-born 테크 인재에서 작가 감독으로 변신한 Zack London의 활동명이다. 수년간 AI-assisted 단편을 만들어 왔고, Instagram 팔로워는 1.5M 명을 넘는다."
               },
               {
                 "t": "p",
-                "x": "프로젝트는 Vimeo Staff Picks의 정신을 이은 월간 ‘반(反)알고리즘’ 쇼케이스 Wonder Selections에 뽑힐 수 있으며 팬은 여기서 창작자를 직접 후원한다. Wonder Selections는 계정 없이 무료로 볼 수 있다."
+                "x": "그의 첫 장편 'Gods Don't Give Gifts'는 Edward Saatchi의 Fable Studios 지원을 받아 금요일 로스앤젤레스의 한 극장에 걸린다. 1월 말 개봉에 앞선 자격 요건 상영이다. 목소리 연기는 모두 사람 배우가 맡았고, Grimes가 실제 모습으로 잠깐 나온다."
               },
               {
                 "t": "p",
-                "x": "Wonder Platform은 일 년간 베타를 거쳐 이제 일반에 공개됐다. 베타 기간에 120개 이상 국가에서 4,000명 넘게 합류했고 그중 삼분의 이가 전통 영화 제작 출신이다. 회원은 교육·콘텐츠 책임자 Marcus Grip이 진행하는 주간 라이브 세션을 들을 수 있다. CapCut, Artlist, invideo 등 툴 파트너는 수백만 무료 크레딧을 내놨다."
+                "x": "알려진 바로는 U.S. 극장에 걸리는 첫 대형 완전 AI-generated 장편이다. 아카데미는 지난주 이 영화에 애니메이션 부문 Oscar 후보 자격이 없다고 판정했다."
               },
               {
                 "t": "p",
-                "x": "공동창업자 겸 CEO Xavier Collins는 “Substack은 독립 작가에게 자기 브랜드와 독자를 키울 기반을 줘 저널리즘에 혁명을 일으켰고, 우리는 같은 혁명을 영화 제작에 가져오고 있다”고 말했다."
+                "x": "Saatchi에 따르면 팀은 극장주들을 안심시키려고 이 작품을 애니메이션이라 부른다. Goblin은 “도발하고 싶지는 않다. 금기시되는 기술을 쓰다 보니 의도치 않게 도발자가 된 것 같다”고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Wonder Studios\nAI映像作家の拠点を開設",
-          "body": "Wonder PlatformはAI映像作家に無料プロフィールと月例選出、投げ銭を提供する。",
-          "mini_headline": "AI映像作家向けWonder Platform",
+          "headline": "THR：初の本格AI長編\nLAの劇場で公開へ",
+          "body": "人間が声を担うAI長編『Gods Don't Give Gifts』が4日LAで公開。",
+          "mini_headline": "AI長編がLAの劇場へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-                "cap": "Wonder Platform"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
               },
               {
                 "t": "p",
-                "x": "Wonder StudiosはWonder Platformを立ち上げた。同社はこれをAI映像作家にとってのSubstackのような存在にしたいとしている。AIを使うクリエイティブディレクター、プロデューサー、映像作家は無料でプロフィールを作って作品を発表でき、サブスクリプション、有料コンテンツ、ストアフロントも近く導入される予定だ。"
+                "x": "Gossip Goblinは、L.A.-bornでテック業界から作家監督に転身したZack Londonの活動名だ。長年AI-assistedの短編を手がけ、Instagramのフォロワーは1.5M 人を超える。"
               },
               {
                 "t": "p",
-                "x": "プロジェクトは、Vimeo Staff Picksの精神を受け継ぐ月例の「反アルゴリズム」ショーケースWonder Selectionsに選ばれることがあり、ファンはクリエイターに直接投げ銭できる。Wonder Selectionsはアカウントなしで無料で視聴できる。"
+                "x": "金曜日、彼の初長編『Gods Don't Give Gifts』が、Edward SaatchiのFable Studiosの支援を受け、1月下旬の公開に先立つ資格取得のための上映としてロサンゼルスの劇場にかかる。声はすべて人間の俳優が演じ、Grimesが本人の姿で一瞬登場する。"
               },
               {
                 "t": "p",
-                "x": "Wonder Platformは一年間のベータを経て一般公開された。ベータ期間中に120か国以上から4,000人超が参加し、その三分の二は従来の映画制作出身だ。会員は教育・コンテンツ責任者Marcus Gripによる毎週のライブセッションを受けられ、CapCut、Artlist、invideoなどのツールパートナーが数百万の無料クレジットを提供している。"
+                "x": "知られている限り、U.S.の劇場で公開される初の本格的な完全AI-generated長編である。アカデミーは先週、この作品を長編アニメーション部門のOscar対象外と判断した。"
               },
               {
                 "t": "p",
-                "x": "共同創業者兼CEOのXavier Collinsは「Substackは独立した書き手に自らのブランドと読者を築く基盤を与えてジャーナリズムに革命を起こした。私たちは同じ革命を映画制作にもたらす」と述べた。"
+                "x": "Saatchiによれば、興行側が安心できるよう、チームはこれをアニメーションと呼んでいる。「挑発者になりたいわけではない。タブーとされる技術を使ったせいで、意図せずそうなっているだけだと思う」とGoblinは語る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Wonder Studios\n为AI电影人开设家园",
-          "body": "Wonder Platform为AI电影人提供免费主页、月度精选和打赏，并计划推出订阅。",
-          "mini_headline": "面向AI电影人的Wonder Platform",
+          "headline": "THR：首部大型AI长片\n登陆LA影院",
+          "body": "由真人配音的AI长片《Gods Don't Give Gifts》4日在LA上映。",
+          "mini_headline": "AI长片登上LA银幕",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-                "cap": "Wonder Platform"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
               },
               {
                 "t": "p",
-                "x": "Wonder Studios推出了Wonder Platform，希望它成为AI电影人的Substack。使用AI的创意总监、制片人和电影人可以免费创建主页并展示作品；订阅、付费内容和店铺功能计划在近期推出。"
+                "x": "Gossip Goblin是Zack London的网名，这位L.A.-born的技术人转型成为电影作者，多年来一直制作AI-assisted短片，在Instagram上拥有超过1.5M 名粉丝。"
               },
               {
                 "t": "p",
-                "x": "项目可入选Wonder Selections——一个秉承Vimeo Staff Picks精神的月度“反算法”展映，粉丝可在其中直接打赏创作者。Wonder Selections无需账号即可免费观看。"
+                "x": "周五，他的首部长片《Gods Don't Give Gifts》在Edward Saatchi旗下Fable Studios的支持下，登陆洛杉矶一家影院进行资格放映，随后将于1月下旬正式上映。所有配音均由真人演员完成；Grimes本人短暂露面。"
               },
               {
                 "t": "p",
-                "x": "Wonder Platform已进行了一年的测试，现已正式向公众开放。测试期间有来自逾120个国家的4,000多人加入，其中三分之二出身传统电影制作。会员每周可参加由教育与内容负责人Marcus Grip主持的直播课程，CapCut、Artlist和invideo等工具合作伙伴已提供数百万免费额度。"
+                "x": "据目前所知，这是首部在U.S.影院上映的大型完全AI-generated长片。Academy上周裁定该片无资格角逐动画长片Oscar。"
               },
               {
                 "t": "p",
-                "x": "联合创始人兼CEO Xavier Collins表示：“Substack为独立作者提供了打造个人品牌和受众的轨道，从而革新了新闻业；我们正把同样的革命带到电影制作中。”"
+                "x": "Saatchi表示，团队称其为动画，是为了让影院方安心。Goblin说：“我不想做一个挑衅者。我想我只是因为使用了一项禁忌技术，无意中成了挑衅者。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Wonder Studios abre un espacio\npara cineastas de AI",
-          "body": "Wonder Platform ofrece a cineastas de AI perfiles gratuitos, una selección mensual y propinas, y prevé suscripciones.",
-          "mini_headline": "Wonder Platform para cineastas de AI",
+          "headline": "THR: primer gran filme de AI\nllega a los cines de LA",
+          "body": "'Gods Don't Give Gifts', filme de AI con voces humanas, se estrena en LA el 4 de diciembre pese a las críticas.",
+          "mini_headline": "Un filme de AI llega a las pantallas de LA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-                "cap": "Wonder Platform"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
               },
               {
                 "t": "p",
-                "x": "Wonder Studios ha creado Wonder Platform, que aspira a convertirse en un equivalente de Substack para cineastas de AI. Directores creativos, productores y cineastas que usan AI pueden crear perfiles gratuitos y mostrar su trabajo; las suscripciones, el contenido de pago y las tiendas están previstos para un futuro próximo."
+                "x": "Gossip Goblin, el nombre artístico de Zack London, un tecnólogo L.A.-born convertido en autor, lleva años haciendo cortos AI-assisted y tiene más de 1.5 millones de seguidores en Instagram."
               },
               {
                 "t": "p",
-                "x": "Los proyectos pueden ser elegidos para Wonder Selections, una muestra mensual “antialgoritmo” en el espíritu de Vimeo Staff Picks, donde los fans pueden dar propinas directamente a los creadores. Wonder Selections puede verse gratis sin cuenta."
+                "x": "El viernes, su primer largometraje, Gods Don't Give Gifts, llega a una sala de Los Ángeles para una temporada de calificación antes de su estreno a finales de enero, con el apoyo de Fable Studios, de Edward Saatchi. Todas las voces las interpretan actores humanos; Grimes aparece brevemente en persona."
               },
               {
                 "t": "p",
-                "x": "Wonder Platform ha estado un año en beta y ya está disponible para el público. Más de 4,000 personas de más de 120 países se unieron durante la beta, dos tercios de ellas con trayectoria en el cine tradicional. Los miembros reciben sesiones semanales en directo con el responsable de formación y contenidos, Marcus Grip, y socios de herramientas como CapCut, Artlist e invideo han aportado millones de créditos gratuitos."
+                "x": "Hasta donde se sabe, es el primer gran largometraje totalmente AI-generated que se estrena en cines de EE. UU. (U.S.). La Academia dictaminó la semana pasada que la película no es elegible para el Oscar de animación."
               },
               {
                 "t": "p",
-                "x": "El cofundador y CEO Xavier Collins afirmó: “Substack revolucionó el periodismo al dar a los escritores independientes los medios para construir sus propias marcas y audiencias, y nosotros llevamos esa misma revolución al cine”."
+                "x": "Saatchi dice que el equipo la llama animación para que los exhibidores se sientan cómodos. “No quiero ser un provocador. Supongo que lo soy sin querer por usar una tecnología tabú”, dice Goblin."
               }
             ]
           }
@@ -873,125 +947,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Wonder Studios\nAI 영화인 플랫폼 개설",
-          "body": "Wonder Platform은 AI 영화인용 무료 프로필·쇼케이스·후원을 갖췄다.",
-          "mini_headline": "AI 영화인을 위한 Wonder Platform",
+          "headline": "THR: 첫 AI 장편\nLA 극장에 걸린다",
+          "body": "AI 장편 'Gods Don't Give Gifts'가 4일 LA서 개봉한다.",
+          "mini_headline": "AI 장편, LA 스크린에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-                "cap": "Wonder Platform"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
               },
               {
                 "t": "p",
-                "x": "Wonder Studios가 Wonder Platform을 만들었다. 회사는 이 플랫폼이 AI 영화인을 위한 Substack 같은 곳이 되기를 기대한다. AI를 쓰는 크리에이티브 디렉터, 프로듀서, 영화인은 무료 프로필을 만들어 작품을 선보일 수 있고, 구독·유료 콘텐츠·스토어프런트는 가까운 시일 안에 도입할 계획이다."
+                "x": "Gossip Goblin은 L.A.-born 테크 인재에서 작가 감독으로 변신한 Zack London의 활동명이다. 그는 수년간 AI-assisted 단편을 만들어 왔고, Instagram 팔로워가 1.5M 명이 넘는다."
               },
               {
                 "t": "p",
-                "x": "프로젝트는 Vimeo Staff Picks의 정신을 이은 월간 ‘반(反)알고리즘’ 쇼케이스 Wonder Selections에 선정될 수 있으며, 팬은 여기서 창작자에게 직접 후원할 수 있다. Wonder Selections는 계정 없이 무료로 볼 수 있다."
+                "x": "금요일, 그의 첫 장편 'Gods Don't Give Gifts'가 Edward Saatchi의 Fable Studios 지원을 받아 1월 말 개봉에 앞서 자격 요건 상영을 위해 로스앤젤레스의 한 극장에 걸린다. 목소리는 모두 인간 배우가 연기했고, Grimes가 실제 모습으로 잠깐 등장한다."
               },
               {
                 "t": "p",
-                "x": "Wonder Platform은 일 년간 베타를 거쳐 이제 일반에 공개됐다. 베타 기간에 120개 이상 국가에서 4,000명 넘게 합류했고, 그중 삼분의 이는 전통 영화 제작 출신이다. 회원은 교육·콘텐츠 책임자 Marcus Grip이 진행하는 주간 라이브 세션을 들을 수 있으며, CapCut, Artlist, invideo 등 툴 파트너가 수백만 무료 크레딧을 제공했다."
+                "x": "알려진 바로는 U.S. 극장에서 개봉하는 첫 대형 완전 AI-generated 장편이다. 아카데미는 지난주 이 영화가 애니메이션 부문 Oscar 후보 자격이 없다고 판정했다."
               },
               {
                 "t": "p",
-                "x": "공동창업자 겸 CEO Xavier Collins는 “Substack은 독립 작가에게 자기 브랜드와 독자를 키울 기반을 줘 저널리즘에 혁명을 일으켰고, 우리는 같은 혁명을 영화 제작에 가져오고 있다”고 말했다."
+                "x": "Saatchi는 극장주들이 안심할 수 있도록 팀이 이 작품을 애니메이션이라 부르고 있다고 말한다. Goblin은 “도발하고 싶지는 않다. 금기시되는 기술을 쓰다 보니 의도치 않게 도발자가 된 것 같다”고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Wonder Studios\nAI映像作家の拠点を開設",
-          "body": "Wonder PlatformはAI映像作家に無料プロフィールと月例選出、投げ銭を提供する。",
-          "mini_headline": "AI映像作家向けWonder Platform",
+          "headline": "THR：初の本格AI長編\nLAの劇場で公開へ",
+          "body": "人間が声を担うAI長編『Gods Don't Give Gifts』が4日LAで公開。",
+          "mini_headline": "AI長編がLAの劇場へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-                "cap": "Wonder Platform"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
               },
               {
                 "t": "p",
-                "x": "Wonder StudiosはWonder Platformを立ち上げた。同社はこれをAI映像作家にとってのSubstackのような存在にしたいとしている。AIを使うクリエイティブディレクター、プロデューサー、映像作家は無料でプロフィールを作って作品を発表でき、サブスクリプション、有料コンテンツ、ストアフロントも近く導入される予定だ。"
+                "x": "Gossip Goblinは、L.A.-bornでテック業界から作家監督に転身したZack Londonの活動名だ。長年AI-assistedの短編を手がけ、Instagramのフォロワーは1.5M 人を超える。"
               },
               {
                 "t": "p",
-                "x": "プロジェクトは、Vimeo Staff Picksの精神を受け継ぐ月例の「反アルゴリズム」ショーケースWonder Selectionsに選ばれることがあり、ファンはクリエイターに直接投げ銭できる。Wonder Selectionsはアカウントなしで無料で視聴できる。"
+                "x": "金曜日、彼の初長編『Gods Don't Give Gifts』が、Edward SaatchiのFable Studiosの支援を受け、1月下旬の公開に先立つ資格取得のための上映としてロサンゼルスの劇場にかかる。声はすべて人間の俳優が演じ、Grimesが本人の姿で一瞬登場する。"
               },
               {
                 "t": "p",
-                "x": "Wonder Platformは一年間のベータを経て一般公開された。ベータ期間中に120か国以上から4,000人超が参加し、その三分の二は従来の映画制作出身だ。会員は教育・コンテンツ責任者Marcus Gripによる毎週のライブセッションを受けられ、CapCut、Artlist、invideoなどのツールパートナーが数百万の無料クレジットを提供している。"
+                "x": "知られている限り、U.S.の劇場で公開される初の本格的な完全AI-generated長編である。アカデミーは先週、この作品を長編アニメーション部門のOscar対象外と判断した。"
               },
               {
                 "t": "p",
-                "x": "共同創業者兼CEOのXavier Collinsは「Substackは独立した書き手に自らのブランドと読者を築く基盤を与えてジャーナリズムに革命を起こした。私たちは同じ革命を映画制作にもたらす」と述べた。"
+                "x": "Saatchiによれば、興行側が安心できるよう、チームはこれをアニメーションと呼んでいる。「挑発者になりたいわけではない。タブーとされる技術を使ったせいで、意図せずそうなっているだけだと思う」とGoblinは語る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Wonder Studios\n为AI电影人开设家园",
-          "body": "Wonder Platform为AI电影人提供免费主页、月度精选和打赏，并计划推出订阅。",
-          "mini_headline": "面向AI电影人的Wonder Platform",
+          "headline": "THR：首部大型AI长片\n登陆LA影院",
+          "body": "由真人配音的AI长片《Gods Don't Give Gifts》4日在LA上映。",
+          "mini_headline": "AI长片登上LA银幕",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-                "cap": "Wonder Platform"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
               },
               {
                 "t": "p",
-                "x": "Wonder Studios推出了Wonder Platform，希望它成为AI电影人的Substack。使用AI的创意总监、制片人和电影人可以免费创建主页并展示作品；订阅、付费内容和店铺功能计划在近期推出。"
+                "x": "Gossip Goblin是Zack London的网名，这位L.A.-born的技术人转型成为电影作者，多年来一直制作AI-assisted短片，在Instagram上拥有超过1.5M 名粉丝。"
               },
               {
                 "t": "p",
-                "x": "项目可入选Wonder Selections——一个秉承Vimeo Staff Picks精神的月度“反算法”展映，粉丝可在其中直接打赏创作者。Wonder Selections无需账号即可免费观看。"
+                "x": "周五，他的首部长片《Gods Don't Give Gifts》在Edward Saatchi旗下Fable Studios的支持下，登陆洛杉矶一家影院进行资格放映，随后将于1月下旬正式上映。所有配音均由真人演员完成；Grimes本人短暂露面。"
               },
               {
                 "t": "p",
-                "x": "Wonder Platform已进行了一年的测试，现已正式向公众开放。测试期间有来自逾120个国家的4,000多人加入，其中三分之二出身传统电影制作。会员每周可参加由教育与内容负责人Marcus Grip主持的直播课程，CapCut、Artlist和invideo等工具合作伙伴已提供数百万免费额度。"
+                "x": "据目前所知，这是首部在U.S.影院上映的大型完全AI-generated长片。Academy上周裁定该片无资格角逐动画长片Oscar。"
               },
               {
                 "t": "p",
-                "x": "联合创始人兼CEO Xavier Collins表示：“Substack为独立作者提供了打造个人品牌和受众的轨道，从而革新了新闻业；我们正把同样的革命带到电影制作中。”"
+                "x": "Saatchi表示，团队称其为动画，是为了让影院方安心。Goblin说：“我不想做一个挑衅者。我想我只是因为使用了一项禁忌技术，无意中成了挑衅者。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Wonder Studios abre un espacio\npara cineastas de AI",
-          "body": "Wonder Platform ofrece a cineastas de AI perfiles gratuitos, una selección mensual y propinas, y prevé suscripciones.",
-          "mini_headline": "Wonder Platform para cineastas de AI",
+          "headline": "THR: primer gran filme de AI\nllega a los cines de LA",
+          "body": "'Gods Don't Give Gifts', filme de AI con voces humanas, se estrena en LA el 4 de diciembre pese a las críticas.",
+          "mini_headline": "Un filme de AI llega a las pantallas de LA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-                "cap": "Wonder Platform"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
               },
               {
                 "t": "p",
-                "x": "Wonder Studios ha creado Wonder Platform, que aspira a convertirse en un equivalente de Substack para cineastas de AI. Directores creativos, productores y cineastas que usan AI pueden crear perfiles gratuitos y mostrar su trabajo; las suscripciones, el contenido de pago y las tiendas están previstos para un futuro próximo."
+                "x": "Gossip Goblin, el nombre artístico de Zack London, un tecnólogo L.A.-born convertido en autor, lleva años haciendo cortos AI-assisted y tiene más de 1.5 millones de seguidores en Instagram."
               },
               {
                 "t": "p",
-                "x": "Los proyectos pueden ser elegidos para Wonder Selections, una muestra mensual “antialgoritmo” en el espíritu de Vimeo Staff Picks, donde los fans pueden dar propinas directamente a los creadores. Wonder Selections puede verse gratis sin cuenta."
+                "x": "El viernes, su primer largometraje, Gods Don't Give Gifts, llega a una sala de Los Ángeles para una temporada de calificación antes de su estreno a finales de enero, con el apoyo de Fable Studios, de Edward Saatchi. Todas las voces las interpretan actores humanos; Grimes aparece brevemente en persona."
               },
               {
                 "t": "p",
-                "x": "Wonder Platform ha estado un año en beta y ya está disponible para el público. Más de 4,000 personas de más de 120 países se unieron durante la beta, dos tercios de ellas con trayectoria en el cine tradicional. Los miembros reciben sesiones semanales en directo con el responsable de formación y contenidos, Marcus Grip, y socios de herramientas como CapCut, Artlist e invideo han aportado millones de créditos gratuitos."
+                "x": "Hasta donde se sabe, es el primer gran largometraje totalmente AI-generated que se estrena en cines de EE. UU. (U.S.). La Academia dictaminó la semana pasada que la película no es elegible para el Oscar de animación."
               },
               {
                 "t": "p",
-                "x": "El cofundador y CEO Xavier Collins afirmó: “Substack revolucionó el periodismo al dar a los escritores independientes los medios para construir sus propias marcas y audiencias, y nosotros llevamos esa misma revolución al cine”."
+                "x": "Saatchi dice que el equipo la llama animación para que los exhibidores se sientan cómodos. “No quiero ser un provocador. Supongo que lo soy sin querer por usar una tecnología tabú”, dice Goblin."
               }
             ]
           }
@@ -999,511 +1069,869 @@
       }
     },
     {
-      "id": "iconic-digital-actor-tts",
-      "source_lang": "en",
+      "id": "busan-aiff-amateur-creators",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Iconic 디지털 배우\n감정 표현 폭 넓혀",
-      "body": "Iconic의 디지털 배우가 새 TTS 모델로 기쁨·공포·분노 등을 표현한다.",
-      "mini_headline": "Iconic, 디지털 배우에 감정 더해",
+      "headline": "부산국제AI영화제\n누구나 창작자가 되다",
+      "body": "AI로 만든 개막작 '언네임드'는 적은 인력과 자본으로도 영화가 가능함을 보였다.",
+      "mini_headline": "누구나 AI 영화 창작자",
       "tool": "Movies",
-      "source": "Broadcast",
-      "url": "https://www.broadcastnow.co.uk/tech-innovation/iconic-adds-new-ai-model-to-digital-actors/5223059.article",
+      "source": "Yonhap News",
+      "url": "https://www.yna.co.kr/view/AKR20261204066600051",
       "accent": "#2ec5c5",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-            "cap": "Iconic 디지털 배우 Fracture"
-          },
-          {
-            "t": "p",
-            "x": "Iconic은 AI 기반(AI-powered) 디지털 배우 기술에 새 text-to-speech AI 모델을 더했다. 자동 음성 인식, 배우의 반응을 정하는 대규모 언어 모델, 답변에 목소리를 입히는 TTS 모델을 한데 묶은 기술이다."
-          },
-          {
-            "t": "p",
-            "x": "Iconic은 이제 자사 디지털 배우가 기쁨, 놀람, 슬픔, 두려움, 분노, 혐오 등 더 넓은 범위의 인간 감정을 여러 강도로 표현하고 단어 강조, 멈춤, 한숨, 웃음, 울음, 속삭임, 외침까지 해낸다고 본다. 배우에게 기억을 심는 것도 이번 개선의 목표다."
-          },
-          {
-            "t": "p",
-            "x": "쇼케이스 작품 Fracture에서 사용자는 HMP Scudworth의 면담실에 앉아 감정적으로 불안정한 연쇄살인범인 디지털 배우 Adam Benson과 마주한다. 정해진 경로는 없다. 사용자는 자유롭게 말하고 끼어들 수 있으며 평균 응답 시간은 일 초다. 캐릭터는 전문 작가가 설계했고, 학습 데이터로 쓴 대본 대사와 즉흥 대사는 전문 배우가 녹음했다."
-          },
-          {
-            "t": "p",
-            "x": "CEO Andrew Bowell은 “몰입형 엔터테인먼트에서 AI는 대체가 아니라 혁신이어야 한다고 믿는다”고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Iconic adds emotional range\nto its digital actors",
-          "body": "Iconic added a new text-to-speech model to its digital actors, which it says now express joy, fear, anger and more.",
-          "mini_headline": "Iconic adds emotion to digital actors",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-                "cap": "Iconic digital actor Fracture"
-              },
-              {
-                "t": "p",
-                "x": "Iconic has added a new text-to-speech AI model to its AI-powered digital actor technology, which combines automated speech recognition, a large language model that decides how the actor responds, and the TTS model that voices the reply."
-              },
-              {
-                "t": "p",
-                "x": "Iconic now believes its digital actors can express a wider range of human emotions, such as joy, surprise, sadness, fear, anger, and disgust across a range of intensities, and can stress words, pause, sigh, laugh, cry, whisper and shout. The advances also aim to give the actors memory."
-              },
-              {
-                "t": "p",
-                "x": "Its showcase, Fracture, puts users in an interview room at HMP Scudworth opposite digital actor Adam Benson, an emotionally unstable serial killer. There are no set paths; users speak freely and can interject, with an average response time of one second. A professional writer defined the character and a professional actor recorded scripted and improvised lines used as training data."
-              },
-              {
-                "t": "p",
-                "x": "CEO Andrew Bowell said: “We believe AI in immersive entertainment should be about innovation, not replacement.”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Iconic 디지털 배우\n감정 표현 폭 넓혀",
-          "body": "Iconic의 디지털 배우가 새 TTS 모델로 기쁨·공포·분노 등을 표현한다.",
-          "mini_headline": "Iconic, 디지털 배우에 감정 더해",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-                "cap": "Iconic 디지털 배우 Fracture"
-              },
-              {
-                "t": "p",
-                "x": "Iconic은 AI 기반(AI-powered) 디지털 배우 기술에 새 text-to-speech AI 모델을 더했다. 자동 음성 인식, 배우의 반응을 정하는 대규모 언어 모델, 답변에 목소리를 입히는 TTS 모델을 한데 묶은 기술이다."
-              },
-              {
-                "t": "p",
-                "x": "Iconic은 이제 자사 디지털 배우가 기쁨, 놀람, 슬픔, 두려움, 분노, 혐오 등 더 넓은 범위의 인간 감정을 여러 강도로 표현하고 단어 강조, 멈춤, 한숨, 웃음, 울음, 속삭임, 외침까지 해낸다고 본다. 배우에게 기억을 심는 것도 이번 개선의 목표다."
-              },
-              {
-                "t": "p",
-                "x": "쇼케이스 작품 Fracture에서 사용자는 HMP Scudworth의 면담실에 앉아 감정적으로 불안정한 연쇄살인범인 디지털 배우 Adam Benson과 마주한다. 정해진 경로는 없다. 사용자는 자유롭게 말하고 끼어들 수 있으며 평균 응답 시간은 일 초다. 캐릭터는 전문 작가가 설계했고, 학습 데이터로 쓴 대본 대사와 즉흥 대사는 전문 배우가 녹음했다."
-              },
-              {
-                "t": "p",
-                "x": "CEO Andrew Bowell은 “몰입형 엔터테인먼트에서 AI는 대체가 아니라 혁신이어야 한다고 믿는다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Iconicのデジタル俳優\n感情表現の幅が拡大",
-          "body": "Iconicはデジタル俳優に新TTSモデルを加え、喜びや恐怖、怒りなどを表せるとする。",
-          "mini_headline": "Iconic、デジタル俳優に感情を追加",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-                "cap": "Iconicのデジタル俳優Fracture"
-              },
-              {
-                "t": "p",
-                "x": "IconicはAI搭載(AI-powered)のデジタル俳優技術に、新たなtext-to-speech AIモデルを追加した。この技術は自動音声認識、俳優の応答を決める大規模言語モデル、そして返答に声を与えるTTSモデルを組み合わせたものだ。"
-              },
-              {
-                "t": "p",
-                "x": "Iconicは、自社のデジタル俳優が喜び、驚き、悲しみ、恐れ、怒り、嫌悪といったより幅広い人間の感情をさまざまな強さで表現でき、言葉の強調、間、ため息、笑い、泣き、ささやき、叫びもこなせると考えている。今回の進化は俳優に記憶を持たせることも目指す。"
-              },
-              {
-                "t": "p",
-                "x": "ショーケース作品のFractureでは、ユーザーはHMP Scudworthの面会室で、感情が不安定な連続殺人犯であるデジタル俳優Adam Bensonと向き合う。決められた筋道はなく、ユーザーは自由に話し、割り込むこともでき、平均応答時間は一秒だ。プロの脚本家がキャラクターを設計し、プロの俳優が学習データとして使われた台本どおりのセリフと即興のセリフを録音した。"
-              },
-              {
-                "t": "p",
-                "x": "CEOのAndrew Bowellは「没入型エンターテインメントにおけるAIは、置き換えではなくイノベーションであるべきだと考えている」と述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Iconic数字演员\n情感表达更丰富",
-          "body": "Iconic为其数字演员加入新的文本转语音模型，称其现可表达喜悦、恐惧、愤怒等情绪。",
-          "mini_headline": "Iconic为数字演员增添情感",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-                "cap": "Iconic数字演员Fracture"
-              },
-              {
-                "t": "p",
-                "x": "Iconic在其AI-powered（AI驱动）数字演员技术中加入了新的text-to-speech（文本转语音）AI模型。该技术结合了自动语音识别、决定演员如何回应的大语言模型，以及为回复配音的TTS模型。"
-              },
-              {
-                "t": "p",
-                "x": "Iconic认为，其数字演员如今能以不同强度表达更广泛的人类情感，如喜悦、惊讶、悲伤、恐惧、愤怒和厌恶，还能重读、停顿、叹气、笑、哭、低语和喊叫。这些进展还旨在让演员拥有记忆。"
-              },
-              {
-                "t": "p",
-                "x": "其展示作品Fracture让用户置身HMP Scudworth的一间审讯室，面对情绪不稳定的连环杀手、数字演员Adam Benson。没有预设路线；用户可以自由说话并随时插话，平均响应时间为一秒。角色由专业编剧设定，专业演员录制了用作训练数据的剧本台词和即兴台词。"
-              },
-              {
-                "t": "p",
-                "x": "CEO Andrew Bowell表示：“我们相信，沉浸式娱乐中的AI应关乎创新，而非取代。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Iconic amplía las emociones\nde sus actores digitales",
-          "body": "Iconic añadió un nuevo modelo TTS a sus actores digitales, que ahora expresan alegría, miedo, ira y más, según afirma.",
-          "mini_headline": "Iconic añade emoción a sus actores digitales",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-                "cap": "Fracture, actor digital de Iconic"
-              },
-              {
-                "t": "p",
-                "x": "Iconic ha incorporado un nuevo modelo de AI text-to-speech (texto a voz) a su tecnología de actores digitales AI-powered, que combina reconocimiento automático del habla, un gran modelo de lenguaje que decide cómo responde el actor y el modelo TTS que pone voz a la respuesta."
-              },
-              {
-                "t": "p",
-                "x": "Iconic cree ahora que sus actores digitales pueden expresar una gama más amplia de emociones humanas, como alegría, sorpresa, tristeza, miedo, ira y asco, con distintas intensidades, y pueden enfatizar palabras, hacer pausas, suspirar, reír, llorar, susurrar y gritar. Los avances también buscan dotar de memoria a los actores."
-              },
-              {
-                "t": "p",
-                "x": "Su obra de demostración, Fracture, sitúa a los usuarios en una sala de entrevistas de HMP Scudworth frente al actor digital Adam Benson, un asesino en serie emocionalmente inestable. No hay rutas fijas; los usuarios hablan libremente y pueden interrumpir, con un tiempo medio de respuesta de un segundo. Un guionista profesional definió el personaje y un actor profesional grabó frases con guion e improvisadas que se usaron como datos de entrenamiento."
-              },
-              {
-                "t": "p",
-                "x": "El CEO Andrew Bowell afirmó: “Creemos que la AI en el entretenimiento inmersivo debe tratarse de innovación, no de sustitución”."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Iconic 디지털 배우\n감정 표현 폭 넓혀",
-          "body": "Iconic의 디지털 배우가 새 TTS 모델로 기쁨·공포·분노 등을 표현한다.",
-          "mini_headline": "Iconic, 디지털 배우에 감정 더해",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-                "cap": "Iconic 디지털 배우 Fracture"
-              },
-              {
-                "t": "p",
-                "x": "Iconic은 AI 기반(AI-powered) 디지털 배우 기술에 새로운 text-to-speech AI 모델을 더했다. 이 기술은 자동 음성 인식, 배우의 반응을 결정하는 대규모 언어 모델, 그리고 답변에 목소리를 입히는 TTS 모델을 결합한다."
-              },
-              {
-                "t": "p",
-                "x": "Iconic은 이제 자사 디지털 배우가 기쁨, 놀람, 슬픔, 두려움, 분노, 혐오 등 더 넓은 범위의 인간 감정을 다양한 강도로 표현하고, 단어 강조, 멈춤, 한숨, 웃음, 울음, 속삭임, 외침도 해낼 수 있다고 본다. 이번 개선은 배우에게 기억을 부여하는 것도 목표로 한다."
-              },
-              {
-                "t": "p",
-                "x": "쇼케이스 작품 Fracture는 사용자를 HMP Scudworth의 면담실에 앉혀 감정적으로 불안정한 연쇄살인범인 디지털 배우 Adam Benson과 마주하게 한다. 정해진 경로는 없고, 사용자는 자유롭게 말하고 끼어들 수 있으며 평균 응답 시간은 일 초다. 전문 작가가 캐릭터를 설계했고, 전문 배우가 학습 데이터로 쓰인 대본 대사와 즉흥 대사를 녹음했다."
-              },
-              {
-                "t": "p",
-                "x": "CEO Andrew Bowell은 “몰입형 엔터테인먼트에서 AI는 대체가 아니라 혁신이어야 한다고 믿는다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Iconicのデジタル俳優\n感情表現の幅が拡大",
-          "body": "Iconicはデジタル俳優に新TTSモデルを加え、喜びや恐怖、怒りなどを表せるとする。",
-          "mini_headline": "Iconic、デジタル俳優に感情を追加",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-                "cap": "Iconicのデジタル俳優Fracture"
-              },
-              {
-                "t": "p",
-                "x": "IconicはAI搭載(AI-powered)のデジタル俳優技術に、新たなtext-to-speech AIモデルを追加した。この技術は自動音声認識、俳優の応答を決める大規模言語モデル、そして返答に声を与えるTTSモデルを組み合わせたものだ。"
-              },
-              {
-                "t": "p",
-                "x": "Iconicは、自社のデジタル俳優が喜び、驚き、悲しみ、恐れ、怒り、嫌悪といったより幅広い人間の感情をさまざまな強さで表現でき、言葉の強調、間、ため息、笑い、泣き、ささやき、叫びもこなせると考えている。今回の進化は俳優に記憶を持たせることも目指す。"
-              },
-              {
-                "t": "p",
-                "x": "ショーケース作品のFractureでは、ユーザーはHMP Scudworthの面会室で、感情が不安定な連続殺人犯であるデジタル俳優Adam Bensonと向き合う。決められた筋道はなく、ユーザーは自由に話し、割り込むこともでき、平均応答時間は一秒だ。プロの脚本家がキャラクターを設計し、プロの俳優が学習データとして使われた台本どおりのセリフと即興のセリフを録音した。"
-              },
-              {
-                "t": "p",
-                "x": "CEOのAndrew Bowellは「没入型エンターテインメントにおけるAIは、置き換えではなくイノベーションであるべきだと考えている」と述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Iconic数字演员\n情感表达更丰富",
-          "body": "Iconic为其数字演员加入新的文本转语音模型，称其现可表达喜悦、恐惧、愤怒等情绪。",
-          "mini_headline": "Iconic为数字演员增添情感",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-                "cap": "Iconic数字演员Fracture"
-              },
-              {
-                "t": "p",
-                "x": "Iconic在其AI-powered（AI驱动）数字演员技术中加入了新的text-to-speech（文本转语音）AI模型。该技术结合了自动语音识别、决定演员如何回应的大语言模型，以及为回复配音的TTS模型。"
-              },
-              {
-                "t": "p",
-                "x": "Iconic认为，其数字演员如今能以不同强度表达更广泛的人类情感，如喜悦、惊讶、悲伤、恐惧、愤怒和厌恶，还能重读、停顿、叹气、笑、哭、低语和喊叫。这些进展还旨在让演员拥有记忆。"
-              },
-              {
-                "t": "p",
-                "x": "其展示作品Fracture让用户置身HMP Scudworth的一间审讯室，面对情绪不稳定的连环杀手、数字演员Adam Benson。没有预设路线；用户可以自由说话并随时插话，平均响应时间为一秒。角色由专业编剧设定，专业演员录制了用作训练数据的剧本台词和即兴台词。"
-              },
-              {
-                "t": "p",
-                "x": "CEO Andrew Bowell表示：“我们相信，沉浸式娱乐中的AI应关乎创新，而非取代。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Iconic amplía las emociones\nde sus actores digitales",
-          "body": "Iconic añadió un nuevo modelo TTS a sus actores digitales, que ahora expresan alegría, miedo, ira y más, según afirma.",
-          "mini_headline": "Iconic añade emoción a sus actores digitales",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-                "cap": "Fracture, actor digital de Iconic"
-              },
-              {
-                "t": "p",
-                "x": "Iconic ha incorporado un nuevo modelo de AI text-to-speech (texto a voz) a su tecnología de actores digitales AI-powered, que combina reconocimiento automático del habla, un gran modelo de lenguaje que decide cómo responde el actor y el modelo TTS que pone voz a la respuesta."
-              },
-              {
-                "t": "p",
-                "x": "Iconic cree ahora que sus actores digitales pueden expresar una gama más amplia de emociones humanas, como alegría, sorpresa, tristeza, miedo, ira y asco, con distintas intensidades, y pueden enfatizar palabras, hacer pausas, suspirar, reír, llorar, susurrar y gritar. Los avances también buscan dotar de memoria a los actores."
-              },
-              {
-                "t": "p",
-                "x": "Su obra de demostración, Fracture, sitúa a los usuarios en una sala de entrevistas de HMP Scudworth frente al actor digital Adam Benson, un asesino en serie emocionalmente inestable. No hay rutas fijas; los usuarios hablan libremente y pueden interrumpir, con un tiempo medio de respuesta de un segundo. Un guionista profesional definió el personaje y un actor profesional grabó frases con guion e improvisadas que se usaron como datos de entrenamiento."
-              },
-              {
-                "t": "p",
-                "x": "El CEO Andrew Bowell afirmó: “Creemos que la AI en el entretenimiento inmersivo debe tratarse de innovación, no de sustitución”."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "animaj-flipmove-3d-assets",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "FlipMove 3D 에셋\nBlender에서 만든다",
-      "body": "FlipMove는 Blender에서 2D를 3D로 바꿔 시간을 90% 넘게 줄인다.",
-      "mini_headline": "Animaj FlipMove, 3D 에셋 생성 추가",
-      "tool": "Movies",
-      "source": "Señal News",
-      "url": "https://senalnews.com/en/content/animaj-adds-3d-asset-generation-to-its-flipmove-ai-animation-workflow",
-      "accent": "#eb367f",
       "motif": "frame",
       "full": {
         "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+            "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
           },
           {
             "t": "p",
-            "x": "Animaj는 아티스트가 주도하는 자체 AI 애니메이션 워크플로 FlipMove에 새 3D Asset Generation 기능을 더했다. 창작자가 통제권을 온전히 쥔 채로 제작 파이프라인을 간소화하도록 설계했다."
+            "x": "(부산=연합뉴스) 이영재 기자 = \"제 딸아이가 지금 다섯 살인데요, 그 아이를 안고 너는 특별한 존재라는 내용의 노래를 불러줬는데, 어느 날 아이가 제게 그 노래를 다시 불러주더군요. 그때 어떤 감동이 있었죠. 이 영화가 탄생한 배경입니다.\""
           },
           {
             "t": "p",
-            "x": "이 시스템은 Blender 안에서 바로 돌아간다. 시스템의 에이전트가 원본 2D 디자인을 편집 가능한 3D 모델로 바꾸는데, 모델은 깔끔한 토폴로지와 정확한 UV 매핑, 고품질 텍스처를 갖추고 시리즈 고유의 아트 디렉션에 시각적으로 맞춰진다. 이 차세대 미디어 기업은 기존 2D 콘셉트를 완성된 3D 에셋으로 만드는 시간이 90% 넘게 줄어든다고 밝혔다."
+            "x": "김세준 감독은 지난 3일 부산 해운대구 영화의전당에서 열린 제3회 부산국제AI영화제(BIAIF) 개막식에서 이렇게 말했다."
           },
           {
             "t": "p",
-            "x": "기존 image-to-3D 생성기는 조명이 구워진 조밀하고 구조 없는 메시에 평범한 미감을 내놓을 때가 많아 애니메이터가 모델을 처음부터 다시 만들어야 했다. FlipMove는 모델링, 리토폴로지, 텍스처링, 검수로 이어지는 복잡한 단계를 자동화해 전문 스튜디오 기준을 맞춘다. 제작 주기가 짧아지면 크리에이티브 팀은 더 빨리 반복하고 캐릭터 연기와 세계관 구축에 더 힘을 쏟을 수 있다."
+            "x": "개막식에서는 김 감독이 인공지능(AI) 기술을 활용해 제작한 영화 '언네임드'(Unnamed)가 상영됐다. 19분 9초 분량의 단편 애니메이션이다."
           },
           {
             "t": "p",
-            "x": "이번 업데이트는 지난달 처음 나온 FlipMove의 후속이다. 당시 Animaj는 승인된 애니마틱에서 최종 애니메이션까지 제작 단계를 잇는 통합 시스템을 내놨다. Sketch-to-Pose, Motion-In-Betweening 같은 기존 도구를 합친 이 플랫폼에는 Animatic-to-Layout 기능과, 감독 노트를 수정된 3D Blender 장면으로 바꾸는 자동 리테이크도 있다. 리테이크는 이십 분이 아니라 이 분이면 끝난다."
+            "x": "냉전 시대 옛 소련이 카자흐스탄 세미팔란티스크에서 벌인 핵실험에 공개적으로 반대해 반핵 운동의 기폭제가 된 시인 올자스 술레이메노프를 기리는 작품이다."
+          },
+          {
+            "t": "p",
+            "x": "김 감독은 어린 딸의 노래를 들은 개인적 체험과 반핵 운동에 관한 역사적 지식을 결합해 잔잔한 감동이 담긴 작품을 만들어냈다."
+          },
+          {
+            "t": "p",
+            "x": "AI로 제작한 영화지만, 애니메이션의 기술적 수준이 그렇게 낮다고 느껴지지는 않는다. 순간적으로 지나가는 몇몇 장면이 어디서 본 듯한 느낌을 주긴 해도, 보기에 거슬리는 정도는 아니다."
+          },
+          {
+            "t": "p",
+            "x": "중요한 것은 많은 인력과 자본을 투입하지 않고도 AI 기술을 활용해 이 정도의 완성도 높은 애니메이션을 창작했다는 사실이다."
+          },
+          {
+            "t": "p",
+            "x": "김 감독이 딸의 노래를 들었을 때와 같은 영화적 감동의 순간은 누구에게나 있지만, 대부분 주변 사람에게 들려주는 추억 거리로 끝나고 만다."
+          },
+          {
+            "t": "p",
+            "x": "그러나 AI 시대에는 누구나 삶의 영화적 감동을 한 편의 영화로 만들어낼 수 있고, 많은 사람과 그 감동을 공유할 수 있다. 김 감독의 작품은 조금 일찍 그 가능성을 보여준 사례라고 할 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "부산국제AI영화제는 모든 사람이 창작자가 될 수 있게 해주는 AI의 잠재력에 주목한다. 이는 '모두의 상상, 거대한 도약'이라는 이번 영화제 슬로건에 집약돼 있다."
+          },
+          {
+            "t": "p",
+            "x": "이번 영화제에는 2천365편의 작품이 접수돼 비경쟁 국제공모 15편, 개막작 1편, 부산영상위원회와 부산AI영화학교에서 제작한 '부산 섹션' 6편 등 22편의 작품을 선보인다."
+          },
+          {
+            "t": "p",
+            "x": "박재범 한국영화아카데미 교수는 심사 총평에서 \"기술의 완성도를 심사의 중심에 두지는 않았다\"며 \"그보다는 '이 작품은 무엇을 말하려고 하나', '이 작가만의 언어는 무엇인가'와 같은 질문을 계속했다\"고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "박 교수는 \"누구나 높은 완성도의 영상을 만들 수 있는 시대가 됐다\"며 \"그만큼 영상이 쉽게 설득의 도구가 될 수 있다는 점을 기억하길 바란다\"고 덧붙였다."
+          },
+          {
+            "t": "p",
+            "x": "영화의전당이 주최하고 부산시, 문화체육관광부, 영화진흥위원회가 후원한 제3회 부산국제AI영화제는 3일간의 일정을 모두 마치고 5일 폐막한다."
+          },
+          {
+            "t": "img",
+            "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Animaj's FlipMove now builds\n3D assets in Blender",
-          "body": "In Blender, Animaj's FlipMove turns 2D designs into production-ready 3D elements, cutting creation time by over 90%.",
-          "mini_headline": "FlipMove adds 3D asset generation",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Animaj has expanded its proprietary, artist-led AI animation workflow, FlipMove, by introducing a new 3D Asset Generation capability designed to streamline production pipelines while keeping creators in full control."
-              },
-              {
-                "t": "p",
-                "x": "Operating directly inside Blender, the system’s agent converts original 2D designs into editable 3D models featuring clean topology, accurate UV mapping, high-grade textures, and visual alignment with a series' specific artistic direction. According to the next-generation media company, this technology slashes the time required to transform an existing 2D concept into a finished 3D asset by over 90%."
-              },
-              {
-                "t": "p",
-                "x": "While conventional image-to-3D generators often yield dense, unstructured meshes with baked-in lighting and generic aesthetics—forcing animators to rebuild models from the ground up—FlipMove automates the complex stages of modeling, retopology, texturing, and review to meet professional studio standards. By shortening these production cycles, the tool allows creative teams to iterate faster and dedicate more effort to character performance and world-building."
-              },
-              {
-                "t": "p",
-                "x": "The update builds upon FlipMove’s initial launch last month, when Animaj introduced the unified system to link production phases from an approved animatic to final animation. Integrating earlier tools like Sketch-to-Pose and Motion-In-Betweening, the platform also features Animatic-to-Layout functions and automated retakes that convert director notes into revised 3D Blender scenes in two minutes instead of twenty."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "FlipMove 3D 에셋\nBlender에서 만든다",
-          "body": "FlipMove는 Blender에서 2D를 3D로 바꿔 시간을 90% 넘게 줄인다.",
-          "mini_headline": "Animaj FlipMove, 3D 에셋 생성 추가",
+          "headline": "부산국제AI영화제\n누구나 창작자가 되다",
+          "body": "AI로 만든 개막작 '언네임드'는 적은 인력과 자본으로도 영화가 가능함을 보였다.",
+          "mini_headline": "누구나 AI 영화 창작자",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
               },
               {
                 "t": "p",
-                "x": "Animaj는 아티스트가 주도하는 자체 AI 애니메이션 워크플로 FlipMove에 새 3D Asset Generation 기능을 더했다. 창작자가 통제권을 온전히 쥔 채로 제작 파이프라인을 간소화하도록 설계했다."
+                "x": "(부산=연합뉴스) 이영재 기자 = \"제 딸아이가 지금 다섯 살인데요, 그 아이를 안고 너는 특별한 존재라는 내용의 노래를 불러줬는데, 어느 날 아이가 제게 그 노래를 다시 불러주더군요. 그때 어떤 감동이 있었죠. 이 영화가 탄생한 배경입니다.\""
               },
               {
                 "t": "p",
-                "x": "이 시스템은 Blender 안에서 바로 돌아간다. 시스템의 에이전트가 원본 2D 디자인을 편집 가능한 3D 모델로 바꾸는데, 모델은 깔끔한 토폴로지와 정확한 UV 매핑, 고품질 텍스처를 갖추고 시리즈 고유의 아트 디렉션에 시각적으로 맞춰진다. 이 차세대 미디어 기업은 기존 2D 콘셉트를 완성된 3D 에셋으로 만드는 시간이 90% 넘게 줄어든다고 밝혔다."
+                "x": "김세준 감독은 지난 3일 부산 해운대구 영화의전당에서 열린 제3회 부산국제AI영화제(BIAIF) 개막식에서 이렇게 말했다."
               },
               {
                 "t": "p",
-                "x": "기존 image-to-3D 생성기는 조명이 구워진 조밀하고 구조 없는 메시에 평범한 미감을 내놓을 때가 많아 애니메이터가 모델을 처음부터 다시 만들어야 했다. FlipMove는 모델링, 리토폴로지, 텍스처링, 검수로 이어지는 복잡한 단계를 자동화해 전문 스튜디오 기준을 맞춘다. 제작 주기가 짧아지면 크리에이티브 팀은 더 빨리 반복하고 캐릭터 연기와 세계관 구축에 더 힘을 쏟을 수 있다."
+                "x": "개막식에서는 김 감독이 인공지능(AI) 기술을 활용해 제작한 영화 '언네임드'(Unnamed)가 상영됐다. 19분 9초 분량의 단편 애니메이션이다."
               },
               {
                 "t": "p",
-                "x": "이번 업데이트는 지난달 처음 나온 FlipMove의 후속이다. 당시 Animaj는 승인된 애니마틱에서 최종 애니메이션까지 제작 단계를 잇는 통합 시스템을 내놨다. Sketch-to-Pose, Motion-In-Betweening 같은 기존 도구를 합친 이 플랫폼에는 Animatic-to-Layout 기능과, 감독 노트를 수정된 3D Blender 장면으로 바꾸는 자동 리테이크도 있다. 리테이크는 이십 분이 아니라 이 분이면 끝난다."
+                "x": "냉전 시대 옛 소련이 카자흐스탄 세미팔란티스크에서 벌인 핵실험에 공개적으로 반대해 반핵 운동의 기폭제가 된 시인 올자스 술레이메노프를 기리는 작품이다."
+              },
+              {
+                "t": "p",
+                "x": "김 감독은 어린 딸의 노래를 들은 개인적 체험과 반핵 운동에 관한 역사적 지식을 결합해 잔잔한 감동이 담긴 작품을 만들어냈다."
+              },
+              {
+                "t": "p",
+                "x": "AI로 제작한 영화지만, 애니메이션의 기술적 수준이 그렇게 낮다고 느껴지지는 않는다. 순간적으로 지나가는 몇몇 장면이 어디서 본 듯한 느낌을 주긴 해도, 보기에 거슬리는 정도는 아니다."
+              },
+              {
+                "t": "p",
+                "x": "중요한 것은 많은 인력과 자본을 투입하지 않고도 AI 기술을 활용해 이 정도의 완성도 높은 애니메이션을 창작했다는 사실이다."
+              },
+              {
+                "t": "p",
+                "x": "김 감독이 딸의 노래를 들었을 때와 같은 영화적 감동의 순간은 누구에게나 있지만, 대부분 주변 사람에게 들려주는 추억 거리로 끝나고 만다."
+              },
+              {
+                "t": "p",
+                "x": "그러나 AI 시대에는 누구나 삶의 영화적 감동을 한 편의 영화로 만들어낼 수 있고, 많은 사람과 그 감동을 공유할 수 있다. 김 감독의 작품은 조금 일찍 그 가능성을 보여준 사례라고 할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "부산국제AI영화제는 모든 사람이 창작자가 될 수 있게 해주는 AI의 잠재력에 주목한다. 이는 '모두의 상상, 거대한 도약'이라는 이번 영화제 슬로건에 집약돼 있다."
+              },
+              {
+                "t": "p",
+                "x": "이번 영화제에는 2천365편의 작품이 접수돼 비경쟁 국제공모 15편, 개막작 1편, 부산영상위원회와 부산AI영화학교에서 제작한 '부산 섹션' 6편 등 22편의 작품을 선보인다."
+              },
+              {
+                "t": "p",
+                "x": "박재범 한국영화아카데미 교수는 심사 총평에서 \"기술의 완성도를 심사의 중심에 두지는 않았다\"며 \"그보다는 '이 작품은 무엇을 말하려고 하나', '이 작가만의 언어는 무엇인가'와 같은 질문을 계속했다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "박 교수는 \"누구나 높은 완성도의 영상을 만들 수 있는 시대가 됐다\"며 \"그만큼 영상이 쉽게 설득의 도구가 될 수 있다는 점을 기억하길 바란다\"고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "영화의전당이 주최하고 부산시, 문화체육관광부, 영화진흥위원회가 후원한 제3회 부산국제AI영화제는 3일간의 일정을 모두 마치고 5일 폐막한다."
+              },
+              {
+                "t": "img",
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
               }
             ]
           }
         },
         "ja": {
-          "headline": "FlipMoveが3D資産\nBlender内で生成",
-          "body": "AnimajのFlipMoveはBlenderで2Dを3D化し、時間を90%超短縮する。",
-          "mini_headline": "FlipMoveに3Dアセット生成",
+          "headline": "釜山国際AI映画祭\n誰もが創作者に",
+          "body": "AIで作った開幕作『Unnamed』は、少ない人手と資本でも映画が作れると示した。",
+          "mini_headline": "誰もがAI映画の創作者",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
               },
               {
                 "t": "p",
-                "x": "Animajは、アーティスト主導の独自AIアニメーションワークフローFlipMoveに新機能3D Asset Generationを加えた。クリエイターが完全な主導権を保ったまま制作パイプラインを効率化するための機能だ。"
+                "x": "（釜山＝聯合ニュース）イ・ヨンジェ記者＝「娘はいま五歳なんですが、娘を抱いて、君は特別な存在だという内容の歌を歌ってあげていたら、ある日、娘がその歌を私に歌い返してくれたんです。その時、ある感動がありました。それがこの映画の生まれた背景です」"
               },
               {
                 "t": "p",
-                "x": "Blender内で直接動作するこのシステムのエージェントは、オリジナルの2Dデザインを編集可能な3Dモデルに変換する。モデルはクリーンなトポロジー、正確なUVマッピング、高品質なテクスチャを備え、シリーズ固有のアートディレクションと視覚的に揃う。この次世代メディア企業によると、既存の2Dコンセプトを完成した3Dアセットにする時間を90%以上短縮できる。"
+                "x": "キム・セジュン監督は、3日に釜山・海雲台区の映画の殿堂で開かれた第3回釜山国際AI映画祭（BIAIF）の開幕式でこう語った。"
               },
               {
                 "t": "p",
-                "x": "従来のimage-to-3D生成ツールは、ライティングが焼き込まれた高密度で構造のないメッシュや没個性な見た目を生みがちで、アニメーターはモデルを一から作り直す必要があった。FlipMoveはモデリング、リトポロジー、テクスチャリング、レビューという複雑な工程を自動化し、プロのスタジオ基準を満たす。制作サイクルが短くなることで、クリエイティブチームはより速く試行を重ね、キャラクターの演技や世界観づくりにより力を注げる。"
+                "x": "開幕式では、キム監督が人工知能（AI）技術を活用して制作した映画『アンネームド』（Unnamed）が上映された。19分9秒の短編アニメーションだ。"
               },
               {
                 "t": "p",
-                "x": "今回のアップデートは、先月のFlipMove初公開を土台にしている。Animajはその際、承認済みのアニマティックから最終アニメーションまで制作工程をつなぐ統合システムを発表した。Sketch-to-PoseやMotion-In-Betweeningといった既存ツールを統合したこのプラットフォームは、Animatic-to-Layout機能や、監督のメモを修正済みの3D Blenderシーンに変換する自動リテイクも備え、その所要時間は二十分ではなく二分だ。"
+                "x": "冷戦時代に旧ソ連がカザフスタンのセミパラチンスクで行った核実験に公然と反対し、反核運動のきっかけとなった詩人オルジャス・スレイメノフを称える作品である。"
+              },
+              {
+                "t": "p",
+                "x": "キム監督は、幼い娘の歌を聞いた個人的な体験と、反核運動に関する歴史的知識を組み合わせ、静かな感動をたたえた作品を作り上げた。"
+              },
+              {
+                "t": "p",
+                "x": "AIで制作した映画だが、アニメーションの技術的水準がそれほど低いとは感じられない。一瞬で過ぎていくいくつかの場面がどこかで見たような印象を与えはするものの、見ていて気になるほどではない。"
+              },
+              {
+                "t": "p",
+                "x": "重要なのは、多くの人手と資本を投じることなく、AI技術を活用してこれほど完成度の高いアニメーションを創作したという事実だ。"
+              },
+              {
+                "t": "p",
+                "x": "キム監督が娘の歌を聞いた時のような映画的な感動の瞬間は誰にでもあるが、たいていは周囲の人に語る思い出話で終わってしまう。"
+              },
+              {
+                "t": "p",
+                "x": "しかしAI時代には、誰もが人生の映画的な感動を一本の映画に仕立て、多くの人とその感動を分かち合える。キム監督の作品は、その可能性を少し早く示した例だと言える。"
+              },
+              {
+                "t": "p",
+                "x": "釜山国際AI映画祭は、すべての人を創作者にしうるAIの潜在力に注目している。それは「みんなの想像、大きな飛躍」という今回の映画祭のスローガンに集約されている。"
+              },
+              {
+                "t": "p",
+                "x": "今回の映画祭には2千365本の作品が応募され、非競争の国際公募15本、開幕作1本、釜山映像委員会と釜山AI映画学校が制作した「釜山セクション」6本など、計22本の作品を上映する。"
+              },
+              {
+                "t": "p",
+                "x": "韓国映画アカデミーのパク・ジェボム教授は審査総評で「技術の完成度を審査の中心には置かなかった」とし、「それよりも『この作品は何を言おうとしているのか』『この作家ならではの言語は何か』といった問いを投げかけ続けた」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "パク教授は「誰もが完成度の高い映像を作れる時代になった」とし、「それだけ映像が容易に説得の道具になりうることを覚えておいてほしい」と付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "映画の殿堂が主催し、釜山市、文化体育観光部、映画振興委員会が後援した第3回釜山国際AI映画祭は、3日間の日程をすべて終え、5日に閉幕する。"
+              },
+              {
+                "t": "img",
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
               }
             ]
           }
         },
         "zh": {
-          "headline": "FlipMove生成3D资产\n直接在Blender中",
-          "body": "Animaj的FlipMove在Blender中把2D设计转为3D元素，耗时缩短逾90%。",
-          "mini_headline": "FlipMove新增3D资产生成",
+          "headline": "釜山国际AI电影节\n人人都能成为创作者",
+          "body": "AI制作的开幕片《Unnamed》表明，少量人力和资本也能拍出电影。",
+          "mini_headline": "人人都是AI电影创作者",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
               },
               {
                 "t": "p",
-                "x": "Animaj扩展了其自研、以艺术家为主导的AI动画工作流FlipMove，推出全新3D Asset Generation功能，旨在简化制作流程，同时让创作者保有完全控制权。"
+                "x": "（釜山=韩联社）记者Lee Young-jae = “我女儿现在五岁。我曾抱着她，给她唱一首歌，歌里说她是特别的存在。有一天，她把那首歌又唱给了我听。那一刻我很感动。这就是这部电影诞生的背景。”"
               },
               {
                 "t": "p",
-                "x": "该系统的智能体直接在Blender内运行，可将原始2D设计转换为可编辑的3D模型，具备干净的拓扑、精确的UV映射和高品质纹理，并在视觉上契合系列特定的美术方向。据这家新一代媒体公司称，这项技术可将现有2D概念转化为成品3D资产所需的时间缩短90%以上。"
+                "x": "Kim Se-jun导演3日在釜山海云台区电影殿堂举行的第3届釜山国际AI电影节（BIAIF）开幕式上如是说。"
               },
               {
                 "t": "p",
-                "x": "传统image-to-3D生成器往往产出密集、无结构、烘焙了光照且风格平庸的网格，迫使动画师从头重建模型；FlipMove则将建模、重拓扑、贴图和审核等复杂环节自动化，以达到专业工作室标准。通过缩短制作周期，该工具让创意团队能更快迭代，把更多精力投入角色表演和世界观构建。"
+                "x": "开幕式上放映了Kim导演利用人工智能（AI）技术制作的电影《无名》（Unnamed）。这是一部时长19分9秒的动画短片。"
               },
               {
                 "t": "p",
-                "x": "此次更新建立在上月FlipMove首次发布的基础上，当时Animaj推出了这一统一系统，用于串联从已批准动态分镜到最终动画的各个制作阶段。该平台整合了Sketch-to-Pose和Motion-In-Betweening等早期工具，还提供Animatic-to-Layout功能和自动重拍功能，可将导演意见转化为修改后的3D Blender场景，用时两分钟而非二十分钟。"
+                "x": "该片致敬诗人奥尔扎斯·苏莱曼诺夫——冷战时期，他公开反对苏联在哈萨克斯坦塞米巴拉金斯克进行的核试验，成为反核运动的导火索。"
+              },
+              {
+                "t": "p",
+                "x": "Kim导演将听到年幼女儿唱歌的个人经历与反核运动的历史知识相结合，创作出一部饱含静静感动的作品。"
+              },
+              {
+                "t": "p",
+                "x": "虽然是用AI制作的电影，但动画的技术水平并不让人觉得低。几个一闪而过的场景虽给人似曾相识之感，但还不到碍眼的程度。"
+              },
+              {
+                "t": "p",
+                "x": "重要的是，在没有投入大量人力和资本的情况下，借助AI技术创作出了如此高完成度的动画。"
+              },
+              {
+                "t": "p",
+                "x": "像Kim导演听到女儿歌声时那样富有电影感的感动瞬间，每个人都有，但大多只是作为讲给身边人听的回忆而告终。"
+              },
+              {
+                "t": "p",
+                "x": "然而在AI时代，任何人都能把生活中富有电影感的感动拍成一部电影，并与许多人分享。Kim导演的作品可以说是稍早展现这种可能性的例子。"
+              },
+              {
+                "t": "p",
+                "x": "釜山国际AI电影节关注AI让每个人都能成为创作者的潜力。这集中体现在本届电影节的口号“所有人的想象，巨大的飞跃”中。"
+              },
+              {
+                "t": "p",
+                "x": "本届电影节共收到2千365部作品，将展映非竞赛国际征集作品15部、开幕片1部、由釜山影像委员会和釜山AI电影学校制作的“釜山单元”6部等共22部作品。"
+              },
+              {
+                "t": "p",
+                "x": "韩国电影学院教授Park Jae-beom在评审总评中表示：“我们没有把技术完成度作为评审的核心。”他还说：“相比之下，我们不断追问‘这部作品想说什么’‘这位作者独有的语言是什么’这样的问题。”"
+              },
+              {
+                "t": "p",
+                "x": "Park教授补充说：“现在已是人人都能制作高完成度影像的时代。”“希望大家记住，正因如此，影像也很容易成为说服的工具。”"
+              },
+              {
+                "t": "p",
+                "x": "由电影殿堂主办、釜山市、文化体育观光部、电影振兴委员会赞助的第3届釜山国际AI电影节，在结束为期3天的日程后，将于5日闭幕。"
+              },
+              {
+                "t": "img",
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Busan AI film fest: anyone\ncan become a creator",
+          "body": "The opening film 'Unnamed', made with AI, showed a film can be made with few people and little capital.",
+          "mini_headline": "Anyone can be an AI filmmaker",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+              },
+              {
+                "t": "p",
+                "x": "(Busan=Yonhap News) Reporter Lee Young-jae = “My daughter is five now. I held her and sang her a song about how she is someone special, and one day she sang that song back to me. I was moved in a certain way at that moment. That is how this film came to be.”"
+              },
+              {
+                "t": "p",
+                "x": "Director Kim Se-jun said this at the opening ceremony of the 3rd Busan International AI Film Festival (BIAIF), held on the 3rd at the Busan Cinema Center in Haeundae-gu, Busan."
+              },
+              {
+                "t": "p",
+                "x": "The opening ceremony screened 'Unnamed', the film Kim made using artificial intelligence (AI) technology. It is a short animated film running 19 minutes 9 seconds."
+              },
+              {
+                "t": "p",
+                "x": "The work honors the poet Olzhas Suleimenov, who publicly opposed the nuclear tests the former Soviet Union carried out in Semipalatinsk, Kazakhstan, during the Cold War and became a catalyst for the anti-nuclear movement."
+              },
+              {
+                "t": "p",
+                "x": "Kim combined the personal experience of hearing his young daughter's song with historical knowledge of the anti-nuclear movement to create a quietly moving work."
+              },
+              {
+                "t": "p",
+                "x": "Although it was made with AI, the animation does not feel technically weak. A few fleeting scenes feel familiar, as if seen somewhere before, but not to a distracting degree."
+              },
+              {
+                "t": "p",
+                "x": "What matters is that an animation this polished was created with AI technology, without committing a large workforce or much capital."
+              },
+              {
+                "t": "p",
+                "x": "Everyone has cinematic moments of emotion like the one Kim felt on hearing his daughter's song, but most of them end up as memories shared with the people around them."
+              },
+              {
+                "t": "p",
+                "x": "In the AI era, however, anyone can turn life's cinematic moments into a film and share that emotion with many people. Kim's work can be seen as an example that showed this possibility a little early."
+              },
+              {
+                "t": "p",
+                "x": "The Busan International AI Film Festival focuses on AI's potential to let everyone become a creator. This is captured in this year's festival slogan, 'Everyone's Imagination, a Giant Leap.'"
+              },
+              {
+                "t": "p",
+                "x": "This year's festival received 2,365 submissions and is presenting 22 works, including 15 non-competitive international open-call entries, 1 opening film and 6 films in the 'Busan Section' produced by the Busan Film Commission and the Busan AI Film School."
+              },
+              {
+                "t": "p",
+                "x": "In his review of the judging, Park Jae-beom, a professor at the Korean Academy of Film Arts, said, “We did not put technical polish at the center of the judging,” adding, “Instead, we kept asking questions such as 'What is this work trying to say?' and 'What is this artist's own language?'”"
+              },
+              {
+                "t": "p",
+                "x": "“We are now in an era when anyone can make highly polished footage,” Park added. “I hope people remember that, by the same token, footage can easily become a tool of persuasion.”"
+              },
+              {
+                "t": "p",
+                "x": "The 3rd Busan International AI Film Festival, hosted by the Busan Cinema Center and sponsored by the city of Busan, the Ministry of Culture, Sports and Tourism and the Korean Film Council, closes on the 5th after its 3-day run."
+              },
+              {
+                "t": "img",
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
               }
             ]
           }
         },
         "es": {
-          "headline": "FlipMove de Animaj ya crea\nactivos 3D en Blender",
-          "body": "En Blender, FlipMove de Animaj convierte diseños 2D en elementos 3D y reduce el tiempo de creación más de un 90%.",
-          "mini_headline": "FlipMove suma generación de activos 3D",
+          "headline": "Festival de AI de Busan: todos\npueden ser creadores",
+          "body": "La película inaugural 'Unnamed', hecha con AI, demostró que se puede hacer cine con poco personal y poco capital.",
+          "mini_headline": "Cualquiera puede crear cine con AI",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
               },
               {
                 "t": "p",
-                "x": "Animaj ha ampliado FlipMove, su flujo de trabajo propio de animación con AI dirigido por artistas, con una nueva función de 3D Asset Generation diseñada para agilizar los procesos de producción sin que los creadores pierdan el control."
+                "x": "(Busan=Yonhap News) Reportero Lee Young-jae = “Mi hija tiene ahora cinco años. La tomaba en brazos y le cantaba una canción que decía que es alguien especial, y un día ella me la cantó de vuelta. En ese momento sentí una emoción. Así nació esta película.”"
               },
               {
                 "t": "p",
-                "x": "Funcionando directamente dentro de Blender, el agente del sistema convierte diseños 2D originales en modelos 3D editables con topología limpia, mapeado UV preciso, texturas de alta calidad y coherencia visual con la dirección artística específica de cada serie. Según la empresa de medios de nueva generación, esta tecnología reduce en más de un 90% el tiempo necesario para transformar un concepto 2D existente en un activo 3D terminado."
+                "x": "El director Kim Se-jun lo dijo en la ceremonia de apertura del 3.er Festival Internacional de Cine con AI de Busan (BIAIF), celebrada el día 3 en el Busan Cinema Center, en el distrito de Haeundae, Busan."
               },
               {
                 "t": "p",
-                "x": "Mientras que los generadores image-to-3D convencionales suelen producir mallas densas y desestructuradas, con iluminación integrada y una estética genérica —lo que obliga a los animadores a reconstruir los modelos desde cero—, FlipMove automatiza las complejas etapas de modelado, retopología, texturizado y revisión para cumplir los estándares de un estudio profesional. Al acortar estos ciclos de producción, la herramienta permite a los equipos creativos iterar más rápido y dedicar más esfuerzo a la interpretación de los personajes y a la construcción de mundos."
+                "x": "En la ceremonia se proyectó 'Unnamed', la película que Kim realizó con tecnología de inteligencia artificial (AI). Es un cortometraje de animación de 19 minutos y 9 segundos."
               },
               {
                 "t": "p",
-                "x": "La actualización amplía el lanzamiento inicial de FlipMove el mes pasado, cuando Animaj presentó el sistema unificado para conectar las fases de producción desde un animatic aprobado hasta la animación final. Además de integrar herramientas anteriores como Sketch-to-Pose y Motion-In-Betweening, la plataforma ofrece funciones de Animatic-to-Layout y retomas automatizadas que convierten las notas del director en escenas 3D de Blender revisadas en dos minutos en lugar de veinte."
+                "x": "La obra rinde homenaje al poeta Olzhas Suleimenov, que se opuso públicamente a los ensayos nucleares que la antigua Unión Soviética realizó en Semipalatinsk, Kazajistán, durante la Guerra Fría, y se convirtió en catalizador del movimiento antinuclear."
+              },
+              {
+                "t": "p",
+                "x": "Kim combinó la experiencia personal de oír la canción de su pequeña hija con el conocimiento histórico del movimiento antinuclear para crear una obra de emoción serena."
+              },
+              {
+                "t": "p",
+                "x": "Aunque es una película hecha con AI, el nivel técnico de la animación no se percibe tan bajo. Algunas escenas fugaces dan la sensación de haberse visto antes, pero no llegan a molestar."
+              },
+              {
+                "t": "p",
+                "x": "Lo importante es que se creó una animación con este nivel de acabado gracias a la tecnología de AI, sin invertir mucho personal ni capital."
+              },
+              {
+                "t": "p",
+                "x": "Todos tenemos momentos de emoción cinematográfica como el que vivió Kim al oír la canción de su hija, pero la mayoría acaban como recuerdos que se cuentan a quienes nos rodean."
+              },
+              {
+                "t": "p",
+                "x": "En la era de la AI, sin embargo, cualquiera puede convertir la emoción cinematográfica de su vida en una película y compartirla con mucha gente. La obra de Kim puede verse como un ejemplo que mostró esa posibilidad un poco antes."
+              },
+              {
+                "t": "p",
+                "x": "El Festival Internacional de Cine con AI de Busan pone el foco en el potencial de la AI para que cualquiera pueda ser creador. Así lo resume el lema de esta edición: 'La imaginación de todos, un gran salto'."
+              },
+              {
+                "t": "p",
+                "x": "Esta edición recibió 2.365 obras y presenta 22, entre ellas 15 de la convocatoria internacional no competitiva, 1 película inaugural y 6 de la 'Sección Busan', producidas por la Comisión de Cine de Busan y la Escuela de Cine con AI de Busan."
+              },
+              {
+                "t": "p",
+                "x": "Park Jae-beom, profesor de la Academia de Cine de Corea, dijo en su valoración del jurado: “No pusimos la calidad técnica en el centro de la evaluación”, y añadió: “Más bien, seguimos haciéndonos preguntas como '¿Qué quiere decir esta obra?' y '¿Cuál es el lenguaje propio de este autor?'”."
+              },
+              {
+                "t": "p",
+                "x": "“Hemos llegado a una época en la que cualquiera puede crear imágenes de gran calidad”, agregó Park. “Espero que recuerden que, por eso mismo, las imágenes pueden convertirse fácilmente en una herramienta de persuasión”."
+              },
+              {
+                "t": "p",
+                "x": "El 3.er Festival Internacional de Cine con AI de Busan, organizado por el Busan Cinema Center y patrocinado por la ciudad de Busan, el Ministerio de Cultura, Deportes y Turismo y el Consejo de Cine de Corea, concluye el día 5 tras 3 días de actividades."
+              },
+              {
+                "t": "img",
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ja": {
+          "headline": "釜山国際AI映画祭\n誰もが創作者に",
+          "body": "AIで作った開幕作『Unnamed』は、少ない人手と資本でも映画が作れると示した。",
+          "mini_headline": "誰もがAI映画の創作者",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+              },
+              {
+                "t": "p",
+                "x": "（釜山＝聯合ニュース）イ・ヨンジェ記者＝「娘はいま五歳なんですが、娘を抱いて、君は特別な存在だという内容の歌を歌ってあげていたら、ある日、娘がその歌を私に歌い返してくれたんです。その時、ある感動がありました。それがこの映画の生まれた背景です」"
+              },
+              {
+                "t": "p",
+                "x": "キム・セジュン監督は、3日に釜山・海雲台区の映画の殿堂で開かれた第3回釜山国際AI映画祭（BIAIF）の開幕式でこう語った。"
+              },
+              {
+                "t": "p",
+                "x": "開幕式では、キム監督が人工知能（AI）技術を活用して制作した映画『アンネームド』（Unnamed）が上映された。19分9秒の短編アニメーションだ。"
+              },
+              {
+                "t": "p",
+                "x": "冷戦時代に旧ソ連がカザフスタンのセミパラチンスクで行った核実験に公然と反対し、反核運動のきっかけとなった詩人オルジャス・スレイメノフを称える作品である。"
+              },
+              {
+                "t": "p",
+                "x": "キム監督は、幼い娘の歌を聞いた個人的な体験と、反核運動に関する歴史的知識を組み合わせ、静かな感動をたたえた作品を作り上げた。"
+              },
+              {
+                "t": "p",
+                "x": "AIで制作した映画だが、アニメーションの技術的水準がそれほど低いとは感じられない。一瞬で過ぎていくいくつかの場面がどこかで見たような印象を与えはするものの、見ていて気になるほどではない。"
+              },
+              {
+                "t": "p",
+                "x": "重要なのは、多くの人手と資本を投じることなく、AI技術を活用してこれほど完成度の高いアニメーションを創作したという事実だ。"
+              },
+              {
+                "t": "p",
+                "x": "キム監督が娘の歌を聞いた時のような映画的な感動の瞬間は誰にでもあるが、たいていは周囲の人に語る思い出話で終わってしまう。"
+              },
+              {
+                "t": "p",
+                "x": "しかしAI時代には、誰もが人生の映画的な感動を一本の映画に仕立て、多くの人とその感動を分かち合える。キム監督の作品は、その可能性を少し早く示した例だと言える。"
+              },
+              {
+                "t": "p",
+                "x": "釜山国際AI映画祭は、すべての人を創作者にしうるAIの潜在力に注目している。それは「みんなの想像、大きな飛躍」という今回の映画祭のスローガンに集約されている。"
+              },
+              {
+                "t": "p",
+                "x": "今回の映画祭には2千365本の作品が応募され、非競争の国際公募15本、開幕作1本、釜山映像委員会と釜山AI映画学校が制作した「釜山セクション」6本など、計22本の作品を上映する。"
+              },
+              {
+                "t": "p",
+                "x": "韓国映画アカデミーのパク・ジェボム教授は審査総評で「技術の完成度を審査の中心には置かなかった」とし、「それよりも『この作品は何を言おうとしているのか』『この作家ならではの言語は何か』といった問いを投げかけ続けた」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "パク教授は「誰もが完成度の高い映像を作れる時代になった」とし、「それだけ映像が容易に説得の道具になりうることを覚えておいてほしい」と付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "映画の殿堂が主催し、釜山市、文化体育観光部、映画振興委員会が後援した第3回釜山国際AI映画祭は、3日間の日程をすべて終え、5日に閉幕する。"
+              },
+              {
+                "t": "img",
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "釜山国际AI电影节\n人人都能成为创作者",
+          "body": "AI制作的开幕片《Unnamed》表明，少量人力和资本也能拍出电影。",
+          "mini_headline": "人人都是AI电影创作者",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+              },
+              {
+                "t": "p",
+                "x": "（釜山=韩联社）记者Lee Young-jae = “我女儿现在五岁。我曾抱着她，给她唱一首歌，歌里说她是特别的存在。有一天，她把那首歌又唱给了我听。那一刻我很感动。这就是这部电影诞生的背景。”"
+              },
+              {
+                "t": "p",
+                "x": "Kim Se-jun导演3日在釜山海云台区电影殿堂举行的第3届釜山国际AI电影节（BIAIF）开幕式上如是说。"
+              },
+              {
+                "t": "p",
+                "x": "开幕式上放映了Kim导演利用人工智能（AI）技术制作的电影《无名》（Unnamed）。这是一部时长19分9秒的动画短片。"
+              },
+              {
+                "t": "p",
+                "x": "该片致敬诗人奥尔扎斯·苏莱曼诺夫——冷战时期，他公开反对苏联在哈萨克斯坦塞米巴拉金斯克进行的核试验，成为反核运动的导火索。"
+              },
+              {
+                "t": "p",
+                "x": "Kim导演将听到年幼女儿唱歌的个人经历与反核运动的历史知识相结合，创作出一部饱含静静感动的作品。"
+              },
+              {
+                "t": "p",
+                "x": "虽然是用AI制作的电影，但动画的技术水平并不让人觉得低。几个一闪而过的场景虽给人似曾相识之感，但还不到碍眼的程度。"
+              },
+              {
+                "t": "p",
+                "x": "重要的是，在没有投入大量人力和资本的情况下，借助AI技术创作出了如此高完成度的动画。"
+              },
+              {
+                "t": "p",
+                "x": "像Kim导演听到女儿歌声时那样富有电影感的感动瞬间，每个人都有，但大多只是作为讲给身边人听的回忆而告终。"
+              },
+              {
+                "t": "p",
+                "x": "然而在AI时代，任何人都能把生活中富有电影感的感动拍成一部电影，并与许多人分享。Kim导演的作品可以说是稍早展现这种可能性的例子。"
+              },
+              {
+                "t": "p",
+                "x": "釜山国际AI电影节关注AI让每个人都能成为创作者的潜力。这集中体现在本届电影节的口号“所有人的想象，巨大的飞跃”中。"
+              },
+              {
+                "t": "p",
+                "x": "本届电影节共收到2千365部作品，将展映非竞赛国际征集作品15部、开幕片1部、由釜山影像委员会和釜山AI电影学校制作的“釜山单元”6部等共22部作品。"
+              },
+              {
+                "t": "p",
+                "x": "韩国电影学院教授Park Jae-beom在评审总评中表示：“我们没有把技术完成度作为评审的核心。”他还说：“相比之下，我们不断追问‘这部作品想说什么’‘这位作者独有的语言是什么’这样的问题。”"
+              },
+              {
+                "t": "p",
+                "x": "Park教授补充说：“现在已是人人都能制作高完成度影像的时代。”“希望大家记住，正因如此，影像也很容易成为说服的工具。”"
+              },
+              {
+                "t": "p",
+                "x": "由电影殿堂主办、釜山市、文化体育观光部、电影振兴委员会赞助的第3届釜山国际AI电影节，在结束为期3天的日程后，将于5日闭幕。"
+              },
+              {
+                "t": "img",
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Busan AI film fest: anyone\ncan become a creator",
+          "body": "The opening film 'Unnamed', made with AI, showed a film can be made with few people and little capital.",
+          "mini_headline": "Anyone can be an AI filmmaker",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+              },
+              {
+                "t": "p",
+                "x": "(Busan=Yonhap News) Reporter Lee Young-jae = “My daughter is five now. I held her and sang her a song about how she is someone special, and one day she sang that song back to me. I was moved in a certain way at that moment. That is how this film came to be.”"
+              },
+              {
+                "t": "p",
+                "x": "Director Kim Se-jun said this at the opening ceremony of the 3rd Busan International AI Film Festival (BIAIF), held on the 3rd at the Busan Cinema Center in Haeundae-gu, Busan."
+              },
+              {
+                "t": "p",
+                "x": "The opening ceremony screened 'Unnamed', the film Kim made using artificial intelligence (AI) technology. It is a short animated film running 19 minutes 9 seconds."
+              },
+              {
+                "t": "p",
+                "x": "The work honors the poet Olzhas Suleimenov, who publicly opposed the nuclear tests the former Soviet Union carried out in Semipalatinsk, Kazakhstan, during the Cold War and became a catalyst for the anti-nuclear movement."
+              },
+              {
+                "t": "p",
+                "x": "Kim combined the personal experience of hearing his young daughter's song with historical knowledge of the anti-nuclear movement to create a quietly moving work."
+              },
+              {
+                "t": "p",
+                "x": "Although it was made with AI, the animation does not feel technically weak. A few fleeting scenes feel familiar, as if seen somewhere before, but not to a distracting degree."
+              },
+              {
+                "t": "p",
+                "x": "What matters is that an animation this polished was created with AI technology, without committing a large workforce or much capital."
+              },
+              {
+                "t": "p",
+                "x": "Everyone has cinematic moments of emotion like the one Kim felt on hearing his daughter's song, but most of them end up as memories shared with the people around them."
+              },
+              {
+                "t": "p",
+                "x": "In the AI era, however, anyone can turn life's cinematic moments into a film and share that emotion with many people. Kim's work can be seen as an example that showed this possibility a little early."
+              },
+              {
+                "t": "p",
+                "x": "The Busan International AI Film Festival focuses on AI's potential to let everyone become a creator. This is captured in this year's festival slogan, 'Everyone's Imagination, a Giant Leap.'"
+              },
+              {
+                "t": "p",
+                "x": "This year's festival received 2,365 submissions and is presenting 22 works, including 15 non-competitive international open-call entries, 1 opening film and 6 films in the 'Busan Section' produced by the Busan Film Commission and the Busan AI Film School."
+              },
+              {
+                "t": "p",
+                "x": "In his review of the judging, Park Jae-beom, a professor at the Korean Academy of Film Arts, said, “We did not put technical polish at the center of the judging,” adding, “Instead, we kept asking questions such as 'What is this work trying to say?' and 'What is this artist's own language?'”"
+              },
+              {
+                "t": "p",
+                "x": "“We are now in an era when anyone can make highly polished footage,” Park added. “I hope people remember that, by the same token, footage can easily become a tool of persuasion.”"
+              },
+              {
+                "t": "p",
+                "x": "The 3rd Busan International AI Film Festival, hosted by the Busan Cinema Center and sponsored by the city of Busan, the Ministry of Culture, Sports and Tourism and the Korean Film Council, closes on the 5th after its 3-day run."
+              },
+              {
+                "t": "img",
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Festival de AI de Busan: todos\npueden ser creadores",
+          "body": "La película inaugural 'Unnamed', hecha con AI, demostró que se puede hacer cine con poco personal y poco capital.",
+          "mini_headline": "Cualquiera puede crear cine con AI",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+              },
+              {
+                "t": "p",
+                "x": "(Busan=Yonhap News) Reportero Lee Young-jae = “Mi hija tiene ahora cinco años. La tomaba en brazos y le cantaba una canción que decía que es alguien especial, y un día ella me la cantó de vuelta. En ese momento sentí una emoción. Así nació esta película.”"
+              },
+              {
+                "t": "p",
+                "x": "El director Kim Se-jun lo dijo en la ceremonia de apertura del 3.er Festival Internacional de Cine con AI de Busan (BIAIF), celebrada el día 3 en el Busan Cinema Center, en el distrito de Haeundae, Busan."
+              },
+              {
+                "t": "p",
+                "x": "En la ceremonia se proyectó 'Unnamed', la película que Kim realizó con tecnología de inteligencia artificial (AI). Es un cortometraje de animación de 19 minutos y 9 segundos."
+              },
+              {
+                "t": "p",
+                "x": "La obra rinde homenaje al poeta Olzhas Suleimenov, que se opuso públicamente a los ensayos nucleares que la antigua Unión Soviética realizó en Semipalatinsk, Kazajistán, durante la Guerra Fría, y se convirtió en catalizador del movimiento antinuclear."
+              },
+              {
+                "t": "p",
+                "x": "Kim combinó la experiencia personal de oír la canción de su pequeña hija con el conocimiento histórico del movimiento antinuclear para crear una obra de emoción serena."
+              },
+              {
+                "t": "p",
+                "x": "Aunque es una película hecha con AI, el nivel técnico de la animación no se percibe tan bajo. Algunas escenas fugaces dan la sensación de haberse visto antes, pero no llegan a molestar."
+              },
+              {
+                "t": "p",
+                "x": "Lo importante es que se creó una animación con este nivel de acabado gracias a la tecnología de AI, sin invertir mucho personal ni capital."
+              },
+              {
+                "t": "p",
+                "x": "Todos tenemos momentos de emoción cinematográfica como el que vivió Kim al oír la canción de su hija, pero la mayoría acaban como recuerdos que se cuentan a quienes nos rodean."
+              },
+              {
+                "t": "p",
+                "x": "En la era de la AI, sin embargo, cualquiera puede convertir la emoción cinematográfica de su vida en una película y compartirla con mucha gente. La obra de Kim puede verse como un ejemplo que mostró esa posibilidad un poco antes."
+              },
+              {
+                "t": "p",
+                "x": "El Festival Internacional de Cine con AI de Busan pone el foco en el potencial de la AI para que cualquiera pueda ser creador. Así lo resume el lema de esta edición: 'La imaginación de todos, un gran salto'."
+              },
+              {
+                "t": "p",
+                "x": "Esta edición recibió 2.365 obras y presenta 22, entre ellas 15 de la convocatoria internacional no competitiva, 1 película inaugural y 6 de la 'Sección Busan', producidas por la Comisión de Cine de Busan y la Escuela de Cine con AI de Busan."
+              },
+              {
+                "t": "p",
+                "x": "Park Jae-beom, profesor de la Academia de Cine de Corea, dijo en su valoración del jurado: “No pusimos la calidad técnica en el centro de la evaluación”, y añadió: “Más bien, seguimos haciéndonos preguntas como '¿Qué quiere decir esta obra?' y '¿Cuál es el lenguaje propio de este autor?'”."
+              },
+              {
+                "t": "p",
+                "x": "“Hemos llegado a una época en la que cualquiera puede crear imágenes de gran calidad”, agregó Park. “Espero que recuerden que, por eso mismo, las imágenes pueden convertirse fácilmente en una herramienta de persuasión”."
+              },
+              {
+                "t": "p",
+                "x": "El 3.er Festival Internacional de Cine con AI de Busan, organizado por el Busan Cinema Center y patrocinado por la ciudad de Busan, el Ministerio de Cultura, Deportes y Turismo y el Consejo de Cine de Corea, concluye el día 5 tras 3 días de actividades."
+              },
+              {
+                "t": "img",
+                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "runway-any-angle-capture",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Runway, 어떤 각도든\nApp Studio로 포착",
+      "body": "Runway가 App Studio로 장면을 모든 앵글에서 담는 법을 시연했다.",
+      "mini_headline": "Runway의 전방위 앵글 캡처",
+      "tool": "Movies",
+      "source": "Runway (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ojEdZQLk61w",
+      "accent": "#eb367f",
+      "motif": "frame",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "video",
+            "yt": "ojEdZQLk61w"
+          },
+          {
+            "t": "p",
+            "x": "Runway App Studio로 한 장면을 어느 각도에서든 담아내는 과정을 보여준다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Runway App Studio captures\na scene from any angle",
+          "body": "Runway's demo shows how it used App Studio to capture a scene from any camera angle.",
+          "mini_headline": "Runway's any-angle capture",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "ojEdZQLk61w"
+              },
+              {
+                "t": "p",
+                "x": "Here’s how we used Runway App Studio to capture a scene from any angle."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Runway, 어떤 각도든\nApp Studio로 포착",
+          "body": "Runway가 App Studio로 장면을 모든 앵글에서 담는 법을 시연했다.",
+          "mini_headline": "Runway의 전방위 앵글 캡처",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "ojEdZQLk61w"
+              },
+              {
+                "t": "p",
+                "x": "Runway App Studio로 한 장면을 어느 각도에서든 담아내는 과정을 보여준다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Runwayが全方位撮影\nApp Studioで実現",
+          "body": "RunwayはApp Studioで場面をあらゆる角度から捉える手法を披露した。",
+          "mini_headline": "Runwayの全方位アングル撮影",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "ojEdZQLk61w"
+              },
+              {
+                "t": "p",
+                "x": "Runway App Studioを使って、ひとつの場面をあらゆる角度から捉えた方法を紹介する。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Runway演示：\nApp Studio任意角度",
+          "body": "Runway演示了如何用App Studio从任意机位拍摄同一场景。",
+          "mini_headline": "Runway全角度捕捉",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "ojEdZQLk61w"
+              },
+              {
+                "t": "p",
+                "x": "以下展示我们如何用Runway App Studio从任意角度捕捉一个场景。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Runway App Studio capta una\nescena desde cualquier ángulo",
+          "body": "La demostración de Runway muestra cómo usó App Studio para captar una escena desde cualquier ángulo de cámara.",
+          "mini_headline": "Runway capta cualquier ángulo",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "video",
+                "yt": "ojEdZQLk61w"
+              },
+              {
+                "t": "p",
+                "x": "Así usamos Runway App Studio para captar una escena desde cualquier ángulo."
               }
             ]
           }
@@ -1511,121 +1939,73 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "FlipMove 3D 에셋\nBlender에서 만든다",
-          "body": "FlipMove는 Blender에서 2D를 3D로 바꿔 시간을 90% 넘게 줄인다.",
-          "mini_headline": "Animaj FlipMove, 3D 에셋 생성 추가",
+          "headline": "Runway, 어떤 각도든\nApp Studio로 포착",
+          "body": "Runway가 App Studio로 장면을 모든 앵글에서 담는 법을 시연했다.",
+          "mini_headline": "Runway의 전방위 앵글 캡처",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+                "t": "video",
+                "yt": "ojEdZQLk61w"
               },
               {
                 "t": "p",
-                "x": "Animaj는 아티스트 주도의 자체 AI 애니메이션 워크플로 FlipMove에 새로운 3D Asset Generation 기능을 더했다. 창작자가 통제권을 온전히 쥔 채 제작 파이프라인을 간소화하도록 설계한 기능이다."
-              },
-              {
-                "t": "p",
-                "x": "Blender 안에서 바로 작동하는 이 시스템의 에이전트는 원본 2D 디자인을 편집 가능한 3D 모델로 바꾼다. 모델은 깔끔한 토폴로지, 정확한 UV 매핑, 고품질 텍스처를 갖추고 시리즈 고유의 아트 디렉션과 시각적으로 맞춰진다. 이 차세대 미디어 기업에 따르면, 기존 2D 콘셉트를 완성된 3D 에셋으로 만드는 데 드는 시간이 90% 넘게 줄어든다."
-              },
-              {
-                "t": "p",
-                "x": "기존 image-to-3D 생성기는 조명이 구워진 조밀하고 구조 없는 메시와 평범한 미감을 내놓는 경우가 많아 애니메이터가 모델을 처음부터 다시 만들어야 했다. FlipMove는 모델링, 리토폴로지, 텍스처링, 검수라는 복잡한 단계를 자동화해 전문 스튜디오 기준을 맞춘다. 제작 주기를 줄여 크리에이티브 팀이 더 빠르게 반복하고 캐릭터 연기와 세계관 구축에 더 힘을 쏟게 한다."
-              },
-              {
-                "t": "p",
-                "x": "이번 업데이트는 지난달 FlipMove의 첫 출시를 잇는다. 당시 Animaj는 승인된 애니마틱부터 최종 애니메이션까지 제작 단계를 잇는 통합 시스템을 선보였다. Sketch-to-Pose, Motion-In-Betweening 같은 기존 도구를 통합한 이 플랫폼은 Animatic-to-Layout 기능과, 감독 노트를 수정된 3D Blender 장면으로 바꾸는 자동 리테이크도 갖췄다. 리테이크는 이십 분 대신 이 분 만에 끝난다."
+                "x": "Runway App Studio로 한 장면을 어떤 각도에서든 담아낸 과정을 소개한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "FlipMoveが3D資産\nBlender内で生成",
-          "body": "AnimajのFlipMoveはBlenderで2Dを3D化し、時間を90%超短縮する。",
-          "mini_headline": "FlipMoveに3Dアセット生成",
+          "headline": "Runwayが全方位撮影\nApp Studioで実現",
+          "body": "RunwayはApp Studioで場面をあらゆる角度から捉える手法を披露した。",
+          "mini_headline": "Runwayの全方位アングル撮影",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+                "t": "video",
+                "yt": "ojEdZQLk61w"
               },
               {
                 "t": "p",
-                "x": "Animajは、アーティスト主導の独自AIアニメーションワークフローFlipMoveに新機能3D Asset Generationを加えた。クリエイターが完全な主導権を保ったまま制作パイプラインを効率化するための機能だ。"
-              },
-              {
-                "t": "p",
-                "x": "Blender内で直接動作するこのシステムのエージェントは、オリジナルの2Dデザインを編集可能な3Dモデルに変換する。モデルはクリーンなトポロジー、正確なUVマッピング、高品質なテクスチャを備え、シリーズ固有のアートディレクションと視覚的に揃う。この次世代メディア企業によると、既存の2Dコンセプトを完成した3Dアセットにする時間を90%以上短縮できる。"
-              },
-              {
-                "t": "p",
-                "x": "従来のimage-to-3D生成ツールは、ライティングが焼き込まれた高密度で構造のないメッシュや没個性な見た目を生みがちで、アニメーターはモデルを一から作り直す必要があった。FlipMoveはモデリング、リトポロジー、テクスチャリング、レビューという複雑な工程を自動化し、プロのスタジオ基準を満たす。制作サイクルが短くなることで、クリエイティブチームはより速く試行を重ね、キャラクターの演技や世界観づくりにより力を注げる。"
-              },
-              {
-                "t": "p",
-                "x": "今回のアップデートは、先月のFlipMove初公開を土台にしている。Animajはその際、承認済みのアニマティックから最終アニメーションまで制作工程をつなぐ統合システムを発表した。Sketch-to-PoseやMotion-In-Betweeningといった既存ツールを統合したこのプラットフォームは、Animatic-to-Layout機能や、監督のメモを修正済みの3D Blenderシーンに変換する自動リテイクも備え、その所要時間は二十分ではなく二分だ。"
+                "x": "Runway App Studioを使って、ひとつの場面をあらゆる角度から捉えた方法を紹介する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "FlipMove生成3D资产\n直接在Blender中",
-          "body": "Animaj的FlipMove在Blender中把2D设计转为3D元素，耗时缩短逾90%。",
-          "mini_headline": "FlipMove新增3D资产生成",
+          "headline": "Runway演示：\nApp Studio任意角度",
+          "body": "Runway演示了如何用App Studio从任意机位拍摄同一场景。",
+          "mini_headline": "Runway全角度捕捉",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+                "t": "video",
+                "yt": "ojEdZQLk61w"
               },
               {
                 "t": "p",
-                "x": "Animaj扩展了其自研、以艺术家为主导的AI动画工作流FlipMove，推出全新3D Asset Generation功能，旨在简化制作流程，同时让创作者保有完全控制权。"
-              },
-              {
-                "t": "p",
-                "x": "该系统的智能体直接在Blender内运行，可将原始2D设计转换为可编辑的3D模型，具备干净的拓扑、精确的UV映射和高品质纹理，并在视觉上契合系列特定的美术方向。据这家新一代媒体公司称，这项技术可将现有2D概念转化为成品3D资产所需的时间缩短90%以上。"
-              },
-              {
-                "t": "p",
-                "x": "传统image-to-3D生成器往往产出密集、无结构、烘焙了光照且风格平庸的网格，迫使动画师从头重建模型；FlipMove则将建模、重拓扑、贴图和审核等复杂环节自动化，以达到专业工作室标准。通过缩短制作周期，该工具让创意团队能更快迭代，把更多精力投入角色表演和世界观构建。"
-              },
-              {
-                "t": "p",
-                "x": "此次更新建立在上月FlipMove首次发布的基础上，当时Animaj推出了这一统一系统，用于串联从已批准动态分镜到最终动画的各个制作阶段。该平台整合了Sketch-to-Pose和Motion-In-Betweening等早期工具，还提供Animatic-to-Layout功能和自动重拍功能，可将导演意见转化为修改后的3D Blender场景，用时两分钟而非二十分钟。"
+                "x": "以下展示我们如何用Runway App Studio从任意角度捕捉一个场景。"
               }
             ]
           }
         },
         "es": {
-          "headline": "FlipMove de Animaj ya crea\nactivos 3D en Blender",
-          "body": "En Blender, FlipMove de Animaj convierte diseños 2D en elementos 3D y reduce el tiempo de creación más de un 90%.",
-          "mini_headline": "FlipMove suma generación de activos 3D",
+          "headline": "Runway App Studio capta una\nescena desde cualquier ángulo",
+          "body": "La demostración de Runway muestra cómo usó App Studio para captar una escena desde cualquier ángulo de cámara.",
+          "mini_headline": "Runway capta cualquier ángulo",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://senalnews.com/adjuntos/imagenes/000/190/0000190907.jpg"
+                "t": "video",
+                "yt": "ojEdZQLk61w"
               },
               {
                 "t": "p",
-                "x": "Animaj ha ampliado FlipMove, su flujo de trabajo propio de animación con AI dirigido por artistas, con una nueva función de 3D Asset Generation diseñada para agilizar los procesos de producción sin que los creadores pierdan el control."
-              },
-              {
-                "t": "p",
-                "x": "Funcionando directamente dentro de Blender, el agente del sistema convierte diseños 2D originales en modelos 3D editables con topología limpia, mapeado UV preciso, texturas de alta calidad y coherencia visual con la dirección artística específica de cada serie. Según la empresa de medios de nueva generación, esta tecnología reduce en más de un 90% el tiempo necesario para transformar un concepto 2D existente en un activo 3D terminado."
-              },
-              {
-                "t": "p",
-                "x": "Mientras que los generadores image-to-3D convencionales suelen producir mallas densas y desestructuradas, con iluminación integrada y una estética genérica —lo que obliga a los animadores a reconstruir los modelos desde cero—, FlipMove automatiza las complejas etapas de modelado, retopología, texturizado y revisión para cumplir los estándares de un estudio profesional. Al acortar estos ciclos de producción, la herramienta permite a los equipos creativos iterar más rápido y dedicar más esfuerzo a la interpretación de los personajes y a la construcción de mundos."
-              },
-              {
-                "t": "p",
-                "x": "La actualización amplía el lanzamiento inicial de FlipMove el mes pasado, cuando Animaj presentó el sistema unificado para conectar las fases de producción desde un animatic aprobado hasta la animación final. Además de integrar herramientas anteriores como Sketch-to-Pose y Motion-In-Betweening, la plataforma ofrece funciones de Animatic-to-Layout y retomas automatizadas que convierten las notas del director en escenas 3D de Blender revisadas en dos minutos en lugar de veinte."
+                "x": "Así usamos Runway App Studio para captar una escena desde cualquier ángulo."
               }
             ]
           }

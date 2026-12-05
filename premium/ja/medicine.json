@@ -6818,6 +6818,137 @@
           "x": "5月にEpicとプラットフォームを統合したCedars-Sinaiでは、導入からわずか六か月で、OpenEvidenceへの問い合わせの60%超がEHRの文脈的エビデンスに基づいて処理されている。"
         }
       ]
+    },
+    "medicine/mit-kaiser-pregnancy-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "MITのAbdul Latif Jameel Clinic for Machine Learning in HealthとKaiser Permanente Northern Californiaのチームは、AIが妊娠中の母体のリスクをより正確に検出できるかを探り、初期結果をNature Communications Healthに発表した。"
+        },
+        {
+          "t": "p",
+          "x": "モデルはKaiser Permanente Northern Californiaの10年間・400,000件超の妊娠データで学習し、妊娠高血圧腎症、妊娠高血圧、妊娠糖尿病、早産、死産、常位胎盤早期剥離、在胎不当過小の七つのリスク区分を対象とした。結果はNIHの「All of Us」プロジェクトのより小規模なデータセットで検証された。"
+        },
+        {
+          "t": "p",
+          "x": "著者らは、継続的な血圧測定によって予測能力が大きく高まり得ること、また妊娠糖尿病、妊娠高血圧腎症、妊娠高血圧の予測は経済的に成り立ちつつ臨床的な効果をもたらし得ることを見いだした。一部のデータは、黒人女性の妊娠高血圧など、集団の一部で合併症を過小に予測していた。"
+        },
+        {
+          "t": "p",
+          "x": "この初期モデルはまだ診療所で使える段階ではない。Marzyeh Ghassemiは、次の段階で病院システム内での臨床試験を実施したいとしている。"
+        }
+      ]
+    },
+    "medicine/llm-trial-recruitment-narratives": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+          "cap": "Fig. 1"
+        },
+        {
+          "t": "p",
+          "x": "臨床試験は新しい治療法を検証する主な手段だが、十分な被験者を集められずに失敗するものが多い。研究者は患者の記録を手作業で確認して被験者を探しており、時間と手間のかかる作業になっている。本研究は、臨床記述を用いて被験者のスクリーニングを支援する大規模言語モデルの開発を目指す。"
+        },
+        {
+          "t": "p",
+          "x": "研究者らは、長文書でLLMsが抱える「Lost in the Middle」問題を緩和する三つの戦略、すなわち元の長文コンテキスト、固有表現認識に基づく抽出型要約、検索拡張生成(RAG)を比較し、2018 n2c2 Track 1 ベンチマークデータセットで評価した。"
+        },
+        {
+          "t": "p",
+          "x": "RAGを用いたMedGemma-27B-it モデルが91.2%と最高のmicro-F1スコアを達成した。ノート全文を使う場合と比べ、判断ごとの遅延を47%、総GPU-hoursを61%削減した。著者らは、RAGを備えた生成型LLMsが臨床試験の被験者募集を支援でき、実運用では効率と計算コストの両方を考慮すべきだと結論づけた。"
+        }
+      ]
+    },
+    "medicine/darpa-triage-challenge-robots": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+          "cap": "Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "DARPA Triage Challengeは、負傷者を見つけ、けがの程度を評価し、人間の医療者が誰を先に救うかを判断する手助けをするドローンと地上ロボットの開発を各チームに求めた。賞金$1.5 million の大賞は、独自ドローンとBoston DynamicsのSpotロボット犬三台を組み合わせたUniversity of MarylandのチームRoboScoutが獲得した。決勝は2026年11月5日から13日まで、テキサス州College Station近郊のDisaster Cityで行われた。"
+        },
+        {
+          "t": "p",
+          "x": "ドローンは負傷者ごとに色分けしたピンで現場を地図化し、Spotロボット犬は建物内や車両の下を捜索する。ロボット犬の一台は二メートル離れた場所から4K カメラで肌の色の変動を捉え、心拍数を読み取る。すべての情報は、実際の外傷統計で学習したチームのトリアージAI「Morty」に送られる。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+          "cap": "競技中、ロボットは人間の医療者と協働した。Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "RoboScoutと医療者は負傷者を全員見つけたが、医療者だけでは約半数しか見つけられなかった。チームは各回の40パーセント近くを手動操作で行った。「自律運用であっても人間の監督は必要だ」とDerek Paleyは語った。"
+        }
+      ]
+    },
+    "medicine/mayo-cholangio-rna-subtyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+          "cap": "Getty"
+        },
+        {
+          "t": "p",
+          "x": "Mayo Clinicの研究者らは、胆管がん(cholangiocarcinoma)の分子亜型を分類する手法を開発した。研究者がより大きな患者集団を調べ、より効果的な治療法を見つけやすくなる可能性がある。研究はMayo Clinic Proceedingsに掲載された。"
+        },
+        {
+          "t": "p",
+          "x": "概念実証研究では、Mayo Clinicと中国のFudan Universityで治療を受けた患者249人の腫瘍データを用い、モデルは20のRNA測定値で、これまで35,000超の分子測定値で特定されていた胆管がんの腫瘍型を近似した。精度は約84%だった。"
+        },
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+          "cap": "Rory Smoot, M.D."
+        },
+        {
+          "t": "p",
+          "x": "「既存の情報を簡素化し、施設間で共有できるようにする手法を開発したかった」と、責任著者のRory Smoot, M.D.は述べる。研究機関全体で広く使えるかを判断するには、さらなる検証が必要だ。"
+        }
+      ]
+    },
+    "medicine/cambridge-kidney-ct-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+          "cap": "研究チームは、このAIツールによって「人々が別の理由ですでにスキャンを受けている機会に、腎臓がんを探すことが可能になり得る」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "新しい人工知能（AI）ツールが、症状の出る前に腎臓がんを検出できると研究者らが明らかにした。UKでは毎年約14,500人がこの病気と診断されるが、現在それを見つけるスクリーニング手段はなく、87%の人には症状がない。"
+        },
+        {
+          "t": "p",
+          "x": "University of Cambridgeの科学者らは、試験で撮影したCTスキャンから腎臓がんを全例特定したAIツールを開発したと述べた。医師は通常、造影剤を注射する造影CTを用いるが、新ツールは通常のCTスキャンから腎臓がんを正しく特定でき、検査をより速く安価にする。"
+        },
+        {
+          "t": "p",
+          "x": "Nature Healthに掲載された研究によると、このツールは1,300件のCTスキャンで学習し、その後、症状のない3,999人のスキャンで検証された。十三人に腎臓がんが見つかり、AIは13例すべてを正しく特定した。"
+        },
+        {
+          "t": "p",
+          "x": "Early Cancer InstituteのDr Zeyu Gaoは「早期の腎臓がんの多くは無症状で、早い段階で見つけにくいが、私たちの手法は手遅れになる前にAIがそれを見つける助けになり得ることを示している」と述べた。"
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+          "cap": "Dr Mireia Crispin-Ortuzarは、将来は他の健康問題のためのスキャンが腎臓スキャンを兼ねる可能性があると述べた。"
+        },
+        {
+          "t": "p",
+          "x": "Prof Grant Stewartは、AIをトリアージに使えば「がんが疑われるスキャンに医師が集中できる」と述べた。一方、Kidney Cancer UKは、より広く導入する前にさらなる検証が必要だとした。"
+        }
+      ]
     }
   }
 }

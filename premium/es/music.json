@@ -13045,6 +13045,127 @@
           "x": "CD Baby distribuye a más de 150 DSPs. Los artistas conservan el 100% de la propiedad de sus derechos y pagan una tarifa por lanzamiento. Parte de Virgin Music Group desde que la compañía de UMG adquirió Downtown a principios de este año, CD Baby cuenta con el apoyo de Fuga en distribución, tendencias y analítica."
         }
       ]
+    },
+    "music/bosher-personality-rights-petition": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+        },
+        {
+          "t": "p",
+          "x": "A principios de esta semana, 5000 intérpretes firmaron una carta abierta que pide nuevas protecciones legales para ayudar a las personas a controlar su voz e imagen en el contexto de la AI. Ahora, la experta en propiedad intelectual (IP) Hayleigh Bosher ha lanzado una petición que insta al gobierno de UK a introducir un derecho de personalidad que proteja la voz y la imagen frente a réplicas digitales generadas por AI (AI-generated)."
+        },
+        {
+          "t": "p",
+          "x": "Bosher dice a CMU que “los deepfakes no autorizados son una amenaza creciente para el sustento de los trabajadores de la industria creativa”, y que un nuevo derecho de personalidad “significaría que todos son dueños de su yo digital”."
+        },
+        {
+          "t": "p",
+          "x": "El gobierno ya se ha comprometido a realizar una consulta sobre réplicas digitales, pero la petición afirma que “creemos que hay que hacer más” e insta al gobierno “a incorporar los derechos de personalidad a la legislación de UK para proteger a las personas frente a deepfakes no consentidos, réplicas digitales y gemelos digitales humanos”."
+        },
+        {
+          "t": "p",
+          "x": "Los intérpretes no son necesariamente titulares de los derechos de autor de las grabaciones en las que aparecen, y los derechos de personalidad no existen actualmente en UK. La carta abierta de Equity, firmada por figuras como Judi Dench, Cate Blanchett y Kate Winslet, pide medidas urgentes."
+        },
+        {
+          "t": "p",
+          "x": "La petición está en el sitio web del Parlamento (Parliament): con 10,000 firmas en los próximos seis meses, el gobierno debe responder; por encima de 100,000, se considerará para debate."
+        }
+      ]
+    },
+    "music/overloud-thu-ios-nam": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+        },
+        {
+          "t": "p",
+          "x": "Overloud ha añadido NAM Player a THU, su simulador de amplificadores de guitarra para iOS."
+        },
+        {
+          "t": "p",
+          "x": "NAM (Neural Amp Modeler) es una tecnología que usa aprendizaje automático para recrear el sonido de amplificadores y pedales reales. NAM Player permite cargar perfiles NAM en la cadena de sonido de THU. Llegó primero a la versión de escritorio con la actualización v2.2 en noviembre."
+        },
+        {
+          "t": "p",
+          "x": "Además de cargar perfiles, NAM Player permite moldear el sonido con tecnologías propias de Overloud, como Amp Tweaks, AIR (Amp In Room) y Fluid Processing."
+        },
+        {
+          "t": "p",
+          "x": "Los propietarios del iOS Premium Bundle pueden actualizar gratis. Tras actualizar la app en la App Store, hay que tocar 'PURCHASE HISTORY' y luego 'RESTORE ALL PURCHASES' dentro de la app."
+        },
+        {
+          "t": "p",
+          "x": "THU Premium Pack incluye NAM Player. También ofrece 90 amplificadores de guitarra y 4 de bajo, 50 cabinas de guitarra y 2 de bajo, y 18 modelos de micrófono. Se pueden usar hasta cuatro micrófonos por cabina. Además incluye más de 1,000 presets."
+        },
+        {
+          "t": "p",
+          "x": "THU Premium Pack está rebajado a $79.99 desde $139.99. Los usuarios de THU Premium para escritorio pueden ampliar su licencia por $39.99."
+        }
+      ]
+    },
+    "music/migumusic-v1-fullsong": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Generar canciones completas a partir de letras y descripciones de estilo requiere tokens de audio que sean predecibles en secuencias largas y que, a la vez, conserven suficiente detalle acústico para una síntesis estéreo de alta fidelidad. Para cumplir ambos requisitos, los autores presentan Dual-Objective Music Tokenizer (DoMT), un códec de doble libro de códigos entrenado conjuntamente para la predicción del siguiente token y la reconstrucción por flow matching. DoMT representa el contenido musical en un flujo semántico y el detalle acústico complementario en un flujo residual alineado; un modelo de lenguaje causal compartido predice ambos flujos en paralelo."
+        },
+        {
+          "t": "p",
+          "x": "Los flujos generados se renderizan con dos transformers de difusión en cascada: el primero realiza una reconstrucción entre dominios hacia un latente de audio estéreo continuo, y el segundo, un refinamiento dentro del dominio para mejorar el timbre, los transitorios y el detalle espacial."
+        },
+        {
+          "t": "p",
+          "x": "Las puntuaciones de SongBench, CMI-RM y AudioBox se combinan en una recompensa compuesta para la optimización directa de preferencias fuera de línea. Para los rearreglos, un entorno de creación musical planifica y renderiza arreglos candidatos, evalúa la fidelidad al prompt y la calidad musical, y aplica una cadena de pensamiento enmascarada en notación ABC para guiar las ediciones. En la clasificación de generación musical de Artificial Analysis, el modelo se sitúa cerca de Mureka V9.5."
+        }
+      ]
+    },
+    "music/umg-nventures-distrokid-filings": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+          "cap": "Photo Credit: Mariia Shalabaieva"
+        },
+        {
+          "t": "p",
+          "x": "Universal Music ha respondido a la moción de Nvidia para anular una citación relacionada con Suno, y en el litigio independiente UMG v. DistroKid ya se ha puesto en marcha oficialmente la producción de documentos: la discográfica confirmó que entregó a la distribuidora una primera serie de solicitudes de documentos en su demanda por, supuestamente, “inundar las plataformas con basura generada por AI (AI-generated)”."
+        },
+        {
+          "t": "p",
+          "x": "NVentures, participante en la Series C de Suno, había criticado como “inapropiada” la solicitud de declaración de Universal Music y Sony Music. Las discográficas insisten en el valor de la información sobre la diligencia debida de NVentures respecto a Suno, su relación previa a la inversión con la cúpula de Suno y los riesgos empresariales y de derechos de autor vinculados al entrenamiento. “NVentures tiene pruebas del estado mental de Suno que quizá no contengan los propios archivos de Suno”, escribieron."
+        },
+        {
+          "t": "p",
+          "x": "Calificaron la producción de 6,324 documentos de NVentures como “muy exagerada”: “4,409 de los 6,324 documentos de la producción son copias de un único correo de un boletín interno de NVIDIA”."
+        },
+        {
+          "t": "p",
+          "x": "Por otra parte, el Magistrate Judge Luke Evans recomendó aprobar la moción de Suno para obligar al Mechanical Licensing Collective a entregar datos de volumen de streams."
+        }
+      ]
+    },
+    "music/youtube-ai-payout-policy": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "YouTube comparte tres novedades sobre cómo protege y recompensa a los artistas mientras la AI transforma la música. “YouTube está dando un paso muy significativo al excluir las pistas totalmente AI-generated de los pagos por suscripción. Su nueva herramienta también ayudará a los artistas que se adhieran a señalar imitaciones engañosas de su voz cantada para que se retiren”, dijo Michael Nash, EVP & Chief Digital Officer de Universal Music Group."
+        },
+        {
+          "t": "p",
+          "x": "Detección de semejanza, ahora para la voz del artista: muchos artistas ya usan la herramienta de detección de semejanza de YouTube para encontrar videos AI-generated que usan su rostro, y YouTube empieza a desplegar una nueva herramienta para artistas y sus representantes que detecta voces cantadas. Rastrea automáticamente YouTube en busca de contenido AI-generated que simule la voz de un artista participante; cuando encuentra una coincidencia, el artista decide si solicita la retirada o lo deja publicado."
+        },
+        {
+          "t": "p",
+          "x": "Pagos por suscripción que favorecen a los artistas humanos: YouTube está desplegando cambios para excluir de los pagos por suscripción las pistas hechas íntegramente con AI, de modo que una mayor parte de lo que pagan los fans llegue a artistas humanos."
+        },
+        {
+          "t": "p",
+          "x": "Un descubrimiento que prioriza a los artistas: las recomendaciones de YouTube y YouTube Music conectan a los fans con música de alta calidad hecha por personas y reducen la difusión de pistas de baja calidad generadas por AI, y YouTube ahora etiqueta las canciones en cuya creación la AI tiene un papel significativo. “Mi voz es mi historia”, dijo Daddy Yankee."
+        }
+      ]
     }
   }
 }

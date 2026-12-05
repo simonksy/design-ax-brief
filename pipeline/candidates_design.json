@@ -1,169 +1,196 @@
 {
- "section": "design",
- "now_iso": "2026-12-04T22:00:50Z",
- "window_hours": 72,
- "items": [
-  {
-   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-   "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-   "source": "The Decoder",
-   "category": "render",
-   "published_iso": "2026-12-04T17:56:52+00:00",
-   "excerpt": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds, with pricing starting at $0.015 per image.",
-   "og_image": null
-  },
-  {
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "source": "The Verge",
-   "category": "vr",
-   "published_iso": "2026-12-04T12:00:00+00:00",
-   "excerpt": "A look at tools like World Labs Atlas, Higgsfield and Seedance plus Gaussian splatting that let creators generate new camera angles and reframe real footage after the fact, blurring the line between captured and synthetic video.",
-   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200"
-  },
-  {
-   "title": "BOT VFX Pairs Generative AI With CG on 'Young Washington'",
-   "url": "https://www.awn.com/news/bot-vfx-pairs-generative-ai-cg-young-washington",
-   "source": "Animation World Network",
-   "category": "render",
-   "published_iso": "2026-12-02T22:56:44+00:00",
-   "excerpt": "VFX supervisor Caine Dickinson's team delivered more than 300 shots in 17 weeks for the George Washington origin story, from AI-built battalions to an icy river sequence generated almost entirely by AI.",
-   "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081957-ywashington1-1280.jpg?itok=vgaYtkps"
-  },
-  {
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "source": "Hugging Face (Ai2)",
-   "category": "render",
-   "published_iso": "2026-12-03T15:55:32+00:00",
-   "excerpt": "Ai2 releases Molmo 3, an open vision-language model that adds 3D understanding and spatial grounding, letting the model point to and reason about objects in 3D scenes.",
-   "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
-  },
-  {
-   "title": "Why Diffusion Models Still Break Math in Infographics: We Tested 8 AI Generators on the Same Brief",
-   "url": "https://dev.to/yinghao_zhu_e7da7e716d789/why-diffusion-models-still-break-math-in-infographics-we-tested-8-ai-generators-on-the-same-460b",
-   "source": "DEV Community",
-   "category": "render",
-   "published_iso": "2026-12-04T16:21:39+00:00",
-   "excerpt": "A hands-on test of eight AI infographic generators on an identical brief finds diffusion-based image models still garble numbers, charts and text, while code-rendered layouts keep the data accurate.",
-   "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm3kst7o8erj2jrzucvf9.png"
-  },
-  {
-   "title": "How we secure Figma’s multiplayer agent platform",
-   "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-   "source": "Figma Blog",
-   "category": "figma",
-   "published_iso": "2026-12-02T22:45:00+00:00",
-   "excerpt": "Figma explains how it sandboxes and limits AI agents that act on behalf of users inside shared, multiplayer design files, isolating untrusted agent code while letting it edit the canvas.",
-   "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format"
-  },
-  {
-   "title": "How to prevent drift in your design system",
-   "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-   "source": "Figma Blog",
-   "category": "tokens",
-   "published_iso": "2026-12-03T15:46:47+00:00",
-   "excerpt": "Generated code can look right while losing the connections that make a design system maintainable; Figma lays out how to make sure coding agents use your actual components, variables and tokens.",
-   "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
-  },
-  {
-   "title": "Google explains how its gradient redesign is focused on ‘energy’",
-   "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/",
-   "source": "9to5Google",
-   "category": "tokens",
-   "published_iso": "2026-12-02T23:15:23+00:00",
-   "excerpt": "Google Design detailed its “most comprehensive design overhaul in a decade,” a unified visual language for the AI era built on hue-shifted gradients, dynamic icons and refined typography led by the new gradient G.",
-   "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&resize=1200,628"
-  },
-  {
-   "title": "The designer you can’t afford to cut",
-   "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
-   "source": "UX Collective",
-   "category": "tokens",
-   "published_iso": "2026-12-02T22:16:37+00:00",
-   "excerpt": "A designer tests an AI design-system auditor in a Stanford course: the revised version got seven of eight accessibility cases right but missed a white-on-white link the first caught, arguing human design judgment still matters.",
-   "og_image": "https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg"
-  },
-  {
-   "title": "We trust AI now. We just want someone to blame when it’s wrong.",
-   "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
-   "source": "UX Collective",
-   "category": "workflow",
-   "published_iso": "2026-12-03T11:49:19+00:00",
-   "excerpt": "A UX researcher revisits a 2025 study on where people let AI decide: usage went up and trust went down, and human-in-the-loop design increasingly exists to give accountability a body to land on.",
-   "og_image": "https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg"
-  },
-  {
-   "title": "프레젠테이션 제작 73분→9분…미리캔버스, ‘AI 커넥터’ 출시",
-   "url": "https://zdnet.co.kr/view/?no=20261203102438",
-   "source": "ZDNet Korea",
-   "category": "workflow",
-   "published_iso": "2026-12-03T10:24:38+09:00",
-   "excerpt": "미리디의 미리캔버스가 MCP 기반 ‘AI 커넥터’를 정식 출시해 챗GPT·클로드 대화창에서 미리캔버스 템플릿으로 디자인을 제작·편집할 수 있게 했다. 회사는 프레젠테이션 제작 시간이 73분에서 9분으로 줄었다고 밝혔다.",
-   "og_image": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png"
-  },
-  {
-   "title": "한컴, AI 팀 서비스 ‘노마디안’ 美 베타 15일 출시",
-   "url": "https://zdnet.co.kr/view/?no=20261204145042",
-   "source": "ZDNet Korea",
-   "category": "workflow",
-   "published_iso": "2026-12-04T14:50:54+09:00",
-   "excerpt": "한컴이 디자인, 마케팅, 시장조사, 고객 응대 업무를 AI 팀에 맡기는 서비스 ‘노마디안’을 15일 미국에서 베타 출시한다. 이용자는 직무별 AI를 골라 팀을 꾸리고 AI 팀장을 통해 업무 배분과 결과 검토를 한다.",
-   "og_image": "https://image.zdnet.co.kr/2026/12/04/5c7c5355b96bde4b09c86fa02e23c4f3.png"
-  },
-  {
-   "title": "Apple’s design brain trust went to Meta—then made the Muse Charm",
-   "url": "https://www.fastcompany.com/91651799/meta-muse-design-apple-brainstrust",
-   "source": "Fast Company",
-   "category": "cad",
-   "published_iso": "2026-12-03T19:00:00+00:00",
-   "excerpt": "Former Apple interface design head Alan Dye and Billy Sorrentino joined Meta Superintelligence Labs to design AI hardware; Fast Company goes inside how the team shaped the Muse Charm AI agent gadget.",
-   "og_image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/i-2-91651799-meta-muse-charm.jpg"
-  },
-  {
-   "title": "PTC adds AI platform, new products at NEXT Barcelona",
-   "url": "https://www.engineering.com/ptc-adds-ai-platform-new-products-at-next-barcelona/",
-   "source": "Engineering.com",
-   "category": "cad",
-   "published_iso": "2026-12-04T14:23:08+00:00",
-   "excerpt": "At PTC NEXT, PTC introduced the Orion AI platform, 10+ AI agents and MCP tools, PTC Jetstream GA and more than 20 new product versions aimed at giving AI tools full product-data context across engineering teams.",
-   "og_image": null
-  },
-  {
-   "title": "This free anti-AI font was designed to fool the bots",
-   "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
-   "source": "Creative Bloq",
-   "category": "figma",
-   "published_iso": "2026-12-03T08:00:00+00:00",
-   "excerpt": "Sans AI looks like Courier to human readers but turns into nonsense when scraped, a free typeface designed to keep text out of AI training data.",
-   "og_image": "https://cdn.mos.cms.futurecdn.net/ikfd2i9MwTjvukaFcGLGh9-1920-80.jpg"
-  },
-  {
-   "title": "Creative jobs are changing faster than students can prepare for them, a new report finds",
-   "url": "https://www.creativebloq.com/news/creative-jobs-are-changing-faster-than-students-can-prepare-for-them-a-new-report-finds",
-   "source": "Creative Bloq",
-   "category": "workflow",
-   "published_iso": "2026-12-03T07:00:00+00:00",
-   "excerpt": "A D&AD report says AI is changing creative jobs faster than education can keep up and that young creatives need new ways to prepare for work.",
-   "og_image": "https://cdn.mos.cms.futurecdn.net/8w9Pje4rApQi69JC6Jj3YF-1920-80.jpg"
-  },
-  {
-   "title": "Is Spotify’s Wrapped BTS a sign that brands are terrified of AI slop allegations?",
-   "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
-   "source": "Creative Bloq",
-   "category": "render",
-   "published_iso": "2026-12-02T11:00:00+00:00",
-   "excerpt": "Spotify released behind-the-scenes footage of how Wrapped 2026 was designed, which Creative Bloq reads as a brand pre-empting accusations that its visuals are AI slop.",
-   "og_image": "https://cdn.mos.cms.futurecdn.net/QBJJgxayiGjMzPtSWSEvNB-1920-80.jpg"
-  },
-  {
-   "title": "See what 14 builders are making with Gemini 4 models",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-   "source": "Google Blog",
-   "category": "render",
-   "published_iso": "2026-12-02T17:00:00+00:00",
-   "excerpt": "Google showcases 14 projects built with Gemini 4 Carbon, Hydrogen and Neon, including a glowing interactive 3D Earth and a Parisian optics lab, generated as interactive visual experiences.",
-   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.width-1300.png"
-  }
- ]
+  "section": "design",
+  "now_iso": "2026-12-05T22:00:39Z",
+  "window_hours": 72,
+  "items": [
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what's real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge",
+      "category": "vr",
+      "published_iso": "2026-12-04T12:00:00+00:00",
+      "excerpt": "World Labs Atlas, Higgsfield angles, Seedance and Gaussian-splat tools now let creators re-shoot existing footage from new camera angles, turning a single video into a navigable semi-artificial scene.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge (Decoder)",
+      "category": "vr",
+      "published_iso": "2026-12-05T15:00:00+00:00",
+      "excerpt": "Odyssey's cofounder explains how its generative world models are built and why interactive simulated worlds, not hand-built pipelines, will train robots and power new media.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
+    },
+    {
+      "title": "ByteDance extends Seedance video generation to VR with a new headset (바이트댄스, 영상 생성 AI를 VR로 확대...새 헤드셋 출시)",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218080",
+      "source": "AI타임스",
+      "category": "vr",
+      "published_iso": "2026-12-03T17:23:11+09:00",
+      "excerpt": "ByteDance paired its Seedance video model with a new VR headset to generate 180-degree stereoscopic immersive video, pushing generative video into spatial/XR content.",
+      "og_image": "https://cdn.aitimes.com/news/photo/202612/218080_222513_5916.png"
+    },
+    {
+      "title": "SpAItial Echo-3 Mesh phone-to-3D, Ant Ming-Image design-layer split and 2 more new models ([AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종)",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218139",
+      "source": "AI타임스",
+      "category": "render",
+      "published_iso": "2026-12-05T16:36:15+09:00",
+      "excerpt": "SpAItial's Echo-3 Mesh turns iPhone captures into metric-scale editable meshes (GLB/FBX/USDZ/OBJ); Ant Group's Ming-Image-0.2-Design-Layer splits a finished image into editable transparent layers; plus a pro 3D generator and an agentic game-maker.",
+      "og_image": "https://cdn.aitimes.com/news/photo/202612/218139_222599_2559.png"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Ai2 / Hugging Face",
+      "category": "render",
+      "published_iso": "2026-12-03T15:55:32Z",
+      "excerpt": "Ai2 released Molmo 3, an open VLM with training data and code that can ground and reason about 3D scenes from images (uncarded fallback per planner).",
+      "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
+    },
+    {
+      "title": "Meta's AI video ad tool Dream Render enters the Korean market (메타 AI 영상 제작 솔루션 '드림 렌더' 국내 진출)",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218072",
+      "source": "AI타임스",
+      "category": "render",
+      "published_iso": "2026-12-03T16:50:45+09:00",
+      "excerpt": "Meta's AI video-production solution Dream Render, launched globally in November, starts a Korean rollout through ad agency Wisebirds; marketing-adjacent, check marketing-section dup.",
+      "og_image": "https://cdn.aitimes.com/news/photo/202612/218072_222499_2150.jpg"
+    },
+    {
+      "title": "Free, fully local AI motion capture 'RGB MoCap' turns video into 3D animation with Blender/UE links (完全ローカルで動く無料AIモーションキャプチャ「RGB MoCap」)",
+      "url": "https://cginterest.com/2026/12/05/rgb-mocap/",
+      "source": "CGinterest",
+      "category": "render",
+      "published_iso": "2026-12-05T20:04:00+09:00",
+      "excerpt": "toyxyz's free Windows app uses AI to convert ordinary camera footage of people into 3D animation, exporting to Blender and Unreal Engine (off-list outlet; render had no fresher on-list model).",
+      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d.webp"
+    },
+    {
+      "title": "Google Phone could soon let you create personalized Calling Cards with Nano Banana",
+      "url": "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/",
+      "source": "Android Authority",
+      "category": "render",
+      "published_iso": "2026-12-04T09:09:29+00:00",
+      "excerpt": "An APK teardown shows Google Phone adding Nano Banana image generation to remix personal Calling Cards (unreleased feature; weak).",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-calling-cards-hero-6-scaled.jpg"
+    },
+    {
+      "title": "How to Make Lettering With AI: Why Only 2 of 5 Tools Gave an SVG",
+      "url": "https://dev.to/usman_basheers/how-to-make-lettering-with-ai-why-only-2-of-5-tools-gave-an-svg-2m5c",
+      "source": "DEV Community",
+      "category": "render",
+      "published_iso": "2026-12-03T17:46:51Z",
+      "excerpt": "One lettering prompt tested across five AI tools: only Ideogram and SVG Lab returned an editable SVG, and Adobe Express returned nothing.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsvglab.app%2Fblog%2Fassets%2Fog-how-to-make-lettering-with-ai.png"
+    },
+    {
+      "title": "Every Codex Update From November 2026, Explained",
+      "url": "https://www.builder.io/blog/codex-updates",
+      "source": "Builder.io",
+      "category": "figma",
+      "published_iso": "2026-12-03T19:00:00.000Z",
+      "excerpt": "Builder.io breaks down Codex's November changes: codex exec CI trust change, GPT-6.2 Sol and Astra, Ultrafast on Pro, the terminal workspace and more.",
+      "og_image": "https://cdn.builder.io/api/v1/image/assets/YJIGb4i01jvw0SRdL5Bt/921343b9f820414aa6e071f09773c3a3?width=1200"
+    },
+    {
+      "title": "Unity showcases AI vibecoding tools to build your next game, people warn of a flood of slop",
+      "url": "https://www.digitaltrends.com/computing/unity-showcases-ai-vibecoding-tools-to-build-your-next-game-people-warn-of-a-flood-of-slop/",
+      "source": "Digital Trends",
+      "category": "figma",
+      "published_iso": "2026-12-04T13:46:59-08:00",
+      "excerpt": "Unity is pitching AI vibecoding that lets users describe games in plain speech and pull assets automatically, potentially without opening the editor (check games-section dup).",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/02/Unity-logo-on-colorful-geometric-background.jpg?resize=1200%2C630&ssl=1"
+    },
+    {
+      "title": "What it takes to make a platform agent-ready, according to Webflow's CTO",
+      "url": "https://thenewstack.io/webflow-agent-code-review/",
+      "source": "The New Stack",
+      "category": "figma",
+      "published_iso": "2026-12-03T16:00:00+00:00",
+      "excerpt": "Webflow's CTO says agents already write code fast; shipping safely takes risk scores, review agents and a smaller blast radius (off-list; engineering-side of a design platform).",
+      "og_image": "https://cdn.thenewstack.io/media/2026/12/a9c7ea28-milad-fakurian-rpdxh2xl2-e-unsplash-scaled.jpg"
+    },
+    {
+      "title": "The designer you can't afford to cut",
+      "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
+      "source": "UX Collective",
+      "category": "tokens",
+      "published_iso": "2026-12-02T22:16:37Z",
+      "excerpt": "Author tested an AI design-system auditor (white-on-white approved colours, a correctly-working toggle) and argues its failures show which design judgement can't be cut. Date from RSS (site Cloudflare-blocked); barely inside window.",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg"
+    },
+    {
+      "title": "We trust AI now. We just want someone to blame when it's wrong.",
+      "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
+      "source": "UX Collective",
+      "category": "workflow",
+      "published_iso": "2026-12-03T11:49:19Z",
+      "excerpt": "UX research essay: usage of AI rose while trust fell; human-in-the-loop design increasingly exists to assign accountability. Date from RSS (site Cloudflare-blocked).",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg"
+    },
+    {
+      "title": "Handwritten fonts are making a comeback, and it's all thanks to AI",
+      "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+      "source": "Creative Bloq",
+      "category": "workflow",
+      "published_iso": "2026-12-05T12:00:00Z",
+      "excerpt": "Monotype's Jordan Bell on how AI-generated sameness is driving demand for handwritten, imperfect typefaces.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+    },
+    {
+      "title": "Creative jobs are changing faster than students can prepare for them, a new report finds",
+      "url": "https://www.creativebloq.com/news/creative-jobs-are-changing-faster-than-students-can-prepare-for-them-a-new-report-finds",
+      "source": "Creative Bloq",
+      "category": "workflow",
+      "published_iso": "2026-12-03T07:00:00Z",
+      "excerpt": "D&AD's report says young creatives need new ways to prepare for work as AI reshapes creative roles faster than education can adapt.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/8w9Pje4rApQi69JC6Jj3YF-1920-80.jpg"
+    },
+    {
+      "title": "This free anti-AI font was designed to fool the bots",
+      "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+      "source": "Creative Bloq",
+      "category": "workflow",
+      "published_iso": "2026-12-03T08:00:00Z",
+      "excerpt": "RMIT's 'Sans AI' looks like Courier to humans but becomes nonsense when scraped by AI crawlers.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/ikfd2i9MwTjvukaFcGLGh9-1920-80.jpg"
+    },
+    {
+      "title": "Scholar Gives Okta's Invisible AI Agents a Face, and a Spotlight",
+      "url": "https://motionographer.com/news/scholar-okta-shadow-ai-agents-mike-tavarez/",
+      "source": "Motionographer",
+      "category": "workflow",
+      "published_iso": "2026-12-04T16:08:55+00:00",
+      "excerpt": "Director Mike Tavarez visualises 'shadow' AI agents as CG figures on practical sets for Okta, a craft study in how brands depict AI agents.",
+      "og_image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/scholar-okta-shadow-ai-agent-spotlight-scaled.jpg?fit=1200%2C675&quality=89&ssl=1"
+    },
+    {
+      "title": "PTC adds AI platform, new products at NEXT Barcelona",
+      "url": "https://www.engineering.com/ptc-adds-ai-platform-new-products-at-next-barcelona/",
+      "source": "Engineering.com",
+      "category": "cad",
+      "published_iso": "2026-12-04T14:23:08+00:00",
+      "excerpt": "PTC launched the Orion AI platform plus 10+ AI agents/MCP tools across Creo 2027, Onshape Agents, Windchill and Arena. NOTE: Creo 2027/Onshape Agents already carded 12-02; only Orion is new.",
+      "og_image": null
+    },
+    {
+      "title": "AI drawing-check app built on veteran know-how deployed at Kanagawa Kiki (熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入)",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+      "source": "MONOist (ITmedia)",
+      "category": "cad",
+      "published_iso": "2026-12-04T11:00:00Z",
+      "excerpt": "Accela Technology's multimodal gen-AI app checks engineering drawings against approved past drawings, specs and expert judgement rules to speed design review (off-list; cad had no fresh on-list item).",
+      "og_image": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+    },
+    {
+      "title": "How Smart People Are Using ChatGPT Dots (5 Real Examples)",
+      "url": "https://www.youtube.com/watch?v=jAz1aVwKWzM",
+      "source": "The AI Advantage",
+      "category": "social",
+      "published_iso": "2026-12-04T08:49:55-08:00",
+      "excerpt": "Walkthrough of five real workflows with OpenAI's always-on ChatGPT Dots agent, newly opened to Plus users (weak design hook).",
+      "og_image": "https://i.ytimg.com/vi/jAz1aVwKWzM/maxresdefault.jpg"
+    }
+  ]
 }

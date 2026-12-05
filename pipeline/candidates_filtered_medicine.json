@@ -1,89 +1,94 @@
 {
   "section": "medicine",
-  "now_iso": "2026-12-04T22:00:50Z",
+  "now_iso": "2026-12-05T22:00:39Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Kidney cancer AI detection tool tested by Cambridge experts",
-      "url": "https://www.bbc.com/news/articles/c6z0kp2k2nmro",
-      "source": "BBC",
+      "title": "AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC",
+      "url": "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602",
+      "source": "OncLive",
       "category": "medicine",
-      "published_iso": "2026-12-04T11:08:01Z",
-      "excerpt": "A University of Cambridge AI tool found every confirmed kidney cancer on non-contrast CT scans taken during a real-world UK screening trial, raising the prospect of kidney cancer checks alongside existing lung screening.",
-      "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg",
+      "published_iso": "2026-12-05T00:33:34Z",
+      "excerpt": "A locked AI score from routine pathology slides identified bladder-cancer patients more likely to have high-grade recurrence after BCG, in a validation within the randomized SWOG S1602 trial presented at SUO 2026.",
+      "og_image": "https://cdn.sanity.io/images/0vv8moc6/onclive/2ed82f7d4e68ca483ec3e7e73844af9ea0239993-1280x720.png?w=1200&fit=max&q=75&fm=png",
       "history_match": {
-        "score": 0.179,
-        "date": "2026-12-02",
-        "url": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
-        "title": "Artificial Intelligence Used to Find Potential Lung Cancers in Patients Not Being Screened",
-        "band": "related"
-      },
-      "cluster": "c0"
-    },
-    {
-      "title": "Deep learning for kidney cancer screening using non-contrast computed tomography",
-      "url": "https://www.nature.com/articles/s44360-026-00223-w",
-      "source": "Nature Portfolio",
-      "category": "medicine",
-      "published_iso": "2026-12-04T00:00:00Z",
-      "excerpt": "An AI framework trained on 1,300 CT scans and validated in 3,999 screening-trial participants identified 100% of kidney cancers with 93.4% specificity on non-contrast CT.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44360-026-00223-w/MediaObjects/44360_2026_223_Fig1_HTML.png",
-      "history_match": {
-        "score": 0.275,
-        "date": "2026-11-06",
-        "url": "https://www.nature.com/articles/s41746-026-03447-y",
-        "title": "Collaborative generalist-specialist AI for safe worklist deprioritization of non-contrast brain computed tomography",
-        "band": "related"
-      },
-      "cluster": "c0"
-    },
-    {
-      "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
-      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
-      "source": "PR Newswire",
-      "category": "medicine",
-      "published_iso": "2026-12-03T15:30:00Z",
-      "excerpt": "The FDA has contracted patient-safety nonprofit ECRI to build a system tracking how AI-enabled medical devices perform once deployed in hospitals, covering the 1,600-plus AI devices the agency has authorized.",
-      "og_image": "https://mmx.prnewswire.com/media/MS539427/ECRI-Logo-2025.jpg?id=OA3113257&p=facebook",
-      "history_match": {
-        "score": 0.175,
-        "date": "2026-11-20",
-        "url": "https://www.nature.com/articles/s41746-026-03475-8",
-        "title": "The proposed reform of the Medical Device Regulation and its implications for AI-enabled medical devices in the EU",
+        "score": 0.198,
+        "date": "2026-12-01",
+        "url": "https://www.nature.com/articles/s41467-026-79239-5",
+        "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer",
         "band": "related"
       }
     },
     {
-      "title": "Insilico Medicine completes first-in-human dosing for AI-discovered non-opioid pain candidate ISM9528",
-      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217",
-      "source": "PR Newswire (via The Manila Times)",
+      "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+      "url": "https://www.nature.com/articles/s41467-026-79748-3",
+      "source": "Nature Communications",
       "category": "medicine",
-      "published_iso": "2026-12-02T22:39:13+08:00",
-      "excerpt": "Four months after nominating ISM9528, a generative-AI-discovered first-in-class non-opioid pain candidate, Insilico completed first-in-human dosing in an exploratory Abu Dhabi trial (NCT07932041) with CEO Alex Zhavoronkov as a volunteer.",
-      "og_image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1"
+      "published_iso": "2026-12-05T00:00:00Z",
+      "excerpt": "A pathology foundation-model system (BCaCAD) was validated across international centres for multi-task breast cancer histopathological diagnosis; the authors report improved diagnostic performance and fewer misdiagnoses when pathologists used it.",
+      "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-79748-3/MediaObjects/41467_2026_79748_Fig1_HTML.png",
+      "history_match": {
+        "score": 0.166,
+        "date": "2026-11-08",
+        "url": "https://breast-cancer-research.biomedcentral.com/articles/10.1186/s13058-026-02413-6",
+        "title": "Commercial multimodal large language models show systematic model-specific errors in breast cancer pathology reporting: a paired concordance study",
+        "band": "related"
+      }
     },
     {
-      "title": "Photocure presents AI-assisted detection during blue light cystoscopy for bladder cancer at SUO 2026",
-      "url": "https://www.prnewswire.com/news-releases/complementary-technologies-to-advance-precision-bladder-cancer-care-with-blc-new-abstracts-presented-at-suo-2026-302957811.html",
-      "source": "PR Newswire",
+      "title": "Improving clinical trial recruitment using clinical narratives and large language models",
+      "url": "https://www.nature.com/articles/s43856-026-01997-6",
+      "source": "Communications Medicine",
       "category": "medicine",
-      "published_iso": "2026-12-04T07:24:00Z",
-      "excerpt": "A Moffitt-led SUO 2026 abstract tested AI for real-time tumor detection during blue light cystoscopy in non-muscle-invasive bladder cancer, using 266 pathology-matched lesions and 82,000 image frames.",
-      "og_image": null
+      "published_iso": "2026-12-05T00:00:00Z",
+      "excerpt": "Researchers built large language models that read clinical narratives in patient records to screen subjects for clinical trials, targeting the slow manual chart review that causes many trials to fail recruitment.",
+      "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+      "history_match": {
+        "score": 0.151,
+        "date": "2026-11-11",
+        "url": "https://radiologybusiness.com/topics/artificial-intelligence/large-language-models-show-potential-mri-protocoling",
+        "title": "Large language models show potential in MRI protocoling",
+        "band": "related"
+      }
     },
     {
-      "title": "Humana, Ochsner partner on AI prior authorization pilot",
-      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
-      "source": "Healthcare Dive",
+      "title": "In-theatre deployment of a multi-task computer vision artificial intelligence system: a design and integration pilot study",
+      "url": "https://www.nature.com/articles/s44484-026-00037-z",
+      "source": "npj Digital Surgery",
       "category": "medicine",
-      "published_iso": "2026-12-04T08:35:57-05:00",
-      "excerpt": "Humana and Ochsner Health are piloting AI that largely automates prior-authorization requests inside the Epic workflow; Humana says other health systems are interested in the technology.",
+      "published_iso": "2026-12-05T00:00:00Z",
+      "excerpt": "A prospective pilot integrated a real-time multi-task surgical computer-vision AI platform into operating-theatre infrastructure during 20 consecutive procedures, characterising technical deployability before clinician-facing evaluation.",
+      "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs44484-026-00037-z/MediaObjects/44484_2026_37_Fig1_HTML.png",
+      "history_match": {
+        "score": 0.24,
+        "date": "2026-11-27",
+        "url": "https://jamanetwork.com/journals/jamasurgery/fullarticle/10.1001/jamasurg.2026.5500",
+        "title": "Validation of Computer Vision in the Operating Room for Ambient Documentation",
+        "band": "related"
+      }
+    },
+    {
+      "title": "New machine learning method could make cholangiocarcinoma molecular subtyping faster, more accessible",
+      "url": "https://newsnetwork.mayoclinic.org/discussion/new-machine-learning-method-could-make-cholangiocarcinoma-molecular-subtyping-faster-more-accessible/",
+      "source": "Mayo Clinic News Network",
+      "category": "medicine",
+      "published_iso": "2026-12-04T13:45:22Z",
+      "excerpt": "Mayo Clinic researchers report in Mayo Clinic Proceedings a machine learning model that uses 20 RNA measurements to approximate bile duct cancer molecular subtypes (about 84% accuracy) across 249 patients from Mayo and Fudan.",
+      "og_image": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg"
+    },
+    {
+      "title": "RSNA: CT-based AI models could help predict PSC",
+      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16580151/rsna-ctbased-ai-models-could-help-predict-psc",
+      "source": "AuntMinnie",
+      "category": "medicine",
+      "published_iso": "2026-12-04T21:50:31Z",
+      "excerpt": "Mayo Clinic researchers presented deep learning models that predict primary sclerosing cholangitis complications from routine CT scans with up to 99% accuracy, aiming at individualized monitoring for this rare liver disease.",
       "og_image": null,
       "history_match": {
-        "score": 0.235,
-        "date": "2026-11-13",
-        "url": "https://www.statnews.com/2026/11/12/new-documents-raise-more-questions-about-medicares-ai-prior-authorization-experiment/",
-        "title": "New documents raise more questions about Medicare's AI prior-authorization experiment",
+        "score": 0.155,
+        "date": "2026-11-18",
+        "url": "https://www.auntminnie.com/resources/conference/rsna/2026/ct-preview/article/16541666/deeplearning-adds-pcctlike-chest-imaging-quality-to-existing-scanners",
+        "title": "Deep-learning adds PCCT-like chest imaging quality to existing scanners",
         "band": "related"
       }
     },
@@ -92,77 +97,18 @@
       "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "source": "MIT Technology Review",
       "category": "medicine",
-      "published_iso": "2026-12-04T05:00:00-05:00",
-      "excerpt": "Pfizer says AI is already affecting every part of its drug development process, from target selection to trial design; the feature tracks how far AI-discovered drugs have actually reached in the clinic.",
+      "published_iso": "2026-12-04T10:00:00Z",
+      "excerpt": "Pfizer says AI is already affecting every part of the drug development process; MIT Technology Review looks at how AI is spreading through the drug industry from the inside.",
       "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600"
-    },
-    {
-      "title": "Could AI be used to predict pregnancy complications?",
-      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-      "source": "MIT News",
-      "category": "medicine",
-      "published_iso": "2026-12-03T22:00:00Z",
-      "excerpt": "MIT Jameel Clinic and Kaiser Permanente researchers tested how AI models trained on health-record data might predict pregnancy complications such as preeclampsia and gestational diabetes.",
-      "og_image": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg",
-      "history_match": {
-        "score": 0.169,
-        "date": "2026-12-03",
-        "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
-        "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
-      "url": "https://www.nature.com/articles/s41551-026-01830-4",
-      "source": "Nature Biomedical Engineering",
-      "category": "medicine",
-      "published_iso": "2026-12-01T00:00:00Z",
-      "excerpt": "A transformer model reads a single night of sleep data to detect antidepressant exposure, enabling remote daily monitoring of real-world adherence.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01830-4/MediaObjects/41551_2026_1830_Fig1_HTML.png",
-      "history_match": {
-        "score": 0.171,
-        "date": "2026-11-29",
-        "url": "https://www.nature.com/articles/s41440-026-02876-2",
-        "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Tampa General Hospital selects K Health to launch AI-enabled virtual primary care across Florida",
-      "url": "https://hitconsultant.net/2026/12/03/tampa-general-hospital-k-health-ai-enabled-virtual-primary-care-florida/",
-      "source": "HIT Consultant",
-      "category": "medicine",
-      "published_iso": "2026-12-03T16:11:00+00:00",
-      "excerpt": "Tampa General Hospital and K Health will launch AI-enabled virtual primary care statewide in Florida in early 2027, pairing K Health's AI intake with TGMG physicians to address the doctor shortage.",
-      "og_image": "https://hitconsultant.net/wp-content/uploads/2024/06/TGH_Tampa_General_Hospital_Logo.jpg"
-    },
-    {
-      "title": "Leica Biosystems and Ibex sign agreement to bring Ibex AI applications to the Aperio AI Store",
-      "url": "https://www.news-medical.net/news/20261203/Leica-Biosystems-and-Ibex-Medical-Analytics-sign-agreement-to-bring-Ibex-AI-applications-to-the-Aperio-AI-Store-for-cancer-diagnostics.aspx",
-      "source": "News-Medical",
-      "category": "medicine",
-      "published_iso": "2026-12-03T09:57:00-05:00",
-      "excerpt": "Leica Biosystems will offer Ibex's clinical-grade cancer pathology AI apps through its Aperio AI Store, putting multiple cancer algorithms in one digital pathology viewer.",
-      "og_image": "https://www.news-medical.net/images/news/ImageForNews_853415_17963098831964479.png"
-    },
-    {
-      "title": "New study finds radiologists using AI are more accurate than those not using AI tools",
-      "url": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/",
-      "source": "MedCity News",
-      "category": "medicine",
-      "published_iso": "2026-12-02T00:04:28+00:00",
-      "excerpt": "A new study reports radiologists working with AI tools achieved higher diagnostic accuracy than those reading without AI.",
-      "og_image": null
     },
     {
       "title": "Hospital use of generative AI explodes, data show",
       "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
       "source": "STAT",
-      "published_iso": "2026-12-03T16:25:47+00:00",
-      "excerpt": "STAT Health Tech: new data show rapid growth in hospital use of generative AI, plus the FDA's regulation of AI in radiology and a ChatGPT health privacy update.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
       "category": "medicine",
+      "published_iso": "2026-12-03T16:25:47Z",
+      "excerpt": "New data show rapid growth in hospital use of generative AI; the STAT Health Tech edition also covers FDA regulation of AI in radiology and a ChatGPT health privacy update.",
+      "og_image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
       "history_match": {
         "score": 0.197,
         "date": "2026-12-02",
@@ -172,24 +118,15 @@
       }
     },
     {
-      "title": "Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
-      "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/",
-      "source": "STAT",
-      "published_iso": "2026-12-02T15:00:10+00:00",
-      "excerpt": "STAT's AI Prognosis on AI-driven coding inflation from ambient documentation tools and whether payers penalizing physicians will fix it.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2026/11/AIPrognosis_Wordpress_Snezana-Mahon-1024x576.jpg",
-      "category": "medicine"
-    },
-    {
       "title": "FDA must keep pace with 'revolutionary' robotic tech, CDRH director says",
       "url": "https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/",
       "source": "MedTech Dive",
-      "published_iso": "2026-12-03T20:27:00Z",
-      "excerpt": "At an FDA workshop on autonomous and remotely operated surgical robots, CDRH director Michelle Tarver said the agency must keep pace with the technology, which could bring surgical expertise to rural and underserved communities.",
-      "og_image": "https://imgproxy.divecdn.com/hvTfyP6mnIWqLyl6d-mb3H0qJ25VNL70A2lPi4hrPzo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UYXJ2ZXJfbmV4dXMyNl8xLTEwMjR4NjQ3XzAwMi5qcGc=.webp",
       "category": "medicine",
+      "published_iso": "2026-12-03T15:27:41-05:00",
+      "excerpt": "At an FDA workshop on autonomous and remotely operated surgical robots, CDRH director Michelle Tarver said the agency must keep pace as such systems could bring surgical expertise to rural and underserved communities.",
+      "og_image": "https://imgproxy.divecdn.com/hvTfyP6mnIWqLyl6d-mb3H0qJ25VNL70A2lPi4hrPzo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UYXJ2ZXJfbmV4dXMyNl8xLTEwMjR4NjQ3XzAwMi5qcGc=.webp",
       "history_match": {
-        "score": 0.227,
+        "score": 0.226,
         "date": "2026-11-11",
         "url": "https://www.medtechdive.com/news/fda-seeks-input-on-telesurgery-autonomous-robotics/874124/",
         "title": "FDA seeks input on telesurgery, autonomous robotics",
@@ -197,83 +134,43 @@
       }
     },
     {
-      "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study",
-      "url": "https://www.nature.com/articles/s41598-026-80800-x",
-      "source": "Scientific Reports",
-      "published_iso": "2026-12-02T00:00:00Z",
-      "excerpt": "In a randomized pilot across five German primary care practices (93 patients over 60, many with mild cognitive impairment), telephone counselling by an AI vaccination assistant improved complacency scores; flu vaccination rose 14.6 points vs 11.6 with nurse counselling. A confirmatory trial is under way.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "source": "MIT News",
       "category": "medicine",
+      "published_iso": "2026-12-03T22:00:00Z",
+      "excerpt": "In a new study, MIT Jameel Clinic and Kaiser Permanente researchers explored how AI models might assist with predicting pregnancy complications.",
+      "og_image": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg",
       "history_match": {
-        "score": 0.168,
-        "date": "2026-11-29",
-        "url": "https://www.nature.com/articles/s41440-026-02876-2",
-        "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence",
+        "score": 0.184,
+        "date": "2026-12-03",
+        "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+        "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
         "band": "related"
       }
     },
     {
-      "title": "Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Couldn't?",
-      "url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
-      "source": "MedCity News",
-      "published_iso": "2026-12-03T00:31:05+00:00",
-      "excerpt": "Ambience CEO Nikhil Buduma explains the company's shift from ambient scribing to care orchestration and its deep Epic integration.",
-      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2017/06/GettyImages-501239309.jpg",
-      "category": "medicine"
-    },
-    {
-      "title": "Is AI care the new telehealth?",
-      "url": "https://endpoints.news/is-ai-care-the-new-telehealth/",
-      "source": "Endpoints News",
-      "published_iso": "2026-12-01T17:17:55+00:00",
-      "excerpt": "AI doctors vs telehealth debated at HLTH; Doctronic pilots AI prescriptions in Utah; DEA finalizes telehealth controlled-substances rule; ElevenLabs enters healthcare AI.",
-      "og_image": "https://endpoints.news/wp-content/uploads/2024/12/Healthtech_social.jpg",
-      "category": "medicine"
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "source": "Ars Technica",
+      "category": "medicine",
+      "published_iso": "2026-12-04T17:37:42Z",
+      "excerpt": "DARPA's disaster Triage Challenge was won by a university team that mixed people with robot dogs and drones to decide which casualties need treatment fast.",
+      "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
     }
   ],
   "dedup": {
-    "dropped": 5,
-    "kept": 18,
+    "dropped": 4,
+    "kept": 11,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 9,
-    "same_story_pairs": [
-      [
-        "https://www.bbc.com/news/articles/c6z0kp2k2nmro",
-        "https://www.nature.com/articles/s44360-026-00223-w",
-        0.364
-      ]
-    ]
+    "review": 8,
+    "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-05",
-      "title": "Physical limits to AI substitution across physician specialties",
-      "url": "https://ai.nejm.org/doi/full/10.1056/AIp2600957"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Google shares its framework for evaluating health AI at scale",
-      "url": "https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale/"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Generative AI chatbot and maternal health outcomes: randomized clinical trial",
-      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.41062"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "External validation of a machine learning model for delirium risk in live clinical practice",
-      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.42142"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Mayo Clinic Platform launches AI clinical decision support solution integrated into EHRs",
-      "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-platforms-new-clinical-decision-support-solution-provides-trusted-medical-information-to-enhance-individualized-patient-care/"
-    },
     {
       "date": "2026-11-06",
       "title": "Updated AI and/or Machine Learning–Based Medical Devices Cleared Through the FDA 510(k) Pathway",
@@ -998,6 +895,31 @@
       "date": "2026-12-04",
       "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care (ORacle)",
       "url": "https://www.nature.com/articles/s41551-026-01847-9"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Kidney cancer AI detection tool tested by Cambridge experts",
+      "url": "https://www.bbc.com/news/articles/c6z0kp2k2nmro"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Humana, Ochsner partner on AI prior authorization pilot",
+      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Insilico Medicine completes first-in-human dosing for AI-discovered non-opioid pain candidate ISM9528",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study",
+      "url": "https://www.nature.com/articles/s41598-026-80800-x"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
+      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html"
     }
   ]
 }

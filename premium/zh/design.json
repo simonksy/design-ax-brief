@@ -14733,6 +14733,161 @@
           "x": "→ 在 ChatGPT 中与团队在画布上实时协作\n→ 选中任意元素，结合上下文进行构建\n→ 直接在 Figma 中自行编辑"
         }
       ]
+    },
+    "design/ai2-molmo3-3d-grounding": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+        },
+        {
+          "t": "p",
+          "x": "我们推出Molmo 3，这是一个权重、数据和代码均开放的视觉-语言模型系列，集场景几何理解、3D定位以及空间与具身推理于一体，同时保留了Molmo 2的通用图像和视频理解能力。"
+        },
+        {
+          "t": "p",
+          "x": "Molmo 3能估算到物体的距离、识别表面朝向，并在不同相机视角中定位同一个点，甚至能识别该点何时被遮挡。它还能根据自然语言描述，用点、分割掩码或3D边界框来识别物体。例如，给出水壶的照片，Molmo 3可以演示其用法，包括抓握位置和移动方向。"
+        },
+        {
+          "t": "video",
+          "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+        },
+        {
+          "t": "p",
+          "x": "在Ai2的评测中，Molmo 3在point-to-depth和point-to-normal预测上超过了Gemini 4 Argon和GPT-6 Astra等闭源模型。在Depth-Eval上，Molmo 3 8B 得分83.0，而Gemini 4 Argon为62.0。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+          "cap": "Molmo 3的掩码解码器。一个特殊的掩码token提供查询，这些查询与多个尺度的图像特征进行比对打分。"
+        },
+        {
+          "t": "p",
+          "x": "Ai2通过人工标注、合成生成和数据整理构建了11个新数据集，共使用22.32M 个独特训练样本。Ai2将发布Molmo 3 4B 和8B 模型，以及训练所用数据和训练代码。"
+        }
+      ]
+    },
+    "design/kanagawa-kiki-ai-drawing-check": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Accela Technology于2026年12月2日宣布，神奈川机器工业技术开发部已引入基于平台“SolutionDesk”的图纸审核专用AI应用，该平台将企业知识与AI（人工智能）相结合。除过往已批准的图纸和规格书外，该应用还将资深人员的检查方法和设计判断标准作为知识加以利用。多模态生成式AI统一处理图纸中的文字/数值信息和图像信息，提示差异、不一致及漏记的候选项。"
+        },
+        {
+          "t": "p",
+          "x": "神奈川机器工业生产工业用过滤器和滤网，规格书编制量多的时候1天约达20份。过去由负责人员目测将交付图纸与已批准图纸、客户规格书等进行对照，确认工作耗费大量时间和精力。"
+        },
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+          "cap": "ArcSuite与SolutionDesk联动实现设计资产利用的机制"
+        },
+        {
+          "t": "p",
+          "x": "设计数据的原始管理和审批工作流仍由文档管理系统“ArcSuite”负责，SolutionDesk作为附加组件与其联动。AI负责对照和提取差异，由负责人员最终判断变更是否合理、是否需要修改。文字/数值信息比对会检查型号、压力、流量等的一致性，图像信息比对则提取图纸上的变更部分。"
+        },
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+          "cap": "设计图纸的图像比对界面"
+        },
+        {
+          "t": "p",
+          "x": "今后将扩充适用图纸和检查项目，并考虑拓展到过往项目的设计知识检索、相似模式的AI分析以及交付图纸和规格书的编制支持等领域。"
+        }
+      ]
+    },
+    "design/uxcollective-ai-design-auditor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+          "cap": "“Cutting Jobs Through Redundancy”插图，CIPHR Connect绘，来自Wikimedia Commons"
+        },
+        {
+          "t": "p",
+          "x": "为了Stanford的一门课程，我给一个AI设计系统审查工具提供了一个谁都看不见的链接。文字和背景分别使用了获批准的颜色，而两者都是白色。接着我又给了它一个完全按预期工作的通知开关。它能对这个开关置之不理吗？"
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+        },
+        {
+          "t": "p",
+          "x": "必须有人足够了解情况，才能把这两种情况都放进测试。企业在考虑是否请得起设计师时，很少会提到这样的人，而AI正让做出第一版界面的人看起来很容易被取代。"
+        },
+        {
+          "t": "p",
+          "x": "Stanford Digital Economy Lab的研究人员发现，截至2026年6月，在高度暴露于AI的（AI-exposed）职业中，22至25岁人群的就业比原本应有的水平低约19%，而有经验的劳动者则没有类似差距。一个设计团队可以一整年不裁掉任何一名设计师，却依然没有给任何人第一份工作。"
+        },
+        {
+          "t": "p",
+          "x": "AI审查工具可以告诉我链接是否通过。是我决定给它一个符合规则、却会让真正想使用它的人失败的链接。选择测试什么，才是设计工作。每当我们要求初级求职者展示良好的判断力，其实是在要求他们展示在某个地方学到的东西。总得有某个团队成为那个地方。"
+        }
+      ]
+    },
+    "design/monotype-handwritten-fonts-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "在AI将设计微调到机械化程度的当下，人们对手写字体的兴趣再度兴起，这得益于Microsoft受米开朗基罗启发（Michelangelo-inspired）的手写字体，以及Monotype近期对经典Inkwell字体家族的扩充等项目。Creative Bloq采访了Monotype高级字体设计师Jordan Bell，他参与Inkwell的工作已超过十年。"
+        },
+        {
+          "t": "p",
+          "x": "“多年来，我们一直在让界面‘更干净’、让品牌形象更简洁、让内容更一致。把一切都做得稳妥的问题在于，一切都开始变得千篇一律，”Bell说。在Inkwell中，新的Formal和Chancery设计使用替代字符，引入了手写的一些自然变化。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+          "cap": "Monotype Inkwell字体家族扩充（图片来源：Monotype）"
+        },
+        {
+          "t": "p",
+          "x": "谈到AI，Bell提到有人使用Claude等LLMs将个人笔迹转换为数字字体：“AI与其说是取代手写，不如说可能为其带来新的用途。”他更感兴趣的是让AI协助研究、重复性流程和字体工程，同时保留对创作工作的主导权。“能产出更多，并不一定等于产出更好的东西。”"
+        },
+        {
+          "t": "p",
+          "x": "他还提醒，在包装上使用手写字体，并不会自动让品牌显得更有人情味或更真实。"
+        }
+      ]
+    },
+    "design/bfl-flux31-image-speed": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Black Forest Labs表示，其新款FLUX 3.1 Image模型可在三秒内生成或编辑一张1-megapixel图像，并能在15秒内处理最高16 megapixels的分辨率。公司称，在外部基准测试中，该模型的排名比FLUX 3 Image高出14位，并领先于Nano Banana 2.1。"
+        },
+        {
+          "t": "p",
+          "x": "两种模式功能相同。Fast模式每张1-megapixel图像收费1.5美分；Quality模式收费3美分，专为精细细节、文字以及多参考图像的工作而设计。两种价格均已包含输入图像。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+          "cap": "FLUX 3.1 Image的编辑示例 | Image: Black Forest Labs"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+          "cap": "更多FLUX 3.1 Image编辑示例。 | Image: Black Forest Labs"
+        },
+        {
+          "t": "p",
+          "x": "用户可以遮罩想要编辑的区域、指定精确的色彩代码，并用边界框来定位物体。Black Forest Labs正向广告主推广该模型，这些客户需要人物和产品在多张图像中保持一致，即便使用多张参考图像也是如此。"
+        },
+        {
+          "t": "p",
+          "x": "企业可以获得该模型的授权，并用自有数据进行微调。用户可以免费试用，开发者可以访问API和文档。"
+        }
+      ]
     }
   }
 }

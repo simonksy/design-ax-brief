@@ -14829,6 +14829,161 @@
           "x": "→ Colabora en vivo con tu equipo sobre el lienzo sin salir de ChatGPT\n→ Selecciona cualquier elemento y construye con contexto\n→ Haz tus propios cambios directamente en Figma"
         }
       ]
+    },
+    "design/ai2-molmo3-3d-grounding": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+        },
+        {
+          "t": "p",
+          "x": "Presentamos Molmo 3, una familia de modelos de visión y lenguaje con pesos, datos y código abiertos que reúne la comprensión de la geometría de escenas, el grounding 3D y el razonamiento espacial y corporizado, sin perder las capacidades generales de comprensión de imágenes y vídeo de Molmo 2."
+        },
+        {
+          "t": "p",
+          "x": "Molmo 3 puede estimar la distancia a un objeto, identificar la orientación de una superficie y localizar el mismo punto en distintas vistas de cámara, incluso reconociendo cuándo ese punto está oculto. También puede identificar objetos a partir de descripciones en lenguaje natural mediante puntos, máscaras de segmentación o cajas delimitadoras 3D. Por ejemplo, con fotos de una tetera, Molmo 3 puede mostrar cómo usarla, incluidos los puntos por donde agarrarla y las direcciones en que moverla."
+        },
+        {
+          "t": "video",
+          "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+        },
+        {
+          "t": "p",
+          "x": "En las evaluaciones de Ai2, Molmo 3 supera a modelos cerrados como Gemini 4 Argon y GPT-6 Astra en la predicción point-to-depth y point-to-normal. En Depth-Eval, Molmo 3 8B obtiene 83.0, frente a 62.0 de Gemini 4 Argon."
+        },
+        {
+          "t": "img",
+          "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+          "cap": "El decodificador de máscaras de Molmo 3. Un token de máscara especial aporta consultas que se puntúan frente a las características de la imagen a varias escalas."
+        },
+        {
+          "t": "p",
+          "x": "Ai2 creó 11 nuevos conjuntos de datos mediante anotación humana, generación sintética y curación de datos, a partir de 22.32 millones de ejemplos de entrenamiento únicos. Publica Molmo 3 4B y 8B junto con los datos usados para entrenarlos y el código de entrenamiento."
+        }
+      ]
+    },
+    "design/kanagawa-kiki-ai-drawing-check": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El 2 de diciembre de 2026, Accela Technology anunció que el departamento de desarrollo técnico de Kanagawa Kiki Kogyo ha adoptado una app de AI dedicada a la revisión de planos, basada en SolutionDesk, una plataforma que combina el conocimiento corporativo con la AI (inteligencia artificial). Además de planos y especificaciones aprobados anteriormente, aprovecha como conocimiento los métodos de revisión de los expertos y los criterios de diseño. Una AI generativa multimodal trata de forma integrada la información textual/numérica y la información de imagen de los planos, y presenta posibles diferencias, incoherencias y omisiones."
+        },
+        {
+          "t": "p",
+          "x": "En Kanagawa Kiki Kogyo, que fabrica coladores y filtros industriales, los días de más trabajo se elaboran unas 20 especificaciones en 1 día. Antes, el personal cotejaba a simple vista los planos de entrega con los planos aprobados y las especificaciones del cliente, lo que exigía mucho tiempo y esfuerzo."
+        },
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+          "cap": "Esquema del aprovechamiento de activos de diseño mediante la integración de ArcSuite y SolutionDesk"
+        },
+        {
+          "t": "p",
+          "x": "La gestión de los originales de los datos de diseño y los flujos de aprobación siguen a cargo del sistema de gestión documental ArcSuite, con SolutionDesk integrado como complemento. La AI realiza el cotejo y la extracción de diferencias, y el personal decide en última instancia si los cambios son válidos y si hacen falta correcciones. La comparación de información textual/numérica verifica la coherencia de modelos, presión, caudal y otros datos, y la comparación de imágenes extrae las zonas modificadas del plano."
+        },
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+          "cap": "Pantalla de comparación de imágenes de planos de diseño"
+        },
+        {
+          "t": "p",
+          "x": "En adelante, se ampliarán los planos y elementos de revisión cubiertos, y se contempla extender el uso a la búsqueda de conocimiento de diseño de proyectos anteriores, el análisis con AI de patrones similares y el apoyo a la elaboración de planos de entrega y especificaciones."
+        }
+      ]
+    },
+    "design/uxcollective-ai-design-auditor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+          "cap": "Ilustración «Cutting Jobs Through Redundancy» de CIPHR Connect, vía Wikimedia Commons"
+        },
+        {
+          "t": "p",
+          "x": "Para un curso de Stanford, le di a un auditor AI de sistemas de diseño un enlace que nadie podía ver. El texto y el fondo usaban cada uno un color aprobado. Ambos eran blancos. Luego le di un interruptor de notificaciones que funcionaba exactamente como se esperaba. ¿Podría dejar ese en paz?"
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+        },
+        {
+          "t": "p",
+          "x": "Alguien tenía que saber lo suficiente como para incluir ambos casos en la prueba. Esa persona rara vez aparece cuando las empresas se preguntan si pueden permitirse un diseñador, y la AI está haciendo que quien crea la primera pantalla parezca fácil de reemplazar."
+        },
+        {
+          "t": "p",
+          "x": "Investigadores del Stanford Digital Economy Lab hallaron que el empleo de personas de 22 a 25 años en ocupaciones muy expuestas a la AI (AI-exposed) estaba, a junio de 2026, alrededor de un 19% por debajo de lo que habría sido, sin una brecha comparable entre los trabajadores con experiencia. Un equipo de diseño puede pasar un año sin despedir a un solo diseñador y, aun así, no darle a nadie su primer empleo."
+        },
+        {
+          "t": "p",
+          "x": "El auditor AI podía decirme si el enlace pasaba. Yo decidí darle un enlace que seguía las reglas y aun así le fallaba a una persona que intentaba usarlo. Elegir qué probar era el trabajo de diseño. Cada vez que pedimos a un candidato júnior que demuestre buen criterio, le estamos pidiendo que nos muestre lo que aprendió en algún lugar. Algún equipo tiene que ser ese lugar."
+        }
+      ]
+    },
+    "design/monotype-handwritten-fonts-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En un mundo en el que la AI ajusta el diseño hasta un nivel mecánico, resurge el interés por las fuentes manuscritas gracias a proyectos como la escritura de Microsoft inspirada en Miguel Ángel (Michelangelo-inspired) y la reciente ampliación de la clásica familia tipográfica Inkwell de Monotype. Creative Bloq habló con Jordan Bell, Senior Type Designer de Monotype, que trabajó en Inkwell durante más de una década."
+        },
+        {
+          "t": "p",
+          "x": "«Hemos pasado años haciendo las interfaces “más limpias”, las identidades más simples y el contenido más coherente. El problema de hacerlo todo seguro es que todo empieza a parecerse», dice Bell. En Inkwell, los nuevos diseños Formal y Chancery usan caracteres alternativos para introducir parte de la variación natural de la escritura a mano."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+          "cap": "Ampliación de la familia tipográfica Monotype Inkwell (Imagen: Monotype)"
+        },
+        {
+          "t": "p",
+          "x": "Sobre la AI, Bell señala que LLMs como Claude se usan para convertir la letra de alguien en una fuente digital: «En lugar de sustituir la escritura a mano, la AI puede darle nuevas aplicaciones». Le interesa más que la AI ayude en la investigación, los procesos repetitivos y la ingeniería de fuentes, manteniendo la autoría del trabajo creativo. «Poder producir más no es necesariamente lo mismo que producir algo mejor»."
+        },
+        {
+          "t": "p",
+          "x": "También advierte que poner una fuente manuscrita en el envase no hace que una marca sea automáticamente más humana o auténtica."
+        }
+      ]
+    },
+    "design/bfl-flux31-image-speed": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Black Forest Labs afirma que su nuevo modelo FLUX 3.1 Image puede generar o editar una imagen de 1-megapixel en tres segundos y manejar resoluciones de hasta 16 megapíxeles en menos de 15 segundos. En pruebas de referencia externas, el modelo se sitúa 14 puestos por encima de FLUX 3 Image y por delante de Nano Banana 2.1, según la empresa."
+        },
+        {
+          "t": "p",
+          "x": "Ambos modos ofrecen las mismas funciones. El modo Fast cuesta 1.5 centavos por imagen de 1-megapixel. El modo Quality cuesta 3 centavos y está pensado para detalles finos, texto y trabajo con varias imágenes de referencia. Ambos precios incluyen las imágenes de entrada."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+          "cap": "Ejemplos de edición con FLUX 3.1 Image | Imagen: Black Forest Labs"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+          "cap": "Más ejemplos de edición con FLUX 3.1 Image. | Imagen: Black Forest Labs"
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios pueden enmascarar la zona que quieren editar, indicar códigos de color exactos y usar cuadros delimitadores para situar objetos. Black Forest Labs dirige el modelo a anunciantes que necesitan que personas y productos se vean coherentes entre imágenes, incluso al trabajar con varias referencias."
+        },
+        {
+          "t": "p",
+          "x": "Las empresas pueden licenciar el modelo y ajustarlo con sus propios datos. Los usuarios pueden probarlo gratis y los desarrolladores tienen acceso a la API y a la documentación."
+        }
+      ]
     }
   }
 }

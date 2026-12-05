@@ -1,31 +1,11 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "science",
   "media": [
-    {
-      "id": "nmi-emotion-geometry-mllm",
-      "type": "image",
-      "src": "pipeline/media/nmi-emotion-geometry-mllm.png"
-    },
-    {
-      "id": "stanford-chatgpt-break-loneliness",
-      "type": "image",
-      "src": "pipeline/media/stanford-chatgpt-break-loneliness.jpg"
-    },
-    {
-      "id": "skoltech-palladium-massspec",
-      "type": "image",
-      "src": "pipeline/media/skoltech-palladium-massspec.jpg"
-    },
-    {
-      "id": "uva-gnn-quantum-materials",
-      "type": "image",
-      "src": "pipeline/media/uva-gnn-quantum-materials.png"
-    },
-    {
-      "id": "koc-humor-caption-ai",
-      "type": "image",
-      "src": "pipeline/media/koc-humor-caption-ai.jpg"
-    }
+    {"id": "openai-poincare-4d", "type": "image", "src": "pipeline/media/openai-poincare-4d.jpg"},
+    {"id": "sciam-dwarf-planet-llm", "type": "image", "src": "pipeline/media/sciam-dwarf-planet-llm.jpg"},
+    {"id": "mit-qm-rl-atom-cooling", "type": "image", "src": "pipeline/media/mit-qm-rl-atom-cooling.png"},
+    {"id": "northeastern-dodo-beak-ai", "type": "image", "src": "pipeline/media/northeastern-dodo-beak-ai.jpg"},
+    {"id": "quanta-snowfly-antifreeze", "type": "video", "src": "pipeline/media/quanta-snowfly-antifreeze.mp4", "poster": "pipeline/media/quanta-snowfly-antifreeze.jpg"}
   ]
 }

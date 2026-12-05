@@ -14992,6 +14992,161 @@
           "x": "→ Collaborate with your team live on the canvas while in ChatGPT\n→ Select any element and build with context\n→ Make your own edits right in Figma"
         }
       ]
+    },
+    "design/ai2-molmo3-3d-grounding": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+        },
+        {
+          "t": "p",
+          "x": "We're introducing Molmo 3, a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning while retaining Molmo 2's general image and video understanding capabilities."
+        },
+        {
+          "t": "p",
+          "x": "Molmo 3 can estimate the distance to an object, identify the orientation of a surface, and locate the same point across different camera views, even recognizing when that point is concealed. It can also identify objects from natural-language descriptions using points, segmentation masks, or 3D bounding boxes. Given photos of a kettle, for instance, Molmo 3 can show you how to use it, including points to grab and directions to move it in."
+        },
+        {
+          "t": "video",
+          "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+        },
+        {
+          "t": "p",
+          "x": "In Ai2's evaluations, Molmo 3 outperforms closed models including Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction. On Depth-Eval, Molmo 3 8B scores 83.0, compared with 62.0 for Gemini 4 Argon."
+        },
+        {
+          "t": "img",
+          "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+          "cap": "Molmo 3’s mask decoder. A special mask token supplies queries that are scored against image features at several scales."
+        },
+        {
+          "t": "p",
+          "x": "Ai2 built 11 new datasets using human annotation, synthetic generation, and data curation, drawing on 22.32 million unique training examples. It is releasing Molmo 3 4B and 8B along with the data used to train them, and the training code."
+        }
+      ]
+    },
+    "design/kanagawa-kiki-ai-drawing-check": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+        },
+        {
+          "t": "p",
+          "x": "On December 2, 2026, Accela Technology announced that the technology development department of Kanagawa Kiki Kogyo has adopted an AI app dedicated to drawing checks, built on SolutionDesk, a platform that combines corporate knowledge with AI (artificial intelligence). Along with past approved drawings and specifications, it uses experts' checking methods and design criteria as knowledge. Multimodal generative AI handles a drawing's text/numerical information and image information together and presents candidate differences, inconsistencies and omissions."
+        },
+        {
+          "t": "p",
+          "x": "At Kanagawa Kiki Kogyo, which makes industrial strainers and filters, the number of specifications created reaches about 20 in 1 day on busy days. Staff previously checked delivery drawings against approved drawings, customer specifications and other documents by eye, which took a great deal of time and effort."
+        },
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+          "cap": "How ArcSuite and SolutionDesk work together to put design assets to use"
+        },
+        {
+          "t": "p",
+          "x": "The document management system ArcSuite continues to handle master design data and approval workflows, with SolutionDesk connected as an add-on. AI performs the comparison and extracts differences, and staff make the final call on whether changes are valid and whether corrections are needed. The text/numerical comparison checks the consistency of model numbers, pressure, flow rate and similar items, while the image comparison extracts changed areas on the drawing."
+        },
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+          "cap": "Image comparison screen for design drawings"
+        },
+        {
+          "t": "p",
+          "x": "Going forward, the company plans to expand the drawings and check items covered, and is also considering uses such as searching design knowledge from past projects, AI analysis of similar patterns, and support for creating delivery drawings and specifications."
+        }
+      ]
+    },
+    "design/uxcollective-ai-design-auditor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+          "cap": "Cutting Jobs Through Redundancy Illustration by CIPHR Connect, via Wikimedia Commons"
+        },
+        {
+          "t": "p",
+          "x": "For a Stanford course, I gave an AI design-system auditor a link nobody could see. The text and background each used an approved color. Both were white. Then I gave it a notifications toggle that worked exactly as intended. Could it leave that one alone?"
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+        },
+        {
+          "t": "p",
+          "x": "Somebody had to know enough to put both cases in the test. That person rarely comes up when companies ask whether they can afford a designer, and AI is making the person who makes the first screen look easy to replace."
+        },
+        {
+          "t": "p",
+          "x": "Stanford Digital Economy Lab researchers found that employment among 22- to 25-year-olds in highly AI-exposed occupations was about 19% below where it would have been as of June 2026, with no comparable gap for experienced workers. A design team can go a year without laying off a single designer and still give nobody their first job."
+        },
+        {
+          "t": "p",
+          "x": "The AI auditor could tell me whether the link passed. I decided to give it a link that followed the rules and still failed a person trying to use it. Choosing what to test was the design work. Every time we ask an entry-level candidate to show good judgment, we're asking them to show us what they learned somewhere. Some team has to be that somewhere."
+        }
+      ]
+    },
+    "design/monotype-handwritten-fonts-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "In a world where AI is fine-tuning design to a mechanical level, an interest in handwritten fonts is reemerging, thanks to projects like Microsoft's Michelangelo-inspired script and Monotype's recent expansion of the classic Inkwell type family. Creative Bloq spoke to Monotype Senior Type Designer Jordan Bell, who worked on Inkwell for over a decade."
+        },
+        {
+          "t": "p",
+          "x": "\"We've spent years making interfaces 'cleaner', identities simpler and content more consistent. The problem with making everything safe is that everything starts to look the same,\" Bell says. With Inkwell, the new Formal and Chancery designs use alternate characters to introduce some of the natural variation of handwriting."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+          "cap": "Monotype Inkwell font family expansion (Image credit: Monotype)"
+        },
+        {
+          "t": "p",
+          "x": "On AI, Bell points to LLMs like Claude being used to turn someone's handwriting into a digital font: \"Rather than replacing handwriting, AI can potentially give it new applications.\" He is more interested in AI assisting with research, repetitive processes and font engineering, while retaining ownership of the creative work. \"Being able to produce more isn't necessarily the same as producing something better.\""
+        },
+        {
+          "t": "p",
+          "x": "He also warns that putting a handwritten font on your packaging doesn't automatically make your brand more human or authentic."
+        }
+      ]
+    },
+    "design/bfl-flux31-image-speed": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Black Forest Labs says its new FLUX 3.1 Image model can generate or edit a 1-megapixel image in three seconds and handle resolutions up to 16 megapixels in under 15 seconds. In external benchmarks, the model ranks 14 places higher than FLUX 3 Image and ahead of Nano Banana 2.1, according to the company."
+        },
+        {
+          "t": "p",
+          "x": "Both modes offer the same features. Fast mode costs 1.5 cents per 1-megapixel image. Quality mode costs 3 cents and is designed for fine detail, text, and work with multiple reference images. Both prices include input images."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+          "cap": "Sample edits from FLUX 3.1 Image | Image: Black Forest Labs"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+          "cap": "Additional FLUX 3.1 Image editing examples. | Image: Black Forest Labs"
+        },
+        {
+          "t": "p",
+          "x": "Users can mask the area they want to edit, specify exact color codes, and use bounding boxes to position objects. Black Forest Labs is pitching the model to advertisers who need people and products to look consistent across images, even when working with multiple references."
+        },
+        {
+          "t": "p",
+          "x": "Companies can license the model and fine-tune it on their own data. Users can try it for free, and developers can access the API and documentation."
+        }
+      ]
     }
   }
 }

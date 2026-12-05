@@ -1,30 +1,7 @@
-{
-  "date": "2026-12-05",
-  "section": "medicine",
-  "media": [
-    {
-      "id": "cambridge-kidney-ct-ai",
-      "type": "image",
-      "src": "pipeline/media/cambridge-kidney-ct-ai.jpg"
-    },
-    {
-      "id": "fda-ecri-ai-device-monitoring",
-      "type": "image",
-      "src": "pipeline/media/fda-ecri-ai-device-monitoring.jpg"
-    },
-    {
-      "id": "insilico-ism9528-first-dosing",
-      "type": "svg"
-    },
-    {
-      "id": "humana-ochsner-priorauth-pilot",
-      "type": "image",
-      "src": "pipeline/media/humana-ochsner-priorauth-pilot.jpg"
-    },
-    {
-      "id": "ava-vaccination-assistant-rct",
-      "type": "image",
-      "src": "pipeline/media/ava-vaccination-assistant-rct.png"
-    }
-  ]
-}
+{"date":"2026-12-06","section":"medicine","media":[
+{"id":"swog-ai-bladder-recurrence","type":"image","src":"pipeline/media/swog-ai-bladder-recurrence.png"},
+{"id":"mit-kaiser-pregnancy-ai","type":"image","src":"pipeline/media/mit-kaiser-pregnancy-ai.jpg"},
+{"id":"llm-trial-recruitment-narratives","type":"image","src":"pipeline/media/llm-trial-recruitment-narratives.png"},
+{"id":"darpa-triage-challenge-robots","type":"image","src":"pipeline/media/darpa-triage-challenge-robots.jpg"},
+{"id":"mayo-cholangio-rna-subtyping","type":"svg"}
+]}

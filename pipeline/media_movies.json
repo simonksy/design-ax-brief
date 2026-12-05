@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-05",
-  "section": "movies",
-  "media": [
-    {
-      "id": "emmys-2027-genai-doc-rules",
-      "type": "image",
-      "src": "pipeline/media/emmys-2027-genai-doc-rules.jpg"
-    },
-    {
-      "id": "neural4d-n4d3-preview",
-      "type": "image",
-      "src": "pipeline/media/neural4d-n4d3-preview.jpg"
-    },
-    {
-      "id": "wonder-platform-ai-filmmakers",
-      "type": "image",
-      "src": "pipeline/media/wonder-platform-ai-filmmakers.jpg"
-    },
-    {
-      "id": "iconic-digital-actor-tts",
-      "type": "image",
-      "src": "pipeline/media/iconic-digital-actor-tts.jpg"
-    },
-    {
-      "id": "animaj-flipmove-3d-assets",
-      "type": "image",
-      "src": "pipeline/media/animaj-flipmove-3d-assets.jpg"
-    }
-  ]
-}
+{"date":"2026-12-06","section":"movies","media":[
+{"id":"movies-video-reangle-tools","type":"video","src":"pipeline/media/movies-video-reangle-tools.mp4","poster":"pipeline/media/movies-video-reangle-tools.jpg"},
+{"id":"dashverse-manto-emmay-slate","type":"image","src":"pipeline/media/dashverse-manto-emmay-slate.jpg"},
+{"id":"gossip-goblin-gods-theatrical","type":"image","src":"pipeline/media/gossip-goblin-gods-theatrical.jpg"},
+{"id":"busan-aiff-amateur-creators","type":"image","src":"pipeline/media/busan-aiff-amateur-creators.jpg"},
+{"id":"runway-any-angle-capture","type":"video","src":"pipeline/media/runway-any-angle-capture.mp4","poster":"pipeline/media/runway-any-angle-capture.jpg"}
+]}

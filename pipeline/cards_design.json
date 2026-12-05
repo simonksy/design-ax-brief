@@ -1,617 +1,245 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "design",
   "cards": [
     {
-      "id": "bfl-flux31-image-speed",
-      "source_lang": "en",
+      "id": "rgb-mocap-toyxyz-local",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "FLUX 3.1 Image\n1MP 편집에 3초",
-      "body": "FLUX 3.1 Image는 1MP 생성·편집에 3초, 장당 $0.015부터다.",
-      "mini_headline": "FLUX 3.1, 1MP 편집 3초",
+      "headline": "무료 AI 모션캡처\nRGB MoCap 공개",
+      "body": "로컬 무료 앱이 AI로 인물 영상을 3D로 바꿔 Blender·UE와 잇는다.",
+      "mini_headline": "무료 AI 모션캡처 공개",
       "tool": "KeyShot",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "source": "CGinterest",
+      "url": "https://cginterest.com/2026/12/05/rgb-mocap/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "Black Forest Labs에 따르면 새 FLUX 3.1 Image 모델은 1-megapixel 이미지를 3초 만에 만들거나 고친다. 최대 16메가픽셀 해상도도 15초면 처리한다. 외부 벤치마크 순위는 FLUX 3 Image보다 14계단 높고, Nano Banana 2.1도 앞섰다는 게 회사 설명이다."
+            "t": "img",
+            "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
           },
           {
             "t": "p",
-            "x": "Fast 모드는 1-megapixel 이미지 한 장에 1.5센트, Quality 모드는 3센트다. 기능은 두 모드가 같다. 비싼 쪽은 세밀한 디테일과 텍스트, 여러 장의 참조 이미지가 들어가는 작업에 맞췄다. 두 가격 모두 입력 이미지가 포함된다."
+            "x": "toyxyz가 만든 「RGB MoCap」은 일반 카메라로 찍은 영상 속 사람의 움직임을 3D 애니메이션으로 바꿔 주는 Windows용 무료 모션캡처 앱이다. 슈트나 마커 없이 영상 1개 또는 여러 개에서 몸의 움직임을 추정한다. ExMR·FlowHMR·GVHMR 등 연구기관이 공개한 AI 모델을 골라 쓸 수 있고, 클라우드 서비스와 달리 영상을 외부로 보내지 않고 자체 처리한다."
           },
           {
             "t": "img",
-            "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-            "cap": "FLUX 3.1 Image 편집 예시 | 이미지: Black Forest Labs"
-          },
-          {
-            "t": "img",
-            "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-            "cap": "FLUX 3.1 Image 편집 추가 예시. | 이미지: Black Forest Labs"
+            "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+            "cap": "RGB MoCap 화면. 왼쪽에 원본 영상, 가운데 3D 뷰포트에 추정한 몸의 메시, 아래 타임라인에 좌우 발의 접지(Lock) 구간이 표시된다"
           },
           {
             "t": "p",
-            "x": "편집할 영역은 마스크로 지정하고, 색상 코드를 정확히 입력하거나 바운딩 박스로 객체 위치를 정할 수도 있다. Black Forest Labs가 겨냥한 고객은 광고주다. 참조 이미지를 여러 장 써도 인물과 제품이 이미지마다 똑같이 보여야 하는 곳들이다."
+            "x": "바닥에 닿은 발이 미끄러지는 풋 슬라이드는 「Motion Correction」으로 줄인다. AI 추정을 다시 돌릴 필요는 없다. 리타깃은 Mixamo 형식 FBX, VRM, PMX 캐릭터에 최대 8개까지 되고, AI 모델 「MAMMA」는 고정 카메라 여러 대의 영상으로 최대 8명의 움직임을 추정한다."
+          },
+          {
+            "t": "video",
+            "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
           },
           {
             "t": "p",
-            "x": "기업은 모델 라이선스를 받아 자체 데이터로 파인튜닝할 수 있다. 일반 사용자는 무료로 써 볼 수 있고, 개발자에게는 API와 문서가 열려 있다."
+            "x": "전용 애드온 「RGB MoCap Bone Stream」은 Blender 4.5 이후 버전에 실시간으로 데이터를 보내고, 최대 36,000 프레임까지 베이크한다. Unreal Engine용 플러그인 「RGB MoCap Connect」는 Live Link로 Manny, Quinn, MetaHuman에 몸과 표정을 전달한다."
+          },
+          {
+            "t": "p",
+            "x": "실행하려면 64bit Windows와 지원 NVIDIA GPU·드라이버, OpenGL 4.3이 필요하다. 앱은 MIT 라이선스로 무료지만 AI 모델과 체형 모델은 배포처마다 조건이 따로 붙는다. 상업적으로 쓰려면 모델별 조건부터 확인해야 한다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Black Forest Labs FLUX 3.1\nedits 1MP images in 3 seconds",
-          "body": "Black Forest Labs says FLUX 3.1 Image makes or edits a 1-megapixel image in three seconds, from $0.015 per image.",
-          "mini_headline": "FLUX 3.1 edits 1MP in 3 seconds",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Black Forest Labs says its new FLUX 3.1 Image model can generate or edit a 1-megapixel image in three seconds and handle resolutions up to 16 megapixels in under 15 seconds. In external benchmarks, the model ranks 14 places higher than FLUX 3 Image and ahead of Nano Banana 2.1, according to the company."
-              },
-              {
-                "t": "p",
-                "x": "Both modes offer the same features. Fast mode costs 1.5 cents per 1-megapixel image. Quality mode costs 3 cents and is designed for fine detail, text, and work with multiple reference images. Both prices include input images."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-                "cap": "Sample edits from FLUX 3.1 Image | Image: Black Forest Labs"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-                "cap": "Additional FLUX 3.1 Image editing examples. | Image: Black Forest Labs"
-              },
-              {
-                "t": "p",
-                "x": "Users can mask the area they want to edit, specify exact color codes, and use bounding boxes to position objects. Black Forest Labs is pitching the model to advertisers who need people and products to look consistent across images, even when working with multiple references."
-              },
-              {
-                "t": "p",
-                "x": "Companies can license the model and fine-tune it on their own data. Users can try it for free, and developers can access the API and documentation."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "FLUX 3.1 Image\n1MP 편집에 3초",
-          "body": "FLUX 3.1 Image는 1MP 생성·편집에 3초, 장당 $0.015부터다.",
-          "mini_headline": "FLUX 3.1, 1MP 편집 3초",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Black Forest Labs에 따르면 새 FLUX 3.1 Image 모델은 1-megapixel 이미지를 3초 만에 만들거나 고친다. 최대 16메가픽셀 해상도도 15초면 처리한다. 외부 벤치마크 순위는 FLUX 3 Image보다 14계단 높고, Nano Banana 2.1도 앞섰다는 게 회사 설명이다."
-              },
-              {
-                "t": "p",
-                "x": "Fast 모드는 1-megapixel 이미지 한 장에 1.5센트, Quality 모드는 3센트다. 기능은 두 모드가 같다. 비싼 쪽은 세밀한 디테일과 텍스트, 여러 장의 참조 이미지가 들어가는 작업에 맞췄다. 두 가격 모두 입력 이미지가 포함된다."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-                "cap": "FLUX 3.1 Image 편집 예시 | 이미지: Black Forest Labs"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-                "cap": "FLUX 3.1 Image 편집 추가 예시. | 이미지: Black Forest Labs"
-              },
-              {
-                "t": "p",
-                "x": "편집할 영역은 마스크로 지정하고, 색상 코드를 정확히 입력하거나 바운딩 박스로 객체 위치를 정할 수도 있다. Black Forest Labs가 겨냥한 고객은 광고주다. 참조 이미지를 여러 장 써도 인물과 제품이 이미지마다 똑같이 보여야 하는 곳들이다."
-              },
-              {
-                "t": "p",
-                "x": "기업은 모델 라이선스를 받아 자체 데이터로 파인튜닝할 수 있다. 일반 사용자는 무료로 써 볼 수 있고, 개발자에게는 API와 문서가 열려 있다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "FLUX 3.1 Image\n1MP編集を3秒で",
-          "body": "FLUX 3.1 Imageは1MP画像の生成・編集が3秒、1枚$0.015からだ。",
-          "mini_headline": "FLUX 3.1、1MPを3秒で編集",
+          "headline": "無料AIモーキャプ\n「RGB MoCap」公開",
+          "body": "完全ローカルの無料アプリがAIで人物動画を3Dアニメ化し、BlenderとUEへ連携する。",
+          "mini_headline": "無料AIモーキャプ公開",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Black Forest Labsによると、新モデルFLUX 3.1 Imageは1-megapixelの画像を3秒で生成・編集でき、最大16メガピクセルの解像度も15秒未満で処理する。同社によれば、外部ベンチマークではFLUX 3 Imageより14位高い順位につけ、Nano Banana 2.1も上回った。"
+                "t": "img",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "両モードの機能は同じだ。Fastモードは1-megapixel画像1枚あたり1.5セント。Qualityモードは3セントで、細部の描写やテキスト、複数の参照画像を使う作業向けに設計されている。いずれの価格も入力画像を含む。"
+                "x": "toyxyz氏による、通常のカメラで撮影した動画から人の動きを3Dアニメーション化する、Windows向けの無料モーションキャプチャアプリ「RGB MoCap」。スーツやマーカーを使わずに、1本または複数の動画から体の動きを推定できる。ExMR・FlowHMR・GVHMRといった研究機関が公開しているAIモデルを切り替えて利用でき、クラウドのサービスとは異なり、動画を外部に送ることなく処理することが可能だ。"
               },
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-                "cap": "FLUX 3.1 Imageによる編集例 | 画像: Black Forest Labs"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-                "cap": "FLUX 3.1 Imageのその他の編集例。 | 画像: Black Forest Labs"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+                "cap": "RGB MoCapの画面。左に元の動画、中央の3Dビューポートに推定した体のメッシュ、下のタイムラインに左右の足の接地（Lock）の区間が表示されています"
               },
               {
                 "t": "p",
-                "x": "ユーザーは編集したい領域をマスクで指定し、正確なカラーコードを指定し、バウンディングボックスでオブジェクトの位置を決められる。Black Forest Labsは、複数の参照画像を使う場合でも人物や製品の見た目を画像間でそろえたい広告主に向けて、このモデルを売り込んでいる。"
+                "x": "床に着いている足が滑るフットスライドは、「Motion Correction」でAIの推定をやり直すことなく抑えられる。Mixamo形式のFBX、VRM、PMXのキャラクターに最大8体までリターゲットでき、AIモデル「MAMMA」では複数の固定カメラの動画から最大8人までの動きを推定できる。"
+              },
+              {
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
               },
               {
                 "t": "p",
-                "x": "企業はモデルのライセンスを取得し、自社データでファインチューニングできる。ユーザーは無料で試せ、開発者はAPIとドキュメントを利用できる。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "FLUX 3.1 de Black Forest Labs\nedita imágenes 1MP en 3 segundos",
-          "body": "FLUX 3.1 Image, de Black Forest Labs, crea o edita una imagen de 1-megapixel en tres segundos, desde $0.015 por imagen.",
-          "mini_headline": "FLUX 3.1 edita 1MP en 3 segundos",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Black Forest Labs afirma que su nuevo modelo FLUX 3.1 Image puede generar o editar una imagen de 1-megapixel en tres segundos y manejar resoluciones de hasta 16 megapíxeles en menos de 15 segundos. En pruebas de referencia externas, el modelo se sitúa 14 puestos por encima de FLUX 3 Image y por delante de Nano Banana 2.1, según la empresa."
+                "x": "専用アドオン「RGB MoCap Bone Stream」でBlender 4.5以降へリアルタイムに送信し、最大36,000フレームまでベイク可能。Unreal Engine向けプラグイン「RGB MoCap Connect」ではLive Linkを通じてMannyやQuinn、MetaHumanに体と表情を送れる。"
               },
               {
                 "t": "p",
-                "x": "Ambos modos ofrecen las mismas funciones. El modo Fast cuesta 1.5 centavos por imagen de 1-megapixel. El modo Quality cuesta 3 centavos y está pensado para detalles finos, texto y trabajo con varias imágenes de referencia. Ambos precios incluyen las imágenes de entrada."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-                "cap": "Ejemplos de edición con FLUX 3.1 Image | Imagen: Black Forest Labs"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-                "cap": "Más ejemplos de edición con FLUX 3.1 Image. | Imagen: Black Forest Labs"
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios pueden enmascarar la zona que quieren editar, indicar códigos de color exactos y usar cuadros delimitadores para situar objetos. Black Forest Labs dirige el modelo a anunciantes que necesitan que personas y productos se vean coherentes entre imágenes, incluso al trabajar con varias referencias."
-              },
-              {
-                "t": "p",
-                "x": "Las empresas pueden licenciar el modelo y ajustarlo con sus propios datos. Los usuarios pueden probarlo gratis y los desarrolladores tienen acceso a la API y a la documentación."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "FLUX 3.1 快速修图\n1MP图像3秒完成编辑",
-          "body": "FLUX 3.1 Image三秒生成或编辑1MP图像，每张$0.015起。",
-          "mini_headline": "FLUX 3.1 3秒编辑1MP图像",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Black Forest Labs表示，其新款FLUX 3.1 Image模型可在三秒内生成或编辑一张1-megapixel图像，并能在15秒内处理最高16 megapixels的分辨率。公司称，在外部基准测试中，该模型的排名比FLUX 3 Image高出14位，并领先于Nano Banana 2.1。"
-              },
-              {
-                "t": "p",
-                "x": "两种模式功能相同。Fast模式每张1-megapixel图像收费1.5美分；Quality模式收费3美分，专为精细细节、文字以及多参考图像的工作而设计。两种价格均已包含输入图像。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-                "cap": "FLUX 3.1 Image的编辑示例 | Image: Black Forest Labs"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-                "cap": "更多FLUX 3.1 Image编辑示例。 | Image: Black Forest Labs"
-              },
-              {
-                "t": "p",
-                "x": "用户可以遮罩想要编辑的区域、指定精确的色彩代码，并用边界框来定位物体。Black Forest Labs正向广告主推广该模型，这些客户需要人物和产品在多张图像中保持一致，即便使用多张参考图像也是如此。"
-              },
-              {
-                "t": "p",
-                "x": "企业可以获得该模型的授权，并用自有数据进行微调。用户可以免费试用，开发者可以访问API和文档。"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "FLUX 3.1 Image\n1MP 편집에 3초",
-          "body": "FLUX 3.1 Image는 1MP 생성·편집에 3초, 장당 $0.015부터다.",
-          "mini_headline": "FLUX 3.1, 1MP 편집 3초",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Black Forest Labs는 새 FLUX 3.1 Image 모델이 1-megapixel 이미지를 3초 만에 생성하거나 편집하고, 최대 16메가픽셀 해상도도 15초 안에 처리한다고 밝혔다. 회사에 따르면 이 모델은 외부 벤치마크에서 FLUX 3 Image보다 14계단 높은 순위에 올랐고 Nano Banana 2.1도 앞섰다."
-              },
-              {
-                "t": "p",
-                "x": "두 모드의 기능은 같다. Fast 모드는 1-megapixel 이미지 한 장에 1.5센트다. Quality 모드는 3센트이며 세밀한 디테일과 텍스트, 여러 장의 참조 이미지를 쓰는 작업에 맞춰 설계됐다. 두 가격 모두 입력 이미지를 포함한다."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-                "cap": "FLUX 3.1 Image 편집 예시 | 이미지: Black Forest Labs"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-                "cap": "FLUX 3.1 Image 편집 추가 예시. | 이미지: Black Forest Labs"
-              },
-              {
-                "t": "p",
-                "x": "사용자는 편집할 영역을 마스크로 지정하고, 정확한 색상 코드를 입력하고, 바운딩 박스로 객체 위치를 정할 수 있다. Black Forest Labs는 여러 참조 이미지를 쓰더라도 인물과 제품이 이미지마다 일관되게 보여야 하는 광고주를 겨냥해 이 모델을 내세우고 있다."
-              },
-              {
-                "t": "p",
-                "x": "기업은 모델 라이선스를 받아 자체 데이터로 파인튜닝할 수 있다. 사용자는 무료로 써 볼 수 있고, 개발자는 API와 문서를 이용할 수 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "FLUX 3.1 Image\n1MP編集を3秒で",
-          "body": "FLUX 3.1 Imageは1MP画像の生成・編集が3秒、1枚$0.015からだ。",
-          "mini_headline": "FLUX 3.1、1MPを3秒で編集",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Black Forest Labsによると、新モデルFLUX 3.1 Imageは1-megapixelの画像を3秒で生成・編集でき、最大16メガピクセルの解像度も15秒未満で処理する。同社によれば、外部ベンチマークではFLUX 3 Imageより14位高い順位につけ、Nano Banana 2.1も上回った。"
-              },
-              {
-                "t": "p",
-                "x": "両モードの機能は同じだ。Fastモードは1-megapixel画像1枚あたり1.5セント。Qualityモードは3セントで、細部の描写やテキスト、複数の参照画像を使う作業向けに設計されている。いずれの価格も入力画像を含む。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-                "cap": "FLUX 3.1 Imageによる編集例 | 画像: Black Forest Labs"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-                "cap": "FLUX 3.1 Imageのその他の編集例。 | 画像: Black Forest Labs"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーは編集したい領域をマスクで指定し、正確なカラーコードを指定し、バウンディングボックスでオブジェクトの位置を決められる。Black Forest Labsは、複数の参照画像を使う場合でも人物や製品の見た目を画像間でそろえたい広告主に向けて、このモデルを売り込んでいる。"
-              },
-              {
-                "t": "p",
-                "x": "企業はモデルのライセンスを取得し、自社データでファインチューニングできる。ユーザーは無料で試せ、開発者はAPIとドキュメントを利用できる。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "FLUX 3.1 de Black Forest Labs\nedita imágenes 1MP en 3 segundos",
-          "body": "FLUX 3.1 Image, de Black Forest Labs, crea o edita una imagen de 1-megapixel en tres segundos, desde $0.015 por imagen.",
-          "mini_headline": "FLUX 3.1 edita 1MP en 3 segundos",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Black Forest Labs afirma que su nuevo modelo FLUX 3.1 Image puede generar o editar una imagen de 1-megapixel en tres segundos y manejar resoluciones de hasta 16 megapíxeles en menos de 15 segundos. En pruebas de referencia externas, el modelo se sitúa 14 puestos por encima de FLUX 3 Image y por delante de Nano Banana 2.1, según la empresa."
-              },
-              {
-                "t": "p",
-                "x": "Ambos modos ofrecen las mismas funciones. El modo Fast cuesta 1.5 centavos por imagen de 1-megapixel. El modo Quality cuesta 3 centavos y está pensado para detalles finos, texto y trabajo con varias imágenes de referencia. Ambos precios incluyen las imágenes de entrada."
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-                "cap": "Ejemplos de edición con FLUX 3.1 Image | Imagen: Black Forest Labs"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-                "cap": "Más ejemplos de edición con FLUX 3.1 Image. | Imagen: Black Forest Labs"
-              },
-              {
-                "t": "p",
-                "x": "Los usuarios pueden enmascarar la zona que quieren editar, indicar códigos de color exactos y usar cuadros delimitadores para situar objetos. Black Forest Labs dirige el modelo a anunciantes que necesitan que personas y productos se vean coherentes entre imágenes, incluso al trabajar con varias referencias."
-              },
-              {
-                "t": "p",
-                "x": "Las empresas pueden licenciar el modelo y ajustarlo con sus propios datos. Los usuarios pueden probarlo gratis y los desarrolladores tienen acceso a la API y a la documentación."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "FLUX 3.1 快速修图\n1MP图像3秒完成编辑",
-          "body": "FLUX 3.1 Image三秒生成或编辑1MP图像，每张$0.015起。",
-          "mini_headline": "FLUX 3.1 3秒编辑1MP图像",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Black Forest Labs表示，其新款FLUX 3.1 Image模型可在三秒内生成或编辑一张1-megapixel图像，并能在15秒内处理最高16 megapixels的分辨率。公司称，在外部基准测试中，该模型的排名比FLUX 3 Image高出14位，并领先于Nano Banana 2.1。"
-              },
-              {
-                "t": "p",
-                "x": "两种模式功能相同。Fast模式每张1-megapixel图像收费1.5美分；Quality模式收费3美分，专为精细细节、文字以及多参考图像的工作而设计。两种价格均已包含输入图像。"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
-                "cap": "FLUX 3.1 Image的编辑示例 | Image: Black Forest Labs"
-              },
-              {
-                "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
-                "cap": "更多FLUX 3.1 Image编辑示例。 | Image: Black Forest Labs"
-              },
-              {
-                "t": "p",
-                "x": "用户可以遮罩想要编辑的区域、指定精确的色彩代码，并用边界框来定位物体。Black Forest Labs正向广告主推广该模型，这些客户需要人物和产品在多张图像中保持一致，即便使用多张参考图像也是如此。"
-              },
-              {
-                "t": "p",
-                "x": "企业可以获得该模型的授权，并用自有数据进行微调。用户可以免费试用，开发者可以访问API和文档。"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "design-miricanvas-ai-connector",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "미리캔버스 AI 커넥터\n챗GPT·클로드서 디자인",
-      "body": "미리캔버스가 AI 커넥터로 챗GPT·클로드 대화창에서 디자인을 만들게 했다.",
-      "mini_headline": "미리캔버스, AI 커넥터 출시",
-      "tool": "AI Workflow",
-      "source": "ZDNet Korea",
-      "url": "https://zdnet.co.kr/view/?no=20261203102438",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "미리디가 운영하는 비주얼 커뮤니케이션 플랫폼 '미리캔버스'가 AI 도구에서 미리캔버스 템플릿으로 디자인을 제작·편집하는 'AI 커넥터'를 공식 출시했다."
-          },
-          {
-            "t": "p",
-            "x": "3일 회사에 따르면, MCP(Model Context Protocol) 기반의 AI 커넥터는 챗GPT 공식 등재를 마쳐 플러그인에서 바로 연결할 수 있다. 챗GPT·클로드 등에서 미리캔버스를 연결한 뒤 프레젠테이션·카드뉴스·포스터 내용을 입력하면 AI가 대화 맥락을 파악해 구조를 기획하고 템플릿을 추천한다."
-          },
-          {
-            "t": "p",
-            "x": "이용자가 템플릿을 선택하면 디자이너가 제작한 템플릿을 바탕으로 디자인 초안이 자동 완성된다. 간단한 수정은 대화창 내 '바로 편집'으로 처리하고, 구성·분량 변경 등 복잡한 작업은 AI 대화창 입력이나 미리캔버스 에디터에서 다듬을 수 있다. 에디터의 자체 개발 AI 엔진은 아이콘·일러스트 등 약 5000만개 디자인 요소와 톤앤매너를 분석해 맞춤형 요소를 추천한다."
-          },
-          {
-            "t": "img",
-            "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-            "cap": "미리캔버스, 챗GPT·클로드 연동 ‘AI 커넥터’ 공식 출시"
-          },
-          {
-            "t": "p",
-            "x": "핵심 기능인 프레젠테이션 제작은 ▲메모·회의록·기획서 텍스트·링크 또는 PPTX·PDF·CSV 파일 첨부 시 요점을 추려 섹션·도식 구성 ▲표·수치의 차트 시각화 ▲원하는 분량에 맞춘 페이지 압축 등을 지원한다. 프로 요금제 구독자는 회사·기관 양식을 등록해 브랜드 맞춤형 디자인도 가능하다. 미리디 이용 데이터 분석 결과 AI 커넥터로 프레젠테이션 초안 생성부터 다운로드까지 걸린 시간은 중앙값 기준 약 9분으로, 에디터에서 템플릿으로 시작한 경우(약 73분)의 8분의 1 수준으로 줄었다."
-          },
-          {
-            "t": "p",
-            "x": "미리캔버스는 연동 AI 서비스를 지속 확대하고, 인쇄·실물 상품 제작에도 AI 커넥터 디자인을 적용할 수 있도록 기능을 넓힐 계획이다. 클로드에서도 주소 입력 없이 검색만으로 연결하도록 지원할 예정이다. AI 커넥터는 미리캔버스 가입자라면 요금제와 무관하게 누구나 이용할 수 있으며, 연결 방법은 공식 홈페이지 '추천 기능'에서 확인할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "강창석 미리디 대표는 “AI 성능이 좋아져도 머릿속에 그린 디자인을 정확하게 말로 옮기는 일은 여전히 어렵다”며 “사람이 만든 템플릿 위에서 AI가 초안을 잡고 이용자가 직접 다듬는 디자인 자동화로, 누구나 자연스러운 결과물을 쉽게 만들 수 있도록 하겠다”고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "미리캔버스 AI 커넥터\n챗GPT·클로드서 디자인",
-          "body": "미리캔버스가 AI 커넥터로 챗GPT·클로드 대화창에서 디자인을 만들게 했다.",
-          "mini_headline": "미리캔버스, AI 커넥터 출시",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "미리디가 운영하는 비주얼 커뮤니케이션 플랫폼 '미리캔버스'가 AI 도구에서 미리캔버스 템플릿으로 디자인을 제작·편집하는 'AI 커넥터'를 공식 출시했다."
-              },
-              {
-                "t": "p",
-                "x": "3일 회사에 따르면, MCP(Model Context Protocol) 기반의 AI 커넥터는 챗GPT 공식 등재를 마쳐 플러그인에서 바로 연결할 수 있다. 챗GPT·클로드 등에서 미리캔버스를 연결한 뒤 프레젠테이션·카드뉴스·포스터 내용을 입력하면 AI가 대화 맥락을 파악해 구조를 기획하고 템플릿을 추천한다."
-              },
-              {
-                "t": "p",
-                "x": "이용자가 템플릿을 선택하면 디자이너가 제작한 템플릿을 바탕으로 디자인 초안이 자동 완성된다. 간단한 수정은 대화창 내 '바로 편집'으로 처리하고, 구성·분량 변경 등 복잡한 작업은 AI 대화창 입력이나 미리캔버스 에디터에서 다듬을 수 있다. 에디터의 자체 개발 AI 엔진은 아이콘·일러스트 등 약 5000만개 디자인 요소와 톤앤매너를 분석해 맞춤형 요소를 추천한다."
-              },
-              {
-                "t": "img",
-                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-                "cap": "미리캔버스, 챗GPT·클로드 연동 ‘AI 커넥터’ 공식 출시"
-              },
-              {
-                "t": "p",
-                "x": "핵심 기능인 프레젠테이션 제작은 ▲메모·회의록·기획서 텍스트·링크 또는 PPTX·PDF·CSV 파일 첨부 시 요점을 추려 섹션·도식 구성 ▲표·수치의 차트 시각화 ▲원하는 분량에 맞춘 페이지 압축 등을 지원한다. 프로 요금제 구독자는 회사·기관 양식을 등록해 브랜드 맞춤형 디자인도 가능하다. 미리디 이용 데이터 분석 결과 AI 커넥터로 프레젠테이션 초안 생성부터 다운로드까지 걸린 시간은 중앙값 기준 약 9분으로, 에디터에서 템플릿으로 시작한 경우(약 73분)의 8분의 1 수준으로 줄었다."
-              },
-              {
-                "t": "p",
-                "x": "미리캔버스는 연동 AI 서비스를 지속 확대하고, 인쇄·실물 상품 제작에도 AI 커넥터 디자인을 적용할 수 있도록 기능을 넓힐 계획이다. 클로드에서도 주소 입력 없이 검색만으로 연결하도록 지원할 예정이다. AI 커넥터는 미리캔버스 가입자라면 요금제와 무관하게 누구나 이용할 수 있으며, 연결 방법은 공식 홈페이지 '추천 기능'에서 확인할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "강창석 미리디 대표는 “AI 성능이 좋아져도 머릿속에 그린 디자인을 정확하게 말로 옮기는 일은 여전히 어렵다”며 “사람이 만든 템플릿 위에서 AI가 초안을 잡고 이용자가 직접 다듬는 디자인 자동화로, 누구나 자연스러운 결과물을 쉽게 만들 수 있도록 하겠다”고 말했다."
+                "x": "動作には64bitのWindows、対応するNVIDIA製のGPUとドライバー、OpenGL 4.3が必要。アプリ本体はMITライセンスで無料だが、AIモデルや体型モデルにはそれぞれの配布元の条件が適用されるため、商用で使う前にモデルごとの条件を確認する必要がある。"
               }
             ]
           }
         },
         "en": {
-          "headline": "MiriCanvas AI Connector brings\ndesign to ChatGPT and Claude",
-          "body": "MiriCanvas's AI Connector lets users create designs inside ChatGPT and Claude chat windows.",
-          "mini_headline": "MiriCanvas launches AI Connector",
+          "headline": "Free AI motion capture tool\nRGB MoCap is released",
+          "body": "A fully local, free app uses AI to turn videos of people into 3D animation and links to Blender and UE.",
+          "mini_headline": "Free AI mocap app released",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "MiriCanvas, the visual communication platform run by Miridih, has officially launched 'AI Connector,' which lets users create and edit designs with MiriCanvas templates from AI tools."
+                "t": "img",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "According to the company on the 3rd, AI Connector, built on MCP (Model Context Protocol), has completed its official listing on ChatGPT and can be connected directly from plugins. After connecting MiriCanvas in ChatGPT, Claude and other tools, users enter the content for a presentation, card news or poster, and the AI reads the conversation context to plan the structure and recommend templates."
-              },
-              {
-                "t": "p",
-                "x": "When a user picks a template, a design draft is completed automatically based on templates made by designers. Simple fixes can be handled with 'Edit Now' inside the chat window, while complex work such as changing the structure or length can be refined through AI chat input or in the MiriCanvas editor. The editor's in-house AI engine analyzes about 5000만 (roughly fifty million) design elements, including icons and illustrations, along with tone and manner, to recommend tailored elements."
+                "x": "RGB MoCap, by toyxyz, is a free motion capture app for Windows that turns the movement of people in footage shot with an ordinary camera into 3D animation. It estimates body movement from 1 or more videos without suits or markers. Users can switch between AI models published by research institutions, such as ExMR, FlowHMR and GVHMR, and unlike cloud services, it processes video without sending it anywhere external."
               },
               {
                 "t": "img",
-                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-                "cap": "MiriCanvas officially launches ‘AI Connector’ linked with ChatGPT and Claude"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+                "cap": "The RGB MoCap screen. The source video is on the left, the estimated body mesh in the central 3D viewport, and the ground-contact (Lock) intervals for the left and right feet on the timeline below"
               },
               {
                 "t": "p",
-                "x": "The core presentation feature supports ▲pulling key points from memo, meeting-minute or planning text and links, or from attached PPTX·PDF·CSV files, and organizing them into sections and diagrams ▲visualizing tables and figures as charts ▲compressing pages to a desired length. Pro plan subscribers can also register company or institutional templates for brand-tailored designs. According to Miridih's analysis of usage data, the median time from generating a presentation draft to downloading it with AI Connector was about 9 minutes, roughly 1/8 of the time when starting from a template in the editor (about 73 minutes)."
+                "x": "Foot sliding, where a planted foot slips, can be reduced with Motion Correction without rerunning the AI estimate. Motion can be retargeted to up to 8 FBX characters in Mixamo format, VRM and PMX characters, and the AI model MAMMA can estimate the movement of up to 8 people from videos shot by multiple fixed cameras."
+              },
+              {
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
               },
               {
                 "t": "p",
-                "x": "MiriCanvas plans to keep expanding the AI services it connects with and to broaden features so AI Connector designs can also be applied to print and physical products. It will also support connecting from Claude by search alone, without entering an address. AI Connector is available to any MiriCanvas member regardless of plan, and connection instructions are on the official website under 'Recommended Features.'"
+                "x": "The dedicated add-on RGB MoCap Bone Stream sends data in real time to Blender 4.5 and later and can bake up to 36,000 frames. The Unreal Engine plugin RGB MoCap Connect sends body and facial motion to Manny, Quinn and MetaHuman through Live Link."
               },
               {
                 "t": "p",
-                "x": "Kang Chang-seok, CEO of Miridih, said, “Even as AI performance improves, it is still hard to put the design you picture in your head into exact words,” adding, “Through design automation in which AI drafts on top of human-made templates and users refine the result themselves, we will make it easy for anyone to create natural-looking results.”"
+                "x": "It requires 64bit Windows, a supported NVIDIA GPU and driver, and OpenGL 4.3. The app itself is free under the MIT license, but AI models and body models are subject to the terms of their respective distributors, so the terms for each model need to be checked before commercial use."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "MiriCanvas AI\nChatGPTでデザイン",
-          "body": "MiriCanvasのAIコネクタで、ChatGPTやClaude上でデザインを作れる。",
-          "mini_headline": "MiriCanvas、AIコネクタを公開",
+        "ko": {
+          "headline": "무료 AI 모션캡처\nRGB MoCap 공개",
+          "body": "로컬 무료 앱이 AI로 인물 영상을 3D로 바꿔 Blender·UE와 잇는다.",
+          "mini_headline": "무료 AI 모션캡처 공개",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Miridihが運営するビジュアルコミュニケーションプラットフォーム「MiriCanvas」が、AIツール上でMiriCanvasのテンプレートを使ってデザインを制作・編集できる「AIコネクタ」を正式にリリースした。"
+                "t": "img",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "同社が3日に明らかにしたところによると、MCP(Model Context Protocol)ベースのAIコネクタはChatGPTへの公式登録を終え、プラグインから直接接続できる。ChatGPTやClaudeなどでMiriCanvasを接続し、プレゼンテーション、カードニュース、ポスターの内容を入力すると、AIが会話の文脈を把握して構成を企画し、テンプレートを推薦する。"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーがテンプレートを選ぶと、デザイナーが制作したテンプレートをもとにデザインの下書きが自動で仕上がる。簡単な修正は対話画面内の「すぐ編集」で処理し、構成や分量の変更など複雑な作業はAIの対話画面への入力やMiriCanvasのエディターで整えられる。エディターの独自開発AIエンジンは、アイコンやイラストなど約5000万個のデザイン要素とトーン&マナーを分析し、最適な要素を推薦する。"
+                "x": "toyxyz가 만든 「RGB MoCap」은 일반 카메라로 찍은 영상 속 사람의 움직임을 3D 애니메이션으로 바꿔 주는 Windows용 무료 모션캡처 앱이다. 슈트나 마커 없이 영상 1개 또는 여러 개에서 몸의 움직임을 추정한다. ExMR·FlowHMR·GVHMR 등 연구기관이 공개한 AI 모델을 골라 쓸 수 있고, 클라우드 서비스와 달리 영상을 외부로 보내지 않고 자체 처리한다."
               },
               {
                 "t": "img",
-                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-                "cap": "MiriCanvas、ChatGPT・Claude連携の「AIコネクタ」を正式リリース"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+                "cap": "RGB MoCap 화면. 왼쪽에 원본 영상, 가운데 3D 뷰포트에 추정한 몸의 메시, 아래 타임라인에 좌우 발의 접지(Lock) 구간이 표시된다"
               },
               {
                 "t": "p",
-                "x": "中核機能であるプレゼンテーション制作は、▲メモ・議事録・企画書のテキストやリンク、またはPPTX·PDF·CSVファイルを添付すると要点を抽出してセクションや図式を構成 ▲表や数値のチャート化 ▲希望の分量に合わせたページ圧縮などに対応する。Proプランの加入者は会社や機関の書式を登録し、ブランドに合わせたデザインも作れる。Miridihの利用データ分析によると、AIコネクタでプレゼンテーションの下書き生成からダウンロードまでにかかった時間は中央値で約9分で、エディターでテンプレートから始めた場合(約73分)の8分の1程度に短縮された。"
+                "x": "바닥에 닿은 발이 미끄러지는 풋 슬라이드는 「Motion Correction」으로 줄인다. AI 추정을 다시 돌릴 필요는 없다. 리타깃은 Mixamo 형식 FBX, VRM, PMX 캐릭터에 최대 8개까지 되고, AI 모델 「MAMMA」는 고정 카메라 여러 대의 영상으로 최대 8명의 움직임을 추정한다."
+              },
+              {
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
               },
               {
                 "t": "p",
-                "x": "MiriCanvasは連携するAIサービスを引き続き拡大し、印刷物や実物商品の制作にもAIコネクタのデザインを適用できるよう機能を広げる計画だ。Claudeでもアドレスを入力せず検索だけで接続できるよう対応する予定だ。AIコネクタはMiriCanvasの会員であればプランに関係なく誰でも利用でき、接続方法は公式サイトの「おすすめ機能」で確認できる。"
+                "x": "전용 애드온 「RGB MoCap Bone Stream」은 Blender 4.5 이후 버전에 실시간으로 데이터를 보내고, 최대 36,000 프레임까지 베이크한다. Unreal Engine용 플러그인 「RGB MoCap Connect」는 Live Link로 Manny, Quinn, MetaHuman에 몸과 표정을 전달한다."
               },
               {
                 "t": "p",
-                "x": "Miridihのカン・チャンソク(Kang Chang-seok)代表は「AIの性能が上がっても、頭の中に描いたデザインを正確に言葉にするのは依然として難しい」とし、「人が作ったテンプレートの上でAIが下書きを作り、ユーザーが自ら仕上げるデザイン自動化によって、誰もが自然な仕上がりを簡単に作れるようにしたい」と述べた。"
+                "x": "실행하려면 64bit Windows와 지원 NVIDIA GPU·드라이버, OpenGL 4.3이 필요하다. 앱은 MIT 라이선스로 무료지만 AI 모델과 체형 모델은 배포처마다 조건이 따로 붙는다. 상업적으로 쓰려면 모델별 조건부터 확인해야 한다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "MiriCanvas AI\n在ChatGPT里做设计",
-          "body": "MiriCanvas推出AI连接器，可在ChatGPT和Claude对话框中做设计。",
-          "mini_headline": "MiriCanvas推出AI连接器",
+          "headline": "免费AI动作捕捉\nRGB MoCap 发布",
+          "body": "完全本地运行的免费应用用AI把人物视频转成3D动画，并可联动Blender和UE。",
+          "mini_headline": "免费AI动作捕捉发布",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Miridih旗下视觉传播平台“MiriCanvas”正式推出“AI连接器”，用户可在AI工具中使用MiriCanvas模板制作和编辑设计。"
+                "t": "img",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "据该公司3日介绍，基于MCP(Model Context Protocol)的AI连接器已完成在ChatGPT的官方上架，可直接从插件连接。在ChatGPT、Claude等工具中连接MiriCanvas后，输入演示文稿、卡片新闻、海报的内容，AI会理解对话语境、规划结构并推荐模板。"
-              },
-              {
-                "t": "p",
-                "x": "用户选择模板后，系统会以设计师制作的模板为基础自动完成设计初稿。简单修改可通过对话框内的“即时编辑”完成，调整结构、篇幅等复杂操作则可通过在AI对话框中输入或在MiriCanvas编辑器中完善。编辑器自主研发的AI引擎会分析图标、插画等约5000万个设计元素及风格调性，推荐合适的元素。"
+                "x": "RGB MoCap是toyxyz开发的Windows免费动作捕捉应用，可将普通相机拍摄的视频中的人物动作转为3D动画。无需动捕服或标记点，即可从1段或多段视频中估算身体动作。用户可切换使用ExMR、FlowHMR、GVHMR等研究机构公开的AI模型，与云服务不同，视频无需发送到外部即可处理。"
               },
               {
                 "t": "img",
-                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-                "cap": "MiriCanvas正式推出联动ChatGPT·Claude的“AI连接器”"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+                "cap": "RGB MoCap界面。左侧为原始视频，中间的3D视口显示估算出的身体网格，下方时间轴显示左右脚着地（Lock）的区间"
               },
               {
                 "t": "p",
-                "x": "核心功能演示文稿制作支持：▲附上备忘录、会议记录、策划书的文本或链接，或PPTX·PDF·CSV文件后，提炼要点并构成章节和图示 ▲将表格和数据可视化为图表 ▲按所需篇幅压缩页数等。Pro套餐订阅用户还可登记公司或机构的模板，制作符合品牌的设计。Miridih的使用数据分析显示，使用AI连接器从生成演示文稿初稿到下载所需时间的中位数约为9分钟，缩短至在编辑器中从模板开始时（约73分钟）的1/8左右。"
+                "x": "着地的脚发生滑动的“脚滑”问题，可通过“Motion Correction”在不重新进行AI估算的情况下加以抑制。最多可重定向到8个Mixamo格式的FBX、VRM、PMX角色；AI模型“MAMMA”可从多台固定相机的视频中估算最多8人的动作。"
+              },
+              {
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
               },
               {
                 "t": "p",
-                "x": "MiriCanvas计划持续扩大联动的AI服务，并拓展功能，使AI连接器的设计也能用于印刷品和实物商品制作。Claude中也将支持无需输入地址、仅通过搜索即可连接。AI连接器面向所有MiriCanvas注册用户开放，与套餐无关，连接方法可在官网“推荐功能”中查看。"
+                "x": "通过专用插件“RGB MoCap Bone Stream”可实时传送到Blender 4.5及以上版本，最多可烘焙36,000帧。面向Unreal Engine的插件“RGB MoCap Connect”可通过Live Link将身体和表情传送给Manny、Quinn和MetaHuman。"
               },
               {
                 "t": "p",
-                "x": "Miridih代表Kang Chang-seok表示：“即使AI性能不断提升，把脑海中构想的设计准确地用语言表达出来依然很难。”他还说：“我们将通过由AI在人工制作的模板上起草初稿、再由用户亲自完善的设计自动化，让任何人都能轻松做出自然的成果。”"
+                "x": "运行需要64bit Windows、受支持的NVIDIA GPU及驱动程序，以及OpenGL 4.3。应用本体基于MIT许可证免费提供，但AI模型和体型模型分别适用各自发布方的条款，商用前需逐一确认各模型的条款。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MiriCanvas lanza AI Connector\npara diseñar en ChatGPT y Claude",
-          "body": "MiriCanvas permite crear diseños desde la ventana de chat de ChatGPT y Claude con su AI Connector.",
-          "mini_headline": "MiriCanvas lanza AI Connector",
+          "headline": "RGB MoCap, captura gratuita\nde movimiento con AI",
+          "body": "Una app gratuita y local usa AI para convertir vídeos de personas en animación 3D y se conecta con Blender y UE.",
+          "mini_headline": "Captura de movimiento gratuita con AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "MiriCanvas, la plataforma de comunicación visual operada por Miridih, lanzó oficialmente 'AI Connector', que permite crear y editar diseños con plantillas de MiriCanvas desde herramientas de AI."
+                "t": "img",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "Según informó la empresa el día 3, AI Connector, basado en MCP (Model Context Protocol), completó su registro oficial en ChatGPT y puede conectarse directamente desde los plugins. Tras conectar MiriCanvas en ChatGPT, Claude u otras herramientas, el usuario introduce el contenido de una presentación, noticia en tarjetas o póster, y la AI entiende el contexto de la conversación, planifica la estructura y recomienda plantillas."
-              },
-              {
-                "t": "p",
-                "x": "Cuando el usuario elige una plantilla, se completa automáticamente un borrador de diseño basado en plantillas creadas por diseñadores. Los cambios sencillos se resuelven con 'Editar ahora' dentro del chat, y las tareas complejas, como cambiar la estructura o la extensión, pueden pulirse escribiendo en el chat de AI o en el editor de MiriCanvas. El motor de AI desarrollado por la propia empresa analiza unos 5000만 (unos cincuenta millones) de elementos de diseño, como iconos e ilustraciones, además del tono y estilo, para recomendar elementos a medida."
+                "x": "RGB MoCap, de toyxyz, es una aplicación gratuita de captura de movimiento para Windows que convierte en animación 3D los movimientos de personas grabadas con una cámara normal. Estima el movimiento corporal a partir de 1 o varios vídeos, sin trajes ni marcadores. Permite alternar entre modelos de AI publicados por instituciones de investigación, como ExMR, FlowHMR y GVHMR, y, a diferencia de los servicios en la nube, procesa los vídeos sin enviarlos al exterior."
               },
               {
                 "t": "img",
-                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-                "cap": "MiriCanvas lanza oficialmente ‘AI Connector’, integrado con ChatGPT y Claude"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+                "cap": "Pantalla de RGB MoCap. A la izquierda, el vídeo original; en el visor 3D central, la malla corporal estimada; y en la línea de tiempo inferior, los intervalos de contacto con el suelo (Lock) de los pies izquierdo y derecho"
               },
               {
                 "t": "p",
-                "x": "La función principal, la creación de presentaciones, permite ▲extraer los puntos clave al adjuntar texto o enlaces de notas, actas o propuestas, o archivos PPTX·PDF·CSV, y organizarlos en secciones y diagramas ▲visualizar tablas y cifras en gráficos ▲comprimir las páginas a la extensión deseada. Los suscriptores del plan Pro pueden registrar formatos de su empresa o institución para obtener diseños adaptados a su marca. Según el análisis de datos de uso de Miridih, la mediana del tiempo desde generar un borrador de presentación hasta descargarlo con AI Connector fue de unos 9 minutos, alrededor de 1/8 del tiempo necesario al empezar con una plantilla en el editor (unos 73 minutos)."
+                "x": "El deslizamiento de los pies apoyados en el suelo puede reducirse con Motion Correction sin repetir la estimación de la AI. El movimiento puede redirigirse a hasta 8 personajes FBX en formato Mixamo, VRM y PMX, y el modelo de AI MAMMA estima los movimientos de hasta 8 personas a partir de vídeos de varias cámaras fijas."
+              },
+              {
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
               },
               {
                 "t": "p",
-                "x": "MiriCanvas planea seguir ampliando los servicios de AI integrados y extender las funciones para que los diseños de AI Connector también se apliquen a impresos y productos físicos. También permitirá conectarse desde Claude solo con una búsqueda, sin introducir una dirección. AI Connector está disponible para cualquier usuario registrado en MiriCanvas, sin importar su plan, y el método de conexión puede consultarse en la sección 'Funciones recomendadas' del sitio oficial."
+                "x": "Con el complemento RGB MoCap Bone Stream, los datos se envían en tiempo real a Blender 4.5 o posterior, y se pueden hornear hasta 36,000 fotogramas. El plugin RGB MoCap Connect para Unreal Engine envía el cuerpo y las expresiones faciales a Manny, Quinn y MetaHuman a través de Live Link."
               },
               {
                 "t": "p",
-                "x": "Kang Chang-seok, director ejecutivo de Miridih, afirmó: “Aunque el rendimiento de la AI mejore, sigue siendo difícil expresar con precisión en palabras el diseño que uno imagina”, y añadió: “Con una automatización del diseño en la que la AI hace el borrador sobre plantillas creadas por personas y el usuario lo pule, haremos que cualquiera pueda crear resultados naturales con facilidad”."
+                "x": "Requiere Windows de 64bit, una GPU de NVIDIA compatible con su controlador y OpenGL 4.3. La aplicación es gratuita bajo licencia MIT, pero los modelos de AI y los modelos corporales están sujetos a las condiciones de sus respectivos distribuidores, por lo que hay que revisar las condiciones de cada modelo antes de un uso comercial."
               }
             ]
           }
@@ -619,157 +247,157 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "MiriCanvas AI Connector brings\ndesign to ChatGPT and Claude",
-          "body": "MiriCanvas's AI Connector lets users create designs inside ChatGPT and Claude chat windows.",
-          "mini_headline": "MiriCanvas launches AI Connector",
+          "headline": "Free AI motion capture tool\nRGB MoCap is released",
+          "body": "A fully local, free app uses AI to turn videos of people into 3D animation and links to Blender and UE.",
+          "mini_headline": "Free AI mocap app released",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "MiriCanvas, the visual communication platform run by Miridih, has officially launched 'AI Connector,' which lets users create and edit designs with MiriCanvas templates from AI tools."
+                "t": "img",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "According to the company on the 3rd, AI Connector, built on MCP (Model Context Protocol), has completed its official listing on ChatGPT and can be connected directly from plugins. After connecting MiriCanvas in ChatGPT, Claude and other tools, users enter the content for a presentation, card news or poster, and the AI reads the conversation context to plan the structure and recommend templates."
-              },
-              {
-                "t": "p",
-                "x": "When a user picks a template, a design draft is completed automatically based on templates made by designers. Simple fixes can be handled with 'Edit Now' inside the chat window, while complex work such as changing the structure or length can be refined through AI chat input or in the MiriCanvas editor. The editor's in-house AI engine analyzes about 5000만 (roughly fifty million) design elements, including icons and illustrations, along with tone and manner, to recommend tailored elements."
+                "x": "RGB MoCap, by toyxyz, is a free motion capture app for Windows that turns the movement of people in footage shot with an ordinary camera into 3D animation. It estimates body movement from 1 or more videos without suits or markers. Users can switch between AI models published by research institutions, such as ExMR, FlowHMR and GVHMR, and unlike cloud services, it processes video without sending it anywhere external."
               },
               {
                 "t": "img",
-                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-                "cap": "MiriCanvas officially launches ‘AI Connector’ linked with ChatGPT and Claude"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+                "cap": "The RGB MoCap screen. The source video is on the left, the estimated body mesh in the central 3D viewport, and the ground-contact (Lock) intervals for the left and right feet on the timeline below"
               },
               {
                 "t": "p",
-                "x": "The core presentation feature supports ▲pulling key points from memo, meeting-minute or planning text and links, or from attached PPTX·PDF·CSV files, and organizing them into sections and diagrams ▲visualizing tables and figures as charts ▲compressing pages to a desired length. Pro plan subscribers can also register company or institutional templates for brand-tailored designs. According to Miridih's analysis of usage data, the median time from generating a presentation draft to downloading it with AI Connector was about 9 minutes, roughly 1/8 of the time when starting from a template in the editor (about 73 minutes)."
+                "x": "Foot sliding, where a planted foot slips, can be reduced with Motion Correction without rerunning the AI estimate. Motion can be retargeted to up to 8 FBX characters in Mixamo format, VRM and PMX characters, and the AI model MAMMA can estimate the movement of up to 8 people from videos shot by multiple fixed cameras."
+              },
+              {
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
               },
               {
                 "t": "p",
-                "x": "MiriCanvas plans to keep expanding the AI services it connects with and to broaden features so AI Connector designs can also be applied to print and physical products. It will also support connecting from Claude by search alone, without entering an address. AI Connector is available to any MiriCanvas member regardless of plan, and connection instructions are on the official website under 'Recommended Features.'"
+                "x": "The dedicated add-on RGB MoCap Bone Stream sends data in real time to Blender 4.5 and later and can bake up to 36,000 frames. The Unreal Engine plugin RGB MoCap Connect sends body and facial motion to Manny, Quinn and MetaHuman through Live Link."
               },
               {
                 "t": "p",
-                "x": "Kang Chang-seok, CEO of Miridih, said, “Even as AI performance improves, it is still hard to put the design you picture in your head into exact words,” adding, “Through design automation in which AI drafts on top of human-made templates and users refine the result themselves, we will make it easy for anyone to create natural-looking results.”"
+                "x": "It requires 64bit Windows, a supported NVIDIA GPU and driver, and OpenGL 4.3. The app itself is free under the MIT license, but AI models and body models are subject to the terms of their respective distributors, so the terms for each model need to be checked before commercial use."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "MiriCanvas AI\nChatGPTでデザイン",
-          "body": "MiriCanvasのAIコネクタで、ChatGPTやClaude上でデザインを作れる。",
-          "mini_headline": "MiriCanvas、AIコネクタを公開",
+        "ko": {
+          "headline": "무료 AI 모션캡처\nRGB MoCap 공개",
+          "body": "로컬 무료 앱이 AI로 인물 영상을 3D로 바꿔 Blender·UE와 연동한다.",
+          "mini_headline": "무료 AI 모션캡처 공개",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Miridihが運営するビジュアルコミュニケーションプラットフォーム「MiriCanvas」が、AIツール上でMiriCanvasのテンプレートを使ってデザインを制作・編集できる「AIコネクタ」を正式にリリースした。"
+                "t": "img",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "同社が3日に明らかにしたところによると、MCP(Model Context Protocol)ベースのAIコネクタはChatGPTへの公式登録を終え、プラグインから直接接続できる。ChatGPTやClaudeなどでMiriCanvasを接続し、プレゼンテーション、カードニュース、ポスターの内容を入力すると、AIが会話の文脈を把握して構成を企画し、テンプレートを推薦する。"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーがテンプレートを選ぶと、デザイナーが制作したテンプレートをもとにデザインの下書きが自動で仕上がる。簡単な修正は対話画面内の「すぐ編集」で処理し、構成や分量の変更など複雑な作業はAIの対話画面への入力やMiriCanvasのエディターで整えられる。エディターの独自開発AIエンジンは、アイコンやイラストなど約5000万個のデザイン要素とトーン&マナーを分析し、最適な要素を推薦する。"
+                "x": "toyxyz가 만든 「RGB MoCap」은 일반 카메라로 찍은 영상 속 사람의 움직임을 3D 애니메이션으로 바꾸는 Windows용 무료 모션캡처 앱이다. 슈트나 마커 없이 1개 또는 여러 개의 영상에서 몸의 움직임을 추정한다. ExMR·FlowHMR·GVHMR 등 연구기관이 공개한 AI 모델을 바꿔 가며 쓸 수 있고, 클라우드 서비스와 달리 영상을 외부로 보내지 않고 처리한다."
               },
               {
                 "t": "img",
-                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-                "cap": "MiriCanvas、ChatGPT・Claude連携の「AIコネクタ」を正式リリース"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+                "cap": "RGB MoCap 화면. 왼쪽에 원본 영상, 가운데 3D 뷰포트에 추정한 몸의 메시, 아래 타임라인에 좌우 발의 접지(Lock) 구간이 표시된다"
               },
               {
                 "t": "p",
-                "x": "中核機能であるプレゼンテーション制作は、▲メモ・議事録・企画書のテキストやリンク、またはPPTX·PDF·CSVファイルを添付すると要点を抽出してセクションや図式を構成 ▲表や数値のチャート化 ▲希望の分量に合わせたページ圧縮などに対応する。Proプランの加入者は会社や機関の書式を登録し、ブランドに合わせたデザインも作れる。Miridihの利用データ分析によると、AIコネクタでプレゼンテーションの下書き生成からダウンロードまでにかかった時間は中央値で約9分で、エディターでテンプレートから始めた場合(約73分)の8分の1程度に短縮された。"
+                "x": "바닥에 닿은 발이 미끄러지는 풋 슬라이드는 「Motion Correction」으로 AI 추정을 다시 돌리지 않고도 줄일 수 있다. Mixamo 형식 FBX, VRM, PMX 캐릭터에 최대 8개까지 리타깃할 수 있고, AI 모델 「MAMMA」는 여러 대의 고정 카메라 영상에서 최대 8명의 움직임을 추정한다."
+              },
+              {
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
               },
               {
                 "t": "p",
-                "x": "MiriCanvasは連携するAIサービスを引き続き拡大し、印刷物や実物商品の制作にもAIコネクタのデザインを適用できるよう機能を広げる計画だ。Claudeでもアドレスを入力せず検索だけで接続できるよう対応する予定だ。AIコネクタはMiriCanvasの会員であればプランに関係なく誰でも利用でき、接続方法は公式サイトの「おすすめ機能」で確認できる。"
+                "x": "전용 애드온 「RGB MoCap Bone Stream」으로 Blender 4.5 이후 버전에 실시간으로 보내고 최대 36,000 프레임까지 베이크할 수 있다. Unreal Engine용 플러그인 「RGB MoCap Connect」는 Live Link를 통해 Manny, Quinn, MetaHuman에 몸과 표정을 보낸다."
               },
               {
                 "t": "p",
-                "x": "Miridihのカン・チャンソク(Kang Chang-seok)代表は「AIの性能が上がっても、頭の中に描いたデザインを正確に言葉にするのは依然として難しい」とし、「人が作ったテンプレートの上でAIが下書きを作り、ユーザーが自ら仕上げるデザイン自動化によって、誰もが自然な仕上がりを簡単に作れるようにしたい」と述べた。"
+                "x": "실행에는 64bit Windows, 지원되는 NVIDIA GPU와 드라이버, OpenGL 4.3이 필요하다. 앱 자체는 MIT 라이선스로 무료지만 AI 모델과 체형 모델에는 각 배포처의 조건이 적용되므로, 상업적으로 쓰기 전에 모델별 조건을 확인해야 한다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "MiriCanvas AI\n在ChatGPT里做设计",
-          "body": "MiriCanvas推出AI连接器，可在ChatGPT和Claude对话框中做设计。",
-          "mini_headline": "MiriCanvas推出AI连接器",
+          "headline": "免费AI动作捕捉\nRGB MoCap 发布",
+          "body": "完全本地运行的免费应用用AI把人物视频转成3D动画，并可联动Blender和UE。",
+          "mini_headline": "免费AI动作捕捉发布",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Miridih旗下视觉传播平台“MiriCanvas”正式推出“AI连接器”，用户可在AI工具中使用MiriCanvas模板制作和编辑设计。"
+                "t": "img",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "据该公司3日介绍，基于MCP(Model Context Protocol)的AI连接器已完成在ChatGPT的官方上架，可直接从插件连接。在ChatGPT、Claude等工具中连接MiriCanvas后，输入演示文稿、卡片新闻、海报的内容，AI会理解对话语境、规划结构并推荐模板。"
-              },
-              {
-                "t": "p",
-                "x": "用户选择模板后，系统会以设计师制作的模板为基础自动完成设计初稿。简单修改可通过对话框内的“即时编辑”完成，调整结构、篇幅等复杂操作则可通过在AI对话框中输入或在MiriCanvas编辑器中完善。编辑器自主研发的AI引擎会分析图标、插画等约5000万个设计元素及风格调性，推荐合适的元素。"
+                "x": "RGB MoCap是toyxyz开发的Windows免费动作捕捉应用，可将普通相机拍摄的视频中的人物动作转为3D动画。无需动捕服或标记点，即可从1段或多段视频中估算身体动作。用户可切换使用ExMR、FlowHMR、GVHMR等研究机构公开的AI模型，与云服务不同，视频无需发送到外部即可处理。"
               },
               {
                 "t": "img",
-                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-                "cap": "MiriCanvas正式推出联动ChatGPT·Claude的“AI连接器”"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+                "cap": "RGB MoCap界面。左侧为原始视频，中间的3D视口显示估算出的身体网格，下方时间轴显示左右脚着地（Lock）的区间"
               },
               {
                 "t": "p",
-                "x": "核心功能演示文稿制作支持：▲附上备忘录、会议记录、策划书的文本或链接，或PPTX·PDF·CSV文件后，提炼要点并构成章节和图示 ▲将表格和数据可视化为图表 ▲按所需篇幅压缩页数等。Pro套餐订阅用户还可登记公司或机构的模板，制作符合品牌的设计。Miridih的使用数据分析显示，使用AI连接器从生成演示文稿初稿到下载所需时间的中位数约为9分钟，缩短至在编辑器中从模板开始时（约73分钟）的1/8左右。"
+                "x": "着地的脚发生滑动的“脚滑”问题，可通过“Motion Correction”在不重新进行AI估算的情况下加以抑制。最多可重定向到8个Mixamo格式的FBX、VRM、PMX角色；AI模型“MAMMA”可从多台固定相机的视频中估算最多8人的动作。"
+              },
+              {
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
               },
               {
                 "t": "p",
-                "x": "MiriCanvas计划持续扩大联动的AI服务，并拓展功能，使AI连接器的设计也能用于印刷品和实物商品制作。Claude中也将支持无需输入地址、仅通过搜索即可连接。AI连接器面向所有MiriCanvas注册用户开放，与套餐无关，连接方法可在官网“推荐功能”中查看。"
+                "x": "通过专用插件“RGB MoCap Bone Stream”可实时传送到Blender 4.5及以上版本，最多可烘焙36,000帧。面向Unreal Engine的插件“RGB MoCap Connect”可通过Live Link将身体和表情传送给Manny、Quinn和MetaHuman。"
               },
               {
                 "t": "p",
-                "x": "Miridih代表Kang Chang-seok表示：“即使AI性能不断提升，把脑海中构想的设计准确地用语言表达出来依然很难。”他还说：“我们将通过由AI在人工制作的模板上起草初稿、再由用户亲自完善的设计自动化，让任何人都能轻松做出自然的成果。”"
+                "x": "运行需要64bit Windows、受支持的NVIDIA GPU及驱动程序，以及OpenGL 4.3。应用本体基于MIT许可证免费提供，但AI模型和体型模型分别适用各自发布方的条款，商用前需逐一确认各模型的条款。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MiriCanvas lanza AI Connector\npara diseñar en ChatGPT y Claude",
-          "body": "MiriCanvas permite crear diseños desde la ventana de chat de ChatGPT y Claude con su AI Connector.",
-          "mini_headline": "MiriCanvas lanza AI Connector",
+          "headline": "RGB MoCap, captura gratuita\nde movimiento con AI",
+          "body": "Una app gratuita y local usa AI para convertir vídeos de personas en animación 3D y se conecta con Blender y UE.",
+          "mini_headline": "Captura de movimiento gratuita con AI",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "MiriCanvas, la plataforma de comunicación visual operada por Miridih, lanzó oficialmente 'AI Connector', que permite crear y editar diseños con plantillas de MiriCanvas desde herramientas de AI."
+                "t": "img",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "Según informó la empresa el día 3, AI Connector, basado en MCP (Model Context Protocol), completó su registro oficial en ChatGPT y puede conectarse directamente desde los plugins. Tras conectar MiriCanvas en ChatGPT, Claude u otras herramientas, el usuario introduce el contenido de una presentación, noticia en tarjetas o póster, y la AI entiende el contexto de la conversación, planifica la estructura y recomienda plantillas."
-              },
-              {
-                "t": "p",
-                "x": "Cuando el usuario elige una plantilla, se completa automáticamente un borrador de diseño basado en plantillas creadas por diseñadores. Los cambios sencillos se resuelven con 'Editar ahora' dentro del chat, y las tareas complejas, como cambiar la estructura o la extensión, pueden pulirse escribiendo en el chat de AI o en el editor de MiriCanvas. El motor de AI desarrollado por la propia empresa analiza unos 5000만 (unos cincuenta millones) de elementos de diseño, como iconos e ilustraciones, además del tono y estilo, para recomendar elementos a medida."
+                "x": "RGB MoCap, de toyxyz, es una aplicación gratuita de captura de movimiento para Windows que convierte en animación 3D los movimientos de personas grabadas con una cámara normal. Estima el movimiento corporal a partir de 1 o varios vídeos, sin trajes ni marcadores. Permite alternar entre modelos de AI publicados por instituciones de investigación, como ExMR, FlowHMR y GVHMR, y, a diferencia de los servicios en la nube, procesa los vídeos sin enviarlos al exterior."
               },
               {
                 "t": "img",
-                "src": "https://image.zdnet.co.kr/2026/12/03/02036504399c4086ac6956617ee5f2dc.png",
-                "cap": "MiriCanvas lanza oficialmente ‘AI Connector’, integrado con ChatGPT y Claude"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+                "cap": "Pantalla de RGB MoCap. A la izquierda, el vídeo original; en el visor 3D central, la malla corporal estimada; y en la línea de tiempo inferior, los intervalos de contacto con el suelo (Lock) de los pies izquierdo y derecho"
               },
               {
                 "t": "p",
-                "x": "La función principal, la creación de presentaciones, permite ▲extraer los puntos clave al adjuntar texto o enlaces de notas, actas o propuestas, o archivos PPTX·PDF·CSV, y organizarlos en secciones y diagramas ▲visualizar tablas y cifras en gráficos ▲comprimir las páginas a la extensión deseada. Los suscriptores del plan Pro pueden registrar formatos de su empresa o institución para obtener diseños adaptados a su marca. Según el análisis de datos de uso de Miridih, la mediana del tiempo desde generar un borrador de presentación hasta descargarlo con AI Connector fue de unos 9 minutos, alrededor de 1/8 del tiempo necesario al empezar con una plantilla en el editor (unos 73 minutos)."
+                "x": "El deslizamiento de los pies apoyados en el suelo puede reducirse con Motion Correction sin repetir la estimación de la AI. El movimiento puede redirigirse a hasta 8 personajes FBX en formato Mixamo, VRM y PMX, y el modelo de AI MAMMA estima los movimientos de hasta 8 personas a partir de vídeos de varias cámaras fijas."
+              },
+              {
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
               },
               {
                 "t": "p",
-                "x": "MiriCanvas planea seguir ampliando los servicios de AI integrados y extender las funciones para que los diseños de AI Connector también se apliquen a impresos y productos físicos. También permitirá conectarse desde Claude solo con una búsqueda, sin introducir una dirección. AI Connector está disponible para cualquier usuario registrado en MiriCanvas, sin importar su plan, y el método de conexión puede consultarse en la sección 'Funciones recomendadas' del sitio oficial."
+                "x": "Con el complemento RGB MoCap Bone Stream, los datos se envían en tiempo real a Blender 4.5 o posterior, y se pueden hornear hasta 36,000 fotogramas. El plugin RGB MoCap Connect para Unreal Engine envía el cuerpo y las expresiones faciales a Manny, Quinn y MetaHuman a través de Live Link."
               },
               {
                 "t": "p",
-                "x": "Kang Chang-seok, director ejecutivo de Miridih, afirmó: “Aunque el rendimiento de la AI mejore, sigue siendo difícil expresar con precisión en palabras el diseño que uno imagina”, y añadió: “Con una automatización del diseño en la que la AI hace el borrador sobre plantillas creadas por personas y el usuario lo pule, haremos que cualquiera pueda crear resultados naturales con facilidad”."
+                "x": "Requiere Windows de 64bit, una GPU de NVIDIA compatible con su controlador y OpenGL 4.3. La aplicación es gratuita bajo licencia MIT, pero los modelos de AI y los modelos corporales están sujetos a las condiciones de sus respectivos distribuidores, por lo que hay que revisar las condiciones de cada modelo antes de un uso comercial."
               }
             ]
           }
@@ -777,15 +405,829 @@
       }
     },
     {
-      "id": "figma-design-system-drift",
+      "id": "ai2-molmo3-3d-grounding",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Figma, 에이전트를\n디자인 시스템에 묶기",
-      "body": "Figma가 코딩 에이전트를 실제 컴포넌트·변수·토큰에 묶는 법을 설명했다.",
-      "mini_headline": "Figma, 디자인 시스템 드리프트",
+      "headline": "Ai2 Molmo 3\n3D 그라운딩 오픈 VLM",
+      "body": "Ai2가 3D 장면을 추론하는 오픈 Molmo 3을 데이터·코드와 함께 내놨다.",
+      "mini_headline": "Molmo 3, 3D 그라운딩 추가",
+      "tool": "KeyShot",
+      "source": "Ai2 / Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "accent": "#3b6bff",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+          },
+          {
+            "t": "p",
+            "x": "Ai2가 오픈 가중치·데이터·코드를 갖춘 비전-언어 모델 제품군 Molmo 3을 공개했다. Molmo 3은 장면 기하 이해와 3D 그라운딩, 공간·체화 추론을 하나로 묶었고, Molmo 2의 일반 이미지·영상 이해 능력도 그대로 유지한다."
+          },
+          {
+            "t": "p",
+            "x": "Molmo 3은 물체까지 거리를 추정하고 표면 방향을 파악한다. 카메라 시점이 달라도 같은 지점을 찾아내며, 그 지점이 가려졌는지도 알아챈다. 자연어 설명만 주면 점, 세그멘테이션 마스크, 3D 바운딩 박스로 물체를 짚어낸다. 주전자 사진을 넣으면 잡을 지점과 움직일 방향까지 담아 사용법을 보여주는 식이다."
+          },
+          {
+            "t": "video",
+            "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+          },
+          {
+            "t": "p",
+            "x": "Ai2 자체 평가에서 Molmo 3은 point-to-depth와 point-to-normal 예측에서 Gemini 4 Argon, GPT-6 Astra 등 폐쇄형 모델을 앞섰다. Depth-Eval 점수는 Molmo 3 8B 모델이 83.0점으로, Gemini 4 Argon의 62.0점보다 높았다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+            "cap": "Molmo 3의 마스크 디코더. 특수 마스크 토큰이 쿼리를 내고, 이 쿼리를 여러 스케일의 이미지 특징과 대조해 점수를 매긴다."
+          },
+          {
+            "t": "p",
+            "x": "Ai2는 사람의 주석과 합성 생성, 데이터 큐레이션으로 새 데이터셋 11종을 만들고 고유 학습 예제 22.32M 개를 썼다. Molmo 3 4B, 8B 모델과 학습 데이터, 학습 코드를 함께 공개한다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Ai2's Molmo 3 brings 3D\ngrounding to an open VLM",
+          "body": "Ai2's open Molmo 3 can ground and reason about 3D scenes from images, with training data and code released.",
+          "mini_headline": "Molmo 3 adds 3D grounding",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+              },
+              {
+                "t": "p",
+                "x": "We're introducing Molmo 3, a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning while retaining Molmo 2's general image and video understanding capabilities."
+              },
+              {
+                "t": "p",
+                "x": "Molmo 3 can estimate the distance to an object, identify the orientation of a surface, and locate the same point across different camera views, even recognizing when that point is concealed. It can also identify objects from natural-language descriptions using points, segmentation masks, or 3D bounding boxes. Given photos of a kettle, for instance, Molmo 3 can show you how to use it, including points to grab and directions to move it in."
+              },
+              {
+                "t": "video",
+                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+              },
+              {
+                "t": "p",
+                "x": "In Ai2's evaluations, Molmo 3 outperforms closed models including Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction. On Depth-Eval, Molmo 3 8B scores 83.0, compared with 62.0 for Gemini 4 Argon."
+              },
+              {
+                "t": "img",
+                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+                "cap": "Molmo 3’s mask decoder. A special mask token supplies queries that are scored against image features at several scales."
+              },
+              {
+                "t": "p",
+                "x": "Ai2 built 11 new datasets using human annotation, synthetic generation, and data curation, drawing on 22.32 million unique training examples. It is releasing Molmo 3 4B and 8B along with the data used to train them, and the training code."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Ai2 Molmo 3\n3D 그라운딩 오픈 VLM",
+          "body": "Ai2가 3D 장면을 추론하는 오픈 Molmo 3을 데이터·코드와 함께 내놨다.",
+          "mini_headline": "Molmo 3, 3D 그라운딩 추가",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+              },
+              {
+                "t": "p",
+                "x": "Ai2가 오픈 가중치·데이터·코드를 갖춘 비전-언어 모델 제품군 Molmo 3을 공개했다. Molmo 3은 장면 기하 이해와 3D 그라운딩, 공간·체화 추론을 하나로 묶었고, Molmo 2의 일반 이미지·영상 이해 능력도 그대로 유지한다."
+              },
+              {
+                "t": "p",
+                "x": "Molmo 3은 물체까지 거리를 추정하고 표면 방향을 파악한다. 카메라 시점이 달라도 같은 지점을 찾아내며, 그 지점이 가려졌는지도 알아챈다. 자연어 설명만 주면 점, 세그멘테이션 마스크, 3D 바운딩 박스로 물체를 짚어낸다. 주전자 사진을 넣으면 잡을 지점과 움직일 방향까지 담아 사용법을 보여주는 식이다."
+              },
+              {
+                "t": "video",
+                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Ai2 자체 평가에서 Molmo 3은 point-to-depth와 point-to-normal 예측에서 Gemini 4 Argon, GPT-6 Astra 등 폐쇄형 모델을 앞섰다. Depth-Eval 점수는 Molmo 3 8B 모델이 83.0점으로, Gemini 4 Argon의 62.0점보다 높았다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+                "cap": "Molmo 3의 마스크 디코더. 특수 마스크 토큰이 쿼리를 내고, 이 쿼리를 여러 스케일의 이미지 특징과 대조해 점수를 매긴다."
+              },
+              {
+                "t": "p",
+                "x": "Ai2는 사람의 주석과 합성 생성, 데이터 큐레이션으로 새 데이터셋 11종을 만들고 고유 학습 예제 22.32M 개를 썼다. Molmo 3 4B, 8B 모델과 학습 데이터, 학습 코드를 함께 공개한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Ai2のMolmo 3\nVLMが3Dグラウンディング",
+          "body": "Ai2のMolmo 3は画像から3D空間を推論でき、学習データとコードも公開された。",
+          "mini_headline": "Molmo 3が3Dグラウンディングに対応",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+              },
+              {
+                "t": "p",
+                "x": "オープンなウェイト、データ、コードを備えたビジョン言語モデル群Molmo 3を発表する。シーンの幾何理解、3Dグラウンディング、空間推論と身体性推論を統合しつつ、Molmo 2の汎用的な画像・動画理解能力も維持している。"
+              },
+              {
+                "t": "p",
+                "x": "Molmo 3は物体までの距離を推定し、表面の向きを判別し、異なるカメラ視点で同じ点を特定でき、その点が隠れている場合もそれを認識する。自然言語の説明から、点、セグメンテーションマスク、3Dバウンディングボックスを使って物体を特定することもできる。たとえばやかんの写真を与えると、Molmo 3はつかむ位置や動かす方向を含めて使い方を示せる。"
+              },
+              {
+                "t": "video",
+                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Ai2の評価では、Molmo 3はpoint-to-depthとpoint-to-normalの予測でGemini 4 ArgonやGPT-6 Astraなどのクローズドモデルを上回った。Depth-EvalではMolmo 3 8B が83.0を記録し、Gemini 4 Argonは62.0だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+                "cap": "Molmo 3のマスクデコーダー。特殊なマスクトークンがクエリを供給し、そのクエリは複数スケールの画像特徴と照合してスコア付けされる。"
+              },
+              {
+                "t": "p",
+                "x": "Ai2は人手によるアノテーション、合成生成、データキュレーションを用いて11の新しいデータセットを構築し、22.32M 件の固有の学習例を活用した。Molmo 3の4B と8B のモデルを、学習に使ったデータと学習コードとともに公開する。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Ai2发布Molmo 3\n开放VLM支持3D定位",
+          "body": "Ai2开放的Molmo 3能基于图像对3D场景进行定位与推理，并公开了训练数据和代码。",
+          "mini_headline": "Molmo 3新增3D定位",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+              },
+              {
+                "t": "p",
+                "x": "我们推出Molmo 3，这是一个权重、数据和代码均开放的视觉-语言模型系列，集场景几何理解、3D定位以及空间与具身推理于一体，同时保留了Molmo 2的通用图像和视频理解能力。"
+              },
+              {
+                "t": "p",
+                "x": "Molmo 3能估算到物体的距离、识别表面朝向，并在不同相机视角中定位同一个点，甚至能识别该点何时被遮挡。它还能根据自然语言描述，用点、分割掩码或3D边界框来识别物体。例如，给出水壶的照片，Molmo 3可以演示其用法，包括抓握位置和移动方向。"
+              },
+              {
+                "t": "video",
+                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+              },
+              {
+                "t": "p",
+                "x": "在Ai2的评测中，Molmo 3在point-to-depth和point-to-normal预测上超过了Gemini 4 Argon和GPT-6 Astra等闭源模型。在Depth-Eval上，Molmo 3 8B 得分83.0，而Gemini 4 Argon为62.0。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+                "cap": "Molmo 3的掩码解码器。一个特殊的掩码token提供查询，这些查询与多个尺度的图像特征进行比对打分。"
+              },
+              {
+                "t": "p",
+                "x": "Ai2通过人工标注、合成生成和数据整理构建了11个新数据集，共使用22.32M 个独特训练样本。Ai2将发布Molmo 3 4B 和8B 模型，以及训练所用数据和训练代码。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Molmo 3 de Ai2 añade grounding\n3D a un VLM abierto",
+          "body": "Ai2 publica Molmo 3, un modelo abierto que ubica y razona sobre escenas 3D desde imágenes, con sus datos y código.",
+          "mini_headline": "Molmo 3 suma grounding 3D",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+              },
+              {
+                "t": "p",
+                "x": "Presentamos Molmo 3, una familia de modelos de visión y lenguaje con pesos, datos y código abiertos que reúne la comprensión de la geometría de escenas, el grounding 3D y el razonamiento espacial y corporizado, sin perder las capacidades generales de comprensión de imágenes y vídeo de Molmo 2."
+              },
+              {
+                "t": "p",
+                "x": "Molmo 3 puede estimar la distancia a un objeto, identificar la orientación de una superficie y localizar el mismo punto en distintas vistas de cámara, incluso reconociendo cuándo ese punto está oculto. También puede identificar objetos a partir de descripciones en lenguaje natural mediante puntos, máscaras de segmentación o cajas delimitadoras 3D. Por ejemplo, con fotos de una tetera, Molmo 3 puede mostrar cómo usarla, incluidos los puntos por donde agarrarla y las direcciones en que moverla."
+              },
+              {
+                "t": "video",
+                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+              },
+              {
+                "t": "p",
+                "x": "En las evaluaciones de Ai2, Molmo 3 supera a modelos cerrados como Gemini 4 Argon y GPT-6 Astra en la predicción point-to-depth y point-to-normal. En Depth-Eval, Molmo 3 8B obtiene 83.0, frente a 62.0 de Gemini 4 Argon."
+              },
+              {
+                "t": "img",
+                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+                "cap": "El decodificador de máscaras de Molmo 3. Un token de máscara especial aporta consultas que se puntúan frente a las características de la imagen a varias escalas."
+              },
+              {
+                "t": "p",
+                "x": "Ai2 creó 11 nuevos conjuntos de datos mediante anotación humana, generación sintética y curación de datos, a partir de 22.32 millones de ejemplos de entrenamiento únicos. Publica Molmo 3 4B y 8B junto con los datos usados para entrenarlos y el código de entrenamiento."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Ai2 Molmo 3\n3D 그라운딩 오픈 VLM",
+          "body": "Ai2가 3D 장면을 추론하는 오픈 Molmo 3과 데이터·코드를 공개했다.",
+          "mini_headline": "Molmo 3, 3D 그라운딩 추가",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+              },
+              {
+                "t": "p",
+                "x": "오픈 가중치·데이터·코드를 갖춘 비전-언어 모델 제품군 Molmo 3을 소개한다. Molmo 3은 장면 기하 이해, 3D 그라운딩, 공간·체화 추론을 하나로 묶으면서 Molmo 2의 일반 이미지·영상 이해 능력도 유지한다."
+              },
+              {
+                "t": "p",
+                "x": "Molmo 3은 물체까지의 거리를 추정하고, 표면의 방향을 파악하며, 서로 다른 카메라 시점에서 같은 지점을 찾아내고, 그 지점이 가려진 경우까지 알아챈다. 자연어 설명을 바탕으로 점, 세그멘테이션 마스크, 3D 바운딩 박스로 물체를 식별할 수도 있다. 예컨대 주전자 사진을 주면 Molmo 3은 잡을 지점과 움직일 방향을 포함해 사용법을 보여준다."
+              },
+              {
+                "t": "video",
+                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Ai2의 평가에서 Molmo 3은 point-to-depth와 point-to-normal 예측에서 Gemini 4 Argon, GPT-6 Astra 등 폐쇄형 모델을 앞섰다. Depth-Eval에서 Molmo 3 8B 모델은 83.0점으로, Gemini 4 Argon의 62.0점보다 높았다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+                "cap": "Molmo 3의 마스크 디코더. 특수 마스크 토큰이 쿼리를 제공하고, 이 쿼리는 여러 스케일의 이미지 특징과 대조해 점수를 매긴다."
+              },
+              {
+                "t": "p",
+                "x": "Ai2는 사람의 주석, 합성 생성, 데이터 큐레이션으로 새 데이터셋 11종을 만들었으며, 고유 학습 예제 22.32M 개를 활용했다. Molmo 3 4B, 8B 모델과 학습에 쓴 데이터, 학습 코드를 함께 공개한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Ai2のMolmo 3\nVLMが3Dグラウンディング",
+          "body": "Ai2のMolmo 3は画像から3D空間を推論でき、学習データとコードも公開された。",
+          "mini_headline": "Molmo 3が3Dグラウンディングに対応",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+              },
+              {
+                "t": "p",
+                "x": "オープンなウェイト、データ、コードを備えたビジョン言語モデル群Molmo 3を発表する。シーンの幾何理解、3Dグラウンディング、空間推論と身体性推論を統合しつつ、Molmo 2の汎用的な画像・動画理解能力も維持している。"
+              },
+              {
+                "t": "p",
+                "x": "Molmo 3は物体までの距離を推定し、表面の向きを判別し、異なるカメラ視点で同じ点を特定でき、その点が隠れている場合もそれを認識する。自然言語の説明から、点、セグメンテーションマスク、3Dバウンディングボックスを使って物体を特定することもできる。たとえばやかんの写真を与えると、Molmo 3はつかむ位置や動かす方向を含めて使い方を示せる。"
+              },
+              {
+                "t": "video",
+                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Ai2の評価では、Molmo 3はpoint-to-depthとpoint-to-normalの予測でGemini 4 ArgonやGPT-6 Astraなどのクローズドモデルを上回った。Depth-EvalではMolmo 3 8B が83.0を記録し、Gemini 4 Argonは62.0だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+                "cap": "Molmo 3のマスクデコーダー。特殊なマスクトークンがクエリを供給し、そのクエリは複数スケールの画像特徴と照合してスコア付けされる。"
+              },
+              {
+                "t": "p",
+                "x": "Ai2は人手によるアノテーション、合成生成、データキュレーションを用いて11の新しいデータセットを構築し、22.32M 件の固有の学習例を活用した。Molmo 3の4B と8B のモデルを、学習に使ったデータと学習コードとともに公開する。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Ai2发布Molmo 3\n开放VLM支持3D定位",
+          "body": "Ai2开放的Molmo 3能基于图像对3D场景进行定位与推理，并公开了训练数据和代码。",
+          "mini_headline": "Molmo 3新增3D定位",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+              },
+              {
+                "t": "p",
+                "x": "我们推出Molmo 3，这是一个权重、数据和代码均开放的视觉-语言模型系列，集场景几何理解、3D定位以及空间与具身推理于一体，同时保留了Molmo 2的通用图像和视频理解能力。"
+              },
+              {
+                "t": "p",
+                "x": "Molmo 3能估算到物体的距离、识别表面朝向，并在不同相机视角中定位同一个点，甚至能识别该点何时被遮挡。它还能根据自然语言描述，用点、分割掩码或3D边界框来识别物体。例如，给出水壶的照片，Molmo 3可以演示其用法，包括抓握位置和移动方向。"
+              },
+              {
+                "t": "video",
+                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+              },
+              {
+                "t": "p",
+                "x": "在Ai2的评测中，Molmo 3在point-to-depth和point-to-normal预测上超过了Gemini 4 Argon和GPT-6 Astra等闭源模型。在Depth-Eval上，Molmo 3 8B 得分83.0，而Gemini 4 Argon为62.0。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+                "cap": "Molmo 3的掩码解码器。一个特殊的掩码token提供查询，这些查询与多个尺度的图像特征进行比对打分。"
+              },
+              {
+                "t": "p",
+                "x": "Ai2通过人工标注、合成生成和数据整理构建了11个新数据集，共使用22.32M 个独特训练样本。Ai2将发布Molmo 3 4B 和8B 模型，以及训练所用数据和训练代码。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Molmo 3 de Ai2 añade grounding\n3D a un VLM abierto",
+          "body": "Ai2 publica Molmo 3, un modelo abierto que ubica y razona sobre escenas 3D desde imágenes, con sus datos y código.",
+          "mini_headline": "Molmo 3 suma grounding 3D",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+              },
+              {
+                "t": "p",
+                "x": "Presentamos Molmo 3, una familia de modelos de visión y lenguaje con pesos, datos y código abiertos que reúne la comprensión de la geometría de escenas, el grounding 3D y el razonamiento espacial y corporizado, sin perder las capacidades generales de comprensión de imágenes y vídeo de Molmo 2."
+              },
+              {
+                "t": "p",
+                "x": "Molmo 3 puede estimar la distancia a un objeto, identificar la orientación de una superficie y localizar el mismo punto en distintas vistas de cámara, incluso reconociendo cuándo ese punto está oculto. También puede identificar objetos a partir de descripciones en lenguaje natural mediante puntos, máscaras de segmentación o cajas delimitadoras 3D. Por ejemplo, con fotos de una tetera, Molmo 3 puede mostrar cómo usarla, incluidos los puntos por donde agarrarla y las direcciones en que moverla."
+              },
+              {
+                "t": "video",
+                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+              },
+              {
+                "t": "p",
+                "x": "En las evaluaciones de Ai2, Molmo 3 supera a modelos cerrados como Gemini 4 Argon y GPT-6 Astra en la predicción point-to-depth y point-to-normal. En Depth-Eval, Molmo 3 8B obtiene 83.0, frente a 62.0 de Gemini 4 Argon."
+              },
+              {
+                "t": "img",
+                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+                "cap": "El decodificador de máscaras de Molmo 3. Un token de máscara especial aporta consultas que se puntúan frente a las características de la imagen a varias escalas."
+              },
+              {
+                "t": "p",
+                "x": "Ai2 creó 11 nuevos conjuntos de datos mediante anotación humana, generación sintética y curación de datos, a partir de 22.32 millones de ejemplos de entrenamiento únicos. Publica Molmo 3 4B y 8B junto con los datos usados para entrenarlos y el código de entrenamiento."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "kanagawa-kiki-ai-drawing-check",
+      "source_lang": "ja",
+      "eyebrow": "AI NEWS",
+      "headline": "가나가와기기공업이\nAI 도면 검사 앱 도입",
+      "body": "액셀라테크놀로지 AI 앱이 과거 승인 도면·숙련자 기준에 비춰 차이를 짚는다.",
+      "mini_headline": "AI 도면 검사 앱 도입",
+      "tool": "Text-to-CAD",
+      "source": "MONOist (ITmedia)",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+          },
+          {
+            "t": "p",
+            "x": "액셀라테크놀로지는 2026년 12월 2일, 가나가와기기공업 기술개발부가 도면 검사 전용 AI 앱을 도입했다고 발표했다. 기업 지식과 AI(인공지능)를 결합한 플랫폼 「SolutionDesk」 기반 앱이다. 과거 승인 도면과 사양서뿐 아니라 숙련자의 점검 방법과 설계 판단 기준까지 지식으로 쓴다. 멀티모달 생성형 AI가 도면의 문자/수치 정보와 이미지 정보를 함께 다루며 차이와 불일치, 기재 누락 후보를 짚어 준다."
+          },
+          {
+            "t": "p",
+            "x": "산업용 스트레이너와 필터를 만드는 가나가와기기공업은 사양서 작성 건수가 많은 날이면 1일 약 20건에 이른다. 지금까지는 담당자가 납품 도면을 승인 도면, 고객 사양서 등과 눈으로 대조하느라 확인 작업에 시간과 품이 많이 들었다."
+          },
+          {
+            "t": "img",
+            "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+            "cap": "ArcSuite와 SolutionDesk를 연계한 설계 자산 활용 구조"
+          },
+          {
+            "t": "p",
+            "x": "설계 데이터 원본 관리와 승인 워크플로는 지금처럼 문서관리 시스템 「ArcSuite」가 맡고, SolutionDesk는 애드온으로 붙는다. 대조와 차이 추출은 AI가 하고, 변경이 타당한지·수정이 필요한지는 담당자가 최종 판단한다. 문자/수치 정보 비교에선 형식, 압력, 유량 등이 맞는지 확인하고, 이미지 정보 비교에선 도면에서 바뀐 부분을 뽑아낸다."
+          },
+          {
+            "t": "img",
+            "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+            "cap": "설계 도면 이미지 비교 화면"
+          },
+          {
+            "t": "p",
+            "x": "앞으로 대상 도면과 점검 항목을 늘리고, 과거 안건의 설계 지식 검색, 유사 패턴 AI 분석, 납품 도면·사양서 작성 지원 등으로 넓히는 방안도 검토한다."
+          }
+        ]
+      },
+      "text": {
+        "ja": {
+          "headline": "神奈川機器工業が\nAI検図アプリ導入",
+          "body": "アクセラテクノロジのAIアプリが過去の承認図面や熟練者の判断基準と照合し、図面の差異を探す。",
+          "mini_headline": "AI検図アプリ導入",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+              },
+              {
+                "t": "p",
+                "x": "アクセラテクノロジは2026年12月2日、企業のナレッジとAI（人工知能）を組み合わせたプラットフォーム「SolutionDesk」を用いた検図業務専用のAIアプリを、神奈川機器工業の技術開発部が導入したと発表した。過去の承認済み図面や仕様書に加え、熟練者のチェック方法や設計上の判断基準をナレッジとして活用。マルチモーダル生成AIが図面の文字／数値情報と画像情報を統合して扱い、差異や不整合、記載漏れの候補を提示する。"
+              },
+              {
+                "t": "p",
+                "x": "産業用ストレーナやフィルターを手掛ける神奈川機器工業では、仕様書の作成件数が多い日で1日約20件に上る。従来は担当者が目視で納入図と承認済み図面や客先仕様書などを照合しており、確認作業に多くの時間と手間を要していた。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+                "cap": "ArcSuiteとSolutionDeskの連携による設計資産活用の仕組み"
+              },
+              {
+                "t": "p",
+                "x": "設計データの原本管理や承認ワークフローは従来通り文書管理システム「ArcSuite」が担い、SolutionDeskをアドオンとして連携。AIが照合と差異の抽出を行い、担当者が変更の妥当性や修正の必要性を最終判断する。文字／数値情報の比較では型式や圧力、流量などの整合性を確認し、画像情報の比較では図面上の変更箇所を抽出する。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+                "cap": "設計図面の画像比較画面"
+              },
+              {
+                "t": "p",
+                "x": "今後は対象図面やチェック項目の拡充を進め、過去案件の設計ナレッジ検索や類似パターンのAI分析、納入図や仕様書の作成支援などへの展開も視野に入れる。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Kanagawa Kiki Kogyo adopts\nan AI drawing-check app",
+          "body": "Accela Technology's AI app compares drawings with past approved drawings and experts' criteria to find differences.",
+          "mini_headline": "AI drawing-check app adopted",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+              },
+              {
+                "t": "p",
+                "x": "On December 2, 2026, Accela Technology announced that the technology development department of Kanagawa Kiki Kogyo has adopted an AI app dedicated to drawing checks, built on SolutionDesk, a platform that combines corporate knowledge with AI (artificial intelligence). Along with past approved drawings and specifications, it uses experts' checking methods and design criteria as knowledge. Multimodal generative AI handles a drawing's text/numerical information and image information together and presents candidate differences, inconsistencies and omissions."
+              },
+              {
+                "t": "p",
+                "x": "At Kanagawa Kiki Kogyo, which makes industrial strainers and filters, the number of specifications created reaches about 20 in 1 day on busy days. Staff previously checked delivery drawings against approved drawings, customer specifications and other documents by eye, which took a great deal of time and effort."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+                "cap": "How ArcSuite and SolutionDesk work together to put design assets to use"
+              },
+              {
+                "t": "p",
+                "x": "The document management system ArcSuite continues to handle master design data and approval workflows, with SolutionDesk connected as an add-on. AI performs the comparison and extracts differences, and staff make the final call on whether changes are valid and whether corrections are needed. The text/numerical comparison checks the consistency of model numbers, pressure, flow rate and similar items, while the image comparison extracts changed areas on the drawing."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+                "cap": "Image comparison screen for design drawings"
+              },
+              {
+                "t": "p",
+                "x": "Going forward, the company plans to expand the drawings and check items covered, and is also considering uses such as searching design knowledge from past projects, AI analysis of similar patterns, and support for creating delivery drawings and specifications."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "가나가와기기공업이\nAI 도면 검사 앱 도입",
+          "body": "액셀라테크놀로지 AI 앱이 과거 승인 도면·숙련자 기준에 비춰 차이를 짚는다.",
+          "mini_headline": "AI 도면 검사 앱 도입",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+              },
+              {
+                "t": "p",
+                "x": "액셀라테크놀로지는 2026년 12월 2일, 가나가와기기공업 기술개발부가 도면 검사 전용 AI 앱을 도입했다고 발표했다. 기업 지식과 AI(인공지능)를 결합한 플랫폼 「SolutionDesk」 기반 앱이다. 과거 승인 도면과 사양서뿐 아니라 숙련자의 점검 방법과 설계 판단 기준까지 지식으로 쓴다. 멀티모달 생성형 AI가 도면의 문자/수치 정보와 이미지 정보를 함께 다루며 차이와 불일치, 기재 누락 후보를 짚어 준다."
+              },
+              {
+                "t": "p",
+                "x": "산업용 스트레이너와 필터를 만드는 가나가와기기공업은 사양서 작성 건수가 많은 날이면 1일 약 20건에 이른다. 지금까지는 담당자가 납품 도면을 승인 도면, 고객 사양서 등과 눈으로 대조하느라 확인 작업에 시간과 품이 많이 들었다."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+                "cap": "ArcSuite와 SolutionDesk를 연계한 설계 자산 활용 구조"
+              },
+              {
+                "t": "p",
+                "x": "설계 데이터 원본 관리와 승인 워크플로는 지금처럼 문서관리 시스템 「ArcSuite」가 맡고, SolutionDesk는 애드온으로 붙는다. 대조와 차이 추출은 AI가 하고, 변경이 타당한지·수정이 필요한지는 담당자가 최종 판단한다. 문자/수치 정보 비교에선 형식, 압력, 유량 등이 맞는지 확인하고, 이미지 정보 비교에선 도면에서 바뀐 부분을 뽑아낸다."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+                "cap": "설계 도면 이미지 비교 화면"
+              },
+              {
+                "t": "p",
+                "x": "앞으로 대상 도면과 점검 항목을 늘리고, 과거 안건의 설계 지식 검색, 유사 패턴 AI 분석, 납품 도면·사양서 작성 지원 등으로 넓히는 방안도 검토한다."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "神奈川机器工业\n引入AI图纸审核应用",
+          "body": "Accela Technology的AI应用对照已批准图纸和专家标准，找出图纸差异。",
+          "mini_headline": "引入AI图纸审核应用",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Accela Technology于2026年12月2日宣布，神奈川机器工业技术开发部已引入基于平台“SolutionDesk”的图纸审核专用AI应用，该平台将企业知识与AI（人工智能）相结合。除过往已批准的图纸和规格书外，该应用还将资深人员的检查方法和设计判断标准作为知识加以利用。多模态生成式AI统一处理图纸中的文字/数值信息和图像信息，提示差异、不一致及漏记的候选项。"
+              },
+              {
+                "t": "p",
+                "x": "神奈川机器工业生产工业用过滤器和滤网，规格书编制量多的时候1天约达20份。过去由负责人员目测将交付图纸与已批准图纸、客户规格书等进行对照，确认工作耗费大量时间和精力。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+                "cap": "ArcSuite与SolutionDesk联动实现设计资产利用的机制"
+              },
+              {
+                "t": "p",
+                "x": "设计数据的原始管理和审批工作流仍由文档管理系统“ArcSuite”负责，SolutionDesk作为附加组件与其联动。AI负责对照和提取差异，由负责人员最终判断变更是否合理、是否需要修改。文字/数值信息比对会检查型号、压力、流量等的一致性，图像信息比对则提取图纸上的变更部分。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+                "cap": "设计图纸的图像比对界面"
+              },
+              {
+                "t": "p",
+                "x": "今后将扩充适用图纸和检查项目，并考虑拓展到过往项目的设计知识检索、相似模式的AI分析以及交付图纸和规格书的编制支持等领域。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Kanagawa Kiki Kogyo adopta\napp de AI para revisar planos",
+          "body": "La app de AI de Accela Technology coteja planos con los ya aprobados y el criterio experto para hallar diferencias.",
+          "mini_headline": "App de AI para revisar planos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+              },
+              {
+                "t": "p",
+                "x": "El 2 de diciembre de 2026, Accela Technology anunció que el departamento de desarrollo técnico de Kanagawa Kiki Kogyo ha adoptado una app de AI dedicada a la revisión de planos, basada en SolutionDesk, una plataforma que combina el conocimiento corporativo con la AI (inteligencia artificial). Además de planos y especificaciones aprobados anteriormente, aprovecha como conocimiento los métodos de revisión de los expertos y los criterios de diseño. Una AI generativa multimodal trata de forma integrada la información textual/numérica y la información de imagen de los planos, y presenta posibles diferencias, incoherencias y omisiones."
+              },
+              {
+                "t": "p",
+                "x": "En Kanagawa Kiki Kogyo, que fabrica coladores y filtros industriales, los días de más trabajo se elaboran unas 20 especificaciones en 1 día. Antes, el personal cotejaba a simple vista los planos de entrega con los planos aprobados y las especificaciones del cliente, lo que exigía mucho tiempo y esfuerzo."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+                "cap": "Esquema del aprovechamiento de activos de diseño mediante la integración de ArcSuite y SolutionDesk"
+              },
+              {
+                "t": "p",
+                "x": "La gestión de los originales de los datos de diseño y los flujos de aprobación siguen a cargo del sistema de gestión documental ArcSuite, con SolutionDesk integrado como complemento. La AI realiza el cotejo y la extracción de diferencias, y el personal decide en última instancia si los cambios son válidos y si hacen falta correcciones. La comparación de información textual/numérica verifica la coherencia de modelos, presión, caudal y otros datos, y la comparación de imágenes extrae las zonas modificadas del plano."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+                "cap": "Pantalla de comparación de imágenes de planos de diseño"
+              },
+              {
+                "t": "p",
+                "x": "En adelante, se ampliarán los planos y elementos de revisión cubiertos, y se contempla extender el uso a la búsqueda de conocimiento de diseño de proyectos anteriores, el análisis con AI de patrones similares y el apoyo a la elaboración de planos de entrega y especificaciones."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Kanagawa Kiki Kogyo adopts\nan AI drawing-check app",
+          "body": "Accela Technology's AI app compares drawings with past approved drawings and experts' criteria to find differences.",
+          "mini_headline": "AI drawing-check app adopted",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+              },
+              {
+                "t": "p",
+                "x": "On December 2, 2026, Accela Technology announced that the technology development department of Kanagawa Kiki Kogyo has adopted an AI app dedicated to drawing checks, built on SolutionDesk, a platform that combines corporate knowledge with AI (artificial intelligence). Along with past approved drawings and specifications, it uses experts' checking methods and design criteria as knowledge. Multimodal generative AI handles a drawing's text/numerical information and image information together and presents candidate differences, inconsistencies and omissions."
+              },
+              {
+                "t": "p",
+                "x": "At Kanagawa Kiki Kogyo, which makes industrial strainers and filters, the number of specifications created reaches about 20 in 1 day on busy days. Staff previously checked delivery drawings against approved drawings, customer specifications and other documents by eye, which took a great deal of time and effort."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+                "cap": "How ArcSuite and SolutionDesk work together to put design assets to use"
+              },
+              {
+                "t": "p",
+                "x": "The document management system ArcSuite continues to handle master design data and approval workflows, with SolutionDesk connected as an add-on. AI performs the comparison and extracts differences, and staff make the final call on whether changes are valid and whether corrections are needed. The text/numerical comparison checks the consistency of model numbers, pressure, flow rate and similar items, while the image comparison extracts changed areas on the drawing."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+                "cap": "Image comparison screen for design drawings"
+              },
+              {
+                "t": "p",
+                "x": "Going forward, the company plans to expand the drawings and check items covered, and is also considering uses such as searching design knowledge from past projects, AI analysis of similar patterns, and support for creating delivery drawings and specifications."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "가나가와기기공업이\nAI 도면 검사 앱 도입",
+          "body": "액셀라테크놀로지 AI 앱이 과거 승인 도면·숙련자 기준과 대조해 차이를 찾는다.",
+          "mini_headline": "AI 도면 검사 앱 도입",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+              },
+              {
+                "t": "p",
+                "x": "액셀라테크놀로지는 2026년 12월 2일, 기업 지식과 AI(인공지능)를 결합한 플랫폼 「SolutionDesk」 기반의 도면 검사 전용 AI 앱을 가나가와기기공업 기술개발부가 도입했다고 발표했다. 과거 승인 도면과 사양서에 더해 숙련자의 점검 방법과 설계 판단 기준을 지식으로 활용한다. 멀티모달 생성형 AI가 도면의 문자/수치 정보와 이미지 정보를 통합해 다루고, 차이와 불일치, 기재 누락 후보를 제시한다."
+              },
+              {
+                "t": "p",
+                "x": "산업용 스트레이너와 필터를 만드는 가나가와기기공업은 사양서 작성 건수가 많은 날에는 1일 약 20건에 이른다. 그동안은 담당자가 납품 도면을 승인 도면, 고객 사양서 등과 눈으로 대조해 확인 작업에 많은 시간과 품이 들었다."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+                "cap": "ArcSuite와 SolutionDesk 연계를 통한 설계 자산 활용 구조"
+              },
+              {
+                "t": "p",
+                "x": "설계 데이터 원본 관리와 승인 워크플로는 지금처럼 문서관리 시스템 「ArcSuite」가 맡고, SolutionDesk를 애드온으로 연계한다. AI가 대조와 차이 추출을 맡고, 담당자가 변경의 타당성과 수정 필요 여부를 최종 판단한다. 문자/수치 정보 비교에서는 형식, 압력, 유량 등의 정합성을 확인하고, 이미지 정보 비교에서는 도면상의 변경 부분을 추출한다."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+                "cap": "설계 도면 이미지 비교 화면"
+              },
+              {
+                "t": "p",
+                "x": "앞으로 대상 도면과 점검 항목을 늘리고, 과거 안건의 설계 지식 검색, 유사 패턴 AI 분석, 납품 도면·사양서 작성 지원 등으로 확장하는 방안도 검토한다."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "神奈川机器工业\n引入AI图纸审核应用",
+          "body": "Accela Technology的AI应用对照已批准图纸和专家标准，找出图纸差异。",
+          "mini_headline": "引入AI图纸审核应用",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Accela Technology于2026年12月2日宣布，神奈川机器工业技术开发部已引入基于平台“SolutionDesk”的图纸审核专用AI应用，该平台将企业知识与AI（人工智能）相结合。除过往已批准的图纸和规格书外，该应用还将资深人员的检查方法和设计判断标准作为知识加以利用。多模态生成式AI统一处理图纸中的文字/数值信息和图像信息，提示差异、不一致及漏记的候选项。"
+              },
+              {
+                "t": "p",
+                "x": "神奈川机器工业生产工业用过滤器和滤网，规格书编制量多的时候1天约达20份。过去由负责人员目测将交付图纸与已批准图纸、客户规格书等进行对照，确认工作耗费大量时间和精力。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+                "cap": "ArcSuite与SolutionDesk联动实现设计资产利用的机制"
+              },
+              {
+                "t": "p",
+                "x": "设计数据的原始管理和审批工作流仍由文档管理系统“ArcSuite”负责，SolutionDesk作为附加组件与其联动。AI负责对照和提取差异，由负责人员最终判断变更是否合理、是否需要修改。文字/数值信息比对会检查型号、压力、流量等的一致性，图像信息比对则提取图纸上的变更部分。"
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+                "cap": "设计图纸的图像比对界面"
+              },
+              {
+                "t": "p",
+                "x": "今后将扩充适用图纸和检查项目，并考虑拓展到过往项目的设计知识检索、相似模式的AI分析以及交付图纸和规格书的编制支持等领域。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Kanagawa Kiki Kogyo adopta\napp de AI para revisar planos",
+          "body": "La app de AI de Accela Technology coteja planos con los ya aprobados y el criterio experto para hallar diferencias.",
+          "mini_headline": "App de AI para revisar planos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+              },
+              {
+                "t": "p",
+                "x": "El 2 de diciembre de 2026, Accela Technology anunció que el departamento de desarrollo técnico de Kanagawa Kiki Kogyo ha adoptado una app de AI dedicada a la revisión de planos, basada en SolutionDesk, una plataforma que combina el conocimiento corporativo con la AI (inteligencia artificial). Además de planos y especificaciones aprobados anteriormente, aprovecha como conocimiento los métodos de revisión de los expertos y los criterios de diseño. Una AI generativa multimodal trata de forma integrada la información textual/numérica y la información de imagen de los planos, y presenta posibles diferencias, incoherencias y omisiones."
+              },
+              {
+                "t": "p",
+                "x": "En Kanagawa Kiki Kogyo, que fabrica coladores y filtros industriales, los días de más trabajo se elaboran unas 20 especificaciones en 1 día. Antes, el personal cotejaba a simple vista los planos de entrega con los planos aprobados y las especificaciones del cliente, lo que exigía mucho tiempo y esfuerzo."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+                "cap": "Esquema del aprovechamiento de activos de diseño mediante la integración de ArcSuite y SolutionDesk"
+              },
+              {
+                "t": "p",
+                "x": "La gestión de los originales de los datos de diseño y los flujos de aprobación siguen a cargo del sistema de gestión documental ArcSuite, con SolutionDesk integrado como complemento. La AI realiza el cotejo y la extracción de diferencias, y el personal decide en última instancia si los cambios son válidos y si hacen falta correcciones. La comparación de información textual/numérica verifica la coherencia de modelos, presión, caudal y otros datos, y la comparación de imágenes extrae las zonas modificadas del plano."
+              },
+              {
+                "t": "img",
+                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+                "cap": "Pantalla de comparación de imágenes de planos de diseño"
+              },
+              {
+                "t": "p",
+                "x": "En adelante, se ampliarán los planos y elementos de revisión cubiertos, y se contempla extender el uso a la búsqueda de conocimiento de diseño de proyectos anteriores, el análisis con AI de patrones similares y el apoyo a la elaboración de planos de entrega y especificaciones."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "uxcollective-ai-design-auditor",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AI 디자인 감사 도구\n시험이 드러낸 판단력",
+      "body": "흰 링크로 AI 감사 도구를 시험해 보니 무엇을 시험할지가 곧 디자인 판단이었다.",
+      "mini_headline": "AI 감사 도구가 대신 못 하는 것",
       "tool": "Design Tokens",
-      "source": "Figma Blog",
-      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
@@ -793,179 +1235,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+            "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+            "cap": "「Cutting Jobs Through Redundancy」 일러스트, CIPHR Connect 제작, Wikimedia Commons 경유"
           },
           {
             "t": "p",
-            "x": "생성된 코드는 겉으로는 멀쩡해 보여도, 디자인 시스템을 계속 관리할 수 있게 해 주는 연결이 끊겨 있을 수 있다. Figma의 AI & 디자인 시스템 제품 아키텍트 TJ Pitre는 라이브러리 대부분에 분리된 인스턴스나, 원래 토큰이어야 했는데 hex 값으로 굳은 색상이 숨어 있다고 말한다. 에이전트가 끼어들면 이런 드리프트가 훨씬 빨리 번진다."
+            "x": "Stanford 강의를 준비하며 나는 AI 디자인 시스템 감사 도구에 아무도 볼 수 없는 링크를 줬다. 텍스트와 배경 모두 승인된 색이었다. 둘 다 흰색이었을 뿐이다. 다음엔 의도대로 정확히 작동하는 알림 토글을 줬다. 이건 그대로 둬도 될까?"
           },
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-            "cap": "두 버튼은 같은 컴포넌트의 인스턴스라 똑같아 보인다. 이 예시에서는 오른쪽 버튼의 채우기 바인딩을 일부러 지워 하드코딩된 색상만 남겼다."
+            "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
           },
           {
             "t": "p",
-            "x": "에이전트는 질문을 하지 않는 신입 엔지니어나 마찬가지다. 그래서 그는 맥락을 토큰, 컴포넌트, 구성, 제품 정책, 엔지니어링 컨벤션 다섯 층으로 나눠 문서로 남긴다. 컴포넌트를 분명히 가리키는 참조가 없으면 에이전트는 있는 버튼을 가져다 쓰지 않고 새 버튼을 만들어 버리기도 한다."
+            "x": "두 경우를 모두 테스트에 넣을 만큼 아는 사람이 누군가는 있어야 했다. 기업이 디자이너를 둘 여유가 있는지 따질 때 그런 사람은 좀처럼 거론되지 않는다. 그사이 AI는 첫 화면을 만드는 사람쯤은 쉽게 대체할 수 있을 것처럼 보이게 한다."
           },
           {
             "t": "p",
-            "x": "점검은 양쪽 끝에서 한다. Figma에서는 모든 배리언트와 상태의 변수 바인딩을, 코드에서는 import와 토큰 참조를 본다. 상당 부분은 타입, 린트 규칙, 테스트로 걸러지고, 판단이 필요한 부분은 Figma 에이전트용 가이드라인에 적어 둔다. 그는 컴포넌트 하나로 시작해 작은 예시를 만들어 보고, 되풀이되는 실수는 검사 항목으로 바꾸라고 조언한다."
+            "x": "Stanford Digital Economy Lab 연구진에 따르면 AI 노출도가 높은(AI-exposed) 직종에서 22~25세 고용은 2026년 6월 기준 원래 수준보다 약 19% 낮았다. 경력자에게선 비슷한 격차가 나타나지 않았다. 디자인팀은 한 해 동안 디자이너를 한 명도 해고하지 않고도 누구에게도 첫 일자리를 주지 않을 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "AI 감사 도구는 링크가 통과했는지 알려줄 수 있었다. 규칙은 지키되 실제로 쓰려는 사람에게는 실패하는 링크를 주기로 한 건 나였다. 무엇을 시험할지 고르는 일, 그게 디자인 작업이었다. 신입 지원자에게 좋은 판단력을 보여 달라고 할 때마다 우리는 그들이 어딘가에서 배운 것을 보여 달라고 하는 셈이다. 어떤 팀은 그 어딘가가 되어야 한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Figma on keeping coding agents\ntied to your design system",
-          "body": "Figma explains how to keep coding agents on your real components, variables and tokens so generated code won't drift.",
-          "mini_headline": "Figma on design system drift",
+          "headline": "Testing an AI design auditor\nshows the judgement to keep",
+          "body": "An AI design-system auditor test with a white-on-white link shows that choosing what to test is design judgement.",
+          "mini_headline": "What an AI auditor can't replace",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+                "cap": "Cutting Jobs Through Redundancy Illustration by CIPHR Connect, via Wikimedia Commons"
               },
               {
                 "t": "p",
-                "x": "Generated code can look right while losing the connections that make a design system maintainable. TJ Pitre, product architect for AI & design systems at Figma, says most libraries hide a detached instance or a color that was supposed to be a token and is now a hex value — and that drift travels a lot faster when an agent is involved."
+                "x": "For a Stanford course, I gave an AI design-system auditor a link nobody could see. The text and background each used an approved color. Both were white. Then I gave it a notifications toggle that worked exactly as intended. Could it leave that one alone?"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-                "cap": "Both buttons are instances of the same component and look identical. For this example, the right-hand fill binding was deliberately removed, leaving a hardcoded color."
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
               },
               {
                 "t": "p",
-                "x": "An agent is like a new engineer who won't ask questions, so he documents context in five layers: tokens, components, composition, product policy and engineering conventions. Without a clear reference to your components, an agent may build a new button instead of importing the one that already exists."
+                "x": "Somebody had to know enough to put both cases in the test. That person rarely comes up when companies ask whether they can afford a designer, and AI is making the person who makes the first screen look easy to replace."
               },
               {
                 "t": "p",
-                "x": "He checks both ends: variable bindings across every variant and state in Figma, and imports and token references in the code. Types, lint rules and tests can catch much of it; judgment calls belong in guidelines for Figma's agent. His advice: start with one component, generate a small example, and turn a recurring mistake into a check."
+                "x": "Stanford Digital Economy Lab researchers found that employment among 22- to 25-year-olds in highly AI-exposed occupations was about 19% below where it would have been as of June 2026, with no comparable gap for experienced workers. A design team can go a year without laying off a single designer and still give nobody their first job."
+              },
+              {
+                "t": "p",
+                "x": "The AI auditor could tell me whether the link passed. I decided to give it a link that followed the rules and still failed a person trying to use it. Choosing what to test was the design work. Every time we ask an entry-level candidate to show good judgment, we're asking them to show us what they learned somewhere. Some team has to be that somewhere."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Figma, 에이전트를\n디자인 시스템에 묶기",
-          "body": "Figma가 코딩 에이전트를 실제 컴포넌트·변수·토큰에 묶는 법을 설명했다.",
-          "mini_headline": "Figma, 디자인 시스템 드리프트",
+          "headline": "AI 디자인 감사 도구\n시험이 드러낸 판단력",
+          "body": "흰 링크로 AI 감사 도구를 시험해 보니 무엇을 시험할지가 곧 디자인 판단이었다.",
+          "mini_headline": "AI 감사 도구가 대신 못 하는 것",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+                "cap": "「Cutting Jobs Through Redundancy」 일러스트, CIPHR Connect 제작, Wikimedia Commons 경유"
               },
               {
                 "t": "p",
-                "x": "생성된 코드는 겉으로는 멀쩡해 보여도, 디자인 시스템을 계속 관리할 수 있게 해 주는 연결이 끊겨 있을 수 있다. Figma의 AI & 디자인 시스템 제품 아키텍트 TJ Pitre는 라이브러리 대부분에 분리된 인스턴스나, 원래 토큰이어야 했는데 hex 값으로 굳은 색상이 숨어 있다고 말한다. 에이전트가 끼어들면 이런 드리프트가 훨씬 빨리 번진다."
+                "x": "Stanford 강의를 준비하며 나는 AI 디자인 시스템 감사 도구에 아무도 볼 수 없는 링크를 줬다. 텍스트와 배경 모두 승인된 색이었다. 둘 다 흰색이었을 뿐이다. 다음엔 의도대로 정확히 작동하는 알림 토글을 줬다. 이건 그대로 둬도 될까?"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-                "cap": "두 버튼은 같은 컴포넌트의 인스턴스라 똑같아 보인다. 이 예시에서는 오른쪽 버튼의 채우기 바인딩을 일부러 지워 하드코딩된 색상만 남겼다."
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
               },
               {
                 "t": "p",
-                "x": "에이전트는 질문을 하지 않는 신입 엔지니어나 마찬가지다. 그래서 그는 맥락을 토큰, 컴포넌트, 구성, 제품 정책, 엔지니어링 컨벤션 다섯 층으로 나눠 문서로 남긴다. 컴포넌트를 분명히 가리키는 참조가 없으면 에이전트는 있는 버튼을 가져다 쓰지 않고 새 버튼을 만들어 버리기도 한다."
+                "x": "두 경우를 모두 테스트에 넣을 만큼 아는 사람이 누군가는 있어야 했다. 기업이 디자이너를 둘 여유가 있는지 따질 때 그런 사람은 좀처럼 거론되지 않는다. 그사이 AI는 첫 화면을 만드는 사람쯤은 쉽게 대체할 수 있을 것처럼 보이게 한다."
               },
               {
                 "t": "p",
-                "x": "점검은 양쪽 끝에서 한다. Figma에서는 모든 배리언트와 상태의 변수 바인딩을, 코드에서는 import와 토큰 참조를 본다. 상당 부분은 타입, 린트 규칙, 테스트로 걸러지고, 판단이 필요한 부분은 Figma 에이전트용 가이드라인에 적어 둔다. 그는 컴포넌트 하나로 시작해 작은 예시를 만들어 보고, 되풀이되는 실수는 검사 항목으로 바꾸라고 조언한다."
+                "x": "Stanford Digital Economy Lab 연구진에 따르면 AI 노출도가 높은(AI-exposed) 직종에서 22~25세 고용은 2026년 6월 기준 원래 수준보다 약 19% 낮았다. 경력자에게선 비슷한 격차가 나타나지 않았다. 디자인팀은 한 해 동안 디자이너를 한 명도 해고하지 않고도 누구에게도 첫 일자리를 주지 않을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "AI 감사 도구는 링크가 통과했는지 알려줄 수 있었다. 규칙은 지키되 실제로 쓰려는 사람에게는 실패하는 링크를 주기로 한 건 나였다. 무엇을 시험할지 고르는 일, 그게 디자인 작업이었다. 신입 지원자에게 좋은 판단력을 보여 달라고 할 때마다 우리는 그들이 어딘가에서 배운 것을 보여 달라고 하는 셈이다. 어떤 팀은 그 어딘가가 되어야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Figma流、エージェントを\nデザインシステムにつなぐ",
-          "body": "Figmaがエージェントのコードを実際のコンポーネントや変数、トークンに保つ方法を示した。",
-          "mini_headline": "Figma、デザインシステムのドリフト",
+          "headline": "AIデザイン監査を試して\n見えた残すべき判断",
+          "body": "白地に白のリンクでAIデザイン監査を試すと、何を試すかの判断こそがデザインだと分かる。",
+          "mini_headline": "AI監査ツールが代われないもの",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+                "cap": "「Cutting Jobs Through Redundancy」イラスト、CIPHR Connect作、Wikimedia Commons経由"
               },
               {
                 "t": "p",
-                "x": "生成されたコードは正しく見えても、デザインシステムの保守性を支えるつながりを失っていることがある。FigmaでAI & デザインシステムのプロダクトアーキテクトを務めるTJ Pitreによれば、多くのライブラリには、切り離されたインスタンスや、本来トークンであるべきなのにhex値になった色が潜んでいる。そしてエージェントが関わると、そのドリフトははるかに速く広がるという。"
+                "x": "Stanfordの講座のために、AIデザインシステム監査ツールに誰にも見えないリンクを与えた。テキストと背景はそれぞれ承認済みの色を使っていた。どちらも白だった。次に、意図どおりに正しく動く通知トグルを与えた。こちらには手を出さずにいられるだろうか。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-                "cap": "どちらのボタンも同じコンポーネントのインスタンスで、見た目は同一だ。この例では右側の塗りのバインディングを意図的に外し、ハードコードされた色を残している。"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
               },
               {
                 "t": "p",
-                "x": "エージェントは質問をしない新人エンジニアのようなものだ。そこで彼は、トークン、コンポーネント、構成、プロダクトポリシー、エンジニアリング規約という五つの層でコンテキストを文書化している。コンポーネントへの明確な参照がなければ、エージェントは既存のボタンをインポートせずに新しいボタンを作ってしまうかもしれない。"
+                "x": "誰かが、両方のケースをテストに入れるだけの知識を持っている必要があった。企業がデザイナーを雇う余裕があるかを問うとき、そうした人物が話題に上ることはまれで、AIは最初の画面を作る人を簡単に置き換えられるように見せている。"
               },
               {
                 "t": "p",
-                "x": "彼は両端を確認する。Figmaではすべてのバリアントと状態にわたる変数のバインディングを、コードではインポートとトークン参照を見る。型、lintルール、テストで多くは検出でき、判断が必要な事柄はFigmaのエージェント向けガイドラインに書く。彼の助言は、まず一つのコンポーネントから始め、小さな例を生成し、繰り返し起きるミスをチェックに変えることだ。"
+                "x": "Stanford Digital Economy Labの研究者らは、AIの影響を強く受ける（AI-exposed）職種で22〜25歳の雇用が2026年6月時点で本来の水準より約19%低く、経験豊富な労働者には同様の差がなかったことを明らかにした。デザインチームは一人のデザイナーも解雇せずに一年を過ごしながら、誰にも最初の仕事を与えないことがありうる。"
+              },
+              {
+                "t": "p",
+                "x": "AI監査ツールは、リンクが合格したかどうかを教えてくれた。ルールには従いながら、使おうとする人にとっては役に立たないリンクを与えると決めたのは私だ。何をテストするかを選ぶことこそがデザインの仕事だった。新人候補に優れた判断力を示すよう求めるたびに、私たちはどこかで学んだことを見せるよう求めている。どこかのチームがその「どこか」にならなければならない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Figma谈如何让编码智能体\n紧贴你的设计系统",
-          "body": "Figma讲解如何让编码智能体紧扣真实的组件、变量和令牌，避免生成代码走样。",
-          "mini_headline": "Figma谈设计系统漂移",
+          "headline": "测试AI设计审查工具\n看清该保留的判断力",
+          "body": "用白底白字链接测试AI设计系统审查工具，表明选择测什么本身就是设计判断。",
+          "mini_headline": "AI审查工具无法替代的东西",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+                "cap": "“Cutting Jobs Through Redundancy”插图，CIPHR Connect绘，来自Wikimedia Commons"
               },
               {
                 "t": "p",
-                "x": "生成的代码看起来可能没问题，却丢失了让设计系统可维护的那些关联。Figma的AI & 设计系统产品架构师TJ Pitre表示，大多数组件库里都藏着脱离的实例，或本应是令牌、如今却成了hex值的颜色——而一旦有智能体参与，这种漂移会扩散得快得多。"
+                "x": "为了Stanford的一门课程，我给一个AI设计系统审查工具提供了一个谁都看不见的链接。文字和背景分别使用了获批准的颜色，而两者都是白色。接着我又给了它一个完全按预期工作的通知开关。它能对这个开关置之不理吗？"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-                "cap": "两个按钮是同一组件的实例，看起来完全相同。在这个示例中，右侧按钮的填充绑定被刻意移除，留下了硬编码的颜色。"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
               },
               {
                 "t": "p",
-                "x": "智能体就像一位不会提问的新工程师，因此他把上下文分为五层来记录：令牌、组件、组合、产品政策和工程规范。如果没有对组件的明确引用，智能体可能会新建一个按钮，而不是导入已有的那个。"
+                "x": "必须有人足够了解情况，才能把这两种情况都放进测试。企业在考虑是否请得起设计师时，很少会提到这样的人，而AI正让做出第一版界面的人看起来很容易被取代。"
               },
               {
                 "t": "p",
-                "x": "他会检查两端：在Figma中检查所有变体和状态的变量绑定，在代码中检查导入和令牌引用。类型、lint规则和测试能发现其中大部分问题；需要判断的部分则写进面向Figma智能体的指南。他的建议是：从一个组件开始，生成一个小示例，再把反复出现的错误变成一项检查。"
+                "x": "Stanford Digital Economy Lab的研究人员发现，截至2026年6月，在高度暴露于AI的（AI-exposed）职业中，22至25岁人群的就业比原本应有的水平低约19%，而有经验的劳动者则没有类似差距。一个设计团队可以一整年不裁掉任何一名设计师，却依然没有给任何人第一份工作。"
+              },
+              {
+                "t": "p",
+                "x": "AI审查工具可以告诉我链接是否通过。是我决定给它一个符合规则、却会让真正想使用它的人失败的链接。选择测试什么，才是设计工作。每当我们要求初级求职者展示良好的判断力，其实是在要求他们展示在某个地方学到的东西。总得有某个团队成为那个地方。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Figma: cómo atar a los agentes\nde código al sistema de diseño",
-          "body": "Figma explica cómo ceñir los agentes de código a tus componentes, variables y tokens reales para evitar desvíos.",
-          "mini_headline": "Figma y la deriva del sistema de diseño",
+          "headline": "Probar un auditor de AI revela\nel criterio que hay que cuidar",
+          "body": "Probar un auditor AI de diseño con un enlace blanco sobre blanco muestra que elegir qué probar es criterio de diseño.",
+          "mini_headline": "Lo que un auditor AI no reemplaza",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+                "cap": "Ilustración «Cutting Jobs Through Redundancy» de CIPHR Connect, vía Wikimedia Commons"
               },
               {
                 "t": "p",
-                "x": "El código generado puede parecer correcto y, aun así, perder las conexiones que hacen mantenible un sistema de diseño. TJ Pitre, arquitecto de producto para AI & sistemas de diseño en Figma, dice que la mayoría de las bibliotecas esconden una instancia desvinculada o un color que debía ser un token y ahora es un valor hex, y que esa deriva avanza mucho más rápido cuando interviene un agente."
+                "x": "Para un curso de Stanford, le di a un auditor AI de sistemas de diseño un enlace que nadie podía ver. El texto y el fondo usaban cada uno un color aprobado. Ambos eran blancos. Luego le di un interruptor de notificaciones que funcionaba exactamente como se esperaba. ¿Podría dejar ese en paz?"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-                "cap": "Ambos botones son instancias del mismo componente y se ven idénticos. Para este ejemplo, se eliminó a propósito el enlace de relleno del botón derecho, lo que dejó un color fijo en el código."
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
               },
               {
                 "t": "p",
-                "x": "Un agente es como un ingeniero nuevo que no hace preguntas, así que él documenta el contexto en cinco capas: tokens, componentes, composición, política de producto y convenciones de ingeniería. Sin una referencia clara a tus componentes, un agente puede crear un botón nuevo en lugar de importar el que ya existe."
+                "x": "Alguien tenía que saber lo suficiente como para incluir ambos casos en la prueba. Esa persona rara vez aparece cuando las empresas se preguntan si pueden permitirse un diseñador, y la AI está haciendo que quien crea la primera pantalla parezca fácil de reemplazar."
               },
               {
                 "t": "p",
-                "x": "Revisa ambos extremos: los enlaces de variables en cada variante y estado en Figma, y las importaciones y referencias a tokens en el código. Los tipos, las reglas de lint y las pruebas pueden detectar gran parte; las decisiones de criterio van en las directrices para el agente de Figma. Su consejo: empezar con un componente, generar un ejemplo pequeño y convertir un error recurrente en una comprobación."
+                "x": "Investigadores del Stanford Digital Economy Lab hallaron que el empleo de personas de 22 a 25 años en ocupaciones muy expuestas a la AI (AI-exposed) estaba, a junio de 2026, alrededor de un 19% por debajo de lo que habría sido, sin una brecha comparable entre los trabajadores con experiencia. Un equipo de diseño puede pasar un año sin despedir a un solo diseñador y, aun así, no darle a nadie su primer empleo."
+              },
+              {
+                "t": "p",
+                "x": "El auditor AI podía decirme si el enlace pasaba. Yo decidí darle un enlace que seguía las reglas y aun así le fallaba a una persona que intentaba usarlo. Elegir qué probar era el trabajo de diseño. Cada vez que pedimos a un candidato júnior que demuestre buen criterio, le estamos pidiendo que nos muestre lo que aprendió en algún lugar. Algún equipo tiene que ser ese lugar."
               }
             ]
           }
@@ -973,125 +1439,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Figma, 에이전트를\n디자인 시스템에 묶기",
-          "body": "Figma가 코딩 에이전트를 실제 컴포넌트·변수·토큰에 묶는 법을 설명했다.",
-          "mini_headline": "Figma, 디자인 시스템 드리프트",
+          "headline": "AI 디자인 감사 도구\n시험이 드러낸 판단력",
+          "body": "흰 링크로 한 AI 감사 도구 시험은 무엇을 시험할지가 디자인 판단임을 보여준다.",
+          "mini_headline": "AI 감사 도구가 대신 못 하는 것",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+                "cap": "「Cutting Jobs Through Redundancy」 일러스트, CIPHR Connect 제작, Wikimedia Commons 경유"
               },
               {
                 "t": "p",
-                "x": "생성된 코드는 겉보기에 맞아 보여도 디자인 시스템을 유지 가능하게 하는 연결을 잃을 수 있다. Figma의 AI & 디자인 시스템 제품 아키텍트 TJ Pitre는 대부분의 라이브러리에 분리된 인스턴스나, 토큰이어야 했지만 지금은 hex 값이 된 색상이 숨어 있다고 말한다. 에이전트가 개입하면 이런 드리프트는 훨씬 빠르게 퍼진다."
+                "x": "Stanford 강의를 위해 나는 AI 디자인 시스템 감사 도구에 아무도 볼 수 없는 링크를 줬다. 텍스트와 배경은 각각 승인된 색을 썼다. 둘 다 흰색이었다. 이어서 의도대로 정확히 작동하는 알림 토글을 줬다. 이것은 그대로 둘 수 있을까?"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-                "cap": "두 버튼은 같은 컴포넌트의 인스턴스이고 똑같아 보인다. 이 예시에서는 오른쪽 버튼의 채우기 바인딩을 일부러 제거해 하드코딩된 색상이 남았다."
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
               },
               {
                 "t": "p",
-                "x": "에이전트는 질문하지 않는 신입 엔지니어와 같다. 그래서 그는 맥락을 토큰, 컴포넌트, 구성, 제품 정책, 엔지니어링 컨벤션의 다섯 층으로 문서화한다. 컴포넌트에 대한 명확한 참조가 없으면 에이전트는 이미 있는 버튼을 가져오는 대신 새 버튼을 만들 수 있다."
+                "x": "누군가는 두 경우를 모두 테스트에 넣을 만큼 알고 있어야 했다. 기업이 디자이너를 둘 여유가 있는지 따질 때 그런 사람은 좀처럼 거론되지 않고, AI는 첫 화면을 만드는 사람을 쉽게 대체할 수 있는 것처럼 보이게 만들고 있다."
               },
               {
                 "t": "p",
-                "x": "그는 양쪽 끝을 모두 확인한다. Figma에서는 모든 배리언트와 상태에 걸친 변수 바인딩을, 코드에서는 import와 토큰 참조를 본다. 타입, 린트 규칙, 테스트로 상당 부분을 잡을 수 있고, 판단이 필요한 부분은 Figma 에이전트용 가이드라인에 담는다. 그의 조언은 컴포넌트 하나로 시작해 작은 예시를 생성하고, 반복되는 실수를 검사 항목으로 바꾸라는 것이다."
+                "x": "Stanford Digital Economy Lab 연구진은 AI 노출도가 높은(AI-exposed) 직종에서 22~25세의 고용이 2026년 6월 기준 원래 수준보다 약 19% 낮았고, 경력자에게는 비슷한 격차가 없었다고 밝혔다. 디자인팀은 한 해 동안 디자이너를 한 명도 해고하지 않고도 누구에게도 첫 일자리를 주지 않을 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "AI 감사 도구는 링크가 통과했는지 알려줄 수 있었다. 규칙을 지키면서도 실제로 쓰려는 사람에게는 실패하는 링크를 주기로 한 것은 나였다. 무엇을 시험할지 고르는 일이 디자인 작업이었다. 신입 지원자에게 좋은 판단력을 보여 달라고 할 때마다, 우리는 그들이 어딘가에서 배운 것을 보여 달라고 하는 셈이다. 어떤 팀은 그 어딘가가 되어야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Figma流、エージェントを\nデザインシステムにつなぐ",
-          "body": "Figmaがエージェントのコードを実際のコンポーネントや変数、トークンに保つ方法を示した。",
-          "mini_headline": "Figma、デザインシステムのドリフト",
+          "headline": "AIデザイン監査を試して\n見えた残すべき判断",
+          "body": "白地に白のリンクでAIデザイン監査を試すと、何を試すかの判断こそがデザインだと分かる。",
+          "mini_headline": "AI監査ツールが代われないもの",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+                "cap": "「Cutting Jobs Through Redundancy」イラスト、CIPHR Connect作、Wikimedia Commons経由"
               },
               {
                 "t": "p",
-                "x": "生成されたコードは正しく見えても、デザインシステムの保守性を支えるつながりを失っていることがある。FigmaでAI & デザインシステムのプロダクトアーキテクトを務めるTJ Pitreによれば、多くのライブラリには、切り離されたインスタンスや、本来トークンであるべきなのにhex値になった色が潜んでいる。そしてエージェントが関わると、そのドリフトははるかに速く広がるという。"
+                "x": "Stanfordの講座のために、AIデザインシステム監査ツールに誰にも見えないリンクを与えた。テキストと背景はそれぞれ承認済みの色を使っていた。どちらも白だった。次に、意図どおりに正しく動く通知トグルを与えた。こちらには手を出さずにいられるだろうか。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-                "cap": "どちらのボタンも同じコンポーネントのインスタンスで、見た目は同一だ。この例では右側の塗りのバインディングを意図的に外し、ハードコードされた色を残している。"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
               },
               {
                 "t": "p",
-                "x": "エージェントは質問をしない新人エンジニアのようなものだ。そこで彼は、トークン、コンポーネント、構成、プロダクトポリシー、エンジニアリング規約という五つの層でコンテキストを文書化している。コンポーネントへの明確な参照がなければ、エージェントは既存のボタンをインポートせずに新しいボタンを作ってしまうかもしれない。"
+                "x": "誰かが、両方のケースをテストに入れるだけの知識を持っている必要があった。企業がデザイナーを雇う余裕があるかを問うとき、そうした人物が話題に上ることはまれで、AIは最初の画面を作る人を簡単に置き換えられるように見せている。"
               },
               {
                 "t": "p",
-                "x": "彼は両端を確認する。Figmaではすべてのバリアントと状態にわたる変数のバインディングを、コードではインポートとトークン参照を見る。型、lintルール、テストで多くは検出でき、判断が必要な事柄はFigmaのエージェント向けガイドラインに書く。彼の助言は、まず一つのコンポーネントから始め、小さな例を生成し、繰り返し起きるミスをチェックに変えることだ。"
+                "x": "Stanford Digital Economy Labの研究者らは、AIの影響を強く受ける（AI-exposed）職種で22〜25歳の雇用が2026年6月時点で本来の水準より約19%低く、経験豊富な労働者には同様の差がなかったことを明らかにした。デザインチームは一人のデザイナーも解雇せずに一年を過ごしながら、誰にも最初の仕事を与えないことがありうる。"
+              },
+              {
+                "t": "p",
+                "x": "AI監査ツールは、リンクが合格したかどうかを教えてくれた。ルールには従いながら、使おうとする人にとっては役に立たないリンクを与えると決めたのは私だ。何をテストするかを選ぶことこそがデザインの仕事だった。新人候補に優れた判断力を示すよう求めるたびに、私たちはどこかで学んだことを見せるよう求めている。どこかのチームがその「どこか」にならなければならない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Figma谈如何让编码智能体\n紧贴你的设计系统",
-          "body": "Figma讲解如何让编码智能体紧扣真实的组件、变量和令牌，避免生成代码走样。",
-          "mini_headline": "Figma谈设计系统漂移",
+          "headline": "测试AI设计审查工具\n看清该保留的判断力",
+          "body": "用白底白字链接测试AI设计系统审查工具，表明选择测什么本身就是设计判断。",
+          "mini_headline": "AI审查工具无法替代的东西",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+                "cap": "“Cutting Jobs Through Redundancy”插图，CIPHR Connect绘，来自Wikimedia Commons"
               },
               {
                 "t": "p",
-                "x": "生成的代码看起来可能没问题，却丢失了让设计系统可维护的那些关联。Figma的AI & 设计系统产品架构师TJ Pitre表示，大多数组件库里都藏着脱离的实例，或本应是令牌、如今却成了hex值的颜色——而一旦有智能体参与，这种漂移会扩散得快得多。"
+                "x": "为了Stanford的一门课程，我给一个AI设计系统审查工具提供了一个谁都看不见的链接。文字和背景分别使用了获批准的颜色，而两者都是白色。接着我又给了它一个完全按预期工作的通知开关。它能对这个开关置之不理吗？"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-                "cap": "两个按钮是同一组件的实例，看起来完全相同。在这个示例中，右侧按钮的填充绑定被刻意移除，留下了硬编码的颜色。"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
               },
               {
                 "t": "p",
-                "x": "智能体就像一位不会提问的新工程师，因此他把上下文分为五层来记录：令牌、组件、组合、产品政策和工程规范。如果没有对组件的明确引用，智能体可能会新建一个按钮，而不是导入已有的那个。"
+                "x": "必须有人足够了解情况，才能把这两种情况都放进测试。企业在考虑是否请得起设计师时，很少会提到这样的人，而AI正让做出第一版界面的人看起来很容易被取代。"
               },
               {
                 "t": "p",
-                "x": "他会检查两端：在Figma中检查所有变体和状态的变量绑定，在代码中检查导入和令牌引用。类型、lint规则和测试能发现其中大部分问题；需要判断的部分则写进面向Figma智能体的指南。他的建议是：从一个组件开始，生成一个小示例，再把反复出现的错误变成一项检查。"
+                "x": "Stanford Digital Economy Lab的研究人员发现，截至2026年6月，在高度暴露于AI的（AI-exposed）职业中，22至25岁人群的就业比原本应有的水平低约19%，而有经验的劳动者则没有类似差距。一个设计团队可以一整年不裁掉任何一名设计师，却依然没有给任何人第一份工作。"
+              },
+              {
+                "t": "p",
+                "x": "AI审查工具可以告诉我链接是否通过。是我决定给它一个符合规则、却会让真正想使用它的人失败的链接。选择测试什么，才是设计工作。每当我们要求初级求职者展示良好的判断力，其实是在要求他们展示在某个地方学到的东西。总得有某个团队成为那个地方。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Figma: cómo atar a los agentes\nde código al sistema de diseño",
-          "body": "Figma explica cómo ceñir los agentes de código a tus componentes, variables y tokens reales para evitar desvíos.",
-          "mini_headline": "Figma y la deriva del sistema de diseño",
+          "headline": "Probar un auditor de AI revela\nel criterio que hay que cuidar",
+          "body": "Probar un auditor AI de diseño con un enlace blanco sobre blanco muestra que elegir qué probar es criterio de diseño.",
+          "mini_headline": "Lo que un auditor AI no reemplaza",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+                "cap": "Ilustración «Cutting Jobs Through Redundancy» de CIPHR Connect, vía Wikimedia Commons"
               },
               {
                 "t": "p",
-                "x": "El código generado puede parecer correcto y, aun así, perder las conexiones que hacen mantenible un sistema de diseño. TJ Pitre, arquitecto de producto para AI & sistemas de diseño en Figma, dice que la mayoría de las bibliotecas esconden una instancia desvinculada o un color que debía ser un token y ahora es un valor hex, y que esa deriva avanza mucho más rápido cuando interviene un agente."
+                "x": "Para un curso de Stanford, le di a un auditor AI de sistemas de diseño un enlace que nadie podía ver. El texto y el fondo usaban cada uno un color aprobado. Ambos eran blancos. Luego le di un interruptor de notificaciones que funcionaba exactamente como se esperaba. ¿Podría dejar ese en paz?"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/87519b39a27c983a9ea2358850df4559d454091a-4416x1768.png?rect=0,1,4416,1766&w=1080&h=432&q=75&fit=max&auto=format",
-                "cap": "Ambos botones son instancias del mismo componente y se ven idénticos. Para este ejemplo, se eliminó a propósito el enlace de relleno del botón derecho, lo que dejó un color fijo en el código."
+                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
               },
               {
                 "t": "p",
-                "x": "Un agente es como un ingeniero nuevo que no hace preguntas, así que él documenta el contexto en cinco capas: tokens, componentes, composición, política de producto y convenciones de ingeniería. Sin una referencia clara a tus componentes, un agente puede crear un botón nuevo en lugar de importar el que ya existe."
+                "x": "Alguien tenía que saber lo suficiente como para incluir ambos casos en la prueba. Esa persona rara vez aparece cuando las empresas se preguntan si pueden permitirse un diseñador, y la AI está haciendo que quien crea la primera pantalla parezca fácil de reemplazar."
               },
               {
                 "t": "p",
-                "x": "Revisa ambos extremos: los enlaces de variables en cada variante y estado en Figma, y las importaciones y referencias a tokens en el código. Los tipos, las reglas de lint y las pruebas pueden detectar gran parte; las decisiones de criterio van en las directrices para el agente de Figma. Su consejo: empezar con un componente, generar un ejemplo pequeño y convertir un error recurrente en una comprobación."
+                "x": "Investigadores del Stanford Digital Economy Lab hallaron que el empleo de personas de 22 a 25 años en ocupaciones muy expuestas a la AI (AI-exposed) estaba, a junio de 2026, alrededor de un 19% por debajo de lo que habría sido, sin una brecha comparable entre los trabajadores con experiencia. Un equipo de diseño puede pasar un año sin despedir a un solo diseñador y, aun así, no darle a nadie su primer empleo."
+              },
+              {
+                "t": "p",
+                "x": "El auditor AI podía decirme si el enlace pasaba. Yo decidí darle un enlace que seguía las reglas y aun así le fallaba a una persona que intentaba usarlo. Elegir qué probar era el trabajo de diseño. Cada vez que pedimos a un candidato júnior que demuestre buen criterio, le estamos pidiendo que nos muestre lo que aprendió en algún lugar. Algún equipo tiene que ser ese lugar."
               }
             ]
           }
@@ -1099,577 +1581,219 @@
       }
     },
     {
-      "id": "google-gradient-energy-redesign",
+      "id": "monotype-handwritten-fonts-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google의 그라데이션\n개편, 핵심은 에너지",
-      "body": "Google Design의 AI-era 시각 언어는 십 년 만의 최대 개편이다.",
-      "mini_headline": "Google의 그라데이션 리디자인",
-      "tool": "Design Tokens",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/",
-      "accent": "#3b6bff",
-      "motif": "swatch",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-          },
-          {
-            "t": "p",
-            "x": "그라데이션을 입힌 새 ‘G’ 아이콘이 처음 나온 건 2025년 5월이다. 새 브랜딩은 그 뒤 Google의 모든 제품으로 조금씩 번졌다. Google Design은 이번 주 “십 년 만의 가장 포괄적인 디자인 개편”의 전모를 공개했다. 목표는 “사람들이 신뢰하는 친숙함을 잃지 않으면서 AI 시대에 맞게 글로벌 아이덴티티를 새롭게 하는 것”이다."
-          },
-          {
-            "t": "p",
-            "x": "전체를 꿰는 은유는 에너지다. Gemini 앱, AI Mode의 로딩 표시, Circle to Search에 보이는 “소프트웨어가 듣고, 추론하고, 도울 준비가 됐음을 알리는 반투명 레이어, 빛나는 색, 반응하는 그라데이션”이 그 예다. 핵심 브랜드 색마다 색조 이동(hue-shifting)으로 고휘도 짝을 붙였다. “빨강은 따뜻한 분홍으로 휘고, 파랑은 전기 같은 시안으로 기운다.”"
-          },
-          {
-            "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-          },
-          {
-            "t": "p",
-            "x": "Google은 모든 앱에 네 가지 색을 다 쓰게 하던 방침을 접었다. 사용자 테스트에서 지배적인 색 하나를 따로 쓰자 사람들이 Google Workspace 앱을 20% 더 빨리 알아봤다. 아이콘 실루엣은 Pixel 하드웨어와 Search 바의 곡선을 닮았다. “Google” 워드마크는 한층 밝아진 시그니처 색에 Google Sans Flex를 쓴다."
-          },
-          {
-            "t": "img",
-            "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Google's gradient redesign\nis built around energy",
-          "body": "Google Design's AI-era visual language, led by the gradient G, is its most comprehensive overhaul in a decade.",
-          "mini_headline": "Google's gradient redesign",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "The redesigned gradient ‘G’ icon was introduced in May 2025, and this updated branding has slowly expanded to all Google products. Google Design this week fully detailed its “most comprehensive design overhaul in a decade,” aiming to update its “global identity for the AI era without losing the familiarity people trust.”"
-              },
-              {
-                "t": "p",
-                "x": "The unifying metaphor is energy: “translucent layers, luminous color, and responsive gradients to signal when software is listening, reasoning, and ready to help,” as seen in the Gemini app, AI Mode’s loading indicator and Circle to Search. Core brand colors were paired with high-luminance counterparts through hue-shifting — “Reds curve into warm pinks, and blues bend toward electric cyans.”"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-              },
-              {
-                "t": "p",
-                "x": "Google stopped mandating the four-color treatment for every app; user testing showed an isolated dominant color helped people identify Google Workspace apps 20% faster. Icon silhouettes echo the curves of Pixel hardware and the Search bar, and the “Google” wordmark now uses Google Sans Flex with brightened signature colors."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Google의 그라데이션\n개편, 핵심은 에너지",
-          "body": "Google Design의 AI-era 시각 언어는 십 년 만의 최대 개편이다.",
-          "mini_headline": "Google의 그라데이션 리디자인",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "그라데이션을 입힌 새 ‘G’ 아이콘이 처음 나온 건 2025년 5월이다. 새 브랜딩은 그 뒤 Google의 모든 제품으로 조금씩 번졌다. Google Design은 이번 주 “십 년 만의 가장 포괄적인 디자인 개편”의 전모를 공개했다. 목표는 “사람들이 신뢰하는 친숙함을 잃지 않으면서 AI 시대에 맞게 글로벌 아이덴티티를 새롭게 하는 것”이다."
-              },
-              {
-                "t": "p",
-                "x": "전체를 꿰는 은유는 에너지다. Gemini 앱, AI Mode의 로딩 표시, Circle to Search에 보이는 “소프트웨어가 듣고, 추론하고, 도울 준비가 됐음을 알리는 반투명 레이어, 빛나는 색, 반응하는 그라데이션”이 그 예다. 핵심 브랜드 색마다 색조 이동(hue-shifting)으로 고휘도 짝을 붙였다. “빨강은 따뜻한 분홍으로 휘고, 파랑은 전기 같은 시안으로 기운다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-              },
-              {
-                "t": "p",
-                "x": "Google은 모든 앱에 네 가지 색을 다 쓰게 하던 방침을 접었다. 사용자 테스트에서 지배적인 색 하나를 따로 쓰자 사람들이 Google Workspace 앱을 20% 더 빨리 알아봤다. 아이콘 실루엣은 Pixel 하드웨어와 Search 바의 곡선을 닮았다. “Google” 워드마크는 한층 밝아진 시그니처 색에 Google Sans Flex를 쓴다."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Googleのグラデーション\n刷新、軸はエネルギー",
-          "body": "Google DesignのAI-eraの視覚言語は、この十年で最も包括的な刷新だ。",
-          "mini_headline": "Googleのグラデーション刷新",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "刷新されたグラデーションの‘G’アイコンは2025年5月に登場し、この新しいブランディングは徐々にGoogleの全製品へ広がってきた。Google Designは今週、「この十年で最も包括的なデザイン刷新」の詳細を明らかにした。狙いは「人々が信頼する親しみやすさを失わずに、AI時代に向けてグローバルなアイデンティティを更新すること」だ。"
-              },
-              {
-                "t": "p",
-                "x": "全体をまとめる比喩はエネルギーだ。Geminiアプリ、AI Modeの読み込み表示、Circle to Searchに見られるように、「ソフトウェアが聞いている、推論している、手助けの準備ができていることを示す、半透明のレイヤー、発光する色、反応するグラデーション」を用いる。中核のブランドカラーは色相シフト(hue-shifting)によって高輝度の色と組み合わされた。「赤は温かなピンクへと曲がり、青はエレクトリックなシアンへと傾く」。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-              },
-              {
-                "t": "p",
-                "x": "Googleはすべてのアプリに四色の処理を義務づけるのをやめた。ユーザーテストでは、支配的な一色を際立たせることで、人々がGoogle Workspaceのアプリを20%速く識別できたためだ。アイコンのシルエットはPixelのハードウェアやSearchバーの曲線を反映し、「Google」のワードマークは明るくしたシグネチャーカラーとともにGoogle Sans Flexを使う。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google渐变新设计\n以“能量”为核心",
-          "body": "Google Design以渐变G为首的AI-era视觉语言，是其十年来最全面的改版。",
-          "mini_headline": "Google渐变设计改版",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "重新设计的渐变‘G’图标于2025年5月推出，这套新品牌形象已逐步扩展到Google的所有产品。Google Design本周全面介绍了其“十年来最全面的设计改版”，目标是“在不失去人们所信任的熟悉感的前提下，为AI时代更新其全球形象”。"
-              },
-              {
-                "t": "p",
-                "x": "统一的隐喻是能量：“用半透明图层、明亮的色彩和响应式渐变来提示软件何时在聆听、推理并准备好提供帮助”，这在Gemini应用、AI Mode的加载指示器和Circle to Search中都能看到。核心品牌色通过色相偏移（hue-shifting）与高亮度的对应色搭配——“红色弯向温暖的粉色，蓝色转向电光青色。”"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-              },
-              {
-                "t": "p",
-                "x": "Google不再要求每个应用都使用四色处理；用户测试显示，单独突出一种主导色能让人们识别Google Workspace应用的速度快20%。图标轮廓呼应了Pixel硬件和Search栏的曲线，“Google”文字标识现在使用Google Sans Flex，并搭配更明亮的标志性色彩。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El degradado de Google gira\nen torno a la energía",
-          "body": "El lenguaje visual de Google Design para la AI-era, con la G en degradado, es su mayor renovación en una década.",
-          "mini_headline": "El rediseño en degradado de Google",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "El icono ‘G’ en degradado rediseñado se presentó en mayo de 2025, y esta nueva identidad se ha ido extendiendo poco a poco a todos los productos de Google. Esta semana, Google Design detalló por completo su “renovación de diseño más completa en una década”, con el objetivo de actualizar su “identidad global para la era de la AI sin perder la familiaridad en la que confía la gente”."
-              },
-              {
-                "t": "p",
-                "x": "La metáfora unificadora es la energía: “capas translúcidas, color luminoso y degradados que responden para indicar cuándo el software está escuchando, razonando y listo para ayudar”, como se ve en la app Gemini, el indicador de carga de AI Mode y Circle to Search. Los colores principales de la marca se emparejaron con equivalentes de alta luminancia mediante desplazamiento de tono (hue-shifting): “Los rojos se curvan hacia rosas cálidos y los azules se inclinan hacia cianes eléctricos”."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-              },
-              {
-                "t": "p",
-                "x": "Google dejó de exigir el tratamiento de cuatro colores en todas las apps; las pruebas con usuarios mostraron que un color dominante aislado ayudaba a identificar las apps de Google Workspace un 20% más rápido. Las siluetas de los iconos evocan las curvas del hardware Pixel y de la barra de Search, y el logotipo “Google” usa ahora Google Sans Flex con colores distintivos más brillantes."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Google의 그라데이션\n개편, 핵심은 에너지",
-          "body": "Google Design의 AI-era 시각 언어는 십 년 만의 최대 개편이다.",
-          "mini_headline": "Google의 그라데이션 리디자인",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "새로 디자인된 그라데이션 ‘G’ 아이콘은 2025년 5월 처음 공개됐고, 이 새 브랜딩은 이후 Google의 모든 제품으로 서서히 퍼졌다. Google Design은 이번 주 “십 년 만의 가장 포괄적인 디자인 개편”의 전모를 공개했다. 목표는 “사람들이 신뢰하는 친숙함을 잃지 않으면서 AI 시대에 맞게 글로벌 아이덴티티를 새롭게 하는 것”이다."
-              },
-              {
-                "t": "p",
-                "x": "전체를 묶는 은유는 에너지다. Gemini 앱, AI Mode의 로딩 표시, Circle to Search에서 볼 수 있듯 “소프트웨어가 듣고, 추론하고, 도울 준비가 됐음을 알리는 반투명 레이어, 빛나는 색, 반응하는 그라데이션”을 쓴다. 핵심 브랜드 색은 색조 이동(hue-shifting)으로 고휘도 짝과 묶였다. “빨강은 따뜻한 분홍으로 휘고, 파랑은 전기 같은 시안으로 기운다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-              },
-              {
-                "t": "p",
-                "x": "Google은 모든 앱에 네 가지 색 처리를 요구하던 방침을 접었다. 사용자 테스트에서 지배적인 색 하나를 따로 쓰면 사람들이 Google Workspace 앱을 20% 더 빨리 알아봤기 때문이다. 아이콘 실루엣은 Pixel 하드웨어와 Search 바의 곡선을 닮았고, “Google” 워드마크는 이제 더 밝아진 시그니처 색과 함께 Google Sans Flex를 쓴다."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Googleのグラデーション\n刷新、軸はエネルギー",
-          "body": "Google DesignのAI-eraの視覚言語は、この十年で最も包括的な刷新だ。",
-          "mini_headline": "Googleのグラデーション刷新",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "刷新されたグラデーションの‘G’アイコンは2025年5月に登場し、この新しいブランディングは徐々にGoogleの全製品へ広がってきた。Google Designは今週、「この十年で最も包括的なデザイン刷新」の詳細を明らかにした。狙いは「人々が信頼する親しみやすさを失わずに、AI時代に向けてグローバルなアイデンティティを更新すること」だ。"
-              },
-              {
-                "t": "p",
-                "x": "全体をまとめる比喩はエネルギーだ。Geminiアプリ、AI Modeの読み込み表示、Circle to Searchに見られるように、「ソフトウェアが聞いている、推論している、手助けの準備ができていることを示す、半透明のレイヤー、発光する色、反応するグラデーション」を用いる。中核のブランドカラーは色相シフト(hue-shifting)によって高輝度の色と組み合わされた。「赤は温かなピンクへと曲がり、青はエレクトリックなシアンへと傾く」。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-              },
-              {
-                "t": "p",
-                "x": "Googleはすべてのアプリに四色の処理を義務づけるのをやめた。ユーザーテストでは、支配的な一色を際立たせることで、人々がGoogle Workspaceのアプリを20%速く識別できたためだ。アイコンのシルエットはPixelのハードウェアやSearchバーの曲線を反映し、「Google」のワードマークは明るくしたシグネチャーカラーとともにGoogle Sans Flexを使う。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google渐变新设计\n以“能量”为核心",
-          "body": "Google Design以渐变G为首的AI-era视觉语言，是其十年来最全面的改版。",
-          "mini_headline": "Google渐变设计改版",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "重新设计的渐变‘G’图标于2025年5月推出，这套新品牌形象已逐步扩展到Google的所有产品。Google Design本周全面介绍了其“十年来最全面的设计改版”，目标是“在不失去人们所信任的熟悉感的前提下，为AI时代更新其全球形象”。"
-              },
-              {
-                "t": "p",
-                "x": "统一的隐喻是能量：“用半透明图层、明亮的色彩和响应式渐变来提示软件何时在聆听、推理并准备好提供帮助”，这在Gemini应用、AI Mode的加载指示器和Circle to Search中都能看到。核心品牌色通过色相偏移（hue-shifting）与高亮度的对应色搭配——“红色弯向温暖的粉色，蓝色转向电光青色。”"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-              },
-              {
-                "t": "p",
-                "x": "Google不再要求每个应用都使用四色处理；用户测试显示，单独突出一种主导色能让人们识别Google Workspace应用的速度快20%。图标轮廓呼应了Pixel硬件和Search栏的曲线，“Google”文字标识现在使用Google Sans Flex，并搭配更明亮的标志性色彩。"
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El degradado de Google gira\nen torno a la energía",
-          "body": "El lenguaje visual de Google Design para la AI-era, con la G en degradado, es su mayor renovación en una década.",
-          "mini_headline": "El rediseño en degradado de Google",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-energy-redesign-cover.jpg?quality=82&strip=all&w=1600"
-              },
-              {
-                "t": "p",
-                "x": "El icono ‘G’ en degradado rediseñado se presentó en mayo de 2025, y esta nueva identidad se ha ido extendiendo poco a poco a todos los productos de Google. Esta semana, Google Design detalló por completo su “renovación de diseño más completa en una década”, con el objetivo de actualizar su “identidad global para la era de la AI sin perder la familiaridad en la que confía la gente”."
-              },
-              {
-                "t": "p",
-                "x": "La metáfora unificadora es la energía: “capas translúcidas, color luminoso y degradados que responden para indicar cuándo el software está escuchando, razonando y listo para ayudar”, como se ve en la app Gemini, el indicador de carga de AI Mode y Circle to Search. Los colores principales de la marca se emparejaron con equivalentes de alta luminancia mediante desplazamiento de tono (hue-shifting): “Los rojos se curvan hacia rosas cálidos y los azules se inclinan hacia cianes eléctricos”."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-four-color-pairings.webp"
-              },
-              {
-                "t": "p",
-                "x": "Google dejó de exigir el tratamiento de cuatro colores en todas las apps; las pruebas con usuarios mostraron que un color dominante aislado ayudaba a identificar las apps de Google Workspace un 20% más rápido. Las siluetas de los iconos evocan las curvas del hardware Pixel y de la barra de Search, y el logotipo “Google” usa ahora Google Sans Flex con colores distintivos más brillantes."
-              },
-              {
-                "t": "img",
-                "src": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-icon-colors.webp"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "figma-multiplayer-agent-security",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Figma, 멀티플레이어\n파일 속 에이전트 보안",
-      "body": "Figma가 공유 파일에서 에이전트 코드를 샌드박스에 가두는 방식을 설명했다.",
-      "mini_headline": "Figma의 에이전트 샌드박싱",
-      "tool": "Figma",
-      "source": "Figma Blog",
-      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-      "accent": "#0070f3",
+      "headline": "AI 획일화에 맞서\n손글씨 폰트가 돌아왔다",
+      "body": "Monotype의 Jordan Bell이 AI 시대 손글씨 폰트의 귀환을 짚는다.",
+      "mini_headline": "손글씨 폰트의 귀환",
+      "tool": "AI Workflow",
+      "source": "Creative Bloq",
+      "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+      "accent": "#ff5a4d",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+            "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
           },
           {
             "t": "p",
-            "x": "믿을 수 없는 코드를 샌드박스에 가두는 건 익숙한 일이다. 하지만 공유 파일 안에서 사용자 대신 움직일 권한까지 쥐여 주는 건 다른 문제다. Figma는 Figma Make와 Figma 에이전트에 들어간 에이전트를 두 가지 위협으로부터 어떻게 격리하고 묶어 두는지 설명했다. 하나는 사용자의 의도를 벗어나 움직이는 잘못 정렬된 에이전트, 다른 하나는 공유 파일 콘텐츠로 다른 편집자의 자격 증명을 노리는 악의적 협업자다."
+            "x": "AI가 디자인을 기계처럼 매끈하게 다듬는 세상에서 손글씨 폰트가 다시 관심을 모은다. 미켈란젤로에서 영감을 받은 Microsoft의 Michelangelo-inspired 스크립트, Monotype이 최근 확장한 클래식 Inkwell 서체 패밀리 같은 프로젝트가 그 계기다. Creative Bloq은 십 년 넘게 Inkwell을 작업해 온 Monotype 시니어 타입 디자이너 Jordan Bell을 만났다."
           },
           {
             "t": "p",
-            "x": "프롬프트마다 범위를 좁게 잡은 FigJWT가 하나씩 붙는다. AgentControl이 발급하는 서명 토큰이다. 토큰의 프로필이 LLM, MCP, 백엔드 접근 같은 기능을 제한하고, 파일 범위가 에이전트를 지금 열린 파일에 묶어 둔다."
+            "x": "\"우리는 수년간 인터페이스를 '더 깔끔하게', 아이덴티티를 더 단순하게, 콘텐츠를 더 일관되게 만들어 왔다. 모든 것을 안전하게 만들 때의 문제는 모든 것이 똑같아 보이기 시작한다는 점이다\"라고 Bell은 말한다. Inkwell의 새 Formal과 Chancery 디자인은 대체 글자로 손글씨 특유의 자연스러운 변화를 일부 담아냈다."
           },
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-            "cap": "프롬프트마다 범위를 좁게 잡은 FigJWT가 붙는다"
+            "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+            "cap": "Monotype Inkwell 폰트 패밀리 확장 (이미지 출처: Monotype)"
           },
           {
             "t": "p",
-            "x": "샌드박스는 기본적으로 허용 목록에 오른 호스트에만 요청 본문을 보낸다. 나머지 요청은 GET, HEAD, OPTIONS만 허용되고 URLs 길이도 10 KB로 묶인다. AI 게이트웨이 FigJWTs는 두 시간이 지나면 만료된다. 공유 파일용 샌드박스는 사용자마다 따로 주어지기 때문에, 한 편집자의 에이전트는 그 편집자 본인의 OAuth 연결만 쓸 수 있다."
+            "x": "AI 활용 사례로 Bell은 Claude 같은 LLMs로 누군가의 손글씨를 디지털 폰트로 만드는 경우를 든다. \"AI는 손글씨를 대체하기보다 새로운 쓰임새를 줄 수 있다.\" 그가 더 관심을 두는 쪽은 창작물의 주도권은 지키면서 AI가 리서치, 반복 작업, 폰트 엔지니어링을 거드는 방식이다. \"더 많이 만들 수 있다고 해서 반드시 더 나은 것을 만드는 것은 아니다.\""
           },
           {
-            "t": "img",
-            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-            "cap": "공유 파일, 분리된 권한"
+            "t": "p",
+            "x": "포장에 손글씨 폰트를 쓴다고 브랜드가 저절로 더 인간적이거나 진정성 있어지지는 않는다고 그는 경고한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "How Figma secures agents\nin multiplayer files",
-          "body": "Figma details how it sandboxes untrusted agent code in shared design files while still letting agents edit the canvas.",
-          "mini_headline": "Figma's agent sandboxing",
+          "headline": "Handwritten fonts return as\na response to AI sameness",
+          "body": "As AI pushes design toward uniformity, Monotype's Jordan Bell explains why handwritten, imperfect type is back.",
+          "mini_headline": "Handwritten fonts return",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Figma explains how it isolates and limits agents in Figma Make and the Figma agent against two threats: a misaligned agent acting against its user’s intent, and a malicious collaborator using shared file content to reach another editor’s credentials."
+                "x": "In a world where AI is fine-tuning design to a mechanical level, an interest in handwritten fonts is reemerging, thanks to projects like Microsoft's Michelangelo-inspired script and Monotype's recent expansion of the classic Inkwell type family. Creative Bloq spoke to Monotype Senior Type Designer Jordan Bell, who worked on Inkwell for over a decade."
               },
               {
                 "t": "p",
-                "x": "Each prompt gets a narrowly scoped FigJWT, a signed token minted by AgentControl, whose profile limits capabilities such as LLM, MCP and backend access; file scope restricts the agent to the active file."
+                "x": "\"We've spent years making interfaces 'cleaner', identities simpler and content more consistent. The problem with making everything safe is that everything starts to look the same,\" Bell says. With Inkwell, the new Formal and Chancery designs use alternate characters to introduce some of the natural variation of handwriting."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "Each prompt gets a narrowly scoped FigJWT"
+                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+                "cap": "Monotype Inkwell font family expansion (Image credit: Monotype)"
               },
               {
                 "t": "p",
-                "x": "By default, sandboxes can send a request body only to allowlisted hosts; other requests are limited to GET, HEAD or OPTIONS with URLs capped at 10 KB. AI gateway FigJWTs expire after two hours. Each user gets their own sandbox for a shared file, so an editor’s agent can only ever use that editor’s own OAuth connections."
+                "x": "On AI, Bell points to LLMs like Claude being used to turn someone's handwriting into a digital font: \"Rather than replacing handwriting, AI can potentially give it new applications.\" He is more interested in AI assisting with research, repetitive processes and font engineering, while retaining ownership of the creative work. \"Being able to produce more isn't necessarily the same as producing something better.\""
               },
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "Shared file, separate authority"
+                "t": "p",
+                "x": "He also warns that putting a handwritten font on your packaging doesn't automatically make your brand more human or authentic."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Figma, 멀티플레이어\n파일 속 에이전트 보안",
-          "body": "Figma가 공유 파일에서 에이전트 코드를 샌드박스에 가두는 방식을 설명했다.",
-          "mini_headline": "Figma의 에이전트 샌드박싱",
+          "headline": "AI 획일화에 맞서\n손글씨 폰트가 돌아왔다",
+          "body": "Monotype의 Jordan Bell이 AI 시대 손글씨 폰트의 귀환을 짚는다.",
+          "mini_headline": "손글씨 폰트의 귀환",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "믿을 수 없는 코드를 샌드박스에 가두는 건 익숙한 일이다. 하지만 공유 파일 안에서 사용자 대신 움직일 권한까지 쥐여 주는 건 다른 문제다. Figma는 Figma Make와 Figma 에이전트에 들어간 에이전트를 두 가지 위협으로부터 어떻게 격리하고 묶어 두는지 설명했다. 하나는 사용자의 의도를 벗어나 움직이는 잘못 정렬된 에이전트, 다른 하나는 공유 파일 콘텐츠로 다른 편집자의 자격 증명을 노리는 악의적 협업자다."
+                "x": "AI가 디자인을 기계처럼 매끈하게 다듬는 세상에서 손글씨 폰트가 다시 관심을 모은다. 미켈란젤로에서 영감을 받은 Microsoft의 Michelangelo-inspired 스크립트, Monotype이 최근 확장한 클래식 Inkwell 서체 패밀리 같은 프로젝트가 그 계기다. Creative Bloq은 십 년 넘게 Inkwell을 작업해 온 Monotype 시니어 타입 디자이너 Jordan Bell을 만났다."
               },
               {
                 "t": "p",
-                "x": "프롬프트마다 범위를 좁게 잡은 FigJWT가 하나씩 붙는다. AgentControl이 발급하는 서명 토큰이다. 토큰의 프로필이 LLM, MCP, 백엔드 접근 같은 기능을 제한하고, 파일 범위가 에이전트를 지금 열린 파일에 묶어 둔다."
+                "x": "\"우리는 수년간 인터페이스를 '더 깔끔하게', 아이덴티티를 더 단순하게, 콘텐츠를 더 일관되게 만들어 왔다. 모든 것을 안전하게 만들 때의 문제는 모든 것이 똑같아 보이기 시작한다는 점이다\"라고 Bell은 말한다. Inkwell의 새 Formal과 Chancery 디자인은 대체 글자로 손글씨 특유의 자연스러운 변화를 일부 담아냈다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "프롬프트마다 범위를 좁게 잡은 FigJWT가 붙는다"
+                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+                "cap": "Monotype Inkwell 폰트 패밀리 확장 (이미지 출처: Monotype)"
               },
               {
                 "t": "p",
-                "x": "샌드박스는 기본적으로 허용 목록에 오른 호스트에만 요청 본문을 보낸다. 나머지 요청은 GET, HEAD, OPTIONS만 허용되고 URLs 길이도 10 KB로 묶인다. AI 게이트웨이 FigJWTs는 두 시간이 지나면 만료된다. 공유 파일용 샌드박스는 사용자마다 따로 주어지기 때문에, 한 편집자의 에이전트는 그 편집자 본인의 OAuth 연결만 쓸 수 있다."
+                "x": "AI 활용 사례로 Bell은 Claude 같은 LLMs로 누군가의 손글씨를 디지털 폰트로 만드는 경우를 든다. \"AI는 손글씨를 대체하기보다 새로운 쓰임새를 줄 수 있다.\" 그가 더 관심을 두는 쪽은 창작물의 주도권은 지키면서 AI가 리서치, 반복 작업, 폰트 엔지니어링을 거드는 방식이다. \"더 많이 만들 수 있다고 해서 반드시 더 나은 것을 만드는 것은 아니다.\""
               },
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "공유 파일, 분리된 권한"
+                "t": "p",
+                "x": "포장에 손글씨 폰트를 쓴다고 브랜드가 저절로 더 인간적이거나 진정성 있어지지는 않는다고 그는 경고한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Figmaのエージェント\n共同編集ファイルでの防御",
-          "body": "Figmaは共有ファイルで信頼できないエージェントコードを隔離する方法を示した。",
-          "mini_headline": "Figmaのエージェント・サンドボックス",
+          "headline": "AIの均質化に抗い\n手書きフォントが復活",
+          "body": "AI均質化の中、手書き書体が戻る理由をMonotypeのJordan Bellが語る。",
+          "mini_headline": "手書きフォントが復活",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "信頼できないコードをサンドボックス化するのはおなじみの手法だが、共有ファイルの中でユーザーに代わって行動する権限まで与えるとなると話は別だ。Figmaは、Figma MakeとFigmaエージェントのエージェントを二つの脅威に対してどう隔離・制限しているかを説明している。ユーザーの意図に反して動くミスアラインしたエージェントと、共有ファイルのコンテンツを使って別の編集者の認証情報に手を伸ばす悪意ある共同作業者だ。"
+                "x": "AIがデザインを機械的なレベルまで微調整する世界で、手書きフォントへの関心が再び高まっている。ミケランジェロに着想を得たMicrosoftのMichelangelo-inspiredなスクリプト書体や、Monotypeが最近拡張した定番書体ファミリーInkwellなどのプロジェクトがきっかけだ。Creative Bloqは、十年以上Inkwellに携わってきたMonotypeのシニアタイプデザイナー、Jordan Bellに話を聞いた。"
               },
               {
                 "t": "p",
-                "x": "各プロンプトには、AgentControlが発行する署名付きトークンで、範囲を狭く絞ったFigJWTが付与される。そのプロファイルがLLM、MCP、バックエンドへのアクセスといった機能を制限し、ファイルスコープがエージェントの対象をアクティブなファイルに限定する。"
+                "x": "「私たちは何年もかけて、インターフェースを『よりクリーン』に、アイデンティティをよりシンプルに、コンテンツをより一貫したものにしてきた。すべてを安全にすることの問題は、すべてが同じように見え始めることだ」とBellは言う。Inkwellでは、新しいFormalとChanceryのデザインが代替文字を使い、手書きの自然なばらつきを一部取り入れている。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "各プロンプトには範囲を狭く絞ったFigJWTが付与される"
+                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+                "cap": "Monotype Inkwellフォントファミリーの拡張（画像提供：Monotype）"
               },
               {
                 "t": "p",
-                "x": "初期設定では、サンドボックスがリクエストボディを送れるのは許可リストにあるホストだけで、それ以外のリクエストはGET、HEAD、OPTIONSに限られ、URLsの長さは10 KBが上限だ。AIゲートウェイのFigJWTsは二時間で失効する。ユーザーごとに共有ファイル用の専用サンドボックスが割り当てられるため、ある編集者のエージェントが使えるのはその編集者自身のOAuth接続だけだ。"
+                "x": "AIについてBellは、ClaudeのようなLLMsが誰かの手書き文字をデジタルフォントに変換するために使われている例を挙げる。「AIは手書きを置き換えるのではなく、新たな用途を与えられる可能性がある」。彼がより関心を持つのは、創作の主導権を保ちながら、リサーチや反復作業、フォントエンジニアリングをAIが支援することだ。「より多く生み出せることは、必ずしもより良いものを生み出すことと同じではない」"
               },
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "共有ファイル、分離された権限"
+                "t": "p",
+                "x": "また彼は、パッケージに手書きフォントを使っただけで、ブランドが自動的により人間的で本物らしくなるわけではないと警告する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Figma如何保障\n多人协作文件中的智能体",
-          "body": "Figma介绍如何在共享设计文件中沙箱隔离不可信的智能体代码，同时让其编辑画布。",
-          "mini_headline": "Figma的智能体沙箱",
+          "headline": "对抗AI同质化\n手写字体回归",
+          "body": "在AI推动设计趋同之际，Monotype的Jordan Bell解释了手写字体为何回归。",
+          "mini_headline": "手写字体回归",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "对不可信代码做沙箱隔离并不新鲜，但赋予它在共享文件中代表用户行事的权限却是另一回事。Figma介绍了它如何针对两类威胁，对Figma Make和Figma智能体中的智能体进行隔离和限制：一是违背用户意图行事的未对齐智能体，二是利用共享文件内容获取其他编辑者凭据的恶意协作者。"
+                "x": "在AI将设计微调到机械化程度的当下，人们对手写字体的兴趣再度兴起，这得益于Microsoft受米开朗基罗启发（Michelangelo-inspired）的手写字体，以及Monotype近期对经典Inkwell字体家族的扩充等项目。Creative Bloq采访了Monotype高级字体设计师Jordan Bell，他参与Inkwell的工作已超过十年。"
               },
               {
                 "t": "p",
-                "x": "每个提示都会获得一个范围严格限定的FigJWT，这是由AgentControl签发的签名令牌，其配置文件限制LLM、MCP和后端访问等能力；文件范围则把智能体限定在当前活动文件内。"
+                "x": "“多年来，我们一直在让界面‘更干净’、让品牌形象更简洁、让内容更一致。把一切都做得稳妥的问题在于，一切都开始变得千篇一律，”Bell说。在Inkwell中，新的Formal和Chancery设计使用替代字符，引入了手写的一些自然变化。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "每个提示都会获得一个范围严格限定的FigJWT"
+                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+                "cap": "Monotype Inkwell字体家族扩充（图片来源：Monotype）"
               },
               {
                 "t": "p",
-                "x": "默认情况下，沙箱只能向允许列表中的主机发送请求体；其他请求仅限GET、HEAD或OPTIONS，且URLs上限为10 KB。AI网关的FigJWTs在两小时后过期。每位用户在共享文件中都有各自的沙箱，因此某位编辑者的智能体只能使用该编辑者本人的OAuth连接。"
+                "x": "谈到AI，Bell提到有人使用Claude等LLMs将个人笔迹转换为数字字体：“AI与其说是取代手写，不如说可能为其带来新的用途。”他更感兴趣的是让AI协助研究、重复性流程和字体工程，同时保留对创作工作的主导权。“能产出更多，并不一定等于产出更好的东西。”"
               },
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "共享文件，权限分离"
+                "t": "p",
+                "x": "他还提醒，在包装上使用手写字体，并不会自动让品牌显得更有人情味或更真实。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Así protege Figma a los agentes\nen archivos multijugador",
-          "body": "Figma detalla cómo aísla el código de agentes no confiables en archivos compartidos sin impedirles editar el lienzo.",
-          "mini_headline": "El sandboxing de agentes de Figma",
+          "headline": "Las fuentes manuscritas vuelven\nante la uniformidad de la AI",
+          "body": "Con la AI empujando hacia la uniformidad, Jordan Bell, de Monotype, explica el regreso de la letra manuscrita.",
+          "mini_headline": "Vuelven las fuentes manuscritas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Aislar código no confiable en un sandbox es algo conocido, pero darle autoridad para actuar en nombre de un usuario en un archivo compartido no lo es. Figma explica cómo aísla y limita a los agentes en Figma Make y en el agente de Figma frente a dos amenazas: un agente desalineado que actúa contra la intención de su usuario y un colaborador malicioso que usa el contenido del archivo compartido para llegar a las credenciales de otro editor."
+                "x": "En un mundo en el que la AI ajusta el diseño hasta un nivel mecánico, resurge el interés por las fuentes manuscritas gracias a proyectos como la escritura de Microsoft inspirada en Miguel Ángel (Michelangelo-inspired) y la reciente ampliación de la clásica familia tipográfica Inkwell de Monotype. Creative Bloq habló con Jordan Bell, Senior Type Designer de Monotype, que trabajó en Inkwell durante más de una década."
               },
               {
                 "t": "p",
-                "x": "Cada prompt recibe un FigJWT de alcance limitado, un token firmado emitido por AgentControl, cuyo perfil restringe capacidades como el acceso a LLM, MCP y al backend; el alcance de archivo limita al agente al archivo activo."
+                "x": "«Hemos pasado años haciendo las interfaces “más limpias”, las identidades más simples y el contenido más coherente. El problema de hacerlo todo seguro es que todo empieza a parecerse», dice Bell. En Inkwell, los nuevos diseños Formal y Chancery usan caracteres alternativos para introducir parte de la variación natural de la escritura a mano."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "Cada prompt recibe un FigJWT de alcance limitado"
+                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+                "cap": "Ampliación de la familia tipográfica Monotype Inkwell (Imagen: Monotype)"
               },
               {
                 "t": "p",
-                "x": "Por defecto, los sandboxes solo pueden enviar el cuerpo de una solicitud a hosts de una lista permitida; las demás solicitudes se limitan a GET, HEAD u OPTIONS, con URLs de hasta 10 KB. Los FigJWTs del gateway de AI caducan a las dos horas. Cada usuario tiene su propio sandbox para un archivo compartido, de modo que el agente de un editor solo puede usar las conexiones OAuth de ese mismo editor."
+                "x": "Sobre la AI, Bell señala que LLMs como Claude se usan para convertir la letra de alguien en una fuente digital: «En lugar de sustituir la escritura a mano, la AI puede darle nuevas aplicaciones». Le interesa más que la AI ayude en la investigación, los procesos repetitivos y la ingeniería de fuentes, manteniendo la autoría del trabajo creativo. «Poder producir más no es necesariamente lo mismo que producir algo mejor»."
               },
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "Archivo compartido, autoridad separada"
+                "t": "p",
+                "x": "También advierte que poner una fuente manuscrita en el envase no hace que una marca sea automáticamente más humana o auténtica."
               }
             ]
           }
@@ -1677,145 +1801,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Figma, 멀티플레이어\n파일 속 에이전트 보안",
-          "body": "Figma가 공유 파일에서 에이전트 코드를 샌드박스에 가두는 방식을 설명했다.",
-          "mini_headline": "Figma의 에이전트 샌드박싱",
+          "headline": "AI 획일화에 맞서\n손글씨 폰트가 돌아왔다",
+          "body": "Monotype의 Jordan Bell이 AI 시대 손글씨 폰트 귀환을 설명한다.",
+          "mini_headline": "손글씨 폰트의 귀환",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "신뢰할 수 없는 코드를 샌드박스에 가두는 일은 익숙하지만, 공유 파일에서 사용자를 대신해 행동할 권한까지 주는 일은 그렇지 않다. Figma는 Figma Make와 Figma 에이전트의 에이전트를 두 가지 위협에 맞서 어떻게 격리하고 제한하는지 설명한다. 하나는 사용자의 의도에 어긋나게 움직이는 잘못 정렬된 에이전트이고, 다른 하나는 공유 파일 콘텐츠를 이용해 다른 편집자의 자격 증명에 닿으려는 악의적 협업자다."
+                "x": "AI가 디자인을 기계적인 수준까지 다듬는 세상에서 손글씨 폰트에 대한 관심이 다시 살아나고 있다. 미켈란젤로에서 영감을 받은 Microsoft의 Michelangelo-inspired 스크립트, Monotype이 최근 확장한 클래식 Inkwell 서체 패밀리 같은 프로젝트 덕분이다. Creative Bloq은 십 년 넘게 Inkwell 작업을 해 온 Monotype 시니어 타입 디자이너 Jordan Bell과 이야기를 나눴다."
               },
               {
                 "t": "p",
-                "x": "각 프롬프트는 AgentControl이 발급하는 서명 토큰으로, 범위를 좁게 지정한 FigJWT를 받는다. 이 토큰의 프로필은 LLM, MCP, 백엔드 접근 같은 기능을 제한하고, 파일 범위는 에이전트를 현재 활성 파일로 묶는다."
+                "x": "\"우리는 수년간 인터페이스를 '더 깔끔하게', 아이덴티티를 더 단순하게, 콘텐츠를 더 일관되게 만들어 왔다. 모든 것을 안전하게 만들 때의 문제는 모든 것이 똑같아 보이기 시작한다는 점이다\"라고 Bell은 말한다. Inkwell에서는 새로운 Formal과 Chancery 디자인이 대체 글자를 활용해 손글씨의 자연스러운 변화를 일부 담아낸다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "각 프롬프트는 범위를 좁게 지정한 FigJWT를 받는다"
+                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+                "cap": "Monotype Inkwell 폰트 패밀리 확장 (이미지 출처: Monotype)"
               },
               {
                 "t": "p",
-                "x": "기본적으로 샌드박스는 허용 목록에 있는 호스트에만 요청 본문을 보낼 수 있고, 그 밖의 요청은 GET, HEAD, OPTIONS로 제한되며 URLs 길이는 10 KB까지다. AI 게이트웨이 FigJWTs는 두 시간 뒤 만료된다. 사용자마다 공유 파일용 샌드박스를 따로 받으므로, 한 편집자의 에이전트는 오직 그 편집자 자신의 OAuth 연결만 쓸 수 있다."
+                "x": "AI에 대해 Bell은 Claude 같은 LLMs가 누군가의 손글씨를 디지털 폰트로 바꾸는 데 쓰이는 사례를 든다. \"AI는 손글씨를 대체하기보다 새로운 쓰임새를 줄 수 있다.\" 그는 창작물의 주도권은 지키면서 AI가 리서치, 반복 작업, 폰트 엔지니어링을 돕는 데 더 관심이 있다. \"더 많이 만들 수 있다고 해서 반드시 더 나은 것을 만드는 것은 아니다.\""
               },
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "공유 파일, 분리된 권한"
+                "t": "p",
+                "x": "그는 포장에 손글씨 폰트를 쓴다고 브랜드가 저절로 더 인간적이거나 진정성 있어지는 것은 아니라고 경고한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Figmaのエージェント\n共同編集ファイルでの防御",
-          "body": "Figmaは共有ファイルで信頼できないエージェントコードを隔離する方法を示した。",
-          "mini_headline": "Figmaのエージェント・サンドボックス",
+          "headline": "AIの均質化に抗い\n手書きフォントが復活",
+          "body": "AI均質化の中、手書き書体が戻る理由をMonotypeのJordan Bellが語る。",
+          "mini_headline": "手書きフォントが復活",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "信頼できないコードをサンドボックス化するのはおなじみの手法だが、共有ファイルの中でユーザーに代わって行動する権限まで与えるとなると話は別だ。Figmaは、Figma MakeとFigmaエージェントのエージェントを二つの脅威に対してどう隔離・制限しているかを説明している。ユーザーの意図に反して動くミスアラインしたエージェントと、共有ファイルのコンテンツを使って別の編集者の認証情報に手を伸ばす悪意ある共同作業者だ。"
+                "x": "AIがデザインを機械的なレベルまで微調整する世界で、手書きフォントへの関心が再び高まっている。ミケランジェロに着想を得たMicrosoftのMichelangelo-inspiredなスクリプト書体や、Monotypeが最近拡張した定番書体ファミリーInkwellなどのプロジェクトがきっかけだ。Creative Bloqは、十年以上Inkwellに携わってきたMonotypeのシニアタイプデザイナー、Jordan Bellに話を聞いた。"
               },
               {
                 "t": "p",
-                "x": "各プロンプトには、AgentControlが発行する署名付きトークンで、範囲を狭く絞ったFigJWTが付与される。そのプロファイルがLLM、MCP、バックエンドへのアクセスといった機能を制限し、ファイルスコープがエージェントの対象をアクティブなファイルに限定する。"
+                "x": "「私たちは何年もかけて、インターフェースを『よりクリーン』に、アイデンティティをよりシンプルに、コンテンツをより一貫したものにしてきた。すべてを安全にすることの問題は、すべてが同じように見え始めることだ」とBellは言う。Inkwellでは、新しいFormalとChanceryのデザインが代替文字を使い、手書きの自然なばらつきを一部取り入れている。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "各プロンプトには範囲を狭く絞ったFigJWTが付与される"
+                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+                "cap": "Monotype Inkwellフォントファミリーの拡張（画像提供：Monotype）"
               },
               {
                 "t": "p",
-                "x": "初期設定では、サンドボックスがリクエストボディを送れるのは許可リストにあるホストだけで、それ以外のリクエストはGET、HEAD、OPTIONSに限られ、URLsの長さは10 KBが上限だ。AIゲートウェイのFigJWTsは二時間で失効する。ユーザーごとに共有ファイル用の専用サンドボックスが割り当てられるため、ある編集者のエージェントが使えるのはその編集者自身のOAuth接続だけだ。"
+                "x": "AIについてBellは、ClaudeのようなLLMsが誰かの手書き文字をデジタルフォントに変換するために使われている例を挙げる。「AIは手書きを置き換えるのではなく、新たな用途を与えられる可能性がある」。彼がより関心を持つのは、創作の主導権を保ちながら、リサーチや反復作業、フォントエンジニアリングをAIが支援することだ。「より多く生み出せることは、必ずしもより良いものを生み出すことと同じではない」"
               },
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "共有ファイル、分離された権限"
+                "t": "p",
+                "x": "また彼は、パッケージに手書きフォントを使っただけで、ブランドが自動的により人間的で本物らしくなるわけではないと警告する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Figma如何保障\n多人协作文件中的智能体",
-          "body": "Figma介绍如何在共享设计文件中沙箱隔离不可信的智能体代码，同时让其编辑画布。",
-          "mini_headline": "Figma的智能体沙箱",
+          "headline": "对抗AI同质化\n手写字体回归",
+          "body": "在AI推动设计趋同之际，Monotype的Jordan Bell解释了手写字体为何回归。",
+          "mini_headline": "手写字体回归",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "对不可信代码做沙箱隔离并不新鲜，但赋予它在共享文件中代表用户行事的权限却是另一回事。Figma介绍了它如何针对两类威胁，对Figma Make和Figma智能体中的智能体进行隔离和限制：一是违背用户意图行事的未对齐智能体，二是利用共享文件内容获取其他编辑者凭据的恶意协作者。"
+                "x": "在AI将设计微调到机械化程度的当下，人们对手写字体的兴趣再度兴起，这得益于Microsoft受米开朗基罗启发（Michelangelo-inspired）的手写字体，以及Monotype近期对经典Inkwell字体家族的扩充等项目。Creative Bloq采访了Monotype高级字体设计师Jordan Bell，他参与Inkwell的工作已超过十年。"
               },
               {
                 "t": "p",
-                "x": "每个提示都会获得一个范围严格限定的FigJWT，这是由AgentControl签发的签名令牌，其配置文件限制LLM、MCP和后端访问等能力；文件范围则把智能体限定在当前活动文件内。"
+                "x": "“多年来，我们一直在让界面‘更干净’、让品牌形象更简洁、让内容更一致。把一切都做得稳妥的问题在于，一切都开始变得千篇一律，”Bell说。在Inkwell中，新的Formal和Chancery设计使用替代字符，引入了手写的一些自然变化。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "每个提示都会获得一个范围严格限定的FigJWT"
+                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+                "cap": "Monotype Inkwell字体家族扩充（图片来源：Monotype）"
               },
               {
                 "t": "p",
-                "x": "默认情况下，沙箱只能向允许列表中的主机发送请求体；其他请求仅限GET、HEAD或OPTIONS，且URLs上限为10 KB。AI网关的FigJWTs在两小时后过期。每位用户在共享文件中都有各自的沙箱，因此某位编辑者的智能体只能使用该编辑者本人的OAuth连接。"
+                "x": "谈到AI，Bell提到有人使用Claude等LLMs将个人笔迹转换为数字字体：“AI与其说是取代手写，不如说可能为其带来新的用途。”他更感兴趣的是让AI协助研究、重复性流程和字体工程，同时保留对创作工作的主导权。“能产出更多，并不一定等于产出更好的东西。”"
               },
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "共享文件，权限分离"
+                "t": "p",
+                "x": "他还提醒，在包装上使用手写字体，并不会自动让品牌显得更有人情味或更真实。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Así protege Figma a los agentes\nen archivos multijugador",
-          "body": "Figma detalla cómo aísla el código de agentes no confiables en archivos compartidos sin impedirles editar el lienzo.",
-          "mini_headline": "El sandboxing de agentes de Figma",
+          "headline": "Las fuentes manuscritas vuelven\nante la uniformidad de la AI",
+          "body": "Con la AI empujando hacia la uniformidad, Jordan Bell, de Monotype, explica el regreso de la letra manuscrita.",
+          "mini_headline": "Vuelven las fuentes manuscritas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1632&h=918&q=75&fit=max&auto=format"
+                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Aislar código no confiable en un sandbox es algo conocido, pero darle autoridad para actuar en nombre de un usuario en un archivo compartido no lo es. Figma explica cómo aísla y limita a los agentes en Figma Make y en el agente de Figma frente a dos amenazas: un agente desalineado que actúa contra la intención de su usuario y un colaborador malicioso que usa el contenido del archivo compartido para llegar a las credenciales de otro editor."
+                "x": "En un mundo en el que la AI ajusta el diseño hasta un nivel mecánico, resurge el interés por las fuentes manuscritas gracias a proyectos como la escritura de Microsoft inspirada en Miguel Ángel (Michelangelo-inspired) y la reciente ampliación de la clásica familia tipográfica Inkwell de Monotype. Creative Bloq habló con Jordan Bell, Senior Type Designer de Monotype, que trabajó en Inkwell durante más de una década."
               },
               {
                 "t": "p",
-                "x": "Cada prompt recibe un FigJWT de alcance limitado, un token firmado emitido por AgentControl, cuyo perfil restringe capacidades como el acceso a LLM, MCP y al backend; el alcance de archivo limita al agente al archivo activo."
+                "x": "«Hemos pasado años haciendo las interfaces “más limpias”, las identidades más simples y el contenido más coherente. El problema de hacerlo todo seguro es que todo empieza a parecerse», dice Bell. En Inkwell, los nuevos diseños Formal y Chancery usan caracteres alternativos para introducir parte de la variación natural de la escritura a mano."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/39a5c1d4fc721bc0681c86f7f55bc8f8ee3ba585-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "Cada prompt recibe un FigJWT de alcance limitado"
+                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+                "cap": "Ampliación de la familia tipográfica Monotype Inkwell (Imagen: Monotype)"
               },
               {
                 "t": "p",
-                "x": "Por defecto, los sandboxes solo pueden enviar el cuerpo de una solicitud a hosts de una lista permitida; las demás solicitudes se limitan a GET, HEAD u OPTIONS, con URLs de hasta 10 KB. Los FigJWTs del gateway de AI caducan a las dos horas. Cada usuario tiene su propio sandbox para un archivo compartido, de modo que el agente de un editor solo puede usar las conexiones OAuth de ese mismo editor."
+                "x": "Sobre la AI, Bell señala que LLMs como Claude se usan para convertir la letra de alguien en una fuente digital: «En lugar de sustituir la escritura a mano, la AI puede darle nuevas aplicaciones». Le interesa más que la AI ayude en la investigación, los procesos repetitivos y la ingeniería de fuentes, manteniendo la autoría del trabajo creativo. «Poder producir más no es necesariamente lo mismo que producir algo mejor»."
               },
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/f2327cc19de38e662bdd5aa6620d6334d825b0cb-3264x2176.jpg?w=1080&h=720&q=75&fit=max&auto=format",
-                "cap": "Archivo compartido, autoridad separada"
+                "t": "p",
+                "x": "También advierte que poner una fuente manuscrita en el envase no hace que una marca sea automáticamente más humana o auténtica."
               }
             ]
           }

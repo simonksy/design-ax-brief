@@ -1,29 +1,7 @@
-{
-  "date": "2026-12-05",
-  "section": "games",
-  "media": [
-    {
-      "id": "games-ck3-ai-events-rewrite",
-      "type": "video",
-      "src": "pipeline/media/games-ck3-ai-events-rewrite.mp4",
-      "poster": "pipeline/media/games-ck3-ai-events-rewrite.jpg"
-    },
-    {
-      "id": "openmoss-zeta-gta6-xbox",
-      "type": "image",
-      "src": "pipeline/media/openmoss-zeta-gta6-xbox.png"
-    },
-    {
-      "id": "devin-for-gaming-cognition",
-      "type": "video",
-      "src": "pipeline/media/devin-for-gaming-cognition.mp4",
-      "poster": "pipeline/media/devin-for-gaming-cognition.jpg"
-    },
-    {
-      "id": "amd-neural-rendering-fsr",
-      "type": "video",
-      "src": "pipeline/media/amd-neural-rendering-fsr.mp4",
-      "poster": "pipeline/media/amd-neural-rendering-fsr.jpg"
-    }
-  ]
-}
+{"date":"2026-12-06","section":"games","media":[
+{"id":"activision-qa-union-ai-contract","type":"image","src":"pipeline/media/activision-qa-union-ai-contract.jpg"},
+{"id":"steam-ai-disclosure-surge","type":"image","src":"pipeline/media/steam-ai-disclosure-surge.jpg"},
+{"id":"doubleu-genai-ad-creative","type":"svg"},
+{"id":"supercell-paananen-ai-interview","type":"video","src":"pipeline/media/supercell-paananen-ai-interview.mp4","poster":"pipeline/media/supercell-paananen-ai-interview.jpg"},
+{"id":"gamespark-noai-showcase-organiser","type":"image","src":"pipeline/media/gamespark-noai-showcase-organiser.png"}
+]}

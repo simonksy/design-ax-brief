@@ -13658,6 +13658,127 @@
           "x": "CD Baby delivers to more than 150 DSPs. Artists keep 100% ownership of their rights and pay a per-release fee. Part of Virgin Music Group since the UMG company's acquisition of Downtown earlier this year, CD Baby's distribution, trends and analytics are supported by Fuga."
         }
       ]
+    },
+    "music/bosher-personality-rights-petition": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+        },
+        {
+          "t": "p",
+          "x": "Earlier this week 5000 performers signed an open letter calling for new legal protections to help people control their voice and likeness in the context of AI. Now IP expert Hayleigh Bosher has set up a petition calling on the UK government to introduce a personality right to protect voice and likeness against AI-generated digital replicas."
+        },
+        {
+          "t": "p",
+          "x": "Bosher tells CMU that “unauthorised deepfakes are a growing threat to the livelihood of the creative industry workforce”, and that a new personality right “would mean that everyone owns their digital selves”."
+        },
+        {
+          "t": "p",
+          "x": "The government has already committed to a consultation on digital replicas, but the petition says “we think more needs to be done” and calls on the government “to implement personality rights into UK law to protect people against non-consensual deepfakes, digital replicas and human digital twins”."
+        },
+        {
+          "t": "p",
+          "x": "Performers don’t necessarily own the copyright in recordings in which they appear, and personality rights don’t currently exist in the UK. Equity’s open letter, signed by the likes of Judi Dench, Cate Blanchett and Kate Winslet, calls for urgent action."
+        },
+        {
+          "t": "p",
+          "x": "The petition is on Parliament’s website: at 10,000 signatures over the next six months the government must respond; above 100,000 it will be considered for debate."
+        }
+      ]
+    },
+    "music/overloud-thu-ios-nam": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+        },
+        {
+          "t": "p",
+          "x": "Overloud has added the NAM Player to THU, its guitar amp simulator for iOS."
+        },
+        {
+          "t": "p",
+          "x": "NAM (Neural Amp Modeler) is a technology that uses machine learning to recreate the sound of real amps and pedals. The NAM Player lets you load NAM profiles into THU's sound chain. It first arrived in the desktop version with the v2.2 update in November."
+        },
+        {
+          "t": "p",
+          "x": "Beyond loading profiles, the NAM Player lets you shape the sound with Overloud's proprietary technologies, including Amp Tweaks, AIR (Amp In Room), and Fluid Processing."
+        },
+        {
+          "t": "p",
+          "x": "Owners of the iOS Premium Bundle can update for free. After updating the app through the App Store, tap 'PURCHASE HISTORY' and then 'RESTORE ALL PURCHASES' in the app."
+        },
+        {
+          "t": "p",
+          "x": "The THU Premium Pack includes the NAM Player. It also offers 90 guitar amps and 4 bass amps, 50 guitar cabinets and 2 bass cabinets, and 18 microphone models. Up to four microphones can be used on each cabinet. More than 1,000 presets are also provided."
+        },
+        {
+          "t": "p",
+          "x": "The THU Premium Pack is currently on sale for $79.99, down from $139.99. Desktop THU Premium users can extend their license for $39.99."
+        }
+      ]
+    },
+    "music/migumusic-v1-fullsong": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Full-song generation from lyrics and style descriptions requires audio tokens that are predictable over long sequences yet retain enough acoustic detail for high-fidelity stereo synthesis. To meet both requirements, the authors introduce the Dual-Objective Music Tokenizer (DoMT), a dual-codebook codec jointly trained for next-token prediction and flow-matching reconstruction. DoMT represents musical content in a semantic stream and complementary acoustic detail in an aligned residual stream; a shared causal language model predicts both streams in parallel."
+        },
+        {
+          "t": "p",
+          "x": "The generated streams are rendered with two cascaded diffusion transformers: the first performs cross-domain reconstruction to a continuous stereo audio latent, the second performs in-domain refinement to improve timbre, transients, and spatial detail."
+        },
+        {
+          "t": "p",
+          "x": "Scores from SongBench, CMI-RM, and AudioBox are combined into a composite reward for offline direct preference optimization. For rearrangement, a music creation harness plans and renders candidate arrangements, evaluates prompt adherence and musical quality, and applies a masked chain of thought in ABC notation to guide edits. On the Artificial Analysis music generation leaderboard, the model ranks close to Mureka V9.5."
+        }
+      ]
+    },
+    "music/umg-nventures-distrokid-filings": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+          "cap": "Photo Credit: Mariia Shalabaieva"
+        },
+        {
+          "t": "p",
+          "x": "Universal Music has fired back against Nvidia’s motion to quash a Suno-related subpoena, and the distinct UMG v. DistroKid showdown’s document-production wheels are officially in motion: the major confirmed serving the distributor with an initial set of document-production requests in its suit over allegedly “flooding platforms with AI-generated slop.”"
+        },
+        {
+          "t": "p",
+          "x": "NVentures, a Suno Series C participant, had taken aim at Universal Music’s and Sony Music’s “inappropriate” deposition demand. The majors are adamant about the value of information concerning NVentures’ Suno due diligence, pre-investment relationship with Suno brass, and training-related business and copyright risks. “NVentures holds evidence of Suno’s state of mind that Suno’s own files may not contain,” they wrote."
+        },
+        {
+          "t": "p",
+          "x": "They called NVentures’ 6,324-document production “vastly overstated”: “4,409 of the 6,324 documents in the production are copies of one internal NVIDIA newsletter email.”"
+        },
+        {
+          "t": "p",
+          "x": "Separately, Magistrate Judge Luke Evans recommended approving Suno’s motion to compel stream-volume data from the Mechanical Licensing Collective."
+        }
+      ]
+    },
+    "music/youtube-ai-payout-policy": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "YouTube is sharing three updates on how it is protecting and rewarding artists as AI changes music. “YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool will also help artists who opt in flag deceptive imitations of their singing voices for removal,” said Michael Nash, EVP & Chief Digital Officer, Universal Music Group."
+        },
+        {
+          "t": "p",
+          "x": "Likeness detection, now for an artist's voice: many artists already use YouTube's likeness detection tool to find AI-generated videos that use their face, and YouTube is starting to roll out a new tool for artists and their representatives that detects singing voices. It automatically scans YouTube for AI-generated content that simulates a participating artist's voice; when it finds a match, the artist chooses whether to request removal or leave it up."
+        },
+        {
+          "t": "p",
+          "x": "Subscription payouts favor human artists: YouTube is currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists."
+        },
+        {
+          "t": "p",
+          "x": "Discovery that puts artists first: recommendations on YouTube and YouTube Music connect fans with high quality music made by humans and reduce the spread of low quality tracks generated by AI, and YouTube now labels songs when AI plays a significant part in making them. “My voice is my story,” said Daddy Yankee."
+        }
+      ]
     }
   }
 }
