@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "issue": "소재 연구, 단계마다 AI",
+    "date": "2026.12.05",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "원문 4건 대조(phys.org는 .amp로 수신): 날짜를 원문 게재일로 고침(Tianjin 12.01→11.29, 2D 적층 로봇 12.03→12.01, Skoltech 12.05→12.02). Skoltech '8배 빨리'는 팔라듐 판별이 아니라 피크 분리 단계 속도라 본문에서 뺌. 수치 100편+·LTAOC, 250회 계산 43 vs 11, 44회·16개 중 9개, ROC AUC 0.99·10 nM 확인.",
+    "sources": [
+      "EurekAlert! (KeAi) — AI-guided design yields a fast halide solid electrolyte for long-life all-solid-state batteries (2026.11.29)",
+      "Phys.org (EPFL) — AI nearly quadruples promising crystal designs for electronics on same computing budget (2026.12.01)",
+      "Nature Sensors — An AI-driven robotic system for two-dimensional hetero-assemblies (2026.12.01)",
+      "Phys.org (Skoltech) — AI spots palladium in chemical mixtures, helping chemists see how reactions unfold (2026.12.02)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 과학 · 11.29~12.02",
+      "thread": [
+        {
+          "d": "11.29",
+          "t": "문헌 채굴",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.01",
+          "t": "결정 설계",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.01",
+          "t": "적층 로봇",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.02",
+          "t": "스펙트럼",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        }
+      ],
+      "thread_note": "AI가 소재 연구의 찾기·설계·제작·판독을 한 단계씩 맡는다",
+      "eyebrow": "흐름 · 과학",
+      "headline": "소재 연구 전 과정에\nAI가 들어왔다",
+      "body": "한 건씩 보면 각자 다른 실험이다. 문헌 채굴, 결정 설계, 적층, 스펙트럼 판독까지 나흘 새 AI가 한 단계씩 맡았다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.11.29",
+      "headline": "논문 더미에서 전해질 규칙을 캤다",
+      "body": "LLM이 100편 넘는 논문에서 할라이드 고체전해질 기록을 뽑고, 기계학습이 찾은 규칙대로 LTAOC를 합성했다.",
+      "foot": "2026.11.29",
+      "_src": "https://www.eurekalert.org/news-releases/1153743",
+      "_id": "tianjin-halide-electrolyte-ai",
+      "media": "pipeline/media/tianjin-halide-electrolyte-ai.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "같은 계산에 결정은 네 배 가까이",
+      "body": "EPFL MatInvent는 강화학습으로 제 설계를 고친다. 밴드갭 3 eV 근처 안정 결정을 찾았다. 실험 검증은 아직이다.",
+      "foot": "2026.12.01",
+      "_src": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
+      "_id": "epfl-matinvent-crystals",
+      "stat_top": "MatterGen 11개",
+      "stat_arrow": "같은 250번의 물성 계산으로",
+      "stat_bottom": "MatInvent 43개",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.01",
+      "headline": "2D 소재 쌓는 로봇, 할수록 는다",
+      "body": "쌓을 때마다 남는 데이터로 강화학습한다. 마법각 그래핀 44번 시도, 냉각한 16개 중 9개가 초전도를 보였다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.nature.com/articles/s44460-026-00144-x",
+      "_id": "robotic-2d-heterostack-lab",
+      "media": "pipeline/media/robotic-2d-heterostack-lab.png"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "스펙트럼 속 팔라듐, AI가 짚는다",
+      "body": "신경망이 반응 혼합물의 질량 스펙트럼에서 팔라듐 이온을 골라낸다. ROC AUC 0.99, 10 nM 농도까지 찾았다.",
+      "foot": "2026.12.02",
+      "_src": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
+      "_id": "skoltech-palladium-massspec",
+      "media": "pipeline/media/skoltech-palladium-massspec.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

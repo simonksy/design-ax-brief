@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "issue": "AI는 데려오고, 사람이 샀다",
+    "date": "2026.12.05",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "원문 대조: 뉴스1(11.29 KST 게재, 아카이브 11.30) 68%·작년 38%·유입 100%↑, Retail Dive(12.01 게재, 아카이브 12.02) 91%·72%·$15.6B 확인. PPC Land 3건은 Cloudflare 차단이라 enrichment 전문으로 6.6배·기준치 비공개, 51%(9월)·42%(5월)·90여 곳·Treangen 인용, 979곳·약 5.1M·500건에 1건 확인. 11.30 마케팅 trend(Muse)와 겹치지 않게 Stripe 카드는 뺌. 사진은 사이버먼데이 1장만, 나머지는 stat·quote.",
+    "sources": [
+      "뉴스1 — AI가 바꾼 美 블프…매장 방문 줄고 온라인 매출 11% 급증(종합) (2026.11.29)",
+      "Retail Dive — Cyber Monday raked in sales as shoppers sought out electronics (2026.12.01)",
+      "PPC Land — Shopify merchants sell $18.1bn over Black Friday weekend, up 24% (2026.12.02)",
+      "PPC Land — NIQ links AI shopping picks to sales at over 90 US e-retailers (2026.12.04)",
+      "PPC Land — Black Friday AI agents: 1 in 500 sessions included a purchase, Clarity finds (2026.12.05)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 마케팅 · 11.29~12.05",
+      "thread": [
+        {
+          "d": "11.29",
+          "t": "블프 전환",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.01",
+          "t": "사이버먼데이",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.02",
+          "t": "AI 주문",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.04",
+          "t": "추천 측정",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.05",
+          "t": "에이전트",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        }
+      ],
+      "thread_note": "AI가 데려온 손님은 잘 사지만, 에이전트가 혼자 사는 일은 아직 드물다",
+      "eyebrow": "흐름 · 마케팅",
+      "headline": "AI는 데려오고\n사람이 샀다",
+      "body": "한 건씩 보면 AI 쇼핑은 다 호황이다. 엿새치 집계를 꿰면 AI 손님은 잘 샀지만, 에이전트 혼자 산 일은 드물었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.29",
+      "headline": "블프, AI 손님이\n더 잘 샀다",
+      "body": "Adobe 집계로 AI를 거쳐 들어온 쇼핑객의 구매 전환율이 다른 경로보다 68% 높았다. 지난해 격차는 38%였다.",
+      "foot": "2026.11.29",
+      "_src": "https://www.news1.kr/world/international-economy/6369344",
+      "_id": "adobe-blackfriday-ai-referral",
+      "stat_top": "작년 격차 38%",
+      "stat_arrow": "AI 경유 쇼핑객 구매 전환율",
+      "stat_bottom": "68% 더 높게",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.01",
+      "headline": "사이버먼데이도\n같은 그림",
+      "body": "Adobe 집계로 미국 소매 사이트의 AI 유입은 1년 새 91% 늘었고, AI 유입의 구매 전환은 72% 높았다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+      "_id": "cybermonday-adobe-ai-conversion",
+      "media": "pipeline/media/cybermonday-adobe-ai-conversion.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "Shopify, AI 주문\n6.6배로",
+      "body": "BFCM 매출 $18.1bn(+24%), AI 채널 주문은 지난해의 6.6배. 다만 기준치를 밝히지 않아 실제 규모는 알 수 없다.",
+      "foot": "2026.12.02",
+      "_src": "https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/",
+      "_id": "shopify-bfcm-18bn-ai-orders",
+      "stat_top": "2025년 AI 채널 주문",
+      "stat_arrow": "기준치는 비공개",
+      "stat_bottom": "6.6배",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "quote",
+      "eyebrow": "2026.12.04",
+      "headline": "추천이 매출로\n이어지는지 잰다",
+      "body": "NIQ·Similarweb이 AI 비서의 상품 추천과 US 이커머스 90여 곳 매출의 연관성을 보여주는 도구를 냈다.",
+      "foot": "2026.12.04",
+      "_src": "https://ppc.land/niq-links-ai-shopping-picks-to-sales-at-over-90-us-e-retailers/",
+      "_id": "niq-similarweb-ai-picks-sales",
+      "quote": "소비자가 쇼핑 조언을\nAI에 구할 때 무슨 일이\n일어나는지 브랜드가\n이해해야 한다",
+      "quote_by": "Troy Treangen · NIQ 최고 AI·성장 책임자"
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.12.05",
+      "headline": "에이전트 혼자선\n500번에 1번",
+      "body": "Clarity가 커머스 979곳을 본 결과 AI 에이전트 세션 약 5.1M 건 중 구매가 잡힌 건 500건에 1건꼴이었다.",
+      "foot": "2026.12.05",
+      "_src": "https://ppc.land/black-friday-ai-agents-1-in-500-sessions-included-a-purchase-clarity-finds/",
+      "_id": "clarity-black-friday-agents",
+      "stat_top": "에이전트 세션 약 5.1M",
+      "stat_arrow": "구매가 잡힌 세션",
+      "stat_bottom": "500건에 1건",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

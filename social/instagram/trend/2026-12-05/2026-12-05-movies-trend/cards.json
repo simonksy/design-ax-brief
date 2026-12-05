@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "AI는 초안, 고치는 건 아티스트",
+    "date": "2026.12.05",
+    "section": "MOVIES",
+    "accent": "#7928ca",
+    "note": "원문 4건 대조(AWN·Tech Xplore는 봇 차단이라 수집 당시 원문 발췌·게재 시각으로 확인): 날짜를 원문 게재일로 고침(Reallusion 12.02→12.01, Higgsline 12.04→12.03, SpeLL 12.04→12.03, FlipMove 12.05→12.04). 9분·3주·약 $90,000·12월 11일, 디자이너 20명·약 4배·UIST 최우수 논문, 90% 넘게·20분→2분 확인. 어제 회차(얼굴 스캔)와 겹치지 않게 다른 전선을 골랐다. 사진은 Higgsline 한 장만, Reallusion 영상은 다른 회차에서 썼으므로 stat로.",
+    "sources": [
+      "PR Newswire — Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance (2026.12.01)",
+      "Animation World Network — Higgsfield's Higgsline Lets 2D Animators Redraw Every AI In-Between (2026.12.03)",
+      "Tech Xplore — AI framework creates editable 3D visual effects from text prompts (2026.12.03)",
+      "Señal News — Animaj adds 3D asset generation to its FlipMove AI animation workflow (2026.12.04)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 영화 · 12.01~12.04",
+      "thread": [
+        {
+          "d": "12.01",
+          "t": "표정 연기",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.03",
+          "t": "중간 프레임",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.03",
+          "t": "3D 효과",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.04",
+          "t": "3D 에셋",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        }
+      ],
+      "thread_note": "AI 제작 도구가 한 번에 뽑는 결과물에서 아티스트가 고치는 초안으로 바뀐다",
+      "eyebrow": "흐름 · 영화",
+      "headline": "AI는 초안,\n고치는 건 아티스트",
+      "body": "하나씩 보면 기능 추가다. 나흘을 이어 보면 표정·작화·효과·모델링 모두 AI가 뽑고 사람이 고치는 구조로 간다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "목소리로 만든 표정,\niClone에서 다듬다",
+      "body": "Voice Performer는 대본·녹음 음성으로 3D 표정 연기를 만든다. 감정 태그와 세부 조정은 iClone 안에서 한다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.prnewswire.com/news-releases/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance-302953827.html",
+      "_id": "reallusion-voice-performer",
+      "stat_top": "대본·녹음 음성",
+      "stat_arrow": "감정 태그·미세 조정",
+      "stat_bottom": "3D 표정 연기",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "AI 중간 프레임,\n한 장씩 다시 그린다",
+      "body": "AI가 채운 중간 프레임을 어느 장이든 손으로 고친다. 이 도구로 9분 단편 'REC'을 3주, 약 $90,000에 만들었다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
+      "_id": "higgsline-2d-inbetween",
+      "media": "pipeline/media/higgsline-2d-inbetween.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.03",
+      "headline": "텍스트가\n고칠 수 있는 VFX로",
+      "body": "GIST의 SpeLL은 전문가 에셋으로 3D 효과 초안을 짠다. VFX 디자이너 20명은 수작업보다 평균 약 4배 빨리 끝냈다.",
+      "foot": "2026.12.03",
+      "_src": "https://techxplore.com/news/2026-12-ai-framework-3d-visual-effects.html",
+      "_id": "gist-spell-3dvfx",
+      "quote": "SpeLL은 VFX 아티스트를\n대체하지 않는다.\n아이디어를 고칠 수 있는\n효과로 바꾸도록 돕는다",
+      "quote_by": "SeungJun Kim · GIST 교수"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.04",
+      "headline": "2D 시안이\n고칠 수 있는 3D로",
+      "body": "FlipMove가 Blender 안에서 2D 디자인을 편집 가능한 3D 모델로 바꾼다. 걸리는 시간은 90% 넘게 줄었다.",
+      "foot": "2026.12.04",
+      "_src": "https://senalnews.com/en/content/animaj-adds-3d-asset-generation-to-its-flipmove-ai-animation-workflow",
+      "_id": "animaj-flipmove-3d-assets",
+      "stat_top": "2D 시안 → 3D 에셋",
+      "stat_arrow": "Blender 안 변환 시간",
+      "stat_bottom": "90%+ 단축",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
