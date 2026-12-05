@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "issue": "YouTube, 완전 AI 곡을 구독 수익 배분에서 뺀다",
+    "date": "2026.12.04",
+    "section": "MUSIC",
+    "accent": "#eb367f",
+    "note": "YouTube 공식 블로그 원문(Waleed Diab, Global Head of Recorded Music Business Development) 직접 대조. 게재일: 페이지 표기 'Dec 04, 2026', JSON-LD datePublished 2026-12-04T21:40Z(한국 시각 12.05 06:40) → 초안 날짜 12.05를 기사 날짜 12.04로 정정. 세 가지 업데이트 확인: ① 얼굴용 유사성 탐지(likeness detection)를 노래 목소리로 확대, 오늘부터 아티스트·대리인 대상 배포 시작, 참여 아티스트 목소리를 흉내 낸 AI 콘텐츠를 자동 탐지하고 삭제 요청 여부는 아티스트가 선택('industry-first'는 YouTube 주장으로 귀속) ② 완전 AI(fully AI) 곡을 구독 수익 배분에서 제외하는 변경을 '배포 중' ③ YouTube·YouTube Music 추천이 사람이 만든 고품질 음악으로 잇고 AI 저품질 곡 확산을 줄이며, AI가 크게 관여한 곡엔 라벨. 'opt in'은 UMG 마이클 내시 인용과 'participating artist' 표현으로 확인. Content ID '거의 20년 전'은 원문 표현 그대로. 인용 번역: 대디 양키, 마이클 내시(EVP & Chief Digital Officer, UMG) — 둘 다 같은 블로그 게시물에 실린 발언. 시행 날짜·적용 국가·'완전 AI' 판정 기준은 원문에 없어 쓰지 않음. 초안 썸네일(pipeline/media/youtube-ai-payout-policy.png)은 YouTube 로고 단독 이미지(og:image)라 버리고 전 장 stat·quote(외부 미디어 없음).",
+    "sources": [
+      "YouTube 공식 블로그 — How we're protecting and rewarding artists as AI changes music (2026.12.04)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "완전 AI 곡 몫",
+      "stat_arrow": "YouTube 구독 수익 배분에서",
+      "stat_bottom": "제외",
+      "stat_strike": true,
+      "eyebrow": "AI × 음악 · 2026.12.04",
+      "headline": "AI 곡은 정산서 뺀다",
+      "body": "YouTube가 완전히 AI로 만든 곡을 구독 수익 배분에서 빼는 변경을 배포하고 있다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "stat",
+      "stat_top": "얼굴",
+      "stat_arrow": "AI 유사성 탐지 대상이 넓어져",
+      "stat_bottom": "+ 노래 목소리",
+      "stat_strike": false,
+      "eyebrow": "무엇을 잡나",
+      "headline": "이제 목소리도 찾는다",
+      "body": "참여한 아티스트의 노래 목소리를 흉내 낸 AI 콘텐츠를 자동으로 찾는다. 지울지 둘지는 아티스트가 정한다.",
+      "foot": "2026.12.04",
+      "n": 2
+    },
+    {
+      "kind": "quote",
+      "quote": "내 목소리는 내 이야기다.\n수십 년의 노력과 희생, 문화가 담겼다.",
+      "quote_by": "대디 양키 · YouTube 블로그",
+      "eyebrow": "아티스트는",
+      "headline": "내 목소리는 내 것",
+      "body": "YouTube는 업계 최초 기술이라 설명한다. 아티스트나 대리인이 참여해야 작동하고, 오늘부터 배포를 시작했다.",
+      "foot": "2026.12.04",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "AI 비중 큰 곡",
+      "stat_arrow": "YouTube·YouTube Music에서",
+      "stat_bottom": "라벨 표시",
+      "stat_strike": false,
+      "eyebrow": "추천은 어떻게",
+      "headline": "사람이 만든 곡 먼저",
+      "body": "추천은 사람이 만든 좋은 음악으로 팬을 잇고, AI로 찍어 낸 저품질 곡은 덜 퍼지게 한다.",
+      "foot": "2026.12.04",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "완전 AI 곡을 구독 정산에서 빼는 건\n매우 의미 있는 걸음이다.",
+      "quote_by": "마이클 내시 · 유니버설뮤직그룹",
+      "eyebrow": "그래서 의미는",
+      "headline": "통제권은 아티스트에게",
+      "body": "20년 가까이 전 Content ID처럼, 아티스트가 쥘 통제권이 있어야 AI도 기회가 된다는 게 YouTube 설명이다.",
+      "foot": "2026.12.04",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

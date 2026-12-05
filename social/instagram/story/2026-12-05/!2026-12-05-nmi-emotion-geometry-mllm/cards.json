@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "issue": "멀티모달 AI의 감정 지도, 사람을 닮았다",
+    "date": "2026.12.04",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "Nature Machine Intelligence 논문 페이지(doi:10.1038/s42256-026-01338-1) 원문 대조: Received 2026.02.12 · Accepted 2026.10.05 · Published 2026.12.04(citation_online_date 2026/12/04) — 초안 날짜 12.05 → 게재일 12.04로 정정. 저자 Changde Du·Yizhuo Lu(공동 1저자)·Zhongyu Huang·Yi Sun·Zisen Zhou·Shaozheng Qin·Huiguang He(교신), 중국과학원 자동화연구소 NeuBCI Lab·중국과학원대학·중관춘학원·상하이 AI 연구소·베이징사범대 확인. 초록으로 확인: 영상 2,180개, triplet odd-one-out 판단 1,200만 건 이상, 30차원 임베딩, 감정 범주 34개·정서 차원 14개 사람 평정과 선택적 상관, 범주-차원 논쟁 조정(연구진 주장으로 귀속), 성분 조작으로 생성 영상 조종, 측두두정접합 등 사회·정서 영역 fMRI를 사람 자기보고 평정과 같거나 더 정확히 예측, 인공 사회 지능 틀. 논문 Fig.1로 확인: 실험1 Qwen2-VL-7B 710만 시행(영상 입력), 실험2 Llama3.1-70B 550만 시행(영상 설명 텍스트) — 합 1,260만으로 초록 '1,200만 건 이상'과 일치; 실험3 사람 100명·17개 (M)LLM 각 30,000 시행 비교; 프롬프트 'which video evokes an emotional response that is noticeably different from the other two?'(2번 장 인용 번역). arXiv 프리프린트 2509.24298(2025.09.29)과 수치 일치. 미디어: 초안 이미지 pipeline/media/nmi-emotion-geometry-mllm.png는 논문 Fig.1인데 라이선스가 '© The Author(s), under exclusive licence to Springer Nature'(CC BY 아님) → 쓰지 않고 전 장 stat·quote.",
+    "sources": [
+      "Nature Machine Intelligence — Multimodal large language models converge towards the human-like geometry of abstract emotion (2026.12.04)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "영상 2,180개",
+      "stat_arrow": "AI가 셋 중 하나를 고르게 하자",
+      "stat_bottom": "판단 1,200만 건",
+      "stat_strike": false,
+      "eyebrow": "AI × 과학 · 2026.12.04",
+      "headline": "AI가 그린 감정 지도",
+      "body": "중국과학원 연구진이 AI의 선택만으로 30차원 감정 지도를 그렸다. 사람의 것과 닮아 있었다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "quote",
+      "quote": "다른 둘과 감정 반응이\n확연히 다른 영상은?",
+      "quote_by": "연구진이 AI에게 던진 질문",
+      "eyebrow": "어떻게 그렸나",
+      "headline": "셋 중 하나 고르기",
+      "body": "Qwen2-VL-7B는 영상을 보고 710만 번, Llama 3.1-70B는 영상 설명 글만 읽고 550만 번 골랐다.",
+      "foot": "2026.12.04",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "범주냐 차원이냐",
+      "stat_arrow": "AI의 감정 지도에는",
+      "stat_bottom": "둘 다 있었다",
+      "stat_strike": false,
+      "eyebrow": "무엇이 나왔나",
+      "headline": "범주와 차원, 둘 다",
+      "body": "흥분·경외 같은 감정 범주 34개, 각성·쾌 같은 차원 14개의 사람 평정과 각각 맞아떨어졌다.",
+      "foot": "2026.12.04",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "사람의 자기 보고",
+      "stat_arrow": "뇌 신호 예측, 같거나 앞서",
+      "stat_bottom": "AI의 감정 지도",
+      "stat_strike": false,
+      "eyebrow": "뇌와도 맞나",
+      "headline": "뇌 신호도 맞혔다",
+      "body": "측두두정접합 같은 사회·정서 영역의 fMRI 신호를 사람이 매긴 점수만큼, 혹은 더 잘 예측했다.",
+      "foot": "2026.12.04",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "멀티모달 LLM은 뇌와 맞물린\n감정 표상 체계로 수렴한다.",
+      "quote_by": "연구진 · 논문 초록",
+      "eyebrow": "그래서 지금",
+      "headline": "사회 지능의 밑그림",
+      "body": "연구진은 인공 사회 지능의 틀로 본다. 감정을 느낀다는 뜻은 아니다. 판단에서 뽑아낸 지도다.",
+      "foot": "2026.12.04",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
