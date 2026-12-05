@@ -15192,6 +15192,158 @@
           "x": "Snap prevé empezar a enviar los nuevos pedidos a principios de 2027. Según Snap, las gafas usan dos procesadores Snapdragon, un conjunto de seis cámaras, 128GB de almacenamiento y hasta cuatro horas de uso mixto."
         }
       ]
+    },
+    "gadgets/acer-googlebook14-glowbar": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El Googlebook 14 de Acer, el convertible de la primera oleada de la plataforma de portátiles Android de Google que salió a la venta en algunos mercados a principios de octubre, ya se lanzó oficialmente en India."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+          "cap": "Foto oficial de Acer del Googlebook 14 en modo portátil y modo tienda, con la Glowbar de la tapa"
+        },
+        {
+          "t": "p",
+          "x": "El Googlebook 14 (GP714-91N) es un convertible de aluminio y magnesio de 1.14 kg y 13.9 mm con bisagra de 360 grados, probado según MIL-STD 810H. Una barra de luz en la tapa llamada Glowbar se ilumina con las alertas y las sesiones de voz de Gemini. La pantalla OLED WQXGA+ de 14 pulgadas (2880 × 1800, 500 nits) admite un lápiz USI 2.0; las opciones son un Intel Core Ultra 5 325 o Core Ultra 7 355, 16GB de LPDDR5X (hasta 32GB) y un SSD de 512GB."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+          "cap": "Foto oficial de la tienda Acer India del Googlebook 14 abierto, con Googlebook OS en la pantalla OLED de 14 pulgadas"
+        },
+        {
+          "t": "p",
+          "x": "Ejecuta Googlebook OS en lugar de ChromeOS o Windows. Entre las herramientas de Gemini están Magic Pointer, que actúa sobre los elementos de la pantalla; Create My Widget, que crea widgets personalizados a partir de un prompt escrito, y Rambler, que limpia el habla dictada. Un teléfono Android compatible puede trasladar sus apps y documentos al portátil."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+          "cap": "Foto oficial de estilo de vida de Acer del Googlebook 14 usado junto a un smartphone"
+        },
+        {
+          "t": "p",
+          "x": "Acer estima la autonomía de la batería de 71Wh en hasta 16 horas. En India, el modelo Core Ultra 5 cuesta Rs. 149,999 (~$1,613) y la versión Core Ultra 7, Rs. 164,999 (~$1,774)."
+        }
+      ]
+    },
+    "gadgets/xda-26b-phone-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+          "cap": "Gemma 4 26B ejecutándose mediante Locally"
+        },
+        {
+          "t": "p",
+          "x": "Siri sigue respondiendo a la mayoría de las preguntas con una lista de enlaces web, y según informes la beta de iOS 27.3 recorta la cuota gratuita de Siri AI. El PC para juegos del autor ya ejecuta Gemma 4 26B A4B de Google, y la app gratuita Locally de LM Studio le permite usarlo desde el teléfono."
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "Pantalla de inicio de la app Locally en iPhone"
+        },
+        {
+          "t": "p",
+          "x": "Su iPhone tiene un A14 Bionic y 4GB de RAM, pero LM Link de LM Studio carga el modelo en la RTX 4070 Ti Super de su PC y lo sirve al teléfono mediante una conexión cifrada. La versión QAT Q4_0 no cabía en 16GB de VRAM con un contexto de 16K, así que los expertos de ocho capas pasaron a 32GB de DDR5; aun así genera unos 75 tokens por segundo."
+        },
+        {
+          "t": "p",
+          "x": "Con el manual de una placa base de MSI en chino simplificado, Siri devolvió tres enlaces web y Apple Translate tradujo unbuffered memory como memoria \"non-cache\"; Gemma acertó con la línea y explicó las etiquetas DPC y rank."
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "Gemma enumera los cargos domiciliados del extracto"
+        },
+        {
+          "t": "p",
+          "x": "Con un PDF de un extracto bancario, Gemma extrajo cada cargo domiciliado con su comercio, fecha e importe correctos, y el archivo solo viajó entre el teléfono y el PC. Siri decidió que se refería a Apple Cash. \"Nunca me he encontrado recurriendo a Siri tanto como recurro a Gemma 4 en mi iPhone\"."
+        }
+      ]
+    },
+    "gadgets/mercedes-meta-glasses-car": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+          "cap": "Logotipo de Meta sobre el interior de un Mercedes con dos personas que llevan gafas inteligentes."
+        },
+        {
+          "t": "p",
+          "x": "Mercedes-Benz ha anunciado una alianza con Meta para integrar gafas inteligentes AI-powered en sus vehículos. La nueva función estará disponible a principios de 2027, lo que convertirá a Mercedes-Benz en el primer fabricante de automóviles que integra directamente las gafas inteligentes de Meta en la experiencia a bordo."
+        },
+        {
+          "t": "p",
+          "x": "Los conductores podrán elegir qué sonidos se reproducen en sus gafas inteligentes y cuáles salen por los altavoces del vehículo. Las indicaciones de navegación, las conversaciones con el Mercedes-Benz Virtual Assistant, los mensajes y las llamadas privadas pueden enviarse a las gafas, mientras la música y la radio siguen sonando por los altavoces. Durante una llamada, también se puede cambiar entre las gafas y los altavoces del coche desde el sistema de infoentretenimiento."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+          "cap": "Vista desde el asiento trasero de un conductor y un acompañante con gafas de sol circulando por una carretera arbolada en un Mercedes."
+        },
+        {
+          "t": "p",
+          "x": "La función estará disponible en vehículos con MB.OS, entre ellos CLA, GLA, GLB, C-Class eléctrico, GLC eléctrico, Mercedes-AMG GT 4-Door Coupé, VLE, EQS, GLE, GLS y S-Class, antes de extenderse gradualmente a todo el mundo. El VP de Wearables de Meta, Alex Himel, señaló que los coches suelen ser espacios compartidos. Por ahora, la colaboración se centra en funciones de audio y no en nuevas funciones de conducción AI-powered."
+        }
+      ]
+    },
+    "gadgets/recomputer-rk3576-npu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+          "cap": "Placa I/O del reComputer RK3576 de Seeed Studio con un ventilador sobre un disipador de aletas"
+        },
+        {
+          "t": "p",
+          "x": "Seeed Studio ofrece un nuevo ordenador de placa única, el reComputer RK3576, en varias versiones. En esencia es un módulo de cómputo, aunque el Dev Kit ya incluye una placa portadora compatible."
+        },
+        {
+          "t": "p",
+          "x": "El módulo funciona con un Rockchip RK3576, que reúne cuatro núcleos Cortex-A72 y cuatro Cortex-A53 junto a una NPU de 6 TOPS, una cifra que conviene tomar con cautela. Según se informa, se pueden usar LLMs pequeños y destilados, aunque en la práctica los modelos de análisis de imagen serán probablemente más relevantes. Viene con 4 u 8 GB de RAM y 32 o 64 GB de eMMC, y el Dev Kit puede pedirse con una tarjeta aceleradora RK1820."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+          "cap": "El compacto módulo de cómputo mide 55 × 40 mm (2.17 × 1.57 in)"
+        },
+        {
+          "t": "p",
+          "x": "La placa I/O incluye Gigabit Ethernet con PoE opcional, USB 3.0 y 2.0, salida de video por USB-C, MIPI DSI y CSI, microSD, una ranura M.2 2280 sobre un único carril PCIe 2.1, un conector para ventilador y GPIO. El Dev Kit cuesta $219; el módulo solo parte de $115. Por ahora, los envíos solo salen de China."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+          "cap": "La placa portadora ofrece amplia conectividad, incluidos Gigabit Ethernet, HDMI 2.1 y una ranura M.2"
+        }
+      ]
+    },
+    "gadgets/qualcomm-ai-coprocessor-mwc27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+          "cap": "Dispositivo de referencia Qualcomm Snapdragon 8 Elite Extreme Gen 6 con el chip"
+        },
+        {
+          "t": "p",
+          "x": "El CEO de Qualcomm, Cristiano Amon, reveló en la UBS Global Technology and AI Conference que la empresa anunciará un coprocesador de AI en el Mobile World Congress de marzo de 2027. Este chip complementario se usará en teléfonos y tabletas, y cuenta con un acelerador no especificado y capacidades de computación de alto ancho de banda (HBC). HBC se refiere a situar la capacidad de cómputo cerca de la memoria, lo que debería mejorar el rendimiento, la eficiencia y la latencia."
+        },
+        {
+          "t": "p",
+          "x": "“Hice este coprocesador (sic) porque hay empresas que nos dicen que quieren un coprocesador de AI. De hecho, tengo empresas de frontera que me dicen: necesito ejecutar un modelo de 100 billion parámetros en el formato de un teléfono, con batería para todo el día, para 2028.”"
+        },
+        {
+          "t": "p",
+          "x": "“Esto no le quita nada a la nube. La nube seguirá creciendo, pero tendrás agentes que se ejecutan y manejan el teléfono por ti”, explicó Amon. También sugirió que quienes ejecutan orquestación de AI y otras tareas agénticas en su Mac Mini podrán ejecutar este tipo de tareas en teléfonos."
+        },
+        {
+          "t": "p",
+          "x": "El Snapdragon 8 Elite Extreme Gen 6 admite modelos de AI Mixture-Of-Experts de hasta 30-billion parámetros, así que un coprocesador que admita modelos 100-billion-parameter con un rendimiento y una eficiencia razonables podría suponer una gran mejora."
+        }
+      ]
     }
   }
 }

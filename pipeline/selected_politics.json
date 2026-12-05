@@ -1,101 +1,96 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "politics",
-  "items": [
+  "picks": [
     {
-      "title": "News outlets score win in OpenAI copyright fight",
-      "url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/",
-      "source": "Courthouse News Service",
-      "category": "politics",
+      "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "source": "GOV.UK (SIS)",
       "tool": "Politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "published_iso": "2026-12-04T21:21:57Z",
-      "og_image": null,
-      "excerpt": "In a 25-page ruling the Second Circuit revived Raw Story and AlterNet's DMCA suit against OpenAI, holding that removing copyright management information during text extraction for ChatGPT training is itself a cognizable injury; case remanded to S.D.N.Y. (Judge Wesley, with Jacobs and Lee).",
-      "rationale": "New appellate ruling in AI-training litigation. The Second Circuit holds that stripping copyright management information during training is a cognizable injury, which changes the legal risk of training-data pipelines."
+      "rationale": "Primary text: MI6 chief names catastrophic AI risks (CBRN, CNI, cryptography), AI-scaled Russian cognitive warfare, calls for oversight of recursive self-improvement, and a UK 2027 G20 'AI for Good' push. Geopolitics axis, new official release.",
+      "published_iso": "2026-12-05T10:41:00+00:00",
+      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "excerpt": "MI6 chief's Doha Forum speech (primary text): MI6 tracks potentially catastrophic AI risks (chem/bio/autonomous weapons, CNI, cryptography), warns AI scales personalised manipulation in Russian cognitive warfare, calls for oversight mechanisms against imminent recursive self-improvement; UK to use 2027 G20 presidency for an 'AI for Good' agreement."
     },
     {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
       "source": "BBC News",
-      "category": "politics",
       "tool": "Politics",
       "accent": "#0070f3",
       "motif": "cube",
-      "published_iso": "2026-12-04T12:39:42Z",
-      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-      "excerpt": "The Dumfries House Principles, agreed by tech leaders after the King's AI session (12-4), focus on responsibility and human-centred AI — the published formal output of the session flagged as a follow-up hook.",
-      "rationale": "A newly published governance text. The Dumfries House Principles are ten voluntary AI-development commitments signed by major tech firms. No earlier card covers the session or the principles."
+      "rationale": "Follow-up to the 12-04 ONCD/NSA/CISA joint statement: the two labs now publicly confirm in a joint statement that their unreleased models found the cryptographic weaknesses and were disclosed to the NSA - names the source of the federal warning.",
+      "published_iso": "2026-12-05T20:56:26Z",
+      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+      "excerpt": "OpenAI and Anthropic said in a joint statement that their unreleased models separately found weaknesses in systems protecting sensitive data and that they disclosed this to the NSA, prompting the 12-03 US encryption warning."
     },
     {
-      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-      "source": "The Decoder",
-      "category": "politics",
+      "title": "Nvidia flags Taiwan chip shipments in compliance review",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+      "source": "Taipei Times",
       "tool": "Politics",
       "accent": "#7928ca",
       "motif": "cube",
-      "published_iso": "2026-12-04T17:01:32Z",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png",
-      "excerpt": "At the Paris Tech Creators Summit the EU and eight companies including ASML, SAP, Siemens and Mistral announced eight chip and industrial-AI projects, including an industry-funded chipmaker expecting first designs by 2028; participants project up to EUR150bn.",
-      "rationale": "Geopolitics axis, new announcement. The EU and ASML, SAP, Siemens and Mistral launched eight sovereign chip and industrial-AI projects. This is separate from the 11-11 Paris shutdown declaration."
+      "rationale": "New SEC filing (10-Q delay): Nvidia re-evaluating controlled-product shipments in Taiwan under US export rules and disclosing material weaknesses - a formal filing beyond the 12-04 Senate testimony. Export-control axis.",
+      "published_iso": "2026-12-06T00:00:00+08:00",
+      "og_image": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+      "excerpt": "In a regulatory (SEC) filing delaying its 10-Q, Nvidia said it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US export rules, and disclosed material weaknesses in internal controls."
     },
     {
-      "title": "공소청, 'AI 선거송' 기소유예…\"처벌 필요성 낮아\"",
-      "url": "https://m.mk.co.kr/amp/12226144",
-      "source": "매일경제",
-      "category": "politics",
+      "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
+      "source": "CBC News",
       "tool": "Politics",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "published_iso": "2026-12-04T05:33:07Z",
-      "og_image": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "excerpt": "6·3 지방선거에서 확산된 생성형 AI 선거송에 대해 공소청이 기소유예 처분 — 가수가 후보를 지지하는 듯 꾸몄는지를 따졌으며, AI 음원 제작이 일상화돼 일률적 처벌은 과도하다고 판단.",
-      "rationale": "Elections axis, new prosecutorial decision. Prosecutors deferred indictment for generative-AI campaign songs. It is the first standard for when AI-made campaign media is punishable, and it does not overlap the Gyeongnam deepfake or the self-face-synthesis fine cards."
+      "rationale": "New court ruling: US federal judge rejects OpenAI's bid to keep the shooter's ChatGPT communications confidential - a disclosure precedent in AI chatbot liability litigation.",
+      "published_iso": "2026-12-05T20:01:09.454Z",
+      "og_image": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+      "excerpt": "A US federal judge in the Tumbler Ridge mass-shooting lawsuits rejected OpenAI's request to keep the shooter's ChatGPT communications confidential, ordering release with limited redactions."
     },
     {
-      "title": "\"AI 안전하게 쓰자\"…내년 초중고에 'AI 활용 가이드' 배포",
-      "url": "https://www.yna.co.kr/view/AKR20261204061300530",
-      "source": "연합뉴스",
-      "category": "politics",
+      "title": "MPs probe the price of Britain's AI infrastructure ambitions",
+      "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+      "source": "The Register",
       "tool": "Politics",
       "accent": "#eb367f",
       "motif": "cube",
-      "published_iso": "2026-12-04T02:30:00Z",
-      "og_image": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-      "excerpt": "2027학년도 1학기부터 전국 초·중·고교 교사와 학생들은 AI를 활용할 때 정부(교육부)가 마련한 안내서를 따르게 된다.",
-      "rationale": "Policy axis, new official measure. The Ministry of Education will issue a national guide that governs AI use by K-12 teachers and students from the 2027 spring term. It replaces the DOJ pick and keeps the axis balance."
+      "rationale": "New parliamentary action: Commons committee on the Data Centres National Policy Statement opens a call for evidence on planning rules for 100 MW+ AI datacenters (grid, water, local benefit). Distinct from the 11-28 government refusal of a national consultation.",
+      "published_iso": "2026-12-05T09:24:00.000Z",
+      "og_image": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "excerpt": "The Commons National Policy Statement for Data Centres Committee opened a call for evidence on the government's proposed planning framework for nationally significant (100 MW+) datacenters, asking about grid power, water and local benefits of AI build-out."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.thestar.com/business/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead/article_5e78ecd0-e974-554c-a739-662e0f68b658.html",
-        "new_action": "Second Circuit appellate ruling (12-04) reviving Raw Story/AlterNet DMCA claims against OpenAI and remanding to S.D.N.Y. — a new ruling in a different case/court than the 11-14 card."
-      },
-      "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo": {
+      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/": {
+      "https://www.bbc.co.uk/news/articles/ckreg03197ygo": {
+        "verdict": "follow-up",
+        "nearest": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "new_action": "OpenAI and Anthropic issue a joint statement confirming their unreleased models found the cryptographic weaknesses and that their NSA disclosure triggered the 12-03 federal warning (also follows science 12-02 anthropic-lattice-attack-papers; orchestrator assigned politics only)."
+      },
+      "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960": {
+        "verdict": "follow-up",
+        "nearest": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+        "new_action": "Nvidia SEC filing delaying its 10-Q: re-evaluating Taiwan shipments of controlled products for US export-rule compliance and disclosing material weaknesses in internal controls."
+      },
+      "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648": {
         "verdict": "new",
-        "nearest": "https://the-decoder.com/eight-countries-and-top-ai-labs-agree-to-shutdown-mechanisms-in-new-paris-declaration/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://m.mk.co.kr/amp/12226144": {
+      "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647": {
         "verdict": "new",
-        "nearest": "https://www.yna.co.kr/view/AKR20261203048600057",
-        "new_action": ""
-      },
-      "https://www.yna.co.kr/view/AKR20261204061300530": {
-        "verdict": "new",
-        "nearest": "https://www.yna.co.kr/view/AKR20261128023900075",
+        "nearest": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
         "new_action": ""
       }
     },
-    "note": "Replacement: the DOJ SITF guidance pick was removed after the roll.py story gate scored it REPEAT 0.505 against the 11-07 task-force launch card. It was replaced by #8 (교육부 K-12 AI 활용 가이드), which keeps the policy/geopolitics/elections spread. #10 (경남 deepfake indictment, likely-repeat 0.43) would have doubled the elections axis. #4 (NDAA chip bills) is only a reported tentative agreement. Dropped as duplicates or barred: #6 Instagram unlabeled-AI recommendations (design carded it 12-03); #9 보건의료 국시 AI 부정행위 (follows medicine 11-30); #23 JPost (unconfirmed). Ranked lower: #5 Dutch PM reaction (no new action since 12-01); #16 Character.AI analysis (of the 11-25 auction story); #14 WIRED UN emissions complaint; #17 Taiwan deepfake foreign IP; #12/#13 budgets (AI not the story); #22 permitting reform (AI incidental). Outlets: Courthouse News, BBC, The Decoder, 매일경제, 연합뉴스, all different."
+    "note": "Dropped per orchestrator cross-section rules: #7 China MIIT robot rules (gadgets 12-05), #12 Pickle AI 대리권 (marketing 11-29). #13 Yonhap PQC = same encryption story as #1 BBC (kept BBC only). Dropped as no new action / commentary: #10 California AB 1609 explainer (signed Sept), #6 Decoder Gemini distillation (reported, no official action), #9 India Meta takedowns (analysis, AI incidental), #18 JPost task-force auditor (unconfirmed, follows 11-07 DOJ SITF). Lower-ranked but fresh, not used: #8 OpenAI UN climate complaint, #11 Microsoft datacenter noise suit, #14 AI전략위 청년 TF, #15 Missouri minors chatbot bill, #16 Jayapal framework, #17 Shapiro datacenter rules. Story-dedup pre-dropped Decoder METR report (repeat of 11-29). Cross-section URL grep of published_urls.json not run by curator (no grep tool); relied on orchestrator's archive scan."
   }
 }

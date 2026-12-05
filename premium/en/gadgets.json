@@ -15148,6 +15148,158 @@
           "x": "Snap says it’s expecting to start shipping new orders in early 2027. Per Snap, the glasses use dual Snapdragon processors, a six-camera suite, 128GB of storage, and up to four hours of mixed use."
         }
       ]
+    },
+    "gadgets/acer-googlebook14-glowbar": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Acer's Googlebook 14, the convertible in the first wave of Google's Android laptop platform that went on sale in some markets in early October, has now officially launched in India."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+          "cap": "Official Acer photo of the Googlebook 14 in laptop and tent modes, showing the lid Glowbar"
+        },
+        {
+          "t": "p",
+          "x": "The Googlebook 14 (GP714-91N) is a 1.14 kg, 13.9 mm aluminum-magnesium convertible with a 360-degree hinge, tested to MIL-STD 810H. A lid light bar called Glowbar lights up for alerts and Gemini voice sessions. The 14-inch WQXGA+ OLED (2880 × 1800, 500 nits) supports a USI 2.0 stylus; options are an Intel Core Ultra 5 325 or Core Ultra 7 355, 16GB of LPDDR5X (up to 32GB) and a 512GB SSD."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+          "cap": "Official Acer India store photo of the Googlebook 14 open, with Googlebook OS on the 14-inch OLED display"
+        },
+        {
+          "t": "p",
+          "x": "It runs Googlebook OS rather than ChromeOS or Windows. Gemini tools include Magic Pointer, which acts on items on the display, Create My Widget, which builds custom widgets from a typed prompt, and Rambler, which cleans up dictated speech. A compatible Android phone can bring its apps and documents over to the laptop."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+          "cap": "Official Acer lifestyle photo of the Googlebook 14 used alongside a smartphone"
+        },
+        {
+          "t": "p",
+          "x": "Acer rates the 71Wh battery at up to 16 hours. In India the Core Ultra 5 model is listed at Rs. 149,999 (~$1,613) and the Core Ultra 7 version at Rs. 164,999 (~$1,774)."
+        }
+      ]
+    },
+    "gadgets/xda-26b-phone-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+          "cap": "Gemma 4 26B running via Locally"
+        },
+        {
+          "t": "p",
+          "x": "Siri still answers most questions with a list of web links, and the iOS 27.3 beta is reportedly cutting the free Siri AI allowance. The writer's gaming PC already runs Google's Gemma 4 26B A4B, and LM Studio's free Locally app lets him use it from his phone."
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "Locally app home screen on iPhone"
+        },
+        {
+          "t": "p",
+          "x": "His iPhone has an A14 Bionic and 4GB of RAM, but LM Studio's LM Link loads the model on his PC's RTX 4070 Ti Super and serves it to the phone over an encrypted connection. The QAT Q4_0 build didn't fit in 16GB of VRAM at 16K context, so experts from eight layers moved to 32GB of DDR5; it still generates about 75 tokens per second."
+        },
+        {
+          "t": "p",
+          "x": "Given MSI's Simplified Chinese motherboard manual, Siri returned three web links and Apple Translate rendered unbuffered memory as \"non-cache\" memory; Gemma got the line right and explained the DPC and rank labels."
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "Gemma lists direct debits from statement"
+        },
+        {
+          "t": "p",
+          "x": "With a bank statement PDF, Gemma pulled out every direct debit with matching merchant, date, and amount, and the file only traveled between phone and PC. Siri decided he meant Apple Cash. \"I have never found myself reaching for Siri as much as I have found myself going to Gemma 4 on my iPhone.\""
+        }
+      ]
+    },
+    "gadgets/mercedes-meta-glasses-car": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+          "cap": "Meta logo over a Mercedes car interior with two people wearing smart glasses."
+        },
+        {
+          "t": "p",
+          "x": "Mercedes-Benz has announced a partnership with Meta to integrate AI-powered smart glasses into its vehicles. The new feature will become available in early 2027, making Mercedes-Benz the first automaker to directly integrate Meta's smart glasses into its in-car experience."
+        },
+        {
+          "t": "p",
+          "x": "Drivers will be able to choose which sounds are played through their smart glasses and which come through the vehicle's speakers. Navigation instructions, conversations with the Mercedes-Benz Virtual Assistant, messages, and private phone calls can all be routed through the glasses, while music and radio continue through the speakers. Drivers can also switch between the glasses and the car's speakers during a call, via the infotainment system."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+          "cap": "Back-seat view of a driver and front passenger in sunglasses traveling down a tree-lined road in a Mercedes."
+        },
+        {
+          "t": "p",
+          "x": "The feature will be available on vehicles with MB.OS, including the CLA, GLA, GLB, electric C-Class, electric GLC, Mercedes-AMG GT 4-Door Coupé, VLE, EQS, GLE, GLS, and S-Class, before gradually expanding worldwide. Meta's VP of Wearables, Alex Himel, pointed out that cars are often shared spaces. For now, the collaboration focuses on audio features rather than additional AI-powered driving functions."
+        }
+      ]
+    },
+    "gadgets/recomputer-rk3576-npu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+          "cap": "Seeed Studio reComputer RK3576 I/O board with a cooling fan atop a finned heatsink"
+        },
+        {
+          "t": "p",
+          "x": "Seeed Studio is offering a new single-board computer, the reComputer RK3576, in several versions. Essentially it is a compute module, though the Dev Kit already includes a matching carrier board."
+        },
+        {
+          "t": "p",
+          "x": "The module runs on a Rockchip RK3576, which packs four Cortex-A72 and four Cortex-A53 cores alongside an NPU rated at 6 TOPS — a number to take with a grain of salt. Small, distilled LLMs can reportedly be used, though image analysis models will likely be more relevant in practice. It comes with 4 or 8 GB of RAM and 32 or 64 GB of eMMC, and the Dev Kit can be ordered with an RK1820 accelerator card."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+          "cap": "The compact compute module measures 55 × 40 mm (2.17 × 1.57 in)"
+        },
+        {
+          "t": "p",
+          "x": "The I/O board includes Gigabit Ethernet with optional PoE, USB 3.0 and 2.0, USB-C video output, MIPI DSI and CSI, microSD, an M.2 2280 slot over a single PCIe 2.1 lane, a fan header and GPIO. The Dev Kit is $219; the module alone starts at $115. Shipping is currently only from China."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+          "cap": "The carrier board offers extensive connectivity, including Gigabit Ethernet, HDMI 2.1, and an M.2 slot"
+        }
+      ]
+    },
+    "gadgets/qualcomm-ai-coprocessor-mwc27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+          "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 Reference Device with Chip"
+        },
+        {
+          "t": "p",
+          "x": "Qualcomm CEO Cristiano Amon revealed at the UBS Global Technology and AI Conference that the company will announce an AI coprocessor at Mobile World Congress in March 2027. This companion chip will be used in phones and tablets and has an unspecified accelerator and high-bandwidth compute (HBC) capabilities. HBC refers to placing computing power near memory, which should improve performance, efficiency, and latency."
+        },
+        {
+          "t": "p",
+          "x": "“I did this coprocessor (sic) because we have companies telling us they want an AI coprocessor. Actually, I got frontier companies telling me, I need to run 100 billion parameter model on a phone form factor with all-day battery life by 2028.”"
+        },
+        {
+          "t": "p",
+          "x": "“This doesn’t take away anything from the cloud. The cloud will continue to grow, but you have agents that run, operate your phone for you,” Amon explained. He also suggested that people who run AI orchestration and other agentic tasks on their Mac Mini would be able to run these types of tasks on phones."
+        },
+        {
+          "t": "p",
+          "x": "The Snapdragon 8 Elite Extreme Gen 6 supports Mixture-Of-Experts AI models with up to 30-billion parameters, so a coprocessor that supports 100-billion-parameter models with reasonable performance and efficiency could be a huge upgrade."
+        }
+      ]
     }
   }
 }

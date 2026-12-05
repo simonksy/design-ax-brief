@@ -13861,6 +13861,128 @@
           "x": "Working with an interactive publishing platform, Shendure's team made the figures explorable, linked to the underlying code and data. \"With STEAM we want to make a playground for exploring enhancers,\" Shendure says. \"Not just something someone can read about but that they can use to follow their own questions.\" First author Chengxiang Qiu is now an assistant professor at Dartmouth College."
         }
       ]
+    },
+    "science/sciam-dwarf-planet-llm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+          "cap": "This artist’s concept shows a shadowy dwarf planet adrift in the outer reaches of the solar system."
+        },
+        {
+          "t": "p",
+          "x": "Amateur astronomers using Anthropic’s Claude say they’ve found a potential dwarf planet in public archives of telescope images. Software engineers Joshua Wolk and Luke Farritor, working with AI researcher Will DePue, discovered the candidate in early Vera C. Rubin Observatory data from April and May 2025."
+        },
+        {
+          "t": "p",
+          "x": "The team used the commercial AI models to write code to search the data for slow-moving objects in a crowded region near the galactic plane, then confirmed the detection by matching roughly 50 billion potential orbits to archived images from earlier surveys. Rubin’s Mario Jurić ran the data through Rubin’s verification systems and says the object is probably real."
+        },
+        {
+          "t": "p",
+          "x": "Judging from its brightness, it is about 590 kilometers across, and its orbit ranges between 32 and 79 astronomical units from the sun. It has yet to be formally recognized by the International Astronomical Union. Harvard’s Matthew Holman says Claude likely used open-source tools he built himself."
+        }
+      ]
+    },
+    "science/mit-qm-rl-atom-cooling": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
+        },
+        {
+          "t": "p",
+          "x": "Researchers in Prof. Vladan Vuletić’s group at MIT, working with Quantum Machines, have demonstrated the first real-time feedback cooling of a single neutral atom using a deep reinforcement learning (RL) policy running directly on quantum control FPGA hardware. The team trained a Soft Actor-Critic neural network via sim-to-real transfer learning and deployed the actor network on a Quantum Machines OPX+ controller, achieving a 7.3 μs closed-loop computational latency and cooling a single cesium atom with a 388 μs time constant—roughly two motional oscillation periods."
+        },
+        {
+          "t": "p",
+          "x": "Conventional model-based feedback cooling relies on analytical state estimators that degrade under experimental drift, unmodeled multi-level atomic transitions, and shot-noise-limited measurements. By feeding a seven-frame history of normalized cavity-transmission photon counts directly into the FPGA-resident neural network, the controller inferred motional trends in situ and modulated optical tweezer depth via an acousto-optic deflector without round-trip communication to an external host PC."
+        },
+        {
+          "t": "p",
+          "x": "The demonstration establishes a classical-to-quantum sim-to-real control workflow applicable to micro-cavity arrays, levitated nanoparticles, and multi-parameter neutral-atom state preparation where analytical dynamical models are incomplete."
+        }
+      ]
+    },
+    "science/northeastern-dodo-beak-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+          "cap": "A genetic makeover could bring out the dodo in the Nicobar pigeon. Credit: Renee Zhang/Northeastern University"
+        },
+        {
+          "t": "p",
+          "x": "Colossal is trying to bring back the dodo by editing the genome of the Nicobar pigeon, its closest living relative. The company announced in October that its AI platform GenoMorph helped pin down the possible genetic machinery behind the dodo’s thick, hooked beak."
+        },
+        {
+          "t": "p",
+          "x": "Scientists compared the pigeon to other bird species across six stages of facial development, tracking when various genes turned on and off, trained AI models to give predictions based on the collected data, and took the birds’ 3D skull measurements into consideration. “Machines are so much better at pattern matching than we are,” says Colossal scientist Beth Shapiro."
+        },
+        {
+          "t": "p",
+          "x": "The goal is a dodo-like bird rather than an exact copy; no hatchlings exist yet, with one targeted for the early 2030s. Northeastern ethicist Ronald Sandler says de-extinction must come with habitat restoration and monitoring: “Unless those things happen, then it's just a science project.”"
+        }
+      ]
+    },
+    "science/quanta-snowfly-antifreeze": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+          "cap": "A study of the snow fly genome found freeze-tolerance genes similar to those of Antarctic fish and hibernating Arctic mammals."
+        },
+        {
+          "t": "p",
+          "x": "Snow flies stay active right up until they freeze, and prefer subzero temperatures when given the choice. “They should be dead, by all accounts,” says Lund University geneticist Marcus Stensmyr, who co-led the snow fly genome project with Northwestern’s Marco Gallio."
+        },
+        {
+          "t": "p",
+          "x": "The team identified a set of genes that snow flies express highly, but found no matches in databases. They were flummoxed until they used the AI software AlphaFold to model the protein structures the genes encode, revealing structures that strongly resemble the antifreeze proteins of Antarctic fish."
+        },
+        {
+          "t": "video",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+        },
+        {
+          "t": "p",
+          "x": "The genome also holds sequences linked to heat generation in hibernating mammals. The scientists stress that these mechanisms are hypotheses: Drosophila engineered to express the snow fly’s antifreeze genes survived better at subzero temperatures, but critics want direct measurements."
+        }
+      ]
+    },
+    "science/nmi-emotion-geometry-mllm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
+          "cap": "Fig. 1: Overview of the experimental and analytical pipeline."
+        },
+        {
+          "t": "p",
+          "x": "Whether artificial intelligence systems represent abstract concepts in human-like ways is central to trustworthy AI. Here the authors show the emergent affective geometry in large language models (LLMs) and multimodal LLMs (MLLMs) through a large-scale, label-free analysis of machine behaviour."
+        },
+        {
+          "t": "p",
+          "x": "By deriving 30-dimensional embeddings from over 12 million triplet odd-one-out judgements on 2,180 emotionally evocative videos, they reveal a geometry that combines categorical organization with continuous affective dimensions. This structure shows strong selective correlations with human ratings across 34 emotion categories and 14 affective dimensions, reconciling the long-standing category-versus-dimension debate in affective science."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
+          "cap": "Fig. 3: Human-like emotion categories and affective dimensions emerge in the derived embeddings."
+        },
+        {
+          "t": "p",
+          "x": "Manipulating individual affective components can steer generated video content in predictable, human-interpretable ways. At the neural level, the MLLM-derived affective space predicts human fMRI activity in high-level social–emotional regions (for example, temporoparietal junction) with accuracy matching or exceeding traditional human self-report ratings."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
+          "cap": "Fig. 6: Neural alignment of model-derived and human-rated affective representations."
+        },
+        {
+          "t": "p",
+          "x": "The findings show that MLLMs converge towards a biologically plausible, brain-aligned representational scheme for abstract emotion, establishing a framework for artificial social intelligence."
+        }
+      ]
     }
   }
 }

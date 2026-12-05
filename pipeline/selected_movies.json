@@ -1,96 +1,101 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "movies",
   "items": [
     {
-      "title": "Emmys Tweak Guest Acting Rules, Add Specific Language Around Generative AI to Doc/Nonfiction Categories",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
-      "source": "The Hollywood Reporter",
-      "published_iso": "2026-12-04T17:20:35+00:00",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1",
-      "excerpt": "The TV Academy's 2027 rules say generative AI 'may be considered acceptable' in documentary/nonfiction categories, but programs must identify its use, may face extra Peer Group Executive Committee review, and submission forms add specific gen-AI questions.",
+      "rank": 1,
+      "title": "AI video can now reframe reality, making it harder than ever to tell what's real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge",
+      "published_iso": "2026-12-04T12:00:00+00:00",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200",
+      "excerpt": "Explainer on a new class of tools (World Labs, Higgsfield angle control, Seedance, Gaussian splats) that let creators re-shoot captured footage from new camera angles after the fact, turning video into a semi-synthetic, re-framable medium.",
       "tool": "Movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "An official rule change from the TV Academy: gen-AI use in doc/nonfiction entries must now be disclosed on submission forms and can trigger extra review, which changes what every documentary team has to log."
+      "rationale": "Post-hoc camera re-angling (World Labs, Higgsfield, Seedance, splats) changes how footage is shot and covered; assigned to movies by the orchestrator."
     },
     {
-      "title": "Neural4D N4D 3.0 preview: 3D lettering and 4K³ sculpting",
-      "url": "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator/",
-      "source": "ProVideo Coalition",
-      "published_iso": "2026-12-04T10:29:19-08:00",
-      "og_image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-      "excerpt": "Neural4D previewed N4D 3.0 of its AI 3D generator, with planned readable 3D lettering, 4K³ sculpting, step-by-step refinement and model building from photos at any angle.",
+      "rank": 2,
+      "title": "Emmay Entertainment Teams With Dashverse On AI-Powered Film & TV Slate",
+      "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+      "source": "Deadline",
+      "published_iso": "2026-12-03T06:00:00+00:00",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024",
+      "excerpt": "'Rocket Boys' producer Emmay and AI company Dashverse will develop a slate of hybrid features and series made with Dashverse's AI filmmaking agent Manto; first up is AI-produced anime-style sci-fi series 'Ascendance', targeting summer 2027.",
       "tool": "Movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "rationale": "A new version preview of an AI 3D generator, with features (readable 3D type, 4K³ sculpting, any-angle photo input) that matter to previs and motion-graphics artists."
+      "rationale": "An established producer commits a slate to an AI filmmaking agent (Manto), with a named first series and a date; a new deal that has not run before."
     },
     {
-      "title": "Wonder Studios creates 'Substack for AI filmmakers'",
-      "url": "https://www.broadcastnow.co.uk/production-and-post/wonder-studios-creates-substack-for-ai-filmmakers/5223056.article",
-      "source": "Broadcast",
-      "published_iso": "2026-12-03T15:20:00+00:00",
-      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/4/6/1493746_wonderplatform_739399.jpg",
-      "excerpt": "Wonder Studios launched Wonder Platform, a free profile-and-showcase site for AI filmmakers with a monthly 'anti-algorithm' Wonder Selections showcase and tipping; subscriptions, paid content and storefronts are planned.",
+      "rank": 3,
+      "title": "Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-02T15:37:19+00:00",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1",
+      "excerpt": "Ahead of its Dec. 4 LA theatrical run, the director of all-AI-image feature 'Gods Don't Give Gifts' discusses the film's making, release plan and backlash, calling himself an 'inadvertent provocateur'.",
       "tool": "Movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "A new, free distribution and monetisation platform built for AI filmmakers. It launches with a curated showcase and tipping, and subscriptions are planned."
+      "rationale": "Follow-up with a new concrete event: the first fully AI feature opens a theatrical run in LA on Dec 4, after the Academy ineligibility ruling."
     },
     {
-      "title": "Iconic adds new AI model to digital actors",
-      "url": "https://www.broadcastnow.co.uk/tech-innovation/iconic-adds-new-ai-model-to-digital-actors/5223059.article",
-      "source": "Broadcast",
-      "published_iso": "2026-12-03T16:30:00+00:00",
-      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/7/1/1493771_iconicdigitalactorfracture_993671.jpg",
-      "excerpt": "Iconic added a new text-to-speech model to its digital-actor stack (ASR + LLM + TTS), claiming its interactive digital actors can now express joy, surprise, sadness, fear, anger and disgust.",
+      "rank": 4,
+      "title": "\"누구나 창작자\"…부산국제AI영화제가 보여준 가능성",
+      "url": "https://www.yna.co.kr/view/AKR20261204066600051",
+      "source": "Yonhap News",
+      "published_iso": "2026-12-05T07:01:00+09:00",
+      "og_image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg",
+      "excerpt": "Yonhap recap of the Busan International AI Film Festival: amateur and first-time creators made films with generative AI, showing how AI tools lower the barrier to filmmaking.",
       "tool": "Movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "A new model release for interactive digital actors, adding emotional range to the voice layer. It is directly relevant to performer-likeness work after the Equity/Pact deal."
+      "rationale": "Korean coverage of the Busan International AI Film Festival, where first-time creators made films with generative AI. It is a different event from the Busan International Short Film Festival's AI category (11-23)."
     },
     {
-      "title": "Animaj adds 3D asset generation to its FlipMove AI animation workflow",
-      "url": "https://senalnews.com/en/content/animaj-adds-3d-asset-generation-to-its-flipmove-ai-animation-workflow",
-      "source": "Señal News",
-      "published_iso": "2026-12-04T00:00:00+00:00",
-      "og_image": "https://senalnews.com/adjuntos/imagenes/000/190/0000190910.jpg",
-      "excerpt": "Running inside Blender, Animaj's new FlipMove 3D Asset Generation turns 2D designs into production-ready 3D elements with clean topology, cutting creation time by over 90% - the pipeline behind 'Ozzy Fox', which hits Disney+ Dec 5.",
+      "rank": 5,
+      "title": "Capture a scene from any angle.",
+      "url": "https://www.youtube.com/watch?v=ojEdZQLk61w",
+      "source": "Runway (YouTube)",
+      "published_iso": "2026-12-02T07:19:20-08:00",
+      "og_image": "https://i.ytimg.com/vi/ojEdZQLk61w/maxresdefault.jpg",
+      "excerpt": "Runway demo showing how its App Studio captures a generated or filmed scene from any camera angle.",
       "tool": "Movies",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "A follow-up with a new feature release: an in-Blender 2D-to-3D asset generator with clean topology, shipped alongside the Disney+ debut of the show it was built for."
+      "rationale": "Runway's own demo of its App Studio any-angle capture, a vendor feature you can use now. The Verge explainer (World Labs, Higgsfield, Seedance) does not name Runway, so this is a different product release on a related theme."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/": {
+      "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": {
         "verdict": "new",
-        "nearest": "https://www.documentary.org/column/synthesis-idfa-requesting-ai-disclosures-film-submissions-what-comes-next",
+        "nearest": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
         "new_action": ""
       },
-      "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator/": {
+      "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/": {
         "verdict": "new",
-        "nearest": "https://www.awn.com/news/autodesk-adds-agentic-ai-and-mcp-servers-maya-and-3ds-max",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.broadcastnow.co.uk/production-and-post/wonder-studios-creates-substack-for-ai-filmmakers/5223056.article": {
-        "verdict": "new",
-        "nearest": "https://www.hollywoodreporter.com/business/digital/webby-awards-credits-registry-creators-ai-1236751631/",
-        "new_action": ""
-      },
-      "https://www.broadcastnow.co.uk/tech-innovation/iconic-adds-new-ai-model-to-digital-actors/5223059.article": {
-        "verdict": "new",
-        "nearest": "https://www.prnewswire.com/news-releases/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance-302953827.html",
-        "new_action": ""
-      },
-      "https://senalnews.com/en/content/animaj-adds-3d-asset-generation-to-its-flipmove-ai-animation-workflow": {
+      "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/": {
         "verdict": "follow-up",
-        "nearest": "https://senalnews.com/en/content/animaj-unveiled-flipmove-an-artist-led-ai-animation-workflow",
-        "new_action": "New FlipMove 3D Asset Generation feature (in-Blender 2D-to-3D asset generation) released; the 11-06 card covered the original FlipMove workflow unveiling and the 11-15 card covered the Ozzy Fox Disney+ deal."
+        "nearest": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
+        "new_action": "Theatrical release: 'Gods Don't Give Gifts' opens a Dec. 4 LA theatrical run (earlier cards: Academy ineligibility ruling 11-24, producer response 11-30)."
+      },
+      "https://www.yna.co.kr/view/AKR20261204066600051": {
+        "verdict": "new",
+        "nearest": "http://www.indifocus.kr/84113",
+        "new_action": ""
+      },
+      "https://www.youtube.com/watch?v=ojEdZQLk61w": {
+        "verdict": "new",
+        "nearest": "https://www.youtube.com/watch?v=V7YAhthJCh0",
+        "new_action": ""
       }
     },
-    "note": "Dropped as running-story repeats or for lacking a new action: #2 JoongAng Raphael box office (Raphael carded 11-22; box-office numbers are not a new release), #18 THR Gossip Goblin pre-release profile (carded 11-24 and 11-30; this is an interview, not the release), #12 Broadcast Screenburn (carded 11-14; the user count and funding plans are business noise), #4 Kling Dolby Vision (an off-list press release very close to the 12-02 Kling 4.0 HDR card), #22 Seedance 3.0 (rumour). Not picked on merit: #5 IndieWire podcast, #6 Variety Matt Damon opinion, #10 Godzilla re-release, #11 Liz Watts profile, #21 No Film School essay and #24 Iron Boy interview (commentary); #15 Emmay/Dashverse (partnership deal); #19 CJ FlareFlow (AI is incidental); #23 Slator WBD captioning (paywalled); #7 Yonhap Busan AI forum (festival angle carded 11-23 and 12-03); #8 방미통위 regional AI broadcast awards, #9 여성신문 SIFF 18% stat (SIFF AI carded 11-05; Raphael figure overlaps #2), #16 Korea Times filmmaker workflows, #20 CGTN China Film Archive (all lower actionability). Broadcast takes 2 picks, the cap. Outlets: THR, ProVideo Coalition, Broadcast x2, Señal News (4 distinct). Cross-section: published_urls.json is keyed by URL only, so I relied on the orchestrator's archive scan, which flagged none of these picks. The Neural4D item was tagged 'may collide with design', so please confirm design did not also pick N4D 3.0 today."
+    "note": "Replaced the Curious Refuge 'Project Genie' video (#15) after the orchestrator's cross-section scan: Genie 4 was carded by games on 11-20 (genie4-ultra-rollout), and a tutorial adds no new action. Replacement: #14 Runway App Studio any-angle demo. Its history_match (the 11-18 Runway MCP short-film video) is a different Runway feature. It also differs from the Verge pick, which is a multi-vendor explainer that does not name Runway. Other drops: #12 Variety 'Sikkal' Filmathon win (likely-repeat of the 11-25 Variety Filmathon card); #3 Deadline Screenburn 600 writers (follows the 11-14 launch, only a usage number, not a new release); #5 Val Kilmer clip (follows 09-14, small update); #2 CG Channel Cinema 4D 2027.1 (wraps Maxon Plus, which design carded 11-24); #13 Seedance 3.0 (rumour); #9 Yonhap interview (same Busan AI Film Festival cluster as #8); #7 THR 'Phony' essay (commentary, same theme as #1); #10 Korea Times and #11 Motionographer (evergreen features and opinion). Outlets: Verge, Deadline, THR, Yonhap, Runway/YouTube (5 distinct)."
   }
 }

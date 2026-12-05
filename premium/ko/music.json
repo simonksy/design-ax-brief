@@ -17937,6 +17937,127 @@
           "x": "CD Baby는 150곳이 넘는 DSPs에 음원을 공급한다. 아티스트는 권리 100%를 그대로 갖고 발매 건당 수수료를 낸다. UMG 계열사가 올해 초 Downtown을 인수하면서 CD Baby는 Virgin Music Group 소속이 됐다. 유통, 트렌드, 분석은 Fuga가 지원한다."
         }
       ]
+    },
+    "music/bosher-personality-rights-petition": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+        },
+        {
+          "t": "p",
+          "x": "이번 주 초 배우 5000명이 공개서한에 서명했다. AI 시대에도 자기 목소리와 외모를 통제하도록 법적 보호를 새로 마련하라는 요구다. 뒤이어 IP 전문가 Hayleigh Bosher가 청원을 시작했다. AI가 생성한(AI-generated) 디지털 복제물에서 목소리와 외모를 지키는 인격권을 UK 정부가 도입하라는 내용이다."
+        },
+        {
+          "t": "p",
+          "x": "Bosher는 CMU에 “무단 딥페이크는 창작 산업 종사자의 생계를 점점 더 위협하고 있다”며 새 인격권은 “모두가 자신의 디지털 자아를 소유한다는 뜻”이 될 것이라고 했다."
+        },
+        {
+          "t": "p",
+          "x": "정부는 디지털 복제물을 두고 의견을 수렴하겠다고 이미 약속했다. 하지만 청원은 “더 많은 조치가 필요하다고 본다”며 정부가 “동의 없는 딥페이크와 디지털 복제물, 인간 디지털 트윈으로부터 사람들을 보호하도록 UK 법에 인격권을 도입할 것”을 촉구한다."
+        },
+        {
+          "t": "p",
+          "x": "배우라고 해서 자신이 나오는 녹음물의 저작권을 꼭 갖는 건 아니다. UK에는 아직 인격권도 없다. Judi Dench, Cate Blanchett, Kate Winslet 등이 서명한 Equity의 공개서한은 시급한 조치를 요구한다."
+        },
+        {
+          "t": "p",
+          "x": "청원은 의회(Parliament) 웹사이트에 올라 있다. 여섯 달 안에 서명이 10,000명에 이르면 정부가 답해야 한다. 100,000명을 넘기면 토론 안건으로 검토된다."
+        }
+      ]
+    },
+    "music/overloud-thu-ios-nam": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+        },
+        {
+          "t": "p",
+          "x": "Overloud가 iOS용 기타 앰프 시뮬레이터 THU에 NAM Player를 추가했다."
+        },
+        {
+          "t": "p",
+          "x": "NAM(Neural Amp Modeler)은 머신러닝으로 실제 앰프와 페달의 소리를 재현하는 기술이다. NAM Player를 쓰면 NAM 프로필을 THU 사운드 체인에 불러온다. 데스크톱 버전에는 11월 v2.2 업데이트로 먼저 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "NAM Player는 프로필만 불러오고 끝나지 않는다. Amp Tweaks, AIR(Amp In Room), Fluid Processing 같은 Overloud 고유 기술로 소리까지 다듬는다."
+        },
+        {
+          "t": "p",
+          "x": "iOS Premium Bundle 보유자는 무료로 업데이트한다. App Store에서 앱을 업데이트하고 'PURCHASE HISTORY'와 'RESTORE ALL PURCHASES'를 차례로 누르면 된다."
+        },
+        {
+          "t": "p",
+          "x": "THU Premium Pack에는 NAM Player가 들어 있다. 기타 앰프 90종과 베이스 앰프 4종, 기타 캐비닛 50종과 베이스 캐비닛 2종, 마이크 모델 18종도 담겼다. 캐비닛마다 마이크는 최대 네 개까지 쓴다. 프리셋은 1,000개가 넘는다."
+        },
+        {
+          "t": "p",
+          "x": "THU Premium Pack은 지금 $139.99에서 내린 $79.99에 팔린다. 데스크톱 THU Premium 사용자는 $39.99에 라이선스를 확장할 수 있다."
+        }
+      ]
+    },
+    "music/migumusic-v1-fullsong": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "가사와 스타일 설명으로 전곡을 생성하려면 오디오 토큰이 두 조건을 갖춰야 한다. 긴 시퀀스에서도 예측 가능해야 하고, 고음질 스테레오 합성에 필요한 음향 디테일도 충분히 담아야 한다. 저자들이 이를 한꺼번에 채우려고 내놓은 것이 Dual-Objective Music Tokenizer(DoMT)다. 다음 토큰 예측과 flow-matching 재구성을 함께 학습한 듀얼 코드북 코덱이다. DoMT는 음악적 내용을 의미 스트림에, 이를 보완하는 음향 디테일을 정렬된 잔차 스트림에 담는다. 두 스트림은 인과 언어 모델 하나가 공유해 병렬로 예측한다."
+        },
+        {
+          "t": "p",
+          "x": "생성한 스트림은 확산 트랜스포머 두 개를 이어 렌더링한다. 첫 번째는 연속적인 스테레오 오디오 잠재 공간으로 도메인 간 재구성을, 두 번째는 음색과 트랜지언트, 공간감을 끌어올리는 도메인 내 정제를 맡는다."
+        },
+        {
+          "t": "p",
+          "x": "SongBench, CMI-RM, AudioBox 점수를 합친 복합 보상으로 오프라인 직접 선호 최적화를 거친다. 편곡 단계에서는 음악 제작 하네스가 후보 편곡을 계획·렌더링하고 프롬프트 준수도와 음악적 품질을 평가한다. 수정 방향은 ABC 표기법으로 쓴 마스킹된 사고 사슬이 잡는다. 이 모델은 Artificial Analysis 음악 생성 리더보드에서 Mureka V9.5에 근접한 순위에 올랐다."
+        }
+      ]
+    },
+    "music/umg-nventures-distrokid-filings": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
+          "cap": "Photo Credit: Mariia Shalabaieva"
+        },
+        {
+          "t": "p",
+          "x": "Suno 관련 소환장을 취소해 달라는 Nvidia의 신청에 Universal Music이 반박했다. 별건인 UMG v. DistroKid 소송에서도 문서 제출 절차가 공식 개시됐다. 이 메이저 음반사는 “AI가 생성한(AI-generated) 저질 콘텐츠로 플랫폼을 뒤덮었다”는 혐의를 다투는 소송에서 유통사에 첫 문서 제출 요청을 보냈다고 확인했다."
+        },
+        {
+          "t": "p",
+          "x": "Suno Series C 투자에 참여한 NVentures는 앞서 Universal Music과 Sony Music의 증언 요구가 “부적절하다”고 반발했다. 메이저 음반사들은 NVentures의 Suno 실사, 투자 전 Suno 경영진과의 관계, 학습과 얽힌 사업·저작권 위험 정보가 중요하다며 물러서지 않는다. 이들은 “NVentures는 Suno 자체 파일에 없을 수도 있는 Suno의 인식에 관한 증거를 갖고 있다”고 적었다."
+        },
+        {
+          "t": "p",
+          "x": "NVentures가 낸 문서 6,324건도 “크게 부풀려졌다”고 지적했다. “제출된 6,324건 중 4,409건이 NVIDIA 내부 뉴스레터 이메일 한 통의 사본”이라는 것이다."
+        },
+        {
+          "t": "p",
+          "x": "Luke Evans 치안판사(Magistrate Judge)는 Mechanical Licensing Collective에서 스트리밍 수량 데이터를 받게 해 달라는 Suno의 신청을 받아들이라고 권고했다."
+        }
+      ]
+    },
+    "music/youtube-ai-payout-policy": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "AI가 음악 판도를 바꾸는 가운데 YouTube가 아티스트 보호·보상 방식을 손본 세 가지 업데이트를 내놨다. Universal Music Group의 EVP & Chief Digital Officer인 Michael Nash는 “YouTube가 완전히 AI-generated 곡을 구독 수익 배분에서 제외하는 것은 매우 의미 있는 진전이다. 새 도구는 옵트인한 아티스트가 자기 가창 음성을 속여 흉내 낸 콘텐츠를 찾아 삭제를 요청하도록 돕는다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "유사성 탐지 범위는 아티스트 목소리까지 넓어졌다. 이미 많은 아티스트가 YouTube의 유사성 탐지 도구로 자기 얼굴이 쓰인 AI-generated 영상을 찾고 있다. 여기에 YouTube는 아티스트와 대리인이 쓸 가창 음성 탐지 도구를 배포하기 시작했다. 참여 아티스트의 목소리를 흉내 낸 AI-generated 콘텐츠를 YouTube에서 자동으로 찾아내며, 일치 항목이 나오면 삭제를 요청할지 그대로 둘지는 아티스트가 정한다."
+        },
+        {
+          "t": "p",
+          "x": "구독 정산도 인간 아티스트 쪽으로 기운다. YouTube는 완전히 AI로 만든 곡을 구독 수익 배분에서 빼는 변경을 배포 중이다. 팬이 낸 돈이 인간 아티스트에게 더 많이 돌아가게 하려는 조치다."
+        },
+        {
+          "t": "p",
+          "x": "추천도 아티스트를 앞세운다. YouTube와 YouTube Music의 추천은 팬을 사람이 만든 고품질 음악으로 이끌고, AI가 생성한 저품질 곡은 덜 퍼지게 한다. YouTube는 이제 AI가 제작에 상당 부분 관여한 곡에 표시를 붙인다. Daddy Yankee는 “내 목소리는 나의 이야기”라고 말했다."
+        }
+      ]
     }
   }
 }

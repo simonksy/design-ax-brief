@@ -14570,6 +14570,140 @@
           "yt": "3Jp1vckrxhs"
         }
       ]
+    },
+    "games/steam-ai-disclosure-surge": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+          "cap": "SteamDB / Kotaku"
+        },
+        {
+          "t": "p",
+          "x": "Steam is flooded with more game releases than ever. An increasing number of them have AI disclosures. And most people aren’t playing them anyway. That’s the state of things according to the numbers."
+        },
+        {
+          "t": "p",
+          "x": "SteamDB shows listings for 961 new games released on Steam in November 2021. In November 2025, that number jumped to 2,153. In October 2026, it was 3,764. Last month, the number was 5,820, almost triple what it was a year ago."
+        },
+        {
+          "t": "p",
+          "x": "The number of games making use of Steam’s AI content disclosure rules has also skyrocketed. It was 2,217 games in 2024, and 4,676 in 2025. This year, it’s up to 12,573 so far out of the roughly 29,846 games released year-to-date (via GamesRadar)."
+        },
+        {
+          "t": "p",
+          "x": "As Alinea Analytics points out, most of the new games being released on Steam each month are hardly touched by players. “Of the 11,127 games, demos, and DLC that launched on Steam last month, only 1,925 (around 17 percent) managed to get over 10 players at the same time (concurrent players, or CCUs),” head of market analysis Rhys Elliott wrote. “The other 83 percent couldn’t get over 10 CCUs.”"
+        },
+        {
+          "t": "p",
+          "x": "But the slop is already grinding Steam to a halt. It’s a notoriously small company for the amount of revenue it generates, but the lean headcount is catching up with it as it struggles to process the exponential rise in new game submissions. Games are getting delayed and an entire Steam Next Fest has been canceled. It’s embarrassing."
+        },
+        {
+          "t": "p",
+          "x": "It’s a bad situation for a PC gaming marketplace that over 60 percent of users believe is a monopoly, according to a recent survey. It’s not one that Steam can discovery-queue its way around, either. Maybe Valve will end up trying to use AI to solve AI. The slop’s not going away on its own."
+        }
+      ]
+    },
+    "games/doubleu-genai-ad-creative": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Global game company DoubleU Games said on the 2nd that it is expanding its use of artificial intelligence (AI) across its business, from game development to service operations and marketing, raising development speed and operational efficiency. According to the GDC 'State of the Game Industry' report, 40% of some 2,600 game industry workers in 69 countries use generative AI in their work."
+        },
+        {
+          "t": "p",
+          "x": "A leading example is the AI-based small-team development system at its subsidiary Paxie Games. Through its 'AI Studio', Paxie Games has made it possible for a small team to finish in about two weeks the game development that once took a team of more than 20 people several months. It has released titles including 'Wiggle Escape' and 'Tap Shift', and cumulative downloads of its casual games passed 65 million as of the end of October."
+        },
+        {
+          "t": "p",
+          "x": "DoubleU Games is applying AI mainly to ▲faster content production, including 2D and 3D graphics, localization and prototyping ▲in-game economy design and personalized rewards using player behavior prediction models ▲automated ad creative production and optimized ad buying, and plans to widen its use of AI further next year."
+        },
+        {
+          "t": "p",
+          "x": "\"AI is already changing how DoubleU Games develops and operates across the board,\" a company official said."
+        }
+      ]
+    },
+    "games/supercell-paananen-ai-interview": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Supercell boss Ilkka Paananen talked through his thoughts on AI, launching new hits, community backlash and the Finnish firm’s failures at Slush, in a session alongside Ferrari CEO Benedetto Vigna."
+        },
+        {
+          "t": "video",
+          "yt": "2plj0rugsvw"
+        },
+        {
+          "t": "p",
+          "x": "“The reason is that we humans have something I don’t think AI really has, which is this thing called taste,” he said. “It’s going to change everything, including how games are created. What I’m so excited about is that it enables much smaller groups of people to build much better games.”"
+        },
+        {
+          "t": "p",
+          "x": "“The good news about AI is that almost anybody can create a game these days…the bad news is that almost anybody can create a game. From our perspective, the world doesn’t need two million new games. What the world needs is 10 fantastic new games.” He added that AI-recreated games are still “maybe 80%” of the experience a human team can create."
+        },
+        {
+          "t": "p",
+          "x": "On hits, he said game-makers need luck, a great team and to take a risk; Boom Beach, Clash Royale and Brawl Stars faced opposition even internally. On backlash: “The worst thing you could possibly do is launch a terrible update and have nobody say anything.” On failures, he has adopted the thinking from science: “Whether it’s true or false, in both cases you learn.”"
+        }
+      ]
+    },
+    "games/gamespark-noai-showcase-organiser": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+        },
+        {
+          "t": "p",
+          "x": "Pirate PR, which runs an indie game marketing business, voiced doubts on X on December 4, 2026 about the \"no generative AI\" indie game showcase \"Games without AI showcase\" hosted by Dev Land Marketing, questioning whether it is appropriate for the company running it to make heavy use of generative AI."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+        },
+        {
+          "t": "p",
+          "x": "\"Games without AI showcase\" is an indie game showcase that has been running since November 25 local time with the stated aim of \"celebrating human creativity and supporting independent game developers.\" A third-party event hosted by the showcase is running on Steam until December 6. The condition for taking part is not using art, music or voices made with generative AI."
+        },
+        {
+          "t": "p",
+          "x": "Ever since it was announced, people have repeatedly asked, \"Doesn't the condition cover code generated by generative AI?\" The official website states: \"If a developer publicly admits to AI-generating their code, the submission will not be accepted, but we cannot investigate any further than that.\""
+        },
+        {
+          "t": "p",
+          "x": "Now Pirate PR has added a new accusation: that the showcase's organiser (an individual, according to the official website) is openly using generative AI. The images in question appear to have since been deleted from the organiser's X account, but many people seemed to have doubts about a stance that touts \"no generative AI\" while \"the organiser makes use of generative AI.\""
+        }
+      ]
+    },
+    "games/games-ck3-ai-events-rewrite": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "Crusader Kings 3"
+        },
+        {
+          "t": "p",
+          "x": "Crusader Kings 3's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the playerbase. Game director Alexander Oltner has said the scenes were handled by him, they're being removed, and future updates will be reviewed by several developers."
+        },
+        {
+          "t": "p",
+          "x": "\"For this handful of events, however, the writing was mine, and I used AI along the way to help with ideation and to suggest phrasings,\" he wrote. Because his sign-off is final, the events were treated as reviewed and never got a second pair of eyes. \"My personal taste in writing is very close to how a lot of AI text sounds,\" so he let more AI-suggested fragments through than he should have."
+        },
+        {
+          "t": "p",
+          "x": "\"This is my fault,\" Oltner said. All of his events will be rewritten by other designers and replaced before Christmas, and everything will be \"reviewed by multiple members of the team\" in future."
+        },
+        {
+          "t": "p",
+          "x": "The studio still uses AI for engine code and bug fixing, but keeps one \"firm rule\": \"A human is responsible for every single piece of content in the game.\""
+        }
+      ]
     }
   }
 }

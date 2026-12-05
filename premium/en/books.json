@@ -13095,6 +13095,138 @@
           "x": "Editis says it wants to complement, not replace, its range of audiobooks performed by actors, and announces a 40% increase in Lizzie releases in 2027, with more than 650 titles planned."
         }
       ]
+    },
+    "books/lait-2026-traduction-ia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
+        },
+        {
+          "t": "p",
+          "x": "In the 2026 LAIT study (Ferstler et al.), experienced readers tried to tell published literary translations apart from machine-generated texts. They were right 34 times out of 60, no better than a coin toss. Yet when choosing blind, they preferred the published human translations over the machine in 67.6% of cases. Standard automatic metrics failed to predict these preferences any better than chance."
+        },
+        {
+          "t": "p",
+          "x": "Vitalii Vlasiuk, co-founder of Transept, reanalysed the 386 LAIT passages (fifteen novels, two readers per passage). The AI systems preserved 89 to 98% of units of meaning, against at least 73 to 76% for the published translators. Of the five French novels, readers preferred the published version for four, led by Marc Levy's La Symphonie des monstres (translated by Tina Kover, 100% of passages)."
+        },
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+          "cap": "The extent of a translator's reworking does not predict which version readers will choose."
+        },
+        {
+          "t": "p",
+          "x": "Yet Claude Opus 5.5 judges ranked custom LLM translation pipelines far ahead of the published books. Remove the glitches and typos, and that lead melts away: the craft, the artistry of the text, stays invisible to the judges. \"An LLM evaluator is a formidable glitch detector, but a very poor literary critic.\" Publishers can hand AI the hunt for glitches and typos, never the editorial call on voice or talent."
+        }
+      ]
+    },
+    "books/berserk-kouji-mori-ai-manga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
+        },
+        {
+          "t": "p",
+          "x": "In a post on X (formerly Twitter), Berserk supervisor Kouji Mori shared an in-depth explanation of how he approaches artificial intelligence as a creative assistant in the manga industry. \"The average lifespan of serialized manga artists is said to be 60. Many have died,\" he wrote. \"I'm not saying to have AI draw everything. If it supports the parts left to assistants, more people could draw manga without damaging their health.\""
+        },
+        {
+          "t": "p",
+          "x": "\"Even after my serialization began, I couldn't afford to hire anyone, and I was always struggling to get enough sleep. I'm not exaggerating—I nearly died,\" Kouji added."
+        },
+        {
+          "t": "img",
+          "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+          "cap": "Guts swings his sword in Chapter 364 of the Berserk manga. Image via Hakusensha"
+        },
+        {
+          "t": "p",
+          "x": "Anime director and animator Henry Thurlow responded: \"Berserk is the greatest manga ever... BUT using AI would be unacceptable. Allow the assistants to make it or write a novel, but NOT AI.\" It hasn't been confirmed that artificial intelligence has been implemented into Berserk to any degree; after Kentaro Miura's death, Berserk is crafted under the guidance of Kouji Mori and Studio Gaga."
+        }
+      ]
+    },
+    "books/itkc-seungjeongwon-ilgi-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
+        },
+        {
+          "t": "p",
+          "x": "A service that lets people ask artificial intelligence (AI) about the Seungjeongwon Ilgi, the record of the work of the Joseon Royal Secretariat, and listen to its contents is being introduced to scholars. The Institute for the Translation of Korean Classics said on the 1st that it will hold its 2026 regular academic conference on the theme 'The Diverse Achievements of Classics Translation Studies' in the main auditorium of its headquarters in Eunpyeong-gu, Seoul, on the afternoon of the 3rd."
+        },
+        {
+          "t": "p",
+          "x": "In Session 3, 'Digital Classics and AI', Ha Jeong-won, a researcher at the institute's Classics Translation Research Center, will present AI application services for the Seungjeongwon Ilgi. They include a service that visualises and voices the diary's contents and lets users experience them virtually through characters, an AI search built on a large language model (LLM) wiki that makes it easy to find the content one wants, and a service that extracts the people who appear in the diary and shows them as a network of relationships. Researcher Nam Ji-man will present the design concept of an AI agent-based translation knowledge management system (KCM-KMS), drawing on the results of the institute's AI transformation (AX) proof-of-concept project."
+        },
+        {
+          "t": "p",
+          "x": "Session 1 covers the Annals of the Joseon Dynasty. Researcher Choi So-young traces the compilation of the Annals of King Seongjong and the reshuffle of its compilers prompted by the Muo Literati Purge, while researcher Yoo Su-bin analyses 192 diplomatic documents (seogye, 書契) in the Annals of King Seongjong. In Session 2, researchers Kang Man-mun and Kim Min-kyung present cases in which existing translations were corrected using a dataset that sorts Ilseongnok entries on secret royal inspectors from the reigns of Jeongjo and Sunjo by inspector, region, official and case."
+        }
+      ]
+    },
+    "books/michael-caine-ai-voice-limbo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+          "cap": "Image: Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
+        },
+        {
+          "t": "p",
+          "x": "Sir Michael Caine has died at 93. Caine died at home in London on Tuesday morning, 1 December, his family said in a statement. He was one of the first screen legends to license an AI copy of his own voice, and that copy is still reading Homer to anyone with a phone."
+        },
+        {
+          "t": "p",
+          "x": "In November 2025 Caine agreed a deal with the voice AI company ElevenLabs that put a licensed copy of his voice on its Iconic Marketplace. On 23 June 2026, ElevenLabs released The Odyssey as a free audiobook on its ElevenReader app, narrated by what the company calls \"Sir Michael Caine's AI voice replica.\""
+        },
+        {
+          "t": "video",
+          "yt": "jJ99aeqzmWg"
+        },
+        {
+          "t": "p",
+          "x": "In August 2026 the University of York announced that Caine's licensed AI voice would be used in research testing whether people can tell real human speech from AI speech."
+        },
+        {
+          "t": "p",
+          "x": "Voice Over Herald found no statement from ElevenLabs or from Caine's family about the AI voice by the time of publication. Whether it stays in the catalogue, who approves new uses and who is paid are now questions for his estate."
+        }
+      ]
+    },
+    "books/books-mcst-wipo-bulkscan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
+          "cap": "Park Hyun-sung, director of the copyright policy division at the Ministry of Culture, Sports and Tourism, presents at the WIPO Standing Committee on Copyright [Courtesy of the Ministry of Culture, Sports and Tourism]"
+        },
+        {
+          "t": "p",
+          "x": "The government has called on the international community for a joint response to stop artificial intelligence (AI) companies from buying books in bulk and scanning them to secure training data."
+        },
+        {
+          "t": "p",
+          "x": "The Ministry of Culture, Sports and Tourism said on the 4th that it stressed this position at the 49th session of the World Intellectual Property Organization (WIPO) Standing Committee on Copyright and Related Rights (SCCR), held for five days from the 30th of last month in Geneva, Switzerland."
+        },
+        {
+          "t": "p",
+          "x": "Concern in the publishing industry has grown as bulk book purchases suspected of being for AI training have been spotted in Korea and abroad. In one case, the American AI company Anthropic was found to have used English editions of works by leading Korean authors such as Han Kang and Hwang Sok-yong, without permission, to train its AI chatbot Claude."
+        },
+        {
+          "t": "p",
+          "x": "In a national statement at the meeting, the ministry stressed that such practices by AI developers seriously infringe the rights of copyright holders around the world and that a joint response is needed."
+        },
+        {
+          "t": "p",
+          "x": "It also held bilateral talks with leading AI countries including the United States, Germany and Japan, seeking joint solutions to a range of copyright issues raised by generative AI, including bulk book buying and scanning."
+        },
+        {
+          "t": "p",
+          "x": "Choi Young-jin, the ministry's director general for copyright policy, said: “The ministry will keep working, with the government and the private sector cooperating, so that the international community can respond jointly to AI copyright issues, including bulk book buying and scanning.”"
+        }
+      ]
     }
   }
 }

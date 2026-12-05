@@ -6818,6 +6818,137 @@
           "x": "Cedars-Sinai于5月将该平台与Epic集成，上线仅六个月后，OpenEvidence超过60%的查询已由来自EHR的情境证据驱动。"
         }
       ]
+    },
+    "medicine/mit-kaiser-pregnancy-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "MIT的Abdul Latif Jameel Clinic for Machine Learning in Health与Kaiser Permanente Northern California团队探讨了AI能否更准确地识别孕期母亲面临的风险，并在Nature Communications Health上发表了初步结果。"
+        },
+        {
+          "t": "p",
+          "x": "该模型基于Kaiser Permanente Northern California过去10年超过400,000例妊娠的数据训练，涵盖七类风险：子痫前期、妊娠期高血压、妊娠期糖尿病、早产、死产、胎盘早剥和小于胎龄儿。研究结果在NIH“All of Us”项目的一个较小数据集上进行了验证。"
+        },
+        {
+          "t": "p",
+          "x": "作者发现，持续监测血压可显著提升预测能力；预测妊娠期糖尿病、子痫前期和妊娠期高血压既可能产生临床影响，也具备经济可行性。部分数据对某些人群亚组的并发症预测偏低，例如黑人女性的妊娠期高血压。"
+        },
+        {
+          "t": "p",
+          "x": "这一早期模型尚不能用于诊所；Marzyeh Ghassemi希望下一阶段能在医院体系内开展临床试验。"
+        }
+      ]
+    },
+    "medicine/llm-trial-recruitment-narratives": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+          "cap": "Fig. 1"
+        },
+        {
+          "t": "p",
+          "x": "临床试验是检验新疗法的主要途径，但许多试验因无法招募足够受试者而失败。研究者需人工查阅患者记录来识别受试者，过程缓慢且耗时。本研究旨在开发大语言模型，利用临床叙述辅助受试者筛选。"
+        },
+        {
+          "t": "p",
+          "x": "研究人员比较了三种缓解LLMs在长文档上“Lost in the Middle”问题的策略：原始长上下文、基于命名实体识别的抽取式摘要，以及检索增强生成(RAG)，并在2018 n2c2 Track 1 基准数据集上进行评估。"
+        },
+        {
+          "t": "p",
+          "x": "采用RAG的MedGemma-27B-it 取得了最佳micro-F1分数91.2%。与使用完整笔记相比，它将每次决策的延迟降低47%，总GPU-hours减少61%。作者总结称，结合RAG的生成式LLMs可辅助临床试验招募，实际应用时应同时考虑效率和计算成本。"
+        }
+      ]
+    },
+    "medicine/darpa-triage-challenge-robots": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+          "cap": "Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "DARPA Triage Challenge要求各队打造能够寻找伤员、评估伤情并帮助人类医护人员决定先救谁的无人机和地面机器人。$1.5 million 大奖由University of Maryland团队RoboScout获得，该队将定制无人机与三只Boston Dynamics Spot机器狗配合使用。决赛于2026年11月5日至13日在得克萨斯州College Station附近的Disaster City举行。"
+        },
+        {
+          "t": "p",
+          "x": "无人机为每名伤员标注颜色编码的图钉来绘制现场地图；Spot机器狗则在建筑物内和车辆下方搜索。一只机器狗可在两米外用4K 摄像头通过肤色波动读取心率。所有信息都会汇入该队以真实创伤统计数据训练的分诊AI“Morty”。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+          "cap": "比赛期间，机器人与人类医护人员协同工作。Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "RoboScout及其医护人员找到了全部伤员；仅靠医护人员只找到约一半。该队在每轮中有近40%的时间采用手动控制。Derek Paley表示：“即使是自主运行，也需要人类监督。”"
+        }
+      ]
+    },
+    "medicine/mayo-cholangio-rna-subtyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+          "cap": "Getty"
+        },
+        {
+          "t": "p",
+          "x": "Mayo Clinic研究人员开发出一种对胆管癌(cholangiocarcinoma)分子亚型进行分类的方法，这一方法可能让研究人员更容易研究更大规模的患者群体，并发现更有效的疗法。该研究发表于Mayo Clinic Proceedings。"
+        },
+        {
+          "t": "p",
+          "x": "在这项概念验证研究中，研究团队使用在Mayo Clinic和中国Fudan University接受治疗的249名患者的肿瘤数据，模型仅用20项RNA测量值，就近似还原了此前需借助超过35,000项分子测量值才能识别的胆管癌肿瘤类型。模型准确率约为84%。"
+        },
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+          "cap": "Rory Smoot, M.D."
+        },
+        {
+          "t": "p",
+          "x": "资深作者Rory Smoot, M.D.表示：“我们希望开发一种方法，帮助简化这些现有信息，并在各机构之间共享。”该方法还需进一步验证，研究人员才能确定它能否在各研究机构广泛使用。"
+        }
+      ]
+    },
+    "medicine/cambridge-kidney-ct-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+          "cap": "研究人员表示，这款AI工具“可能让人们在因其他原因接受扫描时顺带筛查肾癌成为可行”。"
+        },
+        {
+          "t": "p",
+          "x": "研究人员称，一款新的人工智能（AI）工具可在症状出现前检测出肾癌。UK每年约有14,500人被确诊该病，但目前尚无可识别它的筛查工具，且87%的患者没有症状。"
+        },
+        {
+          "t": "p",
+          "x": "University of Cambridge的科学家表示，他们开发的AI工具从一项试验拍摄的CT扫描中识别出了全部肾癌病例。医生通常使用需注射造影剂的增强CT，而新工具能从普通CT扫描中准确识别肾癌，让流程更快、更便宜。"
+        },
+        {
+          "t": "p",
+          "x": "据发表于Nature Health的研究，该工具先用1,300份CT扫描训练，再用3,999名无症状者的扫描进行测试。其中十三人被发现患有肾癌，AI准确识别出全部13例。"
+        },
+        {
+          "t": "p",
+          "x": "Early Cancer Institute的Dr Zeyu Gao说：“多数早期肾癌没有症状，很难在早期发现，但我们的方法表明，AI或许能在为时已晚之前找到它们。”"
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+          "cap": "Dr Mireia Crispin-Ortuzar表示，未来针对其他健康问题的扫描可兼作肾脏扫描。"
+        },
+        {
+          "t": "p",
+          "x": "Prof Grant Stewart表示，把AI用作分诊工具“能让医生专注于疑似癌症的扫描”；Kidney Cancer UK则称，在更广泛采用前还需进一步验证。"
+        }
+      ]
     }
   }
 }

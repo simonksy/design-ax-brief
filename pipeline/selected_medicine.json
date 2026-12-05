@@ -1,96 +1,106 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "medicine",
   "items": [
     {
-      "url": "https://www.bbc.com/news/articles/c6z0kp2k2nmro",
-      "title": "Kidney cancer AI detection tool tested by Cambridge experts",
-      "source": "BBC",
+      "rank": 1,
+      "title": "AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC",
+      "url": "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602",
+      "source": "OncLive",
+      "category": "medicine",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-12-04T11:08:01Z",
-      "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg",
-      "excerpt": "A University of Cambridge AI tool found every confirmed kidney cancer on non-contrast CT scans taken during a real-world UK screening trial, raising the prospect of kidney cancer checks alongside existing lung screening.",
-      "rationale": "In a real UK screening trial, a Cambridge AI caught every confirmed kidney cancer on non-contrast CT. That could let the same scans used for lung screening also check for kidney cancer. The underlying paper is in Nature (s44360-026-00223-w): 100% sensitivity and 93.4% specificity across 3,999 participants."
+      "published_iso": "2026-12-05T00:33:34Z",
+      "og_image": "https://cdn.sanity.io/images/0vv8moc6/onclive/2ed82f7d4e68ca483ec3e7e73844af9ea0239993-1280x720.png?w=1200&fit=max&q=75&fm=png",
+      "excerpt": "A locked AI score from routine pathology slides identified bladder-cancer patients more likely to have high-grade recurrence after BCG, in a validation within the randomized SWOG S1602 trial presented at SUO 2026.",
+      "rationale": "Locked AI pathology score validated inside a randomized phase 3 trial (SWOG S1602) — a concrete, clinician-facing risk-stratification result for bladder cancer."
     },
     {
-      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
-      "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
-      "source": "PR Newswire",
+      "rank": 2,
+      "title": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "source": "MIT News",
+      "category": "medicine",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-12-03T15:30:00Z",
-      "og_image": "https://mmx.prnewswire.com/media/MS539427/ECRI-Logo-2025.jpg?id=OA3113257&p=facebook",
-      "excerpt": "The FDA has contracted patient-safety nonprofit ECRI to build a system tracking how AI-enabled medical devices perform once deployed in hospitals, covering the 1,600-plus AI devices the agency has authorized.",
-      "rationale": "The FDA has hired ECRI to build postmarket monitoring for more than 1,600 authorized AI devices. This is a concrete regulator action that affects every hospital already running cleared AI."
+      "published_iso": "2026-12-03T22:00:00Z",
+      "og_image": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg",
+      "excerpt": "In a new study, MIT Jameel Clinic and Kaiser Permanente researchers explored how AI models might assist with predicting pregnancy complications.",
+      "rationale": "MIT Jameel Clinic + Kaiser Permanente study on AI prediction of pregnancy complications from real health-system data — distinct from the Carrot postpartum agent product carded 12-03."
     },
     {
-      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217",
-      "title": "Insilico Medicine completes first-in-human dosing for AI-discovered non-opioid pain candidate ISM9528",
-      "source": "PR Newswire (via The Manila Times)",
-      "tool": "Medicine",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "published_iso": "2026-12-02T22:39:13+08:00",
-      "og_image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
-      "excerpt": "Four months after nominating ISM9528, a generative-AI-discovered first-in-class non-opioid pain candidate, Insilico completed first-in-human dosing in an exploratory Abu Dhabi trial (NCT07932041) with CEO Alex Zhavoronkov as a volunteer.",
-      "rationale": "Insilico's generative-AI-discovered non-opioid pain drug went from nomination to first human dosing in four months, and the trial is registered as NCT07932041. That is a clinical milestone for an AI-designed drug aimed at a named indication."
-    },
-    {
-      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
-      "title": "Humana, Ochsner partner on AI prior authorization pilot",
-      "source": "Healthcare Dive",
+      "rank": 3,
+      "title": "Improving clinical trial recruitment using clinical narratives and large language models",
+      "url": "https://www.nature.com/articles/s43856-026-01997-6",
+      "source": "Communications Medicine",
+      "category": "medicine",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-04T08:35:57-05:00",
-      "og_image": null,
-      "excerpt": "Humana and Ochsner Health are piloting AI that largely automates prior-authorization requests inside the Epic workflow; Humana says other health systems are interested in the technology.",
-      "rationale": "A major insurer and a health system are jointly automating prior authorization inside Epic. Payer and provider are working on the same tool here, which is different from the Medicare WISeR denial-side story."
+      "published_iso": "2026-12-05T00:00:00Z",
+      "excerpt": "Researchers built large language models that read clinical narratives in patient records to screen subjects for clinical trials, targeting the slow manual chart review that causes many trials to fail recruitment.",
+      "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+      "rationale": "LLMs screening EHR narratives for trial eligibility — attacks a well-known failure point of clinical trials (recruitment); new peer-reviewed result."
     },
     {
-      "url": "https://www.nature.com/articles/s41598-026-80800-x",
-      "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study",
-      "source": "Scientific Reports",
+      "rank": 4,
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "source": "Ars Technica",
+      "category": "medicine",
       "tool": "Medicine",
-      "accent": "#2ec5c5",
+      "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-02T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
-      "excerpt": "In a randomized pilot across five German primary care practices (93 patients over 60, many with mild cognitive impairment), telephone counselling by an AI vaccination assistant improved complacency scores; flu vaccination rose 14.6 points vs 11.6 with nurse counselling. A confirmatory trial is under way.",
-      "rationale": "In a randomized pilot, an AI phone assistant matched or beat nurse counselling at moving older primary-care patients toward vaccination. It is a patient-facing RCT, and a confirmatory trial is already under way."
+      "published_iso": "2026-12-04T17:37:42Z",
+      "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+      "excerpt": "DARPA's disaster Triage Challenge was won by a university team that mixed people with robot dogs and drones to decide which casualties need treatment fast.",
+      "rationale": "DARPA Triage Challenge final results — autonomous robots and drones assessing casualties for emergency care; a new concluded event with a winner, broadening the mix beyond imaging/pathology."
+    },
+    {
+      "rank": 5,
+      "title": "New machine learning method could make cholangiocarcinoma molecular subtyping faster, more accessible",
+      "url": "https://newsnetwork.mayoclinic.org/discussion/new-machine-learning-method-could-make-cholangiocarcinoma-molecular-subtyping-faster-more-accessible/",
+      "source": "Mayo Clinic News Network",
+      "category": "medicine",
+      "tool": "Medicine",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "published_iso": "2026-12-04T13:45:22Z",
+      "og_image": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+      "excerpt": "Mayo Clinic researchers report in Mayo Clinic Proceedings a machine learning model that uses 20 RNA measurements to approximate bile duct cancer molecular subtypes (about 84% accuracy) across 249 patients from Mayo and Fudan.",
+      "rationale": "Primary-source Mayo Clinic study: a 20-gene ML panel that approximates bile duct cancer subtypes (~84% accuracy, 249 patients), making subtyping cheaper and more accessible for treatment selection."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.bbc.com/news/articles/c6z0kp2k2nmro": {
+      "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602": {
         "verdict": "new",
-        "nearest": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
+        "nearest": "https://www.nature.com/articles/s41467-026-79239-5",
         "new_action": ""
       },
-      "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html": {
+      "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": {
         "verdict": "new",
-        "nearest": "https://www.publictechnology.net/2026/11/13/health-and-social-care/nhs-launches-200k-project-to-shape-how-safety-and-performance-of-ai-diagnostic-tools-are-monitored/",
+        "nearest": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
         "new_action": ""
       },
-      "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217": {
+      "https://www.nature.com/articles/s43856-026-01997-6": {
         "verdict": "new",
-        "nearest": "https://www.biopharminternational.com/view/fda-clears-ind-for-biolojic-s-bd200-the-first-ai-designed-multibody-adc-to-enter-clinical-trials",
+        "nearest": "https://radiologybusiness.com/topics/artificial-intelligence/large-language-models-show-potential-mri-protocoling",
         "new_action": ""
       },
-      "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/": {
+      "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/": {
         "verdict": "new",
-        "nearest": "https://www.statnews.com/2026/11/12/new-documents-raise-more-questions-about-medicares-ai-prior-authorization-experiment/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41598-026-80800-x": {
+      "https://newsnetwork.mayoclinic.org/discussion/new-machine-learning-method-could-make-cholangiocarcinoma-molecular-subtyping-faster-more-accessible/": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s41440-026-02876-2",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "The pool had 18 items, and story_dedup dropped nothing. Cluster c0 (#1 BBC, #2 Nature paper) is one kidney-cancer screening story, so I kept only BBC #1. Picking it over the primary paper gives more outlet spread (Nature is already used for AVA), and BBC has a real photo og_image. The rationale cites the paper. Its 'related' tag points to the 12-02 lung-cancer PR, which is a different cancer and a different tool, so it counts as new. ECRI's 'related' tag points to the EU MDR reform (11-20). The closest published story is the NHS £200k AI monitoring project (11-15), but that one is UK. This is a new FDA contract award. Humana/Ochsner's tag points to the Medicare WISeR documents story (11-13), which is a different program and different parties. AVA's tag points to the 11-29 hypertension RCT, which is a different intervention. Insilico ISM9528 first-in-human dosing has no card in the 30-day digest. The ISM9528 nomination about four months ago, if it was carded, is a separate earlier event, and the dosing is a new clinical milestone. Passed over: #13 STAT 'Hospital use of generative AI explodes' (newsletter roundup, repeats the 12-02 STAT FDA-radiology card). #15 MedTech Dive FDA robotics workshop (same running story as the 11-11 telesurgery card; director remarks, no new decision). #14 STAT codemaxxing and #17 Ambience CEO interview (commentary, passed over on earlier days too). #18 Endpoints roundup (a recap; Doctronic and ElevenLabs items are secondhand). #7 MIT TR Pfizer feature (analysis). #8 MIT pregnancy prediction (the closest backfill; left out because it overlaps the 12-03 Carrot pregnancy card and the 11-18 preeclampsia card). #10 Tampa General/K Health (backfill; launch is in 2027). #11 Leica/Ibex (distribution deal). #12 MedCity radiologist study (no og_image, thin source detail). #5 Photocure SUO abstract (no og_image). #9 antidepressant sleep biomarker (backfill). Outlets: BBC, PR Newswire, Manila Times (PR Newswire syndication), Healthcare Dive, Nature/Sci Reports. That is 4 or more distinct outlets, with at most 2 per wire. I have no grep tool. Before roll, the orchestrator should exact-grep these 5 URLs plus 'ECRI', 'ISM9528'/'Insilico', 'Ochsner', 'AVA vaccination' and 'kidney cancer' across all sections in published_urls.json. Science may have carded Insilico."
+    "note": "Pool of 11; no likely-repeat bands. Dropped as duplicate: MedTech Dive 'FDA must keep pace with robotic tech, CDRH director says' — remarks at the FDA telesurgery/autonomous-robotics workshop already carded 11-11 (medtechdive 'FDA seeks input on telesurgery, autonomous robotics'); director's speech is commentary, no new decision. Not picked (scored lower, not dups): Nature Comms BCaCAD breast pathology (second pathology card next to OncLive), npj Digital Surgery in-theatre CV pilot (close to 11-27 JAMA Surgery OR computer vision and 12-04 ORacle; technical feasibility only), AuntMinnie RSNA PSC CT (no og_image, overlaps Mayo bile-duct topic), MIT TR drug-industry feature (analysis piece), STAT hospital gen-AI newsletter (roundup also re-covering the 12-02 FDA radiology story). Cross-section: brief lists no medicine conflicts; all five URLs absent from published_urls.json spot checks. 5 distinct outlets, max 1 per outlet."
   }
 }

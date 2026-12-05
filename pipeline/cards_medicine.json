@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "medicine",
   "cards": [
     {
-      "id": "cambridge-kidney-ct-ai",
+      "id": "swog-ai-bladder-recurrence",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Cambridge AI\nCT로 신장암 모두 찾아",
-      "body": "Cambridge AI가 3,999명의 CT에서 신장암 13건을 빠짐없이 찾았다.",
-      "mini_headline": "Cambridge AI, CT로 신장암 포착",
+      "headline": "AI 병리 점수가\n방광암 재발 짚는다",
+      "body": "SWOG S1602에서 병리 AI 점수가 BCG 후 고등급 재발 위험을 가려냈다.",
+      "mini_headline": "AI, 방광암 재발 짚다",
       "tool": "Medicine",
-      "source": "BBC",
-      "url": "https://www.bbc.com/news/articles/c6z0kp2k2nmro",
+      "source": "OncLive",
+      "url": "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,233 +19,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-            "cap": "연구진은 이 AI 도구가 “사람들이 이미 다른 이유로 스캔을 받을 때 신장암을 기회 검진 방식으로 찾는 일을 가능하게 할 수 있다”고 말했다."
+            "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+            "cap": "Credit: Suriyo - stock.adobe.com"
           },
           {
             "t": "p",
-            "x": "새 인공지능(AI) 도구가 증상이 나타나기 전에 신장암을 찾아낼 수 있다고 연구진은 밝혔다. UK에서 해마다 약 14,500명이 이 병을 진단받지만 아직 검진 도구가 없고, 환자의 87%는 증상이 없다."
+            "x": "제27회 비뇨기종양학회(Society of Urologic Oncology, SUO) 연례회의에서 3상 SWOG S1602 시험의 바이오마커 분석 결과가 나왔다. 치료 전 H&E 염색 슬라이드에서 뽑아낸 고정형 전산 조직학 인공지능(CHAI) 바이오마커는 BCG 치료를 받은 BCG-naive(BCG 치료 경험 없음) 고등급 비근침윤성 방광암 환자의 고등급 재발까지 걸린 시간과 독립적으로 연관됐다."
           },
           {
             "t": "p",
-            "x": "University of Cambridge 연구진이 개발한 AI 도구는 시험 CT 스캔에서 신장암 사례를 하나도 놓치지 않았다. 의사들은 보통 조영제를 주사한 조영증강 CT를 쓰지만, 새 도구는 일반 CT 스캔으로도 신장암을 정확히 짚어 내 검사가 더 빠르고 싸진다."
+            "x": "바이오마커 코호트(n = 676)에서 CHAI 상태가 상승한 환자(n = 122)는 고등급 재발까지 걸린 시간이 더 짧았다(HR, 1.60; P = .01). 3년 고등급 무재발 생존율은 CHAI 상승군 68%, 비상승군 77%였다. 연속형 점수가 0.1점 오를 때마다 HR은 1.10이었다."
           },
           {
             "t": "p",
-            "x": "Nature Health에 실린 연구를 보면, 연구진은 CT 스캔 1,300건으로 도구를 학습시킨 뒤 증상 없는 3,999명의 스캔에 적용했다. 이 중 열세 명이 신장암으로 확인됐는데, AI는 13건을 모두 맞혔다."
+            "x": "CHAI 플랫폼은 범암종 파운데이션 모델로, 일상 진료에서 만드는 H&E 슬라이드에서 측정값을 뽑아낸다. 슬라이드 채점은 Valar Labs가 결과를 모르는 상태로 맡았다. 이미지만 쓴 버전도 점수 성능이 비슷했고, 병리 판정이 일치한 환자(n = 575)에서는 3년 생존율이 66% 대 80%로 갈렸다(HR, 1.89)."
           },
           {
             "t": "p",
-            "x": "Early Cancer Institute의 Dr Zeyu Gao는 “초기 신장암은 대부분 증상이 없어 일찍 발견하기 어렵지만, 우리 접근법은 AI가 너무 늦기 전에 이를 찾는 데 도움이 될 수 있음을 보여 준다”고 말했다."
-          },
-          {
-            "t": "img",
-            "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-            "cap": "Dr Mireia Crispin-Ortuzar는 다른 건강 문제로 찍은 스캔이 앞으로 신장 스캔 구실까지 할 수 있다고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "Prof Grant Stewart는 AI를 분류(트리아지) 도구로 쓰면 “의사가 암이 의심되는 스캔에 집중할 수 있다”고 말했다. Kidney Cancer UK는 널리 도입하기 전에 검증이 더 필요하다는 입장이다."
+            "x": "발표자 Mary Elizabeth Westerman, MD는 BCG 치료 후에도 환자의 35%에서 40%가 재발하는데 현재 가이드라인이 권하는 바이오마커는 없다고 지적했다. 연구진은 바이오마커에 따라 치료를 정하는 전략을 전향적 시험에서 평가할 근거가 이번 결과로 마련됐다고 밝혔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Cambridge AI finds every kidney\ncancer in CT screening trial",
-          "body": "In a screening trial, the Cambridge AI tool flagged all 13 kidney cancers on non-contrast CT scans of 3,999 people.",
-          "mini_headline": "Cambridge AI spots kidney cancer on CT",
+          "headline": "AI pathology score flags\nbladder cancer recurrence",
+          "body": "A locked AI score from routine pathology slides flagged higher high-grade recurrence risk after BCG in SWOG S1602.",
+          "mini_headline": "AI flags bladder\ncancer recurrence",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-                "cap": "Researchers said the AI tool \"could make it feasible to look for kidney cancers opportunistically when people are already having scans for other reasons\""
+                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+                "cap": "Credit: Suriyo - stock.adobe.com"
               },
               {
                 "t": "p",
-                "x": "A new artificial intelligence (AI) tool can detect kidney cancer before symptoms appear, researchers have said. About 14,500 people are diagnosed with the disease every year in the UK but there is currently no screening tool to identify it; 87% of people show no symptoms."
+                "x": "A locked computational histology artificial intelligence (CHAI) biomarker derived from pretreatment H&E–stained slides was independently associated with time to high-grade recurrence in patients with BCG-naive, high-grade non–muscle-invasive bladder cancer treated with BCG, according to a biomarker analysis of the phase 3 SWOG S1602 trial presented at the 27th Annual Meeting of the Society of Urologic Oncology (SUO)."
               },
               {
                 "t": "p",
-                "x": "Scientists at the University of Cambridge said they had developed an AI tool that identified every case of kidney cancer from CT scans taken during a trial. Doctors usually use contrast-enhanced CT, which involves injecting a dye, but the new tool could correctly identify kidney cancers from normal CT scans, making the process quicker and cheaper."
+                "x": "In the biomarker cohort (n = 676), patients with elevated CHAI status (n = 122) had a shorter time to high-grade recurrence (HR, 1.60; P = .01). The 3-year high-grade recurrence-free survival rate was 68% with elevated CHAI status versus 77% without. Each 0.1-point increase in the continuous score corresponded to an HR of 1.10."
               },
               {
                 "t": "p",
-                "x": "As set out in the research published on Nature Health, the tool was trained using 1,300 CT scans, then tested on the scans of 3,999 people who did not have symptoms. Thirteen were found to have kidney cancer, with the AI correctly identifying all 13 cases."
+                "x": "The CHAI platform uses a pan-cancer foundation model to extract measurements from routine H&E slides. Slides were scored by Valar Labs, blinded to outcomes. An image-only version of the score performed similarly, and in patients with concordant pathology (n = 575) the 3-year rate was 66% versus 80% (HR, 1.89)."
               },
               {
                 "t": "p",
-                "x": "Dr Zeyu Gao, from the Early Cancer Institute, said: \"Most early kidney cancers are silent, which makes them hard to catch at an early stage, but our approach shows that AI may help find them before it's too late.\""
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-                "cap": "Dr Mireia Crispin-Ortuzar said scans for other health issues could double up as kidney scans in the future"
-              },
-              {
-                "t": "p",
-                "x": "Prof Grant Stewart said using the AI as a triage tool \"allows doctors to focus on those scans where there's a suspected cancer\", while Kidney Cancer UK said further validation is needed before wider adoption."
+                "x": "Presenter Mary Elizabeth Westerman, MD, noted that 35% to 40% of patients recur after BCG and no biomarkers are currently guideline recommended. The investigators said the findings support evaluating biomarker-driven treatment strategies in prospective trials."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Cambridge AI\nCT로 신장암 모두 찾아",
-          "body": "Cambridge AI가 3,999명의 CT에서 신장암 13건을 빠짐없이 찾았다.",
-          "mini_headline": "Cambridge AI, CT로 신장암 포착",
+          "headline": "AI 병리 점수가\n방광암 재발 짚는다",
+          "body": "SWOG S1602에서 병리 AI 점수가 BCG 후 고등급 재발 위험을 가려냈다.",
+          "mini_headline": "AI, 방광암 재발 짚다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-                "cap": "연구진은 이 AI 도구가 “사람들이 이미 다른 이유로 스캔을 받을 때 신장암을 기회 검진 방식으로 찾는 일을 가능하게 할 수 있다”고 말했다."
+                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+                "cap": "Credit: Suriyo - stock.adobe.com"
               },
               {
                 "t": "p",
-                "x": "새 인공지능(AI) 도구가 증상이 나타나기 전에 신장암을 찾아낼 수 있다고 연구진은 밝혔다. UK에서 해마다 약 14,500명이 이 병을 진단받지만 아직 검진 도구가 없고, 환자의 87%는 증상이 없다."
+                "x": "제27회 비뇨기종양학회(Society of Urologic Oncology, SUO) 연례회의에서 3상 SWOG S1602 시험의 바이오마커 분석 결과가 나왔다. 치료 전 H&E 염색 슬라이드에서 뽑아낸 고정형 전산 조직학 인공지능(CHAI) 바이오마커는 BCG 치료를 받은 BCG-naive(BCG 치료 경험 없음) 고등급 비근침윤성 방광암 환자의 고등급 재발까지 걸린 시간과 독립적으로 연관됐다."
               },
               {
                 "t": "p",
-                "x": "University of Cambridge 연구진이 개발한 AI 도구는 시험 CT 스캔에서 신장암 사례를 하나도 놓치지 않았다. 의사들은 보통 조영제를 주사한 조영증강 CT를 쓰지만, 새 도구는 일반 CT 스캔으로도 신장암을 정확히 짚어 내 검사가 더 빠르고 싸진다."
+                "x": "바이오마커 코호트(n = 676)에서 CHAI 상태가 상승한 환자(n = 122)는 고등급 재발까지 걸린 시간이 더 짧았다(HR, 1.60; P = .01). 3년 고등급 무재발 생존율은 CHAI 상승군 68%, 비상승군 77%였다. 연속형 점수가 0.1점 오를 때마다 HR은 1.10이었다."
               },
               {
                 "t": "p",
-                "x": "Nature Health에 실린 연구를 보면, 연구진은 CT 스캔 1,300건으로 도구를 학습시킨 뒤 증상 없는 3,999명의 스캔에 적용했다. 이 중 열세 명이 신장암으로 확인됐는데, AI는 13건을 모두 맞혔다."
+                "x": "CHAI 플랫폼은 범암종 파운데이션 모델로, 일상 진료에서 만드는 H&E 슬라이드에서 측정값을 뽑아낸다. 슬라이드 채점은 Valar Labs가 결과를 모르는 상태로 맡았다. 이미지만 쓴 버전도 점수 성능이 비슷했고, 병리 판정이 일치한 환자(n = 575)에서는 3년 생존율이 66% 대 80%로 갈렸다(HR, 1.89)."
               },
               {
                 "t": "p",
-                "x": "Early Cancer Institute의 Dr Zeyu Gao는 “초기 신장암은 대부분 증상이 없어 일찍 발견하기 어렵지만, 우리 접근법은 AI가 너무 늦기 전에 이를 찾는 데 도움이 될 수 있음을 보여 준다”고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-                "cap": "Dr Mireia Crispin-Ortuzar는 다른 건강 문제로 찍은 스캔이 앞으로 신장 스캔 구실까지 할 수 있다고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Prof Grant Stewart는 AI를 분류(트리아지) 도구로 쓰면 “의사가 암이 의심되는 스캔에 집중할 수 있다”고 말했다. Kidney Cancer UK는 널리 도입하기 전에 검증이 더 필요하다는 입장이다."
+                "x": "발표자 Mary Elizabeth Westerman, MD는 BCG 치료 후에도 환자의 35%에서 40%가 재발하는데 현재 가이드라인이 권하는 바이오마커는 없다고 지적했다. 연구진은 바이오마커에 따라 치료를 정하는 전략을 전향적 시험에서 평가할 근거가 이번 결과로 마련됐다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cambridge AI\nCTで腎臓がんを全て検出",
-          "body": "Cambridge AIが検診試験で3,999人のCTから腎臓がん13件を全て検出した。",
-          "mini_headline": "Cambridge AI、CTで腎臓がんを検出",
+          "headline": "AI病理スコアが\n膀胱がん再発を察知",
+          "body": "SWOG S1602で病理スライドのAIスコアがBCG後の高悪性度再発リスク上昇を示した。",
+          "mini_headline": "AIが膀胱がん再発を察知",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-                "cap": "研究チームは、このAIツールによって「人々が別の理由ですでにスキャンを受けている機会に、腎臓がんを探すことが可能になり得る」と述べた。"
+                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+                "cap": "Credit: Suriyo - stock.adobe.com"
               },
               {
                 "t": "p",
-                "x": "新しい人工知能（AI）ツールが、症状の出る前に腎臓がんを検出できると研究者らが明らかにした。UKでは毎年約14,500人がこの病気と診断されるが、現在それを見つけるスクリーニング手段はなく、87%の人には症状がない。"
+                "x": "第27回泌尿器腫瘍学会(Society of Urologic Oncology、SUO)年次総会で発表された第3相SWOG S1602試験のバイオマーカー解析によると、治療前のH&E染色スライドから導いた固定版の計算組織学人工知能(CHAI)バイオマーカーは、BCG治療を受けたBCG-naive(BCG未治療)の高悪性度筋層非浸潤性膀胱がん患者において、高悪性度再発までの期間と独立して関連していた。"
               },
               {
                 "t": "p",
-                "x": "University of Cambridgeの科学者らは、試験で撮影したCTスキャンから腎臓がんを全例特定したAIツールを開発したと述べた。医師は通常、造影剤を注射する造影CTを用いるが、新ツールは通常のCTスキャンから腎臓がんを正しく特定でき、検査をより速く安価にする。"
+                "x": "バイオマーカーコホート(n = 676)では、CHAI状態が上昇した患者(n = 122)で高悪性度再発までの期間が短かった(HR, 1.60; P = .01)。3年高悪性度無再発生存率はCHAI上昇群で68%、非上昇群で77%だった。連続スコアが0.1ポイント上がるごとのHRは1.10だった。"
               },
               {
                 "t": "p",
-                "x": "Nature Healthに掲載された研究によると、このツールは1,300件のCTスキャンで学習し、その後、症状のない3,999人のスキャンで検証された。十三人に腎臓がんが見つかり、AIは13例すべてを正しく特定した。"
+                "x": "CHAIプラットフォームは汎がん基盤モデルを用い、通常のH&Eスライドから計測値を抽出する。スライドのスコアリングは、転帰を伏せた状態でValar Labsが行った。画像のみのスコアも同様の性能を示し、病理所見が一致した患者(n = 575)では3年率が66%対80%だった(HR, 1.89)。"
               },
               {
                 "t": "p",
-                "x": "Early Cancer InstituteのDr Zeyu Gaoは「早期の腎臓がんの多くは無症状で、早い段階で見つけにくいが、私たちの手法は手遅れになる前にAIがそれを見つける助けになり得ることを示している」と述べた。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-                "cap": "Dr Mireia Crispin-Ortuzarは、将来は他の健康問題のためのスキャンが腎臓スキャンを兼ねる可能性があると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "Prof Grant Stewartは、AIをトリアージに使えば「がんが疑われるスキャンに医師が集中できる」と述べた。一方、Kidney Cancer UKは、より広く導入する前にさらなる検証が必要だとした。"
+                "x": "発表者のMary Elizabeth Westerman, MDは、BCG後に患者の35%から40%が再発する一方、現在ガイドラインで推奨されるバイオマーカーはないと指摘した。研究者らは、今回の結果がバイオマーカーに基づく治療戦略を前向き試験で評価することを支持するとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cambridge AI\n在CT筛查中检出全部肾癌",
-          "body": "Cambridge AI在筛查试验中从3,999人的平扫CT中检出全部13例肾癌。",
-          "mini_headline": "Cambridge AI借CT发现肾癌",
+          "headline": "AI病理评分\n提示膀胱癌复发",
+          "body": "在SWOG S1602中，常规病理切片AI评分提示BCG后高级别复发风险更高。",
+          "mini_headline": "AI提示膀胱癌复发",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-                "cap": "研究人员表示，这款AI工具“可能让人们在因其他原因接受扫描时顺带筛查肾癌成为可行”。"
+                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+                "cap": "Credit: Suriyo - stock.adobe.com"
               },
               {
                 "t": "p",
-                "x": "研究人员称，一款新的人工智能（AI）工具可在症状出现前检测出肾癌。UK每年约有14,500人被确诊该病，但目前尚无可识别它的筛查工具，且87%的患者没有症状。"
+                "x": "根据在第27届泌尿肿瘤学会(Society of Urologic Oncology，SUO)年会上公布的3期SWOG S1602试验生物标志物分析，一种基于治疗前H&E染色切片、已锁定的计算组织学人工智能(CHAI)生物标志物，与接受BCG治疗的BCG-naive(未经BCG治疗)高级别非肌层浸润性膀胱癌患者的高级别复发时间独立相关。"
               },
               {
                 "t": "p",
-                "x": "University of Cambridge的科学家表示，他们开发的AI工具从一项试验拍摄的CT扫描中识别出了全部肾癌病例。医生通常使用需注射造影剂的增强CT，而新工具能从普通CT扫描中准确识别肾癌，让流程更快、更便宜。"
+                "x": "在生物标志物队列(n = 676)中，CHAI状态升高的患者(n = 122)高级别复发时间更短(HR, 1.60; P = .01)。CHAI状态升高者的3年高级别无复发生存率为68%，未升高者为77%。连续评分每增加0.1分，对应的HR为1.10。"
               },
               {
                 "t": "p",
-                "x": "据发表于Nature Health的研究，该工具先用1,300份CT扫描训练，再用3,999名无症状者的扫描进行测试。其中十三人被发现患有肾癌，AI准确识别出全部13例。"
+                "x": "CHAI平台使用泛癌基础模型，从常规H&E切片中提取测量值。切片由Valar Labs在不知晓结局的情况下评分。仅基于图像的评分版本表现相近；在病理结果一致的患者(n = 575)中，3年率为66%对80%(HR, 1.89)。"
               },
               {
                 "t": "p",
-                "x": "Early Cancer Institute的Dr Zeyu Gao说：“多数早期肾癌没有症状，很难在早期发现，但我们的方法表明，AI或许能在为时已晚之前找到它们。”"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-                "cap": "Dr Mireia Crispin-Ortuzar表示，未来针对其他健康问题的扫描可兼作肾脏扫描。"
-              },
-              {
-                "t": "p",
-                "x": "Prof Grant Stewart表示，把AI用作分诊工具“能让医生专注于疑似癌症的扫描”；Kidney Cancer UK则称，在更广泛采用前还需进一步验证。"
+                "x": "报告人Mary Elizabeth Westerman, MD指出，35%至40%的患者在BCG治疗后复发，而目前尚无指南推荐的生物标志物。研究者表示，这些结果支持在前瞻性试验中评估以生物标志物为导向的治疗策略。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI de Cambridge halla todos\nlos cánceres renales en CT",
-          "body": "En un cribado, la herramienta Cambridge AI detectó los 13 cánceres renales en CT sin contraste de 3,999 personas.",
-          "mini_headline": "Cambridge AI detecta cáncer renal en CT",
+          "headline": "Una puntuación de AI anticipa\nrecaídas del cáncer de vejiga",
+          "body": "En SWOG S1602, una puntuación de AI sobre láminas de patología señaló más riesgo de recaída de alto grado tras BCG.",
+          "mini_headline": "La AI señala recaídas de cáncer de vejiga",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-                "cap": "Los investigadores afirmaron que la herramienta de AI “podría hacer viable buscar cánceres de riñón de forma oportunista cuando las personas ya se hacen escáneres por otros motivos”."
+                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+                "cap": "Credit: Suriyo - stock.adobe.com"
               },
               {
                 "t": "p",
-                "x": "Una nueva herramienta de inteligencia artificial (AI) puede detectar el cáncer de riñón antes de que aparezcan síntomas, según los investigadores. Unas 14,500 personas reciben este diagnóstico cada año en el UK, pero hoy no existe una herramienta de cribado para identificarlo; el 87% de las personas no presenta síntomas."
+                "x": "Un biomarcador bloqueado de inteligencia artificial de histología computacional (CHAI), derivado de láminas teñidas con H&E antes del tratamiento, se asoció de forma independiente con el tiempo hasta la recurrencia de alto grado en pacientes BCG-naive con cáncer de vejiga no músculo-invasivo de alto grado tratados con BCG, según un análisis de biomarcadores del ensayo de fase 3 SWOG S1602 presentado en la 27.ª Reunión Anual de la Society of Urologic Oncology (SUO)."
               },
               {
                 "t": "p",
-                "x": "Científicos de la University of Cambridge dijeron haber desarrollado una herramienta de AI que identificó todos los casos de cáncer de riñón en los CT realizados durante un ensayo. Los médicos suelen usar CT con contraste, que requiere inyectar un tinte, pero la nueva herramienta identificó correctamente los cánceres renales en CT normales, lo que hace el proceso más rápido y barato."
+                "x": "En la cohorte de biomarcadores (n = 676), los pacientes con estado CHAI elevado (n = 122) tuvieron un tiempo más corto hasta la recurrencia de alto grado (HR, 1.60; P = .01). La tasa de supervivencia libre de recurrencia de alto grado a 3 años fue del 68% con estado CHAI elevado frente al 77% sin él. Cada aumento de 0.1 puntos en la puntuación continua correspondió a un HR de 1.10."
               },
               {
                 "t": "p",
-                "x": "Según la investigación publicada en Nature Health, la herramienta se entrenó con 1,300 CT y luego se probó con los escáneres de 3,999 personas sin síntomas. Trece tenían cáncer de riñón, y la AI identificó correctamente los 13 casos."
+                "x": "La plataforma CHAI usa un modelo fundacional pancáncer para extraer mediciones de láminas rutinarias de H&E. Valar Labs puntuó las láminas sin conocer los desenlaces. Una versión de la puntuación basada solo en imágenes tuvo un rendimiento similar, y en pacientes con patología concordante (n = 575) la tasa a 3 años fue del 66% frente al 80% (HR, 1.89)."
               },
               {
                 "t": "p",
-                "x": "Dr Zeyu Gao, del Early Cancer Institute, afirmó: “La mayoría de los cánceres de riñón tempranos son silenciosos, lo que los hace difíciles de detectar en una fase inicial, pero nuestro enfoque muestra que la AI puede ayudar a encontrarlos antes de que sea demasiado tarde”."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-                "cap": "Dr Mireia Crispin-Ortuzar señaló que en el futuro los escáneres por otros problemas de salud podrían servir también como escáneres renales."
-              },
-              {
-                "t": "p",
-                "x": "Prof Grant Stewart dijo que usar la AI como herramienta de triaje “permite a los médicos centrarse en los escáneres en los que se sospecha un cáncer”, mientras que Kidney Cancer UK indicó que se necesita más validación antes de una adopción más amplia."
+                "x": "La ponente Mary Elizabeth Westerman, MD, señaló que entre el 35% y el 40% de los pacientes recaen tras BCG y que actualmente ninguna guía recomienda biomarcadores. Los investigadores afirmaron que los hallazgos respaldan evaluar estrategias de tratamiento guiadas por biomarcadores en ensayos prospectivos."
               }
             ]
           }
@@ -253,161 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Cambridge AI\nCT로 신장암 모두 찾아",
-          "body": "Cambridge AI가 3,999명의 CT에서 신장암 13건을 모두 찾았다.",
-          "mini_headline": "Cambridge AI, CT로 신장암 포착",
+          "headline": "AI 병리 점수가\n방광암 재발 짚는다",
+          "body": "SWOG S1602에서 병리 AI 점수가 BCG 후 고등급 재발 위험을 짚었다.",
+          "mini_headline": "AI, 방광암 재발 짚다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-                "cap": "연구진은 이 AI 도구가 “사람들이 이미 다른 이유로 스캔을 받을 때 신장암을 기회 검진 방식으로 찾는 일을 가능하게 할 수 있다”고 말했다."
+                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+                "cap": "Credit: Suriyo - stock.adobe.com"
               },
               {
                 "t": "p",
-                "x": "연구진에 따르면 새로운 인공지능(AI) 도구가 증상이 나타나기 전에 신장암을 찾아낼 수 있다. UK에서는 해마다 약 14,500명이 이 병을 진단받지만 아직 이를 가려낼 검진 도구가 없고, 환자의 87%는 증상이 없다."
+                "x": "제27회 비뇨기종양학회(Society of Urologic Oncology, SUO) 연례회의에서 발표된 3상 SWOG S1602 시험의 바이오마커 분석에 따르면, 치료 전 H&E 염색 슬라이드에서 도출한 고정형 전산 조직학 인공지능(CHAI) 바이오마커는 BCG 치료를 받은 BCG-naive(BCG 치료 경험 없음) 고등급 비근침윤성 방광암 환자에서 고등급 재발까지 걸린 시간과 독립적으로 연관됐다."
               },
               {
                 "t": "p",
-                "x": "University of Cambridge 연구진은 시험에서 촬영한 CT 스캔으로 신장암 사례를 모두 찾아낸 AI 도구를 개발했다고 밝혔다. 의사들은 보통 조영제를 주사하는 조영증강 CT를 쓰지만, 새 도구는 일반 CT 스캔에서도 신장암을 정확히 찾아내 과정을 더 빠르고 저렴하게 만든다."
+                "x": "바이오마커 코호트(n = 676)에서 CHAI 상태가 상승한 환자(n = 122)는 고등급 재발까지 걸린 시간이 더 짧았다(HR, 1.60; P = .01). 3년 고등급 무재발 생존율은 CHAI 상태 상승군이 68%, 비상승군이 77%였다. 연속형 점수가 0.1점 오를 때마다 HR은 1.10이었다."
               },
               {
                 "t": "p",
-                "x": "Nature Health에 실린 연구에 따르면 이 도구는 CT 스캔 1,300건으로 학습한 뒤 증상이 없는 3,999명의 스캔으로 시험했다. 이 가운데 열세 명이 신장암으로 확인됐고, AI는 13건을 모두 정확히 찾아냈다."
+                "x": "CHAI 플랫폼은 범암종 파운데이션 모델로 일상적인 H&E 슬라이드에서 측정값을 추출한다. 슬라이드 채점은 결과를 모르는 상태에서 Valar Labs가 맡았다. 이미지만 쓴 버전의 점수도 비슷한 성능을 보였고, 병리 판정이 일치한 환자(n = 575)에서 3년 생존율은 66% 대 80%였다(HR, 1.89)."
               },
               {
                 "t": "p",
-                "x": "Early Cancer Institute의 Dr Zeyu Gao는 “초기 신장암은 대부분 증상이 없어 일찍 발견하기 어렵지만, 우리 접근법은 AI가 너무 늦기 전에 이를 찾는 데 도움이 될 수 있음을 보여 준다”고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-                "cap": "Dr Mireia Crispin-Ortuzar는 앞으로 다른 건강 문제로 받는 스캔이 신장 스캔 역할까지 겸할 수 있다고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Prof Grant Stewart는 AI를 분류(트리아지) 도구로 쓰면 “의사가 암이 의심되는 스캔에 집중할 수 있다”고 말했고, Kidney Cancer UK는 더 넓게 도입하려면 추가 검증이 필요하다고 밝혔다."
+                "x": "발표자 Mary Elizabeth Westerman, MD는 BCG 치료 후 환자의 35%에서 40%가 재발하지만 현재 가이드라인이 권고하는 바이오마커는 없다고 짚었다. 연구진은 이번 결과가 바이오마커 기반 치료 전략을 전향적 시험에서 평가할 근거가 된다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cambridge AI\nCTで腎臓がんを全て検出",
-          "body": "Cambridge AIが検診試験で3,999人のCTから腎臓がん13件を全て検出した。",
-          "mini_headline": "Cambridge AI、CTで腎臓がんを検出",
+          "headline": "AI病理スコアが\n膀胱がん再発を察知",
+          "body": "SWOG S1602で病理スライドのAIスコアがBCG後の高悪性度再発リスク上昇を示した。",
+          "mini_headline": "AIが膀胱がん再発を察知",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-                "cap": "研究チームは、このAIツールによって「人々が別の理由ですでにスキャンを受けている機会に、腎臓がんを探すことが可能になり得る」と述べた。"
+                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+                "cap": "Credit: Suriyo - stock.adobe.com"
               },
               {
                 "t": "p",
-                "x": "新しい人工知能（AI）ツールが、症状の出る前に腎臓がんを検出できると研究者らが明らかにした。UKでは毎年約14,500人がこの病気と診断されるが、現在それを見つけるスクリーニング手段はなく、87%の人には症状がない。"
+                "x": "第27回泌尿器腫瘍学会(Society of Urologic Oncology、SUO)年次総会で発表された第3相SWOG S1602試験のバイオマーカー解析によると、治療前のH&E染色スライドから導いた固定版の計算組織学人工知能(CHAI)バイオマーカーは、BCG治療を受けたBCG-naive(BCG未治療)の高悪性度筋層非浸潤性膀胱がん患者において、高悪性度再発までの期間と独立して関連していた。"
               },
               {
                 "t": "p",
-                "x": "University of Cambridgeの科学者らは、試験で撮影したCTスキャンから腎臓がんを全例特定したAIツールを開発したと述べた。医師は通常、造影剤を注射する造影CTを用いるが、新ツールは通常のCTスキャンから腎臓がんを正しく特定でき、検査をより速く安価にする。"
+                "x": "バイオマーカーコホート(n = 676)では、CHAI状態が上昇した患者(n = 122)で高悪性度再発までの期間が短かった(HR, 1.60; P = .01)。3年高悪性度無再発生存率はCHAI上昇群で68%、非上昇群で77%だった。連続スコアが0.1ポイント上がるごとのHRは1.10だった。"
               },
               {
                 "t": "p",
-                "x": "Nature Healthに掲載された研究によると、このツールは1,300件のCTスキャンで学習し、その後、症状のない3,999人のスキャンで検証された。十三人に腎臓がんが見つかり、AIは13例すべてを正しく特定した。"
+                "x": "CHAIプラットフォームは汎がん基盤モデルを用い、通常のH&Eスライドから計測値を抽出する。スライドのスコアリングは、転帰を伏せた状態でValar Labsが行った。画像のみのスコアも同様の性能を示し、病理所見が一致した患者(n = 575)では3年率が66%対80%だった(HR, 1.89)。"
               },
               {
                 "t": "p",
-                "x": "Early Cancer InstituteのDr Zeyu Gaoは「早期の腎臓がんの多くは無症状で、早い段階で見つけにくいが、私たちの手法は手遅れになる前にAIがそれを見つける助けになり得ることを示している」と述べた。"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-                "cap": "Dr Mireia Crispin-Ortuzarは、将来は他の健康問題のためのスキャンが腎臓スキャンを兼ねる可能性があると述べた。"
-              },
-              {
-                "t": "p",
-                "x": "Prof Grant Stewartは、AIをトリアージに使えば「がんが疑われるスキャンに医師が集中できる」と述べた。一方、Kidney Cancer UKは、より広く導入する前にさらなる検証が必要だとした。"
+                "x": "発表者のMary Elizabeth Westerman, MDは、BCG後に患者の35%から40%が再発する一方、現在ガイドラインで推奨されるバイオマーカーはないと指摘した。研究者らは、今回の結果がバイオマーカーに基づく治療戦略を前向き試験で評価することを支持するとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cambridge AI\n在CT筛查中检出全部肾癌",
-          "body": "Cambridge AI在筛查试验中从3,999人的平扫CT中检出全部13例肾癌。",
-          "mini_headline": "Cambridge AI借CT发现肾癌",
+          "headline": "AI病理评分\n提示膀胱癌复发",
+          "body": "在SWOG S1602中，常规病理切片AI评分提示BCG后高级别复发风险更高。",
+          "mini_headline": "AI提示膀胱癌复发",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-                "cap": "研究人员表示，这款AI工具“可能让人们在因其他原因接受扫描时顺带筛查肾癌成为可行”。"
+                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+                "cap": "Credit: Suriyo - stock.adobe.com"
               },
               {
                 "t": "p",
-                "x": "研究人员称，一款新的人工智能（AI）工具可在症状出现前检测出肾癌。UK每年约有14,500人被确诊该病，但目前尚无可识别它的筛查工具，且87%的患者没有症状。"
+                "x": "根据在第27届泌尿肿瘤学会(Society of Urologic Oncology，SUO)年会上公布的3期SWOG S1602试验生物标志物分析，一种基于治疗前H&E染色切片、已锁定的计算组织学人工智能(CHAI)生物标志物，与接受BCG治疗的BCG-naive(未经BCG治疗)高级别非肌层浸润性膀胱癌患者的高级别复发时间独立相关。"
               },
               {
                 "t": "p",
-                "x": "University of Cambridge的科学家表示，他们开发的AI工具从一项试验拍摄的CT扫描中识别出了全部肾癌病例。医生通常使用需注射造影剂的增强CT，而新工具能从普通CT扫描中准确识别肾癌，让流程更快、更便宜。"
+                "x": "在生物标志物队列(n = 676)中，CHAI状态升高的患者(n = 122)高级别复发时间更短(HR, 1.60; P = .01)。CHAI状态升高者的3年高级别无复发生存率为68%，未升高者为77%。连续评分每增加0.1分，对应的HR为1.10。"
               },
               {
                 "t": "p",
-                "x": "据发表于Nature Health的研究，该工具先用1,300份CT扫描训练，再用3,999名无症状者的扫描进行测试。其中十三人被发现患有肾癌，AI准确识别出全部13例。"
+                "x": "CHAI平台使用泛癌基础模型，从常规H&E切片中提取测量值。切片由Valar Labs在不知晓结局的情况下评分。仅基于图像的评分版本表现相近；在病理结果一致的患者(n = 575)中，3年率为66%对80%(HR, 1.89)。"
               },
               {
                 "t": "p",
-                "x": "Early Cancer Institute的Dr Zeyu Gao说：“多数早期肾癌没有症状，很难在早期发现，但我们的方法表明，AI或许能在为时已晚之前找到它们。”"
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-                "cap": "Dr Mireia Crispin-Ortuzar表示，未来针对其他健康问题的扫描可兼作肾脏扫描。"
-              },
-              {
-                "t": "p",
-                "x": "Prof Grant Stewart表示，把AI用作分诊工具“能让医生专注于疑似癌症的扫描”；Kidney Cancer UK则称，在更广泛采用前还需进一步验证。"
+                "x": "报告人Mary Elizabeth Westerman, MD指出，35%至40%的患者在BCG治疗后复发，而目前尚无指南推荐的生物标志物。研究者表示，这些结果支持在前瞻性试验中评估以生物标志物为导向的治疗策略。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI de Cambridge halla todos\nlos cánceres renales en CT",
-          "body": "En un cribado, la herramienta Cambridge AI detectó los 13 cánceres renales en CT sin contraste de 3,999 personas.",
-          "mini_headline": "Cambridge AI detecta cáncer renal en CT",
+          "headline": "Una puntuación de AI anticipa\nrecaídas del cáncer de vejiga",
+          "body": "En SWOG S1602, una puntuación de AI sobre láminas de patología señaló más riesgo de recaída de alto grado tras BCG.",
+          "mini_headline": "La AI señala recaídas de cáncer de vejiga",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
-                "cap": "Los investigadores afirmaron que la herramienta de AI “podría hacer viable buscar cánceres de riñón de forma oportunista cuando las personas ya se hacen escáneres por otros motivos”."
+                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+                "cap": "Credit: Suriyo - stock.adobe.com"
               },
               {
                 "t": "p",
-                "x": "Una nueva herramienta de inteligencia artificial (AI) puede detectar el cáncer de riñón antes de que aparezcan síntomas, según los investigadores. Unas 14,500 personas reciben este diagnóstico cada año en el UK, pero hoy no existe una herramienta de cribado para identificarlo; el 87% de las personas no presenta síntomas."
+                "x": "Un biomarcador bloqueado de inteligencia artificial de histología computacional (CHAI), derivado de láminas teñidas con H&E antes del tratamiento, se asoció de forma independiente con el tiempo hasta la recurrencia de alto grado en pacientes BCG-naive con cáncer de vejiga no músculo-invasivo de alto grado tratados con BCG, según un análisis de biomarcadores del ensayo de fase 3 SWOG S1602 presentado en la 27.ª Reunión Anual de la Society of Urologic Oncology (SUO)."
               },
               {
                 "t": "p",
-                "x": "Científicos de la University of Cambridge dijeron haber desarrollado una herramienta de AI que identificó todos los casos de cáncer de riñón en los CT realizados durante un ensayo. Los médicos suelen usar CT con contraste, que requiere inyectar un tinte, pero la nueva herramienta identificó correctamente los cánceres renales en CT normales, lo que hace el proceso más rápido y barato."
+                "x": "En la cohorte de biomarcadores (n = 676), los pacientes con estado CHAI elevado (n = 122) tuvieron un tiempo más corto hasta la recurrencia de alto grado (HR, 1.60; P = .01). La tasa de supervivencia libre de recurrencia de alto grado a 3 años fue del 68% con estado CHAI elevado frente al 77% sin él. Cada aumento de 0.1 puntos en la puntuación continua correspondió a un HR de 1.10."
               },
               {
                 "t": "p",
-                "x": "Según la investigación publicada en Nature Health, la herramienta se entrenó con 1,300 CT y luego se probó con los escáneres de 3,999 personas sin síntomas. Trece tenían cáncer de riñón, y la AI identificó correctamente los 13 casos."
+                "x": "La plataforma CHAI usa un modelo fundacional pancáncer para extraer mediciones de láminas rutinarias de H&E. Valar Labs puntuó las láminas sin conocer los desenlaces. Una versión de la puntuación basada solo en imágenes tuvo un rendimiento similar, y en pacientes con patología concordante (n = 575) la tasa a 3 años fue del 66% frente al 80% (HR, 1.89)."
               },
               {
                 "t": "p",
-                "x": "Dr Zeyu Gao, del Early Cancer Institute, afirmó: “La mayoría de los cánceres de riñón tempranos son silenciosos, lo que los hace difíciles de detectar en una fase inicial, pero nuestro enfoque muestra que la AI puede ayudar a encontrarlos antes de que sea demasiado tarde”."
-              },
-              {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
-                "cap": "Dr Mireia Crispin-Ortuzar señaló que en el futuro los escáneres por otros problemas de salud podrían servir también como escáneres renales."
-              },
-              {
-                "t": "p",
-                "x": "Prof Grant Stewart dijo que usar la AI como herramienta de triaje “permite a los médicos centrarse en los escáneres en los que se sospecha un cáncer”, mientras que Kidney Cancer UK indicó que se necesita más validación antes de una adopción más amplia."
+                "x": "La ponente Mary Elizabeth Westerman, MD, señaló que entre el 35% y el 40% de los pacientes recaen tras BCG y que actualmente ninguna guía recomienda biomarcadores. Los investigadores afirmaron que los hallazgos respaldan evaluar estrategias de tratamiento guiadas por biomarcadores en ensayos prospectivos."
               }
             ]
           }
@@ -415,165 +325,189 @@
       }
     },
     {
-      "id": "fda-ecri-ai-device-monitoring",
+      "id": "mit-kaiser-pregnancy-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "FDA, ECRI에 AI\n기기 실사용 감시 맡겨",
-      "body": "FDA가 1,600여 U.S. AI-enabled 기기 감시를 ECRI에 맡겼다.",
-      "mini_headline": "FDA, ECRI에 AI 기기 감시 맡겨",
+      "headline": "MIT·Kaiser\nAI로 임신 합병증 연구",
+      "body": "MIT와 Kaiser Permanente가 임신 합병증을 AI로 예측해 봤다.",
+      "mini_headline": "AI와 임신 합병증",
       "tool": "Medicine",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "안전하고 근거에 기반한 의료를 내건 비영리 기관 ECRI가 U.S. Food and Drug Administration(FDA) 산하 Center for Devices and Radiological Health(CDRH)와 계약을 맺었다. 인공지능 AI-enabled 의료기기가 실제 현장에서 내는 성능을 감시할 체계를 만들고, 기기를 독립적으로 평가하는 일이다."
+            "t": "img",
+            "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
           },
           {
             "t": "p",
-            "x": "ECRI는 U.S. 병원들과 손잡고 AI-enabled 기기가 임상에 투입된 뒤 어떤 성능을 내는지 추적한다. 의료기관이 성능을 기록할 공개 도구를 내놓고, 일부 기기는 직접 시험한다. FDA가 U.S.에서 승인한 AI-enabled 의료기기는 1,600개를 넘는다."
+            "x": "MIT의 Abdul Latif Jameel Clinic for Machine Learning in Health와 Kaiser Permanente Northern California 연구팀이 AI로 임신 중 산모의 위험을 더 정확하게 감지할 수 있는지 살폈다. 초기 결과는 Nature Communications Health에 실렸다."
           },
           {
             "t": "p",
-            "x": "ECRI는 U.S. 전역 병원으로 Clinical AI Advisory Group을 꾸린다. 12개월치 실사용 성능 데이터를 분석해 성능 대시보드가 달린 웹 기반 모니터링 도구로 공개할 계획이다. 전국 모집은 2027년 삼월까지 이어진다."
+            "x": "모델은 Kaiser Permanente Northern California가 10년간 모은 400,000건 넘는 임신 데이터로 학습했다. 다루는 위험 범주는 전자간증, 임신성 고혈압, 임신성 당뇨, 조산, 사산, 태반 조기 박리, 부당경량아 등 일곱 가지다. 검증에는 NIH ‘All of Us’ 프로젝트의 더 작은 데이터셋을 썼다."
           },
           {
             "t": "p",
-            "x": "ECRI 회장 겸 CEO인 Marcus Schabacker, MD, PhD는 “AI-enabled 기기는 실제 환자에게 얼마나 잘 작동하는지 누구도 측정하기 전에 빠르게 병원에 들어오고 있다”며 “시판 전 연구에서 성능이 좋던 기기도 병원, 환자 집단, 업무 흐름에 따라 다르게 작동할 수 있다”고 말했다."
+            "x": "연구진은 혈압을 꾸준히 재면 예측력이 크게 오를 수 있고, 임신성 당뇨·전자간증·임신성 고혈압 예측은 경제성과 임상 효과를 함께 갖출 수 있다고 봤다. 다만 일부 데이터는 흑인 여성의 임신성 고혈압처럼 특정 인구 집단의 합병증을 과소 예측했다."
+          },
+          {
+            "t": "p",
+            "x": "초기 모델은 아직 진료실에 들일 단계가 아니다. Marzyeh Ghassemi는 다음 단계로 병원 시스템 안에서 임상시험을 진행하길 기대한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "FDA taps ECRI to watch AI\ndevices in real-world use",
-          "body": "The FDA has contracted ECRI to track how AI-enabled devices perform in U.S. hospitals, with over 1,600 now authorized.",
-          "mini_headline": "FDA hires ECRI to monitor AI devices",
+          "headline": "MIT and Kaiser probe AI for\npregnancy complications",
+          "body": "MIT Jameel Clinic and Kaiser Permanente researchers studied how AI models might help predict pregnancy complications.",
+          "mini_headline": "AI and pregnancy\ncomplications",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ECRI, a nonprofit organization advancing safe, evidence-based healthcare, has been awarded a contract from the U.S. Food and Drug Administration (FDA) Center for Devices and Radiological Health (CDRH) to build a real-world performance surveillance system for artificial intelligence (AI)-enabled medical devices and to provide independent device evaluations."
+                "t": "img",
+                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
               },
               {
                 "t": "p",
-                "x": "ECRI will work with U.S. hospitals to track how AI-enabled devices perform once they are in clinical use, give healthcare organizations a public tool to document the performance, and conduct hands-on testing of select devices. FDA has authorized more than 1,600 AI-enabled medical devices in the U.S."
+                "x": "A team from MIT’s Abdul Latif Jameel Clinic for Machine Learning in Health and Kaiser Permanente Northern California explored whether AI could more accurately detect risk to mothers during pregnancy, publishing initial findings in Nature Communications Health."
               },
               {
                 "t": "p",
-                "x": "ECRI will form a Clinical AI Advisory Group of hospitals from across the U.S. and analyze 12 months of real-world performance data, featured in a web-based monitoring tool with performance dashboards. National recruitment extends through March 2027."
+                "x": "The model was trained on Kaiser Permanente Northern California data from more than 400,000 pregnancies over 10 years, covering seven risk categories: preeclampsia, gestational hypertension, gestational diabetes, preterm birth, stillbirth, placental abruption, and small for gestational age. Findings were validated against a smaller dataset from the NIH’s “All of Us” project."
               },
               {
                 "t": "p",
-                "x": "\"AI-enabled devices are entering hospitals faster than anyone can measure how well they work for real patients,\" said Marcus Schabacker, MD, PhD, President and CEO of ECRI. \"A device that performs well in premarket studies can behave differently across hospitals, patient populations, and workflows.\""
+                "x": "The authors found that consistent blood pressure monitoring can significantly increase prediction capacity, and that predicting gestational diabetes, preeclampsia and gestational hypertension could have clinical impact while being economically viable. Some data under-predicted complications for subsets of the population, like gestational hypertension in Black women."
+              },
+              {
+                "t": "p",
+                "x": "The early model isn’t yet ready for doctors’ offices; Marzyeh Ghassemi hopes the next round can include a clinical trial inside a hospital system."
               }
             ]
           }
         },
         "ko": {
-          "headline": "FDA, ECRI에 AI\n기기 실사용 감시 맡겨",
-          "body": "FDA가 1,600여 U.S. AI-enabled 기기 감시를 ECRI에 맡겼다.",
-          "mini_headline": "FDA, ECRI에 AI 기기 감시 맡겨",
+          "headline": "MIT·Kaiser\nAI로 임신 합병증 연구",
+          "body": "MIT와 Kaiser Permanente가 임신 합병증을 AI로 예측해 봤다.",
+          "mini_headline": "AI와 임신 합병증",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "안전하고 근거에 기반한 의료를 내건 비영리 기관 ECRI가 U.S. Food and Drug Administration(FDA) 산하 Center for Devices and Radiological Health(CDRH)와 계약을 맺었다. 인공지능 AI-enabled 의료기기가 실제 현장에서 내는 성능을 감시할 체계를 만들고, 기기를 독립적으로 평가하는 일이다."
+                "t": "img",
+                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
               },
               {
                 "t": "p",
-                "x": "ECRI는 U.S. 병원들과 손잡고 AI-enabled 기기가 임상에 투입된 뒤 어떤 성능을 내는지 추적한다. 의료기관이 성능을 기록할 공개 도구를 내놓고, 일부 기기는 직접 시험한다. FDA가 U.S.에서 승인한 AI-enabled 의료기기는 1,600개를 넘는다."
+                "x": "MIT의 Abdul Latif Jameel Clinic for Machine Learning in Health와 Kaiser Permanente Northern California 연구팀이 AI로 임신 중 산모의 위험을 더 정확하게 감지할 수 있는지 살폈다. 초기 결과는 Nature Communications Health에 실렸다."
               },
               {
                 "t": "p",
-                "x": "ECRI는 U.S. 전역 병원으로 Clinical AI Advisory Group을 꾸린다. 12개월치 실사용 성능 데이터를 분석해 성능 대시보드가 달린 웹 기반 모니터링 도구로 공개할 계획이다. 전국 모집은 2027년 삼월까지 이어진다."
+                "x": "모델은 Kaiser Permanente Northern California가 10년간 모은 400,000건 넘는 임신 데이터로 학습했다. 다루는 위험 범주는 전자간증, 임신성 고혈압, 임신성 당뇨, 조산, 사산, 태반 조기 박리, 부당경량아 등 일곱 가지다. 검증에는 NIH ‘All of Us’ 프로젝트의 더 작은 데이터셋을 썼다."
               },
               {
                 "t": "p",
-                "x": "ECRI 회장 겸 CEO인 Marcus Schabacker, MD, PhD는 “AI-enabled 기기는 실제 환자에게 얼마나 잘 작동하는지 누구도 측정하기 전에 빠르게 병원에 들어오고 있다”며 “시판 전 연구에서 성능이 좋던 기기도 병원, 환자 집단, 업무 흐름에 따라 다르게 작동할 수 있다”고 말했다."
+                "x": "연구진은 혈압을 꾸준히 재면 예측력이 크게 오를 수 있고, 임신성 당뇨·전자간증·임신성 고혈압 예측은 경제성과 임상 효과를 함께 갖출 수 있다고 봤다. 다만 일부 데이터는 흑인 여성의 임신성 고혈압처럼 특정 인구 집단의 합병증을 과소 예측했다."
+              },
+              {
+                "t": "p",
+                "x": "초기 모델은 아직 진료실에 들일 단계가 아니다. Marzyeh Ghassemi는 다음 단계로 병원 시스템 안에서 임상시험을 진행하길 기대한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "FDA、ECRIに委託\nAI機器を実臨床で監視",
-          "body": "FDAはECRIに、承認1,600超のAI-enabled機器のU.S.での監視を委ねた。",
-          "mini_headline": "FDA、AI機器の監視をECRIに委託",
+          "headline": "MITとKaiser\nAIで妊娠合併症を研究",
+          "body": "MITとKaiser Permanenteの研究者がAIによる妊娠合併症予測を検討した。",
+          "mini_headline": "AIと妊娠合併症",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "安全でエビデンスに基づく医療を推進する非営利団体ECRIは、U.S. Food and Drug Administration（FDA）のCenter for Devices and Radiological Health（CDRH）から契約を獲得した。人工知能を用いたAI-enabled医療機器の実臨床での性能監視システムを構築し、独立した機器評価を提供する。"
+                "t": "img",
+                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
               },
               {
                 "t": "p",
-                "x": "ECRIはU.S.の病院と連携し、AI-enabled機器が臨床で使われ始めた後の性能を追跡するほか、医療機関が性能を記録できる公開ツールを提供し、一部の機器を実地で試験する。FDAがU.S.で承認したAI-enabled医療機器は1,600を超える。"
+                "x": "MITのAbdul Latif Jameel Clinic for Machine Learning in HealthとKaiser Permanente Northern Californiaのチームは、AIが妊娠中の母体のリスクをより正確に検出できるかを探り、初期結果をNature Communications Healthに発表した。"
               },
               {
                 "t": "p",
-                "x": "ECRIはU.S.全土の病院でClinical AI Advisory Groupを結成し、12カ月分の実臨床性能データを分析する。データは性能ダッシュボードを備えたウェブ型モニタリングツールで公開される。全国での参加募集は2027年三月まで続く。"
+                "x": "モデルはKaiser Permanente Northern Californiaの10年間・400,000件超の妊娠データで学習し、妊娠高血圧腎症、妊娠高血圧、妊娠糖尿病、早産、死産、常位胎盤早期剥離、在胎不当過小の七つのリスク区分を対象とした。結果はNIHの「All of Us」プロジェクトのより小規模なデータセットで検証された。"
               },
               {
                 "t": "p",
-                "x": "ECRIの社長兼CEOであるMarcus Schabacker, MD, PhDは「AI-enabled機器は、実際の患者にどれほど有効かを誰かが測定できるよりも速く病院に入ってきている」と述べ、「市販前の研究で良好な性能を示した機器でも、病院や患者集団、ワークフローによって挙動が異なり得る」と語った。"
+                "x": "著者らは、継続的な血圧測定によって予測能力が大きく高まり得ること、また妊娠糖尿病、妊娠高血圧腎症、妊娠高血圧の予測は経済的に成り立ちつつ臨床的な効果をもたらし得ることを見いだした。一部のデータは、黒人女性の妊娠高血圧など、集団の一部で合併症を過小に予測していた。"
+              },
+              {
+                "t": "p",
+                "x": "この初期モデルはまだ診療所で使える段階ではない。Marzyeh Ghassemiは、次の段階で病院システム内での臨床試験を実施したいとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "FDA委托ECRI\n监测AI器械真实使用",
-          "body": "FDA委托ECRI追踪AI-enabled器械在U.S.医院的表现，获批已超1,600款。",
-          "mini_headline": "FDA委托ECRI监测AI器械",
+          "headline": "MIT与Kaiser\n用AI研究妊娠并发症",
+          "body": "MIT与Kaiser Permanente研究人员探讨AI如何帮助预测妊娠并发症。",
+          "mini_headline": "AI与妊娠并发症",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "致力于推动安全、循证医疗的非营利组织ECRI获得U.S. Food and Drug Administration（FDA）Center for Devices and Radiological Health（CDRH）的合同，将为人工智能AI-enabled医疗器械建立真实世界性能监测系统，并提供独立的器械评估。"
+                "t": "img",
+                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
               },
               {
                 "t": "p",
-                "x": "ECRI将与U.S.医院合作，追踪AI-enabled器械投入临床使用后的表现，为医疗机构提供记录性能的公开工具，并对部分器械开展实测。FDA已在U.S.批准超过1,600款AI-enabled医疗器械。"
+                "x": "MIT的Abdul Latif Jameel Clinic for Machine Learning in Health与Kaiser Permanente Northern California团队探讨了AI能否更准确地识别孕期母亲面临的风险，并在Nature Communications Health上发表了初步结果。"
               },
               {
                 "t": "p",
-                "x": "ECRI将组建由U.S.各地医院组成的Clinical AI Advisory Group，分析12个月的真实世界性能数据，并通过带性能仪表盘的网页监测工具呈现。全国招募将持续到2027年三月。"
+                "x": "该模型基于Kaiser Permanente Northern California过去10年超过400,000例妊娠的数据训练，涵盖七类风险：子痫前期、妊娠期高血压、妊娠期糖尿病、早产、死产、胎盘早剥和小于胎龄儿。研究结果在NIH“All of Us”项目的一个较小数据集上进行了验证。"
               },
               {
                 "t": "p",
-                "x": "ECRI总裁兼CEO Marcus Schabacker, MD, PhD表示：“AI-enabled器械进入医院的速度，快过任何人衡量其对真实患者效果的速度。”他说：“在上市前研究中表现良好的器械，在不同医院、患者群体和工作流程中可能表现不同。”"
+                "x": "作者发现，持续监测血压可显著提升预测能力；预测妊娠期糖尿病、子痫前期和妊娠期高血压既可能产生临床影响，也具备经济可行性。部分数据对某些人群亚组的并发症预测偏低，例如黑人女性的妊娠期高血压。"
+              },
+              {
+                "t": "p",
+                "x": "这一早期模型尚不能用于诊所；Marzyeh Ghassemi希望下一阶段能在医院体系内开展临床试验。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La FDA encarga a ECRI vigilar\ndispositivos AI en uso real",
-          "body": "La FDA contrató a ECRI para vigilar los dispositivos AI-enabled en hospitales de U.S., con más de 1,600 ya autorizados.",
-          "mini_headline": "La FDA contrata a ECRI para vigilar dispositivos AI",
+          "headline": "MIT y Kaiser exploran la AI\nen complicaciones del embarazo",
+          "body": "Investigadores de MIT Jameel Clinic y Kaiser Permanente estudiaron la AI para predecir complicaciones del embarazo.",
+          "mini_headline": "La AI y las complicaciones del embarazo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ECRI, una organización sin fines de lucro que impulsa una atención sanitaria segura y basada en la evidencia, obtuvo un contrato del Center for Devices and Radiological Health (CDRH) de la U.S. Food and Drug Administration (FDA) para crear un sistema de vigilancia del rendimiento en el mundo real de dispositivos médicos AI-enabled (con inteligencia artificial) y ofrecer evaluaciones independientes de dispositivos."
+                "t": "img",
+                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
               },
               {
                 "t": "p",
-                "x": "ECRI trabajará con hospitales de U.S. para seguir el rendimiento de los dispositivos AI-enabled una vez en uso clínico, ofrecerá a las organizaciones sanitarias una herramienta pública para documentarlo y realizará pruebas prácticas con dispositivos seleccionados. La FDA ha autorizado más de 1,600 dispositivos médicos AI-enabled en U.S."
+                "x": "Un equipo de la Abdul Latif Jameel Clinic for Machine Learning in Health del MIT y de Kaiser Permanente Northern California exploró si la inteligencia artificial (AI) podría detectar con más precisión el riesgo para las madres durante el embarazo, y publicó los primeros hallazgos en Nature Communications Health."
               },
               {
                 "t": "p",
-                "x": "ECRI formará un Clinical AI Advisory Group con hospitales de todo U.S. y analizará 12 meses de datos de rendimiento en el mundo real, que se mostrarán en una herramienta web de monitoreo con paneles de rendimiento. El reclutamiento nacional se extiende hasta marzo de 2027."
+                "x": "El modelo se entrenó con datos de Kaiser Permanente Northern California de más de 400,000 embarazos a lo largo de 10 años, que abarcan siete categorías de riesgo: preeclampsia, hipertensión gestacional, diabetes gestacional, parto prematuro, muerte fetal, desprendimiento de placenta y bebé pequeño para la edad gestacional. Los hallazgos se validaron con un conjunto de datos más pequeño del proyecto “All of Us” de los NIH."
               },
               {
                 "t": "p",
-                "x": "“Los dispositivos AI-enabled están entrando en los hospitales más rápido de lo que nadie puede medir lo bien que funcionan para pacientes reales”, dijo Marcus Schabacker, MD, PhD, presidente y CEO de ECRI. “Un dispositivo que rinde bien en estudios previos a la comercialización puede comportarse de forma distinta según el hospital, la población de pacientes y los flujos de trabajo”."
+                "x": "Los autores encontraron que la monitorización constante de la presión arterial puede aumentar de forma significativa la capacidad de predicción, y que predecir la diabetes gestacional, la preeclampsia y la hipertensión gestacional podría tener impacto clínico y ser económicamente viable. Algunos datos subestimaron las complicaciones en subgrupos de la población, como la hipertensión gestacional en mujeres negras."
+              },
+              {
+                "t": "p",
+                "x": "El modelo inicial aún no está listo para las consultas médicas; Marzyeh Ghassemi espera que la siguiente fase pueda incluir un ensayo clínico dentro de un sistema hospitalario."
               }
             ]
           }
@@ -581,105 +515,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "FDA, ECRI에 AI\n기기 실사용 감시 맡겨",
-          "body": "FDA는 ECRI에 1,600여 U.S. AI-enabled 기기 감시를 맡겼다.",
-          "mini_headline": "FDA, ECRI에 AI 기기 감시 맡겨",
+          "headline": "MIT·Kaiser\nAI로 임신 합병증 연구",
+          "body": "MIT와 Kaiser Permanente가 AI로 임신 합병증 예측을 살폈다.",
+          "mini_headline": "AI와 임신 합병증",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "안전하고 근거 기반의 의료를 추진하는 비영리 기관 ECRI가 U.S. Food and Drug Administration(FDA) 산하 Center for Devices and Radiological Health(CDRH)와 계약을 맺었다. 인공지능 AI-enabled 의료기기의 실사용 성능 감시 체계를 구축하고 독립적인 기기 평가를 제공하는 내용이다."
+                "t": "img",
+                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
               },
               {
                 "t": "p",
-                "x": "ECRI는 U.S. 병원들과 함께 AI-enabled 기기가 임상에 쓰인 뒤 어떤 성능을 내는지 추적하고, 의료기관이 성능을 기록할 수 있는 공개 도구를 제공하며, 일부 기기를 직접 시험한다. FDA가 U.S.에서 승인한 AI-enabled 의료기기는 1,600개가 넘는다."
+                "x": "MIT의 Abdul Latif Jameel Clinic for Machine Learning in Health와 Kaiser Permanente Northern California 연구팀은 AI가 임신 중 산모의 위험을 더 정확하게 감지할 수 있는지 탐구했고, 초기 결과를 Nature Communications Health에 발표했다."
               },
               {
                 "t": "p",
-                "x": "ECRI는 U.S. 전역의 병원으로 Clinical AI Advisory Group을 꾸리고 12개월간의 실사용 성능 데이터를 분석해, 성능 대시보드를 갖춘 웹 기반 모니터링 도구로 보여 줄 예정이다. 전국 모집은 2027년 삼월까지 이어진다."
+                "x": "모델은 Kaiser Permanente Northern California가 10년간 모은 400,000건이 넘는 임신 데이터로 학습했으며, 전자간증, 임신성 고혈압, 임신성 당뇨, 조산, 사산, 태반 조기 박리, 부당경량아 등 일곱 가지 위험 범주를 다룬다. 결과는 NIH의 ‘All of Us’ 프로젝트에서 나온 더 작은 데이터셋으로 검증했다."
               },
               {
                 "t": "p",
-                "x": "ECRI 회장 겸 CEO인 Marcus Schabacker, MD, PhD는 “AI-enabled 기기는 실제 환자에게 얼마나 잘 작동하는지 누구도 측정하기 전에 빠르게 병원에 들어오고 있다”며 “시판 전 연구에서 성능이 좋던 기기도 병원, 환자 집단, 업무 흐름에 따라 다르게 작동할 수 있다”고 말했다."
+                "x": "연구진은 꾸준한 혈압 측정이 예측력을 크게 높일 수 있으며, 임신성 당뇨·전자간증·임신성 고혈압 예측은 경제성을 갖추면서도 임상적 효과를 낼 수 있다고 봤다. 일부 데이터는 흑인 여성의 임신성 고혈압처럼 특정 인구 집단에서 합병증을 과소 예측했다."
+              },
+              {
+                "t": "p",
+                "x": "초기 모델은 아직 진료실에서 쓸 단계가 아니다. Marzyeh Ghassemi는 다음 단계에 병원 시스템 안에서 진행하는 임상시험을 포함하길 기대한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "FDA、ECRIに委託\nAI機器を実臨床で監視",
-          "body": "FDAはECRIに、承認1,600超のAI-enabled機器のU.S.での監視を委ねた。",
-          "mini_headline": "FDA、AI機器の監視をECRIに委託",
+          "headline": "MITとKaiser\nAIで妊娠合併症を研究",
+          "body": "MITとKaiser Permanenteの研究者がAIによる妊娠合併症予測を検討した。",
+          "mini_headline": "AIと妊娠合併症",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "安全でエビデンスに基づく医療を推進する非営利団体ECRIは、U.S. Food and Drug Administration（FDA）のCenter for Devices and Radiological Health（CDRH）から契約を獲得した。人工知能を用いたAI-enabled医療機器の実臨床での性能監視システムを構築し、独立した機器評価を提供する。"
+                "t": "img",
+                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
               },
               {
                 "t": "p",
-                "x": "ECRIはU.S.の病院と連携し、AI-enabled機器が臨床で使われ始めた後の性能を追跡するほか、医療機関が性能を記録できる公開ツールを提供し、一部の機器を実地で試験する。FDAがU.S.で承認したAI-enabled医療機器は1,600を超える。"
+                "x": "MITのAbdul Latif Jameel Clinic for Machine Learning in HealthとKaiser Permanente Northern Californiaのチームは、AIが妊娠中の母体のリスクをより正確に検出できるかを探り、初期結果をNature Communications Healthに発表した。"
               },
               {
                 "t": "p",
-                "x": "ECRIはU.S.全土の病院でClinical AI Advisory Groupを結成し、12カ月分の実臨床性能データを分析する。データは性能ダッシュボードを備えたウェブ型モニタリングツールで公開される。全国での参加募集は2027年三月まで続く。"
+                "x": "モデルはKaiser Permanente Northern Californiaの10年間・400,000件超の妊娠データで学習し、妊娠高血圧腎症、妊娠高血圧、妊娠糖尿病、早産、死産、常位胎盤早期剥離、在胎不当過小の七つのリスク区分を対象とした。結果はNIHの「All of Us」プロジェクトのより小規模なデータセットで検証された。"
               },
               {
                 "t": "p",
-                "x": "ECRIの社長兼CEOであるMarcus Schabacker, MD, PhDは「AI-enabled機器は、実際の患者にどれほど有効かを誰かが測定できるよりも速く病院に入ってきている」と述べ、「市販前の研究で良好な性能を示した機器でも、病院や患者集団、ワークフローによって挙動が異なり得る」と語った。"
+                "x": "著者らは、継続的な血圧測定によって予測能力が大きく高まり得ること、また妊娠糖尿病、妊娠高血圧腎症、妊娠高血圧の予測は経済的に成り立ちつつ臨床的な効果をもたらし得ることを見いだした。一部のデータは、黒人女性の妊娠高血圧など、集団の一部で合併症を過小に予測していた。"
+              },
+              {
+                "t": "p",
+                "x": "この初期モデルはまだ診療所で使える段階ではない。Marzyeh Ghassemiは、次の段階で病院システム内での臨床試験を実施したいとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "FDA委托ECRI\n监测AI器械真实使用",
-          "body": "FDA委托ECRI追踪AI-enabled器械在U.S.医院的表现，获批已超1,600款。",
-          "mini_headline": "FDA委托ECRI监测AI器械",
+          "headline": "MIT与Kaiser\n用AI研究妊娠并发症",
+          "body": "MIT与Kaiser Permanente研究人员探讨AI如何帮助预测妊娠并发症。",
+          "mini_headline": "AI与妊娠并发症",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "致力于推动安全、循证医疗的非营利组织ECRI获得U.S. Food and Drug Administration（FDA）Center for Devices and Radiological Health（CDRH）的合同，将为人工智能AI-enabled医疗器械建立真实世界性能监测系统，并提供独立的器械评估。"
+                "t": "img",
+                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
               },
               {
                 "t": "p",
-                "x": "ECRI将与U.S.医院合作，追踪AI-enabled器械投入临床使用后的表现，为医疗机构提供记录性能的公开工具，并对部分器械开展实测。FDA已在U.S.批准超过1,600款AI-enabled医疗器械。"
+                "x": "MIT的Abdul Latif Jameel Clinic for Machine Learning in Health与Kaiser Permanente Northern California团队探讨了AI能否更准确地识别孕期母亲面临的风险，并在Nature Communications Health上发表了初步结果。"
               },
               {
                 "t": "p",
-                "x": "ECRI将组建由U.S.各地医院组成的Clinical AI Advisory Group，分析12个月的真实世界性能数据，并通过带性能仪表盘的网页监测工具呈现。全国招募将持续到2027年三月。"
+                "x": "该模型基于Kaiser Permanente Northern California过去10年超过400,000例妊娠的数据训练，涵盖七类风险：子痫前期、妊娠期高血压、妊娠期糖尿病、早产、死产、胎盘早剥和小于胎龄儿。研究结果在NIH“All of Us”项目的一个较小数据集上进行了验证。"
               },
               {
                 "t": "p",
-                "x": "ECRI总裁兼CEO Marcus Schabacker, MD, PhD表示：“AI-enabled器械进入医院的速度，快过任何人衡量其对真实患者效果的速度。”他说：“在上市前研究中表现良好的器械，在不同医院、患者群体和工作流程中可能表现不同。”"
+                "x": "作者发现，持续监测血压可显著提升预测能力；预测妊娠期糖尿病、子痫前期和妊娠期高血压既可能产生临床影响，也具备经济可行性。部分数据对某些人群亚组的并发症预测偏低，例如黑人女性的妊娠期高血压。"
+              },
+              {
+                "t": "p",
+                "x": "这一早期模型尚不能用于诊所；Marzyeh Ghassemi希望下一阶段能在医院体系内开展临床试验。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La FDA encarga a ECRI vigilar\ndispositivos AI en uso real",
-          "body": "La FDA contrató a ECRI para vigilar los dispositivos AI-enabled en hospitales de U.S., con más de 1,600 ya autorizados.",
-          "mini_headline": "La FDA contrata a ECRI para vigilar dispositivos AI",
+          "headline": "MIT y Kaiser exploran la AI\nen complicaciones del embarazo",
+          "body": "Investigadores de MIT Jameel Clinic y Kaiser Permanente estudiaron la AI para predecir complicaciones del embarazo.",
+          "mini_headline": "La AI y las complicaciones del embarazo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ECRI, una organización sin fines de lucro que impulsa una atención sanitaria segura y basada en la evidencia, obtuvo un contrato del Center for Devices and Radiological Health (CDRH) de la U.S. Food and Drug Administration (FDA) para crear un sistema de vigilancia del rendimiento en el mundo real de dispositivos médicos AI-enabled (con inteligencia artificial) y ofrecer evaluaciones independientes de dispositivos."
+                "t": "img",
+                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
               },
               {
                 "t": "p",
-                "x": "ECRI trabajará con hospitales de U.S. para seguir el rendimiento de los dispositivos AI-enabled una vez en uso clínico, ofrecerá a las organizaciones sanitarias una herramienta pública para documentarlo y realizará pruebas prácticas con dispositivos seleccionados. La FDA ha autorizado más de 1,600 dispositivos médicos AI-enabled en U.S."
+                "x": "Un equipo de la Abdul Latif Jameel Clinic for Machine Learning in Health del MIT y de Kaiser Permanente Northern California exploró si la inteligencia artificial (AI) podría detectar con más precisión el riesgo para las madres durante el embarazo, y publicó los primeros hallazgos en Nature Communications Health."
               },
               {
                 "t": "p",
-                "x": "ECRI formará un Clinical AI Advisory Group con hospitales de todo U.S. y analizará 12 meses de datos de rendimiento en el mundo real, que se mostrarán en una herramienta web de monitoreo con paneles de rendimiento. El reclutamiento nacional se extiende hasta marzo de 2027."
+                "x": "El modelo se entrenó con datos de Kaiser Permanente Northern California de más de 400,000 embarazos a lo largo de 10 años, que abarcan siete categorías de riesgo: preeclampsia, hipertensión gestacional, diabetes gestacional, parto prematuro, muerte fetal, desprendimiento de placenta y bebé pequeño para la edad gestacional. Los hallazgos se validaron con un conjunto de datos más pequeño del proyecto “All of Us” de los NIH."
               },
               {
                 "t": "p",
-                "x": "“Los dispositivos AI-enabled están entrando en los hospitales más rápido de lo que nadie puede medir lo bien que funcionan para pacientes reales”, dijo Marcus Schabacker, MD, PhD, presidente y CEO de ECRI. “Un dispositivo que rinde bien en estudios previos a la comercialización puede comportarse de forma distinta según el hospital, la población de pacientes y los flujos de trabajo”."
+                "x": "Los autores encontraron que la monitorización constante de la presión arterial puede aumentar de forma significativa la capacidad de predicción, y que predecir la diabetes gestacional, la preeclampsia y la hipertensión gestacional podría tener impacto clínico y ser económicamente viable. Algunos datos subestimaron las complicaciones en subgrupos de la población, como la hipertensión gestacional en mujeres negras."
+              },
+              {
+                "t": "p",
+                "x": "El modelo inicial aún no está listo para las consultas médicas; Marzyeh Ghassemi espera que la siguiente fase pueda incluir un ensayo clínico dentro de un sistema hospitalario."
               }
             ]
           }
@@ -687,287 +637,15 @@
       }
     },
     {
-      "id": "insilico-ism9528-first-dosing",
+      "id": "llm-trial-recruitment-narratives",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-found 진통제,\nInsilico 첫 투여",
-      "body": "Insilico가 AI-discovered ISM9528 첫 인체 투여를 마쳤다.",
-      "mini_headline": "Insilico AI 진통제, 사람에 첫 투여",
+      "headline": "LLMs가 진료 기록 읽고\n임상시험 후보 선별",
+      "body": "연구진이 환자 기록의 서술을 읽어 임상시험 피험자를 고르는 LLMs를 만들었다.",
+      "mini_headline": "LLMs, 임상시험 후보 선별",
       "tool": "Medicine",
-      "source": "PR Newswire (via The Manila Times)",
-      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "Insilico는 2026년 칠월 Abu Dhabi에서 발굴한 비오피오이드 진통 후보물질 ISM9528을 지명했다. 계열 내 최초(first-in-class)가 될 가능성이 있는 물질이다. 그로부터 넉 달 안에 Insilico Medicine은 탐색 임상(NCT07932041)에서 ISM9528의 첫 인체 투여를 마쳤다고 밝혔다. 창업자이자 CEO인 Alex Zhavoronkov, PhD가 직접 자원자로 나섰다."
-          },
-          {
-            "t": "p",
-            "x": "초기 Phase 1 공개 단회 용량 증량 연구는 Yas Clinic Khalifa City에서 건강한 자원자 한 명을 대상으로 진행했다. 아흐레 동안 세 차례 투여 구간을 두고 25 mg, 45 mg, 90 mg을 한 번씩 경구 투여해 평가했다. 예비 약동학 평가 결과 노출은 용량에 비례했다. 흡수는 빨랐고 반감기는 약 9시간으로 일정했다."
-          },
-          {
-            "t": "p",
-            "x": "Insilico의 Abu Dhabi 팀은 표적 발굴용 PandaOmics와 신규(de novo) 분자 설계용 Chemistry42 같은 생성형 AI 플랫폼을 써서, 중추신경계까지 닿을 수 있는 경구용 비오피오이드 저분자 화합물을 설계했다."
-          },
-          {
-            "t": "p",
-            "x": "Zhavoronkov는 “통증은 검증된 감각 모델 덕분에 만성 환자 결과를 몇 년씩 기다리지 않고 몇 시간 안에 약력학 반응을 측정할 수 있어, 초기 인체 피드백을 얻는 독특한 창구가 된다”고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Insilico's AI-found pain drug\nenters first human dosing",
-          "body": "Insilico completed first-in-human dosing of ISM9528, its AI-discovered non-opioid pain candidate, in Abu Dhabi.",
-          "mini_headline": "Insilico AI pain drug reaches humans",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "In July 2026, Insilico announced the nomination of ISM9528, a potential first-in-class non-opioid pain candidate discovered in Abu Dhabi. Within four months, Insilico Medicine announced that the first-in-human dosing of ISM9528 was completed in an exploratory trial (NCT07932041), with founder and CEO Alex Zhavoronkov, PhD, enrolled as a volunteer."
-              },
-              {
-                "t": "p",
-                "x": "The early Phase 1, open-label, single ascending dose study was conducted at Yas Clinic Khalifa City in a single healthy volunteer. Across three dosing blocks spanning nine days, it evaluated single oral doses of 25 mg, 45 mg, and 90 mg. Preliminary pharmacokinetic assessments showed exposure proportional to the dose, with rapid absorption and a consistent half-life of approximately 9 hours."
-              },
-              {
-                "t": "p",
-                "x": "Insilico's Abu Dhabi team used its generative AI platforms, PandaOmics for target discovery and Chemistry42 for de novo molecular design, to engineer an oral, non-opioid small molecule capable of reaching the central nervous system."
-              },
-              {
-                "t": "p",
-                "x": "\"Pain offers a unique window for early human feedback because validated sensory models allow us to measure pharmacodynamic responses within hours rather than waiting years for chronic patient readouts,\" said Zhavoronkov."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "AI-found 진통제,\nInsilico 첫 투여",
-          "body": "Insilico가 AI-discovered ISM9528 첫 인체 투여를 마쳤다.",
-          "mini_headline": "Insilico AI 진통제, 사람에 첫 투여",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Insilico는 2026년 칠월 Abu Dhabi에서 발굴한 비오피오이드 진통 후보물질 ISM9528을 지명했다. 계열 내 최초(first-in-class)가 될 가능성이 있는 물질이다. 그로부터 넉 달 안에 Insilico Medicine은 탐색 임상(NCT07932041)에서 ISM9528의 첫 인체 투여를 마쳤다고 밝혔다. 창업자이자 CEO인 Alex Zhavoronkov, PhD가 직접 자원자로 나섰다."
-              },
-              {
-                "t": "p",
-                "x": "초기 Phase 1 공개 단회 용량 증량 연구는 Yas Clinic Khalifa City에서 건강한 자원자 한 명을 대상으로 진행했다. 아흐레 동안 세 차례 투여 구간을 두고 25 mg, 45 mg, 90 mg을 한 번씩 경구 투여해 평가했다. 예비 약동학 평가 결과 노출은 용량에 비례했다. 흡수는 빨랐고 반감기는 약 9시간으로 일정했다."
-              },
-              {
-                "t": "p",
-                "x": "Insilico의 Abu Dhabi 팀은 표적 발굴용 PandaOmics와 신규(de novo) 분자 설계용 Chemistry42 같은 생성형 AI 플랫폼을 써서, 중추신경계까지 닿을 수 있는 경구용 비오피오이드 저분자 화합물을 설계했다."
-              },
-              {
-                "t": "p",
-                "x": "Zhavoronkov는 “통증은 검증된 감각 모델 덕분에 만성 환자 결과를 몇 년씩 기다리지 않고 몇 시간 안에 약력학 반응을 측정할 수 있어, 초기 인체 피드백을 얻는 독특한 창구가 된다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI-found鎮痛薬、\nInsilicoがヒト初投与",
-          "body": "InsilicoはAI-discovered鎮痛薬ISM9528の初のヒト投与を終えた。",
-          "mini_headline": "Insilico AI鎮痛薬、ヒトに到達",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Insilicoは2026年七月、Abu Dhabiで発見した、ファーストインクラスとなり得る非オピオイド鎮痛薬候補ISM9528の選定を発表した。それから四カ月以内に、Insilico Medicineは探索的試験（NCT07932041）でISM9528のヒト初回投与を完了したと発表した。創業者でCEOのAlex Zhavoronkov, PhDがボランティアとして参加した。"
-              },
-              {
-                "t": "p",
-                "x": "初期Phase 1の非盲検・単回漸増用量試験は、Yas Clinic Khalifa Cityで健康なボランティア一人を対象に実施された。九日間にわたる三つの投与ブロックで、25 mg、45 mg、90 mgの単回経口投与を評価した。予備的な薬物動態評価では、曝露は用量に比例し、吸収は速く、半減期は約9時間で一貫していた。"
-              },
-              {
-                "t": "p",
-                "x": "InsilicoのAbu Dhabiチームは、標的探索のPandaOmicsとde novo分子設計のChemistry42という生成AIプラットフォームを用い、中枢神経系に到達できる経口の非オピオイド低分子を設計した。"
-              },
-              {
-                "t": "p",
-                "x": "Zhavoronkovは「痛みは、検証済みの感覚モデルによって、慢性患者の結果を何年も待つのではなく数時間以内に薬力学的反応を測定できるため、早期にヒトからのフィードバックを得る独自の窓口になる」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI-found镇痛药\nInsilico首次人体给药",
-          "body": "Insilico完成AI-discovered非阿片类镇痛药ISM9528的首次人体给药。",
-          "mini_headline": "Insilico AI镇痛药进入人体试验",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "2026年七月，Insilico宣布提名在Abu Dhabi发现的潜在同类首创非阿片类镇痛候选药ISM9528。不到四个月，Insilico Medicine宣布已在一项探索性试验（NCT07932041）中完成ISM9528的首次人体给药，创始人兼CEO Alex Zhavoronkov, PhD以志愿者身份入组。"
-              },
-              {
-                "t": "p",
-                "x": "这项早期Phase 1开放标签单次递增剂量研究在Yas Clinic Khalifa City对一名健康志愿者开展。研究分三个给药阶段、历时九天，评估了25 mg、45 mg和90 mg的单次口服剂量。初步药代动力学评估显示，暴露量与剂量成比例，吸收迅速，半衰期稳定在约9小时。"
-              },
-              {
-                "t": "p",
-                "x": "Insilico的Abu Dhabi团队利用其生成式AI平台——用于靶点发现的PandaOmics和用于从头（de novo）分子设计的Chemistry42——设计出一种可进入中枢神经系统的口服非阿片类小分子。"
-              },
-              {
-                "t": "p",
-                "x": "Zhavoronkov表示：“借助经过验证的感觉模型，我们能在数小时内测量药效学反应，而不必等待多年的慢性患者数据，因此疼痛为早期获得人体反馈提供了独特窗口。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El fármaco AI-found de Insilico\nllega a su primera dosis humana",
-          "body": "Insilico completó en Abu Dhabi la primera dosis humana de ISM9528, su candidato analgésico no opioide AI-discovered.",
-          "mini_headline": "El fármaco de AI de Insilico llega a humanos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "En julio de 2026, Insilico anunció la nominación de ISM9528, un posible candidato analgésico no opioide first-in-class descubierto en Abu Dhabi. En menos de cuatro meses, Insilico Medicine anunció que se completó la primera dosis en humanos de ISM9528 en un ensayo exploratorio (NCT07932041), en el que participó como voluntario su fundador y CEO, Alex Zhavoronkov, PhD."
-              },
-              {
-                "t": "p",
-                "x": "El estudio temprano de Phase 1, abierto y de dosis única ascendente, se realizó en Yas Clinic Khalifa City con un único voluntario sano. En tres bloques de dosificación a lo largo de nueve días, evaluó dosis orales únicas de 25 mg, 45 mg y 90 mg. Las evaluaciones farmacocinéticas preliminares mostraron una exposición proporcional a la dosis, con absorción rápida y una vida media constante de aproximadamente 9 horas."
-              },
-              {
-                "t": "p",
-                "x": "El equipo de Insilico en Abu Dhabi usó sus plataformas de AI generativa, PandaOmics para el descubrimiento de dianas y Chemistry42 para el diseño molecular de novo, para crear una molécula pequeña oral y no opioide capaz de llegar al sistema nervioso central."
-              },
-              {
-                "t": "p",
-                "x": "“El dolor ofrece una ventana única para obtener información temprana en humanos, porque los modelos sensoriales validados nos permiten medir respuestas farmacodinámicas en horas, en lugar de esperar años a los resultados de pacientes crónicos”, dijo Zhavoronkov."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "AI-found 진통제,\nInsilico 첫 투여",
-          "body": "Insilico가 AI-discovered ISM9528 첫 인체 투여를 마쳤다.",
-          "mini_headline": "Insilico AI 진통제, 사람에 첫 투여",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Insilico는 2026년 칠월 Abu Dhabi에서 발굴한 계열 내 최초(first-in-class) 가능성이 있는 비오피오이드 진통 후보물질 ISM9528의 지명을 발표했다. 그로부터 넉 달 안에 Insilico Medicine은 탐색 임상(NCT07932041)에서 ISM9528의 첫 인체 투여를 마쳤다고 밝혔으며, 창업자이자 CEO인 Alex Zhavoronkov, PhD가 자원자로 참여했다."
-              },
-              {
-                "t": "p",
-                "x": "초기 Phase 1 공개 단회 용량 증량 연구는 Yas Clinic Khalifa City에서 건강한 자원자 한 명을 대상으로 진행됐다. 아흐레에 걸친 세 번의 투여 구간에서 25 mg, 45 mg, 90 mg의 단회 경구 투여를 평가했다. 예비 약동학 평가에서 노출은 용량에 비례했고, 흡수가 빨랐으며 반감기는 약 9시간으로 일정했다."
-              },
-              {
-                "t": "p",
-                "x": "Insilico의 Abu Dhabi 팀은 표적 발굴용 PandaOmics와 신규(de novo) 분자 설계용 Chemistry42 등 생성형 AI 플랫폼으로 중추신경계에 도달할 수 있는 경구용 비오피오이드 저분자 화합물을 설계했다."
-              },
-              {
-                "t": "p",
-                "x": "Zhavoronkov는 “통증은 검증된 감각 모델 덕분에 만성 환자 결과를 몇 년씩 기다리지 않고 몇 시간 안에 약력학 반응을 측정할 수 있어, 초기 인체 피드백을 얻는 독특한 창구가 된다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI-found鎮痛薬、\nInsilicoがヒト初投与",
-          "body": "InsilicoはAI-discovered鎮痛薬ISM9528の初のヒト投与を終えた。",
-          "mini_headline": "Insilico AI鎮痛薬、ヒトに到達",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Insilicoは2026年七月、Abu Dhabiで発見した、ファーストインクラスとなり得る非オピオイド鎮痛薬候補ISM9528の選定を発表した。それから四カ月以内に、Insilico Medicineは探索的試験（NCT07932041）でISM9528のヒト初回投与を完了したと発表した。創業者でCEOのAlex Zhavoronkov, PhDがボランティアとして参加した。"
-              },
-              {
-                "t": "p",
-                "x": "初期Phase 1の非盲検・単回漸増用量試験は、Yas Clinic Khalifa Cityで健康なボランティア一人を対象に実施された。九日間にわたる三つの投与ブロックで、25 mg、45 mg、90 mgの単回経口投与を評価した。予備的な薬物動態評価では、曝露は用量に比例し、吸収は速く、半減期は約9時間で一貫していた。"
-              },
-              {
-                "t": "p",
-                "x": "InsilicoのAbu Dhabiチームは、標的探索のPandaOmicsとde novo分子設計のChemistry42という生成AIプラットフォームを用い、中枢神経系に到達できる経口の非オピオイド低分子を設計した。"
-              },
-              {
-                "t": "p",
-                "x": "Zhavoronkovは「痛みは、検証済みの感覚モデルによって、慢性患者の結果を何年も待つのではなく数時間以内に薬力学的反応を測定できるため、早期にヒトからのフィードバックを得る独自の窓口になる」と語った。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI-found镇痛药\nInsilico首次人体给药",
-          "body": "Insilico完成AI-discovered非阿片类镇痛药ISM9528的首次人体给药。",
-          "mini_headline": "Insilico AI镇痛药进入人体试验",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "2026年七月，Insilico宣布提名在Abu Dhabi发现的潜在同类首创非阿片类镇痛候选药ISM9528。不到四个月，Insilico Medicine宣布已在一项探索性试验（NCT07932041）中完成ISM9528的首次人体给药，创始人兼CEO Alex Zhavoronkov, PhD以志愿者身份入组。"
-              },
-              {
-                "t": "p",
-                "x": "这项早期Phase 1开放标签单次递增剂量研究在Yas Clinic Khalifa City对一名健康志愿者开展。研究分三个给药阶段、历时九天，评估了25 mg、45 mg和90 mg的单次口服剂量。初步药代动力学评估显示，暴露量与剂量成比例，吸收迅速，半衰期稳定在约9小时。"
-              },
-              {
-                "t": "p",
-                "x": "Insilico的Abu Dhabi团队利用其生成式AI平台——用于靶点发现的PandaOmics和用于从头（de novo）分子设计的Chemistry42——设计出一种可进入中枢神经系统的口服非阿片类小分子。"
-              },
-              {
-                "t": "p",
-                "x": "Zhavoronkov表示：“借助经过验证的感觉模型，我们能在数小时内测量药效学反应，而不必等待多年的慢性患者数据，因此疼痛为早期获得人体反馈提供了独特窗口。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El fármaco AI-found de Insilico\nllega a su primera dosis humana",
-          "body": "Insilico completó en Abu Dhabi la primera dosis humana de ISM9528, su candidato analgésico no opioide AI-discovered.",
-          "mini_headline": "El fármaco de AI de Insilico llega a humanos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "En julio de 2026, Insilico anunció la nominación de ISM9528, un posible candidato analgésico no opioide first-in-class descubierto en Abu Dhabi. En menos de cuatro meses, Insilico Medicine anunció que se completó la primera dosis en humanos de ISM9528 en un ensayo exploratorio (NCT07932041), en el que participó como voluntario su fundador y CEO, Alex Zhavoronkov, PhD."
-              },
-              {
-                "t": "p",
-                "x": "El estudio temprano de Phase 1, abierto y de dosis única ascendente, se realizó en Yas Clinic Khalifa City con un único voluntario sano. En tres bloques de dosificación a lo largo de nueve días, evaluó dosis orales únicas de 25 mg, 45 mg y 90 mg. Las evaluaciones farmacocinéticas preliminares mostraron una exposición proporcional a la dosis, con absorción rápida y una vida media constante de aproximadamente 9 horas."
-              },
-              {
-                "t": "p",
-                "x": "El equipo de Insilico en Abu Dhabi usó sus plataformas de AI generativa, PandaOmics para el descubrimiento de dianas y Chemistry42 para el diseño molecular de novo, para crear una molécula pequeña oral y no opioide capaz de llegar al sistema nervioso central."
-              },
-              {
-                "t": "p",
-                "x": "“El dolor ofrece una ventana única para obtener información temprana en humanos, porque los modelos sensoriales validados nos permiten medir respuestas farmacodinámicas en horas, en lugar de esperar años a los resultados de pacientes crónicos”, dijo Zhavoronkov."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "humana-ochsner-priorauth-pilot",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Humana·Ochsner\n사전승인 AI 시범 도입",
-      "body": "Humana와 Ochsner가 Epic서 AI 사전승인 자동화를 시범 운영한다.",
-      "mini_headline": "Humana·Ochsner, AI 사전승인 시험",
-      "tool": "Medicine",
-      "source": "Healthcare Dive",
-      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+      "source": "Communications Medicine",
+      "url": "https://www.nature.com/articles/s43856-026-01997-6",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -975,155 +653,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-            "cap": "Louisville, Ky.에 있는 건강보험사 Humana 본사."
+            "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+            "cap": "Fig. 1"
           },
           {
             "t": "p",
-            "x": "Humana가 Ochsner Health와 새 시범 사업을 진행한다. Louisiana 기반 의료 시스템인 Ochsner의 전자건강기록과 사전승인 업무 흐름에 AI를 붙여, 관련 임상 정보를 끌어오고 Humana의 보장 정책과 맞춰 보는 식으로 요청 과정 대부분을 자동화한다. Humana는 다른 의료 시스템과도 논의하고 있으며, 내년 첫 분기에 새 기관으로 넓히는 게 목표다."
+            "x": "임상시험은 새 치료법을 검증하는 주된 방법이지만, 상당수는 피험자를 충분히 모으지 못해 실패한다. 지금은 연구자가 환자 기록을 일일이 검토해 피험자를 찾는데, 느리고 시간이 많이 든다. 연구진은 임상 서술로 피험자 선별을 돕는 대규모 언어 모델을 개발하려 했다."
           },
           {
             "t": "p",
-            "x": "직원이 EHR에서 정보를 일일이 모으던 일은 Ochsner의 Epic 시스템 안 AI가 맡는다. AI는 사전승인에 필요한 데이터를 모으고 제출 전에 빠진 정보를 짚어 준다. 요청이 Humana로 넘어가면 Cohere Health의 AI가 서류를 Humana의 보장 정책과 대조하고, 기준을 충족한 요청은 자동 승인될 수 있다."
+            "x": "긴 문서를 다룰 때 LLMs가 겪는 ‘Lost in the Middle’ 문제를 줄이려고 연구진은 원래의 긴 컨텍스트, 개체명 인식 기반 추출 요약, 검색 증강 생성(RAG) 세 가지 전략을 비교했다. 평가에는 2018 n2c2 Track 1 벤치마크 데이터셋을 썼다."
           },
           {
             "t": "p",
-            "x": "시범 사업 대상은 현재 근골격계 수술, 통증 주사, 척수 자극기, 진단용 심도자술이며 Ochsner에서만 돌아간다. Humana는 Epic의 보험자 플랫폼으로 이미 전자 사전승인을 쓰는 의료 시스템부터 끌어들일 계획이다."
+            "x": "가장 높은 micro-F1 점수는 RAG를 적용한 MedGemma-27B-it 모델의 91.2%였다. 전체 노트를 쓸 때보다 결정당 지연 시간은 47%, 총 GPU-hours는 61% 줄었다. 저자들은 RAG를 갖춘 생성형 LLMs가 임상시험 모집에 보탬이 될 수 있지만, 실제로 도입할 때는 효율과 컴퓨팅 비용을 함께 따져야 한다고 결론지었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Humana and Ochsner pilot AI\nfor prior authorization",
-          "body": "Humana and Ochsner Health are piloting AI that largely automates prior-authorization requests inside Epic workflows.",
-          "mini_headline": "Humana, Ochsner test AI prior auth",
+          "headline": "LLMs read clinical notes to\nscreen trial candidates",
+          "body": "Researchers built LLMs that read clinical narratives in patient records to screen subjects for clinical trials.",
+          "mini_headline": "LLMs screen\ntrial candidates",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-                "cap": "The headquarters of health insurance company Humana in Louisville, Ky."
+                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+                "cap": "Fig. 1"
               },
               {
                 "t": "p",
-                "x": "A new Humana pilot with Ochsner Health uses AI in the Louisiana-based system's electronic health record and prior authorization workflow to pull relevant clinical information and compare it with Humana's coverage policies, largely automating the request process. Humana is in discussions with other systems and is targeting a rollout in new sites in the first quarter of next year."
+                "x": "Clinical trials are the primary way to test new treatments, but many fail because they can’t recruit enough subjects. Investigators manually review patients’ records to identify subjects, a slow, time-consuming process. This study aims to develop large language models to assist with subject screening using clinical narratives."
               },
               {
                 "t": "p",
-                "x": "Instead of staff manually compiling information from their EHR, AI in Ochsner's Epic system assembles the data needed for a prior authorization, flagging missing information before submission. Once sent to Humana, AI from Cohere Health compares the documentation against Humana's coverage policies, and requests that meet the criteria can be automatically approved."
+                "x": "The researchers compared three strategies to alleviate the “Lost in the Middle” issue of LLMs on long documents: original long-context, named entity recognition-based extractive summarization, and retrieval-augmented generation (RAG), evaluated on the 2018 n2c2 Track 1 benchmark dataset."
               },
               {
                 "t": "p",
-                "x": "The pilot currently covers musculoskeletal surgeries, pain injections, spinal cord stimulators and diagnostic cardiac catheterization, and is only live at Ochsner. Humana will prioritize systems already using electronic prior authorization through Epic's payer platform."
+                "x": "MedGemma-27B-it with RAG achieved the best micro-F1 score of 91.2%. Compared with using full notes, it reduces latency per decision by 47% and total GPU-hours by 61%. The authors conclude that generative LLMs with RAG can assist clinical trial recruitment, and real-world adoption should consider both efficiency and computing cost."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Humana·Ochsner\n사전승인 AI 시범 도입",
-          "body": "Humana와 Ochsner가 Epic서 AI 사전승인 자동화를 시범 운영한다.",
-          "mini_headline": "Humana·Ochsner, AI 사전승인 시험",
+          "headline": "LLMs가 진료 기록 읽고\n임상시험 후보 선별",
+          "body": "연구진이 환자 기록의 서술을 읽어 임상시험 피험자를 고르는 LLMs를 만들었다.",
+          "mini_headline": "LLMs, 임상시험 후보 선별",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-                "cap": "Louisville, Ky.에 있는 건강보험사 Humana 본사."
+                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+                "cap": "Fig. 1"
               },
               {
                 "t": "p",
-                "x": "Humana가 Ochsner Health와 새 시범 사업을 진행한다. Louisiana 기반 의료 시스템인 Ochsner의 전자건강기록과 사전승인 업무 흐름에 AI를 붙여, 관련 임상 정보를 끌어오고 Humana의 보장 정책과 맞춰 보는 식으로 요청 과정 대부분을 자동화한다. Humana는 다른 의료 시스템과도 논의하고 있으며, 내년 첫 분기에 새 기관으로 넓히는 게 목표다."
+                "x": "임상시험은 새 치료법을 검증하는 주된 방법이지만, 상당수는 피험자를 충분히 모으지 못해 실패한다. 지금은 연구자가 환자 기록을 일일이 검토해 피험자를 찾는데, 느리고 시간이 많이 든다. 연구진은 임상 서술로 피험자 선별을 돕는 대규모 언어 모델을 개발하려 했다."
               },
               {
                 "t": "p",
-                "x": "직원이 EHR에서 정보를 일일이 모으던 일은 Ochsner의 Epic 시스템 안 AI가 맡는다. AI는 사전승인에 필요한 데이터를 모으고 제출 전에 빠진 정보를 짚어 준다. 요청이 Humana로 넘어가면 Cohere Health의 AI가 서류를 Humana의 보장 정책과 대조하고, 기준을 충족한 요청은 자동 승인될 수 있다."
+                "x": "긴 문서를 다룰 때 LLMs가 겪는 ‘Lost in the Middle’ 문제를 줄이려고 연구진은 원래의 긴 컨텍스트, 개체명 인식 기반 추출 요약, 검색 증강 생성(RAG) 세 가지 전략을 비교했다. 평가에는 2018 n2c2 Track 1 벤치마크 데이터셋을 썼다."
               },
               {
                 "t": "p",
-                "x": "시범 사업 대상은 현재 근골격계 수술, 통증 주사, 척수 자극기, 진단용 심도자술이며 Ochsner에서만 돌아간다. Humana는 Epic의 보험자 플랫폼으로 이미 전자 사전승인을 쓰는 의료 시스템부터 끌어들일 계획이다."
+                "x": "가장 높은 micro-F1 점수는 RAG를 적용한 MedGemma-27B-it 모델의 91.2%였다. 전체 노트를 쓸 때보다 결정당 지연 시간은 47%, 총 GPU-hours는 61% 줄었다. 저자들은 RAG를 갖춘 생성형 LLMs가 임상시험 모집에 보탬이 될 수 있지만, 실제로 도입할 때는 효율과 컴퓨팅 비용을 함께 따져야 한다고 결론지었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "HumanaとOchsner\n事前承認にAIを試験導入",
-          "body": "HumanaとOchsnerはEpic上で事前承認をほぼ自動化するAIを試験中だ。",
-          "mini_headline": "HumanaとOchsner、AI事前承認を試行",
+          "headline": "LLMsが診療記録を読み\n臨床試験候補を選別",
+          "body": "研究者らは、患者記録の臨床記述を読んで臨床試験の対象者を選別するLLMsを構築した。",
+          "mini_headline": "LLMsが臨床試験候補を選別",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-                "cap": "Louisville, Ky.にある医療保険会社Humanaの本社。"
+                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+                "cap": "Fig. 1"
               },
               {
                 "t": "p",
-                "x": "HumanaがOchsner Healthと始めた新たな試験事業では、Louisianaを拠点とする同システムの電子カルテと事前承認ワークフローにAIを組み込み、関連する臨床情報を抽出してHumanaの保険適用方針と照合することで、申請プロセスの大部分を自動化する。Humanaは他の医療システムとも協議しており、来年の第一四半期に新たな拠点への展開を目指している。"
+                "x": "臨床試験は新しい治療法を検証する主な手段だが、十分な被験者を集められずに失敗するものが多い。研究者は患者の記録を手作業で確認して被験者を探しており、時間と手間のかかる作業になっている。本研究は、臨床記述を用いて被験者のスクリーニングを支援する大規模言語モデルの開発を目指す。"
               },
               {
                 "t": "p",
-                "x": "スタッフがEHRから手作業で情報をまとめる代わりに、OchsnerのEpicシステム内のAIが事前承認に必要なデータを集め、提出前に不足情報を指摘する。Humanaに送られると、Cohere HealthのAIが書類をHumanaの保険適用方針と照合し、基準を満たす申請は自動承認され得る。"
+                "x": "研究者らは、長文書でLLMsが抱える「Lost in the Middle」問題を緩和する三つの戦略、すなわち元の長文コンテキスト、固有表現認識に基づく抽出型要約、検索拡張生成(RAG)を比較し、2018 n2c2 Track 1 ベンチマークデータセットで評価した。"
               },
               {
                 "t": "p",
-                "x": "試験事業は現在、筋骨格系の手術、疼痛治療の注射、脊髄刺激装置、診断目的の心臓カテーテル検査を対象とし、Ochsnerでのみ稼働している。HumanaはEpicの支払者向けプラットフォームを通じてすでに電子事前承認を利用しているシステムを優先する。"
+                "x": "RAGを用いたMedGemma-27B-it モデルが91.2%と最高のmicro-F1スコアを達成した。ノート全文を使う場合と比べ、判断ごとの遅延を47%、総GPU-hoursを61%削減した。著者らは、RAGを備えた生成型LLMsが臨床試験の被験者募集を支援でき、実運用では効率と計算コストの両方を考慮すべきだと結論づけた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Humana与Ochsner\n试点AI事前授权",
-          "body": "Humana与Ochsner Health正试点AI，在Epic流程中大幅自动化事前授权。",
-          "mini_headline": "Humana与Ochsner试点AI事前授权",
+          "headline": "LLMs读取临床记录\n筛选试验候选人",
+          "body": "研究人员构建了能读取病历中临床叙述、为临床试验筛选受试者的LLMs。",
+          "mini_headline": "LLMs筛选试验候选人",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-                "cap": "位于Louisville, Ky.的医疗保险公司Humana总部。"
+                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+                "cap": "Fig. 1"
               },
               {
                 "t": "p",
-                "x": "Humana与Ochsner Health开展的一项新试点，在这家总部位于Louisiana的医疗系统的电子健康记录和事前授权流程中使用AI，提取相关临床信息并与Humana的承保政策比对，使申请流程在很大程度上实现自动化。Humana正与其他医疗系统洽谈，目标是在明年第一季度推广到新站点。"
+                "x": "临床试验是检验新疗法的主要途径，但许多试验因无法招募足够受试者而失败。研究者需人工查阅患者记录来识别受试者，过程缓慢且耗时。本研究旨在开发大语言模型，利用临床叙述辅助受试者筛选。"
               },
               {
                 "t": "p",
-                "x": "员工无需再从EHR中手动汇总信息，Ochsner的Epic系统中的AI会整理事前授权所需数据，并在提交前标出缺失信息。提交给Humana后，Cohere Health的AI会将文件与Humana的承保政策比对，符合标准的申请可自动获批。"
+                "x": "研究人员比较了三种缓解LLMs在长文档上“Lost in the Middle”问题的策略：原始长上下文、基于命名实体识别的抽取式摘要，以及检索增强生成(RAG)，并在2018 n2c2 Track 1 基准数据集上进行评估。"
               },
               {
                 "t": "p",
-                "x": "该试点目前涵盖肌肉骨骼手术、疼痛注射、脊髓刺激器和诊断性心导管检查，且仅在Ochsner上线。Humana将优先考虑已通过Epic支付方平台使用电子事前授权的医疗系统。"
+                "x": "采用RAG的MedGemma-27B-it 取得了最佳micro-F1分数91.2%。与使用完整笔记相比，它将每次决策的延迟降低47%，总GPU-hours减少61%。作者总结称，结合RAG的生成式LLMs可辅助临床试验招募，实际应用时应同时考虑效率和计算成本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Humana y Ochsner prueban AI\npara la autorización previa",
-          "body": "Humana y Ochsner Health prueban una AI que automatiza en gran parte las solicitudes de autorización previa en Epic.",
-          "mini_headline": "Humana y Ochsner prueban AI en autorizaciones",
+          "headline": "Los LLMs leen notas clínicas\ny criban candidatos a ensayos",
+          "body": "Investigadores crearon LLMs que leen narrativas clínicas de los historiales para cribar sujetos de ensayos clínicos.",
+          "mini_headline": "LLMs para cribar candidatos a ensayos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-                "cap": "Sede de la aseguradora de salud Humana en Louisville, Ky."
+                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+                "cap": "Fig. 1"
               },
               {
                 "t": "p",
-                "x": "Un nuevo piloto de Humana con Ochsner Health usa AI en el historial clínico electrónico y el flujo de autorización previa del sistema con sede en Louisiana para extraer información clínica relevante y compararla con las políticas de cobertura de Humana, lo que automatiza en gran parte el proceso de solicitud. Humana mantiene conversaciones con otros sistemas y apunta a extenderlo a nuevos centros en el primer trimestre del próximo año."
+                "x": "Los ensayos clínicos son la principal vía para probar nuevos tratamientos, pero muchos fracasan porque no logran reclutar suficientes sujetos. Los investigadores revisan manualmente los historiales de los pacientes para identificar sujetos, un proceso lento y laborioso. Este estudio busca desarrollar modelos de lenguaje grandes que ayuden a cribar sujetos a partir de narrativas clínicas."
               },
               {
                 "t": "p",
-                "x": "En lugar de que el personal reúna a mano la información de su EHR, la AI del sistema Epic de Ochsner compila los datos necesarios para una autorización previa y señala la información faltante antes del envío. Una vez enviada a Humana, la AI de Cohere Health compara la documentación con las políticas de cobertura de Humana, y las solicitudes que cumplen los criterios pueden aprobarse automáticamente."
+                "x": "Los investigadores compararon tres estrategias para mitigar el problema “Lost in the Middle” de los LLMs en documentos largos: el contexto largo original, el resumen extractivo basado en reconocimiento de entidades nombradas y la generación aumentada por recuperación (RAG), evaluadas con el conjunto de datos de referencia 2018 n2c2 Track 1."
               },
               {
                 "t": "p",
-                "x": "Por ahora, el piloto abarca cirugías musculoesqueléticas, inyecciones para el dolor, estimuladores de la médula espinal y cateterismo cardíaco diagnóstico, y solo funciona en Ochsner. Humana dará prioridad a los sistemas que ya usan la autorización previa electrónica a través de la plataforma para pagadores de Epic."
+                "x": "MedGemma-27B-it con RAG logró la mejor puntuación micro-F1, del 91.2%. Frente al uso de las notas completas, reduce la latencia por decisión en un 47% y el total de GPU-hours en un 61%. Los autores concluyen que los LLMs generativos con RAG pueden ayudar al reclutamiento para ensayos clínicos, y que su adopción real debe considerar tanto la eficiencia como el coste de cómputo."
               }
             ]
           }
@@ -1131,109 +809,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Humana·Ochsner\n사전승인 AI 시범 도입",
-          "body": "Humana와 Ochsner가 Epic서 AI 사전승인 자동화를 시범 운영한다.",
-          "mini_headline": "Humana·Ochsner, AI 사전승인 시험",
+          "headline": "LLMs가 진료 기록 읽고\n임상시험 후보 선별",
+          "body": "연구진이 환자 기록 서술을 읽고 임상시험 피험자를 고르는 LLMs를 만들었다.",
+          "mini_headline": "LLMs, 임상시험 후보 선별",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-                "cap": "Louisville, Ky.에 있는 건강보험사 Humana 본사."
+                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+                "cap": "Fig. 1"
               },
               {
                 "t": "p",
-                "x": "Humana가 Ochsner Health와 진행하는 새 시범 사업은 Louisiana 기반 의료 시스템인 Ochsner의 전자건강기록과 사전승인 업무 흐름에 AI를 넣어, 관련 임상 정보를 끌어와 Humana의 보장 정책과 비교함으로써 요청 과정을 대부분 자동화한다. Humana는 다른 의료 시스템들과도 논의 중이며, 내년 첫 분기에 새 기관으로 확대하는 것을 목표로 한다."
+                "x": "임상시험은 새 치료법을 검증하는 주된 방법이지만, 상당수가 피험자를 충분히 모집하지 못해 실패한다. 연구자들은 환자 기록을 직접 검토해 피험자를 찾는데, 이는 느리고 시간이 많이 드는 과정이다. 이 연구는 임상 서술을 활용해 피험자 선별을 돕는 대규모 언어 모델 개발을 목표로 한다."
               },
               {
                 "t": "p",
-                "x": "직원이 EHR에서 정보를 일일이 모으는 대신, Ochsner의 Epic 시스템 안의 AI가 사전승인에 필요한 데이터를 모으고 제출 전에 빠진 정보를 표시한다. Humana로 전송되면 Cohere Health의 AI가 서류를 Humana의 보장 정책과 대조하고, 기준을 충족한 요청은 자동으로 승인될 수 있다."
+                "x": "연구진은 긴 문서에서 LLMs가 겪는 ‘Lost in the Middle’ 문제를 줄이기 위해 원래의 긴 컨텍스트, 개체명 인식 기반 추출 요약, 검색 증강 생성(RAG)이라는 세 가지 전략을 비교했고, 2018 n2c2 Track 1 벤치마크 데이터셋으로 평가했다."
               },
               {
                 "t": "p",
-                "x": "시범 사업은 현재 근골격계 수술, 통증 주사, 척수 자극기, 진단용 심도자술을 대상으로 하며 Ochsner에서만 운영 중이다. Humana는 Epic의 보험자 플랫폼을 통해 이미 전자 사전승인을 쓰는 의료 시스템을 우선 대상으로 삼을 계획이다."
+                "x": "RAG를 적용한 MedGemma-27B-it 모델이 91.2%로 가장 높은 micro-F1 점수를 기록했다. 전체 노트를 쓸 때보다 결정당 지연 시간을 47%, 총 GPU-hours를 61% 줄였다. 저자들은 RAG를 갖춘 생성형 LLMs가 임상시험 모집을 도울 수 있으며, 실제 도입 시 효율과 컴퓨팅 비용을 함께 고려해야 한다고 결론지었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "HumanaとOchsner\n事前承認にAIを試験導入",
-          "body": "HumanaとOchsnerはEpic上で事前承認をほぼ自動化するAIを試験中だ。",
-          "mini_headline": "HumanaとOchsner、AI事前承認を試行",
+          "headline": "LLMsが診療記録を読み\n臨床試験候補を選別",
+          "body": "研究者らは、患者記録の臨床記述を読んで臨床試験の対象者を選別するLLMsを構築した。",
+          "mini_headline": "LLMsが臨床試験候補を選別",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-                "cap": "Louisville, Ky.にある医療保険会社Humanaの本社。"
+                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+                "cap": "Fig. 1"
               },
               {
                 "t": "p",
-                "x": "HumanaがOchsner Healthと始めた新たな試験事業では、Louisianaを拠点とする同システムの電子カルテと事前承認ワークフローにAIを組み込み、関連する臨床情報を抽出してHumanaの保険適用方針と照合することで、申請プロセスの大部分を自動化する。Humanaは他の医療システムとも協議しており、来年の第一四半期に新たな拠点への展開を目指している。"
+                "x": "臨床試験は新しい治療法を検証する主な手段だが、十分な被験者を集められずに失敗するものが多い。研究者は患者の記録を手作業で確認して被験者を探しており、時間と手間のかかる作業になっている。本研究は、臨床記述を用いて被験者のスクリーニングを支援する大規模言語モデルの開発を目指す。"
               },
               {
                 "t": "p",
-                "x": "スタッフがEHRから手作業で情報をまとめる代わりに、OchsnerのEpicシステム内のAIが事前承認に必要なデータを集め、提出前に不足情報を指摘する。Humanaに送られると、Cohere HealthのAIが書類をHumanaの保険適用方針と照合し、基準を満たす申請は自動承認され得る。"
+                "x": "研究者らは、長文書でLLMsが抱える「Lost in the Middle」問題を緩和する三つの戦略、すなわち元の長文コンテキスト、固有表現認識に基づく抽出型要約、検索拡張生成(RAG)を比較し、2018 n2c2 Track 1 ベンチマークデータセットで評価した。"
               },
               {
                 "t": "p",
-                "x": "試験事業は現在、筋骨格系の手術、疼痛治療の注射、脊髄刺激装置、診断目的の心臓カテーテル検査を対象とし、Ochsnerでのみ稼働している。HumanaはEpicの支払者向けプラットフォームを通じてすでに電子事前承認を利用しているシステムを優先する。"
+                "x": "RAGを用いたMedGemma-27B-it モデルが91.2%と最高のmicro-F1スコアを達成した。ノート全文を使う場合と比べ、判断ごとの遅延を47%、総GPU-hoursを61%削減した。著者らは、RAGを備えた生成型LLMsが臨床試験の被験者募集を支援でき、実運用では効率と計算コストの両方を考慮すべきだと結論づけた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Humana与Ochsner\n试点AI事前授权",
-          "body": "Humana与Ochsner Health正试点AI，在Epic流程中大幅自动化事前授权。",
-          "mini_headline": "Humana与Ochsner试点AI事前授权",
+          "headline": "LLMs读取临床记录\n筛选试验候选人",
+          "body": "研究人员构建了能读取病历中临床叙述、为临床试验筛选受试者的LLMs。",
+          "mini_headline": "LLMs筛选试验候选人",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-                "cap": "位于Louisville, Ky.的医疗保险公司Humana总部。"
+                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+                "cap": "Fig. 1"
               },
               {
                 "t": "p",
-                "x": "Humana与Ochsner Health开展的一项新试点，在这家总部位于Louisiana的医疗系统的电子健康记录和事前授权流程中使用AI，提取相关临床信息并与Humana的承保政策比对，使申请流程在很大程度上实现自动化。Humana正与其他医疗系统洽谈，目标是在明年第一季度推广到新站点。"
+                "x": "临床试验是检验新疗法的主要途径，但许多试验因无法招募足够受试者而失败。研究者需人工查阅患者记录来识别受试者，过程缓慢且耗时。本研究旨在开发大语言模型，利用临床叙述辅助受试者筛选。"
               },
               {
                 "t": "p",
-                "x": "员工无需再从EHR中手动汇总信息，Ochsner的Epic系统中的AI会整理事前授权所需数据，并在提交前标出缺失信息。提交给Humana后，Cohere Health的AI会将文件与Humana的承保政策比对，符合标准的申请可自动获批。"
+                "x": "研究人员比较了三种缓解LLMs在长文档上“Lost in the Middle”问题的策略：原始长上下文、基于命名实体识别的抽取式摘要，以及检索增强生成(RAG)，并在2018 n2c2 Track 1 基准数据集上进行评估。"
               },
               {
                 "t": "p",
-                "x": "该试点目前涵盖肌肉骨骼手术、疼痛注射、脊髓刺激器和诊断性心导管检查，且仅在Ochsner上线。Humana将优先考虑已通过Epic支付方平台使用电子事前授权的医疗系统。"
+                "x": "采用RAG的MedGemma-27B-it 取得了最佳micro-F1分数91.2%。与使用完整笔记相比，它将每次决策的延迟降低47%，总GPU-hours减少61%。作者总结称，结合RAG的生成式LLMs可辅助临床试验招募，实际应用时应同时考虑效率和计算成本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Humana y Ochsner prueban AI\npara la autorización previa",
-          "body": "Humana y Ochsner Health prueban una AI que automatiza en gran parte las solicitudes de autorización previa en Epic.",
-          "mini_headline": "Humana y Ochsner prueban AI en autorizaciones",
+          "headline": "Los LLMs leen notas clínicas\ny criban candidatos a ensayos",
+          "body": "Investigadores crearon LLMs que leen narrativas clínicas de los historiales para cribar sujetos de ensayos clínicos.",
+          "mini_headline": "LLMs para cribar candidatos a ensayos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/jUyV-lgdsdhBRD7u8VmMpRfZieiJmWzWxih3cJ1-iFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc3MjUwODcxX0h1bWFuYV9yZXNpemVkLmpwZw==.webp",
-                "cap": "Sede de la aseguradora de salud Humana en Louisville, Ky."
+                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+                "cap": "Fig. 1"
               },
               {
                 "t": "p",
-                "x": "Un nuevo piloto de Humana con Ochsner Health usa AI en el historial clínico electrónico y el flujo de autorización previa del sistema con sede en Louisiana para extraer información clínica relevante y compararla con las políticas de cobertura de Humana, lo que automatiza en gran parte el proceso de solicitud. Humana mantiene conversaciones con otros sistemas y apunta a extenderlo a nuevos centros en el primer trimestre del próximo año."
+                "x": "Los ensayos clínicos son la principal vía para probar nuevos tratamientos, pero muchos fracasan porque no logran reclutar suficientes sujetos. Los investigadores revisan manualmente los historiales de los pacientes para identificar sujetos, un proceso lento y laborioso. Este estudio busca desarrollar modelos de lenguaje grandes que ayuden a cribar sujetos a partir de narrativas clínicas."
               },
               {
                 "t": "p",
-                "x": "En lugar de que el personal reúna a mano la información de su EHR, la AI del sistema Epic de Ochsner compila los datos necesarios para una autorización previa y señala la información faltante antes del envío. Una vez enviada a Humana, la AI de Cohere Health compara la documentación con las políticas de cobertura de Humana, y las solicitudes que cumplen los criterios pueden aprobarse automáticamente."
+                "x": "Los investigadores compararon tres estrategias para mitigar el problema “Lost in the Middle” de los LLMs en documentos largos: el contexto largo original, el resumen extractivo basado en reconocimiento de entidades nombradas y la generación aumentada por recuperación (RAG), evaluadas con el conjunto de datos de referencia 2018 n2c2 Track 1."
               },
               {
                 "t": "p",
-                "x": "Por ahora, el piloto abarca cirugías musculoesqueléticas, inyecciones para el dolor, estimuladores de la médula espinal y cateterismo cardíaco diagnóstico, y solo funciona en Ochsner. Humana dará prioridad a los sistemas que ya usan la autorización previa electrónica a través de la plataforma para pagadores de Epic."
+                "x": "MedGemma-27B-it con RAG logró la mejor puntuación micro-F1, del 91.2%. Frente al uso de las notas completas, reduce la latencia por decisión en un 47% y el total de GPU-hours en un 61%. Los autores concluyen que los LLMs generativos con RAG pueden ayudar al reclutamiento para ensayos clínicos, y que su adopción real debe considerar tanto la eficiencia como el coste de cómputo."
               }
             ]
           }
@@ -1241,164 +919,201 @@
       }
     },
     {
-      "id": "ava-vaccination-assistant-rct",
+      "id": "darpa-triage-challenge-robots",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 전화 비서가\n고령 환자 접종 이끈다",
-      "body": "독일 RCT에서 AI 상담은 독감 접종을 14.6, 간호사는 11.6포인트 높였다.",
-      "mini_headline": "AI 전화 상담, 접종 의향 높여",
+      "headline": "로봇개·드론, DARPA\n트리아지 챌린지 우승",
+      "body": "사람과 로봇개·드론을 묶은 대학팀이 DARPA 재난 트리아지 챌린지에서 우승했다.",
+      "mini_headline": "로봇, DARPA 트리아지 우승",
       "tool": "Medicine",
-      "source": "Scientific Reports",
-      "url": "https://www.nature.com/articles/s41598-026-80800-x",
-      "accent": "#2ec5c5",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "60세 이상의 계절 인플루엔자 예방접종률은 아직 부족하다. 60세 이상 일차 진료 환자 약 20%에게서는 경도인지장애(MCI) 증상이 나타난다. 연구진은 독일 일차 진료 기관 다섯 곳에서 무작위 대조 예비 연구를 진행해, 검색 증강 생성을 붙인 음성 기반 LLM인 AI-supported 예방접종 비서(AVA)를 평가했다."
+            "t": "img",
+            "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+            "cap": "Credit: DARPA | Paul Flacks"
           },
           {
             "t": "p",
-            "x": "중재군은 AVA와 전화로 예방접종 상담을 했고, 대조군은 일차 진료 간호사와 전화 상담을 했다. 참여자 93명은 평균 74.9세였고 41%가 남성이었다."
+            "x": "DARPA Triage Challenge는 사상자를 찾아 부상 정도를 평가하고, 인간 의료진이 누구부터 구할지 판단하도록 돕는 드론과 지상 로봇을 겨루는 대회였다. $1.5 million 대상은 맞춤형 드론과 Boston Dynamics의 Spot 로봇개 세 대를 묶은 University of Maryland 팀 RoboScout가 차지했다. 결선은 2026년 11월 5일부터 13일까지 텍사스주 College Station 인근 Disaster City에서 열렸다."
+          },
+          {
+            "t": "p",
+            "x": "드론은 사상자마다 색깔 핀을 찍어 현장 지도를 그리고, Spot 로봇개는 건물 안과 차량 아래를 뒤진다. 한 로봇개는 두 미터 떨어진 곳에서 4K 카메라로 피부색 변화를 읽어 심박수를 잰다. 모은 정보는 모두 실제 외상 통계로 학습한 팀의 트리아지 AI ‘Morty’로 들어간다."
           },
           {
             "t": "img",
-            "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
-            "cap": "예비 연구의 연구 흐름도."
+            "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+            "cap": "대회 기간 로봇들은 인간 의료진과 함께 움직였다. Credit: DARPA | Paul Flacks"
           },
           {
             "t": "p",
-            "x": "AVA와 대화한 뒤 Complacency(안일함) 점수가 나아졌다(평균 차이 = 0.89; 95% CI [0.24;1.54]). 계절 인플루엔자 접종률은 중재군에서 14.6% 포인트(34.1%에서 48.8%로), 대조군에서 11.6% 포인트(51.2%에서 62.8%로) 높아졌다(이중차분, 3.0% 포인트)."
-          },
-          {
-            "t": "p",
-            "x": "이번 예비 연구로 AVA가 MCI가 있는 60세 이상 일차 진료 환자의 접종 준비도와 접종률을 높일 수 있다는 탐색적 근거가 나왔다. 확증 연구가 필요하고, 후속 확증 시험은 이미 진행 중이다(DRKS00038562)."
+            "x": "RoboScout와 의료진은 사상자를 하나도 빠짐없이 찾았지만, 의료진만으로는 절반가량을 찾는 데 그쳤다. 팀은 회차마다 40퍼센트 가까이를 수동 조종으로 진행했다. Derek Paley는 “자율 운용이라도 사람의 감독이 필요하다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI phone assistant nudges older\npatients toward vaccination",
-          "body": "In a German primary-care RCT, AI phone counselling raised flu vaccination 14.6 points vs 11.6 for nurses.",
-          "mini_headline": "AI caller lifts vaccine readiness",
+          "headline": "Robot dogs and drones win\nDARPA's triage challenge",
+          "body": "A university team pairing people with robot dogs and drones won DARPA's disaster Triage Challenge.",
+          "mini_headline": "Robots win\nDARPA triage",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Vaccination rates against seasonal influenza in persons above 60 years are insufficient. Around 20% of primary care patients above 60 years of age show symptoms of mild cognitive impairment (MCI). This randomized controlled pilot study, conducted in five German primary care practices, assessed an AI-supported vaccination assistant (AVA), a voice-based LLM with retrieval-augmented generation."
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+                "cap": "Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "The intervention group received telephone-based vaccination counseling via AVA, whereas the control group received telephone-based counseling via primary care nurses. The mean age of the 93 participants was 74.9 years and 41% were male."
+                "x": "The DARPA Triage Challenge asked teams to build drones and ground robots that could find casualties, assess their injuries, and help human medics decide who to save first. The $1.5 million grand prize went to RoboScout, a University of Maryland team that paired custom drones with three Boston Dynamics Spot robot dogs. The finals ran at Disaster City near College Station, Texas, from November 5 to 13, 2026."
+              },
+              {
+                "t": "p",
+                "x": "Drones map the scene with color-coded pins for each casualty; the Spot dogs search inside buildings and under vehicles. A dog reads heart rate from skin-tone fluctuations with a 4K camera from two meters away. Everything goes into the team’s triage AI, Morty, trained on real-world trauma statistics."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
-                "cap": "Study flowchart of the pilot study."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+                "cap": "Robots worked alongside human medics during the competition. Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "The interaction with AVA improved Complacency (mean difference = 0.89; 95% CI [0.24;1.54]). Seasonal influenza vaccination increased by 14.6% points in the intervention group (34.1% to 48.8%) and 11.6% points in the control group (51.2% to 62.8%; difference-in-differences, 3.0% points)."
-              },
-              {
-                "t": "p",
-                "x": "This pilot study provides exploratory evidence that AVA may improve vaccination readiness and vaccination rates in primary care patients above 60 with MCI. Confirmatory research is needed; the subsequent confirmatory trial is ongoing (DRKS00038562)."
+                "x": "RoboScout and its medics found every casualty; medics working alone found only about half. The team used manual control for nearly 40 percent of each run. “Human supervision is required, even for autonomous operation,” said Derek Paley."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 전화 비서가\n고령 환자 접종 이끈다",
-          "body": "독일 RCT에서 AI 상담은 독감 접종을 14.6, 간호사는 11.6포인트 높였다.",
-          "mini_headline": "AI 전화 상담, 접종 의향 높여",
+          "headline": "로봇개·드론, DARPA\n트리아지 챌린지 우승",
+          "body": "사람과 로봇개·드론을 묶은 대학팀이 DARPA 재난 트리아지 챌린지에서 우승했다.",
+          "mini_headline": "로봇, DARPA 트리아지 우승",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "60세 이상의 계절 인플루엔자 예방접종률은 아직 부족하다. 60세 이상 일차 진료 환자 약 20%에게서는 경도인지장애(MCI) 증상이 나타난다. 연구진은 독일 일차 진료 기관 다섯 곳에서 무작위 대조 예비 연구를 진행해, 검색 증강 생성을 붙인 음성 기반 LLM인 AI-supported 예방접종 비서(AVA)를 평가했다."
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+                "cap": "Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "중재군은 AVA와 전화로 예방접종 상담을 했고, 대조군은 일차 진료 간호사와 전화 상담을 했다. 참여자 93명은 평균 74.9세였고 41%가 남성이었다."
+                "x": "DARPA Triage Challenge는 사상자를 찾아 부상 정도를 평가하고, 인간 의료진이 누구부터 구할지 판단하도록 돕는 드론과 지상 로봇을 겨루는 대회였다. $1.5 million 대상은 맞춤형 드론과 Boston Dynamics의 Spot 로봇개 세 대를 묶은 University of Maryland 팀 RoboScout가 차지했다. 결선은 2026년 11월 5일부터 13일까지 텍사스주 College Station 인근 Disaster City에서 열렸다."
+              },
+              {
+                "t": "p",
+                "x": "드론은 사상자마다 색깔 핀을 찍어 현장 지도를 그리고, Spot 로봇개는 건물 안과 차량 아래를 뒤진다. 한 로봇개는 두 미터 떨어진 곳에서 4K 카메라로 피부색 변화를 읽어 심박수를 잰다. 모은 정보는 모두 실제 외상 통계로 학습한 팀의 트리아지 AI ‘Morty’로 들어간다."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
-                "cap": "예비 연구의 연구 흐름도."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+                "cap": "대회 기간 로봇들은 인간 의료진과 함께 움직였다. Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "AVA와 대화한 뒤 Complacency(안일함) 점수가 나아졌다(평균 차이 = 0.89; 95% CI [0.24;1.54]). 계절 인플루엔자 접종률은 중재군에서 14.6% 포인트(34.1%에서 48.8%로), 대조군에서 11.6% 포인트(51.2%에서 62.8%로) 높아졌다(이중차분, 3.0% 포인트)."
-              },
-              {
-                "t": "p",
-                "x": "이번 예비 연구로 AVA가 MCI가 있는 60세 이상 일차 진료 환자의 접종 준비도와 접종률을 높일 수 있다는 탐색적 근거가 나왔다. 확증 연구가 필요하고, 후속 확증 시험은 이미 진행 중이다(DRKS00038562)."
+                "x": "RoboScout와 의료진은 사상자를 하나도 빠짐없이 찾았지만, 의료진만으로는 절반가량을 찾는 데 그쳤다. 팀은 회차마다 40퍼센트 가까이를 수동 조종으로 진행했다. Derek Paley는 “자율 운용이라도 사람의 감독이 필요하다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI電話アシスタントが\n高齢患者の接種を後押し",
-          "body": "ドイツのRCTで、AI電話相談は接種率を14.6ポイント、看護師は11.6ポイント上げた。",
-          "mini_headline": "AI電話相談が接種意欲を高める",
+          "headline": "ロボット犬とドローン\nDARPAトリアージで優勝",
+          "body": "人とロボット犬、ドローンを組んだ大学チームがDARPAの災害トリアージ競技で優勝した。",
+          "mini_headline": "ロボットがDARPAトリアージで優勝",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "60歳以上の季節性インフルエンザのワクチン接種率は不十分だ。60歳以上のプライマリケア患者の約20%に軽度認知障害（MCI）の症状がみられる。ドイツの五つのプライマリケア診療所で行われたこのランダム化比較パイロット研究は、検索拡張生成を備えた音声ベースのLLMであるAI-supportedワクチン接種アシスタント（AVA）を評価した。"
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+                "cap": "Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "介入群はAVAによる電話でのワクチン接種相談を、対照群はプライマリケア看護師による電話相談を受けた。参加者93人の平均年齢は74.9歳で、41%が男性だった。"
+                "x": "DARPA Triage Challengeは、負傷者を見つけ、けがの程度を評価し、人間の医療者が誰を先に救うかを判断する手助けをするドローンと地上ロボットの開発を各チームに求めた。賞金$1.5 million の大賞は、独自ドローンとBoston DynamicsのSpotロボット犬三台を組み合わせたUniversity of MarylandのチームRoboScoutが獲得した。決勝は2026年11月5日から13日まで、テキサス州College Station近郊のDisaster Cityで行われた。"
+              },
+              {
+                "t": "p",
+                "x": "ドローンは負傷者ごとに色分けしたピンで現場を地図化し、Spotロボット犬は建物内や車両の下を捜索する。ロボット犬の一台は二メートル離れた場所から4K カメラで肌の色の変動を捉え、心拍数を読み取る。すべての情報は、実際の外傷統計で学習したチームのトリアージAI「Morty」に送られる。"
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
-                "cap": "パイロット研究のフローチャート。"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+                "cap": "競技中、ロボットは人間の医療者と協働した。Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "AVAとの対話によりComplacency（油断）が改善した（平均差 = 0.89; 95% CI [0.24;1.54]）。季節性インフルエンザの接種率は介入群で14.6%ポイント（34.1%から48.8%）、対照群で11.6%ポイント（51.2%から62.8%）上昇した（差の差、3.0%ポイント）。"
+                "x": "RoboScoutと医療者は負傷者を全員見つけたが、医療者だけでは約半数しか見つけられなかった。チームは各回の40パーセント近くを手動操作で行った。「自律運用であっても人間の監督は必要だ」とDerek Paleyは語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "机器狗与无人机\n赢得DARPA分诊挑战",
+          "body": "一支让人与机器狗、无人机协同的大学团队赢得了DARPA灾难分诊挑战赛。",
+          "mini_headline": "机器人赢得DARPA分诊赛",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+                "cap": "Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "本パイロット研究は、AVAがMCIのある60歳以上のプライマリケア患者で接種への準備性と接種率を改善し得るという探索的なエビデンスを示す。検証的研究が必要であり、後続の検証的試験が進行中だ（DRKS00038562）。"
+                "x": "DARPA Triage Challenge要求各队打造能够寻找伤员、评估伤情并帮助人类医护人员决定先救谁的无人机和地面机器人。$1.5 million 大奖由University of Maryland团队RoboScout获得，该队将定制无人机与三只Boston Dynamics Spot机器狗配合使用。决赛于2026年11月5日至13日在得克萨斯州College Station附近的Disaster City举行。"
+              },
+              {
+                "t": "p",
+                "x": "无人机为每名伤员标注颜色编码的图钉来绘制现场地图；Spot机器狗则在建筑物内和车辆下方搜索。一只机器狗可在两米外用4K 摄像头通过肤色波动读取心率。所有信息都会汇入该队以真实创伤统计数据训练的分诊AI“Morty”。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+                "cap": "比赛期间，机器人与人类医护人员协同工作。Credit: DARPA | Paul Flacks"
+              },
+              {
+                "t": "p",
+                "x": "RoboScout及其医护人员找到了全部伤员；仅靠医护人员只找到约一半。该队在每轮中有近40%的时间采用手动控制。Derek Paley表示：“即使是自主运行，也需要人类监督。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un asistente telefónico de AI\nimpulsa a mayores a vacunarse",
-          "body": "En un RCT alemán, la AI telefónica subió la vacunación antigripal 14.6 puntos, frente a 11.6 con enfermeras.",
-          "mini_headline": "Una AI telefónica mejora la disposición a vacunarse",
+          "headline": "Perros robot y drones ganan\nel Triage Challenge de DARPA",
+          "body": "Un equipo universitario que combinó personas, perros robot y drones ganó el Triage Challenge de DARPA para desastres.",
+          "mini_headline": "Robots ganan el triaje de DARPA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Las tasas de vacunación contra la gripe estacional en personas mayores de 60 años son insuficientes. Alrededor del 20% de los pacientes de atención primaria mayores de 60 años muestran síntomas de deterioro cognitivo leve (MCI). Este estudio piloto controlado y aleatorizado, realizado en cinco consultas de atención primaria alemanas, evaluó un asistente de vacunación AI-supported (AVA), un LLM basado en voz con generación aumentada por recuperación."
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+                "cap": "Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "El grupo de intervención recibió asesoramiento telefónico sobre vacunación a través de AVA, mientras que el grupo de control recibió asesoramiento telefónico de enfermeras de atención primaria. La edad media de los 93 participantes fue de 74.9 años y el 41% eran hombres."
+                "x": "El DARPA Triage Challenge pidió a los equipos construir drones y robots terrestres capaces de encontrar víctimas, evaluar sus lesiones y ayudar a los sanitarios humanos a decidir a quién salvar primero. El gran premio de $1.5 million fue para RoboScout, un equipo de la University of Maryland que combinó drones propios con tres perros robot Spot de Boston Dynamics. La final se celebró en Disaster City, cerca de College Station, Texas, del 5 al 13 de noviembre de 2026."
+              },
+              {
+                "t": "p",
+                "x": "Los drones cartografían la escena con marcadores de colores para cada víctima; los perros Spot buscan dentro de edificios y bajo vehículos. Un perro lee la frecuencia cardiaca a partir de fluctuaciones del tono de piel con una cámara 4K desde dos metros de distancia. Todo se envía a la AI de triaje del equipo, Morty, entrenada con estadísticas reales de traumatismos."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
-                "cap": "Diagrama de flujo del estudio piloto."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+                "cap": "Los robots trabajaron junto a sanitarios humanos durante la competición. Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "La interacción con AVA mejoró la Complacency (diferencia media = 0.89; 95% CI [0.24;1.54]). La vacunación contra la gripe estacional aumentó 14.6% puntos en el grupo de intervención (del 34.1% al 48.8%) y 11.6% puntos en el grupo de control (del 51.2% al 62.8%; diferencia en diferencias, 3.0% puntos)."
-              },
-              {
-                "t": "p",
-                "x": "Este estudio piloto aporta evidencia exploratoria de que AVA podría mejorar la disposición a vacunarse y las tasas de vacunación en pacientes de atención primaria mayores de 60 años con MCI. Se necesita investigación confirmatoria; el ensayo confirmatorio posterior está en curso (DRKS00038562)."
+                "x": "RoboScout y sus sanitarios encontraron a todas las víctimas; los sanitarios que trabajaron solos hallaron solo cerca de la mitad. El equipo usó control manual durante casi el 40 por ciento de cada recorrido. “La supervisión humana es necesaria, incluso para la operación autónoma”, dijo Derek Paley."
               }
             ]
           }
@@ -1406,101 +1121,465 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 전화 비서가\n고령 환자 접종 이끈다",
-          "body": "독일 RCT에서 AI 상담은 독감 접종을 14.6, 간호사는 11.6포인트 높였다.",
-          "mini_headline": "AI 전화 상담, 접종 의향 높여",
+          "headline": "로봇개·드론, DARPA\n트리아지 챌린지 우승",
+          "body": "사람과 로봇개·드론을 묶은 대학팀이 DARPA 재난 트리아지 챌린지에서 우승했다.",
+          "mini_headline": "로봇, DARPA 트리아지 우승",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "60세 이상의 계절 인플루엔자 예방접종률은 충분하지 않다. 60세 이상 일차 진료 환자의 약 20%는 경도인지장애(MCI) 증상을 보인다. 독일의 일차 진료 기관 다섯 곳에서 진행한 이 무작위 대조 예비 연구는 검색 증강 생성을 갖춘 음성 기반 LLM인 AI-supported 예방접종 비서(AVA)를 평가했다."
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+                "cap": "Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "중재군은 AVA를 통해 전화 예방접종 상담을 받았고, 대조군은 일차 진료 간호사에게 전화 상담을 받았다. 참여자 93명의 평균 나이는 74.9세였고 41%가 남성이었다."
+                "x": "DARPA Triage Challenge는 사상자를 찾고 부상 정도를 평가하며 인간 의료진이 누구를 먼저 구할지 판단하도록 돕는 드론과 지상 로봇을 만드는 과제였다. $1.5 million 대상은 맞춤형 드론과 Boston Dynamics의 Spot 로봇개 세 대를 짝지은 University of Maryland 팀 RoboScout에 돌아갔다. 결선은 2026년 11월 5일부터 13일까지 텍사스주 College Station 인근 Disaster City에서 열렸다."
+              },
+              {
+                "t": "p",
+                "x": "드론은 사상자마다 색으로 구분한 핀을 찍어 현장 지도를 만들고, Spot 로봇개는 건물 안과 차량 아래를 수색한다. 로봇개 한 마리는 두 미터 떨어진 곳에서 4K 카메라로 피부색 변화를 읽어 심박수를 잰다. 모든 정보는 실제 외상 통계로 학습한 팀의 트리아지 AI ‘Morty’로 들어간다."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
-                "cap": "예비 연구의 연구 흐름도."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+                "cap": "대회 기간 로봇들은 인간 의료진과 함께 활동했다. Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "AVA와의 상호작용은 Complacency(안일함)를 개선했다(평균 차이 = 0.89; 95% CI [0.24;1.54]). 계절 인플루엔자 접종률은 중재군에서 14.6% 포인트(34.1%에서 48.8%로), 대조군에서 11.6% 포인트(51.2%에서 62.8%로) 높아졌다(이중차분, 3.0% 포인트)."
-              },
-              {
-                "t": "p",
-                "x": "이 예비 연구는 AVA가 MCI가 있는 60세 이상 일차 진료 환자의 접종 준비도와 접종률을 높일 수 있다는 탐색적 근거를 제시한다. 확증 연구가 필요하며, 후속 확증 시험이 진행 중이다(DRKS00038562)."
+                "x": "RoboScout와 의료진은 사상자를 모두 찾아냈지만, 의료진만으로는 약 절반을 찾는 데 그쳤다. 팀은 매 회차의 40퍼센트 가까이를 수동 조종으로 진행했다. Derek Paley는 “자율 운용이라도 사람의 감독이 필요하다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI電話アシスタントが\n高齢患者の接種を後押し",
-          "body": "ドイツのRCTで、AI電話相談は接種率を14.6ポイント、看護師は11.6ポイント上げた。",
-          "mini_headline": "AI電話相談が接種意欲を高める",
+          "headline": "ロボット犬とドローン\nDARPAトリアージで優勝",
+          "body": "人とロボット犬、ドローンを組んだ大学チームがDARPAの災害トリアージ競技で優勝した。",
+          "mini_headline": "ロボットがDARPAトリアージで優勝",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "60歳以上の季節性インフルエンザのワクチン接種率は不十分だ。60歳以上のプライマリケア患者の約20%に軽度認知障害（MCI）の症状がみられる。ドイツの五つのプライマリケア診療所で行われたこのランダム化比較パイロット研究は、検索拡張生成を備えた音声ベースのLLMであるAI-supportedワクチン接種アシスタント（AVA）を評価した。"
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+                "cap": "Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "介入群はAVAによる電話でのワクチン接種相談を、対照群はプライマリケア看護師による電話相談を受けた。参加者93人の平均年齢は74.9歳で、41%が男性だった。"
+                "x": "DARPA Triage Challengeは、負傷者を見つけ、けがの程度を評価し、人間の医療者が誰を先に救うかを判断する手助けをするドローンと地上ロボットの開発を各チームに求めた。賞金$1.5 million の大賞は、独自ドローンとBoston DynamicsのSpotロボット犬三台を組み合わせたUniversity of MarylandのチームRoboScoutが獲得した。決勝は2026年11月5日から13日まで、テキサス州College Station近郊のDisaster Cityで行われた。"
+              },
+              {
+                "t": "p",
+                "x": "ドローンは負傷者ごとに色分けしたピンで現場を地図化し、Spotロボット犬は建物内や車両の下を捜索する。ロボット犬の一台は二メートル離れた場所から4K カメラで肌の色の変動を捉え、心拍数を読み取る。すべての情報は、実際の外傷統計で学習したチームのトリアージAI「Morty」に送られる。"
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
-                "cap": "パイロット研究のフローチャート。"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+                "cap": "競技中、ロボットは人間の医療者と協働した。Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "AVAとの対話によりComplacency（油断）が改善した（平均差 = 0.89; 95% CI [0.24;1.54]）。季節性インフルエンザの接種率は介入群で14.6%ポイント（34.1%から48.8%）、対照群で11.6%ポイント（51.2%から62.8%）上昇した（差の差、3.0%ポイント）。"
+                "x": "RoboScoutと医療者は負傷者を全員見つけたが、医療者だけでは約半数しか見つけられなかった。チームは各回の40パーセント近くを手動操作で行った。「自律運用であっても人間の監督は必要だ」とDerek Paleyは語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "机器狗与无人机\n赢得DARPA分诊挑战",
+          "body": "一支让人与机器狗、无人机协同的大学团队赢得了DARPA灾难分诊挑战赛。",
+          "mini_headline": "机器人赢得DARPA分诊赛",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+                "cap": "Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "本パイロット研究は、AVAがMCIのある60歳以上のプライマリケア患者で接種への準備性と接種率を改善し得るという探索的なエビデンスを示す。検証的研究が必要であり、後続の検証的試験が進行中だ（DRKS00038562）。"
+                "x": "DARPA Triage Challenge要求各队打造能够寻找伤员、评估伤情并帮助人类医护人员决定先救谁的无人机和地面机器人。$1.5 million 大奖由University of Maryland团队RoboScout获得，该队将定制无人机与三只Boston Dynamics Spot机器狗配合使用。决赛于2026年11月5日至13日在得克萨斯州College Station附近的Disaster City举行。"
+              },
+              {
+                "t": "p",
+                "x": "无人机为每名伤员标注颜色编码的图钉来绘制现场地图；Spot机器狗则在建筑物内和车辆下方搜索。一只机器狗可在两米外用4K 摄像头通过肤色波动读取心率。所有信息都会汇入该队以真实创伤统计数据训练的分诊AI“Morty”。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+                "cap": "比赛期间，机器人与人类医护人员协同工作。Credit: DARPA | Paul Flacks"
+              },
+              {
+                "t": "p",
+                "x": "RoboScout及其医护人员找到了全部伤员；仅靠医护人员只找到约一半。该队在每轮中有近40%的时间采用手动控制。Derek Paley表示：“即使是自主运行，也需要人类监督。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un asistente telefónico de AI\nimpulsa a mayores a vacunarse",
-          "body": "En un RCT alemán, la AI telefónica subió la vacunación antigripal 14.6 puntos, frente a 11.6 con enfermeras.",
-          "mini_headline": "Una AI telefónica mejora la disposición a vacunarse",
+          "headline": "Perros robot y drones ganan\nel Triage Challenge de DARPA",
+          "body": "Un equipo universitario que combinó personas, perros robot y drones ganó el Triage Challenge de DARPA para desastres.",
+          "mini_headline": "Robots ganan el triaje de DARPA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Las tasas de vacunación contra la gripe estacional en personas mayores de 60 años son insuficientes. Alrededor del 20% de los pacientes de atención primaria mayores de 60 años muestran síntomas de deterioro cognitivo leve (MCI). Este estudio piloto controlado y aleatorizado, realizado en cinco consultas de atención primaria alemanas, evaluó un asistente de vacunación AI-supported (AVA), un LLM basado en voz con generación aumentada por recuperación."
+                "t": "img",
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+                "cap": "Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "El grupo de intervención recibió asesoramiento telefónico sobre vacunación a través de AVA, mientras que el grupo de control recibió asesoramiento telefónico de enfermeras de atención primaria. La edad media de los 93 participantes fue de 74.9 años y el 41% eran hombres."
+                "x": "El DARPA Triage Challenge pidió a los equipos construir drones y robots terrestres capaces de encontrar víctimas, evaluar sus lesiones y ayudar a los sanitarios humanos a decidir a quién salvar primero. El gran premio de $1.5 million fue para RoboScout, un equipo de la University of Maryland que combinó drones propios con tres perros robot Spot de Boston Dynamics. La final se celebró en Disaster City, cerca de College Station, Texas, del 5 al 13 de noviembre de 2026."
+              },
+              {
+                "t": "p",
+                "x": "Los drones cartografían la escena con marcadores de colores para cada víctima; los perros Spot buscan dentro de edificios y bajo vehículos. Un perro lee la frecuencia cardiaca a partir de fluctuaciones del tono de piel con una cámara 4K desde dos metros de distancia. Todo se envía a la AI de triaje del equipo, Morty, entrenada con estadísticas reales de traumatismos."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-026-80800-x/MediaObjects/41598_2026_80800_Fig1_HTML.png",
-                "cap": "Diagrama de flujo del estudio piloto."
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+                "cap": "Los robots trabajaron junto a sanitarios humanos durante la competición. Credit: DARPA | Paul Flacks"
               },
               {
                 "t": "p",
-                "x": "La interacción con AVA mejoró la Complacency (diferencia media = 0.89; 95% CI [0.24;1.54]). La vacunación contra la gripe estacional aumentó 14.6% puntos en el grupo de intervención (del 34.1% al 48.8%) y 11.6% puntos en el grupo de control (del 51.2% al 62.8%; diferencia en diferencias, 3.0% puntos)."
+                "x": "RoboScout y sus sanitarios encontraron a todas las víctimas; los sanitarios que trabajaron solos hallaron solo cerca de la mitad. El equipo usó control manual durante casi el 40 por ciento de cada recorrido. “La supervisión humana es necesaria, incluso para la operación autónoma”, dijo Derek Paley."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "mayo-cholangio-rna-subtyping",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Mayo 모델, 담관암\n아형 분류 간소화",
+      "body": "Mayo 모델이 RNA 측정 20개로 249명 담관암 아형을 약 84% 맞혔다.",
+      "mini_headline": "담관암 아형 분류 간소화",
+      "tool": "Medicine",
+      "source": "Mayo Clinic News Network",
+      "url": "https://newsnetwork.mayoclinic.org/discussion/new-machine-learning-method-could-make-cholangiocarcinoma-molecular-subtyping-faster-more-accessible/",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+            "cap": "Getty"
+          },
+          {
+            "t": "p",
+            "x": "Mayo Clinic 연구진이 담관암(cholangiocarcinoma)의 분자 아형을 가르는 방법을 내놨다. 이 방법을 쓰면 더 많은 환자 집단을 연구하고 더 효과적인 치료법을 찾기가 수월해질 수 있다. 연구 결과는 Mayo Clinic Proceedings에 실렸다."
+          },
+          {
+            "t": "p",
+            "x": "개념 증명 연구에서 모델은 Mayo Clinic과 중국 Fudan University에서 치료받은 환자 249명의 종양 데이터로, 기존에는 35,000개가 넘는 분자 측정값으로 밝혀내던 담관암 종양 유형을 RNA 측정값 20개로 근사했다. 정확도는 약 84%였다."
+          },
+          {
+            "t": "img",
+            "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+            "cap": "Rory Smoot, M.D."
+          },
+          {
+            "t": "p",
+            "x": "책임저자 Rory Smoot, M.D.는 “기존 정보를 단순화해 기관 간에 공유하도록 돕는 방법을 만들고 싶었다”고 말했다. 여러 연구 기관에서 널리 쓸 수 있을지는 추가 검증을 거쳐야 판단할 수 있다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Mayo model simplifies\nbile duct cancer subtyping",
+          "body": "Mayo's model using 20 RNA measurements approximated bile duct cancer subtypes with about 84% accuracy in 249 patients.",
+          "mini_headline": "Simpler bile duct\ncancer subtyping",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+                "cap": "Getty"
               },
               {
                 "t": "p",
-                "x": "Este estudio piloto aporta evidencia exploratoria de que AVA podría mejorar la disposición a vacunarse y las tasas de vacunación en pacientes de atención primaria mayores de 60 años con MCI. Se necesita investigación confirmatoria; el ensayo confirmatorio posterior está en curso (DRKS00038562)."
+                "x": "Mayo Clinic researchers developed a method to classify molecular subtypes of cholangiocarcinoma, or bile duct cancer, an approach that could make it easier for researchers to study larger groups of patients and discover more effective therapies. The study was published in Mayo Clinic Proceedings."
+              },
+              {
+                "t": "p",
+                "x": "In the proof-of-concept study, using tumor data from 249 patients treated at Mayo Clinic and Fudan University in China, the model used 20 RNA measurements to approximate cholangiocarcinoma tumor types previously identified using more than 35,000 molecular measurements. The model achieved about 84% accuracy."
+              },
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+                "cap": "Rory Smoot, M.D."
+              },
+              {
+                "t": "p",
+                "x": "“We wanted to develop a method to help simplify and share this existing information across institutions,” says senior author Rory Smoot, M.D. The method needs further validation before researchers can determine whether it can be used broadly across research institutions."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Mayo 모델, 담관암\n아형 분류 간소화",
+          "body": "Mayo 모델이 RNA 측정 20개로 249명 담관암 아형을 약 84% 맞혔다.",
+          "mini_headline": "담관암 아형 분류 간소화",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+                "cap": "Getty"
+              },
+              {
+                "t": "p",
+                "x": "Mayo Clinic 연구진이 담관암(cholangiocarcinoma)의 분자 아형을 가르는 방법을 내놨다. 이 방법을 쓰면 더 많은 환자 집단을 연구하고 더 효과적인 치료법을 찾기가 수월해질 수 있다. 연구 결과는 Mayo Clinic Proceedings에 실렸다."
+              },
+              {
+                "t": "p",
+                "x": "개념 증명 연구에서 모델은 Mayo Clinic과 중국 Fudan University에서 치료받은 환자 249명의 종양 데이터로, 기존에는 35,000개가 넘는 분자 측정값으로 밝혀내던 담관암 종양 유형을 RNA 측정값 20개로 근사했다. 정확도는 약 84%였다."
+              },
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+                "cap": "Rory Smoot, M.D."
+              },
+              {
+                "t": "p",
+                "x": "책임저자 Rory Smoot, M.D.는 “기존 정보를 단순화해 기관 간에 공유하도록 돕는 방법을 만들고 싶었다”고 말했다. 여러 연구 기관에서 널리 쓸 수 있을지는 추가 검증을 거쳐야 판단할 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Mayoのモデル\n胆管がん亜型分類を簡素化",
+          "body": "MayoのモデルはRNA測定20項目で249人の胆管がん亜型を約84%の精度で近似した。",
+          "mini_headline": "胆管がん亜型分類を簡素化",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+                "cap": "Getty"
+              },
+              {
+                "t": "p",
+                "x": "Mayo Clinicの研究者らは、胆管がん(cholangiocarcinoma)の分子亜型を分類する手法を開発した。研究者がより大きな患者集団を調べ、より効果的な治療法を見つけやすくなる可能性がある。研究はMayo Clinic Proceedingsに掲載された。"
+              },
+              {
+                "t": "p",
+                "x": "概念実証研究では、Mayo Clinicと中国のFudan Universityで治療を受けた患者249人の腫瘍データを用い、モデルは20のRNA測定値で、これまで35,000超の分子測定値で特定されていた胆管がんの腫瘍型を近似した。精度は約84%だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+                "cap": "Rory Smoot, M.D."
+              },
+              {
+                "t": "p",
+                "x": "「既存の情報を簡素化し、施設間で共有できるようにする手法を開発したかった」と、責任著者のRory Smoot, M.D.は述べる。研究機関全体で広く使えるかを判断するには、さらなる検証が必要だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Mayo模型简化\n胆管癌亚型分类",
+          "body": "Mayo模型用20项RNA测量值近似分出249名患者的胆管癌亚型，准确率约84%。",
+          "mini_headline": "胆管癌亚型分类更简便",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+                "cap": "Getty"
+              },
+              {
+                "t": "p",
+                "x": "Mayo Clinic研究人员开发出一种对胆管癌(cholangiocarcinoma)分子亚型进行分类的方法，这一方法可能让研究人员更容易研究更大规模的患者群体，并发现更有效的疗法。该研究发表于Mayo Clinic Proceedings。"
+              },
+              {
+                "t": "p",
+                "x": "在这项概念验证研究中，研究团队使用在Mayo Clinic和中国Fudan University接受治疗的249名患者的肿瘤数据，模型仅用20项RNA测量值，就近似还原了此前需借助超过35,000项分子测量值才能识别的胆管癌肿瘤类型。模型准确率约为84%。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+                "cap": "Rory Smoot, M.D."
+              },
+              {
+                "t": "p",
+                "x": "资深作者Rory Smoot, M.D.表示：“我们希望开发一种方法，帮助简化这些现有信息，并在各机构之间共享。”该方法还需进一步验证，研究人员才能确定它能否在各研究机构广泛使用。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un modelo de Mayo simplifica\nsubtipos de cáncer biliar",
+          "body": "Con 20 medidas de RNA, un modelo de Mayo acertó cerca del 84% de subtipos de cáncer biliar en 249 pacientes.",
+          "mini_headline": "Subtipado más simple\nde cáncer biliar",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+                "cap": "Getty"
+              },
+              {
+                "t": "p",
+                "x": "Investigadores de Mayo Clinic desarrollaron un método para clasificar subtipos moleculares del colangiocarcinoma, o cáncer de vías biliares, un enfoque que podría facilitar a los investigadores el estudio de grupos más grandes de pacientes y el descubrimiento de terapias más eficaces. El estudio se publicó en Mayo Clinic Proceedings."
+              },
+              {
+                "t": "p",
+                "x": "En el estudio de prueba de concepto, con datos tumorales de 249 pacientes tratados en Mayo Clinic y en la Fudan University de China, el modelo utilizó 20 mediciones de RNA para aproximar los tipos tumorales de colangiocarcinoma identificados previamente con más de 35,000 mediciones moleculares. El modelo alcanzó una precisión de cerca del 84%."
+              },
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+                "cap": "Rory Smoot, M.D."
+              },
+              {
+                "t": "p",
+                "x": "“Queríamos desarrollar un método que ayudara a simplificar y compartir esta información existente entre instituciones”, afirma el autor principal, Rory Smoot, M.D. El método necesita más validación antes de que los investigadores puedan determinar si puede usarse ampliamente entre instituciones de investigación."
               }
             ]
           }
         }
       },
-      "i18n_status": {
-        "zh": "fallback"
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Mayo 모델, 담관암\n아형 분류 간소화",
+          "body": "Mayo 모델은 RNA 측정 20개로 249명 담관암 아형을 약 84% 맞혔다.",
+          "mini_headline": "담관암 아형 분류 간소화",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+                "cap": "Getty"
+              },
+              {
+                "t": "p",
+                "x": "Mayo Clinic 연구진은 담관암(cholangiocarcinoma)의 분자 아형을 분류하는 방법을 개발했다. 이 접근법은 연구자들이 더 많은 환자 집단을 연구하고 더 효과적인 치료법을 찾는 일을 수월하게 할 수 있다. 연구 결과는 Mayo Clinic Proceedings에 실렸다."
+              },
+              {
+                "t": "p",
+                "x": "개념 증명 연구에서 모델은 Mayo Clinic과 중국 Fudan University에서 치료받은 환자 249명의 종양 데이터를 활용해, RNA 측정값 20개로 기존에 35,000개가 넘는 분자 측정값으로 밝혀낸 담관암 종양 유형을 근사했다. 모델의 정확도는 약 84%였다."
+              },
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+                "cap": "Rory Smoot, M.D."
+              },
+              {
+                "t": "p",
+                "x": "책임저자 Rory Smoot, M.D.는 “기존 정보를 단순화해 기관 간에 공유하도록 돕는 방법을 만들고 싶었다”고 말했다. 연구 기관 전반에 널리 쓸 수 있을지 판단하려면 추가 검증이 필요하다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Mayoのモデル\n胆管がん亜型分類を簡素化",
+          "body": "MayoのモデルはRNA測定20項目で249人の胆管がん亜型を約84%の精度で近似した。",
+          "mini_headline": "胆管がん亜型分類を簡素化",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+                "cap": "Getty"
+              },
+              {
+                "t": "p",
+                "x": "Mayo Clinicの研究者らは、胆管がん(cholangiocarcinoma)の分子亜型を分類する手法を開発した。研究者がより大きな患者集団を調べ、より効果的な治療法を見つけやすくなる可能性がある。研究はMayo Clinic Proceedingsに掲載された。"
+              },
+              {
+                "t": "p",
+                "x": "概念実証研究では、Mayo Clinicと中国のFudan Universityで治療を受けた患者249人の腫瘍データを用い、モデルは20のRNA測定値で、これまで35,000超の分子測定値で特定されていた胆管がんの腫瘍型を近似した。精度は約84%だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+                "cap": "Rory Smoot, M.D."
+              },
+              {
+                "t": "p",
+                "x": "「既存の情報を簡素化し、施設間で共有できるようにする手法を開発したかった」と、責任著者のRory Smoot, M.D.は述べる。研究機関全体で広く使えるかを判断するには、さらなる検証が必要だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Mayo模型简化\n胆管癌亚型分类",
+          "body": "Mayo模型用20项RNA测量值近似分出249名患者的胆管癌亚型，准确率约84%。",
+          "mini_headline": "胆管癌亚型分类更简便",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+                "cap": "Getty"
+              },
+              {
+                "t": "p",
+                "x": "Mayo Clinic研究人员开发出一种对胆管癌(cholangiocarcinoma)分子亚型进行分类的方法，这一方法可能让研究人员更容易研究更大规模的患者群体，并发现更有效的疗法。该研究发表于Mayo Clinic Proceedings。"
+              },
+              {
+                "t": "p",
+                "x": "在这项概念验证研究中，研究团队使用在Mayo Clinic和中国Fudan University接受治疗的249名患者的肿瘤数据，模型仅用20项RNA测量值，就近似还原了此前需借助超过35,000项分子测量值才能识别的胆管癌肿瘤类型。模型准确率约为84%。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+                "cap": "Rory Smoot, M.D."
+              },
+              {
+                "t": "p",
+                "x": "资深作者Rory Smoot, M.D.表示：“我们希望开发一种方法，帮助简化这些现有信息，并在各机构之间共享。”该方法还需进一步验证，研究人员才能确定它能否在各研究机构广泛使用。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un modelo de Mayo simplifica\nsubtipos de cáncer biliar",
+          "body": "Con 20 medidas de RNA, un modelo de Mayo acertó cerca del 84% de subtipos de cáncer biliar en 249 pacientes.",
+          "mini_headline": "Subtipado más simple\nde cáncer biliar",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+                "cap": "Getty"
+              },
+              {
+                "t": "p",
+                "x": "Investigadores de Mayo Clinic desarrollaron un método para clasificar subtipos moleculares del colangiocarcinoma, o cáncer de vías biliares, un enfoque que podría facilitar a los investigadores el estudio de grupos más grandes de pacientes y el descubrimiento de terapias más eficaces. El estudio se publicó en Mayo Clinic Proceedings."
+              },
+              {
+                "t": "p",
+                "x": "En el estudio de prueba de concepto, con datos tumorales de 249 pacientes tratados en Mayo Clinic y en la Fudan University de China, el modelo utilizó 20 mediciones de RNA para aproximar los tipos tumorales de colangiocarcinoma identificados previamente con más de 35,000 mediciones moleculares. El modelo alcanzó una precisión de cerca del 84%."
+              },
+              {
+                "t": "img",
+                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+                "cap": "Rory Smoot, M.D."
+              },
+              {
+                "t": "p",
+                "x": "“Queríamos desarrollar un método que ayudara a simplificar y compartir esta información existente entre instituciones”, afirma el autor principal, Rory Smoot, M.D. El método necesita más validación antes de que los investigadores puedan determinar si puede usarse ampliamente entre instituciones de investigación."
+              }
+            ]
+          }
+        }
       }
     }
   ]

@@ -9090,6 +9090,97 @@
           "x": "트럼프(Trump) 대통령은 6월, 국가 차원의 양자내성 암호 대비를 앞당기려고 행정명령 14412호(“Securing the Nation Against Advanced Cryptographic Attacks”, 첨단 암호 공격으로부터 국가 보호)에 서명했다. 행정부는 이후 SI 개발사와 클라우드 사업자, 반도체 기업, 핵심 인프라 사업자를 한데 모아 작업에 더 속도를 붙였다."
         }
       ]
+    },
+    "politics/openai-anthropic-nsa-crypto-disclosure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+          "cap": "OpenAI와 Anthropic 로고가 표시된 스마트폰"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI와 Anthropic은 미국 국가안보국(NSA)의 암호화 경고가 자신들의 발견에서 비롯됐다고 밝혔다. 두 회사는 공동성명에서 민감한 데이터를 지키는 일부 시스템의 약점을 각자 따로 찾아냈다고 했다. NSA는 이 약점이 온라인 보안에 \"중대한 위협\"이 될 수 있다면서도 \"즉각적이고 광범위한 위협\"은 없다고 강조했다."
+        },
+        {
+          "t": "p",
+          "x": "두 회사는 기존 암호화를 어떻게 무력화할 수 있는지는 공개하지 않았다. 다만 약점은 기반 수학에 있으며 원래부터 존재했고, 미공개 AI 모델을 시험하다 발견했다고 설명했다. 양자내성암호 전환을 앞당기자는 NSA의 요구를 강력히 지지한다며, 자체 전환 시점을 2027년 상반기로 당기고 가장 강력한 모델의 보안도 강화했다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "영국 총리실(Downing Street)은 \"임박한 위험은 없다\"고 했다. 앤디 버넘 총리는 AI 발전 속도를 두고 \"우리 모두 우려할 필요가 있다\"면서도 \"불안해할\" 일은 아니라고 말했다."
+        }
+      ]
+    },
+    "politics/nvidia-taiwan-export-review": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nvidia Corp는 대만에서 이뤄진 일부 제품 출하가 미국 법을 지켰는지 재평가하고 있다고 밝혔다. 미국의 수출 제한에도 자사 최첨단 AI 칩이 어떻게 중국에 들어갔는지를 두고 감시가 거세지는 가운데 나온 발표다. Nvidia는 규제 당국에 낸 서류에서 내부 통제의 \"중대한 결함\"을 확인해 분기 재무 보고서 발표를 미룬다고 했다."
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+          "cap": "사진: Reuters"
+        },
+        {
+          "t": "p",
+          "x": "Bloomberg News는 지난달 Gigabyte Technology Co로 추적된 GB300 NVL72 랙 등 Blackwell 반도체가 상하이의 한 데이터센터에 설치됐다고 보도했다. Gigabyte는 이 랙을 대만 수출 허가를 받아 말레이시아 고객에게 출하했다고 밝혔다. 대만 경제부는 첨단 칩 수출 통제를 넓히는 방안을 검토 중이라고 했다. Nvidia는 10월 25일로 끝난 3개월 동안 대만에 본사를 둔 고객에게서 303억 달러의 매출을 올렸다고 보고했다."
+        }
+      ]
+    },
+    "politics/tumbler-ridge-chatgpt-logs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+          "cap": "나무 주변 바닥에 꽃다발이 놓인 임시 추모 공간에서 한 남성이 고개를 숙이고 있다."
+        },
+        {
+          "t": "p",
+          "x": "B.C.주 텀블러리지(Tumbler Ridge) 총기 난사 소송을 맡은 U.S. 연방 판사가 총격범 제시 반 루첼라르(Jesse Van Rootselaar)와 ChatGPT 간 대화를 비공개로 해 달라는 OpenAI의 요청을 기각했다. OpenAI는 진행 중인 RCMP 수사와 U.S. 저장통신법(Stored Communications Act), B.C.주 개인정보보호법을 근거로 내세웠다."
+        },
+        {
+          "t": "p",
+          "x": "재클린 콜리 U.S. 판사는 OpenAI가 공익보다 앞서는 \"계속된 비밀 유지\"의 설득력 있는 이유를 보여주지 못했다며 좁은 범위의 가림 처리만 허용한다고 밝혔다. 무기·폭발물 제조에 관한 실행·전술 지침과, 제3자 특히 미성년자를 식별할 수 있는 일부 언급은 봉인 상태로 남을 수 있다. 콜리 판사는 RCMP를 비롯한 B.C.주 정부 기관 어디도 봉인을 요청하지 않았고 주 정부는 이에 반대했다고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "원고들은 ChatGPT 대화를 폭넓게 인용한 수정 소장을 12월 8일 공개 사건기록에 낼 예정이다. 전체 기록은 별도 절차에서 어느 부분을 계속 봉인할지 가린다."
+        }
+      ]
+    },
+    "politics/uk-mps-datacentre-planning-inquiry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "영국 하원의 데이터센터 국가정책성명위원회(National Policy Statement for Data Centres Committee)가 국가적으로 중요한 데이터센터 개발을 다룰 정부의 계획 체계안을 검토하며 증거 제출을 요청했다. MPs는 제안된 100 MW 기준이 적절한지 묻고, 전력망 용량과 전기 요금, 폐열, 물 사용, 야생동물·그린벨트(Green Belt) 보호에 관한 증거를 받고 있다."
+        },
+        {
+          "t": "p",
+          "x": "위원회는 개발업체들이 내세우는 일자리와 경제 효과가 실제로 타당한지도 따져볼 계획이다. 토비 퍼킨스(Toby Perkins) MP 위원장은 \"데이터센터는 AI와 영국 디지털 경제의 성장에 매우 중요할 것이다… 그러나 더 많이 짓는 데는 어려운 선택이 따를 것\"이라고 말했다. 서면 증거는 12월 21일까지 받으며, 정부 자체 협의는 1월 8일에 마감된다."
+        }
+      ]
+    },
+    "politics/politics-raw-story-openai-dmca": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "연방 항소법원이 금요일 뉴스 발행사 Raw Story와 자회사 AlterNet의 소송을 되살렸다. 두 매체는 OpenAI가 자사 기사를 ChatGPT 학습에 불법으로 썼다며 소송을 냈다. Second Circuit 항소법원은 25쪽짜리 판결에서 하급심이 두 매체의 2024년 소장을 잘못 기각했다고 판단했다. 소장은 OpenAI가 기사 제목과 저자 이름 같은 저작권 관리 정보(CMI)를 지워 디지털 밀레니엄 저작권법(Digital Millennium Copyright Act)을 어겼다고 주장한다."
+        },
+        {
+          "t": "p",
+          "x": "법원은 CMI 삭제 자체가 DMCA상 피해에 해당하므로 발행사들에게 소송 자격이 있다고 봤다. 본안 최종 판결은 아니며 사건은 뉴욕 남부지방법원(Southern District of New York)으로 환송된다. Raw Story 발행인 웬디 그린로(Wendy Greenlaw)는 “Raw Story만이 아니라 독립 저널리즘의 승리”라고 말했다. OpenAI는 논평 요청에 바로 답하지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "판결문은 U.S. 순회판사 리처드 웨슬리(Richard Wesley)가 썼고 데니스 제이콥스(Dennis Jacobs)·유니스 리(Eunice Lee) 판사가 함께했다. 앞서 2024년 11월 U.S. 지방판사 콜린 맥마흔(Colleen McMahon)이 이 소장을 기각했다."
+        }
+      ]
     }
   }
 }

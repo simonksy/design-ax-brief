@@ -1,83 +1,158 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "games",
-  "items": [
+  "picks": [
     {
-      "title": "Crusader Kings 3 director admits he used AI to help write new scenes that \"did not meet our quality standards,\" and promises rewritten events are coming soon",
-      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-      "source": "Eurogamer",
-      "published_iso": "2026-12-04T20:08:50+00:00",
-      "og_image": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "excerpt": "Crusader Kings 3's Silk and Silver update went live with some events written with the help of AI; game director says \"This is my fault\" and Paradox will ship rewritten events.",
-      "category": "games",
+      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+      "title": "Activision QA union secures 'guardrails on unilateral AI implementations' in first contract",
+      "source": "Rock Paper Shotgun",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "New studio action: Paradox's director admits AI-assisted event writing shipped in a live update below quality bar and commits to replacing it, a concrete lesson in reviewing AI-drafted narrative content before release."
+      "rationale": "New concrete event: first ratified CWA contract at Activision writes AI-implementation guardrails into a labour agreement — a precedent for how studios can roll out AI tools.",
+      "published_iso": "2026-12-03T16:59:50+00:00",
+      "og_image": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "Unionised Activision QA workers ratified their first CWA contract after two years, winning pay rises, crunch limits and guardrails on unilateral AI implementations."
     },
     {
-      "title": "『GTA6』Xbox版を実機プレイするリアルタイムAI登場！専用コントローラー自作でXboxを直接操作",
-      "url": "http://www.gamespark.jp/article/2026/12/04/175702.html",
-      "source": "Game*Spark",
-      "published_iso": "2026-12-04T23:15:48+09:00",
-      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1227095.png",
-      "excerpt": "OpenMOSS released ZETA (Zeroth Embodied Task Agent), an autonomous agent that plays GTA VI on real Xbox hardware from screen pixels via a custom controller, trained on ~4,000 hours of GTA V play and controller data with fast-control and strategy/memory timescales.",
-      "category": "games",
-      "tool": "Games",
-      "accent": "#0070f3",
-      "motif": "cube",
-      "rationale": "New release: OpenMOSS's ZETA agent plays a console game on real hardware from pixels through a physical controller, a step toward hardware-level automated playtesting that is distinct from the PC-side Lumine 2 agent carded 12-04."
-    },
-    {
-      "title": "How Jenny Xu became an AI believer, sold Talofa Games and now runs Devin for Gaming | exclusive",
-      "url": "https://gamesbeat.com/how-jenny-xu-became-an-ai-believer-sold-talofa-games-and-now-runs-devin-for-gaming-exclusive/",
-      "source": "GamesBeat",
-      "published_iso": "2026-12-02T18:00:00+00:00",
-      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-      "excerpt": "Cognition's Devin for Gaming gives indie devs cloud machines with NVIDIA T4 GPUs so the Devin agent can build, run and playtest games end to end, plus up to $65,000 in credits; early users include Hyperbond, Keeno, Hidden Door and Talofa (6x revenue, load time 3 min to 10 s).",
-      "category": "games",
-      "tool": "Games",
-      "accent": "#f5a623",
-      "motif": "cube",
-      "rationale": "New product program: Devin for Gaming gives indie studios GPU-backed agent machines that build, run and playtest games, with named early users and measurable results, something a small team can apply for now."
-    },
-    {
-      "title": "It seems DLSS 5 won't be the only neural rendering option for long as AMD says it's working on it",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
-      "source": "PC Gamer",
-      "published_iso": "2026-12-04T16:10:04Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg",
-      "excerpt": "AMD says neural rendering to rival NVIDIA's DLSS 5 is in the works and promises to bring FSR to more older and next-gen GPUs.",
-      "category": "games",
+      "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
+      "title": "Steam's AI slop problem is up 500 percent, even if nobody's playing",
+      "source": "Kotaku",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "New vendor action: AMD confirms its own neural rendering is in development and that FSR will reach more GPUs, so studios targeting neural rendering can plan for a second vendor path beyond NVIDIA and DirectX SM 6.10."
+      "rationale": "New SteamDB/Alinea data: 12,573 gen-AI disclosures among ~29,846 2026 releases and 83% of launches never passing 10 CCU — hard numbers on the discoverability squeeze.",
+      "published_iso": "2026-12-02T07:30:00Z",
+      "og_image": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+      "excerpt": "SteamDB lists 5,820 new games last month and 12,573 AI-disclosure filings out of ~29,846 releases in 2026; Alinea finds 83% of 11,127 launches never passed 10 concurrent players."
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20261202000186",
+      "title": "DoubleU Games expands generative AI from development to ad production",
+      "source": "Newspim",
+      "tool": "Games",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "rationale": "Korean studio case: generative AI now spans development, live-ops and ad-creative production, shortening casual-game cycles — a concrete pipeline adoption report.",
+      "published_iso": "2026-12-02T08:52:00+09:00",
+      "og_image": "https://img.newspim.com/news/2026/06/02/2606020947044680_t1.jpg",
+      "excerpt": "DoubleU Games says it now applies AI across development, live operations and marketing, cutting casual-game development cycles and producing ad creatives with generative AI."
+    },
+    {
+      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
+      "title": "Supercell's Ilkka Paananen on AI, hitmaking and community backlash",
+      "source": "Mobilegamer.biz",
+      "tool": "Games",
+      "accent": "#ff5a4d",
+      "motif": "cube",
+      "rationale": "Replacement: first-hand account from the CEO of one of mobile's biggest studios on how Supercell actually uses AI and handles player backlash — not previously carded.",
+      "published_iso": "2026-11-30T13:09:37+00:00",
+      "og_image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1",
+      "excerpt": "Supercell CEO on how the studio uses AI, player backlash, and why 'the world doesn't need two million new games'."
+    },
+    {
+      "url": "https://www.gamespark.jp/article/2026/12/04/175683.html",
+      "title": "'No gen-AI' indie showcase organiser accused of heavy gen-AI use on social media",
+      "source": "Game*Spark",
+      "tool": "Games",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "rationale": "Replacement: new incident — organisers of a gen-AI-banning indie showcase called out for using gen-AI imagery themselves; shows how hard 'AI-free' labelling is to police.",
+      "published_iso": "2026-12-04T17:30:03+09:00",
+      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226839.png",
+      "excerpt": "Organisers of an indie showcase that bans generative AI were called out for using generative AI imagery heavily in their own social posts."
+    }
+  ],
+  "items": [
+    {
+      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+      "title": "Activision QA union secures 'guardrails on unilateral AI implementations' in first contract",
+      "source": "Rock Paper Shotgun",
+      "tool": "Games",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "rationale": "New concrete event: first ratified CWA contract at Activision writes AI-implementation guardrails into a labour agreement — a precedent for how studios can roll out AI tools.",
+      "published_iso": "2026-12-03T16:59:50+00:00",
+      "og_image": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "Unionised Activision QA workers ratified their first CWA contract after two years, winning pay rises, crunch limits and guardrails on unilateral AI implementations."
+    },
+    {
+      "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
+      "title": "Steam's AI slop problem is up 500 percent, even if nobody's playing",
+      "source": "Kotaku",
+      "tool": "Games",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "rationale": "New SteamDB/Alinea data: 12,573 gen-AI disclosures among ~29,846 2026 releases and 83% of launches never passing 10 CCU — hard numbers on the discoverability squeeze.",
+      "published_iso": "2026-12-02T07:30:00Z",
+      "og_image": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+      "excerpt": "SteamDB lists 5,820 new games last month and 12,573 AI-disclosure filings out of ~29,846 releases in 2026; Alinea finds 83% of 11,127 launches never passed 10 concurrent players."
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20261202000186",
+      "title": "DoubleU Games expands generative AI from development to ad production",
+      "source": "Newspim",
+      "tool": "Games",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "rationale": "Korean studio case: generative AI now spans development, live-ops and ad-creative production, shortening casual-game cycles — a concrete pipeline adoption report.",
+      "published_iso": "2026-12-02T08:52:00+09:00",
+      "og_image": "https://img.newspim.com/news/2026/06/02/2606020947044680_t1.jpg",
+      "excerpt": "DoubleU Games says it now applies AI across development, live operations and marketing, cutting casual-game development cycles and producing ad creatives with generative AI."
+    },
+    {
+      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
+      "title": "Supercell's Ilkka Paananen on AI, hitmaking and community backlash",
+      "source": "Mobilegamer.biz",
+      "tool": "Games",
+      "accent": "#ff5a4d",
+      "motif": "cube",
+      "rationale": "Replacement: first-hand account from the CEO of one of mobile's biggest studios on how Supercell actually uses AI and handles player backlash — not previously carded.",
+      "published_iso": "2026-11-30T13:09:37+00:00",
+      "og_image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1",
+      "excerpt": "Supercell CEO on how the studio uses AI, player backlash, and why 'the world doesn't need two million new games'."
+    },
+    {
+      "url": "https://www.gamespark.jp/article/2026/12/04/175683.html",
+      "title": "'No gen-AI' indie showcase organiser accused of heavy gen-AI use on social media",
+      "source": "Game*Spark",
+      "tool": "Games",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "rationale": "Replacement: new incident — organisers of a gen-AI-banning indie showcase called out for using gen-AI imagery themselves; shows how hard 'AI-free' labelling is to police.",
+      "published_iso": "2026-12-04T17:30:03+09:00",
+      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226839.png",
+      "excerpt": "Organisers of an indie showcase that bans generative AI were called out for using generative AI imagery heavily in their own social posts."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes": {
+      "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract": {
         "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/house-house-clarifies-use-of-ai-tools-in-big-walks-final-stage-of-development",
+        "nearest": "https://kotaku.com/video-game-union-manifesto-calls-on-consumers-to-support-games-made-without-genai-2000757423",
         "new_action": ""
       },
-      "http://www.gamespark.jp/article/2026/12/04/175702.html": {
+      "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633": {
         "verdict": "new",
-        "nearest": "https://automaton-media.com/articles/newsjp/20261203-482459/",
+        "nearest": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
         "new_action": ""
       },
-      "https://gamesbeat.com/how-jenny-xu-became-an-ai-believer-sold-talofa-games-and-now-runs-devin-for-gaming-exclusive/": {
+      "https://www.newspim.com/news/view/20261202000186": {
         "verdict": "new",
-        "nearest": "https://aws.amazon.com/blogs/gametech/agentic-arcade-2026/",
+        "nearest": "https://www.newspim.com/news/view/20261106000585",
         "new_action": ""
       },
-      "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/": {
+      "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/": {
+        "verdict": "new",
+        "nearest": "https://mobilegamer.biz/are-the-new-wave-of-solo-ai-game-makers-making-any-money-no-not-really/",
+        "new_action": ""
+      },
+      "https://www.gamespark.jp/article/2026/12/04/175683.html": {
         "verdict": "follow-up",
-        "nearest": "https://www.pcgamer.com/hardware/graphics-cards/amdlss5-gets-nvidias-neural-rendering-running-on-amd-graphics-cards-and-claims-64-percent-better-performance-than-other-mods/",
-        "new_action": "AMD itself confirms first-party neural rendering is in development and announces wider FSR backporting (prior cards were a community mod, Apex, and Microsoft SM 6.10)."
+        "nearest": "https://www.eurogamer.net/games-without-ai-steam-event",
+        "new_action": "New incident (12-04): the no-gen-AI showcase's own organisers were publicly called out for heavy gen-AI imagery in their social posts — a fresh event, not a re-report of the 11-28 event announcement. Treated as a follow-up in case it is the same 'Games Without AI' showcase."
       }
     },
-    "note": "SHORTFALL: games ships 4 picks, not 5. The fresh pool has no fifth unique, on-topic, non-repeat candidate. Removed #11 Mobidictum character-consistency piece (enrichment confirmed it is a Ludo.ai advertorial). Its replacement #10 AUTOMATON WEST MAGES Juggernaut was also rejected: the orchestrator archive scan found Juggernaut carded in games on 2026-09-12 (games-mages-juggernaut-r6d, Kotaku), and this piece is the team's reaction to criticism, a follow-up with no new action. Every other remaining candidate was already ruled out: #4 Aftermath Game Rant (layoff/newsroom noise); #2 RPS Activision QA union (AI incidental per 12-04 fact-check); #5 Kotaku Unity (exec remarks, no new release beyond Unity CLI 1.0 11-17 / Unite Tokyo recap 11-22); #12/#13/#14 GI.biz opinion/interview; #17 Aftermath Valve 'elephant' (commentary on 12-02 Valve Next Fest card); #15/#16 GTA VI port items (follow 11-25 recomp card, AI side-plot); #7 Games-without-AI organiser drama (reaction to 11-28 card); #9 Eurogamer Steam disclosure count (continues 11-24 disclosure story, no new decision). Outlets: Eurogamer, Game*Spark, GamesBeat, PC Gamer (4 distinct). Cross-section: this agent cannot grep published_urls.json; orchestrator should scan archive for 'ZETA'/'OpenMOSS', 'Devin for Gaming', 'Crusader Kings' before roll."
+    "note": "Replacement pass (coordinator): enrichment removed #14 METATAILOR 3.0 (80.lv 'Sponsored Article') and #7 Mobidictum character-consistency feature (Ludo.ai advertorial); replaced with #12 Mobilegamer.biz Supercell CEO interview and #8 Game*Spark no-gen-AI showcase organiser controversy (logged as follow-up to 11-28 Eurogamer 'Games Without AI' event; the new action is the 12-04 call-out of the organisers). Original drops stand: #13 Higgsfield playable ads (marketing carded 11-24, cross-section rule); #15 GamesRadar GDC survey (re-report of 11-13 gamesindustry.biz); #11 4Gamer Unity 7 / Unite Tokyo (same event as 11-22 unity.com recap); #3 Tripo AI at G-Star (same push as 11-22 invenglobal Tripo B2C); #10 AUTOMATON GTA6 port (follow-up to 11-25 PC Gamer, no new release); #4 Eurogamer Steam disclosures (same SteamDB/Alinea story as Kotaku pick). Still passed over: #2 Babechat/Zenit AGF (related to 11-30 Crack chat story, booth promo), #9 89PRODUCE interview. Cross-section: full grep of published_urls.json not run (curator has Read only) — orchestrator should key-term scan archive.json for Supercell/Paananen, DoubleU, Activision QA union, SteamDB/Alinea, Game*Spark showcase."
   }
 }

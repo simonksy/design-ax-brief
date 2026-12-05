@@ -1,143 +1,405 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "politics",
   "cards": [
     {
-      "id": "politics-raw-story-openai-dmca",
+      "id": "mi6-metreweli-doha-speech",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "언론사 OpenAI 상대\nDMCA 소송 되살아나",
-      "body": "항소법원은 ChatGPT 학습 때 저작권 관리 정보를 지운 것도 법적 피해로 봤다.",
-      "mini_headline": "OpenAI DMCA 소송 부활",
+      "headline": "MI6 수장, AI발\n파국 위험 경고",
+      "body": "MI6 국장은 AI의 파국적 위험을 추적 중이라며 자가 개선 AI 감독을 촉구했다.",
+      "mini_headline": "MI6 수장이 본 AI 위험",
       "tool": "Politics",
-      "source": "Courthouse News Service",
-      "url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/",
+      "source": "GOV.UK (SIS)",
+      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "accent": "#3b6bff",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "블레즈 메트레웰리(Blaise Metreweli) 비밀정보부(Secret Intelligence Service) 국장은 카타르에서 열린 제24회 도하 포럼 연설에서 AI가 분쟁을 가속하고 불신을 부추기는 데 쓰인다며 \"긍정적 전파이자 동시에 위험한 확산\"이라고 말했다. 러시아가 허위정보 예산을 대폭 늘렸고 AI로 개인 맞춤형 조작이 대규모로 가능해지면서 인지전이 심해지고 있다는 경고도 내놨다."
+          },
+          {
+            "t": "p",
+            "x": "\"MI6는 여러 파트너와 함께, AI가 화학·생물·자율 무기에 대한 접근이나 개발, CNI(핵심 국가 기반시설) 공격, 그리고 우리 경제를 떠받치는 암호 체계에 대한 공격을 가속할 수 있는, 새롭게 떠오르는 잠재적 파국 위험도 추적하고 있다.\" 재귀적 자기 개선이 코앞에 온 만큼, AI 역량이 우리의 감독·통제 능력을 넘어 치솟지 않도록 장치를 마련해야 한다고도 했다."
+          },
+          {
+            "t": "p",
+            "x": "개발사들에는 출시 전 독립 평가 기관의 접근을 허용하고, 방어자를 우선하고, 의사결정 지점에 사람을 두라고 요청했다. AI에 2조 파운드 넘게 투입되는데 AISI 예산은 연 8천만 파운드에 그친다는 지적도 곁들였다. 영국은 내년 G20 의장국 지위를 활용해 \"AI for Good\" 구축을 위한 국제 합의를 끌어낼 계획이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "MI6 chief warns of potentially\ncatastrophic AI risks",
+          "body": "MI6 chief Blaise Metreweli said MI6 tracks potentially catastrophic AI risks and urged oversight of self-improving AI.",
+          "mini_headline": "MI6 chief on AI risk",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Speaking at the 24th Doha Forum in Qatar, Blaise Metreweli, Chief of the Secret Intelligence Service, said AI is being used to accelerate conflict and drive mistrust: \"At once, positive diffusion and dangerous proliferation.\" She warned of increased cognitive warfare as Russia dramatically increases its misinformation budget and AI scales personalised manipulation."
+              },
+              {
+                "t": "p",
+                "x": "\"With many partners, MI6 is also tracking emerging, potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons, attacks on CNI and the cryptography which underpins our economy.\" With imminent recursive self-improvement, she said, mechanisms must be in place so AI capabilities don't surge beyond our ability to oversee or control them."
+              },
+              {
+                "t": "p",
+                "x": "She asked developers to give independent evaluators access before release, to prioritise defenders - noting AISI funding of £80 million a year against over £2 trillion spent on AI - and to keep a human at the decision point. The UK will use its G20 presidency next year to forge global agreement to build \"AI for Good\"."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "MI6 수장, AI발\n파국 위험 경고",
+          "body": "MI6 국장은 AI의 파국적 위험을 추적 중이라며 자가 개선 AI 감독을 촉구했다.",
+          "mini_headline": "MI6 수장이 본 AI 위험",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "블레즈 메트레웰리(Blaise Metreweli) 비밀정보부(Secret Intelligence Service) 국장은 카타르에서 열린 제24회 도하 포럼 연설에서 AI가 분쟁을 가속하고 불신을 부추기는 데 쓰인다며 \"긍정적 전파이자 동시에 위험한 확산\"이라고 말했다. 러시아가 허위정보 예산을 대폭 늘렸고 AI로 개인 맞춤형 조작이 대규모로 가능해지면서 인지전이 심해지고 있다는 경고도 내놨다."
+              },
+              {
+                "t": "p",
+                "x": "\"MI6는 여러 파트너와 함께, AI가 화학·생물·자율 무기에 대한 접근이나 개발, CNI(핵심 국가 기반시설) 공격, 그리고 우리 경제를 떠받치는 암호 체계에 대한 공격을 가속할 수 있는, 새롭게 떠오르는 잠재적 파국 위험도 추적하고 있다.\" 재귀적 자기 개선이 코앞에 온 만큼, AI 역량이 우리의 감독·통제 능력을 넘어 치솟지 않도록 장치를 마련해야 한다고도 했다."
+              },
+              {
+                "t": "p",
+                "x": "개발사들에는 출시 전 독립 평가 기관의 접근을 허용하고, 방어자를 우선하고, 의사결정 지점에 사람을 두라고 요청했다. AI에 2조 파운드 넘게 투입되는데 AISI 예산은 연 8천만 파운드에 그친다는 지적도 곁들였다. 영국은 내년 G20 의장국 지위를 활용해 \"AI for Good\" 구축을 위한 국제 합의를 끌어낼 계획이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MI6長官、AIの\n破滅的リスクに警鐘",
+          "body": "MI6長官はAIの破滅的リスクを追跡していると述べ、自己改良AIの監督を求めた。",
+          "mini_headline": "MI6長官のAIリスク警告",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "カタールで開かれた第24回ドーハ・フォーラムで演説したブレーズ・メトレウェリ(Blaise Metreweli)秘密情報部長官は、AIが紛争を加速させ、不信を広げるために使われていると述べ、「肯定的な普及であると同時に、危険な拡散でもある」と語った。同氏は、ロシアが偽情報の予算を大幅に増やし、AIが個人向けの情報操作を大規模化するなかで、認知戦が激しさを増していると警告した。"
+              },
+              {
+                "t": "p",
+                "x": "「MI6は多くのパートナーとともに、AIが化学・生物・自律型兵器へのアクセスや開発、CNI(重要国家インフラ)への攻撃、そして我々の経済を支える暗号技術への攻撃を加速させかねない、新たな、潜在的に破滅的なリスクも追跡している」。再帰的な自己改良が目前に迫るなか、AIの能力が我々の監督・制御能力を超えて急伸しないよう仕組みを整える必要があると同氏は述べた。"
+              },
+              {
+                "t": "p",
+                "x": "同氏は開発企業に対し、公開前に独立した評価者へのアクセスを認めること、防御側を優先すること(AIに2兆ポンド超が投じられる一方でAISIの予算は年8000万ポンドだと指摘した)、そして意思決定の場に人間を置くことを求めた。英国は来年のG20議長国の立場を生かし、「AI for Good」の構築に向けた国際的合意づくりを進める。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "MI6负责人警告\nAI或带来灾难性风险",
+          "body": "MI6负责人称该机构正追踪AI潜在灾难性风险，并呼吁监管自我改进的AI。",
+          "mini_headline": "MI6负责人谈AI风险",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "秘密情报局局长布莱斯·梅特雷韦利（Blaise Metreweli）在卡塔尔第24届多哈论坛上表示，AI正被用来加速冲突、加剧不信任：“既是积极的扩散，也是危险的扩散。”她警告称，随着俄罗斯大幅增加虚假信息预算、AI将个性化操纵规模化，认知战正在加剧。"
+              },
+              {
+                "t": "p",
+                "x": "“MI6正与众多伙伴一道，追踪新出现的、可能具有灾难性的风险——AI可能加速化学、生物或自主武器的获取或研发，以及对CNI（关键国家基础设施）和支撑我们经济的密码体系的攻击。”她表示，递归式自我改进迫在眉睫，必须建立相应机制，确保AI能力不会激增到超出我们监督或控制的能力。"
+              },
+              {
+                "t": "p",
+                "x": "她呼吁开发者在发布前向独立评估者开放访问权限、优先支持防御方——并指出AISI每年的经费为8000万英镑，而AI领域的投入超过2万亿英镑——同时在决策环节保留人类。英国将利用明年担任G20主席国的机会，推动全球就打造“AI for Good”达成共识。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La jefa del MI6 alerta de\nriesgos catastróficos de la IA",
+          "body": "La jefa del MI6 dijo que el servicio vigila riesgos catastróficos de la IA y pidió supervisar la IA automejorable.",
+          "mini_headline": "La jefa del MI6, sobre el riesgo de la IA",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "En el 24.º Foro de Doha, en Catar, Blaise Metreweli, jefa del Servicio Secreto de Inteligencia, dijo que la IA se está usando para acelerar los conflictos y alimentar la desconfianza: \"Al mismo tiempo, difusión positiva y proliferación peligrosa\". Advirtió de un aumento de la guerra cognitiva, mientras Rusia incrementa drásticamente su presupuesto de desinformación y la IA multiplica la manipulación personalizada."
+              },
+              {
+                "t": "p",
+                "x": "\"Junto con muchos socios, el MI6 también sigue riesgos emergentes y potencialmente catastróficos, en los que la IA podría acelerar el acceso a armas químicas, biológicas o autónomas, o su desarrollo, así como ataques contra la CNI y la criptografía que sustenta nuestra economía\". Ante una automejora recursiva inminente, dijo, debe haber mecanismos para que las capacidades de la IA no superen nuestra capacidad de supervisarlas o controlarlas."
+              },
+              {
+                "t": "p",
+                "x": "Pidió a los desarrolladores que den acceso a evaluadores independientes antes del lanzamiento, que prioricen a los defensores (señaló que la AISI recibe 80 millones de libras al año frente a más de 2 billones de libras invertidos en IA) y que mantengan a una persona en el punto de decisión. El Reino Unido usará su presidencia del G20 el próximo año para forjar un acuerdo global para construir \"AI for Good\"."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "MI6 수장, AI의\n잠재적 파국 위험 경고",
+          "body": "MI6 국장은 AI의 파국적 위험을 추적한다며 자가 개선 AI 감독을 촉구했다.",
+          "mini_headline": "MI6 수장의 AI 위험 경고",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "블레즈 메트레웰리(Blaise Metreweli) 비밀정보부(Secret Intelligence Service) 국장은 카타르에서 열린 제24회 도하 포럼 연설에서 AI가 분쟁을 가속하고 불신을 부추기는 데 쓰이고 있다며 \"긍정적 전파이자 동시에 위험한 확산\"이라고 말했다. 그는 러시아가 허위정보 예산을 대폭 늘리고 AI가 개인 맞춤형 조작을 대규모로 키우면서 인지전이 심화하고 있다고 경고했다."
+              },
+              {
+                "t": "p",
+                "x": "\"MI6는 여러 파트너와 함께, AI가 화학·생물·자율 무기에 대한 접근이나 개발, CNI(핵심 국가 기반시설) 공격, 그리고 우리 경제를 떠받치는 암호 체계에 대한 공격을 가속할 수 있는, 새롭게 떠오르는 잠재적 파국 위험도 추적하고 있다.\" 그는 재귀적 자기 개선이 임박한 만큼 AI 역량이 우리의 감독·통제 능력을 넘어 급증하지 않도록 장치를 마련해야 한다고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "그는 개발사들에 출시 전 독립 평가 기관의 접근을 허용하고, 방어자를 우선하며, 의사결정 지점에 사람을 두라고 요청했다. 이때 AI에 2조 파운드 넘게 투입되는 데 비해 AISI 예산은 연 8천만 파운드라고 지적했다. 영국은 내년 G20 의장국 지위를 활용해 \"AI for Good\" 구축을 위한 국제적 합의를 이끌어낼 계획이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MI6長官、AIの\n破滅的リスクに警鐘",
+          "body": "MI6長官はAIの破滅的リスクを追跡していると述べ、自己改良AIの監督を求めた。",
+          "mini_headline": "MI6長官のAIリスク警告",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "カタールで開かれた第24回ドーハ・フォーラムで演説したブレーズ・メトレウェリ(Blaise Metreweli)秘密情報部長官は、AIが紛争を加速させ、不信を広げるために使われていると述べ、「肯定的な普及であると同時に、危険な拡散でもある」と語った。同氏は、ロシアが偽情報の予算を大幅に増やし、AIが個人向けの情報操作を大規模化するなかで、認知戦が激しさを増していると警告した。"
+              },
+              {
+                "t": "p",
+                "x": "「MI6は多くのパートナーとともに、AIが化学・生物・自律型兵器へのアクセスや開発、CNI(重要国家インフラ)への攻撃、そして我々の経済を支える暗号技術への攻撃を加速させかねない、新たな、潜在的に破滅的なリスクも追跡している」。再帰的な自己改良が目前に迫るなか、AIの能力が我々の監督・制御能力を超えて急伸しないよう仕組みを整える必要があると同氏は述べた。"
+              },
+              {
+                "t": "p",
+                "x": "同氏は開発企業に対し、公開前に独立した評価者へのアクセスを認めること、防御側を優先すること(AIに2兆ポンド超が投じられる一方でAISIの予算は年8000万ポンドだと指摘した)、そして意思決定の場に人間を置くことを求めた。英国は来年のG20議長国の立場を生かし、「AI for Good」の構築に向けた国際的合意づくりを進める。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "MI6负责人警告\nAI或带来灾难性风险",
+          "body": "MI6负责人称该机构正追踪AI潜在灾难性风险，并呼吁监管自我改进的AI。",
+          "mini_headline": "MI6负责人谈AI风险",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "秘密情报局局长布莱斯·梅特雷韦利（Blaise Metreweli）在卡塔尔第24届多哈论坛上表示，AI正被用来加速冲突、加剧不信任：“既是积极的扩散，也是危险的扩散。”她警告称，随着俄罗斯大幅增加虚假信息预算、AI将个性化操纵规模化，认知战正在加剧。"
+              },
+              {
+                "t": "p",
+                "x": "“MI6正与众多伙伴一道，追踪新出现的、可能具有灾难性的风险——AI可能加速化学、生物或自主武器的获取或研发，以及对CNI（关键国家基础设施）和支撑我们经济的密码体系的攻击。”她表示，递归式自我改进迫在眉睫，必须建立相应机制，确保AI能力不会激增到超出我们监督或控制的能力。"
+              },
+              {
+                "t": "p",
+                "x": "她呼吁开发者在发布前向独立评估者开放访问权限、优先支持防御方——并指出AISI每年的经费为8000万英镑，而AI领域的投入超过2万亿英镑——同时在决策环节保留人类。英国将利用明年担任G20主席国的机会，推动全球就打造“AI for Good”达成共识。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La jefa del MI6 alerta de\nriesgos catastróficos de la IA",
+          "body": "La jefa del MI6 dijo que el servicio vigila riesgos catastróficos de la IA y pidió supervisar la IA automejorable.",
+          "mini_headline": "La jefa del MI6, sobre el riesgo de la IA",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "En el 24.º Foro de Doha, en Catar, Blaise Metreweli, jefa del Servicio Secreto de Inteligencia, dijo que la IA se está usando para acelerar los conflictos y alimentar la desconfianza: \"Al mismo tiempo, difusión positiva y proliferación peligrosa\". Advirtió de un aumento de la guerra cognitiva, mientras Rusia incrementa drásticamente su presupuesto de desinformación y la IA multiplica la manipulación personalizada."
+              },
+              {
+                "t": "p",
+                "x": "\"Junto con muchos socios, el MI6 también sigue riesgos emergentes y potencialmente catastróficos, en los que la IA podría acelerar el acceso a armas químicas, biológicas o autónomas, o su desarrollo, así como ataques contra la CNI y la criptografía que sustenta nuestra economía\". Ante una automejora recursiva inminente, dijo, debe haber mecanismos para que las capacidades de la IA no superen nuestra capacidad de supervisarlas o controlarlas."
+              },
+              {
+                "t": "p",
+                "x": "Pidió a los desarrolladores que den acceso a evaluadores independientes antes del lanzamiento, que prioricen a los defensores (señaló que la AISI recibe 80 millones de libras al año frente a más de 2 billones de libras invertidos en IA) y que mantengan a una persona en el punto de decisión. El Reino Unido usará su presidencia del G20 el próximo año para forjar un acuerdo global para construir \"AI for Good\"."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "openai-anthropic-nsa-crypto-disclosure",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "OpenAI 등 두 회사\n\"美 암호 경고 촉발\"",
+      "body": "OpenAI·Anthropic은 미공개 모델로 찾은 약점을 NSA에 알렸다고 했다.",
+      "mini_headline": "암호 경고 뒤에 AI 기업",
+      "tool": "Politics",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "연방 항소법원이 금요일 뉴스 발행사 Raw Story와 자회사 AlterNet의 소송을 되살렸다. 두 매체는 OpenAI가 자사 기사를 ChatGPT 학습에 불법으로 썼다며 소송을 냈다. Second Circuit 항소법원은 25쪽짜리 판결에서 하급심이 두 매체의 2024년 소장을 잘못 기각했다고 판단했다. 소장은 OpenAI가 기사 제목과 저자 이름 같은 저작권 관리 정보(CMI)를 지워 디지털 밀레니엄 저작권법(Digital Millennium Copyright Act)을 어겼다고 주장한다."
+            "t": "img",
+            "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+            "cap": "OpenAI와 Anthropic 로고가 표시된 스마트폰"
           },
           {
             "t": "p",
-            "x": "법원은 CMI 삭제 자체가 DMCA상 피해에 해당하므로 발행사들에게 소송 자격이 있다고 봤다. 본안 최종 판결은 아니며 사건은 뉴욕 남부지방법원(Southern District of New York)으로 환송된다. Raw Story 발행인 웬디 그린로(Wendy Greenlaw)는 “Raw Story만이 아니라 독립 저널리즘의 승리”라고 말했다. OpenAI는 논평 요청에 바로 답하지 않았다."
+            "x": "OpenAI와 Anthropic은 미국 국가안보국(NSA)의 암호화 경고가 자신들의 발견에서 비롯됐다고 밝혔다. 두 회사는 공동성명에서 민감한 데이터를 지키는 일부 시스템의 약점을 각자 따로 찾아냈다고 했다. NSA는 이 약점이 온라인 보안에 \"중대한 위협\"이 될 수 있다면서도 \"즉각적이고 광범위한 위협\"은 없다고 강조했다."
           },
           {
             "t": "p",
-            "x": "판결문은 U.S. 순회판사 리처드 웨슬리(Richard Wesley)가 썼고 데니스 제이콥스(Dennis Jacobs)·유니스 리(Eunice Lee) 판사가 함께했다. 앞서 2024년 11월 U.S. 지방판사 콜린 맥마흔(Colleen McMahon)이 이 소장을 기각했다."
+            "x": "두 회사는 기존 암호화를 어떻게 무력화할 수 있는지는 공개하지 않았다. 다만 약점은 기반 수학에 있으며 원래부터 존재했고, 미공개 AI 모델을 시험하다 발견했다고 설명했다. 양자내성암호 전환을 앞당기자는 NSA의 요구를 강력히 지지한다며, 자체 전환 시점을 2027년 상반기로 당기고 가장 강력한 모델의 보안도 강화했다고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "영국 총리실(Downing Street)은 \"임박한 위험은 없다\"고 했다. 앤디 버넘 총리는 AI 발전 속도를 두고 \"우리 모두 우려할 필요가 있다\"면서도 \"불안해할\" 일은 아니라고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Appeals court revives news\nsites' DMCA suit against OpenAI",
-          "body": "The Second Circuit ruled that stripping copyright management information in ChatGPT training is a cognizable injury.",
-          "mini_headline": "Court revives OpenAI DMCA suit",
+          "headline": "OpenAI, Anthropic say they\nprompted US encryption warning",
+          "body": "OpenAI and Anthropic said their unreleased models found weaknesses in data-protecting systems and alerted the NSA.",
+          "mini_headline": "Labs behind crypto warning",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "A federal appeals court on Friday revived a lawsuit from news publisher Raw Story and its subsidiary AlterNet accusing OpenAI of unlawfully using their stories to train ChatGPT. In a 25-page ruling, the Second Circuit found that a lower court erroneously dismissed the outlets’ 2024 complaint, which claims OpenAI removed copyright management information (CMI), including article titles and authors’ names, in violation of the Digital Millennium Copyright Act."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+                "cap": "A smartphone displaying the logos of OpenAI and Anthropic"
               },
               {
                 "t": "p",
-                "x": "The court found that removing CMI is itself an injury under the DMCA, giving the publishers standing to sue. The order is not a final ruling on the merits; it remands the case to the Southern District of New York. Raw Story publisher Wendy Greenlaw called it “a victory not only for Raw Story, but for independent journalism.” OpenAI didn’t immediately respond to a request for comment."
+                "x": "OpenAI and Anthropic have said they were responsible for discoveries that prompted the US National Security Agency (NSA) to issue a warning about encryption. In a joint statement, the two firms said they separately identified weaknesses in some of the systems that protect sensitive data, which the NSA said could pose \"a significant threat\" to online security, though it stressed there was no \"immediate and widespread threat\"."
               },
               {
                 "t": "p",
-                "x": "U.S. Circuit Judge Richard Wesley wrote the ruling, joined by Judges Dennis Jacobs and Eunice Lee. U.S. District Judge Colleen McMahon had dismissed the complaint in November 2024."
+                "x": "The firms did not reveal how existing encryption could be undermined, but said the weaknesses, which are in the underlying mathematics and have always existed, were discovered while testing unreleased AI models. They said they strongly supported the NSA's call to accelerate migration to post-quantum cryptography, are bringing their own migration forward to the first half of 2027, and have tightened security around their most capable models."
+              },
+              {
+                "t": "p",
+                "x": "Downing Street said there was \"no imminent risk\", and Prime Minister Andy Burnham said \"we all need to be concerned\" about the speed of AI development but not \"alarmed\"."
               }
             ]
           }
         },
         "ko": {
-          "headline": "언론사 OpenAI 상대\nDMCA 소송 되살아나",
-          "body": "항소법원은 ChatGPT 학습 때 저작권 관리 정보를 지운 것도 법적 피해로 봤다.",
-          "mini_headline": "OpenAI DMCA 소송 부활",
+          "headline": "OpenAI 등 두 회사\n\"美 암호 경고 촉발\"",
+          "body": "OpenAI·Anthropic은 미공개 모델로 찾은 약점을 NSA에 알렸다고 했다.",
+          "mini_headline": "암호 경고 뒤에 AI 기업",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "연방 항소법원이 금요일 뉴스 발행사 Raw Story와 자회사 AlterNet의 소송을 되살렸다. 두 매체는 OpenAI가 자사 기사를 ChatGPT 학습에 불법으로 썼다며 소송을 냈다. Second Circuit 항소법원은 25쪽짜리 판결에서 하급심이 두 매체의 2024년 소장을 잘못 기각했다고 판단했다. 소장은 OpenAI가 기사 제목과 저자 이름 같은 저작권 관리 정보(CMI)를 지워 디지털 밀레니엄 저작권법(Digital Millennium Copyright Act)을 어겼다고 주장한다."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+                "cap": "OpenAI와 Anthropic 로고가 표시된 스마트폰"
               },
               {
                 "t": "p",
-                "x": "법원은 CMI 삭제 자체가 DMCA상 피해에 해당하므로 발행사들에게 소송 자격이 있다고 봤다. 본안 최종 판결은 아니며 사건은 뉴욕 남부지방법원(Southern District of New York)으로 환송된다. Raw Story 발행인 웬디 그린로(Wendy Greenlaw)는 “Raw Story만이 아니라 독립 저널리즘의 승리”라고 말했다. OpenAI는 논평 요청에 바로 답하지 않았다."
+                "x": "OpenAI와 Anthropic은 미국 국가안보국(NSA)의 암호화 경고가 자신들의 발견에서 비롯됐다고 밝혔다. 두 회사는 공동성명에서 민감한 데이터를 지키는 일부 시스템의 약점을 각자 따로 찾아냈다고 했다. NSA는 이 약점이 온라인 보안에 \"중대한 위협\"이 될 수 있다면서도 \"즉각적이고 광범위한 위협\"은 없다고 강조했다."
               },
               {
                 "t": "p",
-                "x": "판결문은 U.S. 순회판사 리처드 웨슬리(Richard Wesley)가 썼고 데니스 제이콥스(Dennis Jacobs)·유니스 리(Eunice Lee) 판사가 함께했다. 앞서 2024년 11월 U.S. 지방판사 콜린 맥마흔(Colleen McMahon)이 이 소장을 기각했다."
+                "x": "두 회사는 기존 암호화를 어떻게 무력화할 수 있는지는 공개하지 않았다. 다만 약점은 기반 수학에 있으며 원래부터 존재했고, 미공개 AI 모델을 시험하다 발견했다고 설명했다. 양자내성암호 전환을 앞당기자는 NSA의 요구를 강력히 지지한다며, 자체 전환 시점을 2027년 상반기로 당기고 가장 강력한 모델의 보안도 강화했다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "영국 총리실(Downing Street)은 \"임박한 위험은 없다\"고 했다. 앤디 버넘 총리는 AI 발전 속도를 두고 \"우리 모두 우려할 필요가 있다\"면서도 \"불안해할\" 일은 아니라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "控訴裁、OpenAI相手\n報道社のDMCA訴訟復活",
-          "body": "控訴裁は、ChatGPTの学習で著作権管理情報を消すことも法的損害だと判断した。",
-          "mini_headline": "OpenAI DMCA訴訟が復活",
+          "headline": "OpenAIなど2社、\n米の暗号警告を促したと説明",
+          "body": "OpenAIとAnthropicは未公開モデルで見つけた弱点をNSAに伝えたと述べた。",
+          "mini_headline": "暗号警告の背後にAI企業",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "連邦控訴裁判所は金曜日、ニュース発行元のRaw Storyと子会社AlterNetが、OpenAIが自社記事をChatGPTの学習に違法に使ったとして起こした訴訟を復活させた。Second Circuit(連邦第二巡回区控訴裁判所)は25ページの判決で、下級審が両社の2024年の訴状を誤って棄却したと判断した。訴状は、OpenAIが記事タイトルや著者名を含む著作権管理情報(CMI)を削除し、Digital Millennium Copyright Act(デジタルミレニアム著作権法)に違反したと主張している。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+                "cap": "OpenAIとAnthropicのロゴを表示したスマートフォン"
               },
               {
                 "t": "p",
-                "x": "裁判所は、CMIの削除自体がDMCA上の損害にあたり、発行元に原告適格があると認めた。今回の命令は本案についての最終判断ではなく、事件はSouthern District of New York(ニューヨーク南部地区連邦地裁)に差し戻される。Raw Storyの発行人ウェンディ・グリーンロー(Wendy Greenlaw)は「Raw Storyだけでなく、独立系ジャーナリズムにとっての勝利だ」と述べた。OpenAIはコメント要請にすぐには応じなかった。"
+                "x": "OpenAIとAnthropicは、米国家安全保障局(NSA)が暗号化に関する警告を出すきっかけとなった発見は自社によるものだと明らかにした。両社は共同声明で、機密データを守る一部のシステムに弱点があることをそれぞれ独自に突き止めたと説明した。NSAはこの弱点がオンラインの安全に「重大な脅威」となり得るとする一方、「差し迫った広範な脅威」はないと強調した。"
               },
               {
                 "t": "p",
-                "x": "判決はU.S.巡回区判事リチャード・ウェズリー(Richard Wesley)が執筆し、デニス・ジェイコブス(Dennis Jacobs)判事とユーニス・リー(Eunice Lee)判事が加わった。U.S.地区判事コリーン・マクマホン(Colleen McMahon)は2024年11月に訴状を棄却していた。"
+                "x": "両社は既存の暗号化がどのように崩され得るかは明かさなかったが、弱点は基盤となる数学に存在し、以前から常にあったもので、未公開のAIモデルを試験する過程で見つかったと述べた。両社は耐量子暗号への移行を急ぐよう求めるNSAの呼びかけを強く支持するとし、自社の移行を2027年前半に前倒しするとともに、最も高性能なモデルの周辺のセキュリティを強化したと述べた。"
+              },
+              {
+                "t": "p",
+                "x": "英首相官邸(Downing Street)は「差し迫ったリスクはない」とし、アンディ・バーナム首相はAI開発の速さについて「私たち全員が懸念する必要がある」が、「動揺する」必要はないと述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "上诉法院恢复新闻网站\n对OpenAI的DMCA诉讼",
-          "body": "上诉法院裁定，在ChatGPT训练中删除版权管理信息构成可诉的损害。",
-          "mini_headline": "OpenAI DMCA诉讼恢复",
+          "headline": "OpenAI等两公司称\n其发现促成美加密警告",
+          "body": "OpenAI和Anthropic称其未发布模型发现数据保护系统漏洞，并已告知NSA。",
+          "mini_headline": "加密警告背后的AI公司",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "一家联邦上诉法院周五恢复了新闻出版商Raw Story及其子公司AlterNet提起的诉讼，该诉讼指控OpenAI非法使用其报道训练ChatGPT。在一份25页的裁决中，Second Circuit（联邦第二巡回上诉法院）认定下级法院错误驳回了两家媒体2024年的起诉。起诉称OpenAI删除了包括文章标题和作者姓名在内的版权管理信息（CMI），违反了Digital Millennium Copyright Act（《数字千年版权法》）。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+                "cap": "一部显示OpenAI和Anthropic标志的智能手机"
               },
               {
                 "t": "p",
-                "x": "法院认定，删除CMI本身即构成DMCA下的损害，因此出版商具有起诉资格。该命令并非对案件实体问题的最终裁决，案件被发回Southern District of New York（纽约南区联邦地区法院）。Raw Story发行人Wendy Greenlaw称这“不仅是Raw Story的胜利，也是独立新闻业的胜利”。OpenAI未立即回应置评请求。"
+                "x": "OpenAI和Anthropic表示，促使美国国家安全局（NSA）发布加密相关警告的发现出自它们之手。两家公司在联合声明中称，它们各自独立发现了部分保护敏感数据的系统存在弱点。NSA表示，这些弱点可能对网络安全构成“重大威胁”，但强调目前不存在“直接且广泛的威胁”。"
               },
               {
                 "t": "p",
-                "x": "裁决由U.S.巡回法官Richard Wesley撰写，法官Dennis Jacobs和Eunice Lee附议。U.S.地区法官Colleen McMahon曾于2024年11月驳回该起诉。"
+                "x": "两家公司未透露现有加密可能如何被攻破，但表示这些弱点存在于底层数学之中，且一直存在，是在测试尚未发布的AI模型时发现的。两家公司称，它们坚决支持NSA加快向后量子密码迁移的呼吁，正将自身的迁移提前至2027年上半年，并已加强对其能力最强模型的安全防护。"
+              },
+              {
+                "t": "p",
+                "x": "英国首相府（Downing Street）表示“没有迫在眉睫的风险”，首相安迪·伯纳姆则表示，对于AI的发展速度，“我们都需要关注”，但不必“惊慌”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un tribunal reactiva la demanda\nDMCA de medios contra OpenAI",
-          "body": "El Second Circuit dictaminó que borrar información de gestión de derechos al entrenar ChatGPT es un daño reconocible.",
-          "mini_headline": "Reactivan demanda DMCA a OpenAI",
+          "headline": "OpenAI y Anthropic dicen que\nmotivaron la alerta de cifrado",
+          "body": "OpenAI y Anthropic dijeron que sus modelos inéditos hallaron fallos en la protección de datos y avisaron a la NSA.",
+          "mini_headline": "Las empresas detrás de la alerta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Un tribunal federal de apelaciones reactivó el viernes una demanda de la editorial de noticias Raw Story y su filial AlterNet que acusa a OpenAI de usar ilegalmente sus artículos para entrenar ChatGPT. En un fallo de 25 páginas, el Second Circuit concluyó que un tribunal inferior desestimó por error la demanda de 2024 de los medios, que sostiene que OpenAI eliminó información de gestión de derechos de autor (CMI), como los títulos de los artículos y los nombres de los autores, en violación de la Digital Millennium Copyright Act."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+                "cap": "Un teléfono inteligente con los logotipos de OpenAI y Anthropic"
               },
               {
                 "t": "p",
-                "x": "El tribunal concluyó que eliminar la CMI es en sí mismo un daño según la DMCA, lo que da a las editoriales legitimación para demandar. La orden no es un fallo definitivo sobre el fondo; devuelve el caso al Southern District of New York. La editora de Raw Story, Wendy Greenlaw, lo calificó como “una victoria no solo para Raw Story, sino para el periodismo independiente”. OpenAI no respondió de inmediato a una solicitud de comentarios."
+                "x": "OpenAI y Anthropic afirmaron que fueron responsables de los hallazgos que llevaron a la Agencia de Seguridad Nacional (NSA) de EE. UU. a emitir una advertencia sobre el cifrado. En un comunicado conjunto, las dos empresas dijeron que identificaron por separado debilidades en algunos de los sistemas que protegen datos sensibles, que según la NSA podrían suponer \"una amenaza significativa\" para la seguridad en línea, aunque subrayó que no existe una \"amenaza inmediata y generalizada\"."
               },
               {
                 "t": "p",
-                "x": "El juez federal de circuito (U.S. Circuit Judge) Richard Wesley redactó el fallo, al que se sumaron los jueces Dennis Jacobs y Eunice Lee. La jueza federal de distrito (U.S. District Judge) Colleen McMahon había desestimado la demanda en noviembre de 2024."
+                "x": "Las empresas no revelaron cómo podría vulnerarse el cifrado existente, pero dijeron que las debilidades, que están en las matemáticas subyacentes y siempre han existido, se descubrieron al probar modelos de IA no lanzados. Afirmaron que respaldan firmemente el llamado de la NSA a acelerar la migración a la criptografía poscuántica, que adelantan su propia migración al primer semestre de 2027 y que han reforzado la seguridad de sus modelos más capaces."
+              },
+              {
+                "t": "p",
+                "x": "Downing Street dijo que no había \"ningún riesgo inminente\", y el primer ministro Andy Burnham dijo que \"todos debemos estar preocupados\" por la velocidad del desarrollo de la IA, pero no \"alarmados\"."
               }
             ]
           }
@@ -145,89 +407,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "언론사 OpenAI 상대\nDMCA 소송 되살아나",
-          "body": "항소법원은 ChatGPT 학습 중 저작권 관리 정보 삭제도 법적 피해라고 봤다.",
-          "mini_headline": "OpenAI DMCA 소송 부활",
+          "headline": "OpenAI 등 두 회사\n\"美 암호 경고 촉발\"",
+          "body": "OpenAI·Anthropic은 미공개 모델로 찾은 약점을 NSA에 알렸다고 했다.",
+          "mini_headline": "암호 경고 뒤에 AI 기업",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "연방 항소법원이 금요일, 뉴스 발행사 Raw Story와 자회사 AlterNet이 OpenAI가 자사 기사를 ChatGPT 학습에 불법으로 사용했다며 낸 소송을 되살렸다. Second Circuit 항소법원은 25쪽 분량의 판결에서 하급심이 두 매체의 2024년 소장을 잘못 기각했다고 판단했다. 소장은 OpenAI가 기사 제목과 저자 이름 등 저작권 관리 정보(CMI)를 삭제해 디지털 밀레니엄 저작권법(Digital Millennium Copyright Act)을 위반했다고 주장한다."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+                "cap": "OpenAI와 Anthropic 로고가 표시된 스마트폰"
               },
               {
                 "t": "p",
-                "x": "법원은 CMI 삭제 자체가 DMCA상 피해에 해당하므로 발행사들에게 소송 자격이 있다고 봤다. 이번 결정은 본안에 대한 최종 판결이 아니며, 사건은 뉴욕 남부지방법원(Southern District of New York)으로 환송된다. Raw Story 발행인 웬디 그린로(Wendy Greenlaw)는 “Raw Story만이 아니라 독립 저널리즘의 승리”라고 말했다. OpenAI는 논평 요청에 바로 답하지 않았다."
+                "x": "OpenAI와 Anthropic은 미국 국가안보국(NSA)이 암호화 관련 경고를 내게 된 계기가 자신들의 발견이었다고 밝혔다. 두 회사는 공동성명에서 민감한 데이터를 보호하는 일부 시스템의 약점을 각자 따로 찾아냈다고 했다. NSA는 이 약점이 온라인 보안에 \"중대한 위협\"이 될 수 있다고 했지만, \"즉각적이고 광범위한 위협\"은 없다고 강조했다."
               },
               {
                 "t": "p",
-                "x": "판결문은 U.S. 순회판사 리처드 웨슬리(Richard Wesley)가 썼고, 데니스 제이콥스(Dennis Jacobs) 판사와 유니스 리(Eunice Lee) 판사가 함께했다. U.S. 지방판사 콜린 맥마흔(Colleen McMahon)은 2024년 11월 이 소장을 기각한 바 있다."
+                "x": "두 회사는 기존 암호화가 어떻게 무력화될 수 있는지는 공개하지 않았다. 다만 이 약점은 기반 수학에 있으며 늘 존재해 왔고, 미공개 AI 모델을 시험하던 중 발견됐다고 설명했다. 두 회사는 양자내성암호로의 전환을 앞당기자는 NSA의 요구를 강력히 지지한다며, 자체 전환 시점을 2027년 상반기로 앞당기고 가장 강력한 모델에 대한 보안도 강화했다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "영국 총리실(Downing Street)은 \"임박한 위험은 없다\"고 했고, 앤디 버넘 총리는 AI 발전 속도에 대해 \"우리 모두 우려할 필요가 있다\"면서도 \"불안해할\" 일은 아니라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "控訴裁、OpenAI相手\n報道社のDMCA訴訟復活",
-          "body": "控訴裁は、ChatGPTの学習で著作権管理情報を消すことも法的損害だと判断した。",
-          "mini_headline": "OpenAI DMCA訴訟が復活",
+          "headline": "OpenAIなど2社、\n米の暗号警告を促したと説明",
+          "body": "OpenAIとAnthropicは未公開モデルで見つけた弱点をNSAに伝えたと述べた。",
+          "mini_headline": "暗号警告の背後にAI企業",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "連邦控訴裁判所は金曜日、ニュース発行元のRaw Storyと子会社AlterNetが、OpenAIが自社記事をChatGPTの学習に違法に使ったとして起こした訴訟を復活させた。Second Circuit(連邦第二巡回区控訴裁判所)は25ページの判決で、下級審が両社の2024年の訴状を誤って棄却したと判断した。訴状は、OpenAIが記事タイトルや著者名を含む著作権管理情報(CMI)を削除し、Digital Millennium Copyright Act(デジタルミレニアム著作権法)に違反したと主張している。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+                "cap": "OpenAIとAnthropicのロゴを表示したスマートフォン"
               },
               {
                 "t": "p",
-                "x": "裁判所は、CMIの削除自体がDMCA上の損害にあたり、発行元に原告適格があると認めた。今回の命令は本案についての最終判断ではなく、事件はSouthern District of New York(ニューヨーク南部地区連邦地裁)に差し戻される。Raw Storyの発行人ウェンディ・グリーンロー(Wendy Greenlaw)は「Raw Storyだけでなく、独立系ジャーナリズムにとっての勝利だ」と述べた。OpenAIはコメント要請にすぐには応じなかった。"
+                "x": "OpenAIとAnthropicは、米国家安全保障局(NSA)が暗号化に関する警告を出すきっかけとなった発見は自社によるものだと明らかにした。両社は共同声明で、機密データを守る一部のシステムに弱点があることをそれぞれ独自に突き止めたと説明した。NSAはこの弱点がオンラインの安全に「重大な脅威」となり得るとする一方、「差し迫った広範な脅威」はないと強調した。"
               },
               {
                 "t": "p",
-                "x": "判決はU.S.巡回区判事リチャード・ウェズリー(Richard Wesley)が執筆し、デニス・ジェイコブス(Dennis Jacobs)判事とユーニス・リー(Eunice Lee)判事が加わった。U.S.地区判事コリーン・マクマホン(Colleen McMahon)は2024年11月に訴状を棄却していた。"
+                "x": "両社は既存の暗号化がどのように崩され得るかは明かさなかったが、弱点は基盤となる数学に存在し、以前から常にあったもので、未公開のAIモデルを試験する過程で見つかったと述べた。両社は耐量子暗号への移行を急ぐよう求めるNSAの呼びかけを強く支持するとし、自社の移行を2027年前半に前倒しするとともに、最も高性能なモデルの周辺のセキュリティを強化したと述べた。"
+              },
+              {
+                "t": "p",
+                "x": "英首相官邸(Downing Street)は「差し迫ったリスクはない」とし、アンディ・バーナム首相はAI開発の速さについて「私たち全員が懸念する必要がある」が、「動揺する」必要はないと述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "上诉法院恢复新闻网站\n对OpenAI的DMCA诉讼",
-          "body": "上诉法院裁定，在ChatGPT训练中删除版权管理信息构成可诉的损害。",
-          "mini_headline": "OpenAI DMCA诉讼恢复",
+          "headline": "OpenAI等两公司称\n其发现促成美加密警告",
+          "body": "OpenAI和Anthropic称其未发布模型发现数据保护系统漏洞，并已告知NSA。",
+          "mini_headline": "加密警告背后的AI公司",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "一家联邦上诉法院周五恢复了新闻出版商Raw Story及其子公司AlterNet提起的诉讼，该诉讼指控OpenAI非法使用其报道训练ChatGPT。在一份25页的裁决中，Second Circuit（联邦第二巡回上诉法院）认定下级法院错误驳回了两家媒体2024年的起诉。起诉称OpenAI删除了包括文章标题和作者姓名在内的版权管理信息（CMI），违反了Digital Millennium Copyright Act（《数字千年版权法》）。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+                "cap": "一部显示OpenAI和Anthropic标志的智能手机"
               },
               {
                 "t": "p",
-                "x": "法院认定，删除CMI本身即构成DMCA下的损害，因此出版商具有起诉资格。该命令并非对案件实体问题的最终裁决，案件被发回Southern District of New York（纽约南区联邦地区法院）。Raw Story发行人Wendy Greenlaw称这“不仅是Raw Story的胜利，也是独立新闻业的胜利”。OpenAI未立即回应置评请求。"
+                "x": "OpenAI和Anthropic表示，促使美国国家安全局（NSA）发布加密相关警告的发现出自它们之手。两家公司在联合声明中称，它们各自独立发现了部分保护敏感数据的系统存在弱点。NSA表示，这些弱点可能对网络安全构成“重大威胁”，但强调目前不存在“直接且广泛的威胁”。"
               },
               {
                 "t": "p",
-                "x": "裁决由U.S.巡回法官Richard Wesley撰写，法官Dennis Jacobs和Eunice Lee附议。U.S.地区法官Colleen McMahon曾于2024年11月驳回该起诉。"
+                "x": "两家公司未透露现有加密可能如何被攻破，但表示这些弱点存在于底层数学之中，且一直存在，是在测试尚未发布的AI模型时发现的。两家公司称，它们坚决支持NSA加快向后量子密码迁移的呼吁，正将自身的迁移提前至2027年上半年，并已加强对其能力最强模型的安全防护。"
+              },
+              {
+                "t": "p",
+                "x": "英国首相府（Downing Street）表示“没有迫在眉睫的风险”，首相安迪·伯纳姆则表示，对于AI的发展速度，“我们都需要关注”，但不必“惊慌”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un tribunal reactiva la demanda\nDMCA de medios contra OpenAI",
-          "body": "El Second Circuit dictaminó que borrar información de gestión de derechos al entrenar ChatGPT es un daño reconocible.",
-          "mini_headline": "Reactivan demanda DMCA a OpenAI",
+          "headline": "OpenAI y Anthropic dicen que\nmotivaron la alerta de cifrado",
+          "body": "OpenAI y Anthropic dijeron que sus modelos inéditos hallaron fallos en la protección de datos y avisaron a la NSA.",
+          "mini_headline": "Las empresas detrás de la alerta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Un tribunal federal de apelaciones reactivó el viernes una demanda de la editorial de noticias Raw Story y su filial AlterNet que acusa a OpenAI de usar ilegalmente sus artículos para entrenar ChatGPT. En un fallo de 25 páginas, el Second Circuit concluyó que un tribunal inferior desestimó por error la demanda de 2024 de los medios, que sostiene que OpenAI eliminó información de gestión de derechos de autor (CMI), como los títulos de los artículos y los nombres de los autores, en violación de la Digital Millennium Copyright Act."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+                "cap": "Un teléfono inteligente con los logotipos de OpenAI y Anthropic"
               },
               {
                 "t": "p",
-                "x": "El tribunal concluyó que eliminar la CMI es en sí mismo un daño según la DMCA, lo que da a las editoriales legitimación para demandar. La orden no es un fallo definitivo sobre el fondo; devuelve el caso al Southern District of New York. La editora de Raw Story, Wendy Greenlaw, lo calificó como “una victoria no solo para Raw Story, sino para el periodismo independiente”. OpenAI no respondió de inmediato a una solicitud de comentarios."
+                "x": "OpenAI y Anthropic afirmaron que fueron responsables de los hallazgos que llevaron a la Agencia de Seguridad Nacional (NSA) de EE. UU. a emitir una advertencia sobre el cifrado. En un comunicado conjunto, las dos empresas dijeron que identificaron por separado debilidades en algunos de los sistemas que protegen datos sensibles, que según la NSA podrían suponer \"una amenaza significativa\" para la seguridad en línea, aunque subrayó que no existe una \"amenaza inmediata y generalizada\"."
               },
               {
                 "t": "p",
-                "x": "El juez federal de circuito (U.S. Circuit Judge) Richard Wesley redactó el fallo, al que se sumaron los jueces Dennis Jacobs y Eunice Lee. La jueza federal de distrito (U.S. District Judge) Colleen McMahon había desestimado la demanda en noviembre de 2024."
+                "x": "Las empresas no revelaron cómo podría vulnerarse el cifrado existente, pero dijeron que las debilidades, que están en las matemáticas subyacentes y siempre han existido, se descubrieron al probar modelos de IA no lanzados. Afirmaron que respaldan firmemente el llamado de la NSA a acelerar la migración a la criptografía poscuántica, que adelantan su propia migración al primer semestre de 2027 y que han reforzado la seguridad de sus modelos más capaces."
+              },
+              {
+                "t": "p",
+                "x": "Downing Street dijo que no había \"ningún riesgo inminente\", y el primer ministro Andy Burnham dijo que \"todos debemos estar preocupados\" por la velocidad del desarrollo de la IA, pero no \"alarmados\"."
               }
             ]
           }
@@ -235,201 +517,147 @@
       }
     },
     {
-      "id": "politics-dumfries-ai-principles",
+      "id": "nvidia-taiwan-export-review",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "빅테크, 국왕 회동 뒤\nAI 원칙 10개 지지",
-      "body": "9월 회의 이름을 딴 Dumfries House 원칙은 인간 중심 AI를 겨냥한다.",
-      "mini_headline": "빅테크, AI 원칙 10개 지지",
+      "headline": "Nvidia, 대만 출하분\n수출규정 준수 점검",
+      "body": "Nvidia는 대만 출하분이 美 수출규정을 지켰는지 재점검한다고 SEC에 밝혔다.",
+      "mini_headline": "Nvidia 대만 출하 점검",
       "tool": "Politics",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+      "source": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-            "cap": "Google의 데미스 하사비스 경(Sir Demis Hassabis, 왼쪽)은 앤디 버넘(Andy Burnham) 총리(오른쪽)와 함께 버킹엄궁(Buckingham Palace)에서 국왕을 만난 테크 리더 가운데 한 명이다"
-          },
-          {
             "t": "p",
-            "x": "Nvidia, Google, Microsoft 등 빅테크 기업이 Charles III 국왕을 만난 뒤 인공지능(AI) 개발을 이끌 원칙 10가지에 합의했다. Dumfries House 원칙(Dumfries House Principles)은 The Ditchley Foundation이 빅테크 기업·정부·학계 인사들과 함께 만들었다. 이름은 국왕이 9월 에어셔(Ayrshire)의 Dumfries House에서 소집한 정상회의에서 따왔다."
-          },
-          {
-            "t": "p",
-            "x": "국왕은 금요일 버킹엄궁(Buckingham Palace) 연설에서 AI로부터 인류의 안전과 보안을 지키는 데 “지체할 시간이 거의 없다”고 경고했다. 원칙에는 “권력에는 책임이 따르며, 책임을 지지 않는 권력이어서는 안 된다”와 “AI는 설계 단계부터 안전하고 정직하며 투명해야 한다”가 담겼다."
+            "x": "Nvidia Corp는 대만에서 이뤄진 일부 제품 출하가 미국 법을 지켰는지 재평가하고 있다고 밝혔다. 미국의 수출 제한에도 자사 최첨단 AI 칩이 어떻게 중국에 들어갔는지를 두고 감시가 거세지는 가운데 나온 발표다. Nvidia는 규제 당국에 낸 서류에서 내부 통제의 \"중대한 결함\"을 확인해 분기 재무 보고서 발표를 미룬다고 했다."
           },
           {
             "t": "img",
-            "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-            "cap": "젠슨 황(Jensen Huang)도 9월 Dumfries House에서 열린 국왕의 회의에 참석한 AI 인사 가운데 한 명이다"
+            "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+            "cap": "사진: Reuters"
           },
           {
             "t": "p",
-            "x": "Google DeepMind 대표 데미스 하사비스 경(Sir Demis Hassabis)은 이 기술을 언제나 인간이 통제해야 한다고 말했다. International Association for Safe and Ethical AI 회장 스튜어트 러셀(Stuart Russell)은 원칙을 반기며 “이제는 정부가 귀를 기울일 때”라고 말했다."
+            "x": "Bloomberg News는 지난달 Gigabyte Technology Co로 추적된 GB300 NVL72 랙 등 Blackwell 반도체가 상하이의 한 데이터센터에 설치됐다고 보도했다. Gigabyte는 이 랙을 대만 수출 허가를 받아 말레이시아 고객에게 출하했다고 밝혔다. 대만 경제부는 첨단 칩 수출 통제를 넓히는 방안을 검토 중이라고 했다. Nvidia는 10월 25일로 끝난 3개월 동안 대만에 본사를 둔 고객에게서 303억 달러의 매출을 올렸다고 보고했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Tech giants back 10 AI rules\nafter session with the King",
-          "body": "The Dumfries House Principles, named after the King's AI summit there in September, aim for human-centred AI.",
-          "mini_headline": "Tech giants back 10 AI rules",
+          "headline": "Nvidia reviews Taiwan chip\nshipments for export rules",
+          "body": "Nvidia told the SEC it is re-checking Taiwan shipments of controlled products for compliance with US export rules.",
+          "mini_headline": "Nvidia Taiwan shipment review",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-                "cap": "Google's Sir Demis Hassabis (left) was one of the tech leaders who met the King at Buckingham Palace with Prime Minister Andy Burnham (right)"
-              },
-              {
                 "t": "p",
-                "x": "Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding artificial intelligence (AI) development after meeting King Charles III. The Dumfries House Principles were drawn up by The Ditchley Foundation with big tech companies, government and academic figures, and are named after a summit the King convened at Dumfries House in Ayrshire in September."
-              },
-              {
-                "t": "p",
-                "x": "In a speech at Buckingham Palace on Friday, the King warned the world had \"little time to lose\" in ensuring the safety and security of humanity from AI. The principles include \"Power carries responsibility and should not be unaccountable\" and \"AI should be safe, honest, and transparent by design\"."
+                "x": "Nvidia Corp said it is re-evaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced AI chips reached China despite US export restrictions. In a regulatory filing, Nvidia said it was delaying its quarterly financial report after identifying \"material weaknesses\" in its internal controls."
               },
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-                "cap": "Jensen Huang was one of the AI figures at the King's Dumfries House meeting in September"
+                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+                "cap": "Photo: Reuters"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind boss Sir Demis Hassabis said humans should always be in control of the technology. Stuart Russell, president of the International Association for Safe and Ethical AI, welcomed the principles, saying \"it's about time that governments listen\"."
+                "x": "Bloomberg News reported last month that Blackwell semiconductors, including a GB300 NVL72 rack it traced to Gigabyte Technology Co, were installed in a Shanghai data center. Gigabyte said the rack was shipped to a Malaysian customer with a Taiwan export license. Taiwan's Ministry of Economic Affairs said it is considering expanding export controls on advanced chips. Nvidia reported US$30.3 billion in revenue from Taiwan-headquartered customers in the three months ending Oct. 25."
               }
             ]
           }
         },
         "ko": {
-          "headline": "빅테크, 국왕 회동 뒤\nAI 원칙 10개 지지",
-          "body": "9월 회의 이름을 딴 Dumfries House 원칙은 인간 중심 AI를 겨냥한다.",
-          "mini_headline": "빅테크, AI 원칙 10개 지지",
+          "headline": "Nvidia, 대만 출하분\n수출규정 준수 점검",
+          "body": "Nvidia는 대만 출하분이 美 수출규정을 지켰는지 재점검한다고 SEC에 밝혔다.",
+          "mini_headline": "Nvidia 대만 출하 점검",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-                "cap": "Google의 데미스 하사비스 경(Sir Demis Hassabis, 왼쪽)은 앤디 버넘(Andy Burnham) 총리(오른쪽)와 함께 버킹엄궁(Buckingham Palace)에서 국왕을 만난 테크 리더 가운데 한 명이다"
-              },
-              {
                 "t": "p",
-                "x": "Nvidia, Google, Microsoft 등 빅테크 기업이 Charles III 국왕을 만난 뒤 인공지능(AI) 개발을 이끌 원칙 10가지에 합의했다. Dumfries House 원칙(Dumfries House Principles)은 The Ditchley Foundation이 빅테크 기업·정부·학계 인사들과 함께 만들었다. 이름은 국왕이 9월 에어셔(Ayrshire)의 Dumfries House에서 소집한 정상회의에서 따왔다."
-              },
-              {
-                "t": "p",
-                "x": "국왕은 금요일 버킹엄궁(Buckingham Palace) 연설에서 AI로부터 인류의 안전과 보안을 지키는 데 “지체할 시간이 거의 없다”고 경고했다. 원칙에는 “권력에는 책임이 따르며, 책임을 지지 않는 권력이어서는 안 된다”와 “AI는 설계 단계부터 안전하고 정직하며 투명해야 한다”가 담겼다."
+                "x": "Nvidia Corp는 대만에서 이뤄진 일부 제품 출하가 미국 법을 지켰는지 재평가하고 있다고 밝혔다. 미국의 수출 제한에도 자사 최첨단 AI 칩이 어떻게 중국에 들어갔는지를 두고 감시가 거세지는 가운데 나온 발표다. Nvidia는 규제 당국에 낸 서류에서 내부 통제의 \"중대한 결함\"을 확인해 분기 재무 보고서 발표를 미룬다고 했다."
               },
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-                "cap": "젠슨 황(Jensen Huang)도 9월 Dumfries House에서 열린 국왕의 회의에 참석한 AI 인사 가운데 한 명이다"
+                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+                "cap": "사진: Reuters"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind 대표 데미스 하사비스 경(Sir Demis Hassabis)은 이 기술을 언제나 인간이 통제해야 한다고 말했다. International Association for Safe and Ethical AI 회장 스튜어트 러셀(Stuart Russell)은 원칙을 반기며 “이제는 정부가 귀를 기울일 때”라고 말했다."
+                "x": "Bloomberg News는 지난달 Gigabyte Technology Co로 추적된 GB300 NVL72 랙 등 Blackwell 반도체가 상하이의 한 데이터센터에 설치됐다고 보도했다. Gigabyte는 이 랙을 대만 수출 허가를 받아 말레이시아 고객에게 출하했다고 밝혔다. 대만 경제부는 첨단 칩 수출 통제를 넓히는 방안을 검토 중이라고 했다. Nvidia는 10월 25일로 끝난 3개월 동안 대만에 본사를 둔 고객에게서 303억 달러의 매출을 올렸다고 보고했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "巨大テック、国王と会談後\nAI原則10項目を支持",
-          "body": "9月の国王のAIサミットにちなむDumfries House原則は人間中心のAIを目指す。",
-          "mini_headline": "巨大テック、AI原則10項目を支持",
+          "headline": "Nvidia、台湾出荷分を\n輸出規制で再点検",
+          "body": "NvidiaはSECに、台湾での規制品出荷が米輸出規則に沿うか再確認中と報告した。",
+          "mini_headline": "Nvidia、台湾出荷を点検",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-                "cap": "Googleのデミス・ハサビス卿(Sir Demis Hassabis、左)は、アンディ・バーナム(Andy Burnham)首相(右)とともにBuckingham Palaceで国王と面会したテック業界のリーダーの一人だ"
-              },
-              {
                 "t": "p",
-                "x": "Nvidia、Google、Microsoftなどの大手テック企業が、国王Charles IIIとの面会後、人工知能(AI)開発の指針となる10の原則に合意した。Dumfries House Principlesは、The Ditchley Foundationが大手テック企業、政府、学術界の関係者とともに策定したもので、国王が9月にAyrshireのDumfries Houseで招集したサミットにちなんで名付けられた。"
-              },
-              {
-                "t": "p",
-                "x": "国王は金曜日のBuckingham Palaceでの演説で、AIから人類の安全と安全保障を確保するうえで「失っている時間はほとんどない」と警告した。原則には「権力には責任が伴い、説明責任を免れてはならない」「AIは設計段階から安全で、誠実で、透明であるべきだ」が含まれる。"
+                "x": "Nvidia Corpは、台湾での一部製品の出荷が米国法に準拠しているか再評価していると明らかにした。米国の輸出規制にもかかわらず同社の最先端AIチップがどのように中国に渡ったのかをめぐり、同社への監視の目が強まっている。Nvidiaは規制当局への提出書類で、内部統制に「重大な欠陥」を確認したため四半期決算報告を延期すると述べた。"
               },
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-                "cap": "ジェンスン・フアン(Jensen Huang)は、9月にDumfries Houseで開かれた国王の会合に参加したAI関係者の一人だ"
+                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+                "cap": "写真：Reuters"
               },
               {
                 "t": "p",
-                "x": "Google DeepMindトップのデミス・ハサビス卿(Sir Demis Hassabis)は、人間が常にこの技術を制御すべきだと述べた。International Association for Safe and Ethical AIの会長スチュアート・ラッセル(Stuart Russell)は原則を歓迎し、「そろそろ政府が耳を傾けるべき時だ」と述べた。"
+                "x": "Bloomberg Newsは先月、Gigabyte Technology Coにたどり着いたGB300 NVL72ラックを含むBlackwell半導体が、上海のデータセンターに設置されていたと報じた。Gigabyteは、このラックは台湾の輸出許可を得てマレーシアの顧客に出荷されたと説明した。台湾の経済部は、先端チップの輸出規制の拡大を検討していると述べた。Nvidiaは、10月25日までの3カ月間に台湾に本社を置く顧客から303億ドルの売上高を計上したと報告した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "科技巨头与国王会面后\n支持10条AI原则",
-          "body": "以国王9月AI峰会举办地命名的Dumfries House原则，旨在实现以人为本的AI。",
-          "mini_headline": "科技巨头支持10条AI原则",
+          "headline": "Nvidia审查台湾出货\n是否符合出口规定",
+          "body": "Nvidia向SEC表示，正重新核查在台湾出货的受管制产品是否符合美国出口规定。",
+          "mini_headline": "Nvidia核查台湾出货",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-                "cap": "Google的Sir Demis Hassabis（左）是与首相Andy Burnham（右）一同在Buckingham Palace会见国王的科技领袖之一"
-              },
-              {
                 "t": "p",
-                "x": "Nvidia、Google和Microsoft等大型科技公司在会见国王Charles III后，同意了指导人工智能（AI）发展的10条原则。Dumfries House Principles由The Ditchley Foundation与大型科技公司、政府及学术界人士共同起草，并以国王9月在Ayrshire的Dumfries House召集的峰会命名。"
-              },
-              {
-                "t": "p",
-                "x": "国王周五在Buckingham Palace发表讲话时警告称，在确保人类免受AI威胁的安全与保障方面，世界“已没有多少时间可以浪费”。这些原则包括“权力伴随责任，不应不受问责”以及“AI应在设计上做到安全、诚实和透明”。"
+                "x": "Nvidia Corp表示，正在重新评估在台湾的部分产品出货是否符合美国法律。目前，外界围绕其最先进的AI芯片如何在美国出口限制下流入中国的审视日益加强。Nvidia在一份监管文件中表示，由于发现内部控制存在“重大缺陷”，将推迟发布季度财报。"
               },
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-                "cap": "Jensen Huang是9月出席国王Dumfries House会议的AI人士之一"
+                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+                "cap": "图片：Reuters"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind负责人Sir Demis Hassabis表示，人类应始终掌控这项技术。International Association for Safe and Ethical AI主席Stuart Russell对这些原则表示欢迎，称“政府早该倾听了”。"
+                "x": "Bloomberg News上月报道，包括一台被追溯至Gigabyte Technology Co的GB300 NVL72机架在内的Blackwell半导体，被安装在上海一处数据中心。Gigabyte表示，该机架凭台湾出口许可证运往一家马来西亚客户。台湾经济部表示，正考虑扩大对先进芯片的出口管制。Nvidia报告称，在截至10月25日的三个月里，来自总部位于台湾的客户的收入为303亿美元。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gigantes tecnológicos respaldan\n10 reglas de AI tras ver al Rey",
-          "body": "Los Principios de Dumfries House, por la cumbre de AI del Rey allí en septiembre, buscan una AI centrada en lo humano.",
-          "mini_headline": "Tecnológicas apoyan 10 reglas de AI",
+          "headline": "Nvidia revisa envíos en Taiwán\npor las normas de exportación",
+          "body": "Nvidia informó a la SEC que revisa si sus envíos controlados en Taiwán cumplen las normas de exportación de EE. UU.",
+          "mini_headline": "Nvidia revisa envíos en Taiwán",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-                "cap": "Sir Demis Hassabis, de Google (izquierda), fue uno de los líderes tecnológicos que se reunieron con el Rey en Buckingham Palace junto al primer ministro Andy Burnham (derecha)"
-              },
-              {
                 "t": "p",
-                "x": "Grandes tecnológicas como Nvidia, Google y Microsoft han acordado 10 principios para guiar el desarrollo de la inteligencia artificial (AI) tras reunirse con el rey Charles III. Los Dumfries House Principles fueron elaborados por The Ditchley Foundation con grandes tecnológicas, el gobierno y figuras académicas, y llevan el nombre de una cumbre que el Rey convocó en Dumfries House, en Ayrshire, en septiembre."
-              },
-              {
-                "t": "p",
-                "x": "En un discurso en Buckingham Palace el viernes, el Rey advirtió que el mundo tenía \"poco tiempo que perder\" para garantizar la seguridad y protección de la humanidad frente a la AI. Los principios incluyen \"El poder conlleva responsabilidad y no debe estar exento de rendir cuentas\" y \"La AI debe ser segura, honesta y transparente desde su diseño\"."
+                "x": "Nvidia Corp dijo que está reevaluando algunos envíos de productos en Taiwán para verificar que cumplen la ley de EE. UU., mientras el fabricante de chips afronta un escrutinio creciente sobre cómo sus chips de IA más avanzados llegaron a China pese a las restricciones de exportación estadounidenses. En un documento regulatorio, Nvidia dijo que retrasaba su informe financiero trimestral tras identificar \"debilidades materiales\" en sus controles internos."
               },
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-                "cap": "Jensen Huang fue una de las figuras de la AI presentes en la reunión del Rey en Dumfries House en septiembre"
+                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+                "cap": "Foto: Reuters"
               },
               {
                 "t": "p",
-                "x": "Sir Demis Hassabis, jefe de Google DeepMind, dijo que los humanos siempre deben tener el control de la tecnología. Stuart Russell, presidente de la International Association for Safe and Ethical AI, celebró los principios y dijo que \"ya es hora de que los gobiernos escuchen\"."
+                "x": "Bloomberg News informó el mes pasado que semiconductores Blackwell, incluido un rack GB300 NVL72 que rastreó hasta Gigabyte Technology Co, estaban instalados en un centro de datos de Shanghái. Gigabyte dijo que el rack se envió a un cliente de Malasia con una licencia de exportación de Taiwán. El Ministerio de Asuntos Económicos de Taiwán dijo que estudia ampliar los controles de exportación de chips avanzados. Nvidia registró ingresos de 30.300 millones de dólares procedentes de clientes con sede en Taiwán en los tres meses terminados el 25 de octubre."
               }
             ]
           }
@@ -437,129 +665,93 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "빅테크, 국왕 회동 뒤\nAI 원칙 10개 지지",
-          "body": "9월 회의 이름을 딴 Dumfries House 원칙은 인간 중심 AI가 목표다.",
-          "mini_headline": "빅테크, AI 원칙 10개 지지",
+          "headline": "Nvidia, 대만 출하분\n수출규정 준수 점검",
+          "body": "Nvidia는 대만 출하분의 美 수출규정 준수를 재점검한다고 SEC에 밝혔다.",
+          "mini_headline": "Nvidia 대만 출하 점검",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-                "cap": "Google의 데미스 하사비스 경(Sir Demis Hassabis, 왼쪽)은 앤디 버넘(Andy Burnham) 총리(오른쪽)와 함께 버킹엄궁(Buckingham Palace)에서 국왕을 만난 테크 리더 중 한 명이다"
-              },
-              {
                 "t": "p",
-                "x": "Nvidia, Google, Microsoft 같은 빅테크 기업들이 Charles III 국왕을 만난 뒤 인공지능(AI) 개발을 이끌 10가지 원칙에 합의했다. Dumfries House 원칙(Dumfries House Principles)은 The Ditchley Foundation이 빅테크 기업, 정부, 학계 인사들과 함께 마련했으며, 국왕이 9월 에어셔(Ayrshire)의 Dumfries House에서 소집한 정상회의에서 이름을 따왔다."
-              },
-              {
-                "t": "p",
-                "x": "국왕은 금요일 버킹엄궁(Buckingham Palace) 연설에서 AI로부터 인류의 안전과 보안을 지키는 데 “지체할 시간이 거의 없다”고 경고했다. 원칙에는 “권력에는 책임이 따르며, 책임을 지지 않는 권력이어서는 안 된다”와 “AI는 설계 단계부터 안전하고 정직하며 투명해야 한다”가 포함됐다."
+                "x": "Nvidia Corp는 대만에서 이뤄진 일부 제품 출하가 미국 법을 준수했는지 재평가하고 있다고 밝혔다. 미국의 수출 제한에도 자사 최첨단 AI 칩이 어떻게 중국에 들어갔는지를 두고 이 반도체 기업을 향한 감시가 거세지는 가운데 나온 발표다. Nvidia는 규제 당국 제출 서류에서 내부 통제의 \"중대한 결함\"을 확인해 분기 재무 보고서 발표를 미룬다고 밝혔다."
               },
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-                "cap": "젠슨 황(Jensen Huang)은 9월 Dumfries House에서 열린 국왕의 회의에 참석한 AI 인사 중 한 명이다"
+                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+                "cap": "사진: Reuters"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind 대표 데미스 하사비스 경(Sir Demis Hassabis)은 인간이 언제나 이 기술을 통제해야 한다고 말했다. International Association for Safe and Ethical AI 회장 스튜어트 러셀(Stuart Russell)은 원칙을 환영하며 “이제는 정부가 귀를 기울일 때”라고 말했다."
+                "x": "Bloomberg News는 지난달 Gigabyte Technology Co로 추적된 GB300 NVL72 랙 등 Blackwell 반도체가 상하이의 한 데이터센터에 설치됐다고 보도했다. Gigabyte는 해당 랙이 대만 수출 허가를 받아 말레이시아 고객에게 출하됐다고 밝혔다. 대만 경제부는 첨단 칩에 대한 수출 통제 확대를 검토하고 있다고 밝혔다. Nvidia는 10월 25일로 끝난 3개월 동안 대만에 본사를 둔 고객으로부터 303억 달러의 매출을 올렸다고 보고했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "巨大テック、国王と会談後\nAI原則10項目を支持",
-          "body": "9月の国王のAIサミットにちなむDumfries House原則は人間中心のAIを目指す。",
-          "mini_headline": "巨大テック、AI原則10項目を支持",
+          "headline": "Nvidia、台湾出荷分を\n輸出規制で再点検",
+          "body": "NvidiaはSECに、台湾での規制品出荷が米輸出規則に沿うか再確認中と報告した。",
+          "mini_headline": "Nvidia、台湾出荷を点検",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-                "cap": "Googleのデミス・ハサビス卿(Sir Demis Hassabis、左)は、アンディ・バーナム(Andy Burnham)首相(右)とともにBuckingham Palaceで国王と面会したテック業界のリーダーの一人だ"
-              },
-              {
                 "t": "p",
-                "x": "Nvidia、Google、Microsoftなどの大手テック企業が、国王Charles IIIとの面会後、人工知能(AI)開発の指針となる10の原則に合意した。Dumfries House Principlesは、The Ditchley Foundationが大手テック企業、政府、学術界の関係者とともに策定したもので、国王が9月にAyrshireのDumfries Houseで招集したサミットにちなんで名付けられた。"
-              },
-              {
-                "t": "p",
-                "x": "国王は金曜日のBuckingham Palaceでの演説で、AIから人類の安全と安全保障を確保するうえで「失っている時間はほとんどない」と警告した。原則には「権力には責任が伴い、説明責任を免れてはならない」「AIは設計段階から安全で、誠実で、透明であるべきだ」が含まれる。"
+                "x": "Nvidia Corpは、台湾での一部製品の出荷が米国法に準拠しているか再評価していると明らかにした。米国の輸出規制にもかかわらず同社の最先端AIチップがどのように中国に渡ったのかをめぐり、同社への監視の目が強まっている。Nvidiaは規制当局への提出書類で、内部統制に「重大な欠陥」を確認したため四半期決算報告を延期すると述べた。"
               },
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-                "cap": "ジェンスン・フアン(Jensen Huang)は、9月にDumfries Houseで開かれた国王の会合に参加したAI関係者の一人だ"
+                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+                "cap": "写真：Reuters"
               },
               {
                 "t": "p",
-                "x": "Google DeepMindトップのデミス・ハサビス卿(Sir Demis Hassabis)は、人間が常にこの技術を制御すべきだと述べた。International Association for Safe and Ethical AIの会長スチュアート・ラッセル(Stuart Russell)は原則を歓迎し、「そろそろ政府が耳を傾けるべき時だ」と述べた。"
+                "x": "Bloomberg Newsは先月、Gigabyte Technology Coにたどり着いたGB300 NVL72ラックを含むBlackwell半導体が、上海のデータセンターに設置されていたと報じた。Gigabyteは、このラックは台湾の輸出許可を得てマレーシアの顧客に出荷されたと説明した。台湾の経済部は、先端チップの輸出規制の拡大を検討していると述べた。Nvidiaは、10月25日までの3カ月間に台湾に本社を置く顧客から303億ドルの売上高を計上したと報告した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "科技巨头与国王会面后\n支持10条AI原则",
-          "body": "以国王9月AI峰会举办地命名的Dumfries House原则，旨在实现以人为本的AI。",
-          "mini_headline": "科技巨头支持10条AI原则",
+          "headline": "Nvidia审查台湾出货\n是否符合出口规定",
+          "body": "Nvidia向SEC表示，正重新核查在台湾出货的受管制产品是否符合美国出口规定。",
+          "mini_headline": "Nvidia核查台湾出货",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-                "cap": "Google的Sir Demis Hassabis（左）是与首相Andy Burnham（右）一同在Buckingham Palace会见国王的科技领袖之一"
-              },
-              {
                 "t": "p",
-                "x": "Nvidia、Google和Microsoft等大型科技公司在会见国王Charles III后，同意了指导人工智能（AI）发展的10条原则。Dumfries House Principles由The Ditchley Foundation与大型科技公司、政府及学术界人士共同起草，并以国王9月在Ayrshire的Dumfries House召集的峰会命名。"
-              },
-              {
-                "t": "p",
-                "x": "国王周五在Buckingham Palace发表讲话时警告称，在确保人类免受AI威胁的安全与保障方面，世界“已没有多少时间可以浪费”。这些原则包括“权力伴随责任，不应不受问责”以及“AI应在设计上做到安全、诚实和透明”。"
+                "x": "Nvidia Corp表示，正在重新评估在台湾的部分产品出货是否符合美国法律。目前，外界围绕其最先进的AI芯片如何在美国出口限制下流入中国的审视日益加强。Nvidia在一份监管文件中表示，由于发现内部控制存在“重大缺陷”，将推迟发布季度财报。"
               },
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-                "cap": "Jensen Huang是9月出席国王Dumfries House会议的AI人士之一"
+                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+                "cap": "图片：Reuters"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind负责人Sir Demis Hassabis表示，人类应始终掌控这项技术。International Association for Safe and Ethical AI主席Stuart Russell对这些原则表示欢迎，称“政府早该倾听了”。"
+                "x": "Bloomberg News上月报道，包括一台被追溯至Gigabyte Technology Co的GB300 NVL72机架在内的Blackwell半导体，被安装在上海一处数据中心。Gigabyte表示，该机架凭台湾出口许可证运往一家马来西亚客户。台湾经济部表示，正考虑扩大对先进芯片的出口管制。Nvidia报告称，在截至10月25日的三个月里，来自总部位于台湾的客户的收入为303亿美元。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Gigantes tecnológicos respaldan\n10 reglas de AI tras ver al Rey",
-          "body": "Los Principios de Dumfries House, por la cumbre de AI del Rey allí en septiembre, buscan una AI centrada en lo humano.",
-          "mini_headline": "Tecnológicas apoyan 10 reglas de AI",
+          "headline": "Nvidia revisa envíos en Taiwán\npor las normas de exportación",
+          "body": "Nvidia informó a la SEC que revisa si sus envíos controlados en Taiwán cumplen las normas de exportación de EE. UU.",
+          "mini_headline": "Nvidia revisa envíos en Taiwán",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b0b0/live/b27b27b0-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-                "cap": "Sir Demis Hassabis, de Google (izquierda), fue uno de los líderes tecnológicos que se reunieron con el Rey en Buckingham Palace junto al primer ministro Andy Burnham (derecha)"
-              },
-              {
                 "t": "p",
-                "x": "Grandes tecnológicas como Nvidia, Google y Microsoft han acordado 10 principios para guiar el desarrollo de la inteligencia artificial (AI) tras reunirse con el rey Charles III. Los Dumfries House Principles fueron elaborados por The Ditchley Foundation con grandes tecnológicas, el gobierno y figuras académicas, y llevan el nombre de una cumbre que el Rey convocó en Dumfries House, en Ayrshire, en septiembre."
-              },
-              {
-                "t": "p",
-                "x": "En un discurso en Buckingham Palace el viernes, el Rey advirtió que el mundo tenía \"poco tiempo que perder\" para garantizar la seguridad y protección de la humanidad frente a la AI. Los principios incluyen \"El poder conlleva responsabilidad y no debe estar exento de rendir cuentas\" y \"La AI debe ser segura, honesta y transparente desde su diseño\"."
+                "x": "Nvidia Corp dijo que está reevaluando algunos envíos de productos en Taiwán para verificar que cumplen la ley de EE. UU., mientras el fabricante de chips afronta un escrutinio creciente sobre cómo sus chips de IA más avanzados llegaron a China pese a las restricciones de exportación estadounidenses. En un documento regulatorio, Nvidia dijo que retrasaba su informe financiero trimestral tras identificar \"debilidades materiales\" en sus controles internos."
               },
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/94dd/live/b6ec46d0-efd0-11f1-9292-6b87721b96f9.jpg",
-                "cap": "Jensen Huang fue una de las figuras de la AI presentes en la reunión del Rey en Dumfries House en septiembre"
+                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+                "cap": "Foto: Reuters"
               },
               {
                 "t": "p",
-                "x": "Sir Demis Hassabis, jefe de Google DeepMind, dijo que los humanos siempre deben tener el control de la tecnología. Stuart Russell, presidente de la International Association for Safe and Ethical AI, celebró los principios y dijo que \"ya es hora de que los gobiernos escuchen\"."
+                "x": "Bloomberg News informó el mes pasado que semiconductores Blackwell, incluido un rack GB300 NVL72 que rastreó hasta Gigabyte Technology Co, estaban instalados en un centro de datos de Shanghái. Gigabyte dijo que el rack se envió a un cliente de Malasia con una licencia de exportación de Taiwán. El Ministerio de Asuntos Económicos de Taiwán dijo que estudia ampliar los controles de exportación de chips avanzados. Nvidia registró ingresos de 30.300 millones de dólares procedentes de clientes con sede en Taiwán en los tres meses terminados el 25 de octubre."
               }
             ]
           }
@@ -567,165 +759,171 @@
       }
     },
     {
-      "id": "politics-eu-chip-industrial-ai",
+      "id": "tumbler-ridge-chatgpt-logs",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "EU와 기업 여덟 곳\n반도체·산업 AI 시동",
-      "body": "ASML 등 기업은 반도체·AI 사업 효과를 연 최대 €150bn 규모로 본다.",
-      "mini_headline": "EU·기업, 반도체 AI 추진",
+      "headline": "텀블러리지 총격범\nChatGPT 기록 공개",
+      "body": "미 판사가 총격범 ChatGPT 기록을 봉인해 달라는 OpenAI 요청을 기각했다.",
+      "mini_headline": "총격범 ChatGPT 기록 공개",
       "tool": "Politics",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+            "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+            "cap": "나무 주변 바닥에 꽃다발이 놓인 임시 추모 공간에서 한 남성이 고개를 숙이고 있다."
           },
           {
             "t": "p",
-            "x": "EU와 유럽 기업 여덟 곳이 반도체, 컴퓨팅 인프라, 산업 AI에서 US(미국)·중국과의 격차를 좁히려 프로젝트 여덟 개를 지원한다. Reuters에 따르면 우르줄라 폰데어라이엔(Ursula von der Leyen) 유럽연합 집행위원장은 12월 2일 Paris Tech Creators Summit에서 ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, Siemens의 CEOs와 함께 이 프로젝트들에 힘을 실었다. ASML CEO 크리스토프 푸케(Christophe Fouquet)는 기업들이 연설을 넘어 행동으로 옮겨 가는 중이라고 했다."
+            "x": "B.C.주 텀블러리지(Tumbler Ridge) 총기 난사 소송을 맡은 U.S. 연방 판사가 총격범 제시 반 루첼라르(Jesse Van Rootselaar)와 ChatGPT 간 대화를 비공개로 해 달라는 OpenAI의 요청을 기각했다. OpenAI는 진행 중인 RCMP 수사와 U.S. 저장통신법(Stored Communications Act), B.C.주 개인정보보호법을 근거로 내세웠다."
           },
           {
             "t": "p",
-            "x": "지금까지 이름이 공개된 프로젝트는 업계가 자금을 대는 반도체 설계 회사 하나뿐이다. 이 회사는 2028년까지 자동차·항공우주·방위·로봇 제조사를 위한 첫 설계를 내놓을 계획이다. 나머지 일곱 개는 컴퓨팅 인프라와 산업 AI에 집중한다. 밑그림은 EU 특사 짐 하게만 스나베(Jim Hagemann Snabe)의 계획으로, 집행위원회가 아직 검토하고 있다. 계획은 제조, 운송, 의료, 농업 등 여섯 개 우선 분야와 반도체, 컴퓨팅 역량, AI 모델 등 네 개 기술 계층을 아우른다."
+            "x": "재클린 콜리 U.S. 판사는 OpenAI가 공익보다 앞서는 \"계속된 비밀 유지\"의 설득력 있는 이유를 보여주지 못했다며 좁은 범위의 가림 처리만 허용한다고 밝혔다. 무기·폭발물 제조에 관한 실행·전술 지침과, 제3자 특히 미성년자를 식별할 수 있는 일부 언급은 봉인 상태로 남을 수 있다. 콜리 판사는 RCMP를 비롯한 B.C.주 정부 기관 어디도 봉인을 요청하지 않았고 주 정부는 이에 반대했다고 말했다."
           },
           {
             "t": "p",
-            "x": "기업들은 프로젝트별 자금 규모나 후원자를 밝히지 않았다. 이들은 2030년부터 2035년까지 이 노력으로 유럽의 경제 산출이 연간 최대 €150 billion 늘어날 수 있다고 추산한다. 집행위원회는 2027년 3월 다음 단계를 검토한다."
+            "x": "원고들은 ChatGPT 대화를 폭넓게 인용한 수정 소장을 12월 8일 공개 사건기록에 낼 예정이다. 전체 기록은 별도 절차에서 어느 부분을 계속 봉인할지 가린다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "EU and eight firms launch\nchip and industrial AI push",
-          "body": "The EU and eight firms including ASML backed eight chip and AI projects the firms say could add up to €150bn a year.",
-          "mini_headline": "EU, firms launch chip AI push",
+          "headline": "Tumbler Ridge ChatGPT logs\nordered made public",
+          "body": "A US judge rejected OpenAI's bid to seal the Tumbler Ridge shooter's ChatGPT logs, allowing only limited redactions.",
+          "mini_headline": "Shooter's ChatGPT logs unsealed",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+                "cap": "A man with his head bowed at a makeshift memorial with bouquets of flowers on the ground around a tree."
               },
               {
                 "t": "p",
-                "x": "The EU and eight European companies are backing eight projects to narrow Europe’s gap with the US and China in chips, computing infrastructure, and industrial AI. At the December 2 Paris Tech Creators Summit, European Commission President Ursula von der Leyen endorsed the projects alongside the CEOs of ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, and Siemens, Reuters reported. ASML CEO Christophe Fouquet said the companies were moving from speeches to action."
+                "x": "A U.S. federal judge in the Tumbler Ridge, B.C., mass-shooting lawsuits has rejected OpenAI's request to keep ChatGPT communications with the shooter, Jesse Van Rootselaar, confidential. OpenAI had cited an ongoing RCMP investigation, the U.S. Stored Communications Act and B.C. privacy law."
               },
               {
                 "t": "p",
-                "x": "The only project named so far is an industry-funded chip design firm expected to deliver its first designs by 2028 for automotive, aerospace, defense, and robotics manufacturers. The other seven focus on computing infrastructure and industrial AI. They draw on EU special envoy Jim Hagemann Snabe’s plan, still under Commission review. It covers six priority sectors, including manufacturing, transportation, medicine, and agriculture, and four technology layers, including semiconductors, computing capacity, and AI models."
+                "x": "U.S. Judge Jacqueline Corley said OpenAI failed to show compelling reasons for \"continued secrecy\" that outweighed the public interest, and only narrow redactions would be allowed. Operational and tactical guidance related to making weapons and explosives, and certain identifying references to third parties, particularly minors, could remain sealed. Corley said neither the RCMP nor any other B.C. government entity requested sealing; the provincial government opposed it."
               },
               {
                 "t": "p",
-                "x": "The companies haven’t disclosed funding amounts or backers for individual projects. They estimate the effort could add up to €150 billion a year to Europe’s economic output from 2030 to 2035. The Commission will consider next steps in March 2027."
+                "x": "Plaintiffs will file amended complaints, including extensive quotes of the ChatGPT communications, on the public docket on Dec. 8. The complete logs will go through a separate process to determine what portions can remain sealed."
               }
             ]
           }
         },
         "ko": {
-          "headline": "EU와 기업 여덟 곳\n반도체·산업 AI 시동",
-          "body": "ASML 등 기업은 반도체·AI 사업 효과를 연 최대 €150bn 규모로 본다.",
-          "mini_headline": "EU·기업, 반도체 AI 추진",
+          "headline": "텀블러리지 총격범\nChatGPT 기록 공개",
+          "body": "미 판사가 총격범 ChatGPT 기록을 봉인해 달라는 OpenAI 요청을 기각했다.",
+          "mini_headline": "총격범 ChatGPT 기록 공개",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+                "cap": "나무 주변 바닥에 꽃다발이 놓인 임시 추모 공간에서 한 남성이 고개를 숙이고 있다."
               },
               {
                 "t": "p",
-                "x": "EU와 유럽 기업 여덟 곳이 반도체, 컴퓨팅 인프라, 산업 AI에서 US(미국)·중국과의 격차를 좁히려 프로젝트 여덟 개를 지원한다. Reuters에 따르면 우르줄라 폰데어라이엔(Ursula von der Leyen) 유럽연합 집행위원장은 12월 2일 Paris Tech Creators Summit에서 ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, Siemens의 CEOs와 함께 이 프로젝트들에 힘을 실었다. ASML CEO 크리스토프 푸케(Christophe Fouquet)는 기업들이 연설을 넘어 행동으로 옮겨 가는 중이라고 했다."
+                "x": "B.C.주 텀블러리지(Tumbler Ridge) 총기 난사 소송을 맡은 U.S. 연방 판사가 총격범 제시 반 루첼라르(Jesse Van Rootselaar)와 ChatGPT 간 대화를 비공개로 해 달라는 OpenAI의 요청을 기각했다. OpenAI는 진행 중인 RCMP 수사와 U.S. 저장통신법(Stored Communications Act), B.C.주 개인정보보호법을 근거로 내세웠다."
               },
               {
                 "t": "p",
-                "x": "지금까지 이름이 공개된 프로젝트는 업계가 자금을 대는 반도체 설계 회사 하나뿐이다. 이 회사는 2028년까지 자동차·항공우주·방위·로봇 제조사를 위한 첫 설계를 내놓을 계획이다. 나머지 일곱 개는 컴퓨팅 인프라와 산업 AI에 집중한다. 밑그림은 EU 특사 짐 하게만 스나베(Jim Hagemann Snabe)의 계획으로, 집행위원회가 아직 검토하고 있다. 계획은 제조, 운송, 의료, 농업 등 여섯 개 우선 분야와 반도체, 컴퓨팅 역량, AI 모델 등 네 개 기술 계층을 아우른다."
+                "x": "재클린 콜리 U.S. 판사는 OpenAI가 공익보다 앞서는 \"계속된 비밀 유지\"의 설득력 있는 이유를 보여주지 못했다며 좁은 범위의 가림 처리만 허용한다고 밝혔다. 무기·폭발물 제조에 관한 실행·전술 지침과, 제3자 특히 미성년자를 식별할 수 있는 일부 언급은 봉인 상태로 남을 수 있다. 콜리 판사는 RCMP를 비롯한 B.C.주 정부 기관 어디도 봉인을 요청하지 않았고 주 정부는 이에 반대했다고 말했다."
               },
               {
                 "t": "p",
-                "x": "기업들은 프로젝트별 자금 규모나 후원자를 밝히지 않았다. 이들은 2030년부터 2035년까지 이 노력으로 유럽의 경제 산출이 연간 최대 €150 billion 늘어날 수 있다고 추산한다. 집행위원회는 2027년 3월 다음 단계를 검토한다."
+                "x": "원고들은 ChatGPT 대화를 폭넓게 인용한 수정 소장을 12월 8일 공개 사건기록에 낼 예정이다. 전체 기록은 별도 절차에서 어느 부분을 계속 봉인할지 가린다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EUと八社、半導体と\n産業AIの推進に着手",
-          "body": "EUとASMLなど八社が、年最大€150bn の効果を見込む半導体・AI計画を支援する。",
-          "mini_headline": "EUと企業、半導体AI推進",
+          "headline": "タンブラーリッジ銃撃犯の\nChatGPT記録に公開命令",
+          "body": "米判事は銃撃犯のChatGPT記録を非公開にするOpenAIの申し立てを退けた。",
+          "mini_headline": "銃撃犯のChatGPT記録を公開へ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+                "cap": "木の周りの地面に花束が置かれた仮設の追悼場所で、頭を垂れる男性。"
               },
               {
                 "t": "p",
-                "x": "EUと欧州企業八社は、半導体、コンピューティング基盤、産業AIの分野でUSや中国との差を縮めるため、八つのプロジェクトを支援する。Reutersによると、12月2日のParis Tech Creators Summitで、欧州委員会のウルズラ・フォンデアライエン(Ursula von der Leyen)委員長がASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP、SiemensのCEOsとともにこれらのプロジェクトを支持した。ASMLのCEOクリストフ・フーケ(Christophe Fouquet)は、各社が演説から行動に移りつつあると述べた。"
+                "x": "B.C.州タンブラーリッジ(Tumbler Ridge)の銃乱射事件をめぐる訴訟で、U.S.連邦判事は、銃撃犯ジェシー・ヴァン・ルートセラー(Jesse Van Rootselaar)とChatGPTのやり取りを非公開にするよう求めたOpenAIの申し立てを退けた。OpenAIは、進行中のRCMPの捜査、U.S.の保存通信法(Stored Communications Act)、B.C.州のプライバシー法を根拠に挙げていた。"
               },
               {
                 "t": "p",
-                "x": "これまでに名前が明らかになったのは業界出資の半導体設計会社だけで、2028年までに自動車、航空宇宙、防衛、ロボットの各メーカー向けに最初の設計を提供する見通しだ。残る七つはコンピューティング基盤と産業AIに焦点を当てる。いずれも、欧州委員会がなお検討中のEU特使ジム・ハーゲマン・スナーベ(Jim Hagemann Snabe)の計画に基づく。計画は製造、運輸、医療、農業など六つの優先分野と、半導体、計算能力、AIモデルなど四つの技術レイヤーを対象とする。"
+                "x": "U.S.のジャクリーン・コーリー判事は、OpenAIは公共の利益を上回る「継続的な秘密保持」の説得力ある理由を示せなかったとし、認められるのはごく限られた黒塗りのみだと述べた。武器や爆発物の製造に関する実行上・戦術上の指南、そして第三者、特に未成年者を特定し得る一部の言及は、非公開のままにできる。コーリー判事は、RCMPもB.C.州のほかの政府機関も非公開を求めておらず、州政府は反対したと述べた。"
               },
               {
                 "t": "p",
-                "x": "各社は個別プロジェクトの資金額や出資者を明らかにしていない。この取り組みにより、2030年から2035年にかけて欧州の経済生産を年最大€150 billion 押し上げられると見積もっている。欧州委員会は2027年3月に次の段階を検討する。"
+                "x": "原告側は12月8日、ChatGPTのやり取りを広範に引用した修正訴状を公開の訴訟記録に提出する。記録の全文は、どの部分を非公開のままにできるかを決める別の手続きを経る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU与八家企业启动\n芯片和工业AI计划",
-          "body": "EU与ASML等八家企业支持八个芯片和AI项目，企业称每年最多可带来€150bn 产出。",
-          "mini_headline": "EU与企业推动芯片AI",
+          "headline": "坦布勒岭枪手的\nChatGPT记录须公开",
+          "body": "美国法官驳回OpenAI封存坦布勒岭枪手ChatGPT记录的请求，仅允许有限删改。",
+          "mini_headline": "枪手ChatGPT记录解封",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+                "cap": "一名男子在临时纪念点低头默哀，树周围的地上摆满了花束。"
               },
               {
                 "t": "p",
-                "x": "EU与八家欧洲企业正在支持八个项目，以缩小欧洲在芯片、计算基础设施和工业AI领域与US和中国的差距。据Reuters报道，在12月2日的Paris Tech Creators Summit上，欧盟委员会主席Ursula von der Leyen与ASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP和Siemens的CEOs一同为这些项目背书。ASML CEO Christophe Fouquet表示，各公司正从发表讲话转向付诸行动。"
+                "x": "负责B.C.省坦布勒岭（Tumbler Ridge）大规模枪击案诉讼的一名U.S.联邦法官，驳回了OpenAI要求将ChatGPT与枪手杰西·范鲁特塞拉尔（Jesse Van Rootselaar）之间的通信保密的请求。OpenAI此前援引了RCMP正在进行的调查、U.S.《存储通信法》（Stored Communications Act）以及B.C.省的隐私法。"
               },
               {
                 "t": "p",
-                "x": "目前唯一公布名称的项目是一家由业界出资的芯片设计公司，预计在2028年前为汽车、航空航天、国防和机器人制造商交付首批设计。其余七个项目聚焦计算基础设施和工业AI。这些项目借鉴了EU特使Jim Hagemann Snabe的计划，该计划仍在欧盟委员会审议中。计划涵盖制造、交通、医疗和农业等六个优先领域，以及半导体、算力和AI模型等四个技术层。"
+                "x": "U.S.法官杰奎琳·科利（Jacqueline Corley）表示，OpenAI未能证明“继续保密”的充分理由足以压倒公共利益，因此只允许范围很小的删改。与制造武器和爆炸物有关的操作和战术指导，以及涉及第三方（尤其是未成年人）的某些可识别信息，可以继续封存。科利表示，RCMP和B.C.省其他任何政府机构都没有请求封存，省政府则表示反对。"
               },
               {
                 "t": "p",
-                "x": "各公司尚未披露单个项目的资金数额或出资方。它们估计，这一行动在2030年至2035年间每年最多可为欧洲经济产出增加€150 billion 。欧盟委员会将于2027年3月考虑下一步行动。"
+                "x": "原告将于12月8日在公开案卷中提交修改后的诉状，其中包括对ChatGPT通信内容的大量引用。完整记录将通过单独程序，确定哪些部分可以继续封存。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La EU y ocho empresas impulsan\nchips y AI industrial",
-          "body": "La EU y ocho firmas como ASML respaldan ocho proyectos de chips y AI que, dicen, sumarían hasta €150bn al año.",
-          "mini_headline": "La EU y empresas impulsan chips y AI",
+          "headline": "Ordenan publicar los registros\nde ChatGPT de Tumbler Ridge",
+          "body": "Una jueza de EE. UU. rechazó la petición de OpenAI de sellar los registros de ChatGPT del tirador de Tumbler Ridge.",
+          "mini_headline": "Se publican los registros de ChatGPT del tirador",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+                "cap": "Un hombre con la cabeza inclinada ante un memorial improvisado con ramos de flores en el suelo alrededor de un árbol."
               },
               {
                 "t": "p",
-                "x": "La EU y ocho empresas europeas respaldan ocho proyectos para reducir la brecha de Europa con Estados Unidos (US) y China en chips, infraestructura de computación y AI industrial. En la Paris Tech Creators Summit del 2 de diciembre, la presidenta de la Comisión Europea, Ursula von der Leyen, respaldó los proyectos junto a los CEOs de ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP y Siemens, informó Reuters. El CEO de ASML, Christophe Fouquet, dijo que las empresas pasaban de los discursos a la acción."
+                "x": "Una jueza federal de EE. UU. en las demandas por el tiroteo masivo de Tumbler Ridge, B.C., rechazó la petición de OpenAI de mantener confidenciales las comunicaciones de ChatGPT con el tirador, Jesse Van Rootselaar. OpenAI había invocado una investigación en curso de la RCMP, la U.S. Stored Communications Act y la ley de privacidad de B.C."
               },
               {
                 "t": "p",
-                "x": "El único proyecto identificado hasta ahora es una empresa de diseño de chips financiada por la industria que debería entregar sus primeros diseños en 2028 a fabricantes de automoción, aeroespacial, defensa y robótica. Los otros siete se centran en infraestructura de computación y AI industrial. Se basan en el plan del enviado especial de la EU Jim Hagemann Snabe, aún en revisión por la Comisión. Abarca seis sectores prioritarios, entre ellos manufactura, transporte, medicina y agricultura, y cuatro capas tecnológicas, entre ellas semiconductores, capacidad de cómputo y modelos de AI."
+                "x": "La jueza Jacqueline Corley dijo que OpenAI no demostró razones de peso para un \"secreto continuado\" que superaran el interés público, y que solo se permitirían tachaduras limitadas. Podrán seguir selladas las orientaciones operativas y tácticas relacionadas con la fabricación de armas y explosivos, así como ciertas referencias identificativas a terceros, en particular menores. Corley dijo que ni la RCMP ni ninguna otra entidad del gobierno de B.C. solicitó el sellado; el gobierno provincial se opuso."
               },
               {
                 "t": "p",
-                "x": "Las empresas no han revelado montos de financiación ni patrocinadores de cada proyecto. Estiman que el esfuerzo podría sumar hasta €150 billion al año a la producción económica de Europa entre 2030 y 2035. La Comisión estudiará los próximos pasos en marzo de 2027."
+                "x": "Los demandantes presentarán el 8 de diciembre en el expediente público demandas enmendadas que incluyen extensas citas de las comunicaciones de ChatGPT. Los registros completos pasarán por un proceso separado para determinar qué partes pueden seguir selladas."
               }
             ]
           }
@@ -733,105 +931,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "EU와 기업 여덟 곳\n반도체·산업 AI 시동",
-          "body": "ASML 등 기업은 반도체·AI 사업이 연 최대 €150bn 효과를 낸다고 본다.",
-          "mini_headline": "EU·기업, 반도체 AI 추진",
+          "headline": "텀블러리지 총격범\nChatGPT 기록 공개",
+          "body": "미 판사가 OpenAI의 총격범 ChatGPT 기록 봉인 요청을 기각했다.",
+          "mini_headline": "총격범 ChatGPT 기록 공개",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+                "cap": "나무 주변 바닥에 꽃다발이 놓인 임시 추모 공간에서 한 남성이 고개를 숙이고 있다."
               },
               {
                 "t": "p",
-                "x": "EU와 유럽 기업 여덟 곳이 반도체, 컴퓨팅 인프라, 산업 AI에서 US(미국)·중국과의 격차를 줄이기 위한 프로젝트 여덟 개를 지원한다. Reuters에 따르면 우르줄라 폰데어라이엔(Ursula von der Leyen) 유럽연합 집행위원장은 12월 2일 Paris Tech Creators Summit에서 ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, Siemens의 CEOs와 함께 이 프로젝트들을 지지했다. ASML CEO 크리스토프 푸케(Christophe Fouquet)는 기업들이 연설에서 행동으로 옮겨 가고 있다고 말했다."
+                "x": "B.C.주 텀블러리지(Tumbler Ridge) 총기 난사 소송을 맡은 U.S. 연방 판사가 총격범 제시 반 루첼라르(Jesse Van Rootselaar)와 ChatGPT 간 대화를 비공개로 해 달라는 OpenAI의 요청을 기각했다. OpenAI는 진행 중인 RCMP 수사, U.S. 저장통신법(Stored Communications Act), B.C.주 개인정보보호법을 근거로 들었다."
               },
               {
                 "t": "p",
-                "x": "지금까지 이름이 공개된 프로젝트는 업계가 자금을 대는 반도체 설계 회사 하나뿐이며, 2028년까지 자동차·항공우주·방위·로봇 제조사를 위한 첫 설계를 내놓을 예정이다. 나머지 일곱 개는 컴퓨팅 인프라와 산업 AI에 초점을 맞춘다. 이들 프로젝트는 집행위원회가 아직 검토 중인 EU 특사 짐 하게만 스나베(Jim Hagemann Snabe)의 계획을 바탕으로 한다. 이 계획은 제조, 운송, 의료, 농업 등 여섯 개 우선 분야와 반도체, 컴퓨팅 역량, AI 모델 등 네 개 기술 계층을 다룬다."
+                "x": "재클린 콜리 U.S. 판사는 OpenAI가 공익보다 우선하는 \"계속된 비밀 유지\"의 설득력 있는 이유를 보여주지 못했다며, 범위가 좁은 가림 처리만 허용된다고 밝혔다. 무기와 폭발물 제조에 관한 실행·전술 지침, 그리고 제3자, 특히 미성년자를 식별할 수 있는 일부 언급은 봉인 상태로 남을 수 있다. 콜리 판사는 RCMP를 비롯한 B.C.주 정부 기관 어느 곳도 봉인을 요청하지 않았고, 주 정부는 이에 반대했다고 말했다."
               },
               {
                 "t": "p",
-                "x": "기업들은 개별 프로젝트의 자금 규모나 후원자를 공개하지 않았다. 이들은 이 노력이 2030년부터 2035년까지 유럽의 경제 산출을 연간 최대 €150 billion 늘릴 수 있다고 추산한다. 집행위원회는 2027년 3월 다음 단계를 검토한다."
+                "x": "원고들은 ChatGPT 대화를 폭넓게 인용한 수정 소장을 12월 8일 공개 사건기록에 제출할 예정이다. 전체 기록은 별도 절차를 거쳐 어느 부분을 계속 봉인할지 정한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EUと八社、半導体と\n産業AIの推進に着手",
-          "body": "EUとASMLなど八社が、年最大€150bn の効果を見込む半導体・AI計画を支援する。",
-          "mini_headline": "EUと企業、半導体AI推進",
+          "headline": "タンブラーリッジ銃撃犯の\nChatGPT記録に公開命令",
+          "body": "米判事は銃撃犯のChatGPT記録を非公開にするOpenAIの申し立てを退けた。",
+          "mini_headline": "銃撃犯のChatGPT記録を公開へ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+                "cap": "木の周りの地面に花束が置かれた仮設の追悼場所で、頭を垂れる男性。"
               },
               {
                 "t": "p",
-                "x": "EUと欧州企業八社は、半導体、コンピューティング基盤、産業AIの分野でUSや中国との差を縮めるため、八つのプロジェクトを支援する。Reutersによると、12月2日のParis Tech Creators Summitで、欧州委員会のウルズラ・フォンデアライエン(Ursula von der Leyen)委員長がASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP、SiemensのCEOsとともにこれらのプロジェクトを支持した。ASMLのCEOクリストフ・フーケ(Christophe Fouquet)は、各社が演説から行動に移りつつあると述べた。"
+                "x": "B.C.州タンブラーリッジ(Tumbler Ridge)の銃乱射事件をめぐる訴訟で、U.S.連邦判事は、銃撃犯ジェシー・ヴァン・ルートセラー(Jesse Van Rootselaar)とChatGPTのやり取りを非公開にするよう求めたOpenAIの申し立てを退けた。OpenAIは、進行中のRCMPの捜査、U.S.の保存通信法(Stored Communications Act)、B.C.州のプライバシー法を根拠に挙げていた。"
               },
               {
                 "t": "p",
-                "x": "これまでに名前が明らかになったのは業界出資の半導体設計会社だけで、2028年までに自動車、航空宇宙、防衛、ロボットの各メーカー向けに最初の設計を提供する見通しだ。残る七つはコンピューティング基盤と産業AIに焦点を当てる。いずれも、欧州委員会がなお検討中のEU特使ジム・ハーゲマン・スナーベ(Jim Hagemann Snabe)の計画に基づく。計画は製造、運輸、医療、農業など六つの優先分野と、半導体、計算能力、AIモデルなど四つの技術レイヤーを対象とする。"
+                "x": "U.S.のジャクリーン・コーリー判事は、OpenAIは公共の利益を上回る「継続的な秘密保持」の説得力ある理由を示せなかったとし、認められるのはごく限られた黒塗りのみだと述べた。武器や爆発物の製造に関する実行上・戦術上の指南、そして第三者、特に未成年者を特定し得る一部の言及は、非公開のままにできる。コーリー判事は、RCMPもB.C.州のほかの政府機関も非公開を求めておらず、州政府は反対したと述べた。"
               },
               {
                 "t": "p",
-                "x": "各社は個別プロジェクトの資金額や出資者を明らかにしていない。この取り組みにより、2030年から2035年にかけて欧州の経済生産を年最大€150 billion 押し上げられると見積もっている。欧州委員会は2027年3月に次の段階を検討する。"
+                "x": "原告側は12月8日、ChatGPTのやり取りを広範に引用した修正訴状を公開の訴訟記録に提出する。記録の全文は、どの部分を非公開のままにできるかを決める別の手続きを経る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "EU与八家企业启动\n芯片和工业AI计划",
-          "body": "EU与ASML等八家企业支持八个芯片和AI项目，企业称每年最多可带来€150bn 产出。",
-          "mini_headline": "EU与企业推动芯片AI",
+          "headline": "坦布勒岭枪手的\nChatGPT记录须公开",
+          "body": "美国法官驳回OpenAI封存坦布勒岭枪手ChatGPT记录的请求，仅允许有限删改。",
+          "mini_headline": "枪手ChatGPT记录解封",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+                "cap": "一名男子在临时纪念点低头默哀，树周围的地上摆满了花束。"
               },
               {
                 "t": "p",
-                "x": "EU与八家欧洲企业正在支持八个项目，以缩小欧洲在芯片、计算基础设施和工业AI领域与US和中国的差距。据Reuters报道，在12月2日的Paris Tech Creators Summit上，欧盟委员会主席Ursula von der Leyen与ASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP和Siemens的CEOs一同为这些项目背书。ASML CEO Christophe Fouquet表示，各公司正从发表讲话转向付诸行动。"
+                "x": "负责B.C.省坦布勒岭（Tumbler Ridge）大规模枪击案诉讼的一名U.S.联邦法官，驳回了OpenAI要求将ChatGPT与枪手杰西·范鲁特塞拉尔（Jesse Van Rootselaar）之间的通信保密的请求。OpenAI此前援引了RCMP正在进行的调查、U.S.《存储通信法》（Stored Communications Act）以及B.C.省的隐私法。"
               },
               {
                 "t": "p",
-                "x": "目前唯一公布名称的项目是一家由业界出资的芯片设计公司，预计在2028年前为汽车、航空航天、国防和机器人制造商交付首批设计。其余七个项目聚焦计算基础设施和工业AI。这些项目借鉴了EU特使Jim Hagemann Snabe的计划，该计划仍在欧盟委员会审议中。计划涵盖制造、交通、医疗和农业等六个优先领域，以及半导体、算力和AI模型等四个技术层。"
+                "x": "U.S.法官杰奎琳·科利（Jacqueline Corley）表示，OpenAI未能证明“继续保密”的充分理由足以压倒公共利益，因此只允许范围很小的删改。与制造武器和爆炸物有关的操作和战术指导，以及涉及第三方（尤其是未成年人）的某些可识别信息，可以继续封存。科利表示，RCMP和B.C.省其他任何政府机构都没有请求封存，省政府则表示反对。"
               },
               {
                 "t": "p",
-                "x": "各公司尚未披露单个项目的资金数额或出资方。它们估计，这一行动在2030年至2035年间每年最多可为欧洲经济产出增加€150 billion 。欧盟委员会将于2027年3月考虑下一步行动。"
+                "x": "原告将于12月8日在公开案卷中提交修改后的诉状，其中包括对ChatGPT通信内容的大量引用。完整记录将通过单独程序，确定哪些部分可以继续封存。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La EU y ocho empresas impulsan\nchips y AI industrial",
-          "body": "La EU y ocho firmas como ASML respaldan ocho proyectos de chips y AI que, dicen, sumarían hasta €150bn al año.",
-          "mini_headline": "La EU y empresas impulsan chips y AI",
+          "headline": "Ordenan publicar los registros\nde ChatGPT de Tumbler Ridge",
+          "body": "Una jueza de EE. UU. rechazó la petición de OpenAI de sellar los registros de ChatGPT del tirador de Tumbler Ridge.",
+          "mini_headline": "Se publican los registros de ChatGPT del tirador",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png"
+                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+                "cap": "Un hombre con la cabeza inclinada ante un memorial improvisado con ramos de flores en el suelo alrededor de un árbol."
               },
               {
                 "t": "p",
-                "x": "La EU y ocho empresas europeas respaldan ocho proyectos para reducir la brecha de Europa con Estados Unidos (US) y China en chips, infraestructura de computación y AI industrial. En la Paris Tech Creators Summit del 2 de diciembre, la presidenta de la Comisión Europea, Ursula von der Leyen, respaldó los proyectos junto a los CEOs de ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP y Siemens, informó Reuters. El CEO de ASML, Christophe Fouquet, dijo que las empresas pasaban de los discursos a la acción."
+                "x": "Una jueza federal de EE. UU. en las demandas por el tiroteo masivo de Tumbler Ridge, B.C., rechazó la petición de OpenAI de mantener confidenciales las comunicaciones de ChatGPT con el tirador, Jesse Van Rootselaar. OpenAI había invocado una investigación en curso de la RCMP, la U.S. Stored Communications Act y la ley de privacidad de B.C."
               },
               {
                 "t": "p",
-                "x": "El único proyecto identificado hasta ahora es una empresa de diseño de chips financiada por la industria que debería entregar sus primeros diseños en 2028 a fabricantes de automoción, aeroespacial, defensa y robótica. Los otros siete se centran en infraestructura de computación y AI industrial. Se basan en el plan del enviado especial de la EU Jim Hagemann Snabe, aún en revisión por la Comisión. Abarca seis sectores prioritarios, entre ellos manufactura, transporte, medicina y agricultura, y cuatro capas tecnológicas, entre ellas semiconductores, capacidad de cómputo y modelos de AI."
+                "x": "La jueza Jacqueline Corley dijo que OpenAI no demostró razones de peso para un \"secreto continuado\" que superaran el interés público, y que solo se permitirían tachaduras limitadas. Podrán seguir selladas las orientaciones operativas y tácticas relacionadas con la fabricación de armas y explosivos, así como ciertas referencias identificativas a terceros, en particular menores. Corley dijo que ni la RCMP ni ninguna otra entidad del gobierno de B.C. solicitó el sellado; el gobierno provincial se opuso."
               },
               {
                 "t": "p",
-                "x": "Las empresas no han revelado montos de financiación ni patrocinadores de cada proyecto. Estiman que el esfuerzo podría sumar hasta €150 billion al año a la producción económica de Europa entre 2030 y 2035. La Comisión estudiará los próximos pasos en marzo de 2027."
+                "x": "Los demandantes presentarán el 8 de diciembre en el expediente público demandas enmendadas que incluyen extensas citas de las comunicaciones de ChatGPT. Los registros completos pasarán por un proceso separado para determinar qué partes pueden seguir selladas."
               }
             ]
           }
@@ -839,15 +1041,15 @@
       }
     },
     {
-      "id": "politics-ai-campaign-song",
-      "source_lang": "ko",
+      "id": "uk-mps-datacentre-planning-inquiry",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "공소청, AI 선거송\n기소유예 처분",
-      "body": "공소청은 AI를 음원 제작 수단으로만 쓴 경우 처벌 필요성이 낮다고 봤다.",
-      "mini_headline": "AI 선거송 기소유예",
+      "headline": "영국 MPs, AI\n데이터센터 비용 점검",
+      "body": "하원 위원회가 100 MW-plus 데이터센터 계획 규칙을 두고 의견을 구한다.",
+      "mini_headline": "AI 데이터센터 비용 따지는 MPs",
       "tool": "Politics",
-      "source": "매일경제",
-      "url": "https://m.mk.co.kr/amp/12226144",
+      "source": "The Register",
+      "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
@@ -855,717 +1057,215 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-            "cap": "서울 서초구 공소청 깃발이 휘날리고 있다. [사진=연합뉴스]"
+            "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
           },
           {
             "t": "p",
-            "x": "공소청이 6·3 지방선거 당시 인공지능(AI)으로 선거송을 제작·유포해 공직선거법 위반 혐의로 고발된 사건 가운데 AI 기술을 악용하지 않은 경우 원칙적으로 기소유예 처분을 내린 것으로 파악됐다. 공소청도 선관위와 마찬가지로 선거법 위반 혐의가 인정된다고 봤으나, AI를 음원 제작 수단으로 활용하는 데 그쳤다면 형사처벌의 필요성은 낮다고 판단했다."
+            "x": "영국 하원의 데이터센터 국가정책성명위원회(National Policy Statement for Data Centres Committee)가 국가적으로 중요한 데이터센터 개발을 다룰 정부의 계획 체계안을 검토하며 증거 제출을 요청했다. MPs는 제안된 100 MW 기준이 적절한지 묻고, 전력망 용량과 전기 요금, 폐열, 물 사용, 야생동물·그린벨트(Green Belt) 보호에 관한 증거를 받고 있다."
           },
           {
             "t": "p",
-            "x": "선관위는 AI로 만든 음성이 실제 사람의 목소리와 구별하기 어려울 경우 딥페이크 선거운동에 해당한다고 보고 관련 사건을 고발했다. 공직선거법 제82조의8은 선거일 90일 전부터 선거일까지 이런 행위를 금지하며, 위반 시 법정형은 7년 이하의 징역 또는 1000만원 이상 5000만원 이하의 벌금이다."
-          },
-          {
-            "t": "p",
-            "x": "공소청은 특정 가수의 목소리를 모방해 해당 가수가 후보자를 지지하는 것처럼 꾸몄다면 유권자의 판단을 왜곡할 수 있지만, 가수나 성우 대신 AI로 음원을 제작한 경우에는 선거의 공정성을 훼손할 우려가 상대적으로 작다고 봤다. 공소청 내부에서는 AI 기술의 발전을 반영해 공직선거법을 개정할 필요가 있다는 의견도 제기된 것으로 전해졌다."
+            "x": "위원회는 개발업체들이 내세우는 일자리와 경제 효과가 실제로 타당한지도 따져볼 계획이다. 토비 퍼킨스(Toby Perkins) MP 위원장은 \"데이터센터는 AI와 영국 디지털 경제의 성장에 매우 중요할 것이다… 그러나 더 많이 짓는 데는 어려운 선택이 따를 것\"이라고 말했다. 서면 증거는 12월 21일까지 받으며, 정부 자체 협의는 1월 8일에 마감된다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "공소청, AI 선거송\n기소유예 처분",
-          "body": "공소청은 AI를 음원 제작 수단으로만 쓴 경우 처벌 필요성이 낮다고 봤다.",
-          "mini_headline": "AI 선거송 기소유예",
+        "en": {
+          "headline": "MPs probe the price of\nBritain's AI datacenters",
+          "body": "A Commons committee is seeking evidence on planning rules for 100 MW-plus datacenters, from grid power to water use.",
+          "mini_headline": "MPs probe AI datacenter costs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-                "cap": "서울 서초구 공소청 깃발이 휘날리고 있다. [사진=연합뉴스]"
+                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "공소청이 6·3 지방선거 당시 인공지능(AI)으로 선거송을 제작·유포해 공직선거법 위반 혐의로 고발된 사건 가운데 AI 기술을 악용하지 않은 경우 원칙적으로 기소유예 처분을 내린 것으로 파악됐다. 공소청도 선관위와 마찬가지로 선거법 위반 혐의가 인정된다고 봤으나, AI를 음원 제작 수단으로 활용하는 데 그쳤다면 형사처벌의 필요성은 낮다고 판단했다."
+                "x": "The House of Commons' National Policy Statement for Data Centres Committee has launched a call for evidence as it scrutinizes the government's proposed planning framework for nationally significant datacenter developments. MPs are asking whether the proposed 100 MW threshold is pitched at the right level, and are seeking evidence on grid capacity and electricity bills, waste heat, water use, and protection for wildlife and Green Belt land."
               },
               {
                 "t": "p",
-                "x": "선관위는 AI로 만든 음성이 실제 사람의 목소리와 구별하기 어려울 경우 딥페이크 선거운동에 해당한다고 보고 관련 사건을 고발했다. 공직선거법 제82조의8은 선거일 90일 전부터 선거일까지 이런 행위를 금지하며, 위반 시 법정형은 7년 이하의 징역 또는 1000만원 이상 5000만원 이하의 벌금이다."
-              },
-              {
-                "t": "p",
-                "x": "공소청은 특정 가수의 목소리를 모방해 해당 가수가 후보자를 지지하는 것처럼 꾸몄다면 유권자의 판단을 왜곡할 수 있지만, 가수나 성우 대신 AI로 음원을 제작한 경우에는 선거의 공정성을 훼손할 우려가 상대적으로 작다고 봤다. 공소청 내부에서는 AI 기술의 발전을 반영해 공직선거법을 개정할 필요가 있다는 의견도 제기된 것으로 전해졌다."
+                "x": "They also want to establish whether the jobs and economic benefits touted by developers stack up. \"Data centres will be crucial to the growth of AI and the UK's digital economy... But building more of them will come with difficult choices,\" said committee chair Toby Perkins MP. Written evidence is accepted until December 21; the government's own consultation closes on January 8."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Prosecutors defer charges over\nAI campaign songs",
-          "body": "The prosecution service saw little need to punish cases where AI was used only as a tool to produce music.",
-          "mini_headline": "AI campaign song charges deferred",
+        "ko": {
+          "headline": "영국 MPs, AI\n데이터센터 비용 점검",
+          "body": "하원 위원회가 100 MW-plus 데이터센터 계획 규칙을 두고 의견을 구한다.",
+          "mini_headline": "AI 데이터센터 비용 따지는 MPs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-                "cap": "The flag of the Public Prosecution Service flies in Seocho-gu, Seoul. [Photo=Yonhap News]"
+                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "The Public Prosecution Service has, as a rule, suspended indictment in cases filed under the Public Official Election Act over campaign songs made and spread with artificial intelligence (AI) during the 6·3 local elections, where AI technology was not abused. Like the National Election Commission, the service found the election-law violations were established, but judged there was little need for criminal punishment if AI was merely used as a means of producing the music."
+                "x": "영국 하원의 데이터센터 국가정책성명위원회(National Policy Statement for Data Centres Committee)가 국가적으로 중요한 데이터센터 개발을 다룰 정부의 계획 체계안을 검토하며 증거 제출을 요청했다. MPs는 제안된 100 MW 기준이 적절한지 묻고, 전력망 용량과 전기 요금, 폐열, 물 사용, 야생동물·그린벨트(Green Belt) 보호에 관한 증거를 받고 있다."
               },
               {
                 "t": "p",
-                "x": "The National Election Commission filed the complaints on the view that AI-made voices that are hard to tell apart from a real person's voice amount to deepfake campaigning. Article 82-8 of the Public Official Election Act bans such acts from 90 days before an election through election day, with a statutory penalty of up to 7 years in prison or a fine of between 1000만원 and 5000만원."
-              },
-              {
-                "t": "p",
-                "x": "The service held that imitating a particular singer's voice to make it look as if the singer backs a candidate could distort voters' judgment, but that producing music with AI in place of a singer or voice actor poses a relatively small risk to election fairness. Some within the service have reportedly argued that the Public Official Election Act should be amended to reflect advances in AI technology."
+                "x": "위원회는 개발업체들이 내세우는 일자리와 경제 효과가 실제로 타당한지도 따져볼 계획이다. 토비 퍼킨스(Toby Perkins) MP 위원장은 \"데이터센터는 AI와 영국 디지털 경제의 성장에 매우 중요할 것이다… 그러나 더 많이 짓는 데는 어려운 선택이 따를 것\"이라고 말했다. 서면 증거는 12월 21일까지 받으며, 정부 자체 협의는 1월 8일에 마감된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI選挙ソングを\n公訴庁が起訴猶予",
-          "body": "公訴庁は、AIを音源制作の手段としてのみ使った場合は処罰の必要性が低いと判断した。",
-          "mini_headline": "AI選挙ソング起訴猶予",
+          "headline": "英MPs、AI向け\nデータセンターの代償を検証",
+          "body": "英下院委員会が100 MW-plus級データセンターの計画規則について意見を募る。",
+          "mini_headline": "英MPs、AIデータセンターの代償を検証",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-                "cap": "ソウル・瑞草区の公訴庁の旗がはためいている。[写真=聯合ニュース]"
+                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "公訴庁は、6·3地方選挙の際に人工知能(AI)で選挙ソングを制作・拡散したとして公職選挙法違反の疑いで告発された事件のうち、AI技術を悪用していないケースについて、原則として起訴猶予処分としたことが分かった。公訴庁も選管と同様に選挙法違反の疑いは認められるとみたが、AIを音源制作の手段として使ったにとどまるなら、刑事処罰の必要性は低いと判断した。"
+                "x": "英下院の「データセンターに関する国家政策声明委員会」(National Policy Statement for Data Centres Committee)は、国家的に重要なデータセンター開発に向けた政府の計画枠組み案を精査するため、証拠の提出を呼びかけた。MPsは、提案された100 MWという基準が適切な水準かどうかを問い、送電網の容量と電気料金、廃熱、水の使用、野生生物とグリーンベルト(Green Belt)の保護について証拠を求めている。"
               },
               {
                 "t": "p",
-                "x": "選管は、AIで作った音声が実在の人物の声と区別しにくい場合はディープフェイク選挙運動にあたるとして、関連事件を告発した。公職選挙法第82条の8は選挙日の90日前から選挙日までこうした行為を禁じており、違反時の法定刑は7年以下の懲役または1000만원以上5000만원以下の罰金だ。"
-              },
-              {
-                "t": "p",
-                "x": "公訴庁は、特定の歌手の声をまねてその歌手が候補者を支持しているように装えば有権者の判断をゆがめうるが、歌手や声優の代わりにAIで音源を制作した場合は、選挙の公正性を損なうおそれは相対的に小さいとみた。公訴庁内部では、AI技術の発展を反映して公職選挙法を改正する必要があるとの意見も出ているという。"
+                "x": "委員会は、開発業者がうたう雇用や経済効果が本当に見合うのかも確かめたい考えだ。委員長のトビー・パーキンス(Toby Perkins) MPは「データセンターはAIと英国のデジタル経済の成長に不可欠となる……しかし、さらに建設するには難しい選択が伴う」と述べた。書面での証拠は12月21日まで受け付け、政府自身の意見公募は1月8日に締め切られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "公诉厅对AI竞选歌曲\n作出缓起诉处分",
-          "body": "公诉厅认为，仅将AI用作音源制作手段的情形，处罚必要性较低。",
-          "mini_headline": "AI竞选歌曲获缓起诉",
+          "headline": "英国MPs调查\nAI数据中心的代价",
+          "body": "英国下议院委员会就100 MW-plus数据中心规划规则征集证据，涉及电网与用水。",
+          "mini_headline": "MPs调查AI数据中心成本",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-                "cap": "首尔瑞草区公诉厅的旗帜在飘扬。[图片=韩联社]"
+                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "据了解，在6·3地方选举期间因使用人工智能（AI）制作并传播竞选歌曲、被以涉嫌违反《公职选举法》举报的案件中，对于未滥用AI技术的情形，公诉厅原则上作出了缓起诉处分。公诉厅与选举管理委员会一样，认为违反选举法的嫌疑成立，但判断如果只是把AI用作音源制作手段，刑事处罚的必要性较低。"
+                "x": "英国下议院数据中心国家政策声明委员会（National Policy Statement for Data Centres Committee）发起证据征集，审查政府针对具有国家重要意义的数据中心开发项目提出的规划框架。MPs正在询问拟议的100 MW门槛是否设定得当，并就电网容量与电费、余热、用水以及野生动物和绿化带（Green Belt）保护征集证据。"
               },
               {
                 "t": "p",
-                "x": "选举管理委员会认为，若AI生成的声音难以与真人声音区分，即属于深度伪造竞选活动，并据此举报了相关案件。《公职选举法》第82条之8禁止在选举日前90日至选举日期间实施此类行为，违者法定刑为7年以下有期徒刑或1000만원以上5000만원以下罚金。"
-              },
-              {
-                "t": "p",
-                "x": "公诉厅认为，如果模仿特定歌手的声音、伪装成该歌手支持候选人，可能扭曲选民的判断；但用AI代替歌手或配音演员制作音源的情形，损害选举公正性的风险相对较小。据悉，公诉厅内部也有意见认为，有必要修改《公职选举法》以反映AI技术的发展。"
+                "x": "他们还希望确认开发商所宣传的就业和经济效益是否站得住脚。委员会主席Toby Perkins MP表示：“数据中心对于AI和英国数字经济的增长至关重要……但建设更多数据中心将面临艰难抉择。”书面证据的提交截止日期为12月21日；政府自身的咨询将于1月8日结束。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La Fiscalía suspende cargos por\ncanciones electorales con AI",
-          "body": "La Fiscalía consideró poco necesario castigar los casos en que la AI solo se usó como herramienta para producir música.",
-          "mini_headline": "Suspensión de cargos por canciones con AI",
+          "headline": "MPs británicos examinan el\ncosto de centros de datos de IA",
+          "body": "Un comité de los Comunes pide pruebas sobre la planificación de centros de datos de 100 MW-plus, de la red al agua.",
+          "mini_headline": "Los MPs examinan los centros de datos de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-                "cap": "La bandera de la Fiscalía ondea en Seocho-gu, Seúl. [Foto=Yonhap News]"
+                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "Se ha sabido que la Fiscalía suspendió, como norma general, la acusación en los casos denunciados por presunta infracción de la Ley de Elecciones para Cargos Públicos por crear y difundir canciones electorales con inteligencia artificial (AI) durante las elecciones locales del 6·3, cuando no hubo un uso abusivo de la tecnología de AI. Al igual que la Comisión Electoral, la Fiscalía consideró acreditada la presunta infracción de la ley electoral, pero juzgó que la necesidad de una sanción penal era baja si la AI se limitó a ser un medio para producir la música."
+                "x": "El Comité de la Declaración de Política Nacional para Centros de Datos (National Policy Statement for Data Centres Committee) de la Cámara de los Comunes ha abierto una convocatoria de pruebas mientras examina el marco de planificación propuesto por el Gobierno para los desarrollos de centros de datos de importancia nacional. Los diputados (MPs) preguntan si el umbral propuesto de 100 MW está fijado en el nivel adecuado y buscan pruebas sobre la capacidad de la red y las facturas eléctricas, el calor residual, el uso de agua y la protección de la fauna silvestre y del Green Belt."
               },
               {
                 "t": "p",
-                "x": "La Comisión Electoral denunció los casos al considerar que, si una voz creada con AI es difícil de distinguir de la voz de una persona real, constituye una campaña electoral con deepfake. El artículo 82-8 de la Ley de Elecciones para Cargos Públicos prohíbe estos actos desde 90 días antes de la elección hasta el día de la votación, y la pena prevista es de hasta 7 años de prisión o una multa de entre 1000만원 y 5000만원."
-              },
-              {
-                "t": "p",
-                "x": "La Fiscalía consideró que imitar la voz de un cantante concreto para simular que apoya a un candidato podría distorsionar el juicio de los votantes, pero que producir música con AI en lugar de un cantante o un actor de doblaje supone un riesgo relativamente menor para la equidad electoral. Según se informó, dentro de la Fiscalía también se planteó la necesidad de reformar la Ley de Elecciones para Cargos Públicos para reflejar el avance de la tecnología de AI."
+                "x": "También quieren determinar si los empleos y los beneficios económicos que pregonan los promotores se sostienen. \"Los centros de datos serán cruciales para el crecimiento de la IA y de la economía digital del Reino Unido... Pero construir más de ellos implicará decisiones difíciles\", dijo el presidente del comité, Toby Perkins MP. Se aceptan pruebas escritas hasta el 21 de diciembre; la consulta del propio Gobierno cierra el 8 de enero."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Prosecutors defer charges over\nAI campaign songs",
-          "body": "The prosecution service saw little need to punish cases where AI was used only as a tool to produce music.",
-          "mini_headline": "AI campaign song charges deferred",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-                "cap": "The flag of the Public Prosecution Service flies in Seocho-gu, Seoul. [Photo=Yonhap News]"
-              },
-              {
-                "t": "p",
-                "x": "The Public Prosecution Service has, as a rule, suspended indictment in cases filed under the Public Official Election Act over campaign songs made and spread with artificial intelligence (AI) during the 6·3 local elections, where AI technology was not abused. Like the National Election Commission, the service found the election-law violations were established, but judged there was little need for criminal punishment if AI was merely used as a means of producing the music."
-              },
-              {
-                "t": "p",
-                "x": "The National Election Commission filed the complaints on the view that AI-made voices that are hard to tell apart from a real person's voice amount to deepfake campaigning. Article 82-8 of the Public Official Election Act bans such acts from 90 days before an election through election day, with a statutory penalty of up to 7 years in prison or a fine of between 1000만원 and 5000만원."
-              },
-              {
-                "t": "p",
-                "x": "The service held that imitating a particular singer's voice to make it look as if the singer backs a candidate could distort voters' judgment, but that producing music with AI in place of a singer or voice actor poses a relatively small risk to election fairness. Some within the service have reportedly argued that the Public Official Election Act should be amended to reflect advances in AI technology."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AI選挙ソングを\n公訴庁が起訴猶予",
-          "body": "公訴庁は、AIを音源制作の手段としてのみ使った場合は処罰の必要性が低いと判断した。",
-          "mini_headline": "AI選挙ソング起訴猶予",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-                "cap": "ソウル・瑞草区の公訴庁の旗がはためいている。[写真=聯合ニュース]"
-              },
-              {
-                "t": "p",
-                "x": "公訴庁は、6·3地方選挙の際に人工知能(AI)で選挙ソングを制作・拡散したとして公職選挙法違反の疑いで告発された事件のうち、AI技術を悪用していないケースについて、原則として起訴猶予処分としたことが分かった。公訴庁も選管と同様に選挙法違反の疑いは認められるとみたが、AIを音源制作の手段として使ったにとどまるなら、刑事処罰の必要性は低いと判断した。"
-              },
-              {
-                "t": "p",
-                "x": "選管は、AIで作った音声が実在の人物の声と区別しにくい場合はディープフェイク選挙運動にあたるとして、関連事件を告発した。公職選挙法第82条の8は選挙日の90日前から選挙日までこうした行為を禁じており、違反時の法定刑は7年以下の懲役または1000만원以上5000만원以下の罰金だ。"
-              },
-              {
-                "t": "p",
-                "x": "公訴庁は、特定の歌手の声をまねてその歌手が候補者を支持しているように装えば有権者の判断をゆがめうるが、歌手や声優の代わりにAIで音源を制作した場合は、選挙の公正性を損なうおそれは相対的に小さいとみた。公訴庁内部では、AI技術の発展を反映して公職選挙法を改正する必要があるとの意見も出ているという。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "公诉厅对AI竞选歌曲\n作出缓起诉处分",
-          "body": "公诉厅认为，仅将AI用作音源制作手段的情形，处罚必要性较低。",
-          "mini_headline": "AI竞选歌曲获缓起诉",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-                "cap": "首尔瑞草区公诉厅的旗帜在飘扬。[图片=韩联社]"
-              },
-              {
-                "t": "p",
-                "x": "据了解，在6·3地方选举期间因使用人工智能（AI）制作并传播竞选歌曲、被以涉嫌违反《公职选举法》举报的案件中，对于未滥用AI技术的情形，公诉厅原则上作出了缓起诉处分。公诉厅与选举管理委员会一样，认为违反选举法的嫌疑成立，但判断如果只是把AI用作音源制作手段，刑事处罚的必要性较低。"
-              },
-              {
-                "t": "p",
-                "x": "选举管理委员会认为，若AI生成的声音难以与真人声音区分，即属于深度伪造竞选活动，并据此举报了相关案件。《公职选举法》第82条之8禁止在选举日前90日至选举日期间实施此类行为，违者法定刑为7年以下有期徒刑或1000만원以上5000만원以下罚金。"
-              },
-              {
-                "t": "p",
-                "x": "公诉厅认为，如果模仿特定歌手的声音、伪装成该歌手支持候选人，可能扭曲选民的判断；但用AI代替歌手或配音演员制作音源的情形，损害选举公正性的风险相对较小。据悉，公诉厅内部也有意见认为，有必要修改《公职选举法》以反映AI技术的发展。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La Fiscalía suspende cargos por\ncanciones electorales con AI",
-          "body": "La Fiscalía consideró poco necesario castigar los casos en que la AI solo se usó como herramienta para producir música.",
-          "mini_headline": "Suspensión de cargos por canciones con AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://pimg.mk.co.kr/news/cms/202612/04/rcv.YNA.20261109.PYH2026110910940001300_P1.jpg",
-                "cap": "La bandera de la Fiscalía ondea en Seocho-gu, Seúl. [Foto=Yonhap News]"
-              },
-              {
-                "t": "p",
-                "x": "Se ha sabido que la Fiscalía suspendió, como norma general, la acusación en los casos denunciados por presunta infracción de la Ley de Elecciones para Cargos Públicos por crear y difundir canciones electorales con inteligencia artificial (AI) durante las elecciones locales del 6·3, cuando no hubo un uso abusivo de la tecnología de AI. Al igual que la Comisión Electoral, la Fiscalía consideró acreditada la presunta infracción de la ley electoral, pero juzgó que la necesidad de una sanción penal era baja si la AI se limitó a ser un medio para producir la música."
-              },
-              {
-                "t": "p",
-                "x": "La Comisión Electoral denunció los casos al considerar que, si una voz creada con AI es difícil de distinguir de la voz de una persona real, constituye una campaña electoral con deepfake. El artículo 82-8 de la Ley de Elecciones para Cargos Públicos prohíbe estos actos desde 90 días antes de la elección hasta el día de la votación, y la pena prevista es de hasta 7 años de prisión o una multa de entre 1000만원 y 5000만원."
-              },
-              {
-                "t": "p",
-                "x": "La Fiscalía consideró que imitar la voz de un cantante concreto para simular que apoya a un candidato podría distorsionar el juicio de los votantes, pero que producir música con AI en lugar de un cantante o un actor de doblaje supone un riesgo relativamente menor para la equidad electoral. Según se informó, dentro de la Fiscalía también se planteó la necesidad de reformar la Ley de Elecciones para Cargos Públicos para reflejar el avance de la tecnología de AI."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "politics-school-ai-use-guide",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "교육부, 초중고교에\nAI 활용 가이드 배포",
-      "body": "2027학년도 1학기부터 초·중·고 교사와 학생은 정부 AI 안내서를 참고한다.",
-      "mini_headline": "초중고 AI 가이드 배포",
-      "tool": "Politics",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204061300530",
-      "accent": "#eb367f",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-            "cap": "인공지능 (PG)"
-          },
-          {
-            "t": "p",
-            "x": "2027학년도 1학기부터 전국 초·중·고교 교사와 학생들은 인공지능(AI)을 활용할 때 정부가 마련한 안내서를 참고하게 된다."
-          },
-          {
-            "t": "p",
-            "x": "교육부와 과학기술정보통신부는 4일 서울 중구 서울스퀘어에서 양 부처 차관 공동 주재로 'AI 인재 양성 협력 전담팀(TF)' 제2차 회의를 열고 '초·중등 생성형 AI 활용 가이드'의 개발 추진 현황과 향후 배포 계획을 공유했다. 이 안내서는 학교에서 학생과 교사가 안전하고 효과적으로 생성형 AI를 활용할 수 있도록 지원하기 위해 개발 중인 자료다."
-          },
-          {
-            "t": "p",
-            "x": "안내서는 학생용과 교사용이 각각 마련된다. 학생용은 학생들이 생성형 AI를 주체적이고 안전하게 사용하는 사례 중심의 내용으로 구성되고, 교사용은 교원이 수업 등 교육 활동에 AI를 적용할 때 고려 사항을 제시하는 데 중점을 뒀다."
-          },
-          {
-            "t": "p",
-            "x": "교육부 관계자는 \"학생과 교사를 위한 안내서가 AI 환각(할루시네이션·잘못된 정보를 그럴듯하게 제시하는 것) 현상 등 문제 상황을 예방하고 대처하는 데 도움이 될 것\"이라고 말했다. 양 부처는 올해 안으로 최종안을 확정한 뒤 학교 현장에 배포할 계획이다."
-          },
-          {
-            "t": "img",
-            "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-            "cap": "인간 - AI 조화 (PG)"
-          },
-          {
-            "t": "p",
-            "x": "양 부처는 교육부의 AI 거점대학(3개교)과 과기정통부의 AI 중심대학(18개교), 과학기술원의 AI 단과대학(4개교) 등의 사업과 '국가 AI 인재 양성 전략(안)'의 방향도 논의했다."
-          },
-          {
-            "t": "p",
-            "x": "최은옥 교육부 장관 직무대행은 \"AI 시대의 인재 양성은 학생들이 기술을 안전하고 책임 있게 활용하는 것에서 시작해 대학의 전문적인 교육·연구로 이어져야 한다\"고 말했다."
-          }
-        ]
-      },
-      "text": {
         "ko": {
-          "headline": "교육부, 초중고교에\nAI 활용 가이드 배포",
-          "body": "2027학년도 1학기부터 초·중·고 교사와 학생은 정부 AI 안내서를 참고한다.",
-          "mini_headline": "초중고 AI 가이드 배포",
+          "headline": "영국 MPs, AI\n데이터센터 비용 점검",
+          "body": "하원 위원회가 100 MW-plus 데이터센터 계획 규칙에 관한 의견을 구한다.",
+          "mini_headline": "AI 데이터센터 비용 따지는 MPs",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-                "cap": "인공지능 (PG)"
+                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "2027학년도 1학기부터 전국 초·중·고교 교사와 학생들은 인공지능(AI)을 활용할 때 정부가 마련한 안내서를 참고하게 된다."
+                "x": "영국 하원의 데이터센터 국가정책성명위원회(National Policy Statement for Data Centres Committee)가 국가적으로 중요한 데이터센터 개발에 관한 정부의 계획 체계안을 검토하며 증거 제출을 요청했다. MPs는 제안된 100 MW 기준이 적절한 수준인지 묻고, 전력망 용량과 전기 요금, 폐열, 물 사용, 야생동물과 그린벨트(Green Belt) 보호에 관한 증거를 구하고 있다."
               },
               {
                 "t": "p",
-                "x": "교육부와 과학기술정보통신부는 4일 서울 중구 서울스퀘어에서 양 부처 차관 공동 주재로 'AI 인재 양성 협력 전담팀(TF)' 제2차 회의를 열고 '초·중등 생성형 AI 활용 가이드'의 개발 추진 현황과 향후 배포 계획을 공유했다. 이 안내서는 학교에서 학생과 교사가 안전하고 효과적으로 생성형 AI를 활용할 수 있도록 지원하기 위해 개발 중인 자료다."
-              },
-              {
-                "t": "p",
-                "x": "안내서는 학생용과 교사용이 각각 마련된다. 학생용은 학생들이 생성형 AI를 주체적이고 안전하게 사용하는 사례 중심의 내용으로 구성되고, 교사용은 교원이 수업 등 교육 활동에 AI를 적용할 때 고려 사항을 제시하는 데 중점을 뒀다."
-              },
-              {
-                "t": "p",
-                "x": "교육부 관계자는 \"학생과 교사를 위한 안내서가 AI 환각(할루시네이션·잘못된 정보를 그럴듯하게 제시하는 것) 현상 등 문제 상황을 예방하고 대처하는 데 도움이 될 것\"이라고 말했다. 양 부처는 올해 안으로 최종안을 확정한 뒤 학교 현장에 배포할 계획이다."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-                "cap": "인간 - AI 조화 (PG)"
-              },
-              {
-                "t": "p",
-                "x": "양 부처는 교육부의 AI 거점대학(3개교)과 과기정통부의 AI 중심대학(18개교), 과학기술원의 AI 단과대학(4개교) 등의 사업과 '국가 AI 인재 양성 전략(안)'의 방향도 논의했다."
-              },
-              {
-                "t": "p",
-                "x": "최은옥 교육부 장관 직무대행은 \"AI 시대의 인재 양성은 학생들이 기술을 안전하고 책임 있게 활용하는 것에서 시작해 대학의 전문적인 교육·연구로 이어져야 한다\"고 말했다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Education ministry to issue\nAI guide for schools",
-          "body": "From semester 1 of the 2027 school year, school teachers and students will consult a government AI guide.",
-          "mini_headline": "AI guide for schools",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-                "cap": "Artificial intelligence (PG)"
-              },
-              {
-                "t": "p",
-                "x": "From semester 1 of the 2027 school year, teachers and students at elementary, middle and high schools nationwide will refer to a government-prepared guide when using artificial intelligence (AI)."
-              },
-              {
-                "t": "p",
-                "x": "The Ministry of Education and the Ministry of Science and ICT held the 2nd meeting of the 'AI talent development cooperation task force (TF)' on the 4th at Seoul Square in Jung-gu, Seoul, co-chaired by the vice ministers of both ministries, and shared the development status and future distribution plan of the 'Generative AI Use Guide for Elementary and Secondary Schools.' The guide is being developed to help students and teachers use generative AI safely and effectively at school."
-              },
-              {
-                "t": "p",
-                "x": "Separate versions are being prepared for students and teachers. The student version centers on examples of students using generative AI independently and safely, while the teacher version focuses on points educators should consider when applying AI to classes and other educational activities."
-              },
-              {
-                "t": "p",
-                "x": "An Education Ministry official said, \"The guides for students and teachers will help prevent and respond to problems such as AI hallucination (presenting incorrect information in a plausible way).\" The two ministries plan to finalize the guide within this year and then distribute it to schools."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-                "cap": "Human - AI harmony (PG)"
-              },
-              {
-                "t": "p",
-                "x": "The two ministries also discussed programs including the Education Ministry's AI hub universities (3 schools), the Science Ministry's AI-centered universities (18 schools) and the science and technology institutes' AI colleges (4 schools), as well as the direction of the 'National AI Talent Development Strategy (draft).'"
-              },
-              {
-                "t": "p",
-                "x": "Choi Eun-ok, acting Minister of Education, said, \"Talent development in the AI era should begin with students using technology safely and responsibly, and lead on to specialized education and research at universities.\""
+                "x": "위원회는 개발업체들이 내세우는 일자리와 경제적 효과가 실제로 타당한지도 확인하려 한다. 토비 퍼킨스(Toby Perkins) MP 위원장은 \"데이터센터는 AI와 영국 디지털 경제의 성장에 매우 중요할 것이다… 그러나 더 많이 짓는 데는 어려운 선택이 따를 것\"이라고 말했다. 서면 증거는 12월 21일까지 받으며, 정부 자체 협의는 1월 8일에 마감된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "韓国教育部、小中高に\nAI活用ガイド配布",
-          "body": "2027学年度1学期から、小中高の教師と生徒は政府のAI案内書を参考にする。",
-          "mini_headline": "小中高AIガイド配布",
+          "headline": "英MPs、AI向け\nデータセンターの代償を検証",
+          "body": "英下院委員会が100 MW-plus級データセンターの計画規則について意見を募る。",
+          "mini_headline": "英MPs、AIデータセンターの代償を検証",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-                "cap": "人工知能 (PG)"
+                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "2027学年度1学期から、全国の小・中・高校の教師と生徒は、人工知能(AI)を活用する際に政府が用意した案内書を参考にすることになる。"
+                "x": "英下院の「データセンターに関する国家政策声明委員会」(National Policy Statement for Data Centres Committee)は、国家的に重要なデータセンター開発に向けた政府の計画枠組み案を精査するため、証拠の提出を呼びかけた。MPsは、提案された100 MWという基準が適切な水準かどうかを問い、送電網の容量と電気料金、廃熱、水の使用、野生生物とグリーンベルト(Green Belt)の保護について証拠を求めている。"
               },
               {
                 "t": "p",
-                "x": "教育部と科学技術情報通信部は4日、ソウル中区のソウルスクエアで両省の次官が共同主宰する「AI人材育成協力専担チーム(TF)」第2回会議を開き、「小・中等生成AI活用ガイド」の開発推進状況と今後の配布計画を共有した。この案内書は、学校で生徒と教師が安全かつ効果的に生成AIを活用できるよう支援するために開発中の資料だ。"
-              },
-              {
-                "t": "p",
-                "x": "案内書は生徒用と教師用がそれぞれ用意される。生徒用は生徒が生成AIを主体的かつ安全に使う事例を中心とした内容で構成され、教師用は教員が授業など教育活動にAIを適用する際の考慮事項を示すことに重点を置いた。"
-              },
-              {
-                "t": "p",
-                "x": "教育部の関係者は「生徒と教師のための案内書が、AIのハルシネーション(誤った情報をもっともらしく提示すること)現象など問題状況の予防と対処に役立つだろう」と述べた。両省は年内に最終案を確定した後、学校現場に配布する計画だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-                "cap": "人間 - AI調和 (PG)"
-              },
-              {
-                "t": "p",
-                "x": "両省は教育部のAI拠点大学(3校)と科学技術情報通信部のAI中心大学(18校)、科学技術院のAI単科大学(4校)などの事業と、「国家AI人材育成戦略(案)」の方向性についても議論した。"
-              },
-              {
-                "t": "p",
-                "x": "チェ・ウンオク教育部長官職務代行は「AI時代の人材育成は、学生が技術を安全かつ責任をもって活用することから始まり、大学の専門的な教育・研究へとつながるべきだ」と述べた。"
+                "x": "委員会は、開発業者がうたう雇用や経済効果が本当に見合うのかも確かめたい考えだ。委員長のトビー・パーキンス(Toby Perkins) MPは「データセンターはAIと英国のデジタル経済の成長に不可欠となる……しかし、さらに建設するには難しい選択が伴う」と述べた。書面での証拠は12月21日まで受け付け、政府自身の意見公募は1月8日に締め切られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国教育部向中小学\n发布AI使用指南",
-          "body": "自2027学年度第1学期起，中小学师生将参考政府编制的AI指南。",
-          "mini_headline": "中小学AI指南发布",
+          "headline": "英国MPs调查\nAI数据中心的代价",
+          "body": "英国下议院委员会就100 MW-plus数据中心规划规则征集证据，涉及电网与用水。",
+          "mini_headline": "MPs调查AI数据中心成本",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-                "cap": "人工智能 (PG)"
+                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "自2027学年度第1学期起，全国中小学师生在使用人工智能(AI)时，将参考政府编制的指南。"
+                "x": "英国下议院数据中心国家政策声明委员会（National Policy Statement for Data Centres Committee）发起证据征集，审查政府针对具有国家重要意义的数据中心开发项目提出的规划框架。MPs正在询问拟议的100 MW门槛是否设定得当，并就电网容量与电费、余热、用水以及野生动物和绿化带（Green Belt）保护征集证据。"
               },
               {
                 "t": "p",
-                "x": "韩国教育部与科学技术信息通信部4日在首尔中区首尔广场召开由两部次官共同主持的“AI人才培养合作专责小组(TF)”第2次会议，通报了《中小学生成式AI使用指南》的开发进展及今后的发放计划。该指南是为帮助学校师生安全、有效地使用生成式AI而正在开发的材料。"
-              },
-              {
-                "t": "p",
-                "x": "指南分为学生版和教师版。学生版以学生自主、安全使用生成式AI的案例为主要内容，教师版则侧重于提示教师在课堂等教育活动中应用AI时的注意事项。"
-              },
-              {
-                "t": "p",
-                "x": "教育部相关人士表示：“面向学生和教师的指南将有助于预防和应对AI幻觉（以看似合理的方式呈现错误信息）等问题情况。”两部计划在年内确定最终方案后发放至学校。"
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-                "cap": "人类 - AI和谐 (PG)"
-              },
-              {
-                "t": "p",
-                "x": "两部还讨论了教育部的AI据点大学(3所)、科学技术信息通信部的AI中心大学(18所)、科学技术院的AI单科学院(4所)等项目，以及《国家AI人才培养战略(草案)》的方向。"
-              },
-              {
-                "t": "p",
-                "x": "韩国教育部长官职务代理崔恩玉表示：“AI时代的人才培养应从学生安全、负责任地使用技术开始，并延伸至大学的专业教育与研究。”"
+                "x": "他们还希望确认开发商所宣传的就业和经济效益是否站得住脚。委员会主席Toby Perkins MP表示：“数据中心对于AI和英国数字经济的增长至关重要……但建设更多数据中心将面临艰难抉择。”书面证据的提交截止日期为12月21日；政府自身的咨询将于1月8日结束。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ministerio de Educación lanza\nguía de uso de AI en escuelas",
-          "body": "Desde el semestre 1 del curso 2027, docentes y alumnos de primaria y secundaria consultarán una guía oficial de AI.",
-          "mini_headline": "Guía de AI para escuelas",
+          "headline": "MPs británicos examinan el\ncosto de centros de datos de IA",
+          "body": "Un comité de los Comunes pide pruebas sobre la planificación de centros de datos de 100 MW-plus, de la red al agua.",
+          "mini_headline": "Los MPs examinan los centros de datos de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-                "cap": "Inteligencia artificial (PG)"
+                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
               },
               {
                 "t": "p",
-                "x": "Desde el semestre 1 del curso 2027, los docentes y alumnos de primaria y secundaria de todo el país consultarán una guía elaborada por el Gobierno cuando utilicen inteligencia artificial (AI)."
+                "x": "El Comité de la Declaración de Política Nacional para Centros de Datos (National Policy Statement for Data Centres Committee) de la Cámara de los Comunes ha abierto una convocatoria de pruebas mientras examina el marco de planificación propuesto por el Gobierno para los desarrollos de centros de datos de importancia nacional. Los diputados (MPs) preguntan si el umbral propuesto de 100 MW está fijado en el nivel adecuado y buscan pruebas sobre la capacidad de la red y las facturas eléctricas, el calor residual, el uso de agua y la protección de la fauna silvestre y del Green Belt."
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Educación y el Ministerio de Ciencia y TIC celebraron el día 4 en Seoul Square, en el distrito de Jung-gu de Seúl, la 2.ª reunión del 'equipo de trabajo de cooperación para la formación de talento en AI (TF)', copresidida por los viceministros de ambas carteras, y compartieron el estado de desarrollo y el plan de distribución de la 'Guía de uso de AI generativa para primaria y secundaria'. La guía se elabora para ayudar a alumnos y docentes a usar la AI generativa de forma segura y eficaz en la escuela."
-              },
-              {
-                "t": "p",
-                "x": "Habrá una versión para alumnos y otra para docentes. La de alumnos se centra en casos de uso autónomo y seguro de la AI generativa, mientras que la de docentes pone el acento en los aspectos que el profesorado debe considerar al aplicar la AI en clase y otras actividades educativas."
-              },
-              {
-                "t": "p",
-                "x": "Un funcionario del Ministerio de Educación afirmó: \"Las guías para alumnos y docentes ayudarán a prevenir y afrontar problemas como las alucinaciones de la AI (presentar información errónea de forma verosímil)\". Ambos ministerios prevén aprobar la versión final dentro de este año y distribuirla después en los centros escolares."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-                "cap": "Armonía humano - AI (PG)"
-              },
-              {
-                "t": "p",
-                "x": "Ambos ministerios debatieron además programas como las universidades de referencia en AI del Ministerio de Educación (3 centros), las universidades centradas en AI del Ministerio de Ciencia (18 centros) y las facultades de AI de los institutos de ciencia y tecnología (4 centros), así como la orientación de la 'Estrategia nacional de formación de talento en AI (borrador)'."
-              },
-              {
-                "t": "p",
-                "x": "Choi Eun-ok, responsable en funciones del Ministerio de Educación, dijo: \"La formación de talento en la era de la AI debe empezar por que los alumnos usen la tecnología de forma segura y responsable, y continuar con la educación e investigación especializadas en las universidades\"."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Education ministry to issue\nAI guide for schools",
-          "body": "From semester 1 of the 2027 school year, school teachers and students will consult a government AI guide.",
-          "mini_headline": "AI guide for schools",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-                "cap": "Artificial intelligence (PG)"
-              },
-              {
-                "t": "p",
-                "x": "From semester 1 of the 2027 school year, teachers and students at elementary, middle and high schools nationwide will refer to a government-prepared guide when using artificial intelligence (AI)."
-              },
-              {
-                "t": "p",
-                "x": "The Ministry of Education and the Ministry of Science and ICT held the 2nd meeting of the 'AI talent development cooperation task force (TF)' on the 4th at Seoul Square in Jung-gu, Seoul, co-chaired by the vice ministers of both ministries, and shared the development status and future distribution plan of the 'Generative AI Use Guide for Elementary and Secondary Schools.' The guide is being developed to help students and teachers use generative AI safely and effectively at school."
-              },
-              {
-                "t": "p",
-                "x": "Separate versions are being prepared for students and teachers. The student version centers on examples of students using generative AI independently and safely, while the teacher version focuses on points educators should consider when applying AI to classes and other educational activities."
-              },
-              {
-                "t": "p",
-                "x": "An Education Ministry official said, \"The guides for students and teachers will help prevent and respond to problems such as AI hallucination (presenting incorrect information in a plausible way).\" The two ministries plan to finalize the guide within this year and then distribute it to schools."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-                "cap": "Human - AI harmony (PG)"
-              },
-              {
-                "t": "p",
-                "x": "The two ministries also discussed programs including the Education Ministry's AI hub universities (3 schools), the Science Ministry's AI-centered universities (18 schools) and the science and technology institutes' AI colleges (4 schools), as well as the direction of the 'National AI Talent Development Strategy (draft).'"
-              },
-              {
-                "t": "p",
-                "x": "Choi Eun-ok, acting Minister of Education, said, \"Talent development in the AI era should begin with students using technology safely and responsibly, and lead on to specialized education and research at universities.\""
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "韓国教育部、小中高に\nAI活用ガイド配布",
-          "body": "2027学年度1学期から、小中高の教師と生徒は政府のAI案内書を参考にする。",
-          "mini_headline": "小中高AIガイド配布",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-                "cap": "人工知能 (PG)"
-              },
-              {
-                "t": "p",
-                "x": "2027学年度1学期から、全国の小・中・高校の教師と生徒は、人工知能(AI)を活用する際に政府が用意した案内書を参考にすることになる。"
-              },
-              {
-                "t": "p",
-                "x": "教育部と科学技術情報通信部は4日、ソウル中区のソウルスクエアで両省の次官が共同主宰する「AI人材育成協力専担チーム(TF)」第2回会議を開き、「小・中等生成AI活用ガイド」の開発推進状況と今後の配布計画を共有した。この案内書は、学校で生徒と教師が安全かつ効果的に生成AIを活用できるよう支援するために開発中の資料だ。"
-              },
-              {
-                "t": "p",
-                "x": "案内書は生徒用と教師用がそれぞれ用意される。生徒用は生徒が生成AIを主体的かつ安全に使う事例を中心とした内容で構成され、教師用は教員が授業など教育活動にAIを適用する際の考慮事項を示すことに重点を置いた。"
-              },
-              {
-                "t": "p",
-                "x": "教育部の関係者は「生徒と教師のための案内書が、AIのハルシネーション(誤った情報をもっともらしく提示すること)現象など問題状況の予防と対処に役立つだろう」と述べた。両省は年内に最終案を確定した後、学校現場に配布する計画だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-                "cap": "人間 - AI調和 (PG)"
-              },
-              {
-                "t": "p",
-                "x": "両省は教育部のAI拠点大学(3校)と科学技術情報通信部のAI中心大学(18校)、科学技術院のAI単科大学(4校)などの事業と、「国家AI人材育成戦略(案)」の方向性についても議論した。"
-              },
-              {
-                "t": "p",
-                "x": "チェ・ウンオク教育部長官職務代行は「AI時代の人材育成は、学生が技術を安全かつ責任をもって活用することから始まり、大学の専門的な教育・研究へとつながるべきだ」と述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "韩国教育部向中小学\n发布AI使用指南",
-          "body": "自2027学年度第1学期起，中小学师生将参考政府编制的AI指南。",
-          "mini_headline": "中小学AI指南发布",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-                "cap": "人工智能 (PG)"
-              },
-              {
-                "t": "p",
-                "x": "自2027学年度第1学期起，全国中小学师生在使用人工智能(AI)时，将参考政府编制的指南。"
-              },
-              {
-                "t": "p",
-                "x": "韩国教育部与科学技术信息通信部4日在首尔中区首尔广场召开由两部次官共同主持的“AI人才培养合作专责小组(TF)”第2次会议，通报了《中小学生成式AI使用指南》的开发进展及今后的发放计划。该指南是为帮助学校师生安全、有效地使用生成式AI而正在开发的材料。"
-              },
-              {
-                "t": "p",
-                "x": "指南分为学生版和教师版。学生版以学生自主、安全使用生成式AI的案例为主要内容，教师版则侧重于提示教师在课堂等教育活动中应用AI时的注意事项。"
-              },
-              {
-                "t": "p",
-                "x": "教育部相关人士表示：“面向学生和教师的指南将有助于预防和应对AI幻觉（以看似合理的方式呈现错误信息）等问题情况。”两部计划在年内确定最终方案后发放至学校。"
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-                "cap": "人类 - AI和谐 (PG)"
-              },
-              {
-                "t": "p",
-                "x": "两部还讨论了教育部的AI据点大学(3所)、科学技术信息通信部的AI中心大学(18所)、科学技术院的AI单科学院(4所)等项目，以及《国家AI人才培养战略(草案)》的方向。"
-              },
-              {
-                "t": "p",
-                "x": "韩国教育部长官职务代理崔恩玉表示：“AI时代的人才培养应从学生安全、负责任地使用技术开始，并延伸至大学的专业教育与研究。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Ministerio de Educación lanza\nguía de uso de AI en escuelas",
-          "body": "Desde el semestre 1 del curso 2027, docentes y alumnos de primaria y secundaria consultarán una guía oficial de AI.",
-          "mini_headline": "Guía de AI para escuelas",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img2.yna.co.kr/photo/cms/2021/08/27/82/PCM20210827000082990_P4.jpg",
-                "cap": "Inteligencia artificial (PG)"
-              },
-              {
-                "t": "p",
-                "x": "Desde el semestre 1 del curso 2027, los docentes y alumnos de primaria y secundaria de todo el país consultarán una guía elaborada por el Gobierno cuando utilicen inteligencia artificial (AI)."
-              },
-              {
-                "t": "p",
-                "x": "El Ministerio de Educación y el Ministerio de Ciencia y TIC celebraron el día 4 en Seoul Square, en el distrito de Jung-gu de Seúl, la 2.ª reunión del 'equipo de trabajo de cooperación para la formación de talento en AI (TF)', copresidida por los viceministros de ambas carteras, y compartieron el estado de desarrollo y el plan de distribución de la 'Guía de uso de AI generativa para primaria y secundaria'. La guía se elabora para ayudar a alumnos y docentes a usar la AI generativa de forma segura y eficaz en la escuela."
-              },
-              {
-                "t": "p",
-                "x": "Habrá una versión para alumnos y otra para docentes. La de alumnos se centra en casos de uso autónomo y seguro de la AI generativa, mientras que la de docentes pone el acento en los aspectos que el profesorado debe considerar al aplicar la AI en clase y otras actividades educativas."
-              },
-              {
-                "t": "p",
-                "x": "Un funcionario del Ministerio de Educación afirmó: \"Las guías para alumnos y docentes ayudarán a prevenir y afrontar problemas como las alucinaciones de la AI (presentar información errónea de forma verosímil)\". Ambos ministerios prevén aprobar la versión final dentro de este año y distribuirla después en los centros escolares."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/photo/cms/2024/01/12/30/PCM20240112000030990_P4.jpg",
-                "cap": "Armonía humano - AI (PG)"
-              },
-              {
-                "t": "p",
-                "x": "Ambos ministerios debatieron además programas como las universidades de referencia en AI del Ministerio de Educación (3 centros), las universidades centradas en AI del Ministerio de Ciencia (18 centros) y las facultades de AI de los institutos de ciencia y tecnología (4 centros), así como la orientación de la 'Estrategia nacional de formación de talento en AI (borrador)'."
-              },
-              {
-                "t": "p",
-                "x": "Choi Eun-ok, responsable en funciones del Ministerio de Educación, dijo: \"La formación de talento en la era de la AI debe empezar por que los alumnos usen la tecnología de forma segura y responsable, y continuar con la educación e investigación especializadas en las universidades\"."
+                "x": "También quieren determinar si los empleos y los beneficios económicos que pregonan los promotores se sostienen. \"Los centros de datos serán cruciales para el crecimiento de la IA y de la economía digital del Reino Unido... Pero construir más de ellos implicará decisiones difíciles\", dijo el presidente del comité, Toby Perkins MP. Se aceptan pruebas escritas hasta el 21 de diciembre; la consulta del propio Gobierno cierra el 8 de enero."
               }
             ]
           }

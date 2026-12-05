@@ -7503,6 +7503,123 @@
           "x": "Advertiser Perceptionsは7月30日から8月19日にかけ、年間広告予算が$1 million+ のU.S.(米国)のブランドとエージェンシーで測定の意思決定を担う350人を調査した。"
         }
       ]
+    },
+    "marketing/adcp-33-tv-print-ooh": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+          "cap": "AdCP 3.3は269件の変更で、AIエージェントがプログラマティックと並んでTVスポット・紙媒体・屋外看板を予約できるようにする"
+        },
+        {
+          "t": "p",
+          "x": "AgenticAdvertising.orgは2026年12月3日、AdCP 3.3を公開した。Ad Context Protocolは、AIエージェントが広告の計画・予約・報告を行えるようにするオープン標準だ。今回のリリースは対象を編成型・オフライン媒体、つまりTVスポット、紙媒体、屋外(out-of-home)スクリーン、クリエイター投稿、ポッドキャストに広げ、プログラマティック在庫と並べて購入できるようにした。"
+        },
+        {
+          "t": "p",
+          "x": "リリースには269件の変更履歴が含まれ、うち88件はパッチレベルの修正だ。新しいエージェントツール五つと30を超える実験的機能も加わった。発表は「250件を超えるバグ修正と改善」をうたうが、キャンペーン数や国のリストは示していない。"
+        },
+        {
+          "t": "p",
+          "x": "販売者は、人の承認が必要な予約に確認予定時刻を付けられるようになった。新しい実験的フィールドは、スポットの状態、紙媒体の校正刷り、掲載記録、範囲で報告されるオーディエンス規模を扱う。在庫を確保せずに固定価格を公開する販売者向けの新たな安定版ロールも加わった。"
+        },
+        {
+          "t": "p",
+          "x": "署名済みの商取引条件を変えかねない機能は取り下げられ、時期未定のバージョン4.0に先送りされた。3.3のフィールドはすべて任意で、3.2もそのまま動く。実験的機能のうち安定版に昇格したものはない。3.xとして予定された最後のマイナー版である。発表は12月4日、ApostraのCEOであるBrian O'Kelleyが行った。"
+        }
+      ]
+    },
+    "marketing/sundogs-ai-video-citations": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+          "cap": "動画広告クリエイティブ"
+        },
+        {
+          "t": "p",
+          "x": "GeminiにAudi Q7について尋ねると、推薦される動画の一つに、タンザニアのコンテンツファームが2年以上前に投稿した再生回数12,000回のクリップが含まれることがある。SundogsのCEO兼共同創業者Ben Jonesによれば、これは不具合ではない。AIモデルは、動画を何人が見たか、どれほど新しいか、誰が作ったかをあまり気にしていないようだ。重要なのは、動画で語られる内容とプロンプトでの問いがぴたりと合うことだという。"
+        },
+        {
+          "t": "p",
+          "x": "SundogsはJellyfishと共同で、AIモデルが引用した3,900本の動画を分析した。再生数、エンゲージメント、新しさ、情報源の信頼性は、どの動画が選ばれるかをほとんど予測しなかった。予測につながったのは、平易な言葉による非常に具体的で実用的な情報、科学的な主張、競合製品との並列比較だった。「ブランドへの焦点はなく、感情もない」とJonesは語る。"
+        },
+        {
+          "t": "p",
+          "x": "Sundogsは、Googleのクリエイティブ効果研究部門Unskippable Labsから生まれた。Jonesがレイオフ後にスピンオフさせ、現在はGoogleが最大の顧客だ。動画をフレーム単位で走査して500以上の要素を調べ、注目・理解・説得・行動の観点で採点する。"
+        },
+        {
+          "t": "p",
+          "x": "AIモデルが引用する動画の60%から70%はクリエイターによるもので、ブランドは10%未満だ。Sundogsは10月、GEO Creator Certificationの講座を開始した。「[引用されること]は広告の施策ではなく、編集と広報の施策だ」とJonesは言う。"
+        }
+      ]
+    },
+    "marketing/firsthand-adaptive-sites": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+          "cap": "Firsthand Adaptive Sitesはクリック後にページを生成するが、3xという主張には静的ページとの比較試験がない"
+        },
+        {
+          "t": "p",
+          "x": "2026年12月3日、ニューヨークのFirsthandはAdaptive Sitesを公開した。AIを使い、ブランド自身の承認済みコンテンツから、訪問者ごとの来訪理由に合わせてウェブページを組み立て、訪問者の反応に応じて調整し続ける。ページはブランドのドメイン上で動く。Firsthandによれば、People Inc.を含む大手B2B・消費者ブランドやデジタルメディア企業がすでに利用している。"
+        },
+        {
+          "t": "p",
+          "x": "中心となる主張は、より具体的な検索クエリなど意図シグナルが豊富な訪問者は、文脈の乏しい訪問者の3xの率でコンバージョンするというものだ。これはFirsthand自身のページ上で二つの訪問者グループを比べたもので、Adaptive Siteと静的ランディングページの比較ではなく、静的ページでの試験結果も報告されていない。リリースは名前を伏せた導入事例の8x、10xという数字も挙げるが、基準値やサンプル数は示していない。"
+        },
+        {
+          "t": "p",
+          "x": "GoogleとMetaも関連する方向に動いている。価格、審査プロセス、提供市場はまだ明らかになっていない。"
+        }
+      ]
+    },
+    "marketing/sweetgreen-chatgpt-ordering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+          "cap": "Sweetgreen"
+        },
+        {
+          "t": "p",
+          "x": "ランチはかつてメニューから始まった。一部のSweetgreen客にとって、今は目的から始まる。サラダチェーンのSweetgreenは11月18日、OpenAIのChatGPTとAnthropicのClaudeを通じた注文を開始した。客はAIアシスタントに「乳製品不使用のメニュー」や「高食物繊維のメニュー」など必要なものを伝える、とCTOのWouleta AyeleがPYMNTSに語った。"
+        },
+        {
+          "t": "p",
+          "x": "アシスタントは栄養目標や食事上の必要、好みに基づいて食事を提案し、客はチャット内で注文を組み立てる。仕上げはSweetgreenのアプリかウェブサイトで行い、保存済みの支払い方法、クレジット、リワードがそこで適用される。決済をSweetgreen側に残すのは意図した設計だ。AIが注文を受け、Sweetgreenが決済を担う。"
+        },
+        {
+          "t": "p",
+          "x": "エージェント型注文はSweetgreenのアプリとウェブを支えるマイクロサービスを再利用する。メニューはアシスタントが読み取れる機械可読な形式になり、食材、栄養、アレルゲン、価格、リアルタイムの在庫状況を載せる。「AIとエージェントは、提供する情報の質次第だ」とAyeleは言う。第三四半期の売上高の66.1%をデジタルチャネルが占めた。Sweetgreenはまだ商業的な成果を公表していないが、初期の手応えは「とても、とても心強い」という。"
+        }
+      ]
+    },
+    "marketing/google-ads-exact-match-aio": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Googleは2026年10月28日にAI Modeの広告をより多くの国へ拡大した際、Google SearchのAI-powered（AI搭載）体験における広告に関するヘルプ文書も更新し、「Searchの完全一致およびフレーズ一致キーワードは、ユーザーのクエリが直接的な商業的意図を示す場合に対象となる」と記した。さらに、これらのマッチタイプでAI OverviewsとAI Modeの両方に広告が表示され得ると追記した。"
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Roundtableは9月にこれを「小規模な実験」として報じていたが、Googleは変更がすでに適用されていると確認した。Joe（@theJoeShmow）はXで、ドキュメントにはAI Modeだけでなく、AI Overviews内でも完全一致・フレーズ一致キーワードで広告を配信できると明記されたと投稿した。「Broad match、Performance Max、AI Maxは必須ではない」。彼は自身のSearchキャンペーンの広告がAI Overviews内に表示されるのを実際に確認したという。"
+        },
+        {
+          "t": "p",
+          "x": "ヘルプ文書によれば、これらのキーワードは直接的な商業的意図を持つクエリ（例：「pool vacuum cleaners」）では対象となるが、より広い探索的な質問に対するコンテキストマッチングでは対象外となる。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
+          "cap": "Google Ads Exact Phrase Ai Overviews（完全一致・フレーズ一致広告とAI Overviews）"
+        },
+        {
+          "t": "p",
+          "x": "Googleは文書が拡大告知と同じ日に更新されたことを確認したが、告知そのものはこの変更に明示的に触れていなかった。"
+        }
+      ]
     }
   }
 }

@@ -7503,6 +7503,123 @@
           "x": "Advertiser Perceptions于7月30日至8月19日，调查了年广告预算达$1 million+ 的U.S.（美国）品牌和代理商中的350名衡量决策者。"
         }
       ]
+    },
+    "marketing/adcp-33-tv-print-ooh": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+          "cap": "AdCP 3.3带来269项变更，让AI代理在程序化广告之外预订TV广告时段、平面媒体和户外广告牌"
+        },
+        {
+          "t": "p",
+          "x": "AgenticAdvertising.org于2026年12月3日发布AdCP 3.3。Ad Context Protocol是一项开放标准，让AI代理能够规划、预订并报告广告投放；此次版本将其扩展到排期型和线下媒体，包括TV广告时段、平面媒体、户外(out-of-home)屏幕、创作者帖子和播客，使其可与程序化库存一并购买。"
+        },
+        {
+          "t": "p",
+          "x": "此次版本包含269条变更日志，其中88条为补丁级修复，另有五个新代理工具和30多项实验性功能。公告称有“超过250项错误修复和改进”，但未给出活动数量或国家名单。"
+        },
+        {
+          "t": "p",
+          "x": "卖方现在可以为需要人工签批的预订附上预计确认时间。新的实验性字段涵盖广告时段状态、印刷校样、刊登记录以及以区间形式报告的受众规模；另有一个新的稳定角色，适用于公布固定价格但不预留库存的卖方。"
+        },
+        {
+          "t": "p",
+          "x": "可能改变已签署商业条款的功能被撤回，推迟到尚无日期的4.0版本。3.3的所有字段均为可选，3.2仍可照常使用；没有任何实验性功能升级为稳定版。这是3.x计划中的最后一个次要版本。公告由Apostra的CEO Brian O'Kelley于12月4日发布。"
+        }
+      ]
+    },
+    "marketing/sundogs-ai-video-citations": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+          "cap": "视频广告创意"
+        },
+        {
+          "t": "p",
+          "x": "当有人向Gemini询问Audi Q7时，它有时推荐的视频之一，是坦桑尼亚一家内容农场发布的、已超过2年、播放量12,000次的片段。Sundogs的CEO兼联合创始人Ben Jones表示，这并非故障：AI模型似乎并不在意视频有多少人看过、有多新或由谁制作，关键在于视频中所说的内容与提示词中的提问是否高度吻合。"
+        },
+        {
+          "t": "p",
+          "x": "Sundogs与Jellyfish合作开展研究，分析了AI模型引用的3,900个视频。播放量、互动、时效和来源可信度几乎无法预测哪些视频会入选；真正起作用的是用平实语言表达的高度具体、实用的信息，加上科学主张和与竞品的并列比较。Jones说：“里面没有聚焦品牌，也没有情绪。”"
+        },
+        {
+          "t": "p",
+          "x": "Sundogs源自Google的创意效果研究部门Unskippable Labs，Jones在裁员后将其分拆出来；如今Google是其最大客户。它逐帧扫描视频中的500多个元素，并按注意力、理解、说服和行动打分。"
+        },
+        {
+          "t": "p",
+          "x": "AI模型引用的视频中，60%至70%出自创作者，品牌则不到10%。Sundogs于10月推出GEO Creator Certification课程。Jones说：“[被引用]是编辑和传播层面的打法，而不是广告打法。”"
+        }
+      ]
+    },
+    "marketing/firsthand-adaptive-sites": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+          "cap": "Firsthand Adaptive Sites在点击后生成页面，但其3x的说法没有静态页面测试"
+        },
+        {
+          "t": "p",
+          "x": "2026年12月3日，纽约公司Firsthand推出Adaptive Sites，利用AI从品牌自有的已审核内容中组装网页，按每位访客的来访原因定制，并在访客互动过程中持续调整。页面运行在品牌自己的域名上。Firsthand称，包括People Inc.在内的大型B2B与消费品牌以及数字媒体公司已在使用。"
+        },
+        {
+          "t": "p",
+          "x": "其主打说法是，意图信号更丰富的访客（例如搜索词更具体）的转化率是低语境访客的3x。但这只是在Firsthand自有页面上比较两组访客，并非将Adaptive Site与静态落地页对比，也没有报告静态页面测试。新闻稿还引用了来自未具名部署的8x和10x数据，但没有基线或样本量。"
+        },
+        {
+          "t": "p",
+          "x": "Google和Meta也在朝相关方向推进；定价、审核流程和可用市场仍有待明确。"
+        }
+      ]
+    },
+    "marketing/sweetgreen-chatgpt-ordering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+          "cap": "Sweetgreen"
+        },
+        {
+          "t": "p",
+          "x": "午餐过去从菜单开始。对部分Sweetgreen顾客来说，如今它从目标开始。沙拉连锁Sweetgreen于11月18日推出通过OpenAI的ChatGPT和Anthropic的Claude点单的功能。CTO Wouleta Ayele对PYMNTS表示，顾客会告诉AI助手自己需要什么，例如“无乳制品菜单”或“高纤维菜单”。"
+        },
+        {
+          "t": "p",
+          "x": "助手根据营养目标、饮食需求和口味推荐餐品，顾客在聊天中完成点单组合。最后一步在Sweetgreen的应用或网站上完成，已保存的支付方式、积分和奖励都在那里适用。将结账留在Sweetgreen是有意为之的设计。AI负责接单，Sweetgreen保留结账。"
+        },
+        {
+          "t": "p",
+          "x": "智能体点单复用了支撑Sweetgreen应用和网站的微服务，其菜单现已可供助手机器读取，列出配料、营养、过敏原、价格和实时供应情况。Ayele说：“AI和智能体的表现取决于你提供的信息。”第三季度营收中有66.1%来自数字渠道。Sweetgreen尚未公布商业成果；早期反馈“非常、非常令人鼓舞”。"
+        }
+      ]
+    },
+    "marketing/google-ads-exact-match-aio": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "2026年10月28日，Google将AI Mode中的广告扩展至更多国家，同时更新了关于Google Search中AI-powered体验广告的帮助文档，写明：“当用户查询表达直接商业意图时，Search上的完全匹配和词组匹配关键词符合条件。”Google还补充说，采用这两种匹配类型的广告可同时出现在AI Overviews和AI Mode中。"
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Roundtable早在9月就将此作为“小规模实验”报道过；Google已确认相关变更现已生效。Joe（@theJoeShmow）在X上发帖称，文档现已写明完全匹配和词组匹配关键词不仅可在AI Mode中、也可在AI Overviews中投放广告：“不需要Broad match、Performance Max和AI Max。”他表示亲眼看到自己Search广告系列的广告出现在AI Overviews中。"
+        },
+        {
+          "t": "p",
+          "x": "帮助文档称，这些关键词适用于具有直接商业意图的查询（如“pool vacuum cleaners”），但不适用于针对更宽泛探索性问题的语境匹配。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
+          "cap": "Google Ads Exact Phrase Ai Overviews（完全与词组匹配广告进入AI Overviews）"
+        },
+        {
+          "t": "p",
+          "x": "Google确认文档与扩展公告在同一天更新，但公告并未明确提及这些变更。"
+        }
+      ]
     }
   }
 }

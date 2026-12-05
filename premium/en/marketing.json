@@ -7503,6 +7503,123 @@
           "x": "Advertiser Perceptions surveyed 350 measurement decision-makers at U.S. brands and agencies with $1 million+ annual ad budgets between July 30 and Aug. 19."
         }
       ]
+    },
+    "marketing/adcp-33-tv-print-ooh": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+          "cap": "AdCP 3.3 lets AI agents book TV spots, print and billboards beside programmatic, with 269 changes"
+        },
+        {
+          "t": "p",
+          "x": "AgenticAdvertising.org published AdCP 3.3 on December 3, 2026. The Ad Context Protocol is an open standard that lets AI agents plan, book and report on advertising, and this release extends it to scheduled and offline media - TV spots, print, out-of-home screens, creator posts and podcasts - so they can be bought alongside programmatic inventory."
+        },
+        {
+          "t": "p",
+          "x": "The release carries 269 changelog entries, 88 of them patch-level fixes, plus five new agent tools and 30-plus experimental features. The announcement cites \"over 250 bug fixes and improvements,\" but no campaign count or country list."
+        },
+        {
+          "t": "p",
+          "x": "Sellers can now attach an expected confirmation time to bookings that need a person's sign-off. New experimental fields cover spot status, print proof, publication records and audience sizes reported as ranges, and a new stable role covers sellers that publish fixed prices without reserving inventory."
+        },
+        {
+          "t": "p",
+          "x": "Features that would have changed signed commercial terms were withdrawn and deferred to version 4.0, which has no date. Every 3.3 field is optional and 3.2 keeps working; none of the experimental features graduates to stable. It is the last planned 3.x minor. The announcement came from Brian O'Kelley, CEO of Apostra, on December 4."
+        }
+      ]
+    },
+    "marketing/sundogs-ai-video-citations": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+          "cap": "video ad creative"
+        },
+        {
+          "t": "p",
+          "x": "When someone asks Gemini about the Audi Q7, one of the videos it sometimes recommends is a more than 2-year-old clip with 12,000 views from a Tanzanian content farm. It's not a glitch, according to Ben Jones, CEO and co-founder of Sundogs: AI models don't seem to care how many people watched a video, how recent it is or who made it - what matters is a tight match between what's said in a video and what's asked in a prompt."
+        },
+        {
+          "t": "p",
+          "x": "Sundogs ran a study with Jellyfish analyzing 3,900 videos cited by AI models. Views, engagement, recency and source credibility did little to predict which videos made the cut; highly specific, functional information in plain language, with scientific claims and side-by-side competitor comparisons, did. \"There's no focus on the brand in it; there's no emotion,\" Jones said."
+        },
+        {
+          "t": "p",
+          "x": "Sundogs grew out of Unskippable Labs, Google's creative effectiveness research division, which Jones spun off after layoffs; Google is now its biggest customer. It scans videos frame by frame for more than 500 elements and scores them on attention, comprehension, persuasion and action."
+        },
+        {
+          "t": "p",
+          "x": "Creators are behind 60% to 70% of the videos cited by AI models versus less than 10% for brands. In October Sundogs launched a GEO Creator Certification course. \"[Getting cited] is an editorial and comms play, not an advertising play,\" Jones said."
+        }
+      ]
+    },
+    "marketing/firsthand-adaptive-sites": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+          "cap": "Firsthand Adaptive Sites builds pages after the click, but its 3x claim has no static test"
+        },
+        {
+          "t": "p",
+          "x": "On December 3, 2026, New York company Firsthand launched Adaptive Sites, which uses AI to assemble a brand's web pages from its own approved content, tailored to why each visitor arrived, and keeps adjusting them as the visitor engages. Pages run on the brand's domain. Firsthand says large B2B and consumer brands and digital media firms, including People Inc., already use it."
+        },
+        {
+          "t": "p",
+          "x": "The headline claim is that visitors with richer intent signals, such as a more specific search query, convert at 3x the rate of low-context visitors. That compares two visitor groups on Firsthand's own pages, not an Adaptive Site against a static landing page, and no static-page test is reported. The release also cites 8x and 10x figures from unnamed deployments, without baselines or sample sizes."
+        },
+        {
+          "t": "p",
+          "x": "Google and Meta are moving in related directions; pricing, review processes and available markets remain open questions."
+        }
+      ]
+    },
+    "marketing/sweetgreen-chatgpt-ordering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+          "cap": "Sweetgreen"
+        },
+        {
+          "t": "p",
+          "x": "Lunch used to start with a menu. For some Sweetgreen customers, it now starts with a goal. Salad chain Sweetgreen launched ordering through OpenAI's ChatGPT and Anthropic's Claude on Nov. 18. Customers tell an AI assistant what they need, such as \"a dairy-free menu\" or \"a high-fiber menu,\" CTO Wouleta Ayele told PYMNTS."
+        },
+        {
+          "t": "p",
+          "x": "The assistant recommends meals based on nutrition goals, dietary needs and taste, and the customer builds the order in the chat. Customers finish in the Sweetgreen app or website, where saved payments, credits and rewards apply. Checkout stays with Sweetgreen by design. The AI takes the order. Sweetgreen keeps the checkout."
+        },
+        {
+          "t": "p",
+          "x": "Agentic ordering reuses the microservices behind Sweetgreen's app and web, and its menu is now machine-readable for assistants, listing ingredients, nutrition, allergens, pricing and real-time availability. \"AI and agents are as good as the information you serve,\" Ayele said. Digital channels made up 66.1% of revenue in the third quarter. Sweetgreen has not yet shared commercial results; the early read is \"very, very encouraging.\""
+        }
+      ]
+    },
+    "marketing/google-ads-exact-match-aio": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say \"Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent.\" Google also added the ads can show in both AI Overviews and AI Mode with those match types."
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Roundtable covered this as a \"small experiment\" back in September; Google confirmed the changes are now live. Joe (@theJoeShmow) posted on X that the documentation now states exact and phrase match keywords are eligible to serve ads within AI Overviews, not just AI Mode: \"Broad match, Performance Max and AI Max are not required.\" He said he personally observed ads from his own Search campaigns appearing within AI Overviews."
+        },
+        {
+          "t": "p",
+          "x": "The help document says these keywords are eligible for direct commercial intent queries (such as \"pool vacuum cleaners\"), but aren't eligible for contextual matching on broader exploratory questions."
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
+          "cap": "Google Ads Exact Phrase Ai Overviews"
+        },
+        {
+          "t": "p",
+          "x": "Google confirmed the document was updated the same day as the expansion notice, but the announcement did not explicitly mention the changes."
+        }
+      ]
     }
   }
 }

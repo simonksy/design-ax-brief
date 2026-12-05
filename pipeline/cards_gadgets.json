@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "gadgets",
   "cards": [
     {
-      "id": "qualcomm-ai-coprocessor-mwc27",
+      "id": "chamberlain-myq-ai-terms",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Qualcomm, 폰에\nAI 코프로세서 단다",
-      "body": "Qualcomm이 MWC 2027에서 폰·태블릿용 AI 코프로세서를 내놓는다.",
-      "mini_headline": "Qualcomm AI 코프로세서",
+      "headline": "Chamberlain,\n데이터 영구 사용권 확보",
+      "body": "Chamberlain의 새 myQ 약관에 집 영상 AI 학습 여지가 담겼다.",
+      "mini_headline": "Chamberlain의 영구 데이터 라이선스",
       "tool": "Gadgets",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
@@ -19,179 +19,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-            "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 레퍼런스 기기와 칩"
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
           },
           {
             "t": "p",
-            "x": "Qualcomm CEO Cristiano Amon은 UBS Global Technology and AI Conference에서 2027년 3월 Mobile World Congress에서 AI 코프로세서를 발표하겠다고 밝혔다. 폰과 태블릿에 들어가는 보조 칩으로, 아직 자세히 공개되지 않은 가속기와 고대역폭 연산(HBC) 기능을 갖춘다. HBC는 연산 능력을 메모리 가까이 두는 방식이라 성능과 효율, 지연 시간이 나아질 전망이다."
+            "x": "LiftMaster, MyQ, Chamberlain 브랜드로 미국 차고 문 개폐기의 대다수를 공급하는 Chamberlain Group이 2027년 1월 6일 서비스 약관을 전면 개편한다. 새 약관으로 MyQ 스마트홈 기기가 다루는 영상을 포함한 모든 데이터에 완전하고 제약 없는 영구 접근 권한을 스스로 확보하려는 모양새다."
           },
           {
             "t": "p",
-            "x": "“이 코프로세서를 만든 건(sic) AI 코프로세서를 원한다는 기업들이 있기 때문입니다. 실은 프런티어 기업들이 제게 2028년까지 폰 폼팩터에서 하루 종일 가는 배터리로 100 billion 개 파라미터 모델을 돌려야 한다고 말합니다.”"
+            "x": "사용자는 모든 콘텐츠(Content)에 관한 “비독점적이고, 전 세계적이며, 로열티 없고, 영구적이며, 철회 불가능하고, 자유롭게 재라이선스 및 양도할 수 있는 권리와 라이선스”를 CG에 부여한다. 문서대로라면 Chamberlain이 사용자 영상으로 AI 학습에 나설 가능성이 크다. CG는 특정 영상 콘텐츠를 AI 모델 학습에 쓸지 선택할 “기능을 제공할 수 있다”고 했고, AI 처리 기능(AI Processing Features)을 꺼도 “본 약관에 따라 부여한 라이선스는 철회되거나 달리 영향을 받지 않는다”고 못 박았다."
           },
           {
             "t": "p",
-            "x": "“이것이 클라우드에서 무언가를 빼앗는 것은 아닙니다. 클라우드는 계속 성장하겠지만, 여러분 대신 폰을 조작해 주는 에이전트가 돌아가게 됩니다”라고 Amon은 설명했다. 지금 Mac Mini로 AI 오케스트레이션 등 에이전트 작업을 돌리는 사람들도 앞으로는 이를 폰에서 처리하게 될 것이라는 뜻도 내비쳤다."
+            "x": "Video Search, AI-generated 캡션이 붙는 Descriptive Notifications, Anomaly Detection이 새 AI 기능으로 들어간다. Anomaly Detection은 “AI와 머신러닝을 사용해 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 시도한다.” 중재 절차도 이제 비공개로 바뀐다."
+          },
+          {
+            "t": "img",
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+            "cap": "새 약관에 대한 Chamberlain의 이메일 요약"
           },
           {
             "t": "p",
-            "x": "Snapdragon 8 Elite Extreme Gen 6은 최대 30-billion 개 파라미터의 Mixture-Of-Experts AI 모델을 지원한다. 100-billion-parameter 모델을 적정한 성능과 효율로 돌리는 코프로세서라면 큰 폭의 업그레이드가 될 만하다."
+            "x": "12월 4일 업데이트: Chamberlain은 “고객이 AI 기능 개선을 돕고 싶다면 옵트인할 수 있으며, 그 경우 해당 목적으로 데이터를 사용한다. 고객은 언제든 옵트아웃할 수 있다”고 밝혔다. 이 설명이 영구적이고 철회 불가능한 라이선스와 어떻게 맞물리는지는 분명하지 않다고 The Verge는 지적했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Qualcomm readies an AI\ncoprocessor for phones",
-          "body": "Qualcomm CEO Cristiano Amon says the company will announce an AI coprocessor for phones and tablets at MWC 2027.",
-          "mini_headline": "Qualcomm AI coprocessor",
+          "headline": "Chamberlain grants itself a\nperpetual license to your data",
+          "body": "New myQ terms suggest Chamberlain will train AI on owners' home video, offering an opt-out only at its discretion.",
+          "mini_headline": "Chamberlain's perpetual data license",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 Reference Device with Chip"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
               },
               {
                 "t": "p",
-                "x": "Qualcomm CEO Cristiano Amon revealed at the UBS Global Technology and AI Conference that the company will announce an AI coprocessor at Mobile World Congress in March 2027. This companion chip will be used in phones and tablets and has an unspecified accelerator and high-bandwidth compute (HBC) capabilities. HBC refers to placing computing power near memory, which should improve performance, efficiency, and latency."
+                "x": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, is overhauling its Terms of Service on January 6th, 2027, to seemingly give itself full, unfettered, permanent access to any data — including video — that its MyQ smart home devices touch."
               },
               {
                 "t": "p",
-                "x": "“I did this coprocessor (sic) because we have companies telling us they want an AI coprocessor. Actually, I got frontier companies telling me, I need to run 100 billion parameter model on a phone form factor with all-day battery life by 2028.”"
+                "x": "Users grant CG “a non-exclusive, worldwide, royalty-free, perpetual, irrevocable, freely sublicensable, and freely transferable right and license” to all Content. The document suggests Chamberlain will begin using your video to train AI: CG “may provide you with the ability” to choose whether certain video Content trains AI models, and disabling AI Processing Features “will not revoke or otherwise impact the licenses you have granted hereunder.”"
               },
               {
                 "t": "p",
-                "x": "“This doesn’t take away anything from the cloud. The cloud will continue to grow, but you have agents that run, operate your phone for you,” Amon explained. He also suggested that people who run AI orchestration and other agentic tasks on their Mac Mini would be able to run these types of tasks on phones."
+                "x": "New AI features include Video Search, Descriptive Notifications with AI-generated captions, and Anomaly Detection, which “uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.” Arbitration proceedings are now also confidential."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Chamberlain's email summary of the new terms"
               },
               {
                 "t": "p",
-                "x": "The Snapdragon 8 Elite Extreme Gen 6 supports Mixture-Of-Experts AI models with up to 30-billion parameters, so a coprocessor that supports 100-billion-parameter models with reasonable performance and efficiency could be a huge upgrade."
+                "x": "Update, December 4th: Chamberlain said, “If a customer would like to help us improve any of our AI features, they can opt in and we will use their data for that purpose. Customers can opt out at any time.” The Verge notes it's not clear how that squares with a perpetual, irrevocable license."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Qualcomm, 폰에\nAI 코프로세서 단다",
-          "body": "Qualcomm이 MWC 2027에서 폰·태블릿용 AI 코프로세서를 내놓는다.",
-          "mini_headline": "Qualcomm AI 코프로세서",
+          "headline": "Chamberlain,\n데이터 영구 사용권 확보",
+          "body": "Chamberlain의 새 myQ 약관에 집 영상 AI 학습 여지가 담겼다.",
+          "mini_headline": "Chamberlain의 영구 데이터 라이선스",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 레퍼런스 기기와 칩"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
               },
               {
                 "t": "p",
-                "x": "Qualcomm CEO Cristiano Amon은 UBS Global Technology and AI Conference에서 2027년 3월 Mobile World Congress에서 AI 코프로세서를 발표하겠다고 밝혔다. 폰과 태블릿에 들어가는 보조 칩으로, 아직 자세히 공개되지 않은 가속기와 고대역폭 연산(HBC) 기능을 갖춘다. HBC는 연산 능력을 메모리 가까이 두는 방식이라 성능과 효율, 지연 시간이 나아질 전망이다."
+                "x": "LiftMaster, MyQ, Chamberlain 브랜드로 미국 차고 문 개폐기의 대다수를 공급하는 Chamberlain Group이 2027년 1월 6일 서비스 약관을 전면 개편한다. 새 약관으로 MyQ 스마트홈 기기가 다루는 영상을 포함한 모든 데이터에 완전하고 제약 없는 영구 접근 권한을 스스로 확보하려는 모양새다."
               },
               {
                 "t": "p",
-                "x": "“이 코프로세서를 만든 건(sic) AI 코프로세서를 원한다는 기업들이 있기 때문입니다. 실은 프런티어 기업들이 제게 2028년까지 폰 폼팩터에서 하루 종일 가는 배터리로 100 billion 개 파라미터 모델을 돌려야 한다고 말합니다.”"
+                "x": "사용자는 모든 콘텐츠(Content)에 관한 “비독점적이고, 전 세계적이며, 로열티 없고, 영구적이며, 철회 불가능하고, 자유롭게 재라이선스 및 양도할 수 있는 권리와 라이선스”를 CG에 부여한다. 문서대로라면 Chamberlain이 사용자 영상으로 AI 학습에 나설 가능성이 크다. CG는 특정 영상 콘텐츠를 AI 모델 학습에 쓸지 선택할 “기능을 제공할 수 있다”고 했고, AI 처리 기능(AI Processing Features)을 꺼도 “본 약관에 따라 부여한 라이선스는 철회되거나 달리 영향을 받지 않는다”고 못 박았다."
               },
               {
                 "t": "p",
-                "x": "“이것이 클라우드에서 무언가를 빼앗는 것은 아닙니다. 클라우드는 계속 성장하겠지만, 여러분 대신 폰을 조작해 주는 에이전트가 돌아가게 됩니다”라고 Amon은 설명했다. 지금 Mac Mini로 AI 오케스트레이션 등 에이전트 작업을 돌리는 사람들도 앞으로는 이를 폰에서 처리하게 될 것이라는 뜻도 내비쳤다."
+                "x": "Video Search, AI-generated 캡션이 붙는 Descriptive Notifications, Anomaly Detection이 새 AI 기능으로 들어간다. Anomaly Detection은 “AI와 머신러닝을 사용해 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 시도한다.” 중재 절차도 이제 비공개로 바뀐다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "새 약관에 대한 Chamberlain의 이메일 요약"
               },
               {
                 "t": "p",
-                "x": "Snapdragon 8 Elite Extreme Gen 6은 최대 30-billion 개 파라미터의 Mixture-Of-Experts AI 모델을 지원한다. 100-billion-parameter 모델을 적정한 성능과 효율로 돌리는 코프로세서라면 큰 폭의 업그레이드가 될 만하다."
+                "x": "12월 4일 업데이트: Chamberlain은 “고객이 AI 기능 개선을 돕고 싶다면 옵트인할 수 있으며, 그 경우 해당 목적으로 데이터를 사용한다. 고객은 언제든 옵트아웃할 수 있다”고 밝혔다. 이 설명이 영구적이고 철회 불가능한 라이선스와 어떻게 맞물리는지는 분명하지 않다고 The Verge는 지적했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Qualcomm、スマホ向け\nAIコプロセッサーを準備",
-          "body": "QualcommはMWC 2027でスマホとタブレット向けのAIコプロセッサーを発表する。",
-          "mini_headline": "Qualcomm AIコプロセッサー",
+          "headline": "Chamberlain、\nデータの永久ライセンス取得",
+          "body": "Chamberlainの新myQ規約は家庭映像でのAI学習を示唆し、拒否は裁量次第だ。",
+          "mini_headline": "Chamberlainの永久データライセンス",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 リファレンス端末とチップ"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
               },
               {
                 "t": "p",
-                "x": "Qualcomm CEOのCristiano Amonは、UBS Global Technology and AI Conferenceで、同社が2027年3月のMobile World CongressでAIコプロセッサーを発表すると明らかにした。このコンパニオンチップはスマートフォンとタブレットに使われ、詳細未公表のアクセラレーターと高帯域幅コンピュート(HBC)機能を備える。HBCとは演算能力をメモリの近くに配置することを指し、性能、効率、レイテンシーの改善が見込まれる。"
+                "x": "LiftMaster、MyQ、Chamberlainの各ブランドを通じて米国のガレージドア開閉装置の大多数を手がけるChamberlain Groupは、2027年1月6日に利用規約を全面改定する。これにより、MyQスマートホーム機器が扱う映像を含むあらゆるデータに対し、完全で制約のない永続的なアクセス権を自らに与えるとみられる。"
               },
               {
                 "t": "p",
-                "x": "「このコプロセッサーを作った(sic)のは、AIコプロセッサーが欲しいと言う企業があるからだ。実際、フロンティア企業から、2028年までに終日もつバッテリーでスマホのフォームファクターで100 billion パラメーターのモデルを動かす必要があると言われている」"
+                "x": "ユーザーはすべてのコンテンツ（Content）について、CGに「非独占的、全世界的、ロイヤリティフリー、永続的、取消不能で、自由にサブライセンス可能かつ自由に譲渡可能な権利およびライセンス」を付与する。文書からは、Chamberlainがユーザーの映像をAIの学習に使い始めることがうかがえる。CGは特定の映像コンテンツをAIモデルの学習に使うかどうかを選ぶ「機能を提供する場合がある」とし、AI処理機能（AI Processing Features）を無効にしても「本規約に基づき付与したライセンスが取り消されたり、その他の影響を受けたりすることはない」としている。"
               },
               {
                 "t": "p",
-                "x": "「これはクラウドから何かを奪うものではない。クラウドは成長を続けるが、あなたに代わってスマホを操作するエージェントが動くようになる」とAmonは説明した。また、Mac MiniでAIオーケストレーションなどのエージェント的タスクを動かしている人々が、こうしたタスクをスマホで実行できるようになるとも示唆した。"
+                "x": "新たなAI機能には、Video Search、AI-generatedキャプション付きのDescriptive Notifications、そしてAnomaly Detectionがある。Anomaly Detectionは「AIと機械学習を用いて、ユーザーと世帯員が帰宅・外出するタイミングのパターンの認識を試みる」。仲裁手続きも今後は非公開となる。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "新規約に関するChamberlainのメール要約"
               },
               {
                 "t": "p",
-                "x": "Snapdragon 8 Elite Extreme Gen 6は最大30-billion パラメーターのMixture-Of-Experts AIモデルに対応しており、100-billion-parameter モデルを妥当な性能と効率で動かせるコプロセッサーは大きなアップグレードになり得る。"
+                "x": "12月4日更新：Chamberlainは「AI機能の改善に協力したい顧客はオプトインでき、その場合、当社はそのデータをその目的に使用する。顧客はいつでもオプトアウトできる」と述べた。The Vergeは、これが永続的かつ取消不能なライセンスとどう整合するのかは明らかでないと指摘している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Qualcomm 筹备\n手机 AI 协处理器",
-          "body": "Qualcomm 称将在 MWC 2027 发布面向手机和平板的 AI 协处理器。",
-          "mini_headline": "Qualcomm AI 协处理器",
+          "headline": "Chamberlain\n自授用户数据永久许可",
+          "body": "Chamberlain新版myQ条款显示其将用家庭视频训练AI，退出选项仅凭其裁量提供。",
+          "mini_headline": "Chamberlain 的永久数据许可",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 参考设备及芯片"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
               },
               {
                 "t": "p",
-                "x": "Qualcomm CEO Cristiano Amon 在 UBS Global Technology and AI Conference 上透露，公司将于2027年3月的 Mobile World Congress 上发布一款 AI 协处理器。这款配套芯片将用于手机和平板，配备未具体说明的加速器和高带宽计算（HBC）能力。HBC 指将计算能力放在靠近内存的位置，有望改善性能、效率和延迟。"
+                "x": "Chamberlain Group 通过 LiftMaster、MyQ 和 Chamberlain 品牌，供应了美国绝大多数车库门开门器。该公司将于2027年1月6日全面修订服务条款，似乎要让自己对 MyQ 智能家居设备接触到的任何数据（包括视频）拥有完全、不受限制且永久的访问权。"
               },
               {
                 "t": "p",
-                "x": "“我做这款协处理器（sic），是因为有公司告诉我们他们想要 AI 协处理器。实际上，有前沿公司对我说，到2028年，我需要在手机形态上以全天续航运行 100 billion 参数的模型。”"
+                "x": "用户授予 CG 对所有内容（Content）的“非独占、全球性、免版税、永久、不可撤销、可自由再许可且可自由转让的权利和许可”。文件显示 Chamberlain 将开始用你的视频训练 AI：CG“可能会为你提供”选择某些视频内容是否用于训练 AI 模型的能力，而关闭 AI 处理功能（AI Processing Features）“不会撤销或以其他方式影响你在本条款下授予的许可”。"
               },
               {
                 "t": "p",
-                "x": "“这并不会从云端拿走任何东西。云端会继续增长，但会有代理替你运行、操作手机，”Amon 解释道。他还表示，在 Mac Mini 上运行 AI 编排及其他代理任务的人，将能在手机上运行这类任务。"
+                "x": "新的 AI 功能包括 Video Search、带 AI-generated 说明文字的 Descriptive Notifications，以及 Anomaly Detection，后者“利用 AI 和机器学习，尝试识别用户及其家庭成员到家和离家时间的规律”。仲裁程序现在也改为保密。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Chamberlain 关于新条款的邮件摘要"
               },
               {
                 "t": "p",
-                "x": "Snapdragon 8 Elite Extreme Gen 6 支持最高 30-billion 参数的 Mixture-Of-Experts AI 模型，因此一款能以合理性能和效率支持 100-billion-parameter 模型的协处理器，可能是一次巨大的升级。"
+                "x": "12月4日更新：Chamberlain 表示：“如果客户愿意帮助我们改进任何 AI 功能，可以选择加入，我们会将其数据用于该目的。客户可随时选择退出。”The Verge 指出，目前尚不清楚这与永久、不可撤销的许可如何自洽。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Qualcomm prepara un coprocesador\nde AI para teléfonos",
-          "body": "Cristiano Amon, CEO de Qualcomm, dice que presentarán un coprocesador de AI para móviles y tabletas en MWC 2027.",
-          "mini_headline": "Qualcomm: coprocesador de AI",
+          "headline": "Chamberlain se otorga una\nlicencia perpetua de tus datos",
+          "body": "Según los nuevos términos de myQ, Chamberlain entrenará AI con video doméstico y la exclusión quedará a su criterio.",
+          "mini_headline": "La licencia perpetua de Chamberlain",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-                "cap": "Dispositivo de referencia Qualcomm Snapdragon 8 Elite Extreme Gen 6 con el chip"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
               },
               {
                 "t": "p",
-                "x": "El CEO de Qualcomm, Cristiano Amon, reveló en la UBS Global Technology and AI Conference que la empresa anunciará un coprocesador de AI en el Mobile World Congress de marzo de 2027. Este chip complementario se usará en teléfonos y tabletas, y cuenta con un acelerador no especificado y capacidades de computación de alto ancho de banda (HBC). HBC se refiere a situar la capacidad de cómputo cerca de la memoria, lo que debería mejorar el rendimiento, la eficiencia y la latencia."
+                "x": "Chamberlain Group, la empresa detrás de la gran mayoría de los abridores de puertas de garaje de Estados Unidos a través de sus marcas LiftMaster, MyQ y Chamberlain, renovará sus Términos de Servicio el 6 de enero de 2027 para, al parecer, otorgarse acceso total, sin restricciones y permanente a cualquier dato —incluido el video— que toquen sus dispositivos de hogar inteligente MyQ."
               },
               {
                 "t": "p",
-                "x": "“Hice este coprocesador (sic) porque hay empresas que nos dicen que quieren un coprocesador de AI. De hecho, tengo empresas de frontera que me dicen: necesito ejecutar un modelo de 100 billion parámetros en el formato de un teléfono, con batería para todo el día, para 2028.”"
+                "x": "Los usuarios conceden a CG “un derecho y licencia no exclusivos, mundiales, libres de regalías, perpetuos, irrevocables, libremente sublicenciables y libremente transferibles” sobre todo el Contenido (Content). El documento sugiere que Chamberlain empezará a usar tu video para entrenar AI: CG “puede ofrecerte la posibilidad” de elegir si cierto Contenido de video entrena modelos de AI, y desactivar las AI Processing Features “no revocará ni afectará de otro modo las licencias que hayas otorgado en virtud del presente”."
               },
               {
                 "t": "p",
-                "x": "“Esto no le quita nada a la nube. La nube seguirá creciendo, pero tendrás agentes que se ejecutan y manejan el teléfono por ti”, explicó Amon. También sugirió que quienes ejecutan orquestación de AI y otras tareas agénticas en su Mac Mini podrán ejecutar este tipo de tareas en teléfonos."
+                "x": "Entre las nuevas funciones de AI figuran Video Search, Descriptive Notifications con subtítulos AI-generated y Anomaly Detection, que “usa AI y aprendizaje automático para intentar reconocer patrones en los momentos en que un usuario y los miembros de su hogar llegan y salen de casa”. Los procedimientos de arbitraje ahora también son confidenciales."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Resumen por correo electrónico de Chamberlain sobre los nuevos términos"
               },
               {
                 "t": "p",
-                "x": "El Snapdragon 8 Elite Extreme Gen 6 admite modelos de AI Mixture-Of-Experts de hasta 30-billion parámetros, así que un coprocesador que admita modelos 100-billion-parameter con un rendimiento y una eficiencia razonables podría suponer una gran mejora."
+                "x": "Actualización, 4 de diciembre: Chamberlain dijo: “Si un cliente quiere ayudarnos a mejorar alguna de nuestras funciones de AI, puede optar por participar y usaremos sus datos con ese fin. Los clientes pueden darse de baja en cualquier momento”. The Verge señala que no está claro cómo encaja eso con una licencia perpetua e irrevocable."
               }
             ]
           }
@@ -199,125 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Qualcomm, 폰용\nAI 코프로세서 준비",
-          "body": "Qualcomm은 MWC 2027에서 폰·태블릿용 AI 코프로세서를 발표한다.",
-          "mini_headline": "Qualcomm AI 코프로세서",
+          "headline": "Chamberlain,\n데이터 영구 사용권 확보",
+          "body": "Chamberlain의 새 myQ 약관은 집 영상 AI 학습을 시사한다.",
+          "mini_headline": "Chamberlain의 영구 데이터 라이선스",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 레퍼런스 기기와 칩"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
               },
               {
                 "t": "p",
-                "x": "Qualcomm CEO Cristiano Amon은 UBS Global Technology and AI Conference에서 회사가 2027년 3월 Mobile World Congress에서 AI 코프로세서를 발표할 것이라고 밝혔다. 이 보조 칩은 폰과 태블릿에 쓰이며, 구체적으로 공개되지 않은 가속기와 고대역폭 연산(HBC) 기능을 갖춘다. HBC는 연산 능력을 메모리 가까이에 두는 방식으로, 성능과 효율, 지연 시간을 개선할 것으로 보인다."
+                "x": "LiftMaster, MyQ, Chamberlain 브랜드로 미국 차고 문 개폐기의 대다수를 공급하는 Chamberlain Group이 2027년 1월 6일 서비스 약관을 전면 개편한다. 이를 통해 MyQ 스마트홈 기기가 다루는 영상을 포함한 모든 데이터에 대해 완전하고 제약 없는 영구적 접근 권한을 스스로 확보하려는 것으로 보인다."
               },
               {
                 "t": "p",
-                "x": "“이 코프로세서를 만든 건(sic) AI 코프로세서를 원한다는 기업들이 있기 때문입니다. 실은 프런티어 기업들이 제게 2028년까지 폰 폼팩터에서 하루 종일 가는 배터리로 100 billion 개 파라미터 모델을 돌려야 한다고 말합니다.”"
+                "x": "사용자는 모든 콘텐츠(Content)에 대해 CG에 “비독점적이고, 전 세계적이며, 로열티 없고, 영구적이며, 철회 불가능하고, 자유롭게 재라이선스 및 양도할 수 있는 권리와 라이선스”를 부여한다. 문서는 Chamberlain이 사용자 영상으로 AI 학습을 시작할 것임을 시사한다. CG는 특정 영상 콘텐츠를 AI 모델 학습에 쓸지 선택할 “기능을 제공할 수 있다”고 하며, AI 처리 기능(AI Processing Features)을 꺼도 “본 약관에 따라 부여한 라이선스는 철회되거나 달리 영향을 받지 않는다”고 명시했다."
               },
               {
                 "t": "p",
-                "x": "“이것이 클라우드에서 무언가를 빼앗는 것은 아닙니다. 클라우드는 계속 성장하겠지만, 여러분 대신 폰을 조작해 주는 에이전트가 돌아가게 됩니다”라고 Amon은 설명했다. 그는 Mac Mini에서 AI 오케스트레이션과 기타 에이전트 작업을 돌리는 사람들이 이런 작업을 폰에서 실행할 수 있게 될 것이라고도 시사했다."
+                "x": "새 AI 기능으로는 Video Search, AI-generated 캡션이 붙는 Descriptive Notifications, 그리고 Anomaly Detection이 있다. Anomaly Detection은 “AI와 머신러닝을 사용해 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 시도한다.” 중재 절차도 이제 비공개로 진행된다."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "새 약관에 대한 Chamberlain의 이메일 요약"
               },
               {
                 "t": "p",
-                "x": "Snapdragon 8 Elite Extreme Gen 6은 최대 30-billion 개 파라미터의 Mixture-Of-Experts AI 모델을 지원하므로, 100-billion-parameter 모델을 적정한 성능과 효율로 지원하는 코프로세서는 큰 업그레이드가 될 수 있다."
+                "x": "12월 4일 업데이트: Chamberlain은 “고객이 AI 기능 개선을 돕고 싶다면 옵트인할 수 있으며, 그 경우 해당 목적으로 데이터를 사용한다. 고객은 언제든 옵트아웃할 수 있다”고 밝혔다. The Verge는 이것이 영구적이고 철회 불가능한 라이선스와 어떻게 양립하는지 분명하지 않다고 지적했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Qualcomm、スマホ向け\nAIコプロセッサーを準備",
-          "body": "QualcommはMWC 2027でスマホとタブレット向けのAIコプロセッサーを発表する。",
-          "mini_headline": "Qualcomm AIコプロセッサー",
+          "headline": "Chamberlain、\nデータの永久ライセンス取得",
+          "body": "Chamberlainの新myQ規約は家庭映像でのAI学習を示唆し、拒否は裁量次第だ。",
+          "mini_headline": "Chamberlainの永久データライセンス",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 リファレンス端末とチップ"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
               },
               {
                 "t": "p",
-                "x": "Qualcomm CEOのCristiano Amonは、UBS Global Technology and AI Conferenceで、同社が2027年3月のMobile World CongressでAIコプロセッサーを発表すると明らかにした。このコンパニオンチップはスマートフォンとタブレットに使われ、詳細未公表のアクセラレーターと高帯域幅コンピュート(HBC)機能を備える。HBCとは演算能力をメモリの近くに配置することを指し、性能、効率、レイテンシーの改善が見込まれる。"
+                "x": "LiftMaster、MyQ、Chamberlainの各ブランドを通じて米国のガレージドア開閉装置の大多数を手がけるChamberlain Groupは、2027年1月6日に利用規約を全面改定する。これにより、MyQスマートホーム機器が扱う映像を含むあらゆるデータに対し、完全で制約のない永続的なアクセス権を自らに与えるとみられる。"
               },
               {
                 "t": "p",
-                "x": "「このコプロセッサーを作った(sic)のは、AIコプロセッサーが欲しいと言う企業があるからだ。実際、フロンティア企業から、2028年までに終日もつバッテリーでスマホのフォームファクターで100 billion パラメーターのモデルを動かす必要があると言われている」"
+                "x": "ユーザーはすべてのコンテンツ（Content）について、CGに「非独占的、全世界的、ロイヤリティフリー、永続的、取消不能で、自由にサブライセンス可能かつ自由に譲渡可能な権利およびライセンス」を付与する。文書からは、Chamberlainがユーザーの映像をAIの学習に使い始めることがうかがえる。CGは特定の映像コンテンツをAIモデルの学習に使うかどうかを選ぶ「機能を提供する場合がある」とし、AI処理機能（AI Processing Features）を無効にしても「本規約に基づき付与したライセンスが取り消されたり、その他の影響を受けたりすることはない」としている。"
               },
               {
                 "t": "p",
-                "x": "「これはクラウドから何かを奪うものではない。クラウドは成長を続けるが、あなたに代わってスマホを操作するエージェントが動くようになる」とAmonは説明した。また、Mac MiniでAIオーケストレーションなどのエージェント的タスクを動かしている人々が、こうしたタスクをスマホで実行できるようになるとも示唆した。"
+                "x": "新たなAI機能には、Video Search、AI-generatedキャプション付きのDescriptive Notifications、そしてAnomaly Detectionがある。Anomaly Detectionは「AIと機械学習を用いて、ユーザーと世帯員が帰宅・外出するタイミングのパターンの認識を試みる」。仲裁手続きも今後は非公開となる。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "新規約に関するChamberlainのメール要約"
               },
               {
                 "t": "p",
-                "x": "Snapdragon 8 Elite Extreme Gen 6は最大30-billion パラメーターのMixture-Of-Experts AIモデルに対応しており、100-billion-parameter モデルを妥当な性能と効率で動かせるコプロセッサーは大きなアップグレードになり得る。"
+                "x": "12月4日更新：Chamberlainは「AI機能の改善に協力したい顧客はオプトインでき、その場合、当社はそのデータをその目的に使用する。顧客はいつでもオプトアウトできる」と述べた。The Vergeは、これが永続的かつ取消不能なライセンスとどう整合するのかは明らかでないと指摘している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Qualcomm 筹备\n手机 AI 协处理器",
-          "body": "Qualcomm 称将在 MWC 2027 发布面向手机和平板的 AI 协处理器。",
-          "mini_headline": "Qualcomm AI 协处理器",
+          "headline": "Chamberlain\n自授用户数据永久许可",
+          "body": "Chamberlain新版myQ条款显示其将用家庭视频训练AI，退出选项仅凭其裁量提供。",
+          "mini_headline": "Chamberlain 的永久数据许可",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-                "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 参考设备及芯片"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
               },
               {
                 "t": "p",
-                "x": "Qualcomm CEO Cristiano Amon 在 UBS Global Technology and AI Conference 上透露，公司将于2027年3月的 Mobile World Congress 上发布一款 AI 协处理器。这款配套芯片将用于手机和平板，配备未具体说明的加速器和高带宽计算（HBC）能力。HBC 指将计算能力放在靠近内存的位置，有望改善性能、效率和延迟。"
+                "x": "Chamberlain Group 通过 LiftMaster、MyQ 和 Chamberlain 品牌，供应了美国绝大多数车库门开门器。该公司将于2027年1月6日全面修订服务条款，似乎要让自己对 MyQ 智能家居设备接触到的任何数据（包括视频）拥有完全、不受限制且永久的访问权。"
               },
               {
                 "t": "p",
-                "x": "“我做这款协处理器（sic），是因为有公司告诉我们他们想要 AI 协处理器。实际上，有前沿公司对我说，到2028年，我需要在手机形态上以全天续航运行 100 billion 参数的模型。”"
+                "x": "用户授予 CG 对所有内容（Content）的“非独占、全球性、免版税、永久、不可撤销、可自由再许可且可自由转让的权利和许可”。文件显示 Chamberlain 将开始用你的视频训练 AI：CG“可能会为你提供”选择某些视频内容是否用于训练 AI 模型的能力，而关闭 AI 处理功能（AI Processing Features）“不会撤销或以其他方式影响你在本条款下授予的许可”。"
               },
               {
                 "t": "p",
-                "x": "“这并不会从云端拿走任何东西。云端会继续增长，但会有代理替你运行、操作手机，”Amon 解释道。他还表示，在 Mac Mini 上运行 AI 编排及其他代理任务的人，将能在手机上运行这类任务。"
+                "x": "新的 AI 功能包括 Video Search、带 AI-generated 说明文字的 Descriptive Notifications，以及 Anomaly Detection，后者“利用 AI 和机器学习，尝试识别用户及其家庭成员到家和离家时间的规律”。仲裁程序现在也改为保密。"
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Chamberlain 关于新条款的邮件摘要"
               },
               {
                 "t": "p",
-                "x": "Snapdragon 8 Elite Extreme Gen 6 支持最高 30-billion 参数的 Mixture-Of-Experts AI 模型，因此一款能以合理性能和效率支持 100-billion-parameter 模型的协处理器，可能是一次巨大的升级。"
+                "x": "12月4日更新：Chamberlain 表示：“如果客户愿意帮助我们改进任何 AI 功能，可以选择加入，我们会将其数据用于该目的。客户可随时选择退出。”The Verge 指出，目前尚不清楚这与永久、不可撤销的许可如何自洽。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Qualcomm prepara un coprocesador\nde AI para teléfonos",
-          "body": "Cristiano Amon, CEO de Qualcomm, dice que presentarán un coprocesador de AI para móviles y tabletas en MWC 2027.",
-          "mini_headline": "Qualcomm: coprocesador de AI",
+          "headline": "Chamberlain se otorga una\nlicencia perpetua de tus datos",
+          "body": "Según los nuevos términos de myQ, Chamberlain entrenará AI con video doméstico y la exclusión quedará a su criterio.",
+          "mini_headline": "La licencia perpetua de Chamberlain",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-                "cap": "Dispositivo de referencia Qualcomm Snapdragon 8 Elite Extreme Gen 6 con el chip"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
               },
               {
                 "t": "p",
-                "x": "El CEO de Qualcomm, Cristiano Amon, reveló en la UBS Global Technology and AI Conference que la empresa anunciará un coprocesador de AI en el Mobile World Congress de marzo de 2027. Este chip complementario se usará en teléfonos y tabletas, y cuenta con un acelerador no especificado y capacidades de computación de alto ancho de banda (HBC). HBC se refiere a situar la capacidad de cómputo cerca de la memoria, lo que debería mejorar el rendimiento, la eficiencia y la latencia."
+                "x": "Chamberlain Group, la empresa detrás de la gran mayoría de los abridores de puertas de garaje de Estados Unidos a través de sus marcas LiftMaster, MyQ y Chamberlain, renovará sus Términos de Servicio el 6 de enero de 2027 para, al parecer, otorgarse acceso total, sin restricciones y permanente a cualquier dato —incluido el video— que toquen sus dispositivos de hogar inteligente MyQ."
               },
               {
                 "t": "p",
-                "x": "“Hice este coprocesador (sic) porque hay empresas que nos dicen que quieren un coprocesador de AI. De hecho, tengo empresas de frontera que me dicen: necesito ejecutar un modelo de 100 billion parámetros en el formato de un teléfono, con batería para todo el día, para 2028.”"
+                "x": "Los usuarios conceden a CG “un derecho y licencia no exclusivos, mundiales, libres de regalías, perpetuos, irrevocables, libremente sublicenciables y libremente transferibles” sobre todo el Contenido (Content). El documento sugiere que Chamberlain empezará a usar tu video para entrenar AI: CG “puede ofrecerte la posibilidad” de elegir si cierto Contenido de video entrena modelos de AI, y desactivar las AI Processing Features “no revocará ni afectará de otro modo las licencias que hayas otorgado en virtud del presente”."
               },
               {
                 "t": "p",
-                "x": "“Esto no le quita nada a la nube. La nube seguirá creciendo, pero tendrás agentes que se ejecutan y manejan el teléfono por ti”, explicó Amon. También sugirió que quienes ejecutan orquestación de AI y otras tareas agénticas en su Mac Mini podrán ejecutar este tipo de tareas en teléfonos."
+                "x": "Entre las nuevas funciones de AI figuran Video Search, Descriptive Notifications con subtítulos AI-generated y Anomaly Detection, que “usa AI y aprendizaje automático para intentar reconocer patrones en los momentos en que un usuario y los miembros de su hogar llegan y salen de casa”. Los procedimientos de arbitraje ahora también son confidenciales."
+              },
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+                "cap": "Resumen por correo electrónico de Chamberlain sobre los nuevos términos"
               },
               {
                 "t": "p",
-                "x": "El Snapdragon 8 Elite Extreme Gen 6 admite modelos de AI Mixture-Of-Experts de hasta 30-billion parámetros, así que un coprocesador que admita modelos 100-billion-parameter con un rendimiento y una eficiencia razonables podría suponer una gran mejora."
+                "x": "Actualización, 4 de diciembre: Chamberlain dijo: “Si un cliente quiere ayudarnos a mejorar alguna de nuestras funciones de AI, puede optar por participar y usaremos sus datos con ese fin. Los clientes pueden darse de baja en cualquier momento”. The Verge señala que no está claro cómo encaja eso con una licencia perpetua e irrevocable."
               }
             ]
           }
@@ -325,219 +365,255 @@
       }
     },
     {
-      "id": "china-robot-emotion-offswitch",
+      "id": "acer-googlebook14-glowbar",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "중국, 로봇 동반자에\n감정 끄는 스위치 요구",
-      "body": "중국이 휴머노이드 로봇에 정체 공개와 원클릭 감정 끄기를 요구하고 나섰다.",
-      "mini_headline": "로봇 감정 끄기 스위치",
+      "headline": "Googlebook 14,\nGemini 음성에 빛난다",
+      "body": "Gemini용 Glowbar 품은 Acer Googlebook 14가 인도에 왔다.",
+      "mini_headline": "Acer의 Gemini Googlebook 14",
       "tool": "Gadgets",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/china-wants-your-robot-companion-to-come-with-an-off-switch-for-its-feelings/",
+      "source": "Gizmochina",
+      "url": "https://www.gizmochina.com/2026/12/04/acer-googlebook-14-convertible-launch/",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-          },
-          {
             "t": "p",
-            "x": "중국이 휴머노이드 로봇의 감정을 버튼 하나로 끌 수 있게 하려 한다. 중국 공업정보화부(Ministry of Industry and Information Technology)는 12월 2일 가정 돌봄·육아·노인 돌봄용 휴머노이드 동반자 로봇에 적용할 윤리 지침을 새 강제 표준으로 제안했다."
-          },
-          {
-            "t": "p",
-            "x": "로봇은 전원이 켜진 순간부터 자신이 로봇임을 사람들에게 계속 알려야 한다. 모든 “친밀한 신체적 상호작용”에는 명시적 동의를 받아야 하고 정서적 의존을 유도하도록 설계해서도 안 된다. “원클릭 감정 모드 종료 기능”도 반드시 갖춰야 한다."
+            "x": "Acer Googlebook 14가 인도에 공식 출시됐다. Google Android 노트북 플랫폼의 첫 물량에 든 컨버터블로, 10월 초 일부 시장에서 먼저 판매를 시작했다."
           },
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-            "cap": "Unsplash"
+            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+            "cap": "노트북 모드와 텐트 모드의 Googlebook 14, 상판 Glowbar가 보이는 Acer 공식 사진"
           },
           {
             "t": "p",
-            "x": "데이터를 수집하기 전에는 동의를 받아야 한다. 얼굴·음성 인식 같은 생체 데이터는 암호화하고 저장 데이터는 주기적으로 지워야 하며, 폐기할 때는 영구 삭제해야 한다."
+            "x": "Googlebook 14(GP714-91N)는 무게 1.14 kg, 두께 13.9 mm의 알루미늄-마그네슘 컨버터블이다. 360도 힌지를 달았고 MIL-STD 810H 테스트를 거쳤다. 상판 라이트 바 Glowbar는 알림이 오거나 Gemini 음성 세션이 열리면 불이 들어온다. 14인치 WQXGA+ OLED(2880 × 1800, 500니트)는 USI 2.0 스타일러스를 지원한다. 구성은 Intel Core Ultra 5 325 또는 Core Ultra 7 355, 16GB LPDDR5X(최대 32GB), 512GB SSD다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+            "cap": "14인치 OLED 디스플레이에 Googlebook OS를 띄운 채 펼친 Googlebook 14, Acer India 스토어 공식 사진"
           },
           {
             "t": "p",
-            "x": "중국은 올여름 초 아동용 AI 동반자를 금지했다. 2024년 Tencent 조사에서는 응답자의 98%가 AI 동반자를 써볼 의향이 있다고 답했다. Counterpoint Research에 따르면 세계 휴머노이드 시장의 90% 이상을 중국이 차지한다. 초안 의견은 12월 9일까지 받는다."
+            "x": "운영체제는 ChromeOS도 Windows도 아닌 Googlebook OS다. Gemini 도구로는 화면 속 항목을 골라 바로 작업하는 Magic Pointer, 입력한 프롬프트로 맞춤 위젯을 만드는 Create My Widget, 받아쓴 음성을 다듬는 Rambler가 있다. 호환되는 Android 휴대폰의 앱과 문서를 노트북으로 가져올 수도 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+            "cap": "스마트폰과 함께 쓰는 Googlebook 14, Acer 라이프스타일 공식 사진"
+          },
+          {
+            "t": "p",
+            "x": "Acer가 밝힌 71Wh 배터리 사용 시간은 최대 16시간이다. 인도 판매가는 Core Ultra 5 모델이 Rs. 149,999(~$1,613), Core Ultra 7 모델이 Rs. 164,999(~$1,774)다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "China wants robot companions\nwith an emotion off switch",
-          "body": "China wants humanoid robots to disclose that they are robots and to let users turn their feelings off in one click.",
-          "mini_headline": "Robot feelings off switch",
+          "headline": "Acer's Googlebook 14 glows\nfor Gemini voice sessions",
+          "body": "Acer's Googlebook 14 convertible launches in India with a lid Glowbar that lights up for Gemini voice sessions.",
+          "mini_headline": "Acer's Gemini Googlebook 14",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-              },
-              {
                 "t": "p",
-                "x": "China wants its humanoid robots to be able to switch their feelings off with a button. The country’s Ministry of Industry and Information Technology proposed a new mandatory standard on December 2 that would lay down ethical guidelines for humanoid companion robots used for family care, childcare and elder care."
-              },
-              {
-                "t": "p",
-                "x": "Robots must continually remind people that they are robots, from the moment they are powered on. They must obtain explicit consent for any “intimate physical interactions,” must not be designed to create emotional dependence, and must have a “one-click emotional mode shutdown function.”"
+                "x": "Acer's Googlebook 14, the convertible in the first wave of Google's Android laptop platform that went on sale in some markets in early October, has now officially launched in India."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-                "cap": "Unsplash"
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+                "cap": "Official Acer photo of the Googlebook 14 in laptop and tent modes, showing the lid Glowbar"
               },
               {
                 "t": "p",
-                "x": "Robots must obtain consent before collecting any data, encrypt biometric data such as facial and voice recognition, delete stored data periodically, and permanently erase it when scrapped."
+                "x": "The Googlebook 14 (GP714-91N) is a 1.14 kg, 13.9 mm aluminum-magnesium convertible with a 360-degree hinge, tested to MIL-STD 810H. A lid light bar called Glowbar lights up for alerts and Gemini voice sessions. The 14-inch WQXGA+ OLED (2880 × 1800, 500 nits) supports a USI 2.0 stylus; options are an Intel Core Ultra 5 325 or Core Ultra 7 355, 16GB of LPDDR5X (up to 32GB) and a 512GB SSD."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+                "cap": "Official Acer India store photo of the Googlebook 14 open, with Googlebook OS on the 14-inch OLED display"
               },
               {
                 "t": "p",
-                "x": "China banned AI companions for children earlier this summer. A 2024 Tencent survey found that 98% of respondents were willing to try an AI companion. China accounts for over 90% of the global humanoid market, according to Counterpoint Research. Public comments on the draft are open until December 9."
+                "x": "It runs Googlebook OS rather than ChromeOS or Windows. Gemini tools include Magic Pointer, which acts on items on the display, Create My Widget, which builds custom widgets from a typed prompt, and Rambler, which cleans up dictated speech. A compatible Android phone can bring its apps and documents over to the laptop."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+                "cap": "Official Acer lifestyle photo of the Googlebook 14 used alongside a smartphone"
+              },
+              {
+                "t": "p",
+                "x": "Acer rates the 71Wh battery at up to 16 hours. In India the Core Ultra 5 model is listed at Rs. 149,999 (~$1,613) and the Core Ultra 7 version at Rs. 164,999 (~$1,774)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "중국, 로봇 동반자에\n감정 끄는 스위치 요구",
-          "body": "중국이 휴머노이드 로봇에 정체 공개와 원클릭 감정 끄기를 요구하고 나섰다.",
-          "mini_headline": "로봇 감정 끄기 스위치",
+          "headline": "Googlebook 14,\nGemini 음성에 빛난다",
+          "body": "Gemini용 Glowbar 품은 Acer Googlebook 14가 인도에 왔다.",
+          "mini_headline": "Acer의 Gemini Googlebook 14",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-              },
-              {
                 "t": "p",
-                "x": "중국이 휴머노이드 로봇의 감정을 버튼 하나로 끌 수 있게 하려 한다. 중국 공업정보화부(Ministry of Industry and Information Technology)는 12월 2일 가정 돌봄·육아·노인 돌봄용 휴머노이드 동반자 로봇에 적용할 윤리 지침을 새 강제 표준으로 제안했다."
-              },
-              {
-                "t": "p",
-                "x": "로봇은 전원이 켜진 순간부터 자신이 로봇임을 사람들에게 계속 알려야 한다. 모든 “친밀한 신체적 상호작용”에는 명시적 동의를 받아야 하고 정서적 의존을 유도하도록 설계해서도 안 된다. “원클릭 감정 모드 종료 기능”도 반드시 갖춰야 한다."
+                "x": "Acer Googlebook 14가 인도에 공식 출시됐다. Google Android 노트북 플랫폼의 첫 물량에 든 컨버터블로, 10월 초 일부 시장에서 먼저 판매를 시작했다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-                "cap": "Unsplash"
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+                "cap": "노트북 모드와 텐트 모드의 Googlebook 14, 상판 Glowbar가 보이는 Acer 공식 사진"
               },
               {
                 "t": "p",
-                "x": "데이터를 수집하기 전에는 동의를 받아야 한다. 얼굴·음성 인식 같은 생체 데이터는 암호화하고 저장 데이터는 주기적으로 지워야 하며, 폐기할 때는 영구 삭제해야 한다."
+                "x": "Googlebook 14(GP714-91N)는 무게 1.14 kg, 두께 13.9 mm의 알루미늄-마그네슘 컨버터블이다. 360도 힌지를 달았고 MIL-STD 810H 테스트를 거쳤다. 상판 라이트 바 Glowbar는 알림이 오거나 Gemini 음성 세션이 열리면 불이 들어온다. 14인치 WQXGA+ OLED(2880 × 1800, 500니트)는 USI 2.0 스타일러스를 지원한다. 구성은 Intel Core Ultra 5 325 또는 Core Ultra 7 355, 16GB LPDDR5X(최대 32GB), 512GB SSD다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+                "cap": "14인치 OLED 디스플레이에 Googlebook OS를 띄운 채 펼친 Googlebook 14, Acer India 스토어 공식 사진"
               },
               {
                 "t": "p",
-                "x": "중국은 올여름 초 아동용 AI 동반자를 금지했다. 2024년 Tencent 조사에서는 응답자의 98%가 AI 동반자를 써볼 의향이 있다고 답했다. Counterpoint Research에 따르면 세계 휴머노이드 시장의 90% 이상을 중국이 차지한다. 초안 의견은 12월 9일까지 받는다."
+                "x": "운영체제는 ChromeOS도 Windows도 아닌 Googlebook OS다. Gemini 도구로는 화면 속 항목을 골라 바로 작업하는 Magic Pointer, 입력한 프롬프트로 맞춤 위젯을 만드는 Create My Widget, 받아쓴 음성을 다듬는 Rambler가 있다. 호환되는 Android 휴대폰의 앱과 문서를 노트북으로 가져올 수도 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+                "cap": "스마트폰과 함께 쓰는 Googlebook 14, Acer 라이프스타일 공식 사진"
+              },
+              {
+                "t": "p",
+                "x": "Acer가 밝힌 71Wh 배터리 사용 시간은 최대 16시간이다. 인도 판매가는 Core Ultra 5 모델이 Rs. 149,999(~$1,613), Core Ultra 7 모델이 Rs. 164,999(~$1,774)다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "中国、ロボット伴侶に\n感情オフスイッチ求める",
-          "body": "中国はヒューマノイドロボットにロボットだと明示し感情をワンクリックで切れるよう求めている。",
-          "mini_headline": "ロボットの感情オフスイッチ",
+          "headline": "Googlebook 14、\nGemini音声で光る天板",
+          "body": "Gemini音声で光るGlowbar付き、Acer Googlebook 14がインド発売。",
+          "mini_headline": "AcerのGemini Googlebook 14",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-              },
-              {
                 "t": "p",
-                "x": "中国は、ヒューマノイドロボットの感情をボタンひとつで切れるようにしたい考えだ。同国の工業情報化部(Ministry of Industry and Information Technology)は12月2日、家庭での介護、育児、高齢者介護に使われるヒューマノイド型コンパニオンロボットの倫理指針を定める新たな強制規格を提案した。"
-              },
-              {
-                "t": "p",
-                "x": "ロボットは電源が入った瞬間から、自分がロボットであることを人々に繰り返し知らせなければならない。また、あらゆる「親密な身体的接触」には明示的な同意を得る必要があり、感情的な依存を生むように設計してはならず、「ワンクリックで感情モードを停止する機能」を備えなければならない。"
+                "x": "GoogleのAndroidノートPCプラットフォーム第一弾のコンバーチブルとして、10月上旬に一部市場で発売されたAcerのGooglebook 14が、インドで正式に発売された。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-                "cap": "Unsplash"
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+                "cap": "ラップトップモードとテントモードのGooglebook 14。天板のGlowbarが見えるAcer公式写真"
               },
               {
                 "t": "p",
-                "x": "ロボットはデータを収集する前に同意を得て、顔や声の認識といった生体データを暗号化し、保存データを定期的に削除し、廃棄時には完全に消去しなければならない。"
+                "x": "Googlebook 14（GP714-91N）は重さ1.14 kg、厚さ13.9 mmのアルミニウム・マグネシウム製コンバーチブルで、360度ヒンジを備え、MIL-STD 810Hの試験をクリアしている。天板のライトバー「Glowbar」は通知時とGemini音声セッション時に点灯する。14インチWQXGA+ OLED（2880 × 1800、500ニト）はUSI 2.0スタイラスに対応する。構成はIntel Core Ultra 5 325またはCore Ultra 7 355、16GB LPDDR5X（最大32GB）、512GB SSDだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+                "cap": "14インチOLEDディスプレイにGooglebook OSを表示して開いたGooglebook 14。Acer Indiaストアの公式写真"
               },
               {
                 "t": "p",
-                "x": "中国は今夏の初めに子ども向けAIコンパニオンを禁止した。Tencentの2024年の調査では、回答者の98%がAIコンパニオンを試してみたいと答えた。Counterpoint Researchによると、中国は世界のヒューマノイド市場の90%超を占める。草案へのパブリックコメントは12月9日まで受け付けている。"
+                "x": "OSはChromeOSでもWindowsでもなく、Googlebook OSだ。Geminiツールには、画面上の項目に働きかけるMagic Pointer、入力したプロンプトからカスタムウィジェットを作るCreate My Widget、口述した音声を整えるRamblerがある。対応するAndroidスマートフォンのアプリや文書をノートPCに引き継ぐこともできる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+                "cap": "スマートフォンと併用するGooglebook 14のAcer公式ライフスタイル写真"
+              },
+              {
+                "t": "p",
+                "x": "Acerは71Wh バッテリーの駆動時間を最大16時間としている。インドでの価格はCore Ultra 5モデルがRs. 149,999（~$1,613）、Core Ultra 7モデルがRs. 164,999（~$1,774）だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "中国要求陪伴机器人\n配备情感关闭开关",
-          "body": "中国要求人形机器人表明自己是机器人，并让用户一键关闭其情感。",
-          "mini_headline": "机器人情感关闭开关",
+          "headline": "Googlebook 14\nGemini语音时灯条亮起",
+          "body": "Acer Googlebook 14 在印度发布，Glowbar随Gemini语音亮起。",
+          "mini_headline": "Acer 的 Gemini Googlebook 14",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-              },
-              {
                 "t": "p",
-                "x": "中国希望其人形机器人能够通过一个按钮关闭情感。中国工业和信息化部（Ministry of Industry and Information Technology）于12月2日提出一项新的强制性标准，将为用于家庭照护、育儿和养老的人形陪伴机器人制定伦理准则。"
-              },
-              {
-                "t": "p",
-                "x": "机器人从开机那一刻起，就必须持续提醒人们自己是机器人。它们在进行任何“亲密身体互动”前须获得明确同意，不得被设计成制造情感依赖，并且必须具备“一键关闭情感模式功能”。"
+                "x": "Acer Googlebook 14 是 Google Android 笔记本平台首批产品中的变形本，10月初已在部分市场开售，现已在印度正式发布。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-                "cap": "Unsplash"
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+                "cap": "Acer 官方照片：笔记本模式和帐篷模式下的 Googlebook 14，可见顶盖上的 Glowbar"
               },
               {
                 "t": "p",
-                "x": "机器人在收集任何数据前须获得同意，对人脸和声音识别等生物特征数据进行加密，定期删除存储的数据，并在报废时将其永久清除。"
+                "x": "Googlebook 14（GP714-91N）是一款重 1.14 kg、厚 13.9 mm 的铝镁合金变形本，配备 360 度铰链，通过 MIL-STD 810H 测试。顶盖上名为 Glowbar 的灯条会在提醒和 Gemini 语音会话时亮起。14 英寸 WQXGA+ OLED 屏（2880 × 1800，500 尼特）支持 USI 2.0 手写笔；处理器可选 Intel Core Ultra 5 325 或 Core Ultra 7 355，搭配 16GB LPDDR5X 内存（最高 32GB）和 512GB SSD。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+                "cap": "Acer India 官方商店照片：展开的 Googlebook 14，14 英寸 OLED 屏上显示 Googlebook OS"
               },
               {
                 "t": "p",
-                "x": "今年夏天早些时候，中国禁止了面向儿童的AI陪伴产品。Tencent在2024年的一项调查发现，98%的受访者愿意尝试AI陪伴。据Counterpoint Research称，中国占全球人形机器人市场的90%以上。草案公开征求意见截至12月9日。"
+                "x": "它运行的是 Googlebook OS，而非 ChromeOS 或 Windows。Gemini 工具包括可对屏幕上内容执行操作的 Magic Pointer、根据输入的提示词生成自定义小组件的 Create My Widget，以及整理口述语音的 Rambler。兼容的 Android 手机还可以把应用和文档转到这台笔记本上。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+                "cap": "Acer 官方生活照：Googlebook 14 与智能手机搭配使用"
+              },
+              {
+                "t": "p",
+                "x": "Acer 称其 71Wh 电池续航最长 16 小时。在印度，Core Ultra 5 型号售价 Rs. 149,999（~$1,613），Core Ultra 7 版本售价 Rs. 164,999（~$1,774）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "China quiere robots de compañía\ncon interruptor de emociones",
-          "body": "China quiere que los robots humanoides revelen que son robots y que los usuarios apaguen sus sentimientos con un clic.",
-          "mini_headline": "Interruptor de emociones para robots",
+          "headline": "El Googlebook 14 de Acer brilla\nen sesiones de voz con Gemini",
+          "body": "El convertible Googlebook 14 de Acer llega a India con una Glowbar en la tapa que se ilumina con la voz de Gemini.",
+          "mini_headline": "El Googlebook 14 con Gemini de Acer",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-              },
-              {
                 "t": "p",
-                "x": "China quiere que sus robots humanoides puedan apagar sus sentimientos con un botón. El Ministry of Industry and Information Technology del país (Ministerio de Industria y Tecnología de la Información) propuso el 2 de diciembre una nueva norma obligatoria que establecería directrices éticas para los robots humanoides de compañía usados en el cuidado familiar, el cuidado infantil y la atención a personas mayores."
-              },
-              {
-                "t": "p",
-                "x": "Los robots deberán recordar de forma continua a las personas que son robots, desde el momento en que se encienden. Tendrán que obtener consentimiento explícito para cualquier “interacción física íntima”, no podrán diseñarse para crear dependencia emocional y deberán contar con una “función de apagado del modo emocional con un clic”."
+                "x": "El Googlebook 14 de Acer, el convertible de la primera oleada de la plataforma de portátiles Android de Google que salió a la venta en algunos mercados a principios de octubre, ya se lanzó oficialmente en India."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-                "cap": "Unsplash"
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+                "cap": "Foto oficial de Acer del Googlebook 14 en modo portátil y modo tienda, con la Glowbar de la tapa"
               },
               {
                 "t": "p",
-                "x": "Los robots deberán obtener consentimiento antes de recopilar cualquier dato, cifrar los datos biométricos como el reconocimiento facial y de voz, eliminar periódicamente los datos almacenados y borrarlos de forma permanente cuando se desechen."
+                "x": "El Googlebook 14 (GP714-91N) es un convertible de aluminio y magnesio de 1.14 kg y 13.9 mm con bisagra de 360 grados, probado según MIL-STD 810H. Una barra de luz en la tapa llamada Glowbar se ilumina con las alertas y las sesiones de voz de Gemini. La pantalla OLED WQXGA+ de 14 pulgadas (2880 × 1800, 500 nits) admite un lápiz USI 2.0; las opciones son un Intel Core Ultra 5 325 o Core Ultra 7 355, 16GB de LPDDR5X (hasta 32GB) y un SSD de 512GB."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+                "cap": "Foto oficial de la tienda Acer India del Googlebook 14 abierto, con Googlebook OS en la pantalla OLED de 14 pulgadas"
               },
               {
                 "t": "p",
-                "x": "China prohibió los compañeros de AI para niños a principios de este verano. Una encuesta de Tencent de 2024 halló que el 98% de los encuestados estaba dispuesto a probar un compañero de AI. China representa más del 90% del mercado mundial de humanoides, según Counterpoint Research. Los comentarios públicos sobre el borrador están abiertos hasta el 9 de diciembre."
+                "x": "Ejecuta Googlebook OS en lugar de ChromeOS o Windows. Entre las herramientas de Gemini están Magic Pointer, que actúa sobre los elementos de la pantalla; Create My Widget, que crea widgets personalizados a partir de un prompt escrito, y Rambler, que limpia el habla dictada. Un teléfono Android compatible puede trasladar sus apps y documentos al portátil."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+                "cap": "Foto oficial de estilo de vida de Acer del Googlebook 14 usado junto a un smartphone"
+              },
+              {
+                "t": "p",
+                "x": "Acer estima la autonomía de la batería de 71Wh en hasta 16 horas. En India, el modelo Core Ultra 5 cuesta Rs. 149,999 (~$1,613) y la versión Core Ultra 7, Rs. 164,999 (~$1,774)."
               }
             ]
           }
@@ -545,141 +621,165 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "중국, 로봇 동반자에\n감정 끄는 스위치 요구",
-          "body": "중국은 휴머노이드 로봇에 정체 공개와 원클릭 감정 끄기를 요구한다.",
-          "mini_headline": "로봇 감정 끄기 스위치",
+          "headline": "Googlebook 14,\nGemini 음성에 빛난다",
+          "body": "Gemini용 Glowbar의 Acer Googlebook 14가 인도에 나왔다.",
+          "mini_headline": "Acer의 Gemini Googlebook 14",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-              },
-              {
                 "t": "p",
-                "x": "중국은 휴머노이드 로봇의 감정을 버튼 하나로 끌 수 있기를 바란다. 중국 공업정보화부(Ministry of Industry and Information Technology)는 12월 2일 가정 돌봄, 육아, 노인 돌봄에 쓰이는 휴머노이드 동반자 로봇의 윤리 지침을 담은 새 강제 표준을 제안했다."
-              },
-              {
-                "t": "p",
-                "x": "로봇은 전원이 켜지는 순간부터 자신이 로봇이라는 사실을 사람들에게 계속 알려야 한다. 또 모든 “친밀한 신체적 상호작용”에 명시적 동의를 받아야 하고, 정서적 의존을 만들도록 설계해서는 안 되며, “원클릭 감정 모드 종료 기능”을 갖춰야 한다."
+                "x": "Google Android 노트북 플랫폼 첫 물량에 포함된 컨버터블로 10월 초 일부 시장에서 판매를 시작한 Acer Googlebook 14가 이제 인도에 공식 출시됐다."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-                "cap": "Unsplash"
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+                "cap": "노트북 모드와 텐트 모드의 Googlebook 14, 상판 Glowbar가 보이는 Acer 공식 사진"
               },
               {
                 "t": "p",
-                "x": "로봇은 데이터를 수집하기 전에 동의를 받고, 얼굴·음성 인식 같은 생체 데이터를 암호화하며, 저장된 데이터를 주기적으로 삭제하고, 폐기할 때는 영구 삭제해야 한다."
+                "x": "Googlebook 14(GP714-91N)는 무게 1.14 kg, 두께 13.9 mm의 알루미늄-마그네슘 컨버터블로, 360도 힌지를 갖췄고 MIL-STD 810H 테스트를 거쳤다. 상판의 라이트 바 Glowbar는 알림과 Gemini 음성 세션 때 불이 켜진다. 14인치 WQXGA+ OLED(2880 × 1800, 500니트)는 USI 2.0 스타일러스를 지원한다. 구성은 Intel Core Ultra 5 325 또는 Core Ultra 7 355, 16GB LPDDR5X(최대 32GB), 512GB SSD다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+                "cap": "14인치 OLED 디스플레이에 Googlebook OS를 띄운 채 펼친 Googlebook 14, Acer India 스토어 공식 사진"
               },
               {
                 "t": "p",
-                "x": "중국은 올여름 초 아동용 AI 동반자를 금지했다. 2024년 Tencent 조사에서 응답자의 98%가 AI 동반자를 써볼 의향이 있다고 답했다. Counterpoint Research에 따르면 중국은 세계 휴머노이드 시장의 90% 이상을 차지한다. 초안에 대한 공개 의견 수렴은 12월 9일까지다."
+                "x": "운영체제는 ChromeOS나 Windows가 아닌 Googlebook OS다. Gemini 도구로는 화면 속 항목에 작업을 수행하는 Magic Pointer, 입력한 프롬프트로 맞춤 위젯을 만드는 Create My Widget, 받아쓴 음성을 다듬는 Rambler가 있다. 호환되는 Android 휴대폰의 앱과 문서를 노트북으로 가져올 수도 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+                "cap": "스마트폰과 함께 쓰는 Googlebook 14, Acer 라이프스타일 공식 사진"
+              },
+              {
+                "t": "p",
+                "x": "Acer는 71Wh 배터리 사용 시간을 최대 16시간으로 밝혔다. 인도 판매가는 Core Ultra 5 모델이 Rs. 149,999(~$1,613), Core Ultra 7 모델이 Rs. 164,999(~$1,774)다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "中国、ロボット伴侶に\n感情オフスイッチ求める",
-          "body": "中国はヒューマノイドロボットにロボットだと明示し感情をワンクリックで切れるよう求めている。",
-          "mini_headline": "ロボットの感情オフスイッチ",
+          "headline": "Googlebook 14、\nGemini音声で光る天板",
+          "body": "Gemini音声で光るGlowbar付き、Acer Googlebook 14がインド発売。",
+          "mini_headline": "AcerのGemini Googlebook 14",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-              },
-              {
                 "t": "p",
-                "x": "中国は、ヒューマノイドロボットの感情をボタンひとつで切れるようにしたい考えだ。同国の工業情報化部(Ministry of Industry and Information Technology)は12月2日、家庭での介護、育児、高齢者介護に使われるヒューマノイド型コンパニオンロボットの倫理指針を定める新たな強制規格を提案した。"
-              },
-              {
-                "t": "p",
-                "x": "ロボットは電源が入った瞬間から、自分がロボットであることを人々に繰り返し知らせなければならない。また、あらゆる「親密な身体的接触」には明示的な同意を得る必要があり、感情的な依存を生むように設計してはならず、「ワンクリックで感情モードを停止する機能」を備えなければならない。"
+                "x": "GoogleのAndroidノートPCプラットフォーム第一弾のコンバーチブルとして、10月上旬に一部市場で発売されたAcerのGooglebook 14が、インドで正式に発売された。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-                "cap": "Unsplash"
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+                "cap": "ラップトップモードとテントモードのGooglebook 14。天板のGlowbarが見えるAcer公式写真"
               },
               {
                 "t": "p",
-                "x": "ロボットはデータを収集する前に同意を得て、顔や声の認識といった生体データを暗号化し、保存データを定期的に削除し、廃棄時には完全に消去しなければならない。"
+                "x": "Googlebook 14（GP714-91N）は重さ1.14 kg、厚さ13.9 mmのアルミニウム・マグネシウム製コンバーチブルで、360度ヒンジを備え、MIL-STD 810Hの試験をクリアしている。天板のライトバー「Glowbar」は通知時とGemini音声セッション時に点灯する。14インチWQXGA+ OLED（2880 × 1800、500ニト）はUSI 2.0スタイラスに対応する。構成はIntel Core Ultra 5 325またはCore Ultra 7 355、16GB LPDDR5X（最大32GB）、512GB SSDだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+                "cap": "14インチOLEDディスプレイにGooglebook OSを表示して開いたGooglebook 14。Acer Indiaストアの公式写真"
               },
               {
                 "t": "p",
-                "x": "中国は今夏の初めに子ども向けAIコンパニオンを禁止した。Tencentの2024年の調査では、回答者の98%がAIコンパニオンを試してみたいと答えた。Counterpoint Researchによると、中国は世界のヒューマノイド市場の90%超を占める。草案へのパブリックコメントは12月9日まで受け付けている。"
+                "x": "OSはChromeOSでもWindowsでもなく、Googlebook OSだ。Geminiツールには、画面上の項目に働きかけるMagic Pointer、入力したプロンプトからカスタムウィジェットを作るCreate My Widget、口述した音声を整えるRamblerがある。対応するAndroidスマートフォンのアプリや文書をノートPCに引き継ぐこともできる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+                "cap": "スマートフォンと併用するGooglebook 14のAcer公式ライフスタイル写真"
+              },
+              {
+                "t": "p",
+                "x": "Acerは71Wh バッテリーの駆動時間を最大16時間としている。インドでの価格はCore Ultra 5モデルがRs. 149,999（~$1,613）、Core Ultra 7モデルがRs. 164,999（~$1,774）だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "中国要求陪伴机器人\n配备情感关闭开关",
-          "body": "中国要求人形机器人表明自己是机器人，并让用户一键关闭其情感。",
-          "mini_headline": "机器人情感关闭开关",
+          "headline": "Googlebook 14\nGemini语音时灯条亮起",
+          "body": "Acer Googlebook 14 在印度发布，Glowbar随Gemini语音亮起。",
+          "mini_headline": "Acer 的 Gemini Googlebook 14",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-              },
-              {
                 "t": "p",
-                "x": "中国希望其人形机器人能够通过一个按钮关闭情感。中国工业和信息化部（Ministry of Industry and Information Technology）于12月2日提出一项新的强制性标准，将为用于家庭照护、育儿和养老的人形陪伴机器人制定伦理准则。"
-              },
-              {
-                "t": "p",
-                "x": "机器人从开机那一刻起，就必须持续提醒人们自己是机器人。它们在进行任何“亲密身体互动”前须获得明确同意，不得被设计成制造情感依赖，并且必须具备“一键关闭情感模式功能”。"
+                "x": "Acer Googlebook 14 是 Google Android 笔记本平台首批产品中的变形本，10月初已在部分市场开售，现已在印度正式发布。"
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-                "cap": "Unsplash"
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+                "cap": "Acer 官方照片：笔记本模式和帐篷模式下的 Googlebook 14，可见顶盖上的 Glowbar"
               },
               {
                 "t": "p",
-                "x": "机器人在收集任何数据前须获得同意，对人脸和声音识别等生物特征数据进行加密，定期删除存储的数据，并在报废时将其永久清除。"
+                "x": "Googlebook 14（GP714-91N）是一款重 1.14 kg、厚 13.9 mm 的铝镁合金变形本，配备 360 度铰链，通过 MIL-STD 810H 测试。顶盖上名为 Glowbar 的灯条会在提醒和 Gemini 语音会话时亮起。14 英寸 WQXGA+ OLED 屏（2880 × 1800，500 尼特）支持 USI 2.0 手写笔；处理器可选 Intel Core Ultra 5 325 或 Core Ultra 7 355，搭配 16GB LPDDR5X 内存（最高 32GB）和 512GB SSD。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+                "cap": "Acer India 官方商店照片：展开的 Googlebook 14，14 英寸 OLED 屏上显示 Googlebook OS"
               },
               {
                 "t": "p",
-                "x": "今年夏天早些时候，中国禁止了面向儿童的AI陪伴产品。Tencent在2024年的一项调查发现，98%的受访者愿意尝试AI陪伴。据Counterpoint Research称，中国占全球人形机器人市场的90%以上。草案公开征求意见截至12月9日。"
+                "x": "它运行的是 Googlebook OS，而非 ChromeOS 或 Windows。Gemini 工具包括可对屏幕上内容执行操作的 Magic Pointer、根据输入的提示词生成自定义小组件的 Create My Widget，以及整理口述语音的 Rambler。兼容的 Android 手机还可以把应用和文档转到这台笔记本上。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+                "cap": "Acer 官方生活照：Googlebook 14 与智能手机搭配使用"
+              },
+              {
+                "t": "p",
+                "x": "Acer 称其 71Wh 电池续航最长 16 小时。在印度，Core Ultra 5 型号售价 Rs. 149,999（~$1,613），Core Ultra 7 版本售价 Rs. 164,999（~$1,774）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "China quiere robots de compañía\ncon interruptor de emociones",
-          "body": "China quiere que los robots humanoides revelen que son robots y que los usuarios apaguen sus sentimientos con un clic.",
-          "mini_headline": "Interruptor de emociones para robots",
+          "headline": "El Googlebook 14 de Acer brilla\nen sesiones de voz con Gemini",
+          "body": "El convertible Googlebook 14 de Acer llega a India con una Glowbar en la tapa que se ilumina con la voz de Gemini.",
+          "mini_headline": "El Googlebook 14 con Gemini de Acer",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/unitree-chef-robot.jpg?resize=1200%2C630&ssl=1"
-              },
-              {
                 "t": "p",
-                "x": "China quiere que sus robots humanoides puedan apagar sus sentimientos con un botón. El Ministry of Industry and Information Technology del país (Ministerio de Industria y Tecnología de la Información) propuso el 2 de diciembre una nueva norma obligatoria que establecería directrices éticas para los robots humanoides de compañía usados en el cuidado familiar, el cuidado infantil y la atención a personas mayores."
-              },
-              {
-                "t": "p",
-                "x": "Los robots deberán recordar de forma continua a las personas que son robots, desde el momento en que se encienden. Tendrán que obtener consentimiento explícito para cualquier “interacción física íntima”, no podrán diseñarse para crear dependencia emocional y deberán contar con una “función de apagado del modo emocional con un clic”."
+                "x": "El Googlebook 14 de Acer, el convertible de la primera oleada de la plataforma de portátiles Android de Google que salió a la venta en algunos mercados a principios de octubre, ya se lanzó oficialmente en India."
               },
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Untitled-design-2025-12-28T020158.460.jpg?w=2000&ssl=1",
-                "cap": "Unsplash"
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+                "cap": "Foto oficial de Acer del Googlebook 14 en modo portátil y modo tienda, con la Glowbar de la tapa"
               },
               {
                 "t": "p",
-                "x": "Los robots deberán obtener consentimiento antes de recopilar cualquier dato, cifrar los datos biométricos como el reconocimiento facial y de voz, eliminar periódicamente los datos almacenados y borrarlos de forma permanente cuando se desechen."
+                "x": "El Googlebook 14 (GP714-91N) es un convertible de aluminio y magnesio de 1.14 kg y 13.9 mm con bisagra de 360 grados, probado según MIL-STD 810H. Una barra de luz en la tapa llamada Glowbar se ilumina con las alertas y las sesiones de voz de Gemini. La pantalla OLED WQXGA+ de 14 pulgadas (2880 × 1800, 500 nits) admite un lápiz USI 2.0; las opciones son un Intel Core Ultra 5 325 o Core Ultra 7 355, 16GB de LPDDR5X (hasta 32GB) y un SSD de 512GB."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+                "cap": "Foto oficial de la tienda Acer India del Googlebook 14 abierto, con Googlebook OS en la pantalla OLED de 14 pulgadas"
               },
               {
                 "t": "p",
-                "x": "China prohibió los compañeros de AI para niños a principios de este verano. Una encuesta de Tencent de 2024 halló que el 98% de los encuestados estaba dispuesto a probar un compañero de AI. China representa más del 90% del mercado mundial de humanoides, según Counterpoint Research. Los comentarios públicos sobre el borrador están abiertos hasta el 9 de diciembre."
+                "x": "Ejecuta Googlebook OS en lugar de ChromeOS o Windows. Entre las herramientas de Gemini están Magic Pointer, que actúa sobre los elementos de la pantalla; Create My Widget, que crea widgets personalizados a partir de un prompt escrito, y Rambler, que limpia el habla dictada. Un teléfono Android compatible puede trasladar sus apps y documentos al portátil."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+                "cap": "Foto oficial de estilo de vida de Acer del Googlebook 14 usado junto a un smartphone"
+              },
+              {
+                "t": "p",
+                "x": "Acer estima la autonomía de la batería de 71Wh en hasta 16 horas. En India, el modelo Core Ultra 5 cuesta Rs. 149,999 (~$1,613) y la versión Core Ultra 7, Rs. 164,999 (~$1,774)."
               }
             ]
           }
@@ -687,15 +787,437 @@
       }
     },
     {
-      "id": "meta-muse-smartphone-weigh",
+      "id": "xda-26b-phone-assistant",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Meta, Muse용\n스마트폰 저울질",
-      "body": "Meta가 Muse용 폰을 검토하며 묵혀 둔 미출시 제품을 일정에 다시 올렸다.",
-      "mini_headline": "Meta, Muse 폰 검토",
+      "headline": "집 PC의 26B 모델이\n휴대폰을 개인 비서로",
+      "body": "XDA 필자가 PC의 26B 모델을 폰에 띄우자 십 년 된 Siri를 앞섰다.",
+      "mini_headline": "휴대폰으로 보낸 26B 모델",
       "tool": "Gadgets",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
+      "source": "XDA Developers",
+      "url": "https://www.xda-developers.com/my-pcs-26b-model-runs-on-my-phone-and-it-does-more-than-siri-has-done-for-me-in-a-decade",
+      "accent": "#f5a623",
+      "motif": "headset",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+            "cap": "Locally로 실행 중인 Gemma 4 26B"
+          },
+          {
+            "t": "p",
+            "x": "Siri는 아직도 질문 대부분에 웹 링크 목록을 내밀고, iOS 27.3 베타에서는 무료 Siri AI 사용량마저 줄어든다고 한다. 필자의 게이밍 PC에서는 이미 Google의 Gemma 4 26B A4B가 돌아간다. LM Studio의 무료 앱 Locally를 쓰면 이 모델을 휴대폰에서도 부릴 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+            "cap": "iPhone의 Locally 앱 홈 화면"
+          },
+          {
+            "t": "p",
+            "x": "필자의 iPhone은 A14 Bionic에 4GB RAM뿐이지만, LM Studio의 LM Link가 PC의 RTX 4070 Ti Super에 모델을 올리고 암호화된 연결로 휴대폰에 넘겨준다. QAT Q4_0 빌드는 16K 컨텍스트에서 16GB VRAM에 들어가지 않아 여덟 개 레이어의 전문가를 32GB DDR5로 옮겼다. 그래도 초당 약 75토큰이 나온다."
+          },
+          {
+            "t": "p",
+            "x": "MSI의 중국어 간체 메인보드 설명서를 주자 Siri는 웹 링크 세 개를 내놓았고, Apple Translate는 unbuffered 메모리를 \"non-cache\" 메모리로 옮겼다. Gemma는 그 문구를 제대로 옮겼고 DPC와 rank 표기까지 풀어 줬다."
+          },
+          {
+            "t": "img",
+            "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+            "cap": "명세서에서 자동이체 내역을 정리한 Gemma"
+          },
+          {
+            "t": "p",
+            "x": "은행 명세서 PDF를 주자 Gemma는 모든 자동이체를 가맹점, 날짜, 금액과 함께 정확히 뽑아냈다. 파일은 휴대폰과 PC 사이만 오갔다. Siri는 Apple Cash 얘기로 알아들었다. \"iPhone에서 Gemma 4를 찾는 만큼 Siri에 손을 뻗은 적은 한 번도 없었다.\""
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "A home PC's 26B model turns\na phone into a private assistant",
+          "body": "An XDA writer serves a 26B-parameter model from his PC to his phone and finds it outdoes a decade of Siri.",
+          "mini_headline": "A 26B model, served to a phone",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+                "cap": "Gemma 4 26B running via Locally"
+              },
+              {
+                "t": "p",
+                "x": "Siri still answers most questions with a list of web links, and the iOS 27.3 beta is reportedly cutting the free Siri AI allowance. The writer's gaming PC already runs Google's Gemma 4 26B A4B, and LM Studio's free Locally app lets him use it from his phone."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "Locally app home screen on iPhone"
+              },
+              {
+                "t": "p",
+                "x": "His iPhone has an A14 Bionic and 4GB of RAM, but LM Studio's LM Link loads the model on his PC's RTX 4070 Ti Super and serves it to the phone over an encrypted connection. The QAT Q4_0 build didn't fit in 16GB of VRAM at 16K context, so experts from eight layers moved to 32GB of DDR5; it still generates about 75 tokens per second."
+              },
+              {
+                "t": "p",
+                "x": "Given MSI's Simplified Chinese motherboard manual, Siri returned three web links and Apple Translate rendered unbuffered memory as \"non-cache\" memory; Gemma got the line right and explained the DPC and rank labels."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "Gemma lists direct debits from statement"
+              },
+              {
+                "t": "p",
+                "x": "With a bank statement PDF, Gemma pulled out every direct debit with matching merchant, date, and amount, and the file only traveled between phone and PC. Siri decided he meant Apple Cash. \"I have never found myself reaching for Siri as much as I have found myself going to Gemma 4 on my iPhone.\""
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "집 PC의 26B 모델이\n휴대폰을 개인 비서로",
+          "body": "XDA 필자가 PC의 26B 모델을 폰에 띄우자 십 년 된 Siri를 앞섰다.",
+          "mini_headline": "휴대폰으로 보낸 26B 모델",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+                "cap": "Locally로 실행 중인 Gemma 4 26B"
+              },
+              {
+                "t": "p",
+                "x": "Siri는 아직도 질문 대부분에 웹 링크 목록을 내밀고, iOS 27.3 베타에서는 무료 Siri AI 사용량마저 줄어든다고 한다. 필자의 게이밍 PC에서는 이미 Google의 Gemma 4 26B A4B가 돌아간다. LM Studio의 무료 앱 Locally를 쓰면 이 모델을 휴대폰에서도 부릴 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "iPhone의 Locally 앱 홈 화면"
+              },
+              {
+                "t": "p",
+                "x": "필자의 iPhone은 A14 Bionic에 4GB RAM뿐이지만, LM Studio의 LM Link가 PC의 RTX 4070 Ti Super에 모델을 올리고 암호화된 연결로 휴대폰에 넘겨준다. QAT Q4_0 빌드는 16K 컨텍스트에서 16GB VRAM에 들어가지 않아 여덟 개 레이어의 전문가를 32GB DDR5로 옮겼다. 그래도 초당 약 75토큰이 나온다."
+              },
+              {
+                "t": "p",
+                "x": "MSI의 중국어 간체 메인보드 설명서를 주자 Siri는 웹 링크 세 개를 내놓았고, Apple Translate는 unbuffered 메모리를 \"non-cache\" 메모리로 옮겼다. Gemma는 그 문구를 제대로 옮겼고 DPC와 rank 표기까지 풀어 줬다."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "명세서에서 자동이체 내역을 정리한 Gemma"
+              },
+              {
+                "t": "p",
+                "x": "은행 명세서 PDF를 주자 Gemma는 모든 자동이체를 가맹점, 날짜, 금액과 함께 정확히 뽑아냈다. 파일은 휴대폰과 PC 사이만 오갔다. Siri는 Apple Cash 얘기로 알아들었다. \"iPhone에서 Gemma 4를 찾는 만큼 Siri에 손을 뻗은 적은 한 번도 없었다.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "自宅PCの26B モデルが\nスマホを専属アシスタントに",
+          "body": "XDAの筆者がPCの26B モデルをスマホで使い、十年来のSiriを超えると評した。",
+          "mini_headline": "スマホに届く26B モデル",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+                "cap": "Locally経由で動作するGemma 4 26B"
+              },
+              {
+                "t": "p",
+                "x": "Siriは今も大半の質問にウェブリンクの一覧で答え、iOS 27.3ベータでは無料のSiri AI利用枠が削られると報じられている。筆者のゲーミングPCではすでにGoogleのGemma 4 26B A4Bが動いており、LM Studioの無料アプリLocallyを使えばスマホからも利用できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "iPhoneのLocallyアプリのホーム画面"
+              },
+              {
+                "t": "p",
+                "x": "筆者のiPhoneはA14 Bionicと4GB RAMしか積んでいないが、LM StudioのLM LinkがPCのRTX 4070 Ti Superでモデルを読み込み、暗号化された接続でスマホに提供する。QAT Q4_0ビルドは16K コンテキストでは16GB VRAMに収まらなかったため、八つの層のエキスパートを32GB DDR5に移した。それでも毎秒約75トークンを生成する。"
+              },
+              {
+                "t": "p",
+                "x": "MSIの簡体字中国語版マザーボードマニュアルを渡すと、Siriはウェブリンクを三つ返し、Apple Translateはunbuffered memoryを\"non-cache\"メモリと訳した。Gemmaはその一文を正しく訳し、DPCとrankの表記も説明した。"
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "明細から口座引き落としを一覧にするGemma"
+              },
+              {
+                "t": "p",
+                "x": "銀行明細のPDFを渡すと、Gemmaは口座引き落としをすべて、加盟店・日付・金額を正しく対応させて抽出した。ファイルはスマホとPCの間だけでやり取りされた。SiriはApple Cashのことだと判断した。「iPhoneでGemma 4を頼るほど、Siriに手を伸ばしたことは一度もない」"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "家用 PC 跑 26B 模型\n让手机变私人助理",
+          "body": "XDA作者把PC上的26B 模型接入手机，发现它胜过十年来的Siri。",
+          "mini_headline": "送到手机上的 26B 模型",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+                "cap": "通过 Locally 运行的 Gemma 4 26B"
+              },
+              {
+                "t": "p",
+                "x": "Siri 回答大多数问题时仍只给出一串网页链接，据报道 iOS 27.3 测试版还在削减免费 Siri AI 额度。作者的游戏 PC 已经在运行 Google 的 Gemma 4 26B A4B，借助 LM Studio 的免费应用 Locally，他可以在手机上使用它。"
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "iPhone 上的 Locally 应用主屏幕"
+              },
+              {
+                "t": "p",
+                "x": "他的 iPhone 搭载 A14 Bionic 和 4GB RAM，但 LM Studio 的 LM Link 会在他 PC 的 RTX 4070 Ti Super 上加载模型，并通过加密连接提供给手机。QAT Q4_0 版本在 16K 上下文下装不进 16GB VRAM，于是把八个层的专家移到 32GB DDR5 中；即便如此，生成速度仍约为每秒 75 个 token。"
+              },
+              {
+                "t": "p",
+                "x": "面对 MSI 的简体中文主板手册，Siri 返回了三个网页链接，Apple Translate 把 unbuffered memory 译成了 \"non-cache\" 内存；Gemma 则译对了这一句，还解释了 DPC 和 rank 标注。"
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "Gemma 列出账单中的直接扣款"
+              },
+              {
+                "t": "p",
+                "x": "拿到银行账单 PDF 后，Gemma 提取出每一笔直接扣款，商户、日期和金额全部对应无误，文件只在手机和 PC 之间传输。Siri 则认定他指的是 Apple Cash。“我在 iPhone 上找 Gemma 4 的次数，远超过我找 Siri 的次数。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un modelo 26B en un PC de casa\nda al móvil un asistente privado",
+          "body": "Un redactor de XDA sirve un modelo de 26B parámetros desde su PC a su móvil y cree que supera una década de Siri.",
+          "mini_headline": "Un modelo 26B, servido a un móvil",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+                "cap": "Gemma 4 26B ejecutándose mediante Locally"
+              },
+              {
+                "t": "p",
+                "x": "Siri sigue respondiendo a la mayoría de las preguntas con una lista de enlaces web, y según informes la beta de iOS 27.3 recorta la cuota gratuita de Siri AI. El PC para juegos del autor ya ejecuta Gemma 4 26B A4B de Google, y la app gratuita Locally de LM Studio le permite usarlo desde el teléfono."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "Pantalla de inicio de la app Locally en iPhone"
+              },
+              {
+                "t": "p",
+                "x": "Su iPhone tiene un A14 Bionic y 4GB de RAM, pero LM Link de LM Studio carga el modelo en la RTX 4070 Ti Super de su PC y lo sirve al teléfono mediante una conexión cifrada. La versión QAT Q4_0 no cabía en 16GB de VRAM con un contexto de 16K, así que los expertos de ocho capas pasaron a 32GB de DDR5; aun así genera unos 75 tokens por segundo."
+              },
+              {
+                "t": "p",
+                "x": "Con el manual de una placa base de MSI en chino simplificado, Siri devolvió tres enlaces web y Apple Translate tradujo unbuffered memory como memoria \"non-cache\"; Gemma acertó con la línea y explicó las etiquetas DPC y rank."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "Gemma enumera los cargos domiciliados del extracto"
+              },
+              {
+                "t": "p",
+                "x": "Con un PDF de un extracto bancario, Gemma extrajo cada cargo domiciliado con su comercio, fecha e importe correctos, y el archivo solo viajó entre el teléfono y el PC. Siri decidió que se refería a Apple Cash. \"Nunca me he encontrado recurriendo a Siri tanto como recurro a Gemma 4 en mi iPhone\"."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "집 PC의 26B 모델이\n휴대폰을 개인 비서로",
+          "body": "XDA 필자가 PC의 26B 모델을 폰에 띄우자 십 년 된 Siri를 앞섰다.",
+          "mini_headline": "휴대폰으로 보낸 26B 모델",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+                "cap": "Locally로 실행 중인 Gemma 4 26B"
+              },
+              {
+                "t": "p",
+                "x": "Siri는 여전히 대부분의 질문에 웹 링크 목록으로 답하며, iOS 27.3 베타에서는 무료 Siri AI 사용량이 줄어든다고 한다. 필자의 게이밍 PC는 이미 Google의 Gemma 4 26B A4B를 돌리고 있으며, LM Studio의 무료 앱 Locally를 쓰면 휴대폰에서도 이를 사용할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "iPhone의 Locally 앱 홈 화면"
+              },
+              {
+                "t": "p",
+                "x": "필자의 iPhone은 A14 Bionic과 4GB RAM을 갖췄지만, LM Studio의 LM Link가 PC의 RTX 4070 Ti Super에 모델을 올리고 암호화된 연결로 휴대폰에 제공한다. QAT Q4_0 빌드는 16K 컨텍스트에서 16GB VRAM에 들어가지 않아 여덟 개 레이어의 전문가를 32GB DDR5로 옮겼는데, 그래도 초당 약 75토큰을 생성한다."
+              },
+              {
+                "t": "p",
+                "x": "MSI의 중국어 간체 메인보드 설명서를 주자 Siri는 웹 링크 세 개를 내놓았고, Apple Translate는 unbuffered 메모리를 \"non-cache\" 메모리로 옮겼다. Gemma는 해당 문구를 정확히 옮기고 DPC와 rank 표기도 설명했다."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "명세서에서 자동이체 내역을 정리한 Gemma"
+              },
+              {
+                "t": "p",
+                "x": "은행 명세서 PDF를 주자 Gemma는 모든 자동이체를 가맹점, 날짜, 금액과 함께 정확히 뽑아냈고, 파일은 휴대폰과 PC 사이에서만 오갔다. Siri는 그가 Apple Cash를 말한다고 판단했다. \"iPhone에서 Gemma 4를 찾는 만큼 Siri에 손을 뻗은 적은 한 번도 없었다.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "自宅PCの26B モデルが\nスマホを専属アシスタントに",
+          "body": "XDAの筆者がPCの26B モデルをスマホで使い、十年来のSiriを超えると評した。",
+          "mini_headline": "スマホに届く26B モデル",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+                "cap": "Locally経由で動作するGemma 4 26B"
+              },
+              {
+                "t": "p",
+                "x": "Siriは今も大半の質問にウェブリンクの一覧で答え、iOS 27.3ベータでは無料のSiri AI利用枠が削られると報じられている。筆者のゲーミングPCではすでにGoogleのGemma 4 26B A4Bが動いており、LM Studioの無料アプリLocallyを使えばスマホからも利用できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "iPhoneのLocallyアプリのホーム画面"
+              },
+              {
+                "t": "p",
+                "x": "筆者のiPhoneはA14 Bionicと4GB RAMしか積んでいないが、LM StudioのLM LinkがPCのRTX 4070 Ti Superでモデルを読み込み、暗号化された接続でスマホに提供する。QAT Q4_0ビルドは16K コンテキストでは16GB VRAMに収まらなかったため、八つの層のエキスパートを32GB DDR5に移した。それでも毎秒約75トークンを生成する。"
+              },
+              {
+                "t": "p",
+                "x": "MSIの簡体字中国語版マザーボードマニュアルを渡すと、Siriはウェブリンクを三つ返し、Apple Translateはunbuffered memoryを\"non-cache\"メモリと訳した。Gemmaはその一文を正しく訳し、DPCとrankの表記も説明した。"
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "明細から口座引き落としを一覧にするGemma"
+              },
+              {
+                "t": "p",
+                "x": "銀行明細のPDFを渡すと、Gemmaは口座引き落としをすべて、加盟店・日付・金額を正しく対応させて抽出した。ファイルはスマホとPCの間だけでやり取りされた。SiriはApple Cashのことだと判断した。「iPhoneでGemma 4を頼るほど、Siriに手を伸ばしたことは一度もない」"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "家用 PC 跑 26B 模型\n让手机变私人助理",
+          "body": "XDA作者把PC上的26B 模型接入手机，发现它胜过十年来的Siri。",
+          "mini_headline": "送到手机上的 26B 模型",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+                "cap": "通过 Locally 运行的 Gemma 4 26B"
+              },
+              {
+                "t": "p",
+                "x": "Siri 回答大多数问题时仍只给出一串网页链接，据报道 iOS 27.3 测试版还在削减免费 Siri AI 额度。作者的游戏 PC 已经在运行 Google 的 Gemma 4 26B A4B，借助 LM Studio 的免费应用 Locally，他可以在手机上使用它。"
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "iPhone 上的 Locally 应用主屏幕"
+              },
+              {
+                "t": "p",
+                "x": "他的 iPhone 搭载 A14 Bionic 和 4GB RAM，但 LM Studio 的 LM Link 会在他 PC 的 RTX 4070 Ti Super 上加载模型，并通过加密连接提供给手机。QAT Q4_0 版本在 16K 上下文下装不进 16GB VRAM，于是把八个层的专家移到 32GB DDR5 中；即便如此，生成速度仍约为每秒 75 个 token。"
+              },
+              {
+                "t": "p",
+                "x": "面对 MSI 的简体中文主板手册，Siri 返回了三个网页链接，Apple Translate 把 unbuffered memory 译成了 \"non-cache\" 内存；Gemma 则译对了这一句，还解释了 DPC 和 rank 标注。"
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "Gemma 列出账单中的直接扣款"
+              },
+              {
+                "t": "p",
+                "x": "拿到银行账单 PDF 后，Gemma 提取出每一笔直接扣款，商户、日期和金额全部对应无误，文件只在手机和 PC 之间传输。Siri 则认定他指的是 Apple Cash。“我在 iPhone 上找 Gemma 4 的次数，远超过我找 Siri 的次数。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un modelo 26B en un PC de casa\nda al móvil un asistente privado",
+          "body": "Un redactor de XDA sirve un modelo de 26B parámetros desde su PC a su móvil y cree que supera una década de Siri.",
+          "mini_headline": "Un modelo 26B, servido a un móvil",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+                "cap": "Gemma 4 26B ejecutándose mediante Locally"
+              },
+              {
+                "t": "p",
+                "x": "Siri sigue respondiendo a la mayoría de las preguntas con una lista de enlaces web, y según informes la beta de iOS 27.3 recorta la cuota gratuita de Siri AI. El PC para juegos del autor ya ejecuta Gemma 4 26B A4B de Google, y la app gratuita Locally de LM Studio le permite usarlo desde el teléfono."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "Pantalla de inicio de la app Locally en iPhone"
+              },
+              {
+                "t": "p",
+                "x": "Su iPhone tiene un A14 Bionic y 4GB de RAM, pero LM Link de LM Studio carga el modelo en la RTX 4070 Ti Super de su PC y lo sirve al teléfono mediante una conexión cifrada. La versión QAT Q4_0 no cabía en 16GB de VRAM con un contexto de 16K, así que los expertos de ocho capas pasaron a 32GB de DDR5; aun así genera unos 75 tokens por segundo."
+              },
+              {
+                "t": "p",
+                "x": "Con el manual de una placa base de MSI en chino simplificado, Siri devolvió tres enlaces web y Apple Translate tradujo unbuffered memory como memoria \"non-cache\"; Gemma acertó con la línea y explicó las etiquetas DPC y rank."
+              },
+              {
+                "t": "img",
+                "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+                "cap": "Gemma enumera los cargos domiciliados del extracto"
+              },
+              {
+                "t": "p",
+                "x": "Con un PDF de un extracto bancario, Gemma extrajo cada cargo domiciliado con su comercio, fecha e importe correctos, y el archivo solo viajó entre el teléfono y el PC. Siri decidió que se refería a Apple Cash. \"Nunca me he encontrado recurriendo a Siri tanto como recurro a Gemma 4 en mi iPhone\"."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "mercedes-meta-glasses-car",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Mercedes-Benz와\nMeta 글라스 차 안으로",
+      "body": "Mercedes-Benz와 Meta가 손잡고 운전석에 웨어러블을 들인다.",
+      "mini_headline": "Mercedes-Benz, Meta와 손잡다",
+      "tool": "Gadgets",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Mercedes-Benz-and-Meta-want-to-change-how-you-experience-your-car.1467930.0.html",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
@@ -703,345 +1225,315 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
+            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+            "cap": "스마트 글라스를 쓴 두 사람이 탄 Mercedes 차량 실내 위에 Meta 로고가 놓여 있다."
           },
           {
             "t": "p",
-            "x": "Bloomberg의 Mark Gurman에 따르면 Meta는 이제 Muse AI 에이전트를 중심에 둔 “스마트폰 같은” 기기 가능성도 열어 두고 있다."
+            "x": "Mercedes-Benz가 Meta와 함께 AI-powered 스마트 글라스를 차량에 통합한다. 새 기능은 2027년 초부터 나오고, Mercedes-Benz는 Meta의 스마트 글라스를 차량 경험에 직접 엮는 첫 자동차 제조사가 된다."
+          },
+          {
+            "t": "p",
+            "x": "운전자는 어떤 소리를 스마트 글라스로 듣고 어떤 소리를 차량 스피커로 들을지 고를 수 있다. 내비게이션 안내, Mercedes-Benz Virtual Assistant와의 대화, 메시지, 개인 통화는 모두 글라스로 보낼 수 있고, 음악과 라디오는 계속 스피커로 나온다. 통화 도중에도 인포테인먼트 시스템에서 글라스와 차량 스피커를 바꿔 가며 쓴다."
           },
           {
             "t": "img",
-            "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-            "cap": "Meta의 Muse Charm"
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+            "cap": "뒷좌석에서 본 모습. 선글라스를 쓴 운전자와 조수석 탑승자가 Mercedes를 타고 가로수길을 달린다."
           },
           {
             "t": "p",
-            "x": "Meta는 이번 주 약 2인치 화면을 단 $299짜리 Muse Charm을 출시했다. 휴대폰처럼 화면이 달린 더 큰 직사각형 기기를 묻자 Meta CTO Andrew Bosworth는 “고려해 보겠다”고 답했다. 그는 Meta의 계획을 AI 에이전트를 중심으로 한 기기들의 “별자리”라고 부른다."
-          },
-          {
-            "t": "p",
-            "x": "Meta는 수년 동안 스마트워치 개발을 시작했다가 접기를 되풀이했다. Bosworth는 Muse가 생긴 지금 이 구상이 “완전히 말이 된다”고 했다. 단종된 Portal 역시 “Muse에 딱 맞을 것”이라고 덧붙였다."
-          },
-          {
-            "t": "p",
-            "x": "Bosworth는 Meta가 AI에서 타이밍을 잘못 잡았다고 인정했다. 다만 Muse의 방향이 정해지면서 만들어 놓고 내놓지 않은 제품들이 다시 일정에 올랐다. 그는 “2027: It's All About Muse”라는 제목의 직원용 메모를 준비 중이다."
+            "x": "이 기능은 CLA, GLA, GLB, 전기 C-Class, 전기 GLC, Mercedes-AMG GT 4-Door Coupé, VLE, EQS, GLE, GLS, S-Class 등 MB.OS 탑재 차량에 먼저 적용된 뒤 전 세계로 차츰 넓어진다. Meta의 웨어러블 부문 VP인 Alex Himel은 자동차가 흔히 여럿이 함께 쓰는 공간이라고 짚었다. 당분간 협력의 무게는 AI-powered 주행 기능보다 오디오 쪽에 실린다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Meta weighs a smartphone\nfor its Muse hardware",
-          "body": "Meta is weighing a smartphone for its Muse plans and putting shelved, never-released products back on the calendar.",
-          "mini_headline": "Meta weighs a Muse phone",
+          "headline": "Mercedes-Benz and Meta bring\nsmart glasses into the car",
+          "body": "Mercedes-Benz and Meta announced a partnership that brings Meta's wearables into the driving experience.",
+          "mini_headline": "Mercedes-Benz teams with Meta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+                "cap": "Meta logo over a Mercedes car interior with two people wearing smart glasses."
               },
               {
                 "t": "p",
-                "x": "Bloomberg's Mark Gurman reports that Meta is now open to a \"smartphone-like\" device, with its Muse AI agent at its center."
+                "x": "Mercedes-Benz has announced a partnership with Meta to integrate AI-powered smart glasses into its vehicles. The new feature will become available in early 2027, making Mercedes-Benz the first automaker to directly integrate Meta's smart glasses into its in-car experience."
+              },
+              {
+                "t": "p",
+                "x": "Drivers will be able to choose which sounds are played through their smart glasses and which come through the vehicle's speakers. Navigation instructions, conversations with the Mercedes-Benz Virtual Assistant, messages, and private phone calls can all be routed through the glasses, while music and radio continue through the speakers. Drivers can also switch between the glasses and the car's speakers during a call, via the infotainment system."
               },
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-                "cap": "Meta's Muse Charm"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+                "cap": "Back-seat view of a driver and front passenger in sunglasses traveling down a tree-lined road in a Mercedes."
               },
               {
                 "t": "p",
-                "x": "This week the company launched the $299 Muse Charm, which has a roughly 2-inch screen. Asked about a larger rectangular device with a screen, like a phone, Meta CTO Andrew Bosworth said \"I'd consider it.\" He describes Meta's plan as a \"constellation\" of devices with the AI agent at the center."
-              },
-              {
-                "t": "p",
-                "x": "Meta has worked on smartwatches on and off for years; with Muse, Bosworth said, the idea \"makes total sense.\" He also said the discontinued Portal \"would be perfect for Muse.\""
-              },
-              {
-                "t": "p",
-                "x": "Bosworth admitted Meta got the timing wrong on AI, but once Muse came into focus, products the company had built and never released were put back on the calendar. He is preparing a staff memo titled \"2027: It's All About Muse.\""
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Meta, Muse용\n스마트폰 저울질",
-          "body": "Meta가 Muse용 폰을 검토하며 묵혀 둔 미출시 제품을 일정에 다시 올렸다.",
-          "mini_headline": "Meta, Muse 폰 검토",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Bloomberg의 Mark Gurman에 따르면 Meta는 이제 Muse AI 에이전트를 중심에 둔 “스마트폰 같은” 기기 가능성도 열어 두고 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-                "cap": "Meta의 Muse Charm"
-              },
-              {
-                "t": "p",
-                "x": "Meta는 이번 주 약 2인치 화면을 단 $299짜리 Muse Charm을 출시했다. 휴대폰처럼 화면이 달린 더 큰 직사각형 기기를 묻자 Meta CTO Andrew Bosworth는 “고려해 보겠다”고 답했다. 그는 Meta의 계획을 AI 에이전트를 중심으로 한 기기들의 “별자리”라고 부른다."
-              },
-              {
-                "t": "p",
-                "x": "Meta는 수년 동안 스마트워치 개발을 시작했다가 접기를 되풀이했다. Bosworth는 Muse가 생긴 지금 이 구상이 “완전히 말이 된다”고 했다. 단종된 Portal 역시 “Muse에 딱 맞을 것”이라고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "Bosworth는 Meta가 AI에서 타이밍을 잘못 잡았다고 인정했다. 다만 Muse의 방향이 정해지면서 만들어 놓고 내놓지 않은 제품들이 다시 일정에 올랐다. 그는 “2027: It's All About Muse”라는 제목의 직원용 메모를 준비 중이다."
+                "x": "The feature will be available on vehicles with MB.OS, including the CLA, GLA, GLB, electric C-Class, electric GLC, Mercedes-AMG GT 4-Door Coupé, VLE, EQS, GLE, GLS, and S-Class, before gradually expanding worldwide. Meta's VP of Wearables, Alex Himel, pointed out that cars are often shared spaces. For now, the collaboration focuses on audio features rather than additional AI-powered driving functions."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Meta、Muse向け\nスマホを検討",
-          "body": "MetaはMuse向けスマホを検討し、未発売の保留製品を再び予定に載せた。",
-          "mini_headline": "Meta、Muse向けスマホ検討",
+          "headline": "Mercedes-Benz、\nMetaのグラスを車内に",
+          "body": "Mercedes-BenzとMetaが、ウェアラブルを運転体験に取り込む提携を発表した。",
+          "mini_headline": "Mercedes-BenzがMetaと提携",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+                "cap": "スマートグラスをかけた二人が乗るMercedesの車内に重ねたMetaのロゴ。"
               },
               {
                 "t": "p",
-                "x": "BloombergのMark Gurmanによると、MetaはMuse AIエージェントを中心に据えた「スマートフォンのような」デバイスに前向きになっている。"
+                "x": "Mercedes-BenzはMetaとの提携を発表し、AI-poweredのスマートグラスを自社車両に統合する。新機能は2027年初頭に提供され、Mercedes-BenzはMetaのスマートグラスを車内体験に直接統合する初の自動車メーカーとなる。"
+              },
+              {
+                "t": "p",
+                "x": "ドライバーは、どの音をスマートグラスで流し、どの音を車のスピーカーから出すかを選べる。ナビの案内、Mercedes-Benz Virtual Assistantとの会話、メッセージ、プライベートな通話はすべてグラス経由にでき、音楽やラジオは引き続きスピーカーから流れる。通話中もインフォテインメントシステムでグラスと車のスピーカーを切り替えられる。"
               },
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-                "cap": "MetaのMuse Charm"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+                "cap": "並木道を走るMercedesの車内で、サングラスをかけたドライバーと助手席の同乗者を後部座席から見た様子。"
               },
               {
                 "t": "p",
-                "x": "同社は今週、約2インチの画面を備えた$299のMuse Charmを発売した。スマートフォンのような画面付きの大きな長方形デバイスについて問われると、Meta CTOのAndrew Bosworthは「検討するだろう」と答えた。彼はMetaの構想を、AIエージェントを中心としたデバイスの「コンステレーション(星座)」と表現している。"
-              },
-              {
-                "t": "p",
-                "x": "Metaは何年もの間、スマートウォッチの開発を断続的に進めてきた。Bosworthによれば、Museがあることでその構想は「完全に理にかなう」という。また、販売終了したPortalについても「Museにぴったりだろう」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "BosworthはMetaがAIでタイミングを誤ったことを認めたが、Museの方向性が定まると、同社が開発しながら発売していなかった製品が再び予定に組み込まれた。彼は「2027: It's All About Muse」と題した社員向けメモを準備している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Meta考虑为Muse\n推出智能手机",
-          "body": "Meta正考虑为Muse推出智能手机，并让搁置未发布的产品重新排上日程。",
-          "mini_headline": "Meta考虑Muse手机",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Bloomberg的Mark Gurman报道称，Meta如今对一款以Muse AI代理为核心的“类智能手机”设备持开放态度。"
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-                "cap": "Meta的Muse Charm"
-              },
-              {
-                "t": "p",
-                "x": "该公司本周推出了售价$299的Muse Charm，配备约2英寸屏幕。在被问及像手机那样带屏幕的更大矩形设备时，Meta CTO Andrew Bosworth表示“我会考虑”。他将Meta的计划描述为以AI代理为核心的设备“星座”。"
-              },
-              {
-                "t": "p",
-                "x": "多年来，Meta断断续续地研发智能手表；Bosworth表示，有了Muse，这个想法“完全说得通”。他还表示，已停产的Portal“非常适合Muse”。"
-              },
-              {
-                "t": "p",
-                "x": "Bosworth承认Meta在AI上把握错了时机，但当Muse的方向明确后，公司此前打造却从未发布的产品被重新排上日程。他正在准备一份题为“2027: It's All About Muse”的员工备忘录。"
+                "x": "この機能はCLA、GLA、GLB、電動C-Class、電動GLC、Mercedes-AMG GT 4-Door Coupé、VLE、EQS、GLE、GLS、S-ClassなどMB.OS搭載車で提供され、その後、世界各地へ段階的に広がる。Metaのウェアラブル担当VP、Alex Himelは、車はしばしば共有空間だと指摘した。現時点では、協業はAI-poweredの運転機能の追加ではなく、オーディオ機能に重点を置いている。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meta evalúa un smartphone\npara su hardware Muse",
-          "body": "Meta estudia un smartphone para sus planes de Muse y vuelve a programar productos archivados que nunca se lanzaron.",
-          "mini_headline": "Meta evalúa un teléfono Muse",
+          "headline": "Mercedes-Benz y Meta llevan\nlas gafas inteligentes al coche",
+          "body": "Mercedes-Benz y Meta anunciaron una alianza que lleva los wearables de Meta a la experiencia de conducción.",
+          "mini_headline": "Mercedes-Benz se alía con Meta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+                "cap": "Logotipo de Meta sobre el interior de un Mercedes con dos personas que llevan gafas inteligentes."
               },
               {
                 "t": "p",
-                "x": "Mark Gurman, de Bloomberg, informa de que Meta está ahora abierta a un dispositivo “similar a un smartphone” con su agente de AI Muse en el centro."
+                "x": "Mercedes-Benz ha anunciado una alianza con Meta para integrar gafas inteligentes AI-powered en sus vehículos. La nueva función estará disponible a principios de 2027, lo que convertirá a Mercedes-Benz en el primer fabricante de automóviles que integra directamente las gafas inteligentes de Meta en la experiencia a bordo."
+              },
+              {
+                "t": "p",
+                "x": "Los conductores podrán elegir qué sonidos se reproducen en sus gafas inteligentes y cuáles salen por los altavoces del vehículo. Las indicaciones de navegación, las conversaciones con el Mercedes-Benz Virtual Assistant, los mensajes y las llamadas privadas pueden enviarse a las gafas, mientras la música y la radio siguen sonando por los altavoces. Durante una llamada, también se puede cambiar entre las gafas y los altavoces del coche desde el sistema de infoentretenimiento."
               },
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-                "cap": "Muse Charm de Meta"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+                "cap": "Vista desde el asiento trasero de un conductor y un acompañante con gafas de sol circulando por una carretera arbolada en un Mercedes."
               },
               {
                 "t": "p",
-                "x": "Esta semana, la compañía lanzó el Muse Charm de $299, que tiene una pantalla de unas 2 pulgadas. Preguntado por un dispositivo rectangular más grande con pantalla, como un teléfono, el CTO de Meta, Andrew Bosworth, dijo: “Me lo plantearía”. Describe el plan de Meta como una “constelación” de dispositivos con el agente de AI en el centro."
+                "x": "La función estará disponible en vehículos con MB.OS, entre ellos CLA, GLA, GLB, C-Class eléctrico, GLC eléctrico, Mercedes-AMG GT 4-Door Coupé, VLE, EQS, GLE, GLS y S-Class, antes de extenderse gradualmente a todo el mundo. El VP de Wearables de Meta, Alex Himel, señaló que los coches suelen ser espacios compartidos. Por ahora, la colaboración se centra en funciones de audio y no en nuevas funciones de conducción AI-powered."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Mercedes-Benz와\nMeta 글라스 차 안으로",
+          "body": "Mercedes-Benz와 Meta가 손잡고 운전석에 웨어러블을 들인다.",
+          "mini_headline": "Mercedes-Benz, Meta와 손잡다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+                "cap": "스마트 글라스를 쓴 두 사람이 탄 Mercedes 차량 실내 위에 Meta 로고가 놓여 있다."
               },
               {
                 "t": "p",
-                "x": "Meta ha trabajado de forma intermitente en relojes inteligentes durante años; con Muse, dijo Bosworth, la idea “tiene todo el sentido”. También afirmó que el descontinuado Portal “sería perfecto para Muse”."
+                "x": "Mercedes-Benz가 Meta와 함께 AI-powered 스마트 글라스를 차량에 통합한다. 새 기능은 2027년 초부터 나오고, Mercedes-Benz는 Meta의 스마트 글라스를 차량 경험에 직접 엮는 첫 자동차 제조사가 된다."
               },
               {
                 "t": "p",
-                "x": "Bosworth admitió que Meta se equivocó con los tiempos en AI, pero cuando Muse tomó forma, productos que la compañía había desarrollado y nunca lanzado volvieron al calendario. Está preparando un memorando para la plantilla titulado “2027: It's All About Muse”."
+                "x": "운전자는 어떤 소리를 스마트 글라스로 듣고 어떤 소리를 차량 스피커로 들을지 고를 수 있다. 내비게이션 안내, Mercedes-Benz Virtual Assistant와의 대화, 메시지, 개인 통화는 모두 글라스로 보낼 수 있고, 음악과 라디오는 계속 스피커로 나온다. 통화 도중에도 인포테인먼트 시스템에서 글라스와 차량 스피커를 바꿔 가며 쓴다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+                "cap": "뒷좌석에서 본 모습. 선글라스를 쓴 운전자와 조수석 탑승자가 Mercedes를 타고 가로수길을 달린다."
+              },
+              {
+                "t": "p",
+                "x": "이 기능은 CLA, GLA, GLB, 전기 C-Class, 전기 GLC, Mercedes-AMG GT 4-Door Coupé, VLE, EQS, GLE, GLS, S-Class 등 MB.OS 탑재 차량에 먼저 적용된 뒤 전 세계로 차츰 넓어진다. Meta의 웨어러블 부문 VP인 Alex Himel은 자동차가 흔히 여럿이 함께 쓰는 공간이라고 짚었다. 당분간 협력의 무게는 AI-powered 주행 기능보다 오디오 쪽에 실린다."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Mercedes-Benz与\nMeta把智能眼镜带进车",
+          "body": "Mercedes-Benz与Meta宣布合作，将Meta的可穿戴设备带入驾驶体验。",
+          "mini_headline": "Mercedes-Benz携手Meta",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+                "cap": "Meta 标志叠在 Mercedes 车内画面上，车内两人戴着智能眼镜。"
+              },
+              {
+                "t": "p",
+                "x": "Mercedes-Benz 宣布与 Meta 合作，将 AI-powered 智能眼镜整合进旗下车辆。这项新功能将于 2027 年初推出，Mercedes-Benz 由此成为首家将 Meta 智能眼镜直接整合进车内体验的汽车制造商。"
+              },
+              {
+                "t": "p",
+                "x": "驾驶者可以选择哪些声音通过智能眼镜播放、哪些通过车载扬声器播放。导航提示、与 Mercedes-Benz Virtual Assistant 的对话、消息和私人电话都可以转到眼镜上，音乐和电台则继续由扬声器播放。通话过程中，驾驶者还可以通过信息娱乐系统在眼镜与车载扬声器之间切换。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+                "cap": "从后座看去，戴墨镜的驾驶者和前排乘客乘坐 Mercedes 行驶在林荫道上。"
+              },
+              {
+                "t": "p",
+                "x": "该功能将率先登陆搭载 MB.OS 的车型，包括 CLA、GLA、GLB、纯电 C-Class、纯电 GLC、Mercedes-AMG GT 4-Door Coupé、VLE、EQS、GLE、GLS 和 S-Class，之后逐步推广至全球。Meta 可穿戴设备 VP Alex Himel 指出，汽车往往是多人共用的空间。目前，双方合作侧重音频功能，而非更多 AI-powered 驾驶功能。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Meta, Muse용\n스마트폰 검토 중",
-          "body": "Meta는 Muse용 스마트폰을 검토하며 보류한 미출시 제품을 일정에 다시 올렸다.",
-          "mini_headline": "Meta, Muse 폰 검토",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Bloomberg의 Mark Gurman은 Meta가 이제 Muse AI 에이전트를 중심에 둔 “스마트폰 같은” 기기에 열려 있다고 보도했다."
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-                "cap": "Meta의 Muse Charm"
-              },
-              {
-                "t": "p",
-                "x": "Meta는 이번 주 약 2인치 화면을 갖춘 $299짜리 Muse Charm을 출시했다. 휴대폰처럼 화면이 달린 더 큰 직사각형 기기에 대한 질문에 Meta CTO Andrew Bosworth는 “고려해 보겠다”고 답했다. 그는 Meta의 계획을 AI 에이전트를 중심에 둔 기기들의 “별자리”라고 설명한다."
-              },
-              {
-                "t": "p",
-                "x": "Meta는 수년간 스마트워치 개발을 진행했다 멈추기를 반복해 왔다. Bosworth는 Muse가 있으니 이 구상이 “완전히 말이 된다”고 말했다. 그는 단종된 Portal도 “Muse에 딱 맞을 것”이라고 했다."
-              },
-              {
-                "t": "p",
-                "x": "Bosworth는 Meta가 AI에서 타이밍을 잘못 잡았다고 인정했지만, Muse의 방향이 잡히자 회사가 만들어 두고 출시하지 않은 제품들이 다시 일정에 올랐다. 그는 “2027: It's All About Muse”라는 제목의 직원용 메모를 준비하고 있다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "Meta、Muse向け\nスマホを検討",
-          "body": "MetaはMuse向けスマホを検討し、未発売の保留製品を再び予定に載せた。",
-          "mini_headline": "Meta、Muse向けスマホ検討",
+          "headline": "Mercedes-Benz、\nMetaのグラスを車内に",
+          "body": "Mercedes-BenzとMetaが、ウェアラブルを運転体験に取り込む提携を発表した。",
+          "mini_headline": "Mercedes-BenzがMetaと提携",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+                "cap": "スマートグラスをかけた二人が乗るMercedesの車内に重ねたMetaのロゴ。"
               },
               {
                 "t": "p",
-                "x": "BloombergのMark Gurmanによると、MetaはMuse AIエージェントを中心に据えた「スマートフォンのような」デバイスに前向きになっている。"
+                "x": "Mercedes-BenzはMetaとの提携を発表し、AI-poweredのスマートグラスを自社車両に統合する。新機能は2027年初頭に提供され、Mercedes-BenzはMetaのスマートグラスを車内体験に直接統合する初の自動車メーカーとなる。"
+              },
+              {
+                "t": "p",
+                "x": "ドライバーは、どの音をスマートグラスで流し、どの音を車のスピーカーから出すかを選べる。ナビの案内、Mercedes-Benz Virtual Assistantとの会話、メッセージ、プライベートな通話はすべてグラス経由にでき、音楽やラジオは引き続きスピーカーから流れる。通話中もインフォテインメントシステムでグラスと車のスピーカーを切り替えられる。"
               },
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-                "cap": "MetaのMuse Charm"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+                "cap": "並木道を走るMercedesの車内で、サングラスをかけたドライバーと助手席の同乗者を後部座席から見た様子。"
               },
               {
                 "t": "p",
-                "x": "同社は今週、約2インチの画面を備えた$299のMuse Charmを発売した。スマートフォンのような画面付きの大きな長方形デバイスについて問われると、Meta CTOのAndrew Bosworthは「検討するだろう」と答えた。彼はMetaの構想を、AIエージェントを中心としたデバイスの「コンステレーション(星座)」と表現している。"
-              },
-              {
-                "t": "p",
-                "x": "Metaは何年もの間、スマートウォッチの開発を断続的に進めてきた。Bosworthによれば、Museがあることでその構想は「完全に理にかなう」という。また、販売終了したPortalについても「Museにぴったりだろう」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "BosworthはMetaがAIでタイミングを誤ったことを認めたが、Museの方向性が定まると、同社が開発しながら発売していなかった製品が再び予定に組み込まれた。彼は「2027: It's All About Muse」と題した社員向けメモを準備している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Meta考虑为Muse\n推出智能手机",
-          "body": "Meta正考虑为Muse推出智能手机，并让搁置未发布的产品重新排上日程。",
-          "mini_headline": "Meta考虑Muse手机",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Bloomberg的Mark Gurman报道称，Meta如今对一款以Muse AI代理为核心的“类智能手机”设备持开放态度。"
-              },
-              {
-                "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-                "cap": "Meta的Muse Charm"
-              },
-              {
-                "t": "p",
-                "x": "该公司本周推出了售价$299的Muse Charm，配备约2英寸屏幕。在被问及像手机那样带屏幕的更大矩形设备时，Meta CTO Andrew Bosworth表示“我会考虑”。他将Meta的计划描述为以AI代理为核心的设备“星座”。"
-              },
-              {
-                "t": "p",
-                "x": "多年来，Meta断断续续地研发智能手表；Bosworth表示，有了Muse，这个想法“完全说得通”。他还表示，已停产的Portal“非常适合Muse”。"
-              },
-              {
-                "t": "p",
-                "x": "Bosworth承认Meta在AI上把握错了时机，但当Muse的方向明确后，公司此前打造却从未发布的产品被重新排上日程。他正在准备一份题为“2027: It's All About Muse”的员工备忘录。"
+                "x": "この機能はCLA、GLA、GLB、電動C-Class、電動GLC、Mercedes-AMG GT 4-Door Coupé、VLE、EQS、GLE、GLS、S-ClassなどMB.OS搭載車で提供され、その後、世界各地へ段階的に広がる。Metaのウェアラブル担当VP、Alex Himelは、車はしばしば共有空間だと指摘した。現時点では、協業はAI-poweredの運転機能の追加ではなく、オーディオ機能に重点を置いている。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meta evalúa un smartphone\npara su hardware Muse",
-          "body": "Meta estudia un smartphone para sus planes de Muse y vuelve a programar productos archivados que nunca se lanzaron.",
-          "mini_headline": "Meta evalúa un teléfono Muse",
+          "headline": "Mercedes-Benz y Meta llevan\nlas gafas inteligentes al coche",
+          "body": "Mercedes-Benz y Meta anunciaron una alianza que lleva los wearables de Meta a la experiencia de conducción.",
+          "mini_headline": "Mercedes-Benz se alía con Meta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+                "cap": "Logotipo de Meta sobre el interior de un Mercedes con dos personas que llevan gafas inteligentes."
               },
               {
                 "t": "p",
-                "x": "Mark Gurman, de Bloomberg, informa de que Meta está ahora abierta a un dispositivo “similar a un smartphone” con su agente de AI Muse en el centro."
+                "x": "Mercedes-Benz ha anunciado una alianza con Meta para integrar gafas inteligentes AI-powered en sus vehículos. La nueva función estará disponible a principios de 2027, lo que convertirá a Mercedes-Benz en el primer fabricante de automóviles que integra directamente las gafas inteligentes de Meta en la experiencia a bordo."
+              },
+              {
+                "t": "p",
+                "x": "Los conductores podrán elegir qué sonidos se reproducen en sus gafas inteligentes y cuáles salen por los altavoces del vehículo. Las indicaciones de navegación, las conversaciones con el Mercedes-Benz Virtual Assistant, los mensajes y las llamadas privadas pueden enviarse a las gafas, mientras la música y la radio siguen sonando por los altavoces. Durante una llamada, también se puede cambiar entre las gafas y los altavoces del coche desde el sistema de infoentretenimiento."
               },
               {
                 "t": "img",
-                "src": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/inline/-1200/gsmarena_001.jpg",
-                "cap": "Muse Charm de Meta"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+                "cap": "Vista desde el asiento trasero de un conductor y un acompañante con gafas de sol circulando por una carretera arbolada en un Mercedes."
               },
               {
                 "t": "p",
-                "x": "Esta semana, la compañía lanzó el Muse Charm de $299, que tiene una pantalla de unas 2 pulgadas. Preguntado por un dispositivo rectangular más grande con pantalla, como un teléfono, el CTO de Meta, Andrew Bosworth, dijo: “Me lo plantearía”. Describe el plan de Meta como una “constelación” de dispositivos con el agente de AI en el centro."
+                "x": "La función estará disponible en vehículos con MB.OS, entre ellos CLA, GLA, GLB, C-Class eléctrico, GLC eléctrico, Mercedes-AMG GT 4-Door Coupé, VLE, EQS, GLE, GLS y S-Class, antes de extenderse gradualmente a todo el mundo. El VP de Wearables de Meta, Alex Himel, señaló que los coches suelen ser espacios compartidos. Por ahora, la colaboración se centra en funciones de audio y no en nuevas funciones de conducción AI-powered."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Mercedes-Benz와\nMeta 글라스 차 안으로",
+          "body": "Mercedes-Benz와 Meta가 웨어러블을 운전에 들이는 협력을 발표했다.",
+          "mini_headline": "Mercedes-Benz, Meta와 손잡다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+                "cap": "스마트 글라스를 쓴 두 사람이 탄 Mercedes 차량 실내 위에 Meta 로고가 놓여 있다."
               },
               {
                 "t": "p",
-                "x": "Meta ha trabajado de forma intermitente en relojes inteligentes durante años; con Muse, dijo Bosworth, la idea “tiene todo el sentido”. También afirmó que el descontinuado Portal “sería perfecto para Muse”."
+                "x": "Mercedes-Benz가 Meta와 손잡고 AI-powered 스마트 글라스를 차량에 통합한다고 발표했다. 새 기능은 2027년 초부터 제공되며, 이로써 Mercedes-Benz는 Meta의 스마트 글라스를 차량 경험에 직접 통합하는 첫 자동차 제조사가 된다."
               },
               {
                 "t": "p",
-                "x": "Bosworth admitió que Meta se equivocó con los tiempos en AI, pero cuando Muse tomó forma, productos que la compañía había desarrollado y nunca lanzado volvieron al calendario. Está preparando un memorando para la plantilla titulado “2027: It's All About Muse”."
+                "x": "운전자는 어떤 소리를 스마트 글라스로 듣고 어떤 소리를 차량 스피커로 들을지 고를 수 있다. 내비게이션 안내, Mercedes-Benz Virtual Assistant와의 대화, 메시지, 개인 통화는 모두 글라스로 보낼 수 있고, 음악과 라디오는 계속 스피커로 나온다. 통화 중에도 인포테인먼트 시스템에서 글라스와 차량 스피커를 오갈 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+                "cap": "뒷좌석에서 본 모습. 선글라스를 쓴 운전자와 조수석 탑승자가 Mercedes를 타고 가로수길을 달린다."
+              },
+              {
+                "t": "p",
+                "x": "이 기능은 CLA, GLA, GLB, 전기 C-Class, 전기 GLC, Mercedes-AMG GT 4-Door Coupé, VLE, EQS, GLE, GLS, S-Class 등 MB.OS 탑재 차량에 먼저 적용된 뒤 전 세계로 차츰 넓어진다. Meta의 웨어러블 부문 VP인 Alex Himel은 자동차가 흔히 여럿이 함께 쓰는 공간이라고 짚었다. 이번 협력은 당분간 AI-powered 주행 기능을 더하기보다 오디오 기능에 집중한다."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Mercedes-Benz与\nMeta把智能眼镜带进车",
+          "body": "Mercedes-Benz与Meta宣布合作，将Meta的可穿戴设备带入驾驶体验。",
+          "mini_headline": "Mercedes-Benz携手Meta",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+                "cap": "Meta 标志叠在 Mercedes 车内画面上，车内两人戴着智能眼镜。"
+              },
+              {
+                "t": "p",
+                "x": "Mercedes-Benz 宣布与 Meta 合作，将 AI-powered 智能眼镜整合进旗下车辆。这项新功能将于 2027 年初推出，Mercedes-Benz 由此成为首家将 Meta 智能眼镜直接整合进车内体验的汽车制造商。"
+              },
+              {
+                "t": "p",
+                "x": "驾驶者可以选择哪些声音通过智能眼镜播放、哪些通过车载扬声器播放。导航提示、与 Mercedes-Benz Virtual Assistant 的对话、消息和私人电话都可以转到眼镜上，音乐和电台则继续由扬声器播放。通话过程中，驾驶者还可以通过信息娱乐系统在眼镜与车载扬声器之间切换。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+                "cap": "从后座看去，戴墨镜的驾驶者和前排乘客乘坐 Mercedes 行驶在林荫道上。"
+              },
+              {
+                "t": "p",
+                "x": "该功能将率先登陆搭载 MB.OS 的车型，包括 CLA、GLA、GLB、纯电 C-Class、纯电 GLC、Mercedes-AMG GT 4-Door Coupé、VLE、EQS、GLE、GLS 和 S-Class，之后逐步推广至全球。Meta 可穿戴设备 VP Alex Himel 指出，汽车往往是多人共用的空间。目前，双方合作侧重音频功能，而非更多 AI-powered 驾驶功能。"
               }
             ]
           }
@@ -1049,361 +1541,381 @@
       }
     },
     {
-      "id": "eth-apple-roam-robotdog-alps",
-      "source_lang": "ko",
+      "id": "recomputer-rk3576-npu",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 로봇견, 알프스\n산길 10km 자율 완주",
-      "body": "GPT-4와 강화학습을 결합한 로봇견이 알프스 10km 이상을 스스로 이동했다.",
-      "mini_headline": "AI 로봇견 알프스 완주",
+      "headline": "reComputer 키트\nRK3576 NPU로 AI",
+      "body": "Raspberry Pi 대안 RK3576 Dev Kit가 AI용 NPU를 품었다.",
+      "mini_headline": "NPU-equipped Pi 대안",
       "tool": "Gadgets",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261203000433",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/reComputer-New-Raspberry-Pi-alternative-features-integrated-NPU-and-extensive-connectivity.1466866.0.html",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-            "cap": "출처=유튜브(leggedrobotics)"
-          },
-          {
-            "t": "video",
-            "yt": "FG5OOvb7YL0"
+            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+            "cap": "핀 방열판 위에 냉각 팬을 얹은 Seeed Studio reComputer RK3576 I/O 보드"
           },
           {
             "t": "p",
-            "x": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다."
+            "x": "Seeed Studio가 새 싱글보드 컴퓨터 reComputer RK3576을 여러 버전으로 내놓았다. 실체는 컴퓨트 모듈인데, Dev Kit에는 짝이 맞는 캐리어 보드가 함께 들어 있다."
           },
           {
             "t": "p",
-            "x": "스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다. 기존 로봇이 지형의 높낮이와 형태를 중심으로 이동 가능 여부를 판단했다면, 로암은 AI를 이용해 주변 상황과 잠재적인 위험 요소까지 파악합니다."
+            "x": "모듈에는 Rockchip RK3576이 들어간다. 이 칩은 Cortex-A72 코어 네 개와 Cortex-A53 코어 네 개, 6 TOPS급 NPU를 품었는데, 이 수치는 걸러서 봐야 한다. 작은 증류형 LLMs도 돌린다지만 실제로는 이미지 분석 모델 쪽이 더 쓸모 있어 보인다. RAM은 4 또는 8 GB, eMMC는 32 또는 64 GB이며, Dev Kit는 RK1820 가속기 카드와 함께 주문할 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+            "cap": "작은 컴퓨트 모듈의 크기는 55 × 40 mm (2.17 × 1.57 in)다"
           },
           {
             "t": "p",
-            "x": "카메라로 촬영한 이미지에서 자갈길과 바위, 물 등을 구분하고 각각의 위험도를 지형 지도에 반영해 안전한 이동 경로와 발을 디딜 위치를 결정합니다. 이를 통해 마네킹을 사람으로 인식해 피해 가거나 공사 안내 표지판을 읽고 우회할 수 있습니다."
+            "x": "I/O 보드는 PoE를 선택할 수 있는 Gigabit Ethernet, USB 3.0과 2.0, USB-C 영상 출력, MIPI DSI와 CSI, microSD, 단일 PCIe 2.1 레인으로 연결되는 M.2 2280 슬롯, 팬 헤더, GPIO를 갖췄다. Dev Kit는 $219, 모듈만은 $115부터다. 배송은 아직 중국 안에서만 된다."
           },
           {
-            "t": "p",
-            "x": "실제 알프스산맥에서는 해발 3000m가 넘는 지점에서 출발해 고도차 1220m에 달하는 산길 10.1km를 이동했습니다. 공사 구간에서 두 차례 사람의 개입이 필요했으나 전체 임무 수행 시간의 96.7%를 자율적으로 이동했습니다. 연구진은 '로암'이 환경에 따른 추가 학습 없이 작동할 수 있는 만큼, 복잡하고 예측하기 어려운 실제 환경에서 로봇의 안전한 자율주행에 기여할 것으로 기대하고 있습니다."
+            "t": "img",
+            "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+            "cap": "캐리어 보드는 Gigabit Ethernet, HDMI 2.1, M.2 슬롯 등 다양한 연결 단자를 갖췄다"
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "AI 로봇견, 알프스\n산길 10km 자율 완주",
-          "body": "GPT-4와 강화학습을 결합한 로봇견이 알프스 10km 이상을 스스로 이동했다.",
-          "mini_headline": "AI 로봇견 알프스 완주",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-                "cap": "출처=유튜브(leggedrobotics)"
-              },
-              {
-                "t": "video",
-                "yt": "FG5OOvb7YL0"
-              },
-              {
-                "t": "p",
-                "x": "인공지능(AI)을 이용해 스스로 길을 판단하며 알프스산맥의 험준한 산길을 10km 이상 이동한 로봇견이 등장했습니다."
-              },
-              {
-                "t": "p",
-                "x": "스위스 취리히연방공대와 애플 공동 연구진이 개발한 자율주행 기술 '로암(ROAM)'은 오픈AI의 GPT-4와 강화학습을 기반으로 한 로봇 제어 기술을 결합한 것입니다. 기존 로봇이 지형의 높낮이와 형태를 중심으로 이동 가능 여부를 판단했다면, 로암은 AI를 이용해 주변 상황과 잠재적인 위험 요소까지 파악합니다."
-              },
-              {
-                "t": "p",
-                "x": "카메라로 촬영한 이미지에서 자갈길과 바위, 물 등을 구분하고 각각의 위험도를 지형 지도에 반영해 안전한 이동 경로와 발을 디딜 위치를 결정합니다. 이를 통해 마네킹을 사람으로 인식해 피해 가거나 공사 안내 표지판을 읽고 우회할 수 있습니다."
-              },
-              {
-                "t": "p",
-                "x": "실제 알프스산맥에서는 해발 3000m가 넘는 지점에서 출발해 고도차 1220m에 달하는 산길 10.1km를 이동했습니다. 공사 구간에서 두 차례 사람의 개입이 필요했으나 전체 임무 수행 시간의 96.7%를 자율적으로 이동했습니다. 연구진은 '로암'이 환경에 따른 추가 학습 없이 작동할 수 있는 만큼, 복잡하고 예측하기 어려운 실제 환경에서 로봇의 안전한 자율주행에 기여할 것으로 기대하고 있습니다."
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "AI robot dog autonomously hikes\n10km of Alpine trail",
-          "body": "A robot dog combining GPT-4 and reinforcement learning traveled more than 10km in the Alps on its own.",
-          "mini_headline": "AI robot dog completes Alps trek",
+          "headline": "reComputer RK3576 kit runs\nlocal AI on a built-in NPU",
+          "body": "The reComputer RK3576 Dev Kit, a Raspberry Pi alternative, adds an integrated NPU to accelerate local AI models.",
+          "mini_headline": "An NPU-equipped Pi alternative",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-                "cap": "Source: YouTube (leggedrobotics)"
-              },
-              {
-                "t": "video",
-                "yt": "FG5OOvb7YL0"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+                "cap": "Seeed Studio reComputer RK3576 I/O board with a cooling fan atop a finned heatsink"
               },
               {
                 "t": "p",
-                "x": "A robot dog has emerged that uses artificial intelligence (AI) to judge its own path, traveling more than 10km along rugged mountain trails in the Alps."
+                "x": "Seeed Studio is offering a new single-board computer, the reComputer RK3576, in several versions. Essentially it is a compute module, though the Dev Kit already includes a matching carrier board."
               },
               {
                 "t": "p",
-                "x": "ROAM, an autonomous navigation technology developed by a joint research team from ETH Zurich in Switzerland and Apple, combines OpenAI's GPT-4 with robot control technology based on reinforcement learning. Where earlier robots judged whether terrain was passable mainly by its height and shape, ROAM uses AI to grasp its surroundings and even potential hazards."
+                "x": "The module runs on a Rockchip RK3576, which packs four Cortex-A72 and four Cortex-A53 cores alongside an NPU rated at 6 TOPS — a number to take with a grain of salt. Small, distilled LLMs can reportedly be used, though image analysis models will likely be more relevant in practice. It comes with 4 or 8 GB of RAM and 32 or 64 GB of eMMC, and the Dev Kit can be ordered with an RK1820 accelerator card."
               },
-              {
-                "t": "p",
-                "x": "It distinguishes gravel paths, rocks, water and more in camera images, reflects the risk level of each on a terrain map, and decides a safe route and where to place its feet. This lets it recognize a mannequin as a person and walk around it, or read a construction notice sign and take a detour."
-              },
-              {
-                "t": "p",
-                "x": "In the actual Alps, it set off from a point more than 3000 meters above sea level and traveled 10.1km along a mountain trail with an elevation difference of 1220 meters. Human intervention was needed twice in a construction zone, but it moved autonomously for 96.7% of the total mission time. The researchers expect that because ROAM can work without additional training for each environment, it will contribute to safe autonomous navigation for robots in complex, unpredictable real-world settings."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIロボット犬、アルプス\n山道10kmを自律走破",
-          "body": "GPT-4と強化学習を組み合わせたロボット犬が、アルプスで10km以上を自ら移動した。",
-          "mini_headline": "AIロボット犬、アルプス踏破",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-                "cap": "出典=YouTube(leggedrobotics)"
-              },
-              {
-                "t": "video",
-                "yt": "FG5OOvb7YL0"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+                "cap": "The compact compute module measures 55 × 40 mm (2.17 × 1.57 in)"
               },
               {
                 "t": "p",
-                "x": "人工知能(AI)を使って自ら道を判断し、アルプス山脈の険しい山道を10km以上移動したロボット犬が登場した。"
+                "x": "The I/O board includes Gigabit Ethernet with optional PoE, USB 3.0 and 2.0, USB-C video output, MIPI DSI and CSI, microSD, an M.2 2280 slot over a single PCIe 2.1 lane, a fan header and GPIO. The Dev Kit is $219; the module alone starts at $115. Shipping is currently only from China."
               },
-              {
-                "t": "p",
-                "x": "スイスのチューリッヒ工科大学とAppleの共同研究チームが開発した自律走行技術「ROAM」は、OpenAIのGPT-4と強化学習ベースのロボット制御技術を組み合わせたものだ。従来のロボットが地形の高低や形状を中心に移動できるかどうかを判断していたのに対し、ROAMはAIを使って周囲の状況や潜在的な危険要素まで把握する。"
-              },
-              {
-                "t": "p",
-                "x": "カメラで撮影した画像から砂利道や岩、水などを区別し、それぞれの危険度を地形マップに反映して、安全な移動経路と足を置く位置を決める。これにより、マネキンを人と認識して避けたり、工事案内の標識を読んで迂回したりできる。"
-              },
-              {
-                "t": "p",
-                "x": "実際のアルプス山脈では、標高3000mを超える地点から出発し、高低差1220mに及ぶ山道10.1kmを移動した。工事区間で二度、人の介入が必要だったが、ミッション全体の所要時間の96.7%を自律的に移動した。研究チームは、ROAMが環境ごとの追加学習なしで動作できることから、複雑で予測の難しい現実環境におけるロボットの安全な自律走行に貢献すると期待している。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI机器狗自主走完\n阿尔卑斯山路10km",
-          "body": "结合GPT-4与强化学习的机器狗在阿尔卑斯山自主行进了10km以上。",
-          "mini_headline": "AI机器狗走完阿尔卑斯山路",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-                "cap": "来源=YouTube(leggedrobotics)"
-              },
-              {
-                "t": "video",
-                "yt": "FG5OOvb7YL0"
-              },
-              {
-                "t": "p",
-                "x": "一款利用人工智能（AI）自主判断路线、在阿尔卑斯山脉崎岖山路上行进10km以上的机器狗亮相。"
-              },
-              {
-                "t": "p",
-                "x": "由瑞士苏黎世联邦理工学院与Apple联合研究团队开发的自主导航技术“ROAM”，结合了OpenAI的GPT-4与基于强化学习的机器人控制技术。以往的机器人主要依据地形的高低和形状判断能否通行，而ROAM则利用AI把握周边状况乃至潜在的危险因素。"
-              },
-              {
-                "t": "p",
-                "x": "它从摄像头拍摄的图像中区分碎石路、岩石、水等，并将各自的危险程度反映到地形图上，从而确定安全的移动路线和落脚位置。借此，它能把人体模型识别为人并绕开，或读懂施工告示牌后绕行。"
-              },
-              {
-                "t": "p",
-                "x": "在真实的阿尔卑斯山脉中，它从海拔3000m以上的地点出发，走完了高差达1220m的10.1km山路。在施工路段曾两次需要人工介入，但在整个任务执行时间中有96.7%是自主行进的。研究团队认为，由于ROAM无需针对不同环境进行额外训练即可运行，有望为机器人在复杂且难以预测的真实环境中的安全自主导航作出贡献。"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+                "cap": "The carrier board offers extensive connectivity, including Gigabit Ethernet, HDMI 2.1, and an M.2 slot"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un perro robot con AI completa\n10km alpinos de forma autónoma",
-          "body": "Un perro robot que combina GPT-4 y aprendizaje por refuerzo recorrió por sí solo más de 10km en los Alpes.",
-          "mini_headline": "Perro robot con AI completa ruta alpina",
+          "headline": "El kit reComputer RK3576 ejecuta\nAI local con una NPU integrada",
+          "body": "El reComputer RK3576 Dev Kit, una alternativa a Raspberry Pi, integra una NPU para acelerar modelos de AI locales.",
+          "mini_headline": "Una alternativa a Pi con NPU",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-                "cap": "Fuente: YouTube (leggedrobotics)"
-              },
-              {
-                "t": "video",
-                "yt": "FG5OOvb7YL0"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+                "cap": "Placa I/O del reComputer RK3576 de Seeed Studio con un ventilador sobre un disipador de aletas"
               },
               {
                 "t": "p",
-                "x": "Ha aparecido un perro robot que, gracias a la inteligencia artificial (AI), decide por sí mismo su camino y ha recorrido más de 10km por escarpados senderos de montaña de los Alpes."
+                "x": "Seeed Studio ofrece un nuevo ordenador de placa única, el reComputer RK3576, en varias versiones. En esencia es un módulo de cómputo, aunque el Dev Kit ya incluye una placa portadora compatible."
               },
               {
                 "t": "p",
-                "x": "ROAM, una tecnología de navegación autónoma desarrollada por un equipo conjunto de ETH Zurich (Suiza) y Apple, combina GPT-4 de OpenAI con una tecnología de control robótico basada en aprendizaje por refuerzo. Mientras que los robots anteriores juzgaban si un terreno era transitable sobre todo por su altura y su forma, ROAM utiliza AI para comprender el entorno e incluso los posibles riesgos."
+                "x": "El módulo funciona con un Rockchip RK3576, que reúne cuatro núcleos Cortex-A72 y cuatro Cortex-A53 junto a una NPU de 6 TOPS, una cifra que conviene tomar con cautela. Según se informa, se pueden usar LLMs pequeños y destilados, aunque en la práctica los modelos de análisis de imagen serán probablemente más relevantes. Viene con 4 u 8 GB de RAM y 32 o 64 GB de eMMC, y el Dev Kit puede pedirse con una tarjeta aceleradora RK1820."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+                "cap": "El compacto módulo de cómputo mide 55 × 40 mm (2.17 × 1.57 in)"
               },
               {
                 "t": "p",
-                "x": "A partir de las imágenes captadas por la cámara, distingue caminos de grava, rocas, agua y otros elementos, refleja el nivel de riesgo de cada uno en un mapa del terreno y decide la ruta segura y dónde apoyar las patas. Así puede reconocer un maniquí como una persona y esquivarlo, o leer un cartel de aviso de obras y desviarse."
+                "x": "La placa I/O incluye Gigabit Ethernet con PoE opcional, USB 3.0 y 2.0, salida de video por USB-C, MIPI DSI y CSI, microSD, una ranura M.2 2280 sobre un único carril PCIe 2.1, un conector para ventilador y GPIO. El Dev Kit cuesta $219; el módulo solo parte de $115. Por ahora, los envíos solo salen de China."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+                "cap": "La placa portadora ofrece amplia conectividad, incluidos Gigabit Ethernet, HDMI 2.1 y una ranura M.2"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "reComputer 키트\nRK3576 NPU로 AI",
+          "body": "Raspberry Pi 대안 RK3576 Dev Kit가 AI용 NPU를 품었다.",
+          "mini_headline": "NPU-equipped Pi 대안",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+                "cap": "핀 방열판 위에 냉각 팬을 얹은 Seeed Studio reComputer RK3576 I/O 보드"
               },
               {
                 "t": "p",
-                "x": "En los Alpes reales partió de un punto situado a más de 3000 metros sobre el nivel del mar y recorrió 10.1km de sendero de montaña con un desnivel de 1220 metros. Hubo que intervenir manualmente dos veces en un tramo en obras, pero se desplazó de forma autónoma durante el 96.7% del tiempo total de la misión. Los investigadores esperan que, como ROAM puede funcionar sin entrenamiento adicional para cada entorno, contribuya a la navegación autónoma segura de robots en entornos reales complejos e impredecibles."
+                "x": "Seeed Studio가 새 싱글보드 컴퓨터 reComputer RK3576을 여러 버전으로 내놓았다. 실체는 컴퓨트 모듈인데, Dev Kit에는 짝이 맞는 캐리어 보드가 함께 들어 있다."
+              },
+              {
+                "t": "p",
+                "x": "모듈에는 Rockchip RK3576이 들어간다. 이 칩은 Cortex-A72 코어 네 개와 Cortex-A53 코어 네 개, 6 TOPS급 NPU를 품었는데, 이 수치는 걸러서 봐야 한다. 작은 증류형 LLMs도 돌린다지만 실제로는 이미지 분석 모델 쪽이 더 쓸모 있어 보인다. RAM은 4 또는 8 GB, eMMC는 32 또는 64 GB이며, Dev Kit는 RK1820 가속기 카드와 함께 주문할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+                "cap": "작은 컴퓨트 모듈의 크기는 55 × 40 mm (2.17 × 1.57 in)다"
+              },
+              {
+                "t": "p",
+                "x": "I/O 보드는 PoE를 선택할 수 있는 Gigabit Ethernet, USB 3.0과 2.0, USB-C 영상 출력, MIPI DSI와 CSI, microSD, 단일 PCIe 2.1 레인으로 연결되는 M.2 2280 슬롯, 팬 헤더, GPIO를 갖췄다. Dev Kit는 $219, 모듈만은 $115부터다. 배송은 아직 중국 안에서만 된다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+                "cap": "캐리어 보드는 Gigabit Ethernet, HDMI 2.1, M.2 슬롯 등 다양한 연결 단자를 갖췄다"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "reComputerキット\nRK3576のNPUでAI",
+          "body": "Raspberry Pi代替のRK3576 Dev Kitが内蔵NPUでAIを加速する。",
+          "mini_headline": "NPU-equippedのPi代替機",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+                "cap": "フィン付きヒートシンクの上に冷却ファンを載せた Seeed Studio reComputer RK3576 の I/O ボード"
+              },
+              {
+                "t": "p",
+                "x": "Seeed Studio は新しいシングルボードコンピューター reComputer RK3576 を複数のバージョンで提供している。実質的にはコンピュートモジュールだが、Dev Kit には対応するキャリアボードがすでに付属する。"
+              },
+              {
+                "t": "p",
+                "x": "モジュールは Rockchip RK3576 で動作する。このチップは Cortex-A72 コア四つと Cortex-A53 コア四つに加え、6 TOPS とされる NPU を備えるが、この数字は割り引いて見る必要がある。小型の蒸留済み LLMs も使えるとされるが、実際には画像解析モデルのほうが重要になりそうだ。RAM は 4 または 8 GB、eMMC は 32 または 64 GB で、Dev Kit は RK1820 アクセラレーターカード付きでも注文できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+                "cap": "小型のコンピュートモジュールは 55 × 40 mm (2.17 × 1.57 in) だ"
+              },
+              {
+                "t": "p",
+                "x": "I/O ボードは、PoE をオプションで選べる Gigabit Ethernet、USB 3.0 と 2.0、USB-C 映像出力、MIPI DSI と CSI、microSD、単一の PCIe 2.1 レーンでつながる M.2 2280 スロット、ファンヘッダー、GPIO を備える。Dev Kit は $219、モジュール単体は $115 からだ。現在は中国からの発送のみとなる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+                "cap": "キャリアボードは Gigabit Ethernet、HDMI 2.1、M.2 スロットなど豊富な接続端子を備える"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "reComputer套件\nRK3576内置NPU跑AI",
+          "body": "Raspberry Pi替代品RK3576 Dev Kit内置NPU，加速本地AI模型。",
+          "mini_headline": "NPU-equipped的Pi替代品",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+                "cap": "Seeed Studio reComputer RK3576 I/O 板，鳍片散热器上方装有散热风扇"
+              },
+              {
+                "t": "p",
+                "x": "Seeed Studio 推出新款单板计算机 reComputer RK3576，提供多个版本。它本质上是一块计算模块，不过 Dev Kit 已附带配套的载板。"
+              },
+              {
+                "t": "p",
+                "x": "该模块采用 Rockchip RK3576，集成四个 Cortex-A72 核心和四个 Cortex-A53 核心，以及一颗标称 6 TOPS 的 NPU——这个数字需要打个折扣来看。据称可以运行小型蒸馏 LLMs，但实际应用中图像分析模型可能更有意义。它配备 4 或 8 GB RAM 以及 32 或 64 GB eMMC，Dev Kit 还可搭配 RK1820 加速卡订购。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+                "cap": "这块小巧的计算模块尺寸为 55 × 40 mm (2.17 × 1.57 in)"
+              },
+              {
+                "t": "p",
+                "x": "I/O 板提供可选 PoE 的 Gigabit Ethernet、USB 3.0 和 2.0、USB-C 视频输出、MIPI DSI 和 CSI、microSD、通过单条 PCIe 2.1 通道连接的 M.2 2280 插槽、风扇接口以及 GPIO。Dev Kit 售价 $219，单独模块 $115 起。目前仅从中国发货。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+                "cap": "载板接口丰富，包括 Gigabit Ethernet、HDMI 2.1 和一个 M.2 插槽"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI robot dog autonomously hikes\n10km of Alpine trail",
-          "body": "A robot dog combining GPT-4 and reinforcement learning traveled more than 10km in the Alps on its own.",
-          "mini_headline": "AI robot dog completes Alps trek",
+        "es": {
+          "headline": "El kit reComputer RK3576 ejecuta\nAI local con una NPU integrada",
+          "body": "El reComputer RK3576 Dev Kit, una alternativa a Raspberry Pi, integra una NPU para acelerar modelos de AI locales.",
+          "mini_headline": "Una alternativa a Pi con NPU",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-                "cap": "Source: YouTube (leggedrobotics)"
-              },
-              {
-                "t": "video",
-                "yt": "FG5OOvb7YL0"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+                "cap": "Placa I/O del reComputer RK3576 de Seeed Studio con un ventilador sobre un disipador de aletas"
               },
               {
                 "t": "p",
-                "x": "A robot dog has emerged that uses artificial intelligence (AI) to judge its own path, traveling more than 10km along rugged mountain trails in the Alps."
+                "x": "Seeed Studio ofrece un nuevo ordenador de placa única, el reComputer RK3576, en varias versiones. En esencia es un módulo de cómputo, aunque el Dev Kit ya incluye una placa portadora compatible."
               },
               {
                 "t": "p",
-                "x": "ROAM, an autonomous navigation technology developed by a joint research team from ETH Zurich in Switzerland and Apple, combines OpenAI's GPT-4 with robot control technology based on reinforcement learning. Where earlier robots judged whether terrain was passable mainly by its height and shape, ROAM uses AI to grasp its surroundings and even potential hazards."
+                "x": "El módulo funciona con un Rockchip RK3576, que reúne cuatro núcleos Cortex-A72 y cuatro Cortex-A53 junto a una NPU de 6 TOPS, una cifra que conviene tomar con cautela. Según se informa, se pueden usar LLMs pequeños y destilados, aunque en la práctica los modelos de análisis de imagen serán probablemente más relevantes. Viene con 4 u 8 GB de RAM y 32 o 64 GB de eMMC, y el Dev Kit puede pedirse con una tarjeta aceleradora RK1820."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+                "cap": "El compacto módulo de cómputo mide 55 × 40 mm (2.17 × 1.57 in)"
               },
               {
                 "t": "p",
-                "x": "It distinguishes gravel paths, rocks, water and more in camera images, reflects the risk level of each on a terrain map, and decides a safe route and where to place its feet. This lets it recognize a mannequin as a person and walk around it, or read a construction notice sign and take a detour."
+                "x": "La placa I/O incluye Gigabit Ethernet con PoE opcional, USB 3.0 y 2.0, salida de video por USB-C, MIPI DSI y CSI, microSD, una ranura M.2 2280 sobre un único carril PCIe 2.1, un conector para ventilador y GPIO. El Dev Kit cuesta $219; el módulo solo parte de $115. Por ahora, los envíos solo salen de China."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+                "cap": "La placa portadora ofrece amplia conectividad, incluidos Gigabit Ethernet, HDMI 2.1 y una ranura M.2"
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "reComputer 키트\nRK3576 NPU로 AI",
+          "body": "Raspberry Pi 대안 RK3576 Dev Kit가 AI용 NPU를 품었다.",
+          "mini_headline": "NPU-equipped Pi 대안",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+                "cap": "핀 방열판 위에 냉각 팬을 얹은 Seeed Studio reComputer RK3576 I/O 보드"
               },
               {
                 "t": "p",
-                "x": "In the actual Alps, it set off from a point more than 3000 meters above sea level and traveled 10.1km along a mountain trail with an elevation difference of 1220 meters. Human intervention was needed twice in a construction zone, but it moved autonomously for 96.7% of the total mission time. The researchers expect that because ROAM can work without additional training for each environment, it will contribute to safe autonomous navigation for robots in complex, unpredictable real-world settings."
+                "x": "Seeed Studio가 새 싱글보드 컴퓨터 reComputer RK3576을 여러 버전으로 내놓았다. 본질은 컴퓨트 모듈이지만, Dev Kit에는 짝이 맞는 캐리어 보드가 이미 들어 있다."
+              },
+              {
+                "t": "p",
+                "x": "모듈은 Rockchip RK3576으로 작동한다. 이 칩에는 Cortex-A72 코어 네 개와 Cortex-A53 코어 네 개, 그리고 6 TOPS급 NPU가 들어 있는데, 이 수치는 걸러서 볼 필요가 있다. 작은 증류형 LLMs도 쓸 수 있다고 하지만 실제로는 이미지 분석 모델이 더 쓸모 있을 것으로 보인다. RAM은 4 또는 8 GB, eMMC는 32 또는 64 GB이며, Dev Kit는 RK1820 가속기 카드와 함께 주문할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+                "cap": "작은 컴퓨트 모듈의 크기는 55 × 40 mm (2.17 × 1.57 in)다"
+              },
+              {
+                "t": "p",
+                "x": "I/O 보드에는 PoE를 선택할 수 있는 Gigabit Ethernet, USB 3.0과 2.0, USB-C 영상 출력, MIPI DSI와 CSI, microSD, 단일 PCIe 2.1 레인으로 연결되는 M.2 2280 슬롯, 팬 헤더, GPIO가 있다. Dev Kit는 $219, 모듈만은 $115부터다. 현재 배송은 중국에서만 이뤄진다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+                "cap": "캐리어 보드는 Gigabit Ethernet, HDMI 2.1, M.2 슬롯 등 다양한 연결 단자를 갖췄다"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIロボット犬、アルプス\n山道10kmを自律走破",
-          "body": "GPT-4と強化学習を組み合わせたロボット犬が、アルプスで10km以上を自ら移動した。",
-          "mini_headline": "AIロボット犬、アルプス踏破",
+          "headline": "reComputerキット\nRK3576のNPUでAI",
+          "body": "Raspberry Pi代替のRK3576 Dev Kitが内蔵NPUでAIを加速する。",
+          "mini_headline": "NPU-equippedのPi代替機",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-                "cap": "出典=YouTube(leggedrobotics)"
-              },
-              {
-                "t": "video",
-                "yt": "FG5OOvb7YL0"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+                "cap": "フィン付きヒートシンクの上に冷却ファンを載せた Seeed Studio reComputer RK3576 の I/O ボード"
               },
               {
                 "t": "p",
-                "x": "人工知能(AI)を使って自ら道を判断し、アルプス山脈の険しい山道を10km以上移動したロボット犬が登場した。"
+                "x": "Seeed Studio は新しいシングルボードコンピューター reComputer RK3576 を複数のバージョンで提供している。実質的にはコンピュートモジュールだが、Dev Kit には対応するキャリアボードがすでに付属する。"
               },
               {
                 "t": "p",
-                "x": "スイスのチューリッヒ工科大学とAppleの共同研究チームが開発した自律走行技術「ROAM」は、OpenAIのGPT-4と強化学習ベースのロボット制御技術を組み合わせたものだ。従来のロボットが地形の高低や形状を中心に移動できるかどうかを判断していたのに対し、ROAMはAIを使って周囲の状況や潜在的な危険要素まで把握する。"
+                "x": "モジュールは Rockchip RK3576 で動作する。このチップは Cortex-A72 コア四つと Cortex-A53 コア四つに加え、6 TOPS とされる NPU を備えるが、この数字は割り引いて見る必要がある。小型の蒸留済み LLMs も使えるとされるが、実際には画像解析モデルのほうが重要になりそうだ。RAM は 4 または 8 GB、eMMC は 32 または 64 GB で、Dev Kit は RK1820 アクセラレーターカード付きでも注文できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+                "cap": "小型のコンピュートモジュールは 55 × 40 mm (2.17 × 1.57 in) だ"
               },
               {
                 "t": "p",
-                "x": "カメラで撮影した画像から砂利道や岩、水などを区別し、それぞれの危険度を地形マップに反映して、安全な移動経路と足を置く位置を決める。これにより、マネキンを人と認識して避けたり、工事案内の標識を読んで迂回したりできる。"
+                "x": "I/O ボードは、PoE をオプションで選べる Gigabit Ethernet、USB 3.0 と 2.0、USB-C 映像出力、MIPI DSI と CSI、microSD、単一の PCIe 2.1 レーンでつながる M.2 2280 スロット、ファンヘッダー、GPIO を備える。Dev Kit は $219、モジュール単体は $115 からだ。現在は中国からの発送のみとなる。"
               },
               {
-                "t": "p",
-                "x": "実際のアルプス山脈では、標高3000mを超える地点から出発し、高低差1220mに及ぶ山道10.1kmを移動した。工事区間で二度、人の介入が必要だったが、ミッション全体の所要時間の96.7%を自律的に移動した。研究チームは、ROAMが環境ごとの追加学習なしで動作できることから、複雑で予測の難しい現実環境におけるロボットの安全な自律走行に貢献すると期待している。"
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+                "cap": "キャリアボードは Gigabit Ethernet、HDMI 2.1、M.2 スロットなど豊富な接続端子を備える"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI机器狗自主走完\n阿尔卑斯山路10km",
-          "body": "结合GPT-4与强化学习的机器狗在阿尔卑斯山自主行进了10km以上。",
-          "mini_headline": "AI机器狗走完阿尔卑斯山路",
+          "headline": "reComputer套件\nRK3576内置NPU跑AI",
+          "body": "Raspberry Pi替代品RK3576 Dev Kit内置NPU，加速本地AI模型。",
+          "mini_headline": "NPU-equipped的Pi替代品",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-                "cap": "来源=YouTube(leggedrobotics)"
-              },
-              {
-                "t": "video",
-                "yt": "FG5OOvb7YL0"
+                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+                "cap": "Seeed Studio reComputer RK3576 I/O 板，鳍片散热器上方装有散热风扇"
               },
               {
                 "t": "p",
-                "x": "一款利用人工智能（AI）自主判断路线、在阿尔卑斯山脉崎岖山路上行进10km以上的机器狗亮相。"
+                "x": "Seeed Studio 推出新款单板计算机 reComputer RK3576，提供多个版本。它本质上是一块计算模块，不过 Dev Kit 已附带配套的载板。"
               },
               {
                 "t": "p",
-                "x": "由瑞士苏黎世联邦理工学院与Apple联合研究团队开发的自主导航技术“ROAM”，结合了OpenAI的GPT-4与基于强化学习的机器人控制技术。以往的机器人主要依据地形的高低和形状判断能否通行，而ROAM则利用AI把握周边状况乃至潜在的危险因素。"
+                "x": "该模块采用 Rockchip RK3576，集成四个 Cortex-A72 核心和四个 Cortex-A53 核心，以及一颗标称 6 TOPS 的 NPU——这个数字需要打个折扣来看。据称可以运行小型蒸馏 LLMs，但实际应用中图像分析模型可能更有意义。它配备 4 或 8 GB RAM 以及 32 或 64 GB eMMC，Dev Kit 还可搭配 RK1820 加速卡订购。"
               },
-              {
-                "t": "p",
-                "x": "它从摄像头拍摄的图像中区分碎石路、岩石、水等，并将各自的危险程度反映到地形图上，从而确定安全的移动路线和落脚位置。借此，它能把人体模型识别为人并绕开，或读懂施工告示牌后绕行。"
-              },
-              {
-                "t": "p",
-                "x": "在真实的阿尔卑斯山脉中，它从海拔3000m以上的地点出发，走完了高差达1220m的10.1km山路。在施工路段曾两次需要人工介入，但在整个任务执行时间中有96.7%是自主行进的。研究团队认为，由于ROAM无需针对不同环境进行额外训练即可运行，有望为机器人在复杂且难以预测的真实环境中的安全自主导航作出贡献。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Un perro robot con AI completa\n10km alpinos de forma autónoma",
-          "body": "Un perro robot que combina GPT-4 y aprendizaje por refuerzo recorrió por sí solo más de 10km en los Alpes.",
-          "mini_headline": "Perro robot con AI completa ruta alpina",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.34b54582d59f45df89c38a89821c6b66_P1.png",
-                "cap": "Fuente: YouTube (leggedrobotics)"
-              },
-              {
-                "t": "video",
-                "yt": "FG5OOvb7YL0"
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+                "cap": "这块小巧的计算模块尺寸为 55 × 40 mm (2.17 × 1.57 in)"
               },
               {
                 "t": "p",
-                "x": "Ha aparecido un perro robot que, gracias a la inteligencia artificial (AI), decide por sí mismo su camino y ha recorrido más de 10km por escarpados senderos de montaña de los Alpes."
+                "x": "I/O 板提供可选 PoE 的 Gigabit Ethernet、USB 3.0 和 2.0、USB-C 视频输出、MIPI DSI 和 CSI、microSD、通过单条 PCIe 2.1 通道连接的 M.2 2280 插槽、风扇接口以及 GPIO。Dev Kit 售价 $219，单独模块 $115 起。目前仅从中国发货。"
               },
               {
-                "t": "p",
-                "x": "ROAM, una tecnología de navegación autónoma desarrollada por un equipo conjunto de ETH Zurich (Suiza) y Apple, combina GPT-4 de OpenAI con una tecnología de control robótico basada en aprendizaje por refuerzo. Mientras que los robots anteriores juzgaban si un terreno era transitable sobre todo por su altura y su forma, ROAM utiliza AI para comprender el entorno e incluso los posibles riesgos."
-              },
-              {
-                "t": "p",
-                "x": "A partir de las imágenes captadas por la cámara, distingue caminos de grava, rocas, agua y otros elementos, refleja el nivel de riesgo de cada uno en un mapa del terreno y decide la ruta segura y dónde apoyar las patas. Así puede reconocer un maniquí como una persona y esquivarlo, o leer un cartel de aviso de obras y desviarse."
-              },
-              {
-                "t": "p",
-                "x": "En los Alpes reales partió de un punto situado a más de 3000 metros sobre el nivel del mar y recorrió 10.1km de sendero de montaña con un desnivel de 1220 metros. Hubo que intervenir manualmente dos veces en un tramo en obras, pero se desplazó de forma autónoma durante el 96.7% del tiempo total de la misión. Los investigadores esperan que, como ROAM puede funcionar sin entrenamiento adicional para cada entorno, contribuya a la navegación autónoma segura de robots en entornos reales complejos e impredecibles."
+                "t": "img",
+                "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+                "cap": "载板接口丰富，包括 Gigabit Ethernet、HDMI 2.1 和一个 M.2 插槽"
               }
             ]
           }

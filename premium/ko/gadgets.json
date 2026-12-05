@@ -20413,6 +20413,158 @@
           "x": "Snap은 신규 주문 물량을 2027년 초부터 출고할 것으로 본다. Snap에 따르면 안경에는 듀얼 Snapdragon 프로세서와 카메라 여섯 대, 128GB 저장공간이 들어갔고, 혼합 사용 기준 최대 네 시간 쓸 수 있다."
         }
       ]
+    },
+    "gadgets/acer-googlebook14-glowbar": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Acer Googlebook 14가 인도에 공식 출시됐다. Google Android 노트북 플랫폼의 첫 물량에 든 컨버터블로, 10월 초 일부 시장에서 먼저 판매를 시작했다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+          "cap": "노트북 모드와 텐트 모드의 Googlebook 14, 상판 Glowbar가 보이는 Acer 공식 사진"
+        },
+        {
+          "t": "p",
+          "x": "Googlebook 14(GP714-91N)는 무게 1.14 kg, 두께 13.9 mm의 알루미늄-마그네슘 컨버터블이다. 360도 힌지를 달았고 MIL-STD 810H 테스트를 거쳤다. 상판 라이트 바 Glowbar는 알림이 오거나 Gemini 음성 세션이 열리면 불이 들어온다. 14인치 WQXGA+ OLED(2880 × 1800, 500니트)는 USI 2.0 스타일러스를 지원한다. 구성은 Intel Core Ultra 5 325 또는 Core Ultra 7 355, 16GB LPDDR5X(최대 32GB), 512GB SSD다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+          "cap": "14인치 OLED 디스플레이에 Googlebook OS를 띄운 채 펼친 Googlebook 14, Acer India 스토어 공식 사진"
+        },
+        {
+          "t": "p",
+          "x": "운영체제는 ChromeOS도 Windows도 아닌 Googlebook OS다. Gemini 도구로는 화면 속 항목을 골라 바로 작업하는 Magic Pointer, 입력한 프롬프트로 맞춤 위젯을 만드는 Create My Widget, 받아쓴 음성을 다듬는 Rambler가 있다. 호환되는 Android 휴대폰의 앱과 문서를 노트북으로 가져올 수도 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+          "cap": "스마트폰과 함께 쓰는 Googlebook 14, Acer 라이프스타일 공식 사진"
+        },
+        {
+          "t": "p",
+          "x": "Acer가 밝힌 71Wh 배터리 사용 시간은 최대 16시간이다. 인도 판매가는 Core Ultra 5 모델이 Rs. 149,999(~$1,613), Core Ultra 7 모델이 Rs. 164,999(~$1,774)다."
+        }
+      ]
+    },
+    "gadgets/xda-26b-phone-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+          "cap": "Locally로 실행 중인 Gemma 4 26B"
+        },
+        {
+          "t": "p",
+          "x": "Siri는 아직도 질문 대부분에 웹 링크 목록을 내밀고, iOS 27.3 베타에서는 무료 Siri AI 사용량마저 줄어든다고 한다. 필자의 게이밍 PC에서는 이미 Google의 Gemma 4 26B A4B가 돌아간다. LM Studio의 무료 앱 Locally를 쓰면 이 모델을 휴대폰에서도 부릴 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "iPhone의 Locally 앱 홈 화면"
+        },
+        {
+          "t": "p",
+          "x": "필자의 iPhone은 A14 Bionic에 4GB RAM뿐이지만, LM Studio의 LM Link가 PC의 RTX 4070 Ti Super에 모델을 올리고 암호화된 연결로 휴대폰에 넘겨준다. QAT Q4_0 빌드는 16K 컨텍스트에서 16GB VRAM에 들어가지 않아 여덟 개 레이어의 전문가를 32GB DDR5로 옮겼다. 그래도 초당 약 75토큰이 나온다."
+        },
+        {
+          "t": "p",
+          "x": "MSI의 중국어 간체 메인보드 설명서를 주자 Siri는 웹 링크 세 개를 내놓았고, Apple Translate는 unbuffered 메모리를 \"non-cache\" 메모리로 옮겼다. Gemma는 그 문구를 제대로 옮겼고 DPC와 rank 표기까지 풀어 줬다."
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "명세서에서 자동이체 내역을 정리한 Gemma"
+        },
+        {
+          "t": "p",
+          "x": "은행 명세서 PDF를 주자 Gemma는 모든 자동이체를 가맹점, 날짜, 금액과 함께 정확히 뽑아냈다. 파일은 휴대폰과 PC 사이만 오갔다. Siri는 Apple Cash 얘기로 알아들었다. \"iPhone에서 Gemma 4를 찾는 만큼 Siri에 손을 뻗은 적은 한 번도 없었다.\""
+        }
+      ]
+    },
+    "gadgets/mercedes-meta-glasses-car": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+          "cap": "스마트 글라스를 쓴 두 사람이 탄 Mercedes 차량 실내 위에 Meta 로고가 놓여 있다."
+        },
+        {
+          "t": "p",
+          "x": "Mercedes-Benz가 Meta와 함께 AI-powered 스마트 글라스를 차량에 통합한다. 새 기능은 2027년 초부터 나오고, Mercedes-Benz는 Meta의 스마트 글라스를 차량 경험에 직접 엮는 첫 자동차 제조사가 된다."
+        },
+        {
+          "t": "p",
+          "x": "운전자는 어떤 소리를 스마트 글라스로 듣고 어떤 소리를 차량 스피커로 들을지 고를 수 있다. 내비게이션 안내, Mercedes-Benz Virtual Assistant와의 대화, 메시지, 개인 통화는 모두 글라스로 보낼 수 있고, 음악과 라디오는 계속 스피커로 나온다. 통화 도중에도 인포테인먼트 시스템에서 글라스와 차량 스피커를 바꿔 가며 쓴다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+          "cap": "뒷좌석에서 본 모습. 선글라스를 쓴 운전자와 조수석 탑승자가 Mercedes를 타고 가로수길을 달린다."
+        },
+        {
+          "t": "p",
+          "x": "이 기능은 CLA, GLA, GLB, 전기 C-Class, 전기 GLC, Mercedes-AMG GT 4-Door Coupé, VLE, EQS, GLE, GLS, S-Class 등 MB.OS 탑재 차량에 먼저 적용된 뒤 전 세계로 차츰 넓어진다. Meta의 웨어러블 부문 VP인 Alex Himel은 자동차가 흔히 여럿이 함께 쓰는 공간이라고 짚었다. 당분간 협력의 무게는 AI-powered 주행 기능보다 오디오 쪽에 실린다."
+        }
+      ]
+    },
+    "gadgets/recomputer-rk3576-npu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+          "cap": "핀 방열판 위에 냉각 팬을 얹은 Seeed Studio reComputer RK3576 I/O 보드"
+        },
+        {
+          "t": "p",
+          "x": "Seeed Studio가 새 싱글보드 컴퓨터 reComputer RK3576을 여러 버전으로 내놓았다. 실체는 컴퓨트 모듈인데, Dev Kit에는 짝이 맞는 캐리어 보드가 함께 들어 있다."
+        },
+        {
+          "t": "p",
+          "x": "모듈에는 Rockchip RK3576이 들어간다. 이 칩은 Cortex-A72 코어 네 개와 Cortex-A53 코어 네 개, 6 TOPS급 NPU를 품었는데, 이 수치는 걸러서 봐야 한다. 작은 증류형 LLMs도 돌린다지만 실제로는 이미지 분석 모델 쪽이 더 쓸모 있어 보인다. RAM은 4 또는 8 GB, eMMC는 32 또는 64 GB이며, Dev Kit는 RK1820 가속기 카드와 함께 주문할 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+          "cap": "작은 컴퓨트 모듈의 크기는 55 × 40 mm (2.17 × 1.57 in)다"
+        },
+        {
+          "t": "p",
+          "x": "I/O 보드는 PoE를 선택할 수 있는 Gigabit Ethernet, USB 3.0과 2.0, USB-C 영상 출력, MIPI DSI와 CSI, microSD, 단일 PCIe 2.1 레인으로 연결되는 M.2 2280 슬롯, 팬 헤더, GPIO를 갖췄다. Dev Kit는 $219, 모듈만은 $115부터다. 배송은 아직 중국 안에서만 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+          "cap": "캐리어 보드는 Gigabit Ethernet, HDMI 2.1, M.2 슬롯 등 다양한 연결 단자를 갖췄다"
+        }
+      ]
+    },
+    "gadgets/qualcomm-ai-coprocessor-mwc27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+          "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 레퍼런스 기기와 칩"
+        },
+        {
+          "t": "p",
+          "x": "Qualcomm CEO Cristiano Amon은 UBS Global Technology and AI Conference에서 2027년 3월 Mobile World Congress에서 AI 코프로세서를 발표하겠다고 밝혔다. 폰과 태블릿에 들어가는 보조 칩으로, 아직 자세히 공개되지 않은 가속기와 고대역폭 연산(HBC) 기능을 갖춘다. HBC는 연산 능력을 메모리 가까이 두는 방식이라 성능과 효율, 지연 시간이 나아질 전망이다."
+        },
+        {
+          "t": "p",
+          "x": "“이 코프로세서를 만든 건(sic) AI 코프로세서를 원한다는 기업들이 있기 때문입니다. 실은 프런티어 기업들이 제게 2028년까지 폰 폼팩터에서 하루 종일 가는 배터리로 100 billion 개 파라미터 모델을 돌려야 한다고 말합니다.”"
+        },
+        {
+          "t": "p",
+          "x": "“이것이 클라우드에서 무언가를 빼앗는 것은 아닙니다. 클라우드는 계속 성장하겠지만, 여러분 대신 폰을 조작해 주는 에이전트가 돌아가게 됩니다”라고 Amon은 설명했다. 지금 Mac Mini로 AI 오케스트레이션 등 에이전트 작업을 돌리는 사람들도 앞으로는 이를 폰에서 처리하게 될 것이라는 뜻도 내비쳤다."
+        },
+        {
+          "t": "p",
+          "x": "Snapdragon 8 Elite Extreme Gen 6은 최대 30-billion 개 파라미터의 Mixture-Of-Experts AI 모델을 지원한다. 100-billion-parameter 모델을 적정한 성능과 효율로 돌리는 코프로세서라면 큰 폭의 업그레이드가 될 만하다."
+        }
+      ]
     }
   }
 }

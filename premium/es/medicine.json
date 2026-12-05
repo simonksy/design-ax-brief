@@ -6818,6 +6818,137 @@
           "x": "En Cedars-Sinai, que integró la plataforma con Epic en mayo, más del 60% de las consultas a OpenEvidence se basan ya en evidencia contextual del EHR, apenas seis meses después del lanzamiento."
         }
       ]
+    },
+    "medicine/mit-kaiser-pregnancy-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Un equipo de la Abdul Latif Jameel Clinic for Machine Learning in Health del MIT y de Kaiser Permanente Northern California exploró si la inteligencia artificial (AI) podría detectar con más precisión el riesgo para las madres durante el embarazo, y publicó los primeros hallazgos en Nature Communications Health."
+        },
+        {
+          "t": "p",
+          "x": "El modelo se entrenó con datos de Kaiser Permanente Northern California de más de 400,000 embarazos a lo largo de 10 años, que abarcan siete categorías de riesgo: preeclampsia, hipertensión gestacional, diabetes gestacional, parto prematuro, muerte fetal, desprendimiento de placenta y bebé pequeño para la edad gestacional. Los hallazgos se validaron con un conjunto de datos más pequeño del proyecto “All of Us” de los NIH."
+        },
+        {
+          "t": "p",
+          "x": "Los autores encontraron que la monitorización constante de la presión arterial puede aumentar de forma significativa la capacidad de predicción, y que predecir la diabetes gestacional, la preeclampsia y la hipertensión gestacional podría tener impacto clínico y ser económicamente viable. Algunos datos subestimaron las complicaciones en subgrupos de la población, como la hipertensión gestacional en mujeres negras."
+        },
+        {
+          "t": "p",
+          "x": "El modelo inicial aún no está listo para las consultas médicas; Marzyeh Ghassemi espera que la siguiente fase pueda incluir un ensayo clínico dentro de un sistema hospitalario."
+        }
+      ]
+    },
+    "medicine/llm-trial-recruitment-narratives": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+          "cap": "Fig. 1"
+        },
+        {
+          "t": "p",
+          "x": "Los ensayos clínicos son la principal vía para probar nuevos tratamientos, pero muchos fracasan porque no logran reclutar suficientes sujetos. Los investigadores revisan manualmente los historiales de los pacientes para identificar sujetos, un proceso lento y laborioso. Este estudio busca desarrollar modelos de lenguaje grandes que ayuden a cribar sujetos a partir de narrativas clínicas."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores compararon tres estrategias para mitigar el problema “Lost in the Middle” de los LLMs en documentos largos: el contexto largo original, el resumen extractivo basado en reconocimiento de entidades nombradas y la generación aumentada por recuperación (RAG), evaluadas con el conjunto de datos de referencia 2018 n2c2 Track 1."
+        },
+        {
+          "t": "p",
+          "x": "MedGemma-27B-it con RAG logró la mejor puntuación micro-F1, del 91.2%. Frente al uso de las notas completas, reduce la latencia por decisión en un 47% y el total de GPU-hours en un 61%. Los autores concluyen que los LLMs generativos con RAG pueden ayudar al reclutamiento para ensayos clínicos, y que su adopción real debe considerar tanto la eficiencia como el coste de cómputo."
+        }
+      ]
+    },
+    "medicine/darpa-triage-challenge-robots": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+          "cap": "Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "El DARPA Triage Challenge pidió a los equipos construir drones y robots terrestres capaces de encontrar víctimas, evaluar sus lesiones y ayudar a los sanitarios humanos a decidir a quién salvar primero. El gran premio de $1.5 million fue para RoboScout, un equipo de la University of Maryland que combinó drones propios con tres perros robot Spot de Boston Dynamics. La final se celebró en Disaster City, cerca de College Station, Texas, del 5 al 13 de noviembre de 2026."
+        },
+        {
+          "t": "p",
+          "x": "Los drones cartografían la escena con marcadores de colores para cada víctima; los perros Spot buscan dentro de edificios y bajo vehículos. Un perro lee la frecuencia cardiaca a partir de fluctuaciones del tono de piel con una cámara 4K desde dos metros de distancia. Todo se envía a la AI de triaje del equipo, Morty, entrenada con estadísticas reales de traumatismos."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+          "cap": "Los robots trabajaron junto a sanitarios humanos durante la competición. Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "RoboScout y sus sanitarios encontraron a todas las víctimas; los sanitarios que trabajaron solos hallaron solo cerca de la mitad. El equipo usó control manual durante casi el 40 por ciento de cada recorrido. “La supervisión humana es necesaria, incluso para la operación autónoma”, dijo Derek Paley."
+        }
+      ]
+    },
+    "medicine/mayo-cholangio-rna-subtyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+          "cap": "Getty"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores de Mayo Clinic desarrollaron un método para clasificar subtipos moleculares del colangiocarcinoma, o cáncer de vías biliares, un enfoque que podría facilitar a los investigadores el estudio de grupos más grandes de pacientes y el descubrimiento de terapias más eficaces. El estudio se publicó en Mayo Clinic Proceedings."
+        },
+        {
+          "t": "p",
+          "x": "En el estudio de prueba de concepto, con datos tumorales de 249 pacientes tratados en Mayo Clinic y en la Fudan University de China, el modelo utilizó 20 mediciones de RNA para aproximar los tipos tumorales de colangiocarcinoma identificados previamente con más de 35,000 mediciones moleculares. El modelo alcanzó una precisión de cerca del 84%."
+        },
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+          "cap": "Rory Smoot, M.D."
+        },
+        {
+          "t": "p",
+          "x": "“Queríamos desarrollar un método que ayudara a simplificar y compartir esta información existente entre instituciones”, afirma el autor principal, Rory Smoot, M.D. El método necesita más validación antes de que los investigadores puedan determinar si puede usarse ampliamente entre instituciones de investigación."
+        }
+      ]
+    },
+    "medicine/cambridge-kidney-ct-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+          "cap": "Los investigadores afirmaron que la herramienta de AI “podría hacer viable buscar cánceres de riñón de forma oportunista cuando las personas ya se hacen escáneres por otros motivos”."
+        },
+        {
+          "t": "p",
+          "x": "Una nueva herramienta de inteligencia artificial (AI) puede detectar el cáncer de riñón antes de que aparezcan síntomas, según los investigadores. Unas 14,500 personas reciben este diagnóstico cada año en el UK, pero hoy no existe una herramienta de cribado para identificarlo; el 87% de las personas no presenta síntomas."
+        },
+        {
+          "t": "p",
+          "x": "Científicos de la University of Cambridge dijeron haber desarrollado una herramienta de AI que identificó todos los casos de cáncer de riñón en los CT realizados durante un ensayo. Los médicos suelen usar CT con contraste, que requiere inyectar un tinte, pero la nueva herramienta identificó correctamente los cánceres renales en CT normales, lo que hace el proceso más rápido y barato."
+        },
+        {
+          "t": "p",
+          "x": "Según la investigación publicada en Nature Health, la herramienta se entrenó con 1,300 CT y luego se probó con los escáneres de 3,999 personas sin síntomas. Trece tenían cáncer de riñón, y la AI identificó correctamente los 13 casos."
+        },
+        {
+          "t": "p",
+          "x": "Dr Zeyu Gao, del Early Cancer Institute, afirmó: “La mayoría de los cánceres de riñón tempranos son silenciosos, lo que los hace difíciles de detectar en una fase inicial, pero nuestro enfoque muestra que la AI puede ayudar a encontrarlos antes de que sea demasiado tarde”."
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+          "cap": "Dr Mireia Crispin-Ortuzar señaló que en el futuro los escáneres por otros problemas de salud podrían servir también como escáneres renales."
+        },
+        {
+          "t": "p",
+          "x": "Prof Grant Stewart dijo que usar la AI como herramienta de triaje “permite a los médicos centrarse en los escáneres en los que se sospecha un cáncer”, mientras que Kidney Cancer UK indicó que se necesita más validación antes de una adopción más amplia."
+        }
+      ]
     }
   }
 }

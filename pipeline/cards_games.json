@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "games",
   "cards": [
     {
-      "id": "games-ck3-ai-events-rewrite",
+      "id": "activision-qa-union-ai-contract",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-written 장면\nCK3 디렉터 책임 인정",
-      "body": "Paradox가 Silk and Silver의 AI-assisted 장면을 고친다.",
-      "mini_headline": "Crusader Kings 3, AI 이벤트 다시 쓴다",
+      "headline": "Activision QA\n노조, AI 안전장치 확보",
+      "body": "Activision QA 노조가 임금 인상·AI 안전장치 담은 첫 계약을 비준했다.",
+      "mini_headline": "Activision QA 노조, AI 안전장치 확보",
       "tool": "Games",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+      "source": "Rock Paper Shotgun",
+      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -19,179 +19,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-            "cap": "Crusader Kings 3"
+            "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "cap": "이미지 출처: Activision"
           },
           {
             "t": "p",
-            "x": "Crusader Kings 3의 Silk and Silver 업데이트에 AI로 쓴 이벤트 일부가 섞여 배포되자 플레이어들이 반발했다. 게임 디렉터 Alexander Oltner는 해당 장면이 자기 몫이었다며 이를 삭제하고, 앞으로 나올 업데이트는 개발자 여러 명이 검토하겠다고 밝혔다."
+            "x": "Call of Duty 개발사 Activision의 QA 노조원들이 2년간의 협상 끝에 첫 노조 계약을 비준했다. 협약은 품질 보증(QA) 테스터 260명 이상에게 적용되며 임금 인상 보장과 의무 초과근무 제한을 담았다."
           },
           {
             "t": "p",
-            "x": "\"다만 이 몇 개의 이벤트는 제가 썼고, 그 과정에서 아이디어를 얻고 표현을 제안받는 데 AI를 썼다\"고 그는 적었다. 그가 승인하면 그걸로 끝이었기에 이 이벤트들은 검토를 마친 것으로 처리됐고, 누구의 눈도 다시 거치지 않았다. \"제 개인적인 글 취향이 AI 텍스트의 느낌과 매우 가깝다\"는 점도 작용해, 그는 AI-suggested 문구를 필요 이상으로 많이 통과시켰다."
+            "x": "계약에는 정당한 사유 없는 징계·해고를 막는 보호 장치와 공식 고충 처리 절차, 정리해고 시 재고용 권리, “직장 내 일방적 AI 도입에 대한 안전장치”도 들어갔다. 통신노동자연맹(Communications Workers of America, CWA)이 보도자료로 밝힌 내용이다. 노조는 “계약 협상이 교착에 빠지자 노동자들은 압도적 찬성으로 파업을 승인했다. 노동자들이 계약을 확보한 만큼 파업은 피하게 됐다”고 밝혔다."
           },
           {
             "t": "p",
-            "x": "\"제 잘못이다\"라고 Oltner는 말했다. 그가 쓴 이벤트는 전부 다른 디자이너가 새로 써서 크리스마스 전에 바꿔 넣고, 앞으로 나오는 내용은 모두 \"팀원 여러 명이 검토\"한다."
+            "x": "테스터들은 2024년 Activision Quality Assurance United-CWA라는 이름으로 노조를 결성했고, 당시 조합원은 약 600명이었다. 교섭위원이자 QA 기능 테스터인 Emily Danko는 “우리 일 없이는 성공할 수 없는 업계에서 QA 노동자들은 너무 오랫동안 뒷전 취급을 받아 왔다”고 말했다."
           },
           {
             "t": "p",
-            "x": "스튜디오는 엔진 코드와 버그 수정에 여전히 AI를 쓴다. 다만 \"확고한 규칙\" 하나만은 지킨다. \"게임 속 모든 콘텐츠 하나하나에 사람이 책임을 진다.\""
+            "x": "Blizzard, ZeniMax, Raven Software 등 Microsoft 게임 부문 곳곳에서 CWA 계열(CWA-affiliated) 노조가 계약을 비준했다. 그사이 Microsoft는 여러 차례에 나눠 모두 3200명을 감원하는 중이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Crusader Kings 3 director\nowns AI-written scenes",
-          "body": "Paradox's director says AI-assisted events in the Silk and Silver update fell short and will be rewritten.",
-          "mini_headline": "Crusader Kings 3\nrewrites AI events",
+          "headline": "Activision QA union wins\nAI guardrails in first contract",
+          "body": "Activision's unionised QA workers ratified a first contract with pay rises, crunch limits and AI guardrails.",
+          "mini_headline": "Activision QA union wins AI guardrails",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crusader Kings 3"
+                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "Image credit: Activision"
               },
               {
                 "t": "p",
-                "x": "Crusader Kings 3's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the playerbase. Game director Alexander Oltner has said the scenes were handled by him, they're being removed, and future updates will be reviewed by several developers."
+                "x": "Unionised QA workers at Call of Duty makers Activision have voted to ratify their first union contract after two years of negotiations. The collective bargaining agreement will apply to more than 260 quality assurance testers, locking in guaranteed pay rises and limitations on mandatory overtime."
               },
               {
                 "t": "p",
-                "x": "\"For this handful of events, however, the writing was mine, and I used AI along the way to help with ideation and to suggest phrasings,\" he wrote. Because his sign-off is final, the events were treated as reviewed and never got a second pair of eyes. \"My personal taste in writing is very close to how a lot of AI text sounds,\" so he let more AI-suggested fragments through than he should have."
+                "x": "Just cause protections, formal grievances processes, recall rights in the event of any layoffs, and \"guardrails on unilateral AI implementations in the workplace\" round out the contract, which the Communications Workers of America (CWA) outlined in a press release. \"When contract negotiations stalled, workers overwhelmingly voted to authorise a strike. Now that workers have secured a contract, a strike has been averted,\" the union wrote."
               },
               {
                 "t": "p",
-                "x": "\"This is my fault,\" Oltner said. All of his events will be rewritten by other designers and replaced before Christmas, and everything will be \"reviewed by multiple members of the team\" in future."
+                "x": "The testers unionised in 2024 as Activision Quality Assurance United-CWA, with around 600 members on formation. \"For far too long, QA workers have been treated as an afterthought in an industry that depends on our work to succeed,\" said bargaining committee member and QA functional tester Emily Danko."
               },
               {
                 "t": "p",
-                "x": "The studio still uses AI for engine code and bug fixing, but keeps one \"firm rule\": \"A human is responsible for every single piece of content in the game.\""
+                "x": "CWA-affiliated unions have ratified contracts across Microsoft's gaming division, including at Blizzard, ZeniMax and Raven Software, while Microsoft is laying off a total of 3200 staff in multiple rounds of cuts."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI-written 장면\nCK3 디렉터 책임 인정",
-          "body": "Paradox가 Silk and Silver의 AI-assisted 장면을 고친다.",
-          "mini_headline": "Crusader Kings 3, AI 이벤트 다시 쓴다",
+          "headline": "Activision QA\n노조, AI 안전장치 확보",
+          "body": "Activision QA 노조가 임금 인상·AI 안전장치 담은 첫 계약을 비준했다.",
+          "mini_headline": "Activision QA 노조, AI 안전장치 확보",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crusader Kings 3"
+                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "이미지 출처: Activision"
               },
               {
                 "t": "p",
-                "x": "Crusader Kings 3의 Silk and Silver 업데이트에 AI로 쓴 이벤트 일부가 섞여 배포되자 플레이어들이 반발했다. 게임 디렉터 Alexander Oltner는 해당 장면이 자기 몫이었다며 이를 삭제하고, 앞으로 나올 업데이트는 개발자 여러 명이 검토하겠다고 밝혔다."
+                "x": "Call of Duty 개발사 Activision의 QA 노조원들이 2년간의 협상 끝에 첫 노조 계약을 비준했다. 협약은 품질 보증(QA) 테스터 260명 이상에게 적용되며 임금 인상 보장과 의무 초과근무 제한을 담았다."
               },
               {
                 "t": "p",
-                "x": "\"다만 이 몇 개의 이벤트는 제가 썼고, 그 과정에서 아이디어를 얻고 표현을 제안받는 데 AI를 썼다\"고 그는 적었다. 그가 승인하면 그걸로 끝이었기에 이 이벤트들은 검토를 마친 것으로 처리됐고, 누구의 눈도 다시 거치지 않았다. \"제 개인적인 글 취향이 AI 텍스트의 느낌과 매우 가깝다\"는 점도 작용해, 그는 AI-suggested 문구를 필요 이상으로 많이 통과시켰다."
+                "x": "계약에는 정당한 사유 없는 징계·해고를 막는 보호 장치와 공식 고충 처리 절차, 정리해고 시 재고용 권리, “직장 내 일방적 AI 도입에 대한 안전장치”도 들어갔다. 통신노동자연맹(Communications Workers of America, CWA)이 보도자료로 밝힌 내용이다. 노조는 “계약 협상이 교착에 빠지자 노동자들은 압도적 찬성으로 파업을 승인했다. 노동자들이 계약을 확보한 만큼 파업은 피하게 됐다”고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "\"제 잘못이다\"라고 Oltner는 말했다. 그가 쓴 이벤트는 전부 다른 디자이너가 새로 써서 크리스마스 전에 바꿔 넣고, 앞으로 나오는 내용은 모두 \"팀원 여러 명이 검토\"한다."
+                "x": "테스터들은 2024년 Activision Quality Assurance United-CWA라는 이름으로 노조를 결성했고, 당시 조합원은 약 600명이었다. 교섭위원이자 QA 기능 테스터인 Emily Danko는 “우리 일 없이는 성공할 수 없는 업계에서 QA 노동자들은 너무 오랫동안 뒷전 취급을 받아 왔다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "스튜디오는 엔진 코드와 버그 수정에 여전히 AI를 쓴다. 다만 \"확고한 규칙\" 하나만은 지킨다. \"게임 속 모든 콘텐츠 하나하나에 사람이 책임을 진다.\""
+                "x": "Blizzard, ZeniMax, Raven Software 등 Microsoft 게임 부문 곳곳에서 CWA 계열(CWA-affiliated) 노조가 계약을 비준했다. 그사이 Microsoft는 여러 차례에 나눠 모두 3200명을 감원하는 중이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-written場面\nCK3監督が責任を認める",
-          "body": "ParadoxはSilk and SilverのAI-assistedイベントを書き直す。",
-          "mini_headline": "Crusader Kings 3、AIイベントを書き直し",
+          "headline": "Activision QA\n労組、初契約でAI歯止め",
+          "body": "Activision QA労組が、賃上げやAIの歯止めを盛り込んだ初の労働協約を批准した。",
+          "mini_headline": "Activision QA労組がAIの歯止めを獲得",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crusader Kings 3"
+                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "画像提供：Activision"
               },
               {
                 "t": "p",
-                "x": "Crusader Kings 3のSilk and Silverアップデートは、AIを使って書かれたイベントを一部含んだまま最近公開され、プレイヤーの反発を招いた。ゲームディレクターのAlexander Oltnerは、該当する場面は自身が担当したものであり、削除したうえで今後のアップデートは複数の開発者がレビューすると述べた。"
+                "x": "Call of Dutyを手がけるActivisionのQA労働者による労働組合は、2年にわたる交渉を経て、初の労働協約を批准する投票を行った。この団体協約は260人を超える品質保証テスターに適用され、賃上げの保証と強制的な時間外労働の制限が盛り込まれている。"
               },
               {
                 "t": "p",
-                "x": "「ただ、この数件のイベントは私が書いたもので、その過程でアイデア出しや言い回しの提案にAIを使った」と彼は記した。彼の承認が最終判断であるため、これらのイベントはレビュー済みとして扱われ、別の目による確認を経なかった。「私個人の文章の好みは、多くのAIテキストの響きにとても近い」ため、彼は本来よりも多くのAI-suggestedな断片を通してしまったという。"
+                "x": "正当な理由のない処分からの保護、正式な苦情処理手続き、レイオフ時の再雇用権、そして「職場における一方的なAI導入に対する歯止め」も協約に含まれる。通信労働者組合（Communications Workers of America、CWA）がプレスリリースで概要を明らかにした。組合は「契約交渉が行き詰まった際、労働者は圧倒的多数でストライキ権の承認に投票した。労働者が契約を勝ち取ったことで、ストライキは回避された」と記している。"
               },
               {
                 "t": "p",
-                "x": "「これは私の責任だ」とOltnerは語った。彼のイベントはすべて他のデザイナーが書き直し、クリスマス前に差し替える。今後はすべてが「チームの複数のメンバーによってレビュー」される。"
+                "x": "テスターたちは2024年にActivision Quality Assurance United-CWAとして組合を結成し、結成時の組合員は約600人だった。交渉委員でQA機能テスターのEmily Danko氏は「私たちの仕事なしには成功できない業界で、QA労働者はあまりにも長い間、後回しにされてきた」と語った。"
               },
               {
                 "t": "p",
-                "x": "スタジオはエンジンのコードやバグ修正にはいまもAIを使っているが、一つの「確固たるルール」を守っている。「ゲーム内のあらゆるコンテンツの一つ一つに、人間が責任を負う」。"
+                "x": "CWA系（CWA-affiliated）の組合は、Blizzard、ZeniMax、Raven SoftwareなどMicrosoftのゲーム部門全体で協約を批准している。一方でMicrosoftは複数回にわたり、計3200人の人員削減を進めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-written 场景\nCK3总监承担责任",
-          "body": "Paradox总监称Silk and Silver的AI-assisted事件将重写。",
-          "mini_headline": "Crusader Kings 3 重写AI事件",
+          "headline": "Activision QA\n工会首份合同纳入AI护栏",
+          "body": "Activision QA工会批准首份合同，涵盖加薪、加班限制与AI护栏。",
+          "mini_headline": "Activision QA工会赢得AI护栏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crusader Kings 3"
+                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "图片来源：Activision"
               },
               {
                 "t": "p",
-                "x": "Crusader Kings 3的Silk and Silver更新近日上线，其中部分事件是用AI撰写的，引发玩家群体不满。游戏总监Alexander Oltner表示，这些场景由他本人负责，现正予以移除，今后的更新将由多名开发者审阅。"
+                "x": "《Call of Duty》开发商Activision的QA工会成员经过两年谈判，投票批准了首份工会合同。该集体谈判协议将适用于260多名质量保证测试员，确保加薪并限制强制加班。"
               },
               {
                 "t": "p",
-                "x": "“不过，这几个事件是我写的，过程中我借助AI来构思并建议措辞，”他写道。由于他的签字即为最终审批，这些事件被视为已审阅，从未经过第二个人把关。“我个人的写作品味与许多AI文本的语感非常接近”，因此他放进了比应有程度更多的AI-suggested片段。"
+                "x": "合同还包括正当理由保护、正式申诉程序、裁员时的召回权，以及“对工作场所单方面引入AI的护栏”。通信工人协会（Communications Workers of America，CWA）在新闻稿中概述了上述内容。工会写道：“合同谈判陷入僵局时，工人以压倒性多数投票授权罢工。如今工人已争取到合同，罢工得以避免。”"
               },
               {
                 "t": "p",
-                "x": "“这是我的错，”Oltner说。他写的所有事件都将由其他设计师重写，并在圣诞节前替换；今后所有内容都将“由团队多名成员审阅”。"
+                "x": "这些测试员于2024年以Activision Quality Assurance United-CWA的名义组建工会，成立时约有600名成员。谈判委员会成员、QA功能测试员Emily Danko表示：“在一个依赖我们的工作才能成功的行业里，QA员工长期以来一直被当作可有可无的角色。”"
               },
               {
                 "t": "p",
-                "x": "工作室仍将AI用于引擎代码和修复漏洞，但坚守一条“硬性规定”：“游戏中的每一项内容都由人来负责。”"
+                "x": "CWA下属（CWA-affiliated）工会已在Microsoft游戏部门多处批准合同，包括Blizzard、ZeniMax和Raven Software；与此同时，Microsoft正分多轮裁员，总计3200人。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Director de Crusader Kings 3\nasume escenas AI-written",
-          "body": "El director de Paradox afirma que los eventos AI-assisted de Silk and Silver no dieron la talla y serán reescritos.",
-          "mini_headline": "Crusader Kings 3 reescribe eventos de AI",
+          "headline": "Sindicato QA de Activision\nlogra límites a la IA",
+          "body": "El sindicato de QA de Activision ratificó su primer convenio, con alzas salariales, menos crunch y límites a la IA.",
+          "mini_headline": "El sindicato QA de Activision logra límites a la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crusader Kings 3"
+                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "Crédito de la imagen: Activision"
               },
               {
                 "t": "p",
-                "x": "La actualización Silk and Silver de Crusader Kings 3 se publicó hace poco con algunos eventos escritos con AI, lo que provocó el rechazo de la comunidad de jugadores. El director del juego, Alexander Oltner, ha dicho que esas escenas estuvieron a su cargo, que se están retirando y que las futuras actualizaciones serán revisadas por varios desarrolladores."
+                "x": "Los trabajadores sindicados de QA de Activision, creadora de Call of Duty, han votado a favor de ratificar su primer convenio sindical tras dos años de negociaciones. El convenio colectivo se aplicará a más de 260 probadores de control de calidad y garantiza subidas salariales y límites a las horas extra obligatorias."
               },
               {
                 "t": "p",
-                "x": "\"En este puñado de eventos, sin embargo, la escritura fue mía, y usé AI durante el proceso para ayudarme a generar ideas y sugerir formulaciones\", escribió. Como su visto bueno es definitivo, los eventos se dieron por revisados y nunca pasaron por otra mirada. \"Mi gusto personal al escribir se parece mucho a cómo suena gran parte del texto de AI\", así que dejó pasar más fragmentos AI-suggested de los que debía."
+                "x": "Completan el convenio las protecciones frente a sanciones sin causa justificada, procedimientos formales de reclamación, derechos de readmisión en caso de despidos y \"salvaguardas frente a implantaciones unilaterales de IA en el lugar de trabajo\", según detalló en un comunicado la Communications Workers of America (CWA). \"Cuando las negociaciones se estancaron, los trabajadores votaron de forma abrumadora a favor de autorizar una huelga. Ahora que han asegurado un convenio, la huelga se ha evitado\", escribió el sindicato."
               },
               {
                 "t": "p",
-                "x": "\"Es culpa mía\", dijo Oltner. Todos sus eventos serán reescritos por otros diseñadores y sustituidos antes de Navidad, y en adelante todo será \"revisado por varios miembros del equipo\"."
+                "x": "Los probadores se sindicaron en 2024 como Activision Quality Assurance United-CWA, con unos 600 miembros al formarse. \"Durante demasiado tiempo, los trabajadores de QA han sido tratados como algo secundario en una industria que depende de nuestro trabajo para tener éxito\", afirmó Emily Danko, miembro del comité negociador y probadora funcional de QA."
               },
               {
                 "t": "p",
-                "x": "El estudio sigue usando AI para el código del motor y la corrección de errores, pero mantiene una \"regla firme\": \"Un humano es responsable de cada pieza de contenido del juego\"."
+                "x": "Sindicatos afiliados a CWA (CWA-affiliated) han ratificado convenios en toda la división de videojuegos de Microsoft, incluidos Blizzard, ZeniMax y Raven Software, mientras Microsoft despide a un total de 3200 empleados en varias rondas de recortes."
               }
             ]
           }
@@ -199,125 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI-written 장면\nCK3 디렉터가 책임 인정",
-          "body": "Paradox는 Silk and Silver의 AI-assisted 장면을 고친다.",
-          "mini_headline": "Crusader Kings 3, AI 이벤트 재작성",
+          "headline": "Activision QA\n노조, AI 안전장치 확보",
+          "body": "Activision QA 노조가 임금 인상·AI 안전장치 담은 첫 계약을 비준했다.",
+          "mini_headline": "Activision QA 노조, AI 안전장치 확보",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crusader Kings 3"
+                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "이미지 출처: Activision"
               },
               {
                 "t": "p",
-                "x": "Crusader Kings 3의 Silk and Silver 업데이트가 최근 AI로 쓴 이벤트 일부를 담은 채 배포되면서 플레이어들의 반발을 샀다. 게임 디렉터 Alexander Oltner는 해당 장면을 자신이 맡았으며, 이를 삭제하고 앞으로의 업데이트는 여러 개발자가 검토하겠다고 밝혔다."
+                "x": "Call of Duty 개발사 Activision의 QA 노조원들이 2년간의 협상 끝에 첫 노조 계약을 비준했다. 이 단체협약은 260명이 넘는 품질 보증(QA) 테스터에게 적용되며, 임금 인상 보장과 의무 초과근무 제한을 담았다."
               },
               {
                 "t": "p",
-                "x": "\"다만 이 몇 개의 이벤트는 제가 썼고, 그 과정에서 아이디어를 얻고 표현을 제안받는 데 AI를 썼다\"고 그는 적었다. 그의 승인이 최종 결정이기에 이 이벤트들은 검토를 마친 것으로 처리됐고, 다른 사람의 눈을 한 번 더 거치지 않았다. \"제 개인적인 글 취향이 AI 텍스트의 느낌과 매우 가깝다\"는 탓에, 그는 AI-suggested 문구를 마땅한 수준보다 더 많이 통과시켰다."
+                "x": "정당한 사유 없는 징계·해고로부터의 보호, 공식 고충 처리 절차, 정리해고 시 재고용 권리, 그리고 “직장 내 일방적 AI 도입에 대한 안전장치”도 계약에 포함됐다. 통신노동자연맹(Communications Workers of America, CWA)이 보도자료에서 밝힌 내용이다. 노조는 “계약 협상이 교착에 빠지자 노동자들은 압도적 찬성으로 파업을 승인했다. 노동자들이 계약을 확보한 만큼 파업은 피하게 됐다”고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "\"제 잘못이다\"라고 Oltner는 말했다. 그가 쓴 이벤트는 모두 다른 디자이너가 다시 써서 크리스마스 전에 교체하며, 앞으로는 모든 내용을 \"팀원 여러 명이 검토\"하게 된다."
+                "x": "테스터들은 2024년 Activision Quality Assurance United-CWA로 노조를 결성했으며, 결성 당시 조합원은 약 600명이었다. 교섭위원이자 QA 기능 테스터인 Emily Danko는 “우리 일 없이는 성공할 수 없는 업계에서 QA 노동자들은 너무 오랫동안 뒷전 취급을 받아 왔다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "스튜디오는 엔진 코드와 버그 수정에는 여전히 AI를 쓰지만, \"확고한 규칙\" 하나는 지킨다. \"게임 속 모든 콘텐츠 하나하나에 사람이 책임을 진다.\""
+                "x": "CWA 계열(CWA-affiliated) 노조들은 Blizzard, ZeniMax, Raven Software 등 Microsoft 게임 부문 전반에서 계약을 비준했다. 한편 Microsoft는 여러 차례에 걸쳐 총 3200명을 감원하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-written場面\nCK3監督が責任を認める",
-          "body": "ParadoxはSilk and SilverのAI-assistedイベントを書き直す。",
-          "mini_headline": "Crusader Kings 3、AIイベントを書き直し",
+          "headline": "Activision QA\n労組、初契約でAI歯止め",
+          "body": "Activision QA労組が、賃上げやAIの歯止めを盛り込んだ初の労働協約を批准した。",
+          "mini_headline": "Activision QA労組がAIの歯止めを獲得",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crusader Kings 3"
+                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "画像提供：Activision"
               },
               {
                 "t": "p",
-                "x": "Crusader Kings 3のSilk and Silverアップデートは、AIを使って書かれたイベントを一部含んだまま最近公開され、プレイヤーの反発を招いた。ゲームディレクターのAlexander Oltnerは、該当する場面は自身が担当したものであり、削除したうえで今後のアップデートは複数の開発者がレビューすると述べた。"
+                "x": "Call of Dutyを手がけるActivisionのQA労働者による労働組合は、2年にわたる交渉を経て、初の労働協約を批准する投票を行った。この団体協約は260人を超える品質保証テスターに適用され、賃上げの保証と強制的な時間外労働の制限が盛り込まれている。"
               },
               {
                 "t": "p",
-                "x": "「ただ、この数件のイベントは私が書いたもので、その過程でアイデア出しや言い回しの提案にAIを使った」と彼は記した。彼の承認が最終判断であるため、これらのイベントはレビュー済みとして扱われ、別の目による確認を経なかった。「私個人の文章の好みは、多くのAIテキストの響きにとても近い」ため、彼は本来よりも多くのAI-suggestedな断片を通してしまったという。"
+                "x": "正当な理由のない処分からの保護、正式な苦情処理手続き、レイオフ時の再雇用権、そして「職場における一方的なAI導入に対する歯止め」も協約に含まれる。通信労働者組合（Communications Workers of America、CWA）がプレスリリースで概要を明らかにした。組合は「契約交渉が行き詰まった際、労働者は圧倒的多数でストライキ権の承認に投票した。労働者が契約を勝ち取ったことで、ストライキは回避された」と記している。"
               },
               {
                 "t": "p",
-                "x": "「これは私の責任だ」とOltnerは語った。彼のイベントはすべて他のデザイナーが書き直し、クリスマス前に差し替える。今後はすべてが「チームの複数のメンバーによってレビュー」される。"
+                "x": "テスターたちは2024年にActivision Quality Assurance United-CWAとして組合を結成し、結成時の組合員は約600人だった。交渉委員でQA機能テスターのEmily Danko氏は「私たちの仕事なしには成功できない業界で、QA労働者はあまりにも長い間、後回しにされてきた」と語った。"
               },
               {
                 "t": "p",
-                "x": "スタジオはエンジンのコードやバグ修正にはいまもAIを使っているが、一つの「確固たるルール」を守っている。「ゲーム内のあらゆるコンテンツの一つ一つに、人間が責任を負う」。"
+                "x": "CWA系（CWA-affiliated）の組合は、Blizzard、ZeniMax、Raven SoftwareなどMicrosoftのゲーム部門全体で協約を批准している。一方でMicrosoftは複数回にわたり、計3200人の人員削減を進めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-written 场景\nCK3总监承担责任",
-          "body": "Paradox总监称Silk and Silver的AI-assisted事件将重写。",
-          "mini_headline": "Crusader Kings 3 重写AI事件",
+          "headline": "Activision QA\n工会首份合同纳入AI护栏",
+          "body": "Activision QA工会批准首份合同，涵盖加薪、加班限制与AI护栏。",
+          "mini_headline": "Activision QA工会赢得AI护栏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crusader Kings 3"
+                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "图片来源：Activision"
               },
               {
                 "t": "p",
-                "x": "Crusader Kings 3的Silk and Silver更新近日上线，其中部分事件是用AI撰写的，引发玩家群体不满。游戏总监Alexander Oltner表示，这些场景由他本人负责，现正予以移除，今后的更新将由多名开发者审阅。"
+                "x": "《Call of Duty》开发商Activision的QA工会成员经过两年谈判，投票批准了首份工会合同。该集体谈判协议将适用于260多名质量保证测试员，确保加薪并限制强制加班。"
               },
               {
                 "t": "p",
-                "x": "“不过，这几个事件是我写的，过程中我借助AI来构思并建议措辞，”他写道。由于他的签字即为最终审批，这些事件被视为已审阅，从未经过第二个人把关。“我个人的写作品味与许多AI文本的语感非常接近”，因此他放进了比应有程度更多的AI-suggested片段。"
+                "x": "合同还包括正当理由保护、正式申诉程序、裁员时的召回权，以及“对工作场所单方面引入AI的护栏”。通信工人协会（Communications Workers of America，CWA）在新闻稿中概述了上述内容。工会写道：“合同谈判陷入僵局时，工人以压倒性多数投票授权罢工。如今工人已争取到合同，罢工得以避免。”"
               },
               {
                 "t": "p",
-                "x": "“这是我的错，”Oltner说。他写的所有事件都将由其他设计师重写，并在圣诞节前替换；今后所有内容都将“由团队多名成员审阅”。"
+                "x": "这些测试员于2024年以Activision Quality Assurance United-CWA的名义组建工会，成立时约有600名成员。谈判委员会成员、QA功能测试员Emily Danko表示：“在一个依赖我们的工作才能成功的行业里，QA员工长期以来一直被当作可有可无的角色。”"
               },
               {
                 "t": "p",
-                "x": "工作室仍将AI用于引擎代码和修复漏洞，但坚守一条“硬性规定”：“游戏中的每一项内容都由人来负责。”"
+                "x": "CWA下属（CWA-affiliated）工会已在Microsoft游戏部门多处批准合同，包括Blizzard、ZeniMax和Raven Software；与此同时，Microsoft正分多轮裁员，总计3200人。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Director de Crusader Kings 3\nasume escenas AI-written",
-          "body": "El director de Paradox afirma que los eventos AI-assisted de Silk and Silver no dieron la talla y serán reescritos.",
-          "mini_headline": "Crusader Kings 3 reescribe eventos de AI",
+          "headline": "Sindicato QA de Activision\nlogra límites a la IA",
+          "body": "El sindicato de QA de Activision ratificó su primer convenio, con alzas salariales, menos crunch y límites a la IA.",
+          "mini_headline": "El sindicato QA de Activision logra límites a la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crusader Kings 3"
+                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+                "cap": "Crédito de la imagen: Activision"
               },
               {
                 "t": "p",
-                "x": "La actualización Silk and Silver de Crusader Kings 3 se publicó hace poco con algunos eventos escritos con AI, lo que provocó el rechazo de la comunidad de jugadores. El director del juego, Alexander Oltner, ha dicho que esas escenas estuvieron a su cargo, que se están retirando y que las futuras actualizaciones serán revisadas por varios desarrolladores."
+                "x": "Los trabajadores sindicados de QA de Activision, creadora de Call of Duty, han votado a favor de ratificar su primer convenio sindical tras dos años de negociaciones. El convenio colectivo se aplicará a más de 260 probadores de control de calidad y garantiza subidas salariales y límites a las horas extra obligatorias."
               },
               {
                 "t": "p",
-                "x": "\"En este puñado de eventos, sin embargo, la escritura fue mía, y usé AI durante el proceso para ayudarme a generar ideas y sugerir formulaciones\", escribió. Como su visto bueno es definitivo, los eventos se dieron por revisados y nunca pasaron por otra mirada. \"Mi gusto personal al escribir se parece mucho a cómo suena gran parte del texto de AI\", así que dejó pasar más fragmentos AI-suggested de los que debía."
+                "x": "Completan el convenio las protecciones frente a sanciones sin causa justificada, procedimientos formales de reclamación, derechos de readmisión en caso de despidos y \"salvaguardas frente a implantaciones unilaterales de IA en el lugar de trabajo\", según detalló en un comunicado la Communications Workers of America (CWA). \"Cuando las negociaciones se estancaron, los trabajadores votaron de forma abrumadora a favor de autorizar una huelga. Ahora que han asegurado un convenio, la huelga se ha evitado\", escribió el sindicato."
               },
               {
                 "t": "p",
-                "x": "\"Es culpa mía\", dijo Oltner. Todos sus eventos serán reescritos por otros diseñadores y sustituidos antes de Navidad, y en adelante todo será \"revisado por varios miembros del equipo\"."
+                "x": "Los probadores se sindicaron en 2024 como Activision Quality Assurance United-CWA, con unos 600 miembros al formarse. \"Durante demasiado tiempo, los trabajadores de QA han sido tratados como algo secundario en una industria que depende de nuestro trabajo para tener éxito\", afirmó Emily Danko, miembro del comité negociador y probadora funcional de QA."
               },
               {
                 "t": "p",
-                "x": "El estudio sigue usando AI para el código del motor y la corrección de errores, pero mantiene una \"regla firme\": \"Un humano es responsable de cada pieza de contenido del juego\"."
+                "x": "Sindicatos afiliados a CWA (CWA-affiliated) han ratificado convenios en toda la división de videojuegos de Microsoft, incluidos Blizzard, ZeniMax y Raven Software, mientras Microsoft despide a un total de 3200 empleados en varias rondas de recortes."
               }
             ]
           }
@@ -325,391 +325,401 @@
       }
     },
     {
-      "id": "openmoss-zeta-gta6-xbox",
-      "source_lang": "ja",
+      "id": "steam-ai-disclosure-surge",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "실제 콘솔로 GTA6 하는\nAI 'ZETA' 등장",
-      "body": "OpenMOSS ZETA는 화면만 보며 자작 컨트롤러로 콘솔판 GTA6를 한다.",
-      "mini_headline": "GTA6 하는 AI 'ZETA'",
+      "headline": "Steam AI 게임 급증\n신작 대부분은 외면받아",
+      "body": "올해 Steam AI 공개작은 12,573개, 신작 83%는 동접 10명 미만이다.",
+      "mini_headline": "Steam AI 저질 게임 500% 증가",
       "tool": "Games",
-      "source": "Game*Spark",
-      "url": "http://www.gamespark.jp/article/2026/12/04/175702.html",
-      "accent": "#0070f3",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
+      "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
         "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+            "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+            "cap": "SteamDB / Kotaku"
           },
           {
             "t": "p",
-            "x": "중국 오픈소스 AI 연구팀 OpenMOSS가 AAA 오픈월드 게임을 실시간으로 플레이하는 자율 에이전트 시스템 'ZETA(Zeroth Embodied Task Agent)'를 공개했다."
+            "x": "Steam에 쏟아지는 신작은 그 어느 때보다 많다. AI 사용을 공개한 게임도 갈수록 늘어난다. 그래 봐야 대부분은 어차피 아무도 플레이하지 않는다. 수치로 본 지금의 상황이다."
           },
           {
             "t": "p",
-            "x": "프로젝트 페이지와 공식 X 게시물에 따르면 개발팀은 『그랜드 테프트 오토 V』 플레이 녹화 영상 약 4,000시간 분량과 컨트롤러 조작 데이터를 학습에 썼다. 그 결과 보석상 강도 미션이나 높은 수배 단계에서 물 위로 달아나기 같은 다양한 과제를 해낸다고 한다. 긴 미션을 공략하는 모습은 시연 영상으로 공개됐다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+            "x": "SteamDB에 따르면 2021년 11월 Steam에 나온 신작은 961개였다. 2025년 11월에는 2,153개로 뛰었고, 2026년 10월에는 3,764개였다. 지난달은 5,820개로 1년 전의 3배에 가까웠다."
           },
           {
             "t": "p",
-            "x": "가장 큰 특징은 사람의 사고 과정을 본뜬 시스템 구조다. 고속 제어와 전략·기억, 2개의 시간축을 서로 잇는다. 사람처럼 게임 화면만 시각 정보로 받아들이고 게임패드 조작을 직접 내보낸다. 같은 기술로 『그랜드 테프트 오토 6』 공략에도 나섰는데, 총격전부터 낙하산 강하까지 해내는 플레이가 역시 시연 영상에 담겼다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+            "x": "Steam의 AI 콘텐츠 공개 규정이 적용된(AI-disclosed) 게임 수도 치솟았다. 2024년 2,217개, 2025년 4,676개에 이어 올해는 지금까지 나온 약 29,846개 가운데 12,573개다(GamesRadar 경유)."
           },
           {
             "t": "p",
-            "x": "『GTA6』는 아직 PC판이 없어서, 팀은 실제 Xbox 콘솔을 물리적으로 직접 조작하는 전용 컨트롤러 시스템까지 만들었다. 노는 데 진심인 신기술 'ZETA'의 소스 코드는 Github에 오픈소스로 올라와 있다."
+            "x": "Alinea Analytics 지적대로 매달 Steam에 새로 나오는 게임 대부분은 플레이어 손을 거의 타지 않는다. 시장 분석 책임자 Rhys Elliott는 “지난달 Steam에 출시된 게임, 데모, DLC 11,127개 가운데 동시에 10명 넘는 플레이어(동시 접속자, CCUs)를 모은 것은 1,925개(약 17퍼센트)뿐이었다”며 “나머지 83퍼센트는 10 CCUs를 넘기지 못했다”고 썼다."
+          },
+          {
+            "t": "p",
+            "x": "다만 저질 게임(slop) 홍수는 이미 Steam을 멈춰 세우고 있다. Steam은 매출에 비해 회사 규모가 작기로 유명하다. 신작 등록 신청이 기하급수적으로 늘자 적은 인력으로는 처리가 버거워졌다. 게임 출시가 늦어졌고 Steam Next Fest 한 회는 통째로 취소됐다. 민망한 일이다."
+          },
+          {
+            "t": "p",
+            "x": "최근 설문에서 이용자 60% 이상이 독점으로 여기는 PC 게임 마켓플레이스로서는 좋지 않은 상황이다. 탐색 대기열(discovery queue)로 비켜 갈 문제도 아니다. Valve가 결국 AI로 AI 문제를 풀려 할지도 모른다. 저질 게임은 저절로 사라지지 않는다."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "GTA6を実機で遊ぶ\nAI「ZETA」登場",
-          "body": "OpenMOSSのZETAは画面だけを見て、自作コントローラーで実機のGTA6を操作する。",
-          "mini_headline": "GTA6を遊ぶ\nAI「ZETA」",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
-              },
-              {
-                "t": "p",
-                "x": "中国のオープンソースAI研究チームOpenMOSSは、AAAオープンワールドゲームをリアルタイムにプレイ可能な自律型エージェントシステム「ZETA（Zeroth Embodied Task Agent）」を公開しました。"
-              },
-              {
-                "t": "p",
-                "x": "プロジェクトページおよび公式Xの投稿では、開発において約4,000時間分の『グランド・セフト・オート V』プレイ録画とコントローラー操作データが学習に使用されたといい、宝石店強盗ミッションの遂行や、水上での高手配度における逃走といった様々な課題が達成できるようになったとのこと。同作の長時間ミッションを攻略する様子がデモンストレーション映像として披露されています。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
-              },
-              {
-                "t": "p",
-                "x": "開発された技術の最大の特徴は人間の思考プロセスを模して作られたという高速制御と戦略・記憶の2つの時間軸を連携させたシステムで、人間と同じようにゲーム画面のみを視覚情報として受け取り、ゲームパッドの操作を直接出力しています。またさらなる試みとして、同技術を使っての『グランド・セフト・オート6』攻略が進行中です。こちらも銃撃戦にパラシュート降下までこなすプレイぶりがデモンストレーション映像にて確認できます。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
-              },
-              {
-                "t": "p",
-                "x": "PC版未発売の『GTA6』への移行にあたり、実機のXboxコンソールを物理的・直接的に操作するための専用コントローラーシステムも構築されたという遊びに本気な新技術「ZETA」はGithubにてオープンソースでそのソースコードが公開されています。"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "Meet ZETA, an AI that plays\nGTA6 on a real console",
-          "body": "OpenMOSS's ZETA sees only the screen and plays GTA6 on real hardware through a custom-built controller.",
-          "mini_headline": "ZETA, the AI that plays GTA6",
+          "headline": "Steam AI disclosures surge\nas most launches go unplayed",
+          "body": "Steam has 12,573 AI-disclosed games in 2026, and 83% of November's 11,127 launches never passed 10 concurrent players.",
+          "mini_headline": "Steam AI slop up 500 percent",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+                "cap": "SteamDB / Kotaku"
               },
               {
                 "t": "p",
-                "x": "OpenMOSS, a Chinese open-source AI research team, has released ZETA (Zeroth Embodied Task Agent), an autonomous agent system that can play AAA open-world games in real time."
+                "x": "Steam is flooded with more game releases than ever. An increasing number of them have AI disclosures. And most people aren’t playing them anyway. That’s the state of things according to the numbers."
               },
               {
                 "t": "p",
-                "x": "According to the project page and posts on its official X account, about 4,000 hours of Grand Theft Auto V gameplay recordings and controller input data were used for training, and the agent can now complete a range of tasks, such as carrying out a jewelry store heist mission and escaping over water at a high wanted level. Demonstration videos show it working through the game's long missions."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+                "x": "SteamDB shows listings for 961 new games released on Steam in November 2021. In November 2025, that number jumped to 2,153. In October 2026, it was 3,764. Last month, the number was 5,820, almost triple what it was a year ago."
               },
               {
                 "t": "p",
-                "x": "The technology's defining feature is a system said to be modeled on human thought processes, linking 2 timescales: fast control on one side, strategy and memory on the other. Like a human, it takes in only the game screen as visual information and outputs gamepad inputs directly. As a further experiment, work is underway to play Grand Theft Auto 6 with the same technology, and demonstration videos show it handling gunfights and even parachute jumps."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+                "x": "The number of games making use of Steam’s AI content disclosure rules has also skyrocketed. It was 2,217 games in 2024, and 4,676 in 2025. This year, it’s up to 12,573 so far out of the roughly 29,846 games released year-to-date (via GamesRadar)."
               },
               {
                 "t": "p",
-                "x": "For the move to GTA6, which has not been released on PC, the team also built a dedicated controller system to operate a real Xbox console physically and directly. ZETA, a new technology that takes play seriously, has its source code published as open source on Github."
+                "x": "As Alinea Analytics points out, most of the new games being released on Steam each month are hardly touched by players. “Of the 11,127 games, demos, and DLC that launched on Steam last month, only 1,925 (around 17 percent) managed to get over 10 players at the same time (concurrent players, or CCUs),” head of market analysis Rhys Elliott wrote. “The other 83 percent couldn’t get over 10 CCUs.”"
+              },
+              {
+                "t": "p",
+                "x": "But the slop is already grinding Steam to a halt. It’s a notoriously small company for the amount of revenue it generates, but the lean headcount is catching up with it as it struggles to process the exponential rise in new game submissions. Games are getting delayed and an entire Steam Next Fest has been canceled. It’s embarrassing."
+              },
+              {
+                "t": "p",
+                "x": "It’s a bad situation for a PC gaming marketplace that over 60 percent of users believe is a monopoly, according to a recent survey. It’s not one that Steam can discovery-queue its way around, either. Maybe Valve will end up trying to use AI to solve AI. The slop’s not going away on its own."
               }
             ]
           }
         },
         "ko": {
-          "headline": "실제 콘솔로 GTA6 하는\nAI 'ZETA' 등장",
-          "body": "OpenMOSS ZETA는 화면만 보며 자작 컨트롤러로 콘솔판 GTA6를 한다.",
-          "mini_headline": "GTA6 하는 AI 'ZETA'",
+          "headline": "Steam AI 게임 급증\n신작 대부분은 외면받아",
+          "body": "올해 Steam AI 공개작은 12,573개, 신작 83%는 동접 10명 미만이다.",
+          "mini_headline": "Steam AI 저질 게임 500% 증가",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+                "cap": "SteamDB / Kotaku"
               },
               {
                 "t": "p",
-                "x": "중국 오픈소스 AI 연구팀 OpenMOSS가 AAA 오픈월드 게임을 실시간으로 플레이하는 자율 에이전트 시스템 'ZETA(Zeroth Embodied Task Agent)'를 공개했다."
+                "x": "Steam에 쏟아지는 신작은 그 어느 때보다 많다. AI 사용을 공개한 게임도 갈수록 늘어난다. 그래 봐야 대부분은 어차피 아무도 플레이하지 않는다. 수치로 본 지금의 상황이다."
               },
               {
                 "t": "p",
-                "x": "프로젝트 페이지와 공식 X 게시물에 따르면 개발팀은 『그랜드 테프트 오토 V』 플레이 녹화 영상 약 4,000시간 분량과 컨트롤러 조작 데이터를 학습에 썼다. 그 결과 보석상 강도 미션이나 높은 수배 단계에서 물 위로 달아나기 같은 다양한 과제를 해낸다고 한다. 긴 미션을 공략하는 모습은 시연 영상으로 공개됐다."
+                "x": "SteamDB에 따르면 2021년 11월 Steam에 나온 신작은 961개였다. 2025년 11월에는 2,153개로 뛰었고, 2026년 10월에는 3,764개였다. 지난달은 5,820개로 1년 전의 3배에 가까웠다."
               },
+              {
+                "t": "p",
+                "x": "Steam의 AI 콘텐츠 공개 규정이 적용된(AI-disclosed) 게임 수도 치솟았다. 2024년 2,217개, 2025년 4,676개에 이어 올해는 지금까지 나온 약 29,846개 가운데 12,573개다(GamesRadar 경유)."
+              },
+              {
+                "t": "p",
+                "x": "Alinea Analytics 지적대로 매달 Steam에 새로 나오는 게임 대부분은 플레이어 손을 거의 타지 않는다. 시장 분석 책임자 Rhys Elliott는 “지난달 Steam에 출시된 게임, 데모, DLC 11,127개 가운데 동시에 10명 넘는 플레이어(동시 접속자, CCUs)를 모은 것은 1,925개(약 17퍼센트)뿐이었다”며 “나머지 83퍼센트는 10 CCUs를 넘기지 못했다”고 썼다."
+              },
+              {
+                "t": "p",
+                "x": "다만 저질 게임(slop) 홍수는 이미 Steam을 멈춰 세우고 있다. Steam은 매출에 비해 회사 규모가 작기로 유명하다. 신작 등록 신청이 기하급수적으로 늘자 적은 인력으로는 처리가 버거워졌다. 게임 출시가 늦어졌고 Steam Next Fest 한 회는 통째로 취소됐다. 민망한 일이다."
+              },
+              {
+                "t": "p",
+                "x": "최근 설문에서 이용자 60% 이상이 독점으로 여기는 PC 게임 마켓플레이스로서는 좋지 않은 상황이다. 탐색 대기열(discovery queue)로 비켜 갈 문제도 아니다. Valve가 결국 AI로 AI 문제를 풀려 할지도 모른다. 저질 게임은 저절로 사라지지 않는다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "SteamでAI開示作が急増\n新作の大半は遊ばれず",
+          "body": "SteamのAI開示作は今年12,573本、11月の新作83%は同接10人未満だった。",
+          "mini_headline": "SteamのAI粗製ゲーム、500%増",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+                "cap": "SteamDB / Kotaku"
               },
               {
                 "t": "p",
-                "x": "가장 큰 특징은 사람의 사고 과정을 본뜬 시스템 구조다. 고속 제어와 전략·기억, 2개의 시간축을 서로 잇는다. 사람처럼 게임 화면만 시각 정보로 받아들이고 게임패드 조작을 직접 내보낸다. 같은 기술로 『그랜드 테프트 오토 6』 공략에도 나섰는데, 총격전부터 낙하산 강하까지 해내는 플레이가 역시 시연 영상에 담겼다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+                "x": "Steamにはかつてないほど多くの新作が押し寄せている。そのうちAIの使用を開示するものも増え続けている。そして大半は、そもそもほとんど遊ばれていない。数字が示す現状はこうだ。"
               },
               {
                 "t": "p",
-                "x": "『GTA6』는 아직 PC판이 없어서, 팀은 실제 Xbox 콘솔을 물리적으로 직접 조작하는 전용 컨트롤러 시스템까지 만들었다. 노는 데 진심인 신기술 'ZETA'의 소스 코드는 Github에 오픈소스로 올라와 있다."
+                "x": "SteamDBによると、2021年11月にSteamで発売された新作は961本だった。2025年11月には2,153本に跳ね上がった。2026年10月は3,764本。先月は5,820本で、1年前のほぼ3倍に達した。"
+              },
+              {
+                "t": "p",
+                "x": "SteamのAIコンテンツ開示ルール（AI-disclosed）を利用したゲームの数も急増している。2024年は2,217本、2025年は4,676本だった。今年はこれまでに発売された約29,846本のうち、すでに12,573本に達している（GamesRadar経由）。"
+              },
+              {
+                "t": "p",
+                "x": "Alinea Analyticsが指摘するように、Steamで毎月発売される新作の大半はほとんどプレイされていない。市場分析責任者のRhys Elliott氏は「先月Steamで発売されたゲーム、体験版、DLCの11,127本のうち、同時に10人を超えるプレイヤー（同時接続プレイヤー、CCUs）を集められたのは1,925本（約17パーセント）にすぎない」と記し、「残りの83パーセントは10 CCUsを超えられなかった」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "しかし粗製ゲーム（slop）の氾濫は、すでにSteamを停滞させつつある。Steamは稼ぎ出す収益の割に小所帯な企業として知られるが、新作申請の指数関数的な増加の処理に苦しむなか、その少ない人員がいよいよ足かせになっている。ゲームの公開は遅れ、Steam Next Festが丸ごと中止になった。みっともない話だ。"
+              },
+              {
+                "t": "p",
+                "x": "最近の調査で利用者の60%以上が独占だと考えているPCゲームマーケットプレイスにとって、悪い状況だ。ディスカバリーキューでどうにかできる問題でもない。Valveは結局、AIの問題をAIで解決しようとするのかもしれない。粗製ゲームは勝手には消えない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "用实机玩GTA6\nAI「ZETA」登场",
-          "body": "OpenMOSS的ZETA只看画面，用自制控制器在实机上操作GTA6。",
-          "mini_headline": "玩GTA6的AI「ZETA」",
+          "headline": "Steam AI披露游戏激增\n多数新作无人问津",
+          "body": "Steam今年AI披露游戏达12,573款，11月新作83%同时在线不足10人。",
+          "mini_headline": "Steam AI劣质游戏增长500%",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+                "cap": "SteamDB / Kotaku"
               },
               {
                 "t": "p",
-                "x": "中国开源AI研究团队OpenMOSS发布了可实时游玩AAA开放世界游戏的自主智能体系统“ZETA（Zeroth Embodied Task Agent）”。"
+                "x": "Steam上的新游戏发布量前所未有。其中带有AI披露的游戏越来越多。而大多数游戏反正也没人玩。这就是数据呈现的现状。"
               },
               {
                 "t": "p",
-                "x": "据项目页面和官方X账号的帖子介绍，开发中使用了约4,000小时的《侠盗猎车手 V》游戏录像和手柄操作数据进行训练，如今已能完成珠宝店抢劫任务、在高通缉等级下从水上逃脱等多种任务。演示视频展示了它攻略该作长篇任务的过程。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+                "x": "SteamDB显示，2021年11月Steam上发布的新游戏为961款。2025年11月，这一数字跃升至2,153款。2026年10月为3,764款。上个月则达到5,820款，几乎是一年前的三倍。"
               },
               {
                 "t": "p",
-                "x": "这项技术最大的特点，是据称模仿人类思维过程打造的系统，将高速控制与策略·记忆这2条时间轴联动起来。它像人一样只把游戏画面作为视觉信息输入，并直接输出手柄操作。作为进一步尝试，团队正在用同一技术攻略《侠盗猎车手6》，演示视频中同样可以看到它完成枪战乃至跳伞降落。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+                "x": "使用Steam AI内容披露规则（AI-disclosed）的游戏数量同样猛增：2024年为2,217款，2025年为4,676款。今年迄今已发布的约29,846款游戏中，这一数字已达12,573款（据GamesRadar）。"
               },
               {
                 "t": "p",
-                "x": "为了转向尚未推出PC版的《GTA6》，团队还搭建了一套用于物理、直接操控实体Xbox主机的专用控制器系统。这项玩游戏极其认真的新技术“ZETA”已在Github上开源其源代码。"
+                "x": "正如Alinea Analytics所指出的，Steam每月新发布的游戏大多几乎无人问津。市场分析主管Rhys Elliott写道：“上个月在Steam上线的11,127款游戏、试玩版和DLC中，只有1,925款（约百分之十七）的同时在线玩家（concurrent players，即CCUs）超过10人。”“其余83%未能突破10 CCUs。”"
+              },
+              {
+                "t": "p",
+                "x": "但劣质内容（slop）已经让Steam陷入停滞。以其创造的营收而言，这是一家出了名的小公司，而在新游戏提交量呈指数级增长、处理不堪重负之际，精简的人手开始拖后腿。游戏上架被推迟，一整届Steam Next Fest被取消。这很难堪。"
+              },
+              {
+                "t": "p",
+                "x": "根据最近一项调查，超过60%的用户认为这个PC游戏市场是垄断者，眼下的局面对它很不利。这也不是靠发现队列（discovery queue）就能绕开的问题。也许Valve最终会尝试用AI来解决AI带来的问题。劣质内容不会自己消失。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Llega ZETA, una AI que juega\na GTA6 en una consola real",
-          "body": "ZETA, de OpenMOSS, solo mira la pantalla y controla GTA6 en una consola real con un mando de fabricación propia.",
-          "mini_headline": "ZETA, la AI que juega a GTA6",
+          "headline": "Steam: crecen los juegos con IA\ny la mayoría no se juega",
+          "body": "Steam suma 12.573 juegos con IA declarada en 2026, y el 83% de los lanzamientos de noviembre no superó 10 jugadores.",
+          "mini_headline": "La basura con IA en Steam crece un 500%",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+                "cap": "SteamDB / Kotaku"
               },
               {
                 "t": "p",
-                "x": "OpenMOSS, un equipo chino de investigación en AI de código abierto, ha presentado ZETA (Zeroth Embodied Task Agent), un sistema de agente autónomo capaz de jugar en tiempo real a juegos AAA de mundo abierto."
+                "x": "Steam está inundada de más lanzamientos que nunca. Cada vez más de ellos incluyen avisos de uso de IA. Y la mayoría de la gente ni siquiera los juega. Ese es el panorama según las cifras."
               },
               {
                 "t": "p",
-                "x": "Según la página del proyecto y las publicaciones en su cuenta oficial de X, para el desarrollo se usaron en el entrenamiento unas 4,000 horas de grabaciones de partidas de Grand Theft Auto V y datos de manejo del mando, y ahora puede completar diversas tareas, como ejecutar la misión del atraco a una joyería o huir por el agua con un nivel de búsqueda alto. Los videos de demostración muestran cómo supera las largas misiones del juego."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+                "x": "SteamDB registra 961 juegos nuevos lanzados en Steam en noviembre de 2021. En noviembre de 2025, la cifra saltó a 2.153. En octubre de 2026 fue de 3.764. El mes pasado fue de 5.820, casi el triple que hace un año."
               },
               {
                 "t": "p",
-                "x": "El rasgo principal de la tecnología es un sistema que, según se explica, imita los procesos de pensamiento humanos y conecta 2 escalas de tiempo: el control rápido y la estrategia y la memoria. Igual que una persona, recibe solo la pantalla del juego como información visual y emite directamente las órdenes del mando. Como paso adicional, está en marcha el uso de la misma tecnología para jugar a Grand Theft Auto 6, y los videos de demostración muestran que también maneja tiroteos e incluso saltos en paracaídas."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+                "x": "El número de juegos que se acogen a las normas de divulgación de contenido de IA de Steam (AI-disclosed) también se ha disparado. Fueron 2.217 juegos en 2024 y 4.676 en 2025. Este año ya van 12.573 de los aproximadamente 29.846 juegos lanzados en lo que va de año (vía GamesRadar)."
               },
               {
                 "t": "p",
-                "x": "Para el paso a GTA6, que no ha salido en PC, también se construyó un sistema de mando dedicado para operar de forma física y directa una consola Xbox real. El código fuente de ZETA, una nueva tecnología que se toma muy en serio el juego, está publicado como código abierto en Github."
+                "x": "Como señala Alinea Analytics, la mayoría de los juegos nuevos que salen cada mes en Steam apenas los tocan los jugadores. \"De los 11.127 juegos, demos y DLC que se lanzaron en Steam el mes pasado, solo 1.925 (alrededor del 17 por ciento) lograron superar los 10 jugadores a la vez (jugadores concurrentes, o CCUs)\", escribió Rhys Elliott, director de análisis de mercado. \"El 83 por ciento restante no logró superar los 10 CCUs\"."
+              },
+              {
+                "t": "p",
+                "x": "Pero la avalancha de bazofia (slop) ya está paralizando Steam. Es una empresa famosamente pequeña para los ingresos que genera, pero su plantilla reducida le está pasando factura mientras lucha por procesar el aumento exponencial de nuevos juegos enviados. Hay juegos que se retrasan y se ha cancelado un Steam Next Fest entero. Es bochornoso."
+              },
+              {
+                "t": "p",
+                "x": "Es una mala situación para un mercado de juegos de PC que más del 60 por ciento de los usuarios considera un monopolio, según una encuesta reciente. Tampoco es algo que Steam pueda sortear con su cola de descubrimiento. Quizá Valve acabe intentando usar la IA para resolver el problema de la IA. La bazofia no va a desaparecer por sí sola."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Meet ZETA, an AI that plays\nGTA6 on a real console",
-          "body": "OpenMOSS's ZETA sees only the screen and plays GTA6 on real hardware through a custom-built controller.",
-          "mini_headline": "ZETA, the AI that plays GTA6",
+        "ko": {
+          "headline": "Steam AI 게임 급증\n신작 대부분은 외면받아",
+          "body": "올해 Steam AI 공개작 12,573개, 신작 83%는 동접 10명 미만이다.",
+          "mini_headline": "Steam AI 저질 게임 500% 증가",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+                "cap": "SteamDB / Kotaku"
               },
               {
                 "t": "p",
-                "x": "OpenMOSS, a Chinese open-source AI research team, has released ZETA (Zeroth Embodied Task Agent), an autonomous agent system that can play AAA open-world games in real time."
+                "x": "Steam에는 그 어느 때보다 많은 신작이 쏟아지고 있다. 그중 AI 사용을 공개한 게임도 갈수록 늘고 있다. 그리고 대부분은 어차피 아무도 플레이하지 않는다. 수치가 보여 주는 현재 상황이다."
               },
               {
                 "t": "p",
-                "x": "According to the project page and posts on its official X account, about 4,000 hours of Grand Theft Auto V gameplay recordings and controller input data were used for training, and the agent can now complete a range of tasks, such as carrying out a jewelry store heist mission and escaping over water at a high wanted level. Demonstration videos show it working through the game's long missions."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+                "x": "SteamDB에 따르면 2021년 11월 Steam에 출시된 신작은 961개였다. 2025년 11월에는 이 숫자가 2,153개로 뛰었다. 2026년 10월에는 3,764개였다. 지난달에는 5,820개로, 1년 전의 거의 3배에 달했다."
               },
               {
                 "t": "p",
-                "x": "The technology's defining feature is a system said to be modeled on human thought processes, linking 2 timescales: fast control on one side, strategy and memory on the other. Like a human, it takes in only the game screen as visual information and outputs gamepad inputs directly. As a further experiment, work is underway to play Grand Theft Auto 6 with the same technology, and demonstration videos show it handling gunfights and even parachute jumps."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+                "x": "Steam의 AI 콘텐츠 공개 규정을 적용한(AI-disclosed) 게임 수도 치솟았다. 2024년에는 2,217개, 2025년에는 4,676개였다. 올해는 지금까지 출시된 약 29,846개 게임 가운데 12,573개에 이른다(GamesRadar 경유)."
               },
               {
                 "t": "p",
-                "x": "For the move to GTA6, which has not been released on PC, the team also built a dedicated controller system to operate a real Xbox console physically and directly. ZETA, a new technology that takes play seriously, has its source code published as open source on Github."
+                "x": "Alinea Analytics가 지적하듯 매달 Steam에 새로 출시되는 게임 대부분은 플레이어의 손을 거의 타지 않는다. 시장 분석 책임자 Rhys Elliott는 “지난달 Steam에 출시된 게임, 데모, DLC 11,127개 가운데 동시에 10명 넘는 플레이어(동시 접속자, CCUs)를 모은 것은 1,925개(약 17퍼센트)뿐이었다”며 “나머지 83퍼센트는 10 CCUs를 넘기지 못했다”고 썼다."
+              },
+              {
+                "t": "p",
+                "x": "하지만 저질 게임(slop) 홍수는 이미 Steam을 멈춰 세우고 있다. Steam은 벌어들이는 매출에 비해 규모가 작기로 유명한 회사인데, 신작 등록 신청이 기하급수적으로 늘어 처리에 애를 먹으면서 적은 인력이 발목을 잡고 있다. 게임 출시가 늦어지고 있고 Steam Next Fest 한 회가 통째로 취소됐다. 민망한 일이다."
+              },
+              {
+                "t": "p",
+                "x": "최근 설문에서 이용자 60% 이상이 독점이라고 여기는 PC 게임 마켓플레이스로서는 나쁜 상황이다. 탐색 대기열(discovery queue)로 피해 갈 수 있는 문제도 아니다. 어쩌면 Valve는 결국 AI로 AI 문제를 풀려 할지도 모른다. 저질 게임은 저절로 사라지지 않는다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "실제 콘솔로 GTA6 하는\nAI 'ZETA' 등장",
-          "body": "OpenMOSS ZETA는 화면만 보고 자작 컨트롤러로 실기 GTA6를 조작한다.",
-          "mini_headline": "GTA6 하는 AI 'ZETA'",
+        "ja": {
+          "headline": "SteamでAI開示作が急増\n新作の大半は遊ばれず",
+          "body": "SteamのAI開示作は今年12,573本、11月の新作83%は同接10人未満だった。",
+          "mini_headline": "SteamのAI粗製ゲーム、500%増",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+                "cap": "SteamDB / Kotaku"
               },
               {
                 "t": "p",
-                "x": "중국의 오픈소스 AI 연구팀 OpenMOSS가 AAA 오픈월드 게임을 실시간으로 플레이할 수 있는 자율형 에이전트 시스템 'ZETA(Zeroth Embodied Task Agent)'를 공개했다."
+                "x": "Steamにはかつてないほど多くの新作が押し寄せている。そのうちAIの使用を開示するものも増え続けている。そして大半は、そもそもほとんど遊ばれていない。数字が示す現状はこうだ。"
               },
               {
                 "t": "p",
-                "x": "프로젝트 페이지와 공식 X 게시물에 따르면, 개발 과정에서 약 4,000시간 분량의 『그랜드 테프트 오토 V』 플레이 녹화 영상과 컨트롤러 조작 데이터를 학습에 사용했고, 보석상 강도 미션 수행이나 높은 수배 단계에서 물 위로 도주하기 같은 다양한 과제를 해낼 수 있게 됐다고 한다. 이 게임의 긴 미션을 공략하는 모습은 시연 영상으로 공개됐다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+                "x": "SteamDBによると、2021年11月にSteamで発売された新作は961本だった。2025年11月には2,153本に跳ね上がった。2026年10月は3,764本。先月は5,820本で、1年前のほぼ3倍に達した。"
               },
               {
                 "t": "p",
-                "x": "이 기술의 가장 큰 특징은 인간의 사고 과정을 본떠 만들었다는 시스템으로, 고속 제어와 전략·기억이라는 2개의 시간축을 연계한다. 사람과 마찬가지로 게임 화면만을 시각 정보로 받아들이고 게임패드 조작을 직접 출력한다. 추가 시도로 같은 기술을 활용한 『그랜드 테프트 오토 6』 공략도 진행 중이다. 여기서도 총격전부터 낙하산 강하까지 해내는 플레이를 시연 영상으로 확인할 수 있다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+                "x": "SteamのAIコンテンツ開示ルール（AI-disclosed）を利用したゲームの数も急増している。2024年は2,217本、2025年は4,676本だった。今年はこれまでに発売された約29,846本のうち、すでに12,573本に達している（GamesRadar経由）。"
               },
               {
                 "t": "p",
-                "x": "PC판이 나오지 않은 『GTA6』로 넘어가면서, 실제 Xbox 콘솔을 물리적·직접적으로 조작하기 위한 전용 컨트롤러 시스템도 구축했다. 노는 데 진심인 신기술 'ZETA'의 소스 코드는 Github에 오픈소스로 공개돼 있다."
+                "x": "Alinea Analyticsが指摘するように、Steamで毎月発売される新作の大半はほとんどプレイされていない。市場分析責任者のRhys Elliott氏は「先月Steamで発売されたゲーム、体験版、DLCの11,127本のうち、同時に10人を超えるプレイヤー（同時接続プレイヤー、CCUs）を集められたのは1,925本（約17パーセント）にすぎない」と記し、「残りの83パーセントは10 CCUsを超えられなかった」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "しかし粗製ゲーム（slop）の氾濫は、すでにSteamを停滞させつつある。Steamは稼ぎ出す収益の割に小所帯な企業として知られるが、新作申請の指数関数的な増加の処理に苦しむなか、その少ない人員がいよいよ足かせになっている。ゲームの公開は遅れ、Steam Next Festが丸ごと中止になった。みっともない話だ。"
+              },
+              {
+                "t": "p",
+                "x": "最近の調査で利用者の60%以上が独占だと考えているPCゲームマーケットプレイスにとって、悪い状況だ。ディスカバリーキューでどうにかできる問題でもない。Valveは結局、AIの問題をAIで解決しようとするのかもしれない。粗製ゲームは勝手には消えない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "用实机玩GTA6\nAI「ZETA」登场",
-          "body": "OpenMOSS的ZETA只看画面，用自制控制器在实机上操作GTA6。",
-          "mini_headline": "玩GTA6的AI「ZETA」",
+          "headline": "Steam AI披露游戏激增\n多数新作无人问津",
+          "body": "Steam今年AI披露游戏达12,573款，11月新作83%同时在线不足10人。",
+          "mini_headline": "Steam AI劣质游戏增长500%",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+                "cap": "SteamDB / Kotaku"
               },
               {
                 "t": "p",
-                "x": "中国开源AI研究团队OpenMOSS发布了可实时游玩AAA开放世界游戏的自主智能体系统“ZETA（Zeroth Embodied Task Agent）”。"
+                "x": "Steam上的新游戏发布量前所未有。其中带有AI披露的游戏越来越多。而大多数游戏反正也没人玩。这就是数据呈现的现状。"
               },
               {
                 "t": "p",
-                "x": "据项目页面和官方X账号的帖子介绍，开发中使用了约4,000小时的《侠盗猎车手 V》游戏录像和手柄操作数据进行训练，如今已能完成珠宝店抢劫任务、在高通缉等级下从水上逃脱等多种任务。演示视频展示了它攻略该作长篇任务的过程。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+                "x": "SteamDB显示，2021年11月Steam上发布的新游戏为961款。2025年11月，这一数字跃升至2,153款。2026年10月为3,764款。上个月则达到5,820款，几乎是一年前的三倍。"
               },
               {
                 "t": "p",
-                "x": "这项技术最大的特点，是据称模仿人类思维过程打造的系统，将高速控制与策略·记忆这2条时间轴联动起来。它像人一样只把游戏画面作为视觉信息输入，并直接输出手柄操作。作为进一步尝试，团队正在用同一技术攻略《侠盗猎车手6》，演示视频中同样可以看到它完成枪战乃至跳伞降落。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+                "x": "使用Steam AI内容披露规则（AI-disclosed）的游戏数量同样猛增：2024年为2,217款，2025年为4,676款。今年迄今已发布的约29,846款游戏中，这一数字已达12,573款（据GamesRadar）。"
               },
               {
                 "t": "p",
-                "x": "为了转向尚未推出PC版的《GTA6》，团队还搭建了一套用于物理、直接操控实体Xbox主机的专用控制器系统。这项玩游戏极其认真的新技术“ZETA”已在Github上开源其源代码。"
+                "x": "正如Alinea Analytics所指出的，Steam每月新发布的游戏大多几乎无人问津。市场分析主管Rhys Elliott写道：“上个月在Steam上线的11,127款游戏、试玩版和DLC中，只有1,925款（约百分之十七）的同时在线玩家（concurrent players，即CCUs）超过10人。”“其余83%未能突破10 CCUs。”"
+              },
+              {
+                "t": "p",
+                "x": "但劣质内容（slop）已经让Steam陷入停滞。以其创造的营收而言，这是一家出了名的小公司，而在新游戏提交量呈指数级增长、处理不堪重负之际，精简的人手开始拖后腿。游戏上架被推迟，一整届Steam Next Fest被取消。这很难堪。"
+              },
+              {
+                "t": "p",
+                "x": "根据最近一项调查，超过60%的用户认为这个PC游戏市场是垄断者，眼下的局面对它很不利。这也不是靠发现队列（discovery queue）就能绕开的问题。也许Valve最终会尝试用AI来解决AI带来的问题。劣质内容不会自己消失。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Llega ZETA, una AI que juega\na GTA6 en una consola real",
-          "body": "ZETA, de OpenMOSS, solo mira la pantalla y controla GTA6 en una consola real con un mando de fabricación propia.",
-          "mini_headline": "ZETA, la AI que juega a GTA6",
+          "headline": "Steam: crecen los juegos con IA\ny la mayoría no se juega",
+          "body": "Steam suma 12.573 juegos con IA declarada en 2026, y el 83% de los lanzamientos de noviembre no superó 10 jugadores.",
+          "mini_headline": "La basura con IA en Steam crece un 500%",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1227095.png"
+                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
+                "cap": "SteamDB / Kotaku"
               },
               {
                 "t": "p",
-                "x": "OpenMOSS, un equipo chino de investigación en AI de código abierto, ha presentado ZETA (Zeroth Embodied Task Agent), un sistema de agente autónomo capaz de jugar en tiempo real a juegos AAA de mundo abierto."
+                "x": "Steam está inundada de más lanzamientos que nunca. Cada vez más de ellos incluyen avisos de uso de IA. Y la mayoría de la gente ni siquiera los juega. Ese es el panorama según las cifras."
               },
               {
                 "t": "p",
-                "x": "Según la página del proyecto y las publicaciones en su cuenta oficial de X, para el desarrollo se usaron en el entrenamiento unas 4,000 horas de grabaciones de partidas de Grand Theft Auto V y datos de manejo del mando, y ahora puede completar diversas tareas, como ejecutar la misión del atraco a una joyería o huir por el agua con un nivel de búsqueda alto. Los videos de demostración muestran cómo supera las largas misiones del juego."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227096.png"
+                "x": "SteamDB registra 961 juegos nuevos lanzados en Steam en noviembre de 2021. En noviembre de 2025, la cifra saltó a 2.153. En octubre de 2026 fue de 3.764. El mes pasado fue de 5.820, casi el triple que hace un año."
               },
               {
                 "t": "p",
-                "x": "El rasgo principal de la tecnología es un sistema que, según se explica, imita los procesos de pensamiento humanos y conecta 2 escalas de tiempo: el control rápido y la estrategia y la memoria. Igual que una persona, recibe solo la pantalla del juego como información visual y emite directamente las órdenes del mando. Como paso adicional, está en marcha el uso de la misma tecnología para jugar a Grand Theft Auto 6, y los videos de demostración muestran que también maneja tiroteos e incluso saltos en paracaídas."
-              },
-              {
-                "t": "img",
-                "src": "https://www.gamespark.jp/imgs/p/-o8hUiIkCj_ci7ffBUQ5xjkJUgdcBQQDAgEA/1227097.png"
+                "x": "El número de juegos que se acogen a las normas de divulgación de contenido de IA de Steam (AI-disclosed) también se ha disparado. Fueron 2.217 juegos en 2024 y 4.676 en 2025. Este año ya van 12.573 de los aproximadamente 29.846 juegos lanzados en lo que va de año (vía GamesRadar)."
               },
               {
                 "t": "p",
-                "x": "Para el paso a GTA6, que no ha salido en PC, también se construyó un sistema de mando dedicado para operar de forma física y directa una consola Xbox real. El código fuente de ZETA, una nueva tecnología que se toma muy en serio el juego, está publicado como código abierto en Github."
+                "x": "Como señala Alinea Analytics, la mayoría de los juegos nuevos que salen cada mes en Steam apenas los tocan los jugadores. \"De los 11.127 juegos, demos y DLC que se lanzaron en Steam el mes pasado, solo 1.925 (alrededor del 17 por ciento) lograron superar los 10 jugadores a la vez (jugadores concurrentes, o CCUs)\", escribió Rhys Elliott, director de análisis de mercado. \"El 83 por ciento restante no logró superar los 10 CCUs\"."
+              },
+              {
+                "t": "p",
+                "x": "Pero la avalancha de bazofia (slop) ya está paralizando Steam. Es una empresa famosamente pequeña para los ingresos que genera, pero su plantilla reducida le está pasando factura mientras lucha por procesar el aumento exponencial de nuevos juegos enviados. Hay juegos que se retrasan y se ha cancelado un Steam Next Fest entero. Es bochornoso."
+              },
+              {
+                "t": "p",
+                "x": "Es una mala situación para un mercado de juegos de PC que más del 60 por ciento de los usuarios considera un monopolio, según una encuesta reciente. Tampoco es algo que Steam pueda sortear con su cola de descubrimiento. Quizá Valve acabe intentando usar la IA para resolver el problema de la IA. La bazofia no va a desaparecer por sí sola."
               }
             ]
           }
@@ -717,371 +727,271 @@
       }
     },
     {
-      "id": "devin-for-gaming-cognition",
-      "source_lang": "en",
+      "id": "doubleu-genai-ad-creative",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "인디 게임사에 Devin\n문 연 Cognition",
-      "body": "Devin for Gaming이 인디에 NVIDIA T4 클라우드 머신을 내준다.",
-      "mini_headline": "Devin for Gaming, 인디에 개방",
+      "headline": "더블유게임즈, AI 활용\n광고 제작까지 확대",
+      "body": "더블유게임즈는 개발·운영에 이어 광고 소재 제작까지 AI로 자동화한다.",
+      "mini_headline": "더블유게임즈, 광고 소재도 AI로",
       "tool": "Games",
-      "source": "GamesBeat",
-      "url": "https://gamesbeat.com/how-jenny-xu-became-an-ai-believer-sold-talofa-games-and-now-runs-devin-for-gaming-exclusive/",
+      "source": "Newspim",
+      "url": "https://www.newspim.com/news/view/20261202000186",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-            "cap": "Devin for Gaming 이니셔티브. 출처: Cognition"
-          },
-          {
-            "t": "video",
-            "yt": "XLImAbcIowo"
+            "t": "p",
+            "x": "글로벌 게임사 더블유게임즈는 게임 개발부터 서비스 운영, 마케팅까지 사업 전반으로 인공지능(AI) 활용 범위를 확대하며 개발 속도와 운영 효율을 높이고 있다고 2일 밝혔다. GDC '게임산업 현황 보고서'에 따르면 69개국 게임업계 종사자 2600여명 중 40%가 업무에 생성형 AI를 활용한다."
           },
           {
             "t": "p",
-            "x": "피트니스 게임 개발사 Talofa Games의 CEO Jenny Xu는 회사를 Cognition에 매각했고, 지금은 새 이니셔티브 Devin for Gaming을 이끈다. AI 에이전트 Devin으로 Talofa를 통째로 자동화해 게임 Monster Walk를 운영해 왔는데, 매출은 여섯 배가 됐고 참여 시간은 약 50% 늘었다. 로딩 시간은 약 삼 분에서 10초로 짧아졌다."
+            "x": "대표 사례는 자회사 팍시게임즈(Paxie Games)의 AI 기반 소규모 개발 체계다. 팍시게임즈는 'AI 스튜디오'를 통해 기존 20명 이상의 개발팀이 수개월에 걸쳐 진행하던 게임 개발을 소규모 인력이 약 2주 만에 완료할 수 있도록 개선했다. '위글 이스케이프', '탭 시프트' 등을 출시했으며 캐주얼 게임 누적 다운로드는 10월 말 기준 6500만건을 넘어섰다."
           },
           {
             "t": "p",
-            "x": "Devin에는 Nvidia T4s부터 GPU 가상 머신이 붙는다. GPU가 없던 때 Devin은 게임 코드는 써도 자기가 만든 게임을 제대로 플레이하지 못했다. 이제는 자체 클라우드 머신에서 게임을 처음부터 끝까지 빌드·실행하고 플레이테스트까지 한다. Devin for Gaming은 인디 개발자에게 GPU 접근 권한과 최대 $65,000 상당의 Devin 크레딧을 준다."
-          },
-          {
-            "t": "img",
-            "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-            "cap": "Monster Walk는 Cognition의 Devin for Gaming으로 운영된다."
+            "x": "더블유게임즈는 ▲2D·3D 그래픽 제작과 현지화, 시제품 개발 등 콘텐츠 제작 속도 향상 ▲이용자 행동 예측 모델을 활용한 게임 내 경제 설계 및 맞춤형 혜택 제공 ▲광고 소재 제작 자동화 및 광고 집행 최적화 등을 중심으로 AI를 활용하고 있으며, 내년 AI 활용 범위를 더욱 넓힐 계획이다."
           },
           {
             "t": "p",
-            "x": "Xu는 개발·디자인·테스트·플레이어 지원을 맡은 봇 20개로 팀을 꾸렸지만, 품질과 취향만큼은 여전히 사람이 검토해야 한다고 말한다. 얼리 액세스에 참여한 개발사는 Pitch Labs, Hyperbond, Keeno Corp, Hidden Door, Talofa Games다."
+            "x": "회사 관계자는 \"AI는 이미 더블유게임즈의 개발과 운영 방식 전반을 바꾸고 있다\"고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Cognition opens Devin\nfor indie game studios",
-          "body": "Devin for Gaming gives indie devs NVIDIA T4 cloud machines where the agent builds, runs and playtests games.",
-          "mini_headline": "Devin for Gaming\nopens to indies",
+        "ko": {
+          "headline": "더블유게임즈, AI 활용\n광고 제작까지 확대",
+          "body": "더블유게임즈는 개발·운영에 이어 광고 소재 제작까지 AI로 자동화한다.",
+          "mini_headline": "더블유게임즈, 광고 소재도 AI로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-                "cap": "Devin for Gaming initiative. Source: Cognition"
-              },
-              {
-                "t": "video",
-                "yt": "XLImAbcIowo"
+                "t": "p",
+                "x": "글로벌 게임사 더블유게임즈는 게임 개발부터 서비스 운영, 마케팅까지 사업 전반으로 인공지능(AI) 활용 범위를 확대하며 개발 속도와 운영 효율을 높이고 있다고 2일 밝혔다. GDC '게임산업 현황 보고서'에 따르면 69개국 게임업계 종사자 2600여명 중 40%가 업무에 생성형 AI를 활용한다."
               },
               {
                 "t": "p",
-                "x": "Jenny Xu, CEO of fitness games maker Talofa Games, has sold her company to Cognition and now runs its new initiative, Devin for Gaming. She used the AI agent Devin to fully automate Talofa and keep its game Monster Walk running; revenue has risen six-fold, engagement time rose about 50%, and loading time dropped from about three minutes to 10 seconds."
+                "x": "대표 사례는 자회사 팍시게임즈(Paxie Games)의 AI 기반 소규모 개발 체계다. 팍시게임즈는 'AI 스튜디오'를 통해 기존 20명 이상의 개발팀이 수개월에 걸쳐 진행하던 게임 개발을 소규모 인력이 약 2주 만에 완료할 수 있도록 개선했다. '위글 이스케이프', '탭 시프트' 등을 출시했으며 캐주얼 게임 누적 다운로드는 10월 말 기준 6500만건을 넘어섰다."
               },
               {
                 "t": "p",
-                "x": "Devin is getting GPU virtual machines, starting with Nvidia T4s. Without a GPU, Devin could write game code but couldn't really play what it built; now it builds, runs and play-tests the game end to end in its own cloud machine. Devin for Gaming gives indie devs GPU access plus up to $65,000 in Devin credits."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-                "cap": "Monster Walk runs on Devin for Gaming from Cognition."
+                "x": "더블유게임즈는 ▲2D·3D 그래픽 제작과 현지화, 시제품 개발 등 콘텐츠 제작 속도 향상 ▲이용자 행동 예측 모델을 활용한 게임 내 경제 설계 및 맞춤형 혜택 제공 ▲광고 소재 제작 자동화 및 광고 집행 최적화 등을 중심으로 AI를 활용하고 있으며, 내년 AI 활용 범위를 더욱 넓힐 계획이다."
               },
               {
                 "t": "p",
-                "x": "Xu runs a team of 20 bots across development, design, testing and player support, while saying human review remains important for quality and taste. Early-access developers include Pitch Labs, Hyperbond, Keeno Corp, Hidden Door and Talofa Games."
+                "x": "회사 관계자는 \"AI는 이미 더블유게임즈의 개발과 운영 방식 전반을 바꾸고 있다\"고 말했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "인디 게임사에 Devin\n문 연 Cognition",
-          "body": "Devin for Gaming이 인디에 NVIDIA T4 클라우드 머신을 내준다.",
-          "mini_headline": "Devin for Gaming, 인디에 개방",
+        "en": {
+          "headline": "DoubleU Games expands AI use\nto ad creative production",
+          "body": "DoubleU Games is using AI to automate ad creative production, following its use in development and operations.",
+          "mini_headline": "DoubleU Games turns to AI for ad creative",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-                "cap": "Devin for Gaming 이니셔티브. 출처: Cognition"
-              },
-              {
-                "t": "video",
-                "yt": "XLImAbcIowo"
+                "t": "p",
+                "x": "Global game company DoubleU Games said on the 2nd that it is expanding its use of artificial intelligence (AI) across its business, from game development to service operations and marketing, raising development speed and operational efficiency. According to the GDC 'State of the Game Industry' report, 40% of some 2,600 game industry workers in 69 countries use generative AI in their work."
               },
               {
                 "t": "p",
-                "x": "피트니스 게임 개발사 Talofa Games의 CEO Jenny Xu는 회사를 Cognition에 매각했고, 지금은 새 이니셔티브 Devin for Gaming을 이끈다. AI 에이전트 Devin으로 Talofa를 통째로 자동화해 게임 Monster Walk를 운영해 왔는데, 매출은 여섯 배가 됐고 참여 시간은 약 50% 늘었다. 로딩 시간은 약 삼 분에서 10초로 짧아졌다."
+                "x": "A leading example is the AI-based small-team development system at its subsidiary Paxie Games. Through its 'AI Studio', Paxie Games has made it possible for a small team to finish in about two weeks the game development that once took a team of more than 20 people several months. It has released titles including 'Wiggle Escape' and 'Tap Shift', and cumulative downloads of its casual games passed 65 million as of the end of October."
               },
               {
                 "t": "p",
-                "x": "Devin에는 Nvidia T4s부터 GPU 가상 머신이 붙는다. GPU가 없던 때 Devin은 게임 코드는 써도 자기가 만든 게임을 제대로 플레이하지 못했다. 이제는 자체 클라우드 머신에서 게임을 처음부터 끝까지 빌드·실행하고 플레이테스트까지 한다. Devin for Gaming은 인디 개발자에게 GPU 접근 권한과 최대 $65,000 상당의 Devin 크레딧을 준다."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-                "cap": "Monster Walk는 Cognition의 Devin for Gaming으로 운영된다."
+                "x": "DoubleU Games is applying AI mainly to ▲faster content production, including 2D and 3D graphics, localization and prototyping ▲in-game economy design and personalized rewards using player behavior prediction models ▲automated ad creative production and optimized ad buying, and plans to widen its use of AI further next year."
               },
               {
                 "t": "p",
-                "x": "Xu는 개발·디자인·테스트·플레이어 지원을 맡은 봇 20개로 팀을 꾸렸지만, 품질과 취향만큼은 여전히 사람이 검토해야 한다고 말한다. 얼리 액세스에 참여한 개발사는 Pitch Labs, Hyperbond, Keeno Corp, Hidden Door, Talofa Games다."
+                "x": "\"AI is already changing how DoubleU Games develops and operates across the board,\" a company official said."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cognitionが\nインディーにDevin開放",
-          "body": "Devin for GamingはインディーにNVIDIA T4のクラウド環境を提供する。",
-          "mini_headline": "Devin for Gaming、インディーに開放",
+          "headline": "ダブルユーゲームズ\n広告制作にもAI活用",
+          "body": "ダブルユーゲームズは開発・運営に続き、広告素材の制作までAIで自動化する。",
+          "mini_headline": "ダブルユーゲームズ、広告素材もAIで",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-                "cap": "Devin for Gamingの取り組み。出典：Cognition"
-              },
-              {
-                "t": "video",
-                "yt": "XLImAbcIowo"
+                "t": "p",
+                "x": "グローバルゲーム会社のダブルユーゲームズは2日、ゲーム開発からサービス運営、マーケティングまで事業全般で人工知能（AI）の活用範囲を広げ、開発スピードと運営効率を高めていると明らかにした。GDCの「ゲーム業界現況レポート」によると、69カ国のゲーム業界従事者約2600人のうち40%が業務で生成AIを活用している。"
               },
               {
                 "t": "p",
-                "x": "フィットネスゲーム開発会社Talofa GamesのCEO、Jenny Xuは同社をCognitionに売却し、現在は新たな取り組みであるDevin for Gamingを率いている。彼女はAIエージェントDevinを使ってTalofaを完全に自動化し、ゲームMonster Walkの運営を続けてきた。売上は六倍に伸び、エンゲージメント時間は約50%増え、ロード時間は約三分から10秒に短縮した。"
+                "x": "代表例は子会社パクシーゲームズ（Paxie Games）のAIベースの少人数開発体制だ。同社は「AIスタジオ」を通じ、従来20人以上の開発チームが数カ月かけていたゲーム開発を、少人数で約2週間で完了できるよう改善した。「ウィグルエスケープ」「タップシフト」などをリリースし、カジュアルゲームの累計ダウンロード数は10月末時点で6500万件を超えた。"
               },
               {
                 "t": "p",
-                "x": "DevinにはNvidia T4sを皮切りにGPU仮想マシンが用意される。GPUがなかった頃のDevinはゲームのコードは書けても、作ったものを実際にプレイすることはできなかった。現在は自前のクラウドマシン上で、ゲームのビルド、実行、プレイテストを一貫して行う。Devin for Gamingはインディー開発者にGPUへのアクセスと、最大$65,000分のDevinクレジットを提供する。"
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-                "cap": "Monster WalkはCognitionのDevin for Gamingで運営されている。"
+                "x": "ダブルユーゲームズは、▲2D・3Dグラフィック制作やローカライズ、試作開発などコンテンツ制作の高速化 ▲ユーザー行動予測モデルを活用したゲーム内経済の設計とパーソナライズされた特典の提供 ▲広告素材制作の自動化と広告運用の最適化などを中心にAIを活用しており、来年はAIの活用範囲をさらに広げる計画だ。"
               },
               {
                 "t": "p",
-                "x": "Xuは開発、デザイン、テスト、プレイヤーサポートにまたがる20体のボットのチームを運営しつつ、品質とセンスのためには人間によるレビューが引き続き重要だと語る。アーリーアクセスの開発者には、Pitch Labs、Hyperbond、Keeno Corp、Hidden Door、Talofa Gamesが名を連ねる。"
+                "x": "同社関係者は「AIはすでにダブルユーゲームズの開発と運営のあり方全般を変えつつある」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cognition\n向独立游戏开放Devin",
-          "body": "Devin for Gaming为独立开发者提供NVIDIA T4云机器，让代理试玩游戏。",
-          "mini_headline": "Devin for Gaming向独立开发者开放",
+          "headline": "DoubleU Games\nAI应用扩展至广告制作",
+          "body": "DoubleU Games继开发与运营之后，也将用AI自动化广告素材制作。",
+          "mini_headline": "DoubleU Games广告素材也交给AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-                "cap": "Devin for Gaming计划。来源：Cognition"
-              },
-              {
-                "t": "video",
-                "yt": "XLImAbcIowo"
+                "t": "p",
+                "x": "全球游戏公司DoubleU Games于2日表示，正将人工智能（AI）的应用范围扩大至从游戏开发、服务运营到营销的整个业务，以提升开发速度和运营效率。根据GDC《游戏产业现状报告》，69个国家的约2600名游戏从业者中，有40%在工作中使用生成式AI。"
               },
               {
                 "t": "p",
-                "x": "健身游戏开发商Talofa Games的CEO Jenny Xu已将公司出售给Cognition，现负责其新计划Devin for Gaming。她借助AI智能体Devin将Talofa完全自动化，并维持旗下游戏Monster Walk的运营；收入增长了六倍，参与时长增加约50%，加载时间从约三分钟缩短至10秒。"
+                "x": "代表性案例是子公司Paxie Games基于AI的小规模开发体系。Paxie Games通过“AI工作室”，将过去需要20多人的开发团队耗时数月完成的游戏开发，改进为由少量人员约两周即可完成。该公司已推出《Wiggle Escape》《Tap Shift》等游戏，截至10月底，休闲游戏累计下载量突破6500万次。"
               },
               {
                 "t": "p",
-                "x": "Devin将获得GPU虚拟机，首批采用Nvidia T4s。没有GPU时，Devin能编写游戏代码，却无法真正试玩自己做出的东西；如今它可以在自己的云端机器中端到端地构建、运行和试玩游戏。Devin for Gaming为独立开发者提供GPU访问权限，外加最高$65,000的Devin积分。"
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-                "cap": "Monster Walk运行于Cognition的Devin for Gaming之上。"
+                "x": "DoubleU Games主要在以下方面应用AI：▲加快2D·3D图形制作、本地化及原型开发等内容制作速度；▲利用用户行为预测模型进行游戏内经济设计并提供个性化福利；▲实现广告素材制作自动化及广告投放优化。公司计划明年进一步扩大AI的应用范围。"
               },
               {
                 "t": "p",
-                "x": "Xu管理着一支由20个机器人组成的团队，覆盖开发、设计、测试和玩家支持，同时她表示，在质量和品味上，人工审核依然重要。抢先体验的开发者包括Pitch Labs、Hyperbond、Keeno Corp、Hidden Door和Talofa Games。"
+                "x": "公司相关人士表示：“AI已经在全面改变DoubleU Games的开发和运营方式。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cognition abre Devin\na estudios de juegos indie",
-          "body": "Devin for Gaming ofrece a estudios indie máquinas NVIDIA T4 en la nube donde el agente crea, ejecuta y prueba juegos.",
-          "mini_headline": "Devin for Gaming se abre a los indies",
+          "headline": "DoubleU Games lleva la IA\na la creación de anuncios",
+          "body": "DoubleU Games automatiza con IA la producción de anuncios, tras aplicarla al desarrollo y la operación.",
+          "mini_headline": "DoubleU Games también usa IA para sus anuncios",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-                "cap": "Iniciativa Devin for Gaming. Fuente: Cognition"
-              },
-              {
-                "t": "video",
-                "yt": "XLImAbcIowo"
+                "t": "p",
+                "x": "La empresa global de videojuegos DoubleU Games anunció el día 2 que está ampliando el uso de la inteligencia artificial (IA) a todo su negocio, desde el desarrollo de juegos hasta la operación de servicios y el marketing, para aumentar la velocidad de desarrollo y la eficiencia operativa. Según el informe 'Estado de la industria del videojuego' de la GDC, el 40% de unos 2600 profesionales del sector de 69 países usa IA generativa en su trabajo."
               },
               {
                 "t": "p",
-                "x": "Jenny Xu, CEO de Talofa Games, creadora de juegos de fitness, vendió su empresa a Cognition y ahora dirige su nueva iniciativa, Devin for Gaming. Usó el agente de AI Devin para automatizar por completo Talofa y mantener en marcha su juego Monster Walk; los ingresos se multiplicaron por seis, el tiempo de interacción subió cerca de un 50% y el tiempo de carga bajó de unos tres minutos a 10 segundos."
+                "x": "El caso más representativo es el sistema de desarrollo con equipos pequeños basado en IA de su filial Paxie Games. Mediante su 'AI Studio', Paxie Games ha logrado que un equipo reducido complete en unas dos semanas un desarrollo que antes llevaba varios meses a equipos de más de 20 personas. Ha lanzado títulos como 'Wiggle Escape' y 'Tap Shift', y las descargas acumuladas de sus juegos casuales superaban los 65 millones a finales de octubre."
               },
               {
                 "t": "p",
-                "x": "Devin contará con máquinas virtuales con GPU, empezando por las Nvidia T4s. Sin una GPU, Devin podía escribir código de juegos, pero no jugar realmente a lo que creaba; ahora crea, ejecuta y prueba el juego de principio a fin en su propia máquina en la nube. Devin for Gaming ofrece a los desarrolladores indie acceso a GPU y hasta $65,000 en créditos de Devin."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-                "cap": "Monster Walk funciona con Devin for Gaming, de Cognition."
+                "x": "DoubleU Games aplica la IA principalmente a ▲acelerar la producción de contenidos, como gráficos 2D y 3D, localización y prototipos ▲diseñar la economía del juego y ofrecer beneficios personalizados con modelos de predicción del comportamiento de los usuarios ▲automatizar la producción de anuncios y optimizar su difusión, y prevé ampliar aún más el uso de la IA el próximo año."
               },
               {
                 "t": "p",
-                "x": "Xu dirige un equipo de 20 bots que abarca desarrollo, diseño, pruebas y atención a jugadores, aunque afirma que la revisión humana sigue siendo importante para la calidad y el gusto. Entre los desarrolladores con acceso anticipado están Pitch Labs, Hyperbond, Keeno Corp, Hidden Door y Talofa Games."
+                "x": "\"La IA ya está cambiando por completo la forma en que DoubleU Games desarrolla y opera\", dijo un responsable de la compañía."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "인디 게임사에 Devin\n문 연 Cognition",
-          "body": "Devin for Gaming은 인디에 NVIDIA T4 클라우드 머신을 준다.",
-          "mini_headline": "Devin for Gaming, 인디에 개방",
+        "en": {
+          "headline": "DoubleU Games expands AI use\nto ad creative production",
+          "body": "DoubleU Games is using AI to automate ad creative production, following its use in development and operations.",
+          "mini_headline": "DoubleU Games turns to AI for ad creative",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-                "cap": "Devin for Gaming 이니셔티브. 출처: Cognition"
-              },
-              {
-                "t": "video",
-                "yt": "XLImAbcIowo"
+                "t": "p",
+                "x": "Global game company DoubleU Games said on the 2nd that it is expanding its use of artificial intelligence (AI) across its business, from game development to service operations and marketing, raising development speed and operational efficiency. According to the GDC 'State of the Game Industry' report, 40% of some 2,600 game industry workers in 69 countries use generative AI in their work."
               },
               {
                 "t": "p",
-                "x": "피트니스 게임 개발사 Talofa Games의 CEO Jenny Xu는 회사를 Cognition에 매각했고, 현재 새 이니셔티브인 Devin for Gaming을 이끌고 있다. 그는 AI 에이전트 Devin으로 Talofa를 완전히 자동화하고 게임 Monster Walk를 운영해 왔다. 매출은 여섯 배로 늘었고, 참여 시간은 약 50% 증가했으며, 로딩 시간은 약 삼 분에서 10초로 줄었다."
+                "x": "A leading example is the AI-based small-team development system at its subsidiary Paxie Games. Through its 'AI Studio', Paxie Games has made it possible for a small team to finish in about two weeks the game development that once took a team of more than 20 people several months. It has released titles including 'Wiggle Escape' and 'Tap Shift', and cumulative downloads of its casual games passed 65 million as of the end of October."
               },
               {
                 "t": "p",
-                "x": "Devin은 Nvidia T4s를 시작으로 GPU 가상 머신을 갖추게 된다. GPU가 없을 때 Devin은 게임 코드는 쓸 수 있어도 자신이 만든 게임을 제대로 플레이하지 못했다. 이제는 자체 클라우드 머신에서 게임을 처음부터 끝까지 빌드하고 실행하며 플레이테스트한다. Devin for Gaming은 인디 개발자에게 GPU 접근 권한과 함께 최대 $65,000 상당의 Devin 크레딧을 제공한다."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-                "cap": "Monster Walk는 Cognition의 Devin for Gaming으로 운영된다."
+                "x": "DoubleU Games is applying AI mainly to ▲faster content production, including 2D and 3D graphics, localization and prototyping ▲in-game economy design and personalized rewards using player behavior prediction models ▲automated ad creative production and optimized ad buying, and plans to widen its use of AI further next year."
               },
               {
                 "t": "p",
-                "x": "Xu는 개발, 디자인, 테스트, 플레이어 지원을 아우르는 봇 20개로 이뤄진 팀을 운영하면서도, 품질과 취향을 위해서는 사람의 검토가 여전히 중요하다고 말한다. 얼리 액세스 개발사로는 Pitch Labs, Hyperbond, Keeno Corp, Hidden Door, Talofa Games가 있다."
+                "x": "\"AI is already changing how DoubleU Games develops and operates across the board,\" a company official said."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cognitionが\nインディーにDevin開放",
-          "body": "Devin for GamingはインディーにNVIDIA T4のクラウド環境を提供する。",
-          "mini_headline": "Devin for Gaming、インディーに開放",
+          "headline": "ダブルユーゲームズ\n広告制作にもAI活用",
+          "body": "ダブルユーゲームズは開発・運営に続き、広告素材の制作までAIで自動化する。",
+          "mini_headline": "ダブルユーゲームズ、広告素材もAIで",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-                "cap": "Devin for Gamingの取り組み。出典：Cognition"
-              },
-              {
-                "t": "video",
-                "yt": "XLImAbcIowo"
+                "t": "p",
+                "x": "グローバルゲーム会社のダブルユーゲームズは2日、ゲーム開発からサービス運営、マーケティングまで事業全般で人工知能（AI）の活用範囲を広げ、開発スピードと運営効率を高めていると明らかにした。GDCの「ゲーム業界現況レポート」によると、69カ国のゲーム業界従事者約2600人のうち40%が業務で生成AIを活用している。"
               },
               {
                 "t": "p",
-                "x": "フィットネスゲーム開発会社Talofa GamesのCEO、Jenny Xuは同社をCognitionに売却し、現在は新たな取り組みであるDevin for Gamingを率いている。彼女はAIエージェントDevinを使ってTalofaを完全に自動化し、ゲームMonster Walkの運営を続けてきた。売上は六倍に伸び、エンゲージメント時間は約50%増え、ロード時間は約三分から10秒に短縮した。"
+                "x": "代表例は子会社パクシーゲームズ（Paxie Games）のAIベースの少人数開発体制だ。同社は「AIスタジオ」を通じ、従来20人以上の開発チームが数カ月かけていたゲーム開発を、少人数で約2週間で完了できるよう改善した。「ウィグルエスケープ」「タップシフト」などをリリースし、カジュアルゲームの累計ダウンロード数は10月末時点で6500万件を超えた。"
               },
               {
                 "t": "p",
-                "x": "DevinにはNvidia T4sを皮切りにGPU仮想マシンが用意される。GPUがなかった頃のDevinはゲームのコードは書けても、作ったものを実際にプレイすることはできなかった。現在は自前のクラウドマシン上で、ゲームのビルド、実行、プレイテストを一貫して行う。Devin for Gamingはインディー開発者にGPUへのアクセスと、最大$65,000分のDevinクレジットを提供する。"
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-                "cap": "Monster WalkはCognitionのDevin for Gamingで運営されている。"
+                "x": "ダブルユーゲームズは、▲2D・3Dグラフィック制作やローカライズ、試作開発などコンテンツ制作の高速化 ▲ユーザー行動予測モデルを活用したゲーム内経済の設計とパーソナライズされた特典の提供 ▲広告素材制作の自動化と広告運用の最適化などを中心にAIを活用しており、来年はAIの活用範囲をさらに広げる計画だ。"
               },
               {
                 "t": "p",
-                "x": "Xuは開発、デザイン、テスト、プレイヤーサポートにまたがる20体のボットのチームを運営しつつ、品質とセンスのためには人間によるレビューが引き続き重要だと語る。アーリーアクセスの開発者には、Pitch Labs、Hyperbond、Keeno Corp、Hidden Door、Talofa Gamesが名を連ねる。"
+                "x": "同社関係者は「AIはすでにダブルユーゲームズの開発と運営のあり方全般を変えつつある」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cognition\n向独立游戏开放Devin",
-          "body": "Devin for Gaming为独立开发者提供NVIDIA T4云机器，让代理试玩游戏。",
-          "mini_headline": "Devin for Gaming向独立开发者开放",
+          "headline": "DoubleU Games\nAI应用扩展至广告制作",
+          "body": "DoubleU Games继开发与运营之后，也将用AI自动化广告素材制作。",
+          "mini_headline": "DoubleU Games广告素材也交给AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-                "cap": "Devin for Gaming计划。来源：Cognition"
-              },
-              {
-                "t": "video",
-                "yt": "XLImAbcIowo"
+                "t": "p",
+                "x": "全球游戏公司DoubleU Games于2日表示，正将人工智能（AI）的应用范围扩大至从游戏开发、服务运营到营销的整个业务，以提升开发速度和运营效率。根据GDC《游戏产业现状报告》，69个国家的约2600名游戏从业者中，有40%在工作中使用生成式AI。"
               },
               {
                 "t": "p",
-                "x": "健身游戏开发商Talofa Games的CEO Jenny Xu已将公司出售给Cognition，现负责其新计划Devin for Gaming。她借助AI智能体Devin将Talofa完全自动化，并维持旗下游戏Monster Walk的运营；收入增长了六倍，参与时长增加约50%，加载时间从约三分钟缩短至10秒。"
+                "x": "代表性案例是子公司Paxie Games基于AI的小规模开发体系。Paxie Games通过“AI工作室”，将过去需要20多人的开发团队耗时数月完成的游戏开发，改进为由少量人员约两周即可完成。该公司已推出《Wiggle Escape》《Tap Shift》等游戏，截至10月底，休闲游戏累计下载量突破6500万次。"
               },
               {
                 "t": "p",
-                "x": "Devin将获得GPU虚拟机，首批采用Nvidia T4s。没有GPU时，Devin能编写游戏代码，却无法真正试玩自己做出的东西；如今它可以在自己的云端机器中端到端地构建、运行和试玩游戏。Devin for Gaming为独立开发者提供GPU访问权限，外加最高$65,000的Devin积分。"
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-                "cap": "Monster Walk运行于Cognition的Devin for Gaming之上。"
+                "x": "DoubleU Games主要在以下方面应用AI：▲加快2D·3D图形制作、本地化及原型开发等内容制作速度；▲利用用户行为预测模型进行游戏内经济设计并提供个性化福利；▲实现广告素材制作自动化及广告投放优化。公司计划明年进一步扩大AI的应用范围。"
               },
               {
                 "t": "p",
-                "x": "Xu管理着一支由20个机器人组成的团队，覆盖开发、设计、测试和玩家支持，同时她表示，在质量和品味上，人工审核依然重要。抢先体验的开发者包括Pitch Labs、Hyperbond、Keeno Corp、Hidden Door和Talofa Games。"
+                "x": "公司相关人士表示：“AI已经在全面改变DoubleU Games的开发和运营方式。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cognition abre Devin\na estudios de juegos indie",
-          "body": "Devin for Gaming ofrece a estudios indie máquinas NVIDIA T4 en la nube donde el agente crea, ejecuta y prueba juegos.",
-          "mini_headline": "Devin for Gaming se abre a los indies",
+          "headline": "DoubleU Games lleva la IA\na la creación de anuncios",
+          "body": "DoubleU Games automatiza con IA la producción de anuncios, tras aplicarla al desarrollo y la operación.",
+          "mini_headline": "DoubleU Games también usa IA para sus anuncios",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/devin-for-games.jpg",
-                "cap": "Iniciativa Devin for Gaming. Fuente: Cognition"
-              },
-              {
-                "t": "video",
-                "yt": "XLImAbcIowo"
+                "t": "p",
+                "x": "La empresa global de videojuegos DoubleU Games anunció el día 2 que está ampliando el uso de la inteligencia artificial (IA) a todo su negocio, desde el desarrollo de juegos hasta la operación de servicios y el marketing, para aumentar la velocidad de desarrollo y la eficiencia operativa. Según el informe 'Estado de la industria del videojuego' de la GDC, el 40% de unos 2600 profesionales del sector de 69 países usa IA generativa en su trabajo."
               },
               {
                 "t": "p",
-                "x": "Jenny Xu, CEO de Talofa Games, creadora de juegos de fitness, vendió su empresa a Cognition y ahora dirige su nueva iniciativa, Devin for Gaming. Usó el agente de AI Devin para automatizar por completo Talofa y mantener en marcha su juego Monster Walk; los ingresos se multiplicaron por seis, el tiempo de interacción subió cerca de un 50% y el tiempo de carga bajó de unos tres minutos a 10 segundos."
+                "x": "El caso más representativo es el sistema de desarrollo con equipos pequeños basado en IA de su filial Paxie Games. Mediante su 'AI Studio', Paxie Games ha logrado que un equipo reducido complete en unas dos semanas un desarrollo que antes llevaba varios meses a equipos de más de 20 personas. Ha lanzado títulos como 'Wiggle Escape' y 'Tap Shift', y las descargas acumuladas de sus juegos casuales superaban los 65 millones a finales de octubre."
               },
               {
                 "t": "p",
-                "x": "Devin contará con máquinas virtuales con GPU, empezando por las Nvidia T4s. Sin una GPU, Devin podía escribir código de juegos, pero no jugar realmente a lo que creaba; ahora crea, ejecuta y prueba el juego de principio a fin en su propia máquina en la nube. Devin for Gaming ofrece a los desarrolladores indie acceso a GPU y hasta $65,000 en créditos de Devin."
-              },
-              {
-                "t": "img",
-                "src": "https://gamesbeat.com/wp-content/uploads/2026/12/monster-walk.jpg",
-                "cap": "Monster Walk funciona con Devin for Gaming, de Cognition."
+                "x": "DoubleU Games aplica la IA principalmente a ▲acelerar la producción de contenidos, como gráficos 2D y 3D, localización y prototipos ▲diseñar la economía del juego y ofrecer beneficios personalizados con modelos de predicción del comportamiento de los usuarios ▲automatizar la producción de anuncios y optimizar su difusión, y prevé ampliar aún más el uso de la IA el próximo año."
               },
               {
                 "t": "p",
-                "x": "Xu dirige un equipo de 20 bots que abarca desarrollo, diseño, pruebas y atención a jugadores, aunque afirma que la revisión humana sigue siendo importante para la calidad y el gusto. Entre los desarrolladores con acceso anticipado están Pitch Labs, Hyperbond, Keeno Corp, Hidden Door y Talofa Games."
+                "x": "\"La IA ya está cambiando por completo la forma en que DoubleU Games desarrolla y opera\", dijo un responsable de la compañía."
               }
             ]
           }
@@ -1089,225 +999,213 @@
       }
     },
     {
-      "id": "amd-neural-rendering-fsr",
+      "id": "supercell-paananen-ai-interview",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AMD도 뉴럴 렌더링\n개발 공식 확인",
-      "body": "AMD는 NVIDIA DLSS 5 맞수를 준비하며 FSR을 구형 GPUs로 넓힌다.",
-      "mini_headline": "AMD, 뉴럴 렌더링 준비",
+      "headline": "Supercell CEO,\nAI·히트작·반발을 말하다",
+      "body": "Supercell CEO는 AI가 작은 팀을 돕되 이백만 신작은 필요 없다고 했다.",
+      "mini_headline": "Supercell CEO가 말하는 AI와 히트작",
       "tool": "Games",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
-      "accent": "#2ec5c5",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
+      "accent": "#ff5a4d",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+            "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
           },
           {
             "t": "p",
-            "x": "Nvidia가 뉴럴 렌더링 솔루션 DLSS 5를 내놓은 지 벌써 몇 달이 됐다. AMD 컴퓨팅·그래픽 부문 수석 VP 겸 GM Jack Huynh는 AMD도 이 기술을 개발하고 있다고 확인했다. \"물론 우리는 뉴럴 렌더링과 고급 그래픽을 개발하고 있습니다. 제게 중요한 건 '몰입감 있고 사실적인 경험을 유지하면서도 게이머가 기대하는 프레임 레이트를 어떻게 낼 것인가'입니다.\""
+            "x": "Supercell 대표 Ilkka Paananen이 Slush에서 Ferrari CEO Benedetto Vigna와 함께한 세션에 나와 AI와 새 히트작 출시, 커뮤니티 반발, 이 핀란드 회사가 겪은 실패를 두고 생각을 풀어놓았다."
+          },
+          {
+            "t": "video",
+            "yt": "2plj0rugsvw"
           },
           {
             "t": "p",
-            "x": "뉴럴 렌더링은 프레임 레이트보다 화질을 끌어올리는 데 초점을 둔다. DLSS 5는 AI 모델로 장면에 사실적인 조명과 재질을 입힌다. AMD 사용자는 지금껏 서드파티 모드로 DLSS 5를 따로 주입해야 했다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-            "cap": "적용 전"
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-            "cap": "적용 후"
+            "x": "그는 “그 이유는 우리 인간에게는 AI가 실제로 갖고 있지 않다고 생각하는 것, 바로 취향이라는 것이 있기 때문”이라며 “AI는 게임을 만드는 방식을 포함해 모든 것을 바꿀 것이다. 내가 무척 기대하는 점은 훨씬 작은 집단이 훨씬 더 나은 게임을 만들 수 있게 해 준다는 것”이라고 말했다."
           },
           {
             "t": "p",
-            "x": "Huynh는 FSR 적용 제품도 늘리겠다고 밝혔다. \"FSR로 돌아가 RDNA 2, RDNA 3까지 백포트했을 때... 사용자가 이미 가진 하드웨어가 무료로 업그레이드됐습니다. 이미 제품을 사 주셨으니, 애정으로 한 일입니다.\""
+            "x": "“AI의 좋은 소식은 요즘 거의 누구나 게임을 만들 수 있다는 것이고… 나쁜 소식은 거의 누구나 게임을 만들 수 있다는 것이다. 우리가 보기에 세상에 필요한 건 이백만 개의 새 게임이 아니다. 세상에 필요한 건 10개의 환상적인 새 게임이다.” 그는 AI로 다시 만든(AI-recreated) 게임이 아직 인간 팀이 만드는 경험의 “아마 80%” 수준에 그친다고 덧붙였다."
+          },
+          {
+            "t": "p",
+            "x": "히트작을 내려면 운과 훌륭한 팀, 위험을 감수하는 자세가 필요하다고 그는 말했다. Boom Beach, Clash Royale, Brawl Stars는 사내에서조차 반대에 부딪혔다. 반발을 두고는 “할 수 있는 최악의 일은 형편없는 업데이트를 내놓았는데 아무도 아무 말도 하지 않는 것”이라고 했다. 실패는 과학자의 사고방식으로 받아들인다. “참이든 거짓이든, 두 경우 모두 배운다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AMD confirms its own\nneural rendering push",
-          "body": "AMD says its answer to NVIDIA's DLSS 5 neural rendering is in the works, with FSR coming to more older GPUs.",
-          "mini_headline": "AMD readies\nneural rendering",
+          "headline": "Supercell's Paananen on AI,\nhits and player backlash",
+          "body": "Supercell CEO Ilkka Paananen says AI helps small teams make better games, but the world doesn't need two million more.",
+          "mini_headline": "Supercell CEO on AI and hitmaking",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
               },
               {
                 "t": "p",
-                "x": "We've had Nvidia's neural rendering solution for a few months now in the form of DLSS 5. AMD senior VP and GM of computing and graphics Jack Huynh has now confirmed AMD is working on it: \"Of course, we're working on neural rendering, advanced graphics, and for me it's, 'How do we maintain that immersive, photorealistic experience, but at the frame rate gamers expect?'\""
+                "x": "Supercell boss Ilkka Paananen talked through his thoughts on AI, launching new hits, community backlash and the Finnish firm’s failures at Slush, in a session alongside Ferrari CEO Benedetto Vigna."
+              },
+              {
+                "t": "video",
+                "yt": "2plj0rugsvw"
               },
               {
                 "t": "p",
-                "x": "Neural rendering focuses on improving visuals rather than frame rates; DLSS 5 uses an AI model to infuse the scene with photoreal lighting and materials. So far, AMD owners have had to inject DLSS 5 with third-party mods."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-                "cap": "Before"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-                "cap": "After"
+                "x": "“The reason is that we humans have something I don’t think AI really has, which is this thing called taste,” he said. “It’s going to change everything, including how games are created. What I’m so excited about is that it enables much smaller groups of people to build much better games.”"
               },
               {
                 "t": "p",
-                "x": "Huynh also says AMD will bring FSR to more products: \"When we went back to FSR and backported back to RDNA 2, RDNA 3... hardware they already owned, they now get a free upgrade. And we did it for love, because they already bought the product.\""
+                "x": "“The good news about AI is that almost anybody can create a game these days…the bad news is that almost anybody can create a game. From our perspective, the world doesn’t need two million new games. What the world needs is 10 fantastic new games.” He added that AI-recreated games are still “maybe 80%” of the experience a human team can create."
+              },
+              {
+                "t": "p",
+                "x": "On hits, he said game-makers need luck, a great team and to take a risk; Boom Beach, Clash Royale and Brawl Stars faced opposition even internally. On backlash: “The worst thing you could possibly do is launch a terrible update and have nobody say anything.” On failures, he has adopted the thinking from science: “Whether it’s true or false, in both cases you learn.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "AMD도 뉴럴 렌더링\n개발 공식 확인",
-          "body": "AMD는 NVIDIA DLSS 5 맞수를 준비하며 FSR을 구형 GPUs로 넓힌다.",
-          "mini_headline": "AMD, 뉴럴 렌더링 준비",
+          "headline": "Supercell CEO,\nAI·히트작·반발을 말하다",
+          "body": "Supercell CEO는 AI가 작은 팀을 돕되 이백만 신작은 필요 없다고 했다.",
+          "mini_headline": "Supercell CEO가 말하는 AI와 히트작",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Nvidia가 뉴럴 렌더링 솔루션 DLSS 5를 내놓은 지 벌써 몇 달이 됐다. AMD 컴퓨팅·그래픽 부문 수석 VP 겸 GM Jack Huynh는 AMD도 이 기술을 개발하고 있다고 확인했다. \"물론 우리는 뉴럴 렌더링과 고급 그래픽을 개발하고 있습니다. 제게 중요한 건 '몰입감 있고 사실적인 경험을 유지하면서도 게이머가 기대하는 프레임 레이트를 어떻게 낼 것인가'입니다.\""
+                "x": "Supercell 대표 Ilkka Paananen이 Slush에서 Ferrari CEO Benedetto Vigna와 함께한 세션에 나와 AI와 새 히트작 출시, 커뮤니티 반발, 이 핀란드 회사가 겪은 실패를 두고 생각을 풀어놓았다."
+              },
+              {
+                "t": "video",
+                "yt": "2plj0rugsvw"
               },
               {
                 "t": "p",
-                "x": "뉴럴 렌더링은 프레임 레이트보다 화질을 끌어올리는 데 초점을 둔다. DLSS 5는 AI 모델로 장면에 사실적인 조명과 재질을 입힌다. AMD 사용자는 지금껏 서드파티 모드로 DLSS 5를 따로 주입해야 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-                "cap": "적용 전"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-                "cap": "적용 후"
+                "x": "그는 “그 이유는 우리 인간에게는 AI가 실제로 갖고 있지 않다고 생각하는 것, 바로 취향이라는 것이 있기 때문”이라며 “AI는 게임을 만드는 방식을 포함해 모든 것을 바꿀 것이다. 내가 무척 기대하는 점은 훨씬 작은 집단이 훨씬 더 나은 게임을 만들 수 있게 해 준다는 것”이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "Huynh는 FSR 적용 제품도 늘리겠다고 밝혔다. \"FSR로 돌아가 RDNA 2, RDNA 3까지 백포트했을 때... 사용자가 이미 가진 하드웨어가 무료로 업그레이드됐습니다. 이미 제품을 사 주셨으니, 애정으로 한 일입니다.\""
+                "x": "“AI의 좋은 소식은 요즘 거의 누구나 게임을 만들 수 있다는 것이고… 나쁜 소식은 거의 누구나 게임을 만들 수 있다는 것이다. 우리가 보기에 세상에 필요한 건 이백만 개의 새 게임이 아니다. 세상에 필요한 건 10개의 환상적인 새 게임이다.” 그는 AI로 다시 만든(AI-recreated) 게임이 아직 인간 팀이 만드는 경험의 “아마 80%” 수준에 그친다고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "히트작을 내려면 운과 훌륭한 팀, 위험을 감수하는 자세가 필요하다고 그는 말했다. Boom Beach, Clash Royale, Brawl Stars는 사내에서조차 반대에 부딪혔다. 반발을 두고는 “할 수 있는 최악의 일은 형편없는 업데이트를 내놓았는데 아무도 아무 말도 하지 않는 것”이라고 했다. 실패는 과학자의 사고방식으로 받아들인다. “참이든 거짓이든, 두 경우 모두 배운다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AMDもニューラル\nレンダリング開発を明言",
-          "body": "AMDはNVIDIAのDLSS 5対抗技術を開発中で、FSRも多くの旧型GPUsに広げる。",
-          "mini_headline": "AMDがニューラルレンダリング準備",
+          "headline": "SupercellのCEO\nAI・ヒット・反発を語る",
+          "body": "Supercell CEOは、AIは小さなチームを助けるが二百万本の新作は不要だと語った。",
+          "mini_headline": "Supercell CEOが語るAIとヒット作",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
               },
               {
                 "t": "p",
-                "x": "NvidiaのニューラルレンダリングソリューションはDLSS 5という形で、すでに数カ月前から登場している。AMDのコンピューティング＆グラフィックス担当シニアVP兼GMであるJack Huynhは、AMDもこれに取り組んでいることを認めた。「もちろん、ニューラルレンダリングや先進的なグラフィックスに取り組んでいる。私にとっての課題は『没入感のあるフォトリアルな体験を保ちながら、ゲーマーが期待するフレームレートをどう実現するか』だ」"
+                "x": "SupercellのトップIlkka Paananen氏は、Slushで行われたFerrari CEOのBenedetto Vigna氏とのセッションで、AI、新たなヒット作の投入、コミュニティの反発、そしてこのフィンランド企業の失敗について考えを語った。"
+              },
+              {
+                "t": "video",
+                "yt": "2plj0rugsvw"
               },
               {
                 "t": "p",
-                "x": "ニューラルレンダリングはフレームレートよりも映像の向上に重点を置く。DLSS 5はAIモデルを使い、シーンにフォトリアルな照明と質感を与える。これまでAMDユーザーは、サードパーティ製のModでDLSS 5を組み込むしかなかった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-                "cap": "適用前"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-                "cap": "適用後"
+                "x": "「その理由は、私たち人間にはAIが本当には持っていないと思うもの、つまり『センス』と呼ばれるものがあるからだ」と同氏は語った。「AIはゲームの作り方を含め、あらゆるものを変えるだろう。私が非常にわくわくしているのは、はるかに少人数のグループがはるかに優れたゲームを作れるようになることだ」"
               },
               {
                 "t": "p",
-                "x": "HuynhはFSRをより多くの製品に展開するとも述べた。「FSRに立ち返り、RDNA 2、RDNA 3へバックポートしたことで……ユーザーがすでに持っているハードウェアが無償でアップグレードされた。すでに製品を買ってくれたのだから、愛情を込めてやったことだ」"
+                "x": "「AIの良いニュースは、今やほぼ誰でもゲームを作れることだ…悪いニュースは、ほぼ誰でもゲームを作れることだ。私たちの視点では、世界に二百万本の新作ゲームは必要ない。世界に必要なのは10本の素晴らしい新作だ」。さらに同氏は、AIで再現したゲーム（AI-recreated）は依然として、人間のチームが生み出せる体験の「おそらく80%」にとどまると付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "ヒット作については、ゲーム開発者には運と優れたチーム、そしてリスクを取ることが必要だと述べた。Boom Beach、Clash Royale、Brawl Starsは社内でさえ反対に直面したという。反発については「考えうる最悪のことは、ひどいアップデートを出したのに誰も何も言わないことだ」と語った。失敗については科学の考え方を取り入れたという。「正しくても誤りでも、どちらの場合も学びがある」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AMD确认也在\n开发神经渲染",
-          "body": "AMD称对标NVIDIA DLSS 5的神经渲染正在开发，FSR也将支持更多旧款GPUs。",
-          "mini_headline": "AMD筹备神经渲染",
+          "headline": "Supercell CEO谈\nAI、爆款与玩家反弹",
+          "body": "Supercell CEO称AI能帮小团队做出更好的游戏，但世界不需要两百万款新游戏。",
+          "mini_headline": "Supercell CEO谈AI与爆款",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Nvidia的神经渲染方案以DLSS 5的形式问世已有几个月。AMD计算与图形事业部高级VP兼GM Jack Huynh现已确认AMD正在开发该技术：“当然，我们正在研究神经渲染和先进图形。对我来说，问题在于‘如何在保持沉浸式、照片级真实体验的同时，达到玩家期望的帧率？’”"
+                "x": "Supercell掌门人Ilkka Paananen在Slush上与Ferrari CEO Benedetto Vigna同台，谈及他对AI、推出新爆款、社区反弹以及这家芬兰公司过往失败的看法。"
+              },
+              {
+                "t": "video",
+                "yt": "2plj0rugsvw"
               },
               {
                 "t": "p",
-                "x": "神经渲染侧重提升画面而非帧率；DLSS 5利用AI模型为场景注入照片级的光照和材质。到目前为止，AMD用户只能通过第三方模组来注入DLSS 5。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-                "cap": "之前"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-                "cap": "之后"
+                "x": "“原因在于，我们人类拥有一种我认为AI并不真正具备的东西，那就是所谓的品味，”他说。“它将改变一切，包括游戏的创作方式。让我非常兴奋的是，它能让规模小得多的团队做出好得多的游戏。”"
               },
               {
                 "t": "p",
-                "x": "Huynh还表示，AMD将把FSR带到更多产品上：“当我们回到FSR，把它向后移植到RDNA 2、RDNA 3……用户已拥有的硬件就能免费升级。我们这么做是出于热爱，因为他们已经买了产品。”"
+                "x": "“AI的好消息是，如今几乎任何人都能做游戏……坏消息是，几乎任何人都能做游戏。在我们看来，世界不需要两百万款新游戏，世界需要的是10款出色的新游戏。”他还表示，AI重制的游戏（AI-recreated）目前仍只达到人类团队所能创造体验的“大概80%”。"
+              },
+              {
+                "t": "p",
+                "x": "谈到爆款，他说游戏开发者需要运气、优秀的团队以及敢于冒险；Boom Beach、Clash Royale和Brawl Stars甚至在公司内部都曾遭到反对。谈到玩家反弹：“你能做的最糟糕的事，就是推出一个糟糕的更新，却没有任何人发声。”谈到失败，他借鉴了科学的思维方式：“无论结果是真是假，两种情况下你都能学到东西。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "AMD confirma que prepara\nsu propio renderizado neuronal",
-          "body": "AMD afirma que prepara su respuesta al renderizado neuronal de DLSS 5 de NVIDIA y llevará FSR a más GPUs antiguas.",
-          "mini_headline": "AMD prepara renderizado neuronal",
+          "headline": "Supercell: Paananen habla de IA,\néxitos y rechazo de jugadores",
+          "body": "El CEO de Supercell dice que la IA ayuda a equipos pequeños, pero el mundo no necesita dos millones de juegos más.",
+          "mini_headline": "El CEO de Supercell habla de IA y éxitos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
               },
               {
                 "t": "p",
-                "x": "La solución de renderizado neuronal de Nvidia lleva ya unos meses disponible en forma de DLSS 5. Jack Huynh, VP sénior y GM de computación y gráficos de AMD, ha confirmado ahora que AMD trabaja en ello: \"Por supuesto, estamos trabajando en renderizado neuronal y gráficos avanzados, y para mí la cuestión es: '¿Cómo mantenemos esa experiencia inmersiva y fotorrealista, pero con la tasa de fotogramas que esperan los jugadores?'\""
+                "x": "Ilkka Paananen, máximo responsable de Supercell, expuso sus ideas sobre la IA, el lanzamiento de nuevos éxitos, el rechazo de la comunidad y los fracasos de la compañía finlandesa en Slush, en una sesión junto al CEO de Ferrari, Benedetto Vigna."
+              },
+              {
+                "t": "video",
+                "yt": "2plj0rugsvw"
               },
               {
                 "t": "p",
-                "x": "El renderizado neuronal se centra en mejorar la imagen más que la tasa de fotogramas; DLSS 5 usa un modelo de AI para dotar a la escena de iluminación y materiales fotorrealistas. Hasta ahora, los usuarios de AMD han tenido que inyectar DLSS 5 con mods de terceros."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-                "cap": "Antes"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-                "cap": "Después"
+                "x": "\"La razón es que los humanos tenemos algo que no creo que la IA tenga realmente: eso que llamamos gusto\", afirmó. \"Va a cambiarlo todo, incluida la forma de crear juegos. Lo que más me entusiasma es que permite que grupos mucho más pequeños de personas creen juegos mucho mejores\"."
               },
               {
                 "t": "p",
-                "x": "Huynh también afirma que AMD llevará FSR a más productos: \"Cuando volvimos a FSR y lo portamos a RDNA 2, RDNA 3... hardware que ya tenían, ahora reciben una mejora gratuita. Y lo hicimos por cariño, porque ya habían comprado el producto\"."
+                "x": "\"La buena noticia de la IA es que hoy en día casi cualquiera puede crear un juego… la mala noticia es que casi cualquiera puede crear un juego. Desde nuestra perspectiva, el mundo no necesita dos millones de juegos nuevos. Lo que el mundo necesita son 10 juegos nuevos fantásticos\". Añadió que los juegos recreados con IA (AI-recreated) siguen ofreciendo \"quizá un 80%\" de la experiencia que puede crear un equipo humano."
+              },
+              {
+                "t": "p",
+                "x": "Sobre los éxitos, dijo que los creadores de juegos necesitan suerte, un gran equipo y asumir riesgos; Boom Beach, Clash Royale y Brawl Stars encontraron oposición incluso dentro de la empresa. Sobre el rechazo: \"Lo peor que se puede hacer es lanzar una actualización terrible y que nadie diga nada\". Sobre los fracasos, ha adoptado el enfoque de la ciencia: \"Tanto si es cierto como si es falso, en ambos casos aprendes\"."
               }
             ]
           }
@@ -1315,145 +1213,489 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AMD도 뉴럴 렌더링\n개발 공식 확인",
-          "body": "AMD는 NVIDIA DLSS 5 맞수를 준비하며 FSR을 구형 GPUs로 넓힌다.",
-          "mini_headline": "AMD, 뉴럴 렌더링 준비",
+          "headline": "Supercell CEO,\nAI·히트작·반발을 말하다",
+          "body": "Supercell CEO는 AI가 작은 팀을 돕되 이백만 신작은 필요 없다고 했다.",
+          "mini_headline": "Supercell CEO가 말하는 AI와 히트작",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Nvidia의 뉴럴 렌더링 솔루션은 DLSS 5라는 형태로 이미 몇 달째 나와 있다. AMD 컴퓨팅·그래픽 부문 수석 VP 겸 GM인 Jack Huynh는 이제 AMD도 이를 개발 중이라고 확인했다. \"물론 우리는 뉴럴 렌더링과 고급 그래픽을 개발하고 있습니다. 제게 중요한 건 '몰입감 있고 사실적인 경험을 유지하면서도 게이머가 기대하는 프레임 레이트를 어떻게 낼 것인가'입니다.\""
+                "x": "Supercell 대표 Ilkka Paananen이 Slush에서 Ferrari CEO Benedetto Vigna와 함께한 세션에서 AI, 새 히트작 출시, 커뮤니티 반발, 그리고 이 핀란드 회사의 실패에 대한 생각을 풀어놓았다."
+              },
+              {
+                "t": "video",
+                "yt": "2plj0rugsvw"
               },
               {
                 "t": "p",
-                "x": "뉴럴 렌더링은 프레임 레이트보다 화질 향상에 초점을 둔다. DLSS 5는 AI 모델로 장면에 사실적인 조명과 재질을 입힌다. 지금까지 AMD 사용자는 서드파티 모드로 DLSS 5를 주입해야 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-                "cap": "적용 전"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-                "cap": "적용 후"
+                "x": "그는 “그 이유는 우리 인간에게는 AI가 실제로 갖고 있지 않다고 생각하는 것, 바로 취향이라는 것이 있기 때문”이라며 “AI는 게임을 만드는 방식을 포함해 모든 것을 바꿀 것이다. 내가 무척 기대하는 점은 훨씬 작은 집단이 훨씬 더 나은 게임을 만들 수 있게 해 준다는 것”이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "Huynh는 AMD가 FSR을 더 많은 제품에 적용하겠다고도 밝혔다. \"FSR로 돌아가 RDNA 2, RDNA 3까지 백포트했을 때... 사용자가 이미 가진 하드웨어가 무료로 업그레이드됐습니다. 이미 제품을 사 주셨으니, 애정으로 한 일입니다.\""
+                "x": "“AI의 좋은 소식은 요즘 거의 누구나 게임을 만들 수 있다는 것이고… 나쁜 소식은 거의 누구나 게임을 만들 수 있다는 것이다. 우리가 보기에 세상에 필요한 건 이백만 개의 새 게임이 아니다. 세상에 필요한 건 10개의 환상적인 새 게임이다.” 그는 AI로 다시 만든(AI-recreated) 게임이 여전히 인간 팀이 만들 수 있는 경험의 “아마 80%” 수준이라고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "히트작에 대해 그는 게임 제작자에게 운, 훌륭한 팀, 그리고 위험을 감수하는 자세가 필요하다고 말했다. Boom Beach, Clash Royale, Brawl Stars는 사내에서조차 반대에 부딪혔다. 반발에 대해서는 “할 수 있는 최악의 일은 형편없는 업데이트를 내놓았는데 아무도 아무 말도 하지 않는 것”이라고 했다. 실패에 대해서는 과학의 사고방식을 받아들였다. “참이든 거짓이든, 두 경우 모두 배운다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AMDもニューラル\nレンダリング開発を明言",
-          "body": "AMDはNVIDIAのDLSS 5対抗技術を開発中で、FSRも多くの旧型GPUsに広げる。",
-          "mini_headline": "AMDがニューラルレンダリング準備",
+          "headline": "SupercellのCEO\nAI・ヒット・反発を語る",
+          "body": "Supercell CEOは、AIは小さなチームを助けるが二百万本の新作は不要だと語った。",
+          "mini_headline": "Supercell CEOが語るAIとヒット作",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
               },
               {
                 "t": "p",
-                "x": "NvidiaのニューラルレンダリングソリューションはDLSS 5という形で、すでに数カ月前から登場している。AMDのコンピューティング＆グラフィックス担当シニアVP兼GMであるJack Huynhは、AMDもこれに取り組んでいることを認めた。「もちろん、ニューラルレンダリングや先進的なグラフィックスに取り組んでいる。私にとっての課題は『没入感のあるフォトリアルな体験を保ちながら、ゲーマーが期待するフレームレートをどう実現するか』だ」"
+                "x": "SupercellのトップIlkka Paananen氏は、Slushで行われたFerrari CEOのBenedetto Vigna氏とのセッションで、AI、新たなヒット作の投入、コミュニティの反発、そしてこのフィンランド企業の失敗について考えを語った。"
+              },
+              {
+                "t": "video",
+                "yt": "2plj0rugsvw"
               },
               {
                 "t": "p",
-                "x": "ニューラルレンダリングはフレームレートよりも映像の向上に重点を置く。DLSS 5はAIモデルを使い、シーンにフォトリアルな照明と質感を与える。これまでAMDユーザーは、サードパーティ製のModでDLSS 5を組み込むしかなかった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-                "cap": "適用前"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-                "cap": "適用後"
+                "x": "「その理由は、私たち人間にはAIが本当には持っていないと思うもの、つまり『センス』と呼ばれるものがあるからだ」と同氏は語った。「AIはゲームの作り方を含め、あらゆるものを変えるだろう。私が非常にわくわくしているのは、はるかに少人数のグループがはるかに優れたゲームを作れるようになることだ」"
               },
               {
                 "t": "p",
-                "x": "HuynhはFSRをより多くの製品に展開するとも述べた。「FSRに立ち返り、RDNA 2、RDNA 3へバックポートしたことで……ユーザーがすでに持っているハードウェアが無償でアップグレードされた。すでに製品を買ってくれたのだから、愛情を込めてやったことだ」"
+                "x": "「AIの良いニュースは、今やほぼ誰でもゲームを作れることだ…悪いニュースは、ほぼ誰でもゲームを作れることだ。私たちの視点では、世界に二百万本の新作ゲームは必要ない。世界に必要なのは10本の素晴らしい新作だ」。さらに同氏は、AIで再現したゲーム（AI-recreated）は依然として、人間のチームが生み出せる体験の「おそらく80%」にとどまると付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "ヒット作については、ゲーム開発者には運と優れたチーム、そしてリスクを取ることが必要だと述べた。Boom Beach、Clash Royale、Brawl Starsは社内でさえ反対に直面したという。反発については「考えうる最悪のことは、ひどいアップデートを出したのに誰も何も言わないことだ」と語った。失敗については科学の考え方を取り入れたという。「正しくても誤りでも、どちらの場合も学びがある」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AMD确认也在\n开发神经渲染",
-          "body": "AMD称对标NVIDIA DLSS 5的神经渲染正在开发，FSR也将支持更多旧款GPUs。",
-          "mini_headline": "AMD筹备神经渲染",
+          "headline": "Supercell CEO谈\nAI、爆款与玩家反弹",
+          "body": "Supercell CEO称AI能帮小团队做出更好的游戏，但世界不需要两百万款新游戏。",
+          "mini_headline": "Supercell CEO谈AI与爆款",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Nvidia的神经渲染方案以DLSS 5的形式问世已有几个月。AMD计算与图形事业部高级VP兼GM Jack Huynh现已确认AMD正在开发该技术：“当然，我们正在研究神经渲染和先进图形。对我来说，问题在于‘如何在保持沉浸式、照片级真实体验的同时，达到玩家期望的帧率？’”"
+                "x": "Supercell掌门人Ilkka Paananen在Slush上与Ferrari CEO Benedetto Vigna同台，谈及他对AI、推出新爆款、社区反弹以及这家芬兰公司过往失败的看法。"
+              },
+              {
+                "t": "video",
+                "yt": "2plj0rugsvw"
               },
               {
                 "t": "p",
-                "x": "神经渲染侧重提升画面而非帧率；DLSS 5利用AI模型为场景注入照片级的光照和材质。到目前为止，AMD用户只能通过第三方模组来注入DLSS 5。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-                "cap": "之前"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-                "cap": "之后"
+                "x": "“原因在于，我们人类拥有一种我认为AI并不真正具备的东西，那就是所谓的品味，”他说。“它将改变一切，包括游戏的创作方式。让我非常兴奋的是，它能让规模小得多的团队做出好得多的游戏。”"
               },
               {
                 "t": "p",
-                "x": "Huynh还表示，AMD将把FSR带到更多产品上：“当我们回到FSR，把它向后移植到RDNA 2、RDNA 3……用户已拥有的硬件就能免费升级。我们这么做是出于热爱，因为他们已经买了产品。”"
+                "x": "“AI的好消息是，如今几乎任何人都能做游戏……坏消息是，几乎任何人都能做游戏。在我们看来，世界不需要两百万款新游戏，世界需要的是10款出色的新游戏。”他还表示，AI重制的游戏（AI-recreated）目前仍只达到人类团队所能创造体验的“大概80%”。"
+              },
+              {
+                "t": "p",
+                "x": "谈到爆款，他说游戏开发者需要运气、优秀的团队以及敢于冒险；Boom Beach、Clash Royale和Brawl Stars甚至在公司内部都曾遭到反对。谈到玩家反弹：“你能做的最糟糕的事，就是推出一个糟糕的更新，却没有任何人发声。”谈到失败，他借鉴了科学的思维方式：“无论结果是真是假，两种情况下你都能学到东西。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "AMD confirma que prepara\nsu propio renderizado neuronal",
-          "body": "AMD afirma que prepara su respuesta al renderizado neuronal de DLSS 5 de NVIDIA y llevará FSR a más GPUs antiguas.",
-          "mini_headline": "AMD prepara renderizado neuronal",
+          "headline": "Supercell: Paananen habla de IA,\néxitos y rechazo de jugadores",
+          "body": "El CEO de Supercell dice que la IA ayuda a equipos pequeños, pero el mundo no necesita dos millones de juegos más.",
+          "mini_headline": "El CEO de Supercell habla de IA y éxitos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg"
+                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
               },
               {
                 "t": "p",
-                "x": "La solución de renderizado neuronal de Nvidia lleva ya unos meses disponible en forma de DLSS 5. Jack Huynh, VP sénior y GM de computación y gráficos de AMD, ha confirmado ahora que AMD trabaja en ello: \"Por supuesto, estamos trabajando en renderizado neuronal y gráficos avanzados, y para mí la cuestión es: '¿Cómo mantenemos esa experiencia inmersiva y fotorrealista, pero con la tasa de fotogramas que esperan los jugadores?'\""
+                "x": "Ilkka Paananen, máximo responsable de Supercell, expuso sus ideas sobre la IA, el lanzamiento de nuevos éxitos, el rechazo de la comunidad y los fracasos de la compañía finlandesa en Slush, en una sesión junto al CEO de Ferrari, Benedetto Vigna."
+              },
+              {
+                "t": "video",
+                "yt": "2plj0rugsvw"
               },
               {
                 "t": "p",
-                "x": "El renderizado neuronal se centra en mejorar la imagen más que la tasa de fotogramas; DLSS 5 usa un modelo de AI para dotar a la escena de iluminación y materiales fotorrealistas. Hasta ahora, los usuarios de AMD han tenido que inyectar DLSS 5 con mods de terceros."
+                "x": "\"La razón es que los humanos tenemos algo que no creo que la IA tenga realmente: eso que llamamos gusto\", afirmó. \"Va a cambiarlo todo, incluida la forma de crear juegos. Lo que más me entusiasma es que permite que grupos mucho más pequeños de personas creen juegos mucho mejores\"."
+              },
+              {
+                "t": "p",
+                "x": "\"La buena noticia de la IA es que hoy en día casi cualquiera puede crear un juego… la mala noticia es que casi cualquiera puede crear un juego. Desde nuestra perspectiva, el mundo no necesita dos millones de juegos nuevos. Lo que el mundo necesita son 10 juegos nuevos fantásticos\". Añadió que los juegos recreados con IA (AI-recreated) siguen ofreciendo \"quizá un 80%\" de la experiencia que puede crear un equipo humano."
+              },
+              {
+                "t": "p",
+                "x": "Sobre los éxitos, dijo que los creadores de juegos necesitan suerte, un gran equipo y asumir riesgos; Boom Beach, Clash Royale y Brawl Stars encontraron oposición incluso dentro de la empresa. Sobre el rechazo: \"Lo peor que se puede hacer es lanzar una actualización terrible y que nadie diga nada\". Sobre los fracasos, ha adoptado el enfoque de la ciencia: \"Tanto si es cierto como si es falso, en ambos casos aprendes\"."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "gamespark-noai-showcase-organiser",
+      "source_lang": "ja",
+      "eyebrow": "AI NEWS",
+      "headline": "생성 AI 금지 전시회\n주최자에 AI 사용 의혹",
+      "body": "생성 AI 금지 전시회 주최자가 SNS에 AI 이미지를 여럿 썼다는 지적이 나왔다.",
+      "mini_headline": "생성 AI 금지전 주최자에 의혹",
+      "tool": "Games",
+      "source": "Game*Spark",
+      "url": "https://www.gamespark.jp/article/2026/12/04/175683.html",
+      "accent": "#eb367f",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+          },
+          {
+            "t": "p",
+            "x": "인디 게임 마케팅 사업을 하는 Pirate PR은 2026년 12월 4일 X에 글을 올려, Dev Land Marketing이 주최하는 '생성 AI 미사용' 인디 게임 쇼케이스 'Games without AI showcase'의 운영사가 정작 생성 AI를 많이 쓰는 게 맞느냐고 물었다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+          },
+          {
+            "t": "p",
+            "x": "'Games without AI showcase'는 '인간의 창의성을 기리고 독립 게임 개발자를 지원한다'를 목적으로 내걸고 현지 시간 11월 25일부터 열린 인디 게임 쇼케이스다. Steam에서는 12월 6일까지 이 쇼케이스가 주최하는 서드파티 이벤트가 이어진다. 생성 AI로 만든 아트, 음악, 음성을 쓰지 않는 것이 참가 조건이다."
+          },
+          {
+            "t": "p",
+            "x": "개최를 알릴 때부터 '생성 AI로 만든 코드는 조건에 포함하지 않느냐'는 지적이 잇따랐다. 공식 사이트에는 '개발자가 코드의 AI 생성을 공개적으로 인정하면 제출을 받지 않지만, 그 이상 조사할 수는 없다'고 적혀 있다."
+          },
+          {
+            "t": "p",
+            "x": "여기에 이 쇼케이스 운영 측(공식 사이트에 따르면 개인 단위)이 버젓이 생성 AI를 쓴다는 Pirate PR의 지적이 새로 나왔다. 문제의 이미지는 지금은 운영 측 X 계정에서 지워진 것으로 보이지만, '생성 AI 미사용'을 내세우면서 '운영은 생성 AI를 활용한다'는 태도에 의문을 품은 사람이 많았던 듯하다."
+          }
+        ]
+      },
+      "text": {
+        "ja": {
+          "headline": "生成AI禁止の展示会\n主催者に生成AI使用疑惑",
+          "body": "生成AI禁止のインディー展示会の主催者が、SNSで生成AI画像を多用していると指摘された。",
+          "mini_headline": "生成AI禁止展の主催者に疑惑",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+              },
+              {
+                "t": "p",
+                "x": "インディーゲームのマーケティング事業を行うPirate PRは2026年12月4日、Dev Land Marketingが主催する\"生成AI未使用\"のインディーゲームショーケース「Games without AI showcase」に対し、その運営企業が生成AIを多用しているのはいかがなものか？という疑念をX上にて表明しました。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/WGUz5Ea2ALDy7Le837zmE8.jpg",
-                "cap": "Antes"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/5cX3yLmtrZsVRXfy4cTNdD.jpg",
-                "cap": "Después"
+                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
               },
               {
                 "t": "p",
-                "x": "Huynh también afirma que AMD llevará FSR a más productos: \"Cuando volvimos a FSR y lo portamos a RDNA 2, RDNA 3... hardware que ya tenían, ahora reciben una mejora gratuita. Y lo hicimos por cariño, porque ya habían comprado el producto\"."
+                "x": "「Games without AI showcase」は、「人間の創造性を称え、独立系ゲーム開発者を支援する」という目的を掲げて現地時間11月25日より開催されているインディーゲームショーケースです。12月6日までSteamにて同ショーケース主催のサードパーティイベントが行われています。参加条件は生成AIで制作したアート、音楽、ボイスを使っていないことです。"
+              },
+              {
+                "t": "p",
+                "x": "開催告知当初から「生成AIによるコードの生成は条件に含めないのか」というツッコミが相次ぎ、公式サイトには「もし開発者がコードのAI生成を公に認めたならば提出は受け入れられないが、調査についてはそれ以上進めることはできない」と記されています。"
+              },
+              {
+                "t": "p",
+                "x": "今回、このショーケースの運営（公式サイトによると個人ベース）が堂々と生成AIを使用しているというPirate PRの新たな指摘が加わりました。現在運営側のXアカウントからは指摘された画像は削除されているようですが、「生成AI不使用」を謳いながら「運営は生成AIを活用する」という姿勢に疑念を覚えた人は多かったようです。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Organiser of no-AI showcase\naccused of using generative AI",
+          "body": "The organiser of an indie showcase banning generative AI is accused of heavily using AI images on social media.",
+          "mini_headline": "No-AI showcase organiser faces AI accusations",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+              },
+              {
+                "t": "p",
+                "x": "Pirate PR, which runs an indie game marketing business, voiced doubts on X on December 4, 2026 about the \"no generative AI\" indie game showcase \"Games without AI showcase\" hosted by Dev Land Marketing, questioning whether it is appropriate for the company running it to make heavy use of generative AI."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+              },
+              {
+                "t": "p",
+                "x": "\"Games without AI showcase\" is an indie game showcase that has been running since November 25 local time with the stated aim of \"celebrating human creativity and supporting independent game developers.\" A third-party event hosted by the showcase is running on Steam until December 6. The condition for taking part is not using art, music or voices made with generative AI."
+              },
+              {
+                "t": "p",
+                "x": "Ever since it was announced, people have repeatedly asked, \"Doesn't the condition cover code generated by generative AI?\" The official website states: \"If a developer publicly admits to AI-generating their code, the submission will not be accepted, but we cannot investigate any further than that.\""
+              },
+              {
+                "t": "p",
+                "x": "Now Pirate PR has added a new accusation: that the showcase's organiser (an individual, according to the official website) is openly using generative AI. The images in question appear to have since been deleted from the organiser's X account, but many people seemed to have doubts about a stance that touts \"no generative AI\" while \"the organiser makes use of generative AI.\""
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "생성 AI 금지 전시회\n주최자에 AI 사용 의혹",
+          "body": "생성 AI 금지 전시회 주최자가 SNS에 AI 이미지를 여럿 썼다는 지적이 나왔다.",
+          "mini_headline": "생성 AI 금지전 주최자에 의혹",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+              },
+              {
+                "t": "p",
+                "x": "인디 게임 마케팅 사업을 하는 Pirate PR은 2026년 12월 4일 X에 글을 올려, Dev Land Marketing이 주최하는 '생성 AI 미사용' 인디 게임 쇼케이스 'Games without AI showcase'의 운영사가 정작 생성 AI를 많이 쓰는 게 맞느냐고 물었다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+              },
+              {
+                "t": "p",
+                "x": "'Games without AI showcase'는 '인간의 창의성을 기리고 독립 게임 개발자를 지원한다'를 목적으로 내걸고 현지 시간 11월 25일부터 열린 인디 게임 쇼케이스다. Steam에서는 12월 6일까지 이 쇼케이스가 주최하는 서드파티 이벤트가 이어진다. 생성 AI로 만든 아트, 음악, 음성을 쓰지 않는 것이 참가 조건이다."
+              },
+              {
+                "t": "p",
+                "x": "개최를 알릴 때부터 '생성 AI로 만든 코드는 조건에 포함하지 않느냐'는 지적이 잇따랐다. 공식 사이트에는 '개발자가 코드의 AI 생성을 공개적으로 인정하면 제출을 받지 않지만, 그 이상 조사할 수는 없다'고 적혀 있다."
+              },
+              {
+                "t": "p",
+                "x": "여기에 이 쇼케이스 운영 측(공식 사이트에 따르면 개인 단위)이 버젓이 생성 AI를 쓴다는 Pirate PR의 지적이 새로 나왔다. 문제의 이미지는 지금은 운영 측 X 계정에서 지워진 것으로 보이지만, '생성 AI 미사용'을 내세우면서 '운영은 생성 AI를 활용한다'는 태도에 의문을 품은 사람이 많았던 듯하다."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "禁用生成式AI的展会\n主办方被指用生成式AI",
+          "body": "禁止生成式AI的独立游戏展主办方，被指在社交媒体上大量使用生成式AI图片。",
+          "mini_headline": "禁AI展会主办方陷AI疑云",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+              },
+              {
+                "t": "p",
+                "x": "从事独立游戏营销业务的Pirate PR于2026年12月4日在X上发文，对Dev Land Marketing主办的“未使用生成式AI”独立游戏展示会“Games without AI showcase”提出质疑：其运营方自己却大量使用生成式AI，这样合适吗？"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+              },
+              {
+                "t": "p",
+                "x": "“Games without AI showcase”是一场以“颂扬人类创造力、支持独立游戏开发者”为宗旨、自当地时间11月25日起举办的独立游戏展示会。该展示会主办的第三方活动将在Steam上持续至12月6日。参展条件是未使用由生成式AI制作的美术、音乐和配音。"
+              },
+              {
+                "t": "p",
+                "x": "自宣布举办之初，就不断有人质疑“用生成式AI生成代码难道不算在条件之内吗”，官方网站对此写道：“如果开发者公开承认代码由AI生成，其提交将不被接受，但我们无法对此作进一步调查。”"
+              },
+              {
+                "t": "p",
+                "x": "此次，Pirate PR又新指出，该展示会的运营方（据官方网站称为个人运营）在堂而皇之地使用生成式AI。目前被指出的图片似乎已从运营方的X账号中删除，但对于一边标榜“不使用生成式AI”、一边“运营方使用生成式AI”的做法，似乎有不少人心存疑虑。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Acusan al organizador de una\nmuestra sin IA de usar IA",
+          "body": "El organizador de una muestra indie que veta la IA generativa es acusado de abusar de imágenes con IA en redes.",
+          "mini_headline": "Dudas sobre el organizador de una muestra sin IA",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+              },
+              {
+                "t": "p",
+                "x": "Pirate PR, que se dedica al marketing de juegos independientes, expresó en X el 4 de diciembre de 2026 sus dudas sobre la muestra de juegos indie \"sin IA generativa\" \"Games without AI showcase\", organizada por Dev Land Marketing, y cuestionó que la empresa que la gestiona haga un uso intensivo de la IA generativa."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+              },
+              {
+                "t": "p",
+                "x": "\"Games without AI showcase\" es una muestra de juegos indie que se celebra desde el 25 de noviembre, hora local, con el objetivo declarado de \"celebrar la creatividad humana y apoyar a los desarrolladores independientes\". Hasta el 6 de diciembre se desarrolla en Steam un evento de terceros organizado por la muestra. La condición para participar es no usar arte, música ni voces creados con IA generativa."
+              },
+              {
+                "t": "p",
+                "x": "Desde el anuncio no dejaron de llegar objeciones del tipo \"¿no se incluye en las condiciones el código generado con IA generativa?\", y el sitio oficial indica: \"Si un desarrollador admite públicamente que su código fue generado por IA, no se aceptará su candidatura, pero no podemos investigar más allá\"."
+              },
+              {
+                "t": "p",
+                "x": "Ahora se suma la nueva acusación de Pirate PR de que la organización de la muestra (a título individual, según el sitio oficial) usa abiertamente IA generativa. Las imágenes señaladas parecen haber sido eliminadas de la cuenta de X de la organización, pero muchas personas parecieron recelar de una postura que proclama \"sin IA generativa\" mientras \"la organización utiliza IA generativa\"."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Organiser of no-AI showcase\naccused of using generative AI",
+          "body": "The organiser of an indie showcase banning generative AI is accused of heavily using AI images on social media.",
+          "mini_headline": "No-AI showcase organiser faces AI accusations",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+              },
+              {
+                "t": "p",
+                "x": "Pirate PR, which runs an indie game marketing business, voiced doubts on X on December 4, 2026 about the \"no generative AI\" indie game showcase \"Games without AI showcase\" hosted by Dev Land Marketing, questioning whether it is appropriate for the company running it to make heavy use of generative AI."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+              },
+              {
+                "t": "p",
+                "x": "\"Games without AI showcase\" is an indie game showcase that has been running since November 25 local time with the stated aim of \"celebrating human creativity and supporting independent game developers.\" A third-party event hosted by the showcase is running on Steam until December 6. The condition for taking part is not using art, music or voices made with generative AI."
+              },
+              {
+                "t": "p",
+                "x": "Ever since it was announced, people have repeatedly asked, \"Doesn't the condition cover code generated by generative AI?\" The official website states: \"If a developer publicly admits to AI-generating their code, the submission will not be accepted, but we cannot investigate any further than that.\""
+              },
+              {
+                "t": "p",
+                "x": "Now Pirate PR has added a new accusation: that the showcase's organiser (an individual, according to the official website) is openly using generative AI. The images in question appear to have since been deleted from the organiser's X account, but many people seemed to have doubts about a stance that touts \"no generative AI\" while \"the organiser makes use of generative AI.\""
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "생성 AI 금지 전시회\n주최자에 AI 사용 의혹",
+          "body": "생성 AI 금지 전시회 주최자가 SNS에서 AI 이미지를 다수 썼다고 지적받았다.",
+          "mini_headline": "생성 AI 금지전 주최자에 의혹",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+              },
+              {
+                "t": "p",
+                "x": "인디 게임 마케팅 사업을 하는 Pirate PR은 2026년 12월 4일, Dev Land Marketing이 주최하는 '생성 AI 미사용' 인디 게임 쇼케이스 'Games without AI showcase'를 두고 정작 운영사가 생성 AI를 많이 쓰는 것은 어떠냐는 의문을 X에 제기했다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+              },
+              {
+                "t": "p",
+                "x": "'Games without AI showcase'는 '인간의 창의성을 기리고 독립 게임 개발자를 지원한다'는 목적을 내걸고 현지 시간 11월 25일부터 열리고 있는 인디 게임 쇼케이스다. 12월 6일까지 Steam에서 이 쇼케이스가 주최하는 서드파티 이벤트가 진행된다. 참가 조건은 생성 AI로 만든 아트, 음악, 음성을 쓰지 않는 것이다."
+              },
+              {
+                "t": "p",
+                "x": "개최 공지 때부터 '생성 AI로 만든 코드는 조건에 포함하지 않느냐'는 지적이 잇따랐고, 공식 사이트에는 '개발자가 코드의 AI 생성을 공개적으로 인정하면 제출을 받지 않지만, 그 이상 조사할 수는 없다'고 적혀 있다."
+              },
+              {
+                "t": "p",
+                "x": "이번에는 이 쇼케이스 운영 측(공식 사이트에 따르면 개인 단위)이 버젓이 생성 AI를 쓰고 있다는 Pirate PR의 새로운 지적이 더해졌다. 지적된 이미지는 현재 운영 측 X 계정에서 삭제된 것으로 보이지만, '생성 AI 미사용'을 내세우면서 '운영은 생성 AI를 활용한다'는 태도에 의문을 품은 사람이 많았던 것으로 보인다."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "禁用生成式AI的展会\n主办方被指用生成式AI",
+          "body": "禁止生成式AI的独立游戏展主办方，被指在社交媒体上大量使用生成式AI图片。",
+          "mini_headline": "禁AI展会主办方陷AI疑云",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+              },
+              {
+                "t": "p",
+                "x": "从事独立游戏营销业务的Pirate PR于2026年12月4日在X上发文，对Dev Land Marketing主办的“未使用生成式AI”独立游戏展示会“Games without AI showcase”提出质疑：其运营方自己却大量使用生成式AI，这样合适吗？"
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+              },
+              {
+                "t": "p",
+                "x": "“Games without AI showcase”是一场以“颂扬人类创造力、支持独立游戏开发者”为宗旨、自当地时间11月25日起举办的独立游戏展示会。该展示会主办的第三方活动将在Steam上持续至12月6日。参展条件是未使用由生成式AI制作的美术、音乐和配音。"
+              },
+              {
+                "t": "p",
+                "x": "自宣布举办之初，就不断有人质疑“用生成式AI生成代码难道不算在条件之内吗”，官方网站对此写道：“如果开发者公开承认代码由AI生成，其提交将不被接受，但我们无法对此作进一步调查。”"
+              },
+              {
+                "t": "p",
+                "x": "此次，Pirate PR又新指出，该展示会的运营方（据官方网站称为个人运营）在堂而皇之地使用生成式AI。目前被指出的图片似乎已从运营方的X账号中删除，但对于一边标榜“不使用生成式AI”、一边“运营方使用生成式AI”的做法，似乎有不少人心存疑虑。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Acusan al organizador de una\nmuestra sin IA de usar IA",
+          "body": "El organizador de una muestra indie que veta la IA generativa es acusado de abusar de imágenes con IA en redes.",
+          "mini_headline": "Dudas sobre el organizador de una muestra sin IA",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+              },
+              {
+                "t": "p",
+                "x": "Pirate PR, que se dedica al marketing de juegos independientes, expresó en X el 4 de diciembre de 2026 sus dudas sobre la muestra de juegos indie \"sin IA generativa\" \"Games without AI showcase\", organizada por Dev Land Marketing, y cuestionó que la empresa que la gestiona haga un uso intensivo de la IA generativa."
+              },
+              {
+                "t": "img",
+                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+              },
+              {
+                "t": "p",
+                "x": "\"Games without AI showcase\" es una muestra de juegos indie que se celebra desde el 25 de noviembre, hora local, con el objetivo declarado de \"celebrar la creatividad humana y apoyar a los desarrolladores independientes\". Hasta el 6 de diciembre se desarrolla en Steam un evento de terceros organizado por la muestra. La condición para participar es no usar arte, música ni voces creados con IA generativa."
+              },
+              {
+                "t": "p",
+                "x": "Desde el anuncio no dejaron de llegar objeciones del tipo \"¿no se incluye en las condiciones el código generado con IA generativa?\", y el sitio oficial indica: \"Si un desarrollador admite públicamente que su código fue generado por IA, no se aceptará su candidatura, pero no podemos investigar más allá\"."
+              },
+              {
+                "t": "p",
+                "x": "Ahora se suma la nueva acusación de Pirate PR de que la organización de la muestra (a título individual, según el sitio oficial) usa abiertamente IA generativa. Las imágenes señaladas parecen haber sido eliminadas de la cuenta de X de la organización, pero muchas personas parecieron recelar de una postura que proclama \"sin IA generativa\" mientras \"la organización utiliza IA generativa\"."
               }
             ]
           }

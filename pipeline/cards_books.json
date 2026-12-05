@@ -1,245 +1,201 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "books",
   "cards": [
     {
-      "id": "books-mcst-wipo-bulkscan",
-      "source_lang": "ko",
+      "id": "wagner-buchhandlung-google-ki",
+      "source_lang": "de",
       "eyebrow": "AI NEWS",
-      "headline": "문체부, WIPO서\nAI 도서 매집 대응 촉구",
-      "body": "문체부가 WIPO에서 AI 학습용 도서 대량 매입·스캔에 공동 대응을 촉구했다.",
-      "mini_headline": "문체부, WIPO서 AI 매집 대응 촉구",
+      "headline": "Google-KI가\n서점 폐업 잘못 알렸다",
+      "body": "Google AI 답변이 위커뮌데 바그너 서점이 연말에 문을 닫는다고 잘못 알렸다.",
+      "mini_headline": "Google AI의 서점 폐업 오보",
       "tool": "Books",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204032800005",
+      "source": "Börsenblatt",
+      "url": "https://www.boersenblatt.net/news/buchhandel-news/laut-ki-sollte-seine-buchhandlung-schliessen-452285",
       "accent": "#f5a623",
       "motif": "swatch",
       "full": {
         "mode": "full",
         "blocks": [
           {
+            "t": "p",
+            "x": "위커뮌데의 서점 주인 홀거 브란트슈테트는 자기 바그너 서점(Wagner-Buchhandlung)이 연말에 문을 닫는다는 얘기를 한 손님에게서 처음 들었다. 사실이 아니었다. 노르트쿠리어(Nordkurier) 보도에 따르면 출처는 Google의 AI 답변(KI-Antwort)이었다."
+          },
+          {
             "t": "img",
-            "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-            "cap": "WIPO 저작권상설위원회에서 발표 중인 박현성 문체부 저작권정책과장 [문화체육관광부 제공]"
+            "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+            "cap": "홀거 브란트슈테트 © Roland Köhler Christianenhof / Uckermark"
           },
           {
             "t": "p",
-            "x": "정부가 인공지능(AI) 기업이 학습 데이터를 확보하고자 도서를 대량으로 사들여 스캔하는 행위를 막기 위해 국제사회에 공동 대응을 촉구했다."
+            "x": "브란트슈테트는 얼마 전 바그너 서점을 맡은 지 25주년을 맞았다. 그 무렵 한 손님이 곧 폐업한다는 게 정말이냐고 물어 왔다고 노르트쿠리어의 프랑크 빌헬름은 전했다. 그는 바로 인터넷을 뒤졌다. Google의 AI는 정말로 경영상의 이유와 후계자 물색 실패로 2026년 말 문을 닫는다고 안내하고 있었다. 2027년 1월 재고 정리 세일을 연다는 내용까지 붙어 있었다."
           },
           {
             "t": "p",
-            "x": "문화체육관광부는 지난달 30일부터 닷새간 스위스 제네바에서 열린 세계지식재산기구(WIPO) 제49차 저작권상설위원회(SCCR)에 참석해 이 같은 입장을 강조했다고 4일 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "최근 국내외에서는 AI 학습용으로 의심되는 도서 대량 구매 움직임이 잇따라 포착되면서 출판계의 우려가 커진 상황이다. 실제 미국 AI 기업 앤트로픽은 한국을 대표하는 작가인 한강·황석영 등의 영문판 작품을 무단으로 자사 AI 챗봇 클로드(Claude) 학습에 활용한 정황이 드러났다."
-          },
-          {
-            "t": "p",
-            "x": "문체부는 이번 회의에서 국가 발언을 통해 AI 개발사의 이러한 행위가 전 세계 저작권자의 권리를 심각하게 침해한다며 공동 대응이 필요하다고 강조했다."
-          },
-          {
-            "t": "p",
-            "x": "이와 함께 미국·독일·일본 등 AI 선도국들과 양자 회담을 열고 도서 대량 구매·스캔 문제를 포함해 생성형 AI가 촉발하는 다양한 저작권 현안의 공동 해법을 모색했다."
-          },
-          {
-            "t": "p",
-            "x": "최영진 문체부 저작권정책관은 \"문체부는 앞으로도 정부와 민간이 함께 협력해 도서 대량 구매·스캔을 포함한 AI 저작권 문제에 국제사회가 공동 대응할 수 있도록 계속 노력할 것\"이라고 말했다."
+            "x": "노르트쿠리어에 따르면 브란트슈테트는 단골에게 보내는 월간 편지에 \"Alles falsch!(전부 틀렸다!)\"라고 썼다. AI가 근거로 삼은 건 실제로 연말에 문을 닫는 메르스부르크의 한 서점이 올린 인스타그램 게시물(Instagram-Post)과 그의 기념일 기사였다고 한다. 브란트슈테트는 자기 페이스북 페이지(Facebook-Seite)에서도 소문을 부인했다. 효과는 있었다. AI는 이를 반영해 이제 폐업 얘기를 꺼내지 않는다고 한다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "문체부, WIPO서\nAI 도서 매집 대응 촉구",
-          "body": "문체부가 WIPO에서 AI 학습용 도서 대량 매입·스캔에 공동 대응을 촉구했다.",
-          "mini_headline": "문체부, WIPO서 AI 매집 대응 촉구",
+        "_src": {
+          "headline": "Google-KI meldet falsche\nSchließung einer Buchhandlung",
+          "body": "Eine KI-Antwort bei Google behauptete fälschlich, die Wagner-Buchhandlung in Ueckermünde schließe zum Jahresende.",
+          "mini_headline": "Google-KI meldet\nfalsche Schließung",
           "full": {
             "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Der Ueckermünder Buchhändler Holger Brandstädt erfuhr von einem Kunden, dass seine Wagner-Buchhandlung zum Ende des Jahres schließen solle – obwohl das gar nicht stimmt. Die Information stammte aus einer KI-Antwort bei Google, wie der Nordkurier berichtet."
+              },
+              {
                 "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-                "cap": "WIPO 저작권상설위원회에서 발표 중인 박현성 문체부 저작권정책과장 [문화체육관광부 제공]"
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "Holger Brandstädt © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "정부가 인공지능(AI) 기업이 학습 데이터를 확보하고자 도서를 대량으로 사들여 스캔하는 행위를 막기 위해 국제사회에 공동 대응을 촉구했다."
+                "x": "Erst kürzlich hatte Holger Brandstädt sein 25-jähriges Jubiläum als Inhaber der Wagner-Buchhandlung gefeiert, als ihn ein Kunde auf die angeblich anstehende Schließung ansprach, wie Frank Wilhelm für den Nordkurier berichtet. Der Buchhändler recherchierte daraufhin im Internet. Die von Google genutzte KI gab tatsächlich eine Schließung zum Jahresende 2026 wegen wirtschaftlicher Gründe und einer erfolglosen Nachfolgesuche an. Außerdem war dort von einem Räumungsverkauf im Januar 2027 die Rede."
               },
               {
                 "t": "p",
-                "x": "문화체육관광부는 지난달 30일부터 닷새간 스위스 제네바에서 열린 세계지식재산기구(WIPO) 제49차 저작권상설위원회(SCCR)에 참석해 이 같은 입장을 강조했다고 4일 밝혔다."
+                "x": "Nach Angaben des Nordkurier schrieb Brandstädt in seinem Monatsbrief an die Stammkundschaft: \"Alles falsch!\" Die KI habe sich auf einen Instagram-Post einer Buchhandlung in Meersburg bezogen, die tatsächlich zum Jahresende schließt, und auf einen Artikel zu seinem Jubiläum. Brandstädt hat die Gerüchte auch auf seiner Facebook-Seite dementiert. Mit Erfolg: Die KI habe diese Informationen verarbeitet und gebe die Information mit der angeblichen Schließung nun nicht weiter aus."
+              }
+            ]
+          },
+          "lang": "de"
+        },
+        "en": {
+          "headline": "Google AI (Google-KI) wrongly\nreports bookshop's closure",
+          "body": "A Google AI answer wrongly claimed that the Wagner bookshop in Ueckermünde would close at the end of the year.",
+          "mini_headline": "Google AI reports false closure",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Ueckermünde bookseller Holger Brandstädt learned from a customer that his Wagner-Buchhandlung was supposed to close at the end of the year – even though that is not true at all. The information came from an AI answer on Google (KI-Antwort), as the Nordkurier reports."
+              },
+              {
+                "t": "img",
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "Holger Brandstädt © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "최근 국내외에서는 AI 학습용으로 의심되는 도서 대량 구매 움직임이 잇따라 포착되면서 출판계의 우려가 커진 상황이다. 실제 미국 AI 기업 앤트로픽은 한국을 대표하는 작가인 한강·황석영 등의 영문판 작품을 무단으로 자사 AI 챗봇 클로드(Claude) 학습에 활용한 정황이 드러났다."
+                "x": "Holger Brandstädt had only recently celebrated his 25th anniversary as owner of the Wagner-Buchhandlung when a customer asked him about the supposedly imminent closure, Frank Wilhelm reports for the Nordkurier. The bookseller then looked it up online. The AI used by Google did indeed state that the shop would close at the end of 2026 for economic reasons and because a search for a successor had failed. It also mentioned a clearance sale in January 2027."
               },
               {
                 "t": "p",
-                "x": "문체부는 이번 회의에서 국가 발언을 통해 AI 개발사의 이러한 행위가 전 세계 저작권자의 권리를 심각하게 침해한다며 공동 대응이 필요하다고 강조했다."
-              },
-              {
-                "t": "p",
-                "x": "이와 함께 미국·독일·일본 등 AI 선도국들과 양자 회담을 열고 도서 대량 구매·스캔 문제를 포함해 생성형 AI가 촉발하는 다양한 저작권 현안의 공동 해법을 모색했다."
-              },
-              {
-                "t": "p",
-                "x": "최영진 문체부 저작권정책관은 \"문체부는 앞으로도 정부와 민간이 함께 협력해 도서 대량 구매·스캔을 포함한 AI 저작권 문제에 국제사회가 공동 대응할 수 있도록 계속 노력할 것\"이라고 말했다."
+                "x": "According to the Nordkurier, Brandstädt wrote in his monthly letter to regular customers: \"Alles falsch!\" (\"All wrong!\") The AI had drawn on an Instagram post (Instagram-Post) by a bookshop in Meersburg that really is closing at the end of the year, and on an article about his anniversary. Brandstädt also denied the rumours on his Facebook page (Facebook-Seite). It worked: the AI has processed this information and no longer gives out the claim about the supposed closure."
               }
             ]
           }
         },
-        "en": {
-          "headline": "At WIPO, culture ministry\nurges action on AI book buys",
-          "body": "Korea's culture ministry urged a joint response at WIPO to bulk buying and scanning of books for AI training.",
-          "mini_headline": "Culture ministry urges WIPO action on AI book buying",
+        "ko": {
+          "headline": "Google-KI가\n서점 폐업 잘못 알렸다",
+          "body": "Google AI 답변이 위커뮌데 바그너 서점이 연말에 문을 닫는다고 잘못 알렸다.",
+          "mini_headline": "Google AI의 서점 폐업 오보",
           "full": {
             "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "위커뮌데의 서점 주인 홀거 브란트슈테트는 자기 바그너 서점(Wagner-Buchhandlung)이 연말에 문을 닫는다는 얘기를 한 손님에게서 처음 들었다. 사실이 아니었다. 노르트쿠리어(Nordkurier) 보도에 따르면 출처는 Google의 AI 답변(KI-Antwort)이었다."
+              },
+              {
                 "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-                "cap": "Park Hyun-sung, director of the copyright policy division at the Ministry of Culture, Sports and Tourism, presents at the WIPO Standing Committee on Copyright [Courtesy of the Ministry of Culture, Sports and Tourism]"
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "홀거 브란트슈테트 © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "The government has called on the international community for a joint response to stop artificial intelligence (AI) companies from buying books in bulk and scanning them to secure training data."
+                "x": "브란트슈테트는 얼마 전 바그너 서점을 맡은 지 25주년을 맞았다. 그 무렵 한 손님이 곧 폐업한다는 게 정말이냐고 물어 왔다고 노르트쿠리어의 프랑크 빌헬름은 전했다. 그는 바로 인터넷을 뒤졌다. Google의 AI는 정말로 경영상의 이유와 후계자 물색 실패로 2026년 말 문을 닫는다고 안내하고 있었다. 2027년 1월 재고 정리 세일을 연다는 내용까지 붙어 있었다."
               },
               {
                 "t": "p",
-                "x": "The Ministry of Culture, Sports and Tourism said on the 4th that it stressed this position at the 49th session of the World Intellectual Property Organization (WIPO) Standing Committee on Copyright and Related Rights (SCCR), held for five days from the 30th of last month in Geneva, Switzerland."
-              },
-              {
-                "t": "p",
-                "x": "Concern in the publishing industry has grown as bulk book purchases suspected of being for AI training have been spotted in Korea and abroad. In one case, the American AI company Anthropic was found to have used English editions of works by leading Korean authors such as Han Kang and Hwang Sok-yong, without permission, to train its AI chatbot Claude."
-              },
-              {
-                "t": "p",
-                "x": "In a national statement at the meeting, the ministry stressed that such practices by AI developers seriously infringe the rights of copyright holders around the world and that a joint response is needed."
-              },
-              {
-                "t": "p",
-                "x": "It also held bilateral talks with leading AI countries including the United States, Germany and Japan, seeking joint solutions to a range of copyright issues raised by generative AI, including bulk book buying and scanning."
-              },
-              {
-                "t": "p",
-                "x": "Choi Young-jin, the ministry's director general for copyright policy, said: “The ministry will keep working, with the government and the private sector cooperating, so that the international community can respond jointly to AI copyright issues, including bulk book buying and scanning.”"
+                "x": "노르트쿠리어에 따르면 브란트슈테트는 단골에게 보내는 월간 편지에 \"Alles falsch!(전부 틀렸다!)\"라고 썼다. AI가 근거로 삼은 건 실제로 연말에 문을 닫는 메르스부르크의 한 서점이 올린 인스타그램 게시물(Instagram-Post)과 그의 기념일 기사였다고 한다. 브란트슈테트는 자기 페이스북 페이지(Facebook-Seite)에서도 소문을 부인했다. 효과는 있었다. AI는 이를 반영해 이제 폐업 얘기를 꺼내지 않는다고 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "文化体育観光部、WIPOで\nAI書籍買い占めに対応促す",
-          "body": "韓国文化体育観光部がWIPOで、AI学習用の書籍大量購入・スキャンへの共同対応を求めた。",
-          "mini_headline": "文化体育観光部、WIPOでAI買い占め対応促す",
+          "headline": "Google-KIが書店の\n閉店を誤って伝える",
+          "body": "GoogleのAI回答がユッカーミュンデのヴァーグナー書店の年末閉店を誤って伝えた。",
+          "mini_headline": "Google AIが書店の閉店を誤報",
           "full": {
             "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "ユッカーミュンデの書店主ホルガー・ブラントシュテットは、自分のヴァーグナー書店（Wagner-Buchhandlung）が年末で閉店するらしいと客から聞かされた。まったくの事実無根である。ノルトクーリア紙（Nordkurier）によると、この情報はGoogleのAI回答（KI-Antwort）から出たものだった。"
+              },
+              {
                 "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-                "cap": "WIPO著作権常設委員会で発表する文化体育観光部のパク・ヒョンソン著作権政策課長［文化体育観光部提供］"
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "ホルガー・ブラントシュテット © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "政府は、人工知能（AI）企業が学習データを確保するために書籍を大量に買い取ってスキャンする行為を防ぐため、国際社会に共同対応を呼びかけた。"
+                "x": "ブラントシュテットはヴァーグナー書店の店主として25周年を祝ったばかりだった。そこへ客の一人が閉店の噂について尋ねてきたと、ノルトクーリア紙のフランク・ヴィルヘルムが伝えている。書店主はすぐにインターネットで調べた。Googleが使うAIは確かに、経営上の理由と後継者探しの失敗により2026年末で閉店すると示していた。2027年1月に閉店セールを行うという記述もあった。"
               },
               {
                 "t": "p",
-                "x": "文化体育観光部は、先月30日から五日間スイス・ジュネーブで開かれた世界知的所有権機関（WIPO）第49回著作権等常設委員会（SCCR）に出席し、こうした立場を強調したと4日明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "最近、国内外でAI学習用とみられる書籍の大量購入の動きが相次いで確認され、出版界の懸念が高まっている。実際、米国のAI企業Anthropicが、韓国を代表する作家ハン・ガンやファン・ソギョンらの英語版作品を無断で自社のAIチャットボットClaudeの学習に使った形跡が明らかになった。"
-              },
-              {
-                "t": "p",
-                "x": "文化体育観光部は今回の会議で国家発言を行い、AI開発企業のこうした行為は世界中の著作権者の権利を深刻に侵害するとして、共同対応の必要性を強調した。"
-              },
-              {
-                "t": "p",
-                "x": "あわせて米国・ドイツ・日本などAI先進国と二国間会談を開き、書籍の大量購入・スキャン問題を含め、生成AIが引き起こすさまざまな著作権問題の共同解決策を模索した。"
-              },
-              {
-                "t": "p",
-                "x": "チェ・ヨンジン文化体育観光部著作権政策官は「文化体育観光部は今後も政府と民間が協力し、書籍の大量購入・スキャンを含むAI著作権問題に国際社会が共同で対応できるよう、引き続き努力していく」と述べた。"
+                "x": "ノルトクーリア紙によると、ブラントシュテットは常連客向けの月刊レターに「Alles falsch!（すべて誤りだ！）」と書いた。AIは、本当に年末で閉店するメーアスブルクの書店のインスタグラム投稿（Instagram-Post）と、彼の周年に関する記事を参照していたという。ブラントシュテットはフェイスブックのページ（Facebook-Seite）でも噂を否定した。効果はあった。AIはこの情報を取り込み、閉店の話をもう示さなくなったという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国文体部在WIPO\n呼吁应对AI批量购书",
-          "body": "韩国文体部在WIPO呼吁国际社会共同应对为AI训练而大量购买、扫描图书的行为。",
-          "mini_headline": "韩国文体部在WIPO呼吁应对AI批量购书",
+          "headline": "Google-KI误报\n一家书店将关门",
+          "body": "Google的一则AI回答错误声称，于克明德的瓦格纳书店将在年底关门。",
+          "mini_headline": "Google AI误报书店关门",
           "full": {
             "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "于克明德书商霍尔格·布兰德施泰特从一位顾客那里得知，他的瓦格纳书店（Wagner-Buchhandlung）将在年底关门——而这根本不是事实。据《北方信使报》（Nordkurier）报道，这一信息来自Google的一则AI回答（KI-Antwort）。"
+              },
+              {
                 "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-                "cap": "韩国文化体育观光部著作权政策科长朴贤成在WIPO著作权常设委员会上发言［文化体育观光部提供］"
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "霍尔格·布兰德施泰特 © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "韩国政府呼吁国际社会共同应对人工智能（AI）企业为获取训练数据而大量购买并扫描图书的行为。"
+                "x": "据弗兰克·威廉为《北方信使报》所作的报道，布兰德施泰特不久前刚庆祝自己执掌瓦格纳书店25周年，便有顾客向他问起书店即将关门一事。这位书商随即上网查询。Google所用的AI确实称，书店将因经营原因且未能找到接班人而于2026年底关门，还提到2027年1月将举行清仓甩卖。"
               },
               {
                 "t": "p",
-                "x": "文化体育观光部4日表示，该部出席了上月30日起在瑞士日内瓦举行、为期五天的世界知识产权组织（WIPO）第49届版权及相关权常设委员会（SCCR）会议，并在会上强调了上述立场。"
-              },
-              {
-                "t": "p",
-                "x": "近来国内外接连出现疑似用于AI训练的大批量购书动向，出版界的担忧日益加深。事实上，美国AI企业Anthropic被发现未经许可，将韩江、黄晳暎等韩国代表性作家作品的英文版用于训练其AI聊天机器人Claude。"
-              },
-              {
-                "t": "p",
-                "x": "文化体育观光部在此次会议上发表国家发言，强调AI开发商的此类行为严重侵害全球著作权人的权利，需要共同应对。"
-              },
-              {
-                "t": "p",
-                "x": "此外，该部还与美国、德国、日本等AI领先国家举行双边会谈，就包括图书大量购买和扫描在内、由生成式AI引发的多种版权问题探寻共同解决方案。"
-              },
-              {
-                "t": "p",
-                "x": "文化体育观光部著作权政策官崔英镇表示：“文化体育观光部今后也将继续努力，推动政府与民间携手合作，使国际社会能够共同应对包括图书大量购买和扫描在内的AI版权问题。”"
+                "x": "据《北方信使报》报道，布兰德施泰特在写给老顾客的月度信中说：“Alles falsch!（全都是错的！）”据称，AI参考了梅尔斯堡一家确实将在年底关门的书店发布的Instagram帖子（Instagram-Post），以及一篇关于他周年纪念的文章。布兰德施泰特还在自己的Facebook页面（Facebook-Seite）上辟谣。此举奏效：AI已处理了这些信息，不再给出书店即将关门的说法。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Corea urge en la WIPO a actuar\nante la compra de libros por AI",
-          "body": "Corea pidió en la WIPO una respuesta conjunta a la compra y escaneo masivo de libros para entrenar AI.",
-          "mini_headline": "Corea pide en la WIPO actuar ante la compra de libros por AI",
+          "headline": "La Google-KI anuncia por error\nel cierre de una librería",
+          "body": "Una respuesta de IA de Google afirmó por error que la librería Wagner de Ueckermünde cerraría a fin de año.",
+          "mini_headline": "La IA de Google anuncia un cierre falso",
           "full": {
             "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "El librero de Ueckermünde Holger Brandstädt se enteró por un cliente de que su Wagner-Buchhandlung iba a cerrar a finales de año, aunque eso no es cierto en absoluto. La información procedía de una respuesta de IA de Google (KI-Antwort), según informa el Nordkurier."
+              },
+              {
                 "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-                "cap": "Park Hyun-sung, jefe de la división de política de derechos de autor del Ministerio de Cultura, Deportes y Turismo, interviene en el Comité Permanente de Derecho de Autor de la WIPO [Cortesía del Ministerio de Cultura, Deportes y Turismo]"
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "Holger Brandstädt © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "El Gobierno instó a la comunidad internacional a dar una respuesta conjunta para impedir que las empresas de inteligencia artificial (AI) compren libros en grandes cantidades y los escaneen para obtener datos de entrenamiento."
+                "x": "Holger Brandstädt acababa de celebrar su 25.º aniversario como propietario de la Wagner-Buchhandlung cuando un cliente le preguntó por el supuesto cierre inminente, según informa Frank Wilhelm para el Nordkurier. El librero buscó entonces en internet. La IA que utiliza Google indicaba, en efecto, un cierre a finales de 2026 por motivos económicos y por no haber encontrado un sucesor. Además, mencionaba una liquidación por cierre en enero de 2027."
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Cultura, Deportes y Turismo informó el día 4 que subrayó esta postura en la 49.ª sesión del Comité Permanente de Derecho de Autor y Derechos Conexos (SCCR) de la Organización Mundial de la Propiedad Intelectual (WIPO), celebrada durante cinco días desde el día 30 del mes pasado en Ginebra, Suiza."
-              },
-              {
-                "t": "p",
-                "x": "Recientemente se han detectado, dentro y fuera del país, sucesivas compras masivas de libros que se sospecha están destinadas al entrenamiento de AI, lo que ha aumentado la preocupación del sector editorial. De hecho, se reveló que la empresa estadounidense de AI Anthropic utilizó sin autorización las ediciones en inglés de obras de autores emblemáticos de Corea, como Han Kang y Hwang Sok-yong, para entrenar su chatbot de AI Claude."
-              },
-              {
-                "t": "p",
-                "x": "En una declaración nacional durante la reunión, el ministerio subrayó que estas prácticas de los desarrolladores de AI vulneran gravemente los derechos de los titulares de derechos de autor de todo el mundo y que es necesaria una respuesta conjunta."
-              },
-              {
-                "t": "p",
-                "x": "Además, celebró reuniones bilaterales con países líderes en AI como Estados Unidos, Alemania y Japón, y buscó soluciones conjuntas a diversos problemas de derechos de autor provocados por la AI generativa, incluida la compra y el escaneo masivo de libros."
-              },
-              {
-                "t": "p",
-                "x": "Choi Young-jin, director de política de derechos de autor del ministerio, afirmó: “El ministerio seguirá esforzándose para que, con la cooperación del Gobierno y el sector privado, la comunidad internacional pueda responder de forma conjunta a los problemas de derechos de autor de la AI, incluida la compra y el escaneo masivo de libros”."
+                "x": "Según el Nordkurier, Brandstädt escribió en su carta mensual a la clientela habitual: «Alles falsch!» («¡Todo falso!»). La IA se habría basado en una publicación de Instagram (Instagram-Post) de una librería de Meersburg que sí cierra a finales de año y en un artículo sobre su aniversario. Brandstädt también desmintió los rumores en su página de Facebook (Facebook-Seite). Con éxito: la IA habría procesado esa información y ya no difunde el supuesto cierre."
               }
             ]
           }
@@ -247,157 +203,136 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "At WIPO, culture ministry\nurges action on AI book buys",
-          "body": "Korea's culture ministry urged a joint response at WIPO to bulk buying and scanning of books for AI training.",
-          "mini_headline": "Culture ministry urges WIPO action on AI book buying",
+          "headline": "Google AI (Google-KI) wrongly\nreports bookshop's closure",
+          "body": "A Google AI answer wrongly claimed that the Wagner bookshop in Ueckermünde would close at the end of the year.",
+          "mini_headline": "Google AI reports false closure",
           "full": {
             "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Ueckermünde bookseller Holger Brandstädt learned from a customer that his Wagner-Buchhandlung was supposed to close at the end of the year – even though that is not true at all. The information came from an AI answer on Google (KI-Antwort), as the Nordkurier reports."
+              },
+              {
                 "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-                "cap": "Park Hyun-sung, director of the copyright policy division at the Ministry of Culture, Sports and Tourism, presents at the WIPO Standing Committee on Copyright [Courtesy of the Ministry of Culture, Sports and Tourism]"
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "Holger Brandstädt © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "The government has called on the international community for a joint response to stop artificial intelligence (AI) companies from buying books in bulk and scanning them to secure training data."
+                "x": "Holger Brandstädt had only recently celebrated his 25th anniversary as owner of the Wagner-Buchhandlung when a customer asked him about the supposedly imminent closure, Frank Wilhelm reports for the Nordkurier. The bookseller then looked it up online. The AI used by Google did indeed state that the shop would close at the end of 2026 for economic reasons and because a search for a successor had failed. It also mentioned a clearance sale in January 2027."
               },
               {
                 "t": "p",
-                "x": "The Ministry of Culture, Sports and Tourism said on the 4th that it stressed this position at the 49th session of the World Intellectual Property Organization (WIPO) Standing Committee on Copyright and Related Rights (SCCR), held for five days from the 30th of last month in Geneva, Switzerland."
+                "x": "According to the Nordkurier, Brandstädt wrote in his monthly letter to regular customers: \"Alles falsch!\" (\"All wrong!\") The AI had drawn on an Instagram post (Instagram-Post) by a bookshop in Meersburg that really is closing at the end of the year, and on an article about his anniversary. Brandstädt also denied the rumours on his Facebook page (Facebook-Seite). It worked: the AI has processed this information and no longer gives out the claim about the supposed closure."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Google-KI가\n서점 폐업 잘못 알렸다",
+          "body": "Google AI 답변이 위커뮌데 바그너 서점의 연말 폐업을 잘못 알렸다.",
+          "mini_headline": "Google AI의 서점 폐업 오보",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "위커뮌데의 서점 주인 홀거 브란트슈테트는 자신의 바그너 서점(Wagner-Buchhandlung)이 연말에 문을 닫는다는 이야기를 한 손님에게서 들었다. 전혀 사실이 아니었다. 노르트쿠리어(Nordkurier) 보도에 따르면 이 정보는 Google의 AI 답변(KI-Antwort)에서 나왔다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "홀거 브란트슈테트 © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "Concern in the publishing industry has grown as bulk book purchases suspected of being for AI training have been spotted in Korea and abroad. In one case, the American AI company Anthropic was found to have used English editions of works by leading Korean authors such as Han Kang and Hwang Sok-yong, without permission, to train its AI chatbot Claude."
+                "x": "브란트슈테트는 얼마 전 바그너 서점 주인으로서 25주년을 맞았다. 그 무렵 한 손님이 곧 폐업한다는 소문을 물어 왔다고 노르트쿠리어의 프랑크 빌헬름은 전했다. 그는 곧바로 인터넷을 찾아봤다. Google이 쓰는 AI는 실제로 경영상의 이유와 후계자 물색 실패로 2026년 말에 문을 닫는다고 안내하고 있었다. 2027년 1월에 재고 정리 세일을 한다는 내용도 있었다."
               },
               {
                 "t": "p",
-                "x": "In a national statement at the meeting, the ministry stressed that such practices by AI developers seriously infringe the rights of copyright holders around the world and that a joint response is needed."
-              },
-              {
-                "t": "p",
-                "x": "It also held bilateral talks with leading AI countries including the United States, Germany and Japan, seeking joint solutions to a range of copyright issues raised by generative AI, including bulk book buying and scanning."
-              },
-              {
-                "t": "p",
-                "x": "Choi Young-jin, the ministry's director general for copyright policy, said: “The ministry will keep working, with the government and the private sector cooperating, so that the international community can respond jointly to AI copyright issues, including bulk book buying and scanning.”"
+                "x": "노르트쿠리어에 따르면 브란트슈테트는 단골손님에게 보내는 월간 편지에 \"Alles falsch!(전부 틀렸다!)\"라고 썼다. AI는 실제로 연말에 문을 닫는 메르스부르크의 한 서점이 올린 인스타그램 게시물(Instagram-Post)과 그의 기념일을 다룬 기사를 근거로 삼았다고 한다. 브란트슈테트는 자신의 페이스북 페이지(Facebook-Seite)에서도 소문을 부인했다. 효과가 있었다. AI는 이 정보를 반영해 이제 폐업 이야기를 더는 내놓지 않는다고 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "文化体育観光部、WIPOで\nAI書籍買い占めに対応促す",
-          "body": "韓国文化体育観光部がWIPOで、AI学習用の書籍大量購入・スキャンへの共同対応を求めた。",
-          "mini_headline": "文化体育観光部、WIPOでAI買い占め対応促す",
+          "headline": "Google-KIが書店の\n閉店を誤って伝える",
+          "body": "GoogleのAI回答がユッカーミュンデのヴァーグナー書店の年末閉店を誤って伝えた。",
+          "mini_headline": "Google AIが書店の閉店を誤報",
           "full": {
             "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "ユッカーミュンデの書店主ホルガー・ブラントシュテットは、自分のヴァーグナー書店（Wagner-Buchhandlung）が年末で閉店するらしいと客から聞かされた。まったくの事実無根である。ノルトクーリア紙（Nordkurier）によると、この情報はGoogleのAI回答（KI-Antwort）から出たものだった。"
+              },
+              {
                 "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-                "cap": "WIPO著作権常設委員会で発表する文化体育観光部のパク・ヒョンソン著作権政策課長［文化体育観光部提供］"
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "ホルガー・ブラントシュテット © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "政府は、人工知能（AI）企業が学習データを確保するために書籍を大量に買い取ってスキャンする行為を防ぐため、国際社会に共同対応を呼びかけた。"
+                "x": "ブラントシュテットはヴァーグナー書店の店主として25周年を祝ったばかりだった。そこへ客の一人が閉店の噂について尋ねてきたと、ノルトクーリア紙のフランク・ヴィルヘルムが伝えている。書店主はすぐにインターネットで調べた。Googleが使うAIは確かに、経営上の理由と後継者探しの失敗により2026年末で閉店すると示していた。2027年1月に閉店セールを行うという記述もあった。"
               },
               {
                 "t": "p",
-                "x": "文化体育観光部は、先月30日から五日間スイス・ジュネーブで開かれた世界知的所有権機関（WIPO）第49回著作権等常設委員会（SCCR）に出席し、こうした立場を強調したと4日明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "最近、国内外でAI学習用とみられる書籍の大量購入の動きが相次いで確認され、出版界の懸念が高まっている。実際、米国のAI企業Anthropicが、韓国を代表する作家ハン・ガンやファン・ソギョンらの英語版作品を無断で自社のAIチャットボットClaudeの学習に使った形跡が明らかになった。"
-              },
-              {
-                "t": "p",
-                "x": "文化体育観光部は今回の会議で国家発言を行い、AI開発企業のこうした行為は世界中の著作権者の権利を深刻に侵害するとして、共同対応の必要性を強調した。"
-              },
-              {
-                "t": "p",
-                "x": "あわせて米国・ドイツ・日本などAI先進国と二国間会談を開き、書籍の大量購入・スキャン問題を含め、生成AIが引き起こすさまざまな著作権問題の共同解決策を模索した。"
-              },
-              {
-                "t": "p",
-                "x": "チェ・ヨンジン文化体育観光部著作権政策官は「文化体育観光部は今後も政府と民間が協力し、書籍の大量購入・スキャンを含むAI著作権問題に国際社会が共同で対応できるよう、引き続き努力していく」と述べた。"
+                "x": "ノルトクーリア紙によると、ブラントシュテットは常連客向けの月刊レターに「Alles falsch!（すべて誤りだ！）」と書いた。AIは、本当に年末で閉店するメーアスブルクの書店のインスタグラム投稿（Instagram-Post）と、彼の周年に関する記事を参照していたという。ブラントシュテットはフェイスブックのページ（Facebook-Seite）でも噂を否定した。効果はあった。AIはこの情報を取り込み、閉店の話をもう示さなくなったという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "韩国文体部在WIPO\n呼吁应对AI批量购书",
-          "body": "韩国文体部在WIPO呼吁国际社会共同应对为AI训练而大量购买、扫描图书的行为。",
-          "mini_headline": "韩国文体部在WIPO呼吁应对AI批量购书",
+          "headline": "Google-KI误报\n一家书店将关门",
+          "body": "Google的一则AI回答错误声称，于克明德的瓦格纳书店将在年底关门。",
+          "mini_headline": "Google AI误报书店关门",
           "full": {
             "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "于克明德书商霍尔格·布兰德施泰特从一位顾客那里得知，他的瓦格纳书店（Wagner-Buchhandlung）将在年底关门——而这根本不是事实。据《北方信使报》（Nordkurier）报道，这一信息来自Google的一则AI回答（KI-Antwort）。"
+              },
+              {
                 "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-                "cap": "韩国文化体育观光部著作权政策科长朴贤成在WIPO著作权常设委员会上发言［文化体育观光部提供］"
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "霍尔格·布兰德施泰特 © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "韩国政府呼吁国际社会共同应对人工智能（AI）企业为获取训练数据而大量购买并扫描图书的行为。"
+                "x": "据弗兰克·威廉为《北方信使报》所作的报道，布兰德施泰特不久前刚庆祝自己执掌瓦格纳书店25周年，便有顾客向他问起书店即将关门一事。这位书商随即上网查询。Google所用的AI确实称，书店将因经营原因且未能找到接班人而于2026年底关门，还提到2027年1月将举行清仓甩卖。"
               },
               {
                 "t": "p",
-                "x": "文化体育观光部4日表示，该部出席了上月30日起在瑞士日内瓦举行、为期五天的世界知识产权组织（WIPO）第49届版权及相关权常设委员会（SCCR）会议，并在会上强调了上述立场。"
-              },
-              {
-                "t": "p",
-                "x": "近来国内外接连出现疑似用于AI训练的大批量购书动向，出版界的担忧日益加深。事实上，美国AI企业Anthropic被发现未经许可，将韩江、黄晳暎等韩国代表性作家作品的英文版用于训练其AI聊天机器人Claude。"
-              },
-              {
-                "t": "p",
-                "x": "文化体育观光部在此次会议上发表国家发言，强调AI开发商的此类行为严重侵害全球著作权人的权利，需要共同应对。"
-              },
-              {
-                "t": "p",
-                "x": "此外，该部还与美国、德国、日本等AI领先国家举行双边会谈，就包括图书大量购买和扫描在内、由生成式AI引发的多种版权问题探寻共同解决方案。"
-              },
-              {
-                "t": "p",
-                "x": "文化体育观光部著作权政策官崔英镇表示：“文化体育观光部今后也将继续努力，推动政府与民间携手合作，使国际社会能够共同应对包括图书大量购买和扫描在内的AI版权问题。”"
+                "x": "据《北方信使报》报道，布兰德施泰特在写给老顾客的月度信中说：“Alles falsch!（全都是错的！）”据称，AI参考了梅尔斯堡一家确实将在年底关门的书店发布的Instagram帖子（Instagram-Post），以及一篇关于他周年纪念的文章。布兰德施泰特还在自己的Facebook页面（Facebook-Seite）上辟谣。此举奏效：AI已处理了这些信息，不再给出书店即将关门的说法。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Corea urge en la WIPO a actuar\nante la compra de libros por AI",
-          "body": "Corea pidió en la WIPO una respuesta conjunta a la compra y escaneo masivo de libros para entrenar AI.",
-          "mini_headline": "Corea pide en la WIPO actuar ante la compra de libros por AI",
+          "headline": "La Google-KI anuncia por error\nel cierre de una librería",
+          "body": "Una respuesta de IA de Google afirmó por error que la librería Wagner de Ueckermünde cerraría a fin de año.",
+          "mini_headline": "La IA de Google anuncia un cierre falso",
           "full": {
             "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "El librero de Ueckermünde Holger Brandstädt se enteró por un cliente de que su Wagner-Buchhandlung iba a cerrar a finales de año, aunque eso no es cierto en absoluto. La información procedía de una respuesta de IA de Google (KI-Antwort), según informa el Nordkurier."
+              },
+              {
                 "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204032800005_02_i_P4.jpg",
-                "cap": "Park Hyun-sung, jefe de la división de política de derechos de autor del Ministerio de Cultura, Deportes y Turismo, interviene en el Comité Permanente de Derecho de Autor de la WIPO [Cortesía del Ministerio de Cultura, Deportes y Turismo]"
+                "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+                "cap": "Holger Brandstädt © Roland Köhler Christianenhof / Uckermark"
               },
               {
                 "t": "p",
-                "x": "El Gobierno instó a la comunidad internacional a dar una respuesta conjunta para impedir que las empresas de inteligencia artificial (AI) compren libros en grandes cantidades y los escaneen para obtener datos de entrenamiento."
+                "x": "Holger Brandstädt acababa de celebrar su 25.º aniversario como propietario de la Wagner-Buchhandlung cuando un cliente le preguntó por el supuesto cierre inminente, según informa Frank Wilhelm para el Nordkurier. El librero buscó entonces en internet. La IA que utiliza Google indicaba, en efecto, un cierre a finales de 2026 por motivos económicos y por no haber encontrado un sucesor. Además, mencionaba una liquidación por cierre en enero de 2027."
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Cultura, Deportes y Turismo informó el día 4 que subrayó esta postura en la 49.ª sesión del Comité Permanente de Derecho de Autor y Derechos Conexos (SCCR) de la Organización Mundial de la Propiedad Intelectual (WIPO), celebrada durante cinco días desde el día 30 del mes pasado en Ginebra, Suiza."
-              },
-              {
-                "t": "p",
-                "x": "Recientemente se han detectado, dentro y fuera del país, sucesivas compras masivas de libros que se sospecha están destinadas al entrenamiento de AI, lo que ha aumentado la preocupación del sector editorial. De hecho, se reveló que la empresa estadounidense de AI Anthropic utilizó sin autorización las ediciones en inglés de obras de autores emblemáticos de Corea, como Han Kang y Hwang Sok-yong, para entrenar su chatbot de AI Claude."
-              },
-              {
-                "t": "p",
-                "x": "En una declaración nacional durante la reunión, el ministerio subrayó que estas prácticas de los desarrolladores de AI vulneran gravemente los derechos de los titulares de derechos de autor de todo el mundo y que es necesaria una respuesta conjunta."
-              },
-              {
-                "t": "p",
-                "x": "Además, celebró reuniones bilaterales con países líderes en AI como Estados Unidos, Alemania y Japón, y buscó soluciones conjuntas a diversos problemas de derechos de autor provocados por la AI generativa, incluida la compra y el escaneo masivo de libros."
-              },
-              {
-                "t": "p",
-                "x": "Choi Young-jin, director de política de derechos de autor del ministerio, afirmó: “El ministerio seguirá esforzándose para que, con la cooperación del Gobierno y el sector privado, la comunidad internacional pueda responder de forma conjunta a los problemas de derechos de autor de la AI, incluida la compra y el escaneo masivo de libros”."
+                "x": "Según el Nordkurier, Brandstädt escribió en su carta mensual a la clientela habitual: «Alles falsch!» («¡Todo falso!»). La IA se habría basado en una publicación de Instagram (Instagram-Post) de una librería de Meersburg que sí cierra a finales de año y en un artículo sobre su aniversario. Brandstädt también desmintió los rumores en su página de Facebook (Facebook-Seite). Con éxito: la IA habría procesado esa información y ya no difunde el supuesto cierre."
               }
             ]
           }
@@ -405,447 +340,15 @@
       }
     },
     {
-      "id": "books-imart-manga-ai",
-      "source_lang": "ja",
+      "id": "lait-2026-traduction-ia",
+      "source_lang": "fr",
       "eyebrow": "AI NEWS",
-      "headline": "만화 출판 현장의 AI\n번역부터 학습 방지까지",
-      "body": "IMART2026에서 각사가 사식·교정·번역의 AI 활용과 학습 방지책을 짚었다.",
-      "mini_headline": "만화 출판 현장의 AI",
+      "headline": "독자는 사람 번역을\n더 좋아했다",
+      "body": "LAIT 2026에서 독자는 AI 구별엔 서툴러도 출간 번역을 67.6% 택했다.",
+      "mini_headline": "AI 번역보다 사람 번역",
       "tool": "Books",
-      "source": "マンガウォッチ (Impress)",
-      "url": "https://manga.watch.impress.co.jp/docs/special/2161504.html",
-      "accent": "#0070f3",
-      "motif": "swatch",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-          },
-          {
-            "t": "p",
-            "x": "만화·IP 국제 콘퍼런스 'IMART2026'에서 세션 '편집부·출판사 업무에 효과적인 AI——교정·사식·번역·데이터 관리/활용 등'이 온라인으로 공개됐다. Mantra 주식회사의 세키노 료헤이, DADAN 주식회사의 요시즈미 하야토, 주식회사 Link-U Technologies의 오구시 다쿠야가 연사로 나섰고, 사회는 MANGA 종합연구소의 기쿠치 다케시가 맡았다."
-          },
-          {
-            "t": "p",
-            "x": "Mantra의 'Mantra Typesetting'은 AI가 원고를 읽고 사식 지정을 제안하면 편집자가 브라우저에서 확인하고 손본다. DADAN의 'DEDEN'은 OCR과 AI로 초벌 번역을 만들어 전문 번역가가 고치고, 품질 확인은 여러 AI 에이전트에 맡긴다. AI 교정을 두고는 \"일본어로서 맞다고 해서 재미있느냐는 전혀 별개의 문제\"라고 했다."
-          },
-          {
-            "t": "img",
-            "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-          },
-          {
-            "t": "p",
-            "x": "세키노는 출판사와 협업하면서 'AI 출력물의 편차를 누가 흡수할 것인가'가 과제가 됐다고 돌아봤다. 기쿠치는 'NARUTO -나루토-'의 말버릇 '닷테바요'를 예로 들어 뉘앙스를 다른 언어로 옮기기가 얼마나 어려운지 이야기했다."
-          },
-          {
-            "t": "p",
-            "x": "요시즈미는 '작품을 AI에 학습시키지 말아 달라'는 출판사의 뜻에 따라 과거 번역 규칙과 수정 이력을 AI 모델에 추가 학습시키지 않고, 시스템에 '참고서나 교과서' 같은 형태로 쌓아 두고 참조하게 한다. 세키노도 2025년 10월 공동성명을 계기로 학습을 다루는 방식을 다시 들여다봤다고 말했다."
-          },
-          {
-            "t": "img",
-            "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-          },
-          {
-            "t": "p",
-            "x": "기쿠치는 '아마 결국 AI는 어디까지나 도구'이며, 재미있는 것을 만들 수 있는 사람이 쓰지 않으면 재미있는 작품이 나오지 않는다고 봤다."
-          }
-        ]
-      },
-      "text": {
-        "ja": {
-          "headline": "マンガ出版のAI活用\n翻訳から学習防止まで",
-          "body": "IMART2026で各社がマンガの写植・校正・翻訳へのAI活用と学習防止策を語った。",
-          "mini_headline": "マンガ出版のAI活用",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "マンガ・IPの国際カンファレンス「IMART2026」にて、セッション「編集部・出版社の業務に効くAI——校正・写植・翻訳・データ管理／活用など」が配信された。Mantra株式会社の関野遼平氏、DADAN株式会社の吉住勇人氏、株式会社Link-U Technologiesの大串拓也氏が登壇し、モデレーターはMANGA総合研究所の菊池健氏が務めた。"
-              },
-              {
-                "t": "p",
-                "x": "Mantraの「Mantra Typesetting」では、AIが原稿を読み取って写植指定を提案し、編集者がブラウザ上で確認・調整できる。DADANの「DEDEN」は翻訳でOCRとAIで初稿を作成し、プロの翻訳者が修正、品質確認には複数のAIエージェントを活用する。AIによる校正については「日本語として正しければ面白いかっていうのは、全く別問題」とした。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "関野氏は、出版社と取り組む中で「AIのアウトプットのブレを誰が吸収するのか」が課題になったと振り返った。菊池氏は「NARUTO -ナルト-」の口癖「だってばよ」を例に、ニュアンスを別の言語でどう伝えるかの難しさを語った。"
-              },
-              {
-                "t": "p",
-                "x": "吉住氏は、出版社の「作品をAIに学習させないでほしい」という意向を踏まえ、過去の翻訳ルールや修正履歴をAIモデルに追加学習させず、システム上に「参考書とか教科書」のような形で蓄積し参照する方法を取っているという。関野氏も、2025年10月の共同声明を機に学習の扱いを見直したと話した。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "菊池氏は「おそらく結局AIはどこまでいっても道具」であり、面白いものを作れる人が使わなければ面白い作品にはならないとの見解を示した。"
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Manga publishing and AI:\ntranslation to training curbs",
-          "body": "At IMART2026, firms discussed AI for manga typesetting, proofreading and translation, and curbs on AI training.",
-          "mini_headline": "AI in manga publishing",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The session “AI that works for editorial departments and publishers: proofreading, typesetting, translation, data management/use and more” was streamed at IMART2026, an international conference on manga and IP. The speakers were Ryohei Sekino of Mantra Inc., Hayato Yoshizumi of DADAN Inc. and Takuya Ogushi of Link-U Technologies Inc., with Takeshi Kikuchi of the MANGA Research Institute as moderator."
-              },
-              {
-                "t": "p",
-                "x": "Mantra's “Mantra Typesetting” has AI read the manuscript and suggest typesetting specifications, which editors can check and adjust in a browser. For translation, DADAN's “DEDEN” uses OCR and AI to produce a first draft that professional translators then revise, and it uses multiple AI agents for quality checks. On AI proofreading, the panel said, “Whether something is interesting just because it is correct Japanese is an entirely separate issue.”"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Sekino recalled that in working with publishers, “who absorbs the variability in AI output” became an issue. Kikuchi used the catchphrase “dattebayo” from “NARUTO” as an example of how hard it is to convey nuance in another language."
-              },
-              {
-                "t": "p",
-                "x": "Yoshizumi said that, reflecting publishers' wish that “we don't want our works used to train AI,” the company does not additionally train AI models on past translation rules or revision histories, but stores them in the system as something like “reference books or textbooks” and refers to them. Sekino also said his company reviewed how it handles training following a joint statement in October 2025."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Kikuchi said that “in the end, AI is probably always just a tool,” and that works will not be interesting unless people who can make interesting things use it."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "만화 출판 현장의 AI\n번역부터 학습 방지까지",
-          "body": "IMART2026에서 각사가 사식·교정·번역의 AI 활용과 학습 방지책을 짚었다.",
-          "mini_headline": "만화 출판 현장의 AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "만화·IP 국제 콘퍼런스 'IMART2026'에서 세션 '편집부·출판사 업무에 효과적인 AI——교정·사식·번역·데이터 관리/활용 등'이 온라인으로 공개됐다. Mantra 주식회사의 세키노 료헤이, DADAN 주식회사의 요시즈미 하야토, 주식회사 Link-U Technologies의 오구시 다쿠야가 연사로 나섰고, 사회는 MANGA 종합연구소의 기쿠치 다케시가 맡았다."
-              },
-              {
-                "t": "p",
-                "x": "Mantra의 'Mantra Typesetting'은 AI가 원고를 읽고 사식 지정을 제안하면 편집자가 브라우저에서 확인하고 손본다. DADAN의 'DEDEN'은 OCR과 AI로 초벌 번역을 만들어 전문 번역가가 고치고, 품질 확인은 여러 AI 에이전트에 맡긴다. AI 교정을 두고는 \"일본어로서 맞다고 해서 재미있느냐는 전혀 별개의 문제\"라고 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "세키노는 출판사와 협업하면서 'AI 출력물의 편차를 누가 흡수할 것인가'가 과제가 됐다고 돌아봤다. 기쿠치는 'NARUTO -나루토-'의 말버릇 '닷테바요'를 예로 들어 뉘앙스를 다른 언어로 옮기기가 얼마나 어려운지 이야기했다."
-              },
-              {
-                "t": "p",
-                "x": "요시즈미는 '작품을 AI에 학습시키지 말아 달라'는 출판사의 뜻에 따라 과거 번역 규칙과 수정 이력을 AI 모델에 추가 학습시키지 않고, 시스템에 '참고서나 교과서' 같은 형태로 쌓아 두고 참조하게 한다. 세키노도 2025년 10월 공동성명을 계기로 학습을 다루는 방식을 다시 들여다봤다고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "기쿠치는 '아마 결국 AI는 어디까지나 도구'이며, 재미있는 것을 만들 수 있는 사람이 쓰지 않으면 재미있는 작품이 나오지 않는다고 봤다."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "漫画出版的AI应用\n从翻译到防止训练",
-          "body": "在IMART2026上，多家企业谈及将AI用于漫画排字、校对、翻译及防止被学习的对策。",
-          "mini_headline": "漫画出版的AI应用",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "在漫画与IP国际会议“IMART2026”上，播出了题为“对编辑部与出版社业务有效的AI——校对、排字、翻译、数据管理／活用等”的专题环节。Mantra株式会社的关野辽平、DADAN株式会社的吉住勇人、株式会社Link-U Technologies的大串拓也登台发言，主持人由MANGA综合研究所的菊池健担任。"
-              },
-              {
-                "t": "p",
-                "x": "Mantra的“Mantra Typesetting”由AI读取原稿并提出排字指定建议，编辑可在浏览器上确认和调整。DADAN的“DEDEN”在翻译中用OCR和AI生成初稿，再由专业译者修改，质量检查则借助多个AI代理。关于AI校对，发言者表示：“作为日语正确，是否就有趣，这完全是另一个问题。”"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "关野回顾称，在与出版社合作的过程中，“由谁来消化AI输出的波动”成了一大课题。菊池以《NARUTO -火影忍者-》中的口头禅“だってばよ”为例，谈到用其他语言传达细微语感的难度。"
-              },
-              {
-                "t": "p",
-                "x": "吉住表示，考虑到出版社“不希望作品被AI学习”的意愿，他们不用过去的翻译规则和修改记录对AI模型进行追加训练，而是以类似“参考书或教科书”的形式存储在系统中加以参照。关野也表示，以2025年10月的联合声明为契机，重新审视了对学习的处理方式。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "菊池认为，“说到底AI恐怕始终只是工具”，如果不是由能创作出有趣作品的人来使用，就不会产生有趣的作品。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI en la edición de manga\ntraducción y protección de obras",
-          "body": "En IMART2026, empresas contaron cómo usan AI para rotular, corregir y traducir manga y cómo evitan el entrenamiento.",
-          "mini_headline": "La AI en la edición de manga",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "En la conferencia internacional de manga e IP “IMART2026” se transmitió la sesión “AI eficaz para el trabajo de redacciones y editoriales: corrección, rotulado, traducción, gestión y uso de datos, entre otros”. Participaron Ryohei Sekino, de Mantra; Hayato Yoshizumi, de DADAN, y Takuya Ogushi, de Link-U Technologies, con Takeshi Kikuchi, del instituto de investigación MANGA, como moderador."
-              },
-              {
-                "t": "p",
-                "x": "Con “Mantra Typesetting”, de Mantra, la AI lee los originales y propone indicaciones de rotulado, que los editores pueden revisar y ajustar en el navegador. En traducción, “DEDEN”, de DADAN, genera un primer borrador con OCR y AI que luego corrigen traductores profesionales, y emplea varios agentes de AI para el control de calidad. Sobre la corrección con AI, se señaló que “que algo sea correcto en japonés y que sea interesante son cuestiones totalmente distintas”."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Sekino recordó que, al trabajar con editoriales, surgió el problema de “quién absorbe la variabilidad de los resultados de la AI”. Kikuchi puso como ejemplo la muletilla “dattebayo” de “NARUTO” para explicar lo difícil que es transmitir matices en otro idioma."
-              },
-              {
-                "t": "p",
-                "x": "Yoshizumi explicó que, atendiendo al deseo de las editoriales de que “no se entrene a la AI con sus obras”, no realizan entrenamiento adicional de los modelos de AI con reglas de traducción ni historiales de corrección anteriores, sino que los almacenan en el sistema como una especie de “libros de consulta o manuales” y los consultan. Sekino también dijo que revisaron el tratamiento del entrenamiento a raíz de una declaración conjunta de octubre de 2025."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Kikuchi opinó que “al final, la AI probablemente siempre será una herramienta” y que, si no la usan personas capaces de crear cosas interesantes, no surgirán obras interesantes."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Manga publishing and AI:\ntranslation to training curbs",
-          "body": "At IMART2026, firms discussed AI for manga typesetting, proofreading and translation, and curbs on AI training.",
-          "mini_headline": "AI in manga publishing",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The session “AI that works for editorial departments and publishers: proofreading, typesetting, translation, data management/use and more” was streamed at IMART2026, an international conference on manga and IP. The speakers were Ryohei Sekino of Mantra Inc., Hayato Yoshizumi of DADAN Inc. and Takuya Ogushi of Link-U Technologies Inc., with Takeshi Kikuchi of the MANGA Research Institute as moderator."
-              },
-              {
-                "t": "p",
-                "x": "Mantra's “Mantra Typesetting” has AI read the manuscript and suggest typesetting specifications, which editors can check and adjust in a browser. For translation, DADAN's “DEDEN” uses OCR and AI to produce a first draft that professional translators then revise, and it uses multiple AI agents for quality checks. On AI proofreading, the panel said, “Whether something is interesting just because it is correct Japanese is an entirely separate issue.”"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Sekino recalled that in working with publishers, “who absorbs the variability in AI output” became an issue. Kikuchi used the catchphrase “dattebayo” from “NARUTO” as an example of how hard it is to convey nuance in another language."
-              },
-              {
-                "t": "p",
-                "x": "Yoshizumi said that, reflecting publishers' wish that “we don't want our works used to train AI,” the company does not additionally train AI models on past translation rules or revision histories, but stores them in the system as something like “reference books or textbooks” and refers to them. Sekino also said his company reviewed how it handles training following a joint statement in October 2025."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Kikuchi said that “in the end, AI is probably always just a tool,” and that works will not be interesting unless people who can make interesting things use it."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "만화 출판의 AI 활용\n번역부터 학습 방지까지",
-          "body": "IMART2026에서 각사가 사식·교정·번역의 AI 활용과 학습 방지책을 논했다.",
-          "mini_headline": "만화 출판의 AI 활용",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "만화·IP 국제 콘퍼런스 'IMART2026'에서 세션 '편집부·출판사 업무에 효과적인 AI——교정·사식·번역·데이터 관리/활용 등'이 온라인으로 공개됐다. Mantra 주식회사의 세키노 료헤이, DADAN 주식회사의 요시즈미 하야토, 주식회사 Link-U Technologies의 오구시 다쿠야가 연사로 나섰고, 사회는 MANGA 종합연구소의 기쿠치 다케시가 맡았다."
-              },
-              {
-                "t": "p",
-                "x": "Mantra의 'Mantra Typesetting'은 AI가 원고를 읽고 사식 지정을 제안하며, 편집자는 브라우저에서 이를 확인하고 조정할 수 있다. DADAN의 'DEDEN'은 번역에서 OCR과 AI로 초벌 번역을 만들고 전문 번역가가 고치며, 품질 확인에는 여러 AI 에이전트를 쓴다. AI 교정에 대해서는 \"일본어로서 맞다고 해서 재미있느냐는 전혀 별개의 문제\"라고 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "세키노는 출판사와 협업하면서 'AI 출력물의 편차를 누가 흡수할 것인가'가 과제가 됐다고 돌아봤다. 기쿠치는 'NARUTO -나루토-'의 말버릇 '닷테바요'를 예로 들어 뉘앙스를 다른 언어로 전하는 일의 어려움을 이야기했다."
-              },
-              {
-                "t": "p",
-                "x": "요시즈미는 '작품을 AI에 학습시키지 말아 달라'는 출판사의 뜻에 따라 과거 번역 규칙과 수정 이력을 AI 모델에 추가 학습시키지 않고, 시스템에 '참고서나 교과서' 같은 형태로 쌓아 두고 참조하는 방식을 쓴다고 한다. 세키노도 2025년 10월 공동성명을 계기로 학습을 다루는 방식을 다시 검토했다고 말했다."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "기쿠치는 '아마 결국 AI는 어디까지나 도구'이며, 재미있는 것을 만들 수 있는 사람이 쓰지 않으면 재미있는 작품이 나오지 않는다는 견해를 밝혔다."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "漫画出版的AI应用\n从翻译到防止训练",
-          "body": "在IMART2026上，多家企业谈及将AI用于漫画排字、校对、翻译及防止被学习的对策。",
-          "mini_headline": "漫画出版的AI应用",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "在漫画与IP国际会议“IMART2026”上，播出了题为“对编辑部与出版社业务有效的AI——校对、排字、翻译、数据管理／活用等”的专题环节。Mantra株式会社的关野辽平、DADAN株式会社的吉住勇人、株式会社Link-U Technologies的大串拓也登台发言，主持人由MANGA综合研究所的菊池健担任。"
-              },
-              {
-                "t": "p",
-                "x": "Mantra的“Mantra Typesetting”由AI读取原稿并提出排字指定建议，编辑可在浏览器上确认和调整。DADAN的“DEDEN”在翻译中用OCR和AI生成初稿，再由专业译者修改，质量检查则借助多个AI代理。关于AI校对，发言者表示：“作为日语正确，是否就有趣，这完全是另一个问题。”"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "关野回顾称，在与出版社合作的过程中，“由谁来消化AI输出的波动”成了一大课题。菊池以《NARUTO -火影忍者-》中的口头禅“だってばよ”为例，谈到用其他语言传达细微语感的难度。"
-              },
-              {
-                "t": "p",
-                "x": "吉住表示，考虑到出版社“不希望作品被AI学习”的意愿，他们不用过去的翻译规则和修改记录对AI模型进行追加训练，而是以类似“参考书或教科书”的形式存储在系统中加以参照。关野也表示，以2025年10月的联合声明为契机，重新审视了对学习的处理方式。"
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "菊池认为，“说到底AI恐怕始终只是工具”，如果不是由能创作出有趣作品的人来使用，就不会产生有趣的作品。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI en la edición de manga\ntraducción y protección de obras",
-          "body": "En IMART2026, empresas contaron cómo usan AI para rotular, corregir y traducir manga y cómo evitan el entrenamiento.",
-          "mini_headline": "La AI en la edición de manga",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/1_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "En la conferencia internacional de manga e IP “IMART2026” se transmitió la sesión “AI eficaz para el trabajo de redacciones y editoriales: corrección, rotulado, traducción, gestión y uso de datos, entre otros”. Participaron Ryohei Sekino, de Mantra; Hayato Yoshizumi, de DADAN, y Takuya Ogushi, de Link-U Technologies, con Takeshi Kikuchi, del instituto de investigación MANGA, como moderador."
-              },
-              {
-                "t": "p",
-                "x": "Con “Mantra Typesetting”, de Mantra, la AI lee los originales y propone indicaciones de rotulado, que los editores pueden revisar y ajustar en el navegador. En traducción, “DEDEN”, de DADAN, genera un primer borrador con OCR y AI que luego corrigen traductores profesionales, y emplea varios agentes de AI para el control de calidad. Sobre la corrección con AI, se señaló que “que algo sea correcto en japonés y que sea interesante son cuestiones totalmente distintas”."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/2_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Sekino recordó que, al trabajar con editoriales, surgió el problema de “quién absorbe la variabilidad de los resultados de la AI”. Kikuchi puso como ejemplo la muletilla “dattebayo” de “NARUTO” para explicar lo difícil que es transmitir matices en otro idioma."
-              },
-              {
-                "t": "p",
-                "x": "Yoshizumi explicó que, atendiendo al deseo de las editoriales de que “no se entrene a la AI con sus obras”, no realizan entrenamiento adicional de los modelos de AI con reglas de traducción ni historiales de corrección anteriores, sino que los almacenan en el sistema como una especie de “libros de consulta o manuales” y los consultan. Sekino también dijo que revisaron el tratamiento del entrenamiento a raíz de una declaración conjunta de octubre de 2025."
-              },
-              {
-                "t": "img",
-                "src": "https://asset.watch.impress.co.jp/img/mgw/docs/2161/504/19_l.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Kikuchi opinó que “al final, la AI probablemente siempre será una herramienta” y que, si no la usan personas capaces de crear cosas interesantes, no surgirán obras interesantes."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "bookseller-entrylevel-ai-jobs",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "출판 신입 일자리\nAI 시대에 재편 중",
-      "body": "채용 담당자들은 AI가 퍼지면서 출판 신입 직무가 전문화·디지털화한다고 본다.",
-      "mini_headline": "AI로 달라지는 출판 신입 일자리",
-      "tool": "Books",
-      "source": "The Bookseller",
-      "url": "https://www.thebookseller.com/news/entry-level-publishing-jobs-fundamentally-changing-in-age-of-ai-recruiters-say",
+      "source": "ActuaLitté",
+      "url": "https://actualitte.com/article/135644/tribunes/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges",
       "accent": "#7928ca",
       "motif": "swatch",
       "full": {
@@ -853,175 +356,368 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+            "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
           },
           {
             "t": "p",
-            "x": "AI 시대를 맞아 출판계 신입 일자리가 '근본적으로 변하고' 있다. 직함과 직무 설명, 책임도 더 '전문화'되고 '디지털 우선'으로 바뀌는 중이다."
+            "x": "2026년 LAIT 연구(Ferstler et al.)는 노련한 독자들에게 출간된 문학 번역과 기계가 만든 텍스트를 가려내게 했다. 결과는 60번 중 34번 적중으로, 동전 던지기와 다를 바 없었다. 그런데 블라인드로 고르게 하자 67.6%는 기계 대신 출간된 인간 번역을 택했다. 표준 자동 평가 지표는 이 선호를 우연 이상으로 예측하지 못했다."
+          },
+          {
+            "t": "p",
+            "x": "Transept 공동 창업자 비탈리 블라시우크(Vitalii Vlasiuk)는 LAIT의 386개 구절(소설 열다섯 편, 구절당 독자 두 명)을 다시 분석했다. AI(IA) 시스템은 의미 단위를 89~98% 보존했고, 출간 번역가들은 최소 73~76%였다. 프랑스 소설 다섯 편 중 네 편에서 독자는 출간본을 골랐다. 선두는 마르크 레비의 La Symphonie des monstres(티나 코버 번역, 구절의 100%)였다."
+          },
+          {
+            "t": "img",
+            "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+            "cap": "번역가가 원문을 얼마나 많이 고쳐 썼는지로는 독자가 어떤 판본을 고를지 예측할 수 없다."
+          },
+          {
+            "t": "p",
+            "x": "반면 Claude Opus 5.5 심사자들은 맞춤형 LLM 번역 파이프라인을 출간본보다 훨씬 높게 쳤다. 어색한 대목과 오탈자를 걷어내면 이 우위는 사라진다. 번역가의 일, 글을 다듬는 솜씨가 심사자 눈에는 보이지 않는 셈이다. \"LLM 평가자는 어색한 대목을 잡아내는 데는 뛰어나지만 문학 비평가로서는 형편없다.\" 출판사는 어색한 대목과 오탈자 찾기는 AI에 맡겨도 되지만, 목소리나 재능을 판단하는 일만은 결코 맡길 수 없다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Entry-level publishing jobs\nreshaped by AI, recruiters say",
-          "body": "Recruiters say entry-level publishing roles are becoming more specialised and digital-first as AI spreads.",
-          "mini_headline": "Entry-level publishing jobs shift with AI",
+        "_src": {
+          "headline": "Les lecteurs préfèrent\nla traduction humaine",
+          "body": "Dans l’étude LAIT 2026, les lecteurs distinguent mal l’IA mais préfèrent la traduction publiée dans 67,6 % des cas.",
+          "mini_headline": "Traduction IA :\nl’humain préféré",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
               },
               {
                 "t": "p",
-                "x": "Entry-level publishing jobs are ‘fundamentally changing’ in the age of AI, with job titles, descriptions and responsibilities becoming more ‘specialised’ and ‘digital first’."
+                "x": "Dans l'étude LAIT de 2026 (Ferstler et al.), des lecteurs aguerris ont tenté de distinguer les traductions littéraires publiées des textes générés par machine. Ils ont vu juste 34 fois sur 60, autant qu'à pile ou face. Pourtant, en choisissant à l'aveugle, ils ont préféré les traductions humaines publiées à la machine dans 67,6 % des cas. Les métriques automatiques standard n'ont pas su prédire ces préférences mieux que le hasard."
+              },
+              {
+                "t": "p",
+                "x": "Vitalii Vlasiuk, cofondateur de Transept, a réanalysé les 386 passages de LAIT (quinze romans, deux lecteurs par passage). Les systèmes d'IA ont préservé 89 à 98 % des unités de sens, contre au moins 73 à 76 % pour les traducteurs publiés. Sur les cinq romans français, les lecteurs ont préféré la version publiée pour quatre d'entre eux, La Symphonie des monstres de Marc Levy en tête (traduit par Tina Kover, 100 % des passages)."
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "L'ampleur du remaniement opéré par un traducteur ne permet pas de prédire la version que choisiront les lecteurs."
+              },
+              {
+                "t": "p",
+                "x": "Des juges Claude Opus 5.5 ont pourtant classé des pipelines LLM de traduction sur mesure loin devant les ouvrages publiés. Retirez les accrocs et les coquilles, et cette avance fond : le métier, l'artisanat du texte, reste invisible aux juges. « Un évaluateur LLM est un redoutable détecteur d'accrocs, mais un bien piètre critique littéraire. » Les éditeurs peuvent confier à l'IA la chasse aux accrocs et aux coquilles, jamais l'arbitrage de la voix ou du talent."
+              }
+            ]
+          },
+          "lang": "fr"
+        },
+        "en": {
+          "headline": "Readers prefer\nhuman translation",
+          "body": "In the LAIT 2026 study, readers struggle to spot AI but prefer the published translation in 67.6% of cases.",
+          "mini_headline": "AI translation: humans preferred",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
+              },
+              {
+                "t": "p",
+                "x": "In the 2026 LAIT study (Ferstler et al.), experienced readers tried to tell published literary translations apart from machine-generated texts. They were right 34 times out of 60, no better than a coin toss. Yet when choosing blind, they preferred the published human translations over the machine in 67.6% of cases. Standard automatic metrics failed to predict these preferences any better than chance."
+              },
+              {
+                "t": "p",
+                "x": "Vitalii Vlasiuk, co-founder of Transept, reanalysed the 386 LAIT passages (fifteen novels, two readers per passage). The AI systems preserved 89 to 98% of units of meaning, against at least 73 to 76% for the published translators. Of the five French novels, readers preferred the published version for four, led by Marc Levy's La Symphonie des monstres (translated by Tina Kover, 100% of passages)."
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "The extent of a translator's reworking does not predict which version readers will choose."
+              },
+              {
+                "t": "p",
+                "x": "Yet Claude Opus 5.5 judges ranked custom LLM translation pipelines far ahead of the published books. Remove the glitches and typos, and that lead melts away: the craft, the artistry of the text, stays invisible to the judges. \"An LLM evaluator is a formidable glitch detector, but a very poor literary critic.\" Publishers can hand AI the hunt for glitches and typos, never the editorial call on voice or talent."
               }
             ]
           }
         },
         "ko": {
-          "headline": "출판 신입 일자리\nAI 시대에 재편 중",
-          "body": "채용 담당자들은 AI가 퍼지면서 출판 신입 직무가 전문화·디지털화한다고 본다.",
-          "mini_headline": "AI로 달라지는 출판 신입 일자리",
+          "headline": "독자는 사람 번역을\n더 좋아했다",
+          "body": "LAIT 2026에서 독자는 AI 구별엔 서툴러도 출간 번역을 67.6% 택했다.",
+          "mini_headline": "AI 번역보다 사람 번역",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
               },
               {
                 "t": "p",
-                "x": "AI 시대를 맞아 출판계 신입 일자리가 '근본적으로 변하고' 있다. 직함과 직무 설명, 책임도 더 '전문화'되고 '디지털 우선'으로 바뀌는 중이다."
+                "x": "2026년 LAIT 연구(Ferstler et al.)는 노련한 독자들에게 출간된 문학 번역과 기계가 만든 텍스트를 가려내게 했다. 결과는 60번 중 34번 적중으로, 동전 던지기와 다를 바 없었다. 그런데 블라인드로 고르게 하자 67.6%는 기계 대신 출간된 인간 번역을 택했다. 표준 자동 평가 지표는 이 선호를 우연 이상으로 예측하지 못했다."
+              },
+              {
+                "t": "p",
+                "x": "Transept 공동 창업자 비탈리 블라시우크(Vitalii Vlasiuk)는 LAIT의 386개 구절(소설 열다섯 편, 구절당 독자 두 명)을 다시 분석했다. AI(IA) 시스템은 의미 단위를 89~98% 보존했고, 출간 번역가들은 최소 73~76%였다. 프랑스 소설 다섯 편 중 네 편에서 독자는 출간본을 골랐다. 선두는 마르크 레비의 La Symphonie des monstres(티나 코버 번역, 구절의 100%)였다."
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "번역가가 원문을 얼마나 많이 고쳐 썼는지로는 독자가 어떤 판본을 고를지 예측할 수 없다."
+              },
+              {
+                "t": "p",
+                "x": "반면 Claude Opus 5.5 심사자들은 맞춤형 LLM 번역 파이프라인을 출간본보다 훨씬 높게 쳤다. 어색한 대목과 오탈자를 걷어내면 이 우위는 사라진다. 번역가의 일, 글을 다듬는 솜씨가 심사자 눈에는 보이지 않는 셈이다. \"LLM 평가자는 어색한 대목을 잡아내는 데는 뛰어나지만 문학 비평가로서는 형편없다.\" 출판사는 어색한 대목과 오탈자 찾기는 AI에 맡겨도 되지만, 목소리나 재능을 판단하는 일만은 결코 맡길 수 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "出版の新人職がAIで\n変容と採用担当者",
-          "body": "採用担当者によると、AIの普及で出版の新人職はより専門的でデジタル重視になっている。",
-          "mini_headline": "AIで変わる出版の新人職",
+          "headline": "読者は人間による\n翻訳を好む",
+          "body": "LAIT 2026研究の読者はAIをうまく見分けられないが、67.6%で刊行訳を選んだ。",
+          "mini_headline": "AI翻訳より人間の翻訳",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
               },
               {
                 "t": "p",
-                "x": "AI時代において出版業界のエントリーレベルの職は「根本的に変化しつつ」あり、職名や職務内容、責任がより「専門化」し「デジタルファースト」になっている。"
+                "x": "2026年のLAIT研究（Ferstler et al.）では、経験豊富な読者が、刊行された文学翻訳と機械生成のテキストを見分けようとした。正解は60回中34回で、コイン投げと変わらない。ところがブラインドで選ばせると、67.6%のケースで機械よりも刊行された人間の翻訳を選んだ。標準的な自動評価指標は、こうした好みを偶然以上には予測できなかった。"
+              },
+              {
+                "t": "p",
+                "x": "Transeptの共同創業者ヴィタリー・ヴラシウク（Vitalii Vlasiuk）は、LAITの386の文章（小説十五作、一文章あたり読者二人）を再分析した。AI（IA）システムは意味単位の89〜98%を保持したのに対し、刊行された翻訳者は少なくとも73〜76%だった。フランス語の小説五作のうち四作で、読者は刊行版を選んだ。筆頭はマルク・レヴィの『La Symphonie des monstres』（ティナ・コーヴァー訳、全文章の100%）である。"
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "翻訳者による手直しの多さからは、読者がどちらの版を選ぶかを予測できない。"
+              },
+              {
+                "t": "p",
+                "x": "それでもClaude Opus 5.5の審査員は、特注のLLM翻訳パイプラインを刊行書籍よりはるかに高く評価した。引っかかる箇所と誤植を取り除くと、その差は消える。翻訳という仕事、文章の職人技は審査員には見えないのだ。「LLM評価者は引っかかりを見つける優れた探知機だが、文学批評家としてはお粗末だ」。出版社はAIに引っかかりや誤植の洗い出しを任せられても、声や才能の判断を任せることは決してできない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "出版业入门岗位\n招聘方称正被AI重塑",
-          "body": "招聘人员称，随着AI普及，出版业入门岗位正变得更加专业化、以数字为先。",
-          "mini_headline": "AI改变出版业入门岗位",
+          "headline": "读者更偏爱\n人工翻译",
+          "body": "LAIT 2026研究中，读者难辨AI，却在67.6%的情况下更偏爱出版译本。",
+          "mini_headline": "AI翻译：读者更爱人工",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
               },
               {
                 "t": "p",
-                "x": "在AI时代，出版业入门岗位正在“根本性地改变”，职位名称、职位描述和职责都变得更加“专业化”和“数字优先”。"
+                "x": "在2026年的LAIT研究（Ferstler et al.）中，经验丰富的读者尝试区分已出版的文学译本与机器生成的文本。他们60次中猜对34次，与抛硬币无异。然而在盲选时，他们有67.6%的情况选择了已出版的人工译本而非机器译文。标准自动评估指标对这些偏好的预测也不比随机更好。"
+              },
+              {
+                "t": "p",
+                "x": "Transept联合创始人维塔利·弗拉休克（Vitalii Vlasiuk）重新分析了LAIT的386个段落（十五部小说，每段两位读者）。AI（IA）系统保留了89%至98%的意义单元，而已出版译者至少为73%至76%。在五部法语小说中，读者对其中四部更偏爱出版译本，居首的是马克·李维的《La Symphonie des monstres》（蒂娜·科弗译，100%的段落）。"
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "译者改动幅度的大小，无法预测读者会选择哪个版本。"
+              },
+              {
+                "t": "p",
+                "x": "然而，Claude Opus 5.5评审却将定制的LLM翻译流程排在已出版作品之前，且遥遥领先。去掉别扭之处和错别字，这一优势便消失了：翻译这门手艺、文字的匠心，评审根本看不见。“LLM评估者是出色的瑕疵探测器，却是十分蹩脚的文学评论家。”出版社可以把找瑕疵和错别字交给AI，但绝不能把对文风与才华的裁决交给它。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI cambia el empleo editorial\njunior, según los reclutadores",
-          "body": "Según reclutadores, con la expansión de la AI los puestos editoriales de entrada son más especializados y digitales.",
-          "mini_headline": "La AI cambia el empleo editorial junior",
+          "headline": "Los lectores prefieren\nla traducción humana",
+          "body": "En el estudio LAIT 2026, los lectores apenas distinguen la IA, pero prefieren la traducción publicada en un 67,6 %.",
+          "mini_headline": "Traducción con IA: se prefiere la humana",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
               },
               {
                 "t": "p",
-                "x": "Los empleos editoriales de nivel inicial están ‘cambiando de forma fundamental’ en la era de la AI, con títulos, descripciones y responsabilidades cada vez más ‘especializados’ y ‘centrados en lo digital’."
+                "x": "En el estudio LAIT de 2026 (Ferstler et al.), lectores experimentados intentaron distinguir traducciones literarias publicadas de textos generados por máquina. Acertaron 34 veces de 60, lo mismo que a cara o cruz. Sin embargo, al elegir a ciegas, prefirieron las traducciones humanas publicadas frente a la máquina en el 67,6 % de los casos. Las métricas automáticas estándar no lograron predecir esas preferencias mejor que el azar."
+              },
+              {
+                "t": "p",
+                "x": "Vitalii Vlasiuk, cofundador de Transept, volvió a analizar los 386 pasajes de LAIT (quince novelas, dos lectores por pasaje). Los sistemas de IA conservaron entre el 89 y el 98 % de las unidades de sentido, frente a al menos un 73 a 76 % de los traductores publicados. De las cinco novelas francesas, los lectores prefirieron la versión publicada en cuatro, con La Symphonie des monstres de Marc Levy a la cabeza (traducida por Tina Kover, 100 % de los pasajes)."
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "La magnitud de la reelaboración que hace un traductor no permite predecir qué versión elegirán los lectores."
+              },
+              {
+                "t": "p",
+                "x": "Aun así, jueces Claude Opus 5.5 situaron pipelines de traducción LLM a medida muy por delante de las obras publicadas. Si se eliminan los tropiezos y las erratas, esa ventaja se desvanece: el oficio, la artesanía del texto, sigue siendo invisible para los jueces. «Un evaluador LLM es un temible detector de tropiezos, pero un pésimo crítico literario». Las editoriales pueden confiar a la IA la caza de tropiezos y erratas, nunca el arbitraje de la voz o del talento."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "신입 출판 일자리\nAI로 재편 중",
-          "body": "채용 담당자들은 AI 확산 속 출판 신입 직무가 전문화·디지털화한다고 본다.",
-          "mini_headline": "AI로 달라지는 출판 신입 일자리",
+        "en": {
+          "headline": "Readers prefer\nhuman translation",
+          "body": "In the LAIT 2026 study, readers struggle to spot AI but prefer the published translation in 67.6% of cases.",
+          "mini_headline": "AI translation: humans preferred",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
               },
               {
                 "t": "p",
-                "x": "AI 시대에 출판계 신입 일자리가 '근본적으로 변하고' 있으며, 직함과 직무 설명, 책임이 더 '전문화'되고 '디지털 우선'으로 바뀌고 있다."
+                "x": "In the 2026 LAIT study (Ferstler et al.), experienced readers tried to tell published literary translations apart from machine-generated texts. They were right 34 times out of 60, no better than a coin toss. Yet when choosing blind, they preferred the published human translations over the machine in 67.6% of cases. Standard automatic metrics failed to predict these preferences any better than chance."
+              },
+              {
+                "t": "p",
+                "x": "Vitalii Vlasiuk, co-founder of Transept, reanalysed the 386 LAIT passages (fifteen novels, two readers per passage). The AI systems preserved 89 to 98% of units of meaning, against at least 73 to 76% for the published translators. Of the five French novels, readers preferred the published version for four, led by Marc Levy's La Symphonie des monstres (translated by Tina Kover, 100% of passages)."
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "The extent of a translator's reworking does not predict which version readers will choose."
+              },
+              {
+                "t": "p",
+                "x": "Yet Claude Opus 5.5 judges ranked custom LLM translation pipelines far ahead of the published books. Remove the glitches and typos, and that lead melts away: the craft, the artistry of the text, stays invisible to the judges. \"An LLM evaluator is a formidable glitch detector, but a very poor literary critic.\" Publishers can hand AI the hunt for glitches and typos, never the editorial call on voice or talent."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "독자들은 인간 번역을\n더 선호한다",
+          "body": "LAIT 2026에서 독자는 AI 구별엔 서툴러도 출간 번역을 67.6% 택했다.",
+          "mini_headline": "AI 번역보다 사람 번역",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
+              },
+              {
+                "t": "p",
+                "x": "2026년 LAIT 연구(Ferstler et al.)에서 노련한 독자들이 출간된 문학 번역과 기계가 생성한 텍스트를 가려내려 했다. 이들은 60번 중 34번 맞혔는데, 동전 던지기와 다를 바 없는 수준이다. 그런데 블라인드로 고르게 하자 67.6%의 경우 기계보다 출간된 인간 번역을 택했다. 표준 자동 평가 지표는 이런 선호를 우연보다 더 잘 예측하지 못했다."
+              },
+              {
+                "t": "p",
+                "x": "Transept 공동 창업자 비탈리 블라시우크(Vitalii Vlasiuk)는 LAIT의 386개 구절(소설 열다섯 편, 구절당 독자 두 명)을 다시 분석했다. AI(IA) 시스템은 의미 단위의 89~98%를 보존했고, 출간 번역가들은 최소 73~76%였다. 프랑스 소설 다섯 편 가운데 네 편에서 독자들은 출간본을 선호했다. 맨 앞은 마르크 레비의 La Symphonie des monstres(티나 코버 번역, 구절의 100%)였다."
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "번역가가 원문을 얼마나 많이 고쳐 썼는지로는 독자가 어떤 판본을 고를지 예측할 수 없다."
+              },
+              {
+                "t": "p",
+                "x": "그런데 Claude Opus 5.5 심사자들은 맞춤형 LLM 번역 파이프라인을 출간본보다 훨씬 높이 평가했다. 어색한 대목과 오탈자를 걷어내면 이 우위는 사라진다. 번역이라는 일, 글을 다듬는 솜씨는 심사자들 눈에 보이지 않는다. \"LLM 평가자는 어색한 대목을 잡아내는 데는 뛰어나지만 문학 비평가로서는 형편없다.\" 출판사는 어색한 대목과 오탈자 찾기는 AI에 맡길 수 있어도, 목소리나 재능에 대한 판단은 결코 맡길 수 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "出版の新人職がAIで\n変容と採用担当者",
-          "body": "採用担当者によると、AIの普及で出版の新人職はより専門的でデジタル重視になっている。",
-          "mini_headline": "AIで変わる出版の新人職",
+          "headline": "読者は人間による\n翻訳を好む",
+          "body": "LAIT 2026研究の読者はAIをうまく見分けられないが、67.6%で刊行訳を選んだ。",
+          "mini_headline": "AI翻訳より人間の翻訳",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
               },
               {
                 "t": "p",
-                "x": "AI時代において出版業界のエントリーレベルの職は「根本的に変化しつつ」あり、職名や職務内容、責任がより「専門化」し「デジタルファースト」になっている。"
+                "x": "2026年のLAIT研究（Ferstler et al.）では、経験豊富な読者が、刊行された文学翻訳と機械生成のテキストを見分けようとした。正解は60回中34回で、コイン投げと変わらない。ところがブラインドで選ばせると、67.6%のケースで機械よりも刊行された人間の翻訳を選んだ。標準的な自動評価指標は、こうした好みを偶然以上には予測できなかった。"
+              },
+              {
+                "t": "p",
+                "x": "Transeptの共同創業者ヴィタリー・ヴラシウク（Vitalii Vlasiuk）は、LAITの386の文章（小説十五作、一文章あたり読者二人）を再分析した。AI（IA）システムは意味単位の89〜98%を保持したのに対し、刊行された翻訳者は少なくとも73〜76%だった。フランス語の小説五作のうち四作で、読者は刊行版を選んだ。筆頭はマルク・レヴィの『La Symphonie des monstres』（ティナ・コーヴァー訳、全文章の100%）である。"
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "翻訳者による手直しの多さからは、読者がどちらの版を選ぶかを予測できない。"
+              },
+              {
+                "t": "p",
+                "x": "それでもClaude Opus 5.5の審査員は、特注のLLM翻訳パイプラインを刊行書籍よりはるかに高く評価した。引っかかる箇所と誤植を取り除くと、その差は消える。翻訳という仕事、文章の職人技は審査員には見えないのだ。「LLM評価者は引っかかりを見つける優れた探知機だが、文学批評家としてはお粗末だ」。出版社はAIに引っかかりや誤植の洗い出しを任せられても、声や才能の判断を任せることは決してできない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "出版业入门岗位\n招聘方称正被AI重塑",
-          "body": "招聘人员称，随着AI普及，出版业入门岗位正变得更加专业化、以数字为先。",
-          "mini_headline": "AI改变出版业入门岗位",
+          "headline": "读者更偏爱\n人工翻译",
+          "body": "LAIT 2026研究中，读者难辨AI，却在67.6%的情况下更偏爱出版译本。",
+          "mini_headline": "AI翻译：读者更爱人工",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
               },
               {
                 "t": "p",
-                "x": "在AI时代，出版业入门岗位正在“根本性地改变”，职位名称、职位描述和职责都变得更加“专业化”和“数字优先”。"
+                "x": "在2026年的LAIT研究（Ferstler et al.）中，经验丰富的读者尝试区分已出版的文学译本与机器生成的文本。他们60次中猜对34次，与抛硬币无异。然而在盲选时，他们有67.6%的情况选择了已出版的人工译本而非机器译文。标准自动评估指标对这些偏好的预测也不比随机更好。"
+              },
+              {
+                "t": "p",
+                "x": "Transept联合创始人维塔利·弗拉休克（Vitalii Vlasiuk）重新分析了LAIT的386个段落（十五部小说，每段两位读者）。AI（IA）系统保留了89%至98%的意义单元，而已出版译者至少为73%至76%。在五部法语小说中，读者对其中四部更偏爱出版译本，居首的是马克·李维的《La Symphonie des monstres》（蒂娜·科弗译，100%的段落）。"
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "译者改动幅度的大小，无法预测读者会选择哪个版本。"
+              },
+              {
+                "t": "p",
+                "x": "然而，Claude Opus 5.5评审却将定制的LLM翻译流程排在已出版作品之前，且遥遥领先。去掉别扭之处和错别字，这一优势便消失了：翻译这门手艺、文字的匠心，评审根本看不见。“LLM评估者是出色的瑕疵探测器，却是十分蹩脚的文学评论家。”出版社可以把找瑕疵和错别字交给AI，但绝不能把对文风与才华的裁决交给它。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI cambia el empleo editorial\njunior, según los reclutadores",
-          "body": "Según reclutadores, con la expansión de la AI los puestos editoriales de entrada son más especializados y digitales.",
-          "mini_headline": "La AI cambia el empleo editorial junior",
+          "headline": "Los lectores prefieren\nla traducción humana",
+          "body": "En el estudio LAIT 2026, los lectores apenas distinguen la IA, pero prefieren la traducción publicada en un 67,6 %.",
+          "mini_headline": "Traducción con IA: se prefiere la humana",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Danny_Parnes_Theresa_Duncan_and_Suzy_Astbury.jpg"
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg"
               },
               {
                 "t": "p",
-                "x": "Los empleos editoriales de nivel inicial están ‘cambiando de forma fundamental’ en la era de la AI, con títulos, descripciones y responsabilidades cada vez más ‘especializados’ y ‘centrados en lo digital’."
+                "x": "En el estudio LAIT de 2026 (Ferstler et al.), lectores experimentados intentaron distinguir traducciones literarias publicadas de textos generados por máquina. Acertaron 34 veces de 60, lo mismo que a cara o cruz. Sin embargo, al elegir a ciegas, prefirieron las traducciones humanas publicadas frente a la máquina en el 67,6 % de los casos. Las métricas automáticas estándar no lograron predecir esas preferencias mejor que el azar."
+              },
+              {
+                "t": "p",
+                "x": "Vitalii Vlasiuk, cofundador de Transept, volvió a analizar los 386 pasajes de LAIT (quince novelas, dos lectores por pasaje). Los sistemas de IA conservaron entre el 89 y el 98 % de las unidades de sentido, frente a al menos un 73 a 76 % de los traductores publicados. De las cinco novelas francesas, los lectores prefirieron la versión publicada en cuatro, con La Symphonie des monstres de Marc Levy a la cabeza (traducida por Tina Kover, 100 % de los pasajes)."
+              },
+              {
+                "t": "img",
+                "src": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b114187af523992631237.png",
+                "cap": "La magnitud de la reelaboración que hace un traductor no permite predecir qué versión elegirán los lectores."
+              },
+              {
+                "t": "p",
+                "x": "Aun así, jueces Claude Opus 5.5 situaron pipelines de traducción LLM a medida muy por delante de las obras publicadas. Si se eliminan los tropiezos y las erratas, esa ventaja se desvanece: el oficio, la artesanía del texto, sigue siendo invisible para los jueces. «Un evaluador LLM es un temible detector de tropiezos, pero un pésimo crítico literario». Las editoriales pueden confiar a la IA la caza de tropiezos y erratas, nunca el arbitraje de la voz o del talento."
               }
             ]
           }
@@ -1029,15 +725,15 @@
       }
     },
     {
-      "id": "books-webnovel-livestream-proof",
-      "source_lang": "ko",
+      "id": "berserk-kouji-mori-ai-manga",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 의혹에 웹소설 작가\n4시간 집필 생중계",
-      "body": "웹소설 작가 달로간수달이 AI 집필 의혹을 풀려고 4시간 집필을 생중계했다.",
-      "mini_headline": "웹소설 작가 4시간 집필 생중계",
+      "headline": "베르세르크 감수 모리 코지\nAI 만화 어시스턴트 옹호",
+      "body": "베르세르크 감수 모리 코지가 X에서 AI 만화 보조를 옹호하자 팬들이 놀랐다.",
+      "mini_headline": "모리 코지, AI 도움 옹호",
       "tool": "Books",
-      "source": "조선일보",
-      "url": "https://www.chosun.com/economy/tech_it/2026/12/04/LH4KUT4655ELJBZK534GFRZIIQ/",
+      "source": "CBR",
+      "url": "https://www.cbr.com/berserk-supervisor-kouji-mori-defends-ai-manga/",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
@@ -1045,355 +741,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-            "cap": "지난 2일 작가 달로간수달(필명)이 유튜브를 통해 소설을 쓰는 과정을 생중계하고 있다./유튜브 캡처"
+            "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
           },
           {
             "t": "p",
-            "x": "지난 2일 오후 4시 웹소설 ‘천재 배우가 쌍둥이를 숨김’의 작가 달로간수달(필명)이 유튜브로 집필 현장을 생중계했다. 일부 독자가 문체를 근거로 인공지능(AI)이 쓴 소설 아니냐고 의심하자, 다음 회차 쓰는 과정을 직접 공개한 것이다. 시청자가 채팅창에 올린 단어를 원고에 실시간으로 반영하기까지 했고, 방송은 4시간가량 진행됐다. 260명이 넘는 시청자가 지켜봤다."
+            "x": "베르세르크(Berserk) 감수를 맡은 모리 코지는 X(옛 Twitter)에 글을 올려 만화 업계에서 창작을 거드는 인공지능을 어떻게 보는지 자세히 밝혔다. 그는 \"연재 만화가의 평균 수명은 60세라고 한다. 많은 이들이 세상을 떠났다\"고 썼다. 이어 \"AI에게 전부 그리게 하자는 말이 아니다. 어시스턴트에게 맡기던 부분을 AI가 거든다면 더 많은 사람이 건강을 해치지 않고 만화를 그릴 수 있을 것\"이라고 했다."
           },
           {
             "t": "p",
-            "x": "이 작품은 올해 9월 카카오페이지에서 연재를 시작해 웹소설 일간 1위에 올랐다. 논란은 ‘문제를 풀다’, ‘손을 맺고’ 같은 번역투 문장과 이른바 ‘쇠맛’ 나는 문체 지적에서 불거졌다."
+            "x": "모리 코지는 \"연재를 시작한 뒤에도 사람을 쓸 여유가 없어 늘 잠이 부족했다. 과장이 아니라 정말 죽을 뻔했다\"고 덧붙였다."
           },
           {
             "t": "img",
-            "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-            "cap": "라이브 방송 공지 내용/카카오페이지 캡처"
+            "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+            "cap": "Berserk 만화 364화에서 검을 휘두르는 가츠. 이미지 제공: Hakusensha"
           },
           {
             "t": "p",
-            "x": "AI 창작물이 쏟아지면서 창작자가 스스로 증명해야 하는 ‘창작 증명’의 시대가 열리고 있다. 작년 미국 작가 조합은 ‘휴먼 오서드(Human Authored)’ 인증 제도를 도입했고, 작년 10월 리디에서는 AI 집필 의혹이 커진 웹소설 ‘집행유예’가 출간 3주 만에 판매를 거둬들였다."
-          },
-          {
-            "t": "p",
-            "x": "문제는 AI가 쓴 글을 가려낼 객관적인 기준이 아직 없다는 점이다. 지난 9월 공쿠르상 1차 후보에 올랐던 소설은 AI 판별 도구 ‘팽그램(Pangram)’ 결과를 둘러싼 주장으로 후보에서 제외됐지만, 다른 판별 도구들의 판정은 제각각이었다."
+            "x": "애니메이션 감독 겸 애니메이터 헨리 설로우(Henry Thurlow)는 \"Berserk는 역사상 최고의 만화다… 하지만(BUT) AI를 쓰는 건 용납할 수 없다. 어시스턴트에게 맡기거나 소설로 써라. 하지만 AI는 안 된다(NOT AI)\"고 반응했다. Berserk에 인공지능이 조금이라도 쓰였는지는 확인되지 않았다. 미우라 겐타로가 세상을 떠난 뒤 Berserk는 모리 코지와 스튜디오 가가(Studio Gaga)가 감수해 만들고 있다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "AI 의혹에 웹소설 작가\n4시간 집필 생중계",
-          "body": "웹소설 작가 달로간수달이 AI 집필 의혹을 풀려고 4시간 집필을 생중계했다.",
-          "mini_headline": "웹소설 작가 4시간 집필 생중계",
+        "en": {
+          "headline": "Berserk supervisor Kouji Mori\ndefends AI as manga assistant",
+          "body": "Berserk supervisor Kouji Mori defended using AI as a manga assistant in an X post that alarmed fans.",
+          "mini_headline": "Berserk’s Kouji Mori\ndefends AI help",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-                "cap": "지난 2일 작가 달로간수달(필명)이 유튜브를 통해 소설을 쓰는 과정을 생중계하고 있다./유튜브 캡처"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
               },
               {
                 "t": "p",
-                "x": "지난 2일 오후 4시 웹소설 ‘천재 배우가 쌍둥이를 숨김’의 작가 달로간수달(필명)이 유튜브로 집필 현장을 생중계했다. 일부 독자가 문체를 근거로 인공지능(AI)이 쓴 소설 아니냐고 의심하자, 다음 회차 쓰는 과정을 직접 공개한 것이다. 시청자가 채팅창에 올린 단어를 원고에 실시간으로 반영하기까지 했고, 방송은 4시간가량 진행됐다. 260명이 넘는 시청자가 지켜봤다."
+                "x": "In a post on X (formerly Twitter), Berserk supervisor Kouji Mori shared an in-depth explanation of how he approaches artificial intelligence as a creative assistant in the manga industry. \"The average lifespan of serialized manga artists is said to be 60. Many have died,\" he wrote. \"I'm not saying to have AI draw everything. If it supports the parts left to assistants, more people could draw manga without damaging their health.\""
               },
               {
                 "t": "p",
-                "x": "이 작품은 올해 9월 카카오페이지에서 연재를 시작해 웹소설 일간 1위에 올랐다. 논란은 ‘문제를 풀다’, ‘손을 맺고’ 같은 번역투 문장과 이른바 ‘쇠맛’ 나는 문체 지적에서 불거졌다."
+                "x": "\"Even after my serialization began, I couldn't afford to hire anyone, and I was always struggling to get enough sleep. I'm not exaggerating—I nearly died,\" Kouji added."
               },
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-                "cap": "라이브 방송 공지 내용/카카오페이지 캡처"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+                "cap": "Guts swings his sword in Chapter 364 of the Berserk manga. Image via Hakusensha"
               },
               {
                 "t": "p",
-                "x": "AI 창작물이 쏟아지면서 창작자가 스스로 증명해야 하는 ‘창작 증명’의 시대가 열리고 있다. 작년 미국 작가 조합은 ‘휴먼 오서드(Human Authored)’ 인증 제도를 도입했고, 작년 10월 리디에서는 AI 집필 의혹이 커진 웹소설 ‘집행유예’가 출간 3주 만에 판매를 거둬들였다."
-              },
-              {
-                "t": "p",
-                "x": "문제는 AI가 쓴 글을 가려낼 객관적인 기준이 아직 없다는 점이다. 지난 9월 공쿠르상 1차 후보에 올랐던 소설은 AI 판별 도구 ‘팽그램(Pangram)’ 결과를 둘러싼 주장으로 후보에서 제외됐지만, 다른 판별 도구들의 판정은 제각각이었다."
+                "x": "Anime director and animator Henry Thurlow responded: \"Berserk is the greatest manga ever... BUT using AI would be unacceptable. Allow the assistants to make it or write a novel, but NOT AI.\" It hasn't been confirmed that artificial intelligence has been implemented into Berserk to any degree; after Kentaro Miura's death, Berserk is crafted under the guidance of Kouji Mori and Studio Gaga."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Facing AI claims, web novelist\nlivestreams 4 hours of writing",
-          "body": "Web novelist Dalrogansudal livestreamed 4 hours of writing to dispel suspicions that AI wrote the novel.",
-          "mini_headline": "Web novelist livestreams 4 hours of writing",
+        "ko": {
+          "headline": "베르세르크 감수 모리 코지\nAI 만화 어시스턴트 옹호",
+          "body": "베르세르크 감수 모리 코지가 X에서 AI 만화 보조를 옹호하자 팬들이 놀랐다.",
+          "mini_headline": "모리 코지, AI 도움 옹호",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-                "cap": "Author Dalrogansudal (pen name) livestreams the process of writing a novel on YouTube on the 2nd. / YouTube capture"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
               },
               {
                 "t": "p",
-                "x": "At 4 p.m. on the 2nd, Dalrogansudal (pen name), author of the web novel ‘The Genius Actor Hid the Twins,’ livestreamed the writing process on YouTube. After some readers suspected, based on the writing style, that the novel had been written by artificial intelligence (AI), the author showed the writing of the next episode directly. The author even worked words that viewers posted in the chat into the manuscript in real time, and the broadcast ran for about 4 hours. More than 260 viewers watched."
+                "x": "베르세르크(Berserk) 감수를 맡은 모리 코지는 X(옛 Twitter)에 글을 올려 만화 업계에서 창작을 거드는 인공지능을 어떻게 보는지 자세히 밝혔다. 그는 \"연재 만화가의 평균 수명은 60세라고 한다. 많은 이들이 세상을 떠났다\"고 썼다. 이어 \"AI에게 전부 그리게 하자는 말이 아니다. 어시스턴트에게 맡기던 부분을 AI가 거든다면 더 많은 사람이 건강을 해치지 않고 만화를 그릴 수 있을 것\"이라고 했다."
               },
               {
                 "t": "p",
-                "x": "The work began serialization on KakaoPage in September this year and reached No. 1 on the daily web novel chart. The controversy arose from criticism of translationese phrases such as ‘solve a problem’ and ‘tie hands,’ and of a so-called ‘metallic-tasting’ style."
+                "x": "모리 코지는 \"연재를 시작한 뒤에도 사람을 쓸 여유가 없어 늘 잠이 부족했다. 과장이 아니라 정말 죽을 뻔했다\"고 덧붙였다."
               },
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-                "cap": "Livestream announcement / KakaoPage capture"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+                "cap": "Berserk 만화 364화에서 검을 휘두르는 가츠. 이미지 제공: Hakusensha"
               },
               {
                 "t": "p",
-                "x": "With a flood of AI creations, an era of ‘proof of creation,’ in which creators must prove their own work, is beginning. Last year an American authors' guild introduced a ‘Human Authored’ certification, and in October last year Ridi pulled the web novel ‘Suspended Sentence,’ which faced growing suspicion of AI writing, from sale 3 weeks after publication."
-              },
-              {
-                "t": "p",
-                "x": "The problem is that there is still no objective standard for identifying text written by AI. In September, a novel that had made the 1st-round list for the Prix Goncourt was removed from contention over claims surrounding results from the AI detection tool ‘Pangram,’ but other detection tools gave mixed verdicts."
+                "x": "애니메이션 감독 겸 애니메이터 헨리 설로우(Henry Thurlow)는 \"Berserk는 역사상 최고의 만화다… 하지만(BUT) AI를 쓰는 건 용납할 수 없다. 어시스턴트에게 맡기거나 소설로 써라. 하지만 AI는 안 된다(NOT AI)\"고 반응했다. Berserk에 인공지능이 조금이라도 쓰였는지는 확인되지 않았다. 미우라 겐타로가 세상을 떠난 뒤 Berserk는 모리 코지와 스튜디오 가가(Studio Gaga)가 감수해 만들고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI疑惑にウェブ小説作家\n4時間の執筆を生配信",
-          "body": "ウェブ小説作家タルロガンスダルがAI執筆疑惑を晴らすため4時間の執筆を生配信した。",
-          "mini_headline": "ウェブ小説作家、4時間の執筆を生配信",
+          "headline": "ベルセルク監修の森恒二\nAIを漫画の助手として擁護",
+          "body": "ベルセルク監修の森恒二がX投稿でAIを漫画の助手として擁護し、ファンを動揺させた。",
+          "mini_headline": "森恒二、AIの手助けを擁護",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-                "cap": "2日、作家タルロガンスダル（筆名）がYouTubeで小説を書く過程を生配信している。／YouTubeキャプチャ"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
               },
               {
                 "t": "p",
-                "x": "2日午後4時、ウェブ小説『天才俳優が双子を隠した』の作家タルロガンスダル（筆名）がYouTubeで執筆の様子を生配信した。一部の読者が文体を根拠に人工知能（AI）が書いた小説ではないかと疑ったため、次の話を書く過程を自ら公開したのだ。視聴者がチャット欄に投稿した単語をリアルタイムで原稿に反映させることまでし、配信は約4時間続いた。260人を超える視聴者が見守った。"
+                "x": "『ベルセルク』（Berserk）の監修を務める森恒二は、X（旧Twitter）への投稿で、漫画業界における創作の助手としてAIをどう捉えているかを詳しく説明した。「連載漫画家の平均寿命は60歳と言われている。多くの人が亡くなっている」と彼は書いた。「AIに全部描かせろと言っているのではない。アシスタントに任せていた部分をAIが支えれば、健康を損なわずに漫画を描ける人が増えるはずだ」"
               },
               {
                 "t": "p",
-                "x": "この作品は今年9月にカカオページで連載が始まり、ウェブ小説の日間ランキングで1位になった。論争は「問題を解く」「手を結んで」といった翻訳調の文や、いわゆる「鉄の味」がする文体への指摘から起きた。"
+                "x": "「連載が始まってからも人を雇う余裕がなく、いつも睡眠不足と闘っていた。大げさではなく、本当に死にかけた」と森は付け加えた。"
               },
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-                "cap": "ライブ配信の告知内容／カカオページキャプチャ"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+                "cap": "『ベルセルク』第364話で剣を振るうガッツ。画像：Hakusensha"
               },
               {
                 "t": "p",
-                "x": "AI創作物があふれる中、創作者が自ら証明しなければならない「創作証明」の時代が始まりつつある。昨年、米国の作家組合は「ヒューマン・オーサード（Human Authored）」認証制度を導入し、昨年10月にはリディで、AI執筆疑惑が高まったウェブ小説『執行猶予』が出版から3週間で販売中止となった。"
-              },
-              {
-                "t": "p",
-                "x": "問題は、AIが書いた文章を見分ける客観的な基準がまだないことだ。9月にゴンクール賞の1次候補に選ばれた小説は、AI判別ツール「パングラム（Pangram）」の結果をめぐる主張によって候補から外されたが、他の判別ツールの判定はまちまちだった。"
+                "x": "アニメ監督でアニメーターのヘンリー・サーロウ（Henry Thurlow）はこう反応した。「ベルセルクは史上最高の漫画だ…だが（BUT）AIを使うのは容認できない。アシスタントに作らせるか、小説を書けばいい。だがAIはダメだ（NOT AI）」。ベルセルクにAIが何らかの形で導入されたことは確認されていない。三浦建太郎の死後、ベルセルクは森恒二とスタジオ我画（Studio Gaga）の監修のもとで制作されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "遭AI质疑的网文作者\n直播4小时写作",
-          "body": "网络小说作者달로간수달为澄清AI代写质疑，直播了4小时的写作过程。",
-          "mini_headline": "网文作者直播4小时写作",
+          "headline": "《烙印战士》监修森恒二\n力挺AI担任漫画助手",
+          "body": "《烙印战士》监修森恒二在X发文，为把AI用作漫画助手辩护，令粉丝不安。",
+          "mini_headline": "森恒二力挺AI辅助",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-                "cap": "2日，作家달로간수달（笔名）正通过YouTube直播创作小说的过程。／YouTube截图"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
               },
               {
                 "t": "p",
-                "x": "2日下午4点，网络小说《天才演员藏起了双胞胎》的作者달로간수달（笔名）通过YouTube直播了写作现场。由于部分读者以文风为由，怀疑这是人工智能（AI）写的小说，作者便亲自公开了下一章的写作过程。作者甚至把观众在聊天框里发的词实时写进稿子，直播持续约4小时，超过260名观众观看。"
+                "x": "《烙印战士》（Berserk）监修森恒二在X（原Twitter）上发文，详细阐述了他如何看待人工智能在漫画行业中作为创作助手的角色。他写道：“据说连载漫画家的平均寿命是60岁。很多人已经离世。”“我并不是说要让AI画所有东西。如果它能分担原本交给助手的部分，更多人就能在不损害健康的情况下画漫画。”"
               },
               {
                 "t": "p",
-                "x": "该作品今年9月在KakaoPage开始连载，登上网络小说日榜第1名。争议源于读者指出其中有“解开问题”“结起手”等翻译腔句子，以及所谓带有“铁味”的文风。"
+                "x": "森恒二补充道：“即便连载开始后，我也雇不起任何人，一直苦于睡眠不足。我没有夸张——我差点就死了。”"
               },
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-                "cap": "直播公告内容／KakaoPage截图"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+                "cap": "《烙印战士》漫画第364话中，格斯挥剑。图片来源：Hakusensha"
               },
               {
                 "t": "p",
-                "x": "随着AI创作内容大量涌现，创作者必须自证的“创作证明”时代正在到来。去年美国作家协会推出了“人类创作（Human Authored）”认证制度；去年10月，Ridi平台上一部AI代写嫌疑不断扩大的网络小说《缓刑》在出版3周后下架。"
-              },
-              {
-                "t": "p",
-                "x": "问题在于，目前仍没有甄别AI所写文字的客观标准。9月入围龚古尔文学奖第1轮候选名单的一部小说，因围绕AI检测工具“Pangram”结果的说法而被移出候选，但其他检测工具的判定结果却各不相同。"
+                "x": "动画导演兼动画师亨利·瑟洛（Henry Thurlow）回应称：“《烙印战士》是有史以来最伟大的漫画……但是（BUT）使用AI是不可接受的。让助手来画，或者写成小说，但绝不能用AI（NOT AI）。”目前尚未证实《烙印战士》在任何程度上使用了人工智能；三浦建太郎去世后，《烙印战士》在森恒二和Studio Gaga的指导下创作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Acusado de usar AI, un autor\ntransmite 4 horas escribiendo",
-          "body": "El autor de novelas web Dalrogansudal transmitió en directo 4 horas de escritura para disipar sospechas de uso de AI.",
-          "mini_headline": "Un autor de novela web transmite 4 horas escribiendo",
+          "headline": "Kouji Mori, de Berserk, defiende\nla IA como asistente de manga",
+          "body": "Kouji Mori, supervisor de Berserk, defendió usar IA como asistente de manga en un mensaje en X que alarmó a los fans.",
+          "mini_headline": "Kouji Mori defiende la ayuda de la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-                "cap": "El autor Dalrogansudal (seudónimo) transmite en directo por YouTube el proceso de escritura de una novela el día 2. / Captura de YouTube"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
               },
               {
                 "t": "p",
-                "x": "A las 4 de la tarde del día 2, Dalrogansudal (seudónimo), autor de la novela web ‘El actor genio escondió a los gemelos’, transmitió en directo por YouTube su proceso de escritura. Después de que algunos lectores sospecharan, por el estilo, que la novela la había escrito una inteligencia artificial (AI), el autor mostró directamente cómo escribía el siguiente episodio. Incluso incorporó al manuscrito, en tiempo real, palabras que los espectadores escribían en el chat, y la transmisión duró unas 4 horas. La siguieron más de 260 espectadores."
+                "x": "En una publicación en X (antes Twitter), Kouji Mori, supervisor de Berserk, explicó en detalle cómo concibe la inteligencia artificial como asistente creativo en la industria del manga. «Se dice que la esperanza de vida media de los mangakas con series en publicación es de 60 años. Muchos han muerto», escribió. «No digo que la IA lo dibuje todo. Si apoya las partes que se dejan a los asistentes, más gente podría dibujar manga sin dañar su salud»."
               },
               {
                 "t": "p",
-                "x": "La obra comenzó a publicarse por entregas en KakaoPage en septiembre de este año y llegó al puesto 1 del ranking diario de novelas web. La polémica surgió a raíz de críticas a frases con sabor a traducción, como ‘resolver el problema’ y ‘atar las manos’, y a un estilo de supuesto ‘sabor metálico’."
+                "x": "«Incluso después de que empezara mi serialización, no podía permitirme contratar a nadie y siempre me costaba dormir lo suficiente. No exagero: casi me muero», añadió Kouji."
               },
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-                "cap": "Anuncio de la transmisión en directo / Captura de KakaoPage"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+                "cap": "Guts blande su espada en el capítulo 364 del manga Berserk. Imagen vía Hakusensha"
               },
               {
                 "t": "p",
-                "x": "Con la avalancha de creaciones de AI, comienza una era de ‘prueba de creación’ en la que los creadores deben demostrar por sí mismos su autoría. El año pasado, un gremio de escritores de Estados Unidos introdujo una certificación ‘Human Authored’ y, en octubre del año pasado, Ridi retiró de la venta la novela web ‘Suspensión de condena’, sobre la que crecían las sospechas de escritura con AI, 3 semanas después de su publicación."
-              },
-              {
-                "t": "p",
-                "x": "El problema es que todavía no existe un criterio objetivo para identificar los textos escritos por AI. En septiembre, una novela que figuraba en la 1.ª lista de candidatos al premio Goncourt fue excluida por las afirmaciones en torno a los resultados de la herramienta de detección de AI ‘Pangram’, pero los veredictos de otras herramientas fueron dispares."
+                "x": "El director de anime y animador Henry Thurlow respondió: «Berserk es el mejor manga de la historia... PERO (BUT) usar IA sería inaceptable. Que lo hagan los asistentes o que se escriba una novela, pero NO (NOT) con IA». No se ha confirmado que la inteligencia artificial se haya incorporado a Berserk en ningún grado; tras la muerte de Kentaro Miura, Berserk se elabora bajo la dirección de Kouji Mori y Studio Gaga."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Facing AI claims, web novelist\nlivestreams 4 hours of writing",
-          "body": "Web novelist Dalrogansudal livestreamed 4 hours of writing to dispel suspicions that AI wrote the novel.",
-          "mini_headline": "Web novelist livestreams 4 hours of writing",
+        "ko": {
+          "headline": "베르세르크 감수 모리 코지\nAI 만화 어시스턴트 옹호",
+          "body": "베르세르크 감수 모리 코지가 X에서 AI 만화 보조 활용을 옹호해 팬들이 놀랐다.",
+          "mini_headline": "모리 코지, AI 도움 옹호",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-                "cap": "Author Dalrogansudal (pen name) livestreams the process of writing a novel on YouTube on the 2nd. / YouTube capture"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
               },
               {
                 "t": "p",
-                "x": "At 4 p.m. on the 2nd, Dalrogansudal (pen name), author of the web novel ‘The Genius Actor Hid the Twins,’ livestreamed the writing process on YouTube. After some readers suspected, based on the writing style, that the novel had been written by artificial intelligence (AI), the author showed the writing of the next episode directly. The author even worked words that viewers posted in the chat into the manuscript in real time, and the broadcast ran for about 4 hours. More than 260 viewers watched."
+                "x": "베르세르크(Berserk) 감수를 맡은 모리 코지는 X(옛 Twitter)에 올린 글에서 만화 업계의 창작 보조로서 인공지능을 어떻게 바라보는지 자세히 설명했다. 그는 \"연재 만화가의 평균 수명은 60세라고 한다. 많은 이들이 세상을 떠났다\"고 썼다. 이어 \"AI에게 전부 그리게 하자는 말이 아니다. 어시스턴트에게 맡기던 부분을 AI가 거든다면 더 많은 사람이 건강을 해치지 않고 만화를 그릴 수 있을 것\"이라고 했다."
               },
               {
                 "t": "p",
-                "x": "The work began serialization on KakaoPage in September this year and reached No. 1 on the daily web novel chart. The controversy arose from criticism of translationese phrases such as ‘solve a problem’ and ‘tie hands,’ and of a so-called ‘metallic-tasting’ style."
+                "x": "모리 코지는 \"연재를 시작한 뒤에도 사람을 쓸 여유가 없어 늘 잠이 부족했다. 과장이 아니라 정말 죽을 뻔했다\"고 덧붙였다."
               },
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-                "cap": "Livestream announcement / KakaoPage capture"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+                "cap": "Berserk 만화 364화에서 검을 휘두르는 가츠. 이미지 제공: Hakusensha"
               },
               {
                 "t": "p",
-                "x": "With a flood of AI creations, an era of ‘proof of creation,’ in which creators must prove their own work, is beginning. Last year an American authors' guild introduced a ‘Human Authored’ certification, and in October last year Ridi pulled the web novel ‘Suspended Sentence,’ which faced growing suspicion of AI writing, from sale 3 weeks after publication."
-              },
-              {
-                "t": "p",
-                "x": "The problem is that there is still no objective standard for identifying text written by AI. In September, a novel that had made the 1st-round list for the Prix Goncourt was removed from contention over claims surrounding results from the AI detection tool ‘Pangram,’ but other detection tools gave mixed verdicts."
+                "x": "애니메이션 감독이자 애니메이터인 헨리 설로우(Henry Thurlow)는 \"Berserk는 역사상 최고의 만화다… 하지만(BUT) AI를 쓰는 건 용납할 수 없다. 어시스턴트에게 맡기거나 소설로 써라. 하지만 AI는 안 된다(NOT AI)\"고 반응했다. Berserk에 인공지능이 조금이라도 도입됐는지는 확인되지 않았다. 미우라 겐타로가 세상을 떠난 뒤 Berserk는 모리 코지와 스튜디오 가가(Studio Gaga)의 감수 아래 제작되고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI疑惑にウェブ小説作家\n4時間の執筆を生配信",
-          "body": "ウェブ小説作家タルロガンスダルがAI執筆疑惑を晴らすため4時間の執筆を生配信した。",
-          "mini_headline": "ウェブ小説作家、4時間の執筆を生配信",
+          "headline": "ベルセルク監修の森恒二\nAIを漫画の助手として擁護",
+          "body": "ベルセルク監修の森恒二がX投稿でAIを漫画の助手として擁護し、ファンを動揺させた。",
+          "mini_headline": "森恒二、AIの手助けを擁護",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-                "cap": "2日、作家タルロガンスダル（筆名）がYouTubeで小説を書く過程を生配信している。／YouTubeキャプチャ"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
               },
               {
                 "t": "p",
-                "x": "2日午後4時、ウェブ小説『天才俳優が双子を隠した』の作家タルロガンスダル（筆名）がYouTubeで執筆の様子を生配信した。一部の読者が文体を根拠に人工知能（AI）が書いた小説ではないかと疑ったため、次の話を書く過程を自ら公開したのだ。視聴者がチャット欄に投稿した単語をリアルタイムで原稿に反映させることまでし、配信は約4時間続いた。260人を超える視聴者が見守った。"
+                "x": "『ベルセルク』（Berserk）の監修を務める森恒二は、X（旧Twitter）への投稿で、漫画業界における創作の助手としてAIをどう捉えているかを詳しく説明した。「連載漫画家の平均寿命は60歳と言われている。多くの人が亡くなっている」と彼は書いた。「AIに全部描かせろと言っているのではない。アシスタントに任せていた部分をAIが支えれば、健康を損なわずに漫画を描ける人が増えるはずだ」"
               },
               {
                 "t": "p",
-                "x": "この作品は今年9月にカカオページで連載が始まり、ウェブ小説の日間ランキングで1位になった。論争は「問題を解く」「手を結んで」といった翻訳調の文や、いわゆる「鉄の味」がする文体への指摘から起きた。"
+                "x": "「連載が始まってからも人を雇う余裕がなく、いつも睡眠不足と闘っていた。大げさではなく、本当に死にかけた」と森は付け加えた。"
               },
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-                "cap": "ライブ配信の告知内容／カカオページキャプチャ"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+                "cap": "『ベルセルク』第364話で剣を振るうガッツ。画像：Hakusensha"
               },
               {
                 "t": "p",
-                "x": "AI創作物があふれる中、創作者が自ら証明しなければならない「創作証明」の時代が始まりつつある。昨年、米国の作家組合は「ヒューマン・オーサード（Human Authored）」認証制度を導入し、昨年10月にはリディで、AI執筆疑惑が高まったウェブ小説『執行猶予』が出版から3週間で販売中止となった。"
-              },
-              {
-                "t": "p",
-                "x": "問題は、AIが書いた文章を見分ける客観的な基準がまだないことだ。9月にゴンクール賞の1次候補に選ばれた小説は、AI判別ツール「パングラム（Pangram）」の結果をめぐる主張によって候補から外されたが、他の判別ツールの判定はまちまちだった。"
+                "x": "アニメ監督でアニメーターのヘンリー・サーロウ（Henry Thurlow）はこう反応した。「ベルセルクは史上最高の漫画だ…だが（BUT）AIを使うのは容認できない。アシスタントに作らせるか、小説を書けばいい。だがAIはダメだ（NOT AI）」。ベルセルクにAIが何らかの形で導入されたことは確認されていない。三浦建太郎の死後、ベルセルクは森恒二とスタジオ我画（Studio Gaga）の監修のもとで制作されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "遭AI质疑的网文作者\n直播4小时写作",
-          "body": "网络小说作者달로간수달为澄清AI代写质疑，直播了4小时的写作过程。",
-          "mini_headline": "网文作者直播4小时写作",
+          "headline": "《烙印战士》监修森恒二\n力挺AI担任漫画助手",
+          "body": "《烙印战士》监修森恒二在X发文，为把AI用作漫画助手辩护，令粉丝不安。",
+          "mini_headline": "森恒二力挺AI辅助",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-                "cap": "2日，作家달로간수달（笔名）正通过YouTube直播创作小说的过程。／YouTube截图"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
               },
               {
                 "t": "p",
-                "x": "2日下午4点，网络小说《天才演员藏起了双胞胎》的作者달로간수달（笔名）通过YouTube直播了写作现场。由于部分读者以文风为由，怀疑这是人工智能（AI）写的小说，作者便亲自公开了下一章的写作过程。作者甚至把观众在聊天框里发的词实时写进稿子，直播持续约4小时，超过260名观众观看。"
+                "x": "《烙印战士》（Berserk）监修森恒二在X（原Twitter）上发文，详细阐述了他如何看待人工智能在漫画行业中作为创作助手的角色。他写道：“据说连载漫画家的平均寿命是60岁。很多人已经离世。”“我并不是说要让AI画所有东西。如果它能分担原本交给助手的部分，更多人就能在不损害健康的情况下画漫画。”"
               },
               {
                 "t": "p",
-                "x": "该作品今年9月在KakaoPage开始连载，登上网络小说日榜第1名。争议源于读者指出其中有“解开问题”“结起手”等翻译腔句子，以及所谓带有“铁味”的文风。"
+                "x": "森恒二补充道：“即便连载开始后，我也雇不起任何人，一直苦于睡眠不足。我没有夸张——我差点就死了。”"
               },
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-                "cap": "直播公告内容／KakaoPage截图"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+                "cap": "《烙印战士》漫画第364话中，格斯挥剑。图片来源：Hakusensha"
               },
               {
                 "t": "p",
-                "x": "随着AI创作内容大量涌现，创作者必须自证的“创作证明”时代正在到来。去年美国作家协会推出了“人类创作（Human Authored）”认证制度；去年10月，Ridi平台上一部AI代写嫌疑不断扩大的网络小说《缓刑》在出版3周后下架。"
-              },
-              {
-                "t": "p",
-                "x": "问题在于，目前仍没有甄别AI所写文字的客观标准。9月入围龚古尔文学奖第1轮候选名单的一部小说，因围绕AI检测工具“Pangram”结果的说法而被移出候选，但其他检测工具的判定结果却各不相同。"
+                "x": "动画导演兼动画师亨利·瑟洛（Henry Thurlow）回应称：“《烙印战士》是有史以来最伟大的漫画……但是（BUT）使用AI是不可接受的。让助手来画，或者写成小说，但绝不能用AI（NOT AI）。”目前尚未证实《烙印战士》在任何程度上使用了人工智能；三浦建太郎去世后，《烙印战士》在森恒二和Studio Gaga的指导下创作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Acusado de usar AI, un autor\ntransmite 4 horas escribiendo",
-          "body": "El autor de novelas web Dalrogansudal transmitió en directo 4 horas de escritura para disipar sospechas de uso de AI.",
-          "mini_headline": "Un autor de novela web transmite 4 horas escribiendo",
+          "headline": "Kouji Mori, de Berserk, defiende\nla IA como asistente de manga",
+          "body": "Kouji Mori, supervisor de Berserk, defendió usar IA como asistente de manga en un mensaje en X que alarmó a los fans.",
+          "mini_headline": "Kouji Mori defiende la ayuda de la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPBIQIOTMNGGFP5SSSE2JQUKXY.gif",
-                "cap": "El autor Dalrogansudal (seudónimo) transmite en directo por YouTube el proceso de escritura de una novela el día 2. / Captura de YouTube"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
               },
               {
                 "t": "p",
-                "x": "A las 4 de la tarde del día 2, Dalrogansudal (seudónimo), autor de la novela web ‘El actor genio escondió a los gemelos’, transmitió en directo por YouTube su proceso de escritura. Después de que algunos lectores sospecharan, por el estilo, que la novela la había escrito una inteligencia artificial (AI), el autor mostró directamente cómo escribía el siguiente episodio. Incluso incorporó al manuscrito, en tiempo real, palabras que los espectadores escribían en el chat, y la transmisión duró unas 4 horas. La siguieron más de 260 espectadores."
+                "x": "En una publicación en X (antes Twitter), Kouji Mori, supervisor de Berserk, explicó en detalle cómo concibe la inteligencia artificial como asistente creativo en la industria del manga. «Se dice que la esperanza de vida media de los mangakas con series en publicación es de 60 años. Muchos han muerto», escribió. «No digo que la IA lo dibuje todo. Si apoya las partes que se dejan a los asistentes, más gente podría dibujar manga sin dañar su salud»."
               },
               {
                 "t": "p",
-                "x": "La obra comenzó a publicarse por entregas en KakaoPage en septiembre de este año y llegó al puesto 1 del ranking diario de novelas web. La polémica surgió a raíz de críticas a frases con sabor a traducción, como ‘resolver el problema’ y ‘atar las manos’, y a un estilo de supuesto ‘sabor metálico’."
+                "x": "«Incluso después de que empezara mi serialización, no podía permitirme contratar a nadie y siempre me costaba dormir lo suficiente. No exagero: casi me muero», añadió Kouji."
               },
               {
                 "t": "img",
-                "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AZJ3O4LKLFDYLHPO5WMQCHVTOA.jpg",
-                "cap": "Anuncio de la transmisión en directo / Captura de KakaoPage"
+                "src": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/berserk-sword-guts.jpg?q=70&fit=crop&w=825&dpr=1",
+                "cap": "Guts blande su espada en el capítulo 364 del manga Berserk. Imagen vía Hakusensha"
               },
               {
                 "t": "p",
-                "x": "Con la avalancha de creaciones de AI, comienza una era de ‘prueba de creación’ en la que los creadores deben demostrar por sí mismos su autoría. El año pasado, un gremio de escritores de Estados Unidos introdujo una certificación ‘Human Authored’ y, en octubre del año pasado, Ridi retiró de la venta la novela web ‘Suspensión de condena’, sobre la que crecían las sospechas de escritura con AI, 3 semanas después de su publicación."
-              },
-              {
-                "t": "p",
-                "x": "El problema es que todavía no existe un criterio objetivo para identificar los textos escritos por AI. En septiembre, una novela que figuraba en la 1.ª lista de candidatos al premio Goncourt fue excluida por las afirmaciones en torno a los resultados de la herramienta de detección de AI ‘Pangram’, pero los veredictos de otras herramientas fueron dispares."
+                "x": "El director de anime y animador Henry Thurlow respondió: «Berserk es el mejor manga de la historia... PERO (BUT) usar IA sería inaceptable. Que lo hagan los asistentes o que se escriba una novela, pero NO (NOT) con IA». No se ha confirmado que la inteligencia artificial se haya incorporado a Berserk en ningún grado; tras la muerte de Kentaro Miura, Berserk se elabora bajo la dirección de Kouji Mori y Studio Gaga."
               }
             ]
           }
@@ -1401,15 +1047,15 @@
       }
     },
     {
-      "id": "greenbook-ai-environment",
-      "source_lang": "en",
+      "id": "itkc-seungjeongwon-ilgi-ai",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "그린북 얼라이언스\nAI 환경 비용 논의",
-      "body": "IPA 레이철 마틴은 AI 환경 비용을 가늠할 믿을 만한 데이터가 없다고 했다.",
-      "mini_headline": "그린북 얼라이언스, AI 환경 비용 논의",
+      "headline": "고전번역원, 승정원일기\nAI 묻고 듣는 서비스",
+      "body": "한국고전번역원이 승정원일기를 AI에 묻고 귀로 듣는 서비스를 학술대회에서 소개한다.",
+      "mini_headline": "승정원일기\nAI 서비스",
       "tool": "Books",
-      "source": "Publishers Weekly",
-      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101913-green-book-alliance-weighs-ai-s-environmental-impact.html",
+      "source": "문화일보",
+      "url": "https://www.munhwa.com/article/11635324",
       "accent": "#eb367f",
       "motif": "swatch",
       "full": {
@@ -1417,173 +1063,475 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+            "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
           },
           {
             "t": "p",
-            "x": "출판사들이 업무 흐름에 AI를 계속 들이면서 새로운 지속가능성 과제를 안게 됐다. 분석에 필요한 데이터 상당수에 손이 닿지 않는데 AI의 환경 비용을 어떻게 재느냐는 문제다. 그린북 얼라이언스(Green Book Alliance)가 12월 2일 연 웨비나에서도 이 쟁점이 나왔다."
+            "x": "조선 승정원의 업무 기록인 ‘승정원일기’를 인공지능(AI)에게 묻고, 그 내용을 귀로 듣는 서비스가 학계에 소개된다. 한국고전번역원은 3일 오후 서울 은평구 본원 대강당에서 ‘고전번역학의 다양한 성과물들’을 주제로 2026년 정기 학술대회를 연다고 1일 밝혔다."
           },
           {
             "t": "p",
-            "x": "국제출판협회(IPA) 지속가능성위원회를 이끄는 레이철 마틴(Rachel Martin)은 미디어 기업과 출판사 연합이 AI의 환경 영향을 살피기 시작했다고 전했다. 클라우드 서비스와 데이터센터 에너지 사용량으로 어느 정도 추정은 가능하지만, AI 모델 학습에 드는 환경 비용을 두고 업계가 믿을 만한 정보는 없다. 마틴은 \"실제로 이를 공개하는 것은 테크 기업에 다소 달려 있다\"고 말했다."
+            "x": "3부 ‘디지털 고전학과 AI’에서는 번역원 고전번역연구소 하정원 연구원이 ‘승정원일기’ AI 응용 서비스를 발표한다. 일기 내용을 시각화·음성화하고 캐릭터를 통해 가상으로 체험하게 하는 서비스, 거대언어모델(LLM) 위키를 바탕으로 원하는 내용을 쉽게 찾게 하는 AI 검색, 일기에 등장하는 인물을 추출해 인물관계망으로 보여주는 서비스가 소개된다. 남지만 연구원은 번역원의 AI 전환(AX) 개념검증 사업 결과를 토대로 AI 에이전트 기반 번역지식 관리시스템(KCM-KMS)의 설계 개념을 발표한다."
           },
           {
             "t": "p",
-            "x": "학술 출판사용으로는 STM이 디지털 탄소 계산기를 만들었다. 마틴은 AI로 일부 출판 업무가 효율적으로 바뀌더라도 그 이득이 업무량 증가로 이어지면 절감 효과가 상쇄될 수 있다고 경고했다."
-          },
-          {
-            "t": "p",
-            "x": "유엔 출판 담당관 안톄 크리스틴 바터만(Antje Kristin Watermann)은 회원국들이 2030 의제 이후를 논의 중이며 인공지능, 문화 같은 새 분야도 다룰 수 있다고 말했다."
+            "x": "1부는 ‘조선왕조실록’을 다룬다. 최소영 연구원은 ‘성종실록’ 편찬 과정과 무오사화를 계기로 한 편찬진 재편을 추적하고, 유수빈 연구원은 ‘성종실록’에 실린 외교문서 서계(書契) 192건을 분석한다. 2부에서는 강만문·김민경 연구원이 ‘일성록’의 정조·순조대 암행어사 관련 기사를 어사별·지역별·관원별·사안별로 분류한 데이터셋으로 기존 번역을 바로잡은 사례를 소개한다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Green Book Alliance weighs\nAI's environmental cost",
-          "body": "IPA sustainability lead Rachel Martin said publishers adopting AI lack reliable data on its environmental costs.",
-          "mini_headline": "Green Book Alliance weighs AI's footprint",
+        "ko": {
+          "headline": "고전번역원, 승정원일기\nAI 묻고 듣는 서비스",
+          "body": "한국고전번역원이 승정원일기를 AI에 묻고 귀로 듣는 서비스를 학술대회에서 소개한다.",
+          "mini_headline": "승정원일기\nAI 서비스",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+                "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
               },
               {
                 "t": "p",
-                "x": "As publishers continue adding AI to their workflows, the face a new sustainability challenge: how to measure the environmental costs of AI when much of the data needed to analyze it remains out of reach. That was one of the issues raised during a December 2 webinar hosted by the Green Book Alliance."
+                "x": "조선 승정원의 업무 기록인 ‘승정원일기’를 인공지능(AI)에게 묻고, 그 내용을 귀로 듣는 서비스가 학계에 소개된다. 한국고전번역원은 3일 오후 서울 은평구 본원 대강당에서 ‘고전번역학의 다양한 성과물들’을 주제로 2026년 정기 학술대회를 연다고 1일 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Rachel Martin, who leads the sustainability committee of the International Publishers Association (IPA), said a coalition of media companies and publishers has started examining AI’s environmental impacts. Some estimates can be made based on the energy use of cloud services and data centers, but the industry lacks reliable information on the environmental costs of training AI models. “We’re a little bit beholden to the tech companies actually disclosing this,” Martin said."
+                "x": "3부 ‘디지털 고전학과 AI’에서는 번역원 고전번역연구소 하정원 연구원이 ‘승정원일기’ AI 응용 서비스를 발표한다. 일기 내용을 시각화·음성화하고 캐릭터를 통해 가상으로 체험하게 하는 서비스, 거대언어모델(LLM) 위키를 바탕으로 원하는 내용을 쉽게 찾게 하는 AI 검색, 일기에 등장하는 인물을 추출해 인물관계망으로 보여주는 서비스가 소개된다. 남지만 연구원은 번역원의 AI 전환(AX) 개념검증 사업 결과를 토대로 AI 에이전트 기반 번역지식 관리시스템(KCM-KMS)의 설계 개념을 발표한다."
               },
               {
                 "t": "p",
-                "x": "For academic publishers, STM has developed a digital carbon calculator. Martin cautioned that while AI may make some publishing tasks more efficient, those gains could lead to increased workloads that offset the savings."
-              },
-              {
-                "t": "p",
-                "x": "Antje Kristin Watermann, publishing officer at the United Nations, said member states are considering what should follow the 2030 agenda, possibly addressing emerging areas such as artificial intelligence and culture."
+                "x": "1부는 ‘조선왕조실록’을 다룬다. 최소영 연구원은 ‘성종실록’ 편찬 과정과 무오사화를 계기로 한 편찬진 재편을 추적하고, 유수빈 연구원은 ‘성종실록’에 실린 외교문서 서계(書契) 192건을 분석한다. 2부에서는 강만문·김민경 연구원이 ‘일성록’의 정조·순조대 암행어사 관련 기사를 어사별·지역별·관원별·사안별로 분류한 데이터셋으로 기존 번역을 바로잡은 사례를 소개한다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "그린북 얼라이언스\nAI 환경 비용 논의",
-          "body": "IPA 레이철 마틴은 AI 환경 비용을 가늠할 믿을 만한 데이터가 없다고 했다.",
-          "mini_headline": "그린북 얼라이언스, AI 환경 비용 논의",
+        "en": {
+          "headline": "Classics institute presents AI\nservice for Seungjeongwon Ilgi",
+          "body": "The Korean classics institute will present a service to ask AI about the Seungjeongwon Ilgi and hear it read.",
+          "mini_headline": "AI service for the Seungjeongwon Ilgi",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+                "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
               },
               {
                 "t": "p",
-                "x": "출판사들이 업무 흐름에 AI를 계속 들이면서 새로운 지속가능성 과제를 안게 됐다. 분석에 필요한 데이터 상당수에 손이 닿지 않는데 AI의 환경 비용을 어떻게 재느냐는 문제다. 그린북 얼라이언스(Green Book Alliance)가 12월 2일 연 웨비나에서도 이 쟁점이 나왔다."
+                "x": "A service that lets people ask artificial intelligence (AI) about the Seungjeongwon Ilgi, the record of the work of the Joseon Royal Secretariat, and listen to its contents is being introduced to scholars. The Institute for the Translation of Korean Classics said on the 1st that it will hold its 2026 regular academic conference on the theme 'The Diverse Achievements of Classics Translation Studies' in the main auditorium of its headquarters in Eunpyeong-gu, Seoul, on the afternoon of the 3rd."
               },
               {
                 "t": "p",
-                "x": "국제출판협회(IPA) 지속가능성위원회를 이끄는 레이철 마틴(Rachel Martin)은 미디어 기업과 출판사 연합이 AI의 환경 영향을 살피기 시작했다고 전했다. 클라우드 서비스와 데이터센터 에너지 사용량으로 어느 정도 추정은 가능하지만, AI 모델 학습에 드는 환경 비용을 두고 업계가 믿을 만한 정보는 없다. 마틴은 \"실제로 이를 공개하는 것은 테크 기업에 다소 달려 있다\"고 말했다."
+                "x": "In Session 3, 'Digital Classics and AI', Ha Jeong-won, a researcher at the institute's Classics Translation Research Center, will present AI application services for the Seungjeongwon Ilgi. They include a service that visualises and voices the diary's contents and lets users experience them virtually through characters, an AI search built on a large language model (LLM) wiki that makes it easy to find the content one wants, and a service that extracts the people who appear in the diary and shows them as a network of relationships. Researcher Nam Ji-man will present the design concept of an AI agent-based translation knowledge management system (KCM-KMS), drawing on the results of the institute's AI transformation (AX) proof-of-concept project."
               },
               {
                 "t": "p",
-                "x": "학술 출판사용으로는 STM이 디지털 탄소 계산기를 만들었다. 마틴은 AI로 일부 출판 업무가 효율적으로 바뀌더라도 그 이득이 업무량 증가로 이어지면 절감 효과가 상쇄될 수 있다고 경고했다."
-              },
-              {
-                "t": "p",
-                "x": "유엔 출판 담당관 안톄 크리스틴 바터만(Antje Kristin Watermann)은 회원국들이 2030 의제 이후를 논의 중이며 인공지능, 문화 같은 새 분야도 다룰 수 있다고 말했다."
+                "x": "Session 1 covers the Annals of the Joseon Dynasty. Researcher Choi So-young traces the compilation of the Annals of King Seongjong and the reshuffle of its compilers prompted by the Muo Literati Purge, while researcher Yoo Su-bin analyses 192 diplomatic documents (seogye, 書契) in the Annals of King Seongjong. In Session 2, researchers Kang Man-mun and Kim Min-kyung present cases in which existing translations were corrected using a dataset that sorts Ilseongnok entries on secret royal inspectors from the reigns of Jeongjo and Sunjo by inspector, region, official and case."
               }
             ]
           }
         },
         "ja": {
-          "headline": "グリーンブック同盟\nAIの環境コスト議論",
-          "body": "IPAのマーティン氏は、出版社にはAIの環境コストの信頼できるデータがないと述べた。",
-          "mini_headline": "グリーンブック同盟、AIの環境負荷を議論",
+          "headline": "古典翻訳院、承政院日記を\nAIに尋ね耳で聞く",
+          "body": "韓国古典翻訳院が、承政院日記をAIに尋ね耳で聞けるサービスを学術大会で紹介する。",
+          "mini_headline": "承政院日記のAIサービス",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+                "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
               },
               {
                 "t": "p",
-                "x": "出版社がワークフローへのAI導入を進める中、分析に必要なデータの多くに手が届かない状況で、AIの環境コストをどう測るかという新たなサステナビリティの課題に直面している。これは、Green Book Allianceが12月2日に主催したウェビナーで提起された論点の一つだった。"
+                "x": "朝鮮の承政院の業務記録『承政院日記』を人工知能（AI）に尋ね、その内容を耳で聞けるサービスが学界に紹介される。韓国古典翻訳院は、3日午後にソウル市恩平区の本院大講堂で「古典翻訳学の多様な成果物」をテーマに2026年の定期学術大会を開くと1日、明らかにした。"
               },
               {
                 "t": "p",
-                "x": "国際出版連合（IPA）のサステナビリティ委員会を率いるRachel Martin氏は、メディア企業と出版社の連合がAIの環境影響の検証を始めたと述べた。クラウドサービスやデータセンターのエネルギー使用量に基づく推計はある程度可能だが、業界にはAIモデルの学習に伴う環境コストについて信頼できる情報がない。「実際にこれを開示するかどうかは、テック企業に少し頼らざるを得ない」とMartin氏は語った。"
+                "x": "第3部「デジタル古典学とAI」では、翻訳院古典翻訳研究所のハ・ジョンウォン研究員が『承政院日記』のAI応用サービスを発表する。日記の内容を可視化・音声化し、キャラクターを通じて仮想体験できるサービス、大規模言語モデル（LLM）ウィキを基に知りたい内容を簡単に探せるAI検索、日記に登場する人物を抽出して人物関係網として示すサービスが紹介される。ナム・ジマン研究員は、翻訳院のAI転換（AX）概念実証事業の結果をもとに、AIエージェント基盤の翻訳知識管理システム（KCM-KMS）の設計概念を発表する。"
               },
               {
                 "t": "p",
-                "x": "学術出版社向けには、STMがデジタル炭素計算ツールを開発した。Martin氏は、AIによって一部の出版業務が効率化される可能性はあるものの、その効果が業務量の増加につながり、削減分が相殺されかねないと注意を促した。"
-              },
-              {
-                "t": "p",
-                "x": "国連の出版担当官Antje Kristin Watermann氏は、加盟国が2030アジェンダの後継について検討しており、人工知能や文化といった新たな分野を扱う可能性があると述べた。"
+                "x": "第1部は『朝鮮王朝実録』を扱う。チェ・ソヨン研究員は『成宗実録』の編纂過程と、戊午士禍を機にした編纂陣の再編を追い、ユ・スビン研究員は『成宗実録』に収められた外交文書「書契」192件を分析する。第2部では、カン・マンムン、キム・ミンギョン両研究員が、『日省録』の正祖・純祖代の暗行御史関連記事を御史別・地域別・官員別・事案別に分類したデータセットで既存の翻訳を正した事例を紹介する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "绿色图书联盟\n探讨AI的环境成本",
-          "body": "IPA可持续发展负责人瑞秋·马丁称，采用AI的出版商缺乏环境成本的可靠数据。",
-          "mini_headline": "绿色图书联盟探讨AI的环境足迹",
+          "headline": "古典翻译院介绍承政院日记\nAI问答与收听服务",
+          "body": "韩国古典翻译院将在学术会议上介绍可向AI提问并收听承政院日记的服务。",
+          "mini_headline": "承政院日记AI服务",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+                "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
               },
               {
                 "t": "p",
-                "x": "随着出版商不断将AI纳入工作流程，他们面临新的可持续发展挑战：在分析所需的大量数据仍无从获取的情况下，如何衡量AI的环境成本。这是绿色图书联盟（Green Book Alliance）12月2日主办的网络研讨会上提出的议题之一。"
+                "x": "可以向人工智能（AI）询问朝鲜承政院业务记录《承政院日记》、并用耳朵收听其内容的服务将在学界亮相。韩国古典翻译院1日表示，将于3日下午在首尔恩平区本院大礼堂，以“古典翻译学的多样成果”为主题举办2026年定期学术会议。"
               },
               {
                 "t": "p",
-                "x": "领导国际出版商协会（IPA）可持续发展委员会的瑞秋·马丁（Rachel Martin）表示，一个由媒体公司和出版商组成的联盟已开始研究AI对环境的影响。根据云服务和数据中心的能耗可以做出一些估算，但业界缺乏关于训练AI模型环境成本的可靠信息。马丁说：“我们在某种程度上要仰仗科技公司真正披露这些信息。”"
+                "x": "在第3部分“数字古典学与AI”中，翻译院古典翻译研究所研究员Ha Jeong-won将发表《承政院日记》AI应用服务。届时将介绍：把日记内容可视化、语音化并通过角色进行虚拟体验的服务；基于大语言模型（LLM）维基、可轻松查找所需内容的AI检索；以及提取日记中出现的人物并以人物关系网呈现的服务。研究员Nam Ji-man将根据翻译院AI转型（AX）概念验证项目的成果，发表基于AI智能体的翻译知识管理系统（KCM-KMS）的设计构想。"
               },
               {
                 "t": "p",
-                "x": "针对学术出版商，STM开发了一款数字碳计算器。马丁提醒，AI虽可能让部分出版工作更高效，但这些收益可能带来工作量增加，从而抵消节省的部分。"
-              },
-              {
-                "t": "p",
-                "x": "联合国出版官员安特耶·克里斯廷·瓦特曼（Antje Kristin Watermann）表示，成员国正在考虑2030年议程之后的安排，可能会涉及人工智能和文化等新兴领域。"
+                "x": "第1部分聚焦《朝鲜王朝实录》。研究员Choi So-young追溯《成宗实录》的编纂过程，以及以戊午士祸为契机的编纂班子重组；研究员Yoo Su-bin分析《成宗实录》所载外交文书“书契”192件。第2部分中，研究员Kang Man-mun与Kim Min-kyung将介绍利用数据集纠正既有译文的案例，该数据集把《日省录》中正祖、纯祖时期的暗行御史相关记载按御史、地区、官员和事件分类。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Green Book Alliance analiza\nel costo ambiental de la AI",
-          "body": "Rachel Martin, de la IPA, dijo que las editoriales que adoptan AI carecen de datos fiables sobre su costo ambiental.",
-          "mini_headline": "Green Book Alliance analiza la huella de la AI",
+          "headline": "Servicio de IA para consultar\ny oír el Seungjeongwon Ilgi",
+          "body": "Un instituto de clásicos coreanos presentará un servicio para consultar con IA el Seungjeongwon Ilgi y escucharlo.",
+          "mini_headline": "Servicio de IA para el Seungjeongwon Ilgi",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+                "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
               },
               {
                 "t": "p",
-                "x": "A medida que las editoriales siguen incorporando AI a sus flujos de trabajo, se enfrentan a un nuevo desafío de sostenibilidad: cómo medir los costos ambientales de la AI cuando gran parte de los datos necesarios para analizarlos sigue fuera de su alcance. Esa fue una de las cuestiones planteadas en un seminario web organizado por la Green Book Alliance el 2 de diciembre."
+                "x": "Un servicio que permite preguntar a la inteligencia artificial (IA) sobre el Seungjeongwon Ilgi, el registro de las tareas de la Secretaría Real de Joseon, y escuchar su contenido se presentará ante la comunidad académica. El Instituto de Traducción de Clásicos Coreanos anunció el día 1 que celebrará su congreso académico ordinario de 2026, con el tema «Los diversos logros de los estudios de traducción de clásicos», la tarde del día 3 en el auditorio principal de su sede en Eunpyeong-gu, Seúl."
               },
               {
                 "t": "p",
-                "x": "Rachel Martin, que dirige el comité de sostenibilidad de la Unión Internacional de Editores (IPA), afirmó que una coalición de empresas de medios y editoriales ha comenzado a examinar los impactos ambientales de la AI. Se pueden hacer algunas estimaciones a partir del consumo energético de los servicios en la nube y los centros de datos, pero el sector carece de información fiable sobre los costos ambientales de entrenar modelos de AI. “Dependemos un poco de que las empresas tecnológicas lo divulguen realmente”, dijo Martin."
+                "x": "En la sesión 3, «Estudios clásicos digitales e IA», Ha Jeong-won, del Instituto de Investigación en Traducción de Clásicos del centro, presentará los servicios de aplicación de IA del Seungjeongwon Ilgi. Se darán a conocer un servicio que visualiza y convierte en audio el contenido del diario y permite vivirlo de forma virtual a través de personajes, una búsqueda con IA basada en una wiki de modelo de lenguaje grande (LLM) que facilita encontrar el contenido deseado y un servicio que extrae a las personas que aparecen en el diario y las muestra en una red de relaciones. Nam Ji-man presentará, a partir de los resultados del proyecto de prueba de concepto de transformación con IA (AX) del instituto, el concepto de diseño de un sistema de gestión del conocimiento de traducción basado en agentes de IA (KCM-KMS)."
               },
               {
                 "t": "p",
-                "x": "Para las editoriales académicas, STM ha desarrollado una calculadora digital de carbono. Martin advirtió que, aunque la AI puede hacer más eficientes algunas tareas editoriales, esas mejoras podrían traducirse en mayores cargas de trabajo que anulen los ahorros."
+                "x": "La sesión 1 trata los Anales de la dinastía Joseon. Choi So-young sigue el proceso de compilación de los Anales del rey Seongjong y la reorganización de sus compiladores a raíz de la purga de letrados de Muo, y Yoo Su-bin analiza 192 documentos diplomáticos (seogye, 書契) recogidos en los Anales del rey Seongjong. En la sesión 2, Kang Man-mun y Kim Min-kyung presentarán casos en los que se corrigieron traducciones existentes con un conjunto de datos que clasifica los artículos del Ilseongnok sobre inspectores reales secretos de los reinados de Jeongjo y Sunjo por inspector, región, funcionario y asunto."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Classics institute presents AI\nservice for Seungjeongwon Ilgi",
+          "body": "The Korean classics institute will present a service to ask AI about the Seungjeongwon Ilgi and hear it read.",
+          "mini_headline": "AI service for the Seungjeongwon Ilgi",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
               },
               {
                 "t": "p",
-                "x": "Antje Kristin Watermann, responsable de publicaciones de las Naciones Unidas, dijo que los Estados miembros están estudiando qué debe suceder a la agenda 2030, que podría abordar ámbitos emergentes como la inteligencia artificial y la cultura."
+                "x": "A service that lets people ask artificial intelligence (AI) about the Seungjeongwon Ilgi, the record of the work of the Joseon Royal Secretariat, and listen to its contents is being introduced to scholars. The Institute for the Translation of Korean Classics said on the 1st that it will hold its 2026 regular academic conference on the theme 'The Diverse Achievements of Classics Translation Studies' in the main auditorium of its headquarters in Eunpyeong-gu, Seoul, on the afternoon of the 3rd."
+              },
+              {
+                "t": "p",
+                "x": "In Session 3, 'Digital Classics and AI', Ha Jeong-won, a researcher at the institute's Classics Translation Research Center, will present AI application services for the Seungjeongwon Ilgi. They include a service that visualises and voices the diary's contents and lets users experience them virtually through characters, an AI search built on a large language model (LLM) wiki that makes it easy to find the content one wants, and a service that extracts the people who appear in the diary and shows them as a network of relationships. Researcher Nam Ji-man will present the design concept of an AI agent-based translation knowledge management system (KCM-KMS), drawing on the results of the institute's AI transformation (AX) proof-of-concept project."
+              },
+              {
+                "t": "p",
+                "x": "Session 1 covers the Annals of the Joseon Dynasty. Researcher Choi So-young traces the compilation of the Annals of King Seongjong and the reshuffle of its compilers prompted by the Muo Literati Purge, while researcher Yoo Su-bin analyses 192 diplomatic documents (seogye, 書契) in the Annals of King Seongjong. In Session 2, researchers Kang Man-mun and Kim Min-kyung present cases in which existing translations were corrected using a dataset that sorts Ilseongnok entries on secret royal inspectors from the reigns of Jeongjo and Sunjo by inspector, region, official and case."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "古典翻訳院、承政院日記を\nAIに尋ね耳で聞く",
+          "body": "韓国古典翻訳院が、承政院日記をAIに尋ね耳で聞けるサービスを学術大会で紹介する。",
+          "mini_headline": "承政院日記のAIサービス",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "朝鮮の承政院の業務記録『承政院日記』を人工知能（AI）に尋ね、その内容を耳で聞けるサービスが学界に紹介される。韓国古典翻訳院は、3日午後にソウル市恩平区の本院大講堂で「古典翻訳学の多様な成果物」をテーマに2026年の定期学術大会を開くと1日、明らかにした。"
+              },
+              {
+                "t": "p",
+                "x": "第3部「デジタル古典学とAI」では、翻訳院古典翻訳研究所のハ・ジョンウォン研究員が『承政院日記』のAI応用サービスを発表する。日記の内容を可視化・音声化し、キャラクターを通じて仮想体験できるサービス、大規模言語モデル（LLM）ウィキを基に知りたい内容を簡単に探せるAI検索、日記に登場する人物を抽出して人物関係網として示すサービスが紹介される。ナム・ジマン研究員は、翻訳院のAI転換（AX）概念実証事業の結果をもとに、AIエージェント基盤の翻訳知識管理システム（KCM-KMS）の設計概念を発表する。"
+              },
+              {
+                "t": "p",
+                "x": "第1部は『朝鮮王朝実録』を扱う。チェ・ソヨン研究員は『成宗実録』の編纂過程と、戊午士禍を機にした編纂陣の再編を追い、ユ・スビン研究員は『成宗実録』に収められた外交文書「書契」192件を分析する。第2部では、カン・マンムン、キム・ミンギョン両研究員が、『日省録』の正祖・純祖代の暗行御史関連記事を御史別・地域別・官員別・事案別に分類したデータセットで既存の翻訳を正した事例を紹介する。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "古典翻译院介绍承政院日记\nAI问答与收听服务",
+          "body": "韩国古典翻译院将在学术会议上介绍可向AI提问并收听承政院日记的服务。",
+          "mini_headline": "承政院日记AI服务",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "可以向人工智能（AI）询问朝鲜承政院业务记录《承政院日记》、并用耳朵收听其内容的服务将在学界亮相。韩国古典翻译院1日表示，将于3日下午在首尔恩平区本院大礼堂，以“古典翻译学的多样成果”为主题举办2026年定期学术会议。"
+              },
+              {
+                "t": "p",
+                "x": "在第3部分“数字古典学与AI”中，翻译院古典翻译研究所研究员Ha Jeong-won将发表《承政院日记》AI应用服务。届时将介绍：把日记内容可视化、语音化并通过角色进行虚拟体验的服务；基于大语言模型（LLM）维基、可轻松查找所需内容的AI检索；以及提取日记中出现的人物并以人物关系网呈现的服务。研究员Nam Ji-man将根据翻译院AI转型（AX）概念验证项目的成果，发表基于AI智能体的翻译知识管理系统（KCM-KMS）的设计构想。"
+              },
+              {
+                "t": "p",
+                "x": "第1部分聚焦《朝鲜王朝实录》。研究员Choi So-young追溯《成宗实录》的编纂过程，以及以戊午士祸为契机的编纂班子重组；研究员Yoo Su-bin分析《成宗实录》所载外交文书“书契”192件。第2部分中，研究员Kang Man-mun与Kim Min-kyung将介绍利用数据集纠正既有译文的案例，该数据集把《日省录》中正祖、纯祖时期的暗行御史相关记载按御史、地区、官员和事件分类。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Servicio de IA para consultar\ny oír el Seungjeongwon Ilgi",
+          "body": "Un instituto de clásicos coreanos presentará un servicio para consultar con IA el Seungjeongwon Ilgi y escucharlo.",
+          "mini_headline": "Servicio de IA para el Seungjeongwon Ilgi",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_P1.png"
+              },
+              {
+                "t": "p",
+                "x": "Un servicio que permite preguntar a la inteligencia artificial (IA) sobre el Seungjeongwon Ilgi, el registro de las tareas de la Secretaría Real de Joseon, y escuchar su contenido se presentará ante la comunidad académica. El Instituto de Traducción de Clásicos Coreanos anunció el día 1 que celebrará su congreso académico ordinario de 2026, con el tema «Los diversos logros de los estudios de traducción de clásicos», la tarde del día 3 en el auditorio principal de su sede en Eunpyeong-gu, Seúl."
+              },
+              {
+                "t": "p",
+                "x": "En la sesión 3, «Estudios clásicos digitales e IA», Ha Jeong-won, del Instituto de Investigación en Traducción de Clásicos del centro, presentará los servicios de aplicación de IA del Seungjeongwon Ilgi. Se darán a conocer un servicio que visualiza y convierte en audio el contenido del diario y permite vivirlo de forma virtual a través de personajes, una búsqueda con IA basada en una wiki de modelo de lenguaje grande (LLM) que facilita encontrar el contenido deseado y un servicio que extrae a las personas que aparecen en el diario y las muestra en una red de relaciones. Nam Ji-man presentará, a partir de los resultados del proyecto de prueba de concepto de transformación con IA (AX) del instituto, el concepto de diseño de un sistema de gestión del conocimiento de traducción basado en agentes de IA (KCM-KMS)."
+              },
+              {
+                "t": "p",
+                "x": "La sesión 1 trata los Anales de la dinastía Joseon. Choi So-young sigue el proceso de compilación de los Anales del rey Seongjong y la reorganización de sus compiladores a raíz de la purga de letrados de Muo, y Yoo Su-bin analiza 192 documentos diplomáticos (seogye, 書契) recogidos en los Anales del rey Seongjong. En la sesión 2, Kang Man-mun y Kim Min-kyung presentarán casos en los que se corrigieron traducciones existentes con un conjunto de datos que clasifica los artículos del Ilseongnok sobre inspectores reales secretos de los reinados de Jeongjo y Sunjo por inspector, región, funcionario y asunto."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "michael-caine-ai-voice-limbo",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "마이클 케인 별세\nAI 목소리 거취는 미정",
+      "body": "93세로 별세한 마이클 케인이 2025년 허가한 AI 목소리는 앞날이 불투명하다.",
+      "mini_headline": "케인의 AI 목소리, 향방 미정",
+      "tool": "Books",
+      "source": "Voice Over Herald",
+      "url": "https://www.voiceoverherald.com/michael-caine-dies-93-ai-voice-odyssey/",
+      "accent": "#3b6bff",
+      "motif": "swatch",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+            "cap": "이미지: Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
+          },
+          {
+            "t": "p",
+            "x": "마이클 케인 경이 93세로 세상을 떠났다. 가족은 성명에서 케인이 12월 1일 화요일 아침 런던 자택에서 숨졌다고 밝혔다. 그는 자기 목소리의 AI 복제본 사용을 허가한 첫 은막 전설 가운데 하나였다. 그 복제본은 지금도 휴대전화만 있으면 누구에게나 호메로스를 읽어 준다."
+          },
+          {
+            "t": "p",
+            "x": "케인은 2025년 11월 음성 AI 기업 ElevenLabs와 계약하고 허가된 자기 목소리 복제본을 이 회사의 Iconic Marketplace에 올렸다. ElevenLabs는 2026년 6월 23일 자사 앱 ElevenReader에서 『오디세이아』(The Odyssey)를 무료 오디오북으로 내놓았다. 내레이션은 회사가 \"마이클 케인 경의 AI 음성 복제본\"이라 부르는 목소리가 맡았다."
+          },
+          {
+            "t": "video",
+            "yt": "jJ99aeqzmWg"
+          },
+          {
+            "t": "p",
+            "x": "요크대학교(University of York)는 2026년 8월, 사람들이 실제 사람의 말과 AI 음성을 가려낼 수 있는지 알아보는 연구에 케인의 허가된 AI 목소리를 쓰겠다고 발표했다."
+          },
+          {
+            "t": "p",
+            "x": "Voice Over Herald는 기사를 낼 때까지 AI 목소리를 두고 ElevenLabs나 케인 가족이 밝힌 입장을 찾지 못했다. 이 목소리를 목록에 계속 둘지, 새 사용을 누가 승인할지, 대가는 누가 받을지는 이제 그의 유산 관리 측이 풀 문제다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Michael Caine dies, leaving\nhis AI voice in limbo",
+          "body": "Michael Caine has died at 93, and no one has yet said what happens to the AI copy of his voice he licensed in 2025.",
+          "mini_headline": "Caine’s AI voice\nin limbo",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+                "cap": "Image: Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
+              },
+              {
+                "t": "p",
+                "x": "Sir Michael Caine has died at 93. Caine died at home in London on Tuesday morning, 1 December, his family said in a statement. He was one of the first screen legends to license an AI copy of his own voice, and that copy is still reading Homer to anyone with a phone."
+              },
+              {
+                "t": "p",
+                "x": "In November 2025 Caine agreed a deal with the voice AI company ElevenLabs that put a licensed copy of his voice on its Iconic Marketplace. On 23 June 2026, ElevenLabs released The Odyssey as a free audiobook on its ElevenReader app, narrated by what the company calls \"Sir Michael Caine's AI voice replica.\""
+              },
+              {
+                "t": "video",
+                "yt": "jJ99aeqzmWg"
+              },
+              {
+                "t": "p",
+                "x": "In August 2026 the University of York announced that Caine's licensed AI voice would be used in research testing whether people can tell real human speech from AI speech."
+              },
+              {
+                "t": "p",
+                "x": "Voice Over Herald found no statement from ElevenLabs or from Caine's family about the AI voice by the time of publication. Whether it stays in the catalogue, who approves new uses and who is paid are now questions for his estate."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "마이클 케인 별세\nAI 목소리 거취는 미정",
+          "body": "93세로 별세한 마이클 케인이 2025년 허가한 AI 목소리는 앞날이 불투명하다.",
+          "mini_headline": "케인의 AI 목소리, 향방 미정",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+                "cap": "이미지: Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
+              },
+              {
+                "t": "p",
+                "x": "마이클 케인 경이 93세로 세상을 떠났다. 가족은 성명에서 케인이 12월 1일 화요일 아침 런던 자택에서 숨졌다고 밝혔다. 그는 자기 목소리의 AI 복제본 사용을 허가한 첫 은막 전설 가운데 하나였다. 그 복제본은 지금도 휴대전화만 있으면 누구에게나 호메로스를 읽어 준다."
+              },
+              {
+                "t": "p",
+                "x": "케인은 2025년 11월 음성 AI 기업 ElevenLabs와 계약하고 허가된 자기 목소리 복제본을 이 회사의 Iconic Marketplace에 올렸다. ElevenLabs는 2026년 6월 23일 자사 앱 ElevenReader에서 『오디세이아』(The Odyssey)를 무료 오디오북으로 내놓았다. 내레이션은 회사가 \"마이클 케인 경의 AI 음성 복제본\"이라 부르는 목소리가 맡았다."
+              },
+              {
+                "t": "video",
+                "yt": "jJ99aeqzmWg"
+              },
+              {
+                "t": "p",
+                "x": "요크대학교(University of York)는 2026년 8월, 사람들이 실제 사람의 말과 AI 음성을 가려낼 수 있는지 알아보는 연구에 케인의 허가된 AI 목소리를 쓰겠다고 발표했다."
+              },
+              {
+                "t": "p",
+                "x": "Voice Over Herald는 기사를 낼 때까지 AI 목소리를 두고 ElevenLabs나 케인 가족이 밝힌 입장을 찾지 못했다. 이 목소리를 목록에 계속 둘지, 새 사용을 누가 승인할지, 대가는 누가 받을지는 이제 그의 유산 관리 측이 풀 문제다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "マイケル・ケイン死去\n宙に浮くAI音声",
+          "body": "マイケル・ケインが93歳で死去し、2025年に許諾したAI音声の行方は宙に浮いている。",
+          "mini_headline": "ケインのAI音声、宙に浮く",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+                "cap": "画像：Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
+              },
+              {
+                "t": "p",
+                "x": "サー・マイケル・ケインが93歳で亡くなった。家族の声明によると、ケインは12月1日火曜日の朝、ロンドンの自宅で死去した。彼は自らの声のAIコピーをライセンスした最初期の映画界のレジェンドの一人で、そのコピーは今も、スマートフォンを持つ誰にでもホメロスを読み聞かせている。"
+              },
+              {
+                "t": "p",
+                "x": "ケインは2025年11月、音声AI企業ElevenLabsと契約を結び、ライセンスされた自身の声のコピーを同社のIconic Marketplaceに提供した。2026年6月23日、ElevenLabsは自社アプリElevenReaderで『オデュッセイア』（The Odyssey）を無料オーディオブックとして公開した。ナレーションは、同社が「サー・マイケル・ケインのAI音声レプリカ」と呼ぶ声である。"
+              },
+              {
+                "t": "video",
+                "yt": "jJ99aeqzmWg"
+              },
+              {
+                "t": "p",
+                "x": "2026年8月、ヨーク大学（University of York）は、人が本物の人間の話し声とAI音声を聞き分けられるかを検証する研究に、ケインのライセンス済みAI音声を使うと発表した。"
+              },
+              {
+                "t": "p",
+                "x": "Voice Over Heraldは、掲載時点までにAI音声についてのElevenLabsやケインの家族の声明を見つけられなかった。カタログに残るのか、新たな利用を誰が承認するのか、誰に報酬が支払われるのかは、今や彼の遺産管理側が向き合う問題となった。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "迈克尔·凯恩去世\nAI声音去向未定",
+          "body": "迈克尔·凯恩以93岁辞世，其2025年授权的AI声音何去何从尚无人回应。",
+          "mini_headline": "凯恩的AI声音去向未定",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+                "cap": "图片：Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
+              },
+              {
+                "t": "p",
+                "x": "迈克尔·凯恩爵士去世，享年93岁。其家人在声明中表示，凯恩于12月1日星期二上午在伦敦家中去世。他是最早授权使用自己声音AI复制品的银幕传奇之一，而这份复制品至今仍在为任何拥有手机的人朗读荷马。"
+              },
+              {
+                "t": "p",
+                "x": "2025年11月，凯恩与语音AI公司ElevenLabs达成协议，将其声音的授权复制品上架该公司的Iconic Marketplace。2026年6月23日，ElevenLabs在旗下应用ElevenReader上以免费有声书形式发布了《奥德赛》（The Odyssey），由该公司所称的“迈克尔·凯恩爵士AI声音复制品”朗读。"
+              },
+              {
+                "t": "video",
+                "yt": "jJ99aeqzmWg"
+              },
+              {
+                "t": "p",
+                "x": "2026年8月，约克大学（University of York）宣布，凯恩经授权的AI声音将用于一项研究，测试人们能否分辨真人语音与AI语音。"
+              },
+              {
+                "t": "p",
+                "x": "截至发稿时，Voice Over Herald未找到ElevenLabs或凯恩家人就该AI声音发表的任何声明。它是否继续留在目录中、谁来批准新的用途、谁获得报酬，如今都成了其遗产方需要面对的问题。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Muere Michael Caine y su voz\nde IA queda en el limbo",
+          "body": "Michael Caine murió a los 93 años y nadie ha dicho qué pasará con la copia de su voz por IA que licenció en 2025.",
+          "mini_headline": "La voz de IA de Caine, en el limbo",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+                "cap": "Imagen: Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
+              },
+              {
+                "t": "p",
+                "x": "Sir Michael Caine ha muerto a los 93 años. Caine murió en su casa de Londres la mañana del martes 1 de diciembre, según un comunicado de su familia. Fue una de las primeras leyendas de la pantalla en licenciar una copia de su propia voz creada con IA, y esa copia sigue leyendo a Homero a cualquiera que tenga un teléfono."
+              },
+              {
+                "t": "p",
+                "x": "En noviembre de 2025, Caine cerró un acuerdo con la empresa de voz por IA ElevenLabs que colocó una copia licenciada de su voz en su Iconic Marketplace. El 23 de junio de 2026, ElevenLabs lanzó La Odisea (The Odyssey) como audiolibro gratuito en su aplicación ElevenReader, narrado por lo que la empresa llama «la réplica de voz por IA de Sir Michael Caine»."
+              },
+              {
+                "t": "video",
+                "yt": "jJ99aeqzmWg"
+              },
+              {
+                "t": "p",
+                "x": "En agosto de 2026, la Universidad de York anunció que la voz por IA licenciada de Caine se usaría en una investigación para comprobar si las personas distinguen el habla humana real del habla generada por IA."
+              },
+              {
+                "t": "p",
+                "x": "Voice Over Herald no encontró ninguna declaración de ElevenLabs ni de la familia de Caine sobre la voz por IA en el momento de la publicación. Si se mantiene en el catálogo, quién aprueba nuevos usos y quién cobra son ahora cuestiones que corresponden a su patrimonio sucesorio."
               }
             ]
           }
@@ -1591,121 +1539,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "그린북 얼라이언스\nAI 환경 비용 논의",
-          "body": "IPA 레이철 마틴은 AI의 환경 비용을 잴 믿을 만한 데이터가 없다고 했다.",
-          "mini_headline": "그린북 얼라이언스, AI 환경 비용 논의",
+          "headline": "마이클 케인 별세\nAI 목소리 거취는 미정",
+          "body": "93세로 별세한 마이클 케인이 2025년 허가한 AI 목소리의 향방은 미정이다.",
+          "mini_headline": "케인의 AI 목소리, 향방 미정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+                "cap": "이미지: Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
               },
               {
                 "t": "p",
-                "x": "출판사들이 업무 흐름에 AI를 계속 들이면서 새로운 지속가능성 과제를 안게 됐다. 분석에 필요한 데이터 상당수에 접근할 수 없는 상황에서 AI의 환경 비용을 어떻게 측정하느냐는 것이다. 그린북 얼라이언스(Green Book Alliance)가 12월 2일 연 웨비나에서 제기된 쟁점 중 하나다."
+                "x": "마이클 케인 경이 93세로 세상을 떠났다. 가족은 성명을 내고 케인이 12월 1일 화요일 아침 런던 자택에서 숨졌다고 밝혔다. 그는 자기 목소리의 AI 복제본 사용을 허가한 최초의 은막 전설 가운데 한 명이었고, 그 복제본은 지금도 휴대전화만 있으면 누구에게나 호메로스를 읽어 주고 있다."
               },
               {
                 "t": "p",
-                "x": "국제출판협회(IPA) 지속가능성위원회를 이끄는 레이철 마틴(Rachel Martin)은 미디어 기업과 출판사 연합이 AI의 환경 영향을 검토하기 시작했다고 말했다. 클라우드 서비스와 데이터센터의 에너지 사용량으로 일부 추정은 할 수 있지만, 업계에는 AI 모델 학습의 환경 비용에 관한 믿을 만한 정보가 없다. 마틴은 \"실제로 이를 공개하는 것은 테크 기업에 다소 달려 있다\"고 말했다."
+                "x": "케인은 2025년 11월 음성 AI 기업 ElevenLabs와 계약을 맺고, 허가받은 자신의 목소리 복제본을 이 회사의 Iconic Marketplace에 올렸다. 2026년 6월 23일 ElevenLabs는 자사 앱 ElevenReader에서 『오디세이아』(The Odyssey)를 무료 오디오북으로 공개했다. 내레이션은 회사가 \"마이클 케인 경의 AI 음성 복제본\"이라 부르는 목소리가 맡았다."
+              },
+              {
+                "t": "video",
+                "yt": "jJ99aeqzmWg"
               },
               {
                 "t": "p",
-                "x": "학술 출판사를 위해서는 STM이 디지털 탄소 계산기를 개발했다. 마틴은 AI가 일부 출판 업무를 더 효율적으로 만들 수는 있지만, 그 이득이 업무량 증가로 이어져 절감 효과를 상쇄할 수 있다고 경고했다."
+                "x": "2026년 8월 요크대학교(University of York)는 사람들이 실제 사람의 말과 AI 음성을 구별할 수 있는지 시험하는 연구에 케인의 허가된 AI 목소리를 쓰겠다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "유엔 출판 담당관 안톄 크리스틴 바터만(Antje Kristin Watermann)은 회원국들이 2030 의제 이후를 논의하고 있으며, 인공지능과 문화 같은 새로운 분야를 다룰 수도 있다고 말했다."
+                "x": "Voice Over Herald는 기사 게재 시점까지 AI 목소리에 관한 ElevenLabs나 케인 가족의 입장을 찾지 못했다. 이 목소리를 목록에 계속 둘지, 새로운 사용을 누가 승인할지, 누가 대가를 받을지는 이제 그의 유산 관리 측이 풀어야 할 문제다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "グリーンブック同盟\nAIの環境コスト議論",
-          "body": "IPAのマーティン氏は、出版社にはAIの環境コストの信頼できるデータがないと述べた。",
-          "mini_headline": "グリーンブック同盟、AIの環境負荷を議論",
+          "headline": "マイケル・ケイン死去\n宙に浮くAI音声",
+          "body": "マイケル・ケインが93歳で死去し、2025年に許諾したAI音声の行方は宙に浮いている。",
+          "mini_headline": "ケインのAI音声、宙に浮く",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+                "cap": "画像：Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
               },
               {
                 "t": "p",
-                "x": "出版社がワークフローへのAI導入を進める中、分析に必要なデータの多くに手が届かない状況で、AIの環境コストをどう測るかという新たなサステナビリティの課題に直面している。これは、Green Book Allianceが12月2日に主催したウェビナーで提起された論点の一つだった。"
+                "x": "サー・マイケル・ケインが93歳で亡くなった。家族の声明によると、ケインは12月1日火曜日の朝、ロンドンの自宅で死去した。彼は自らの声のAIコピーをライセンスした最初期の映画界のレジェンドの一人で、そのコピーは今も、スマートフォンを持つ誰にでもホメロスを読み聞かせている。"
               },
               {
                 "t": "p",
-                "x": "国際出版連合（IPA）のサステナビリティ委員会を率いるRachel Martin氏は、メディア企業と出版社の連合がAIの環境影響の検証を始めたと述べた。クラウドサービスやデータセンターのエネルギー使用量に基づく推計はある程度可能だが、業界にはAIモデルの学習に伴う環境コストについて信頼できる情報がない。「実際にこれを開示するかどうかは、テック企業に少し頼らざるを得ない」とMartin氏は語った。"
+                "x": "ケインは2025年11月、音声AI企業ElevenLabsと契約を結び、ライセンスされた自身の声のコピーを同社のIconic Marketplaceに提供した。2026年6月23日、ElevenLabsは自社アプリElevenReaderで『オデュッセイア』（The Odyssey）を無料オーディオブックとして公開した。ナレーションは、同社が「サー・マイケル・ケインのAI音声レプリカ」と呼ぶ声である。"
+              },
+              {
+                "t": "video",
+                "yt": "jJ99aeqzmWg"
               },
               {
                 "t": "p",
-                "x": "学術出版社向けには、STMがデジタル炭素計算ツールを開発した。Martin氏は、AIによって一部の出版業務が効率化される可能性はあるものの、その効果が業務量の増加につながり、削減分が相殺されかねないと注意を促した。"
+                "x": "2026年8月、ヨーク大学（University of York）は、人が本物の人間の話し声とAI音声を聞き分けられるかを検証する研究に、ケインのライセンス済みAI音声を使うと発表した。"
               },
               {
                 "t": "p",
-                "x": "国連の出版担当官Antje Kristin Watermann氏は、加盟国が2030アジェンダの後継について検討しており、人工知能や文化といった新たな分野を扱う可能性があると述べた。"
+                "x": "Voice Over Heraldは、掲載時点までにAI音声についてのElevenLabsやケインの家族の声明を見つけられなかった。カタログに残るのか、新たな利用を誰が承認するのか、誰に報酬が支払われるのかは、今や彼の遺産管理側が向き合う問題となった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "绿色图书联盟\n探讨AI的环境成本",
-          "body": "IPA可持续发展负责人瑞秋·马丁称，采用AI的出版商缺乏环境成本的可靠数据。",
-          "mini_headline": "绿色图书联盟探讨AI的环境足迹",
+          "headline": "迈克尔·凯恩去世\nAI声音去向未定",
+          "body": "迈克尔·凯恩以93岁辞世，其2025年授权的AI声音何去何从尚无人回应。",
+          "mini_headline": "凯恩的AI声音去向未定",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+                "cap": "图片：Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
               },
               {
                 "t": "p",
-                "x": "随着出版商不断将AI纳入工作流程，他们面临新的可持续发展挑战：在分析所需的大量数据仍无从获取的情况下，如何衡量AI的环境成本。这是绿色图书联盟（Green Book Alliance）12月2日主办的网络研讨会上提出的议题之一。"
+                "x": "迈克尔·凯恩爵士去世，享年93岁。其家人在声明中表示，凯恩于12月1日星期二上午在伦敦家中去世。他是最早授权使用自己声音AI复制品的银幕传奇之一，而这份复制品至今仍在为任何拥有手机的人朗读荷马。"
               },
               {
                 "t": "p",
-                "x": "领导国际出版商协会（IPA）可持续发展委员会的瑞秋·马丁（Rachel Martin）表示，一个由媒体公司和出版商组成的联盟已开始研究AI对环境的影响。根据云服务和数据中心的能耗可以做出一些估算，但业界缺乏关于训练AI模型环境成本的可靠信息。马丁说：“我们在某种程度上要仰仗科技公司真正披露这些信息。”"
+                "x": "2025年11月，凯恩与语音AI公司ElevenLabs达成协议，将其声音的授权复制品上架该公司的Iconic Marketplace。2026年6月23日，ElevenLabs在旗下应用ElevenReader上以免费有声书形式发布了《奥德赛》（The Odyssey），由该公司所称的“迈克尔·凯恩爵士AI声音复制品”朗读。"
+              },
+              {
+                "t": "video",
+                "yt": "jJ99aeqzmWg"
               },
               {
                 "t": "p",
-                "x": "针对学术出版商，STM开发了一款数字碳计算器。马丁提醒，AI虽可能让部分出版工作更高效，但这些收益可能带来工作量增加，从而抵消节省的部分。"
+                "x": "2026年8月，约克大学（University of York）宣布，凯恩经授权的AI声音将用于一项研究，测试人们能否分辨真人语音与AI语音。"
               },
               {
                 "t": "p",
-                "x": "联合国出版官员安特耶·克里斯廷·瓦特曼（Antje Kristin Watermann）表示，成员国正在考虑2030年议程之后的安排，可能会涉及人工智能和文化等新兴领域。"
+                "x": "截至发稿时，Voice Over Herald未找到ElevenLabs或凯恩家人就该AI声音发表的任何声明。它是否继续留在目录中、谁来批准新的用途、谁获得报酬，如今都成了其遗产方需要面对的问题。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Green Book Alliance analiza\nel costo ambiental de la AI",
-          "body": "Rachel Martin, de la IPA, dijo que las editoriales que adoptan AI carecen de datos fiables sobre su costo ambiental.",
-          "mini_headline": "Green Book Alliance analiza la huella de la AI",
+          "headline": "Muere Michael Caine y su voz\nde IA queda en el limbo",
+          "body": "Michael Caine murió a los 93 años y nadie ha dicho qué pasará con la copia de su voz por IA que licenció en 2025.",
+          "mini_headline": "La voz de IA de Caine, en el limbo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133167-1.JPG"
+                "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
+                "cap": "Imagen: Manfred Werner (Tsui), Wikimedia Commons, CC BY-SA 3.0"
               },
               {
                 "t": "p",
-                "x": "A medida que las editoriales siguen incorporando AI a sus flujos de trabajo, se enfrentan a un nuevo desafío de sostenibilidad: cómo medir los costos ambientales de la AI cuando gran parte de los datos necesarios para analizarlos sigue fuera de su alcance. Esa fue una de las cuestiones planteadas en un seminario web organizado por la Green Book Alliance el 2 de diciembre."
+                "x": "Sir Michael Caine ha muerto a los 93 años. Caine murió en su casa de Londres la mañana del martes 1 de diciembre, según un comunicado de su familia. Fue una de las primeras leyendas de la pantalla en licenciar una copia de su propia voz creada con IA, y esa copia sigue leyendo a Homero a cualquiera que tenga un teléfono."
               },
               {
                 "t": "p",
-                "x": "Rachel Martin, que dirige el comité de sostenibilidad de la Unión Internacional de Editores (IPA), afirmó que una coalición de empresas de medios y editoriales ha comenzado a examinar los impactos ambientales de la AI. Se pueden hacer algunas estimaciones a partir del consumo energético de los servicios en la nube y los centros de datos, pero el sector carece de información fiable sobre los costos ambientales de entrenar modelos de AI. “Dependemos un poco de que las empresas tecnológicas lo divulguen realmente”, dijo Martin."
+                "x": "En noviembre de 2025, Caine cerró un acuerdo con la empresa de voz por IA ElevenLabs que colocó una copia licenciada de su voz en su Iconic Marketplace. El 23 de junio de 2026, ElevenLabs lanzó La Odisea (The Odyssey) como audiolibro gratuito en su aplicación ElevenReader, narrado por lo que la empresa llama «la réplica de voz por IA de Sir Michael Caine»."
+              },
+              {
+                "t": "video",
+                "yt": "jJ99aeqzmWg"
               },
               {
                 "t": "p",
-                "x": "Para las editoriales académicas, STM ha desarrollado una calculadora digital de carbono. Martin advirtió que, aunque la AI puede hacer más eficientes algunas tareas editoriales, esas mejoras podrían traducirse en mayores cargas de trabajo que anulen los ahorros."
+                "x": "En agosto de 2026, la Universidad de York anunció que la voz por IA licenciada de Caine se usaría en una investigación para comprobar si las personas distinguen el habla humana real del habla generada por IA."
               },
               {
                 "t": "p",
-                "x": "Antje Kristin Watermann, responsable de publicaciones de las Naciones Unidas, dijo que los Estados miembros están estudiando qué debe suceder a la agenda 2030, que podría abordar ámbitos emergentes como la inteligencia artificial y la cultura."
+                "x": "Voice Over Herald no encontró ninguna declaración de ElevenLabs ni de la familia de Caine sobre la voz por IA en el momento de la publicación. Si se mantiene en el catálogo, quién aprueba nuevos usos y quién cobra son ahora cuestiones que corresponden a su patrimonio sucesorio."
               }
             ]
           }

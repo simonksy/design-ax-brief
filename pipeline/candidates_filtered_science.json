@@ -1,17 +1,44 @@
 {
   "section": "science",
-  "now_iso": "2026-12-04T22:00:50Z",
+  "now_iso": "2026-12-05T22:00:39Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "New AI tool can reveal the functions of unknown bacterial proteins",
-      "url": "https://phys.org/news/2026-12-ai-tool-reveal-functions-unknown.html",
-      "source": "Phys.org",
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "source": "Nature (news)",
+      "category": "science",
+      "subtopic": "research_automation / formal math",
+      "published_iso": "2026-12-05T00:00:00Z",
+      "og_image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+      "excerpt": "OpenAI says an AI model has overturned the smooth 4D Poincaré conjecture in topology (six manuscripts, ~177 pages), closing a century-old saga if verified; topologists have only begun checking. Formal-math is deprioritized — new AI-math claim, not a follow-up of omega/Riemann.",
+      "history_match": {
+        "score": 0.228,
+        "date": "2026-12-02",
+        "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+        "title": "OpenAI made another stunning math breakthrough last week - and you probably missed it",
+        "band": "related"
+      }
+    },
+    {
+      "title": "A general framework for modelling realistic protein evolution in time (PEINT)",
+      "url": "https://www.nature.com/articles/s41586-026-11370-1",
+      "source": "Nature",
       "category": "science",
       "subtopic": "life_science",
-      "published_iso": "2026-12-04T13:20:08Z",
-      "excerpt": "Umea University's DeepEST (Genome Research) predicts bacterial protein functions by combining AI-predicted 3D structures with chromosome/plasmid location and expression across 11 stress conditions; it beat sequence- and structure-based methods across 25 pathogens and assigned specific functions to hundreds of ~7,000 uncharacterized proteins.",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-tool-can-reveal.jpg"
+      "published_iso": "2026-12-02T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11370-1/MediaObjects/41586_2026_11370_Fig1_HTML.png",
+      "excerpt": "PEINT (protein evolution in time) is a deep-learning framework that models how an entire protein sequence evolves over time, offering a new tool for phylogenetic inference and protein engineering."
+    },
+    {
+      "title": "A long-context generative foundation model for versatile RNA design (EVA)",
+      "url": "https://www.nature.com/articles/s42256-026-01321-w",
+      "source": "Nature Machine Intelligence",
+      "category": "science",
+      "subtopic": "life_science",
+      "published_iso": "2026-11-27T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01321-w/MediaObjects/42256_2026_1321_Fig1_HTML.png",
+      "excerpt": "Huang, Lv, Gao and colleagues study RNA scaling laws and introduce EVA, a long-context RNA foundation model for function prediction and diverse RNA design, backed by experimental validation."
     },
     {
       "title": "Free tool uses clues from evolution to check AI predictions of protein shapes",
@@ -19,174 +46,36 @@
       "source": "Phys.org",
       "category": "science",
       "subtopic": "life_science",
-      "published_iso": "2026-12-03T19:00:06Z",
-      "excerpt": "University of Warwick's browser-based CoEVFold suite (PLOS Computational Biology) maps co-evolving residue pairs from thousands of species to judge how far to trust AlphaFold-style structure predictions; combined with AlphaFold 3 it pointed to a 30-unit ring matching the experimental structure.",
+      "published_iso": "2026-12-03T00:00:00Z",
       "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
-      "history_match": {
-        "score": 0.164,
-        "date": "2026-11-07",
-        "url": "https://phys.org/news/2026-11-ai-disease-hidden-mitochondria.html",
-        "title": "AI points researchers toward new disease targets hidden in mitochondria",
-        "band": "related"
-      }
+      "excerpt": "University of Warwick's CoEVFold (PLOS Computational Biology) checks AlphaFold-style structure predictions against co-evolving residue pairs across thousands of species; on a bacterial spore channel it pointed to a 30-subunit ring matching the experimental structure."
     },
     {
-      "title": "AI spots palladium in chemical mixtures, helping chemists see how reactions unfold",
-      "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
+      "title": "New AI tool can reveal the functions of unknown bacterial proteins",
+      "url": "https://phys.org/news/2026-12-ai-tool-reveal-functions-unknown.html",
       "source": "Phys.org",
       "category": "science",
-      "subtopic": "materials_chemistry",
-      "published_iso": "2026-12-02T18:00:00Z",
-      "excerpt": "Skoltech and the Zelinsky Institute (Nature Communications) pair a graph-based peak deconvolution with neural networks that flag palladium-containing ions in mass spectra: ROC AUC 0.99 on experimental spectra, detection down to 10 nM, about 8x faster than their earlier method.",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg"
-    },
-    {
-      "title": "A two-week break from ChatGPT reduces loneliness and boosts in-person socializing, Stanford-led experiment finds",
-      "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
-      "source": "PsyPost",
-      "category": "science",
-      "subtopic": "psychology",
-      "published_iso": "2026-12-04T12:00:38+00:00",
-      "excerpt": "In a Stanford-led randomized preprint experiment, regular ChatGPT users who gave up AI assistants for two weeks felt less lonely and socialized more in person, even though most used AI mainly for everyday work tasks.",
-      "og_image": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-      "history_match": {
-        "score": 0.152,
-        "date": "2026-11-09",
-        "url": "https://www.eurekalert.org/news-releases/1150468",
-        "title": "Using ChatGPT at work? Your boss may trust you less, new study finds",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Psychologists challenge a common assumption about how people get attached to AI chatbots",
-      "url": "https://www.psypost.org/psychologists-challenge-a-common-assumption-about-how-people-get-attached-to-ai-chatbots/",
-      "source": "PsyPost",
-      "category": "science",
-      "subtopic": "psychology",
-      "published_iso": "2026-12-02T17:00:20+00:00",
-      "excerpt": "A review of 12 studies finds people form meaningful bonds with robots and AI chatbots but evidence falls short of true attachment or behavioral addiction; involvement spans a wide spectrum. (Review; companionship deprioritized.)",
-      "og_image": "https://www.psypost.org/wp-content/uploads/2026/07/ai-chatbot-on-phone.jpg"
-    },
-    {
-      "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
-      "url": "https://www.nature.com/articles/s42256-026-01338-1",
-      "source": "Nature Machine Intelligence",
-      "category": "science",
-      "subtopic": "cognition",
-      "published_iso": "2026-12-04T00:00:00Z",
-      "excerpt": "From 12 million triplet odd-one-out judgements on 2,180 emotionally evocative videos, Du, Lu and colleagues derive 30-dimensional embeddings showing LLMs and multimodal LLMs develop an emotion geometry combining categories and continuous affect dimensions that aligns closely with humans.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png"
-    },
-    {
-      "title": "AI in materials science: universal charge densities for electronic structure calculations",
-      "url": "https://www.nature.com/articles/s42256-026-01365-y",
-      "source": "Nature Machine Intelligence",
-      "category": "science",
-      "subtopic": "quantum_chemistry",
-      "published_iso": "2026-12-03T00:00:00Z",
-      "excerpt": "News & Views: a graph neural network predicts the charge-density inputs for Kohn-Sham DFT, so band structures across diverse crystalline materials can be computed without repeated self-consistent iterations.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01365-y/MediaObjects/42256_2026_1365_Fig1_HTML.png"
-    },
-    {
-      "title": "A long-context generative foundation model for versatile RNA design",
-      "url": "https://www.nature.com/articles/s42256-026-01321-w",
-      "source": "Nature Machine Intelligence",
-      "category": "science",
       "subtopic": "life_science",
-      "published_iso": "2026-11-27T00:00:00Z",
-      "excerpt": "EVA, a mixture-of-experts RNA foundation model with an 8,192-token context trained on 114 million full-length RNA sequences, studies RNA scaling laws and supports function prediction and controllable RNA design, with experimental validation.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01321-w/MediaObjects/42256_2026_1321_Fig1_HTML.png"
+      "published_iso": "2026-12-04T13:20:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-tool-can-reveal.jpg",
+      "excerpt": "Umeå University with MPI Biochemistry and ETH Zurich built DeepEST (Genome Research), a deep-learning tool combining predicted 3D structures, gene location and expression under 11 stress conditions; across 25 bacteria it beat sequence/structure methods and assigned functions to hundreds of ~7,000 hypothetical proteins."
     },
     {
-      "title": "Teaching AI to get the joke: What cartoonists can teach machines about humor",
-      "url": "https://techxplore.com/news/2026-12-ai-cartoonists-machines-humor.html",
-      "source": "Tech Xplore",
+      "title": "Can AI help the dodo have a comeback? Scientists are working on it",
+      "url": "https://phys.org/news/2026-12-ai-dodo-comeback-scientists.html",
+      "source": "Phys.org (Northeastern Global News)",
       "category": "science",
-      "subtopic": "cognition",
-      "published_iso": "2026-12-04T09:00:10Z",
-      "excerpt": "Koc University's Incongruity-Resolution Supervision (EMNLP 2026), grounded in cognitive science and cartoonists' methods, lifts prediction of New Yorker caption-contest preferences to 76.1% vs 65.6% for nonexpert humans and 55.6% for the base model.",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg"
-    },
-    {
-      "title": "Can AI replace the crowd for ideas? Research finds human experience still matters",
-      "url": "https://techxplore.com/news/2026-12-ai-crowd-ideas-human.html",
-      "source": "Tech Xplore",
-      "category": "science",
-      "subtopic": "psychology",
-      "published_iso": "2026-12-04T10:20:01Z",
-      "excerpt": "Georgia State (Decision Support Systems) compared 5,738 Salesforce customer ideas with ideas from six AI models across 3,536 apps; apps resembling crowd ideas gained more in price premium and ratings, while AI ideas did well on technical problems.",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ideas.jpg"
-    },
-    {
-      "title": "No, Anthropic didn't break encryption. Here's why cryptographers are still worried.",
-      "url": "https://www.livescience.com/technology/artificial-intelligence/no-anthropic-didnt-break-encryption-heres-why-cryptographers-are-still-worried",
-      "source": "Live Science",
-      "category": "science",
-      "subtopic": "research_automation",
-      "published_iso": "2026-12-03T17:40:05Z",
-      "excerpt": "Explainer follow-up on Anthropic's AI-found module-LWE algorithm (covered 12-02): experts explain why the result challenges post-quantum cryptography's foundations yet leaves encrypted data safe. Follow-up only if it carries a concrete new action.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/YdByVsGeAkbJ5iCWFSPBvW-2400-80.jpg",
+      "subtopic": "life_science (paleogenomics/evolution)",
+      "published_iso": "2026-12-01T00:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+      "excerpt": "Northeastern researchers tracked gene switching across six stages of bird facial development, trained AI models to find likely beak-shaping regulatory sequences, and narrowed them with 3D skull measurements toward DNA that may shape the dodo's beak. No journal named; regulatory-sequence angle (enhancer models deprioritized).",
       "history_match": {
-        "score": 0.18,
-        "date": "2026-12-02",
-        "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
-        "title": "Anthropic AI reveals major weakness in encryption that quantum computers can exploit",
+        "score": 0.15,
+        "date": "2026-12-04",
+        "url": "https://phys.org/news/2026-12-explore-genetic.html",
+        "title": "A new way to explore the genetic switches behind development",
         "band": "related"
       }
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Google DeepMind",
-      "category": "science",
-      "subtopic": "quantum",
-      "published_iso": "2026-11-23T17:00:00+00:00",
-      "excerpt": "Teams of Gemini 4 agents improved several quantum algorithms with every result checked in Lean: 11.8x cost cut for a fusion-energy circuit, 8x for a light-sensitive molecule, 2.5x for Cytochrome P450, 2.57x for a Grover implementation and 290x for arcsin (arXiv 2611.09822).",
-      "og_image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w1200-h630-n-nu-rw",
-      "history_match": {
-        "score": 0.263,
-        "date": "2026-11-11",
-        "url": "https://thequantuminsider.com/2026/11/10/google-researchers-use-ai-and-mathematical-proofs-to-cut-quantum-computing-requirements/",
-        "title": "Google Researchers Use AI And Mathematical Proofs to Cut Quantum Computing Requirements",
-        "band": "related"
-      }
-    },
-    {
-      "title": "University of Virginia Researchers Use Machine Learning to Simulate Quantum Materials",
-      "url": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/",
-      "source": "The Quantum Insider",
-      "category": "science",
-      "subtopic": "quantum",
-      "published_iso": "2026-12-01T10:07:14+00:00",
-      "excerpt": "Gia-Wei Chern's UVA group trains graph neural network force fields on small exact quantum calculations to simulate large lattice systems (APL Machine Learning cover), studying how electronic charge patterns form and evolve; so far on simplified models.",
-      "og_image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
-    },
-    {
-      "title": "A digital twin of non-equilibrium flow in a strongly interacting Fermi gas",
-      "url": "https://arxiv.org/abs/2612.04514",
-      "source": "arXiv",
-      "category": "science",
-      "subtopic": "quantum",
-      "published_iso": "2026-12-02T00:00:00Z",
-      "excerpt": "ETH Zurich (Esslinger) with Carrasquilla train a deep-learning digital twin directly on quantum-simulator data of a unitary Fermi gas flowing through a tunable channel; it reproduces fast entropy flow and exotic non-equilibrium steady states and predicts unseen experiments.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.187,
-        "date": "2026-11-06",
-        "url": "https://www.universetoday.com/articles/exoplanets-cant-hide-from-the-jwsts-digital-twin",
-        "title": "Exoplanets Can't Hide From The JWST's 'Digital Twin'",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Learning Without Being Taught",
-      "url": "https://physics.aps.org/articles/v19/s153",
-      "source": "Physics (APS)",
-      "category": "science",
-      "subtopic": "physics",
-      "published_iso": "2026-12-01T10:00:00Z",
-      "excerpt": "APS synopsis: Sebastiano Ariosto and colleagues at Bocconi University build a statistical-physics model showing learning in biological or artificial systems can emerge and sustain itself from data exposure alone, as a self-organizing process.",
-      "og_image": "https://physics.aps.org/assets/a9f3725e-3a6c-40bd-93d3-6f66fb95768a/e153_1_thumb.png"
     },
     {
       "title": "Amateur astronomers and AI spot a potential dwarf planet",
@@ -195,54 +84,93 @@
       "category": "science",
       "subtopic": "astronomy",
       "published_iso": "2026-11-29T06:00:00-05:00",
-      "excerpt": "Software engineers Joshua Wolk and Luke Farritor with Will DePue used LLM-written code (incl. Claude) to search early Rubin Observatory data, finding a ~590 km object at 32-79 AU matched against ~50 billion orbits in archival surveys; Rubin's Mario Juric calls it probably real, not yet IAU-recognized.",
       "og_image": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+      "excerpt": "A software engineer and colleagues used large language models (Claude) to help search survey data and found what could be a hidden distant world — a candidate dwarf planet awaiting confirmation. Also covered by DongA Science 11-30.",
       "history_match": {
-        "score": 0.235,
+        "score": 0.308,
         "date": "2026-11-22",
         "url": "https://www.nature.com/articles/d41586-026-03790-w",
         "title": "Claude, find me a planet: amateur astronomers are using AI with mixed results",
         "band": "related"
       }
+    },
+    {
+      "title": "'They Should Be Dead': How Snow Insects Survive Freezing Temps",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "source": "Quanta Magazine",
+      "category": "science",
+      "subtopic": "life_science",
+      "published_iso": "2026-12-04T15:16:26+00:00",
+      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Social.jpg",
+      "excerpt": "Snow flies stay active below zero; researchers found highly expressed genes with no database matches until AlphaFold structure models revealed proteins resembling Antarctic-fish antifreeze proteins. AI is a key method but not the headline — borderline on the relevance test."
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "category": "science",
+      "subtopic": "life_science (virtual cell — deprioritized; cancer angle borders medicine)",
+      "published_iso": "2026-12-01T17:01:46+00:00",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "excerpt": "Google DeepMind releases open CellGemma, trained on ~564M cell states, to predict how human cells respond to candidate treatments; reported helping find a strategy for CAR-T against resistant tumour cells.",
+      "history_match": {
+        "score": 0.168,
+        "date": "2026-11-12",
+        "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+        "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "Google DeepMind",
+      "category": "science",
+      "subtopic": "quantum / research_automation",
+      "published_iso": "2026-11-23T17:00:00+00:00",
+      "og_image": null,
+      "excerpt": "Google DeepMind describes AI agents that discover faster quantum algorithms, with results checked by formal verification.",
+      "history_match": {
+        "score": 0.171,
+        "date": "2026-11-12",
+        "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/",
+        "title": "OpenAI's 'shepherds' affirm blockbuster physics result",
+        "band": "related"
+      }
+    },
+    {
+      "title": "MIT and Quantum Machines Demonstrate Real-Time Reinforcement Learning Atom Cooling in 7.3 Microseconds on OPX+",
+      "url": "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/",
+      "source": "Quantum Computing Report",
+      "category": "science",
+      "subtopic": "quantum / physics",
+      "published_iso": "2026-12-02T03:59:14+00:00",
+      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14.png",
+      "excerpt": "MIT and Quantum Machines trained a neural network via sim-to-real reinforcement learning to cool a single cesium atom in real time, running in 7.3 microseconds on an FPGA-based controller — an ML control result on real atomic hardware."
+    },
+    {
+      "title": "AI-designed protein tricks defective insulin receptors into working in new mouse study",
+      "url": "https://www.livescience.com/health/medicine-drugs/like-designing-a-new-key-to-open-a-defective-lock-ai-designed-protein-tricks-defective-insulin-receptors-into-working",
+      "source": "Live Science",
+      "category": "science",
+      "subtopic": "life_science (de novo protein design; disease-targeted, borders medicine)",
+      "published_iso": "2026-11-25T19:00:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/RsXQCKjW56LjHJgXtfjFiZ-2000-80.jpg",
+      "excerpt": "Scientists report an AI-designed protein that activates broken insulin receptors in lab mice, hinting at a treatment for some severe insulin-resistance forms — experimentally validated de novo design."
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 16,
+    "kept": 12,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 6,
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-05",
-      "title": "Ai2 and Google collaborate on a new generation of climate models",
-      "url": "https://allenai.org/blog/google-climate-partnership"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Chinese software that produces ready-to-publish research papers in under two hours threatens peer-review system",
-      "url": "https://phys.org/news/2026-11-chinese-software-ready-publish-papers.html"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "IBM Quantum and QuICS Deploy AI Agents to Discover Over 500 High-Efficiency Magic-State Factories",
-      "url": "https://quantumcomputingreport.com/ibm-quantum-and-quics-deploy-ai-agents-to-discover-over-500-high-efficiency-magic-state-factories/"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Vulnerable users fear losing 'AI companions' to software updates",
-      "url": "https://techxplore.com/news/2026-11-vulnerable-users-ai-companions-software.html"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "New Research Tests Whether AI Models Know Their Own Thoughts",
-      "url": "https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"
-    },
     {
       "date": "2026-11-06",
       "title": "Earth atmosphere emulators could enable faster and more accurate weather predictions",
@@ -962,6 +890,31 @@
       "date": "2026-12-04",
       "title": "Researchers used AI phone calls to test whether male voices are more politically persuasive, with surprising results",
       "url": "https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "AI spots palladium in chemical mixtures, helping chemists see how reactions unfold",
+      "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Teaching AI to get the joke: What cartoonists can teach machines about humor",
+      "url": "https://techxplore.com/news/2026-12-ai-cartoonists-machines-humor.html"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "University of Virginia Researchers Use Machine Learning to Simulate Quantum Materials",
+      "url": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+      "url": "https://www.nature.com/articles/s42256-026-01338-1"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "A two-week break from ChatGPT reduces loneliness and boosts in-person socializing, Stanford-led experiment finds",
+      "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/"
     }
   ]
 }

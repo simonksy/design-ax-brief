@@ -18054,6 +18054,128 @@
           "x": "Shendure 연구팀은 인터랙티브 출판 플랫폼과 손잡고 독자가 그림을 직접 탐색하도록 했으며, 그림 밑바탕의 코드와 데이터도 연결해 두었다. Shendure는 \"STEAM으로 인핸서를 탐구하는 놀이터를 만들고 싶다\"며 \"읽기만 하는 것이 아니라 각자 자신의 질문을 따라가는 데 쓸 수 있는 것\"이라고 말했다. 제1저자 Chengxiang Qiu는 지금 다트머스대학교(Dartmouth College) 조교수다."
         }
       ]
+    },
+    "science/sciam-dwarf-planet-llm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+          "cap": "태양계 바깥을 떠도는 어두운 왜행성 상상도."
+        },
+        {
+          "t": "p",
+          "x": "Anthropic의 Claude를 쓴 아마추어 천문학자들이 공개 망원경 이미지 아카이브에서 왜행성일 수 있는 천체를 찾았다고 밝혔다. 소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor, AI 연구자 Will DePue가 2025년 4월과 5월의 초기 Vera C. Rubin Observatory 데이터에서 이 후보를 발견했다."
+        },
+        {
+          "t": "p",
+          "x": "연구팀은 상용 AI 모델로 코드를 짜 은하면 근처 붐비는 영역에서 느리게 움직이는 천체를 찾았다. 가능한 궤도 약 500억 개를 이전 관측의 보관 이미지와 맞춰 보며 검출도 확인했다. Rubin의 Mario Jurić는 데이터를 Rubin 검증 시스템에 돌려 본 뒤 이 천체가 실재할 가능성이 높다고 말한다."
+        },
+        {
+          "t": "p",
+          "x": "밝기로 추정한 지름은 약 590킬로미터이고, 궤도는 태양에서 천문단위로 32에서 79 사이에 걸친다. 국제천문연맹의 공식 인정은 아직 받지 못했다. Harvard의 Matthew Holman은 Claude가 자신이 만든 오픈소스 도구를 썼을 것이라고 본다."
+        }
+      ]
+    },
+    "science/mit-qm-rl-atom-cooling": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
+        },
+        {
+          "t": "p",
+          "x": "MIT Vladan Vuletić 교수 연구실은 Quantum Machines와 함께 단일 중성 원자를 실시간 피드백으로 냉각하는 데 처음 성공했다. 양자 제어용 FPGA 하드웨어에서 바로 돌아가는 심층 강화학습(RL) 정책을 썼다. 연구팀은 sim-to-real 전이 학습으로 Soft Actor-Critic 신경망을 훈련하고 액터 네트워크를 Quantum Machines OPX+ 컨트롤러에 올렸다. 폐루프 연산 지연은 7.3 μs였고, 단일 세슘 원자를 388 μs의 시간 상수로 냉각했다. 운동 진동 주기 약 두 번에 해당하는 시간이다."
+        },
+        {
+          "t": "p",
+          "x": "기존 모델 기반 피드백 냉각은 해석적 상태 추정기에 기대는데, 이 추정기는 실험 드리프트나 모델에 없는 다준위 원자 전이, 샷 노이즈에 묶인 측정 조건에서 성능이 떨어진다. 컨트롤러는 정규화된 공진기 투과 광자 수의 일곱 프레임 이력을 FPGA에 상주하는(FPGA-resident) 신경망에 곧바로 넣어 운동 경향을 현장에서(in situ) 추론했다. 외부 호스트 PC와 주고받는 과정 없이 음향광학 편향기로 광학 집게의 깊이도 조절했다."
+        },
+        {
+          "t": "p",
+          "x": "이번 시연으로 고전-양자 sim-to-real 제어 워크플로가 자리를 잡았다. 해석적 동역학 모델이 불완전한 마이크로 공진기 배열, 공중 부양 나노입자, 다변수 중성 원자 상태 준비에도 적용할 수 있는 방식이다."
+        }
+      ]
+    },
+    "science/northeastern-dodo-beak-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+          "cap": "니코바르비둘기를 유전적으로 바꾸면 도도새의 모습을 끌어낼 수 있을지도 모른다. 사진: Renee Zhang/Northeastern University"
+        },
+        {
+          "t": "p",
+          "x": "Colossal은 도도새와 가장 가까운 현생 친척인 니코바르비둘기의 유전체를 편집해 도도새를 되살리려 한다. 회사는 10월, 자사 AI 플랫폼 GenoMorph 덕분에 도도새의 두껍고 갈고리처럼 휜 부리를 만들었을 법한 유전적 메커니즘을 짚어냈다고 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "과학자들은 얼굴 발달 여섯 단계에 걸쳐 이 비둘기를 다른 새들과 비교하며 여러 유전자가 언제 켜지고 꺼지는지 추적했다. 이 데이터로 AI 모델을 훈련해 예측을 얻었고, 새들의 3D 두개골 측정값도 함께 반영했다. Colossal의 과학자 Beth Shapiro는 “기계는 패턴 맞추기에서 우리보다 훨씬 뛰어나다”고 말한다."
+        },
+        {
+          "t": "p",
+          "x": "목표는 똑같은 복제가 아니라 도도새를 닮은 새다. 부화한 개체는 아직 없고, 첫 개체는 2030년대 초가 목표다. Northeastern의 윤리학자 Ronald Sandler는 멸종 복원에 서식지 복원과 모니터링이 반드시 뒤따라야 한다며 “그런 일이 일어나지 않는다면 그저 과학 프로젝트일 뿐”이라고 말한다."
+        }
+      ]
+    },
+    "science/quanta-snowfly-antifreeze": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+          "cap": "눈파리 유전체에서 남극 어류와 동면하는 북극 포유류의 것과 비슷한 내동결성 유전자가 나왔다."
+        },
+        {
+          "t": "p",
+          "x": "눈파리는 얼기 직전까지 움직이고, 고를 수만 있다면 영하의 온도를 더 좋아한다. Northwestern의 Marco Gallio와 함께 눈파리 유전체 프로젝트를 공동으로 이끈 Lund University의 유전학자 Marcus Stensmyr는 “어떻게 봐도 이미 죽었어야 한다”고 말한다."
+        },
+        {
+          "t": "p",
+          "x": "연구팀은 눈파리에서 많이 발현되는 유전자 한 무리를 찾았지만 데이터베이스에는 일치하는 항목이 없었다. 난감해진 연구팀이 AI 소프트웨어 AlphaFold로 이 유전자들이 만드는 단백질 구조를 모델링하자, 남극 어류의 부동 단백질과 매우 닮은 구조가 나타났다."
+        },
+        {
+          "t": "video",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+        },
+        {
+          "t": "p",
+          "x": "유전체에는 동면 포유류의 열 생성과 관련된 서열도 들어 있다. 과학자들은 이 메커니즘이 가설이라고 강조한다. 눈파리의 부동 유전자를 발현하도록 만든 Drosophila는 영하에서 더 잘 버텼지만, 비판자들은 직접 측정한 결과를 원한다."
+        }
+      ]
+    },
+    "science/nmi-emotion-geometry-mllm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
+          "cap": "Fig. 1: 실험 및 분석 파이프라인 개요."
+        },
+        {
+          "t": "p",
+          "x": "인공지능 시스템이 추상 개념을 사람과 비슷하게 표현하는지는 신뢰할 수 있는 AI의 핵심 과제다. 연구진은 레이블 없이 기계 행동을 대규모로 분석해, 대규모 언어 모델(LLMs)과 멀티모달 LLM(MLLMs)에 저절로 생겨나는 정서 기하 구조를 드러냈다."
+        },
+        {
+          "t": "p",
+          "x": "감정을 자극하는 영상 2,180개를 두고 셋 중 다른 하나를 골라내는(triplet odd-one-out) 판단을 1200만 건 넘게 모아 30차원(30-dimensional) 임베딩을 뽑았다. 그 안에는 범주형 구성과 연속적인 정서 차원이 함께 들어 있었다. 이 구조는 34개 감정 범주와 14개 정서 차원 모두에서 인간 평가와 선택적으로 강하게 맞물렸고, 범주냐 차원이냐를 두고 정서 과학이 오래 이어 온 논쟁도 하나로 묶어 낸다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
+          "cap": "Fig. 3: 도출된 임베딩에서 인간과 비슷한 감정 범주와 정서 차원이 나타난다."
+        },
+        {
+          "t": "p",
+          "x": "정서 요소를 하나씩 조작하면 생성 영상의 내용도 예측 가능하고 사람이 해석할 만한 방향으로 움직인다. 신경 수준에서는 MLLM-derived 정서 공간, 곧 MLLM에서 끌어낸 정서 공간이 고차 사회·정서 영역(예: 측두두정접합)의 인간 fMRI 활동을 예측했다. 정확도는 기존 인간 자기 보고 평가와 같거나 그보다 높았다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
+          "cap": "Fig. 3: 도출한 임베딩에 드러난, 사람과 닮은 감정 범주와 정서 차원."
+        },
+        {
+          "t": "p",
+          "x": "MLLMs는 추상적 감정을 생물학적으로 그럴듯하고 뇌와 정렬된 표상 체계로 담아내는 쪽으로 수렴했다. 연구진은 이를 인공 사회 지능의 틀로 내놓는다."
+        }
+      ]
     }
   }
 }

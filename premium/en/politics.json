@@ -9090,6 +9090,97 @@
           "x": "In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture; the Administration has since further accelerated this effort, bringing together SI developers, cloud providers, chipmakers and critical infrastructure providers."
         }
       ]
+    },
+    "politics/openai-anthropic-nsa-crypto-disclosure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+          "cap": "A smartphone displaying the logos of OpenAI and Anthropic"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI and Anthropic have said they were responsible for discoveries that prompted the US National Security Agency (NSA) to issue a warning about encryption. In a joint statement, the two firms said they separately identified weaknesses in some of the systems that protect sensitive data, which the NSA said could pose \"a significant threat\" to online security, though it stressed there was no \"immediate and widespread threat\"."
+        },
+        {
+          "t": "p",
+          "x": "The firms did not reveal how existing encryption could be undermined, but said the weaknesses, which are in the underlying mathematics and have always existed, were discovered while testing unreleased AI models. They said they strongly supported the NSA's call to accelerate migration to post-quantum cryptography, are bringing their own migration forward to the first half of 2027, and have tightened security around their most capable models."
+        },
+        {
+          "t": "p",
+          "x": "Downing Street said there was \"no imminent risk\", and Prime Minister Andy Burnham said \"we all need to be concerned\" about the speed of AI development but not \"alarmed\"."
+        }
+      ]
+    },
+    "politics/nvidia-taiwan-export-review": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nvidia Corp said it is re-evaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced AI chips reached China despite US export restrictions. In a regulatory filing, Nvidia said it was delaying its quarterly financial report after identifying \"material weaknesses\" in its internal controls."
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
+          "cap": "Photo: Reuters"
+        },
+        {
+          "t": "p",
+          "x": "Bloomberg News reported last month that Blackwell semiconductors, including a GB300 NVL72 rack it traced to Gigabyte Technology Co, were installed in a Shanghai data center. Gigabyte said the rack was shipped to a Malaysian customer with a Taiwan export license. Taiwan's Ministry of Economic Affairs said it is considering expanding export controls on advanced chips. Nvidia reported US$30.3 billion in revenue from Taiwan-headquartered customers in the three months ending Oct. 25."
+        }
+      ]
+    },
+    "politics/tumbler-ridge-chatgpt-logs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
+          "cap": "A man with his head bowed at a makeshift memorial with bouquets of flowers on the ground around a tree."
+        },
+        {
+          "t": "p",
+          "x": "A U.S. federal judge in the Tumbler Ridge, B.C., mass-shooting lawsuits has rejected OpenAI's request to keep ChatGPT communications with the shooter, Jesse Van Rootselaar, confidential. OpenAI had cited an ongoing RCMP investigation, the U.S. Stored Communications Act and B.C. privacy law."
+        },
+        {
+          "t": "p",
+          "x": "U.S. Judge Jacqueline Corley said OpenAI failed to show compelling reasons for \"continued secrecy\" that outweighed the public interest, and only narrow redactions would be allowed. Operational and tactical guidance related to making weapons and explosives, and certain identifying references to third parties, particularly minors, could remain sealed. Corley said neither the RCMP nor any other B.C. government entity requested sealing; the provincial government opposed it."
+        },
+        {
+          "t": "p",
+          "x": "Plaintiffs will file amended complaints, including extensive quotes of the ChatGPT communications, on the public docket on Dec. 8. The complete logs will go through a separate process to determine what portions can remain sealed."
+        }
+      ]
+    },
+    "politics/uk-mps-datacentre-planning-inquiry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "The House of Commons' National Policy Statement for Data Centres Committee has launched a call for evidence as it scrutinizes the government's proposed planning framework for nationally significant datacenter developments. MPs are asking whether the proposed 100 MW threshold is pitched at the right level, and are seeking evidence on grid capacity and electricity bills, waste heat, water use, and protection for wildlife and Green Belt land."
+        },
+        {
+          "t": "p",
+          "x": "They also want to establish whether the jobs and economic benefits touted by developers stack up. \"Data centres will be crucial to the growth of AI and the UK's digital economy... But building more of them will come with difficult choices,\" said committee chair Toby Perkins MP. Written evidence is accepted until December 21; the government's own consultation closes on January 8."
+        }
+      ]
+    },
+    "politics/politics-raw-story-openai-dmca": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A federal appeals court on Friday revived a lawsuit from news publisher Raw Story and its subsidiary AlterNet accusing OpenAI of unlawfully using their stories to train ChatGPT. In a 25-page ruling, the Second Circuit found that a lower court erroneously dismissed the outlets’ 2024 complaint, which claims OpenAI removed copyright management information (CMI), including article titles and authors’ names, in violation of the Digital Millennium Copyright Act."
+        },
+        {
+          "t": "p",
+          "x": "The court found that removing CMI is itself an injury under the DMCA, giving the publishers standing to sue. The order is not a final ruling on the merits; it remands the case to the Southern District of New York. Raw Story publisher Wendy Greenlaw called it “a victory not only for Raw Story, but for independent journalism.” OpenAI didn’t immediately respond to a request for comment."
+        },
+        {
+          "t": "p",
+          "x": "U.S. Circuit Judge Richard Wesley wrote the ruling, joined by Judges Dennis Jacobs and Eunice Lee. U.S. District Judge Colleen McMahon had dismissed the complaint in November 2024."
+        }
+      ]
     }
   }
 }

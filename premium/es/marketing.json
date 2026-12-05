@@ -7503,6 +7503,123 @@
           "x": "Advertiser Perceptions encuestó entre el 30 de julio y el 19 de agosto a 350 responsables de decisiones de medición en marcas y agencias de U.S. con presupuestos publicitarios anuales de $1 million+."
         }
       ]
+    },
+    "marketing/adcp-33-tv-print-ooh": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+          "cap": "AdCP 3.3 permite a agentes de AI reservar spots de TV, prensa y vallas junto a la compra programática, con 269 cambios"
+        },
+        {
+          "t": "p",
+          "x": "AgenticAdvertising.org publicó AdCP 3.3 el 3 de diciembre de 2026. El Ad Context Protocol es un estándar abierto que permite a agentes de AI planificar, reservar e informar sobre publicidad, y esta versión lo extiende a medios programados y offline (spots de TV, prensa, pantallas out-of-home, publicaciones de creadores y pódcasts) para que se compren junto al inventario programático."
+        },
+        {
+          "t": "p",
+          "x": "La versión incluye 269 entradas en el registro de cambios, 88 de ellas correcciones de nivel de parche, además de cinco nuevas herramientas para agentes y más de 30 funciones experimentales. El anuncio menciona “más de 250 correcciones de errores y mejoras”, pero no da un número de campañas ni una lista de países."
+        },
+        {
+          "t": "p",
+          "x": "Los vendedores ya pueden añadir un tiempo de confirmación previsto a las reservas que requieren la aprobación de una persona. Nuevos campos experimentales cubren el estado del spot, la prueba de impresión, los registros de publicación y los tamaños de audiencia expresados en rangos, y un nuevo rol estable cubre a los vendedores que publican precios fijos sin reservar inventario."
+        },
+        {
+          "t": "p",
+          "x": "Las funciones que habrían cambiado condiciones comerciales firmadas se retiraron y se aplazaron a la versión 4.0, que no tiene fecha. Todos los campos de 3.3 son opcionales y 3.2 sigue funcionando; ninguna función experimental pasa a estable. Es la última versión menor 3.x prevista. El anuncio lo hizo Brian O'Kelley, CEO de Apostra, el 4 de diciembre."
+        }
+      ]
+    },
+    "marketing/sundogs-ai-video-citations": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+          "cap": "creatividad de anuncio en video"
+        },
+        {
+          "t": "p",
+          "x": "Cuando alguien pregunta a Gemini por el Audi Q7, uno de los videos que a veces recomienda es un clip de hace más de 2 años, con 12,000 visualizaciones, de una granja de contenido de Tanzania. No es un fallo, según Ben Jones, CEO y cofundador de Sundogs: a los modelos de AI no parece importarles cuántas personas vieron un video, qué tan reciente es ni quién lo hizo; lo que importa es una coincidencia estrecha entre lo que se dice en el video y lo que se pregunta en el prompt."
+        },
+        {
+          "t": "p",
+          "x": "Sundogs realizó con Jellyfish un estudio que analizó 3,900 videos citados por modelos de AI. Las visualizaciones, la interacción, la actualidad y la credibilidad de la fuente apenas predijeron qué videos eran elegidos; sí lo hizo la información muy específica y funcional en lenguaje sencillo, con afirmaciones científicas y comparaciones directas con la competencia. “No hay foco en la marca; no hay emoción”, dijo Jones."
+        },
+        {
+          "t": "p",
+          "x": "Sundogs nació de Unskippable Labs, la división de investigación de eficacia creativa de Google, que Jones escindió tras unos despidos; hoy Google es su mayor cliente. Analiza los videos fotograma a fotograma en busca de más de 500 elementos y los puntúa según atención, comprensión, persuasión y acción."
+        },
+        {
+          "t": "p",
+          "x": "Los creadores están detrás del 60% al 70% de los videos citados por modelos de AI, frente a menos del 10% de las marcas. En octubre, Sundogs lanzó el curso GEO Creator Certification. “[Ser citado] es una jugada editorial y de comunicación, no publicitaria”, dijo Jones."
+        }
+      ]
+    },
+    "marketing/firsthand-adaptive-sites": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+          "cap": "Firsthand Adaptive Sites crea páginas después del clic, pero su cifra de 3x no tiene prueba estática"
+        },
+        {
+          "t": "p",
+          "x": "El 3 de diciembre de 2026, la empresa de Nueva York Firsthand lanzó Adaptive Sites, que usa AI para ensamblar las páginas web de una marca a partir de su propio contenido aprobado, adaptadas al motivo de llegada de cada visitante, y las sigue ajustando a medida que el visitante interactúa. Las páginas funcionan en el dominio de la marca. Firsthand afirma que grandes marcas B2B y de consumo y empresas de medios digitales, entre ellas People Inc., ya lo usan."
+        },
+        {
+          "t": "p",
+          "x": "La afirmación principal es que los visitantes con señales de intención más ricas, como una consulta de búsqueda más específica, convierten a 3x la tasa de los visitantes con poco contexto. Eso compara dos grupos de visitantes en las propias páginas de Firsthand, no un Adaptive Site frente a una página de destino estática, y no se informa ninguna prueba con página estática. El comunicado también cita cifras de 8x y 10x de implementaciones sin nombre, sin líneas de base ni tamaños de muestra."
+        },
+        {
+          "t": "p",
+          "x": "Google y Meta avanzan en direcciones relacionadas; los precios, los procesos de revisión y los mercados disponibles siguen siendo preguntas abiertas."
+        }
+      ]
+    },
+    "marketing/sweetgreen-chatgpt-ordering": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+          "cap": "Sweetgreen"
+        },
+        {
+          "t": "p",
+          "x": "El almuerzo solía empezar con un menú. Para algunos clientes de Sweetgreen, ahora empieza con un objetivo. La cadena de ensaladas Sweetgreen lanzó el 18 de noviembre pedidos a través de ChatGPT de OpenAI y Claude de Anthropic. Los clientes le dicen a un asistente de AI lo que necesitan, como “un menú sin lácteos” o “un menú alto en fibra”, explicó a PYMNTS Wouleta Ayele, CTO de la empresa."
+        },
+        {
+          "t": "p",
+          "x": "El asistente recomienda platos según objetivos nutricionales, necesidades dietéticas y gustos, y el cliente arma el pedido en el chat. Los clientes lo completan en la app o el sitio web de Sweetgreen, donde se aplican los pagos guardados, los créditos y las recompensas. El cobro se queda en Sweetgreen por diseño. La AI toma el pedido. Sweetgreen se queda con el cobro."
+        },
+        {
+          "t": "p",
+          "x": "El pedido mediante agentes reutiliza los microservicios que sostienen la app y la web de Sweetgreen, y su menú ahora es legible por máquinas para los asistentes, con ingredientes, información nutricional, alérgenos, precios y disponibilidad en tiempo real. “La AI y los agentes son tan buenos como la información que les das”, dijo Ayele. Los canales digitales representaron el 66.1% de los ingresos en el tercer trimestre. Sweetgreen aún no ha compartido resultados comerciales; la lectura inicial es “muy, muy alentadora”."
+        }
+      ]
+    },
+    "marketing/google-ads-exact-match-aio": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Cuando Google amplió los anuncios en AI Mode a más países el 28 de octubre de 2026, también actualizó su documento de ayuda sobre anuncios en experiencias AI-powered de Google Search para indicar: “Las palabras clave de concordancia exacta y de frase en Search son aptas cuando la consulta del usuario expresa una intención comercial directa”. Google añadió además que, con esos tipos de concordancia, los anuncios pueden mostrarse tanto en AI Overviews como en AI Mode."
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Roundtable lo había cubierto en septiembre como un “pequeño experimento”; Google confirmó que los cambios ya están activos. Joe (@theJoeShmow) publicó en X que la documentación indica ahora que las palabras clave de concordancia exacta y de frase pueden servir anuncios dentro de AI Overviews, no solo en AI Mode: “Broad match, Performance Max y AI Max no son necesarios”. Dijo haber visto personalmente anuncios de sus propias campañas de Search dentro de AI Overviews."
+        },
+        {
+          "t": "p",
+          "x": "El documento de ayuda señala que estas palabras clave son aptas para consultas con intención comercial directa (como “pool vacuum cleaners”), pero no para la concordancia contextual en preguntas exploratorias más amplias."
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
+          "cap": "Google Ads Exact Phrase Ai Overviews: concordancia exacta y de frase en AI Overviews"
+        },
+        {
+          "t": "p",
+          "x": "Google confirmó que el documento se actualizó el mismo día que el aviso de expansión, aunque el anuncio no mencionó los cambios de forma explícita."
+        }
+      ]
     }
   }
 }

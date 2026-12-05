@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "science",
   "cards": [
     {
-      "id": "nmi-emotion-geometry-mllm",
+      "id": "openai-poincare-4d",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "멀티모달 AI,\n인간형 감정 지도에 수렴",
-      "body": "영상 2,180개 판단 1200만 건에서 AI의 감정 공간이 사람을 닮아 갔다.",
-      "mini_headline": "AI, 인간 감정 지도에 수렴",
+      "headline": "OpenAI, AI로 4D\nPoincaré 추측 반증",
+      "body": "OpenAI가 4D Poincaré 추측을 반증했다지만 검증은 이제 시작이다.",
+      "mini_headline": "OpenAI의 4D Poincaré 주장",
       "tool": "Science",
-      "source": "Nature Machine Intelligence",
-      "url": "https://www.nature.com/articles/s42256-026-01338-1",
+      "source": "Nature (news)",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -19,239 +19,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-            "cap": "Fig. 1: 실험 및 분석 파이프라인 개요."
+            "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+            "cap": "OpenAI의 인공지능 모델은 어떤 꺾임도 생기지 않게 서로 대응시킬 수는 없는 4D 공간을 무한히 많이 구성했다"
           },
           {
             "t": "p",
-            "x": "인공지능 시스템이 추상 개념을 사람과 비슷하게 표현하는지는 신뢰할 수 있는 AI의 핵심 과제다. 연구진은 레이블 없이 기계 행동을 대규모로 분석해, 대규모 언어 모델(LLMs)과 멀티모달 LLM(MLLMs)에 저절로 생겨나는 정서 기하 구조를 드러냈다."
+            "x": "OpenAI는 12월 4일 일반화된 Poincaré 추측이 거짓임을 증명했다고 발표했다. 4차원 구가 존재하는 서로 다른 방식이 무한히 많다는 것을 보였다는 설명이다. AI 모델이 모양은 구이지만 꺾임 없이는 서로 대응시킬 수 없는 4D 공간을 무한히 많이 구성했다. 사실로 확인되면 이 증명은 한 세기 넘게 이어진 이야기에 마침표를 찍는다."
           },
           {
             "t": "p",
-            "x": "감정을 자극하는 영상 2,180개를 두고 셋 중 다른 하나를 골라내는(triplet odd-one-out) 판단을 1200만 건 넘게 모아 30차원(30-dimensional) 임베딩을 뽑았다. 그 안에는 범주형 구성과 연속적인 정서 차원이 함께 들어 있었다. 이 구조는 34개 감정 범주와 14개 정서 차원 모두에서 인간 평가와 선택적으로 강하게 맞물렸고, 범주냐 차원이냐를 두고 정서 과학이 오래 이어 온 논쟁도 하나로 묶어 낸다."
-          },
-          {
-            "t": "img",
-            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-            "cap": "Fig. 3: 도출된 임베딩에서 인간과 비슷한 감정 범주와 정서 차원이 나타난다."
+            "x": "결과는 alphaXiv에 올린 주 프리프린트를 포함해 원고 여섯 편으로 공개됐고, 아직 독립적인 검증을 거치지 않았다. University of Hamburg의 Paul Wedrich는 “이제 막 세부 내용을 들여다보기 시작했다”고 말하며, 구성 가운데 하나는 형식 언어 Lean으로 검증된 것으로 보인다고 덧붙였다."
           },
           {
             "t": "p",
-            "x": "정서 요소를 하나씩 조작하면 생성 영상의 내용도 예측 가능하고 사람이 해석할 만한 방향으로 움직인다. 신경 수준에서는 MLLM-derived 정서 공간, 곧 MLLM에서 끌어낸 정서 공간이 고차 사회·정서 영역(예: 측두두정접합)의 인간 fMRI 활동을 예측했다. 정확도는 기존 인간 자기 보고 평가와 같거나 그보다 높았다."
-          },
-          {
-            "t": "img",
-            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-            "cap": "Fig. 3: 도출한 임베딩에 드러난, 사람과 닮은 감정 범주와 정서 차원."
-          },
-          {
-            "t": "p",
-            "x": "MLLMs는 추상적 감정을 생물학적으로 그럴듯하고 뇌와 정렬된 표상 체계로 담아내는 쪽으로 수렴했다. 연구진은 이를 인공 사회 지능의 틀로 내놓는다."
+            "x": "한 논문은 무한한 공간족을 만들고 각 공간을 표준 4D 구에 대응시킬 수 있음을 증명한 뒤, Khovanov 호몰로지로 이들이 평범한 구가 아님을 보인다. Stanford의 Ciprian Manolescu는 새 아이디어에 “설렌다”고 말한다. Nature 취재에 따르면 Anthropic 소속 수학자 Levent Alpöge도 비슷한 결과를 얻었지만 온라인에 공개하지 않기로 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Multimodal AI models converge\non a human-like emotion map",
-          "body": "From 12 million odd-one-out judgements on 2,180 videos, AI models formed an emotion space closely aligned with humans.",
-          "mini_headline": "AI converges on human emotion map",
+          "headline": "OpenAI says AI overturned\nthe 4D Poincaré conjecture",
+          "body": "OpenAI says a model overturned the smooth 4D Poincaré conjecture, though topologists have only begun to verify it.",
+          "mini_headline": "OpenAI's 4D Poincaré claim",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-                "cap": "Fig. 1: Overview of the experimental and analytical pipeline."
+                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+                "cap": "An OpenAI artificial intelligence model constructed infinitely many 4D spaces that cannot be mapped onto one another without developing any kinks"
               },
               {
                 "t": "p",
-                "x": "Whether artificial intelligence systems represent abstract concepts in human-like ways is central to trustworthy AI. Here the authors show the emergent affective geometry in large language models (LLMs) and multimodal LLMs (MLLMs) through a large-scale, label-free analysis of machine behaviour."
+                "x": "OpenAI announced on 4 December that it had proven the generalized Poincaré conjecture to be false. It says it has shown that there are infinite distinct ways for a four-dimensional sphere to exist: its AI model constructed infinitely many 4D spaces that, although spherical in shape, cannot be mapped onto one another without developing any kinks. If confirmed, the proof would close a saga that lasted more than a century."
               },
               {
                 "t": "p",
-                "x": "By deriving 30-dimensional embeddings from over 12 million triplet odd-one-out judgements on 2,180 emotionally evocative videos, they reveal a geometry that combines categorical organization with continuous affective dimensions. This structure shows strong selective correlations with human ratings across 34 emotion categories and 14 affective dimensions, reconciling the long-standing category-versus-dimension debate in affective science."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-                "cap": "Fig. 3: Human-like emotion categories and affective dimensions emerge in the derived embeddings."
+                "x": "The findings were posted as six manuscripts, with a lead preprint on alphaXiv, and are yet to be independently verified. “We've just started to look at the details,” says Paul Wedrich of the University of Hamburg, adding that one of the constructions appeared to have been verified in the formal language Lean."
               },
               {
                 "t": "p",
-                "x": "Manipulating individual affective components can steer generated video content in predictable, human-interpretable ways. At the neural level, the MLLM-derived affective space predicts human fMRI activity in high-level social–emotional regions (for example, temporoparietal junction) with accuracy matching or exceeding traditional human self-report ratings."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-                "cap": "Fig. 6: Neural alignment of model-derived and human-rated affective representations."
-              },
-              {
-                "t": "p",
-                "x": "The findings show that MLLMs converge towards a biologically plausible, brain-aligned representational scheme for abstract emotion, establishing a framework for artificial social intelligence."
+                "x": "One paper builds an infinite family of spaces, proves each can be mapped onto a standard 4D sphere, then uses Khovanov homology to show they are not ordinary spheres. Stanford’s Ciprian Manolescu says he is “excited” by the new ideas. Nature has learned that Levent Alpöge, a mathematician at Anthropic, obtained similar results but opted not to post them online."
               }
             ]
           }
         },
         "ko": {
-          "headline": "멀티모달 AI,\n인간형 감정 지도에 수렴",
-          "body": "영상 2,180개 판단 1200만 건에서 AI의 감정 공간이 사람을 닮아 갔다.",
-          "mini_headline": "AI, 인간 감정 지도에 수렴",
+          "headline": "OpenAI, AI로 4D\nPoincaré 추측 반증",
+          "body": "OpenAI가 4D Poincaré 추측을 반증했다지만 검증은 이제 시작이다.",
+          "mini_headline": "OpenAI의 4D Poincaré 주장",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-                "cap": "Fig. 1: 실험 및 분석 파이프라인 개요."
+                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+                "cap": "OpenAI의 인공지능 모델은 어떤 꺾임도 생기지 않게 서로 대응시킬 수는 없는 4D 공간을 무한히 많이 구성했다"
               },
               {
                 "t": "p",
-                "x": "인공지능 시스템이 추상 개념을 사람과 비슷하게 표현하는지는 신뢰할 수 있는 AI의 핵심 과제다. 연구진은 레이블 없이 기계 행동을 대규모로 분석해, 대규모 언어 모델(LLMs)과 멀티모달 LLM(MLLMs)에 저절로 생겨나는 정서 기하 구조를 드러냈다."
+                "x": "OpenAI는 12월 4일 일반화된 Poincaré 추측이 거짓임을 증명했다고 발표했다. 4차원 구가 존재하는 서로 다른 방식이 무한히 많다는 것을 보였다는 설명이다. AI 모델이 모양은 구이지만 꺾임 없이는 서로 대응시킬 수 없는 4D 공간을 무한히 많이 구성했다. 사실로 확인되면 이 증명은 한 세기 넘게 이어진 이야기에 마침표를 찍는다."
               },
               {
                 "t": "p",
-                "x": "감정을 자극하는 영상 2,180개를 두고 셋 중 다른 하나를 골라내는(triplet odd-one-out) 판단을 1200만 건 넘게 모아 30차원(30-dimensional) 임베딩을 뽑았다. 그 안에는 범주형 구성과 연속적인 정서 차원이 함께 들어 있었다. 이 구조는 34개 감정 범주와 14개 정서 차원 모두에서 인간 평가와 선택적으로 강하게 맞물렸고, 범주냐 차원이냐를 두고 정서 과학이 오래 이어 온 논쟁도 하나로 묶어 낸다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-                "cap": "Fig. 3: 도출된 임베딩에서 인간과 비슷한 감정 범주와 정서 차원이 나타난다."
+                "x": "결과는 alphaXiv에 올린 주 프리프린트를 포함해 원고 여섯 편으로 공개됐고, 아직 독립적인 검증을 거치지 않았다. University of Hamburg의 Paul Wedrich는 “이제 막 세부 내용을 들여다보기 시작했다”고 말하며, 구성 가운데 하나는 형식 언어 Lean으로 검증된 것으로 보인다고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "정서 요소를 하나씩 조작하면 생성 영상의 내용도 예측 가능하고 사람이 해석할 만한 방향으로 움직인다. 신경 수준에서는 MLLM-derived 정서 공간, 곧 MLLM에서 끌어낸 정서 공간이 고차 사회·정서 영역(예: 측두두정접합)의 인간 fMRI 활동을 예측했다. 정확도는 기존 인간 자기 보고 평가와 같거나 그보다 높았다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-                "cap": "Fig. 3: 도출한 임베딩에 드러난, 사람과 닮은 감정 범주와 정서 차원."
-              },
-              {
-                "t": "p",
-                "x": "MLLMs는 추상적 감정을 생물학적으로 그럴듯하고 뇌와 정렬된 표상 체계로 담아내는 쪽으로 수렴했다. 연구진은 이를 인공 사회 지능의 틀로 내놓는다."
+                "x": "한 논문은 무한한 공간족을 만들고 각 공간을 표준 4D 구에 대응시킬 수 있음을 증명한 뒤, Khovanov 호몰로지로 이들이 평범한 구가 아님을 보인다. Stanford의 Ciprian Manolescu는 새 아이디어에 “설렌다”고 말한다. Nature 취재에 따르면 Anthropic 소속 수학자 Levent Alpöge도 비슷한 결과를 얻었지만 온라인에 공개하지 않기로 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "マルチモーダルAIが\n人に似た感情地図へ収束",
-          "body": "動画2,180本への判断1200万件から、AIは人間に近い感情空間を形成した。",
-          "mini_headline": "AI、人間の感情地図に収束",
+          "headline": "OpenAI、AIで4D\nPoincaré予想を覆す",
+          "body": "OpenAIは4D Poincaré予想を覆したと主張するが、検証は始まったばかりだ。",
+          "mini_headline": "OpenAIの4D Poincaré主張",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-                "cap": "Fig. 1: 実験と解析のパイプラインの概要。"
+                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+                "cap": "OpenAIの人工知能モデルは、折れ目を一切生じさせずには互いに写し合えない4D空間を無限に構成した"
               },
               {
                 "t": "p",
-                "x": "人工知能システムが抽象的な概念を人間と同じように表現しているかどうかは、信頼できるAIにとって核心的な問いだ。著者らは、ラベルを用いない大規模な機械行動の分析を通じて、大規模言語モデル（LLMs）とマルチモーダルLLM（MLLMs）に自然に現れる情動の幾何構造を示した。"
+                "x": "OpenAIは12月4日、一般化されたPoincaré予想が偽であることを証明したと発表した。4次元球面の存在の仕方が無限に異なることを示したという。同社のAIモデルが、形は球面でありながら折れ目を生じさせずには互いに写し合えない4D空間を無限に構成した。確認されれば、この証明は一世紀以上続いた物語に幕を下ろすことになる。"
               },
               {
                 "t": "p",
-                "x": "感情を喚起する動画2,180本について、1200万件を超える三つ組の仲間外れ選択（triplet odd-one-out）判断から30次元（30-dimensional）の埋め込みを導き出し、カテゴリー的な構成と連続的な情動次元を併せ持つ幾何構造を明らかにした。この構造は34の感情カテゴリーと14の情動次元にわたり人間の評定と強い選択的相関を示し、情動科学で長く続いてきたカテゴリー対次元の論争を調停するものだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-                "cap": "Fig. 3: 導出された埋め込みに、人間に近い感情カテゴリーと情動次元が現れる。"
+                "x": "成果はalphaXivに掲載された主要プレプリントを含む六本の原稿として公開され、まだ独立した検証は受けていない。University of HamburgのPaul Wedrichは「詳細を見始めたばかりだ」と述べ、構成の一つは形式言語Leanで検証済みのようだと付け加えた。"
               },
               {
                 "t": "p",
-                "x": "個々の情動成分を操作すると、生成される動画の内容を予測可能で人間が解釈できる形で誘導できる。神経レベルでは、MLLM-derived（MLLM由来）の情動空間が、高次の社会・情動領域（例えば側頭頭頂接合部）における人間のfMRI活動を予測し、その精度は従来の人間の自己報告評定に匹敵するか上回る。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-                "cap": "Fig. 6: モデル由来の情動表現と人間が評定した情動表現の神経的整合。"
-              },
-              {
-                "t": "p",
-                "x": "この結果は、MLLMsが抽象的な感情について生物学的に妥当で脳と整合した表現様式へ収束することを示し、人工的な社会知能のための枠組みを築くものだ。"
+                "x": "ある論文は無限個の空間族を構成し、それぞれが標準的な4D球面に写せることを証明したうえで、Khovanovホモロジーを用いてそれらが通常の球面ではないことを示す。StanfordのCiprian Manolescuは新しいアイデアに「興奮している」と語る。Natureの取材では、Anthropicの数学者Levent Alpögeも同様の結果を得たが、オンラインで公開しないことを選んだという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "多模态AI模型\n趋同于类人情绪图谱",
-          "body": "基于对2,180段视频的1200万次判断，AI模型形成了与人类高度一致的情绪空间。",
-          "mini_headline": "AI趋同于人类情绪图谱",
+          "headline": "OpenAI称AI推翻\n4D Poincaré猜想",
+          "body": "OpenAI称模型推翻了光滑4D Poincaré猜想，但拓扑学家才刚开始验证。",
+          "mini_headline": "OpenAI的4D Poincaré主张",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-                "cap": "Fig. 1：实验与分析流程概览。"
+                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+                "cap": "OpenAI的一个人工智能模型构造出无穷多个4D空间，它们无法在不产生任何扭结的情况下彼此映射"
               },
               {
                 "t": "p",
-                "x": "人工智能系统能否以类似人类的方式表征抽象概念，是可信AI的核心问题。作者通过对机器行为进行大规模、无标签的分析，揭示了大语言模型（LLMs）和多模态LLM（MLLMs）中涌现的情感几何结构。"
+                "x": "OpenAI于12月4日宣布，已证明广义Poincaré猜想不成立。该公司称，已证明四维球面存在无穷多种不同的存在方式：其AI模型构造出无穷多个4D空间，这些空间虽呈球形，却无法在不产生扭结的情况下彼此映射。若得到确认，这一证明将为持续一个多世纪的传奇画上句号。"
               },
               {
                 "t": "p",
-                "x": "他们基于对2,180段可唤起情绪的视频所作的超过1200万次三元组“找不同”（triplet odd-one-out）判断，推导出30维（30-dimensional）嵌入，揭示了一种兼具类别式组织与连续情感维度的几何结构。该结构在34个情绪类别和14个情感维度上与人类评分呈现强烈的选择性相关，调和了情感科学中长期存在的“类别还是维度”之争。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-                "cap": "Fig. 3：在推导出的嵌入中出现了类似人类的情绪类别和情感维度。"
+                "x": "研究成果以六份手稿的形式发布，其中主预印本发布在alphaXiv上，尚未经过独立验证。University of Hamburg的Paul Wedrich表示：“我们才刚开始研究细节。”他补充说，其中一个构造似乎已在形式语言Lean中得到验证。"
               },
               {
                 "t": "p",
-                "x": "操纵单个情感成分，可以以可预测、可被人类解读的方式引导生成的视频内容。在神经层面，MLLM-derived（源自MLLM的）情感空间能够预测人类在高级社会—情绪脑区（例如颞顶联合区）的fMRI活动，准确度与传统的人类自我报告评分相当甚至更高。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-                "cap": "Fig. 6：模型推导的情感表征与人类评定的情感表征之间的神经对齐。"
-              },
-              {
-                "t": "p",
-                "x": "研究结果表明，MLLMs会收敛到一种在生物学上合理、与大脑对齐的抽象情绪表征方案，为人工社会智能建立了框架。"
+                "x": "其中一篇论文构造了一个无穷空间族，证明每个空间都可映射到标准4D球面，再利用Khovanov同调证明它们并非普通球面。Stanford的Ciprian Manolescu说，他对这些新想法感到“兴奋”。Nature获悉，Anthropic的数学家Levent Alpöge也得到了类似结果，但选择不在网上发布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI multimodal converge en\nun mapa emocional humano",
-          "body": "Con 12 millones de juicios sobre 2,180 videos, los modelos AI formaron un espacio emocional afín al humano.",
-          "mini_headline": "La AI converge en el mapa emocional humano",
+          "headline": "OpenAI dice que una AI refutó\nla conjetura de Poincaré en 4D",
+          "body": "OpenAI dice que un modelo refutó la conjetura suave de Poincaré en 4D, pero los topólogos apenas empiezan a revisarlo.",
+          "mini_headline": "La tesis de OpenAI sobre Poincaré en 4D",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-                "cap": "Fig. 1: Panorama del flujo experimental y analítico."
+                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+                "cap": "Un modelo de inteligencia artificial de OpenAI construyó infinitos espacios 4D que no pueden transformarse unos en otros sin que aparezca ningún pliegue"
               },
               {
                 "t": "p",
-                "x": "Que los sistemas de inteligencia artificial representen conceptos abstractos de forma similar a la humana es central para una AI confiable. Los autores muestran la geometría afectiva emergente en los grandes modelos de lenguaje (LLMs) y los LLM multimodales (MLLMs) mediante un análisis a gran escala y sin etiquetas del comportamiento de las máquinas."
+                "x": "OpenAI anunció el 4 de diciembre que había demostrado que la conjetura de Poincaré generalizada es falsa. Afirma haber mostrado que existen infinitas formas distintas de que exista una esfera de cuatro dimensiones: su modelo de AI construyó infinitos espacios 4D que, aunque tienen forma esférica, no pueden transformarse unos en otros sin que aparezca algún pliegue. Si se confirma, la demostración cerraría una saga de más de un siglo."
               },
               {
                 "t": "p",
-                "x": "A partir de embeddings de 30 dimensiones (30-dimensional) derivados de más de 12 millones de juicios triádicos de elección del elemento discordante (odd-one-out) sobre 2,180 videos de carga emocional, revelan una geometría que combina una organización categórica con dimensiones afectivas continuas. Esta estructura muestra fuertes correlaciones selectivas con las valoraciones humanas en 34 categorías emocionales y 14 dimensiones afectivas, y concilia el antiguo debate entre categorías y dimensiones en la ciencia afectiva."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-                "cap": "Fig. 3: En los embeddings derivados surgen categorías emocionales y dimensiones afectivas similares a las humanas."
+                "x": "Los resultados se publicaron en seis manuscritos, con un preprint principal en alphaXiv, y aún no se han verificado de forma independiente. «Apenas hemos empezado a mirar los detalles», dice Paul Wedrich, de la University of Hamburg, que añade que una de las construcciones parece haber sido verificada en el lenguaje formal Lean."
               },
               {
                 "t": "p",
-                "x": "Manipular componentes afectivos individuales permite orientar el contenido de video generado de manera predecible e interpretable para las personas. En el plano neural, el espacio afectivo MLLM-derived (derivado del MLLM) predice la actividad de fMRI humana en regiones socioemocionales de alto nivel (por ejemplo, la unión temporoparietal) con una precisión igual o superior a la de las valoraciones tradicionales de autoinforme humano."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-                "cap": "Fig. 6: Alineamiento neural de las representaciones afectivas derivadas del modelo y las valoradas por humanos."
-              },
-              {
-                "t": "p",
-                "x": "Los hallazgos muestran que los MLLMs convergen hacia un esquema de representación de la emoción abstracta biológicamente plausible y alineado con el cerebro, lo que establece un marco para la inteligencia social artificial."
+                "x": "Uno de los artículos construye una familia infinita de espacios, demuestra que cada uno puede transformarse en una esfera 4D estándar y luego usa la homología de Khovanov para mostrar que no son esferas ordinarias. Ciprian Manolescu, de Stanford, dice estar «entusiasmado» con las nuevas ideas. Nature ha sabido que Levent Alpöge, matemático de Anthropic, obtuvo resultados similares, pero optó por no publicarlos en línea."
               }
             ]
           }
@@ -259,165 +175,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "멀티모달 AI,\n인간형 감정 지도에 수렴",
-          "body": "영상 2,180개 판단 1200만 건으로 AI가 인간형 감정 공간을 형성했다.",
-          "mini_headline": "AI, 인간 감정 지도에 수렴",
+          "headline": "OpenAI, AI로 4D\nPoincaré 추측 반증",
+          "body": "OpenAI는 4D Poincaré 추측 반증을 주장했고 검증은 이제 시작됐다.",
+          "mini_headline": "OpenAI의 4D Poincaré 주장",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-                "cap": "Fig. 1: 실험 및 분석 파이프라인 개요."
+                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+                "cap": "OpenAI의 인공지능 모델은 어떤 꺾임도 생기지 않게 서로 대응시킬 수는 없는 4D 공간을 무한히 많이 구성했다"
               },
               {
                 "t": "p",
-                "x": "인공지능 시스템이 추상 개념을 인간과 비슷한 방식으로 표현하는지는 신뢰할 수 있는 AI의 핵심 문제다. 연구진은 기계 행동을 레이블 없이 대규모로 분석해 대규모 언어 모델(LLMs)과 멀티모달 LLM(MLLMs)에서 저절로 나타나는 정서 기하 구조를 보여 준다."
+                "x": "OpenAI는 12월 4일 일반화된 Poincaré 추측이 거짓임을 증명했다고 발표했다. 4차원 구가 존재하는 서로 다른 방식이 무한히 많다는 것을 보였다는 설명이다. AI 모델이 모양은 구이지만 꺾임 없이는 서로 대응시킬 수 없는 4D 공간을 무한히 많이 구성했다. 사실로 확인되면 이 증명은 한 세기 넘게 이어진 이야기에 마침표를 찍는다."
               },
               {
                 "t": "p",
-                "x": "연구진은 감정을 불러일으키는 영상 2,180개에 대한 1200만 건 이상의 세 항목 중 다른 하나 고르기(triplet odd-one-out) 판단에서 30차원(30-dimensional) 임베딩을 도출했고, 범주형 구성과 연속적인 정서 차원을 함께 지닌 기하 구조를 확인했다. 이 구조는 34개 감정 범주와 14개 정서 차원에 걸쳐 인간 평가와 강한 선택적 상관을 보이며, 정서 과학의 오랜 범주 대 차원 논쟁을 화해시킨다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-                "cap": "Fig. 3: 도출된 임베딩에서 인간과 비슷한 감정 범주와 정서 차원이 나타난다."
+                "x": "결과는 alphaXiv에 올린 주 프리프린트를 포함해 원고 여섯 편으로 공개됐고, 아직 독립적인 검증을 거치지 않았다. University of Hamburg의 Paul Wedrich는 “이제 막 세부 내용을 들여다보기 시작했다”고 말하며, 구성 가운데 하나는 형식 언어 Lean으로 검증된 것으로 보인다고 덧붙였다."
               },
               {
                 "t": "p",
-                "x": "개별 정서 요소를 조작하면 생성 영상의 내용을 예측 가능하고 사람이 해석할 수 있는 방향으로 이끌 수 있다. 신경 수준에서는 MLLM-derived 정서 공간, 즉 MLLM에서 도출한 정서 공간이 고차 사회·정서 영역(예: 측두두정접합)의 인간 fMRI 활동을 예측한다. 그 정확도는 기존의 인간 자기 보고 평가와 같거나 더 높다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-                "cap": "Fig. 6: 모델에서 도출한 정서 표상과 인간이 평가한 정서 표상의 신경 정렬."
-              },
-              {
-                "t": "p",
-                "x": "이번 결과는 MLLMs가 추상적 감정에 대해 생물학적으로 그럴듯하고 뇌와 정렬된 표상 체계로 수렴함을 보여 주며, 인공 사회 지능을 위한 틀을 세운다."
+                "x": "한 논문은 무한한 공간족을 만들고 각 공간을 표준 4D 구에 대응시킬 수 있음을 증명한 뒤, Khovanov 호몰로지로 이들이 평범한 구가 아님을 보인다. Stanford의 Ciprian Manolescu는 새 아이디어에 “설렌다”고 말한다. Nature 취재에 따르면 Anthropic 소속 수학자 Levent Alpöge도 비슷한 결과를 얻었지만 온라인에 공개하지 않기로 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "マルチモーダルAIが\n人に似た感情地図へ収束",
-          "body": "動画2,180本への判断1200万件から、AIは人間に近い感情空間を形成した。",
-          "mini_headline": "AI、人間の感情地図に収束",
+          "headline": "OpenAI、AIで4D\nPoincaré予想を覆す",
+          "body": "OpenAIは4D Poincaré予想を覆したと主張するが、検証は始まったばかりだ。",
+          "mini_headline": "OpenAIの4D Poincaré主張",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-                "cap": "Fig. 1: 実験と解析のパイプラインの概要。"
+                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+                "cap": "OpenAIの人工知能モデルは、折れ目を一切生じさせずには互いに写し合えない4D空間を無限に構成した"
               },
               {
                 "t": "p",
-                "x": "人工知能システムが抽象的な概念を人間と同じように表現しているかどうかは、信頼できるAIにとって核心的な問いだ。著者らは、ラベルを用いない大規模な機械行動の分析を通じて、大規模言語モデル（LLMs）とマルチモーダルLLM（MLLMs）に自然に現れる情動の幾何構造を示した。"
+                "x": "OpenAIは12月4日、一般化されたPoincaré予想が偽であることを証明したと発表した。4次元球面の存在の仕方が無限に異なることを示したという。同社のAIモデルが、形は球面でありながら折れ目を生じさせずには互いに写し合えない4D空間を無限に構成した。確認されれば、この証明は一世紀以上続いた物語に幕を下ろすことになる。"
               },
               {
                 "t": "p",
-                "x": "感情を喚起する動画2,180本について、1200万件を超える三つ組の仲間外れ選択（triplet odd-one-out）判断から30次元（30-dimensional）の埋め込みを導き出し、カテゴリー的な構成と連続的な情動次元を併せ持つ幾何構造を明らかにした。この構造は34の感情カテゴリーと14の情動次元にわたり人間の評定と強い選択的相関を示し、情動科学で長く続いてきたカテゴリー対次元の論争を調停するものだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-                "cap": "Fig. 3: 導出された埋め込みに、人間に近い感情カテゴリーと情動次元が現れる。"
+                "x": "成果はalphaXivに掲載された主要プレプリントを含む六本の原稿として公開され、まだ独立した検証は受けていない。University of HamburgのPaul Wedrichは「詳細を見始めたばかりだ」と述べ、構成の一つは形式言語Leanで検証済みのようだと付け加えた。"
               },
               {
                 "t": "p",
-                "x": "個々の情動成分を操作すると、生成される動画の内容を予測可能で人間が解釈できる形で誘導できる。神経レベルでは、MLLM-derived（MLLM由来）の情動空間が、高次の社会・情動領域（例えば側頭頭頂接合部）における人間のfMRI活動を予測し、その精度は従来の人間の自己報告評定に匹敵するか上回る。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-                "cap": "Fig. 6: モデル由来の情動表現と人間が評定した情動表現の神経的整合。"
-              },
-              {
-                "t": "p",
-                "x": "この結果は、MLLMsが抽象的な感情について生物学的に妥当で脳と整合した表現様式へ収束することを示し、人工的な社会知能のための枠組みを築くものだ。"
+                "x": "ある論文は無限個の空間族を構成し、それぞれが標準的な4D球面に写せることを証明したうえで、Khovanovホモロジーを用いてそれらが通常の球面ではないことを示す。StanfordのCiprian Manolescuは新しいアイデアに「興奮している」と語る。Natureの取材では、Anthropicの数学者Levent Alpögeも同様の結果を得たが、オンラインで公開しないことを選んだという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "多模态AI模型\n趋同于类人情绪图谱",
-          "body": "基于对2,180段视频的1200万次判断，AI模型形成了与人类高度一致的情绪空间。",
-          "mini_headline": "AI趋同于人类情绪图谱",
+          "headline": "OpenAI称AI推翻\n4D Poincaré猜想",
+          "body": "OpenAI称模型推翻了光滑4D Poincaré猜想，但拓扑学家才刚开始验证。",
+          "mini_headline": "OpenAI的4D Poincaré主张",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-                "cap": "Fig. 1：实验与分析流程概览。"
+                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+                "cap": "OpenAI的一个人工智能模型构造出无穷多个4D空间，它们无法在不产生任何扭结的情况下彼此映射"
               },
               {
                 "t": "p",
-                "x": "人工智能系统能否以类似人类的方式表征抽象概念，是可信AI的核心问题。作者通过对机器行为进行大规模、无标签的分析，揭示了大语言模型（LLMs）和多模态LLM（MLLMs）中涌现的情感几何结构。"
+                "x": "OpenAI于12月4日宣布，已证明广义Poincaré猜想不成立。该公司称，已证明四维球面存在无穷多种不同的存在方式：其AI模型构造出无穷多个4D空间，这些空间虽呈球形，却无法在不产生扭结的情况下彼此映射。若得到确认，这一证明将为持续一个多世纪的传奇画上句号。"
               },
               {
                 "t": "p",
-                "x": "他们基于对2,180段可唤起情绪的视频所作的超过1200万次三元组“找不同”（triplet odd-one-out）判断，推导出30维（30-dimensional）嵌入，揭示了一种兼具类别式组织与连续情感维度的几何结构。该结构在34个情绪类别和14个情感维度上与人类评分呈现强烈的选择性相关，调和了情感科学中长期存在的“类别还是维度”之争。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-                "cap": "Fig. 3：在推导出的嵌入中出现了类似人类的情绪类别和情感维度。"
+                "x": "研究成果以六份手稿的形式发布，其中主预印本发布在alphaXiv上，尚未经过独立验证。University of Hamburg的Paul Wedrich表示：“我们才刚开始研究细节。”他补充说，其中一个构造似乎已在形式语言Lean中得到验证。"
               },
               {
                 "t": "p",
-                "x": "操纵单个情感成分，可以以可预测、可被人类解读的方式引导生成的视频内容。在神经层面，MLLM-derived（源自MLLM的）情感空间能够预测人类在高级社会—情绪脑区（例如颞顶联合区）的fMRI活动，准确度与传统的人类自我报告评分相当甚至更高。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-                "cap": "Fig. 6：模型推导的情感表征与人类评定的情感表征之间的神经对齐。"
-              },
-              {
-                "t": "p",
-                "x": "研究结果表明，MLLMs会收敛到一种在生物学上合理、与大脑对齐的抽象情绪表征方案，为人工社会智能建立了框架。"
+                "x": "其中一篇论文构造了一个无穷空间族，证明每个空间都可映射到标准4D球面，再利用Khovanov同调证明它们并非普通球面。Stanford的Ciprian Manolescu说，他对这些新想法感到“兴奋”。Nature获悉，Anthropic的数学家Levent Alpöge也得到了类似结果，但选择不在网上发布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI multimodal converge en\nun mapa emocional humano",
-          "body": "Con 12 millones de juicios sobre 2,180 videos, los modelos AI formaron un espacio emocional afín al humano.",
-          "mini_headline": "La AI converge en el mapa emocional humano",
+          "headline": "OpenAI dice que una AI refutó\nla conjetura de Poincaré en 4D",
+          "body": "OpenAI dice que un modelo refutó la conjetura suave de Poincaré en 4D, pero los topólogos apenas empiezan a revisarlo.",
+          "mini_headline": "La tesis de OpenAI sobre Poincaré en 4D",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
-                "cap": "Fig. 1: Panorama del flujo experimental y analítico."
+                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+                "cap": "Un modelo de inteligencia artificial de OpenAI construyó infinitos espacios 4D que no pueden transformarse unos en otros sin que aparezca ningún pliegue"
               },
               {
                 "t": "p",
-                "x": "Que los sistemas de inteligencia artificial representen conceptos abstractos de forma similar a la humana es central para una AI confiable. Los autores muestran la geometría afectiva emergente en los grandes modelos de lenguaje (LLMs) y los LLM multimodales (MLLMs) mediante un análisis a gran escala y sin etiquetas del comportamiento de las máquinas."
+                "x": "OpenAI anunció el 4 de diciembre que había demostrado que la conjetura de Poincaré generalizada es falsa. Afirma haber mostrado que existen infinitas formas distintas de que exista una esfera de cuatro dimensiones: su modelo de AI construyó infinitos espacios 4D que, aunque tienen forma esférica, no pueden transformarse unos en otros sin que aparezca algún pliegue. Si se confirma, la demostración cerraría una saga de más de un siglo."
               },
               {
                 "t": "p",
-                "x": "A partir de embeddings de 30 dimensiones (30-dimensional) derivados de más de 12 millones de juicios triádicos de elección del elemento discordante (odd-one-out) sobre 2,180 videos de carga emocional, revelan una geometría que combina una organización categórica con dimensiones afectivas continuas. Esta estructura muestra fuertes correlaciones selectivas con las valoraciones humanas en 34 categorías emocionales y 14 dimensiones afectivas, y concilia el antiguo debate entre categorías y dimensiones en la ciencia afectiva."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
-                "cap": "Fig. 3: En los embeddings derivados surgen categorías emocionales y dimensiones afectivas similares a las humanas."
+                "x": "Los resultados se publicaron en seis manuscritos, con un preprint principal en alphaXiv, y aún no se han verificado de forma independiente. «Apenas hemos empezado a mirar los detalles», dice Paul Wedrich, de la University of Hamburg, que añade que una de las construcciones parece haber sido verificada en el lenguaje formal Lean."
               },
               {
                 "t": "p",
-                "x": "Manipular componentes afectivos individuales permite orientar el contenido de video generado de manera predecible e interpretable para las personas. En el plano neural, el espacio afectivo MLLM-derived (derivado del MLLM) predice la actividad de fMRI humana en regiones socioemocionales de alto nivel (por ejemplo, la unión temporoparietal) con una precisión igual o superior a la de las valoraciones tradicionales de autoinforme humano."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
-                "cap": "Fig. 6: Alineamiento neural de las representaciones afectivas derivadas del modelo y las valoradas por humanos."
-              },
-              {
-                "t": "p",
-                "x": "Los hallazgos muestran que los MLLMs convergen hacia un esquema de representación de la emoción abstracta biológicamente plausible y alineado con el cerebro, lo que establece un marco para la inteligencia social artificial."
+                "x": "Uno de los artículos construye una familia infinita de espacios, demuestra que cada uno puede transformarse en una esfera 4D estándar y luego usa la homología de Khovanov para mostrar que no son esferas ordinarias. Ciprian Manolescu, de Stanford, dice estar «entusiasmado» con las nuevas ideas. Nature ha sabido que Levent Alpöge, matemático de Anthropic, obtuvo resultados similares, pero optó por no publicarlos en línea."
               }
             ]
           }
@@ -425,321 +285,281 @@
       }
     },
     {
-      "id": "stanford-chatgpt-break-loneliness",
+      "id": "sciam-dwarf-planet-llm",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ChatGPT 2주 끊자\n실험서 외로움 줄었다",
-      "body": "Stanford 실험서 AI를 2주 끊은 이들은 덜 외롭고 대면 교류도 늘었다.",
-      "mini_headline": "ChatGPT 끊으니 외로움 줄어",
+      "headline": "아마추어와 AI가\n숨은 왜행성 후보 발견",
+      "body": "엔지니어들이 Claude로 관측 데이터를 뒤져 미확인 왜행성 후보를 찾았다.",
+      "mini_headline": "AI가 찾은 왜행성 후보",
       "tool": "Science",
-      "source": "PsyPost",
-      "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
-      "accent": "#0070f3",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+      "accent": "#3b6bff",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-            "cap": "[Adobe Stock]"
+            "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+            "cap": "태양계 바깥을 떠도는 어두운 왜행성 상상도."
           },
           {
             "t": "p",
-            "x": "arXiv에 사전 공개 논문(preprint)으로 올라온 새 실험 결과, ChatGPT 같은 AI 어시스턴트를 2주간 쉰 정기 이용자들은 외로움을 덜 느꼈고 더 많은 사람을 직접 만났다. 외로움이 줄어든 효과는 AI를 다시 쓰기 시작하고 2주가 지나도 남아 있었다."
+            "x": "Anthropic의 Claude를 쓴 아마추어 천문학자들이 공개 망원경 이미지 아카이브에서 왜행성일 수 있는 천체를 찾았다고 밝혔다. 소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor, AI 연구자 Will DePue가 2025년 4월과 5월의 초기 Vera C. Rubin Observatory 데이터에서 이 후보를 발견했다."
           },
           {
             "t": "p",
-            "x": "Stanford 주도(Stanford-led)로, Stanford의 Diyi Yang이 이끄는 SALT Lab의 제1저자 Dora Zhao가 Oxford, Carnegie Mellon 동료들과 함께 진행한 연구다. 연구진은 2026년 5월부터 7월까지 미국 기반(U.S.-based) ChatGPT 이용자 625명을 모았다. 306명은 14일, 대조군 319명은 하루 동안 AI를 끊었다. AI 웹사이트 36곳을 막는 Chrome 확장 프로그램이 이를 강제했다. 84.4%는 주된 용도로 생산성을 꼽았다."
+            "x": "연구팀은 상용 AI 모델로 코드를 짜 은하면 근처 붐비는 영역에서 느리게 움직이는 천체를 찾았다. 가능한 궤도 약 500억 개를 이전 관측의 보관 이미지와 맞춰 보며 검출도 확인했다. Rubin의 Mario Jurić는 데이터를 Rubin 검증 시스템에 돌려 본 뒤 이 천체가 실재할 가능성이 높다고 말한다."
           },
           {
             "t": "p",
-            "x": "2주 그룹은 외로움이 더 많이 줄었고(약 0.10 표준편차) 사회적 지지는 커졌으며 대면(in-person) 접촉도 늘었다. 근무 시간은 유의하게 달라지지 않았다. Zhao는 “우리가 관찰한 효과는 평균적으로 비교적 크지 않다”고 짚었다. 후속 조사에서는 격차가 약 0.16 표준편차까지 벌어졌다."
-          },
-          {
-            "t": "p",
-            "x": "한계도 있다. 동료 심사를 거치지 않은 사전 공개 논문이고 중도 탈락도 고르지 않았으며, 참가비 일부는 OpenAI Mental Health Grant에서 나왔다. 저자들은 AI 시스템이 혼자 과제를 끝내 주기보다 사람끼리 협업하도록 돕게 설계하자고 제안한다."
+            "x": "밝기로 추정한 지름은 약 590킬로미터이고, 궤도는 태양에서 천문단위로 32에서 79 사이에 걸친다. 국제천문연맹의 공식 인정은 아직 받지 못했다. Harvard의 Matthew Holman은 Claude가 자신이 만든 오픈소스 도구를 썼을 것이라고 본다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A two-week ChatGPT break\neased loneliness in a trial",
-          "body": "In a Stanford-led preprint trial, users who quit AI for two weeks felt less lonely and socialized more in person.",
-          "mini_headline": "ChatGPT break eases loneliness",
+          "headline": "Amateurs and AI spot a\npossible hidden dwarf planet",
+          "body": "A software engineer's team used Claude to sift survey data and found a dwarf planet candidate awaiting confirmation.",
+          "mini_headline": "AI helps spot a dwarf planet",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-                "cap": "[Adobe Stock]"
+                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+                "cap": "This artist’s concept shows a shadowy dwarf planet adrift in the outer reaches of the solar system."
               },
               {
                 "t": "p",
-                "x": "Taking a two-week break from AI assistants such as ChatGPT led regular users to feel less lonely and interact with more people in person, according to a new experiment posted as a preprint on arXiv. That drop in loneliness persisted two weeks after participants resumed using AI."
+                "x": "Amateur astronomers using Anthropic’s Claude say they’ve found a potential dwarf planet in public archives of telescope images. Software engineers Joshua Wolk and Luke Farritor, working with AI researcher Will DePue, discovered the candidate in early Vera C. Rubin Observatory data from April and May 2025."
               },
               {
                 "t": "p",
-                "x": "Lead author Dora Zhao, in Diyi Yang's SALT Lab at Stanford, worked with colleagues at Oxford and Carnegie Mellon. Between May and July 2026 they recruited 625 U.S.-based ChatGPT users; 306 abstained for 14 days and 319 controls for one day, enforced by a Chrome extension blocking 36 AI websites. 84.4 percent named productivity as their primary use."
+                "x": "The team used the commercial AI models to write code to search the data for slow-moving objects in a crowded region near the galactic plane, then confirmed the detection by matching roughly 50 billion potential orbits to archived images from earlier surveys. Rubin’s Mario Jurić ran the data through Rubin’s verification systems and says the object is probably real."
               },
               {
                 "t": "p",
-                "x": "The two-week group reported a larger decline in loneliness (about 0.10 standard deviations), stronger social support and more in-person contact; work hours did not differ significantly. “The effects we observe are relatively modest on average,” Zhao noted. At follow-up the gap reached roughly 0.16 standard deviations."
-              },
-              {
-                "t": "p",
-                "x": "Caveats: the study is an unreviewed preprint, dropout was uneven, and payments were funded in part by an OpenAI Mental Health Grant. The authors suggest designing AI systems to support human collaboration rather than solo task completion."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "ChatGPT 2주 끊자\n실험서 외로움 줄었다",
-          "body": "Stanford 실험서 AI를 2주 끊은 이들은 덜 외롭고 대면 교류도 늘었다.",
-          "mini_headline": "ChatGPT 끊으니 외로움 줄어",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-                "cap": "[Adobe Stock]"
-              },
-              {
-                "t": "p",
-                "x": "arXiv에 사전 공개 논문(preprint)으로 올라온 새 실험 결과, ChatGPT 같은 AI 어시스턴트를 2주간 쉰 정기 이용자들은 외로움을 덜 느꼈고 더 많은 사람을 직접 만났다. 외로움이 줄어든 효과는 AI를 다시 쓰기 시작하고 2주가 지나도 남아 있었다."
-              },
-              {
-                "t": "p",
-                "x": "Stanford 주도(Stanford-led)로, Stanford의 Diyi Yang이 이끄는 SALT Lab의 제1저자 Dora Zhao가 Oxford, Carnegie Mellon 동료들과 함께 진행한 연구다. 연구진은 2026년 5월부터 7월까지 미국 기반(U.S.-based) ChatGPT 이용자 625명을 모았다. 306명은 14일, 대조군 319명은 하루 동안 AI를 끊었다. AI 웹사이트 36곳을 막는 Chrome 확장 프로그램이 이를 강제했다. 84.4%는 주된 용도로 생산성을 꼽았다."
-              },
-              {
-                "t": "p",
-                "x": "2주 그룹은 외로움이 더 많이 줄었고(약 0.10 표준편차) 사회적 지지는 커졌으며 대면(in-person) 접촉도 늘었다. 근무 시간은 유의하게 달라지지 않았다. Zhao는 “우리가 관찰한 효과는 평균적으로 비교적 크지 않다”고 짚었다. 후속 조사에서는 격차가 약 0.16 표준편차까지 벌어졌다."
-              },
-              {
-                "t": "p",
-                "x": "한계도 있다. 동료 심사를 거치지 않은 사전 공개 논문이고 중도 탈락도 고르지 않았으며, 참가비 일부는 OpenAI Mental Health Grant에서 나왔다. 저자들은 AI 시스템이 혼자 과제를 끝내 주기보다 사람끼리 협업하도록 돕게 설계하자고 제안한다."
+                "x": "Judging from its brightness, it is about 590 kilometers across, and its orbit ranges between 32 and 79 astronomical units from the sun. It has yet to be formally recognized by the International Astronomical Union. Harvard’s Matthew Holman says Claude likely used open-source tools he built himself."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChatGPTを2週間断つと\n試験で孤独感が和らいだ",
-          "body": "Stanford主導の試験で、AIを2週間断った利用者は孤独感が減り対面交流が増えた。",
-          "mini_headline": "ChatGPT断ちで孤独感が軽減",
+          "headline": "アマチュアとAIが\n隠れた準惑星候補を発見",
+          "body": "ソフトウェア技術者のチームがClaudeでデータを調べ、確認待ちの準惑星候補を見つけた。",
+          "mini_headline": "AIが準惑星候補を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-                "cap": "[Adobe Stock]"
+                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+                "cap": "太陽系の外縁を漂う暗い準惑星の想像図。"
               },
               {
                 "t": "p",
-                "x": "arXivにプレプリントとして公開された新たな実験によると、ChatGPTなどのAIアシスタントを2週間休むと、日常的な利用者は孤独感が薄れ、より多くの人と対面で交流するようになった。この孤独感の低下は、参加者がAIの利用を再開してから2週間後も続いていた。"
+                "x": "AnthropicのClaudeを使うアマチュア天文家たちが、公開されている望遠鏡画像のアーカイブから準惑星の可能性がある天体を見つけたと発表した。ソフトウェア技術者のJoshua WolkとLuke Farritorは、AI研究者Will DePueと協力し、2025年4月と5月のVera C. Rubin Observatoryの初期データからこの候補を発見した。"
               },
               {
                 "t": "p",
-                "x": "Stanford主導（Stanford-led）の研究で、StanfordのDiyi Yangが率いるSALT Labに所属する筆頭著者Dora Zhaoが、OxfordとCarnegie Mellonの研究者と共同で進めた。研究チームは2026年5月から7月にかけて、U.S.-based（米国在住）のChatGPT利用者625人を集めた。306人は14日間、対照群の319人は1日だけAIの利用を控え、AIウェブサイト36件をブロックするChrome拡張機能でこれを徹底した。84.4%は主な用途に生産性を挙げた。"
+                "x": "チームは商用AIモデルにコードを書かせ、銀河面近くの混み合った領域で動きの遅い天体をデータから探した。さらに約500億通りの軌道候補を過去の観測のアーカイブ画像と照合し、検出を確認した。RubinのMario JurićはデータをRubinの検証システムにかけ、天体はおそらく本物だと述べる。"
               },
               {
                 "t": "p",
-                "x": "2週間群では孤独感の低下がより大きく（約0.10標準偏差）、社会的支援が強まり、対面（in-person）での接触も増えた。労働時間に有意な差はなかった。Zhaoは「観察された効果は平均すると比較的控えめだ」と述べた。追跡調査では差が約0.16標準偏差に達した。"
-              },
-              {
-                "t": "p",
-                "x": "注意点もある。本研究は査読前のプレプリントで、脱落は均等ではなく、謝礼の一部はOpenAI Mental Health Grantで賄われた。著者らは、AIシステムを単独でのタスク完了ではなく、人と人との協働を支える形で設計することを提案している。"
+                "x": "明るさから判断すると直径は約590キロメートルで、軌道は太陽から32〜79天文単位の範囲にある。国際天文学連合による正式な認定はまだ受けていない。HarvardのMatthew Holmanは、Claudeは自身が作ったオープンソースのツールを使った可能性が高いと話す。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "停用ChatGPT两周\n试验中孤独感减轻",
-          "body": "在Stanford主导的预印本试验中，停用AI两周的用户孤独感下降，线下社交增多。",
-          "mini_headline": "停用ChatGPT缓解孤独",
+          "headline": "业余爱好者与AI\n发现疑似隐藏矮行星",
+          "body": "一名软件工程师的团队用Claude筛查巡天数据，发现一颗待确认的矮行星候选体。",
+          "mini_headline": "AI助力发现矮行星",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-                "cap": "[Adobe Stock]"
+                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+                "cap": "艺术家构想图：一颗昏暗的矮行星漂浮在太阳系外缘。"
               },
               {
                 "t": "p",
-                "x": "根据一项以预印本形式发布在arXiv上的新实验，暂停使用ChatGPT等AI助手两周后，经常使用的用户感到不那么孤独，并与更多人线下交往。参与者恢复使用AI两周后，孤独感的下降依然持续。"
+                "x": "使用Anthropic旗下Claude的业余天文学家称，他们在公开的望远镜图像档案中发现了一颗可能的矮行星。软件工程师Joshua Wolk和Luke Farritor与AI研究员Will DePue合作，在Vera C. Rubin Observatory于2025年4月和5月获得的早期数据中发现了这颗候选天体。"
               },
               {
                 "t": "p",
-                "x": "这项由Stanford主导（Stanford-led）的研究由Stanford Diyi Yang的SALT Lab第一作者Dora Zhao与Oxford和Carnegie Mellon的同事共同完成。2026年5月至7月间，他们招募了625名U.S.-based（美国本土）ChatGPT用户；306人停用14天，319名对照组成员停用一天，并通过一个屏蔽36个AI网站的Chrome扩展程序强制执行。84.4%的人表示生产力是其主要用途。"
+                "x": "团队利用商用AI模型编写代码，在银河面附近一片拥挤区域的数据中搜索缓慢移动的天体，随后将约500亿条可能轨道与早期巡天的存档图像进行比对，确认了这一探测结果。Rubin的Mario Jurić用Rubin的验证系统处理了这些数据，并表示该天体很可能真实存在。"
               },
               {
                 "t": "p",
-                "x": "两周组报告的孤独感降幅更大（约0.10个标准差），社会支持更强，线下（in-person）接触也更多；工作时长没有显著差异。Zhao指出：“我们观察到的效应平均而言相对温和。”在随访时，差距达到约0.16个标准差。"
-              },
-              {
-                "t": "p",
-                "x": "需要注意的是：该研究是未经同行评审的预印本，退出情况不均衡，且部分报酬由OpenAI Mental Health Grant资助。作者建议，AI系统的设计应支持人与人之间的协作，而不是单独完成任务。"
+                "x": "根据亮度判断，它的直径约590公里，轨道距太阳32至79个天文单位。它尚未获得国际天文学联合会的正式认定。Harvard的Matthew Holman表示，Claude很可能使用了他本人开发的开源工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pausar ChatGPT dos semanas\nalivió la soledad en un ensayo",
-          "body": "En un ensayo de Stanford, quienes dejaron la AI dos semanas se sintieron menos solos y socializaron más en persona.",
-          "mini_headline": "Dejar ChatGPT alivia la soledad",
+          "headline": "Aficionados y una AI detectan\nun posible planeta enano oculto",
+          "body": "El equipo de un ingeniero de software usó Claude para revisar datos y halló un candidato a planeta enano sin confirmar.",
+          "mini_headline": "La AI ayuda a hallar un planeta enano",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-                "cap": "[Adobe Stock]"
+                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+                "cap": "Esta recreación artística muestra un oscuro planeta enano a la deriva en los confines del sistema solar."
               },
               {
                 "t": "p",
-                "x": "Tomarse un descanso de dos semanas de asistentes de AI como ChatGPT hizo que los usuarios habituales se sintieran menos solos e interactuaran en persona con más gente, según un nuevo experimento publicado como preprint en arXiv. Esa reducción de la soledad persistió dos semanas después de que los participantes volvieran a usar la AI."
+                "x": "Unos astrónomos aficionados que usan Claude, de Anthropic, afirman haber encontrado un posible planeta enano en archivos públicos de imágenes de telescopio. Los ingenieros de software Joshua Wolk y Luke Farritor, junto con el investigador de AI Will DePue, descubrieron el candidato en datos iniciales del Vera C. Rubin Observatory de abril y mayo de 2025."
               },
               {
                 "t": "p",
-                "x": "La autora principal, Dora Zhao, del SALT Lab de Diyi Yang en Stanford, trabajó con colegas de Oxford y Carnegie Mellon en este estudio dirigido por Stanford (Stanford-led). Entre mayo y julio de 2026 reclutaron a 625 usuarios de ChatGPT radicados en EE. UU. (U.S.-based); 306 se abstuvieron durante 14 días y 319 del grupo de control durante un día, con una extensión de Chrome que bloqueaba 36 sitios web de AI. El 84.4% señaló la productividad como su uso principal."
+                "x": "El equipo usó los modelos comerciales de AI para escribir código que buscara en los datos objetos de movimiento lento en una región concurrida cerca del plano galáctico, y luego confirmó la detección cotejando unos 50 mil millones de órbitas posibles con imágenes archivadas de sondeos anteriores. Mario Jurić, de Rubin, pasó los datos por los sistemas de verificación de Rubin y afirma que el objeto probablemente es real."
               },
               {
                 "t": "p",
-                "x": "El grupo de dos semanas registró una mayor disminución de la soledad (unas 0.10 desviaciones estándar), más apoyo social y más contacto en persona (in-person); las horas de trabajo no difirieron de forma significativa. “Los efectos que observamos son relativamente modestos en promedio”, señaló Zhao. En el seguimiento, la diferencia llegó a unas 0.16 desviaciones estándar."
+                "x": "A juzgar por su brillo, mide unos 590 kilómetros de diámetro, y su órbita oscila entre 32 y 79 unidades astronómicas del Sol. La Unión Astronómica Internacional aún no lo ha reconocido formalmente. Matthew Holman, de Harvard, dice que Claude probablemente usó herramientas de código abierto que él mismo creó."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "아마추어와 AI가\n숨은 왜행성 후보 발견",
+          "body": "엔지니어들이 Claude로 관측 데이터를 뒤져 미확인 왜행성 후보를 찾았다.",
+          "mini_headline": "AI가 찾은 왜행성 후보",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+                "cap": "태양계 바깥을 떠도는 어두운 왜행성 상상도."
               },
               {
                 "t": "p",
-                "x": "Advertencias: el estudio es un preprint sin revisión por pares, el abandono fue desigual y los pagos se financiaron en parte con una OpenAI Mental Health Grant. Los autores proponen diseñar sistemas de AI que apoyen la colaboración humana en lugar de la realización de tareas en solitario."
+                "x": "Anthropic의 Claude를 쓴 아마추어 천문학자들이 공개 망원경 이미지 아카이브에서 왜행성일 수 있는 천체를 찾았다고 밝혔다. 소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor, AI 연구자 Will DePue가 2025년 4월과 5월의 초기 Vera C. Rubin Observatory 데이터에서 이 후보를 발견했다."
+              },
+              {
+                "t": "p",
+                "x": "연구팀은 상용 AI 모델로 코드를 짜 은하면 근처 붐비는 영역에서 느리게 움직이는 천체를 찾았다. 가능한 궤도 약 500억 개를 이전 관측의 보관 이미지와 맞춰 보며 검출도 확인했다. Rubin의 Mario Jurić는 데이터를 Rubin 검증 시스템에 돌려 본 뒤 이 천체가 실재할 가능성이 높다고 말한다."
+              },
+              {
+                "t": "p",
+                "x": "밝기로 추정한 지름은 약 590킬로미터이고, 궤도는 태양에서 천문단위로 32에서 79 사이에 걸친다. 국제천문연맹의 공식 인정은 아직 받지 못했다. Harvard의 Matthew Holman은 Claude가 자신이 만든 오픈소스 도구를 썼을 것이라고 본다."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "ChatGPT 2주 끊자\n실험서 외로움 줄었다",
-          "body": "Stanford 주도 실험서 AI를 2주 끊자 덜 외롭고 대면 교류가 늘었다.",
-          "mini_headline": "ChatGPT 끊으니 외로움 줄어",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-                "cap": "[Adobe Stock]"
-              },
-              {
-                "t": "p",
-                "x": "arXiv에 사전 공개 논문(preprint)으로 올라온 새 실험에 따르면, ChatGPT 같은 AI 어시스턴트를 2주간 쉬자 정기 이용자들은 외로움을 덜 느꼈고 더 많은 사람과 직접 만났다. 이 외로움 감소는 참가자들이 AI를 다시 쓰기 시작한 뒤 2주가 지나서도 이어졌다."
-              },
-              {
-                "t": "p",
-                "x": "Stanford 주도(Stanford-led) 연구로, Stanford의 Diyi Yang이 이끄는 SALT Lab 소속 제1저자 Dora Zhao가 Oxford, Carnegie Mellon 동료들과 함께 진행했다. 연구진은 2026년 5월부터 7월까지 미국 기반(U.S.-based) ChatGPT 이용자 625명을 모집했다. 306명은 14일, 대조군 319명은 하루 동안 AI 사용을 끊었고, AI 웹사이트 36곳을 차단하는 Chrome 확장 프로그램으로 이를 강제했다. 84.4%는 생산성을 주된 용도로 꼽았다."
-              },
-              {
-                "t": "p",
-                "x": "2주 그룹은 외로움이 더 크게 줄었고(약 0.10 표준편차), 사회적 지지가 강해졌으며 대면(in-person) 접촉도 늘었다. 근무 시간에는 유의한 차이가 없었다. Zhao는 “우리가 관찰한 효과는 평균적으로 비교적 크지 않다”고 짚었다. 후속 조사에서 격차는 약 0.16 표준편차에 이르렀다."
-              },
-              {
-                "t": "p",
-                "x": "유의할 점도 있다. 이 연구는 동료 심사를 거치지 않은 사전 공개 논문이고, 중도 탈락이 고르지 않았으며, 참가비 일부는 OpenAI Mental Health Grant에서 나왔다. 저자들은 AI 시스템을 혼자 과제를 끝내는 쪽보다 사람 사이의 협업을 돕는 방향으로 설계하자고 제안한다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "ChatGPTを2週間断つと\n試験で孤独感が和らいだ",
-          "body": "Stanford主導の試験で、AIを2週間断った利用者は孤独感が減り対面交流が増えた。",
-          "mini_headline": "ChatGPT断ちで孤独感が軽減",
+          "headline": "アマチュアとAIが\n隠れた準惑星候補を発見",
+          "body": "ソフトウェア技術者のチームがClaudeでデータを調べ、確認待ちの準惑星候補を見つけた。",
+          "mini_headline": "AIが準惑星候補を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-                "cap": "[Adobe Stock]"
+                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+                "cap": "太陽系の外縁を漂う暗い準惑星の想像図。"
               },
               {
                 "t": "p",
-                "x": "arXivにプレプリントとして公開された新たな実験によると、ChatGPTなどのAIアシスタントを2週間休むと、日常的な利用者は孤独感が薄れ、より多くの人と対面で交流するようになった。この孤独感の低下は、参加者がAIの利用を再開してから2週間後も続いていた。"
+                "x": "AnthropicのClaudeを使うアマチュア天文家たちが、公開されている望遠鏡画像のアーカイブから準惑星の可能性がある天体を見つけたと発表した。ソフトウェア技術者のJoshua WolkとLuke Farritorは、AI研究者Will DePueと協力し、2025年4月と5月のVera C. Rubin Observatoryの初期データからこの候補を発見した。"
               },
               {
                 "t": "p",
-                "x": "Stanford主導（Stanford-led）の研究で、StanfordのDiyi Yangが率いるSALT Labに所属する筆頭著者Dora Zhaoが、OxfordとCarnegie Mellonの研究者と共同で進めた。研究チームは2026年5月から7月にかけて、U.S.-based（米国在住）のChatGPT利用者625人を集めた。306人は14日間、対照群の319人は1日だけAIの利用を控え、AIウェブサイト36件をブロックするChrome拡張機能でこれを徹底した。84.4%は主な用途に生産性を挙げた。"
+                "x": "チームは商用AIモデルにコードを書かせ、銀河面近くの混み合った領域で動きの遅い天体をデータから探した。さらに約500億通りの軌道候補を過去の観測のアーカイブ画像と照合し、検出を確認した。RubinのMario JurićはデータをRubinの検証システムにかけ、天体はおそらく本物だと述べる。"
               },
               {
                 "t": "p",
-                "x": "2週間群では孤独感の低下がより大きく（約0.10標準偏差）、社会的支援が強まり、対面（in-person）での接触も増えた。労働時間に有意な差はなかった。Zhaoは「観察された効果は平均すると比較的控えめだ」と述べた。追跡調査では差が約0.16標準偏差に達した。"
-              },
-              {
-                "t": "p",
-                "x": "注意点もある。本研究は査読前のプレプリントで、脱落は均等ではなく、謝礼の一部はOpenAI Mental Health Grantで賄われた。著者らは、AIシステムを単独でのタスク完了ではなく、人と人との協働を支える形で設計することを提案している。"
+                "x": "明るさから判断すると直径は約590キロメートルで、軌道は太陽から32〜79天文単位の範囲にある。国際天文学連合による正式な認定はまだ受けていない。HarvardのMatthew Holmanは、Claudeは自身が作ったオープンソースのツールを使った可能性が高いと話す。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "停用ChatGPT两周\n试验中孤独感减轻",
-          "body": "在Stanford主导的预印本试验中，停用AI两周的用户孤独感下降，线下社交增多。",
-          "mini_headline": "停用ChatGPT缓解孤独",
+          "headline": "业余爱好者与AI\n发现疑似隐藏矮行星",
+          "body": "一名软件工程师的团队用Claude筛查巡天数据，发现一颗待确认的矮行星候选体。",
+          "mini_headline": "AI助力发现矮行星",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-                "cap": "[Adobe Stock]"
+                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+                "cap": "艺术家构想图：一颗昏暗的矮行星漂浮在太阳系外缘。"
               },
               {
                 "t": "p",
-                "x": "根据一项以预印本形式发布在arXiv上的新实验，暂停使用ChatGPT等AI助手两周后，经常使用的用户感到不那么孤独，并与更多人线下交往。参与者恢复使用AI两周后，孤独感的下降依然持续。"
+                "x": "使用Anthropic旗下Claude的业余天文学家称，他们在公开的望远镜图像档案中发现了一颗可能的矮行星。软件工程师Joshua Wolk和Luke Farritor与AI研究员Will DePue合作，在Vera C. Rubin Observatory于2025年4月和5月获得的早期数据中发现了这颗候选天体。"
               },
               {
                 "t": "p",
-                "x": "这项由Stanford主导（Stanford-led）的研究由Stanford Diyi Yang的SALT Lab第一作者Dora Zhao与Oxford和Carnegie Mellon的同事共同完成。2026年5月至7月间，他们招募了625名U.S.-based（美国本土）ChatGPT用户；306人停用14天，319名对照组成员停用一天，并通过一个屏蔽36个AI网站的Chrome扩展程序强制执行。84.4%的人表示生产力是其主要用途。"
+                "x": "团队利用商用AI模型编写代码，在银河面附近一片拥挤区域的数据中搜索缓慢移动的天体，随后将约500亿条可能轨道与早期巡天的存档图像进行比对，确认了这一探测结果。Rubin的Mario Jurić用Rubin的验证系统处理了这些数据，并表示该天体很可能真实存在。"
               },
               {
                 "t": "p",
-                "x": "两周组报告的孤独感降幅更大（约0.10个标准差），社会支持更强，线下（in-person）接触也更多；工作时长没有显著差异。Zhao指出：“我们观察到的效应平均而言相对温和。”在随访时，差距达到约0.16个标准差。"
-              },
-              {
-                "t": "p",
-                "x": "需要注意的是：该研究是未经同行评审的预印本，退出情况不均衡，且部分报酬由OpenAI Mental Health Grant资助。作者建议，AI系统的设计应支持人与人之间的协作，而不是单独完成任务。"
+                "x": "根据亮度判断，它的直径约590公里，轨道距太阳32至79个天文单位。它尚未获得国际天文学联合会的正式认定。Harvard的Matthew Holman表示，Claude很可能使用了他本人开发的开源工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pausar ChatGPT dos semanas\nalivió la soledad en un ensayo",
-          "body": "En un ensayo de Stanford, quienes dejaron la AI dos semanas se sintieron menos solos y socializaron más en persona.",
-          "mini_headline": "Dejar ChatGPT alivia la soledad",
+          "headline": "Aficionados y una AI detectan\nun posible planeta enano oculto",
+          "body": "El equipo de un ingeniero de software usó Claude para revisar datos y halló un candidato a planeta enano sin confirmar.",
+          "mini_headline": "La AI ayuda a hallar un planeta enano",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
-                "cap": "[Adobe Stock]"
+                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+                "cap": "Esta recreación artística muestra un oscuro planeta enano a la deriva en los confines del sistema solar."
               },
               {
                 "t": "p",
-                "x": "Tomarse un descanso de dos semanas de asistentes de AI como ChatGPT hizo que los usuarios habituales se sintieran menos solos e interactuaran en persona con más gente, según un nuevo experimento publicado como preprint en arXiv. Esa reducción de la soledad persistió dos semanas después de que los participantes volvieran a usar la AI."
+                "x": "Unos astrónomos aficionados que usan Claude, de Anthropic, afirman haber encontrado un posible planeta enano en archivos públicos de imágenes de telescopio. Los ingenieros de software Joshua Wolk y Luke Farritor, junto con el investigador de AI Will DePue, descubrieron el candidato en datos iniciales del Vera C. Rubin Observatory de abril y mayo de 2025."
               },
               {
                 "t": "p",
-                "x": "La autora principal, Dora Zhao, del SALT Lab de Diyi Yang en Stanford, trabajó con colegas de Oxford y Carnegie Mellon en este estudio dirigido por Stanford (Stanford-led). Entre mayo y julio de 2026 reclutaron a 625 usuarios de ChatGPT radicados en EE. UU. (U.S.-based); 306 se abstuvieron durante 14 días y 319 del grupo de control durante un día, con una extensión de Chrome que bloqueaba 36 sitios web de AI. El 84.4% señaló la productividad como su uso principal."
+                "x": "El equipo usó los modelos comerciales de AI para escribir código que buscara en los datos objetos de movimiento lento en una región concurrida cerca del plano galáctico, y luego confirmó la detección cotejando unos 50 mil millones de órbitas posibles con imágenes archivadas de sondeos anteriores. Mario Jurić, de Rubin, pasó los datos por los sistemas de verificación de Rubin y afirma que el objeto probablemente es real."
               },
               {
                 "t": "p",
-                "x": "El grupo de dos semanas registró una mayor disminución de la soledad (unas 0.10 desviaciones estándar), más apoyo social y más contacto en persona (in-person); las horas de trabajo no difirieron de forma significativa. “Los efectos que observamos son relativamente modestos en promedio”, señaló Zhao. En el seguimiento, la diferencia llegó a unas 0.16 desviaciones estándar."
+                "x": "A juzgar por su brillo, mide unos 590 kilómetros de diámetro, y su órbita oscila entre 32 y 79 unidades astronómicas del Sol. La Unión Astronómica Internacional aún no lo ha reconocido formalmente. Matthew Holman, de Harvard, dice que Claude probablemente usó herramientas de código abierto que él mismo creó."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "아마추어와 AI가\n숨은 왜행성 후보 발견",
+          "body": "엔지니어 팀이 Claude로 관측 데이터를 뒤져 확인 전인 왜행성 후보를 찾았다.",
+          "mini_headline": "AI가 찾은 왜행성 후보",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+                "cap": "태양계 바깥쪽을 떠도는 어두운 왜행성을 그린 상상도."
               },
               {
                 "t": "p",
-                "x": "Advertencias: el estudio es un preprint sin revisión por pares, el abandono fue desigual y los pagos se financiaron en parte con una OpenAI Mental Health Grant. Los autores proponen diseñar sistemas de AI que apoyen la colaboración humana en lugar de la realización de tareas en solitario."
+                "x": "Anthropic의 Claude를 활용한 아마추어 천문학자들이 공개된 망원경 이미지 아카이브에서 왜행성일 가능성이 있는 천체를 찾았다고 밝혔다. 소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor는 AI 연구자 Will DePue와 함께 2025년 4월과 5월의 초기 Vera C. Rubin Observatory 데이터에서 이 후보를 발견했다."
+              },
+              {
+                "t": "p",
+                "x": "연구팀은 상용 AI 모델로 코드를 작성해 은하면 근처의 붐비는 영역에서 느리게 움직이는 천체를 찾았고, 약 500억 개의 가능한 궤도를 이전 관측의 보관 이미지와 대조해 검출을 확인했다. Rubin의 Mario Jurić는 데이터를 Rubin의 검증 시스템에 돌려 본 뒤 이 천체가 실재할 가능성이 높다고 말한다."
+              },
+              {
+                "t": "p",
+                "x": "밝기로 보면 지름은 약 590킬로미터이고, 궤도는 태양으로부터 천문단위로 32에서 79 사이에 걸쳐 있다. 아직 국제천문연맹의 공식 인정은 받지 않았다. Harvard의 Matthew Holman은 Claude가 자신이 직접 만든 오픈소스 도구를 썼을 것이라고 말한다."
               }
             ]
           }
@@ -747,471 +567,165 @@
       }
     },
     {
-      "id": "skoltech-palladium-massspec",
+      "id": "mit-qm-rl-atom-cooling",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI가 질량 스펙트럼서\n반응 속 팔라듐을 골라낸다",
-      "body": "신경망이 ROC AUC 0.99로 10 nM 농도의 팔라듐까지 8배 빨리 찾는다.",
-      "mini_headline": "AI, 스펙트럼 속 팔라듐 포착",
+      "headline": "신경망이 FPGA에서\n원자를 실시간 냉각",
+      "body": "MIT·Quantum Machines 강화학습이 7.3 µs 루프로 원자를 식혔다.",
+      "mini_headline": "신경망이 단일 원자를 냉각",
       "tool": "Science",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-            "cap": "고해상도 질량 분석 데이터를 그래프 기반 동위원소 분리(deisotoping) 알고리즘으로 처리하고 나면 신경망이 원소를 식별한다. 출처: Nature Communications (2026)."
-          },
-          {
-            "t": "p",
-            "x": "Skoltech과 Zelinsky Institute of Organic Chemistry 연구진이 질량 분석 데이터에서 팔라듐 함유(palladium-containing) 이온을 자동으로 찾아내는 알고리즘을 만들었다. 팔라듐은 동위원소가 여섯 가지라 피크 묶음이 서로 겹치고, 가려내기가 까다롭다. Pavel Gurevich는 “손으로 골라내려면 상당한 전문성과 인력이 든다”며 “신경망을 훈련해 질량 스펙트럼에서 팔라듐을 자동으로 찾게 했다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "그래프 기반 알고리즘이 먼저 다중 전하 이온까지 포함해 스펙트럼을 개별 이온으로 쪼갠다. 연구팀이 앞서 쓰던 머신러닝 방법은 단일 전하 이온만 다뤘고 느렸다. 시뮬레이션 스펙트럼으로 시험하자 새 알고리즘은 약 8배(8x) 빨랐고 정확도도 훨씬 높았다. 그다음 어느 이온에 팔라듐이 들었는지 신경망이 예측한다."
-          },
-          {
-            "t": "p",
-            "x": "실제 실험 스펙트럼에서는 최고 모델이 ROC AUC 0.99를 냈다. 리터당 10나노몰(10 nM)의 낮은 농도에서도 팔라듐을 잡아냈고, 요오드화칼륨을 쓴 반응에서 팔라듐 함유 화학종을 추적했다. 연구 결과는 Nature Communications에 실렸다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "AI picks out palladium\nin reaction mass spectra",
-          "body": "Neural nets flag palladium-containing ions in mass spectra at 0.99 ROC AUC, down to 10 nM, about 8x faster than before.",
-          "mini_headline": "AI spots palladium in spectra",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-                "cap": "High-resolution mass spectrometry data are processed by a graph-based deisotoping algorithm, followed by a neural network that identifies elements. Credit: Nature Communications (2026)."
-              },
-              {
-                "t": "p",
-                "x": "Researchers from Skoltech and the Zelinsky Institute of Organic Chemistry developed an algorithm that automatically finds palladium-containing ions in mass spectrometry data. Palladium's six isotopes produce overlapping peak groups that are hard to pick out. “Picking them out by hand takes considerable expertise and human effort,” said Pavel Gurevich. “We trained a neural network to find palladium in mass spectra automatically.”"
-              },
-              {
-                "t": "p",
-                "x": "A graph-based algorithm first separates the spectrum into individual ions, including multiply charged ones; the team's earlier machine-learning method handled only singly charged ions and ran slowly. In tests on simulated spectra, the new algorithm was about eight times faster and considerably more accurate. A neural network then predicts which ions contain palladium."
-              },
-              {
-                "t": "p",
-                "x": "On real experimental spectra, the best-performing models achieved a ROC AUC of 0.99. The method detected palladium at concentrations as low as 10 nanomoles per liter and tracked palladium-containing species during a reaction featuring potassium iodide. The study appears in Nature Communications."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "AI가 질량 스펙트럼서\n반응 속 팔라듐을 골라낸다",
-          "body": "신경망이 ROC AUC 0.99로 10 nM 농도의 팔라듐까지 8배 빨리 찾는다.",
-          "mini_headline": "AI, 스펙트럼 속 팔라듐 포착",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-                "cap": "고해상도 질량 분석 데이터를 그래프 기반 동위원소 분리(deisotoping) 알고리즘으로 처리하고 나면 신경망이 원소를 식별한다. 출처: Nature Communications (2026)."
-              },
-              {
-                "t": "p",
-                "x": "Skoltech과 Zelinsky Institute of Organic Chemistry 연구진이 질량 분석 데이터에서 팔라듐 함유(palladium-containing) 이온을 자동으로 찾아내는 알고리즘을 만들었다. 팔라듐은 동위원소가 여섯 가지라 피크 묶음이 서로 겹치고, 가려내기가 까다롭다. Pavel Gurevich는 “손으로 골라내려면 상당한 전문성과 인력이 든다”며 “신경망을 훈련해 질량 스펙트럼에서 팔라듐을 자동으로 찾게 했다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "그래프 기반 알고리즘이 먼저 다중 전하 이온까지 포함해 스펙트럼을 개별 이온으로 쪼갠다. 연구팀이 앞서 쓰던 머신러닝 방법은 단일 전하 이온만 다뤘고 느렸다. 시뮬레이션 스펙트럼으로 시험하자 새 알고리즘은 약 8배(8x) 빨랐고 정확도도 훨씬 높았다. 그다음 어느 이온에 팔라듐이 들었는지 신경망이 예측한다."
-              },
-              {
-                "t": "p",
-                "x": "실제 실험 스펙트럼에서는 최고 모델이 ROC AUC 0.99를 냈다. 리터당 10나노몰(10 nM)의 낮은 농도에서도 팔라듐을 잡아냈고, 요오드화칼륨을 쓴 반응에서 팔라듐 함유 화학종을 추적했다. 연구 결과는 Nature Communications에 실렸다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIが質量スペクトルで\n反応中のパラジウムを特定",
-          "body": "ニューラルネットがパラジウムをROC AUC 0.99、10 nMまで8倍速く検出する。",
-          "mini_headline": "AIがスペクトル中のパラジウムを検出",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-                "cap": "高分解能質量分析データをグラフベースの脱同位体化アルゴリズムで処理し、その後ニューラルネットワークが元素を識別する。出典：Nature Communications (2026)。"
-              },
-              {
-                "t": "p",
-                "x": "SkoltechとZelinsky Institute of Organic Chemistryの研究者は、質量分析データからパラジウム含有（palladium-containing）イオンを自動で見つけるアルゴリズムを開発した。パラジウムには六つの同位体があり、重なり合うピーク群が生じるため見分けにくい。Pavel Gurevichは「手作業で拾い出すにはかなりの専門知識と人手がかかる」と述べ、「質量スペクトル中のパラジウムを自動で見つけるようニューラルネットワークを訓練した」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "まずグラフベースのアルゴリズムが、多価イオンも含めてスペクトルを個々のイオンに分離する。チームが以前に開発した機械学習手法は単一電荷のイオンしか扱えず、処理も遅かった。シミュレーションしたスペクトルでの試験では、新アルゴリズムは約8倍（8x）速く、精度も大幅に高かった。続いてニューラルネットワークが、どのイオンにパラジウムが含まれるかを予測する。"
-              },
-              {
-                "t": "p",
-                "x": "実際の実験スペクトルでは、最も性能の高いモデルがROC AUC 0.99を達成した。この手法はリットルあたり10ナノモル（10 nM）という低濃度のパラジウムまで検出し、ヨウ化カリウムを用いた反応の過程でパラジウム含有種を追跡した。研究はNature Communicationsに掲載された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI从反应质谱中\n挑出含钯离子",
-          "body": "神经网络以0.99的ROC AUC识别质谱中的含钯离子，检测低至10 nM，约快8倍。",
-          "mini_headline": "AI识别谱图中的钯",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-                "cap": "高分辨率质谱数据先经基于图的去同位素算法处理，再由神经网络识别元素。来源：Nature Communications (2026)。"
-              },
-              {
-                "t": "p",
-                "x": "Skoltech与Zelinsky Institute of Organic Chemistry的研究人员开发了一种算法，可在质谱数据中自动找出含钯（palladium-containing）离子。钯有六种同位素，会形成相互重叠、难以分辨的峰簇。Pavel Gurevich表示：“靠人工挑出它们需要相当多的专业知识和人力。”“我们训练了一个神经网络，让它自动在质谱中找到钯。”"
-              },
-              {
-                "t": "p",
-                "x": "基于图的算法首先将谱图分离为单个离子，包括多电荷离子；该团队此前的机器学习方法只能处理单电荷离子，且运行缓慢。在模拟谱图测试中，新算法快了约8倍（8x），准确度也明显更高。随后，神经网络预测哪些离子含钯。"
-              },
-              {
-                "t": "p",
-                "x": "在真实实验谱图上，表现最好的模型ROC AUC达到0.99。该方法可检测低至每升10纳摩尔（10 nM）的钯，并在一个使用碘化钾的反应中追踪了含钯物种。该研究发表于Nature Communications。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI detecta paladio en los\nespectros de masas de reacción",
-          "body": "Redes neuronales detectan iones con paladio con un ROC AUC de 0.99, hasta 10 nM, unas 8 veces más rápido que antes.",
-          "mini_headline": "La AI detecta paladio en espectros",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-                "cap": "Los datos de espectrometría de masas de alta resolución se procesan con un algoritmo de desisotopado basado en grafos y luego una red neuronal identifica los elementos. Crédito: Nature Communications (2026)."
-              },
-              {
-                "t": "p",
-                "x": "Investigadores de Skoltech y del Zelinsky Institute of Organic Chemistry desarrollaron un algoritmo que encuentra automáticamente iones con paladio (palladium-containing) en datos de espectrometría de masas. Los seis isótopos del paladio producen grupos de picos superpuestos difíciles de distinguir. “Identificarlos a mano exige mucha experiencia y esfuerzo humano”, dijo Pavel Gurevich. “Entrenamos una red neuronal para encontrar paladio en espectros de masas de forma automática”."
-              },
-              {
-                "t": "p",
-                "x": "Primero, un algoritmo basado en grafos separa el espectro en iones individuales, incluidos los de carga múltiple; el método de aprendizaje automático anterior del equipo solo manejaba iones de carga única y era lento. En pruebas con espectros simulados, el nuevo algoritmo fue unas ocho veces más rápido (8x) y bastante más preciso. Después, una red neuronal predice qué iones contienen paladio."
-              },
-              {
-                "t": "p",
-                "x": "En espectros experimentales reales, los mejores modelos alcanzaron un ROC AUC de 0.99. El método detectó paladio en concentraciones de apenas 10 nanomoles por litro (10 nM) y siguió las especies con paladio durante una reacción con yoduro de potasio. El estudio se publica en Nature Communications."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "AI가 질량 스펙트럼서\n반응 속 팔라듐을 골라낸다",
-          "body": "신경망이 팔라듐을 ROC AUC 0.99, 10 nM까지 8배 빠르게 찾는다.",
-          "mini_headline": "AI, 스펙트럼 속 팔라듐 포착",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-                "cap": "고해상도 질량 분석 데이터를 그래프 기반 동위원소 분리(deisotoping) 알고리즘으로 처리한 뒤, 신경망이 원소를 식별한다. 출처: Nature Communications (2026)."
-              },
-              {
-                "t": "p",
-                "x": "Skoltech과 Zelinsky Institute of Organic Chemistry 연구진이 질량 분석 데이터에서 팔라듐 함유(palladium-containing) 이온을 자동으로 찾는 알고리즘을 개발했다. 팔라듐에는 동위원소가 여섯 가지 있어 서로 겹치는 피크 묶음이 생기고, 이를 가려내기가 어렵다. Pavel Gurevich는 “손으로 골라내려면 상당한 전문성과 인력이 든다”며 “신경망을 훈련해 질량 스펙트럼에서 팔라듐을 자동으로 찾게 했다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "먼저 그래프 기반 알고리즘이 다중 전하 이온을 포함해 스펙트럼을 개별 이온으로 나눈다. 연구팀의 이전 머신러닝 방법은 단일 전하 이온만 다룰 수 있었고 속도도 느렸다. 시뮬레이션 스펙트럼 시험에서 새 알고리즘은 약 8배(8x) 빨랐고 정확도도 크게 높았다. 이어 신경망이 어떤 이온에 팔라듐이 들어 있는지 예측한다."
-              },
-              {
-                "t": "p",
-                "x": "실제 실험 스펙트럼에서 가장 성능이 좋은 모델은 ROC AUC 0.99를 기록했다. 이 방법은 리터당 10나노몰(10 nM)이라는 낮은 농도의 팔라듐까지 검출했고, 요오드화칼륨이 쓰인 반응에서 팔라듐 함유 화학종을 추적했다. 연구는 Nature Communications에 실렸다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIが質量スペクトルで\n反応中のパラジウムを特定",
-          "body": "ニューラルネットがパラジウムをROC AUC 0.99、10 nMまで8倍速く検出する。",
-          "mini_headline": "AIがスペクトル中のパラジウムを検出",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-                "cap": "高分解能質量分析データをグラフベースの脱同位体化アルゴリズムで処理し、その後ニューラルネットワークが元素を識別する。出典：Nature Communications (2026)。"
-              },
-              {
-                "t": "p",
-                "x": "SkoltechとZelinsky Institute of Organic Chemistryの研究者は、質量分析データからパラジウム含有（palladium-containing）イオンを自動で見つけるアルゴリズムを開発した。パラジウムには六つの同位体があり、重なり合うピーク群が生じるため見分けにくい。Pavel Gurevichは「手作業で拾い出すにはかなりの専門知識と人手がかかる」と述べ、「質量スペクトル中のパラジウムを自動で見つけるようニューラルネットワークを訓練した」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "まずグラフベースのアルゴリズムが、多価イオンも含めてスペクトルを個々のイオンに分離する。チームが以前に開発した機械学習手法は単一電荷のイオンしか扱えず、処理も遅かった。シミュレーションしたスペクトルでの試験では、新アルゴリズムは約8倍（8x）速く、精度も大幅に高かった。続いてニューラルネットワークが、どのイオンにパラジウムが含まれるかを予測する。"
-              },
-              {
-                "t": "p",
-                "x": "実際の実験スペクトルでは、最も性能の高いモデルがROC AUC 0.99を達成した。この手法はリットルあたり10ナノモル（10 nM）という低濃度のパラジウムまで検出し、ヨウ化カリウムを用いた反応の過程でパラジウム含有種を追跡した。研究はNature Communicationsに掲載された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI从反应质谱中\n挑出含钯离子",
-          "body": "神经网络以0.99的ROC AUC识别质谱中的含钯离子，检测低至10 nM，约快8倍。",
-          "mini_headline": "AI识别谱图中的钯",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-                "cap": "高分辨率质谱数据先经基于图的去同位素算法处理，再由神经网络识别元素。来源：Nature Communications (2026)。"
-              },
-              {
-                "t": "p",
-                "x": "Skoltech与Zelinsky Institute of Organic Chemistry的研究人员开发了一种算法，可在质谱数据中自动找出含钯（palladium-containing）离子。钯有六种同位素，会形成相互重叠、难以分辨的峰簇。Pavel Gurevich表示：“靠人工挑出它们需要相当多的专业知识和人力。”“我们训练了一个神经网络，让它自动在质谱中找到钯。”"
-              },
-              {
-                "t": "p",
-                "x": "基于图的算法首先将谱图分离为单个离子，包括多电荷离子；该团队此前的机器学习方法只能处理单电荷离子，且运行缓慢。在模拟谱图测试中，新算法快了约8倍（8x），准确度也明显更高。随后，神经网络预测哪些离子含钯。"
-              },
-              {
-                "t": "p",
-                "x": "在真实实验谱图上，表现最好的模型ROC AUC达到0.99。该方法可检测低至每升10纳摩尔（10 nM）的钯，并在一个使用碘化钾的反应中追踪了含钯物种。该研究发表于Nature Communications。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI detecta paladio en los\nespectros de masas de reacción",
-          "body": "Redes neuronales detectan iones con paladio con un ROC AUC de 0.99, hasta 10 nM, unas 8 veces más rápido que antes.",
-          "mini_headline": "La AI detecta paladio en espectros",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-tool-spots-palladiu.jpg",
-                "cap": "Los datos de espectrometría de masas de alta resolución se procesan con un algoritmo de desisotopado basado en grafos y luego una red neuronal identifica los elementos. Crédito: Nature Communications (2026)."
-              },
-              {
-                "t": "p",
-                "x": "Investigadores de Skoltech y del Zelinsky Institute of Organic Chemistry desarrollaron un algoritmo que encuentra automáticamente iones con paladio (palladium-containing) en datos de espectrometría de masas. Los seis isótopos del paladio producen grupos de picos superpuestos difíciles de distinguir. “Identificarlos a mano exige mucha experiencia y esfuerzo humano”, dijo Pavel Gurevich. “Entrenamos una red neuronal para encontrar paladio en espectros de masas de forma automática”."
-              },
-              {
-                "t": "p",
-                "x": "Primero, un algoritmo basado en grafos separa el espectro en iones individuales, incluidos los de carga múltiple; el método de aprendizaje automático anterior del equipo solo manejaba iones de carga única y era lento. En pruebas con espectros simulados, el nuevo algoritmo fue unas ocho veces más rápido (8x) y bastante más preciso. Después, una red neuronal predice qué iones contienen paladio."
-              },
-              {
-                "t": "p",
-                "x": "En espectros experimentales reales, los mejores modelos alcanzaron un ROC AUC de 0.99. El método detectó paladio en concentraciones de apenas 10 nanomoles por litro (10 nM) y siguió las especies con paladio durante una reacción con yoduro de potasio. El estudio se publica en Nature Communications."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "uva-gnn-quantum-materials",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "그래프 신경망이\n양자 물질 시뮬레이션 확장",
-      "body": "정밀 계산으로 익힌 GNN 힘장이 큰 격자까지 모사하지만 아직 단순 모델뿐이다.",
-      "mini_headline": "GNNs로 양자 시뮬레이션 확장",
-      "tool": "Science",
-      "source": "The Quantum Insider",
-      "url": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+            "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
           },
           {
             "t": "p",
-            "x": "초전도체 같은 양자 물질을 시뮬레이션하려면 딜레마를 피하기 어렵다. 미시적 계산은 비싸고, 더 큰 계 전체의 패턴을 모델링하려면 연산 능력이 엄청나게 든다. University of Virginia 물리학자 Gia-Wei Chern은 머신러닝으로 대리 모델을 만들어, 작은 계의 정밀 계산으로 학습시킨 뒤 훨씬 큰 계를 시뮬레이션한다."
+            "x": "MIT Vladan Vuletić 교수 연구실은 Quantum Machines와 함께 단일 중성 원자를 실시간 피드백으로 냉각하는 데 처음 성공했다. 양자 제어용 FPGA 하드웨어에서 바로 돌아가는 심층 강화학습(RL) 정책을 썼다. 연구팀은 sim-to-real 전이 학습으로 Soft Actor-Critic 신경망을 훈련하고 액터 네트워크를 Quantum Machines OPX+ 컨트롤러에 올렸다. 폐루프 연산 지연은 7.3 μs였고, 단일 세슘 원자를 388 μs의 시간 상수로 냉각했다. 운동 진동 주기 약 두 번에 해당하는 시간이다."
           },
           {
             "t": "p",
-            "x": "Chern은 “정확한 미시 계산을 쓰는 대규모 시뮬레이션은 몇 달이 걸릴 수 있지만, 학습된 대리 모델을 쓰면 같은 시뮬레이션을 몇 시간 만에 끝낼 수 있다”고 말했다."
+            "x": "기존 모델 기반 피드백 냉각은 해석적 상태 추정기에 기대는데, 이 추정기는 실험 드리프트나 모델에 없는 다준위 원자 전이, 샷 노이즈에 묶인 측정 조건에서 성능이 떨어진다. 컨트롤러는 정규화된 공진기 투과 광자 수의 일곱 프레임 이력을 FPGA에 상주하는(FPGA-resident) 신경망에 곧바로 넣어 운동 경향을 현장에서(in situ) 추론했다. 외부 호스트 PC와 주고받는 과정 없이 음향광학 편향기로 광학 집게의 깊이도 조절했다."
           },
           {
             "t": "p",
-            "x": "Chern은 박사과정생 Yunhao Fan과 그래프 신경망(GNNs)을 쓴다. 그래프 신경망은 격자를 서로 연결된 사이트의 네트워크로 나타내고, 메시지 전달 과정에서 대칭성을 자연스럽게 담는다. APL Machine Learning 표지에 실린 두 사람의 연구 “Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians”는 전자 전하 패턴이 어떻게 생기고 시간에 따라 어떻게 바뀌는지 들여다본다."
-          },
-          {
-            "t": "p",
-            "x": "Chern은 “지금까지는 주로 단순화한 모델을 다뤘다”며 “다음 단계는 이 방법을 실제 물질에 적용하는 것”이라고 말했다."
+            "x": "이번 시연으로 고전-양자 sim-to-real 제어 워크플로가 자리를 잡았다. 해석적 동역학 모델이 불완전한 마이크로 공진기 배열, 공중 부양 나노입자, 다변수 중성 원자 상태 준비에도 적용할 수 있는 방식이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Graph neural nets scale up\nquantum materials simulation",
-          "body": "GNN force fields trained on small exact calculations simulate large lattice systems, so far in simplified models.",
-          "mini_headline": "GNNs scale quantum simulation",
+          "headline": "A neural network cools an atom\nin real time on an FPGA",
+          "body": "MIT and Quantum Machines used sim-to-real reinforcement learning to cool a cesium atom with a 7.3 µs loop latency.",
+          "mini_headline": "Neural net cools a single atom",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
               },
               {
                 "t": "p",
-                "x": "Simulating a quantum material like a superconductor presents a dilemma: microscopic calculations are expensive, while modeling patterns across larger systems requires enormous computing power. University of Virginia physicist Gia-Wei Chern uses machine learning to build a surrogate model, trained on precise calculations of smaller systems, to simulate much larger ones."
+                "x": "Researchers in Prof. Vladan Vuletić’s group at MIT, working with Quantum Machines, have demonstrated the first real-time feedback cooling of a single neutral atom using a deep reinforcement learning (RL) policy running directly on quantum control FPGA hardware. The team trained a Soft Actor-Critic neural network via sim-to-real transfer learning and deployed the actor network on a Quantum Machines OPX+ controller, achieving a 7.3 μs closed-loop computational latency and cooling a single cesium atom with a 388 μs time constant—roughly two motional oscillation periods."
               },
               {
                 "t": "p",
-                "x": "“A large-scale simulation using exact microscopic calculations might take several months, but with a trained surrogate model, we can do the same simulation in just a few hours,” Chern said."
+                "x": "Conventional model-based feedback cooling relies on analytical state estimators that degrade under experimental drift, unmodeled multi-level atomic transitions, and shot-noise-limited measurements. By feeding a seven-frame history of normalized cavity-transmission photon counts directly into the FPGA-resident neural network, the controller inferred motional trends in situ and modulated optical tweezer depth via an acousto-optic deflector without round-trip communication to an external host PC."
               },
               {
                 "t": "p",
-                "x": "With doctoral student Yunhao Fan, he applies graph neural networks, which represent the lattice as a network of connected sites and naturally incorporate symmetries via message passing. Their study, “Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians,” featured on the cover of APL Machine Learning, investigates how patterns of electronic charge develop and evolve over time."
-              },
-              {
-                "t": "p",
-                "x": "“So far, we’ve mostly worked with simplified models,” Chern said. “The next step is to apply these methods to real materials.”"
+                "x": "The demonstration establishes a classical-to-quantum sim-to-real control workflow applicable to micro-cavity arrays, levitated nanoparticles, and multi-parameter neutral-atom state preparation where analytical dynamical models are incomplete."
               }
             ]
           }
         },
         "ko": {
-          "headline": "그래프 신경망이\n양자 물질 시뮬레이션 확장",
-          "body": "정밀 계산으로 익힌 GNN 힘장이 큰 격자까지 모사하지만 아직 단순 모델뿐이다.",
-          "mini_headline": "GNNs로 양자 시뮬레이션 확장",
+          "headline": "신경망이 FPGA에서\n원자를 실시간 냉각",
+          "body": "MIT·Quantum Machines 강화학습이 7.3 µs 루프로 원자를 식혔다.",
+          "mini_headline": "신경망이 단일 원자를 냉각",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
               },
               {
                 "t": "p",
-                "x": "초전도체 같은 양자 물질을 시뮬레이션하려면 딜레마를 피하기 어렵다. 미시적 계산은 비싸고, 더 큰 계 전체의 패턴을 모델링하려면 연산 능력이 엄청나게 든다. University of Virginia 물리학자 Gia-Wei Chern은 머신러닝으로 대리 모델을 만들어, 작은 계의 정밀 계산으로 학습시킨 뒤 훨씬 큰 계를 시뮬레이션한다."
+                "x": "MIT Vladan Vuletić 교수 연구실은 Quantum Machines와 함께 단일 중성 원자를 실시간 피드백으로 냉각하는 데 처음 성공했다. 양자 제어용 FPGA 하드웨어에서 바로 돌아가는 심층 강화학습(RL) 정책을 썼다. 연구팀은 sim-to-real 전이 학습으로 Soft Actor-Critic 신경망을 훈련하고 액터 네트워크를 Quantum Machines OPX+ 컨트롤러에 올렸다. 폐루프 연산 지연은 7.3 μs였고, 단일 세슘 원자를 388 μs의 시간 상수로 냉각했다. 운동 진동 주기 약 두 번에 해당하는 시간이다."
               },
               {
                 "t": "p",
-                "x": "Chern은 “정확한 미시 계산을 쓰는 대규모 시뮬레이션은 몇 달이 걸릴 수 있지만, 학습된 대리 모델을 쓰면 같은 시뮬레이션을 몇 시간 만에 끝낼 수 있다”고 말했다."
+                "x": "기존 모델 기반 피드백 냉각은 해석적 상태 추정기에 기대는데, 이 추정기는 실험 드리프트나 모델에 없는 다준위 원자 전이, 샷 노이즈에 묶인 측정 조건에서 성능이 떨어진다. 컨트롤러는 정규화된 공진기 투과 광자 수의 일곱 프레임 이력을 FPGA에 상주하는(FPGA-resident) 신경망에 곧바로 넣어 운동 경향을 현장에서(in situ) 추론했다. 외부 호스트 PC와 주고받는 과정 없이 음향광학 편향기로 광학 집게의 깊이도 조절했다."
               },
               {
                 "t": "p",
-                "x": "Chern은 박사과정생 Yunhao Fan과 그래프 신경망(GNNs)을 쓴다. 그래프 신경망은 격자를 서로 연결된 사이트의 네트워크로 나타내고, 메시지 전달 과정에서 대칭성을 자연스럽게 담는다. APL Machine Learning 표지에 실린 두 사람의 연구 “Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians”는 전자 전하 패턴이 어떻게 생기고 시간에 따라 어떻게 바뀌는지 들여다본다."
-              },
-              {
-                "t": "p",
-                "x": "Chern은 “지금까지는 주로 단순화한 모델을 다뤘다”며 “다음 단계는 이 방법을 실제 물질에 적용하는 것”이라고 말했다."
+                "x": "이번 시연으로 고전-양자 sim-to-real 제어 워크플로가 자리를 잡았다. 해석적 동역학 모델이 불완전한 마이크로 공진기 배열, 공중 부양 나노입자, 다변수 중성 원자 상태 준비에도 적용할 수 있는 방식이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "グラフニューラルネットで\n量子物質の計算を大規模化",
-          "body": "小さな厳密計算で学んだGNN力場が大規模格子系を模擬するが、現状は単純化モデルのみだ。",
-          "mini_headline": "GNNsで量子シミュレーションを拡張",
+          "headline": "ニューラルネットが\nFPGA上で原子を実時間冷却",
+          "body": "MITとQuantum Machinesは7.3 µsで回る強化学習ループで原子を冷却した。",
+          "mini_headline": "ニューラルネットで単一原子を冷却",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
               },
               {
                 "t": "p",
-                "x": "超伝導体のような量子物質のシミュレーションにはジレンマがある。微視的な計算は高コストで、より大きな系全体のパターンをモデル化するには膨大な計算能力が要る。University of Virginiaの物理学者Gia-Wei Chernは機械学習で代理モデルを構築し、小さな系の精密な計算で学習させて、はるかに大きな系をシミュレーションしている。"
+                "x": "MITのVladan Vuletić教授のグループの研究者らはQuantum Machinesと協力し、量子制御用FPGAハードウェア上で直接動く深層強化学習（RL）ポリシーを用いて、単一の中性原子をリアルタイムでフィードバック冷却することに初めて成功した。チームはsim-to-real転移学習でSoft Actor-Criticニューラルネットワークを訓練し、アクターネットワークをQuantum MachinesのOPX+コントローラーに実装した。その結果、7.3 μsの閉ループ計算レイテンシを達成し、単一のセシウム原子を388 μsの時定数、すなわち運動の振動周期のおよそ二回分で冷却した。"
               },
               {
                 "t": "p",
-                "x": "Chernは「厳密な微視的計算による大規模シミュレーションには数カ月かかることもあるが、学習済みの代理モデルを使えば同じシミュレーションをわずか数時間でこなせる」と語った。"
+                "x": "従来のモデルベースのフィードバック冷却は解析的な状態推定器に頼っており、実験上のドリフト、モデル化されていない多準位の原子遷移、ショットノイズに制限された測定のもとでは性能が落ちる。コントローラーは、規格化した共振器透過光子数の七フレーム分の履歴をFPGA上に常駐する（FPGA-resident）ニューラルネットワークに直接入力して運動の傾向をその場で（in situ）推定し、外部のホストPCとの往復通信なしに音響光学偏向器を介して光ピンセットの深さを変調した。"
               },
               {
                 "t": "p",
-                "x": "Chernは博士課程の学生Yunhao Fanとともに、グラフニューラルネットワーク（GNNs）を応用している。これは格子を連結したサイトのネットワークとして表し、メッセージパッシングによって対称性を自然に組み込む。APL Machine Learningの表紙を飾った彼らの研究「Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians」は、電子の電荷パターンがどのように生まれ、時間とともに変化するかを調べている。"
-              },
-              {
-                "t": "p",
-                "x": "「これまでは主に単純化したモデルを扱ってきた」とChernは言う。「次の段階は、これらの手法を実際の物質に適用することだ」。"
+                "x": "この実証は、解析的な力学モデルが不完全なマイクロ共振器アレイ、浮揚ナノ粒子、多パラメータの中性原子状態準備に適用できる、古典から量子へのsim-to-real制御ワークフローを確立するものだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "图神经网络助力\n扩大量子材料模拟规模",
-          "body": "基于小规模精确计算训练的GNN力场可模拟大型晶格体系，但目前仅限简化模型。",
-          "mini_headline": "GNNs扩展量子模拟",
+          "headline": "神经网络在FPGA上\n实时冷却单个原子",
+          "body": "MIT与Quantum Machines用强化学习以7.3 µs回路延迟冷却了铯原子。",
+          "mini_headline": "神经网络冷却单个原子",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
               },
               {
                 "t": "p",
-                "x": "模拟超导体等量子材料面临两难：微观计算代价高昂，而在更大体系中建模各类模式又需要巨大的算力。University of Virginia物理学家Gia-Wei Chern利用机器学习构建代理模型，先用较小体系的精确计算加以训练，再模拟大得多的体系。"
+                "x": "MIT的Vladan Vuletić教授课题组与Quantum Machines合作，首次利用直接在量子控制FPGA硬件上运行的深度强化学习（RL）策略，实现了单个中性原子的实时反馈冷却。团队通过sim-to-real迁移学习训练了Soft Actor-Critic神经网络，并将其中的actor网络部署在Quantum Machines OPX+控制器上，实现了7.3 μs的闭环计算延迟，并以388 μs的时间常数冷却了单个铯原子，约相当于两个运动振荡周期。"
               },
               {
                 "t": "p",
-                "x": "Chern说：“用精确微观计算进行的大规模模拟可能要花上几个月，但有了训练好的代理模型，同样的模拟只需几个小时就能完成。”"
+                "x": "传统的基于模型的反馈冷却依赖解析状态估计器，而在实验漂移、未建模的多能级原子跃迁以及受散粒噪声限制的测量条件下，这类估计器的性能会下降。控制器将七帧归一化腔透射光子计数的历史数据直接输入驻留在FPGA上的（FPGA-resident）神经网络，就地（in situ）推断运动趋势，并通过声光偏转器调节光镊深度，无需与外部主机PC进行往返通信。"
               },
               {
                 "t": "p",
-                "x": "他与博士生Yunhao Fan合作应用图神经网络（GNNs）。这类网络把晶格表示为由相连位点构成的网络，并通过消息传递自然地纳入对称性。他们的研究《Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians》登上了APL Machine Learning封面，探讨了电子电荷的模式如何形成并随时间演化。"
-              },
-              {
-                "t": "p",
-                "x": "Chern说：“到目前为止，我们主要研究的是简化模型。”“下一步是把这些方法应用到真实材料上。”"
+                "x": "这一演示建立了一套从经典到量子的sim-to-real控制工作流程，可应用于微腔阵列、悬浮纳米颗粒以及多参数中性原子态制备等解析动力学模型不完备的场景。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las redes neuronales de grafos\namplían la simulación cuántica",
-          "body": "Campos de fuerza GNN entrenados en pequeños cálculos exactos simulan grandes redes, por ahora con modelos simples.",
-          "mini_headline": "Las GNNs escalan la simulación cuántica",
+          "headline": "Una red neuronal enfría un átomo\nen tiempo real en una FPGA",
+          "body": "MIT y Quantum Machines enfriaron un átomo de cesio con aprendizaje por refuerzo sim-to-real y un bucle de 7.3 µs.",
+          "mini_headline": "Una red neuronal enfría un solo átomo",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
               },
               {
                 "t": "p",
-                "x": "Simular un material cuántico como un superconductor plantea un dilema: los cálculos microscópicos son costosos, mientras que modelar patrones en sistemas más grandes exige una enorme capacidad de cómputo. El físico de la University of Virginia Gia-Wei Chern usa aprendizaje automático para construir un modelo sustituto, entrenado con cálculos precisos de sistemas más pequeños, para simular otros mucho mayores."
+                "x": "Investigadores del grupo del profesor Vladan Vuletić en el MIT, en colaboración con Quantum Machines, han demostrado el primer enfriamiento por retroalimentación en tiempo real de un único átomo neutro mediante una política de aprendizaje por refuerzo profundo (RL) que se ejecuta directamente en hardware FPGA de control cuántico. El equipo entrenó una red neuronal Soft Actor-Critic mediante aprendizaje por transferencia sim-to-real y desplegó la red actor en un controlador Quantum Machines OPX+, con lo que logró una latencia computacional en lazo cerrado de 7.3 μs y enfrió un único átomo de cesio con una constante de tiempo de 388 μs, aproximadamente dos periodos de oscilación del movimiento."
               },
               {
                 "t": "p",
-                "x": "“Una simulación a gran escala con cálculos microscópicos exactos podría tardar varios meses, pero con un modelo sustituto entrenado podemos hacer la misma simulación en solo unas horas”, dijo Chern."
+                "x": "El enfriamiento por retroalimentación convencional basado en modelos depende de estimadores de estado analíticos que se degradan ante la deriva experimental, las transiciones atómicas multinivel no modeladas y las mediciones limitadas por el ruido de disparo. Al introducir directamente en la red neuronal residente en la FPGA (FPGA-resident) un historial de siete fotogramas de recuentos normalizados de fotones transmitidos por la cavidad, el controlador infirió in situ las tendencias del movimiento y moduló la profundidad de las pinzas ópticas mediante un deflector acusto-óptico, sin comunicación de ida y vuelta con un PC anfitrión externo."
               },
               {
                 "t": "p",
-                "x": "Junto con el doctorando Yunhao Fan, aplica redes neuronales de grafos (GNNs), que representan la red cristalina como una red de sitios conectados e incorporan de forma natural las simetrías mediante el paso de mensajes. Su estudio, “Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians”, que ocupó la portada de APL Machine Learning, investiga cómo se forman y evolucionan en el tiempo los patrones de carga electrónica."
-              },
-              {
-                "t": "p",
-                "x": "“Hasta ahora hemos trabajado sobre todo con modelos simplificados”, dijo Chern. “El siguiente paso es aplicar estos métodos a materiales reales”."
+                "x": "La demostración establece un flujo de trabajo de control sim-to-real de lo clásico a lo cuántico aplicable a matrices de microcavidades, nanopartículas levitadas y preparación de estados de átomos neutros con múltiples parámetros, donde los modelos dinámicos analíticos son incompletos."
               }
             ]
           }
@@ -1219,121 +733,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "그래프 신경망이\n양자 물질 시뮬레이션 확장",
-          "body": "작은 정밀 계산으로 익힌 GNN 힘장이 큰 격자를 모사하나 아직 단순 모델뿐이다.",
-          "mini_headline": "GNNs로 양자 시뮬레이션 확장",
+          "headline": "신경망이 FPGA에서\n원자를 실시간 냉각",
+          "body": "MIT·Quantum Machines 강화학습이 7.3 µs 루프로 원자를 식혔다.",
+          "mini_headline": "신경망이 단일 원자를 냉각",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
               },
               {
                 "t": "p",
-                "x": "초전도체 같은 양자 물질을 시뮬레이션할 때는 딜레마가 있다. 미시적 계산은 비용이 크고, 더 큰 계 전반의 패턴을 모델링하려면 막대한 연산 능력이 필요하다. University of Virginia 물리학자 Gia-Wei Chern은 머신러닝으로 대리 모델을 만든다. 작은 계의 정밀 계산으로 학습한 이 모델로 훨씬 큰 계를 시뮬레이션한다."
+                "x": "MIT Vladan Vuletić 교수 연구실 연구진은 Quantum Machines와 함께, 양자 제어용 FPGA 하드웨어에서 직접 실행되는 심층 강화학습(RL) 정책으로 단일 중성 원자를 실시간 피드백 냉각하는 데 처음으로 성공했다. 연구팀은 sim-to-real 전이 학습으로 Soft Actor-Critic 신경망을 훈련한 뒤 액터 네트워크를 Quantum Machines OPX+ 컨트롤러에 배치했다. 그 결과 7.3 μs의 폐루프 연산 지연을 달성했고, 단일 세슘 원자를 388 μs의 시간 상수로 냉각했다. 이는 운동 진동 주기 약 두 번에 해당한다."
               },
               {
                 "t": "p",
-                "x": "Chern은 “정확한 미시 계산을 쓰는 대규모 시뮬레이션은 몇 달이 걸릴 수 있지만, 학습된 대리 모델을 쓰면 같은 시뮬레이션을 몇 시간 만에 끝낼 수 있다”고 말했다."
+                "x": "기존의 모델 기반 피드백 냉각은 해석적 상태 추정기에 의존하는데, 이 추정기는 실험 드리프트, 모델에 반영되지 않은 다준위 원자 전이, 샷 노이즈에 제한된 측정 조건에서 성능이 떨어진다. 컨트롤러는 정규화된 공진기 투과 광자 수의 일곱 프레임 이력을 FPGA에 상주하는(FPGA-resident) 신경망에 직접 입력해 운동 경향을 현장에서(in situ) 추론했고, 외부 호스트 PC와 왕복 통신 없이 음향광학 편향기로 광학 집게의 깊이를 조절했다."
               },
               {
                 "t": "p",
-                "x": "그는 박사과정생 Yunhao Fan과 함께 그래프 신경망(GNNs)을 적용한다. 그래프 신경망은 격자를 연결된 사이트의 네트워크로 표현하고, 메시지 전달을 통해 대칭성을 자연스럽게 반영한다. APL Machine Learning 표지에 실린 이들의 연구 “Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians”는 전자 전하 패턴이 어떻게 생겨나 시간에 따라 변하는지 살핀다."
-              },
-              {
-                "t": "p",
-                "x": "Chern은 “지금까지는 주로 단순화한 모델을 다뤘다”며 “다음 단계는 이 방법을 실제 물질에 적용하는 것”이라고 말했다."
+                "x": "이번 시연은 해석적 동역학 모델이 불완전한 마이크로 공진기 배열, 공중 부양 나노입자, 다변수 중성 원자 상태 준비에 적용할 수 있는 고전-양자 sim-to-real 제어 워크플로를 확립했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "グラフニューラルネットで\n量子物質の計算を大規模化",
-          "body": "小さな厳密計算で学んだGNN力場が大規模格子系を模擬するが、現状は単純化モデルのみだ。",
-          "mini_headline": "GNNsで量子シミュレーションを拡張",
+          "headline": "ニューラルネットが\nFPGA上で原子を実時間冷却",
+          "body": "MITとQuantum Machinesは7.3 µsで回る強化学習ループで原子を冷却した。",
+          "mini_headline": "ニューラルネットで単一原子を冷却",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
               },
               {
                 "t": "p",
-                "x": "超伝導体のような量子物質のシミュレーションにはジレンマがある。微視的な計算は高コストで、より大きな系全体のパターンをモデル化するには膨大な計算能力が要る。University of Virginiaの物理学者Gia-Wei Chernは機械学習で代理モデルを構築し、小さな系の精密な計算で学習させて、はるかに大きな系をシミュレーションしている。"
+                "x": "MITのVladan Vuletić教授のグループの研究者らはQuantum Machinesと協力し、量子制御用FPGAハードウェア上で直接動く深層強化学習（RL）ポリシーを用いて、単一の中性原子をリアルタイムでフィードバック冷却することに初めて成功した。チームはsim-to-real転移学習でSoft Actor-Criticニューラルネットワークを訓練し、アクターネットワークをQuantum MachinesのOPX+コントローラーに実装した。その結果、7.3 μsの閉ループ計算レイテンシを達成し、単一のセシウム原子を388 μsの時定数、すなわち運動の振動周期のおよそ二回分で冷却した。"
               },
               {
                 "t": "p",
-                "x": "Chernは「厳密な微視的計算による大規模シミュレーションには数カ月かかることもあるが、学習済みの代理モデルを使えば同じシミュレーションをわずか数時間でこなせる」と語った。"
+                "x": "従来のモデルベースのフィードバック冷却は解析的な状態推定器に頼っており、実験上のドリフト、モデル化されていない多準位の原子遷移、ショットノイズに制限された測定のもとでは性能が落ちる。コントローラーは、規格化した共振器透過光子数の七フレーム分の履歴をFPGA上に常駐する（FPGA-resident）ニューラルネットワークに直接入力して運動の傾向をその場で（in situ）推定し、外部のホストPCとの往復通信なしに音響光学偏向器を介して光ピンセットの深さを変調した。"
               },
               {
                 "t": "p",
-                "x": "Chernは博士課程の学生Yunhao Fanとともに、グラフニューラルネットワーク（GNNs）を応用している。これは格子を連結したサイトのネットワークとして表し、メッセージパッシングによって対称性を自然に組み込む。APL Machine Learningの表紙を飾った彼らの研究「Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians」は、電子の電荷パターンがどのように生まれ、時間とともに変化するかを調べている。"
-              },
-              {
-                "t": "p",
-                "x": "「これまでは主に単純化したモデルを扱ってきた」とChernは言う。「次の段階は、これらの手法を実際の物質に適用することだ」。"
+                "x": "この実証は、解析的な力学モデルが不完全なマイクロ共振器アレイ、浮揚ナノ粒子、多パラメータの中性原子状態準備に適用できる、古典から量子へのsim-to-real制御ワークフローを確立するものだ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "图神经网络助力\n扩大量子材料模拟规模",
-          "body": "基于小规模精确计算训练的GNN力场可模拟大型晶格体系，但目前仅限简化模型。",
-          "mini_headline": "GNNs扩展量子模拟",
+          "headline": "神经网络在FPGA上\n实时冷却单个原子",
+          "body": "MIT与Quantum Machines用强化学习以7.3 µs回路延迟冷却了铯原子。",
+          "mini_headline": "神经网络冷却单个原子",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
               },
               {
                 "t": "p",
-                "x": "模拟超导体等量子材料面临两难：微观计算代价高昂，而在更大体系中建模各类模式又需要巨大的算力。University of Virginia物理学家Gia-Wei Chern利用机器学习构建代理模型，先用较小体系的精确计算加以训练，再模拟大得多的体系。"
+                "x": "MIT的Vladan Vuletić教授课题组与Quantum Machines合作，首次利用直接在量子控制FPGA硬件上运行的深度强化学习（RL）策略，实现了单个中性原子的实时反馈冷却。团队通过sim-to-real迁移学习训练了Soft Actor-Critic神经网络，并将其中的actor网络部署在Quantum Machines OPX+控制器上，实现了7.3 μs的闭环计算延迟，并以388 μs的时间常数冷却了单个铯原子，约相当于两个运动振荡周期。"
               },
               {
                 "t": "p",
-                "x": "Chern说：“用精确微观计算进行的大规模模拟可能要花上几个月，但有了训练好的代理模型，同样的模拟只需几个小时就能完成。”"
+                "x": "传统的基于模型的反馈冷却依赖解析状态估计器，而在实验漂移、未建模的多能级原子跃迁以及受散粒噪声限制的测量条件下，这类估计器的性能会下降。控制器将七帧归一化腔透射光子计数的历史数据直接输入驻留在FPGA上的（FPGA-resident）神经网络，就地（in situ）推断运动趋势，并通过声光偏转器调节光镊深度，无需与外部主机PC进行往返通信。"
               },
               {
                 "t": "p",
-                "x": "他与博士生Yunhao Fan合作应用图神经网络（GNNs）。这类网络把晶格表示为由相连位点构成的网络，并通过消息传递自然地纳入对称性。他们的研究《Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians》登上了APL Machine Learning封面，探讨了电子电荷的模式如何形成并随时间演化。"
-              },
-              {
-                "t": "p",
-                "x": "Chern说：“到目前为止，我们主要研究的是简化模型。”“下一步是把这些方法应用到真实材料上。”"
+                "x": "这一演示建立了一套从经典到量子的sim-to-real控制工作流程，可应用于微腔阵列、悬浮纳米颗粒以及多参数中性原子态制备等解析动力学模型不完备的场景。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las redes neuronales de grafos\namplían la simulación cuántica",
-          "body": "Campos de fuerza GNN entrenados en pequeños cálculos exactos simulan grandes redes, por ahora con modelos simples.",
-          "mini_headline": "Las GNNs escalan la simulación cuántica",
+          "headline": "Una red neuronal enfría un átomo\nen tiempo real en una FPGA",
+          "body": "MIT y Quantum Machines enfriaron un átomo de cesio con aprendizaje por refuerzo sim-to-real y un bucle de 7.3 µs.",
+          "mini_headline": "Una red neuronal enfría un solo átomo",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_15-05.png"
+                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
               },
               {
                 "t": "p",
-                "x": "Simular un material cuántico como un superconductor plantea un dilema: los cálculos microscópicos son costosos, mientras que modelar patrones en sistemas más grandes exige una enorme capacidad de cómputo. El físico de la University of Virginia Gia-Wei Chern usa aprendizaje automático para construir un modelo sustituto, entrenado con cálculos precisos de sistemas más pequeños, para simular otros mucho mayores."
+                "x": "Investigadores del grupo del profesor Vladan Vuletić en el MIT, en colaboración con Quantum Machines, han demostrado el primer enfriamiento por retroalimentación en tiempo real de un único átomo neutro mediante una política de aprendizaje por refuerzo profundo (RL) que se ejecuta directamente en hardware FPGA de control cuántico. El equipo entrenó una red neuronal Soft Actor-Critic mediante aprendizaje por transferencia sim-to-real y desplegó la red actor en un controlador Quantum Machines OPX+, con lo que logró una latencia computacional en lazo cerrado de 7.3 μs y enfrió un único átomo de cesio con una constante de tiempo de 388 μs, aproximadamente dos periodos de oscilación del movimiento."
               },
               {
                 "t": "p",
-                "x": "“Una simulación a gran escala con cálculos microscópicos exactos podría tardar varios meses, pero con un modelo sustituto entrenado podemos hacer la misma simulación en solo unas horas”, dijo Chern."
+                "x": "El enfriamiento por retroalimentación convencional basado en modelos depende de estimadores de estado analíticos que se degradan ante la deriva experimental, las transiciones atómicas multinivel no modeladas y las mediciones limitadas por el ruido de disparo. Al introducir directamente en la red neuronal residente en la FPGA (FPGA-resident) un historial de siete fotogramas de recuentos normalizados de fotones transmitidos por la cavidad, el controlador infirió in situ las tendencias del movimiento y moduló la profundidad de las pinzas ópticas mediante un deflector acusto-óptico, sin comunicación de ida y vuelta con un PC anfitrión externo."
               },
               {
                 "t": "p",
-                "x": "Junto con el doctorando Yunhao Fan, aplica redes neuronales de grafos (GNNs), que representan la red cristalina como una red de sitios conectados e incorporan de forma natural las simetrías mediante el paso de mensajes. Su estudio, “Graph Neural Network Force Fields for Adiabatic Dynamics of Lattice Hamiltonians”, que ocupó la portada de APL Machine Learning, investiga cómo se forman y evolucionan en el tiempo los patrones de carga electrónica."
-              },
-              {
-                "t": "p",
-                "x": "“Hasta ahora hemos trabajado sobre todo con modelos simplificados”, dijo Chern. “El siguiente paso es aplicar estos métodos a materiales reales”."
+                "x": "La demostración establece un flujo de trabajo de control sim-to-real de lo clásico a lo cuántico aplicable a matrices de microcavidades, nanopartículas levitadas y preparación de estados de átomos neutros con múltiples parámetros, donde los modelos dinámicos analíticos son incompletos."
               }
             ]
           }
@@ -1341,15 +839,15 @@
       }
     },
     {
-      "id": "koc-humor-caption-ai",
+      "id": "northeastern-dodo-beak-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "만화가의 방식 빌려\nAI가 뉴요커 캡션 고른다",
-      "body": "IRS로 배운 AI가 뉴요커 캡션 고르기 76.1%로 비전문가 65.6%를 앞섰다.",
-      "mini_headline": "AI에게 농담 이해 가르치기",
+      "headline": "AI로 도도새 부리\nDNA 탐색 범위 좁혀",
+      "body": "Colossal이 AI와 3D 두개골 측정으로 도도새 부리 DNA 후보를 추렸다.",
+      "mini_headline": "AI와 도도새의 부리",
       "tool": "Science",
-      "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-12-ai-cartoonists-machines-humor.html",
+      "source": "Phys.org (Northeastern Global News)",
+      "url": "https://phys.org/news/2026-12-ai-dodo-comeback-scientists.html",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
@@ -1357,179 +855,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-            "cap": "출처: Mike Twohy, The New Yorker, 2007년 8월 13일."
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+            "cap": "니코바르비둘기를 유전적으로 바꾸면 도도새의 모습을 끌어낼 수 있을지도 모른다. 사진: Renee Zhang/Northeastern University"
           },
           {
             "t": "p",
-            "x": "Koç University, KUIS AI Center, Hacettepe University 연구진이 New Yorker 만화 편집자 출신 Bob Mankoff와 함께 AI의 유머 이해를 돕는 훈련 프레임워크 Incongruity–Resolution Supervision(IRS)을 만들어 EMNLP 2026에서 발표했다. 뿌리는 불일치-해소(Incongruity-resolution) 이론이다. 기대가 어긋났다가 말이 되는 쪽으로 다시 해석될 때 유머가 생긴다는 이론이다."
+            "x": "Colossal은 도도새와 가장 가까운 현생 친척인 니코바르비둘기의 유전체를 편집해 도도새를 되살리려 한다. 회사는 10월, 자사 AI 플랫폼 GenoMorph 덕분에 도도새의 두껍고 갈고리처럼 휜 부리를 만들었을 법한 유전적 메커니즘을 짚어냈다고 발표했다."
           },
           {
             "t": "p",
-            "x": "IRS는 모델이 만화 속 불일치를 찾아 해소하고 사람의 선호에 맞추도록 훈련한다. 강화학습 단계에서는 시각적 세부와 말장난을 근거로 든 설명이 보상을 받는다."
+            "x": "과학자들은 얼굴 발달 여섯 단계에 걸쳐 이 비둘기를 다른 새들과 비교하며 여러 유전자가 언제 켜지고 꺼지는지 추적했다. 이 데이터로 AI 모델을 훈련해 예측을 얻었고, 새들의 3D 두개골 측정값도 함께 반영했다. Colossal의 과학자 Beth Shapiro는 “기계는 패턴 맞추기에서 우리보다 훨씬 뛰어나다”고 말한다."
           },
           {
             "t": "p",
-            "x": "독자가 두 캡션 중 어느 쪽을 더 좋아했는지 맞히는 New Yorker Cartoon Caption Contest 과제에서 최고 IRS 모델은 76.1%를 기록했다. 비전문가는 65.6%, 손대지 않은 원래 모델은 55.6%에 그쳤다. 따로 훈련하지 않은 YesBut과 DeepEval 벤치마크에서도 IRS 모델의 성능이 올랐다."
-          },
-          {
-            "t": "p",
-            "x": "다만 저자들은 청중의 선호를 맞히는 일과 사람처럼 유머를 이해하는 일은 다르다고 경고한다. 모델은 시각 정보를 잘못 읽거나 문화적 맥락을 놓치기도 하며, 데이터 대부분은 영어(English-language)로 된 미국 자료다."
+            "x": "목표는 똑같은 복제가 아니라 도도새를 닮은 새다. 부화한 개체는 아직 없고, 첫 개체는 2030년대 초가 목표다. Northeastern의 윤리학자 Ronald Sandler는 멸종 복원에 서식지 복원과 모니터링이 반드시 뒤따라야 한다며 “그런 일이 일어나지 않는다면 그저 과학 프로젝트일 뿐”이라고 말한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Cartoonists' method helps\nAI judge New Yorker captions",
-          "body": "Incongruity-resolution training lifts AI to 76.1% on New Yorker caption picks, above nonexpert humans' 65.6%.",
-          "mini_headline": "Teaching AI to get the joke",
+          "headline": "AI narrows the search for\nthe dodo's beak DNA",
+          "body": "Colossal scientists used AI and 3D skull measurements to narrow down DNA regions that may shape the dodo's beak.",
+          "mini_headline": "AI and the dodo's beak",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-                "cap": "Credit: Mike Twohy, The New Yorker, Aug. 13, 2007."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+                "cap": "A genetic makeover could bring out the dodo in the Nicobar pigeon. Credit: Renee Zhang/Northeastern University"
               },
               {
                 "t": "p",
-                "x": "Researchers from Koç University, KUIS AI Center and Hacettepe University, working with former New Yorker cartoon editor Bob Mankoff, developed Incongruity–Resolution Supervision (IRS), a training framework for AI humor understanding presented at EMNLP 2026. It builds on incongruity–resolution theory: humor arises when an expectation is violated and then reinterpreted in a meaningful way."
+                "x": "Colossal is trying to bring back the dodo by editing the genome of the Nicobar pigeon, its closest living relative. The company announced in October that its AI platform GenoMorph helped pin down the possible genetic machinery behind the dodo’s thick, hooked beak."
               },
               {
                 "t": "p",
-                "x": "IRS trains models to identify incongruities in a cartoon, resolve them, and align with human preferences, with reinforcement learning rewarding explanations grounded in visual details and wordplay."
+                "x": "Scientists compared the pigeon to other bird species across six stages of facial development, tracking when various genes turned on and off, trained AI models to give predictions based on the collected data, and took the birds’ 3D skull measurements into consideration. “Machines are so much better at pattern matching than we are,” says Colossal scientist Beth Shapiro."
               },
               {
                 "t": "p",
-                "x": "On the New Yorker Cartoon Caption Contest task of predicting which of two captions readers preferred, the best IRS model scored 76.1%, versus 65.6% for nonexpert humans and 55.6% for the unmodified model. IRS models also improved on the YesBut and DeepEval benchmarks without training on them."
-              },
-              {
-                "t": "p",
-                "x": "The authors caution that predicting audience preferences is not the same as human-like humor understanding; models can misread visuals or miss cultural references, and the data is mostly English-language and American."
+                "x": "The goal is a dodo-like bird rather than an exact copy; no hatchlings exist yet, with one targeted for the early 2030s. Northeastern ethicist Ronald Sandler says de-extinction must come with habitat restoration and monitoring: “Unless those things happen, then it's just a science project.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "만화가의 방식 빌려\nAI가 뉴요커 캡션 고른다",
-          "body": "IRS로 배운 AI가 뉴요커 캡션 고르기 76.1%로 비전문가 65.6%를 앞섰다.",
-          "mini_headline": "AI에게 농담 이해 가르치기",
+          "headline": "AI로 도도새 부리\nDNA 탐색 범위 좁혀",
+          "body": "Colossal이 AI와 3D 두개골 측정으로 도도새 부리 DNA 후보를 추렸다.",
+          "mini_headline": "AI와 도도새의 부리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-                "cap": "출처: Mike Twohy, The New Yorker, 2007년 8월 13일."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+                "cap": "니코바르비둘기를 유전적으로 바꾸면 도도새의 모습을 끌어낼 수 있을지도 모른다. 사진: Renee Zhang/Northeastern University"
               },
               {
                 "t": "p",
-                "x": "Koç University, KUIS AI Center, Hacettepe University 연구진이 New Yorker 만화 편집자 출신 Bob Mankoff와 함께 AI의 유머 이해를 돕는 훈련 프레임워크 Incongruity–Resolution Supervision(IRS)을 만들어 EMNLP 2026에서 발표했다. 뿌리는 불일치-해소(Incongruity-resolution) 이론이다. 기대가 어긋났다가 말이 되는 쪽으로 다시 해석될 때 유머가 생긴다는 이론이다."
+                "x": "Colossal은 도도새와 가장 가까운 현생 친척인 니코바르비둘기의 유전체를 편집해 도도새를 되살리려 한다. 회사는 10월, 자사 AI 플랫폼 GenoMorph 덕분에 도도새의 두껍고 갈고리처럼 휜 부리를 만들었을 법한 유전적 메커니즘을 짚어냈다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "IRS는 모델이 만화 속 불일치를 찾아 해소하고 사람의 선호에 맞추도록 훈련한다. 강화학습 단계에서는 시각적 세부와 말장난을 근거로 든 설명이 보상을 받는다."
+                "x": "과학자들은 얼굴 발달 여섯 단계에 걸쳐 이 비둘기를 다른 새들과 비교하며 여러 유전자가 언제 켜지고 꺼지는지 추적했다. 이 데이터로 AI 모델을 훈련해 예측을 얻었고, 새들의 3D 두개골 측정값도 함께 반영했다. Colossal의 과학자 Beth Shapiro는 “기계는 패턴 맞추기에서 우리보다 훨씬 뛰어나다”고 말한다."
               },
               {
                 "t": "p",
-                "x": "독자가 두 캡션 중 어느 쪽을 더 좋아했는지 맞히는 New Yorker Cartoon Caption Contest 과제에서 최고 IRS 모델은 76.1%를 기록했다. 비전문가는 65.6%, 손대지 않은 원래 모델은 55.6%에 그쳤다. 따로 훈련하지 않은 YesBut과 DeepEval 벤치마크에서도 IRS 모델의 성능이 올랐다."
-              },
-              {
-                "t": "p",
-                "x": "다만 저자들은 청중의 선호를 맞히는 일과 사람처럼 유머를 이해하는 일은 다르다고 경고한다. 모델은 시각 정보를 잘못 읽거나 문화적 맥락을 놓치기도 하며, 데이터 대부분은 영어(English-language)로 된 미국 자료다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "漫画家の手法でAIが\nニューヨーカーの笑い判定",
-          "body": "IRS訓練でAIはキャプション選択で76.1%に達し、非専門家の65.6%を上回った。",
-          "mini_headline": "AIに笑いを教える",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-                "cap": "出典：Mike Twohy, The New Yorker, 2007年8月13日。"
-              },
-              {
-                "t": "p",
-                "x": "Koç University、KUIS AI Center、Hacettepe Universityの研究者は、New Yorkerの元漫画編集者Bob Mankoffと協力し、AIのユーモア理解のための訓練フレームワークIncongruity–Resolution Supervision（IRS）を開発して、EMNLP 2026で発表した。基盤は不一致・解消（Incongruity-resolution）理論で、期待が裏切られ、それが意味のある形で解釈し直されたときにユーモアが生まれるとする。"
-              },
-              {
-                "t": "p",
-                "x": "IRSは、モデルが漫画の中の不一致を見つけて解消し、人間の好みに合わせるよう訓練する。強化学習は、視覚的な細部や言葉遊びに根ざした説明に報酬を与える。"
-              },
-              {
-                "t": "p",
-                "x": "New Yorker Cartoon Caption Contestで、読者が二つのキャプションのどちらを好んだかを予測する課題において、最良のIRSモデルは76.1%を記録した。非専門家の人間は65.6%、改変前のモデルは55.6%だった。IRSモデルは、YesButとDeepEvalのベンチマークでも、それらで訓練していないにもかかわらず成績が向上した。"
-              },
-              {
-                "t": "p",
-                "x": "著者らは、観客の好みを予測することは人間のようなユーモア理解と同じではないと注意を促す。モデルは視覚情報を読み違えたり文化的な言及を見落としたりすることがあり、データも主に英語（English-language）で米国のものだ。"
+                "x": "목표는 똑같은 복제가 아니라 도도새를 닮은 새다. 부화한 개체는 아직 없고, 첫 개체는 2030년대 초가 목표다. Northeastern의 윤리학자 Ronald Sandler는 멸종 복원에 서식지 복원과 모니터링이 반드시 뒤따라야 한다며 “그런 일이 일어나지 않는다면 그저 과학 프로젝트일 뿐”이라고 말한다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "借鉴漫画家方法\nAI评判纽约客漫画配文",
-          "body": "经不协调-消解训练，AI在《纽约客》配文选择上达76.1%，超过非专业人士的65.6%。",
-          "mini_headline": "教AI听懂笑话",
+          "headline": "AI缩小渡渡鸟\n喙部DNA搜索范围",
+          "body": "Colossal科学家借助AI和3D头骨测量，缩小了可能决定渡渡鸟喙形的DNA区域。",
+          "mini_headline": "AI与渡渡鸟的喙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-                "cap": "来源：Mike Twohy, The New Yorker, 2007年8月13日。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+                "cap": "基因改造或许能让尼柯巴鸠显现出渡渡鸟的特征。图片来源：Renee Zhang/Northeastern University"
               },
               {
                 "t": "p",
-                "x": "来自Koç University、KUIS AI Center和Hacettepe University的研究人员与《纽约客》（New Yorker）前漫画编辑Bob Mankoff合作，开发了用于AI幽默理解的训练框架Incongruity–Resolution Supervision（IRS），并在EMNLP 2026上发表。该框架以不协调—消解（Incongruity-resolution）理论为基础：当预期被打破、随后又以有意义的方式被重新解读时，幽默便产生了。"
+                "x": "Colossal正试图通过编辑渡渡鸟现存最近亲缘物种尼柯巴鸠的基因组，让渡渡鸟复活。该公司10月宣布，其AI平台GenoMorph帮助锁定了渡渡鸟粗厚弯钩状喙背后可能的遗传机制。"
               },
               {
                 "t": "p",
-                "x": "IRS训练模型识别漫画中的不协调之处、加以消解，并与人类偏好保持一致；强化学习会奖励那些立足于视觉细节和文字游戏的解释。"
+                "x": "科学家们在面部发育的六个阶段中，将这种鸽子与其他鸟类进行比较，追踪各类基因何时开启和关闭，用收集到的数据训练AI模型给出预测，并将这些鸟的3D头骨测量数据纳入考量。Colossal科学家Beth Shapiro说：“机器在模式匹配方面比我们强得多。”"
               },
               {
                 "t": "p",
-                "x": "在New Yorker Cartoon Caption Contest中预测读者更喜欢两条配文中哪一条的任务上，最佳IRS模型得分76.1%，非专业人士为65.6%，未经修改的模型为55.6%。IRS模型在未经专门训练的情况下，在YesBut和DeepEval基准上也有所提升。"
-              },
-              {
-                "t": "p",
-                "x": "作者提醒，预测受众偏好并不等同于类人的幽默理解；模型可能误读画面或错过文化典故，而且数据主要是英语（English-language）和美国的。"
+                "x": "目标是培育出一种类似渡渡鸟的鸟，而非精确复制品；目前尚无雏鸟孵化，首只的目标时间是2030年代初。Northeastern的伦理学家Ronald Sandler表示，复活灭绝物种必须同时进行栖息地恢复和监测：“如果这些都做不到，那它不过是个科学项目。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un método de dibujantes ayuda\na la AI a juzgar leyendas",
-          "body": "Con el método IRS, la AI acierta el 76.1% al elegir leyendas del New Yorker, frente al 65.6% de humanos no expertos.",
-          "mini_headline": "Enseñar a la AI a entender el chiste",
+          "headline": "La AI acota la búsqueda del\nDNA del pico del dodo",
+          "body": "Colossal usó AI y mediciones 3D del cráneo para acotar las regiones de DNA que podrían moldear el pico del dodo.",
+          "mini_headline": "La AI y el pico del dodo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-                "cap": "Crédito: Mike Twohy, The New Yorker, 13 de agosto de 2007."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+                "cap": "Una transformación genética podría hacer aflorar al dodo en la paloma de Nicobar. Crédito: Renee Zhang/Northeastern University"
               },
               {
                 "t": "p",
-                "x": "Investigadores de la Koç University, el KUIS AI Center y la Hacettepe University, junto con Bob Mankoff, exeditor de viñetas de New Yorker, desarrollaron Incongruity–Resolution Supervision (IRS), un marco de entrenamiento para la comprensión del humor en AI presentado en EMNLP 2026. Se basa en la teoría de la incongruencia-resolución (Incongruity-resolution): el humor surge cuando se rompe una expectativa y luego se reinterpreta de forma significativa."
+                "x": "Colossal intenta recuperar el dodo editando el genoma de la paloma de Nicobar, su pariente vivo más cercano. La empresa anunció en octubre que su plataforma de AI GenoMorph ayudó a precisar la posible maquinaria genética detrás del pico grueso y ganchudo del dodo."
               },
               {
                 "t": "p",
-                "x": "IRS entrena a los modelos para identificar las incongruencias de una viñeta, resolverlas y alinearse con las preferencias humanas, con aprendizaje por refuerzo que premia las explicaciones basadas en detalles visuales y juegos de palabras."
+                "x": "Los científicos compararon la paloma con otras especies de aves a lo largo de seis etapas del desarrollo facial, siguieron cuándo se activaban y desactivaban distintos genes, entrenaron modelos de AI para ofrecer predicciones a partir de los datos recopilados y tuvieron en cuenta las mediciones 3D del cráneo de las aves. «Las máquinas son mucho mejores que nosotros para encontrar patrones», afirma Beth Shapiro, científica de Colossal."
               },
               {
                 "t": "p",
-                "x": "En la tarea del New Yorker Cartoon Caption Contest de predecir cuál de dos leyendas preferían los lectores, el mejor modelo IRS obtuvo un 76.1%, frente al 65.6% de los humanos no expertos y el 55.6% del modelo sin modificar. Los modelos IRS también mejoraron en los benchmarks YesBut y DeepEval sin haber sido entrenados en ellos."
+                "x": "El objetivo es un ave similar al dodo, no una copia exacta; aún no hay ningún polluelo, y el primero está previsto para principios de la década de 2030. Ronald Sandler, especialista en ética de Northeastern, sostiene que la desextinción debe ir acompañada de restauración del hábitat y seguimiento: «Si eso no ocurre, no es más que un proyecto científico»."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIでドードーの\nくちばしDNAを絞り込む",
+          "body": "ColossalはAIと3D頭骨計測でドードーのくちばしを形作りうるDNA領域を絞った。",
+          "mini_headline": "AIとドードーのくちばし",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+                "cap": "遺伝的な作り替えで、ミノバトからドードーらしさを引き出せるかもしれない。写真：Renee Zhang/Northeastern University"
               },
               {
                 "t": "p",
-                "x": "Los autores advierten que predecir las preferencias del público no equivale a una comprensión del humor similar a la humana; los modelos pueden malinterpretar lo visual o pasar por alto referencias culturales, y los datos son mayoritariamente en inglés (English-language) y estadounidenses."
+                "x": "Colossalは、ドードーに最も近い現生の近縁種であるミノバトのゲノムを編集し、ドードーを復活させようとしている。同社は10月、自社のAIプラットフォームGenoMorphが、ドードーの太く鉤状に曲がったくちばしを生む遺伝的な仕組みの候補を突き止めるのに役立ったと発表した。"
+              },
+              {
+                "t": "p",
+                "x": "科学者たちは顔の発生の六つの段階にわたってこのハトを他の鳥類と比較し、さまざまな遺伝子がいつオンになりオフになるかを追跡した。さらに収集したデータを基に予測を出すようAIモデルを訓練し、鳥たちの3D頭骨計測値も考慮に入れた。Colossalの科学者Beth Shapiroは「パターン照合では機械のほうが私たちよりはるかに優れている」と話す。"
+              },
+              {
+                "t": "p",
+                "x": "目指すのは正確な複製ではなくドードーに似た鳥だ。まだ孵化したひなはおらず、最初の一羽は2030年代初めを目標としている。Northeasternの倫理学者Ronald Sandlerは、絶滅種の復活には生息地の回復とモニタリングが伴わなければならないとし、「それが実現しなければ、ただの科学プロジェクトにすぎない」と述べる。"
               }
             ]
           }
@@ -1537,125 +1011,431 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "만화가의 방식 빌려\nAI가 뉴요커 캡션 고른다",
-          "body": "IRS 학습 AI가 뉴요커 캡션 선택 76.1%로 비전문가 65.6%를 앞섰다.",
-          "mini_headline": "AI에게 농담 이해 가르치기",
+          "headline": "AI로 도도새 부리\nDNA 탐색 범위 좁혀",
+          "body": "Colossal은 AI와 3D 두개골 측정으로 도도새 부리 DNA 후보를 좁혔다.",
+          "mini_headline": "AI와 도도새의 부리",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-                "cap": "출처: Mike Twohy, The New Yorker, 2007년 8월 13일."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+                "cap": "유전적 개조로 니코바르비둘기에게서 도도새의 모습을 끌어낼 수 있을지도 모른다. 사진: Renee Zhang/Northeastern University"
               },
               {
                 "t": "p",
-                "x": "Koç University, KUIS AI Center, Hacettepe University 연구진은 New Yorker 만화 편집자를 지낸 Bob Mankoff와 함께 AI의 유머 이해를 위한 훈련 프레임워크 Incongruity–Resolution Supervision(IRS)을 개발해 EMNLP 2026에서 발표했다. 이 틀은 불일치-해소(Incongruity-resolution) 이론에 바탕을 둔다. 기대가 어긋난 뒤 의미 있는 방식으로 다시 해석될 때 유머가 생긴다는 이론이다."
+                "x": "Colossal은 도도새와 가장 가까운 현생 친척인 니코바르비둘기의 유전체를 편집해 도도새를 되살리려 한다. 회사는 10월, 자사 AI 플랫폼 GenoMorph가 도도새의 두껍고 갈고리처럼 휜 부리 뒤에 있을 법한 유전적 메커니즘을 짚어내는 데 도움을 줬다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "IRS는 모델이 만화 속 불일치를 찾아내고 해소하며 사람의 선호에 맞추도록 훈련한다. 강화학습은 시각적 세부와 말장난에 근거한 설명에 보상을 준다."
+                "x": "과학자들은 얼굴 발달의 여섯 단계에 걸쳐 이 비둘기를 다른 조류와 비교하며 여러 유전자가 언제 켜지고 꺼지는지 추적했고, 수집한 데이터로 AI 모델을 훈련해 예측을 내놓게 했으며, 새들의 3D 두개골 측정값도 함께 고려했다. Colossal의 과학자 Beth Shapiro는 “기계는 패턴 맞추기에서 우리보다 훨씬 뛰어나다”고 말한다."
               },
               {
                 "t": "p",
-                "x": "독자가 두 캡션 중 어느 쪽을 더 좋아했는지 맞히는 New Yorker Cartoon Caption Contest 과제에서 최고 IRS 모델은 76.1%를 기록했다. 비전문가 인간은 65.6%, 수정하지 않은 모델은 55.6%였다. IRS 모델은 YesBut과 DeepEval 벤치마크에서도 따로 훈련하지 않고 성능이 올랐다."
-              },
-              {
-                "t": "p",
-                "x": "저자들은 청중의 선호를 예측하는 일이 인간 같은 유머 이해와 같지 않다고 경고한다. 모델은 시각 정보를 잘못 읽거나 문화적 맥락을 놓칠 수 있고, 데이터도 대부분 영어(English-language)로 된 미국 자료다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "漫画家の手法でAIが\nニューヨーカーの笑い判定",
-          "body": "IRS訓練でAIはキャプション選択で76.1%に達し、非専門家の65.6%を上回った。",
-          "mini_headline": "AIに笑いを教える",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-                "cap": "出典：Mike Twohy, The New Yorker, 2007年8月13日。"
-              },
-              {
-                "t": "p",
-                "x": "Koç University、KUIS AI Center、Hacettepe Universityの研究者は、New Yorkerの元漫画編集者Bob Mankoffと協力し、AIのユーモア理解のための訓練フレームワークIncongruity–Resolution Supervision（IRS）を開発して、EMNLP 2026で発表した。基盤は不一致・解消（Incongruity-resolution）理論で、期待が裏切られ、それが意味のある形で解釈し直されたときにユーモアが生まれるとする。"
-              },
-              {
-                "t": "p",
-                "x": "IRSは、モデルが漫画の中の不一致を見つけて解消し、人間の好みに合わせるよう訓練する。強化学習は、視覚的な細部や言葉遊びに根ざした説明に報酬を与える。"
-              },
-              {
-                "t": "p",
-                "x": "New Yorker Cartoon Caption Contestで、読者が二つのキャプションのどちらを好んだかを予測する課題において、最良のIRSモデルは76.1%を記録した。非専門家の人間は65.6%、改変前のモデルは55.6%だった。IRSモデルは、YesButとDeepEvalのベンチマークでも、それらで訓練していないにもかかわらず成績が向上した。"
-              },
-              {
-                "t": "p",
-                "x": "著者らは、観客の好みを予測することは人間のようなユーモア理解と同じではないと注意を促す。モデルは視覚情報を読み違えたり文化的な言及を見落としたりすることがあり、データも主に英語（English-language）で米国のものだ。"
+                "x": "목표는 정확한 복제가 아니라 도도새를 닮은 새다. 아직 부화한 개체는 없으며, 첫 개체는 2030년대 초를 목표로 한다. Northeastern의 윤리학자 Ronald Sandler는 멸종 복원에는 서식지 복원과 모니터링이 반드시 따라야 한다며 “그런 일이 일어나지 않는다면 그저 과학 프로젝트일 뿐”이라고 말한다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "借鉴漫画家方法\nAI评判纽约客漫画配文",
-          "body": "经不协调-消解训练，AI在《纽约客》配文选择上达76.1%，超过非专业人士的65.6%。",
-          "mini_headline": "教AI听懂笑话",
+          "headline": "AI缩小渡渡鸟\n喙部DNA搜索范围",
+          "body": "Colossal科学家借助AI和3D头骨测量，缩小了可能决定渡渡鸟喙形的DNA区域。",
+          "mini_headline": "AI与渡渡鸟的喙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-                "cap": "来源：Mike Twohy, The New Yorker, 2007年8月13日。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+                "cap": "基因改造或许能让尼柯巴鸠显现出渡渡鸟的特征。图片来源：Renee Zhang/Northeastern University"
               },
               {
                 "t": "p",
-                "x": "来自Koç University、KUIS AI Center和Hacettepe University的研究人员与《纽约客》（New Yorker）前漫画编辑Bob Mankoff合作，开发了用于AI幽默理解的训练框架Incongruity–Resolution Supervision（IRS），并在EMNLP 2026上发表。该框架以不协调—消解（Incongruity-resolution）理论为基础：当预期被打破、随后又以有意义的方式被重新解读时，幽默便产生了。"
+                "x": "Colossal正试图通过编辑渡渡鸟现存最近亲缘物种尼柯巴鸠的基因组，让渡渡鸟复活。该公司10月宣布，其AI平台GenoMorph帮助锁定了渡渡鸟粗厚弯钩状喙背后可能的遗传机制。"
               },
               {
                 "t": "p",
-                "x": "IRS训练模型识别漫画中的不协调之处、加以消解，并与人类偏好保持一致；强化学习会奖励那些立足于视觉细节和文字游戏的解释。"
+                "x": "科学家们在面部发育的六个阶段中，将这种鸽子与其他鸟类进行比较，追踪各类基因何时开启和关闭，用收集到的数据训练AI模型给出预测，并将这些鸟的3D头骨测量数据纳入考量。Colossal科学家Beth Shapiro说：“机器在模式匹配方面比我们强得多。”"
               },
               {
                 "t": "p",
-                "x": "在New Yorker Cartoon Caption Contest中预测读者更喜欢两条配文中哪一条的任务上，最佳IRS模型得分76.1%，非专业人士为65.6%，未经修改的模型为55.6%。IRS模型在未经专门训练的情况下，在YesBut和DeepEval基准上也有所提升。"
-              },
-              {
-                "t": "p",
-                "x": "作者提醒，预测受众偏好并不等同于类人的幽默理解；模型可能误读画面或错过文化典故，而且数据主要是英语（English-language）和美国的。"
+                "x": "目标是培育出一种类似渡渡鸟的鸟，而非精确复制品；目前尚无雏鸟孵化，首只的目标时间是2030年代初。Northeastern的伦理学家Ronald Sandler表示，复活灭绝物种必须同时进行栖息地恢复和监测：“如果这些都做不到，那它不过是个科学项目。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un método de dibujantes ayuda\na la AI a juzgar leyendas",
-          "body": "Con el método IRS, la AI acierta el 76.1% al elegir leyendas del New Yorker, frente al 65.6% de humanos no expertos.",
-          "mini_headline": "Enseñar a la AI a entender el chiste",
+          "headline": "La AI acota la búsqueda del\nDNA del pico del dodo",
+          "body": "Colossal usó AI y mediciones 3D del cráneo para acotar las regiones de DNA que podrían moldear el pico del dodo.",
+          "mini_headline": "La AI y el pico del dodo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/teaching-ai-to-get-the.jpg",
-                "cap": "Crédito: Mike Twohy, The New Yorker, 13 de agosto de 2007."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+                "cap": "Una transformación genética podría hacer aflorar al dodo en la paloma de Nicobar. Crédito: Renee Zhang/Northeastern University"
               },
               {
                 "t": "p",
-                "x": "Investigadores de la Koç University, el KUIS AI Center y la Hacettepe University, junto con Bob Mankoff, exeditor de viñetas de New Yorker, desarrollaron Incongruity–Resolution Supervision (IRS), un marco de entrenamiento para la comprensión del humor en AI presentado en EMNLP 2026. Se basa en la teoría de la incongruencia-resolución (Incongruity-resolution): el humor surge cuando se rompe una expectativa y luego se reinterpreta de forma significativa."
+                "x": "Colossal intenta recuperar el dodo editando el genoma de la paloma de Nicobar, su pariente vivo más cercano. La empresa anunció en octubre que su plataforma de AI GenoMorph ayudó a precisar la posible maquinaria genética detrás del pico grueso y ganchudo del dodo."
               },
               {
                 "t": "p",
-                "x": "IRS entrena a los modelos para identificar las incongruencias de una viñeta, resolverlas y alinearse con las preferencias humanas, con aprendizaje por refuerzo que premia las explicaciones basadas en detalles visuales y juegos de palabras."
+                "x": "Los científicos compararon la paloma con otras especies de aves a lo largo de seis etapas del desarrollo facial, siguieron cuándo se activaban y desactivaban distintos genes, entrenaron modelos de AI para ofrecer predicciones a partir de los datos recopilados y tuvieron en cuenta las mediciones 3D del cráneo de las aves. «Las máquinas son mucho mejores que nosotros para encontrar patrones», afirma Beth Shapiro, científica de Colossal."
               },
               {
                 "t": "p",
-                "x": "En la tarea del New Yorker Cartoon Caption Contest de predecir cuál de dos leyendas preferían los lectores, el mejor modelo IRS obtuvo un 76.1%, frente al 65.6% de los humanos no expertos y el 55.6% del modelo sin modificar. Los modelos IRS también mejoraron en los benchmarks YesBut y DeepEval sin haber sido entrenados en ellos."
+                "x": "El objetivo es un ave similar al dodo, no una copia exacta; aún no hay ningún polluelo, y el primero está previsto para principios de la década de 2030. Ronald Sandler, especialista en ética de Northeastern, sostiene que la desextinción debe ir acompañada de restauración del hábitat y seguimiento: «Si eso no ocurre, no es más que un proyecto científico»."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIでドードーの\nくちばしDNAを絞り込む",
+          "body": "ColossalはAIと3D頭骨計測でドードーのくちばしを形作りうるDNA領域を絞った。",
+          "mini_headline": "AIとドードーのくちばし",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+                "cap": "遺伝的な作り替えで、ミノバトからドードーらしさを引き出せるかもしれない。写真：Renee Zhang/Northeastern University"
               },
               {
                 "t": "p",
-                "x": "Los autores advierten que predecir las preferencias del público no equivale a una comprensión del humor similar a la humana; los modelos pueden malinterpretar lo visual o pasar por alto referencias culturales, y los datos son mayoritariamente en inglés (English-language) y estadounidenses."
+                "x": "Colossalは、ドードーに最も近い現生の近縁種であるミノバトのゲノムを編集し、ドードーを復活させようとしている。同社は10月、自社のAIプラットフォームGenoMorphが、ドードーの太く鉤状に曲がったくちばしを生む遺伝的な仕組みの候補を突き止めるのに役立ったと発表した。"
+              },
+              {
+                "t": "p",
+                "x": "科学者たちは顔の発生の六つの段階にわたってこのハトを他の鳥類と比較し、さまざまな遺伝子がいつオンになりオフになるかを追跡した。さらに収集したデータを基に予測を出すようAIモデルを訓練し、鳥たちの3D頭骨計測値も考慮に入れた。Colossalの科学者Beth Shapiroは「パターン照合では機械のほうが私たちよりはるかに優れている」と話す。"
+              },
+              {
+                "t": "p",
+                "x": "目指すのは正確な複製ではなくドードーに似た鳥だ。まだ孵化したひなはおらず、最初の一羽は2030年代初めを目標としている。Northeasternの倫理学者Ronald Sandlerは、絶滅種の復活には生息地の回復とモニタリングが伴わなければならないとし、「それが実現しなければ、ただの科学プロジェクトにすぎない」と述べる。"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "quanta-snowfly-antifreeze",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AlphaFold로 본\n눈파리의 추위 생존법",
+      "body": "AlphaFold로 들여다본 눈파리 미지 유전자는 남극 어류 부동 단백질을 닮았다.",
+      "mini_headline": "AlphaFold와 눈파리",
+      "tool": "Science",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+            "cap": "눈파리 유전체에서 남극 어류와 동면하는 북극 포유류의 것과 비슷한 내동결성 유전자가 나왔다."
+          },
+          {
+            "t": "p",
+            "x": "눈파리는 얼기 직전까지 움직이고, 고를 수만 있다면 영하의 온도를 더 좋아한다. Northwestern의 Marco Gallio와 함께 눈파리 유전체 프로젝트를 공동으로 이끈 Lund University의 유전학자 Marcus Stensmyr는 “어떻게 봐도 이미 죽었어야 한다”고 말한다."
+          },
+          {
+            "t": "p",
+            "x": "연구팀은 눈파리에서 많이 발현되는 유전자 한 무리를 찾았지만 데이터베이스에는 일치하는 항목이 없었다. 난감해진 연구팀이 AI 소프트웨어 AlphaFold로 이 유전자들이 만드는 단백질 구조를 모델링하자, 남극 어류의 부동 단백질과 매우 닮은 구조가 나타났다."
+          },
+          {
+            "t": "video",
+            "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+          },
+          {
+            "t": "p",
+            "x": "유전체에는 동면 포유류의 열 생성과 관련된 서열도 들어 있다. 과학자들은 이 메커니즘이 가설이라고 강조한다. 눈파리의 부동 유전자를 발현하도록 만든 Drosophila는 영하에서 더 잘 버텼지만, 비판자들은 직접 측정한 결과를 원한다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "AlphaFold helps explain how\nsnow flies survive the cold",
+          "body": "AlphaFold models showed that unmatched snow fly genes encode proteins resembling Antarctic fish antifreeze proteins.",
+          "mini_headline": "AlphaFold and snow flies",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+                "cap": "A study of the snow fly genome found freeze-tolerance genes similar to those of Antarctic fish and hibernating Arctic mammals."
+              },
+              {
+                "t": "p",
+                "x": "Snow flies stay active right up until they freeze, and prefer subzero temperatures when given the choice. “They should be dead, by all accounts,” says Lund University geneticist Marcus Stensmyr, who co-led the snow fly genome project with Northwestern’s Marco Gallio."
+              },
+              {
+                "t": "p",
+                "x": "The team identified a set of genes that snow flies express highly, but found no matches in databases. They were flummoxed until they used the AI software AlphaFold to model the protein structures the genes encode, revealing structures that strongly resemble the antifreeze proteins of Antarctic fish."
+              },
+              {
+                "t": "video",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+              },
+              {
+                "t": "p",
+                "x": "The genome also holds sequences linked to heat generation in hibernating mammals. The scientists stress that these mechanisms are hypotheses: Drosophila engineered to express the snow fly’s antifreeze genes survived better at subzero temperatures, but critics want direct measurements."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AlphaFold로 본\n눈파리의 추위 생존법",
+          "body": "AlphaFold로 들여다본 눈파리 미지 유전자는 남극 어류 부동 단백질을 닮았다.",
+          "mini_headline": "AlphaFold와 눈파리",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+                "cap": "눈파리 유전체에서 남극 어류와 동면하는 북극 포유류의 것과 비슷한 내동결성 유전자가 나왔다."
+              },
+              {
+                "t": "p",
+                "x": "눈파리는 얼기 직전까지 움직이고, 고를 수만 있다면 영하의 온도를 더 좋아한다. Northwestern의 Marco Gallio와 함께 눈파리 유전체 프로젝트를 공동으로 이끈 Lund University의 유전학자 Marcus Stensmyr는 “어떻게 봐도 이미 죽었어야 한다”고 말한다."
+              },
+              {
+                "t": "p",
+                "x": "연구팀은 눈파리에서 많이 발현되는 유전자 한 무리를 찾았지만 데이터베이스에는 일치하는 항목이 없었다. 난감해진 연구팀이 AI 소프트웨어 AlphaFold로 이 유전자들이 만드는 단백질 구조를 모델링하자, 남극 어류의 부동 단백질과 매우 닮은 구조가 나타났다."
+              },
+              {
+                "t": "video",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+              },
+              {
+                "t": "p",
+                "x": "유전체에는 동면 포유류의 열 생성과 관련된 서열도 들어 있다. 과학자들은 이 메커니즘이 가설이라고 강조한다. 눈파리의 부동 유전자를 발현하도록 만든 Drosophila는 영하에서 더 잘 버텼지만, 비판자들은 직접 측정한 결과를 원한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AlphaFoldで迫る\nユキガガンボの耐寒の謎",
+          "body": "AlphaFoldで、ユキガガンボの未知の遺伝子が南極魚の不凍タンパク質に似ると判明した。",
+          "mini_headline": "AlphaFoldとユキガガンボ",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+                "cap": "ユキガガンボのゲノム研究で、南極の魚や冬眠する北極の哺乳類と似た耐凍性遺伝子が見つかった。"
+              },
+              {
+                "t": "p",
+                "x": "ユキガガンボは凍りつく直前まで活動し、選べるなら氷点下の温度を好む。NorthwesternのMarco Gallioとともにユキガガンボのゲノム計画を共同で率いたLund Universityの遺伝学者Marcus Stensmyrは「どう考えても死んでいるはずだ」と言う。"
+              },
+              {
+                "t": "p",
+                "x": "チームはユキガガンボで強く発現している遺伝子群を特定したが、データベースには一致するものがなかった。途方に暮れていたが、AIソフトウェアAlphaFoldでそれらの遺伝子がコードするタンパク質の構造をモデル化したところ、南極の魚の不凍タンパク質によく似た構造が現れた。"
+              },
+              {
+                "t": "video",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ゲノムには、冬眠する哺乳類の熱産生に関わる配列も含まれている。研究者らはこれらの仕組みが仮説にすぎないと強調する。ユキガガンボの不凍遺伝子を発現させたDrosophilaは氷点下でよりよく生き延びたが、批判的な研究者は直接の測定を求めている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AlphaFold揭示\n雪蝇如何熬过严寒",
+          "body": "AlphaFold模型显示，雪蝇中无匹配的基因编码出类似南极鱼类抗冻蛋白的蛋白质。",
+          "mini_headline": "AlphaFold与雪蝇",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+                "cap": "一项雪蝇基因组研究发现了与南极鱼类和冬眠北极哺乳动物相似的耐冻基因。"
+              },
+              {
+                "t": "p",
+                "x": "雪蝇直到被冻住之前都保持活跃，而且在可以选择时更偏爱零下温度。与Northwestern的Marco Gallio共同领导雪蝇基因组项目的Lund University遗传学家Marcus Stensmyr说：“无论怎么看，它们都应该已经死了。”"
+              },
+              {
+                "t": "p",
+                "x": "团队找到了一组在雪蝇体内高度表达的基因，但在数据库中找不到任何匹配。他们一度困惑不已，直到使用AI软件AlphaFold对这些基因编码的蛋白质结构进行建模，结果显示这些结构与南极鱼类的抗冻蛋白高度相似。"
+              },
+              {
+                "t": "video",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+              },
+              {
+                "t": "p",
+                "x": "基因组中还含有与冬眠哺乳动物产热相关的序列。科学家强调，这些机制仍属假说：经改造表达雪蝇抗冻基因的Drosophila在零下温度中存活得更好，但批评者希望看到直接测量结果。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "AlphaFold explica cómo la mosca\nde la nieve sobrevive al frío",
+          "body": "Según AlphaFold, genes sin par de la mosca de nieve codifican proteínas como las anticongelantes de peces antárticos.",
+          "mini_headline": "AlphaFold y la mosca de la nieve",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+                "cap": "Un estudio del genoma de la mosca de la nieve halló genes de tolerancia a la congelación similares a los de peces antárticos y mamíferos árticos que hibernan."
+              },
+              {
+                "t": "p",
+                "x": "Las moscas de la nieve siguen activas hasta el momento en que se congelan y, si pueden elegir, prefieren temperaturas bajo cero. «Deberían estar muertas, se mire por donde se mire», dice el genetista Marcus Stensmyr, de la Lund University, que codirigió el proyecto del genoma de la mosca de la nieve con Marco Gallio, de Northwestern."
+              },
+              {
+                "t": "p",
+                "x": "El equipo identificó un conjunto de genes que las moscas de la nieve expresan en abundancia, pero no encontró coincidencias en las bases de datos. Estaban desconcertados hasta que usaron el software de AI AlphaFold para modelar las estructuras de las proteínas que codifican esos genes, lo que reveló estructuras muy parecidas a las proteínas anticongelantes de los peces antárticos."
+              },
+              {
+                "t": "video",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+              },
+              {
+                "t": "p",
+                "x": "El genoma también contiene secuencias vinculadas a la generación de calor en mamíferos que hibernan. Los científicos subrayan que estos mecanismos son hipótesis: ejemplares de Drosophila modificados para expresar los genes anticongelantes de la mosca de la nieve sobrevivieron mejor a temperaturas bajo cero, pero los críticos piden mediciones directas."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AlphaFold로 본\n눈파리의 추위 생존법",
+          "body": "AlphaFold로 보니 눈파리 미지 유전자는 남극 어류 부동 단백질과 닮았다.",
+          "mini_headline": "AlphaFold와 눈파리",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+                "cap": "눈파리 유전체 연구에서 남극 어류와 동면하는 북극 포유류의 것과 비슷한 내동결성 유전자가 발견됐다."
+              },
+              {
+                "t": "p",
+                "x": "눈파리는 얼어붙기 직전까지 활동하며, 선택권이 주어지면 영하의 온도를 더 좋아한다. Northwestern의 Marco Gallio와 함께 눈파리 유전체 프로젝트를 공동으로 이끈 Lund University의 유전학자 Marcus Stensmyr는 “어떻게 봐도 이미 죽었어야 한다”고 말한다."
+              },
+              {
+                "t": "p",
+                "x": "연구팀은 눈파리에서 많이 발현되는 유전자 한 무리를 찾았지만 데이터베이스에서 일치하는 항목을 찾지 못했다. 당혹스러워하던 연구팀은 AI 소프트웨어 AlphaFold로 이 유전자들이 암호화하는 단백질 구조를 모델링했고, 남극 어류의 부동 단백질과 매우 닮은 구조를 확인했다."
+              },
+              {
+                "t": "video",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+              },
+              {
+                "t": "p",
+                "x": "유전체에는 동면하는 포유류의 열 생성과 관련된 서열도 있다. 과학자들은 이 메커니즘이 가설이라고 강조한다. 눈파리의 부동 유전자를 발현하도록 조작한 Drosophila는 영하에서 더 잘 살아남았지만, 비판자들은 직접 측정을 원한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AlphaFoldで迫る\nユキガガンボの耐寒の謎",
+          "body": "AlphaFoldで、ユキガガンボの未知の遺伝子が南極魚の不凍タンパク質に似ると判明した。",
+          "mini_headline": "AlphaFoldとユキガガンボ",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+                "cap": "ユキガガンボのゲノム研究で、南極の魚や冬眠する北極の哺乳類と似た耐凍性遺伝子が見つかった。"
+              },
+              {
+                "t": "p",
+                "x": "ユキガガンボは凍りつく直前まで活動し、選べるなら氷点下の温度を好む。NorthwesternのMarco Gallioとともにユキガガンボのゲノム計画を共同で率いたLund Universityの遺伝学者Marcus Stensmyrは「どう考えても死んでいるはずだ」と言う。"
+              },
+              {
+                "t": "p",
+                "x": "チームはユキガガンボで強く発現している遺伝子群を特定したが、データベースには一致するものがなかった。途方に暮れていたが、AIソフトウェアAlphaFoldでそれらの遺伝子がコードするタンパク質の構造をモデル化したところ、南極の魚の不凍タンパク質によく似た構造が現れた。"
+              },
+              {
+                "t": "video",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ゲノムには、冬眠する哺乳類の熱産生に関わる配列も含まれている。研究者らはこれらの仕組みが仮説にすぎないと強調する。ユキガガンボの不凍遺伝子を発現させたDrosophilaは氷点下でよりよく生き延びたが、批判的な研究者は直接の測定を求めている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AlphaFold揭示\n雪蝇如何熬过严寒",
+          "body": "AlphaFold模型显示，雪蝇中无匹配的基因编码出类似南极鱼类抗冻蛋白的蛋白质。",
+          "mini_headline": "AlphaFold与雪蝇",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+                "cap": "一项雪蝇基因组研究发现了与南极鱼类和冬眠北极哺乳动物相似的耐冻基因。"
+              },
+              {
+                "t": "p",
+                "x": "雪蝇直到被冻住之前都保持活跃，而且在可以选择时更偏爱零下温度。与Northwestern的Marco Gallio共同领导雪蝇基因组项目的Lund University遗传学家Marcus Stensmyr说：“无论怎么看，它们都应该已经死了。”"
+              },
+              {
+                "t": "p",
+                "x": "团队找到了一组在雪蝇体内高度表达的基因，但在数据库中找不到任何匹配。他们一度困惑不已，直到使用AI软件AlphaFold对这些基因编码的蛋白质结构进行建模，结果显示这些结构与南极鱼类的抗冻蛋白高度相似。"
+              },
+              {
+                "t": "video",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+              },
+              {
+                "t": "p",
+                "x": "基因组中还含有与冬眠哺乳动物产热相关的序列。科学家强调，这些机制仍属假说：经改造表达雪蝇抗冻基因的Drosophila在零下温度中存活得更好，但批评者希望看到直接测量结果。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "AlphaFold explica cómo la mosca\nde la nieve sobrevive al frío",
+          "body": "Según AlphaFold, genes sin par de la mosca de nieve codifican proteínas como las anticongelantes de peces antárticos.",
+          "mini_headline": "AlphaFold y la mosca de la nieve",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+                "cap": "Un estudio del genoma de la mosca de la nieve halló genes de tolerancia a la congelación similares a los de peces antárticos y mamíferos árticos que hibernan."
+              },
+              {
+                "t": "p",
+                "x": "Las moscas de la nieve siguen activas hasta el momento en que se congelan y, si pueden elegir, prefieren temperaturas bajo cero. «Deberían estar muertas, se mire por donde se mire», dice el genetista Marcus Stensmyr, de la Lund University, que codirigió el proyecto del genoma de la mosca de la nieve con Marco Gallio, de Northwestern."
+              },
+              {
+                "t": "p",
+                "x": "El equipo identificó un conjunto de genes que las moscas de la nieve expresan en abundancia, pero no encontró coincidencias en las bases de datos. Estaban desconcertados hasta que usaron el software de AI AlphaFold para modelar las estructuras de las proteínas que codifican esos genes, lo que reveló estructuras muy parecidas a las proteínas anticongelantes de los peces antárticos."
+              },
+              {
+                "t": "video",
+                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+              },
+              {
+                "t": "p",
+                "x": "El genoma también contiene secuencias vinculadas a la generación de calor en mamíferos que hibernan. Los científicos subrayan que estos mecanismos son hipótesis: ejemplares de Drosophila modificados para expresar los genes anticongelantes de la mosca de la nieve sobrevivieron mejor a temperaturas bajo cero, pero los críticos piden mediciones directas."
               }
             ]
           }

@@ -13611,6 +13611,128 @@
           "x": "En colaboración con una plataforma de publicación interactiva, el equipo de Shendure hizo que las figuras pudieran explorarse, enlazadas al código y los datos subyacentes. \"Con STEAM queremos crear un espacio de juego para explorar potenciadores\", dice Shendure. \"No solo algo sobre lo que se pueda leer, sino algo que se pueda usar para seguir las propias preguntas\". El primer autor, Chengxiang Qiu, es ahora profesor adjunto en Dartmouth College."
         }
       ]
+    },
+    "science/sciam-dwarf-planet-llm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
+          "cap": "Esta recreación artística muestra un oscuro planeta enano a la deriva en los confines del sistema solar."
+        },
+        {
+          "t": "p",
+          "x": "Unos astrónomos aficionados que usan Claude, de Anthropic, afirman haber encontrado un posible planeta enano en archivos públicos de imágenes de telescopio. Los ingenieros de software Joshua Wolk y Luke Farritor, junto con el investigador de AI Will DePue, descubrieron el candidato en datos iniciales del Vera C. Rubin Observatory de abril y mayo de 2025."
+        },
+        {
+          "t": "p",
+          "x": "El equipo usó los modelos comerciales de AI para escribir código que buscara en los datos objetos de movimiento lento en una región concurrida cerca del plano galáctico, y luego confirmó la detección cotejando unos 50 mil millones de órbitas posibles con imágenes archivadas de sondeos anteriores. Mario Jurić, de Rubin, pasó los datos por los sistemas de verificación de Rubin y afirma que el objeto probablemente es real."
+        },
+        {
+          "t": "p",
+          "x": "A juzgar por su brillo, mide unos 590 kilómetros de diámetro, y su órbita oscila entre 32 y 79 unidades astronómicas del Sol. La Unión Astronómica Internacional aún no lo ha reconocido formalmente. Matthew Holman, de Harvard, dice que Claude probablemente usó herramientas de código abierto que él mismo creó."
+        }
+      ]
+    },
+    "science/mit-qm-rl-atom-cooling": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores del grupo del profesor Vladan Vuletić en el MIT, en colaboración con Quantum Machines, han demostrado el primer enfriamiento por retroalimentación en tiempo real de un único átomo neutro mediante una política de aprendizaje por refuerzo profundo (RL) que se ejecuta directamente en hardware FPGA de control cuántico. El equipo entrenó una red neuronal Soft Actor-Critic mediante aprendizaje por transferencia sim-to-real y desplegó la red actor en un controlador Quantum Machines OPX+, con lo que logró una latencia computacional en lazo cerrado de 7.3 μs y enfrió un único átomo de cesio con una constante de tiempo de 388 μs, aproximadamente dos periodos de oscilación del movimiento."
+        },
+        {
+          "t": "p",
+          "x": "El enfriamiento por retroalimentación convencional basado en modelos depende de estimadores de estado analíticos que se degradan ante la deriva experimental, las transiciones atómicas multinivel no modeladas y las mediciones limitadas por el ruido de disparo. Al introducir directamente en la red neuronal residente en la FPGA (FPGA-resident) un historial de siete fotogramas de recuentos normalizados de fotones transmitidos por la cavidad, el controlador infirió in situ las tendencias del movimiento y moduló la profundidad de las pinzas ópticas mediante un deflector acusto-óptico, sin comunicación de ida y vuelta con un PC anfitrión externo."
+        },
+        {
+          "t": "p",
+          "x": "La demostración establece un flujo de trabajo de control sim-to-real de lo clásico a lo cuántico aplicable a matrices de microcavidades, nanopartículas levitadas y preparación de estados de átomos neutros con múltiples parámetros, donde los modelos dinámicos analíticos son incompletos."
+        }
+      ]
+    },
+    "science/northeastern-dodo-beak-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
+          "cap": "Una transformación genética podría hacer aflorar al dodo en la paloma de Nicobar. Crédito: Renee Zhang/Northeastern University"
+        },
+        {
+          "t": "p",
+          "x": "Colossal intenta recuperar el dodo editando el genoma de la paloma de Nicobar, su pariente vivo más cercano. La empresa anunció en octubre que su plataforma de AI GenoMorph ayudó a precisar la posible maquinaria genética detrás del pico grueso y ganchudo del dodo."
+        },
+        {
+          "t": "p",
+          "x": "Los científicos compararon la paloma con otras especies de aves a lo largo de seis etapas del desarrollo facial, siguieron cuándo se activaban y desactivaban distintos genes, entrenaron modelos de AI para ofrecer predicciones a partir de los datos recopilados y tuvieron en cuenta las mediciones 3D del cráneo de las aves. «Las máquinas son mucho mejores que nosotros para encontrar patrones», afirma Beth Shapiro, científica de Colossal."
+        },
+        {
+          "t": "p",
+          "x": "El objetivo es un ave similar al dodo, no una copia exacta; aún no hay ningún polluelo, y el primero está previsto para principios de la década de 2030. Ronald Sandler, especialista en ética de Northeastern, sostiene que la desextinción debe ir acompañada de restauración del hábitat y seguimiento: «Si eso no ocurre, no es más que un proyecto científico»."
+        }
+      ]
+    },
+    "science/quanta-snowfly-antifreeze": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
+          "cap": "Un estudio del genoma de la mosca de la nieve halló genes de tolerancia a la congelación similares a los de peces antárticos y mamíferos árticos que hibernan."
+        },
+        {
+          "t": "p",
+          "x": "Las moscas de la nieve siguen activas hasta el momento en que se congelan y, si pueden elegir, prefieren temperaturas bajo cero. «Deberían estar muertas, se mire por donde se mire», dice el genetista Marcus Stensmyr, de la Lund University, que codirigió el proyecto del genoma de la mosca de la nieve con Marco Gallio, de Northwestern."
+        },
+        {
+          "t": "p",
+          "x": "El equipo identificó un conjunto de genes que las moscas de la nieve expresan en abundancia, pero no encontró coincidencias en las bases de datos. Estaban desconcertados hasta que usaron el software de AI AlphaFold para modelar las estructuras de las proteínas que codifican esos genes, lo que reveló estructuras muy parecidas a las proteínas anticongelantes de los peces antárticos."
+        },
+        {
+          "t": "video",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+        },
+        {
+          "t": "p",
+          "x": "El genoma también contiene secuencias vinculadas a la generación de calor en mamíferos que hibernan. Los científicos subrayan que estos mecanismos son hipótesis: ejemplares de Drosophila modificados para expresar los genes anticongelantes de la mosca de la nieve sobrevivieron mejor a temperaturas bajo cero, pero los críticos piden mediciones directas."
+        }
+      ]
+    },
+    "science/nmi-emotion-geometry-mllm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
+          "cap": "Fig. 1: Panorama del flujo experimental y analítico."
+        },
+        {
+          "t": "p",
+          "x": "Que los sistemas de inteligencia artificial representen conceptos abstractos de forma similar a la humana es central para una AI confiable. Los autores muestran la geometría afectiva emergente en los grandes modelos de lenguaje (LLMs) y los LLM multimodales (MLLMs) mediante un análisis a gran escala y sin etiquetas del comportamiento de las máquinas."
+        },
+        {
+          "t": "p",
+          "x": "A partir de embeddings de 30 dimensiones (30-dimensional) derivados de más de 12 millones de juicios triádicos de elección del elemento discordante (odd-one-out) sobre 2,180 videos de carga emocional, revelan una geometría que combina una organización categórica con dimensiones afectivas continuas. Esta estructura muestra fuertes correlaciones selectivas con las valoraciones humanas en 34 categorías emocionales y 14 dimensiones afectivas, y concilia el antiguo debate entre categorías y dimensiones en la ciencia afectiva."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
+          "cap": "Fig. 3: En los embeddings derivados surgen categorías emocionales y dimensiones afectivas similares a las humanas."
+        },
+        {
+          "t": "p",
+          "x": "Manipular componentes afectivos individuales permite orientar el contenido de video generado de manera predecible e interpretable para las personas. En el plano neural, el espacio afectivo MLLM-derived (derivado del MLLM) predice la actividad de fMRI humana en regiones socioemocionales de alto nivel (por ejemplo, la unión temporoparietal) con una precisión igual o superior a la de las valoraciones tradicionales de autoinforme humano."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig6_HTML.png",
+          "cap": "Fig. 6: Alineamiento neural de las representaciones afectivas derivadas del modelo y las valoradas por humanos."
+        },
+        {
+          "t": "p",
+          "x": "Los hallazgos muestran que los MLLMs convergen hacia un esquema de representación de la emoción abstracta biológicamente plausible y alineado con el cerebro, lo que establece un marco para la inteligencia social artificial."
+        }
+      ]
     }
   }
 }

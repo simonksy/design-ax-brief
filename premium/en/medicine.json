@@ -6818,6 +6818,137 @@
           "x": "At Cedars-Sinai, which integrated the platform with Epic in May, more than 60% of OpenEvidence queries are now powered by contextual evidence from the EHR just six months after launch."
         }
       ]
+    },
+    "medicine/mit-kaiser-pregnancy-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+        },
+        {
+          "t": "p",
+          "x": "A team from MIT’s Abdul Latif Jameel Clinic for Machine Learning in Health and Kaiser Permanente Northern California explored whether AI could more accurately detect risk to mothers during pregnancy, publishing initial findings in Nature Communications Health."
+        },
+        {
+          "t": "p",
+          "x": "The model was trained on Kaiser Permanente Northern California data from more than 400,000 pregnancies over 10 years, covering seven risk categories: preeclampsia, gestational hypertension, gestational diabetes, preterm birth, stillbirth, placental abruption, and small for gestational age. Findings were validated against a smaller dataset from the NIH’s “All of Us” project."
+        },
+        {
+          "t": "p",
+          "x": "The authors found that consistent blood pressure monitoring can significantly increase prediction capacity, and that predicting gestational diabetes, preeclampsia and gestational hypertension could have clinical impact while being economically viable. Some data under-predicted complications for subsets of the population, like gestational hypertension in Black women."
+        },
+        {
+          "t": "p",
+          "x": "The early model isn’t yet ready for doctors’ offices; Marzyeh Ghassemi hopes the next round can include a clinical trial inside a hospital system."
+        }
+      ]
+    },
+    "medicine/llm-trial-recruitment-narratives": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
+          "cap": "Fig. 1"
+        },
+        {
+          "t": "p",
+          "x": "Clinical trials are the primary way to test new treatments, but many fail because they can’t recruit enough subjects. Investigators manually review patients’ records to identify subjects, a slow, time-consuming process. This study aims to develop large language models to assist with subject screening using clinical narratives."
+        },
+        {
+          "t": "p",
+          "x": "The researchers compared three strategies to alleviate the “Lost in the Middle” issue of LLMs on long documents: original long-context, named entity recognition-based extractive summarization, and retrieval-augmented generation (RAG), evaluated on the 2018 n2c2 Track 1 benchmark dataset."
+        },
+        {
+          "t": "p",
+          "x": "MedGemma-27B-it with RAG achieved the best micro-F1 score of 91.2%. Compared with using full notes, it reduces latency per decision by 47% and total GPU-hours by 61%. The authors conclude that generative LLMs with RAG can assist clinical trial recruitment, and real-world adoption should consider both efficiency and computing cost."
+        }
+      ]
+    },
+    "medicine/darpa-triage-challenge-robots": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+          "cap": "Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "The DARPA Triage Challenge asked teams to build drones and ground robots that could find casualties, assess their injuries, and help human medics decide who to save first. The $1.5 million grand prize went to RoboScout, a University of Maryland team that paired custom drones with three Boston Dynamics Spot robot dogs. The finals ran at Disaster City near College Station, Texas, from November 5 to 13, 2026."
+        },
+        {
+          "t": "p",
+          "x": "Drones map the scene with color-coded pins for each casualty; the Spot dogs search inside buildings and under vehicles. A dog reads heart rate from skin-tone fluctuations with a 4K camera from two meters away. Everything goes into the team’s triage AI, Morty, trained on real-world trauma statistics."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
+          "cap": "Robots worked alongside human medics during the competition. Credit: DARPA | Paul Flacks"
+        },
+        {
+          "t": "p",
+          "x": "RoboScout and its medics found every casualty; medics working alone found only about half. The team used manual control for nearly 40 percent of each run. “Human supervision is required, even for autonomous operation,” said Derek Paley."
+        }
+      ]
+    },
+    "medicine/mayo-cholangio-rna-subtyping": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
+          "cap": "Getty"
+        },
+        {
+          "t": "p",
+          "x": "Mayo Clinic researchers developed a method to classify molecular subtypes of cholangiocarcinoma, or bile duct cancer, an approach that could make it easier for researchers to study larger groups of patients and discover more effective therapies. The study was published in Mayo Clinic Proceedings."
+        },
+        {
+          "t": "p",
+          "x": "In the proof-of-concept study, using tumor data from 249 patients treated at Mayo Clinic and Fudan University in China, the model used 20 RNA measurements to approximate cholangiocarcinoma tumor types previously identified using more than 35,000 molecular measurements. The model achieved about 84% accuracy."
+        },
+        {
+          "t": "img",
+          "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
+          "cap": "Rory Smoot, M.D."
+        },
+        {
+          "t": "p",
+          "x": "“We wanted to develop a method to help simplify and share this existing information across institutions,” says senior author Rory Smoot, M.D. The method needs further validation before researchers can determine whether it can be used broadly across research institutions."
+        }
+      ]
+    },
+    "medicine/cambridge-kidney-ct-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/3634/live/3dc22810-efcb-11f1-a094-5fdc692f3e33.jpg.webp",
+          "cap": "Researchers said the AI tool \"could make it feasible to look for kidney cancers opportunistically when people are already having scans for other reasons\""
+        },
+        {
+          "t": "p",
+          "x": "A new artificial intelligence (AI) tool can detect kidney cancer before symptoms appear, researchers have said. About 14,500 people are diagnosed with the disease every year in the UK but there is currently no screening tool to identify it; 87% of people show no symptoms."
+        },
+        {
+          "t": "p",
+          "x": "Scientists at the University of Cambridge said they had developed an AI tool that identified every case of kidney cancer from CT scans taken during a trial. Doctors usually use contrast-enhanced CT, which involves injecting a dye, but the new tool could correctly identify kidney cancers from normal CT scans, making the process quicker and cheaper."
+        },
+        {
+          "t": "p",
+          "x": "As set out in the research published on Nature Health, the tool was trained using 1,300 CT scans, then tested on the scans of 3,999 people who did not have symptoms. Thirteen were found to have kidney cancer, with the AI correctly identifying all 13 cases."
+        },
+        {
+          "t": "p",
+          "x": "Dr Zeyu Gao, from the Early Cancer Institute, said: \"Most early kidney cancers are silent, which makes them hard to catch at an early stage, but our approach shows that AI may help find them before it's too late.\""
+        },
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/news/1024/cpsprodpb/8d60/live/c2e57220-efd7-11f1-9d75-35c170d1740c.png.webp",
+          "cap": "Dr Mireia Crispin-Ortuzar said scans for other health issues could double up as kidney scans in the future"
+        },
+        {
+          "t": "p",
+          "x": "Prof Grant Stewart said using the AI as a triage tool \"allows doctors to focus on those scans where there's a suspected cancer\", while Kidney Cancer UK said further validation is needed before wider adoption."
+        }
+      ]
     }
   }
 }

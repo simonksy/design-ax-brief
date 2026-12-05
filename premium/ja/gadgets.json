@@ -14743,6 +14743,158 @@
           "x": "Snapは新規注文分の出荷を2027年初めに始める見込みだとしている。Snapによれば、グラスはデュアルSnapdragonプロセッサー、六基のカメラ、128GB のストレージを備え、混合利用で最大四時間使える。"
         }
       ]
+    },
+    "gadgets/acer-googlebook14-glowbar": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GoogleのAndroidノートPCプラットフォーム第一弾のコンバーチブルとして、10月上旬に一部市場で発売されたAcerのGooglebook 14が、インドで正式に発売された。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+          "cap": "ラップトップモードとテントモードのGooglebook 14。天板のGlowbarが見えるAcer公式写真"
+        },
+        {
+          "t": "p",
+          "x": "Googlebook 14（GP714-91N）は重さ1.14 kg、厚さ13.9 mmのアルミニウム・マグネシウム製コンバーチブルで、360度ヒンジを備え、MIL-STD 810Hの試験をクリアしている。天板のライトバー「Glowbar」は通知時とGemini音声セッション時に点灯する。14インチWQXGA+ OLED（2880 × 1800、500ニト）はUSI 2.0スタイラスに対応する。構成はIntel Core Ultra 5 325またはCore Ultra 7 355、16GB LPDDR5X（最大32GB）、512GB SSDだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+          "cap": "14インチOLEDディスプレイにGooglebook OSを表示して開いたGooglebook 14。Acer Indiaストアの公式写真"
+        },
+        {
+          "t": "p",
+          "x": "OSはChromeOSでもWindowsでもなく、Googlebook OSだ。Geminiツールには、画面上の項目に働きかけるMagic Pointer、入力したプロンプトからカスタムウィジェットを作るCreate My Widget、口述した音声を整えるRamblerがある。対応するAndroidスマートフォンのアプリや文書をノートPCに引き継ぐこともできる。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+          "cap": "スマートフォンと併用するGooglebook 14のAcer公式ライフスタイル写真"
+        },
+        {
+          "t": "p",
+          "x": "Acerは71Wh バッテリーの駆動時間を最大16時間としている。インドでの価格はCore Ultra 5モデルがRs. 149,999（~$1,613）、Core Ultra 7モデルがRs. 164,999（~$1,774）だ。"
+        }
+      ]
+    },
+    "gadgets/xda-26b-phone-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+          "cap": "Locally経由で動作するGemma 4 26B"
+        },
+        {
+          "t": "p",
+          "x": "Siriは今も大半の質問にウェブリンクの一覧で答え、iOS 27.3ベータでは無料のSiri AI利用枠が削られると報じられている。筆者のゲーミングPCではすでにGoogleのGemma 4 26B A4Bが動いており、LM Studioの無料アプリLocallyを使えばスマホからも利用できる。"
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "iPhoneのLocallyアプリのホーム画面"
+        },
+        {
+          "t": "p",
+          "x": "筆者のiPhoneはA14 Bionicと4GB RAMしか積んでいないが、LM StudioのLM LinkがPCのRTX 4070 Ti Superでモデルを読み込み、暗号化された接続でスマホに提供する。QAT Q4_0ビルドは16K コンテキストでは16GB VRAMに収まらなかったため、八つの層のエキスパートを32GB DDR5に移した。それでも毎秒約75トークンを生成する。"
+        },
+        {
+          "t": "p",
+          "x": "MSIの簡体字中国語版マザーボードマニュアルを渡すと、Siriはウェブリンクを三つ返し、Apple Translateはunbuffered memoryを\"non-cache\"メモリと訳した。Gemmaはその一文を正しく訳し、DPCとrankの表記も説明した。"
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "明細から口座引き落としを一覧にするGemma"
+        },
+        {
+          "t": "p",
+          "x": "銀行明細のPDFを渡すと、Gemmaは口座引き落としをすべて、加盟店・日付・金額を正しく対応させて抽出した。ファイルはスマホとPCの間だけでやり取りされた。SiriはApple Cashのことだと判断した。「iPhoneでGemma 4を頼るほど、Siriに手を伸ばしたことは一度もない」"
+        }
+      ]
+    },
+    "gadgets/mercedes-meta-glasses-car": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+          "cap": "スマートグラスをかけた二人が乗るMercedesの車内に重ねたMetaのロゴ。"
+        },
+        {
+          "t": "p",
+          "x": "Mercedes-BenzはMetaとの提携を発表し、AI-poweredのスマートグラスを自社車両に統合する。新機能は2027年初頭に提供され、Mercedes-BenzはMetaのスマートグラスを車内体験に直接統合する初の自動車メーカーとなる。"
+        },
+        {
+          "t": "p",
+          "x": "ドライバーは、どの音をスマートグラスで流し、どの音を車のスピーカーから出すかを選べる。ナビの案内、Mercedes-Benz Virtual Assistantとの会話、メッセージ、プライベートな通話はすべてグラス経由にでき、音楽やラジオは引き続きスピーカーから流れる。通話中もインフォテインメントシステムでグラスと車のスピーカーを切り替えられる。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+          "cap": "並木道を走るMercedesの車内で、サングラスをかけたドライバーと助手席の同乗者を後部座席から見た様子。"
+        },
+        {
+          "t": "p",
+          "x": "この機能はCLA、GLA、GLB、電動C-Class、電動GLC、Mercedes-AMG GT 4-Door Coupé、VLE、EQS、GLE、GLS、S-ClassなどMB.OS搭載車で提供され、その後、世界各地へ段階的に広がる。Metaのウェアラブル担当VP、Alex Himelは、車はしばしば共有空間だと指摘した。現時点では、協業はAI-poweredの運転機能の追加ではなく、オーディオ機能に重点を置いている。"
+        }
+      ]
+    },
+    "gadgets/recomputer-rk3576-npu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+          "cap": "フィン付きヒートシンクの上に冷却ファンを載せた Seeed Studio reComputer RK3576 の I/O ボード"
+        },
+        {
+          "t": "p",
+          "x": "Seeed Studio は新しいシングルボードコンピューター reComputer RK3576 を複数のバージョンで提供している。実質的にはコンピュートモジュールだが、Dev Kit には対応するキャリアボードがすでに付属する。"
+        },
+        {
+          "t": "p",
+          "x": "モジュールは Rockchip RK3576 で動作する。このチップは Cortex-A72 コア四つと Cortex-A53 コア四つに加え、6 TOPS とされる NPU を備えるが、この数字は割り引いて見る必要がある。小型の蒸留済み LLMs も使えるとされるが、実際には画像解析モデルのほうが重要になりそうだ。RAM は 4 または 8 GB、eMMC は 32 または 64 GB で、Dev Kit は RK1820 アクセラレーターカード付きでも注文できる。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+          "cap": "小型のコンピュートモジュールは 55 × 40 mm (2.17 × 1.57 in) だ"
+        },
+        {
+          "t": "p",
+          "x": "I/O ボードは、PoE をオプションで選べる Gigabit Ethernet、USB 3.0 と 2.0、USB-C 映像出力、MIPI DSI と CSI、microSD、単一の PCIe 2.1 レーンでつながる M.2 2280 スロット、ファンヘッダー、GPIO を備える。Dev Kit は $219、モジュール単体は $115 からだ。現在は中国からの発送のみとなる。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+          "cap": "キャリアボードは Gigabit Ethernet、HDMI 2.1、M.2 スロットなど豊富な接続端子を備える"
+        }
+      ]
+    },
+    "gadgets/qualcomm-ai-coprocessor-mwc27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+          "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 リファレンス端末とチップ"
+        },
+        {
+          "t": "p",
+          "x": "Qualcomm CEOのCristiano Amonは、UBS Global Technology and AI Conferenceで、同社が2027年3月のMobile World CongressでAIコプロセッサーを発表すると明らかにした。このコンパニオンチップはスマートフォンとタブレットに使われ、詳細未公表のアクセラレーターと高帯域幅コンピュート(HBC)機能を備える。HBCとは演算能力をメモリの近くに配置することを指し、性能、効率、レイテンシーの改善が見込まれる。"
+        },
+        {
+          "t": "p",
+          "x": "「このコプロセッサーを作った(sic)のは、AIコプロセッサーが欲しいと言う企業があるからだ。実際、フロンティア企業から、2028年までに終日もつバッテリーでスマホのフォームファクターで100 billion パラメーターのモデルを動かす必要があると言われている」"
+        },
+        {
+          "t": "p",
+          "x": "「これはクラウドから何かを奪うものではない。クラウドは成長を続けるが、あなたに代わってスマホを操作するエージェントが動くようになる」とAmonは説明した。また、Mac MiniでAIオーケストレーションなどのエージェント的タスクを動かしている人々が、こうしたタスクをスマホで実行できるようになるとも示唆した。"
+        },
+        {
+          "t": "p",
+          "x": "Snapdragon 8 Elite Extreme Gen 6は最大30-billion パラメーターのMixture-Of-Experts AIモデルに対応しており、100-billion-parameter モデルを妥当な性能と効率で動かせるコプロセッサーは大きなアップグレードになり得る。"
+        }
+      ]
     }
   }
 }

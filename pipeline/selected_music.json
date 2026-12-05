@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "music",
-  "items": [
+  "picks": [
     {
+      "url": "https://mixing.co.kr/en/45049",
+      "source": "월간 믹싱 (Monthly Mixing)",
+      "title": "DomoAI Updates InkoAI Agent to Make Music Videos Through Chat",
       "tool": "Music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "title": "How we're protecting and rewarding artists as AI changes music",
-      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-      "source": "YouTube Official Blog",
-      "published_iso": "2026-12-04T21:40:00+00:00",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png",
-      "excerpt": "YouTube says it now detects AI-simulated singing voices and excludes fully AI-generated tracks from subscription payouts, laying out its new protections for human artists.",
-      "rationale": "Primary-source policy change from the biggest music platform: fully AI tracks lose Premium payouts and a vocal-deepfake detector ships; Variety's same-story coverage (#1) dropped in favour of the primary."
+      "rationale": "New agent skill turns a song into a storyboarded, beat-timed music video in one approval-gated chat — a directly usable creator workflow.",
+      "published_iso": "2026-12-05T14:47:18+09:00",
+      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp",
+      "excerpt": "DomoAI added a Music Video skill to its InkoAI Agent: creators upload a song and, in one chat, the agent develops concept, characters and scenes, builds a storyboard and generates shots timed to the song's rhythm, with multilingual lip sync and lyric subtitles; each step runs only after the creator approves."
     },
     {
+      "url": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/",
+      "source": "CMU",
+      "title": "Intellectual property expert Hayleigh Bosher launches UK petition calling for personality rights after widespread concern over digital replicas",
       "tool": "Music",
       "accent": "#0070f3",
       "motif": "sphere",
-      "title": "DistroKid asks court to throw out UMG's 'AI slop' lawsuit, claiming Universal filed it to 'hobble' a rival",
-      "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
-      "source": "Music Business Worldwide",
-      "published_iso": "2026-12-04T17:29:59+00:00",
-      "og_image": "https://www.musicbusinessworldwide.com/files/2026/09/shutterstock_2419398891-1296x864.jpg",
-      "excerpt": "DistroKid filed a motion to dismiss Universal Music Group's lawsuit accusing it of feeding streaming services AI-generated 'slop', arguing UMG brought the case to hobble a lower-cost rival distributor.",
-      "rationale": "Follow-up with a new court filing: DistroKid's motion to dismiss UMG's AI-slop suit (distinct from the 11-29 data-production card); Variety duplicate (#4) dropped."
+      "rationale": "New concrete action (UK parliamentary petition for personality rights) on AI voice/likeness replicas, after 5,000 performers' open letter; whitelisted outlet.",
+      "published_iso": "2026-12-02T16:37:28Z",
+      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png",
+      "excerpt": "After 5000 performers signed an open letter seeking legal control over their voice and likeness in the AI era, IP academic Hayleigh Bosher launched a UK petition calling for personality rights, citing widespread concern over AI digital replicas."
     },
     {
-      "tool": "Music",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "title": "AI 활용곡이 1위하는 시대…저작권법 개정 논의 토론회",
-      "url": "https://www.yna.co.kr/view/AKR20261204147800005",
-      "source": "연합뉴스",
-      "published_iso": "2026-12-04T17:15:15+09:00",
-      "og_image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204147800005_01_i_P4.jpg",
-      "excerpt": "AI를 활용한 노래가 음악 차트 1위를 하는 시대에 맞춰 AI 활용 저작물의 저작권 인정 기준과 저작권법 개정을 논의하는 토론회가 4일 국회에서 열렸다.",
-      "rationale": "New Korean legislative-track event: National Assembly forum on copyright standards for AI-assisted works after an AI-assisted song topped Korean charts; Newsis same-event piece (#9) dropped."
-    },
-    {
+      "url": "https://mixing.co.kr/en/45055",
+      "source": "월간 믹싱 (Monthly Mixing)",
+      "title": "Overloud Adds Neural Amp Modeler Support to THU for iOS",
       "tool": "Music",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Waves, 빈티지 아날로그 질감 재현한 이펙트 모듈 6종 'Rogue Modules' 출시...뉴럴 네트워크 모델링",
-      "url": "https://mixing.co.kr/44912",
-      "source": "월간 믹싱",
-      "published_iso": "2026-12-03T14:02:35+09:00",
-      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796268952120-5f11a75ac9018954.webp",
-      "excerpt": "Waves가 뉴럴 네트워크 모델링으로 빈티지 아날로그 장비의 질감을 재현한 이펙트 모듈 컬렉션 'Rogue Modules' 6종을 출시했다.",
-      "rationale": "Shipping producer tool: six neural-network-modelled analog effect modules from Waves, usable in a session tomorrow; distinct from the 11-10 ILLUGEN 2.5 release."
+      "rationale": "New product release: ML-trained NAM captures now load into Overloud THU on iOS — mobile guitar tone workflow change.",
+      "published_iso": "2026-12-05T14:48:18+09:00",
+      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp",
+      "excerpt": "Overloud added the NAM Player to THU for iOS, letting guitarists load machine-learning Neural Amp Modeler captures of real amps and pedals into THU's chain and reshape them with Overloud's Amp Tweaks, AIR and Fluid Processing; it reached the desktop version in v2.2 in November."
     },
     {
+      "url": "https://arxiv.org/abs/2612.01638",
+      "source": "arXiv (cs.SD)",
+      "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
       "tool": "Music",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments",
-      "url": "https://arxiv.org/abs/2612.01613",
-      "source": "arXiv",
-      "published_iso": "2026-12-01T11:50:41Z",
+      "rationale": "New full-song model that also rearranges existing songs from lyrics + style prompts — a fresh research release beyond plain text-to-song.",
+      "published_iso": "2026-12-01T12:03:45Z",
       "og_image": null,
-      "excerpt": "Mureka-Synth is a 1B-parameter Diffusion Transformer that unifies score-driven singing-voice and solo-instrument synthesis with zero-shot timbre cloning from short references.",
-      "rationale": "Research from a commercial AI-music developer: one 1B DiT model for score-driven singing and instrument synthesis with zero-shot timbre cloning; adds a research card to an otherwise industry/tool mix."
+      "excerpt": "MiguMusic V1.0 generates full stereo songs from lyrics and style descriptions and can rearrange existing songs, using a Dual-Objective Music Tokenizer whose semantic and residual acoustic codebooks are trained jointly for next-token prediction and flow-matching reconstruction."
+    },
+    {
+      "url": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/",
+      "source": "Digital Music News",
+      "title": "Universal Music Fires Back Against Nvidia's Subpoena Opposition While Kicking Off the DistroKid Document Requests",
+      "tool": "Music",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "rationale": "Follow-up with new filings: UMG/Sony's opposition to NVentures' quash motion in UMG v. Suno, plus UMG's first document requests to DistroKid in the AI-slop suit.",
+      "published_iso": "2026-12-04T07:30:54+00:00",
+      "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal.jpg",
+      "excerpt": "UMG and Sony answered Nvidia venture arm NVentures' motion to quash a deposition in the Suno case, insisting its Suno due diligence and knowledge of training-related copyright risk is relevant; UMG also served DistroKid with its first document-production requests in the AI-slop suit."
     }
   ],
   "dedup": {
     "checks": {
-      "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/": {
+      "https://mixing.co.kr/en/45049": {
         "verdict": "new",
-        "nearest": "https://www.neowin.net/news/more-youtube-creators-can-now-use-ai-to-replace-copyrighted-songs/",
+        "nearest": "https://musically.com/2026/11/17/tuneart-ai-music-video-maker/",
         "new_action": ""
       },
-      "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.billboard.com/pro/distrokid-ai-data-umg-sony-lawsuit-suno/",
-        "new_action": "DistroKid filed a motion to dismiss UMG's AI-slop lawsuit (new court filing)"
-      },
-      "https://www.yna.co.kr/view/AKR20261204147800005": {
-        "verdict": "new",
-        "nearest": "https://www.yna.co.kr/view/AKR20261130119051005",
-        "new_action": ""
-      },
-      "https://mixing.co.kr/44912": {
-        "verdict": "new",
-        "nearest": "https://sonicstate.com/news/2026/11/09/waves-releases-illugen-25-/",
-        "new_action": ""
-      },
-      "https://arxiv.org/abs/2612.01613": {
+      "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
+      },
+      "https://mixing.co.kr/en/45055": {
+        "verdict": "new",
+        "nearest": "https://www.soundonsound.com/news/heritage-audios-i73-pro-gains-nam-a2-support",
+        "new_action": ""
+      },
+      "https://arxiv.org/abs/2612.01638": {
+        "verdict": "new",
+        "nearest": "https://arxiv.org/abs/2611.37668",
+        "new_action": ""
+      },
+      "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.digitalmusicnews.com/2026/11/11/nvidia-suno-umg-subpoena-quash-motion/",
+        "new_action": "UMG/Sony filed their opposition to NVentures' motion to quash the deposition subpoena in UMG v. Suno; UMG served its first document-production requests on DistroKid in the AI-slop suit."
       }
     },
-    "note": "Pool 17, no URL repeats against history_digest. Dropped: #7 Instagram unlabeled-AI recommendation ban (orchestrator: design carded 12-03; music may not pick). #6 Music Ally AI Song Contest piece (commentary on the contest already carded 12-01 via escxtra, no new action). #15 Hypebot Tidal analysis (commentary on the 11-25 Tidal ban). #14 DMN UMG reply on Nvidia subpoena (follows 11-12 quash motion; opposition brief in a discovery fight, low). Same-story pairs, kept one each: #1 Variety vs #2 YouTube blog (kept primary #2); #3 MBW vs #4 Variety DistroKid (kept #3); #8 Yonhap vs #9 Newsis forum (kept #8). #5 Influur Pulse 2.0 excluded: yesterday's fact-check found it a paid advertorial and stale (Pulse 2.0 launched Nov 11). Not chosen on merit: #10 NAM evergreen explainer, #11/#13 arXiv (one research card is enough), #16 Hypebot Google Favorites guide (AI only partially central). Cross-section: no grep tool available here; all picks except Waves postdate the 12-04 run, and none matches the orchestrator's cross-section list. Outlets: YouTube blog, MBW, Yonhap, Monthly Mixing, arXiv (5 distinct)."
+    "note": "Dropped: #3 Music Ally AI Song Contest (commentary on the rAIna win carded 12-01, no new action); #8 ARIA pushback (dated 11-24, reaction in the Australian AI-copyright running story carded 11-09/11-17/11-20/11-23); #9 audioDIME (weak hook); #5 MusicSTAR (not a duplicate, but ranked below the picks and would put 2 arXiv papers in the 5). Within-pool clusters: none. Cross-section: the orchestrator's 12-06 scan flagged no music item. This agent cannot grep published_urls.json, so it could not exact-match these URLs against other sections."
   }
 }

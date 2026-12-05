@@ -1,323 +1,443 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "section": "marketing",
   "cards": [
     {
-      "id": "google-ads-exact-match-aio",
-      "source_lang": "en",
+      "id": "naver-aitab-shopping-ads",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "완전·구문 일치 광고\nAI Overviews로",
-      "body": "Google이 AI Overviews·AI Mode에 완전·구문 일치 광고를 연다.",
-      "mini_headline": "AI Overviews에\n완전 일치 광고",
+      "headline": "네이버, AI탭에도\n쇼핑 광고 넣는다",
+      "body": "네이버가 12월 14일부터 약 6주간 AI탭에서 쇼핑 광고 노출을 시험한다.",
+      "mini_headline": "네이버 AI탭 광고",
       "tool": "Marketing",
-      "source": "Search Engine Roundtable",
-      "url": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
+      "source": "전자신문 (etnews)",
+      "url": "https://www.etnews.com/20261205000099",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "p",
-            "x": "Google은 2026년 10월 28일 AI Mode 광고를 더 많은 국가로 확대하면서, Google Search의 AI-powered 경험 내 광고에 관한 도움말 문서를 고쳐 “Search의 완전 일치 및 구문 일치 키워드는 사용자 검색어가 직접적인 상업적 의도를 드러낼 때 대상이 된다”고 적었다. 이 매치 유형으로 AI Overviews와 AI Mode 양쪽에 광고가 뜰 수 있다는 내용도 덧붙였다."
-          },
-          {
-            "t": "p",
-            "x": "Search Engine Roundtable은 9월에 이를 “소규모 실험”으로 보도했고, Google은 변경 사항이 현재 적용됐다고 확인했다. Joe(@theJoeShmow)는 X에 이제 문서에 AI Mode뿐 아니라 AI Overviews에서도 완전·구문 일치 키워드로 광고를 낼 수 있다고 적혀 있다고 올렸다. “Broad match, Performance Max, AI Max는 필요하지 않다.” 자기 Search 캠페인 광고가 AI Overviews에 뜨는 것도 직접 봤다고 했다."
-          },
-          {
-            "t": "p",
-            "x": "도움말 문서에 따르면 이 키워드는 상업적 의도가 분명한 검색어(예: “pool vacuum cleaners”, 수영장 청소기)에만 해당하고, 폭넓은 탐색형 질문의 맥락 매칭에는 적용되지 않는다."
-          },
-          {
             "t": "img",
-            "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-            "cap": "Google Ads Exact Phrase Ai Overviews(완전·구문 일치 광고의 AI Overviews 노출)"
+            "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+            "cap": "AI탭 광고 예시. [사진=네이버애즈 갈무리]"
           },
           {
             "t": "p",
-            "x": "Google은 확대 공지와 같은 날 문서가 갱신됐다고 확인했지만, 정작 공지에는 이 변경이 빠져 있었다."
+            "x": "네이버가 대화형 인공지능(AI) 검색 서비스 'AI탭'에 쇼핑 광고를 노출한다. 이는 요약형 검색 서비스 'AI 브리핑'에 이은 2번째 AI 광고 지면으로, AI 수익화에 박차를 가하는 것으로 풀이된다."
+          },
+          {
+            "t": "p",
+            "x": "5일 업계에 따르면 네이버는 14일부터 다음달 25일까지 약 6주간 AI탭 내 쇼핑 광고 노출 테스트를 진행한다. 네이버의 다양한 지면에 광고가 자동으로 노출하는 AI 광고 상품 '애드부스트(ADVoost) 쇼핑'에 AI탭을 포함시켰다."
+          },
+          {
+            "t": "p",
+            "x": "광고는 AI가 이용자 질문과 답변 맥락을 분석해 연관성이 높은 광고 상품을 선별하는 방식이다. 가령 이용자가 AI탭에 겨울철 출퇴근용 패딩을 검색하면 AI가 보온성, 가격 등 조건에 부합하는 상품을 카드 형태로 노출한다. 상품 카드에는 광고임을 명시한다."
+          },
+          {
+            "t": "p",
+            "x": "네이버가 AI 검색 광고를 확대하는 배경에는 AI 검색 이용자 증가와 높은 광고 효율이 있다. 지난 6월 출시된 AI탭의 8월 초 기준 월간 활성 이용자 수(MAU) 1000만명을 돌파했다. 지난달 네이버가 공개한 설문조사 결과에 따르면, AI탭 이용자 53.5%가 답변을 통해 실제 구매·예약·방문으로 이어진 경험이 있다고 응답했다."
+          },
+          {
+            "t": "p",
+            "x": "첫 AI 광고인 'AI 브리핑 광고'의 성과도 나타났다. 8월 초 기준 AI 브리핑 광고의 초기 광고 클릭률은 기존 검색 광고 대비 30% 이상, 구매 전환율은 3배 이상 높았다는 게 회사 설명이다."
+          },
+          {
+            "t": "p",
+            "x": "구글 역시 AI 검색 광고를 본격화하고 있다. AI 요약 서비스 'AI 오버뷰'에 이어 대화형 검색 서비스 'AI 모드'에 광고를 도입했다. 지난 10월 호주·캐나다·인도 등 10개국으로 AI 모드 광고를 확대했고, 미국에선 이용자가 후속 질문을 하는 과정에도 광고를 노출하기 시작했다."
+          },
+          {
+            "t": "p",
+            "x": "네이버 관계자는 “AI 대화형 검색 확산에 따른 이용자의 상품 탐색·구매 방식 변화에 발맞춰, AI탭에서도 쇼핑 관련 답변에 이용자의 질문과 답변 맥락에 부합하는 광고 노출 테스트 진행하기로 했다”면서 “이용자는 자신의 탐색 의도와 관련성이 높은 상품 정보를 추가로 확인하고, 광고주는 맥락에 맞는 새로운 광고 전략을 확보해 잠재 고객층과의 접점을 확대할 수 있을 것”이라고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Exact and phrase match ads\nreach Google AI Overviews",
-          "body": "Google's help page now lists exact and phrase match keywords as eligible for ads in AI Overviews and AI Mode.",
-          "mini_headline": "Exact match ads\nin AI Overviews",
+        "ko": {
+          "headline": "네이버, AI탭에도\n쇼핑 광고 넣는다",
+          "body": "네이버가 12월 14일부터 약 6주간 AI탭에서 쇼핑 광고 노출을 시험한다.",
+          "mini_headline": "네이버 AI탭 광고",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say \"Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent.\" Google also added the ads can show in both AI Overviews and AI Mode with those match types."
-              },
-              {
-                "t": "p",
-                "x": "Search Engine Roundtable covered this as a \"small experiment\" back in September; Google confirmed the changes are now live. Joe (@theJoeShmow) posted on X that the documentation now states exact and phrase match keywords are eligible to serve ads within AI Overviews, not just AI Mode: \"Broad match, Performance Max and AI Max are not required.\" He said he personally observed ads from his own Search campaigns appearing within AI Overviews."
-              },
-              {
-                "t": "p",
-                "x": "The help document says these keywords are eligible for direct commercial intent queries (such as \"pool vacuum cleaners\"), but aren't eligible for contextual matching on broader exploratory questions."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-                "cap": "Google Ads Exact Phrase Ai Overviews"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+                "cap": "AI탭 광고 예시. [사진=네이버애즈 갈무리]"
               },
               {
                 "t": "p",
-                "x": "Google confirmed the document was updated the same day as the expansion notice, but the announcement did not explicitly mention the changes."
+                "x": "네이버가 대화형 인공지능(AI) 검색 서비스 'AI탭'에 쇼핑 광고를 노출한다. 이는 요약형 검색 서비스 'AI 브리핑'에 이은 2번째 AI 광고 지면으로, AI 수익화에 박차를 가하는 것으로 풀이된다."
+              },
+              {
+                "t": "p",
+                "x": "5일 업계에 따르면 네이버는 14일부터 다음달 25일까지 약 6주간 AI탭 내 쇼핑 광고 노출 테스트를 진행한다. 네이버의 다양한 지면에 광고가 자동으로 노출하는 AI 광고 상품 '애드부스트(ADVoost) 쇼핑'에 AI탭을 포함시켰다."
+              },
+              {
+                "t": "p",
+                "x": "광고는 AI가 이용자 질문과 답변 맥락을 분석해 연관성이 높은 광고 상품을 선별하는 방식이다. 가령 이용자가 AI탭에 겨울철 출퇴근용 패딩을 검색하면 AI가 보온성, 가격 등 조건에 부합하는 상품을 카드 형태로 노출한다. 상품 카드에는 광고임을 명시한다."
+              },
+              {
+                "t": "p",
+                "x": "네이버가 AI 검색 광고를 확대하는 배경에는 AI 검색 이용자 증가와 높은 광고 효율이 있다. 지난 6월 출시된 AI탭의 8월 초 기준 월간 활성 이용자 수(MAU) 1000만명을 돌파했다. 지난달 네이버가 공개한 설문조사 결과에 따르면, AI탭 이용자 53.5%가 답변을 통해 실제 구매·예약·방문으로 이어진 경험이 있다고 응답했다."
+              },
+              {
+                "t": "p",
+                "x": "첫 AI 광고인 'AI 브리핑 광고'의 성과도 나타났다. 8월 초 기준 AI 브리핑 광고의 초기 광고 클릭률은 기존 검색 광고 대비 30% 이상, 구매 전환율은 3배 이상 높았다는 게 회사 설명이다."
+              },
+              {
+                "t": "p",
+                "x": "구글 역시 AI 검색 광고를 본격화하고 있다. AI 요약 서비스 'AI 오버뷰'에 이어 대화형 검색 서비스 'AI 모드'에 광고를 도입했다. 지난 10월 호주·캐나다·인도 등 10개국으로 AI 모드 광고를 확대했고, 미국에선 이용자가 후속 질문을 하는 과정에도 광고를 노출하기 시작했다."
+              },
+              {
+                "t": "p",
+                "x": "네이버 관계자는 “AI 대화형 검색 확산에 따른 이용자의 상품 탐색·구매 방식 변화에 발맞춰, AI탭에서도 쇼핑 관련 답변에 이용자의 질문과 답변 맥락에 부합하는 광고 노출 테스트 진행하기로 했다”면서 “이용자는 자신의 탐색 의도와 관련성이 높은 상품 정보를 추가로 확인하고, 광고주는 맥락에 맞는 새로운 광고 전략을 확보해 잠재 고객층과의 접점을 확대할 수 있을 것”이라고 말했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "완전·구문 일치 광고\nAI Overviews로",
-          "body": "Google이 AI Overviews·AI Mode에 완전·구문 일치 광고를 연다.",
-          "mini_headline": "AI Overviews에\n완전 일치 광고",
+        "en": {
+          "headline": "Naver to put shopping ads\nin its AI Tab too",
+          "body": "Naver will test shopping ads in its AI Tab for about 6 weeks starting December 14.",
+          "mini_headline": "Naver AI Tab ads",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Google은 2026년 10월 28일 AI Mode 광고를 더 많은 국가로 확대하면서, Google Search의 AI-powered 경험 내 광고에 관한 도움말 문서를 고쳐 “Search의 완전 일치 및 구문 일치 키워드는 사용자 검색어가 직접적인 상업적 의도를 드러낼 때 대상이 된다”고 적었다. 이 매치 유형으로 AI Overviews와 AI Mode 양쪽에 광고가 뜰 수 있다는 내용도 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "Search Engine Roundtable은 9월에 이를 “소규모 실험”으로 보도했고, Google은 변경 사항이 현재 적용됐다고 확인했다. Joe(@theJoeShmow)는 X에 이제 문서에 AI Mode뿐 아니라 AI Overviews에서도 완전·구문 일치 키워드로 광고를 낼 수 있다고 적혀 있다고 올렸다. “Broad match, Performance Max, AI Max는 필요하지 않다.” 자기 Search 캠페인 광고가 AI Overviews에 뜨는 것도 직접 봤다고 했다."
-              },
-              {
-                "t": "p",
-                "x": "도움말 문서에 따르면 이 키워드는 상업적 의도가 분명한 검색어(예: “pool vacuum cleaners”, 수영장 청소기)에만 해당하고, 폭넓은 탐색형 질문의 맥락 매칭에는 적용되지 않는다."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-                "cap": "Google Ads Exact Phrase Ai Overviews(완전·구문 일치 광고의 AI Overviews 노출)"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+                "cap": "An example of an AI Tab ad. [Photo: Naver Ads screenshot]"
               },
               {
                 "t": "p",
-                "x": "Google은 확대 공지와 같은 날 문서가 갱신됐다고 확인했지만, 정작 공지에는 이 변경이 빠져 있었다."
+                "x": "Naver will show shopping ads in 'AI Tab', its conversational artificial intelligence (AI) search service. It is the 2nd AI ad placement after the summary-style search service 'AI Briefing', and is seen as a push to speed up AI monetization."
+              },
+              {
+                "t": "p",
+                "x": "According to the industry on the 5th, Naver will test shopping ads inside AI Tab for about 6 weeks, from the 14th to the 25th of next month. It has added AI Tab to 'ADVoost Shopping', an AI ad product that automatically places ads across Naver's various placements."
+              },
+              {
+                "t": "p",
+                "x": "The ads work by having AI analyze the context of a user's question and the answer to select highly relevant ad products. For example, if a user searches AI Tab for a padded winter jacket for commuting, the AI shows products that meet conditions such as warmth and price in card form. Product cards are labeled as ads."
+              },
+              {
+                "t": "p",
+                "x": "Behind Naver's expansion of AI search ads are the growing number of AI search users and high ad efficiency. AI Tab, launched in June, passed 10 million (1000만) monthly active users (MAU) as of early August. According to a survey Naver released last month, 53.5% of AI Tab users said an answer had led them to an actual purchase, booking or visit."
+              },
+              {
+                "t": "p",
+                "x": "The first AI ad, 'AI Briefing ads', has also shown results. According to the company, as of early August the initial click-through rate of AI Briefing ads was more than 30% higher than existing search ads, and the purchase conversion rate was more than 3 times higher."
+              },
+              {
+                "t": "p",
+                "x": "Google is also stepping up AI search ads. After its AI summary service 'AI Overview', it introduced ads in its conversational search service 'AI Mode'. In October it expanded AI Mode ads to 10 countries including Australia, Canada and India, and in the United States it began showing ads as users ask follow-up questions."
+              },
+              {
+                "t": "p",
+                "x": "A Naver official said, “In step with changes in how users explore and buy products as AI conversational search spreads, we decided to test showing ads that fit the context of users' questions and answers in shopping-related answers in AI Tab as well,” adding, “Users can additionally check product information highly relevant to their search intent, and advertisers can secure a new context-aware ad strategy and expand their touchpoints with potential customers.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "完全・フレーズ一致広告\nAI Overviewsへ",
-          "body": "GoogleはAI OverviewsとAI Mode広告に完全・フレーズ一致を認めた。",
-          "mini_headline": "AI Overviewsに\n完全一致広告",
+          "headline": "Naver、AIタブにも\nショッピング広告を導入",
+          "body": "Naverは12月14日から約6週間、AIタブでショッピング広告の表示を試験する。",
+          "mini_headline": "Naver AIタブ広告",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Googleは2026年10月28日にAI Modeの広告をより多くの国へ拡大した際、Google SearchのAI-powered（AI搭載）体験における広告に関するヘルプ文書も更新し、「Searchの完全一致およびフレーズ一致キーワードは、ユーザーのクエリが直接的な商業的意図を示す場合に対象となる」と記した。さらに、これらのマッチタイプでAI OverviewsとAI Modeの両方に広告が表示され得ると追記した。"
-              },
-              {
-                "t": "p",
-                "x": "Search Engine Roundtableは9月にこれを「小規模な実験」として報じていたが、Googleは変更がすでに適用されていると確認した。Joe（@theJoeShmow）はXで、ドキュメントにはAI Modeだけでなく、AI Overviews内でも完全一致・フレーズ一致キーワードで広告を配信できると明記されたと投稿した。「Broad match、Performance Max、AI Maxは必須ではない」。彼は自身のSearchキャンペーンの広告がAI Overviews内に表示されるのを実際に確認したという。"
-              },
-              {
-                "t": "p",
-                "x": "ヘルプ文書によれば、これらのキーワードは直接的な商業的意図を持つクエリ（例：「pool vacuum cleaners」）では対象となるが、より広い探索的な質問に対するコンテキストマッチングでは対象外となる。"
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-                "cap": "Google Ads Exact Phrase Ai Overviews（完全一致・フレーズ一致広告とAI Overviews）"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+                "cap": "AIタブ広告の例。[写真=Naver Ads画面キャプチャ]"
               },
               {
                 "t": "p",
-                "x": "Googleは文書が拡大告知と同じ日に更新されたことを確認したが、告知そのものはこの変更に明示的に触れていなかった。"
+                "x": "Naverが対話型人工知能(AI)検索サービス「AIタブ」にショッピング広告を表示する。要約型検索サービス「AIブリーフィング」に続く2番目のAI広告枠で、AIの収益化を加速させる動きとみられる。"
+              },
+              {
+                "t": "p",
+                "x": "5日の業界情報によると、Naverは14日から来月25日までの約6週間、AIタブ内でショッピング広告の表示テストを行う。Naverのさまざまな面に広告を自動表示するAI広告商品「アドブースト(ADVoost)ショッピング」にAIタブを加えた。"
+              },
+              {
+                "t": "p",
+                "x": "広告は、AIが利用者の質問と回答の文脈を分析し、関連性の高い広告商品を選ぶ仕組みだ。たとえば利用者がAIタブで冬の通勤用ダウンジャケットを検索すると、AIが保温性や価格などの条件に合う商品をカード形式で表示する。商品カードには広告であることを明記する。"
+              },
+              {
+                "t": "p",
+                "x": "NaverがAI検索広告を広げる背景には、AI検索利用者の増加と高い広告効率がある。6月に公開されたAIタブは、8月初め時点で月間アクティブユーザー数(MAU)が1000万人を突破した。Naverが先月公開したアンケート結果によると、AIタブ利用者の53.5%が、回答をきっかけに実際の購入・予約・訪問につながった経験があると答えた。"
+              },
+              {
+                "t": "p",
+                "x": "最初のAI広告である「AIブリーフィング広告」も成果を上げている。会社の説明によると、8月初め時点でAIブリーフィング広告の初期クリック率は従来の検索広告より30%以上、購入転換率は3倍以上高かった。"
+              },
+              {
+                "t": "p",
+                "x": "GoogleもAI検索広告を本格化させている。AI要約サービス「AI Overview」に続き、対話型検索サービス「AI Mode」に広告を導入した。10月にはオーストラリア・カナダ・インドなど10カ国にAI Mode広告を広げ、米国では利用者が追加の質問をする過程でも広告を表示し始めた。"
+              },
+              {
+                "t": "p",
+                "x": "Naverの関係者は「AI対話型検索の広がりに伴う利用者の商品探索・購入方法の変化に合わせ、AIタブでもショッピング関連の回答に、利用者の質問と回答の文脈に合う広告を表示するテストを行うことにした」とし、「利用者は自分の探索意図と関連性の高い商品情報を追加で確認でき、広告主は文脈に合った新たな広告戦略を得て、潜在顧客との接点を広げられるだろう」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "完全与词组匹配广告\n进入AI Overviews",
-          "body": "Google称完全及词组匹配关键词可在AI Overviews与AI Mode投放广告。",
-          "mini_headline": "完全匹配广告\n进入AI Overviews",
+          "headline": "Naver在AI标签页\n也将投放购物广告",
+          "body": "Naver将从12月14日起约6周内在AI标签页测试展示购物广告。",
+          "mini_headline": "Naver AI标签页广告",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "2026年10月28日，Google将AI Mode中的广告扩展至更多国家，同时更新了关于Google Search中AI-powered体验广告的帮助文档，写明：“当用户查询表达直接商业意图时，Search上的完全匹配和词组匹配关键词符合条件。”Google还补充说，采用这两种匹配类型的广告可同时出现在AI Overviews和AI Mode中。"
-              },
-              {
-                "t": "p",
-                "x": "Search Engine Roundtable早在9月就将此作为“小规模实验”报道过；Google已确认相关变更现已生效。Joe（@theJoeShmow）在X上发帖称，文档现已写明完全匹配和词组匹配关键词不仅可在AI Mode中、也可在AI Overviews中投放广告：“不需要Broad match、Performance Max和AI Max。”他表示亲眼看到自己Search广告系列的广告出现在AI Overviews中。"
-              },
-              {
-                "t": "p",
-                "x": "帮助文档称，这些关键词适用于具有直接商业意图的查询（如“pool vacuum cleaners”），但不适用于针对更宽泛探索性问题的语境匹配。"
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-                "cap": "Google Ads Exact Phrase Ai Overviews（完全与词组匹配广告进入AI Overviews）"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+                "cap": "AI标签页广告示例。[图片=Naver Ads截图]"
               },
               {
                 "t": "p",
-                "x": "Google确认文档与扩展公告在同一天更新，但公告并未明确提及这些变更。"
+                "x": "Naver将在对话式人工智能(AI)搜索服务“AI标签页”中展示购物广告。这是继摘要式搜索服务“AI简报”之后的第2个AI广告位，被视为在加速推进AI商业化。"
+              },
+              {
+                "t": "p",
+                "x": "据业界5日消息，Naver将从14日至下月25日约6周时间里，在AI标签页内进行购物广告展示测试。Naver已将AI标签页纳入可在其各类版面自动展示广告的AI广告产品“ADVoost购物”。"
+              },
+              {
+                "t": "p",
+                "x": "广告由AI分析用户提问与回答的语境，筛选相关性高的广告商品。例如，用户在AI标签页搜索冬季通勤用羽绒服时，AI会以卡片形式展示符合保暖性、价格等条件的商品。商品卡片会注明为广告。"
+              },
+              {
+                "t": "p",
+                "x": "Naver扩大AI搜索广告的背景，是AI搜索用户的增加和较高的广告效率。6月上线的AI标签页，截至8月初月活跃用户数(MAU)已突破1000万。根据Naver上月公布的调查结果，53.5%的AI标签页用户表示曾因答案而实际购买、预订或到访。"
+              },
+              {
+                "t": "p",
+                "x": "首个AI广告“AI简报广告”也已显现成效。据公司介绍，截至8月初，AI简报广告的初期点击率比现有搜索广告高出30%以上，购买转化率高出3倍以上。"
+              },
+              {
+                "t": "p",
+                "x": "Google也在全面推进AI搜索广告。继AI摘要服务“AI Overview”之后，又在对话式搜索服务“AI Mode”中引入广告。10月，Google将AI Mode广告扩展至澳大利亚、加拿大、印度等10个国家，在美国则开始在用户追问的过程中展示广告。"
+              },
+              {
+                "t": "p",
+                "x": "Naver相关人士表示：“为适应AI对话式搜索普及带来的用户商品探索与购买方式变化，我们决定在AI标签页的购物相关回答中，测试展示符合用户提问与回答语境的广告。”他还说：“用户可以额外查看与自身探索意图高度相关的商品信息，广告主则能获得契合语境的新广告策略，扩大与潜在客户的接触点。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Concordancia exacta y de frase\nllega a Google AI Overviews",
-          "body": "La ayuda de Google ya admite palabras clave de concordancia exacta y de frase para anuncios en AI Overviews y AI Mode.",
-          "mini_headline": "Concordancia exacta\nen AI Overviews",
+          "headline": "Naver lleva anuncios de compras\ntambién a su AI Tab",
+          "body": "Naver probará anuncios de compras en su AI Tab durante unas 6 semanas a partir del 14 de diciembre.",
+          "mini_headline": "Anuncios en AI Tab de Naver",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Cuando Google amplió los anuncios en AI Mode a más países el 28 de octubre de 2026, también actualizó su documento de ayuda sobre anuncios en experiencias AI-powered de Google Search para indicar: “Las palabras clave de concordancia exacta y de frase en Search son aptas cuando la consulta del usuario expresa una intención comercial directa”. Google añadió además que, con esos tipos de concordancia, los anuncios pueden mostrarse tanto en AI Overviews como en AI Mode."
-              },
-              {
-                "t": "p",
-                "x": "Search Engine Roundtable lo había cubierto en septiembre como un “pequeño experimento”; Google confirmó que los cambios ya están activos. Joe (@theJoeShmow) publicó en X que la documentación indica ahora que las palabras clave de concordancia exacta y de frase pueden servir anuncios dentro de AI Overviews, no solo en AI Mode: “Broad match, Performance Max y AI Max no son necesarios”. Dijo haber visto personalmente anuncios de sus propias campañas de Search dentro de AI Overviews."
-              },
-              {
-                "t": "p",
-                "x": "El documento de ayuda señala que estas palabras clave son aptas para consultas con intención comercial directa (como “pool vacuum cleaners”), pero no para la concordancia contextual en preguntas exploratorias más amplias."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-                "cap": "Google Ads Exact Phrase Ai Overviews: concordancia exacta y de frase en AI Overviews"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+                "cap": "Ejemplo de anuncio en AI Tab. [Foto: captura de Naver Ads]"
               },
               {
                 "t": "p",
-                "x": "Google confirmó que el documento se actualizó el mismo día que el aviso de expansión, aunque el anuncio no mencionó los cambios de forma explícita."
+                "x": "Naver mostrará anuncios de compras en 'AI Tab', su servicio de búsqueda conversacional con inteligencia artificial (AI). Es su 2.º espacio publicitario de AI, después del servicio de búsqueda resumida 'AI Briefing', y se interpreta como un impulso a la monetización de la AI."
+              },
+              {
+                "t": "p",
+                "x": "Según la industria el día 5, Naver realizará una prueba de anuncios de compras dentro de AI Tab durante unas 6 semanas, del 14 al 25 del mes próximo. Incluyó AI Tab en 'ADVoost Shopping', su producto publicitario con AI que coloca anuncios automáticamente en distintos espacios de Naver."
+              },
+              {
+                "t": "p",
+                "x": "La AI analiza el contexto de la pregunta del usuario y de la respuesta para seleccionar productos publicitarios muy relevantes. Por ejemplo, si un usuario busca en AI Tab un abrigo acolchado para ir al trabajo en invierno, la AI muestra en formato de tarjeta productos que cumplen condiciones como la capacidad térmica y el precio. Las tarjetas de producto indican que son anuncios."
+              },
+              {
+                "t": "p",
+                "x": "Detrás de la expansión de los anuncios de búsqueda con AI de Naver están el aumento de usuarios de búsqueda con AI y la alta eficiencia publicitaria. AI Tab, lanzado en junio, superó los 10 millones (1000만) de usuarios activos mensuales (MAU) a principios de agosto. Según una encuesta que Naver publicó el mes pasado, el 53.5% de los usuarios de AI Tab dijo que una respuesta lo llevó a una compra, reserva o visita real."
+              },
+              {
+                "t": "p",
+                "x": "El primer anuncio con AI, 'AI Briefing ads', también dio resultados. Según la empresa, a principios de agosto la tasa de clics inicial de los anuncios de AI Briefing fue más de un 30% superior a la de los anuncios de búsqueda existentes, y la tasa de conversión de compra fue más de 3 veces mayor."
+              },
+              {
+                "t": "p",
+                "x": "Google también impulsa los anuncios en la búsqueda con AI. Tras su servicio de resúmenes 'AI Overview', introdujo anuncios en su búsqueda conversacional 'AI Mode'. En octubre amplió los anuncios de AI Mode a 10 países, entre ellos Australia, Canadá e India, y en Estados Unidos empezó a mostrarlos también cuando los usuarios hacen preguntas de seguimiento."
+              },
+              {
+                "t": "p",
+                "x": "Un responsable de Naver dijo: “En línea con el cambio en la forma en que los usuarios exploran y compran productos a medida que se extiende la búsqueda conversacional con AI, decidimos probar también en AI Tab anuncios que se ajusten al contexto de las preguntas y respuestas de los usuarios en las respuestas relacionadas con compras”. Y añadió: “Los usuarios podrán consultar información adicional de productos muy relacionada con su intención de búsqueda, y los anunciantes obtendrán una nueva estrategia publicitaria acorde al contexto para ampliar sus puntos de contacto con clientes potenciales”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "완전·구문 일치 광고\nAI Overviews로",
-          "body": "Google은 AI Overviews·AI Mode에 완전·구문 일치 광고를 연다.",
-          "mini_headline": "AI Overviews에\n완전 일치 광고",
+        "en": {
+          "headline": "Naver to put shopping ads\nin its AI Tab too",
+          "body": "Naver will test shopping ads in its AI Tab for about 6 weeks starting December 14.",
+          "mini_headline": "Naver AI Tab ads",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Google은 2026년 10월 28일 AI Mode 광고를 더 많은 국가로 확대하면서, Google Search의 AI-powered 경험 내 광고에 관한 도움말 문서도 고쳐 “Search의 완전 일치 및 구문 일치 키워드는 사용자 검색어가 직접적인 상업적 의도를 드러낼 때 대상이 된다”고 적었다. Google은 이 매치 유형으로 AI Overviews와 AI Mode 모두에 광고가 노출될 수 있다는 내용도 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "Search Engine Roundtable은 9월에 이를 “소규모 실험”으로 보도했고, Google은 변경 사항이 현재 적용됐다고 확인했다. Joe(@theJoeShmow)는 X에 문서가 이제 AI Mode뿐 아니라 AI Overviews 안에서도 완전·구문 일치 키워드로 광고를 게재할 수 있다고 명시한다고 올렸다. “Broad match, Performance Max, AI Max는 필요하지 않다.” 그는 자신의 Search 캠페인 광고가 AI Overviews 안에 노출되는 것을 직접 확인했다고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "도움말 문서에 따르면 이 키워드는 직접적인 상업적 의도가 담긴 검색어(예: “pool vacuum cleaners”, 수영장 청소기)에는 해당하지만, 더 폭넓은 탐색형 질문의 맥락 매칭에는 해당하지 않는다."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-                "cap": "Google Ads Exact Phrase Ai Overviews(완전·구문 일치 광고의 AI Overviews 노출)"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+                "cap": "An example of an AI Tab ad. [Photo: Naver Ads screenshot]"
               },
               {
                 "t": "p",
-                "x": "Google은 확대 공지와 같은 날 문서가 갱신됐다고 확인했지만, 공지 자체는 이 변경을 명시적으로 언급하지 않았다."
+                "x": "Naver will show shopping ads in 'AI Tab', its conversational artificial intelligence (AI) search service. It is the 2nd AI ad placement after the summary-style search service 'AI Briefing', and is seen as a push to speed up AI monetization."
+              },
+              {
+                "t": "p",
+                "x": "According to the industry on the 5th, Naver will test shopping ads inside AI Tab for about 6 weeks, from the 14th to the 25th of next month. It has added AI Tab to 'ADVoost Shopping', an AI ad product that automatically places ads across Naver's various placements."
+              },
+              {
+                "t": "p",
+                "x": "The ads work by having AI analyze the context of a user's question and the answer to select highly relevant ad products. For example, if a user searches AI Tab for a padded winter jacket for commuting, the AI shows products that meet conditions such as warmth and price in card form. Product cards are labeled as ads."
+              },
+              {
+                "t": "p",
+                "x": "Behind Naver's expansion of AI search ads are the growing number of AI search users and high ad efficiency. AI Tab, launched in June, passed 10 million (1000만) monthly active users (MAU) as of early August. According to a survey Naver released last month, 53.5% of AI Tab users said an answer had led them to an actual purchase, booking or visit."
+              },
+              {
+                "t": "p",
+                "x": "The first AI ad, 'AI Briefing ads', has also shown results. According to the company, as of early August the initial click-through rate of AI Briefing ads was more than 30% higher than existing search ads, and the purchase conversion rate was more than 3 times higher."
+              },
+              {
+                "t": "p",
+                "x": "Google is also stepping up AI search ads. After its AI summary service 'AI Overview', it introduced ads in its conversational search service 'AI Mode'. In October it expanded AI Mode ads to 10 countries including Australia, Canada and India, and in the United States it began showing ads as users ask follow-up questions."
+              },
+              {
+                "t": "p",
+                "x": "A Naver official said, “In step with changes in how users explore and buy products as AI conversational search spreads, we decided to test showing ads that fit the context of users' questions and answers in shopping-related answers in AI Tab as well,” adding, “Users can additionally check product information highly relevant to their search intent, and advertisers can secure a new context-aware ad strategy and expand their touchpoints with potential customers.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "完全・フレーズ一致広告\nAI Overviewsへ",
-          "body": "GoogleはAI OverviewsとAI Mode広告に完全・フレーズ一致を認めた。",
-          "mini_headline": "AI Overviewsに\n完全一致広告",
+          "headline": "Naver、AIタブにも\nショッピング広告を導入",
+          "body": "Naverは12月14日から約6週間、AIタブでショッピング広告の表示を試験する。",
+          "mini_headline": "Naver AIタブ広告",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Googleは2026年10月28日にAI Modeの広告をより多くの国へ拡大した際、Google SearchのAI-powered（AI搭載）体験における広告に関するヘルプ文書も更新し、「Searchの完全一致およびフレーズ一致キーワードは、ユーザーのクエリが直接的な商業的意図を示す場合に対象となる」と記した。さらに、これらのマッチタイプでAI OverviewsとAI Modeの両方に広告が表示され得ると追記した。"
-              },
-              {
-                "t": "p",
-                "x": "Search Engine Roundtableは9月にこれを「小規模な実験」として報じていたが、Googleは変更がすでに適用されていると確認した。Joe（@theJoeShmow）はXで、ドキュメントにはAI Modeだけでなく、AI Overviews内でも完全一致・フレーズ一致キーワードで広告を配信できると明記されたと投稿した。「Broad match、Performance Max、AI Maxは必須ではない」。彼は自身のSearchキャンペーンの広告がAI Overviews内に表示されるのを実際に確認したという。"
-              },
-              {
-                "t": "p",
-                "x": "ヘルプ文書によれば、これらのキーワードは直接的な商業的意図を持つクエリ（例：「pool vacuum cleaners」）では対象となるが、より広い探索的な質問に対するコンテキストマッチングでは対象外となる。"
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-                "cap": "Google Ads Exact Phrase Ai Overviews（完全一致・フレーズ一致広告とAI Overviews）"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+                "cap": "AIタブ広告の例。[写真=Naver Ads画面キャプチャ]"
               },
               {
                 "t": "p",
-                "x": "Googleは文書が拡大告知と同じ日に更新されたことを確認したが、告知そのものはこの変更に明示的に触れていなかった。"
+                "x": "Naverが対話型人工知能(AI)検索サービス「AIタブ」にショッピング広告を表示する。要約型検索サービス「AIブリーフィング」に続く2番目のAI広告枠で、AIの収益化を加速させる動きとみられる。"
+              },
+              {
+                "t": "p",
+                "x": "5日の業界情報によると、Naverは14日から来月25日までの約6週間、AIタブ内でショッピング広告の表示テストを行う。Naverのさまざまな面に広告を自動表示するAI広告商品「アドブースト(ADVoost)ショッピング」にAIタブを加えた。"
+              },
+              {
+                "t": "p",
+                "x": "広告は、AIが利用者の質問と回答の文脈を分析し、関連性の高い広告商品を選ぶ仕組みだ。たとえば利用者がAIタブで冬の通勤用ダウンジャケットを検索すると、AIが保温性や価格などの条件に合う商品をカード形式で表示する。商品カードには広告であることを明記する。"
+              },
+              {
+                "t": "p",
+                "x": "NaverがAI検索広告を広げる背景には、AI検索利用者の増加と高い広告効率がある。6月に公開されたAIタブは、8月初め時点で月間アクティブユーザー数(MAU)が1000万人を突破した。Naverが先月公開したアンケート結果によると、AIタブ利用者の53.5%が、回答をきっかけに実際の購入・予約・訪問につながった経験があると答えた。"
+              },
+              {
+                "t": "p",
+                "x": "最初のAI広告である「AIブリーフィング広告」も成果を上げている。会社の説明によると、8月初め時点でAIブリーフィング広告の初期クリック率は従来の検索広告より30%以上、購入転換率は3倍以上高かった。"
+              },
+              {
+                "t": "p",
+                "x": "GoogleもAI検索広告を本格化させている。AI要約サービス「AI Overview」に続き、対話型検索サービス「AI Mode」に広告を導入した。10月にはオーストラリア・カナダ・インドなど10カ国にAI Mode広告を広げ、米国では利用者が追加の質問をする過程でも広告を表示し始めた。"
+              },
+              {
+                "t": "p",
+                "x": "Naverの関係者は「AI対話型検索の広がりに伴う利用者の商品探索・購入方法の変化に合わせ、AIタブでもショッピング関連の回答に、利用者の質問と回答の文脈に合う広告を表示するテストを行うことにした」とし、「利用者は自分の探索意図と関連性の高い商品情報を追加で確認でき、広告主は文脈に合った新たな広告戦略を得て、潜在顧客との接点を広げられるだろう」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "完全与词组匹配广告\n进入AI Overviews",
-          "body": "Google称完全及词组匹配关键词可在AI Overviews与AI Mode投放广告。",
-          "mini_headline": "完全匹配广告\n进入AI Overviews",
+          "headline": "Naver在AI标签页\n也将投放购物广告",
+          "body": "Naver将从12月14日起约6周内在AI标签页测试展示购物广告。",
+          "mini_headline": "Naver AI标签页广告",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "2026年10月28日，Google将AI Mode中的广告扩展至更多国家，同时更新了关于Google Search中AI-powered体验广告的帮助文档，写明：“当用户查询表达直接商业意图时，Search上的完全匹配和词组匹配关键词符合条件。”Google还补充说，采用这两种匹配类型的广告可同时出现在AI Overviews和AI Mode中。"
-              },
-              {
-                "t": "p",
-                "x": "Search Engine Roundtable早在9月就将此作为“小规模实验”报道过；Google已确认相关变更现已生效。Joe（@theJoeShmow）在X上发帖称，文档现已写明完全匹配和词组匹配关键词不仅可在AI Mode中、也可在AI Overviews中投放广告：“不需要Broad match、Performance Max和AI Max。”他表示亲眼看到自己Search广告系列的广告出现在AI Overviews中。"
-              },
-              {
-                "t": "p",
-                "x": "帮助文档称，这些关键词适用于具有直接商业意图的查询（如“pool vacuum cleaners”），但不适用于针对更宽泛探索性问题的语境匹配。"
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-                "cap": "Google Ads Exact Phrase Ai Overviews（完全与词组匹配广告进入AI Overviews）"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+                "cap": "AI标签页广告示例。[图片=Naver Ads截图]"
               },
               {
                 "t": "p",
-                "x": "Google确认文档与扩展公告在同一天更新，但公告并未明确提及这些变更。"
+                "x": "Naver将在对话式人工智能(AI)搜索服务“AI标签页”中展示购物广告。这是继摘要式搜索服务“AI简报”之后的第2个AI广告位，被视为在加速推进AI商业化。"
+              },
+              {
+                "t": "p",
+                "x": "据业界5日消息，Naver将从14日至下月25日约6周时间里，在AI标签页内进行购物广告展示测试。Naver已将AI标签页纳入可在其各类版面自动展示广告的AI广告产品“ADVoost购物”。"
+              },
+              {
+                "t": "p",
+                "x": "广告由AI分析用户提问与回答的语境，筛选相关性高的广告商品。例如，用户在AI标签页搜索冬季通勤用羽绒服时，AI会以卡片形式展示符合保暖性、价格等条件的商品。商品卡片会注明为广告。"
+              },
+              {
+                "t": "p",
+                "x": "Naver扩大AI搜索广告的背景，是AI搜索用户的增加和较高的广告效率。6月上线的AI标签页，截至8月初月活跃用户数(MAU)已突破1000万。根据Naver上月公布的调查结果，53.5%的AI标签页用户表示曾因答案而实际购买、预订或到访。"
+              },
+              {
+                "t": "p",
+                "x": "首个AI广告“AI简报广告”也已显现成效。据公司介绍，截至8月初，AI简报广告的初期点击率比现有搜索广告高出30%以上，购买转化率高出3倍以上。"
+              },
+              {
+                "t": "p",
+                "x": "Google也在全面推进AI搜索广告。继AI摘要服务“AI Overview”之后，又在对话式搜索服务“AI Mode”中引入广告。10月，Google将AI Mode广告扩展至澳大利亚、加拿大、印度等10个国家，在美国则开始在用户追问的过程中展示广告。"
+              },
+              {
+                "t": "p",
+                "x": "Naver相关人士表示：“为适应AI对话式搜索普及带来的用户商品探索与购买方式变化，我们决定在AI标签页的购物相关回答中，测试展示符合用户提问与回答语境的广告。”他还说：“用户可以额外查看与自身探索意图高度相关的商品信息，广告主则能获得契合语境的新广告策略，扩大与潜在客户的接触点。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Concordancia exacta y de frase\nllega a Google AI Overviews",
-          "body": "La ayuda de Google ya admite palabras clave de concordancia exacta y de frase para anuncios en AI Overviews y AI Mode.",
-          "mini_headline": "Concordancia exacta\nen AI Overviews",
+          "headline": "Naver lleva anuncios de compras\ntambién a su AI Tab",
+          "body": "Naver probará anuncios de compras en su AI Tab durante unas 6 semanas a partir del 14 de diciembre.",
+          "mini_headline": "Anuncios en AI Tab de Naver",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Cuando Google amplió los anuncios en AI Mode a más países el 28 de octubre de 2026, también actualizó su documento de ayuda sobre anuncios en experiencias AI-powered de Google Search para indicar: “Las palabras clave de concordancia exacta y de frase en Search son aptas cuando la consulta del usuario expresa una intención comercial directa”. Google añadió además que, con esos tipos de concordancia, los anuncios pueden mostrarse tanto en AI Overviews como en AI Mode."
-              },
-              {
-                "t": "p",
-                "x": "Search Engine Roundtable lo había cubierto en septiembre como un “pequeño experimento”; Google confirmó que los cambios ya están activos. Joe (@theJoeShmow) publicó en X que la documentación indica ahora que las palabras clave de concordancia exacta y de frase pueden servir anuncios dentro de AI Overviews, no solo en AI Mode: “Broad match, Performance Max y AI Max no son necesarios”. Dijo haber visto personalmente anuncios de sus propias campañas de Search dentro de AI Overviews."
-              },
-              {
-                "t": "p",
-                "x": "El documento de ayuda señala que estas palabras clave son aptas para consultas con intención comercial directa (como “pool vacuum cleaners”), pero no para la concordancia contextual en preguntas exploratorias más amplias."
-              },
-              {
                 "t": "img",
-                "src": "https://images.seroundtable.com/google-ads-exact-phrase-ai-overviews-5mc4D1hk.png",
-                "cap": "Google Ads Exact Phrase Ai Overviews: concordancia exacta y de frase en AI Overviews"
+                "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+                "cap": "Ejemplo de anuncio en AI Tab. [Foto: captura de Naver Ads]"
               },
               {
                 "t": "p",
-                "x": "Google confirmó que el documento se actualizó el mismo día que el aviso de expansión, aunque el anuncio no mencionó los cambios de forma explícita."
+                "x": "Naver mostrará anuncios de compras en 'AI Tab', su servicio de búsqueda conversacional con inteligencia artificial (AI). Es su 2.º espacio publicitario de AI, después del servicio de búsqueda resumida 'AI Briefing', y se interpreta como un impulso a la monetización de la AI."
+              },
+              {
+                "t": "p",
+                "x": "Según la industria el día 5, Naver realizará una prueba de anuncios de compras dentro de AI Tab durante unas 6 semanas, del 14 al 25 del mes próximo. Incluyó AI Tab en 'ADVoost Shopping', su producto publicitario con AI que coloca anuncios automáticamente en distintos espacios de Naver."
+              },
+              {
+                "t": "p",
+                "x": "La AI analiza el contexto de la pregunta del usuario y de la respuesta para seleccionar productos publicitarios muy relevantes. Por ejemplo, si un usuario busca en AI Tab un abrigo acolchado para ir al trabajo en invierno, la AI muestra en formato de tarjeta productos que cumplen condiciones como la capacidad térmica y el precio. Las tarjetas de producto indican que son anuncios."
+              },
+              {
+                "t": "p",
+                "x": "Detrás de la expansión de los anuncios de búsqueda con AI de Naver están el aumento de usuarios de búsqueda con AI y la alta eficiencia publicitaria. AI Tab, lanzado en junio, superó los 10 millones (1000만) de usuarios activos mensuales (MAU) a principios de agosto. Según una encuesta que Naver publicó el mes pasado, el 53.5% de los usuarios de AI Tab dijo que una respuesta lo llevó a una compra, reserva o visita real."
+              },
+              {
+                "t": "p",
+                "x": "El primer anuncio con AI, 'AI Briefing ads', también dio resultados. Según la empresa, a principios de agosto la tasa de clics inicial de los anuncios de AI Briefing fue más de un 30% superior a la de los anuncios de búsqueda existentes, y la tasa de conversión de compra fue más de 3 veces mayor."
+              },
+              {
+                "t": "p",
+                "x": "Google también impulsa los anuncios en la búsqueda con AI. Tras su servicio de resúmenes 'AI Overview', introdujo anuncios en su búsqueda conversacional 'AI Mode'. En octubre amplió los anuncios de AI Mode a 10 países, entre ellos Australia, Canadá e India, y en Estados Unidos empezó a mostrarlos también cuando los usuarios hacen preguntas de seguimiento."
+              },
+              {
+                "t": "p",
+                "x": "Un responsable de Naver dijo: “En línea con el cambio en la forma en que los usuarios exploran y compran productos a medida que se extiende la búsqueda conversacional con AI, decidimos probar también en AI Tab anuncios que se ajusten al contexto de las preguntas y respuestas de los usuarios en las respuestas relacionadas con compras”. Y añadió: “Los usuarios podrán consultar información adicional de productos muy relacionada con su intención de búsqueda, y los anunciantes obtendrán una nueva estrategia publicitaria acorde al contexto para ampliar sus puntos de contacto con clientes potenciales”."
               }
             ]
           }
@@ -325,15 +445,15 @@
       }
     },
     {
-      "id": "instacart-clementine-ads",
+      "id": "adcp-33-tv-print-ooh",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Instacart 비서\nClementine에 광고",
-      "body": "Instacart가 출시 석 달 된 AI 비서 Clementine에 광고를 붙인다.",
-      "mini_headline": "Instacart\nClementine에 광고",
+      "headline": "AdCP 3.3, AI가\nTV·인쇄·OOH 구매",
+      "body": "AdCP 3.3은 변경 269건을 담아 AI 에이전트가 TV·인쇄·OOH까지 산다.",
+      "mini_headline": "AdCP 3.3, TV·인쇄 추가",
       "tool": "Marketing",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/media/instacart-opens-up-ads-in-ai-assistant-clementine/",
+      "source": "PPC Land",
+      "url": "https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -341,155 +461,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-            "cap": "Instacart의 Clementine이 이제 광고를 보여준다."
+            "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+            "cap": "AdCP 3.3은 변경 269건을 담았다. AI 에이전트가 프로그래매틱과 나란히 TV 광고·인쇄·옥외 광고판을 예약한다"
           },
           {
             "t": "p",
-            "x": "Instacart가 9월 U.S.(미국)와 캐나다에 전면 출시한 AI 비서 Clementine에 광고를 붙인다. Clementine은 레시피 검색, 장보기 목록 작성, 자주 사는 상품 재주문, 할인·특가 찾기를 돕는다. 누적 주문 1.6B 건, 플랫폼에서 팔린 상품 2B 개에 이르는 Instacart 데이터가 바탕이다."
+            "x": "AgenticAdvertising.org는 2026년 12월 3일 AdCP 3.3을 공개했다. Ad Context Protocol은 AI 에이전트가 광고를 기획·예약하고 성과를 보고하게 하는 개방형 표준이다. 이번 릴리스로 적용 범위가 TV 광고, 인쇄, 옥외(out-of-home) 스크린, 크리에이터 게시물, 팟캐스트 같은 편성형·오프라인 매체까지 넓어졌다. 이들 매체를 프로그래매틱 인벤토리와 함께 살 수 있다."
           },
           {
             "t": "p",
-            "x": "Instacart에 따르면 전면 출시 이후 메시지 내 AI 세션은 4X, 주문이 포함된 일일 세션은 5X 늘었다. 회사는 소비자가 어떻게 쓰는지 먼저 보려고 광고 도입을 미뤄 왔다. Clementine 광고는 앞으로 다른 형식으로도 넓힐 계획이다."
+            "x": "변경 로그는 269건이고 그중 88건이 패치 수준 수정이다. 새 에이전트 도구 다섯 가지와 30개가 넘는 실험 기능도 들어갔다. 발표문은 “250건이 넘는 버그 수정과 개선”을 내세웠지만 캠페인 수나 국가 목록은 밝히지 않았다."
           },
           {
             "t": "p",
-            "x": "AI 쇼핑 비서에 광고를 넣는 리테일 기업이 늘고 있고, Instacart가 가장 최근 사례다."
+            "x": "판매자는 사람이 승인해야 하는 예약에 예상 확인 시간을 붙일 수 있게 됐다. 새 실험 필드는 광고 송출 상태, 인쇄 교정쇄, 게재 기록, 범위로 보고되는 오디언스 규모를 다룬다. 인벤토리를 예약하지 않고 고정 가격만 공시하는 판매자용 안정 역할도 생겼다."
+          },
+          {
+            "t": "p",
+            "x": "서명된 상업 조건을 바꾸는 기능은 빠졌고, 일정이 잡히지 않은 4.0 버전으로 미뤄졌다. 3.3의 필드는 모두 선택 사항이라 3.2도 그대로 작동한다. 안정 단계로 올라간 실험 기능은 없다. 계획된 3.x 마이너 버전으로는 이번이 마지막이다. 발표는 12월 4일 Apostra CEO Brian O'Kelley가 맡았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Instacart launches ads in\nits Clementine assistant",
-          "body": "Instacart is launching sponsored product ads in its AI shopping assistant Clementine, three months into a broad rollout.",
-          "mini_headline": "Ads come to\nInstacart Clementine",
+          "headline": "AdCP 3.3 lets AI agents buy\nTV spots, print and OOH",
+          "body": "AdCP 3.3 brings 269 changes and five new agent tools so AI agents can trade linear TV, print and out-of-home media.",
+          "mini_headline": "AdCP 3.3 adds TV and print",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-                "cap": "Instacart's Clementine is now showing ads."
+                "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+                "cap": "AdCP 3.3 lets AI agents book TV spots, print and billboards beside programmatic, with 269 changes"
               },
               {
                 "t": "p",
-                "x": "Instacart is launching ads within Clementine, the company's AI assistant that fully rolled out to the U.S. and Canada in September. Clementine helps shoppers find recipes, make grocery lists, reorder favorite products, and find deals and discounts. It contains Instacart's data on 1.6 billion lifetime orders and the 2 billion products sold on the platform."
+                "x": "AgenticAdvertising.org published AdCP 3.3 on December 3, 2026. The Ad Context Protocol is an open standard that lets AI agents plan, book and report on advertising, and this release extends it to scheduled and offline media - TV spots, print, out-of-home screens, creator posts and podcasts - so they can be bought alongside programmatic inventory."
               },
               {
                 "t": "p",
-                "x": "Since the broader rollout, Instacart reports that AI sessions within messages have grown 4X and daily sessions with orders have grown 5X. The company held back on introducing ads into Clementine to first look at consumer use, and is looking to expand Clementine's ads into other formats."
+                "x": "The release carries 269 changelog entries, 88 of them patch-level fixes, plus five new agent tools and 30-plus experimental features. The announcement cites \"over 250 bug fixes and improvements,\" but no campaign count or country list."
               },
               {
                 "t": "p",
-                "x": "Instacart is the latest retail player to push ads into an AI shopping assistant."
+                "x": "Sellers can now attach an expected confirmation time to bookings that need a person's sign-off. New experimental fields cover spot status, print proof, publication records and audience sizes reported as ranges, and a new stable role covers sellers that publish fixed prices without reserving inventory."
+              },
+              {
+                "t": "p",
+                "x": "Features that would have changed signed commercial terms were withdrawn and deferred to version 4.0, which has no date. Every 3.3 field is optional and 3.2 keeps working; none of the experimental features graduates to stable. It is the last planned 3.x minor. The announcement came from Brian O'Kelley, CEO of Apostra, on December 4."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Instacart 비서\nClementine에 광고",
-          "body": "Instacart가 출시 석 달 된 AI 비서 Clementine에 광고를 붙인다.",
-          "mini_headline": "Instacart\nClementine에 광고",
+          "headline": "AdCP 3.3, AI가\nTV·인쇄·OOH 구매",
+          "body": "AdCP 3.3은 변경 269건을 담아 AI 에이전트가 TV·인쇄·OOH까지 산다.",
+          "mini_headline": "AdCP 3.3, TV·인쇄 추가",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-                "cap": "Instacart의 Clementine이 이제 광고를 보여준다."
+                "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+                "cap": "AdCP 3.3은 변경 269건을 담았다. AI 에이전트가 프로그래매틱과 나란히 TV 광고·인쇄·옥외 광고판을 예약한다"
               },
               {
                 "t": "p",
-                "x": "Instacart가 9월 U.S.(미국)와 캐나다에 전면 출시한 AI 비서 Clementine에 광고를 붙인다. Clementine은 레시피 검색, 장보기 목록 작성, 자주 사는 상품 재주문, 할인·특가 찾기를 돕는다. 누적 주문 1.6B 건, 플랫폼에서 팔린 상품 2B 개에 이르는 Instacart 데이터가 바탕이다."
+                "x": "AgenticAdvertising.org는 2026년 12월 3일 AdCP 3.3을 공개했다. Ad Context Protocol은 AI 에이전트가 광고를 기획·예약하고 성과를 보고하게 하는 개방형 표준이다. 이번 릴리스로 적용 범위가 TV 광고, 인쇄, 옥외(out-of-home) 스크린, 크리에이터 게시물, 팟캐스트 같은 편성형·오프라인 매체까지 넓어졌다. 이들 매체를 프로그래매틱 인벤토리와 함께 살 수 있다."
               },
               {
                 "t": "p",
-                "x": "Instacart에 따르면 전면 출시 이후 메시지 내 AI 세션은 4X, 주문이 포함된 일일 세션은 5X 늘었다. 회사는 소비자가 어떻게 쓰는지 먼저 보려고 광고 도입을 미뤄 왔다. Clementine 광고는 앞으로 다른 형식으로도 넓힐 계획이다."
+                "x": "변경 로그는 269건이고 그중 88건이 패치 수준 수정이다. 새 에이전트 도구 다섯 가지와 30개가 넘는 실험 기능도 들어갔다. 발표문은 “250건이 넘는 버그 수정과 개선”을 내세웠지만 캠페인 수나 국가 목록은 밝히지 않았다."
               },
               {
                 "t": "p",
-                "x": "AI 쇼핑 비서에 광고를 넣는 리테일 기업이 늘고 있고, Instacart가 가장 최근 사례다."
+                "x": "판매자는 사람이 승인해야 하는 예약에 예상 확인 시간을 붙일 수 있게 됐다. 새 실험 필드는 광고 송출 상태, 인쇄 교정쇄, 게재 기록, 범위로 보고되는 오디언스 규모를 다룬다. 인벤토리를 예약하지 않고 고정 가격만 공시하는 판매자용 안정 역할도 생겼다."
+              },
+              {
+                "t": "p",
+                "x": "서명된 상업 조건을 바꾸는 기능은 빠졌고, 일정이 잡히지 않은 4.0 버전으로 미뤄졌다. 3.3의 필드는 모두 선택 사항이라 3.2도 그대로 작동한다. 안정 단계로 올라간 실험 기능은 없다. 계획된 3.x 마이너 버전으로는 이번이 마지막이다. 발표는 12월 4일 Apostra CEO Brian O'Kelley가 맡았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Instacart、AI助手\nClementineに広告",
-          "body": "Instacartは展開から三か月のAIアシスタントClementineに広告を導入する。",
-          "mini_headline": "Instacart\nClementineに広告",
+          "headline": "AdCP 3.3、AIが\nTV・紙媒体・OOHを購入",
+          "body": "AdCP 3.3は269件の変更で、AIエージェントがTV・紙媒体・OOHを取引可能にした。",
+          "mini_headline": "AdCP 3.3、TVと紙媒体に対応",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-                "cap": "InstacartのClementineに広告が表示されるようになった。"
+                "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+                "cap": "AdCP 3.3は269件の変更で、AIエージェントがプログラマティックと並んでTVスポット・紙媒体・屋外看板を予約できるようにする"
               },
               {
                 "t": "p",
-                "x": "Instacartは、9月にU.S.（米国）とカナダで全面展開した自社のAIアシスタントClementineに広告を導入する。Clementineは買い物客のレシピ探し、買い物リスト作成、お気に入り商品の再注文、セールや割引の検索を手助けする。累計1.6B 件の注文と、プラットフォームで販売された2B 点の商品に関するInstacartのデータを備えている。"
+                "x": "AgenticAdvertising.orgは2026年12月3日、AdCP 3.3を公開した。Ad Context Protocolは、AIエージェントが広告の計画・予約・報告を行えるようにするオープン標準だ。今回のリリースは対象を編成型・オフライン媒体、つまりTVスポット、紙媒体、屋外(out-of-home)スクリーン、クリエイター投稿、ポッドキャストに広げ、プログラマティック在庫と並べて購入できるようにした。"
               },
               {
                 "t": "p",
-                "x": "Instacartによると、本格展開以降、メッセージ内のAIセッションは4X、注文を伴う日次セッションは5X に伸びた。同社はまず消費者の利用状況を見極めるためClementineへの広告導入を控えており、今後はClementineの広告を他のフォーマットにも広げる考えだ。"
+                "x": "リリースには269件の変更履歴が含まれ、うち88件はパッチレベルの修正だ。新しいエージェントツール五つと30を超える実験的機能も加わった。発表は「250件を超えるバグ修正と改善」をうたうが、キャンペーン数や国のリストは示していない。"
               },
               {
                 "t": "p",
-                "x": "Instacartは、AIショッピングアシスタントに広告を持ち込む小売企業の最新例だ。"
+                "x": "販売者は、人の承認が必要な予約に確認予定時刻を付けられるようになった。新しい実験的フィールドは、スポットの状態、紙媒体の校正刷り、掲載記録、範囲で報告されるオーディエンス規模を扱う。在庫を確保せずに固定価格を公開する販売者向けの新たな安定版ロールも加わった。"
+              },
+              {
+                "t": "p",
+                "x": "署名済みの商取引条件を変えかねない機能は取り下げられ、時期未定のバージョン4.0に先送りされた。3.3のフィールドはすべて任意で、3.2もそのまま動く。実験的機能のうち安定版に昇格したものはない。3.xとして予定された最後のマイナー版である。発表は12月4日、ApostraのCEOであるBrian O'Kelleyが行った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Instacart在AI助手\nClementine上线广告",
-          "body": "Instacart在AI购物助手Clementine全面推出三个月后，开始投放赞助商品广告。",
-          "mini_headline": "Instacart\nClementine上线广告",
+          "headline": "AdCP 3.3让AI代理\n购买TV、平面与OOH",
+          "body": "AdCP 3.3带来269项变更和五个新代理工具，让AI代理交易TV、平面与户外媒体。",
+          "mini_headline": "AdCP 3.3新增TV与平面媒体",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-                "cap": "Instacart的Clementine现已开始展示广告。"
+                "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+                "cap": "AdCP 3.3带来269项变更，让AI代理在程序化广告之外预订TV广告时段、平面媒体和户外广告牌"
               },
               {
                 "t": "p",
-                "x": "Instacart正在其AI助手Clementine中推出广告，该助手已于9月在U.S.（美国）和加拿大全面上线。Clementine帮助购物者查找食谱、制作购物清单、复购常买商品，以及寻找优惠和折扣。它包含Instacart关于累计1.6B 笔订单以及平台上所售2B 件商品的数据。"
+                "x": "AgenticAdvertising.org于2026年12月3日发布AdCP 3.3。Ad Context Protocol是一项开放标准，让AI代理能够规划、预订并报告广告投放；此次版本将其扩展到排期型和线下媒体，包括TV广告时段、平面媒体、户外(out-of-home)屏幕、创作者帖子和播客，使其可与程序化库存一并购买。"
               },
               {
                 "t": "p",
-                "x": "Instacart表示，自全面上线以来，消息中的AI会话增长了4X，含订单的每日会话增长了5X。公司此前推迟在Clementine中引入广告，以先观察消费者的使用情况，并计划将Clementine的广告扩展到其他形式。"
+                "x": "此次版本包含269条变更日志，其中88条为补丁级修复，另有五个新代理工具和30多项实验性功能。公告称有“超过250项错误修复和改进”，但未给出活动数量或国家名单。"
               },
               {
                 "t": "p",
-                "x": "Instacart是最新一家将广告引入AI购物助手的零售企业。"
+                "x": "卖方现在可以为需要人工签批的预订附上预计确认时间。新的实验性字段涵盖广告时段状态、印刷校样、刊登记录以及以区间形式报告的受众规模；另有一个新的稳定角色，适用于公布固定价格但不预留库存的卖方。"
+              },
+              {
+                "t": "p",
+                "x": "可能改变已签署商业条款的功能被撤回，推迟到尚无日期的4.0版本。3.3的所有字段均为可选，3.2仍可照常使用；没有任何实验性功能升级为稳定版。这是3.x计划中的最后一个次要版本。公告由Apostra的CEO Brian O'Kelley于12月4日发布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Instacart lanza anuncios en\nsu asistente Clementine",
-          "body": "Instacart lleva anuncios patrocinados a Clementine, su asistente de compras con AI, tres meses tras su despliegue.",
-          "mini_headline": "Llegan anuncios a\nInstacart Clementine",
+          "headline": "AdCP 3.3: agentes de AI compran\nspots de TV, prensa y OOH",
+          "body": "AdCP 3.3 trae 269 cambios y cinco nuevas herramientas para que agentes de AI negocien TV, prensa y medios exteriores.",
+          "mini_headline": "AdCP 3.3 suma TV y prensa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-                "cap": "Clementine, de Instacart, ya muestra anuncios."
+                "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+                "cap": "AdCP 3.3 permite a agentes de AI reservar spots de TV, prensa y vallas junto a la compra programática, con 269 cambios"
               },
               {
                 "t": "p",
-                "x": "Instacart lanza anuncios dentro de Clementine, el asistente de AI de la compañía que se desplegó por completo en U.S. y Canadá en septiembre. Clementine ayuda a los compradores a encontrar recetas, hacer listas de la compra, volver a pedir sus productos favoritos y encontrar ofertas y descuentos. Contiene los datos de Instacart sobre 1.6B de pedidos históricos y los 2B de productos vendidos en la plataforma."
+                "x": "AgenticAdvertising.org publicó AdCP 3.3 el 3 de diciembre de 2026. El Ad Context Protocol es un estándar abierto que permite a agentes de AI planificar, reservar e informar sobre publicidad, y esta versión lo extiende a medios programados y offline (spots de TV, prensa, pantallas out-of-home, publicaciones de creadores y pódcasts) para que se compren junto al inventario programático."
               },
               {
                 "t": "p",
-                "x": "Desde el despliegue general, Instacart informa que las sesiones de AI dentro de los mensajes han crecido 4X y las sesiones diarias con pedidos, 5X. La compañía esperó antes de introducir anuncios en Clementine para observar primero el uso de los consumidores, y busca extender los anuncios de Clementine a otros formatos."
+                "x": "La versión incluye 269 entradas en el registro de cambios, 88 de ellas correcciones de nivel de parche, además de cinco nuevas herramientas para agentes y más de 30 funciones experimentales. El anuncio menciona “más de 250 correcciones de errores y mejoras”, pero no da un número de campañas ni una lista de países."
               },
               {
                 "t": "p",
-                "x": "Instacart es el actor minorista más reciente en llevar anuncios a un asistente de compras con AI."
+                "x": "Los vendedores ya pueden añadir un tiempo de confirmación previsto a las reservas que requieren la aprobación de una persona. Nuevos campos experimentales cubren el estado del spot, la prueba de impresión, los registros de publicación y los tamaños de audiencia expresados en rangos, y un nuevo rol estable cubre a los vendedores que publican precios fijos sin reservar inventario."
+              },
+              {
+                "t": "p",
+                "x": "Las funciones que habrían cambiado condiciones comerciales firmadas se retiraron y se aplazaron a la versión 4.0, que no tiene fecha. Todos los campos de 3.3 son opcionales y 3.2 sigue funcionando; ninguna función experimental pasa a estable. Es la última versión menor 3.x prevista. El anuncio lo hizo Brian O'Kelley, CEO de Apostra, el 4 de diciembre."
               }
             ]
           }
@@ -497,109 +641,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Instacart 비서\nClementine에 광고",
-          "body": "Instacart가 출시 석 달 된 AI 비서 Clementine에 광고를 단다.",
-          "mini_headline": "Instacart\nClementine에 광고",
+          "headline": "AdCP 3.3, AI가\nTV·인쇄·OOH 구매",
+          "body": "AdCP 3.3은 변경 269건으로 AI 에이전트가 TV·인쇄·OOH도 산다.",
+          "mini_headline": "AdCP 3.3, TV·인쇄 추가",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-                "cap": "Instacart의 Clementine이 이제 광고를 보여준다."
+                "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+                "cap": "AdCP 3.3은 269건의 변경과 함께 AI 에이전트가 프로그래매틱 옆에서 TV 광고·인쇄·옥외 광고판을 예약하게 한다"
               },
               {
                 "t": "p",
-                "x": "Instacart가 9월 U.S.(미국)와 캐나다에 전면 출시한 자사 AI 비서 Clementine에 광고를 도입한다. Clementine은 쇼핑객이 레시피를 찾고, 장보기 목록을 만들고, 즐겨 사는 상품을 재주문하고, 할인과 특가를 찾도록 돕는다. 여기에는 누적 주문 1.6B 건과 플랫폼에서 팔린 상품 2B 개에 관한 Instacart의 데이터가 담겨 있다."
+                "x": "AgenticAdvertising.org는 2026년 12월 3일 AdCP 3.3을 공개했다. Ad Context Protocol은 AI 에이전트가 광고를 기획·예약하고 성과를 보고하게 하는 개방형 표준이다. 이번 릴리스는 적용 범위를 편성형·오프라인 매체, 즉 TV 광고, 인쇄, 옥외(out-of-home) 스크린, 크리에이터 게시물, 팟캐스트로 넓혀 프로그래매틱 인벤토리와 함께 살 수 있게 했다."
               },
               {
                 "t": "p",
-                "x": "Instacart에 따르면 전면 출시 이후 메시지 내 AI 세션은 4X, 주문이 포함된 일일 세션은 5X 늘었다. 회사는 먼저 소비자 사용 양상을 살피려고 Clementine 광고 도입을 미뤄 왔으며, Clementine 광고를 다른 형식으로 넓힐 계획이다."
+                "x": "이번 릴리스에는 변경 로그 269건이 담겼고, 그중 88건은 패치 수준 수정이다. 새 에이전트 도구 다섯 가지와 30개가 넘는 실험 기능도 더했다. 발표문은 “250건이 넘는 버그 수정과 개선”을 내세웠지만 캠페인 수나 국가 목록은 밝히지 않았다."
               },
               {
                 "t": "p",
-                "x": "Instacart는 AI 쇼핑 비서에 광고를 넣는 리테일 기업의 최신 사례다."
+                "x": "판매자는 이제 사람의 승인이 필요한 예약에 예상 확인 시간을 붙일 수 있다. 새 실험 필드는 광고 송출 상태, 인쇄 교정쇄, 게재 기록, 범위로 보고되는 오디언스 규모를 다룬다. 인벤토리를 예약하지 않고 고정 가격을 공시하는 판매자를 위한 안정 역할도 새로 생겼다."
+              },
+              {
+                "t": "p",
+                "x": "서명된 상업 조건을 바꿀 수 있는 기능은 철회돼 일정이 없는 4.0 버전으로 미뤄졌다. 3.3의 모든 필드는 선택 사항이고 3.2도 그대로 작동한다. 실험 기능 가운데 안정 단계로 올라간 것은 없다. 계획된 3.x 마이너 버전으로는 마지막이다. 발표는 12월 4일 Apostra CEO Brian O'Kelley가 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Instacart、AI助手\nClementineに広告",
-          "body": "Instacartは展開から三か月のAIアシスタントClementineに広告を導入する。",
-          "mini_headline": "Instacart\nClementineに広告",
+          "headline": "AdCP 3.3、AIが\nTV・紙媒体・OOHを購入",
+          "body": "AdCP 3.3は269件の変更で、AIエージェントがTV・紙媒体・OOHを取引可能にした。",
+          "mini_headline": "AdCP 3.3、TVと紙媒体に対応",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-                "cap": "InstacartのClementineに広告が表示されるようになった。"
+                "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+                "cap": "AdCP 3.3は269件の変更で、AIエージェントがプログラマティックと並んでTVスポット・紙媒体・屋外看板を予約できるようにする"
               },
               {
                 "t": "p",
-                "x": "Instacartは、9月にU.S.（米国）とカナダで全面展開した自社のAIアシスタントClementineに広告を導入する。Clementineは買い物客のレシピ探し、買い物リスト作成、お気に入り商品の再注文、セールや割引の検索を手助けする。累計1.6B 件の注文と、プラットフォームで販売された2B 点の商品に関するInstacartのデータを備えている。"
+                "x": "AgenticAdvertising.orgは2026年12月3日、AdCP 3.3を公開した。Ad Context Protocolは、AIエージェントが広告の計画・予約・報告を行えるようにするオープン標準だ。今回のリリースは対象を編成型・オフライン媒体、つまりTVスポット、紙媒体、屋外(out-of-home)スクリーン、クリエイター投稿、ポッドキャストに広げ、プログラマティック在庫と並べて購入できるようにした。"
               },
               {
                 "t": "p",
-                "x": "Instacartによると、本格展開以降、メッセージ内のAIセッションは4X、注文を伴う日次セッションは5X に伸びた。同社はまず消費者の利用状況を見極めるためClementineへの広告導入を控えており、今後はClementineの広告を他のフォーマットにも広げる考えだ。"
+                "x": "リリースには269件の変更履歴が含まれ、うち88件はパッチレベルの修正だ。新しいエージェントツール五つと30を超える実験的機能も加わった。発表は「250件を超えるバグ修正と改善」をうたうが、キャンペーン数や国のリストは示していない。"
               },
               {
                 "t": "p",
-                "x": "Instacartは、AIショッピングアシスタントに広告を持ち込む小売企業の最新例だ。"
+                "x": "販売者は、人の承認が必要な予約に確認予定時刻を付けられるようになった。新しい実験的フィールドは、スポットの状態、紙媒体の校正刷り、掲載記録、範囲で報告されるオーディエンス規模を扱う。在庫を確保せずに固定価格を公開する販売者向けの新たな安定版ロールも加わった。"
+              },
+              {
+                "t": "p",
+                "x": "署名済みの商取引条件を変えかねない機能は取り下げられ、時期未定のバージョン4.0に先送りされた。3.3のフィールドはすべて任意で、3.2もそのまま動く。実験的機能のうち安定版に昇格したものはない。3.xとして予定された最後のマイナー版である。発表は12月4日、ApostraのCEOであるBrian O'Kelleyが行った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Instacart在AI助手\nClementine上线广告",
-          "body": "Instacart在AI购物助手Clementine全面推出三个月后，开始投放赞助商品广告。",
-          "mini_headline": "Instacart\nClementine上线广告",
+          "headline": "AdCP 3.3让AI代理\n购买TV、平面与OOH",
+          "body": "AdCP 3.3带来269项变更和五个新代理工具，让AI代理交易TV、平面与户外媒体。",
+          "mini_headline": "AdCP 3.3新增TV与平面媒体",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-                "cap": "Instacart的Clementine现已开始展示广告。"
+                "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+                "cap": "AdCP 3.3带来269项变更，让AI代理在程序化广告之外预订TV广告时段、平面媒体和户外广告牌"
               },
               {
                 "t": "p",
-                "x": "Instacart正在其AI助手Clementine中推出广告，该助手已于9月在U.S.（美国）和加拿大全面上线。Clementine帮助购物者查找食谱、制作购物清单、复购常买商品，以及寻找优惠和折扣。它包含Instacart关于累计1.6B 笔订单以及平台上所售2B 件商品的数据。"
+                "x": "AgenticAdvertising.org于2026年12月3日发布AdCP 3.3。Ad Context Protocol是一项开放标准，让AI代理能够规划、预订并报告广告投放；此次版本将其扩展到排期型和线下媒体，包括TV广告时段、平面媒体、户外(out-of-home)屏幕、创作者帖子和播客，使其可与程序化库存一并购买。"
               },
               {
                 "t": "p",
-                "x": "Instacart表示，自全面上线以来，消息中的AI会话增长了4X，含订单的每日会话增长了5X。公司此前推迟在Clementine中引入广告，以先观察消费者的使用情况，并计划将Clementine的广告扩展到其他形式。"
+                "x": "此次版本包含269条变更日志，其中88条为补丁级修复，另有五个新代理工具和30多项实验性功能。公告称有“超过250项错误修复和改进”，但未给出活动数量或国家名单。"
               },
               {
                 "t": "p",
-                "x": "Instacart是最新一家将广告引入AI购物助手的零售企业。"
+                "x": "卖方现在可以为需要人工签批的预订附上预计确认时间。新的实验性字段涵盖广告时段状态、印刷校样、刊登记录以及以区间形式报告的受众规模；另有一个新的稳定角色，适用于公布固定价格但不预留库存的卖方。"
+              },
+              {
+                "t": "p",
+                "x": "可能改变已签署商业条款的功能被撤回，推迟到尚无日期的4.0版本。3.3的所有字段均为可选，3.2仍可照常使用；没有任何实验性功能升级为稳定版。这是3.x计划中的最后一个次要版本。公告由Apostra的CEO Brian O'Kelley于12月4日发布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Instacart lanza anuncios en\nsu asistente Clementine",
-          "body": "Instacart lleva anuncios patrocinados a Clementine, su asistente de compras con AI, tres meses tras su despliegue.",
-          "mini_headline": "Llegan anuncios a\nInstacart Clementine",
+          "headline": "AdCP 3.3: agentes de AI compran\nspots de TV, prensa y OOH",
+          "body": "AdCP 3.3 trae 269 cambios y cinco nuevas herramientas para que agentes de AI negocien TV, prensa y medios exteriores.",
+          "mini_headline": "AdCP 3.3 suma TV y prensa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=1200",
-                "cap": "Clementine, de Instacart, ya muestra anuncios."
+                "src": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
+                "cap": "AdCP 3.3 permite a agentes de AI reservar spots de TV, prensa y vallas junto a la compra programática, con 269 cambios"
               },
               {
                 "t": "p",
-                "x": "Instacart lanza anuncios dentro de Clementine, el asistente de AI de la compañía que se desplegó por completo en U.S. y Canadá en septiembre. Clementine ayuda a los compradores a encontrar recetas, hacer listas de la compra, volver a pedir sus productos favoritos y encontrar ofertas y descuentos. Contiene los datos de Instacart sobre 1.6B de pedidos históricos y los 2B de productos vendidos en la plataforma."
+                "x": "AgenticAdvertising.org publicó AdCP 3.3 el 3 de diciembre de 2026. El Ad Context Protocol es un estándar abierto que permite a agentes de AI planificar, reservar e informar sobre publicidad, y esta versión lo extiende a medios programados y offline (spots de TV, prensa, pantallas out-of-home, publicaciones de creadores y pódcasts) para que se compren junto al inventario programático."
               },
               {
                 "t": "p",
-                "x": "Desde el despliegue general, Instacart informa que las sesiones de AI dentro de los mensajes han crecido 4X y las sesiones diarias con pedidos, 5X. La compañía esperó antes de introducir anuncios en Clementine para observar primero el uso de los consumidores, y busca extender los anuncios de Clementine a otros formatos."
+                "x": "La versión incluye 269 entradas en el registro de cambios, 88 de ellas correcciones de nivel de parche, además de cinco nuevas herramientas para agentes y más de 30 funciones experimentales. El anuncio menciona “más de 250 correcciones de errores y mejoras”, pero no da un número de campañas ni una lista de países."
               },
               {
                 "t": "p",
-                "x": "Instacart es el actor minorista más reciente en llevar anuncios a un asistente de compras con AI."
+                "x": "Los vendedores ya pueden añadir un tiempo de confirmación previsto a las reservas que requieren la aprobación de una persona. Nuevos campos experimentales cubren el estado del spot, la prueba de impresión, los registros de publicación y los tamaños de audiencia expresados en rangos, y un nuevo rol estable cubre a los vendedores que publican precios fijos sin reservar inventario."
+              },
+              {
+                "t": "p",
+                "x": "Las funciones que habrían cambiado condiciones comerciales firmadas se retiraron y se aplazaron a la versión 4.0, que no tiene fecha. Todos los campos de 3.3 son opcionales y 3.2 sigue funcionando; ninguna función experimental pasa a estable. Es la última versión menor 3.x prevista. El anuncio lo hizo Brian O'Kelley, CEO de Apostra, el 4 de diciembre."
               }
             ]
           }
@@ -607,15 +767,15 @@
       }
     },
     {
-      "id": "emergent-google-ads-agent",
+      "id": "sundogs-ai-video-citations",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Emergent 에이전트\nGoogle Ads 운영",
-      "body": "Emergent가 Replit에 이어 Google Ads 운영 에이전트를 내놨다.",
-      "mini_headline": "Emergent 에이전트\nGoogle Ads 운영",
+      "headline": "AI는 화려한 광고보다\n평범한 영상을 인용한다",
+      "body": "Google 분사 Sundogs는 AI가 광고보다 평범한 영상을 인용한다고 봤다.",
+      "mini_headline": "AI는 평범한 영상을 인용",
       "tool": "Marketing",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "AdExchanger",
+      "url": "https://www.adexchanger.com/streamlined/ai-models-dont-care-about-your-brand-your-views-or-your-production-budget/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -623,173 +783,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+            "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+            "cap": "영상 광고 크리에이티브"
           },
           {
             "t": "p",
-            "x": "Google이 초기 투자한 Emergent가 목요일 Google Ads 캠페인을 만들고 운영하고 최적화하는 AI 에이전트를 내놨다. 지난달 Replit도 자사 플랫폼에서 바로 Google Ads 캠페인을 돌릴 수 있게 했는데, 그 뒤를 잇는 행보다."
+            "x": "Gemini에 Audi Q7을 물으면 가끔 탄자니아의 콘텐츠 팜이 올린 지 2년이 넘은 조회수 12,000회짜리 클립이 추천 영상으로 뜬다. Sundogs의 CEO이자 공동 창업자 Ben Jones는 오류가 아니라고 말한다. AI 모델은 영상의 조회수나 게시 시점, 제작자에는 별 관심이 없어 보인다. 중요한 건 영상 속 말이 프롬프트 속 질문과 얼마나 정확히 맞아떨어지느냐다."
           },
           {
             "t": "p",
-            "x": "공동 창업자 겸 CEO Mukund Jha는 Emergent가 “소상공인을 위한 운영체제”가 되고자 한다고 말했다. 캠페인 운영 요금에 더해 에이전트가 쓰는 AI 토큰으로도 돈을 벌 계획이다. 처음엔 Emergent로 만든 사이트와 앱에만 열리고, 이르면 2027년 첫 분기에 외부 기업도 쓸 수 있게 된다. Emergent는 당분간 Google과 수익을 나누지 않는다."
+            "x": "Sundogs는 Jellyfish와 함께 AI 모델이 인용한 영상 3,900개를 분석했다. 조회수, 참여도, 최신성, 출처 신뢰도로는 어떤 영상이 뽑힐지 거의 가늠하지 못했다. 승부를 가른 건 쉬운 말로 풀어낸 아주 구체적인 기능 정보, 과학적 주장, 경쟁 제품과 나란히 놓은 비교였다. Jones는 “브랜드에 초점을 두지 않고, 감정도 없다”고 말했다."
           },
           {
             "t": "p",
-            "x": "사이트를 만들고 트래픽을 끌어오기가 쉬워지면 저품질 사업체가 쏟아질 수도 있다. Jha는 “그런 위험은 존재하며, 업계로서 이를 해결할 책임이 있다”고 말했다. 광고 사기 연구자 Augustine Fou는 “새롭거나 개선된 신호 없이 구매를 자동화하면 돈 낭비를 자동화할 뿐”이라고 경고했다."
+            "x": "Sundogs의 뿌리는 Google의 크리에이티브 효과 연구 조직 Unskippable Labs다. 정리해고 뒤 Jones가 회사로 떼어 냈고, 지금은 Google이 최대 고객이다. Sundogs는 영상을 프레임 단위로 훑어 500개가 넘는 요소를 찾아내고 주목·이해·설득·행동 기준으로 점수를 매긴다."
           },
           {
             "t": "p",
-            "x": "Emergent는 7월 $1.5B 기업가치로 $130M 규모 투자를 받아 누적 투자액이 $230M 에 이르렀다."
+            "x": "AI 모델이 인용한 영상의 60%에서 70%는 크리에이터가 만들었고, 브랜드 영상은 10%도 안 된다. Sundogs는 10월 GEO Creator Certification 과정을 내놨다. Jones는 “[인용되는 것은] 광고 전략이 아니라 편집·커뮤니케이션 전략”이라고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Emergent's agent now runs\nGoogle Ads for its sites",
-          "body": "Emergent launched an agent that creates and runs Google Ads campaigns for sites built on its platform, after Replit.",
-          "mini_headline": "Emergent agent\nruns Google Ads",
+          "headline": "AI models cite plain videos,\nnot polished brand ads",
+          "body": "Google spinoff Sundogs found that AI models cite plain, factual creator videos rather than polished brand ads.",
+          "mini_headline": "AI cites plain videos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+                "cap": "video ad creative"
               },
               {
                 "t": "p",
-                "x": "Emergent, which counts Google among its early investors, on Thursday launched an AI agent that creates, runs, and optimizes Google Ads campaigns. The launch follows a similar move by Replit, which last month began letting users run Google Ads campaigns directly from its platform."
+                "x": "When someone asks Gemini about the Audi Q7, one of the videos it sometimes recommends is a more than 2-year-old clip with 12,000 views from a Tanzanian content farm. It's not a glitch, according to Ben Jones, CEO and co-founder of Sundogs: AI models don't seem to care how many people watched a video, how recent it is or who made it - what matters is a tight match between what's said in a video and what's asked in a prompt."
               },
               {
                 "t": "p",
-                "x": "Emergent wants to become an \"operating system for small businesses,\" co-founder and CEO Mukund Jha said. It plans to charge for running ad campaigns and to earn from the AI tokens its agents consume. The offering is initially limited to sites and apps built on Emergent, but could open to outside businesses as early as the first quarter of 2027. Emergent will not initially share revenue with Google."
+                "x": "Sundogs ran a study with Jellyfish analyzing 3,900 videos cited by AI models. Views, engagement, recency and source credibility did little to predict which videos made the cut; highly specific, functional information in plain language, with scientific claims and side-by-side competitor comparisons, did. \"There's no focus on the brand in it; there's no emotion,\" Jones said."
               },
               {
                 "t": "p",
-                "x": "Easier site creation and traffic could also mass-produce low-quality businesses. \"That risk exists, and as an industry, we have a responsibility to address it,\" Jha said. Ad fraud researcher Augustine Fou warned: \"When you automate the buying with no new or improved signals, you're simply automating the waste of money.\""
+                "x": "Sundogs grew out of Unskippable Labs, Google's creative effectiveness research division, which Jones spun off after layoffs; Google is now its biggest customer. It scans videos frame by frame for more than 500 elements and scores them on attention, comprehension, persuasion and action."
               },
               {
                 "t": "p",
-                "x": "Emergent raised $130 million at a $1.5 billion valuation in July, bringing its total funding to $230 million."
+                "x": "Creators are behind 60% to 70% of the videos cited by AI models versus less than 10% for brands. In October Sundogs launched a GEO Creator Certification course. \"[Getting cited] is an editorial and comms play, not an advertising play,\" Jones said."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Emergent 에이전트\nGoogle Ads 운영",
-          "body": "Emergent가 Replit에 이어 Google Ads 운영 에이전트를 내놨다.",
-          "mini_headline": "Emergent 에이전트\nGoogle Ads 운영",
+          "headline": "AI는 화려한 광고보다\n평범한 영상을 인용한다",
+          "body": "Google 분사 Sundogs는 AI가 광고보다 평범한 영상을 인용한다고 봤다.",
+          "mini_headline": "AI는 평범한 영상을 인용",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+                "cap": "영상 광고 크리에이티브"
               },
               {
                 "t": "p",
-                "x": "Google이 초기 투자한 Emergent가 목요일 Google Ads 캠페인을 만들고 운영하고 최적화하는 AI 에이전트를 내놨다. 지난달 Replit도 자사 플랫폼에서 바로 Google Ads 캠페인을 돌릴 수 있게 했는데, 그 뒤를 잇는 행보다."
+                "x": "Gemini에 Audi Q7을 물으면 가끔 탄자니아의 콘텐츠 팜이 올린 지 2년이 넘은 조회수 12,000회짜리 클립이 추천 영상으로 뜬다. Sundogs의 CEO이자 공동 창업자 Ben Jones는 오류가 아니라고 말한다. AI 모델은 영상의 조회수나 게시 시점, 제작자에는 별 관심이 없어 보인다. 중요한 건 영상 속 말이 프롬프트 속 질문과 얼마나 정확히 맞아떨어지느냐다."
               },
               {
                 "t": "p",
-                "x": "공동 창업자 겸 CEO Mukund Jha는 Emergent가 “소상공인을 위한 운영체제”가 되고자 한다고 말했다. 캠페인 운영 요금에 더해 에이전트가 쓰는 AI 토큰으로도 돈을 벌 계획이다. 처음엔 Emergent로 만든 사이트와 앱에만 열리고, 이르면 2027년 첫 분기에 외부 기업도 쓸 수 있게 된다. Emergent는 당분간 Google과 수익을 나누지 않는다."
+                "x": "Sundogs는 Jellyfish와 함께 AI 모델이 인용한 영상 3,900개를 분석했다. 조회수, 참여도, 최신성, 출처 신뢰도로는 어떤 영상이 뽑힐지 거의 가늠하지 못했다. 승부를 가른 건 쉬운 말로 풀어낸 아주 구체적인 기능 정보, 과학적 주장, 경쟁 제품과 나란히 놓은 비교였다. Jones는 “브랜드에 초점을 두지 않고, 감정도 없다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "사이트를 만들고 트래픽을 끌어오기가 쉬워지면 저품질 사업체가 쏟아질 수도 있다. Jha는 “그런 위험은 존재하며, 업계로서 이를 해결할 책임이 있다”고 말했다. 광고 사기 연구자 Augustine Fou는 “새롭거나 개선된 신호 없이 구매를 자동화하면 돈 낭비를 자동화할 뿐”이라고 경고했다."
+                "x": "Sundogs의 뿌리는 Google의 크리에이티브 효과 연구 조직 Unskippable Labs다. 정리해고 뒤 Jones가 회사로 떼어 냈고, 지금은 Google이 최대 고객이다. Sundogs는 영상을 프레임 단위로 훑어 500개가 넘는 요소를 찾아내고 주목·이해·설득·행동 기준으로 점수를 매긴다."
               },
               {
                 "t": "p",
-                "x": "Emergent는 7월 $1.5B 기업가치로 $130M 규모 투자를 받아 누적 투자액이 $230M 에 이르렀다."
+                "x": "AI 모델이 인용한 영상의 60%에서 70%는 크리에이터가 만들었고, 브랜드 영상은 10%도 안 된다. Sundogs는 10월 GEO Creator Certification 과정을 내놨다. Jones는 “[인용되는 것은] 광고 전략이 아니라 편집·커뮤니케이션 전략”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EmergentのAIが\nGoogle Adsを運用",
-          "body": "EmergentはReplitに続き、Google Ads運用エージェントを公開した。",
-          "mini_headline": "Emergentエージェント\nGoogle Ads運用",
+          "headline": "AIが引用するのは素朴な動画\n凝ったブランド広告ではない",
+          "body": "Google発のSundogsは、AIが凝った広告より素朴な動画を引用すると突き止めた。",
+          "mini_headline": "AIは素朴な動画を引用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+                "cap": "動画広告クリエイティブ"
               },
               {
                 "t": "p",
-                "x": "Googleを初期投資家に持つEmergentは木曜日、Google Adsキャンペーンを作成・運用・最適化するAIエージェントを公開した。先月、ユーザーが自社プラットフォームから直接Google Adsキャンペーンを運用できるようにしたReplitに続く動きだ。"
+                "x": "GeminiにAudi Q7について尋ねると、推薦される動画の一つに、タンザニアのコンテンツファームが2年以上前に投稿した再生回数12,000回のクリップが含まれることがある。SundogsのCEO兼共同創業者Ben Jonesによれば、これは不具合ではない。AIモデルは、動画を何人が見たか、どれほど新しいか、誰が作ったかをあまり気にしていないようだ。重要なのは、動画で語られる内容とプロンプトでの問いがぴたりと合うことだという。"
               },
               {
                 "t": "p",
-                "x": "共同創業者兼CEOのMukund Jhaは、Emergentは「小規模事業者のためのオペレーティングシステム」を目指すと語った。広告キャンペーンの運用に料金を課し、エージェントが消費するAIトークンからも収益を得る計画だ。当初はEmergentで構築したサイトとアプリに限られるが、早ければ2027年第一四半期に外部企業にも開放される可能性がある。Emergentは当面、Googleと収益を分け合わない。"
+                "x": "SundogsはJellyfishと共同で、AIモデルが引用した3,900本の動画を分析した。再生数、エンゲージメント、新しさ、情報源の信頼性は、どの動画が選ばれるかをほとんど予測しなかった。予測につながったのは、平易な言葉による非常に具体的で実用的な情報、科学的な主張、競合製品との並列比較だった。「ブランドへの焦点はなく、感情もない」とJonesは語る。"
               },
               {
                 "t": "p",
-                "x": "サイト作成と集客が容易になれば、低品質な事業が量産される恐れもある。Jhaは「そのリスクは存在し、業界としてそれに対処する責任がある」と述べた。広告詐欺研究者のAugustine Fouは「新たな、あるいは改善されたシグナルなしに購入を自動化すれば、単に金の無駄遣いを自動化するだけだ」と警告した。"
+                "x": "Sundogsは、Googleのクリエイティブ効果研究部門Unskippable Labsから生まれた。Jonesがレイオフ後にスピンオフさせ、現在はGoogleが最大の顧客だ。動画をフレーム単位で走査して500以上の要素を調べ、注目・理解・説得・行動の観点で採点する。"
               },
               {
                 "t": "p",
-                "x": "Emergentは7月に$1.5B の評価額で$130M を調達し、累計調達額は$230M となった。"
+                "x": "AIモデルが引用する動画の60%から70%はクリエイターによるもので、ブランドは10%未満だ。Sundogsは10月、GEO Creator Certificationの講座を開始した。「[引用されること]は広告の施策ではなく、編集と広報の施策だ」とJonesは言う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Emergent智能体\n代运营Google Ads",
-          "body": "继Replit之后，Emergent推出为其平台网站创建并运营Google Ads的智能体。",
-          "mini_headline": "Emergent智能体\n运营Google Ads",
+          "headline": "AI模型引用朴素视频\n而非精美品牌广告",
+          "body": "Google分拆公司Sundogs发现，AI模型引用朴实的创作者视频，而非精美品牌广告。",
+          "mini_headline": "AI引用朴素视频",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+                "cap": "视频广告创意"
               },
               {
                 "t": "p",
-                "x": "Google是Emergent的早期投资者之一。Emergent于周四推出一款可创建、运营并优化Google Ads广告系列的AI智能体。此前，Replit上个月开始允许用户直接在其平台上运行Google Ads广告系列，Emergent此举与之类似。"
+                "x": "当有人向Gemini询问Audi Q7时，它有时推荐的视频之一，是坦桑尼亚一家内容农场发布的、已超过2年、播放量12,000次的片段。Sundogs的CEO兼联合创始人Ben Jones表示，这并非故障：AI模型似乎并不在意视频有多少人看过、有多新或由谁制作，关键在于视频中所说的内容与提示词中的提问是否高度吻合。"
               },
               {
                 "t": "p",
-                "x": "联合创始人兼CEO Mukund Jha表示，Emergent希望成为“小企业的操作系统”。公司计划对广告系列运营收费，并从其智能体消耗的AI token中获利。该服务起初仅限于在Emergent上构建的网站和应用，但最早可能在2027年第一季度向外部企业开放。Emergent初期不会与Google分成。"
+                "x": "Sundogs与Jellyfish合作开展研究，分析了AI模型引用的3,900个视频。播放量、互动、时效和来源可信度几乎无法预测哪些视频会入选；真正起作用的是用平实语言表达的高度具体、实用的信息，加上科学主张和与竞品的并列比较。Jones说：“里面没有聚焦品牌，也没有情绪。”"
               },
               {
                 "t": "p",
-                "x": "建站和获取流量变得更容易，也可能催生大量低质量企业。Jha说：“这种风险确实存在，作为一个行业，我们有责任应对。”广告欺诈研究者Augustine Fou警告：“如果在没有新的或改进的信号的情况下自动化购买，你只是在把浪费金钱自动化。”"
+                "x": "Sundogs源自Google的创意效果研究部门Unskippable Labs，Jones在裁员后将其分拆出来；如今Google是其最大客户。它逐帧扫描视频中的500多个元素，并按注意力、理解、说服和行动打分。"
               },
               {
                 "t": "p",
-                "x": "Emergent于7月以$1.5B 估值融资$130M，融资总额达到$230M。"
+                "x": "AI模型引用的视频中，60%至70%出自创作者，品牌则不到10%。Sundogs于10月推出GEO Creator Certification课程。Jones说：“[被引用]是编辑和传播层面的打法，而不是广告打法。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "El agente de Emergent ya opera\nGoogle Ads para sus sitios",
-          "body": "Emergent lanzó un agente que crea y gestiona campañas de Google Ads para sitios hechos en su plataforma, tras Replit.",
-          "mini_headline": "El agente de Emergent\ngestiona Google Ads",
+          "headline": "Los modelos de AI citan videos\nsencillos, no anuncios pulidos",
+          "body": "Sundogs, escisión de Google, halló que los modelos de AI citan videos sencillos de creadores, no anuncios de marca.",
+          "mini_headline": "La AI cita videos sencillos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+                "cap": "creatividad de anuncio en video"
               },
               {
                 "t": "p",
-                "x": "Emergent, que cuenta a Google entre sus primeros inversores, lanzó el jueves un agente de AI que crea, gestiona y optimiza campañas de Google Ads. El lanzamiento sigue a un movimiento similar de Replit, que el mes pasado empezó a permitir a sus usuarios gestionar campañas de Google Ads directamente desde su plataforma."
+                "x": "Cuando alguien pregunta a Gemini por el Audi Q7, uno de los videos que a veces recomienda es un clip de hace más de 2 años, con 12,000 visualizaciones, de una granja de contenido de Tanzania. No es un fallo, según Ben Jones, CEO y cofundador de Sundogs: a los modelos de AI no parece importarles cuántas personas vieron un video, qué tan reciente es ni quién lo hizo; lo que importa es una coincidencia estrecha entre lo que se dice en el video y lo que se pregunta en el prompt."
               },
               {
                 "t": "p",
-                "x": "Emergent quiere convertirse en un “sistema operativo para pequeñas empresas”, dijo su cofundador y CEO, Mukund Jha. Planea cobrar por gestionar campañas publicitarias y obtener ingresos de los tokens de AI que consumen sus agentes. La oferta se limita al principio a sitios y apps creados en Emergent, pero podría abrirse a empresas externas ya en el primer trimestre de 2027. Emergent no compartirá ingresos con Google en un principio."
+                "x": "Sundogs realizó con Jellyfish un estudio que analizó 3,900 videos citados por modelos de AI. Las visualizaciones, la interacción, la actualidad y la credibilidad de la fuente apenas predijeron qué videos eran elegidos; sí lo hizo la información muy específica y funcional en lenguaje sencillo, con afirmaciones científicas y comparaciones directas con la competencia. “No hay foco en la marca; no hay emoción”, dijo Jones."
               },
               {
                 "t": "p",
-                "x": "Facilitar la creación de sitios y el tráfico también podría producir en masa negocios de baja calidad. “Ese riesgo existe y, como industria, tenemos la responsabilidad de abordarlo”, dijo Jha. El investigador de fraude publicitario Augustine Fou advirtió: “Cuando automatizas la compra sin señales nuevas o mejoradas, simplemente estás automatizando el despilfarro de dinero”."
+                "x": "Sundogs nació de Unskippable Labs, la división de investigación de eficacia creativa de Google, que Jones escindió tras unos despidos; hoy Google es su mayor cliente. Analiza los videos fotograma a fotograma en busca de más de 500 elementos y los puntúa según atención, comprensión, persuasión y acción."
               },
               {
                 "t": "p",
-                "x": "Emergent recaudó $130M con una valoración de $1.5B en julio, con lo que su financiación total llega a $230M."
+                "x": "Los creadores están detrás del 60% al 70% de los videos citados por modelos de AI, frente a menos del 10% de las marcas. En octubre, Sundogs lanzó el curso GEO Creator Certification. “[Ser citado] es una jugada editorial y de comunicación, no publicitaria”, dijo Jones."
               }
             ]
           }
@@ -797,121 +963,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Emergent 에이전트\nGoogle Ads 운영",
-          "body": "Emergent가 Replit에 이어 Google Ads 운영 에이전트를 냈다.",
-          "mini_headline": "Emergent 에이전트\nGoogle Ads 운영",
+          "headline": "AI는 화려한 광고보다\n평범한 영상을 인용한다",
+          "body": "Google 분사 Sundogs는 AI가 광고보다 평범한 영상을 인용한다고 했다.",
+          "mini_headline": "AI는 평범한 영상을 인용",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+                "cap": "영상 광고 크리에이티브"
               },
               {
                 "t": "p",
-                "x": "Google을 초기 투자자로 둔 Emergent가 목요일 Google Ads 캠페인을 만들고 운영하고 최적화하는 AI 에이전트를 출시했다. 지난달 사용자가 자사 플랫폼에서 바로 Google Ads 캠페인을 운영할 수 있게 한 Replit의 비슷한 행보에 이은 것이다."
+                "x": "누군가 Gemini에 Audi Q7에 대해 물으면, Gemini가 가끔 추천하는 영상 중 하나는 탄자니아의 콘텐츠 팜이 올린 지 2년이 넘은 조회수 12,000회짜리 클립이다. Sundogs의 CEO이자 공동 창업자인 Ben Jones는 이것이 오류가 아니라고 말한다. AI 모델은 영상을 몇 명이 봤는지, 얼마나 최근 것인지, 누가 만들었는지에는 별 관심이 없어 보인다. 중요한 것은 영상 속 말과 프롬프트 속 질문이 얼마나 정확히 맞아떨어지느냐다."
               },
               {
                 "t": "p",
-                "x": "공동 창업자 겸 CEO Mukund Jha는 Emergent가 “소상공인을 위한 운영체제”가 되고자 한다고 말했다. 광고 캠페인 운영에 요금을 받고, 에이전트가 소비하는 AI 토큰으로도 수익을 낼 계획이다. 이 서비스는 처음에는 Emergent로 만든 사이트와 앱에만 제공되지만, 이르면 2027년 첫 분기에 외부 기업으로 열릴 수 있다. Emergent는 당분간 Google과 수익을 나누지 않는다."
+                "x": "Sundogs는 Jellyfish와 함께 AI 모델이 인용한 영상 3,900개를 분석했다. 조회수, 참여도, 최신성, 출처 신뢰도로는 어떤 영상이 뽑힐지 거의 예측하지 못했다. 예측을 가른 것은 쉬운 말로 전하는 매우 구체적이고 기능적인 정보, 과학적 주장, 경쟁 제품과의 나란한 비교였다. Jones는 “브랜드에 초점을 두지 않고, 감정도 없다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "사이트 제작과 트래픽 확보가 쉬워지면 저품질 사업체가 대량으로 생겨날 수도 있다. Jha는 “그런 위험은 존재하며, 업계로서 이를 해결할 책임이 있다”고 말했다. 광고 사기 연구자 Augustine Fou는 “새롭거나 개선된 신호 없이 구매를 자동화하면 돈 낭비를 자동화할 뿐”이라고 경고했다."
+                "x": "Sundogs는 Google의 크리에이티브 효과 연구 조직 Unskippable Labs에서 출발했다. Jones가 정리해고 이후 분사시켰고, 지금은 Google이 최대 고객이다. Sundogs는 영상을 프레임 단위로 훑어 500개가 넘는 요소를 찾고 주목, 이해, 설득, 행동 기준으로 점수를 매긴다."
               },
               {
                 "t": "p",
-                "x": "Emergent는 7월 $1.5B 기업가치로 $130M 규모 투자를 유치해, 누적 투자액이 $230M 에 이르렀다."
+                "x": "AI 모델이 인용한 영상의 60%에서 70%는 크리에이터가 만든 것이고, 브랜드 영상은 10%에 못 미친다. Sundogs는 10월 GEO Creator Certification 과정을 내놓았다. Jones는 “[인용되는 것은] 광고 전략이 아니라 편집·커뮤니케이션 전략”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "EmergentのAIが\nGoogle Adsを運用",
-          "body": "EmergentはReplitに続き、Google Ads運用エージェントを公開した。",
-          "mini_headline": "Emergentエージェント\nGoogle Ads運用",
+          "headline": "AIが引用するのは素朴な動画\n凝ったブランド広告ではない",
+          "body": "Google発のSundogsは、AIが凝った広告より素朴な動画を引用すると突き止めた。",
+          "mini_headline": "AIは素朴な動画を引用",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+                "cap": "動画広告クリエイティブ"
               },
               {
                 "t": "p",
-                "x": "Googleを初期投資家に持つEmergentは木曜日、Google Adsキャンペーンを作成・運用・最適化するAIエージェントを公開した。先月、ユーザーが自社プラットフォームから直接Google Adsキャンペーンを運用できるようにしたReplitに続く動きだ。"
+                "x": "GeminiにAudi Q7について尋ねると、推薦される動画の一つに、タンザニアのコンテンツファームが2年以上前に投稿した再生回数12,000回のクリップが含まれることがある。SundogsのCEO兼共同創業者Ben Jonesによれば、これは不具合ではない。AIモデルは、動画を何人が見たか、どれほど新しいか、誰が作ったかをあまり気にしていないようだ。重要なのは、動画で語られる内容とプロンプトでの問いがぴたりと合うことだという。"
               },
               {
                 "t": "p",
-                "x": "共同創業者兼CEOのMukund Jhaは、Emergentは「小規模事業者のためのオペレーティングシステム」を目指すと語った。広告キャンペーンの運用に料金を課し、エージェントが消費するAIトークンからも収益を得る計画だ。当初はEmergentで構築したサイトとアプリに限られるが、早ければ2027年第一四半期に外部企業にも開放される可能性がある。Emergentは当面、Googleと収益を分け合わない。"
+                "x": "SundogsはJellyfishと共同で、AIモデルが引用した3,900本の動画を分析した。再生数、エンゲージメント、新しさ、情報源の信頼性は、どの動画が選ばれるかをほとんど予測しなかった。予測につながったのは、平易な言葉による非常に具体的で実用的な情報、科学的な主張、競合製品との並列比較だった。「ブランドへの焦点はなく、感情もない」とJonesは語る。"
               },
               {
                 "t": "p",
-                "x": "サイト作成と集客が容易になれば、低品質な事業が量産される恐れもある。Jhaは「そのリスクは存在し、業界としてそれに対処する責任がある」と述べた。広告詐欺研究者のAugustine Fouは「新たな、あるいは改善されたシグナルなしに購入を自動化すれば、単に金の無駄遣いを自動化するだけだ」と警告した。"
+                "x": "Sundogsは、Googleのクリエイティブ効果研究部門Unskippable Labsから生まれた。Jonesがレイオフ後にスピンオフさせ、現在はGoogleが最大の顧客だ。動画をフレーム単位で走査して500以上の要素を調べ、注目・理解・説得・行動の観点で採点する。"
               },
               {
                 "t": "p",
-                "x": "Emergentは7月に$1.5B の評価額で$130M を調達し、累計調達額は$230M となった。"
+                "x": "AIモデルが引用する動画の60%から70%はクリエイターによるもので、ブランドは10%未満だ。Sundogsは10月、GEO Creator Certificationの講座を開始した。「[引用されること]は広告の施策ではなく、編集と広報の施策だ」とJonesは言う。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Emergent智能体\n代运营Google Ads",
-          "body": "继Replit之后，Emergent推出为其平台网站创建并运营Google Ads的智能体。",
-          "mini_headline": "Emergent智能体\n运营Google Ads",
+          "headline": "AI模型引用朴素视频\n而非精美品牌广告",
+          "body": "Google分拆公司Sundogs发现，AI模型引用朴实的创作者视频，而非精美品牌广告。",
+          "mini_headline": "AI引用朴素视频",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+                "cap": "视频广告创意"
               },
               {
                 "t": "p",
-                "x": "Google是Emergent的早期投资者之一。Emergent于周四推出一款可创建、运营并优化Google Ads广告系列的AI智能体。此前，Replit上个月开始允许用户直接在其平台上运行Google Ads广告系列，Emergent此举与之类似。"
+                "x": "当有人向Gemini询问Audi Q7时，它有时推荐的视频之一，是坦桑尼亚一家内容农场发布的、已超过2年、播放量12,000次的片段。Sundogs的CEO兼联合创始人Ben Jones表示，这并非故障：AI模型似乎并不在意视频有多少人看过、有多新或由谁制作，关键在于视频中所说的内容与提示词中的提问是否高度吻合。"
               },
               {
                 "t": "p",
-                "x": "联合创始人兼CEO Mukund Jha表示，Emergent希望成为“小企业的操作系统”。公司计划对广告系列运营收费，并从其智能体消耗的AI token中获利。该服务起初仅限于在Emergent上构建的网站和应用，但最早可能在2027年第一季度向外部企业开放。Emergent初期不会与Google分成。"
+                "x": "Sundogs与Jellyfish合作开展研究，分析了AI模型引用的3,900个视频。播放量、互动、时效和来源可信度几乎无法预测哪些视频会入选；真正起作用的是用平实语言表达的高度具体、实用的信息，加上科学主张和与竞品的并列比较。Jones说：“里面没有聚焦品牌，也没有情绪。”"
               },
               {
                 "t": "p",
-                "x": "建站和获取流量变得更容易，也可能催生大量低质量企业。Jha说：“这种风险确实存在，作为一个行业，我们有责任应对。”广告欺诈研究者Augustine Fou警告：“如果在没有新的或改进的信号的情况下自动化购买，你只是在把浪费金钱自动化。”"
+                "x": "Sundogs源自Google的创意效果研究部门Unskippable Labs，Jones在裁员后将其分拆出来；如今Google是其最大客户。它逐帧扫描视频中的500多个元素，并按注意力、理解、说服和行动打分。"
               },
               {
                 "t": "p",
-                "x": "Emergent于7月以$1.5B 估值融资$130M，融资总额达到$230M。"
+                "x": "AI模型引用的视频中，60%至70%出自创作者，品牌则不到10%。Sundogs于10月推出GEO Creator Certification课程。Jones说：“[被引用]是编辑和传播层面的打法，而不是广告打法。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "El agente de Emergent ya opera\nGoogle Ads para sus sitios",
-          "body": "Emergent lanzó un agente que crea y gestiona campañas de Google Ads para sitios hechos en su plataforma, tras Replit.",
-          "mini_headline": "El agente de Emergent\ngestiona Google Ads",
+          "headline": "Los modelos de AI citan videos\nsencillos, no anuncios pulidos",
+          "body": "Sundogs, escisión de Google, halló que los modelos de AI citan videos sencillos de creadores, no anuncios de marca.",
+          "mini_headline": "La AI cita videos sencillos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+                "src": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
+                "cap": "creatividad de anuncio en video"
               },
               {
                 "t": "p",
-                "x": "Emergent, que cuenta a Google entre sus primeros inversores, lanzó el jueves un agente de AI que crea, gestiona y optimiza campañas de Google Ads. El lanzamiento sigue a un movimiento similar de Replit, que el mes pasado empezó a permitir a sus usuarios gestionar campañas de Google Ads directamente desde su plataforma."
+                "x": "Cuando alguien pregunta a Gemini por el Audi Q7, uno de los videos que a veces recomienda es un clip de hace más de 2 años, con 12,000 visualizaciones, de una granja de contenido de Tanzania. No es un fallo, según Ben Jones, CEO y cofundador de Sundogs: a los modelos de AI no parece importarles cuántas personas vieron un video, qué tan reciente es ni quién lo hizo; lo que importa es una coincidencia estrecha entre lo que se dice en el video y lo que se pregunta en el prompt."
               },
               {
                 "t": "p",
-                "x": "Emergent quiere convertirse en un “sistema operativo para pequeñas empresas”, dijo su cofundador y CEO, Mukund Jha. Planea cobrar por gestionar campañas publicitarias y obtener ingresos de los tokens de AI que consumen sus agentes. La oferta se limita al principio a sitios y apps creados en Emergent, pero podría abrirse a empresas externas ya en el primer trimestre de 2027. Emergent no compartirá ingresos con Google en un principio."
+                "x": "Sundogs realizó con Jellyfish un estudio que analizó 3,900 videos citados por modelos de AI. Las visualizaciones, la interacción, la actualidad y la credibilidad de la fuente apenas predijeron qué videos eran elegidos; sí lo hizo la información muy específica y funcional en lenguaje sencillo, con afirmaciones científicas y comparaciones directas con la competencia. “No hay foco en la marca; no hay emoción”, dijo Jones."
               },
               {
                 "t": "p",
-                "x": "Facilitar la creación de sitios y el tráfico también podría producir en masa negocios de baja calidad. “Ese riesgo existe y, como industria, tenemos la responsabilidad de abordarlo”, dijo Jha. El investigador de fraude publicitario Augustine Fou advirtió: “Cuando automatizas la compra sin señales nuevas o mejoradas, simplemente estás automatizando el despilfarro de dinero”."
+                "x": "Sundogs nació de Unskippable Labs, la división de investigación de eficacia creativa de Google, que Jones escindió tras unos despidos; hoy Google es su mayor cliente. Analiza los videos fotograma a fotograma en busca de más de 500 elementos y los puntúa según atención, comprensión, persuasión y acción."
               },
               {
                 "t": "p",
-                "x": "Emergent recaudó $130M con una valoración de $1.5B en julio, con lo que su financiación total llega a $230M."
+                "x": "Los creadores están detrás del 60% al 70% de los videos citados por modelos de AI, frente a menos del 10% de las marcas. En octubre, Sundogs lanzó el curso GEO Creator Certification. “[Ser citado] es una jugada editorial y de comunicación, no publicitaria”, dijo Jones."
               }
             ]
           }
@@ -919,15 +1089,15 @@
       }
     },
     {
-      "id": "australia-ad-code-ai-deepfakes",
+      "id": "firsthand-adaptive-sites",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "호주 광고 강령, 딥페이크\n가짜 AI 광고 겨냥",
-      "body": "2027년 5월부터 호주 일반인도 딥페이크·가짜 AI 후기 광고를 신고할 수 있다.",
-      "mini_headline": "호주, 가짜 AI 광고 규제",
+      "headline": "Firsthand의 AI\n클릭 뒤 랜딩페이지 생성",
+      "body": "Firsthand Adaptive Sites는 방문 이유마다 랜딩 페이지를 짠다.",
+      "mini_headline": "Firsthand의 클릭 후 페이지",
       "tool": "Marketing",
       "source": "PPC Land",
-      "url": "https://ppc.land/australias-ad-code-lets-the-public-challenge-misleading-ai-ads-from-may-2027/",
+      "url": "https://ppc.land/firsthands-ai-builds-the-landing-page-after-the-click-not-before/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -935,179 +1105,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-            "cap": "호주 새 광고 강령에 따라 2027년 5월부터 일반인도 딥페이크·가짜 AI 추천 후기 광고에 이의를 제기할 수 있다"
+            "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+            "cap": "Firsthand Adaptive Sites는 클릭 뒤 페이지를 만든다. 다만 3x 주장을 받칠 정적 페이지 테스트는 없다"
           },
           {
             "t": "p",
-            "x": "Marketing Association of Australia(호주마케팅협회)는 2026년 11월 24일 전면 개정한 Code of Ethics(윤리 강령)를 발표했다. 2027년 5월 1일 시행되며 2021년 2월부터 써 온 기존 판을 대체한다."
+            "x": "뉴욕 기업 Firsthand가 2026년 12월 3일 Adaptive Sites를 출시했다. 브랜드가 승인한 자체 콘텐츠로 AI가 방문자마다 유입 이유에 맞춘 웹 페이지를 조립하고, 방문자가 반응하는 동안에도 계속 손본다. 페이지는 브랜드 도메인에서 돌아간다. Firsthand는 People Inc.를 비롯한 대형 B2B·소비자 브랜드와 디지털 미디어 기업이 이미 쓰고 있다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "새 조항 3.1은 대상 소비자를 오도하거나 오도할 가능성이 있는 광고를 금지한다. 이제 경쟁사뿐 아니라 일반인도 Ad Standards의 Community Panel에 민원을 낼 수 있다. 2024년에는 오도·기만 광고 민원 307건이 Code of Ethics 적용 범위 밖이라 다뤄지지 못했다."
+            "x": "Firsthand는 더 구체적인 검색어처럼 의도 신호가 풍부한 방문자가 맥락이 적은 방문자의 3x 비율로 전환한다고 내세운다. 다만 이는 Firsthand 자체 페이지에서 두 방문자 그룹을 비교한 결과다. Adaptive Site를 정적 랜딩 페이지와 견준 것이 아니고, 정적 페이지 테스트 결과도 나오지 않았다. 발표문에는 이름을 밝히지 않은 도입 사례의 8x, 10x 수치도 있지만 기준선이나 표본 규모는 빠졌다."
           },
           {
             "t": "p",
-            "x": "강령에는 AI라는 말이 한 번도 나오지 않는다. 다만 함께 나온 실무 지침(practice note)은 “실제 인물이나 사건과 닮은 기만적인 AI-generated 추천 후기, 가짜 소비자 리뷰, AI-generated 사진·오디오·영상은 이 규칙을 위반할 가능성이 크다”고 밝힌다. EU AI Act 제50조와 달리 두 문서 모두 AI 표시나 공개를 의무화하지 않는다."
-          },
-          {
-            "t": "p",
-            "x": "폭력과 보건·안전 조항도 새로 썼고, 인플루언서 공개 규정을 실무 지침으로 옮겼으며, 정치 광고는 적용 대상에서 제외했다."
+            "x": "Google과 Meta도 비슷한 쪽으로 움직인다. 가격, 심사 절차, 이용 가능 시장은 아직 정해지지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Australia's ad code targets\ndeepfake and fake AI ads",
-          "body": "From May 2027, Australia's updated ad code lets the public challenge ads using deepfakes or fake AI testimonials.",
-          "mini_headline": "Australia curbs\nfake AI ads",
+          "headline": "Firsthand's AI builds the\nlanding page after the click",
+          "body": "Firsthand's Adaptive Sites assembles each visitor's landing page from approved brand content based on why they arrived.",
+          "mini_headline": "Firsthand's post-click pages",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-                "cap": "Australia's new ad code lets the public challenge deepfake and fake AI testimonial ads from May 2027"
+                "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+                "cap": "Firsthand Adaptive Sites builds pages after the click, but its 3x claim has no static test"
               },
               {
                 "t": "p",
-                "x": "The Marketing Association of Australia published a rewritten Code of Ethics on November 24, 2026. It takes effect May 1, 2027, replacing the version in force since February 2021."
+                "x": "On December 3, 2026, New York company Firsthand launched Adaptive Sites, which uses AI to assemble a brand's web pages from its own approved content, tailored to why each visitor arrived, and keeps adjusting them as the visitor engages. Pages run on the brand's domain. Firsthand says large B2B and consumer brands and digital media firms, including People Inc., already use it."
               },
               {
                 "t": "p",
-                "x": "A new clause 3.1 bars advertising that misleads or is likely to mislead the target consumer, and members of the public — not only competitors — can now complain to Ad Standards' Community Panel. In 2024, 307 complaints related to misleading and deceptive ads but were outside the scope of the Code of Ethics."
+                "x": "The headline claim is that visitors with richer intent signals, such as a more specific search query, convert at 3x the rate of low-context visitors. That compares two visitor groups on Firsthand's own pages, not an Adaptive Site against a static landing page, and no static-page test is reported. The release also cites 8x and 10x figures from unnamed deployments, without baselines or sample sizes."
               },
               {
                 "t": "p",
-                "x": "The code itself never mentions AI, but the companion practice note says \"deceptive AI-generated testimonials, fake consumer reviews, AI-generated photos, audio, and video that resemble authentic people or events are likely to breach this rule.\" Neither document requires AI labelling or disclosure, unlike Article 50 of the EU AI Act."
-              },
-              {
-                "t": "p",
-                "x": "Other changes rewrite the violence and health-and-safety clauses, move influencer disclosure into the practice note, and exclude political advertising."
+                "x": "Google and Meta are moving in related directions; pricing, review processes and available markets remain open questions."
               }
             ]
           }
         },
         "ko": {
-          "headline": "호주 광고 강령, 딥페이크\n가짜 AI 광고 겨냥",
-          "body": "2027년 5월부터 호주 일반인도 딥페이크·가짜 AI 후기 광고를 신고할 수 있다.",
-          "mini_headline": "호주, 가짜 AI 광고 규제",
+          "headline": "Firsthand의 AI\n클릭 뒤 랜딩페이지 생성",
+          "body": "Firsthand Adaptive Sites는 방문 이유마다 랜딩 페이지를 짠다.",
+          "mini_headline": "Firsthand의 클릭 후 페이지",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-                "cap": "호주 새 광고 강령에 따라 2027년 5월부터 일반인도 딥페이크·가짜 AI 추천 후기 광고에 이의를 제기할 수 있다"
+                "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+                "cap": "Firsthand Adaptive Sites는 클릭 뒤 페이지를 만든다. 다만 3x 주장을 받칠 정적 페이지 테스트는 없다"
               },
               {
                 "t": "p",
-                "x": "Marketing Association of Australia(호주마케팅협회)는 2026년 11월 24일 전면 개정한 Code of Ethics(윤리 강령)를 발표했다. 2027년 5월 1일 시행되며 2021년 2월부터 써 온 기존 판을 대체한다."
+                "x": "뉴욕 기업 Firsthand가 2026년 12월 3일 Adaptive Sites를 출시했다. 브랜드가 승인한 자체 콘텐츠로 AI가 방문자마다 유입 이유에 맞춘 웹 페이지를 조립하고, 방문자가 반응하는 동안에도 계속 손본다. 페이지는 브랜드 도메인에서 돌아간다. Firsthand는 People Inc.를 비롯한 대형 B2B·소비자 브랜드와 디지털 미디어 기업이 이미 쓰고 있다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "새 조항 3.1은 대상 소비자를 오도하거나 오도할 가능성이 있는 광고를 금지한다. 이제 경쟁사뿐 아니라 일반인도 Ad Standards의 Community Panel에 민원을 낼 수 있다. 2024년에는 오도·기만 광고 민원 307건이 Code of Ethics 적용 범위 밖이라 다뤄지지 못했다."
+                "x": "Firsthand는 더 구체적인 검색어처럼 의도 신호가 풍부한 방문자가 맥락이 적은 방문자의 3x 비율로 전환한다고 내세운다. 다만 이는 Firsthand 자체 페이지에서 두 방문자 그룹을 비교한 결과다. Adaptive Site를 정적 랜딩 페이지와 견준 것이 아니고, 정적 페이지 테스트 결과도 나오지 않았다. 발표문에는 이름을 밝히지 않은 도입 사례의 8x, 10x 수치도 있지만 기준선이나 표본 규모는 빠졌다."
               },
               {
                 "t": "p",
-                "x": "강령에는 AI라는 말이 한 번도 나오지 않는다. 다만 함께 나온 실무 지침(practice note)은 “실제 인물이나 사건과 닮은 기만적인 AI-generated 추천 후기, 가짜 소비자 리뷰, AI-generated 사진·오디오·영상은 이 규칙을 위반할 가능성이 크다”고 밝힌다. EU AI Act 제50조와 달리 두 문서 모두 AI 표시나 공개를 의무화하지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "폭력과 보건·안전 조항도 새로 썼고, 인플루언서 공개 규정을 실무 지침으로 옮겼으며, 정치 광고는 적용 대상에서 제외했다."
+                "x": "Google과 Meta도 비슷한 쪽으로 움직인다. 가격, 심사 절차, 이용 가능 시장은 아직 정해지지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "豪州広告綱領が狙う\nディープフェイクと偽AI広告",
-          "body": "2027年5月から豪州の新広告綱領で、市民がディープフェイクや偽AI推薦広告に異議を出せる。",
-          "mini_headline": "豪州、偽AI広告を規制",
+          "headline": "FirsthandのAIが\nクリック後にページを生成",
+          "body": "FirsthandのAdaptive Sitesは来訪理由ごとにページを組み立てる。",
+          "mini_headline": "Firsthandのクリック後ページ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-                "cap": "豪州の新しい広告綱領により、2027年5月からディープフェイクや偽のAI推薦広告に市民が異議を申し立てられる"
+                "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+                "cap": "Firsthand Adaptive Sitesはクリック後にページを生成するが、3xという主張には静的ページとの比較試験がない"
               },
               {
                 "t": "p",
-                "x": "Marketing Association of Australia（豪州マーケティング協会）は2026年11月24日、全面改定したCode of Ethics（倫理綱領）を公表した。2027年5月1日に施行され、2021年2月から適用されてきた版に代わる。"
+                "x": "2026年12月3日、ニューヨークのFirsthandはAdaptive Sitesを公開した。AIを使い、ブランド自身の承認済みコンテンツから、訪問者ごとの来訪理由に合わせてウェブページを組み立て、訪問者の反応に応じて調整し続ける。ページはブランドのドメイン上で動く。Firsthandによれば、People Inc.を含む大手B2B・消費者ブランドやデジタルメディア企業がすでに利用している。"
               },
               {
                 "t": "p",
-                "x": "新設の条項3.1は、対象消費者を誤認させる、または誤認させるおそれのある広告を禁じ、競合他社だけでなく一般市民もAd StandardsのCommunity Panelに苦情を申し立てられるようになった。2024年には307件の苦情が誤認・欺瞞的な広告に関するものだったが、Code of Ethicsの適用範囲外だった。"
+                "x": "中心となる主張は、より具体的な検索クエリなど意図シグナルが豊富な訪問者は、文脈の乏しい訪問者の3xの率でコンバージョンするというものだ。これはFirsthand自身のページ上で二つの訪問者グループを比べたもので、Adaptive Siteと静的ランディングページの比較ではなく、静的ページでの試験結果も報告されていない。リリースは名前を伏せた導入事例の8x、10xという数字も挙げるが、基準値やサンプル数は示していない。"
               },
               {
                 "t": "p",
-                "x": "綱領自体はAIに一切触れていないが、付属の実務指針（practice note）は「実在の人物や出来事に似せた欺瞞的なAI-generatedの推薦文、偽の消費者レビュー、AI-generatedの写真・音声・動画は、この規則に違反する可能性が高い」としている。EU AI Actの第50条と異なり、いずれの文書もAIの表示や開示を義務づけていない。"
-              },
-              {
-                "t": "p",
-                "x": "その他、暴力および健康・安全に関する条項を書き直し、インフルエンサーの開示を実務指針に移し、政治広告を対象外とした。"
+                "x": "GoogleとMetaも関連する方向に動いている。価格、審査プロセス、提供市場はまだ明らかになっていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "澳大利亚广告准则\n瞄准深度伪造与假AI广告",
-          "body": "自2027年5月起，澳大利亚新版广告准则允许公众投诉深度伪造或虚假AI推荐广告。",
-          "mini_headline": "澳大利亚遏制虚假AI广告",
+          "headline": "Firsthand的AI\n在点击后搭建落地页",
+          "body": "Firsthand的Adaptive Sites按访客来意，用已审核品牌内容生成落地页。",
+          "mini_headline": "Firsthand的点击后页面",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-                "cap": "澳大利亚新版广告准则自2027年5月起允许公众投诉深度伪造和虚假AI推荐广告"
+                "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+                "cap": "Firsthand Adaptive Sites在点击后生成页面，但其3x的说法没有静态页面测试"
               },
               {
                 "t": "p",
-                "x": "Marketing Association of Australia（澳大利亚营销协会）于2026年11月24日发布了重写的Code of Ethics（道德准则），将于2027年5月1日生效，取代自2021年2月起施行的版本。"
+                "x": "2026年12月3日，纽约公司Firsthand推出Adaptive Sites，利用AI从品牌自有的已审核内容中组装网页，按每位访客的来访原因定制，并在访客互动过程中持续调整。页面运行在品牌自己的域名上。Firsthand称，包括People Inc.在内的大型B2B与消费品牌以及数字媒体公司已在使用。"
               },
               {
                 "t": "p",
-                "x": "新增的第3.1条禁止误导或可能误导目标消费者的广告，且如今不仅竞争对手、普通公众也可向Ad Standards的Community Panel投诉。2024年，有307起投诉涉及误导和欺骗性广告，但不在Code of Ethics的适用范围内。"
+                "x": "其主打说法是，意图信号更丰富的访客（例如搜索词更具体）的转化率是低语境访客的3x。但这只是在Firsthand自有页面上比较两组访客，并非将Adaptive Site与静态落地页对比，也没有报告静态页面测试。新闻稿还引用了来自未具名部署的8x和10x数据，但没有基线或样本量。"
               },
               {
                 "t": "p",
-                "x": "准则本身并未提及AI，但配套的实务说明（practice note）指出：“与真实人物或事件相似的欺骗性AI-generated推荐、虚假消费者评论，以及AI-generated照片、音频和视频，很可能违反这一规则。”与EU AI Act第50条不同，两份文件都未要求对AI进行标注或披露。"
-              },
-              {
-                "t": "p",
-                "x": "其他修改包括重写暴力及健康与安全条款、将网红信息披露移入实务说明，并将政治广告排除在外。"
+                "x": "Google和Meta也在朝相关方向推进；定价、审核流程和可用市场仍有待明确。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Código publicitario australiano\nfrena deepfakes y AI engañosa",
-          "body": "Desde mayo de 2027, el código publicitario australiano deja al público impugnar deepfakes y testimonios falsos de AI.",
-          "mini_headline": "Australia frena\nanuncios falsos de AI",
+          "headline": "La AI de Firsthand arma la\npágina de destino tras el clic",
+          "body": "Adaptive Sites, de Firsthand, arma la página de destino de cada visitante con contenido aprobado según por qué llegó.",
+          "mini_headline": "Páginas tras el clic de Firsthand",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-                "cap": "El nuevo código publicitario de Australia permite al público impugnar anuncios con deepfakes y falsos testimonios de AI desde mayo de 2027"
+                "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+                "cap": "Firsthand Adaptive Sites crea páginas después del clic, pero su cifra de 3x no tiene prueba estática"
               },
               {
                 "t": "p",
-                "x": "La Marketing Association of Australia publicó el 24 de noviembre de 2026 una versión reescrita de su Code of Ethics. Entrará en vigor el 1 de mayo de 2027 y sustituirá a la versión vigente desde febrero de 2021."
+                "x": "El 3 de diciembre de 2026, la empresa de Nueva York Firsthand lanzó Adaptive Sites, que usa AI para ensamblar las páginas web de una marca a partir de su propio contenido aprobado, adaptadas al motivo de llegada de cada visitante, y las sigue ajustando a medida que el visitante interactúa. Las páginas funcionan en el dominio de la marca. Firsthand afirma que grandes marcas B2B y de consumo y empresas de medios digitales, entre ellas People Inc., ya lo usan."
               },
               {
                 "t": "p",
-                "x": "Una nueva cláusula 3.1 prohíbe la publicidad que engañe o pueda engañar al consumidor al que se dirige, y ahora el público —no solo los competidores— puede presentar quejas ante el Community Panel de Ad Standards. En 2024, 307 quejas se referían a anuncios engañosos, pero quedaban fuera del ámbito del Code of Ethics."
+                "x": "La afirmación principal es que los visitantes con señales de intención más ricas, como una consulta de búsqueda más específica, convierten a 3x la tasa de los visitantes con poco contexto. Eso compara dos grupos de visitantes en las propias páginas de Firsthand, no un Adaptive Site frente a una página de destino estática, y no se informa ninguna prueba con página estática. El comunicado también cita cifras de 8x y 10x de implementaciones sin nombre, sin líneas de base ni tamaños de muestra."
               },
               {
                 "t": "p",
-                "x": "El código no menciona la AI en ningún momento, pero la nota práctica que lo acompaña indica que “los testimonios AI-generated engañosos, las reseñas falsas de consumidores y las fotos, audios y vídeos AI-generated que se asemejan a personas o hechos reales probablemente infringen esta norma”. Ninguno de los dos documentos exige etiquetar o divulgar el uso de AI, a diferencia del artículo 50 de la EU AI Act."
-              },
-              {
-                "t": "p",
-                "x": "Otros cambios reescriben las cláusulas sobre violencia y sobre salud y seguridad, trasladan la divulgación de influencers a la nota práctica y excluyen la publicidad política."
+                "x": "Google y Meta avanzan en direcciones relacionadas; los precios, los procesos de revisión y los mercados disponibles siguen siendo preguntas abiertas."
               }
             ]
           }
@@ -1115,125 +1261,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "호주 광고 강령, 딥페이크\n가짜 AI 광고 겨냥",
-          "body": "2027년 5월부터 호주 일반인도 딥페이크·가짜 AI 후기 광고를 신고할 수 있다.",
-          "mini_headline": "호주, 가짜 AI 광고 규제",
+          "headline": "Firsthand의 AI\n클릭 뒤 랜딩페이지 생성",
+          "body": "Firsthand Adaptive Sites는 방문 이유별 랜딩 페이지를 만든다.",
+          "mini_headline": "Firsthand의 클릭 후 페이지",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-                "cap": "호주 새 광고 강령에 따라 2027년 5월부터 일반인도 딥페이크·가짜 AI 추천 후기 광고에 이의를 제기할 수 있다"
+                "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+                "cap": "Firsthand Adaptive Sites는 클릭 후 페이지를 만들지만, 3x 주장에는 정적 페이지 테스트가 없다"
               },
               {
                 "t": "p",
-                "x": "Marketing Association of Australia(호주마케팅협회)는 2026년 11월 24일 전면 개정한 Code of Ethics(윤리 강령)를 발표했다. 새 강령은 2027년 5월 1일 시행되며, 2021년 2월부터 적용돼 온 기존 판을 대체한다."
+                "x": "2026년 12월 3일, 뉴욕 기업 Firsthand가 Adaptive Sites를 출시했다. AI가 브랜드가 승인한 자체 콘텐츠로 방문자마다 유입 이유에 맞춘 웹 페이지를 조립하고, 방문자가 반응하는 동안 계속 조정한다. 페이지는 브랜드 도메인에서 돌아간다. Firsthand는 People Inc.를 비롯한 대형 B2B·소비자 브랜드와 디지털 미디어 기업이 이미 쓰고 있다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "새 조항 3.1은 대상 소비자를 오도하거나 오도할 가능성이 있는 광고를 금지하며, 이제 경쟁사뿐 아니라 일반인도 Ad Standards의 Community Panel에 민원을 낼 수 있다. 2024년 민원 307건이 오도·기만 광고와 관련됐지만 Code of Ethics의 적용 범위 밖이었다."
+                "x": "핵심 주장은 더 구체적인 검색어처럼 의도 신호가 풍부한 방문자가 맥락이 적은 방문자의 3x 비율로 전환한다는 것이다. 이는 Firsthand 자체 페이지에서 두 방문자 그룹을 비교한 것이지 Adaptive Site를 정적 랜딩 페이지와 비교한 것이 아니며, 정적 페이지 테스트 결과는 보고되지 않았다. 발표문은 이름을 밝히지 않은 도입 사례의 8x, 10x 수치도 제시하지만 기준선이나 표본 규모는 없다."
               },
               {
                 "t": "p",
-                "x": "강령 자체는 AI를 전혀 언급하지 않지만, 함께 나온 실무 지침(practice note)은 “실제 인물이나 사건과 닮은 기만적인 AI-generated 추천 후기, 가짜 소비자 리뷰, AI-generated 사진·오디오·영상은 이 규칙을 위반할 가능성이 크다”고 밝힌다. EU AI Act 제50조와 달리 두 문서 모두 AI 표시나 공개를 의무화하지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "그 밖에 폭력 및 보건·안전 조항을 새로 쓰고, 인플루언서 공개 규정을 실무 지침으로 옮겼으며, 정치 광고는 적용 대상에서 제외했다."
+                "x": "Google과 Meta도 비슷한 방향으로 움직이고 있다. 가격, 심사 절차, 이용 가능 시장은 아직 정해지지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "豪州広告綱領が狙う\nディープフェイクと偽AI広告",
-          "body": "2027年5月から豪州の新広告綱領で、市民がディープフェイクや偽AI推薦広告に異議を出せる。",
-          "mini_headline": "豪州、偽AI広告を規制",
+          "headline": "FirsthandのAIが\nクリック後にページを生成",
+          "body": "FirsthandのAdaptive Sitesは来訪理由ごとにページを組み立てる。",
+          "mini_headline": "Firsthandのクリック後ページ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-                "cap": "豪州の新しい広告綱領により、2027年5月からディープフェイクや偽のAI推薦広告に市民が異議を申し立てられる"
+                "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+                "cap": "Firsthand Adaptive Sitesはクリック後にページを生成するが、3xという主張には静的ページとの比較試験がない"
               },
               {
                 "t": "p",
-                "x": "Marketing Association of Australia（豪州マーケティング協会）は2026年11月24日、全面改定したCode of Ethics（倫理綱領）を公表した。2027年5月1日に施行され、2021年2月から適用されてきた版に代わる。"
+                "x": "2026年12月3日、ニューヨークのFirsthandはAdaptive Sitesを公開した。AIを使い、ブランド自身の承認済みコンテンツから、訪問者ごとの来訪理由に合わせてウェブページを組み立て、訪問者の反応に応じて調整し続ける。ページはブランドのドメイン上で動く。Firsthandによれば、People Inc.を含む大手B2B・消費者ブランドやデジタルメディア企業がすでに利用している。"
               },
               {
                 "t": "p",
-                "x": "新設の条項3.1は、対象消費者を誤認させる、または誤認させるおそれのある広告を禁じ、競合他社だけでなく一般市民もAd StandardsのCommunity Panelに苦情を申し立てられるようになった。2024年には307件の苦情が誤認・欺瞞的な広告に関するものだったが、Code of Ethicsの適用範囲外だった。"
+                "x": "中心となる主張は、より具体的な検索クエリなど意図シグナルが豊富な訪問者は、文脈の乏しい訪問者の3xの率でコンバージョンするというものだ。これはFirsthand自身のページ上で二つの訪問者グループを比べたもので、Adaptive Siteと静的ランディングページの比較ではなく、静的ページでの試験結果も報告されていない。リリースは名前を伏せた導入事例の8x、10xという数字も挙げるが、基準値やサンプル数は示していない。"
               },
               {
                 "t": "p",
-                "x": "綱領自体はAIに一切触れていないが、付属の実務指針（practice note）は「実在の人物や出来事に似せた欺瞞的なAI-generatedの推薦文、偽の消費者レビュー、AI-generatedの写真・音声・動画は、この規則に違反する可能性が高い」としている。EU AI Actの第50条と異なり、いずれの文書もAIの表示や開示を義務づけていない。"
-              },
-              {
-                "t": "p",
-                "x": "その他、暴力および健康・安全に関する条項を書き直し、インフルエンサーの開示を実務指針に移し、政治広告を対象外とした。"
+                "x": "GoogleとMetaも関連する方向に動いている。価格、審査プロセス、提供市場はまだ明らかになっていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "澳大利亚广告准则\n瞄准深度伪造与假AI广告",
-          "body": "自2027年5月起，澳大利亚新版广告准则允许公众投诉深度伪造或虚假AI推荐广告。",
-          "mini_headline": "澳大利亚遏制虚假AI广告",
+          "headline": "Firsthand的AI\n在点击后搭建落地页",
+          "body": "Firsthand的Adaptive Sites按访客来意，用已审核品牌内容生成落地页。",
+          "mini_headline": "Firsthand的点击后页面",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-                "cap": "澳大利亚新版广告准则自2027年5月起允许公众投诉深度伪造和虚假AI推荐广告"
+                "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+                "cap": "Firsthand Adaptive Sites在点击后生成页面，但其3x的说法没有静态页面测试"
               },
               {
                 "t": "p",
-                "x": "Marketing Association of Australia（澳大利亚营销协会）于2026年11月24日发布了重写的Code of Ethics（道德准则），将于2027年5月1日生效，取代自2021年2月起施行的版本。"
+                "x": "2026年12月3日，纽约公司Firsthand推出Adaptive Sites，利用AI从品牌自有的已审核内容中组装网页，按每位访客的来访原因定制，并在访客互动过程中持续调整。页面运行在品牌自己的域名上。Firsthand称，包括People Inc.在内的大型B2B与消费品牌以及数字媒体公司已在使用。"
               },
               {
                 "t": "p",
-                "x": "新增的第3.1条禁止误导或可能误导目标消费者的广告，且如今不仅竞争对手、普通公众也可向Ad Standards的Community Panel投诉。2024年，有307起投诉涉及误导和欺骗性广告，但不在Code of Ethics的适用范围内。"
+                "x": "其主打说法是，意图信号更丰富的访客（例如搜索词更具体）的转化率是低语境访客的3x。但这只是在Firsthand自有页面上比较两组访客，并非将Adaptive Site与静态落地页对比，也没有报告静态页面测试。新闻稿还引用了来自未具名部署的8x和10x数据，但没有基线或样本量。"
               },
               {
                 "t": "p",
-                "x": "准则本身并未提及AI，但配套的实务说明（practice note）指出：“与真实人物或事件相似的欺骗性AI-generated推荐、虚假消费者评论，以及AI-generated照片、音频和视频，很可能违反这一规则。”与EU AI Act第50条不同，两份文件都未要求对AI进行标注或披露。"
-              },
-              {
-                "t": "p",
-                "x": "其他修改包括重写暴力及健康与安全条款、将网红信息披露移入实务说明，并将政治广告排除在外。"
+                "x": "Google和Meta也在朝相关方向推进；定价、审核流程和可用市场仍有待明确。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Código publicitario australiano\nfrena deepfakes y AI engañosa",
-          "body": "Desde mayo de 2027, el código publicitario australiano deja al público impugnar deepfakes y testimonios falsos de AI.",
-          "mini_headline": "Australia frena\nanuncios falsos de AI",
+          "headline": "La AI de Firsthand arma la\npágina de destino tras el clic",
+          "body": "Adaptive Sites, de Firsthand, arma la página de destino de cada visitante con contenido aprobado según por qué llegó.",
+          "mini_headline": "Páginas tras el clic de Firsthand",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/marketing-association-australia-ad-code-deepfake-ai-ads-peeling-billboard.jpg",
-                "cap": "El nuevo código publicitario de Australia permite al público impugnar anuncios con deepfakes y falsos testimonios de AI desde mayo de 2027"
+                "src": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
+                "cap": "Firsthand Adaptive Sites crea páginas después del clic, pero su cifra de 3x no tiene prueba estática"
               },
               {
                 "t": "p",
-                "x": "La Marketing Association of Australia publicó el 24 de noviembre de 2026 una versión reescrita de su Code of Ethics. Entrará en vigor el 1 de mayo de 2027 y sustituirá a la versión vigente desde febrero de 2021."
+                "x": "El 3 de diciembre de 2026, la empresa de Nueva York Firsthand lanzó Adaptive Sites, que usa AI para ensamblar las páginas web de una marca a partir de su propio contenido aprobado, adaptadas al motivo de llegada de cada visitante, y las sigue ajustando a medida que el visitante interactúa. Las páginas funcionan en el dominio de la marca. Firsthand afirma que grandes marcas B2B y de consumo y empresas de medios digitales, entre ellas People Inc., ya lo usan."
               },
               {
                 "t": "p",
-                "x": "Una nueva cláusula 3.1 prohíbe la publicidad que engañe o pueda engañar al consumidor al que se dirige, y ahora el público —no solo los competidores— puede presentar quejas ante el Community Panel de Ad Standards. En 2024, 307 quejas se referían a anuncios engañosos, pero quedaban fuera del ámbito del Code of Ethics."
+                "x": "La afirmación principal es que los visitantes con señales de intención más ricas, como una consulta de búsqueda más específica, convierten a 3x la tasa de los visitantes con poco contexto. Eso compara dos grupos de visitantes en las propias páginas de Firsthand, no un Adaptive Site frente a una página de destino estática, y no se informa ninguna prueba con página estática. El comunicado también cita cifras de 8x y 10x de implementaciones sin nombre, sin líneas de base ni tamaños de muestra."
               },
               {
                 "t": "p",
-                "x": "El código no menciona la AI en ningún momento, pero la nota práctica que lo acompaña indica que “los testimonios AI-generated engañosos, las reseñas falsas de consumidores y las fotos, audios y vídeos AI-generated que se asemejan a personas o hechos reales probablemente infringen esta norma”. Ninguno de los dos documentos exige etiquetar o divulgar el uso de AI, a diferencia del artículo 50 de la EU AI Act."
-              },
-              {
-                "t": "p",
-                "x": "Otros cambios reescriben las cláusulas sobre violencia y sobre salud y seguridad, trasladan la divulgación de influencers a la nota práctica y excluyen la publicidad política."
+                "x": "Google y Meta avanzan en direcciones relacionadas; los precios, los procesos de revisión y los mercados disponibles siguen siendo preguntas abiertas."
               }
             ]
           }
@@ -1241,15 +1371,15 @@
       }
     },
     {
-      "id": "clarity-black-friday-agents",
+      "id": "sweetgreen-chatgpt-ordering",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "블랙프라이데이 AI\n에이전트, 구매는 드물어",
-      "body": "979곳 AI 세션 500건 중 1건 구매, Muse가 5.1m 중 3m 을 냈다.",
-      "mini_headline": "AI 에이전트 방문\n구매는 드물어",
+      "headline": "주문은 ChatGPT로\n결제는 Sweetgreen",
+      "body": "Sweetgreen은 ChatGPT·Claude로 주문을 받되 결제는 앱에 남겼다.",
+      "mini_headline": "Sweetgreen, ChatGPT로 주문",
       "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/black-friday-ai-agents-1-in-500-sessions-included-a-purchase-clarity-finds/",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1257,155 +1387,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-            "cap": "블랙프라이데이 AI 에이전트는 대부분 둘러보기만 했다: 500세션 중 1세션 구매, Microsoft Clarity 분석"
+            "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+            "cap": "Sweetgreen"
           },
           {
             "t": "p",
-            "x": "Microsoft Clarity는 2026년 11월 18일부터 30일까지 커머스 프로젝트 979개(도메인 1,047개)의 AI 에이전트 세션을 분석했다. 구매가 잡힌 세션은 약 500건에 1건꼴로, 모두 10,251건이었다."
+            "x": "점심 주문은 원래 메뉴에서 시작했다. 이제 일부 Sweetgreen 고객은 목표부터 꺼낸다. 샐러드 체인 Sweetgreen은 11월 18일 OpenAI의 ChatGPT와 Anthropic의 Claude로 주문을 받기 시작했다. 고객은 AI 어시스턴트에게 “유제품 없는 메뉴”나 “고섬유 메뉴”처럼 원하는 것을 말하면 된다고 CTO Wouleta Ayele가 PYMNTS에 설명했다."
           },
           {
             "t": "p",
-            "x": "전체 약 5.1M 건의 에이전트 세션 중 Meta의 Muse가 약 3.0M 건, OpenAI가 약 1.9M 건을 만들었다. 구매율은 Microsoft의 Copilot이 가장 높았지만(0.90%) 모수가 작았다. 에이전트 트래픽은 11월 28일 토요일에 정점을 찍어 사람 트래픽과 같은 연휴 패턴을 따랐다."
+            "x": "어시스턴트가 영양 목표, 식단 요건, 취향에 맞춰 메뉴를 추천하면 고객은 채팅 안에서 주문을 짠다. 마무리는 Sweetgreen 앱이나 웹사이트에서 하고, 저장된 결제 수단·크레딧·리워드도 거기서 적용된다. 결제를 Sweetgreen 쪽에 둔 건 의도한 설계다. 주문은 AI가 받고, 결제는 Sweetgreen이 지킨다."
           },
           {
             "t": "p",
-            "x": "에이전트는 주로 Apple 같은 전자제품 브랜드를 둘러봤고, 사람 방문자는 Nike를 필두로 의류 쪽에 기울었다. Clarity는 에이전트가 주로 탐색과 조사에 쓰였다고 결론 내렸다. 구매가 감지됐다고 해서 에이전트 혼자 거래를 끝냈다는 뜻은 아니라는 단서도 달았다."
+            "x": "에이전트 주문은 Sweetgreen 앱과 웹을 받치는 마이크로서비스를 그대로 쓴다. 메뉴도 어시스턴트가 읽을 수 있는 기계 판독형으로 바꿔 재료, 영양 정보, 알레르기 유발 성분, 가격, 실시간 재고를 담았다. Ayele는 “AI와 에이전트는 제공하는 정보만큼만 좋다”고 말했다. 세 번째 분기 매출의 66.1%가 디지털 채널에서 나왔다. 상업적 성과는 아직 공개하지 않았지만 초기 반응은 “아주, 아주 고무적”이라고 한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI agents rarely bought\non Black Friday, Clarity finds",
-          "body": "Across 979 shops, only 1 in 500 AI agent sessions included a purchase, and Meta's Muse drove 3m of 5.1m sessions.",
-          "mini_headline": "Few AI agent visits\nended in sales",
+          "headline": "Sweetgreen lets ChatGPT take\nthe order, keeps the checkout",
+          "body": "Sweetgreen launched ordering in ChatGPT and Claude that starts from a goal, not a menu, while checkout stays in its app.",
+          "mini_headline": "Sweetgreen orders via ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-                "cap": "Black Friday AI agents mostly browsed: 1 in 500 sessions bought, Microsoft Clarity finds"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+                "cap": "Sweetgreen"
               },
               {
                 "t": "p",
-                "x": "Microsoft Clarity analyzed AI agent sessions across 979 commerce projects (1,047 domains) from November 18 to 30, 2026. About 1 in 500 agent sessions included a detected purchase — 10,251 sessions in total."
+                "x": "Lunch used to start with a menu. For some Sweetgreen customers, it now starts with a goal. Salad chain Sweetgreen launched ordering through OpenAI's ChatGPT and Anthropic's Claude on Nov. 18. Customers tell an AI assistant what they need, such as \"a dairy-free menu\" or \"a high-fiber menu,\" CTO Wouleta Ayele told PYMNTS."
               },
               {
                 "t": "p",
-                "x": "Meta's Muse produced about 3.0 million of the roughly 5.1 million agent sessions, and OpenAI about 1.9 million. Microsoft's Copilot had the highest purchase rate (0.90%) on a small base. Agent traffic peaked on Saturday, November 28, following the same holiday pattern as human traffic."
+                "x": "The assistant recommends meals based on nutrition goals, dietary needs and taste, and the customer builds the order in the chat. Customers finish in the Sweetgreen app or website, where saved payments, credits and rewards apply. Checkout stays with Sweetgreen by design. The AI takes the order. Sweetgreen keeps the checkout."
               },
               {
                 "t": "p",
-                "x": "Agents mostly browsed electronics brands such as Apple, while human visitors leaned toward apparel, led by Nike. Clarity concludes agents were used mainly for browsing and research, and cautions that a detected purchase doesn't prove an agent completed the transaction alone."
+                "x": "Agentic ordering reuses the microservices behind Sweetgreen's app and web, and its menu is now machine-readable for assistants, listing ingredients, nutrition, allergens, pricing and real-time availability. \"AI and agents are as good as the information you serve,\" Ayele said. Digital channels made up 66.1% of revenue in the third quarter. Sweetgreen has not yet shared commercial results; the early read is \"very, very encouraging.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "블랙프라이데이 AI\n에이전트, 구매는 드물어",
-          "body": "979곳 AI 세션 500건 중 1건 구매, Muse가 5.1m 중 3m 을 냈다.",
-          "mini_headline": "AI 에이전트 방문\n구매는 드물어",
+          "headline": "주문은 ChatGPT로\n결제는 Sweetgreen",
+          "body": "Sweetgreen은 ChatGPT·Claude로 주문을 받되 결제는 앱에 남겼다.",
+          "mini_headline": "Sweetgreen, ChatGPT로 주문",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-                "cap": "블랙프라이데이 AI 에이전트는 대부분 둘러보기만 했다: 500세션 중 1세션 구매, Microsoft Clarity 분석"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+                "cap": "Sweetgreen"
               },
               {
                 "t": "p",
-                "x": "Microsoft Clarity는 2026년 11월 18일부터 30일까지 커머스 프로젝트 979개(도메인 1,047개)의 AI 에이전트 세션을 분석했다. 구매가 잡힌 세션은 약 500건에 1건꼴로, 모두 10,251건이었다."
+                "x": "점심 주문은 원래 메뉴에서 시작했다. 이제 일부 Sweetgreen 고객은 목표부터 꺼낸다. 샐러드 체인 Sweetgreen은 11월 18일 OpenAI의 ChatGPT와 Anthropic의 Claude로 주문을 받기 시작했다. 고객은 AI 어시스턴트에게 “유제품 없는 메뉴”나 “고섬유 메뉴”처럼 원하는 것을 말하면 된다고 CTO Wouleta Ayele가 PYMNTS에 설명했다."
               },
               {
                 "t": "p",
-                "x": "전체 약 5.1M 건의 에이전트 세션 중 Meta의 Muse가 약 3.0M 건, OpenAI가 약 1.9M 건을 만들었다. 구매율은 Microsoft의 Copilot이 가장 높았지만(0.90%) 모수가 작았다. 에이전트 트래픽은 11월 28일 토요일에 정점을 찍어 사람 트래픽과 같은 연휴 패턴을 따랐다."
+                "x": "어시스턴트가 영양 목표, 식단 요건, 취향에 맞춰 메뉴를 추천하면 고객은 채팅 안에서 주문을 짠다. 마무리는 Sweetgreen 앱이나 웹사이트에서 하고, 저장된 결제 수단·크레딧·리워드도 거기서 적용된다. 결제를 Sweetgreen 쪽에 둔 건 의도한 설계다. 주문은 AI가 받고, 결제는 Sweetgreen이 지킨다."
               },
               {
                 "t": "p",
-                "x": "에이전트는 주로 Apple 같은 전자제품 브랜드를 둘러봤고, 사람 방문자는 Nike를 필두로 의류 쪽에 기울었다. Clarity는 에이전트가 주로 탐색과 조사에 쓰였다고 결론 내렸다. 구매가 감지됐다고 해서 에이전트 혼자 거래를 끝냈다는 뜻은 아니라는 단서도 달았다."
+                "x": "에이전트 주문은 Sweetgreen 앱과 웹을 받치는 마이크로서비스를 그대로 쓴다. 메뉴도 어시스턴트가 읽을 수 있는 기계 판독형으로 바꿔 재료, 영양 정보, 알레르기 유발 성분, 가격, 실시간 재고를 담았다. Ayele는 “AI와 에이전트는 제공하는 정보만큼만 좋다”고 말했다. 세 번째 분기 매출의 66.1%가 디지털 채널에서 나왔다. 상업적 성과는 아직 공개하지 않았지만 초기 반응은 “아주, 아주 고무적”이라고 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェント経由の購入\nブラックフライデーは低調",
-          "body": "979店舗でAIセッションの購入は500件に1件、Museが5.1m 件中3m 件を占めた。",
-          "mini_headline": "AIエージェント訪問\n購入はわずか",
+          "headline": "Sweetgreen、注文は\nChatGPT、決済は自社",
+          "body": "SweetgreenはChatGPTとClaudeで注文を受け、決済は自社アプリに残す。",
+          "mini_headline": "SweetgreenがChatGPTで注文",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-                "cap": "ブラックフライデーのAIエージェントは主に閲覧のみ：購入は500セッションに1件、Microsoft Clarity調べ"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+                "cap": "Sweetgreen"
               },
               {
                 "t": "p",
-                "x": "Microsoft Clarityは2026年11月18日から30日まで、979件のコマースプロジェクト（1,047ドメイン）のAIエージェントセッションを分析した。購入が検出されたのはエージェントセッションの約500件に1件で、合計10,251セッションだった。"
+                "x": "ランチはかつてメニューから始まった。一部のSweetgreen客にとって、今は目的から始まる。サラダチェーンのSweetgreenは11月18日、OpenAIのChatGPTとAnthropicのClaudeを通じた注文を開始した。客はAIアシスタントに「乳製品不使用のメニュー」や「高食物繊維のメニュー」など必要なものを伝える、とCTOのWouleta AyeleがPYMNTSに語った。"
               },
               {
                 "t": "p",
-                "x": "約5.1M 件のエージェントセッションのうち、MetaのMuseが約3.0M 件、OpenAIが約1.9M 件を占めた。購入率が最も高かったのはMicrosoftのCopilot（0.90%）だが、母数は小さい。エージェントのトラフィックは11月28日（土）にピークを迎え、人間のトラフィックと同じホリデーシーズンのパターンをたどった。"
+                "x": "アシスタントは栄養目標や食事上の必要、好みに基づいて食事を提案し、客はチャット内で注文を組み立てる。仕上げはSweetgreenのアプリかウェブサイトで行い、保存済みの支払い方法、クレジット、リワードがそこで適用される。決済をSweetgreen側に残すのは意図した設計だ。AIが注文を受け、Sweetgreenが決済を担う。"
               },
               {
                 "t": "p",
-                "x": "エージェントは主にAppleなどの家電ブランドを閲覧し、人間の訪問者はNikeを筆頭にアパレルに傾いた。Clarityは、エージェントは主に閲覧と調査に使われたと結論づけ、購入が検出されてもエージェントが単独で取引を完了した証拠にはならないと注意を促している。"
+                "x": "エージェント型注文はSweetgreenのアプリとウェブを支えるマイクロサービスを再利用する。メニューはアシスタントが読み取れる機械可読な形式になり、食材、栄養、アレルゲン、価格、リアルタイムの在庫状況を載せる。「AIとエージェントは、提供する情報の質次第だ」とAyeleは言う。第三四半期の売上高の66.1%をデジタルチャネルが占めた。Sweetgreenはまだ商業的な成果を公表していないが、初期の手応えは「とても、とても心強い」という。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI智能体黑五鲜少下单\nClarity调查发现",
-          "body": "979家店铺中，AI智能体会话每500个仅1个含购买，Muse占5.1m 次中的3m 次。",
-          "mini_headline": "AI智能体访问\n鲜少成交",
+          "headline": "点单交给ChatGPT\n结账留在Sweetgreen",
+          "body": "Sweetgreen在ChatGPT和Claude推出按目标点单，结账仍留在自家应用。",
+          "mini_headline": "Sweetgreen通过ChatGPT点单",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-                "cap": "黑色星期五AI智能体大多只是浏览：每500个会话中1个下单，Microsoft Clarity发现"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+                "cap": "Sweetgreen"
               },
               {
                 "t": "p",
-                "x": "Microsoft Clarity分析了2026年11月18日至30日期间979个电商项目（1,047个域名）的AI智能体会话。约每500个智能体会话中有1个检测到购买，共计10,251个会话。"
+                "x": "午餐过去从菜单开始。对部分Sweetgreen顾客来说，如今它从目标开始。沙拉连锁Sweetgreen于11月18日推出通过OpenAI的ChatGPT和Anthropic的Claude点单的功能。CTO Wouleta Ayele对PYMNTS表示，顾客会告诉AI助手自己需要什么，例如“无乳制品菜单”或“高纤维菜单”。"
               },
               {
                 "t": "p",
-                "x": "在约5.1M 个智能体会话中，Meta的Muse贡献约3.0M 个，OpenAI约1.9M 个。Microsoft的Copilot购买率最高（0.90%），但基数较小。智能体流量在11月28日星期六达到峰值，与人类流量的假日规律一致。"
+                "x": "助手根据营养目标、饮食需求和口味推荐餐品，顾客在聊天中完成点单组合。最后一步在Sweetgreen的应用或网站上完成，已保存的支付方式、积分和奖励都在那里适用。将结账留在Sweetgreen是有意为之的设计。AI负责接单，Sweetgreen保留结账。"
               },
               {
                 "t": "p",
-                "x": "智能体主要浏览Apple等电子品牌，而人类访客更偏向服装，以Nike为首。Clarity得出结论，智能体主要用于浏览和调研，并提醒检测到购买并不能证明是智能体独立完成了交易。"
+                "x": "智能体点单复用了支撑Sweetgreen应用和网站的微服务，其菜单现已可供助手机器读取，列出配料、营养、过敏原、价格和实时供应情况。Ayele说：“AI和智能体的表现取决于你提供的信息。”第三季度营收中有66.1%来自数字渠道。Sweetgreen尚未公布商业成果；早期反馈“非常、非常令人鼓舞”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Clarity: los agentes de AI\napenas compraron en Black Friday",
-          "body": "En 979 tiendas, solo 1 de cada 500 sesiones de agentes de AI incluyó una compra, y Muse de Meta generó 3m de 5.1m.",
-          "mini_headline": "Pocas visitas de agentes de AI\nterminaron en venta",
+          "headline": "Sweetgreen deja el pedido a\nChatGPT y se queda con el cobro",
+          "body": "Sweetgreen lanzó pedidos en ChatGPT y Claude que parten de un objetivo, no de un menú, y el pago sigue en su app.",
+          "mini_headline": "Sweetgreen recibe pedidos en ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-                "cap": "Los agentes de AI de Black Friday sobre todo miraron: 1 de cada 500 sesiones compró, según Microsoft Clarity"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+                "cap": "Sweetgreen"
               },
               {
                 "t": "p",
-                "x": "Microsoft Clarity analizó las sesiones de agentes de AI en 979 proyectos de comercio (1,047 dominios) entre el 18 y el 30 de noviembre de 2026. Alrededor de 1 de cada 500 sesiones de agentes incluyó una compra detectada: 10,251 sesiones en total."
+                "x": "El almuerzo solía empezar con un menú. Para algunos clientes de Sweetgreen, ahora empieza con un objetivo. La cadena de ensaladas Sweetgreen lanzó el 18 de noviembre pedidos a través de ChatGPT de OpenAI y Claude de Anthropic. Los clientes le dicen a un asistente de AI lo que necesitan, como “un menú sin lácteos” o “un menú alto en fibra”, explicó a PYMNTS Wouleta Ayele, CTO de la empresa."
               },
               {
                 "t": "p",
-                "x": "Muse, de Meta, generó unos 3.0M de las aproximadamente 5.1M de sesiones de agentes, y OpenAI, unos 1.9M. Copilot, de Microsoft, tuvo la mayor tasa de compra (0.90%) sobre una base pequeña. El tráfico de agentes alcanzó su pico el sábado 28 de noviembre, con el mismo patrón festivo que el tráfico humano."
+                "x": "El asistente recomienda platos según objetivos nutricionales, necesidades dietéticas y gustos, y el cliente arma el pedido en el chat. Los clientes lo completan en la app o el sitio web de Sweetgreen, donde se aplican los pagos guardados, los créditos y las recompensas. El cobro se queda en Sweetgreen por diseño. La AI toma el pedido. Sweetgreen se queda con el cobro."
               },
               {
                 "t": "p",
-                "x": "Los agentes visitaron sobre todo marcas de electrónica como Apple, mientras que los visitantes humanos se inclinaron por la ropa, con Nike a la cabeza. Clarity concluye que los agentes se usaron principalmente para navegar e investigar, y advierte que una compra detectada no demuestra que un agente completara la transacción por sí solo."
+                "x": "El pedido mediante agentes reutiliza los microservicios que sostienen la app y la web de Sweetgreen, y su menú ahora es legible por máquinas para los asistentes, con ingredientes, información nutricional, alérgenos, precios y disponibilidad en tiempo real. “La AI y los agentes son tan buenos como la información que les das”, dijo Ayele. Los canales digitales representaron el 66.1% de los ingresos en el tercer trimestre. Sweetgreen aún no ha compartido resultados comerciales; la lectura inicial es “muy, muy alentadora”."
               }
             ]
           }
@@ -1413,109 +1543,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "블랙프라이데이 AI\n에이전트 구매 드물어",
-          "body": "979곳 AI 세션 500건 중 1건 구매, Muse가 5.1m 중 3m 을 냈다.",
-          "mini_headline": "AI 에이전트 방문\n구매는 드물어",
+          "headline": "주문은 ChatGPT로\n결제는 Sweetgreen",
+          "body": "Sweetgreen은 ChatGPT·Claude로 주문받고 결제는 앱에 남겼다.",
+          "mini_headline": "Sweetgreen, ChatGPT로 주문",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-                "cap": "블랙프라이데이 AI 에이전트는 대부분 둘러보기만 했다: 500세션 중 1세션 구매, Microsoft Clarity 분석"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+                "cap": "Sweetgreen"
               },
               {
                 "t": "p",
-                "x": "Microsoft Clarity는 2026년 11월 18일부터 30일까지 커머스 프로젝트 979개(도메인 1,047개)의 AI 에이전트 세션을 분석했다. 에이전트 세션 약 500건 중 1건에서 구매가 감지됐으며, 모두 10,251건이었다."
+                "x": "점심은 원래 메뉴에서 시작했다. 일부 Sweetgreen 고객에게는 이제 목표에서 시작한다. 샐러드 체인 Sweetgreen은 11월 18일 OpenAI의 ChatGPT와 Anthropic의 Claude를 통한 주문을 시작했다. 고객은 AI 어시스턴트에게 “유제품 없는 메뉴”나 “고섬유 메뉴”처럼 원하는 것을 말한다고 CTO Wouleta Ayele가 PYMNTS에 말했다."
               },
               {
                 "t": "p",
-                "x": "전체 약 5.1M 건의 에이전트 세션 중 Meta의 Muse가 약 3.0M 건, OpenAI가 약 1.9M 건을 만들었다. Microsoft의 Copilot은 모수가 작은 가운데 가장 높은 구매율(0.90%)을 기록했다. 에이전트 트래픽은 11월 28일 토요일에 정점을 찍어, 사람 트래픽과 같은 연휴 패턴을 따랐다."
+                "x": "어시스턴트는 영양 목표, 식단 요건, 취향에 따라 메뉴를 추천하고, 고객은 채팅 안에서 주문을 구성한다. 마무리는 Sweetgreen 앱이나 웹사이트에서 하며, 저장된 결제 수단, 크레딧, 리워드가 그곳에서 적용된다. 결제를 Sweetgreen에 남긴 것은 의도한 설계다. AI는 주문을 받고, Sweetgreen은 결제를 지킨다."
               },
               {
                 "t": "p",
-                "x": "에이전트는 주로 Apple 같은 전자제품 브랜드를 둘러봤고, 사람 방문자는 Nike를 필두로 의류 쪽에 기울었다. Clarity는 에이전트가 주로 탐색과 조사에 쓰였다고 결론지으며, 구매가 감지됐다고 해서 에이전트가 단독으로 거래를 마쳤다는 증거는 아니라고 경고했다."
+                "x": "에이전트 주문은 Sweetgreen 앱과 웹을 떠받치는 마이크로서비스를 재사용한다. 메뉴는 이제 어시스턴트가 읽을 수 있는 기계 판독형으로 바뀌어 재료, 영양 정보, 알레르기 유발 성분, 가격, 실시간 재고를 담는다. Ayele는 “AI와 에이전트는 제공하는 정보만큼만 좋다”고 말했다. 세 번째 분기 매출의 66.1%가 디지털 채널에서 나왔다. Sweetgreen은 아직 상업적 성과를 공개하지 않았고, 초기 반응은 “아주, 아주 고무적”이라고 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIエージェント経由の購入\nブラックフライデーは低調",
-          "body": "979店舗でAIセッションの購入は500件に1件、Museが5.1m 件中3m 件を占めた。",
-          "mini_headline": "AIエージェント訪問\n購入はわずか",
+          "headline": "Sweetgreen、注文は\nChatGPT、決済は自社",
+          "body": "SweetgreenはChatGPTとClaudeで注文を受け、決済は自社アプリに残す。",
+          "mini_headline": "SweetgreenがChatGPTで注文",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-                "cap": "ブラックフライデーのAIエージェントは主に閲覧のみ：購入は500セッションに1件、Microsoft Clarity調べ"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+                "cap": "Sweetgreen"
               },
               {
                 "t": "p",
-                "x": "Microsoft Clarityは2026年11月18日から30日まで、979件のコマースプロジェクト（1,047ドメイン）のAIエージェントセッションを分析した。購入が検出されたのはエージェントセッションの約500件に1件で、合計10,251セッションだった。"
+                "x": "ランチはかつてメニューから始まった。一部のSweetgreen客にとって、今は目的から始まる。サラダチェーンのSweetgreenは11月18日、OpenAIのChatGPTとAnthropicのClaudeを通じた注文を開始した。客はAIアシスタントに「乳製品不使用のメニュー」や「高食物繊維のメニュー」など必要なものを伝える、とCTOのWouleta AyeleがPYMNTSに語った。"
               },
               {
                 "t": "p",
-                "x": "約5.1M 件のエージェントセッションのうち、MetaのMuseが約3.0M 件、OpenAIが約1.9M 件を占めた。購入率が最も高かったのはMicrosoftのCopilot（0.90%）だが、母数は小さい。エージェントのトラフィックは11月28日（土）にピークを迎え、人間のトラフィックと同じホリデーシーズンのパターンをたどった。"
+                "x": "アシスタントは栄養目標や食事上の必要、好みに基づいて食事を提案し、客はチャット内で注文を組み立てる。仕上げはSweetgreenのアプリかウェブサイトで行い、保存済みの支払い方法、クレジット、リワードがそこで適用される。決済をSweetgreen側に残すのは意図した設計だ。AIが注文を受け、Sweetgreenが決済を担う。"
               },
               {
                 "t": "p",
-                "x": "エージェントは主にAppleなどの家電ブランドを閲覧し、人間の訪問者はNikeを筆頭にアパレルに傾いた。Clarityは、エージェントは主に閲覧と調査に使われたと結論づけ、購入が検出されてもエージェントが単独で取引を完了した証拠にはならないと注意を促している。"
+                "x": "エージェント型注文はSweetgreenのアプリとウェブを支えるマイクロサービスを再利用する。メニューはアシスタントが読み取れる機械可読な形式になり、食材、栄養、アレルゲン、価格、リアルタイムの在庫状況を載せる。「AIとエージェントは、提供する情報の質次第だ」とAyeleは言う。第三四半期の売上高の66.1%をデジタルチャネルが占めた。Sweetgreenはまだ商業的な成果を公表していないが、初期の手応えは「とても、とても心強い」という。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI智能体黑五鲜少下单\nClarity调查发现",
-          "body": "979家店铺中，AI智能体会话每500个仅1个含购买，Muse占5.1m 次中的3m 次。",
-          "mini_headline": "AI智能体访问\n鲜少成交",
+          "headline": "点单交给ChatGPT\n结账留在Sweetgreen",
+          "body": "Sweetgreen在ChatGPT和Claude推出按目标点单，结账仍留在自家应用。",
+          "mini_headline": "Sweetgreen通过ChatGPT点单",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-                "cap": "黑色星期五AI智能体大多只是浏览：每500个会话中1个下单，Microsoft Clarity发现"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+                "cap": "Sweetgreen"
               },
               {
                 "t": "p",
-                "x": "Microsoft Clarity分析了2026年11月18日至30日期间979个电商项目（1,047个域名）的AI智能体会话。约每500个智能体会话中有1个检测到购买，共计10,251个会话。"
+                "x": "午餐过去从菜单开始。对部分Sweetgreen顾客来说，如今它从目标开始。沙拉连锁Sweetgreen于11月18日推出通过OpenAI的ChatGPT和Anthropic的Claude点单的功能。CTO Wouleta Ayele对PYMNTS表示，顾客会告诉AI助手自己需要什么，例如“无乳制品菜单”或“高纤维菜单”。"
               },
               {
                 "t": "p",
-                "x": "在约5.1M 个智能体会话中，Meta的Muse贡献约3.0M 个，OpenAI约1.9M 个。Microsoft的Copilot购买率最高（0.90%），但基数较小。智能体流量在11月28日星期六达到峰值，与人类流量的假日规律一致。"
+                "x": "助手根据营养目标、饮食需求和口味推荐餐品，顾客在聊天中完成点单组合。最后一步在Sweetgreen的应用或网站上完成，已保存的支付方式、积分和奖励都在那里适用。将结账留在Sweetgreen是有意为之的设计。AI负责接单，Sweetgreen保留结账。"
               },
               {
                 "t": "p",
-                "x": "智能体主要浏览Apple等电子品牌，而人类访客更偏向服装，以Nike为首。Clarity得出结论，智能体主要用于浏览和调研，并提醒检测到购买并不能证明是智能体独立完成了交易。"
+                "x": "智能体点单复用了支撑Sweetgreen应用和网站的微服务，其菜单现已可供助手机器读取，列出配料、营养、过敏原、价格和实时供应情况。Ayele说：“AI和智能体的表现取决于你提供的信息。”第三季度营收中有66.1%来自数字渠道。Sweetgreen尚未公布商业成果；早期反馈“非常、非常令人鼓舞”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Clarity: los agentes de AI\napenas compraron en Black Friday",
-          "body": "En 979 tiendas, solo 1 de cada 500 sesiones de agentes de AI incluyó una compra, y Muse de Meta generó 3m de 5.1m.",
-          "mini_headline": "Pocas visitas de agentes de AI\nterminaron en venta",
+          "headline": "Sweetgreen deja el pedido a\nChatGPT y se queda con el cobro",
+          "body": "Sweetgreen lanzó pedidos en ChatGPT y Claude que parten de un objetivo, no de un menú, y el pago sigue en su app.",
+          "mini_headline": "Sweetgreen recibe pedidos en ChatGPT",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/microsoft-clarity-black-friday-ai-agents-1-in-500-sessions-purchase-meta-muse-tin-butlers-window-shopping.jpg",
-                "cap": "Los agentes de AI de Black Friday sobre todo miraron: 1 de cada 500 sesiones compró, según Microsoft Clarity"
+                "src": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
+                "cap": "Sweetgreen"
               },
               {
                 "t": "p",
-                "x": "Microsoft Clarity analizó las sesiones de agentes de AI en 979 proyectos de comercio (1,047 dominios) entre el 18 y el 30 de noviembre de 2026. Alrededor de 1 de cada 500 sesiones de agentes incluyó una compra detectada: 10,251 sesiones en total."
+                "x": "El almuerzo solía empezar con un menú. Para algunos clientes de Sweetgreen, ahora empieza con un objetivo. La cadena de ensaladas Sweetgreen lanzó el 18 de noviembre pedidos a través de ChatGPT de OpenAI y Claude de Anthropic. Los clientes le dicen a un asistente de AI lo que necesitan, como “un menú sin lácteos” o “un menú alto en fibra”, explicó a PYMNTS Wouleta Ayele, CTO de la empresa."
               },
               {
                 "t": "p",
-                "x": "Muse, de Meta, generó unos 3.0M de las aproximadamente 5.1M de sesiones de agentes, y OpenAI, unos 1.9M. Copilot, de Microsoft, tuvo la mayor tasa de compra (0.90%) sobre una base pequeña. El tráfico de agentes alcanzó su pico el sábado 28 de noviembre, con el mismo patrón festivo que el tráfico humano."
+                "x": "El asistente recomienda platos según objetivos nutricionales, necesidades dietéticas y gustos, y el cliente arma el pedido en el chat. Los clientes lo completan en la app o el sitio web de Sweetgreen, donde se aplican los pagos guardados, los créditos y las recompensas. El cobro se queda en Sweetgreen por diseño. La AI toma el pedido. Sweetgreen se queda con el cobro."
               },
               {
                 "t": "p",
-                "x": "Los agentes visitaron sobre todo marcas de electrónica como Apple, mientras que los visitantes humanos se inclinaron por la ropa, con Nike a la cabeza. Clarity concluye que los agentes se usaron principalmente para navegar e investigar, y advierte que una compra detectada no demuestra que un agente completara la transacción por sí solo."
+                "x": "El pedido mediante agentes reutiliza los microservicios que sostienen la app y la web de Sweetgreen, y su menú ahora es legible por máquinas para los asistentes, con ingredientes, información nutricional, alérgenos, precios y disponibilidad en tiempo real. “La AI y los agentes son tan buenos como la información que les das”, dijo Ayele. Los canales digitales representaron el 66.1% de los ingresos en el tercer trimestre. Sweetgreen aún no ha compartido resultados comerciales; la lectura inicial es “muy, muy alentadora”."
               }
             ]
           }

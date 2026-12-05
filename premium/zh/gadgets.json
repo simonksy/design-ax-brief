@@ -14404,6 +14404,158 @@
           "x": "Snap预计将于2027年初开始发货新订单。据Snap介绍，眼镜采用双Snapdragon处理器、六摄像头组合、128GB 存储，混合使用续航最长四小时。"
         }
       ]
+    },
+    "gadgets/acer-googlebook14-glowbar": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Acer Googlebook 14 是 Google Android 笔记本平台首批产品中的变形本，10月初已在部分市场开售，现已在印度正式发布。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-hero-4.jpg",
+          "cap": "Acer 官方照片：笔记本模式和帐篷模式下的 Googlebook 14，可见顶盖上的 Glowbar"
+        },
+        {
+          "t": "p",
+          "x": "Googlebook 14（GP714-91N）是一款重 1.14 kg、厚 13.9 mm 的铝镁合金变形本，配备 360 度铰链，通过 MIL-STD 810H 测试。顶盖上名为 Glowbar 的灯条会在提醒和 Gemini 语音会话时亮起。14 英寸 WQXGA+ OLED 屏（2880 × 1800，500 尼特）支持 USI 2.0 手写笔；处理器可选 Intel Core Ultra 5 325 或 Core Ultra 7 355，搭配 16GB LPDDR5X 内存（最高 32GB）和 512GB SSD。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-front.jpg",
+          "cap": "Acer India 官方商店照片：展开的 Googlebook 14，14 英寸 OLED 屏上显示 Googlebook OS"
+        },
+        {
+          "t": "p",
+          "x": "它运行的是 Googlebook OS，而非 ChromeOS 或 Windows。Gemini 工具包括可对屏幕上内容执行操作的 Magic Pointer、根据输入的提示词生成自定义小组件的 Create My Widget，以及整理口述语音的 Rambler。兼容的 Android 手机还可以把应用和文档转到这台笔记本上。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/body-phone.jpg",
+          "cap": "Acer 官方生活照：Googlebook 14 与智能手机搭配使用"
+        },
+        {
+          "t": "p",
+          "x": "Acer 称其 71Wh 电池续航最长 16 小时。在印度，Core Ultra 5 型号售价 Rs. 149,999（~$1,613），Core Ultra 7 版本售价 Rs. 164,999（~$1,774）。"
+        }
+      ]
+    },
+    "gadgets/xda-26b-phone-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?&fit=crop&w=1600&h=900",
+          "cap": "通过 Locally 运行的 Gemma 4 26B"
+        },
+        {
+          "t": "p",
+          "x": "Siri 回答大多数问题时仍只给出一串网页链接，据报道 iOS 27.3 测试版还在削减免费 Siri AI 额度。作者的游戏 PC 已经在运行 Google 的 Gemma 4 26B A4B，借助 LM Studio 的免费应用 Locally，他可以在手机上使用它。"
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/locally-app-home-screen-on-iphone.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "iPhone 上的 Locally 应用主屏幕"
+        },
+        {
+          "t": "p",
+          "x": "他的 iPhone 搭载 A14 Bionic 和 4GB RAM，但 LM Studio 的 LM Link 会在他 PC 的 RTX 4070 Ti Super 上加载模型，并通过加密连接提供给手机。QAT Q4_0 版本在 16K 上下文下装不进 16GB VRAM，于是把八个层的专家移到 32GB DDR5 中；即便如此，生成速度仍约为每秒 75 个 token。"
+        },
+        {
+          "t": "p",
+          "x": "面对 MSI 的简体中文主板手册，Siri 返回了三个网页链接，Apple Translate 把 unbuffered memory 译成了 \"non-cache\" 内存；Gemma 则译对了这一句，还解释了 DPC 和 rank 标注。"
+        },
+        {
+          "t": "img",
+          "src": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gemma-lists-direct-debits-from-statement.jpeg?q=49&fit=crop&w=480&dpr=2",
+          "cap": "Gemma 列出账单中的直接扣款"
+        },
+        {
+          "t": "p",
+          "x": "拿到银行账单 PDF 后，Gemma 提取出每一笔直接扣款，商户、日期和金额全部对应无误，文件只在手机和 PC 之间传输。Siri 则认定他指的是 Apple Cash。“我在 iPhone 上找 Gemma 4 的次数，远超过我找 Siri 的次数。”"
+        }
+      ]
+    },
+    "gadgets/mercedes-meta-glasses-car": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
+          "cap": "Meta 标志叠在 Mercedes 车内画面上，车内两人戴着智能眼镜。"
+        },
+        {
+          "t": "p",
+          "x": "Mercedes-Benz 宣布与 Meta 合作，将 AI-powered 智能眼镜整合进旗下车辆。这项新功能将于 2027 年初推出，Mercedes-Benz 由此成为首家将 Meta 智能眼镜直接整合进车内体验的汽车制造商。"
+        },
+        {
+          "t": "p",
+          "x": "驾驶者可以选择哪些声音通过智能眼镜播放、哪些通过车载扬声器播放。导航提示、与 Mercedes-Benz Virtual Assistant 的对话、消息和私人电话都可以转到眼镜上，音乐和电台则继续由扬声器播放。通话过程中，驾驶者还可以通过信息娱乐系统在眼镜与车载扬声器之间切换。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/1/8/csm_ai-glasses-017-w1920xh1080-cutou_e935152148.jpg",
+          "cap": "从后座看去，戴墨镜的驾驶者和前排乘客乘坐 Mercedes 行驶在林荫道上。"
+        },
+        {
+          "t": "p",
+          "x": "该功能将率先登陆搭载 MB.OS 的车型，包括 CLA、GLA、GLB、纯电 C-Class、纯电 GLC、Mercedes-AMG GT 4-Door Coupé、VLE、EQS、GLE、GLS 和 S-Class，之后逐步推广至全球。Meta 可穿戴设备 VP Alex Himel 指出，汽车往往是多人共用的空间。目前，双方合作侧重音频功能，而非更多 AI-powered 驾驶功能。"
+        }
+      ]
+    },
+    "gadgets/recomputer-rk3576-npu": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
+          "cap": "Seeed Studio reComputer RK3576 I/O 板，鳍片散热器上方装有散热风扇"
+        },
+        {
+          "t": "p",
+          "x": "Seeed Studio 推出新款单板计算机 reComputer RK3576，提供多个版本。它本质上是一块计算模块，不过 Dev Kit 已附带配套的载板。"
+        },
+        {
+          "t": "p",
+          "x": "该模块采用 Rockchip RK3576，集成四个 Cortex-A72 核心和四个 Cortex-A53 核心，以及一颗标称 6 TOPS 的 NPU——这个数字需要打个折扣来看。据称可以运行小型蒸馏 LLMs，但实际应用中图像分析模型可能更有意义。它配备 4 或 8 GB RAM 以及 32 或 64 GB eMMC，Dev Kit 还可搭配 RK1820 加速卡订购。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/c/d/csm_reComputer-RK3576-Dev-Kitmodule_a8ffa614c1.jpg",
+          "cap": "这块小巧的计算模块尺寸为 55 × 40 mm (2.17 × 1.57 in)"
+        },
+        {
+          "t": "p",
+          "x": "I/O 板提供可选 PoE 的 Gigabit Ethernet、USB 3.0 和 2.0、USB-C 视频输出、MIPI DSI 和 CSI、microSD、通过单条 PCIe 2.1 通道连接的 M.2 2280 插槽、风扇接口以及 GPIO。Dev Kit 售价 $219，单独模块 $115 起。目前仅从中国发货。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/_processed_/2/a/csm_reComputer-RK3576-Dev-Kit2_31b46ed421.jpg",
+          "cap": "载板接口丰富，包括 Gigabit Ethernet、HDMI 2.1 和一个 M.2 插槽"
+        }
+      ]
+    },
+    "gadgets/qualcomm-ai-coprocessor-mwc27": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+          "cap": "Qualcomm Snapdragon 8 Elite Extreme Gen 6 参考设备及芯片"
+        },
+        {
+          "t": "p",
+          "x": "Qualcomm CEO Cristiano Amon 在 UBS Global Technology and AI Conference 上透露，公司将于2027年3月的 Mobile World Congress 上发布一款 AI 协处理器。这款配套芯片将用于手机和平板，配备未具体说明的加速器和高带宽计算（HBC）能力。HBC 指将计算能力放在靠近内存的位置，有望改善性能、效率和延迟。"
+        },
+        {
+          "t": "p",
+          "x": "“我做这款协处理器（sic），是因为有公司告诉我们他们想要 AI 协处理器。实际上，有前沿公司对我说，到2028年，我需要在手机形态上以全天续航运行 100 billion 参数的模型。”"
+        },
+        {
+          "t": "p",
+          "x": "“这并不会从云端拿走任何东西。云端会继续增长，但会有代理替你运行、操作手机，”Amon 解释道。他还表示，在 Mac Mini 上运行 AI 编排及其他代理任务的人，将能在手机上运行这类任务。"
+        },
+        {
+          "t": "p",
+          "x": "Snapdragon 8 Elite Extreme Gen 6 支持最高 30-billion 参数的 Mixture-Of-Experts AI 模型，因此一款能以合理性能和效率支持 100-billion-parameter 模型的协处理器，可能是一次巨大的升级。"
+        }
+      ]
     }
   }
 }

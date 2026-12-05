@@ -20954,6 +20954,161 @@
           "x": "→ ChatGPT 안 캔버스에서 팀과 실시간으로 협업한다\n→ 원하는 요소를 골라 맥락을 살린 채 만든다\n→ 수정은 Figma에서 바로 한다"
         }
       ]
+    },
+    "design/ai2-molmo3-3d-grounding": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+        },
+        {
+          "t": "p",
+          "x": "Ai2가 오픈 가중치·데이터·코드를 갖춘 비전-언어 모델 제품군 Molmo 3을 공개했다. Molmo 3은 장면 기하 이해와 3D 그라운딩, 공간·체화 추론을 하나로 묶었고, Molmo 2의 일반 이미지·영상 이해 능력도 그대로 유지한다."
+        },
+        {
+          "t": "p",
+          "x": "Molmo 3은 물체까지 거리를 추정하고 표면 방향을 파악한다. 카메라 시점이 달라도 같은 지점을 찾아내며, 그 지점이 가려졌는지도 알아챈다. 자연어 설명만 주면 점, 세그멘테이션 마스크, 3D 바운딩 박스로 물체를 짚어낸다. 주전자 사진을 넣으면 잡을 지점과 움직일 방향까지 담아 사용법을 보여주는 식이다."
+        },
+        {
+          "t": "video",
+          "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Ai2 자체 평가에서 Molmo 3은 point-to-depth와 point-to-normal 예측에서 Gemini 4 Argon, GPT-6 Astra 등 폐쇄형 모델을 앞섰다. Depth-Eval 점수는 Molmo 3 8B 모델이 83.0점으로, Gemini 4 Argon의 62.0점보다 높았다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
+          "cap": "Molmo 3의 마스크 디코더. 특수 마스크 토큰이 쿼리를 내고, 이 쿼리를 여러 스케일의 이미지 특징과 대조해 점수를 매긴다."
+        },
+        {
+          "t": "p",
+          "x": "Ai2는 사람의 주석과 합성 생성, 데이터 큐레이션으로 새 데이터셋 11종을 만들고 고유 학습 예제 22.32M 개를 썼다. Molmo 3 4B, 8B 모델과 학습 데이터, 학습 코드를 함께 공개한다."
+        }
+      ]
+    },
+    "design/kanagawa-kiki-ai-drawing-check": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+        },
+        {
+          "t": "p",
+          "x": "액셀라테크놀로지는 2026년 12월 2일, 가나가와기기공업 기술개발부가 도면 검사 전용 AI 앱을 도입했다고 발표했다. 기업 지식과 AI(인공지능)를 결합한 플랫폼 「SolutionDesk」 기반 앱이다. 과거 승인 도면과 사양서뿐 아니라 숙련자의 점검 방법과 설계 판단 기준까지 지식으로 쓴다. 멀티모달 생성형 AI가 도면의 문자/수치 정보와 이미지 정보를 함께 다루며 차이와 불일치, 기재 누락 후보를 짚어 준다."
+        },
+        {
+          "t": "p",
+          "x": "산업용 스트레이너와 필터를 만드는 가나가와기기공업은 사양서 작성 건수가 많은 날이면 1일 약 20건에 이른다. 지금까지는 담당자가 납품 도면을 승인 도면, 고객 사양서 등과 눈으로 대조하느라 확인 작업에 시간과 품이 많이 들었다."
+        },
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
+          "cap": "ArcSuite와 SolutionDesk를 연계한 설계 자산 활용 구조"
+        },
+        {
+          "t": "p",
+          "x": "설계 데이터 원본 관리와 승인 워크플로는 지금처럼 문서관리 시스템 「ArcSuite」가 맡고, SolutionDesk는 애드온으로 붙는다. 대조와 차이 추출은 AI가 하고, 변경이 타당한지·수정이 필요한지는 담당자가 최종 판단한다. 문자/수치 정보 비교에선 형식, 압력, 유량 등이 맞는지 확인하고, 이미지 정보 비교에선 도면에서 바뀐 부분을 뽑아낸다."
+        },
+        {
+          "t": "img",
+          "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
+          "cap": "설계 도면 이미지 비교 화면"
+        },
+        {
+          "t": "p",
+          "x": "앞으로 대상 도면과 점검 항목을 늘리고, 과거 안건의 설계 지식 검색, 유사 패턴 AI 분석, 납품 도면·사양서 작성 지원 등으로 넓히는 방안도 검토한다."
+        }
+      ]
+    },
+    "design/uxcollective-ai-design-auditor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+          "cap": "「Cutting Jobs Through Redundancy」 일러스트, CIPHR Connect 제작, Wikimedia Commons 경유"
+        },
+        {
+          "t": "p",
+          "x": "Stanford 강의를 준비하며 나는 AI 디자인 시스템 감사 도구에 아무도 볼 수 없는 링크를 줬다. 텍스트와 배경 모두 승인된 색이었다. 둘 다 흰색이었을 뿐이다. 다음엔 의도대로 정확히 작동하는 알림 토글을 줬다. 이건 그대로 둬도 될까?"
+        },
+        {
+          "t": "img",
+          "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+        },
+        {
+          "t": "p",
+          "x": "두 경우를 모두 테스트에 넣을 만큼 아는 사람이 누군가는 있어야 했다. 기업이 디자이너를 둘 여유가 있는지 따질 때 그런 사람은 좀처럼 거론되지 않는다. 그사이 AI는 첫 화면을 만드는 사람쯤은 쉽게 대체할 수 있을 것처럼 보이게 한다."
+        },
+        {
+          "t": "p",
+          "x": "Stanford Digital Economy Lab 연구진에 따르면 AI 노출도가 높은(AI-exposed) 직종에서 22~25세 고용은 2026년 6월 기준 원래 수준보다 약 19% 낮았다. 경력자에게선 비슷한 격차가 나타나지 않았다. 디자인팀은 한 해 동안 디자이너를 한 명도 해고하지 않고도 누구에게도 첫 일자리를 주지 않을 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "AI 감사 도구는 링크가 통과했는지 알려줄 수 있었다. 규칙은 지키되 실제로 쓰려는 사람에게는 실패하는 링크를 주기로 한 건 나였다. 무엇을 시험할지 고르는 일, 그게 디자인 작업이었다. 신입 지원자에게 좋은 판단력을 보여 달라고 할 때마다 우리는 그들이 어딘가에서 배운 것을 보여 달라고 하는 셈이다. 어떤 팀은 그 어딘가가 되어야 한다."
+        }
+      ]
+    },
+    "design/monotype-handwritten-fonts-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AI가 디자인을 기계처럼 매끈하게 다듬는 세상에서 손글씨 폰트가 다시 관심을 모은다. 미켈란젤로에서 영감을 받은 Microsoft의 Michelangelo-inspired 스크립트, Monotype이 최근 확장한 클래식 Inkwell 서체 패밀리 같은 프로젝트가 그 계기다. Creative Bloq은 십 년 넘게 Inkwell을 작업해 온 Monotype 시니어 타입 디자이너 Jordan Bell을 만났다."
+        },
+        {
+          "t": "p",
+          "x": "\"우리는 수년간 인터페이스를 '더 깔끔하게', 아이덴티티를 더 단순하게, 콘텐츠를 더 일관되게 만들어 왔다. 모든 것을 안전하게 만들 때의 문제는 모든 것이 똑같아 보이기 시작한다는 점이다\"라고 Bell은 말한다. Inkwell의 새 Formal과 Chancery 디자인은 대체 글자로 손글씨 특유의 자연스러운 변화를 일부 담아냈다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
+          "cap": "Monotype Inkwell 폰트 패밀리 확장 (이미지 출처: Monotype)"
+        },
+        {
+          "t": "p",
+          "x": "AI 활용 사례로 Bell은 Claude 같은 LLMs로 누군가의 손글씨를 디지털 폰트로 만드는 경우를 든다. \"AI는 손글씨를 대체하기보다 새로운 쓰임새를 줄 수 있다.\" 그가 더 관심을 두는 쪽은 창작물의 주도권은 지키면서 AI가 리서치, 반복 작업, 폰트 엔지니어링을 거드는 방식이다. \"더 많이 만들 수 있다고 해서 반드시 더 나은 것을 만드는 것은 아니다.\""
+        },
+        {
+          "t": "p",
+          "x": "포장에 손글씨 폰트를 쓴다고 브랜드가 저절로 더 인간적이거나 진정성 있어지지는 않는다고 그는 경고한다."
+        }
+      ]
+    },
+    "design/bfl-flux31-image-speed": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Black Forest Labs에 따르면 새 FLUX 3.1 Image 모델은 1-megapixel 이미지를 3초 만에 만들거나 고친다. 최대 16메가픽셀 해상도도 15초면 처리한다. 외부 벤치마크 순위는 FLUX 3 Image보다 14계단 높고, Nano Banana 2.1도 앞섰다는 게 회사 설명이다."
+        },
+        {
+          "t": "p",
+          "x": "Fast 모드는 1-megapixel 이미지 한 장에 1.5센트, Quality 모드는 3센트다. 기능은 두 모드가 같다. 비싼 쪽은 세밀한 디테일과 텍스트, 여러 장의 참조 이미지가 들어가는 작업에 맞췄다. 두 가격 모두 입력 이미지가 포함된다."
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+          "cap": "FLUX 3.1 Image 편집 예시 | 이미지: Black Forest Labs"
+        },
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-1.png",
+          "cap": "FLUX 3.1 Image 편집 추가 예시. | 이미지: Black Forest Labs"
+        },
+        {
+          "t": "p",
+          "x": "편집할 영역은 마스크로 지정하고, 색상 코드를 정확히 입력하거나 바운딩 박스로 객체 위치를 정할 수도 있다. Black Forest Labs가 겨냥한 고객은 광고주다. 참조 이미지를 여러 장 써도 인물과 제품이 이미지마다 똑같이 보여야 하는 곳들이다."
+        },
+        {
+          "t": "p",
+          "x": "기업은 모델 라이선스를 받아 자체 데이터로 파인튜닝할 수 있다. 일반 사용자는 무료로 써 볼 수 있고, 개발자에게는 API와 문서가 열려 있다."
+        }
+      ]
     }
   }
 }
