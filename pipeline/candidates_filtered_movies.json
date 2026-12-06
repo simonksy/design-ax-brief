@@ -1,147 +1,52 @@
 {
   "section": "movies",
-  "now_iso": "2026-12-05T22:00:39Z",
+  "now_iso": "2026-12-06T22:00:41Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what's real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "category": "movies",
-      "published_iso": "2026-12-04T12:00:00+00:00",
-      "excerpt": "Explainer on a new class of tools (World Labs, Higgsfield angle control, Seedance, Gaussian splats) that let creators re-shoot captured footage from new camera angles after the fact, turning video into a semi-synthetic, re-framable medium.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200"
+      "title": "AI로 구한말 전주 부활…방미통위, AI활용 지역방송 작품들 시상",
+      "url": "https://www.yna.co.kr/view/AKR20261204104400017",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-04T15:09:00+09:00",
+      "og_image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+      "excerpt": "방송미디어통신위원회가 지역방송사들이 AI를 활용해 음식·문화·음악공연·역사 등을 소재로 제작한 프로그램 8편을 선보이고 시상했다. AI로 구한말 전주를 되살린 작품 등이 포함됐다.",
+      "category": "movies"
     },
     {
-      "title": "Maxon releases Cinema 4D 2027.1 with new AI workflows",
-      "url": "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/",
-      "source": "CG Channel",
-      "category": "movies",
-      "published_iso": "2026-11-29T00:00:00Z",
-      "excerpt": "Cinema 4D 2027.1 introduces Agentic licenses and integrates Maxon Plus, Maxon's new online generative AI platform, including an AI model generator accessible inside the 3D/motion-graphics app.",
-      "og_image": "https://www.cgchannel.com/wp-content/uploads/2026/11/261129_Cinema4D20271_AIModelGenerator-960x480.jpg"
-    },
-    {
-      "title": "AI-Enabled Screenwriting Tool Screenburn Draws 600 Writers Ahead Of Wider Launch",
-      "url": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
-      "source": "Deadline",
-      "category": "movies",
-      "published_iso": "2026-12-03T12:12:06+00:00",
-      "excerpt": "Over 600 writers and five microdrama studios have used Screenburn's AI screenwriting software in beta ahead of a wider launch; founders say a Marvel showrunner is among users and US studios are in talks.",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-      "history_match": {
-        "score": 0.285,
-        "date": "2026-11-14",
-        "url": "https://www.broadcastnow.co.uk/production-and-post/screenburn-group-launches-ai-tool-to-write-full-microdrama-seasons/5222355.article",
-        "title": "Screenburn Group launches AI tool to write full microdrama seasons",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Emmay Entertainment Teams With Dashverse On AI-Powered Film & TV Slate",
-      "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
-      "source": "Deadline",
-      "category": "movies",
-      "published_iso": "2026-12-03T06:00:00+00:00",
-      "excerpt": "'Rocket Boys' producer Emmay and AI company Dashverse will develop a slate of hybrid features and series made with Dashverse's AI filmmaking agent Manto; first up is AI-produced anime-style sci-fi series 'Ascendance', targeting summer 2027.",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
-    },
-    {
-      "title": "AI Val Kilmer: Filmmakers Release Clip Of 'As Deep As The Grave'",
-      "url": "https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398/",
-      "source": "Deadline",
-      "category": "movies",
-      "published_iso": "2026-12-03T12:09:37+00:00",
-      "excerpt": "Filmmakers released the first clip of 'As Deep As The Grave' featuring an AI-generated recreation of the late Val Kilmer, with a target release next year; producers say the actor gave his blessing.",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-11.35.00.png?w=1024"
-    },
-    {
-      "title": "Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
-      "source": "The Hollywood Reporter",
-      "category": "movies",
-      "published_iso": "2026-12-02T15:37:19+00:00",
-      "excerpt": "Ahead of its Dec. 4 LA theatrical run, the director of all-AI-image feature 'Gods Don't Give Gifts' discusses the film's making, release plan and backlash, calling himself an 'inadvertent provocateur'.",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1",
-      "history_match": {
-        "score": 0.344,
-        "date": "2026-11-24",
-        "url": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
-        "title": "AI Film 'Gods Don't Give Gifts' Deemed Ineligible by Academy for Best Animated Feature Oscar",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Is Reality Slipping Away from Us?",
-      "url": "https://www.hollywoodreporter.com/business/digital/ai-deepfakes-reality-simulation-phony-1236770020/",
-      "source": "The Hollywood Reporter",
-      "category": "movies",
-      "published_iso": "2026-12-05T21:10:07+00:00",
-      "excerpt": "THR essay using Hulu's 'Phony' to examine how AI deepfakes and synthetic media are blurring the line between simulation and reality on screen.",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/phonyhulureality.jpg?w=1440&h=810&crop=1"
-    },
-    {
-      "title": "\"누구나 창작자\"…부산국제AI영화제가 보여준 가능성",
-      "url": "https://www.yna.co.kr/view/AKR20261204066600051",
-      "source": "Yonhap News",
-      "category": "movies",
-      "published_iso": "2026-12-05T07:01:00+09:00",
-      "excerpt": "Yonhap recap of the Busan International AI Film Festival: amateur and first-time creators made films with generative AI, showing how AI tools lower the barrier to filmmaking.",
-      "og_image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
-    },
-    {
-      "title": "\"AI 영화는 인간과 기계의 끊임없는 대화의 산물\"",
-      "url": "https://www.yna.co.kr/view/AKR20261204142900051",
-      "source": "Yonhap News",
-      "category": "movies",
-      "published_iso": "2026-12-04T16:58:43+09:00",
-      "excerpt": "Interview from the Busan International AI Film Festival on AI feature production: a 70-minute AI feature required generating and iterating each one-second shot, framing AI filmmaking as constant human-machine dialogue.",
-      "og_image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204142900051_01_i_P4.jpg"
+      "title": "방미통위, 싱가포르서 AI 방송콘텐츠 투자 유치 나서",
+      "url": "https://www.yna.co.kr/view/AKR20261202090700017",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-02T11:51:23+09:00",
+      "og_image": "https://img1.yna.co.kr/photo/cms/2026/04/29/20/PCM20260429000120017_P4.jpg",
+      "excerpt": "방송미디어통신위원회와 한국방송통신전파진흥원이 제27회 아시아 TV 포럼(ATF)에서 국내 AI 활용 방송콘텐츠의 해외 투자 유치와 진출 지원에 나섰다. ATF에서 나온 Emmay/Dashverse 외의 AI 콘텐츠 움직임.",
+      "category": "movies"
     },
     {
       "title": "AI opens new creative possibilities for filmmakers",
       "url": "https://www.koreatimes.co.kr/business/20261202/ai-opens-new-creative-possibilities-for-filmmakers",
       "source": "The Korea Times",
+      "published_iso": "2026-12-01T22:00:09.000Z",
+      "og_image": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png",
+      "excerpt": "When Hwang Se-jun asked an AI model to play the piano for his animated short, there were details it just couldn't get right. The Korea Times looks at how Korean filmmakers are folding generative tools into shorts and what still needs a human hand.",
       "category": "movies",
-      "published_iso": "2026-12-01T22:00:09Z",
-      "excerpt": "Korean filmmakers including animator Hwang Se-jun describe how AI models fit into their production workflow and where the tools still fall short on fine detail.",
-      "og_image": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
-    },
-    {
-      "title": "Somebody Still Has to Say \"Cut!\"",
-      "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
-      "source": "Motionographer",
-      "category": "movies",
-      "published_iso": "2026-12-01T15:00:03+00:00",
-      "excerpt": "Pickbrain founder Federico Masini argues Guillermo del Toro and the director of AI film 'Critterz' are defending the same thing: a human making the final creative call in AI-assisted production.",
-      "og_image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/somebody-still-has-to-say-cut-cover.jpg?fit=1200%2C675&quality=89&ssl=1"
-    },
-    {
-      "title": "AI Horror Short 'Sikkal' Wins WIF India x Google Flow Filmathon",
-      "url": "https://variety.com/2026/film/festivals/ai-horror-short-sikkal-wif-india-google-flow-filmathon-1236957898/",
-      "source": "Variety",
-      "category": "movies",
-      "published_iso": "2026-11-25T12:52:27+00:00",
-      "excerpt": "AI horror short 'Sikkal', about sickle cell disease in India's tribal communities, won the first WIF India x Google Flow Filmathon; director Promita Banerjee aims to make a feature.",
-      "og_image": "https://variety.com/wp-content/uploads/2026/11/Google-Flow-winners.jpg?w=1000&h=563&crop=1",
       "history_match": {
-        "score": 0.413,
-        "date": "2026-11-25",
-        "url": "https://variety.com/2026/film/festivals/ai-films-kerala-andaman-islands-google-flow-filmathon-iffi-1236955693/",
-        "title": "AI Films From Kerala to the Andaman Islands Set for WIF India x Google Flow Filmathon, Screen at IFFI Goa",
-        "band": "likely-repeat"
+        "score": 0.155,
+        "date": "2026-12-01",
+        "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
+        "title": "AI Microdramas Still Need Human Hands, MNC and CapCut Execs Say at JAFF Market",
+        "band": "related"
       }
     },
     {
       "title": "ByteDance reportedly plans Seedance 3.0 release in late December",
       "url": "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/",
       "source": "TechNode",
-      "category": "movies",
       "published_iso": "2026-12-01T06:54:55+00:00",
-      "excerpt": "ByteDance is reportedly preparing to release Seedance 3.0, the next generation of its AI video model, in late December, per filmmaker and AI creator Junie Lau.",
       "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "excerpt": "ByteDance is reportedly preparing to release Seedance 3.0, the next generation of its AI video model, in late December, according to filmmaker and AI creator Junie Lau. Report only, not an official launch; og image is a generic TechNode placeholder.",
+      "category": "movies",
       "history_match": {
-        "score": 0.225,
+        "score": 0.197,
         "date": "2026-11-14",
         "url": "https://pandaily.com/bytedance-seedance-2-5-flash-faster-lower-cost-video-model-volcano-ark-api",
         "title": "ByteDance Releases Seedance 2.5 Flash, a Faster Video Model Priced About 34% Below Seedance 2.5",
@@ -149,86 +54,95 @@
       }
     },
     {
-      "title": "Capture a scene from any angle.",
-      "url": "https://www.youtube.com/watch?v=ojEdZQLk61w",
-      "source": "Runway (YouTube)",
+      "title": "Is AI-powered screenwriting the future?",
+      "url": "https://www.broadcastnow.co.uk/broadcast-international/is-ai-powered-screenwriting-the-future/5223050.article",
+      "source": "Broadcast",
+      "published_iso": "2026-12-03T15:41:00+00:00",
+      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/7/3/9/1493739_screenshot20261116at10.58.38am_726569.png",
+      "excerpt": "Screenburn's founders say the AI screenwriting service now has 600 users, including a Marvel showrunner, and is in talks with US studios ahead of a planned £1m funding round. Follow-up to Screenburn's 11-14 launch card; new data is the user base and studio talks.",
+      "category": "movies"
+    },
+    {
+      "title": "AudioVisual Translators Europe Says AI Translations Should Not Qualify for Copyright",
+      "url": "https://slator.com/avte-opposes-ai-translation-copyright/",
+      "source": "Slator",
+      "published_iso": "2026-12-04T08:45:14+00:00",
+      "og_image": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+      "excerpt": "AudioVisual Translators Europe (AVTE), the federation of subtitlers and dubbing translators, argues AI-generated translations should not qualify for copyright protection. The position bears on how film and TV localization credits and rights are handled as AI subtitling spreads. Body mostly paywalled; fetched via r.jina.ai.",
+      "category": "movies"
+    },
+    {
+      "title": "GoShort and AHHA Media Unveil Project BEYOND, a Slate of Six AI-Produced Titles, at ATF 2026",
+      "url": "https://www.streetinsider.com/GetNews/GoShort+and+AHHA+Media+Unveil+Project+BEYOND%2C+a+Slate+of+Six+AI-Produced+Titles%2C+at+ATF+2026/27440939.html",
+      "source": "StreetInsider (GetNews press release)",
+      "published_iso": "2026-12-05T01:55:00+00:00",
+      "og_image": "https://www.globalnewslines.com/uploads/2026/12/1c4f1269438621d08b7cb10f0b4484a0.jpg",
+      "excerpt": "AI-native streamer GoShort and Singapore's AHHA Media unveiled six fully AI-produced films (avg ~US$1M each) at ATF 2026, including a Wong Jing-written 'Chinese Kung Fu vs Evil Dead' that recreates late Hong Kong actor Lam Ching-ying's likeness with family authorization. OFF-LIST press release: ATF AI deal beyond Emmay/Dashverse; no on-list outlet covered it.",
       "category": "movies",
-      "published_iso": "2026-12-02T07:19:20-08:00",
-      "excerpt": "Runway demo showing how its App Studio captures a generated or filmed scene from any camera angle.",
-      "og_image": "https://i.ytimg.com/vi/ojEdZQLk61w/maxresdefault.jpg",
       "history_match": {
-        "score": 0.171,
-        "date": "2026-11-18",
-        "url": "https://www.youtube.com/watch?v=V7YAhthJCh0",
-        "title": "Make an AI Short Film in Claude | Runway MCP",
+        "score": 0.165,
+        "date": "2026-12-06",
+        "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+        "title": "Emmay Entertainment Teams With Dashverse On AI-Powered Film & TV Slate",
         "band": "related"
       }
     },
     {
-      "title": "BUILD VIRTUAL WORLDS WITH PROJECT GENIE",
-      "url": "https://www.youtube.com/watch?v=P6hjbT6pOFo",
-      "source": "Curious Refuge (YouTube)",
+      "title": "Ozzy Fox Hits Disney+ After 30 Million YouTube Views and an AI Backlash",
+      "url": "https://www.martincid.com/tv-shows/ozzy-fox/",
+      "source": "Martin Cid Magazine",
+      "published_iso": "2026-12-05T03:00:00-05:00",
+      "og_image": "https://images.martincid.com/2026/12/6x84jxg17BVn0VeQxWXObHlojbB.jpg?f=orig",
+      "excerpt": "Disney Jr. and Animaj's AI-assisted preschool series Ozzy Fox moved from YouTube to Disney+ on Dec 5 after 30 million YouTube views and an 'AI slop' backlash. OFF-LIST: launch reception was a planner hook; no on-list outlet had a launch piece.",
       "category": "movies",
-      "published_iso": "2026-11-30T14:42:35-08:00",
-      "excerpt": "Curious Refuge breakdown of Google's Genie 4 / Project Genie: prompt a virtual world and move a camera through it, with implications for previs and virtual production.",
-      "og_image": "https://i.ytimg.com/vi/P6hjbT6pOFo/maxresdefault.jpg",
       "history_match": {
-        "score": 0.19,
-        "date": "2026-12-01",
-        "url": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
-        "title": "Vizrt Adds Gaussian Splatting, Speeding up Virtual Environment Creation",
-        "band": "related"
+        "score": 0.425,
+        "date": "2026-11-15",
+        "url": "https://www.cnet.com/tech/services-and-software/animaj-ozzy-fox-series-disney-plus-ai-agentic-animation/",
+        "title": "Animaj Brings 'Ozzy Fox' Series to Disney Plus as It Charts a Path for AI in Animation",
+        "band": "likely-repeat"
       }
+    },
+    {
+      "title": "Disney Fans Call Out Alleged AI Use in Hallmark's Disney World Movie",
+      "url": "https://insidethemagic.net/2026/12/disney-fans-call-out-alleged-ai-use-in-hallmars-disney-world-movie-el1/",
+      "source": "Inside the Magic",
+      "published_iso": "2026-12-03T12:26:50+00:00",
+      "og_image": "https://insidethemagic.net/wp-content/uploads/2026/11/hallmark-disney-movie-el1.jpg",
+      "excerpt": "Viewers allege the storybook opening of Hallmark's first Disney World movie, 'Holiday Ever After', was AI-generated. OFF-LIST and allegation-only (no studio confirmation); fits the 'AI title/key-art backlash' keyword, weak.",
+      "category": "movies"
+    },
+    {
+      "title": "롯데컬처웍스 AI 영화 제작체계 구축 채비, 김종열 '친정' CJ와 기술 경쟁 점화",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453492",
+      "source": "비즈니스포스트",
+      "published_iso": "2026-12-02T14:47:56+09:00",
+      "og_image": "https://www.businesspost.co.kr/news/photo/202612/20261202152708_191506.jpg",
+      "excerpt": "롯데컬처웍스가 AI 영화 제작체계 구축을 준비하며 CJ ENM과의 AI 제작 기술 경쟁에 나섰다. OFF-LIST: 국내 메이저 배급사의 AI 제작 파이프라인 움직임; 승인 매체에는 해당 기사 없음. Studio AI strategy angle is saturated, so this needs a concrete system or pipeline in the body.",
+      "category": "movies"
+    },
+    {
+      "title": "Hudson AI Unveils Next-Generation Dubbing Platform With AI Quality Checks and Corrections",
+      "url": "https://www.mk.co.kr/en/it/12222548",
+      "source": "Maeil Business (MK)",
+      "published_iso": "2026-12-01T11:03:57+09:00",
+      "og_image": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_R.png",
+      "excerpt": "Korean media-audio AI firm Hudson AI previewed a next-generation dubbing platform with automatic AI quality checks and corrections at ATF 2026 in Singapore. OFF-LIST; the dubbing/TTS angle is saturated, so the QC and correction layer is the only new element.",
+      "category": "movies"
     }
   ],
   "dedup": {
     "dropped": 3,
-    "kept": 16,
+    "kept": 11,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
-    "dropped": [
-      {
-        "url": "https://www.cgchannel.com/2026/12/reallusion-releases-iclone-8-77-with-voice-performer-facial-animation/",
-        "title": "Reallusion releases iClone 8.77 with Voice Performer",
-        "match": {
-          "score": 0.579,
-          "date": "2026-12-02",
-          "url": "https://www.prnewswire.com/news-releases/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance-302953827.html",
-          "title": "Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance"
-        }
-      }
-    ],
-    "review": 6,
+    "dropped": [],
+    "review": 4,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-06",
-      "title": "Animaj unveiled FlipMove, an artist-led AI animation workflow",
-      "url": "https://senalnews.com/en/content/animaj-unveiled-flipmove-an-artist-led-ai-animation-workflow"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "'Blade Runner 2049' Producer Settles Lawsuit Against Warner Bros. Discovery Over AI Images",
-      "url": "https://www.hollywoodreporter.com/business/business-news/blade-runner-2049-producer-lawsuit-tesla-1236748701/"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "AI movies make leap from short clips to big screen",
-      "url": "https://www.koreatimes.co.kr/entertainment/films/20261105/ai-movies-make-leap-from-short-clips-to-big-screen"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "You can edit your videos with AI on Instagram's new desktop Edits app",
-      "url": "https://www.theverge.com/tech/1027444/instagram-edits-desktop-ai-agents-muse-mcp"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Matti Klemm sues Netflix over AI training on his voice",
-      "url": "https://www.voiceoverherald.com/matti-klemm-netflix-lawsuit-ai-training-voice-data/"
-    },
     {
       "date": "2026-11-07",
       "title": "Taiwan Audience Study Highlights Cross-Platform IP Opportunities as AI Raises New Risks for Content Industry",
@@ -933,6 +847,31 @@
       "date": "2026-12-05",
       "title": "Neural4D N4D 3.0 preview: 3D lettering and 4K³ sculpting",
       "url": "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Emmay Entertainment Teams With Dashverse On AI-Powered Film & TV Slate",
+      "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what's real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "\"누구나 창작자\"…부산국제AI영화제가 보여준 가능성",
+      "url": "https://www.yna.co.kr/view/AKR20261204066600051"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Capture a scene from any angle.",
+      "url": "https://www.youtube.com/watch?v=ojEdZQLk61w"
     }
   ]
 }

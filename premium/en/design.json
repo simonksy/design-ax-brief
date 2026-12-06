@@ -15147,6 +15147,169 @@
           "x": "Companies can license the model and fine-tune it on their own data. Users can try it for free, and developers can access the API and documentation."
         }
       ]
+    },
+    "design/ideogram-illustrator-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Generate editable vectors, convert images to SVG, and create and edit images without leaving Illustrator. Results land on your artboard, and vectors arrive as paths you can edit. Free on Adobe Exchange for Illustrator 2022 and later, macOS and Windows. Generations use your Ideogram credits."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+          "cap": "Illustrator with editable vector merch icons and a goose emblem on the artboard and the Ideogram panel open to Generate Vector"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Generate Vector runs Ideogram Vector and returns an SVG instead of pixels, so icons, logos, and emblems arrive as shapes you can recolor and reshape. The Vectorizer converts a selected image on the artboard into an SVG, with Simple, Detailed or Auto levels."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+          "cap": "Round BLACK VEIN tour patch, vectorized at the Detailed level"
+        },
+        {
+          "t": "p",
+          "x": "Image generation lets you pick the model of your choice, including Ideogram 4.5, and Precise Edit changes one detail by describing it in a sentence while the type, texture, and layout stay where they were."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+          "cap": "The same Black Vein tour poster after Precise Edit, now dated SAT OCT 20"
+        },
+        {
+          "t": "p",
+          "x": "The plugin is free to install from Adobe Exchange; generating, editing, and vectorizing use credits from the Ideogram workspace you choose when you sign in. You do not need an API key."
+        }
+      ]
+    },
+    "design/comfy-agent-desktop-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "December 4, 2026 (local time) - Comfy Org announced that Comfy Agent, an AI agent that builds workflows through conversation inside ComfyUI, can now also be used with local ComfyUI in the desktop app Comfy Desktop."
+        },
+        {
+          "t": "p",
+          "x": "Comfy Agent is an AI agent that, once you describe in chat what you want to make, builds, runs and fixes the workflow on the ComfyUI canvas. It was released as a beta version for Comfy Cloud in October 2026."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
+        },
+        {
+          "t": "p",
+          "x": "The biggest difference in a local environment is that you only need to name the node you want, and the agent writes the code, installs it and adds it to the workflow. It also reads the PC's GPU and VRAM, along with installed models and custom nodes, to build workflows that fit the hardware, and for missing models it shows the file name and suggests a download. Ways of working can be saved as \"skills\" and reused."
+        },
+        {
+          "t": "p",
+          "x": "Also added are parallel work on up to 5 workflows, credit estimates before a run, and a feature that hands an error to the agent in 1 click, among others."
+        },
+        {
+          "t": "p",
+          "x": "Running workflows on a local GPU is itself free, but Comfy Agent's language model runs via the API through Comfy's online service, so it consumes Comfy Credits even in a local environment."
+        }
+      ]
+    },
+    "design/purple-dashboard-slop-lint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
+        },
+        {
+          "t": "p",
+          "x": "Ask a model to build a dashboard and you get the same page back: indigo buttons, glassmorphism cards, a pulsing LIVE badge, and a monospace eyebrow reading // SYSTEM STATUS: OPTIMAL. The output is not wrong because the model is bad at CSS. It is wrong because nothing in your workflow checks whether a visual element motivates a user action."
+        },
+        {
+          "t": "p",
+          "x": "Models predict the most probable next token; unconstrained, the most probable UI is the statistical average of every Tailwind tutorial and Dribbble shot: purple gradients, rounded cards, Inter, three-column feature grids. Two levers work: constrain generation with a system prompt that names the smells, and constrain review with automated checks."
+        },
+        {
+          "t": "p",
+          "x": "The motivated-move test turns taste into a checklist: every visual flourish must orient the user, communicate a state change, or guide attention to a priority action. A small regex lint over string literals catches context leakage in copy, wired into CI as a pre-push hook. Badges on states that never change are decoration. Design tokens remove the indigo-to-violet gradient (#6366f1 to #8b5cf6) entirely."
+        },
+        {
+          "t": "p",
+          "x": "Prompt-only suppression drifts back toward the mean as the conversation grows, so re-inject the design rules or start a fresh session per feature. Keep the rule list under a screen: short absolute rules get followed."
+        }
+      ]
+    },
+    "design/archdaily-textual-prompts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+          "cap": "© Ulises (@ulises.studio)"
+        },
+        {
+          "t": "p",
+          "x": "With the development of generative artificial intelligence, the centuries-old dialogue between writing and architecture takes on a new dimension. In a 2025 study, Emel Cantürk Akyildiz examined how 28 architecture students used image-generation tools, finding difficulties tied to a limited technical vocabulary, while more precisely structured prompts produced more satisfactory results."
+        },
+        {
+          "t": "p",
+          "x": "A small experiment used House in Leiria by Aires Mateus, with three prompts generating exterior images of the same building without naming the project or its architects: basic description, narrative, and technical terminology."
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+          "cap": "Image created in Magnific. © Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "The narrative prompt produced the image that differed most from the original, while the technical prompt produced the image that most closely resembled it. Terms such as prism, gable, roof ridge, building envelope, and volumetric subtraction help establish geometric relationships. Technical vocabulary helps guide representation, while basic descriptive or poetic language can redirect it."
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+          "cap": "Image created in Magnific. © Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "Artificial intelligence, therefore, does not replace architectural knowledge; it reinforces its importance."
+        }
+      ]
+    },
+    "design/rgb-mocap-toyxyz-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "RGB MoCap, by toyxyz, is a free motion capture app for Windows that turns the movement of people in footage shot with an ordinary camera into 3D animation. It estimates body movement from 1 or more videos without suits or markers. Users can switch between AI models published by research institutions, such as ExMR, FlowHMR and GVHMR, and unlike cloud services, it processes video without sending it anywhere external."
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+          "cap": "The RGB MoCap screen. The source video is on the left, the estimated body mesh in the central 3D viewport, and the ground-contact (Lock) intervals for the left and right feet on the timeline below"
+        },
+        {
+          "t": "p",
+          "x": "Foot sliding, where a planted foot slips, can be reduced with Motion Correction without rerunning the AI estimate. Motion can be retargeted to up to 8 FBX characters in Mixamo format, VRM and PMX characters, and the AI model MAMMA can estimate the movement of up to 8 people from videos shot by multiple fixed cameras."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+        },
+        {
+          "t": "p",
+          "x": "The dedicated add-on RGB MoCap Bone Stream sends data in real time to Blender 4.5 and later and can bake up to 36,000 frames. The Unreal Engine plugin RGB MoCap Connect sends body and facial motion to Manny, Quinn and MetaHuman through Live Link."
+        },
+        {
+          "t": "p",
+          "x": "It requires 64bit Windows, a supported NVIDIA GPU and driver, and OpenGL 4.3. The app itself is free under the MIT license, but AI models and body models are subject to the terms of their respective distributors, so the terms for each model need to be checked before commercial use."
+        }
+      ]
     }
   }
 }

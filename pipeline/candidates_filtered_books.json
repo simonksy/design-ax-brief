@@ -1,46 +1,21 @@
 {
   "section": "books",
-  "now_iso": "2026-12-05T22:00:39Z",
+  "now_iso": "2026-12-06T22:00:41Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-      "source": "NPR",
+      "title": "Pangram CEO says we should 'not pretend' its AI detector is 'infallible'",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
       "category": "books",
-      "published_iso": "2026-12-05T07:00:00-05:00",
-      "excerpt": "The Caine Prize upheld its award to a Zimbabwean writer after an AI-use probe; NPR traces how AI-detection allegations are now shadowing literary prizes.",
-      "og_image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+156/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F39%2Fd0d90aac4db09cd8eea4359bb512%2Fsimbarashe-steyn-kundizeza-credit-seth-avusuglo-2.JPG"
-    },
-    {
-      "title": "AI detection tools like Pangram are blowing up the publishing world. Can they be trusted?",
-      "url": "https://www.cbc.ca/news/canada/ai-scandals-pangram-publishing-9.7441826",
-      "source": "CBC News",
-      "category": "books",
-      "published_iso": "2026-12-04T09:00:00.000Z",
-      "excerpt": "There's been a spate of recent scandals involving writers accused of using generative AI, including CBC literary prize winners, after their works were run through an AI-detection tool such as Pangram. But there are also concerns that these tools aren't perfect and may produce false positives.",
-      "og_image": "https://i.cbc.ca/ais/835974c4-94bc-4aa7-bd38-a2e4575046c6,1796239949208/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C417%2C4000%2C2250%29%3BResize%3D620",
+      "published_iso": "2026-12-06T16:32:36+00:00",
+      "excerpt": "Pangram CEO Max Spero says it is a mistake to treat the startup's AI-text detector as infallible, as publishers, prizes and agents increasingly lean on its scores to judge manuscripts.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
       "history_match": {
-        "score": 0.188,
-        "date": "2026-11-19",
-        "url": "https://www.esquire.com/entertainment/books/a74467178/ai-writing-accusations-black-writers/",
-        "title": "The AI Police Are Going After Black Writers",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Literary agents need a united approach on AI detection",
-      "url": "https://www.thebookseller.com/comment/literary-agents-need-united-approach-on-ai-detection",
-      "source": "The Bookseller",
-      "category": "books",
-      "published_iso": "2026-12-03T08:45:00Z",
-      "excerpt": "Comment: literary agents need a shared, consistent approach to AI detection on submissions rather than agency-by-agency rules.",
-      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/555/shutterstock_18941542211.jpg",
-      "history_match": {
-        "score": 0.161,
-        "date": "2026-11-22",
-        "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/14/its-like-the-wild-west-how-ai-has-rocked-the-literary-world",
-        "title": "'It's like the wild west': how AI has rocked the literary world",
+        "score": 0.194,
+        "date": "2026-11-21",
+        "url": "https://www.404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys/",
+        "title": "The Department of Justice Is Using AI Detector Pangram Against Defense Attorneys",
         "band": "related"
       }
     },
@@ -50,10 +25,10 @@
       "source": "Jane Friedman",
       "category": "books",
       "published_iso": "2026-12-02T17:00:00+00:00",
-      "excerpt": "Contests and awards that draw thousands of submissions largely do not have measures in place to prevent AI-generated work from winning.",
+      "excerpt": "Contests and awards that draw thousands of submissions largely have no measures to stop AI-generated work from winning, as more prize-winning entries draw suspicion of AI use.",
       "og_image": "https://janefriedman.com/wp-content/uploads/2025/02/Premium-Content-image.png",
       "history_match": {
-        "score": 0.224,
+        "score": 0.269,
         "date": "2026-11-12",
         "url": "https://www.bbc.co.uk/news/articles/cmglr260z7eko",
         "title": "Caine Prize for African writing finds 'no evidence' winning story was AI generated",
@@ -61,101 +36,88 @@
       }
     },
     {
-      "title": "Why AI Can Never Replace a Human Editor",
-      "url": "https://janefriedman.com/why-ai-can-never-replace-a-human-editor/",
-      "source": "Jane Friedman",
+      "title": "Literary agents need a united approach on AI detection",
+      "url": "https://www.thebookseller.com/comment/literary-agents-need-united-approach-on-ai-detection",
+      "source": "The Bookseller",
       "category": "books",
-      "published_iso": "2026-12-01T10:00:00+00:00",
-      "excerpt": "AI can work many wonders but can’t replace a collaborator who’s genuinely invested in helping you make your labor of love the best it can be.",
-      "og_image": "https://janefriedman.com/wp-content/uploads/2026/11/bransford_ai_human_editor-social.png"
+      "published_iso": "2026-12-03T08:45:00+00:00",
+      "excerpt": "As AI sophistication grows and industry 'witch hunts' explode, literary scout Kelly Farber argues agents need collective action and a shared policy on AI detection of submissions.",
+      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/555/shutterstock_18941542211.jpg"
     },
     {
-      "title": "Michael Caine Dies at 93: What Happens to His AI Voice",
-      "url": "https://www.voiceoverherald.com/michael-caine-dies-93-ai-voice-odyssey/",
-      "source": "Voice Over Herald",
+      "title": "IA et droit d'auteur : les écrivains australiens refusent de perdre le contrôle de leurs œuvres",
+      "url": "https://actualitte.com/article/135670/international/ia-et-droit-d-auteur-les-ecrivains-australiens-refusent-de-perdre-le-controle-de-leurs-oeuvres",
+      "source": "ActuaLitté",
       "category": "books",
-      "published_iso": "2026-12-01T19:21:45+00:00",
-      "excerpt": "Sir Michael Caine has died at 93. He licensed an AI copy of his voice in 2025, and nobody has said yet what happens to it now.",
-      "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg"
-    },
-    {
-      "title": "Berserk Supervisor Defends AI In Manga: 'I'm Not Trying To Start A Debate'",
-      "url": "https://www.cbr.com/berserk-supervisor-kouji-mori-defends-ai-manga/",
-      "source": "CBR",
-      "category": "books",
-      "published_iso": "2026-12-02T03:00:22Z",
-      "excerpt": "Berserk supervisor Kouji Mori defended using AI as a manga assistant on social media, saying he was not trying to start a debate, after fans reacted with alarm.",
-      "og_image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop"
-    },
-    {
-      "title": "Spines Launches AI Publishing Platform for Authors",
-      "url": "https://wisevoter.com/world/2026/11/30/spines-ai-publishing-platform-launch",
-      "source": "Wisevoter",
-      "category": "books",
-      "published_iso": "2026-11-30T15:33:25Z",
-      "excerpt": "Spines launched an AI-powered platform handling editing, design, production and distribution of print, ebook and audiobook editions; it reports a $50M run rate from 8,000+ US authors.",
-      "og_image": "https://images.highwise.com/stories/456971-1796053360443.jpg",
+      "published_iso": "2026-12-05T13:30:00+01:00",
+      "excerpt": "An Australian parliamentary committee report (24 Nov) seeks to pay creators whose works train AI while attracting tech firms; Australian writers push back against losing control of their works.",
+      "og_image": "https://actualitte.com/uploads/images/ia-et-droit-d-auteur-les-ecrivains-australiens-refusent-de-perdre-le-controle-de-leurs-oeuvres-6b1403ab5d7bd442310058.jpg",
       "history_match": {
-        "score": 0.166,
-        "date": "2026-11-08",
-        "url": "https://anba.com.br/en/ai-platform-wins-publishing-award-in-sharjah/",
-        "title": "AI platform wins publishing award in Sharjah",
+        "score": 0.178,
+        "date": "2026-11-25",
+        "url": "http://www.livreshebdo.fr/article/loi-sur-lia-et-le-droit-dauteur-laure-darcos-denonce-un-nouveau-blocage-lassemblee",
+        "title": "Loi sur l'IA et le droit d'auteur : Laure Darcos dénonce un nouveau blocage à l'Assemblée nationale",
         "band": "related"
       }
     },
     {
-      "title": "In Silico Awards Open Submissions for AI-Assisted Fiction, Promising Human Judging and No AI Detection - citybuzz",
-      "url": "https://www.citybuzz.co/2026/12/02/in-silico-awards-open-submissions-for-ai-assisted-fiction-promising-human-judging-and-no-ai-detection/",
-      "source": "citybuzz",
+      "title": "Livres sans IA : les éditeurs redéfinissent le contrat de confiance",
+      "url": "https://actualitte.com/article/135595/technologie/livres-sans-ia-les-editeurs-redefinissent-le-contrat-de-confiance",
+      "source": "ActuaLitté",
       "category": "books",
-      "published_iso": "2026-12-02T07:00:00+00:00",
-      "excerpt": "The In Silico Awards has opened its first submission cycle for short stories and novels made with AI, offering a human-judged, fiction-first competition that explicitly allows machine-generated text and lets writers retain all rights.",
-      "og_image": null
+      "published_iso": "2026-12-01T14:33:51+01:00",
+      "excerpt": "Author declarations, manuscript detectors, 'human-made' cover labels: publishers are multiplying initiatives to certify the human origin of books in the face of generative AI.",
+      "og_image": "https://actualitte.com/uploads/images/livres-sans-ia-les-editeurs-redefinissent-le-contrat-de-confiance-6b0ecc6640d27565908677.jpg",
+      "history_match": {
+        "score": 0.254,
+        "date": "2026-11-27",
+        "url": "https://www.rtl.be/actu/les-editeurs-belges-veulent-un-label-sans-ia-pour-rassurer-les-lecteurs/2026-11-26/article/807924",
+        "title": "Les éditeurs belges veulent un label « sans IA » pour rassurer les lecteurs",
+        "band": "related"
+      }
     },
     {
-      "title": "VISANG Education's AI Textbooks to Reach South Korean Classrooms in the 2028 Academic Year",
-      "url": "https://en.fnnews.com/news/202612020934473731",
-      "source": "Financial News (Korea)",
+      "title": "Affaire Anthropic : l'éditeur de Donjons & Dragons renonce à ses indemnités au profit des auteurs",
+      "url": "https://actualitte.com/article/135483/legislation/affaire-anthropic-l-editeur-de-donjons-dragons-renonce-a-ses-indemnites-au-profit-des-auteurs",
+      "source": "ActuaLitté",
       "category": "books",
-      "published_iso": "2026-12-02T09:35:32+09:00",
-      "excerpt": "[Financial News] Beginning in the 2028 academic year, 16 types of official artificial intelligence (AI) textbooks and related educational materials will be supplied to elementary, middle and high schools. The rollout follows the selection of e",
-      "og_image": "https://image.fnnews.com/resource/media/image/2026/12/02/202612020935047774_l.jpg"
+      "published_iso": "2026-11-26T12:01:00+01:00",
+      "excerpt": "Wizards of the Coast, rights holder for many Dungeons & Dragons novels, waives its share of the Anthropic (Bartz) settlement payouts in favour of the authors, per a letter made public by novelist James Lowder.",
+      "og_image": "https://actualitte.com/uploads/images/affaire-anthropic-l-editeur-de-donjons-dragons-renonce-a-ses-indemnites-au-profit-des-auteurs-6b07fda3695ee448207248.jpg",
+      "history_match": {
+        "score": 0.222,
+        "date": "2026-11-21",
+        "url": "https://www.wargamer.com/dnd/anthropic-settlement",
+        "title": "Wizards of the Coast shares AI copyright settlement money with D&D's authors",
+        "band": "related"
+      }
     },
     {
-      "title": "AI Reading Robot Reads Books to Children at Busan Fair",
-      "url": "https://www.chosun.com/english/market-money-en/2026/12/04/GVOL7EKNP5DD7K6SIB4SXZYSAY/",
-      "source": "The Chosun Daily",
-      "category": "books",
-      "published_iso": "2026-12-03T15:34:13.099Z",
-      "excerpt": "An AI reading robot read picture books aloud to children at a Busan book fair, part of Korea's push into AI-assisted reading for kids.",
-      "og_image": "https://www.chosun.com/resizer/v2/MLVVPSHT5BDPFAJQXK3JOG3HW4.jpg?auth=b5aaea13736a6ab22c079b5b50879ead362ef473fbe37d5dd926b09d7590e80c&width=1200&height=630&smart=true"
-    },
-    {
-      "title": "Intelligence artificielle : après l'affaire Thélyson Orélien, les professionnels du Québec appellent à la transparence",
+      "title": "Intelligence artificielle : après l'affaire Thélyson Orélien, les professionnels du Québec appellent à la transparence",
       "url": "http://www.livreshebdo.fr/article/intelligence-artificielle-apres-laffaire-thelyson-orelien-les-professionnels-du-quebec",
       "source": "Livres Hebdo",
       "category": "books",
       "published_iso": "2026-12-03T14:06:40+01:00",
-      "excerpt": "Hausse des actions juridiques, nouvelles clauses contractuelles, projets de recherche, plaidoyers, concertations interprofessionnelles… Au Québec, le scandale autour de Thélyson Orélien conduit la chaîne du livre à mettre les mains dans le cambouis de l'IA, comme en ont témoigné plusieurs rendez-vou",
+      "excerpt": "After the Orélien scandal, Quebec's book chain responds with more legal action, new AI contract clauses, research projects and inter-professional consultations, calling for transparency.",
       "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
       "history_match": {
-        "score": 0.15,
-        "date": "2026-11-28",
-        "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
-        "title": "“On n'est pas des imprimeurs” : le ras-le-bol d'un éditeur",
+        "score": 0.191,
+        "date": "2026-12-01",
+        "url": "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389",
+        "title": "KI-Einsatz? Rowohlt veröffentlicht Orélien nicht",
         "band": "related"
       }
     },
     {
-      "title": "Assises du livre et de l’édition : l’IA et le livre d’occasion au cœur des débats sur l’avenir de la filière",
+      "title": "Assises du livre et de l'édition : l'IA et le livre d'occasion au cœur des débats sur l'avenir de la filière",
       "url": "http://www.livreshebdo.fr/article/assises-du-livre-et-de-ledition-lia-et-le-livre-doccasion-au-coeur-des-debats-sur-lavenir",
       "source": "Livres Hebdo",
       "category": "books",
       "published_iso": "2026-12-01T20:17:06+01:00",
-      "excerpt": "L’intelligence artificielle et la fragilisation du modèle économique du livre ont été au cœur des débats de l’après-midi des Assises du livre et de l’édition, organisées mardi 1er décembre à la Bibliothèque nationale de France, à Paris. Autour de deux tables rondes, éditeurs et professionnels du sec",
+      "excerpt": "Generative AI and the weakening economics of the book dominated the Assises du livre et de l'édition at the BnF in Paris on 1 December, with publishers debating AI's place in the trade.",
       "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-12/Discussion%20%20%2522A%CC%80%20l%E2%80%99heure%20du%20de%CC%81veloppement%20de%20l%E2%80%99intelligence%20artificielle%2C%20la%20lecture%20de%20livres%20est%20elle%20vitale%2522.JPG",
       "history_match": {
-        "score": 0.223,
+        "score": 0.163,
         "date": "2026-12-03",
         "url": "http://www.livreshebdo.fr/article/manuels-scolaires-et-ia-ce-que-lappel-doffres-de-la-region-ile-de-france-impose-aux",
         "title": "Manuels scolaires et IA : ce que l'appel d'offres de la Région Île-de-France impose aux éditeurs",
@@ -163,18 +125,77 @@
       }
     },
     {
-      "title": "Vladimir Tybin : « Le rôle actuel de la BnF est de documenter l'évolution du web, de plus en plus colonisé par des IA génératives »",
+      "title": "Vladimir Tybin : « Le rôle actuel de la BnF est de documenter l'évolution du web, de plus en plus colonisé par des IA génératives »",
       "url": "http://www.livreshebdo.fr/article/vladimir-tybin-le-role-actuel-de-la-bnf-est-de-documenter-levolution-du-web-de-plus-en-plus",
       "source": "Livres Hebdo",
       "category": "books",
       "published_iso": "2026-12-02T15:58:49+01:00",
-      "excerpt": "La Bibliothèque nationale de France fête les 30 ans de son dépôt légal numérique. Parmi ses missions, l’archivage d’Internet est bousculé par les intelligences artificielles génératives qui imposent de nouvelles méthodes pour préserver la mémoire numérique de notre époque. Vladimir Tybin, chef du dé",
+      "excerpt": "As the BnF marks 30 years of digital legal deposit, its web-archiving mission is being upended by generative AI content, forcing new methods to preserve the record of the web.",
       "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-11/Vladimir%20Tybin%2C%20Chef%20de%20service%20du%20De%CC%81po%CC%82t%20le%CC%81gal%20nume%CC%81rique%20-%20credit%20Laurent%20Julliand%20%20Agence%20Contextes%20%20BnF.jpg",
       "history_match": {
-        "score": 0.247,
+        "score": 0.228,
         "date": "2026-11-28",
         "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
         "title": "“On n'est pas des imprimeurs” : le ras-le-bol d'un éditeur",
+        "band": "related"
+      }
+    },
+    {
+      "title": "“몇몇 작품은 AI 사용 느껴져, 작가 특유의 문체 더 중요해질것”",
+      "url": "https://www.donga.com/news/Culture/article/all/20261206/135152220/2",
+      "source": "동아일보",
+      "category": "books",
+      "published_iso": "2026-12-07T04:30:00+09:00",
+      "excerpt": "2027 동아일보 신춘문예 예심에서 소설 심사위원들이 일부 응모작에서 AI를 거친 듯한 인상을 받았다며, 앞으로 작가 고유의 문체와 스타일이 더 중요해질 것이라고 밝혔다.",
+      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135150987.4.jpg"
+    },
+    {
+      "title": "한국전자출판학회, 생성형 AI 시대 출판산업 변화와 저작권 논의",
+      "url": "https://www.donga.com/news/Culture/article/all/20261203/135136129/1",
+      "source": "동아일보",
+      "category": "books",
+      "published_iso": "2026-12-03T14:09:00+09:00",
+      "excerpt": "한국전자출판학회가 4일 '출판 생태계와 생성형 AI'를 주제로 정기 학술대회를 열고 AI가 한국문학 번역, 출판 기획·편집·인쇄, AI 학습용 출판물 저작권에 미치는 영향을 논의한다.",
+      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135136174.1.png"
+    },
+    {
+      "title": "올해 한국출판학회 우수 논문상, 모두 'AI' 주제",
+      "url": "https://www.newsis.com/view/NISX20261203_0003893849",
+      "source": "뉴시스",
+      "category": "books",
+      "published_iso": "2026-12-03T10:18:03+09:00",
+      "excerpt": "한국출판학회 우수논문상 두 부문이 모두 AI 관련 논문(출판-AI 연구 동향 텍스트 마이닝, 중국 AI 출판 정책 연구)으로 선정됐다.",
+      "og_image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002309346_web.jpg"
+    },
+    {
+      "title": "Neues Whitepaper: Die Vertrauensfrage im KI-Zeitalter",
+      "url": "https://www.boersenblatt.net/news/boersenverein/neues-whitepaper-die-vertrauensfrage-im-ki-zeitalter-450867",
+      "source": "Börsenblatt",
+      "category": "books",
+      "published_iso": "2026-11-30T10:20:38+01:00",
+      "excerpt": "Die IG Digital des Börsenvereins veröffentlicht das Whitepaper 'Die Buchbranche im KI-Zeitalter' von Eric Bartoletti (Bookwire) über Vertrauen und Qualität als Erfolgsfaktor im KI-Zeitalter.",
+      "og_image": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2025-11/AdobeStock_1575045661.jpeg?h=9cbe1644&itok=4_DEF2bc",
+      "history_match": {
+        "score": 0.164,
+        "date": "2026-11-28",
+        "url": "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903",
+        "title": "KI in Verlagen – Umfrage des Börsenvereins",
+        "band": "related"
+      }
+    },
+    {
+      "title": "From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/",
+      "source": "The Scholarly Kitchen",
+      "category": "books",
+      "published_iso": "2026-11-30T10:30:27+00:00",
+      "excerpt": "STM's new alt-text guide for scholarly images was tested with KGL on AI-generated alt text: accuracy rose 15-20% when models used STM's taxonomy and writing guidance, with human review still central.",
+      "og_image": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/GoldenGateBridge.jpg",
+      "history_match": {
+        "score": 0.155,
+        "date": "2026-11-24",
+        "url": "https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/",
+        "title": "Guest Post — Building a Taxonomy of Bots",
         "band": "related"
       }
     },
@@ -184,165 +205,31 @@
       "source": "경향신문",
       "category": "books",
       "published_iso": "2026-12-04T10:23:00+09:00",
-      "excerpt": "교보문고 11월 넷째 주 베스트셀러에 정재승 『서늘한 대화』(4위), 『공부의 종말』(9위) 등 AI 시대 공부·교육을 다룬 책이 올랐다. 40대 학부모 구매 비중이 높았다.",
+      "excerpt": "AI 시대의 교육과 공부를 성찰하는 책들이 교보문고 베스트셀러 순위에 올랐다. 로랑 알렉상드르·올리비에 바보의 <공부의 종말>이 종합 9위.",
       "og_image": "https://img.khan.co.kr/news/2026/12/04/news-p.v1.20261204.b1264c950a2944d1ac8a3afe71789bb2_P3.png"
     },
     {
-      "title": "Global Literacy Efforts Are Up Against AI and YouTube",
-      "url": "http://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101904-global-push-to-get-kids-reading-is-up-against-ai-and-youtube.html",
-      "source": "Publishers Weekly",
+      "title": "YouTube Will Now Flag AI Copies of Singers' Voices. Its Help Page Says Speaking Voices Are Starting Too",
+      "url": "https://www.voiceoverherald.com/youtube-singing-voice-detection-speaking-voice-sample/",
+      "source": "Voice Over Herald",
       "category": "books",
-      "published_iso": "2026-12-01T00:00:00-05:00",
-      "excerpt": "As the UK's National Year of Reading wraps up, global literacy campaigns are contending with AI chatbots and YouTube competing for children's attention.",
-      "og_image": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133148-2.PNG"
-    },
-    {
-      "title": "올해 한국출판학회 우수 논문상, 모두 'AI' 주제",
-      "url": "https://www.newsis.com/view/NISX20261203_0003893849",
-      "source": "뉴시스",
-      "category": "books",
-      "published_iso": "2026-12-03T10:18:03+09:00",
-      "excerpt": "한국출판학회 올해 우수논문상 두 부문이 모두 AI 출판 연구에 돌아갔다: '중국 AI 출판 정책 연구'와 '텍스트 마이닝을 활용한 출판 AI 연구 동향 탐색'.",
-      "og_image": "https://img1.newsis.com/2026/12/03/NISI20261203_0002309346_web.jpg"
-    },
-    {
-      "title": "한국전자출판학회, 생성형 AI 시대 출판산업 변화와 저작권 논의",
-      "url": "https://www.donga.com/news/Culture/article/all/20261203/135136129/1",
-      "source": "동아일보",
-      "category": "books",
-      "published_iso": "2026-12-03T14:09:00+09:00",
-      "excerpt": "한국전자출판학회가 오는 4일 서울 마포구 플랫폼P에서 ‘출판 생태계와 생성형 AI’를 주제로 2026년 정기 학술대회와 총회를 개최한다.이번 학술대회에서는 생성형 AI가 한국문학 번역과 출판 기획·편집·인쇄 과정에 미치는 영향을 살펴보고, AI 학습에 활용되는 출판 …",
-      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135136174.1.png"
-    },
-    {
-      "title": "[AGF 2026] 게임·굿즈에 AI 스토리챗까지…네이버웹툰의 첫 AGF 현장",
-      "url": "https://www.ajunews.com/view/20261205092412644",
-      "source": "아주경제",
-      "category": "books",
-      "published_iso": "2026-12-05T10:26:35+09:00",
-      "excerpt": "네이버웹툰이 AGF 2026에 처음 참가해 웹툰 IP 기반 게임·애니·굿즈와 함께 AI 스토리챗을 선보였다.",
-      "og_image": "https://image.ajunews.com/content/image/2026/12/05/20261205101318107704.jpg",
-      "history_match": {
-        "score": 0.165,
-        "date": "2026-11-20",
-        "url": "https://www.ajunews.com/amp/20261119124040877",
-        "title": "뤼튼, 크랙 오리지널 콘텐츠 IP로 키운다…웹툰·게임 확장 청사진",
-        "band": "related"
-      }
-    },
-    {
-      "title": "AI에게 묻고 귀로 듣는 ‘승정원일기’…고전번역원 학술대회",
-      "url": "https://www.munhwa.com/article/11635324",
-      "source": "문화일보",
-      "category": "books",
-      "published_iso": "2026-12-01T11:05:42+09:00",
-      "excerpt": "한국고전번역원이 '승정원일기'를 AI에게 묻고 음성으로 듣는 서비스와 LLM 위키 기반 AI 검색, AI 에이전트 번역지식 관리시스템을 학술대회에서 공개한다.",
-      "og_image": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_R.png"
-    },
-    {
-      "title": "「AIを使い始めたきっかけは、自分の仕事がなくなるという危機感」それでも又吉直樹がAIを「小説の執筆」に使わない理由",
-      "url": "https://bunshun.jp/articles/-/94060",
-      "source": "文春オンライン",
-      "category": "books",
-      "published_iso": "2026-11-29T10:00:00+09:00",
-      "excerpt": "「僕、新しいサービスやSNSって、いつも世間より一周遅れて参加するくらい遅いんです。でも、AIだけは早かった。なぜかといえば、単純に『脅威』やったからなんです」 独特の思索とユーモアで読者を魅了する芸…",
-      "og_image": "https://bunshun.jp/mwimgs/e/e/1200wm/img_eed5ee7a27faa14d87018004ca4624cd58707.jpg"
-    },
-    {
-      "title": "Traduction par IA : “Le métier, l'artisanat du texte, reste invisible aux juges”",
-      "url": "https://actualitte.com/article/135644/tribunes/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges",
-      "source": "ActuaLitté",
-      "category": "books",
-      "published_iso": "2026-12-03T11:20:00+01:00",
-      "excerpt": "Dans l’étude LAIT 2026, les lecteurs peinent à distinguer les traductions littéraires humaines des textes générés par intelligence artificielle. Pourtant, à l’aveugle, ils privilégient les versions publiées dans 67,6 % des ca",
-      "og_image": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg",
-      "history_match": {
-        "score": 0.153,
-        "date": "2026-11-28",
-        "url": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
-        "title": "“On n'est pas des imprimeurs” : le ras-le-bol d'un éditeur",
-        "band": "related"
-      }
-    },
-    {
-      "title": "IA et droit d'auteur : les écrivains australiens refusent de perdre le contrôle de leurs œuvres",
-      "url": "https://actualitte.com/article/135670/international/ia-et-droit-d-auteur-les-ecrivains-australiens-refusent-de-perdre-le-controle-de-leurs-oeuvres",
-      "source": "ActuaLitté",
-      "category": "books",
-      "published_iso": "2026-12-05T13:30:00+01:00",
-      "excerpt": "Rémunérer les créateurs dont les œuvres servent à entraîner les intelligences artificielles, tout en attirant les entreprises technologiques en Australie : telles sont les ambitions d'une commission parlementaire qui a remis son rapport le 24 novembre 2026. Le",
-      "og_image": "https://actualitte.com/uploads/images/ia-et-droit-d-auteur-les-ecrivains-australiens-refusent-de-perdre-le-controle-de-leurs-oeuvres-6b1403ab5d7bd442310058.jpg",
-      "history_match": {
-        "score": 0.238,
-        "date": "2026-11-28",
-        "url": "https://actualitte.com/article/135512/legislation/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia",
-        "title": "Meta accusé d’avoir utilisé des dizaines de livres autochtones pour entraîner son IA",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Faux auteurs, ISBN douteux : 71.000 livres suspects dans les bibliothèques d'Inde",
-      "url": "https://actualitte.com/article/135672/droit-justice/faux-auteurs-isbn-douteux-71-000-livres-suspects-dans-les-bibliotheques-d-inde",
-      "source": "ActuaLitté",
-      "category": "books",
-      "published_iso": "2026-12-05T15:38:00+01:00",
-      "excerpt": "Dans l’État indien du Tamil Nadu, cinq responsables des bibliothèques publiques ont été suspendus, tandis qu’un éditeur a été arrêté le 16 novembre. En cause, des acquisitions d’ouvrages comportant des réfé",
-      "og_image": "https://actualitte.com/uploads/images/faux-auteurs-isbn-douteux-71-000-livres-suspects-dans-les-bibliotheques-d-inde-6b1421f30e95a340756269.jpg"
-    },
-    {
-      "title": "Laut KI sollte seine Buchhandlung schließen",
-      "url": "https://www.boersenblatt.net/news/buchhandel-news/laut-ki-sollte-seine-buchhandlung-schliessen-452285",
-      "source": "Börsenblatt",
-      "category": "books",
-      "published_iso": "2026-12-04T15:30:35+01:00",
-      "excerpt": "Der Ueckermünder Buchhändler Holger Brandstädt erfuhr von einem Kunden, dass seine Wagner-Buchhandlung zum Ende des Jahres schließen solle – obwohl das gar nicht stimmt. Die Information stammte aus einer KI-Antwort bei Google, wie der Nordkurier berichtet.",
-      "og_image": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=JDzo-3-Y",
-      "history_match": {
-        "score": 0.169,
-        "date": "2026-11-28",
-        "url": "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903",
-        "title": "KI in Verlagen – Umfrage des Börsenvereins",
-        "band": "related"
-      }
+      "published_iso": "2026-12-05T14:00:00+00:00",
+      "excerpt": "YouTube's likeness detection now scans for AI copies of singers' voices, and its help page says speaking-voice detection is starting too, a step that could reach narrators and voice actors.",
+      "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-38.jpg"
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 25,
+    "kept": 16,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 11,
+    "review": 10,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-06",
-      "title": "Cleveland Public Library sets rules for how it will use AI",
-      "url": "https://signalcleveland.org/ai-policy-approved-at-cleveland-public-library/"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Google takes Dreambeans to India in bid to bring AI-generated personal stories to the masses",
-      "url": "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "에듀클라우드닷컴·KL매니지먼트, AI 음악으로 K문학 해외 홍보",
-      "url": "https://www.inews24.com/view/2022620"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "판권에 ‘AI 학습 거부’ 못 박고, 사용료도 받고···유럽 출판계의 반격",
-      "url": "https://www.khan.co.kr/article/202611051657001"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "The Gruffalo's illustrator is threatening legal action against AI companies — so I put ChatGPT and Gemini's copyright safeguards to the test",
-      "url": "https://www.techradar.com/ai-platforms-assistants/the-gruffalos-illustrator-is-seriously-considering-suing-ai-companies-so-i-tested-whether-chatgpt-and-gemini-would-recreate-his-famous-characters"
-    },
     {
       "date": "2026-11-07",
       "title": "내 독서 취향은 무슨 빵?…영풍문고, AI 도서 추천 '책빵집' 출시",
@@ -1062,6 +949,31 @@
       "date": "2026-12-05",
       "title": "문체부, WIPO서 AI 기업의 도서 대량 매집에 공동 대응 촉구",
       "url": "https://www.yna.co.kr/view/AKR20261204032800005"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Traduction par IA : « Le métier, l'artisanat du texte, reste invisible aux juges »",
+      "url": "https://actualitte.com/article/135644/tribunes/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Laut KI sollte seine Buchhandlung schließen",
+      "url": "https://www.boersenblatt.net/news/buchhandel-news/laut-ki-sollte-seine-buchhandlung-schliessen-452285"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Berserk Supervisor Defends AI In Manga: 'I'm Not Trying To Start A Debate'",
+      "url": "https://www.cbr.com/berserk-supervisor-kouji-mori-defends-ai-manga/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "AI에게 묻고 귀로 듣는 ‘승정원일기’…고전번역원 학술대회",
+      "url": "https://www.munhwa.com/article/11635324"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Michael Caine Dies at 93: What Happens to His AI Voice",
+      "url": "https://www.voiceoverherald.com/michael-caine-dies-93-ai-voice-odyssey/"
     }
   ]
 }

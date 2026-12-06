@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "politics",
   "picks": [
     {
-      "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
-      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
-      "source": "GOV.UK (SIS)",
+      "title": "Business secretary warns against laws to slow AI development",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+      "source": "BBC News",
       "tool": "Politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "rationale": "Primary text: MI6 chief names catastrophic AI risks (CBRN, CNI, cryptography), AI-scaled Russian cognitive warfare, calls for oversight of recursive self-improvement, and a UK 2027 G20 'AI for Good' push. Geopolitics axis, new official release.",
-      "published_iso": "2026-12-05T10:41:00+00:00",
-      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-      "excerpt": "MI6 chief's Doha Forum speech (primary text): MI6 tracks potentially catastrophic AI risks (chem/bio/autonomous weapons, CNI, cryptography), warns AI scales personalised manipulation in Russian cognitive warfare, calls for oversight mechanisms against imminent recursive self-improvement; UK to use 2027 G20 presidency for an 'AI for Good' agreement."
+      "rationale": "Official UK government position: the business secretary rejects a standalone AI law and says the government will legislate only if needed. A new policy statement on the regulation axis, attributed to the minister.",
+      "published_iso": "2026-12-06T11:14:41Z",
+      "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+      "excerpt": "UK Business Secretary Jonathan Reynolds rejected calls for a standalone AI law, saying legislation that slows frontier development would cost the UK access to new models; the government will legislate only if needed."
     },
     {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
-      "source": "BBC News",
+      "title": "Court Protects Actor G. Prabhu's Personality Rights Against AI-Generated Content",
+      "url": "https://www.livelawbiz.com/personality-rights/madras-high-court-protects-actor-prabhu-personality-rights-against-ai-misuse-561273",
+      "source": "LiveLaw",
       "tool": "Politics",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "Follow-up to the 12-04 ONCD/NSA/CISA joint statement: the two labs now publicly confirm in a joint statement that their unreleased models found the cryptographic weaknesses and were disclosed to the NSA - names the source of the federal warning.",
-      "published_iso": "2026-12-05T20:56:26Z",
-      "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-      "excerpt": "OpenAI and Anthropic said in a joint statement that their unreleased models separately found weaknesses in systems protecting sensitive data and that they disclosed this to the NSA, prompting the 12-03 US encryption warning."
+      "rationale": "New court ruling: on 2026-12-04, Justice P.B. Balaji of the Madras High Court issued an interim order (Ganesan Prabhu v. Meta Platforms & Ors.) barring the unauthorised creation and circulation of AI-generated content using the actor's likeness and voice. This is liability and likeness law applied to generative AI.",
+      "published_iso": "2026-12-04T21:24:00+05:30",
+      "og_image": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+      "excerpt": "The Madras High Court granted interim relief to actor G. Prabhu, restraining unauthorized creation and circulation of AI-generated content using his likeness and voice."
     },
     {
-      "title": "Nvidia flags Taiwan chip shipments in compliance review",
-      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
-      "source": "Taipei Times",
+      "title": "내년 3월부터 대학생 생성형 AI 공동구독…미래대응기금 200억 투입",
+      "url": "https://www.etnews.com/20261206000075",
+      "source": "전자신문",
       "tool": "Politics",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "New SEC filing (10-Q delay): Nvidia re-evaluating controlled-product shipments in Taiwan under US export rules and disclosing material weaknesses - a formal filing beyond the 12-04 Senate testimony. Export-control axis.",
-      "published_iso": "2026-12-06T00:00:00+08:00",
-      "og_image": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-      "excerpt": "In a regulatory (SEC) filing delaying its 10-Q, Nvidia said it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US export rules, and disclosed material weaknesses in internal controls."
+      "rationale": "New Ministry of Education program: about 20B KRW from a new fund pays for university-wide shared subscriptions to paid generative-AI tiers starting in the March semester. A national AI program and public procurement decision.",
+      "published_iso": "2026-12-06T12:55:48+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+      "excerpt": "교육부가 내년 3월 신학기부터 대학생이 생성형 AI 유료 버전을 개인 부담 없이 쓰도록 신설 미래대응기금 약 200억원으로 대학 공동구독 체계를 구축한다."
     },
     {
-      "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
-      "url": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
-      "source": "CBC News",
+      "title": "Goffstown teen indicted in AI deepfake case",
+      "url": "https://www.unionleader.com/news/local-news/courts-and-crime/goffstown-teen-indicted-in-ai-deepfake-case-8adaa327",
+      "source": "New Hampshire Union Leader",
       "tool": "Politics",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "New court ruling: US federal judge rejects OpenAI's bid to keep the shooter's ChatGPT communications confidential - a disclosure precedent in AI chatbot liability litigation.",
-      "published_iso": "2026-12-05T20:01:09.454Z",
-      "og_image": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-      "excerpt": "A US federal judge in the Tumbler Ridge mass-shooting lawsuits rejected OpenAI's request to keep the shooter's ChatGPT communications confidential, ordering release with limited redactions."
+      "rationale": "New criminal filing: a grand jury indictment under New Hampshire's deepfake law over AI-altered images of students, with arraignment set for Dec. 18. The state law is being applied in a real case.",
+      "published_iso": "2026-12-06T09:00:00Z",
+      "og_image": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200",
+      "excerpt": "A New Hampshire teen was indicted on deepfake charges after AI-altered images of two students were posted to TikTok; arraignment is set for Dec. 18."
     },
     {
-      "title": "MPs probe the price of Britain's AI infrastructure ambitions",
-      "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-      "source": "The Register",
+      "title": "간호사 등 보건의료 국시 문제지 회수…AI 부정행위 추적",
+      "url": "https://www.yna.co.kr/view/AKR20261204124000530",
+      "source": "연합뉴스",
       "tool": "Politics",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "New parliamentary action: Commons committee on the Data Centres National Policy Statement opens a call for evidence on planning rules for 100 MW+ AI datacenters (grid, water, local benefit). Distinct from the 11-28 government refusal of a national consultation.",
-      "published_iso": "2026-12-05T09:24:00.000Z",
-      "og_image": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "excerpt": "The Commons National Policy Statement for Data Centres Committee opened a call for evidence on the government's proposed planning framework for nationally significant (100 MW+) datacenters, asking about grid power, water and local benefits of AI build-out."
+      "rationale": "Follow-up to the exam-cheating thread with its own new administrative measure: health-professional national licensing exams will collect written question papers and trace AI or smart-device cheating.",
+      "published_iso": "2026-12-05T06:01:01+09:00",
+      "og_image": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+      "excerpt": "AI와 스마트기기를 활용한 신종 부정행위를 막기 위해 간호사 등 보건의료인 국가시험에서 필기 문제지를 회수하고 부정행위를 추적하기로 했다."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026": {
+      "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
         "new_action": ""
       },
-      "https://www.bbc.co.uk/news/articles/ckreg03197ygo": {
+      "https://www.livelawbiz.com/personality-rights/madras-high-court-protects-actor-prabhu-personality-rights-against-ai-misuse-561273": {
+        "verdict": "new",
+        "nearest": "https://indianexpress.com/article/legal-news/delhi-hc-orders-aap-takedown-ai-deepfake-videos-cm-rekha-gupta-10953913/",
+        "new_action": ""
+      },
+      "https://www.etnews.com/20261206000075": {
+        "verdict": "new",
+        "nearest": "https://www.yna.co.kr/view/AKR20261204061300530",
+        "new_action": ""
+      },
+      "https://www.unionleader.com/news/local-news/courts-and-crime/goffstown-teen-indicted-in-ai-deepfake-case-8adaa327": {
+        "verdict": "new",
+        "nearest": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/21/2003868134",
+        "new_action": ""
+      },
+      "https://www.yna.co.kr/view/AKR20261204124000530": {
         "verdict": "follow-up",
-        "nearest": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
-        "new_action": "OpenAI and Anthropic issue a joint statement confirming their unreleased models found the cryptographic weaknesses and that their NSA disclosure triggered the 12-03 federal warning (also follows science 12-02 anthropic-lattice-attack-papers; orchestrator assigned politics only)."
-      },
-      "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960": {
-        "verdict": "follow-up",
-        "nearest": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-        "new_action": "Nvidia SEC filing delaying its 10-Q: re-evaluating Taiwan shipments of controlled products for US export-rule compliance and disclosing material weaknesses in internal controls."
-      },
-      "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648": {
-        "verdict": "new",
-        "nearest": "",
-        "new_action": ""
-      },
-      "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647": {
-        "verdict": "new",
-        "nearest": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-        "new_action": ""
+        "nearest": "https://www.etnews.com/20261115000178",
+        "new_action": "Health-professional national licensing exams (nurses and others) will collect written question papers after the test and trace AI/smart-device cheating. This is a new administrative measure, distinct from the 11-16 audit of all national qualification exams and the 12-01 CSAT 10-year-ban bill."
       }
     },
-    "note": "Dropped per orchestrator cross-section rules: #7 China MIIT robot rules (gadgets 12-05), #12 Pickle AI 대리권 (marketing 11-29). #13 Yonhap PQC = same encryption story as #1 BBC (kept BBC only). Dropped as no new action / commentary: #10 California AB 1609 explainer (signed Sept), #6 Decoder Gemini distillation (reported, no official action), #9 India Meta takedowns (analysis, AI incidental), #18 JPost task-force auditor (unconfirmed, follows 11-07 DOJ SITF). Lower-ranked but fresh, not used: #8 OpenAI UN climate complaint, #11 Microsoft datacenter noise suit, #14 AI전략위 청년 TF, #15 Missouri minors chatbot bill, #16 Jayapal framework, #17 Shapiro datacenter rules. Story-dedup pre-dropped Decoder METR report (repeat of 11-29). Cross-section URL grep of published_urls.json not run by curator (no grep tool); relied on orchestrator's archive scan."
+    "note": "REPLACEMENT ROUND: removed the WKRN/AP gas-chains AI price-fixing lawsuit because enrichment could not fetch it and the lawsuit was already reported 2026-12-02 (FOX 10), which puts it outside the 72h window. Replaced with #11, the Madras HC personality-rights order for G. Prabhu (candidate URL the420.in). Enrichment confirmed the order: Justice P.B. Balaji, 2026-12-04, Ganesan Prabhu v. Meta Platforms & Ors., first reported by The Hindu and LiveLawBiz on 2026-12-04, inside the 72h window. The pick was re-pointed to the LiveLaw primary report, and published_iso was set to LiveLaw's timestamp. The re-confirmed verdict is new. The nearest published story is the 11-07 Delhi HC AI-deepfake takedown (Indian Express), a different case and parties; the tagged history_match (Register 11-17 supply chains) is unrelated. The420.in, The Hindu and LiveLaw are one story: carry LiveLaw only. Still to check: movies for any prior Prabhu card, because the curator could not grep published_urls.json (it is too large). Rejected alternatives this round: #2 Ars California human-agent rule (likely an explainer of a law signed earlier; a 'signed in Sept' California explainer was already dropped 12-06, the same freshness failure as gas-chains), #10 IBN AI반도체 진흥법 (off-list, bill not verified), #3/#4/#6/#7/#12/#13/#14 (status remarks, reports, analysis or statements, not actions), #17/#18 (second-hand). Original note follows. Cross-section bans followed (brief): #9 Pickle AI 대리권 (marketing 11-29), #16 Amazon AI toys removal (gadgets 12-03 + politics 11-25 NY ban). Dropped as follow-up/commentary with no new action: #4 Axios NSA scramble (reported pause request/model gatekeeping, no directive; follows 12-06 BBC crypto story), #14 Blanche/DOJ Huang (TV statement; follows 12-03 subpoenas / 12-04 testimony), #13 Kennedy-Lutnick (senator statement, no bill; follows 11-16 Congress export-rules), #3 MATCH Act may slip (status remark; follows 12-01 chip-bill story), #7 Yonhap AI-cheating rules analysis (commentary; kept #8 as the single exam-cheating pick). Dropped as second-hand/unverified: #17 Wisevoter NY DFS, #18 Daily Voice of Asia EU probes, #12 the420 India paper delay (no document), #10 IBN AI반도체 진흥법 (off-list, bill not verified on assembly DB)."
   }
 }

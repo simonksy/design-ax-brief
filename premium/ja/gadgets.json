@@ -14895,6 +14895,163 @@
           "x": "Snapdragon 8 Elite Extreme Gen 6は最大30-billion パラメーターのMixture-Of-Experts AIモデルに対応しており、100-billion-parameter モデルを妥当な性能と効率で動かせるコプロセッサーは大きなアップグレードになり得る。"
         }
       ]
+    },
+    "gadgets/epipad-wrist-radar-trackpad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
+          "cap": "EpiPad"
+        },
+        {
+          "t": "p",
+          "x": "EpiPadという新しいデバイスは、前腕を使って機器を操作できるようにするものだとIEEE Spectrumが報じた。North Carolina State University(NCSU)の研究チームはこれを手首の近くに配置し、ミリ波の無線信号で前腕上の操作を検知する。"
+        },
+        {
+          "t": "p",
+          "x": "「腕時計の側面にある小さなレーダーチップで、前腕上の指の動き、使っている指の本数、押す強さまで判別できる」と、NCSUのコンピューターサイエンス助教授Chenhan Xu氏は述べた。センサーアレイに必要なのはベゼル側面の約4〜5mm だけだ。"
+        },
+        {
+          "t": "p",
+          "x": "EpiPadは、スマートウォッチ向けにマルチフィンガーと感圧の操作を実現する初のデバイスだとされる。「レーダーはミリ単位にも満たない皮膚の動きを捉えられる」と、同大学の博士課程学生Yuliang Fu氏は語った。"
+        },
+        {
+          "t": "p",
+          "x": "使用前には、ディープラーニングモデルを用いた約四分の較正が必要だ。20人のボランティアによる試験では、マルチフィンガーのジェスチャーを92%超、フォースタッチの強度を90%超の精度で読み取った。"
+        },
+        {
+          "t": "p",
+          "x": "袖のある服の上では信頼性が下がり、消費電力はスマートウォッチの画面の約半分だ。"
+        }
+      ]
+    },
+    "gadgets/pixelwatch-wearos71-gemini-widgets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Wear OS 7.1のソフトウェアアップデートで、Pixel Watchに二つの新機能が加わる。PixelスマホでPixel Watchのロックを解除できるようになり、さらに欲しいウィジェットを普通の文章で説明するだけで自由に作成できる。"
+        },
+        {
+          "t": "p",
+          "x": "スマホでのロック解除には超広帯域(UWB)への対応が必要で、ウォッチは接続中のスマホから五フィート以内になければならない。対象スマホはPixel 8 Pro、Pixel 8 XL、Pixel 8 Fold以降、対象ウォッチはPixel Watch 3、4、5だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Wear OS 7.1では、Pixel Watchのユーザーが普通の文章で説明するだけでウィジェットを作れる。ウォッチはインターネットに接続され、Googleアカウントにサインインしている必要がある。メールなどの個人情報を表示するには、PixelスマホでWorkspaceをGeminiに接続し、Pixel WatchでGeminiをデフォルトのアシスタントに設定しなければならない。"
+        },
+        {
+          "t": "p",
+          "x": "デフォルトのウィジェットを長押しし、最後の位置までスワイプして「Add new」と「Create」を選び、ウィジェットにさせたいことを入力するか話しかけてから「Add to watch」を選ぶ。"
+        },
+        {
+          "t": "p",
+          "x": "アップデートは今後数週間かけて配信され、時期は通信事業者や端末によって異なる。"
+        }
+      ]
+    },
+    "gadgets/lg-cloid-bipedal-ces2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "LGは、CES 2027でCLOiDロボット初の二足歩行版を披露すると認めた。同じイベントで車輪型の家事支援ロボットを発表してから一年後となる。"
+        },
+        {
+          "t": "p",
+          "x": "ライバルのSamsungもCESで独自のヒューマノイドを披露する準備を進めていると報じられる中での発表だ。今年初めにNvidiaの協力を取り付けたLGは、幅広いコネクテッド家電のエコシステムという潜在的な強みをすでに持っている。"
+        },
+        {
+          "t": "p",
+          "x": "LGは2026年1月にCLOiDを発表した際、洗濯物をたたみ、朝食を用意し、LGのThinQプラットフォームを通じてコネクテッド家電を連携させる家事アシスタントを構想していた。LGは二足歩行版がこうした家事能力を引き継ぐかどうかを確認していない。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "LGは8月、次期二足歩行ヒューマノイドに、ロボットが物理的な作業を学習・実行するのを助けるAI基盤モデルであるNvidiaのIsaac GR00Tを採用すると発表した。またTennessee工場の洗濯機生産ラインで車輪型CLOiDロボットを試験する計画もある。"
+        },
+        {
+          "t": "p",
+          "x": "LGは、消費者が実際にCLOiDを購入できる時期をまだ発表していない。"
+        }
+      ]
+    },
+    "gadgets/baseus-u2pro-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
+          "cap": "屋外に設置したBaseus U2 Pro 3K Dual-Lens Solar Outdoor Security Cameraとソーラーパネル"
+        },
+        {
+          "t": "p",
+          "x": "Baseus U2 Proは、上部に130度の固定3K カメラ、下部に360度のパン・チルトが可能な電動3K カメラを備え、動きを追うスポットライトとソーラーパネルによる給電も加えている。"
+        },
+        {
+          "t": "p",
+          "x": "SpotTrackスポットライトは、デュアルPIR センサーとオンボードのAI検知を組み合わせ、動く人物を光で追う。人物・ペット・車両の検知通知に加え、U2 ProはオンボードAIによる顔認識も搭載するが、まだBeta段階のこの機能は100%正確ではない。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
+          "cap": "顔認識を示すアプリのスクリーンショット"
+        },
+        {
+          "t": "p",
+          "x": "Baseusは最大512GB のMicroSDカードへのAES・RSA暗号化付きローカル保存に対応し、最新のAI機能を使うのに追加料金は不要だ。Baseusはソーラーなしで150日のバッテリー寿命をうたうが、レビュアーはその半分程度と見積もる。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
+          "cap": "ナイトビジョン映像を示すアプリの画面"
+        },
+        {
+          "t": "p",
+          "x": "ナイトビジョンは特に優秀だが、セットアップは簡単とは言えず、Wi-Fi接続にも改善の余地がある。約£139で月額サブスクリプションも不要なため、非常にお買い得だ。"
+        }
+      ]
+    },
+    "gadgets/chamberlain-myq-ai-terms": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "LiftMaster、MyQ、Chamberlainの各ブランドを通じて米国のガレージドア開閉装置の大多数を手がけるChamberlain Groupは、2027年1月6日に利用規約を全面改定する。これにより、MyQスマートホーム機器が扱う映像を含むあらゆるデータに対し、完全で制約のない永続的なアクセス権を自らに与えるとみられる。"
+        },
+        {
+          "t": "p",
+          "x": "ユーザーはすべてのコンテンツ（Content）について、CGに「非独占的、全世界的、ロイヤリティフリー、永続的、取消不能で、自由にサブライセンス可能かつ自由に譲渡可能な権利およびライセンス」を付与する。文書からは、Chamberlainがユーザーの映像をAIの学習に使い始めることがうかがえる。CGは特定の映像コンテンツをAIモデルの学習に使うかどうかを選ぶ「機能を提供する場合がある」とし、AI処理機能（AI Processing Features）を無効にしても「本規約に基づき付与したライセンスが取り消されたり、その他の影響を受けたりすることはない」としている。"
+        },
+        {
+          "t": "p",
+          "x": "新たなAI機能には、Video Search、AI-generatedキャプション付きのDescriptive Notifications、そしてAnomaly Detectionがある。Anomaly Detectionは「AIと機械学習を用いて、ユーザーと世帯員が帰宅・外出するタイミングのパターンの認識を試みる」。仲裁手続きも今後は非公開となる。"
+        },
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "新規約に関するChamberlainのメール要約"
+        },
+        {
+          "t": "p",
+          "x": "12月4日更新：Chamberlainは「AI機能の改善に協力したい顧客はオプトインでき、その場合、当社はそのデータをその目的に使用する。顧客はいつでもオプトアウトできる」と述べた。The Vergeは、これが永続的かつ取消不能なライセンスとどう整合するのかは明らかでないと指摘している。"
+        }
+      ]
     }
   }
 }

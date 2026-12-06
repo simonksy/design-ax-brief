@@ -13234,6 +13234,129 @@
           "x": "チェ・ヨンジン文化体育観光部著作権政策官は「文化体育観光部は今後も政府と民間が協力し、書籍の大量購入・スキャンを含むAI著作権問題に国際社会が共同で対応できるよう、引き続き努力していく」と述べた。"
         }
       ]
+    },
+    "books/orelien-quebec-transparence": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
+          "cap": "2026年11月26日、モントリオール・ブックフェア(Salon du livre de Montréal)でのIAに関する円卓会議。- Photo SL"
+        },
+        {
+          "t": "p",
+          "x": "訴訟の増加、新たな契約条項、研究プロジェクト、提言活動、業界間の協議……。ケベック(Québec)では、テリソン・オレリアン(Thélyson Orélien)をめぐるスキャンダルを機に、出版業界がIAの問題に本腰を入れて取り組み始めた。11月25日から29日まで開かれたモントリオール・ブックフェア(Salon du livre de Montréal)の複数の催しがそれを示した。"
+        },
+        {
+          "t": "p",
+          "x": "「IAが悪者扱いされていることで、対話が欠けている」と、出版関係者16人に聞き取りを行ったエミリー・ルサージュ(Émilie Lesage、INRS)は説明する。「編集者は原稿がIAで書かれたのではないかと常に考え、著者は自分の原稿がPangramにかけられるのではないかと考える」"
+        },
+        {
+          "t": "p",
+          "x": "広く共有されている要求は透明性であり、2026年9月23日に提出され、Anel、Copibec、REFC、Uneqが共同署名した意見書「IAにおけるさらなる透明性に向けて(Vers une plus grande transparence en matière d'IA)」がそれを掲げている。著作権とIAに関する訴訟は米国(États-Unis)で150件、カナダ側で十数件に達し、出版社は投稿される原稿やイラストにおけるIAの使用を規定し始めている。"
+        }
+      ]
+    },
+    "books/donga-sinchun-ai-traces": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135150990.5.jpg",
+          "cap": "3日、ソウル鍾路区の東亜メディアセンターで開かれた「2027 東亜日報新春文芸」の予選で、応募作に目を通す審査員たち。ヤン・フェソン記者"
+        },
+        {
+          "t": "p",
+          "x": "3日、ソウル鍾路区の東亜メディアセンターで「2027 東亜日報新春文芸」の予選が行われた。今年は9部門に計8317編の応募があった。審査員らは、題材が一段と広がり、視点も若く新鮮になった一方で、記憶に残る一節や作家ならではの個性が際立つ作品は少なかったと評価した。"
+        },
+        {
+          "t": "p",
+          "x": "短編小説の審査では、一部の応募作がAIを経たような印象を受けたとの意見も出た。小説家のキム・ソンジュン氏は「読みやすく滑らかだが、いくつかの作品はAIを強く感じた」とし、「葛藤より和解が強調され、最後の文章がどれも温かく、『フォトショップ加工』をしたようだった」と述べた。小説家のアン・ボユン氏は「すべてをAIのせいだと決めつけることはできないが、十分に熟考せずに書いたのは確かなようだ」と語った。"
+        },
+        {
+          "t": "p",
+          "x": "キム・ソンジュン氏は「AIは個性を持ちにくく、個性のない作品は当選にあまり有利ではない」とし、「文体は装飾ではなく世界観であり、今後は文体とスタイルがより重要になるだろう」と提言した。当選作は東亜日報の来年1月1日付紙面に掲載される。"
+        }
+      ]
+    },
+    "books/stm-scholarly-alttext-guide": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "STM AssociationのAlt Text Task & Finish Groupが「Alternative Text Writing Guide for Scientific and Scholarly Images」を公開した。15の上位カテゴリーと123の画像タイプからなる分類体系に、例、執筆手順、alt textのサンプルを加えたもので、出版社、著者、サービス事業者が任意で使える出発点として提供される。"
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/GoldenGateBridge-1024x683.jpg",
+          "cap": "Golden Gate Bridge、カリフォルニア州San Francisco。Library of Congress。パブリックドメイン。"
+        },
+        {
+          "t": "p",
+          "x": "KnowledgeWorks Global Ltd.(KGL)はこの指針を画像ごとのプロンプトに落とし込んで説明文の草案を生成し、同社の専門家とSTMのレビュアーが評価した。KGLが記録したレビューは100例で、複雑な画像97点と単純な画像三点からなる。"
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/500px-Antarctica.svg_.png",
+          "cap": "地理地図の例。SVGファイル、Wikimediaで入手可能。パブリックドメイン。"
+        },
+        {
+          "t": "p",
+          "x": "KGLによると、予備的な反復試験で、STMの分類体系と執筆指針をプロンプト改善とあわせて取り入れた結果、alt-textの精度が15%-20%向上した。そのため、指針単独の寄与は他の要因と切り分けられない。人によるレビューは依然として中心にあり、今回はalt-textの完全自動生成を実証したものではない。"
+        }
+      ]
+    },
+    "books/youtube-voice-likeness-detection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-38.jpg",
+          "cap": "ヒーロー画像:YouTube Official Blog、2026年12月5日撮影のスクリーンショット。"
+        },
+        {
+          "t": "p",
+          "x": "YouTubeはアップロード動画を対象に、歌手の声をAIで複製したものの検出を始め、完全にAIで作られた(AI-made)楽曲を、サブスクリプションからアーティストに支払われる分配金の対象から外している。声優にとってより大きなニュースはヘルプページにある。YouTubeは一部の人が話し声のサンプルも録音できるようにし始めたという。"
+        },
+        {
+          "t": "p",
+          "x": "「一部のユーザーは今後、肖像検出(likeness detection)の設定時に話し声のサンプルを録音できるようになる」と告知は述べる。「この機能の展開を進める中で、近いうちに、あなたの話し声が検出された動画が表示され始める可能性がある」"
+        },
+        {
+          "t": "video",
+          "yt": "UcZth960DqM"
+        },
+        {
+          "t": "p",
+          "x": "歌声のツールはオプトイン方式だ。このツールは「参加アーティストの声を模したAI生成(AI-generated)コンテンツをYouTube上で自動的にスキャン」し、削除を申請するかどうかはアーティストが選ぶ。最初に名を連ねたアーティストはDaddy Yankeeだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/help-crop.jpg",
+          "cap": "2026年12月5日時点のYouTube Helpの肖像検出ページ。スクリーンショット:support.google.com"
+        },
+        {
+          "t": "p",
+          "x": "YouTubeチャンネルを持つナレーター、CM声優、アニメ声優は、近く自分の声のサンプルをYouTubeに提供できるようになるかもしれない。YouTubeは「一部のユーザー」が誰なのか、一致をどう判定するのか、いつ全員が使えるようになるのかを明らかにしていない。"
+        }
+      ]
+    },
+    "books/wagner-buchhandlung-google-ki": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ユッカーミュンデの書店主ホルガー・ブラントシュテットは、自分のヴァーグナー書店（Wagner-Buchhandlung）が年末で閉店するらしいと客から聞かされた。まったくの事実無根である。ノルトクーリア紙（Nordkurier）によると、この情報はGoogleのAI回答（KI-Antwort）から出たものだった。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+          "cap": "ホルガー・ブラントシュテット © Roland Köhler Christianenhof / Uckermark"
+        },
+        {
+          "t": "p",
+          "x": "ブラントシュテットはヴァーグナー書店の店主として25周年を祝ったばかりだった。そこへ客の一人が閉店の噂について尋ねてきたと、ノルトクーリア紙のフランク・ヴィルヘルムが伝えている。書店主はすぐにインターネットで調べた。Googleが使うAIは確かに、経営上の理由と後継者探しの失敗により2026年末で閉店すると示していた。2027年1月に閉店セールを行うという記述もあった。"
+        },
+        {
+          "t": "p",
+          "x": "ノルトクーリア紙によると、ブラントシュテットは常連客向けの月刊レターに「Alles falsch!（すべて誤りだ！）」と書いた。AIは、本当に年末で閉店するメーアスブルクの書店のインスタグラム投稿（Instagram-Post）と、彼の周年に関する記事を参照していたという。ブラントシュテットはフェイスブックのページ（Facebook-Seite）でも噂を否定した。効果はあった。AIはこの情報を取り込み、閉店の話をもう示さなくなったという。"
+        }
+      ]
     }
   }
 }

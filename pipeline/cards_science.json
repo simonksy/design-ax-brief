@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "science",
   "cards": [
     {
-      "id": "openai-poincare-4d",
+      "id": "atlas-qcd-instantons",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "OpenAI, AI로 4D\nPoincaré 추측 반증",
-      "body": "OpenAI가 4D Poincaré 추측을 반증했다지만 검증은 이제 시작이다.",
-      "mini_headline": "OpenAI의 4D Poincaré 주장",
+      "headline": "CERN ATLAS가 본\n50년 묵은 인스턴톤 흔적",
+      "body": "신경망이 궤적이 고르게 퍼진 충돌 초과분을 찾아 QCD 인스턴톤 첫 단서를 잡았다.",
+      "mini_headline": "ATLAS, 인스턴톤을 엿보다",
       "tool": "Science",
-      "source": "Nature (news)",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "source": "Live Science",
+      "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -19,547 +19,345 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-            "cap": "OpenAI의 인공지능 모델은 어떤 꺾임도 생기지 않게 서로 대응시킬 수는 없는 4D 공간을 무한히 많이 구성했다"
+            "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
           },
           {
             "t": "p",
-            "x": "OpenAI는 12월 4일 일반화된 Poincaré 추측이 거짓임을 증명했다고 발표했다. 4차원 구가 존재하는 서로 다른 방식이 무한히 많다는 것을 보였다는 설명이다. AI 모델이 모양은 구이지만 꺾임 없이는 서로 대응시킬 수 없는 4D 공간을 무한히 많이 구성했다. 사실로 확인되면 이 증명은 한 세기 넘게 이어진 이야기에 마침표를 찍는다."
+            "x": "대형강입자충돌기(LHC) 물리학자들이 약 50년 전 예측된 양자 현상인 인스턴톤의 첫 단서를 잡았을지도 모른다. 인스턴톤은 입자가 아니다. 강한 핵력의 장에서 잠깐 터져 나오는 활동이다. 입자 충돌 중에 인스턴톤이 생기면 둥글고 독특한 모양의 입자 분출이 남아야 한다."
           },
           {
             "t": "p",
-            "x": "결과는 alphaXiv에 올린 주 프리프린트를 포함해 원고 여섯 편으로 공개됐고, 아직 독립적인 검증을 거치지 않았다. University of Hamburg의 Paul Wedrich는 “이제 막 세부 내용을 들여다보기 시작했다”고 말하며, 구성 가운데 하나는 형식 언어 Lean으로 검증된 것으로 보인다고 덧붙였다."
+            "x": "\"인스턴톤은 장이 양자 터널링으로 그 장벽을 통과하는 방식을 설명한다\"고 ATLAS 협력단 소속인 본 대학교의 Matthias Schott는 말했다. 연구는 11월 17일 arXiv에 올라왔고 아직 동료 심사를 거치지 않았다. 분석 대상은 2015년에 기록된 양성자 충돌이다."
           },
-          {
-            "t": "p",
-            "x": "한 논문은 무한한 공간족을 만들고 각 공간을 표준 4D 구에 대응시킬 수 있음을 증명한 뒤, Khovanov 호몰로지로 이들이 평범한 구가 아님을 보인다. Stanford의 Ciprian Manolescu는 새 아이디어에 “설렌다”고 말한다. Nature 취재에 따르면 Anthropic 소속 수학자 Levent Alpöge도 비슷한 결과를 얻었지만 온라인에 공개하지 않기로 했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "OpenAI says AI overturned\nthe 4D Poincaré conjecture",
-          "body": "OpenAI says a model overturned the smooth 4D Poincaré conjecture, though topologists have only begun to verify it.",
-          "mini_headline": "OpenAI's 4D Poincaré claim",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-                "cap": "An OpenAI artificial intelligence model constructed infinitely many 4D spaces that cannot be mapped onto one another without developing any kinks"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI announced on 4 December that it had proven the generalized Poincaré conjecture to be false. It says it has shown that there are infinite distinct ways for a four-dimensional sphere to exist: its AI model constructed infinitely many 4D spaces that, although spherical in shape, cannot be mapped onto one another without developing any kinks. If confirmed, the proof would close a saga that lasted more than a century."
-              },
-              {
-                "t": "p",
-                "x": "The findings were posted as six manuscripts, with a lead preprint on alphaXiv, and are yet to be independently verified. “We've just started to look at the details,” says Paul Wedrich of the University of Hamburg, adding that one of the constructions appeared to have been verified in the formal language Lean."
-              },
-              {
-                "t": "p",
-                "x": "One paper builds an infinite family of spaces, proves each can be mapped onto a standard 4D sphere, then uses Khovanov homology to show they are not ordinary spheres. Stanford’s Ciprian Manolescu says he is “excited” by the new ideas. Nature has learned that Levent Alpöge, a mathematician at Anthropic, obtained similar results but opted not to post them online."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "OpenAI, AI로 4D\nPoincaré 추측 반증",
-          "body": "OpenAI가 4D Poincaré 추측을 반증했다지만 검증은 이제 시작이다.",
-          "mini_headline": "OpenAI의 4D Poincaré 주장",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-                "cap": "OpenAI의 인공지능 모델은 어떤 꺾임도 생기지 않게 서로 대응시킬 수는 없는 4D 공간을 무한히 많이 구성했다"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI는 12월 4일 일반화된 Poincaré 추측이 거짓임을 증명했다고 발표했다. 4차원 구가 존재하는 서로 다른 방식이 무한히 많다는 것을 보였다는 설명이다. AI 모델이 모양은 구이지만 꺾임 없이는 서로 대응시킬 수 없는 4D 공간을 무한히 많이 구성했다. 사실로 확인되면 이 증명은 한 세기 넘게 이어진 이야기에 마침표를 찍는다."
-              },
-              {
-                "t": "p",
-                "x": "결과는 alphaXiv에 올린 주 프리프린트를 포함해 원고 여섯 편으로 공개됐고, 아직 독립적인 검증을 거치지 않았다. University of Hamburg의 Paul Wedrich는 “이제 막 세부 내용을 들여다보기 시작했다”고 말하며, 구성 가운데 하나는 형식 언어 Lean으로 검증된 것으로 보인다고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "한 논문은 무한한 공간족을 만들고 각 공간을 표준 4D 구에 대응시킬 수 있음을 증명한 뒤, Khovanov 호몰로지로 이들이 평범한 구가 아님을 보인다. Stanford의 Ciprian Manolescu는 새 아이디어에 “설렌다”고 말한다. Nature 취재에 따르면 Anthropic 소속 수학자 Levent Alpöge도 비슷한 결과를 얻었지만 온라인에 공개하지 않기로 했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "OpenAI、AIで4D\nPoincaré予想を覆す",
-          "body": "OpenAIは4D Poincaré予想を覆したと主張するが、検証は始まったばかりだ。",
-          "mini_headline": "OpenAIの4D Poincaré主張",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-                "cap": "OpenAIの人工知能モデルは、折れ目を一切生じさせずには互いに写し合えない4D空間を無限に構成した"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは12月4日、一般化されたPoincaré予想が偽であることを証明したと発表した。4次元球面の存在の仕方が無限に異なることを示したという。同社のAIモデルが、形は球面でありながら折れ目を生じさせずには互いに写し合えない4D空間を無限に構成した。確認されれば、この証明は一世紀以上続いた物語に幕を下ろすことになる。"
-              },
-              {
-                "t": "p",
-                "x": "成果はalphaXivに掲載された主要プレプリントを含む六本の原稿として公開され、まだ独立した検証は受けていない。University of HamburgのPaul Wedrichは「詳細を見始めたばかりだ」と述べ、構成の一つは形式言語Leanで検証済みのようだと付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "ある論文は無限個の空間族を構成し、それぞれが標準的な4D球面に写せることを証明したうえで、Khovanovホモロジーを用いてそれらが通常の球面ではないことを示す。StanfordのCiprian Manolescuは新しいアイデアに「興奮している」と語る。Natureの取材では、Anthropicの数学者Levent Alpögeも同様の結果を得たが、オンラインで公開しないことを選んだという。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "OpenAI称AI推翻\n4D Poincaré猜想",
-          "body": "OpenAI称模型推翻了光滑4D Poincaré猜想，但拓扑学家才刚开始验证。",
-          "mini_headline": "OpenAI的4D Poincaré主张",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-                "cap": "OpenAI的一个人工智能模型构造出无穷多个4D空间，它们无法在不产生任何扭结的情况下彼此映射"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI于12月4日宣布，已证明广义Poincaré猜想不成立。该公司称，已证明四维球面存在无穷多种不同的存在方式：其AI模型构造出无穷多个4D空间，这些空间虽呈球形，却无法在不产生扭结的情况下彼此映射。若得到确认，这一证明将为持续一个多世纪的传奇画上句号。"
-              },
-              {
-                "t": "p",
-                "x": "研究成果以六份手稿的形式发布，其中主预印本发布在alphaXiv上，尚未经过独立验证。University of Hamburg的Paul Wedrich表示：“我们才刚开始研究细节。”他补充说，其中一个构造似乎已在形式语言Lean中得到验证。"
-              },
-              {
-                "t": "p",
-                "x": "其中一篇论文构造了一个无穷空间族，证明每个空间都可映射到标准4D球面，再利用Khovanov同调证明它们并非普通球面。Stanford的Ciprian Manolescu说，他对这些新想法感到“兴奋”。Nature获悉，Anthropic的数学家Levent Alpöge也得到了类似结果，但选择不在网上发布。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "OpenAI dice que una AI refutó\nla conjetura de Poincaré en 4D",
-          "body": "OpenAI dice que un modelo refutó la conjetura suave de Poincaré en 4D, pero los topólogos apenas empiezan a revisarlo.",
-          "mini_headline": "La tesis de OpenAI sobre Poincaré en 4D",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-                "cap": "Un modelo de inteligencia artificial de OpenAI construyó infinitos espacios 4D que no pueden transformarse unos en otros sin que aparezca ningún pliegue"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI anunció el 4 de diciembre que había demostrado que la conjetura de Poincaré generalizada es falsa. Afirma haber mostrado que existen infinitas formas distintas de que exista una esfera de cuatro dimensiones: su modelo de AI construyó infinitos espacios 4D que, aunque tienen forma esférica, no pueden transformarse unos en otros sin que aparezca algún pliegue. Si se confirma, la demostración cerraría una saga de más de un siglo."
-              },
-              {
-                "t": "p",
-                "x": "Los resultados se publicaron en seis manuscritos, con un preprint principal en alphaXiv, y aún no se han verificado de forma independiente. «Apenas hemos empezado a mirar los detalles», dice Paul Wedrich, de la University of Hamburg, que añade que una de las construcciones parece haber sido verificada en el lenguaje formal Lean."
-              },
-              {
-                "t": "p",
-                "x": "Uno de los artículos construye una familia infinita de espacios, demuestra que cada uno puede transformarse en una esfera 4D estándar y luego usa la homología de Khovanov para mostrar que no son esferas ordinarias. Ciprian Manolescu, de Stanford, dice estar «entusiasmado» con las nuevas ideas. Nature ha sabido que Levent Alpöge, matemático de Anthropic, obtuvo resultados similares, pero optó por no publicarlos en línea."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "OpenAI, AI로 4D\nPoincaré 추측 반증",
-          "body": "OpenAI는 4D Poincaré 추측 반증을 주장했고 검증은 이제 시작됐다.",
-          "mini_headline": "OpenAI의 4D Poincaré 주장",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-                "cap": "OpenAI의 인공지능 모델은 어떤 꺾임도 생기지 않게 서로 대응시킬 수는 없는 4D 공간을 무한히 많이 구성했다"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI는 12월 4일 일반화된 Poincaré 추측이 거짓임을 증명했다고 발표했다. 4차원 구가 존재하는 서로 다른 방식이 무한히 많다는 것을 보였다는 설명이다. AI 모델이 모양은 구이지만 꺾임 없이는 서로 대응시킬 수 없는 4D 공간을 무한히 많이 구성했다. 사실로 확인되면 이 증명은 한 세기 넘게 이어진 이야기에 마침표를 찍는다."
-              },
-              {
-                "t": "p",
-                "x": "결과는 alphaXiv에 올린 주 프리프린트를 포함해 원고 여섯 편으로 공개됐고, 아직 독립적인 검증을 거치지 않았다. University of Hamburg의 Paul Wedrich는 “이제 막 세부 내용을 들여다보기 시작했다”고 말하며, 구성 가운데 하나는 형식 언어 Lean으로 검증된 것으로 보인다고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "한 논문은 무한한 공간족을 만들고 각 공간을 표준 4D 구에 대응시킬 수 있음을 증명한 뒤, Khovanov 호몰로지로 이들이 평범한 구가 아님을 보인다. Stanford의 Ciprian Manolescu는 새 아이디어에 “설렌다”고 말한다. Nature 취재에 따르면 Anthropic 소속 수학자 Levent Alpöge도 비슷한 결과를 얻었지만 온라인에 공개하지 않기로 했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "OpenAI、AIで4D\nPoincaré予想を覆す",
-          "body": "OpenAIは4D Poincaré予想を覆したと主張するが、検証は始まったばかりだ。",
-          "mini_headline": "OpenAIの4D Poincaré主張",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-                "cap": "OpenAIの人工知能モデルは、折れ目を一切生じさせずには互いに写し合えない4D空間を無限に構成した"
-              },
-              {
-                "t": "p",
-                "x": "OpenAIは12月4日、一般化されたPoincaré予想が偽であることを証明したと発表した。4次元球面の存在の仕方が無限に異なることを示したという。同社のAIモデルが、形は球面でありながら折れ目を生じさせずには互いに写し合えない4D空間を無限に構成した。確認されれば、この証明は一世紀以上続いた物語に幕を下ろすことになる。"
-              },
-              {
-                "t": "p",
-                "x": "成果はalphaXivに掲載された主要プレプリントを含む六本の原稿として公開され、まだ独立した検証は受けていない。University of HamburgのPaul Wedrichは「詳細を見始めたばかりだ」と述べ、構成の一つは形式言語Leanで検証済みのようだと付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "ある論文は無限個の空間族を構成し、それぞれが標準的な4D球面に写せることを証明したうえで、Khovanovホモロジーを用いてそれらが通常の球面ではないことを示す。StanfordのCiprian Manolescuは新しいアイデアに「興奮している」と語る。Natureの取材では、Anthropicの数学者Levent Alpögeも同様の結果を得たが、オンラインで公開しないことを選んだという。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "OpenAI称AI推翻\n4D Poincaré猜想",
-          "body": "OpenAI称模型推翻了光滑4D Poincaré猜想，但拓扑学家才刚开始验证。",
-          "mini_headline": "OpenAI的4D Poincaré主张",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-                "cap": "OpenAI的一个人工智能模型构造出无穷多个4D空间，它们无法在不产生任何扭结的情况下彼此映射"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI于12月4日宣布，已证明广义Poincaré猜想不成立。该公司称，已证明四维球面存在无穷多种不同的存在方式：其AI模型构造出无穷多个4D空间，这些空间虽呈球形，却无法在不产生扭结的情况下彼此映射。若得到确认，这一证明将为持续一个多世纪的传奇画上句号。"
-              },
-              {
-                "t": "p",
-                "x": "研究成果以六份手稿的形式发布，其中主预印本发布在alphaXiv上，尚未经过独立验证。University of Hamburg的Paul Wedrich表示：“我们才刚开始研究细节。”他补充说，其中一个构造似乎已在形式语言Lean中得到验证。"
-              },
-              {
-                "t": "p",
-                "x": "其中一篇论文构造了一个无穷空间族，证明每个空间都可映射到标准4D球面，再利用Khovanov同调证明它们并非普通球面。Stanford的Ciprian Manolescu说，他对这些新想法感到“兴奋”。Nature获悉，Anthropic的数学家Levent Alpöge也得到了类似结果，但选择不在网上发布。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "OpenAI dice que una AI refutó\nla conjetura de Poincaré en 4D",
-          "body": "OpenAI dice que un modelo refutó la conjetura suave de Poincaré en 4D, pero los topólogos apenas empiezan a revisarlo.",
-          "mini_headline": "La tesis de OpenAI sobre Poincaré en 4D",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-                "cap": "Un modelo de inteligencia artificial de OpenAI construyó infinitos espacios 4D que no pueden transformarse unos en otros sin que aparezca ningún pliegue"
-              },
-              {
-                "t": "p",
-                "x": "OpenAI anunció el 4 de diciembre que había demostrado que la conjetura de Poincaré generalizada es falsa. Afirma haber mostrado que existen infinitas formas distintas de que exista una esfera de cuatro dimensiones: su modelo de AI construyó infinitos espacios 4D que, aunque tienen forma esférica, no pueden transformarse unos en otros sin que aparezca algún pliegue. Si se confirma, la demostración cerraría una saga de más de un siglo."
-              },
-              {
-                "t": "p",
-                "x": "Los resultados se publicaron en seis manuscritos, con un preprint principal en alphaXiv, y aún no se han verificado de forma independiente. «Apenas hemos empezado a mirar los detalles», dice Paul Wedrich, de la University of Hamburg, que añade que una de las construcciones parece haber sido verificada en el lenguaje formal Lean."
-              },
-              {
-                "t": "p",
-                "x": "Uno de los artículos construye una familia infinita de espacios, demuestra que cada uno puede transformarse en una esfera 4D estándar y luego usa la homología de Khovanov para mostrar que no son esferas ordinarias. Ciprian Manolescu, de Stanford, dice estar «entusiasmado» con las nuevas ideas. Nature ha sabido que Levent Alpöge, matemático de Anthropic, obtuvo resultados similares, pero optó por no publicarlos en línea."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "sciam-dwarf-planet-llm",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "아마추어와 AI가\n숨은 왜행성 후보 발견",
-      "body": "엔지니어들이 Claude로 관측 데이터를 뒤져 미확인 왜행성 후보를 찾았다.",
-      "mini_headline": "AI가 찾은 왜행성 후보",
-      "tool": "Science",
-      "source": "Scientific American",
-      "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
-      "accent": "#3b6bff",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
           {
             "t": "img",
-            "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-            "cap": "태양계 바깥을 떠도는 어두운 왜행성 상상도."
+            "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+            "cap": "인스턴톤 후보 사건을 시각화한 모습. 재구성된 하전 입자 궤적 12개로 이뤄졌다."
           },
           {
             "t": "p",
-            "x": "Anthropic의 Claude를 쓴 아마추어 천문학자들이 공개 망원경 이미지 아카이브에서 왜행성일 수 있는 천체를 찾았다고 밝혔다. 소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor, AI 연구자 Will DePue가 2025년 4월과 5월의 초기 Vera C. Rubin Observatory 데이터에서 이 후보를 발견했다."
+            "x": "\"하전 입자가 남긴 궤적과 신경망을 이용해 평범한 충돌 속에서 그 패턴을 골라냈다\"고 Schott는 말했다. 신경망은 컴퓨터 시뮬레이션으로 훈련했고, 궤적의 다섯 가지 특징으로 충돌 하나하나를 평가했다. 연구팀이 집계한 충돌은 32,789건으로 평범한 충돌만 가정한 추정치보다 약 4,000건 많았다. 초과 폭은 3.5시그마다. 발견을 선언하는 기준인 5시그마에는 못 미친다."
           },
           {
             "t": "p",
-            "x": "연구팀은 상용 AI 모델로 코드를 짜 은하면 근처 붐비는 영역에서 느리게 움직이는 천체를 찾았다. 가능한 궤도 약 500억 개를 이전 관측의 보관 이미지와 맞춰 보며 검출도 확인했다. Rubin의 Mario Jurić는 데이터를 Rubin 검증 시스템에 돌려 본 뒤 이 천체가 실재할 가능성이 높다고 말한다."
-          },
-          {
-            "t": "p",
-            "x": "밝기로 추정한 지름은 약 590킬로미터이고, 궤도는 태양에서 천문단위로 32에서 79 사이에 걸친다. 국제천문연맹의 공식 인정은 아직 받지 못했다. Harvard의 Matthew Holman은 Claude가 자신이 만든 오픈소스 도구를 썼을 것이라고 본다."
+            "x": "\"QCD 인스턴톤의 단서이지만 해석에는 여전히 신중하다\"고 Schott는 말했다. 평범한 충돌도 아주 비슷한 분출을 만들 수 있다. 초과가 어디서 왔는지는 더 많은 데이터와 더 나은 모형으로 검증해야 한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Amateurs and AI spot a\npossible hidden dwarf planet",
-          "body": "A software engineer's team used Claude to sift survey data and found a dwarf planet candidate awaiting confirmation.",
-          "mini_headline": "AI helps spot a dwarf planet",
+          "headline": "CERN's ATLAS sees first hints\nof 50-year-old instantons",
+          "body": "A neural network found an excess of collisions with evenly spread tracks, the first hint of QCD instantons.",
+          "mini_headline": "ATLAS glimpses instantons",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-                "cap": "This artist’s concept shows a shadowy dwarf planet adrift in the outer reaches of the solar system."
+                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Amateur astronomers using Anthropic’s Claude say they’ve found a potential dwarf planet in public archives of telescope images. Software engineers Joshua Wolk and Luke Farritor, working with AI researcher Will DePue, discovered the candidate in early Vera C. Rubin Observatory data from April and May 2025."
+                "x": "Physicists working at the Large Hadron Collider (LHC) may have caught the first hint of instantons, quantum events predicted about 50 years ago. An instanton is not a particle; it's a fleeting burst of activity in the field of the strong nuclear force. If one occurs during a particle collision, it should leave behind a distinctive, round spray of particles."
               },
               {
                 "t": "p",
-                "x": "The team used the commercial AI models to write code to search the data for slow-moving objects in a crowded region near the galactic plane, then confirmed the detection by matching roughly 50 billion potential orbits to archived images from earlier surveys. Rubin’s Mario Jurić ran the data through Rubin’s verification systems and says the object is probably real."
+                "x": "\"An instanton describes how a field can pass through that barrier by quantum tunneling,\" said Matthias Schott of the University of Bonn, a member of the ATLAS collaboration. The study, posted to arXiv Nov. 17 and not yet peer-reviewed, analyzed proton collisions recorded in 2015."
               },
-              {
-                "t": "p",
-                "x": "Judging from its brightness, it is about 590 kilometers across, and its orbit ranges between 32 and 79 astronomical units from the sun. It has yet to be formally recognized by the International Astronomical Union. Harvard’s Matthew Holman says Claude likely used open-source tools he built himself."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "アマチュアとAIが\n隠れた準惑星候補を発見",
-          "body": "ソフトウェア技術者のチームがClaudeでデータを調べ、確認待ちの準惑星候補を見つけた。",
-          "mini_headline": "AIが準惑星候補を発見",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-                "cap": "太陽系の外縁を漂う暗い準惑星の想像図。"
+                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+                "cap": "A visualization of a candidate instanton event, consisting of 12 reconstructed charged-particle tracks."
               },
               {
                 "t": "p",
-                "x": "AnthropicのClaudeを使うアマチュア天文家たちが、公開されている望遠鏡画像のアーカイブから準惑星の可能性がある天体を見つけたと発表した。ソフトウェア技術者のJoshua WolkとLuke Farritorは、AI研究者Will DePueと協力し、2025年4月と5月のVera C. Rubin Observatoryの初期データからこの候補を発見した。"
+                "x": "\"We used the tracks left by charged particles and a neural network to help pick out that pattern from ordinary collisions,\" Schott said. The neural network, trained on computer simulations, rated each collision on five features of its tracks. The team counted 32,789 collisions, roughly 4,000 more than its estimate for ordinary collisions alone — an excess of 3.5 sigma, short of the 5 sigma needed for a discovery."
               },
               {
                 "t": "p",
-                "x": "チームは商用AIモデルにコードを書かせ、銀河面近くの混み合った領域で動きの遅い天体をデータから探した。さらに約500億通りの軌道候補を過去の観測のアーカイブ画像と照合し、検出を確認した。RubinのMario JurićはデータをRubinの検証システムにかけ、天体はおそらく本物だと述べる。"
-              },
-              {
-                "t": "p",
-                "x": "明るさから判断すると直径は約590キロメートルで、軌道は太陽から32〜79天文単位の範囲にある。国際天文学連合による正式な認定はまだ受けていない。HarvardのMatthew Holmanは、Claudeは自身が作ったオープンソースのツールを使った可能性が高いと話す。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "业余爱好者与AI\n发现疑似隐藏矮行星",
-          "body": "一名软件工程师的团队用Claude筛查巡天数据，发现一颗待确认的矮行星候选体。",
-          "mini_headline": "AI助力发现矮行星",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-                "cap": "艺术家构想图：一颗昏暗的矮行星漂浮在太阳系外缘。"
-              },
-              {
-                "t": "p",
-                "x": "使用Anthropic旗下Claude的业余天文学家称，他们在公开的望远镜图像档案中发现了一颗可能的矮行星。软件工程师Joshua Wolk和Luke Farritor与AI研究员Will DePue合作，在Vera C. Rubin Observatory于2025年4月和5月获得的早期数据中发现了这颗候选天体。"
-              },
-              {
-                "t": "p",
-                "x": "团队利用商用AI模型编写代码，在银河面附近一片拥挤区域的数据中搜索缓慢移动的天体，随后将约500亿条可能轨道与早期巡天的存档图像进行比对，确认了这一探测结果。Rubin的Mario Jurić用Rubin的验证系统处理了这些数据，并表示该天体很可能真实存在。"
-              },
-              {
-                "t": "p",
-                "x": "根据亮度判断，它的直径约590公里，轨道距太阳32至79个天文单位。它尚未获得国际天文学联合会的正式认定。Harvard的Matthew Holman表示，Claude很可能使用了他本人开发的开源工具。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Aficionados y una AI detectan\nun posible planeta enano oculto",
-          "body": "El equipo de un ingeniero de software usó Claude para revisar datos y halló un candidato a planeta enano sin confirmar.",
-          "mini_headline": "La AI ayuda a hallar un planeta enano",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-                "cap": "Esta recreación artística muestra un oscuro planeta enano a la deriva en los confines del sistema solar."
-              },
-              {
-                "t": "p",
-                "x": "Unos astrónomos aficionados que usan Claude, de Anthropic, afirman haber encontrado un posible planeta enano en archivos públicos de imágenes de telescopio. Los ingenieros de software Joshua Wolk y Luke Farritor, junto con el investigador de AI Will DePue, descubrieron el candidato en datos iniciales del Vera C. Rubin Observatory de abril y mayo de 2025."
-              },
-              {
-                "t": "p",
-                "x": "El equipo usó los modelos comerciales de AI para escribir código que buscara en los datos objetos de movimiento lento en una región concurrida cerca del plano galáctico, y luego confirmó la detección cotejando unos 50 mil millones de órbitas posibles con imágenes archivadas de sondeos anteriores. Mario Jurić, de Rubin, pasó los datos por los sistemas de verificación de Rubin y afirma que el objeto probablemente es real."
-              },
-              {
-                "t": "p",
-                "x": "A juzgar por su brillo, mide unos 590 kilómetros de diámetro, y su órbita oscila entre 32 y 79 unidades astronómicas del Sol. La Unión Astronómica Internacional aún no lo ha reconocido formalmente. Matthew Holman, de Harvard, dice que Claude probablemente usó herramientas de código abierto que él mismo creó."
+                "x": "\"It's a hint of QCD instantons, but we are still careful with the interpretation,\" Schott said. Ordinary collisions can produce very similar sprays; more data and better models will test what caused the excess."
               }
             ]
           }
         },
         "ko": {
-          "headline": "아마추어와 AI가\n숨은 왜행성 후보 발견",
-          "body": "엔지니어들이 Claude로 관측 데이터를 뒤져 미확인 왜행성 후보를 찾았다.",
-          "mini_headline": "AI가 찾은 왜행성 후보",
+          "headline": "CERN ATLAS가 본\n50년 묵은 인스턴톤 흔적",
+          "body": "신경망이 궤적이 고르게 퍼진 충돌 초과분을 찾아 QCD 인스턴톤 첫 단서를 잡았다.",
+          "mini_headline": "ATLAS, 인스턴톤을 엿보다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-                "cap": "태양계 바깥을 떠도는 어두운 왜행성 상상도."
+                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Anthropic의 Claude를 쓴 아마추어 천문학자들이 공개 망원경 이미지 아카이브에서 왜행성일 수 있는 천체를 찾았다고 밝혔다. 소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor, AI 연구자 Will DePue가 2025년 4월과 5월의 초기 Vera C. Rubin Observatory 데이터에서 이 후보를 발견했다."
+                "x": "대형강입자충돌기(LHC) 물리학자들이 약 50년 전 예측된 양자 현상인 인스턴톤의 첫 단서를 잡았을지도 모른다. 인스턴톤은 입자가 아니다. 강한 핵력의 장에서 잠깐 터져 나오는 활동이다. 입자 충돌 중에 인스턴톤이 생기면 둥글고 독특한 모양의 입자 분출이 남아야 한다."
               },
               {
                 "t": "p",
-                "x": "연구팀은 상용 AI 모델로 코드를 짜 은하면 근처 붐비는 영역에서 느리게 움직이는 천체를 찾았다. 가능한 궤도 약 500억 개를 이전 관측의 보관 이미지와 맞춰 보며 검출도 확인했다. Rubin의 Mario Jurić는 데이터를 Rubin 검증 시스템에 돌려 본 뒤 이 천체가 실재할 가능성이 높다고 말한다."
+                "x": "\"인스턴톤은 장이 양자 터널링으로 그 장벽을 통과하는 방식을 설명한다\"고 ATLAS 협력단 소속인 본 대학교의 Matthias Schott는 말했다. 연구는 11월 17일 arXiv에 올라왔고 아직 동료 심사를 거치지 않았다. 분석 대상은 2015년에 기록된 양성자 충돌이다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+                "cap": "인스턴톤 후보 사건을 시각화한 모습. 재구성된 하전 입자 궤적 12개로 이뤄졌다."
               },
               {
                 "t": "p",
-                "x": "밝기로 추정한 지름은 약 590킬로미터이고, 궤도는 태양에서 천문단위로 32에서 79 사이에 걸친다. 국제천문연맹의 공식 인정은 아직 받지 못했다. Harvard의 Matthew Holman은 Claude가 자신이 만든 오픈소스 도구를 썼을 것이라고 본다."
+                "x": "\"하전 입자가 남긴 궤적과 신경망을 이용해 평범한 충돌 속에서 그 패턴을 골라냈다\"고 Schott는 말했다. 신경망은 컴퓨터 시뮬레이션으로 훈련했고, 궤적의 다섯 가지 특징으로 충돌 하나하나를 평가했다. 연구팀이 집계한 충돌은 32,789건으로 평범한 충돌만 가정한 추정치보다 약 4,000건 많았다. 초과 폭은 3.5시그마다. 발견을 선언하는 기준인 5시그마에는 못 미친다."
+              },
+              {
+                "t": "p",
+                "x": "\"QCD 인스턴톤의 단서이지만 해석에는 여전히 신중하다\"고 Schott는 말했다. 평범한 충돌도 아주 비슷한 분출을 만들 수 있다. 초과가 어디서 왔는지는 더 많은 데이터와 더 나은 모형으로 검증해야 한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "CERNのATLASに兆し\n50年来のインスタントン",
+          "body": "ニューラルネットが飛跡の均一な衝突の超過を見つけ、QCDインスタントンの初の兆候を得た。",
+          "mini_headline": "ATLASがインスタントンを垣間見る",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+              },
+              {
+                "t": "p",
+                "x": "大型ハドロン衝突型加速器（LHC）で研究する物理学者たちが、約50年前に予言された量子現象「インスタントン」の最初の兆候を捉えた可能性がある。インスタントンは粒子ではなく、強い核力の場で起こるつかの間の活動の噴出である。粒子衝突の際に起これば、特徴的な丸い粒子の噴出を残すはずだ。"
+              },
+              {
+                "t": "p",
+                "x": "「インスタントンは、場が量子トンネル効果によってその障壁を通り抜ける仕組みを記述する」と、ATLAS共同研究の一員であるボン大学のMatthias Schottは語る。11月17日にarXivに投稿され、まだ査読を経ていないこの研究は、2015年に記録された陽子衝突を分析した。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+                "cap": "インスタントン事象の候補の可視化。再構成された12本の荷電粒子の飛跡からなる。"
+              },
+              {
+                "t": "p",
+                "x": "「荷電粒子が残した飛跡とニューラルネットワークを使い、通常の衝突からそのパターンを選び出した」とSchottは言う。コンピューターシミュレーションで訓練したニューラルネットワークは、各衝突を飛跡の五つの特徴で評価した。研究チームは32,789件の衝突を数え、通常の衝突だけの推定値より約4,000件多かった。3.5シグマの超過であり、発見に必要な5シグマには届かない。"
+              },
+              {
+                "t": "p",
+                "x": "「QCDインスタントンの兆候ではあるが、解釈にはまだ慎重だ」とSchottは述べた。通常の衝突でも非常によく似た噴出が生じうるため、さらなるデータと改良したモデルで超過の原因を検証することになる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "CERN的ATLAS\n首见50年前预言的瞬子迹象",
+          "body": "神经网络发现径迹均匀分布的碰撞数量偏多，这是QCD瞬子的首个迹象。",
+          "mini_headline": "ATLAS瞥见瞬子",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+              },
+              {
+                "t": "p",
+                "x": "在大型强子对撞机（LHC）工作的物理学家可能捕捉到了瞬子的首个迹象，这是约50年前预言的一种量子事件。瞬子不是粒子，而是强核力场中一次短暂的活动爆发。如果它在粒子碰撞中出现，应会留下独特的圆形粒子喷射。"
+              },
+              {
+                "t": "p",
+                "x": "“瞬子描述的是场如何通过量子隧穿穿越那道势垒，”ATLAS合作组成员、波恩大学的Matthias Schott说。这项研究于11月17日发布在arXiv上，尚未经过同行评审，分析了2015年记录的质子碰撞。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+                "cap": "一个候选瞬子事件的可视化图像，由12条重建的带电粒子径迹组成。"
+              },
+              {
+                "t": "p",
+                "x": "“我们利用带电粒子留下的径迹和神经网络，帮助从普通碰撞中挑出这种模式，”Schott说。该神经网络以计算机模拟数据训练，依据径迹的五项特征为每次碰撞打分。团队统计到32,789次碰撞，比仅有普通碰撞时的估计多出约4,000次，超出达3.5西格玛，未达到宣布发现所需的5西格玛。"
+              },
+              {
+                "t": "p",
+                "x": "“这是QCD瞬子的迹象，但我们对解读仍保持谨慎，”Schott说。普通碰撞也可能产生非常相似的喷射；更多数据和更好的模型将检验超出的成因。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "ATLAS del CERN ve los primeros\nsignos de instantones de 50 años",
+          "body": "Una red neuronal halló un exceso de colisiones con trazas uniformes, primer indicio de instantones de QCD.",
+          "mini_headline": "ATLAS vislumbra instantones",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Físicos que trabajan en el Gran Colisionador de Hadrones (LHC) podrían haber captado el primer indicio de los instantones, eventos cuánticos predichos hace unos 50 años. Un instantón no es una partícula; es un estallido fugaz de actividad en el campo de la fuerza nuclear fuerte. Si se produce durante una colisión de partículas, debería dejar un chorro de partículas característico y redondeado."
+              },
+              {
+                "t": "p",
+                "x": "\"Un instantón describe cómo un campo puede atravesar esa barrera mediante efecto túnel cuántico\", dijo Matthias Schott, de la Universidad de Bonn y miembro de la colaboración ATLAS. El estudio, publicado en arXiv el 17 de noviembre y aún sin revisión por pares, analizó colisiones de protones registradas en 2015."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+                "cap": "Visualización de un evento candidato a instantón, formado por 12 trazas reconstruidas de partículas cargadas."
+              },
+              {
+                "t": "p",
+                "x": "\"Usamos las trazas que dejan las partículas cargadas y una red neuronal para ayudar a distinguir ese patrón de las colisiones ordinarias\", explicó Schott. La red neuronal, entrenada con simulaciones por computadora, puntuó cada colisión según cinco características de sus trazas. El equipo contó 32.789 colisiones, unas 4.000 más de las que estimaba solo para colisiones ordinarias: un exceso de 3,5 sigma, por debajo de los 5 sigma necesarios para un descubrimiento."
+              },
+              {
+                "t": "p",
+                "x": "\"Es un indicio de instantones de QCD, pero todavía somos cautelosos con la interpretación\", afirmó Schott. Las colisiones ordinarias pueden producir chorros muy parecidos; más datos y mejores modelos permitirán comprobar qué causó el exceso."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "アマチュアとAIが\n隠れた準惑星候補を発見",
-          "body": "ソフトウェア技術者のチームがClaudeでデータを調べ、確認待ちの準惑星候補を見つけた。",
-          "mini_headline": "AIが準惑星候補を発見",
+        "ko": {
+          "headline": "CERN ATLAS가 본\n50년 묵은 인스턴톤 흔적",
+          "body": "신경망이 궤적이 고르게 퍼진 충돌 초과를 찾아 QCD 인스턴톤 첫 단서를 잡았다.",
+          "mini_headline": "ATLAS, 인스턴톤을 엿보다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-                "cap": "太陽系の外縁を漂う暗い準惑星の想像図。"
+                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
               },
               {
                 "t": "p",
-                "x": "AnthropicのClaudeを使うアマチュア天文家たちが、公開されている望遠鏡画像のアーカイブから準惑星の可能性がある天体を見つけたと発表した。ソフトウェア技術者のJoshua WolkとLuke Farritorは、AI研究者Will DePueと協力し、2025年4月と5月のVera C. Rubin Observatoryの初期データからこの候補を発見した。"
+                "x": "대형강입자충돌기(LHC)에서 일하는 물리학자들이 약 50년 전에 예측된 양자 현상인 인스턴톤의 첫 단서를 포착했을 수 있다. 인스턴톤은 입자가 아니라 강한 핵력의 장에서 잠깐 일어나는 활동의 분출이다. 입자 충돌 중에 인스턴톤이 일어나면 독특하고 둥근 형태의 입자 분출을 남겨야 한다."
               },
               {
                 "t": "p",
-                "x": "チームは商用AIモデルにコードを書かせ、銀河面近くの混み合った領域で動きの遅い天体をデータから探した。さらに約500億通りの軌道候補を過去の観測のアーカイブ画像と照合し、検出を確認した。RubinのMario JurićはデータをRubinの検証システムにかけ、天体はおそらく本物だと述べる。"
+                "x": "\"인스턴톤은 장이 양자 터널링으로 그 장벽을 통과하는 방식을 설명한다\"고 ATLAS 협력단의 일원인 본 대학교의 Matthias Schott는 말했다. 11월 17일 arXiv에 올라온 이 연구는 아직 동료 심사를 거치지 않았으며, 2015년에 기록된 양성자 충돌을 분석했다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+                "cap": "인스턴톤 후보 사건의 시각화. 재구성된 하전 입자 궤적 12개로 이루어져 있다."
               },
               {
                 "t": "p",
-                "x": "明るさから判断すると直径は約590キロメートルで、軌道は太陽から32〜79天文単位の範囲にある。国際天文学連合による正式な認定はまだ受けていない。HarvardのMatthew Holmanは、Claudeは自身が作ったオープンソースのツールを使った可能性が高いと話す。"
+                "x": "\"하전 입자가 남긴 궤적과 신경망을 이용해 평범한 충돌 속에서 그 패턴을 골라냈다\"고 Schott는 말했다. 컴퓨터 시뮬레이션으로 훈련한 신경망은 각 충돌을 궤적의 다섯 가지 특징으로 평가했다. 연구팀은 충돌 32,789건을 집계했는데, 평범한 충돌만으로 추정한 값보다 약 4,000건 많았다. 3.5시그마의 초과로, 발견을 선언하는 데 필요한 5시그마에는 미치지 못한다."
+              },
+              {
+                "t": "p",
+                "x": "\"QCD 인스턴톤의 단서이지만 해석에는 여전히 신중하다\"고 Schott는 말했다. 평범한 충돌도 매우 비슷한 분출을 만들 수 있어, 더 많은 데이터와 더 나은 모형으로 초과의 원인을 검증하게 된다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "CERNのATLASに兆し\n50年来のインスタントン",
+          "body": "ニューラルネットが飛跡の均一な衝突の超過を見つけ、QCDインスタントンの初の兆候を得た。",
+          "mini_headline": "ATLASがインスタントンを垣間見る",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+              },
+              {
+                "t": "p",
+                "x": "大型ハドロン衝突型加速器（LHC）で研究する物理学者たちが、約50年前に予言された量子現象「インスタントン」の最初の兆候を捉えた可能性がある。インスタントンは粒子ではなく、強い核力の場で起こるつかの間の活動の噴出である。粒子衝突の際に起これば、特徴的な丸い粒子の噴出を残すはずだ。"
+              },
+              {
+                "t": "p",
+                "x": "「インスタントンは、場が量子トンネル効果によってその障壁を通り抜ける仕組みを記述する」と、ATLAS共同研究の一員であるボン大学のMatthias Schottは語る。11月17日にarXivに投稿され、まだ査読を経ていないこの研究は、2015年に記録された陽子衝突を分析した。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+                "cap": "インスタントン事象の候補の可視化。再構成された12本の荷電粒子の飛跡からなる。"
+              },
+              {
+                "t": "p",
+                "x": "「荷電粒子が残した飛跡とニューラルネットワークを使い、通常の衝突からそのパターンを選び出した」とSchottは言う。コンピューターシミュレーションで訓練したニューラルネットワークは、各衝突を飛跡の五つの特徴で評価した。研究チームは32,789件の衝突を数え、通常の衝突だけの推定値より約4,000件多かった。3.5シグマの超過であり、発見に必要な5シグマには届かない。"
+              },
+              {
+                "t": "p",
+                "x": "「QCDインスタントンの兆候ではあるが、解釈にはまだ慎重だ」とSchottは述べた。通常の衝突でも非常によく似た噴出が生じうるため、さらなるデータと改良したモデルで超過の原因を検証することになる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "业余爱好者与AI\n发现疑似隐藏矮行星",
-          "body": "一名软件工程师的团队用Claude筛查巡天数据，发现一颗待确认的矮行星候选体。",
-          "mini_headline": "AI助力发现矮行星",
+          "headline": "CERN的ATLAS\n首见50年前预言的瞬子迹象",
+          "body": "神经网络发现径迹均匀分布的碰撞数量偏多，这是QCD瞬子的首个迹象。",
+          "mini_headline": "ATLAS瞥见瞬子",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-                "cap": "艺术家构想图：一颗昏暗的矮行星漂浮在太阳系外缘。"
+                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
               },
               {
                 "t": "p",
-                "x": "使用Anthropic旗下Claude的业余天文学家称，他们在公开的望远镜图像档案中发现了一颗可能的矮行星。软件工程师Joshua Wolk和Luke Farritor与AI研究员Will DePue合作，在Vera C. Rubin Observatory于2025年4月和5月获得的早期数据中发现了这颗候选天体。"
+                "x": "在大型强子对撞机（LHC）工作的物理学家可能捕捉到了瞬子的首个迹象，这是约50年前预言的一种量子事件。瞬子不是粒子，而是强核力场中一次短暂的活动爆发。如果它在粒子碰撞中出现，应会留下独特的圆形粒子喷射。"
               },
               {
                 "t": "p",
-                "x": "团队利用商用AI模型编写代码，在银河面附近一片拥挤区域的数据中搜索缓慢移动的天体，随后将约500亿条可能轨道与早期巡天的存档图像进行比对，确认了这一探测结果。Rubin的Mario Jurić用Rubin的验证系统处理了这些数据，并表示该天体很可能真实存在。"
+                "x": "“瞬子描述的是场如何通过量子隧穿穿越那道势垒，”ATLAS合作组成员、波恩大学的Matthias Schott说。这项研究于11月17日发布在arXiv上，尚未经过同行评审，分析了2015年记录的质子碰撞。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+                "cap": "一个候选瞬子事件的可视化图像，由12条重建的带电粒子径迹组成。"
               },
               {
                 "t": "p",
-                "x": "根据亮度判断，它的直径约590公里，轨道距太阳32至79个天文单位。它尚未获得国际天文学联合会的正式认定。Harvard的Matthew Holman表示，Claude很可能使用了他本人开发的开源工具。"
+                "x": "“我们利用带电粒子留下的径迹和神经网络，帮助从普通碰撞中挑出这种模式，”Schott说。该神经网络以计算机模拟数据训练，依据径迹的五项特征为每次碰撞打分。团队统计到32,789次碰撞，比仅有普通碰撞时的估计多出约4,000次，超出达3.5西格玛，未达到宣布发现所需的5西格玛。"
+              },
+              {
+                "t": "p",
+                "x": "“这是QCD瞬子的迹象，但我们对解读仍保持谨慎，”Schott说。普通碰撞也可能产生非常相似的喷射；更多数据和更好的模型将检验超出的成因。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aficionados y una AI detectan\nun posible planeta enano oculto",
-          "body": "El equipo de un ingeniero de software usó Claude para revisar datos y halló un candidato a planeta enano sin confirmar.",
-          "mini_headline": "La AI ayuda a hallar un planeta enano",
+          "headline": "ATLAS del CERN ve los primeros\nsignos de instantones de 50 años",
+          "body": "Una red neuronal halló un exceso de colisiones con trazas uniformes, primer indicio de instantones de QCD.",
+          "mini_headline": "ATLAS vislumbra instantones",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-                "cap": "Esta recreación artística muestra un oscuro planeta enano a la deriva en los confines del sistema solar."
+                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Unos astrónomos aficionados que usan Claude, de Anthropic, afirman haber encontrado un posible planeta enano en archivos públicos de imágenes de telescopio. Los ingenieros de software Joshua Wolk y Luke Farritor, junto con el investigador de AI Will DePue, descubrieron el candidato en datos iniciales del Vera C. Rubin Observatory de abril y mayo de 2025."
+                "x": "Físicos que trabajan en el Gran Colisionador de Hadrones (LHC) podrían haber captado el primer indicio de los instantones, eventos cuánticos predichos hace unos 50 años. Un instantón no es una partícula; es un estallido fugaz de actividad en el campo de la fuerza nuclear fuerte. Si se produce durante una colisión de partículas, debería dejar un chorro de partículas característico y redondeado."
               },
               {
                 "t": "p",
-                "x": "El equipo usó los modelos comerciales de AI para escribir código que buscara en los datos objetos de movimiento lento en una región concurrida cerca del plano galáctico, y luego confirmó la detección cotejando unos 50 mil millones de órbitas posibles con imágenes archivadas de sondeos anteriores. Mario Jurić, de Rubin, pasó los datos por los sistemas de verificación de Rubin y afirma que el objeto probablemente es real."
+                "x": "\"Un instantón describe cómo un campo puede atravesar esa barrera mediante efecto túnel cuántico\", dijo Matthias Schott, de la Universidad de Bonn y miembro de la colaboración ATLAS. El estudio, publicado en arXiv el 17 de noviembre y aún sin revisión por pares, analizó colisiones de protones registradas en 2015."
               },
-              {
-                "t": "p",
-                "x": "A juzgar por su brillo, mide unos 590 kilómetros de diámetro, y su órbita oscila entre 32 y 79 unidades astronómicas del Sol. La Unión Astronómica Internacional aún no lo ha reconocido formalmente. Matthew Holman, de Harvard, dice que Claude probablemente usó herramientas de código abierto que él mismo creó."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "아마추어와 AI가\n숨은 왜행성 후보 발견",
-          "body": "엔지니어 팀이 Claude로 관측 데이터를 뒤져 확인 전인 왜행성 후보를 찾았다.",
-          "mini_headline": "AI가 찾은 왜행성 후보",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-                "cap": "태양계 바깥쪽을 떠도는 어두운 왜행성을 그린 상상도."
+                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+                "cap": "Visualización de un evento candidato a instantón, formado por 12 trazas reconstruidas de partículas cargadas."
               },
               {
                 "t": "p",
-                "x": "Anthropic의 Claude를 활용한 아마추어 천문학자들이 공개된 망원경 이미지 아카이브에서 왜행성일 가능성이 있는 천체를 찾았다고 밝혔다. 소프트웨어 엔지니어 Joshua Wolk와 Luke Farritor는 AI 연구자 Will DePue와 함께 2025년 4월과 5월의 초기 Vera C. Rubin Observatory 데이터에서 이 후보를 발견했다."
+                "x": "\"Usamos las trazas que dejan las partículas cargadas y una red neuronal para ayudar a distinguir ese patrón de las colisiones ordinarias\", explicó Schott. La red neuronal, entrenada con simulaciones por computadora, puntuó cada colisión según cinco características de sus trazas. El equipo contó 32.789 colisiones, unas 4.000 más de las que estimaba solo para colisiones ordinarias: un exceso de 3,5 sigma, por debajo de los 5 sigma necesarios para un descubrimiento."
               },
               {
                 "t": "p",
-                "x": "연구팀은 상용 AI 모델로 코드를 작성해 은하면 근처의 붐비는 영역에서 느리게 움직이는 천체를 찾았고, 약 500억 개의 가능한 궤도를 이전 관측의 보관 이미지와 대조해 검출을 확인했다. Rubin의 Mario Jurić는 데이터를 Rubin의 검증 시스템에 돌려 본 뒤 이 천체가 실재할 가능성이 높다고 말한다."
-              },
-              {
-                "t": "p",
-                "x": "밝기로 보면 지름은 약 590킬로미터이고, 궤도는 태양으로부터 천문단위로 32에서 79 사이에 걸쳐 있다. 아직 국제천문연맹의 공식 인정은 받지 않았다. Harvard의 Matthew Holman은 Claude가 자신이 직접 만든 오픈소스 도구를 썼을 것이라고 말한다."
+                "x": "\"Es un indicio de instantones de QCD, pero todavía somos cautelosos con la interpretación\", afirmó Schott. Las colisiones ordinarias pueden producir chorros muy parecidos; más datos y mejores modelos permitirán comprobar qué causó el exceso."
               }
             ]
           }
@@ -567,443 +365,171 @@
       }
     },
     {
-      "id": "mit-qm-rl-atom-cooling",
+      "id": "nmi-multi-llm-semantic-collapse",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "신경망이 FPGA에서\n원자를 실시간 냉각",
-      "body": "MIT·Quantum Machines 강화학습이 7.3 µs 루프로 원자를 식혔다.",
-      "mini_headline": "신경망이 단일 원자를 냉각",
+      "headline": "LLMs끼리 대화하면\n말은 늘고 의미는 준다",
+      "body": "LLMs끼리만 대화하자 어휘는 늘었지만 의미는 좁아졌고 13개 처방도 듣지 않았다.",
+      "mini_headline": "LLM 루프, 의미가 무너진다",
       "tool": "Science",
-      "source": "Quantum Computing Report",
-      "url": "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/",
+      "source": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/articles/s42256-026-01345-2",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-          },
-          {
-            "t": "p",
-            "x": "MIT Vladan Vuletić 교수 연구실은 Quantum Machines와 함께 단일 중성 원자를 실시간 피드백으로 냉각하는 데 처음 성공했다. 양자 제어용 FPGA 하드웨어에서 바로 돌아가는 심층 강화학습(RL) 정책을 썼다. 연구팀은 sim-to-real 전이 학습으로 Soft Actor-Critic 신경망을 훈련하고 액터 네트워크를 Quantum Machines OPX+ 컨트롤러에 올렸다. 폐루프 연산 지연은 7.3 μs였고, 단일 세슘 원자를 388 μs의 시간 상수로 냉각했다. 운동 진동 주기 약 두 번에 해당하는 시간이다."
-          },
-          {
-            "t": "p",
-            "x": "기존 모델 기반 피드백 냉각은 해석적 상태 추정기에 기대는데, 이 추정기는 실험 드리프트나 모델에 없는 다준위 원자 전이, 샷 노이즈에 묶인 측정 조건에서 성능이 떨어진다. 컨트롤러는 정규화된 공진기 투과 광자 수의 일곱 프레임 이력을 FPGA에 상주하는(FPGA-resident) 신경망에 곧바로 넣어 운동 경향을 현장에서(in situ) 추론했다. 외부 호스트 PC와 주고받는 과정 없이 음향광학 편향기로 광학 집게의 깊이도 조절했다."
-          },
-          {
-            "t": "p",
-            "x": "이번 시연으로 고전-양자 sim-to-real 제어 워크플로가 자리를 잡았다. 해석적 동역학 모델이 불완전한 마이크로 공진기 배열, 공중 부양 나노입자, 다변수 중성 원자 상태 준비에도 적용할 수 있는 방식이다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "A neural network cools an atom\nin real time on an FPGA",
-          "body": "MIT and Quantum Machines used sim-to-real reinforcement learning to cool a cesium atom with a 7.3 µs loop latency.",
-          "mini_headline": "Neural net cools a single atom",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-              },
-              {
-                "t": "p",
-                "x": "Researchers in Prof. Vladan Vuletić’s group at MIT, working with Quantum Machines, have demonstrated the first real-time feedback cooling of a single neutral atom using a deep reinforcement learning (RL) policy running directly on quantum control FPGA hardware. The team trained a Soft Actor-Critic neural network via sim-to-real transfer learning and deployed the actor network on a Quantum Machines OPX+ controller, achieving a 7.3 μs closed-loop computational latency and cooling a single cesium atom with a 388 μs time constant—roughly two motional oscillation periods."
-              },
-              {
-                "t": "p",
-                "x": "Conventional model-based feedback cooling relies on analytical state estimators that degrade under experimental drift, unmodeled multi-level atomic transitions, and shot-noise-limited measurements. By feeding a seven-frame history of normalized cavity-transmission photon counts directly into the FPGA-resident neural network, the controller inferred motional trends in situ and modulated optical tweezer depth via an acousto-optic deflector without round-trip communication to an external host PC."
-              },
-              {
-                "t": "p",
-                "x": "The demonstration establishes a classical-to-quantum sim-to-real control workflow applicable to micro-cavity arrays, levitated nanoparticles, and multi-parameter neutral-atom state preparation where analytical dynamical models are incomplete."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "신경망이 FPGA에서\n원자를 실시간 냉각",
-          "body": "MIT·Quantum Machines 강화학습이 7.3 µs 루프로 원자를 식혔다.",
-          "mini_headline": "신경망이 단일 원자를 냉각",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-              },
-              {
-                "t": "p",
-                "x": "MIT Vladan Vuletić 교수 연구실은 Quantum Machines와 함께 단일 중성 원자를 실시간 피드백으로 냉각하는 데 처음 성공했다. 양자 제어용 FPGA 하드웨어에서 바로 돌아가는 심층 강화학습(RL) 정책을 썼다. 연구팀은 sim-to-real 전이 학습으로 Soft Actor-Critic 신경망을 훈련하고 액터 네트워크를 Quantum Machines OPX+ 컨트롤러에 올렸다. 폐루프 연산 지연은 7.3 μs였고, 단일 세슘 원자를 388 μs의 시간 상수로 냉각했다. 운동 진동 주기 약 두 번에 해당하는 시간이다."
-              },
-              {
-                "t": "p",
-                "x": "기존 모델 기반 피드백 냉각은 해석적 상태 추정기에 기대는데, 이 추정기는 실험 드리프트나 모델에 없는 다준위 원자 전이, 샷 노이즈에 묶인 측정 조건에서 성능이 떨어진다. 컨트롤러는 정규화된 공진기 투과 광자 수의 일곱 프레임 이력을 FPGA에 상주하는(FPGA-resident) 신경망에 곧바로 넣어 운동 경향을 현장에서(in situ) 추론했다. 외부 호스트 PC와 주고받는 과정 없이 음향광학 편향기로 광학 집게의 깊이도 조절했다."
-              },
-              {
-                "t": "p",
-                "x": "이번 시연으로 고전-양자 sim-to-real 제어 워크플로가 자리를 잡았다. 해석적 동역학 모델이 불완전한 마이크로 공진기 배열, 공중 부양 나노입자, 다변수 중성 원자 상태 준비에도 적용할 수 있는 방식이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ニューラルネットが\nFPGA上で原子を実時間冷却",
-          "body": "MITとQuantum Machinesは7.3 µsで回る強化学習ループで原子を冷却した。",
-          "mini_headline": "ニューラルネットで単一原子を冷却",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-              },
-              {
-                "t": "p",
-                "x": "MITのVladan Vuletić教授のグループの研究者らはQuantum Machinesと協力し、量子制御用FPGAハードウェア上で直接動く深層強化学習（RL）ポリシーを用いて、単一の中性原子をリアルタイムでフィードバック冷却することに初めて成功した。チームはsim-to-real転移学習でSoft Actor-Criticニューラルネットワークを訓練し、アクターネットワークをQuantum MachinesのOPX+コントローラーに実装した。その結果、7.3 μsの閉ループ計算レイテンシを達成し、単一のセシウム原子を388 μsの時定数、すなわち運動の振動周期のおよそ二回分で冷却した。"
-              },
-              {
-                "t": "p",
-                "x": "従来のモデルベースのフィードバック冷却は解析的な状態推定器に頼っており、実験上のドリフト、モデル化されていない多準位の原子遷移、ショットノイズに制限された測定のもとでは性能が落ちる。コントローラーは、規格化した共振器透過光子数の七フレーム分の履歴をFPGA上に常駐する（FPGA-resident）ニューラルネットワークに直接入力して運動の傾向をその場で（in situ）推定し、外部のホストPCとの往復通信なしに音響光学偏向器を介して光ピンセットの深さを変調した。"
-              },
-              {
-                "t": "p",
-                "x": "この実証は、解析的な力学モデルが不完全なマイクロ共振器アレイ、浮揚ナノ粒子、多パラメータの中性原子状態準備に適用できる、古典から量子へのsim-to-real制御ワークフローを確立するものだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "神经网络在FPGA上\n实时冷却单个原子",
-          "body": "MIT与Quantum Machines用强化学习以7.3 µs回路延迟冷却了铯原子。",
-          "mini_headline": "神经网络冷却单个原子",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-              },
-              {
-                "t": "p",
-                "x": "MIT的Vladan Vuletić教授课题组与Quantum Machines合作，首次利用直接在量子控制FPGA硬件上运行的深度强化学习（RL）策略，实现了单个中性原子的实时反馈冷却。团队通过sim-to-real迁移学习训练了Soft Actor-Critic神经网络，并将其中的actor网络部署在Quantum Machines OPX+控制器上，实现了7.3 μs的闭环计算延迟，并以388 μs的时间常数冷却了单个铯原子，约相当于两个运动振荡周期。"
-              },
-              {
-                "t": "p",
-                "x": "传统的基于模型的反馈冷却依赖解析状态估计器，而在实验漂移、未建模的多能级原子跃迁以及受散粒噪声限制的测量条件下，这类估计器的性能会下降。控制器将七帧归一化腔透射光子计数的历史数据直接输入驻留在FPGA上的（FPGA-resident）神经网络，就地（in situ）推断运动趋势，并通过声光偏转器调节光镊深度，无需与外部主机PC进行往返通信。"
-              },
-              {
-                "t": "p",
-                "x": "这一演示建立了一套从经典到量子的sim-to-real控制工作流程，可应用于微腔阵列、悬浮纳米颗粒以及多参数中性原子态制备等解析动力学模型不完备的场景。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Una red neuronal enfría un átomo\nen tiempo real en una FPGA",
-          "body": "MIT y Quantum Machines enfriaron un átomo de cesio con aprendizaje por refuerzo sim-to-real y un bucle de 7.3 µs.",
-          "mini_headline": "Una red neuronal enfría un solo átomo",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-              },
-              {
-                "t": "p",
-                "x": "Investigadores del grupo del profesor Vladan Vuletić en el MIT, en colaboración con Quantum Machines, han demostrado el primer enfriamiento por retroalimentación en tiempo real de un único átomo neutro mediante una política de aprendizaje por refuerzo profundo (RL) que se ejecuta directamente en hardware FPGA de control cuántico. El equipo entrenó una red neuronal Soft Actor-Critic mediante aprendizaje por transferencia sim-to-real y desplegó la red actor en un controlador Quantum Machines OPX+, con lo que logró una latencia computacional en lazo cerrado de 7.3 μs y enfrió un único átomo de cesio con una constante de tiempo de 388 μs, aproximadamente dos periodos de oscilación del movimiento."
-              },
-              {
-                "t": "p",
-                "x": "El enfriamiento por retroalimentación convencional basado en modelos depende de estimadores de estado analíticos que se degradan ante la deriva experimental, las transiciones atómicas multinivel no modeladas y las mediciones limitadas por el ruido de disparo. Al introducir directamente en la red neuronal residente en la FPGA (FPGA-resident) un historial de siete fotogramas de recuentos normalizados de fotones transmitidos por la cavidad, el controlador infirió in situ las tendencias del movimiento y moduló la profundidad de las pinzas ópticas mediante un deflector acusto-óptico, sin comunicación de ida y vuelta con un PC anfitrión externo."
-              },
-              {
-                "t": "p",
-                "x": "La demostración establece un flujo de trabajo de control sim-to-real de lo clásico a lo cuántico aplicable a matrices de microcavidades, nanopartículas levitadas y preparación de estados de átomos neutros con múltiples parámetros, donde los modelos dinámicos analíticos son incompletos."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "신경망이 FPGA에서\n원자를 실시간 냉각",
-          "body": "MIT·Quantum Machines 강화학습이 7.3 µs 루프로 원자를 식혔다.",
-          "mini_headline": "신경망이 단일 원자를 냉각",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-              },
-              {
-                "t": "p",
-                "x": "MIT Vladan Vuletić 교수 연구실 연구진은 Quantum Machines와 함께, 양자 제어용 FPGA 하드웨어에서 직접 실행되는 심층 강화학습(RL) 정책으로 단일 중성 원자를 실시간 피드백 냉각하는 데 처음으로 성공했다. 연구팀은 sim-to-real 전이 학습으로 Soft Actor-Critic 신경망을 훈련한 뒤 액터 네트워크를 Quantum Machines OPX+ 컨트롤러에 배치했다. 그 결과 7.3 μs의 폐루프 연산 지연을 달성했고, 단일 세슘 원자를 388 μs의 시간 상수로 냉각했다. 이는 운동 진동 주기 약 두 번에 해당한다."
-              },
-              {
-                "t": "p",
-                "x": "기존의 모델 기반 피드백 냉각은 해석적 상태 추정기에 의존하는데, 이 추정기는 실험 드리프트, 모델에 반영되지 않은 다준위 원자 전이, 샷 노이즈에 제한된 측정 조건에서 성능이 떨어진다. 컨트롤러는 정규화된 공진기 투과 광자 수의 일곱 프레임 이력을 FPGA에 상주하는(FPGA-resident) 신경망에 직접 입력해 운동 경향을 현장에서(in situ) 추론했고, 외부 호스트 PC와 왕복 통신 없이 음향광학 편향기로 광학 집게의 깊이를 조절했다."
-              },
-              {
-                "t": "p",
-                "x": "이번 시연은 해석적 동역학 모델이 불완전한 마이크로 공진기 배열, 공중 부양 나노입자, 다변수 중성 원자 상태 준비에 적용할 수 있는 고전-양자 sim-to-real 제어 워크플로를 확립했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "ニューラルネットが\nFPGA上で原子を実時間冷却",
-          "body": "MITとQuantum Machinesは7.3 µsで回る強化学習ループで原子を冷却した。",
-          "mini_headline": "ニューラルネットで単一原子を冷却",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-              },
-              {
-                "t": "p",
-                "x": "MITのVladan Vuletić教授のグループの研究者らはQuantum Machinesと協力し、量子制御用FPGAハードウェア上で直接動く深層強化学習（RL）ポリシーを用いて、単一の中性原子をリアルタイムでフィードバック冷却することに初めて成功した。チームはsim-to-real転移学習でSoft Actor-Criticニューラルネットワークを訓練し、アクターネットワークをQuantum MachinesのOPX+コントローラーに実装した。その結果、7.3 μsの閉ループ計算レイテンシを達成し、単一のセシウム原子を388 μsの時定数、すなわち運動の振動周期のおよそ二回分で冷却した。"
-              },
-              {
-                "t": "p",
-                "x": "従来のモデルベースのフィードバック冷却は解析的な状態推定器に頼っており、実験上のドリフト、モデル化されていない多準位の原子遷移、ショットノイズに制限された測定のもとでは性能が落ちる。コントローラーは、規格化した共振器透過光子数の七フレーム分の履歴をFPGA上に常駐する（FPGA-resident）ニューラルネットワークに直接入力して運動の傾向をその場で（in situ）推定し、外部のホストPCとの往復通信なしに音響光学偏向器を介して光ピンセットの深さを変調した。"
-              },
-              {
-                "t": "p",
-                "x": "この実証は、解析的な力学モデルが不完全なマイクロ共振器アレイ、浮揚ナノ粒子、多パラメータの中性原子状態準備に適用できる、古典から量子へのsim-to-real制御ワークフローを確立するものだ。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "神经网络在FPGA上\n实时冷却单个原子",
-          "body": "MIT与Quantum Machines用强化学习以7.3 µs回路延迟冷却了铯原子。",
-          "mini_headline": "神经网络冷却单个原子",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-              },
-              {
-                "t": "p",
-                "x": "MIT的Vladan Vuletić教授课题组与Quantum Machines合作，首次利用直接在量子控制FPGA硬件上运行的深度强化学习（RL）策略，实现了单个中性原子的实时反馈冷却。团队通过sim-to-real迁移学习训练了Soft Actor-Critic神经网络，并将其中的actor网络部署在Quantum Machines OPX+控制器上，实现了7.3 μs的闭环计算延迟，并以388 μs的时间常数冷却了单个铯原子，约相当于两个运动振荡周期。"
-              },
-              {
-                "t": "p",
-                "x": "传统的基于模型的反馈冷却依赖解析状态估计器，而在实验漂移、未建模的多能级原子跃迁以及受散粒噪声限制的测量条件下，这类估计器的性能会下降。控制器将七帧归一化腔透射光子计数的历史数据直接输入驻留在FPGA上的（FPGA-resident）神经网络，就地（in situ）推断运动趋势，并通过声光偏转器调节光镊深度，无需与外部主机PC进行往返通信。"
-              },
-              {
-                "t": "p",
-                "x": "这一演示建立了一套从经典到量子的sim-to-real控制工作流程，可应用于微腔阵列、悬浮纳米颗粒以及多参数中性原子态制备等解析动力学模型不完备的场景。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Una red neuronal enfría un átomo\nen tiempo real en una FPGA",
-          "body": "MIT y Quantum Machines enfriaron un átomo de cesio con aprendizaje por refuerzo sim-to-real y un bucle de 7.3 µs.",
-          "mini_headline": "Una red neuronal enfría un solo átomo",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14-1024x441.png"
-              },
-              {
-                "t": "p",
-                "x": "Investigadores del grupo del profesor Vladan Vuletić en el MIT, en colaboración con Quantum Machines, han demostrado el primer enfriamiento por retroalimentación en tiempo real de un único átomo neutro mediante una política de aprendizaje por refuerzo profundo (RL) que se ejecuta directamente en hardware FPGA de control cuántico. El equipo entrenó una red neuronal Soft Actor-Critic mediante aprendizaje por transferencia sim-to-real y desplegó la red actor en un controlador Quantum Machines OPX+, con lo que logró una latencia computacional en lazo cerrado de 7.3 μs y enfrió un único átomo de cesio con una constante de tiempo de 388 μs, aproximadamente dos periodos de oscilación del movimiento."
-              },
-              {
-                "t": "p",
-                "x": "El enfriamiento por retroalimentación convencional basado en modelos depende de estimadores de estado analíticos que se degradan ante la deriva experimental, las transiciones atómicas multinivel no modeladas y las mediciones limitadas por el ruido de disparo. Al introducir directamente en la red neuronal residente en la FPGA (FPGA-resident) un historial de siete fotogramas de recuentos normalizados de fotones transmitidos por la cavidad, el controlador infirió in situ las tendencias del movimiento y moduló la profundidad de las pinzas ópticas mediante un deflector acusto-óptico, sin comunicación de ida y vuelta con un PC anfitrión externo."
-              },
-              {
-                "t": "p",
-                "x": "La demostración establece un flujo de trabajo de control sim-to-real de lo clásico a lo cuántico aplicable a matrices de microcavidades, nanopartículas levitadas y preparación de estados de átomos neutros con múltiples parámetros, donde los modelos dinámicos analíticos son incompletos."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "northeastern-dodo-beak-ai",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI로 도도새 부리\nDNA 탐색 범위 좁혀",
-      "body": "Colossal이 AI와 3D 두개골 측정으로 도도새 부리 DNA 후보를 추렸다.",
-      "mini_headline": "AI와 도도새의 부리",
-      "tool": "Science",
-      "source": "Phys.org (Northeastern Global News)",
-      "url": "https://phys.org/news/2026-12-ai-dodo-comeback-scientists.html",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-            "cap": "니코바르비둘기를 유전적으로 바꾸면 도도새의 모습을 끌어낼 수 있을지도 모른다. 사진: Renee Zhang/Northeastern University"
+            "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+            "cap": "그림 1: 세 LLM으로 이뤄진 시스템은 오래 이어지는 열린 시뮬레이션에서 어휘 폭발과 의미 붕괴를 보인다."
           },
           {
             "t": "p",
-            "x": "Colossal은 도도새와 가장 가까운 현생 친척인 니코바르비둘기의 유전체를 편집해 도도새를 되살리려 한다. 회사는 10월, 자사 AI 플랫폼 GenoMorph 덕분에 도도새의 두껍고 갈고리처럼 휜 부리를 만들었을 법한 유전적 메커니즘을 짚어냈다고 발표했다."
+            "x": "기계가 새로운 것을 만들어낼 수 있느냐는 거의 두 세기 동안 이어진 논쟁이다. 어떤 기관도 “아무것도 만들어내지 못한다”는 Lovelace의 주장에서 시작해 기계가 외부에서 들어온 아이디어를 증폭할 수 있느냐는 Turing의 질문으로 이어진다. 서로 주고받는 여러 대규모 언어 모델(LLMs) 시스템이 자율 생성에 점점 더 많이 쓰이면서 이 질문이 실증의 문제로 다시 떠올랐다."
           },
           {
             "t": "p",
-            "x": "과학자들은 얼굴 발달 여섯 단계에 걸쳐 이 비둘기를 다른 새들과 비교하며 여러 유전자가 언제 켜지고 꺼지는지 추적했다. 이 데이터로 AI 모델을 훈련해 예측을 얻었고, 새들의 3D 두개골 측정값도 함께 반영했다. Colossal의 과학자 Beth Shapiro는 “기계는 패턴 맞추기에서 우리보다 훨씬 뛰어나다”고 말한다."
+            "x": "연구진은 이런 시스템이 재학습이나 가중치 갱신 없이도 의미 붕괴를 보인다는 사실을 밝혔다. 겉보기엔 어휘가 다양하지만 의미 표현은 체계적으로 한곳에 모인다. 이 양상은 여러 모델 계열에서 200~1,000라운드 내내 유지됐다. 연구진은 디코딩 파라미터, 프롬프트 설계, 에이전트 구성, 활성화 엔지니어링, 강화학습에 걸쳐 13가지 개입을 구현해 시험했다. 의미 다양성을 확실하게 되살린 개입은 하나도 없었다."
           },
           {
             "t": "p",
-            "x": "목표는 똑같은 복제가 아니라 도도새를 닮은 새다. 부화한 개체는 아직 없고, 첫 개체는 2030년대 초가 목표다. Northeastern의 윤리학자 Ronald Sandler는 멸종 복원에 서식지 복원과 모니터링이 반드시 뒤따라야 한다며 “그런 일이 일어나지 않는다면 그저 과학 프로젝트일 뿐”이라고 말한다."
+            "x": "기계론적 분석으로 보면 의미 붕괴는 여기서 살핀 정렬 편향이나 동조 편향만으로는 설명되지 않는다. 오히려 자기회귀 생성의 본질적 속성과 맞아떨어진다. 연구진은 여러 대규모 언어 모델 시스템이 폐쇄 루프 환경에서 열린 탐색을 이어가는 능력에 지속적인 제약이 있다고 본다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI narrows the search for\nthe dodo's beak DNA",
-          "body": "Colossal scientists used AI and 3D skull measurements to narrow down DNA regions that may shape the dodo's beak.",
-          "mini_headline": "AI and the dodo's beak",
+          "headline": "Talking LLMs grow their words\nbut shrink their meanings",
+          "body": "In closed-loop chats among LLMs, vocabulary grew as meaning narrowed, and none of 13 fixes reliably reversed it.",
+          "mini_headline": "LLM loops collapse in meaning",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-                "cap": "A genetic makeover could bring out the dodo in the Nicobar pigeon. Credit: Renee Zhang/Northeastern University"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+                "cap": "Fig. 1: Three-party LLM systems exhibit lexical explosion and semantic collapse in extended open-ended simulations."
               },
               {
                 "t": "p",
-                "x": "Colossal is trying to bring back the dodo by editing the genome of the Nicobar pigeon, its closest living relative. The company announced in October that its AI platform GenoMorph helped pin down the possible genetic machinery behind the dodo’s thick, hooked beak."
+                "x": "Whether machines can originate new content has been debated for nearly two centuries, from Lovelace’s assertion that no engine can “originate anything” to Turing’s question of whether a machine can amplify ideas brought in from outside. Multiple interacting large language model systems, increasingly deployed for autonomous generation, reopen this question empirically."
               },
               {
                 "t": "p",
-                "x": "Scientists compared the pigeon to other bird species across six stages of facial development, tracking when various genes turned on and off, trained AI models to give predictions based on the collected data, and took the birds’ 3D skull measurements into consideration. “Machines are so much better at pattern matching than we are,” says Colossal scientist Beth Shapiro."
+                "x": "Here we show that such systems exhibit semantic collapse, manifest by systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates. The pattern holds across model families and over 200 to 1,000 rounds. The 13 intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering and reinforcement learning, did not reliably restore semantic diversity."
               },
               {
                 "t": "p",
-                "x": "The goal is a dodo-like bird rather than an exact copy; no hatchlings exist yet, with one targeted for the early 2030s. Northeastern ethicist Ronald Sandler says de-extinction must come with habitat restoration and monitoring: “Unless those things happen, then it's just a science project.”"
+                "x": "Mechanistic analyses suggest that semantic collapse is not solely attributable to the alignment or conformity biases examined here but is consistent with intrinsic properties of autoregressive generation. Our results point to persistent constraints on the ability of multiple large language model systems to sustain open-ended exploration in closed-loop settings."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI로 도도새 부리\nDNA 탐색 범위 좁혀",
-          "body": "Colossal이 AI와 3D 두개골 측정으로 도도새 부리 DNA 후보를 추렸다.",
-          "mini_headline": "AI와 도도새의 부리",
+          "headline": "LLMs끼리 대화하면\n말은 늘고 의미는 준다",
+          "body": "LLMs끼리만 대화하자 어휘는 늘었지만 의미는 좁아졌고 13개 처방도 듣지 않았다.",
+          "mini_headline": "LLM 루프, 의미가 무너진다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-                "cap": "니코바르비둘기를 유전적으로 바꾸면 도도새의 모습을 끌어낼 수 있을지도 모른다. 사진: Renee Zhang/Northeastern University"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+                "cap": "그림 1: 세 LLM으로 이뤄진 시스템은 오래 이어지는 열린 시뮬레이션에서 어휘 폭발과 의미 붕괴를 보인다."
               },
               {
                 "t": "p",
-                "x": "Colossal은 도도새와 가장 가까운 현생 친척인 니코바르비둘기의 유전체를 편집해 도도새를 되살리려 한다. 회사는 10월, 자사 AI 플랫폼 GenoMorph 덕분에 도도새의 두껍고 갈고리처럼 휜 부리를 만들었을 법한 유전적 메커니즘을 짚어냈다고 발표했다."
+                "x": "기계가 새로운 것을 만들어낼 수 있느냐는 거의 두 세기 동안 이어진 논쟁이다. 어떤 기관도 “아무것도 만들어내지 못한다”는 Lovelace의 주장에서 시작해 기계가 외부에서 들어온 아이디어를 증폭할 수 있느냐는 Turing의 질문으로 이어진다. 서로 주고받는 여러 대규모 언어 모델(LLMs) 시스템이 자율 생성에 점점 더 많이 쓰이면서 이 질문이 실증의 문제로 다시 떠올랐다."
               },
               {
                 "t": "p",
-                "x": "과학자들은 얼굴 발달 여섯 단계에 걸쳐 이 비둘기를 다른 새들과 비교하며 여러 유전자가 언제 켜지고 꺼지는지 추적했다. 이 데이터로 AI 모델을 훈련해 예측을 얻었고, 새들의 3D 두개골 측정값도 함께 반영했다. Colossal의 과학자 Beth Shapiro는 “기계는 패턴 맞추기에서 우리보다 훨씬 뛰어나다”고 말한다."
+                "x": "연구진은 이런 시스템이 재학습이나 가중치 갱신 없이도 의미 붕괴를 보인다는 사실을 밝혔다. 겉보기엔 어휘가 다양하지만 의미 표현은 체계적으로 한곳에 모인다. 이 양상은 여러 모델 계열에서 200~1,000라운드 내내 유지됐다. 연구진은 디코딩 파라미터, 프롬프트 설계, 에이전트 구성, 활성화 엔지니어링, 강화학습에 걸쳐 13가지 개입을 구현해 시험했다. 의미 다양성을 확실하게 되살린 개입은 하나도 없었다."
               },
               {
                 "t": "p",
-                "x": "목표는 똑같은 복제가 아니라 도도새를 닮은 새다. 부화한 개체는 아직 없고, 첫 개체는 2030년대 초가 목표다. Northeastern의 윤리학자 Ronald Sandler는 멸종 복원에 서식지 복원과 모니터링이 반드시 뒤따라야 한다며 “그런 일이 일어나지 않는다면 그저 과학 프로젝트일 뿐”이라고 말한다."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI缩小渡渡鸟\n喙部DNA搜索范围",
-          "body": "Colossal科学家借助AI和3D头骨测量，缩小了可能决定渡渡鸟喙形的DNA区域。",
-          "mini_headline": "AI与渡渡鸟的喙",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-                "cap": "基因改造或许能让尼柯巴鸠显现出渡渡鸟的特征。图片来源：Renee Zhang/Northeastern University"
-              },
-              {
-                "t": "p",
-                "x": "Colossal正试图通过编辑渡渡鸟现存最近亲缘物种尼柯巴鸠的基因组，让渡渡鸟复活。该公司10月宣布，其AI平台GenoMorph帮助锁定了渡渡鸟粗厚弯钩状喙背后可能的遗传机制。"
-              },
-              {
-                "t": "p",
-                "x": "科学家们在面部发育的六个阶段中，将这种鸽子与其他鸟类进行比较，追踪各类基因何时开启和关闭，用收集到的数据训练AI模型给出预测，并将这些鸟的3D头骨测量数据纳入考量。Colossal科学家Beth Shapiro说：“机器在模式匹配方面比我们强得多。”"
-              },
-              {
-                "t": "p",
-                "x": "目标是培育出一种类似渡渡鸟的鸟，而非精确复制品；目前尚无雏鸟孵化，首只的目标时间是2030年代初。Northeastern的伦理学家Ronald Sandler表示，复活灭绝物种必须同时进行栖息地恢复和监测：“如果这些都做不到，那它不过是个科学项目。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI acota la búsqueda del\nDNA del pico del dodo",
-          "body": "Colossal usó AI y mediciones 3D del cráneo para acotar las regiones de DNA que podrían moldear el pico del dodo.",
-          "mini_headline": "La AI y el pico del dodo",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-                "cap": "Una transformación genética podría hacer aflorar al dodo en la paloma de Nicobar. Crédito: Renee Zhang/Northeastern University"
-              },
-              {
-                "t": "p",
-                "x": "Colossal intenta recuperar el dodo editando el genoma de la paloma de Nicobar, su pariente vivo más cercano. La empresa anunció en octubre que su plataforma de AI GenoMorph ayudó a precisar la posible maquinaria genética detrás del pico grueso y ganchudo del dodo."
-              },
-              {
-                "t": "p",
-                "x": "Los científicos compararon la paloma con otras especies de aves a lo largo de seis etapas del desarrollo facial, siguieron cuándo se activaban y desactivaban distintos genes, entrenaron modelos de AI para ofrecer predicciones a partir de los datos recopilados y tuvieron en cuenta las mediciones 3D del cráneo de las aves. «Las máquinas son mucho mejores que nosotros para encontrar patrones», afirma Beth Shapiro, científica de Colossal."
-              },
-              {
-                "t": "p",
-                "x": "El objetivo es un ave similar al dodo, no una copia exacta; aún no hay ningún polluelo, y el primero está previsto para principios de la década de 2030. Ronald Sandler, especialista en ética de Northeastern, sostiene que la desextinción debe ir acompañada de restauración del hábitat y seguimiento: «Si eso no ocurre, no es más que un proyecto científico»."
+                "x": "기계론적 분석으로 보면 의미 붕괴는 여기서 살핀 정렬 편향이나 동조 편향만으로는 설명되지 않는다. 오히려 자기회귀 생성의 본질적 속성과 맞아떨어진다. 연구진은 여러 대규모 언어 모델 시스템이 폐쇄 루프 환경에서 열린 탐색을 이어가는 능력에 지속적인 제약이 있다고 본다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIでドードーの\nくちばしDNAを絞り込む",
-          "body": "ColossalはAIと3D頭骨計測でドードーのくちばしを形作りうるDNA領域を絞った。",
-          "mini_headline": "AIとドードーのくちばし",
+          "headline": "LLMs同士の会話で\n語彙は増え意味は縮む",
+          "body": "LLMs同士の閉じた対話で語彙は増え意味は狭まり、13の対策はどれも確実に戻せなかった。",
+          "mini_headline": "LLMループで意味が崩壊",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-                "cap": "遺伝的な作り替えで、ミノバトからドードーらしさを引き出せるかもしれない。写真：Renee Zhang/Northeastern University"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+                "cap": "図1：3者構成のLLMシステムは、長期の自由形式シミュレーションで語彙の爆発と意味の崩壊を示す。"
               },
               {
                 "t": "p",
-                "x": "Colossalは、ドードーに最も近い現生の近縁種であるミノバトのゲノムを編集し、ドードーを復活させようとしている。同社は10月、自社のAIプラットフォームGenoMorphが、ドードーの太く鉤状に曲がったくちばしを生む遺伝的な仕組みの候補を突き止めるのに役立ったと発表した。"
+                "x": "機械は新しいものを生み出せるのか。この問いは、どんな機関も「何も生み出せない」というLovelaceの主張から、機械は外から持ち込まれたアイデアを増幅できるのかというTuringの問いまで、ほぼ二世紀にわたって議論されてきた。自律的な生成にますます使われる、相互作用する複数の大規模言語モデル（LLMs）システムは、この問いを実証的に問い直すものだ。"
               },
               {
                 "t": "p",
-                "x": "科学者たちは顔の発生の六つの段階にわたってこのハトを他の鳥類と比較し、さまざまな遺伝子がいつオンになりオフになるかを追跡した。さらに収集したデータを基に予測を出すようAIモデルを訓練し、鳥たちの3D頭骨計測値も考慮に入れた。Colossalの科学者Beth Shapiroは「パターン照合では機械のほうが私たちよりはるかに優れている」と話す。"
+                "x": "本研究は、こうしたシステムが再学習や重みの更新なしに意味の崩壊を示すことを明らかにした。見かけ上は語彙が多様でも、意味表現は体系的に収束する。このパターンはモデルファミリーを問わず、200〜1,000ラウンドにわたって保たれた。デコーディングのパラメータ、プロンプト設計、エージェント構成、活性化エンジニアリング、強化学習にまたがる13の介入実装を試したが、いずれも意味の多様性を確実には回復できなかった。"
               },
               {
                 "t": "p",
-                "x": "目指すのは正確な複製ではなくドードーに似た鳥だ。まだ孵化したひなはおらず、最初の一羽は2030年代初めを目標としている。Northeasternの倫理学者Ronald Sandlerは、絶滅種の復活には生息地の回復とモニタリングが伴わなければならないとし、「それが実現しなければ、ただの科学プロジェクトにすぎない」と述べる。"
+                "x": "メカニズム分析によれば、意味の崩壊はここで調べたアラインメントや同調のバイアスだけでは説明できず、自己回帰生成に固有の性質と整合する。この結果は、複数の大規模言語モデルシステムが閉ループ環境で自由な探索を続ける能力に、根強い制約があることを示している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "LLMs彼此对话\n词汇增多，语义收窄",
+          "body": "在LLMs闭环对话中，词汇增多而语义收窄，13种修正方法均未能可靠逆转。",
+          "mini_headline": "LLM循环陷入语义坍缩",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+                "cap": "图1：三方LLM系统在长时间开放式模拟中表现出词汇爆炸与语义坍缩。"
+              },
+              {
+                "t": "p",
+                "x": "机器能否原创新内容，这一问题已争论了近两个世纪：从Lovelace断言任何机器都不能“原创任何东西”，到Turing追问机器能否放大从外部引入的想法。越来越多被用于自主生成的多个交互式大语言模型（LLMs）系统，让这一问题得以从实证角度重新审视。"
+              },
+              {
+                "t": "p",
+                "x": "我们发现，这类系统在无需重新训练或更新权重的情况下就会出现语义坍缩：尽管表面上词汇多变，语义表征却系统性地趋同。这一模式在不同模型家族中、在200至1,000轮中都成立。所测试的13种干预实现涵盖解码参数、提示设计、智能体组成、激活工程和强化学习，均未能可靠地恢复语义多样性。"
+              },
+              {
+                "t": "p",
+                "x": "机制分析表明，语义坍缩并不能仅归因于本文考察的对齐或从众偏差，而与自回归生成的内在属性相一致。我们的结果表明，多个大语言模型系统在闭环环境中维持开放式探索的能力存在持续性限制。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los LLMs que conversan ganan\npalabras pero pierden sentido",
+          "body": "En diálogos cerrados entre LLMs, el vocabulario creció y el sentido se estrechó; 13 remedios no lo revirtieron.",
+          "mini_headline": "Los bucles de LLM colapsan en significado",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+                "cap": "Fig. 1: Los sistemas de tres LLM muestran una explosión léxica y un colapso semántico en simulaciones abiertas prolongadas."
+              },
+              {
+                "t": "p",
+                "x": "Si las máquinas pueden originar contenido nuevo se ha debatido durante casi dos siglos, desde la afirmación de Lovelace de que ninguna máquina puede “originar nada” hasta la pregunta de Turing sobre si una máquina puede amplificar ideas traídas desde fuera. Los sistemas de múltiples grandes modelos de lenguaje (LLMs) que interactúan entre sí, cada vez más usados para la generación autónoma, reabren empíricamente esta cuestión."
+              },
+              {
+                "t": "p",
+                "x": "Aquí mostramos que estos sistemas presentan un colapso semántico, que se manifiesta en una convergencia sistemática de las representaciones semánticas pese a la aparente variación léxica, sin reentrenamiento ni actualización de pesos. El patrón se mantiene en distintas familias de modelos y a lo largo de 200 a 1.000 rondas. Las 13 implementaciones de intervención probadas, que abarcan parámetros de decodificación, diseño de prompts, composición de agentes, ingeniería de activaciones y aprendizaje por refuerzo, no restauraron de forma fiable la diversidad semántica."
+              },
+              {
+                "t": "p",
+                "x": "Los análisis mecanicistas sugieren que el colapso semántico no se debe únicamente a los sesgos de alineación o de conformidad examinados aquí, sino que es coherente con propiedades intrínsecas de la generación autorregresiva. Nuestros resultados apuntan a limitaciones persistentes en la capacidad de los sistemas de múltiples grandes modelos de lenguaje para sostener una exploración abierta en entornos de bucle cerrado."
               }
             ]
           }
@@ -1011,109 +537,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI로 도도새 부리\nDNA 탐색 범위 좁혀",
-          "body": "Colossal은 AI와 3D 두개골 측정으로 도도새 부리 DNA 후보를 좁혔다.",
-          "mini_headline": "AI와 도도새의 부리",
+          "headline": "LLMs끼리 대화하면\n말은 늘고 의미는 준다",
+          "body": "LLMs끼리만 대화하자 어휘는 늘고 의미는 좁아졌고 13개 처방도 소용없었다.",
+          "mini_headline": "LLM 루프, 의미가 무너진다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-                "cap": "유전적 개조로 니코바르비둘기에게서 도도새의 모습을 끌어낼 수 있을지도 모른다. 사진: Renee Zhang/Northeastern University"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+                "cap": "그림 1: 세 LLM으로 이뤄진 시스템은 장기간의 열린 시뮬레이션에서 어휘 폭발과 의미 붕괴를 보인다."
               },
               {
                 "t": "p",
-                "x": "Colossal은 도도새와 가장 가까운 현생 친척인 니코바르비둘기의 유전체를 편집해 도도새를 되살리려 한다. 회사는 10월, 자사 AI 플랫폼 GenoMorph가 도도새의 두껍고 갈고리처럼 휜 부리 뒤에 있을 법한 유전적 메커니즘을 짚어내는 데 도움을 줬다고 발표했다."
+                "x": "기계가 새로운 내용을 만들어낼 수 있는지는 거의 두 세기 동안 논쟁거리였다. 어떤 기관도 “아무것도 만들어내지 못한다”는 Lovelace의 주장부터, 기계가 외부에서 들어온 아이디어를 증폭할 수 있느냐는 Turing의 질문까지 이어진다. 자율 생성에 점점 더 많이 쓰이는, 서로 상호작용하는 여러 대규모 언어 모델(LLMs) 시스템은 이 질문을 실증적으로 다시 연다."
               },
               {
                 "t": "p",
-                "x": "과학자들은 얼굴 발달의 여섯 단계에 걸쳐 이 비둘기를 다른 조류와 비교하며 여러 유전자가 언제 켜지고 꺼지는지 추적했고, 수집한 데이터로 AI 모델을 훈련해 예측을 내놓게 했으며, 새들의 3D 두개골 측정값도 함께 고려했다. Colossal의 과학자 Beth Shapiro는 “기계는 패턴 맞추기에서 우리보다 훨씬 뛰어나다”고 말한다."
+                "x": "연구진은 이런 시스템이 재학습이나 가중치 갱신 없이도 의미 붕괴를 보인다는 것을 밝혔다. 겉으로는 어휘가 다양해 보이지만 의미 표현은 체계적으로 수렴한다. 이 양상은 여러 모델 계열에서, 200~1,000라운드에 걸쳐 유지됐다. 디코딩 파라미터, 프롬프트 설계, 에이전트 구성, 활성화 엔지니어링, 강화학습에 걸친 13가지 개입 구현을 시험했지만 어느 것도 의미 다양성을 확실하게 되살리지 못했다."
               },
               {
                 "t": "p",
-                "x": "목표는 정확한 복제가 아니라 도도새를 닮은 새다. 아직 부화한 개체는 없으며, 첫 개체는 2030년대 초를 목표로 한다. Northeastern의 윤리학자 Ronald Sandler는 멸종 복원에는 서식지 복원과 모니터링이 반드시 따라야 한다며 “그런 일이 일어나지 않는다면 그저 과학 프로젝트일 뿐”이라고 말한다."
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI缩小渡渡鸟\n喙部DNA搜索范围",
-          "body": "Colossal科学家借助AI和3D头骨测量，缩小了可能决定渡渡鸟喙形的DNA区域。",
-          "mini_headline": "AI与渡渡鸟的喙",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-                "cap": "基因改造或许能让尼柯巴鸠显现出渡渡鸟的特征。图片来源：Renee Zhang/Northeastern University"
-              },
-              {
-                "t": "p",
-                "x": "Colossal正试图通过编辑渡渡鸟现存最近亲缘物种尼柯巴鸠的基因组，让渡渡鸟复活。该公司10月宣布，其AI平台GenoMorph帮助锁定了渡渡鸟粗厚弯钩状喙背后可能的遗传机制。"
-              },
-              {
-                "t": "p",
-                "x": "科学家们在面部发育的六个阶段中，将这种鸽子与其他鸟类进行比较，追踪各类基因何时开启和关闭，用收集到的数据训练AI模型给出预测，并将这些鸟的3D头骨测量数据纳入考量。Colossal科学家Beth Shapiro说：“机器在模式匹配方面比我们强得多。”"
-              },
-              {
-                "t": "p",
-                "x": "目标是培育出一种类似渡渡鸟的鸟，而非精确复制品；目前尚无雏鸟孵化，首只的目标时间是2030年代初。Northeastern的伦理学家Ronald Sandler表示，复活灭绝物种必须同时进行栖息地恢复和监测：“如果这些都做不到，那它不过是个科学项目。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI acota la búsqueda del\nDNA del pico del dodo",
-          "body": "Colossal usó AI y mediciones 3D del cráneo para acotar las regiones de DNA que podrían moldear el pico del dodo.",
-          "mini_headline": "La AI y el pico del dodo",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-                "cap": "Una transformación genética podría hacer aflorar al dodo en la paloma de Nicobar. Crédito: Renee Zhang/Northeastern University"
-              },
-              {
-                "t": "p",
-                "x": "Colossal intenta recuperar el dodo editando el genoma de la paloma de Nicobar, su pariente vivo más cercano. La empresa anunció en octubre que su plataforma de AI GenoMorph ayudó a precisar la posible maquinaria genética detrás del pico grueso y ganchudo del dodo."
-              },
-              {
-                "t": "p",
-                "x": "Los científicos compararon la paloma con otras especies de aves a lo largo de seis etapas del desarrollo facial, siguieron cuándo se activaban y desactivaban distintos genes, entrenaron modelos de AI para ofrecer predicciones a partir de los datos recopilados y tuvieron en cuenta las mediciones 3D del cráneo de las aves. «Las máquinas son mucho mejores que nosotros para encontrar patrones», afirma Beth Shapiro, científica de Colossal."
-              },
-              {
-                "t": "p",
-                "x": "El objetivo es un ave similar al dodo, no una copia exacta; aún no hay ningún polluelo, y el primero está previsto para principios de la década de 2030. Ronald Sandler, especialista en ética de Northeastern, sostiene que la desextinción debe ir acompañada de restauración del hábitat y seguimiento: «Si eso no ocurre, no es más que un proyecto científico»."
+                "x": "기계론적 분석에 따르면 의미 붕괴는 여기서 살핀 정렬 편향이나 동조 편향만으로는 설명되지 않으며, 자기회귀 생성의 본질적 속성과 맞아떨어진다. 이 결과는 여러 대규모 언어 모델 시스템이 폐쇄 루프 환경에서 열린 탐색을 이어가는 능력에 지속적인 제약이 있음을 시사한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIでドードーの\nくちばしDNAを絞り込む",
-          "body": "ColossalはAIと3D頭骨計測でドードーのくちばしを形作りうるDNA領域を絞った。",
-          "mini_headline": "AIとドードーのくちばし",
+          "headline": "LLMs同士の会話で\n語彙は増え意味は縮む",
+          "body": "LLMs同士の閉じた対話で語彙は増え意味は狭まり、13の対策はどれも確実に戻せなかった。",
+          "mini_headline": "LLMループで意味が崩壊",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-                "cap": "遺伝的な作り替えで、ミノバトからドードーらしさを引き出せるかもしれない。写真：Renee Zhang/Northeastern University"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+                "cap": "図1：3者構成のLLMシステムは、長期の自由形式シミュレーションで語彙の爆発と意味の崩壊を示す。"
               },
               {
                 "t": "p",
-                "x": "Colossalは、ドードーに最も近い現生の近縁種であるミノバトのゲノムを編集し、ドードーを復活させようとしている。同社は10月、自社のAIプラットフォームGenoMorphが、ドードーの太く鉤状に曲がったくちばしを生む遺伝的な仕組みの候補を突き止めるのに役立ったと発表した。"
+                "x": "機械は新しいものを生み出せるのか。この問いは、どんな機関も「何も生み出せない」というLovelaceの主張から、機械は外から持ち込まれたアイデアを増幅できるのかというTuringの問いまで、ほぼ二世紀にわたって議論されてきた。自律的な生成にますます使われる、相互作用する複数の大規模言語モデル（LLMs）システムは、この問いを実証的に問い直すものだ。"
               },
               {
                 "t": "p",
-                "x": "科学者たちは顔の発生の六つの段階にわたってこのハトを他の鳥類と比較し、さまざまな遺伝子がいつオンになりオフになるかを追跡した。さらに収集したデータを基に予測を出すようAIモデルを訓練し、鳥たちの3D頭骨計測値も考慮に入れた。Colossalの科学者Beth Shapiroは「パターン照合では機械のほうが私たちよりはるかに優れている」と話す。"
+                "x": "本研究は、こうしたシステムが再学習や重みの更新なしに意味の崩壊を示すことを明らかにした。見かけ上は語彙が多様でも、意味表現は体系的に収束する。このパターンはモデルファミリーを問わず、200〜1,000ラウンドにわたって保たれた。デコーディングのパラメータ、プロンプト設計、エージェント構成、活性化エンジニアリング、強化学習にまたがる13の介入実装を試したが、いずれも意味の多様性を確実には回復できなかった。"
               },
               {
                 "t": "p",
-                "x": "目指すのは正確な複製ではなくドードーに似た鳥だ。まだ孵化したひなはおらず、最初の一羽は2030年代初めを目標としている。Northeasternの倫理学者Ronald Sandlerは、絶滅種の復活には生息地の回復とモニタリングが伴わなければならないとし、「それが実現しなければ、ただの科学プロジェクトにすぎない」と述べる。"
+                "x": "メカニズム分析によれば、意味の崩壊はここで調べたアラインメントや同調のバイアスだけでは説明できず、自己回帰生成に固有の性質と整合する。この結果は、複数の大規模言語モデルシステムが閉ループ環境で自由な探索を続ける能力に、根強い制約があることを示している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "LLMs彼此对话\n词汇增多，语义收窄",
+          "body": "在LLMs闭环对话中，词汇增多而语义收窄，13种修正方法均未能可靠逆转。",
+          "mini_headline": "LLM循环陷入语义坍缩",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+                "cap": "图1：三方LLM系统在长时间开放式模拟中表现出词汇爆炸与语义坍缩。"
+              },
+              {
+                "t": "p",
+                "x": "机器能否原创新内容，这一问题已争论了近两个世纪：从Lovelace断言任何机器都不能“原创任何东西”，到Turing追问机器能否放大从外部引入的想法。越来越多被用于自主生成的多个交互式大语言模型（LLMs）系统，让这一问题得以从实证角度重新审视。"
+              },
+              {
+                "t": "p",
+                "x": "我们发现，这类系统在无需重新训练或更新权重的情况下就会出现语义坍缩：尽管表面上词汇多变，语义表征却系统性地趋同。这一模式在不同模型家族中、在200至1,000轮中都成立。所测试的13种干预实现涵盖解码参数、提示设计、智能体组成、激活工程和强化学习，均未能可靠地恢复语义多样性。"
+              },
+              {
+                "t": "p",
+                "x": "机制分析表明，语义坍缩并不能仅归因于本文考察的对齐或从众偏差，而与自回归生成的内在属性相一致。我们的结果表明，多个大语言模型系统在闭环环境中维持开放式探索的能力存在持续性限制。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los LLMs que conversan ganan\npalabras pero pierden sentido",
+          "body": "En diálogos cerrados entre LLMs, el vocabulario creció y el sentido se estrechó; 13 remedios no lo revirtieron.",
+          "mini_headline": "Los bucles de LLM colapsan en significado",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+                "cap": "Fig. 1: Los sistemas de tres LLM muestran una explosión léxica y un colapso semántico en simulaciones abiertas prolongadas."
+              },
+              {
+                "t": "p",
+                "x": "Si las máquinas pueden originar contenido nuevo se ha debatido durante casi dos siglos, desde la afirmación de Lovelace de que ninguna máquina puede “originar nada” hasta la pregunta de Turing sobre si una máquina puede amplificar ideas traídas desde fuera. Los sistemas de múltiples grandes modelos de lenguaje (LLMs) que interactúan entre sí, cada vez más usados para la generación autónoma, reabren empíricamente esta cuestión."
+              },
+              {
+                "t": "p",
+                "x": "Aquí mostramos que estos sistemas presentan un colapso semántico, que se manifiesta en una convergencia sistemática de las representaciones semánticas pese a la aparente variación léxica, sin reentrenamiento ni actualización de pesos. El patrón se mantiene en distintas familias de modelos y a lo largo de 200 a 1.000 rondas. Las 13 implementaciones de intervención probadas, que abarcan parámetros de decodificación, diseño de prompts, composición de agentes, ingeniería de activaciones y aprendizaje por refuerzo, no restauraron de forma fiable la diversidad semántica."
+              },
+              {
+                "t": "p",
+                "x": "Los análisis mecanicistas sugieren que el colapso semántico no se debe únicamente a los sesgos de alineación o de conformidad examinados aquí, sino que es coherente con propiedades intrínsecas de la generación autorregresiva. Nuestros resultados apuntan a limitaciones persistentes en la capacidad de los sistemas de múltiples grandes modelos de lenguaje para sostener una exploración abierta en entornos de bucle cerrado."
               }
             ]
           }
@@ -1121,15 +647,15 @@
       }
     },
     {
-      "id": "quanta-snowfly-antifreeze",
+      "id": "eurac-europe-snow-600yr",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AlphaFold로 본\n눈파리의 추위 생존법",
-      "body": "AlphaFold로 들여다본 눈파리 미지 유전자는 남극 어류 부동 단백질을 닮았다.",
-      "mini_headline": "AlphaFold와 눈파리",
+      "headline": "여섯 세기의 눈 기록\n유럽의 눈 계절이 줄었다",
+      "body": "머신러닝으로 되살린 유럽의 봄 적설이 mid-1800s 이후 최대 30% 줄었다.",
+      "mini_headline": "짧아지는 유럽의 눈 계절",
       "tool": "Science",
-      "source": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -1137,179 +663,209 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-            "cap": "눈파리 유전체에서 남극 어류와 동면하는 북극 포유류의 것과 비슷한 내동결성 유전자가 나왔다."
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
           },
           {
             "t": "p",
-            "x": "눈파리는 얼기 직전까지 움직이고, 고를 수만 있다면 영하의 온도를 더 좋아한다. Northwestern의 Marco Gallio와 함께 눈파리 유전체 프로젝트를 공동으로 이끈 Lund University의 유전학자 Marcus Stensmyr는 “어떻게 봐도 이미 죽었어야 한다”고 말한다."
+            "x": "Eurac Research 연구진이 기후 재분석 자료에 머신러닝을 결합해 1421년부터 2008년까지, 약 여섯 세기 동안의 유럽 적설을 복원했다. 결과는 Communications Earth & Environment에 실렸다."
+          },
+          {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+            "cap": "유난히 혹독했던 1709년 1월과 눈이 크게 모자랐던 2007년 1월의 적설 지도. 출처: Eurac Research / Claudia Notarnicola"
           },
           {
             "t": "p",
-            "x": "연구팀은 눈파리에서 많이 발현되는 유전자 한 무리를 찾았지만 데이터베이스에는 일치하는 항목이 없었다. 난감해진 연구팀이 AI 소프트웨어 AlphaFold로 이 유전자들이 만드는 단백질 구조를 모델링하자, 남극 어류의 부동 단백질과 매우 닮은 구조가 나타났다."
+            "x": "적설 면적은 12월과 1월에 최대 20%, 4월과 5월에 최대 30% 줄었다. 감소는 주로 북위 50° 이상 지역에서 나타났다. 2월과 3월은 비교적 안정적이었다. 줄어들기 시작한 때는 19세기 중반(mid-19th century) 무렵으로, 가장 유력한 시점은 1848년경(가능 범위 1822–1874년)이다."
           },
           {
-            "t": "video",
-            "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+            "cap": "계절별 적설: mid-1800s 이전에는 뚜렷한 추세가 없었지만 이후 크게 줄었다. 출처: Eurac Research / Claudia Notarnicola"
           },
           {
             "t": "p",
-            "x": "유전체에는 동면 포유류의 열 생성과 관련된 서열도 들어 있다. 과학자들은 이 메커니즘이 가설이라고 강조한다. 눈파리의 부동 유전자를 발현하도록 만든 Drosophila는 영하에서 더 잘 버텼지만, 비판자들은 직접 측정한 결과를 원한다."
+            "x": "기온이 올라 눈 대신 비가 내린 것이 주된 원인이다. 지중해와 스칸디나비아에서는 강수량 감소도 한몫했다. 모델은 지상 관측과 위성 자료, 역사 기록·미술 작품·나이테 같은 대리 자료로 검증했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AlphaFold helps explain how\nsnow flies survive the cold",
-          "body": "AlphaFold models showed that unmatched snow fly genes encode proteins resembling Antarctic fish antifreeze proteins.",
-          "mini_headline": "AlphaFold and snow flies",
+          "headline": "Six centuries of snow show\nEurope's season shrinking",
+          "body": "Machine learning rebuilt European snow cover back to 1421, showing spring snow down up to 30% since the mid-1800s.",
+          "mini_headline": "Europe's snow season shrinks",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-                "cap": "A study of the snow fly genome found freeze-tolerance genes similar to those of Antarctic fish and hibernating Arctic mammals."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
               },
               {
                 "t": "p",
-                "x": "Snow flies stay active right up until they freeze, and prefer subzero temperatures when given the choice. “They should be dead, by all accounts,” says Lund University geneticist Marcus Stensmyr, who co-led the snow fly genome project with Northwestern’s Marco Gallio."
+                "x": "Eurac Research scientists combined climate reanalysis data with machine learning to reconstruct European snow cover from 1421 to 2008, about six centuries. The study appears in Communications Earth & Environment."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+                "cap": "Snow cover maps of January 1709, a very harsh winter, and January 2007, a year with a severe snow deficit. Credit: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "The team identified a set of genes that snow flies express highly, but found no matches in databases. They were flummoxed until they used the AI software AlphaFold to model the protein structures the genes encode, revealing structures that strongly resemble the antifreeze proteins of Antarctic fish."
+                "x": "Snow extent declined by up to 20% in December and January and by up to 30% in April and May, mainly at latitudes above 50°N, while February and March stayed relatively stable. The decline began around the mid-19th century, most likely around 1848 (plausible range 1822–1874)."
               },
               {
-                "t": "video",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+                "cap": "Snow cover by season: no clear trend before the mid-1800s, a significant decline afterward. Credit: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "The genome also holds sequences linked to heat generation in hibernating mammals. The scientists stress that these mechanisms are hypotheses: Drosophila engineered to express the snow fly’s antifreeze genes survived better at subzero temperatures, but critics want direct measurements."
+                "x": "Rising temperatures that turn snowfall into rain are the main driver; lower precipitation also contributed, especially in the Mediterranean and Scandinavia. The model was validated with ground measurements, satellite data and proxy sources such as historical records, art and tree rings."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AlphaFold로 본\n눈파리의 추위 생존법",
-          "body": "AlphaFold로 들여다본 눈파리 미지 유전자는 남극 어류 부동 단백질을 닮았다.",
-          "mini_headline": "AlphaFold와 눈파리",
+          "headline": "여섯 세기의 눈 기록\n유럽의 눈 계절이 줄었다",
+          "body": "머신러닝으로 되살린 유럽의 봄 적설이 mid-1800s 이후 최대 30% 줄었다.",
+          "mini_headline": "짧아지는 유럽의 눈 계절",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-                "cap": "눈파리 유전체에서 남극 어류와 동면하는 북극 포유류의 것과 비슷한 내동결성 유전자가 나왔다."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
               },
               {
                 "t": "p",
-                "x": "눈파리는 얼기 직전까지 움직이고, 고를 수만 있다면 영하의 온도를 더 좋아한다. Northwestern의 Marco Gallio와 함께 눈파리 유전체 프로젝트를 공동으로 이끈 Lund University의 유전학자 Marcus Stensmyr는 “어떻게 봐도 이미 죽었어야 한다”고 말한다."
+                "x": "Eurac Research 연구진이 기후 재분석 자료에 머신러닝을 결합해 1421년부터 2008년까지, 약 여섯 세기 동안의 유럽 적설을 복원했다. 결과는 Communications Earth & Environment에 실렸다."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+                "cap": "유난히 혹독했던 1709년 1월과 눈이 크게 모자랐던 2007년 1월의 적설 지도. 출처: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "연구팀은 눈파리에서 많이 발현되는 유전자 한 무리를 찾았지만 데이터베이스에는 일치하는 항목이 없었다. 난감해진 연구팀이 AI 소프트웨어 AlphaFold로 이 유전자들이 만드는 단백질 구조를 모델링하자, 남극 어류의 부동 단백질과 매우 닮은 구조가 나타났다."
+                "x": "적설 면적은 12월과 1월에 최대 20%, 4월과 5월에 최대 30% 줄었다. 감소는 주로 북위 50° 이상 지역에서 나타났다. 2월과 3월은 비교적 안정적이었다. 줄어들기 시작한 때는 19세기 중반(mid-19th century) 무렵으로, 가장 유력한 시점은 1848년경(가능 범위 1822–1874년)이다."
               },
               {
-                "t": "video",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+                "cap": "계절별 적설: mid-1800s 이전에는 뚜렷한 추세가 없었지만 이후 크게 줄었다. 출처: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "유전체에는 동면 포유류의 열 생성과 관련된 서열도 들어 있다. 과학자들은 이 메커니즘이 가설이라고 강조한다. 눈파리의 부동 유전자를 발현하도록 만든 Drosophila는 영하에서 더 잘 버텼지만, 비판자들은 직접 측정한 결과를 원한다."
+                "x": "기온이 올라 눈 대신 비가 내린 것이 주된 원인이다. 지중해와 스칸디나비아에서는 강수량 감소도 한몫했다. 모델은 지상 관측과 위성 자료, 역사 기록·미술 작품·나이테 같은 대리 자료로 검증했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AlphaFoldで迫る\nユキガガンボの耐寒の謎",
-          "body": "AlphaFoldで、ユキガガンボの未知の遺伝子が南極魚の不凍タンパク質に似ると判明した。",
-          "mini_headline": "AlphaFoldとユキガガンボ",
+          "headline": "6世紀分の雪が示す\n欧州の雪の季節の縮小",
+          "body": "機械学習で1421年からの欧州の積雪を復元、春の雪はmid-1800s以降最大30%減った。",
+          "mini_headline": "欧州の雪の季節が縮む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-                "cap": "ユキガガンボのゲノム研究で、南極の魚や冬眠する北極の哺乳類と似た耐凍性遺伝子が見つかった。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
               },
               {
                 "t": "p",
-                "x": "ユキガガンボは凍りつく直前まで活動し、選べるなら氷点下の温度を好む。NorthwesternのMarco Gallioとともにユキガガンボのゲノム計画を共同で率いたLund Universityの遺伝学者Marcus Stensmyrは「どう考えても死んでいるはずだ」と言う。"
+                "x": "Eurac Researchの研究者らは、気候再解析データと機械学習を組み合わせ、1421年から2008年まで約六世紀にわたる欧州の積雪を復元した。研究成果はCommunications Earth & Environmentに掲載されている。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+                "cap": "非常に厳しい冬だった1709年1月と、深刻な雪不足だった2007年1月の積雪分布図。提供：Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "チームはユキガガンボで強く発現している遺伝子群を特定したが、データベースには一致するものがなかった。途方に暮れていたが、AIソフトウェアAlphaFoldでそれらの遺伝子がコードするタンパク質の構造をモデル化したところ、南極の魚の不凍タンパク質によく似た構造が現れた。"
+                "x": "積雪面積は12月と1月に最大20%、4月と5月に最大30%減少し、主に北緯50°以北で目立った。一方、2月と3月は比較的安定していた。減少は19世紀半ば（mid-19th century）ごろ、最も可能性が高いのは1848年ごろ（妥当な範囲は1822–1874年）に始まった。"
               },
               {
-                "t": "video",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+                "cap": "季節別の積雪：mid-1800s以前には明確な傾向がなく、その後は大きく減少した。提供：Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "ゲノムには、冬眠する哺乳類の熱産生に関わる配列も含まれている。研究者らはこれらの仕組みが仮説にすぎないと強調する。ユキガガンボの不凍遺伝子を発現させたDrosophilaは氷点下でよりよく生き延びたが、批判的な研究者は直接の測定を求めている。"
+                "x": "主な要因は、降雪を雨に変える気温上昇である。降水量の減少も、特に地中海地域とスカンディナビアで影響した。モデルは地上観測、衛星データ、さらに歴史記録や美術作品、樹木の年輪といった代替資料で検証された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AlphaFold揭示\n雪蝇如何熬过严寒",
-          "body": "AlphaFold模型显示，雪蝇中无匹配的基因编码出类似南极鱼类抗冻蛋白的蛋白质。",
-          "mini_headline": "AlphaFold与雪蝇",
+          "headline": "六个世纪的积雪记录\n显示欧洲雪季在缩短",
+          "body": "机器学习将欧洲积雪复原至1421年，显示mid-1800s以来春季积雪减少多达30%。",
+          "mini_headline": "欧洲雪季在缩短",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-                "cap": "一项雪蝇基因组研究发现了与南极鱼类和冬眠北极哺乳动物相似的耐冻基因。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
               },
               {
                 "t": "p",
-                "x": "雪蝇直到被冻住之前都保持活跃，而且在可以选择时更偏爱零下温度。与Northwestern的Marco Gallio共同领导雪蝇基因组项目的Lund University遗传学家Marcus Stensmyr说：“无论怎么看，它们都应该已经死了。”"
+                "x": "Eurac Research的科学家将气候再分析数据与机器学习相结合，重建了1421年至2008年约六个世纪的欧洲积雪覆盖。研究发表于Communications Earth & Environment。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+                "cap": "1709年1月（极为严酷的冬季）与2007年1月（严重缺雪的年份）的积雪分布图。来源：Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "团队找到了一组在雪蝇体内高度表达的基因，但在数据库中找不到任何匹配。他们一度困惑不已，直到使用AI软件AlphaFold对这些基因编码的蛋白质结构进行建模，结果显示这些结构与南极鱼类的抗冻蛋白高度相似。"
+                "x": "积雪范围在12月和1月减少多达20%，在4月和5月减少多达30%，主要发生在北纬50°以上地区，而2月和3月相对稳定。下降始于19世纪中叶（mid-19th century）前后，最可能在1848年左右（合理区间为1822–1874年）。"
               },
               {
-                "t": "video",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+                "cap": "分季节积雪覆盖：mid-1800s之前没有明显趋势，之后显著下降。来源：Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "基因组中还含有与冬眠哺乳动物产热相关的序列。科学家强调，这些机制仍属假说：经改造表达雪蝇抗冻基因的Drosophila在零下温度中存活得更好，但批评者希望看到直接测量结果。"
+                "x": "气温上升使降雪变为降雨，是主要驱动因素；降水减少也有影响，在地中海地区和斯堪的纳维亚尤为明显。该模型通过地面观测、卫星数据以及历史记录、艺术作品和树木年轮等代用资料进行了验证。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AlphaFold explica cómo la mosca\nde la nieve sobrevive al frío",
-          "body": "Según AlphaFold, genes sin par de la mosca de nieve codifican proteínas como las anticongelantes de peces antárticos.",
-          "mini_headline": "AlphaFold y la mosca de la nieve",
+          "headline": "Seis siglos de nieve muestran\ncómo mengua la nieve en Europa",
+          "body": "El aprendizaje automático reconstruyó la nieve europea hasta 1421; la de primavera bajó hasta un 30% desde mid-1800s.",
+          "mini_headline": "Se acorta la temporada de nieve en Europa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-                "cap": "Un estudio del genoma de la mosca de la nieve halló genes de tolerancia a la congelación similares a los de peces antárticos y mamíferos árticos que hibernan."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
               },
               {
                 "t": "p",
-                "x": "Las moscas de la nieve siguen activas hasta el momento en que se congelan y, si pueden elegir, prefieren temperaturas bajo cero. «Deberían estar muertas, se mire por donde se mire», dice el genetista Marcus Stensmyr, de la Lund University, que codirigió el proyecto del genoma de la mosca de la nieve con Marco Gallio, de Northwestern."
+                "x": "Científicos de Eurac Research combinaron datos de reanálisis climático con aprendizaje automático para reconstruir la cubierta de nieve europea de 1421 a 2008, unos seis siglos. El estudio se publica en Communications Earth & Environment."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+                "cap": "Mapas de cubierta de nieve de enero de 1709, un invierno muy duro, y de enero de 2007, un año con un grave déficit de nieve. Crédito: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "El equipo identificó un conjunto de genes que las moscas de la nieve expresan en abundancia, pero no encontró coincidencias en las bases de datos. Estaban desconcertados hasta que usaron el software de AI AlphaFold para modelar las estructuras de las proteínas que codifican esos genes, lo que reveló estructuras muy parecidas a las proteínas anticongelantes de los peces antárticos."
+                "x": "La extensión de la nieve disminuyó hasta un 20% en diciembre y enero y hasta un 30% en abril y mayo, sobre todo en latitudes por encima de 50°N, mientras que febrero y marzo se mantuvieron relativamente estables. El descenso comenzó hacia mediados del siglo XIX (mid-19th century), muy probablemente en torno a 1848 (rango plausible: 1822–1874)."
               },
               {
-                "t": "video",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+                "cap": "Cubierta de nieve por estación: sin una tendencia clara antes de mediados del siglo XIX y con un descenso significativo después. Crédito: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "El genoma también contiene secuencias vinculadas a la generación de calor en mamíferos que hibernan. Los científicos subrayan que estos mecanismos son hipótesis: ejemplares de Drosophila modificados para expresar los genes anticongelantes de la mosca de la nieve sobrevivieron mejor a temperaturas bajo cero, pero los críticos piden mediciones directas."
+                "x": "El principal factor es el aumento de las temperaturas, que convierte la nieve en lluvia; la menor precipitación también contribuyó, sobre todo en el Mediterráneo y Escandinavia. El modelo se validó con mediciones en tierra, datos satelitales y fuentes indirectas como registros históricos, arte y anillos de los árboles."
               }
             ]
           }
@@ -1317,125 +873,759 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AlphaFold로 본\n눈파리의 추위 생존법",
-          "body": "AlphaFold로 보니 눈파리 미지 유전자는 남극 어류 부동 단백질과 닮았다.",
-          "mini_headline": "AlphaFold와 눈파리",
+          "headline": "여섯 세기의 눈 기록\n유럽의 눈 계절이 줄었다",
+          "body": "머신러닝으로 복원한 유럽 봄 적설은 mid-1800s 뒤 최대 30% 줄었다.",
+          "mini_headline": "짧아지는 유럽의 눈 계절",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-                "cap": "눈파리 유전체 연구에서 남극 어류와 동면하는 북극 포유류의 것과 비슷한 내동결성 유전자가 발견됐다."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
               },
               {
                 "t": "p",
-                "x": "눈파리는 얼어붙기 직전까지 활동하며, 선택권이 주어지면 영하의 온도를 더 좋아한다. Northwestern의 Marco Gallio와 함께 눈파리 유전체 프로젝트를 공동으로 이끈 Lund University의 유전학자 Marcus Stensmyr는 “어떻게 봐도 이미 죽었어야 한다”고 말한다."
+                "x": "Eurac Research 연구진은 기후 재분석 자료와 머신러닝을 결합해 1421년부터 2008년까지 약 여섯 세기에 걸친 유럽의 적설을 복원했다. 연구 결과는 Communications Earth & Environment에 실렸다."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+                "cap": "매우 혹독한 겨울이었던 1709년 1월과 눈이 크게 부족했던 2007년 1월의 적설 지도. 출처: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "연구팀은 눈파리에서 많이 발현되는 유전자 한 무리를 찾았지만 데이터베이스에서 일치하는 항목을 찾지 못했다. 당혹스러워하던 연구팀은 AI 소프트웨어 AlphaFold로 이 유전자들이 암호화하는 단백질 구조를 모델링했고, 남극 어류의 부동 단백질과 매우 닮은 구조를 확인했다."
+                "x": "적설 면적은 12월과 1월에 최대 20%, 4월과 5월에 최대 30% 줄었고, 감소는 주로 북위 50° 이상 지역에서 나타났다. 반면 2월과 3월은 비교적 안정적이었다. 감소는 19세기 중반(mid-19th century) 무렵, 가장 유력하게는 1848년경(가능 범위 1822–1874년)에 시작됐다."
               },
               {
-                "t": "video",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+                "cap": "계절별 적설: mid-1800s 이전에는 뚜렷한 추세가 없다가 이후 크게 감소했다. 출처: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "유전체에는 동면하는 포유류의 열 생성과 관련된 서열도 있다. 과학자들은 이 메커니즘이 가설이라고 강조한다. 눈파리의 부동 유전자를 발현하도록 조작한 Drosophila는 영하에서 더 잘 살아남았지만, 비판자들은 직접 측정을 원한다."
+                "x": "눈 대신 비를 내리게 하는 기온 상승이 주된 원인이며, 특히 지중해와 스칸디나비아에서는 강수량 감소도 영향을 미쳤다. 모델은 지상 관측, 위성 자료, 그리고 역사 기록·미술 작품·나이테 같은 대리 자료로 검증했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AlphaFoldで迫る\nユキガガンボの耐寒の謎",
-          "body": "AlphaFoldで、ユキガガンボの未知の遺伝子が南極魚の不凍タンパク質に似ると判明した。",
-          "mini_headline": "AlphaFoldとユキガガンボ",
+          "headline": "6世紀分の雪が示す\n欧州の雪の季節の縮小",
+          "body": "機械学習で1421年からの欧州の積雪を復元、春の雪はmid-1800s以降最大30%減った。",
+          "mini_headline": "欧州の雪の季節が縮む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-                "cap": "ユキガガンボのゲノム研究で、南極の魚や冬眠する北極の哺乳類と似た耐凍性遺伝子が見つかった。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
               },
               {
                 "t": "p",
-                "x": "ユキガガンボは凍りつく直前まで活動し、選べるなら氷点下の温度を好む。NorthwesternのMarco Gallioとともにユキガガンボのゲノム計画を共同で率いたLund Universityの遺伝学者Marcus Stensmyrは「どう考えても死んでいるはずだ」と言う。"
+                "x": "Eurac Researchの研究者らは、気候再解析データと機械学習を組み合わせ、1421年から2008年まで約六世紀にわたる欧州の積雪を復元した。研究成果はCommunications Earth & Environmentに掲載されている。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+                "cap": "非常に厳しい冬だった1709年1月と、深刻な雪不足だった2007年1月の積雪分布図。提供：Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "チームはユキガガンボで強く発現している遺伝子群を特定したが、データベースには一致するものがなかった。途方に暮れていたが、AIソフトウェアAlphaFoldでそれらの遺伝子がコードするタンパク質の構造をモデル化したところ、南極の魚の不凍タンパク質によく似た構造が現れた。"
+                "x": "積雪面積は12月と1月に最大20%、4月と5月に最大30%減少し、主に北緯50°以北で目立った。一方、2月と3月は比較的安定していた。減少は19世紀半ば（mid-19th century）ごろ、最も可能性が高いのは1848年ごろ（妥当な範囲は1822–1874年）に始まった。"
               },
               {
-                "t": "video",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+                "cap": "季節別の積雪：mid-1800s以前には明確な傾向がなく、その後は大きく減少した。提供：Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "ゲノムには、冬眠する哺乳類の熱産生に関わる配列も含まれている。研究者らはこれらの仕組みが仮説にすぎないと強調する。ユキガガンボの不凍遺伝子を発現させたDrosophilaは氷点下でよりよく生き延びたが、批判的な研究者は直接の測定を求めている。"
+                "x": "主な要因は、降雪を雨に変える気温上昇である。降水量の減少も、特に地中海地域とスカンディナビアで影響した。モデルは地上観測、衛星データ、さらに歴史記録や美術作品、樹木の年輪といった代替資料で検証された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AlphaFold揭示\n雪蝇如何熬过严寒",
-          "body": "AlphaFold模型显示，雪蝇中无匹配的基因编码出类似南极鱼类抗冻蛋白的蛋白质。",
-          "mini_headline": "AlphaFold与雪蝇",
+          "headline": "六个世纪的积雪记录\n显示欧洲雪季在缩短",
+          "body": "机器学习将欧洲积雪复原至1421年，显示mid-1800s以来春季积雪减少多达30%。",
+          "mini_headline": "欧洲雪季在缩短",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-                "cap": "一项雪蝇基因组研究发现了与南极鱼类和冬眠北极哺乳动物相似的耐冻基因。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
               },
               {
                 "t": "p",
-                "x": "雪蝇直到被冻住之前都保持活跃，而且在可以选择时更偏爱零下温度。与Northwestern的Marco Gallio共同领导雪蝇基因组项目的Lund University遗传学家Marcus Stensmyr说：“无论怎么看，它们都应该已经死了。”"
+                "x": "Eurac Research的科学家将气候再分析数据与机器学习相结合，重建了1421年至2008年约六个世纪的欧洲积雪覆盖。研究发表于Communications Earth & Environment。"
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+                "cap": "1709年1月（极为严酷的冬季）与2007年1月（严重缺雪的年份）的积雪分布图。来源：Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "团队找到了一组在雪蝇体内高度表达的基因，但在数据库中找不到任何匹配。他们一度困惑不已，直到使用AI软件AlphaFold对这些基因编码的蛋白质结构进行建模，结果显示这些结构与南极鱼类的抗冻蛋白高度相似。"
+                "x": "积雪范围在12月和1月减少多达20%，在4月和5月减少多达30%，主要发生在北纬50°以上地区，而2月和3月相对稳定。下降始于19世纪中叶（mid-19th century）前后，最可能在1848年左右（合理区间为1822–1874年）。"
               },
               {
-                "t": "video",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+                "cap": "分季节积雪覆盖：mid-1800s之前没有明显趋势，之后显著下降。来源：Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "基因组中还含有与冬眠哺乳动物产热相关的序列。科学家强调，这些机制仍属假说：经改造表达雪蝇抗冻基因的Drosophila在零下温度中存活得更好，但批评者希望看到直接测量结果。"
+                "x": "气温上升使降雪变为降雨，是主要驱动因素；降水减少也有影响，在地中海地区和斯堪的纳维亚尤为明显。该模型通过地面观测、卫星数据以及历史记录、艺术作品和树木年轮等代用资料进行了验证。"
               }
             ]
           }
         },
         "es": {
-          "headline": "AlphaFold explica cómo la mosca\nde la nieve sobrevive al frío",
-          "body": "Según AlphaFold, genes sin par de la mosca de nieve codifican proteínas como las anticongelantes de peces antárticos.",
-          "mini_headline": "AlphaFold y la mosca de la nieve",
+          "headline": "Seis siglos de nieve muestran\ncómo mengua la nieve en Europa",
+          "body": "El aprendizaje automático reconstruyó la nieve europea hasta 1421; la de primavera bajó hasta un 30% desde mid-1800s.",
+          "mini_headline": "Se acorta la temporada de nieve en Europa",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Lede-scaled.webp",
-                "cap": "Un estudio del genoma de la mosca de la nieve halló genes de tolerancia a la congelación similares a los de peces antárticos y mamíferos árticos que hibernan."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
               },
               {
                 "t": "p",
-                "x": "Las moscas de la nieve siguen activas hasta el momento en que se congelan y, si pueden elegir, prefieren temperaturas bajo cero. «Deberían estar muertas, se mire por donde se mire», dice el genetista Marcus Stensmyr, de la Lund University, que codirigió el proyecto del genoma de la mosca de la nieve con Marco Gallio, de Northwestern."
+                "x": "Científicos de Eurac Research combinaron datos de reanálisis climático con aprendizaje automático para reconstruir la cubierta de nieve europea de 1421 a 2008, unos seis siglos. El estudio se publica en Communications Earth & Environment."
+              },
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+                "cap": "Mapas de cubierta de nieve de enero de 1709, un invierno muy duro, y de enero de 2007, un año con un grave déficit de nieve. Crédito: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "El equipo identificó un conjunto de genes que las moscas de la nieve expresan en abundancia, pero no encontró coincidencias en las bases de datos. Estaban desconcertados hasta que usaron el software de AI AlphaFold para modelar las estructuras de las proteínas que codifican esos genes, lo que reveló estructuras muy parecidas a las proteínas anticongelantes de los peces antárticos."
+                "x": "La extensión de la nieve disminuyó hasta un 20% en diciembre y enero y hasta un 30% en abril y mayo, sobre todo en latitudes por encima de 50°N, mientras que febrero y marzo se mantuvieron relativamente estables. El descenso comenzó hacia mediados del siglo XIX (mid-19th century), muy probablemente en torno a 1848 (rango plausible: 1822–1874)."
               },
               {
-                "t": "video",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-crTK.mp4"
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+                "cap": "Cubierta de nieve por estación: sin una tendencia clara antes de mediados del siglo XIX y con un descenso significativo después. Crédito: Eurac Research / Claudia Notarnicola"
               },
               {
                 "t": "p",
-                "x": "El genoma también contiene secuencias vinculadas a la generación de calor en mamíferos que hibernan. Los científicos subrayan que estos mecanismos son hipótesis: ejemplares de Drosophila modificados para expresar los genes anticongelantes de la mosca de la nieve sobrevivieron mejor a temperaturas bajo cero, pero los críticos piden mediciones directas."
+                "x": "El principal factor es el aumento de las temperaturas, que convierte la nieve en lluvia; la menor precipitación también contribuyó, sobre todo en el Mediterráneo y Escandinavia. El modelo se validó con mediciones en tierra, datos satelitales y fuentes indirectas como registros históricos, arte y anillos de los árboles."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "aps-blood-plasma-ir-fingerprint",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "적외선 혈액 스펙트럼은\n개인의 지문과 같다",
+      "body": "4회 방문으로 학습한 머신러닝이 5회차 혈장 적외선 스펙트럼으로 개인을 가려냈다.",
+      "mini_headline": "신분증이 된 혈액 스펙트럼",
+      "tool": "Science",
+      "source": "Physics (APS)",
+      "url": "https://physics.aps.org/articles/v19/168",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+            "cap": "세포 없음. 혈장(노란색)은 전혈을 원심분리해 혈구를 걷어내고 남은 성분이다."
+          },
+          {
+            "t": "p",
+            "x": "혈장의 적외선 스펙트럼에는 많은 사람 가운데 한 명을 가려낼 만큼의 정보가 담겨 있다. 연구진이 이를 보여줬다. 이전 연구는 참가자가 50명 미만이었지만 이번에는 수천 명이 참여했다."
+          },
+          {
+            "t": "p",
+            "x": "뮌헨 대학교 Kosmas Kepesidis 연구팀은 Health for Hungary–Hungary for Health 연구에 참여한 헝가리 성인 4704명의 혈액 시료를 분석했다. 시료는 약 18개월 동안 다섯 차례 연속 방문에서 모았다. 시료마다 27가지 표준 혈액 검사를 하고 적외선 흡수 스펙트럼을 기록했다. 개인성 지수는 적외선 주파수 전반에서 평균 0.549였고 27가지 임상 검사에서는 0.466이었다."
+          },
+          {
+            "t": "img",
+            "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+            "cap": "생체분자 신호. 사람 혈액의 적외선 스펙트럼에는 젖산을 비롯한 수많은 생체분자의 신호가 담긴다."
+          },
+          {
+            "t": "p",
+            "x": "연구진은 머신러닝과 정보 이론으로 한 사람의 첫 네 차례 방문을 학습하고 다섯 번째 방문으로 시험했다. 집단 규모가 수백 명을 넘어서자 적외선 프로필이 표준 혈액 검사를 앞질렀다. 4500명 기준 정확도는 임상 검사가 64%, 적외선 지문이 약 73%였고 둘을 합치면 90%를 넘었다. 연구팀의 다음 목표는 초기 단계 질병 표지자다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Infrared blood spectra work\nlike a personal fingerprint",
+          "body": "Trained on four visits, machine learning used plasma infrared spectra to identify individuals at their fifth visit.",
+          "mini_headline": "Blood spectra as an ID",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+                "cap": "No cells attached. Blood plasma (yellow) is what remains when blood cells are removed by centrifugation from whole blood."
+              },
+              {
+                "t": "p",
+                "x": "Researchers have shown that an infrared spectrum of blood plasma contains enough information to identify a single individual from among many. Earlier studies involved fewer than 50 subjects; the new work includes thousands of participants."
+              },
+              {
+                "t": "p",
+                "x": "Kosmas Kepesidis of the University of Munich and his team analyzed blood samples from 4704 Hungarian adults during five consecutive visits over roughly 18 months, from the Health for Hungary–Hungary for Health study. Each sample received 27 standard blood tests and had its infrared absorption spectrum recorded. The index of individuality averaged 0.549 across infrared frequencies versus 0.466 across the 27 clinical tests."
+              },
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+                "cap": "Biomolecular signature. Infrared spectra of human blood contain signals from a large number of biomolecules, such as lactic acid."
+              },
+              {
+                "t": "p",
+                "x": "Using machine learning and information theory, trained on a person’s first four visits and tested on the fifth, the infrared profiles outperformed standard blood tests once the group exceeded a few hundred people. For 4500 people, clinical tests had 64% accuracy, infrared fingerprinting nearly 73%, and combining both pushed accuracy above 90%. The team is now turning toward early-stage disease markers."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "적외선 혈액 스펙트럼은\n개인의 지문과 같다",
+          "body": "4회 방문으로 학습한 머신러닝이 5회차 혈장 적외선 스펙트럼으로 개인을 가려냈다.",
+          "mini_headline": "신분증이 된 혈액 스펙트럼",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+                "cap": "세포 없음. 혈장(노란색)은 전혈을 원심분리해 혈구를 걷어내고 남은 성분이다."
+              },
+              {
+                "t": "p",
+                "x": "혈장의 적외선 스펙트럼에는 많은 사람 가운데 한 명을 가려낼 만큼의 정보가 담겨 있다. 연구진이 이를 보여줬다. 이전 연구는 참가자가 50명 미만이었지만 이번에는 수천 명이 참여했다."
+              },
+              {
+                "t": "p",
+                "x": "뮌헨 대학교 Kosmas Kepesidis 연구팀은 Health for Hungary–Hungary for Health 연구에 참여한 헝가리 성인 4704명의 혈액 시료를 분석했다. 시료는 약 18개월 동안 다섯 차례 연속 방문에서 모았다. 시료마다 27가지 표준 혈액 검사를 하고 적외선 흡수 스펙트럼을 기록했다. 개인성 지수는 적외선 주파수 전반에서 평균 0.549였고 27가지 임상 검사에서는 0.466이었다."
+              },
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+                "cap": "생체분자 신호. 사람 혈액의 적외선 스펙트럼에는 젖산을 비롯한 수많은 생체분자의 신호가 담긴다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 머신러닝과 정보 이론으로 한 사람의 첫 네 차례 방문을 학습하고 다섯 번째 방문으로 시험했다. 집단 규모가 수백 명을 넘어서자 적외선 프로필이 표준 혈액 검사를 앞질렀다. 4500명 기준 정확도는 임상 검사가 64%, 적외선 지문이 약 73%였고 둘을 합치면 90%를 넘었다. 연구팀의 다음 목표는 초기 단계 질병 표지자다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "血液の赤外スペクトルは\n個人の指紋になる",
+          "body": "4回分の来院データで訓練した機械学習が、血漿の赤外スペクトルで5回目に個人を特定した。",
+          "mini_headline": "血液スペクトルをIDに",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+                "cap": "細胞を含まない。血漿（黄色）は、全血から遠心分離で血球を取り除いた後に残る成分である。"
+              },
+              {
+                "t": "p",
+                "x": "研究者らは、血漿の赤外スペクトルに、多数の中から一人の個人を特定できるだけの情報が含まれることを示した。従来の研究の被験者は50人未満だったが、今回の研究には数千人が参加している。"
+              },
+              {
+                "t": "p",
+                "x": "ミュンヘン大学のKosmas Kepesidisらのチームは、Health for Hungary–Hungary for Health研究に参加したハンガリーの成人4704人の血液試料を、約18カ月にわたる5回の連続した来院で分析した。各試料について27項目の標準的な血液検査を行い、赤外吸収スペクトルを記録した。個人性指数は赤外周波数全体で平均0.549、27項目の臨床検査では0.466だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+                "cap": "生体分子のシグネチャー。ヒト血液の赤外スペクトルには、乳酸など多数の生体分子からの信号が含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "機械学習と情報理論を用い、各人の最初の4回の来院で訓練し5回目で検証したところ、集団が数百人を超えると赤外プロファイルが標準的な血液検査を上回った。4500人では臨床検査の精度が64%、赤外指紋法が約73%で、両者を組み合わせると精度は90%を超えた。チームは現在、初期段階の疾患マーカーに目を向けている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "血液红外光谱\n如同个人指纹",
+          "body": "机器学习用四次就诊数据训练后，凭血浆红外光谱在第五次就诊时识别出个人。",
+          "mini_headline": "血液光谱可作身份标识",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+                "cap": "不含细胞。血浆（黄色）是全血经离心去除血细胞后剩下的部分。"
+              },
+              {
+                "t": "p",
+                "x": "研究人员证明，血浆的红外光谱所含信息足以从众多人中识别出某一个体。此前的研究受试者不足50人，而这项新研究的参与者达数千人。"
+              },
+              {
+                "t": "p",
+                "x": "慕尼黑大学的Kosmas Kepesidis及其团队分析了来自Health for Hungary–Hungary for Health研究的4704名匈牙利成年人的血液样本，这些样本采集自约18个月内的五次连续就诊。每份样本都进行了27项标准血液检测，并记录了红外吸收光谱。个体性指数在各红外频率上平均为0.549，而27项临床检测为0.466。"
+              },
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+                "cap": "生物分子特征。人体血液的红外光谱包含来自大量生物分子（如乳酸）的信号。"
+              },
+              {
+                "t": "p",
+                "x": "借助机器学习和信息论，用一个人前四次就诊的数据训练、以第五次就诊数据测试，当群体规模超过几百人时，红外图谱的表现优于标准血液检测。在4500人中，临床检测的准确率为64%，红外指纹识别接近73%，两者结合后准确率超过90%。该团队目前正转向早期疾病标志物的研究。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Espectros infrarrojos de sangre\nactúan como huella personal",
+          "body": "Con aprendizaje automático entrenado en cuatro visitas, el infrarrojo del plasma identificó a personas en la quinta.",
+          "mini_headline": "El espectro sanguíneo como identificador",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+                "cap": "Sin células. El plasma sanguíneo (amarillo) es lo que queda cuando se eliminan las células de la sangre completa mediante centrifugación."
+              },
+              {
+                "t": "p",
+                "x": "Los investigadores han demostrado que el espectro infrarrojo del plasma sanguíneo contiene información suficiente para identificar a un solo individuo entre muchos. Los estudios anteriores incluían menos de 50 sujetos; el nuevo trabajo abarca miles de participantes."
+              },
+              {
+                "t": "p",
+                "x": "Kosmas Kepesidis, de la Universidad de Múnich, y su equipo analizaron muestras de sangre de 4704 adultos húngaros en cinco visitas consecutivas a lo largo de unos 18 meses, procedentes del estudio Health for Hungary–Hungary for Health. Cada muestra se sometió a 27 análisis de sangre estándar y se registró su espectro de absorción infrarroja. El índice de individualidad promedió 0.549 en las frecuencias infrarrojas frente a 0.466 en las 27 pruebas clínicas."
+              },
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+                "cap": "Firma biomolecular. Los espectros infrarrojos de la sangre humana contienen señales de un gran número de biomoléculas, como el ácido láctico."
+              },
+              {
+                "t": "p",
+                "x": "Con aprendizaje automático y teoría de la información, entrenando con las cuatro primeras visitas de cada persona y evaluando con la quinta, los perfiles infrarrojos superaron a los análisis de sangre estándar cuando el grupo pasó de unos pocos cientos de personas. Para 4500 personas, las pruebas clínicas alcanzaron un 64% de precisión, la huella infrarroja casi un 73%, y la combinación de ambas elevó la precisión por encima del 90%. El equipo se orienta ahora hacia marcadores de enfermedades en fase temprana."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "적외선 혈액 스펙트럼은\n개인의 지문과 같다",
+          "body": "4회 방문으로 배운 머신러닝은 혈장 적외선 스펙트럼으로 5회차에 개인을 식별했다.",
+          "mini_headline": "신분증이 된 혈액 스펙트럼",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+                "cap": "세포 없음. 혈장(노란색)은 전혈에서 원심분리로 혈구를 제거하고 남은 성분이다."
+              },
+              {
+                "t": "p",
+                "x": "연구진이 혈장의 적외선 스펙트럼에 많은 사람 가운데 한 개인을 식별할 만큼의 정보가 담겨 있음을 보여줬다. 이전 연구는 참가자가 50명 미만이었지만, 이번 연구에는 수천 명이 참여했다."
+              },
+              {
+                "t": "p",
+                "x": "뮌헨 대학교의 Kosmas Kepesidis 연구팀은 Health for Hungary–Hungary for Health 연구에 참여한 헝가리 성인 4704명의 혈액 시료를 약 18개월 동안 다섯 차례 연속 방문에 걸쳐 분석했다. 각 시료에는 27가지 표준 혈액 검사를 하고 적외선 흡수 스펙트럼을 기록했다. 개인성 지수는 적외선 주파수 전반에서 평균 0.549였고, 27가지 임상 검사에서는 0.466이었다."
+              },
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+                "cap": "생체분자 신호. 사람 혈액의 적외선 스펙트럼에는 젖산 등 수많은 생체분자의 신호가 담겨 있다."
+              },
+              {
+                "t": "p",
+                "x": "머신러닝과 정보 이론을 활용해 한 사람의 첫 네 차례 방문으로 학습하고 다섯 번째 방문으로 시험한 결과, 집단 규모가 수백 명을 넘어서자 적외선 프로필이 표준 혈액 검사보다 뛰어났다. 4500명 기준으로 임상 검사의 정확도는 64%, 적외선 지문은 약 73%였고, 둘을 결합하자 정확도가 90%를 넘었다. 연구팀은 이제 초기 단계 질병 표지자로 눈을 돌리고 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "血液の赤外スペクトルは\n個人の指紋になる",
+          "body": "4回分の来院データで訓練した機械学習が、血漿の赤外スペクトルで5回目に個人を特定した。",
+          "mini_headline": "血液スペクトルをIDに",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+                "cap": "細胞を含まない。血漿（黄色）は、全血から遠心分離で血球を取り除いた後に残る成分である。"
+              },
+              {
+                "t": "p",
+                "x": "研究者らは、血漿の赤外スペクトルに、多数の中から一人の個人を特定できるだけの情報が含まれることを示した。従来の研究の被験者は50人未満だったが、今回の研究には数千人が参加している。"
+              },
+              {
+                "t": "p",
+                "x": "ミュンヘン大学のKosmas Kepesidisらのチームは、Health for Hungary–Hungary for Health研究に参加したハンガリーの成人4704人の血液試料を、約18カ月にわたる5回の連続した来院で分析した。各試料について27項目の標準的な血液検査を行い、赤外吸収スペクトルを記録した。個人性指数は赤外周波数全体で平均0.549、27項目の臨床検査では0.466だった。"
+              },
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+                "cap": "生体分子のシグネチャー。ヒト血液の赤外スペクトルには、乳酸など多数の生体分子からの信号が含まれる。"
+              },
+              {
+                "t": "p",
+                "x": "機械学習と情報理論を用い、各人の最初の4回の来院で訓練し5回目で検証したところ、集団が数百人を超えると赤外プロファイルが標準的な血液検査を上回った。4500人では臨床検査の精度が64%、赤外指紋法が約73%で、両者を組み合わせると精度は90%を超えた。チームは現在、初期段階の疾患マーカーに目を向けている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "血液红外光谱\n如同个人指纹",
+          "body": "机器学习用四次就诊数据训练后，凭血浆红外光谱在第五次就诊时识别出个人。",
+          "mini_headline": "血液光谱可作身份标识",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+                "cap": "不含细胞。血浆（黄色）是全血经离心去除血细胞后剩下的部分。"
+              },
+              {
+                "t": "p",
+                "x": "研究人员证明，血浆的红外光谱所含信息足以从众多人中识别出某一个体。此前的研究受试者不足50人，而这项新研究的参与者达数千人。"
+              },
+              {
+                "t": "p",
+                "x": "慕尼黑大学的Kosmas Kepesidis及其团队分析了来自Health for Hungary–Hungary for Health研究的4704名匈牙利成年人的血液样本，这些样本采集自约18个月内的五次连续就诊。每份样本都进行了27项标准血液检测，并记录了红外吸收光谱。个体性指数在各红外频率上平均为0.549，而27项临床检测为0.466。"
+              },
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+                "cap": "生物分子特征。人体血液的红外光谱包含来自大量生物分子（如乳酸）的信号。"
+              },
+              {
+                "t": "p",
+                "x": "借助机器学习和信息论，用一个人前四次就诊的数据训练、以第五次就诊数据测试，当群体规模超过几百人时，红外图谱的表现优于标准血液检测。在4500人中，临床检测的准确率为64%，红外指纹识别接近73%，两者结合后准确率超过90%。该团队目前正转向早期疾病标志物的研究。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Espectros infrarrojos de sangre\nactúan como huella personal",
+          "body": "Con aprendizaje automático entrenado en cuatro visitas, el infrarrojo del plasma identificó a personas en la quinta.",
+          "mini_headline": "El espectro sanguíneo como identificador",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+                "cap": "Sin células. El plasma sanguíneo (amarillo) es lo que queda cuando se eliminan las células de la sangre completa mediante centrifugación."
+              },
+              {
+                "t": "p",
+                "x": "Los investigadores han demostrado que el espectro infrarrojo del plasma sanguíneo contiene información suficiente para identificar a un solo individuo entre muchos. Los estudios anteriores incluían menos de 50 sujetos; el nuevo trabajo abarca miles de participantes."
+              },
+              {
+                "t": "p",
+                "x": "Kosmas Kepesidis, de la Universidad de Múnich, y su equipo analizaron muestras de sangre de 4704 adultos húngaros en cinco visitas consecutivas a lo largo de unos 18 meses, procedentes del estudio Health for Hungary–Hungary for Health. Cada muestra se sometió a 27 análisis de sangre estándar y se registró su espectro de absorción infrarroja. El índice de individualidad promedió 0.549 en las frecuencias infrarrojas frente a 0.466 en las 27 pruebas clínicas."
+              },
+              {
+                "t": "img",
+                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+                "cap": "Firma biomolecular. Los espectros infrarrojos de la sangre humana contienen señales de un gran número de biomoléculas, como el ácido láctico."
+              },
+              {
+                "t": "p",
+                "x": "Con aprendizaje automático y teoría de la información, entrenando con las cuatro primeras visitas de cada persona y evaluando con la quinta, los perfiles infrarrojos superaron a los análisis de sangre estándar cuando el grupo pasó de unos pocos cientos de personas. Para 4500 personas, las pruebas clínicas alcanzaron un 64% de precisión, la huella infrarroja casi un 73%, y la combinación de ambas elevó la precisión por encima del 90%. El equipo se orienta ahora hacia marcadores de enfermedades en fase temprana."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "vib-kuleuven-nonalcoholic-ai",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AI로 무알코올 음료가\n진짜 술맛에 가까워진다",
+      "body": "맥주 174종을 분석한 머신러닝이 무알코올 맥주·진에 술맛을 되살릴 배합을 찾았다.",
+      "mini_headline": "무알코올 맛을 살리는 AI",
+      "tool": "Science",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html",
+      "accent": "#ff5a4d",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+            "cap": "출처: Unsplash/CC0 Public Domain"
+          },
+          {
+            "t": "p",
+            "x": "VIB와 KU Leuven의 Kevin Verstrepen 교수 연구팀이 AI로 무알코올 음료의 맛을 진짜 술에 더 가깝게 만드는 화합물을 찾아냈다. 제1저자는 Michiel Schreurs다. 연구는 Nature Communications에 실렸다."
+          },
+          {
+            "t": "p",
+            "x": "연구진은 12개 스타일에 걸친 시판 맥주 174종(무알코올 맥주 38종 포함)을 분석했다. 맥주마다 화학 지표 224개를 측정했고 훈련된 시음가들이 80가지가 넘는 풍미 요소를 평가했다. 머신러닝은 글리세롤과 덱스트린을 바디감·입안 촉감과 연결했다. 피페린과 니코틴산은 에탄올 특유의 따뜻한 감각을 일부 되살리는 데 도움이 될 수 있다. 다이메틸설파이드는 낮은 농도에서 알코올 느낌을 더했다."
+          },
+          {
+            "t": "p",
+            "x": "\"AI 모델이 알코올을 대신할 마법 같은 단일 물질을 가리킨 것은 아니다\"라고 Schreurs는 말한다. 단일 화합물보다 배합이 잘 들었고, 시음가들이 무알코올 음료를 알코올 음료로 착각하는 일도 있었다. 무알코올 진 토닉용 배합은 알코올 느낌과 따뜻함을 높였고 전반적인 선호도도 끌어올렸다. 음료마다 맞는 배합이 따로 필요하다. 목표는 취기가 아니라 감각적 단서를 재현하는 것이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "AI helps alcohol-free drinks\ntaste more like the real thing",
+          "body": "Machine learning on 174 beers found compound blends that made alcohol-free beer and gin taste more alcoholic.",
+          "mini_headline": "AI for alcohol-free taste",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+                "cap": "Credit: Unsplash/CC0 Public Domain"
+              },
+              {
+                "t": "p",
+                "x": "A team led by Professor Kevin Verstrepen at VIB and KU Leuven used AI to find compounds that make alcohol-free drinks taste more like the real thing. The study, first-authored by Michiel Schreurs, is published in Nature Communications."
+              },
+              {
+                "t": "p",
+                "x": "The researchers analyzed 174 commercial beers across 12 styles, including 38 alcohol-free beers, measuring 224 chemical parameters per beer while trained tasters evaluated more than 80 flavor aspects. Machine learning linked glycerol and dextrin to body and mouthfeel; piperine and nicotinic acid may help recreate part of ethanol's warming sensation, and dimethyl sulfide contributed to the alcoholic impression at low concentrations."
+              },
+              {
+                "t": "p",
+                "x": "\"The AI models did not point to one magic replacement for alcohol,\" says Schreurs. Blends worked better than single compounds, and tasters sometimes confused alcohol-free drinks with alcoholic ones. A blend for alcohol-free gin and tonic increased alcoholic impression and warmth and improved overall appreciation. Each beverage needs its own formulation; the goal is to recreate sensory cues, not intoxication."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AI로 무알코올 음료가\n진짜 술맛에 가까워진다",
+          "body": "맥주 174종을 분석한 머신러닝이 무알코올 맥주·진에 술맛을 되살릴 배합을 찾았다.",
+          "mini_headline": "무알코올 맛을 살리는 AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+                "cap": "출처: Unsplash/CC0 Public Domain"
+              },
+              {
+                "t": "p",
+                "x": "VIB와 KU Leuven의 Kevin Verstrepen 교수 연구팀이 AI로 무알코올 음료의 맛을 진짜 술에 더 가깝게 만드는 화합물을 찾아냈다. 제1저자는 Michiel Schreurs다. 연구는 Nature Communications에 실렸다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 12개 스타일에 걸친 시판 맥주 174종(무알코올 맥주 38종 포함)을 분석했다. 맥주마다 화학 지표 224개를 측정했고 훈련된 시음가들이 80가지가 넘는 풍미 요소를 평가했다. 머신러닝은 글리세롤과 덱스트린을 바디감·입안 촉감과 연결했다. 피페린과 니코틴산은 에탄올 특유의 따뜻한 감각을 일부 되살리는 데 도움이 될 수 있다. 다이메틸설파이드는 낮은 농도에서 알코올 느낌을 더했다."
+              },
+              {
+                "t": "p",
+                "x": "\"AI 모델이 알코올을 대신할 마법 같은 단일 물질을 가리킨 것은 아니다\"라고 Schreurs는 말한다. 단일 화합물보다 배합이 잘 들었고, 시음가들이 무알코올 음료를 알코올 음료로 착각하는 일도 있었다. 무알코올 진 토닉용 배합은 알코올 느낌과 따뜻함을 높였고 전반적인 선호도도 끌어올렸다. 음료마다 맞는 배합이 따로 필요하다. 목표는 취기가 아니라 감각적 단서를 재현하는 것이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIでノンアル飲料が\n本物の味に近づく",
+          "body": "ビール174種を学んだ機械学習が、ノンアルのビールやジンを酒らしくする配合を見つけた。",
+          "mini_headline": "ノンアルの味をAIで",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+                "cap": "提供：Unsplash/CC0 Public Domain"
+              },
+              {
+                "t": "p",
+                "x": "VIBとKU LeuvenのKevin Verstrepen教授率いるチームは、AIを使ってノンアルコール飲料を本物の味に近づける化合物を見つけた。Michiel Schreursが筆頭著者を務めたこの研究は、Nature Communicationsに掲載された。"
+              },
+              {
+                "t": "p",
+                "x": "研究者らは、ノンアルコールビール38種を含む12スタイルの市販ビール174種を分析し、ビールごとに224の化学的指標を測定した。訓練を受けたテイスターは80以上の風味の側面を評価した。機械学習は、グリセロールとデキストリンをボディ感や口当たりと結びつけた。ピペリンとニコチン酸はエタノール特有の温かい感覚の一部を再現するのに役立つ可能性があり、ジメチルスルフィドは低濃度でアルコール感に寄与した。"
+              },
+              {
+                "t": "p",
+                "x": "「AIモデルは、アルコールの魔法のような代替物を一つ示したわけではない」とSchreursは言う。単一の化合物より配合のほうが効果的で、テイスターはノンアルコール飲料をアルコール飲料と取り違えることもあった。ノンアルコールのジントニック向けの配合は、アルコール感と温かさを高め、全体的な評価も向上させた。飲料ごとに独自の配合が必要であり、目指すのは酔いではなく感覚的な手がかりの再現である。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI让无醇饮品\n喝起来更像真酒",
+          "body": "机器学习分析174款啤酒，找到让无醇啤酒和金酒更具酒感的化合物组合。",
+          "mini_headline": "AI改善无醇饮品口味",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+                "cap": "图片来源：Unsplash/CC0 Public Domain"
+              },
+              {
+                "t": "p",
+                "x": "由VIB和KU Leuven的Kevin Verstrepen教授领导的团队利用AI，找到了能让无醇饮品喝起来更像真酒的化合物。该研究的第一作者为Michiel Schreurs，论文发表于Nature Communications。"
+              },
+              {
+                "t": "p",
+                "x": "研究人员分析了涵盖12种风格的174款市售啤酒，其中包括38款无醇啤酒，每款测量224项化学参数，同时由训练有素的品鉴员评估80多个风味维度。机器学习将甘油和糊精与酒体和口感联系起来；胡椒碱和烟酸可能有助于重现乙醇的部分温热感，而二甲基硫醚在低浓度下增强了酒精感。"
+              },
+              {
+                "t": "p",
+                "x": "“AI模型并没有指向某种能替代酒精的神奇物质，”Schreurs说。混合配方比单一化合物效果更好，品鉴员有时会把无醇饮品误认为含酒精饮品。一款用于无醇金汤力的配方提升了酒精感和温热感，并提高了整体喜爱度。每种饮品都需要各自的配方；目标是重现感官线索，而不是让人喝醉。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La IA hace que las bebidas sin\nalcohol sepan más a las reales",
+          "body": "El aprendizaje automático con 174 cervezas halló mezclas que dan sabor más alcohólico a cerveza y gin sin alcohol.",
+          "mini_headline": "IA para el sabor sin alcohol",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+                "cap": "Crédito: Unsplash/CC0 Public Domain"
+              },
+              {
+                "t": "p",
+                "x": "Un equipo dirigido por el profesor Kevin Verstrepen, de VIB y KU Leuven, utilizó IA para encontrar compuestos que hacen que las bebidas sin alcohol sepan más a las reales. El estudio, cuyo primer autor es Michiel Schreurs, se publica en Nature Communications."
+              },
+              {
+                "t": "p",
+                "x": "Los investigadores analizaron 174 cervezas comerciales de 12 estilos, entre ellas 38 cervezas sin alcohol, y midieron 224 parámetros químicos por cerveza mientras catadores entrenados evaluaban más de 80 aspectos del sabor. El aprendizaje automático vinculó el glicerol y la dextrina con el cuerpo y la sensación en boca; la piperina y el ácido nicotínico podrían ayudar a recrear parte de la sensación de calor del etanol, y el sulfuro de dimetilo contribuyó a la impresión alcohólica en concentraciones bajas."
+              },
+              {
+                "t": "p",
+                "x": "\"Los modelos de IA no señalaron un único sustituto mágico del alcohol\", afirma Schreurs. Las mezclas funcionaron mejor que los compuestos aislados, y los catadores a veces confundieron bebidas sin alcohol con bebidas alcohólicas. Una mezcla para gin tonic sin alcohol aumentó la impresión alcohólica y la sensación de calor y mejoró la valoración general. Cada bebida necesita su propia formulación; el objetivo es recrear señales sensoriales, no la intoxicación."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AI로 무알코올 음료가\n진짜 술맛에 가까워진다",
+          "body": "맥주 174종을 분석한 머신러닝이 무알코올 맥주·진의 술맛을 살릴 배합을 찾았다.",
+          "mini_headline": "무알코올 맛을 살리는 AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+                "cap": "출처: Unsplash/CC0 Public Domain"
+              },
+              {
+                "t": "p",
+                "x": "VIB와 KU Leuven의 Kevin Verstrepen 교수가 이끄는 연구팀이 AI를 활용해 무알코올 음료를 진짜 술 맛에 더 가깝게 만드는 화합물을 찾아냈다. Michiel Schreurs가 제1저자인 이 연구는 Nature Communications에 실렸다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 12개 스타일에 걸친 시판 맥주 174종(무알코올 맥주 38종 포함)을 분석했다. 맥주마다 화학적 지표 224개를 측정했고, 훈련된 시음가들이 80가지가 넘는 풍미 요소를 평가했다. 머신러닝은 글리세롤과 덱스트린을 바디감·입안 촉감과 연결했다. 피페린과 니코틴산은 에탄올 특유의 따뜻한 감각을 일부 재현하는 데 도움이 될 수 있으며, 다이메틸설파이드는 낮은 농도에서 알코올 느낌을 더했다."
+              },
+              {
+                "t": "p",
+                "x": "\"AI 모델이 알코올을 대신할 마법 같은 단일 물질을 가리킨 것은 아니다\"라고 Schreurs는 말한다. 단일 화합물보다 배합이 효과가 좋았고, 시음가들은 때때로 무알코올 음료를 알코올 음료로 착각했다. 무알코올 진 토닉용 배합은 알코올 느낌과 따뜻함을 높이고 전반적인 선호도를 끌어올렸다. 음료마다 고유한 배합이 필요하며, 목표는 취기가 아니라 감각적 단서를 재현하는 것이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIでノンアル飲料が\n本物の味に近づく",
+          "body": "ビール174種を学んだ機械学習が、ノンアルのビールやジンを酒らしくする配合を見つけた。",
+          "mini_headline": "ノンアルの味をAIで",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+                "cap": "提供：Unsplash/CC0 Public Domain"
+              },
+              {
+                "t": "p",
+                "x": "VIBとKU LeuvenのKevin Verstrepen教授率いるチームは、AIを使ってノンアルコール飲料を本物の味に近づける化合物を見つけた。Michiel Schreursが筆頭著者を務めたこの研究は、Nature Communicationsに掲載された。"
+              },
+              {
+                "t": "p",
+                "x": "研究者らは、ノンアルコールビール38種を含む12スタイルの市販ビール174種を分析し、ビールごとに224の化学的指標を測定した。訓練を受けたテイスターは80以上の風味の側面を評価した。機械学習は、グリセロールとデキストリンをボディ感や口当たりと結びつけた。ピペリンとニコチン酸はエタノール特有の温かい感覚の一部を再現するのに役立つ可能性があり、ジメチルスルフィドは低濃度でアルコール感に寄与した。"
+              },
+              {
+                "t": "p",
+                "x": "「AIモデルは、アルコールの魔法のような代替物を一つ示したわけではない」とSchreursは言う。単一の化合物より配合のほうが効果的で、テイスターはノンアルコール飲料をアルコール飲料と取り違えることもあった。ノンアルコールのジントニック向けの配合は、アルコール感と温かさを高め、全体的な評価も向上させた。飲料ごとに独自の配合が必要であり、目指すのは酔いではなく感覚的な手がかりの再現である。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI让无醇饮品\n喝起来更像真酒",
+          "body": "机器学习分析174款啤酒，找到让无醇啤酒和金酒更具酒感的化合物组合。",
+          "mini_headline": "AI改善无醇饮品口味",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+                "cap": "图片来源：Unsplash/CC0 Public Domain"
+              },
+              {
+                "t": "p",
+                "x": "由VIB和KU Leuven的Kevin Verstrepen教授领导的团队利用AI，找到了能让无醇饮品喝起来更像真酒的化合物。该研究的第一作者为Michiel Schreurs，论文发表于Nature Communications。"
+              },
+              {
+                "t": "p",
+                "x": "研究人员分析了涵盖12种风格的174款市售啤酒，其中包括38款无醇啤酒，每款测量224项化学参数，同时由训练有素的品鉴员评估80多个风味维度。机器学习将甘油和糊精与酒体和口感联系起来；胡椒碱和烟酸可能有助于重现乙醇的部分温热感，而二甲基硫醚在低浓度下增强了酒精感。"
+              },
+              {
+                "t": "p",
+                "x": "“AI模型并没有指向某种能替代酒精的神奇物质，”Schreurs说。混合配方比单一化合物效果更好，品鉴员有时会把无醇饮品误认为含酒精饮品。一款用于无醇金汤力的配方提升了酒精感和温热感，并提高了整体喜爱度。每种饮品都需要各自的配方；目标是重现感官线索，而不是让人喝醉。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La IA hace que las bebidas sin\nalcohol sepan más a las reales",
+          "body": "El aprendizaje automático con 174 cervezas halló mezclas que dan sabor más alcohólico a cerveza y gin sin alcohol.",
+          "mini_headline": "IA para el sabor sin alcohol",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+                "cap": "Crédito: Unsplash/CC0 Public Domain"
+              },
+              {
+                "t": "p",
+                "x": "Un equipo dirigido por el profesor Kevin Verstrepen, de VIB y KU Leuven, utilizó IA para encontrar compuestos que hacen que las bebidas sin alcohol sepan más a las reales. El estudio, cuyo primer autor es Michiel Schreurs, se publica en Nature Communications."
+              },
+              {
+                "t": "p",
+                "x": "Los investigadores analizaron 174 cervezas comerciales de 12 estilos, entre ellas 38 cervezas sin alcohol, y midieron 224 parámetros químicos por cerveza mientras catadores entrenados evaluaban más de 80 aspectos del sabor. El aprendizaje automático vinculó el glicerol y la dextrina con el cuerpo y la sensación en boca; la piperina y el ácido nicotínico podrían ayudar a recrear parte de la sensación de calor del etanol, y el sulfuro de dimetilo contribuyó a la impresión alcohólica en concentraciones bajas."
+              },
+              {
+                "t": "p",
+                "x": "\"Los modelos de IA no señalaron un único sustituto mágico del alcohol\", afirma Schreurs. Las mezclas funcionaron mejor que los compuestos aislados, y los catadores a veces confundieron bebidas sin alcohol con bebidas alcohólicas. Una mezcla para gin tonic sin alcohol aumentó la impresión alcohólica y la sensación de calor y mejoró la valoración general. Cada bebida necesita su propia formulación; el objetivo es recrear señales sensoriales, no la intoxicación."
               }
             ]
           }

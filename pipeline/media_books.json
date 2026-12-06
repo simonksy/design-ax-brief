@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-06",
-  "section": "books",
-  "media": [
-    {
-      "id": "wagner-buchhandlung-google-ki",
-      "type": "image",
-      "src": "pipeline/media/wagner-buchhandlung-google-ki.jpg"
-    },
-    {
-      "id": "lait-2026-traduction-ia",
-      "type": "image",
-      "src": "pipeline/media/lait-2026-traduction-ia.jpg"
-    },
-    {
-      "id": "berserk-kouji-mori-ai-manga",
-      "type": "image",
-      "src": "pipeline/media/berserk-kouji-mori-ai-manga.jpg"
-    },
-    {
-      "id": "itkc-seungjeongwon-ilgi-ai",
-      "type": "image",
-      "src": "pipeline/media/itkc-seungjeongwon-ilgi-ai.png"
-    },
-    {
-      "id": "michael-caine-ai-voice-limbo",
-      "type": "image",
-      "src": "pipeline/media/michael-caine-ai-voice-limbo.jpg"
-    }
-  ]
-}
+{"date":"2026-12-07","section":"books","media":[
+{"id":"pangram-ceo-detector-caveat","type":"image","src":"pipeline/media/pangram-ceo-detector-caveat.png"},
+{"id":"orelien-quebec-transparence","type":"image","src":"pipeline/media/orelien-quebec-transparence.jpg"},
+{"id":"donga-sinchun-ai-traces","type":"image","src":"pipeline/media/donga-sinchun-ai-traces.jpg"},
+{"id":"stm-scholarly-alttext-guide","type":"image","src":"pipeline/media/stm-scholarly-alttext-guide.jpg"},
+{"id":"youtube-voice-likeness-detection","type":"video","src":"pipeline/media/youtube-voice-likeness-detection.mp4","poster":"pipeline/media/youtube-voice-likeness-detection.jpg"}
+]}

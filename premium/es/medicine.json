@@ -6949,6 +6949,104 @@
           "x": "Prof Grant Stewart dijo que usar la AI como herramienta de triaje “permite a los médicos centrarse en los escáneres en los que se sospecha un cáncer”, mientras que Kidney Cancer UK indicó que se necesita más validación antes de una adopción más amplia."
         }
       ]
+    },
+    "medicine/stat-hospital-genai-adoption": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En esta edición del boletín Health Tech de STAT: el rápido crecimiento del uso de AI generativa en los hospitales, la regulación de la AI en radiología por parte de la FDA y ChatGPT."
+        },
+        {
+          "t": "p",
+          "x": "Hoy, los escribas y las herramientas de facturación impulsan la adopción de AI generativa en los hospitales."
+        },
+        {
+          "t": "p",
+          "x": "El artículo completo es exclusivo para suscriptores de STAT+."
+        }
+      ]
+    },
+    "medicine/npjdm-llm-history-taking-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La evidencia del mundo real sobre los LLMs en la atención clínica sigue siendo limitada, sobre todo en la anamnesis. En un ensayo controlado aleatorizado, prospectivo y unicéntrico, Luo et al. demuestran que un agente LLM especializado puede realizar la anamnesis con la misma eficacia que los residentes de oftalmología, con contrapartidas en la duración de la entrevista y en el alivio de la ansiedad del paciente."
+        },
+        {
+          "t": "p",
+          "x": "El ensayo abierto incluyó a 172 pacientes de un centro oftalmológico terciario de Guangzhou, China, asignados aleatoriamente 1:1 a un residente con 3 o más años de experiencia o a un agente LLM validado previamente y ajustado con historias oftalmológicas. El agente obtuvo historias de mayor calidad que los residentes, con 17.67 puntos más de media, pero tardó casi tres veces más (11.2 vs. 3.1 min)."
+        },
+        {
+          "t": "p",
+          "x": "Los pacientes valoraron que el agente mostraba más paciencia y más empatía, pero consideraron que los residentes eran mejores para reducir la ansiedad. Los autores proponen una división del trabajo: los LLMs recopilan la información y los médicos la interpretan. El ensayo fue unicéntrico, de una sola especialidad y en un solo idioma, y los próximos ensayos deberían comprobar si los LLMs mejoran los resultados de los pacientes."
+        }
+      ]
+    },
+    "medicine/mayo-psc-ct-prediction": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Investigadores de Mayo Clinic desarrollaron modelos de AI basados en aprendizaje profundo capaces de predecir complicaciones de la colangitis esclerosante primaria (PSC) a partir de CT de rutina, según una investigación presentada el 30 de noviembre en RSNA 2026. La PSC es una enfermedad hepática rara y de larga evolución que daña los conductos biliares y afecta aproximadamente a una de cada 10,000 personas."
+        },
+        {
+          "t": "p",
+          "x": "El estudio incluyó a 277 pacientes y comparó enfoques de aprendizaje profundo 3D: convolucional de volumen completo, contrastivo supervisado basado en parches y basado en grafos. La descompensación se produjo en 128 pacientes (46.2%). En el conjunto reservado, el AUC aumentó del modelo de grafos (0.83) al ensamble volumétrico (0.94) y a los modelos contrastivos (modelo A 0.97; modelo B 0.99). El modelo B también alcanzó un 96% de exactitud, un 100% de sensibilidad y un 91.7% de especificidad."
+        },
+        {
+          "t": "p",
+          "x": "“Lo alentador es que los estudios obtenidos durante la atención clínica de rutina también pueden ayudarnos a comprender el riesgo de un paciente de sufrir futuras complicaciones hepáticas”, dijo Yujia Wei, MD, PhD, coautor principal. Se necesitan estudios multicéntricos más amplios y una evaluación prospectiva antes de que el modelo pueda guiar la atención de los pacientes."
+        }
+      ]
+    },
+    "medicine/mittr-pfizer-ai-drug-industry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+          "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+        },
+        {
+          "t": "p",
+          "x": "Pfizer afirma que la AI ya está influyendo en “cada” parte del proceso de desarrollo de fármacos. El CEO de Anthropic, Dario Amodei, ha estado contratando biólogos, comprando empresas biotecnológicas y asegurando que la AI convertirá la enfermedad de Alzheimer, los infartos y las enfermedades mentales en “reliquias del pasado” en “menos de una década”. Pero un nuevo fármaco suele pasar siete años en ensayos con humanos, y Isomorphic Labs, la escisión de Google dedicada a fármacos con AI (AI-drug), pese a haber recaudado 5 mil millones de dólares en noviembre, aún no ha iniciado ningún ensayo en humanos."
+        },
+        {
+          "t": "p",
+          "x": "En Pfizer, según Chris Boshoff, su director científico y presidente de R&D, la AI ya se usa “para todo”, incluida la redacción de documentos y el resumen de miles de informes de seguridad procedentes de los 140 países donde vende medicamentos. El pasado mayo, Pfizer presentó FLOWR, su propio modelo generativo de nuevas moléculas farmacológicas."
+        },
+        {
+          "t": "p",
+          "x": "Boshoff dice que el objetivo de Pfizer es duplicar el número de fármacos prometedores que puede probar con éxito en estudios de fase avanzada. “Esto no lo resuelve la AI en un día”, afirma. “Para nosotros, se está colando en todo lo que hacemos cada día”."
+        }
+      ]
+    },
+    "medicine/swog-ai-bladder-recurrence": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+          "cap": "Credit: Suriyo - stock.adobe.com"
+        },
+        {
+          "t": "p",
+          "x": "Un biomarcador bloqueado de inteligencia artificial de histología computacional (CHAI), derivado de láminas teñidas con H&E antes del tratamiento, se asoció de forma independiente con el tiempo hasta la recurrencia de alto grado en pacientes BCG-naive con cáncer de vejiga no músculo-invasivo de alto grado tratados con BCG, según un análisis de biomarcadores del ensayo de fase 3 SWOG S1602 presentado en la 27.ª Reunión Anual de la Society of Urologic Oncology (SUO)."
+        },
+        {
+          "t": "p",
+          "x": "En la cohorte de biomarcadores (n = 676), los pacientes con estado CHAI elevado (n = 122) tuvieron un tiempo más corto hasta la recurrencia de alto grado (HR, 1.60; P = .01). La tasa de supervivencia libre de recurrencia de alto grado a 3 años fue del 68% con estado CHAI elevado frente al 77% sin él. Cada aumento de 0.1 puntos en la puntuación continua correspondió a un HR de 1.10."
+        },
+        {
+          "t": "p",
+          "x": "La plataforma CHAI usa un modelo fundacional pancáncer para extraer mediciones de láminas rutinarias de H&E. Valar Labs puntuó las láminas sin conocer los desenlaces. Una versión de la puntuación basada solo en imágenes tuvo un rendimiento similar, y en pacientes con patología concordante (n = 575) la tasa a 3 años fue del 66% frente al 80% (HR, 1.89)."
+        },
+        {
+          "t": "p",
+          "x": "La ponente Mary Elizabeth Westerman, MD, señaló que entre el 35% y el 40% de los pacientes recaen tras BCG y que actualmente ninguna guía recomienda biomarcadores. Los investigadores afirmaron que los hallazgos respaldan evaluar estrategias de tratamiento guiadas por biomarcadores en ensayos prospectivos."
+        }
+      ]
     }
   }
 }

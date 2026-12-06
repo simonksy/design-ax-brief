@@ -20565,6 +20565,163 @@
           "x": "Snapdragon 8 Elite Extreme Gen 6은 최대 30-billion 개 파라미터의 Mixture-Of-Experts AI 모델을 지원한다. 100-billion-parameter 모델을 적정한 성능과 효율로 돌리는 코프로세서라면 큰 폭의 업그레이드가 될 만하다."
         }
       ]
+    },
+    "gadgets/epipad-wrist-radar-trackpad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
+          "cap": "EpiPad"
+        },
+        {
+          "t": "p",
+          "x": "IEEE Spectrum 보도에 따르면 새 기기 EpiPad를 쓰면 팔뚝으로 기기를 조작할 수 있다. North Carolina State University(NCSU) 연구진은 이 장치를 손목 근처에 두고 밀리미터파 무선 신호로 팔뚝 위 동작을 잡아내게 했다."
+        },
+        {
+          "t": "p",
+          "x": "“시계 옆면의 작은 레이더 칩이 팔뚝 위 손가락 움직임과 사용 중인 손가락 수, 누르는 힘의 세기까지 알아낼 수 있다”고 NCSU 컴퓨터과학과 조교수 Chenhan Xu는 말했다. 센서 배열은 베젤 한쪽에 약 4~5mm 공간만 있으면 된다."
+        },
+        {
+          "t": "p",
+          "x": "EpiPad는 스마트워치에 멀티 핑거·압력 감지 조작을 처음 들여온 기기라고 한다. “레이더는 밀리미터에도 못 미치는 피부 움직임까지 감지한다”고 이 대학 박사과정생 Yuliang Fu는 말했다."
+        },
+        {
+          "t": "p",
+          "x": "쓰기 전에는 딥러닝 모델의 도움을 받아 약 사 분간 보정을 거친다. 자원자 20명이 참여한 시험에서 멀티 핑거 제스처 인식 정확도는 92%를, 포스 터치 단계는 90%를 넘었다."
+        },
+        {
+          "t": "p",
+          "x": "소매 있는 옷을 입으면 정확도가 떨어진다. 전력은 스마트워치 화면의 절반 정도를 쓴다."
+        }
+      ]
+    },
+    "gadgets/pixelwatch-wearos71-gemini-widgets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Wear OS 7.1 소프트웨어 업데이트로 Pixel Watch에 새 기능 두 가지가 추가된다. Pixel 폰으로 Pixel Watch 잠금을 풀 수 있고, 원하는 위젯을 일반 텍스트로 설명해 직접 만들 수도 있다."
+        },
+        {
+          "t": "p",
+          "x": "폰으로 잠금을 풀려면 초광대역(UWB)을 지원해야 하고, 워치가 연결된 폰에서 다섯 피트 안에 있어야 한다. 대상 폰은 Pixel 8 Pro, Pixel 8 XL, Pixel 8 Fold 이후 모델이고, 대상 워치는 Pixel Watch 3, 4, 5다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Wear OS 7.1에서 Pixel Watch 사용자는 일반 텍스트로 설명만 하면 위젯을 만든다. 다만 워치가 인터넷에 연결되고 Google 계정에 로그인된 상태여야 한다. 이메일 같은 개인 정보를 띄우려면 Pixel 폰에서 Workspace를 Gemini에 연결하고 Pixel Watch의 기본 어시스턴트를 Gemini로 바꿔야 한다."
+        },
+        {
+          "t": "p",
+          "x": "기본 위젯을 길게 누른 뒤 마지막 위치까지 밀어 “Add new”와 “Create”를 고르고, 위젯이 할 일을 입력하거나 말한 다음 “Add to watch”를 누르면 된다."
+        },
+        {
+          "t": "p",
+          "x": "업데이트는 앞으로 몇 주 동안 차례로 배포된다. 시기는 통신사와 기기마다 다르다."
+        }
+      ]
+    },
+    "gadgets/lg-cloid-bipedal-ces2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "LG는 CES 2027에서 CLOiD 로봇의 첫 이족 보행 버전을 선보인다고 확인했다. 같은 행사에서 바퀴로 움직이는 가사 도우미를 소개한 지 1년 만이다."
+        },
+        {
+          "t": "p",
+          "x": "경쟁사 Samsung도 CES에서 자체 휴머노이드를 내놓을 준비를 한다고 전해진 가운데 나온 발표다. 올해 초 Nvidia의 도움을 받기로 한 LG에는 폭넓은 커넥티드 가전 생태계라는 잠재적 강점도 이미 있다."
+        },
+        {
+          "t": "p",
+          "x": "LG가 2026년 1월 CLOiD를 처음 소개하며 내세운 모습은 빨래를 개고 아침을 준비하며 LG의 ThinQ 플랫폼으로 커넥티드 가전을 조율하는 가사 도우미였다. 이족 버전이 이 가사 기능을 그대로 이어받을지는 LG가 확인하지 않았다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "LG는 지난 8월 개발 중인 이족 휴머노이드에 Nvidia의 Isaac GR00T를 쓴다고 밝혔다. 로봇이 물리적 작업을 익히고 해내도록 돕는 AI 파운데이션 모델이다. Tennessee 공장 세탁기 생산 라인에서 바퀴형 CLOiD 로봇을 시험할 계획도 세웠다."
+        },
+        {
+          "t": "p",
+          "x": "소비자가 실제로 CLOiD를 언제 살 수 있을지는 LG가 아직 밝히지 않았다."
+        }
+      ]
+    },
+    "gadgets/baseus-u2pro-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
+          "cap": "실외에 설치된 Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera와 태양광 패널"
+        },
+        {
+          "t": "p",
+          "x": "Baseus U2 Pro는 위쪽에 130도 고정 3K 카메라를, 아래쪽에 360도 팬·틸트가 되는 전동 3K 카메라를 달았다. 여기에 움직임을 따라가는 스포트라이트와 태양광 패널 전원까지 갖췄다."
+        },
+        {
+          "t": "p",
+          "x": "SpotTrack 스포트라이트는 듀얼 PIR 센서와 온보드 AI 감지를 묶어 움직이는 사람을 빛으로 쫓는다. U2 Pro는 사람·반려동물·차량 감지 알림에 더해 온보드 AI 얼굴 인식도 지원한다. 다만 아직 Beta 단계라 100% 정확하지는 않다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
+          "cap": "얼굴 인식을 보여 주는 앱 스크린숏"
+        },
+        {
+          "t": "p",
+          "x": "Baseus는 최대 512GB MicroSD 카드에 AES·RSA 암호화를 건 로컬 저장을 지원하고, 최신 AI 기능도 추가 요금 없이 쓴다. Baseus는 태양광 없이도 배터리가 150일 간다고 밝혔지만, 리뷰어는 그 절반 정도로 본다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
+          "cap": "야간 투시 영상을 보여 주는 앱 화면"
+        },
+        {
+          "t": "p",
+          "x": "야간 투시 성능은 특히 좋다. 설치가 아주 쉽지는 않고 Wi-Fi 연결도 아쉽다. 그래도 약 £139에 월 구독료까지 없어 가성비가 뛰어나다."
+        }
+      ]
+    },
+    "gadgets/chamberlain-myq-ai-terms": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "LiftMaster, MyQ, Chamberlain 브랜드로 미국 차고 문 개폐기의 대다수를 공급하는 Chamberlain Group이 2027년 1월 6일 서비스 약관을 전면 개편한다. 새 약관으로 MyQ 스마트홈 기기가 다루는 영상을 포함한 모든 데이터에 완전하고 제약 없는 영구 접근 권한을 스스로 확보하려는 모양새다."
+        },
+        {
+          "t": "p",
+          "x": "사용자는 모든 콘텐츠(Content)에 관한 “비독점적이고, 전 세계적이며, 로열티 없고, 영구적이며, 철회 불가능하고, 자유롭게 재라이선스 및 양도할 수 있는 권리와 라이선스”를 CG에 부여한다. 문서대로라면 Chamberlain이 사용자 영상으로 AI 학습에 나설 가능성이 크다. CG는 특정 영상 콘텐츠를 AI 모델 학습에 쓸지 선택할 “기능을 제공할 수 있다”고 했고, AI 처리 기능(AI Processing Features)을 꺼도 “본 약관에 따라 부여한 라이선스는 철회되거나 달리 영향을 받지 않는다”고 못 박았다."
+        },
+        {
+          "t": "p",
+          "x": "Video Search, AI-generated 캡션이 붙는 Descriptive Notifications, Anomaly Detection이 새 AI 기능으로 들어간다. Anomaly Detection은 “AI와 머신러닝을 사용해 사용자와 가구 구성원이 집에 도착하고 떠나는 시점의 패턴을 인식하려 시도한다.” 중재 절차도 이제 비공개로 바뀐다."
+        },
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "새 약관에 대한 Chamberlain의 이메일 요약"
+        },
+        {
+          "t": "p",
+          "x": "12월 4일 업데이트: Chamberlain은 “고객이 AI 기능 개선을 돕고 싶다면 옵트인할 수 있으며, 그 경우 해당 목적으로 데이터를 사용한다. 고객은 언제든 옵트아웃할 수 있다”고 밝혔다. 이 설명이 영구적이고 철회 불가능한 라이선스와 어떻게 맞물리는지는 분명하지 않다고 The Verge는 지적했다."
+        }
+      ]
     }
   }
 }

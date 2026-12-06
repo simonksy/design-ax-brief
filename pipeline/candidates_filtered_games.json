@@ -1,16 +1,52 @@
 {
   "section": "games",
-  "now_iso": "2026-12-05T22:00:39Z",
+  "now_iso": "2026-12-06T22:00:41Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "DoubleU Games expands generative AI from development to ad production",
-      "url": "https://www.newspim.com/news/view/20261202000186",
-      "source": "Newspim",
+      "title": "Shadowverse: Worlds Beyond players top the ladder using an in-development card-game AI; Cygames weighing response",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
+      "source": "AUTOMATON",
       "category": "games",
-      "published_iso": "2026-12-02T08:52:00+09:00",
-      "excerpt": "DoubleU Games says it now applies AI across development, live operations and marketing, cutting casual-game development cycles and producing ad creatives with generative AI.",
-      "og_image": "https://img.newspim.com/news/2026/06/02/2606020947044680_t1.jpg"
+      "published_iso": "2026-12-06T10:00:47+00:00",
+      "excerpt": "Players using a card-game AI still under development took the #1 rating spot in Shadowverse: Worlds Beyond one after another, sparking debate over AI use in ranked play; Cygames says it is verifying the facts and discussing countermeasures.",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg"
+    },
+    {
+      "title": "Tabletop Simulator creator declares 'zero AI assets' after 2.0 update arouses community suspicion",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "source": "PC Gamer",
+      "category": "games",
+      "published_iso": "2026-12-06T13:03:57Z",
+      "excerpt": "Berserk Games' Tabletop Simulator 2.0 drew accusations of AI-generated art; the creator responded that 'everything you see, touch and play was made by talented human hands.'",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg"
+    },
+    {
+      "title": "Fortnite Infinite's new realistic skins roasted as 'Gemini and Claude' for looking AI-generated",
+      "url": "https://www.thegamer.com/fortnite-infinite-new-skins-ai-generated-allegations-backlash/",
+      "source": "TheGamer",
+      "category": "games",
+      "published_iso": "2026-12-06T12:35:43Z",
+      "excerpt": "Players say Fortnite Infinite's hyper-realistic battle-pass skins look AI-generated; Epic hasn't confirmed, but has said generative tools are used in character design and AI is being built into Unreal Engine 6.",
+      "og_image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+    },
+    {
+      "title": "Game Rant introduces in-house AI tool for story ideas and angles, cuts writers",
+      "url": "https://aftermath.site/game-rant-ai-layoffs-valnet/",
+      "source": "Aftermath",
+      "category": "games",
+      "published_iso": "2026-12-04T17:50:13Z",
+      "excerpt": "Valnet-owned Game Rant set new article minimums and a new pay structure and rolled out an AI tool that suggests story ideas and editorial angles, while cutting writers. (Games-media; layoff angle - lower priority.)",
+      "og_image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+    },
+    {
+      "title": "MAGES' AI-made Juggernaut team says worldwide criticism was 'mentally draining', explains the project's purpose",
+      "url": "https://automaton-media.com/en/news/dev-team-behind-studio-magess-heavily-ai-generated-game-says-criticism-from-all-over-the-world-was-quite-mentally-draining-explains-purpose-of-the-project/",
+      "source": "AUTOMATON",
+      "category": "games",
+      "published_iso": "2026-12-02T09:21:45+00:00",
+      "excerpt": "Future Gadget Laboratory, the new MAGES sub-studio behind the heavily AI-generated Juggernaut, responds to global backlash and explains why it built the game with AI. (Follow-up to Juggernaut reveal already covered.)",
+      "og_image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261202-7608-header.jpg"
     },
     {
       "title": "'AI chat is part of gaming now': Babechat and Zenit at AGF 2026",
@@ -21,7 +57,7 @@
       "excerpt": "AI character-chat platforms Babechat and Zenit ran booths at Anime x Game Festival 2026, pitching AI character conversation as a game genre to subculture fans with goods and cosplay.",
       "og_image": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320568063398887_2f5a1ed3-84d8-4c48-812b-85f26e778851_ADN03909.jpg",
       "history_match": {
-        "score": 0.159,
+        "score": 0.157,
         "date": "2026-11-30",
         "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
         "title": "AI character-chat service Crack is G-STAR 2026's main sponsor; its Japan lead on creator revenue share and not reading conversations",
@@ -29,47 +65,13 @@
       }
     },
     {
-      "title": "Tripo AI says it handled 70% of studio art work, shows pipeline cases at G-Star",
-      "url": "https://www.thisisgame.com/articles/433450",
-      "source": "This Is Game",
+      "title": "METATAILOR 3.0 automates 3D clothing and skin weighting, adds CLI and MCP for AI agents",
+      "url": "https://80.lv/articles/metatailor-3-0-wants-to-make-skin-weighting-3d-clothes-a-thing-of-the-past",
+      "source": "80 Level",
       "category": "games",
-      "published_iso": "2026-11-26T17:06:50.982Z",
-      "excerpt": "Tripo AI, at G-Star for a second year, presented game-studio pipeline cases where its seconds-fast AI 3D model generation covered about 70% of art tasks.",
-      "og_image": "https://file.thisisgame.com/upload/email-attachments/2026/11/27/1639313350434430426_4787a7c3-3b85-4bb3-995f-d853153836c7_%E2%80%98%EC%A7%80%EC%8A%A4%ED%83%80%202026%E2%80%99%20%ED%98%84%EC%9E%A5%20%EB%B6%80%EC%8A%A4%20%EC%82%AC%EC%A7%84.jpg",
-      "history_match": {
-        "score": 0.227,
-        "date": "2026-11-22",
-        "url": "https://www.invenglobal.com/articles/28886/making-3d-modeling-easy-for-everyone-tripo-ai-expands-reach-to-b2c",
-        "title": "\"Making 3D Modeling Easy for Everyone\": Tripo AI Expands Reach to B2C",
-        "band": "related"
-      }
-    },
-    {
-      "title": "The number of Steam games with gen-AI disclosures is on the rise",
-      "url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
-      "source": "Eurogamer",
-      "category": "games",
-      "published_iso": "2026-12-02T13:44:00+00:00",
-      "excerpt": "Steam's discoverability problem is worsening as releases carrying generative-AI disclosures climb sharply, per Alinea/SteamDB data.",
-      "og_image": "https://assetsio.gnwcdn.com/steam-as-a-memorial.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-    },
-    {
-      "title": "Steam's AI slop problem is up 500 percent, even if nobody's playing",
-      "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
-      "source": "Kotaku",
-      "category": "games",
-      "published_iso": "2026-12-02T07:30:00Z",
-      "excerpt": "SteamDB lists 5,820 new games last month and 12,573 AI-disclosure filings out of ~29,846 releases in 2026; Alinea finds 83% of 11,127 launches never passed 10 concurrent players. (Date from page byline, time from Bing feed.)",
-      "og_image": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg"
-    },
-    {
-      "title": "Activision QA union secures 'guardrails on unilateral AI implementations' in first contract",
-      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
-      "source": "Rock Paper Shotgun",
-      "category": "games",
-      "published_iso": "2026-12-03T16:59:50+00:00",
-      "excerpt": "Unionised Activision QA workers ratified their first CWA contract after two years, winning pay rises, crunch limits and guardrails on unilateral AI implementations.",
-      "og_image": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "published_iso": "2026-11-30T21:36:00+00:00",
+      "excerpt": "METATAILOR 3.0 adds a real-time rigidity brush, physics painting, faster clothing layers, a Blender plugin, and a CLI with MCP support so AI agents can drive its clothing/weighting operations in pipelines.",
+      "og_image": "https://cdn.80.lv/api/upload/meta/51224/images/6b0dec64197de/contain_1200x630.png"
     },
     {
       "title": "Why does AI art keep changing your character, and how are teams fixing it?",
@@ -77,140 +79,65 @@
       "source": "Mobidictum",
       "category": "games",
       "published_iso": "2026-12-03T10:00:00+03:00",
-      "excerpt": "Feature on character consistency in AI image generation for games: why poses/variants drift and the reference-sheet, LoRA and sprite-generator workflows teams use to keep characters on-model.",
+      "excerpt": "Feature on character consistency in AI image generation for games: why poses and variants drift, and the reference-sheet, LoRA and sprite-generator workflows teams use to keep characters on-model.",
       "og_image": "https://mobidictum.com/wp-content/uploads/2026/12/ludo_ai_sprite_generator.jpg"
     },
     {
-      "title": "'No gen-AI' indie showcase organiser accused of heavy gen-AI use on social media",
-      "url": "https://www.gamespark.jp/article/2026/12/04/175683.html",
-      "source": "Game*Spark",
-      "category": "games",
-      "published_iso": "2026-12-04T17:30:03+09:00",
-      "excerpt": "Organisers of an indie showcase that bans generative AI were called out for using generative AI imagery heavily in their own social posts.",
-      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
-    },
-    {
-      "title": "In an era where anyone can make games with AI, the fight moves to distribution - 89PRODUCE interview",
+      "title": "In an era where anyone can make games with AI, the fight moves to distribution - 89PRODUCE at ThinkingAI Summit",
       "url": "http://www.gamespark.jp/article/2026/12/03/175647.html",
       "source": "Game*Spark",
       "category": "games",
       "published_iso": "2026-12-03T21:00:03+09:00",
-      "excerpt": "89PRODUCE's Shuhei Yamaguchi on how AI-driven game creation shifts mobile-game competition from building to marketing and delivery.",
+      "excerpt": "89PRODUCE's Shuhei Yamaguchi, speaking at ThinkingAI Summit 2026 Tokyo, on how AI lowers the barrier to building games while shifting mobile-game competition to marketing and delivery.",
       "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226700.jpg"
     },
     {
-      "title": "Unofficial GTA 6 PC port lead quits; claim was for Claude AI token usage, not a fine",
-      "url": "https://automaton-media.com/articles/newsjp/20261205-482984/",
-      "source": "AUTOMATON",
+      "title": "Build your first playable space and collaborate with friends | Unity Spark",
+      "url": "https://www.youtube.com/watch?v=K6YzgYvQIpo",
+      "source": "Unity (YouTube)",
       "category": "games",
-      "published_iso": "2026-12-05T06:15:47+00:00",
-      "excerpt": "The person behind an unofficial AI-assisted GTA 6 PC port quit; the large sum cited was for Claude AI token usage, with other members claiming an arrest.",
-      "og_image": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg",
+      "published_iso": "2026-12-04T11:02:25-08:00",
+      "excerpt": "Unity tutorial: describe a scene, have Unity Spark build a sci-fi hangar, playtest it, edit by prompt or by hand, and invite a friend to co-build in the browser. (Spark follow-up; only if it shows new collaboration capability.)",
+      "og_image": "https://i.ytimg.com/vi/K6YzgYvQIpo/maxresdefault.jpg",
       "history_match": {
-        "score": 0.203,
-        "date": "2026-11-25",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-on-illicit-efforts-to-get-the-game-running-on-pc/",
-        "title": "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC",
+        "score": 0.16,
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=xhs35yTpNl8",
+        "title": "Unity Spark closed beta starts December 2",
         "band": "related"
       }
     },
     {
-      "title": "Unity 7 rebuilt for AI: keynote and executive interview from Unite Tokyo",
-      "url": "https://www.4gamer.net/games/210/G021014/20261127046/",
-      "source": "4Gamer.net",
+      "title": "Does AI cloning mean the end of simple games? | Opinion",
+      "url": "https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion",
+      "source": "GamesIndustry.biz",
       "category": "games",
-      "published_iso": "2026-12-03T17:00:00+09:00",
-      "excerpt": "4Gamer's deep dive on Unity 7: CLI-driven AI agents that write code, place 3D assets and test inside projects, unified graphics subsystem, and neural-rendering extensibility.",
-      "og_image": "https://www.4gamer.net/games/210/G021014/20261127046/SS/011.jpg",
-      "history_match": {
-        "score": 0.294,
-        "date": "2026-11-17",
-        "url": "https://unity.com/the-unity-cli-1.0-is-here",
-        "title": "Unity CLI 1.0 is here",
-        "band": "related"
-      }
+      "published_iso": "2026-12-03T11:00:00+00:00",
+      "excerpt": "Opinion: AI-accelerated copycats can clone any game whose design is legible from its trailer, but a rich storyworld is beyond fast-moving cloners - a design argument for depth over simplicity. (Opinion - lower priority.)",
+      "og_image": "https://assetsio.gnwcdn.com/marc-belver-colomer-eZewFVKZbU8-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     },
     {
-      "title": "Supercell's Ilkka Paananen on AI, hitmaking and community backlash",
-      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
-      "source": "Mobilegamer.biz",
+      "title": "Nioh and Ninja Gaiden studio Team Ninja uses AI for QA, but says games become fun 'crafted by human hands'",
+      "url": "https://www.eurogamer.net/nioh-ai-qa-game-human-hands",
+      "source": "Eurogamer",
       "category": "games",
-      "published_iso": "2026-11-30T13:09:37+00:00",
-      "excerpt": "Supercell CEO on how the studio uses AI, player backlash, and why 'the world doesn't need two million new games'.",
-      "og_image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
-    },
-    {
-      "title": "Higgsfield launches playable game ads built with AI",
-      "url": "https://gamesbeat.com/higgsfield-launches-playable-game-ads-built-with-ai/",
-      "source": "GamesBeat",
-      "category": "games",
-      "published_iso": "2026-11-23T15:30:00+00:00",
-      "excerpt": "Higgsfield launched an enterprise-only AI workflow that builds interactive playable ads for mobile games in an hour or two.",
-      "og_image": "https://gamesbeat.com/wp-content/uploads/2026/11/Made-with-Playable-Ads.jpg"
-    },
-    {
-      "title": "METATAILOR 3.0 automates 3D clothing and skin weighting, adds CLI and MCP for AI agents",
-      "url": "https://80.lv/articles/metatailor-3-0-wants-to-make-skin-weighting-3d-clothes-a-thing-of-the-past",
-      "source": "80 Level",
-      "category": "games",
-      "published_iso": "2026-11-30T21:36:00+00:00",
-      "excerpt": "METATAILOR 3.0 adds a real-time rigidity brush, physics painting, Blender plugin, and a CLI with MCP support so AI agents can call its clothing/weighting operations in pipelines.",
-      "og_image": "https://cdn.80.lv/api/upload/meta/51224/images/6b0dec64197de/contain_1200x630.png"
-    },
-    {
-      "title": "More game devs are using gen AI than last year, but most think it has a negative impact",
-      "url": "https://www.gamesradar.com/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry/",
-      "source": "GamesRadar+",
-      "category": "games",
-      "published_iso": "2026-12-04T21:22:42Z",
-      "excerpt": "GamesRadar+ write-up of the GDC November report: 40% of developers use generative AI, but most still view its industry impact as negative.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/wFokGvws2KDtyenct2Y46E-1920-80.jpg",
-      "history_match": {
-        "score": 0.234,
-        "date": "2026-11-13",
-        "url": "https://www.gamesindustry.biz/gdc-state-of-the-game-industry-report-40-of-developers-are-using-generative-ai-for-work",
-        "title": "GDC State of the Game Industry report: 40% of developers are using generative AI for work",
-        "band": "related"
-      }
+      "published_iso": "2026-11-26T18:14:30+00:00",
+      "excerpt": "Team Ninja is using AI to help with QA and verification, while Nioh producer Kohei Shibata argues 'using AI itself should never become the goal.' (Studio AI-QA interview; cap noted in keywords - lower priority.)",
+      "og_image": "https://assetsio.gnwcdn.com/nioh-3-gameplay-screen-6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
   "dedup": {
     "dropped": 4,
-    "kept": 15,
+    "kept": 12,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 5,
+    "review": 2,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-06",
-      "title": "Hideo Kojima says AI lacks what makes the creative process fun, despite its efficiency",
-      "url": "https://automaton-media.com/en/news/hideo-kojima-says-ai-lacks-what-makes-the-creative-process-fun-despite-its-efficiency-its-not-a-form-of-creation-i-find-particularly-interesting/"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Kimi Launches Game Development Solution With K3.1 Agents Working Inside Unity, Unreal and Blender",
-      "url": "https://pandaily.com/kimi-game-development-creative-solution-k3-1-kimi-code-work-unity-unreal-engine-blender-20-hours"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "テンセント、ゲーム開発に強い新AI『Hy4』発表　Unityなどでマルチプレイの実装を支援",
-      "url": "https://realsound.jp/tech/2026/11/post-2575100.html"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Google gets Henry Cavill to AI vibe code a game to promote Googlebook, promises to donate $11 to charity every time someone plays it",
-      "url": "https://www.gamesradar.com/games/google-gets-henry-cavill-to-ai-vibe-code-a-game-to-promote-googlebook-promises-to-donate-usd11-to-charity-every-time-someone-plays-it/"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "엔씨 AI, 지스타 2026서 생성형 AI 플랫폼 '바르코' 체험 카페 운영",
-      "url": "https://www.inews24.com/view/2022819"
-    },
     {
       "date": "2026-11-07",
       "title": "人気美女デッキ構築型ローグライク続編『NEOVERSE 2』11月14日Steam早期アクセスへ。6年越し新作だけどアートはAIフル活用、キャラの見た目ぜんぜん違う！？",
@@ -925,6 +852,31 @@
       "date": "2026-12-05",
       "title": "It seems DLSS 5 won't be the only neural rendering option for long as AMD says it's working on it",
       "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Steam's AI slop problem is up 500 percent, even if nobody's playing",
+      "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Supercell's Ilkka Paananen on AI, hitmaking and community backlash",
+      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "'No gen-AI' indie showcase organiser accused of heavy gen-AI use on social media",
+      "url": "https://www.gamespark.jp/article/2026/12/04/175683.html"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "DoubleU Games expands generative AI from development to ad production",
+      "url": "https://www.newspim.com/news/view/20261202000186"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Activision QA union secures 'guardrails on unilateral AI implementations' in first contract",
+      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract"
     }
   ]
 }

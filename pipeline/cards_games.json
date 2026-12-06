@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "games",
   "cards": [
     {
-      "id": "activision-qa-union-ai-contract",
-      "source_lang": "en",
+      "id": "shadowverse-wb-ai-ladder",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "Activision QA\n노조, AI 안전장치 확보",
-      "body": "Activision QA 노조가 임금 인상·AI 안전장치 담은 첫 계약을 비준했다.",
-      "mini_headline": "Activision QA 노조, AI 안전장치 확보",
+      "headline": "섀도버스 정상 잇달아\n오른 개발 중 AI",
+      "body": "개발 중 AI 유저가 섀도버스 WB 정상에 오르자 Cygames가 대응을 검토한다.",
+      "mini_headline": "섀도버스 정상에 개발 중 AI",
       "tool": "Games",
-      "source": "Rock Paper Shotgun",
-      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+      "source": "AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -19,305 +19,395 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-            "cap": "이미지 출처: Activision"
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+            "cap": "Image Credit: 茄子"
           },
           {
             "t": "p",
-            "x": "Call of Duty 개발사 Activision의 QA 노조원들이 2년간의 협상 끝에 첫 노조 계약을 비준했다. 협약은 품질 보증(QA) 테스터 260명 이상에게 적용되며 임금 인상 보장과 의무 초과근무 제한을 담았다."
+            "x": "Cygames는 12월 6일 『Shadowverse: Worlds Beyond(섀도버스 월즈 비욘드, 이하 섀도버스 WB)』에서 AI를 쓴 것으로 알려진 플레이를 두고 사실 확인에 나섰다고 발표했다. 랭크 매치에서 정체불명의 플레이어가 여러 클래스 레이팅 1위를 잇달아 차지했는데, 이 플레이어는 뒤늦게 연구 중인 AI를 썼다고 털어놨다."
+          },
+          {
+            "t": "img",
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+            "cap": "12월 6일 17시께 클래스별 레이팅 화면. 마지막으로 도전한 드래곤 클래스를 빼면 다른 플레이어가 레이팅을 앞섰다"
           },
           {
             "t": "p",
-            "x": "계약에는 정당한 사유 없는 징계·해고를 막는 보호 장치와 공식 고충 처리 절차, 정리해고 시 재고용 권리, “직장 내 일방적 AI 도입에 대한 안전장치”도 들어갔다. 통신노동자연맹(Communications Workers of America, CWA)이 보도자료로 밝힌 내용이다. 노조는 “계약 협상이 교착에 빠지자 노동자들은 압도적 찬성으로 파업을 승인했다. 노동자들이 계약을 확보한 만큼 파업은 피하게 됐다”고 밝혔다."
+            "x": "화제의 주인공 茄子 씨는 카드게임 AI를 개인적으로 연구한다는 대만인 플레이어다. 12월 2일 엘프, 12월 3일 로열, 12월 4일 드래곤과 위치 클래스에서 차례로 1위에 올랐다. 스크린숏마다 커서 위치가 똑같다는 점 등을 들어 AI 사용 의혹이 나왔고, 茄子 씨는 12월 5일 21시께 AI 시스템을 쓴다고 인정했다."
           },
           {
             "t": "p",
-            "x": "테스터들은 2024년 Activision Quality Assurance United-CWA라는 이름으로 노조를 결성했고, 당시 조합원은 약 600명이었다. 교섭위원이자 QA 기능 테스터인 Emily Danko는 “우리 일 없이는 성공할 수 없는 업계에서 QA 노동자들은 너무 오랫동안 뒷전 취급을 받아 왔다”고 말했다."
+            "x": "연구에는 「GeForce RTX 5060Ti」와 중고 「GeForce RTX 3090」을 쓴다고 한다. AI는 단일 모델이 아니라 여러 요소를 엮은 것이고, 실제로는 사람과 AI가 함께 돌리는 하이브리드 방식이다. AlphaGo와 체스 AI의 구조 등을 참고해 불완전 정보 게임인 카드게임에 맞는 구조를 직접 설계했다. 원래는 모든 클래스 도전을 마친 뒤 연구 프로젝트로 발표할 생각이었지만, 관심이 쏠리자 전체 7개 클래스 중 4개에서 1위를 차지한 시점에 공개했다."
+          },
+          {
+            "t": "img",
+            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
           },
           {
             "t": "p",
-            "x": "Blizzard, ZeniMax, Raven Software 등 Microsoft 게임 부문 곳곳에서 CWA 계열(CWA-affiliated) 노조가 계약을 비준했다. 그사이 Microsoft는 여러 차례에 나눠 모두 3200명을 감원하는 중이다."
+            "x": "茄子 씨는 12월 6일 0시께 AI 사용을 숨기고 대전을 이어간 것은 불공정하고 무례했다며 사과했다. 랭크 매치 도전은 여기서 끝내고, AI와 모델의 공개 배포도 보류한다. 운영 사무국은 AI를 쓴 플레이의 사실관계를 확인하는 중이며, 결과를 보고 대응을 협의할 방침이다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Activision QA union wins\nAI guardrails in first contract",
-          "body": "Activision's unionised QA workers ratified a first contract with pay rises, crunch limits and AI guardrails.",
-          "mini_headline": "Activision QA union wins AI guardrails",
+        "ja": {
+          "headline": "シャドバ首位に次々と\n開発中AIの利用者",
+          "body": "開発中のカードゲームAIを使う者がシャドバWBで首位に立ち、Cygamesは対応を検討中だ。",
+          "mini_headline": "シャドバ首位に開発中AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Image credit: Activision"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+                "cap": "Image Credit: 茄子"
               },
               {
                 "t": "p",
-                "x": "Unionised QA workers at Call of Duty makers Activision have voted to ratify their first union contract after two years of negotiations. The collective bargaining agreement will apply to more than 260 quality assurance testers, locking in guaranteed pay rises and limitations on mandatory overtime."
+                "x": "Cygamesは12月6日、『Shadowverse: Worlds Beyond（シャドウバース ワールズビヨンド、以下シャドバWB）』のAIを用いたとされるゲームプレイについて、事実確認をおこなっていると発表した。同作ではランクマッチにて、謎のプレイヤーが複数クラスのゲーム内レーティングにて次々に1位を獲得し、後に研究中のAIを使ったと明かしている。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+                "cap": "12月6日17時ごろのクラス別レーティングの画像、最後に挑戦がおこなわれたドラゴンクラス以外では、ほかのプレイヤーがレートを抜いている"
               },
               {
                 "t": "p",
-                "x": "Just cause protections, formal grievances processes, recall rights in the event of any layoffs, and \"guardrails on unilateral AI implementations in the workplace\" round out the contract, which the Communications Workers of America (CWA) outlined in a press release. \"When contract negotiations stalled, workers overwhelmingly voted to authorise a strike. Now that workers have secured a contract, a strike has been averted,\" the union wrote."
+                "x": "話題となっている茄子氏は、個人でカードゲームのAIを研究しているという台湾人のプレイヤーだ。12月2日にエルフクラス、12月3日にロイヤルクラス、12月4日にドラゴンクラスおよびウィッチクラスにて1位を獲得。スクリーンショットのカーソル位置が完全に同じである点などからAI利用疑惑が浮上し、12月5日21時頃に茄子氏がAIシステムを使っていると認めた。"
               },
               {
                 "t": "p",
-                "x": "The testers unionised in 2024 as Activision Quality Assurance United-CWA, with around 600 members on formation. \"For far too long, QA workers have been treated as an afterthought in an industry that depends on our work to succeed,\" said bargaining committee member and QA functional tester Emily Danko."
+                "x": "研究は「GeForce RTX 5060Ti」と中古の「GeForce RTX 3090」でおこなっているという。AIは単一のモデルではなく複数の要素を組み合わせ、実際の運用は人間とAIのハイブリッド。AlphaGoやチェスのAIの構造などを参考に、不完全情報ゲームであるカードゲーム用に独自の仕組みを設計した。全クラスでの挑戦後に研究プロジェクトとして発表する予定だったが、注目が集まったため全7クラス中4クラスで1位を獲得したタイミングでの公表となった。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
               },
               {
                 "t": "p",
-                "x": "CWA-affiliated unions have ratified contracts across Microsoft's gaming division, including at Blizzard, ZeniMax and Raven Software, while Microsoft is laying off a total of 3200 staff in multiple rounds of cuts."
+                "x": "同氏は12月6日0時頃、AIを使っていることを伏せて対戦を続けたことが不公平で失礼だったと謝罪。ランクマッチでの挑戦を終了し、AIやモデルの公開配布も見合わせると発表した。運営事務局はAIを用いたゲームプレイについて事実確認をおこなっており、確認された事実を踏まえて対応について協議をおこなっていくという。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "In-development AI user takes\ntop Shadowverse WB spots",
+          "body": "A player using an in-development card game AI reached the top in Shadowverse WB, and Cygames is weighing a response.",
+          "mini_headline": "In-development AI tops Shadowverse",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+                "cap": "Image Credit: 茄子"
+              },
+              {
+                "t": "p",
+                "x": "On December 6, Cygames announced that it is checking the facts regarding gameplay that allegedly used AI in Shadowverse: Worlds Beyond (hereafter Shadowverse WB). In the game's ranked matches, a mysterious player took 1st place in the in-game ratings of multiple classes one after another, and later revealed that an AI still under research had been used."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+                "cap": "Class ratings as of around 17:00 on December 6. In every class except Dragon, where the last attempt was made, other players have since overtaken the rating"
+              },
+              {
+                "t": "p",
+                "x": "茄子, the player at the center of the discussion, is a Taiwanese player who says they research card game AI independently. They took 1st place in the Elf class on December 2, the Royal class on December 3, and the Dragon and Witch classes on December 4. Suspicions of AI use arose from points such as the cursor sitting in exactly the same position in screenshots, and at around 21:00 on December 5, 茄子 admitted to using an AI system."
+              },
+              {
+                "t": "p",
+                "x": "The research is said to run on a \"GeForce RTX 5060Ti\" and a used \"GeForce RTX 3090.\" The AI is not a single model but combines multiple components, and in actual operation it is a human-AI hybrid. Drawing on the architecture of AlphaGo and chess AI, among others, the player designed an original system for card games, which are imperfect-information games. The plan was to present it as a research project after challenging every class, but because it drew attention, the disclosure came once 1st place had been reached in 4 of all 7 classes."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+              },
+              {
+                "t": "p",
+                "x": "At around 0:00 on December 6, the player apologized, saying it had been unfair and rude to keep playing matches while hiding the use of AI. The player announced an end to the ranked match challenge and said public distribution of the AI and models would be withheld. The operations office is checking the facts about gameplay using AI and will discuss a response based on the confirmed facts."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Activision QA\n노조, AI 안전장치 확보",
-          "body": "Activision QA 노조가 임금 인상·AI 안전장치 담은 첫 계약을 비준했다.",
-          "mini_headline": "Activision QA 노조, AI 안전장치 확보",
+          "headline": "섀도버스 정상 잇달아\n오른 개발 중 AI",
+          "body": "개발 중 AI 유저가 섀도버스 WB 정상에 오르자 Cygames가 대응을 검토한다.",
+          "mini_headline": "섀도버스 정상에 개발 중 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "이미지 출처: Activision"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+                "cap": "Image Credit: 茄子"
               },
               {
                 "t": "p",
-                "x": "Call of Duty 개발사 Activision의 QA 노조원들이 2년간의 협상 끝에 첫 노조 계약을 비준했다. 협약은 품질 보증(QA) 테스터 260명 이상에게 적용되며 임금 인상 보장과 의무 초과근무 제한을 담았다."
+                "x": "Cygames는 12월 6일 『Shadowverse: Worlds Beyond(섀도버스 월즈 비욘드, 이하 섀도버스 WB)』에서 AI를 쓴 것으로 알려진 플레이를 두고 사실 확인에 나섰다고 발표했다. 랭크 매치에서 정체불명의 플레이어가 여러 클래스 레이팅 1위를 잇달아 차지했는데, 이 플레이어는 뒤늦게 연구 중인 AI를 썼다고 털어놨다."
               },
-              {
-                "t": "p",
-                "x": "계약에는 정당한 사유 없는 징계·해고를 막는 보호 장치와 공식 고충 처리 절차, 정리해고 시 재고용 권리, “직장 내 일방적 AI 도입에 대한 안전장치”도 들어갔다. 통신노동자연맹(Communications Workers of America, CWA)이 보도자료로 밝힌 내용이다. 노조는 “계약 협상이 교착에 빠지자 노동자들은 압도적 찬성으로 파업을 승인했다. 노동자들이 계약을 확보한 만큼 파업은 피하게 됐다”고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "테스터들은 2024년 Activision Quality Assurance United-CWA라는 이름으로 노조를 결성했고, 당시 조합원은 약 600명이었다. 교섭위원이자 QA 기능 테스터인 Emily Danko는 “우리 일 없이는 성공할 수 없는 업계에서 QA 노동자들은 너무 오랫동안 뒷전 취급을 받아 왔다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Blizzard, ZeniMax, Raven Software 등 Microsoft 게임 부문 곳곳에서 CWA 계열(CWA-affiliated) 노조가 계약을 비준했다. 그사이 Microsoft는 여러 차례에 나눠 모두 3200명을 감원하는 중이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Activision QA\n労組、初契約でAI歯止め",
-          "body": "Activision QA労組が、賃上げやAIの歯止めを盛り込んだ初の労働協約を批准した。",
-          "mini_headline": "Activision QA労組がAIの歯止めを獲得",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "画像提供：Activision"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+                "cap": "12월 6일 17시께 클래스별 레이팅 화면. 마지막으로 도전한 드래곤 클래스를 빼면 다른 플레이어가 레이팅을 앞섰다"
               },
               {
                 "t": "p",
-                "x": "Call of Dutyを手がけるActivisionのQA労働者による労働組合は、2年にわたる交渉を経て、初の労働協約を批准する投票を行った。この団体協約は260人を超える品質保証テスターに適用され、賃上げの保証と強制的な時間外労働の制限が盛り込まれている。"
+                "x": "화제의 주인공 茄子 씨는 카드게임 AI를 개인적으로 연구한다는 대만인 플레이어다. 12월 2일 엘프, 12월 3일 로열, 12월 4일 드래곤과 위치 클래스에서 차례로 1위에 올랐다. 스크린숏마다 커서 위치가 똑같다는 점 등을 들어 AI 사용 의혹이 나왔고, 茄子 씨는 12월 5일 21시께 AI 시스템을 쓴다고 인정했다."
               },
               {
                 "t": "p",
-                "x": "正当な理由のない処分からの保護、正式な苦情処理手続き、レイオフ時の再雇用権、そして「職場における一方的なAI導入に対する歯止め」も協約に含まれる。通信労働者組合（Communications Workers of America、CWA）がプレスリリースで概要を明らかにした。組合は「契約交渉が行き詰まった際、労働者は圧倒的多数でストライキ権の承認に投票した。労働者が契約を勝ち取ったことで、ストライキは回避された」と記している。"
+                "x": "연구에는 「GeForce RTX 5060Ti」와 중고 「GeForce RTX 3090」을 쓴다고 한다. AI는 단일 모델이 아니라 여러 요소를 엮은 것이고, 실제로는 사람과 AI가 함께 돌리는 하이브리드 방식이다. AlphaGo와 체스 AI의 구조 등을 참고해 불완전 정보 게임인 카드게임에 맞는 구조를 직접 설계했다. 원래는 모든 클래스 도전을 마친 뒤 연구 프로젝트로 발표할 생각이었지만, 관심이 쏠리자 전체 7개 클래스 중 4개에서 1위를 차지한 시점에 공개했다."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
               },
               {
                 "t": "p",
-                "x": "テスターたちは2024年にActivision Quality Assurance United-CWAとして組合を結成し、結成時の組合員は約600人だった。交渉委員でQA機能テスターのEmily Danko氏は「私たちの仕事なしには成功できない業界で、QA労働者はあまりにも長い間、後回しにされてきた」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "CWA系（CWA-affiliated）の組合は、Blizzard、ZeniMax、Raven SoftwareなどMicrosoftのゲーム部門全体で協約を批准している。一方でMicrosoftは複数回にわたり、計3200人の人員削減を進めている。"
+                "x": "茄子 씨는 12월 6일 0시께 AI 사용을 숨기고 대전을 이어간 것은 불공정하고 무례했다며 사과했다. 랭크 매치 도전은 여기서 끝내고, AI와 모델의 공개 배포도 보류한다. 운영 사무국은 AI를 쓴 플레이의 사실관계를 확인하는 중이며, 결과를 보고 대응을 협의할 방침이다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Activision QA\n工会首份合同纳入AI护栏",
-          "body": "Activision QA工会批准首份合同，涵盖加薪、加班限制与AI护栏。",
-          "mini_headline": "Activision QA工会赢得AI护栏",
+          "headline": "接连登顶影之诗的\n是开发中AI使用者",
+          "body": "一名使用开发中卡牌游戏AI的玩家登顶影之诗WB，Cygames正在研究应对措施。",
+          "mini_headline": "开发中AI登顶影之诗",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "图片来源：Activision"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+                "cap": "Image Credit: 茄子"
               },
               {
                 "t": "p",
-                "x": "《Call of Duty》开发商Activision的QA工会成员经过两年谈判，投票批准了首份工会合同。该集体谈判协议将适用于260多名质量保证测试员，确保加薪并限制强制加班。"
+                "x": "Cygames于12月6日宣布，正在就《Shadowverse: Worlds Beyond》（以下简称影之诗WB）中疑似使用AI的游戏行为进行事实核查。在该作的排位赛中，一名神秘玩家接连在多个职业的游戏内积分排名中拿下第1名，之后透露自己使用了仍在研究中的AI。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+                "cap": "12月6日17时左右的各职业积分排名截图。除最后挑战的龙族职业外，其他职业的积分已被其他玩家超过"
               },
               {
                 "t": "p",
-                "x": "合同还包括正当理由保护、正式申诉程序、裁员时的召回权，以及“对工作场所单方面引入AI的护栏”。通信工人协会（Communications Workers of America，CWA）在新闻稿中概述了上述内容。工会写道：“合同谈判陷入僵局时，工人以压倒性多数投票授权罢工。如今工人已争取到合同，罢工得以避免。”"
+                "x": "引发热议的茄子是一名台湾玩家，据称个人从事卡牌游戏AI研究。该玩家于12月2日拿下精灵职业第1名，12月3日拿下皇家职业第1名，12月4日拿下龙族和巫师职业第1名。由于截图中光标位置完全相同等原因，外界开始怀疑其使用AI，12月5日21时左右，茄子承认使用了AI系统。"
               },
               {
                 "t": "p",
-                "x": "这些测试员于2024年以Activision Quality Assurance United-CWA的名义组建工会，成立时约有600名成员。谈判委员会成员、QA功能测试员Emily Danko表示：“在一个依赖我们的工作才能成功的行业里，QA员工长期以来一直被当作可有可无的角色。”"
+                "x": "据介绍，研究使用的是“GeForce RTX 5060Ti”和一块二手“GeForce RTX 3090”。该AI并非单一模型，而是组合了多个要素，实际运行采用人与AI的混合模式。其参考了AlphaGo和国际象棋AI的结构等，为属于不完全信息博弈的卡牌游戏设计了独特的机制。原计划在挑战全部职业后作为研究项目发布，但由于引发关注，在全部7个职业中的4个拿下第1名时便提前公开。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
               },
               {
                 "t": "p",
-                "x": "CWA下属（CWA-affiliated）工会已在Microsoft游戏部门多处批准合同，包括Blizzard、ZeniMax和Raven Software；与此同时，Microsoft正分多轮裁员，总计3200人。"
+                "x": "茄子于12月6日0时左右道歉，称隐瞒使用AI的事实继续对战既不公平也很失礼。其宣布结束排位赛挑战，并暂缓公开发布AI及模型。运营方正在就使用AI的游戏行为进行事实核查，并将根据确认的事实商讨应对措施。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sindicato QA de Activision\nlogra límites a la IA",
-          "body": "El sindicato de QA de Activision ratificó su primer convenio, con alzas salariales, menos crunch y límites a la IA.",
-          "mini_headline": "El sindicato QA de Activision logra límites a la IA",
+          "headline": "Usuario de IA en desarrollo\nlidera Shadowverse WB",
+          "body": "Un jugador con una IA de cartas en desarrollo llegó a la cima de Shadowverse WB y Cygames estudia su respuesta.",
+          "mini_headline": "IA en desarrollo lidera Shadowverse",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crédito de la imagen: Activision"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+                "cap": "Image Credit: 茄子"
               },
               {
                 "t": "p",
-                "x": "Los trabajadores sindicados de QA de Activision, creadora de Call of Duty, han votado a favor de ratificar su primer convenio sindical tras dos años de negociaciones. El convenio colectivo se aplicará a más de 260 probadores de control de calidad y garantiza subidas salariales y límites a las horas extra obligatorias."
+                "x": "Cygames anunció el 6 de diciembre que está verificando los hechos sobre partidas de Shadowverse: Worlds Beyond (en adelante, Shadowverse WB) en las que supuestamente se usó IA. En las partidas clasificatorias del juego, un jugador misterioso obtuvo uno tras otro el 1.er puesto en la clasificación de varias clases, y después reveló que había usado una IA en fase de investigación."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+                "cap": "Clasificaciones por clase hacia las 17:00 del 6 de diciembre; salvo en la clase Dragón, la última en la que se hizo el intento, otros jugadores ya han superado su puntuación"
               },
               {
                 "t": "p",
-                "x": "Completan el convenio las protecciones frente a sanciones sin causa justificada, procedimientos formales de reclamación, derechos de readmisión en caso de despidos y \"salvaguardas frente a implantaciones unilaterales de IA en el lugar de trabajo\", según detalló en un comunicado la Communications Workers of America (CWA). \"Cuando las negociaciones se estancaron, los trabajadores votaron de forma abrumadora a favor de autorizar una huelga. Ahora que han asegurado un convenio, la huelga se ha evitado\", escribió el sindicato."
+                "x": "茄子, el jugador del que todos hablan, es un taiwanés que dice investigar por su cuenta la IA para juegos de cartas. Obtuvo el 1.er puesto con la clase Elfo el 2 de diciembre, con la clase Realeza el 3 de diciembre y con las clases Dragón y Bruja el 4 de diciembre. Surgieron sospechas de uso de IA por detalles como que la posición del cursor era idéntica en las capturas de pantalla, y hacia las 21:00 del 5 de diciembre 茄子 admitió que usaba un sistema de IA."
               },
               {
                 "t": "p",
-                "x": "Los probadores se sindicaron en 2024 como Activision Quality Assurance United-CWA, con unos 600 miembros al formarse. \"Durante demasiado tiempo, los trabajadores de QA han sido tratados como algo secundario en una industria que depende de nuestro trabajo para tener éxito\", afirmó Emily Danko, miembro del comité negociador y probadora funcional de QA."
+                "x": "La investigación se realiza con una \"GeForce RTX 5060Ti\" y una \"GeForce RTX 3090\" de segunda mano. La IA no es un modelo único, sino que combina varios elementos, y en la práctica funciona como un híbrido entre humano e IA. Tomando como referencia la estructura de AlphaGo y de la IA de ajedrez, entre otras, diseñó un sistema propio para los juegos de cartas, que son juegos de información imperfecta. Tenía previsto presentarlo como proyecto de investigación tras intentarlo con todas las clases, pero, al atraer la atención, lo hizo público cuando había logrado el 1.er puesto en 4 de las 7 clases."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
               },
               {
                 "t": "p",
-                "x": "Sindicatos afiliados a CWA (CWA-affiliated) han ratificado convenios en toda la división de videojuegos de Microsoft, incluidos Blizzard, ZeniMax y Raven Software, mientras Microsoft despide a un total de 3200 empleados en varias rondas de recortes."
+                "x": "Hacia las 0:00 del 6 de diciembre, el jugador pidió disculpas por haber seguido jugando partidas sin revelar que usaba IA, algo que calificó de injusto y descortés. Anunció que pone fin a su intento en las partidas clasificatorias y que también renuncia a distribuir públicamente la IA y los modelos. La oficina de operaciones está verificando los hechos sobre las partidas con IA y debatirá su respuesta a partir de los hechos confirmados."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Activision QA\n노조, AI 안전장치 확보",
-          "body": "Activision QA 노조가 임금 인상·AI 안전장치 담은 첫 계약을 비준했다.",
-          "mini_headline": "Activision QA 노조, AI 안전장치 확보",
+        "en": {
+          "headline": "In-development AI user takes\ntop Shadowverse WB spots",
+          "body": "A player using an in-development card game AI reached the top in Shadowverse WB, and Cygames is weighing a response.",
+          "mini_headline": "In-development AI tops Shadowverse",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "이미지 출처: Activision"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+                "cap": "Image Credit: 茄子"
               },
               {
                 "t": "p",
-                "x": "Call of Duty 개발사 Activision의 QA 노조원들이 2년간의 협상 끝에 첫 노조 계약을 비준했다. 이 단체협약은 260명이 넘는 품질 보증(QA) 테스터에게 적용되며, 임금 인상 보장과 의무 초과근무 제한을 담았다."
+                "x": "On December 6, Cygames announced that it is checking the facts regarding gameplay that allegedly used AI in Shadowverse: Worlds Beyond (hereafter Shadowverse WB). In the game's ranked matches, a mysterious player took 1st place in the in-game ratings of multiple classes one after another, and later revealed that an AI still under research had been used."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+                "cap": "Class ratings as of around 17:00 on December 6. In every class except Dragon, where the last attempt was made, other players have since overtaken the rating"
               },
               {
                 "t": "p",
-                "x": "정당한 사유 없는 징계·해고로부터의 보호, 공식 고충 처리 절차, 정리해고 시 재고용 권리, 그리고 “직장 내 일방적 AI 도입에 대한 안전장치”도 계약에 포함됐다. 통신노동자연맹(Communications Workers of America, CWA)이 보도자료에서 밝힌 내용이다. 노조는 “계약 협상이 교착에 빠지자 노동자들은 압도적 찬성으로 파업을 승인했다. 노동자들이 계약을 확보한 만큼 파업은 피하게 됐다”고 밝혔다."
+                "x": "茄子, the player at the center of the discussion, is a Taiwanese player who says they research card game AI independently. They took 1st place in the Elf class on December 2, the Royal class on December 3, and the Dragon and Witch classes on December 4. Suspicions of AI use arose from points such as the cursor sitting in exactly the same position in screenshots, and at around 21:00 on December 5, 茄子 admitted to using an AI system."
               },
               {
                 "t": "p",
-                "x": "테스터들은 2024년 Activision Quality Assurance United-CWA로 노조를 결성했으며, 결성 당시 조합원은 약 600명이었다. 교섭위원이자 QA 기능 테스터인 Emily Danko는 “우리 일 없이는 성공할 수 없는 업계에서 QA 노동자들은 너무 오랫동안 뒷전 취급을 받아 왔다”고 말했다."
+                "x": "The research is said to run on a \"GeForce RTX 5060Ti\" and a used \"GeForce RTX 3090.\" The AI is not a single model but combines multiple components, and in actual operation it is a human-AI hybrid. Drawing on the architecture of AlphaGo and chess AI, among others, the player designed an original system for card games, which are imperfect-information games. The plan was to present it as a research project after challenging every class, but because it drew attention, the disclosure came once 1st place had been reached in 4 of all 7 classes."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
               },
               {
                 "t": "p",
-                "x": "CWA 계열(CWA-affiliated) 노조들은 Blizzard, ZeniMax, Raven Software 등 Microsoft 게임 부문 전반에서 계약을 비준했다. 한편 Microsoft는 여러 차례에 걸쳐 총 3200명을 감원하고 있다."
+                "x": "At around 0:00 on December 6, the player apologized, saying it had been unfair and rude to keep playing matches while hiding the use of AI. The player announced an end to the ranked match challenge and said public distribution of the AI and models would be withheld. The operations office is checking the facts about gameplay using AI and will discuss a response based on the confirmed facts."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "Activision QA\n労組、初契約でAI歯止め",
-          "body": "Activision QA労組が、賃上げやAIの歯止めを盛り込んだ初の労働協約を批准した。",
-          "mini_headline": "Activision QA労組がAIの歯止めを獲得",
+        "ko": {
+          "headline": "섀도버스 정상에 잇달아\n개발 중 AI 이용자",
+          "body": "개발 중 AI 유저가 섀도버스 WB 정상에 서자 Cygames가 대응을 검토한다.",
+          "mini_headline": "섀도버스 정상에 개발 중 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "画像提供：Activision"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+                "cap": "Image Credit: 茄子"
               },
               {
                 "t": "p",
-                "x": "Call of Dutyを手がけるActivisionのQA労働者による労働組合は、2年にわたる交渉を経て、初の労働協約を批准する投票を行った。この団体協約は260人を超える品質保証テスターに適用され、賃上げの保証と強制的な時間外労働の制限が盛り込まれている。"
+                "x": "Cygames는 12월 6일 『Shadowverse: Worlds Beyond(섀도버스 월즈 비욘드, 이하 섀도버스 WB)』에서 AI를 쓴 것으로 알려진 게임 플레이에 대해 사실 확인을 진행하고 있다고 발표했다. 이 게임의 랭크 매치에서는 정체불명의 플레이어가 여러 클래스의 게임 내 레이팅 1위를 잇달아 차지했고, 이후 연구 중인 AI를 썼다고 밝혔다."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+                "cap": "12월 6일 17시께 클래스별 레이팅 화면. 마지막으로 도전한 드래곤 클래스를 빼면 다른 플레이어가 레이팅을 앞질렀다"
               },
               {
                 "t": "p",
-                "x": "正当な理由のない処分からの保護、正式な苦情処理手続き、レイオフ時の再雇用権、そして「職場における一方的なAI導入に対する歯止め」も協約に含まれる。通信労働者組合（Communications Workers of America、CWA）がプレスリリースで概要を明らかにした。組合は「契約交渉が行き詰まった際、労働者は圧倒的多数でストライキ権の承認に投票した。労働者が契約を勝ち取ったことで、ストライキは回避された」と記している。"
+                "x": "화제의 주인공 茄子 씨는 개인적으로 카드게임 AI를 연구한다는 대만인 플레이어다. 12월 2일 엘프 클래스, 12월 3일 로열 클래스, 12월 4일 드래곤 클래스와 위치 클래스에서 1위를 차지했다. 스크린숏의 커서 위치가 완전히 같다는 점 등에서 AI 사용 의혹이 불거졌고, 12월 5일 21시께 茄子 씨가 AI 시스템을 쓰고 있다고 인정했다."
               },
               {
                 "t": "p",
-                "x": "テスターたちは2024年にActivision Quality Assurance United-CWAとして組合を結成し、結成時の組合員は約600人だった。交渉委員でQA機能テスターのEmily Danko氏は「私たちの仕事なしには成功できない業界で、QA労働者はあまりにも長い間、後回しにされてきた」と語った。"
+                "x": "연구에는 「GeForce RTX 5060Ti」와 중고 「GeForce RTX 3090」을 쓴다고 한다. AI는 단일 모델이 아니라 여러 요소를 조합했고, 실제 운용은 사람과 AI의 하이브리드다. AlphaGo와 체스 AI의 구조 등을 참고해 불완전 정보 게임인 카드게임에 맞는 독자적인 구조를 설계했다. 모든 클래스 도전을 마친 뒤 연구 프로젝트로 발표할 계획이었지만, 관심이 쏠리면서 전체 7개 클래스 중 4개 클래스에서 1위를 차지한 시점에 공개하게 됐다."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
               },
               {
                 "t": "p",
-                "x": "CWA系（CWA-affiliated）の組合は、Blizzard、ZeniMax、Raven SoftwareなどMicrosoftのゲーム部門全体で協約を批准している。一方でMicrosoftは複数回にわたり、計3200人の人員削減を進めている。"
+                "x": "茄子 씨는 12월 6일 0시께 AI 사용을 숨긴 채 대전을 이어간 것은 불공정하고 무례했다며 사과했다. 랭크 매치 도전을 끝내고 AI와 모델의 공개 배포도 보류한다고 밝혔다. 운영 사무국은 AI를 쓴 게임 플레이에 대해 사실 확인을 진행하고 있으며, 확인된 사실을 바탕으로 대응을 협의해 나갈 방침이다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Activision QA\n工会首份合同纳入AI护栏",
-          "body": "Activision QA工会批准首份合同，涵盖加薪、加班限制与AI护栏。",
-          "mini_headline": "Activision QA工会赢得AI护栏",
+          "headline": "接连登顶影之诗的\n是开发中AI使用者",
+          "body": "一名使用开发中卡牌游戏AI的玩家登顶影之诗WB，Cygames正在研究应对措施。",
+          "mini_headline": "开发中AI登顶影之诗",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "图片来源：Activision"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+                "cap": "Image Credit: 茄子"
               },
               {
                 "t": "p",
-                "x": "《Call of Duty》开发商Activision的QA工会成员经过两年谈判，投票批准了首份工会合同。该集体谈判协议将适用于260多名质量保证测试员，确保加薪并限制强制加班。"
+                "x": "Cygames于12月6日宣布，正在就《Shadowverse: Worlds Beyond》（以下简称影之诗WB）中疑似使用AI的游戏行为进行事实核查。在该作的排位赛中，一名神秘玩家接连在多个职业的游戏内积分排名中拿下第1名，之后透露自己使用了仍在研究中的AI。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+                "cap": "12月6日17时左右的各职业积分排名截图。除最后挑战的龙族职业外，其他职业的积分已被其他玩家超过"
               },
               {
                 "t": "p",
-                "x": "合同还包括正当理由保护、正式申诉程序、裁员时的召回权，以及“对工作场所单方面引入AI的护栏”。通信工人协会（Communications Workers of America，CWA）在新闻稿中概述了上述内容。工会写道：“合同谈判陷入僵局时，工人以压倒性多数投票授权罢工。如今工人已争取到合同，罢工得以避免。”"
+                "x": "引发热议的茄子是一名台湾玩家，据称个人从事卡牌游戏AI研究。该玩家于12月2日拿下精灵职业第1名，12月3日拿下皇家职业第1名，12月4日拿下龙族和巫师职业第1名。由于截图中光标位置完全相同等原因，外界开始怀疑其使用AI，12月5日21时左右，茄子承认使用了AI系统。"
               },
               {
                 "t": "p",
-                "x": "这些测试员于2024年以Activision Quality Assurance United-CWA的名义组建工会，成立时约有600名成员。谈判委员会成员、QA功能测试员Emily Danko表示：“在一个依赖我们的工作才能成功的行业里，QA员工长期以来一直被当作可有可无的角色。”"
+                "x": "据介绍，研究使用的是“GeForce RTX 5060Ti”和一块二手“GeForce RTX 3090”。该AI并非单一模型，而是组合了多个要素，实际运行采用人与AI的混合模式。其参考了AlphaGo和国际象棋AI的结构等，为属于不完全信息博弈的卡牌游戏设计了独特的机制。原计划在挑战全部职业后作为研究项目发布，但由于引发关注，在全部7个职业中的4个拿下第1名时便提前公开。"
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
               },
               {
                 "t": "p",
-                "x": "CWA下属（CWA-affiliated）工会已在Microsoft游戏部门多处批准合同，包括Blizzard、ZeniMax和Raven Software；与此同时，Microsoft正分多轮裁员，总计3200人。"
+                "x": "茄子于12月6日0时左右道歉，称隐瞒使用AI的事实继续对战既不公平也很失礼。其宣布结束排位赛挑战，并暂缓公开发布AI及模型。运营方正在就使用AI的游戏行为进行事实核查，并将根据确认的事实商讨应对措施。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sindicato QA de Activision\nlogra límites a la IA",
-          "body": "El sindicato de QA de Activision ratificó su primer convenio, con alzas salariales, menos crunch y límites a la IA.",
-          "mini_headline": "El sindicato QA de Activision logra límites a la IA",
+          "headline": "Usuario de IA en desarrollo\nlidera Shadowverse WB",
+          "body": "Un jugador con una IA de cartas en desarrollo llegó a la cima de Shadowverse WB y Cygames estudia su respuesta.",
+          "mini_headline": "IA en desarrollo lidera Shadowverse",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-                "cap": "Crédito de la imagen: Activision"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+                "cap": "Image Credit: 茄子"
               },
               {
                 "t": "p",
-                "x": "Los trabajadores sindicados de QA de Activision, creadora de Call of Duty, han votado a favor de ratificar su primer convenio sindical tras dos años de negociaciones. El convenio colectivo se aplicará a más de 260 probadores de control de calidad y garantiza subidas salariales y límites a las horas extra obligatorias."
+                "x": "Cygames anunció el 6 de diciembre que está verificando los hechos sobre partidas de Shadowverse: Worlds Beyond (en adelante, Shadowverse WB) en las que supuestamente se usó IA. En las partidas clasificatorias del juego, un jugador misterioso obtuvo uno tras otro el 1.er puesto en la clasificación de varias clases, y después reveló que había usado una IA en fase de investigación."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+                "cap": "Clasificaciones por clase hacia las 17:00 del 6 de diciembre; salvo en la clase Dragón, la última en la que se hizo el intento, otros jugadores ya han superado su puntuación"
               },
               {
                 "t": "p",
-                "x": "Completan el convenio las protecciones frente a sanciones sin causa justificada, procedimientos formales de reclamación, derechos de readmisión en caso de despidos y \"salvaguardas frente a implantaciones unilaterales de IA en el lugar de trabajo\", según detalló en un comunicado la Communications Workers of America (CWA). \"Cuando las negociaciones se estancaron, los trabajadores votaron de forma abrumadora a favor de autorizar una huelga. Ahora que han asegurado un convenio, la huelga se ha evitado\", escribió el sindicato."
+                "x": "茄子, el jugador del que todos hablan, es un taiwanés que dice investigar por su cuenta la IA para juegos de cartas. Obtuvo el 1.er puesto con la clase Elfo el 2 de diciembre, con la clase Realeza el 3 de diciembre y con las clases Dragón y Bruja el 4 de diciembre. Surgieron sospechas de uso de IA por detalles como que la posición del cursor era idéntica en las capturas de pantalla, y hacia las 21:00 del 5 de diciembre 茄子 admitió que usaba un sistema de IA."
               },
               {
                 "t": "p",
-                "x": "Los probadores se sindicaron en 2024 como Activision Quality Assurance United-CWA, con unos 600 miembros al formarse. \"Durante demasiado tiempo, los trabajadores de QA han sido tratados como algo secundario en una industria que depende de nuestro trabajo para tener éxito\", afirmó Emily Danko, miembro del comité negociador y probadora funcional de QA."
+                "x": "La investigación se realiza con una \"GeForce RTX 5060Ti\" y una \"GeForce RTX 3090\" de segunda mano. La IA no es un modelo único, sino que combina varios elementos, y en la práctica funciona como un híbrido entre humano e IA. Tomando como referencia la estructura de AlphaGo y de la IA de ajedrez, entre otras, diseñó un sistema propio para los juegos de cartas, que son juegos de información imperfecta. Tenía previsto presentarlo como proyecto de investigación tras intentarlo con todas las clases, pero, al atraer la atención, lo hizo público cuando había logrado el 1.er puesto en 4 de las 7 clases."
+              },
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
               },
               {
                 "t": "p",
-                "x": "Sindicatos afiliados a CWA (CWA-affiliated) han ratificado convenios en toda la división de videojuegos de Microsoft, incluidos Blizzard, ZeniMax y Raven Software, mientras Microsoft despide a un total de 3200 empleados en varias rondas de recortes."
+                "x": "Hacia las 0:00 del 6 de diciembre, el jugador pidió disculpas por haber seguido jugando partidas sin revelar que usaba IA, algo que calificó de injusto y descortés. Anunció que pone fin a su intento en las partidas clasificatorias y que también renuncia a distribuir públicamente la IA y los modelos. La oficina de operaciones está verificando los hechos sobre las partidas con IA y debatirá su respuesta a partir de los hechos confirmados."
               }
             ]
           }
@@ -325,401 +415,361 @@
       }
     },
     {
-      "id": "steam-ai-disclosure-surge",
+      "id": "tabletop-sim-zero-ai-assets",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Steam AI 게임 급증\n신작 대부분은 외면받아",
-      "body": "올해 Steam AI 공개작은 12,573개, 신작 83%는 동접 10명 미만이다.",
-      "mini_headline": "Steam AI 저질 게임 500% 증가",
+      "headline": "테이블탑 시뮬레이터\n2.0 AI 에셋은 없다",
+      "body": "테이블탑 시뮬레이터 제작자가 2.0 업데이트에 AI 에셋은 없다고 반박했다.",
+      "mini_headline": "Tabletop Simulator, AI 에셋 부인",
       "tool": "Games",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-            "cap": "SteamDB / Kotaku"
+            "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
           },
           {
             "t": "p",
-            "x": "Steam에 쏟아지는 신작은 그 어느 때보다 많다. AI 사용을 공개한 게임도 갈수록 늘어난다. 그래 봐야 대부분은 어차피 아무도 플레이하지 않는다. 수치로 본 지금의 상황이다."
+            "x": "Berserk Games는 지난 1월 Tabletop Simulator 2.0 버전을 발표했다. 인터페이스를 더 현대적이고 맞춤 설정이 되는 메뉴로 바꾸고 새 오브젝트 에디터와 16인 플레이, 개선된 VR 지원, 새로 다듬은 물리 엔진을 담았다. 지난주 퍼블릭 베타가 풀리자 Steam 토론 게시판에는 AI로 만들었다는 비난이 쏟아졌다."
           },
           {
             "t": "p",
-            "x": "SteamDB에 따르면 2021년 11월 Steam에 나온 신작은 961개였다. 2025년 11월에는 2,153개로 뛰었고, 2026년 10월에는 3,764개였다. 지난달은 5,820개로 1년 전의 3배에 가까웠다."
+            "x": "Tabletop Simulator 제작자 Jason Henry(Knils)는 Reddit에서 이렇게 답했다. “Tabletop simulator에는 게임 안에도 밖에도 AI 에셋이 전혀 없습니다. 그래서 Steam 상점 페이지에 AI 사용 고지가 없는 겁니다. 여러분이 보고, 만지고, 플레이하는 모든 것은 재능 있는 사람의 손으로 만들었습니다.”"
           },
           {
             "t": "p",
-            "x": "Steam의 AI 콘텐츠 공개 규정이 적용된(AI-disclosed) 게임 수도 치솟았다. 2024년 2,217개, 2025년 4,676개에 이어 올해는 지금까지 나온 약 29,846개 가운데 12,573개다(GamesRadar 경유)."
+            "x": "다만 2.0 업데이트는 “AI-powered modding”(AI 기반 모딩)을 지원한다. 사용자는 CLI와 MCP 연동으로 “자신의 AI 어시스턴트를 게임에 연결해” 도구를 찾거나 번거로운 작업을 자동화하고 모드를 만든다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+            "cap": "Tabletop Simulator에서 조절형 메뉴가 작동하는 모습을 담은 움직이는 gif."
           },
           {
             "t": "p",
-            "x": "Alinea Analytics 지적대로 매달 Steam에 새로 나오는 게임 대부분은 플레이어 손을 거의 타지 않는다. 시장 분석 책임자 Rhys Elliott는 “지난달 Steam에 출시된 게임, 데모, DLC 11,127개 가운데 동시에 10명 넘는 플레이어(동시 접속자, CCUs)를 모은 것은 1,925개(약 17퍼센트)뿐이었다”며 “나머지 83퍼센트는 10 CCUs를 넘기지 못했다”고 썼다."
-          },
-          {
-            "t": "p",
-            "x": "다만 저질 게임(slop) 홍수는 이미 Steam을 멈춰 세우고 있다. Steam은 매출에 비해 회사 규모가 작기로 유명하다. 신작 등록 신청이 기하급수적으로 늘자 적은 인력으로는 처리가 버거워졌다. 게임 출시가 늦어졌고 Steam Next Fest 한 회는 통째로 취소됐다. 민망한 일이다."
-          },
-          {
-            "t": "p",
-            "x": "최근 설문에서 이용자 60% 이상이 독점으로 여기는 PC 게임 마켓플레이스로서는 좋지 않은 상황이다. 탐색 대기열(discovery queue)로 비켜 갈 문제도 아니다. Valve가 결국 AI로 AI 문제를 풀려 할지도 모른다. 저질 게임은 저절로 사라지지 않는다."
+            "x": "Knils가 굳이 “AI 에셋”이라고 범위를 좁혀 말한 만큼, AI 코딩 도구를 썼을 가능성은 남는다. Steam 댓글 상당수는 이번 업데이트를 “vibecoded slop”이나 “LLM slop”이라 부른다. PC Gamer는 Berserk Games에 AI 코딩 도구를 두고 입장을 물었다. 2.0 업데이트의 정식 출시일은 아직 미정이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Steam AI disclosures surge\nas most launches go unplayed",
-          "body": "Steam has 12,573 AI-disclosed games in 2026, and 83% of November's 11,127 launches never passed 10 concurrent players.",
-          "mini_headline": "Steam AI slop up 500 percent",
+          "headline": "Tabletop Simulator creator\ndenies AI assets in 2.0 update",
+          "body": "Tabletop Simulator's creator says the 2.0 update has zero AI assets after players accused it of being made with AI.",
+          "mini_headline": "Tabletop Simulator denies AI assets",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-                "cap": "SteamDB / Kotaku"
+                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
               },
               {
                 "t": "p",
-                "x": "Steam is flooded with more game releases than ever. An increasing number of them have AI disclosures. And most people aren’t playing them anyway. That’s the state of things according to the numbers."
+                "x": "Back in January, Berserk Games announced Tabletop Simulator 2.0, which replaces the interface with more modern, customisable menus, adds a new object editor, introduces support for 16 players, improves VR support and refreshes the physics engine. Last week the update was released into public beta, and the Steam discussions are riddled with accusations that it has been created using AI."
               },
               {
                 "t": "p",
-                "x": "SteamDB shows listings for 961 new games released on Steam in November 2021. In November 2025, that number jumped to 2,153. In October 2026, it was 3,764. Last month, the number was 5,820, almost triple what it was a year ago."
+                "x": "Tabletop Simulator's creator, Jason Henry (Knils), responded on Reddit: \"Tabletop simulator has zero AI assets in the game or outside it. That's why you won't see an AI disclosure on our Steam store page. Everything you see, touch and play with was made by talented human hands.\""
               },
               {
                 "t": "p",
-                "x": "The number of games making use of Steam’s AI content disclosure rules has also skyrocketed. It was 2,217 games in 2024, and 4,676 in 2025. This year, it’s up to 12,573 so far out of the roughly 29,846 games released year-to-date (via GamesRadar)."
+                "x": "The 2.0 update does facilitate \"AI-powered modding\": through CLI and MCP integration, users can \"connect your own AI assistant to the game\" to find tools, automate tedious tasks and build mods."
               },
-              {
-                "t": "p",
-                "x": "As Alinea Analytics points out, most of the new games being released on Steam each month are hardly touched by players. “Of the 11,127 games, demos, and DLC that launched on Steam last month, only 1,925 (around 17 percent) managed to get over 10 players at the same time (concurrent players, or CCUs),” head of market analysis Rhys Elliott wrote. “The other 83 percent couldn’t get over 10 CCUs.”"
-              },
-              {
-                "t": "p",
-                "x": "But the slop is already grinding Steam to a halt. It’s a notoriously small company for the amount of revenue it generates, but the lean headcount is catching up with it as it struggles to process the exponential rise in new game submissions. Games are getting delayed and an entire Steam Next Fest has been canceled. It’s embarrassing."
-              },
-              {
-                "t": "p",
-                "x": "It’s a bad situation for a PC gaming marketplace that over 60 percent of users believe is a monopoly, according to a recent survey. It’s not one that Steam can discovery-queue its way around, either. Maybe Valve will end up trying to use AI to solve AI. The slop’s not going away on its own."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Steam AI 게임 급증\n신작 대부분은 외면받아",
-          "body": "올해 Steam AI 공개작은 12,573개, 신작 83%는 동접 10명 미만이다.",
-          "mini_headline": "Steam AI 저질 게임 500% 증가",
-          "full": {
-            "mode": "full",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-                "cap": "SteamDB / Kotaku"
+                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+                "cap": "An animated gif showing Tabletop Simulator's adjustable menus in action."
               },
               {
                 "t": "p",
-                "x": "Steam에 쏟아지는 신작은 그 어느 때보다 많다. AI 사용을 공개한 게임도 갈수록 늘어난다. 그래 봐야 대부분은 어차피 아무도 플레이하지 않는다. 수치로 본 지금의 상황이다."
-              },
-              {
-                "t": "p",
-                "x": "SteamDB에 따르면 2021년 11월 Steam에 나온 신작은 961개였다. 2025년 11월에는 2,153개로 뛰었고, 2026년 10월에는 3,764개였다. 지난달은 5,820개로 1년 전의 3배에 가까웠다."
-              },
-              {
-                "t": "p",
-                "x": "Steam의 AI 콘텐츠 공개 규정이 적용된(AI-disclosed) 게임 수도 치솟았다. 2024년 2,217개, 2025년 4,676개에 이어 올해는 지금까지 나온 약 29,846개 가운데 12,573개다(GamesRadar 경유)."
-              },
-              {
-                "t": "p",
-                "x": "Alinea Analytics 지적대로 매달 Steam에 새로 나오는 게임 대부분은 플레이어 손을 거의 타지 않는다. 시장 분석 책임자 Rhys Elliott는 “지난달 Steam에 출시된 게임, 데모, DLC 11,127개 가운데 동시에 10명 넘는 플레이어(동시 접속자, CCUs)를 모은 것은 1,925개(약 17퍼센트)뿐이었다”며 “나머지 83퍼센트는 10 CCUs를 넘기지 못했다”고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "다만 저질 게임(slop) 홍수는 이미 Steam을 멈춰 세우고 있다. Steam은 매출에 비해 회사 규모가 작기로 유명하다. 신작 등록 신청이 기하급수적으로 늘자 적은 인력으로는 처리가 버거워졌다. 게임 출시가 늦어졌고 Steam Next Fest 한 회는 통째로 취소됐다. 민망한 일이다."
-              },
-              {
-                "t": "p",
-                "x": "최근 설문에서 이용자 60% 이상이 독점으로 여기는 PC 게임 마켓플레이스로서는 좋지 않은 상황이다. 탐색 대기열(discovery queue)로 비켜 갈 문제도 아니다. Valve가 결국 AI로 AI 문제를 풀려 할지도 모른다. 저질 게임은 저절로 사라지지 않는다."
+                "x": "Knils refers specifically to \"AI assets\", leaving open the possibility that AI coding tools were used; numerous Steam comments call the update \"vibecoded slop\" or \"LLM slop\". PC Gamer has asked Berserk Games about its stance on AI coding tools. There's no final release date for the 2.0 update yet."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SteamでAI開示作が急増\n新作の大半は遊ばれず",
-          "body": "SteamのAI開示作は今年12,573本、11月の新作83%は同接10人未満だった。",
-          "mini_headline": "SteamのAI粗製ゲーム、500%増",
+          "headline": "テーブルトップシミュレーター\n2.0にAI素材なしと開発者",
+          "body": "Tabletop Simulatorの開発者は2.0にAI素材はゼロだと反論した。",
+          "mini_headline": "Tabletop Simulator、AI素材を否定",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-                "cap": "SteamDB / Kotaku"
+                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
               },
               {
                 "t": "p",
-                "x": "Steamにはかつてないほど多くの新作が押し寄せている。そのうちAIの使用を開示するものも増え続けている。そして大半は、そもそもほとんど遊ばれていない。数字が示す現状はこうだ。"
+                "x": "Berserk Gamesは1月、Tabletop Simulator 2.0を発表した。インターフェースをより現代的でカスタマイズ可能なメニューに刷新し、新たなオブジェクトエディターを追加、16人プレイに対応し、VR対応を改善し、物理エンジンも一新する内容だ。先週このアップデートがパブリックベータとして公開されると、Steamのディスカッションには「AIで作られた」との非難があふれた。"
               },
               {
                 "t": "p",
-                "x": "SteamDBによると、2021年11月にSteamで発売された新作は961本だった。2025年11月には2,153本に跳ね上がった。2026年10月は3,764本。先月は5,820本で、1年前のほぼ3倍に達した。"
+                "x": "Tabletop Simulatorの生みの親であるJason Henry（Knils）はRedditでこう答えた。「Tabletop simulatorには、ゲームの中にも外にもAI素材はゼロだ。だからSteamストアページにAI使用の開示がない。目にし、触れ、遊ぶものはすべて才能ある人間の手で作られている」"
               },
               {
                 "t": "p",
-                "x": "SteamのAIコンテンツ開示ルール（AI-disclosed）を利用したゲームの数も急増している。2024年は2,217本、2025年は4,676本だった。今年はこれまでに発売された約29,846本のうち、すでに12,573本に達している（GamesRadar経由）。"
+                "x": "一方で2.0アップデートは「AI-powered modding（AIを活用したMOD制作）」を可能にする。CLIとMCPの連携により、ユーザーは「自分のAIアシスタントをゲームに接続」して、ツールを探したり、面倒な作業を自動化したり、MODを作ったりできる。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+                "cap": "Tabletop Simulatorの調整可能なメニューが動く様子を示すアニメーションgif。"
               },
               {
                 "t": "p",
-                "x": "Alinea Analyticsが指摘するように、Steamで毎月発売される新作の大半はほとんどプレイされていない。市場分析責任者のRhys Elliott氏は「先月Steamで発売されたゲーム、体験版、DLCの11,127本のうち、同時に10人を超えるプレイヤー（同時接続プレイヤー、CCUs）を集められたのは1,925本（約17パーセント）にすぎない」と記し、「残りの83パーセントは10 CCUsを超えられなかった」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "しかし粗製ゲーム（slop）の氾濫は、すでにSteamを停滞させつつある。Steamは稼ぎ出す収益の割に小所帯な企業として知られるが、新作申請の指数関数的な増加の処理に苦しむなか、その少ない人員がいよいよ足かせになっている。ゲームの公開は遅れ、Steam Next Festが丸ごと中止になった。みっともない話だ。"
-              },
-              {
-                "t": "p",
-                "x": "最近の調査で利用者の60%以上が独占だと考えているPCゲームマーケットプレイスにとって、悪い状況だ。ディスカバリーキューでどうにかできる問題でもない。Valveは結局、AIの問題をAIで解決しようとするのかもしれない。粗製ゲームは勝手には消えない。"
+                "x": "Knilsは「AI素材」と限定して述べており、AIコーディングツールが使われた可能性は残る。Steamのコメントの多くはこのアップデートを「vibecoded slop」や「LLM slop」と呼んでいる。PC GamerはBerserk GamesにAIコーディングツールに対する姿勢を問い合わせている。2.0アップデートの正式なリリース日はまだ決まっていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Steam AI披露游戏激增\n多数新作无人问津",
-          "body": "Steam今年AI披露游戏达12,573款，11月新作83%同时在线不足10人。",
-          "mini_headline": "Steam AI劣质游戏增长500%",
+          "headline": "桌游模拟器开发者\n否认2.0含AI素材",
+          "body": "玩家指其由AI制作后，Tabletop Simulator开发者称2.0更新零AI素材。",
+          "mini_headline": "Tabletop Simulator否认使用AI素材",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-                "cap": "SteamDB / Kotaku"
+                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
               },
               {
                 "t": "p",
-                "x": "Steam上的新游戏发布量前所未有。其中带有AI披露的游戏越来越多。而大多数游戏反正也没人玩。这就是数据呈现的现状。"
+                "x": "Berserk Games于1月公布了Tabletop Simulator 2.0：界面换成更现代、可自定义的菜单，新增物体编辑器，支持16名玩家，改进VR支持，并更新物理引擎。上周该更新开启公开测试，Steam讨论区里充斥着它是用AI制作的指责。"
               },
               {
                 "t": "p",
-                "x": "SteamDB显示，2021年11月Steam上发布的新游戏为961款。2025年11月，这一数字跃升至2,153款。2026年10月为3,764款。上个月则达到5,820款，几乎是一年前的三倍。"
+                "x": "Tabletop Simulator的创作者Jason Henry（Knils）在Reddit上回应：“Tabletop simulator无论在游戏内还是游戏外，AI素材都是零。这就是为什么我们的Steam商店页面上没有AI使用声明。你看到、触摸和游玩的一切，都出自才华横溢的人类之手。”"
               },
               {
                 "t": "p",
-                "x": "使用Steam AI内容披露规则（AI-disclosed）的游戏数量同样猛增：2024年为2,217款，2025年为4,676款。今年迄今已发布的约29,846款游戏中，这一数字已达12,573款（据GamesRadar）。"
+                "x": "不过，2.0更新确实支持“AI-powered modding”（AI驱动的模组制作）：通过CLI和MCP集成，用户可以“把自己的AI助手连接到游戏”，用来查找工具、自动化繁琐任务和制作模组。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+                "cap": "展示Tabletop Simulator可调节菜单实际效果的动态gif。"
               },
               {
                 "t": "p",
-                "x": "正如Alinea Analytics所指出的，Steam每月新发布的游戏大多几乎无人问津。市场分析主管Rhys Elliott写道：“上个月在Steam上线的11,127款游戏、试玩版和DLC中，只有1,925款（约百分之十七）的同时在线玩家（concurrent players，即CCUs）超过10人。”“其余83%未能突破10 CCUs。”"
-              },
-              {
-                "t": "p",
-                "x": "但劣质内容（slop）已经让Steam陷入停滞。以其创造的营收而言，这是一家出了名的小公司，而在新游戏提交量呈指数级增长、处理不堪重负之际，精简的人手开始拖后腿。游戏上架被推迟，一整届Steam Next Fest被取消。这很难堪。"
-              },
-              {
-                "t": "p",
-                "x": "根据最近一项调查，超过60%的用户认为这个PC游戏市场是垄断者，眼下的局面对它很不利。这也不是靠发现队列（discovery queue）就能绕开的问题。也许Valve最终会尝试用AI来解决AI带来的问题。劣质内容不会自己消失。"
+                "x": "Knils特意说的是“AI素材”，并未排除使用AI编程工具的可能；Steam上大量评论称这次更新是“vibecoded slop”或“LLM slop”。PC Gamer已向Berserk Games询问其对AI编程工具的立场。2.0更新目前还没有正式发布日期。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Steam: crecen los juegos con IA\ny la mayoría no se juega",
-          "body": "Steam suma 12.573 juegos con IA declarada en 2026, y el 83% de los lanzamientos de noviembre no superó 10 jugadores.",
-          "mini_headline": "La basura con IA en Steam crece un 500%",
+          "headline": "Creador de Tabletop Simulator\nniega recursos de IA en el 2.0",
+          "body": "El creador de Tabletop Simulator dice que la 2.0 no tiene recursos de IA, tras acusaciones de jugadores.",
+          "mini_headline": "Tabletop Simulator niega usar IA",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-                "cap": "SteamDB / Kotaku"
+                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
               },
               {
                 "t": "p",
-                "x": "Steam está inundada de más lanzamientos que nunca. Cada vez más de ellos incluyen avisos de uso de IA. Y la mayoría de la gente ni siquiera los juega. Ese es el panorama según las cifras."
+                "x": "En enero, Berserk Games anunció Tabletop Simulator 2.0, que sustituye la interfaz por menús más modernos y personalizables, añade un nuevo editor de objetos, admite 16 jugadores, mejora el soporte de VR y renueva el motor de físicas. La semana pasada la actualización salió en beta pública, y los foros de discusión de Steam están llenos de acusaciones de que se creó con IA."
               },
               {
                 "t": "p",
-                "x": "SteamDB registra 961 juegos nuevos lanzados en Steam en noviembre de 2021. En noviembre de 2025, la cifra saltó a 2.153. En octubre de 2026 fue de 3.764. El mes pasado fue de 5.820, casi el triple que hace un año."
+                "x": "El creador de Tabletop Simulator, Jason Henry (Knils), respondió en Reddit: \"Tabletop simulator tiene cero recursos de IA, dentro o fuera del juego. Por eso no verás un aviso de uso de IA en nuestra página de la tienda de Steam. Todo lo que ves, tocas y con lo que juegas lo hicieron manos humanas con talento\"."
               },
               {
                 "t": "p",
-                "x": "El número de juegos que se acogen a las normas de divulgación de contenido de IA de Steam (AI-disclosed) también se ha disparado. Fueron 2.217 juegos en 2024 y 4.676 en 2025. Este año ya van 12.573 de los aproximadamente 29.846 juegos lanzados en lo que va de año (vía GamesRadar)."
+                "x": "La actualización 2.0 sí facilita el \"AI-powered modding\" (modding impulsado por IA): mediante la integración de CLI y MCP, los usuarios pueden \"conectar su propio asistente de IA al juego\" para buscar herramientas, automatizar tareas tediosas y crear mods."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+                "cap": "Un gif animado que muestra en funcionamiento los menús ajustables de Tabletop Simulator."
               },
               {
                 "t": "p",
-                "x": "Como señala Alinea Analytics, la mayoría de los juegos nuevos que salen cada mes en Steam apenas los tocan los jugadores. \"De los 11.127 juegos, demos y DLC que se lanzaron en Steam el mes pasado, solo 1.925 (alrededor del 17 por ciento) lograron superar los 10 jugadores a la vez (jugadores concurrentes, o CCUs)\", escribió Rhys Elliott, director de análisis de mercado. \"El 83 por ciento restante no logró superar los 10 CCUs\"."
+                "x": "Knils se refiere específicamente a \"recursos de IA\", lo que deja abierta la posibilidad de que se usaran herramientas de programación con IA; numerosos comentarios en Steam llaman a la actualización \"vibecoded slop\" o \"LLM slop\". PC Gamer ha preguntado a Berserk Games por su postura sobre las herramientas de programación con IA. Aún no hay fecha de lanzamiento final para la actualización 2.0."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "테이블탑 시뮬레이터\n2.0 AI 에셋은 없다",
+          "body": "테이블탑 시뮬레이터 제작자가 2.0 업데이트에 AI 에셋은 없다고 반박했다.",
+          "mini_headline": "Tabletop Simulator, AI 에셋 부인",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
               },
               {
                 "t": "p",
-                "x": "Pero la avalancha de bazofia (slop) ya está paralizando Steam. Es una empresa famosamente pequeña para los ingresos que genera, pero su plantilla reducida le está pasando factura mientras lucha por procesar el aumento exponencial de nuevos juegos enviados. Hay juegos que se retrasan y se ha cancelado un Steam Next Fest entero. Es bochornoso."
+                "x": "Berserk Games는 지난 1월 Tabletop Simulator 2.0 버전을 발표했다. 인터페이스를 더 현대적이고 맞춤 설정이 되는 메뉴로 바꾸고 새 오브젝트 에디터와 16인 플레이, 개선된 VR 지원, 새로 다듬은 물리 엔진을 담았다. 지난주 퍼블릭 베타가 풀리자 Steam 토론 게시판에는 AI로 만들었다는 비난이 쏟아졌다."
               },
               {
                 "t": "p",
-                "x": "Es una mala situación para un mercado de juegos de PC que más del 60 por ciento de los usuarios considera un monopolio, según una encuesta reciente. Tampoco es algo que Steam pueda sortear con su cola de descubrimiento. Quizá Valve acabe intentando usar la IA para resolver el problema de la IA. La bazofia no va a desaparecer por sí sola."
+                "x": "Tabletop Simulator 제작자 Jason Henry(Knils)는 Reddit에서 이렇게 답했다. “Tabletop simulator에는 게임 안에도 밖에도 AI 에셋이 전혀 없습니다. 그래서 Steam 상점 페이지에 AI 사용 고지가 없는 겁니다. 여러분이 보고, 만지고, 플레이하는 모든 것은 재능 있는 사람의 손으로 만들었습니다.”"
+              },
+              {
+                "t": "p",
+                "x": "다만 2.0 업데이트는 “AI-powered modding”(AI 기반 모딩)을 지원한다. 사용자는 CLI와 MCP 연동으로 “자신의 AI 어시스턴트를 게임에 연결해” 도구를 찾거나 번거로운 작업을 자동화하고 모드를 만든다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+                "cap": "Tabletop Simulator에서 조절형 메뉴가 작동하는 모습을 담은 움직이는 gif."
+              },
+              {
+                "t": "p",
+                "x": "Knils가 굳이 “AI 에셋”이라고 범위를 좁혀 말한 만큼, AI 코딩 도구를 썼을 가능성은 남는다. Steam 댓글 상당수는 이번 업데이트를 “vibecoded slop”이나 “LLM slop”이라 부른다. PC Gamer는 Berserk Games에 AI 코딩 도구를 두고 입장을 물었다. 2.0 업데이트의 정식 출시일은 아직 미정이다."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Steam AI 게임 급증\n신작 대부분은 외면받아",
-          "body": "올해 Steam AI 공개작 12,573개, 신작 83%는 동접 10명 미만이다.",
-          "mini_headline": "Steam AI 저질 게임 500% 증가",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-                "cap": "SteamDB / Kotaku"
-              },
-              {
-                "t": "p",
-                "x": "Steam에는 그 어느 때보다 많은 신작이 쏟아지고 있다. 그중 AI 사용을 공개한 게임도 갈수록 늘고 있다. 그리고 대부분은 어차피 아무도 플레이하지 않는다. 수치가 보여 주는 현재 상황이다."
-              },
-              {
-                "t": "p",
-                "x": "SteamDB에 따르면 2021년 11월 Steam에 출시된 신작은 961개였다. 2025년 11월에는 이 숫자가 2,153개로 뛰었다. 2026년 10월에는 3,764개였다. 지난달에는 5,820개로, 1년 전의 거의 3배에 달했다."
-              },
-              {
-                "t": "p",
-                "x": "Steam의 AI 콘텐츠 공개 규정을 적용한(AI-disclosed) 게임 수도 치솟았다. 2024년에는 2,217개, 2025년에는 4,676개였다. 올해는 지금까지 출시된 약 29,846개 게임 가운데 12,573개에 이른다(GamesRadar 경유)."
-              },
-              {
-                "t": "p",
-                "x": "Alinea Analytics가 지적하듯 매달 Steam에 새로 출시되는 게임 대부분은 플레이어의 손을 거의 타지 않는다. 시장 분석 책임자 Rhys Elliott는 “지난달 Steam에 출시된 게임, 데모, DLC 11,127개 가운데 동시에 10명 넘는 플레이어(동시 접속자, CCUs)를 모은 것은 1,925개(약 17퍼센트)뿐이었다”며 “나머지 83퍼센트는 10 CCUs를 넘기지 못했다”고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "하지만 저질 게임(slop) 홍수는 이미 Steam을 멈춰 세우고 있다. Steam은 벌어들이는 매출에 비해 규모가 작기로 유명한 회사인데, 신작 등록 신청이 기하급수적으로 늘어 처리에 애를 먹으면서 적은 인력이 발목을 잡고 있다. 게임 출시가 늦어지고 있고 Steam Next Fest 한 회가 통째로 취소됐다. 민망한 일이다."
-              },
-              {
-                "t": "p",
-                "x": "최근 설문에서 이용자 60% 이상이 독점이라고 여기는 PC 게임 마켓플레이스로서는 나쁜 상황이다. 탐색 대기열(discovery queue)로 피해 갈 수 있는 문제도 아니다. 어쩌면 Valve는 결국 AI로 AI 문제를 풀려 할지도 모른다. 저질 게임은 저절로 사라지지 않는다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "SteamでAI開示作が急増\n新作の大半は遊ばれず",
-          "body": "SteamのAI開示作は今年12,573本、11月の新作83%は同接10人未満だった。",
-          "mini_headline": "SteamのAI粗製ゲーム、500%増",
+          "headline": "テーブルトップシミュレーター\n2.0にAI素材なしと開発者",
+          "body": "Tabletop Simulatorの開発者は2.0にAI素材はゼロだと反論した。",
+          "mini_headline": "Tabletop Simulator、AI素材を否定",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-                "cap": "SteamDB / Kotaku"
+                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
               },
               {
                 "t": "p",
-                "x": "Steamにはかつてないほど多くの新作が押し寄せている。そのうちAIの使用を開示するものも増え続けている。そして大半は、そもそもほとんど遊ばれていない。数字が示す現状はこうだ。"
+                "x": "Berserk Gamesは1月、Tabletop Simulator 2.0を発表した。インターフェースをより現代的でカスタマイズ可能なメニューに刷新し、新たなオブジェクトエディターを追加、16人プレイに対応し、VR対応を改善し、物理エンジンも一新する内容だ。先週このアップデートがパブリックベータとして公開されると、Steamのディスカッションには「AIで作られた」との非難があふれた。"
               },
               {
                 "t": "p",
-                "x": "SteamDBによると、2021年11月にSteamで発売された新作は961本だった。2025年11月には2,153本に跳ね上がった。2026年10月は3,764本。先月は5,820本で、1年前のほぼ3倍に達した。"
+                "x": "Tabletop Simulatorの生みの親であるJason Henry（Knils）はRedditでこう答えた。「Tabletop simulatorには、ゲームの中にも外にもAI素材はゼロだ。だからSteamストアページにAI使用の開示がない。目にし、触れ、遊ぶものはすべて才能ある人間の手で作られている」"
               },
               {
                 "t": "p",
-                "x": "SteamのAIコンテンツ開示ルール（AI-disclosed）を利用したゲームの数も急増している。2024年は2,217本、2025年は4,676本だった。今年はこれまでに発売された約29,846本のうち、すでに12,573本に達している（GamesRadar経由）。"
+                "x": "一方で2.0アップデートは「AI-powered modding（AIを活用したMOD制作）」を可能にする。CLIとMCPの連携により、ユーザーは「自分のAIアシスタントをゲームに接続」して、ツールを探したり、面倒な作業を自動化したり、MODを作ったりできる。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+                "cap": "Tabletop Simulatorの調整可能なメニューが動く様子を示すアニメーションgif。"
               },
               {
                 "t": "p",
-                "x": "Alinea Analyticsが指摘するように、Steamで毎月発売される新作の大半はほとんどプレイされていない。市場分析責任者のRhys Elliott氏は「先月Steamで発売されたゲーム、体験版、DLCの11,127本のうち、同時に10人を超えるプレイヤー（同時接続プレイヤー、CCUs）を集められたのは1,925本（約17パーセント）にすぎない」と記し、「残りの83パーセントは10 CCUsを超えられなかった」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "しかし粗製ゲーム（slop）の氾濫は、すでにSteamを停滞させつつある。Steamは稼ぎ出す収益の割に小所帯な企業として知られるが、新作申請の指数関数的な増加の処理に苦しむなか、その少ない人員がいよいよ足かせになっている。ゲームの公開は遅れ、Steam Next Festが丸ごと中止になった。みっともない話だ。"
-              },
-              {
-                "t": "p",
-                "x": "最近の調査で利用者の60%以上が独占だと考えているPCゲームマーケットプレイスにとって、悪い状況だ。ディスカバリーキューでどうにかできる問題でもない。Valveは結局、AIの問題をAIで解決しようとするのかもしれない。粗製ゲームは勝手には消えない。"
+                "x": "Knilsは「AI素材」と限定して述べており、AIコーディングツールが使われた可能性は残る。Steamのコメントの多くはこのアップデートを「vibecoded slop」や「LLM slop」と呼んでいる。PC GamerはBerserk GamesにAIコーディングツールに対する姿勢を問い合わせている。2.0アップデートの正式なリリース日はまだ決まっていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Steam AI披露游戏激增\n多数新作无人问津",
-          "body": "Steam今年AI披露游戏达12,573款，11月新作83%同时在线不足10人。",
-          "mini_headline": "Steam AI劣质游戏增长500%",
+          "headline": "桌游模拟器开发者\n否认2.0含AI素材",
+          "body": "玩家指其由AI制作后，Tabletop Simulator开发者称2.0更新零AI素材。",
+          "mini_headline": "Tabletop Simulator否认使用AI素材",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-                "cap": "SteamDB / Kotaku"
+                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
               },
               {
                 "t": "p",
-                "x": "Steam上的新游戏发布量前所未有。其中带有AI披露的游戏越来越多。而大多数游戏反正也没人玩。这就是数据呈现的现状。"
+                "x": "Berserk Games于1月公布了Tabletop Simulator 2.0：界面换成更现代、可自定义的菜单，新增物体编辑器，支持16名玩家，改进VR支持，并更新物理引擎。上周该更新开启公开测试，Steam讨论区里充斥着它是用AI制作的指责。"
               },
               {
                 "t": "p",
-                "x": "SteamDB显示，2021年11月Steam上发布的新游戏为961款。2025年11月，这一数字跃升至2,153款。2026年10月为3,764款。上个月则达到5,820款，几乎是一年前的三倍。"
+                "x": "Tabletop Simulator的创作者Jason Henry（Knils）在Reddit上回应：“Tabletop simulator无论在游戏内还是游戏外，AI素材都是零。这就是为什么我们的Steam商店页面上没有AI使用声明。你看到、触摸和游玩的一切，都出自才华横溢的人类之手。”"
               },
               {
                 "t": "p",
-                "x": "使用Steam AI内容披露规则（AI-disclosed）的游戏数量同样猛增：2024年为2,217款，2025年为4,676款。今年迄今已发布的约29,846款游戏中，这一数字已达12,573款（据GamesRadar）。"
+                "x": "不过，2.0更新确实支持“AI-powered modding”（AI驱动的模组制作）：通过CLI和MCP集成，用户可以“把自己的AI助手连接到游戏”，用来查找工具、自动化繁琐任务和制作模组。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+                "cap": "展示Tabletop Simulator可调节菜单实际效果的动态gif。"
               },
               {
                 "t": "p",
-                "x": "正如Alinea Analytics所指出的，Steam每月新发布的游戏大多几乎无人问津。市场分析主管Rhys Elliott写道：“上个月在Steam上线的11,127款游戏、试玩版和DLC中，只有1,925款（约百分之十七）的同时在线玩家（concurrent players，即CCUs）超过10人。”“其余83%未能突破10 CCUs。”"
-              },
-              {
-                "t": "p",
-                "x": "但劣质内容（slop）已经让Steam陷入停滞。以其创造的营收而言，这是一家出了名的小公司，而在新游戏提交量呈指数级增长、处理不堪重负之际，精简的人手开始拖后腿。游戏上架被推迟，一整届Steam Next Fest被取消。这很难堪。"
-              },
-              {
-                "t": "p",
-                "x": "根据最近一项调查，超过60%的用户认为这个PC游戏市场是垄断者，眼下的局面对它很不利。这也不是靠发现队列（discovery queue）就能绕开的问题。也许Valve最终会尝试用AI来解决AI带来的问题。劣质内容不会自己消失。"
+                "x": "Knils特意说的是“AI素材”，并未排除使用AI编程工具的可能；Steam上大量评论称这次更新是“vibecoded slop”或“LLM slop”。PC Gamer已向Berserk Games询问其对AI编程工具的立场。2.0更新目前还没有正式发布日期。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Steam: crecen los juegos con IA\ny la mayoría no se juega",
-          "body": "Steam suma 12.573 juegos con IA declarada en 2026, y el 83% de los lanzamientos de noviembre no superó 10 jugadores.",
-          "mini_headline": "La basura con IA en Steam crece un 500%",
+          "headline": "Creador de Tabletop Simulator\nniega recursos de IA en el 2.0",
+          "body": "El creador de Tabletop Simulator dice que la 2.0 no tiene recursos de IA, tras acusaciones de jugadores.",
+          "mini_headline": "Tabletop Simulator niega usar IA",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-                "cap": "SteamDB / Kotaku"
+                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
               },
               {
                 "t": "p",
-                "x": "Steam está inundada de más lanzamientos que nunca. Cada vez más de ellos incluyen avisos de uso de IA. Y la mayoría de la gente ni siquiera los juega. Ese es el panorama según las cifras."
+                "x": "En enero, Berserk Games anunció Tabletop Simulator 2.0, que sustituye la interfaz por menús más modernos y personalizables, añade un nuevo editor de objetos, admite 16 jugadores, mejora el soporte de VR y renueva el motor de físicas. La semana pasada la actualización salió en beta pública, y los foros de discusión de Steam están llenos de acusaciones de que se creó con IA."
               },
               {
                 "t": "p",
-                "x": "SteamDB registra 961 juegos nuevos lanzados en Steam en noviembre de 2021. En noviembre de 2025, la cifra saltó a 2.153. En octubre de 2026 fue de 3.764. El mes pasado fue de 5.820, casi el triple que hace un año."
+                "x": "El creador de Tabletop Simulator, Jason Henry (Knils), respondió en Reddit: \"Tabletop simulator tiene cero recursos de IA, dentro o fuera del juego. Por eso no verás un aviso de uso de IA en nuestra página de la tienda de Steam. Todo lo que ves, tocas y con lo que juegas lo hicieron manos humanas con talento\"."
               },
               {
                 "t": "p",
-                "x": "El número de juegos que se acogen a las normas de divulgación de contenido de IA de Steam (AI-disclosed) también se ha disparado. Fueron 2.217 juegos en 2024 y 4.676 en 2025. Este año ya van 12.573 de los aproximadamente 29.846 juegos lanzados en lo que va de año (vía GamesRadar)."
+                "x": "La actualización 2.0 sí facilita el \"AI-powered modding\" (modding impulsado por IA): mediante la integración de CLI y MCP, los usuarios pueden \"conectar su propio asistente de IA al juego\" para buscar herramientas, automatizar tareas tediosas y crear mods."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+                "cap": "Un gif animado que muestra en funcionamiento los menús ajustables de Tabletop Simulator."
               },
               {
                 "t": "p",
-                "x": "Como señala Alinea Analytics, la mayoría de los juegos nuevos que salen cada mes en Steam apenas los tocan los jugadores. \"De los 11.127 juegos, demos y DLC que se lanzaron en Steam el mes pasado, solo 1.925 (alrededor del 17 por ciento) lograron superar los 10 jugadores a la vez (jugadores concurrentes, o CCUs)\", escribió Rhys Elliott, director de análisis de mercado. \"El 83 por ciento restante no logró superar los 10 CCUs\"."
+                "x": "Knils se refiere específicamente a \"recursos de IA\", lo que deja abierta la posibilidad de que se usaran herramientas de programación con IA; numerosos comentarios en Steam llaman a la actualización \"vibecoded slop\" o \"LLM slop\". PC Gamer ha preguntado a Berserk Games por su postura sobre las herramientas de programación con IA. Aún no hay fecha de lanzamiento final para la actualización 2.0."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "테이블탑 시뮬레이터\n2.0 AI 에셋 부인",
+          "body": "테이블탑 시뮬레이터 제작자가 2.0 업데이트엔 AI 에셋이 없다고 반박했다.",
+          "mini_headline": "Tabletop Simulator, AI 에셋 부인",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
               },
               {
                 "t": "p",
-                "x": "Pero la avalancha de bazofia (slop) ya está paralizando Steam. Es una empresa famosamente pequeña para los ingresos que genera, pero su plantilla reducida le está pasando factura mientras lucha por procesar el aumento exponencial de nuevos juegos enviados. Hay juegos que se retrasan y se ha cancelado un Steam Next Fest entero. Es bochornoso."
+                "x": "Berserk Games는 지난 1월 Tabletop Simulator 2.0 버전을 발표했다. 인터페이스를 더 현대적이고 맞춤 설정이 가능한 메뉴로 바꾸고, 새 오브젝트 에디터를 넣고, 16인 플레이를 지원하며, VR 지원을 개선하고, 물리 엔진을 새로 다듬는 업데이트다. 지난주 업데이트가 퍼블릭 베타로 공개되자 Steam 토론 게시판에는 AI로 만들었다는 비난이 쏟아졌다."
               },
               {
                 "t": "p",
-                "x": "Es una mala situación para un mercado de juegos de PC que más del 60 por ciento de los usuarios considera un monopolio, según una encuesta reciente. Tampoco es algo que Steam pueda sortear con su cola de descubrimiento. Quizá Valve acabe intentando usar la IA para resolver el problema de la IA. La bazofia no va a desaparecer por sí sola."
+                "x": "Tabletop Simulator 제작자 Jason Henry(Knils)는 Reddit에서 이렇게 답했다. “Tabletop simulator에는 게임 안에도 밖에도 AI 에셋이 전혀 없습니다. 그래서 Steam 상점 페이지에 AI 사용 고지가 없는 겁니다. 여러분이 보고, 만지고, 플레이하는 모든 것은 재능 있는 사람의 손으로 만들었습니다.”"
+              },
+              {
+                "t": "p",
+                "x": "다만 2.0 업데이트는 “AI-powered modding”(AI 기반 모딩)을 지원한다. CLI와 MCP 연동으로 사용자는 “자신의 AI 어시스턴트를 게임에 연결해” 도구를 찾고, 번거로운 작업을 자동화하고, 모드를 만들 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+                "cap": "Tabletop Simulator의 조절 가능한 메뉴가 작동하는 모습을 담은 움직이는 gif."
+              },
+              {
+                "t": "p",
+                "x": "Knils는 “AI 에셋”이라고 콕 집어 말해 AI 코딩 도구를 썼을 가능성은 열어 두었다. Steam 댓글 상당수는 이번 업데이트를 “vibecoded slop”이나 “LLM slop”이라고 부른다. PC Gamer는 Berserk Games에 AI 코딩 도구에 대한 입장을 물었다. 2.0 업데이트의 정식 출시일은 아직 정해지지 않았다."
               }
             ]
           }
@@ -727,271 +777,271 @@
       }
     },
     {
-      "id": "doubleu-genai-ad-creative",
-      "source_lang": "ko",
+      "id": "fortnite-infinite-ai-skins",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "더블유게임즈, AI 활용\n광고 제작까지 확대",
-      "body": "더블유게임즈는 개발·운영에 이어 광고 소재 제작까지 AI로 자동화한다.",
-      "mini_headline": "더블유게임즈, 광고 소재도 AI로",
+      "headline": "Fortnite 새 스킨에\n“AI-generated”",
+      "body": "Epic은 실사풍 스킨의 AI 제작 여부엔 함구했지만 생성형 도구 사용은 인정했다.",
+      "mini_headline": "Fortnite 스킨 AI 제작 의혹",
       "tool": "Games",
-      "source": "Newspim",
-      "url": "https://www.newspim.com/news/view/20261202000186",
+      "source": "TheGamer",
+      "url": "https://www.thegamer.com/fortnite-infinite-new-skins-ai-generated-allegations-backlash/",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "글로벌 게임사 더블유게임즈는 게임 개발부터 서비스 운영, 마케팅까지 사업 전반으로 인공지능(AI) 활용 범위를 확대하며 개발 속도와 운영 효율을 높이고 있다고 2일 밝혔다. GDC '게임산업 현황 보고서'에 따르면 69개국 게임업계 종사자 2600여명 중 40%가 업무에 생성형 AI를 활용한다."
+            "t": "img",
+            "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
           },
           {
             "t": "p",
-            "x": "대표 사례는 자회사 팍시게임즈(Paxie Games)의 AI 기반 소규모 개발 체계다. 팍시게임즈는 'AI 스튜디오'를 통해 기존 20명 이상의 개발팀이 수개월에 걸쳐 진행하던 게임 개발을 소규모 인력이 약 2주 만에 완료할 수 있도록 개선했다. '위글 이스케이프', '탭 시프트' 등을 출시했으며 캐주얼 게임 누적 다운로드는 10월 말 기준 6500만건을 넘어섰다."
+            "x": "Fortnite Infinite는 게임 속 Drake 콘서트 직후 막을 올렸다. 그런데 첫 신규 스킨들이 싸구려 모바일 광고에 나오는 AI 생성(AI-generated) 짝퉁 같다. AI로 만든 듯한(AI-looking) Leon Kennedy 짝퉁까지 끼어 있다. Twitter 사용자 @IsabelleShocc는 대표 스킨 두 개를 “Gemini와 Claude”라고 불렀다."
           },
           {
             "t": "p",
-            "x": "더블유게임즈는 ▲2D·3D 그래픽 제작과 현지화, 시제품 개발 등 콘텐츠 제작 속도 향상 ▲이용자 행동 예측 모델을 활용한 게임 내 경제 설계 및 맞춤형 혜택 제공 ▲광고 소재 제작 자동화 및 광고 집행 최적화 등을 중심으로 AI를 활용하고 있으며, 내년 AI 활용 범위를 더욱 넓힐 계획이다."
+            "x": "Epic은 이 스킨들이 AI 작품인지 밝히지 않았다. 다만 올해 초 캐릭터와 스킨, 환경 디자인에 생성형 도구를 쓴다고 확인한 바 있다. Fortnite는 이 도구로 이미 James Earl Jones를 Darth Vader로 재현했고 UEFN의 AI 생성(AI-generated) 커스텀 스킨에도 썼다. AI는 Unreal Engine 6에도 직접 들어가는 중이다."
           },
           {
             "t": "p",
-            "x": "회사 관계자는 \"AI는 이미 더블유게임즈의 개발과 운영 방식 전반을 바꾸고 있다\"고 말했다."
+            "x": "새 Thor 스킨은 Chris Hemsworth를 빼닮은 실사 얼굴에 납작한 Fortnite 특유의 머리 모양을 얹었다. Reddit 플레이어들은 Fortnite가 정체성을 잃을까 걱정한다. u/mahogakko는 “이번 Battle Pass는 HORRENDOUS(끔찍)하다”며 “‘사실적인’ 스킨은 전부 너무 별로다”라고 했다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "더블유게임즈, AI 활용\n광고 제작까지 확대",
-          "body": "더블유게임즈는 개발·운영에 이어 광고 소재 제작까지 AI로 자동화한다.",
-          "mini_headline": "더블유게임즈, 광고 소재도 AI로",
+        "en": {
+          "headline": "Players say Fortnite Infinite\nskins look AI-generated",
+          "body": "Epic hasn't confirmed AI in the realistic battle-pass skins but has said generative tools aid character design.",
+          "mini_headline": "Fortnite skins called AI-made",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "글로벌 게임사 더블유게임즈는 게임 개발부터 서비스 운영, 마케팅까지 사업 전반으로 인공지능(AI) 활용 범위를 확대하며 개발 속도와 운영 효율을 높이고 있다고 2일 밝혔다. GDC '게임산업 현황 보고서'에 따르면 69개국 게임업계 종사자 2600여명 중 40%가 업무에 생성형 AI를 활용한다."
+                "t": "img",
+                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
               },
               {
                 "t": "p",
-                "x": "대표 사례는 자회사 팍시게임즈(Paxie Games)의 AI 기반 소규모 개발 체계다. 팍시게임즈는 'AI 스튜디오'를 통해 기존 20명 이상의 개발팀이 수개월에 걸쳐 진행하던 게임 개발을 소규모 인력이 약 2주 만에 완료할 수 있도록 개선했다. '위글 이스케이프', '탭 시프트' 등을 출시했으며 캐주얼 게임 누적 다운로드는 10월 말 기준 6500만건을 넘어섰다."
+                "x": "Fortnite Infinite debuted after the in-game Drake concert, and its first batch of new skins look like the AI-generated knockoffs in cheap mobile ads, right down to an AI-looking Leon Kennedy knockoff. Twitter user @IsabelleShocc described the two headline skins as \"Gemini and Claude.\""
               },
               {
                 "t": "p",
-                "x": "더블유게임즈는 ▲2D·3D 그래픽 제작과 현지화, 시제품 개발 등 콘텐츠 제작 속도 향상 ▲이용자 행동 예측 모델을 활용한 게임 내 경제 설계 및 맞춤형 혜택 제공 ▲광고 소재 제작 자동화 및 광고 집행 최적화 등을 중심으로 AI를 활용하고 있으며, 내년 AI 활용 범위를 더욱 넓힐 계획이다."
+                "x": "Epic hasn't confirmed whether these specific skins were made with AI, but it did confirm earlier this year that generative tools are being used to design characters, skins, and environments. Fortnite has already used the tools to puppeteer James Earl Jones as Darth Vader and for AI-generated custom skins in UEFN, and AI is being directly integrated into Unreal Engine 6."
               },
               {
                 "t": "p",
-                "x": "회사 관계자는 \"AI는 이미 더블유게임즈의 개발과 운영 방식 전반을 바꾸고 있다\"고 말했다."
+                "x": "The new Thor skin has a photorealistic face almost perfectly resembling Chris Hemsworth but flat, classic Fortnite hair. On Reddit, players worry Fortnite risks losing its identity: \"This Battle Pass is HORRENDOUS,\" said u/mahogakko. \"All the 'realistic' skins look so bad.\""
               }
             ]
           }
         },
-        "en": {
-          "headline": "DoubleU Games expands AI use\nto ad creative production",
-          "body": "DoubleU Games is using AI to automate ad creative production, following its use in development and operations.",
-          "mini_headline": "DoubleU Games turns to AI for ad creative",
+        "ko": {
+          "headline": "Fortnite 새 스킨에\n“AI-generated”",
+          "body": "Epic은 실사풍 스킨의 AI 제작 여부엔 함구했지만 생성형 도구 사용은 인정했다.",
+          "mini_headline": "Fortnite 스킨 AI 제작 의혹",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Global game company DoubleU Games said on the 2nd that it is expanding its use of artificial intelligence (AI) across its business, from game development to service operations and marketing, raising development speed and operational efficiency. According to the GDC 'State of the Game Industry' report, 40% of some 2,600 game industry workers in 69 countries use generative AI in their work."
+                "t": "img",
+                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
               },
               {
                 "t": "p",
-                "x": "A leading example is the AI-based small-team development system at its subsidiary Paxie Games. Through its 'AI Studio', Paxie Games has made it possible for a small team to finish in about two weeks the game development that once took a team of more than 20 people several months. It has released titles including 'Wiggle Escape' and 'Tap Shift', and cumulative downloads of its casual games passed 65 million as of the end of October."
+                "x": "Fortnite Infinite는 게임 속 Drake 콘서트 직후 막을 올렸다. 그런데 첫 신규 스킨들이 싸구려 모바일 광고에 나오는 AI 생성(AI-generated) 짝퉁 같다. AI로 만든 듯한(AI-looking) Leon Kennedy 짝퉁까지 끼어 있다. Twitter 사용자 @IsabelleShocc는 대표 스킨 두 개를 “Gemini와 Claude”라고 불렀다."
               },
               {
                 "t": "p",
-                "x": "DoubleU Games is applying AI mainly to ▲faster content production, including 2D and 3D graphics, localization and prototyping ▲in-game economy design and personalized rewards using player behavior prediction models ▲automated ad creative production and optimized ad buying, and plans to widen its use of AI further next year."
+                "x": "Epic은 이 스킨들이 AI 작품인지 밝히지 않았다. 다만 올해 초 캐릭터와 스킨, 환경 디자인에 생성형 도구를 쓴다고 확인한 바 있다. Fortnite는 이 도구로 이미 James Earl Jones를 Darth Vader로 재현했고 UEFN의 AI 생성(AI-generated) 커스텀 스킨에도 썼다. AI는 Unreal Engine 6에도 직접 들어가는 중이다."
               },
               {
                 "t": "p",
-                "x": "\"AI is already changing how DoubleU Games develops and operates across the board,\" a company official said."
+                "x": "새 Thor 스킨은 Chris Hemsworth를 빼닮은 실사 얼굴에 납작한 Fortnite 특유의 머리 모양을 얹었다. Reddit 플레이어들은 Fortnite가 정체성을 잃을까 걱정한다. u/mahogakko는 “이번 Battle Pass는 HORRENDOUS(끔찍)하다”며 “‘사실적인’ 스킨은 전부 너무 별로다”라고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ダブルユーゲームズ\n広告制作にもAI活用",
-          "body": "ダブルユーゲームズは開発・運営に続き、広告素材の制作までAIで自動化する。",
-          "mini_headline": "ダブルユーゲームズ、広告素材もAIで",
+          "headline": "Fortnite新スキンに\nAI-generated疑惑",
+          "body": "EpicはスキンのAI使用を認めていないが、キャラ設計への生成ツール活用は認めた。",
+          "mini_headline": "FortniteスキンにAI製疑惑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "グローバルゲーム会社のダブルユーゲームズは2日、ゲーム開発からサービス運営、マーケティングまで事業全般で人工知能（AI）の活用範囲を広げ、開発スピードと運営効率を高めていると明らかにした。GDCの「ゲーム業界現況レポート」によると、69カ国のゲーム業界従事者約2600人のうち40%が業務で生成AIを活用している。"
+                "t": "img",
+                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
               },
               {
                 "t": "p",
-                "x": "代表例は子会社パクシーゲームズ（Paxie Games）のAIベースの少人数開発体制だ。同社は「AIスタジオ」を通じ、従来20人以上の開発チームが数カ月かけていたゲーム開発を、少人数で約2週間で完了できるよう改善した。「ウィグルエスケープ」「タップシフト」などをリリースし、カジュアルゲームの累計ダウンロード数は10月末時点で6500万件を超えた。"
+                "x": "Fortnite Infiniteはゲーム内のDrakeコンサート後に始まったが、最初の新スキン群は安っぽいモバイル広告に出てくるAI生成（AI-generated）の模造品のようで、AIっぽい（AI-looking）Leon Kennedyの模造品まである。Twitterユーザーの@IsabelleShoccは、目玉となる二つのスキンを「GeminiとClaude」と評した。"
               },
               {
                 "t": "p",
-                "x": "ダブルユーゲームズは、▲2D・3Dグラフィック制作やローカライズ、試作開発などコンテンツ制作の高速化 ▲ユーザー行動予測モデルを活用したゲーム内経済の設計とパーソナライズされた特典の提供 ▲広告素材制作の自動化と広告運用の最適化などを中心にAIを活用しており、来年はAIの活用範囲をさらに広げる計画だ。"
+                "x": "Epicはこれらのスキンが AIで作られたかどうかは明らかにしていないが、今年初めにはキャラクターやスキン、環境のデザインに生成ツールを使っていると認めている。Fortniteはすでにこのツールを使ってJames Earl JonesをDarth Vaderとして動かし、UEFNのAI生成（AI-generated）カスタムスキンにも活用している。さらにAIはUnreal Engine 6に直接組み込まれつつある。"
               },
               {
                 "t": "p",
-                "x": "同社関係者は「AIはすでにダブルユーゲームズの開発と運営のあり方全般を変えつつある」と述べた。"
+                "x": "新しいThorスキンは、Chris Hemsworthにほぼそっくりな写実的な顔に、平板で昔ながらのFortnite風の髪を組み合わせている。Redditではプレイヤーが、Fortniteがアイデンティティを失うのではと懸念している。u/mahogakkoは「今回のBattle PassはHORRENDOUS（ひどすぎる）」「『リアル』なスキンはどれも見た目が最悪だ」と書いた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DoubleU Games\nAI应用扩展至广告制作",
-          "body": "DoubleU Games继开发与运营之后，也将用AI自动化广告素材制作。",
-          "mini_headline": "DoubleU Games广告素材也交给AI",
+          "headline": "玩家称Fortnite新皮肤\n看似AI-generated",
+          "body": "Epic未确认这批写实战斗通行证皮肤是否用了AI，但称生成式工具辅助角色设计。",
+          "mini_headline": "Fortnite皮肤被指AI制作",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "全球游戏公司DoubleU Games于2日表示，正将人工智能（AI）的应用范围扩大至从游戏开发、服务运营到营销的整个业务，以提升开发速度和运营效率。根据GDC《游戏产业现状报告》，69个国家的约2600名游戏从业者中，有40%在工作中使用生成式AI。"
+                "t": "img",
+                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
               },
               {
                 "t": "p",
-                "x": "代表性案例是子公司Paxie Games基于AI的小规模开发体系。Paxie Games通过“AI工作室”，将过去需要20多人的开发团队耗时数月完成的游戏开发，改进为由少量人员约两周即可完成。该公司已推出《Wiggle Escape》《Tap Shift》等游戏，截至10月底，休闲游戏累计下载量突破6500万次。"
+                "x": "Fortnite Infinite在游戏内的Drake演唱会后登场，首批新皮肤看起来就像廉价手游广告里那些AI生成（AI-generated）的山寨货，甚至还有一个看着像AI做的（AI-looking）Leon Kennedy山寨版。Twitter用户@IsabelleShocc形容两款主打皮肤是“Gemini和Claude”。"
               },
               {
                 "t": "p",
-                "x": "DoubleU Games主要在以下方面应用AI：▲加快2D·3D图形制作、本地化及原型开发等内容制作速度；▲利用用户行为预测模型进行游戏内经济设计并提供个性化福利；▲实现广告素材制作自动化及广告投放优化。公司计划明年进一步扩大AI的应用范围。"
+                "x": "Epic尚未确认这些皮肤是否用AI制作，但今年早些时候曾确认正在用生成式工具设计角色、皮肤和场景。Fortnite已用这类工具让James Earl Jones化身Darth Vader，并用于UEFN中AI生成（AI-generated）的自定义皮肤，AI也正被直接整合进Unreal Engine 6。"
               },
               {
                 "t": "p",
-                "x": "公司相关人士表示：“AI已经在全面改变DoubleU Games的开发和运营方式。”"
+                "x": "新的Thor皮肤有一张几乎与Chris Hemsworth一模一样的照片级写实面孔，头发却是扁平的经典Fortnite风格。Reddit上的玩家担心Fortnite会失去自身特色：“这个Battle Pass太HORRENDOUS（糟糕）了，”u/mahogakko说，“所有‘写实’皮肤都难看极了。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "DoubleU Games lleva la IA\na la creación de anuncios",
-          "body": "DoubleU Games automatiza con IA la producción de anuncios, tras aplicarla al desarrollo y la operación.",
-          "mini_headline": "DoubleU Games también usa IA para sus anuncios",
+          "headline": "Jugadores de Fortnite Infinite\nven skins \"AI-generated\"",
+          "body": "Epic no confirma IA en las skins realistas del pase, pero admite herramientas generativas en el diseño de personajes.",
+          "mini_headline": "Skins de Fortnite, ¿hechas con IA?",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "La empresa global de videojuegos DoubleU Games anunció el día 2 que está ampliando el uso de la inteligencia artificial (IA) a todo su negocio, desde el desarrollo de juegos hasta la operación de servicios y el marketing, para aumentar la velocidad de desarrollo y la eficiencia operativa. Según el informe 'Estado de la industria del videojuego' de la GDC, el 40% de unos 2600 profesionales del sector de 69 países usa IA generativa en su trabajo."
+                "t": "img",
+                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
               },
               {
                 "t": "p",
-                "x": "El caso más representativo es el sistema de desarrollo con equipos pequeños basado en IA de su filial Paxie Games. Mediante su 'AI Studio', Paxie Games ha logrado que un equipo reducido complete en unas dos semanas un desarrollo que antes llevaba varios meses a equipos de más de 20 personas. Ha lanzado títulos como 'Wiggle Escape' y 'Tap Shift', y las descargas acumuladas de sus juegos casuales superaban los 65 millones a finales de octubre."
+                "x": "Fortnite Infinite debutó tras el concierto de Drake dentro del juego, y su primer lote de skins nuevas parece sacado de las imitaciones generadas con IA (AI-generated) de los anuncios móviles baratos, hasta una imitación de Leon Kennedy con pinta de IA (AI-looking). La usuaria de Twitter @IsabelleShocc describió las dos skins principales como \"Gemini y Claude\"."
               },
               {
                 "t": "p",
-                "x": "DoubleU Games aplica la IA principalmente a ▲acelerar la producción de contenidos, como gráficos 2D y 3D, localización y prototipos ▲diseñar la economía del juego y ofrecer beneficios personalizados con modelos de predicción del comportamiento de los usuarios ▲automatizar la producción de anuncios y optimizar su difusión, y prevé ampliar aún más el uso de la IA el próximo año."
+                "x": "Epic no ha confirmado si estas skins concretas se hicieron con IA, pero a principios de este año confirmó que usa herramientas generativas para diseñar personajes, skins y escenarios. Fortnite ya usó estas herramientas para dar vida a James Earl Jones como Darth Vader y para skins personalizadas generadas con IA (AI-generated) en UEFN, y la IA se está integrando directamente en Unreal Engine 6."
               },
               {
                 "t": "p",
-                "x": "\"La IA ya está cambiando por completo la forma en que DoubleU Games desarrolla y opera\", dijo un responsable de la compañía."
+                "x": "La nueva skin de Thor tiene un rostro fotorrealista casi idéntico al de Chris Hemsworth, pero un pelo plano y clásico de Fortnite. En Reddit, los jugadores temen que Fortnite pierda su identidad: \"Este Battle Pass es HORRENDOUS (horrendo)\", dijo u/mahogakko. \"Todas las skins 'realistas' se ven fatal\"."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "DoubleU Games expands AI use\nto ad creative production",
-          "body": "DoubleU Games is using AI to automate ad creative production, following its use in development and operations.",
-          "mini_headline": "DoubleU Games turns to AI for ad creative",
+        "ko": {
+          "headline": "Fortnite 새 스킨에\n“AI-generated”",
+          "body": "Epic은 실사풍 스킨의 AI 여부는 함구했지만 생성형 도구 사용은 인정했다.",
+          "mini_headline": "Fortnite 스킨 AI 제작 의혹",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Global game company DoubleU Games said on the 2nd that it is expanding its use of artificial intelligence (AI) across its business, from game development to service operations and marketing, raising development speed and operational efficiency. According to the GDC 'State of the Game Industry' report, 40% of some 2,600 game industry workers in 69 countries use generative AI in their work."
+                "t": "img",
+                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
               },
               {
                 "t": "p",
-                "x": "A leading example is the AI-based small-team development system at its subsidiary Paxie Games. Through its 'AI Studio', Paxie Games has made it possible for a small team to finish in about two weeks the game development that once took a team of more than 20 people several months. It has released titles including 'Wiggle Escape' and 'Tap Shift', and cumulative downloads of its casual games passed 65 million as of the end of October."
+                "x": "Fortnite Infinite는 게임 속 Drake 콘서트 직후 시작됐는데, 첫 신규 스킨들은 싸구려 모바일 광고에 나오는 AI 생성(AI-generated) 짝퉁처럼 보인다. AI로 만든 듯한(AI-looking) Leon Kennedy 짝퉁까지 있다. Twitter 사용자 @IsabelleShocc는 대표 스킨 두 개를 “Gemini와 Claude”라고 표현했다."
               },
               {
                 "t": "p",
-                "x": "DoubleU Games is applying AI mainly to ▲faster content production, including 2D and 3D graphics, localization and prototyping ▲in-game economy design and personalized rewards using player behavior prediction models ▲automated ad creative production and optimized ad buying, and plans to widen its use of AI further next year."
+                "x": "Epic은 이 스킨들을 AI로 만들었는지는 확인하지 않았지만, 올해 초 캐릭터와 스킨, 환경 디자인에 생성형 도구를 쓰고 있다고 확인한 바 있다. Fortnite는 이미 이 도구로 James Earl Jones를 Darth Vader로 재현했고 UEFN의 AI 생성(AI-generated) 커스텀 스킨에도 활용했으며, AI는 Unreal Engine 6에 직접 통합되고 있다."
               },
               {
                 "t": "p",
-                "x": "\"AI is already changing how DoubleU Games develops and operates across the board,\" a company official said."
+                "x": "새 Thor 스킨은 Chris Hemsworth와 거의 똑같은 실사 얼굴에 납작한 전형적 Fortnite 머리 모양을 얹었다. Reddit의 플레이어들은 Fortnite가 정체성을 잃을까 걱정한다. u/mahogakko는 “이번 Battle Pass는 HORRENDOUS(끔찍)하다”며 “‘사실적인’ 스킨은 전부 너무 별로다”라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ダブルユーゲームズ\n広告制作にもAI活用",
-          "body": "ダブルユーゲームズは開発・運営に続き、広告素材の制作までAIで自動化する。",
-          "mini_headline": "ダブルユーゲームズ、広告素材もAIで",
+          "headline": "Fortnite新スキンに\nAI-generated疑惑",
+          "body": "EpicはスキンのAI使用を認めていないが、キャラ設計への生成ツール活用は認めた。",
+          "mini_headline": "FortniteスキンにAI製疑惑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "グローバルゲーム会社のダブルユーゲームズは2日、ゲーム開発からサービス運営、マーケティングまで事業全般で人工知能（AI）の活用範囲を広げ、開発スピードと運営効率を高めていると明らかにした。GDCの「ゲーム業界現況レポート」によると、69カ国のゲーム業界従事者約2600人のうち40%が業務で生成AIを活用している。"
+                "t": "img",
+                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
               },
               {
                 "t": "p",
-                "x": "代表例は子会社パクシーゲームズ（Paxie Games）のAIベースの少人数開発体制だ。同社は「AIスタジオ」を通じ、従来20人以上の開発チームが数カ月かけていたゲーム開発を、少人数で約2週間で完了できるよう改善した。「ウィグルエスケープ」「タップシフト」などをリリースし、カジュアルゲームの累計ダウンロード数は10月末時点で6500万件を超えた。"
+                "x": "Fortnite Infiniteはゲーム内のDrakeコンサート後に始まったが、最初の新スキン群は安っぽいモバイル広告に出てくるAI生成（AI-generated）の模造品のようで、AIっぽい（AI-looking）Leon Kennedyの模造品まである。Twitterユーザーの@IsabelleShoccは、目玉となる二つのスキンを「GeminiとClaude」と評した。"
               },
               {
                 "t": "p",
-                "x": "ダブルユーゲームズは、▲2D・3Dグラフィック制作やローカライズ、試作開発などコンテンツ制作の高速化 ▲ユーザー行動予測モデルを活用したゲーム内経済の設計とパーソナライズされた特典の提供 ▲広告素材制作の自動化と広告運用の最適化などを中心にAIを活用しており、来年はAIの活用範囲をさらに広げる計画だ。"
+                "x": "Epicはこれらのスキンが AIで作られたかどうかは明らかにしていないが、今年初めにはキャラクターやスキン、環境のデザインに生成ツールを使っていると認めている。Fortniteはすでにこのツールを使ってJames Earl JonesをDarth Vaderとして動かし、UEFNのAI生成（AI-generated）カスタムスキンにも活用している。さらにAIはUnreal Engine 6に直接組み込まれつつある。"
               },
               {
                 "t": "p",
-                "x": "同社関係者は「AIはすでにダブルユーゲームズの開発と運営のあり方全般を変えつつある」と述べた。"
+                "x": "新しいThorスキンは、Chris Hemsworthにほぼそっくりな写実的な顔に、平板で昔ながらのFortnite風の髪を組み合わせている。Redditではプレイヤーが、Fortniteがアイデンティティを失うのではと懸念している。u/mahogakkoは「今回のBattle PassはHORRENDOUS（ひどすぎる）」「『リアル』なスキンはどれも見た目が最悪だ」と書いた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "DoubleU Games\nAI应用扩展至广告制作",
-          "body": "DoubleU Games继开发与运营之后，也将用AI自动化广告素材制作。",
-          "mini_headline": "DoubleU Games广告素材也交给AI",
+          "headline": "玩家称Fortnite新皮肤\n看似AI-generated",
+          "body": "Epic未确认这批写实战斗通行证皮肤是否用了AI，但称生成式工具辅助角色设计。",
+          "mini_headline": "Fortnite皮肤被指AI制作",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "全球游戏公司DoubleU Games于2日表示，正将人工智能（AI）的应用范围扩大至从游戏开发、服务运营到营销的整个业务，以提升开发速度和运营效率。根据GDC《游戏产业现状报告》，69个国家的约2600名游戏从业者中，有40%在工作中使用生成式AI。"
+                "t": "img",
+                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
               },
               {
                 "t": "p",
-                "x": "代表性案例是子公司Paxie Games基于AI的小规模开发体系。Paxie Games通过“AI工作室”，将过去需要20多人的开发团队耗时数月完成的游戏开发，改进为由少量人员约两周即可完成。该公司已推出《Wiggle Escape》《Tap Shift》等游戏，截至10月底，休闲游戏累计下载量突破6500万次。"
+                "x": "Fortnite Infinite在游戏内的Drake演唱会后登场，首批新皮肤看起来就像廉价手游广告里那些AI生成（AI-generated）的山寨货，甚至还有一个看着像AI做的（AI-looking）Leon Kennedy山寨版。Twitter用户@IsabelleShocc形容两款主打皮肤是“Gemini和Claude”。"
               },
               {
                 "t": "p",
-                "x": "DoubleU Games主要在以下方面应用AI：▲加快2D·3D图形制作、本地化及原型开发等内容制作速度；▲利用用户行为预测模型进行游戏内经济设计并提供个性化福利；▲实现广告素材制作自动化及广告投放优化。公司计划明年进一步扩大AI的应用范围。"
+                "x": "Epic尚未确认这些皮肤是否用AI制作，但今年早些时候曾确认正在用生成式工具设计角色、皮肤和场景。Fortnite已用这类工具让James Earl Jones化身Darth Vader，并用于UEFN中AI生成（AI-generated）的自定义皮肤，AI也正被直接整合进Unreal Engine 6。"
               },
               {
                 "t": "p",
-                "x": "公司相关人士表示：“AI已经在全面改变DoubleU Games的开发和运营方式。”"
+                "x": "新的Thor皮肤有一张几乎与Chris Hemsworth一模一样的照片级写实面孔，头发却是扁平的经典Fortnite风格。Reddit上的玩家担心Fortnite会失去自身特色：“这个Battle Pass太HORRENDOUS（糟糕）了，”u/mahogakko说，“所有‘写实’皮肤都难看极了。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "DoubleU Games lleva la IA\na la creación de anuncios",
-          "body": "DoubleU Games automatiza con IA la producción de anuncios, tras aplicarla al desarrollo y la operación.",
-          "mini_headline": "DoubleU Games también usa IA para sus anuncios",
+          "headline": "Jugadores de Fortnite Infinite\nven skins \"AI-generated\"",
+          "body": "Epic no confirma IA en las skins realistas del pase, pero admite herramientas generativas en el diseño de personajes.",
+          "mini_headline": "Skins de Fortnite, ¿hechas con IA?",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "La empresa global de videojuegos DoubleU Games anunció el día 2 que está ampliando el uso de la inteligencia artificial (IA) a todo su negocio, desde el desarrollo de juegos hasta la operación de servicios y el marketing, para aumentar la velocidad de desarrollo y la eficiencia operativa. Según el informe 'Estado de la industria del videojuego' de la GDC, el 40% de unos 2600 profesionales del sector de 69 países usa IA generativa en su trabajo."
+                "t": "img",
+                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
               },
               {
                 "t": "p",
-                "x": "El caso más representativo es el sistema de desarrollo con equipos pequeños basado en IA de su filial Paxie Games. Mediante su 'AI Studio', Paxie Games ha logrado que un equipo reducido complete en unas dos semanas un desarrollo que antes llevaba varios meses a equipos de más de 20 personas. Ha lanzado títulos como 'Wiggle Escape' y 'Tap Shift', y las descargas acumuladas de sus juegos casuales superaban los 65 millones a finales de octubre."
+                "x": "Fortnite Infinite debutó tras el concierto de Drake dentro del juego, y su primer lote de skins nuevas parece sacado de las imitaciones generadas con IA (AI-generated) de los anuncios móviles baratos, hasta una imitación de Leon Kennedy con pinta de IA (AI-looking). La usuaria de Twitter @IsabelleShocc describió las dos skins principales como \"Gemini y Claude\"."
               },
               {
                 "t": "p",
-                "x": "DoubleU Games aplica la IA principalmente a ▲acelerar la producción de contenidos, como gráficos 2D y 3D, localización y prototipos ▲diseñar la economía del juego y ofrecer beneficios personalizados con modelos de predicción del comportamiento de los usuarios ▲automatizar la producción de anuncios y optimizar su difusión, y prevé ampliar aún más el uso de la IA el próximo año."
+                "x": "Epic no ha confirmado si estas skins concretas se hicieron con IA, pero a principios de este año confirmó que usa herramientas generativas para diseñar personajes, skins y escenarios. Fortnite ya usó estas herramientas para dar vida a James Earl Jones como Darth Vader y para skins personalizadas generadas con IA (AI-generated) en UEFN, y la IA se está integrando directamente en Unreal Engine 6."
               },
               {
                 "t": "p",
-                "x": "\"La IA ya está cambiando por completo la forma en que DoubleU Games desarrolla y opera\", dijo un responsable de la compañía."
+                "x": "La nueva skin de Thor tiene un rostro fotorrealista casi idéntico al de Chris Hemsworth, pero un pelo plano y clásico de Fortnite. En Reddit, los jugadores temen que Fortnite pierda su identidad: \"Este Battle Pass es HORRENDOUS (horrendo)\", dijo u/mahogakko. \"Todas las skins 'realistas' se ven fatal\"."
               }
             ]
           }
@@ -999,15 +1049,15 @@
       }
     },
     {
-      "id": "supercell-paananen-ai-interview",
+      "id": "gamerant-ai-tool-writer-cuts",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Supercell CEO,\nAI·히트작·반발을 말하다",
-      "body": "Supercell CEO는 AI가 작은 팀을 돕되 이백만 신작은 필요 없다고 했다.",
-      "mini_headline": "Supercell CEO가 말하는 AI와 히트작",
+      "headline": "Game Rant 감원\n자체 AI 도구 도입",
+      "body": "Game Rant가 기사 아이디어를 내는 AI 도구를 들이고 필진을 줄였다.",
+      "mini_headline": "Game Rant, AI 도입·필진 감축",
       "tool": "Games",
-      "source": "Mobilegamer.biz",
-      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
+      "source": "Aftermath",
+      "url": "https://aftermath.site/game-rant-ai-layoffs-valnet/",
       "accent": "#ff5a4d",
       "motif": "cube",
       "full": {
@@ -1015,197 +1065,125 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+            "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
           },
           {
             "t": "p",
-            "x": "Supercell 대표 Ilkka Paananen이 Slush에서 Ferrari CEO Benedetto Vigna와 함께한 세션에 나와 AI와 새 히트작 출시, 커뮤니티 반발, 이 핀란드 회사가 겪은 실패를 두고 생각을 풀어놓았다."
-          },
-          {
-            "t": "video",
-            "yt": "2plj0rugsvw"
+            "x": "Valnet 소유(Valnet-owned) 사이트 Game Rant가 기사 최소 할당량과 보수 체계를 새로 정하고, 기사 아이디어와 편집 방향을 제안하는 AI 도구를 내놓았다. 11월 Game Rant에는 대대적인 변화가 있었고, 기사를 구상하고 초안을 미리 채우고 편집까지 하는 사내 AI 기반(AI-powered) 편집 시스템도 그중 하나다."
           },
           {
             "t": "p",
-            "x": "그는 “그 이유는 우리 인간에게는 AI가 실제로 갖고 있지 않다고 생각하는 것, 바로 취향이라는 것이 있기 때문”이라며 “AI는 게임을 만드는 방식을 포함해 모든 것을 바꿀 것이다. 내가 무척 기대하는 점은 훨씬 작은 집단이 훨씬 더 나은 게임을 만들 수 있게 해 준다는 것”이라고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "“AI의 좋은 소식은 요즘 거의 누구나 게임을 만들 수 있다는 것이고… 나쁜 소식은 거의 누구나 게임을 만들 수 있다는 것이다. 우리가 보기에 세상에 필요한 건 이백만 개의 새 게임이 아니다. 세상에 필요한 건 10개의 환상적인 새 게임이다.” 그는 AI로 다시 만든(AI-recreated) 게임이 아직 인간 팀이 만드는 경험의 “아마 80%” 수준에 그친다고 덧붙였다."
-          },
-          {
-            "t": "p",
-            "x": "히트작을 내려면 운과 훌륭한 팀, 위험을 감수하는 자세가 필요하다고 그는 말했다. Boom Beach, Clash Royale, Brawl Stars는 사내에서조차 반대에 부딪혔다. 반발을 두고는 “할 수 있는 최악의 일은 형편없는 업데이트를 내놓았는데 아무도 아무 말도 하지 않는 것”이라고 했다. 실패는 과학자의 사고방식으로 받아들인다. “참이든 거짓이든, 두 경우 모두 배운다.”"
+            "x": "11월 16일 Valnet의 William Harris와 Rony Arzoumanian이 연 타운홀에서 기고자들은 새 조건을 들었다. 월 기본급 $1,250에 1,000 세션당 $3를 얹고, 한 달에 90건을 직접 발행해야 한다. 보너스를 빼면 기사당 약 $13.89다. 한 참석자는 이번 변화를 “엄청난, 뭐랄까, 뺨 맞은 기분”이라고 했고, 한 전직 기고자는 “예전에 받던 돈의 25% 정도에 일은 세 배”라고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Supercell's Paananen on AI,\nhits and player backlash",
-          "body": "Supercell CEO Ilkka Paananen says AI helps small teams make better games, but the world doesn't need two million more.",
-          "mini_headline": "Supercell CEO on AI and hitmaking",
+          "headline": "Game Rant pairs writer cuts\nwith an in-house AI tool",
+          "body": "Game Rant added an AI tool that pitches story ideas and angles while setting article minimums and cutting writers.",
+          "mini_headline": "Game Rant adds AI, cuts writers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
               },
               {
                 "t": "p",
-                "x": "Supercell boss Ilkka Paananen talked through his thoughts on AI, launching new hits, community backlash and the Finnish firm’s failures at Slush, in a session alongside Ferrari CEO Benedetto Vigna."
-              },
-              {
-                "t": "video",
-                "yt": "2plj0rugsvw"
+                "x": "The Valnet-owned site has instituted new article minimums, a new pay structure, and rolled out an AI tool that suggests story ideas and editorial angles. Sweeping changes rolled out at Game Rant in November, including a new in-house, AI-powered editorial system that can ideate, pre-fill and edit articles."
               },
               {
                 "t": "p",
-                "x": "“The reason is that we humans have something I don’t think AI really has, which is this thing called taste,” he said. “It’s going to change everything, including how games are created. What I’m so excited about is that it enables much smaller groups of people to build much better games.”"
-              },
-              {
-                "t": "p",
-                "x": "“The good news about AI is that almost anybody can create a game these days…the bad news is that almost anybody can create a game. From our perspective, the world doesn’t need two million new games. What the world needs is 10 fantastic new games.” He added that AI-recreated games are still “maybe 80%” of the experience a human team can create."
-              },
-              {
-                "t": "p",
-                "x": "On hits, he said game-makers need luck, a great team and to take a risk; Boom Beach, Clash Royale and Brawl Stars faced opposition even internally. On backlash: “The worst thing you could possibly do is launch a terrible update and have nobody say anything.” On failures, he has adopted the thinking from science: “Whether it’s true or false, in both cases you learn.”"
+                "x": "At a town hall on November 16, run by Valnet's William Harris and Rony Arzoumanian, contributors were told of a base rate of $1,250 a month plus $3 per 1,000 sessions, and a standard of 90 self-published articles per month — about $13.89 per article before bonuses. One attendee called the changes \"a huge, kind of, slap in the face\"; a former contributor said: \"It's triple the amount of work for like 25% of what I was getting paid before.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "Supercell CEO,\nAI·히트작·반발을 말하다",
-          "body": "Supercell CEO는 AI가 작은 팀을 돕되 이백만 신작은 필요 없다고 했다.",
-          "mini_headline": "Supercell CEO가 말하는 AI와 히트작",
+          "headline": "Game Rant 감원\n자체 AI 도구 도입",
+          "body": "Game Rant가 기사 아이디어를 내는 AI 도구를 들이고 필진을 줄였다.",
+          "mini_headline": "Game Rant, AI 도입·필진 감축",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
               },
               {
                 "t": "p",
-                "x": "Supercell 대표 Ilkka Paananen이 Slush에서 Ferrari CEO Benedetto Vigna와 함께한 세션에 나와 AI와 새 히트작 출시, 커뮤니티 반발, 이 핀란드 회사가 겪은 실패를 두고 생각을 풀어놓았다."
-              },
-              {
-                "t": "video",
-                "yt": "2plj0rugsvw"
+                "x": "Valnet 소유(Valnet-owned) 사이트 Game Rant가 기사 최소 할당량과 보수 체계를 새로 정하고, 기사 아이디어와 편집 방향을 제안하는 AI 도구를 내놓았다. 11월 Game Rant에는 대대적인 변화가 있었고, 기사를 구상하고 초안을 미리 채우고 편집까지 하는 사내 AI 기반(AI-powered) 편집 시스템도 그중 하나다."
               },
               {
                 "t": "p",
-                "x": "그는 “그 이유는 우리 인간에게는 AI가 실제로 갖고 있지 않다고 생각하는 것, 바로 취향이라는 것이 있기 때문”이라며 “AI는 게임을 만드는 방식을 포함해 모든 것을 바꿀 것이다. 내가 무척 기대하는 점은 훨씬 작은 집단이 훨씬 더 나은 게임을 만들 수 있게 해 준다는 것”이라고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "“AI의 좋은 소식은 요즘 거의 누구나 게임을 만들 수 있다는 것이고… 나쁜 소식은 거의 누구나 게임을 만들 수 있다는 것이다. 우리가 보기에 세상에 필요한 건 이백만 개의 새 게임이 아니다. 세상에 필요한 건 10개의 환상적인 새 게임이다.” 그는 AI로 다시 만든(AI-recreated) 게임이 아직 인간 팀이 만드는 경험의 “아마 80%” 수준에 그친다고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "히트작을 내려면 운과 훌륭한 팀, 위험을 감수하는 자세가 필요하다고 그는 말했다. Boom Beach, Clash Royale, Brawl Stars는 사내에서조차 반대에 부딪혔다. 반발을 두고는 “할 수 있는 최악의 일은 형편없는 업데이트를 내놓았는데 아무도 아무 말도 하지 않는 것”이라고 했다. 실패는 과학자의 사고방식으로 받아들인다. “참이든 거짓이든, 두 경우 모두 배운다.”"
+                "x": "11월 16일 Valnet의 William Harris와 Rony Arzoumanian이 연 타운홀에서 기고자들은 새 조건을 들었다. 월 기본급 $1,250에 1,000 세션당 $3를 얹고, 한 달에 90건을 직접 발행해야 한다. 보너스를 빼면 기사당 약 $13.89다. 한 참석자는 이번 변화를 “엄청난, 뭐랄까, 뺨 맞은 기분”이라고 했고, 한 전직 기고자는 “예전에 받던 돈의 25% 정도에 일은 세 배”라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SupercellのCEO\nAI・ヒット・反発を語る",
-          "body": "Supercell CEOは、AIは小さなチームを助けるが二百万本の新作は不要だと語った。",
-          "mini_headline": "Supercell CEOが語るAIとヒット作",
+          "headline": "Game Rantが人員減\n社内AIツールも導入",
+          "body": "Game Rantは記事案を出すAIツールを導入し、最低本数を設けてライターを減らした。",
+          "mini_headline": "Game Rant、AI導入でライター削減",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
               },
               {
                 "t": "p",
-                "x": "SupercellのトップIlkka Paananen氏は、Slushで行われたFerrari CEOのBenedetto Vigna氏とのセッションで、AI、新たなヒット作の投入、コミュニティの反発、そしてこのフィンランド企業の失敗について考えを語った。"
-              },
-              {
-                "t": "video",
-                "yt": "2plj0rugsvw"
+                "x": "Valnet傘下（Valnet-owned）のGame Rantは、新たな記事の最低本数と新しい報酬体系を導入し、記事のアイデアや編集上の切り口を提案するAIツールを展開した。11月にGame Rantで大規模な変更が実施され、その中には記事の着想、事前入力、編集ができる新しい社内のAI搭載（AI-powered）編集システムも含まれる。"
               },
               {
                 "t": "p",
-                "x": "「その理由は、私たち人間にはAIが本当には持っていないと思うもの、つまり『センス』と呼ばれるものがあるからだ」と同氏は語った。「AIはゲームの作り方を含め、あらゆるものを変えるだろう。私が非常にわくわくしているのは、はるかに少人数のグループがはるかに優れたゲームを作れるようになることだ」"
-              },
-              {
-                "t": "p",
-                "x": "「AIの良いニュースは、今やほぼ誰でもゲームを作れることだ…悪いニュースは、ほぼ誰でもゲームを作れることだ。私たちの視点では、世界に二百万本の新作ゲームは必要ない。世界に必要なのは10本の素晴らしい新作だ」。さらに同氏は、AIで再現したゲーム（AI-recreated）は依然として、人間のチームが生み出せる体験の「おそらく80%」にとどまると付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "ヒット作については、ゲーム開発者には運と優れたチーム、そしてリスクを取ることが必要だと述べた。Boom Beach、Clash Royale、Brawl Starsは社内でさえ反対に直面したという。反発については「考えうる最悪のことは、ひどいアップデートを出したのに誰も何も言わないことだ」と語った。失敗については科学の考え方を取り入れたという。「正しくても誤りでも、どちらの場合も学びがある」"
+                "x": "ValnetのWilliam HarrisとRony Arzoumanianが11月16日に開いたタウンホールで、寄稿者たちには月額$1,250の基本給に1,000セッションごとに$3を加える報酬と、月90本の自主公開記事という基準が示された。ボーナスを除けば1本あたり約$13.89だ。ある参加者はこの変更を「なんというか、ものすごい侮辱」と呼び、元寄稿者は「以前の報酬の25%ほどで、仕事量は三倍だ」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Supercell CEO谈\nAI、爆款与玩家反弹",
-          "body": "Supercell CEO称AI能帮小团队做出更好的游戏，但世界不需要两百万款新游戏。",
-          "mini_headline": "Supercell CEO谈AI与爆款",
+          "headline": "Game Rant裁减写手\n同时引入自研AI工具",
+          "body": "Game Rant引入能提出选题和角度的AI工具，同时设定发稿底线并裁减写手。",
+          "mini_headline": "Game Rant引入AI并裁减写手",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
               },
               {
                 "t": "p",
-                "x": "Supercell掌门人Ilkka Paananen在Slush上与Ferrari CEO Benedetto Vigna同台，谈及他对AI、推出新爆款、社区反弹以及这家芬兰公司过往失败的看法。"
-              },
-              {
-                "t": "video",
-                "yt": "2plj0rugsvw"
+                "x": "这家Valnet旗下（Valnet-owned）的网站设定了新的最低发稿量和新的薪酬结构，并推出一款能建议选题和编辑角度的AI工具。11月，Game Rant推行了全面改革，其中包括一套新的自研AI驱动（AI-powered）编辑系统，可以构思、预填和编辑文章。"
               },
               {
                 "t": "p",
-                "x": "“原因在于，我们人类拥有一种我认为AI并不真正具备的东西，那就是所谓的品味，”他说。“它将改变一切，包括游戏的创作方式。让我非常兴奋的是，它能让规模小得多的团队做出好得多的游戏。”"
-              },
-              {
-                "t": "p",
-                "x": "“AI的好消息是，如今几乎任何人都能做游戏……坏消息是，几乎任何人都能做游戏。在我们看来，世界不需要两百万款新游戏，世界需要的是10款出色的新游戏。”他还表示，AI重制的游戏（AI-recreated）目前仍只达到人类团队所能创造体验的“大概80%”。"
-              },
-              {
-                "t": "p",
-                "x": "谈到爆款，他说游戏开发者需要运气、优秀的团队以及敢于冒险；Boom Beach、Clash Royale和Brawl Stars甚至在公司内部都曾遭到反对。谈到玩家反弹：“你能做的最糟糕的事，就是推出一个糟糕的更新，却没有任何人发声。”谈到失败，他借鉴了科学的思维方式：“无论结果是真是假，两种情况下你都能学到东西。”"
+                "x": "在11月16日由Valnet的William Harris和Rony Arzoumanian主持的全员大会上，撰稿人被告知底薪为每月$1,250，另加每1,000次访问$3，并须每月自行发布90篇文章——不计奖金，每篇约$13.89。一位与会者称这些变化“是一记，怎么说呢，响亮的耳光”；一位前撰稿人说：“工作量是三倍，收入却只有以前的25%左右。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Supercell: Paananen habla de IA,\néxitos y rechazo de jugadores",
-          "body": "El CEO de Supercell dice que la IA ayuda a equipos pequeños, pero el mundo no necesita dos millones de juegos más.",
-          "mini_headline": "El CEO de Supercell habla de IA y éxitos",
+          "headline": "Game Rant recorta redactores\ny suma una herramienta de IA",
+          "body": "Game Rant sumó una herramienta de IA que propone ideas y enfoques, fijó mínimos de artículos y recortó redactores.",
+          "mini_headline": "Game Rant suma IA y recorta redactores",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
               },
               {
                 "t": "p",
-                "x": "Ilkka Paananen, máximo responsable de Supercell, expuso sus ideas sobre la IA, el lanzamiento de nuevos éxitos, el rechazo de la comunidad y los fracasos de la compañía finlandesa en Slush, en una sesión junto al CEO de Ferrari, Benedetto Vigna."
-              },
-              {
-                "t": "video",
-                "yt": "2plj0rugsvw"
+                "x": "El sitio, propiedad de Valnet (Valnet-owned), ha establecido nuevos mínimos de artículos y una nueva estructura de pago, y ha lanzado una herramienta de IA que sugiere ideas de noticias y enfoques editoriales. En noviembre llegaron cambios de gran alcance a Game Rant, entre ellos un nuevo sistema editorial interno impulsado por IA (AI-powered) capaz de idear, prerrellenar y editar artículos."
               },
               {
                 "t": "p",
-                "x": "\"La razón es que los humanos tenemos algo que no creo que la IA tenga realmente: eso que llamamos gusto\", afirmó. \"Va a cambiarlo todo, incluida la forma de crear juegos. Lo que más me entusiasma es que permite que grupos mucho más pequeños de personas creen juegos mucho mejores\"."
-              },
-              {
-                "t": "p",
-                "x": "\"La buena noticia de la IA es que hoy en día casi cualquiera puede crear un juego… la mala noticia es que casi cualquiera puede crear un juego. Desde nuestra perspectiva, el mundo no necesita dos millones de juegos nuevos. Lo que el mundo necesita son 10 juegos nuevos fantásticos\". Añadió que los juegos recreados con IA (AI-recreated) siguen ofreciendo \"quizá un 80%\" de la experiencia que puede crear un equipo humano."
-              },
-              {
-                "t": "p",
-                "x": "Sobre los éxitos, dijo que los creadores de juegos necesitan suerte, un gran equipo y asumir riesgos; Boom Beach, Clash Royale y Brawl Stars encontraron oposición incluso dentro de la empresa. Sobre el rechazo: \"Lo peor que se puede hacer es lanzar una actualización terrible y que nadie diga nada\". Sobre los fracasos, ha adoptado el enfoque de la ciencia: \"Tanto si es cierto como si es falso, en ambos casos aprendes\"."
+                "x": "En una reunión general celebrada el 16 de noviembre y dirigida por William Harris y Rony Arzoumanian, de Valnet, se informó a los colaboradores de una tarifa base de $1,250 al mes más $3 por cada 1,000 sesiones, y de un estándar de 90 artículos autopublicados al mes: unos $13.89 por artículo antes de bonificaciones. Un asistente calificó los cambios de \"una enorme, por así decirlo, bofetada\"; un excolaborador dijo: \"Es el triple de trabajo por algo así como el 25% de lo que me pagaban antes\"."
               }
             ]
           }
@@ -1213,137 +1191,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Supercell CEO,\nAI·히트작·반발을 말하다",
-          "body": "Supercell CEO는 AI가 작은 팀을 돕되 이백만 신작은 필요 없다고 했다.",
-          "mini_headline": "Supercell CEO가 말하는 AI와 히트작",
+          "headline": "Game Rant 감원\n자체 AI 도구 도입",
+          "body": "Game Rant가 기사 아이디어를 내는 AI 도구를 들이고 필진을 줄였다.",
+          "mini_headline": "Game Rant, AI 도입·필진 감축",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
               },
               {
                 "t": "p",
-                "x": "Supercell 대표 Ilkka Paananen이 Slush에서 Ferrari CEO Benedetto Vigna와 함께한 세션에서 AI, 새 히트작 출시, 커뮤니티 반발, 그리고 이 핀란드 회사의 실패에 대한 생각을 풀어놓았다."
-              },
-              {
-                "t": "video",
-                "yt": "2plj0rugsvw"
+                "x": "Valnet 소유(Valnet-owned) 사이트인 Game Rant가 새 기사 최소 할당량과 새 보수 체계를 도입하고, 기사 아이디어와 편집 방향을 제안하는 AI 도구를 내놓았다. 11월 Game Rant에는 전면적인 변화가 적용됐는데, 기사를 구상하고 미리 채우고 편집할 수 있는 새 사내 AI 기반(AI-powered) 편집 시스템도 그중 하나다."
               },
               {
                 "t": "p",
-                "x": "그는 “그 이유는 우리 인간에게는 AI가 실제로 갖고 있지 않다고 생각하는 것, 바로 취향이라는 것이 있기 때문”이라며 “AI는 게임을 만드는 방식을 포함해 모든 것을 바꿀 것이다. 내가 무척 기대하는 점은 훨씬 작은 집단이 훨씬 더 나은 게임을 만들 수 있게 해 준다는 것”이라고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "“AI의 좋은 소식은 요즘 거의 누구나 게임을 만들 수 있다는 것이고… 나쁜 소식은 거의 누구나 게임을 만들 수 있다는 것이다. 우리가 보기에 세상에 필요한 건 이백만 개의 새 게임이 아니다. 세상에 필요한 건 10개의 환상적인 새 게임이다.” 그는 AI로 다시 만든(AI-recreated) 게임이 여전히 인간 팀이 만들 수 있는 경험의 “아마 80%” 수준이라고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "히트작에 대해 그는 게임 제작자에게 운, 훌륭한 팀, 그리고 위험을 감수하는 자세가 필요하다고 말했다. Boom Beach, Clash Royale, Brawl Stars는 사내에서조차 반대에 부딪혔다. 반발에 대해서는 “할 수 있는 최악의 일은 형편없는 업데이트를 내놓았는데 아무도 아무 말도 하지 않는 것”이라고 했다. 실패에 대해서는 과학의 사고방식을 받아들였다. “참이든 거짓이든, 두 경우 모두 배운다.”"
+                "x": "11월 16일 Valnet의 William Harris와 Rony Arzoumanian이 진행한 타운홀에서 기고자들은 월 기본급 $1,250에 1,000 세션당 $3를 더하는 구조와 월 90건 자체 발행 기준을 안내받았다. 보너스를 빼면 기사당 약 $13.89다. 한 참석자는 이번 변화를 “엄청난, 뭐랄까, 뺨 맞은 기분”이라고 했고, 한 전직 기고자는 “예전에 받던 돈의 25% 정도에 일은 세 배”라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SupercellのCEO\nAI・ヒット・反発を語る",
-          "body": "Supercell CEOは、AIは小さなチームを助けるが二百万本の新作は不要だと語った。",
-          "mini_headline": "Supercell CEOが語るAIとヒット作",
+          "headline": "Game Rantが人員減\n社内AIツールも導入",
+          "body": "Game Rantは記事案を出すAIツールを導入し、最低本数を設けてライターを減らした。",
+          "mini_headline": "Game Rant、AI導入でライター削減",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
               },
               {
                 "t": "p",
-                "x": "SupercellのトップIlkka Paananen氏は、Slushで行われたFerrari CEOのBenedetto Vigna氏とのセッションで、AI、新たなヒット作の投入、コミュニティの反発、そしてこのフィンランド企業の失敗について考えを語った。"
-              },
-              {
-                "t": "video",
-                "yt": "2plj0rugsvw"
+                "x": "Valnet傘下（Valnet-owned）のGame Rantは、新たな記事の最低本数と新しい報酬体系を導入し、記事のアイデアや編集上の切り口を提案するAIツールを展開した。11月にGame Rantで大規模な変更が実施され、その中には記事の着想、事前入力、編集ができる新しい社内のAI搭載（AI-powered）編集システムも含まれる。"
               },
               {
                 "t": "p",
-                "x": "「その理由は、私たち人間にはAIが本当には持っていないと思うもの、つまり『センス』と呼ばれるものがあるからだ」と同氏は語った。「AIはゲームの作り方を含め、あらゆるものを変えるだろう。私が非常にわくわくしているのは、はるかに少人数のグループがはるかに優れたゲームを作れるようになることだ」"
-              },
-              {
-                "t": "p",
-                "x": "「AIの良いニュースは、今やほぼ誰でもゲームを作れることだ…悪いニュースは、ほぼ誰でもゲームを作れることだ。私たちの視点では、世界に二百万本の新作ゲームは必要ない。世界に必要なのは10本の素晴らしい新作だ」。さらに同氏は、AIで再現したゲーム（AI-recreated）は依然として、人間のチームが生み出せる体験の「おそらく80%」にとどまると付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "ヒット作については、ゲーム開発者には運と優れたチーム、そしてリスクを取ることが必要だと述べた。Boom Beach、Clash Royale、Brawl Starsは社内でさえ反対に直面したという。反発については「考えうる最悪のことは、ひどいアップデートを出したのに誰も何も言わないことだ」と語った。失敗については科学の考え方を取り入れたという。「正しくても誤りでも、どちらの場合も学びがある」"
+                "x": "ValnetのWilliam HarrisとRony Arzoumanianが11月16日に開いたタウンホールで、寄稿者たちには月額$1,250の基本給に1,000セッションごとに$3を加える報酬と、月90本の自主公開記事という基準が示された。ボーナスを除けば1本あたり約$13.89だ。ある参加者はこの変更を「なんというか、ものすごい侮辱」と呼び、元寄稿者は「以前の報酬の25%ほどで、仕事量は三倍だ」と語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Supercell CEO谈\nAI、爆款与玩家反弹",
-          "body": "Supercell CEO称AI能帮小团队做出更好的游戏，但世界不需要两百万款新游戏。",
-          "mini_headline": "Supercell CEO谈AI与爆款",
+          "headline": "Game Rant裁减写手\n同时引入自研AI工具",
+          "body": "Game Rant引入能提出选题和角度的AI工具，同时设定发稿底线并裁减写手。",
+          "mini_headline": "Game Rant引入AI并裁减写手",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
               },
               {
                 "t": "p",
-                "x": "Supercell掌门人Ilkka Paananen在Slush上与Ferrari CEO Benedetto Vigna同台，谈及他对AI、推出新爆款、社区反弹以及这家芬兰公司过往失败的看法。"
-              },
-              {
-                "t": "video",
-                "yt": "2plj0rugsvw"
+                "x": "这家Valnet旗下（Valnet-owned）的网站设定了新的最低发稿量和新的薪酬结构，并推出一款能建议选题和编辑角度的AI工具。11月，Game Rant推行了全面改革，其中包括一套新的自研AI驱动（AI-powered）编辑系统，可以构思、预填和编辑文章。"
               },
               {
                 "t": "p",
-                "x": "“原因在于，我们人类拥有一种我认为AI并不真正具备的东西，那就是所谓的品味，”他说。“它将改变一切，包括游戏的创作方式。让我非常兴奋的是，它能让规模小得多的团队做出好得多的游戏。”"
-              },
-              {
-                "t": "p",
-                "x": "“AI的好消息是，如今几乎任何人都能做游戏……坏消息是，几乎任何人都能做游戏。在我们看来，世界不需要两百万款新游戏，世界需要的是10款出色的新游戏。”他还表示，AI重制的游戏（AI-recreated）目前仍只达到人类团队所能创造体验的“大概80%”。"
-              },
-              {
-                "t": "p",
-                "x": "谈到爆款，他说游戏开发者需要运气、优秀的团队以及敢于冒险；Boom Beach、Clash Royale和Brawl Stars甚至在公司内部都曾遭到反对。谈到玩家反弹：“你能做的最糟糕的事，就是推出一个糟糕的更新，却没有任何人发声。”谈到失败，他借鉴了科学的思维方式：“无论结果是真是假，两种情况下你都能学到东西。”"
+                "x": "在11月16日由Valnet的William Harris和Rony Arzoumanian主持的全员大会上，撰稿人被告知底薪为每月$1,250，另加每1,000次访问$3，并须每月自行发布90篇文章——不计奖金，每篇约$13.89。一位与会者称这些变化“是一记，怎么说呢，响亮的耳光”；一位前撰稿人说：“工作量是三倍，收入却只有以前的25%左右。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Supercell: Paananen habla de IA,\néxitos y rechazo de jugadores",
-          "body": "El CEO de Supercell dice que la IA ayuda a equipos pequeños, pero el mundo no necesita dos millones de juegos más.",
-          "mini_headline": "El CEO de Supercell habla de IA y éxitos",
+          "headline": "Game Rant recorta redactores\ny suma una herramienta de IA",
+          "body": "Game Rant sumó una herramienta de IA que propone ideas y enfoques, fijó mínimos de artículos y recortó redactores.",
+          "mini_headline": "Game Rant suma IA y recorta redactores",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1"
+                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
               },
               {
                 "t": "p",
-                "x": "Ilkka Paananen, máximo responsable de Supercell, expuso sus ideas sobre la IA, el lanzamiento de nuevos éxitos, el rechazo de la comunidad y los fracasos de la compañía finlandesa en Slush, en una sesión junto al CEO de Ferrari, Benedetto Vigna."
-              },
-              {
-                "t": "video",
-                "yt": "2plj0rugsvw"
+                "x": "El sitio, propiedad de Valnet (Valnet-owned), ha establecido nuevos mínimos de artículos y una nueva estructura de pago, y ha lanzado una herramienta de IA que sugiere ideas de noticias y enfoques editoriales. En noviembre llegaron cambios de gran alcance a Game Rant, entre ellos un nuevo sistema editorial interno impulsado por IA (AI-powered) capaz de idear, prerrellenar y editar artículos."
               },
               {
                 "t": "p",
-                "x": "\"La razón es que los humanos tenemos algo que no creo que la IA tenga realmente: eso que llamamos gusto\", afirmó. \"Va a cambiarlo todo, incluida la forma de crear juegos. Lo que más me entusiasma es que permite que grupos mucho más pequeños de personas creen juegos mucho mejores\"."
-              },
-              {
-                "t": "p",
-                "x": "\"La buena noticia de la IA es que hoy en día casi cualquiera puede crear un juego… la mala noticia es que casi cualquiera puede crear un juego. Desde nuestra perspectiva, el mundo no necesita dos millones de juegos nuevos. Lo que el mundo necesita son 10 juegos nuevos fantásticos\". Añadió que los juegos recreados con IA (AI-recreated) siguen ofreciendo \"quizá un 80%\" de la experiencia que puede crear un equipo humano."
-              },
-              {
-                "t": "p",
-                "x": "Sobre los éxitos, dijo que los creadores de juegos necesitan suerte, un gran equipo y asumir riesgos; Boom Beach, Clash Royale y Brawl Stars encontraron oposición incluso dentro de la empresa. Sobre el rechazo: \"Lo peor que se puede hacer es lanzar una actualización terrible y que nadie diga nada\". Sobre los fracasos, ha adoptado el enfoque de la ciencia: \"Tanto si es cierto como si es falso, en ambos casos aprendes\"."
+                "x": "En una reunión general celebrada el 16 de noviembre y dirigida por William Harris y Rony Arzoumanian, de Valnet, se informó a los colaboradores de una tarifa base de $1,250 al mes más $3 por cada 1,000 sesiones, y de un estándar de 90 artículos autopublicados al mes: unos $13.89 por artículo antes de bonificaciones. Un asistente calificó los cambios de \"una enorme, por así decirlo, bofetada\"; un excolaborador dijo: \"Es el triple de trabajo por algo así como el 25% de lo que me pagaban antes\"."
               }
             ]
           }
@@ -1351,213 +1281,261 @@
       }
     },
     {
-      "id": "gamespark-noai-showcase-organiser",
-      "source_lang": "ja",
+      "id": "agf-babechat-zenit-ai-chat",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "생성 AI 금지 전시회\n주최자에 AI 사용 의혹",
-      "body": "생성 AI 금지 전시회 주최자가 SNS에 AI 이미지를 여럿 썼다는 지적이 나왔다.",
-      "mini_headline": "생성 AI 금지전 주최자에 의혹",
+      "headline": "AI 채팅도 게임이다\n베이비챗·젠잇",
+      "body": "AI 채팅 플랫폼 두 곳이 AGF 2026에서 캐릭터 대화를 게임으로 내세웠다.",
+      "mini_headline": "AI 채팅도 게임이다",
       "tool": "Games",
-      "source": "Game*Spark",
-      "url": "https://www.gamespark.jp/article/2026/12/04/175683.html",
+      "source": "This Is Game",
+      "url": "https://www.thisisgame.com/articles/433955?newsId=263",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+            "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
           },
           {
             "t": "p",
-            "x": "인디 게임 마케팅 사업을 하는 Pirate PR은 2026년 12월 4일 X에 글을 올려, Dev Land Marketing이 주최하는 '생성 AI 미사용' 인디 게임 쇼케이스 'Games without AI showcase'의 운영사가 정작 생성 AI를 많이 쓰는 게 맞느냐고 물었다."
+            "x": "올해 국내 게임·서브컬처 행사장에서 눈에 띄는 변화 중 하나는 AI 챗봇 서비스의 약진입니다. 지난 지스타 2026에 ‘크랙’이 참가해 화제를 모은 데 이어, 이번 AGF 2026 현장에서는 2년 연속 부스를 연 ‘베이비챗’과 “그곳이 터져 죽습니다” 밈으로 이름을 알린 ‘젠잇’이 나란히 관람객을 맞이했습니다."
+          },
+          {
+            "t": "p",
+            "x": "AI 챗봇이 서브컬처 행사에 뛰어드는 이유에 대해 두 회사는 입을 모아 “AI 채팅 역시 게임의 일환으로 볼 수 있게 됐다”고 답했습니다. 음악과 그래픽, 스토리, 체험이 한데 어우러진 종합 엔터테인먼트가 게임이라면, 이제는 AI 채팅도 그와 크게 다르지 않다는 설명입니다."
+          },
+          {
+            "t": "p",
+            "x": "실제로 베이비챗은 비주얼 노블 스타일의 채팅과 자체 IP 굿즈에 더해, 이번 행사에서는 남성 잡지 <맥심>을 테마로 한 바니걸 캐릭터들로 시선을 사로잡았습니다. 올해 처음 AGF를 찾은 젠잇 역시 자체 IP를 주제로 만든 음악과 굿즈를 앞세워 많은 관람객의 발길을 모았는데요."
+          },
+          {
+            "t": "p",
+            "x": "이제는 게임의 영역으로 성큼 들어온 두 AI 챗봇 부스의 풍경을 사진으로 담아봤습니다."
           },
           {
             "t": "img",
-            "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+            "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
           },
           {
-            "t": "p",
-            "x": "'Games without AI showcase'는 '인간의 창의성을 기리고 독립 게임 개발자를 지원한다'를 목적으로 내걸고 현지 시간 11월 25일부터 열린 인디 게임 쇼케이스다. Steam에서는 12월 6일까지 이 쇼케이스가 주최하는 서드파티 이벤트가 이어진다. 생성 AI로 만든 아트, 음악, 음성을 쓰지 않는 것이 참가 조건이다."
+            "t": "img",
+            "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
           },
           {
-            "t": "p",
-            "x": "개최를 알릴 때부터 '생성 AI로 만든 코드는 조건에 포함하지 않느냐'는 지적이 잇따랐다. 공식 사이트에는 '개발자가 코드의 AI 생성을 공개적으로 인정하면 제출을 받지 않지만, 그 이상 조사할 수는 없다'고 적혀 있다."
-          },
-          {
-            "t": "p",
-            "x": "여기에 이 쇼케이스 운영 측(공식 사이트에 따르면 개인 단위)이 버젓이 생성 AI를 쓴다는 Pirate PR의 지적이 새로 나왔다. 문제의 이미지는 지금은 운영 측 X 계정에서 지워진 것으로 보이지만, '생성 AI 미사용'을 내세우면서 '운영은 생성 AI를 활용한다'는 태도에 의문을 품은 사람이 많았던 듯하다."
+            "t": "img",
+            "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "生成AI禁止の展示会\n主催者に生成AI使用疑惑",
-          "body": "生成AI禁止のインディー展示会の主催者が、SNSで生成AI画像を多用していると指摘された。",
-          "mini_headline": "生成AI禁止展の主催者に疑惑",
+        "ko": {
+          "headline": "AI 채팅도 게임이다\n베이비챗·젠잇",
+          "body": "AI 채팅 플랫폼 두 곳이 AGF 2026에서 캐릭터 대화를 게임으로 내세웠다.",
+          "mini_headline": "AI 채팅도 게임이다",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
               },
               {
                 "t": "p",
-                "x": "インディーゲームのマーケティング事業を行うPirate PRは2026年12月4日、Dev Land Marketingが主催する\"生成AI未使用\"のインディーゲームショーケース「Games without AI showcase」に対し、その運営企業が生成AIを多用しているのはいかがなものか？という疑念をX上にて表明しました。"
+                "x": "올해 국내 게임·서브컬처 행사장에서 눈에 띄는 변화 중 하나는 AI 챗봇 서비스의 약진입니다. 지난 지스타 2026에 ‘크랙’이 참가해 화제를 모은 데 이어, 이번 AGF 2026 현장에서는 2년 연속 부스를 연 ‘베이비챗’과 “그곳이 터져 죽습니다” 밈으로 이름을 알린 ‘젠잇’이 나란히 관람객을 맞이했습니다."
+              },
+              {
+                "t": "p",
+                "x": "AI 챗봇이 서브컬처 행사에 뛰어드는 이유에 대해 두 회사는 입을 모아 “AI 채팅 역시 게임의 일환으로 볼 수 있게 됐다”고 답했습니다. 음악과 그래픽, 스토리, 체험이 한데 어우러진 종합 엔터테인먼트가 게임이라면, 이제는 AI 채팅도 그와 크게 다르지 않다는 설명입니다."
+              },
+              {
+                "t": "p",
+                "x": "실제로 베이비챗은 비주얼 노블 스타일의 채팅과 자체 IP 굿즈에 더해, 이번 행사에서는 남성 잡지 <맥심>을 테마로 한 바니걸 캐릭터들로 시선을 사로잡았습니다. 올해 처음 AGF를 찾은 젠잇 역시 자체 IP를 주제로 만든 음악과 굿즈를 앞세워 많은 관람객의 발길을 모았는데요."
+              },
+              {
+                "t": "p",
+                "x": "이제는 게임의 영역으로 성큼 들어온 두 AI 챗봇 부스의 풍경을 사진으로 담아봤습니다."
               },
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
               },
               {
-                "t": "p",
-                "x": "「Games without AI showcase」は、「人間の創造性を称え、独立系ゲーム開発者を支援する」という目的を掲げて現地時間11月25日より開催されているインディーゲームショーケースです。12月6日までSteamにて同ショーケース主催のサードパーティイベントが行われています。参加条件は生成AIで制作したアート、音楽、ボイスを使っていないことです。"
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
               },
               {
-                "t": "p",
-                "x": "開催告知当初から「生成AIによるコードの生成は条件に含めないのか」というツッコミが相次ぎ、公式サイトには「もし開発者がコードのAI生成を公に認めたならば提出は受け入れられないが、調査についてはそれ以上進めることはできない」と記されています。"
-              },
-              {
-                "t": "p",
-                "x": "今回、このショーケースの運営（公式サイトによると個人ベース）が堂々と生成AIを使用しているというPirate PRの新たな指摘が加わりました。現在運営側のXアカウントからは指摘された画像は削除されているようですが、「生成AI不使用」を謳いながら「運営は生成AIを活用する」という姿勢に疑念を覚えた人は多かったようです。"
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
               }
             ]
           }
         },
         "en": {
-          "headline": "Organiser of no-AI showcase\naccused of using generative AI",
-          "body": "The organiser of an indie showcase banning generative AI is accused of heavily using AI images on social media.",
-          "mini_headline": "No-AI showcase organiser faces AI accusations",
+          "headline": "AI chat is a game, too\nBabeChat and Zenit",
+          "body": "Two AI chat platforms presented character conversation as a game at AGF 2026.",
+          "mini_headline": "AI chat is a game, too",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
               },
               {
                 "t": "p",
-                "x": "Pirate PR, which runs an indie game marketing business, voiced doubts on X on December 4, 2026 about the \"no generative AI\" indie game showcase \"Games without AI showcase\" hosted by Dev Land Marketing, questioning whether it is appropriate for the company running it to make heavy use of generative AI."
+                "x": "One of the noticeable changes at Korean game and subculture events this year is the rise of AI chatbot services. Following Crack, which drew attention at G-STAR 2026, BabeChat, which opened a booth for 2 years in a row, and Zenit, known for the meme \"It bursts there and you die,\" welcomed visitors side by side at AGF 2026."
+              },
+              {
+                "t": "p",
+                "x": "Asked why AI chatbots are joining subculture events, both companies answered in unison that \"AI chat can now also be seen as part of gaming.\" If games are all-round entertainment that brings together music, graphics, story and experience, they explained, AI chat is now not very different."
+              },
+              {
+                "t": "p",
+                "x": "Indeed, on top of visual novel-style chat and goods from its own IP, BabeChat drew attention at this event with bunny girl characters themed on the men's magazine Maxim. Zenit, attending AGF for the first time this year, also drew many visitors with music and goods built around its own IP."
+              },
+              {
+                "t": "p",
+                "x": "Here are photos of the two AI chatbot booths, which have now stepped firmly into gaming territory."
               },
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
               },
               {
-                "t": "p",
-                "x": "\"Games without AI showcase\" is an indie game showcase that has been running since November 25 local time with the stated aim of \"celebrating human creativity and supporting independent game developers.\" A third-party event hosted by the showcase is running on Steam until December 6. The condition for taking part is not using art, music or voices made with generative AI."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
               },
               {
-                "t": "p",
-                "x": "Ever since it was announced, people have repeatedly asked, \"Doesn't the condition cover code generated by generative AI?\" The official website states: \"If a developer publicly admits to AI-generating their code, the submission will not be accepted, but we cannot investigate any further than that.\""
-              },
-              {
-                "t": "p",
-                "x": "Now Pirate PR has added a new accusation: that the showcase's organiser (an individual, according to the official website) is openly using generative AI. The images in question appear to have since been deleted from the organiser's X account, but many people seemed to have doubts about a stance that touts \"no generative AI\" while \"the organiser makes use of generative AI.\""
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
               }
             ]
           }
         },
-        "ko": {
-          "headline": "생성 AI 금지 전시회\n주최자에 AI 사용 의혹",
-          "body": "생성 AI 금지 전시회 주최자가 SNS에 AI 이미지를 여럿 썼다는 지적이 나왔다.",
-          "mini_headline": "생성 AI 금지전 주최자에 의혹",
+        "ja": {
+          "headline": "AIチャットもゲームだ\nBabeChat・Zenit",
+          "body": "二つのAIチャットサービスがAGF 2026でキャラとの対話をゲームとして打ち出した。",
+          "mini_headline": "AIチャットもゲームだ",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
               },
               {
                 "t": "p",
-                "x": "인디 게임 마케팅 사업을 하는 Pirate PR은 2026년 12월 4일 X에 글을 올려, Dev Land Marketing이 주최하는 '생성 AI 미사용' 인디 게임 쇼케이스 'Games without AI showcase'의 운영사가 정작 생성 AI를 많이 쓰는 게 맞느냐고 물었다."
+                "x": "今年、韓国のゲーム・サブカルチャーイベント会場で目立った変化の一つが、AIチャットボットサービスの躍進だ。先のG-STAR 2026に「Crack」が出展して話題を集めたのに続き、今回のAGF 2026会場では、2年連続でブースを構えた「BabeChat」と、「そこが破裂して死にます」というミームで名を広めた「Zenit」が並んで来場者を迎えた。"
+              },
+              {
+                "t": "p",
+                "x": "AIチャットボットがサブカルチャーイベントに乗り出す理由について、両社は口をそろえて「AIチャットもゲームの一環と見なせるようになった」と答えた。音楽やグラフィック、ストーリー、体験が一体となった総合エンターテインメントがゲームだとすれば、今やAIチャットもそれと大きくは変わらないという説明だ。"
+              },
+              {
+                "t": "p",
+                "x": "実際、BabeChatはビジュアルノベル風のチャットや自社IPのグッズに加え、今回は男性誌『MAXIM』をテーマにしたバニーガールのキャラクターで注目を集めた。今年初めてAGFに参加したZenitも、自社IPをテーマにした音楽とグッズを前面に出し、多くの来場者を集めた。"
+              },
+              {
+                "t": "p",
+                "x": "今やゲームの領域に大きく踏み込んだ二つのAIチャットボットブースの様子を写真で紹介する。"
               },
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
               },
               {
-                "t": "p",
-                "x": "'Games without AI showcase'는 '인간의 창의성을 기리고 독립 게임 개발자를 지원한다'를 목적으로 내걸고 현지 시간 11월 25일부터 열린 인디 게임 쇼케이스다. Steam에서는 12월 6일까지 이 쇼케이스가 주최하는 서드파티 이벤트가 이어진다. 생성 AI로 만든 아트, 음악, 음성을 쓰지 않는 것이 참가 조건이다."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
               },
               {
-                "t": "p",
-                "x": "개최를 알릴 때부터 '생성 AI로 만든 코드는 조건에 포함하지 않느냐'는 지적이 잇따랐다. 공식 사이트에는 '개발자가 코드의 AI 생성을 공개적으로 인정하면 제출을 받지 않지만, 그 이상 조사할 수는 없다'고 적혀 있다."
-              },
-              {
-                "t": "p",
-                "x": "여기에 이 쇼케이스 운영 측(공식 사이트에 따르면 개인 단위)이 버젓이 생성 AI를 쓴다는 Pirate PR의 지적이 새로 나왔다. 문제의 이미지는 지금은 운영 측 X 계정에서 지워진 것으로 보이지만, '생성 AI 미사용'을 내세우면서 '운영은 생성 AI를 활용한다'는 태도에 의문을 품은 사람이 많았던 듯하다."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
               }
             ]
           }
         },
         "zh": {
-          "headline": "禁用生成式AI的展会\n主办方被指用生成式AI",
-          "body": "禁止生成式AI的独立游戏展主办方，被指在社交媒体上大量使用生成式AI图片。",
-          "mini_headline": "禁AI展会主办方陷AI疑云",
+          "headline": "AI聊天也是游戏\nBabeChat与Zenit",
+          "body": "两家AI聊天平台在AGF 2026上把角色对话当作游戏来推介。",
+          "mini_headline": "AI聊天也是游戏",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
               },
               {
                 "t": "p",
-                "x": "从事独立游戏营销业务的Pirate PR于2026年12月4日在X上发文，对Dev Land Marketing主办的“未使用生成式AI”独立游戏展示会“Games without AI showcase”提出质疑：其运营方自己却大量使用生成式AI，这样合适吗？"
+                "x": "今年韩国游戏和亚文化活动现场的一个明显变化，是AI聊天机器人服务的崛起。继Crack参加G-STAR 2026引发关注之后，此次AGF 2026现场，连续2年设展的BabeChat与凭“那里会爆掉死掉”梗走红的Zenit并肩迎接观众。"
+              },
+              {
+                "t": "p",
+                "x": "谈到AI聊天机器人为何进军亚文化活动，两家公司异口同声地表示：“AI聊天如今也可以被视为游戏的一部分。”他们解释说，如果说游戏是融合音乐、画面、故事与体验的综合娱乐，那么如今AI聊天与之并无太大区别。"
+              },
+              {
+                "t": "p",
+                "x": "实际上，BabeChat除了视觉小说风格的聊天和自有IP周边外，此次还以男性杂志《Maxim》为主题的兔女郎角色吸引了目光。今年首次参加AGF的Zenit也凭借以自有IP为主题制作的音乐和周边，吸引了大量观众。"
+              },
+              {
+                "t": "p",
+                "x": "下面用照片记录这两家已大步迈入游戏领域的AI聊天机器人展位的现场。"
               },
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
               },
               {
-                "t": "p",
-                "x": "“Games without AI showcase”是一场以“颂扬人类创造力、支持独立游戏开发者”为宗旨、自当地时间11月25日起举办的独立游戏展示会。该展示会主办的第三方活动将在Steam上持续至12月6日。参展条件是未使用由生成式AI制作的美术、音乐和配音。"
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
               },
               {
-                "t": "p",
-                "x": "自宣布举办之初，就不断有人质疑“用生成式AI生成代码难道不算在条件之内吗”，官方网站对此写道：“如果开发者公开承认代码由AI生成，其提交将不被接受，但我们无法对此作进一步调查。”"
-              },
-              {
-                "t": "p",
-                "x": "此次，Pirate PR又新指出，该展示会的运营方（据官方网站称为个人运营）在堂而皇之地使用生成式AI。目前被指出的图片似乎已从运营方的X账号中删除，但对于一边标榜“不使用生成式AI”、一边“运营方使用生成式AI”的做法，似乎有不少人心存疑虑。"
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
               }
             ]
           }
         },
         "es": {
-          "headline": "Acusan al organizador de una\nmuestra sin IA de usar IA",
-          "body": "El organizador de una muestra indie que veta la IA generativa es acusado de abusar de imágenes con IA en redes.",
-          "mini_headline": "Dudas sobre el organizador de una muestra sin IA",
+          "headline": "El chat de IA también es juego\nBabeChat y Zenit",
+          "body": "Dos plataformas de chat con IA presentaron en AGF 2026 la conversación con personajes como un juego.",
+          "mini_headline": "El chat con IA también es juego",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
               },
               {
                 "t": "p",
-                "x": "Pirate PR, que se dedica al marketing de juegos independientes, expresó en X el 4 de diciembre de 2026 sus dudas sobre la muestra de juegos indie \"sin IA generativa\" \"Games without AI showcase\", organizada por Dev Land Marketing, y cuestionó que la empresa que la gestiona haga un uso intensivo de la IA generativa."
+                "x": "Uno de los cambios más visibles este año en los eventos de videojuegos y subcultura de Corea es el auge de los servicios de chatbots de IA. Después de que Crack llamara la atención en G-STAR 2026, en AGF 2026 recibieron juntos al público BabeChat, que montó stand por 2 años consecutivos, y Zenit, conocido por el meme \"ahí revienta y te mueres\"."
+              },
+              {
+                "t": "p",
+                "x": "Sobre por qué los chatbots de IA se suman a los eventos de subcultura, ambas empresas respondieron al unísono que \"el chat con IA también puede verse ya como parte de los videojuegos\". Si el videojuego es un entretenimiento integral que combina música, gráficos, historia y experiencia, explican, el chat con IA ya no es muy distinto."
+              },
+              {
+                "t": "p",
+                "x": "De hecho, BabeChat, además de su chat de estilo novela visual y los productos de su propia IP, llamó la atención en esta edición con personajes de chica conejita inspirados en la revista masculina Maxim. Zenit, que acudió por primera vez a AGF este año, también atrajo a muchos visitantes con música y productos basados en su propia IP."
+              },
+              {
+                "t": "p",
+                "x": "Recogemos en fotos el ambiente de los dos stands de chatbots de IA, que ya han entrado de lleno en el terreno de los videojuegos."
               },
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
               },
               {
-                "t": "p",
-                "x": "\"Games without AI showcase\" es una muestra de juegos indie que se celebra desde el 25 de noviembre, hora local, con el objetivo declarado de \"celebrar la creatividad humana y apoyar a los desarrolladores independientes\". Hasta el 6 de diciembre se desarrolla en Steam un evento de terceros organizado por la muestra. La condición para participar es no usar arte, música ni voces creados con IA generativa."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
               },
               {
-                "t": "p",
-                "x": "Desde el anuncio no dejaron de llegar objeciones del tipo \"¿no se incluye en las condiciones el código generado con IA generativa?\", y el sitio oficial indica: \"Si un desarrollador admite públicamente que su código fue generado por IA, no se aceptará su candidatura, pero no podemos investigar más allá\"."
-              },
-              {
-                "t": "p",
-                "x": "Ahora se suma la nueva acusación de Pirate PR de que la organización de la muestra (a título individual, según el sitio oficial) usa abiertamente IA generativa. Las imágenes señaladas parecen haber sido eliminadas de la cuenta de X de la organización, pero muchas personas parecieron recelar de una postura que proclama \"sin IA generativa\" mientras \"la organización utiliza IA generativa\"."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
               }
             ]
           }
@@ -1565,137 +1543,169 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "Organiser of no-AI showcase\naccused of using generative AI",
-          "body": "The organiser of an indie showcase banning generative AI is accused of heavily using AI images on social media.",
-          "mini_headline": "No-AI showcase organiser faces AI accusations",
+          "headline": "AI chat is a game, too\nBabeChat and Zenit",
+          "body": "Two AI chat platforms presented character conversation as a game at AGF 2026.",
+          "mini_headline": "AI chat is a game, too",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
               },
               {
                 "t": "p",
-                "x": "Pirate PR, which runs an indie game marketing business, voiced doubts on X on December 4, 2026 about the \"no generative AI\" indie game showcase \"Games without AI showcase\" hosted by Dev Land Marketing, questioning whether it is appropriate for the company running it to make heavy use of generative AI."
+                "x": "One of the noticeable changes at Korean game and subculture events this year is the rise of AI chatbot services. Following Crack, which drew attention at G-STAR 2026, BabeChat, which opened a booth for 2 years in a row, and Zenit, known for the meme \"It bursts there and you die,\" welcomed visitors side by side at AGF 2026."
+              },
+              {
+                "t": "p",
+                "x": "Asked why AI chatbots are joining subculture events, both companies answered in unison that \"AI chat can now also be seen as part of gaming.\" If games are all-round entertainment that brings together music, graphics, story and experience, they explained, AI chat is now not very different."
+              },
+              {
+                "t": "p",
+                "x": "Indeed, on top of visual novel-style chat and goods from its own IP, BabeChat drew attention at this event with bunny girl characters themed on the men's magazine Maxim. Zenit, attending AGF for the first time this year, also drew many visitors with music and goods built around its own IP."
+              },
+              {
+                "t": "p",
+                "x": "Here are photos of the two AI chatbot booths, which have now stepped firmly into gaming territory."
               },
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
               },
               {
-                "t": "p",
-                "x": "\"Games without AI showcase\" is an indie game showcase that has been running since November 25 local time with the stated aim of \"celebrating human creativity and supporting independent game developers.\" A third-party event hosted by the showcase is running on Steam until December 6. The condition for taking part is not using art, music or voices made with generative AI."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
               },
               {
-                "t": "p",
-                "x": "Ever since it was announced, people have repeatedly asked, \"Doesn't the condition cover code generated by generative AI?\" The official website states: \"If a developer publicly admits to AI-generating their code, the submission will not be accepted, but we cannot investigate any further than that.\""
-              },
-              {
-                "t": "p",
-                "x": "Now Pirate PR has added a new accusation: that the showcase's organiser (an individual, according to the official website) is openly using generative AI. The images in question appear to have since been deleted from the organiser's X account, but many people seemed to have doubts about a stance that touts \"no generative AI\" while \"the organiser makes use of generative AI.\""
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
               }
             ]
           }
         },
-        "ko": {
-          "headline": "생성 AI 금지 전시회\n주최자에 AI 사용 의혹",
-          "body": "생성 AI 금지 전시회 주최자가 SNS에서 AI 이미지를 다수 썼다고 지적받았다.",
-          "mini_headline": "생성 AI 금지전 주최자에 의혹",
+        "ja": {
+          "headline": "AIチャットもゲームだ\nBabeChat・Zenit",
+          "body": "二つのAIチャットサービスがAGF 2026でキャラとの対話をゲームとして打ち出した。",
+          "mini_headline": "AIチャットもゲームだ",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
               },
               {
                 "t": "p",
-                "x": "인디 게임 마케팅 사업을 하는 Pirate PR은 2026년 12월 4일, Dev Land Marketing이 주최하는 '생성 AI 미사용' 인디 게임 쇼케이스 'Games without AI showcase'를 두고 정작 운영사가 생성 AI를 많이 쓰는 것은 어떠냐는 의문을 X에 제기했다."
+                "x": "今年、韓国のゲーム・サブカルチャーイベント会場で目立った変化の一つが、AIチャットボットサービスの躍進だ。先のG-STAR 2026に「Crack」が出展して話題を集めたのに続き、今回のAGF 2026会場では、2年連続でブースを構えた「BabeChat」と、「そこが破裂して死にます」というミームで名を広めた「Zenit」が並んで来場者を迎えた。"
+              },
+              {
+                "t": "p",
+                "x": "AIチャットボットがサブカルチャーイベントに乗り出す理由について、両社は口をそろえて「AIチャットもゲームの一環と見なせるようになった」と答えた。音楽やグラフィック、ストーリー、体験が一体となった総合エンターテインメントがゲームだとすれば、今やAIチャットもそれと大きくは変わらないという説明だ。"
+              },
+              {
+                "t": "p",
+                "x": "実際、BabeChatはビジュアルノベル風のチャットや自社IPのグッズに加え、今回は男性誌『MAXIM』をテーマにしたバニーガールのキャラクターで注目を集めた。今年初めてAGFに参加したZenitも、自社IPをテーマにした音楽とグッズを前面に出し、多くの来場者を集めた。"
+              },
+              {
+                "t": "p",
+                "x": "今やゲームの領域に大きく踏み込んだ二つのAIチャットボットブースの様子を写真で紹介する。"
               },
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
               },
               {
-                "t": "p",
-                "x": "'Games without AI showcase'는 '인간의 창의성을 기리고 독립 게임 개발자를 지원한다'는 목적을 내걸고 현지 시간 11월 25일부터 열리고 있는 인디 게임 쇼케이스다. 12월 6일까지 Steam에서 이 쇼케이스가 주최하는 서드파티 이벤트가 진행된다. 참가 조건은 생성 AI로 만든 아트, 음악, 음성을 쓰지 않는 것이다."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
               },
               {
-                "t": "p",
-                "x": "개최 공지 때부터 '생성 AI로 만든 코드는 조건에 포함하지 않느냐'는 지적이 잇따랐고, 공식 사이트에는 '개발자가 코드의 AI 생성을 공개적으로 인정하면 제출을 받지 않지만, 그 이상 조사할 수는 없다'고 적혀 있다."
-              },
-              {
-                "t": "p",
-                "x": "이번에는 이 쇼케이스 운영 측(공식 사이트에 따르면 개인 단위)이 버젓이 생성 AI를 쓰고 있다는 Pirate PR의 새로운 지적이 더해졌다. 지적된 이미지는 현재 운영 측 X 계정에서 삭제된 것으로 보이지만, '생성 AI 미사용'을 내세우면서 '운영은 생성 AI를 활용한다'는 태도에 의문을 품은 사람이 많았던 것으로 보인다."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
               }
             ]
           }
         },
         "zh": {
-          "headline": "禁用生成式AI的展会\n主办方被指用生成式AI",
-          "body": "禁止生成式AI的独立游戏展主办方，被指在社交媒体上大量使用生成式AI图片。",
-          "mini_headline": "禁AI展会主办方陷AI疑云",
+          "headline": "AI聊天也是游戏\nBabeChat与Zenit",
+          "body": "两家AI聊天平台在AGF 2026上把角色对话当作游戏来推介。",
+          "mini_headline": "AI聊天也是游戏",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
               },
               {
                 "t": "p",
-                "x": "从事独立游戏营销业务的Pirate PR于2026年12月4日在X上发文，对Dev Land Marketing主办的“未使用生成式AI”独立游戏展示会“Games without AI showcase”提出质疑：其运营方自己却大量使用生成式AI，这样合适吗？"
+                "x": "今年韩国游戏和亚文化活动现场的一个明显变化，是AI聊天机器人服务的崛起。继Crack参加G-STAR 2026引发关注之后，此次AGF 2026现场，连续2年设展的BabeChat与凭“那里会爆掉死掉”梗走红的Zenit并肩迎接观众。"
+              },
+              {
+                "t": "p",
+                "x": "谈到AI聊天机器人为何进军亚文化活动，两家公司异口同声地表示：“AI聊天如今也可以被视为游戏的一部分。”他们解释说，如果说游戏是融合音乐、画面、故事与体验的综合娱乐，那么如今AI聊天与之并无太大区别。"
+              },
+              {
+                "t": "p",
+                "x": "实际上，BabeChat除了视觉小说风格的聊天和自有IP周边外，此次还以男性杂志《Maxim》为主题的兔女郎角色吸引了目光。今年首次参加AGF的Zenit也凭借以自有IP为主题制作的音乐和周边，吸引了大量观众。"
+              },
+              {
+                "t": "p",
+                "x": "下面用照片记录这两家已大步迈入游戏领域的AI聊天机器人展位的现场。"
               },
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
               },
               {
-                "t": "p",
-                "x": "“Games without AI showcase”是一场以“颂扬人类创造力、支持独立游戏开发者”为宗旨、自当地时间11月25日起举办的独立游戏展示会。该展示会主办的第三方活动将在Steam上持续至12月6日。参展条件是未使用由生成式AI制作的美术、音乐和配音。"
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
               },
               {
-                "t": "p",
-                "x": "自宣布举办之初，就不断有人质疑“用生成式AI生成代码难道不算在条件之内吗”，官方网站对此写道：“如果开发者公开承认代码由AI生成，其提交将不被接受，但我们无法对此作进一步调查。”"
-              },
-              {
-                "t": "p",
-                "x": "此次，Pirate PR又新指出，该展示会的运营方（据官方网站称为个人运营）在堂而皇之地使用生成式AI。目前被指出的图片似乎已从运营方的X账号中删除，但对于一边标榜“不使用生成式AI”、一边“运营方使用生成式AI”的做法，似乎有不少人心存疑虑。"
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
               }
             ]
           }
         },
         "es": {
-          "headline": "Acusan al organizador de una\nmuestra sin IA de usar IA",
-          "body": "El organizador de una muestra indie que veta la IA generativa es acusado de abusar de imágenes con IA en redes.",
-          "mini_headline": "Dudas sobre el organizador de una muestra sin IA",
+          "headline": "El chat de IA también es juego\nBabeChat y Zenit",
+          "body": "Dos plataformas de chat con IA presentaron en AGF 2026 la conversación con personajes como un juego.",
+          "mini_headline": "El chat con IA también es juego",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/ogp_f/1226839.png"
+                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
               },
               {
                 "t": "p",
-                "x": "Pirate PR, que se dedica al marketing de juegos independientes, expresó en X el 4 de diciembre de 2026 sus dudas sobre la muestra de juegos indie \"sin IA generativa\" \"Games without AI showcase\", organizada por Dev Land Marketing, y cuestionó que la empresa que la gestiona haga un uso intensivo de la IA generativa."
+                "x": "Uno de los cambios más visibles este año en los eventos de videojuegos y subcultura de Corea es el auge de los servicios de chatbots de IA. Después de que Crack llamara la atención en G-STAR 2026, en AGF 2026 recibieron juntos al público BabeChat, que montó stand por 2 años consecutivos, y Zenit, conocido por el meme \"ahí revienta y te mueres\"."
+              },
+              {
+                "t": "p",
+                "x": "Sobre por qué los chatbots de IA se suman a los eventos de subcultura, ambas empresas respondieron al unísono que \"el chat con IA también puede verse ya como parte de los videojuegos\". Si el videojuego es un entretenimiento integral que combina música, gráficos, historia y experiencia, explican, el chat con IA ya no es muy distinto."
+              },
+              {
+                "t": "p",
+                "x": "De hecho, BabeChat, además de su chat de estilo novela visual y los productos de su propia IP, llamó la atención en esta edición con personajes de chica conejita inspirados en la revista masculina Maxim. Zenit, que acudió por primera vez a AGF este año, también atrajo a muchos visitantes con música y productos basados en su propia IP."
+              },
+              {
+                "t": "p",
+                "x": "Recogemos en fotos el ambiente de los dos stands de chatbots de IA, que ya han entrado de lleno en el terreno de los videojuegos."
               },
               {
                 "t": "img",
-                "src": "https://www.gamespark.jp/imgs/zoom/1226838.png"
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
               },
               {
-                "t": "p",
-                "x": "\"Games without AI showcase\" es una muestra de juegos indie que se celebra desde el 25 de noviembre, hora local, con el objetivo declarado de \"celebrar la creatividad humana y apoyar a los desarrolladores independientes\". Hasta el 6 de diciembre se desarrolla en Steam un evento de terceros organizado por la muestra. La condición para participar es no usar arte, música ni voces creados con IA generativa."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
               },
               {
-                "t": "p",
-                "x": "Desde el anuncio no dejaron de llegar objeciones del tipo \"¿no se incluye en las condiciones el código generado con IA generativa?\", y el sitio oficial indica: \"Si un desarrollador admite públicamente que su código fue generado por IA, no se aceptará su candidatura, pero no podemos investigar más allá\"."
-              },
-              {
-                "t": "p",
-                "x": "Ahora se suma la nueva acusación de Pirate PR de que la organización de la muestra (a título individual, según el sitio oficial) usa abiertamente IA generativa. Las imágenes señaladas parecen haber sido eliminadas de la cuenta de X de la organización, pero muchas personas parecieron recelar de una postura que proclama \"sin IA generativa\" mientras \"la organización utiliza IA generativa\"."
+                "t": "img",
+                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
               }
             ]
           }

@@ -7620,6 +7620,134 @@
           "x": "Googleは文書が拡大告知と同じ日に更新されたことを確認したが、告知そのものはこの変更に明示的に触れていなかった。"
         }
       ]
+    },
+    "marketing/google-aimode-shopping-ad-descriptions": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
+          "cap": "GoogleはAI ModeのShopping広告で特徴を示す一文を試験しているが、自社のAIが書いているかどうかは明かしていない"
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Watchは2026年12月1日、GoogleがAI Mode回答の下部に表示されるShopping広告で、短い商品説明を試験していると報じた。これらのスポンサー付きカードはこれまで基本的な商品情報しか表示していなかったが、一部では価格の下に短い特徴の一文が加わっている。発見者はSearch Engine WatchのSachin Patelとされ、翌日にPPC News Feedが伝えた。"
+        },
+        {
+          "t": "p",
+          "x": "例では、スポンサー付きのシートクッション四件がそれぞれ短い説明付きで表示されているが、説明文が付くのは一部の広告に限られる。Googleはコメントしていない。報道は、この文言がGoogleのAIによって書かれたものか、フィードのdescriptionやproduct highlight属性など小売業者自身の商品データから取られたものかを明らかにしていない。対象範囲、市場、デバイス、広告主側の制御は不明だ。"
+        },
+        {
+          "t": "p",
+          "x": "GoogleのドキュメントがShopping向けテキストの経路として挙げるもののうち、Google自身が生成する文言はAI Maxのテキストカスタマイズだけで、そのヘルプページはページ下部のカードの説明文に触れていない。今回のテストは、Searchテキスト広告でのAI-generatedな要約（2026年7月1日）、通常の検索結果のShopping広告でのAI-generatedな説明文（2026年7月30日）、そして8月から11月にかけての複数のAI Mode広告掲載テストに続くものだ。"
+        }
+      ]
+    },
+    "marketing/smart-bidding-closed-deals-marvin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+        },
+        {
+          "t": "p",
+          "x": "Google Ads LiaisonのGinny Marvinによると、Google Adsは月に10件しか成約がない企業でも、成約データをSmart Biddingに活用できる。キャンペーンは相談予約など手前の段階に向けて入札しつつ、それらの売上を二次コンバージョンとして計測できる。Marvinは12月2日号のAds Decodedでこの例を紹介した。"
+        },
+        {
+          "t": "p",
+          "x": "Googleは通常、入札対象とするアクションについて、過去30日間にアカウント全体で15件以上のコンバージョンを推奨しており、理想は広告クリックから七日以内だ。Marvinの例では、企業は月に10件を成約し、販売までに45日かかるため、相談予約のほうが主要目標として適している可能性がある。同氏は、同じキャンペーンでフォーム送信と相談予約の両方を主要コンバージョンにしないよう注意を促した。"
+        },
+        {
+          "t": "p",
+          "x": "Search Journey Awarenessを使えば、キャンペーンが相談に向けて最適化を続けながら、インポートした売上を入札に活かせる。AI Maxを使うものを含むSearchキャンペーンと、Performance MaxのSearchインベントリが対象で、この方法で使う二次コンバージョンには最低件数の要件がない。「Other」に分類されたアクションは対象外となる。"
+        },
+        {
+          "t": "p",
+          "x": "価値ベースの入札について、Marvinは十分な実績が蓄積されるまでMaximize ConversionsまたはTarget CPAを続けるよう勧めている。「Smart Biddingは渡されたコンバージョン値を事実として扱い、予測スコアが実際の収益を反映しているかどうかを検証できない」"
+        }
+      ]
+    },
+    "marketing/dentsu-gdo-chatgpt-golf-app": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
+          "cap": "Dentsuが顧客向けに初めて手がけたChatGPTプラグインはGolf Digest Onlineのティータイムを探し、予約はGDO上で行う"
+        },
+        {
+          "t": "p",
+          "x": "dentsuグループに属する東京拠点（Tokyo-based）の二社、Dentsu DigitalとDentsu Sokenは2026年12月1日、Golf Digest Online（GDO）のゴルフ場を検索・比較できるChatGPTアプリを開発したと発表した。利用者が普段の会話で日付、時間、エリアを伝えると、ChatGPTはGDOのコース検索APIに接続されたMCPサーバーを通じてGDOの検索ツールを呼び出す。"
+        },
+        {
+          "t": "p",
+          "x": "空き枠のあるゴルフ場は、コース詳細、料金、評価、特徴を示すカードで表示され、地図ビューも用意される。ゴルフ場を選ぶとGDOの予約ページが開く。予約自体がChatGPT内で行われることはなく、ChatGPTが担うのは検索と比較だ。"
+        },
+        {
+          "t": "p",
+          "x": "Dentsu Digitalは企画と会話体験の設計を、Dentsu Sokenはシステムアーキテクチャ、アプリ開発、データ連携、セキュリティ、クラウド基盤を担当した。リリースはこのツールを、アプリを束ねるためのOpenAIのパッケージ用語であるプラグイン内のアプリと呼んでいる。提供開始日、利用状況、予約数は公表されていない。"
+        }
+      ]
+    },
+    "marketing/retailer-ai-shopping-assistants-funnel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
+          "cap": "Ivy Liu"
+        },
+        {
+          "t": "p",
+          "x": "Target、Sephora、Instacartなどの小売企業はこの数か月、アプリ内で使う対話型のAIショッピングアシスタントを相次いで投入してきた。ChatGPT、Gemini、AI Overviewsが検索と買い物のあり方を大きく変えたためだ。さらにMetaのMuseやOpenAIのDotsは、買い物客に代わって取引までこなせるパーソナルショッピングエージェントとして位置づけられている。"
+        },
+        {
+          "t": "p",
+          "x": "「購買ファネルは自社が所有する環境の外へ移りつつあると考えている」と、Forrester ResearchのプリンシパルアナリストEmily Pfeifferは語った。IABによると、広告主の78%が、AIチャットによる商品発見のせいで、発見から購入までをつなげて把握する力が損なわれたと答えている。"
+        },
+        {
+          "t": "p",
+          "x": "Targetは10月にAsk Targetを開始し、CEOのMichael Fiddelkeは、利用者の購入率がほかの買い物客の約二倍だと述べた。InstacartにはClementine、WalmartにはSparky、Home DepotにはAsk Magic Apron、Lowe’sにはMylowがあり、AmazonのRufusはAlexa+と統合されてAlexa for Shoppingとなった。"
+        },
+        {
+          "t": "p",
+          "x": "SparkyとAlexa for Shoppingはチャットボット内に広告を導入し、InstacartはClementine内でスポンサー商品のテストを始めている。ある代理店のコマース担当幹部は「単に[広告]枠が増えただけだ」と話した。"
+        }
+      ]
+    },
+    "marketing/naver-aitab-shopping-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+          "cap": "AIタブ広告の例。[写真=Naver Ads画面キャプチャ]"
+        },
+        {
+          "t": "p",
+          "x": "Naverが対話型人工知能(AI)検索サービス「AIタブ」にショッピング広告を表示する。要約型検索サービス「AIブリーフィング」に続く2番目のAI広告枠で、AIの収益化を加速させる動きとみられる。"
+        },
+        {
+          "t": "p",
+          "x": "5日の業界情報によると、Naverは14日から来月25日までの約6週間、AIタブ内でショッピング広告の表示テストを行う。Naverのさまざまな面に広告を自動表示するAI広告商品「アドブースト(ADVoost)ショッピング」にAIタブを加えた。"
+        },
+        {
+          "t": "p",
+          "x": "広告は、AIが利用者の質問と回答の文脈を分析し、関連性の高い広告商品を選ぶ仕組みだ。たとえば利用者がAIタブで冬の通勤用ダウンジャケットを検索すると、AIが保温性や価格などの条件に合う商品をカード形式で表示する。商品カードには広告であることを明記する。"
+        },
+        {
+          "t": "p",
+          "x": "NaverがAI検索広告を広げる背景には、AI検索利用者の増加と高い広告効率がある。6月に公開されたAIタブは、8月初め時点で月間アクティブユーザー数(MAU)が1000万人を突破した。Naverが先月公開したアンケート結果によると、AIタブ利用者の53.5%が、回答をきっかけに実際の購入・予約・訪問につながった経験があると答えた。"
+        },
+        {
+          "t": "p",
+          "x": "最初のAI広告である「AIブリーフィング広告」も成果を上げている。会社の説明によると、8月初め時点でAIブリーフィング広告の初期クリック率は従来の検索広告より30%以上、購入転換率は3倍以上高かった。"
+        },
+        {
+          "t": "p",
+          "x": "GoogleもAI検索広告を本格化させている。AI要約サービス「AI Overview」に続き、対話型検索サービス「AI Mode」に広告を導入した。10月にはオーストラリア・カナダ・インドなど10カ国にAI Mode広告を広げ、米国では利用者が追加の質問をする過程でも広告を表示し始めた。"
+        },
+        {
+          "t": "p",
+          "x": "Naverの関係者は「AI対話型検索の広がりに伴う利用者の商品探索・購入方法の変化に合わせ、AIタブでもショッピング関連の回答に、利用者の質問と回答の文脈に合う広告を表示するテストを行うことにした」とし、「利用者は自分の探索意図と関連性の高い商品情報を追加で確認でき、広告主は文脈に合った新たな広告戦略を得て、潜在顧客との接点を広げられるだろう」と述べた。"
+        }
+      ]
     }
   }
 }

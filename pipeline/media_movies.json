@@ -1,7 +1,31 @@
-{"date":"2026-12-06","section":"movies","media":[
-{"id":"movies-video-reangle-tools","type":"video","src":"pipeline/media/movies-video-reangle-tools.mp4","poster":"pipeline/media/movies-video-reangle-tools.jpg"},
-{"id":"dashverse-manto-emmay-slate","type":"image","src":"pipeline/media/dashverse-manto-emmay-slate.jpg"},
-{"id":"gossip-goblin-gods-theatrical","type":"image","src":"pipeline/media/gossip-goblin-gods-theatrical.jpg"},
-{"id":"busan-aiff-amateur-creators","type":"image","src":"pipeline/media/busan-aiff-amateur-creators.jpg"},
-{"id":"runway-any-angle-capture","type":"video","src":"pipeline/media/runway-any-angle-capture.mp4","poster":"pipeline/media/runway-any-angle-capture.jpg"}
-]}
+{
+  "date": "2026-12-07",
+  "section": "movies",
+  "media": [
+    {
+      "id": "avte-ai-translation-copyright",
+      "type": "image",
+      "src": "pipeline/media/avte-ai-translation-copyright.png"
+    },
+    {
+      "id": "hudson-ai-dubbing-qc",
+      "type": "image",
+      "src": "pipeline/media/hudson-ai-dubbing-qc.png"
+    },
+    {
+      "id": "yna-ai-regional-broadcast-awards",
+      "type": "image",
+      "src": "pipeline/media/yna-ai-regional-broadcast-awards.jpg"
+    },
+    {
+      "id": "hallmark-disney-ai-allegation",
+      "type": "image",
+      "src": "pipeline/media/hallmark-disney-ai-allegation.jpg"
+    },
+    {
+      "id": "koreatimes-shortfilm-ai-workflows",
+      "type": "image",
+      "src": "pipeline/media/koreatimes-shortfilm-ai-workflows.png"
+    }
+  ]
+}

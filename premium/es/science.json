@@ -13733,6 +13733,125 @@
           "x": "Los hallazgos muestran que los MLLMs convergen hacia un esquema de representación de la emoción abstracta biológicamente plausible y alineado con el cerebro, lo que establece un marco para la inteligencia social artificial."
         }
       ]
+    },
+    "science/nmi-multi-llm-semantic-collapse": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+          "cap": "Fig. 1: Los sistemas de tres LLM muestran una explosión léxica y un colapso semántico en simulaciones abiertas prolongadas."
+        },
+        {
+          "t": "p",
+          "x": "Si las máquinas pueden originar contenido nuevo se ha debatido durante casi dos siglos, desde la afirmación de Lovelace de que ninguna máquina puede “originar nada” hasta la pregunta de Turing sobre si una máquina puede amplificar ideas traídas desde fuera. Los sistemas de múltiples grandes modelos de lenguaje (LLMs) que interactúan entre sí, cada vez más usados para la generación autónoma, reabren empíricamente esta cuestión."
+        },
+        {
+          "t": "p",
+          "x": "Aquí mostramos que estos sistemas presentan un colapso semántico, que se manifiesta en una convergencia sistemática de las representaciones semánticas pese a la aparente variación léxica, sin reentrenamiento ni actualización de pesos. El patrón se mantiene en distintas familias de modelos y a lo largo de 200 a 1.000 rondas. Las 13 implementaciones de intervención probadas, que abarcan parámetros de decodificación, diseño de prompts, composición de agentes, ingeniería de activaciones y aprendizaje por refuerzo, no restauraron de forma fiable la diversidad semántica."
+        },
+        {
+          "t": "p",
+          "x": "Los análisis mecanicistas sugieren que el colapso semántico no se debe únicamente a los sesgos de alineación o de conformidad examinados aquí, sino que es coherente con propiedades intrínsecas de la generación autorregresiva. Nuestros resultados apuntan a limitaciones persistentes en la capacidad de los sistemas de múltiples grandes modelos de lenguaje para sostener una exploración abierta en entornos de bucle cerrado."
+        }
+      ]
+    },
+    "science/eurac-europe-snow-600yr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Científicos de Eurac Research combinaron datos de reanálisis climático con aprendizaje automático para reconstruir la cubierta de nieve europea de 1421 a 2008, unos seis siglos. El estudio se publica en Communications Earth & Environment."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+          "cap": "Mapas de cubierta de nieve de enero de 1709, un invierno muy duro, y de enero de 2007, un año con un grave déficit de nieve. Crédito: Eurac Research / Claudia Notarnicola"
+        },
+        {
+          "t": "p",
+          "x": "La extensión de la nieve disminuyó hasta un 20% en diciembre y enero y hasta un 30% en abril y mayo, sobre todo en latitudes por encima de 50°N, mientras que febrero y marzo se mantuvieron relativamente estables. El descenso comenzó hacia mediados del siglo XIX (mid-19th century), muy probablemente en torno a 1848 (rango plausible: 1822–1874)."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+          "cap": "Cubierta de nieve por estación: sin una tendencia clara antes de mediados del siglo XIX y con un descenso significativo después. Crédito: Eurac Research / Claudia Notarnicola"
+        },
+        {
+          "t": "p",
+          "x": "El principal factor es el aumento de las temperaturas, que convierte la nieve en lluvia; la menor precipitación también contribuyó, sobre todo en el Mediterráneo y Escandinavia. El modelo se validó con mediciones en tierra, datos satelitales y fuentes indirectas como registros históricos, arte y anillos de los árboles."
+        }
+      ]
+    },
+    "science/aps-blood-plasma-ir-fingerprint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+          "cap": "Sin células. El plasma sanguíneo (amarillo) es lo que queda cuando se eliminan las células de la sangre completa mediante centrifugación."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores han demostrado que el espectro infrarrojo del plasma sanguíneo contiene información suficiente para identificar a un solo individuo entre muchos. Los estudios anteriores incluían menos de 50 sujetos; el nuevo trabajo abarca miles de participantes."
+        },
+        {
+          "t": "p",
+          "x": "Kosmas Kepesidis, de la Universidad de Múnich, y su equipo analizaron muestras de sangre de 4704 adultos húngaros en cinco visitas consecutivas a lo largo de unos 18 meses, procedentes del estudio Health for Hungary–Hungary for Health. Cada muestra se sometió a 27 análisis de sangre estándar y se registró su espectro de absorción infrarroja. El índice de individualidad promedió 0.549 en las frecuencias infrarrojas frente a 0.466 en las 27 pruebas clínicas."
+        },
+        {
+          "t": "img",
+          "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+          "cap": "Firma biomolecular. Los espectros infrarrojos de la sangre humana contienen señales de un gran número de biomoléculas, como el ácido láctico."
+        },
+        {
+          "t": "p",
+          "x": "Con aprendizaje automático y teoría de la información, entrenando con las cuatro primeras visitas de cada persona y evaluando con la quinta, los perfiles infrarrojos superaron a los análisis de sangre estándar cuando el grupo pasó de unos pocos cientos de personas. Para 4500 personas, las pruebas clínicas alcanzaron un 64% de precisión, la huella infrarroja casi un 73%, y la combinación de ambas elevó la precisión por encima del 90%. El equipo se orienta ahora hacia marcadores de enfermedades en fase temprana."
+        }
+      ]
+    },
+    "science/vib-kuleuven-nonalcoholic-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+          "cap": "Crédito: Unsplash/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "Un equipo dirigido por el profesor Kevin Verstrepen, de VIB y KU Leuven, utilizó IA para encontrar compuestos que hacen que las bebidas sin alcohol sepan más a las reales. El estudio, cuyo primer autor es Michiel Schreurs, se publica en Nature Communications."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores analizaron 174 cervezas comerciales de 12 estilos, entre ellas 38 cervezas sin alcohol, y midieron 224 parámetros químicos por cerveza mientras catadores entrenados evaluaban más de 80 aspectos del sabor. El aprendizaje automático vinculó el glicerol y la dextrina con el cuerpo y la sensación en boca; la piperina y el ácido nicotínico podrían ayudar a recrear parte de la sensación de calor del etanol, y el sulfuro de dimetilo contribuyó a la impresión alcohólica en concentraciones bajas."
+        },
+        {
+          "t": "p",
+          "x": "\"Los modelos de IA no señalaron un único sustituto mágico del alcohol\", afirma Schreurs. Las mezclas funcionaron mejor que los compuestos aislados, y los catadores a veces confundieron bebidas sin alcohol con bebidas alcohólicas. Una mezcla para gin tonic sin alcohol aumentó la impresión alcohólica y la sensación de calor y mejoró la valoración general. Cada bebida necesita su propia formulación; el objetivo es recrear señales sensoriales, no la intoxicación."
+        }
+      ]
+    },
+    "science/openai-poincare-4d": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+          "cap": "Un modelo de inteligencia artificial de OpenAI construyó infinitos espacios 4D que no pueden transformarse unos en otros sin que aparezca ningún pliegue"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI anunció el 4 de diciembre que había demostrado que la conjetura de Poincaré generalizada es falsa. Afirma haber mostrado que existen infinitas formas distintas de que exista una esfera de cuatro dimensiones: su modelo de AI construyó infinitos espacios 4D que, aunque tienen forma esférica, no pueden transformarse unos en otros sin que aparezca algún pliegue. Si se confirma, la demostración cerraría una saga de más de un siglo."
+        },
+        {
+          "t": "p",
+          "x": "Los resultados se publicaron en seis manuscritos, con un preprint principal en alphaXiv, y aún no se han verificado de forma independiente. «Apenas hemos empezado a mirar los detalles», dice Paul Wedrich, de la University of Hamburg, que añade que una de las construcciones parece haber sido verificada en el lenguaje formal Lean."
+        },
+        {
+          "t": "p",
+          "x": "Uno de los artículos construye una familia infinita de espacios, demuestra que cada uno puede transformarse en una esfera 4D estándar y luego usa la homología de Khovanov para mostrar que no son esferas ordinarias. Ciprian Manolescu, de Stanford, dice estar «entusiasmado» con las nuevas ideas. Nature ha sabido que Levent Alpöge, matemático de Anthropic, obtuvo resultados similares, pero optó por no publicarlos en línea."
+        }
+      ]
     }
   }
 }

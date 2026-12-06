@@ -1,197 +1,143 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "medicine",
   "cards": [
     {
-      "id": "swog-ai-bladder-recurrence",
+      "id": "mda-leukolens-apl",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 병리 점수가\n방광암 재발 짚는다",
-      "body": "SWOG S1602에서 병리 AI 점수가 BCG 후 고등급 재발 위험을 가려냈다.",
-      "mini_headline": "AI, 방광암 재발 짚다",
+      "headline": "MD Anderson AI\n혈액 도말로 APL 포착",
+      "body": "MDA-LeukoLens는 113,236개 이미지로 배워 317건에서 검증됐다.",
+      "mini_headline": "혈액 도말에서 APL 찾는 AI",
       "tool": "Medicine",
-      "source": "OncLive",
-      "url": "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602",
+      "source": "npj Precision Oncology",
+      "url": "https://www.nature.com/articles/s41698-026-01766-7",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-            "cap": "Credit: Suriyo - stock.adobe.com"
+            "t": "p",
+            "x": "급성 전골수구성 백혈병(APL)은 제때 진단하면 완치 가능성이 높지만, 늦게 발견하면 생명을 위협하는 응고병증과 조기 사망으로 이어지기도 한다. MD Anderson 연구진은 말초혈액 도말 이미지와 검사 데이터로 비정상 전골수구(AP)를 빠르게 찾아 후속 세포형태 평가를 돕는 인공지능(AI) 말초혈액 분석 플랫폼 MDA-LeukoLens를 개발했다."
           },
           {
             "t": "p",
-            "x": "제27회 비뇨기종양학회(Society of Urologic Oncology, SUO) 연례회의에서 3상 SWOG S1602 시험의 바이오마커 분석 결과가 나왔다. 치료 전 H&E 염색 슬라이드에서 뽑아낸 고정형 전산 조직학 인공지능(CHAI) 바이오마커는 BCG 치료를 받은 BCG-naive(BCG 치료 경험 없음) 고등급 비근침윤성 방광암 환자의 고등급 재발까지 걸린 시간과 독립적으로 연관됐다."
+            "x": "시스템은 딥러닝 형태 평가에 임상·검사 지표를 결합했고 전문가가 주석을 단 단일세포 이미지 113,236개로 만들어졌다. 검증에는 여섯 개 기관의 317건과, 새로 APL 진단을 받은 환자 34명으로 꾸린 모의 임상 배치 코호트가 쓰였다."
           },
           {
             "t": "p",
-            "x": "바이오마커 코호트(n = 676)에서 CHAI 상태가 상승한 환자(n = 122)는 고등급 재발까지 걸린 시간이 더 짧았다(HR, 1.60; P = .01). 3년 고등급 무재발 생존율은 CHAI 상승군 68%, 비상승군 77%였다. 연속형 점수가 0.1점 오를 때마다 HR은 1.10이었다."
-          },
-          {
-            "t": "p",
-            "x": "CHAI 플랫폼은 범암종 파운데이션 모델로, 일상 진료에서 만드는 H&E 슬라이드에서 측정값을 뽑아낸다. 슬라이드 채점은 Valar Labs가 결과를 모르는 상태로 맡았다. 이미지만 쓴 버전도 점수 성능이 비슷했고, 병리 판정이 일치한 환자(n = 575)에서는 3년 생존율이 66% 대 80%로 갈렸다(HR, 1.89)."
-          },
-          {
-            "t": "p",
-            "x": "발표자 Mary Elizabeth Westerman, MD는 BCG 치료 후에도 환자의 35%에서 40%가 재발하는데 현재 가이드라인이 권하는 바이오마커는 없다고 지적했다. 연구진은 바이오마커에 따라 치료를 정하는 전략을 전향적 시험에서 평가할 근거가 이번 결과로 마련됐다고 밝혔다."
+            "x": "MDA-LeukoLens는 혈중 APs 검출 민감도가 높았고, 형태학적 특징과 검사 특징을 함께 넣자 진단 성능이 더 올라갔다. 저자들은 AI 보조(AI-assisted) 말초혈액 분석이 다양한 임상 환경에서 APL을 더 일찍 잡아내는 빠르고 최소 침습적이며 확장 가능한 접근법이라는 점을 이번 결과가 뒷받침한다고 말한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI pathology score flags\nbladder cancer recurrence",
-          "body": "A locked AI score from routine pathology slides flagged higher high-grade recurrence risk after BCG in SWOG S1602.",
-          "mini_headline": "AI flags bladder\ncancer recurrence",
+          "headline": "MD Anderson AI spots APL\nin peripheral blood smears",
+          "body": "MDA-LeukoLens, trained on 113,236 single-cell images, was validated on 317 cases from six institutions.",
+          "mini_headline": "AI spots APL in blood smears",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-                "cap": "Credit: Suriyo - stock.adobe.com"
+                "t": "p",
+                "x": "Acute promyelocytic leukemia (APL) is highly curable when diagnosed promptly, but delayed recognition can lead to life-threatening coagulopathy and early mortality. MD Anderson researchers developed MDA-LeukoLens, an artificial intelligence (AI)-enhanced peripheral blood analysis platform for rapid abnormal promyelocyte (AP) detection and follow-up cytomorphologic assessment using peripheral blood smear images and laboratory data."
               },
               {
                 "t": "p",
-                "x": "A locked computational histology artificial intelligence (CHAI) biomarker derived from pretreatment H&E–stained slides was independently associated with time to high-grade recurrence in patients with BCG-naive, high-grade non–muscle-invasive bladder cancer treated with BCG, according to a biomarker analysis of the phase 3 SWOG S1602 trial presented at the 27th Annual Meeting of the Society of Urologic Oncology (SUO)."
+                "x": "The system integrates deep-learning-based morphologic assessment with clinical and laboratory parameters and was developed using 113,236 expert-annotated single-cell images. Validation included 317 cases from six institutions and a simulated clinical deployment cohort of 34 newly diagnosed APL patients."
               },
               {
                 "t": "p",
-                "x": "In the biomarker cohort (n = 676), patients with elevated CHAI status (n = 122) had a shorter time to high-grade recurrence (HR, 1.60; P = .01). The 3-year high-grade recurrence-free survival rate was 68% with elevated CHAI status versus 77% without. Each 0.1-point increase in the continuous score corresponded to an HR of 1.10."
-              },
-              {
-                "t": "p",
-                "x": "The CHAI platform uses a pan-cancer foundation model to extract measurements from routine H&E slides. Slides were scored by Valar Labs, blinded to outcomes. An image-only version of the score performed similarly, and in patients with concordant pathology (n = 575) the 3-year rate was 66% versus 80% (HR, 1.89)."
-              },
-              {
-                "t": "p",
-                "x": "Presenter Mary Elizabeth Westerman, MD, noted that 35% to 40% of patients recur after BCG and no biomarkers are currently guideline recommended. The investigators said the findings support evaluating biomarker-driven treatment strategies in prospective trials."
+                "x": "MDA-LeukoLens demonstrated high sensitivity for detecting circulating APs, and integration of morphologic and laboratory features further improved diagnostic performance. The authors say the findings support AI-assisted peripheral blood analysis as a rapid, minimally invasive, and scalable approach to accelerate APL recognition across diverse clinical settings."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 병리 점수가\n방광암 재발 짚는다",
-          "body": "SWOG S1602에서 병리 AI 점수가 BCG 후 고등급 재발 위험을 가려냈다.",
-          "mini_headline": "AI, 방광암 재발 짚다",
+          "headline": "MD Anderson AI\n혈액 도말로 APL 포착",
+          "body": "MDA-LeukoLens는 113,236개 이미지로 배워 317건에서 검증됐다.",
+          "mini_headline": "혈액 도말에서 APL 찾는 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-                "cap": "Credit: Suriyo - stock.adobe.com"
+                "t": "p",
+                "x": "급성 전골수구성 백혈병(APL)은 제때 진단하면 완치 가능성이 높지만, 늦게 발견하면 생명을 위협하는 응고병증과 조기 사망으로 이어지기도 한다. MD Anderson 연구진은 말초혈액 도말 이미지와 검사 데이터로 비정상 전골수구(AP)를 빠르게 찾아 후속 세포형태 평가를 돕는 인공지능(AI) 말초혈액 분석 플랫폼 MDA-LeukoLens를 개발했다."
               },
               {
                 "t": "p",
-                "x": "제27회 비뇨기종양학회(Society of Urologic Oncology, SUO) 연례회의에서 3상 SWOG S1602 시험의 바이오마커 분석 결과가 나왔다. 치료 전 H&E 염색 슬라이드에서 뽑아낸 고정형 전산 조직학 인공지능(CHAI) 바이오마커는 BCG 치료를 받은 BCG-naive(BCG 치료 경험 없음) 고등급 비근침윤성 방광암 환자의 고등급 재발까지 걸린 시간과 독립적으로 연관됐다."
+                "x": "시스템은 딥러닝 형태 평가에 임상·검사 지표를 결합했고 전문가가 주석을 단 단일세포 이미지 113,236개로 만들어졌다. 검증에는 여섯 개 기관의 317건과, 새로 APL 진단을 받은 환자 34명으로 꾸린 모의 임상 배치 코호트가 쓰였다."
               },
               {
                 "t": "p",
-                "x": "바이오마커 코호트(n = 676)에서 CHAI 상태가 상승한 환자(n = 122)는 고등급 재발까지 걸린 시간이 더 짧았다(HR, 1.60; P = .01). 3년 고등급 무재발 생존율은 CHAI 상승군 68%, 비상승군 77%였다. 연속형 점수가 0.1점 오를 때마다 HR은 1.10이었다."
-              },
-              {
-                "t": "p",
-                "x": "CHAI 플랫폼은 범암종 파운데이션 모델로, 일상 진료에서 만드는 H&E 슬라이드에서 측정값을 뽑아낸다. 슬라이드 채점은 Valar Labs가 결과를 모르는 상태로 맡았다. 이미지만 쓴 버전도 점수 성능이 비슷했고, 병리 판정이 일치한 환자(n = 575)에서는 3년 생존율이 66% 대 80%로 갈렸다(HR, 1.89)."
-              },
-              {
-                "t": "p",
-                "x": "발표자 Mary Elizabeth Westerman, MD는 BCG 치료 후에도 환자의 35%에서 40%가 재발하는데 현재 가이드라인이 권하는 바이오마커는 없다고 지적했다. 연구진은 바이오마커에 따라 치료를 정하는 전략을 전향적 시험에서 평가할 근거가 이번 결과로 마련됐다고 밝혔다."
+                "x": "MDA-LeukoLens는 혈중 APs 검출 민감도가 높았고, 형태학적 특징과 검사 특징을 함께 넣자 진단 성능이 더 올라갔다. 저자들은 AI 보조(AI-assisted) 말초혈액 분석이 다양한 임상 환경에서 APL을 더 일찍 잡아내는 빠르고 최소 침습적이며 확장 가능한 접근법이라는 점을 이번 결과가 뒷받침한다고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI病理スコアが\n膀胱がん再発を察知",
-          "body": "SWOG S1602で病理スライドのAIスコアがBCG後の高悪性度再発リスク上昇を示した。",
-          "mini_headline": "AIが膀胱がん再発を察知",
+          "headline": "MD AndersonのAI\n末梢血塗抹でAPLを検出",
+          "body": "MDA-LeukoLensは113,236枚の画像で学習し、六施設の317例で検証された。",
+          "mini_headline": "血液塗抹でAPLを見つけるAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-                "cap": "Credit: Suriyo - stock.adobe.com"
+                "t": "p",
+                "x": "急性前骨髄球性白血病（APL）は迅速に診断されれば治癒の見込みが高いが、認識が遅れると命に関わる凝固障害や早期死亡につながりうる。MD Andersonの研究チームは、末梢血塗抹画像と検査データを用いて異常前骨髄球（AP）を迅速に検出し、その後の細胞形態評価を行う人工知能（AI）強化型の末梢血解析プラットフォーム「MDA-LeukoLens」を開発した。"
               },
               {
                 "t": "p",
-                "x": "第27回泌尿器腫瘍学会(Society of Urologic Oncology、SUO)年次総会で発表された第3相SWOG S1602試験のバイオマーカー解析によると、治療前のH&E染色スライドから導いた固定版の計算組織学人工知能(CHAI)バイオマーカーは、BCG治療を受けたBCG-naive(BCG未治療)の高悪性度筋層非浸潤性膀胱がん患者において、高悪性度再発までの期間と独立して関連していた。"
+                "x": "このシステムは深層学習に基づく形態評価と臨床・検査パラメータを統合したもので、専門家が注釈を付けた113,236枚の単一細胞画像を用いて開発された。検証には六つの施設の317例と、新たにAPLと診断された患者34人による模擬臨床導入コホートが含まれた。"
               },
               {
                 "t": "p",
-                "x": "バイオマーカーコホート(n = 676)では、CHAI状態が上昇した患者(n = 122)で高悪性度再発までの期間が短かった(HR, 1.60; P = .01)。3年高悪性度無再発生存率はCHAI上昇群で68%、非上昇群で77%だった。連続スコアが0.1ポイント上がるごとのHRは1.10だった。"
-              },
-              {
-                "t": "p",
-                "x": "CHAIプラットフォームは汎がん基盤モデルを用い、通常のH&Eスライドから計測値を抽出する。スライドのスコアリングは、転帰を伏せた状態でValar Labsが行った。画像のみのスコアも同様の性能を示し、病理所見が一致した患者(n = 575)では3年率が66%対80%だった(HR, 1.89)。"
-              },
-              {
-                "t": "p",
-                "x": "発表者のMary Elizabeth Westerman, MDは、BCG後に患者の35%から40%が再発する一方、現在ガイドラインで推奨されるバイオマーカーはないと指摘した。研究者らは、今回の結果がバイオマーカーに基づく治療戦略を前向き試験で評価することを支持するとしている。"
+                "x": "MDA-LeukoLensは循環血中のAPsの検出で高い感度を示し、形態と検査の特徴を統合すると診断性能はさらに向上した。著者らは、この結果がAI支援（AI-assisted）の末梢血解析を、多様な臨床現場でAPLの認識を早める迅速・低侵襲かつ拡張性の高い手法として支持するものだとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI病理评分\n提示膀胱癌复发",
-          "body": "在SWOG S1602中，常规病理切片AI评分提示BCG后高级别复发风险更高。",
-          "mini_headline": "AI提示膀胱癌复发",
+          "headline": "MD Anderson AI\n在外周血涂片中识别APL",
+          "body": "MDA-LeukoLens用113,236张单细胞图像训练，在六家机构317例中验证。",
+          "mini_headline": "AI从血涂片识别APL",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-                "cap": "Credit: Suriyo - stock.adobe.com"
+                "t": "p",
+                "x": "急性早幼粒细胞白血病（APL）若能及时诊断，治愈率很高，但识别延迟可能导致危及生命的凝血障碍和早期死亡。MD Anderson的研究人员开发了MDA-LeukoLens，这是一个人工智能（AI）增强的外周血分析平台，可利用外周血涂片图像和实验室数据快速检测异常早幼粒细胞（AP），并进行后续细胞形态学评估。"
               },
               {
                 "t": "p",
-                "x": "根据在第27届泌尿肿瘤学会(Society of Urologic Oncology，SUO)年会上公布的3期SWOG S1602试验生物标志物分析，一种基于治疗前H&E染色切片、已锁定的计算组织学人工智能(CHAI)生物标志物，与接受BCG治疗的BCG-naive(未经BCG治疗)高级别非肌层浸润性膀胱癌患者的高级别复发时间独立相关。"
+                "x": "该系统将基于深度学习的形态学评估与临床及实验室参数相结合，开发时使用了113,236张经专家标注的单细胞图像。验证涵盖来自六家机构的317个病例，以及由34名新诊断APL患者组成的模拟临床部署队列。"
               },
               {
                 "t": "p",
-                "x": "在生物标志物队列(n = 676)中，CHAI状态升高的患者(n = 122)高级别复发时间更短(HR, 1.60; P = .01)。CHAI状态升高者的3年高级别无复发生存率为68%，未升高者为77%。连续评分每增加0.1分，对应的HR为1.10。"
-              },
-              {
-                "t": "p",
-                "x": "CHAI平台使用泛癌基础模型，从常规H&E切片中提取测量值。切片由Valar Labs在不知晓结局的情况下评分。仅基于图像的评分版本表现相近；在病理结果一致的患者(n = 575)中，3年率为66%对80%(HR, 1.89)。"
-              },
-              {
-                "t": "p",
-                "x": "报告人Mary Elizabeth Westerman, MD指出，35%至40%的患者在BCG治疗后复发，而目前尚无指南推荐的生物标志物。研究者表示，这些结果支持在前瞻性试验中评估以生物标志物为导向的治疗策略。"
+                "x": "MDA-LeukoLens在检测循环APs方面表现出高灵敏度，整合形态学与实验室特征后诊断性能进一步提升。作者表示，研究结果支持将AI辅助（AI-assisted）外周血分析作为一种快速、微创且可扩展的方法，在不同临床环境中加快APL的识别。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una puntuación de AI anticipa\nrecaídas del cáncer de vejiga",
-          "body": "En SWOG S1602, una puntuación de AI sobre láminas de patología señaló más riesgo de recaída de alto grado tras BCG.",
-          "mini_headline": "La AI señala recaídas de cáncer de vejiga",
+          "headline": "Una AI de MD Anderson detecta\nAPL en frotis de sangre",
+          "body": "MDA-LeukoLens, entrenado con 113,236 imágenes de células individuales, se validó con 317 casos de seis instituciones.",
+          "mini_headline": "Una AI detecta APL en frotis de sangre",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-                "cap": "Credit: Suriyo - stock.adobe.com"
+                "t": "p",
+                "x": "La leucemia promielocítica aguda (APL) tiene una alta tasa de curación cuando se diagnostica a tiempo, pero un reconocimiento tardío puede provocar una coagulopatía potencialmente mortal y muerte temprana. Investigadores de MD Anderson desarrollaron MDA-LeukoLens, una plataforma de análisis de sangre periférica potenciada por inteligencia artificial (AI) para la detección rápida de promielocitos anómalos (AP) y la evaluación citomorfológica de seguimiento a partir de imágenes de frotis de sangre periférica y datos de laboratorio."
               },
               {
                 "t": "p",
-                "x": "Un biomarcador bloqueado de inteligencia artificial de histología computacional (CHAI), derivado de láminas teñidas con H&E antes del tratamiento, se asoció de forma independiente con el tiempo hasta la recurrencia de alto grado en pacientes BCG-naive con cáncer de vejiga no músculo-invasivo de alto grado tratados con BCG, según un análisis de biomarcadores del ensayo de fase 3 SWOG S1602 presentado en la 27.ª Reunión Anual de la Society of Urologic Oncology (SUO)."
+                "x": "El sistema integra una evaluación morfológica basada en aprendizaje profundo con parámetros clínicos y de laboratorio, y se desarrolló con 113,236 imágenes de células individuales anotadas por expertos. La validación incluyó 317 casos de seis instituciones y una cohorte de despliegue clínico simulado de 34 pacientes con APL recién diagnosticada."
               },
               {
                 "t": "p",
-                "x": "En la cohorte de biomarcadores (n = 676), los pacientes con estado CHAI elevado (n = 122) tuvieron un tiempo más corto hasta la recurrencia de alto grado (HR, 1.60; P = .01). La tasa de supervivencia libre de recurrencia de alto grado a 3 años fue del 68% con estado CHAI elevado frente al 77% sin él. Cada aumento de 0.1 puntos en la puntuación continua correspondió a un HR de 1.10."
-              },
-              {
-                "t": "p",
-                "x": "La plataforma CHAI usa un modelo fundacional pancáncer para extraer mediciones de láminas rutinarias de H&E. Valar Labs puntuó las láminas sin conocer los desenlaces. Una versión de la puntuación basada solo en imágenes tuvo un rendimiento similar, y en pacientes con patología concordante (n = 575) la tasa a 3 años fue del 66% frente al 80% (HR, 1.89)."
-              },
-              {
-                "t": "p",
-                "x": "La ponente Mary Elizabeth Westerman, MD, señaló que entre el 35% y el 40% de los pacientes recaen tras BCG y que actualmente ninguna guía recomienda biomarcadores. Los investigadores afirmaron que los hallazgos respaldan evaluar estrategias de tratamiento guiadas por biomarcadores en ensayos prospectivos."
+                "x": "MDA-LeukoLens mostró una alta sensibilidad para detectar APs circulantes, y la integración de rasgos morfológicos y de laboratorio mejoró aún más el rendimiento diagnóstico. Los autores afirman que los resultados respaldan el análisis de sangre periférica asistido por AI (AI-assisted) como un enfoque rápido, mínimamente invasivo y escalable para acelerar el reconocimiento de la APL en entornos clínicos diversos."
               }
             ]
           }
@@ -199,125 +145,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 병리 점수가\n방광암 재발 짚는다",
-          "body": "SWOG S1602에서 병리 AI 점수가 BCG 후 고등급 재발 위험을 짚었다.",
-          "mini_headline": "AI, 방광암 재발 짚다",
+          "headline": "MD Anderson AI\n혈액 도말로 APL 포착",
+          "body": "MDA-LeukoLens는 113,236개 이미지로 학습해 317건에서 검증됐다.",
+          "mini_headline": "혈액 도말에서 APL 찾는 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-                "cap": "Credit: Suriyo - stock.adobe.com"
+                "t": "p",
+                "x": "급성 전골수구성 백혈병(APL)은 제때 진단하면 완치 가능성이 높지만, 발견이 늦어지면 생명을 위협하는 응고병증과 조기 사망으로 이어질 수 있다. MD Anderson 연구진은 말초혈액 도말 이미지와 검사 데이터를 활용해 비정상 전골수구(AP)를 빠르게 찾아내고 후속 세포형태 평가를 돕는 인공지능(AI) 기반 말초혈액 분석 플랫폼 MDA-LeukoLens를 개발했다."
               },
               {
                 "t": "p",
-                "x": "제27회 비뇨기종양학회(Society of Urologic Oncology, SUO) 연례회의에서 발표된 3상 SWOG S1602 시험의 바이오마커 분석에 따르면, 치료 전 H&E 염색 슬라이드에서 도출한 고정형 전산 조직학 인공지능(CHAI) 바이오마커는 BCG 치료를 받은 BCG-naive(BCG 치료 경험 없음) 고등급 비근침윤성 방광암 환자에서 고등급 재발까지 걸린 시간과 독립적으로 연관됐다."
+                "x": "이 시스템은 딥러닝 기반 형태 평가에 임상·검사 지표를 결합했으며, 전문가가 주석을 단 113,236개 단일세포 이미지로 개발됐다. 검증에는 여섯 개 기관의 317건과, 새로 APL 진단을 받은 환자 34명으로 구성한 모의 임상 배치 코호트가 포함됐다."
               },
               {
                 "t": "p",
-                "x": "바이오마커 코호트(n = 676)에서 CHAI 상태가 상승한 환자(n = 122)는 고등급 재발까지 걸린 시간이 더 짧았다(HR, 1.60; P = .01). 3년 고등급 무재발 생존율은 CHAI 상태 상승군이 68%, 비상승군이 77%였다. 연속형 점수가 0.1점 오를 때마다 HR은 1.10이었다."
-              },
-              {
-                "t": "p",
-                "x": "CHAI 플랫폼은 범암종 파운데이션 모델로 일상적인 H&E 슬라이드에서 측정값을 추출한다. 슬라이드 채점은 결과를 모르는 상태에서 Valar Labs가 맡았다. 이미지만 쓴 버전의 점수도 비슷한 성능을 보였고, 병리 판정이 일치한 환자(n = 575)에서 3년 생존율은 66% 대 80%였다(HR, 1.89)."
-              },
-              {
-                "t": "p",
-                "x": "발표자 Mary Elizabeth Westerman, MD는 BCG 치료 후 환자의 35%에서 40%가 재발하지만 현재 가이드라인이 권고하는 바이오마커는 없다고 짚었다. 연구진은 이번 결과가 바이오마커 기반 치료 전략을 전향적 시험에서 평가할 근거가 된다고 밝혔다."
+                "x": "MDA-LeukoLens는 혈중 APs 검출에서 높은 민감도를 보였고, 형태학적 특징과 검사 특징을 통합하자 진단 성능이 더 좋아졌다. 저자들은 이번 결과가 AI 보조(AI-assisted) 말초혈액 분석이 다양한 임상 환경에서 APL 인지를 앞당기는 빠르고 최소 침습적이며 확장 가능한 접근법임을 뒷받침한다고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI病理スコアが\n膀胱がん再発を察知",
-          "body": "SWOG S1602で病理スライドのAIスコアがBCG後の高悪性度再発リスク上昇を示した。",
-          "mini_headline": "AIが膀胱がん再発を察知",
+          "headline": "MD AndersonのAI\n末梢血塗抹でAPLを検出",
+          "body": "MDA-LeukoLensは113,236枚の画像で学習し、六施設の317例で検証された。",
+          "mini_headline": "血液塗抹でAPLを見つけるAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-                "cap": "Credit: Suriyo - stock.adobe.com"
+                "t": "p",
+                "x": "急性前骨髄球性白血病（APL）は迅速に診断されれば治癒の見込みが高いが、認識が遅れると命に関わる凝固障害や早期死亡につながりうる。MD Andersonの研究チームは、末梢血塗抹画像と検査データを用いて異常前骨髄球（AP）を迅速に検出し、その後の細胞形態評価を行う人工知能（AI）強化型の末梢血解析プラットフォーム「MDA-LeukoLens」を開発した。"
               },
               {
                 "t": "p",
-                "x": "第27回泌尿器腫瘍学会(Society of Urologic Oncology、SUO)年次総会で発表された第3相SWOG S1602試験のバイオマーカー解析によると、治療前のH&E染色スライドから導いた固定版の計算組織学人工知能(CHAI)バイオマーカーは、BCG治療を受けたBCG-naive(BCG未治療)の高悪性度筋層非浸潤性膀胱がん患者において、高悪性度再発までの期間と独立して関連していた。"
+                "x": "このシステムは深層学習に基づく形態評価と臨床・検査パラメータを統合したもので、専門家が注釈を付けた113,236枚の単一細胞画像を用いて開発された。検証には六つの施設の317例と、新たにAPLと診断された患者34人による模擬臨床導入コホートが含まれた。"
               },
               {
                 "t": "p",
-                "x": "バイオマーカーコホート(n = 676)では、CHAI状態が上昇した患者(n = 122)で高悪性度再発までの期間が短かった(HR, 1.60; P = .01)。3年高悪性度無再発生存率はCHAI上昇群で68%、非上昇群で77%だった。連続スコアが0.1ポイント上がるごとのHRは1.10だった。"
-              },
-              {
-                "t": "p",
-                "x": "CHAIプラットフォームは汎がん基盤モデルを用い、通常のH&Eスライドから計測値を抽出する。スライドのスコアリングは、転帰を伏せた状態でValar Labsが行った。画像のみのスコアも同様の性能を示し、病理所見が一致した患者(n = 575)では3年率が66%対80%だった(HR, 1.89)。"
-              },
-              {
-                "t": "p",
-                "x": "発表者のMary Elizabeth Westerman, MDは、BCG後に患者の35%から40%が再発する一方、現在ガイドラインで推奨されるバイオマーカーはないと指摘した。研究者らは、今回の結果がバイオマーカーに基づく治療戦略を前向き試験で評価することを支持するとしている。"
+                "x": "MDA-LeukoLensは循環血中のAPsの検出で高い感度を示し、形態と検査の特徴を統合すると診断性能はさらに向上した。著者らは、この結果がAI支援（AI-assisted）の末梢血解析を、多様な臨床現場でAPLの認識を早める迅速・低侵襲かつ拡張性の高い手法として支持するものだとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI病理评分\n提示膀胱癌复发",
-          "body": "在SWOG S1602中，常规病理切片AI评分提示BCG后高级别复发风险更高。",
-          "mini_headline": "AI提示膀胱癌复发",
+          "headline": "MD Anderson AI\n在外周血涂片中识别APL",
+          "body": "MDA-LeukoLens用113,236张单细胞图像训练，在六家机构317例中验证。",
+          "mini_headline": "AI从血涂片识别APL",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-                "cap": "Credit: Suriyo - stock.adobe.com"
+                "t": "p",
+                "x": "急性早幼粒细胞白血病（APL）若能及时诊断，治愈率很高，但识别延迟可能导致危及生命的凝血障碍和早期死亡。MD Anderson的研究人员开发了MDA-LeukoLens，这是一个人工智能（AI）增强的外周血分析平台，可利用外周血涂片图像和实验室数据快速检测异常早幼粒细胞（AP），并进行后续细胞形态学评估。"
               },
               {
                 "t": "p",
-                "x": "根据在第27届泌尿肿瘤学会(Society of Urologic Oncology，SUO)年会上公布的3期SWOG S1602试验生物标志物分析，一种基于治疗前H&E染色切片、已锁定的计算组织学人工智能(CHAI)生物标志物，与接受BCG治疗的BCG-naive(未经BCG治疗)高级别非肌层浸润性膀胱癌患者的高级别复发时间独立相关。"
+                "x": "该系统将基于深度学习的形态学评估与临床及实验室参数相结合，开发时使用了113,236张经专家标注的单细胞图像。验证涵盖来自六家机构的317个病例，以及由34名新诊断APL患者组成的模拟临床部署队列。"
               },
               {
                 "t": "p",
-                "x": "在生物标志物队列(n = 676)中，CHAI状态升高的患者(n = 122)高级别复发时间更短(HR, 1.60; P = .01)。CHAI状态升高者的3年高级别无复发生存率为68%，未升高者为77%。连续评分每增加0.1分，对应的HR为1.10。"
-              },
-              {
-                "t": "p",
-                "x": "CHAI平台使用泛癌基础模型，从常规H&E切片中提取测量值。切片由Valar Labs在不知晓结局的情况下评分。仅基于图像的评分版本表现相近；在病理结果一致的患者(n = 575)中，3年率为66%对80%(HR, 1.89)。"
-              },
-              {
-                "t": "p",
-                "x": "报告人Mary Elizabeth Westerman, MD指出，35%至40%的患者在BCG治疗后复发，而目前尚无指南推荐的生物标志物。研究者表示，这些结果支持在前瞻性试验中评估以生物标志物为导向的治疗策略。"
+                "x": "MDA-LeukoLens在检测循环APs方面表现出高灵敏度，整合形态学与实验室特征后诊断性能进一步提升。作者表示，研究结果支持将AI辅助（AI-assisted）外周血分析作为一种快速、微创且可扩展的方法，在不同临床环境中加快APL的识别。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una puntuación de AI anticipa\nrecaídas del cáncer de vejiga",
-          "body": "En SWOG S1602, una puntuación de AI sobre láminas de patología señaló más riesgo de recaída de alto grado tras BCG.",
-          "mini_headline": "La AI señala recaídas de cáncer de vejiga",
+          "headline": "Una AI de MD Anderson detecta\nAPL en frotis de sangre",
+          "body": "MDA-LeukoLens, entrenado con 113,236 imágenes de células individuales, se validó con 317 casos de seis instituciones.",
+          "mini_headline": "Una AI detecta APL en frotis de sangre",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
-                "cap": "Credit: Suriyo - stock.adobe.com"
+                "t": "p",
+                "x": "La leucemia promielocítica aguda (APL) tiene una alta tasa de curación cuando se diagnostica a tiempo, pero un reconocimiento tardío puede provocar una coagulopatía potencialmente mortal y muerte temprana. Investigadores de MD Anderson desarrollaron MDA-LeukoLens, una plataforma de análisis de sangre periférica potenciada por inteligencia artificial (AI) para la detección rápida de promielocitos anómalos (AP) y la evaluación citomorfológica de seguimiento a partir de imágenes de frotis de sangre periférica y datos de laboratorio."
               },
               {
                 "t": "p",
-                "x": "Un biomarcador bloqueado de inteligencia artificial de histología computacional (CHAI), derivado de láminas teñidas con H&E antes del tratamiento, se asoció de forma independiente con el tiempo hasta la recurrencia de alto grado en pacientes BCG-naive con cáncer de vejiga no músculo-invasivo de alto grado tratados con BCG, según un análisis de biomarcadores del ensayo de fase 3 SWOG S1602 presentado en la 27.ª Reunión Anual de la Society of Urologic Oncology (SUO)."
+                "x": "El sistema integra una evaluación morfológica basada en aprendizaje profundo con parámetros clínicos y de laboratorio, y se desarrolló con 113,236 imágenes de células individuales anotadas por expertos. La validación incluyó 317 casos de seis instituciones y una cohorte de despliegue clínico simulado de 34 pacientes con APL recién diagnosticada."
               },
               {
                 "t": "p",
-                "x": "En la cohorte de biomarcadores (n = 676), los pacientes con estado CHAI elevado (n = 122) tuvieron un tiempo más corto hasta la recurrencia de alto grado (HR, 1.60; P = .01). La tasa de supervivencia libre de recurrencia de alto grado a 3 años fue del 68% con estado CHAI elevado frente al 77% sin él. Cada aumento de 0.1 puntos en la puntuación continua correspondió a un HR de 1.10."
-              },
-              {
-                "t": "p",
-                "x": "La plataforma CHAI usa un modelo fundacional pancáncer para extraer mediciones de láminas rutinarias de H&E. Valar Labs puntuó las láminas sin conocer los desenlaces. Una versión de la puntuación basada solo en imágenes tuvo un rendimiento similar, y en pacientes con patología concordante (n = 575) la tasa a 3 años fue del 66% frente al 80% (HR, 1.89)."
-              },
-              {
-                "t": "p",
-                "x": "La ponente Mary Elizabeth Westerman, MD, señaló que entre el 35% y el 40% de los pacientes recaen tras BCG y que actualmente ninguna guía recomienda biomarcadores. Los investigadores afirmaron que los hallazgos respaldan evaluar estrategias de tratamiento guiadas por biomarcadores en ensayos prospectivos."
+                "x": "MDA-LeukoLens mostró una alta sensibilidad para detectar APs circulantes, y la integración de rasgos morfológicos y de laboratorio mejoró aún más el rendimiento diagnóstico. Los autores afirman que los resultados respaldan el análisis de sangre periférica asistido por AI (AI-assisted) como un enfoque rápido, mínimamente invasivo y escalable para acelerar el reconocimiento de la APL en entornos clínicos diversos."
               }
             ]
           }
@@ -325,15 +235,15 @@
       }
     },
     {
-      "id": "mit-kaiser-pregnancy-ai",
+      "id": "stat-hospital-genai-adoption",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "MIT·Kaiser\nAI로 임신 합병증 연구",
-      "body": "MIT와 Kaiser Permanente가 임신 합병증을 AI로 예측해 봤다.",
-      "mini_headline": "AI와 임신 합병증",
+      "headline": "병원 생성형 AI 사용\n빠르게 늘었다",
+      "body": "STAT 데이터를 보면 병원의 생성형 AI 사용은 기록·청구 도구 덕에 급증했다.",
+      "mini_headline": "병원 genAI 사용 급증",
       "tool": "Medicine",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -341,173 +251,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+            "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
           },
           {
             "t": "p",
-            "x": "MIT의 Abdul Latif Jameel Clinic for Machine Learning in Health와 Kaiser Permanente Northern California 연구팀이 AI로 임신 중 산모의 위험을 더 정확하게 감지할 수 있는지 살폈다. 초기 결과는 Nature Communications Health에 실렸다."
+            "x": "이번 STAT의 Health Tech 뉴스레터는 병원의 생성형 AI 사용 급증, FDA의 영상의학 AI 규제, ChatGPT를 다룬다."
           },
           {
             "t": "p",
-            "x": "모델은 Kaiser Permanente Northern California가 10년간 모은 400,000건 넘는 임신 데이터로 학습했다. 다루는 위험 범주는 전자간증, 임신성 고혈압, 임신성 당뇨, 조산, 사산, 태반 조기 박리, 부당경량아 등 일곱 가지다. 검증에는 NIH ‘All of Us’ 프로젝트의 더 작은 데이터셋을 썼다."
+            "x": "지금 병원의 생성형 AI 도입을 이끄는 것은 의료 기록(스크라이브) 도구와 청구 도구다."
           },
           {
             "t": "p",
-            "x": "연구진은 혈압을 꾸준히 재면 예측력이 크게 오를 수 있고, 임신성 당뇨·전자간증·임신성 고혈압 예측은 경제성과 임상 효과를 함께 갖출 수 있다고 봤다. 다만 일부 데이터는 흑인 여성의 임신성 고혈압처럼 특정 인구 집단의 합병증을 과소 예측했다."
-          },
-          {
-            "t": "p",
-            "x": "초기 모델은 아직 진료실에 들일 단계가 아니다. Marzyeh Ghassemi는 다음 단계로 병원 시스템 안에서 임상시험을 진행하길 기대한다."
+            "x": "전체 기사는 STAT+ 구독자만 볼 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "MIT and Kaiser probe AI for\npregnancy complications",
-          "body": "MIT Jameel Clinic and Kaiser Permanente researchers studied how AI models might help predict pregnancy complications.",
-          "mini_headline": "AI and pregnancy\ncomplications",
+          "headline": "Hospital use of generative AI\nis growing fast, data show",
+          "body": "New data reported by STAT show hospital use of generative AI is exploding, driven by scribes and billing tools.",
+          "mini_headline": "Hospital genAI use surges",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "A team from MIT’s Abdul Latif Jameel Clinic for Machine Learning in Health and Kaiser Permanente Northern California explored whether AI could more accurately detect risk to mothers during pregnancy, publishing initial findings in Nature Communications Health."
+                "x": "In this edition of STAT's Health Tech newsletter: rapid growth in hospital use of generative AI, the FDA's regulation of AI in radiology, and ChatGPT."
               },
               {
                 "t": "p",
-                "x": "The model was trained on Kaiser Permanente Northern California data from more than 400,000 pregnancies over 10 years, covering seven risk categories: preeclampsia, gestational hypertension, gestational diabetes, preterm birth, stillbirth, placental abruption, and small for gestational age. Findings were validated against a smaller dataset from the NIH’s “All of Us” project."
+                "x": "Today, scribes and billing tools drive generative AI adoption by hospitals."
               },
               {
                 "t": "p",
-                "x": "The authors found that consistent blood pressure monitoring can significantly increase prediction capacity, and that predicting gestational diabetes, preeclampsia and gestational hypertension could have clinical impact while being economically viable. Some data under-predicted complications for subsets of the population, like gestational hypertension in Black women."
-              },
-              {
-                "t": "p",
-                "x": "The early model isn’t yet ready for doctors’ offices; Marzyeh Ghassemi hopes the next round can include a clinical trial inside a hospital system."
+                "x": "The full story is exclusive to STAT+ subscribers."
               }
             ]
           }
         },
         "ko": {
-          "headline": "MIT·Kaiser\nAI로 임신 합병증 연구",
-          "body": "MIT와 Kaiser Permanente가 임신 합병증을 AI로 예측해 봤다.",
-          "mini_headline": "AI와 임신 합병증",
+          "headline": "병원 생성형 AI 사용\n빠르게 늘었다",
+          "body": "STAT 데이터를 보면 병원의 생성형 AI 사용은 기록·청구 도구 덕에 급증했다.",
+          "mini_headline": "병원 genAI 사용 급증",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "MIT의 Abdul Latif Jameel Clinic for Machine Learning in Health와 Kaiser Permanente Northern California 연구팀이 AI로 임신 중 산모의 위험을 더 정확하게 감지할 수 있는지 살폈다. 초기 결과는 Nature Communications Health에 실렸다."
+                "x": "이번 STAT의 Health Tech 뉴스레터는 병원의 생성형 AI 사용 급증, FDA의 영상의학 AI 규제, ChatGPT를 다룬다."
               },
               {
                 "t": "p",
-                "x": "모델은 Kaiser Permanente Northern California가 10년간 모은 400,000건 넘는 임신 데이터로 학습했다. 다루는 위험 범주는 전자간증, 임신성 고혈압, 임신성 당뇨, 조산, 사산, 태반 조기 박리, 부당경량아 등 일곱 가지다. 검증에는 NIH ‘All of Us’ 프로젝트의 더 작은 데이터셋을 썼다."
+                "x": "지금 병원의 생성형 AI 도입을 이끄는 것은 의료 기록(스크라이브) 도구와 청구 도구다."
               },
               {
                 "t": "p",
-                "x": "연구진은 혈압을 꾸준히 재면 예측력이 크게 오를 수 있고, 임신성 당뇨·전자간증·임신성 고혈압 예측은 경제성과 임상 효과를 함께 갖출 수 있다고 봤다. 다만 일부 데이터는 흑인 여성의 임신성 고혈압처럼 특정 인구 집단의 합병증을 과소 예측했다."
-              },
-              {
-                "t": "p",
-                "x": "초기 모델은 아직 진료실에 들일 단계가 아니다. Marzyeh Ghassemi는 다음 단계로 병원 시스템 안에서 임상시험을 진행하길 기대한다."
+                "x": "전체 기사는 STAT+ 구독자만 볼 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MITとKaiser\nAIで妊娠合併症を研究",
-          "body": "MITとKaiser Permanenteの研究者がAIによる妊娠合併症予測を検討した。",
-          "mini_headline": "AIと妊娠合併症",
+          "headline": "病院の生成AI利用が\n急拡大、データが示す",
+          "body": "STATが報じたデータで、病院の生成AI利用がスクライブや請求ツールを軸に急増している。",
+          "mini_headline": "病院のgenAI利用が急増",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "MITのAbdul Latif Jameel Clinic for Machine Learning in HealthとKaiser Permanente Northern Californiaのチームは、AIが妊娠中の母体のリスクをより正確に検出できるかを探り、初期結果をNature Communications Healthに発表した。"
+                "x": "今回のSTATのHealth Techニュースレターでは、病院における生成AI利用の急速な拡大、FDAによる放射線科AIの規制、そしてChatGPTを取り上げる。"
               },
               {
                 "t": "p",
-                "x": "モデルはKaiser Permanente Northern Californiaの10年間・400,000件超の妊娠データで学習し、妊娠高血圧腎症、妊娠高血圧、妊娠糖尿病、早産、死産、常位胎盤早期剥離、在胎不当過小の七つのリスク区分を対象とした。結果はNIHの「All of Us」プロジェクトのより小規模なデータセットで検証された。"
+                "x": "現在、病院の生成AI導入を牽引しているのはスクライブ（記録作成）ツールと請求ツールだ。"
               },
               {
                 "t": "p",
-                "x": "著者らは、継続的な血圧測定によって予測能力が大きく高まり得ること、また妊娠糖尿病、妊娠高血圧腎症、妊娠高血圧の予測は経済的に成り立ちつつ臨床的な効果をもたらし得ることを見いだした。一部のデータは、黒人女性の妊娠高血圧など、集団の一部で合併症を過小に予測していた。"
-              },
-              {
-                "t": "p",
-                "x": "この初期モデルはまだ診療所で使える段階ではない。Marzyeh Ghassemiは、次の段階で病院システム内での臨床試験を実施したいとしている。"
+                "x": "記事の全文はSTAT+の購読者限定である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MIT与Kaiser\n用AI研究妊娠并发症",
-          "body": "MIT与Kaiser Permanente研究人员探讨AI如何帮助预测妊娠并发症。",
-          "mini_headline": "AI与妊娠并发症",
+          "headline": "医院生成式AI使用\n快速增长，数据显示",
+          "body": "STAT报道的新数据显示，在病历记录与计费工具带动下，医院对生成式AI的使用正激增。",
+          "mini_headline": "医院genAI使用激增",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "MIT的Abdul Latif Jameel Clinic for Machine Learning in Health与Kaiser Permanente Northern California团队探讨了AI能否更准确地识别孕期母亲面临的风险，并在Nature Communications Health上发表了初步结果。"
+                "x": "本期STAT Health Tech通讯内容：医院生成式AI使用快速增长、FDA对放射科AI的监管，以及ChatGPT。"
               },
               {
                 "t": "p",
-                "x": "该模型基于Kaiser Permanente Northern California过去10年超过400,000例妊娠的数据训练，涵盖七类风险：子痫前期、妊娠期高血压、妊娠期糖尿病、早产、死产、胎盘早剥和小于胎龄儿。研究结果在NIH“All of Us”项目的一个较小数据集上进行了验证。"
+                "x": "目前，推动医院采用生成式AI的是病历记录（scribe）工具和计费工具。"
               },
               {
                 "t": "p",
-                "x": "作者发现，持续监测血压可显著提升预测能力；预测妊娠期糖尿病、子痫前期和妊娠期高血压既可能产生临床影响，也具备经济可行性。部分数据对某些人群亚组的并发症预测偏低，例如黑人女性的妊娠期高血压。"
-              },
-              {
-                "t": "p",
-                "x": "这一早期模型尚不能用于诊所；Marzyeh Ghassemi希望下一阶段能在医院体系内开展临床试验。"
+                "x": "全文仅限STAT+订阅用户阅读。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MIT y Kaiser exploran la AI\nen complicaciones del embarazo",
-          "body": "Investigadores de MIT Jameel Clinic y Kaiser Permanente estudiaron la AI para predecir complicaciones del embarazo.",
-          "mini_headline": "La AI y las complicaciones del embarazo",
+          "headline": "El uso de AI generativa en\nhospitales crece con rapidez",
+          "body": "Según STAT, el uso de AI generativa en hospitales se dispara, impulsado por escribas y herramientas de facturación.",
+          "mini_headline": "Se dispara el uso de genAI en hospitales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "Un equipo de la Abdul Latif Jameel Clinic for Machine Learning in Health del MIT y de Kaiser Permanente Northern California exploró si la inteligencia artificial (AI) podría detectar con más precisión el riesgo para las madres durante el embarazo, y publicó los primeros hallazgos en Nature Communications Health."
+                "x": "En esta edición del boletín Health Tech de STAT: el rápido crecimiento del uso de AI generativa en los hospitales, la regulación de la AI en radiología por parte de la FDA y ChatGPT."
               },
               {
                 "t": "p",
-                "x": "El modelo se entrenó con datos de Kaiser Permanente Northern California de más de 400,000 embarazos a lo largo de 10 años, que abarcan siete categorías de riesgo: preeclampsia, hipertensión gestacional, diabetes gestacional, parto prematuro, muerte fetal, desprendimiento de placenta y bebé pequeño para la edad gestacional. Los hallazgos se validaron con un conjunto de datos más pequeño del proyecto “All of Us” de los NIH."
+                "x": "Hoy, los escribas y las herramientas de facturación impulsan la adopción de AI generativa en los hospitales."
               },
               {
                 "t": "p",
-                "x": "Los autores encontraron que la monitorización constante de la presión arterial puede aumentar de forma significativa la capacidad de predicción, y que predecir la diabetes gestacional, la preeclampsia y la hipertensión gestacional podría tener impacto clínico y ser económicamente viable. Algunos datos subestimaron las complicaciones en subgrupos de la población, como la hipertensión gestacional en mujeres negras."
-              },
-              {
-                "t": "p",
-                "x": "El modelo inicial aún no está listo para las consultas médicas; Marzyeh Ghassemi espera que la siguiente fase pueda incluir un ensayo clínico dentro de un sistema hospitalario."
+                "x": "El artículo completo es exclusivo para suscriptores de STAT+."
               }
             ]
           }
@@ -515,121 +401,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "MIT·Kaiser\nAI로 임신 합병증 연구",
-          "body": "MIT와 Kaiser Permanente가 AI로 임신 합병증 예측을 살폈다.",
-          "mini_headline": "AI와 임신 합병증",
+          "headline": "병원의 생성형 AI 사용\n빠르게 늘고 있다",
+          "body": "STAT 데이터에 따르면 병원 생성형 AI 사용이 기록·청구 도구 덕에 급증했다.",
+          "mini_headline": "병원 genAI 사용 급증",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "MIT의 Abdul Latif Jameel Clinic for Machine Learning in Health와 Kaiser Permanente Northern California 연구팀은 AI가 임신 중 산모의 위험을 더 정확하게 감지할 수 있는지 탐구했고, 초기 결과를 Nature Communications Health에 발표했다."
+                "x": "이번 STAT의 Health Tech 뉴스레터에서는 병원의 생성형 AI 사용 급증, FDA의 영상의학 AI 규제, 그리고 ChatGPT를 다룬다."
               },
               {
                 "t": "p",
-                "x": "모델은 Kaiser Permanente Northern California가 10년간 모은 400,000건이 넘는 임신 데이터로 학습했으며, 전자간증, 임신성 고혈압, 임신성 당뇨, 조산, 사산, 태반 조기 박리, 부당경량아 등 일곱 가지 위험 범주를 다룬다. 결과는 NIH의 ‘All of Us’ 프로젝트에서 나온 더 작은 데이터셋으로 검증했다."
+                "x": "현재 병원의 생성형 AI 도입은 의료 기록(스크라이브) 도구와 청구 도구가 이끌고 있다."
               },
               {
                 "t": "p",
-                "x": "연구진은 꾸준한 혈압 측정이 예측력을 크게 높일 수 있으며, 임신성 당뇨·전자간증·임신성 고혈압 예측은 경제성을 갖추면서도 임상적 효과를 낼 수 있다고 봤다. 일부 데이터는 흑인 여성의 임신성 고혈압처럼 특정 인구 집단에서 합병증을 과소 예측했다."
-              },
-              {
-                "t": "p",
-                "x": "초기 모델은 아직 진료실에서 쓸 단계가 아니다. Marzyeh Ghassemi는 다음 단계에 병원 시스템 안에서 진행하는 임상시험을 포함하길 기대한다."
+                "x": "전체 기사는 STAT+ 구독자 전용이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MITとKaiser\nAIで妊娠合併症を研究",
-          "body": "MITとKaiser Permanenteの研究者がAIによる妊娠合併症予測を検討した。",
-          "mini_headline": "AIと妊娠合併症",
+          "headline": "病院の生成AI利用が\n急拡大、データが示す",
+          "body": "STATが報じたデータで、病院の生成AI利用がスクライブや請求ツールを軸に急増している。",
+          "mini_headline": "病院のgenAI利用が急増",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "MITのAbdul Latif Jameel Clinic for Machine Learning in HealthとKaiser Permanente Northern Californiaのチームは、AIが妊娠中の母体のリスクをより正確に検出できるかを探り、初期結果をNature Communications Healthに発表した。"
+                "x": "今回のSTATのHealth Techニュースレターでは、病院における生成AI利用の急速な拡大、FDAによる放射線科AIの規制、そしてChatGPTを取り上げる。"
               },
               {
                 "t": "p",
-                "x": "モデルはKaiser Permanente Northern Californiaの10年間・400,000件超の妊娠データで学習し、妊娠高血圧腎症、妊娠高血圧、妊娠糖尿病、早産、死産、常位胎盤早期剥離、在胎不当過小の七つのリスク区分を対象とした。結果はNIHの「All of Us」プロジェクトのより小規模なデータセットで検証された。"
+                "x": "現在、病院の生成AI導入を牽引しているのはスクライブ（記録作成）ツールと請求ツールだ。"
               },
               {
                 "t": "p",
-                "x": "著者らは、継続的な血圧測定によって予測能力が大きく高まり得ること、また妊娠糖尿病、妊娠高血圧腎症、妊娠高血圧の予測は経済的に成り立ちつつ臨床的な効果をもたらし得ることを見いだした。一部のデータは、黒人女性の妊娠高血圧など、集団の一部で合併症を過小に予測していた。"
-              },
-              {
-                "t": "p",
-                "x": "この初期モデルはまだ診療所で使える段階ではない。Marzyeh Ghassemiは、次の段階で病院システム内での臨床試験を実施したいとしている。"
+                "x": "記事の全文はSTAT+の購読者限定である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MIT与Kaiser\n用AI研究妊娠并发症",
-          "body": "MIT与Kaiser Permanente研究人员探讨AI如何帮助预测妊娠并发症。",
-          "mini_headline": "AI与妊娠并发症",
+          "headline": "医院生成式AI使用\n快速增长，数据显示",
+          "body": "STAT报道的新数据显示，在病历记录与计费工具带动下，医院对生成式AI的使用正激增。",
+          "mini_headline": "医院genAI使用激增",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "MIT的Abdul Latif Jameel Clinic for Machine Learning in Health与Kaiser Permanente Northern California团队探讨了AI能否更准确地识别孕期母亲面临的风险，并在Nature Communications Health上发表了初步结果。"
+                "x": "本期STAT Health Tech通讯内容：医院生成式AI使用快速增长、FDA对放射科AI的监管，以及ChatGPT。"
               },
               {
                 "t": "p",
-                "x": "该模型基于Kaiser Permanente Northern California过去10年超过400,000例妊娠的数据训练，涵盖七类风险：子痫前期、妊娠期高血压、妊娠期糖尿病、早产、死产、胎盘早剥和小于胎龄儿。研究结果在NIH“All of Us”项目的一个较小数据集上进行了验证。"
+                "x": "目前，推动医院采用生成式AI的是病历记录（scribe）工具和计费工具。"
               },
               {
                 "t": "p",
-                "x": "作者发现，持续监测血压可显著提升预测能力；预测妊娠期糖尿病、子痫前期和妊娠期高血压既可能产生临床影响，也具备经济可行性。部分数据对某些人群亚组的并发症预测偏低，例如黑人女性的妊娠期高血压。"
-              },
-              {
-                "t": "p",
-                "x": "这一早期模型尚不能用于诊所；Marzyeh Ghassemi希望下一阶段能在医院体系内开展临床试验。"
+                "x": "全文仅限STAT+订阅用户阅读。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MIT y Kaiser exploran la AI\nen complicaciones del embarazo",
-          "body": "Investigadores de MIT Jameel Clinic y Kaiser Permanente estudiaron la AI para predecir complicaciones del embarazo.",
-          "mini_headline": "La AI y las complicaciones del embarazo",
+          "headline": "El uso de AI generativa en\nhospitales crece con rapidez",
+          "body": "Según STAT, el uso de AI generativa en hospitales se dispara, impulsado por escribas y herramientas de facturación.",
+          "mini_headline": "Se dispara el uso de genAI en hospitales",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg"
+                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
               },
               {
                 "t": "p",
-                "x": "Un equipo de la Abdul Latif Jameel Clinic for Machine Learning in Health del MIT y de Kaiser Permanente Northern California exploró si la inteligencia artificial (AI) podría detectar con más precisión el riesgo para las madres durante el embarazo, y publicó los primeros hallazgos en Nature Communications Health."
+                "x": "En esta edición del boletín Health Tech de STAT: el rápido crecimiento del uso de AI generativa en los hospitales, la regulación de la AI en radiología por parte de la FDA y ChatGPT."
               },
               {
                 "t": "p",
-                "x": "El modelo se entrenó con datos de Kaiser Permanente Northern California de más de 400,000 embarazos a lo largo de 10 años, que abarcan siete categorías de riesgo: preeclampsia, hipertensión gestacional, diabetes gestacional, parto prematuro, muerte fetal, desprendimiento de placenta y bebé pequeño para la edad gestacional. Los hallazgos se validaron con un conjunto de datos más pequeño del proyecto “All of Us” de los NIH."
+                "x": "Hoy, los escribas y las herramientas de facturación impulsan la adopción de AI generativa en los hospitales."
               },
               {
                 "t": "p",
-                "x": "Los autores encontraron que la monitorización constante de la presión arterial puede aumentar de forma significativa la capacidad de predicción, y que predecir la diabetes gestacional, la preeclampsia y la hipertensión gestacional podría tener impacto clínico y ser económicamente viable. Algunos datos subestimaron las complicaciones en subgrupos de la población, como la hipertensión gestacional en mujeres negras."
-              },
-              {
-                "t": "p",
-                "x": "El modelo inicial aún no está listo para las consultas médicas; Marzyeh Ghassemi espera que la siguiente fase pueda incluir un ensayo clínico dentro de un sistema hospitalario."
+                "x": "El artículo completo es exclusivo para suscriptores de STAT+."
               }
             ]
           }
@@ -637,171 +507,141 @@
       }
     },
     {
-      "id": "llm-trial-recruitment-narratives",
+      "id": "npjdm-llm-history-taking-rct",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "LLMs가 진료 기록 읽고\n임상시험 후보 선별",
-      "body": "연구진이 환자 기록의 서술을 읽어 임상시험 피험자를 고르는 LLMs를 만들었다.",
-      "mini_headline": "LLMs, 임상시험 후보 선별",
+      "headline": "LLM 에이전트 문진\n전공의 못지않았다",
+      "body": "단일기관 무작위 시험에서 특화 LLM 에이전트는 안과 전공의만큼 문진을 잘했다.",
+      "mini_headline": "문진하는 LLM 에이전트",
       "tool": "Medicine",
-      "source": "Communications Medicine",
-      "url": "https://www.nature.com/articles/s43856-026-01997-6",
+      "source": "npj Digital Medicine",
+      "url": "https://www.nature.com/articles/s41746-026-03626-x",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-            "cap": "Fig. 1"
+            "t": "p",
+            "x": "임상 진료에서 LLMs가 실제로 쓸모 있다는 근거는 아직 부족하고, 병력 청취(문진)는 특히 그렇다. Luo et al.은 단일기관 전향적 무작위 대조 시험에서 특화 LLM 에이전트가 안과 전공의만큼 문진을 효과적으로 해낸다는 사실을 보였다. 다만 면담 시간과 환자 불안 완화에서는 득실이 갈렸다."
           },
           {
             "t": "p",
-            "x": "임상시험은 새 치료법을 검증하는 주된 방법이지만, 상당수는 피험자를 충분히 모으지 못해 실패한다. 지금은 연구자가 환자 기록을 일일이 검토해 피험자를 찾는데, 느리고 시간이 많이 든다. 연구진은 임상 서술로 피험자 선별을 돕는 대규모 언어 모델을 개발하려 했다."
+            "x": "공개 라벨로 진행한 이 시험은 중국 광저우의 한 3차 안과 센터에서 환자 172명을 모집해 경력 3년 이상의 전공의, 또는 안과 기록으로 미세조정하고 사전 검증한 LLM 에이전트에 1:1로 무작위 배정했다. 에이전트가 얻은 병력은 품질이 전공의보다 평균 17.67점 높았지만, 시간은 거의 세 배 걸렸다(11.2분 vs. 3.1분)."
           },
           {
             "t": "p",
-            "x": "긴 문서를 다룰 때 LLMs가 겪는 ‘Lost in the Middle’ 문제를 줄이려고 연구진은 원래의 긴 컨텍스트, 개체명 인식 기반 추출 요약, 검색 증강 생성(RAG) 세 가지 전략을 비교했다. 평가에는 2018 n2c2 Track 1 벤치마크 데이터셋을 썼다."
-          },
-          {
-            "t": "p",
-            "x": "가장 높은 micro-F1 점수는 RAG를 적용한 MedGemma-27B-it 모델의 91.2%였다. 전체 노트를 쓸 때보다 결정당 지연 시간은 47%, 총 GPU-hours는 61% 줄었다. 저자들은 RAG를 갖춘 생성형 LLMs가 임상시험 모집에 보탬이 될 수 있지만, 실제로 도입할 때는 효율과 컴퓨팅 비용을 함께 따져야 한다고 결론지었다."
+            "x": "환자들은 에이전트의 인내심과 공감이 더 컸다고 평가하면서도, 불안을 덜어주는 데는 전공의가 낫다고 봤다. 저자들은 LLMs가 정보를 모으고 의사가 해석하는 분업을 제안한다. 시험은 단일기관·단일 진료과·단일 언어로 진행됐고, LLMs가 환자 결과를 개선하는지는 후속 시험에서 확인해야 한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "LLMs read clinical notes to\nscreen trial candidates",
-          "body": "Researchers built LLMs that read clinical narratives in patient records to screen subjects for clinical trials.",
-          "mini_headline": "LLMs screen\ntrial candidates",
+          "headline": "LLM agent matches residents\nat taking patient histories",
+          "body": "In a single-centre randomized trial, a specialized LLM agent took histories as well as ophthalmology residents.",
+          "mini_headline": "LLM agent takes histories",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-                "cap": "Fig. 1"
+                "t": "p",
+                "x": "Real-world evidence for LLMs in clinical care remains limited, particularly for history-taking. In a single-centre, prospective randomized controlled trial, Luo et al. demonstrate that a specialized LLM agent can conduct history-taking as effectively as ophthalmology residents, with tradeoffs in interview time and patient anxiety relief."
               },
               {
                 "t": "p",
-                "x": "Clinical trials are the primary way to test new treatments, but many fail because they can’t recruit enough subjects. Investigators manually review patients’ records to identify subjects, a slow, time-consuming process. This study aims to develop large language models to assist with subject screening using clinical narratives."
+                "x": "The open-label trial enrolled 172 patients at a tertiary ophthalmology centre in Guangzhou, China, randomized 1:1 to a resident with 3+ years of experience or a previously-validated LLM agent finetuned on ophthalmology records. The agent obtained higher quality histories than residents by 17.67 points on average, but took almost three times as long (11.2 vs. 3.1 min)."
               },
               {
                 "t": "p",
-                "x": "The researchers compared three strategies to alleviate the “Lost in the Middle” issue of LLMs on long documents: original long-context, named entity recognition-based extractive summarization, and retrieval-augmented generation (RAG), evaluated on the 2018 n2c2 Track 1 benchmark dataset."
-              },
-              {
-                "t": "p",
-                "x": "MedGemma-27B-it with RAG achieved the best micro-F1 score of 91.2%. Compared with using full notes, it reduces latency per decision by 47% and total GPU-hours by 61%. The authors conclude that generative LLMs with RAG can assist clinical trial recruitment, and real-world adoption should consider both efficiency and computing cost."
+                "x": "Patients rated the agent as showing more patience and more empathy, but considered the residents better at reducing anxiety. The authors suggest a division of labour: LLMs gather information, and physicians interpret it. The trial was single-centre, single-specialty and single-language, and the next trials should test whether LLMs improve patient outcomes."
               }
             ]
           }
         },
         "ko": {
-          "headline": "LLMs가 진료 기록 읽고\n임상시험 후보 선별",
-          "body": "연구진이 환자 기록의 서술을 읽어 임상시험 피험자를 고르는 LLMs를 만들었다.",
-          "mini_headline": "LLMs, 임상시험 후보 선별",
+          "headline": "LLM 에이전트 문진\n전공의 못지않았다",
+          "body": "단일기관 무작위 시험에서 특화 LLM 에이전트는 안과 전공의만큼 문진을 잘했다.",
+          "mini_headline": "문진하는 LLM 에이전트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-                "cap": "Fig. 1"
+                "t": "p",
+                "x": "임상 진료에서 LLMs가 실제로 쓸모 있다는 근거는 아직 부족하고, 병력 청취(문진)는 특히 그렇다. Luo et al.은 단일기관 전향적 무작위 대조 시험에서 특화 LLM 에이전트가 안과 전공의만큼 문진을 효과적으로 해낸다는 사실을 보였다. 다만 면담 시간과 환자 불안 완화에서는 득실이 갈렸다."
               },
               {
                 "t": "p",
-                "x": "임상시험은 새 치료법을 검증하는 주된 방법이지만, 상당수는 피험자를 충분히 모으지 못해 실패한다. 지금은 연구자가 환자 기록을 일일이 검토해 피험자를 찾는데, 느리고 시간이 많이 든다. 연구진은 임상 서술로 피험자 선별을 돕는 대규모 언어 모델을 개발하려 했다."
+                "x": "공개 라벨로 진행한 이 시험은 중국 광저우의 한 3차 안과 센터에서 환자 172명을 모집해 경력 3년 이상의 전공의, 또는 안과 기록으로 미세조정하고 사전 검증한 LLM 에이전트에 1:1로 무작위 배정했다. 에이전트가 얻은 병력은 품질이 전공의보다 평균 17.67점 높았지만, 시간은 거의 세 배 걸렸다(11.2분 vs. 3.1분)."
               },
               {
                 "t": "p",
-                "x": "긴 문서를 다룰 때 LLMs가 겪는 ‘Lost in the Middle’ 문제를 줄이려고 연구진은 원래의 긴 컨텍스트, 개체명 인식 기반 추출 요약, 검색 증강 생성(RAG) 세 가지 전략을 비교했다. 평가에는 2018 n2c2 Track 1 벤치마크 데이터셋을 썼다."
-              },
-              {
-                "t": "p",
-                "x": "가장 높은 micro-F1 점수는 RAG를 적용한 MedGemma-27B-it 모델의 91.2%였다. 전체 노트를 쓸 때보다 결정당 지연 시간은 47%, 총 GPU-hours는 61% 줄었다. 저자들은 RAG를 갖춘 생성형 LLMs가 임상시험 모집에 보탬이 될 수 있지만, 실제로 도입할 때는 효율과 컴퓨팅 비용을 함께 따져야 한다고 결론지었다."
+                "x": "환자들은 에이전트의 인내심과 공감이 더 컸다고 평가하면서도, 불안을 덜어주는 데는 전공의가 낫다고 봤다. 저자들은 LLMs가 정보를 모으고 의사가 해석하는 분업을 제안한다. 시험은 단일기관·단일 진료과·단일 언어로 진행됐고, LLMs가 환자 결과를 개선하는지는 후속 시험에서 확인해야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LLMsが診療記録を読み\n臨床試験候補を選別",
-          "body": "研究者らは、患者記録の臨床記述を読んで臨床試験の対象者を選別するLLMsを構築した。",
-          "mini_headline": "LLMsが臨床試験候補を選別",
+          "headline": "LLMエージェント、\n問診で研修医と同等",
+          "body": "単一施設の無作為化試験で、専用LLMエージェントは眼科研修医と同等に問診をこなした。",
+          "mini_headline": "問診するLLMエージェント",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-                "cap": "Fig. 1"
+                "t": "p",
+                "x": "臨床におけるLLMsの実世界エビデンスはまだ限られており、とりわけ問診（病歴聴取）ではそうだ。Luo et al.は単一施設の前向き無作為化比較試験で、専用のLLMエージェントが眼科研修医と同等の有効性で問診を行えることを示した。ただし、面接時間と患者の不安軽減の面ではトレードオフがあった。"
               },
               {
                 "t": "p",
-                "x": "臨床試験は新しい治療法を検証する主な手段だが、十分な被験者を集められずに失敗するものが多い。研究者は患者の記録を手作業で確認して被験者を探しており、時間と手間のかかる作業になっている。本研究は、臨床記述を用いて被験者のスクリーニングを支援する大規模言語モデルの開発を目指す。"
+                "x": "非盲検の本試験では、中国・広州の三次眼科センターで患者172人を登録し、3年以上の経験を持つ研修医か、眼科記録でファインチューニングされ事前に検証済みのLLMエージェントのいずれかに1:1で無作為に割り付けた。エージェントは研修医より平均17.67点高い質の病歴を得たが、所要時間はほぼ三倍だった（11.2分 vs. 3.1分）。"
               },
               {
                 "t": "p",
-                "x": "研究者らは、長文書でLLMsが抱える「Lost in the Middle」問題を緩和する三つの戦略、すなわち元の長文コンテキスト、固有表現認識に基づく抽出型要約、検索拡張生成(RAG)を比較し、2018 n2c2 Track 1 ベンチマークデータセットで評価した。"
-              },
-              {
-                "t": "p",
-                "x": "RAGを用いたMedGemma-27B-it モデルが91.2%と最高のmicro-F1スコアを達成した。ノート全文を使う場合と比べ、判断ごとの遅延を47%、総GPU-hoursを61%削減した。著者らは、RAGを備えた生成型LLMsが臨床試験の被験者募集を支援でき、実運用では効率と計算コストの両方を考慮すべきだと結論づけた。"
+                "x": "患者はエージェントの方が忍耐強く共感的だと評価したが、不安の軽減では研修医の方が優れていると考えた。著者らは、LLMsが情報を集め、医師がそれを解釈するという分業を提案している。本試験は単一施設・単一診療科・単一言語で行われたものであり、次の試験ではLLMsが患者アウトカムを改善するかを検証すべきだという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LLMs读取临床记录\n筛选试验候选人",
-          "body": "研究人员构建了能读取病历中临床叙述、为临床试验筛选受试者的LLMs。",
-          "mini_headline": "LLMs筛选试验候选人",
+          "headline": "LLM智能体问诊\n表现媲美住院医师",
+          "body": "在一项单中心随机试验中，专用LLM智能体的问诊表现与眼科住院医师相当。",
+          "mini_headline": "LLM智能体采集病史",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-                "cap": "Fig. 1"
+                "t": "p",
+                "x": "LLMs在临床诊疗中的真实世界证据仍然有限，病史采集领域尤其如此。Luo et al.在一项单中心前瞻性随机对照试验中证明，专用LLM智能体进行病史采集的效果可与眼科住院医师相当，但在问诊时长和缓解患者焦虑方面存在取舍。"
               },
               {
                 "t": "p",
-                "x": "临床试验是检验新疗法的主要途径，但许多试验因无法招募足够受试者而失败。研究者需人工查阅患者记录来识别受试者，过程缓慢且耗时。本研究旨在开发大语言模型，利用临床叙述辅助受试者筛选。"
+                "x": "这项开放标签试验在中国广州一家三级眼科中心纳入172名患者，按1:1随机分配给具有3年以上经验的住院医师，或经眼科病历微调、此前已验证的LLM智能体。智能体获得的病史质量平均比住院医师高17.67分，但耗时几乎是其三倍（11.2分钟 vs. 3.1分钟）。"
               },
               {
                 "t": "p",
-                "x": "研究人员比较了三种缓解LLMs在长文档上“Lost in the Middle”问题的策略：原始长上下文、基于命名实体识别的抽取式摘要，以及检索增强生成(RAG)，并在2018 n2c2 Track 1 基准数据集上进行评估。"
-              },
-              {
-                "t": "p",
-                "x": "采用RAG的MedGemma-27B-it 取得了最佳micro-F1分数91.2%。与使用完整笔记相比，它将每次决策的延迟降低47%，总GPU-hours减少61%。作者总结称，结合RAG的生成式LLMs可辅助临床试验招募，实际应用时应同时考虑效率和计算成本。"
+                "x": "患者认为智能体更有耐心、更具同理心，但认为住院医师更善于缓解焦虑。作者建议分工协作：LLMs负责收集信息，医生负责解读。该试验为单中心、单专科、单语言研究，后续试验应检验LLMs能否改善患者结局。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los LLMs leen notas clínicas\ny criban candidatos a ensayos",
-          "body": "Investigadores crearon LLMs que leen narrativas clínicas de los historiales para cribar sujetos de ensayos clínicos.",
-          "mini_headline": "LLMs para cribar candidatos a ensayos",
+          "headline": "Agente LLM iguala a residentes\nal tomar la historia clínica",
+          "body": "En un ensayo aleatorizado, un agente LLM especializado hizo la anamnesis tan bien como residentes de oftalmología.",
+          "mini_headline": "Un agente LLM toma historias clínicas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-                "cap": "Fig. 1"
+                "t": "p",
+                "x": "La evidencia del mundo real sobre los LLMs en la atención clínica sigue siendo limitada, sobre todo en la anamnesis. En un ensayo controlado aleatorizado, prospectivo y unicéntrico, Luo et al. demuestran que un agente LLM especializado puede realizar la anamnesis con la misma eficacia que los residentes de oftalmología, con contrapartidas en la duración de la entrevista y en el alivio de la ansiedad del paciente."
               },
               {
                 "t": "p",
-                "x": "Los ensayos clínicos son la principal vía para probar nuevos tratamientos, pero muchos fracasan porque no logran reclutar suficientes sujetos. Los investigadores revisan manualmente los historiales de los pacientes para identificar sujetos, un proceso lento y laborioso. Este estudio busca desarrollar modelos de lenguaje grandes que ayuden a cribar sujetos a partir de narrativas clínicas."
+                "x": "El ensayo abierto incluyó a 172 pacientes de un centro oftalmológico terciario de Guangzhou, China, asignados aleatoriamente 1:1 a un residente con 3 o más años de experiencia o a un agente LLM validado previamente y ajustado con historias oftalmológicas. El agente obtuvo historias de mayor calidad que los residentes, con 17.67 puntos más de media, pero tardó casi tres veces más (11.2 vs. 3.1 min)."
               },
               {
                 "t": "p",
-                "x": "Los investigadores compararon tres estrategias para mitigar el problema “Lost in the Middle” de los LLMs en documentos largos: el contexto largo original, el resumen extractivo basado en reconocimiento de entidades nombradas y la generación aumentada por recuperación (RAG), evaluadas con el conjunto de datos de referencia 2018 n2c2 Track 1."
-              },
-              {
-                "t": "p",
-                "x": "MedGemma-27B-it con RAG logró la mejor puntuación micro-F1, del 91.2%. Frente al uso de las notas completas, reduce la latencia por decisión en un 47% y el total de GPU-hours en un 61%. Los autores concluyen que los LLMs generativos con RAG pueden ayudar al reclutamiento para ensayos clínicos, y que su adopción real debe considerar tanto la eficiencia como el coste de cómputo."
+                "x": "Los pacientes valoraron que el agente mostraba más paciencia y más empatía, pero consideraron que los residentes eran mejores para reducir la ansiedad. Los autores proponen una división del trabajo: los LLMs recopilan la información y los médicos la interpretan. El ensayo fue unicéntrico, de una sola especialidad y en un solo idioma, y los próximos ensayos deberían comprobar si los LLMs mejoran los resultados de los pacientes."
               }
             ]
           }
@@ -809,109 +649,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "LLMs가 진료 기록 읽고\n임상시험 후보 선별",
-          "body": "연구진이 환자 기록 서술을 읽고 임상시험 피험자를 고르는 LLMs를 만들었다.",
-          "mini_headline": "LLMs, 임상시험 후보 선별",
+          "headline": "LLM 에이전트 문진,\n전공의와 대등했다",
+          "body": "단일기관 무작위 시험에서 특화 LLM 에이전트가 안과 전공의만큼 문진을 해냈다.",
+          "mini_headline": "문진하는 LLM 에이전트",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-                "cap": "Fig. 1"
+                "t": "p",
+                "x": "임상 진료에서 LLMs의 실제 근거는 여전히 부족하며, 특히 병력 청취(문진) 분야가 그렇다. Luo et al.은 단일기관 전향적 무작위 대조 시험에서 특화 LLM 에이전트가 안과 전공의만큼 효과적으로 문진을 수행할 수 있음을 보였다. 다만 면담 시간과 환자 불안 완화 측면에서는 득실이 있었다."
               },
               {
                 "t": "p",
-                "x": "임상시험은 새 치료법을 검증하는 주된 방법이지만, 상당수가 피험자를 충분히 모집하지 못해 실패한다. 연구자들은 환자 기록을 직접 검토해 피험자를 찾는데, 이는 느리고 시간이 많이 드는 과정이다. 이 연구는 임상 서술을 활용해 피험자 선별을 돕는 대규모 언어 모델 개발을 목표로 한다."
+                "x": "공개 라벨로 진행된 이 시험은 중국 광저우의 한 3차 안과 센터에서 환자 172명을 모집해, 경력 3년 이상의 전공의 또는 안과 기록으로 미세조정되고 사전 검증된 LLM 에이전트에 1:1로 무작위 배정했다. 에이전트는 전공의보다 평균 17.67점 더 높은 품질의 병력을 얻었지만, 시간은 거의 세 배 걸렸다(11.2분 vs. 3.1분)."
               },
               {
                 "t": "p",
-                "x": "연구진은 긴 문서에서 LLMs가 겪는 ‘Lost in the Middle’ 문제를 줄이기 위해 원래의 긴 컨텍스트, 개체명 인식 기반 추출 요약, 검색 증강 생성(RAG)이라는 세 가지 전략을 비교했고, 2018 n2c2 Track 1 벤치마크 데이터셋으로 평가했다."
-              },
-              {
-                "t": "p",
-                "x": "RAG를 적용한 MedGemma-27B-it 모델이 91.2%로 가장 높은 micro-F1 점수를 기록했다. 전체 노트를 쓸 때보다 결정당 지연 시간을 47%, 총 GPU-hours를 61% 줄였다. 저자들은 RAG를 갖춘 생성형 LLMs가 임상시험 모집을 도울 수 있으며, 실제 도입 시 효율과 컴퓨팅 비용을 함께 고려해야 한다고 결론지었다."
+                "x": "환자들은 에이전트가 더 많은 인내심과 공감을 보였다고 평가했지만, 불안을 덜어주는 데는 전공의가 낫다고 봤다. 저자들은 LLMs가 정보를 수집하고 의사가 이를 해석하는 분업을 제안한다. 이번 시험은 단일기관·단일 진료과·단일 언어로 진행됐으며, 후속 시험에서는 LLMs가 환자 결과를 개선하는지 검증해야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LLMsが診療記録を読み\n臨床試験候補を選別",
-          "body": "研究者らは、患者記録の臨床記述を読んで臨床試験の対象者を選別するLLMsを構築した。",
-          "mini_headline": "LLMsが臨床試験候補を選別",
+          "headline": "LLMエージェント、\n問診で研修医と同等",
+          "body": "単一施設の無作為化試験で、専用LLMエージェントは眼科研修医と同等に問診をこなした。",
+          "mini_headline": "問診するLLMエージェント",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-                "cap": "Fig. 1"
+                "t": "p",
+                "x": "臨床におけるLLMsの実世界エビデンスはまだ限られており、とりわけ問診（病歴聴取）ではそうだ。Luo et al.は単一施設の前向き無作為化比較試験で、専用のLLMエージェントが眼科研修医と同等の有効性で問診を行えることを示した。ただし、面接時間と患者の不安軽減の面ではトレードオフがあった。"
               },
               {
                 "t": "p",
-                "x": "臨床試験は新しい治療法を検証する主な手段だが、十分な被験者を集められずに失敗するものが多い。研究者は患者の記録を手作業で確認して被験者を探しており、時間と手間のかかる作業になっている。本研究は、臨床記述を用いて被験者のスクリーニングを支援する大規模言語モデルの開発を目指す。"
+                "x": "非盲検の本試験では、中国・広州の三次眼科センターで患者172人を登録し、3年以上の経験を持つ研修医か、眼科記録でファインチューニングされ事前に検証済みのLLMエージェントのいずれかに1:1で無作為に割り付けた。エージェントは研修医より平均17.67点高い質の病歴を得たが、所要時間はほぼ三倍だった（11.2分 vs. 3.1分）。"
               },
               {
                 "t": "p",
-                "x": "研究者らは、長文書でLLMsが抱える「Lost in the Middle」問題を緩和する三つの戦略、すなわち元の長文コンテキスト、固有表現認識に基づく抽出型要約、検索拡張生成(RAG)を比較し、2018 n2c2 Track 1 ベンチマークデータセットで評価した。"
-              },
-              {
-                "t": "p",
-                "x": "RAGを用いたMedGemma-27B-it モデルが91.2%と最高のmicro-F1スコアを達成した。ノート全文を使う場合と比べ、判断ごとの遅延を47%、総GPU-hoursを61%削減した。著者らは、RAGを備えた生成型LLMsが臨床試験の被験者募集を支援でき、実運用では効率と計算コストの両方を考慮すべきだと結論づけた。"
+                "x": "患者はエージェントの方が忍耐強く共感的だと評価したが、不安の軽減では研修医の方が優れていると考えた。著者らは、LLMsが情報を集め、医師がそれを解釈するという分業を提案している。本試験は単一施設・単一診療科・単一言語で行われたものであり、次の試験ではLLMsが患者アウトカムを改善するかを検証すべきだという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LLMs读取临床记录\n筛选试验候选人",
-          "body": "研究人员构建了能读取病历中临床叙述、为临床试验筛选受试者的LLMs。",
-          "mini_headline": "LLMs筛选试验候选人",
+          "headline": "LLM智能体问诊\n表现媲美住院医师",
+          "body": "在一项单中心随机试验中，专用LLM智能体的问诊表现与眼科住院医师相当。",
+          "mini_headline": "LLM智能体采集病史",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-                "cap": "Fig. 1"
+                "t": "p",
+                "x": "LLMs在临床诊疗中的真实世界证据仍然有限，病史采集领域尤其如此。Luo et al.在一项单中心前瞻性随机对照试验中证明，专用LLM智能体进行病史采集的效果可与眼科住院医师相当，但在问诊时长和缓解患者焦虑方面存在取舍。"
               },
               {
                 "t": "p",
-                "x": "临床试验是检验新疗法的主要途径，但许多试验因无法招募足够受试者而失败。研究者需人工查阅患者记录来识别受试者，过程缓慢且耗时。本研究旨在开发大语言模型，利用临床叙述辅助受试者筛选。"
+                "x": "这项开放标签试验在中国广州一家三级眼科中心纳入172名患者，按1:1随机分配给具有3年以上经验的住院医师，或经眼科病历微调、此前已验证的LLM智能体。智能体获得的病史质量平均比住院医师高17.67分，但耗时几乎是其三倍（11.2分钟 vs. 3.1分钟）。"
               },
               {
                 "t": "p",
-                "x": "研究人员比较了三种缓解LLMs在长文档上“Lost in the Middle”问题的策略：原始长上下文、基于命名实体识别的抽取式摘要，以及检索增强生成(RAG)，并在2018 n2c2 Track 1 基准数据集上进行评估。"
-              },
-              {
-                "t": "p",
-                "x": "采用RAG的MedGemma-27B-it 取得了最佳micro-F1分数91.2%。与使用完整笔记相比，它将每次决策的延迟降低47%，总GPU-hours减少61%。作者总结称，结合RAG的生成式LLMs可辅助临床试验招募，实际应用时应同时考虑效率和计算成本。"
+                "x": "患者认为智能体更有耐心、更具同理心，但认为住院医师更善于缓解焦虑。作者建议分工协作：LLMs负责收集信息，医生负责解读。该试验为单中心、单专科、单语言研究，后续试验应检验LLMs能否改善患者结局。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los LLMs leen notas clínicas\ny criban candidatos a ensayos",
-          "body": "Investigadores crearon LLMs que leen narrativas clínicas de los historiales para cribar sujetos de ensayos clínicos.",
-          "mini_headline": "LLMs para cribar candidatos a ensayos",
+          "headline": "Agente LLM iguala a residentes\nal tomar la historia clínica",
+          "body": "En un ensayo aleatorizado, un agente LLM especializado hizo la anamnesis tan bien como residentes de oftalmología.",
+          "mini_headline": "Un agente LLM toma historias clínicas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-                "cap": "Fig. 1"
+                "t": "p",
+                "x": "La evidencia del mundo real sobre los LLMs en la atención clínica sigue siendo limitada, sobre todo en la anamnesis. En un ensayo controlado aleatorizado, prospectivo y unicéntrico, Luo et al. demuestran que un agente LLM especializado puede realizar la anamnesis con la misma eficacia que los residentes de oftalmología, con contrapartidas en la duración de la entrevista y en el alivio de la ansiedad del paciente."
               },
               {
                 "t": "p",
-                "x": "Los ensayos clínicos son la principal vía para probar nuevos tratamientos, pero muchos fracasan porque no logran reclutar suficientes sujetos. Los investigadores revisan manualmente los historiales de los pacientes para identificar sujetos, un proceso lento y laborioso. Este estudio busca desarrollar modelos de lenguaje grandes que ayuden a cribar sujetos a partir de narrativas clínicas."
+                "x": "El ensayo abierto incluyó a 172 pacientes de un centro oftalmológico terciario de Guangzhou, China, asignados aleatoriamente 1:1 a un residente con 3 o más años de experiencia o a un agente LLM validado previamente y ajustado con historias oftalmológicas. El agente obtuvo historias de mayor calidad que los residentes, con 17.67 puntos más de media, pero tardó casi tres veces más (11.2 vs. 3.1 min)."
               },
               {
                 "t": "p",
-                "x": "Los investigadores compararon tres estrategias para mitigar el problema “Lost in the Middle” de los LLMs en documentos largos: el contexto largo original, el resumen extractivo basado en reconocimiento de entidades nombradas y la generación aumentada por recuperación (RAG), evaluadas con el conjunto de datos de referencia 2018 n2c2 Track 1."
-              },
-              {
-                "t": "p",
-                "x": "MedGemma-27B-it con RAG logró la mejor puntuación micro-F1, del 91.2%. Frente al uso de las notas completas, reduce la latencia por decisión en un 47% y el total de GPU-hours en un 61%. Los autores concluyen que los LLMs generativos con RAG pueden ayudar al reclutamiento para ensayos clínicos, y que su adopción real debe considerar tanto la eficiencia como el coste de cómputo."
+                "x": "Los pacientes valoraron que el agente mostraba más paciencia y más empatía, pero consideraron que los residentes eran mejores para reducir la ansiedad. Los autores proponen una división del trabajo: los LLMs recopilan la información y los médicos la interpretan. El ensayo fue unicéntrico, de una sola especialidad y en un solo idioma, y los próximos ensayos deberían comprobar si los LLMs mejoran los resultados de los pacientes."
               }
             ]
           }
@@ -919,201 +739,141 @@
       }
     },
     {
-      "id": "darpa-triage-challenge-robots",
+      "id": "mayo-psc-ct-prediction",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "로봇개·드론, DARPA\n트리아지 챌린지 우승",
-      "body": "사람과 로봇개·드론을 묶은 대학팀이 DARPA 재난 트리아지 챌린지에서 우승했다.",
-      "mini_headline": "로봇, DARPA 트리아지 우승",
+      "headline": "Mayo AI 일상 CT로\nPSC 합병증 예측",
+      "body": "Mayo Clinic은 일상 CT로 PSC 합병증을 최대 AUC 0.99로 맞혔다.",
+      "mini_headline": "일상 CT로 PSC 위험 예측",
       "tool": "Medicine",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "source": "AuntMinnie",
+      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16580151/rsna-ctbased-ai-models-could-help-predict-psc",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-            "cap": "Credit: DARPA | Paul Flacks"
+            "t": "p",
+            "x": "Mayo Clinic 연구진은 일상적으로 찍는 CT 스캔으로 원발성 경화성 담관염(PSC) 합병증을 예측하는 딥러닝 AI 모델을 개발해 11월 30일 RSNA 2026에서 발표했다. PSC는 담관을 손상시키는 드문 만성 간 질환으로, 약 10,000명 중 한 명꼴로 생긴다."
           },
           {
             "t": "p",
-            "x": "DARPA Triage Challenge는 사상자를 찾아 부상 정도를 평가하고, 인간 의료진이 누구부터 구할지 판단하도록 돕는 드론과 지상 로봇을 겨루는 대회였다. $1.5 million 대상은 맞춤형 드론과 Boston Dynamics의 Spot 로봇개 세 대를 묶은 University of Maryland 팀 RoboScout가 차지했다. 결선은 2026년 11월 5일부터 13일까지 텍사스주 College Station 인근 Disaster City에서 열렸다."
+            "x": "연구에는 환자 277명이 참여했다. 전체 볼륨 합성곱과 패치 기반 지도 대조 학습, 그래프 기반 3D 딥러닝 방식을 비교했고, 비대상성 진행은 128명(46.2%)에게서 나타났다. 홀드아웃 세트의 AUC는 그래프 모델(0.83), 볼륨 앙상블(0.94), 대조 학습 모델(모델 A 0.97, 모델 B 0.99) 순으로 높았다. 모델 B는 정확도 96%, 민감도 100%, 특이도 91.7%도 기록했다."
           },
           {
             "t": "p",
-            "x": "드론은 사상자마다 색깔 핀을 찍어 현장 지도를 그리고, Spot 로봇개는 건물 안과 차량 아래를 뒤진다. 한 로봇개는 두 미터 떨어진 곳에서 4K 카메라로 피부색 변화를 읽어 심박수를 잰다. 모은 정보는 모두 실제 외상 통계로 학습한 팀의 트리아지 AI ‘Morty’로 들어간다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-            "cap": "대회 기간 로봇들은 인간 의료진과 함께 움직였다. Credit: DARPA | Paul Flacks"
-          },
-          {
-            "t": "p",
-            "x": "RoboScout와 의료진은 사상자를 하나도 빠짐없이 찾았지만, 의료진만으로는 절반가량을 찾는 데 그쳤다. 팀은 회차마다 40퍼센트 가까이를 수동 조종으로 진행했다. Derek Paley는 “자율 운용이라도 사람의 감독이 필요하다”고 말했다."
+            "x": "공동 제1저자 Yujia Wei, MD, PhD는 “고무적인 점은 일상 진료 중 촬영한 스캔이 환자의 향후 간 합병증 위험을 이해하는 데에도 도움이 될 수 있다는 것”이라고 말했다. 이 모델이 환자 진료를 이끌려면 더 큰 다기관 연구와 전향적 평가가 필요하다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Robot dogs and drones win\nDARPA's triage challenge",
-          "body": "A university team pairing people with robot dogs and drones won DARPA's disaster Triage Challenge.",
-          "mini_headline": "Robots win\nDARPA triage",
+          "headline": "Mayo AI uses routine CT to\npredict PSC complications",
+          "body": "Mayo Clinic models predicted complications of primary sclerosing cholangitis from routine CT with an AUC of up to 0.99.",
+          "mini_headline": "Routine CT predicts PSC risk",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-                "cap": "Credit: DARPA | Paul Flacks"
+                "t": "p",
+                "x": "Mayo Clinic researchers developed AI models using deep learning that can predict primary sclerosing cholangitis (PSC) complications from routine CT scans, according to research presented November 30 at RSNA 2026. PSC is a rare, long-term liver disease that damages bile ducts and affects about one in 10,000 people."
               },
               {
                 "t": "p",
-                "x": "The DARPA Triage Challenge asked teams to build drones and ground robots that could find casualties, assess their injuries, and help human medics decide who to save first. The $1.5 million grand prize went to RoboScout, a University of Maryland team that paired custom drones with three Boston Dynamics Spot robot dogs. The finals ran at Disaster City near College Station, Texas, from November 5 to 13, 2026."
+                "x": "The study included 277 patients and compared whole-volume convolutional, patch-based supervised contrastive, and graph-based 3D deep learning approaches. Decompensation occurred in 128 patients (46.2%). On the held-out set, AUC rose from the graph model (0.83) to the volumetric ensemble (0.94) to the contrastive models (model A 0.97; model B 0.99). Model B also achieved 96% accuracy, 100% sensitivity and 91.7% specificity."
               },
               {
                 "t": "p",
-                "x": "Drones map the scene with color-coded pins for each casualty; the Spot dogs search inside buildings and under vehicles. A dog reads heart rate from skin-tone fluctuations with a 4K camera from two meters away. Everything goes into the team’s triage AI, Morty, trained on real-world trauma statistics."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-                "cap": "Robots worked alongside human medics during the competition. Credit: DARPA | Paul Flacks"
-              },
-              {
-                "t": "p",
-                "x": "RoboScout and its medics found every casualty; medics working alone found only about half. The team used manual control for nearly 40 percent of each run. “Human supervision is required, even for autonomous operation,” said Derek Paley."
+                "x": "“What’s encouraging is that scans obtained during routine clinical care may also help us understand a patient’s risk of future liver complications,” said co-lead author Yujia Wei, MD, PhD. Larger multicenter studies and prospective evaluation are needed before the model can guide patient care."
               }
             ]
           }
         },
         "ko": {
-          "headline": "로봇개·드론, DARPA\n트리아지 챌린지 우승",
-          "body": "사람과 로봇개·드론을 묶은 대학팀이 DARPA 재난 트리아지 챌린지에서 우승했다.",
-          "mini_headline": "로봇, DARPA 트리아지 우승",
+          "headline": "Mayo AI 일상 CT로\nPSC 합병증 예측",
+          "body": "Mayo Clinic은 일상 CT로 PSC 합병증을 최대 AUC 0.99로 맞혔다.",
+          "mini_headline": "일상 CT로 PSC 위험 예측",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-                "cap": "Credit: DARPA | Paul Flacks"
+                "t": "p",
+                "x": "Mayo Clinic 연구진은 일상적으로 찍는 CT 스캔으로 원발성 경화성 담관염(PSC) 합병증을 예측하는 딥러닝 AI 모델을 개발해 11월 30일 RSNA 2026에서 발표했다. PSC는 담관을 손상시키는 드문 만성 간 질환으로, 약 10,000명 중 한 명꼴로 생긴다."
               },
               {
                 "t": "p",
-                "x": "DARPA Triage Challenge는 사상자를 찾아 부상 정도를 평가하고, 인간 의료진이 누구부터 구할지 판단하도록 돕는 드론과 지상 로봇을 겨루는 대회였다. $1.5 million 대상은 맞춤형 드론과 Boston Dynamics의 Spot 로봇개 세 대를 묶은 University of Maryland 팀 RoboScout가 차지했다. 결선은 2026년 11월 5일부터 13일까지 텍사스주 College Station 인근 Disaster City에서 열렸다."
+                "x": "연구에는 환자 277명이 참여했다. 전체 볼륨 합성곱과 패치 기반 지도 대조 학습, 그래프 기반 3D 딥러닝 방식을 비교했고, 비대상성 진행은 128명(46.2%)에게서 나타났다. 홀드아웃 세트의 AUC는 그래프 모델(0.83), 볼륨 앙상블(0.94), 대조 학습 모델(모델 A 0.97, 모델 B 0.99) 순으로 높았다. 모델 B는 정확도 96%, 민감도 100%, 특이도 91.7%도 기록했다."
               },
               {
                 "t": "p",
-                "x": "드론은 사상자마다 색깔 핀을 찍어 현장 지도를 그리고, Spot 로봇개는 건물 안과 차량 아래를 뒤진다. 한 로봇개는 두 미터 떨어진 곳에서 4K 카메라로 피부색 변화를 읽어 심박수를 잰다. 모은 정보는 모두 실제 외상 통계로 학습한 팀의 트리아지 AI ‘Morty’로 들어간다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-                "cap": "대회 기간 로봇들은 인간 의료진과 함께 움직였다. Credit: DARPA | Paul Flacks"
-              },
-              {
-                "t": "p",
-                "x": "RoboScout와 의료진은 사상자를 하나도 빠짐없이 찾았지만, 의료진만으로는 절반가량을 찾는 데 그쳤다. 팀은 회차마다 40퍼센트 가까이를 수동 조종으로 진행했다. Derek Paley는 “자율 운용이라도 사람의 감독이 필요하다”고 말했다."
+                "x": "공동 제1저자 Yujia Wei, MD, PhD는 “고무적인 점은 일상 진료 중 촬영한 스캔이 환자의 향후 간 합병증 위험을 이해하는 데에도 도움이 될 수 있다는 것”이라고 말했다. 이 모델이 환자 진료를 이끌려면 더 큰 다기관 연구와 전향적 평가가 필요하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ロボット犬とドローン\nDARPAトリアージで優勝",
-          "body": "人とロボット犬、ドローンを組んだ大学チームがDARPAの災害トリアージ競技で優勝した。",
-          "mini_headline": "ロボットがDARPAトリアージで優勝",
+          "headline": "Mayo AI、通常CTで\nPSC合併症を予測",
+          "body": "Mayo ClinicのモデルはCTからPSCの合併症をAUC最大0.99で予測した。",
+          "mini_headline": "通常CTでPSCリスクを予測",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-                "cap": "Credit: DARPA | Paul Flacks"
+                "t": "p",
+                "x": "Mayo Clinicの研究者らは、深層学習を用いて通常のCTスキャンから原発性硬化性胆管炎（PSC）の合併症を予測できるAIモデルを開発した。11月30日にRSNA 2026で発表された研究による。PSCは胆管を傷つける、まれで長期にわたる肝疾患で、約10,000人に一人が罹患する。"
               },
               {
                 "t": "p",
-                "x": "DARPA Triage Challengeは、負傷者を見つけ、けがの程度を評価し、人間の医療者が誰を先に救うかを判断する手助けをするドローンと地上ロボットの開発を各チームに求めた。賞金$1.5 million の大賞は、独自ドローンとBoston DynamicsのSpotロボット犬三台を組み合わせたUniversity of MarylandのチームRoboScoutが獲得した。決勝は2026年11月5日から13日まで、テキサス州College Station近郊のDisaster Cityで行われた。"
+                "x": "研究には患者277人が参加し、全ボリューム畳み込み、パッチベースの教師あり対照学習、グラフベースの3D深層学習という手法を比較した。非代償化は128人（46.2%）で生じた。ホールドアウトセットでは、AUCはグラフモデル（0.83）からボリュメトリック・アンサンブル（0.94）、対照学習モデル（モデルA 0.97、モデルB 0.99）へと上昇した。モデルBは正解率96%、感度100%、特異度91.7%も達成した。"
               },
               {
                 "t": "p",
-                "x": "ドローンは負傷者ごとに色分けしたピンで現場を地図化し、Spotロボット犬は建物内や車両の下を捜索する。ロボット犬の一台は二メートル離れた場所から4K カメラで肌の色の変動を捉え、心拍数を読み取る。すべての情報は、実際の外傷統計で学習したチームのトリアージAI「Morty」に送られる。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-                "cap": "競技中、ロボットは人間の医療者と協働した。Credit: DARPA | Paul Flacks"
-              },
-              {
-                "t": "p",
-                "x": "RoboScoutと医療者は負傷者を全員見つけたが、医療者だけでは約半数しか見つけられなかった。チームは各回の40パーセント近くを手動操作で行った。「自律運用であっても人間の監督は必要だ」とDerek Paleyは語った。"
+                "x": "共同筆頭著者のYujia Wei, MD, PhDは「励みになるのは、日常診療で撮影されたスキャンが、患者の将来の肝合併症リスクの把握にも役立つかもしれないことだ」と述べた。このモデルを患者のケアに生かすには、より大規模な多施設研究と前向き評価が必要である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器狗与无人机\n赢得DARPA分诊挑战",
-          "body": "一支让人与机器狗、无人机协同的大学团队赢得了DARPA灾难分诊挑战赛。",
-          "mini_headline": "机器人赢得DARPA分诊赛",
+          "headline": "Mayo AI用常规CT\n预测PSC并发症",
+          "body": "Mayo Clinic模型用常规CT预测原发性硬化性胆管炎并发症，AUC最高达0.99。",
+          "mini_headline": "常规CT预测PSC风险",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-                "cap": "Credit: DARPA | Paul Flacks"
+                "t": "p",
+                "x": "Mayo Clinic研究人员利用深度学习开发出AI模型，可通过常规CT扫描预测原发性硬化性胆管炎（PSC）的并发症。该研究于11月30日在RSNA 2026上发表。PSC是一种罕见的长期肝病，会损伤胆管，发病率约为每10,000人中一人。"
               },
               {
                 "t": "p",
-                "x": "DARPA Triage Challenge要求各队打造能够寻找伤员、评估伤情并帮助人类医护人员决定先救谁的无人机和地面机器人。$1.5 million 大奖由University of Maryland团队RoboScout获得，该队将定制无人机与三只Boston Dynamics Spot机器狗配合使用。决赛于2026年11月5日至13日在得克萨斯州College Station附近的Disaster City举行。"
+                "x": "研究纳入277名患者，比较了全容积卷积、基于图块的监督对比学习以及基于图的3D深度学习方法。128名患者（46.2%）出现失代偿。在留出测试集上，AUC从图模型（0.83）到体积集成模型（0.94），再到对比学习模型（模型A 0.97；模型B 0.99）依次升高。模型B还实现了96%的准确率、100%的敏感度和91.7%的特异度。"
               },
               {
                 "t": "p",
-                "x": "无人机为每名伤员标注颜色编码的图钉来绘制现场地图；Spot机器狗则在建筑物内和车辆下方搜索。一只机器狗可在两米外用4K 摄像头通过肤色波动读取心率。所有信息都会汇入该队以真实创伤统计数据训练的分诊AI“Morty”。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-                "cap": "比赛期间，机器人与人类医护人员协同工作。Credit: DARPA | Paul Flacks"
-              },
-              {
-                "t": "p",
-                "x": "RoboScout及其医护人员找到了全部伤员；仅靠医护人员只找到约一半。该队在每轮中有近40%的时间采用手动控制。Derek Paley表示：“即使是自主运行，也需要人类监督。”"
+                "x": "共同第一作者Yujia Wei, MD, PhD表示：“令人鼓舞的是，常规临床诊疗中获得的扫描也可能帮助我们了解患者未来发生肝脏并发症的风险。”在该模型能够指导患者诊疗之前，还需要更大规模的多中心研究和前瞻性评估。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Perros robot y drones ganan\nel Triage Challenge de DARPA",
-          "body": "Un equipo universitario que combinó personas, perros robot y drones ganó el Triage Challenge de DARPA para desastres.",
-          "mini_headline": "Robots ganan el triaje de DARPA",
+          "headline": "Una AI de Mayo usa CT de rutina\ny predice complicaciones de PSC",
+          "body": "Mayo Clinic predijo complicaciones de colangitis esclerosante primaria con CT rutinarias y un AUC de hasta 0.99.",
+          "mini_headline": "La CT de rutina predice el riesgo de PSC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-                "cap": "Credit: DARPA | Paul Flacks"
+                "t": "p",
+                "x": "Investigadores de Mayo Clinic desarrollaron modelos de AI basados en aprendizaje profundo capaces de predecir complicaciones de la colangitis esclerosante primaria (PSC) a partir de CT de rutina, según una investigación presentada el 30 de noviembre en RSNA 2026. La PSC es una enfermedad hepática rara y de larga evolución que daña los conductos biliares y afecta aproximadamente a una de cada 10,000 personas."
               },
               {
                 "t": "p",
-                "x": "El DARPA Triage Challenge pidió a los equipos construir drones y robots terrestres capaces de encontrar víctimas, evaluar sus lesiones y ayudar a los sanitarios humanos a decidir a quién salvar primero. El gran premio de $1.5 million fue para RoboScout, un equipo de la University of Maryland que combinó drones propios con tres perros robot Spot de Boston Dynamics. La final se celebró en Disaster City, cerca de College Station, Texas, del 5 al 13 de noviembre de 2026."
+                "x": "El estudio incluyó a 277 pacientes y comparó enfoques de aprendizaje profundo 3D: convolucional de volumen completo, contrastivo supervisado basado en parches y basado en grafos. La descompensación se produjo en 128 pacientes (46.2%). En el conjunto reservado, el AUC aumentó del modelo de grafos (0.83) al ensamble volumétrico (0.94) y a los modelos contrastivos (modelo A 0.97; modelo B 0.99). El modelo B también alcanzó un 96% de exactitud, un 100% de sensibilidad y un 91.7% de especificidad."
               },
               {
                 "t": "p",
-                "x": "Los drones cartografían la escena con marcadores de colores para cada víctima; los perros Spot buscan dentro de edificios y bajo vehículos. Un perro lee la frecuencia cardiaca a partir de fluctuaciones del tono de piel con una cámara 4K desde dos metros de distancia. Todo se envía a la AI de triaje del equipo, Morty, entrenada con estadísticas reales de traumatismos."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-                "cap": "Los robots trabajaron junto a sanitarios humanos durante la competición. Credit: DARPA | Paul Flacks"
-              },
-              {
-                "t": "p",
-                "x": "RoboScout y sus sanitarios encontraron a todas las víctimas; los sanitarios que trabajaron solos hallaron solo cerca de la mitad. El equipo usó control manual durante casi el 40 por ciento de cada recorrido. “La supervisión humana es necesaria, incluso para la operación autónoma”, dijo Derek Paley."
+                "x": "“Lo alentador es que los estudios obtenidos durante la atención clínica de rutina también pueden ayudarnos a comprender el riesgo de un paciente de sufrir futuras complicaciones hepáticas”, dijo Yujia Wei, MD, PhD, coautor principal. Se necesitan estudios multicéntricos más amplios y una evaluación prospectiva antes de que el modelo pueda guiar la atención de los pacientes."
               }
             ]
           }
@@ -1121,129 +881,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "로봇개·드론, DARPA\n트리아지 챌린지 우승",
-          "body": "사람과 로봇개·드론을 묶은 대학팀이 DARPA 재난 트리아지 챌린지에서 우승했다.",
-          "mini_headline": "로봇, DARPA 트리아지 우승",
+          "headline": "Mayo AI 일상 CT로\nPSC 합병증 예측",
+          "body": "Mayo Clinic은 CT로 PSC 합병증을 최대 AUC 0.99로 예측했다.",
+          "mini_headline": "일상 CT로 PSC 위험 예측",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-                "cap": "Credit: DARPA | Paul Flacks"
+                "t": "p",
+                "x": "Mayo Clinic 연구진이 딥러닝을 활용해 일상적인 CT 스캔으로 원발성 경화성 담관염(PSC) 합병증을 예측하는 AI 모델을 개발했다고 11월 30일 RSNA 2026에서 발표했다. PSC는 담관을 손상시키는 드문 만성 간 질환으로, 약 10,000명 중 한 명꼴로 발생한다."
               },
               {
                 "t": "p",
-                "x": "DARPA Triage Challenge는 사상자를 찾고 부상 정도를 평가하며 인간 의료진이 누구를 먼저 구할지 판단하도록 돕는 드론과 지상 로봇을 만드는 과제였다. $1.5 million 대상은 맞춤형 드론과 Boston Dynamics의 Spot 로봇개 세 대를 짝지은 University of Maryland 팀 RoboScout에 돌아갔다. 결선은 2026년 11월 5일부터 13일까지 텍사스주 College Station 인근 Disaster City에서 열렸다."
+                "x": "연구에는 환자 277명이 참여했으며, 전체 볼륨 합성곱, 패치 기반 지도 대조 학습, 그래프 기반 3D 딥러닝 방식을 비교했다. 비대상성 진행은 128명(46.2%)에서 나타났다. 홀드아웃 세트에서 AUC는 그래프 모델(0.83)에서 볼륨 앙상블(0.94), 대조 학습 모델(모델 A 0.97, 모델 B 0.99) 순으로 높아졌다. 모델 B는 정확도 96%, 민감도 100%, 특이도 91.7%도 기록했다."
               },
               {
                 "t": "p",
-                "x": "드론은 사상자마다 색으로 구분한 핀을 찍어 현장 지도를 만들고, Spot 로봇개는 건물 안과 차량 아래를 수색한다. 로봇개 한 마리는 두 미터 떨어진 곳에서 4K 카메라로 피부색 변화를 읽어 심박수를 잰다. 모든 정보는 실제 외상 통계로 학습한 팀의 트리아지 AI ‘Morty’로 들어간다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-                "cap": "대회 기간 로봇들은 인간 의료진과 함께 활동했다. Credit: DARPA | Paul Flacks"
-              },
-              {
-                "t": "p",
-                "x": "RoboScout와 의료진은 사상자를 모두 찾아냈지만, 의료진만으로는 약 절반을 찾는 데 그쳤다. 팀은 매 회차의 40퍼센트 가까이를 수동 조종으로 진행했다. Derek Paley는 “자율 운용이라도 사람의 감독이 필요하다”고 말했다."
+                "x": "공동 제1저자 Yujia Wei, MD, PhD는 “고무적인 점은 일상 진료 중 촬영한 스캔이 환자의 향후 간 합병증 위험을 이해하는 데에도 도움이 될 수 있다는 것”이라고 말했다. 이 모델이 환자 진료를 이끌려면 더 큰 다기관 연구와 전향적 평가가 필요하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ロボット犬とドローン\nDARPAトリアージで優勝",
-          "body": "人とロボット犬、ドローンを組んだ大学チームがDARPAの災害トリアージ競技で優勝した。",
-          "mini_headline": "ロボットがDARPAトリアージで優勝",
+          "headline": "Mayo AI、通常CTで\nPSC合併症を予測",
+          "body": "Mayo ClinicのモデルはCTからPSCの合併症をAUC最大0.99で予測した。",
+          "mini_headline": "通常CTでPSCリスクを予測",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-                "cap": "Credit: DARPA | Paul Flacks"
+                "t": "p",
+                "x": "Mayo Clinicの研究者らは、深層学習を用いて通常のCTスキャンから原発性硬化性胆管炎（PSC）の合併症を予測できるAIモデルを開発した。11月30日にRSNA 2026で発表された研究による。PSCは胆管を傷つける、まれで長期にわたる肝疾患で、約10,000人に一人が罹患する。"
               },
               {
                 "t": "p",
-                "x": "DARPA Triage Challengeは、負傷者を見つけ、けがの程度を評価し、人間の医療者が誰を先に救うかを判断する手助けをするドローンと地上ロボットの開発を各チームに求めた。賞金$1.5 million の大賞は、独自ドローンとBoston DynamicsのSpotロボット犬三台を組み合わせたUniversity of MarylandのチームRoboScoutが獲得した。決勝は2026年11月5日から13日まで、テキサス州College Station近郊のDisaster Cityで行われた。"
+                "x": "研究には患者277人が参加し、全ボリューム畳み込み、パッチベースの教師あり対照学習、グラフベースの3D深層学習という手法を比較した。非代償化は128人（46.2%）で生じた。ホールドアウトセットでは、AUCはグラフモデル（0.83）からボリュメトリック・アンサンブル（0.94）、対照学習モデル（モデルA 0.97、モデルB 0.99）へと上昇した。モデルBは正解率96%、感度100%、特異度91.7%も達成した。"
               },
               {
                 "t": "p",
-                "x": "ドローンは負傷者ごとに色分けしたピンで現場を地図化し、Spotロボット犬は建物内や車両の下を捜索する。ロボット犬の一台は二メートル離れた場所から4K カメラで肌の色の変動を捉え、心拍数を読み取る。すべての情報は、実際の外傷統計で学習したチームのトリアージAI「Morty」に送られる。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-                "cap": "競技中、ロボットは人間の医療者と協働した。Credit: DARPA | Paul Flacks"
-              },
-              {
-                "t": "p",
-                "x": "RoboScoutと医療者は負傷者を全員見つけたが、医療者だけでは約半数しか見つけられなかった。チームは各回の40パーセント近くを手動操作で行った。「自律運用であっても人間の監督は必要だ」とDerek Paleyは語った。"
+                "x": "共同筆頭著者のYujia Wei, MD, PhDは「励みになるのは、日常診療で撮影されたスキャンが、患者の将来の肝合併症リスクの把握にも役立つかもしれないことだ」と述べた。このモデルを患者のケアに生かすには、より大規模な多施設研究と前向き評価が必要である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器狗与无人机\n赢得DARPA分诊挑战",
-          "body": "一支让人与机器狗、无人机协同的大学团队赢得了DARPA灾难分诊挑战赛。",
-          "mini_headline": "机器人赢得DARPA分诊赛",
+          "headline": "Mayo AI用常规CT\n预测PSC并发症",
+          "body": "Mayo Clinic模型用常规CT预测原发性硬化性胆管炎并发症，AUC最高达0.99。",
+          "mini_headline": "常规CT预测PSC风险",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-                "cap": "Credit: DARPA | Paul Flacks"
+                "t": "p",
+                "x": "Mayo Clinic研究人员利用深度学习开发出AI模型，可通过常规CT扫描预测原发性硬化性胆管炎（PSC）的并发症。该研究于11月30日在RSNA 2026上发表。PSC是一种罕见的长期肝病，会损伤胆管，发病率约为每10,000人中一人。"
               },
               {
                 "t": "p",
-                "x": "DARPA Triage Challenge要求各队打造能够寻找伤员、评估伤情并帮助人类医护人员决定先救谁的无人机和地面机器人。$1.5 million 大奖由University of Maryland团队RoboScout获得，该队将定制无人机与三只Boston Dynamics Spot机器狗配合使用。决赛于2026年11月5日至13日在得克萨斯州College Station附近的Disaster City举行。"
+                "x": "研究纳入277名患者，比较了全容积卷积、基于图块的监督对比学习以及基于图的3D深度学习方法。128名患者（46.2%）出现失代偿。在留出测试集上，AUC从图模型（0.83）到体积集成模型（0.94），再到对比学习模型（模型A 0.97；模型B 0.99）依次升高。模型B还实现了96%的准确率、100%的敏感度和91.7%的特异度。"
               },
               {
                 "t": "p",
-                "x": "无人机为每名伤员标注颜色编码的图钉来绘制现场地图；Spot机器狗则在建筑物内和车辆下方搜索。一只机器狗可在两米外用4K 摄像头通过肤色波动读取心率。所有信息都会汇入该队以真实创伤统计数据训练的分诊AI“Morty”。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-                "cap": "比赛期间，机器人与人类医护人员协同工作。Credit: DARPA | Paul Flacks"
-              },
-              {
-                "t": "p",
-                "x": "RoboScout及其医护人员找到了全部伤员；仅靠医护人员只找到约一半。该队在每轮中有近40%的时间采用手动控制。Derek Paley表示：“即使是自主运行，也需要人类监督。”"
+                "x": "共同第一作者Yujia Wei, MD, PhD表示：“令人鼓舞的是，常规临床诊疗中获得的扫描也可能帮助我们了解患者未来发生肝脏并发症的风险。”在该模型能够指导患者诊疗之前，还需要更大规模的多中心研究和前瞻性评估。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Perros robot y drones ganan\nel Triage Challenge de DARPA",
-          "body": "Un equipo universitario que combinó personas, perros robot y drones ganó el Triage Challenge de DARPA para desastres.",
-          "mini_headline": "Robots ganan el triaje de DARPA",
+          "headline": "Una AI de Mayo usa CT de rutina\ny predice complicaciones de PSC",
+          "body": "Mayo Clinic predijo complicaciones de colangitis esclerosante primaria con CT rutinarias y un AUC de hasta 0.99.",
+          "mini_headline": "La CT de rutina predice el riesgo de PSC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-                "cap": "Credit: DARPA | Paul Flacks"
+                "t": "p",
+                "x": "Investigadores de Mayo Clinic desarrollaron modelos de AI basados en aprendizaje profundo capaces de predecir complicaciones de la colangitis esclerosante primaria (PSC) a partir de CT de rutina, según una investigación presentada el 30 de noviembre en RSNA 2026. La PSC es una enfermedad hepática rara y de larga evolución que daña los conductos biliares y afecta aproximadamente a una de cada 10,000 personas."
               },
               {
                 "t": "p",
-                "x": "El DARPA Triage Challenge pidió a los equipos construir drones y robots terrestres capaces de encontrar víctimas, evaluar sus lesiones y ayudar a los sanitarios humanos a decidir a quién salvar primero. El gran premio de $1.5 million fue para RoboScout, un equipo de la University of Maryland que combinó drones propios con tres perros robot Spot de Boston Dynamics. La final se celebró en Disaster City, cerca de College Station, Texas, del 5 al 13 de noviembre de 2026."
+                "x": "El estudio incluyó a 277 pacientes y comparó enfoques de aprendizaje profundo 3D: convolucional de volumen completo, contrastivo supervisado basado en parches y basado en grafos. La descompensación se produjo en 128 pacientes (46.2%). En el conjunto reservado, el AUC aumentó del modelo de grafos (0.83) al ensamble volumétrico (0.94) y a los modelos contrastivos (modelo A 0.97; modelo B 0.99). El modelo B también alcanzó un 96% de exactitud, un 100% de sensibilidad y un 91.7% de especificidad."
               },
               {
                 "t": "p",
-                "x": "Los drones cartografían la escena con marcadores de colores para cada víctima; los perros Spot buscan dentro de edificios y bajo vehículos. Un perro lee la frecuencia cardiaca a partir de fluctuaciones del tono de piel con una cámara 4K desde dos metros de distancia. Todo se envía a la AI de triaje del equipo, Morty, entrenada con estadísticas reales de traumatismos."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-boston-dynamics-spot-high-res-Large.jpeg",
-                "cap": "Los robots trabajaron junto a sanitarios humanos durante la competición. Credit: DARPA | Paul Flacks"
-              },
-              {
-                "t": "p",
-                "x": "RoboScout y sus sanitarios encontraron a todas las víctimas; los sanitarios que trabajaron solos hallaron solo cerca de la mitad. El equipo usó control manual durante casi el 40 por ciento de cada recorrido. “La supervisión humana es necesaria, incluso para la operación autónoma”, dijo Derek Paley."
+                "x": "“Lo alentador es que los estudios obtenidos durante la atención clínica de rutina también pueden ayudarnos a comprender el riesgo de un paciente de sufrir futuras complicaciones hepáticas”, dijo Yujia Wei, MD, PhD, coautor principal. Se necesitan estudios multicéntricos más amplios y una evaluación prospectiva antes de que el modelo pueda guiar la atención de los pacientes."
               }
             ]
           }
@@ -1251,15 +971,15 @@
       }
     },
     {
-      "id": "mayo-cholangio-rna-subtyping",
+      "id": "mittr-pfizer-ai-drug-industry",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Mayo 모델, 담관암\n아형 분류 간소화",
-      "body": "Mayo 모델이 RNA 측정 20개로 249명 담관암 아형을 약 84% 맞혔다.",
-      "mini_headline": "담관암 아형 분류 간소화",
+      "headline": "Pfizer “신약 개발\n모든 단계에 AI”",
+      "body": "Pfizer는 업계에 번지는 AI가 벌써 신약 개발 전반을 좌우한다고 말한다.",
+      "mini_headline": "신약 개발에 스며든 AI",
       "tool": "Medicine",
-      "source": "Mayo Clinic News Network",
-      "url": "https://newsnetwork.mayoclinic.org/discussion/new-machine-learning-method-could-make-cholangiocarcinoma-molecular-subtyping-faster-more-accessible/",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
@@ -1267,185 +987,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-            "cap": "Getty"
+            "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+            "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
           },
           {
             "t": "p",
-            "x": "Mayo Clinic 연구진이 담관암(cholangiocarcinoma)의 분자 아형을 가르는 방법을 내놨다. 이 방법을 쓰면 더 많은 환자 집단을 연구하고 더 효과적인 치료법을 찾기가 수월해질 수 있다. 연구 결과는 Mayo Clinic Proceedings에 실렸다."
+            "x": "Pfizer는 AI가 이미 신약 개발 과정의 “모든” 부분에 영향을 준다고 말한다. Anthropic의 CEO Dario Amodei는 생물학자를 채용하고 바이오테크 기업을 인수하면서, AI가 알츠하이머병과 심장마비, 정신질환을 “십 년도 안 되어” “과거의 유물”로 만들 것이라고 주장해 왔다. 하지만 신약은 보통 인체 시험에만 일곱 해를 쓰고, Google의 AI-drug 분사 기업 Isomorphic Labs는 11월 $5B 규모 자금을 조달하고도 아직 인체 시험을 하나도 시작하지 않았다."
           },
           {
             "t": "p",
-            "x": "개념 증명 연구에서 모델은 Mayo Clinic과 중국 Fudan University에서 치료받은 환자 249명의 종양 데이터로, 기존에는 35,000개가 넘는 분자 측정값으로 밝혀내던 담관암 종양 유형을 RNA 측정값 20개로 근사했다. 정확도는 약 84%였다."
-          },
-          {
-            "t": "img",
-            "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-            "cap": "Rory Smoot, M.D."
+            "x": "Pfizer의 최고과학책임자이자 R&D 총괄 사장인 Chris Boshoff는 Pfizer에서 AI가 문서 초안 작성부터 의약품을 파는 140개국에서 들어오는 수천 건의 안전성 보고서 요약까지 “모든 일에” 이미 쓰인다고 말한다. Pfizer는 지난 5월 신약 분자를 위한 자체 생성 모델 FLOWR를 공개했다."
           },
           {
             "t": "p",
-            "x": "책임저자 Rory Smoot, M.D.는 “기존 정보를 단순화해 기관 간에 공유하도록 돕는 방법을 만들고 싶었다”고 말했다. 여러 연구 기관에서 널리 쓸 수 있을지는 추가 검증을 거쳐야 판단할 수 있다."
+            "x": "Boshoff는 후기 임상에서 성공적으로 시험할 만한 유망 신약 수를 두 배로 늘리는 것이 Pfizer의 목표라고 말한다. 그는 “AI로 하루아침에 해결되는 일이 아니다”라며 “우리에게는 그것이 매일 하는 모든 일에 서서히 스며들고 있다”고 덧붙인다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Mayo model simplifies\nbile duct cancer subtyping",
-          "body": "Mayo's model using 20 RNA measurements approximated bile duct cancer subtypes with about 84% accuracy in 249 patients.",
-          "mini_headline": "Simpler bile duct\ncancer subtyping",
+          "headline": "Pfizer says AI now touches\nevery step of drug development",
+          "body": "Pfizer says AI already shapes every part of drug development as it spreads through the industry from within.",
+          "mini_headline": "AI inside drug development",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-                "cap": "Getty"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinic researchers developed a method to classify molecular subtypes of cholangiocarcinoma, or bile duct cancer, an approach that could make it easier for researchers to study larger groups of patients and discover more effective therapies. The study was published in Mayo Clinic Proceedings."
+                "x": "Pfizer says AI is already affecting \"every\" part of the drug development process. Anthropic's CEO Dario Amodei has been hiring biologists, buying biotech companies, and claiming AI will turn Alzheimer's disease, heart attacks, and mental illness into “relics of the past” in “less than a decade.” But a new drug typically spends seven years in human testing, and Google's AI-drug spinout Isomorphic Labs, despite raising $5 billion in November, has yet to initiate any human trials."
               },
               {
                 "t": "p",
-                "x": "In the proof-of-concept study, using tumor data from 249 patients treated at Mayo Clinic and Fudan University in China, the model used 20 RNA measurements to approximate cholangiocarcinoma tumor types previously identified using more than 35,000 molecular measurements. The model achieved about 84% accuracy."
-              },
-              {
-                "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-                "cap": "Rory Smoot, M.D."
+                "x": "At Pfizer, says Chris Boshoff, its chief scientific officer and president of R&D, AI is already being used “for everything,” including drafting documents and summarizing thousands of safety reports from the 140 countries where it sells drugs. Last May, Pfizer presented its own generative model for new drug molecules, FLOWR."
               },
               {
                 "t": "p",
-                "x": "“We wanted to develop a method to help simplify and share this existing information across institutions,” says senior author Rory Smoot, M.D. The method needs further validation before researchers can determine whether it can be used broadly across research institutions."
+                "x": "Boshoff says Pfizer's goal is to double the number of promising drugs it can successfully test in late-stage studies. “This isn’t solved in a day by AI,” he says. “For us, it’s creeping into everything we are doing every day.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Mayo 모델, 담관암\n아형 분류 간소화",
-          "body": "Mayo 모델이 RNA 측정 20개로 249명 담관암 아형을 약 84% 맞혔다.",
-          "mini_headline": "담관암 아형 분류 간소화",
+          "headline": "Pfizer “신약 개발\n모든 단계에 AI”",
+          "body": "Pfizer는 업계에 번지는 AI가 벌써 신약 개발 전반을 좌우한다고 말한다.",
+          "mini_headline": "신약 개발에 스며든 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-                "cap": "Getty"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinic 연구진이 담관암(cholangiocarcinoma)의 분자 아형을 가르는 방법을 내놨다. 이 방법을 쓰면 더 많은 환자 집단을 연구하고 더 효과적인 치료법을 찾기가 수월해질 수 있다. 연구 결과는 Mayo Clinic Proceedings에 실렸다."
+                "x": "Pfizer는 AI가 이미 신약 개발 과정의 “모든” 부분에 영향을 준다고 말한다. Anthropic의 CEO Dario Amodei는 생물학자를 채용하고 바이오테크 기업을 인수하면서, AI가 알츠하이머병과 심장마비, 정신질환을 “십 년도 안 되어” “과거의 유물”로 만들 것이라고 주장해 왔다. 하지만 신약은 보통 인체 시험에만 일곱 해를 쓰고, Google의 AI-drug 분사 기업 Isomorphic Labs는 11월 $5B 규모 자금을 조달하고도 아직 인체 시험을 하나도 시작하지 않았다."
               },
               {
                 "t": "p",
-                "x": "개념 증명 연구에서 모델은 Mayo Clinic과 중국 Fudan University에서 치료받은 환자 249명의 종양 데이터로, 기존에는 35,000개가 넘는 분자 측정값으로 밝혀내던 담관암 종양 유형을 RNA 측정값 20개로 근사했다. 정확도는 약 84%였다."
-              },
-              {
-                "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-                "cap": "Rory Smoot, M.D."
+                "x": "Pfizer의 최고과학책임자이자 R&D 총괄 사장인 Chris Boshoff는 Pfizer에서 AI가 문서 초안 작성부터 의약품을 파는 140개국에서 들어오는 수천 건의 안전성 보고서 요약까지 “모든 일에” 이미 쓰인다고 말한다. Pfizer는 지난 5월 신약 분자를 위한 자체 생성 모델 FLOWR를 공개했다."
               },
               {
                 "t": "p",
-                "x": "책임저자 Rory Smoot, M.D.는 “기존 정보를 단순화해 기관 간에 공유하도록 돕는 방법을 만들고 싶었다”고 말했다. 여러 연구 기관에서 널리 쓸 수 있을지는 추가 검증을 거쳐야 판단할 수 있다."
+                "x": "Boshoff는 후기 임상에서 성공적으로 시험할 만한 유망 신약 수를 두 배로 늘리는 것이 Pfizer의 목표라고 말한다. 그는 “AI로 하루아침에 해결되는 일이 아니다”라며 “우리에게는 그것이 매일 하는 모든 일에 서서히 스며들고 있다”고 덧붙인다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mayoのモデル\n胆管がん亜型分類を簡素化",
-          "body": "MayoのモデルはRNA測定20項目で249人の胆管がん亜型を約84%の精度で近似した。",
-          "mini_headline": "胆管がん亜型分類を簡素化",
+          "headline": "Pfizer、AIが\n創薬の全工程に浸透",
+          "body": "Pfizerによれば、AIは業界に内側から広がり、既に創薬のあらゆる部分を形作っている。",
+          "mini_headline": "創薬の内側に入り込むAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-                "cap": "Getty"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinicの研究者らは、胆管がん(cholangiocarcinoma)の分子亜型を分類する手法を開発した。研究者がより大きな患者集団を調べ、より効果的な治療法を見つけやすくなる可能性がある。研究はMayo Clinic Proceedingsに掲載された。"
+                "x": "Pfizerは、AIがすでに創薬プロセスの「あらゆる」部分に影響を与えていると言う。AnthropicのCEOであるDario Amodeiは生物学者を雇い、バイオテク企業を買収し、AIがアルツハイマー病や心臓発作、精神疾患を「十年もたたないうちに」「過去の遺物」に変えると主張してきた。しかし新薬は通常、ヒトでの試験に七年を費やす。GoogleからスピンアウトしたAI-drug企業Isomorphic Labsは、11月に$5B を調達したにもかかわらず、まだヒト試験を一つも開始していない。"
               },
               {
                 "t": "p",
-                "x": "概念実証研究では、Mayo Clinicと中国のFudan Universityで治療を受けた患者249人の腫瘍データを用い、モデルは20のRNA測定値で、これまで35,000超の分子測定値で特定されていた胆管がんの腫瘍型を近似した。精度は約84%だった。"
-              },
-              {
-                "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-                "cap": "Rory Smoot, M.D."
+                "x": "Pfizerの最高科学責任者でR&D部門プレジデントのChris Boshoffによると、同社ではAIがすでに「あらゆることに」使われており、文書の下書きや、医薬品を販売する140カ国から寄せられる数千件の安全性報告の要約も含まれる。Pfizerは去る5月、新薬分子向けの独自の生成モデルFLOWRを発表した。"
               },
               {
                 "t": "p",
-                "x": "「既存の情報を簡素化し、施設間で共有できるようにする手法を開発したかった」と、責任著者のRory Smoot, M.D.は述べる。研究機関全体で広く使えるかを判断するには、さらなる検証が必要だ。"
+                "x": "Boshoffは、Pfizerの目標は後期試験で成功裏に検証できる有望な薬の数を倍増させることだと語る。「これはAIで一日にして解決するものではない」と彼は言う。「私たちにとって、それは日々行っているあらゆることに少しずつ入り込んできている」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mayo模型简化\n胆管癌亚型分类",
-          "body": "Mayo模型用20项RNA测量值近似分出249名患者的胆管癌亚型，准确率约84%。",
-          "mini_headline": "胆管癌亚型分类更简便",
+          "headline": "Pfizer称AI已渗透\n药物研发每个环节",
+          "body": "Pfizer表示，AI正从内部向整个行业扩散，并已影响药物研发的每个环节。",
+          "mini_headline": "AI深入药物研发",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-                "cap": "Getty"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinic研究人员开发出一种对胆管癌(cholangiocarcinoma)分子亚型进行分类的方法，这一方法可能让研究人员更容易研究更大规模的患者群体，并发现更有效的疗法。该研究发表于Mayo Clinic Proceedings。"
+                "x": "Pfizer表示，AI已在影响药物研发流程的“每一个”环节。Anthropic的CEO Dario Amodei一直在招聘生物学家、收购生物科技公司，并声称AI将在“不到十年”内让阿尔茨海默病、心脏病发作和精神疾病成为“过去的遗迹”。但一款新药通常要在人体试验中耗费七年，而Google旗下的AI-drug衍生公司Isomorphic Labs尽管在11月融资$5B ，至今仍未启动任何人体试验。"
               },
               {
                 "t": "p",
-                "x": "在这项概念验证研究中，研究团队使用在Mayo Clinic和中国Fudan University接受治疗的249名患者的肿瘤数据，模型仅用20项RNA测量值，就近似还原了此前需借助超过35,000项分子测量值才能识别的胆管癌肿瘤类型。模型准确率约为84%。"
-              },
-              {
-                "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-                "cap": "Rory Smoot, M.D."
+                "x": "Pfizer首席科学官兼R&D总裁Chris Boshoff表示，AI在Pfizer已被用于“一切”，包括起草文件，以及汇总来自其药品销售所在的140个国家的数千份安全报告。Pfizer在5月发布了自研的新药分子生成模型FLOWR。"
               },
               {
                 "t": "p",
-                "x": "资深作者Rory Smoot, M.D.表示：“我们希望开发一种方法，帮助简化这些现有信息，并在各机构之间共享。”该方法还需进一步验证，研究人员才能确定它能否在各研究机构广泛使用。"
+                "x": "Boshoff表示，Pfizer的目标是将能够在后期研究中成功测试的潜力药物数量翻一番。“这不是靠AI一天就能解决的，”他说，“对我们来说，它正逐渐渗透到我们每天所做的一切之中。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un modelo de Mayo simplifica\nsubtipos de cáncer biliar",
-          "body": "Con 20 medidas de RNA, un modelo de Mayo acertó cerca del 84% de subtipos de cáncer biliar en 249 pacientes.",
-          "mini_headline": "Subtipado más simple\nde cáncer biliar",
+          "headline": "Pfizer: la AI ya abarca todo\nel desarrollo de fármacos",
+          "body": "Pfizer afirma que la AI ya moldea cada parte del desarrollo de fármacos y se extiende por la industria desde dentro.",
+          "mini_headline": "La AI dentro del desarrollo de fármacos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-                "cap": "Getty"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
               },
               {
                 "t": "p",
-                "x": "Investigadores de Mayo Clinic desarrollaron un método para clasificar subtipos moleculares del colangiocarcinoma, o cáncer de vías biliares, un enfoque que podría facilitar a los investigadores el estudio de grupos más grandes de pacientes y el descubrimiento de terapias más eficaces. El estudio se publicó en Mayo Clinic Proceedings."
+                "x": "Pfizer afirma que la AI ya está influyendo en “cada” parte del proceso de desarrollo de fármacos. El CEO de Anthropic, Dario Amodei, ha estado contratando biólogos, comprando empresas biotecnológicas y asegurando que la AI convertirá la enfermedad de Alzheimer, los infartos y las enfermedades mentales en “reliquias del pasado” en “menos de una década”. Pero un nuevo fármaco suele pasar siete años en ensayos con humanos, y Isomorphic Labs, la escisión de Google dedicada a fármacos con AI (AI-drug), pese a haber recaudado 5 mil millones de dólares en noviembre, aún no ha iniciado ningún ensayo en humanos."
               },
               {
                 "t": "p",
-                "x": "En el estudio de prueba de concepto, con datos tumorales de 249 pacientes tratados en Mayo Clinic y en la Fudan University de China, el modelo utilizó 20 mediciones de RNA para aproximar los tipos tumorales de colangiocarcinoma identificados previamente con más de 35,000 mediciones moleculares. El modelo alcanzó una precisión de cerca del 84%."
-              },
-              {
-                "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-                "cap": "Rory Smoot, M.D."
+                "x": "En Pfizer, según Chris Boshoff, su director científico y presidente de R&D, la AI ya se usa “para todo”, incluida la redacción de documentos y el resumen de miles de informes de seguridad procedentes de los 140 países donde vende medicamentos. El pasado mayo, Pfizer presentó FLOWR, su propio modelo generativo de nuevas moléculas farmacológicas."
               },
               {
                 "t": "p",
-                "x": "“Queríamos desarrollar un método que ayudara a simplificar y compartir esta información existente entre instituciones”, afirma el autor principal, Rory Smoot, M.D. El método necesita más validación antes de que los investigadores puedan determinar si puede usarse ampliamente entre instituciones de investigación."
+                "x": "Boshoff dice que el objetivo de Pfizer es duplicar el número de fármacos prometedores que puede probar con éxito en estudios de fase avanzada. “Esto no lo resuelve la AI en un día”, afirma. “Para nosotros, se está colando en todo lo que hacemos cada día”."
               }
             ]
           }
@@ -1453,129 +1143,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Mayo 모델, 담관암\n아형 분류 간소화",
-          "body": "Mayo 모델은 RNA 측정 20개로 249명 담관암 아형을 약 84% 맞혔다.",
-          "mini_headline": "담관암 아형 분류 간소화",
+          "headline": "Pfizer “신약 개발\n모든 단계에 AI”",
+          "body": "Pfizer는 업계로 번지는 AI가 이미 신약 개발 전반을 좌우한다고 말한다.",
+          "mini_headline": "신약 개발 속으로 들어온 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-                "cap": "Getty"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinic 연구진은 담관암(cholangiocarcinoma)의 분자 아형을 분류하는 방법을 개발했다. 이 접근법은 연구자들이 더 많은 환자 집단을 연구하고 더 효과적인 치료법을 찾는 일을 수월하게 할 수 있다. 연구 결과는 Mayo Clinic Proceedings에 실렸다."
+                "x": "Pfizer는 AI가 이미 신약 개발 과정의 “모든” 부분에 영향을 미치고 있다고 말한다. Anthropic의 CEO Dario Amodei는 생물학자를 채용하고 바이오테크 기업을 인수하며, AI가 알츠하이머병, 심장마비, 정신질환을 “십 년도 안 되어” “과거의 유물”로 만들 것이라고 주장해 왔다. 그러나 신약은 보통 인체 시험에만 일곱 해를 보내며, Google의 AI-drug 분사 기업 Isomorphic Labs는 11월 $5B 규모의 자금을 조달했음에도 아직 인체 시험을 하나도 시작하지 않았다."
               },
               {
                 "t": "p",
-                "x": "개념 증명 연구에서 모델은 Mayo Clinic과 중국 Fudan University에서 치료받은 환자 249명의 종양 데이터를 활용해, RNA 측정값 20개로 기존에 35,000개가 넘는 분자 측정값으로 밝혀낸 담관암 종양 유형을 근사했다. 모델의 정확도는 약 84%였다."
-              },
-              {
-                "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-                "cap": "Rory Smoot, M.D."
+                "x": "Pfizer의 최고과학책임자이자 R&D 총괄 사장인 Chris Boshoff는 Pfizer에서 AI가 이미 문서 초안 작성, 의약품을 판매하는 140개국에서 들어오는 수천 건의 안전성 보고서 요약 등 “모든 일에” 쓰이고 있다고 말한다. Pfizer는 지난 5월 신약 분자를 위한 자체 생성 모델 FLOWR를 공개했다."
               },
               {
                 "t": "p",
-                "x": "책임저자 Rory Smoot, M.D.는 “기존 정보를 단순화해 기관 간에 공유하도록 돕는 방법을 만들고 싶었다”고 말했다. 연구 기관 전반에 널리 쓸 수 있을지 판단하려면 추가 검증이 필요하다."
+                "x": "Boshoff는 Pfizer의 목표가 후기 임상에서 성공적으로 시험할 수 있는 유망 신약의 수를 두 배로 늘리는 것이라고 말한다. 그는 “AI로 하루아침에 해결되는 일이 아니다”라며 “우리에게는 그것이 매일 하는 모든 일에 서서히 스며들고 있다”고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mayoのモデル\n胆管がん亜型分類を簡素化",
-          "body": "MayoのモデルはRNA測定20項目で249人の胆管がん亜型を約84%の精度で近似した。",
-          "mini_headline": "胆管がん亜型分類を簡素化",
+          "headline": "Pfizer、AIが\n創薬の全工程に浸透",
+          "body": "Pfizerによれば、AIは業界に内側から広がり、既に創薬のあらゆる部分を形作っている。",
+          "mini_headline": "創薬の内側に入り込むAI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-                "cap": "Getty"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinicの研究者らは、胆管がん(cholangiocarcinoma)の分子亜型を分類する手法を開発した。研究者がより大きな患者集団を調べ、より効果的な治療法を見つけやすくなる可能性がある。研究はMayo Clinic Proceedingsに掲載された。"
+                "x": "Pfizerは、AIがすでに創薬プロセスの「あらゆる」部分に影響を与えていると言う。AnthropicのCEOであるDario Amodeiは生物学者を雇い、バイオテク企業を買収し、AIがアルツハイマー病や心臓発作、精神疾患を「十年もたたないうちに」「過去の遺物」に変えると主張してきた。しかし新薬は通常、ヒトでの試験に七年を費やす。GoogleからスピンアウトしたAI-drug企業Isomorphic Labsは、11月に$5B を調達したにもかかわらず、まだヒト試験を一つも開始していない。"
               },
               {
                 "t": "p",
-                "x": "概念実証研究では、Mayo Clinicと中国のFudan Universityで治療を受けた患者249人の腫瘍データを用い、モデルは20のRNA測定値で、これまで35,000超の分子測定値で特定されていた胆管がんの腫瘍型を近似した。精度は約84%だった。"
-              },
-              {
-                "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-                "cap": "Rory Smoot, M.D."
+                "x": "Pfizerの最高科学責任者でR&D部門プレジデントのChris Boshoffによると、同社ではAIがすでに「あらゆることに」使われており、文書の下書きや、医薬品を販売する140カ国から寄せられる数千件の安全性報告の要約も含まれる。Pfizerは去る5月、新薬分子向けの独自の生成モデルFLOWRを発表した。"
               },
               {
                 "t": "p",
-                "x": "「既存の情報を簡素化し、施設間で共有できるようにする手法を開発したかった」と、責任著者のRory Smoot, M.D.は述べる。研究機関全体で広く使えるかを判断するには、さらなる検証が必要だ。"
+                "x": "Boshoffは、Pfizerの目標は後期試験で成功裏に検証できる有望な薬の数を倍増させることだと語る。「これはAIで一日にして解決するものではない」と彼は言う。「私たちにとって、それは日々行っているあらゆることに少しずつ入り込んできている」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mayo模型简化\n胆管癌亚型分类",
-          "body": "Mayo模型用20项RNA测量值近似分出249名患者的胆管癌亚型，准确率约84%。",
-          "mini_headline": "胆管癌亚型分类更简便",
+          "headline": "Pfizer称AI已渗透\n药物研发每个环节",
+          "body": "Pfizer表示，AI正从内部向整个行业扩散，并已影响药物研发的每个环节。",
+          "mini_headline": "AI深入药物研发",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-                "cap": "Getty"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
               },
               {
                 "t": "p",
-                "x": "Mayo Clinic研究人员开发出一种对胆管癌(cholangiocarcinoma)分子亚型进行分类的方法，这一方法可能让研究人员更容易研究更大规模的患者群体，并发现更有效的疗法。该研究发表于Mayo Clinic Proceedings。"
+                "x": "Pfizer表示，AI已在影响药物研发流程的“每一个”环节。Anthropic的CEO Dario Amodei一直在招聘生物学家、收购生物科技公司，并声称AI将在“不到十年”内让阿尔茨海默病、心脏病发作和精神疾病成为“过去的遗迹”。但一款新药通常要在人体试验中耗费七年，而Google旗下的AI-drug衍生公司Isomorphic Labs尽管在11月融资$5B ，至今仍未启动任何人体试验。"
               },
               {
                 "t": "p",
-                "x": "在这项概念验证研究中，研究团队使用在Mayo Clinic和中国Fudan University接受治疗的249名患者的肿瘤数据，模型仅用20项RNA测量值，就近似还原了此前需借助超过35,000项分子测量值才能识别的胆管癌肿瘤类型。模型准确率约为84%。"
-              },
-              {
-                "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-                "cap": "Rory Smoot, M.D."
+                "x": "Pfizer首席科学官兼R&D总裁Chris Boshoff表示，AI在Pfizer已被用于“一切”，包括起草文件，以及汇总来自其药品销售所在的140个国家的数千份安全报告。Pfizer在5月发布了自研的新药分子生成模型FLOWR。"
               },
               {
                 "t": "p",
-                "x": "资深作者Rory Smoot, M.D.表示：“我们希望开发一种方法，帮助简化这些现有信息，并在各机构之间共享。”该方法还需进一步验证，研究人员才能确定它能否在各研究机构广泛使用。"
+                "x": "Boshoff表示，Pfizer的目标是将能够在后期研究中成功测试的潜力药物数量翻一番。“这不是靠AI一天就能解决的，”他说，“对我们来说，它正逐渐渗透到我们每天所做的一切之中。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un modelo de Mayo simplifica\nsubtipos de cáncer biliar",
-          "body": "Con 20 medidas de RNA, un modelo de Mayo acertó cerca del 84% de subtipos de cáncer biliar en 249 pacientes.",
-          "mini_headline": "Subtipado más simple\nde cáncer biliar",
+          "headline": "Pfizer: la AI ya abarca todo\nel desarrollo de fármacos",
+          "body": "Pfizer afirma que la AI ya moldea cada parte del desarrollo de fármacos y se extiende por la industria desde dentro.",
+          "mini_headline": "La AI dentro del desarrollo de fármacos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-                "cap": "Getty"
+                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
               },
               {
                 "t": "p",
-                "x": "Investigadores de Mayo Clinic desarrollaron un método para clasificar subtipos moleculares del colangiocarcinoma, o cáncer de vías biliares, un enfoque que podría facilitar a los investigadores el estudio de grupos más grandes de pacientes y el descubrimiento de terapias más eficaces. El estudio se publicó en Mayo Clinic Proceedings."
+                "x": "Pfizer afirma que la AI ya está influyendo en “cada” parte del proceso de desarrollo de fármacos. El CEO de Anthropic, Dario Amodei, ha estado contratando biólogos, comprando empresas biotecnológicas y asegurando que la AI convertirá la enfermedad de Alzheimer, los infartos y las enfermedades mentales en “reliquias del pasado” en “menos de una década”. Pero un nuevo fármaco suele pasar siete años en ensayos con humanos, y Isomorphic Labs, la escisión de Google dedicada a fármacos con AI (AI-drug), pese a haber recaudado 5 mil millones de dólares en noviembre, aún no ha iniciado ningún ensayo en humanos."
               },
               {
                 "t": "p",
-                "x": "En el estudio de prueba de concepto, con datos tumorales de 249 pacientes tratados en Mayo Clinic y en la Fudan University de China, el modelo utilizó 20 mediciones de RNA para aproximar los tipos tumorales de colangiocarcinoma identificados previamente con más de 35,000 mediciones moleculares. El modelo alcanzó una precisión de cerca del 84%."
-              },
-              {
-                "t": "img",
-                "src": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/Rory-Smoot-MD-1024x683.jpg",
-                "cap": "Rory Smoot, M.D."
+                "x": "En Pfizer, según Chris Boshoff, su director científico y presidente de R&D, la AI ya se usa “para todo”, incluida la redacción de documentos y el resumen de miles de informes de seguridad procedentes de los 140 países donde vende medicamentos. El pasado mayo, Pfizer presentó FLOWR, su propio modelo generativo de nuevas moléculas farmacológicas."
               },
               {
                 "t": "p",
-                "x": "“Queríamos desarrollar un método que ayudara a simplificar y compartir esta información existente entre instituciones”, afirma el autor principal, Rory Smoot, M.D. El método necesita más validación antes de que los investigadores puedan determinar si puede usarse ampliamente entre instituciones de investigación."
+                "x": "Boshoff dice que el objetivo de Pfizer es duplicar el número de fármacos prometedores que puede probar con éxito en estudios de fase avanzada. “Esto no lo resuelve la AI en un día”, afirma. “Para nosotros, se está colando en todo lo que hacemos cada día”."
               }
             ]
           }

@@ -7620,6 +7620,134 @@
           "x": "Google은 확대 공지와 같은 날 문서가 갱신됐다고 확인했지만, 정작 공지에는 이 변경이 빠져 있었다."
         }
       ]
+    },
+    "marketing/google-aimode-shopping-ad-descriptions": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
+          "cap": "Google은 AI Mode의 Shopping 광고에 특징 문구를 시험 중이지만 자사 AI가 쓰는지는 밝히지 않았다"
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Watch는 2026년 12월 1일, Google이 AI Mode 답변 하단의 Shopping 광고에 짧은 제품 설명을 시험 중이라고 보도했다. 원래 기본 제품 정보만 보여 주던 스폰서 카드 일부에 이제 가격 아래로 짧은 특징 문구가 붙는다. 처음 발견한 사람은 Search Engine Watch의 Sachin Patel이고, PPC News Feed가 하루 뒤 이 소식을 전했다."
+        },
+        {
+          "t": "p",
+          "x": "예시에는 스폰서 방석 상품 네 개가 각각 짧은 설명과 함께 나오지만, 문구가 붙은 광고는 일부뿐이다. Google은 입장을 내지 않았다. 이 문구를 Google의 AI가 쓰는지, 아니면 피드의 설명(description)이나 제품 하이라이트(product highlight) 속성처럼 판매자가 직접 넣은 제품 데이터에서 가져오는지도 보도에는 나오지 않는다. 적용 범위와 시장, 기기, 광고주 제어 기능 역시 알려지지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "Google 문서가 Shopping 텍스트의 출처로 꼽는 경로 가운데 Google이 직접 만드는 문구는 AI Max 텍스트 맞춤 설정뿐이다. 그런데 해당 도움말 페이지에는 페이지 하단 카드의 설명 문구 얘기가 없다. 이번 테스트는 Search 텍스트 광고의 AI-generated 요약(2026년 7월 1일), 일반 검색 결과 Shopping 광고의 AI-generated 설명(2026년 7월 30일), 그리고 8월부터 11월까지 이어진 여러 AI Mode 광고 배치 테스트의 뒤를 잇는다."
+        }
+      ]
+    },
+    "marketing/smart-bidding-closed-deals-marvin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+        },
+        {
+          "t": "p",
+          "x": "Google Ads Liaison Ginny Marvin에 따르면 Google Ads는 한 달 성사 거래가 10건뿐인 비즈니스에서도 성사 거래를 Smart Bidding에 쓸 수 있다. 캠페인은 상담 예약 같은 앞 단계를 목표로 입찰하되 이 매출은 보조 전환으로 추적하면 된다. Marvin은 12월 2일 자 Ads Decoded에서 이 사례를 소개했다."
+        },
+        {
+          "t": "p",
+          "x": "Google은 보통 입찰 목표로 삼는 액션마다 지난 30일간 계정 전체에서 전환 최소 15건을 권장한다. 가능하면 광고 클릭 뒤 일주일 안에 일어난 전환이 좋다고 본다. Marvin의 사례는 한 달에 10건을 성사시키고 판매까지 45일이 걸리니 상담 예약이 기본 목표로 더 나을 수 있다. 같은 캠페인에서 양식 제출과 상담 예약을 둘 다 기본 전환으로 두지 말라는 당부도 했다."
+        },
+        {
+          "t": "p",
+          "x": "Search Journey Awareness를 쓰면 캠페인이 상담 기준으로 최적화하는 중에도 가져온 매출 데이터가 입찰에 반영된다. 이 기능은 AI Max를 쓰는 캠페인을 포함한 Search 캠페인과 Performance Max의 Search 인벤토리에 적용된다. 이렇게 쓰는 보조 전환에는 최소 물량 기준이 없다. “Other”로 분류된 액션은 제외된다."
+        },
+        {
+          "t": "p",
+          "x": "가치 기반 입찰을 두고 Marvin은 이력이 충분히 쌓일 때까지 Maximize Conversions나 Target CPA를 유지하라고 권한다. “Smart Bidding은 전달된 전환 가치를 사실로 받아들이며, 예측 점수가 실제 매출을 반영하는지는 검증할 수 없다.”"
+        }
+      ]
+    },
+    "marketing/dentsu-gdo-chatgpt-golf-app": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
+          "cap": "Dentsu가 고객사용으로 처음 만든 ChatGPT 플러그인은 Golf Digest Online 티타임을 찾아 주고 예약은 GDO에서 받는다"
+        },
+        {
+          "t": "p",
+          "x": "dentsu 그룹에 속한 도쿄에 있는(Tokyo-based) 두 회사 Dentsu Digital과 Dentsu Soken은 2026년 12월 1일, Golf Digest Online(GDO)의 골프장을 검색하고 비교할 수 있는 ChatGPT 앱을 만들었다고 밝혔다. 이용자가 평소 대화하듯 날짜와 시간, 지역을 말하면 ChatGPT가 GDO의 골프장 검색 API에 연결된 MCP 서버로 GDO의 검색 도구를 호출한다."
+        },
+        {
+          "t": "p",
+          "x": "빈 시간대가 있는 골프장은 코스 정보와 가격, 평점, 특징을 담은 카드로 뜨고 지도 보기도 함께 나온다. 골프장을 고르면 GDO 예약 페이지가 열린다. 예약은 ChatGPT 안에서 하지 않는다. ChatGPT는 검색과 비교를 맡는다."
+        },
+        {
+          "t": "p",
+          "x": "Dentsu Digital은 기획과 대화 경험 설계를, Dentsu Soken은 시스템 아키텍처와 앱 개발, 데이터 연동, 보안, 클라우드 인프라를 맡았다. 보도자료는 이 도구를 플러그인 안의 앱이라고 부르는데, 플러그인은 앱을 묶어 제공하는 OpenAI의 패키지 용어다. 출시일이나 이용·예약 수치는 밝히지 않았다."
+        }
+      ]
+    },
+    "marketing/retailer-ai-shopping-assistants-funnel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
+          "cap": "Ivy Liu"
+        },
+        {
+          "t": "p",
+          "x": "Target, Sephora, Instacart 같은 유통사들은 지난 몇 달간 앱 안에서 쓰는 대화형 AI 쇼핑 비서를 잇달아 내놓았다. ChatGPT와 Gemini, AI Overviews가 검색과 쇼핑의 판을 바꿔 놓은 탓이다. Meta의 Muse와 OpenAI의 Dots는 쇼핑객 대신 거래까지 하는 개인 쇼핑 에이전트를 표방한다."
+        },
+        {
+          "t": "p",
+          "x": "Forrester Research의 수석 애널리스트 Emily Pfeiffer는 “구매 퍼널이 자사 소유 환경 밖으로 옮겨 가고 있다고 본다”고 말했다. IAB에 따르면 광고주의 78%가 AI 채팅 기반 탐색 탓에 탐색에서 구매로 이어지는 흐름을 잇기 어려워졌다고 답했다."
+        },
+        {
+          "t": "p",
+          "x": "Target은 10월 Ask Target을 내놨다. CEO Michael Fiddelke는 이를 쓰는 사람의 구매율이 다른 쇼핑객의 두 배쯤 된다고 했다. Instacart에는 Clementine이, Walmart에는 Sparky가, Home Depot에는 Ask Magic Apron이, Lowe’s에는 Mylow가 있고, Amazon의 Rufus는 Alexa+와 합쳐져 Alexa for Shopping이 됐다."
+        },
+        {
+          "t": "p",
+          "x": "Sparky와 Alexa for Shopping은 챗봇 안에 광고를 넣었고 Instacart도 Clementine 안에서 스폰서 상품 테스트를 시작했다. 한 에이전시의 커머스 임원은 “그냥 [광고] 지면이 더 늘어난 것”이라고 말했다."
+        }
+      ]
+    },
+    "marketing/naver-aitab-shopping-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+          "cap": "AI탭 광고 예시. [사진=네이버애즈 갈무리]"
+        },
+        {
+          "t": "p",
+          "x": "네이버가 대화형 인공지능(AI) 검색 서비스 'AI탭'에 쇼핑 광고를 노출한다. 이는 요약형 검색 서비스 'AI 브리핑'에 이은 2번째 AI 광고 지면으로, AI 수익화에 박차를 가하는 것으로 풀이된다."
+        },
+        {
+          "t": "p",
+          "x": "5일 업계에 따르면 네이버는 14일부터 다음달 25일까지 약 6주간 AI탭 내 쇼핑 광고 노출 테스트를 진행한다. 네이버의 다양한 지면에 광고가 자동으로 노출하는 AI 광고 상품 '애드부스트(ADVoost) 쇼핑'에 AI탭을 포함시켰다."
+        },
+        {
+          "t": "p",
+          "x": "광고는 AI가 이용자 질문과 답변 맥락을 분석해 연관성이 높은 광고 상품을 선별하는 방식이다. 가령 이용자가 AI탭에 겨울철 출퇴근용 패딩을 검색하면 AI가 보온성, 가격 등 조건에 부합하는 상품을 카드 형태로 노출한다. 상품 카드에는 광고임을 명시한다."
+        },
+        {
+          "t": "p",
+          "x": "네이버가 AI 검색 광고를 확대하는 배경에는 AI 검색 이용자 증가와 높은 광고 효율이 있다. 지난 6월 출시된 AI탭의 8월 초 기준 월간 활성 이용자 수(MAU) 1000만명을 돌파했다. 지난달 네이버가 공개한 설문조사 결과에 따르면, AI탭 이용자 53.5%가 답변을 통해 실제 구매·예약·방문으로 이어진 경험이 있다고 응답했다."
+        },
+        {
+          "t": "p",
+          "x": "첫 AI 광고인 'AI 브리핑 광고'의 성과도 나타났다. 8월 초 기준 AI 브리핑 광고의 초기 광고 클릭률은 기존 검색 광고 대비 30% 이상, 구매 전환율은 3배 이상 높았다는 게 회사 설명이다."
+        },
+        {
+          "t": "p",
+          "x": "구글 역시 AI 검색 광고를 본격화하고 있다. AI 요약 서비스 'AI 오버뷰'에 이어 대화형 검색 서비스 'AI 모드'에 광고를 도입했다. 지난 10월 호주·캐나다·인도 등 10개국으로 AI 모드 광고를 확대했고, 미국에선 이용자가 후속 질문을 하는 과정에도 광고를 노출하기 시작했다."
+        },
+        {
+          "t": "p",
+          "x": "네이버 관계자는 “AI 대화형 검색 확산에 따른 이용자의 상품 탐색·구매 방식 변화에 발맞춰, AI탭에서도 쇼핑 관련 답변에 이용자의 질문과 답변 맥락에 부합하는 광고 노출 테스트 진행하기로 했다”면서 “이용자는 자신의 탐색 의도와 관련성이 높은 상품 정보를 추가로 확인하고, 광고주는 맥락에 맞는 새로운 광고 전략을 확보해 잠재 고객층과의 접점을 확대할 수 있을 것”이라고 말했다."
+        }
+      ]
     }
   }
 }

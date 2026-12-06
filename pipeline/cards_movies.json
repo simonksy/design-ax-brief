@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "movies",
   "cards": [
     {
-      "id": "movies-video-reangle-tools",
+      "id": "avte-ai-translation-copyright",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 영상, 촬영 후에\n현실 앵글을 바꾼다",
-      "body": "Higgsfield·Seedance·World Labs Atlas가 앵글을 바꾼다.",
-      "mini_headline": "AI 영상, 현실을 다시 짠다",
+      "headline": "유럽 자막 번역가들\nAI 번역물 저작권 반대",
+      "body": "유럽 시청각 번역가 단체가 AI-generated 번역물 저작권 보호에 반대했다.",
+      "mini_headline": "자막 번역가들, AI 저작권에 반대",
       "tool": "Movies",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "Slator",
+      "url": "https://slator.com/avte-opposes-ai-translation-copyright/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,251 +19,131 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-            "cap": "필자 Bo Moore가 자기 거실에 있는 모습을 정확히 그려냈다. 실제 카메라는 없던 각도에서 본 장면이다."
+            "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+            "cap": "흐릿한 대규모 군중 앞에서 확성기를 든 사람"
           },
           {
             "t": "p",
-            "x": "2026년의 최신 영상 도구는 실제로 찍은 영상을 기준 삼아 새 영상을 만든다. 결과물은 온전한 진짜도, 완전한 AI 가짜도 아니다. iPhone 한 대로 셀피 영상을 찍어 AI 영상 플랫폼에 넣으면 카메라를 한 번도 옮기지 않고 여러 앵글은 물론 항공 숏까지 뽑아낼 수 있다."
+            "x": "AudioVisual Translators Europe(AVTE)는 AI가 생성한(AI-generated) 번역물에 저작권을 인정해선 안 된다며 포스트에디팅(post-editing) 의무화에도 반대 입장을 밝혔다."
           },
           {
             "t": "p",
-            "x": "Higgsfield는 Seedance 등 여러 모델을 갖춘 AI 영상 제작 플랫폼이다. 휴대폰 클립 하나로 시작하자 첫 리프레임에서는 배경 글자가 뭉개졌지만, 방 사진을 한 장 더 넣으니 디테일이 대체로 맞아떨어졌다. 다만 보이지 않는 부분은 Higgsfield가 전부 지어내야 하고, 앵글을 바꿀 때마다 매번 “Generate”를 눌러야 했다."
-          },
-          {
-            "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-          },
-          {
-            "t": "p",
-            "x": "World Labs의 “차세대 옴니 모델” Atlas는 iPhones 네 대로 찍은 스틸 사진만 있으면 한순간을 멈춰 세우고 그 둘레로 카메라를 날린다. 예전엔 멀티 카메라 어레이가 있어야 찍던 숏이다. AMD는 최근 World Labs에 $8.2 billion을 투자했다."
-          },
-          {
-            "t": "p",
-            "x": "반대편 끝에는 The Reids의 nine-iPhone 리그 “Medusa”가 있다. 영상을 “4D” Gaussian splat으로 재구성하는 장비다. Will Reid는 “생성하거나 빈틈을 채우는 게 아니다”라고 말한다."
-          },
-          {
-            "t": "p",
-            "x": "머지않아 질문은 “이 영상은 진짜인가”가 아니라 “얼마나 진짜였나?”가 될지도 모른다."
-          },
-          {
-            "t": "img",
-            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+            "x": "단체는 교정자가 일을 맡겠다고 동의하기 전에 검토할 번역이 사람 번역인지 기계 번역인지 미리 알려 줘야 한다고 주장한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI video can now reframe\nreality after the shoot",
-          "body": "Tools like Higgsfield, Seedance and World Labs' Atlas let creators generate new camera angles from real footage.",
-          "mini_headline": "AI video reframes reality",
+          "headline": "European subtitlers oppose\ncopyright for AI translations",
+          "body": "AudioVisual Translators Europe argues AI-generated translations should not qualify for copyright protection.",
+          "mini_headline": "Subtitlers oppose AI copyright",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-                "cap": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists."
+                "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+                "cap": "A person raises a megaphone toward a large, blurred crowd"
               },
               {
                 "t": "p",
-                "x": "In 2026, the latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can shoot selfie video, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera."
+                "x": "AudioVisual Translators Europe (AVTE) says AI-generated translations should not qualify for copyright, and opposes mandatory post-editing."
               },
               {
                 "t": "p",
-                "x": "Higgsfield is an AI video production platform that contains multiple models, including Seedance. Starting from a single phone clip, the first reframes had garbled background text; adding one more photo of the room produced mostly accurate details. But Higgsfield has to hallucinate anything it can't see, and each new angle still required pressing “Generate.”"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "World Labs' Atlas, a “next-generation omni model,” can freeze a moment and fly a camera around it using stills from four iPhones — a shot that once took a multi-camera array. AMD just spent $8.2 billion on World Labs."
-              },
-              {
-                "t": "p",
-                "x": "At the other end, The Reids' nine-iPhone “Medusa” rig reconstructs footage as a “4D” Gaussian splat. “It's not generating or filling in the gaps,” says Will Reid."
-              },
-              {
-                "t": "p",
-                "x": "Soon, the question might not be “is this video real,” but rather “how much was real?”"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+                "x": "The group says proofreaders should be told whether they are reviewing a human or machine translation before they agree to take on an assignment."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 영상, 촬영 후에\n현실 앵글을 바꾼다",
-          "body": "Higgsfield·Seedance·World Labs Atlas가 앵글을 바꾼다.",
-          "mini_headline": "AI 영상, 현실을 다시 짠다",
+          "headline": "유럽 자막 번역가들\nAI 번역물 저작권 반대",
+          "body": "유럽 시청각 번역가 단체가 AI-generated 번역물 저작권 보호에 반대했다.",
+          "mini_headline": "자막 번역가들, AI 저작권에 반대",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-                "cap": "필자 Bo Moore가 자기 거실에 있는 모습을 정확히 그려냈다. 실제 카메라는 없던 각도에서 본 장면이다."
+                "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+                "cap": "흐릿한 대규모 군중 앞에서 확성기를 든 사람"
               },
               {
                 "t": "p",
-                "x": "2026년의 최신 영상 도구는 실제로 찍은 영상을 기준 삼아 새 영상을 만든다. 결과물은 온전한 진짜도, 완전한 AI 가짜도 아니다. iPhone 한 대로 셀피 영상을 찍어 AI 영상 플랫폼에 넣으면 카메라를 한 번도 옮기지 않고 여러 앵글은 물론 항공 숏까지 뽑아낼 수 있다."
+                "x": "AudioVisual Translators Europe(AVTE)는 AI가 생성한(AI-generated) 번역물에 저작권을 인정해선 안 된다며 포스트에디팅(post-editing) 의무화에도 반대 입장을 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Higgsfield는 Seedance 등 여러 모델을 갖춘 AI 영상 제작 플랫폼이다. 휴대폰 클립 하나로 시작하자 첫 리프레임에서는 배경 글자가 뭉개졌지만, 방 사진을 한 장 더 넣으니 디테일이 대체로 맞아떨어졌다. 다만 보이지 않는 부분은 Higgsfield가 전부 지어내야 하고, 앵글을 바꿀 때마다 매번 “Generate”를 눌러야 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "World Labs의 “차세대 옴니 모델” Atlas는 iPhones 네 대로 찍은 스틸 사진만 있으면 한순간을 멈춰 세우고 그 둘레로 카메라를 날린다. 예전엔 멀티 카메라 어레이가 있어야 찍던 숏이다. AMD는 최근 World Labs에 $8.2 billion을 투자했다."
-              },
-              {
-                "t": "p",
-                "x": "반대편 끝에는 The Reids의 nine-iPhone 리그 “Medusa”가 있다. 영상을 “4D” Gaussian splat으로 재구성하는 장비다. Will Reid는 “생성하거나 빈틈을 채우는 게 아니다”라고 말한다."
-              },
-              {
-                "t": "p",
-                "x": "머지않아 질문은 “이 영상은 진짜인가”가 아니라 “얼마나 진짜였나?”가 될지도 모른다."
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+                "x": "단체는 교정자가 일을 맡겠다고 동의하기 전에 검토할 번역이 사람 번역인지 기계 번역인지 미리 알려 줘야 한다고 주장한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI動画が撮影後に\n現実の視点を変える",
-          "body": "Higgsfield・Seedance・World Labs' Atlasで新視点を作る。",
-          "mini_headline": "AI動画が現実を再構成",
+          "headline": "欧州の字幕翻訳者ら\nAI翻訳の著作権に反対",
+          "body": "欧州の映像翻訳者団体が、AI翻訳への著作権付与に反対している。",
+          "mini_headline": "字幕翻訳者がAI著作権に反対",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-                "cap": "本記事の筆者Bo Mooreが自宅のリビングにいる姿を正確に描いたもの。実在のカメラが存在しない角度から見た映像だ。"
+                "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+                "cap": "ぼやけた大勢の群衆に向けてメガホンを掲げる人物"
               },
               {
                 "t": "p",
-                "x": "2026年、最新の動画ツールは現実世界で実際に撮影した映像を土台にして動画を生成できる。その結果は、完全な本物でも完全なAIの偽物でもない。iPhoneを持った一人の人物がセルフィー動画を撮ってAI動画プラットフォームに放り込めば、カメラを一度も動かさずに複数のカメラアングル、さらには空撮ショットまで生成できる。"
+                "x": "AudioVisual Translators Europe(AVTE)は、AIが生成した(AI-generated)翻訳を著作権の対象とすべきではないとし、ポストエディット(post-editing)の義務化にも反対している。"
               },
               {
                 "t": "p",
-                "x": "Higgsfieldは、Seedanceを含む複数のモデルを搭載したAI動画制作プラットフォームだ。スマートフォンのクリップ一本から始めると、最初のリフレームでは背景の文字が崩れていたが、部屋の写真をもう一枚加えると細部はおおむね正確になった。ただしHiggsfieldは見えない部分をすべて想像で補うしかなく、新しいアングルごとに相変わらず“Generate”を押す必要があった。"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "World LabsのAtlasは「次世代オムニモデル」で、四台のiPhonesで撮った静止画を使って一瞬を止め、その周りをカメラが飛ぶように動くショットを作れる。かつてはマルチカメラアレイが必要だったショットだ。AMDは先ごろWorld Labsに$8.2 billion を投じた。"
-              },
-              {
-                "t": "p",
-                "x": "対極にあるのが、The Reidsのnine-iPhoneリグ“Medusa”で、映像を“4D”のGaussian splatとして再構成する。Will Reidは「生成しているわけでも、隙間を埋めているわけでもない」と語る。"
-              },
-              {
-                "t": "p",
-                "x": "近いうちに、問いは「この動画は本物か」ではなく「どれだけが本物だったのか」になるかもしれない。"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+                "x": "同団体は、校正者が仕事を引き受ける前に、確認するのが人間による翻訳か機械翻訳かを知らされるべきだと主張している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI视频可在拍摄后\n重新构建现实视角",
-          "body": "Higgsfield、Seedance与World Labs的Atlas从实拍生成新机位。",
-          "mini_headline": "AI视频重构现实",
+          "headline": "欧洲字幕译者\n反对AI译文版权",
+          "body": "欧洲视听译者协会主张，由AI生成的翻译作品不应受到版权保护。",
+          "mini_headline": "字幕译者反对AI版权",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-                "cap": "本文作者Bo Moore在自家客厅中的样子被准确呈现——而这个角度上并不存在真实的摄像机。"
+                "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+                "cap": "一人举着扩音器，面向一大片模糊的人群"
               },
               {
                 "t": "p",
-                "x": "2026年，最新的视频工具可以用现实世界中实拍的素材来锚定所生成的视频，结果既不完全真实，也不完全是AI伪造。一个拿着iPhone的人可以拍一段自拍视频，丢进AI视频平台，然后在完全不移动摄像机的情况下生成多个机位，甚至航拍镜头。"
+                "x": "AudioVisual Translators Europe（AVTE）表示，AI生成（AI-generated）的译文不应获得版权，并反对强制性的译后编辑（post-editing）。"
               },
               {
                 "t": "p",
-                "x": "Higgsfield是一个集成了包括Seedance在内多个模型的AI视频制作平台。从一段手机片段起步时，最初的重构画面中背景文字是乱码；再加一张房间照片后，细节大体准确。但Higgsfield必须凭空臆造它看不到的一切，而且每个新角度仍需点击“Generate”。"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "World Labs的Atlas是一款“下一代全能模型”，能用四部iPhones拍摄的静帧定格某一瞬间，并让镜头绕其飞行——这种镜头过去需要多机位阵列才能完成。AMD刚刚向World Labs投入了$8.2 billion 的资金。"
-              },
-              {
-                "t": "p",
-                "x": "另一端，The Reids的nine-iPhone装置“Medusa”将素材重建为“4D” Gaussian splat。Will Reid说：“它不是在生成，也不是在填补空白。”"
-              },
-              {
-                "t": "p",
-                "x": "很快，问题可能不再是“这段视频是真的吗”，而是“有多少是真的？”"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+                "x": "该组织表示，审校人员在同意接手任务之前，应被告知所审校的是人工翻译还是机器翻译。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El video con AI ya reencuadra\nla realidad tras el rodaje",
-          "body": "Higgsfield, Seedance y Atlas de World Labs permiten crear nuevos ángulos de cámara a partir de metraje real.",
-          "mini_headline": "El video con AI reencuadra la realidad",
+          "headline": "Subtituladores europeos rechazan\nel copyright de traducciones IA",
+          "body": "AudioVisual Translators Europe sostiene que las traducciones generadas por IA no deben tener derechos de autor.",
+          "mini_headline": "Subtituladores contra el copyright de la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-                "cap": "Bo Moore, autor de este artículo, representado con precisión en su sala de estar, desde un ángulo donde no existe ninguna cámara real."
+                "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+                "cap": "Una persona alza un megáfono hacia una gran multitud desenfocada"
               },
               {
                 "t": "p",
-                "x": "En 2026, las herramientas de video más recientes pueden usar metraje grabado en el mundo real para anclar el video que generan, con un resultado que no es del todo real ni del todo una falsificación de AI. Una persona con un iPhone puede grabar un video selfie, subirlo a una plataforma de video con AI y generar varios ángulos de cámara e incluso tomas aéreas sin mover nunca la cámara."
+                "x": "AudioVisual Translators Europe (AVTE) sostiene que las traducciones generadas por IA (AI-generated) no deben tener derechos de autor y se opone a la posedición (post-editing) obligatoria."
               },
               {
                 "t": "p",
-                "x": "Higgsfield es una plataforma de producción de video con AI que reúne varios modelos, entre ellos Seedance. Partiendo de un solo clip de teléfono, los primeros reencuadres mostraban texto de fondo ilegible; al añadir una foto más de la habitación, los detalles salieron en su mayoría correctos. Pero Higgsfield tiene que alucinar todo lo que no puede ver, y cada nuevo ángulo seguía exigiendo pulsar “Generate”."
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "Atlas, de World Labs, un “modelo omni de nueva generación”, puede congelar un instante y mover una cámara a su alrededor con fotos fijas de cuatro iPhones, una toma que antes requería un conjunto de varias cámaras. AMD acaba de invertir $8.2 billion en World Labs."
-              },
-              {
-                "t": "p",
-                "x": "En el otro extremo, el rig nine-iPhone “Medusa” de The Reids reconstruye el metraje como un Gaussian splat en “4D”. “No está generando ni rellenando huecos”, dice Will Reid."
-              },
-              {
-                "t": "p",
-                "x": "Pronto, la pregunta quizá no sea “¿es real este video?”, sino “¿cuánto era real?”"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+                "x": "El grupo afirma que, antes de aceptar un encargo, los correctores deben saber si van a revisar una traducción humana o una automática."
               }
             ]
           }
@@ -271,173 +151,93 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 영상, 촬영 후에\n현실 앵글을 바꾼다",
-          "body": "Higgsfield·Seedance·World Labs Atlas로 앵글을 바꾼다.",
-          "mini_headline": "AI 영상, 현실을 다시 짠다",
+          "headline": "유럽 자막 번역가들\nAI 번역 저작권 반대",
+          "body": "유럽 시청각 번역가 단체가 AI-generated 번역의 저작권 보호에 반대했다.",
+          "mini_headline": "자막 번역가들, AI 저작권 반대",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-                "cap": "이 기사의 필자 Bo Moore가 자기 거실에 있는 모습을 정확하게 그려낸 장면이다. 실제 카메라가 존재하지 않는 각도에서 본 모습이다."
+                "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+                "cap": "흐릿하게 보이는 거대한 군중을 향해 확성기를 든 사람"
               },
               {
                 "t": "p",
-                "x": "2026년의 최신 영상 도구는 현실에서 실제로 촬영한 영상을 기준점 삼아 새 영상을 만든다. 그 결과물은 완전히 진짜도, 완전히 AI 가짜도 아니다. iPhone 한 대를 든 사람이 셀피 영상을 찍어 AI 영상 플랫폼에 넣으면, 카메라를 한 번도 옮기지 않고 여러 카메라 앵글은 물론 항공 숏까지 만들어낼 수 있다."
+                "x": "AudioVisual Translators Europe(AVTE)는 AI가 생성한(AI-generated) 번역물에 저작권을 인정해서는 안 된다며, 포스트에디팅(post-editing) 의무화에도 반대한다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Higgsfield는 Seedance를 비롯한 여러 모델을 담은 AI 영상 제작 플랫폼이다. 휴대폰 클립 하나로 시작했을 때 첫 리프레임에서는 배경 글자가 뭉개졌지만, 방 사진을 한 장 더 넣자 디테일이 대체로 정확해졌다. 다만 Higgsfield는 보이지 않는 부분을 모두 지어내야 하고, 새 앵글마다 여전히 “Generate”를 눌러야 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "“차세대 옴니 모델”인 World Labs의 Atlas는 iPhones 네 대로 찍은 스틸 사진만으로 한순간을 멈춰 세우고 그 주위로 카메라를 날릴 수 있다. 예전에는 멀티 카메라 어레이가 있어야 가능했던 숏이다. AMD는 최근 World Labs에 $8.2 billion 규모를 투자했다."
-              },
-              {
-                "t": "p",
-                "x": "반대쪽 끝에는 The Reids의 nine-iPhone 리그 “Medusa”가 있다. 이 리그는 영상을 “4D” Gaussian splat으로 재구성한다. Will Reid는 “생성하거나 빈틈을 채우는 게 아니다”라고 말한다."
-              },
-              {
-                "t": "p",
-                "x": "머지않아 질문은 “이 영상은 진짜인가”가 아니라 “얼마나 진짜였나?”가 될지도 모른다."
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+                "x": "이 단체는 교정자가 작업을 맡기로 동의하기 전에, 검토할 번역이 사람의 번역인지 기계 번역인지 미리 알려야 한다고 주장한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI動画が撮影後に\n現実の視点を変える",
-          "body": "Higgsfield・Seedance・World Labs' Atlasで新視点を作る。",
-          "mini_headline": "AI動画が現実を再構成",
+          "headline": "欧州の字幕翻訳者ら\nAI翻訳の著作権に反対",
+          "body": "欧州の映像翻訳者団体が、AI翻訳への著作権付与に反対している。",
+          "mini_headline": "字幕翻訳者がAI著作権に反対",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-                "cap": "本記事の筆者Bo Mooreが自宅のリビングにいる姿を正確に描いたもの。実在のカメラが存在しない角度から見た映像だ。"
+                "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+                "cap": "ぼやけた大勢の群衆に向けてメガホンを掲げる人物"
               },
               {
                 "t": "p",
-                "x": "2026年、最新の動画ツールは現実世界で実際に撮影した映像を土台にして動画を生成できる。その結果は、完全な本物でも完全なAIの偽物でもない。iPhoneを持った一人の人物がセルフィー動画を撮ってAI動画プラットフォームに放り込めば、カメラを一度も動かさずに複数のカメラアングル、さらには空撮ショットまで生成できる。"
+                "x": "AudioVisual Translators Europe(AVTE)は、AIが生成した(AI-generated)翻訳を著作権の対象とすべきではないとし、ポストエディット(post-editing)の義務化にも反対している。"
               },
               {
                 "t": "p",
-                "x": "Higgsfieldは、Seedanceを含む複数のモデルを搭載したAI動画制作プラットフォームだ。スマートフォンのクリップ一本から始めると、最初のリフレームでは背景の文字が崩れていたが、部屋の写真をもう一枚加えると細部はおおむね正確になった。ただしHiggsfieldは見えない部分をすべて想像で補うしかなく、新しいアングルごとに相変わらず“Generate”を押す必要があった。"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "World LabsのAtlasは「次世代オムニモデル」で、四台のiPhonesで撮った静止画を使って一瞬を止め、その周りをカメラが飛ぶように動くショットを作れる。かつてはマルチカメラアレイが必要だったショットだ。AMDは先ごろWorld Labsに$8.2 billion を投じた。"
-              },
-              {
-                "t": "p",
-                "x": "対極にあるのが、The Reidsのnine-iPhoneリグ“Medusa”で、映像を“4D”のGaussian splatとして再構成する。Will Reidは「生成しているわけでも、隙間を埋めているわけでもない」と語る。"
-              },
-              {
-                "t": "p",
-                "x": "近いうちに、問いは「この動画は本物か」ではなく「どれだけが本物だったのか」になるかもしれない。"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+                "x": "同団体は、校正者が仕事を引き受ける前に、確認するのが人間による翻訳か機械翻訳かを知らされるべきだと主張している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI视频可在拍摄后\n重新构建现实视角",
-          "body": "Higgsfield、Seedance与World Labs的Atlas从实拍生成新机位。",
-          "mini_headline": "AI视频重构现实",
+          "headline": "欧洲字幕译者\n反对AI译文版权",
+          "body": "欧洲视听译者协会主张，由AI生成的翻译作品不应受到版权保护。",
+          "mini_headline": "字幕译者反对AI版权",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-                "cap": "本文作者Bo Moore在自家客厅中的样子被准确呈现——而这个角度上并不存在真实的摄像机。"
+                "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+                "cap": "一人举着扩音器，面向一大片模糊的人群"
               },
               {
                 "t": "p",
-                "x": "2026年，最新的视频工具可以用现实世界中实拍的素材来锚定所生成的视频，结果既不完全真实，也不完全是AI伪造。一个拿着iPhone的人可以拍一段自拍视频，丢进AI视频平台，然后在完全不移动摄像机的情况下生成多个机位，甚至航拍镜头。"
+                "x": "AudioVisual Translators Europe（AVTE）表示，AI生成（AI-generated）的译文不应获得版权，并反对强制性的译后编辑（post-editing）。"
               },
               {
                 "t": "p",
-                "x": "Higgsfield是一个集成了包括Seedance在内多个模型的AI视频制作平台。从一段手机片段起步时，最初的重构画面中背景文字是乱码；再加一张房间照片后，细节大体准确。但Higgsfield必须凭空臆造它看不到的一切，而且每个新角度仍需点击“Generate”。"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "World Labs的Atlas是一款“下一代全能模型”，能用四部iPhones拍摄的静帧定格某一瞬间，并让镜头绕其飞行——这种镜头过去需要多机位阵列才能完成。AMD刚刚向World Labs投入了$8.2 billion 的资金。"
-              },
-              {
-                "t": "p",
-                "x": "另一端，The Reids的nine-iPhone装置“Medusa”将素材重建为“4D” Gaussian splat。Will Reid说：“它不是在生成，也不是在填补空白。”"
-              },
-              {
-                "t": "p",
-                "x": "很快，问题可能不再是“这段视频是真的吗”，而是“有多少是真的？”"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+                "x": "该组织表示，审校人员在同意接手任务之前，应被告知所审校的是人工翻译还是机器翻译。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El video con AI ya reencuadra\nla realidad tras el rodaje",
-          "body": "Higgsfield, Seedance y Atlas de World Labs permiten crear nuevos ángulos de cámara a partir de metraje real.",
-          "mini_headline": "El video con AI reencuadra la realidad",
+          "headline": "Subtituladores europeos rechazan\nel copyright de traducciones IA",
+          "body": "AudioVisual Translators Europe sostiene que las traducciones generadas por IA no deben tener derechos de autor.",
+          "mini_headline": "Subtituladores contra el copyright de la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0.5%2C0%2C99%2C100&w=2400",
-                "cap": "Bo Moore, autor de este artículo, representado con precisión en su sala de estar, desde un ángulo donde no existe ninguna cámara real."
+                "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+                "cap": "Una persona alza un megáfono hacia una gran multitud desenfocada"
               },
               {
                 "t": "p",
-                "x": "En 2026, las herramientas de video más recientes pueden usar metraje grabado en el mundo real para anclar el video que generan, con un resultado que no es del todo real ni del todo una falsificación de AI. Una persona con un iPhone puede grabar un video selfie, subirlo a una plataforma de video con AI y generar varios ángulos de cámara e incluso tomas aéreas sin mover nunca la cámara."
+                "x": "AudioVisual Translators Europe (AVTE) sostiene que las traducciones generadas por IA (AI-generated) no deben tener derechos de autor y se opone a la posedición (post-editing) obligatoria."
               },
               {
                 "t": "p",
-                "x": "Higgsfield es una plataforma de producción de video con AI que reúne varios modelos, entre ellos Seedance. Partiendo de un solo clip de teléfono, los primeros reencuadres mostraban texto de fondo ilegible; al añadir una foto más de la habitación, los detalles salieron en su mayoría correctos. Pero Higgsfield tiene que alucinar todo lo que no puede ver, y cada nuevo ángulo seguía exigiendo pulsar “Generate”."
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/reframed-1-generated-still-obviously-AI-label.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
-              },
-              {
-                "t": "p",
-                "x": "Atlas, de World Labs, un “modelo omni de nueva generación”, puede congelar un instante y mover una cámara a su alrededor con fotos fijas de cuatro iPhones, una toma que antes requería un conjunto de varias cámaras. AMD acaba de invertir $8.2 billion en World Labs."
-              },
-              {
-                "t": "p",
-                "x": "En el otro extremo, el rig nine-iPhone “Medusa” de The Reids reconstruye el metraje como un Gaussian splat en “4D”. “No está generando ni rellenando huecos”, dice Will Reid."
-              },
-              {
-                "t": "p",
-                "x": "Pronto, la pregunta quizá no sea “¿es real este video?”, sino “¿cuánto era real?”"
-              },
-              {
-                "t": "img",
-                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+                "x": "El grupo afirma que, antes de aceptar un encargo, los correctores deben saber si van a revisar una traducción humana o una automática."
               }
             ]
           }
@@ -445,15 +245,15 @@
       }
     },
     {
-      "id": "dashverse-manto-emmay-slate",
+      "id": "hudson-ai-dubbing-qc",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Emmay, 영화·TV를\nAI-powered로 제작",
-      "body": "Emmay는 Dashverse AI Manto로 Ascendance부터 만든다.",
-      "mini_headline": "Emmay의 AI-powered 슬레이트",
+      "headline": "Hudson AI 더빙에\n자동 QC 기능 탑재",
+      "body": "Hudson AI가 ATF 2026에서 자동 검수·수정 더빙 플랫폼을 공개했다.",
+      "mini_headline": "Hudson AI 더빙 QC",
       "tool": "Movies",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+      "source": "Maeil Business (MK)",
+      "url": "https://www.mk.co.kr/en/it/12222548",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
@@ -461,485 +261,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+            "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+            "cap": "Hudson AI가 싱가포르 Asia TV Forum & Market(ATF)에서 선보이는 AI 더빙 솔루션 Hudson Studio의 작업 화면. <Hudson AI>"
           },
           {
             "t": "p",
-            "x": "'Rocket Boys'를 만든 Emmay Entertainment와 AI-native 엔터테인먼트 기업 Dashverse가 하이브리드 장편 영화와 시리즈 등 여러 포맷의 슬레이트를 공동 개발한다. 첫 세 편으로 출발해 IP를 “국제적으로 확장 가능한 엔터테인먼트”로 키우겠다는 계획이다."
+            "x": "미디어 특화 오디오 인공지능 기업 Hudson AI는 1일, 싱가포르에서 1-4일 열리는 Asia TV Forum & Market 2026(ATF)에 참가해 에이전틱 AI 더빙 플랫폼 Hudson Studio를 선보인다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "제작은 Dashverse의 AI 영화 제작 에이전트 Manto(fka Frameo)가 맡는다. 회사 측은 Manto로 아이디어를 더 빨리, 더 큰 규모로, 더 싸게 구현하면서도 “완성도를 타협하지 않는다”고 설명한다."
+            "x": "회사는 아시아태평양(Asia-Pacific) 지역에서 다국어 더빙과 해외 유통 파트너를 찾는다. 현지화 비용 부담 탓에 해외 진출이 어려웠던 독립·중소 제작사 작품과 기존 콘텐츠 라이브러리에도 AI 더빙을 적용할 계획이다."
           },
           {
             "t": "p",
-            "x": "첫 프로젝트는 디스토피아 미래를 그린 Dr. Sadhna Shanker의 공상과학 삼부작 'Ascendance'다. Emmay 창립 파트너 Monisha Advani는 첫 각색작이 AI로 만드는 애니메이션풍 시리즈로, 지금 제작 중이며 2027년 여름 공개가 목표라고 밝혔다."
+            "x": "Hudson Studio 설계의 중심은 ‘에이전틱 워크플로’다. AI 에이전트가 더빙 콘텐츠 품질을 점검해 오류를 고치고 대사의 자연스러움과 캐릭터 간 일관성까지 관리한다. 덕분에 대규모 시리즈를 통째로 현지화할 때 드는 품질 관리 부담이 크게 줄었다."
           },
           {
             "t": "p",
-            "x": "Dashverse의 Tanveer Ali는 “Manto의 프로덕션 인텔리전스는 훨씬 적은 시도로 이야기를 제대로 구현한다. 그만큼 제작은 빨라지고 비용은 훨씬 낮아진다”고 말했다. 계약 내용은 싱가포르에서 열리는 Asia TV Forum & Market에서 발표된다."
+            "x": "더빙은 작품 전체의 서사와 인물 관계를 반영한다. 웃음·울음·숨소리 같은 비언어적 표현은 물론 여러 인물이 동시에 말하는 장면까지 재현한다."
+          },
+          {
+            "t": "p",
+            "x": "Hudson AI는 앞서 CJ ENM 등과 함께 AI 더빙(AI-dubbed) FAST 콘텐츠를 만들었다. 신현진(Shin Hyun-jin) CEO는 “AI 더빙의 핵심은 원작의 감정과 매력을 지키면서 더 많은 작품을 더 많은 언어로 선보이는 것”이라고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Emmay, Dashverse team on\nAI-powered film and TV slate",
-          "body": "Emmay will develop hybrid films and series with Dashverse's AI agent Manto, starting with anime-style 'Ascendance'.",
-          "mini_headline": "Emmay bets a slate on AI",
+          "headline": "Hudson AI adds automated QC\nto its AI dubbing platform",
+          "body": "Hudson AI previewed a dubbing platform with automatic AI quality checks and corrections at ATF 2026 in Singapore.",
+          "mini_headline": "Hudson AI dubbing QC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+                "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+                "cap": "A view of the work screen for Hudson Studio, an AI dubbing solution Hudson AI is showcasing at the Asia TV Forum & Market (ATF) in Singapore. <Hudson AI>"
               },
               {
                 "t": "p",
-                "x": "Rocket Boys producer Emmay Entertainment and AI-native entertainment company Dashverse will jointly develop a slate of hybrid feature films, series and other formats, initially three projects, aiming to turn the IP into “internationally scalable entertainment.”"
+                "x": "Hudson AI, a company specializing in audio artificial intelligence for media, said Dec. 1 that it would take part in the Asia TV Forum & Market 2026 (ATF), held in Singapore from Dec. 1-4, and present its agentic AI dubbing platform, Hudson Studio."
               },
               {
                 "t": "p",
-                "x": "The slate will be produced on Manto (fka Frameo), Dashverse's AI filmmaking agent, which the company says allows ideas to be made faster, at scale and at lower cost, “without compromising on the craft.”"
+                "x": "The company will seek partnerships on multilingual dubbing and overseas distribution across the Asia-Pacific region, and plans to apply AI dubbing to works by independent and small and midsize producers that have struggled to expand overseas because localization costs are high, as well as to existing content libraries."
               },
               {
                 "t": "p",
-                "x": "The first project is Ascendance, a science-fiction trilogy by Dr. Sadhna Shanker set in a dystopian future. Its first adaptation is an AI produced anime-style animated series, currently in production with a targeted release in summer 2027, according to Emmay founding partner Monisha Advani."
+                "x": "Hudson Studio is built around an “agentic workflow.” AI agents check dubbed content for quality and correct errors, managing the naturalness of dialogue and consistency among characters. This has significantly reduced the quality-control burden of localizing entire large-scale series."
               },
               {
                 "t": "p",
-                "x": "“Manto's production intelligence gets the story right in far fewer attempts, which means a faster production at a far lower cost,” said Dashverse's Tanveer Ali. The deal is being unveiled at the Asia TV Forum & Market in Singapore."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Emmay y Dashverse se alían\npara cine y TV AI-powered",
-          "body": "Emmay desarrollará películas y series híbridas con Manto, el agente de AI de Dashverse, empezando por 'Ascendance'.",
-          "mini_headline": "Emmay apuesta por una cartera AI-powered",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+                "x": "The dubbing reflects a work’s overall narrative and character relationships, and can reproduce nonverbal expressions such as laughter, crying and breathing, as well as scenes in which multiple characters speak at once."
               },
               {
                 "t": "p",
-                "x": "Emmay Entertainment, productora de Rocket Boys, y Dashverse, compañía de entretenimiento AI-native, desarrollarán conjuntamente una cartera de largometrajes híbridos, series y otros formatos, inicialmente tres proyectos, con el objetivo de convertir la IP en “entretenimiento escalable a nivel internacional”."
-              },
-              {
-                "t": "p",
-                "x": "La cartera se producirá con Manto (fka Frameo), el agente de cine con AI de Dashverse, que según la compañía permite materializar ideas más rápido, a escala y a menor costo, “sin comprometer el oficio”."
-              },
-              {
-                "t": "p",
-                "x": "El primer proyecto es Ascendance, una trilogía de ciencia ficción de Dr. Sadhna Shanker ambientada en un futuro distópico. Su primera adaptación es una serie animada de estilo anime producida con AI, actualmente en producción y con estreno previsto para el verano de 2027, según Monisha Advani, socia fundadora de Emmay."
-              },
-              {
-                "t": "p",
-                "x": "“La inteligencia de producción de Manto acierta con la historia en muchos menos intentos, lo que significa una producción más rápida a un costo mucho menor”, dijo Tanveer Ali, de Dashverse. El acuerdo se presenta en el Asia TV Forum & Market de Singapur."
+                "x": "Hudson AI has previously worked with CJ ENM and others on AI-dubbed FAST content. CEO Shin Hyun-jin said, “The key to AI dubbing is to make more works available in more languages while preserving the original’s emotion and appeal.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Emmay, 영화·TV를\nAI-powered로 제작",
-          "body": "Emmay는 Dashverse AI Manto로 Ascendance부터 만든다.",
-          "mini_headline": "Emmay의 AI-powered 슬레이트",
+          "headline": "Hudson AI 더빙에\n자동 QC 기능 탑재",
+          "body": "Hudson AI가 ATF 2026에서 자동 검수·수정 더빙 플랫폼을 공개했다.",
+          "mini_headline": "Hudson AI 더빙 QC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+                "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+                "cap": "Hudson AI가 싱가포르 Asia TV Forum & Market(ATF)에서 선보이는 AI 더빙 솔루션 Hudson Studio의 작업 화면. <Hudson AI>"
               },
               {
                 "t": "p",
-                "x": "'Rocket Boys'를 만든 Emmay Entertainment와 AI-native 엔터테인먼트 기업 Dashverse가 하이브리드 장편 영화와 시리즈 등 여러 포맷의 슬레이트를 공동 개발한다. 첫 세 편으로 출발해 IP를 “국제적으로 확장 가능한 엔터테인먼트”로 키우겠다는 계획이다."
+                "x": "미디어 특화 오디오 인공지능 기업 Hudson AI는 1일, 싱가포르에서 1-4일 열리는 Asia TV Forum & Market 2026(ATF)에 참가해 에이전틱 AI 더빙 플랫폼 Hudson Studio를 선보인다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "제작은 Dashverse의 AI 영화 제작 에이전트 Manto(fka Frameo)가 맡는다. 회사 측은 Manto로 아이디어를 더 빨리, 더 큰 규모로, 더 싸게 구현하면서도 “완성도를 타협하지 않는다”고 설명한다."
+                "x": "회사는 아시아태평양(Asia-Pacific) 지역에서 다국어 더빙과 해외 유통 파트너를 찾는다. 현지화 비용 부담 탓에 해외 진출이 어려웠던 독립·중소 제작사 작품과 기존 콘텐츠 라이브러리에도 AI 더빙을 적용할 계획이다."
               },
               {
                 "t": "p",
-                "x": "첫 프로젝트는 디스토피아 미래를 그린 Dr. Sadhna Shanker의 공상과학 삼부작 'Ascendance'다. Emmay 창립 파트너 Monisha Advani는 첫 각색작이 AI로 만드는 애니메이션풍 시리즈로, 지금 제작 중이며 2027년 여름 공개가 목표라고 밝혔다."
+                "x": "Hudson Studio 설계의 중심은 ‘에이전틱 워크플로’다. AI 에이전트가 더빙 콘텐츠 품질을 점검해 오류를 고치고 대사의 자연스러움과 캐릭터 간 일관성까지 관리한다. 덕분에 대규모 시리즈를 통째로 현지화할 때 드는 품질 관리 부담이 크게 줄었다."
               },
               {
                 "t": "p",
-                "x": "Dashverse의 Tanveer Ali는 “Manto의 프로덕션 인텔리전스는 훨씬 적은 시도로 이야기를 제대로 구현한다. 그만큼 제작은 빨라지고 비용은 훨씬 낮아진다”고 말했다. 계약 내용은 싱가포르에서 열리는 Asia TV Forum & Market에서 발표된다."
+                "x": "더빙은 작품 전체의 서사와 인물 관계를 반영한다. 웃음·울음·숨소리 같은 비언어적 표현은 물론 여러 인물이 동시에 말하는 장면까지 재현한다."
+              },
+              {
+                "t": "p",
+                "x": "Hudson AI는 앞서 CJ ENM 등과 함께 AI 더빙(AI-dubbed) FAST 콘텐츠를 만들었다. 신현진(Shin Hyun-jin) CEO는 “AI 더빙의 핵심은 원작의 감정과 매력을 지키면서 더 많은 작품을 더 많은 언어로 선보이는 것”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Emmayが映画・TVを\nAI-poweredで制作",
-          "body": "EmmayはDashverseのAI MantoでAscendanceから映像化する。",
-          "mini_headline": "EmmayがAI-poweredの作品群に賭ける",
+          "headline": "Hudson AI、\nAI吹替に自動QCを搭載",
+          "body": "Hudson AIがATF 2026で、品質を自動検査・修正するAI吹替基盤を披露した。",
+          "mini_headline": "Hudson AIの吹替QC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+                "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+                "cap": "Hudson AIがシンガポールのAsia TV Forum & Market(ATF)で披露するAI吹替ソリューション「Hudson Studio」の作業画面。<Hudson AI>"
               },
               {
                 "t": "p",
-                "x": "『Rocket Boys』のプロデューサーであるEmmay Entertainmentと、AI-nativeのエンターテインメント企業Dashverseが、ハイブリッドな長編映画やシリーズなど多様なフォーマットのスレートを共同開発する。まずは三作品から始め、IPを「国際的に拡大可能なエンターテインメント」に育てることを目指す。"
+                "x": "メディア向けオーディオ人工知能の専門企業Hudson AIは1日、シンガポールで1-4日に開かれるAsia TV Forum & Market 2026(ATF)に参加し、エージェント型AI吹替プラットフォーム「Hudson Studio」を紹介すると発表した。"
               },
               {
                 "t": "p",
-                "x": "スレートは、DashverseのAI映画制作エージェントManto(fka Frameo)で制作する。同社によれば、Mantoを使えばアイデアをより速く、大規模に、より低コストで形にでき、「クラフトを妥協することはない」という。"
+                "x": "同社はアジア太平洋(Asia-Pacific)地域で多言語吹替と海外配信のパートナーシップを模索するほか、ローカライズ費用の高さから海外展開に苦労してきた独立系・中小制作会社の作品や、既存のコンテンツライブラリーにAI吹替を適用する計画だ。"
               },
               {
                 "t": "p",
-                "x": "第一弾はDr. Sadhna ShankerによるSF三部作『Ascendance』で、ディストピア的な未来が舞台だ。Emmayの創業パートナーMonisha Advaniによると、最初の映像化はAIで制作するアニメ調のアニメーションシリーズで、現在制作中、2027年夏の公開を目指している。"
+                "x": "Hudson Studioは「エージェント型ワークフロー」を軸に構築されている。AIエージェントが吹替コンテンツの品質をチェックしてエラーを修正し、台詞の自然さやキャラクター間の一貫性を管理する。これにより、大規模シリーズ全体をローカライズする際の品質管理の負担が大幅に軽減された。"
               },
               {
                 "t": "p",
-                "x": "DashverseのTanveer Aliは「Mantoのプロダクション・インテリジェンスは、はるかに少ない試行で物語を的確に仕上げる。つまり、はるかに低いコストでより速く制作できるということだ」と述べた。この契約はシンガポールで開かれるAsia TV Forum & Marketで発表される。"
+                "x": "吹替は作品全体の物語や人物関係を反映し、笑い声や泣き声、息づかいといった非言語表現や、複数の人物が同時に話す場面も再現できる。"
+              },
+              {
+                "t": "p",
+                "x": "Hudson AIはこれまでCJ ENMなどとAI吹替(AI-dubbed)のFASTコンテンツを手がけてきた。シン・ヒョンジン(Shin Hyun-jin)CEOは「AI吹替の鍵は、原作の感情と魅力を保ちながら、より多くの作品をより多くの言語で届けることだ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Emmay推出\nAI-powered影视片单",
-          "body": "Emmay用Dashverse的AI Manto开发影视，首作《Ascendance》。",
-          "mini_headline": "Emmay押注AI-powered片单",
+          "headline": "Hudson AI为AI配音\n平台加入自动QC",
+          "body": "Hudson AI在新加坡ATF 2026上展示了具备AI自动质检与纠错功能的配音平台。",
+          "mini_headline": "Hudson AI配音QC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+                "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+                "cap": "Hudson AI在新加坡Asia TV Forum & Market（ATF）上展示的AI配音解决方案Hudson Studio的工作界面。<Hudson AI>"
               },
               {
                 "t": "p",
-                "x": "《Rocket Boys》的制作方Emmay Entertainment与AI-native娱乐公司Dashverse将联合开发一批混合型长片、剧集及其他形式的作品，首批为三个项目，目标是把这些IP打造成“可在国际上规模化的娱乐内容”。"
+                "x": "专注于媒体音频人工智能的Hudson AI于1日表示，将参加1-4日在新加坡举行的Asia TV Forum & Market 2026（ATF），并介绍其智能体AI配音平台Hudson Studio。"
               },
               {
                 "t": "p",
-                "x": "这批作品将借助Dashverse的AI电影制作代理Manto（fka Frameo）制作。该公司表示，Manto能让创意更快、规模化且以更低成本落地，“同时不牺牲创作水准”。"
+                "x": "该公司将在亚太（Asia-Pacific）地区寻求多语种配音与海外发行方面的合作，并计划将AI配音应用于因本地化成本高昂而难以拓展海外市场的独立及中小制作公司的作品，以及现有内容库。"
               },
               {
                 "t": "p",
-                "x": "首个项目是Dr. Sadhna Shanker创作的科幻三部曲《Ascendance》，故事设定在反乌托邦式的未来。据Emmay创始合伙人Monisha Advani介绍，其首个改编作品是一部由AI制作的动漫风格动画剧集，目前正在制作中，目标于2027年夏季上线。"
+                "x": "Hudson Studio以“智能体工作流”为核心构建。AI智能体会检查配音内容的质量并纠正错误，管理台词的自然度和角色之间的一致性，从而大幅减轻了整部大型剧集本地化时的质量控制负担。"
               },
               {
                 "t": "p",
-                "x": "Dashverse的Tanveer Ali表示：“Manto的制作智能能以少得多的尝试把故事做对，这意味着制作更快、成本低得多。”该合作将在新加坡举行的Asia TV Forum & Market上公布。"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "es": {
-          "headline": "Emmay y Dashverse se alían\npara cine y TV AI-powered",
-          "body": "Emmay desarrollará películas y series híbridas con Manto, el agente de AI de Dashverse, empezando por 'Ascendance'.",
-          "mini_headline": "Emmay apuesta por una cartera AI-powered",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
+                "x": "配音能够体现作品整体的叙事与人物关系，并可再现笑声、哭声、呼吸声等非语言表达，以及多个角色同时说话的场景。"
               },
               {
                 "t": "p",
-                "x": "Emmay Entertainment, productora de Rocket Boys, y Dashverse, compañía de entretenimiento AI-native, desarrollarán conjuntamente una cartera de largometrajes híbridos, series y otros formatos, inicialmente tres proyectos, con el objetivo de convertir la IP en “entretenimiento escalable a nivel internacional”."
-              },
-              {
-                "t": "p",
-                "x": "La cartera se producirá con Manto (fka Frameo), el agente de cine con AI de Dashverse, que según la compañía permite materializar ideas más rápido, a escala y a menor costo, “sin comprometer el oficio”."
-              },
-              {
-                "t": "p",
-                "x": "El primer proyecto es Ascendance, una trilogía de ciencia ficción de Dr. Sadhna Shanker ambientada en un futuro distópico. Su primera adaptación es una serie animada de estilo anime producida con AI, actualmente en producción y con estreno previsto para el verano de 2027, según Monisha Advani, socia fundadora de Emmay."
-              },
-              {
-                "t": "p",
-                "x": "“La inteligencia de producción de Manto acierta con la historia en muchos menos intentos, lo que significa una producción más rápida a un costo mucho menor”, dijo Tanveer Ali, de Dashverse. El acuerdo se presenta en el Asia TV Forum & Market de Singapur."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Emmay, 영화·TV를\nAI-powered로 제작",
-          "body": "Emmay는 Dashverse AI Manto로 Ascendance부터 만든다.",
-          "mini_headline": "Emmay의 AI-powered 슬레이트",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "'Rocket Boys'를 만든 Emmay Entertainment와 AI-native 엔터테인먼트 기업 Dashverse가 하이브리드 장편 영화, 시리즈 등 여러 포맷의 슬레이트를 함께 개발한다. 우선 세 편으로 시작하며, IP를 “국제적으로 확장 가능한 엔터테인먼트”로 키우는 것이 목표다."
-              },
-              {
-                "t": "p",
-                "x": "슬레이트 제작에는 Dashverse의 AI 영화 제작 에이전트 Manto(fka Frameo)를 쓴다. 회사 측은 Manto 덕분에 아이디어를 더 빠르게, 대규모로, 더 낮은 비용에 구현할 수 있으며 “완성도를 타협하지 않는다”고 설명한다."
-              },
-              {
-                "t": "p",
-                "x": "첫 프로젝트는 Dr. Sadhna Shanker의 공상과학 삼부작 'Ascendance'로, 디스토피아적 미래가 배경이다. Emmay 창립 파트너 Monisha Advani에 따르면 첫 각색작은 AI로 제작하는 애니메이션풍 시리즈로, 현재 제작 중이며 2027년 여름 공개가 목표다."
-              },
-              {
-                "t": "p",
-                "x": "Dashverse의 Tanveer Ali는 “Manto의 프로덕션 인텔리전스는 훨씬 적은 시도로 이야기를 제대로 구현한다. 그만큼 제작은 빨라지고 비용은 훨씬 낮아진다”고 말했다. 이번 계약은 싱가포르에서 열리는 Asia TV Forum & Market에서 공개된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Emmayが映画・TVを\nAI-poweredで制作",
-          "body": "EmmayはDashverseのAI MantoでAscendanceから映像化する。",
-          "mini_headline": "EmmayがAI-poweredの作品群に賭ける",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "『Rocket Boys』のプロデューサーであるEmmay Entertainmentと、AI-nativeのエンターテインメント企業Dashverseが、ハイブリッドな長編映画やシリーズなど多様なフォーマットのスレートを共同開発する。まずは三作品から始め、IPを「国際的に拡大可能なエンターテインメント」に育てることを目指す。"
-              },
-              {
-                "t": "p",
-                "x": "スレートは、DashverseのAI映画制作エージェントManto(fka Frameo)で制作する。同社によれば、Mantoを使えばアイデアをより速く、大規模に、より低コストで形にでき、「クラフトを妥協することはない」という。"
-              },
-              {
-                "t": "p",
-                "x": "第一弾はDr. Sadhna ShankerによるSF三部作『Ascendance』で、ディストピア的な未来が舞台だ。Emmayの創業パートナーMonisha Advaniによると、最初の映像化はAIで制作するアニメ調のアニメーションシリーズで、現在制作中、2027年夏の公開を目指している。"
-              },
-              {
-                "t": "p",
-                "x": "DashverseのTanveer Aliは「Mantoのプロダクション・インテリジェンスは、はるかに少ない試行で物語を的確に仕上げる。つまり、はるかに低いコストでより速く制作できるということだ」と述べた。この契約はシンガポールで開かれるAsia TV Forum & Marketで発表される。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Emmay推出\nAI-powered影视片单",
-          "body": "Emmay用Dashverse的AI Manto开发影视，首作《Ascendance》。",
-          "mini_headline": "Emmay押注AI-powered片单",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024"
-              },
-              {
-                "t": "p",
-                "x": "《Rocket Boys》的制作方Emmay Entertainment与AI-native娱乐公司Dashverse将联合开发一批混合型长片、剧集及其他形式的作品，首批为三个项目，目标是把这些IP打造成“可在国际上规模化的娱乐内容”。"
-              },
-              {
-                "t": "p",
-                "x": "这批作品将借助Dashverse的AI电影制作代理Manto（fka Frameo）制作。该公司表示，Manto能让创意更快、规模化且以更低成本落地，“同时不牺牲创作水准”。"
-              },
-              {
-                "t": "p",
-                "x": "首个项目是Dr. Sadhna Shanker创作的科幻三部曲《Ascendance》，故事设定在反乌托邦式的未来。据Emmay创始合伙人Monisha Advani介绍，其首个改编作品是一部由AI制作的动漫风格动画剧集，目前正在制作中，目标于2027年夏季上线。"
-              },
-              {
-                "t": "p",
-                "x": "Dashverse的Tanveer Ali表示：“Manto的制作智能能以少得多的尝试把故事做对，这意味着制作更快、成本低得多。”该合作将在新加坡举行的Asia TV Forum & Market上公布。"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "gossip-goblin-gods-theatrical",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "THR: 첫 AI 장편\nLA 극장에 걸린다",
-      "body": "AI 장편 'Gods Don't Give Gifts'가 4일 LA서 개봉한다.",
-      "mini_headline": "AI 장편, LA 스크린에",
-      "tool": "Movies",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
-      "accent": "#7928ca",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
-          },
-          {
-            "t": "p",
-            "x": "Gossip Goblin은 L.A.-born 테크 인재에서 작가 감독으로 변신한 Zack London의 활동명이다. 수년간 AI-assisted 단편을 만들어 왔고, Instagram 팔로워는 1.5M 명을 넘는다."
-          },
-          {
-            "t": "p",
-            "x": "그의 첫 장편 'Gods Don't Give Gifts'는 Edward Saatchi의 Fable Studios 지원을 받아 금요일 로스앤젤레스의 한 극장에 걸린다. 1월 말 개봉에 앞선 자격 요건 상영이다. 목소리 연기는 모두 사람 배우가 맡았고, Grimes가 실제 모습으로 잠깐 나온다."
-          },
-          {
-            "t": "p",
-            "x": "알려진 바로는 U.S. 극장에 걸리는 첫 대형 완전 AI-generated 장편이다. 아카데미는 지난주 이 영화에 애니메이션 부문 Oscar 후보 자격이 없다고 판정했다."
-          },
-          {
-            "t": "p",
-            "x": "Saatchi에 따르면 팀은 극장주들을 안심시키려고 이 작품을 애니메이션이라 부른다. Goblin은 “도발하고 싶지는 않다. 금기시되는 기술을 쓰다 보니 의도치 않게 도발자가 된 것 같다”고 말한다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "THR: first major AI feature\nheads to LA theaters",
-          "body": "'Gods Don't Give Gifts', an AI feature voiced by human actors, opens in LA on Dec. 4 as its director faces backlash.",
-          "mini_headline": "AI feature hits LA screens",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
-              },
-              {
-                "t": "p",
-                "x": "Gossip Goblin — the screen name of L.A.-born techie-turned-auteur Zack London — has been making AI-assisted shorts for years and has more than 1.5 million Instagram followers."
-              },
-              {
-                "t": "p",
-                "x": "On Friday his first full-length feature, Gods Don't Give Gifts, arrives in a theater in Los Angeles for a qualifying run ahead of a late January release, with the support of Edward Saatchi's Fable Studios. The voices are all performed by human actors; a physical Grimes makes a quick appearance."
-              },
-              {
-                "t": "p",
-                "x": "It is, as far as anyone can tell, the first major fully AI-generated feature to be released in U.S. theaters. The Academy last week ruled the movie ineligible for the animated Oscar."
-              },
-              {
-                "t": "p",
-                "x": "Saatchi says the team is calling it animation to help exhibitors feel comfortable. “I don't want to be a provocateur. I guess I'm just inadvertently one by using a taboo technology,” Goblin says."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "THR: 첫 AI 장편\nLA 극장에 걸린다",
-          "body": "AI 장편 'Gods Don't Give Gifts'가 4일 LA서 개봉한다.",
-          "mini_headline": "AI 장편, LA 스크린에",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
-              },
-              {
-                "t": "p",
-                "x": "Gossip Goblin은 L.A.-born 테크 인재에서 작가 감독으로 변신한 Zack London의 활동명이다. 수년간 AI-assisted 단편을 만들어 왔고, Instagram 팔로워는 1.5M 명을 넘는다."
-              },
-              {
-                "t": "p",
-                "x": "그의 첫 장편 'Gods Don't Give Gifts'는 Edward Saatchi의 Fable Studios 지원을 받아 금요일 로스앤젤레스의 한 극장에 걸린다. 1월 말 개봉에 앞선 자격 요건 상영이다. 목소리 연기는 모두 사람 배우가 맡았고, Grimes가 실제 모습으로 잠깐 나온다."
-              },
-              {
-                "t": "p",
-                "x": "알려진 바로는 U.S. 극장에 걸리는 첫 대형 완전 AI-generated 장편이다. 아카데미는 지난주 이 영화에 애니메이션 부문 Oscar 후보 자격이 없다고 판정했다."
-              },
-              {
-                "t": "p",
-                "x": "Saatchi에 따르면 팀은 극장주들을 안심시키려고 이 작품을 애니메이션이라 부른다. Goblin은 “도발하고 싶지는 않다. 금기시되는 기술을 쓰다 보니 의도치 않게 도발자가 된 것 같다”고 말한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "THR：初の本格AI長編\nLAの劇場で公開へ",
-          "body": "人間が声を担うAI長編『Gods Don't Give Gifts』が4日LAで公開。",
-          "mini_headline": "AI長編がLAの劇場へ",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
-              },
-              {
-                "t": "p",
-                "x": "Gossip Goblinは、L.A.-bornでテック業界から作家監督に転身したZack Londonの活動名だ。長年AI-assistedの短編を手がけ、Instagramのフォロワーは1.5M 人を超える。"
-              },
-              {
-                "t": "p",
-                "x": "金曜日、彼の初長編『Gods Don't Give Gifts』が、Edward SaatchiのFable Studiosの支援を受け、1月下旬の公開に先立つ資格取得のための上映としてロサンゼルスの劇場にかかる。声はすべて人間の俳優が演じ、Grimesが本人の姿で一瞬登場する。"
-              },
-              {
-                "t": "p",
-                "x": "知られている限り、U.S.の劇場で公開される初の本格的な完全AI-generated長編である。アカデミーは先週、この作品を長編アニメーション部門のOscar対象外と判断した。"
-              },
-              {
-                "t": "p",
-                "x": "Saatchiによれば、興行側が安心できるよう、チームはこれをアニメーションと呼んでいる。「挑発者になりたいわけではない。タブーとされる技術を使ったせいで、意図せずそうなっているだけだと思う」とGoblinは語る。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "THR：首部大型AI长片\n登陆LA影院",
-          "body": "由真人配音的AI长片《Gods Don't Give Gifts》4日在LA上映。",
-          "mini_headline": "AI长片登上LA银幕",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
-              },
-              {
-                "t": "p",
-                "x": "Gossip Goblin是Zack London的网名，这位L.A.-born的技术人转型成为电影作者，多年来一直制作AI-assisted短片，在Instagram上拥有超过1.5M 名粉丝。"
-              },
-              {
-                "t": "p",
-                "x": "周五，他的首部长片《Gods Don't Give Gifts》在Edward Saatchi旗下Fable Studios的支持下，登陆洛杉矶一家影院进行资格放映，随后将于1月下旬正式上映。所有配音均由真人演员完成；Grimes本人短暂露面。"
-              },
-              {
-                "t": "p",
-                "x": "据目前所知，这是首部在U.S.影院上映的大型完全AI-generated长片。Academy上周裁定该片无资格角逐动画长片Oscar。"
-              },
-              {
-                "t": "p",
-                "x": "Saatchi表示，团队称其为动画，是为了让影院方安心。Goblin说：“我不想做一个挑衅者。我想我只是因为使用了一项禁忌技术，无意中成了挑衅者。”"
+                "x": "Hudson AI此前曾与CJ ENM等合作制作AI配音（AI-dubbed）的FAST内容。CEO Shin Hyun-jin表示：“AI配音的关键，是在保留原作情感与魅力的同时，让更多作品以更多语言呈现。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "THR: primer gran filme de AI\nllega a los cines de LA",
-          "body": "'Gods Don't Give Gifts', filme de AI con voces humanas, se estrena en LA el 4 de diciembre pese a las críticas.",
-          "mini_headline": "Un filme de AI llega a las pantallas de LA",
+          "headline": "Hudson AI añade QC automático\na su plataforma de doblaje IA",
+          "body": "Hudson AI presentó en ATF 2026 una plataforma de doblaje con revisión de calidad y corrección automáticas por IA.",
+          "mini_headline": "QC de doblaje de Hudson AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
+                "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+                "cap": "Pantalla de trabajo de Hudson Studio, la solución de doblaje con IA que Hudson AI presenta en el Asia TV Forum & Market (ATF) de Singapur. <Hudson AI>"
               },
               {
                 "t": "p",
-                "x": "Gossip Goblin, el nombre artístico de Zack London, un tecnólogo L.A.-born convertido en autor, lleva años haciendo cortos AI-assisted y tiene más de 1.5 millones de seguidores en Instagram."
+                "x": "Hudson AI, empresa especializada en inteligencia artificial de audio para medios, anunció el 1 de diciembre que participará en el Asia TV Forum & Market 2026 (ATF), que se celebra en Singapur del 1 al 4 de diciembre, y presentará Hudson Studio, su plataforma de doblaje con IA agéntica."
               },
               {
                 "t": "p",
-                "x": "El viernes, su primer largometraje, Gods Don't Give Gifts, llega a una sala de Los Ángeles para una temporada de calificación antes de su estreno a finales de enero, con el apoyo de Fable Studios, de Edward Saatchi. Todas las voces las interpretan actores humanos; Grimes aparece brevemente en persona."
+                "x": "La compañía buscará alianzas de doblaje multilingüe y distribución internacional en la región Asia-Pacífico (Asia-Pacific), y prevé aplicar el doblaje con IA a obras de productoras independientes y pequeñas y medianas a las que el elevado precio de la localización ha dificultado la expansión exterior, así como a catálogos de contenido existentes."
               },
               {
                 "t": "p",
-                "x": "Hasta donde se sabe, es el primer gran largometraje totalmente AI-generated que se estrena en cines de EE. UU. (U.S.). La Academia dictaminó la semana pasada que la película no es elegible para el Oscar de animación."
+                "x": "Hudson Studio se basa en un “flujo de trabajo agéntico”. Agentes de IA revisan la calidad del contenido doblado y corrigen errores, cuidando la naturalidad de los diálogos y la coherencia entre personajes. Esto ha reducido notablemente la carga de control de calidad al localizar series completas de gran escala."
               },
               {
                 "t": "p",
-                "x": "Saatchi dice que el equipo la llama animación para que los exhibidores se sientan cómodos. “No quiero ser un provocador. Supongo que lo soy sin querer por usar una tecnología tabú”, dice Goblin."
+                "x": "El doblaje refleja la narrativa general de la obra y las relaciones entre personajes, y puede reproducir expresiones no verbales como risas, llanto y respiración, así como escenas en las que varios personajes hablan a la vez."
+              },
+              {
+                "t": "p",
+                "x": "Hudson AI ya ha trabajado con CJ ENM, entre otros, en contenido FAST doblado con IA (AI-dubbed). Su CEO, Shin Hyun-jin, afirmó: “La clave del doblaje con IA es que más obras lleguen a más idiomas preservando la emoción y el atractivo del original”."
               }
             ]
           }
@@ -947,121 +465,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "THR: 첫 AI 장편\nLA 극장에 걸린다",
-          "body": "AI 장편 'Gods Don't Give Gifts'가 4일 LA서 개봉한다.",
-          "mini_headline": "AI 장편, LA 스크린에",
+          "headline": "Hudson AI 더빙에\n자동 QC 기능 탑재",
+          "body": "Hudson AI가 ATF 2026에서 자동 검수·수정 더빙 플랫폼을 공개했다.",
+          "mini_headline": "Hudson AI 더빙 QC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
+                "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+                "cap": "Hudson AI가 싱가포르 Asia TV Forum & Market(ATF)에서 선보이는 AI 더빙 솔루션 Hudson Studio의 작업 화면. <Hudson AI>"
               },
               {
                 "t": "p",
-                "x": "Gossip Goblin은 L.A.-born 테크 인재에서 작가 감독으로 변신한 Zack London의 활동명이다. 그는 수년간 AI-assisted 단편을 만들어 왔고, Instagram 팔로워가 1.5M 명이 넘는다."
+                "x": "미디어 특화 오디오 인공지능 기업 Hudson AI는 1일, 싱가포르에서 1-4일 열리는 Asia TV Forum & Market 2026(ATF)에 참가해 에이전틱 AI 더빙 플랫폼 Hudson Studio를 소개한다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "금요일, 그의 첫 장편 'Gods Don't Give Gifts'가 Edward Saatchi의 Fable Studios 지원을 받아 1월 말 개봉에 앞서 자격 요건 상영을 위해 로스앤젤레스의 한 극장에 걸린다. 목소리는 모두 인간 배우가 연기했고, Grimes가 실제 모습으로 잠깐 등장한다."
+                "x": "회사는 아시아태평양(Asia-Pacific) 지역에서 다국어 더빙과 해외 유통 파트너십을 모색하고, 현지화 비용이 높아 해외 진출에 어려움을 겪어 온 독립·중소 제작사의 작품과 기존 콘텐츠 라이브러리에 AI 더빙을 적용할 계획이다."
               },
               {
                 "t": "p",
-                "x": "알려진 바로는 U.S. 극장에서 개봉하는 첫 대형 완전 AI-generated 장편이다. 아카데미는 지난주 이 영화가 애니메이션 부문 Oscar 후보 자격이 없다고 판정했다."
+                "x": "Hudson Studio는 ‘에이전틱 워크플로’를 중심으로 설계됐다. AI 에이전트가 더빙 콘텐츠의 품질을 점검하고 오류를 고치며, 대사의 자연스러움과 캐릭터 간 일관성을 관리한다. 이를 통해 대규모 시리즈 전체를 현지화할 때의 품질 관리 부담을 크게 줄였다."
               },
               {
                 "t": "p",
-                "x": "Saatchi는 극장주들이 안심할 수 있도록 팀이 이 작품을 애니메이션이라 부르고 있다고 말한다. Goblin은 “도발하고 싶지는 않다. 금기시되는 기술을 쓰다 보니 의도치 않게 도발자가 된 것 같다”고 말한다."
+                "x": "더빙은 작품 전체의 서사와 인물 관계를 반영하며, 웃음·울음·숨소리 같은 비언어적 표현과 여러 인물이 동시에 말하는 장면도 재현할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Hudson AI는 앞서 CJ ENM 등과 AI 더빙(AI-dubbed) FAST 콘텐츠 작업을 했다. 신현진(Shin Hyun-jin) CEO는 “AI 더빙의 핵심은 원작의 감정과 매력을 지키면서 더 많은 작품을 더 많은 언어로 선보이는 것”이라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "THR：初の本格AI長編\nLAの劇場で公開へ",
-          "body": "人間が声を担うAI長編『Gods Don't Give Gifts』が4日LAで公開。",
-          "mini_headline": "AI長編がLAの劇場へ",
+          "headline": "Hudson AI、\nAI吹替に自動QCを搭載",
+          "body": "Hudson AIがATF 2026で、品質を自動検査・修正するAI吹替基盤を披露した。",
+          "mini_headline": "Hudson AIの吹替QC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
+                "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+                "cap": "Hudson AIがシンガポールのAsia TV Forum & Market(ATF)で披露するAI吹替ソリューション「Hudson Studio」の作業画面。<Hudson AI>"
               },
               {
                 "t": "p",
-                "x": "Gossip Goblinは、L.A.-bornでテック業界から作家監督に転身したZack Londonの活動名だ。長年AI-assistedの短編を手がけ、Instagramのフォロワーは1.5M 人を超える。"
+                "x": "メディア向けオーディオ人工知能の専門企業Hudson AIは1日、シンガポールで1-4日に開かれるAsia TV Forum & Market 2026(ATF)に参加し、エージェント型AI吹替プラットフォーム「Hudson Studio」を紹介すると発表した。"
               },
               {
                 "t": "p",
-                "x": "金曜日、彼の初長編『Gods Don't Give Gifts』が、Edward SaatchiのFable Studiosの支援を受け、1月下旬の公開に先立つ資格取得のための上映としてロサンゼルスの劇場にかかる。声はすべて人間の俳優が演じ、Grimesが本人の姿で一瞬登場する。"
+                "x": "同社はアジア太平洋(Asia-Pacific)地域で多言語吹替と海外配信のパートナーシップを模索するほか、ローカライズ費用の高さから海外展開に苦労してきた独立系・中小制作会社の作品や、既存のコンテンツライブラリーにAI吹替を適用する計画だ。"
               },
               {
                 "t": "p",
-                "x": "知られている限り、U.S.の劇場で公開される初の本格的な完全AI-generated長編である。アカデミーは先週、この作品を長編アニメーション部門のOscar対象外と判断した。"
+                "x": "Hudson Studioは「エージェント型ワークフロー」を軸に構築されている。AIエージェントが吹替コンテンツの品質をチェックしてエラーを修正し、台詞の自然さやキャラクター間の一貫性を管理する。これにより、大規模シリーズ全体をローカライズする際の品質管理の負担が大幅に軽減された。"
               },
               {
                 "t": "p",
-                "x": "Saatchiによれば、興行側が安心できるよう、チームはこれをアニメーションと呼んでいる。「挑発者になりたいわけではない。タブーとされる技術を使ったせいで、意図せずそうなっているだけだと思う」とGoblinは語る。"
+                "x": "吹替は作品全体の物語や人物関係を反映し、笑い声や泣き声、息づかいといった非言語表現や、複数の人物が同時に話す場面も再現できる。"
+              },
+              {
+                "t": "p",
+                "x": "Hudson AIはこれまでCJ ENMなどとAI吹替(AI-dubbed)のFASTコンテンツを手がけてきた。シン・ヒョンジン(Shin Hyun-jin)CEOは「AI吹替の鍵は、原作の感情と魅力を保ちながら、より多くの作品をより多くの言語で届けることだ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "THR：首部大型AI长片\n登陆LA影院",
-          "body": "由真人配音的AI长片《Gods Don't Give Gifts》4日在LA上映。",
-          "mini_headline": "AI长片登上LA银幕",
+          "headline": "Hudson AI为AI配音\n平台加入自动QC",
+          "body": "Hudson AI在新加坡ATF 2026上展示了具备AI自动质检与纠错功能的配音平台。",
+          "mini_headline": "Hudson AI配音QC",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
+                "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+                "cap": "Hudson AI在新加坡Asia TV Forum & Market（ATF）上展示的AI配音解决方案Hudson Studio的工作界面。<Hudson AI>"
               },
               {
                 "t": "p",
-                "x": "Gossip Goblin是Zack London的网名，这位L.A.-born的技术人转型成为电影作者，多年来一直制作AI-assisted短片，在Instagram上拥有超过1.5M 名粉丝。"
+                "x": "专注于媒体音频人工智能的Hudson AI于1日表示，将参加1-4日在新加坡举行的Asia TV Forum & Market 2026（ATF），并介绍其智能体AI配音平台Hudson Studio。"
               },
               {
                 "t": "p",
-                "x": "周五，他的首部长片《Gods Don't Give Gifts》在Edward Saatchi旗下Fable Studios的支持下，登陆洛杉矶一家影院进行资格放映，随后将于1月下旬正式上映。所有配音均由真人演员完成；Grimes本人短暂露面。"
+                "x": "该公司将在亚太（Asia-Pacific）地区寻求多语种配音与海外发行方面的合作，并计划将AI配音应用于因本地化成本高昂而难以拓展海外市场的独立及中小制作公司的作品，以及现有内容库。"
               },
               {
                 "t": "p",
-                "x": "据目前所知，这是首部在U.S.影院上映的大型完全AI-generated长片。Academy上周裁定该片无资格角逐动画长片Oscar。"
+                "x": "Hudson Studio以“智能体工作流”为核心构建。AI智能体会检查配音内容的质量并纠正错误，管理台词的自然度和角色之间的一致性，从而大幅减轻了整部大型剧集本地化时的质量控制负担。"
               },
               {
                 "t": "p",
-                "x": "Saatchi表示，团队称其为动画，是为了让影院方安心。Goblin说：“我不想做一个挑衅者。我想我只是因为使用了一项禁忌技术，无意中成了挑衅者。”"
+                "x": "配音能够体现作品整体的叙事与人物关系，并可再现笑声、哭声、呼吸声等非语言表达，以及多个角色同时说话的场景。"
+              },
+              {
+                "t": "p",
+                "x": "Hudson AI此前曾与CJ ENM等合作制作AI配音（AI-dubbed）的FAST内容。CEO Shin Hyun-jin表示：“AI配音的关键，是在保留原作情感与魅力的同时，让更多作品以更多语言呈现。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "THR: primer gran filme de AI\nllega a los cines de LA",
-          "body": "'Gods Don't Give Gifts', filme de AI con voces humanas, se estrena en LA el 4 de diciembre pese a las críticas.",
-          "mini_headline": "Un filme de AI llega a las pantallas de LA",
+          "headline": "Hudson AI añade QC automático\na su plataforma de doblaje IA",
+          "body": "Hudson AI presentó en ATF 2026 una plataforma de doblaje con revisión de calidad y corrección automáticas por IA.",
+          "mini_headline": "QC de doblaje de Hudson AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1"
+                "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+                "cap": "Pantalla de trabajo de Hudson Studio, la solución de doblaje con IA que Hudson AI presenta en el Asia TV Forum & Market (ATF) de Singapur. <Hudson AI>"
               },
               {
                 "t": "p",
-                "x": "Gossip Goblin, el nombre artístico de Zack London, un tecnólogo L.A.-born convertido en autor, lleva años haciendo cortos AI-assisted y tiene más de 1.5 millones de seguidores en Instagram."
+                "x": "Hudson AI, empresa especializada en inteligencia artificial de audio para medios, anunció el 1 de diciembre que participará en el Asia TV Forum & Market 2026 (ATF), que se celebra en Singapur del 1 al 4 de diciembre, y presentará Hudson Studio, su plataforma de doblaje con IA agéntica."
               },
               {
                 "t": "p",
-                "x": "El viernes, su primer largometraje, Gods Don't Give Gifts, llega a una sala de Los Ángeles para una temporada de calificación antes de su estreno a finales de enero, con el apoyo de Fable Studios, de Edward Saatchi. Todas las voces las interpretan actores humanos; Grimes aparece brevemente en persona."
+                "x": "La compañía buscará alianzas de doblaje multilingüe y distribución internacional en la región Asia-Pacífico (Asia-Pacific), y prevé aplicar el doblaje con IA a obras de productoras independientes y pequeñas y medianas a las que el elevado precio de la localización ha dificultado la expansión exterior, así como a catálogos de contenido existentes."
               },
               {
                 "t": "p",
-                "x": "Hasta donde se sabe, es el primer gran largometraje totalmente AI-generated que se estrena en cines de EE. UU. (U.S.). La Academia dictaminó la semana pasada que la película no es elegible para el Oscar de animación."
+                "x": "Hudson Studio se basa en un “flujo de trabajo agéntico”. Agentes de IA revisan la calidad del contenido doblado y corrigen errores, cuidando la naturalidad de los diálogos y la coherencia entre personajes. Esto ha reducido notablemente la carga de control de calidad al localizar series completas de gran escala."
               },
               {
                 "t": "p",
-                "x": "Saatchi dice que el equipo la llama animación para que los exhibidores se sientan cómodos. “No quiero ser un provocador. Supongo que lo soy sin querer por usar una tecnología tabú”, dice Goblin."
+                "x": "El doblaje refleja la narrativa general de la obra y las relaciones entre personajes, y puede reproducir expresiones no verbales como risas, llanto y respiración, así como escenas en las que varios personajes hablan a la vez."
+              },
+              {
+                "t": "p",
+                "x": "Hudson AI ya ha trabajado con CJ ENM, entre otros, en contenido FAST doblado con IA (AI-dubbed). Su CEO, Shin Hyun-jin, afirmó: “La clave del doblaje con IA es que más obras lleguen a más idiomas preservando la emoción y el atractivo del original”."
               }
             ]
           }
@@ -1069,15 +607,15 @@
       }
     },
     {
-      "id": "busan-aiff-amateur-creators",
+      "id": "yna-ai-regional-broadcast-awards",
       "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "부산국제AI영화제\n누구나 창작자가 되다",
-      "body": "AI로 만든 개막작 '언네임드'는 적은 인력과 자본으로도 영화가 가능함을 보였다.",
-      "mini_headline": "누구나 AI 영화 창작자",
+      "headline": "구한말 전주 되살린 AI\n지역방송 최우수작 선정",
+      "body": "방송미디어통신위원회가 AI로 제작한 지역방송 프로그램 8편 중 우수작을 시상했다.",
+      "mini_headline": "AI 지역방송 우수작 시상",
       "tool": "Movies",
-      "source": "Yonhap News",
-      "url": "https://www.yna.co.kr/view/AKR20261204066600051",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204104400017",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1085,735 +623,385 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+            "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+            "cap": "방미통위 '지역방송 AI 제작 실증 지원' 사업 최우수작 [방미통위 제공. 재판매 및 DB 금지]"
           },
           {
             "t": "p",
-            "x": "(부산=연합뉴스) 이영재 기자 = \"제 딸아이가 지금 다섯 살인데요, 그 아이를 안고 너는 특별한 존재라는 내용의 노래를 불러줬는데, 어느 날 아이가 제게 그 노래를 다시 불러주더군요. 그때 어떤 감동이 있었죠. 이 영화가 탄생한 배경입니다.\""
+            "x": "지역방송사들이 인공지능(AI)을 활용해 음식과 문화, 음악공연, 역사 등을 소재로 제작한 프로그램 8편을 선보였다."
           },
           {
             "t": "p",
-            "x": "김세준 감독은 지난 3일 부산 해운대구 영화의전당에서 열린 제3회 부산국제AI영화제(BIAIF) 개막식에서 이렇게 말했다."
+            "x": "방송미디어통신위원회와 한국전파진흥협회는 4일 '지역방송 AI 제작 실증 지원' 사업 성과공유회를 열고 우수 작품을 시상했다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "개막식에서는 김 감독이 인공지능(AI) 기술을 활용해 제작한 영화 '언네임드'(Unnamed)가 상영됐다. 19분 9초 분량의 단편 애니메이션이다."
+            "x": "최우수작에는 전주문화방송의 다큐멘터리 'STRANGERS IN JEONJU : 130년 전 비밀, 기록의 부활'이 선정됐다. 구한말 전주와 전북의 역사·문화를 다룬 작품으로, 생성형 AI로 과거 인물과 공간을 시각적으로 구현한 점 등이 높은 평가를 받았다."
           },
           {
             "t": "p",
-            "x": "냉전 시대 옛 소련이 카자흐스탄 세미팔란티스크에서 벌인 핵실험에 공개적으로 반대해 반핵 운동의 기폭제가 된 시인 올자스 술레이메노프를 기리는 작품이다."
+            "x": "선정작 8편은 토크쇼 3편, 음악방송·공연 3편, 자유기획 2편으로, 지난 10월 KBS 춘천의 '포테이톡'을 시작으로 11월까지 각 방송사에서 순차적으로 방송됐다."
           },
           {
             "t": "p",
-            "x": "김 감독은 어린 딸의 노래를 들은 개인적 체험과 반핵 운동에 관한 역사적 지식을 결합해 잔잔한 감동이 담긴 작품을 만들어냈다."
+            "x": "방미통위는 지역방송사의 AI 제작 역량 강화를 위해 2025년부터 이 사업을 추진하고 있다. 올해는 대전·충청, 전북, 강원 등 3개 권역에서 20개 방송사 직원 87명을 대상으로 1인당 24시간씩 AI 기반 방송프로그램 제작 교육을 진행했다."
           },
           {
             "t": "p",
-            "x": "AI로 제작한 영화지만, 애니메이션의 기술적 수준이 그렇게 낮다고 느껴지지는 않는다. 순간적으로 지나가는 몇몇 장면이 어디서 본 듯한 느낌을 주긴 해도, 보기에 거슬리는 정도는 아니다."
-          },
-          {
-            "t": "p",
-            "x": "중요한 것은 많은 인력과 자본을 투입하지 않고도 AI 기술을 활용해 이 정도의 완성도 높은 애니메이션을 창작했다는 사실이다."
-          },
-          {
-            "t": "p",
-            "x": "김 감독이 딸의 노래를 들었을 때와 같은 영화적 감동의 순간은 누구에게나 있지만, 대부분 주변 사람에게 들려주는 추억 거리로 끝나고 만다."
-          },
-          {
-            "t": "p",
-            "x": "그러나 AI 시대에는 누구나 삶의 영화적 감동을 한 편의 영화로 만들어낼 수 있고, 많은 사람과 그 감동을 공유할 수 있다. 김 감독의 작품은 조금 일찍 그 가능성을 보여준 사례라고 할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "부산국제AI영화제는 모든 사람이 창작자가 될 수 있게 해주는 AI의 잠재력에 주목한다. 이는 '모두의 상상, 거대한 도약'이라는 이번 영화제 슬로건에 집약돼 있다."
-          },
-          {
-            "t": "p",
-            "x": "이번 영화제에는 2천365편의 작품이 접수돼 비경쟁 국제공모 15편, 개막작 1편, 부산영상위원회와 부산AI영화학교에서 제작한 '부산 섹션' 6편 등 22편의 작품을 선보인다."
-          },
-          {
-            "t": "p",
-            "x": "박재범 한국영화아카데미 교수는 심사 총평에서 \"기술의 완성도를 심사의 중심에 두지는 않았다\"며 \"그보다는 '이 작품은 무엇을 말하려고 하나', '이 작가만의 언어는 무엇인가'와 같은 질문을 계속했다\"고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "박 교수는 \"누구나 높은 완성도의 영상을 만들 수 있는 시대가 됐다\"며 \"그만큼 영상이 쉽게 설득의 도구가 될 수 있다는 점을 기억하길 바란다\"고 덧붙였다."
-          },
-          {
-            "t": "p",
-            "x": "영화의전당이 주최하고 부산시, 문화체육관광부, 영화진흥위원회가 후원한 제3회 부산국제AI영화제는 3일간의 일정을 모두 마치고 5일 폐막한다."
-          },
-          {
-            "t": "img",
-            "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+            "x": "김종철 방미통위원장은 \"AI 기술이 어려움을 겪는 지역방송사에 새로운 활력을 불어넣기를 바란다\"며 \"제작 효율성과 콘텐츠 경쟁력을 높일 수 있도록 지속해서 지원하겠다\"고 말했다."
           }
         ]
       },
       "text": {
         "ko": {
-          "headline": "부산국제AI영화제\n누구나 창작자가 되다",
-          "body": "AI로 만든 개막작 '언네임드'는 적은 인력과 자본으로도 영화가 가능함을 보였다.",
-          "mini_headline": "누구나 AI 영화 창작자",
+          "headline": "구한말 전주 되살린 AI\n지역방송 최우수작 선정",
+          "body": "방송미디어통신위원회가 AI로 제작한 지역방송 프로그램 8편 중 우수작을 시상했다.",
+          "mini_headline": "AI 지역방송 우수작 시상",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+                "cap": "방미통위 '지역방송 AI 제작 실증 지원' 사업 최우수작 [방미통위 제공. 재판매 및 DB 금지]"
               },
               {
                 "t": "p",
-                "x": "(부산=연합뉴스) 이영재 기자 = \"제 딸아이가 지금 다섯 살인데요, 그 아이를 안고 너는 특별한 존재라는 내용의 노래를 불러줬는데, 어느 날 아이가 제게 그 노래를 다시 불러주더군요. 그때 어떤 감동이 있었죠. 이 영화가 탄생한 배경입니다.\""
+                "x": "지역방송사들이 인공지능(AI)을 활용해 음식과 문화, 음악공연, 역사 등을 소재로 제작한 프로그램 8편을 선보였다."
               },
               {
                 "t": "p",
-                "x": "김세준 감독은 지난 3일 부산 해운대구 영화의전당에서 열린 제3회 부산국제AI영화제(BIAIF) 개막식에서 이렇게 말했다."
+                "x": "방송미디어통신위원회와 한국전파진흥협회는 4일 '지역방송 AI 제작 실증 지원' 사업 성과공유회를 열고 우수 작품을 시상했다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "개막식에서는 김 감독이 인공지능(AI) 기술을 활용해 제작한 영화 '언네임드'(Unnamed)가 상영됐다. 19분 9초 분량의 단편 애니메이션이다."
+                "x": "최우수작에는 전주문화방송의 다큐멘터리 'STRANGERS IN JEONJU : 130년 전 비밀, 기록의 부활'이 선정됐다. 구한말 전주와 전북의 역사·문화를 다룬 작품으로, 생성형 AI로 과거 인물과 공간을 시각적으로 구현한 점 등이 높은 평가를 받았다."
               },
               {
                 "t": "p",
-                "x": "냉전 시대 옛 소련이 카자흐스탄 세미팔란티스크에서 벌인 핵실험에 공개적으로 반대해 반핵 운동의 기폭제가 된 시인 올자스 술레이메노프를 기리는 작품이다."
+                "x": "선정작 8편은 토크쇼 3편, 음악방송·공연 3편, 자유기획 2편으로, 지난 10월 KBS 춘천의 '포테이톡'을 시작으로 11월까지 각 방송사에서 순차적으로 방송됐다."
               },
               {
                 "t": "p",
-                "x": "김 감독은 어린 딸의 노래를 들은 개인적 체험과 반핵 운동에 관한 역사적 지식을 결합해 잔잔한 감동이 담긴 작품을 만들어냈다."
+                "x": "방미통위는 지역방송사의 AI 제작 역량 강화를 위해 2025년부터 이 사업을 추진하고 있다. 올해는 대전·충청, 전북, 강원 등 3개 권역에서 20개 방송사 직원 87명을 대상으로 1인당 24시간씩 AI 기반 방송프로그램 제작 교육을 진행했다."
               },
               {
                 "t": "p",
-                "x": "AI로 제작한 영화지만, 애니메이션의 기술적 수준이 그렇게 낮다고 느껴지지는 않는다. 순간적으로 지나가는 몇몇 장면이 어디서 본 듯한 느낌을 주긴 해도, 보기에 거슬리는 정도는 아니다."
-              },
-              {
-                "t": "p",
-                "x": "중요한 것은 많은 인력과 자본을 투입하지 않고도 AI 기술을 활용해 이 정도의 완성도 높은 애니메이션을 창작했다는 사실이다."
-              },
-              {
-                "t": "p",
-                "x": "김 감독이 딸의 노래를 들었을 때와 같은 영화적 감동의 순간은 누구에게나 있지만, 대부분 주변 사람에게 들려주는 추억 거리로 끝나고 만다."
-              },
-              {
-                "t": "p",
-                "x": "그러나 AI 시대에는 누구나 삶의 영화적 감동을 한 편의 영화로 만들어낼 수 있고, 많은 사람과 그 감동을 공유할 수 있다. 김 감독의 작품은 조금 일찍 그 가능성을 보여준 사례라고 할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "부산국제AI영화제는 모든 사람이 창작자가 될 수 있게 해주는 AI의 잠재력에 주목한다. 이는 '모두의 상상, 거대한 도약'이라는 이번 영화제 슬로건에 집약돼 있다."
-              },
-              {
-                "t": "p",
-                "x": "이번 영화제에는 2천365편의 작품이 접수돼 비경쟁 국제공모 15편, 개막작 1편, 부산영상위원회와 부산AI영화학교에서 제작한 '부산 섹션' 6편 등 22편의 작품을 선보인다."
-              },
-              {
-                "t": "p",
-                "x": "박재범 한국영화아카데미 교수는 심사 총평에서 \"기술의 완성도를 심사의 중심에 두지는 않았다\"며 \"그보다는 '이 작품은 무엇을 말하려고 하나', '이 작가만의 언어는 무엇인가'와 같은 질문을 계속했다\"고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "박 교수는 \"누구나 높은 완성도의 영상을 만들 수 있는 시대가 됐다\"며 \"그만큼 영상이 쉽게 설득의 도구가 될 수 있다는 점을 기억하길 바란다\"고 덧붙였다."
-              },
-              {
-                "t": "p",
-                "x": "영화의전당이 주최하고 부산시, 문화체육관광부, 영화진흥위원회가 후원한 제3회 부산국제AI영화제는 3일간의 일정을 모두 마치고 5일 폐막한다."
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "釜山国際AI映画祭\n誰もが創作者に",
-          "body": "AIで作った開幕作『Unnamed』は、少ない人手と資本でも映画が作れると示した。",
-          "mini_headline": "誰もがAI映画の創作者",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
-              },
-              {
-                "t": "p",
-                "x": "（釜山＝聯合ニュース）イ・ヨンジェ記者＝「娘はいま五歳なんですが、娘を抱いて、君は特別な存在だという内容の歌を歌ってあげていたら、ある日、娘がその歌を私に歌い返してくれたんです。その時、ある感動がありました。それがこの映画の生まれた背景です」"
-              },
-              {
-                "t": "p",
-                "x": "キム・セジュン監督は、3日に釜山・海雲台区の映画の殿堂で開かれた第3回釜山国際AI映画祭（BIAIF）の開幕式でこう語った。"
-              },
-              {
-                "t": "p",
-                "x": "開幕式では、キム監督が人工知能（AI）技術を活用して制作した映画『アンネームド』（Unnamed）が上映された。19分9秒の短編アニメーションだ。"
-              },
-              {
-                "t": "p",
-                "x": "冷戦時代に旧ソ連がカザフスタンのセミパラチンスクで行った核実験に公然と反対し、反核運動のきっかけとなった詩人オルジャス・スレイメノフを称える作品である。"
-              },
-              {
-                "t": "p",
-                "x": "キム監督は、幼い娘の歌を聞いた個人的な体験と、反核運動に関する歴史的知識を組み合わせ、静かな感動をたたえた作品を作り上げた。"
-              },
-              {
-                "t": "p",
-                "x": "AIで制作した映画だが、アニメーションの技術的水準がそれほど低いとは感じられない。一瞬で過ぎていくいくつかの場面がどこかで見たような印象を与えはするものの、見ていて気になるほどではない。"
-              },
-              {
-                "t": "p",
-                "x": "重要なのは、多くの人手と資本を投じることなく、AI技術を活用してこれほど完成度の高いアニメーションを創作したという事実だ。"
-              },
-              {
-                "t": "p",
-                "x": "キム監督が娘の歌を聞いた時のような映画的な感動の瞬間は誰にでもあるが、たいていは周囲の人に語る思い出話で終わってしまう。"
-              },
-              {
-                "t": "p",
-                "x": "しかしAI時代には、誰もが人生の映画的な感動を一本の映画に仕立て、多くの人とその感動を分かち合える。キム監督の作品は、その可能性を少し早く示した例だと言える。"
-              },
-              {
-                "t": "p",
-                "x": "釜山国際AI映画祭は、すべての人を創作者にしうるAIの潜在力に注目している。それは「みんなの想像、大きな飛躍」という今回の映画祭のスローガンに集約されている。"
-              },
-              {
-                "t": "p",
-                "x": "今回の映画祭には2千365本の作品が応募され、非競争の国際公募15本、開幕作1本、釜山映像委員会と釜山AI映画学校が制作した「釜山セクション」6本など、計22本の作品を上映する。"
-              },
-              {
-                "t": "p",
-                "x": "韓国映画アカデミーのパク・ジェボム教授は審査総評で「技術の完成度を審査の中心には置かなかった」とし、「それよりも『この作品は何を言おうとしているのか』『この作家ならではの言語は何か』といった問いを投げかけ続けた」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "パク教授は「誰もが完成度の高い映像を作れる時代になった」とし、「それだけ映像が容易に説得の道具になりうることを覚えておいてほしい」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "映画の殿堂が主催し、釜山市、文化体育観光部、映画振興委員会が後援した第3回釜山国際AI映画祭は、3日間の日程をすべて終え、5日に閉幕する。"
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "釜山国际AI电影节\n人人都能成为创作者",
-          "body": "AI制作的开幕片《Unnamed》表明，少量人力和资本也能拍出电影。",
-          "mini_headline": "人人都是AI电影创作者",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
-              },
-              {
-                "t": "p",
-                "x": "（釜山=韩联社）记者Lee Young-jae = “我女儿现在五岁。我曾抱着她，给她唱一首歌，歌里说她是特别的存在。有一天，她把那首歌又唱给了我听。那一刻我很感动。这就是这部电影诞生的背景。”"
-              },
-              {
-                "t": "p",
-                "x": "Kim Se-jun导演3日在釜山海云台区电影殿堂举行的第3届釜山国际AI电影节（BIAIF）开幕式上如是说。"
-              },
-              {
-                "t": "p",
-                "x": "开幕式上放映了Kim导演利用人工智能（AI）技术制作的电影《无名》（Unnamed）。这是一部时长19分9秒的动画短片。"
-              },
-              {
-                "t": "p",
-                "x": "该片致敬诗人奥尔扎斯·苏莱曼诺夫——冷战时期，他公开反对苏联在哈萨克斯坦塞米巴拉金斯克进行的核试验，成为反核运动的导火索。"
-              },
-              {
-                "t": "p",
-                "x": "Kim导演将听到年幼女儿唱歌的个人经历与反核运动的历史知识相结合，创作出一部饱含静静感动的作品。"
-              },
-              {
-                "t": "p",
-                "x": "虽然是用AI制作的电影，但动画的技术水平并不让人觉得低。几个一闪而过的场景虽给人似曾相识之感，但还不到碍眼的程度。"
-              },
-              {
-                "t": "p",
-                "x": "重要的是，在没有投入大量人力和资本的情况下，借助AI技术创作出了如此高完成度的动画。"
-              },
-              {
-                "t": "p",
-                "x": "像Kim导演听到女儿歌声时那样富有电影感的感动瞬间，每个人都有，但大多只是作为讲给身边人听的回忆而告终。"
-              },
-              {
-                "t": "p",
-                "x": "然而在AI时代，任何人都能把生活中富有电影感的感动拍成一部电影，并与许多人分享。Kim导演的作品可以说是稍早展现这种可能性的例子。"
-              },
-              {
-                "t": "p",
-                "x": "釜山国际AI电影节关注AI让每个人都能成为创作者的潜力。这集中体现在本届电影节的口号“所有人的想象，巨大的飞跃”中。"
-              },
-              {
-                "t": "p",
-                "x": "本届电影节共收到2千365部作品，将展映非竞赛国际征集作品15部、开幕片1部、由釜山影像委员会和釜山AI电影学校制作的“釜山单元”6部等共22部作品。"
-              },
-              {
-                "t": "p",
-                "x": "韩国电影学院教授Park Jae-beom在评审总评中表示：“我们没有把技术完成度作为评审的核心。”他还说：“相比之下，我们不断追问‘这部作品想说什么’‘这位作者独有的语言是什么’这样的问题。”"
-              },
-              {
-                "t": "p",
-                "x": "Park教授补充说：“现在已是人人都能制作高完成度影像的时代。”“希望大家记住，正因如此，影像也很容易成为说服的工具。”"
-              },
-              {
-                "t": "p",
-                "x": "由电影殿堂主办、釜山市、文化体育观光部、电影振兴委员会赞助的第3届釜山国际AI电影节，在结束为期3天的日程后，将于5日闭幕。"
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+                "x": "김종철 방미통위원장은 \"AI 기술이 어려움을 겪는 지역방송사에 새로운 활력을 불어넣기를 바란다\"며 \"제작 효율성과 콘텐츠 경쟁력을 높일 수 있도록 지속해서 지원하겠다\"고 말했다."
               }
             ]
           }
         },
         "en": {
-          "headline": "Busan AI film fest: anyone\ncan become a creator",
-          "body": "The opening film 'Unnamed', made with AI, showed a film can be made with few people and little capital.",
-          "mini_headline": "Anyone can be an AI filmmaker",
+          "headline": "AI film on late-Joseon Jeonju\nwins top regional TV award",
+          "body": "The Korea Media and Communications Commission honored top entries among 8 AI-made regional broadcast programs.",
+          "mini_headline": "Awards for AI-made regional broadcasts",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+                "cap": "Top prize winner of the commission's 'Regional Broadcasting AI Production Demonstration Support' program [Provided by the commission. Resale and DB prohibited]"
               },
               {
                 "t": "p",
-                "x": "(Busan=Yonhap News) Reporter Lee Young-jae = “My daughter is five now. I held her and sang her a song about how she is someone special, and one day she sang that song back to me. I was moved in a certain way at that moment. That is how this film came to be.”"
+                "x": "Regional broadcasters presented 8 programs made with artificial intelligence (AI), drawing on subjects such as food and culture, music performances and history."
               },
               {
                 "t": "p",
-                "x": "Director Kim Se-jun said this at the opening ceremony of the 3rd Busan International AI Film Festival (BIAIF), held on the 3rd at the Busan Cinema Center in Haeundae-gu, Busan."
+                "x": "The Korea Media and Communications Commission and the Korea Radio Promotion Association said they held a results-sharing event for the 'Regional Broadcasting AI Production Demonstration Support' program on Dec. 4 and presented awards to outstanding works."
               },
               {
                 "t": "p",
-                "x": "The opening ceremony screened 'Unnamed', the film Kim made using artificial intelligence (AI) technology. It is a short animated film running 19 minutes 9 seconds."
+                "x": "The top prize went to Jeonju MBC's documentary 'STRANGERS IN JEONJU : The Secret of 130 Years Ago, the Revival of Records.' The work covers the history and culture of Jeonju and North Jeolla in the late Joseon era, and was praised for, among other things, using generative AI to visually recreate people and places of the past."
               },
               {
                 "t": "p",
-                "x": "The work honors the poet Olzhas Suleimenov, who publicly opposed the nuclear tests the former Soviet Union carried out in Semipalatinsk, Kazakhstan, during the Cold War and became a catalyst for the anti-nuclear movement."
+                "x": "The 8 selected works, made up of 3 talk shows, 3 music shows and performances, and 2 open-format programs, aired in turn on each broadcaster from October through November, starting with KBS Chuncheon's 'Potatalk.'"
               },
               {
                 "t": "p",
-                "x": "Kim combined the personal experience of hearing his young daughter's song with historical knowledge of the anti-nuclear movement to create a quietly moving work."
+                "x": "The commission has run the program since 2025 to strengthen regional broadcasters' AI production capabilities. This year, it gave AI-based broadcast production training to 87 employees of 20 broadcasters in 3 regions, Daejeon-Chungcheong, North Jeolla and Gangwon, at 24 hours per 1 person."
               },
               {
                 "t": "p",
-                "x": "Although it was made with AI, the animation does not feel technically weak. A few fleeting scenes feel familiar, as if seen somewhere before, but not to a distracting degree."
-              },
-              {
-                "t": "p",
-                "x": "What matters is that an animation this polished was created with AI technology, without committing a large workforce or much capital."
-              },
-              {
-                "t": "p",
-                "x": "Everyone has cinematic moments of emotion like the one Kim felt on hearing his daughter's song, but most of them end up as memories shared with the people around them."
-              },
-              {
-                "t": "p",
-                "x": "In the AI era, however, anyone can turn life's cinematic moments into a film and share that emotion with many people. Kim's work can be seen as an example that showed this possibility a little early."
-              },
-              {
-                "t": "p",
-                "x": "The Busan International AI Film Festival focuses on AI's potential to let everyone become a creator. This is captured in this year's festival slogan, 'Everyone's Imagination, a Giant Leap.'"
-              },
-              {
-                "t": "p",
-                "x": "This year's festival received 2,365 submissions and is presenting 22 works, including 15 non-competitive international open-call entries, 1 opening film and 6 films in the 'Busan Section' produced by the Busan Film Commission and the Busan AI Film School."
-              },
-              {
-                "t": "p",
-                "x": "In his review of the judging, Park Jae-beom, a professor at the Korean Academy of Film Arts, said, “We did not put technical polish at the center of the judging,” adding, “Instead, we kept asking questions such as 'What is this work trying to say?' and 'What is this artist's own language?'”"
-              },
-              {
-                "t": "p",
-                "x": "“We are now in an era when anyone can make highly polished footage,” Park added. “I hope people remember that, by the same token, footage can easily become a tool of persuasion.”"
-              },
-              {
-                "t": "p",
-                "x": "The 3rd Busan International AI Film Festival, hosted by the Busan Cinema Center and sponsored by the city of Busan, the Ministry of Culture, Sports and Tourism and the Korean Film Council, closes on the 5th after its 3-day run."
-              },
+                "x": "Commission Chairman Kim Jong-cheol said, \"I hope AI technology will breathe new life into regional broadcasters that are struggling,\" adding, \"We will keep providing support so they can raise production efficiency and content competitiveness.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "旧韓末の全州をAIで再現\n地域放送の最優秀作に",
+          "body": "放送メディア通信委員会が、AIで制作した地域放送番組8本の中から優秀作を表彰した。",
+          "mini_headline": "AI地域放送の優秀作を表彰",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+                "cap": "放送メディア通信委員会「地域放送AI制作実証支援」事業の最優秀作[放送メディア通信委員会提供。転売・DB禁止]"
+              },
+              {
+                "t": "p",
+                "x": "地域放送局が人工知能(AI)を活用し、食や文化、音楽公演、歴史などを題材に制作した番組8本を披露した。"
+              },
+              {
+                "t": "p",
+                "x": "放送メディア通信委員会と韓国電波振興協会は4日、「地域放送AI制作実証支援」事業の成果共有会を開き、優秀作品を表彰したと明らかにした。"
+              },
+              {
+                "t": "p",
+                "x": "最優秀作には全州文化放送のドキュメンタリー『STRANGERS IN JEONJU : 130年前の秘密、記録の復活』が選ばれた。旧韓末の全州と全北の歴史・文化を扱った作品で、生成AIで過去の人物や空間を視覚的に再現した点などが高く評価された。"
+              },
+              {
+                "t": "p",
+                "x": "選定作8本はトークショー3本、音楽番組・公演3本、自由企画2本で、10月のKBS春川「ポテトーク」を皮切りに、11月まで各局で順次放送された。"
+              },
+              {
+                "t": "p",
+                "x": "放送メディア通信委員会は地域放送局のAI制作力を強化するため、2025年からこの事業を進めている。今年は大田・忠清、全北、江原の3圏域で、20放送局の職員87人を対象に、1人当たり24時間のAIベースの番組制作教育を実施した。"
+              },
+              {
+                "t": "p",
+                "x": "キム・ジョンチョル委員長は「AI技術が苦境にある地域放送局に新たな活力を吹き込むことを願う」とし、「制作効率とコンテンツ競争力を高められるよう、継続して支援していく」と述べた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI重现旧韩末全州\n获评地方广播最佳作品",
+          "body": "广播媒体通信委员会为8部用AI制作的地方广播节目中的优秀作品颁奖。",
+          "mini_headline": "AI地方广播优秀作品颁奖",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+                "cap": "广播媒体通信委员会“地方广播AI制作实证支持”项目最优秀作品［广播媒体通信委员会提供，禁止转售及DB收录］"
+              },
+              {
+                "t": "p",
+                "x": "多家地方广播电视台利用人工智能（AI），以美食与文化、音乐演出、历史等为题材，推出了8部节目。"
+              },
+              {
+                "t": "p",
+                "x": "广播媒体通信委员会与韩国电波振兴协会4日表示，举办了“地方广播AI制作实证支持”项目成果分享会，并为优秀作品颁奖。"
+              },
+              {
+                "t": "p",
+                "x": "最优秀作品由全州文化广播的纪录片《STRANGERS IN JEONJU : 130年前的秘密，记录的复活》获得。该片讲述旧韩末全州与全北的历史文化，因利用生成式AI以视觉方式重现过去的人物与空间等而获得高度评价。"
+              },
+              {
+                "t": "p",
+                "x": "8部入选作品包括3部脱口秀、3部音乐节目及演出、2部自由策划节目，自10月KBS春川的《Potatalk》起，至11月在各电视台陆续播出。"
+              },
+              {
+                "t": "p",
+                "x": "广播媒体通信委员会为提升地方广播电视台的AI制作能力，自2025年起推进该项目。今年在大田·忠清、全北、江原等3个圈域，面向20家电视台的87名员工，按每1人24小时开展了基于AI的节目制作培训。"
+              },
+              {
+                "t": "p",
+                "x": "广播媒体通信委员会委员长金钟哲表示：“希望AI技术为陷入困境的地方广播电视台注入新的活力。”他还说：“将持续提供支持，帮助提升制作效率和内容竞争力。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Festival de AI de Busan: todos\npueden ser creadores",
-          "body": "La película inaugural 'Unnamed', hecha con AI, demostró que se puede hacer cine con poco personal y poco capital.",
-          "mini_headline": "Cualquiera puede crear cine con AI",
+          "headline": "Documental con IA sobre Jeonju\ngana máximo premio regional",
+          "body": "La Comisión de Medios y Comunicaciones de Corea premió los mejores de 8 programas regionales creados con IA.",
+          "mini_headline": "Premios a la televisión regional hecha con IA",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+                "cap": "Obra ganadora del primer premio del programa 'Apoyo a la demostración de producción con IA en la radiodifusión regional' de la Comisión [Cortesía de la Comisión. Prohibida su reventa y su inclusión en DB]"
               },
               {
                 "t": "p",
-                "x": "(Busan=Yonhap News) Reportero Lee Young-jae = “Mi hija tiene ahora cinco años. La tomaba en brazos y le cantaba una canción que decía que es alguien especial, y un día ella me la cantó de vuelta. En ese momento sentí una emoción. Así nació esta película.”"
+                "x": "Las emisoras regionales presentaron 8 programas producidos con inteligencia artificial (AI), centrados en temas como la gastronomía y la cultura, los conciertos y la historia."
               },
               {
                 "t": "p",
-                "x": "El director Kim Se-jun lo dijo en la ceremonia de apertura del 3.er Festival Internacional de Cine con AI de Busan (BIAIF), celebrada el día 3 en el Busan Cinema Center, en el distrito de Haeundae, Busan."
+                "x": "La Comisión de Medios y Comunicaciones de Corea y la Asociación de Promoción de Radio de Corea informaron que el 4 de diciembre celebraron un encuentro para compartir los resultados del programa 'Apoyo a la demostración de producción con IA en la radiodifusión regional' y premiaron las mejores obras."
               },
               {
                 "t": "p",
-                "x": "En la ceremonia se proyectó 'Unnamed', la película que Kim realizó con tecnología de inteligencia artificial (AI). Es un cortometraje de animación de 19 minutos y 9 segundos."
+                "x": "El primer premio fue para el documental de Jeonju MBC 'STRANGERS IN JEONJU : el secreto de hace 130 años, la resurrección de los registros'. La obra aborda la historia y la cultura de Jeonju y Jeolla del Norte a finales de la era Joseon, y fue muy valorada, entre otras cosas, por recrear visualmente con IA generativa personajes y espacios del pasado."
               },
               {
                 "t": "p",
-                "x": "La obra rinde homenaje al poeta Olzhas Suleimenov, que se opuso públicamente a los ensayos nucleares que la antigua Unión Soviética realizó en Semipalatinsk, Kazajistán, durante la Guerra Fría, y se convirtió en catalizador del movimiento antinuclear."
+                "x": "Las 8 obras seleccionadas (3 programas de entrevistas, 3 musicales o de conciertos y 2 de formato libre) se emitieron sucesivamente en cada cadena desde octubre hasta noviembre, empezando por 'Potatalk', de KBS Chuncheon."
               },
               {
                 "t": "p",
-                "x": "Kim combinó la experiencia personal de oír la canción de su pequeña hija con el conocimiento histórico del movimiento antinuclear para crear una obra de emoción serena."
+                "x": "La Comisión impulsa este programa desde 2025 para reforzar la capacidad de producción con IA de las emisoras regionales. Este año impartió formación en producción de programas basada en IA a 87 empleados de 20 emisoras de 3 regiones (Daejeon-Chungcheong, Jeolla del Norte y Gangwon), a razón de 24 horas por 1 persona."
               },
               {
                 "t": "p",
-                "x": "Aunque es una película hecha con AI, el nivel técnico de la animación no se percibe tan bajo. Algunas escenas fugaces dan la sensación de haberse visto antes, pero no llegan a molestar."
-              },
-              {
-                "t": "p",
-                "x": "Lo importante es que se creó una animación con este nivel de acabado gracias a la tecnología de AI, sin invertir mucho personal ni capital."
-              },
-              {
-                "t": "p",
-                "x": "Todos tenemos momentos de emoción cinematográfica como el que vivió Kim al oír la canción de su hija, pero la mayoría acaban como recuerdos que se cuentan a quienes nos rodean."
-              },
-              {
-                "t": "p",
-                "x": "En la era de la AI, sin embargo, cualquiera puede convertir la emoción cinematográfica de su vida en una película y compartirla con mucha gente. La obra de Kim puede verse como un ejemplo que mostró esa posibilidad un poco antes."
-              },
-              {
-                "t": "p",
-                "x": "El Festival Internacional de Cine con AI de Busan pone el foco en el potencial de la AI para que cualquiera pueda ser creador. Así lo resume el lema de esta edición: 'La imaginación de todos, un gran salto'."
-              },
-              {
-                "t": "p",
-                "x": "Esta edición recibió 2.365 obras y presenta 22, entre ellas 15 de la convocatoria internacional no competitiva, 1 película inaugural y 6 de la 'Sección Busan', producidas por la Comisión de Cine de Busan y la Escuela de Cine con AI de Busan."
-              },
-              {
-                "t": "p",
-                "x": "Park Jae-beom, profesor de la Academia de Cine de Corea, dijo en su valoración del jurado: “No pusimos la calidad técnica en el centro de la evaluación”, y añadió: “Más bien, seguimos haciéndonos preguntas como '¿Qué quiere decir esta obra?' y '¿Cuál es el lenguaje propio de este autor?'”."
-              },
-              {
-                "t": "p",
-                "x": "“Hemos llegado a una época en la que cualquiera puede crear imágenes de gran calidad”, agregó Park. “Espero que recuerden que, por eso mismo, las imágenes pueden convertirse fácilmente en una herramienta de persuasión”."
-              },
-              {
-                "t": "p",
-                "x": "El 3.er Festival Internacional de Cine con AI de Busan, organizado por el Busan Cinema Center y patrocinado por la ciudad de Busan, el Ministerio de Cultura, Deportes y Turismo y el Consejo de Cine de Corea, concluye el día 5 tras 3 días de actividades."
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+                "x": "El presidente de la Comisión, Kim Jong-cheol, afirmó: \"Espero que la tecnología de IA aporte nueva vitalidad a las emisoras regionales que atraviesan dificultades\", y añadió: \"Seguiremos apoyándolas para que mejoren la eficiencia de producción y la competitividad de sus contenidos\"."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "釜山国際AI映画祭\n誰もが創作者に",
-          "body": "AIで作った開幕作『Unnamed』は、少ない人手と資本でも映画が作れると示した。",
-          "mini_headline": "誰もがAI映画の創作者",
+        "en": {
+          "headline": "AI film on late-Joseon Jeonju\nwins top regional TV award",
+          "body": "The Korea Media and Communications Commission honored top entries among 8 AI-made regional broadcast programs.",
+          "mini_headline": "Awards for AI-made regional broadcasts",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+                "cap": "Top prize winner of the commission's 'Regional Broadcasting AI Production Demonstration Support' program [Provided by the commission. Resale and DB prohibited]"
               },
               {
                 "t": "p",
-                "x": "（釜山＝聯合ニュース）イ・ヨンジェ記者＝「娘はいま五歳なんですが、娘を抱いて、君は特別な存在だという内容の歌を歌ってあげていたら、ある日、娘がその歌を私に歌い返してくれたんです。その時、ある感動がありました。それがこの映画の生まれた背景です」"
+                "x": "Regional broadcasters presented 8 programs made with artificial intelligence (AI), drawing on subjects such as food and culture, music performances and history."
               },
               {
                 "t": "p",
-                "x": "キム・セジュン監督は、3日に釜山・海雲台区の映画の殿堂で開かれた第3回釜山国際AI映画祭（BIAIF）の開幕式でこう語った。"
+                "x": "The Korea Media and Communications Commission and the Korea Radio Promotion Association said they held a results-sharing event for the 'Regional Broadcasting AI Production Demonstration Support' program on Dec. 4 and presented awards to outstanding works."
               },
               {
                 "t": "p",
-                "x": "開幕式では、キム監督が人工知能（AI）技術を活用して制作した映画『アンネームド』（Unnamed）が上映された。19分9秒の短編アニメーションだ。"
+                "x": "The top prize went to Jeonju MBC's documentary 'STRANGERS IN JEONJU : The Secret of 130 Years Ago, the Revival of Records.' The work covers the history and culture of Jeonju and North Jeolla in the late Joseon era, and was praised for, among other things, using generative AI to visually recreate people and places of the past."
               },
               {
                 "t": "p",
-                "x": "冷戦時代に旧ソ連がカザフスタンのセミパラチンスクで行った核実験に公然と反対し、反核運動のきっかけとなった詩人オルジャス・スレイメノフを称える作品である。"
+                "x": "The 8 selected works, made up of 3 talk shows, 3 music shows and performances, and 2 open-format programs, aired in turn on each broadcaster from October through November, starting with KBS Chuncheon's 'Potatalk.'"
               },
               {
                 "t": "p",
-                "x": "キム監督は、幼い娘の歌を聞いた個人的な体験と、反核運動に関する歴史的知識を組み合わせ、静かな感動をたたえた作品を作り上げた。"
+                "x": "The commission has run the program since 2025 to strengthen regional broadcasters' AI production capabilities. This year, it gave AI-based broadcast production training to 87 employees of 20 broadcasters in 3 regions, Daejeon-Chungcheong, North Jeolla and Gangwon, at 24 hours per 1 person."
               },
               {
                 "t": "p",
-                "x": "AIで制作した映画だが、アニメーションの技術的水準がそれほど低いとは感じられない。一瞬で過ぎていくいくつかの場面がどこかで見たような印象を与えはするものの、見ていて気になるほどではない。"
-              },
-              {
-                "t": "p",
-                "x": "重要なのは、多くの人手と資本を投じることなく、AI技術を活用してこれほど完成度の高いアニメーションを創作したという事実だ。"
-              },
-              {
-                "t": "p",
-                "x": "キム監督が娘の歌を聞いた時のような映画的な感動の瞬間は誰にでもあるが、たいていは周囲の人に語る思い出話で終わってしまう。"
-              },
-              {
-                "t": "p",
-                "x": "しかしAI時代には、誰もが人生の映画的な感動を一本の映画に仕立て、多くの人とその感動を分かち合える。キム監督の作品は、その可能性を少し早く示した例だと言える。"
-              },
-              {
-                "t": "p",
-                "x": "釜山国際AI映画祭は、すべての人を創作者にしうるAIの潜在力に注目している。それは「みんなの想像、大きな飛躍」という今回の映画祭のスローガンに集約されている。"
-              },
-              {
-                "t": "p",
-                "x": "今回の映画祭には2千365本の作品が応募され、非競争の国際公募15本、開幕作1本、釜山映像委員会と釜山AI映画学校が制作した「釜山セクション」6本など、計22本の作品を上映する。"
-              },
-              {
-                "t": "p",
-                "x": "韓国映画アカデミーのパク・ジェボム教授は審査総評で「技術の完成度を審査の中心には置かなかった」とし、「それよりも『この作品は何を言おうとしているのか』『この作家ならではの言語は何か』といった問いを投げかけ続けた」と述べた。"
-              },
-              {
-                "t": "p",
-                "x": "パク教授は「誰もが完成度の高い映像を作れる時代になった」とし、「それだけ映像が容易に説得の道具になりうることを覚えておいてほしい」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "映画の殿堂が主催し、釜山市、文化体育観光部、映画振興委員会が後援した第3回釜山国際AI映画祭は、3日間の日程をすべて終え、5日に閉幕する。"
-              },
+                "x": "Commission Chairman Kim Jong-cheol said, \"I hope AI technology will breathe new life into regional broadcasters that are struggling,\" adding, \"We will keep providing support so they can raise production efficiency and content competitiveness.\""
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "旧韓末の全州をAIで再現\n地域放送の最優秀作に",
+          "body": "放送メディア通信委員会が、AIで制作した地域放送番組8本の中から優秀作を表彰した。",
+          "mini_headline": "AI地域放送の優秀作を表彰",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+                "cap": "放送メディア通信委員会「地域放送AI制作実証支援」事業の最優秀作[放送メディア通信委員会提供。転売・DB禁止]"
+              },
+              {
+                "t": "p",
+                "x": "地域放送局が人工知能(AI)を活用し、食や文化、音楽公演、歴史などを題材に制作した番組8本を披露した。"
+              },
+              {
+                "t": "p",
+                "x": "放送メディア通信委員会と韓国電波振興協会は4日、「地域放送AI制作実証支援」事業の成果共有会を開き、優秀作品を表彰したと明らかにした。"
+              },
+              {
+                "t": "p",
+                "x": "最優秀作には全州文化放送のドキュメンタリー『STRANGERS IN JEONJU : 130年前の秘密、記録の復活』が選ばれた。旧韓末の全州と全北の歴史・文化を扱った作品で、生成AIで過去の人物や空間を視覚的に再現した点などが高く評価された。"
+              },
+              {
+                "t": "p",
+                "x": "選定作8本はトークショー3本、音楽番組・公演3本、自由企画2本で、10月のKBS春川「ポテトーク」を皮切りに、11月まで各局で順次放送された。"
+              },
+              {
+                "t": "p",
+                "x": "放送メディア通信委員会は地域放送局のAI制作力を強化するため、2025年からこの事業を進めている。今年は大田・忠清、全北、江原の3圏域で、20放送局の職員87人を対象に、1人当たり24時間のAIベースの番組制作教育を実施した。"
+              },
+              {
+                "t": "p",
+                "x": "キム・ジョンチョル委員長は「AI技術が苦境にある地域放送局に新たな活力を吹き込むことを願う」とし、「制作効率とコンテンツ競争力を高められるよう、継続して支援していく」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "釜山国际AI电影节\n人人都能成为创作者",
-          "body": "AI制作的开幕片《Unnamed》表明，少量人力和资本也能拍出电影。",
-          "mini_headline": "人人都是AI电影创作者",
+          "headline": "AI重现旧韩末全州\n获评地方广播最佳作品",
+          "body": "广播媒体通信委员会为8部用AI制作的地方广播节目中的优秀作品颁奖。",
+          "mini_headline": "AI地方广播优秀作品颁奖",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+                "cap": "广播媒体通信委员会“地方广播AI制作实证支持”项目最优秀作品［广播媒体通信委员会提供，禁止转售及DB收录］"
               },
               {
                 "t": "p",
-                "x": "（釜山=韩联社）记者Lee Young-jae = “我女儿现在五岁。我曾抱着她，给她唱一首歌，歌里说她是特别的存在。有一天，她把那首歌又唱给了我听。那一刻我很感动。这就是这部电影诞生的背景。”"
+                "x": "多家地方广播电视台利用人工智能（AI），以美食与文化、音乐演出、历史等为题材，推出了8部节目。"
               },
               {
                 "t": "p",
-                "x": "Kim Se-jun导演3日在釜山海云台区电影殿堂举行的第3届釜山国际AI电影节（BIAIF）开幕式上如是说。"
+                "x": "广播媒体通信委员会与韩国电波振兴协会4日表示，举办了“地方广播AI制作实证支持”项目成果分享会，并为优秀作品颁奖。"
               },
               {
                 "t": "p",
-                "x": "开幕式上放映了Kim导演利用人工智能（AI）技术制作的电影《无名》（Unnamed）。这是一部时长19分9秒的动画短片。"
+                "x": "最优秀作品由全州文化广播的纪录片《STRANGERS IN JEONJU : 130年前的秘密，记录的复活》获得。该片讲述旧韩末全州与全北的历史文化，因利用生成式AI以视觉方式重现过去的人物与空间等而获得高度评价。"
               },
               {
                 "t": "p",
-                "x": "该片致敬诗人奥尔扎斯·苏莱曼诺夫——冷战时期，他公开反对苏联在哈萨克斯坦塞米巴拉金斯克进行的核试验，成为反核运动的导火索。"
+                "x": "8部入选作品包括3部脱口秀、3部音乐节目及演出、2部自由策划节目，自10月KBS春川的《Potatalk》起，至11月在各电视台陆续播出。"
               },
               {
                 "t": "p",
-                "x": "Kim导演将听到年幼女儿唱歌的个人经历与反核运动的历史知识相结合，创作出一部饱含静静感动的作品。"
+                "x": "广播媒体通信委员会为提升地方广播电视台的AI制作能力，自2025年起推进该项目。今年在大田·忠清、全北、江原等3个圈域，面向20家电视台的87名员工，按每1人24小时开展了基于AI的节目制作培训。"
               },
               {
                 "t": "p",
-                "x": "虽然是用AI制作的电影，但动画的技术水平并不让人觉得低。几个一闪而过的场景虽给人似曾相识之感，但还不到碍眼的程度。"
-              },
-              {
-                "t": "p",
-                "x": "重要的是，在没有投入大量人力和资本的情况下，借助AI技术创作出了如此高完成度的动画。"
-              },
-              {
-                "t": "p",
-                "x": "像Kim导演听到女儿歌声时那样富有电影感的感动瞬间，每个人都有，但大多只是作为讲给身边人听的回忆而告终。"
-              },
-              {
-                "t": "p",
-                "x": "然而在AI时代，任何人都能把生活中富有电影感的感动拍成一部电影，并与许多人分享。Kim导演的作品可以说是稍早展现这种可能性的例子。"
-              },
-              {
-                "t": "p",
-                "x": "釜山国际AI电影节关注AI让每个人都能成为创作者的潜力。这集中体现在本届电影节的口号“所有人的想象，巨大的飞跃”中。"
-              },
-              {
-                "t": "p",
-                "x": "本届电影节共收到2千365部作品，将展映非竞赛国际征集作品15部、开幕片1部、由釜山影像委员会和釜山AI电影学校制作的“釜山单元”6部等共22部作品。"
-              },
-              {
-                "t": "p",
-                "x": "韩国电影学院教授Park Jae-beom在评审总评中表示：“我们没有把技术完成度作为评审的核心。”他还说：“相比之下，我们不断追问‘这部作品想说什么’‘这位作者独有的语言是什么’这样的问题。”"
-              },
-              {
-                "t": "p",
-                "x": "Park教授补充说：“现在已是人人都能制作高完成度影像的时代。”“希望大家记住，正因如此，影像也很容易成为说服的工具。”"
-              },
-              {
-                "t": "p",
-                "x": "由电影殿堂主办、釜山市、文化体育观光部、电影振兴委员会赞助的第3届釜山国际AI电影节，在结束为期3天的日程后，将于5日闭幕。"
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Busan AI film fest: anyone\ncan become a creator",
-          "body": "The opening film 'Unnamed', made with AI, showed a film can be made with few people and little capital.",
-          "mini_headline": "Anyone can be an AI filmmaker",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
-              },
-              {
-                "t": "p",
-                "x": "(Busan=Yonhap News) Reporter Lee Young-jae = “My daughter is five now. I held her and sang her a song about how she is someone special, and one day she sang that song back to me. I was moved in a certain way at that moment. That is how this film came to be.”"
-              },
-              {
-                "t": "p",
-                "x": "Director Kim Se-jun said this at the opening ceremony of the 3rd Busan International AI Film Festival (BIAIF), held on the 3rd at the Busan Cinema Center in Haeundae-gu, Busan."
-              },
-              {
-                "t": "p",
-                "x": "The opening ceremony screened 'Unnamed', the film Kim made using artificial intelligence (AI) technology. It is a short animated film running 19 minutes 9 seconds."
-              },
-              {
-                "t": "p",
-                "x": "The work honors the poet Olzhas Suleimenov, who publicly opposed the nuclear tests the former Soviet Union carried out in Semipalatinsk, Kazakhstan, during the Cold War and became a catalyst for the anti-nuclear movement."
-              },
-              {
-                "t": "p",
-                "x": "Kim combined the personal experience of hearing his young daughter's song with historical knowledge of the anti-nuclear movement to create a quietly moving work."
-              },
-              {
-                "t": "p",
-                "x": "Although it was made with AI, the animation does not feel technically weak. A few fleeting scenes feel familiar, as if seen somewhere before, but not to a distracting degree."
-              },
-              {
-                "t": "p",
-                "x": "What matters is that an animation this polished was created with AI technology, without committing a large workforce or much capital."
-              },
-              {
-                "t": "p",
-                "x": "Everyone has cinematic moments of emotion like the one Kim felt on hearing his daughter's song, but most of them end up as memories shared with the people around them."
-              },
-              {
-                "t": "p",
-                "x": "In the AI era, however, anyone can turn life's cinematic moments into a film and share that emotion with many people. Kim's work can be seen as an example that showed this possibility a little early."
-              },
-              {
-                "t": "p",
-                "x": "The Busan International AI Film Festival focuses on AI's potential to let everyone become a creator. This is captured in this year's festival slogan, 'Everyone's Imagination, a Giant Leap.'"
-              },
-              {
-                "t": "p",
-                "x": "This year's festival received 2,365 submissions and is presenting 22 works, including 15 non-competitive international open-call entries, 1 opening film and 6 films in the 'Busan Section' produced by the Busan Film Commission and the Busan AI Film School."
-              },
-              {
-                "t": "p",
-                "x": "In his review of the judging, Park Jae-beom, a professor at the Korean Academy of Film Arts, said, “We did not put technical polish at the center of the judging,” adding, “Instead, we kept asking questions such as 'What is this work trying to say?' and 'What is this artist's own language?'”"
-              },
-              {
-                "t": "p",
-                "x": "“We are now in an era when anyone can make highly polished footage,” Park added. “I hope people remember that, by the same token, footage can easily become a tool of persuasion.”"
-              },
-              {
-                "t": "p",
-                "x": "The 3rd Busan International AI Film Festival, hosted by the Busan Cinema Center and sponsored by the city of Busan, the Ministry of Culture, Sports and Tourism and the Korean Film Council, closes on the 5th after its 3-day run."
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+                "x": "广播媒体通信委员会委员长金钟哲表示：“希望AI技术为陷入困境的地方广播电视台注入新的活力。”他还说：“将持续提供支持，帮助提升制作效率和内容竞争力。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Festival de AI de Busan: todos\npueden ser creadores",
-          "body": "La película inaugural 'Unnamed', hecha con AI, demostró que se puede hacer cine con poco personal y poco capital.",
-          "mini_headline": "Cualquiera puede crear cine con AI",
+          "headline": "Documental con IA sobre Jeonju\ngana máximo premio regional",
+          "body": "La Comisión de Medios y Comunicaciones de Corea premió los mejores de 8 programas regionales creados con IA.",
+          "mini_headline": "Premios a la televisión regional hecha con IA",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg"
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+                "cap": "Obra ganadora del primer premio del programa 'Apoyo a la demostración de producción con IA en la radiodifusión regional' de la Comisión [Cortesía de la Comisión. Prohibida su reventa y su inclusión en DB]"
               },
               {
                 "t": "p",
-                "x": "(Busan=Yonhap News) Reportero Lee Young-jae = “Mi hija tiene ahora cinco años. La tomaba en brazos y le cantaba una canción que decía que es alguien especial, y un día ella me la cantó de vuelta. En ese momento sentí una emoción. Así nació esta película.”"
+                "x": "Las emisoras regionales presentaron 8 programas producidos con inteligencia artificial (AI), centrados en temas como la gastronomía y la cultura, los conciertos y la historia."
               },
               {
                 "t": "p",
-                "x": "El director Kim Se-jun lo dijo en la ceremonia de apertura del 3.er Festival Internacional de Cine con AI de Busan (BIAIF), celebrada el día 3 en el Busan Cinema Center, en el distrito de Haeundae, Busan."
+                "x": "La Comisión de Medios y Comunicaciones de Corea y la Asociación de Promoción de Radio de Corea informaron que el 4 de diciembre celebraron un encuentro para compartir los resultados del programa 'Apoyo a la demostración de producción con IA en la radiodifusión regional' y premiaron las mejores obras."
               },
               {
                 "t": "p",
-                "x": "En la ceremonia se proyectó 'Unnamed', la película que Kim realizó con tecnología de inteligencia artificial (AI). Es un cortometraje de animación de 19 minutos y 9 segundos."
+                "x": "El primer premio fue para el documental de Jeonju MBC 'STRANGERS IN JEONJU : el secreto de hace 130 años, la resurrección de los registros'. La obra aborda la historia y la cultura de Jeonju y Jeolla del Norte a finales de la era Joseon, y fue muy valorada, entre otras cosas, por recrear visualmente con IA generativa personajes y espacios del pasado."
               },
               {
                 "t": "p",
-                "x": "La obra rinde homenaje al poeta Olzhas Suleimenov, que se opuso públicamente a los ensayos nucleares que la antigua Unión Soviética realizó en Semipalatinsk, Kazajistán, durante la Guerra Fría, y se convirtió en catalizador del movimiento antinuclear."
+                "x": "Las 8 obras seleccionadas (3 programas de entrevistas, 3 musicales o de conciertos y 2 de formato libre) se emitieron sucesivamente en cada cadena desde octubre hasta noviembre, empezando por 'Potatalk', de KBS Chuncheon."
               },
               {
                 "t": "p",
-                "x": "Kim combinó la experiencia personal de oír la canción de su pequeña hija con el conocimiento histórico del movimiento antinuclear para crear una obra de emoción serena."
+                "x": "La Comisión impulsa este programa desde 2025 para reforzar la capacidad de producción con IA de las emisoras regionales. Este año impartió formación en producción de programas basada en IA a 87 empleados de 20 emisoras de 3 regiones (Daejeon-Chungcheong, Jeolla del Norte y Gangwon), a razón de 24 horas por 1 persona."
               },
               {
                 "t": "p",
-                "x": "Aunque es una película hecha con AI, el nivel técnico de la animación no se percibe tan bajo. Algunas escenas fugaces dan la sensación de haberse visto antes, pero no llegan a molestar."
-              },
-              {
-                "t": "p",
-                "x": "Lo importante es que se creó una animación con este nivel de acabado gracias a la tecnología de AI, sin invertir mucho personal ni capital."
-              },
-              {
-                "t": "p",
-                "x": "Todos tenemos momentos de emoción cinematográfica como el que vivió Kim al oír la canción de su hija, pero la mayoría acaban como recuerdos que se cuentan a quienes nos rodean."
-              },
-              {
-                "t": "p",
-                "x": "En la era de la AI, sin embargo, cualquiera puede convertir la emoción cinematográfica de su vida en una película y compartirla con mucha gente. La obra de Kim puede verse como un ejemplo que mostró esa posibilidad un poco antes."
-              },
-              {
-                "t": "p",
-                "x": "El Festival Internacional de Cine con AI de Busan pone el foco en el potencial de la AI para que cualquiera pueda ser creador. Así lo resume el lema de esta edición: 'La imaginación de todos, un gran salto'."
-              },
-              {
-                "t": "p",
-                "x": "Esta edición recibió 2.365 obras y presenta 22, entre ellas 15 de la convocatoria internacional no competitiva, 1 película inaugural y 6 de la 'Sección Busan', producidas por la Comisión de Cine de Busan y la Escuela de Cine con AI de Busan."
-              },
-              {
-                "t": "p",
-                "x": "Park Jae-beom, profesor de la Academia de Cine de Corea, dijo en su valoración del jurado: “No pusimos la calidad técnica en el centro de la evaluación”, y añadió: “Más bien, seguimos haciéndonos preguntas como '¿Qué quiere decir esta obra?' y '¿Cuál es el lenguaje propio de este autor?'”."
-              },
-              {
-                "t": "p",
-                "x": "“Hemos llegado a una época en la que cualquiera puede crear imágenes de gran calidad”, agregó Park. “Espero que recuerden que, por eso mismo, las imágenes pueden convertirse fácilmente en una herramienta de persuasión”."
-              },
-              {
-                "t": "p",
-                "x": "El 3.er Festival Internacional de Cine con AI de Busan, organizado por el Busan Cinema Center y patrocinado por la ciudad de Busan, el Ministerio de Cultura, Deportes y Turismo y el Consejo de Cine de Corea, concluye el día 5 tras 3 días de actividades."
-              },
-              {
-                "t": "img",
-                "src": "https://img9.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_02_i_P4.jpg"
+                "x": "El presidente de la Comisión, Kim Jong-cheol, afirmó: \"Espero que la tecnología de IA aporte nueva vitalidad a las emisoras regionales que atraviesan dificultades\", y añadió: \"Seguiremos apoyándolas para que mejoren la eficiencia de producción y la competitividad de sus contenidos\"."
               }
             ]
           }
@@ -1821,117 +1009,195 @@
       }
     },
     {
-      "id": "runway-any-angle-capture",
+      "id": "hallmark-disney-ai-allegation",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Runway, 어떤 각도든\nApp Studio로 포착",
-      "body": "Runway가 App Studio로 장면을 모든 앵글에서 담는 법을 시연했다.",
-      "mini_headline": "Runway의 전방위 앵글 캡처",
+      "headline": "Hallmark 영화에\n팬들 'AI 그림' 의혹",
+      "body": "팬들은 Hallmark 영화 동화책 도입부를 AI 생성으로 의심하지만 미확인이다.",
+      "mini_headline": "Hallmark AI 그림 의혹",
       "tool": "Movies",
-      "source": "Runway (YouTube)",
-      "url": "https://www.youtube.com/watch?v=ojEdZQLk61w",
+      "source": "Inside the Magic",
+      "url": "https://insidethemagic.net/2026/12/disney-fans-call-out-alleged-ai-use-in-hallmars-disney-world-movie-el1/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "yt": "ojEdZQLk61w"
+            "t": "p",
+            "x": "Hallmark Channel과 Walt Disney World가 처음 함께 만든 오리지널 영화 Holiday Ever After: A Disney World Wish Come True가 지난달 28일(토) Hallmark Channel에서 처음 방영됐다. 주연은 Lacey Chabert와 Travis Van Winkle이다."
+          },
+          {
+            "t": "img",
+            "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+            "cap": "사진 제공: Disney"
           },
           {
             "t": "p",
-            "x": "Runway App Studio로 한 장면을 어느 각도에서든 담아내는 과정을 보여준다."
+            "x": "논란이 된 건 영화의 오프닝과 엔딩 장면이다. 영화 속 캐릭터와 고전 Disney 공주들이 팝업 동화책 속에 등장하듯 연출됐다. Disney Food Blog에 따르면 시청자 상당수가 이 장면을 AI로 생성한(AI-generated) 것 같다고 봤다. 일부 팬은 애니메이터를 모욕하는 일이라고까지 했다."
+          },
+          {
+            "t": "p",
+            "x": "장면을 만든 곳은 생성형 AI와 전통 영화 제작 방식을 함께 쓰는 영상 스튜디오 Particle Playground로 알려졌다. 스튜디오는 웹사이트에 Holiday Ever After를 올려 뒀다가 이후 해당 항목을 지웠다."
+          },
+          {
+            "t": "p",
+            "x": "Hallmark와 Disney 모두 아직 공식 입장을 내지 않았다. Particle Playground가 생성형 AI를 쓴다는 건 알려진 사실이지만, 이 장면에 AI가 실제로 쓰였는지, 썼다면 어느 정도인지는 확인되지 않았다. Letterboxd에서는 일부 리뷰어가 “AI slop”이라며 혹평했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Runway App Studio captures\na scene from any angle",
-          "body": "Runway's demo shows how it used App Studio to capture a scene from any camera angle.",
-          "mini_headline": "Runway's any-angle capture",
+          "headline": "Fans allege AI art in\nHallmark's Disney movie",
+          "body": "Fans allege the storybook opening of Hallmark's Holiday Ever After is AI-generated; the studio has not confirmed it.",
+          "mini_headline": "Hallmark AI art allegation",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "ojEdZQLk61w"
+                "t": "p",
+                "x": "Holiday Ever After: A Disney World Wish Come True, the first original movie created by Hallmark Channel and Walt Disney World together, premiered on Saturday, November 28, on Hallmark Channel. It stars Lacey Chabert and Travis Van Winkle."
+              },
+              {
+                "t": "img",
+                "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+                "cap": "Credit: Disney"
               },
               {
                 "t": "p",
-                "x": "Here’s how we used Runway App Studio to capture a scene from any angle."
+                "x": "The controversy centers on the movie’s opening and closing scenes, designed to look like a pop-up storybook featuring the movie’s characters along with classic Disney princesses. According to Disney Food Blog, many viewers believe the scenes look AI-generated; some fans have called them an insult to animators."
+              },
+              {
+                "t": "p",
+                "x": "The scenes were reportedly produced by Particle Playground, a video production studio that uses generative AI alongside traditional filmmaking methods. The studio had listed Holiday Ever After on its website, but the listing was later removed."
+              },
+              {
+                "t": "p",
+                "x": "So far, neither Hallmark nor Disney has publicly commented. While Particle Playground’s use of generative AI is public, it hasn’t been confirmed how much AI, if any, was used in these specific scenes. On Letterboxd, some reviewers called it “AI slop.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Runway, 어떤 각도든\nApp Studio로 포착",
-          "body": "Runway가 App Studio로 장면을 모든 앵글에서 담는 법을 시연했다.",
-          "mini_headline": "Runway의 전방위 앵글 캡처",
+          "headline": "Hallmark 영화에\n팬들 'AI 그림' 의혹",
+          "body": "팬들은 Hallmark 영화 동화책 도입부를 AI 생성으로 의심하지만 미확인이다.",
+          "mini_headline": "Hallmark AI 그림 의혹",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "ojEdZQLk61w"
+                "t": "p",
+                "x": "Hallmark Channel과 Walt Disney World가 처음 함께 만든 오리지널 영화 Holiday Ever After: A Disney World Wish Come True가 지난달 28일(토) Hallmark Channel에서 처음 방영됐다. 주연은 Lacey Chabert와 Travis Van Winkle이다."
+              },
+              {
+                "t": "img",
+                "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+                "cap": "사진 제공: Disney"
               },
               {
                 "t": "p",
-                "x": "Runway App Studio로 한 장면을 어느 각도에서든 담아내는 과정을 보여준다."
+                "x": "논란이 된 건 영화의 오프닝과 엔딩 장면이다. 영화 속 캐릭터와 고전 Disney 공주들이 팝업 동화책 속에 등장하듯 연출됐다. Disney Food Blog에 따르면 시청자 상당수가 이 장면을 AI로 생성한(AI-generated) 것 같다고 봤다. 일부 팬은 애니메이터를 모욕하는 일이라고까지 했다."
+              },
+              {
+                "t": "p",
+                "x": "장면을 만든 곳은 생성형 AI와 전통 영화 제작 방식을 함께 쓰는 영상 스튜디오 Particle Playground로 알려졌다. 스튜디오는 웹사이트에 Holiday Ever After를 올려 뒀다가 이후 해당 항목을 지웠다."
+              },
+              {
+                "t": "p",
+                "x": "Hallmark와 Disney 모두 아직 공식 입장을 내지 않았다. Particle Playground가 생성형 AI를 쓴다는 건 알려진 사실이지만, 이 장면에 AI가 실제로 쓰였는지, 썼다면 어느 정도인지는 확인되지 않았다. Letterboxd에서는 일부 리뷰어가 “AI slop”이라며 혹평했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Runwayが全方位撮影\nApp Studioで実現",
-          "body": "RunwayはApp Studioで場面をあらゆる角度から捉える手法を披露した。",
-          "mini_headline": "Runwayの全方位アングル撮影",
+          "headline": "Hallmark映画に\nAI作画疑惑、ファン指摘",
+          "body": "Hallmark映画の絵本風オープニングはAI生成だとファンが指摘するが、未確認だ。",
+          "mini_headline": "HallmarkのAI作画疑惑",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "ojEdZQLk61w"
+                "t": "p",
+                "x": "Hallmark ChannelとWalt Disney Worldが初めて共同制作したオリジナル映画『Holiday Ever After: A Disney World Wish Come True』が、先月28日(土)にHallmark Channelで初放送された。主演はLacey ChabertとTravis Van Winkleである。"
+              },
+              {
+                "t": "img",
+                "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+                "cap": "クレジット：Disney"
               },
               {
                 "t": "p",
-                "x": "Runway App Studioを使って、ひとつの場面をあらゆる角度から捉えた方法を紹介する。"
+                "x": "論争の中心は、映画のキャラクターとクラシックなDisneyプリンセスが登場する飛び出す絵本風に作られた、冒頭と結末の場面だ。Disney Food Blogによると、多くの視聴者がこれらの場面をAI生成(AI-generated)のように見えると考えており、一部のファンはアニメーターへの侮辱だと批判している。"
+              },
+              {
+                "t": "p",
+                "x": "これらの場面は、生成AIと従来の映画制作手法を組み合わせる映像制作スタジオParticle Playgroundが手がけたと報じられている。同スタジオはウェブサイトに『Holiday Ever After』を掲載していたが、のちに削除した。"
+              },
+              {
+                "t": "p",
+                "x": "現時点でHallmarkもDisneyも公式にコメントしていない。Particle Playgroundが生成AIを使っていることは公表されているが、問題の場面にAIが使われたのか、使われたならどの程度かは確認されていない。Letterboxdでは一部のレビュアーが「AI slop」と評した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Runway演示：\nApp Studio任意角度",
-          "body": "Runway演示了如何用App Studio从任意机位拍摄同一场景。",
-          "mini_headline": "Runway全角度捕捉",
+          "headline": "粉丝质疑Hallmark\nDisney电影用AI作画",
+          "body": "粉丝认为Hallmark影片的绘本式开场由AI生成，但制作方尚未证实。",
+          "mini_headline": "Hallmark AI作画争议",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "ojEdZQLk61w"
+                "t": "p",
+                "x": "《Holiday Ever After: A Disney World Wish Come True》是Hallmark Channel与Walt Disney World首次联合打造的原创电影，于上月28日（周六）在Hallmark Channel首播，由Lacey Chabert和Travis Van Winkle主演。"
+              },
+              {
+                "t": "img",
+                "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+                "cap": "图片来源：Disney"
               },
               {
                 "t": "p",
-                "x": "以下展示我们如何用Runway App Studio从任意角度捕捉一个场景。"
+                "x": "争议集中在影片的开场和结尾场景。这些场景被设计成立体绘本的样式，出现了片中角色和经典Disney公主。据Disney Food Blog报道，许多观众认为这些场景看起来像是AI生成（AI-generated）的，一些粉丝称其是对动画师的侮辱。"
+              },
+              {
+                "t": "p",
+                "x": "据报道，这些场景由视频制作工作室Particle Playground制作，该工作室在传统拍摄手法之外也使用生成式AI。该工作室曾在官网上列出《Holiday Ever After》，但后来撤下。"
+              },
+              {
+                "t": "p",
+                "x": "目前Hallmark和Disney均未公开回应。尽管Particle Playground使用生成式AI一事是公开的，但这些场景是否使用了AI、用了多少，尚未得到证实。在Letterboxd上，一些评论者称其为“AI slop”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Runway App Studio capta una\nescena desde cualquier ángulo",
-          "body": "La demostración de Runway muestra cómo usó App Studio para captar una escena desde cualquier ángulo de cámara.",
-          "mini_headline": "Runway capta cualquier ángulo",
+          "headline": "Fans señalan arte hecho con IA\nen el filme Disney de Hallmark",
+          "body": "Fans sostienen que el inicio tipo cuento de Holiday Ever After, de Hallmark, usa IA; el estudio no lo ha confirmado.",
+          "mini_headline": "Polémica por arte con IA en Hallmark",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "ojEdZQLk61w"
+                "t": "p",
+                "x": "Holiday Ever After: A Disney World Wish Come True, la primera película original creada conjuntamente por Hallmark Channel y Walt Disney World, se estrenó el sábado 28 de noviembre en Hallmark Channel. La protagonizan Lacey Chabert y Travis Van Winkle."
+              },
+              {
+                "t": "img",
+                "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+                "cap": "Crédito: Disney"
               },
               {
                 "t": "p",
-                "x": "Así usamos Runway App Studio para captar una escena desde cualquier ángulo."
+                "x": "La polémica gira en torno a las escenas de apertura y cierre, diseñadas como un libro desplegable con los personajes de la película y las princesas clásicas de Disney. Según Disney Food Blog, muchos espectadores creen que las escenas parecen generadas por IA (AI-generated); algunos fans las han calificado de insulto a los animadores."
+              },
+              {
+                "t": "p",
+                "x": "Según se informó, las escenas fueron producidas por Particle Playground, un estudio de producción audiovisual que combina IA generativa con métodos tradicionales de rodaje. El estudio había incluido Holiday Ever After en su sitio web, pero después retiró la referencia."
+              },
+              {
+                "t": "p",
+                "x": "Hasta ahora, ni Hallmark ni Disney se han pronunciado públicamente. Aunque el uso de IA generativa por parte de Particle Playground es público, no se ha confirmado cuánta IA se usó en estas escenas, si es que se usó. En Letterboxd, algunos reseñistas lo calificaron de “AI slop”."
               }
             ]
           }
@@ -1939,73 +1205,577 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Runway, 어떤 각도든\nApp Studio로 포착",
-          "body": "Runway가 App Studio로 장면을 모든 앵글에서 담는 법을 시연했다.",
-          "mini_headline": "Runway의 전방위 앵글 캡처",
+          "headline": "Hallmark 영화에\n팬들 'AI 그림' 의혹",
+          "body": "팬들은 Hallmark 영화 동화책 도입부가 AI 생성이라 보지만 미확인이다.",
+          "mini_headline": "Hallmark AI 그림 의혹",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "ojEdZQLk61w"
+                "t": "p",
+                "x": "Hallmark Channel과 Walt Disney World가 처음 함께 만든 오리지널 영화 Holiday Ever After: A Disney World Wish Come True가 지난달 28일(토) Hallmark Channel에서 첫 방송됐다. Lacey Chabert와 Travis Van Winkle이 주연을 맡았다."
+              },
+              {
+                "t": "img",
+                "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+                "cap": "사진 제공: Disney"
               },
               {
                 "t": "p",
-                "x": "Runway App Studio로 한 장면을 어떤 각도에서든 담아낸 과정을 소개한다."
+                "x": "논란의 중심은 영화의 오프닝과 엔딩 장면이다. 이 장면은 영화 속 캐릭터와 고전 Disney 공주들이 등장하는 팝업 동화책처럼 연출됐다. Disney Food Blog에 따르면 많은 시청자가 이 장면이 AI로 생성된(AI-generated) 것처럼 보인다고 여기며, 일부 팬은 애니메이터에 대한 모욕이라고까지 했다."
+              },
+              {
+                "t": "p",
+                "x": "이 장면은 생성형 AI와 전통적인 영화 제작 방식을 함께 쓰는 영상 제작 스튜디오 Particle Playground가 만든 것으로 알려졌다. 이 스튜디오는 웹사이트에 Holiday Ever After를 올려 두었지만, 이후 해당 항목을 삭제했다."
+              },
+              {
+                "t": "p",
+                "x": "현재까지 Hallmark와 Disney 모두 공식 입장을 내지 않았다. Particle Playground가 생성형 AI를 쓴다는 사실은 공개돼 있지만, 이 장면에 AI가 실제로 쓰였는지, 쓰였다면 얼마나 쓰였는지는 확인되지 않았다. Letterboxd에서는 일부 리뷰어가 “AI slop”이라고 혹평했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Runwayが全方位撮影\nApp Studioで実現",
-          "body": "RunwayはApp Studioで場面をあらゆる角度から捉える手法を披露した。",
-          "mini_headline": "Runwayの全方位アングル撮影",
+          "headline": "Hallmark映画に\nAI作画疑惑、ファン指摘",
+          "body": "Hallmark映画の絵本風オープニングはAI生成だとファンが指摘するが、未確認だ。",
+          "mini_headline": "HallmarkのAI作画疑惑",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "ojEdZQLk61w"
+                "t": "p",
+                "x": "Hallmark ChannelとWalt Disney Worldが初めて共同制作したオリジナル映画『Holiday Ever After: A Disney World Wish Come True』が、先月28日(土)にHallmark Channelで初放送された。主演はLacey ChabertとTravis Van Winkleである。"
+              },
+              {
+                "t": "img",
+                "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+                "cap": "クレジット：Disney"
               },
               {
                 "t": "p",
-                "x": "Runway App Studioを使って、ひとつの場面をあらゆる角度から捉えた方法を紹介する。"
+                "x": "論争の中心は、映画のキャラクターとクラシックなDisneyプリンセスが登場する飛び出す絵本風に作られた、冒頭と結末の場面だ。Disney Food Blogによると、多くの視聴者がこれらの場面をAI生成(AI-generated)のように見えると考えており、一部のファンはアニメーターへの侮辱だと批判している。"
+              },
+              {
+                "t": "p",
+                "x": "これらの場面は、生成AIと従来の映画制作手法を組み合わせる映像制作スタジオParticle Playgroundが手がけたと報じられている。同スタジオはウェブサイトに『Holiday Ever After』を掲載していたが、のちに削除した。"
+              },
+              {
+                "t": "p",
+                "x": "現時点でHallmarkもDisneyも公式にコメントしていない。Particle Playgroundが生成AIを使っていることは公表されているが、問題の場面にAIが使われたのか、使われたならどの程度かは確認されていない。Letterboxdでは一部のレビュアーが「AI slop」と評した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Runway演示：\nApp Studio任意角度",
-          "body": "Runway演示了如何用App Studio从任意机位拍摄同一场景。",
-          "mini_headline": "Runway全角度捕捉",
+          "headline": "粉丝质疑Hallmark\nDisney电影用AI作画",
+          "body": "粉丝认为Hallmark影片的绘本式开场由AI生成，但制作方尚未证实。",
+          "mini_headline": "Hallmark AI作画争议",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "ojEdZQLk61w"
+                "t": "p",
+                "x": "《Holiday Ever After: A Disney World Wish Come True》是Hallmark Channel与Walt Disney World首次联合打造的原创电影，于上月28日（周六）在Hallmark Channel首播，由Lacey Chabert和Travis Van Winkle主演。"
+              },
+              {
+                "t": "img",
+                "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+                "cap": "图片来源：Disney"
               },
               {
                 "t": "p",
-                "x": "以下展示我们如何用Runway App Studio从任意角度捕捉一个场景。"
+                "x": "争议集中在影片的开场和结尾场景。这些场景被设计成立体绘本的样式，出现了片中角色和经典Disney公主。据Disney Food Blog报道，许多观众认为这些场景看起来像是AI生成（AI-generated）的，一些粉丝称其是对动画师的侮辱。"
+              },
+              {
+                "t": "p",
+                "x": "据报道，这些场景由视频制作工作室Particle Playground制作，该工作室在传统拍摄手法之外也使用生成式AI。该工作室曾在官网上列出《Holiday Ever After》，但后来撤下。"
+              },
+              {
+                "t": "p",
+                "x": "目前Hallmark和Disney均未公开回应。尽管Particle Playground使用生成式AI一事是公开的，但这些场景是否使用了AI、用了多少，尚未得到证实。在Letterboxd上，一些评论者称其为“AI slop”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Runway App Studio capta una\nescena desde cualquier ángulo",
-          "body": "La demostración de Runway muestra cómo usó App Studio para captar una escena desde cualquier ángulo de cámara.",
-          "mini_headline": "Runway capta cualquier ángulo",
+          "headline": "Fans señalan arte hecho con IA\nen el filme Disney de Hallmark",
+          "body": "Fans sostienen que el inicio tipo cuento de Holiday Ever After, de Hallmark, usa IA; el estudio no lo ha confirmado.",
+          "mini_headline": "Polémica por arte con IA en Hallmark",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "ojEdZQLk61w"
+                "t": "p",
+                "x": "Holiday Ever After: A Disney World Wish Come True, la primera película original creada conjuntamente por Hallmark Channel y Walt Disney World, se estrenó el sábado 28 de noviembre en Hallmark Channel. La protagonizan Lacey Chabert y Travis Van Winkle."
+              },
+              {
+                "t": "img",
+                "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+                "cap": "Crédito: Disney"
               },
               {
                 "t": "p",
-                "x": "Así usamos Runway App Studio para captar una escena desde cualquier ángulo."
+                "x": "La polémica gira en torno a las escenas de apertura y cierre, diseñadas como un libro desplegable con los personajes de la película y las princesas clásicas de Disney. Según Disney Food Blog, muchos espectadores creen que las escenas parecen generadas por IA (AI-generated); algunos fans las han calificado de insulto a los animadores."
+              },
+              {
+                "t": "p",
+                "x": "Según se informó, las escenas fueron producidas por Particle Playground, un estudio de producción audiovisual que combina IA generativa con métodos tradicionales de rodaje. El estudio había incluido Holiday Ever After en su sitio web, pero después retiró la referencia."
+              },
+              {
+                "t": "p",
+                "x": "Hasta ahora, ni Hallmark ni Disney se han pronunciado públicamente. Aunque el uso de IA generativa por parte de Particle Playground es público, no se ha confirmado cuánta IA se usó en estas escenas, si es que se usó. En Letterboxd, algunos reseñistas lo calificaron de “AI slop”."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "koreatimes-shortfilm-ai-workflows",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "한국 영화인들\n단편에 생성형 AI 접목",
+      "body": "한국 영화인들이 단편에 생성형 AI를 쓰지만 피아노 장면 등은 여전히 사람 몫이다.",
+      "mini_headline": "한국 단편영화 속 AI",
+      "tool": "Movies",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/20261202/ai-opens-new-creative-possibilities-for-filmmakers",
+      "accent": "#7928ca",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+          },
+          {
+            "t": "p",
+            "x": "황세준(Hwang Se-jun)이 애니메이션 단편에 쓸 피아노 연주를 인공지능(AI) 모델에 맡겼더니 끝내 살아나지 않는 디테일이 있었다. “리듬은 비슷했지만 우리 곡은 아니었다”는 게 그의 말이다."
+          },
+          {
+            "t": "p",
+            "x": "이 영화의 AI 디렉터인 황세준은 피아니스트 두 명에게 악보를 건네고 일주일간 연습을 시켰다. 연주하는 모습을 여러 각도에서 찍은 뒤 그 영상을 ByteDance의 멀티모달 영상 생성 모델 Seedance 2.5에 레퍼런스로 넣었다."
+          },
+          {
+            "t": "p",
+            "x": "\"The Old Man and the Piano\"(노인과 피아노)는 Seoul Independent Film Festival(서울독립영화제)과 제작 스튜디오 CreativeMango가 주최한 The Collaboration 2026에서 금요일 서울 남부 CGV Apgujeong(압구정)에서 상영된 단편 일곱 편 중 하나다."
+          },
+          {
+            "t": "img",
+            "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+            "cap": "서울독립영화제의 특별 프로그램 The Collaboration 2026은 한국 영화감독과 AI 디렉터, 글로벌 기술 파트너를 한 팀으로 묶는다. Korea Times 사진: Wency Chen"
+          },
+          {
+            "t": "p",
+            "x": "박신우(Park Sin-woo) 감독의 \"Girl with a Blade: Happy Day\" 옥상 격투 장면에서는 제작진이 Blender로 서울 여의도(Yeouido) 일대를 디지털 세트로 만든 뒤 이 세트로 Kling AI가 생성하는 숏을 이끌었다. 얼굴과 표정, 움직임 레퍼런스는 실제 배우들이 맡았다."
+          },
+          {
+            "t": "img",
+            "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+            "cap": "제작진이 \"Textile Realism\"이라 부르는 시각 스타일도 AI로 만든다. Korea Times 사진: Wency Chen"
+          },
+          {
+            "t": "p",
+            "x": "박신우는 기존 시각효과로 실사 버전을 찍었다면 5 billion 원($3.77 million)에서 10 billion 원이 들었을 것으로 추산했다. 한국 영화인들 사이에서 AI를 보는 시각은 여전히 갈리며 주로 비용 절감이나 일부 시각효과 작업 대체용으로 여긴다는 게 그의 설명이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Korean filmmakers fold\ngenerative AI into shorts",
+          "body": "Korean filmmakers are folding generative AI into shorts, but details like a piano scene still need a human hand.",
+          "mini_headline": "AI in Korean short films",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+              },
+              {
+                "t": "p",
+                "x": "When Hwang Se-jun asked an artificial intelligence (AI) model to play the piano for his animated short, there were some details it just couldn't get right. “The rhythm was close, but it wasn’t our piece,” he said."
+              },
+              {
+                "t": "p",
+                "x": "Hwang, the film’s AI director, then gave two pianists the sheet music and had them practice for a week. He filmed their performances from several angles and fed the footage into ByteDance’s Seedance 2.5, a multimodal video generation model, as a reference."
+              },
+              {
+                "t": "p",
+                "x": "\"The Old Man and the Piano\" was one of seven short films screened Friday at CGV Apgujeong in southern Seoul at The Collaboration 2026, organized by the Seoul Independent Film Festival and production studio CreativeMango."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+                "cap": "The Collaboration 2026, a special program at the Seoul Independent Film Festival, pairs Korean film directors with AI directors and global technology partners. Korea Times photo by Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "For a rooftop fight in Park Sin-woo’s \"Girl with a Blade: Happy Day,\" the team built digital sets of Seoul’s Yeouido district in Blender and used them to guide shots generated by Kling AI. Real actors supplied references for faces, expressions and movements."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+                "cap": "AI helps the filmmakers make a visual style they call \"Textile Realism.\" Korea Times photo by Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "Park estimated that a live-action version with conventional visual effects could have cost between 5 billion won ($3.77 million) and 10 billion won. He said Korean filmmakers were still divided over AI, seeing it used mainly to cut costs or replace some visual effects work."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "한국 영화인들\n단편에 생성형 AI 접목",
+          "body": "한국 영화인들이 단편에 생성형 AI를 쓰지만 피아노 장면 등은 여전히 사람 몫이다.",
+          "mini_headline": "한국 단편영화 속 AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+              },
+              {
+                "t": "p",
+                "x": "황세준(Hwang Se-jun)이 애니메이션 단편에 쓸 피아노 연주를 인공지능(AI) 모델에 맡겼더니 끝내 살아나지 않는 디테일이 있었다. “리듬은 비슷했지만 우리 곡은 아니었다”는 게 그의 말이다."
+              },
+              {
+                "t": "p",
+                "x": "이 영화의 AI 디렉터인 황세준은 피아니스트 두 명에게 악보를 건네고 일주일간 연습을 시켰다. 연주하는 모습을 여러 각도에서 찍은 뒤 그 영상을 ByteDance의 멀티모달 영상 생성 모델 Seedance 2.5에 레퍼런스로 넣었다."
+              },
+              {
+                "t": "p",
+                "x": "\"The Old Man and the Piano\"(노인과 피아노)는 Seoul Independent Film Festival(서울독립영화제)과 제작 스튜디오 CreativeMango가 주최한 The Collaboration 2026에서 금요일 서울 남부 CGV Apgujeong(압구정)에서 상영된 단편 일곱 편 중 하나다."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+                "cap": "서울독립영화제의 특별 프로그램 The Collaboration 2026은 한국 영화감독과 AI 디렉터, 글로벌 기술 파트너를 한 팀으로 묶는다. Korea Times 사진: Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "박신우(Park Sin-woo) 감독의 \"Girl with a Blade: Happy Day\" 옥상 격투 장면에서는 제작진이 Blender로 서울 여의도(Yeouido) 일대를 디지털 세트로 만든 뒤 이 세트로 Kling AI가 생성하는 숏을 이끌었다. 얼굴과 표정, 움직임 레퍼런스는 실제 배우들이 맡았다."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+                "cap": "제작진이 \"Textile Realism\"이라 부르는 시각 스타일도 AI로 만든다. Korea Times 사진: Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "박신우는 기존 시각효과로 실사 버전을 찍었다면 5 billion 원($3.77 million)에서 10 billion 원이 들었을 것으로 추산했다. 한국 영화인들 사이에서 AI를 보는 시각은 여전히 갈리며 주로 비용 절감이나 일부 시각효과 작업 대체용으로 여긴다는 게 그의 설명이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "韓国の映画人、短編に\n生成AIを取り込む",
+          "body": "韓国の映画人は短編に生成AIを取り入れるが、ピアノ場面などの細部はなお人の手が要る。",
+          "mini_headline": "韓国短編映画とAI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+              },
+              {
+                "t": "p",
+                "x": "ファン・セジュン(Hwang Se-jun)氏がアニメーション短編のピアノ演奏を人工知能(AI)モデルに任せたところ、どうしても再現できない細部があった。「リズムは近かったが、私たちの曲ではなかった」と同氏は語る。"
+              },
+              {
+                "t": "p",
+                "x": "同作のAIディレクターであるファン氏は、その後二人のピアニストに楽譜を渡し、一週間練習させた。演奏を複数のアングルから撮影し、その映像をByteDanceのマルチモーダル動画生成モデルSeedance 2.5に参照素材として入力した。"
+              },
+              {
+                "t": "p",
+                "x": "「The Old Man and the Piano」は、Seoul Independent Film Festival(ソウル独立映画祭)と制作スタジオCreativeMangoが主催したThe Collaboration 2026で、金曜日にソウル南部のCGV Apgujeongで上映された短編七本のうちの一本だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+                "cap": "ソウル独立映画祭の特別プログラムThe Collaboration 2026は、韓国の映画監督とAIディレクター、グローバルな技術パートナーを組み合わせる。写真：Korea Times、Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "パク・シヌ(Park Sin-woo)監督の「Girl with a Blade: Happy Day」の屋上の格闘シーンでは、チームがBlenderでソウル・汝矣島(Yeouido)地区のデジタルセットを構築し、それを手がかりにKling AIでショットを生成した。顔や表情、動きの参照素材は実際の俳優が提供した。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+                "cap": "AIは、制作陣が「Textile Realism」と呼ぶビジュアルスタイルづくりを支えている。写真：Korea Times、Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "パク監督は、従来の視覚効果を使った実写版なら5 billion ウォン($3.77 million)から10 billion ウォンかかった可能性があると見積もる。韓国の映画人はAIをめぐっていまだに意見が分かれており、主にコスト削減や一部の視覚効果作業の代替に使われていると見ている、と語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "韩国电影人将生成式\nAI融入短片创作",
+          "body": "韩国电影人正将生成式AI融入短片，但钢琴演奏等细节仍需人工完成。",
+          "mini_headline": "韩国短片中的AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+              },
+              {
+                "t": "p",
+                "x": "当Hwang Se-jun请人工智能（AI）模型为他的动画短片演奏钢琴时，有些细节它始终无法做好。“节奏很接近，但那不是我们的曲子。”他说。"
+              },
+              {
+                "t": "p",
+                "x": "身为该片AI导演的Hwang随后把乐谱交给两位钢琴家，让他们练习了一周。他从多个角度拍下演奏，并将这些素材作为参考输入ByteDance的多模态视频生成模型Seedance 2.5。"
+              },
+              {
+                "t": "p",
+                "x": "《The Old Man and the Piano》是周五在首尔南部CGV Apgujeong放映的七部短片之一，放映活动为Seoul Independent Film Festival（首尔独立电影节）与制作公司CreativeMango主办的The Collaboration 2026。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+                "cap": "首尔独立电影节特别单元The Collaboration 2026将韩国电影导演与AI导演及全球技术合作伙伴配对。Korea Times图片，摄影：Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "在Park Sin-woo的《Girl with a Blade: Happy Day》屋顶打斗戏中，团队用Blender搭建了首尔汝矣岛（Yeouido）一带的数字布景，并以此引导Kling AI生成镜头。真人演员提供了面部、表情和动作的参考。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+                "cap": "AI帮助电影人打造他们称之为“Textile Realism”的视觉风格。Korea Times图片，摄影：Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "Park估计，若采用传统视觉特效拍摄真人版本，成本可能在5 billion 韩元（$3.77 million）至10 billion 韩元之间。他表示，韩国电影人对AI仍存在分歧，认为其主要用于削减成本或替代部分视觉特效工作。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Cineastas coreanos integran\nla IA generativa en cortos",
+          "body": "Cineastas coreanos usan IA generativa en sus cortos, pero detalles como una escena de piano aún exigen mano humana.",
+          "mini_headline": "La IA en los cortos coreanos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+              },
+              {
+                "t": "p",
+                "x": "Cuando Hwang Se-jun pidió a un modelo de inteligencia artificial (AI) que tocara el piano para su corto animado, hubo detalles que simplemente no logró reproducir. “El ritmo se acercaba, pero no era nuestra pieza”, dijo."
+              },
+              {
+                "t": "p",
+                "x": "Hwang, director de IA de la película, entregó entonces la partitura a dos pianistas y les pidió que practicaran durante una semana. Grabó sus interpretaciones desde varios ángulos e introdujo las imágenes como referencia en Seedance 2.5, el modelo multimodal de generación de video de ByteDance."
+              },
+              {
+                "t": "p",
+                "x": "\"The Old Man and the Piano\" fue uno de los siete cortometrajes proyectados el viernes en CGV Apgujeong, en el sur de Seúl, dentro de The Collaboration 2026, organizado por el Seoul Independent Film Festival y la productora CreativeMango."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+                "cap": "The Collaboration 2026, un programa especial del Seoul Independent Film Festival, une a directores de cine coreanos con directores de IA y socios tecnológicos globales. Foto de Korea Times por Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "Para una pelea en una azotea de \"Girl with a Blade: Happy Day\", de Park Sin-woo, el equipo construyó en Blender decorados digitales del distrito de Yeouido, en Seúl, y los utilizó para guiar planos generados por Kling AI. Actores reales aportaron referencias de rostros, expresiones y movimientos."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+                "cap": "La IA ayuda a los cineastas a crear un estilo visual que llaman \"Textile Realism\". Foto de Korea Times por Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "Park calculó que una versión de acción real con efectos visuales convencionales podría haber costado entre 5 mil millones de wones ($3.77 million) y 10 mil millones de wones. Según dijo, los cineastas coreanos siguen divididos sobre la IA, que ven usada sobre todo para reducir gastos o sustituir parte del trabajo de efectos visuales."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "한국 영화인들, 단편에\n생성형 AI 접목",
+          "body": "한국 영화인들이 단편에 생성형 AI를 쓰지만 피아노 장면 등은 아직 사람 몫이다.",
+          "mini_headline": "한국 단편영화 속 AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+              },
+              {
+                "t": "p",
+                "x": "황세준(Hwang Se-jun)이 애니메이션 단편에 쓸 피아노 연주를 인공지능(AI) 모델에 맡겼을 때, 끝내 제대로 구현되지 않는 디테일이 있었다. 그는 “리듬은 비슷했지만 우리 곡은 아니었다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "이 영화의 AI 디렉터인 황세준은 이어 피아니스트 두 명에게 악보를 건네 일주일 동안 연습하게 했다. 그는 연주 모습을 여러 각도에서 촬영한 뒤, 그 영상을 ByteDance의 멀티모달 영상 생성 모델 Seedance 2.5에 레퍼런스로 넣었다."
+              },
+              {
+                "t": "p",
+                "x": "\"The Old Man and the Piano\"(노인과 피아노)는 Seoul Independent Film Festival(서울독립영화제)과 제작 스튜디오 CreativeMango가 주최한 The Collaboration 2026에서 금요일 서울 남부 CGV Apgujeong(압구정)에서 상영된 단편 일곱 편 가운데 하나다."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+                "cap": "서울독립영화제의 특별 프로그램 The Collaboration 2026은 한국 영화감독과 AI 디렉터, 글로벌 기술 파트너를 짝지어 준다. Korea Times 사진: Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "박신우(Park Sin-woo) 감독의 \"Girl with a Blade: Happy Day\" 옥상 격투 장면에서는 제작진이 Blender로 서울 여의도(Yeouido) 일대의 디지털 세트를 만들고, 이를 바탕으로 Kling AI가 생성하는 숏을 이끌었다. 얼굴과 표정, 움직임의 레퍼런스는 실제 배우들이 제공했다."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+                "cap": "AI는 제작진이 \"Textile Realism\"이라 부르는 시각 스타일을 만드는 데 쓰인다. Korea Times 사진: Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "박신우는 기존 시각효과를 쓴 실사 버전이었다면 5 billion 원($3.77 million)에서 10 billion 원이 들었을 것으로 추산했다. 그는 한국 영화인들이 AI를 두고 여전히 의견이 갈리며, 주로 비용을 줄이거나 일부 시각효과 작업을 대체하는 용도로 본다고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "韓国の映画人、短編に\n生成AIを取り込む",
+          "body": "韓国の映画人は短編に生成AIを取り入れるが、ピアノ場面などの細部はなお人の手が要る。",
+          "mini_headline": "韓国短編映画とAI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+              },
+              {
+                "t": "p",
+                "x": "ファン・セジュン(Hwang Se-jun)氏がアニメーション短編のピアノ演奏を人工知能(AI)モデルに任せたところ、どうしても再現できない細部があった。「リズムは近かったが、私たちの曲ではなかった」と同氏は語る。"
+              },
+              {
+                "t": "p",
+                "x": "同作のAIディレクターであるファン氏は、その後二人のピアニストに楽譜を渡し、一週間練習させた。演奏を複数のアングルから撮影し、その映像をByteDanceのマルチモーダル動画生成モデルSeedance 2.5に参照素材として入力した。"
+              },
+              {
+                "t": "p",
+                "x": "「The Old Man and the Piano」は、Seoul Independent Film Festival(ソウル独立映画祭)と制作スタジオCreativeMangoが主催したThe Collaboration 2026で、金曜日にソウル南部のCGV Apgujeongで上映された短編七本のうちの一本だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+                "cap": "ソウル独立映画祭の特別プログラムThe Collaboration 2026は、韓国の映画監督とAIディレクター、グローバルな技術パートナーを組み合わせる。写真：Korea Times、Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "パク・シヌ(Park Sin-woo)監督の「Girl with a Blade: Happy Day」の屋上の格闘シーンでは、チームがBlenderでソウル・汝矣島(Yeouido)地区のデジタルセットを構築し、それを手がかりにKling AIでショットを生成した。顔や表情、動きの参照素材は実際の俳優が提供した。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+                "cap": "AIは、制作陣が「Textile Realism」と呼ぶビジュアルスタイルづくりを支えている。写真：Korea Times、Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "パク監督は、従来の視覚効果を使った実写版なら5 billion ウォン($3.77 million)から10 billion ウォンかかった可能性があると見積もる。韓国の映画人はAIをめぐっていまだに意見が分かれており、主にコスト削減や一部の視覚効果作業の代替に使われていると見ている、と語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "韩国电影人将生成式\nAI融入短片创作",
+          "body": "韩国电影人正将生成式AI融入短片，但钢琴演奏等细节仍需人工完成。",
+          "mini_headline": "韩国短片中的AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+              },
+              {
+                "t": "p",
+                "x": "当Hwang Se-jun请人工智能（AI）模型为他的动画短片演奏钢琴时，有些细节它始终无法做好。“节奏很接近，但那不是我们的曲子。”他说。"
+              },
+              {
+                "t": "p",
+                "x": "身为该片AI导演的Hwang随后把乐谱交给两位钢琴家，让他们练习了一周。他从多个角度拍下演奏，并将这些素材作为参考输入ByteDance的多模态视频生成模型Seedance 2.5。"
+              },
+              {
+                "t": "p",
+                "x": "《The Old Man and the Piano》是周五在首尔南部CGV Apgujeong放映的七部短片之一，放映活动为Seoul Independent Film Festival（首尔独立电影节）与制作公司CreativeMango主办的The Collaboration 2026。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+                "cap": "首尔独立电影节特别单元The Collaboration 2026将韩国电影导演与AI导演及全球技术合作伙伴配对。Korea Times图片，摄影：Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "在Park Sin-woo的《Girl with a Blade: Happy Day》屋顶打斗戏中，团队用Blender搭建了首尔汝矣岛（Yeouido）一带的数字布景，并以此引导Kling AI生成镜头。真人演员提供了面部、表情和动作的参考。"
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+                "cap": "AI帮助电影人打造他们称之为“Textile Realism”的视觉风格。Korea Times图片，摄影：Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "Park估计，若采用传统视觉特效拍摄真人版本，成本可能在5 billion 韩元（$3.77 million）至10 billion 韩元之间。他表示，韩国电影人对AI仍存在分歧，认为其主要用于削减成本或替代部分视觉特效工作。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Cineastas coreanos integran\nla IA generativa en cortos",
+          "body": "Cineastas coreanos usan IA generativa en sus cortos, pero detalles como una escena de piano aún exigen mano humana.",
+          "mini_headline": "La IA en los cortos coreanos",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+              },
+              {
+                "t": "p",
+                "x": "Cuando Hwang Se-jun pidió a un modelo de inteligencia artificial (AI) que tocara el piano para su corto animado, hubo detalles que simplemente no logró reproducir. “El ritmo se acercaba, pero no era nuestra pieza”, dijo."
+              },
+              {
+                "t": "p",
+                "x": "Hwang, director de IA de la película, entregó entonces la partitura a dos pianistas y les pidió que practicaran durante una semana. Grabó sus interpretaciones desde varios ángulos e introdujo las imágenes como referencia en Seedance 2.5, el modelo multimodal de generación de video de ByteDance."
+              },
+              {
+                "t": "p",
+                "x": "\"The Old Man and the Piano\" fue uno de los siete cortometrajes proyectados el viernes en CGV Apgujeong, en el sur de Seúl, dentro de The Collaboration 2026, organizado por el Seoul Independent Film Festival y la productora CreativeMango."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+                "cap": "The Collaboration 2026, un programa especial del Seoul Independent Film Festival, une a directores de cine coreanos con directores de IA y socios tecnológicos globales. Foto de Korea Times por Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "Para una pelea en una azotea de \"Girl with a Blade: Happy Day\", de Park Sin-woo, el equipo construyó en Blender decorados digitales del distrito de Yeouido, en Seúl, y los utilizó para guiar planos generados por Kling AI. Actores reales aportaron referencias de rostros, expresiones y movimientos."
+              },
+              {
+                "t": "img",
+                "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+                "cap": "La IA ayuda a los cineastas a crear un estilo visual que llaman \"Textile Realism\". Foto de Korea Times por Wency Chen"
+              },
+              {
+                "t": "p",
+                "x": "Park calculó que una versión de acción real con efectos visuales convencionales podría haber costado entre 5 mil millones de wones ($3.77 million) y 10 mil millones de wones. Según dijo, los cineastas coreanos siguen divididos sobre la IA, que ven usada sobre todo para reducir gastos o sustituir parte del trabajo de efectos visuales."
               }
             ]
           }

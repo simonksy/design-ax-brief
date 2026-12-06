@@ -1,91 +1,101 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "books",
-  "picks": [
+  "items": [
     {
-      "url": "https://www.boersenblatt.net/news/buchhandel-news/laut-ki-sollte-seine-buchhandlung-schliessen-452285",
-      "source": "Börsenblatt",
+      "title": "Pangram CEO says we should 'not pretend' its AI detector is 'infallible'",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "published_iso": "2026-12-06T16:32:36+00:00",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+      "excerpt": "Pangram CEO Max Spero says it is a mistake to treat the startup's AI-text detector as infallible, as publishers, prizes and agents increasingly lean on its scores to judge manuscripts.",
       "tool": "Books",
+      "category": "books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "rationale": "Concrete AI-search harm to a bookseller: Google's AI answer falsely told customers the Wagner-Buchhandlung was closing — a discovery/reputation risk every bookshop now faces.",
-      "published_iso": "2026-12-04T15:30:35+01:00",
-      "og_image": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=JDzo-3-Y",
-      "excerpt": "Der Ueckermünder Buchhändler Holger Brandstädt erfuhr von einem Kunden, dass seine Wagner-Buchhandlung zum Ende des Jahres schließen solle – obwohl das gar nicht stimmt. Die Information stammte aus einer KI-Antwort bei Google, wie der Nordkurier berichtet."
+      "rationale": "The detector vendor itself warns publishers, prizes and agents against treating its score as proof. This was the strongest of the three AI-detection items, so I kept it as the only one."
     },
     {
-      "url": "https://actualitte.com/article/135644/tribunes/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges",
-      "source": "ActuaLitté",
+      "title": "Intelligence artificielle : après l'affaire Thélyson Orélien, les professionnels du Québec appellent à la transparence",
+      "url": "http://www.livreshebdo.fr/article/intelligence-artificielle-apres-laffaire-thelyson-orelien-les-professionnels-du-quebec",
+      "source": "Livres Hebdo",
+      "published_iso": "2026-12-03T14:06:40+01:00",
+      "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
+      "excerpt": "After the Orélien scandal, Quebec's book chain responds with more legal action, new AI contract clauses, research projects and inter-professional consultations, calling for transparency.",
       "tool": "Books",
+      "category": "books",
+      "accent": "#0070f3",
+      "motif": "swatch",
+      "rationale": "Quebec's book trade is moving from scandal to practice, with new AI contract clauses, legal action and inter-professional consultations."
+    },
+    {
+      "title": "“몇몇 작품은 AI 사용 느껴져, 작가 특유의 문체 더 중요해질것”",
+      "url": "https://www.donga.com/news/Culture/article/all/20261206/135152220/2",
+      "source": "동아일보",
+      "published_iso": "2026-12-07T04:30:00+09:00",
+      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135150987.4.jpg",
+      "excerpt": "2027 동아일보 신춘문예 예심에서 소설 심사위원들이 일부 응모작에서 AI를 거친 듯한 인상을 받았다며, 앞으로 작가 고유의 문체와 스타일이 더 중요해질 것이라고 밝혔다.",
+      "tool": "Books",
+      "category": "books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "rationale": "New data (LAIT 2026 study): readers struggle to tell human from AI literary translation, yet blind-pick the published human version 67.6% of the time — hard evidence for the translation debate.",
-      "published_iso": "2026-12-03T11:20:00+01:00",
-      "og_image": "https://actualitte.com/uploads/images/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges-6b11424a7129c152969675.jpg",
-      "excerpt": "Dans l’étude LAIT 2026, les lecteurs peinent à distinguer les traductions littéraires humaines des textes générés par intelligence artificielle. Pourtant, à l’aveugle, ils privilégient les versions publiées dans 67,6 % des ca"
+      "rationale": "Judges in a major Korean literary contest report spotting AI traces in this year's entries. Earlier cards covered the new contest rules; this is what the judges actually found."
     },
     {
-      "url": "https://www.cbr.com/berserk-supervisor-kouji-mori-defends-ai-manga/",
-      "source": "CBR",
+      "title": "From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/",
+      "source": "The Scholarly Kitchen",
+      "published_iso": "2026-11-30T10:30:27+00:00",
+      "og_image": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/GoldenGateBridge.jpg",
+      "excerpt": "STM's new alt-text guide for scholarly images was tested with KGL on AI-generated alt text: accuracy rose 15-20% when models used STM's taxonomy and writing guidance, with human review still central.",
       "tool": "Books",
+      "category": "books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "rationale": "Comics front: Berserk supervisor Kouji Mori openly defends using AI as a manga assistant — a flagship manga team on record, distinct from the earlier Vinland Saga controversy.",
-      "published_iso": "2026-12-02T03:00:22Z",
-      "og_image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/gutsberserk.jpg?w=1200&h=675&fit=crop",
-      "excerpt": "Berserk supervisor Kouji Mori defended using AI as a manga assistant on social media, saying he was not trying to start a debate, after fans reacted with alarm."
+      "rationale": "A newly released STM guide that publishers can use now. AI-generated alt text was 15-20% more accurate when models followed it."
     },
     {
-      "url": "https://www.munhwa.com/article/11635324",
-      "source": "문화일보",
+      "title": "YouTube Will Now Flag AI Copies of Singers' Voices. Its Help Page Says Speaking Voices Are Starting Too",
+      "url": "https://www.voiceoverherald.com/youtube-singing-voice-detection-speaking-voice-sample/",
+      "source": "Voice Over Herald",
+      "published_iso": "2026-12-05T14:00:00+00:00",
+      "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-38.jpg",
+      "excerpt": "YouTube's likeness detection now scans for AI copies of singers' voices, and its help page says speaking-voice detection is starting too, a step that could reach narrators and voice actors.",
       "tool": "Books",
+      "category": "books",
       "accent": "#eb367f",
       "motif": "swatch",
-      "rationale": "New release: Institute for the Translation of Korean Classics unveils ask-and-listen AI for the Seungjeongwon Ilgi plus an LLM-wiki search and an AI-agent translation knowledge system.",
-      "published_iso": "2026-12-01T11:05:42+09:00",
-      "og_image": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.8b38229ddb7b439f9432141297d52c14_R.png",
-      "excerpt": "한국고전번역원이 '승정원일기'를 AI에게 묻고 음성으로 듣는 서비스와 LLM 위키 기반 AI 검색, AI 에이전트 번역지식 관리시스템을 학술대회에서 공개한다."
-    },
-    {
-      "url": "https://www.voiceoverherald.com/michael-caine-dies-93-ai-voice-odyssey/",
-      "source": "Voice Over Herald",
-      "tool": "Books",
-      "accent": "#3b6bff",
-      "motif": "swatch",
-      "rationale": "Audiobook follow-up with a new event: Michael Caine's death leaves the AI voice he licensed (Odyssey audiobook, carded 06-26) in an undefined post-mortem state — a live test case for voice-licence terms.",
-      "published_iso": "2026-12-01T19:21:45+00:00",
-      "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-6.jpg",
-      "excerpt": "Sir Michael Caine has died at 93. He licensed an AI copy of his voice in 2025, and nobody has said yet what happens to it now."
+      "rationale": "YouTube's detection of AI copies of voices is starting to cover speaking voices, which matters directly to audiobook narrators."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.boersenblatt.net/news/buchhandel-news/laut-ki-sollte-seine-buchhandlung-schliessen-452285": {
+      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": {
         "verdict": "new",
-        "nearest": "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903",
+        "nearest": "https://www.404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys/",
         "new_action": ""
       },
-      "https://actualitte.com/article/135644/tribunes/traduction-par-ia-le-metier-l-artisanat-du-texte-reste-invisible-aux-juges": {
+      "http://www.livreshebdo.fr/article/intelligence-artificielle-apres-laffaire-thelyson-orelien-les-professionnels-du-quebec": {
+        "verdict": "follow-up",
+        "nearest": "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389",
+        "new_action": "Quebec book professionals (Montreal round table, 3 Dec) announce new legal action, AI clauses in publishing contracts, research projects and inter-professional consultations after the Orélien affair"
+      },
+      "https://www.donga.com/news/Culture/article/all/20261206/135152220/2": {
+        "verdict": "follow-up",
+        "nearest": "https://www.khan.co.kr/article/202611241913001",
+        "new_action": "2027 Dong-A Ilbo Sinchun preliminary-round fiction judges' report: judges say some entries felt AI-processed (first judging finding, vs. earlier cards on contest rules)"
+      },
+      "https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/": {
         "verdict": "new",
-        "nearest": "https://actualitte.com/article/135349/edition/on-n-est-pas-des-imprimeurs-le-ras-le-bol-d-un-editeur",
+        "nearest": "https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/",
         "new_action": ""
       },
-      "https://www.cbr.com/berserk-supervisor-kouji-mori-defends-ai-manga/": {
-        "verdict": "new",
-        "nearest": "https://comicbook.com/anime/news/ai-controversy-puts-critically-acclaimed-vinland-saga-creator-in-the-spotlight/",
-        "new_action": ""
-      },
-      "https://www.munhwa.com/article/11635324": {
+      "https://www.voiceoverherald.com/youtube-singing-voice-detection-speaking-voice-sample/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
-      },
-      "https://www.voiceoverherald.com/michael-caine-dies-93-ai-voice-odyssey/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.thebookseller.com/news/michael-caine-licenses-voice-to-narrate-ai-adaptation-odyssey-audiobook",
-        "new_action": "Michael Caine's death (Dec 2026) — new event raising the unresolved post-mortem status of his licensed AI voice"
       }
     },
-    "note": "Dropped as duplicates/follow-ups without new action: #1 NPR Caine Prize (award upheld = BBC 11-12 / Bookseller 10-13, no new action); #12 Livres Hebdo Orélien/Québec (running Orélien scandal: Bookseller 09-24, CBC 10-22, Börsenblatt 12-01 — reactions only); #23 ActuaLitté Australian committee report (report covered 11-26 booksandpublishing); #25 ActuaLitté Tamil Nadu 71,000 books (running story 11-07/11-11/11-16, arrest predates). Deprioritised: #2/#3/#4 AI-detection commentary (Pangram front saturated 11-03/11-21/11-28); #5 Jane Friedman evergreen essay; #8 Spines (weak outlet, business-metric framing); #9 In Silico Awards (weak outlet, no image); #13/#14 Livres Hebdo conference/interview; #10/#11/#15-#22 lower novelty. Cross-section: brief assignments contain no books conflicts for these picks."
+    "note": "Dropped: #6 ActuaLitte WotC Anthropic-settlement waiver (same story as books 11-21 wargamer card plus games 11-23; orchestrator assignment). #4 ActuaLitte Australian writers (the 24 Nov Joint Select Committee report and industry response were carded 11-26 via booksandpublishing.com.au). #2 Jane Friedman prize-winner AI suspicion and #3 Bookseller agents' detection comment (same AI-detection front as #1; kept the TechCrunch Pangram CEO piece only). #5 ActuaLitte 'Livres sans IA' (roundup overlapping the Belgian 'sans IA' label 11-27 and Proudly Human 11-07). Lower-scored and not picked: #8 Assises du livre debate, #9 BnF Tybin interview, #11 Korean e-publishing conference notice, #12 Newsis paper award, #13 Borsenblatt whitepaper, #15 Kyunghyang AI-study bestsellers. Outlets: 5 distinct, 1 each."
   }
 }

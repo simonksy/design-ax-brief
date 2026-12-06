@@ -7620,6 +7620,134 @@
           "x": "Google confirmed the document was updated the same day as the expansion notice, but the announcement did not explicitly mention the changes."
         }
       ]
+    },
+    "marketing/google-aimode-shopping-ad-descriptions": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
+          "cap": "Google tests feature lines on Shopping ads in AI Mode, without saying whether its AI writes them"
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Watch reported on December 1, 2026 that Google is testing short product descriptions on the Shopping ads at the bottom of AI Mode answers. Those sponsored cards previously showed only basic product details; some now carry a short feature line beneath the price. Sachin Patel of Search Engine Watch is credited with the sighting, and PPC News Feed relayed it a day later."
+        },
+        {
+          "t": "p",
+          "x": "The example shows four sponsored seat cushion listings, each with a short description, though only some ads carry the lines. Google has not commented. The reports don't say whether the lines are written by Google's AI or drawn from retailers' own product data, such as the description or product highlight attributes in their feeds. Scope, markets, devices and advertiser controls are unknown."
+        },
+        {
+          "t": "p",
+          "x": "Of the routes Google's documentation lists for Shopping text, only AI Max text customization is copy Google itself produces, and its help page doesn't mention description lines on bottom-of-page cards. The test follows AI-generated summaries on Search text ads (July 1, 2026), AI-generated descriptions on Shopping ads in standard results (July 30, 2026) and several AI Mode ad placement tests from August through November."
+        }
+      ]
+    },
+    "marketing/smart-bidding-closed-deals-marvin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+        },
+        {
+          "t": "p",
+          "x": "Google Ads can use closed deals to inform Smart Bidding even when a business closes only 10 deals a month, according to Google Ads Liaison Ginny Marvin. The campaign can bid toward an earlier step, such as a booked consultation, while tracking those sales as secondary conversions. Marvin shared the example in the December 2 edition of Ads Decoded."
+        },
+        {
+          "t": "p",
+          "x": "Google typically recommends at least 15 conversions across the account in the past 30 days for the action you bid toward, ideally within seven days of the ad click. In Marvin’s example, the business closes 10 deals a month and takes 45 days to make a sale, so booked consultations may be a better primary goal. She cautioned against making both form fills and booked consultations primary in the same campaign."
+        },
+        {
+          "t": "p",
+          "x": "Search Journey Awareness can use imported sales to inform bids while a campaign optimizes for consultations. It applies to Search campaigns, including those using AI Max, and to Search inventory in Performance Max, with no minimum volume for secondary conversions used this way. Actions categorized under “Other” are excluded."
+        },
+        {
+          "t": "p",
+          "x": "On value-based bidding, Marvin recommends sticking with Maximize Conversions or Target CPA until there is enough history: “Smart Bidding treats passed conversion values as ground truth and can’t verify whether a predictive score reflects real revenue.”"
+        }
+      ]
+    },
+    "marketing/dentsu-gdo-chatgpt-golf-app": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
+          "cap": "Dentsu's first ChatGPT plugin for a client finds Golf Digest Online tee times, booking stays on GDO"
+        },
+        {
+          "t": "p",
+          "x": "Dentsu Digital and Dentsu Soken, two Tokyo-based companies in the dentsu group, said on December 1, 2026 that they built a ChatGPT app that lets people search and compare golf courses from Golf Digest Online (GDO). Users name a date, time and area in ordinary conversation; ChatGPT calls GDO's search tool through an MCP server connected to GDO's course search API."
+        },
+        {
+          "t": "p",
+          "x": "Courses with open slots appear as cards showing course details, price, rating and features, plus a map view. Selecting a course opens GDO's reservation page: the booking itself never happens inside ChatGPT, which handles the search and the comparison."
+        },
+        {
+          "t": "p",
+          "x": "Dentsu Digital handled planning and the design of the conversation experience; Dentsu Soken handled system architecture, app development, data integration, security and cloud infrastructure. The release calls the tool an app inside a plugin, OpenAI's package term for bundling apps. Launch date, usage and booking figures were not disclosed."
+        }
+      ]
+    },
+    "marketing/retailer-ai-shopping-assistants-funnel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
+          "cap": "Ivy Liu"
+        },
+        {
+          "t": "p",
+          "x": "Retailers like Target, Sephora and Instacart have spent the last few months launching in-app, conversational AI shopping assistants — now that ChatGPT, Gemini, AI Overviews have overhauled search and shopping. And Meta’s Muse and OpenAI’s Dots are being positioned as personal shopping agents capable of transacting on a shopper’s behalf."
+        },
+        {
+          "t": "p",
+          "x": "“We believe that the funnel is shifting outside of the owned environment,” said Emily Pfeiffer, principal analyst at Forrester Research. 78% of advertisers say AI chat-based discovery has upended their ability to connect the dots from discovery to purchase, according to the IAB."
+        },
+        {
+          "t": "p",
+          "x": "Target launched Ask Target in October; CEO Michael Fiddelke said people using it purchase at about twice the rate of other shoppers. Instacart has Clementine, Walmart Sparky, Home Depot Ask Magic Apron, Lowe’s Mylow, and Amazon’s Rufus has merged with Alexa+ into Alexa for Shopping."
+        },
+        {
+          "t": "p",
+          "x": "Sparky and Alexa for Shopping have rolled out ads in the chatbots, and Instacart is beginning to test sponsored products inside Clementine. “It’s just more [ad] placements,” said one agency commerce exec."
+        }
+      ]
+    },
+    "marketing/naver-aitab-shopping-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+          "cap": "An example of an AI Tab ad. [Photo: Naver Ads screenshot]"
+        },
+        {
+          "t": "p",
+          "x": "Naver will show shopping ads in 'AI Tab', its conversational artificial intelligence (AI) search service. It is the 2nd AI ad placement after the summary-style search service 'AI Briefing', and is seen as a push to speed up AI monetization."
+        },
+        {
+          "t": "p",
+          "x": "According to the industry on the 5th, Naver will test shopping ads inside AI Tab for about 6 weeks, from the 14th to the 25th of next month. It has added AI Tab to 'ADVoost Shopping', an AI ad product that automatically places ads across Naver's various placements."
+        },
+        {
+          "t": "p",
+          "x": "The ads work by having AI analyze the context of a user's question and the answer to select highly relevant ad products. For example, if a user searches AI Tab for a padded winter jacket for commuting, the AI shows products that meet conditions such as warmth and price in card form. Product cards are labeled as ads."
+        },
+        {
+          "t": "p",
+          "x": "Behind Naver's expansion of AI search ads are the growing number of AI search users and high ad efficiency. AI Tab, launched in June, passed 10 million (1000만) monthly active users (MAU) as of early August. According to a survey Naver released last month, 53.5% of AI Tab users said an answer had led them to an actual purchase, booking or visit."
+        },
+        {
+          "t": "p",
+          "x": "The first AI ad, 'AI Briefing ads', has also shown results. According to the company, as of early August the initial click-through rate of AI Briefing ads was more than 30% higher than existing search ads, and the purchase conversion rate was more than 3 times higher."
+        },
+        {
+          "t": "p",
+          "x": "Google is also stepping up AI search ads. After its AI summary service 'AI Overview', it introduced ads in its conversational search service 'AI Mode'. In October it expanded AI Mode ads to 10 countries including Australia, Canada and India, and in the United States it began showing ads as users ask follow-up questions."
+        },
+        {
+          "t": "p",
+          "x": "A Naver official said, “In step with changes in how users explore and buy products as AI conversational search spreads, we decided to test showing ads that fit the context of users' questions and answers in shopping-related answers in AI Tab as well,” adding, “Users can additionally check product information highly relevant to their search intent, and advertisers can secure a new context-aware ad strategy and expand their touchpoints with potential customers.”"
+        }
+      ]
     }
   }
 }

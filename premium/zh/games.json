@@ -14178,6 +14178,132 @@
           "x": "工作室仍将AI用于引擎代码和修复漏洞，但坚守一条“硬性规定”：“游戏中的每一项内容都由人来负责。”"
         }
       ]
+    },
+    "games/tabletop-sim-zero-ai-assets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Berserk Games于1月公布了Tabletop Simulator 2.0：界面换成更现代、可自定义的菜单，新增物体编辑器，支持16名玩家，改进VR支持，并更新物理引擎。上周该更新开启公开测试，Steam讨论区里充斥着它是用AI制作的指责。"
+        },
+        {
+          "t": "p",
+          "x": "Tabletop Simulator的创作者Jason Henry（Knils）在Reddit上回应：“Tabletop simulator无论在游戏内还是游戏外，AI素材都是零。这就是为什么我们的Steam商店页面上没有AI使用声明。你看到、触摸和游玩的一切，都出自才华横溢的人类之手。”"
+        },
+        {
+          "t": "p",
+          "x": "不过，2.0更新确实支持“AI-powered modding”（AI驱动的模组制作）：通过CLI和MCP集成，用户可以“把自己的AI助手连接到游戏”，用来查找工具、自动化繁琐任务和制作模组。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+          "cap": "展示Tabletop Simulator可调节菜单实际效果的动态gif。"
+        },
+        {
+          "t": "p",
+          "x": "Knils特意说的是“AI素材”，并未排除使用AI编程工具的可能；Steam上大量评论称这次更新是“vibecoded slop”或“LLM slop”。PC Gamer已向Berserk Games询问其对AI编程工具的立场。2.0更新目前还没有正式发布日期。"
+        }
+      ]
+    },
+    "games/fortnite-infinite-ai-skins": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+        },
+        {
+          "t": "p",
+          "x": "Fortnite Infinite在游戏内的Drake演唱会后登场，首批新皮肤看起来就像廉价手游广告里那些AI生成（AI-generated）的山寨货，甚至还有一个看着像AI做的（AI-looking）Leon Kennedy山寨版。Twitter用户@IsabelleShocc形容两款主打皮肤是“Gemini和Claude”。"
+        },
+        {
+          "t": "p",
+          "x": "Epic尚未确认这些皮肤是否用AI制作，但今年早些时候曾确认正在用生成式工具设计角色、皮肤和场景。Fortnite已用这类工具让James Earl Jones化身Darth Vader，并用于UEFN中AI生成（AI-generated）的自定义皮肤，AI也正被直接整合进Unreal Engine 6。"
+        },
+        {
+          "t": "p",
+          "x": "新的Thor皮肤有一张几乎与Chris Hemsworth一模一样的照片级写实面孔，头发却是扁平的经典Fortnite风格。Reddit上的玩家担心Fortnite会失去自身特色：“这个Battle Pass太HORRENDOUS（糟糕）了，”u/mahogakko说，“所有‘写实’皮肤都难看极了。”"
+        }
+      ]
+    },
+    "games/gamerant-ai-tool-writer-cuts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+        },
+        {
+          "t": "p",
+          "x": "这家Valnet旗下（Valnet-owned）的网站设定了新的最低发稿量和新的薪酬结构，并推出一款能建议选题和编辑角度的AI工具。11月，Game Rant推行了全面改革，其中包括一套新的自研AI驱动（AI-powered）编辑系统，可以构思、预填和编辑文章。"
+        },
+        {
+          "t": "p",
+          "x": "在11月16日由Valnet的William Harris和Rony Arzoumanian主持的全员大会上，撰稿人被告知底薪为每月$1,250，另加每1,000次访问$3，并须每月自行发布90篇文章——不计奖金，每篇约$13.89。一位与会者称这些变化“是一记，怎么说呢，响亮的耳光”；一位前撰稿人说：“工作量是三倍，收入却只有以前的25%左右。”"
+        }
+      ]
+    },
+    "games/agf-babechat-zenit-ai-chat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+        },
+        {
+          "t": "p",
+          "x": "今年韩国游戏和亚文化活动现场的一个明显变化，是AI聊天机器人服务的崛起。继Crack参加G-STAR 2026引发关注之后，此次AGF 2026现场，连续2年设展的BabeChat与凭“那里会爆掉死掉”梗走红的Zenit并肩迎接观众。"
+        },
+        {
+          "t": "p",
+          "x": "谈到AI聊天机器人为何进军亚文化活动，两家公司异口同声地表示：“AI聊天如今也可以被视为游戏的一部分。”他们解释说，如果说游戏是融合音乐、画面、故事与体验的综合娱乐，那么如今AI聊天与之并无太大区别。"
+        },
+        {
+          "t": "p",
+          "x": "实际上，BabeChat除了视觉小说风格的聊天和自有IP周边外，此次还以男性杂志《Maxim》为主题的兔女郎角色吸引了目光。今年首次参加AGF的Zenit也凭借以自有IP为主题制作的音乐和周边，吸引了大量观众。"
+        },
+        {
+          "t": "p",
+          "x": "下面用照片记录这两家已大步迈入游戏领域的AI聊天机器人展位的现场。"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+        }
+      ]
+    },
+    "games/activision-qa-union-ai-contract": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "图片来源：Activision"
+        },
+        {
+          "t": "p",
+          "x": "《Call of Duty》开发商Activision的QA工会成员经过两年谈判，投票批准了首份工会合同。该集体谈判协议将适用于260多名质量保证测试员，确保加薪并限制强制加班。"
+        },
+        {
+          "t": "p",
+          "x": "合同还包括正当理由保护、正式申诉程序、裁员时的召回权，以及“对工作场所单方面引入AI的护栏”。通信工人协会（Communications Workers of America，CWA）在新闻稿中概述了上述内容。工会写道：“合同谈判陷入僵局时，工人以压倒性多数投票授权罢工。如今工人已争取到合同，罢工得以避免。”"
+        },
+        {
+          "t": "p",
+          "x": "这些测试员于2024年以Activision Quality Assurance United-CWA的名义组建工会，成立时约有600名成员。谈判委员会成员、QA功能测试员Emily Danko表示：“在一个依赖我们的工作才能成功的行业里，QA员工长期以来一直被当作可有可无的角色。”"
+        },
+        {
+          "t": "p",
+          "x": "CWA下属（CWA-affiliated）工会已在Microsoft游戏部门多处批准合同，包括Blizzard、ZeniMax和Raven Software；与此同时，Microsoft正分多轮裁员，总计3200人。"
+        }
+      ]
     }
   }
 }

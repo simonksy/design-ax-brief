@@ -14332,6 +14332,132 @@
           "x": "スタジオはエンジンのコードやバグ修正にはいまもAIを使っているが、一つの「確固たるルール」を守っている。「ゲーム内のあらゆるコンテンツの一つ一つに、人間が責任を負う」。"
         }
       ]
+    },
+    "games/tabletop-sim-zero-ai-assets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Berserk Gamesは1月、Tabletop Simulator 2.0を発表した。インターフェースをより現代的でカスタマイズ可能なメニューに刷新し、新たなオブジェクトエディターを追加、16人プレイに対応し、VR対応を改善し、物理エンジンも一新する内容だ。先週このアップデートがパブリックベータとして公開されると、Steamのディスカッションには「AIで作られた」との非難があふれた。"
+        },
+        {
+          "t": "p",
+          "x": "Tabletop Simulatorの生みの親であるJason Henry（Knils）はRedditでこう答えた。「Tabletop simulatorには、ゲームの中にも外にもAI素材はゼロだ。だからSteamストアページにAI使用の開示がない。目にし、触れ、遊ぶものはすべて才能ある人間の手で作られている」"
+        },
+        {
+          "t": "p",
+          "x": "一方で2.0アップデートは「AI-powered modding（AIを活用したMOD制作）」を可能にする。CLIとMCPの連携により、ユーザーは「自分のAIアシスタントをゲームに接続」して、ツールを探したり、面倒な作業を自動化したり、MODを作ったりできる。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+          "cap": "Tabletop Simulatorの調整可能なメニューが動く様子を示すアニメーションgif。"
+        },
+        {
+          "t": "p",
+          "x": "Knilsは「AI素材」と限定して述べており、AIコーディングツールが使われた可能性は残る。Steamのコメントの多くはこのアップデートを「vibecoded slop」や「LLM slop」と呼んでいる。PC GamerはBerserk GamesにAIコーディングツールに対する姿勢を問い合わせている。2.0アップデートの正式なリリース日はまだ決まっていない。"
+        }
+      ]
+    },
+    "games/fortnite-infinite-ai-skins": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+        },
+        {
+          "t": "p",
+          "x": "Fortnite Infiniteはゲーム内のDrakeコンサート後に始まったが、最初の新スキン群は安っぽいモバイル広告に出てくるAI生成（AI-generated）の模造品のようで、AIっぽい（AI-looking）Leon Kennedyの模造品まである。Twitterユーザーの@IsabelleShoccは、目玉となる二つのスキンを「GeminiとClaude」と評した。"
+        },
+        {
+          "t": "p",
+          "x": "Epicはこれらのスキンが AIで作られたかどうかは明らかにしていないが、今年初めにはキャラクターやスキン、環境のデザインに生成ツールを使っていると認めている。Fortniteはすでにこのツールを使ってJames Earl JonesをDarth Vaderとして動かし、UEFNのAI生成（AI-generated）カスタムスキンにも活用している。さらにAIはUnreal Engine 6に直接組み込まれつつある。"
+        },
+        {
+          "t": "p",
+          "x": "新しいThorスキンは、Chris Hemsworthにほぼそっくりな写実的な顔に、平板で昔ながらのFortnite風の髪を組み合わせている。Redditではプレイヤーが、Fortniteがアイデンティティを失うのではと懸念している。u/mahogakkoは「今回のBattle PassはHORRENDOUS（ひどすぎる）」「『リアル』なスキンはどれも見た目が最悪だ」と書いた。"
+        }
+      ]
+    },
+    "games/gamerant-ai-tool-writer-cuts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+        },
+        {
+          "t": "p",
+          "x": "Valnet傘下（Valnet-owned）のGame Rantは、新たな記事の最低本数と新しい報酬体系を導入し、記事のアイデアや編集上の切り口を提案するAIツールを展開した。11月にGame Rantで大規模な変更が実施され、その中には記事の着想、事前入力、編集ができる新しい社内のAI搭載（AI-powered）編集システムも含まれる。"
+        },
+        {
+          "t": "p",
+          "x": "ValnetのWilliam HarrisとRony Arzoumanianが11月16日に開いたタウンホールで、寄稿者たちには月額$1,250の基本給に1,000セッションごとに$3を加える報酬と、月90本の自主公開記事という基準が示された。ボーナスを除けば1本あたり約$13.89だ。ある参加者はこの変更を「なんというか、ものすごい侮辱」と呼び、元寄稿者は「以前の報酬の25%ほどで、仕事量は三倍だ」と語った。"
+        }
+      ]
+    },
+    "games/agf-babechat-zenit-ai-chat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+        },
+        {
+          "t": "p",
+          "x": "今年、韓国のゲーム・サブカルチャーイベント会場で目立った変化の一つが、AIチャットボットサービスの躍進だ。先のG-STAR 2026に「Crack」が出展して話題を集めたのに続き、今回のAGF 2026会場では、2年連続でブースを構えた「BabeChat」と、「そこが破裂して死にます」というミームで名を広めた「Zenit」が並んで来場者を迎えた。"
+        },
+        {
+          "t": "p",
+          "x": "AIチャットボットがサブカルチャーイベントに乗り出す理由について、両社は口をそろえて「AIチャットもゲームの一環と見なせるようになった」と答えた。音楽やグラフィック、ストーリー、体験が一体となった総合エンターテインメントがゲームだとすれば、今やAIチャットもそれと大きくは変わらないという説明だ。"
+        },
+        {
+          "t": "p",
+          "x": "実際、BabeChatはビジュアルノベル風のチャットや自社IPのグッズに加え、今回は男性誌『MAXIM』をテーマにしたバニーガールのキャラクターで注目を集めた。今年初めてAGFに参加したZenitも、自社IPをテーマにした音楽とグッズを前面に出し、多くの来場者を集めた。"
+        },
+        {
+          "t": "p",
+          "x": "今やゲームの領域に大きく踏み込んだ二つのAIチャットボットブースの様子を写真で紹介する。"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+        }
+      ]
+    },
+    "games/activision-qa-union-ai-contract": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "画像提供：Activision"
+        },
+        {
+          "t": "p",
+          "x": "Call of Dutyを手がけるActivisionのQA労働者による労働組合は、2年にわたる交渉を経て、初の労働協約を批准する投票を行った。この団体協約は260人を超える品質保証テスターに適用され、賃上げの保証と強制的な時間外労働の制限が盛り込まれている。"
+        },
+        {
+          "t": "p",
+          "x": "正当な理由のない処分からの保護、正式な苦情処理手続き、レイオフ時の再雇用権、そして「職場における一方的なAI導入に対する歯止め」も協約に含まれる。通信労働者組合（Communications Workers of America、CWA）がプレスリリースで概要を明らかにした。組合は「契約交渉が行き詰まった際、労働者は圧倒的多数でストライキ権の承認に投票した。労働者が契約を勝ち取ったことで、ストライキは回避された」と記している。"
+        },
+        {
+          "t": "p",
+          "x": "テスターたちは2024年にActivision Quality Assurance United-CWAとして組合を結成し、結成時の組合員は約600人だった。交渉委員でQA機能テスターのEmily Danko氏は「私たちの仕事なしには成功できない業界で、QA労働者はあまりにも長い間、後回しにされてきた」と語った。"
+        },
+        {
+          "t": "p",
+          "x": "CWA系（CWA-affiliated）の組合は、Blizzard、ZeniMax、Raven SoftwareなどMicrosoftのゲーム部門全体で協約を批准している。一方でMicrosoftは複数回にわたり、計3200人の人員削減を進めている。"
+        }
+      ]
     }
   }
 }

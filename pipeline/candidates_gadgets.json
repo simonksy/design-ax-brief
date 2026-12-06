@@ -1,79 +1,88 @@
 {
   "section": "gadgets",
-  "now_iso": "2026-12-05T22:00:39Z",
+  "now_iso": "2026-12-06T22:00:41Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "My PC's 26B model runs on my phone, and it does more than Siri has done for me in a decade",
-      "url": "https://www.xda-developers.com/my-pcs-26b-model-runs-on-my-phone-and-it-does-more-than-siri-has-done-for-me-in-a-decade",
-      "source": "XDA Developers",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
       "category": "gadgets",
-      "published_iso": "2026-12-05T21:00:22Z",
-      "excerpt": "An XDA writer runs a 26B-parameter local model from his PC on his phone and finds it handles assistant tasks better than Siri has in a decade — a hands-on look at private, self-hosted AI on mobile hardware.",
-      "og_image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?w=1600&h=900&fit=crop"
+      "published_iso": "2026-12-05T16:15:00+00:00",
+      "excerpt": "TechCrunch's hands-on with Pebble's $75 Index 01 ring: a push-to-talk ring that captures notes and reminders and can hand prompts to AI agents, positioned against the Rabbit R1 / Humane Pin wave of AI gadgets. Follow-up to Engadget review (published 11-20) - curator to judge newness.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
     },
     {
-      "title": "New E Ink tablets feature Android 16 and ultra-slim designs",
-      "url": "https://www.notebookcheck.net/New-E-Ink-tablets-feature-Android-16-and-ultra-slim-designs.1469039.0.html",
+      "title": "TCL launches new QD-Mini LED monitor with built-in AI upscaling chip",
+      "url": "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html",
       "source": "Notebookcheck",
       "category": "gadgets",
-      "published_iso": "2026-12-05T16:52:52+01:00",
-      "excerpt": "Chinese manufacturer Viwoods is refreshing its E Ink tablet lineup with the AiPaper Pro and AiPaper Go, featuring faster processors, Android 16, improved connectivity and a more sensitive stylus. However, not all the changes are necessarily upgrades, particularly when considering what competitors su",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/teaser17.png"
+      "published_iso": "2026-12-06T11:11:00+01:00",
+      "excerpt": "TCL launched the Thunderbird 32U8B in China, a 31.5-inch QD-Mini LED monitor switching between 4K/160Hz and 1080p/320Hz; a dedicated onboard NPU sharpens each 1080p frame in hardware toward 4K clarity without loading the PC's GPU or CPU.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg"
     },
     {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "source": "The Verge",
+      "title": "행안부, 방재 자격시험서 AI 안경 부정행위 차단…전파탐지기 도입",
+      "url": "https://zdnet.co.kr/view/?no=20261206153844",
+      "source": "지디넷코리아 (ZDNet Korea)",
       "category": "gadgets",
-      "published_iso": "2026-12-04T23:32:35+00:00",
-      "excerpt": "Chamberlain's updated myQ terms grant it a perpetual, irrevocable, freely sublicensable license to owners' content, and it may train AI on home video from its garage-door cameras unless users opt out.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408"
+      "published_iso": "2026-12-06T15:38:51+09:00",
+      "excerpt": "Korea's Ministry of the Interior and Safety deployed RF detectors and inspected every candidate's glasses and sleeves at the 66th disaster-prevention professional certification exam on Dec 5 to block cheating with AI smart glasses and micro-cameras.",
+      "og_image": "https://image.zdnet.co.kr/2026/12/06/211dd4b3d15c470465a6dbac61a34837.jpg"
     },
     {
-      "title": "Mercedes-Benz and Meta want to change how you experience your car",
-      "url": "https://www.notebookcheck.net/Mercedes-Benz-and-Meta-want-to-change-how-you-experience-your-car.1467930.0.html",
+      "title": "Anker launches limited-edition earbuds with onboard AI chip and AMOLED display case",
+      "url": "https://www.notebookcheck.net/Anker-launches-limited-edition-earbuds-with-onboard-AI-chip-and-AMOLED-display-case.1467025.0.html",
       "source": "Notebookcheck",
       "category": "gadgets",
-      "published_iso": "2026-12-04T11:33:18+01:00",
-      "excerpt": "Mercedes-Benz and Meta have announced a new partnership that brings wearable technology into the driving experience. The collaboration could change how drivers interact with their vehicles and manage everyday tasks.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png"
+      "published_iso": "2026-12-04T10:04:00+01:00",
+      "excerpt": "Anker's soundcore Liberty 5 Pro Max Tomorrowland Limited Edition ($249.99) pairs the onboard Thus AI chip for calls/ANC with an AMOLED touchscreen case and an AI voice recorder with transcription and summaries. Note: limited-edition reskin; recorder angle may hit the recorder cap.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/soundcore-Liberty-5-Pro-Max-Tomorrowland-Limited-Edition.jpg"
     },
     {
-      "title": "AI Toys Are Facing Extinction This Christmas",
-      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "source": "WIRED",
+      "title": "I tested the Baseus U2 Pro security camera: dual 3K lenses and a motorized spotlight that tracks intruders",
+      "url": "https://www.techradar.com/home/home-security/baseus-u2-pro-review",
+      "source": "TechRadar",
       "category": "gadgets",
-      "published_iso": "2026-12-04T11:00:00.000Z",
-      "excerpt": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "og_image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/191:100/w_1280,c_limit/GettyImages-2244624735.jpg"
+      "published_iso": "2026-12-06T09:00:00Z",
+      "excerpt": "TechRadar review of the Baseus U2 Pro outdoor camera: two 3K lenses (one motorized tracking), onboard AI facial recognition plus person/pet/vehicle detection, local encrypted microSD storage and no subscription required for AI features.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb-2560-80.jpg"
     },
     {
-      "title": "Acer Googlebook 14 launches with a 360-degree OLED display, 16-hour battery, stylus support",
-      "url": "https://www.gizmochina.com/2026/12/04/acer-googlebook-14-convertible-launch/",
-      "source": "Gizmochina",
+      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
+      "source": "Tom's Hardware",
       "category": "gadgets",
-      "published_iso": "2026-12-04T07:20:42+00:00",
-      "excerpt": "Acer officially launches the Gemini-centric Googlebook 14 convertible in India; its lid Glowbar lights up for alerts and Gemini voice sessions on Google's new Android laptop platform.",
-      "og_image": "https://www.gizmochina.com/wp-content/uploads/2026/12/featured-1200x675-22.jpg"
+      "published_iso": "2026-12-06T14:40:00Z",
+      "excerpt": "EpiPad packs millimeter-wave radar into a 4-5mm watch bezel so the forearm becomes a multi-finger, force-sensitive trackpad, hitting over 92% gesture accuracy after a 4-minute AI calibration. Note: research prototype, not a consumer product.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR-1920-80.jpg"
     },
     {
-      "title": "reComputer: New Raspberry Pi alternative features integrated NPU and extensive connectivity",
-      "url": "https://www.notebookcheck.net/reComputer-New-Raspberry-Pi-alternative-features-integrated-NPU-and-extensive-connectivity.1466866.0.html",
-      "source": "Notebookcheck",
+      "title": "Everyone wants to make a humanoid robot, so LG is also bringing its bipedal Cloid to CES 2027",
+      "url": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
+      "source": "Digital Trends",
       "category": "gadgets",
-      "published_iso": "2026-12-03T13:10:00+01:00",
-      "excerpt": "A new Raspberry Pi alternative promises high computing performance and can even accelerate local AI models. The reComputer RK3576 Dev Kit also comes well-equipped right out of the box with a wide range of inputs and outputs.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg"
+      "published_iso": "2026-12-01T04:49:59-08:00",
+      "excerpt": "LG will show a bipedal version of its CLOiD AI home robot at CES 2027, a year after the wheeled household assistant debuted; no price or release date yet, and Samsung is reportedly readying its own humanoid.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C630&ssl=1"
     },
     {
-      "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’ - Samsung Global Newsroom",
-      "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
-      "source": "Samsung Newsroom",
+      "title": "Siri AI vs Classic Siri on HomePod mini 2: It's not even close [Video]",
+      "url": "https://9to5mac.com/2026/12/02/siri-ai-vs-classic-siri-homepod-mini-2-review-example-follow-up-questions-personal-context-broad-world-knowledge-ios-27-3-beta-3/",
+      "source": "9to5Mac",
       "category": "gadgets",
-      "published_iso": "2026-12-03T08:00:00+09:00",
-      "excerpt": "Event to take place at Wynn and Encore Las Vegas on Jan. 4, 2027, with exhibitions running",
-      "og_image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/02174817/Samsung-Corporate-CES-2027-The-First-Look_Thumb932-1000x563.jpg"
+      "published_iso": "2026-12-02T16:03:29+00:00",
+      "excerpt": "Siri AI, the HomePod mini 2's flagship feature that was missing at launch, has arrived via the iOS 27.3 beta; 9to5Mac's side-by-side shows follow-up questions, personal context and broad world knowledge versus classic Siri.",
+      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HomePod-mini-2-Siri-AI-review.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now",
+      "url": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
+      "source": "ZDNET",
+      "category": "gadgets",
+      "published_iso": "2026-12-02T12:38:56-05:00",
+      "excerpt": "Wear OS 7.1 lets Pixel Watch 3/4/5 owners generate custom widgets from Gemini prompts (with Workspace data when Gemini is the default assistant) and adds auto-unlock. Note: software update on existing hardware.",
+      "og_image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
     }
   ]
 }

@@ -1,96 +1,101 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "music",
-  "picks": [
+  "items": [
     {
-      "url": "https://mixing.co.kr/en/45049",
-      "source": "월간 믹싱 (Monthly Mixing)",
-      "title": "DomoAI Updates InkoAI Agent to Make Music Videos Through Chat",
       "tool": "Music",
+      "category": "music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "rationale": "New agent skill turns a song into a storyboarded, beat-timed music video in one approval-gated chat — a directly usable creator workflow.",
-      "published_iso": "2026-12-05T14:47:18+09:00",
-      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp",
-      "excerpt": "DomoAI added a Music Video skill to its InkoAI Agent: creators upload a song and, in one chat, the agent develops concept, characters and scenes, builds a storyboard and generates shots timed to the song's rhythm, with multilingual lip sync and lyric subtitles; each step runs only after the creator approves."
+      "title": "Bad Bunny revealed as Deezer's most streamed artist of 2026 (My Deezer Year adds AI label)",
+      "url": "https://www.musicweek.com/digital/read/bad-bunny-revealed-as-deezer-s-most-streamed-artist-of-2026/095619",
+      "source": "Music Week",
+      "published_iso": "2026-11-30T14:43:00Z",
+      "og_image": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+      "excerpt": "Deezer's My Deezer Year 2026 recap includes an AI label for the first time: if any of a user's most-streamed albums contain fully AI-generated tracks, they are tagged in the recap. Deezer says it keeps detecting, tagging and removing AI music from algorithmic recommendations.",
+      "rationale": "New listener-facing feature: Deezer's year-end recap now flags fully-AI albums — a concrete AI-labelling rollout, distinct from the 11-18 Deezer survey report."
     },
     {
-      "url": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/",
-      "source": "CMU",
-      "title": "Intellectual property expert Hayleigh Bosher launches UK petition calling for personality rights after widespread concern over digital replicas",
       "tool": "Music",
-      "accent": "#0070f3",
+      "category": "music",
+      "accent": "#3b6bff",
       "motif": "sphere",
-      "rationale": "New concrete action (UK parliamentary petition for personality rights) on AI voice/likeness replicas, after 5,000 performers' open letter; whitelisted outlet.",
-      "published_iso": "2026-12-02T16:37:28Z",
-      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png",
-      "excerpt": "After 5000 performers signed an open letter seeking legal control over their voice and likeness in the AI era, IP academic Hayleigh Bosher launched a UK petition calling for personality rights, citing widespread concern over AI digital replicas."
+      "title": "NoiseAsh launches Heater 3 intelligent mixing assistant plugin",
+      "url": "https://rekkerd.org/noiseash-launches-heater-3-intelligent-mixing-assistant-plugin/",
+      "source": "Rekkerd.org",
+      "published_iso": "2026-12-04T14:58:18+00:00",
+      "og_image": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+      "excerpt": "NoiseAsh's Heater 3 combines analog-style sound with 'Neural AI-powered processing' via its SENSE intelligent sound shaping and LOBE Neural Analog Modeling, across seven reorderable processors; VST3/AU/AAX, $79.90 intro (reg. $150).",
+      "rationale": "Shipping AI mixing plugin with price and formats — directly usable by producers tomorrow."
     },
     {
-      "url": "https://mixing.co.kr/en/45055",
-      "source": "월간 믹싱 (Monthly Mixing)",
-      "title": "Overloud Adds Neural Amp Modeler Support to THU for iOS",
       "tool": "Music",
-      "accent": "#7928ca",
-      "motif": "sphere",
-      "rationale": "New product release: ML-trained NAM captures now load into Overloud THU on iOS — mobile guitar tone workflow change.",
-      "published_iso": "2026-12-05T14:48:18+09:00",
-      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp",
-      "excerpt": "Overloud added the NAM Player to THU for iOS, letting guitarists load machine-learning Neural Amp Modeler captures of real amps and pedals into THU's chain and reshape them with Overloud's Amp Tweaks, AIR and Fluid Processing; it reached the desktop version in v2.2 in November."
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.01638",
-      "source": "arXiv (cs.SD)",
-      "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
-      "tool": "Music",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "rationale": "New full-song model that also rearranges existing songs from lyrics + style prompts — a fresh research release beyond plain text-to-song.",
-      "published_iso": "2026-12-01T12:03:45Z",
-      "og_image": null,
-      "excerpt": "MiguMusic V1.0 generates full stereo songs from lyrics and style descriptions and can rearrange existing songs, using a Dual-Objective Music Tokenizer whose semantic and residual acoustic codebooks are trained jointly for next-token prediction and flow-matching reconstruction."
-    },
-    {
-      "url": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/",
-      "source": "Digital Music News",
-      "title": "Universal Music Fires Back Against Nvidia's Subpoena Opposition While Kicking Off the DistroKid Document Requests",
-      "tool": "Music",
+      "category": "music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "rationale": "Follow-up with new filings: UMG/Sony's opposition to NVentures' quash motion in UMG v. Suno, plus UMG's first document requests to DistroKid in the AI-slop suit.",
-      "published_iso": "2026-12-04T07:30:54+00:00",
-      "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal.jpg",
-      "excerpt": "UMG and Sony answered Nvidia venture arm NVentures' motion to quash a deposition in the Suno case, insisting its Suno due diligence and knowledge of training-related copyright risk is relevant; UMG also served DistroKid with its first document-production requests in the AI-slop suit."
+      "title": "\"매장서 AI캐럴 틀어볼까\"…'저작권 부담 없는' 연말 배경음악 확산",
+      "url": "https://www.newsis.com/view/NISX20261204_0003896389",
+      "source": "뉴시스",
+      "published_iso": "2026-12-06T09:00:00+09:00",
+      "og_image": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+      "excerpt": "크리스마스를 앞두고 카페·식당·헬스장 등 자영업자 사이에서 저작권료 부담이 없는 AI 생성 캐럴이 매장 배경음악 대안으로 떠오르고 있다. 공연권료 징수 구조와 AI 음악의 저작권 공백 문제를 함께 짚는다.",
+      "rationale": "Store-BGM royalty angle on AI carols — a distinct business/copyright story from the 12-02 Seoul Phil and 12-03 Suno remix cards (brief-approved)."
+    },
+    {
+      "tool": "Music",
+      "category": "music",
+      "accent": "#7928ca",
+      "motif": "sphere",
+      "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+      "url": "https://arxiv.org/abs/2612.00553",
+      "source": "arXiv",
+      "published_iso": "2026-11-30T23:40:53Z",
+      "og_image": null,
+      "excerpt": "Aria-Structure is a multi-turn musical system where users play a prompt on piano, the model generates continuations, and users can interrupt with follow-up themes that the system interweaves - a chat-like, structure-aware interaction with a symbolic music model.",
+      "rationale": "New research on interactive, chat-like piano co-composition with structural reasoning — novel interaction model for musicians."
+    },
+    {
+      "tool": "Music",
+      "category": "music",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "title": "K팝 시장 'AI 아이돌' 우후죽순…버추얼 이어 새 성공모델 될까",
+      "url": "https://www.yna.co.kr/view/AKR20261204174300005",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-06T07:55:01+09:00",
+      "og_image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+      "excerpt": "서리아·뮤오이십삼·가든라이크 등 멤버의 외모·목소리·음악·영상을 생성형 AI로 구현한 AI 아이돌이 잇달아 데뷔하고 있다. 낮은 제작비가 무기지만 일시적 유행이라는 관측과 인간·AI 공존 전망이 엇갈린다.",
+      "rationale": "Industry-wide K-pop trend piece covering multiple new AI idol debuts (MU023, Gardenlike) beyond the single SEORIA card of 11-25."
     }
   ],
   "dedup": {
     "checks": {
-      "https://mixing.co.kr/en/45049": {
+      "https://www.musicweek.com/digital/read/bad-bunny-revealed-as-deezer-s-most-streamed-artist-of-2026/095619": {
         "verdict": "new",
-        "nearest": "https://musically.com/2026/11/17/tuneart-ai-music-video-maker/",
+        "nearest": "https://musically.com/2026/11/17/deezer-report-ai-music-2026/",
         "new_action": ""
       },
-      "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/": {
+      "https://rekkerd.org/noiseash-launches-heater-3-intelligent-mixing-assistant-plugin/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://mixing.co.kr/en/45055": {
+      "https://www.newsis.com/view/NISX20261204_0003896389": {
         "verdict": "new",
-        "nearest": "https://www.soundonsound.com/news/heritage-audios-i73-pro-gains-nam-a2-support",
+        "nearest": "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/",
         "new_action": ""
       },
-      "https://arxiv.org/abs/2612.01638": {
+      "https://arxiv.org/abs/2612.00553": {
         "verdict": "new",
-        "nearest": "https://arxiv.org/abs/2611.37668",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.digitalmusicnews.com/2026/11/11/nvidia-suno-umg-subpoena-quash-motion/",
-        "new_action": "UMG/Sony filed their opposition to NVentures' motion to quash the deposition subpoena in UMG v. Suno; UMG served its first document-production requests on DistroKid in the AI-slop suit."
+      "https://www.yna.co.kr/view/AKR20261204174300005": {
+        "verdict": "new",
+        "nearest": "https://www.newsis.com/view/NISX20261124_0003881350",
+        "new_action": ""
       }
     },
-    "note": "Dropped: #3 Music Ally AI Song Contest (commentary on the rAIna win carded 12-01, no new action); #8 ARIA pushback (dated 11-24, reaction in the Australian AI-copyright running story carded 11-09/11-17/11-20/11-23); #9 audioDIME (weak hook); #5 MusicSTAR (not a duplicate, but ranked below the picks and would put 2 arXiv papers in the 5). Within-pool clusters: none. Cross-section: the orchestrator's 12-06 scan flagged no music item. This agent cannot grep published_urls.json, so it could not exact-match these URLs against other sections."
+    "note": "Dropped as duplicates/follow-ups without a new action: #1 WIRED Tidal purge (same story as 11-25 Rolling Stone 'Tidal bans AI music'; Dec 9 start + 29M figure are implementation detail, not a new decision); #5 Music Ally AI Song Contest recap (follow-up commentary on 12-01 rAIna win); #10 VoicePalette (likely-repeat of 11-30 line-level singer diarization paper, same task). Not picked on score: #2 Peter Gabriel interview (opinion), #9 harmonization arXiv (second arXiv; outlet cap). Deezer pick is a new product feature (AI label in My Deezer Year), not the 11-18 survey. Cross-section: published_urls.json too large to exact-grep with Read-only tools; none of the picks name products/events carded in other sections to my knowledge — orchestrator archive scan should confirm."
   }
 }

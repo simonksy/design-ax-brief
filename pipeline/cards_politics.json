@@ -1,143 +1,197 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "politics",
   "cards": [
     {
-      "id": "mi6-metreweli-doha-speech",
+      "id": "uk-reynolds-ai-law-warning",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "MI6 수장, AI발\n파국 위험 경고",
-      "body": "MI6 국장은 AI의 파국적 위험을 추적 중이라며 자가 개선 AI 감독을 촉구했다.",
-      "mini_headline": "MI6 수장이 본 AI 위험",
+      "headline": "Reynolds 경고\nAI 늦추는 법은 역효과",
+      "body": "Jonathan Reynolds는 AI 감속법에 UK가 첨단 모델을 잃는다고 봤다.",
+      "mini_headline": "Reynolds, AI 법 경고",
       "tool": "Politics",
-      "source": "GOV.UK (SIS)",
-      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "블레즈 메트레웰리(Blaise Metreweli) 비밀정보부(Secret Intelligence Service) 국장은 카타르에서 열린 제24회 도하 포럼 연설에서 AI가 분쟁을 가속하고 불신을 부추기는 데 쓰인다며 \"긍정적 전파이자 동시에 위험한 확산\"이라고 말했다. 러시아가 허위정보 예산을 대폭 늘렸고 AI로 개인 맞춤형 조작이 대규모로 가능해지면서 인지전이 심해지고 있다는 경고도 내놨다."
+            "t": "img",
+            "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+            "cap": "Jonathan Reynolds는 인공지능(AI)으로부터 \"스스로를 차단하는 것\"은 위험하다고 말했다"
           },
           {
             "t": "p",
-            "x": "\"MI6는 여러 파트너와 함께, AI가 화학·생물·자율 무기에 대한 접근이나 개발, CNI(핵심 국가 기반시설) 공격, 그리고 우리 경제를 떠받치는 암호 체계에 대한 공격을 가속할 수 있는, 새롭게 떠오르는 잠재적 파국 위험도 추적하고 있다.\" 재귀적 자기 개선이 코앞에 온 만큼, AI 역량이 우리의 감독·통제 능력을 넘어 치솟지 않도록 장치를 마련해야 한다고도 했다."
+            "x": "Jonathan Reynolds 기업통상부 장관은 Sunday with Laura Kuenssberg에 나와 AI 개발을 늦추는 법은 역효과만 낳고 영국(UK)이 최신 기술에 접근하지 못하게 만들 것이라고 말했다. AI 경고가 잇따른 한 주의 끝자락에 나온 발언이다. MI6 수장은 모델을 내놓기 전 안전성 시험에 돈을 더 써야 한다고 촉구했고, Skype 공동창업자 Jaan Tallinn은 AI 모델 추가 학습을 유예하자고 요구했다."
           },
           {
             "t": "p",
-            "x": "개발사들에는 출시 전 독립 평가 기관의 접근을 허용하고, 방어자를 우선하고, 의사결정 지점에 사람을 두라고 요청했다. AI에 2조 파운드 넘게 투입되는데 AISI 예산은 연 8천만 파운드에 그친다는 지적도 곁들였다. 영국은 내년 G20 의장국 지위를 활용해 \"AI for Good\" 구축을 위한 국제 합의를 끌어낼 계획이다."
+            "x": "Reynolds는 \"그런 방향으로 규제나 법적 조치를 취하고, 그 결과 프런티어 모델에 대한 접근을 잃게 된다면 그것이 문제\"라고 말했다. 이어 \"이 문제의 상당 부분이… US와 중국 간 강대국 경쟁에 관한 것임을 감안하면 역효과가 날 것\"이라며, 그런 법은 \"어느 한 나라가 독자적으로 통과시킬 수 있는 것이 아니다\"라고 했다."
+          },
+          {
+            "t": "p",
+            "x": "그는 \"관건은 속도 자체라기보다 이것을 어떻게 제대로 통제하고 규제하느냐일 것\"이라고 덧붙이면서 더 나은 암 진단과 경제 활성화 같은 잠재적 이점도 거론했다."
+          },
+          {
+            "t": "p",
+            "x": "UK에는 아직 AI만 따로 규제하는 법이 없다. 의회 기업위원회 위원장인 Labour 소속 MP Liam Byrne은 UK가 대응에 \"무력하지\" 않다며 정부에 AI 안전법 도입을 촉구했다. Andy Burnham 총리는 월요일 AI가 \"상당한 해를 끼치는 기술로 넘어갈 수 있는 임계점에 와 있다\"고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "MI6 chief warns of potentially\ncatastrophic AI risks",
-          "body": "MI6 chief Blaise Metreweli said MI6 tracks potentially catastrophic AI risks and urged oversight of self-improving AI.",
-          "mini_headline": "MI6 chief on AI risk",
+          "headline": "Reynolds warns against laws\nthat would slow AI",
+          "body": "Jonathan Reynolds warned that a law slowing AI development would cost the UK access to frontier models.",
+          "mini_headline": "Reynolds warns on AI laws",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Speaking at the 24th Doha Forum in Qatar, Blaise Metreweli, Chief of the Secret Intelligence Service, said AI is being used to accelerate conflict and drive mistrust: \"At once, positive diffusion and dangerous proliferation.\" She warned of increased cognitive warfare as Russia dramatically increases its misinformation budget and AI scales personalised manipulation."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+                "cap": "Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI)"
               },
               {
                 "t": "p",
-                "x": "\"With many partners, MI6 is also tracking emerging, potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons, attacks on CNI and the cryptography which underpins our economy.\" With imminent recursive self-improvement, she said, mechanisms must be in place so AI capabilities don't surge beyond our ability to oversee or control them."
+                "x": "A law to slow AI development would be counterproductive and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said, speaking to Sunday with Laura Kuenssberg. It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models prior to release, and Skype co-founder Jaan Tallinn calling for a moratorium on further training of AI models."
               },
               {
                 "t": "p",
-                "x": "She asked developers to give independent evaluators access before release, to prioritise defenders - noting AISI funding of £80 million a year against over £2 trillion spent on AI - and to keep a human at the decision point. The UK will use its G20 presidency next year to forge global agreement to build \"AI for Good\"."
+                "x": "\"The challenge would be if you were to take a regulatory, a legal step in that regard, and as a result of that, lost access to the frontier models,\" Reynolds said. \"Given a lot of this… is about great power competition between the US and China, that would be counterproductive.\" He said such a law was \"not something any one country could pass in its own regard\"."
+              },
+              {
+                "t": "p",
+                "x": "\"The test is surely how to make sure this is properly controlled and regulated, rather than necessarily the pace of it,\" he added, pointing to potential benefits such as better cancer diagnoses and boosts to the economy."
+              },
+              {
+                "t": "p",
+                "x": "The UK does not currently have any legislation specifically regulating AI. Labour MP Liam Byrne, chair of Parliament's business committee, has argued the UK is not \"powerless\" to act and called on the government to bring in AI safety laws. Prime Minister Andy Burnham said on Monday AI was \"at the tipping point where it could tip into a technology that creates significant harm\"."
               }
             ]
           }
         },
         "ko": {
-          "headline": "MI6 수장, AI발\n파국 위험 경고",
-          "body": "MI6 국장은 AI의 파국적 위험을 추적 중이라며 자가 개선 AI 감독을 촉구했다.",
-          "mini_headline": "MI6 수장이 본 AI 위험",
+          "headline": "Reynolds 경고\nAI 늦추는 법은 역효과",
+          "body": "Jonathan Reynolds는 AI 감속법에 UK가 첨단 모델을 잃는다고 봤다.",
+          "mini_headline": "Reynolds, AI 법 경고",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "블레즈 메트레웰리(Blaise Metreweli) 비밀정보부(Secret Intelligence Service) 국장은 카타르에서 열린 제24회 도하 포럼 연설에서 AI가 분쟁을 가속하고 불신을 부추기는 데 쓰인다며 \"긍정적 전파이자 동시에 위험한 확산\"이라고 말했다. 러시아가 허위정보 예산을 대폭 늘렸고 AI로 개인 맞춤형 조작이 대규모로 가능해지면서 인지전이 심해지고 있다는 경고도 내놨다."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+                "cap": "Jonathan Reynolds는 인공지능(AI)으로부터 \"스스로를 차단하는 것\"은 위험하다고 말했다"
               },
               {
                 "t": "p",
-                "x": "\"MI6는 여러 파트너와 함께, AI가 화학·생물·자율 무기에 대한 접근이나 개발, CNI(핵심 국가 기반시설) 공격, 그리고 우리 경제를 떠받치는 암호 체계에 대한 공격을 가속할 수 있는, 새롭게 떠오르는 잠재적 파국 위험도 추적하고 있다.\" 재귀적 자기 개선이 코앞에 온 만큼, AI 역량이 우리의 감독·통제 능력을 넘어 치솟지 않도록 장치를 마련해야 한다고도 했다."
+                "x": "Jonathan Reynolds 기업통상부 장관은 Sunday with Laura Kuenssberg에 나와 AI 개발을 늦추는 법은 역효과만 낳고 영국(UK)이 최신 기술에 접근하지 못하게 만들 것이라고 말했다. AI 경고가 잇따른 한 주의 끝자락에 나온 발언이다. MI6 수장은 모델을 내놓기 전 안전성 시험에 돈을 더 써야 한다고 촉구했고, Skype 공동창업자 Jaan Tallinn은 AI 모델 추가 학습을 유예하자고 요구했다."
               },
               {
                 "t": "p",
-                "x": "개발사들에는 출시 전 독립 평가 기관의 접근을 허용하고, 방어자를 우선하고, 의사결정 지점에 사람을 두라고 요청했다. AI에 2조 파운드 넘게 투입되는데 AISI 예산은 연 8천만 파운드에 그친다는 지적도 곁들였다. 영국은 내년 G20 의장국 지위를 활용해 \"AI for Good\" 구축을 위한 국제 합의를 끌어낼 계획이다."
+                "x": "Reynolds는 \"그런 방향으로 규제나 법적 조치를 취하고, 그 결과 프런티어 모델에 대한 접근을 잃게 된다면 그것이 문제\"라고 말했다. 이어 \"이 문제의 상당 부분이… US와 중국 간 강대국 경쟁에 관한 것임을 감안하면 역효과가 날 것\"이라며, 그런 법은 \"어느 한 나라가 독자적으로 통과시킬 수 있는 것이 아니다\"라고 했다."
+              },
+              {
+                "t": "p",
+                "x": "그는 \"관건은 속도 자체라기보다 이것을 어떻게 제대로 통제하고 규제하느냐일 것\"이라고 덧붙이면서 더 나은 암 진단과 경제 활성화 같은 잠재적 이점도 거론했다."
+              },
+              {
+                "t": "p",
+                "x": "UK에는 아직 AI만 따로 규제하는 법이 없다. 의회 기업위원회 위원장인 Labour 소속 MP Liam Byrne은 UK가 대응에 \"무력하지\" 않다며 정부에 AI 안전법 도입을 촉구했다. Andy Burnham 총리는 월요일 AI가 \"상당한 해를 끼치는 기술로 넘어갈 수 있는 임계점에 와 있다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MI6長官、AIの\n破滅的リスクに警鐘",
-          "body": "MI6長官はAIの破滅的リスクを追跡していると述べ、自己改良AIの監督を求めた。",
-          "mini_headline": "MI6長官のAIリスク警告",
+          "headline": "Reynolds氏が警告\nAI減速法は逆効果",
+          "body": "Jonathan Reynolds氏は、AI減速法でUKが最先端モデルを失うと警告した。",
+          "mini_headline": "Reynolds氏がAI法に警告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "カタールで開かれた第24回ドーハ・フォーラムで演説したブレーズ・メトレウェリ(Blaise Metreweli)秘密情報部長官は、AIが紛争を加速させ、不信を広げるために使われていると述べ、「肯定的な普及であると同時に、危険な拡散でもある」と語った。同氏は、ロシアが偽情報の予算を大幅に増やし、AIが個人向けの情報操作を大規模化するなかで、認知戦が激しさを増していると警告した。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+                "cap": "Jonathan Reynolds氏は、人工知能(AI)から「自らを締め出す」ことにはリスクがあると述べた"
               },
               {
                 "t": "p",
-                "x": "「MI6は多くのパートナーとともに、AIが化学・生物・自律型兵器へのアクセスや開発、CNI(重要国家インフラ)への攻撃、そして我々の経済を支える暗号技術への攻撃を加速させかねない、新たな、潜在的に破滅的なリスクも追跡している」。再帰的な自己改良が目前に迫るなか、AIの能力が我々の監督・制御能力を超えて急伸しないよう仕組みを整える必要があると同氏は述べた。"
+                "x": "AI開発を遅らせる法律は逆効果で、UKが最新技術へのアクセスを失うことになると、Jonathan Reynolds産業相がSunday with Laura Kuenssbergで語った。AIをめぐる警告が相次いだ週を受けた発言だ。MI6のトップはモデル公開前の安全性テストにより多くの資金を投じるよう求め、Skype共同創業者のJaan TallinnはAIモデルのさらなる学習の一時停止を呼びかけていた。"
               },
               {
                 "t": "p",
-                "x": "同氏は開発企業に対し、公開前に独立した評価者へのアクセスを認めること、防御側を優先すること(AIに2兆ポンド超が投じられる一方でAISIの予算は年8000万ポンドだと指摘した)、そして意思決定の場に人間を置くことを求めた。英国は来年のG20議長国の立場を生かし、「AI for Good」の構築に向けた国際的合意づくりを進める。"
+                "x": "「その方向で規制上、法的な措置を取り、その結果フロンティアモデルへのアクセスを失うことになれば、それが問題だ」とReynolds氏は述べた。「この多くが…USと中国の大国間競争に関わるものである以上、それは逆効果になる」。同氏は、そうした法律は「どこか一国が単独で可決できるものではない」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "「問われるのは、必ずしもペースではなく、これをいかに適切に管理・規制するかだろう」と同氏は付け加え、がん診断の向上や経済の押し上げといった潜在的な利点を挙げた。"
+              },
+              {
+                "t": "p",
+                "x": "UKには現在、AIを特に規制する法律はない。議会の企業委員会委員長を務めるLabourのMP、Liam Byrne氏は、UKは「無力」ではないと主張し、政府にAI安全法の導入を求めている。Andy Burnham首相は月曜日、AIは「重大な害をもたらす技術へと傾きかねない転換点にある」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MI6负责人警告\nAI或带来灾难性风险",
-          "body": "MI6负责人称该机构正追踪AI潜在灾难性风险，并呼吁监管自我改进的AI。",
-          "mini_headline": "MI6负责人谈AI风险",
+          "headline": "Reynolds警告\n减缓AI的法律适得其反",
+          "body": "Jonathan Reynolds警告，减缓AI发展的法律将使UK失去前沿模型的使用权。",
+          "mini_headline": "Reynolds就AI法律发出警告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "秘密情报局局长布莱斯·梅特雷韦利（Blaise Metreweli）在卡塔尔第24届多哈论坛上表示，AI正被用来加速冲突、加剧不信任：“既是积极的扩散，也是危险的扩散。”她警告称，随着俄罗斯大幅增加虚假信息预算、AI将个性化操纵规模化，认知战正在加剧。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+                "cap": "Jonathan Reynolds表示，将自己与人工智能（AI）“隔绝开来”存在风险"
               },
               {
                 "t": "p",
-                "x": "“MI6正与众多伙伴一道，追踪新出现的、可能具有灾难性的风险——AI可能加速化学、生物或自主武器的获取或研发，以及对CNI（关键国家基础设施）和支撑我们经济的密码体系的攻击。”她表示，递归式自我改进迫在眉睫，必须建立相应机制，确保AI能力不会激增到超出我们监督或控制的能力。"
+                "x": "商业大臣Jonathan Reynolds在接受Sunday with Laura Kuenssberg采访时表示，放缓AI发展的法律将适得其反，并会让UK失去获取最新技术的机会。此前一周，围绕AI的警告接连不断：MI6负责人呼吁在模型发布前投入更多资金进行安全测试，Skype联合创始人Jaan Tallinn则呼吁暂停对AI模型的进一步训练。"
               },
               {
                 "t": "p",
-                "x": "她呼吁开发者在发布前向独立评估者开放访问权限、优先支持防御方——并指出AISI每年的经费为8000万英镑，而AI领域的投入超过2万亿英镑——同时在决策环节保留人类。英国将利用明年担任G20主席国的机会，推动全球就打造“AI for Good”达成共识。"
+                "x": "Reynolds说：“问题在于，如果在这方面采取监管或法律措施，结果却失去了获取前沿模型的机会。”他说：“鉴于这在很大程度上……关乎US与中国之间的大国竞争，那将适得其反。”他表示，这样的法律“不是任何一个国家能够单独通过的”。"
+              },
+              {
+                "t": "p",
+                "x": "他补充说：“真正的考验无疑在于如何确保对其进行妥善控制和监管，而不一定是它的发展速度。”他还提到了更好的癌症诊断和推动经济等潜在益处。"
+              },
+              {
+                "t": "p",
+                "x": "UK目前没有专门监管AI的立法。担任议会商业委员会主席的Labour党MP Liam Byrne认为，UK并非“无能为力”，并呼吁政府出台AI安全法。首相Andy Burnham周一表示，AI正处于“可能转变为造成重大危害之技术的临界点”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La jefa del MI6 alerta de\nriesgos catastróficos de la IA",
-          "body": "La jefa del MI6 dijo que el servicio vigila riesgos catastróficos de la IA y pidió supervisar la IA automejorable.",
-          "mini_headline": "La jefa del MI6, sobre el riesgo de la IA",
+          "headline": "Reynolds advierte contra leyes\nque frenen la AI",
+          "body": "Jonathan Reynolds advirtió que una ley que frene la AI privaría al Reino Unido (UK) de los modelos de frontera.",
+          "mini_headline": "Reynolds advierte sobre leyes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "En el 24.º Foro de Doha, en Catar, Blaise Metreweli, jefa del Servicio Secreto de Inteligencia, dijo que la IA se está usando para acelerar los conflictos y alimentar la desconfianza: \"Al mismo tiempo, difusión positiva y proliferación peligrosa\". Advirtió de un aumento de la guerra cognitiva, mientras Rusia incrementa drásticamente su presupuesto de desinformación y la IA multiplica la manipulación personalizada."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+                "cap": "Jonathan Reynolds dijo que había riesgos en \"aislarse\" de la inteligencia artificial (AI)"
               },
               {
                 "t": "p",
-                "x": "\"Junto con muchos socios, el MI6 también sigue riesgos emergentes y potencialmente catastróficos, en los que la IA podría acelerar el acceso a armas químicas, biológicas o autónomas, o su desarrollo, así como ataques contra la CNI y la criptografía que sustenta nuestra economía\". Ante una automejora recursiva inminente, dijo, debe haber mecanismos para que las capacidades de la IA no superen nuestra capacidad de supervisarlas o controlarlas."
+                "x": "Una ley para frenar el desarrollo de la AI sería contraproducente y haría que el Reino Unido (UK) perdiera el acceso a la tecnología más reciente, dijo el secretario de Empresa, Jonathan Reynolds, en Sunday with Laura Kuenssberg. Sus palabras llegan tras una semana de advertencias sobre la AI: el jefe del MI6 pidió invertir más en pruebas de seguridad de los modelos antes de su lanzamiento, y el cofundador de Skype Jaan Tallinn pidió una moratoria sobre el entrenamiento adicional de modelos de AI."
               },
               {
                 "t": "p",
-                "x": "Pidió a los desarrolladores que den acceso a evaluadores independientes antes del lanzamiento, que prioricen a los defensores (señaló que la AISI recibe 80 millones de libras al año frente a más de 2 billones de libras invertidos en IA) y que mantengan a una persona en el punto de decisión. El Reino Unido usará su presidencia del G20 el próximo año para forjar un acuerdo global para construir \"AI for Good\"."
+                "x": "\"El problema sería que se tomara una medida regulatoria, una medida legal en ese sentido, y como resultado se perdiera el acceso a los modelos de frontera\", dijo Reynolds. \"Dado que gran parte de esto… tiene que ver con la competencia entre grandes potencias, entre US y China, eso sería contraproducente\". Afirmó que una ley así \"no es algo que un solo país pudiera aprobar por su cuenta\"."
+              },
+              {
+                "t": "p",
+                "x": "\"La prueba, sin duda, es cómo asegurarse de que esto se controle y regule adecuadamente, más que necesariamente su ritmo\", añadió, y citó posibles beneficios como mejores diagnósticos de cáncer y un impulso a la economía."
+              },
+              {
+                "t": "p",
+                "x": "El UK no tiene actualmente ninguna legislación que regule específicamente la AI. El diputado (MP) Labour Liam Byrne, presidente de la comisión de empresa del Parlamento, ha sostenido que el UK no está \"indefenso\" para actuar y ha pedido al gobierno que apruebe leyes de seguridad de la AI. El primer ministro Andy Burnham dijo el lunes que la AI estaba \"en el punto de inflexión en el que podría convertirse en una tecnología que cause un daño significativo\"."
               }
             ]
           }
@@ -145,89 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "MI6 수장, AI의\n잠재적 파국 위험 경고",
-          "body": "MI6 국장은 AI의 파국적 위험을 추적한다며 자가 개선 AI 감독을 촉구했다.",
-          "mini_headline": "MI6 수장의 AI 위험 경고",
+          "headline": "Reynolds 경고\nAI 늦추는 법은 역효과",
+          "body": "Jonathan Reynolds는 AI 감속법에 UK가 첨단 모델을 잃는다고 봤다.",
+          "mini_headline": "Reynolds, AI 법 경고",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "블레즈 메트레웰리(Blaise Metreweli) 비밀정보부(Secret Intelligence Service) 국장은 카타르에서 열린 제24회 도하 포럼 연설에서 AI가 분쟁을 가속하고 불신을 부추기는 데 쓰이고 있다며 \"긍정적 전파이자 동시에 위험한 확산\"이라고 말했다. 그는 러시아가 허위정보 예산을 대폭 늘리고 AI가 개인 맞춤형 조작을 대규모로 키우면서 인지전이 심화하고 있다고 경고했다."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+                "cap": "Jonathan Reynolds는 인공지능(AI)으로부터 \"스스로를 차단하는 것\"에는 위험이 따른다고 말했다"
               },
               {
                 "t": "p",
-                "x": "\"MI6는 여러 파트너와 함께, AI가 화학·생물·자율 무기에 대한 접근이나 개발, CNI(핵심 국가 기반시설) 공격, 그리고 우리 경제를 떠받치는 암호 체계에 대한 공격을 가속할 수 있는, 새롭게 떠오르는 잠재적 파국 위험도 추적하고 있다.\" 그는 재귀적 자기 개선이 임박한 만큼 AI 역량이 우리의 감독·통제 능력을 넘어 급증하지 않도록 장치를 마련해야 한다고 말했다."
+                "x": "기업통상부 장관 Jonathan Reynolds는 Sunday with Laura Kuenssberg에 출연해 AI 개발을 늦추는 법은 역효과를 낳고 영국(UK)이 최신 기술에 접근하지 못하게 될 것이라고 말했다. 이 발언은 AI를 둘러싼 경고가 이어진 한 주 끝에 나왔다. MI6 수장은 모델 출시 전 안전성 시험에 더 많은 돈을 써야 한다고 촉구했고, Skype 공동창업자 Jaan Tallinn은 AI 모델의 추가 학습을 유예하자고 요구했다."
               },
               {
                 "t": "p",
-                "x": "그는 개발사들에 출시 전 독립 평가 기관의 접근을 허용하고, 방어자를 우선하며, 의사결정 지점에 사람을 두라고 요청했다. 이때 AI에 2조 파운드 넘게 투입되는 데 비해 AISI 예산은 연 8천만 파운드라고 지적했다. 영국은 내년 G20 의장국 지위를 활용해 \"AI for Good\" 구축을 위한 국제적 합의를 이끌어낼 계획이다."
+                "x": "Reynolds는 \"그런 방향으로 규제나 법적 조치를 취하고, 그 결과 프런티어 모델에 대한 접근을 잃게 된다면 그것이 문제\"라고 말했다. 그는 \"이 문제의 상당 부분이… US와 중국 간 강대국 경쟁에 관한 것임을 감안하면 역효과가 날 것\"이라고 했다. 그는 그런 법이 \"어느 한 나라가 독자적으로 통과시킬 수 있는 것이 아니다\"라고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "그는 \"관건은 속도 자체라기보다 이것을 어떻게 제대로 통제하고 규제하느냐일 것\"이라고 덧붙이며, 더 나은 암 진단과 경제 활성화 같은 잠재적 이점을 거론했다."
+              },
+              {
+                "t": "p",
+                "x": "UK에는 현재 AI만을 따로 규제하는 법이 없다. 의회 기업위원회 위원장인 Labour 소속 MP Liam Byrne은 UK가 대응에 \"무력하지\" 않다고 주장하며 정부에 AI 안전법 도입을 촉구했다. Andy Burnham 총리는 월요일 AI가 \"상당한 해를 끼치는 기술로 넘어갈 수 있는 임계점에 와 있다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MI6長官、AIの\n破滅的リスクに警鐘",
-          "body": "MI6長官はAIの破滅的リスクを追跡していると述べ、自己改良AIの監督を求めた。",
-          "mini_headline": "MI6長官のAIリスク警告",
+          "headline": "Reynolds氏が警告\nAI減速法は逆効果",
+          "body": "Jonathan Reynolds氏は、AI減速法でUKが最先端モデルを失うと警告した。",
+          "mini_headline": "Reynolds氏がAI法に警告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "カタールで開かれた第24回ドーハ・フォーラムで演説したブレーズ・メトレウェリ(Blaise Metreweli)秘密情報部長官は、AIが紛争を加速させ、不信を広げるために使われていると述べ、「肯定的な普及であると同時に、危険な拡散でもある」と語った。同氏は、ロシアが偽情報の予算を大幅に増やし、AIが個人向けの情報操作を大規模化するなかで、認知戦が激しさを増していると警告した。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+                "cap": "Jonathan Reynolds氏は、人工知能(AI)から「自らを締め出す」ことにはリスクがあると述べた"
               },
               {
                 "t": "p",
-                "x": "「MI6は多くのパートナーとともに、AIが化学・生物・自律型兵器へのアクセスや開発、CNI(重要国家インフラ)への攻撃、そして我々の経済を支える暗号技術への攻撃を加速させかねない、新たな、潜在的に破滅的なリスクも追跡している」。再帰的な自己改良が目前に迫るなか、AIの能力が我々の監督・制御能力を超えて急伸しないよう仕組みを整える必要があると同氏は述べた。"
+                "x": "AI開発を遅らせる法律は逆効果で、UKが最新技術へのアクセスを失うことになると、Jonathan Reynolds産業相がSunday with Laura Kuenssbergで語った。AIをめぐる警告が相次いだ週を受けた発言だ。MI6のトップはモデル公開前の安全性テストにより多くの資金を投じるよう求め、Skype共同創業者のJaan TallinnはAIモデルのさらなる学習の一時停止を呼びかけていた。"
               },
               {
                 "t": "p",
-                "x": "同氏は開発企業に対し、公開前に独立した評価者へのアクセスを認めること、防御側を優先すること(AIに2兆ポンド超が投じられる一方でAISIの予算は年8000万ポンドだと指摘した)、そして意思決定の場に人間を置くことを求めた。英国は来年のG20議長国の立場を生かし、「AI for Good」の構築に向けた国際的合意づくりを進める。"
+                "x": "「その方向で規制上、法的な措置を取り、その結果フロンティアモデルへのアクセスを失うことになれば、それが問題だ」とReynolds氏は述べた。「この多くが…USと中国の大国間競争に関わるものである以上、それは逆効果になる」。同氏は、そうした法律は「どこか一国が単独で可決できるものではない」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "「問われるのは、必ずしもペースではなく、これをいかに適切に管理・規制するかだろう」と同氏は付け加え、がん診断の向上や経済の押し上げといった潜在的な利点を挙げた。"
+              },
+              {
+                "t": "p",
+                "x": "UKには現在、AIを特に規制する法律はない。議会の企業委員会委員長を務めるLabourのMP、Liam Byrne氏は、UKは「無力」ではないと主張し、政府にAI安全法の導入を求めている。Andy Burnham首相は月曜日、AIは「重大な害をもたらす技術へと傾きかねない転換点にある」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MI6负责人警告\nAI或带来灾难性风险",
-          "body": "MI6负责人称该机构正追踪AI潜在灾难性风险，并呼吁监管自我改进的AI。",
-          "mini_headline": "MI6负责人谈AI风险",
+          "headline": "Reynolds警告\n减缓AI的法律适得其反",
+          "body": "Jonathan Reynolds警告，减缓AI发展的法律将使UK失去前沿模型的使用权。",
+          "mini_headline": "Reynolds就AI法律发出警告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "秘密情报局局长布莱斯·梅特雷韦利（Blaise Metreweli）在卡塔尔第24届多哈论坛上表示，AI正被用来加速冲突、加剧不信任：“既是积极的扩散，也是危险的扩散。”她警告称，随着俄罗斯大幅增加虚假信息预算、AI将个性化操纵规模化，认知战正在加剧。"
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+                "cap": "Jonathan Reynolds表示，将自己与人工智能（AI）“隔绝开来”存在风险"
               },
               {
                 "t": "p",
-                "x": "“MI6正与众多伙伴一道，追踪新出现的、可能具有灾难性的风险——AI可能加速化学、生物或自主武器的获取或研发，以及对CNI（关键国家基础设施）和支撑我们经济的密码体系的攻击。”她表示，递归式自我改进迫在眉睫，必须建立相应机制，确保AI能力不会激增到超出我们监督或控制的能力。"
+                "x": "商业大臣Jonathan Reynolds在接受Sunday with Laura Kuenssberg采访时表示，放缓AI发展的法律将适得其反，并会让UK失去获取最新技术的机会。此前一周，围绕AI的警告接连不断：MI6负责人呼吁在模型发布前投入更多资金进行安全测试，Skype联合创始人Jaan Tallinn则呼吁暂停对AI模型的进一步训练。"
               },
               {
                 "t": "p",
-                "x": "她呼吁开发者在发布前向独立评估者开放访问权限、优先支持防御方——并指出AISI每年的经费为8000万英镑，而AI领域的投入超过2万亿英镑——同时在决策环节保留人类。英国将利用明年担任G20主席国的机会，推动全球就打造“AI for Good”达成共识。"
+                "x": "Reynolds说：“问题在于，如果在这方面采取监管或法律措施，结果却失去了获取前沿模型的机会。”他说：“鉴于这在很大程度上……关乎US与中国之间的大国竞争，那将适得其反。”他表示，这样的法律“不是任何一个国家能够单独通过的”。"
+              },
+              {
+                "t": "p",
+                "x": "他补充说：“真正的考验无疑在于如何确保对其进行妥善控制和监管，而不一定是它的发展速度。”他还提到了更好的癌症诊断和推动经济等潜在益处。"
+              },
+              {
+                "t": "p",
+                "x": "UK目前没有专门监管AI的立法。担任议会商业委员会主席的Labour党MP Liam Byrne认为，UK并非“无能为力”，并呼吁政府出台AI安全法。首相Andy Burnham周一表示，AI正处于“可能转变为造成重大危害之技术的临界点”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La jefa del MI6 alerta de\nriesgos catastróficos de la IA",
-          "body": "La jefa del MI6 dijo que el servicio vigila riesgos catastróficos de la IA y pidió supervisar la IA automejorable.",
-          "mini_headline": "La jefa del MI6, sobre el riesgo de la IA",
+          "headline": "Reynolds advierte contra leyes\nque frenen la AI",
+          "body": "Jonathan Reynolds advirtió que una ley que frene la AI privaría al Reino Unido (UK) de los modelos de frontera.",
+          "mini_headline": "Reynolds advierte sobre leyes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "En el 24.º Foro de Doha, en Catar, Blaise Metreweli, jefa del Servicio Secreto de Inteligencia, dijo que la IA se está usando para acelerar los conflictos y alimentar la desconfianza: \"Al mismo tiempo, difusión positiva y proliferación peligrosa\". Advirtió de un aumento de la guerra cognitiva, mientras Rusia incrementa drásticamente su presupuesto de desinformación y la IA multiplica la manipulación personalizada."
+                "t": "img",
+                "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+                "cap": "Jonathan Reynolds dijo que había riesgos en \"aislarse\" de la inteligencia artificial (AI)"
               },
               {
                 "t": "p",
-                "x": "\"Junto con muchos socios, el MI6 también sigue riesgos emergentes y potencialmente catastróficos, en los que la IA podría acelerar el acceso a armas químicas, biológicas o autónomas, o su desarrollo, así como ataques contra la CNI y la criptografía que sustenta nuestra economía\". Ante una automejora recursiva inminente, dijo, debe haber mecanismos para que las capacidades de la IA no superen nuestra capacidad de supervisarlas o controlarlas."
+                "x": "Una ley para frenar el desarrollo de la AI sería contraproducente y haría que el Reino Unido (UK) perdiera el acceso a la tecnología más reciente, dijo el secretario de Empresa, Jonathan Reynolds, en Sunday with Laura Kuenssberg. Sus palabras llegan tras una semana de advertencias sobre la AI: el jefe del MI6 pidió invertir más en pruebas de seguridad de los modelos antes de su lanzamiento, y el cofundador de Skype Jaan Tallinn pidió una moratoria sobre el entrenamiento adicional de modelos de AI."
               },
               {
                 "t": "p",
-                "x": "Pidió a los desarrolladores que den acceso a evaluadores independientes antes del lanzamiento, que prioricen a los defensores (señaló que la AISI recibe 80 millones de libras al año frente a más de 2 billones de libras invertidos en IA) y que mantengan a una persona en el punto de decisión. El Reino Unido usará su presidencia del G20 el próximo año para forjar un acuerdo global para construir \"AI for Good\"."
+                "x": "\"El problema sería que se tomara una medida regulatoria, una medida legal en ese sentido, y como resultado se perdiera el acceso a los modelos de frontera\", dijo Reynolds. \"Dado que gran parte de esto… tiene que ver con la competencia entre grandes potencias, entre US y China, eso sería contraproducente\". Afirmó que una ley así \"no es algo que un solo país pudiera aprobar por su cuenta\"."
+              },
+              {
+                "t": "p",
+                "x": "\"La prueba, sin duda, es cómo asegurarse de que esto se controle y regule adecuadamente, más que necesariamente su ritmo\", añadió, y citó posibles beneficios como mejores diagnósticos de cáncer y un impulso a la economía."
+              },
+              {
+                "t": "p",
+                "x": "El UK no tiene actualmente ninguna legislación que regule específicamente la AI. El diputado (MP) Labour Liam Byrne, presidente de la comisión de empresa del Parlamento, ha sostenido que el UK no está \"indefenso\" para actuar y ha pedido al gobierno que apruebe leyes de seguridad de la AI. El primer ministro Andy Burnham dijo el lunes que la AI estaba \"en el punto de inflexión en el que podría convertirse en una tecnología que cause un daño significativo\"."
               }
             ]
           }
@@ -235,15 +325,15 @@
       }
     },
     {
-      "id": "openai-anthropic-nsa-crypto-disclosure",
+      "id": "madras-hc-prabhu-ai-likeness",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "OpenAI 등 두 회사\n\"美 암호 경고 촉발\"",
-      "body": "OpenAI·Anthropic은 미공개 모델로 찾은 약점을 NSA에 알렸다고 했다.",
-      "mini_headline": "암호 경고 뒤에 AI 기업",
+      "headline": "Madras 고법, 배우\nPrabhu AI도용 차단",
+      "body": "Madras 고법이 G. Prabhu 얼굴·목소리 무단 AI 이용을 임시로 막았다.",
+      "mini_headline": "Madras 법원, Prabhu 초상 보호",
       "tool": "Politics",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+      "source": "LiveLaw",
+      "url": "https://www.livelawbiz.com/personality-rights/madras-high-court-protects-actor-prabhu-personality-rights-against-ai-misuse-561273",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -251,155 +341,227 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-            "cap": "OpenAI와 Anthropic 로고가 표시된 스마트폰"
+            "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+            "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors. 사건"
           },
           {
             "t": "p",
-            "x": "OpenAI와 Anthropic은 미국 국가안보국(NSA)의 암호화 경고가 자신들의 발견에서 비롯됐다고 밝혔다. 두 회사는 공동성명에서 민감한 데이터를 지키는 일부 시스템의 약점을 각자 따로 찾아냈다고 했다. NSA는 이 약점이 온라인 보안에 \"중대한 위협\"이 될 수 있다면서도 \"즉각적이고 광범위한 위협\"은 없다고 강조했다."
+            "x": "Madras High Court(마드라스 고등법원)가 배우 Ganesan Prabhu에게 임시 금지명령을 내려, AI-generated(AI 생성)·합성·조작 콘텐츠에 그의 이름·사진·초상·목소리를 무단으로 쓰는 것을 막았다."
           },
           {
             "t": "p",
-            "x": "두 회사는 기존 암호화를 어떻게 무력화할 수 있는지는 공개하지 않았다. 다만 약점은 기반 수학에 있으며 원래부터 존재했고, 미공개 AI 모델을 시험하다 발견했다고 설명했다. 양자내성암호 전환을 앞당기자는 NSA의 요구를 강력히 지지한다며, 자체 전환 시점을 2027년 상반기로 당기고 가장 강력한 모델의 보안도 강화했다고 밝혔다."
+            "x": "P.B. Balaji 판사는 Prabhu가 Meta Platforms와 다른 네 곳을 상대로 낸 소송에서 12월 4일 이 명령을 내렸다. Prabhu는 AI-generated 이미지 등으로 자신의 신원이 도용돼 상업적으로 쓰이고 있다고 주장했다."
           },
           {
             "t": "p",
-            "x": "영국 총리실(Downing Street)은 \"임박한 위험은 없다\"고 했다. 앤디 버넘 총리는 AI 발전 속도를 두고 \"우리 모두 우려할 필요가 있다\"면서도 \"불안해할\" 일은 아니라고 말했다."
+            "x": "법원은 여러 당사자가 사적 영업 이익을 위해 인공지능으로 그의 이미지를 상업적으로 이용하고 있다는 점을 Prabhu가 일단(prima facie) 입증했다고 봤고, John Doe 피고들이 쓴 플랫폼도 Meta라고 판단했다."
+          },
+          {
+            "t": "p",
+            "x": "법원은 “유명세는 결코 공짜로 오지 않는다... 신청인/원고의 동의나 허락 없이는 누구도 신청인/원고의 이름과 사진을 오용하거나 사용할 정당한 권리가 없다”고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "신원 미상의 피고들은 Prabhu의 동의 없이 그의 식별 특징을 담은 AI-generated·합성·조작 이미지·영상·음성 등을 제작·게시·업로드·유포할 수 없게 됐다. 법원은 Meta에도 최종 심리에서 손해배상액을 따질 수 있도록 배우의 이름·이미지·사진이 쓰인 모든 미디어 내역을 보존하라고 명령했다."
+          },
+          {
+            "t": "p",
+            "x": "피신청인들의 통지 회신 기일은 2027년 1월 7일이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "OpenAI, Anthropic say they\nprompted US encryption warning",
-          "body": "OpenAI and Anthropic said their unreleased models found weaknesses in data-protecting systems and alerted the NSA.",
-          "mini_headline": "Labs behind crypto warning",
+          "headline": "Madras High Court shields\nactor Prabhu's AI likeness",
+          "body": "The Madras High Court's interim order bars unauthorized AI content using actor G. Prabhu's likeness and voice.",
+          "mini_headline": "Court shields Prabhu's likeness",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-                "cap": "A smartphone displaying the logos of OpenAI and Anthropic"
+                "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+                "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors."
               },
               {
                 "t": "p",
-                "x": "OpenAI and Anthropic have said they were responsible for discoveries that prompted the US National Security Agency (NSA) to issue a warning about encryption. In a joint statement, the two firms said they separately identified weaknesses in some of the systems that protect sensitive data, which the NSA said could pose \"a significant threat\" to online security, though it stressed there was no \"immediate and widespread threat\"."
+                "x": "The Madras High Court has granted an interim injunction to actor Ganesan Prabhu, restraining the unauthorised use of his name, photographs, likeness and voice in AI-generated, synthetic or manipulated content."
               },
               {
                 "t": "p",
-                "x": "The firms did not reveal how existing encryption could be undermined, but said the weaknesses, which are in the underlying mathematics and have always existed, were discovered while testing unreleased AI models. They said they strongly supported the NSA's call to accelerate migration to post-quantum cryptography, are bringing their own migration forward to the first half of 2027, and have tightened security around their most capable models."
+                "x": "Justice P.B. Balaji passed the order on December 4 in a suit filed by Prabhu against Meta Platforms and four others. Prabhu alleged that his identity was being misused and commercially exploited through AI-generated images and other content."
               },
               {
                 "t": "p",
-                "x": "Downing Street said there was \"no imminent risk\", and Prime Minister Andy Burnham said \"we all need to be concerned\" about the speed of AI development but not \"alarmed\"."
+                "x": "The Court observed that Prabhu had prima facie demonstrated that artificial intelligence was being used to commercially exploit his images for the private business interests of various parties, and that Meta was the platform being used by the John Doe defendants."
+              },
+              {
+                "t": "p",
+                "x": "“Publicity never comes free... Without any consent or authorisation from the applicant/plaintiff, nobody has any legitimate right to misuse or even use the name and photographs of the applicant/plaintiff,” the Court observed."
+              },
+              {
+                "t": "p",
+                "x": "The court restrained the unidentified defendants from creating, publishing, uploading or circulating AI-generated, synthetic or manipulated images, videos, audio or other content using Prabhu's identifying attributes without his consent. It directed Meta to maintain accounts of all media using the actor's name, image or photographs, to assist in adjudicating compensation at the final hearing."
+              },
+              {
+                "t": "p",
+                "x": "Notice to the respondents has been made returnable on January 7, 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "OpenAI 등 두 회사\n\"美 암호 경고 촉발\"",
-          "body": "OpenAI·Anthropic은 미공개 모델로 찾은 약점을 NSA에 알렸다고 했다.",
-          "mini_headline": "암호 경고 뒤에 AI 기업",
+          "headline": "Madras 고법, 배우\nPrabhu AI도용 차단",
+          "body": "Madras 고법이 G. Prabhu 얼굴·목소리 무단 AI 이용을 임시로 막았다.",
+          "mini_headline": "Madras 법원, Prabhu 초상 보호",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-                "cap": "OpenAI와 Anthropic 로고가 표시된 스마트폰"
+                "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+                "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors. 사건"
               },
               {
                 "t": "p",
-                "x": "OpenAI와 Anthropic은 미국 국가안보국(NSA)의 암호화 경고가 자신들의 발견에서 비롯됐다고 밝혔다. 두 회사는 공동성명에서 민감한 데이터를 지키는 일부 시스템의 약점을 각자 따로 찾아냈다고 했다. NSA는 이 약점이 온라인 보안에 \"중대한 위협\"이 될 수 있다면서도 \"즉각적이고 광범위한 위협\"은 없다고 강조했다."
+                "x": "Madras High Court(마드라스 고등법원)가 배우 Ganesan Prabhu에게 임시 금지명령을 내려, AI-generated(AI 생성)·합성·조작 콘텐츠에 그의 이름·사진·초상·목소리를 무단으로 쓰는 것을 막았다."
               },
               {
                 "t": "p",
-                "x": "두 회사는 기존 암호화를 어떻게 무력화할 수 있는지는 공개하지 않았다. 다만 약점은 기반 수학에 있으며 원래부터 존재했고, 미공개 AI 모델을 시험하다 발견했다고 설명했다. 양자내성암호 전환을 앞당기자는 NSA의 요구를 강력히 지지한다며, 자체 전환 시점을 2027년 상반기로 당기고 가장 강력한 모델의 보안도 강화했다고 밝혔다."
+                "x": "P.B. Balaji 판사는 Prabhu가 Meta Platforms와 다른 네 곳을 상대로 낸 소송에서 12월 4일 이 명령을 내렸다. Prabhu는 AI-generated 이미지 등으로 자신의 신원이 도용돼 상업적으로 쓰이고 있다고 주장했다."
               },
               {
                 "t": "p",
-                "x": "영국 총리실(Downing Street)은 \"임박한 위험은 없다\"고 했다. 앤디 버넘 총리는 AI 발전 속도를 두고 \"우리 모두 우려할 필요가 있다\"면서도 \"불안해할\" 일은 아니라고 말했다."
+                "x": "법원은 여러 당사자가 사적 영업 이익을 위해 인공지능으로 그의 이미지를 상업적으로 이용하고 있다는 점을 Prabhu가 일단(prima facie) 입증했다고 봤고, John Doe 피고들이 쓴 플랫폼도 Meta라고 판단했다."
+              },
+              {
+                "t": "p",
+                "x": "법원은 “유명세는 결코 공짜로 오지 않는다... 신청인/원고의 동의나 허락 없이는 누구도 신청인/원고의 이름과 사진을 오용하거나 사용할 정당한 권리가 없다”고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "신원 미상의 피고들은 Prabhu의 동의 없이 그의 식별 특징을 담은 AI-generated·합성·조작 이미지·영상·음성 등을 제작·게시·업로드·유포할 수 없게 됐다. 법원은 Meta에도 최종 심리에서 손해배상액을 따질 수 있도록 배우의 이름·이미지·사진이 쓰인 모든 미디어 내역을 보존하라고 명령했다."
+              },
+              {
+                "t": "p",
+                "x": "피신청인들의 통지 회신 기일은 2027년 1월 7일이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAIなど2社、\n米の暗号警告を促したと説明",
-          "body": "OpenAIとAnthropicは未公開モデルで見つけた弱点をNSAに伝えたと述べた。",
-          "mini_headline": "暗号警告の背後にAI企業",
+          "headline": "Madras高裁が俳優\nPrabhuのAI肖像を保護",
+          "body": "Madras高裁は仮処分で俳優G. Prabhuの肖像と声を使う無断AIコンテンツを禁じた。",
+          "mini_headline": "Madras高裁がPrabhuの肖像を保護",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-                "cap": "OpenAIとAnthropicのロゴを表示したスマートフォン"
+                "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+                "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors."
               },
               {
                 "t": "p",
-                "x": "OpenAIとAnthropicは、米国家安全保障局(NSA)が暗号化に関する警告を出すきっかけとなった発見は自社によるものだと明らかにした。両社は共同声明で、機密データを守る一部のシステムに弱点があることをそれぞれ独自に突き止めたと説明した。NSAはこの弱点がオンラインの安全に「重大な脅威」となり得るとする一方、「差し迫った広範な脅威」はないと強調した。"
+                "x": "Madras High Court(マドラス高裁)は俳優Ganesan Prabhu氏に仮差し止め命令を認め、AI-generated(AI生成)、合成または改変されたコンテンツで同氏の名前、写真、肖像、声を無断使用することを禁じた。"
               },
               {
                 "t": "p",
-                "x": "両社は既存の暗号化がどのように崩され得るかは明かさなかったが、弱点は基盤となる数学に存在し、以前から常にあったもので、未公開のAIモデルを試験する過程で見つかったと述べた。両社は耐量子暗号への移行を急ぐよう求めるNSAの呼びかけを強く支持するとし、自社の移行を2027年前半に前倒しするとともに、最も高性能なモデルの周辺のセキュリティを強化したと述べた。"
+                "x": "P.B. Balaji判事は12月4日、Prabhu氏がMeta Platformsほか四者を相手取って起こした訴訟でこの命令を出した。Prabhu氏は、AI-generated画像などのコンテンツによって自身の人格が不正に使われ、商業的に利用されていると訴えていた。"
               },
               {
                 "t": "p",
-                "x": "英首相官邸(Downing Street)は「差し迫ったリスクはない」とし、アンディ・バーナム首相はAI開発の速さについて「私たち全員が懸念する必要がある」が、「動揺する」必要はないと述べた。"
+                "x": "裁判所は、さまざまな当事者の私的な事業利益のために人工知能で自身の画像が商業的に利用されていることをPrabhu氏が一応(prima facie)立証したとし、John Doe被告らが使っていたプラットフォームはMetaだと指摘した。"
+              },
+              {
+                "t": "p",
+                "x": "「知名度は決してただでは手に入らない...申立人/原告の同意や許可なしに、申立人/原告の名前や写真を悪用し、あるいは使用する正当な権利は誰にもない」と裁判所は述べた。"
+              },
+              {
+                "t": "p",
+                "x": "裁判所は、身元不明の被告らに対し、Prabhu氏の同意なく同氏を識別できる特徴を用いたAI-generated、合成または改変された画像、動画、音声などのコンテンツを作成、公開、アップロード、拡散することを禁じた。また、最終審理での賠償額の判断に資するよう、俳優の名前、画像、写真を使ったすべてのメディアの記録を保持するようMetaに命じた。"
+              },
+              {
+                "t": "p",
+                "x": "被申立人への通知の回答期日は2027年1月7日とされた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI等两公司称\n其发现促成美加密警告",
-          "body": "OpenAI和Anthropic称其未发布模型发现数据保护系统漏洞，并已告知NSA。",
-          "mini_headline": "加密警告背后的AI公司",
+          "headline": "Madras高院保护\n演员Prabhu的AI肖像",
+          "body": "Madras高院发布临时禁令，禁止未经授权使用演员G. Prabhu肖像和声音的AI内容。",
+          "mini_headline": "法院保护Prabhu肖像",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-                "cap": "一部显示OpenAI和Anthropic标志的智能手机"
+                "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+                "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors."
               },
               {
                 "t": "p",
-                "x": "OpenAI和Anthropic表示，促使美国国家安全局（NSA）发布加密相关警告的发现出自它们之手。两家公司在联合声明中称，它们各自独立发现了部分保护敏感数据的系统存在弱点。NSA表示，这些弱点可能对网络安全构成“重大威胁”，但强调目前不存在“直接且广泛的威胁”。"
+                "x": "Madras High Court（马德拉斯高等法院）向演员Ganesan Prabhu颁发临时禁令，禁止在AI-generated（AI生成）、合成或篡改的内容中未经授权使用其姓名、照片、肖像和声音。"
               },
               {
                 "t": "p",
-                "x": "两家公司未透露现有加密可能如何被攻破，但表示这些弱点存在于底层数学之中，且一直存在，是在测试尚未发布的AI模型时发现的。两家公司称，它们坚决支持NSA加快向后量子密码迁移的呼吁，正将自身的迁移提前至2027年上半年，并已加强对其能力最强模型的安全防护。"
+                "x": "法官P.B. Balaji于12月4日在Prabhu起诉Meta Platforms及另外四方的诉讼中作出该裁定。Prabhu称，其身份正通过AI-generated图像及其他内容被滥用并被商业利用。"
               },
               {
                 "t": "p",
-                "x": "英国首相府（Downing Street）表示“没有迫在眉睫的风险”，首相安迪·伯纳姆则表示，对于AI的发展速度，“我们都需要关注”，但不必“惊慌”。"
+                "x": "法院认为，Prabhu已初步（prima facie）证明，人工智能正被用于为多方私人商业利益而商业利用其图像，且Meta是John Doe被告所使用的平台。"
+              },
+              {
+                "t": "p",
+                "x": "法院指出：“名气从来不是免费的……未经申请人/原告的任何同意或授权，任何人都无权滥用甚至使用申请人/原告的姓名和照片。”"
+              },
+              {
+                "t": "p",
+                "x": "法院禁止身份不明的被告未经Prabhu同意，利用其身份特征制作、发布、上传或传播AI-generated、合成或篡改的图像、视频、音频或其他内容。法院还责令Meta保存所有使用该演员姓名、图像或照片的媒体记录，以协助在最终听证时裁定赔偿。"
+              },
+              {
+                "t": "p",
+                "x": "对被申请人的通知回复期限定为2027年1月7日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "OpenAI y Anthropic dicen que\nmotivaron la alerta de cifrado",
-          "body": "OpenAI y Anthropic dijeron que sus modelos inéditos hallaron fallos en la protección de datos y avisaron a la NSA.",
-          "mini_headline": "Las empresas detrás de la alerta",
+          "headline": "El Madras High Court protege\nla imagen de Prabhu ante la AI",
+          "body": "Una orden provisional del Madras High Court veta contenido de AI no autorizado con la imagen y voz del actor G. Prabhu.",
+          "mini_headline": "Tribunal protege la imagen de Prabhu",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-                "cap": "Un teléfono inteligente con los logotipos de OpenAI y Anthropic"
+                "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+                "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors."
               },
               {
                 "t": "p",
-                "x": "OpenAI y Anthropic afirmaron que fueron responsables de los hallazgos que llevaron a la Agencia de Seguridad Nacional (NSA) de EE. UU. a emitir una advertencia sobre el cifrado. En un comunicado conjunto, las dos empresas dijeron que identificaron por separado debilidades en algunos de los sistemas que protegen datos sensibles, que según la NSA podrían suponer \"una amenaza significativa\" para la seguridad en línea, aunque subrayó que no existe una \"amenaza inmediata y generalizada\"."
+                "x": "El Madras High Court concedió una medida cautelar provisional al actor Ganesan Prabhu que prohíbe el uso no autorizado de su nombre, fotografías, imagen y voz en contenido AI-generated (generado con AI), sintético o manipulado."
               },
               {
                 "t": "p",
-                "x": "Las empresas no revelaron cómo podría vulnerarse el cifrado existente, pero dijeron que las debilidades, que están en las matemáticas subyacentes y siempre han existido, se descubrieron al probar modelos de IA no lanzados. Afirmaron que respaldan firmemente el llamado de la NSA a acelerar la migración a la criptografía poscuántica, que adelantan su propia migración al primer semestre de 2027 y que han reforzado la seguridad de sus modelos más capaces."
+                "x": "El juez P.B. Balaji dictó la orden el 4 de diciembre en una demanda presentada por Prabhu contra Meta Platforms y otros cuatro. Prabhu alegó que su identidad se estaba usando indebidamente y explotando con fines comerciales mediante imágenes AI-generated y otros contenidos."
               },
               {
                 "t": "p",
-                "x": "Downing Street dijo que no había \"ningún riesgo inminente\", y el primer ministro Andy Burnham dijo que \"todos debemos estar preocupados\" por la velocidad del desarrollo de la IA, pero no \"alarmados\"."
+                "x": "El tribunal observó que Prabhu había demostrado prima facie que se estaba usando inteligencia artificial para explotar comercialmente sus imágenes en beneficio de intereses empresariales privados de diversas partes, y que Meta era la plataforma utilizada por los demandados John Doe."
+              },
+              {
+                "t": "p",
+                "x": "“La notoriedad nunca sale gratis... Sin consentimiento ni autorización del solicitante/demandante, nadie tiene derecho legítimo a hacer un mal uso ni siquiera a usar el nombre y las fotografías del solicitante/demandante”, observó el tribunal."
+              },
+              {
+                "t": "p",
+                "x": "El tribunal prohibió a los demandados no identificados crear, publicar, subir o difundir imágenes, videos, audio u otros contenidos AI-generated, sintéticos o manipulados que usen los rasgos identificativos de Prabhu sin su consentimiento. Ordenó a Meta conservar registros de todo el material que use el nombre, la imagen o las fotografías del actor, para ayudar a determinar la indemnización en la audiencia final."
+              },
+              {
+                "t": "p",
+                "x": "La notificación a los demandados se fijó con respuesta para el 7 de enero de 2027."
               }
             ]
           }
@@ -407,109 +569,157 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "OpenAI 등 두 회사\n\"美 암호 경고 촉발\"",
-          "body": "OpenAI·Anthropic은 미공개 모델로 찾은 약점을 NSA에 알렸다고 했다.",
-          "mini_headline": "암호 경고 뒤에 AI 기업",
+          "headline": "Madras 고법, 배우\nPrabhu AI도용 차단",
+          "body": "Madras 고법이 G. Prabhu 얼굴·목소리 무단 AI 이용을 임시 금지했다.",
+          "mini_headline": "Madras 법원, Prabhu 초상 보호",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-                "cap": "OpenAI와 Anthropic 로고가 표시된 스마트폰"
+                "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+                "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors. 사건"
               },
               {
                 "t": "p",
-                "x": "OpenAI와 Anthropic은 미국 국가안보국(NSA)이 암호화 관련 경고를 내게 된 계기가 자신들의 발견이었다고 밝혔다. 두 회사는 공동성명에서 민감한 데이터를 보호하는 일부 시스템의 약점을 각자 따로 찾아냈다고 했다. NSA는 이 약점이 온라인 보안에 \"중대한 위협\"이 될 수 있다고 했지만, \"즉각적이고 광범위한 위협\"은 없다고 강조했다."
+                "x": "Madras High Court(마드라스 고등법원)는 배우 Ganesan Prabhu에게 임시 금지명령을 내려, AI-generated(AI 생성), 합성 또는 조작 콘텐츠에서 그의 이름·사진·초상·목소리를 무단으로 쓰지 못하게 했다."
               },
               {
                 "t": "p",
-                "x": "두 회사는 기존 암호화가 어떻게 무력화될 수 있는지는 공개하지 않았다. 다만 이 약점은 기반 수학에 있으며 늘 존재해 왔고, 미공개 AI 모델을 시험하던 중 발견됐다고 설명했다. 두 회사는 양자내성암호로의 전환을 앞당기자는 NSA의 요구를 강력히 지지한다며, 자체 전환 시점을 2027년 상반기로 앞당기고 가장 강력한 모델에 대한 보안도 강화했다고 밝혔다."
+                "x": "P.B. Balaji 판사는 Prabhu가 Meta Platforms와 다른 네 곳을 상대로 낸 소송에서 12월 4일 이 명령을 내렸다. Prabhu는 AI-generated 이미지 등 콘텐츠를 통해 자신의 신원이 도용되고 상업적으로 이용되고 있다고 주장했다."
               },
               {
                 "t": "p",
-                "x": "영국 총리실(Downing Street)은 \"임박한 위험은 없다\"고 했고, 앤디 버넘 총리는 AI 발전 속도에 대해 \"우리 모두 우려할 필요가 있다\"면서도 \"불안해할\" 일은 아니라고 말했다."
+                "x": "법원은 여러 당사자의 사적 영업 이익을 위해 인공지능으로 그의 이미지가 상업적으로 이용되고 있음을 Prabhu가 일단(prima facie) 입증했으며, John Doe 피고들이 이용한 플랫폼이 Meta라고 판단했다."
+              },
+              {
+                "t": "p",
+                "x": "법원은 “유명세는 결코 공짜로 오지 않는다... 신청인/원고의 동의나 허락 없이는 누구도 신청인/원고의 이름과 사진을 오용하거나 사용할 정당한 권리가 없다”고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "법원은 신원 미상의 피고들이 Prabhu의 동의 없이 그의 식별 특징을 이용한 AI-generated, 합성 또는 조작 이미지·영상·음성 등 콘텐츠를 제작·게시·업로드·유포하지 못하게 했다. 또 최종 심리에서 손해배상액 판단에 도움이 되도록 배우의 이름·이미지·사진을 사용한 모든 미디어 내역을 보존하라고 Meta에 명령했다."
+              },
+              {
+                "t": "p",
+                "x": "피신청인들에 대한 통지 회신 기일은 2027년 1월 7일로 정해졌다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAIなど2社、\n米の暗号警告を促したと説明",
-          "body": "OpenAIとAnthropicは未公開モデルで見つけた弱点をNSAに伝えたと述べた。",
-          "mini_headline": "暗号警告の背後にAI企業",
+          "headline": "Madras高裁が俳優\nPrabhuのAI肖像を保護",
+          "body": "Madras高裁は仮処分で俳優G. Prabhuの肖像と声を使う無断AIコンテンツを禁じた。",
+          "mini_headline": "Madras高裁がPrabhuの肖像を保護",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-                "cap": "OpenAIとAnthropicのロゴを表示したスマートフォン"
+                "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+                "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors."
               },
               {
                 "t": "p",
-                "x": "OpenAIとAnthropicは、米国家安全保障局(NSA)が暗号化に関する警告を出すきっかけとなった発見は自社によるものだと明らかにした。両社は共同声明で、機密データを守る一部のシステムに弱点があることをそれぞれ独自に突き止めたと説明した。NSAはこの弱点がオンラインの安全に「重大な脅威」となり得るとする一方、「差し迫った広範な脅威」はないと強調した。"
+                "x": "Madras High Court(マドラス高裁)は俳優Ganesan Prabhu氏に仮差し止め命令を認め、AI-generated(AI生成)、合成または改変されたコンテンツで同氏の名前、写真、肖像、声を無断使用することを禁じた。"
               },
               {
                 "t": "p",
-                "x": "両社は既存の暗号化がどのように崩され得るかは明かさなかったが、弱点は基盤となる数学に存在し、以前から常にあったもので、未公開のAIモデルを試験する過程で見つかったと述べた。両社は耐量子暗号への移行を急ぐよう求めるNSAの呼びかけを強く支持するとし、自社の移行を2027年前半に前倒しするとともに、最も高性能なモデルの周辺のセキュリティを強化したと述べた。"
+                "x": "P.B. Balaji判事は12月4日、Prabhu氏がMeta Platformsほか四者を相手取って起こした訴訟でこの命令を出した。Prabhu氏は、AI-generated画像などのコンテンツによって自身の人格が不正に使われ、商業的に利用されていると訴えていた。"
               },
               {
                 "t": "p",
-                "x": "英首相官邸(Downing Street)は「差し迫ったリスクはない」とし、アンディ・バーナム首相はAI開発の速さについて「私たち全員が懸念する必要がある」が、「動揺する」必要はないと述べた。"
+                "x": "裁判所は、さまざまな当事者の私的な事業利益のために人工知能で自身の画像が商業的に利用されていることをPrabhu氏が一応(prima facie)立証したとし、John Doe被告らが使っていたプラットフォームはMetaだと指摘した。"
+              },
+              {
+                "t": "p",
+                "x": "「知名度は決してただでは手に入らない...申立人/原告の同意や許可なしに、申立人/原告の名前や写真を悪用し、あるいは使用する正当な権利は誰にもない」と裁判所は述べた。"
+              },
+              {
+                "t": "p",
+                "x": "裁判所は、身元不明の被告らに対し、Prabhu氏の同意なく同氏を識別できる特徴を用いたAI-generated、合成または改変された画像、動画、音声などのコンテンツを作成、公開、アップロード、拡散することを禁じた。また、最終審理での賠償額の判断に資するよう、俳優の名前、画像、写真を使ったすべてのメディアの記録を保持するようMetaに命じた。"
+              },
+              {
+                "t": "p",
+                "x": "被申立人への通知の回答期日は2027年1月7日とされた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI等两公司称\n其发现促成美加密警告",
-          "body": "OpenAI和Anthropic称其未发布模型发现数据保护系统漏洞，并已告知NSA。",
-          "mini_headline": "加密警告背后的AI公司",
+          "headline": "Madras高院保护\n演员Prabhu的AI肖像",
+          "body": "Madras高院发布临时禁令，禁止未经授权使用演员G. Prabhu肖像和声音的AI内容。",
+          "mini_headline": "法院保护Prabhu肖像",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-                "cap": "一部显示OpenAI和Anthropic标志的智能手机"
+                "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+                "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors."
               },
               {
                 "t": "p",
-                "x": "OpenAI和Anthropic表示，促使美国国家安全局（NSA）发布加密相关警告的发现出自它们之手。两家公司在联合声明中称，它们各自独立发现了部分保护敏感数据的系统存在弱点。NSA表示，这些弱点可能对网络安全构成“重大威胁”，但强调目前不存在“直接且广泛的威胁”。"
+                "x": "Madras High Court（马德拉斯高等法院）向演员Ganesan Prabhu颁发临时禁令，禁止在AI-generated（AI生成）、合成或篡改的内容中未经授权使用其姓名、照片、肖像和声音。"
               },
               {
                 "t": "p",
-                "x": "两家公司未透露现有加密可能如何被攻破，但表示这些弱点存在于底层数学之中，且一直存在，是在测试尚未发布的AI模型时发现的。两家公司称，它们坚决支持NSA加快向后量子密码迁移的呼吁，正将自身的迁移提前至2027年上半年，并已加强对其能力最强模型的安全防护。"
+                "x": "法官P.B. Balaji于12月4日在Prabhu起诉Meta Platforms及另外四方的诉讼中作出该裁定。Prabhu称，其身份正通过AI-generated图像及其他内容被滥用并被商业利用。"
               },
               {
                 "t": "p",
-                "x": "英国首相府（Downing Street）表示“没有迫在眉睫的风险”，首相安迪·伯纳姆则表示，对于AI的发展速度，“我们都需要关注”，但不必“惊慌”。"
+                "x": "法院认为，Prabhu已初步（prima facie）证明，人工智能正被用于为多方私人商业利益而商业利用其图像，且Meta是John Doe被告所使用的平台。"
+              },
+              {
+                "t": "p",
+                "x": "法院指出：“名气从来不是免费的……未经申请人/原告的任何同意或授权，任何人都无权滥用甚至使用申请人/原告的姓名和照片。”"
+              },
+              {
+                "t": "p",
+                "x": "法院禁止身份不明的被告未经Prabhu同意，利用其身份特征制作、发布、上传或传播AI-generated、合成或篡改的图像、视频、音频或其他内容。法院还责令Meta保存所有使用该演员姓名、图像或照片的媒体记录，以协助在最终听证时裁定赔偿。"
+              },
+              {
+                "t": "p",
+                "x": "对被申请人的通知回复期限定为2027年1月7日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "OpenAI y Anthropic dicen que\nmotivaron la alerta de cifrado",
-          "body": "OpenAI y Anthropic dijeron que sus modelos inéditos hallaron fallos en la protección de datos y avisaron a la NSA.",
-          "mini_headline": "Las empresas detrás de la alerta",
+          "headline": "El Madras High Court protege\nla imagen de Prabhu ante la AI",
+          "body": "Una orden provisional del Madras High Court veta contenido de AI no autorizado con la imagen y voz del actor G. Prabhu.",
+          "mini_headline": "Tribunal protege la imagen de Prabhu",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-                "cap": "Un teléfono inteligente con los logotipos de OpenAI y Anthropic"
+                "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+                "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors."
               },
               {
                 "t": "p",
-                "x": "OpenAI y Anthropic afirmaron que fueron responsables de los hallazgos que llevaron a la Agencia de Seguridad Nacional (NSA) de EE. UU. a emitir una advertencia sobre el cifrado. En un comunicado conjunto, las dos empresas dijeron que identificaron por separado debilidades en algunos de los sistemas que protegen datos sensibles, que según la NSA podrían suponer \"una amenaza significativa\" para la seguridad en línea, aunque subrayó que no existe una \"amenaza inmediata y generalizada\"."
+                "x": "El Madras High Court concedió una medida cautelar provisional al actor Ganesan Prabhu que prohíbe el uso no autorizado de su nombre, fotografías, imagen y voz en contenido AI-generated (generado con AI), sintético o manipulado."
               },
               {
                 "t": "p",
-                "x": "Las empresas no revelaron cómo podría vulnerarse el cifrado existente, pero dijeron que las debilidades, que están en las matemáticas subyacentes y siempre han existido, se descubrieron al probar modelos de IA no lanzados. Afirmaron que respaldan firmemente el llamado de la NSA a acelerar la migración a la criptografía poscuántica, que adelantan su propia migración al primer semestre de 2027 y que han reforzado la seguridad de sus modelos más capaces."
+                "x": "El juez P.B. Balaji dictó la orden el 4 de diciembre en una demanda presentada por Prabhu contra Meta Platforms y otros cuatro. Prabhu alegó que su identidad se estaba usando indebidamente y explotando con fines comerciales mediante imágenes AI-generated y otros contenidos."
               },
               {
                 "t": "p",
-                "x": "Downing Street dijo que no había \"ningún riesgo inminente\", y el primer ministro Andy Burnham dijo que \"todos debemos estar preocupados\" por la velocidad del desarrollo de la IA, pero no \"alarmados\"."
+                "x": "El tribunal observó que Prabhu había demostrado prima facie que se estaba usando inteligencia artificial para explotar comercialmente sus imágenes en beneficio de intereses empresariales privados de diversas partes, y que Meta era la plataforma utilizada por los demandados John Doe."
+              },
+              {
+                "t": "p",
+                "x": "“La notoriedad nunca sale gratis... Sin consentimiento ni autorización del solicitante/demandante, nadie tiene derecho legítimo a hacer un mal uso ni siquiera a usar el nombre y las fotografías del solicitante/demandante”, observó el tribunal."
+              },
+              {
+                "t": "p",
+                "x": "El tribunal prohibió a los demandados no identificados crear, publicar, subir o difundir imágenes, videos, audio u otros contenidos AI-generated, sintéticos o manipulados que usen los rasgos identificativos de Prabhu sin su consentimiento. Ordenó a Meta conservar registros de todo el material que use el nombre, la imagen o las fotografías del actor, para ayudar a determinar la indemnización en la audiencia final."
+              },
+              {
+                "t": "p",
+                "x": "La notificación a los demandados se fijó con respuesta para el 7 de enero de 2027."
               }
             ]
           }
@@ -517,241 +727,401 @@
       }
     },
     {
-      "id": "nvidia-taiwan-export-review",
-      "source_lang": "en",
+      "id": "univ-genai-cosubscription-fund",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Nvidia, 대만 출하분\n수출규정 준수 점검",
-      "body": "Nvidia는 대만 출하분이 美 수출규정을 지켰는지 재점검한다고 SEC에 밝혔다.",
-      "mini_headline": "Nvidia 대만 출하 점검",
+      "headline": "대학생 생성형 AI\n200억 들여 공동구독",
+      "body": "교육부가 내년 3월부터 약 200억원으로 대학생 생성형 AI 공동구독을 지원한다.",
+      "mini_headline": "대학생 AI 공동구독",
       "tool": "Politics",
-      "source": "Taipei Times",
-      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261206000075",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "p",
-            "x": "Nvidia Corp는 대만에서 이뤄진 일부 제품 출하가 미국 법을 지켰는지 재평가하고 있다고 밝혔다. 미국의 수출 제한에도 자사 최첨단 AI 칩이 어떻게 중국에 들어갔는지를 두고 감시가 거세지는 가운데 나온 발표다. Nvidia는 규제 당국에 낸 서류에서 내부 통제의 \"중대한 결함\"을 확인해 분기 재무 보고서 발표를 미룬다고 했다."
-          },
-          {
             "t": "img",
-            "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-            "cap": "사진: Reuters"
+            "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+            "cap": "최은옥 교육부 장관 직무대행이 2일 국회에서 열린 교육위원회 전체회의에서 위원 질의에 답하고 있다. 연합뉴스"
           },
           {
             "t": "p",
-            "x": "Bloomberg News는 지난달 Gigabyte Technology Co로 추적된 GB300 NVL72 랙 등 Blackwell 반도체가 상하이의 한 데이터센터에 설치됐다고 보도했다. Gigabyte는 이 랙을 대만 수출 허가를 받아 말레이시아 고객에게 출하했다고 밝혔다. 대만 경제부는 첨단 칩 수출 통제를 넓히는 방안을 검토 중이라고 했다. Nvidia는 10월 25일로 끝난 3개월 동안 대만에 본사를 둔 고객에게서 303억 달러의 매출을 올렸다고 보고했다."
+            "x": "정부가 내년 3월 신학기부터 대학생이 개인 비용 부담 없이 생성형 인공지능(AI) 유료 버전을 학업과 연구에 활용하도록 지원한다. 신설 미래대응기금에서 약 200억원을 투입해 대학 공동구독 체계를 구축한다."
+          },
+          {
+            "t": "p",
+            "x": "고급 AI 기능 이용에 유료 구독이 필수로 자리 잡으면서 학생의 경제 여건이나 대학 재정력에 따라 벌어지는 AI 활용 격차를 줄이기 위해서다. 다수 대학이 참여하는 협의체(컨소시엄)의 '규모의 경제'로 공급자 중심의 해외 AI 구독 시장을 수요자 중심으로 전환해 단가를 낮추는 효과도 노린다."
+          },
+          {
+            "t": "p",
+            "x": "교육부는 6일 이 같은 내용의 '대학생 AI 공동구독 지원 사업' 추진 계획을 밝혔다. 내년 국고 199억6000만원을 마중물로 대학 매칭비를 더해 참여 대학 학부·석박사 과정 재학생에게 유료 생성형 AI 구독을 지원한다."
+          },
+          {
+            "t": "p",
+            "x": "최초 계약 사용량을 초과하는 추가 비용은 대학이 부담한다. 현장의 지원 편차와 높은 수요도 확인됐다. 교육부가 지난달 4~13일 전국 대학을 조사(203개교 응답)한 결과, 자체적으로 AI 구독을 지원하는 대학은 146개교(1교당 1억3300만원 규모)였다. 지원 규모는 국공립대·4년제 사립대·전문대 순으로 컸고 수도권이 비수도권보다 앞섰다. 공동구독 사업 참여 희망 대학은 167개교에 달했다."
+          },
+          {
+            "t": "p",
+            "x": "교육부는 지방 소규모 사립대 등 여건이 어려운 대학일수록 국고 지원을 늘리고 분담금을 낮출 방침이다. 지원 대상은 일반대학·교육대학·전문대학·산업대학이며 원격대학·기술대학·각종학교·경영위기대학·기관평가인증 미인증 대학은 제외된다. 이달 중 한국사학진흥재단 공고로 신청받아 대학별 지원 규모와 컨소시엄을 확정하고, 내년 1~2월 공동구독 협상단이 AI 서비스업체와 대표계약을 체결한 뒤 3월부터 서비스를 개시한다."
+          },
+          {
+            "t": "p",
+            "x": "최은옥 교육부 장관 직무대행은 “이번 사업을 통해 대학생 간 AI 활용 격차로 인한 교육 불평등을 최소화하고, 공동구독을 통해 AI 구독비용을 크게 절감할 수 있을 것으로 기대한다”고 말했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Nvidia reviews Taiwan chip\nshipments for export rules",
-          "body": "Nvidia told the SEC it is re-checking Taiwan shipments of controlled products for compliance with US export rules.",
-          "mini_headline": "Nvidia Taiwan shipment review",
+        "ko": {
+          "headline": "대학생 생성형 AI\n200억 들여 공동구독",
+          "body": "교육부가 내년 3월부터 약 200억원으로 대학생 생성형 AI 공동구독을 지원한다.",
+          "mini_headline": "대학생 AI 공동구독",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Nvidia Corp said it is re-evaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced AI chips reached China despite US export restrictions. In a regulatory filing, Nvidia said it was delaying its quarterly financial report after identifying \"material weaknesses\" in its internal controls."
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-                "cap": "Photo: Reuters"
+                "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+                "cap": "최은옥 교육부 장관 직무대행이 2일 국회에서 열린 교육위원회 전체회의에서 위원 질의에 답하고 있다. 연합뉴스"
               },
               {
                 "t": "p",
-                "x": "Bloomberg News reported last month that Blackwell semiconductors, including a GB300 NVL72 rack it traced to Gigabyte Technology Co, were installed in a Shanghai data center. Gigabyte said the rack was shipped to a Malaysian customer with a Taiwan export license. Taiwan's Ministry of Economic Affairs said it is considering expanding export controls on advanced chips. Nvidia reported US$30.3 billion in revenue from Taiwan-headquartered customers in the three months ending Oct. 25."
+                "x": "정부가 내년 3월 신학기부터 대학생이 개인 비용 부담 없이 생성형 인공지능(AI) 유료 버전을 학업과 연구에 활용하도록 지원한다. 신설 미래대응기금에서 약 200억원을 투입해 대학 공동구독 체계를 구축한다."
+              },
+              {
+                "t": "p",
+                "x": "고급 AI 기능 이용에 유료 구독이 필수로 자리 잡으면서 학생의 경제 여건이나 대학 재정력에 따라 벌어지는 AI 활용 격차를 줄이기 위해서다. 다수 대학이 참여하는 협의체(컨소시엄)의 '규모의 경제'로 공급자 중심의 해외 AI 구독 시장을 수요자 중심으로 전환해 단가를 낮추는 효과도 노린다."
+              },
+              {
+                "t": "p",
+                "x": "교육부는 6일 이 같은 내용의 '대학생 AI 공동구독 지원 사업' 추진 계획을 밝혔다. 내년 국고 199억6000만원을 마중물로 대학 매칭비를 더해 참여 대학 학부·석박사 과정 재학생에게 유료 생성형 AI 구독을 지원한다."
+              },
+              {
+                "t": "p",
+                "x": "최초 계약 사용량을 초과하는 추가 비용은 대학이 부담한다. 현장의 지원 편차와 높은 수요도 확인됐다. 교육부가 지난달 4~13일 전국 대학을 조사(203개교 응답)한 결과, 자체적으로 AI 구독을 지원하는 대학은 146개교(1교당 1억3300만원 규모)였다. 지원 규모는 국공립대·4년제 사립대·전문대 순으로 컸고 수도권이 비수도권보다 앞섰다. 공동구독 사업 참여 희망 대학은 167개교에 달했다."
+              },
+              {
+                "t": "p",
+                "x": "교육부는 지방 소규모 사립대 등 여건이 어려운 대학일수록 국고 지원을 늘리고 분담금을 낮출 방침이다. 지원 대상은 일반대학·교육대학·전문대학·산업대학이며 원격대학·기술대학·각종학교·경영위기대학·기관평가인증 미인증 대학은 제외된다. 이달 중 한국사학진흥재단 공고로 신청받아 대학별 지원 규모와 컨소시엄을 확정하고, 내년 1~2월 공동구독 협상단이 AI 서비스업체와 대표계약을 체결한 뒤 3월부터 서비스를 개시한다."
+              },
+              {
+                "t": "p",
+                "x": "최은옥 교육부 장관 직무대행은 “이번 사업을 통해 대학생 간 AI 활용 격차로 인한 교육 불평등을 최소화하고, 공동구독을 통해 AI 구독비용을 크게 절감할 수 있을 것으로 기대한다”고 말했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Nvidia, 대만 출하분\n수출규정 준수 점검",
-          "body": "Nvidia는 대만 출하분이 美 수출규정을 지켰는지 재점검한다고 SEC에 밝혔다.",
-          "mini_headline": "Nvidia 대만 출하 점검",
+        "en": {
+          "headline": "Students get generative AI\nvia 200억 joint subscription",
+          "body": "The Education Ministry will spend about 200억원 on shared generative AI subscriptions for students from March next year.",
+          "mini_headline": "Joint AI subscriptions for students",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Nvidia Corp는 대만에서 이뤄진 일부 제품 출하가 미국 법을 지켰는지 재평가하고 있다고 밝혔다. 미국의 수출 제한에도 자사 최첨단 AI 칩이 어떻게 중국에 들어갔는지를 두고 감시가 거세지는 가운데 나온 발표다. Nvidia는 규제 당국에 낸 서류에서 내부 통제의 \"중대한 결함\"을 확인해 분기 재무 보고서 발표를 미룬다고 했다."
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-                "cap": "사진: Reuters"
+                "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+                "cap": "Choi Eun-ok, acting Minister of Education, answers lawmakers' questions at a plenary meeting of the Education Committee at the National Assembly on the 2nd. Yonhap News"
               },
               {
                 "t": "p",
-                "x": "Bloomberg News는 지난달 Gigabyte Technology Co로 추적된 GB300 NVL72 랙 등 Blackwell 반도체가 상하이의 한 데이터센터에 설치됐다고 보도했다. Gigabyte는 이 랙을 대만 수출 허가를 받아 말레이시아 고객에게 출하했다고 밝혔다. 대만 경제부는 첨단 칩 수출 통제를 넓히는 방안을 검토 중이라고 했다. Nvidia는 10월 25일로 끝난 3개월 동안 대만에 본사를 둔 고객에게서 303억 달러의 매출을 올렸다고 보고했다."
+                "x": "Starting with the new semester in March next year, the government will help university students use paid versions of generative artificial intelligence (AI) for study and research at no personal cost. It will put about 200억원 from the newly created Future Response Fund into building a joint university subscription system."
+              },
+              {
+                "t": "p",
+                "x": "The aim is to narrow the gap in AI use that opens up depending on students' finances or universities' budgets, as paid subscriptions have become essential for advanced AI features. Through the 'economies of scale' of a consortium of many universities, the plan also aims to turn the supplier-driven overseas AI subscription market into a buyer-driven one and lower unit prices."
+              },
+              {
+                "t": "p",
+                "x": "The Ministry of Education announced the plan for the 'University Student AI Joint Subscription Support Project' on the 6th. Using 199억6000만원 in state funds next year as seed money, plus matching funds from universities, it will support paid generative AI subscriptions for undergraduate, master's and doctoral students at participating universities."
+              },
+              {
+                "t": "p",
+                "x": "Universities will bear any additional costs beyond the initially contracted usage. Uneven support on the ground and high demand were also confirmed. In a ministry survey of universities nationwide from the 4th to the 13th of last month (203 schools responding), 146 schools were already supporting AI subscriptions on their own (about 1억3300만원 per 1 school). Support was largest at national and public universities, followed by 4-year private universities and then junior colleges, and was higher in the capital region than outside it. 167 schools said they wanted to join the joint subscription project."
+              },
+              {
+                "t": "p",
+                "x": "The ministry plans to raise state support and lower cost shares for universities in tougher circumstances, such as small private universities outside the capital. Eligible are general universities, universities of education, junior colleges and industrial universities; distance universities, technical colleges, miscellaneous schools, financially distressed universities and those without institutional accreditation are excluded. Applications will be taken this month through a notice by the Korea Foundation for the Promotion of Private School to finalize support levels and consortiums for each university; in January to February next year a joint subscription negotiating team will sign a master contract with AI service providers, and service will start in March."
+              },
+              {
+                "t": "p",
+                "x": "“Through this project, we expect to minimize educational inequality caused by gaps in AI use among university students, and to greatly cut AI subscription costs through joint subscription,” said Choi Eun-ok, acting Minister of Education."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Nvidia、台湾出荷分を\n輸出規制で再点検",
-          "body": "NvidiaはSECに、台湾での規制品出荷が米輸出規則に沿うか再確認中と報告した。",
-          "mini_headline": "Nvidia、台湾出荷を点検",
+          "headline": "大学生の生成AI\n200억で共同サブスク",
+          "body": "教育部は来年3月から約200억원で大学生の生成AI共同サブスクを支援する。",
+          "mini_headline": "大学生AI共同サブスク",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Nvidia Corpは、台湾での一部製品の出荷が米国法に準拠しているか再評価していると明らかにした。米国の輸出規制にもかかわらず同社の最先端AIチップがどのように中国に渡ったのかをめぐり、同社への監視の目が強まっている。Nvidiaは規制当局への提出書類で、内部統制に「重大な欠陥」を確認したため四半期決算報告を延期すると述べた。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-                "cap": "写真：Reuters"
+                "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+                "cap": "チェ・ウンオク(최은옥)教育部長官職務代行が2日、国会で開かれた教育委員会全体会議で委員の質疑に答えている。聯合ニュース"
               },
               {
                 "t": "p",
-                "x": "Bloomberg Newsは先月、Gigabyte Technology Coにたどり着いたGB300 NVL72ラックを含むBlackwell半導体が、上海のデータセンターに設置されていたと報じた。Gigabyteは、このラックは台湾の輸出許可を得てマレーシアの顧客に出荷されたと説明した。台湾の経済部は、先端チップの輸出規制の拡大を検討していると述べた。Nvidiaは、10月25日までの3カ月間に台湾に本社を置く顧客から303億ドルの売上高を計上したと報告した。"
+                "x": "政府は来年3月の新学期から、大学生が個人負担なしで生成人工知能(AI)の有料版を学業や研究に活用できるよう支援する。新設の未来対応基金から約200억원を投じ、大学の共同サブスク体制を構築する。"
+              },
+              {
+                "t": "p",
+                "x": "高度なAI機能の利用に有料サブスクが欠かせなくなるなか、学生の経済状況や大学の財政力によって生じるAI活用格差を縮めるためだ。多数の大学が参加する協議体(コンソーシアム)の「規模の経済」によって、供給者中心の海外AIサブスク市場を需要者中心に転換し、単価を下げる効果も狙う。"
+              },
+              {
+                "t": "p",
+                "x": "教育部は6日、こうした内容の「大学生AI共同サブスク支援事業」の推進計画を明らかにした。来年の国費199억6000만원を呼び水に大学のマッチング資金を加え、参加大学の学部・修士・博士課程の在学生に有料生成AIサブスクを支援する。"
+              },
+              {
+                "t": "p",
+                "x": "当初の契約使用量を超える追加費用は大学が負担する。現場の支援のばらつきと高い需要も確認された。教育部が先月4～13日に全国の大学を調査(203校回答)した結果、独自にAIサブスクを支援している大学は146校(1校あたり1억3300만원規模)だった。支援規模は国公立大・4年制私立大・専門大の順に大きく、首都圏が非首都圏を上回った。共同サブスク事業への参加を希望する大学は167校に上った。"
+              },
+              {
+                "t": "p",
+                "x": "教育部は、地方の小規模私立大など条件の厳しい大学ほど国費支援を増やし、分担金を下げる方針だ。支援対象は一般大学・教育大学・専門大学・産業大学で、遠隔大学・技術大学・各種学校・経営危機大学・機関評価認証の未認証大学は除外される。今月中に韓国私学振興財団の公告で申請を受け付けて大学別の支援規模とコンソーシアムを確定し、来年1～2月に共同サブスク交渉団がAIサービス事業者と代表契約を結んだ後、3月からサービスを開始する。"
+              },
+              {
+                "t": "p",
+                "x": "チェ・ウンオク教育部長官職務代行は「今回の事業を通じて大学生間のAI活用格差による教育の不平等を最小化し、共同サブスクによってAIサブスク費用を大きく削減できると期待している」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Nvidia审查台湾出货\n是否符合出口规定",
-          "body": "Nvidia向SEC表示，正重新核查在台湾出货的受管制产品是否符合美国出口规定。",
-          "mini_headline": "Nvidia核查台湾出货",
+          "headline": "大学生生成式AI\n投入200억共同订阅",
+          "body": "教育部将从明年3月起投入约200억원，支持大学生共同订阅生成式AI。",
+          "mini_headline": "大学生AI共同订阅",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Nvidia Corp表示，正在重新评估在台湾的部分产品出货是否符合美国法律。目前，外界围绕其最先进的AI芯片如何在美国出口限制下流入中国的审视日益加强。Nvidia在一份监管文件中表示，由于发现内部控制存在“重大缺陷”，将推迟发布季度财报。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-                "cap": "图片：Reuters"
+                "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+                "cap": "教育部长官职务代理 최은옥 2日在国会教育委员会全体会议上回答委员提问。韩联社"
               },
               {
                 "t": "p",
-                "x": "Bloomberg News上月报道，包括一台被追溯至Gigabyte Technology Co的GB300 NVL72机架在内的Blackwell半导体，被安装在上海一处数据中心。Gigabyte表示，该机架凭台湾出口许可证运往一家马来西亚客户。台湾经济部表示，正考虑扩大对先进芯片的出口管制。Nvidia报告称，在截至10月25日的三个月里，来自总部位于台湾的客户的收入为303亿美元。"
+                "x": "政府将从明年3月新学期起，支持大学生在无需个人承担费用的情况下，将生成式人工智能（AI）付费版用于学业和研究。政府将从新设立的未来应对基金中投入约200억원，构建大学共同订阅体系。"
+              },
+              {
+                "t": "p",
+                "x": "随着付费订阅成为使用高级AI功能的必需，此举旨在缩小因学生经济条件或大学财力不同而产生的AI使用差距。政府还希望借助多所大学参与的联合体的“规模经济”，将以供应方为中心的海外AI订阅市场转变为以需求方为中心，从而压低单价。"
+              },
+              {
+                "t": "p",
+                "x": "教育部6日公布了“大学生AI共同订阅支援项目”推进计划。明年将以199억6000만원国库资金为引子，加上大学配套资金，为参与大学的本科及硕博在读学生提供付费生成式AI订阅支援。"
+              },
+              {
+                "t": "p",
+                "x": "超出最初合同使用量的额外费用由大学承担。调查还显示各校支援水平参差不齐，需求旺盛。教育部上月4～13日对全国大学进行调查（203所回复），结果显示自行支援AI订阅的大学有146所（每1所约1억3300만원）。支援规模依次为国公立大学、4年制私立大学、专科大学，首都圈高于非首都圈。希望参与共同订阅项目的大学达167所。"
+              },
+              {
+                "t": "p",
+                "x": "教育部计划对地方小规模私立大学等条件困难的大学加大国库支援、降低分摊金。支援对象为普通大学、教育大学、专科大学和产业大学，远程大学、技术大学、各类学校、经营危机大学及未通过机构评估认证的大学除外。本月内将通过韩国私学振兴财团发布公告受理申请，确定各校支援规模和联合体；明年1～2月由共同订阅谈判团与AI服务企业签订代表合同，3月起开通服务。"
+              },
+              {
+                "t": "p",
+                "x": "教育部长官职务代理 최은옥 表示：“希望通过此次项目，将大学生之间AI使用差距造成的教育不平等降至最低，并通过共同订阅大幅降低AI订阅费用。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Nvidia revisa envíos en Taiwán\npor las normas de exportación",
-          "body": "Nvidia informó a la SEC que revisa si sus envíos controlados en Taiwán cumplen las normas de exportación de EE. UU.",
-          "mini_headline": "Nvidia revisa envíos en Taiwán",
+          "headline": "Universitarios con AI generativa\npor suscripción conjunta de 200억",
+          "body": "Educación destinará unos 200억원 desde marzo a suscripciones conjuntas de AI generativa para universitarios.",
+          "mini_headline": "Suscripción conjunta de AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Nvidia Corp dijo que está reevaluando algunos envíos de productos en Taiwán para verificar que cumplen la ley de EE. UU., mientras el fabricante de chips afronta un escrutinio creciente sobre cómo sus chips de IA más avanzados llegaron a China pese a las restricciones de exportación estadounidenses. En un documento regulatorio, Nvidia dijo que retrasaba su informe financiero trimestral tras identificar \"debilidades materiales\" en sus controles internos."
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-                "cap": "Foto: Reuters"
+                "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+                "cap": "Choi Eun-ok, ministra interina de Educación, responde a preguntas de los legisladores en una sesión plenaria del Comité de Educación de la Asamblea Nacional el día 2. Yonhap News"
               },
               {
                 "t": "p",
-                "x": "Bloomberg News informó el mes pasado que semiconductores Blackwell, incluido un rack GB300 NVL72 que rastreó hasta Gigabyte Technology Co, estaban instalados en un centro de datos de Shanghái. Gigabyte dijo que el rack se envió a un cliente de Malasia con una licencia de exportación de Taiwán. El Ministerio de Asuntos Económicos de Taiwán dijo que estudia ampliar los controles de exportación de chips avanzados. Nvidia registró ingresos de 30.300 millones de dólares procedentes de clientes con sede en Taiwán en los tres meses terminados el 25 de octubre."
+                "x": "A partir del nuevo semestre de marzo del próximo año, el gobierno ayudará a los universitarios a usar versiones de pago de inteligencia artificial (AI) generativa para estudiar e investigar sin costo personal. Destinará unos 200억원 del recién creado Fondo de Respuesta al Futuro a construir un sistema de suscripción conjunta universitaria."
+              },
+              {
+                "t": "p",
+                "x": "El objetivo es reducir la brecha en el uso de AI que surge según la situación económica de los estudiantes o la capacidad financiera de las universidades, ahora que la suscripción de pago se ha vuelto imprescindible para las funciones avanzadas de AI. Con las 'economías de escala' de un consorcio de muchas universidades, también busca convertir el mercado extranjero de suscripciones de AI, centrado en los proveedores, en uno centrado en los usuarios y bajar los precios unitarios."
+              },
+              {
+                "t": "p",
+                "x": "El Ministerio de Educación presentó el día 6 el plan del 'Proyecto de apoyo a la suscripción conjunta de AI para universitarios'. Con 199억6000만원 de fondos públicos el próximo año como capital inicial, más fondos de contrapartida de las universidades, apoyará suscripciones de pago a AI generativa para estudiantes de grado, maestría y doctorado de las universidades participantes."
+              },
+              {
+                "t": "p",
+                "x": "Las universidades asumirán los costos adicionales que superen el uso contratado inicialmente. También se constataron diferencias de apoyo y una alta demanda. Según una encuesta del ministerio a universidades de todo el país del 4 al 13 del mes pasado (203 respondieron), 146 ya apoyaban por su cuenta suscripciones de AI (unos 1억3300만원 por 1 universidad). El apoyo era mayor en las universidades nacionales y públicas, seguidas de las privadas de 4 años y los institutos técnicos, y mayor en la región capital que fuera de ella. 167 universidades expresaron interés en participar en el proyecto de suscripción conjunta."
+              },
+              {
+                "t": "p",
+                "x": "El ministerio prevé aumentar el apoyo público y reducir la cuota a cargo de las universidades con más dificultades, como las pequeñas privadas de provincia. Pueden participar universidades generales, universidades de educación, institutos técnicos superiores y universidades industriales; quedan excluidas las universidades a distancia, las universidades técnicas, las escuelas de otras categorías, las universidades en crisis financiera y las que no tienen acreditación institucional. Este mes se abrirá la convocatoria mediante un anuncio de la Fundación Coreana para la Promoción de la Escuela Privada para fijar el apoyo y los consorcios de cada universidad; en enero y febrero del próximo año un equipo negociador firmará un contrato marco con proveedores de servicios de AI, y el servicio comenzará en marzo."
+              },
+              {
+                "t": "p",
+                "x": "“Con este proyecto esperamos reducir al mínimo la desigualdad educativa causada por la brecha en el uso de AI entre universitarios y recortar mucho el costo de las suscripciones de AI mediante la suscripción conjunta”, dijo Choi Eun-ok, ministra interina de Educación."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Nvidia, 대만 출하분\n수출규정 준수 점검",
-          "body": "Nvidia는 대만 출하분의 美 수출규정 준수를 재점검한다고 SEC에 밝혔다.",
-          "mini_headline": "Nvidia 대만 출하 점검",
+        "en": {
+          "headline": "Students get generative AI\nvia 200억 joint subscription",
+          "body": "The Education Ministry will spend about 200억원 on shared generative AI subscriptions for students from March next year.",
+          "mini_headline": "Joint AI subscriptions for students",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Nvidia Corp는 대만에서 이뤄진 일부 제품 출하가 미국 법을 준수했는지 재평가하고 있다고 밝혔다. 미국의 수출 제한에도 자사 최첨단 AI 칩이 어떻게 중국에 들어갔는지를 두고 이 반도체 기업을 향한 감시가 거세지는 가운데 나온 발표다. Nvidia는 규제 당국 제출 서류에서 내부 통제의 \"중대한 결함\"을 확인해 분기 재무 보고서 발표를 미룬다고 밝혔다."
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-                "cap": "사진: Reuters"
+                "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+                "cap": "Choi Eun-ok, acting Minister of Education, answers lawmakers' questions at a plenary meeting of the Education Committee at the National Assembly on the 2nd. Yonhap News"
               },
               {
                 "t": "p",
-                "x": "Bloomberg News는 지난달 Gigabyte Technology Co로 추적된 GB300 NVL72 랙 등 Blackwell 반도체가 상하이의 한 데이터센터에 설치됐다고 보도했다. Gigabyte는 해당 랙이 대만 수출 허가를 받아 말레이시아 고객에게 출하됐다고 밝혔다. 대만 경제부는 첨단 칩에 대한 수출 통제 확대를 검토하고 있다고 밝혔다. Nvidia는 10월 25일로 끝난 3개월 동안 대만에 본사를 둔 고객으로부터 303억 달러의 매출을 올렸다고 보고했다."
+                "x": "Starting with the new semester in March next year, the government will help university students use paid versions of generative artificial intelligence (AI) for study and research at no personal cost. It will put about 200억원 from the newly created Future Response Fund into building a joint university subscription system."
+              },
+              {
+                "t": "p",
+                "x": "The aim is to narrow the gap in AI use that opens up depending on students' finances or universities' budgets, as paid subscriptions have become essential for advanced AI features. Through the 'economies of scale' of a consortium of many universities, the plan also aims to turn the supplier-driven overseas AI subscription market into a buyer-driven one and lower unit prices."
+              },
+              {
+                "t": "p",
+                "x": "The Ministry of Education announced the plan for the 'University Student AI Joint Subscription Support Project' on the 6th. Using 199억6000만원 in state funds next year as seed money, plus matching funds from universities, it will support paid generative AI subscriptions for undergraduate, master's and doctoral students at participating universities."
+              },
+              {
+                "t": "p",
+                "x": "Universities will bear any additional costs beyond the initially contracted usage. Uneven support on the ground and high demand were also confirmed. In a ministry survey of universities nationwide from the 4th to the 13th of last month (203 schools responding), 146 schools were already supporting AI subscriptions on their own (about 1억3300만원 per 1 school). Support was largest at national and public universities, followed by 4-year private universities and then junior colleges, and was higher in the capital region than outside it. 167 schools said they wanted to join the joint subscription project."
+              },
+              {
+                "t": "p",
+                "x": "The ministry plans to raise state support and lower cost shares for universities in tougher circumstances, such as small private universities outside the capital. Eligible are general universities, universities of education, junior colleges and industrial universities; distance universities, technical colleges, miscellaneous schools, financially distressed universities and those without institutional accreditation are excluded. Applications will be taken this month through a notice by the Korea Foundation for the Promotion of Private School to finalize support levels and consortiums for each university; in January to February next year a joint subscription negotiating team will sign a master contract with AI service providers, and service will start in March."
+              },
+              {
+                "t": "p",
+                "x": "“Through this project, we expect to minimize educational inequality caused by gaps in AI use among university students, and to greatly cut AI subscription costs through joint subscription,” said Choi Eun-ok, acting Minister of Education."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Nvidia、台湾出荷分を\n輸出規制で再点検",
-          "body": "NvidiaはSECに、台湾での規制品出荷が米輸出規則に沿うか再確認中と報告した。",
-          "mini_headline": "Nvidia、台湾出荷を点検",
+          "headline": "大学生の生成AI\n200억で共同サブスク",
+          "body": "教育部は来年3月から約200억원で大学生の生成AI共同サブスクを支援する。",
+          "mini_headline": "大学生AI共同サブスク",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Nvidia Corpは、台湾での一部製品の出荷が米国法に準拠しているか再評価していると明らかにした。米国の輸出規制にもかかわらず同社の最先端AIチップがどのように中国に渡ったのかをめぐり、同社への監視の目が強まっている。Nvidiaは規制当局への提出書類で、内部統制に「重大な欠陥」を確認したため四半期決算報告を延期すると述べた。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-                "cap": "写真：Reuters"
+                "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+                "cap": "チェ・ウンオク(최은옥)教育部長官職務代行が2日、国会で開かれた教育委員会全体会議で委員の質疑に答えている。聯合ニュース"
               },
               {
                 "t": "p",
-                "x": "Bloomberg Newsは先月、Gigabyte Technology Coにたどり着いたGB300 NVL72ラックを含むBlackwell半導体が、上海のデータセンターに設置されていたと報じた。Gigabyteは、このラックは台湾の輸出許可を得てマレーシアの顧客に出荷されたと説明した。台湾の経済部は、先端チップの輸出規制の拡大を検討していると述べた。Nvidiaは、10月25日までの3カ月間に台湾に本社を置く顧客から303億ドルの売上高を計上したと報告した。"
+                "x": "政府は来年3月の新学期から、大学生が個人負担なしで生成人工知能(AI)の有料版を学業や研究に活用できるよう支援する。新設の未来対応基金から約200억원を投じ、大学の共同サブスク体制を構築する。"
+              },
+              {
+                "t": "p",
+                "x": "高度なAI機能の利用に有料サブスクが欠かせなくなるなか、学生の経済状況や大学の財政力によって生じるAI活用格差を縮めるためだ。多数の大学が参加する協議体(コンソーシアム)の「規模の経済」によって、供給者中心の海外AIサブスク市場を需要者中心に転換し、単価を下げる効果も狙う。"
+              },
+              {
+                "t": "p",
+                "x": "教育部は6日、こうした内容の「大学生AI共同サブスク支援事業」の推進計画を明らかにした。来年の国費199억6000만원を呼び水に大学のマッチング資金を加え、参加大学の学部・修士・博士課程の在学生に有料生成AIサブスクを支援する。"
+              },
+              {
+                "t": "p",
+                "x": "当初の契約使用量を超える追加費用は大学が負担する。現場の支援のばらつきと高い需要も確認された。教育部が先月4～13日に全国の大学を調査(203校回答)した結果、独自にAIサブスクを支援している大学は146校(1校あたり1억3300만원規模)だった。支援規模は国公立大・4年制私立大・専門大の順に大きく、首都圏が非首都圏を上回った。共同サブスク事業への参加を希望する大学は167校に上った。"
+              },
+              {
+                "t": "p",
+                "x": "教育部は、地方の小規模私立大など条件の厳しい大学ほど国費支援を増やし、分担金を下げる方針だ。支援対象は一般大学・教育大学・専門大学・産業大学で、遠隔大学・技術大学・各種学校・経営危機大学・機関評価認証の未認証大学は除外される。今月中に韓国私学振興財団の公告で申請を受け付けて大学別の支援規模とコンソーシアムを確定し、来年1～2月に共同サブスク交渉団がAIサービス事業者と代表契約を結んだ後、3月からサービスを開始する。"
+              },
+              {
+                "t": "p",
+                "x": "チェ・ウンオク教育部長官職務代行は「今回の事業を通じて大学生間のAI活用格差による教育の不平等を最小化し、共同サブスクによってAIサブスク費用を大きく削減できると期待している」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Nvidia审查台湾出货\n是否符合出口规定",
-          "body": "Nvidia向SEC表示，正重新核查在台湾出货的受管制产品是否符合美国出口规定。",
-          "mini_headline": "Nvidia核查台湾出货",
+          "headline": "大学生生成式AI\n投入200억共同订阅",
+          "body": "教育部将从明年3月起投入约200억원，支持大学生共同订阅生成式AI。",
+          "mini_headline": "大学生AI共同订阅",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Nvidia Corp表示，正在重新评估在台湾的部分产品出货是否符合美国法律。目前，外界围绕其最先进的AI芯片如何在美国出口限制下流入中国的审视日益加强。Nvidia在一份监管文件中表示，由于发现内部控制存在“重大缺陷”，将推迟发布季度财报。"
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-                "cap": "图片：Reuters"
+                "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+                "cap": "教育部长官职务代理 최은옥 2日在国会教育委员会全体会议上回答委员提问。韩联社"
               },
               {
                 "t": "p",
-                "x": "Bloomberg News上月报道，包括一台被追溯至Gigabyte Technology Co的GB300 NVL72机架在内的Blackwell半导体，被安装在上海一处数据中心。Gigabyte表示，该机架凭台湾出口许可证运往一家马来西亚客户。台湾经济部表示，正考虑扩大对先进芯片的出口管制。Nvidia报告称，在截至10月25日的三个月里，来自总部位于台湾的客户的收入为303亿美元。"
+                "x": "政府将从明年3月新学期起，支持大学生在无需个人承担费用的情况下，将生成式人工智能（AI）付费版用于学业和研究。政府将从新设立的未来应对基金中投入约200억원，构建大学共同订阅体系。"
+              },
+              {
+                "t": "p",
+                "x": "随着付费订阅成为使用高级AI功能的必需，此举旨在缩小因学生经济条件或大学财力不同而产生的AI使用差距。政府还希望借助多所大学参与的联合体的“规模经济”，将以供应方为中心的海外AI订阅市场转变为以需求方为中心，从而压低单价。"
+              },
+              {
+                "t": "p",
+                "x": "教育部6日公布了“大学生AI共同订阅支援项目”推进计划。明年将以199억6000만원国库资金为引子，加上大学配套资金，为参与大学的本科及硕博在读学生提供付费生成式AI订阅支援。"
+              },
+              {
+                "t": "p",
+                "x": "超出最初合同使用量的额外费用由大学承担。调查还显示各校支援水平参差不齐，需求旺盛。教育部上月4～13日对全国大学进行调查（203所回复），结果显示自行支援AI订阅的大学有146所（每1所约1억3300만원）。支援规模依次为国公立大学、4年制私立大学、专科大学，首都圈高于非首都圈。希望参与共同订阅项目的大学达167所。"
+              },
+              {
+                "t": "p",
+                "x": "教育部计划对地方小规模私立大学等条件困难的大学加大国库支援、降低分摊金。支援对象为普通大学、教育大学、专科大学和产业大学，远程大学、技术大学、各类学校、经营危机大学及未通过机构评估认证的大学除外。本月内将通过韩国私学振兴财团发布公告受理申请，确定各校支援规模和联合体；明年1～2月由共同订阅谈判团与AI服务企业签订代表合同，3月起开通服务。"
+              },
+              {
+                "t": "p",
+                "x": "教育部长官职务代理 최은옥 表示：“希望通过此次项目，将大学生之间AI使用差距造成的教育不平等降至最低，并通过共同订阅大幅降低AI订阅费用。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Nvidia revisa envíos en Taiwán\npor las normas de exportación",
-          "body": "Nvidia informó a la SEC que revisa si sus envíos controlados en Taiwán cumplen las normas de exportación de EE. UU.",
-          "mini_headline": "Nvidia revisa envíos en Taiwán",
+          "headline": "Universitarios con AI generativa\npor suscripción conjunta de 200억",
+          "body": "Educación destinará unos 200억원 desde marzo a suscripciones conjuntas de AI generativa para universitarios.",
+          "mini_headline": "Suscripción conjunta de AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Nvidia Corp dijo que está reevaluando algunos envíos de productos en Taiwán para verificar que cumplen la ley de EE. UU., mientras el fabricante de chips afronta un escrutinio creciente sobre cómo sus chips de IA más avanzados llegaron a China pese a las restricciones de exportación estadounidenses. En un documento regulatorio, Nvidia dijo que retrasaba su informe financiero trimestral tras identificar \"debilidades materiales\" en sus controles internos."
-              },
-              {
                 "t": "img",
-                "src": "https://img.taipeitimes.com/images/2026/12/06/P01-261206-328.jpg",
-                "cap": "Foto: Reuters"
+                "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+                "cap": "Choi Eun-ok, ministra interina de Educación, responde a preguntas de los legisladores en una sesión plenaria del Comité de Educación de la Asamblea Nacional el día 2. Yonhap News"
               },
               {
                 "t": "p",
-                "x": "Bloomberg News informó el mes pasado que semiconductores Blackwell, incluido un rack GB300 NVL72 que rastreó hasta Gigabyte Technology Co, estaban instalados en un centro de datos de Shanghái. Gigabyte dijo que el rack se envió a un cliente de Malasia con una licencia de exportación de Taiwán. El Ministerio de Asuntos Económicos de Taiwán dijo que estudia ampliar los controles de exportación de chips avanzados. Nvidia registró ingresos de 30.300 millones de dólares procedentes de clientes con sede en Taiwán en los tres meses terminados el 25 de octubre."
+                "x": "A partir del nuevo semestre de marzo del próximo año, el gobierno ayudará a los universitarios a usar versiones de pago de inteligencia artificial (AI) generativa para estudiar e investigar sin costo personal. Destinará unos 200억원 del recién creado Fondo de Respuesta al Futuro a construir un sistema de suscripción conjunta universitaria."
+              },
+              {
+                "t": "p",
+                "x": "El objetivo es reducir la brecha en el uso de AI que surge según la situación económica de los estudiantes o la capacidad financiera de las universidades, ahora que la suscripción de pago se ha vuelto imprescindible para las funciones avanzadas de AI. Con las 'economías de escala' de un consorcio de muchas universidades, también busca convertir el mercado extranjero de suscripciones de AI, centrado en los proveedores, en uno centrado en los usuarios y bajar los precios unitarios."
+              },
+              {
+                "t": "p",
+                "x": "El Ministerio de Educación presentó el día 6 el plan del 'Proyecto de apoyo a la suscripción conjunta de AI para universitarios'. Con 199억6000만원 de fondos públicos el próximo año como capital inicial, más fondos de contrapartida de las universidades, apoyará suscripciones de pago a AI generativa para estudiantes de grado, maestría y doctorado de las universidades participantes."
+              },
+              {
+                "t": "p",
+                "x": "Las universidades asumirán los costos adicionales que superen el uso contratado inicialmente. También se constataron diferencias de apoyo y una alta demanda. Según una encuesta del ministerio a universidades de todo el país del 4 al 13 del mes pasado (203 respondieron), 146 ya apoyaban por su cuenta suscripciones de AI (unos 1억3300만원 por 1 universidad). El apoyo era mayor en las universidades nacionales y públicas, seguidas de las privadas de 4 años y los institutos técnicos, y mayor en la región capital que fuera de ella. 167 universidades expresaron interés en participar en el proyecto de suscripción conjunta."
+              },
+              {
+                "t": "p",
+                "x": "El ministerio prevé aumentar el apoyo público y reducir la cuota a cargo de las universidades con más dificultades, como las pequeñas privadas de provincia. Pueden participar universidades generales, universidades de educación, institutos técnicos superiores y universidades industriales; quedan excluidas las universidades a distancia, las universidades técnicas, las escuelas de otras categorías, las universidades en crisis financiera y las que no tienen acreditación institucional. Este mes se abrirá la convocatoria mediante un anuncio de la Fundación Coreana para la Promoción de la Escuela Privada para fijar el apoyo y los consorcios de cada universidad; en enero y febrero del próximo año un equipo negociador firmará un contrato marco con proveedores de servicios de AI, y el servicio comenzará en marzo."
+              },
+              {
+                "t": "p",
+                "x": "“Con este proyecto esperamos reducir al mínimo la desigualdad educativa causada por la brecha en el uso de AI entre universitarios y recortar mucho el costo de las suscripciones de AI mediante la suscripción conjunta”, dijo Choi Eun-ok, ministra interina de Educación."
               }
             ]
           }
@@ -759,15 +1129,15 @@
       }
     },
     {
-      "id": "tumbler-ridge-chatgpt-logs",
+      "id": "goffstown-deepfake-indictment",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "텀블러리지 총격범\nChatGPT 기록 공개",
-      "body": "미 판사가 총격범 ChatGPT 기록을 봉인해 달라는 OpenAI 요청을 기각했다.",
-      "mini_headline": "총격범 ChatGPT 기록 공개",
+      "headline": "New Hampshire\n청소년 AI 딥페이크 기소",
+      "body": "Goffstown 청소년이 TikTok AI-altered 사진 건으로 기소됐다.",
+      "mini_headline": "AI 딥페이크로 청소년 기소",
       "tool": "Politics",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
+      "source": "New Hampshire Union Leader",
+      "url": "https://www.unionleader.com/news/local-news/courts-and-crime/goffstown-teen-indicted-in-ai-deepfake-case-8adaa327",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
@@ -775,155 +1145,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-            "cap": "나무 주변 바닥에 꽃다발이 놓인 임시 추모 공간에서 한 남성이 고개를 숙이고 있다."
+            "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
           },
           {
             "t": "p",
-            "x": "B.C.주 텀블러리지(Tumbler Ridge) 총기 난사 소송을 맡은 U.S. 연방 판사가 총격범 제시 반 루첼라르(Jesse Van Rootselaar)와 ChatGPT 간 대화를 비공개로 해 달라는 OpenAI의 요청을 기각했다. OpenAI는 진행 중인 RCMP 수사와 U.S. 저장통신법(Stored Communications Act), B.C.주 개인정보보호법을 근거로 내세웠다."
+            "x": "법원 문서에 따르면 Goffstown의 Mountain View Middle School 학생 세 명이 AI-assisted 괴롭힘을 당하고 한 달여가 지났을 무렵, 한 고등학생이 조작된 자기 사진이 소셜미디어에 올라왔다고 신고했다. 이 학생은 2025년 12월 17일 고등학교 관계자에게 이를 알렸고 학교가 경찰에 신고했다."
           },
           {
             "t": "p",
-            "x": "재클린 콜리 U.S. 판사는 OpenAI가 공익보다 앞서는 \"계속된 비밀 유지\"의 설득력 있는 이유를 보여주지 못했다며 좁은 범위의 가림 처리만 허용한다고 밝혔다. 무기·폭발물 제조에 관한 실행·전술 지침과, 제3자 특히 미성년자를 식별할 수 있는 일부 언급은 봉인 상태로 남을 수 있다. 콜리 판사는 RCMP를 비롯한 B.C.주 정부 기관 어디도 봉인을 요청하지 않았고 주 정부는 이에 반대했다고 말했다."
+            "x": "몇 달 뒤 Goffstown 주민 Dominic Masson(18)이 딥페이크 부정 사용 혐의 세 건으로 체포됐다. 학생 두 명은 인공지능으로 조작된 자기 사진이 TikTok에 올라왔다고 신고했다. 체포영장을 보면 Masson은 18세가 된 뒤인 올해 6월 23일에야 체포됐다. 이후 세 혐의로 기소됐고, 기소인부절차는 12월 18일 Manchester의 Hillsborough County Superior Court에서 열린다. 변호인들은 논평 요청에 답하지 않았다."
           },
           {
             "t": "p",
-            "x": "원고들은 ChatGPT 대화를 폭넓게 인용한 수정 소장을 12월 8일 공개 사건기록에 낼 예정이다. 전체 기록은 별도 절차에서 어느 부분을 계속 봉인할지 가린다."
+            "x": "딥페이크 부정 사용을 다루는 New Hampshire 법은 2025년 1월 1일 시행됐지만 기소된 사건은 손에 꼽을 정도도 안 된다. 9월에는 이 혐의로 배심원 재판을 받은 첫 피고인 Jaxen Cole이 중범죄 두 건에서 무죄를 받았다. 이 법을 다룬 대법원(Supreme Court) 의견이 아직 없어 확립된 판례도 없다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Tumbler Ridge ChatGPT logs\nordered made public",
-          "body": "A US judge rejected OpenAI's bid to seal the Tumbler Ridge shooter's ChatGPT logs, allowing only limited redactions.",
-          "mini_headline": "Shooter's ChatGPT logs unsealed",
+          "headline": "New Hampshire teen indicted\nin AI deepfake case",
+          "body": "A Goffstown teen was indicted on deepfake charges after AI-altered images of two students were posted to TikTok.",
+          "mini_headline": "Teen indicted over AI deepfakes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-                "cap": "A man with his head bowed at a makeshift memorial with bouquets of flowers on the ground around a tree."
+                "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
               },
               {
                 "t": "p",
-                "x": "A U.S. federal judge in the Tumbler Ridge, B.C., mass-shooting lawsuits has rejected OpenAI's request to keep ChatGPT communications with the shooter, Jesse Van Rootselaar, confidential. OpenAI had cited an ongoing RCMP investigation, the U.S. Stored Communications Act and B.C. privacy law."
+                "x": "A month or so after three students at Mountain View Middle School in Goffstown became victims of AI-assisted bullying, a high school student reported photos of her being manipulated and posted on social media, according to court documents. On Dec. 17, 2025, the girl alerted high school administrators, who then called police."
               },
               {
                 "t": "p",
-                "x": "U.S. Judge Jacqueline Corley said OpenAI failed to show compelling reasons for \"continued secrecy\" that outweighed the public interest, and only narrow redactions would be allowed. Operational and tactical guidance related to making weapons and explosives, and certain identifying references to third parties, particularly minors, could remain sealed. Corley said neither the RCMP nor any other B.C. government entity requested sealing; the provincial government opposed it."
+                "x": "Months later, Dominic Masson, 18, of Goffstown, was arrested on three counts of fraudulent use of deepfakes. Two students reported being victims of artificial intelligence being used to manipulate photos of them, which were posted to TikTok. Masson wasn't arrested until June 23 of this year, after he turned 18, according to the arrest warrant. He has since been indicted on the three charges; an arraignment is scheduled for Dec. 18 in Hillsborough County Superior Court in Manchester. His attorneys did not return requests for comment."
               },
               {
                 "t": "p",
-                "x": "Plaintiffs will file amended complaints, including extensive quotes of the ChatGPT communications, on the public docket on Dec. 8. The complete logs will go through a separate process to determine what portions can remain sealed."
+                "x": "New Hampshire's law on the fraudulent use of deepfakes took effect on Jan. 1, 2025, with less than a handful of cases prosecuted. In September, Jaxen Cole, the first defendant to present his case to a jury on the charge, was acquitted of two felony charges. With no Supreme Court opinions on cases involving the statute, there is no established case law."
               }
             ]
           }
         },
         "ko": {
-          "headline": "텀블러리지 총격범\nChatGPT 기록 공개",
-          "body": "미 판사가 총격범 ChatGPT 기록을 봉인해 달라는 OpenAI 요청을 기각했다.",
-          "mini_headline": "총격범 ChatGPT 기록 공개",
+          "headline": "New Hampshire\n청소년 AI 딥페이크 기소",
+          "body": "Goffstown 청소년이 TikTok AI-altered 사진 건으로 기소됐다.",
+          "mini_headline": "AI 딥페이크로 청소년 기소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-                "cap": "나무 주변 바닥에 꽃다발이 놓인 임시 추모 공간에서 한 남성이 고개를 숙이고 있다."
+                "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
               },
               {
                 "t": "p",
-                "x": "B.C.주 텀블러리지(Tumbler Ridge) 총기 난사 소송을 맡은 U.S. 연방 판사가 총격범 제시 반 루첼라르(Jesse Van Rootselaar)와 ChatGPT 간 대화를 비공개로 해 달라는 OpenAI의 요청을 기각했다. OpenAI는 진행 중인 RCMP 수사와 U.S. 저장통신법(Stored Communications Act), B.C.주 개인정보보호법을 근거로 내세웠다."
+                "x": "법원 문서에 따르면 Goffstown의 Mountain View Middle School 학생 세 명이 AI-assisted 괴롭힘을 당하고 한 달여가 지났을 무렵, 한 고등학생이 조작된 자기 사진이 소셜미디어에 올라왔다고 신고했다. 이 학생은 2025년 12월 17일 고등학교 관계자에게 이를 알렸고 학교가 경찰에 신고했다."
               },
               {
                 "t": "p",
-                "x": "재클린 콜리 U.S. 판사는 OpenAI가 공익보다 앞서는 \"계속된 비밀 유지\"의 설득력 있는 이유를 보여주지 못했다며 좁은 범위의 가림 처리만 허용한다고 밝혔다. 무기·폭발물 제조에 관한 실행·전술 지침과, 제3자 특히 미성년자를 식별할 수 있는 일부 언급은 봉인 상태로 남을 수 있다. 콜리 판사는 RCMP를 비롯한 B.C.주 정부 기관 어디도 봉인을 요청하지 않았고 주 정부는 이에 반대했다고 말했다."
+                "x": "몇 달 뒤 Goffstown 주민 Dominic Masson(18)이 딥페이크 부정 사용 혐의 세 건으로 체포됐다. 학생 두 명은 인공지능으로 조작된 자기 사진이 TikTok에 올라왔다고 신고했다. 체포영장을 보면 Masson은 18세가 된 뒤인 올해 6월 23일에야 체포됐다. 이후 세 혐의로 기소됐고, 기소인부절차는 12월 18일 Manchester의 Hillsborough County Superior Court에서 열린다. 변호인들은 논평 요청에 답하지 않았다."
               },
               {
                 "t": "p",
-                "x": "원고들은 ChatGPT 대화를 폭넓게 인용한 수정 소장을 12월 8일 공개 사건기록에 낼 예정이다. 전체 기록은 별도 절차에서 어느 부분을 계속 봉인할지 가린다."
+                "x": "딥페이크 부정 사용을 다루는 New Hampshire 법은 2025년 1월 1일 시행됐지만 기소된 사건은 손에 꼽을 정도도 안 된다. 9월에는 이 혐의로 배심원 재판을 받은 첫 피고인 Jaxen Cole이 중범죄 두 건에서 무죄를 받았다. 이 법을 다룬 대법원(Supreme Court) 의견이 아직 없어 확립된 판례도 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "タンブラーリッジ銃撃犯の\nChatGPT記録に公開命令",
-          "body": "米判事は銃撃犯のChatGPT記録を非公開にするOpenAIの申し立てを退けた。",
-          "mini_headline": "銃撃犯のChatGPT記録を公開へ",
+          "headline": "New Hampshire州\n少年をAI偽造画像で起訴",
+          "body": "Goffstownの少年が、TikTokに載ったAI-altered画像の件で起訴された。",
+          "mini_headline": "AIディープフェイクで少年起訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-                "cap": "木の周りの地面に花束が置かれた仮設の追悼場所で、頭を垂れる男性。"
+                "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
               },
               {
                 "t": "p",
-                "x": "B.C.州タンブラーリッジ(Tumbler Ridge)の銃乱射事件をめぐる訴訟で、U.S.連邦判事は、銃撃犯ジェシー・ヴァン・ルートセラー(Jesse Van Rootselaar)とChatGPTのやり取りを非公開にするよう求めたOpenAIの申し立てを退けた。OpenAIは、進行中のRCMPの捜査、U.S.の保存通信法(Stored Communications Act)、B.C.州のプライバシー法を根拠に挙げていた。"
+                "x": "裁判所文書によると、GoffstownのMountain View Middle Schoolの生徒三人がAI-assistedのいじめの被害に遭ってからひと月ほど後、ある高校生が自分の写真が改変されてソーシャルメディアに投稿されたと届け出た。2025年12月17日、この生徒が高校の管理職に知らせ、学校側が警察に通報した。"
               },
               {
                 "t": "p",
-                "x": "U.S.のジャクリーン・コーリー判事は、OpenAIは公共の利益を上回る「継続的な秘密保持」の説得力ある理由を示せなかったとし、認められるのはごく限られた黒塗りのみだと述べた。武器や爆発物の製造に関する実行上・戦術上の指南、そして第三者、特に未成年者を特定し得る一部の言及は、非公開のままにできる。コーリー判事は、RCMPもB.C.州のほかの政府機関も非公開を求めておらず、州政府は反対したと述べた。"
+                "x": "数カ月後、Goffstownに住むDominic Masson(18)がディープフェイクの不正使用の罪三件で逮捕された。生徒二人が、人工知能で改変された自分たちの写真がTikTokに投稿される被害を受けたと届け出ていた。逮捕状によると、Massonが逮捕されたのは18歳になった後の今年6月23日だった。その後三件の罪で起訴され、罪状認否は12月18日にManchesterのHillsborough County Superior Courtで予定されている。弁護人はコメントの求めに応じていない。"
               },
               {
                 "t": "p",
-                "x": "原告側は12月8日、ChatGPTのやり取りを広範に引用した修正訴状を公開の訴訟記録に提出する。記録の全文は、どの部分を非公開のままにできるかを決める別の手続きを経る。"
+                "x": "ディープフェイクの不正使用に関するNew Hampshire州法は2025年1月1日に施行されたが、訴追された事件はほんの数件にも満たない。9月には、この罪で初めて陪審の判断を仰いだ被告Jaxen Coleが重罪二件で無罪となった。同法に関わる事件でSupreme Court(最高裁)の判断が出ておらず、確立した判例はない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "坦布勒岭枪手的\nChatGPT记录须公开",
-          "body": "美国法官驳回OpenAI封存坦布勒岭枪手ChatGPT记录的请求，仅允许有限删改。",
-          "mini_headline": "枪手ChatGPT记录解封",
+          "headline": "New Hampshire\n少年涉AI深度伪造被诉",
+          "body": "Goffstown少年因AI-altered图片被发至TikTok，遭深度伪造罪起诉。",
+          "mini_headline": "少年因AI深度伪造被起诉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-                "cap": "一名男子在临时纪念点低头默哀，树周围的地上摆满了花束。"
+                "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
               },
               {
                 "t": "p",
-                "x": "负责B.C.省坦布勒岭（Tumbler Ridge）大规模枪击案诉讼的一名U.S.联邦法官，驳回了OpenAI要求将ChatGPT与枪手杰西·范鲁特塞拉尔（Jesse Van Rootselaar）之间的通信保密的请求。OpenAI此前援引了RCMP正在进行的调查、U.S.《存储通信法》（Stored Communications Act）以及B.C.省的隐私法。"
+                "x": "据法庭文件，Goffstown的Mountain View Middle School三名学生遭遇AI-assisted霸凌约一个月后，一名高中女生报告称，自己的照片被篡改并发布到社交媒体上。2025年12月17日，该女生向高中管理人员反映，校方随即报警。"
               },
               {
                 "t": "p",
-                "x": "U.S.法官杰奎琳·科利（Jacqueline Corley）表示，OpenAI未能证明“继续保密”的充分理由足以压倒公共利益，因此只允许范围很小的删改。与制造武器和爆炸物有关的操作和战术指导，以及涉及第三方（尤其是未成年人）的某些可识别信息，可以继续封存。科利表示，RCMP和B.C.省其他任何政府机构都没有请求封存，省政府则表示反对。"
+                "x": "数月后，Goffstown居民、18岁的Dominic Masson因三项欺诈性使用深度伪造的罪名被捕。两名学生报告称，有人利用人工智能篡改其照片并发布到TikTok上。根据逮捕令，Masson直到今年6月23日年满18岁后才被逮捕。此后他被以这三项罪名起诉，传讯定于12月18日在Manchester的Hillsborough County Superior Court进行。他的律师未回应置评请求。"
               },
               {
                 "t": "p",
-                "x": "原告将于12月8日在公开案卷中提交修改后的诉状，其中包括对ChatGPT通信内容的大量引用。完整记录将通过单独程序，确定哪些部分可以继续封存。"
+                "x": "New Hampshire关于欺诈性使用深度伪造的法律于2025年1月1日生效，被起诉的案件寥寥无几。9月，首位就该罪名接受陪审团审理的被告Jaxen Cole被判两项重罪指控不成立。由于Supreme Court（最高法院）尚无涉及该法规案件的意见，目前没有既定判例。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ordenan publicar los registros\nde ChatGPT de Tumbler Ridge",
-          "body": "Una jueza de EE. UU. rechazó la petición de OpenAI de sellar los registros de ChatGPT del tirador de Tumbler Ridge.",
-          "mini_headline": "Se publican los registros de ChatGPT del tirador",
+          "headline": "Joven de New Hampshire acusado\npor deepfakes hechos con AI",
+          "body": "Un joven de Goffstown fue acusado de deepfakes tras publicarse en TikTok imágenes AI-altered de dos estudiantes.",
+          "mini_headline": "Acusan a un joven por deepfakes con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-                "cap": "Un hombre con la cabeza inclinada ante un memorial improvisado con ramos de flores en el suelo alrededor de un árbol."
+                "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
               },
               {
                 "t": "p",
-                "x": "Una jueza federal de EE. UU. en las demandas por el tiroteo masivo de Tumbler Ridge, B.C., rechazó la petición de OpenAI de mantener confidenciales las comunicaciones de ChatGPT con el tirador, Jesse Van Rootselaar. OpenAI había invocado una investigación en curso de la RCMP, la U.S. Stored Communications Act y la ley de privacidad de B.C."
+                "x": "Según documentos judiciales, alrededor de un mes después de que tres alumnos de Mountain View Middle School, en Goffstown, sufrieran acoso AI-assisted (con ayuda de AI), una estudiante de secundaria denunció que fotos suyas habían sido manipuladas y publicadas en redes sociales. El 17 de diciembre de 2025, la joven avisó a las autoridades de su escuela, que llamaron a la policía."
               },
               {
                 "t": "p",
-                "x": "La jueza Jacqueline Corley dijo que OpenAI no demostró razones de peso para un \"secreto continuado\" que superaran el interés público, y que solo se permitirían tachaduras limitadas. Podrán seguir selladas las orientaciones operativas y tácticas relacionadas con la fabricación de armas y explosivos, así como ciertas referencias identificativas a terceros, en particular menores. Corley dijo que ni la RCMP ni ninguna otra entidad del gobierno de B.C. solicitó el sellado; el gobierno provincial se opuso."
+                "x": "Meses después, Dominic Masson, de 18 años y vecino de Goffstown, fue arrestado por tres cargos de uso fraudulento de deepfakes. Dos estudiantes denunciaron haber sido víctimas del uso de inteligencia artificial para manipular fotos suyas, que se publicaron en TikTok. Según la orden de arresto, Masson no fue detenido hasta el 23 de junio de este año, después de cumplir 18 años. Desde entonces fue acusado formalmente de los tres cargos; la lectura de cargos está prevista para el 18 de diciembre en el Hillsborough County Superior Court de Manchester. Sus abogados no respondieron a las solicitudes de comentarios."
               },
               {
                 "t": "p",
-                "x": "Los demandantes presentarán el 8 de diciembre en el expediente público demandas enmendadas que incluyen extensas citas de las comunicaciones de ChatGPT. Los registros completos pasarán por un proceso separado para determinar qué partes pueden seguir selladas."
+                "x": "La ley de New Hampshire sobre el uso fraudulento de deepfakes entró en vigor el 1 de enero de 2025, y se han procesado menos de un puñado de casos. En septiembre, Jaxen Cole, el primer acusado en llevar su caso ante un jurado por este cargo, fue absuelto de dos delitos graves. Al no haber opiniones del Supreme Court sobre casos relacionados con la ley, no existe jurisprudencia establecida."
               }
             ]
           }
@@ -931,109 +1295,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "텀블러리지 총격범\nChatGPT 기록 공개",
-          "body": "미 판사가 OpenAI의 총격범 ChatGPT 기록 봉인 요청을 기각했다.",
-          "mini_headline": "총격범 ChatGPT 기록 공개",
+          "headline": "New Hampshire\n청소년 AI 딥페이크 기소",
+          "body": "Goffstown 청소년이 TikTok AI-altered 사진 건으로 기소됐다.",
+          "mini_headline": "AI 딥페이크로 청소년 기소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-                "cap": "나무 주변 바닥에 꽃다발이 놓인 임시 추모 공간에서 한 남성이 고개를 숙이고 있다."
+                "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
               },
               {
                 "t": "p",
-                "x": "B.C.주 텀블러리지(Tumbler Ridge) 총기 난사 소송을 맡은 U.S. 연방 판사가 총격범 제시 반 루첼라르(Jesse Van Rootselaar)와 ChatGPT 간 대화를 비공개로 해 달라는 OpenAI의 요청을 기각했다. OpenAI는 진행 중인 RCMP 수사, U.S. 저장통신법(Stored Communications Act), B.C.주 개인정보보호법을 근거로 들었다."
+                "x": "법원 문서에 따르면 Goffstown의 Mountain View Middle School 학생 세 명이 AI-assisted 괴롭힘의 피해자가 된 지 한 달여 뒤, 한 고등학생이 자신의 사진이 조작돼 소셜미디어에 올라왔다고 신고했다. 이 학생은 2025년 12월 17일 고등학교 관계자에게 알렸고, 학교는 경찰에 신고했다."
               },
               {
                 "t": "p",
-                "x": "재클린 콜리 U.S. 판사는 OpenAI가 공익보다 우선하는 \"계속된 비밀 유지\"의 설득력 있는 이유를 보여주지 못했다며, 범위가 좁은 가림 처리만 허용된다고 밝혔다. 무기와 폭발물 제조에 관한 실행·전술 지침, 그리고 제3자, 특히 미성년자를 식별할 수 있는 일부 언급은 봉인 상태로 남을 수 있다. 콜리 판사는 RCMP를 비롯한 B.C.주 정부 기관 어느 곳도 봉인을 요청하지 않았고, 주 정부는 이에 반대했다고 말했다."
+                "x": "몇 달 뒤 Goffstown에 사는 Dominic Masson(18)이 딥페이크 부정 사용 혐의 세 건으로 체포됐다. 학생 두 명은 인공지능으로 조작된 자신들의 사진이 TikTok에 게시됐다고 신고했다. 체포영장에 따르면 Masson은 18세가 된 뒤인 올해 6월 23일에야 체포됐다. 그는 이후 세 혐의로 기소됐으며, 기소인부절차는 12월 18일 Manchester의 Hillsborough County Superior Court에서 열린다. 그의 변호인들은 논평 요청에 답하지 않았다."
               },
               {
                 "t": "p",
-                "x": "원고들은 ChatGPT 대화를 폭넓게 인용한 수정 소장을 12월 8일 공개 사건기록에 제출할 예정이다. 전체 기록은 별도 절차를 거쳐 어느 부분을 계속 봉인할지 정한다."
+                "x": "딥페이크 부정 사용에 관한 New Hampshire 법은 2025년 1월 1일 시행됐으며, 기소된 사건은 손에 꼽을 정도도 안 된다. 9월에는 이 혐의로 배심원 재판을 받은 첫 피고인 Jaxen Cole이 중범죄 두 건에 대해 무죄 판결을 받았다. 이 법과 관련한 사건에 대해 대법원(Supreme Court) 의견이 없어 확립된 판례도 없다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "タンブラーリッジ銃撃犯の\nChatGPT記録に公開命令",
-          "body": "米判事は銃撃犯のChatGPT記録を非公開にするOpenAIの申し立てを退けた。",
-          "mini_headline": "銃撃犯のChatGPT記録を公開へ",
+          "headline": "New Hampshire州\n少年をAI偽造画像で起訴",
+          "body": "Goffstownの少年が、TikTokに載ったAI-altered画像の件で起訴された。",
+          "mini_headline": "AIディープフェイクで少年起訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-                "cap": "木の周りの地面に花束が置かれた仮設の追悼場所で、頭を垂れる男性。"
+                "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
               },
               {
                 "t": "p",
-                "x": "B.C.州タンブラーリッジ(Tumbler Ridge)の銃乱射事件をめぐる訴訟で、U.S.連邦判事は、銃撃犯ジェシー・ヴァン・ルートセラー(Jesse Van Rootselaar)とChatGPTのやり取りを非公開にするよう求めたOpenAIの申し立てを退けた。OpenAIは、進行中のRCMPの捜査、U.S.の保存通信法(Stored Communications Act)、B.C.州のプライバシー法を根拠に挙げていた。"
+                "x": "裁判所文書によると、GoffstownのMountain View Middle Schoolの生徒三人がAI-assistedのいじめの被害に遭ってからひと月ほど後、ある高校生が自分の写真が改変されてソーシャルメディアに投稿されたと届け出た。2025年12月17日、この生徒が高校の管理職に知らせ、学校側が警察に通報した。"
               },
               {
                 "t": "p",
-                "x": "U.S.のジャクリーン・コーリー判事は、OpenAIは公共の利益を上回る「継続的な秘密保持」の説得力ある理由を示せなかったとし、認められるのはごく限られた黒塗りのみだと述べた。武器や爆発物の製造に関する実行上・戦術上の指南、そして第三者、特に未成年者を特定し得る一部の言及は、非公開のままにできる。コーリー判事は、RCMPもB.C.州のほかの政府機関も非公開を求めておらず、州政府は反対したと述べた。"
+                "x": "数カ月後、Goffstownに住むDominic Masson(18)がディープフェイクの不正使用の罪三件で逮捕された。生徒二人が、人工知能で改変された自分たちの写真がTikTokに投稿される被害を受けたと届け出ていた。逮捕状によると、Massonが逮捕されたのは18歳になった後の今年6月23日だった。その後三件の罪で起訴され、罪状認否は12月18日にManchesterのHillsborough County Superior Courtで予定されている。弁護人はコメントの求めに応じていない。"
               },
               {
                 "t": "p",
-                "x": "原告側は12月8日、ChatGPTのやり取りを広範に引用した修正訴状を公開の訴訟記録に提出する。記録の全文は、どの部分を非公開のままにできるかを決める別の手続きを経る。"
+                "x": "ディープフェイクの不正使用に関するNew Hampshire州法は2025年1月1日に施行されたが、訴追された事件はほんの数件にも満たない。9月には、この罪で初めて陪審の判断を仰いだ被告Jaxen Coleが重罪二件で無罪となった。同法に関わる事件でSupreme Court(最高裁)の判断が出ておらず、確立した判例はない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "坦布勒岭枪手的\nChatGPT记录须公开",
-          "body": "美国法官驳回OpenAI封存坦布勒岭枪手ChatGPT记录的请求，仅允许有限删改。",
-          "mini_headline": "枪手ChatGPT记录解封",
+          "headline": "New Hampshire\n少年涉AI深度伪造被诉",
+          "body": "Goffstown少年因AI-altered图片被发至TikTok，遭深度伪造罪起诉。",
+          "mini_headline": "少年因AI深度伪造被起诉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-                "cap": "一名男子在临时纪念点低头默哀，树周围的地上摆满了花束。"
+                "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
               },
               {
                 "t": "p",
-                "x": "负责B.C.省坦布勒岭（Tumbler Ridge）大规模枪击案诉讼的一名U.S.联邦法官，驳回了OpenAI要求将ChatGPT与枪手杰西·范鲁特塞拉尔（Jesse Van Rootselaar）之间的通信保密的请求。OpenAI此前援引了RCMP正在进行的调查、U.S.《存储通信法》（Stored Communications Act）以及B.C.省的隐私法。"
+                "x": "据法庭文件，Goffstown的Mountain View Middle School三名学生遭遇AI-assisted霸凌约一个月后，一名高中女生报告称，自己的照片被篡改并发布到社交媒体上。2025年12月17日，该女生向高中管理人员反映，校方随即报警。"
               },
               {
                 "t": "p",
-                "x": "U.S.法官杰奎琳·科利（Jacqueline Corley）表示，OpenAI未能证明“继续保密”的充分理由足以压倒公共利益，因此只允许范围很小的删改。与制造武器和爆炸物有关的操作和战术指导，以及涉及第三方（尤其是未成年人）的某些可识别信息，可以继续封存。科利表示，RCMP和B.C.省其他任何政府机构都没有请求封存，省政府则表示反对。"
+                "x": "数月后，Goffstown居民、18岁的Dominic Masson因三项欺诈性使用深度伪造的罪名被捕。两名学生报告称，有人利用人工智能篡改其照片并发布到TikTok上。根据逮捕令，Masson直到今年6月23日年满18岁后才被逮捕。此后他被以这三项罪名起诉，传讯定于12月18日在Manchester的Hillsborough County Superior Court进行。他的律师未回应置评请求。"
               },
               {
                 "t": "p",
-                "x": "原告将于12月8日在公开案卷中提交修改后的诉状，其中包括对ChatGPT通信内容的大量引用。完整记录将通过单独程序，确定哪些部分可以继续封存。"
+                "x": "New Hampshire关于欺诈性使用深度伪造的法律于2025年1月1日生效，被起诉的案件寥寥无几。9月，首位就该罪名接受陪审团审理的被告Jaxen Cole被判两项重罪指控不成立。由于Supreme Court（最高法院）尚无涉及该法规案件的意见，目前没有既定判例。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ordenan publicar los registros\nde ChatGPT de Tumbler Ridge",
-          "body": "Una jueza de EE. UU. rechazó la petición de OpenAI de sellar los registros de ChatGPT del tirador de Tumbler Ridge.",
-          "mini_headline": "Se publican los registros de ChatGPT del tirador",
+          "headline": "Joven de New Hampshire acusado\npor deepfakes hechos con AI",
+          "body": "Un joven de Goffstown fue acusado de deepfakes tras publicarse en TikTok imágenes AI-altered de dos estudiantes.",
+          "mini_headline": "Acusan a un joven por deepfakes con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-                "cap": "Un hombre con la cabeza inclinada ante un memorial improvisado con ramos de flores en el suelo alrededor de un árbol."
+                "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
               },
               {
                 "t": "p",
-                "x": "Una jueza federal de EE. UU. en las demandas por el tiroteo masivo de Tumbler Ridge, B.C., rechazó la petición de OpenAI de mantener confidenciales las comunicaciones de ChatGPT con el tirador, Jesse Van Rootselaar. OpenAI había invocado una investigación en curso de la RCMP, la U.S. Stored Communications Act y la ley de privacidad de B.C."
+                "x": "Según documentos judiciales, alrededor de un mes después de que tres alumnos de Mountain View Middle School, en Goffstown, sufrieran acoso AI-assisted (con ayuda de AI), una estudiante de secundaria denunció que fotos suyas habían sido manipuladas y publicadas en redes sociales. El 17 de diciembre de 2025, la joven avisó a las autoridades de su escuela, que llamaron a la policía."
               },
               {
                 "t": "p",
-                "x": "La jueza Jacqueline Corley dijo que OpenAI no demostró razones de peso para un \"secreto continuado\" que superaran el interés público, y que solo se permitirían tachaduras limitadas. Podrán seguir selladas las orientaciones operativas y tácticas relacionadas con la fabricación de armas y explosivos, así como ciertas referencias identificativas a terceros, en particular menores. Corley dijo que ni la RCMP ni ninguna otra entidad del gobierno de B.C. solicitó el sellado; el gobierno provincial se opuso."
+                "x": "Meses después, Dominic Masson, de 18 años y vecino de Goffstown, fue arrestado por tres cargos de uso fraudulento de deepfakes. Dos estudiantes denunciaron haber sido víctimas del uso de inteligencia artificial para manipular fotos suyas, que se publicaron en TikTok. Según la orden de arresto, Masson no fue detenido hasta el 23 de junio de este año, después de cumplir 18 años. Desde entonces fue acusado formalmente de los tres cargos; la lectura de cargos está prevista para el 18 de diciembre en el Hillsborough County Superior Court de Manchester. Sus abogados no respondieron a las solicitudes de comentarios."
               },
               {
                 "t": "p",
-                "x": "Los demandantes presentarán el 8 de diciembre en el expediente público demandas enmendadas que incluyen extensas citas de las comunicaciones de ChatGPT. Los registros completos pasarán por un proceso separado para determinar qué partes pueden seguir selladas."
+                "x": "La ley de New Hampshire sobre el uso fraudulento de deepfakes entró en vigor el 1 de enero de 2025, y se han procesado menos de un puñado de casos. En septiembre, Jaxen Cole, el primer acusado en llevar su caso ante un jurado por este cargo, fue absuelto de dos delitos graves. Al no haber opiniones del Supreme Court sobre casos relacionados con la ley, no existe jurisprudencia establecida."
               }
             ]
           }
@@ -1041,15 +1401,15 @@
       }
     },
     {
-      "id": "uk-mps-datacentre-planning-inquiry",
-      "source_lang": "en",
+      "id": "health-exam-ai-cheating-papers",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "영국 MPs, AI\n데이터센터 비용 점검",
-      "body": "하원 위원회가 100 MW-plus 데이터센터 계획 규칙을 두고 의견을 구한다.",
-      "mini_headline": "AI 데이터센터 비용 따지는 MPs",
+      "headline": "보건의료 국시 문제지\n회수해 AI 부정 추적",
+      "body": "간호사 등 보건의료인 국가시험에서 문제지를 회수해 AI 활용 부정행위를 추적한다.",
+      "mini_headline": "국시 AI 부정 추적",
       "tool": "Politics",
-      "source": "The Register",
-      "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204124000530",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
@@ -1057,215 +1417,265 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+            "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+            "cap": "국가시험 현장 점검하는 정은경 보건복지부 장관"
           },
           {
             "t": "p",
-            "x": "영국 하원의 데이터센터 국가정책성명위원회(National Policy Statement for Data Centres Committee)가 국가적으로 중요한 데이터센터 개발을 다룰 정부의 계획 체계안을 검토하며 증거 제출을 요청했다. MPs는 제안된 100 MW 기준이 적절한지 묻고, 전력망 용량과 전기 요금, 폐열, 물 사용, 야생동물·그린벨트(Green Belt) 보호에 관한 증거를 받고 있다."
+            "x": "인공지능(AI)과 스마트기기를 활용한 신종 부정행위를 막기 위해 앞으로 간호사 등 보건의료인 국가시험에서 필기시험 문제지를 회수한다. 수험생이 사용한 문제지를 확보해 부정행위 정황을 파악하고, 추후 의혹이 제기될 경우 검증 자료로 활용하기 위해서다."
           },
           {
             "t": "p",
-            "x": "위원회는 개발업체들이 내세우는 일자리와 경제 효과가 실제로 타당한지도 따져볼 계획이다. 토비 퍼킨스(Toby Perkins) MP 위원장은 \"데이터센터는 AI와 영국 디지털 경제의 성장에 매우 중요할 것이다… 그러나 더 많이 짓는 데는 어려운 선택이 따를 것\"이라고 말했다. 서면 증거는 12월 21일까지 받으며, 정부 자체 협의는 1월 8일에 마감된다."
+            "x": "한국보건의료인국가시험원(국시원)은 지필시험(PBT) 종료 후 감독관이 문제지를 회수하도록 했다고 5일 밝혔다. 대상은 간호사, 영양사, 임상병리사, 방사선사, 물리치료사 등 지필시험을 실시하는 직종이며, 5일 작업치료사·보건의료정보관리사 시험에 처음 적용된다. 간호사 필기시험일은 내년 1월 22일이다."
+          },
+          {
+            "t": "p",
+            "x": "국시원은 감독관 지시에 불응하면 부정행위 등으로 처벌될 수 있다고 안내했다. 컴퓨터 시험(CBT)인 의사 국가시험에도 가운형 전신가리개 등을 적용해 부정행위에 대응한다는 방침이다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "MPs probe the price of\nBritain's AI datacenters",
-          "body": "A Commons committee is seeking evidence on planning rules for 100 MW-plus datacenters, from grid power to water use.",
-          "mini_headline": "MPs probe AI datacenter costs",
+        "ko": {
+          "headline": "보건의료 국시 문제지\n회수해 AI 부정 추적",
+          "body": "간호사 등 보건의료인 국가시험에서 문제지를 회수해 AI 활용 부정행위를 추적한다.",
+          "mini_headline": "국시 AI 부정 추적",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+                "cap": "국가시험 현장 점검하는 정은경 보건복지부 장관"
               },
               {
                 "t": "p",
-                "x": "The House of Commons' National Policy Statement for Data Centres Committee has launched a call for evidence as it scrutinizes the government's proposed planning framework for nationally significant datacenter developments. MPs are asking whether the proposed 100 MW threshold is pitched at the right level, and are seeking evidence on grid capacity and electricity bills, waste heat, water use, and protection for wildlife and Green Belt land."
+                "x": "인공지능(AI)과 스마트기기를 활용한 신종 부정행위를 막기 위해 앞으로 간호사 등 보건의료인 국가시험에서 필기시험 문제지를 회수한다. 수험생이 사용한 문제지를 확보해 부정행위 정황을 파악하고, 추후 의혹이 제기될 경우 검증 자료로 활용하기 위해서다."
               },
               {
                 "t": "p",
-                "x": "They also want to establish whether the jobs and economic benefits touted by developers stack up. \"Data centres will be crucial to the growth of AI and the UK's digital economy... But building more of them will come with difficult choices,\" said committee chair Toby Perkins MP. Written evidence is accepted until December 21; the government's own consultation closes on January 8."
+                "x": "한국보건의료인국가시험원(국시원)은 지필시험(PBT) 종료 후 감독관이 문제지를 회수하도록 했다고 5일 밝혔다. 대상은 간호사, 영양사, 임상병리사, 방사선사, 물리치료사 등 지필시험을 실시하는 직종이며, 5일 작업치료사·보건의료정보관리사 시험에 처음 적용된다. 간호사 필기시험일은 내년 1월 22일이다."
+              },
+              {
+                "t": "p",
+                "x": "국시원은 감독관 지시에 불응하면 부정행위 등으로 처벌될 수 있다고 안내했다. 컴퓨터 시험(CBT)인 의사 국가시험에도 가운형 전신가리개 등을 적용해 부정행위에 대응한다는 방침이다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "영국 MPs, AI\n데이터센터 비용 점검",
-          "body": "하원 위원회가 100 MW-plus 데이터센터 계획 규칙을 두고 의견을 구한다.",
-          "mini_headline": "AI 데이터센터 비용 따지는 MPs",
+        "en": {
+          "headline": "Health exam papers collected\nto track AI-aided cheating",
+          "body": "Exam papers will be collected at national exams for nurses and other health workers to track AI-assisted cheating.",
+          "mini_headline": "Tracking AI cheating in exams",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+                "cap": "Health and Welfare Minister Jeong Eun-kyeong inspecting a national exam site"
               },
               {
                 "t": "p",
-                "x": "영국 하원의 데이터센터 국가정책성명위원회(National Policy Statement for Data Centres Committee)가 국가적으로 중요한 데이터센터 개발을 다룰 정부의 계획 체계안을 검토하며 증거 제출을 요청했다. MPs는 제안된 100 MW 기준이 적절한지 묻고, 전력망 용량과 전기 요금, 폐열, 물 사용, 야생동물·그린벨트(Green Belt) 보호에 관한 증거를 받고 있다."
+                "x": "To prevent new forms of cheating using artificial intelligence (AI) and smart devices, written exam papers will now be collected at national licensing exams for health professionals such as nurses. The aim is to secure the papers used by candidates to identify signs of cheating and to use them as evidence for verification if suspicions are raised later."
               },
               {
                 "t": "p",
-                "x": "위원회는 개발업체들이 내세우는 일자리와 경제 효과가 실제로 타당한지도 따져볼 계획이다. 토비 퍼킨스(Toby Perkins) MP 위원장은 \"데이터센터는 AI와 영국 디지털 경제의 성장에 매우 중요할 것이다… 그러나 더 많이 짓는 데는 어려운 선택이 따를 것\"이라고 말했다. 서면 증거는 12월 21일까지 받으며, 정부 자체 협의는 1월 8일에 마감된다."
+                "x": "The Korea Health Personnel Licensing Examination Institute said on the 5th that it has had proctors collect exam papers after paper-based tests (PBT) end. The measure covers professions that hold paper-based exams, including nurses, dietitians, clinical laboratory technologists, radiological technologists and physical therapists, and was first applied on the 5th to the occupational therapist and health information manager exams. The nursing written exam is on January 22 next year."
+              },
+              {
+                "t": "p",
+                "x": "The institute said that refusing to follow proctors' instructions may be punished as cheating, among other things. It also plans to counter cheating in the computer-based (CBT) national exam for doctors with measures such as gown-style full-body covers."
               }
             ]
           }
         },
         "ja": {
-          "headline": "英MPs、AI向け\nデータセンターの代償を検証",
-          "body": "英下院委員会が100 MW-plus級データセンターの計画規則について意見を募る。",
-          "mini_headline": "英MPs、AIデータセンターの代償を検証",
+          "headline": "保健医療の国家試験\n問題用紙回収でAI不正追跡",
+          "body": "看護師など保健医療人の国家試験で問題用紙を回収し、AIを使った不正を追跡する。",
+          "mini_headline": "国試のAI不正を追跡",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+                "cap": "国家試験の現場を点検するチョン・ウンギョン(정은경)保健福祉部長官"
               },
               {
                 "t": "p",
-                "x": "英下院の「データセンターに関する国家政策声明委員会」(National Policy Statement for Data Centres Committee)は、国家的に重要なデータセンター開発に向けた政府の計画枠組み案を精査するため、証拠の提出を呼びかけた。MPsは、提案された100 MWという基準が適切な水準かどうかを問い、送電網の容量と電気料金、廃熱、水の使用、野生生物とグリーンベルト(Green Belt)の保護について証拠を求めている。"
+                "x": "人工知能(AI)やスマート機器を使った新手の不正行為を防ぐため、今後、看護師など保健医療人の国家試験で筆記試験の問題用紙を回収する。受験者が使った問題用紙を確保して不正の形跡を把握し、後に疑惑が浮上した場合に検証資料として活用するためだ。"
               },
               {
                 "t": "p",
-                "x": "委員会は、開発業者がうたう雇用や経済効果が本当に見合うのかも確かめたい考えだ。委員長のトビー・パーキンス(Toby Perkins) MPは「データセンターはAIと英国のデジタル経済の成長に不可欠となる……しかし、さらに建設するには難しい選択が伴う」と述べた。書面での証拠は12月21日まで受け付け、政府自身の意見公募は1月8日に締め切られる。"
+                "x": "韓国保健医療人国家試験院(国試院)は5日、筆記試験(PBT)の終了後に監督官が問題用紙を回収するようにしたと明らかにした。対象は看護師、栄養士、臨床検査技師、放射線技師、理学療法士など筆記試験を実施する職種で、5日の作業療法士・保健医療情報管理士の試験で初めて適用される。看護師の筆記試験日は来年1月22日だ。"
+              },
+              {
+                "t": "p",
+                "x": "国試院は、監督官の指示に従わない場合は不正行為などとして処罰されうると案内した。コンピューター試験(CBT)である医師国家試験でも、ガウン型の全身目隠しなどを導入して不正行為に対応する方針だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "英国MPs调查\nAI数据中心的代价",
-          "body": "英国下议院委员会就100 MW-plus数据中心规划规则征集证据，涉及电网与用水。",
-          "mini_headline": "MPs调查AI数据中心成本",
+          "headline": "保健医疗国考\n回收试卷追查AI作弊",
+          "body": "护士等保健医疗人员国家考试将回收试卷，追查利用AI的作弊行为。",
+          "mini_headline": "国考追查AI作弊",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+                "cap": "保健福祉部长官 정은경 视察国家考试现场"
               },
               {
                 "t": "p",
-                "x": "英国下议院数据中心国家政策声明委员会（National Policy Statement for Data Centres Committee）发起证据征集，审查政府针对具有国家重要意义的数据中心开发项目提出的规划框架。MPs正在询问拟议的100 MW门槛是否设定得当，并就电网容量与电费、余热、用水以及野生动物和绿化带（Green Belt）保护征集证据。"
+                "x": "为防范利用人工智能（AI）和智能设备的新型作弊行为，今后护士等保健医疗人员国家考试将回收笔试试卷。此举旨在掌握考生所用试卷以发现作弊迹象，并在日后出现疑点时作为核查材料。"
               },
               {
                 "t": "p",
-                "x": "他们还希望确认开发商所宣传的就业和经济效益是否站得住脚。委员会主席Toby Perkins MP表示：“数据中心对于AI和英国数字经济的增长至关重要……但建设更多数据中心将面临艰难抉择。”书面证据的提交截止日期为12月21日；政府自身的咨询将于1月8日结束。"
+                "x": "韩国保健医疗人国家考试院（国考院）5日表示，已规定在纸笔考试（PBT）结束后由监考人员回收试卷。适用对象为护士、营养师、临床病理师、放射技师、物理治疗师等实行纸笔考试的职种，5日的作业治疗师和保健医疗信息管理师考试首次适用。护士笔试日期为明年1月22日。"
+              },
+              {
+                "t": "p",
+                "x": "国考院提醒，不服从监考人员指示者可能以作弊等名义受到处罚。对于采用计算机考试（CBT）的医师国家考试，也将采用长袍式全身遮挡罩等措施应对作弊。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MPs británicos examinan el\ncosto de centros de datos de IA",
-          "body": "Un comité de los Comunes pide pruebas sobre la planificación de centros de datos de 100 MW-plus, de la red al agua.",
-          "mini_headline": "Los MPs examinan los centros de datos de IA",
+          "headline": "Exámenes sanitarios recogerán\nhojas contra el fraude con AI",
+          "body": "En los exámenes nacionales de enfermería y otras áreas de salud se recogerán las hojas para rastrear fraudes con AI.",
+          "mini_headline": "Rastreo de fraude con AI en exámenes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+                "cap": "La ministra de Salud y Bienestar, Jeong Eun-kyeong, inspecciona una sede de exámenes nacionales"
               },
               {
                 "t": "p",
-                "x": "El Comité de la Declaración de Política Nacional para Centros de Datos (National Policy Statement for Data Centres Committee) de la Cámara de los Comunes ha abierto una convocatoria de pruebas mientras examina el marco de planificación propuesto por el Gobierno para los desarrollos de centros de datos de importancia nacional. Los diputados (MPs) preguntan si el umbral propuesto de 100 MW está fijado en el nivel adecuado y buscan pruebas sobre la capacidad de la red y las facturas eléctricas, el calor residual, el uso de agua y la protección de la fauna silvestre y del Green Belt."
+                "x": "Para impedir nuevas formas de fraude con inteligencia artificial (AI) y dispositivos inteligentes, a partir de ahora se recogerán los cuadernillos de las pruebas escritas en los exámenes nacionales de profesionales sanitarios como enfermeros. El objetivo es conservar los cuadernillos usados por los aspirantes para detectar indicios de fraude y utilizarlos como material de verificación si surgen sospechas más adelante."
               },
               {
                 "t": "p",
-                "x": "También quieren determinar si los empleos y los beneficios económicos que pregonan los promotores se sostienen. \"Los centros de datos serán cruciales para el crecimiento de la IA y de la economía digital del Reino Unido... Pero construir más de ellos implicará decisiones difíciles\", dijo el presidente del comité, Toby Perkins MP. Se aceptan pruebas escritas hasta el 21 de diciembre; la consulta del propio Gobierno cierra el 8 de enero."
+                "x": "El Instituto Coreano de Exámenes de Licencia para Profesionales de la Salud informó el día 5 que los supervisores recogerán los cuadernillos al terminar las pruebas en papel (PBT). La medida abarca las profesiones con examen en papel, como enfermería, nutrición, patología clínica, radiología y fisioterapia, y se aplicó por primera vez el día 5 en los exámenes de terapia ocupacional y de gestión de información sanitaria. El examen escrito de enfermería será el 22 de enero del próximo año."
+              },
+              {
+                "t": "p",
+                "x": "El instituto advirtió que no acatar las instrucciones de los supervisores puede sancionarse como fraude, entre otros. También prevé hacer frente al fraude en el examen nacional de medicina, que se realiza por computadora (CBT), con medidas como cubiertas de cuerpo entero tipo bata."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "영국 MPs, AI\n데이터센터 비용 점검",
-          "body": "하원 위원회가 100 MW-plus 데이터센터 계획 규칙에 관한 의견을 구한다.",
-          "mini_headline": "AI 데이터센터 비용 따지는 MPs",
+        "en": {
+          "headline": "Health exam papers collected\nto track AI-aided cheating",
+          "body": "Exam papers will be collected at national exams for nurses and other health workers to track AI-assisted cheating.",
+          "mini_headline": "Tracking AI cheating in exams",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+                "cap": "Health and Welfare Minister Jeong Eun-kyeong inspecting a national exam site"
               },
               {
                 "t": "p",
-                "x": "영국 하원의 데이터센터 국가정책성명위원회(National Policy Statement for Data Centres Committee)가 국가적으로 중요한 데이터센터 개발에 관한 정부의 계획 체계안을 검토하며 증거 제출을 요청했다. MPs는 제안된 100 MW 기준이 적절한 수준인지 묻고, 전력망 용량과 전기 요금, 폐열, 물 사용, 야생동물과 그린벨트(Green Belt) 보호에 관한 증거를 구하고 있다."
+                "x": "To prevent new forms of cheating using artificial intelligence (AI) and smart devices, written exam papers will now be collected at national licensing exams for health professionals such as nurses. The aim is to secure the papers used by candidates to identify signs of cheating and to use them as evidence for verification if suspicions are raised later."
               },
               {
                 "t": "p",
-                "x": "위원회는 개발업체들이 내세우는 일자리와 경제적 효과가 실제로 타당한지도 확인하려 한다. 토비 퍼킨스(Toby Perkins) MP 위원장은 \"데이터센터는 AI와 영국 디지털 경제의 성장에 매우 중요할 것이다… 그러나 더 많이 짓는 데는 어려운 선택이 따를 것\"이라고 말했다. 서면 증거는 12월 21일까지 받으며, 정부 자체 협의는 1월 8일에 마감된다."
+                "x": "The Korea Health Personnel Licensing Examination Institute said on the 5th that it has had proctors collect exam papers after paper-based tests (PBT) end. The measure covers professions that hold paper-based exams, including nurses, dietitians, clinical laboratory technologists, radiological technologists and physical therapists, and was first applied on the 5th to the occupational therapist and health information manager exams. The nursing written exam is on January 22 next year."
+              },
+              {
+                "t": "p",
+                "x": "The institute said that refusing to follow proctors' instructions may be punished as cheating, among other things. It also plans to counter cheating in the computer-based (CBT) national exam for doctors with measures such as gown-style full-body covers."
               }
             ]
           }
         },
         "ja": {
-          "headline": "英MPs、AI向け\nデータセンターの代償を検証",
-          "body": "英下院委員会が100 MW-plus級データセンターの計画規則について意見を募る。",
-          "mini_headline": "英MPs、AIデータセンターの代償を検証",
+          "headline": "保健医療の国家試験\n問題用紙回収でAI不正追跡",
+          "body": "看護師など保健医療人の国家試験で問題用紙を回収し、AIを使った不正を追跡する。",
+          "mini_headline": "国試のAI不正を追跡",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+                "cap": "国家試験の現場を点検するチョン・ウンギョン(정은경)保健福祉部長官"
               },
               {
                 "t": "p",
-                "x": "英下院の「データセンターに関する国家政策声明委員会」(National Policy Statement for Data Centres Committee)は、国家的に重要なデータセンター開発に向けた政府の計画枠組み案を精査するため、証拠の提出を呼びかけた。MPsは、提案された100 MWという基準が適切な水準かどうかを問い、送電網の容量と電気料金、廃熱、水の使用、野生生物とグリーンベルト(Green Belt)の保護について証拠を求めている。"
+                "x": "人工知能(AI)やスマート機器を使った新手の不正行為を防ぐため、今後、看護師など保健医療人の国家試験で筆記試験の問題用紙を回収する。受験者が使った問題用紙を確保して不正の形跡を把握し、後に疑惑が浮上した場合に検証資料として活用するためだ。"
               },
               {
                 "t": "p",
-                "x": "委員会は、開発業者がうたう雇用や経済効果が本当に見合うのかも確かめたい考えだ。委員長のトビー・パーキンス(Toby Perkins) MPは「データセンターはAIと英国のデジタル経済の成長に不可欠となる……しかし、さらに建設するには難しい選択が伴う」と述べた。書面での証拠は12月21日まで受け付け、政府自身の意見公募は1月8日に締め切られる。"
+                "x": "韓国保健医療人国家試験院(国試院)は5日、筆記試験(PBT)の終了後に監督官が問題用紙を回収するようにしたと明らかにした。対象は看護師、栄養士、臨床検査技師、放射線技師、理学療法士など筆記試験を実施する職種で、5日の作業療法士・保健医療情報管理士の試験で初めて適用される。看護師の筆記試験日は来年1月22日だ。"
+              },
+              {
+                "t": "p",
+                "x": "国試院は、監督官の指示に従わない場合は不正行為などとして処罰されうると案内した。コンピューター試験(CBT)である医師国家試験でも、ガウン型の全身目隠しなどを導入して不正行為に対応する方針だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "英国MPs调查\nAI数据中心的代价",
-          "body": "英国下议院委员会就100 MW-plus数据中心规划规则征集证据，涉及电网与用水。",
-          "mini_headline": "MPs调查AI数据中心成本",
+          "headline": "保健医疗国考\n回收试卷追查AI作弊",
+          "body": "护士等保健医疗人员国家考试将回收试卷，追查利用AI的作弊行为。",
+          "mini_headline": "国考追查AI作弊",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+                "cap": "保健福祉部长官 정은경 视察国家考试现场"
               },
               {
                 "t": "p",
-                "x": "英国下议院数据中心国家政策声明委员会（National Policy Statement for Data Centres Committee）发起证据征集，审查政府针对具有国家重要意义的数据中心开发项目提出的规划框架。MPs正在询问拟议的100 MW门槛是否设定得当，并就电网容量与电费、余热、用水以及野生动物和绿化带（Green Belt）保护征集证据。"
+                "x": "为防范利用人工智能（AI）和智能设备的新型作弊行为，今后护士等保健医疗人员国家考试将回收笔试试卷。此举旨在掌握考生所用试卷以发现作弊迹象，并在日后出现疑点时作为核查材料。"
               },
               {
                 "t": "p",
-                "x": "他们还希望确认开发商所宣传的就业和经济效益是否站得住脚。委员会主席Toby Perkins MP表示：“数据中心对于AI和英国数字经济的增长至关重要……但建设更多数据中心将面临艰难抉择。”书面证据的提交截止日期为12月21日；政府自身的咨询将于1月8日结束。"
+                "x": "韩国保健医疗人国家考试院（国考院）5日表示，已规定在纸笔考试（PBT）结束后由监考人员回收试卷。适用对象为护士、营养师、临床病理师、放射技师、物理治疗师等实行纸笔考试的职种，5日的作业治疗师和保健医疗信息管理师考试首次适用。护士笔试日期为明年1月22日。"
+              },
+              {
+                "t": "p",
+                "x": "国考院提醒，不服从监考人员指示者可能以作弊等名义受到处罚。对于采用计算机考试（CBT）的医师国家考试，也将采用长袍式全身遮挡罩等措施应对作弊。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MPs británicos examinan el\ncosto de centros de datos de IA",
-          "body": "Un comité de los Comunes pide pruebas sobre la planificación de centros de datos de 100 MW-plus, de la red al agua.",
-          "mini_headline": "Los MPs examinan los centros de datos de IA",
+          "headline": "Exámenes sanitarios recogerán\nhojas contra el fraude con AI",
+          "body": "En los exámenes nacionales de enfermería y otras áreas de salud se recogerán las hojas para rastrear fraudes con AI.",
+          "mini_headline": "Rastreo de fraude con AI en exámenes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.theregister.com/222760.jpg?imageId=222760&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+                "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+                "cap": "La ministra de Salud y Bienestar, Jeong Eun-kyeong, inspecciona una sede de exámenes nacionales"
               },
               {
                 "t": "p",
-                "x": "El Comité de la Declaración de Política Nacional para Centros de Datos (National Policy Statement for Data Centres Committee) de la Cámara de los Comunes ha abierto una convocatoria de pruebas mientras examina el marco de planificación propuesto por el Gobierno para los desarrollos de centros de datos de importancia nacional. Los diputados (MPs) preguntan si el umbral propuesto de 100 MW está fijado en el nivel adecuado y buscan pruebas sobre la capacidad de la red y las facturas eléctricas, el calor residual, el uso de agua y la protección de la fauna silvestre y del Green Belt."
+                "x": "Para impedir nuevas formas de fraude con inteligencia artificial (AI) y dispositivos inteligentes, a partir de ahora se recogerán los cuadernillos de las pruebas escritas en los exámenes nacionales de profesionales sanitarios como enfermeros. El objetivo es conservar los cuadernillos usados por los aspirantes para detectar indicios de fraude y utilizarlos como material de verificación si surgen sospechas más adelante."
               },
               {
                 "t": "p",
-                "x": "También quieren determinar si los empleos y los beneficios económicos que pregonan los promotores se sostienen. \"Los centros de datos serán cruciales para el crecimiento de la IA y de la economía digital del Reino Unido... Pero construir más de ellos implicará decisiones difíciles\", dijo el presidente del comité, Toby Perkins MP. Se aceptan pruebas escritas hasta el 21 de diciembre; la consulta del propio Gobierno cierra el 8 de enero."
+                "x": "El Instituto Coreano de Exámenes de Licencia para Profesionales de la Salud informó el día 5 que los supervisores recogerán los cuadernillos al terminar las pruebas en papel (PBT). La medida abarca las profesiones con examen en papel, como enfermería, nutrición, patología clínica, radiología y fisioterapia, y se aplicó por primera vez el día 5 en los exámenes de terapia ocupacional y de gestión de información sanitaria. El examen escrito de enfermería será el 22 de enero del próximo año."
+              },
+              {
+                "t": "p",
+                "x": "El instituto advirtió que no acatar las instrucciones de los supervisores puede sancionarse como fraude, entre otros. También prevé hacer frente al fraude en el examen nacional de medicina, que se realiza por computadora (CBT), con medidas como cubiertas de cuerpo entero tipo bata."
               }
             ]
           }
