@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "issue": "AI 안경, 가격대도 쓰는 곳도 넓힌다",
+    "date": "2026.12.06",
+    "section": "GADGETS",
+    "accent": "#ff5a4d",
+    "note": "원문·1차 자료 대조(12-06 재확인): Mercedes 카드는 Notebookcheck(12.04) 대신 Mercedes-Benz Group 원문 페이지(datePublished 2026-12-01)로 출처·날짜를 바꾸고 시간순으로 2번째 자리로 옮김. 원문에서 내비·가상 비서·메시지·통화를 안경으로, 음악·라디오는 차 스피커로, MB.OS 모델(CLA·GLA·GLB·전기 C·GLC·AMG GT 4도어·VLE·EQS·GLE·GLS·S) 내년 초 시작 확인. Digital Trends 11.26(Reuters 인용): Consumentenbond·Offlimits 소송, 판매 중지 청구, 피고마다 하루 €10만·상한 €1억, 12월 중순 결정 확인(심리 11.26 암스테르담). Gizmochina 12.02: 20MP Sony IMX388D·139개어(회사 주장)·$119.99 확인. Verge 12.03: 예약분 당일 출고·$2,195·51도·'Hey Specs'·12MP 확인. Notebookcheck 12.03: 이달 공개 예고는 Xiaomi 공식, 세 버전은 중국 소문, 1세대는 중국 전용 확인. 고침: 제목 '값도 자리도'→'가격대도 쓰는 곳도', Snap 제목 한 줄 19자→두 줄, 마지막 카드에 12월 중순 법원 결정을 걸어 결론으로 닫음. 미디어: Snap 사진은 Snap 공식(Verge 'Image: Snap'). Mercedes는 pipeline 이미지가 Notebookcheck가 Meta 로고를 얹은 합성이라 쓰지 않고 Mercedes-Benz 공식 페이지 원본(ai-glasses-017)을 src/에 받아 photo로. 나머지 stat.",
+    "sources": [
+      "Digital Trends — Meta is staring at a smart glasses ban in another country over privacy fears (2026.11.26)",
+      "Mercedes-Benz Group — Mercedes-Benz and Meta announce strategic collaboration to bring AI glasses into the in-car experience (2026.12.01)",
+      "Gizmochina — Rollme launches MaxView AI smart glasses with a 20MP Sony camera and real-time translation (2026.12.02)",
+      "The Verge — Snap's $2,195 augmented reality glasses are here — who wants some Specs? (2026.12.03)",
+      "Notebookcheck — Xiaomi announces new AI smart glasses slated to debut later this month (2026.12.03)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 가젯 · 11.26~12.03",
+      "thread": [
+        {
+          "d": "11.26",
+          "t": "소송",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.01",
+          "t": "운전석",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.02",
+          "t": "저가형",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.03",
+          "t": "AR 출고",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        },
+        {
+          "d": "12.03",
+          "t": "샤오미",
+          "c": "#ff5a4d",
+          "s": "GADGETS"
+        }
+      ],
+      "thread_note": "AI 안경이 가격대마다 쏟아지며 쓰는 자리도, 반발도 함께 넓어진다",
+      "eyebrow": "흐름 · 가젯",
+      "headline": "AI 안경, 가격대도\n쓰는 곳도 넓힌다",
+      "body": "한 건씩 보면 신제품 소식이다. 묶어 보면 소송이 걸린 와중에도 $119.99부터 $2,195까지, 운전석까지 번진다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.11.26",
+      "headline": "몰래 촬영, 법정에 서다",
+      "body": "네덜란드 소비자연맹과 시민단체가 Meta 안경 판매 중지 등을 법원에 청구했다. 결정은 12월 중순에 나온다.",
+      "foot": "2026.11.26",
+      "_src": "https://www.digitaltrends.com/wearables/meta-smart-glasses-dutch-privacy-lawsuit/",
+      "_id": "meta-glasses-dutch-lawsuit",
+      "stat_top": "하루 €10만씩",
+      "stat_arrow": "피고마다 청구한 강제금, 상한은",
+      "stat_bottom": "€1억",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.01",
+      "headline": "이제 운전석까지",
+      "body": "Mercedes-Benz가 내년 초부터 MB.OS 차에서 내비·통화·메시지를 Meta AI 안경으로 돌린다. 음악은 차 스피커로.",
+      "foot": "2026.12.01",
+      "_src": "https://group.mercedes-benz.com/technology/innovation/collaboration/ai-glasses.html",
+      "_id": "mercedes-meta-glasses-car",
+      "media": "src/mercedes-meta-ai-glasses-cabin.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "카메라 안경 $119.99",
+      "body": "Rollme MaxView는 20MP Sony 카메라, 139개어 번역(회사 주장), 음성 비서를 담고 $119.99에 나왔다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.gizmochina.com/2026/12/02/rollme-maxview-smart-glasses-launched-specs-price/",
+      "_id": "rollme-maxview-ai-glasses",
+      "stat_top": "20MP 카메라·139개어 번역",
+      "stat_arrow": "출시가",
+      "stat_bottom": "$119.99",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "Snap Specs,\n$2,195에 출고",
+      "body": "예약분이 3일 출고를 시작했다. 51도 시야에 컬러 화면을 띄우고 'Hey Specs'로 AI 비서를 부른다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
+      "_id": "snap-specs-us-shipping",
+      "media": "pipeline/media/snap-specs-us-shipping.jpg"
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.12.03",
+      "headline": "Xiaomi도 2세대 예고",
+      "body": "Xiaomi도 이달 새 AI 안경을 낸다. 제품은 쏟아지고, 몰래 촬영에 대한 첫 판단은 이달 중순 네덜란드 법원이 내린다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.notebookcheck.net/Xiaomi-announces-new-AI-smart-glasses-slated-to-debut-later-this-month.1466621.0.html",
+      "_id": "xiaomi-aiglasses-gen2",
+      "stat_top": "1세대 카메라 안경은 중국 전용",
+      "stat_arrow": "이달 후속작, 소문으로는",
+      "stat_bottom": "세 가지 버전",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
