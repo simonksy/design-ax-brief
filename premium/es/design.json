@@ -14984,6 +14984,169 @@
           "x": "Las empresas pueden licenciar el modelo y ajustarlo con sus propios datos. Los usuarios pueden probarlo gratis y los desarrolladores tienen acceso a la API y a la documentación."
         }
       ]
+    },
+    "design/ideogram-illustrator-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Genera vectores editables, convierte imágenes a SVG y crea y edita imágenes sin salir de Illustrator. Los resultados aparecen en tu mesa de trabajo y los vectores llegan como trazados editables. Es gratuito en Adobe Exchange para Illustrator 2022 y versiones posteriores, en macOS y Windows. Las generaciones consumen tus créditos de Ideogram."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+          "cap": "Illustrator con iconos vectoriales editables de merchandising y un emblema de un ganso en la mesa de trabajo, y el panel de Ideogram abierto en Generate Vector"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Generate Vector ejecuta Ideogram Vector y devuelve un SVG en lugar de píxeles, de modo que iconos, logotipos y emblemas llegan como formas que se pueden recolorear y remodelar. El Vectorizer convierte en SVG una imagen seleccionada en la mesa de trabajo, con los niveles Simple, Detailed o Auto."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+          "cap": "Parche redondo de la gira BLACK VEIN, vectorizado en el nivel Detailed"
+        },
+        {
+          "t": "p",
+          "x": "La generación de imágenes permite elegir el modelo que prefieras, incluido Ideogram 4.5, y Precise Edit cambia un detalle a partir de una frase que lo describe, mientras la tipografía, la textura y la composición se quedan donde estaban."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+          "cap": "El mismo póster de la gira Black Vein tras Precise Edit, ahora con fecha SAT OCT 20"
+        },
+        {
+          "t": "p",
+          "x": "El plugin se instala gratis desde Adobe Exchange; generar, editar y vectorizar consume créditos del espacio de trabajo de Ideogram que elijas al iniciar sesión. No hace falta una clave de API."
+        }
+      ]
+    },
+    "design/comfy-agent-desktop-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "4 de diciembre de 2026 (hora local) - Comfy Org anunció que Comfy Agent, un agente de AI que crea flujos de trabajo conversando dentro de ComfyUI, ya puede usarse también con ComfyUI en local en la aplicación de escritorio Comfy Desktop."
+        },
+        {
+          "t": "p",
+          "x": "Comfy Agent es un agente de AI que, cuando le describes por chat lo que quieres crear, construye, ejecuta y corrige el flujo de trabajo en el lienzo de ComfyUI. Se lanzó en octubre de 2026 como versión beta para Comfy Cloud."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
+        },
+        {
+          "t": "p",
+          "x": "La mayor diferencia en el entorno local es que basta con pedir el nodo que se quiere para que el agente escriba el código, lo instale y lo integre en el flujo de trabajo. Además, lee la GPU y la VRAM del PC, junto con los modelos y nodos personalizados instalados, para montar flujos adaptados al hardware, y si falta algún modelo indica el nombre del archivo y propone descargarlo. Las formas de trabajar pueden guardarse como \"habilidades\" y reutilizarse."
+        },
+        {
+          "t": "p",
+          "x": "También se añadieron el trabajo en paralelo con hasta 5 flujos de trabajo, la estimación de créditos antes de ejecutar y una función para pasar un error al agente con 1 clic, entre otras."
+        },
+        {
+          "t": "p",
+          "x": "Ejecutar flujos de trabajo en la GPU local es gratis en sí, pero el modelo de lenguaje de Comfy Agent funciona mediante la API a través del servicio en línea de Comfy, por lo que también consume Comfy Credits en local."
+        }
+      ]
+    },
+    "design/purple-dashboard-slop-lint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
+        },
+        {
+          "t": "p",
+          "x": "Pide a un modelo que construya un dashboard y recibirás siempre la misma página: botones índigo, tarjetas con glassmorphism, una insignia LIVE que parpadea y un antetítulo en monoespaciada que dice // SYSTEM STATUS: OPTIMAL. El resultado no falla porque el modelo sea malo con CSS. Falla porque nada en tu flujo de trabajo comprueba si un elemento visual motiva una acción del usuario."
+        },
+        {
+          "t": "p",
+          "x": "Los modelos predicen el siguiente token más probable; sin restricciones, la UI más probable es la media estadística de todos los tutoriales de Tailwind y las piezas de Dribbble: degradados morados, tarjetas redondeadas, Inter, cuadrículas de funciones a tres columnas. Hay dos palancas que funcionan: restringir la generación con un prompt de sistema que nombre los vicios y restringir la revisión con comprobaciones automáticas."
+        },
+        {
+          "t": "p",
+          "x": "La prueba motivated-move convierte el gusto en una lista de verificación: cada adorno visual debe orientar al usuario, comunicar un cambio de estado o dirigir la atención hacia una acción prioritaria. Un pequeño lint con regex sobre los literales de cadena detecta fugas de contexto en los textos y se conecta a CI como hook pre-push. Las insignias en estados que nunca cambian son decoración. Los tokens de diseño eliminan por completo el degradado de índigo a violeta (#6366f1 a #8b5cf6)."
+        },
+        {
+          "t": "p",
+          "x": "La supresión solo con prompts vuelve hacia la media a medida que crece la conversación, así que conviene reinyectar las reglas de diseño o empezar una sesión nueva por funcionalidad. Mantén la lista de reglas en menos de una pantalla: las reglas breves y absolutas se cumplen."
+        }
+      ]
+    },
+    "design/archdaily-textual-prompts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+          "cap": "© Ulises (@ulises.studio)"
+        },
+        {
+          "t": "p",
+          "x": "Con el desarrollo de la inteligencia artificial generativa, el diálogo centenario entre escritura y arquitectura adquiere una nueva dimensión. En un estudio de 2025, Emel Cantürk Akyildiz examinó cómo 28 estudiantes de arquitectura usaban herramientas de generación de imágenes y encontró dificultades ligadas a un vocabulario técnico limitado, mientras que los prompts estructurados con más precisión daban resultados más satisfactorios."
+        },
+        {
+          "t": "p",
+          "x": "Un pequeño experimento usó la House in Leiria de Aires Mateus, con tres prompts que generaron imágenes exteriores del mismo edificio sin nombrar el proyecto ni a sus arquitectos: descripción básica, narrativa y terminología técnica."
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+          "cap": "Imagen creada en Magnific. © Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "El prompt narrativo produjo la imagen que más se alejaba del original, mientras que el técnico produjo la que más se le parecía. Términos como prisma, hastial, cumbrera, envolvente del edificio y sustracción volumétrica ayudan a establecer relaciones geométricas. El vocabulario técnico ayuda a guiar la representación, mientras que el lenguaje descriptivo básico o poético puede desviarla."
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+          "cap": "Imagen creada en Magnific. © Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "Por tanto, la inteligencia artificial no sustituye el conocimiento arquitectónico; refuerza su importancia."
+        }
+      ]
+    },
+    "design/rgb-mocap-toyxyz-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "RGB MoCap, de toyxyz, es una aplicación gratuita de captura de movimiento para Windows que convierte en animación 3D los movimientos de personas grabadas con una cámara normal. Estima el movimiento corporal a partir de 1 o varios vídeos, sin trajes ni marcadores. Permite alternar entre modelos de AI publicados por instituciones de investigación, como ExMR, FlowHMR y GVHMR, y, a diferencia de los servicios en la nube, procesa los vídeos sin enviarlos al exterior."
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+          "cap": "Pantalla de RGB MoCap. A la izquierda, el vídeo original; en el visor 3D central, la malla corporal estimada; y en la línea de tiempo inferior, los intervalos de contacto con el suelo (Lock) de los pies izquierdo y derecho"
+        },
+        {
+          "t": "p",
+          "x": "El deslizamiento de los pies apoyados en el suelo puede reducirse con Motion Correction sin repetir la estimación de la AI. El movimiento puede redirigirse a hasta 8 personajes FBX en formato Mixamo, VRM y PMX, y el modelo de AI MAMMA estima los movimientos de hasta 8 personas a partir de vídeos de varias cámaras fijas."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Con el complemento RGB MoCap Bone Stream, los datos se envían en tiempo real a Blender 4.5 o posterior, y se pueden hornear hasta 36,000 fotogramas. El plugin RGB MoCap Connect para Unreal Engine envía el cuerpo y las expresiones faciales a Manny, Quinn y MetaHuman a través de Live Link."
+        },
+        {
+          "t": "p",
+          "x": "Requiere Windows de 64bit, una GPU de NVIDIA compatible con su controlador y OpenGL 4.3. La aplicación es gratuita bajo licencia MIT, pero los modelos de AI y los modelos corporales están sujetos a las condiciones de sus respectivos distribuidores, por lo que hay que revisar las condiciones de cada modelo antes de un uso comercial."
+        }
+      ]
     }
   }
 }

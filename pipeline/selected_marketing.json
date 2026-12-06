@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "marketing",
   "picks": [
     {
-      "title": "네이버, AI탭에도 광고 넣는다…AI 수익화 박차",
-      "url": "https://www.etnews.com/20261205000099",
-      "source": "전자신문 (etnews)",
+      "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls",
+      "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+      "source": "Adweek",
       "tool": "Marketing",
       "accent": "#ff8a3d",
       "motif": "frame",
-      "rationale": "New ad surface: Naver tests shopping ads inside its conversational AI Tab from Dec 14 for ~6 weeks, its second AI ad placement after AI Briefing (Naver front pick per brief; fnnews #2 dropped as same front).",
-      "published_iso": "2026-12-05T17:09:30+09:00",
-      "og_image": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
-      "excerpt": "네이버가 대화형 AI 검색 'AI탭'에 쇼핑 광고를 노출한다. 'AI 브리핑'에 이은 두 번째 AI 광고 지면으로, 12월 14일부터 다음달 25일까지 약 6주간 AI탭 내 쇼핑 광고 노출 테스트를 진행한다."
+      "rationale": "Scale signal for the newest ad surface: per OpenAI's CFO, ChatGPT ads hit a $3B annualized run rate off Cyber Monday, tripling since August - figure must be attributed to the CFO; not yet carded (11-19 madtimes card covered October's $100M+ spend).",
+      "published_iso": "2026-12-04T11:33:05-05:00",
+      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=600&h=315&crop=1",
+      "excerpt": "OpenAI's CFO said ChatGPT's ad business annualized a $3B run rate off Cyber Monday, tripling since August, while the company overall sits nearly 20% below its Q4 revenue outlook."
     },
     {
-      "title": "AdCP 3.3 lets AI agents buy TV spots and print alongside programmatic",
-      "url": "https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/",
+      "title": "Google tests product descriptions on Shopping ads at the bottom of AI Mode",
+      "url": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/",
       "source": "PPC Land",
       "tool": "Marketing",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "Concrete protocol release (269 changes, 5 new agent tools) extending agentic media buying to linear TV, print and OOH; last 3.x before 4.0.",
-      "published_iso": "2026-12-05T21:48:21Z",
-      "og_image": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg",
-      "excerpt": "AdCP 3.3 ships 269 changes, five new agent tools and 30-plus experimental features so AI buying and selling agents can transact linear TV spots, print and out-of-home alongside programmatic. It is the last planned 3.x minor before 4.0."
+      "rationale": "New ad-format test inside AI Mode answers (description/feature lines on Shopping ads) - changes what retailers' product feed copy must carry; distinct from the 11-10 AI summaries in Search ads.",
+      "published_iso": "2026-12-06T09:34:00Z",
+      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
+      "excerpt": "Google is testing short description/feature lines on some Shopping ads shown at the bottom of AI Mode answers; Google has not said whether its AI writes the lines or they come from retailer product data."
     },
     {
-      "title": "AI Models Don't Care About Your Brand, Your Views Or Your Production Budget",
-      "url": "https://www.adexchanger.com/streamlined/ai-models-dont-care-about-your-brand-your-views-or-your-production-budget/",
-      "source": "AdExchanger",
+      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month",
+      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+      "source": "Search Engine Journal",
       "tool": "Marketing",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "Directly actionable for creative teams: AI models cite plain, factual creator videos over polished ads, changing how video creative is produced for AI-mediated discovery.",
-      "published_iso": "2026-12-04T06:00:09+00:00",
-      "og_image": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg",
-      "excerpt": "Google spinoff Sundogs is teaching brands that AI models cite plain, factual creator videos rather than polished ads - reshaping how video creative is produced for AI-mediated discovery."
+      "rationale": "Directly actionable official guidance from Google's Ads liaison: low-volume lead-gen accounts can feed closed deals to Smart Bidding, which learns from as few as 10 a month.",
+      "published_iso": "2026-12-06T21:33:11+00:00",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png",
+      "excerpt": "Google Ads liaison Ginny Marvin explains how low-volume lead-gen accounts can bid toward qualified leads and feed closed deals as secondary conversions into Smart Bidding, which can learn from as few as 10 closed deals a month."
     },
     {
-      "title": "Firsthand's AI builds the landing page after the click, not before",
-      "url": "https://ppc.land/firsthands-ai-builds-the-landing-page-after-the-click-not-before/",
+      "title": "Dentsu's first ChatGPT plugin for a client is a golf course finder",
+      "url": "https://ppc.land/dentsus-first-chatgpt-plugin-for-a-client-is-a-golf-course-finder/",
       "source": "PPC Land",
       "tool": "Marketing",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "New launch (Adaptive Sites) that assembles post-click landing pages per visitor intent from approved content - changes how ad landing pages are designed and tested.",
-      "published_iso": "2026-12-04T18:39:21Z",
-      "og_image": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg",
-      "excerpt": "Firsthand launched Adaptive Sites, which uses AI to assemble a brand's post-click landing page from approved content based on why each visitor arrived, adjusting as they browse. Firsthand claims high-intent visitors convert at 3x, without a static-page test."
+      "rationale": "Concrete agency launch: Dentsu built a ChatGPT app for Golf Digest Online that compares tee times and hands users to GDO to book - a live test of whether AI-chat visits convert into sales.",
+      "published_iso": "2026-12-04T19:15:00Z",
+      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
+      "excerpt": "Dentsu Digital and Dentsu Soken built a ChatGPT app for Golf Digest Online that searches and compares open tee times and prices conversationally, then hands users to GDO's site to book - a test of whether AI-chat visits drive real bookings."
     },
     {
-      "title": "Sweetgreen Lets AI Take the Order but Keeps the Checkout",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/",
-      "source": "PYMNTS",
+      "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
+      "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
+      "source": "Digiday",
       "tool": "Marketing",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "Fresh brand launch of goal-based ordering inside ChatGPT while keeping checkout in its own app - a concrete agentic-commerce sales pattern; distinct from the 11-14 ChatGPT Wallet card.",
-      "published_iso": "2026-12-04T17:39:37+00:00",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg",
-      "excerpt": "Salad chain Sweetgreen launched ordering through OpenAI's ChatGPT, letting customers start from a goal rather than a menu, while keeping checkout on its own app."
+      "rationale": "Retailers launching their own AI shopping assistants to reclaim discovery from ChatGPT-style agents and sell new ad slots inside them - retail-media angle not covered by the 12-04 NIQ attribution card.",
+      "published_iso": "2026-12-04T05:01:00+00:00",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg",
+      "excerpt": "Retailers are launching their own AI shopping assistants to reclaim product discovery from ChatGPT-style agents and to monetize the new ad slots inside them."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.etnews.com/20261205000099": {
+      "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/": {
         "verdict": "new",
-        "nearest": "https://www.fnnews.com/news/202611081827405042",
+        "nearest": "https://www.madtimes.co.kr/news/articleView.html?idxno=29728",
         "new_action": ""
       },
-      "https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/": {
+      "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/": {
         "verdict": "new",
-        "nearest": "https://www.adexchanger.com/ai/former-pubmatic-execs-launch-a-startup-to-connect-buying-and-selling-agents/",
+        "nearest": "https://www.seroundtable.com/google-ads-ai-generated-summaries-42482.html",
         "new_action": ""
       },
-      "https://www.adexchanger.com/streamlined/ai-models-dont-care-about-your-brand-your-views-or-your-production-budget/": {
+      "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/": {
         "verdict": "new",
-        "nearest": "https://digiday.com/media/how-bustle-digital-group-is-helping-pampers-and-innisfree-show-up-in-ai-recommendations/",
+        "nearest": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/",
         "new_action": ""
       },
-      "https://ppc.land/firsthands-ai-builds-the-landing-page-after-the-click-not-before/": {
+      "https://ppc.land/dentsus-first-chatgpt-plugin-for-a-client-is-a-golf-course-finder/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.etnews.com/20261115000021",
         "new_action": ""
       },
-      "https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/": {
+      "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/": {
         "verdict": "new",
-        "nearest": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
+        "nearest": "https://ppc.land/niq-links-ai-shopping-picks-to-sales-at-over-90-us-e-retailers/",
         "new_action": ""
       }
     },
-    "note": "Dropped: #2 fnnews Naver AdBoost 125% (same Naver AI-ads front as #1, brief says <=1). #6 SER Bing AI Mode ad-targeting fix (follow-up of 11-21/11-28 Bing AI Mode ad cards; a promised fix, not a shipped release). #14 Amex ChatGPT Wallet to Plus (follow-up of 11-14 ChatGPT Wallet; rollout expansion only). #8 Adweek ChatGPT ads $3B run rate (not in 12-05 cards, but a revenue/run-rate business metric - AI-business noise; prior ChatGPT ad-scale card 11-19 madtimes). #5 Meta vs Twin WhatsApp (would be 3rd PPC Land; platform-access dispute, weaker ad/sales link). #7 SER Google aggregator features in AI Mode (organic search feature docs, not paid placement). #18 LinkedIn synthetic-persona report (research method, not ad buying/selling). #9/#10 Digiday analysis pieces, #11 SEJ survey, #13 Ulta earnings mention, #15 DXL joins Muse (minor listing on running Muse story), #16 byline MD case - lower actionability/novelty. Cross-section: no pick matches the orchestrator's cross-section assignments; could not exact-grep published_urls.json (Read-only tools) - orchestrator archive scan should confirm."
+    "note": "Dropped as duplicate: #8 SER Microsoft to fix Bing AI Mode ad targeting (follow-up of the 11-21 Bing Made-with-AI label and 11-28 bing-aimode-ads cards; a promised fix, not a shipped release). Not picked on score: #2 Meta vs Twin WhatsApp (platform-access dispute, weaker ad/sales link, would be a 3rd PPC Land pick), #5 SEJ Samsung Ads 13% survey and #6 SEJ LLMtel Black Friday prompt study (survey/study data, lower actionability; #6 is also near the 12-01 Google Black Friday trends card), #7 SER Merchant Center AI shipping policy (merchant setup, not ad buying/selling), #11 Digiday holiday creator marketing (analysis, near the 11-13 Nectar and 11-29 creator-content cards). #9 ChatGPT $3B run rate is picked per the curator brief; the figure must be attributed to OpenAI's CFO in the copy. Cross-section: none of the picks match the orchestrator's cross-section assignments. I could not exact-grep published_urls.json because I only have Read and Write tools, so the orchestrator's archive scan should confirm."
   }
 }

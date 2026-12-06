@@ -13983,6 +13983,125 @@
           "x": "The findings show that MLLMs converge towards a biologically plausible, brain-aligned representational scheme for abstract emotion, establishing a framework for artificial social intelligence."
         }
       ]
+    },
+    "science/nmi-multi-llm-semantic-collapse": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+          "cap": "Fig. 1: Three-party LLM systems exhibit lexical explosion and semantic collapse in extended open-ended simulations."
+        },
+        {
+          "t": "p",
+          "x": "Whether machines can originate new content has been debated for nearly two centuries, from Lovelace’s assertion that no engine can “originate anything” to Turing’s question of whether a machine can amplify ideas brought in from outside. Multiple interacting large language model systems, increasingly deployed for autonomous generation, reopen this question empirically."
+        },
+        {
+          "t": "p",
+          "x": "Here we show that such systems exhibit semantic collapse, manifest by systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates. The pattern holds across model families and over 200 to 1,000 rounds. The 13 intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering and reinforcement learning, did not reliably restore semantic diversity."
+        },
+        {
+          "t": "p",
+          "x": "Mechanistic analyses suggest that semantic collapse is not solely attributable to the alignment or conformity biases examined here but is consistent with intrinsic properties of autoregressive generation. Our results point to persistent constraints on the ability of multiple large language model systems to sustain open-ended exploration in closed-loop settings."
+        }
+      ]
+    },
+    "science/eurac-europe-snow-600yr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Eurac Research scientists combined climate reanalysis data with machine learning to reconstruct European snow cover from 1421 to 2008, about six centuries. The study appears in Communications Earth & Environment."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+          "cap": "Snow cover maps of January 1709, a very harsh winter, and January 2007, a year with a severe snow deficit. Credit: Eurac Research / Claudia Notarnicola"
+        },
+        {
+          "t": "p",
+          "x": "Snow extent declined by up to 20% in December and January and by up to 30% in April and May, mainly at latitudes above 50°N, while February and March stayed relatively stable. The decline began around the mid-19th century, most likely around 1848 (plausible range 1822–1874)."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+          "cap": "Snow cover by season: no clear trend before the mid-1800s, a significant decline afterward. Credit: Eurac Research / Claudia Notarnicola"
+        },
+        {
+          "t": "p",
+          "x": "Rising temperatures that turn snowfall into rain are the main driver; lower precipitation also contributed, especially in the Mediterranean and Scandinavia. The model was validated with ground measurements, satellite data and proxy sources such as historical records, art and tree rings."
+        }
+      ]
+    },
+    "science/aps-blood-plasma-ir-fingerprint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+          "cap": "No cells attached. Blood plasma (yellow) is what remains when blood cells are removed by centrifugation from whole blood."
+        },
+        {
+          "t": "p",
+          "x": "Researchers have shown that an infrared spectrum of blood plasma contains enough information to identify a single individual from among many. Earlier studies involved fewer than 50 subjects; the new work includes thousands of participants."
+        },
+        {
+          "t": "p",
+          "x": "Kosmas Kepesidis of the University of Munich and his team analyzed blood samples from 4704 Hungarian adults during five consecutive visits over roughly 18 months, from the Health for Hungary–Hungary for Health study. Each sample received 27 standard blood tests and had its infrared absorption spectrum recorded. The index of individuality averaged 0.549 across infrared frequencies versus 0.466 across the 27 clinical tests."
+        },
+        {
+          "t": "img",
+          "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+          "cap": "Biomolecular signature. Infrared spectra of human blood contain signals from a large number of biomolecules, such as lactic acid."
+        },
+        {
+          "t": "p",
+          "x": "Using machine learning and information theory, trained on a person’s first four visits and tested on the fifth, the infrared profiles outperformed standard blood tests once the group exceeded a few hundred people. For 4500 people, clinical tests had 64% accuracy, infrared fingerprinting nearly 73%, and combining both pushed accuracy above 90%. The team is now turning toward early-stage disease markers."
+        }
+      ]
+    },
+    "science/vib-kuleuven-nonalcoholic-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+          "cap": "Credit: Unsplash/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "A team led by Professor Kevin Verstrepen at VIB and KU Leuven used AI to find compounds that make alcohol-free drinks taste more like the real thing. The study, first-authored by Michiel Schreurs, is published in Nature Communications."
+        },
+        {
+          "t": "p",
+          "x": "The researchers analyzed 174 commercial beers across 12 styles, including 38 alcohol-free beers, measuring 224 chemical parameters per beer while trained tasters evaluated more than 80 flavor aspects. Machine learning linked glycerol and dextrin to body and mouthfeel; piperine and nicotinic acid may help recreate part of ethanol's warming sensation, and dimethyl sulfide contributed to the alcoholic impression at low concentrations."
+        },
+        {
+          "t": "p",
+          "x": "\"The AI models did not point to one magic replacement for alcohol,\" says Schreurs. Blends worked better than single compounds, and tasters sometimes confused alcohol-free drinks with alcoholic ones. A blend for alcohol-free gin and tonic increased alcoholic impression and warmth and improved overall appreciation. Each beverage needs its own formulation; the goal is to recreate sensory cues, not intoxication."
+        }
+      ]
+    },
+    "science/openai-poincare-4d": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+          "cap": "An OpenAI artificial intelligence model constructed infinitely many 4D spaces that cannot be mapped onto one another without developing any kinks"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI announced on 4 December that it had proven the generalized Poincaré conjecture to be false. It says it has shown that there are infinite distinct ways for a four-dimensional sphere to exist: its AI model constructed infinitely many 4D spaces that, although spherical in shape, cannot be mapped onto one another without developing any kinks. If confirmed, the proof would close a saga that lasted more than a century."
+        },
+        {
+          "t": "p",
+          "x": "The findings were posted as six manuscripts, with a lead preprint on alphaXiv, and are yet to be independently verified. “We've just started to look at the details,” says Paul Wedrich of the University of Hamburg, adding that one of the constructions appeared to have been verified in the formal language Lean."
+        },
+        {
+          "t": "p",
+          "x": "One paper builds an infinite family of spaces, proves each can be mapped onto a standard 4D sphere, then uses Khovanov homology to show they are not ordinary spheres. Stanford’s Ciprian Manolescu says he is “excited” by the new ideas. Nature has learned that Levent Alpöge, a mathematician at Anthropic, obtained similar results but opted not to post them online."
+        }
+      ]
     }
   }
 }

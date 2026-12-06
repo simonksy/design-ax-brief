@@ -12993,6 +12993,129 @@
           "x": "Choi Young-jin, director de política de derechos de autor del ministerio, afirmó: “El ministerio seguirá esforzándose para que, con la cooperación del Gobierno y el sector privado, la comunidad internacional pueda responder de forma conjunta a los problemas de derechos de autor de la AI, incluida la compra y el escaneo masivo de libros”."
         }
       ]
+    },
+    "books/orelien-quebec-transparence": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
+          "cap": "Mesa redonda sobre la IA en el Salon du livre de Montréal, el 26 de noviembre de 2026. - Photo SL"
+        },
+        {
+          "t": "p",
+          "x": "Aumento de las acciones judiciales, nuevas cláusulas contractuales, proyectos de investigación, alegatos, concertaciones interprofesionales… En Québec, el escándalo en torno a Thélyson Orélien lleva a la cadena del libro a meter las manos en el engranaje de la IA, como mostraron varias citas del Salon du livre de Montréal, celebrado del 25 al 29 de noviembre."
+        },
+        {
+          "t": "p",
+          "x": "«Hay una ausencia de diálogo ligada al hecho de que la IA está demonizada», explica Émilie Lesage (INRS), que realizó 16 entrevistas con profesionales del libro: «un editor siempre se preguntará si un manuscrito fue escrito por la IA, y un autor se pregunta si su manuscrito pasará por Pangram»."
+        },
+        {
+          "t": "p",
+          "x": "La reivindicación ampliamente compartida es la transparencia, defendida en el informe «Vers une plus grande transparence en matière d'IA», presentado el 23 de septiembre de 2026 y cofirmado por la Anel, Copibec, el REFC y la Uneq. Las acciones judiciales relacionadas con los derechos de autor y la IA llegan a 150 en Estados Unidos (États-Unis) y a una docena en Canadá, y las editoriales empiezan a regular el uso de la IA en los manuscritos y las ilustraciones que reciben."
+        }
+      ]
+    },
+    "books/donga-sinchun-ai-traces": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135150990.5.jpg",
+          "cap": "Los jurados revisan las obras presentadas en la preselección del ‘Sinchun Munye 2027 del Dong-A Ilbo’, celebrada el día 3 en el Dong-A Media Center, en Jongno-gu (Seúl). Reportero Yang Hoe-seong"
+        },
+        {
+          "t": "p",
+          "x": "El día 3 se celebró en el Dong-A Media Center, en Jongno-gu (Seúl), la preselección del ‘Sinchun Munye 2027 del Dong-A Ilbo’. Este año se recibieron en total 8317 obras en 9 categorías. Los jurados valoraron que los temas se habían ampliado y que las miradas eran más jóvenes y frescas, pero que escaseaban las obras con frases memorables o con una personalidad propia del autor bien marcada."
+        },
+        {
+          "t": "p",
+          "x": "En la evaluación de cuentos también se señaló que algunas obras daban la impresión de haber pasado por la IA. La novelista Kim Seong-joong dijo: “Se leen bien y son fluidas, pero en algunas obras se notaba demasiado la IA”, y añadió: “Se enfatiza la reconciliación por encima del conflicto y todas las frases finales son cálidas, como si las hubieran ‘retocado con Photoshop’”. La novelista Ahn Bo-yoon afirmó: “No se puede concluir a la ligera que todo se deba a la IA, pero sí parece que se escribió sin reflexionar lo suficiente”."
+        },
+        {
+          "t": "p",
+          "x": "Kim Seong-joong sugirió: “A la IA le cuesta tener personalidad, y una obra sin personalidad no tiene muchas ventajas para ganar”, y añadió: “El estilo no es un adorno sino una visión del mundo, por lo que en adelante el estilo y la voz serán más importantes”. Las obras ganadoras se publicarán en la edición del Dong-A Ilbo del 1 de enero del próximo año."
+        }
+      ]
+    },
+    "books/stm-scholarly-alttext-guide": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El Alt Text Task & Finish Group de la STM Association ha compartido la Alternative Text Writing Guide for Scientific and Scholarly Images: un sistema de clasificación con 15 categorías principales y 123 tipos de imagen, además de ejemplos, instrucciones de redacción y muestras de texto alternativo, ofrecido como punto de partida voluntario para editoriales, autores y proveedores de servicios."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/GoldenGateBridge-1024x683.jpg",
+          "cap": "Golden Gate Bridge, San Francisco, California. Library of Congress. Dominio público."
+        },
+        {
+          "t": "p",
+          "x": "KnowledgeWorks Global Ltd. (KGL) tradujo la guía en prompts específicos para cada imagen y generó borradores de descripciones, que evaluaron sus expertos en la materia y revisores de STM. La revisión documentada de KGL abarcó 100 ejemplos: 97 imágenes complejas y tres simples."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/500px-Antarctica.svg_.png",
+          "cap": "Ejemplo de mapa geográfico. Archivo SVG, disponible en Wikimedia. Dominio público."
+        },
+        {
+          "t": "p",
+          "x": "En pruebas iterativas preliminares, KGL informó que la precisión del alt-text aumentó un 15%-20% tras incorporar la taxonomía y la guía de redacción de STM junto con la mejora de los prompts, por lo que la contribución de la guía no puede aislarse de otros factores. La revisión humana sigue siendo central: no se trató de una demostración de producción de alt-text totalmente automatizada."
+        }
+      ]
+    },
+    "books/youtube-voice-likeness-detection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-38.jpg",
+          "cap": "Imagen principal: YouTube Official Blog, captura tomada el 5 de diciembre de 2026."
+        },
+        {
+          "t": "p",
+          "x": "YouTube ha empezado a escanear sus subidas en busca de copias AI de voces de cantantes, y está retirando las canciones totalmente AI-made (hechas con AI) del dinero que se paga a los artistas por las suscripciones. La noticia más importante para los actores de voz está en una página de ayuda: YouTube dice que empieza a permitir que algunas personas graben también una muestra de su voz hablada."
+        },
+        {
+          "t": "p",
+          "x": "«Algunos usuarios tendrán ahora la opción de grabar una muestra de voz hablada al configurar su detección de parecido», dice la nota. «Es posible que en un futuro próximo empieces a ver vídeos en los que se detectó tu voz hablada mientras trabajamos en el despliegue de esta función»."
+        },
+        {
+          "t": "video",
+          "yt": "UcZth960DqM"
+        },
+        {
+          "t": "p",
+          "x": "La herramienta para voces cantadas es opcional: «escanea automáticamente YouTube en busca de contenido AI-generated (generado por AI) que simula la voz de un artista participante», y el artista decide si solicita la retirada. Daddy Yankee es el primer artista que le pone su nombre."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/help-crop.jpg",
+          "cap": "Página de detección de parecido de YouTube Help, tal como aparecía el 5 de diciembre de 2026. Captura: support.google.com"
+        },
+        {
+          "t": "p",
+          "x": "Un narrador, una voz comercial o un actor de animación con un canal de YouTube podría pronto dar a YouTube una muestra de cómo suena. YouTube no ha dicho quiénes son «algunos usuarios», cómo se juzga una coincidencia ni cuándo lo tendrán todos."
+        }
+      ]
+    },
+    "books/wagner-buchhandlung-google-ki": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El librero de Ueckermünde Holger Brandstädt se enteró por un cliente de que su Wagner-Buchhandlung iba a cerrar a finales de año, aunque eso no es cierto en absoluto. La información procedía de una respuesta de IA de Google (KI-Antwort), según informa el Nordkurier."
+        },
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+          "cap": "Holger Brandstädt © Roland Köhler Christianenhof / Uckermark"
+        },
+        {
+          "t": "p",
+          "x": "Holger Brandstädt acababa de celebrar su 25.º aniversario como propietario de la Wagner-Buchhandlung cuando un cliente le preguntó por el supuesto cierre inminente, según informa Frank Wilhelm para el Nordkurier. El librero buscó entonces en internet. La IA que utiliza Google indicaba, en efecto, un cierre a finales de 2026 por motivos económicos y por no haber encontrado un sucesor. Además, mencionaba una liquidación por cierre en enero de 2027."
+        },
+        {
+          "t": "p",
+          "x": "Según el Nordkurier, Brandstädt escribió en su carta mensual a la clientela habitual: «Alles falsch!» («¡Todo falso!»). La IA se habría basado en una publicación de Instagram (Instagram-Post) de una librería de Meersburg que sí cierra a finales de año y en un artículo sobre su aniversario. Brandstädt también desmintió los rumores en su página de Facebook (Facebook-Seite). Con éxito: la IA habría procesado esa información y ya no difunde el supuesto cierre."
+        }
+      ]
     }
   }
 }

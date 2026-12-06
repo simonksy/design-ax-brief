@@ -14556,6 +14556,163 @@
           "x": "Snapdragon 8 Elite Extreme Gen 6 支持最高 30-billion 参数的 Mixture-Of-Experts AI 模型，因此一款能以合理性能和效率支持 100-billion-parameter 模型的协处理器，可能是一次巨大的升级。"
         }
       ]
+    },
+    "gadgets/epipad-wrist-radar-trackpad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
+          "cap": "EpiPad"
+        },
+        {
+          "t": "p",
+          "x": "据IEEE Spectrum报道，一款名为EpiPad的新设备可让用户通过前臂操控设备。North Carolina State University(NCSU)的研究人员将其置于手腕附近，利用毫米波无线信号感知前臂上的交互。"
+        },
+        {
+          "t": "p",
+          "x": "“手表侧面的一颗小型雷达芯片，就能分辨你的手指在前臂上的动作、用了几根手指以及按压力度，”NCSU计算机科学助理教授Chenhan Xu表示。该传感器阵列只需占用表圈一侧约4至5mm 的空间。"
+        },
+        {
+          "t": "p",
+          "x": "据称，EpiPad是首款能为智能手表提供多指和压力感应交互的设备。“雷达对小于一毫米的皮肤运动都很敏感，”该校博士生Yuliang Fu说。"
+        },
+        {
+          "t": "p",
+          "x": "使用前需要进行约四分钟、由深度学习模型辅助的校准。在20名志愿者参与的测试中，多指手势识别准确率超过92%，力度触控等级识别准确率超过90%。"
+        },
+        {
+          "t": "p",
+          "x": "穿着带袖衣物时可靠性会下降，该设备的能耗约为智能手表屏幕的一半。"
+        }
+      ]
+    },
+    "gadgets/pixelwatch-wearos71-gemini-widgets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Wear OS 7.1软件更新为Pixel Watch带来两项新功能：用户现在可以用Pixel手机解锁Pixel Watch，还能用普通文字描述，随心创建想要的小组件。"
+        },
+        {
+          "t": "p",
+          "x": "手机解锁功能需要超宽带(UWB)支持，且手表须在已连接手机的五英尺范围内。支持的手机包括Pixel 8 Pro、Pixel 8 XL和Pixel 8 Fold及后续机型；支持的手表为Pixel Watch 3、4和5。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+        },
+        {
+          "t": "p",
+          "x": "借助Wear OS 7.1，Pixel Watch用户只需用普通文字描述就能创建小组件。手表需要联网并登录Google账号。若要显示电子邮件等个人信息，需在Pixel手机上将Workspace连接到Gemini，并在Pixel Watch上把Gemini设为默认助手。"
+        },
+        {
+          "t": "p",
+          "x": "长按一个默认小组件，滑到最后一个位置，选择“Add new”和“Create”，然后输入或说出你希望小组件做什么，再选择“Add to watch”。"
+        },
+        {
+          "t": "p",
+          "x": "此次更新将在未来几周内陆续推送，具体时间取决于运营商和设备。"
+        }
+      ]
+    },
+    "gadgets/lg-cloid-bipedal-ces2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "LG已确认将在CES 2027上展示其CLOiD机器人的首个双足版本，距其在同一展会上推出轮式家用助手正好一年。"
+        },
+        {
+          "t": "p",
+          "x": "据报道，竞争对手Samsung也在准备于CES上展示自家的人形机器人。今年早些时候获得Nvidia协助的LG，已经凭借庞大的互联家电生态系统拥有潜在优势。"
+        },
+        {
+          "t": "p",
+          "x": "LG在2026年1月推出CLOiD时，设想的是一款能叠衣服、做早餐，并通过LG的ThinQ平台协调互联家电的家务助手。LG尚未确认双足版本是否会保留这些家务能力。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "早在8月，LG就宣布其即将推出的双足人形机器人将采用Nvidia的Isaac GR00T，这是一款帮助机器人学习和执行物理任务的AI基础模型。LG还计划在其Tennessee工厂的洗衣机生产线上测试轮式CLOiD机器人。"
+        },
+        {
+          "t": "p",
+          "x": "LG尚未公布消费者何时能真正买到CLOiD。"
+        }
+      ]
+    },
+    "gadgets/baseus-u2pro-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
+          "cap": "安装在户外的Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera及太阳能板"
+        },
+        {
+          "t": "p",
+          "x": "Baseus U2 Pro上方是一颗130度固定3K 摄像头，下方是一颗可360度云台转动的电动3K 摄像头，另有随动聚光灯，并由太阳能板供电。"
+        },
+        {
+          "t": "p",
+          "x": "其SpotTrack聚光灯结合双PIR 传感器与板载AI检测，可用灯光追踪移动的人。除人、宠物和车辆检测提醒外，U2 Pro还具备板载AI人脸识别，不过该功能仍处于Beta阶段，并非100%准确。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
+          "cap": "显示人脸识别的应用截图"
+        },
+        {
+          "t": "p",
+          "x": "Baseus支持在最大512GB 的MicroSD卡上进行AES和RSA加密的本地存储，使用最新AI功能也无需额外付费。Baseus称不靠太阳能时电池续航可达150天；评测者估计约为其一半。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
+          "cap": "显示夜视画面的应用截图"
+        },
+        {
+          "t": "p",
+          "x": "夜视效果尤其出色，但设置并不算最简单，Wi-Fi连接也有待改进。售价约£139，且无需按月订阅，性价比很高。"
+        }
+      ]
+    },
+    "gadgets/chamberlain-myq-ai-terms": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Chamberlain Group 通过 LiftMaster、MyQ 和 Chamberlain 品牌，供应了美国绝大多数车库门开门器。该公司将于2027年1月6日全面修订服务条款，似乎要让自己对 MyQ 智能家居设备接触到的任何数据（包括视频）拥有完全、不受限制且永久的访问权。"
+        },
+        {
+          "t": "p",
+          "x": "用户授予 CG 对所有内容（Content）的“非独占、全球性、免版税、永久、不可撤销、可自由再许可且可自由转让的权利和许可”。文件显示 Chamberlain 将开始用你的视频训练 AI：CG“可能会为你提供”选择某些视频内容是否用于训练 AI 模型的能力，而关闭 AI 处理功能（AI Processing Features）“不会撤销或以其他方式影响你在本条款下授予的许可”。"
+        },
+        {
+          "t": "p",
+          "x": "新的 AI 功能包括 Video Search、带 AI-generated 说明文字的 Descriptive Notifications，以及 Anomaly Detection，后者“利用 AI 和机器学习，尝试识别用户及其家庭成员到家和离家时间的规律”。仲裁程序现在也改为保密。"
+        },
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "Chamberlain 关于新条款的邮件摘要"
+        },
+        {
+          "t": "p",
+          "x": "12月4日更新：Chamberlain 表示：“如果客户愿意帮助我们改进任何 AI 功能，可以选择加入，我们会将其数据用于该目的。客户可随时选择退出。”The Verge 指出，目前尚不清楚这与永久、不可撤销的许可如何自洽。"
+        }
+      ]
     }
   }
 }

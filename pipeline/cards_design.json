@@ -1,403 +1,323 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "design",
   "cards": [
     {
-      "id": "rgb-mocap-toyxyz-local",
-      "source_lang": "ja",
+      "id": "magicpath-juice1-taste",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "무료 AI 모션캡처\nRGB MoCap 공개",
-      "body": "로컬 무료 앱이 AI로 인물 영상을 3D로 바꿔 Blender·UE와 잇는다.",
-      "mini_headline": "무료 AI 모션캡처 공개",
-      "tool": "KeyShot",
-      "source": "CGinterest",
-      "url": "https://cginterest.com/2026/12/05/rgb-mocap/",
-      "accent": "#f5a623",
-      "motif": "sphere",
+      "headline": "MagicPath, 디자인\n취향 모델 Juice-1",
+      "body": "Juice-1은 브리프를 HTML 페이지로 완성하고 에이전트에게 취향을 조언한다.",
+      "mini_headline": "Juice-1, 디자인 취향 모델",
+      "tool": "Figma",
+      "source": "Pasquale Pillitteri",
+      "url": "https://pasqualepillitteri.it/en/news/39597/magicpath-launches-juice-1-first-design-taste-model",
+      "accent": "#0070f3",
+      "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+            "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+            "cap": "MagicPath의 첫 디자인 취향 모델 Juice-1. 슬롭 없는 페이지 비율 92%, 최고 경쟁 모델은 67%"
           },
           {
             "t": "p",
-            "x": "toyxyz가 만든 「RGB MoCap」은 일반 카메라로 찍은 영상 속 사람의 움직임을 3D 애니메이션으로 바꿔 주는 Windows용 무료 모션캡처 앱이다. 슈트나 마커 없이 영상 1개 또는 여러 개에서 몸의 움직임을 추정한다. ExMR·FlowHMR·GVHMR 등 연구기관이 공개한 AI 모델을 골라 쓸 수 있고, 클라우드 서비스와 달리 영상을 외부로 보내지 않고 자체 처리한다."
-          },
-          {
-            "t": "img",
-            "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-            "cap": "RGB MoCap 화면. 왼쪽에 원본 영상, 가운데 3D 뷰포트에 추정한 몸의 메시, 아래 타임라인에 좌우 발의 접지(Lock) 구간이 표시된다"
+            "x": "Juice-1은 MagicPath가 2026년 12월 4일 공개한 언어 모델로, 회사는 이를 첫 디자인 취향 모델이라 부른다. 모든 주제의 질문에 답하기보다 디자이너처럼 추론하도록 학습했다. 브리프를 넣으면 모델이 직접 생성한 사진까지 담아 완성한 HTML 페이지가 나온다. 회사 주장으로는 자체 벤치마크 Slop Off에서 AI 결함이 없는(AI-defect-free) 페이지 비율이 92%였고, 최고 경쟁 모델은 67%에 그쳤다."
           },
           {
             "t": "p",
-            "x": "바닥에 닿은 발이 미끄러지는 풋 슬라이드는 「Motion Correction」으로 줄인다. AI 추정을 다시 돌릴 필요는 없다. 리타깃은 Mixamo 형식 FBX, VRM, PMX 캐릭터에 최대 8개까지 되고, AI 모델 「MAMMA」는 고정 카메라 여러 대의 영상으로 최대 8명의 움직임을 추정한다."
-          },
-          {
-            "t": "video",
-            "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+            "x": "MagicPath는 Anthropic, Brex, Uber, Facebook을 거친 Pietro Schirano가 이끈다. 쓰는 길은 세 가지다. 리서치 프리뷰 앱과 API, Claude, ChatGPT 같은 코딩 에이전트 안의 플러그인이다. 에이전트는 시각적인 무언가가 필요할 때마다 Juice를 부른다. 평소 쓰는 모델을 갈아치우려는 게 아니라 취향이 필요할 때 찾는 자문역에 가깝다."
           },
           {
             "t": "p",
-            "x": "전용 애드온 「RGB MoCap Bone Stream」은 Blender 4.5 이후 버전에 실시간으로 데이터를 보내고, 최대 36,000 프레임까지 베이크한다. Unreal Engine용 플러그인 「RGB MoCap Connect」는 Live Link로 Manny, Quinn, MetaHuman에 몸과 표정을 전달한다."
+            "x": "심사 모델 제작, 23개 프롬프트 선정, 결과 발표를 모두 MagicPath가 맡아 외부에서는 테스트를 다시 돌려 볼 수 없다. 다른 모델과 달리 Juice는 이미지를 생성하니, 우위 일부는 거기서 나왔을 수도 있다. 가중치는 공개하지 않았다. Sulat이 직접 테스트해 보니 API는 쓴 만큼 내는 방식이고 페이지당 약 $0.90이다."
           },
           {
             "t": "p",
-            "x": "실행하려면 64bit Windows와 지원 NVIDIA GPU·드라이버, OpenGL 4.3이 필요하다. 앱은 MIT 라이선스로 무료지만 AI 모델과 체형 모델은 배포처마다 조건이 따로 붙는다. 상업적으로 쓰려면 모델별 조건부터 확인해야 한다."
+            "x": "X와 SpaceXAI에서 디자인을 이끄는 Benji Taylor는 출시 게시물에 한 줄 답글을 달았다. \"on our benchmark\" please be serious."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "無料AIモーキャプ\n「RGB MoCap」公開",
-          "body": "完全ローカルの無料アプリがAIで人物動画を3Dアニメ化し、BlenderとUEへ連携する。",
-          "mini_headline": "無料AIモーキャプ公開",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
-              },
-              {
-                "t": "p",
-                "x": "toyxyz氏による、通常のカメラで撮影した動画から人の動きを3Dアニメーション化する、Windows向けの無料モーションキャプチャアプリ「RGB MoCap」。スーツやマーカーを使わずに、1本または複数の動画から体の動きを推定できる。ExMR・FlowHMR・GVHMRといった研究機関が公開しているAIモデルを切り替えて利用でき、クラウドのサービスとは異なり、動画を外部に送ることなく処理することが可能だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-                "cap": "RGB MoCapの画面。左に元の動画、中央の3Dビューポートに推定した体のメッシュ、下のタイムラインに左右の足の接地（Lock）の区間が表示されています"
-              },
-              {
-                "t": "p",
-                "x": "床に着いている足が滑るフットスライドは、「Motion Correction」でAIの推定をやり直すことなく抑えられる。Mixamo形式のFBX、VRM、PMXのキャラクターに最大8体までリターゲットでき、AIモデル「MAMMA」では複数の固定カメラの動画から最大8人までの動きを推定できる。"
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
-              },
-              {
-                "t": "p",
-                "x": "専用アドオン「RGB MoCap Bone Stream」でBlender 4.5以降へリアルタイムに送信し、最大36,000フレームまでベイク可能。Unreal Engine向けプラグイン「RGB MoCap Connect」ではLive Linkを通じてMannyやQuinn、MetaHumanに体と表情を送れる。"
-              },
-              {
-                "t": "p",
-                "x": "動作には64bitのWindows、対応するNVIDIA製のGPUとドライバー、OpenGL 4.3が必要。アプリ本体はMITライセンスで無料だが、AIモデルや体型モデルにはそれぞれの配布元の条件が適用されるため、商用で使う前にモデルごとの条件を確認する必要がある。"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "Free AI motion capture tool\nRGB MoCap is released",
-          "body": "A fully local, free app uses AI to turn videos of people into 3D animation and links to Blender and UE.",
-          "mini_headline": "Free AI mocap app released",
+          "headline": "MagicPath launches Juice-1,\na model for design taste",
+          "body": "Juice-1 turns a brief into a finished HTML page and can be called by other agents as a visual-taste consultant.",
+          "mini_headline": "Juice-1 models design taste",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+                "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+                "cap": "MagicPath's Juice-1, the first design taste model: 92% of pages free of slop against 67% for the best competitor"
               },
               {
                 "t": "p",
-                "x": "RGB MoCap, by toyxyz, is a free motion capture app for Windows that turns the movement of people in footage shot with an ordinary camera into 3D animation. It estimates body movement from 1 or more videos without suits or markers. Users can switch between AI models published by research institutions, such as ExMR, FlowHMR and GVHMR, and unlike cloud services, it processes video without sending it anywhere external."
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-                "cap": "The RGB MoCap screen. The source video is on the left, the estimated body mesh in the central 3D viewport, and the ground-contact (Lock) intervals for the left and right feet on the timeline below"
+                "x": "Juice-1 is a language model that MagicPath unveiled on December 4, 2026 as the first design taste model, meaning one trained to reason like a designer rather than answer questions on every topic. From a brief it returns a complete HTML page, photos generated by the model itself included. On its in-house Slop Off benchmark, the company claims AI-defect-free pages 92% of the time, against 67% for the best competitor."
               },
               {
                 "t": "p",
-                "x": "Foot sliding, where a planted foot slips, can be reduced with Motion Correction without rerunning the AI estimate. Motion can be retargeted to up to 8 FBX characters in Mixamo format, VRM and PMX characters, and the AI model MAMMA can estimate the movement of up to 8 people from videos shot by multiple fixed cameras."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+                "x": "MagicPath is run by Pietro Schirano, formerly of Anthropic, Brex, Uber and Facebook. There are three ways in: the research-preview app, the API, or a plugin inside Claude, ChatGPT and other coding agents, which call it whenever they need something visual. Juice is not meant to replace your everyday model but to play consultant when taste is needed."
               },
               {
                 "t": "p",
-                "x": "The dedicated add-on RGB MoCap Bone Stream sends data in real time to Blender 4.5 and later and can bake up to 36,000 frames. The Unreal Engine plugin RGB MoCap Connect sends body and facial motion to Manny, Quinn and MetaHuman through Live Link."
+                "x": "MagicPath built the judge, picked the 23 prompts and published the outcome, so no third party can rerun the test. The other models do not generate images, Juice does, so part of the edge may come from there. The weights are not published. The API is pay-as-you-go at roughly $0.90 per page, according to Sulat's hands-on test."
               },
               {
                 "t": "p",
-                "x": "It requires 64bit Windows, a supported NVIDIA GPU and driver, and OpenGL 4.3. The app itself is free under the MIT license, but AI models and body models are subject to the terms of their respective distributors, so the terms for each model need to be checked before commercial use."
+                "x": "Benji Taylor, head of design at X and SpaceXAI, answered the launch post with a single line: \"on our benchmark\" please be serious."
               }
             ]
           }
         },
         "ko": {
-          "headline": "무료 AI 모션캡처\nRGB MoCap 공개",
-          "body": "로컬 무료 앱이 AI로 인물 영상을 3D로 바꿔 Blender·UE와 잇는다.",
-          "mini_headline": "무료 AI 모션캡처 공개",
+          "headline": "MagicPath, 디자인\n취향 모델 Juice-1",
+          "body": "Juice-1은 브리프를 HTML 페이지로 완성하고 에이전트에게 취향을 조언한다.",
+          "mini_headline": "Juice-1, 디자인 취향 모델",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+                "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+                "cap": "MagicPath의 첫 디자인 취향 모델 Juice-1. 슬롭 없는 페이지 비율 92%, 최고 경쟁 모델은 67%"
               },
               {
                 "t": "p",
-                "x": "toyxyz가 만든 「RGB MoCap」은 일반 카메라로 찍은 영상 속 사람의 움직임을 3D 애니메이션으로 바꿔 주는 Windows용 무료 모션캡처 앱이다. 슈트나 마커 없이 영상 1개 또는 여러 개에서 몸의 움직임을 추정한다. ExMR·FlowHMR·GVHMR 등 연구기관이 공개한 AI 모델을 골라 쓸 수 있고, 클라우드 서비스와 달리 영상을 외부로 보내지 않고 자체 처리한다."
+                "x": "Juice-1은 MagicPath가 2026년 12월 4일 공개한 언어 모델로, 회사는 이를 첫 디자인 취향 모델이라 부른다. 모든 주제의 질문에 답하기보다 디자이너처럼 추론하도록 학습했다. 브리프를 넣으면 모델이 직접 생성한 사진까지 담아 완성한 HTML 페이지가 나온다. 회사 주장으로는 자체 벤치마크 Slop Off에서 AI 결함이 없는(AI-defect-free) 페이지 비율이 92%였고, 최고 경쟁 모델은 67%에 그쳤다."
               },
+              {
+                "t": "p",
+                "x": "MagicPath는 Anthropic, Brex, Uber, Facebook을 거친 Pietro Schirano가 이끈다. 쓰는 길은 세 가지다. 리서치 프리뷰 앱과 API, Claude, ChatGPT 같은 코딩 에이전트 안의 플러그인이다. 에이전트는 시각적인 무언가가 필요할 때마다 Juice를 부른다. 평소 쓰는 모델을 갈아치우려는 게 아니라 취향이 필요할 때 찾는 자문역에 가깝다."
+              },
+              {
+                "t": "p",
+                "x": "심사 모델 제작, 23개 프롬프트 선정, 결과 발표를 모두 MagicPath가 맡아 외부에서는 테스트를 다시 돌려 볼 수 없다. 다른 모델과 달리 Juice는 이미지를 생성하니, 우위 일부는 거기서 나왔을 수도 있다. 가중치는 공개하지 않았다. Sulat이 직접 테스트해 보니 API는 쓴 만큼 내는 방식이고 페이지당 약 $0.90이다."
+              },
+              {
+                "t": "p",
+                "x": "X와 SpaceXAI에서 디자인을 이끄는 Benji Taylor는 출시 게시물에 한 줄 답글을 달았다. \"on our benchmark\" please be serious."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "MagicPath、\nデザイン感覚のJuice-1",
+          "body": "Juice-1は依頼文から完成したHTMLページを作り、エージェントの審美眼役も担う。",
+          "mini_headline": "Juice-1、デザイン感覚のモデル",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-                "cap": "RGB MoCap 화면. 왼쪽에 원본 영상, 가운데 3D 뷰포트에 추정한 몸의 메시, 아래 타임라인에 좌우 발의 접지(Lock) 구간이 표시된다"
+                "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+                "cap": "MagicPathのJuice-1、初のデザインテイストモデル。スロップのないページは92%、最良の競合は67%"
               },
               {
                 "t": "p",
-                "x": "바닥에 닿은 발이 미끄러지는 풋 슬라이드는 「Motion Correction」으로 줄인다. AI 추정을 다시 돌릴 필요는 없다. 리타깃은 Mixamo 형식 FBX, VRM, PMX 캐릭터에 최대 8개까지 되고, AI 모델 「MAMMA」는 고정 카메라 여러 대의 영상으로 최대 8명의 움직임을 추정한다."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+                "x": "Juice-1は、MagicPathが2026年12月4日に初のデザインテイストモデルとして公開した言語モデルだ。あらゆる話題の質問に答えるのではなく、デザイナーのように推論するよう訓練されたという意味である。ブリーフを渡すと、モデル自身が生成した写真も含めて完成したHTMLページを返す。同社は自社ベンチマークSlop Offで、AI由来の欠陥がない（AI-defect-free）ページを92%の確率で生成し、最良の競合は67%だったとしている。"
               },
               {
                 "t": "p",
-                "x": "전용 애드온 「RGB MoCap Bone Stream」은 Blender 4.5 이후 버전에 실시간으로 데이터를 보내고, 최대 36,000 프레임까지 베이크한다. Unreal Engine용 플러그인 「RGB MoCap Connect」는 Live Link로 Manny, Quinn, MetaHuman에 몸과 표정을 전달한다."
+                "x": "MagicPathを率いるのは、Anthropic、Brex、Uber、Facebookに在籍したPietro Schiranoだ。使い方は三つある。リサーチプレビュー版のアプリ、API、そしてClaudeやChatGPTなどのコーディングエージェント内のプラグインで、エージェントは視覚的な要素が必要になるたびにこれを呼び出す。Juiceは普段使うモデルを置き換えるものではなく、センスが求められる場面で相談役を務めるものだ。"
               },
               {
                 "t": "p",
-                "x": "실행하려면 64bit Windows와 지원 NVIDIA GPU·드라이버, OpenGL 4.3이 필요하다. 앱은 MIT 라이선스로 무료지만 AI 모델과 체형 모델은 배포처마다 조건이 따로 붙는다. 상업적으로 쓰려면 모델별 조건부터 확인해야 한다."
+                "x": "評価役を作り、23個のプロンプトを選び、結果を公表したのはMagicPath自身であり、第三者がテストを再現することはできない。他のモデルは画像を生成しないがJuiceは生成するため、優位の一部はそこから来ている可能性がある。重みは公開されていない。Sulatの実地テストによると、APIは従量課金で、ページあたり約$0.90だ。"
+              },
+              {
+                "t": "p",
+                "x": "XとSpaceXAIでデザイン責任者を務めるBenji Taylorは、発表の投稿に一行だけ返した。\"on our benchmark\" please be serious."
               }
             ]
           }
         },
         "zh": {
-          "headline": "免费AI动作捕捉\nRGB MoCap 发布",
-          "body": "完全本地运行的免费应用用AI把人物视频转成3D动画，并可联动Blender和UE。",
-          "mini_headline": "免费AI动作捕捉发布",
+          "headline": "MagicPath发布\n设计品味模型Juice-1",
+          "body": "Juice-1能把简报变成完整的HTML页面，还可被其他智能体调用充当视觉品味顾问。",
+          "mini_headline": "Juice-1：设计品味模型",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+                "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+                "cap": "MagicPath的Juice-1，首个设计品味模型：92%的页面没有粗劣痕迹，最强竞品为67%"
               },
               {
                 "t": "p",
-                "x": "RGB MoCap是toyxyz开发的Windows免费动作捕捉应用，可将普通相机拍摄的视频中的人物动作转为3D动画。无需动捕服或标记点，即可从1段或多段视频中估算身体动作。用户可切换使用ExMR、FlowHMR、GVHMR等研究机构公开的AI模型，与云服务不同，视频无需发送到外部即可处理。"
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-                "cap": "RGB MoCap界面。左侧为原始视频，中间的3D视口显示估算出的身体网格，下方时间轴显示左右脚着地（Lock）的区间"
+                "x": "Juice-1是MagicPath于2026年12月4日发布的语言模型，被称为首个设计品味模型，意思是它被训练成像设计师一样推理，而不是回答各种话题的问题。给它一份简报，它就会返回完整的HTML页面，连模型自己生成的照片也包括在内。该公司称，在自家的Slop Off基准测试中，它有92%的时间生成没有AI缺陷（AI-defect-free）的页面，最强竞品为67%。"
               },
               {
                 "t": "p",
-                "x": "着地的脚发生滑动的“脚滑”问题，可通过“Motion Correction”在不重新进行AI估算的情况下加以抑制。最多可重定向到8个Mixamo格式的FBX、VRM、PMX角色；AI模型“MAMMA”可从多台固定相机的视频中估算最多8人的动作。"
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+                "x": "MagicPath由Pietro Schirano执掌，他曾任职于Anthropic、Brex、Uber和Facebook。使用途径有三种：研究预览版应用、API，或Claude、ChatGPT等编程智能体中的插件，这些智能体在需要视觉内容时就会调用它。Juice并非要取代日常使用的模型，而是在需要品味时充当顾问。"
               },
               {
                 "t": "p",
-                "x": "通过专用插件“RGB MoCap Bone Stream”可实时传送到Blender 4.5及以上版本，最多可烘焙36,000帧。面向Unreal Engine的插件“RGB MoCap Connect”可通过Live Link将身体和表情传送给Manny、Quinn和MetaHuman。"
+                "x": "评审模型由MagicPath搭建，23个提示词由它挑选，结果也由它发布，因此第三方无法重跑这项测试。其他模型不生成图像，而Juice会，因此部分优势可能来源于此。模型权重没有公开。据Sulat的上手测试，API按用量计费，每个页面约$0.90。"
               },
               {
                 "t": "p",
-                "x": "运行需要64bit Windows、受支持的NVIDIA GPU及驱动程序，以及OpenGL 4.3。应用本体基于MIT许可证免费提供，但AI模型和体型模型分别适用各自发布方的条款，商用前需逐一确认各模型的条款。"
+                "x": "X和SpaceXAI的设计负责人Benji Taylor只用一句话回复了发布帖：\"on our benchmark\" please be serious."
               }
             ]
           }
         },
         "es": {
-          "headline": "RGB MoCap, captura gratuita\nde movimiento con AI",
-          "body": "Una app gratuita y local usa AI para convertir vídeos de personas en animación 3D y se conecta con Blender y UE.",
-          "mini_headline": "Captura de movimiento gratuita con AI",
+          "headline": "MagicPath lanza Juice-1,\nun modelo de gusto en diseño",
+          "body": "Juice-1 convierte un encargo en una página HTML completa y otros agentes pueden consultarlo como asesor estético.",
+          "mini_headline": "Juice-1 modela el gusto en diseño",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+                "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+                "cap": "Juice-1 de MagicPath, el primer modelo de gusto en diseño: 92% de páginas sin slop frente al 67% del mejor competidor"
               },
               {
                 "t": "p",
-                "x": "RGB MoCap, de toyxyz, es una aplicación gratuita de captura de movimiento para Windows que convierte en animación 3D los movimientos de personas grabadas con una cámara normal. Estima el movimiento corporal a partir de 1 o varios vídeos, sin trajes ni marcadores. Permite alternar entre modelos de AI publicados por instituciones de investigación, como ExMR, FlowHMR y GVHMR, y, a diferencia de los servicios en la nube, procesa los vídeos sin enviarlos al exterior."
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-                "cap": "Pantalla de RGB MoCap. A la izquierda, el vídeo original; en el visor 3D central, la malla corporal estimada; y en la línea de tiempo inferior, los intervalos de contacto con el suelo (Lock) de los pies izquierdo y derecho"
+                "x": "Juice-1 es un modelo de lenguaje que MagicPath presentó el 4 de diciembre de 2026 como el primer modelo de gusto en diseño, es decir, entrenado para razonar como un diseñador en lugar de responder preguntas sobre cualquier tema. A partir de un encargo devuelve una página HTML completa, incluidas fotos generadas por el propio modelo. En su benchmark interno Slop Off, la empresa afirma obtener páginas sin defectos de IA (AI-defect-free) el 92% de las veces, frente al 67% del mejor competidor."
               },
               {
                 "t": "p",
-                "x": "El deslizamiento de los pies apoyados en el suelo puede reducirse con Motion Correction sin repetir la estimación de la AI. El movimiento puede redirigirse a hasta 8 personajes FBX en formato Mixamo, VRM y PMX, y el modelo de AI MAMMA estima los movimientos de hasta 8 personas a partir de vídeos de varias cámaras fijas."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+                "x": "MagicPath está dirigida por Pietro Schirano, que pasó por Anthropic, Brex, Uber y Facebook. Hay tres vías de acceso: la app en vista previa de investigación, la API o un plugin dentro de Claude, ChatGPT y otros agentes de programación, que lo llaman cuando necesitan algo visual. Juice no pretende sustituir al modelo de uso diario, sino actuar como asesor cuando hace falta gusto."
               },
               {
                 "t": "p",
-                "x": "Con el complemento RGB MoCap Bone Stream, los datos se envían en tiempo real a Blender 4.5 o posterior, y se pueden hornear hasta 36,000 fotogramas. El plugin RGB MoCap Connect para Unreal Engine envía el cuerpo y las expresiones faciales a Manny, Quinn y MetaHuman a través de Live Link."
+                "x": "MagicPath construyó el juez, eligió los 23 prompts y publicó el resultado, así que ningún tercero puede repetir la prueba. Los demás modelos no generan imágenes y Juice sí, por lo que parte de la ventaja puede venir de ahí. Los pesos no se han publicado. La API se paga por uso, a unos $0.90 por página, según la prueba práctica de Sulat."
               },
               {
                 "t": "p",
-                "x": "Requiere Windows de 64bit, una GPU de NVIDIA compatible con su controlador y OpenGL 4.3. La aplicación es gratuita bajo licencia MIT, pero los modelos de AI y los modelos corporales están sujetos a las condiciones de sus respectivos distribuidores, por lo que hay que revisar las condiciones de cada modelo antes de un uso comercial."
+                "x": "Benji Taylor, jefe de diseño de X y SpaceXAI, respondió a la publicación del lanzamiento con una sola línea: \"on our benchmark\" please be serious."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Free AI motion capture tool\nRGB MoCap is released",
-          "body": "A fully local, free app uses AI to turn videos of people into 3D animation and links to Blender and UE.",
-          "mini_headline": "Free AI mocap app released",
+        "ko": {
+          "headline": "MagicPath, 디자인\n취향 모델 Juice-1",
+          "body": "Juice-1은 브리프를 HTML 페이지로 완성하고 에이전트에 취향을 조언한다.",
+          "mini_headline": "Juice-1, 디자인 취향 모델",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+                "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+                "cap": "MagicPath의 Juice-1, 첫 디자인 취향 모델: 슬롭 없는 페이지 비율 92%, 최고 경쟁 모델은 67%"
               },
               {
                 "t": "p",
-                "x": "RGB MoCap, by toyxyz, is a free motion capture app for Windows that turns the movement of people in footage shot with an ordinary camera into 3D animation. It estimates body movement from 1 or more videos without suits or markers. Users can switch between AI models published by research institutions, such as ExMR, FlowHMR and GVHMR, and unlike cloud services, it processes video without sending it anywhere external."
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-                "cap": "The RGB MoCap screen. The source video is on the left, the estimated body mesh in the central 3D viewport, and the ground-contact (Lock) intervals for the left and right feet on the timeline below"
+                "x": "Juice-1은 MagicPath가 2026년 12월 4일 첫 디자인 취향 모델로 공개한 언어 모델이다. 모든 주제의 질문에 답하는 대신 디자이너처럼 추론하도록 학습했다는 뜻이다. 브리프를 주면 모델이 직접 생성한 사진까지 담은 완성된 HTML 페이지를 돌려준다. 회사는 자체 벤치마크 Slop Off에서 AI 결함이 없는(AI-defect-free) 페이지를 92%의 비율로 만들었고, 최고 경쟁 모델은 67%였다고 주장한다."
               },
               {
                 "t": "p",
-                "x": "Foot sliding, where a planted foot slips, can be reduced with Motion Correction without rerunning the AI estimate. Motion can be retargeted to up to 8 FBX characters in Mixamo format, VRM and PMX characters, and the AI model MAMMA can estimate the movement of up to 8 people from videos shot by multiple fixed cameras."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+                "x": "MagicPath는 Anthropic, Brex, Uber, Facebook을 거친 Pietro Schirano가 이끈다. 쓰는 방법은 세 가지다. 리서치 프리뷰 앱, API, 그리고 Claude, ChatGPT 등 코딩 에이전트 안의 플러그인이며, 이 에이전트들은 시각적인 무언가가 필요할 때마다 Juice를 호출한다. Juice는 평소 쓰는 모델을 대체하려는 것이 아니라 취향이 필요할 때 자문 역할을 하려는 것이다."
               },
               {
                 "t": "p",
-                "x": "The dedicated add-on RGB MoCap Bone Stream sends data in real time to Blender 4.5 and later and can bake up to 36,000 frames. The Unreal Engine plugin RGB MoCap Connect sends body and facial motion to Manny, Quinn and MetaHuman through Live Link."
+                "x": "심사 모델을 만들고, 23개 프롬프트를 고르고, 결과를 발표한 것이 모두 MagicPath여서 외부에서는 테스트를 다시 돌려 볼 수 없다. 다른 모델은 이미지를 생성하지 않지만 Juice는 생성하므로, 우위의 일부는 거기서 나왔을 수 있다. 가중치는 공개하지 않았다. Sulat의 직접 테스트에 따르면 API는 사용한 만큼 내는 방식이며 페이지당 약 $0.90이다."
               },
               {
                 "t": "p",
-                "x": "It requires 64bit Windows, a supported NVIDIA GPU and driver, and OpenGL 4.3. The app itself is free under the MIT license, but AI models and body models are subject to the terms of their respective distributors, so the terms for each model need to be checked before commercial use."
+                "x": "X와 SpaceXAI의 디자인 책임자 Benji Taylor는 출시 게시물에 한 줄로 답했다. \"on our benchmark\" please be serious."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "무료 AI 모션캡처\nRGB MoCap 공개",
-          "body": "로컬 무료 앱이 AI로 인물 영상을 3D로 바꿔 Blender·UE와 연동한다.",
-          "mini_headline": "무료 AI 모션캡처 공개",
+        "ja": {
+          "headline": "MagicPath、\nデザイン感覚のJuice-1",
+          "body": "Juice-1は依頼文から完成したHTMLページを作り、エージェントの審美眼役も担う。",
+          "mini_headline": "Juice-1、デザイン感覚のモデル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+                "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+                "cap": "MagicPathのJuice-1、初のデザインテイストモデル。スロップのないページは92%、最良の競合は67%"
               },
               {
                 "t": "p",
-                "x": "toyxyz가 만든 「RGB MoCap」은 일반 카메라로 찍은 영상 속 사람의 움직임을 3D 애니메이션으로 바꾸는 Windows용 무료 모션캡처 앱이다. 슈트나 마커 없이 1개 또는 여러 개의 영상에서 몸의 움직임을 추정한다. ExMR·FlowHMR·GVHMR 등 연구기관이 공개한 AI 모델을 바꿔 가며 쓸 수 있고, 클라우드 서비스와 달리 영상을 외부로 보내지 않고 처리한다."
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-                "cap": "RGB MoCap 화면. 왼쪽에 원본 영상, 가운데 3D 뷰포트에 추정한 몸의 메시, 아래 타임라인에 좌우 발의 접지(Lock) 구간이 표시된다"
+                "x": "Juice-1は、MagicPathが2026年12月4日に初のデザインテイストモデルとして公開した言語モデルだ。あらゆる話題の質問に答えるのではなく、デザイナーのように推論するよう訓練されたという意味である。ブリーフを渡すと、モデル自身が生成した写真も含めて完成したHTMLページを返す。同社は自社ベンチマークSlop Offで、AI由来の欠陥がない（AI-defect-free）ページを92%の確率で生成し、最良の競合は67%だったとしている。"
               },
               {
                 "t": "p",
-                "x": "바닥에 닿은 발이 미끄러지는 풋 슬라이드는 「Motion Correction」으로 AI 추정을 다시 돌리지 않고도 줄일 수 있다. Mixamo 형식 FBX, VRM, PMX 캐릭터에 최대 8개까지 리타깃할 수 있고, AI 모델 「MAMMA」는 여러 대의 고정 카메라 영상에서 최대 8명의 움직임을 추정한다."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+                "x": "MagicPathを率いるのは、Anthropic、Brex、Uber、Facebookに在籍したPietro Schiranoだ。使い方は三つある。リサーチプレビュー版のアプリ、API、そしてClaudeやChatGPTなどのコーディングエージェント内のプラグインで、エージェントは視覚的な要素が必要になるたびにこれを呼び出す。Juiceは普段使うモデルを置き換えるものではなく、センスが求められる場面で相談役を務めるものだ。"
               },
               {
                 "t": "p",
-                "x": "전용 애드온 「RGB MoCap Bone Stream」으로 Blender 4.5 이후 버전에 실시간으로 보내고 최대 36,000 프레임까지 베이크할 수 있다. Unreal Engine용 플러그인 「RGB MoCap Connect」는 Live Link를 통해 Manny, Quinn, MetaHuman에 몸과 표정을 보낸다."
+                "x": "評価役を作り、23個のプロンプトを選び、結果を公表したのはMagicPath自身であり、第三者がテストを再現することはできない。他のモデルは画像を生成しないがJuiceは生成するため、優位の一部はそこから来ている可能性がある。重みは公開されていない。Sulatの実地テストによると、APIは従量課金で、ページあたり約$0.90だ。"
               },
               {
                 "t": "p",
-                "x": "실행에는 64bit Windows, 지원되는 NVIDIA GPU와 드라이버, OpenGL 4.3이 필요하다. 앱 자체는 MIT 라이선스로 무료지만 AI 모델과 체형 모델에는 각 배포처의 조건이 적용되므로, 상업적으로 쓰기 전에 모델별 조건을 확인해야 한다."
+                "x": "XとSpaceXAIでデザイン責任者を務めるBenji Taylorは、発表の投稿に一行だけ返した。\"on our benchmark\" please be serious."
               }
             ]
           }
         },
         "zh": {
-          "headline": "免费AI动作捕捉\nRGB MoCap 发布",
-          "body": "完全本地运行的免费应用用AI把人物视频转成3D动画，并可联动Blender和UE。",
-          "mini_headline": "免费AI动作捕捉发布",
+          "headline": "MagicPath发布\n设计品味模型Juice-1",
+          "body": "Juice-1能把简报变成完整的HTML页面，还可被其他智能体调用充当视觉品味顾问。",
+          "mini_headline": "Juice-1：设计品味模型",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+                "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+                "cap": "MagicPath的Juice-1，首个设计品味模型：92%的页面没有粗劣痕迹，最强竞品为67%"
               },
               {
                 "t": "p",
-                "x": "RGB MoCap是toyxyz开发的Windows免费动作捕捉应用，可将普通相机拍摄的视频中的人物动作转为3D动画。无需动捕服或标记点，即可从1段或多段视频中估算身体动作。用户可切换使用ExMR、FlowHMR、GVHMR等研究机构公开的AI模型，与云服务不同，视频无需发送到外部即可处理。"
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-                "cap": "RGB MoCap界面。左侧为原始视频，中间的3D视口显示估算出的身体网格，下方时间轴显示左右脚着地（Lock）的区间"
+                "x": "Juice-1是MagicPath于2026年12月4日发布的语言模型，被称为首个设计品味模型，意思是它被训练成像设计师一样推理，而不是回答各种话题的问题。给它一份简报，它就会返回完整的HTML页面，连模型自己生成的照片也包括在内。该公司称，在自家的Slop Off基准测试中，它有92%的时间生成没有AI缺陷（AI-defect-free）的页面，最强竞品为67%。"
               },
               {
                 "t": "p",
-                "x": "着地的脚发生滑动的“脚滑”问题，可通过“Motion Correction”在不重新进行AI估算的情况下加以抑制。最多可重定向到8个Mixamo格式的FBX、VRM、PMX角色；AI模型“MAMMA”可从多台固定相机的视频中估算最多8人的动作。"
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+                "x": "MagicPath由Pietro Schirano执掌，他曾任职于Anthropic、Brex、Uber和Facebook。使用途径有三种：研究预览版应用、API，或Claude、ChatGPT等编程智能体中的插件，这些智能体在需要视觉内容时就会调用它。Juice并非要取代日常使用的模型，而是在需要品味时充当顾问。"
               },
               {
                 "t": "p",
-                "x": "通过专用插件“RGB MoCap Bone Stream”可实时传送到Blender 4.5及以上版本，最多可烘焙36,000帧。面向Unreal Engine的插件“RGB MoCap Connect”可通过Live Link将身体和表情传送给Manny、Quinn和MetaHuman。"
+                "x": "评审模型由MagicPath搭建，23个提示词由它挑选，结果也由它发布，因此第三方无法重跑这项测试。其他模型不生成图像，而Juice会，因此部分优势可能来源于此。模型权重没有公开。据Sulat的上手测试，API按用量计费，每个页面约$0.90。"
               },
               {
                 "t": "p",
-                "x": "运行需要64bit Windows、受支持的NVIDIA GPU及驱动程序，以及OpenGL 4.3。应用本体基于MIT许可证免费提供，但AI模型和体型模型分别适用各自发布方的条款，商用前需逐一确认各模型的条款。"
+                "x": "X和SpaceXAI的设计负责人Benji Taylor只用一句话回复了发布帖：\"on our benchmark\" please be serious."
               }
             ]
           }
         },
         "es": {
-          "headline": "RGB MoCap, captura gratuita\nde movimiento con AI",
-          "body": "Una app gratuita y local usa AI para convertir vídeos de personas en animación 3D y se conecta con Blender y UE.",
-          "mini_headline": "Captura de movimiento gratuita con AI",
+          "headline": "MagicPath lanza Juice-1,\nun modelo de gusto en diseño",
+          "body": "Juice-1 convierte un encargo en una página HTML completa y otros agentes pueden consultarlo como asesor estético.",
+          "mini_headline": "Juice-1 modela el gusto en diseño",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+                "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+                "cap": "Juice-1 de MagicPath, el primer modelo de gusto en diseño: 92% de páginas sin slop frente al 67% del mejor competidor"
               },
               {
                 "t": "p",
-                "x": "RGB MoCap, de toyxyz, es una aplicación gratuita de captura de movimiento para Windows que convierte en animación 3D los movimientos de personas grabadas con una cámara normal. Estima el movimiento corporal a partir de 1 o varios vídeos, sin trajes ni marcadores. Permite alternar entre modelos de AI publicados por instituciones de investigación, como ExMR, FlowHMR y GVHMR, y, a diferencia de los servicios en la nube, procesa los vídeos sin enviarlos al exterior."
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
-                "cap": "Pantalla de RGB MoCap. A la izquierda, el vídeo original; en el visor 3D central, la malla corporal estimada; y en la línea de tiempo inferior, los intervalos de contacto con el suelo (Lock) de los pies izquierdo y derecho"
+                "x": "Juice-1 es un modelo de lenguaje que MagicPath presentó el 4 de diciembre de 2026 como el primer modelo de gusto en diseño, es decir, entrenado para razonar como un diseñador en lugar de responder preguntas sobre cualquier tema. A partir de un encargo devuelve una página HTML completa, incluidas fotos generadas por el propio modelo. En su benchmark interno Slop Off, la empresa afirma obtener páginas sin defectos de IA (AI-defect-free) el 92% de las veces, frente al 67% del mejor competidor."
               },
               {
                 "t": "p",
-                "x": "El deslizamiento de los pies apoyados en el suelo puede reducirse con Motion Correction sin repetir la estimación de la AI. El movimiento puede redirigirse a hasta 8 personajes FBX en formato Mixamo, VRM y PMX, y el modelo de AI MAMMA estima los movimientos de hasta 8 personas a partir de vídeos de varias cámaras fijas."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+                "x": "MagicPath está dirigida por Pietro Schirano, que pasó por Anthropic, Brex, Uber y Facebook. Hay tres vías de acceso: la app en vista previa de investigación, la API o un plugin dentro de Claude, ChatGPT y otros agentes de programación, que lo llaman cuando necesitan algo visual. Juice no pretende sustituir al modelo de uso diario, sino actuar como asesor cuando hace falta gusto."
               },
               {
                 "t": "p",
-                "x": "Con el complemento RGB MoCap Bone Stream, los datos se envían en tiempo real a Blender 4.5 o posterior, y se pueden hornear hasta 36,000 fotogramas. El plugin RGB MoCap Connect para Unreal Engine envía el cuerpo y las expresiones faciales a Manny, Quinn y MetaHuman a través de Live Link."
+                "x": "MagicPath construyó el juez, eligió los 23 prompts y publicó el resultado, así que ningún tercero puede repetir la prueba. Los demás modelos no generan imágenes y Juice sí, por lo que parte de la ventaja puede venir de ahí. Los pesos no se han publicado. La API se paga por uso, a unos $0.90 por página, según la prueba práctica de Sulat."
               },
               {
                 "t": "p",
-                "x": "Requiere Windows de 64bit, una GPU de NVIDIA compatible con su controlador y OpenGL 4.3. La aplicación es gratuita bajo licencia MIT, pero los modelos de AI y los modelos corporales están sujetos a las condiciones de sus respectivos distribuidores, por lo que hay que revisar las condiciones de cada modelo antes de un uso comercial."
+                "x": "Benji Taylor, jefe de diseño de X y SpaceXAI, respondió a la publicación del lanzamiento con una sola línea: \"on our benchmark\" please be serious."
               }
             ]
           }
@@ -405,15 +325,477 @@
       }
     },
     {
-      "id": "ai2-molmo3-3d-grounding",
+      "id": "ideogram-illustrator-plugin",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Ai2 Molmo 3\n3D 그라운딩 오픈 VLM",
-      "body": "Ai2가 3D 장면을 추론하는 오픈 Molmo 3을 데이터·코드와 함께 내놨다.",
-      "mini_headline": "Molmo 3, 3D 그라운딩 추가",
+      "headline": "Ideogram 벡터 생성\nIllustrator로",
+      "body": "Ideogram 플러그인으로 Illustrator에서 SVG를 생성하고 벡터화한다.",
+      "mini_headline": "Ideogram, Illustrator에 들어오다",
       "tool": "KeyShot",
-      "source": "Ai2 / Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Ideogram",
+      "url": "https://ideogram.ai/features/adobe-illustrator/",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "Illustrator를 벗어나지 않고 편집 가능한 벡터를 생성하고 이미지를 SVG로 바꾸며, 이미지 생성과 편집까지 한다. 결과물은 아트보드에 곧장 놓이고 벡터는 편집 가능한 패스로 들어온다. Adobe Exchange에서 무료로 내려받으며 Illustrator 2022 이후 버전과 macOS, Windows를 지원한다. 생성할 때는 Ideogram 크레딧이 든다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+            "cap": "편집 가능한 벡터 굿즈 아이콘과 거위 엠블럼이 아트보드에 놓이고 Ideogram 패널이 Generate Vector로 열린 Illustrator"
+          },
+          {
+            "t": "video",
+            "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+          },
+          {
+            "t": "p",
+            "x": "Generate Vector는 Ideogram Vector를 돌려 픽셀이 아닌 SVG를 내놓는다. 아이콘, 로고, 엠블럼이 색과 형태를 고칠 수 있는 도형으로 들어오는 이유다. Vectorizer는 아트보드에서 고른 이미지를 SVG로 바꾸고, 단계는 Simple, Detailed, Auto 중에서 정한다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+            "cap": "Detailed 단계로 벡터화한 원형 BLACK VEIN 투어 패치"
+          },
+          {
+            "t": "p",
+            "x": "이미지를 생성할 때는 Ideogram 4.5를 비롯해 원하는 모델을 고른다. Precise Edit에 바꿀 디테일 하나를 문장으로 설명하면 그 부분만 고치고 서체와 질감, 레이아웃은 손대지 않는다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+            "cap": "Precise Edit을 거쳐 날짜가 SAT OCT 20으로 바뀐 같은 Black Vein 투어 포스터"
+          },
+          {
+            "t": "p",
+            "x": "플러그인 설치는 Adobe Exchange에서 무료다. 생성과 편집, 벡터화에는 로그인할 때 고른 Ideogram 워크스페이스의 크레딧이 빠져나간다. API 키는 없어도 된다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Ideogram brings vector\ngeneration into Illustrator",
+          "body": "Ideogram's Illustrator plugin generates editable SVG vectors and images and vectorizes artwork in place.",
+          "mini_headline": "Ideogram lands in Illustrator",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Generate editable vectors, convert images to SVG, and create and edit images without leaving Illustrator. Results land on your artboard, and vectors arrive as paths you can edit. Free on Adobe Exchange for Illustrator 2022 and later, macOS and Windows. Generations use your Ideogram credits."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+                "cap": "Illustrator with editable vector merch icons and a goose emblem on the artboard and the Ideogram panel open to Generate Vector"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Generate Vector runs Ideogram Vector and returns an SVG instead of pixels, so icons, logos, and emblems arrive as shapes you can recolor and reshape. The Vectorizer converts a selected image on the artboard into an SVG, with Simple, Detailed or Auto levels."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+                "cap": "Round BLACK VEIN tour patch, vectorized at the Detailed level"
+              },
+              {
+                "t": "p",
+                "x": "Image generation lets you pick the model of your choice, including Ideogram 4.5, and Precise Edit changes one detail by describing it in a sentence while the type, texture, and layout stay where they were."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+                "cap": "The same Black Vein tour poster after Precise Edit, now dated SAT OCT 20"
+              },
+              {
+                "t": "p",
+                "x": "The plugin is free to install from Adobe Exchange; generating, editing, and vectorizing use credits from the Ideogram workspace you choose when you sign in. You do not need an API key."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Ideogram 벡터 생성\nIllustrator로",
+          "body": "Ideogram 플러그인으로 Illustrator에서 SVG를 생성하고 벡터화한다.",
+          "mini_headline": "Ideogram, Illustrator에 들어오다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Illustrator를 벗어나지 않고 편집 가능한 벡터를 생성하고 이미지를 SVG로 바꾸며, 이미지 생성과 편집까지 한다. 결과물은 아트보드에 곧장 놓이고 벡터는 편집 가능한 패스로 들어온다. Adobe Exchange에서 무료로 내려받으며 Illustrator 2022 이후 버전과 macOS, Windows를 지원한다. 생성할 때는 Ideogram 크레딧이 든다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+                "cap": "편집 가능한 벡터 굿즈 아이콘과 거위 엠블럼이 아트보드에 놓이고 Ideogram 패널이 Generate Vector로 열린 Illustrator"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Generate Vector는 Ideogram Vector를 돌려 픽셀이 아닌 SVG를 내놓는다. 아이콘, 로고, 엠블럼이 색과 형태를 고칠 수 있는 도형으로 들어오는 이유다. Vectorizer는 아트보드에서 고른 이미지를 SVG로 바꾸고, 단계는 Simple, Detailed, Auto 중에서 정한다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+                "cap": "Detailed 단계로 벡터화한 원형 BLACK VEIN 투어 패치"
+              },
+              {
+                "t": "p",
+                "x": "이미지를 생성할 때는 Ideogram 4.5를 비롯해 원하는 모델을 고른다. Precise Edit에 바꿀 디테일 하나를 문장으로 설명하면 그 부분만 고치고 서체와 질감, 레이아웃은 손대지 않는다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+                "cap": "Precise Edit을 거쳐 날짜가 SAT OCT 20으로 바뀐 같은 Black Vein 투어 포스터"
+              },
+              {
+                "t": "p",
+                "x": "플러그인 설치는 Adobe Exchange에서 무료다. 생성과 편집, 벡터화에는 로그인할 때 고른 Ideogram 워크스페이스의 크레딧이 빠져나간다. API 키는 없어도 된다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Ideogramベクター生成\nIllustratorに搭載",
+          "body": "IdeogramのIllustratorプラグインがSVGと画像の生成、ベクター化を担う。",
+          "mini_headline": "IdeogramがIllustratorに",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Illustratorを離れずに、編集可能なベクターの生成、画像のSVG変換、画像の作成と編集ができる。結果はアートボードに直接置かれ、ベクターは編集可能なパスとして届く。Adobe Exchangeで無料で提供され、対応はIllustrator 2022以降、macOSとWindowsだ。生成にはIdeogramのクレジットを使う。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+                "cap": "アートボードに編集可能なベクターのグッズアイコンとガチョウのエンブレムが並び、IdeogramパネルがGenerate Vectorで開いたIllustrator"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Generate VectorはIdeogram Vectorを動かし、ピクセルではなくSVGを返す。そのためアイコンやロゴ、エンブレムは、色や形を変えられるシェイプとして届く。Vectorizerはアートボード上で選択した画像をSVGに変換し、Simple、Detailed、Autoのレベルを選べる。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+                "cap": "Detailedレベルでベクター化した円形のBLACK VEINツアーパッチ"
+              },
+              {
+                "t": "p",
+                "x": "画像生成ではIdeogram 4.5を含め好きなモデルを選べる。Precise Editは、変えたい細部を一文で説明するとそこだけを変え、書体や質感、レイアウトは元のまま保つ。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+                "cap": "Precise Edit後の同じBlack Veinツアーポスター。日付はSAT OCT 20に変わった"
+              },
+              {
+                "t": "p",
+                "x": "プラグインはAdobe Exchangeから無料でインストールできる。生成、編集、ベクター化には、サインイン時に選んだIdeogramワークスペースのクレジットを使う。APIキーは不要だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Ideogram把矢量生成\n带进Illustrator",
+          "body": "Ideogram的Illustrator插件能生成可编辑SVG与图像，并就地矢量化。",
+          "mini_headline": "Ideogram进驻Illustrator",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "无需离开Illustrator，就能生成可编辑的矢量图、将图像转换为SVG，以及创建和编辑图像。结果直接落在画板上，矢量以可编辑的路径呈现。插件在Adobe Exchange免费提供，支持Illustrator 2022及更高版本，适用于macOS和Windows。生成会消耗你的Ideogram点数。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+                "cap": "Illustrator画板上是可编辑的矢量周边图标和一枚鹅形徽章，Ideogram面板打开在Generate Vector"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Generate Vector运行Ideogram Vector，返回的是SVG而非像素，因此图标、标志和徽章都以可重新着色、重新塑形的形状呈现。Vectorizer可将画板上选中的图像转换为SVG，可选Simple、Detailed或Auto级别。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+                "cap": "以Detailed级别矢量化的圆形BLACK VEIN巡演布贴"
+              },
+              {
+                "t": "p",
+                "x": "图像生成可以选择包括Ideogram 4.5在内的任意模型；Precise Edit只需用一句话描述要改的细节，就能只改动这一处，字体、质感和版式保持原样。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+                "cap": "经过Precise Edit后的同一张Black Vein巡演海报，日期已改为SAT OCT 20"
+              },
+              {
+                "t": "p",
+                "x": "插件可从Adobe Exchange免费安装；生成、编辑和矢量化会消耗你登录时所选Ideogram工作区的点数。不需要API密钥。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Ideogram lleva la generación\nvectorial a Illustrator",
+          "body": "El plugin de Ideogram para Illustrator genera vectores SVG editables e imágenes, y vectoriza obras en el lienzo.",
+          "mini_headline": "Ideogram llega a Illustrator",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Genera vectores editables, convierte imágenes a SVG y crea y edita imágenes sin salir de Illustrator. Los resultados aparecen en tu mesa de trabajo y los vectores llegan como trazados editables. Es gratuito en Adobe Exchange para Illustrator 2022 y versiones posteriores, en macOS y Windows. Las generaciones consumen tus créditos de Ideogram."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+                "cap": "Illustrator con iconos vectoriales editables de merchandising y un emblema de un ganso en la mesa de trabajo, y el panel de Ideogram abierto en Generate Vector"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Generate Vector ejecuta Ideogram Vector y devuelve un SVG en lugar de píxeles, de modo que iconos, logotipos y emblemas llegan como formas que se pueden recolorear y remodelar. El Vectorizer convierte en SVG una imagen seleccionada en la mesa de trabajo, con los niveles Simple, Detailed o Auto."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+                "cap": "Parche redondo de la gira BLACK VEIN, vectorizado en el nivel Detailed"
+              },
+              {
+                "t": "p",
+                "x": "La generación de imágenes permite elegir el modelo que prefieras, incluido Ideogram 4.5, y Precise Edit cambia un detalle a partir de una frase que lo describe, mientras la tipografía, la textura y la composición se quedan donde estaban."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+                "cap": "El mismo póster de la gira Black Vein tras Precise Edit, ahora con fecha SAT OCT 20"
+              },
+              {
+                "t": "p",
+                "x": "El plugin se instala gratis desde Adobe Exchange; generar, editar y vectorizar consume créditos del espacio de trabajo de Ideogram que elijas al iniciar sesión. No hace falta una clave de API."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Ideogram 벡터 생성\nIllustrator로",
+          "body": "Ideogram 플러그인이 Illustrator에서 SVG 생성과 벡터화를 한다.",
+          "mini_headline": "Ideogram, Illustrator에 들어오다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Illustrator를 떠나지 않고 편집 가능한 벡터를 생성하고, 이미지를 SVG로 변환하고, 이미지를 만들고 편집할 수 있다. 결과물은 아트보드에 바로 놓이고, 벡터는 편집 가능한 패스로 들어온다. Adobe Exchange에서 무료로 받을 수 있으며 Illustrator 2022 이후 버전, macOS와 Windows를 지원한다. 생성에는 Ideogram 크레딧을 쓴다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+                "cap": "편집 가능한 벡터 굿즈 아이콘과 거위 엠블럼이 아트보드에 놓이고 Ideogram 패널이 Generate Vector로 열린 Illustrator"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Generate Vector는 Ideogram Vector를 실행해 픽셀 대신 SVG를 돌려준다. 그래서 아이콘, 로고, 엠블럼이 색과 형태를 바꿀 수 있는 도형으로 들어온다. Vectorizer는 아트보드에서 선택한 이미지를 SVG로 변환하며, Simple, Detailed, Auto 단계를 고를 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+                "cap": "Detailed 단계로 벡터화한 원형 BLACK VEIN 투어 패치"
+              },
+              {
+                "t": "p",
+                "x": "이미지 생성에서는 Ideogram 4.5를 포함해 원하는 모델을 고를 수 있다. Precise Edit은 바꿀 디테일 하나를 문장으로 설명하면 그 부분만 고치고, 서체와 질감, 레이아웃은 그대로 둔다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+                "cap": "Precise Edit을 거쳐 날짜가 SAT OCT 20으로 바뀐 같은 Black Vein 투어 포스터"
+              },
+              {
+                "t": "p",
+                "x": "플러그인은 Adobe Exchange에서 무료로 설치할 수 있다. 생성, 편집, 벡터화에는 로그인할 때 고른 Ideogram 워크스페이스의 크레딧을 쓴다. API 키는 필요 없다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Ideogramベクター生成\nIllustratorに搭載",
+          "body": "IdeogramのIllustratorプラグインがSVGと画像の生成、ベクター化を担う。",
+          "mini_headline": "IdeogramがIllustratorに",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Illustratorを離れずに、編集可能なベクターの生成、画像のSVG変換、画像の作成と編集ができる。結果はアートボードに直接置かれ、ベクターは編集可能なパスとして届く。Adobe Exchangeで無料で提供され、対応はIllustrator 2022以降、macOSとWindowsだ。生成にはIdeogramのクレジットを使う。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+                "cap": "アートボードに編集可能なベクターのグッズアイコンとガチョウのエンブレムが並び、IdeogramパネルがGenerate Vectorで開いたIllustrator"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Generate VectorはIdeogram Vectorを動かし、ピクセルではなくSVGを返す。そのためアイコンやロゴ、エンブレムは、色や形を変えられるシェイプとして届く。Vectorizerはアートボード上で選択した画像をSVGに変換し、Simple、Detailed、Autoのレベルを選べる。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+                "cap": "Detailedレベルでベクター化した円形のBLACK VEINツアーパッチ"
+              },
+              {
+                "t": "p",
+                "x": "画像生成ではIdeogram 4.5を含め好きなモデルを選べる。Precise Editは、変えたい細部を一文で説明するとそこだけを変え、書体や質感、レイアウトは元のまま保つ。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+                "cap": "Precise Edit後の同じBlack Veinツアーポスター。日付はSAT OCT 20に変わった"
+              },
+              {
+                "t": "p",
+                "x": "プラグインはAdobe Exchangeから無料でインストールできる。生成、編集、ベクター化には、サインイン時に選んだIdeogramワークスペースのクレジットを使う。APIキーは不要だ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Ideogram把矢量生成\n带进Illustrator",
+          "body": "Ideogram的Illustrator插件能生成可编辑SVG与图像，并就地矢量化。",
+          "mini_headline": "Ideogram进驻Illustrator",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "无需离开Illustrator，就能生成可编辑的矢量图、将图像转换为SVG，以及创建和编辑图像。结果直接落在画板上，矢量以可编辑的路径呈现。插件在Adobe Exchange免费提供，支持Illustrator 2022及更高版本，适用于macOS和Windows。生成会消耗你的Ideogram点数。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+                "cap": "Illustrator画板上是可编辑的矢量周边图标和一枚鹅形徽章，Ideogram面板打开在Generate Vector"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Generate Vector运行Ideogram Vector，返回的是SVG而非像素，因此图标、标志和徽章都以可重新着色、重新塑形的形状呈现。Vectorizer可将画板上选中的图像转换为SVG，可选Simple、Detailed或Auto级别。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+                "cap": "以Detailed级别矢量化的圆形BLACK VEIN巡演布贴"
+              },
+              {
+                "t": "p",
+                "x": "图像生成可以选择包括Ideogram 4.5在内的任意模型；Precise Edit只需用一句话描述要改的细节，就能只改动这一处，字体、质感和版式保持原样。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+                "cap": "经过Precise Edit后的同一张Black Vein巡演海报，日期已改为SAT OCT 20"
+              },
+              {
+                "t": "p",
+                "x": "插件可从Adobe Exchange免费安装；生成、编辑和矢量化会消耗你登录时所选Ideogram工作区的点数。不需要API密钥。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Ideogram lleva la generación\nvectorial a Illustrator",
+          "body": "El plugin de Ideogram para Illustrator genera vectores SVG editables e imágenes, y vectoriza obras en el lienzo.",
+          "mini_headline": "Ideogram llega a Illustrator",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Genera vectores editables, convierte imágenes a SVG y crea y edita imágenes sin salir de Illustrator. Los resultados aparecen en tu mesa de trabajo y los vectores llegan como trazados editables. Es gratuito en Adobe Exchange para Illustrator 2022 y versiones posteriores, en macOS y Windows. Las generaciones consumen tus créditos de Ideogram."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+                "cap": "Illustrator con iconos vectoriales editables de merchandising y un emblema de un ganso en la mesa de trabajo, y el panel de Ideogram abierto en Generate Vector"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Generate Vector ejecuta Ideogram Vector y devuelve un SVG en lugar de píxeles, de modo que iconos, logotipos y emblemas llegan como formas que se pueden recolorear y remodelar. El Vectorizer convierte en SVG una imagen seleccionada en la mesa de trabajo, con los niveles Simple, Detailed o Auto."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+                "cap": "Parche redondo de la gira BLACK VEIN, vectorizado en el nivel Detailed"
+              },
+              {
+                "t": "p",
+                "x": "La generación de imágenes permite elegir el modelo que prefieras, incluido Ideogram 4.5, y Precise Edit cambia un detalle a partir de una frase que lo describe, mientras la tipografía, la textura y la composición se quedan donde estaban."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+                "cap": "El mismo póster de la gira Black Vein tras Precise Edit, ahora con fecha SAT OCT 20"
+              },
+              {
+                "t": "p",
+                "x": "El plugin se instala gratis desde Adobe Exchange; generar, editar y vectorizar consume créditos del espacio de trabajo de Ideogram que elijas al iniciar sesión. No hace falta una clave de API."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "comfy-agent-desktop-local",
+      "source_lang": "ja",
+      "eyebrow": "AI NEWS",
+      "headline": "Comfy Agent,\n데스크톱 버전 지원",
+      "body": "로컬 데스크톱판에서도 Comfy Agent와 채팅하며 노드를 짤 수 있게 됐다.",
+      "mini_headline": "Comfy Agent, 로컬로",
+      "tool": "KeyShot",
+      "source": "CGinterest",
+      "url": "https://cginterest.com/2026/12/06/comfy-agent-desktop/",
       "accent": "#3b6bff",
       "motif": "sphere",
       "full": {
@@ -421,635 +803,221 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
+            "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
           },
           {
             "t": "p",
-            "x": "Ai2가 오픈 가중치·데이터·코드를 갖춘 비전-언어 모델 제품군 Molmo 3을 공개했다. Molmo 3은 장면 기하 이해와 3D 그라운딩, 공간·체화 추론을 하나로 묶었고, Molmo 2의 일반 이미지·영상 이해 능력도 그대로 유지한다."
+            "x": "Comfy Org는 2026년 12월 4일(현지 시간) ComfyUI 안에서 대화로 워크플로를 만드는 AI 에이전트 'Comfy Agent'를 데스크톱 앱 'Comfy Desktop'의 로컬 ComfyUI에서도 쓸 수 있다고 발표했다."
           },
           {
             "t": "p",
-            "x": "Molmo 3은 물체까지 거리를 추정하고 표면 방향을 파악한다. 카메라 시점이 달라도 같은 지점을 찾아내며, 그 지점이 가려졌는지도 알아챈다. 자연어 설명만 주면 점, 세그멘테이션 마스크, 3D 바운딩 박스로 물체를 짚어낸다. 주전자 사진을 넣으면 잡을 지점과 움직일 방향까지 담아 사용법을 보여주는 식이다."
+            "x": "Comfy Agent는 만들고 싶은 것을 채팅으로 말하면 ComfyUI 캔버스 위에서 워크플로를 짜고 실행하고 고치기까지 하는 AI 에이전트다. 처음 나온 건 2026년 10월, Comfy Cloud용 베타였다."
           },
           {
             "t": "video",
-            "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
+            "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
           },
           {
             "t": "p",
-            "x": "Ai2 자체 평가에서 Molmo 3은 point-to-depth와 point-to-normal 예측에서 Gemini 4 Argon, GPT-6 Astra 등 폐쇄형 모델을 앞섰다. Depth-Eval 점수는 Molmo 3 8B 모델이 83.0점으로, Gemini 4 Argon의 62.0점보다 높았다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-            "cap": "Molmo 3의 마스크 디코더. 특수 마스크 토큰이 쿼리를 내고, 이 쿼리를 여러 스케일의 이미지 특징과 대조해 점수를 매긴다."
+            "x": "로컬에서 가장 크게 달라진 건 노드다. 원하는 노드를 말만 하면 에이전트가 코드를 써서 설치하고 워크플로에 넣어 준다. PC의 GPU와 VRAM, 설치된 모델과 커스텀 노드를 읽어 하드웨어에 맞는 워크플로를 짜고, 없는 모델은 파일 이름을 보여 주며 내려받자고 제안한다. 작업 방식은 '스킬'로 저장해 두고 다시 쓴다."
           },
           {
             "t": "p",
-            "x": "Ai2는 사람의 주석과 합성 생성, 데이터 큐레이션으로 새 데이터셋 11종을 만들고 고유 학습 예제 22.32M 개를 썼다. Molmo 3 4B, 8B 모델과 학습 데이터, 학습 코드를 함께 공개한다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Ai2's Molmo 3 brings 3D\ngrounding to an open VLM",
-          "body": "Ai2's open Molmo 3 can ground and reason about 3D scenes from images, with training data and code released.",
-          "mini_headline": "Molmo 3 adds 3D grounding",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
-              },
-              {
-                "t": "p",
-                "x": "We're introducing Molmo 3, a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning while retaining Molmo 2's general image and video understanding capabilities."
-              },
-              {
-                "t": "p",
-                "x": "Molmo 3 can estimate the distance to an object, identify the orientation of a surface, and locate the same point across different camera views, even recognizing when that point is concealed. It can also identify objects from natural-language descriptions using points, segmentation masks, or 3D bounding boxes. Given photos of a kettle, for instance, Molmo 3 can show you how to use it, including points to grab and directions to move it in."
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
-              },
-              {
-                "t": "p",
-                "x": "In Ai2's evaluations, Molmo 3 outperforms closed models including Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction. On Depth-Eval, Molmo 3 8B scores 83.0, compared with 62.0 for Gemini 4 Argon."
-              },
-              {
-                "t": "img",
-                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-                "cap": "Molmo 3’s mask decoder. A special mask token supplies queries that are scored against image features at several scales."
-              },
-              {
-                "t": "p",
-                "x": "Ai2 built 11 new datasets using human annotation, synthetic generation, and data curation, drawing on 22.32 million unique training examples. It is releasing Molmo 3 4B and 8B along with the data used to train them, and the training code."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Ai2 Molmo 3\n3D 그라운딩 오픈 VLM",
-          "body": "Ai2가 3D 장면을 추론하는 오픈 Molmo 3을 데이터·코드와 함께 내놨다.",
-          "mini_headline": "Molmo 3, 3D 그라운딩 추가",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
-              },
-              {
-                "t": "p",
-                "x": "Ai2가 오픈 가중치·데이터·코드를 갖춘 비전-언어 모델 제품군 Molmo 3을 공개했다. Molmo 3은 장면 기하 이해와 3D 그라운딩, 공간·체화 추론을 하나로 묶었고, Molmo 2의 일반 이미지·영상 이해 능력도 그대로 유지한다."
-              },
-              {
-                "t": "p",
-                "x": "Molmo 3은 물체까지 거리를 추정하고 표면 방향을 파악한다. 카메라 시점이 달라도 같은 지점을 찾아내며, 그 지점이 가려졌는지도 알아챈다. 자연어 설명만 주면 점, 세그멘테이션 마스크, 3D 바운딩 박스로 물체를 짚어낸다. 주전자 사진을 넣으면 잡을 지점과 움직일 방향까지 담아 사용법을 보여주는 식이다."
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Ai2 자체 평가에서 Molmo 3은 point-to-depth와 point-to-normal 예측에서 Gemini 4 Argon, GPT-6 Astra 등 폐쇄형 모델을 앞섰다. Depth-Eval 점수는 Molmo 3 8B 모델이 83.0점으로, Gemini 4 Argon의 62.0점보다 높았다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-                "cap": "Molmo 3의 마스크 디코더. 특수 마스크 토큰이 쿼리를 내고, 이 쿼리를 여러 스케일의 이미지 특징과 대조해 점수를 매긴다."
-              },
-              {
-                "t": "p",
-                "x": "Ai2는 사람의 주석과 합성 생성, 데이터 큐레이션으로 새 데이터셋 11종을 만들고 고유 학습 예제 22.32M 개를 썼다. Molmo 3 4B, 8B 모델과 학습 데이터, 학습 코드를 함께 공개한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Ai2のMolmo 3\nVLMが3Dグラウンディング",
-          "body": "Ai2のMolmo 3は画像から3D空間を推論でき、学習データとコードも公開された。",
-          "mini_headline": "Molmo 3が3Dグラウンディングに対応",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
-              },
-              {
-                "t": "p",
-                "x": "オープンなウェイト、データ、コードを備えたビジョン言語モデル群Molmo 3を発表する。シーンの幾何理解、3Dグラウンディング、空間推論と身体性推論を統合しつつ、Molmo 2の汎用的な画像・動画理解能力も維持している。"
-              },
-              {
-                "t": "p",
-                "x": "Molmo 3は物体までの距離を推定し、表面の向きを判別し、異なるカメラ視点で同じ点を特定でき、その点が隠れている場合もそれを認識する。自然言語の説明から、点、セグメンテーションマスク、3Dバウンディングボックスを使って物体を特定することもできる。たとえばやかんの写真を与えると、Molmo 3はつかむ位置や動かす方向を含めて使い方を示せる。"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Ai2の評価では、Molmo 3はpoint-to-depthとpoint-to-normalの予測でGemini 4 ArgonやGPT-6 Astraなどのクローズドモデルを上回った。Depth-EvalではMolmo 3 8B が83.0を記録し、Gemini 4 Argonは62.0だった。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-                "cap": "Molmo 3のマスクデコーダー。特殊なマスクトークンがクエリを供給し、そのクエリは複数スケールの画像特徴と照合してスコア付けされる。"
-              },
-              {
-                "t": "p",
-                "x": "Ai2は人手によるアノテーション、合成生成、データキュレーションを用いて11の新しいデータセットを構築し、22.32M 件の固有の学習例を活用した。Molmo 3の4B と8B のモデルを、学習に使ったデータと学習コードとともに公開する。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Ai2发布Molmo 3\n开放VLM支持3D定位",
-          "body": "Ai2开放的Molmo 3能基于图像对3D场景进行定位与推理，并公开了训练数据和代码。",
-          "mini_headline": "Molmo 3新增3D定位",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
-              },
-              {
-                "t": "p",
-                "x": "我们推出Molmo 3，这是一个权重、数据和代码均开放的视觉-语言模型系列，集场景几何理解、3D定位以及空间与具身推理于一体，同时保留了Molmo 2的通用图像和视频理解能力。"
-              },
-              {
-                "t": "p",
-                "x": "Molmo 3能估算到物体的距离、识别表面朝向，并在不同相机视角中定位同一个点，甚至能识别该点何时被遮挡。它还能根据自然语言描述，用点、分割掩码或3D边界框来识别物体。例如，给出水壶的照片，Molmo 3可以演示其用法，包括抓握位置和移动方向。"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
-              },
-              {
-                "t": "p",
-                "x": "在Ai2的评测中，Molmo 3在point-to-depth和point-to-normal预测上超过了Gemini 4 Argon和GPT-6 Astra等闭源模型。在Depth-Eval上，Molmo 3 8B 得分83.0，而Gemini 4 Argon为62.0。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-                "cap": "Molmo 3的掩码解码器。一个特殊的掩码token提供查询，这些查询与多个尺度的图像特征进行比对打分。"
-              },
-              {
-                "t": "p",
-                "x": "Ai2通过人工标注、合成生成和数据整理构建了11个新数据集，共使用22.32M 个独特训练样本。Ai2将发布Molmo 3 4B 和8B 模型，以及训练所用数据和训练代码。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Molmo 3 de Ai2 añade grounding\n3D a un VLM abierto",
-          "body": "Ai2 publica Molmo 3, un modelo abierto que ubica y razona sobre escenas 3D desde imágenes, con sus datos y código.",
-          "mini_headline": "Molmo 3 suma grounding 3D",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
-              },
-              {
-                "t": "p",
-                "x": "Presentamos Molmo 3, una familia de modelos de visión y lenguaje con pesos, datos y código abiertos que reúne la comprensión de la geometría de escenas, el grounding 3D y el razonamiento espacial y corporizado, sin perder las capacidades generales de comprensión de imágenes y vídeo de Molmo 2."
-              },
-              {
-                "t": "p",
-                "x": "Molmo 3 puede estimar la distancia a un objeto, identificar la orientación de una superficie y localizar el mismo punto en distintas vistas de cámara, incluso reconociendo cuándo ese punto está oculto. También puede identificar objetos a partir de descripciones en lenguaje natural mediante puntos, máscaras de segmentación o cajas delimitadoras 3D. Por ejemplo, con fotos de una tetera, Molmo 3 puede mostrar cómo usarla, incluidos los puntos por donde agarrarla y las direcciones en que moverla."
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
-              },
-              {
-                "t": "p",
-                "x": "En las evaluaciones de Ai2, Molmo 3 supera a modelos cerrados como Gemini 4 Argon y GPT-6 Astra en la predicción point-to-depth y point-to-normal. En Depth-Eval, Molmo 3 8B obtiene 83.0, frente a 62.0 de Gemini 4 Argon."
-              },
-              {
-                "t": "img",
-                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-                "cap": "El decodificador de máscaras de Molmo 3. Un token de máscara especial aporta consultas que se puntúan frente a las características de la imagen a varias escalas."
-              },
-              {
-                "t": "p",
-                "x": "Ai2 creó 11 nuevos conjuntos de datos mediante anotación humana, generación sintética y curación de datos, a partir de 22.32 millones de ejemplos de entrenamiento únicos. Publica Molmo 3 4B y 8B junto con los datos usados para entrenarlos y el código de entrenamiento."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Ai2 Molmo 3\n3D 그라운딩 오픈 VLM",
-          "body": "Ai2가 3D 장면을 추론하는 오픈 Molmo 3과 데이터·코드를 공개했다.",
-          "mini_headline": "Molmo 3, 3D 그라운딩 추가",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
-              },
-              {
-                "t": "p",
-                "x": "오픈 가중치·데이터·코드를 갖춘 비전-언어 모델 제품군 Molmo 3을 소개한다. Molmo 3은 장면 기하 이해, 3D 그라운딩, 공간·체화 추론을 하나로 묶으면서 Molmo 2의 일반 이미지·영상 이해 능력도 유지한다."
-              },
-              {
-                "t": "p",
-                "x": "Molmo 3은 물체까지의 거리를 추정하고, 표면의 방향을 파악하며, 서로 다른 카메라 시점에서 같은 지점을 찾아내고, 그 지점이 가려진 경우까지 알아챈다. 자연어 설명을 바탕으로 점, 세그멘테이션 마스크, 3D 바운딩 박스로 물체를 식별할 수도 있다. 예컨대 주전자 사진을 주면 Molmo 3은 잡을 지점과 움직일 방향을 포함해 사용법을 보여준다."
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Ai2의 평가에서 Molmo 3은 point-to-depth와 point-to-normal 예측에서 Gemini 4 Argon, GPT-6 Astra 등 폐쇄형 모델을 앞섰다. Depth-Eval에서 Molmo 3 8B 모델은 83.0점으로, Gemini 4 Argon의 62.0점보다 높았다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-                "cap": "Molmo 3의 마스크 디코더. 특수 마스크 토큰이 쿼리를 제공하고, 이 쿼리는 여러 스케일의 이미지 특징과 대조해 점수를 매긴다."
-              },
-              {
-                "t": "p",
-                "x": "Ai2는 사람의 주석, 합성 생성, 데이터 큐레이션으로 새 데이터셋 11종을 만들었으며, 고유 학습 예제 22.32M 개를 활용했다. Molmo 3 4B, 8B 모델과 학습에 쓴 데이터, 학습 코드를 함께 공개한다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Ai2のMolmo 3\nVLMが3Dグラウンディング",
-          "body": "Ai2のMolmo 3は画像から3D空間を推論でき、学習データとコードも公開された。",
-          "mini_headline": "Molmo 3が3Dグラウンディングに対応",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
-              },
-              {
-                "t": "p",
-                "x": "オープンなウェイト、データ、コードを備えたビジョン言語モデル群Molmo 3を発表する。シーンの幾何理解、3Dグラウンディング、空間推論と身体性推論を統合しつつ、Molmo 2の汎用的な画像・動画理解能力も維持している。"
-              },
-              {
-                "t": "p",
-                "x": "Molmo 3は物体までの距離を推定し、表面の向きを判別し、異なるカメラ視点で同じ点を特定でき、その点が隠れている場合もそれを認識する。自然言語の説明から、点、セグメンテーションマスク、3Dバウンディングボックスを使って物体を特定することもできる。たとえばやかんの写真を与えると、Molmo 3はつかむ位置や動かす方向を含めて使い方を示せる。"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Ai2の評価では、Molmo 3はpoint-to-depthとpoint-to-normalの予測でGemini 4 ArgonやGPT-6 Astraなどのクローズドモデルを上回った。Depth-EvalではMolmo 3 8B が83.0を記録し、Gemini 4 Argonは62.0だった。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-                "cap": "Molmo 3のマスクデコーダー。特殊なマスクトークンがクエリを供給し、そのクエリは複数スケールの画像特徴と照合してスコア付けされる。"
-              },
-              {
-                "t": "p",
-                "x": "Ai2は人手によるアノテーション、合成生成、データキュレーションを用いて11の新しいデータセットを構築し、22.32M 件の固有の学習例を活用した。Molmo 3の4B と8B のモデルを、学習に使ったデータと学習コードとともに公開する。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Ai2发布Molmo 3\n开放VLM支持3D定位",
-          "body": "Ai2开放的Molmo 3能基于图像对3D场景进行定位与推理，并公开了训练数据和代码。",
-          "mini_headline": "Molmo 3新增3D定位",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
-              },
-              {
-                "t": "p",
-                "x": "我们推出Molmo 3，这是一个权重、数据和代码均开放的视觉-语言模型系列，集场景几何理解、3D定位以及空间与具身推理于一体，同时保留了Molmo 2的通用图像和视频理解能力。"
-              },
-              {
-                "t": "p",
-                "x": "Molmo 3能估算到物体的距离、识别表面朝向，并在不同相机视角中定位同一个点，甚至能识别该点何时被遮挡。它还能根据自然语言描述，用点、分割掩码或3D边界框来识别物体。例如，给出水壶的照片，Molmo 3可以演示其用法，包括抓握位置和移动方向。"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
-              },
-              {
-                "t": "p",
-                "x": "在Ai2的评测中，Molmo 3在point-to-depth和point-to-normal预测上超过了Gemini 4 Argon和GPT-6 Astra等闭源模型。在Depth-Eval上，Molmo 3 8B 得分83.0，而Gemini 4 Argon为62.0。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-                "cap": "Molmo 3的掩码解码器。一个特殊的掩码token提供查询，这些查询与多个尺度的图像特征进行比对打分。"
-              },
-              {
-                "t": "p",
-                "x": "Ai2通过人工标注、合成生成和数据整理构建了11个新数据集，共使用22.32M 个独特训练样本。Ai2将发布Molmo 3 4B 和8B 模型，以及训练所用数据和训练代码。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Molmo 3 de Ai2 añade grounding\n3D a un VLM abierto",
-          "body": "Ai2 publica Molmo 3, un modelo abierto que ubica y razona sobre escenas 3D desde imágenes, con sus datos y código.",
-          "mini_headline": "Molmo 3 suma grounding 3D",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/i2iIf2o6N3cByBbJPRd72.png"
-              },
-              {
-                "t": "p",
-                "x": "Presentamos Molmo 3, una familia de modelos de visión y lenguaje con pesos, datos y código abiertos que reúne la comprensión de la geometría de escenas, el grounding 3D y el razonamiento espacial y corporizado, sin perder las capacidades generales de comprensión de imágenes y vídeo de Molmo 2."
-              },
-              {
-                "t": "p",
-                "x": "Molmo 3 puede estimar la distancia a un objeto, identificar la orientación de una superficie y localizar el mismo punto en distintas vistas de cámara, incluso reconociendo cuándo ese punto está oculto. También puede identificar objetos a partir de descripciones en lenguaje natural mediante puntos, máscaras de segmentación o cajas delimitadoras 3D. Por ejemplo, con fotos de una tetera, Molmo 3 puede mostrar cómo usarla, incluidos los puntos por donde agarrarla y las direcciones en que moverla."
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4"
-              },
-              {
-                "t": "p",
-                "x": "En las evaluaciones de Ai2, Molmo 3 supera a modelos cerrados como Gemini 4 Argon y GPT-6 Astra en la predicción point-to-depth y point-to-normal. En Depth-Eval, Molmo 3 8B obtiene 83.0, frente a 62.0 de Gemini 4 Argon."
-              },
-              {
-                "t": "img",
-                "src": "https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png",
-                "cap": "El decodificador de máscaras de Molmo 3. Un token de máscara especial aporta consultas que se puntúan frente a las características de la imagen a varias escalas."
-              },
-              {
-                "t": "p",
-                "x": "Ai2 creó 11 nuevos conjuntos de datos mediante anotación humana, generación sintética y curación de datos, a partir de 22.32 millones de ejemplos de entrenamiento únicos. Publica Molmo 3 4B y 8B junto con los datos usados para entrenarlos y el código de entrenamiento."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "kanagawa-kiki-ai-drawing-check",
-      "source_lang": "ja",
-      "eyebrow": "AI NEWS",
-      "headline": "가나가와기기공업이\nAI 도면 검사 앱 도입",
-      "body": "액셀라테크놀로지 AI 앱이 과거 승인 도면·숙련자 기준에 비춰 차이를 짚는다.",
-      "mini_headline": "AI 도면 검사 앱 도입",
-      "tool": "Text-to-CAD",
-      "source": "MONOist (ITmedia)",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+            "x": "워크플로 최대 5개 병렬 작업, 실행 전 크레딧 견적, 클릭 1번으로 오류를 에이전트에 넘기는 기능도 함께 들어왔다."
           },
           {
             "t": "p",
-            "x": "액셀라테크놀로지는 2026년 12월 2일, 가나가와기기공업 기술개발부가 도면 검사 전용 AI 앱을 도입했다고 발표했다. 기업 지식과 AI(인공지능)를 결합한 플랫폼 「SolutionDesk」 기반 앱이다. 과거 승인 도면과 사양서뿐 아니라 숙련자의 점검 방법과 설계 판단 기준까지 지식으로 쓴다. 멀티모달 생성형 AI가 도면의 문자/수치 정보와 이미지 정보를 함께 다루며 차이와 불일치, 기재 누락 후보를 짚어 준다."
-          },
-          {
-            "t": "p",
-            "x": "산업용 스트레이너와 필터를 만드는 가나가와기기공업은 사양서 작성 건수가 많은 날이면 1일 약 20건에 이른다. 지금까지는 담당자가 납품 도면을 승인 도면, 고객 사양서 등과 눈으로 대조하느라 확인 작업에 시간과 품이 많이 들었다."
-          },
-          {
-            "t": "img",
-            "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-            "cap": "ArcSuite와 SolutionDesk를 연계한 설계 자산 활용 구조"
-          },
-          {
-            "t": "p",
-            "x": "설계 데이터 원본 관리와 승인 워크플로는 지금처럼 문서관리 시스템 「ArcSuite」가 맡고, SolutionDesk는 애드온으로 붙는다. 대조와 차이 추출은 AI가 하고, 변경이 타당한지·수정이 필요한지는 담당자가 최종 판단한다. 문자/수치 정보 비교에선 형식, 압력, 유량 등이 맞는지 확인하고, 이미지 정보 비교에선 도면에서 바뀐 부분을 뽑아낸다."
-          },
-          {
-            "t": "img",
-            "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-            "cap": "설계 도면 이미지 비교 화면"
-          },
-          {
-            "t": "p",
-            "x": "앞으로 대상 도면과 점검 항목을 늘리고, 과거 안건의 설계 지식 검색, 유사 패턴 AI 분석, 납품 도면·사양서 작성 지원 등으로 넓히는 방안도 검토한다."
+            "x": "워크플로를 로컬 GPU로 돌리는 건 무료다. 다만 Comfy Agent의 언어 모델은 Comfy 온라인 서비스를 거쳐 API로 돌아가기 때문에 로컬에서도 Comfy Credits가 든다."
           }
         ]
       },
       "text": {
         "ja": {
-          "headline": "神奈川機器工業が\nAI検図アプリ導入",
-          "body": "アクセラテクノロジのAIアプリが過去の承認図面や熟練者の判断基準と照合し、図面の差異を探す。",
-          "mini_headline": "AI検図アプリ導入",
+          "headline": "Comfy Agentが\nデスクトップ版に対応",
+          "body": "Comfy Agentがローカルのデスクトップ版でもチャットでノードを組めるようになった。",
+          "mini_headline": "Comfy Agentがローカルに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "アクセラテクノロジは2026年12月2日、企業のナレッジとAI（人工知能）を組み合わせたプラットフォーム「SolutionDesk」を用いた検図業務専用のAIアプリを、神奈川機器工業の技術開発部が導入したと発表した。過去の承認済み図面や仕様書に加え、熟練者のチェック方法や設計上の判断基準をナレッジとして活用。マルチモーダル生成AIが図面の文字／数値情報と画像情報を統合して扱い、差異や不整合、記載漏れの候補を提示する。"
+                "x": "2026年12月4日（現地時間）- Comfy Orgは、ComfyUIの中で対話しながらワークフローを作るAIエージェント「Comfy Agent」が、デスクトップアプリ「Comfy Desktop」のローカルのComfyUIでも使えるようになったこと発表しました。"
               },
               {
                 "t": "p",
-                "x": "産業用ストレーナやフィルターを手掛ける神奈川機器工業では、仕様書の作成件数が多い日で1日約20件に上る。従来は担当者が目視で納入図と承認済み図面や客先仕様書などを照合しており、確認作業に多くの時間と手間を要していた。"
+                "x": "Comfy Agentは、作りたいものをチャットで伝えると、ComfyUIのキャンバス上でワークフローの構築・実行・修正までを行うAIエージェントです。2026年10月にComfy Cloud向けにベータバージョンとして公開されていました。"
               },
               {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-                "cap": "ArcSuiteとSolutionDeskの連携による設計資産活用の仕組み"
-              },
-              {
-                "t": "p",
-                "x": "設計データの原本管理や承認ワークフローは従来通り文書管理システム「ArcSuite」が担い、SolutionDeskをアドオンとして連携。AIが照合と差異の抽出を行い、担当者が変更の妥当性や修正の必要性を最終判断する。文字／数値情報の比較では型式や圧力、流量などの整合性を確認し、画像情報の比較では図面上の変更箇所を抽出する。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-                "cap": "設計図面の画像比較画面"
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
               },
               {
                 "t": "p",
-                "x": "今後は対象図面やチェック項目の拡充を進め、過去案件の設計ナレッジ検索や類似パターンのAI分析、納入図や仕様書の作成支援などへの展開も視野に入れる。"
+                "x": "ローカル環境でいちばん大きな違いは、欲しいノードを伝えるだけで、エージェントがコードを書いてインストールし、ワークフローに組み込めることです。さらに、PCのGPUとVRAM、インストール済みのモデルとカスタムノードを読み取ってハードウェアに合うワークフローを組み、足りないモデルはファイル名を示してダウンロードを提案します。作業のやり方は「スキル」として保存し、使い回せます。"
+              },
+              {
+                "t": "p",
+                "x": "あわせて、最大5つのワークフローの並行作業、実行前のクレジットの見積もり、エラーを1クリックでエージェントに渡す機能なども追加されました。"
+              },
+              {
+                "t": "p",
+                "x": "ワークフローをローカルのGPUで動かすこと自体は無料ですが、Comfy Agentの言語モデルはComfyのオンラインサービスを通してAPIで動くため、ローカル環境でもComfy Creditsを消費します。"
               }
             ]
           }
         },
         "en": {
-          "headline": "Kanagawa Kiki Kogyo adopts\nan AI drawing-check app",
-          "body": "Accela Technology's AI app compares drawings with past approved drawings and experts' criteria to find differences.",
-          "mini_headline": "AI drawing-check app adopted",
+          "headline": "Comfy Agent now runs\nin the desktop app",
+          "body": "Comfy Agent can now build nodes through chat in the local desktop version as well.",
+          "mini_headline": "Comfy Agent goes local",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "On December 2, 2026, Accela Technology announced that the technology development department of Kanagawa Kiki Kogyo has adopted an AI app dedicated to drawing checks, built on SolutionDesk, a platform that combines corporate knowledge with AI (artificial intelligence). Along with past approved drawings and specifications, it uses experts' checking methods and design criteria as knowledge. Multimodal generative AI handles a drawing's text/numerical information and image information together and presents candidate differences, inconsistencies and omissions."
+                "x": "December 4, 2026 (local time) - Comfy Org announced that Comfy Agent, an AI agent that builds workflows through conversation inside ComfyUI, can now also be used with local ComfyUI in the desktop app Comfy Desktop."
               },
               {
                 "t": "p",
-                "x": "At Kanagawa Kiki Kogyo, which makes industrial strainers and filters, the number of specifications created reaches about 20 in 1 day on busy days. Staff previously checked delivery drawings against approved drawings, customer specifications and other documents by eye, which took a great deal of time and effort."
+                "x": "Comfy Agent is an AI agent that, once you describe in chat what you want to make, builds, runs and fixes the workflow on the ComfyUI canvas. It was released as a beta version for Comfy Cloud in October 2026."
               },
               {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-                "cap": "How ArcSuite and SolutionDesk work together to put design assets to use"
-              },
-              {
-                "t": "p",
-                "x": "The document management system ArcSuite continues to handle master design data and approval workflows, with SolutionDesk connected as an add-on. AI performs the comparison and extracts differences, and staff make the final call on whether changes are valid and whether corrections are needed. The text/numerical comparison checks the consistency of model numbers, pressure, flow rate and similar items, while the image comparison extracts changed areas on the drawing."
-              },
-              {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-                "cap": "Image comparison screen for design drawings"
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
               },
               {
                 "t": "p",
-                "x": "Going forward, the company plans to expand the drawings and check items covered, and is also considering uses such as searching design knowledge from past projects, AI analysis of similar patterns, and support for creating delivery drawings and specifications."
+                "x": "The biggest difference in a local environment is that you only need to name the node you want, and the agent writes the code, installs it and adds it to the workflow. It also reads the PC's GPU and VRAM, along with installed models and custom nodes, to build workflows that fit the hardware, and for missing models it shows the file name and suggests a download. Ways of working can be saved as \"skills\" and reused."
+              },
+              {
+                "t": "p",
+                "x": "Also added are parallel work on up to 5 workflows, credit estimates before a run, and a feature that hands an error to the agent in 1 click, among others."
+              },
+              {
+                "t": "p",
+                "x": "Running workflows on a local GPU is itself free, but Comfy Agent's language model runs via the API through Comfy's online service, so it consumes Comfy Credits even in a local environment."
               }
             ]
           }
         },
         "ko": {
-          "headline": "가나가와기기공업이\nAI 도면 검사 앱 도입",
-          "body": "액셀라테크놀로지 AI 앱이 과거 승인 도면·숙련자 기준에 비춰 차이를 짚는다.",
-          "mini_headline": "AI 도면 검사 앱 도입",
+          "headline": "Comfy Agent,\n데스크톱 버전 지원",
+          "body": "로컬 데스크톱판에서도 Comfy Agent와 채팅하며 노드를 짤 수 있게 됐다.",
+          "mini_headline": "Comfy Agent, 로컬로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "액셀라테크놀로지는 2026년 12월 2일, 가나가와기기공업 기술개발부가 도면 검사 전용 AI 앱을 도입했다고 발표했다. 기업 지식과 AI(인공지능)를 결합한 플랫폼 「SolutionDesk」 기반 앱이다. 과거 승인 도면과 사양서뿐 아니라 숙련자의 점검 방법과 설계 판단 기준까지 지식으로 쓴다. 멀티모달 생성형 AI가 도면의 문자/수치 정보와 이미지 정보를 함께 다루며 차이와 불일치, 기재 누락 후보를 짚어 준다."
+                "x": "Comfy Org는 2026년 12월 4일(현지 시간) ComfyUI 안에서 대화로 워크플로를 만드는 AI 에이전트 'Comfy Agent'를 데스크톱 앱 'Comfy Desktop'의 로컬 ComfyUI에서도 쓸 수 있다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "산업용 스트레이너와 필터를 만드는 가나가와기기공업은 사양서 작성 건수가 많은 날이면 1일 약 20건에 이른다. 지금까지는 담당자가 납품 도면을 승인 도면, 고객 사양서 등과 눈으로 대조하느라 확인 작업에 시간과 품이 많이 들었다."
+                "x": "Comfy Agent는 만들고 싶은 것을 채팅으로 말하면 ComfyUI 캔버스 위에서 워크플로를 짜고 실행하고 고치기까지 하는 AI 에이전트다. 처음 나온 건 2026년 10월, Comfy Cloud용 베타였다."
               },
               {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-                "cap": "ArcSuite와 SolutionDesk를 연계한 설계 자산 활용 구조"
-              },
-              {
-                "t": "p",
-                "x": "설계 데이터 원본 관리와 승인 워크플로는 지금처럼 문서관리 시스템 「ArcSuite」가 맡고, SolutionDesk는 애드온으로 붙는다. 대조와 차이 추출은 AI가 하고, 변경이 타당한지·수정이 필요한지는 담당자가 최종 판단한다. 문자/수치 정보 비교에선 형식, 압력, 유량 등이 맞는지 확인하고, 이미지 정보 비교에선 도면에서 바뀐 부분을 뽑아낸다."
-              },
-              {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-                "cap": "설계 도면 이미지 비교 화면"
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
               },
               {
                 "t": "p",
-                "x": "앞으로 대상 도면과 점검 항목을 늘리고, 과거 안건의 설계 지식 검색, 유사 패턴 AI 분석, 납품 도면·사양서 작성 지원 등으로 넓히는 방안도 검토한다."
+                "x": "로컬에서 가장 크게 달라진 건 노드다. 원하는 노드를 말만 하면 에이전트가 코드를 써서 설치하고 워크플로에 넣어 준다. PC의 GPU와 VRAM, 설치된 모델과 커스텀 노드를 읽어 하드웨어에 맞는 워크플로를 짜고, 없는 모델은 파일 이름을 보여 주며 내려받자고 제안한다. 작업 방식은 '스킬'로 저장해 두고 다시 쓴다."
+              },
+              {
+                "t": "p",
+                "x": "워크플로 최대 5개 병렬 작업, 실행 전 크레딧 견적, 클릭 1번으로 오류를 에이전트에 넘기는 기능도 함께 들어왔다."
+              },
+              {
+                "t": "p",
+                "x": "워크플로를 로컬 GPU로 돌리는 건 무료다. 다만 Comfy Agent의 언어 모델은 Comfy 온라인 서비스를 거쳐 API로 돌아가기 때문에 로컬에서도 Comfy Credits가 든다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "神奈川机器工业\n引入AI图纸审核应用",
-          "body": "Accela Technology的AI应用对照已批准图纸和专家标准，找出图纸差异。",
-          "mini_headline": "引入AI图纸审核应用",
+          "headline": "Comfy Agent\n支持桌面版",
+          "body": "Comfy Agent现在也能在本地桌面版中通过聊天搭建节点了。",
+          "mini_headline": "Comfy Agent登陆本地",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "Accela Technology于2026年12月2日宣布，神奈川机器工业技术开发部已引入基于平台“SolutionDesk”的图纸审核专用AI应用，该平台将企业知识与AI（人工智能）相结合。除过往已批准的图纸和规格书外，该应用还将资深人员的检查方法和设计判断标准作为知识加以利用。多模态生成式AI统一处理图纸中的文字/数值信息和图像信息，提示差异、不一致及漏记的候选项。"
+                "x": "2026年12月4日（当地时间）- Comfy Org宣布，在ComfyUI中通过对话构建工作流的AI智能体“Comfy Agent”，现在也可以在桌面应用“Comfy Desktop”的本地ComfyUI中使用。"
               },
               {
                 "t": "p",
-                "x": "神奈川机器工业生产工业用过滤器和滤网，规格书编制量多的时候1天约达20份。过去由负责人员目测将交付图纸与已批准图纸、客户规格书等进行对照，确认工作耗费大量时间和精力。"
+                "x": "Comfy Agent是一款AI智能体，只要在聊天中说明想做什么，它就会在ComfyUI画布上完成工作流的构建、运行和修改。它曾于2026年10月以测试版形式面向Comfy Cloud发布。"
               },
               {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-                "cap": "ArcSuite与SolutionDesk联动实现设计资产利用的机制"
-              },
-              {
-                "t": "p",
-                "x": "设计数据的原始管理和审批工作流仍由文档管理系统“ArcSuite”负责，SolutionDesk作为附加组件与其联动。AI负责对照和提取差异，由负责人员最终判断变更是否合理、是否需要修改。文字/数值信息比对会检查型号、压力、流量等的一致性，图像信息比对则提取图纸上的变更部分。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-                "cap": "设计图纸的图像比对界面"
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
               },
               {
                 "t": "p",
-                "x": "今后将扩充适用图纸和检查项目，并考虑拓展到过往项目的设计知识检索、相似模式的AI分析以及交付图纸和规格书的编制支持等领域。"
+                "x": "本地环境最大的不同在于，只需说出想要的节点，智能体就会编写代码、完成安装并把它接入工作流。此外，它还会读取PC的GPU和VRAM、已安装的模型和自定义节点，搭建适合硬件的工作流；缺少的模型会列出文件名并建议下载。工作方法可以保存为“技能”反复使用。"
+              },
+              {
+                "t": "p",
+                "x": "同时新增的功能还包括最多5个工作流并行处理、运行前的点数估算，以及只需1次点击就能把错误交给智能体等。"
+              },
+              {
+                "t": "p",
+                "x": "在本地GPU上运行工作流本身是免费的，但Comfy Agent的语言模型要经由Comfy的在线服务通过API运行，因此即使在本地环境也会消耗Comfy Credits。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Kanagawa Kiki Kogyo adopta\napp de AI para revisar planos",
-          "body": "La app de AI de Accela Technology coteja planos con los ya aprobados y el criterio experto para hallar diferencias.",
-          "mini_headline": "App de AI para revisar planos",
+          "headline": "Comfy Agent llega a la\nversión de escritorio",
+          "body": "Comfy Agent ya permite montar nodos mediante chat también en la versión local de escritorio.",
+          "mini_headline": "Comfy Agent pasa a local",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "El 2 de diciembre de 2026, Accela Technology anunció que el departamento de desarrollo técnico de Kanagawa Kiki Kogyo ha adoptado una app de AI dedicada a la revisión de planos, basada en SolutionDesk, una plataforma que combina el conocimiento corporativo con la AI (inteligencia artificial). Además de planos y especificaciones aprobados anteriormente, aprovecha como conocimiento los métodos de revisión de los expertos y los criterios de diseño. Una AI generativa multimodal trata de forma integrada la información textual/numérica y la información de imagen de los planos, y presenta posibles diferencias, incoherencias y omisiones."
+                "x": "4 de diciembre de 2026 (hora local) - Comfy Org anunció que Comfy Agent, un agente de AI que crea flujos de trabajo conversando dentro de ComfyUI, ya puede usarse también con ComfyUI en local en la aplicación de escritorio Comfy Desktop."
               },
               {
                 "t": "p",
-                "x": "En Kanagawa Kiki Kogyo, que fabrica coladores y filtros industriales, los días de más trabajo se elaboran unas 20 especificaciones en 1 día. Antes, el personal cotejaba a simple vista los planos de entrega con los planos aprobados y las especificaciones del cliente, lo que exigía mucho tiempo y esfuerzo."
+                "x": "Comfy Agent es un agente de AI que, cuando le describes por chat lo que quieres crear, construye, ejecuta y corrige el flujo de trabajo en el lienzo de ComfyUI. Se lanzó en octubre de 2026 como versión beta para Comfy Cloud."
               },
               {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-                "cap": "Esquema del aprovechamiento de activos de diseño mediante la integración de ArcSuite y SolutionDesk"
-              },
-              {
-                "t": "p",
-                "x": "La gestión de los originales de los datos de diseño y los flujos de aprobación siguen a cargo del sistema de gestión documental ArcSuite, con SolutionDesk integrado como complemento. La AI realiza el cotejo y la extracción de diferencias, y el personal decide en última instancia si los cambios son válidos y si hacen falta correcciones. La comparación de información textual/numérica verifica la coherencia de modelos, presión, caudal y otros datos, y la comparación de imágenes extrae las zonas modificadas del plano."
-              },
-              {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-                "cap": "Pantalla de comparación de imágenes de planos de diseño"
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
               },
               {
                 "t": "p",
-                "x": "En adelante, se ampliarán los planos y elementos de revisión cubiertos, y se contempla extender el uso a la búsqueda de conocimiento de diseño de proyectos anteriores, el análisis con AI de patrones similares y el apoyo a la elaboración de planos de entrega y especificaciones."
+                "x": "La mayor diferencia en el entorno local es que basta con pedir el nodo que se quiere para que el agente escriba el código, lo instale y lo integre en el flujo de trabajo. Además, lee la GPU y la VRAM del PC, junto con los modelos y nodos personalizados instalados, para montar flujos adaptados al hardware, y si falta algún modelo indica el nombre del archivo y propone descargarlo. Las formas de trabajar pueden guardarse como \"habilidades\" y reutilizarse."
+              },
+              {
+                "t": "p",
+                "x": "También se añadieron el trabajo en paralelo con hasta 5 flujos de trabajo, la estimación de créditos antes de ejecutar y una función para pasar un error al agente con 1 clic, entre otras."
+              },
+              {
+                "t": "p",
+                "x": "Ejecutar flujos de trabajo en la GPU local es gratis en sí, pero el modelo de lenguaje de Comfy Agent funciona mediante la API a través del servicio en línea de Comfy, por lo que también consume Comfy Credits en local."
               }
             ]
           }
@@ -1057,161 +1025,153 @@
       },
       "_i18n_passed": {
         "en": {
-          "headline": "Kanagawa Kiki Kogyo adopts\nan AI drawing-check app",
-          "body": "Accela Technology's AI app compares drawings with past approved drawings and experts' criteria to find differences.",
-          "mini_headline": "AI drawing-check app adopted",
+          "headline": "Comfy Agent now runs\nin the desktop app",
+          "body": "Comfy Agent can now build nodes through chat in the local desktop version as well.",
+          "mini_headline": "Comfy Agent goes local",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "On December 2, 2026, Accela Technology announced that the technology development department of Kanagawa Kiki Kogyo has adopted an AI app dedicated to drawing checks, built on SolutionDesk, a platform that combines corporate knowledge with AI (artificial intelligence). Along with past approved drawings and specifications, it uses experts' checking methods and design criteria as knowledge. Multimodal generative AI handles a drawing's text/numerical information and image information together and presents candidate differences, inconsistencies and omissions."
+                "x": "December 4, 2026 (local time) - Comfy Org announced that Comfy Agent, an AI agent that builds workflows through conversation inside ComfyUI, can now also be used with local ComfyUI in the desktop app Comfy Desktop."
               },
               {
                 "t": "p",
-                "x": "At Kanagawa Kiki Kogyo, which makes industrial strainers and filters, the number of specifications created reaches about 20 in 1 day on busy days. Staff previously checked delivery drawings against approved drawings, customer specifications and other documents by eye, which took a great deal of time and effort."
+                "x": "Comfy Agent is an AI agent that, once you describe in chat what you want to make, builds, runs and fixes the workflow on the ComfyUI canvas. It was released as a beta version for Comfy Cloud in October 2026."
               },
               {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-                "cap": "How ArcSuite and SolutionDesk work together to put design assets to use"
-              },
-              {
-                "t": "p",
-                "x": "The document management system ArcSuite continues to handle master design data and approval workflows, with SolutionDesk connected as an add-on. AI performs the comparison and extracts differences, and staff make the final call on whether changes are valid and whether corrections are needed. The text/numerical comparison checks the consistency of model numbers, pressure, flow rate and similar items, while the image comparison extracts changed areas on the drawing."
-              },
-              {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-                "cap": "Image comparison screen for design drawings"
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
               },
               {
                 "t": "p",
-                "x": "Going forward, the company plans to expand the drawings and check items covered, and is also considering uses such as searching design knowledge from past projects, AI analysis of similar patterns, and support for creating delivery drawings and specifications."
+                "x": "The biggest difference in a local environment is that you only need to name the node you want, and the agent writes the code, installs it and adds it to the workflow. It also reads the PC's GPU and VRAM, along with installed models and custom nodes, to build workflows that fit the hardware, and for missing models it shows the file name and suggests a download. Ways of working can be saved as \"skills\" and reused."
+              },
+              {
+                "t": "p",
+                "x": "Also added are parallel work on up to 5 workflows, credit estimates before a run, and a feature that hands an error to the agent in 1 click, among others."
+              },
+              {
+                "t": "p",
+                "x": "Running workflows on a local GPU is itself free, but Comfy Agent's language model runs via the API through Comfy's online service, so it consumes Comfy Credits even in a local environment."
               }
             ]
           }
         },
         "ko": {
-          "headline": "가나가와기기공업이\nAI 도면 검사 앱 도입",
-          "body": "액셀라테크놀로지 AI 앱이 과거 승인 도면·숙련자 기준과 대조해 차이를 찾는다.",
-          "mini_headline": "AI 도면 검사 앱 도입",
+          "headline": "Comfy Agent,\n데스크톱 버전 지원",
+          "body": "Comfy Agent가 로컬 데스크톱판에서도 채팅으로 노드를 짤 수 있게 됐다.",
+          "mini_headline": "Comfy Agent, 로컬로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "액셀라테크놀로지는 2026년 12월 2일, 기업 지식과 AI(인공지능)를 결합한 플랫폼 「SolutionDesk」 기반의 도면 검사 전용 AI 앱을 가나가와기기공업 기술개발부가 도입했다고 발표했다. 과거 승인 도면과 사양서에 더해 숙련자의 점검 방법과 설계 판단 기준을 지식으로 활용한다. 멀티모달 생성형 AI가 도면의 문자/수치 정보와 이미지 정보를 통합해 다루고, 차이와 불일치, 기재 누락 후보를 제시한다."
+                "x": "2026년 12월 4일(현지 시간) - Comfy Org는 ComfyUI 안에서 대화하며 워크플로를 만드는 AI 에이전트 'Comfy Agent'를 데스크톱 앱 'Comfy Desktop'의 로컬 ComfyUI에서도 쓸 수 있게 됐다고 발표했다."
               },
               {
                 "t": "p",
-                "x": "산업용 스트레이너와 필터를 만드는 가나가와기기공업은 사양서 작성 건수가 많은 날에는 1일 약 20건에 이른다. 그동안은 담당자가 납품 도면을 승인 도면, 고객 사양서 등과 눈으로 대조해 확인 작업에 많은 시간과 품이 들었다."
+                "x": "Comfy Agent는 만들고 싶은 것을 채팅으로 전하면 ComfyUI 캔버스 위에서 워크플로의 구축, 실행, 수정까지 해내는 AI 에이전트다. 2026년 10월 Comfy Cloud용 베타 버전으로 먼저 공개됐다."
               },
               {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-                "cap": "ArcSuite와 SolutionDesk 연계를 통한 설계 자산 활용 구조"
-              },
-              {
-                "t": "p",
-                "x": "설계 데이터 원본 관리와 승인 워크플로는 지금처럼 문서관리 시스템 「ArcSuite」가 맡고, SolutionDesk를 애드온으로 연계한다. AI가 대조와 차이 추출을 맡고, 담당자가 변경의 타당성과 수정 필요 여부를 최종 판단한다. 문자/수치 정보 비교에서는 형식, 압력, 유량 등의 정합성을 확인하고, 이미지 정보 비교에서는 도면상의 변경 부분을 추출한다."
-              },
-              {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-                "cap": "설계 도면 이미지 비교 화면"
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
               },
               {
                 "t": "p",
-                "x": "앞으로 대상 도면과 점검 항목을 늘리고, 과거 안건의 설계 지식 검색, 유사 패턴 AI 분석, 납품 도면·사양서 작성 지원 등으로 확장하는 방안도 검토한다."
+                "x": "로컬 환경에서 가장 큰 차이는 원하는 노드를 말하기만 하면 에이전트가 코드를 써서 설치하고 워크플로에 넣어 준다는 점이다. 또 PC의 GPU와 VRAM, 설치된 모델과 커스텀 노드를 읽어 하드웨어에 맞는 워크플로를 짜고, 없는 모델은 파일 이름을 보여 주며 다운로드를 제안한다. 작업 방식은 '스킬'로 저장해 다시 쓸 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "이와 함께 최대 5개 워크플로 병렬 작업, 실행 전 크레딧 견적, 오류를 클릭 1번으로 에이전트에 넘기는 기능 등도 추가됐다."
+              },
+              {
+                "t": "p",
+                "x": "워크플로를 로컬 GPU로 돌리는 것 자체는 무료지만, Comfy Agent의 언어 모델은 Comfy 온라인 서비스를 거쳐 API로 동작하므로 로컬 환경에서도 Comfy Credits를 소비한다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "神奈川机器工业\n引入AI图纸审核应用",
-          "body": "Accela Technology的AI应用对照已批准图纸和专家标准，找出图纸差异。",
-          "mini_headline": "引入AI图纸审核应用",
+          "headline": "Comfy Agent\n支持桌面版",
+          "body": "Comfy Agent现在也能在本地桌面版中通过聊天搭建节点了。",
+          "mini_headline": "Comfy Agent登陆本地",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "Accela Technology于2026年12月2日宣布，神奈川机器工业技术开发部已引入基于平台“SolutionDesk”的图纸审核专用AI应用，该平台将企业知识与AI（人工智能）相结合。除过往已批准的图纸和规格书外，该应用还将资深人员的检查方法和设计判断标准作为知识加以利用。多模态生成式AI统一处理图纸中的文字/数值信息和图像信息，提示差异、不一致及漏记的候选项。"
+                "x": "2026年12月4日（当地时间）- Comfy Org宣布，在ComfyUI中通过对话构建工作流的AI智能体“Comfy Agent”，现在也可以在桌面应用“Comfy Desktop”的本地ComfyUI中使用。"
               },
               {
                 "t": "p",
-                "x": "神奈川机器工业生产工业用过滤器和滤网，规格书编制量多的时候1天约达20份。过去由负责人员目测将交付图纸与已批准图纸、客户规格书等进行对照，确认工作耗费大量时间和精力。"
+                "x": "Comfy Agent是一款AI智能体，只要在聊天中说明想做什么，它就会在ComfyUI画布上完成工作流的构建、运行和修改。它曾于2026年10月以测试版形式面向Comfy Cloud发布。"
               },
               {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-                "cap": "ArcSuite与SolutionDesk联动实现设计资产利用的机制"
-              },
-              {
-                "t": "p",
-                "x": "设计数据的原始管理和审批工作流仍由文档管理系统“ArcSuite”负责，SolutionDesk作为附加组件与其联动。AI负责对照和提取差异，由负责人员最终判断变更是否合理、是否需要修改。文字/数值信息比对会检查型号、压力、流量等的一致性，图像信息比对则提取图纸上的变更部分。"
-              },
-              {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-                "cap": "设计图纸的图像比对界面"
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
               },
               {
                 "t": "p",
-                "x": "今后将扩充适用图纸和检查项目，并考虑拓展到过往项目的设计知识检索、相似模式的AI分析以及交付图纸和规格书的编制支持等领域。"
+                "x": "本地环境最大的不同在于，只需说出想要的节点，智能体就会编写代码、完成安装并把它接入工作流。此外，它还会读取PC的GPU和VRAM、已安装的模型和自定义节点，搭建适合硬件的工作流；缺少的模型会列出文件名并建议下载。工作方法可以保存为“技能”反复使用。"
+              },
+              {
+                "t": "p",
+                "x": "同时新增的功能还包括最多5个工作流并行处理、运行前的点数估算，以及只需1次点击就能把错误交给智能体等。"
+              },
+              {
+                "t": "p",
+                "x": "在本地GPU上运行工作流本身是免费的，但Comfy Agent的语言模型要经由Comfy的在线服务通过API运行，因此即使在本地环境也会消耗Comfy Credits。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Kanagawa Kiki Kogyo adopta\napp de AI para revisar planos",
-          "body": "La app de AI de Accela Technology coteja planos con los ya aprobados y el criterio experto para hallar diferencias.",
-          "mini_headline": "App de AI para revisar planos",
+          "headline": "Comfy Agent llega a la\nversión de escritorio",
+          "body": "Comfy Agent ya permite montar nodos mediante chat también en la versión local de escritorio.",
+          "mini_headline": "Comfy Agent pasa a local",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg"
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
               },
               {
                 "t": "p",
-                "x": "El 2 de diciembre de 2026, Accela Technology anunció que el departamento de desarrollo técnico de Kanagawa Kiki Kogyo ha adoptado una app de AI dedicada a la revisión de planos, basada en SolutionDesk, una plataforma que combina el conocimiento corporativo con la AI (inteligencia artificial). Además de planos y especificaciones aprobados anteriormente, aprovecha como conocimiento los métodos de revisión de los expertos y los criterios de diseño. Una AI generativa multimodal trata de forma integrada la información textual/numérica y la información de imagen de los planos, y presenta posibles diferencias, incoherencias y omisiones."
+                "x": "4 de diciembre de 2026 (hora local) - Comfy Org anunció que Comfy Agent, un agente de AI que crea flujos de trabajo conversando dentro de ComfyUI, ya puede usarse también con ComfyUI en local en la aplicación de escritorio Comfy Desktop."
               },
               {
                 "t": "p",
-                "x": "En Kanagawa Kiki Kogyo, que fabrica coladores y filtros industriales, los días de más trabajo se elaboran unas 20 especificaciones en 1 día. Antes, el personal cotejaba a simple vista los planos de entrega con los planos aprobados y las especificaciones del cliente, lo que exigía mucho tiempo y esfuerzo."
+                "x": "Comfy Agent es un agente de AI que, cuando le describes por chat lo que quieres crear, construye, ejecuta y corrige el flujo de trabajo en el lienzo de ComfyUI. Se lanzó en octubre de 2026 como versión beta para Comfy Cloud."
               },
               {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig01_w590.jpg",
-                "cap": "Esquema del aprovechamiento de activos de diseño mediante la integración de ArcSuite y SolutionDesk"
-              },
-              {
-                "t": "p",
-                "x": "La gestión de los originales de los datos de diseño y los flujos de aprobación siguen a cargo del sistema de gestión documental ArcSuite, con SolutionDesk integrado como complemento. La AI realiza el cotejo y la extracción de diferencias, y el personal decide en última instancia si los cambios son válidos y si hacen falta correcciones. La comparación de información textual/numérica verifica la coherencia de modelos, presión, caudal y otros datos, y la comparación de imágenes extrae las zonas modificadas del plano."
-              },
-              {
-                "t": "img",
-                "src": "https://image.itmedia.co.jp/mn/articles/2612/04/ay4328_acc261202_fig03_w590.jpg",
-                "cap": "Pantalla de comparación de imágenes de planos de diseño"
+                "t": "video",
+                "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
               },
               {
                 "t": "p",
-                "x": "En adelante, se ampliarán los planos y elementos de revisión cubiertos, y se contempla extender el uso a la búsqueda de conocimiento de diseño de proyectos anteriores, el análisis con AI de patrones similares y el apoyo a la elaboración de planos de entrega y especificaciones."
+                "x": "La mayor diferencia en el entorno local es que basta con pedir el nodo que se quiere para que el agente escriba el código, lo instale y lo integre en el flujo de trabajo. Además, lee la GPU y la VRAM del PC, junto con los modelos y nodos personalizados instalados, para montar flujos adaptados al hardware, y si falta algún modelo indica el nombre del archivo y propone descargarlo. Las formas de trabajar pueden guardarse como \"habilidades\" y reutilizarse."
+              },
+              {
+                "t": "p",
+                "x": "También se añadieron el trabajo en paralelo con hasta 5 flujos de trabajo, la estimación de créditos antes de ejecutar y una función para pasar un error al agente con 1 clic, entre otras."
+              },
+              {
+                "t": "p",
+                "x": "Ejecutar flujos de trabajo en la GPU local es gratis en sí, pero el modelo de lenguaje de Comfy Agent funciona mediante la API a través del servicio en línea de Comfy, por lo que también consume Comfy Credits en local."
               }
             ]
           }
@@ -1219,15 +1179,15 @@
       }
     },
     {
-      "id": "uxcollective-ai-design-auditor",
+      "id": "purple-dashboard-slop-lint",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 디자인 감사 도구\n시험이 드러낸 판단력",
-      "body": "흰 링크로 AI 감사 도구를 시험해 보니 무엇을 시험할지가 곧 디자인 판단이었다.",
-      "mini_headline": "AI 감사 도구가 대신 못 하는 것",
+      "headline": "LLMs는 왜 늘 같은\n보라 대시보드를 낼까",
+      "body": "리뷰 체크리스트, 린트, 디자인 토큰으로 LLM 기본값인 보라 그라데이션을 막는다.",
+      "mini_headline": "AI 보라색 UI 걸러내기",
       "tool": "Design Tokens",
-      "source": "UX Collective",
-      "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
+      "source": "DEV Community",
+      "url": "https://dev.to/robust_true_try/why-llms-ship-the-same-purple-dashboard-and-how-to-stop-it-5bho",
       "accent": "#2ec5c5",
       "motif": "swatch",
       "full": {
@@ -1235,203 +1195,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-            "cap": "「Cutting Jobs Through Redundancy」 일러스트, CIPHR Connect 제작, Wikimedia Commons 경유"
+            "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
           },
           {
             "t": "p",
-            "x": "Stanford 강의를 준비하며 나는 AI 디자인 시스템 감사 도구에 아무도 볼 수 없는 링크를 줬다. 텍스트와 배경 모두 승인된 색이었다. 둘 다 흰색이었을 뿐이다. 다음엔 의도대로 정확히 작동하는 알림 토글을 줬다. 이건 그대로 둬도 될까?"
-          },
-          {
-            "t": "img",
-            "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+            "x": "모델에 대시보드를 부탁하면 매번 같은 페이지가 나온다. 인디고 버튼, 글래스모피즘 카드, 깜박이는 LIVE 배지에 고정폭 서체로 // SYSTEM STATUS: OPTIMAL이라고 적은 아이브로 문구가 붙는다. 모델이 CSS를 못해서 틀리는 게 아니다. 시각 요소가 사용자 행동으로 이어지는지 확인하는 단계가 워크플로 어디에도 없어서다."
           },
           {
             "t": "p",
-            "x": "두 경우를 모두 테스트에 넣을 만큼 아는 사람이 누군가는 있어야 했다. 기업이 디자이너를 둘 여유가 있는지 따질 때 그런 사람은 좀처럼 거론되지 않는다. 그사이 AI는 첫 화면을 만드는 사람쯤은 쉽게 대체할 수 있을 것처럼 보이게 한다."
+            "x": "모델은 확률이 가장 높은 다음 토큰을 예측한다. 제약이 없으면 가장 그럴듯한 UI는 모든 Tailwind 튜토리얼과 Dribbble 시안을 평균 낸 모습이 된다. 보라 그라데이션, 둥근 카드, Inter, 세 열짜리 기능 그리드 말이다. 듣는 지렛대는 두 가지다. 문제 패턴을 못 박은 시스템 프롬프트로 생성을 묶고, 자동 검사로 리뷰를 묶는다."
           },
           {
             "t": "p",
-            "x": "Stanford Digital Economy Lab 연구진에 따르면 AI 노출도가 높은(AI-exposed) 직종에서 22~25세 고용은 2026년 6월 기준 원래 수준보다 약 19% 낮았다. 경력자에게선 비슷한 격차가 나타나지 않았다. 디자인팀은 한 해 동안 디자이너를 한 명도 해고하지 않고도 누구에게도 첫 일자리를 주지 않을 수 있다."
+            "x": "동기 있는 움직임(motivated-move) 테스트는 취향을 체크리스트로 만든다. 시각 장식은 하나같이 사용자의 방향을 잡아 주거나 상태 변화를 알리거나 우선 행동으로 시선을 끌어야 한다. 문자열 리터럴을 훑는 작은 regex 린트가 문구에 새어 든 맥락을 잡아내고, CI에는 pre-push 훅으로 붙인다. 절대 바뀌지 않는 상태에 달린 배지는 장식에 불과하다. 인디고에서 바이올렛으로 넘어가는 그라데이션(#6366f1 → #8b5cf6)은 디자인 토큰에서 아예 빼 버린다."
           },
           {
             "t": "p",
-            "x": "AI 감사 도구는 링크가 통과했는지 알려줄 수 있었다. 규칙은 지키되 실제로 쓰려는 사람에게는 실패하는 링크를 주기로 한 건 나였다. 무엇을 시험할지 고르는 일, 그게 디자인 작업이었다. 신입 지원자에게 좋은 판단력을 보여 달라고 할 때마다 우리는 그들이 어딘가에서 배운 것을 보여 달라고 하는 셈이다. 어떤 팀은 그 어딘가가 되어야 한다."
+            "x": "프롬프트로만 누르면 대화가 길어질수록 결과가 평균으로 되돌아간다. 디자인 규칙을 다시 넣어 주거나 기능마다 세션을 새로 여는 이유다. 규칙 목록은 한 화면을 넘기지 않는다. 짧고 단호해야 지켜진다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Testing an AI design auditor\nshows the judgement to keep",
-          "body": "An AI design-system auditor test with a white-on-white link shows that choosing what to test is design judgement.",
-          "mini_headline": "What an AI auditor can't replace",
+          "headline": "Why LLMs keep shipping\nthe same purple dashboard",
+          "body": "A review checklist, a lint rule and design tokens curb LLM defaults like purple gradients before they ship.",
+          "mini_headline": "Curbing AI's purple UI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-                "cap": "Cutting Jobs Through Redundancy Illustration by CIPHR Connect, via Wikimedia Commons"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
               },
               {
                 "t": "p",
-                "x": "For a Stanford course, I gave an AI design-system auditor a link nobody could see. The text and background each used an approved color. Both were white. Then I gave it a notifications toggle that worked exactly as intended. Could it leave that one alone?"
-              },
-              {
-                "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+                "x": "Ask a model to build a dashboard and you get the same page back: indigo buttons, glassmorphism cards, a pulsing LIVE badge, and a monospace eyebrow reading // SYSTEM STATUS: OPTIMAL. The output is not wrong because the model is bad at CSS. It is wrong because nothing in your workflow checks whether a visual element motivates a user action."
               },
               {
                 "t": "p",
-                "x": "Somebody had to know enough to put both cases in the test. That person rarely comes up when companies ask whether they can afford a designer, and AI is making the person who makes the first screen look easy to replace."
+                "x": "Models predict the most probable next token; unconstrained, the most probable UI is the statistical average of every Tailwind tutorial and Dribbble shot: purple gradients, rounded cards, Inter, three-column feature grids. Two levers work: constrain generation with a system prompt that names the smells, and constrain review with automated checks."
               },
               {
                 "t": "p",
-                "x": "Stanford Digital Economy Lab researchers found that employment among 22- to 25-year-olds in highly AI-exposed occupations was about 19% below where it would have been as of June 2026, with no comparable gap for experienced workers. A design team can go a year without laying off a single designer and still give nobody their first job."
+                "x": "The motivated-move test turns taste into a checklist: every visual flourish must orient the user, communicate a state change, or guide attention to a priority action. A small regex lint over string literals catches context leakage in copy, wired into CI as a pre-push hook. Badges on states that never change are decoration. Design tokens remove the indigo-to-violet gradient (#6366f1 to #8b5cf6) entirely."
               },
               {
                 "t": "p",
-                "x": "The AI auditor could tell me whether the link passed. I decided to give it a link that followed the rules and still failed a person trying to use it. Choosing what to test was the design work. Every time we ask an entry-level candidate to show good judgment, we're asking them to show us what they learned somewhere. Some team has to be that somewhere."
+                "x": "Prompt-only suppression drifts back toward the mean as the conversation grows, so re-inject the design rules or start a fresh session per feature. Keep the rule list under a screen: short absolute rules get followed."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 디자인 감사 도구\n시험이 드러낸 판단력",
-          "body": "흰 링크로 AI 감사 도구를 시험해 보니 무엇을 시험할지가 곧 디자인 판단이었다.",
-          "mini_headline": "AI 감사 도구가 대신 못 하는 것",
+          "headline": "LLMs는 왜 늘 같은\n보라 대시보드를 낼까",
+          "body": "리뷰 체크리스트, 린트, 디자인 토큰으로 LLM 기본값인 보라 그라데이션을 막는다.",
+          "mini_headline": "AI 보라색 UI 걸러내기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-                "cap": "「Cutting Jobs Through Redundancy」 일러스트, CIPHR Connect 제작, Wikimedia Commons 경유"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
               },
               {
                 "t": "p",
-                "x": "Stanford 강의를 준비하며 나는 AI 디자인 시스템 감사 도구에 아무도 볼 수 없는 링크를 줬다. 텍스트와 배경 모두 승인된 색이었다. 둘 다 흰색이었을 뿐이다. 다음엔 의도대로 정확히 작동하는 알림 토글을 줬다. 이건 그대로 둬도 될까?"
-              },
-              {
-                "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+                "x": "모델에 대시보드를 부탁하면 매번 같은 페이지가 나온다. 인디고 버튼, 글래스모피즘 카드, 깜박이는 LIVE 배지에 고정폭 서체로 // SYSTEM STATUS: OPTIMAL이라고 적은 아이브로 문구가 붙는다. 모델이 CSS를 못해서 틀리는 게 아니다. 시각 요소가 사용자 행동으로 이어지는지 확인하는 단계가 워크플로 어디에도 없어서다."
               },
               {
                 "t": "p",
-                "x": "두 경우를 모두 테스트에 넣을 만큼 아는 사람이 누군가는 있어야 했다. 기업이 디자이너를 둘 여유가 있는지 따질 때 그런 사람은 좀처럼 거론되지 않는다. 그사이 AI는 첫 화면을 만드는 사람쯤은 쉽게 대체할 수 있을 것처럼 보이게 한다."
+                "x": "모델은 확률이 가장 높은 다음 토큰을 예측한다. 제약이 없으면 가장 그럴듯한 UI는 모든 Tailwind 튜토리얼과 Dribbble 시안을 평균 낸 모습이 된다. 보라 그라데이션, 둥근 카드, Inter, 세 열짜리 기능 그리드 말이다. 듣는 지렛대는 두 가지다. 문제 패턴을 못 박은 시스템 프롬프트로 생성을 묶고, 자동 검사로 리뷰를 묶는다."
               },
               {
                 "t": "p",
-                "x": "Stanford Digital Economy Lab 연구진에 따르면 AI 노출도가 높은(AI-exposed) 직종에서 22~25세 고용은 2026년 6월 기준 원래 수준보다 약 19% 낮았다. 경력자에게선 비슷한 격차가 나타나지 않았다. 디자인팀은 한 해 동안 디자이너를 한 명도 해고하지 않고도 누구에게도 첫 일자리를 주지 않을 수 있다."
+                "x": "동기 있는 움직임(motivated-move) 테스트는 취향을 체크리스트로 만든다. 시각 장식은 하나같이 사용자의 방향을 잡아 주거나 상태 변화를 알리거나 우선 행동으로 시선을 끌어야 한다. 문자열 리터럴을 훑는 작은 regex 린트가 문구에 새어 든 맥락을 잡아내고, CI에는 pre-push 훅으로 붙인다. 절대 바뀌지 않는 상태에 달린 배지는 장식에 불과하다. 인디고에서 바이올렛으로 넘어가는 그라데이션(#6366f1 → #8b5cf6)은 디자인 토큰에서 아예 빼 버린다."
               },
               {
                 "t": "p",
-                "x": "AI 감사 도구는 링크가 통과했는지 알려줄 수 있었다. 규칙은 지키되 실제로 쓰려는 사람에게는 실패하는 링크를 주기로 한 건 나였다. 무엇을 시험할지 고르는 일, 그게 디자인 작업이었다. 신입 지원자에게 좋은 판단력을 보여 달라고 할 때마다 우리는 그들이 어딘가에서 배운 것을 보여 달라고 하는 셈이다. 어떤 팀은 그 어딘가가 되어야 한다."
+                "x": "프롬프트로만 누르면 대화가 길어질수록 결과가 평균으로 되돌아간다. 디자인 규칙을 다시 넣어 주거나 기능마다 세션을 새로 여는 이유다. 규칙 목록은 한 화면을 넘기지 않는다. 짧고 단호해야 지켜진다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIデザイン監査を試して\n見えた残すべき判断",
-          "body": "白地に白のリンクでAIデザイン監査を試すと、何を試すかの判断こそがデザインだと分かる。",
-          "mini_headline": "AI監査ツールが代われないもの",
+          "headline": "なぜLLMsは毎回\n同じ紫のダッシュボード",
+          "body": "レビュー表、lintルール、デザイントークンで、紫グラデーションなどLLMの既定を抑える。",
+          "mini_headline": "AIの紫UIを抑える",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-                "cap": "「Cutting Jobs Through Redundancy」イラスト、CIPHR Connect作、Wikimedia Commons経由"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
               },
               {
                 "t": "p",
-                "x": "Stanfordの講座のために、AIデザインシステム監査ツールに誰にも見えないリンクを与えた。テキストと背景はそれぞれ承認済みの色を使っていた。どちらも白だった。次に、意図どおりに正しく動く通知トグルを与えた。こちらには手を出さずにいられるだろうか。"
-              },
-              {
-                "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+                "x": "モデルにダッシュボードを作らせると、毎回同じページが返ってくる。インディゴのボタン、グラスモーフィズムのカード、点滅するLIVEバッジ、そして// SYSTEM STATUS: OPTIMALと書かれた等幅フォントのアイブロウだ。出力がおかしいのは、モデルがCSSを苦手としているからではない。視覚要素がユーザーの行動を促すかどうかを確かめる仕組みが、ワークフローのどこにもないからだ。"
               },
               {
                 "t": "p",
-                "x": "誰かが、両方のケースをテストに入れるだけの知識を持っている必要があった。企業がデザイナーを雇う余裕があるかを問うとき、そうした人物が話題に上ることはまれで、AIは最初の画面を作る人を簡単に置き換えられるように見せている。"
+                "x": "モデルは最も確率の高い次のトークンを予測する。制約がなければ、最も確率の高いUIはあらゆるTailwindチュートリアルとDribbbleのショットの統計的な平均になる。紫のグラデーション、角丸カード、Inter、三列の機能グリッドだ。効く手段は二つある。問題のパターンを名指しするシステムプロンプトで生成を縛ること、そして自動チェックでレビューを縛ることだ。"
               },
               {
                 "t": "p",
-                "x": "Stanford Digital Economy Labの研究者らは、AIの影響を強く受ける（AI-exposed）職種で22〜25歳の雇用が2026年6月時点で本来の水準より約19%低く、経験豊富な労働者には同様の差がなかったことを明らかにした。デザインチームは一人のデザイナーも解雇せずに一年を過ごしながら、誰にも最初の仕事を与えないことがありうる。"
+                "x": "motivated-moveテストは、センスをチェックリストに変える。あらゆる視覚的装飾は、ユーザーの位置把握を助けるか、状態の変化を伝えるか、優先すべき操作へ注意を導かなければならない。文字列リテラルを走査する小さなregexのlintが、コピーに紛れ込んだ文脈の漏れを捕まえる。これはpre-pushフックとしてCIに組み込む。決して変わらない状態に付いたバッジは装飾にすぎない。デザイントークンは、インディゴからバイオレットへのグラデーション（#6366f1 → #8b5cf6）を完全に取り除く。"
               },
               {
                 "t": "p",
-                "x": "AI監査ツールは、リンクが合格したかどうかを教えてくれた。ルールには従いながら、使おうとする人にとっては役に立たないリンクを与えると決めたのは私だ。何をテストするかを選ぶことこそがデザインの仕事だった。新人候補に優れた判断力を示すよう求めるたびに、私たちはどこかで学んだことを見せるよう求めている。どこかのチームがその「どこか」にならなければならない。"
+                "x": "プロンプトだけの抑制は、会話が長くなるにつれて平均へと戻っていく。だからデザインルールを再注入するか、機能ごとに新しいセッションを始める。ルールの一覧は一画面に収める。短く断定的なルールほど守られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "测试AI设计审查工具\n看清该保留的判断力",
-          "body": "用白底白字链接测试AI设计系统审查工具，表明选择测什么本身就是设计判断。",
-          "mini_headline": "AI审查工具无法替代的东西",
+          "headline": "LLMs为何总交出\n同一款紫色仪表盘",
+          "body": "评审清单、lint规则和设计令牌，能在上线前拦住紫色渐变等LLM默认风格。",
+          "mini_headline": "遏制AI的紫色UI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-                "cap": "“Cutting Jobs Through Redundancy”插图，CIPHR Connect绘，来自Wikimedia Commons"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
               },
               {
                 "t": "p",
-                "x": "为了Stanford的一门课程，我给一个AI设计系统审查工具提供了一个谁都看不见的链接。文字和背景分别使用了获批准的颜色，而两者都是白色。接着我又给了它一个完全按预期工作的通知开关。它能对这个开关置之不理吗？"
-              },
-              {
-                "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+                "x": "让模型做一个仪表盘，得到的总是同一个页面：靛蓝按钮、玻璃拟态卡片、闪烁的LIVE徽章，以及写着// SYSTEM STATUS: OPTIMAL的等宽字体眉标。输出出错并不是因为模型不擅长CSS，而是因为工作流中没有任何环节去检查某个视觉元素是否在推动用户行动。"
               },
               {
                 "t": "p",
-                "x": "必须有人足够了解情况，才能把这两种情况都放进测试。企业在考虑是否请得起设计师时，很少会提到这样的人，而AI正让做出第一版界面的人看起来很容易被取代。"
+                "x": "模型预测的是概率最高的下一个token；不加约束时，概率最高的UI就是所有Tailwind教程和Dribbble作品的统计平均：紫色渐变、圆角卡片、Inter字体、三栏功能网格。有效的抓手有两个：用点名这些坏味道的系统提示词约束生成，用自动化检查约束评审。"
               },
               {
                 "t": "p",
-                "x": "Stanford Digital Economy Lab的研究人员发现，截至2026年6月，在高度暴露于AI的（AI-exposed）职业中，22至25岁人群的就业比原本应有的水平低约19%，而有经验的劳动者则没有类似差距。一个设计团队可以一整年不裁掉任何一名设计师，却依然没有给任何人第一份工作。"
+                "x": "motivated-move测试把品味变成一份清单：每个视觉点缀都必须帮助用户定位、传达状态变化，或把注意力引向优先操作。一个扫描字符串字面量的小型regex lint能抓出文案中泄漏的上下文，并以pre-push钩子接入CI。挂在永不变化的状态上的徽章只是装饰。设计令牌则彻底去掉从靛蓝到紫罗兰的渐变（#6366f1 → #8b5cf6）。"
               },
               {
                 "t": "p",
-                "x": "AI审查工具可以告诉我链接是否通过。是我决定给它一个符合规则、却会让真正想使用它的人失败的链接。选择测试什么，才是设计工作。每当我们要求初级求职者展示良好的判断力，其实是在要求他们展示在某个地方学到的东西。总得有某个团队成为那个地方。"
+                "x": "仅靠提示词压制，会随着对话变长而逐渐滑回平均值，所以要重新注入设计规则，或为每个功能开启新会话。规则清单控制在一屏之内：简短而绝对的规则才会被遵守。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Probar un auditor de AI revela\nel criterio que hay que cuidar",
-          "body": "Probar un auditor AI de diseño con un enlace blanco sobre blanco muestra que elegir qué probar es criterio de diseño.",
-          "mini_headline": "Lo que un auditor AI no reemplaza",
+          "headline": "Por qué los LLMs repiten\nel mismo dashboard morado",
+          "body": "Una lista de revisión, una regla de lint y tokens de diseño frenan los degradados morados y otros vicios del LLM.",
+          "mini_headline": "Cómo frenar la UI morada de la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-                "cap": "Ilustración «Cutting Jobs Through Redundancy» de CIPHR Connect, vía Wikimedia Commons"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
               },
               {
                 "t": "p",
-                "x": "Para un curso de Stanford, le di a un auditor AI de sistemas de diseño un enlace que nadie podía ver. El texto y el fondo usaban cada uno un color aprobado. Ambos eran blancos. Luego le di un interruptor de notificaciones que funcionaba exactamente como se esperaba. ¿Podría dejar ese en paz?"
-              },
-              {
-                "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+                "x": "Pide a un modelo que construya un dashboard y recibirás siempre la misma página: botones índigo, tarjetas con glassmorphism, una insignia LIVE que parpadea y un antetítulo en monoespaciada que dice // SYSTEM STATUS: OPTIMAL. El resultado no falla porque el modelo sea malo con CSS. Falla porque nada en tu flujo de trabajo comprueba si un elemento visual motiva una acción del usuario."
               },
               {
                 "t": "p",
-                "x": "Alguien tenía que saber lo suficiente como para incluir ambos casos en la prueba. Esa persona rara vez aparece cuando las empresas se preguntan si pueden permitirse un diseñador, y la AI está haciendo que quien crea la primera pantalla parezca fácil de reemplazar."
+                "x": "Los modelos predicen el siguiente token más probable; sin restricciones, la UI más probable es la media estadística de todos los tutoriales de Tailwind y las piezas de Dribbble: degradados morados, tarjetas redondeadas, Inter, cuadrículas de funciones a tres columnas. Hay dos palancas que funcionan: restringir la generación con un prompt de sistema que nombre los vicios y restringir la revisión con comprobaciones automáticas."
               },
               {
                 "t": "p",
-                "x": "Investigadores del Stanford Digital Economy Lab hallaron que el empleo de personas de 22 a 25 años en ocupaciones muy expuestas a la AI (AI-exposed) estaba, a junio de 2026, alrededor de un 19% por debajo de lo que habría sido, sin una brecha comparable entre los trabajadores con experiencia. Un equipo de diseño puede pasar un año sin despedir a un solo diseñador y, aun así, no darle a nadie su primer empleo."
+                "x": "La prueba motivated-move convierte el gusto en una lista de verificación: cada adorno visual debe orientar al usuario, comunicar un cambio de estado o dirigir la atención hacia una acción prioritaria. Un pequeño lint con regex sobre los literales de cadena detecta fugas de contexto en los textos y se conecta a CI como hook pre-push. Las insignias en estados que nunca cambian son decoración. Los tokens de diseño eliminan por completo el degradado de índigo a violeta (#6366f1 a #8b5cf6)."
               },
               {
                 "t": "p",
-                "x": "El auditor AI podía decirme si el enlace pasaba. Yo decidí darle un enlace que seguía las reglas y aun así le fallaba a una persona que intentaba usarlo. Elegir qué probar era el trabajo de diseño. Cada vez que pedimos a un candidato júnior que demuestre buen criterio, le estamos pidiendo que nos muestre lo que aprendió en algún lugar. Algún equipo tiene que ser ese lugar."
+                "x": "La supresión solo con prompts vuelve hacia la media a medida que crece la conversación, así que conviene reinyectar las reglas de diseño o empezar una sesión nueva por funcionalidad. Mantén la lista de reglas en menos de una pantalla: las reglas breves y absolutas se cumplen."
               }
             ]
           }
@@ -1439,141 +1369,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 디자인 감사 도구\n시험이 드러낸 판단력",
-          "body": "흰 링크로 한 AI 감사 도구 시험은 무엇을 시험할지가 디자인 판단임을 보여준다.",
-          "mini_headline": "AI 감사 도구가 대신 못 하는 것",
+          "headline": "LLMs는 왜 늘 같은\n보라 대시보드를 낼까",
+          "body": "리뷰 체크리스트와 린트, 디자인 토큰이 LLM 기본값인 보라 그라데이션을 막는다.",
+          "mini_headline": "AI 보라색 UI 걸러내기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-                "cap": "「Cutting Jobs Through Redundancy」 일러스트, CIPHR Connect 제작, Wikimedia Commons 경유"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
               },
               {
                 "t": "p",
-                "x": "Stanford 강의를 위해 나는 AI 디자인 시스템 감사 도구에 아무도 볼 수 없는 링크를 줬다. 텍스트와 배경은 각각 승인된 색을 썼다. 둘 다 흰색이었다. 이어서 의도대로 정확히 작동하는 알림 토글을 줬다. 이것은 그대로 둘 수 있을까?"
-              },
-              {
-                "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+                "x": "모델에 대시보드를 만들어 달라고 하면 늘 같은 페이지가 돌아온다. 인디고 버튼, 글래스모피즘 카드, 깜박이는 LIVE 배지, 그리고 // SYSTEM STATUS: OPTIMAL이라고 적힌 고정폭 서체의 아이브로 문구다. 결과물이 틀린 이유는 모델이 CSS를 못해서가 아니다. 시각 요소가 사용자 행동을 이끌어 내는지 확인하는 단계가 워크플로 어디에도 없기 때문이다."
               },
               {
                 "t": "p",
-                "x": "누군가는 두 경우를 모두 테스트에 넣을 만큼 알고 있어야 했다. 기업이 디자이너를 둘 여유가 있는지 따질 때 그런 사람은 좀처럼 거론되지 않고, AI는 첫 화면을 만드는 사람을 쉽게 대체할 수 있는 것처럼 보이게 만들고 있다."
+                "x": "모델은 확률이 가장 높은 다음 토큰을 예측한다. 제약이 없으면 가장 그럴듯한 UI는 모든 Tailwind 튜토리얼과 Dribbble 시안의 통계적 평균이 된다. 보라 그라데이션, 둥근 카드, Inter, 세 열짜리 기능 그리드다. 효과가 있는 지렛대는 두 가지다. 문제 패턴을 명시한 시스템 프롬프트로 생성을 제약하고, 자동 검사로 리뷰를 제약하는 것이다."
               },
               {
                 "t": "p",
-                "x": "Stanford Digital Economy Lab 연구진은 AI 노출도가 높은(AI-exposed) 직종에서 22~25세의 고용이 2026년 6월 기준 원래 수준보다 약 19% 낮았고, 경력자에게는 비슷한 격차가 없었다고 밝혔다. 디자인팀은 한 해 동안 디자이너를 한 명도 해고하지 않고도 누구에게도 첫 일자리를 주지 않을 수 있다."
+                "x": "동기 있는 움직임(motivated-move) 테스트는 취향을 체크리스트로 바꾼다. 모든 시각적 장식은 사용자의 방향을 잡아 주거나, 상태 변화를 알리거나, 우선 행동으로 시선을 이끌어야 한다. 문자열 리터럴을 훑는 작은 regex 린트는 문구에 새어 든 맥락을 잡아내며, CI에 pre-push 훅으로 연결한다. 절대 바뀌지 않는 상태에 붙은 배지는 장식일 뿐이다. 디자인 토큰은 인디고에서 바이올렛으로 가는 그라데이션(#6366f1 → #8b5cf6)을 아예 없앤다."
               },
               {
                 "t": "p",
-                "x": "AI 감사 도구는 링크가 통과했는지 알려줄 수 있었다. 규칙을 지키면서도 실제로 쓰려는 사람에게는 실패하는 링크를 주기로 한 것은 나였다. 무엇을 시험할지 고르는 일이 디자인 작업이었다. 신입 지원자에게 좋은 판단력을 보여 달라고 할 때마다, 우리는 그들이 어딘가에서 배운 것을 보여 달라고 하는 셈이다. 어떤 팀은 그 어딘가가 되어야 한다."
+                "x": "프롬프트만으로 억제하면 대화가 길어질수록 다시 평균으로 돌아간다. 그러니 디자인 규칙을 다시 주입하거나 기능마다 새 세션을 시작한다. 규칙 목록은 한 화면 이내로 유지한다. 짧고 단호한 규칙이 지켜진다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIデザイン監査を試して\n見えた残すべき判断",
-          "body": "白地に白のリンクでAIデザイン監査を試すと、何を試すかの判断こそがデザインだと分かる。",
-          "mini_headline": "AI監査ツールが代われないもの",
+          "headline": "なぜLLMsは毎回\n同じ紫のダッシュボード",
+          "body": "レビュー表、lintルール、デザイントークンで、紫グラデーションなどLLMの既定を抑える。",
+          "mini_headline": "AIの紫UIを抑える",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-                "cap": "「Cutting Jobs Through Redundancy」イラスト、CIPHR Connect作、Wikimedia Commons経由"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
               },
               {
                 "t": "p",
-                "x": "Stanfordの講座のために、AIデザインシステム監査ツールに誰にも見えないリンクを与えた。テキストと背景はそれぞれ承認済みの色を使っていた。どちらも白だった。次に、意図どおりに正しく動く通知トグルを与えた。こちらには手を出さずにいられるだろうか。"
-              },
-              {
-                "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+                "x": "モデルにダッシュボードを作らせると、毎回同じページが返ってくる。インディゴのボタン、グラスモーフィズムのカード、点滅するLIVEバッジ、そして// SYSTEM STATUS: OPTIMALと書かれた等幅フォントのアイブロウだ。出力がおかしいのは、モデルがCSSを苦手としているからではない。視覚要素がユーザーの行動を促すかどうかを確かめる仕組みが、ワークフローのどこにもないからだ。"
               },
               {
                 "t": "p",
-                "x": "誰かが、両方のケースをテストに入れるだけの知識を持っている必要があった。企業がデザイナーを雇う余裕があるかを問うとき、そうした人物が話題に上ることはまれで、AIは最初の画面を作る人を簡単に置き換えられるように見せている。"
+                "x": "モデルは最も確率の高い次のトークンを予測する。制約がなければ、最も確率の高いUIはあらゆるTailwindチュートリアルとDribbbleのショットの統計的な平均になる。紫のグラデーション、角丸カード、Inter、三列の機能グリッドだ。効く手段は二つある。問題のパターンを名指しするシステムプロンプトで生成を縛ること、そして自動チェックでレビューを縛ることだ。"
               },
               {
                 "t": "p",
-                "x": "Stanford Digital Economy Labの研究者らは、AIの影響を強く受ける（AI-exposed）職種で22〜25歳の雇用が2026年6月時点で本来の水準より約19%低く、経験豊富な労働者には同様の差がなかったことを明らかにした。デザインチームは一人のデザイナーも解雇せずに一年を過ごしながら、誰にも最初の仕事を与えないことがありうる。"
+                "x": "motivated-moveテストは、センスをチェックリストに変える。あらゆる視覚的装飾は、ユーザーの位置把握を助けるか、状態の変化を伝えるか、優先すべき操作へ注意を導かなければならない。文字列リテラルを走査する小さなregexのlintが、コピーに紛れ込んだ文脈の漏れを捕まえる。これはpre-pushフックとしてCIに組み込む。決して変わらない状態に付いたバッジは装飾にすぎない。デザイントークンは、インディゴからバイオレットへのグラデーション（#6366f1 → #8b5cf6）を完全に取り除く。"
               },
               {
                 "t": "p",
-                "x": "AI監査ツールは、リンクが合格したかどうかを教えてくれた。ルールには従いながら、使おうとする人にとっては役に立たないリンクを与えると決めたのは私だ。何をテストするかを選ぶことこそがデザインの仕事だった。新人候補に優れた判断力を示すよう求めるたびに、私たちはどこかで学んだことを見せるよう求めている。どこかのチームがその「どこか」にならなければならない。"
+                "x": "プロンプトだけの抑制は、会話が長くなるにつれて平均へと戻っていく。だからデザインルールを再注入するか、機能ごとに新しいセッションを始める。ルールの一覧は一画面に収める。短く断定的なルールほど守られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "测试AI设计审查工具\n看清该保留的判断力",
-          "body": "用白底白字链接测试AI设计系统审查工具，表明选择测什么本身就是设计判断。",
-          "mini_headline": "AI审查工具无法替代的东西",
+          "headline": "LLMs为何总交出\n同一款紫色仪表盘",
+          "body": "评审清单、lint规则和设计令牌，能在上线前拦住紫色渐变等LLM默认风格。",
+          "mini_headline": "遏制AI的紫色UI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-                "cap": "“Cutting Jobs Through Redundancy”插图，CIPHR Connect绘，来自Wikimedia Commons"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
               },
               {
                 "t": "p",
-                "x": "为了Stanford的一门课程，我给一个AI设计系统审查工具提供了一个谁都看不见的链接。文字和背景分别使用了获批准的颜色，而两者都是白色。接着我又给了它一个完全按预期工作的通知开关。它能对这个开关置之不理吗？"
-              },
-              {
-                "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+                "x": "让模型做一个仪表盘，得到的总是同一个页面：靛蓝按钮、玻璃拟态卡片、闪烁的LIVE徽章，以及写着// SYSTEM STATUS: OPTIMAL的等宽字体眉标。输出出错并不是因为模型不擅长CSS，而是因为工作流中没有任何环节去检查某个视觉元素是否在推动用户行动。"
               },
               {
                 "t": "p",
-                "x": "必须有人足够了解情况，才能把这两种情况都放进测试。企业在考虑是否请得起设计师时，很少会提到这样的人，而AI正让做出第一版界面的人看起来很容易被取代。"
+                "x": "模型预测的是概率最高的下一个token；不加约束时，概率最高的UI就是所有Tailwind教程和Dribbble作品的统计平均：紫色渐变、圆角卡片、Inter字体、三栏功能网格。有效的抓手有两个：用点名这些坏味道的系统提示词约束生成，用自动化检查约束评审。"
               },
               {
                 "t": "p",
-                "x": "Stanford Digital Economy Lab的研究人员发现，截至2026年6月，在高度暴露于AI的（AI-exposed）职业中，22至25岁人群的就业比原本应有的水平低约19%，而有经验的劳动者则没有类似差距。一个设计团队可以一整年不裁掉任何一名设计师，却依然没有给任何人第一份工作。"
+                "x": "motivated-move测试把品味变成一份清单：每个视觉点缀都必须帮助用户定位、传达状态变化，或把注意力引向优先操作。一个扫描字符串字面量的小型regex lint能抓出文案中泄漏的上下文，并以pre-push钩子接入CI。挂在永不变化的状态上的徽章只是装饰。设计令牌则彻底去掉从靛蓝到紫罗兰的渐变（#6366f1 → #8b5cf6）。"
               },
               {
                 "t": "p",
-                "x": "AI审查工具可以告诉我链接是否通过。是我决定给它一个符合规则、却会让真正想使用它的人失败的链接。选择测试什么，才是设计工作。每当我们要求初级求职者展示良好的判断力，其实是在要求他们展示在某个地方学到的东西。总得有某个团队成为那个地方。"
+                "x": "仅靠提示词压制，会随着对话变长而逐渐滑回平均值，所以要重新注入设计规则，或为每个功能开启新会话。规则清单控制在一屏之内：简短而绝对的规则才会被遵守。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Probar un auditor de AI revela\nel criterio que hay que cuidar",
-          "body": "Probar un auditor AI de diseño con un enlace blanco sobre blanco muestra que elegir qué probar es criterio de diseño.",
-          "mini_headline": "Lo que un auditor AI no reemplaza",
+          "headline": "Por qué los LLMs repiten\nel mismo dashboard morado",
+          "body": "Una lista de revisión, una regla de lint y tokens de diseño frenan los degradados morados y otros vicios del LLM.",
+          "mini_headline": "Cómo frenar la UI morada de la AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-                "cap": "Ilustración «Cutting Jobs Through Redundancy» de CIPHR Connect, vía Wikimedia Commons"
+                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
               },
               {
                 "t": "p",
-                "x": "Para un curso de Stanford, le di a un auditor AI de sistemas de diseño un enlace que nadie podía ver. El texto y el fondo usaban cada uno un color aprobado. Ambos eran blancos. Luego le di un interruptor de notificaciones que funcionaba exactamente como se esperaba. ¿Podría dejar ese en paz?"
-              },
-              {
-                "t": "img",
-                "src": "https://miro.medium.com/v2/resize:fit:1024/1*qkAdaz_BntAdA1VlCq7yCg.png"
+                "x": "Pide a un modelo que construya un dashboard y recibirás siempre la misma página: botones índigo, tarjetas con glassmorphism, una insignia LIVE que parpadea y un antetítulo en monoespaciada que dice // SYSTEM STATUS: OPTIMAL. El resultado no falla porque el modelo sea malo con CSS. Falla porque nada en tu flujo de trabajo comprueba si un elemento visual motiva una acción del usuario."
               },
               {
                 "t": "p",
-                "x": "Alguien tenía que saber lo suficiente como para incluir ambos casos en la prueba. Esa persona rara vez aparece cuando las empresas se preguntan si pueden permitirse un diseñador, y la AI está haciendo que quien crea la primera pantalla parezca fácil de reemplazar."
+                "x": "Los modelos predicen el siguiente token más probable; sin restricciones, la UI más probable es la media estadística de todos los tutoriales de Tailwind y las piezas de Dribbble: degradados morados, tarjetas redondeadas, Inter, cuadrículas de funciones a tres columnas. Hay dos palancas que funcionan: restringir la generación con un prompt de sistema que nombre los vicios y restringir la revisión con comprobaciones automáticas."
               },
               {
                 "t": "p",
-                "x": "Investigadores del Stanford Digital Economy Lab hallaron que el empleo de personas de 22 a 25 años en ocupaciones muy expuestas a la AI (AI-exposed) estaba, a junio de 2026, alrededor de un 19% por debajo de lo que habría sido, sin una brecha comparable entre los trabajadores con experiencia. Un equipo de diseño puede pasar un año sin despedir a un solo diseñador y, aun así, no darle a nadie su primer empleo."
+                "x": "La prueba motivated-move convierte el gusto en una lista de verificación: cada adorno visual debe orientar al usuario, comunicar un cambio de estado o dirigir la atención hacia una acción prioritaria. Un pequeño lint con regex sobre los literales de cadena detecta fugas de contexto en los textos y se conecta a CI como hook pre-push. Las insignias en estados que nunca cambian son decoración. Los tokens de diseño eliminan por completo el degradado de índigo a violeta (#6366f1 a #8b5cf6)."
               },
               {
                 "t": "p",
-                "x": "El auditor AI podía decirme si el enlace pasaba. Yo decidí darle un enlace que seguía las reglas y aun así le fallaba a una persona que intentaba usarlo. Elegir qué probar era el trabajo de diseño. Cada vez que pedimos a un candidato júnior que demuestre buen criterio, le estamos pidiendo que nos muestre lo que aprendió en algún lugar. Algún equipo tiene que ser ese lugar."
+                "x": "La supresión solo con prompts vuelve hacia la media a medida que crece la conversación, así que conviene reinyectar las reglas de diseño o empezar una sesión nueva por funcionalidad. Mantén la lista de reglas en menos de una pantalla: las reglas breves y absolutas se cumplen."
               }
             ]
           }
@@ -1581,15 +1491,15 @@
       }
     },
     {
-      "id": "monotype-handwritten-fonts-ai",
+      "id": "archdaily-textual-prompts",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 획일화에 맞서\n손글씨 폰트가 돌아왔다",
-      "body": "Monotype의 Jordan Bell이 AI 시대 손글씨 폰트의 귀환을 짚는다.",
-      "mini_headline": "손글씨 폰트의 귀환",
+      "headline": "프롬프트 표현이 바꾸는\nAI 건축 이미지",
+      "body": "ArchDaily가 Leiria 주택으로 기술 용어와 시적 묘사 프롬프트를 견줬다.",
+      "mini_headline": "AI 건물을 빚는 단어들",
       "tool": "AI Workflow",
-      "source": "Creative Bloq",
-      "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai",
       "accent": "#ff5a4d",
       "motif": "frame",
       "full": {
@@ -1597,203 +1507,239 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+            "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+            "cap": "© Ulises (@ulises.studio)"
           },
           {
             "t": "p",
-            "x": "AI가 디자인을 기계처럼 매끈하게 다듬는 세상에서 손글씨 폰트가 다시 관심을 모은다. 미켈란젤로에서 영감을 받은 Microsoft의 Michelangelo-inspired 스크립트, Monotype이 최근 확장한 클래식 Inkwell 서체 패밀리 같은 프로젝트가 그 계기다. Creative Bloq은 십 년 넘게 Inkwell을 작업해 온 Monotype 시니어 타입 디자이너 Jordan Bell을 만났다."
+            "x": "글쓰기와 건축은 수 세기 동안 대화를 이어 왔고, 생성형 인공지능이 발전하면서 그 대화가 새 국면을 맞았다. Emel Cantürk Akyildiz는 2025년 연구에서 건축학과 학생 28명이 이미지 생성 도구를 어떻게 쓰는지 살폈다. 기술 어휘가 모자라 생기는 어려움이 드러났고, 프롬프트를 정밀하게 구조화할수록 결과도 더 만족스러웠다."
           },
           {
             "t": "p",
-            "x": "\"우리는 수년간 인터페이스를 '더 깔끔하게', 아이덴티티를 더 단순하게, 콘텐츠를 더 일관되게 만들어 왔다. 모든 것을 안전하게 만들 때의 문제는 모든 것이 똑같아 보이기 시작한다는 점이다\"라고 Bell은 말한다. Inkwell의 새 Formal과 Chancery 디자인은 대체 글자로 손글씨 특유의 자연스러운 변화를 일부 담아냈다."
+            "x": "작은 실험의 대상은 Aires Mateus의 House in Leiria였다. 프로젝트와 건축가 이름은 빼고 기본 묘사, 서사, 기술 용어 세 가지 프롬프트로 같은 건물의 외관 이미지를 생성했다."
           },
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-            "cap": "Monotype Inkwell 폰트 패밀리 확장 (이미지 출처: Monotype)"
+            "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+            "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
           },
           {
             "t": "p",
-            "x": "AI 활용 사례로 Bell은 Claude 같은 LLMs로 누군가의 손글씨를 디지털 폰트로 만드는 경우를 든다. \"AI는 손글씨를 대체하기보다 새로운 쓰임새를 줄 수 있다.\" 그가 더 관심을 두는 쪽은 창작물의 주도권은 지키면서 AI가 리서치, 반복 작업, 폰트 엔지니어링을 거드는 방식이다. \"더 많이 만들 수 있다고 해서 반드시 더 나은 것을 만드는 것은 아니다.\""
+            "x": "원본과 가장 동떨어진 이미지는 서사형 프롬프트에서, 가장 가까운 이미지는 기술형 프롬프트에서 나왔다. 프리즘, 박공, 용마루, 건물 외피, 볼륨 감산 같은 용어가 기하학적 관계를 잡아 준다. 기술 어휘는 재현을 이끌고, 기본 묘사나 시적 언어는 재현의 방향을 틀기도 한다."
+          },
+          {
+            "t": "img",
+            "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+            "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
           },
           {
             "t": "p",
-            "x": "포장에 손글씨 폰트를 쓴다고 브랜드가 저절로 더 인간적이거나 진정성 있어지지는 않는다고 그는 경고한다."
+            "x": "인공지능이 건축 지식을 대체하는 것은 아니다. 오히려 건축 지식이 더 중요해진다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Handwritten fonts return as\na response to AI sameness",
-          "body": "As AI pushes design toward uniformity, Monotype's Jordan Bell explains why handwritten, imperfect type is back.",
-          "mini_headline": "Handwritten fonts return",
+          "headline": "How prompt wording shapes\nAI architecture images",
+          "body": "ArchDaily runs three prompts on Aires Mateus's Leiria house, pitting technical language against poetic description.",
+          "mini_headline": "Words that shape AI buildings",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+                "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+                "cap": "© Ulises (@ulises.studio)"
               },
               {
                 "t": "p",
-                "x": "In a world where AI is fine-tuning design to a mechanical level, an interest in handwritten fonts is reemerging, thanks to projects like Microsoft's Michelangelo-inspired script and Monotype's recent expansion of the classic Inkwell type family. Creative Bloq spoke to Monotype Senior Type Designer Jordan Bell, who worked on Inkwell for over a decade."
+                "x": "With the development of generative artificial intelligence, the centuries-old dialogue between writing and architecture takes on a new dimension. In a 2025 study, Emel Cantürk Akyildiz examined how 28 architecture students used image-generation tools, finding difficulties tied to a limited technical vocabulary, while more precisely structured prompts produced more satisfactory results."
               },
               {
                 "t": "p",
-                "x": "\"We've spent years making interfaces 'cleaner', identities simpler and content more consistent. The problem with making everything safe is that everything starts to look the same,\" Bell says. With Inkwell, the new Formal and Chancery designs use alternate characters to introduce some of the natural variation of handwriting."
+                "x": "A small experiment used House in Leiria by Aires Mateus, with three prompts generating exterior images of the same building without naming the project or its architects: basic description, narrative, and technical terminology."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-                "cap": "Monotype Inkwell font family expansion (Image credit: Monotype)"
+                "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+                "cap": "Image created in Magnific. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "On AI, Bell points to LLMs like Claude being used to turn someone's handwriting into a digital font: \"Rather than replacing handwriting, AI can potentially give it new applications.\" He is more interested in AI assisting with research, repetitive processes and font engineering, while retaining ownership of the creative work. \"Being able to produce more isn't necessarily the same as producing something better.\""
+                "x": "The narrative prompt produced the image that differed most from the original, while the technical prompt produced the image that most closely resembled it. Terms such as prism, gable, roof ridge, building envelope, and volumetric subtraction help establish geometric relationships. Technical vocabulary helps guide representation, while basic descriptive or poetic language can redirect it."
+              },
+              {
+                "t": "img",
+                "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+                "cap": "Image created in Magnific. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "He also warns that putting a handwritten font on your packaging doesn't automatically make your brand more human or authentic."
+                "x": "Artificial intelligence, therefore, does not replace architectural knowledge; it reinforces its importance."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 획일화에 맞서\n손글씨 폰트가 돌아왔다",
-          "body": "Monotype의 Jordan Bell이 AI 시대 손글씨 폰트의 귀환을 짚는다.",
-          "mini_headline": "손글씨 폰트의 귀환",
+          "headline": "프롬프트 표현이 바꾸는\nAI 건축 이미지",
+          "body": "ArchDaily가 Leiria 주택으로 기술 용어와 시적 묘사 프롬프트를 견줬다.",
+          "mini_headline": "AI 건물을 빚는 단어들",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+                "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+                "cap": "© Ulises (@ulises.studio)"
               },
               {
                 "t": "p",
-                "x": "AI가 디자인을 기계처럼 매끈하게 다듬는 세상에서 손글씨 폰트가 다시 관심을 모은다. 미켈란젤로에서 영감을 받은 Microsoft의 Michelangelo-inspired 스크립트, Monotype이 최근 확장한 클래식 Inkwell 서체 패밀리 같은 프로젝트가 그 계기다. Creative Bloq은 십 년 넘게 Inkwell을 작업해 온 Monotype 시니어 타입 디자이너 Jordan Bell을 만났다."
+                "x": "글쓰기와 건축은 수 세기 동안 대화를 이어 왔고, 생성형 인공지능이 발전하면서 그 대화가 새 국면을 맞았다. Emel Cantürk Akyildiz는 2025년 연구에서 건축학과 학생 28명이 이미지 생성 도구를 어떻게 쓰는지 살폈다. 기술 어휘가 모자라 생기는 어려움이 드러났고, 프롬프트를 정밀하게 구조화할수록 결과도 더 만족스러웠다."
               },
               {
                 "t": "p",
-                "x": "\"우리는 수년간 인터페이스를 '더 깔끔하게', 아이덴티티를 더 단순하게, 콘텐츠를 더 일관되게 만들어 왔다. 모든 것을 안전하게 만들 때의 문제는 모든 것이 똑같아 보이기 시작한다는 점이다\"라고 Bell은 말한다. Inkwell의 새 Formal과 Chancery 디자인은 대체 글자로 손글씨 특유의 자연스러운 변화를 일부 담아냈다."
+                "x": "작은 실험의 대상은 Aires Mateus의 House in Leiria였다. 프로젝트와 건축가 이름은 빼고 기본 묘사, 서사, 기술 용어 세 가지 프롬프트로 같은 건물의 외관 이미지를 생성했다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-                "cap": "Monotype Inkwell 폰트 패밀리 확장 (이미지 출처: Monotype)"
+                "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+                "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "AI 활용 사례로 Bell은 Claude 같은 LLMs로 누군가의 손글씨를 디지털 폰트로 만드는 경우를 든다. \"AI는 손글씨를 대체하기보다 새로운 쓰임새를 줄 수 있다.\" 그가 더 관심을 두는 쪽은 창작물의 주도권은 지키면서 AI가 리서치, 반복 작업, 폰트 엔지니어링을 거드는 방식이다. \"더 많이 만들 수 있다고 해서 반드시 더 나은 것을 만드는 것은 아니다.\""
+                "x": "원본과 가장 동떨어진 이미지는 서사형 프롬프트에서, 가장 가까운 이미지는 기술형 프롬프트에서 나왔다. 프리즘, 박공, 용마루, 건물 외피, 볼륨 감산 같은 용어가 기하학적 관계를 잡아 준다. 기술 어휘는 재현을 이끌고, 기본 묘사나 시적 언어는 재현의 방향을 틀기도 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+                "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "포장에 손글씨 폰트를 쓴다고 브랜드가 저절로 더 인간적이거나 진정성 있어지지는 않는다고 그는 경고한다."
+                "x": "인공지능이 건축 지식을 대체하는 것은 아니다. 오히려 건축 지식이 더 중요해진다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIの均質化に抗い\n手書きフォントが復活",
-          "body": "AI均質化の中、手書き書体が戻る理由をMonotypeのJordan Bellが語る。",
-          "mini_headline": "手書きフォントが復活",
+          "headline": "プロンプトの言葉が\n左右するAI建築画像",
+          "body": "ArchDailyはLeiriaの住宅で技術用語と詩的描写のプロンプトを比べた。",
+          "mini_headline": "AI建築を形づくる言葉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+                "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+                "cap": "© Ulises (@ulises.studio)"
               },
               {
                 "t": "p",
-                "x": "AIがデザインを機械的なレベルまで微調整する世界で、手書きフォントへの関心が再び高まっている。ミケランジェロに着想を得たMicrosoftのMichelangelo-inspiredなスクリプト書体や、Monotypeが最近拡張した定番書体ファミリーInkwellなどのプロジェクトがきっかけだ。Creative Bloqは、十年以上Inkwellに携わってきたMonotypeのシニアタイプデザイナー、Jordan Bellに話を聞いた。"
+                "x": "生成型人工知能の発展により、何世紀にもわたる文章と建築の対話は新たな次元を迎えている。Emel Cantürk Akyildizは2025年の研究で、建築学生28人が画像生成ツールをどう使ったかを調べた。限られた専門語彙に起因する難しさが見られた一方、より精密に構造化したプロンプトほど満足度の高い結果を生んだ。"
               },
               {
                 "t": "p",
-                "x": "「私たちは何年もかけて、インターフェースを『よりクリーン』に、アイデンティティをよりシンプルに、コンテンツをより一貫したものにしてきた。すべてを安全にすることの問題は、すべてが同じように見え始めることだ」とBellは言う。Inkwellでは、新しいFormalとChanceryのデザインが代替文字を使い、手書きの自然なばらつきを一部取り入れている。"
+                "x": "小さな実験ではAires MateusのHouse in Leiriaを用い、プロジェクト名や建築家名を伏せたまま、三つのプロンプトで同じ建物の外観画像を生成した。基本的な描写、物語、専門用語である。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-                "cap": "Monotype Inkwellフォントファミリーの拡張（画像提供：Monotype）"
+                "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+                "cap": "Magnificで作成した画像。© Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "AIについてBellは、ClaudeのようなLLMsが誰かの手書き文字をデジタルフォントに変換するために使われている例を挙げる。「AIは手書きを置き換えるのではなく、新たな用途を与えられる可能性がある」。彼がより関心を持つのは、創作の主導権を保ちながら、リサーチや反復作業、フォントエンジニアリングをAIが支援することだ。「より多く生み出せることは、必ずしもより良いものを生み出すことと同じではない」"
+                "x": "物語的なプロンプトは原作から最もかけ離れた画像を生み、技術的なプロンプトは最も近い画像を生んだ。プリズム、切妻、棟、建物外皮、ボリュームの減算といった用語は、幾何学的な関係を定めるのに役立つ。専門語彙は表現を導く助けになり、基本的な描写や詩的な言葉は表現の向きを変えうる。"
+              },
+              {
+                "t": "img",
+                "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+                "cap": "Magnificで作成した画像。© Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "また彼は、パッケージに手書きフォントを使っただけで、ブランドが自動的により人間的で本物らしくなるわけではないと警告する。"
+                "x": "つまり人工知能は建築の知識に取って代わるのではなく、その重要性を強めるのである。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "对抗AI同质化\n手写字体回归",
-          "body": "在AI推动设计趋同之际，Monotype的Jordan Bell解释了手写字体为何回归。",
-          "mini_headline": "手写字体回归",
+          "headline": "提示词怎么写\n决定AI建筑图像",
+          "body": "ArchDaily用Leiria住宅测试三条提示词，比较技术语言与诗意描述。",
+          "mini_headline": "塑造AI建筑的词语",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+                "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+                "cap": "© Ulises (@ulises.studio)"
               },
               {
                 "t": "p",
-                "x": "在AI将设计微调到机械化程度的当下，人们对手写字体的兴趣再度兴起，这得益于Microsoft受米开朗基罗启发（Michelangelo-inspired）的手写字体，以及Monotype近期对经典Inkwell字体家族的扩充等项目。Creative Bloq采访了Monotype高级字体设计师Jordan Bell，他参与Inkwell的工作已超过十年。"
+                "x": "随着生成式人工智能的发展，写作与建筑之间延续数百年的对话有了新的维度。Emel Cantürk Akyildiz在2025年的一项研究中考察了28名建筑系学生如何使用图像生成工具，发现他们的困难与有限的专业词汇有关，而结构更精确的提示词能产生更令人满意的结果。"
               },
               {
                 "t": "p",
-                "x": "“多年来，我们一直在让界面‘更干净’、让品牌形象更简洁、让内容更一致。把一切都做得稳妥的问题在于，一切都开始变得千篇一律，”Bell说。在Inkwell中，新的Formal和Chancery设计使用替代字符，引入了手写的一些自然变化。"
+                "x": "一个小实验选用了Aires Mateus设计的House in Leiria，在不提及项目名称和建筑师的前提下，用三条提示词生成同一栋建筑的外观图像：基本描述、叙事和专业术语。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-                "cap": "Monotype Inkwell字体家族扩充（图片来源：Monotype）"
+                "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+                "cap": "图像由Magnific生成。© Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "谈到AI，Bell提到有人使用Claude等LLMs将个人笔迹转换为数字字体：“AI与其说是取代手写，不如说可能为其带来新的用途。”他更感兴趣的是让AI协助研究、重复性流程和字体工程，同时保留对创作工作的主导权。“能产出更多，并不一定等于产出更好的东西。”"
+                "x": "叙事式提示词生成的图像与原作差异最大，而技术性提示词生成的图像与原作最为接近。棱柱、山墙、屋脊、建筑表皮、体量削减等术语有助于确立几何关系。专业词汇有助于引导表现，而基本描述或诗意语言则可能使表现偏离方向。"
+              },
+              {
+                "t": "img",
+                "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+                "cap": "图像由Magnific生成。© Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "他还提醒，在包装上使用手写字体，并不会自动让品牌显得更有人情味或更真实。"
+                "x": "因此，人工智能并不会取代建筑知识，反而会强化其重要性。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las fuentes manuscritas vuelven\nante la uniformidad de la AI",
-          "body": "Con la AI empujando hacia la uniformidad, Jordan Bell, de Monotype, explica el regreso de la letra manuscrita.",
-          "mini_headline": "Vuelven las fuentes manuscritas",
+          "headline": "Cómo la redacción del prompt\nmoldea la arquitectura con AI",
+          "body": "ArchDaily prueba tres prompts en la casa de Aires Mateus en Leiria y compara lenguaje técnico y descripción poética.",
+          "mini_headline": "Palabras que dan forma a la arquitectura con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+                "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+                "cap": "© Ulises (@ulises.studio)"
               },
               {
                 "t": "p",
-                "x": "En un mundo en el que la AI ajusta el diseño hasta un nivel mecánico, resurge el interés por las fuentes manuscritas gracias a proyectos como la escritura de Microsoft inspirada en Miguel Ángel (Michelangelo-inspired) y la reciente ampliación de la clásica familia tipográfica Inkwell de Monotype. Creative Bloq habló con Jordan Bell, Senior Type Designer de Monotype, que trabajó en Inkwell durante más de una década."
+                "x": "Con el desarrollo de la inteligencia artificial generativa, el diálogo centenario entre escritura y arquitectura adquiere una nueva dimensión. En un estudio de 2025, Emel Cantürk Akyildiz examinó cómo 28 estudiantes de arquitectura usaban herramientas de generación de imágenes y encontró dificultades ligadas a un vocabulario técnico limitado, mientras que los prompts estructurados con más precisión daban resultados más satisfactorios."
               },
               {
                 "t": "p",
-                "x": "«Hemos pasado años haciendo las interfaces “más limpias”, las identidades más simples y el contenido más coherente. El problema de hacerlo todo seguro es que todo empieza a parecerse», dice Bell. En Inkwell, los nuevos diseños Formal y Chancery usan caracteres alternativos para introducir parte de la variación natural de la escritura a mano."
+                "x": "Un pequeño experimento usó la House in Leiria de Aires Mateus, con tres prompts que generaron imágenes exteriores del mismo edificio sin nombrar el proyecto ni a sus arquitectos: descripción básica, narrativa y terminología técnica."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-                "cap": "Ampliación de la familia tipográfica Monotype Inkwell (Imagen: Monotype)"
+                "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+                "cap": "Imagen creada en Magnific. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "Sobre la AI, Bell señala que LLMs como Claude se usan para convertir la letra de alguien en una fuente digital: «En lugar de sustituir la escritura a mano, la AI puede darle nuevas aplicaciones». Le interesa más que la AI ayude en la investigación, los procesos repetitivos y la ingeniería de fuentes, manteniendo la autoría del trabajo creativo. «Poder producir más no es necesariamente lo mismo que producir algo mejor»."
+                "x": "El prompt narrativo produjo la imagen que más se alejaba del original, mientras que el técnico produjo la que más se le parecía. Términos como prisma, hastial, cumbrera, envolvente del edificio y sustracción volumétrica ayudan a establecer relaciones geométricas. El vocabulario técnico ayuda a guiar la representación, mientras que el lenguaje descriptivo básico o poético puede desviarla."
+              },
+              {
+                "t": "img",
+                "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+                "cap": "Imagen creada en Magnific. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "También advierte que poner una fuente manuscrita en el envase no hace que una marca sea automáticamente más humana o auténtica."
+                "x": "Por tanto, la inteligencia artificial no sustituye el conocimiento arquitectónico; refuerza su importancia."
               }
             ]
           }
@@ -1801,141 +1747,165 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 획일화에 맞서\n손글씨 폰트가 돌아왔다",
-          "body": "Monotype의 Jordan Bell이 AI 시대 손글씨 폰트 귀환을 설명한다.",
-          "mini_headline": "손글씨 폰트의 귀환",
+          "headline": "프롬프트 표현이 바꾸는\nAI 건축 이미지",
+          "body": "ArchDaily가 Leiria 주택에 기술어와 시적 묘사의 프롬프트를 견줬다.",
+          "mini_headline": "AI 건물을 빚는 단어들",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+                "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+                "cap": "© Ulises (@ulises.studio)"
               },
               {
                 "t": "p",
-                "x": "AI가 디자인을 기계적인 수준까지 다듬는 세상에서 손글씨 폰트에 대한 관심이 다시 살아나고 있다. 미켈란젤로에서 영감을 받은 Microsoft의 Michelangelo-inspired 스크립트, Monotype이 최근 확장한 클래식 Inkwell 서체 패밀리 같은 프로젝트 덕분이다. Creative Bloq은 십 년 넘게 Inkwell 작업을 해 온 Monotype 시니어 타입 디자이너 Jordan Bell과 이야기를 나눴다."
+                "x": "생성형 인공지능이 발전하면서 글쓰기와 건축 사이에 수 세기 동안 이어진 대화가 새로운 차원을 맞고 있다. Emel Cantürk Akyildiz는 2025년 연구에서 건축학과 학생 28명이 이미지 생성 도구를 어떻게 쓰는지 살폈다. 제한된 기술 어휘에서 비롯한 어려움이 드러났고, 더 정밀하게 구조화한 프롬프트일수록 더 만족스러운 결과를 냈다."
               },
               {
                 "t": "p",
-                "x": "\"우리는 수년간 인터페이스를 '더 깔끔하게', 아이덴티티를 더 단순하게, 콘텐츠를 더 일관되게 만들어 왔다. 모든 것을 안전하게 만들 때의 문제는 모든 것이 똑같아 보이기 시작한다는 점이다\"라고 Bell은 말한다. Inkwell에서는 새로운 Formal과 Chancery 디자인이 대체 글자를 활용해 손글씨의 자연스러운 변화를 일부 담아낸다."
+                "x": "작은 실험에는 Aires Mateus의 House in Leiria를 썼다. 프로젝트나 건축가 이름을 밝히지 않고 세 가지 프롬프트로 같은 건물의 외관 이미지를 생성했다. 기본 묘사, 서사, 기술 용어다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-                "cap": "Monotype Inkwell 폰트 패밀리 확장 (이미지 출처: Monotype)"
+                "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+                "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "AI에 대해 Bell은 Claude 같은 LLMs가 누군가의 손글씨를 디지털 폰트로 바꾸는 데 쓰이는 사례를 든다. \"AI는 손글씨를 대체하기보다 새로운 쓰임새를 줄 수 있다.\" 그는 창작물의 주도권은 지키면서 AI가 리서치, 반복 작업, 폰트 엔지니어링을 돕는 데 더 관심이 있다. \"더 많이 만들 수 있다고 해서 반드시 더 나은 것을 만드는 것은 아니다.\""
+                "x": "서사형 프롬프트는 원본과 가장 다른 이미지를, 기술형 프롬프트는 원본에 가장 가까운 이미지를 만들었다. 프리즘, 박공, 용마루, 건물 외피, 볼륨 감산 같은 용어는 기하학적 관계를 세우는 데 도움을 준다. 기술 어휘는 재현을 이끄는 데 도움이 되지만, 기본 묘사나 시적 언어는 재현의 방향을 바꿀 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+                "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "그는 포장에 손글씨 폰트를 쓴다고 브랜드가 저절로 더 인간적이거나 진정성 있어지는 것은 아니라고 경고한다."
+                "x": "따라서 인공지능은 건축 지식을 대체하지 않는다. 오히려 그 중요성을 더 키운다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIの均質化に抗い\n手書きフォントが復活",
-          "body": "AI均質化の中、手書き書体が戻る理由をMonotypeのJordan Bellが語る。",
-          "mini_headline": "手書きフォントが復活",
+          "headline": "プロンプトの言葉が\n左右するAI建築画像",
+          "body": "ArchDailyはLeiriaの住宅で技術用語と詩的描写のプロンプトを比べた。",
+          "mini_headline": "AI建築を形づくる言葉",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+                "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+                "cap": "© Ulises (@ulises.studio)"
               },
               {
                 "t": "p",
-                "x": "AIがデザインを機械的なレベルまで微調整する世界で、手書きフォントへの関心が再び高まっている。ミケランジェロに着想を得たMicrosoftのMichelangelo-inspiredなスクリプト書体や、Monotypeが最近拡張した定番書体ファミリーInkwellなどのプロジェクトがきっかけだ。Creative Bloqは、十年以上Inkwellに携わってきたMonotypeのシニアタイプデザイナー、Jordan Bellに話を聞いた。"
+                "x": "生成型人工知能の発展により、何世紀にもわたる文章と建築の対話は新たな次元を迎えている。Emel Cantürk Akyildizは2025年の研究で、建築学生28人が画像生成ツールをどう使ったかを調べた。限られた専門語彙に起因する難しさが見られた一方、より精密に構造化したプロンプトほど満足度の高い結果を生んだ。"
               },
               {
                 "t": "p",
-                "x": "「私たちは何年もかけて、インターフェースを『よりクリーン』に、アイデンティティをよりシンプルに、コンテンツをより一貫したものにしてきた。すべてを安全にすることの問題は、すべてが同じように見え始めることだ」とBellは言う。Inkwellでは、新しいFormalとChanceryのデザインが代替文字を使い、手書きの自然なばらつきを一部取り入れている。"
+                "x": "小さな実験ではAires MateusのHouse in Leiriaを用い、プロジェクト名や建築家名を伏せたまま、三つのプロンプトで同じ建物の外観画像を生成した。基本的な描写、物語、専門用語である。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-                "cap": "Monotype Inkwellフォントファミリーの拡張（画像提供：Monotype）"
+                "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+                "cap": "Magnificで作成した画像。© Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "AIについてBellは、ClaudeのようなLLMsが誰かの手書き文字をデジタルフォントに変換するために使われている例を挙げる。「AIは手書きを置き換えるのではなく、新たな用途を与えられる可能性がある」。彼がより関心を持つのは、創作の主導権を保ちながら、リサーチや反復作業、フォントエンジニアリングをAIが支援することだ。「より多く生み出せることは、必ずしもより良いものを生み出すことと同じではない」"
+                "x": "物語的なプロンプトは原作から最もかけ離れた画像を生み、技術的なプロンプトは最も近い画像を生んだ。プリズム、切妻、棟、建物外皮、ボリュームの減算といった用語は、幾何学的な関係を定めるのに役立つ。専門語彙は表現を導く助けになり、基本的な描写や詩的な言葉は表現の向きを変えうる。"
+              },
+              {
+                "t": "img",
+                "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+                "cap": "Magnificで作成した画像。© Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "また彼は、パッケージに手書きフォントを使っただけで、ブランドが自動的により人間的で本物らしくなるわけではないと警告する。"
+                "x": "つまり人工知能は建築の知識に取って代わるのではなく、その重要性を強めるのである。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "对抗AI同质化\n手写字体回归",
-          "body": "在AI推动设计趋同之际，Monotype的Jordan Bell解释了手写字体为何回归。",
-          "mini_headline": "手写字体回归",
+          "headline": "提示词怎么写\n决定AI建筑图像",
+          "body": "ArchDaily用Leiria住宅测试三条提示词，比较技术语言与诗意描述。",
+          "mini_headline": "塑造AI建筑的词语",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+                "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+                "cap": "© Ulises (@ulises.studio)"
               },
               {
                 "t": "p",
-                "x": "在AI将设计微调到机械化程度的当下，人们对手写字体的兴趣再度兴起，这得益于Microsoft受米开朗基罗启发（Michelangelo-inspired）的手写字体，以及Monotype近期对经典Inkwell字体家族的扩充等项目。Creative Bloq采访了Monotype高级字体设计师Jordan Bell，他参与Inkwell的工作已超过十年。"
+                "x": "随着生成式人工智能的发展，写作与建筑之间延续数百年的对话有了新的维度。Emel Cantürk Akyildiz在2025年的一项研究中考察了28名建筑系学生如何使用图像生成工具，发现他们的困难与有限的专业词汇有关，而结构更精确的提示词能产生更令人满意的结果。"
               },
               {
                 "t": "p",
-                "x": "“多年来，我们一直在让界面‘更干净’、让品牌形象更简洁、让内容更一致。把一切都做得稳妥的问题在于，一切都开始变得千篇一律，”Bell说。在Inkwell中，新的Formal和Chancery设计使用替代字符，引入了手写的一些自然变化。"
+                "x": "一个小实验选用了Aires Mateus设计的House in Leiria，在不提及项目名称和建筑师的前提下，用三条提示词生成同一栋建筑的外观图像：基本描述、叙事和专业术语。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-                "cap": "Monotype Inkwell字体家族扩充（图片来源：Monotype）"
+                "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+                "cap": "图像由Magnific生成。© Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "谈到AI，Bell提到有人使用Claude等LLMs将个人笔迹转换为数字字体：“AI与其说是取代手写，不如说可能为其带来新的用途。”他更感兴趣的是让AI协助研究、重复性流程和字体工程，同时保留对创作工作的主导权。“能产出更多，并不一定等于产出更好的东西。”"
+                "x": "叙事式提示词生成的图像与原作差异最大，而技术性提示词生成的图像与原作最为接近。棱柱、山墙、屋脊、建筑表皮、体量削减等术语有助于确立几何关系。专业词汇有助于引导表现，而基本描述或诗意语言则可能使表现偏离方向。"
+              },
+              {
+                "t": "img",
+                "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+                "cap": "图像由Magnific生成。© Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "他还提醒，在包装上使用手写字体，并不会自动让品牌显得更有人情味或更真实。"
+                "x": "因此，人工智能并不会取代建筑知识，反而会强化其重要性。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las fuentes manuscritas vuelven\nante la uniformidad de la AI",
-          "body": "Con la AI empujando hacia la uniformidad, Jordan Bell, de Monotype, explica el regreso de la letra manuscrita.",
-          "mini_headline": "Vuelven las fuentes manuscritas",
+          "headline": "Cómo la redacción del prompt\nmoldea la arquitectura con AI",
+          "body": "ArchDaily prueba tres prompts en la casa de Aires Mateus en Leiria y compara lenguaje técnico y descripción poética.",
+          "mini_headline": "Palabras que dan forma a la arquitectura con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg"
+                "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+                "cap": "© Ulises (@ulises.studio)"
               },
               {
                 "t": "p",
-                "x": "En un mundo en el que la AI ajusta el diseño hasta un nivel mecánico, resurge el interés por las fuentes manuscritas gracias a proyectos como la escritura de Microsoft inspirada en Miguel Ángel (Michelangelo-inspired) y la reciente ampliación de la clásica familia tipográfica Inkwell de Monotype. Creative Bloq habló con Jordan Bell, Senior Type Designer de Monotype, que trabajó en Inkwell durante más de una década."
+                "x": "Con el desarrollo de la inteligencia artificial generativa, el diálogo centenario entre escritura y arquitectura adquiere una nueva dimensión. En un estudio de 2025, Emel Cantürk Akyildiz examinó cómo 28 estudiantes de arquitectura usaban herramientas de generación de imágenes y encontró dificultades ligadas a un vocabulario técnico limitado, mientras que los prompts estructurados con más precisión daban resultados más satisfactorios."
               },
               {
                 "t": "p",
-                "x": "«Hemos pasado años haciendo las interfaces “más limpias”, las identidades más simples y el contenido más coherente. El problema de hacerlo todo seguro es que todo empieza a parecerse», dice Bell. En Inkwell, los nuevos diseños Formal y Chancery usan caracteres alternativos para introducir parte de la variación natural de la escritura a mano."
+                "x": "Un pequeño experimento usó la House in Leiria de Aires Mateus, con tres prompts que generaron imágenes exteriores del mismo edificio sin nombrar el proyecto ni a sus arquitectos: descripción básica, narrativa y terminología técnica."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/RNWCPo9tUtXPWtyJZA87gA-1200-80.png",
-                "cap": "Ampliación de la familia tipográfica Monotype Inkwell (Imagen: Monotype)"
+                "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+                "cap": "Imagen creada en Magnific. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "Sobre la AI, Bell señala que LLMs como Claude se usan para convertir la letra de alguien en una fuente digital: «En lugar de sustituir la escritura a mano, la AI puede darle nuevas aplicaciones». Le interesa más que la AI ayude en la investigación, los procesos repetitivos y la ingeniería de fuentes, manteniendo la autoría del trabajo creativo. «Poder producir más no es necesariamente lo mismo que producir algo mejor»."
+                "x": "El prompt narrativo produjo la imagen que más se alejaba del original, mientras que el técnico produjo la que más se le parecía. Términos como prisma, hastial, cumbrera, envolvente del edificio y sustracción volumétrica ayudan a establecer relaciones geométricas. El vocabulario técnico ayuda a guiar la representación, mientras que el lenguaje descriptivo básico o poético puede desviarla."
+              },
+              {
+                "t": "img",
+                "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+                "cap": "Imagen creada en Magnific. © Camilla Ghisleni"
               },
               {
                 "t": "p",
-                "x": "También advierte que poner una fuente manuscrita en el envase no hace que una marca sea automáticamente más humana o auténtica."
+                "x": "Por tanto, la inteligencia artificial no sustituye el conocimiento arquitectónico; refuerza su importancia."
               }
             ]
           }

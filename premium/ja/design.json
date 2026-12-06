@@ -15274,6 +15274,169 @@
           "x": "企業はモデルのライセンスを取得し、自社データでファインチューニングできる。ユーザーは無料で試せ、開発者はAPIとドキュメントを利用できる。"
         }
       ]
+    },
+    "design/ideogram-illustrator-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Illustratorを離れずに、編集可能なベクターの生成、画像のSVG変換、画像の作成と編集ができる。結果はアートボードに直接置かれ、ベクターは編集可能なパスとして届く。Adobe Exchangeで無料で提供され、対応はIllustrator 2022以降、macOSとWindowsだ。生成にはIdeogramのクレジットを使う。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+          "cap": "アートボードに編集可能なベクターのグッズアイコンとガチョウのエンブレムが並び、IdeogramパネルがGenerate Vectorで開いたIllustrator"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Generate VectorはIdeogram Vectorを動かし、ピクセルではなくSVGを返す。そのためアイコンやロゴ、エンブレムは、色や形を変えられるシェイプとして届く。Vectorizerはアートボード上で選択した画像をSVGに変換し、Simple、Detailed、Autoのレベルを選べる。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+          "cap": "Detailedレベルでベクター化した円形のBLACK VEINツアーパッチ"
+        },
+        {
+          "t": "p",
+          "x": "画像生成ではIdeogram 4.5を含め好きなモデルを選べる。Precise Editは、変えたい細部を一文で説明するとそこだけを変え、書体や質感、レイアウトは元のまま保つ。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+          "cap": "Precise Edit後の同じBlack Veinツアーポスター。日付はSAT OCT 20に変わった"
+        },
+        {
+          "t": "p",
+          "x": "プラグインはAdobe Exchangeから無料でインストールできる。生成、編集、ベクター化には、サインイン時に選んだIdeogramワークスペースのクレジットを使う。APIキーは不要だ。"
+        }
+      ]
+    },
+    "design/comfy-agent-desktop-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "2026年12月4日（現地時間）- Comfy Orgは、ComfyUIの中で対話しながらワークフローを作るAIエージェント「Comfy Agent」が、デスクトップアプリ「Comfy Desktop」のローカルのComfyUIでも使えるようになったこと発表しました。"
+        },
+        {
+          "t": "p",
+          "x": "Comfy Agentは、作りたいものをチャットで伝えると、ComfyUIのキャンバス上でワークフローの構築・実行・修正までを行うAIエージェントです。2026年10月にComfy Cloud向けにベータバージョンとして公開されていました。"
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
+        },
+        {
+          "t": "p",
+          "x": "ローカル環境でいちばん大きな違いは、欲しいノードを伝えるだけで、エージェントがコードを書いてインストールし、ワークフローに組み込めることです。さらに、PCのGPUとVRAM、インストール済みのモデルとカスタムノードを読み取ってハードウェアに合うワークフローを組み、足りないモデルはファイル名を示してダウンロードを提案します。作業のやり方は「スキル」として保存し、使い回せます。"
+        },
+        {
+          "t": "p",
+          "x": "あわせて、最大5つのワークフローの並行作業、実行前のクレジットの見積もり、エラーを1クリックでエージェントに渡す機能なども追加されました。"
+        },
+        {
+          "t": "p",
+          "x": "ワークフローをローカルのGPUで動かすこと自体は無料ですが、Comfy Agentの言語モデルはComfyのオンラインサービスを通してAPIで動くため、ローカル環境でもComfy Creditsを消費します。"
+        }
+      ]
+    },
+    "design/purple-dashboard-slop-lint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
+        },
+        {
+          "t": "p",
+          "x": "モデルにダッシュボードを作らせると、毎回同じページが返ってくる。インディゴのボタン、グラスモーフィズムのカード、点滅するLIVEバッジ、そして// SYSTEM STATUS: OPTIMALと書かれた等幅フォントのアイブロウだ。出力がおかしいのは、モデルがCSSを苦手としているからではない。視覚要素がユーザーの行動を促すかどうかを確かめる仕組みが、ワークフローのどこにもないからだ。"
+        },
+        {
+          "t": "p",
+          "x": "モデルは最も確率の高い次のトークンを予測する。制約がなければ、最も確率の高いUIはあらゆるTailwindチュートリアルとDribbbleのショットの統計的な平均になる。紫のグラデーション、角丸カード、Inter、三列の機能グリッドだ。効く手段は二つある。問題のパターンを名指しするシステムプロンプトで生成を縛ること、そして自動チェックでレビューを縛ることだ。"
+        },
+        {
+          "t": "p",
+          "x": "motivated-moveテストは、センスをチェックリストに変える。あらゆる視覚的装飾は、ユーザーの位置把握を助けるか、状態の変化を伝えるか、優先すべき操作へ注意を導かなければならない。文字列リテラルを走査する小さなregexのlintが、コピーに紛れ込んだ文脈の漏れを捕まえる。これはpre-pushフックとしてCIに組み込む。決して変わらない状態に付いたバッジは装飾にすぎない。デザイントークンは、インディゴからバイオレットへのグラデーション（#6366f1 → #8b5cf6）を完全に取り除く。"
+        },
+        {
+          "t": "p",
+          "x": "プロンプトだけの抑制は、会話が長くなるにつれて平均へと戻っていく。だからデザインルールを再注入するか、機能ごとに新しいセッションを始める。ルールの一覧は一画面に収める。短く断定的なルールほど守られる。"
+        }
+      ]
+    },
+    "design/archdaily-textual-prompts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+          "cap": "© Ulises (@ulises.studio)"
+        },
+        {
+          "t": "p",
+          "x": "生成型人工知能の発展により、何世紀にもわたる文章と建築の対話は新たな次元を迎えている。Emel Cantürk Akyildizは2025年の研究で、建築学生28人が画像生成ツールをどう使ったかを調べた。限られた専門語彙に起因する難しさが見られた一方、より精密に構造化したプロンプトほど満足度の高い結果を生んだ。"
+        },
+        {
+          "t": "p",
+          "x": "小さな実験ではAires MateusのHouse in Leiriaを用い、プロジェクト名や建築家名を伏せたまま、三つのプロンプトで同じ建物の外観画像を生成した。基本的な描写、物語、専門用語である。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+          "cap": "Magnificで作成した画像。© Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "物語的なプロンプトは原作から最もかけ離れた画像を生み、技術的なプロンプトは最も近い画像を生んだ。プリズム、切妻、棟、建物外皮、ボリュームの減算といった用語は、幾何学的な関係を定めるのに役立つ。専門語彙は表現を導く助けになり、基本的な描写や詩的な言葉は表現の向きを変えうる。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+          "cap": "Magnificで作成した画像。© Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "つまり人工知能は建築の知識に取って代わるのではなく、その重要性を強めるのである。"
+        }
+      ]
+    },
+    "design/rgb-mocap-toyxyz-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "toyxyz氏による、通常のカメラで撮影した動画から人の動きを3Dアニメーション化する、Windows向けの無料モーションキャプチャアプリ「RGB MoCap」。スーツやマーカーを使わずに、1本または複数の動画から体の動きを推定できる。ExMR・FlowHMR・GVHMRといった研究機関が公開しているAIモデルを切り替えて利用でき、クラウドのサービスとは異なり、動画を外部に送ることなく処理することが可能だ。"
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+          "cap": "RGB MoCapの画面。左に元の動画、中央の3Dビューポートに推定した体のメッシュ、下のタイムラインに左右の足の接地（Lock）の区間が表示されています"
+        },
+        {
+          "t": "p",
+          "x": "床に着いている足が滑るフットスライドは、「Motion Correction」でAIの推定をやり直すことなく抑えられる。Mixamo形式のFBX、VRM、PMXのキャラクターに最大8体までリターゲットでき、AIモデル「MAMMA」では複数の固定カメラの動画から最大8人までの動きを推定できる。"
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+        },
+        {
+          "t": "p",
+          "x": "専用アドオン「RGB MoCap Bone Stream」でBlender 4.5以降へリアルタイムに送信し、最大36,000フレームまでベイク可能。Unreal Engine向けプラグイン「RGB MoCap Connect」ではLive Linkを通じてMannyやQuinn、MetaHumanに体と表情を送れる。"
+        },
+        {
+          "t": "p",
+          "x": "動作には64bitのWindows、対応するNVIDIA製のGPUとドライバー、OpenGL 4.3が必要。アプリ本体はMITライセンスで無料だが、AIモデルや体型モデルにはそれぞれの配布元の条件が適用されるため、商用で使う前にモデルごとの条件を確認する必要がある。"
+        }
+      ]
     }
   }
 }

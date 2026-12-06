@@ -1,101 +1,102 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "movies",
+  "selection_mode": "curator (user deferred)",
   "items": [
     {
-      "rank": 1,
-      "title": "AI video can now reframe reality, making it harder than ever to tell what's real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "published_iso": "2026-12-04T12:00:00+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200",
-      "excerpt": "Explainer on a new class of tools (World Labs, Higgsfield angle control, Seedance, Gaussian splats) that let creators re-shoot captured footage from new camera angles after the fact, turning video into a semi-synthetic, re-framable medium.",
       "tool": "Movies",
+      "category": "movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "Post-hoc camera re-angling (World Labs, Higgsfield, Seedance, splats) changes how footage is shot and covered; assigned to movies by the orchestrator."
+      "title": "AudioVisual Translators Europe Says AI Translations Should Not Qualify for Copyright",
+      "url": "https://slator.com/avte-opposes-ai-translation-copyright/",
+      "source": "Slator",
+      "published_iso": "2026-12-04T08:45:14+00:00",
+      "og_image": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+      "excerpt": "AudioVisual Translators Europe (AVTE), the federation of subtitlers and dubbing translators, argues AI-generated translations should not qualify for copyright protection. The position bears on how film and TV localization credits and rights are handled as AI subtitling spreads. Body mostly paywalled; fetched via r.jina.ai.",
+      "rationale": "New formal position from the European subtitling/dubbing federation on copyright for AI translations; directly affects localization credits and rights."
     },
     {
-      "rank": 2,
-      "title": "Emmay Entertainment Teams With Dashverse On AI-Powered Film & TV Slate",
-      "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
-      "source": "Deadline",
-      "published_iso": "2026-12-03T06:00:00+00:00",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg?w=1024",
-      "excerpt": "'Rocket Boys' producer Emmay and AI company Dashverse will develop a slate of hybrid features and series made with Dashverse's AI filmmaking agent Manto; first up is AI-produced anime-style sci-fi series 'Ascendance', targeting summer 2027.",
       "tool": "Movies",
+      "category": "movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "rationale": "An established producer commits a slate to an AI filmmaking agent (Manto), with a named first series and a date; a new deal that has not run before."
+      "title": "Hudson AI Unveils Next-Generation Dubbing Platform With AI Quality Checks and Corrections",
+      "url": "https://www.mk.co.kr/en/it/12222548",
+      "source": "Maeil Business (MK)",
+      "published_iso": "2026-12-01T11:03:57+09:00",
+      "og_image": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_R.png",
+      "excerpt": "Korean media-audio AI firm Hudson AI previewed a next-generation dubbing platform with automatic AI quality checks and corrections at ATF 2026 in Singapore. OFF-LIST; the dubbing/TTS angle is saturated, so the QC and correction layer is the only new element.",
+      "rationale": "Concrete tool release: automated QC and correction layer for AI dubbing, which is new for post/localization workflows."
     },
     {
-      "rank": 3,
-      "title": "Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
-      "source": "The Hollywood Reporter",
-      "published_iso": "2026-12-02T15:37:19+00:00",
-      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1",
-      "excerpt": "Ahead of its Dec. 4 LA theatrical run, the director of all-AI-image feature 'Gods Don't Give Gifts' discusses the film's making, release plan and backlash, calling himself an 'inadvertent provocateur'.",
       "tool": "Movies",
-      "accent": "#7928ca",
-      "motif": "frame",
-      "rationale": "Follow-up with a new concrete event: the first fully AI feature opens a theatrical run in LA on Dec 4, after the Academy ineligibility ruling."
-    },
-    {
-      "rank": 4,
-      "title": "\"누구나 창작자\"…부산국제AI영화제가 보여준 가능성",
-      "url": "https://www.yna.co.kr/view/AKR20261204066600051",
-      "source": "Yonhap News",
-      "published_iso": "2026-12-05T07:01:00+09:00",
-      "og_image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204066600051_01_i_P4.jpg",
-      "excerpt": "Yonhap recap of the Busan International AI Film Festival: amateur and first-time creators made films with generative AI, showing how AI tools lower the barrier to filmmaking.",
-      "tool": "Movies",
+      "category": "movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "Korean coverage of the Busan International AI Film Festival, where first-time creators made films with generative AI. It is a different event from the Busan International Short Film Festival's AI category (11-23)."
+      "title": "AI로 구한말 전주 부활…방미통위, AI활용 지역방송 작품들 시상",
+      "url": "https://www.yna.co.kr/view/AKR20261204104400017",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-04T15:09:00+09:00",
+      "og_image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+      "excerpt": "방송미디어통신위원회가 지역방송사들이 AI를 활용해 음식·문화·음악공연·역사 등을 소재로 제작한 프로그램 8편을 선보이고 시상했다. AI로 구한말 전주를 되살린 작품 등이 포함됐다.",
+      "rationale": "Regulator-backed showcase of eight AI-made regional broadcast programs; concrete Korean production use cases rather than strategy talk."
     },
     {
-      "rank": 5,
-      "title": "Capture a scene from any angle.",
-      "url": "https://www.youtube.com/watch?v=ojEdZQLk61w",
-      "source": "Runway (YouTube)",
-      "published_iso": "2026-12-02T07:19:20-08:00",
-      "og_image": "https://i.ytimg.com/vi/ojEdZQLk61w/maxresdefault.jpg",
-      "excerpt": "Runway demo showing how its App Studio captures a generated or filmed scene from any camera angle.",
       "tool": "Movies",
+      "category": "movies",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "Runway's own demo of its App Studio any-angle capture, a vendor feature you can use now. The Verge explainer (World Labs, Higgsfield, Seedance) does not name Runway, so this is a different product release on a related theme."
+      "title": "Disney Fans Call Out Alleged AI Use in Hallmark's Disney World Movie",
+      "url": "https://insidethemagic.net/2026/12/disney-fans-call-out-alleged-ai-use-in-hallmars-disney-world-movie-el1/",
+      "source": "Inside the Magic",
+      "published_iso": "2026-12-03T12:26:50+00:00",
+      "og_image": "https://insidethemagic.net/wp-content/uploads/2026/11/hallmark-disney-movie-el1.jpg",
+      "excerpt": "Viewers allege the storybook opening of Hallmark's first Disney World movie, 'Holiday Ever After', was AI-generated. OFF-LIST and allegation-only (no studio confirmation); fits the 'AI title/key-art backlash' keyword, weak.",
+      "rationale": "Audience backlash over alleged AI title art on a new film (assigned to movies by orchestrator); copy must frame it as an unconfirmed fan allegation."
+    },
+    {
+      "tool": "Movies",
+      "category": "movies",
+      "accent": "#7928ca",
+      "motif": "frame",
+      "title": "AI opens new creative possibilities for filmmakers",
+      "url": "https://www.koreatimes.co.kr/business/20261202/ai-opens-new-creative-possibilities-for-filmmakers",
+      "source": "The Korea Times",
+      "published_iso": "2026-12-01T22:00:09.000Z",
+      "og_image": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png",
+      "excerpt": "When Hwang Se-jun asked an AI model to play the piano for his animated short, there were details it just couldn't get right. The Korea Times looks at how Korean filmmakers are folding generative tools into shorts and what still needs a human hand.",
+      "rationale": "Replacement for the GoShort advertorial: editorial (non-sponsored) reporting on how named Korean filmmakers use generative tools in shorts and where they still fail; practitioner-level, distinct from the 12-01 JAFF microdrama exec panel."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": {
+      "https://slator.com/avte-opposes-ai-translation-copyright/": {
         "verdict": "new",
-        "nearest": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
+        "nearest": "https://slator.com/france-stops-ai-dubbing-subtitling-funding/",
         "new_action": ""
       },
-      "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/": {
+      "https://www.mk.co.kr/en/it/12222548": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.aitimes.kr/news/articleView.html?idxno=42794",
         "new_action": ""
       },
-      "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
-        "new_action": "Theatrical release: 'Gods Don't Give Gifts' opens a Dec. 4 LA theatrical run (earlier cards: Academy ineligibility ruling 11-24, producer response 11-30)."
-      },
-      "https://www.yna.co.kr/view/AKR20261204066600051": {
+      "https://www.yna.co.kr/view/AKR20261204104400017": {
         "verdict": "new",
-        "nearest": "http://www.indifocus.kr/84113",
+        "nearest": "https://www.news1.kr/local/gwangju-jeonnam/6359050",
         "new_action": ""
       },
-      "https://www.youtube.com/watch?v=ojEdZQLk61w": {
+      "https://insidethemagic.net/2026/12/disney-fans-call-out-alleged-ai-use-in-hallmars-disney-world-movie-el1/": {
         "verdict": "new",
-        "nearest": "https://www.youtube.com/watch?v=V7YAhthJCh0",
+        "nearest": "https://www.tvline.com/2305320/hallmark-fans-furious-ai-christmas-movie-adopting-st-nick/",
+        "new_action": ""
+      },
+      "https://www.koreatimes.co.kr/business/20261202/ai-opens-new-creative-possibilities-for-filmmakers": {
+        "verdict": "new",
+        "nearest": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
         "new_action": ""
       }
     },
-    "note": "Replaced the Curious Refuge 'Project Genie' video (#15) after the orchestrator's cross-section scan: Genie 4 was carded by games on 11-20 (genie4-ultra-rollout), and a tutorial adds no new action. Replacement: #14 Runway App Studio any-angle demo. Its history_match (the 11-18 Runway MCP short-film video) is a different Runway feature. It also differs from the Verge pick, which is a multi-vendor explainer that does not name Runway. Other drops: #12 Variety 'Sikkal' Filmathon win (likely-repeat of the 11-25 Variety Filmathon card); #3 Deadline Screenburn 600 writers (follows the 11-14 launch, only a usage number, not a new release); #5 Val Kilmer clip (follows 09-14, small update); #2 CG Channel Cinema 4D 2027.1 (wraps Maxon Plus, which design carded 11-24); #13 Seedance 3.0 (rumour); #9 Yonhap interview (same Busan AI Film Festival cluster as #8); #7 THR 'Phony' essay (commentary, same theme as #1); #10 Korea Times and #11 Motionographer (evergreen features and opinion). Outlets: Verge, Deadline, THR, Yonhap, Runway/YouTube (5 distinct)."
+    "note": "REPLACEMENT round: removed #7 GoShort/AHHA Project BEYOND (StreetInsider/GetNews) — enrichment fetch confirmed it is a paid press release (advertorial). Backfilled with #3 Korea Times feature (history_match 'related' to 12-01 Variety JAFF 'human hands' card, but that was an MNC/CapCut exec panel on microdramas; this is a separate Korea Times report on individual Korean short-film makers' generative workflows — different outlet, event and subjects). Remaining pool rejected for replacement: #8 Ozzy Fox (likely-repeat of 11-15 CNET Animaj card); #5 Broadcast Screenburn (follow-up to 11-14 launch, only user count + funding plans = business noise); #4 Seedance 3.0 (unconfirmed rumour); #2 방미통위 ATF investment push (investment promotion / business noise); #10 Lotte Culture Works (studio-strategy/business competition piece, no verified concrete system). Earlier drops stand. Final outlets: Slator, MK, 연합뉴스, Inside the Magic, Korea Times (5 distinct). Cross-section: curator cannot grep published_urls.json across sections; orchestrator archive scan should confirm the Korea Times URL is unused elsewhere."
   }
 }

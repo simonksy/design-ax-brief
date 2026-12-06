@@ -14305,6 +14305,132 @@
           "x": "El estudio sigue usando AI para el código del motor y la corrección de errores, pero mantiene una \"regla firme\": \"Un humano es responsable de cada pieza de contenido del juego\"."
         }
       ]
+    },
+    "games/tabletop-sim-zero-ai-assets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En enero, Berserk Games anunció Tabletop Simulator 2.0, que sustituye la interfaz por menús más modernos y personalizables, añade un nuevo editor de objetos, admite 16 jugadores, mejora el soporte de VR y renueva el motor de físicas. La semana pasada la actualización salió en beta pública, y los foros de discusión de Steam están llenos de acusaciones de que se creó con IA."
+        },
+        {
+          "t": "p",
+          "x": "El creador de Tabletop Simulator, Jason Henry (Knils), respondió en Reddit: \"Tabletop simulator tiene cero recursos de IA, dentro o fuera del juego. Por eso no verás un aviso de uso de IA en nuestra página de la tienda de Steam. Todo lo que ves, tocas y con lo que juegas lo hicieron manos humanas con talento\"."
+        },
+        {
+          "t": "p",
+          "x": "La actualización 2.0 sí facilita el \"AI-powered modding\" (modding impulsado por IA): mediante la integración de CLI y MCP, los usuarios pueden \"conectar su propio asistente de IA al juego\" para buscar herramientas, automatizar tareas tediosas y crear mods."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+          "cap": "Un gif animado que muestra en funcionamiento los menús ajustables de Tabletop Simulator."
+        },
+        {
+          "t": "p",
+          "x": "Knils se refiere específicamente a \"recursos de IA\", lo que deja abierta la posibilidad de que se usaran herramientas de programación con IA; numerosos comentarios en Steam llaman a la actualización \"vibecoded slop\" o \"LLM slop\". PC Gamer ha preguntado a Berserk Games por su postura sobre las herramientas de programación con IA. Aún no hay fecha de lanzamiento final para la actualización 2.0."
+        }
+      ]
+    },
+    "games/fortnite-infinite-ai-skins": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+        },
+        {
+          "t": "p",
+          "x": "Fortnite Infinite debutó tras el concierto de Drake dentro del juego, y su primer lote de skins nuevas parece sacado de las imitaciones generadas con IA (AI-generated) de los anuncios móviles baratos, hasta una imitación de Leon Kennedy con pinta de IA (AI-looking). La usuaria de Twitter @IsabelleShocc describió las dos skins principales como \"Gemini y Claude\"."
+        },
+        {
+          "t": "p",
+          "x": "Epic no ha confirmado si estas skins concretas se hicieron con IA, pero a principios de este año confirmó que usa herramientas generativas para diseñar personajes, skins y escenarios. Fortnite ya usó estas herramientas para dar vida a James Earl Jones como Darth Vader y para skins personalizadas generadas con IA (AI-generated) en UEFN, y la IA se está integrando directamente en Unreal Engine 6."
+        },
+        {
+          "t": "p",
+          "x": "La nueva skin de Thor tiene un rostro fotorrealista casi idéntico al de Chris Hemsworth, pero un pelo plano y clásico de Fortnite. En Reddit, los jugadores temen que Fortnite pierda su identidad: \"Este Battle Pass es HORRENDOUS (horrendo)\", dijo u/mahogakko. \"Todas las skins 'realistas' se ven fatal\"."
+        }
+      ]
+    },
+    "games/gamerant-ai-tool-writer-cuts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+        },
+        {
+          "t": "p",
+          "x": "El sitio, propiedad de Valnet (Valnet-owned), ha establecido nuevos mínimos de artículos y una nueva estructura de pago, y ha lanzado una herramienta de IA que sugiere ideas de noticias y enfoques editoriales. En noviembre llegaron cambios de gran alcance a Game Rant, entre ellos un nuevo sistema editorial interno impulsado por IA (AI-powered) capaz de idear, prerrellenar y editar artículos."
+        },
+        {
+          "t": "p",
+          "x": "En una reunión general celebrada el 16 de noviembre y dirigida por William Harris y Rony Arzoumanian, de Valnet, se informó a los colaboradores de una tarifa base de $1,250 al mes más $3 por cada 1,000 sesiones, y de un estándar de 90 artículos autopublicados al mes: unos $13.89 por artículo antes de bonificaciones. Un asistente calificó los cambios de \"una enorme, por así decirlo, bofetada\"; un excolaborador dijo: \"Es el triple de trabajo por algo así como el 25% de lo que me pagaban antes\"."
+        }
+      ]
+    },
+    "games/agf-babechat-zenit-ai-chat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Uno de los cambios más visibles este año en los eventos de videojuegos y subcultura de Corea es el auge de los servicios de chatbots de IA. Después de que Crack llamara la atención en G-STAR 2026, en AGF 2026 recibieron juntos al público BabeChat, que montó stand por 2 años consecutivos, y Zenit, conocido por el meme \"ahí revienta y te mueres\"."
+        },
+        {
+          "t": "p",
+          "x": "Sobre por qué los chatbots de IA se suman a los eventos de subcultura, ambas empresas respondieron al unísono que \"el chat con IA también puede verse ya como parte de los videojuegos\". Si el videojuego es un entretenimiento integral que combina música, gráficos, historia y experiencia, explican, el chat con IA ya no es muy distinto."
+        },
+        {
+          "t": "p",
+          "x": "De hecho, BabeChat, además de su chat de estilo novela visual y los productos de su propia IP, llamó la atención en esta edición con personajes de chica conejita inspirados en la revista masculina Maxim. Zenit, que acudió por primera vez a AGF este año, también atrajo a muchos visitantes con música y productos basados en su propia IP."
+        },
+        {
+          "t": "p",
+          "x": "Recogemos en fotos el ambiente de los dos stands de chatbots de IA, que ya han entrado de lleno en el terreno de los videojuegos."
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+        }
+      ]
+    },
+    "games/activision-qa-union-ai-contract": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "Crédito de la imagen: Activision"
+        },
+        {
+          "t": "p",
+          "x": "Los trabajadores sindicados de QA de Activision, creadora de Call of Duty, han votado a favor de ratificar su primer convenio sindical tras dos años de negociaciones. El convenio colectivo se aplicará a más de 260 probadores de control de calidad y garantiza subidas salariales y límites a las horas extra obligatorias."
+        },
+        {
+          "t": "p",
+          "x": "Completan el convenio las protecciones frente a sanciones sin causa justificada, procedimientos formales de reclamación, derechos de readmisión en caso de despidos y \"salvaguardas frente a implantaciones unilaterales de IA en el lugar de trabajo\", según detalló en un comunicado la Communications Workers of America (CWA). \"Cuando las negociaciones se estancaron, los trabajadores votaron de forma abrumadora a favor de autorizar una huelga. Ahora que han asegurado un convenio, la huelga se ha evitado\", escribió el sindicato."
+        },
+        {
+          "t": "p",
+          "x": "Los probadores se sindicaron en 2024 como Activision Quality Assurance United-CWA, con unos 600 miembros al formarse. \"Durante demasiado tiempo, los trabajadores de QA han sido tratados como algo secundario en una industria que depende de nuestro trabajo para tener éxito\", afirmó Emily Danko, miembro del comité negociador y probadora funcional de QA."
+        },
+        {
+          "t": "p",
+          "x": "Sindicatos afiliados a CWA (CWA-affiliated) han ratificado convenios en toda la división de videojuegos de Microsoft, incluidos Blizzard, ZeniMax y Raven Software, mientras Microsoft despide a un total de 3200 empleados en varias rondas de recortes."
+        }
+      ]
     }
   }
 }

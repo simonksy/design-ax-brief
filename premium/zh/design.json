@@ -14888,6 +14888,169 @@
           "x": "企业可以获得该模型的授权，并用自有数据进行微调。用户可以免费试用，开发者可以访问API和文档。"
         }
       ]
+    },
+    "design/ideogram-illustrator-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "无需离开Illustrator，就能生成可编辑的矢量图、将图像转换为SVG，以及创建和编辑图像。结果直接落在画板上，矢量以可编辑的路径呈现。插件在Adobe Exchange免费提供，支持Illustrator 2022及更高版本，适用于macOS和Windows。生成会消耗你的Ideogram点数。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+          "cap": "Illustrator画板上是可编辑的矢量周边图标和一枚鹅形徽章，Ideogram面板打开在Generate Vector"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Generate Vector运行Ideogram Vector，返回的是SVG而非像素，因此图标、标志和徽章都以可重新着色、重新塑形的形状呈现。Vectorizer可将画板上选中的图像转换为SVG，可选Simple、Detailed或Auto级别。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+          "cap": "以Detailed级别矢量化的圆形BLACK VEIN巡演布贴"
+        },
+        {
+          "t": "p",
+          "x": "图像生成可以选择包括Ideogram 4.5在内的任意模型；Precise Edit只需用一句话描述要改的细节，就能只改动这一处，字体、质感和版式保持原样。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+          "cap": "经过Precise Edit后的同一张Black Vein巡演海报，日期已改为SAT OCT 20"
+        },
+        {
+          "t": "p",
+          "x": "插件可从Adobe Exchange免费安装；生成、编辑和矢量化会消耗你登录时所选Ideogram工作区的点数。不需要API密钥。"
+        }
+      ]
+    },
+    "design/comfy-agent-desktop-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "2026年12月4日（当地时间）- Comfy Org宣布，在ComfyUI中通过对话构建工作流的AI智能体“Comfy Agent”，现在也可以在桌面应用“Comfy Desktop”的本地ComfyUI中使用。"
+        },
+        {
+          "t": "p",
+          "x": "Comfy Agent是一款AI智能体，只要在聊天中说明想做什么，它就会在ComfyUI画布上完成工作流的构建、运行和修改。它曾于2026年10月以测试版形式面向Comfy Cloud发布。"
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
+        },
+        {
+          "t": "p",
+          "x": "本地环境最大的不同在于，只需说出想要的节点，智能体就会编写代码、完成安装并把它接入工作流。此外，它还会读取PC的GPU和VRAM、已安装的模型和自定义节点，搭建适合硬件的工作流；缺少的模型会列出文件名并建议下载。工作方法可以保存为“技能”反复使用。"
+        },
+        {
+          "t": "p",
+          "x": "同时新增的功能还包括最多5个工作流并行处理、运行前的点数估算，以及只需1次点击就能把错误交给智能体等。"
+        },
+        {
+          "t": "p",
+          "x": "在本地GPU上运行工作流本身是免费的，但Comfy Agent的语言模型要经由Comfy的在线服务通过API运行，因此即使在本地环境也会消耗Comfy Credits。"
+        }
+      ]
+    },
+    "design/purple-dashboard-slop-lint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
+        },
+        {
+          "t": "p",
+          "x": "让模型做一个仪表盘，得到的总是同一个页面：靛蓝按钮、玻璃拟态卡片、闪烁的LIVE徽章，以及写着// SYSTEM STATUS: OPTIMAL的等宽字体眉标。输出出错并不是因为模型不擅长CSS，而是因为工作流中没有任何环节去检查某个视觉元素是否在推动用户行动。"
+        },
+        {
+          "t": "p",
+          "x": "模型预测的是概率最高的下一个token；不加约束时，概率最高的UI就是所有Tailwind教程和Dribbble作品的统计平均：紫色渐变、圆角卡片、Inter字体、三栏功能网格。有效的抓手有两个：用点名这些坏味道的系统提示词约束生成，用自动化检查约束评审。"
+        },
+        {
+          "t": "p",
+          "x": "motivated-move测试把品味变成一份清单：每个视觉点缀都必须帮助用户定位、传达状态变化，或把注意力引向优先操作。一个扫描字符串字面量的小型regex lint能抓出文案中泄漏的上下文，并以pre-push钩子接入CI。挂在永不变化的状态上的徽章只是装饰。设计令牌则彻底去掉从靛蓝到紫罗兰的渐变（#6366f1 → #8b5cf6）。"
+        },
+        {
+          "t": "p",
+          "x": "仅靠提示词压制，会随着对话变长而逐渐滑回平均值，所以要重新注入设计规则，或为每个功能开启新会话。规则清单控制在一屏之内：简短而绝对的规则才会被遵守。"
+        }
+      ]
+    },
+    "design/archdaily-textual-prompts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+          "cap": "© Ulises (@ulises.studio)"
+        },
+        {
+          "t": "p",
+          "x": "随着生成式人工智能的发展，写作与建筑之间延续数百年的对话有了新的维度。Emel Cantürk Akyildiz在2025年的一项研究中考察了28名建筑系学生如何使用图像生成工具，发现他们的困难与有限的专业词汇有关，而结构更精确的提示词能产生更令人满意的结果。"
+        },
+        {
+          "t": "p",
+          "x": "一个小实验选用了Aires Mateus设计的House in Leiria，在不提及项目名称和建筑师的前提下，用三条提示词生成同一栋建筑的外观图像：基本描述、叙事和专业术语。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+          "cap": "图像由Magnific生成。© Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "叙事式提示词生成的图像与原作差异最大，而技术性提示词生成的图像与原作最为接近。棱柱、山墙、屋脊、建筑表皮、体量削减等术语有助于确立几何关系。专业词汇有助于引导表现，而基本描述或诗意语言则可能使表现偏离方向。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+          "cap": "图像由Magnific生成。© Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "因此，人工智能并不会取代建筑知识，反而会强化其重要性。"
+        }
+      ]
+    },
+    "design/rgb-mocap-toyxyz-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "RGB MoCap是toyxyz开发的Windows免费动作捕捉应用，可将普通相机拍摄的视频中的人物动作转为3D动画。无需动捕服或标记点，即可从1段或多段视频中估算身体动作。用户可切换使用ExMR、FlowHMR、GVHMR等研究机构公开的AI模型，与云服务不同，视频无需发送到外部即可处理。"
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+          "cap": "RGB MoCap界面。左侧为原始视频，中间的3D视口显示估算出的身体网格，下方时间轴显示左右脚着地（Lock）的区间"
+        },
+        {
+          "t": "p",
+          "x": "着地的脚发生滑动的“脚滑”问题，可通过“Motion Correction”在不重新进行AI估算的情况下加以抑制。最多可重定向到8个Mixamo格式的FBX、VRM、PMX角色；AI模型“MAMMA”可从多台固定相机的视频中估算最多8人的动作。"
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+        },
+        {
+          "t": "p",
+          "x": "通过专用插件“RGB MoCap Bone Stream”可实时传送到Blender 4.5及以上版本，最多可烘焙36,000帧。面向Unreal Engine的插件“RGB MoCap Connect”可通过Live Link将身体和表情传送给Manny、Quinn和MetaHuman。"
+        },
+        {
+          "t": "p",
+          "x": "运行需要64bit Windows、受支持的NVIDIA GPU及驱动程序，以及OpenGL 4.3。应用本体基于MIT许可证免费提供，但AI模型和体型模型分别适用各自发布方的条款，商用前需逐一确认各模型的条款。"
+        }
+      ]
     }
   }
 }

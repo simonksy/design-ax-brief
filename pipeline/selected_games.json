@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "games",
   "picks": [
     {
-      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
-      "title": "Activision QA union secures 'guardrails on unilateral AI implementations' in first contract",
-      "source": "Rock Paper Shotgun",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
+      "title": "Shadowverse: Worlds Beyond players top the ladder using an in-development card-game AI; Cygames weighing response",
+      "source": "AUTOMATON",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "New concrete event: first ratified CWA contract at Activision writes AI-implementation guardrails into a labour agreement — a precedent for how studios can roll out AI tools.",
-      "published_iso": "2026-12-03T16:59:50+00:00",
-      "og_image": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "excerpt": "Unionised Activision QA workers ratified their first CWA contract after two years, winning pay rises, crunch limits and guardrails on unilateral AI implementations."
+      "rationale": "New incident: AI-assisted players repeatedly took #1 rating in a live ranked CCG and the publisher is now drafting countermeasures — AI play in competitive ladders becomes a live-ops policy problem.",
+      "published_iso": "2026-12-06T10:00:47+00:00",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+      "excerpt": "Players using a card-game AI still under development took the #1 rating spot in Shadowverse: Worlds Beyond one after another, sparking debate over AI use in ranked play; Cygames says it is verifying the facts and discussing countermeasures."
     },
     {
-      "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
-      "title": "Steam's AI slop problem is up 500 percent, even if nobody's playing",
-      "source": "Kotaku",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "title": "Tabletop Simulator creator declares 'zero AI assets' after 2.0 update arouses community suspicion",
+      "source": "PC Gamer",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "New SteamDB/Alinea data: 12,573 gen-AI disclosures among ~29,846 2026 releases and 83% of launches never passing 10 CCU — hard numbers on the discoverability squeeze.",
-      "published_iso": "2026-12-02T07:30:00Z",
-      "og_image": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-      "excerpt": "SteamDB lists 5,820 new games last month and 12,573 AI-disclosure filings out of ~29,846 releases in 2026; Alinea finds 83% of 11,127 launches never passed 10 concurrent players."
+      "rationale": "New event: a major 2.0 release hit by AI-art accusations and an explicit 'zero AI assets' statement from the developer — how studios now have to pre-empt AI suspicion around art updates.",
+      "published_iso": "2026-12-06T13:03:57Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+      "excerpt": "Berserk Games' Tabletop Simulator 2.0 drew accusations of AI-generated art; the creator responded that 'everything you see, touch and play was made by talented human hands.'"
     },
     {
-      "url": "https://www.newspim.com/news/view/20261202000186",
-      "title": "DoubleU Games expands generative AI from development to ad production",
-      "source": "Newspim",
+      "url": "https://www.thegamer.com/fortnite-infinite-new-skins-ai-generated-allegations-backlash/",
+      "title": "Fortnite Infinite's new realistic skins roasted as 'Gemini and Claude' for looking AI-generated",
+      "source": "TheGamer",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "Korean studio case: generative AI now spans development, live-ops and ad-creative production, shortening casual-game cycles — a concrete pipeline adoption report.",
-      "published_iso": "2026-12-02T08:52:00+09:00",
-      "og_image": "https://img.newspim.com/news/2026/06/02/2606020947044680_t1.jpg",
-      "excerpt": "DoubleU Games says it now applies AI across development, live operations and marketing, cutting casual-game development cycles and producing ad creatives with generative AI."
+      "rationale": "New backlash on a specific release: Fortnite Infinite's battle-pass skins accused of looking AI-made, set against Epic's stated use of generative tools in character design.",
+      "published_iso": "2026-12-06T12:35:43Z",
+      "og_image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop",
+      "excerpt": "Players say Fortnite Infinite's hyper-realistic battle-pass skins look AI-generated; Epic hasn't confirmed, but has said generative tools are used in character design and AI is being built into Unreal Engine 6."
     },
     {
-      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
-      "title": "Supercell's Ilkka Paananen on AI, hitmaking and community backlash",
-      "source": "Mobilegamer.biz",
+      "url": "https://aftermath.site/game-rant-ai-layoffs-valnet/",
+      "title": "Game Rant introduces in-house AI tool for story ideas and angles, cuts writers",
+      "source": "Aftermath",
       "tool": "Games",
       "accent": "#ff5a4d",
       "motif": "cube",
-      "rationale": "Replacement: first-hand account from the CEO of one of mobile's biggest studios on how Supercell actually uses AI and handles player backlash — not previously carded.",
-      "published_iso": "2026-11-30T13:09:37+00:00",
-      "og_image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1",
-      "excerpt": "Supercell CEO on how the studio uses AI, player backlash, and why 'the world doesn't need two million new games'."
+      "rationale": "New concrete rollout: a large games-media outlet deploys an in-house AI ideation tool alongside new quotas and writer cuts — AI reshaping games coverage itself.",
+      "published_iso": "2026-12-04T17:50:13Z",
+      "og_image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png",
+      "excerpt": "Valnet-owned Game Rant set new article minimums and a new pay structure and rolled out an AI tool that suggests story ideas and editorial angles, while cutting writers."
     },
     {
-      "url": "https://www.gamespark.jp/article/2026/12/04/175683.html",
-      "title": "'No gen-AI' indie showcase organiser accused of heavy gen-AI use on social media",
-      "source": "Game*Spark",
+      "url": "https://www.thisisgame.com/articles/433955?newsId=263",
+      "title": "'AI chat is part of gaming now': Babechat and Zenit at AGF 2026",
+      "source": "This Is Game",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "Replacement: new incident — organisers of a gen-AI-banning indie showcase called out for using gen-AI imagery themselves; shows how hard 'AI-free' labelling is to police.",
-      "published_iso": "2026-12-04T17:30:03+09:00",
-      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226839.png",
-      "excerpt": "Organisers of an indie showcase that bans generative AI were called out for using generative AI imagery heavily in their own social posts."
+      "rationale": "AI character-chat platforms Babechat and Zenit pitching AI conversation as a game genre to subculture fans at AGF 2026 — different companies and event from the carded Crack/G-STAR story.",
+      "published_iso": "2026-12-04T23:45:41.735Z",
+      "og_image": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320568063398887_2f5a1ed3-84d8-4c48-812b-85f26e778851_ADN03909.jpg",
+      "excerpt": "AI character-chat platforms Babechat and Zenit ran booths at Anime x Game Festival 2026, pitching AI character conversation as a game genre to subculture fans with goods and cosplay."
     }
   ],
   "items": [
     {
-      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
-      "title": "Activision QA union secures 'guardrails on unilateral AI implementations' in first contract",
-      "source": "Rock Paper Shotgun",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
+      "title": "Shadowverse: Worlds Beyond players top the ladder using an in-development card-game AI; Cygames weighing response",
+      "source": "AUTOMATON",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "New concrete event: first ratified CWA contract at Activision writes AI-implementation guardrails into a labour agreement — a precedent for how studios can roll out AI tools.",
-      "published_iso": "2026-12-03T16:59:50+00:00",
-      "og_image": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "excerpt": "Unionised Activision QA workers ratified their first CWA contract after two years, winning pay rises, crunch limits and guardrails on unilateral AI implementations."
+      "rationale": "New incident: AI-assisted players repeatedly took #1 rating in a live ranked CCG and the publisher is now drafting countermeasures — AI play in competitive ladders becomes a live-ops policy problem.",
+      "published_iso": "2026-12-06T10:00:47+00:00",
+      "og_image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+      "excerpt": "Players using a card-game AI still under development took the #1 rating spot in Shadowverse: Worlds Beyond one after another, sparking debate over AI use in ranked play; Cygames says it is verifying the facts and discussing countermeasures."
     },
     {
-      "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
-      "title": "Steam's AI slop problem is up 500 percent, even if nobody's playing",
-      "source": "Kotaku",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "title": "Tabletop Simulator creator declares 'zero AI assets' after 2.0 update arouses community suspicion",
+      "source": "PC Gamer",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "New SteamDB/Alinea data: 12,573 gen-AI disclosures among ~29,846 2026 releases and 83% of launches never passing 10 CCU — hard numbers on the discoverability squeeze.",
-      "published_iso": "2026-12-02T07:30:00Z",
-      "og_image": "https://kotaku.com/app/uploads/2026/12/steam-slop.jpg",
-      "excerpt": "SteamDB lists 5,820 new games last month and 12,573 AI-disclosure filings out of ~29,846 releases in 2026; Alinea finds 83% of 11,127 launches never passed 10 concurrent players."
+      "rationale": "New event: a major 2.0 release hit by AI-art accusations and an explicit 'zero AI assets' statement from the developer — how studios now have to pre-empt AI suspicion around art updates.",
+      "published_iso": "2026-12-06T13:03:57Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+      "excerpt": "Berserk Games' Tabletop Simulator 2.0 drew accusations of AI-generated art; the creator responded that 'everything you see, touch and play was made by talented human hands.'"
     },
     {
-      "url": "https://www.newspim.com/news/view/20261202000186",
-      "title": "DoubleU Games expands generative AI from development to ad production",
-      "source": "Newspim",
+      "url": "https://www.thegamer.com/fortnite-infinite-new-skins-ai-generated-allegations-backlash/",
+      "title": "Fortnite Infinite's new realistic skins roasted as 'Gemini and Claude' for looking AI-generated",
+      "source": "TheGamer",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "Korean studio case: generative AI now spans development, live-ops and ad-creative production, shortening casual-game cycles — a concrete pipeline adoption report.",
-      "published_iso": "2026-12-02T08:52:00+09:00",
-      "og_image": "https://img.newspim.com/news/2026/06/02/2606020947044680_t1.jpg",
-      "excerpt": "DoubleU Games says it now applies AI across development, live operations and marketing, cutting casual-game development cycles and producing ad creatives with generative AI."
+      "rationale": "New backlash on a specific release: Fortnite Infinite's battle-pass skins accused of looking AI-made, set against Epic's stated use of generative tools in character design.",
+      "published_iso": "2026-12-06T12:35:43Z",
+      "og_image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop",
+      "excerpt": "Players say Fortnite Infinite's hyper-realistic battle-pass skins look AI-generated; Epic hasn't confirmed, but has said generative tools are used in character design and AI is being built into Unreal Engine 6."
     },
     {
-      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
-      "title": "Supercell's Ilkka Paananen on AI, hitmaking and community backlash",
-      "source": "Mobilegamer.biz",
+      "url": "https://aftermath.site/game-rant-ai-layoffs-valnet/",
+      "title": "Game Rant introduces in-house AI tool for story ideas and angles, cuts writers",
+      "source": "Aftermath",
       "tool": "Games",
       "accent": "#ff5a4d",
       "motif": "cube",
-      "rationale": "Replacement: first-hand account from the CEO of one of mobile's biggest studios on how Supercell actually uses AI and handles player backlash — not previously carded.",
-      "published_iso": "2026-11-30T13:09:37+00:00",
-      "og_image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/Ilkka-supercell.png?fit=1200%2C542&ssl=1",
-      "excerpt": "Supercell CEO on how the studio uses AI, player backlash, and why 'the world doesn't need two million new games'."
+      "rationale": "New concrete rollout: a large games-media outlet deploys an in-house AI ideation tool alongside new quotas and writer cuts — AI reshaping games coverage itself.",
+      "published_iso": "2026-12-04T17:50:13Z",
+      "og_image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png",
+      "excerpt": "Valnet-owned Game Rant set new article minimums and a new pay structure and rolled out an AI tool that suggests story ideas and editorial angles, while cutting writers."
     },
     {
-      "url": "https://www.gamespark.jp/article/2026/12/04/175683.html",
-      "title": "'No gen-AI' indie showcase organiser accused of heavy gen-AI use on social media",
-      "source": "Game*Spark",
+      "url": "https://www.thisisgame.com/articles/433955?newsId=263",
+      "title": "'AI chat is part of gaming now': Babechat and Zenit at AGF 2026",
+      "source": "This Is Game",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "Replacement: new incident — organisers of a gen-AI-banning indie showcase called out for using gen-AI imagery themselves; shows how hard 'AI-free' labelling is to police.",
-      "published_iso": "2026-12-04T17:30:03+09:00",
-      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1226839.png",
-      "excerpt": "Organisers of an indie showcase that bans generative AI were called out for using generative AI imagery heavily in their own social posts."
+      "rationale": "AI character-chat platforms Babechat and Zenit pitching AI conversation as a game genre to subculture fans at AGF 2026 — different companies and event from the carded Crack/G-STAR story.",
+      "published_iso": "2026-12-04T23:45:41.735Z",
+      "og_image": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320568063398887_2f5a1ed3-84d8-4c48-812b-85f26e778851_ADN03909.jpg",
+      "excerpt": "AI character-chat platforms Babechat and Zenit ran booths at Anime x Game Festival 2026, pitching AI character conversation as a game genre to subculture fans with goods and cosplay."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract": {
+      "https://automaton-media.com/articles/newsjp/20261206-483095/": {
         "verdict": "new",
-        "nearest": "https://kotaku.com/video-game-union-manifesto-calls-on-consumers-to-support-games-made-without-genai-2000757423",
+        "nearest": "https://www.dexerto.com/gaming/clash-royale-recruits-creator-of-ai-cheating-tool-to-help-catch-cheaters-3430356/",
         "new_action": ""
       },
-      "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633": {
+      "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/": {
         "verdict": "new",
-        "nearest": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+        "nearest": "https://www.pcgamer.com/gaming-industry/game-development/jackbox-games-isnt-interested-in-ai-development-all-that-is-done-by-people-and-we-have-no-intention-of-changing-that/",
         "new_action": ""
       },
-      "https://www.newspim.com/news/view/20261202000186": {
+      "https://www.thegamer.com/fortnite-infinite-new-skins-ai-generated-allegations-backlash/": {
         "verdict": "new",
-        "nearest": "https://www.newspim.com/news/view/20261106000585",
+        "nearest": "https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6",
         "new_action": ""
       },
-      "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/": {
+      "https://aftermath.site/game-rant-ai-layoffs-valnet/": {
         "verdict": "new",
-        "nearest": "https://mobilegamer.biz/are-the-new-wave-of-solo-ai-game-makers-making-any-money-no-not-really/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.gamespark.jp/article/2026/12/04/175683.html": {
-        "verdict": "follow-up",
-        "nearest": "https://www.eurogamer.net/games-without-ai-steam-event",
-        "new_action": "New incident (12-04): the no-gen-AI showcase's own organisers were publicly called out for heavy gen-AI imagery in their social posts — a fresh event, not a re-report of the 11-28 event announcement. Treated as a follow-up in case it is the same 'Games Without AI' showcase."
+      "https://www.thisisgame.com/articles/433955?newsId=263": {
+        "verdict": "new",
+        "nearest": "https://www.4gamer.net/games/999/G999904/20261121004/",
+        "new_action": ""
       }
     },
-    "note": "Replacement pass (coordinator): enrichment removed #14 METATAILOR 3.0 (80.lv 'Sponsored Article') and #7 Mobidictum character-consistency feature (Ludo.ai advertorial); replaced with #12 Mobilegamer.biz Supercell CEO interview and #8 Game*Spark no-gen-AI showcase organiser controversy (logged as follow-up to 11-28 Eurogamer 'Games Without AI' event; the new action is the 12-04 call-out of the organisers). Original drops stand: #13 Higgsfield playable ads (marketing carded 11-24, cross-section rule); #15 GamesRadar GDC survey (re-report of 11-13 gamesindustry.biz); #11 4Gamer Unity 7 / Unite Tokyo (same event as 11-22 unity.com recap); #3 Tripo AI at G-Star (same push as 11-22 invenglobal Tripo B2C); #10 AUTOMATON GTA6 port (follow-up to 11-25 PC Gamer, no new release); #4 Eurogamer Steam disclosures (same SteamDB/Alinea story as Kotaku pick). Still passed over: #2 Babechat/Zenit AGF (related to 11-30 Crack chat story, booth promo), #9 89PRODUCE interview. Cross-section: full grep of published_urls.json not run (curator has Read only) — orchestrator should key-term scan archive.json for Supercell/Paananen, DoubleU, Activision QA union, SteamDB/Alinea, Game*Spark showcase."
+    "note": "Pool 12. Dropped: #12 Eurogamer Team Ninja AI-for-QA (same Koei Tecmo 'AI for QA, fun made by humans' story as 11-21 inews24 G-STAR card); #5 AUTOMATON MAGES Juggernaut team reaction (commentary follow-up to 09-12 reveal, no new release); #10 Unity Spark collaboration tutorial (follow-up to 12-01 Spark beta card, tutorial not a new release); #7 80.lv METATAILOR 3.0 and #8 Mobidictum character-consistency feature (both flagged sponsored/advertorial by the 12-06 enrichment pass); #11 GamesIndustry.biz AI-cloning opinion (opinion, clone theme carded 11-14/11-24); #9 Game*Spark 89PRODUCE talk (evergreen 'AI lowers barrier, fight moves to distribution' commentary; lowest-scoring of the rest). Babechat/Zenit carries history_match 'related' to 11-30 Crack/G-STAR — different companies and event, kept as new. 5 distinct outlets (AUTOMATON, PC Gamer, TheGamer, Aftermath, This Is Game). Cross-section: full grep of published_urls.json not possible with Read-only tools — orchestrator should key-term scan archive.json for Shadowverse, Tabletop Simulator, Fortnite Infinite, Game Rant/Valnet, Babechat/Zenit."
   }
 }

@@ -7620,6 +7620,134 @@
           "x": "Google确认文档与扩展公告在同一天更新，但公告并未明确提及这些变更。"
         }
       ]
+    },
+    "marketing/google-aimode-shopping-ad-descriptions": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
+          "cap": "Google在AI Mode中为Shopping广告测试特点文案，但未说明是否由其AI撰写"
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Watch于2026年12月1日报道，Google正在AI Mode回答底部的Shopping广告上测试简短的产品描述。这些赞助卡片此前只显示基本产品信息，如今部分卡片在价格下方多了一行简短的特点说明。这一发现归功于Search Engine Watch的Sachin Patel，一天后PPC News Feed转发了这一消息。"
+        },
+        {
+          "t": "p",
+          "x": "示例中显示了四个赞助的座垫商品，每个都带有简短描述，但只有部分广告带有这类文案。Google尚未置评。报道并未说明这些文案是由Google的AI撰写，还是取自零售商自身的产品数据，例如其feed中的description或product highlight属性。适用范围、市场、设备以及广告主控制选项均不明确。"
+        },
+        {
+          "t": "p",
+          "x": "在Google文档列出的Shopping文本来源中，只有AI Max文本自定义是由Google自行生成的文案，而其帮助页面并未提及页面底部卡片上的描述文案。此次测试紧随Search文本广告中的AI-generated摘要（2026年7月1日）、标准结果中Shopping广告的AI-generated描述（2026年7月30日），以及8月至11月间多项AI Mode广告位测试之后。"
+        }
+      ]
+    },
+    "marketing/smart-bidding-closed-deals-marvin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+        },
+        {
+          "t": "p",
+          "x": "据Google Ads Liaison Ginny Marvin介绍，即使企业每月只成交10笔，Google Ads也能利用成交数据为Smart Bidding提供参考。广告系列可以针对更早的环节（例如已预约的咨询）出价，同时将这些销售作为次要转化进行跟踪。Marvin在12月2日一期的Ads Decoded中分享了这一示例。"
+        },
+        {
+          "t": "p",
+          "x": "Google通常建议，针对出价所对应的操作，账户在过去30天内至少应有15次转化，理想情况下发生在广告点击后七天内。在Marvin的示例中，企业每月成交10笔，完成一笔销售需要45天，因此预约咨询可能是更好的主要目标。她提醒不要在同一广告系列中同时将表单提交和预约咨询设为主要转化。"
+        },
+        {
+          "t": "p",
+          "x": "借助Search Journey Awareness，广告系列在针对咨询进行优化的同时，可以利用导入的销售数据为出价提供参考。该功能适用于Search广告系列（包括使用AI Max的广告系列）以及Performance Max中的Search库存，以这种方式使用的次要转化没有最低数量要求。归入“Other”类别的操作不在此列。"
+        },
+        {
+          "t": "p",
+          "x": "关于基于价值的出价，Marvin建议在积累足够历史数据之前继续使用Maximize Conversions或Target CPA：“Smart Bidding将传入的转化价值视为真实情况，无法核实预测分数是否反映真实收入。”"
+        }
+      ]
+    },
+    "marketing/dentsu-gdo-chatgpt-golf-app": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
+          "cap": "Dentsu首个为客户打造的ChatGPT插件可查找Golf Digest Online的开球时间，预订仍在GDO完成"
+        },
+        {
+          "t": "p",
+          "x": "dentsu集团旗下两家总部位于东京（Tokyo-based）的公司Dentsu Digital与Dentsu Soken于2026年12月1日表示，他们打造了一款ChatGPT应用，让用户可以搜索并比较Golf Digest Online（GDO）上的高尔夫球场。用户以日常对话说出日期、时间和地区，ChatGPT便通过连接GDO球场搜索API的MCP服务器调用GDO的搜索工具。"
+        },
+        {
+          "t": "p",
+          "x": "有空余时段的球场会以卡片形式呈现，显示球场详情、价格、评分和特色，并附有地图视图。选择球场后会打开GDO的预订页面：预订本身从不在ChatGPT内完成，ChatGPT负责搜索和比较。"
+        },
+        {
+          "t": "p",
+          "x": "Dentsu Digital负责策划和对话体验设计；Dentsu Soken负责系统架构、应用开发、数据集成、安全和云基础设施。新闻稿称该工具为插件中的应用，插件是OpenAI用于打包应用的术语。上线日期、使用量和预订数据均未披露。"
+        }
+      ]
+    },
+    "marketing/retailer-ai-shopping-assistants-funnel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
+          "cap": "Ivy Liu"
+        },
+        {
+          "t": "p",
+          "x": "Target、Sephora和Instacart等零售商过去几个月纷纷推出应用内对话式AI购物助手——如今ChatGPT、Gemini、AI Overviews已彻底改变了搜索和购物。Meta的Muse和OpenAI的Dots则被定位为能够代表购物者完成交易的个人购物代理。"
+        },
+        {
+          "t": "p",
+          "x": "Forrester Research首席分析师Emily Pfeiffer说：“我们认为，购买漏斗正在转移到自有环境之外。”IAB的数据显示，78%的广告主表示，基于AI聊天的发现方式打乱了他们串联从发现到购买全过程的能力。"
+        },
+        {
+          "t": "p",
+          "x": "Target于10月推出Ask Target；CEO Michael Fiddelke表示，使用它的人购买率约为其他购物者的两倍。Instacart有Clementine，Walmart有Sparky，Home Depot有Ask Magic Apron，Lowe’s有Mylow，Amazon的Rufus则与Alexa+合并为Alexa for Shopping。"
+        },
+        {
+          "t": "p",
+          "x": "Sparky和Alexa for Shopping已在聊天机器人中推出广告，Instacart也开始在Clementine中测试赞助商品。一位代理商的商务主管表示：“这只是多了一些[广告]位而已。”"
+        }
+      ]
+    },
+    "marketing/naver-aitab-shopping-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+          "cap": "AI标签页广告示例。[图片=Naver Ads截图]"
+        },
+        {
+          "t": "p",
+          "x": "Naver将在对话式人工智能(AI)搜索服务“AI标签页”中展示购物广告。这是继摘要式搜索服务“AI简报”之后的第2个AI广告位，被视为在加速推进AI商业化。"
+        },
+        {
+          "t": "p",
+          "x": "据业界5日消息，Naver将从14日至下月25日约6周时间里，在AI标签页内进行购物广告展示测试。Naver已将AI标签页纳入可在其各类版面自动展示广告的AI广告产品“ADVoost购物”。"
+        },
+        {
+          "t": "p",
+          "x": "广告由AI分析用户提问与回答的语境，筛选相关性高的广告商品。例如，用户在AI标签页搜索冬季通勤用羽绒服时，AI会以卡片形式展示符合保暖性、价格等条件的商品。商品卡片会注明为广告。"
+        },
+        {
+          "t": "p",
+          "x": "Naver扩大AI搜索广告的背景，是AI搜索用户的增加和较高的广告效率。6月上线的AI标签页，截至8月初月活跃用户数(MAU)已突破1000万。根据Naver上月公布的调查结果，53.5%的AI标签页用户表示曾因答案而实际购买、预订或到访。"
+        },
+        {
+          "t": "p",
+          "x": "首个AI广告“AI简报广告”也已显现成效。据公司介绍，截至8月初，AI简报广告的初期点击率比现有搜索广告高出30%以上，购买转化率高出3倍以上。"
+        },
+        {
+          "t": "p",
+          "x": "Google也在全面推进AI搜索广告。继AI摘要服务“AI Overview”之后，又在对话式搜索服务“AI Mode”中引入广告。10月，Google将AI Mode广告扩展至澳大利亚、加拿大、印度等10个国家，在美国则开始在用户追问的过程中展示广告。"
+        },
+        {
+          "t": "p",
+          "x": "Naver相关人士表示：“为适应AI对话式搜索普及带来的用户商品探索与购买方式变化，我们决定在AI标签页的购物相关回答中，测试展示符合用户提问与回答语境的广告。”他还说：“用户可以额外查看与自身探索意图高度相关的商品信息，广告主则能获得契合语境的新广告策略，扩大与潜在客户的接触点。”"
+        }
+      ]
     }
   }
 }

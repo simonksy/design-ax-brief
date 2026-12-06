@@ -6949,6 +6949,104 @@
           "x": "Prof Grant Stewart表示，把AI用作分诊工具“能让医生专注于疑似癌症的扫描”；Kidney Cancer UK则称，在更广泛采用前还需进一步验证。"
         }
       ]
+    },
+    "medicine/stat-hospital-genai-adoption": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+        },
+        {
+          "t": "p",
+          "x": "本期STAT Health Tech通讯内容：医院生成式AI使用快速增长、FDA对放射科AI的监管，以及ChatGPT。"
+        },
+        {
+          "t": "p",
+          "x": "目前，推动医院采用生成式AI的是病历记录（scribe）工具和计费工具。"
+        },
+        {
+          "t": "p",
+          "x": "全文仅限STAT+订阅用户阅读。"
+        }
+      ]
+    },
+    "medicine/npjdm-llm-history-taking-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "LLMs在临床诊疗中的真实世界证据仍然有限，病史采集领域尤其如此。Luo et al.在一项单中心前瞻性随机对照试验中证明，专用LLM智能体进行病史采集的效果可与眼科住院医师相当，但在问诊时长和缓解患者焦虑方面存在取舍。"
+        },
+        {
+          "t": "p",
+          "x": "这项开放标签试验在中国广州一家三级眼科中心纳入172名患者，按1:1随机分配给具有3年以上经验的住院医师，或经眼科病历微调、此前已验证的LLM智能体。智能体获得的病史质量平均比住院医师高17.67分，但耗时几乎是其三倍（11.2分钟 vs. 3.1分钟）。"
+        },
+        {
+          "t": "p",
+          "x": "患者认为智能体更有耐心、更具同理心，但认为住院医师更善于缓解焦虑。作者建议分工协作：LLMs负责收集信息，医生负责解读。该试验为单中心、单专科、单语言研究，后续试验应检验LLMs能否改善患者结局。"
+        }
+      ]
+    },
+    "medicine/mayo-psc-ct-prediction": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Mayo Clinic研究人员利用深度学习开发出AI模型，可通过常规CT扫描预测原发性硬化性胆管炎（PSC）的并发症。该研究于11月30日在RSNA 2026上发表。PSC是一种罕见的长期肝病，会损伤胆管，发病率约为每10,000人中一人。"
+        },
+        {
+          "t": "p",
+          "x": "研究纳入277名患者，比较了全容积卷积、基于图块的监督对比学习以及基于图的3D深度学习方法。128名患者（46.2%）出现失代偿。在留出测试集上，AUC从图模型（0.83）到体积集成模型（0.94），再到对比学习模型（模型A 0.97；模型B 0.99）依次升高。模型B还实现了96%的准确率、100%的敏感度和91.7%的特异度。"
+        },
+        {
+          "t": "p",
+          "x": "共同第一作者Yujia Wei, MD, PhD表示：“令人鼓舞的是，常规临床诊疗中获得的扫描也可能帮助我们了解患者未来发生肝脏并发症的风险。”在该模型能够指导患者诊疗之前，还需要更大规模的多中心研究和前瞻性评估。"
+        }
+      ]
+    },
+    "medicine/mittr-pfizer-ai-drug-industry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+          "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+        },
+        {
+          "t": "p",
+          "x": "Pfizer表示，AI已在影响药物研发流程的“每一个”环节。Anthropic的CEO Dario Amodei一直在招聘生物学家、收购生物科技公司，并声称AI将在“不到十年”内让阿尔茨海默病、心脏病发作和精神疾病成为“过去的遗迹”。但一款新药通常要在人体试验中耗费七年，而Google旗下的AI-drug衍生公司Isomorphic Labs尽管在11月融资$5B ，至今仍未启动任何人体试验。"
+        },
+        {
+          "t": "p",
+          "x": "Pfizer首席科学官兼R&D总裁Chris Boshoff表示，AI在Pfizer已被用于“一切”，包括起草文件，以及汇总来自其药品销售所在的140个国家的数千份安全报告。Pfizer在5月发布了自研的新药分子生成模型FLOWR。"
+        },
+        {
+          "t": "p",
+          "x": "Boshoff表示，Pfizer的目标是将能够在后期研究中成功测试的潜力药物数量翻一番。“这不是靠AI一天就能解决的，”他说，“对我们来说，它正逐渐渗透到我们每天所做的一切之中。”"
+        }
+      ]
+    },
+    "medicine/swog-ai-bladder-recurrence": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+          "cap": "Credit: Suriyo - stock.adobe.com"
+        },
+        {
+          "t": "p",
+          "x": "根据在第27届泌尿肿瘤学会(Society of Urologic Oncology，SUO)年会上公布的3期SWOG S1602试验生物标志物分析，一种基于治疗前H&E染色切片、已锁定的计算组织学人工智能(CHAI)生物标志物，与接受BCG治疗的BCG-naive(未经BCG治疗)高级别非肌层浸润性膀胱癌患者的高级别复发时间独立相关。"
+        },
+        {
+          "t": "p",
+          "x": "在生物标志物队列(n = 676)中，CHAI状态升高的患者(n = 122)高级别复发时间更短(HR, 1.60; P = .01)。CHAI状态升高者的3年高级别无复发生存率为68%，未升高者为77%。连续评分每增加0.1分，对应的HR为1.10。"
+        },
+        {
+          "t": "p",
+          "x": "CHAI平台使用泛癌基础模型，从常规H&E切片中提取测量值。切片由Valar Labs在不知晓结局的情况下评分。仅基于图像的评分版本表现相近；在病理结果一致的患者(n = 575)中，3年率为66%对80%(HR, 1.89)。"
+        },
+        {
+          "t": "p",
+          "x": "报告人Mary Elizabeth Westerman, MD指出，35%至40%的患者在BCG治疗后复发，而目前尚无指南推荐的生物标志物。研究者表示，这些结果支持在前瞻性试验中评估以生物标志物为导向的治疗策略。"
+        }
+      ]
     }
   }
 }

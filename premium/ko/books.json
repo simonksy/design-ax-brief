@@ -16668,6 +16668,129 @@
           "x": "최영진 문체부 저작권정책관은 \"문체부는 앞으로도 정부와 민간이 함께 협력해 도서 대량 구매·스캔을 포함한 AI 저작권 문제에 국제사회가 공동 대응할 수 있도록 계속 노력할 것\"이라고 말했다."
         }
       ]
+    },
+    "books/orelien-quebec-transparence": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
+          "cap": "2026년 11월 26일 몽레알 도서전(Salon du livre de Montréal)에서 열린 IA 원탁 토론. - Photo SL"
+        },
+        {
+          "t": "p",
+          "x": "소송 증가, 새 계약 조항, 연구 프로젝트, 옹호 활동, 업계 간 협의… 퀘벡(Québec) 출판계는 테리송 오렐리앵(Thélyson Orélien) 스캔들을 계기로 IA 문제에 직접 손을 대기 시작했다. 11월 25일부터 29일까지 열린 몽레알 도서전(Salon du livre de Montréal) 곳곳의 행사에서 그 흐름이 드러났다."
+        },
+        {
+          "t": "p",
+          "x": "출판 전문가 16명을 인터뷰한 에밀리 르사주(Émilie Lesage, INRS)는 “IA가 악마화되면서 대화가 사라졌다”고 설명한다. “편집자는 원고를 IA가 썼는지 늘 자문하게 되고, 작가는 자기 원고가 Pangram에 들어갈지 자문한다.”"
+        },
+        {
+          "t": "p",
+          "x": "업계에 두루 퍼진 요구는 투명성이다. Anel, Copibec, REFC, Uneq가 공동 서명해 2026년 9월 23일 제출한 의견서 「IA 분야에서 더 큰 투명성을 향하여(Vers une plus grande transparence en matière d'IA)」에도 이 요구가 담겼다. 저작권과 IA를 둘러싼 소송은 미국(États-Unis) 150건, 캐나다 십여 건에 이르고, 출판사들은 투고 원고와 삽화의 IA 사용을 규율하기 시작했다."
+        }
+      ]
+    },
+    "books/donga-sinchun-ai-traces": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135150990.5.jpg",
+          "cap": "3일 서울 종로구 동아미디어센터에서 열린 ‘2027 동아일보 신춘문예’ 예심에서 심사위원들이 응모작을 살펴보고 있다. 양회성 기자"
+        },
+        {
+          "t": "p",
+          "x": "3일 서울 종로구 동아미디어센터에서 ‘2027 동아일보 신춘문예’ 예심이 열렸다. 올해 9개 부문에 접수된 작품은 총 8317편이다. 심사위원들은 소재가 한층 넓어지고 시선도 젊고 산뜻해졌지만, 기억에 남는 구절이나 작가만의 개성이 뚜렷한 작품은 드물었다고 평가했다."
+        },
+        {
+          "t": "p",
+          "x": "단편소설 심사에서는 일부 응모작이 AI를 거친 듯한 인상을 받았다는 의견도 나왔다. 김성중 소설가는 “가독성이 좋고 매끄럽지만 몇몇 작품은 AI가 너무 느껴졌다”며 “갈등보다 화해가 강조되며, 마지막 문장이 모두 따뜻해 ‘뽀샵 처리’를 한 것 같았다”고 했다. 안보윤 소설가는 “모두 AI 때문이라고 속단할 순 없지만, 충분히 숙고하지 않고 글을 쓴 건 맞는 것 같다”고 했다."
+        },
+        {
+          "t": "p",
+          "x": "김성중 소설가는 “AI는 개성을 갖기 어렵고, 개성이 없는 작품은 당선에 그다지 유리하지 않다”며 “문체는 장식이 아니라 세계관이어서 앞으로 문체와 스타일이 더 중요해질 것”이라고 제언했다. 당선작은 동아일보 내년 1월 1일자 지면에 실린다."
+        }
+      ]
+    },
+    "books/stm-scholarly-alttext-guide": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "STM 협회(STM Association)의 Alt Text Task & Finish Group이 「과학·학술 이미지용 대체텍스트 작성 가이드(Alternative Text Writing Guide for Scientific and Scholarly Images)」를 공개했다. 15개 상위 범주와 123개 이미지 유형으로 짠 분류 체계에 예시, 작성 지침, 대체텍스트 샘플을 붙였다. 출판사·저자·서비스 제공업체가 자율적으로 가져다 쓸 출발점이라는 설명이다."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/GoldenGateBridge-1024x683.jpg",
+          "cap": "금문교(Golden Gate Bridge), 캘리포니아주 샌프란시스코(San Francisco, California). Library of Congress. Public Domain."
+        },
+        {
+          "t": "p",
+          "x": "KnowledgeWorks Global Ltd.(KGL)는 이 지침을 이미지별 프롬프트로 옮겨 초안 설명을 만들었고, 자사 분야 전문가와 STM 검토자가 결과를 평가했다. KGL이 기록한 검토 대상은 예시 100개로, 복잡한 이미지 97개와 단순한 이미지 세 개였다."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/500px-Antarctica.svg_.png",
+          "cap": "지도 예시(Geographic Map Example). SVG 파일, Wikimedia에서 이용 가능. Public Domain."
+        },
+        {
+          "t": "p",
+          "x": "KGL은 예비 반복 시험에서 STM의 분류 체계와 작성 지침을 프롬프트 개선과 함께 적용한 뒤 alt-text 정확도가 15%-20% 높아졌다고 밝혔다. 프롬프트도 함께 바뀐 만큼 지침만의 기여도는 따로 떼어 볼 수 없다. 사람의 검토는 여전히 핵심이고, 이번 결과도 대체텍스트 생성을 완전히 자동화했다는 시연은 아니다."
+        }
+      ]
+    },
+    "books/youtube-voice-likeness-detection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-38.jpg",
+          "cap": "대표 이미지: YouTube Official Blog, 2026년 12월 5일 촬영한 스크린숏."
+        },
+        {
+          "t": "p",
+          "x": "YouTube가 업로드 영상 속 AI 복제 가수 목소리를 잡아내기 시작했다. 완전히 AI로 만든(AI-made) 곡은 구독료의 아티스트 배분 대상에서 뺀다. 성우에게 더 큰 소식은 도움말 페이지에 있다. YouTube는 일부 사용자에게 말하는 목소리 샘플 녹음 기능을 열기 시작했다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "공지는 “이제 일부 사용자는 초상 감지(likeness detection)를 설정할 때 말하는 목소리 샘플을 녹음할 수 있다”고 밝힌다. “이 기능을 출시하는 과정에서 가까운 시일 내에 말하는 목소리가 감지된 동영상이 보이기 시작할 수 있다.”"
+        },
+        {
+          "t": "video",
+          "yt": "UcZth960DqM"
+        },
+        {
+          "t": "p",
+          "x": "노래 도구는 옵트인 방식이다. “참여 아티스트의 목소리를 흉내 낸 AI 생성(AI-generated) 콘텐츠를 YouTube에서 자동으로 검색”하는 구조이고, 삭제를 요청할지는 아티스트가 정한다. 처음 이름을 올린 아티스트는 Daddy Yankee다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/help-crop.jpg",
+          "cap": "2026년 12월 5일 당시 YouTube 고객센터(YouTube Help)의 초상 감지 페이지. 스크린숏: support.google.com"
+        },
+        {
+          "t": "p",
+          "x": "YouTube 채널이 있는 내레이터, 광고 성우, 애니메이션 성우라면 곧 자기 목소리 샘플을 YouTube에 낼 수 있을지도 모른다. YouTube는 “일부 사용자”가 누구인지, 일치 여부를 어떻게 판단하는지, 언제 모두에게 제공하는지 밝히지 않았다."
+        }
+      ]
+    },
+    "books/wagner-buchhandlung-google-ki": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "위커뮌데의 서점 주인 홀거 브란트슈테트는 자기 바그너 서점(Wagner-Buchhandlung)이 연말에 문을 닫는다는 얘기를 한 손님에게서 처음 들었다. 사실이 아니었다. 노르트쿠리어(Nordkurier) 보도에 따르면 출처는 Google의 AI 답변(KI-Antwort)이었다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+          "cap": "홀거 브란트슈테트 © Roland Köhler Christianenhof / Uckermark"
+        },
+        {
+          "t": "p",
+          "x": "브란트슈테트는 얼마 전 바그너 서점을 맡은 지 25주년을 맞았다. 그 무렵 한 손님이 곧 폐업한다는 게 정말이냐고 물어 왔다고 노르트쿠리어의 프랑크 빌헬름은 전했다. 그는 바로 인터넷을 뒤졌다. Google의 AI는 정말로 경영상의 이유와 후계자 물색 실패로 2026년 말 문을 닫는다고 안내하고 있었다. 2027년 1월 재고 정리 세일을 연다는 내용까지 붙어 있었다."
+        },
+        {
+          "t": "p",
+          "x": "노르트쿠리어에 따르면 브란트슈테트는 단골에게 보내는 월간 편지에 \"Alles falsch!(전부 틀렸다!)\"라고 썼다. AI가 근거로 삼은 건 실제로 연말에 문을 닫는 메르스부르크의 한 서점이 올린 인스타그램 게시물(Instagram-Post)과 그의 기념일 기사였다고 한다. 브란트슈테트는 자기 페이스북 페이지(Facebook-Seite)에서도 소문을 부인했다. 효과는 있었다. AI는 이를 반영해 이제 폐업 얘기를 꺼내지 않는다고 한다."
+        }
+      ]
     }
   }
 }

@@ -7620,6 +7620,134 @@
           "x": "Google confirmó que el documento se actualizó el mismo día que el aviso de expansión, aunque el anuncio no mencionó los cambios de forma explícita."
         }
       ]
+    },
+    "marketing/google-aimode-shopping-ad-descriptions": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
+          "cap": "Google prueba líneas de características en los anuncios Shopping de AI Mode, sin aclarar si las redacta su AI"
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Watch informó el 1 de diciembre de 2026 que Google está probando descripciones breves de productos en los anuncios de Shopping que aparecen al pie de las respuestas de AI Mode. Esas tarjetas patrocinadas antes mostraban solo datos básicos del producto; algunas ahora incluyen una breve línea de características bajo el precio. El hallazgo se atribuye a Sachin Patel, de Search Engine Watch, y PPC News Feed lo difundió un día después."
+        },
+        {
+          "t": "p",
+          "x": "El ejemplo muestra cuatro anuncios patrocinados de cojines para asiento, cada uno con una descripción breve, aunque solo algunos anuncios incluyen estas líneas. Google no ha hecho comentarios. Los informes no aclaran si las líneas las redacta la AI de Google o si proceden de los datos de producto de los propios minoristas, como los atributos de descripción o de producto destacado de sus feeds. Se desconocen el alcance, los mercados, los dispositivos y los controles para anunciantes."
+        },
+        {
+          "t": "p",
+          "x": "De las vías que la documentación de Google enumera para el texto de Shopping, solo la personalización de texto de AI Max es contenido que produce la propia Google, y su página de ayuda no menciona líneas de descripción en las tarjetas al pie de página. La prueba sigue a los resúmenes AI-generated en los anuncios de texto de Search (1 de julio de 2026), las descripciones AI-generated en los anuncios de Shopping de los resultados estándar (30 de julio de 2026) y varias pruebas de ubicación de anuncios en AI Mode entre agosto y noviembre."
+        }
+      ]
+    },
+    "marketing/smart-bidding-closed-deals-marvin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+        },
+        {
+          "t": "p",
+          "x": "Google Ads puede usar las ventas cerradas para orientar Smart Bidding incluso cuando una empresa cierra solo 10 ventas al mes, según Ginny Marvin, Google Ads Liaison. La campaña puede pujar por un paso anterior, como una consulta agendada, mientras registra esas ventas como conversiones secundarias. Marvin compartió el ejemplo en la edición del 2 de diciembre de Ads Decoded."
+        },
+        {
+          "t": "p",
+          "x": "Google suele recomendar al menos 15 conversiones en toda la cuenta en los últimos 30 días para la acción por la que se puja, idealmente dentro de los siete días posteriores al clic en el anuncio. En el ejemplo de Marvin, la empresa cierra 10 ventas al mes y tarda 45 días en concretar una venta, por lo que las consultas agendadas pueden ser un mejor objetivo principal. Marvin advirtió que no conviene marcar como principales tanto los envíos de formularios como las consultas agendadas en la misma campaña."
+        },
+        {
+          "t": "p",
+          "x": "Search Journey Awareness puede usar ventas importadas para orientar las pujas mientras una campaña optimiza para consultas. Se aplica a las campañas de Search, incluidas las que usan AI Max, y al inventario de Search en Performance Max, sin volumen mínimo para las conversiones secundarias usadas de esta forma. Las acciones categorizadas como “Other” quedan excluidas."
+        },
+        {
+          "t": "p",
+          "x": "Sobre las pujas basadas en el valor, Marvin recomienda mantener Maximize Conversions o Target CPA hasta contar con historial suficiente: “Smart Bidding trata los valores de conversión transmitidos como la verdad y no puede verificar si una puntuación predictiva refleja ingresos reales”."
+        }
+      ]
+    },
+    "marketing/dentsu-gdo-chatgpt-golf-app": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
+          "cap": "El primer plugin de ChatGPT de Dentsu para un cliente busca horarios de salida en Golf Digest Online; la reserva se hace en GDO"
+        },
+        {
+          "t": "p",
+          "x": "Dentsu Digital y Dentsu Soken, dos empresas del grupo dentsu con sede en Tokio (Tokyo-based), anunciaron el 1 de diciembre de 2026 que crearon una app de ChatGPT que permite buscar y comparar campos de golf de Golf Digest Online (GDO). Los usuarios indican una fecha, una hora y una zona en una conversación normal; ChatGPT llama a la herramienta de búsqueda de GDO a través de un servidor MCP conectado a la API de búsqueda de campos de GDO."
+        },
+        {
+          "t": "p",
+          "x": "Los campos con horarios libres aparecen como tarjetas con los detalles del campo, el precio, la valoración y las características, además de una vista de mapa. Al seleccionar un campo se abre la página de reservas de GDO: la reserva nunca se realiza dentro de ChatGPT, que se encarga de la búsqueda y la comparación."
+        },
+        {
+          "t": "p",
+          "x": "Dentsu Digital se encargó de la planificación y del diseño de la experiencia conversacional; Dentsu Soken, de la arquitectura del sistema, el desarrollo de la app, la integración de datos, la seguridad y la infraestructura en la nube. El comunicado llama a la herramienta una app dentro de un plugin, el término de OpenAI para los paquetes que agrupan apps. No se divulgaron la fecha de lanzamiento ni las cifras de uso y reservas."
+        }
+      ]
+    },
+    "marketing/retailer-ai-shopping-assistants-funnel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
+          "cap": "Ivy Liu"
+        },
+        {
+          "t": "p",
+          "x": "Minoristas como Target, Sephora e Instacart han pasado los últimos meses lanzando asistentes de compra conversacionales con AI dentro de sus apps, ahora que ChatGPT, Gemini y AI Overviews han transformado la búsqueda y las compras. Además, Muse de Meta y Dots de OpenAI se presentan como agentes de compra personales capaces de realizar transacciones en nombre del comprador."
+        },
+        {
+          "t": "p",
+          "x": "“Creemos que el embudo se está desplazando fuera del entorno propio”, dijo Emily Pfeiffer, analista principal de Forrester Research. El 78% de los anunciantes dice que el descubrimiento basado en chats de AI ha trastocado su capacidad de conectar los puntos entre el descubrimiento y la compra, según el IAB."
+        },
+        {
+          "t": "p",
+          "x": "Target lanzó Ask Target en octubre; su CEO, Michael Fiddelke, dijo que quienes lo usan compran aproximadamente al doble de ritmo que otros compradores. Instacart tiene Clementine; Walmart, Sparky; Home Depot, Ask Magic Apron; Lowe’s, Mylow; y Rufus de Amazon se ha fusionado con Alexa+ en Alexa for Shopping."
+        },
+        {
+          "t": "p",
+          "x": "Sparky y Alexa for Shopping ya incluyen anuncios en los chatbots, e Instacart empieza a probar productos patrocinados dentro de Clementine. “Son simplemente más ubicaciones [de anuncios]”, dijo un ejecutivo de comercio de una agencia."
+        }
+      ]
+    },
+    "marketing/naver-aitab-shopping-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png",
+          "cap": "Ejemplo de anuncio en AI Tab. [Foto: captura de Naver Ads]"
+        },
+        {
+          "t": "p",
+          "x": "Naver mostrará anuncios de compras en 'AI Tab', su servicio de búsqueda conversacional con inteligencia artificial (AI). Es su 2.º espacio publicitario de AI, después del servicio de búsqueda resumida 'AI Briefing', y se interpreta como un impulso a la monetización de la AI."
+        },
+        {
+          "t": "p",
+          "x": "Según la industria el día 5, Naver realizará una prueba de anuncios de compras dentro de AI Tab durante unas 6 semanas, del 14 al 25 del mes próximo. Incluyó AI Tab en 'ADVoost Shopping', su producto publicitario con AI que coloca anuncios automáticamente en distintos espacios de Naver."
+        },
+        {
+          "t": "p",
+          "x": "La AI analiza el contexto de la pregunta del usuario y de la respuesta para seleccionar productos publicitarios muy relevantes. Por ejemplo, si un usuario busca en AI Tab un abrigo acolchado para ir al trabajo en invierno, la AI muestra en formato de tarjeta productos que cumplen condiciones como la capacidad térmica y el precio. Las tarjetas de producto indican que son anuncios."
+        },
+        {
+          "t": "p",
+          "x": "Detrás de la expansión de los anuncios de búsqueda con AI de Naver están el aumento de usuarios de búsqueda con AI y la alta eficiencia publicitaria. AI Tab, lanzado en junio, superó los 10 millones (1000만) de usuarios activos mensuales (MAU) a principios de agosto. Según una encuesta que Naver publicó el mes pasado, el 53.5% de los usuarios de AI Tab dijo que una respuesta lo llevó a una compra, reserva o visita real."
+        },
+        {
+          "t": "p",
+          "x": "El primer anuncio con AI, 'AI Briefing ads', también dio resultados. Según la empresa, a principios de agosto la tasa de clics inicial de los anuncios de AI Briefing fue más de un 30% superior a la de los anuncios de búsqueda existentes, y la tasa de conversión de compra fue más de 3 veces mayor."
+        },
+        {
+          "t": "p",
+          "x": "Google también impulsa los anuncios en la búsqueda con AI. Tras su servicio de resúmenes 'AI Overview', introdujo anuncios en su búsqueda conversacional 'AI Mode'. En octubre amplió los anuncios de AI Mode a 10 países, entre ellos Australia, Canadá e India, y en Estados Unidos empezó a mostrarlos también cuando los usuarios hacen preguntas de seguimiento."
+        },
+        {
+          "t": "p",
+          "x": "Un responsable de Naver dijo: “En línea con el cambio en la forma en que los usuarios exploran y compran productos a medida que se extiende la búsqueda conversacional con AI, decidimos probar también en AI Tab anuncios que se ajusten al contexto de las preguntas y respuestas de los usuarios en las respuestas relacionadas con compras”. Y añadió: “Los usuarios podrán consultar información adicional de productos muy relacionada con su intención de búsqueda, y los anunciantes obtendrán una nueva estrategia publicitaria acorde al contexto para ampliar sus puntos de contacto con clientes potenciales”."
+        }
+      ]
     }
   }
 }

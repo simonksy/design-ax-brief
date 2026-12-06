@@ -1,32 +1,69 @@
 {
   "section": "music",
-  "now_iso": "2026-12-05T22:00:39Z",
+  "now_iso": "2026-12-06T22:00:41Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "DomoAI Updates InkoAI Agent to Make Music Videos Through Chat",
-      "url": "https://mixing.co.kr/en/45049",
-      "source": "월간 믹싱 (Monthly Mixing)",
-      "published_iso": "2026-12-05T14:47:18+09:00",
-      "excerpt": "DomoAI added a Music Video skill to its InkoAI Agent: creators upload a song and, in one chat, the agent develops concept, characters and scenes, builds a storyboard and generates shots timed to the song's rhythm, with multilingual lip sync and lyric subtitles; each step runs only after the creator approves.",
-      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp",
-      "keyword": "AI music video",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "WIRED",
+      "published_iso": "2026-12-06T12:00:00Z",
+      "excerpt": "Starting December 9, Tidal will remove every song it deems likely 100% AI-generated (about 29 million tracks) and ban future fully-AI uploads; WIRED looks at how the purge works and why Tidal pitches itself as a refuge from AI slop. Note: Tidal ban was carded 11-25; only new implementation specifics qualify.",
+      "og_image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/191:100/w_1280,c_limit/GettyImages-1245691514.jpg",
+      "keywords": [
+        "AI music",
+        "music AI licensing"
+      ],
+      "category": "music",
+      "history_match": {
+        "score": 0.415,
+        "date": "2026-11-25",
+        "url": "https://www.rollingstone.com/music/music-news/tidal-bans-ai-music-1235663794/",
+        "title": "Tidal Is the First Streaming Service to Ban AI Music",
+        "band": "likely-repeat"
+      }
+    },
+    {
+      "title": "Peter Gabriel Doesn't Think AI Will Destroy Mankind: 'Optimists Tend to Achieve More'",
+      "url": "https://www.rollingstone.com/music/music-features/peter-gabriel-interview-touring-new-music-ai-threat-1235668274/",
+      "source": "Rolling Stone",
+      "published_iso": "2026-12-06T14:00:00+00:00",
+      "excerpt": "Peter Gabriel discusses his album i/o and calls AI 'one of my obsessions', arguing that with AI able to fake things easily verification becomes fundamental, and that AI could be used to encourage tolerance rather than division. Interview/opinion; AI is a major thread but not a product or ruling.",
+      "og_image": "https://www.rollingstone.com/wp-content/uploads/2026/12/peter-gabriel-interview.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
+      "keywords": [
+        "AI music"
+      ],
       "category": "music"
     },
     {
-      "title": "Overloud Adds Neural Amp Modeler Support to THU for iOS",
-      "url": "https://mixing.co.kr/en/45055",
-      "source": "월간 믹싱 (Monthly Mixing)",
-      "published_iso": "2026-12-05T14:48:18+09:00",
-      "excerpt": "Overloud added the NAM Player to THU for iOS, letting guitarists load machine-learning Neural Amp Modeler captures of real amps and pedals into THU's chain and reshape them with Overloud's Amp Tweaks, AIR and Fluid Processing; it reached the desktop version in v2.2 in November.",
-      "og_image": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp",
-      "keyword": "neural synthesizer",
+      "title": "NoiseAsh launches Heater 3 intelligent mixing assistant plugin",
+      "url": "https://rekkerd.org/noiseash-launches-heater-3-intelligent-mixing-assistant-plugin/",
+      "source": "Rekkerd.org",
+      "published_iso": "2026-12-04T14:58:18+00:00",
+      "excerpt": "NoiseAsh's Heater 3 combines analog-style sound with 'Neural AI-powered processing' via its SENSE intelligent sound shaping and LOBE Neural Analog Modeling, across seven reorderable processors; VST3/AU/AAX, $79.90 intro (reg. $150).",
+      "og_image": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+      "keywords": [
+        "AI mixing",
+        "AI music plugin"
+      ],
+      "category": "music"
+    },
+    {
+      "title": "Bad Bunny revealed as Deezer's most streamed artist of 2026 (My Deezer Year adds AI label)",
+      "url": "https://www.musicweek.com/digital/read/bad-bunny-revealed-as-deezer-s-most-streamed-artist-of-2026/095619",
+      "source": "Music Week",
+      "published_iso": "2026-11-30T14:43:00Z",
+      "excerpt": "Deezer's My Deezer Year 2026 recap includes an AI label for the first time: if any of a user's most-streamed albums contain fully AI-generated tracks, they are tagged in the recap. Deezer says it keeps detecting, tagging and removing AI music from algorithmic recommendations.",
+      "og_image": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+      "keywords": [
+        "AI music"
+      ],
       "category": "music",
       "history_match": {
-        "score": 0.256,
-        "date": "2026-11-08",
-        "url": "https://www.soundonsound.com/news/heritage-audios-i73-pro-gains-nam-a2-support",
-        "title": "Heritage Audio's i73 Pro gains NAM A2 support",
+        "score": 0.181,
+        "date": "2026-11-18",
+        "url": "https://musically.com/2026/11/17/deezer-report-ai-music-2026/",
+        "title": "Deezer report finds shrinking belief that fully-AI music will be popular",
         "band": "related"
       }
     },
@@ -35,12 +72,15 @@
       "url": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
       "source": "Music Ally",
       "published_iso": "2026-12-04T12:30:00+00:00",
-      "excerpt": "Music Ally highlights performances from the 2026 AI Song Contest final, including GenAI collective Dadabots' live set, arguing the entries show human musicians shaping AI tools rather than typing prompts into Suno. Follow-up to the rAIna win carded 12-01.",
+      "excerpt": "Music Ally highlights performances from the 2026 AI Song Contest final, including GenAI collective Dadabots' live set, arguing the contest showed off human musicianship working with AI. Follow-up to the contest result carded 12-01 (rAIna win).",
       "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-2026-12-04T114524.998.png?fit=2000%2C1500&ssl=1",
-      "keyword": "real-time AI music",
+      "keywords": [
+        "generative music",
+        "real-time AI music"
+      ],
       "category": "music",
       "history_match": {
-        "score": 0.21,
+        "score": 0.242,
         "date": "2026-12-01",
         "url": "https://escxtra.com/2026/11/29/raina-wins-2026-ai-song-contest-with-gaize/",
         "title": "rAIna Wins 2026 AI Song Contest With 'gAIze'",
@@ -48,83 +88,81 @@
       }
     },
     {
-      "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
-      "url": "https://arxiv.org/abs/2612.01638",
-      "source": "arXiv (cs.SD)",
-      "published_iso": "2026-12-01T12:03:45Z",
-      "excerpt": "MiguMusic V1.0 generates full stereo songs from lyrics and style descriptions and can rearrange existing songs, using a Dual-Objective Music Tokenizer whose semantic and residual acoustic codebooks are trained jointly for next-token prediction and flow-matching reconstruction.",
-      "og_image": null,
-      "keyword": "AI music generation",
+      "title": "K팝 시장 'AI 아이돌' 우후죽순…버추얼 이어 새 성공모델 될까",
+      "url": "https://www.yna.co.kr/view/AKR20261204174300005",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-06T07:55:01+09:00",
+      "excerpt": "서리아·뮤오이십삼·가든라이크 등 멤버의 외모·목소리·음악·영상을 생성형 AI로 구현한 AI 아이돌이 잇달아 데뷔하고 있다. 낮은 제작비가 무기지만 일시적 유행이라는 관측과 인간·AI 공존 전망이 엇갈린다. (SEORIA 단독 기사는 이미 게재됨 — 트렌드 종합 기사)",
+      "og_image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+      "keywords": [
+        "AI 음악",
+        "AI vocal cloning"
+      ],
       "category": "music"
     },
     {
-      "title": "MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption",
-      "url": "https://arxiv.org/abs/2611.37719",
-      "source": "arXiv (cs.SD)",
-      "published_iso": "2026-11-27T16:37:47Z",
-      "excerpt": "MusicSTAR routes attention so each song section follows its own part of a single long structured caption, fixing autoregressive song generators that leak conditions across sections and giving section-level temporal control from one prompt.",
+      "title": "\"매장서 AI캐럴 틀어볼까\"…'저작권 부담 없는' 연말 배경음악 확산",
+      "url": "https://www.newsis.com/view/NISX20261204_0003896389",
+      "source": "뉴시스",
+      "published_iso": "2026-12-06T09:00:00+09:00",
+      "excerpt": "크리스마스를 앞두고 카페·식당·헬스장 등 자영업자 사이에서 저작권료 부담이 없는 AI 생성 캐럴이 매장 배경음악 대안으로 떠오르고 있다. 공연권료 징수 구조와 AI 음악의 저작권 공백 문제를 함께 짚는다.",
+      "og_image": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+      "keywords": [
+        "AI 음악",
+        "generative music"
+      ],
+      "category": "music"
+    },
+    {
+      "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+      "url": "https://arxiv.org/abs/2612.00553",
+      "source": "arXiv",
+      "published_iso": "2026-11-30T23:40:53Z",
+      "excerpt": "Aria-Structure is a multi-turn musical system where users play a prompt on piano, the model generates continuations, and users can interrupt with follow-up themes that the system interweaves - a chat-like, structure-aware interaction with a symbolic music model.",
       "og_image": null,
-      "keyword": "text-to-music",
+      "keywords": [
+        "real-time AI music",
+        "generative music"
+      ],
+      "category": "music"
+    },
+    {
+      "title": "When Good Harmony Is Not Enough: Preserving Human Intention in Explainable Music Generation",
+      "url": "https://arxiv.org/abs/2611.38263",
+      "source": "arXiv",
+      "published_iso": "2026-11-27T20:33:15Z",
+      "excerpt": "Study of automatic harmonization showing technically correct chord progressions don't necessarily match human expectations; tests whether explicit guidance toward harmonic stability improves perceived quality in explainable music generation.",
+      "og_image": null,
+      "keywords": [
+        "AI songwriting",
+        "generative music"
+      ],
+      "category": "music"
+    },
+    {
+      "title": "VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization",
+      "url": "https://arxiv.org/abs/2611.38813",
+      "source": "arXiv",
+      "published_iso": "2026-11-28T13:21:25Z",
+      "excerpt": "VoicePalette assigns each lyric line of a multi-singer song to the member who sings it, using song-context singer embeddings rather than per-line ECAPA2 embeddings plus Viterbi smoothing; aimed at group (e.g. K-pop) line distribution.",
+      "og_image": null,
+      "keywords": [
+        "AI vocal cloning",
+        "text-to-music"
+      ],
       "category": "music",
       "history_match": {
-        "score": 0.312,
-        "date": "2026-12-01",
-        "url": "https://arxiv.org/abs/2611.37668",
-        "title": "SongSculpt: Plan-Conditioned Fine-Grained Song Generation via Structured Temporal Planning",
-        "band": "related"
+        "score": 0.463,
+        "date": "2026-11-30",
+        "url": "https://arxiv.org/abs/2611.33247",
+        "title": "Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding",
+        "band": "likely-repeat"
       }
-    },
-    {
-      "title": "Universal Music Fires Back Against Nvidia's Subpoena Opposition While Kicking Off the DistroKid Document Requests",
-      "url": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/",
-      "source": "Digital Music News",
-      "published_iso": "2026-12-04T07:30:54+00:00",
-      "excerpt": "UMG and Sony answered Nvidia venture arm NVentures' motion to quash a deposition in the Suno case, insisting its Suno due diligence and knowledge of training-related copyright risk is relevant; UMG also served DistroKid with its first document-production requests in the AI-slop suit.",
-      "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal.jpg",
-      "keyword": "Suno",
-      "category": "music",
-      "history_match": {
-        "score": 0.386,
-        "date": "2026-11-12",
-        "url": "https://www.digitalmusicnews.com/2026/11/11/nvidia-suno-umg-subpoena-quash-motion/",
-        "title": "Nvidia Moves to Quash Burdensome UMG v. Suno Subpoena",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Intellectual property expert Hayleigh Bosher launches UK petition calling for personality rights after widespread concern over digital replicas",
-      "url": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/",
-      "source": "CMU",
-      "published_iso": "2026-12-02T16:37:28Z",
-      "excerpt": "After 5000 performers signed an open letter seeking legal control over their voice and likeness in the AI era, IP academic Hayleigh Bosher launched a UK petition calling for personality rights, citing widespread concern over AI digital replicas.",
-      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png",
-      "keyword": "AI vocal cloning",
-      "category": "music"
-    },
-    {
-      "title": "ARIA Pushes Back on AI Committee Recommendations",
-      "url": "https://themusicnetwork.com/news/joint-select-committee-ai-report-response",
-      "source": "The Music Network",
-      "published_iso": "2026-11-24T05:23:24.200Z",
-      "excerpt": "ARIA rejected the basis of the copyright recommendations in the Australian Joint Select Committee on Artificial Intelligence report, saying they are detached from repeated rightsholder evidence on AI training. Related Guardian story (11-20) already carded — follow-up only.",
-      "og_image": "https://images-r2-1.thebrag.com/tmn/uploads/2026/11/computer-cassidy-cloupet.jpg?v=1795497652258",
-      "keyword": "music AI licensing",
-      "category": "music"
-    },
-    {
-      "title": "Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME",
-      "url": "https://arxiv.org/abs/2612.05860",
-      "source": "arXiv (cs.SD)",
-      "published_iso": "2026-12-03T14:56:10Z",
-      "excerpt": "Adapting DIME attribution to Qwen2.5-Omni-7B and AudioFlamingo3 on HumMusQA, the authors find audio's unimodal contribution is often sufficient but rarely necessary for music question answering, exposing how much audio LLMs lean on text. Weak design hook.",
-      "og_image": null,
-      "keyword": "generative music",
-      "category": "music"
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 9,
+    "kept": 10,
     "against_days": 5
   },
   "story_dedup": {
@@ -134,31 +172,6 @@
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-06",
-      "title": "PianoBench: Evaluating Musical Perception and Reasoning in Language Models",
-      "url": "http://arxiv.org/abs/2611.03839v1"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Pro Tools now features AI stem separation",
-      "url": "https://musictech.com/news/pro-tools-now-features-ai-stem-separation/"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "ElevenLabs now lets users publish AI-generated music directly on SoundCloud",
-      "url": "https://techcrunch.com/2026/11/05/elevenlabs-now-lets-users-publish-ai-generated-music-directly-on-soundcloud/"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "DDEX Announces ElevenLabs as First AI Company to Join Membership",
-      "url": "https://www.digitalmusicnews.com/2026/11/05/ddex-elevenlabs-first-ai-company/"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Splice's new AI DAW feels like a cheat code for music production",
-      "url": "https://www.musicradar.com/music-tech/splices-new-ai-daw-feels-like-a-cheat-code-for-music-production-but-it-left-us-with-one-big-question"
-    },
     {
       "date": "2026-11-07",
       "title": "Mashup Edu's AI-agent Nia is designed to 'run the business side' of indie acts' careers",
@@ -873,6 +886,31 @@
       "date": "2026-12-05",
       "title": "AI 활용곡이 1위하는 시대…저작권법 개정 논의 토론회",
       "url": "https://www.yna.co.kr/view/AKR20261204147800005"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+      "url": "https://arxiv.org/abs/2612.01638"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Intellectual property expert Hayleigh Bosher launches UK petition calling for personality rights after widespread concern over digital replicas",
+      "url": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "DomoAI Updates InkoAI Agent to Make Music Videos Through Chat",
+      "url": "https://mixing.co.kr/en/45049"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Overloud Adds Neural Amp Modeler Support to THU for iOS",
+      "url": "https://mixing.co.kr/en/45055"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Universal Music Fires Back Against Nvidia's Subpoena Opposition While Kicking Off the DistroKid Document Requests",
+      "url": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/"
     }
   ]
 }

@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "design",
   "items": [
     {
-      "title": "Free, fully local AI motion capture 'RGB MoCap' turns video into 3D animation with Blender/UE links (完全ローカルで動く無料AIモーションキャプチャ「RGB MoCap」)",
-      "url": "https://cginterest.com/2026/12/05/rgb-mocap/",
-      "source": "CGinterest",
-      "category": "render",
+      "tool": "Figma",
+      "category": "figma",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "title": "MagicPath launches Juice-1, the first design taste model",
+      "url": "https://pasqualepillitteri.it/en/news/39597/magicpath-launches-juice-1-first-design-taste-model",
+      "source": "Pasquale Pillitteri",
+      "published_iso": "2026-12-05T16:24:00Z",
+      "og_image": "https://tryjuice.ai/brand/juice-preview-half.jpg",
+      "excerpt": "MagicPath's Juice-1 (tryjuice.ai, launched by Pietro Schirano on X Dec 4) is a research-preview LLM trained to reason as a designer: it turns a brief into a finished HTML page with its own generated images and is meant to be called by other agents as a visual-taste consultant; MagicPath's 'Slop Off' test claims 92% slop-free pages vs 67%.",
+      "rationale": "New model release aimed squarely at design taste — callable by other agents as a visual-quality consultant; directly relevant to designers fighting generic AI UI."
+    },
+    {
       "tool": "KeyShot",
+      "category": "render",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-05T20:04:00+09:00",
-      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d.webp",
-      "excerpt": "toyxyz's free Windows app uses AI to convert ordinary camera footage of people into 3D animation, exporting to Blender and Unreal Engine (off-list outlet; render had no fresher on-list model).",
-      "rationale": "New free, local tool: designers and animators can get mocap from plain video into Blender/UE tomorrow, no suit or cloud fees."
+      "title": "Ideogram for Adobe Illustrator: generate vectors and images",
+      "url": "https://ideogram.ai/features/adobe-illustrator/",
+      "source": "Ideogram",
+      "published_iso": "2026-12-04T18:02:21Z",
+      "og_image": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
+      "excerpt": "Ideogram launched an Adobe Illustrator plugin (announced on X Dec 4, listed on Adobe Exchange) that generates editable SVG vectors and images, vectorizes images and makes prompted edits without leaving Illustrator; free to install, generation uses workspace credits. Published time taken from the launch post on X (status 2128912809471648023).",
+      "rationale": "Primary-source launch: editable SVG generation and vectorization inside Illustrator — changes a vector designer's workflow tomorrow."
     },
     {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Ai2 / Hugging Face",
-      "category": "render",
       "tool": "KeyShot",
+      "category": "render",
       "accent": "#3b6bff",
       "motif": "sphere",
-      "published_iso": "2026-12-03T15:55:32Z",
-      "og_image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
-      "excerpt": "Ai2 released Molmo 3, an open VLM with training data and code that can ground and reason about 3D scenes from images (uncarded fallback per planner).",
-      "rationale": "Primary-source open release: a fully open VLM that grounds and reasons about 3D scenes, a new building block for spatial/3D design tooling."
+      "title": "Comfy Agent がデスクトップアプリでも利用可能に！アプリ内チャットでノードの作成",
+      "url": "https://cginterest.com/2026/12/06/comfy-agent-desktop/",
+      "source": "CGinterest",
+      "published_iso": "2026-12-06T07:27:00+09:00",
+      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch.webp",
+      "excerpt": "Comfy Org made Comfy Agent — the AI agent that builds ComfyUI workflows through in-app chat, creating and wiring nodes — available in the Comfy Desktop app for local ComfyUI (announced Dec 4 local time).",
+      "rationale": "New availability release: chat-driven node building now runs on local ComfyUI Desktop, not just cloud — a distinct release from the 11-19 Comfy Cloud custom-nodes card."
     },
     {
-      "title": "AI drawing-check app built on veteran know-how deployed at Kanagawa Kiki (熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入)",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
-      "source": "MONOist (ITmedia)",
-      "category": "cad",
-      "tool": "Text-to-CAD",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "published_iso": "2026-12-04T11:00:00Z",
-      "og_image": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news014.jpg",
-      "excerpt": "Accela Technology's multimodal gen-AI app checks engineering drawings against approved past drawings, specs and expert judgement rules to speed design review (off-list; cad had no fresh on-list item).",
-      "rationale": "Real deployment of multimodal AI for engineering drawing review: a concrete case of AI encoding expert design-check rules."
-    },
-    {
-      "title": "The designer you can't afford to cut",
-      "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
-      "source": "UX Collective",
-      "category": "tokens",
       "tool": "Design Tokens",
+      "category": "tokens",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "published_iso": "2026-12-02T22:16:37Z",
-      "og_image": "https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
-      "excerpt": "Author tested an AI design-system auditor (white-on-white approved colours, a correctly-working toggle) and argues its failures show which design judgement can't be cut. Date from RSS (site Cloudflare-blocked); barely inside window.",
-      "rationale": "Concrete test of an AI design-system auditor and its failure modes; tells teams where human review must stay in the token/system loop."
+      "title": "Why LLMs Ship the Same Purple Dashboard (and How to Stop It)",
+      "url": "https://dev.to/robust_true_try/why-llms-ship-the-same-purple-dashboard-and-how-to-stop-it-5bho",
+      "source": "DEV Community",
+      "published_iso": "2026-12-06T21:55:20Z",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png",
+      "excerpt": "A practical review checklist and lint rules that catch LLM-generated UI slop (default purple gradients, generic dashboards) before it reaches your branch.",
+      "rationale": "Actionable: concrete review checklist and lint rules to block AI-UI slop at the PR stage — a different angle (enforcement) from the 11-28 'give it real components' piece."
     },
     {
-      "title": "Handwritten fonts are making a comeback, and it's all thanks to AI",
-      "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
-      "source": "Creative Bloq",
-      "category": "workflow",
       "tool": "AI Workflow",
+      "category": "workflow",
       "accent": "#ff5a4d",
       "motif": "frame",
-      "published_iso": "2026-12-05T12:00:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg",
-      "excerpt": "Monotype's Jordan Bell on how AI-generated sameness is driving demand for handwritten, imperfect typefaces.",
-      "rationale": "Monotype-sourced type-trend signal: AI sameness pushing brands toward handwritten faces; informs typeface choices now."
+      "title": "Textual Architecture: Designing with Words in the Age of AI",
+      "url": "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai",
+      "source": "ArchDaily",
+      "published_iso": "2026-12-05T07:30:00Z",
+      "og_image": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+      "excerpt": "The words architects use change what AI draws: ArchDaily tests three prompts for Aires Mateus's House in Leiria, weighing precise technical language against poetic description in image generation.",
+      "rationale": "Hands-on prompt experiment from a reputable architecture outlet — technical vs poetic language for AI image generation; adds architecture to the category spread."
     }
   ],
   "dedup": {
     "checks": {
-      "https://cginterest.com/2026/12/05/rgb-mocap/": {
+      "https://pasqualepillitteri.it/en/news/39597/magicpath-launches-juice-1-first-design-taste-model": {
         "verdict": "new",
-        "nearest": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
+        "nearest": "https://kingy.ai/blog/gestalt-ai-design-benchmark/",
         "new_action": ""
       },
-      "https://huggingface.co/blog/allenai/molmo3": {
+      "https://ideogram.ai/features/adobe-illustrator/": {
         "verdict": "new",
-        "nearest": "https://huggingface.co/blog/3d-lora-finetuning",
+        "nearest": "",
         "new_action": ""
       },
-      "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html": {
+      "https://cginterest.com/2026/12/06/comfy-agent-desktop/": {
         "verdict": "new",
-        "nearest": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/",
+        "nearest": "https://blog.comfy.org/p/your-custom-comfyui-is-now-in-comfy",
         "new_action": ""
       },
-      "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb": {
+      "https://dev.to/robust_true_try/why-llms-ship-the-same-purple-dashboard-and-how-to-stop-it-5bho": {
         "verdict": "new",
-        "nearest": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+        "nearest": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
         "new_action": ""
       },
-      "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts": {
+      "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Swap: #6 DEV 'How to Make Lettering With AI' removed after enrichment found it is SVG Lab's own promotional post (advertorial); replaced by #3 Molmo 3 (Ai2 primary-source open release, no 30-day history match, nearest HF 3D LoRA fine-tuning guide 11-14 is a different topic). Dropped: #1 The Verge 'AI video can now reframe reality' (binding cross-section assignment to movies). #14 Creative Bloq anti-AI font (RMIT Sans AI) = same font story books already published (arstechnica 2026-08-14; lithub 2026-09-04). #16 PTC Orion = likely-repeat of design 12-02 'PTC adds AI tools to Creo and Onshape workflows'. #7 Builder.io Codex November recap = roundup of already-carded Codex releases. #8 Unity vibecoding skipped as games-section territory. Deprioritized: #2 Odyssey podcast (interview), #5 Google Phone APK teardown (unreleased), #18 ChatGPT Dots video, #9 Webflow CTO (engineering-side), #11/#12-#13/#15 lower actionability. Cross-section note: published_urls.json too large to scan fully; orchestrator should run its archive key-term scan for 'RGB MoCap'/'toyxyz', 'Molmo 3', 'Kanagawa Kiki/Accela', 'Monotype handwritten'. Diversity: 5 distinct outlets; render x2 (second accent from palette), cad, tokens, workflow."
+    "note": "Dropped: #13 Creative Bloq Disney 'Holiday Ever After' AI-slop (assigned to movies by orchestrator). #6 madtimes TBWA 'Sans AI' anti-scraper typeface — books carded the anti-AI-scraper font story 2026-08-14 (arstechnica 'new-font-turns-ordinary-webpages-into-nonsense-for-ai-scrapers'); same concept/likely same product, madtimes is a late roundup -> treated as duplicate. #4/#5 TestingCatalog Google Flow Agent / Wan 4.0 'Black Falcon' — unconfirmed leaks. #11 Sulat DESIGN.md — follow-up on DESIGN.md carded 4x, no new release. #8 dev.to 'Giving your coding agent a design system' — same theme as 11-28 behavio1 and 11-20 Supernova AGENTS.md cards (evergreen rehash). #10 dev.to Nano Banana sweater — personal anecdote, outlet already used. #12 Verge Odyssey podcast — robotics/world-model interview, off-topic for design. Ideogram's last card (10-27 SVG model) is outside the 30-day digest; the Illustrator plugin is a new release. Cross-section: published_urls.json is too large to exact-grep with Read-only tools; orchestrator archive scan should confirm Juice-1 / Ideogram Illustrator / Comfy Agent / ArchDaily are absent from other sections."
   }
 }

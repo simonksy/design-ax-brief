@@ -1,607 +1,221 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "music",
   "cards": [
     {
-      "id": "domoai-inkoai-musicvideo",
+      "id": "deezer-recap-ai-label",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "DomoAI의 InkoAI\n대화로 뮤직비디오 제작",
-      "body": "곡을 올리면 스토리보드와 비트에 맞는 장면을 짜고 단계마다 승인을 받는다.",
-      "mini_headline": "InkoAI, 뮤직비디오 제작",
+      "headline": "Deezer 연말 결산\nAI-made 앨범 표시",
+      "body": "My Deezer Year 2026은 AI-generated 곡 앨범을 표시한다.",
+      "mini_headline": "Deezer 결산\nAI 앨범 표시",
       "tool": "Music",
-      "source": "월간 믹싱 (Monthly Mixing)",
-      "url": "https://mixing.co.kr/en/45049",
+      "source": "Music Week",
+      "url": "https://www.musicweek.com/digital/read/bad-bunny-revealed-as-deezer-s-most-streamed-artist-of-2026/095619",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-          },
-          {
-            "t": "p",
-            "x": "DomoAI가 AI 크리에이티브 어시스턴트 InkoAI Agent에 뮤직비디오 제작 기능을 더했다."
-          },
-          {
-            "t": "p",
-            "x": "크리에이터는 곡을 올리고 대화창 하나에서 뮤직비디오를 만든다. InkoAI Agent가 콘셉트와 캐릭터, 장면을 구상한 뒤 스토리보드를 짠다."
-          },
-          {
-            "t": "p",
-            "x": "비주얼 스타일은 애니메이션부터 실사풍까지 폭넓다. 샷 길이와 전환은 곡의 리듬에 맞춘다. 곡을 자르거나 반복하거나 속도를 바꿀 때는 크리에이터가 승인해야 한다."
-          },
-          {
-            "t": "p",
-            "x": "회사는 어느 언어로 부른 곡이든 립싱크가 된다고 밝혔다. 원하면 가사 자막도 넣는다."
-          },
-          {
-            "t": "p",
-            "x": "주도권은 끝까지 크리에이터가 쥔다. 단계마다 무엇이 나올지 먼저 보고 승인해야 다음 작업으로 넘어간다. 샷은 하나씩 다시 만들 수 있고 이전 버전도 남는다."
-          },
-          {
-            "t": "p",
-            "x": "새 Music Video 기능은 InkoAI Agent의 아홉 번째 Skill이다. 11월 출시 때 추가하겠다고 예고했던 기능으로, 지금 바로 쓸 수 있다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "DomoAI's InkoAI agent now\nmakes music videos via chat",
-          "body": "Upload a song and the agent storyboards it and generates beat-timed shots, pausing for approval at each step.",
-          "mini_headline": "InkoAI makes music videos",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-              },
-              {
-                "t": "p",
-                "x": "DomoAI has added music video creation to InkoAI Agent, its AI creative assistant."
-              },
-              {
-                "t": "p",
-                "x": "Creators can upload their own song and work on a music video within a single conversation. InkoAI Agent develops the concept, characters, and scenes, then creates a storyboard."
-              },
-              {
-                "t": "p",
-                "x": "Visual styles range from anime to a realistic live-action look. Shot lengths and transitions are timed to the song's rhythm. Trimming, looping, or changing the speed of a song requires the creator's approval."
-              },
-              {
-                "t": "p",
-                "x": "According to the company, lip sync is supported for songs sung in any language. Lyric subtitles can also be added if desired."
-              },
-              {
-                "t": "p",
-                "x": "Creators stay in control of the process. At each step, they first review what will be generated, and the next task runs only after their approval. Individual shots can be redone, and previous versions are kept."
-              },
-              {
-                "t": "p",
-                "x": "The new Music Video feature is the ninth Skill in InkoAI Agent. Announced as a planned addition at the November launch, it is available now."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "DomoAI의 InkoAI\n대화로 뮤직비디오 제작",
-          "body": "곡을 올리면 스토리보드와 비트에 맞는 장면을 짜고 단계마다 승인을 받는다.",
-          "mini_headline": "InkoAI, 뮤직비디오 제작",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-              },
-              {
-                "t": "p",
-                "x": "DomoAI가 AI 크리에이티브 어시스턴트 InkoAI Agent에 뮤직비디오 제작 기능을 더했다."
-              },
-              {
-                "t": "p",
-                "x": "크리에이터는 곡을 올리고 대화창 하나에서 뮤직비디오를 만든다. InkoAI Agent가 콘셉트와 캐릭터, 장면을 구상한 뒤 스토리보드를 짠다."
-              },
-              {
-                "t": "p",
-                "x": "비주얼 스타일은 애니메이션부터 실사풍까지 폭넓다. 샷 길이와 전환은 곡의 리듬에 맞춘다. 곡을 자르거나 반복하거나 속도를 바꿀 때는 크리에이터가 승인해야 한다."
-              },
-              {
-                "t": "p",
-                "x": "회사는 어느 언어로 부른 곡이든 립싱크가 된다고 밝혔다. 원하면 가사 자막도 넣는다."
-              },
-              {
-                "t": "p",
-                "x": "주도권은 끝까지 크리에이터가 쥔다. 단계마다 무엇이 나올지 먼저 보고 승인해야 다음 작업으로 넘어간다. 샷은 하나씩 다시 만들 수 있고 이전 버전도 남는다."
-              },
-              {
-                "t": "p",
-                "x": "새 Music Video 기능은 InkoAI Agent의 아홉 번째 Skill이다. 11월 출시 때 추가하겠다고 예고했던 기능으로, 지금 바로 쓸 수 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "DomoAIのInkoAI\n対話でミュージックビデオ",
-          "body": "曲をアップロードすると、絵コンテとビートに合うショットを作り、各段階で承認を待つ。",
-          "mini_headline": "InkoAIでミュージックビデオ制作",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-              },
-              {
-                "t": "p",
-                "x": "DomoAIは、AIクリエイティブアシスタントのInkoAI Agentにミュージックビデオ制作機能を追加した。"
-              },
-              {
-                "t": "p",
-                "x": "クリエイターは自分の曲をアップロードし、ひとつの会話の中でミュージックビデオを制作できる。InkoAI Agentがコンセプト、キャラクター、シーンを練り、絵コンテを作成する。"
-              },
-              {
-                "t": "p",
-                "x": "映像スタイルはアニメからリアルな実写風まで幅広い。ショットの長さやトランジションは曲のリズムに合わせて決まる。曲のトリミング、ループ、速度変更にはクリエイターの承認が必要だ。"
-              },
-              {
-                "t": "p",
-                "x": "同社によると、どの言語で歌われた曲でもリップシンクに対応する。希望すれば歌詞字幕も追加できる。"
-              },
-              {
-                "t": "p",
-                "x": "制作の主導権はクリエイターにある。各段階で生成内容をまず確認し、承認して初めて次の作業が進む。ショット単位でやり直すことができ、以前のバージョンも残る。"
-              },
-              {
-                "t": "p",
-                "x": "新しいMusic Video機能は、InkoAI Agentの九つ目のSkillだ。11月のローンチ時に追加予定として発表されていたもので、現在利用できる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "DomoAI旗下InkoAI\n聊天即可制作音乐视频",
-          "body": "上传歌曲后，智能体会绘制分镜、生成卡准节拍的镜头，并在每一步等待确认。",
-          "mini_headline": "InkoAI可制作音乐视频",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-              },
-              {
-                "t": "p",
-                "x": "DomoAI为其AI创意助手InkoAI Agent新增了音乐视频制作功能。"
-              },
-              {
-                "t": "p",
-                "x": "创作者可以上传自己的歌曲，在同一段对话中完成音乐视频制作。InkoAI Agent会构思概念、角色和场景，再生成分镜脚本。"
-              },
-              {
-                "t": "p",
-                "x": "视觉风格从动漫到逼真的实拍质感都有。镜头时长和转场会配合歌曲节奏。对歌曲进行剪裁、循环或变速，都需要创作者批准。"
-              },
-              {
-                "t": "p",
-                "x": "据该公司介绍，无论歌曲用哪种语言演唱都支持口型同步，也可按需添加歌词字幕。"
-              },
-              {
-                "t": "p",
-                "x": "创作者始终掌控整个流程。每一步都会先查看将要生成的内容，获得批准后才执行下一项任务。单个镜头可以重做，之前的版本也会保留。"
-              },
-              {
-                "t": "p",
-                "x": "新的Music Video功能是InkoAI Agent的第九个Skill。它在11月发布时被宣布为计划新增的功能，现已上线。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El agente InkoAI de DomoAI\ncrea videoclips por chat",
-          "body": "Al subir una canción, el agente crea un guion gráfico y planos al ritmo, y pide aprobación en cada paso.",
-          "mini_headline": "InkoAI crea videoclips",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-              },
-              {
-                "t": "p",
-                "x": "DomoAI ha añadido la creación de videoclips a InkoAI Agent, su asistente creativo de AI."
-              },
-              {
-                "t": "p",
-                "x": "Los creadores pueden subir su propia canción y trabajar en un videoclip dentro de una sola conversación. InkoAI Agent desarrolla el concepto, los personajes y las escenas, y después crea un guion gráfico."
-              },
-              {
-                "t": "p",
-                "x": "Los estilos visuales van del anime a un aspecto realista de imagen real. La duración de los planos y las transiciones se ajustan al ritmo de la canción. Recortar, repetir en bucle o cambiar la velocidad de una canción requiere la aprobación del creador."
-              },
-              {
-                "t": "p",
-                "x": "Según la empresa, la sincronización labial funciona con canciones cantadas en cualquier idioma. También se pueden añadir subtítulos con la letra si se desea."
-              },
-              {
-                "t": "p",
-                "x": "Los creadores mantienen el control del proceso. En cada paso revisan primero lo que se va a generar, y la siguiente tarea solo se ejecuta tras su aprobación. Se pueden rehacer planos individuales y se conservan las versiones anteriores."
-              },
-              {
-                "t": "p",
-                "x": "La nueva función Music Video es la novena Skill de InkoAI Agent. Anunciada como incorporación prevista en el lanzamiento de noviembre, ya está disponible."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "DomoAI의 InkoAI\n대화로 뮤직비디오 제작",
-          "body": "곡을 올리면 스토리보드와 비트에 맞춘 장면을 만들고 단계마다 승인을 거친다.",
-          "mini_headline": "InkoAI, 뮤직비디오 제작",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-              },
-              {
-                "t": "p",
-                "x": "DomoAI가 AI 크리에이티브 어시스턴트 InkoAI Agent에 뮤직비디오 제작 기능을 더했다."
-              },
-              {
-                "t": "p",
-                "x": "크리에이터는 자신의 곡을 올리고 하나의 대화 안에서 뮤직비디오 작업을 할 수 있다. InkoAI Agent가 콘셉트와 캐릭터, 장면을 구상한 뒤 스토리보드를 만든다."
-              },
-              {
-                "t": "p",
-                "x": "비주얼 스타일은 애니메이션부터 사실적인 실사풍까지 폭넓다. 샷 길이와 전환은 곡의 리듬에 맞춘다. 곡을 자르거나 반복하거나 속도를 바꾸려면 크리에이터의 승인이 필요하다."
-              },
-              {
-                "t": "p",
-                "x": "회사에 따르면 어떤 언어로 부른 곡이든 립싱크를 지원한다. 원하면 가사 자막도 넣을 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "과정의 주도권은 크리에이터에게 있다. 단계마다 무엇이 생성될지 먼저 확인하고, 승인한 뒤에야 다음 작업이 진행된다. 샷을 하나씩 다시 만들 수 있고 이전 버전도 남는다."
-              },
-              {
-                "t": "p",
-                "x": "새 Music Video 기능은 InkoAI Agent의 아홉 번째 Skill이다. 11월 출시 때 추가 예정으로 발표됐고, 지금 바로 쓸 수 있다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "DomoAIのInkoAI\n対話でミュージックビデオ",
-          "body": "曲をアップロードすると、絵コンテとビートに合うショットを作り、各段階で承認を待つ。",
-          "mini_headline": "InkoAIでミュージックビデオ制作",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-              },
-              {
-                "t": "p",
-                "x": "DomoAIは、AIクリエイティブアシスタントのInkoAI Agentにミュージックビデオ制作機能を追加した。"
-              },
-              {
-                "t": "p",
-                "x": "クリエイターは自分の曲をアップロードし、ひとつの会話の中でミュージックビデオを制作できる。InkoAI Agentがコンセプト、キャラクター、シーンを練り、絵コンテを作成する。"
-              },
-              {
-                "t": "p",
-                "x": "映像スタイルはアニメからリアルな実写風まで幅広い。ショットの長さやトランジションは曲のリズムに合わせて決まる。曲のトリミング、ループ、速度変更にはクリエイターの承認が必要だ。"
-              },
-              {
-                "t": "p",
-                "x": "同社によると、どの言語で歌われた曲でもリップシンクに対応する。希望すれば歌詞字幕も追加できる。"
-              },
-              {
-                "t": "p",
-                "x": "制作の主導権はクリエイターにある。各段階で生成内容をまず確認し、承認して初めて次の作業が進む。ショット単位でやり直すことができ、以前のバージョンも残る。"
-              },
-              {
-                "t": "p",
-                "x": "新しいMusic Video機能は、InkoAI Agentの九つ目のSkillだ。11月のローンチ時に追加予定として発表されていたもので、現在利用できる。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "DomoAI旗下InkoAI\n聊天即可制作音乐视频",
-          "body": "上传歌曲后，智能体会绘制分镜、生成卡准节拍的镜头，并在每一步等待确认。",
-          "mini_headline": "InkoAI可制作音乐视频",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-              },
-              {
-                "t": "p",
-                "x": "DomoAI为其AI创意助手InkoAI Agent新增了音乐视频制作功能。"
-              },
-              {
-                "t": "p",
-                "x": "创作者可以上传自己的歌曲，在同一段对话中完成音乐视频制作。InkoAI Agent会构思概念、角色和场景，再生成分镜脚本。"
-              },
-              {
-                "t": "p",
-                "x": "视觉风格从动漫到逼真的实拍质感都有。镜头时长和转场会配合歌曲节奏。对歌曲进行剪裁、循环或变速，都需要创作者批准。"
-              },
-              {
-                "t": "p",
-                "x": "据该公司介绍，无论歌曲用哪种语言演唱都支持口型同步，也可按需添加歌词字幕。"
-              },
-              {
-                "t": "p",
-                "x": "创作者始终掌控整个流程。每一步都会先查看将要生成的内容，获得批准后才执行下一项任务。单个镜头可以重做，之前的版本也会保留。"
-              },
-              {
-                "t": "p",
-                "x": "新的Music Video功能是InkoAI Agent的第九个Skill。它在11月发布时被宣布为计划新增的功能，现已上线。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El agente InkoAI de DomoAI\ncrea videoclips por chat",
-          "body": "Al subir una canción, el agente crea un guion gráfico y planos al ritmo, y pide aprobación en cada paso.",
-          "mini_headline": "InkoAI crea videoclips",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
-              },
-              {
-                "t": "p",
-                "x": "DomoAI ha añadido la creación de videoclips a InkoAI Agent, su asistente creativo de AI."
-              },
-              {
-                "t": "p",
-                "x": "Los creadores pueden subir su propia canción y trabajar en un videoclip dentro de una sola conversación. InkoAI Agent desarrolla el concepto, los personajes y las escenas, y después crea un guion gráfico."
-              },
-              {
-                "t": "p",
-                "x": "Los estilos visuales van del anime a un aspecto realista de imagen real. La duración de los planos y las transiciones se ajustan al ritmo de la canción. Recortar, repetir en bucle o cambiar la velocidad de una canción requiere la aprobación del creador."
-              },
-              {
-                "t": "p",
-                "x": "Según la empresa, la sincronización labial funciona con canciones cantadas en cualquier idioma. También se pueden añadir subtítulos con la letra si se desea."
-              },
-              {
-                "t": "p",
-                "x": "Los creadores mantienen el control del proceso. En cada paso revisan primero lo que se va a generar, y la siguiente tarea solo se ejecuta tras su aprobación. Se pueden rehacer planos individuales y se conservan las versiones anteriores."
-              },
-              {
-                "t": "p",
-                "x": "La nueva función Music Video es la novena Skill de InkoAI Agent. Anunciada como incorporación prevista en el lanzamiento de noviembre, ya está disponible."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "bosher-personality-rights-petition",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "AI 복제 막을 인격권\nUK 정부에 도입 청원",
-      "body": "Hayleigh Bosher의 청원은 배우 5,000명의 권리 요구 뒤에 나왔다.",
-      "mini_headline": "UK 인격권 도입 청원",
-      "tool": "Music",
-      "source": "CMU",
-      "url": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/",
-      "accent": "#0070f3",
-      "motif": "sphere",
-      "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+            "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+            "cap": "마드리드에서 공연하는 Bad Bunny (credit: Mariano Regidor/Getty Images)"
           },
           {
             "t": "p",
-            "x": "이번 주 초 배우 5000명이 공개서한에 서명했다. AI 시대에도 자기 목소리와 외모를 통제하도록 법적 보호를 새로 마련하라는 요구다. 뒤이어 IP 전문가 Hayleigh Bosher가 청원을 시작했다. AI가 생성한(AI-generated) 디지털 복제물에서 목소리와 외모를 지키는 인격권을 UK 정부가 도입하라는 내용이다."
+            "x": "2026년 Deezer에서 전 세계 이용자가 가장 많이 스트리밍한 아티스트는 Bad Bunny였다. 이 스트리밍 플랫폼의 연례 My Deezer Year 리포트를 보면 Taylor Swift, Bruno Mars, Michael Jackson, Aya Nakamura도 글로벌 순위에 이름을 올렸다."
           },
           {
             "t": "p",
-            "x": "Bosher는 CMU에 “무단 딥페이크는 창작 산업 종사자의 생계를 점점 더 위협하고 있다”며 새 인격권은 “모두가 자신의 디지털 자아를 소유한다는 뜻”이 될 것이라고 했다."
+            "x": "Deezer 이용자는 한 해 평균 131.8시간 동안 음악을 들으며 아티스트 430명의 곡을 1,076곡 넘게 재생했다. 2026년 가장 많이 스트리밍된 곡은 Olivia Dean의 Man I Need였다. 2026년 발매작 중에서는 Bruno Mars의 I Just Might가, 올해 앨범 중에서는 Swift의 Life Of A Showgirl이 가장 많이 스트리밍됐다."
           },
           {
             "t": "p",
-            "x": "정부는 디지털 복제물을 두고 의견을 수렴하겠다고 이미 약속했다. 하지만 청원은 “더 많은 조치가 필요하다고 본다”며 정부가 “동의 없는 딥페이크와 디지털 복제물, 인간 디지털 트윈으로부터 사람들을 보호하도록 UK 법에 인격권을 도입할 것”을 촉구한다."
+            "x": "2026년판 My Deezer Year는 청취 기록에 AI-generated(AI 생성) 음악이 섞여 있었는지도 알려준다. 가장 많이 들은 앨범 가운데 AI-generated 트랙이 든 앨범이 하나라도 있으면 My Deezer Year 2026 화면에서 그 앨범에 태그가 붙는다."
           },
           {
             "t": "p",
-            "x": "배우라고 해서 자신이 나오는 녹음물의 저작권을 꼭 갖는 건 아니다. UK에는 아직 인격권도 없다. Judi Dench, Cate Blanchett, Kate Winslet 등이 서명한 Equity의 공개서한은 시급한 조치를 요구한다."
+            "x": "“AI는 2026년에도 음악 산업에 계속 영향을 미쳤고, Deezer는 지난 두 해 동안 해온 것처럼 음악 팬과 아티스트 모두를 위해 AI-generated 음악을 탐지하고 태그를 달아 알고리즘 추천에서 제외하고 있다”고 Deezer의 음악·문화 디렉터 Azzedine Fall은 말했다."
           },
           {
             "t": "p",
-            "x": "청원은 의회(Parliament) 웹사이트에 올라 있다. 여섯 달 안에 서명이 10,000명에 이르면 정부가 답해야 한다. 100,000명을 넘기면 토론 안건으로 검토된다."
+            "x": "“AI 음악에 관한 두 번째 국제 설문에서도 전 세계 압도적 다수가 자신이 AI를 듣고 있는지 알고 싶어 한다는 결과가 다시 나왔다. 우리는 투명성을 위한 노력을 이어갈 것이다. 그래서 2026년 처음으로 My Deezer Year 경험에 AI-label을 넣었다.”"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "UK petition seeks personality\nrights against AI replicas",
-          "body": "Hayleigh Bosher's petition follows 5,000 performers asking for legal control over their voice and likeness.",
-          "mini_headline": "UK petition for personality rights",
+          "headline": "Deezer's year-end recap\nnow flags AI-made albums",
+          "body": "Deezer's My Deezer Year 2026 recap now tags most-streamed albums if they include AI-generated tracks.",
+          "mini_headline": "Deezer recap\nflags AI albums",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+                "cap": "Bad Bunny performing in Madrid (credit: Mariano Regidor/Getty Images)"
               },
               {
                 "t": "p",
-                "x": "Earlier this week 5000 performers signed an open letter calling for new legal protections to help people control their voice and likeness in the context of AI. Now IP expert Hayleigh Bosher has set up a petition calling on the UK government to introduce a personality right to protect voice and likeness against AI-generated digital replicas."
+                "x": "Bad Bunny has been named Deezer's most streamed artist worldwide in 2026, topping a global ranking that also features Taylor Swift, Bruno Mars, Michael Jackson and Aya Nakamura, as revealed in the streaming platform's annual My Deezer Year report."
               },
               {
                 "t": "p",
-                "x": "Bosher tells CMU that “unauthorised deepfakes are a growing threat to the livelihood of the creative industry workforce”, and that a new personality right “would mean that everyone owns their digital selves”."
+                "x": "On average, Deezer users listened to 131.8 hours of music across the year, with more than 1,076 songs from 430 artists. Olivia Dean's Man I Need was the most streamed song of 2026, Bruno Mars' I Just Might the most streamed 2026 release, and Swift's Life Of A Showgirl the year's most streamed album."
               },
               {
                 "t": "p",
-                "x": "The government has already committed to a consultation on digital replicas, but the petition says “we think more needs to be done” and calls on the government “to implement personality rights into UK law to protect people against non-consensual deepfakes, digital replicas and human digital twins”."
+                "x": "In the 2026 edition of My Deezer Year, users will also be informed if AI-generated music has been part of their listening history. If one or more of a user's most streamed albums include AI-generated tracks, they will be tagged in the My Deezer Year 2026 experience."
               },
               {
                 "t": "p",
-                "x": "Performers don’t necessarily own the copyright in recordings in which they appear, and personality rights don’t currently exist in the UK. Equity’s open letter, signed by the likes of Judi Dench, Cate Blanchett and Kate Winslet, calls for urgent action."
+                "x": "“AI has continued to impact the music industry in 2026, and Deezer is taking action for the benefit of music fans and artists alike, as we have been doing for the past two years, detecting, tagging and removing AI-generated music from algorithmic recommendations,” said Azzedine Fall, Deezer's director of music & culture."
               },
               {
                 "t": "p",
-                "x": "The petition is on Parliament’s website: at 10,000 signatures over the next six months the government must respond; above 100,000 it will be considered for debate."
+                "x": "“The second edition of our international survey on AI music has once again shown that an overwhelming majority of people across the world want to know if they are listening to AI, and we will continue our commitment to transparency. This is why we are including an AI-label in the My Deezer Year experience for the first time in 2026.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 복제 막을 인격권\nUK 정부에 도입 청원",
-          "body": "Hayleigh Bosher의 청원은 배우 5,000명의 권리 요구 뒤에 나왔다.",
-          "mini_headline": "UK 인격권 도입 청원",
+          "headline": "Deezer 연말 결산\nAI-made 앨범 표시",
+          "body": "My Deezer Year 2026은 AI-generated 곡 앨범을 표시한다.",
+          "mini_headline": "Deezer 결산\nAI 앨범 표시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+                "cap": "마드리드에서 공연하는 Bad Bunny (credit: Mariano Regidor/Getty Images)"
               },
               {
                 "t": "p",
-                "x": "이번 주 초 배우 5000명이 공개서한에 서명했다. AI 시대에도 자기 목소리와 외모를 통제하도록 법적 보호를 새로 마련하라는 요구다. 뒤이어 IP 전문가 Hayleigh Bosher가 청원을 시작했다. AI가 생성한(AI-generated) 디지털 복제물에서 목소리와 외모를 지키는 인격권을 UK 정부가 도입하라는 내용이다."
+                "x": "2026년 Deezer에서 전 세계 이용자가 가장 많이 스트리밍한 아티스트는 Bad Bunny였다. 이 스트리밍 플랫폼의 연례 My Deezer Year 리포트를 보면 Taylor Swift, Bruno Mars, Michael Jackson, Aya Nakamura도 글로벌 순위에 이름을 올렸다."
               },
               {
                 "t": "p",
-                "x": "Bosher는 CMU에 “무단 딥페이크는 창작 산업 종사자의 생계를 점점 더 위협하고 있다”며 새 인격권은 “모두가 자신의 디지털 자아를 소유한다는 뜻”이 될 것이라고 했다."
+                "x": "Deezer 이용자는 한 해 평균 131.8시간 동안 음악을 들으며 아티스트 430명의 곡을 1,076곡 넘게 재생했다. 2026년 가장 많이 스트리밍된 곡은 Olivia Dean의 Man I Need였다. 2026년 발매작 중에서는 Bruno Mars의 I Just Might가, 올해 앨범 중에서는 Swift의 Life Of A Showgirl이 가장 많이 스트리밍됐다."
               },
               {
                 "t": "p",
-                "x": "정부는 디지털 복제물을 두고 의견을 수렴하겠다고 이미 약속했다. 하지만 청원은 “더 많은 조치가 필요하다고 본다”며 정부가 “동의 없는 딥페이크와 디지털 복제물, 인간 디지털 트윈으로부터 사람들을 보호하도록 UK 법에 인격권을 도입할 것”을 촉구한다."
+                "x": "2026년판 My Deezer Year는 청취 기록에 AI-generated(AI 생성) 음악이 섞여 있었는지도 알려준다. 가장 많이 들은 앨범 가운데 AI-generated 트랙이 든 앨범이 하나라도 있으면 My Deezer Year 2026 화면에서 그 앨범에 태그가 붙는다."
               },
               {
                 "t": "p",
-                "x": "배우라고 해서 자신이 나오는 녹음물의 저작권을 꼭 갖는 건 아니다. UK에는 아직 인격권도 없다. Judi Dench, Cate Blanchett, Kate Winslet 등이 서명한 Equity의 공개서한은 시급한 조치를 요구한다."
+                "x": "“AI는 2026년에도 음악 산업에 계속 영향을 미쳤고, Deezer는 지난 두 해 동안 해온 것처럼 음악 팬과 아티스트 모두를 위해 AI-generated 음악을 탐지하고 태그를 달아 알고리즘 추천에서 제외하고 있다”고 Deezer의 음악·문화 디렉터 Azzedine Fall은 말했다."
               },
               {
                 "t": "p",
-                "x": "청원은 의회(Parliament) 웹사이트에 올라 있다. 여섯 달 안에 서명이 10,000명에 이르면 정부가 답해야 한다. 100,000명을 넘기면 토론 안건으로 검토된다."
+                "x": "“AI 음악에 관한 두 번째 국제 설문에서도 전 세계 압도적 다수가 자신이 AI를 듣고 있는지 알고 싶어 한다는 결과가 다시 나왔다. 우리는 투명성을 위한 노력을 이어갈 것이다. 그래서 2026년 처음으로 My Deezer Year 경험에 AI-label을 넣었다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI複製に対抗する\n人格権をUKで請願",
-          "body": "Hayleigh Bosherの請願は、俳優5,000人の声と容姿の権利要求に続く。",
-          "mini_headline": "UKで人格権を求める請願",
+          "headline": "Deezerの年間まとめ\nAI-made アルバム表示",
+          "body": "My Deezer Year 2026はAI-generated曲入りアルバムを表示する。",
+          "mini_headline": "Deezer年間まとめ\nAIアルバム表示",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+                "cap": "マドリードで公演するBad Bunny(credit: Mariano Regidor/Getty Images)"
               },
               {
                 "t": "p",
-                "x": "今週初め、5000人の俳優が、AIの文脈で声と容姿を自らコントロールできるよう新たな法的保護を求める公開書簡に署名した。さらにIP専門家のHayleigh Bosherが、AI-generatedのデジタルレプリカから声と容姿を守る人格権の導入をUK政府に求める請願を立ち上げた。"
+                "x": "Bad Bunnyが2026年のDeezerで世界で最も再生されたアーティストに選ばれた。ストリーミングプラットフォームの年次レポートMy Deezer Yearで明らかになったもので、世界ランキングにはTaylor Swift、Bruno Mars、Michael Jackson、Aya Nakamuraも名を連ねた。"
               },
               {
                 "t": "p",
-                "x": "BosherはCMUに対し、「無許可のディープフェイクはクリエイティブ産業で働く人々の生計を脅かす、増大しつつある脅威だ」と述べ、新たな人格権は「誰もが自分のデジタルな自己を所有することを意味する」と語った。"
+                "x": "Deezerユーザーは年間平均131.8時間音楽を聴き、430組のアーティストによる1,076曲以上を再生した。2026年に最も再生された曲はOlivia DeanのMan I Need、2026年リリース作品で最も再生されたのはBruno MarsのI Just Might、年間で最も再生されたアルバムはSwiftのLife Of A Showgirlだった。"
               },
               {
                 "t": "p",
-                "x": "政府はすでにデジタルレプリカに関する意見公募を約束しているが、請願は「さらなる対応が必要だと考える」とし、「同意のないディープフェイク、デジタルレプリカ、人間のデジタルツインから人々を守るため、UK法に人格権を導入する」よう政府に求めている。"
+                "x": "2026年版のMy Deezer Yearでは、AI-generated(AI生成)音楽が再生履歴に含まれていたかどうかもユーザーに知らせる。最も再生したアルバムの一つ以上にAI-generatedトラックが含まれる場合、My Deezer Year 2026の体験内でタグが付く。"
               },
               {
                 "t": "p",
-                "x": "俳優は自分が出演する録音の著作権を必ずしも持っておらず、UKには現在人格権が存在しない。Judi Dench、Cate Blanchett、Kate Winsletらが署名したEquityの公開書簡は、緊急の対応を求めている。"
+                "x": "「AIは2026年も音楽業界に影響を与え続けており、Deezerはこの二年間と同様、音楽ファンとアーティスト双方のために、AI-generated音楽を検出し、タグ付けし、アルゴリズムによるレコメンドから除外する取り組みを進めている」と、Deezerの音楽・カルチャー担当ディレクター、Azzedine Fallは述べた。"
               },
               {
                 "t": "p",
-                "x": "請願は議会（Parliament）のウェブサイトに掲載されている。今後六か月で署名が10,000筆に達すれば政府は回答しなければならず、100,000筆を超えれば討論の対象として検討される。"
+                "x": "「AI音楽に関する国際調査の第二回でも、世界中の圧倒的多数の人々が自分がAIを聴いているかどうかを知りたいと考えていることが改めて示された。私たちは透明性への取り組みを続ける。だからこそ2026年、My Deezer Yearの体験に初めてAI-labelを導入する」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK请愿设立人格权\n抵御AI数字复制",
-          "body": "Hayleigh Bosher的请愿紧随5,000名表演者要求依法掌控声音与肖像之后。",
-          "mini_headline": "UK人格权请愿",
+          "headline": "Deezer年度回顾\n标记AI-made专辑",
+          "body": "My Deezer Year 2026会标记含AI-generated曲目的热播专辑。",
+          "mini_headline": "Deezer回顾\n标记AI专辑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+                "cap": "Bad Bunny在马德里演出（credit: Mariano Regidor/Getty Images）"
               },
               {
                 "t": "p",
-                "x": "本周早些时候，5000名表演者签署公开信，呼吁出台新的法律保护，让人们在AI背景下掌控自己的声音和肖像。如今，IP专家Hayleigh Bosher发起请愿，呼吁UK政府引入人格权，保护声音和肖像免受AI生成（AI-generated）的数字复制品侵害。"
+                "x": "根据流媒体平台Deezer发布的年度My Deezer Year报告，Bad Bunny被评为2026年Deezer全球播放量最高的艺人，该全球榜单上还有Taylor Swift、Bruno Mars、Michael Jackson和Aya Nakamura。"
               },
               {
                 "t": "p",
-                "x": "Bosher对CMU表示，“未经授权的深度伪造正日益威胁创意产业从业者的生计”，而新的人格权“将意味着每个人都拥有自己的数字自我”。"
+                "x": "Deezer用户全年平均收听131.8小时音乐，听了来自430位艺人的1,076首以上歌曲。Olivia Dean的Man I Need是2026年播放量最高的歌曲，Bruno Mars的I Just Might是2026年新发行作品中播放量最高的，Swift的Life Of A Showgirl则是年度播放量最高的专辑。"
               },
               {
                 "t": "p",
-                "x": "政府已承诺就数字复制品开展咨询，但请愿书表示“我们认为还需要做更多”，并呼吁政府“将人格权纳入UK法律，保护人们免受未经同意的深度伪造、数字复制品和人类数字孪生的侵害”。"
+                "x": "在2026年版My Deezer Year中，用户还会获知其收听记录中是否包含AI-generated（AI生成）音乐。如果用户最常播放的专辑中有一张或多张包含AI-generated曲目，这些专辑将在My Deezer Year 2026体验中被打上标签。"
               },
               {
                 "t": "p",
-                "x": "表演者并不一定拥有其参与录音的版权，而UK目前也不存在人格权。由Judi Dench、Cate Blanchett和Kate Winslet等人签署的Equity公开信呼吁紧急采取行动。"
+                "x": "“2026年，AI持续影响着音乐产业。正如过去两年一样，Deezer正在为音乐爱好者和艺人采取行动，检测、标记AI-generated音乐，并将其从算法推荐中移除。”Deezer音乐与文化总监Azzedine Fall表示。"
               },
               {
                 "t": "p",
-                "x": "该请愿发布在议会（Parliament）网站上：未来六个月内若获得10,000个签名，政府必须作出回应；超过100,000个签名则将被考虑进行辩论。"
+                "x": "“我们第二届AI音乐国际调查再次表明，全球绝大多数人都想知道自己是否在听AI。我们将继续坚持透明度承诺。正因如此，我们在2026年首次在My Deezer Year体验中加入AI-label。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Petición en UK pide derechos\nde personalidad ante la AI",
-          "body": "La petición de Hayleigh Bosher llega tras la de 5,000 intérpretes que exigen control legal sobre su voz e imagen.",
-          "mini_headline": "Petición en UK por derechos de personalidad",
+          "headline": "El resumen anual de Deezer\nya marca álbumes AI-made",
+          "body": "El resumen My Deezer Year 2026 de Deezer marca los álbumes más escuchados que incluyen pistas AI-generated.",
+          "mini_headline": "Deezer marca\nálbumes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+                "cap": "Bad Bunny actuando en Madrid (credit: Mariano Regidor/Getty Images)"
               },
               {
                 "t": "p",
-                "x": "A principios de esta semana, 5000 intérpretes firmaron una carta abierta que pide nuevas protecciones legales para ayudar a las personas a controlar su voz e imagen en el contexto de la AI. Ahora, la experta en propiedad intelectual (IP) Hayleigh Bosher ha lanzado una petición que insta al gobierno de UK a introducir un derecho de personalidad que proteja la voz y la imagen frente a réplicas digitales generadas por AI (AI-generated)."
+                "x": "Bad Bunny ha sido nombrado el artista más escuchado de Deezer en todo el mundo en 2026, al encabezar una clasificación global en la que también figuran Taylor Swift, Bruno Mars, Michael Jackson y Aya Nakamura, según el informe anual My Deezer Year de la plataforma de streaming."
               },
               {
                 "t": "p",
-                "x": "Bosher dice a CMU que “los deepfakes no autorizados son una amenaza creciente para el sustento de los trabajadores de la industria creativa”, y que un nuevo derecho de personalidad “significaría que todos son dueños de su yo digital”."
+                "x": "De media, los usuarios de Deezer escucharon 131.8 horas de música durante el año, con más de 1,076 canciones de 430 artistas. Man I Need, de Olivia Dean, fue la canción más escuchada de 2026; I Just Might, de Bruno Mars, el lanzamiento de 2026 más escuchado, y Life Of A Showgirl, de Swift, el álbum más escuchado del año."
               },
               {
                 "t": "p",
-                "x": "El gobierno ya se ha comprometido a realizar una consulta sobre réplicas digitales, pero la petición afirma que “creemos que hay que hacer más” e insta al gobierno “a incorporar los derechos de personalidad a la legislación de UK para proteger a las personas frente a deepfakes no consentidos, réplicas digitales y gemelos digitales humanos”."
+                "x": "En la edición 2026 de My Deezer Year, los usuarios también sabrán si la música AI-generated ha formado parte de su historial de escucha. Si uno o más de sus álbumes más escuchados incluyen pistas AI-generated, se etiquetarán en la experiencia My Deezer Year 2026."
               },
               {
                 "t": "p",
-                "x": "Los intérpretes no son necesariamente titulares de los derechos de autor de las grabaciones en las que aparecen, y los derechos de personalidad no existen actualmente en UK. La carta abierta de Equity, firmada por figuras como Judi Dench, Cate Blanchett y Kate Winslet, pide medidas urgentes."
+                "x": "“La AI ha seguido afectando a la industria musical en 2026, y Deezer está actuando en beneficio tanto de los fans de la música como de los artistas, como venimos haciendo desde hace dos años, detectando, etiquetando y retirando la música AI-generated de las recomendaciones algorítmicas”, afirmó Azzedine Fall, director de música y cultura de Deezer."
               },
               {
                 "t": "p",
-                "x": "La petición está en el sitio web del Parlamento (Parliament): con 10,000 firmas en los próximos seis meses, el gobierno debe responder; por encima de 100,000, se considerará para debate."
+                "x": "“La segunda edición de nuestra encuesta internacional sobre música con AI ha vuelto a mostrar que una abrumadora mayoría de personas en todo el mundo quiere saber si está escuchando AI, y mantendremos nuestro compromiso con la transparencia. Por eso, en 2026 incluimos por primera vez una AI-label en la experiencia My Deezer Year.”"
               }
             ]
           }
@@ -609,137 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 복제 막을 인격권\nUK 정부에 도입 청원",
-          "body": "Hayleigh Bosher 청원은 배우 5,000명의 권리 요구에 이어졌다.",
-          "mini_headline": "UK 인격권 도입 청원",
+          "headline": "Deezer 연말 결산\nAI-made 앨범 표시",
+          "body": "My Deezer Year 2026은 AI-generated 곡 앨범을 표시한다.",
+          "mini_headline": "Deezer 결산\nAI 앨범 표시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+                "cap": "마드리드에서 공연하는 Bad Bunny (credit: Mariano Regidor/Getty Images)"
               },
               {
                 "t": "p",
-                "x": "이번 주 초 배우 5000명이 AI 시대에 자신의 목소리와 외모를 통제할 수 있도록 새로운 법적 보호를 요구하는 공개서한에 서명했다. 이어 IP 전문가 Hayleigh Bosher가 AI가 생성한(AI-generated) 디지털 복제물로부터 목소리와 외모를 보호하는 인격권을 도입하라고 UK 정부에 촉구하는 청원을 시작했다."
+                "x": "Bad Bunny가 2026년 Deezer에서 전 세계 가장 많이 스트리밍된 아티스트로 선정됐다. 스트리밍 플랫폼의 연례 My Deezer Year 리포트에 따르면, 이 글로벌 순위에는 Taylor Swift, Bruno Mars, Michael Jackson, Aya Nakamura도 이름을 올렸다."
               },
               {
                 "t": "p",
-                "x": "Bosher는 CMU에 “무단 딥페이크는 창작 산업 종사자의 생계를 점점 더 위협하고 있다”며, 새로운 인격권은 “모두가 자신의 디지털 자아를 소유한다는 뜻”이 될 것이라고 말했다."
+                "x": "Deezer 이용자는 한 해 평균 131.8시간 음악을 들었고, 430명의 아티스트가 부른 1,076곡 이상을 감상했다. Olivia Dean의 Man I Need가 2026년 가장 많이 스트리밍된 곡, Bruno Mars의 I Just Might가 2026년 발매작 중 가장 많이 스트리밍된 곡, Swift의 Life Of A Showgirl이 올해 가장 많이 스트리밍된 앨범이었다."
               },
               {
                 "t": "p",
-                "x": "정부는 이미 디지털 복제물에 관한 의견 수렴을 약속했다. 그러나 청원은 “더 많은 조치가 필요하다고 본다”며, 정부가 “동의 없는 딥페이크와 디지털 복제물, 인간 디지털 트윈으로부터 사람들을 보호하도록 UK 법에 인격권을 도입할 것”을 촉구한다."
+                "x": "2026년판 My Deezer Year는 AI-generated(AI 생성) 음악이 청취 기록에 들어 있었는지도 알려준다. 이용자가 가장 많이 스트리밍한 앨범 가운데 하나 이상에 AI-generated 트랙이 있으면, My Deezer Year 2026 화면에서 해당 앨범에 태그가 붙는다."
               },
               {
                 "t": "p",
-                "x": "배우가 자신이 등장하는 녹음물의 저작권을 반드시 갖는 것은 아니며, UK에는 현재 인격권이 없다. Judi Dench, Cate Blanchett, Kate Winslet 등이 서명한 Equity의 공개서한은 시급한 조치를 요구한다."
+                "x": "“AI는 2026년에도 음악 산업에 계속 영향을 미쳤고, Deezer는 지난 두 해 동안 해온 것처럼 음악 팬과 아티스트 모두를 위해 AI-generated 음악을 탐지하고 태그를 달아 알고리즘 추천에서 제외하고 있다”고 Deezer의 음악·문화 디렉터 Azzedine Fall은 말했다."
               },
               {
                 "t": "p",
-                "x": "청원은 의회(Parliament) 웹사이트에 올라 있다. 앞으로 여섯 달 안에 서명이 10,000명에 이르면 정부가 답해야 하고, 100,000명을 넘으면 토론 안건으로 검토된다."
+                "x": "“AI 음악에 관한 두 번째 국제 설문에서도 전 세계 압도적 다수가 자신이 AI를 듣고 있는지 알고 싶어 한다는 결과가 다시 나왔다. 우리는 투명성을 위한 노력을 이어갈 것이다. 그래서 2026년 처음으로 My Deezer Year 경험에 AI-label을 넣었다.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI複製に対抗する\n人格権をUKで請願",
-          "body": "Hayleigh Bosherの請願は、俳優5,000人の声と容姿の権利要求に続く。",
-          "mini_headline": "UKで人格権を求める請願",
+          "headline": "Deezerの年間まとめ\nAI-made アルバム表示",
+          "body": "My Deezer Year 2026はAI-generated曲入りアルバムを表示する。",
+          "mini_headline": "Deezer年間まとめ\nAIアルバム表示",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+                "cap": "マドリードで公演するBad Bunny(credit: Mariano Regidor/Getty Images)"
               },
               {
                 "t": "p",
-                "x": "今週初め、5000人の俳優が、AIの文脈で声と容姿を自らコントロールできるよう新たな法的保護を求める公開書簡に署名した。さらにIP専門家のHayleigh Bosherが、AI-generatedのデジタルレプリカから声と容姿を守る人格権の導入をUK政府に求める請願を立ち上げた。"
+                "x": "Bad Bunnyが2026年のDeezerで世界で最も再生されたアーティストに選ばれた。ストリーミングプラットフォームの年次レポートMy Deezer Yearで明らかになったもので、世界ランキングにはTaylor Swift、Bruno Mars、Michael Jackson、Aya Nakamuraも名を連ねた。"
               },
               {
                 "t": "p",
-                "x": "BosherはCMUに対し、「無許可のディープフェイクはクリエイティブ産業で働く人々の生計を脅かす、増大しつつある脅威だ」と述べ、新たな人格権は「誰もが自分のデジタルな自己を所有することを意味する」と語った。"
+                "x": "Deezerユーザーは年間平均131.8時間音楽を聴き、430組のアーティストによる1,076曲以上を再生した。2026年に最も再生された曲はOlivia DeanのMan I Need、2026年リリース作品で最も再生されたのはBruno MarsのI Just Might、年間で最も再生されたアルバムはSwiftのLife Of A Showgirlだった。"
               },
               {
                 "t": "p",
-                "x": "政府はすでにデジタルレプリカに関する意見公募を約束しているが、請願は「さらなる対応が必要だと考える」とし、「同意のないディープフェイク、デジタルレプリカ、人間のデジタルツインから人々を守るため、UK法に人格権を導入する」よう政府に求めている。"
+                "x": "2026年版のMy Deezer Yearでは、AI-generated(AI生成)音楽が再生履歴に含まれていたかどうかもユーザーに知らせる。最も再生したアルバムの一つ以上にAI-generatedトラックが含まれる場合、My Deezer Year 2026の体験内でタグが付く。"
               },
               {
                 "t": "p",
-                "x": "俳優は自分が出演する録音の著作権を必ずしも持っておらず、UKには現在人格権が存在しない。Judi Dench、Cate Blanchett、Kate Winsletらが署名したEquityの公開書簡は、緊急の対応を求めている。"
+                "x": "「AIは2026年も音楽業界に影響を与え続けており、Deezerはこの二年間と同様、音楽ファンとアーティスト双方のために、AI-generated音楽を検出し、タグ付けし、アルゴリズムによるレコメンドから除外する取り組みを進めている」と、Deezerの音楽・カルチャー担当ディレクター、Azzedine Fallは述べた。"
               },
               {
                 "t": "p",
-                "x": "請願は議会（Parliament）のウェブサイトに掲載されている。今後六か月で署名が10,000筆に達すれば政府は回答しなければならず、100,000筆を超えれば討論の対象として検討される。"
+                "x": "「AI音楽に関する国際調査の第二回でも、世界中の圧倒的多数の人々が自分がAIを聴いているかどうかを知りたいと考えていることが改めて示された。私たちは透明性への取り組みを続ける。だからこそ2026年、My Deezer Yearの体験に初めてAI-labelを導入する」"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK请愿设立人格权\n抵御AI数字复制",
-          "body": "Hayleigh Bosher的请愿紧随5,000名表演者要求依法掌控声音与肖像之后。",
-          "mini_headline": "UK人格权请愿",
+          "headline": "Deezer年度回顾\n标记AI-made专辑",
+          "body": "My Deezer Year 2026会标记含AI-generated曲目的热播专辑。",
+          "mini_headline": "Deezer回顾\n标记AI专辑",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+                "cap": "Bad Bunny在马德里演出（credit: Mariano Regidor/Getty Images）"
               },
               {
                 "t": "p",
-                "x": "本周早些时候，5000名表演者签署公开信，呼吁出台新的法律保护，让人们在AI背景下掌控自己的声音和肖像。如今，IP专家Hayleigh Bosher发起请愿，呼吁UK政府引入人格权，保护声音和肖像免受AI生成（AI-generated）的数字复制品侵害。"
+                "x": "根据流媒体平台Deezer发布的年度My Deezer Year报告，Bad Bunny被评为2026年Deezer全球播放量最高的艺人，该全球榜单上还有Taylor Swift、Bruno Mars、Michael Jackson和Aya Nakamura。"
               },
               {
                 "t": "p",
-                "x": "Bosher对CMU表示，“未经授权的深度伪造正日益威胁创意产业从业者的生计”，而新的人格权“将意味着每个人都拥有自己的数字自我”。"
+                "x": "Deezer用户全年平均收听131.8小时音乐，听了来自430位艺人的1,076首以上歌曲。Olivia Dean的Man I Need是2026年播放量最高的歌曲，Bruno Mars的I Just Might是2026年新发行作品中播放量最高的，Swift的Life Of A Showgirl则是年度播放量最高的专辑。"
               },
               {
                 "t": "p",
-                "x": "政府已承诺就数字复制品开展咨询，但请愿书表示“我们认为还需要做更多”，并呼吁政府“将人格权纳入UK法律，保护人们免受未经同意的深度伪造、数字复制品和人类数字孪生的侵害”。"
+                "x": "在2026年版My Deezer Year中，用户还会获知其收听记录中是否包含AI-generated（AI生成）音乐。如果用户最常播放的专辑中有一张或多张包含AI-generated曲目，这些专辑将在My Deezer Year 2026体验中被打上标签。"
               },
               {
                 "t": "p",
-                "x": "表演者并不一定拥有其参与录音的版权，而UK目前也不存在人格权。由Judi Dench、Cate Blanchett和Kate Winslet等人签署的Equity公开信呼吁紧急采取行动。"
+                "x": "“2026年，AI持续影响着音乐产业。正如过去两年一样，Deezer正在为音乐爱好者和艺人采取行动，检测、标记AI-generated音乐，并将其从算法推荐中移除。”Deezer音乐与文化总监Azzedine Fall表示。"
               },
               {
                 "t": "p",
-                "x": "该请愿发布在议会（Parliament）网站上：未来六个月内若获得10,000个签名，政府必须作出回应；超过100,000个签名则将被考虑进行辩论。"
+                "x": "“我们第二届AI音乐国际调查再次表明，全球绝大多数人都想知道自己是否在听AI。我们将继续坚持透明度承诺。正因如此，我们在2026年首次在My Deezer Year体验中加入AI-label。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Petición en UK pide derechos\nde personalidad ante la AI",
-          "body": "La petición de Hayleigh Bosher llega tras la de 5,000 intérpretes que exigen control legal sobre su voz e imagen.",
-          "mini_headline": "Petición en UK por derechos de personalidad",
+          "headline": "El resumen anual de Deezer\nya marca álbumes AI-made",
+          "body": "El resumen My Deezer Year 2026 de Deezer marca los álbumes más escuchados que incluyen pistas AI-generated.",
+          "mini_headline": "Deezer marca\nálbumes de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/personality-rights.png"
+                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+                "cap": "Bad Bunny actuando en Madrid (credit: Mariano Regidor/Getty Images)"
               },
               {
                 "t": "p",
-                "x": "A principios de esta semana, 5000 intérpretes firmaron una carta abierta que pide nuevas protecciones legales para ayudar a las personas a controlar su voz e imagen en el contexto de la AI. Ahora, la experta en propiedad intelectual (IP) Hayleigh Bosher ha lanzado una petición que insta al gobierno de UK a introducir un derecho de personalidad que proteja la voz y la imagen frente a réplicas digitales generadas por AI (AI-generated)."
+                "x": "Bad Bunny ha sido nombrado el artista más escuchado de Deezer en todo el mundo en 2026, al encabezar una clasificación global en la que también figuran Taylor Swift, Bruno Mars, Michael Jackson y Aya Nakamura, según el informe anual My Deezer Year de la plataforma de streaming."
               },
               {
                 "t": "p",
-                "x": "Bosher dice a CMU que “los deepfakes no autorizados son una amenaza creciente para el sustento de los trabajadores de la industria creativa”, y que un nuevo derecho de personalidad “significaría que todos son dueños de su yo digital”."
+                "x": "De media, los usuarios de Deezer escucharon 131.8 horas de música durante el año, con más de 1,076 canciones de 430 artistas. Man I Need, de Olivia Dean, fue la canción más escuchada de 2026; I Just Might, de Bruno Mars, el lanzamiento de 2026 más escuchado, y Life Of A Showgirl, de Swift, el álbum más escuchado del año."
               },
               {
                 "t": "p",
-                "x": "El gobierno ya se ha comprometido a realizar una consulta sobre réplicas digitales, pero la petición afirma que “creemos que hay que hacer más” e insta al gobierno “a incorporar los derechos de personalidad a la legislación de UK para proteger a las personas frente a deepfakes no consentidos, réplicas digitales y gemelos digitales humanos”."
+                "x": "En la edición 2026 de My Deezer Year, los usuarios también sabrán si la música AI-generated ha formado parte de su historial de escucha. Si uno o más de sus álbumes más escuchados incluyen pistas AI-generated, se etiquetarán en la experiencia My Deezer Year 2026."
               },
               {
                 "t": "p",
-                "x": "Los intérpretes no son necesariamente titulares de los derechos de autor de las grabaciones en las que aparecen, y los derechos de personalidad no existen actualmente en UK. La carta abierta de Equity, firmada por figuras como Judi Dench, Cate Blanchett y Kate Winslet, pide medidas urgentes."
+                "x": "“La AI ha seguido afectando a la industria musical en 2026, y Deezer está actuando en beneficio tanto de los fans de la música como de los artistas, como venimos haciendo desde hace dos años, detectando, etiquetando y retirando la música AI-generated de las recomendaciones algorítmicas”, afirmó Azzedine Fall, director de música y cultura de Deezer."
               },
               {
                 "t": "p",
-                "x": "La petición está en el sitio web del Parlamento (Parliament): con 10,000 firmas en los próximos seis meses, el gobierno debe responder; por encima de 100,000, se considerará para debate."
+                "x": "“La segunda edición de nuestra encuesta internacional sobre música con AI ha vuelto a mostrar que una abrumadora mayoría de personas en todo el mundo quiere saber si está escuchando AI, y mantendremos nuestro compromiso con la transparencia. Por eso, en 2026 incluimos por primera vez una AI-label en la experiencia My Deezer Year.”"
               }
             ]
           }
@@ -747,237 +365,219 @@
       }
     },
     {
-      "id": "overloud-thu-ios-nam",
+      "id": "noiseash-heater3-neural",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Overloud THU\niOS판 NAM 지원",
-      "body": "실제 앰프·페달의 NAM 캡처를 THU에 넣고 Amp Tweaks로 다듬는다.",
-      "mini_headline": "THU iOS, NAM 지원",
+      "headline": "NoiseAsh 플러그인\nHeater 3 뉴럴 AI",
+      "body": "NoiseAsh Heater 3는 일곱 프로세서와 뉴럴 AI를 $79.90에 판다.",
+      "mini_headline": "Heater 3\n뉴럴 AI 믹싱",
       "tool": "Music",
-      "source": "월간 믹싱 (Monthly Mixing)",
-      "url": "https://mixing.co.kr/en/45055",
-      "accent": "#7928ca",
+      "source": "Rekkerd.org",
+      "url": "https://rekkerd.org/noiseash-launches-heater-3-intelligent-mixing-assistant-plugin/",
+      "accent": "#3b6bff",
       "motif": "sphere",
       "full": {
         "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+            "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+            "cap": "NoiseAsh Heater 3"
           },
           {
             "t": "p",
-            "x": "Overloud가 iOS용 기타 앰프 시뮬레이터 THU에 NAM Player를 추가했다."
+            "x": "NoiseAsh가 새 오디오 플러그인을 내놨다. 매우 정밀한 아날로그 사운드에 획기적인 Neural AI-powered(뉴럴 AI 기반) 처리를 더하도록 설계한 제품이다."
           },
           {
             "t": "p",
-            "x": "NAM(Neural Amp Modeler)은 머신러닝으로 실제 앰프와 페달의 소리를 재현하는 기술이다. NAM Player를 쓰면 NAM 프로필을 THU 사운드 체인에 불러온다. 데스크톱 버전에는 11월 v2.2 업데이트로 먼저 들어갔다."
+            "x": "Heater 3에는 강력한 프로세서 7개가 들어 있고 신호 체인은 사용자가 원하는 대로 짤 수 있다."
           },
           {
             "t": "p",
-            "x": "NAM Player는 프로필만 불러오고 끝나지 않는다. Amp Tweaks, AIR(Amp In Room), Fluid Processing 같은 Overloud 고유 기술로 소리까지 다듬는다."
+            "x": "“NoiseAsh의 독자 기술 두 가지, SENSE™ Intelligent sound shaping과 LOBE™ Neural Analog Modeling을 바탕으로 한 Heater 3는 음악적 개성과 현대적 정밀함, 완전히 유연한 처리 환경을 하나로 묶는다."
           },
           {
             "t": "p",
-            "x": "iOS Premium Bundle 보유자는 무료로 업데이트한다. App Store에서 앱을 업데이트하고 'PURCHASE HISTORY'와 'RESTORE ALL PURCHASES'를 차례로 누르면 된다."
+            "x": "Heater 3는 채널 스트립을 넘어서는 완전한 사운드 셰이핑 경험으로, 클래식 아날로그 캐릭터와 Neural Intelligent Technology, 순서를 자유롭게 바꿀 수 있는 프로세서 일곱 개를 강력한 플러그인 하나에 모았다. 시대를 타지 않는 아날로그의 따뜻함부터 과감한 현대 사운드까지, 오디오의 거의 모든 면을 한곳에서 자유롭게 다듬을 수 있다.”"
           },
           {
             "t": "p",
-            "x": "THU Premium Pack에는 NAM Player가 들어 있다. 기타 앰프 90종과 베이스 앰프 4종, 기타 캐비닛 50종과 베이스 캐비닛 2종, 마이크 모델 18종도 담겼다. 캐비닛마다 마이크는 최대 네 개까지 쓴다. 프리셋은 1,000개가 넘는다."
-          },
-          {
-            "t": "p",
-            "x": "THU Premium Pack은 지금 $139.99에서 내린 $79.99에 팔린다. 데스크톱 THU Premium 사용자는 $39.99에 라이선스를 확장할 수 있다."
+            "x": "Heater 3는 Windows와 macOS(VST3, AU, AAX)를 지원하며 지금은 출시가 $79.90 USD(정가 $150 USD)에 살 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Overloud THU for iOS adds\nNeural Amp Modeler support",
-          "body": "Guitarists can now load NAM captures of real amps and pedals into THU's chain and reshape them with Amp Tweaks.",
-          "mini_headline": "THU iOS gets NAM support",
+          "headline": "NoiseAsh Heater 3 pairs\nanalog tone with neural AI",
+          "body": "NoiseAsh's Heater 3 chains seven reorderable processors with neural AI sound shaping for a $79.90 intro price.",
+          "mini_headline": "Heater 3 adds\nneural AI mixing",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+                "cap": "NoiseAsh Heater 3"
               },
               {
                 "t": "p",
-                "x": "Overloud has added the NAM Player to THU, its guitar amp simulator for iOS."
+                "x": "NoiseAsh has announced the release of a new audio plugin that is designed to blend extremely accurate analog sound with groundbreaking Neural AI-powered processing."
               },
               {
                 "t": "p",
-                "x": "NAM (Neural Amp Modeler) is a technology that uses machine learning to recreate the sound of real amps and pedals. The NAM Player lets you load NAM profiles into THU's sound chain. It first arrived in the desktop version with the v2.2 update in November."
+                "x": "Heater 3 features 7 powerful processors in a fully customizable signal-chain."
               },
               {
                 "t": "p",
-                "x": "Beyond loading profiles, the NAM Player lets you shape the sound with Overloud's proprietary technologies, including Amp Tweaks, AIR (Amp In Room), and Fluid Processing."
+                "x": "“Built around two proprietary NoiseAsh technologies, SENSE™ Intelligent sound shaping and LOBE™ Neural Analog Modeling, Heater 3 unites musical character, modern precision and a completely flexible processing environment."
               },
               {
                 "t": "p",
-                "x": "Owners of the iOS Premium Bundle can update for free. After updating the app through the App Store, tap 'PURCHASE HISTORY' and then 'RESTORE ALL PURCHASES' in the app."
+                "x": "More than a channel strip, Heater 3 is a complete sound-shaping experience bringing classic analog character, Neural Intelligent Technology and seven fully reorderable processors together in one powerful plugin. From timeless analog warmth to bold modern sound, it gives you the freedom to shape virtually every aspect of your audio, all in one place.”"
               },
               {
                 "t": "p",
-                "x": "The THU Premium Pack includes the NAM Player. It also offers 90 guitar amps and 4 bass amps, 50 guitar cabinets and 2 bass cabinets, and 18 microphone models. Up to four microphones can be used on each cabinet. More than 1,000 presets are also provided."
-              },
-              {
-                "t": "p",
-                "x": "The THU Premium Pack is currently on sale for $79.99, down from $139.99. Desktop THU Premium users can extend their license for $39.99."
+                "x": "Available for Windows and macOS (VST3, AU and AAX), Heater 3 is on sale for the launch price of $79.90 USD (regular $150 USD)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Overloud THU\niOS판 NAM 지원",
-          "body": "실제 앰프·페달의 NAM 캡처를 THU에 넣고 Amp Tweaks로 다듬는다.",
-          "mini_headline": "THU iOS, NAM 지원",
+          "headline": "NoiseAsh 플러그인\nHeater 3 뉴럴 AI",
+          "body": "NoiseAsh Heater 3는 일곱 프로세서와 뉴럴 AI를 $79.90에 판다.",
+          "mini_headline": "Heater 3\n뉴럴 AI 믹싱",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+                "cap": "NoiseAsh Heater 3"
               },
               {
                 "t": "p",
-                "x": "Overloud가 iOS용 기타 앰프 시뮬레이터 THU에 NAM Player를 추가했다."
+                "x": "NoiseAsh가 새 오디오 플러그인을 내놨다. 매우 정밀한 아날로그 사운드에 획기적인 Neural AI-powered(뉴럴 AI 기반) 처리를 더하도록 설계한 제품이다."
               },
               {
                 "t": "p",
-                "x": "NAM(Neural Amp Modeler)은 머신러닝으로 실제 앰프와 페달의 소리를 재현하는 기술이다. NAM Player를 쓰면 NAM 프로필을 THU 사운드 체인에 불러온다. 데스크톱 버전에는 11월 v2.2 업데이트로 먼저 들어갔다."
+                "x": "Heater 3에는 강력한 프로세서 7개가 들어 있고 신호 체인은 사용자가 원하는 대로 짤 수 있다."
               },
               {
                 "t": "p",
-                "x": "NAM Player는 프로필만 불러오고 끝나지 않는다. Amp Tweaks, AIR(Amp In Room), Fluid Processing 같은 Overloud 고유 기술로 소리까지 다듬는다."
+                "x": "“NoiseAsh의 독자 기술 두 가지, SENSE™ Intelligent sound shaping과 LOBE™ Neural Analog Modeling을 바탕으로 한 Heater 3는 음악적 개성과 현대적 정밀함, 완전히 유연한 처리 환경을 하나로 묶는다."
               },
               {
                 "t": "p",
-                "x": "iOS Premium Bundle 보유자는 무료로 업데이트한다. App Store에서 앱을 업데이트하고 'PURCHASE HISTORY'와 'RESTORE ALL PURCHASES'를 차례로 누르면 된다."
+                "x": "Heater 3는 채널 스트립을 넘어서는 완전한 사운드 셰이핑 경험으로, 클래식 아날로그 캐릭터와 Neural Intelligent Technology, 순서를 자유롭게 바꿀 수 있는 프로세서 일곱 개를 강력한 플러그인 하나에 모았다. 시대를 타지 않는 아날로그의 따뜻함부터 과감한 현대 사운드까지, 오디오의 거의 모든 면을 한곳에서 자유롭게 다듬을 수 있다.”"
               },
               {
                 "t": "p",
-                "x": "THU Premium Pack에는 NAM Player가 들어 있다. 기타 앰프 90종과 베이스 앰프 4종, 기타 캐비닛 50종과 베이스 캐비닛 2종, 마이크 모델 18종도 담겼다. 캐비닛마다 마이크는 최대 네 개까지 쓴다. 프리셋은 1,000개가 넘는다."
-              },
-              {
-                "t": "p",
-                "x": "THU Premium Pack은 지금 $139.99에서 내린 $79.99에 팔린다. 데스크톱 THU Premium 사용자는 $39.99에 라이선스를 확장할 수 있다."
+                "x": "Heater 3는 Windows와 macOS(VST3, AU, AAX)를 지원하며 지금은 출시가 $79.90 USD(정가 $150 USD)에 살 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Overloud THU\niOS版がNAM対応",
-          "body": "実アンプやペダルのNAMキャプチャをTHUに読み込み、Amp Tweaksで調整できる。",
-          "mini_headline": "THU iOS版がNAMに対応",
+          "headline": "NoiseAshの新作\nHeater 3、AI搭載",
+          "body": "NoiseAsh Heater 3は七つの処理部とニューラルAIを$79.90で販売する。",
+          "mini_headline": "Heater 3\nニューラルAIミキシング",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+                "cap": "NoiseAsh Heater 3"
               },
               {
                 "t": "p",
-                "x": "Overloudは、iOS向けギターアンプシミュレーター「THU」にNAM Playerを追加した。"
+                "x": "NoiseAshは、極めて正確なアナログサウンドと画期的なNeural AI-powered(ニューラルAI搭載)処理を融合するよう設計された新しいオーディオプラグインのリリースを発表した。"
               },
               {
                 "t": "p",
-                "x": "NAM（Neural Amp Modeler）は、機械学習で実際のアンプやペダルのサウンドを再現する技術だ。NAM Playerを使えば、NAMプロファイルをTHUのサウンドチェーンに読み込める。この機能は11月のv2.2アップデートでデスクトップ版に先行搭載された。"
+                "x": "Heater 3は、完全にカスタマイズ可能なシグナルチェーンに7つの強力なプロセッサを備える。"
               },
               {
                 "t": "p",
-                "x": "NAM Playerはプロファイルを読み込むだけでなく、Amp Tweaks、AIR（Amp In Room）、Fluid ProcessingといったOverloud独自の技術で音作りができる。"
+                "x": "「NoiseAsh独自の二つの技術、SENSE™ Intelligent sound shapingとLOBE™ Neural Analog Modelingを中核に据えたHeater 3は、音楽的なキャラクター、現代的な精度、そして完全に柔軟な処理環境を一つにまとめる。"
               },
               {
                 "t": "p",
-                "x": "iOS Premium Bundleの所有者は無料でアップデートできる。App Storeでアプリを更新した後、アプリ内で'PURCHASE HISTORY'、続いて'RESTORE ALL PURCHASES'をタップする。"
+                "x": "Heater 3は単なるチャンネルストリップを超えた、総合的なサウンドシェイピング体験だ。クラシックなアナログの質感、Neural Intelligent Technology、自由に並べ替えられる七つのプロセッサを一つの強力なプラグインに集約した。時代を超えたアナログの温かみから大胆なモダンサウンドまで、オーディオのほぼすべての側面を一か所で自在に形づくれる」"
               },
               {
                 "t": "p",
-                "x": "THU Premium PackにはNAM Playerが含まれる。ギターアンプ90種とベースアンプ4種、ギターキャビネット50種とベースキャビネット2種、マイクモデル18種も備える。各キャビネットには最大四本のマイクを使える。プリセットも1,000以上用意されている。"
-              },
-              {
-                "t": "p",
-                "x": "THU Premium Packは現在、$139.99から値下げされ$79.99で販売中だ。デスクトップ版THU Premiumのユーザーは$39.99でライセンスを延長できる。"
+                "x": "Windows・macOS(VST3、AU、AAX)に対応し、Heater 3は発売記念価格$79.90 USD(通常$150 USD)で販売中だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Overloud THU\niOS版支持NAM",
-          "body": "吉他手现可将真实音箱与效果器的NAM捕捉载入THU信号链，并用Amp Tweaks调整。",
-          "mini_headline": "THU iOS版支持NAM",
+          "headline": "NoiseAsh新品\nHeater 3融合神经AI",
+          "body": "NoiseAsh Heater 3串联七个处理器并加入神经AI，首发价$79.90。",
+          "mini_headline": "Heater 3\n加入神经AI混音",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+                "cap": "NoiseAsh Heater 3"
               },
               {
                 "t": "p",
-                "x": "Overloud为其iOS版吉他音箱模拟器THU加入了NAM Player。"
+                "x": "NoiseAsh宣布推出一款新的音频插件，旨在将极其精准的模拟声音与开创性的Neural AI-powered（神经AI驱动）处理相融合。"
               },
               {
                 "t": "p",
-                "x": "NAM（Neural Amp Modeler）是一项利用机器学习重现真实音箱和效果器声音的技术。借助NAM Player，用户可以把NAM配置文件载入THU的音色链。该功能最早于11月随v2.2更新登陆桌面版。"
+                "x": "Heater 3在完全可自定义的信号链中配备7个强大的处理器。"
               },
               {
                 "t": "p",
-                "x": "除了载入配置文件，NAM Player还能借助Overloud的自有技术塑造声音，包括Amp Tweaks、AIR（Amp In Room）和Fluid Processing。"
+                "x": "“Heater 3以NoiseAsh两项专有技术SENSE™ Intelligent sound shaping与LOBE™ Neural Analog Modeling为核心，将音乐个性、现代精度与完全灵活的处理环境融为一体。"
               },
               {
                 "t": "p",
-                "x": "iOS Premium Bundle用户可免费更新。通过App Store更新应用后，在应用内依次点击'PURCHASE HISTORY'和'RESTORE ALL PURCHASES'即可。"
+                "x": "Heater 3不只是一条通道条，而是一套完整的声音塑形体验，将经典模拟特质、Neural Intelligent Technology以及七个可完全重新排序的处理器整合进一款强大的插件。从永恒的模拟温暖到大胆的现代声音，它让你在一处就能自由塑造音频的几乎每个方面。”"
               },
               {
                 "t": "p",
-                "x": "THU Premium Pack包含NAM Player，另提供90款吉他音箱和4款贝斯音箱、50款吉他箱体和2款贝斯箱体，以及18款麦克风模型。每个箱体最多可使用四支麦克风。此外还提供超过1,000个预设。"
-              },
-              {
-                "t": "p",
-                "x": "THU Premium Pack目前促销价为$79.99，原价$139.99。桌面版THU Premium用户可花$39.99扩展许可。"
+                "x": "Heater 3支持Windows和macOS（VST3、AU和AAX），现以首发价$79.90 USD（原价$150 USD）销售。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Overloud THU para iOS añade\nsoporte para Neural Amp Modeler",
-          "body": "Los guitarristas ya pueden cargar capturas NAM de amplificadores y pedales reales en THU y ajustarlas con Amp Tweaks.",
-          "mini_headline": "THU para iOS admite NAM",
+          "headline": "NoiseAsh Heater 3 combina\ntono analógico y AI neuronal",
+          "body": "Heater 3 de NoiseAsh une siete procesadores reordenables y AI neuronal por un precio inicial de $79.90.",
+          "mini_headline": "Heater 3 suma\nmezcla con AI neuronal",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+                "cap": "NoiseAsh Heater 3"
               },
               {
                 "t": "p",
-                "x": "Overloud ha añadido NAM Player a THU, su simulador de amplificadores de guitarra para iOS."
+                "x": "NoiseAsh ha anunciado el lanzamiento de un nuevo plugin de audio diseñado para combinar un sonido analógico de gran precisión con un procesamiento innovador Neural AI-powered."
               },
               {
                 "t": "p",
-                "x": "NAM (Neural Amp Modeler) es una tecnología que usa aprendizaje automático para recrear el sonido de amplificadores y pedales reales. NAM Player permite cargar perfiles NAM en la cadena de sonido de THU. Llegó primero a la versión de escritorio con la actualización v2.2 en noviembre."
+                "x": "Heater 3 incluye 7 potentes procesadores en una cadena de señal totalmente personalizable."
               },
               {
                 "t": "p",
-                "x": "Además de cargar perfiles, NAM Player permite moldear el sonido con tecnologías propias de Overloud, como Amp Tweaks, AIR (Amp In Room) y Fluid Processing."
+                "x": "“Basado en dos tecnologías propias de NoiseAsh, SENSE™ Intelligent sound shaping y LOBE™ Neural Analog Modeling, Heater 3 une carácter musical, precisión moderna y un entorno de procesamiento completamente flexible."
               },
               {
                 "t": "p",
-                "x": "Los propietarios del iOS Premium Bundle pueden actualizar gratis. Tras actualizar la app en la App Store, hay que tocar 'PURCHASE HISTORY' y luego 'RESTORE ALL PURCHASES' dentro de la app."
+                "x": "Más que un channel strip, Heater 3 es una experiencia completa de modelado sonoro que reúne carácter analógico clásico, Neural Intelligent Technology y siete procesadores totalmente reordenables en un único y potente plugin. Desde la calidez analógica atemporal hasta un sonido moderno y contundente, ofrece libertad para moldear prácticamente cada aspecto del audio, todo en un mismo lugar.”"
               },
               {
                 "t": "p",
-                "x": "THU Premium Pack incluye NAM Player. También ofrece 90 amplificadores de guitarra y 4 de bajo, 50 cabinas de guitarra y 2 de bajo, y 18 modelos de micrófono. Se pueden usar hasta cuatro micrófonos por cabina. Además incluye más de 1,000 presets."
-              },
-              {
-                "t": "p",
-                "x": "THU Premium Pack está rebajado a $79.99 desde $139.99. Los usuarios de THU Premium para escritorio pueden ampliar su licencia por $39.99."
+                "x": "Disponible para Windows y macOS (VST3, AU y AAX), Heater 3 se vende al precio de lanzamiento de $79.90 USD (precio habitual: $150 USD)."
               }
             ]
           }
@@ -985,153 +585,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Overloud THU\niOS판 NAM 지원",
-          "body": "실제 앰프·페달의 NAM 캡처를 THU에 넣고 Amp Tweaks로 다듬는다.",
-          "mini_headline": "THU iOS, NAM 지원",
+          "headline": "NoiseAsh 플러그인\nHeater 3 뉴럴 AI",
+          "body": "NoiseAsh Heater 3는 일곱 프로세서와 뉴럴 AI를 $79.90에 판다.",
+          "mini_headline": "Heater 3\n뉴럴 AI 믹싱",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+                "cap": "NoiseAsh Heater 3"
               },
               {
                 "t": "p",
-                "x": "Overloud가 iOS용 기타 앰프 시뮬레이터 THU에 NAM Player를 추가했다."
+                "x": "NoiseAsh가 매우 정밀한 아날로그 사운드와 획기적인 Neural AI-powered(뉴럴 AI 기반) 처리를 결합하도록 설계한 새 오디오 플러그인을 발표했다."
               },
               {
                 "t": "p",
-                "x": "NAM(Neural Amp Modeler)은 머신러닝으로 실제 앰프와 페달의 소리를 재현하는 기술이다. NAM Player로 NAM 프로필을 THU의 사운드 체인에 불러올 수 있다. 이 기능은 11월 v2.2 업데이트로 데스크톱 버전에 먼저 들어갔다."
+                "x": "Heater 3는 완전히 사용자화할 수 있는 신호 체인에 강력한 프로세서 7개를 갖췄다."
               },
               {
                 "t": "p",
-                "x": "NAM Player는 프로필을 불러오는 데 그치지 않고 Amp Tweaks, AIR(Amp In Room), Fluid Processing 등 Overloud 고유 기술로 소리를 다듬게 해 준다."
+                "x": "“NoiseAsh의 독자 기술 두 가지, SENSE™ Intelligent sound shaping과 LOBE™ Neural Analog Modeling을 바탕으로 한 Heater 3는 음악적 개성과 현대적 정밀함, 완전히 유연한 처리 환경을 하나로 묶는다."
               },
               {
                 "t": "p",
-                "x": "iOS Premium Bundle 보유자는 무료로 업데이트할 수 있다. App Store에서 앱을 업데이트한 뒤 앱에서 'PURCHASE HISTORY'와 'RESTORE ALL PURCHASES'를 차례로 누르면 된다."
+                "x": "Heater 3는 채널 스트립을 넘어서는 완전한 사운드 셰이핑 경험으로, 클래식 아날로그 캐릭터와 Neural Intelligent Technology, 순서를 자유롭게 바꿀 수 있는 프로세서 일곱 개를 강력한 플러그인 하나에 모았다. 시대를 타지 않는 아날로그의 따뜻함부터 과감한 현대 사운드까지, 오디오의 거의 모든 면을 한곳에서 자유롭게 다듬을 수 있다.”"
               },
               {
                 "t": "p",
-                "x": "THU Premium Pack에는 NAM Player가 포함된다. 기타 앰프 90종과 베이스 앰프 4종, 기타 캐비닛 50종과 베이스 캐비닛 2종, 마이크 모델 18종도 제공한다. 캐비닛마다 마이크를 최대 네 개까지 쓸 수 있다. 프리셋도 1,000개 넘게 제공한다."
-              },
-              {
-                "t": "p",
-                "x": "THU Premium Pack은 현재 $139.99에서 내린 $79.99에 판매 중이다. 데스크톱 THU Premium 사용자는 $39.99에 라이선스를 확장할 수 있다."
+                "x": "Windows와 macOS(VST3, AU, AAX)용인 Heater 3는 출시가 $79.90 USD(정가 $150 USD)에 판매 중이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Overloud THU\niOS版がNAM対応",
-          "body": "実アンプやペダルのNAMキャプチャをTHUに読み込み、Amp Tweaksで調整できる。",
-          "mini_headline": "THU iOS版がNAMに対応",
+          "headline": "NoiseAshの新作\nHeater 3、AI搭載",
+          "body": "NoiseAsh Heater 3は七つの処理部とニューラルAIを$79.90で販売する。",
+          "mini_headline": "Heater 3\nニューラルAIミキシング",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+                "cap": "NoiseAsh Heater 3"
               },
               {
                 "t": "p",
-                "x": "Overloudは、iOS向けギターアンプシミュレーター「THU」にNAM Playerを追加した。"
+                "x": "NoiseAshは、極めて正確なアナログサウンドと画期的なNeural AI-powered(ニューラルAI搭載)処理を融合するよう設計された新しいオーディオプラグインのリリースを発表した。"
               },
               {
                 "t": "p",
-                "x": "NAM（Neural Amp Modeler）は、機械学習で実際のアンプやペダルのサウンドを再現する技術だ。NAM Playerを使えば、NAMプロファイルをTHUのサウンドチェーンに読み込める。この機能は11月のv2.2アップデートでデスクトップ版に先行搭載された。"
+                "x": "Heater 3は、完全にカスタマイズ可能なシグナルチェーンに7つの強力なプロセッサを備える。"
               },
               {
                 "t": "p",
-                "x": "NAM Playerはプロファイルを読み込むだけでなく、Amp Tweaks、AIR（Amp In Room）、Fluid ProcessingといったOverloud独自の技術で音作りができる。"
+                "x": "「NoiseAsh独自の二つの技術、SENSE™ Intelligent sound shapingとLOBE™ Neural Analog Modelingを中核に据えたHeater 3は、音楽的なキャラクター、現代的な精度、そして完全に柔軟な処理環境を一つにまとめる。"
               },
               {
                 "t": "p",
-                "x": "iOS Premium Bundleの所有者は無料でアップデートできる。App Storeでアプリを更新した後、アプリ内で'PURCHASE HISTORY'、続いて'RESTORE ALL PURCHASES'をタップする。"
+                "x": "Heater 3は単なるチャンネルストリップを超えた、総合的なサウンドシェイピング体験だ。クラシックなアナログの質感、Neural Intelligent Technology、自由に並べ替えられる七つのプロセッサを一つの強力なプラグインに集約した。時代を超えたアナログの温かみから大胆なモダンサウンドまで、オーディオのほぼすべての側面を一か所で自在に形づくれる」"
               },
               {
                 "t": "p",
-                "x": "THU Premium PackにはNAM Playerが含まれる。ギターアンプ90種とベースアンプ4種、ギターキャビネット50種とベースキャビネット2種、マイクモデル18種も備える。各キャビネットには最大四本のマイクを使える。プリセットも1,000以上用意されている。"
-              },
-              {
-                "t": "p",
-                "x": "THU Premium Packは現在、$139.99から値下げされ$79.99で販売中だ。デスクトップ版THU Premiumのユーザーは$39.99でライセンスを延長できる。"
+                "x": "Windows・macOS(VST3、AU、AAX)に対応し、Heater 3は発売記念価格$79.90 USD(通常$150 USD)で販売中だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Overloud THU\niOS版支持NAM",
-          "body": "吉他手现可将真实音箱与效果器的NAM捕捉载入THU信号链，并用Amp Tweaks调整。",
-          "mini_headline": "THU iOS版支持NAM",
+          "headline": "NoiseAsh新品\nHeater 3融合神经AI",
+          "body": "NoiseAsh Heater 3串联七个处理器并加入神经AI，首发价$79.90。",
+          "mini_headline": "Heater 3\n加入神经AI混音",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+                "cap": "NoiseAsh Heater 3"
               },
               {
                 "t": "p",
-                "x": "Overloud为其iOS版吉他音箱模拟器THU加入了NAM Player。"
+                "x": "NoiseAsh宣布推出一款新的音频插件，旨在将极其精准的模拟声音与开创性的Neural AI-powered（神经AI驱动）处理相融合。"
               },
               {
                 "t": "p",
-                "x": "NAM（Neural Amp Modeler）是一项利用机器学习重现真实音箱和效果器声音的技术。借助NAM Player，用户可以把NAM配置文件载入THU的音色链。该功能最早于11月随v2.2更新登陆桌面版。"
+                "x": "Heater 3在完全可自定义的信号链中配备7个强大的处理器。"
               },
               {
                 "t": "p",
-                "x": "除了载入配置文件，NAM Player还能借助Overloud的自有技术塑造声音，包括Amp Tweaks、AIR（Amp In Room）和Fluid Processing。"
+                "x": "“Heater 3以NoiseAsh两项专有技术SENSE™ Intelligent sound shaping与LOBE™ Neural Analog Modeling为核心，将音乐个性、现代精度与完全灵活的处理环境融为一体。"
               },
               {
                 "t": "p",
-                "x": "iOS Premium Bundle用户可免费更新。通过App Store更新应用后，在应用内依次点击'PURCHASE HISTORY'和'RESTORE ALL PURCHASES'即可。"
+                "x": "Heater 3不只是一条通道条，而是一套完整的声音塑形体验，将经典模拟特质、Neural Intelligent Technology以及七个可完全重新排序的处理器整合进一款强大的插件。从永恒的模拟温暖到大胆的现代声音，它让你在一处就能自由塑造音频的几乎每个方面。”"
               },
               {
                 "t": "p",
-                "x": "THU Premium Pack包含NAM Player，另提供90款吉他音箱和4款贝斯音箱、50款吉他箱体和2款贝斯箱体，以及18款麦克风模型。每个箱体最多可使用四支麦克风。此外还提供超过1,000个预设。"
-              },
-              {
-                "t": "p",
-                "x": "THU Premium Pack目前促销价为$79.99，原价$139.99。桌面版THU Premium用户可花$39.99扩展许可。"
+                "x": "Heater 3支持Windows和macOS（VST3、AU和AAX），现以首发价$79.90 USD（原价$150 USD）销售。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Overloud THU para iOS añade\nsoporte para Neural Amp Modeler",
-          "body": "Los guitarristas ya pueden cargar capturas NAM de amplificadores y pedales reales en THU y ajustarlas con Amp Tweaks.",
-          "mini_headline": "THU para iOS admite NAM",
+          "headline": "NoiseAsh Heater 3 combina\ntono analógico y AI neuronal",
+          "body": "Heater 3 de NoiseAsh une siete procesadores reordenables y AI neuronal por un precio inicial de $79.90.",
+          "mini_headline": "Heater 3 suma\nmezcla con AI neuronal",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449499649-04e69bcab9d93314.webp"
+                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+                "cap": "NoiseAsh Heater 3"
               },
               {
                 "t": "p",
-                "x": "Overloud ha añadido NAM Player a THU, su simulador de amplificadores de guitarra para iOS."
+                "x": "NoiseAsh ha anunciado el lanzamiento de un nuevo plugin de audio diseñado para combinar un sonido analógico de gran precisión con un procesamiento innovador Neural AI-powered."
               },
               {
                 "t": "p",
-                "x": "NAM (Neural Amp Modeler) es una tecnología que usa aprendizaje automático para recrear el sonido de amplificadores y pedales reales. NAM Player permite cargar perfiles NAM en la cadena de sonido de THU. Llegó primero a la versión de escritorio con la actualización v2.2 en noviembre."
+                "x": "Heater 3 incluye 7 potentes procesadores en una cadena de señal totalmente personalizable."
               },
               {
                 "t": "p",
-                "x": "Además de cargar perfiles, NAM Player permite moldear el sonido con tecnologías propias de Overloud, como Amp Tweaks, AIR (Amp In Room) y Fluid Processing."
+                "x": "“Basado en dos tecnologías propias de NoiseAsh, SENSE™ Intelligent sound shaping y LOBE™ Neural Analog Modeling, Heater 3 une carácter musical, precisión moderna y un entorno de procesamiento completamente flexible."
               },
               {
                 "t": "p",
-                "x": "Los propietarios del iOS Premium Bundle pueden actualizar gratis. Tras actualizar la app en la App Store, hay que tocar 'PURCHASE HISTORY' y luego 'RESTORE ALL PURCHASES' dentro de la app."
+                "x": "Más que un channel strip, Heater 3 es una experiencia completa de modelado sonoro que reúne carácter analógico clásico, Neural Intelligent Technology y siete procesadores totalmente reordenables en un único y potente plugin. Desde la calidez analógica atemporal hasta un sonido moderno y contundente, ofrece libertad para moldear prácticamente cada aspecto del audio, todo en un mismo lugar.”"
               },
               {
                 "t": "p",
-                "x": "THU Premium Pack incluye NAM Player. También ofrece 90 amplificadores de guitarra y 4 de bajo, 50 cabinas de guitarra y 2 de bajo, y 18 modelos de micrófono. Se pueden usar hasta cuatro micrófonos por cabina. Además incluye más de 1,000 presets."
-              },
-              {
-                "t": "p",
-                "x": "THU Premium Pack está rebajado a $79.99 desde $139.99. Los usuarios de THU Premium para escritorio pueden ampliar su licencia por $39.99."
+                "x": "Disponible para Windows y macOS (VST3, AU y AAX), Heater 3 se vende al precio de lanzamiento de $79.90 USD (precio habitual: $150 USD)."
               }
             ]
           }
@@ -1139,247 +727,15 @@
       }
     },
     {
-      "id": "migumusic-v1-fullsong",
-      "source_lang": "en",
+      "id": "music-ai-carol-store-bgm",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "MiguMusic V1.0\n전곡 생성·편곡까지",
-      "body": "의미·음향 코드북 토크나이저로 가사와 스타일 문구에서 스테레오 곡을 만든다.",
-      "mini_headline": "MiguMusic V1.0 전곡 생성 모델",
+      "headline": "저작권료 부담 없는\nAI 캐럴 매장 확산",
+      "body": "자영업자들이 저작권료 부담 없는 AI 캐럴을 매장 음악으로 찾고 있다.",
+      "mini_headline": "AI 캐럴\n매장 확산",
       "tool": "Music",
-      "source": "arXiv (cs.SD)",
-      "url": "https://arxiv.org/abs/2612.01638",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "가사와 스타일 설명으로 전곡을 생성하려면 오디오 토큰이 두 조건을 갖춰야 한다. 긴 시퀀스에서도 예측 가능해야 하고, 고음질 스테레오 합성에 필요한 음향 디테일도 충분히 담아야 한다. 저자들이 이를 한꺼번에 채우려고 내놓은 것이 Dual-Objective Music Tokenizer(DoMT)다. 다음 토큰 예측과 flow-matching 재구성을 함께 학습한 듀얼 코드북 코덱이다. DoMT는 음악적 내용을 의미 스트림에, 이를 보완하는 음향 디테일을 정렬된 잔차 스트림에 담는다. 두 스트림은 인과 언어 모델 하나가 공유해 병렬로 예측한다."
-          },
-          {
-            "t": "p",
-            "x": "생성한 스트림은 확산 트랜스포머 두 개를 이어 렌더링한다. 첫 번째는 연속적인 스테레오 오디오 잠재 공간으로 도메인 간 재구성을, 두 번째는 음색과 트랜지언트, 공간감을 끌어올리는 도메인 내 정제를 맡는다."
-          },
-          {
-            "t": "p",
-            "x": "SongBench, CMI-RM, AudioBox 점수를 합친 복합 보상으로 오프라인 직접 선호 최적화를 거친다. 편곡 단계에서는 음악 제작 하네스가 후보 편곡을 계획·렌더링하고 프롬프트 준수도와 음악적 품질을 평가한다. 수정 방향은 ABC 표기법으로 쓴 마스킹된 사고 사슬이 잡는다. 이 모델은 Artificial Analysis 음악 생성 리더보드에서 Mureka V9.5에 근접한 순위에 올랐다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "MiguMusic V1.0 generates\nand rearranges full songs",
-          "body": "It builds stereo songs from lyrics and style text with a tokenizer pairing semantic and acoustic codebooks.",
-          "mini_headline": "MiguMusic V1.0 full-song model",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Full-song generation from lyrics and style descriptions requires audio tokens that are predictable over long sequences yet retain enough acoustic detail for high-fidelity stereo synthesis. To meet both requirements, the authors introduce the Dual-Objective Music Tokenizer (DoMT), a dual-codebook codec jointly trained for next-token prediction and flow-matching reconstruction. DoMT represents musical content in a semantic stream and complementary acoustic detail in an aligned residual stream; a shared causal language model predicts both streams in parallel."
-              },
-              {
-                "t": "p",
-                "x": "The generated streams are rendered with two cascaded diffusion transformers: the first performs cross-domain reconstruction to a continuous stereo audio latent, the second performs in-domain refinement to improve timbre, transients, and spatial detail."
-              },
-              {
-                "t": "p",
-                "x": "Scores from SongBench, CMI-RM, and AudioBox are combined into a composite reward for offline direct preference optimization. For rearrangement, a music creation harness plans and renders candidate arrangements, evaluates prompt adherence and musical quality, and applies a masked chain of thought in ABC notation to guide edits. On the Artificial Analysis music generation leaderboard, the model ranks close to Mureka V9.5."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "MiguMusic V1.0\n전곡 생성·편곡까지",
-          "body": "의미·음향 코드북 토크나이저로 가사와 스타일 문구에서 스테레오 곡을 만든다.",
-          "mini_headline": "MiguMusic V1.0 전곡 생성 모델",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "가사와 스타일 설명으로 전곡을 생성하려면 오디오 토큰이 두 조건을 갖춰야 한다. 긴 시퀀스에서도 예측 가능해야 하고, 고음질 스테레오 합성에 필요한 음향 디테일도 충분히 담아야 한다. 저자들이 이를 한꺼번에 채우려고 내놓은 것이 Dual-Objective Music Tokenizer(DoMT)다. 다음 토큰 예측과 flow-matching 재구성을 함께 학습한 듀얼 코드북 코덱이다. DoMT는 음악적 내용을 의미 스트림에, 이를 보완하는 음향 디테일을 정렬된 잔차 스트림에 담는다. 두 스트림은 인과 언어 모델 하나가 공유해 병렬로 예측한다."
-              },
-              {
-                "t": "p",
-                "x": "생성한 스트림은 확산 트랜스포머 두 개를 이어 렌더링한다. 첫 번째는 연속적인 스테레오 오디오 잠재 공간으로 도메인 간 재구성을, 두 번째는 음색과 트랜지언트, 공간감을 끌어올리는 도메인 내 정제를 맡는다."
-              },
-              {
-                "t": "p",
-                "x": "SongBench, CMI-RM, AudioBox 점수를 합친 복합 보상으로 오프라인 직접 선호 최적화를 거친다. 편곡 단계에서는 음악 제작 하네스가 후보 편곡을 계획·렌더링하고 프롬프트 준수도와 음악적 품질을 평가한다. 수정 방향은 ABC 표기법으로 쓴 마스킹된 사고 사슬이 잡는다. 이 모델은 Artificial Analysis 음악 생성 리더보드에서 Mureka V9.5에 근접한 순위에 올랐다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "MiguMusic V1.0\n全曲生成と編曲に対応",
-          "body": "意味と音響のコードブックを組むトークナイザーで、歌詞とスタイル文からステレオ曲を作る。",
-          "mini_headline": "MiguMusic V1.0、全曲生成モデル",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "歌詞とスタイル記述から全曲を生成するには、長い系列でも予測しやすく、かつ高音質ステレオ合成に十分な音響ディテールを保つオーディオトークンが必要だ。この二つの要件を満たすため、著者らはDual-Objective Music Tokenizer（DoMT）を提案する。次トークン予測とフローマッチング再構成を同時に学習したデュアルコードブックのコーデックである。DoMTは音楽内容をセマンティックストリームに、補完的な音響ディテールを整列した残差ストリームに表現し、共有の因果言語モデルが両ストリームを並列に予測する。"
-              },
-              {
-                "t": "p",
-                "x": "生成されたストリームは、二段のカスケード拡散トランスフォーマーでレンダリングされる。一段目は連続的なステレオオーディオ潜在表現へのクロスドメイン再構成を、二段目は音色、トランジェント、空間的ディテールを高めるドメイン内リファインメントを担う。"
-              },
-              {
-                "t": "p",
-                "x": "SongBench、CMI-RM、AudioBoxのスコアを組み合わせた複合報酬で、オフラインの直接選好最適化を行う。編曲では、音楽制作ハーネスが候補アレンジを計画・レンダリングし、プロンプトへの忠実度と音楽的品質を評価したうえで、ABC記譜法によるマスク付き思考連鎖で編集を導く。Artificial Analysisの音楽生成リーダーボードでは、Mureka V9.5に迫る順位につけている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "MiguMusic V1.0\n可生成并重编完整歌曲",
-          "body": "它借助语义与声学双码本分词器，根据歌词和风格文本生成立体声歌曲。",
-          "mini_headline": "MiguMusic V1.0全曲生成模型",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "根据歌词和风格描述生成完整歌曲，需要音频词元既能在长序列上保持可预测性，又保留足够的声学细节以实现高保真立体声合成。为同时满足这两项要求，作者提出了Dual-Objective Music Tokenizer（DoMT），这是一种针对下一词元预测和流匹配重建联合训练的双码本编解码器。DoMT用语义流表示音乐内容，用对齐的残差流表示互补的声学细节；一个共享的因果语言模型并行预测两路流。"
-              },
-              {
-                "t": "p",
-                "x": "生成的流由两个级联扩散变换器渲染：第一个执行跨域重建，得到连续的立体声音频潜变量；第二个执行域内精修，提升音色、瞬态和空间细节。"
-              },
-              {
-                "t": "p",
-                "x": "SongBench、CMI-RM和AudioBox的分数被组合为复合奖励，用于离线直接偏好优化。在重新编曲方面，音乐创作框架会规划并渲染候选编曲，评估提示遵循度和音乐质量，并运用基于ABC记谱法的掩码思维链来引导编辑。在Artificial Analysis音乐生成排行榜上，该模型排名接近Mureka V9.5。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "MiguMusic V1.0 crea y rearregla\ncanciones completas",
-          "body": "Compone canciones estéreo a partir de letras y textos de estilo con un tokenizador de códigos semánticos y acústicos.",
-          "mini_headline": "MiguMusic V1.0, modelo de canción completa",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Generar canciones completas a partir de letras y descripciones de estilo requiere tokens de audio que sean predecibles en secuencias largas y que, a la vez, conserven suficiente detalle acústico para una síntesis estéreo de alta fidelidad. Para cumplir ambos requisitos, los autores presentan Dual-Objective Music Tokenizer (DoMT), un códec de doble libro de códigos entrenado conjuntamente para la predicción del siguiente token y la reconstrucción por flow matching. DoMT representa el contenido musical en un flujo semántico y el detalle acústico complementario en un flujo residual alineado; un modelo de lenguaje causal compartido predice ambos flujos en paralelo."
-              },
-              {
-                "t": "p",
-                "x": "Los flujos generados se renderizan con dos transformers de difusión en cascada: el primero realiza una reconstrucción entre dominios hacia un latente de audio estéreo continuo, y el segundo, un refinamiento dentro del dominio para mejorar el timbre, los transitorios y el detalle espacial."
-              },
-              {
-                "t": "p",
-                "x": "Las puntuaciones de SongBench, CMI-RM y AudioBox se combinan en una recompensa compuesta para la optimización directa de preferencias fuera de línea. Para los rearreglos, un entorno de creación musical planifica y renderiza arreglos candidatos, evalúa la fidelidad al prompt y la calidad musical, y aplica una cadena de pensamiento enmascarada en notación ABC para guiar las ediciones. En la clasificación de generación musical de Artificial Analysis, el modelo se sitúa cerca de Mureka V9.5."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "MiguMusic V1.0\n전곡 생성·편곡까지",
-          "body": "의미·음향 코드북 토크나이저로 가사와 스타일 문구에서 스테레오 곡을 만든다.",
-          "mini_headline": "MiguMusic V1.0 전곡 생성 모델",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "가사와 스타일 설명으로 전곡을 생성하려면, 긴 시퀀스에서도 예측 가능하면서 고음질 스테레오 합성에 필요한 음향 디테일을 충분히 담은 오디오 토큰이 필요하다. 저자들은 두 요건을 함께 충족하려고 Dual-Objective Music Tokenizer(DoMT)를 제안한다. 다음 토큰 예측과 flow-matching 재구성을 함께 학습한 듀얼 코드북 코덱이다. DoMT는 음악적 내용을 의미 스트림에, 이를 보완하는 음향 디테일을 정렬된 잔차 스트림에 담는다. 공유된 인과 언어 모델이 두 스트림을 병렬로 예측한다."
-              },
-              {
-                "t": "p",
-                "x": "생성된 스트림은 두 개의 연쇄 확산 트랜스포머로 렌더링한다. 첫 번째는 연속적인 스테레오 오디오 잠재 공간으로 도메인 간 재구성을, 두 번째는 음색과 트랜지언트, 공간감을 높이는 도메인 내 정제를 맡는다."
-              },
-              {
-                "t": "p",
-                "x": "SongBench, CMI-RM, AudioBox 점수를 합친 복합 보상으로 오프라인 직접 선호 최적화를 수행한다. 편곡에서는 음악 제작 하네스가 후보 편곡을 계획·렌더링하고 프롬프트 준수도와 음악적 품질을 평가하며, ABC 표기법의 마스킹된 사고 사슬로 수정을 이끈다. Artificial Analysis 음악 생성 리더보드에서 이 모델은 Mureka V9.5에 근접한 순위를 기록했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "MiguMusic V1.0\n全曲生成と編曲に対応",
-          "body": "意味と音響のコードブックを組むトークナイザーで、歌詞とスタイル文からステレオ曲を作る。",
-          "mini_headline": "MiguMusic V1.0、全曲生成モデル",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "歌詞とスタイル記述から全曲を生成するには、長い系列でも予測しやすく、かつ高音質ステレオ合成に十分な音響ディテールを保つオーディオトークンが必要だ。この二つの要件を満たすため、著者らはDual-Objective Music Tokenizer（DoMT）を提案する。次トークン予測とフローマッチング再構成を同時に学習したデュアルコードブックのコーデックである。DoMTは音楽内容をセマンティックストリームに、補完的な音響ディテールを整列した残差ストリームに表現し、共有の因果言語モデルが両ストリームを並列に予測する。"
-              },
-              {
-                "t": "p",
-                "x": "生成されたストリームは、二段のカスケード拡散トランスフォーマーでレンダリングされる。一段目は連続的なステレオオーディオ潜在表現へのクロスドメイン再構成を、二段目は音色、トランジェント、空間的ディテールを高めるドメイン内リファインメントを担う。"
-              },
-              {
-                "t": "p",
-                "x": "SongBench、CMI-RM、AudioBoxのスコアを組み合わせた複合報酬で、オフラインの直接選好最適化を行う。編曲では、音楽制作ハーネスが候補アレンジを計画・レンダリングし、プロンプトへの忠実度と音楽的品質を評価したうえで、ABC記譜法によるマスク付き思考連鎖で編集を導く。Artificial Analysisの音楽生成リーダーボードでは、Mureka V9.5に迫る順位につけている。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "MiguMusic V1.0\n可生成并重编完整歌曲",
-          "body": "它借助语义与声学双码本分词器，根据歌词和风格文本生成立体声歌曲。",
-          "mini_headline": "MiguMusic V1.0全曲生成模型",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "根据歌词和风格描述生成完整歌曲，需要音频词元既能在长序列上保持可预测性，又保留足够的声学细节以实现高保真立体声合成。为同时满足这两项要求，作者提出了Dual-Objective Music Tokenizer（DoMT），这是一种针对下一词元预测和流匹配重建联合训练的双码本编解码器。DoMT用语义流表示音乐内容，用对齐的残差流表示互补的声学细节；一个共享的因果语言模型并行预测两路流。"
-              },
-              {
-                "t": "p",
-                "x": "生成的流由两个级联扩散变换器渲染：第一个执行跨域重建，得到连续的立体声音频潜变量；第二个执行域内精修，提升音色、瞬态和空间细节。"
-              },
-              {
-                "t": "p",
-                "x": "SongBench、CMI-RM和AudioBox的分数被组合为复合奖励，用于离线直接偏好优化。在重新编曲方面，音乐创作框架会规划并渲染候选编曲，评估提示遵循度和音乐质量，并运用基于ABC记谱法的掩码思维链来引导编辑。在Artificial Analysis音乐生成排行榜上，该模型排名接近Mureka V9.5。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "MiguMusic V1.0 crea y rearregla\ncanciones completas",
-          "body": "Compone canciones estéreo a partir de letras y textos de estilo con un tokenizador de códigos semánticos y acústicos.",
-          "mini_headline": "MiguMusic V1.0, modelo de canción completa",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Generar canciones completas a partir de letras y descripciones de estilo requiere tokens de audio que sean predecibles en secuencias largas y que, a la vez, conserven suficiente detalle acústico para una síntesis estéreo de alta fidelidad. Para cumplir ambos requisitos, los autores presentan Dual-Objective Music Tokenizer (DoMT), un códec de doble libro de códigos entrenado conjuntamente para la predicción del siguiente token y la reconstrucción por flow matching. DoMT representa el contenido musical en un flujo semántico y el detalle acústico complementario en un flujo residual alineado; un modelo de lenguaje causal compartido predice ambos flujos en paralelo."
-              },
-              {
-                "t": "p",
-                "x": "Los flujos generados se renderizan con dos transformers de difusión en cascada: el primero realiza una reconstrucción entre dominios hacia un latente de audio estéreo continuo, y el segundo, un refinamiento dentro del dominio para mejorar el timbre, los transitorios y el detalle espacial."
-              },
-              {
-                "t": "p",
-                "x": "Las puntuaciones de SongBench, CMI-RM y AudioBox se combinan en una recompensa compuesta para la optimización directa de preferencias fuera de línea. Para los rearreglos, un entorno de creación musical planifica y renderiza arreglos candidatos, evalúa la fidelidad al prompt y la calidad musical, y aplica una cadena de pensamiento enmascarada en notación ABC para guiar las ediciones. En la clasificación de generación musical de Artificial Analysis, el modelo se sitúa cerca de Mureka V9.5."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "umg-nventures-distrokid-filings",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "UMG·Sony 반대\nNVentures 증언거부",
-      "body": "레이블들은 NVentures가 가진 Suno 실사 자료가 사건과 관련 있다고 본다.",
-      "mini_headline": "UMG, NVentures 신청에 반박",
-      "tool": "Music",
-      "source": "Digital Music News",
-      "url": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261204_0003896389",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -1387,179 +743,487 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-            "cap": "Photo Credit: Mariia Shalabaieva"
+            "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+            "cap": "지난 4일 대구 북구 엑스코에서 열린 ‘2026 대구 크리스마스 페어’를 찾은 한 어린이가 크리스마스트리를 바라보고 있다."
           },
           {
             "t": "p",
-            "x": "Suno 관련 소환장을 취소해 달라는 Nvidia의 신청에 Universal Music이 반박했다. 별건인 UMG v. DistroKid 소송에서도 문서 제출 절차가 공식 개시됐다. 이 메이저 음반사는 “AI가 생성한(AI-generated) 저질 콘텐츠로 플랫폼을 뒤덮었다”는 혐의를 다투는 소송에서 유통사에 첫 문서 제출 요청을 보냈다고 확인했다."
+            "x": "크리스마스를 앞두고 카페, 식당, 헬스장 등을 운영하는 자영업자들 사이에서 AI로 만든 캐럴이 매장 음악의 대안으로 떠오르고 있다. 공연권료 부담을 덜면서 연말 분위기를 낼 수 있어서다. 최근 AI 음악에 대한 대중의 거부감이 줄어든 점도 영향을 미쳤다."
           },
           {
             "t": "p",
-            "x": "Suno Series C 투자에 참여한 NVentures는 앞서 Universal Music과 Sony Music의 증언 요구가 “부적절하다”고 반발했다. 메이저 음반사들은 NVentures의 Suno 실사, 투자 전 Suno 경영진과의 관계, 학습과 얽힌 사업·저작권 위험 정보가 중요하다며 물러서지 않는다. 이들은 “NVentures는 Suno 자체 파일에 없을 수도 있는 Suno의 인식에 관한 증거를 갖고 있다”고 적었다."
+            "x": "자영업자 온라인 커뮤니티에는 AI 음악을 매장에서 활용하는 방법을 묻거나 직접 만든 곡을 공유하는 글이 잇따라 올라왔다. 현행 저작권법 시행령 등에 따르면 영업장 면적이 50㎡(약 15평) 이상인 커피 전문점, 체력단련장 등에서 상업용 음반을 재생하려면 면적에 따라 월 수천원에서 수만원의 공연권료를 내야 한다."
           },
           {
             "t": "p",
-            "x": "NVentures가 낸 문서 6,324건도 “크게 부풀려졌다”고 지적했다. “제출된 6,324건 중 4,409건이 NVIDIA 내부 뉴스레터 이메일 한 통의 사본”이라는 것이다."
+            "x": "매장용 AI 배경음악 구독 서비스 '에또뮤직'에 따르면 지난달 전체 음악 재생량은 직전 3개월(8~10월) 월평균보다 50% 늘었고, 1대1 문의 접수 건수도 200% 증가했다."
           },
           {
             "t": "p",
-            "x": "Luke Evans 치안판사(Magistrate Judge)는 Mechanical Licensing Collective에서 스트리밍 수량 데이터를 받게 해 달라는 Suno의 신청을 받아들이라고 권고했다."
+            "x": "한국콘텐츠진흥원 '2025 음악산업백서'에 따르면 AI가 만든 음악을 들어본 적이 있다고 답한 비율은 2024년 40.4%에서 2025년 53.2%로 1년 새 12.8%포인트(p) 높아졌다. 지난달 29일에는 AI를 활용해 만든 발라드곡 '꿈꾸던 어른이 되었나요?'가 SBS '인기가요'에서 1위에 올랐다."
+          },
+          {
+            "t": "p",
+            "x": "이은희 인하대 소비자학과 교수는 \"업주로서는 운영비를 줄일 수 있어 합리적인 선택이 될 수 있다\"면서도 \"향후 AI 음악이 널리 쓰이게 되면 곡의 저작권을 누구에게, 어디까지 인정할지를 둘러싼 분쟁이 새롭게 생겨날 수 있다\"고 내다봤다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "UMG and Sony oppose NVentures\nbid to quash Suno deposition",
-          "body": "The labels argue NVentures' Suno due diligence is relevant, while UMG served DistroKid its first document requests.",
-          "mini_headline": "UMG fights NVentures quash bid",
+        "ko": {
+          "headline": "저작권료 부담 없는\nAI 캐럴 매장 확산",
+          "body": "자영업자들이 저작권료 부담 없는 AI 캐럴을 매장 음악으로 찾고 있다.",
+          "mini_headline": "AI 캐럴\n매장 확산",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-                "cap": "Photo Credit: Mariia Shalabaieva"
+                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+                "cap": "지난 4일 대구 북구 엑스코에서 열린 ‘2026 대구 크리스마스 페어’를 찾은 한 어린이가 크리스마스트리를 바라보고 있다."
               },
               {
                 "t": "p",
-                "x": "Universal Music has fired back against Nvidia’s motion to quash a Suno-related subpoena, and the distinct UMG v. DistroKid showdown’s document-production wheels are officially in motion: the major confirmed serving the distributor with an initial set of document-production requests in its suit over allegedly “flooding platforms with AI-generated slop.”"
+                "x": "크리스마스를 앞두고 카페, 식당, 헬스장 등을 운영하는 자영업자들 사이에서 AI로 만든 캐럴이 매장 음악의 대안으로 떠오르고 있다. 공연권료 부담을 덜면서 연말 분위기를 낼 수 있어서다. 최근 AI 음악에 대한 대중의 거부감이 줄어든 점도 영향을 미쳤다."
               },
               {
                 "t": "p",
-                "x": "NVentures, a Suno Series C participant, had taken aim at Universal Music’s and Sony Music’s “inappropriate” deposition demand. The majors are adamant about the value of information concerning NVentures’ Suno due diligence, pre-investment relationship with Suno brass, and training-related business and copyright risks. “NVentures holds evidence of Suno’s state of mind that Suno’s own files may not contain,” they wrote."
+                "x": "자영업자 온라인 커뮤니티에는 AI 음악을 매장에서 활용하는 방법을 묻거나 직접 만든 곡을 공유하는 글이 잇따라 올라왔다. 현행 저작권법 시행령 등에 따르면 영업장 면적이 50㎡(약 15평) 이상인 커피 전문점, 체력단련장 등에서 상업용 음반을 재생하려면 면적에 따라 월 수천원에서 수만원의 공연권료를 내야 한다."
               },
               {
                 "t": "p",
-                "x": "They called NVentures’ 6,324-document production “vastly overstated”: “4,409 of the 6,324 documents in the production are copies of one internal NVIDIA newsletter email.”"
+                "x": "매장용 AI 배경음악 구독 서비스 '에또뮤직'에 따르면 지난달 전체 음악 재생량은 직전 3개월(8~10월) 월평균보다 50% 늘었고, 1대1 문의 접수 건수도 200% 증가했다."
               },
               {
                 "t": "p",
-                "x": "Separately, Magistrate Judge Luke Evans recommended approving Suno’s motion to compel stream-volume data from the Mechanical Licensing Collective."
+                "x": "한국콘텐츠진흥원 '2025 음악산업백서'에 따르면 AI가 만든 음악을 들어본 적이 있다고 답한 비율은 2024년 40.4%에서 2025년 53.2%로 1년 새 12.8%포인트(p) 높아졌다. 지난달 29일에는 AI를 활용해 만든 발라드곡 '꿈꾸던 어른이 되었나요?'가 SBS '인기가요'에서 1위에 올랐다."
+              },
+              {
+                "t": "p",
+                "x": "이은희 인하대 소비자학과 교수는 \"업주로서는 운영비를 줄일 수 있어 합리적인 선택이 될 수 있다\"면서도 \"향후 AI 음악이 널리 쓰이게 되면 곡의 저작권을 누구에게, 어디까지 인정할지를 둘러싼 분쟁이 새롭게 생겨날 수 있다\"고 내다봤다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "UMG·Sony 반대\nNVentures 증언거부",
-          "body": "레이블들은 NVentures가 가진 Suno 실사 자료가 사건과 관련 있다고 본다.",
-          "mini_headline": "UMG, NVentures 신청에 반박",
+        "en": {
+          "headline": "Royalty-free AI carols\nspread through small shops",
+          "body": "Small business owners are turning to AI carols as in-store music that carries no copyright fee burden.",
+          "mini_headline": "AI carols\nspread to shops",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-                "cap": "Photo Credit: Mariia Shalabaieva"
+                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+                "cap": "A child looks at a Christmas tree at the ‘2026 Daegu Christmas Fair’ held at EXCO in Buk-gu, Daegu, on the 4th."
               },
               {
                 "t": "p",
-                "x": "Suno 관련 소환장을 취소해 달라는 Nvidia의 신청에 Universal Music이 반박했다. 별건인 UMG v. DistroKid 소송에서도 문서 제출 절차가 공식 개시됐다. 이 메이저 음반사는 “AI가 생성한(AI-generated) 저질 콘텐츠로 플랫폼을 뒤덮었다”는 혐의를 다투는 소송에서 유통사에 첫 문서 제출 요청을 보냈다고 확인했다."
+                "x": "Ahead of Christmas, AI-made carols are emerging as an alternative for in-store music among self-employed owners running cafés, restaurants and gyms. They can set a year-end mood while easing the burden of performance rights fees. Lower public resistance to AI music lately has also played a part."
               },
               {
                 "t": "p",
-                "x": "Suno Series C 투자에 참여한 NVentures는 앞서 Universal Music과 Sony Music의 증언 요구가 “부적절하다”고 반발했다. 메이저 음반사들은 NVentures의 Suno 실사, 투자 전 Suno 경영진과의 관계, 학습과 얽힌 사업·저작권 위험 정보가 중요하다며 물러서지 않는다. 이들은 “NVentures는 Suno 자체 파일에 없을 수도 있는 Suno의 인식에 관한 증거를 갖고 있다”고 적었다."
+                "x": "Posts asking how to use AI music in stores, or sharing songs owners made themselves, have appeared one after another in online communities for the self-employed. Under the current Enforcement Decree of the Copyright Act and related rules, coffee shops, fitness centers and similar businesses with a floor area of 50㎡ (about 15 pyeong) or more must pay performance rights fees of several thousand to tens of thousands of won a month, depending on size, to play commercial recordings."
               },
               {
                 "t": "p",
-                "x": "NVentures가 낸 문서 6,324건도 “크게 부풀려졌다”고 지적했다. “제출된 6,324건 중 4,409건이 NVIDIA 내부 뉴스레터 이메일 한 통의 사본”이라는 것이다."
+                "x": "According to ‘Etto Music’, a subscription service for in-store AI background music, total music plays last month rose 50% over the monthly average of the previous 3 months (August–October, months 8~10), and 1:1 inquiries rose 200%."
               },
               {
                 "t": "p",
-                "x": "Luke Evans 치안판사(Magistrate Judge)는 Mechanical Licensing Collective에서 스트리밍 수량 데이터를 받게 해 달라는 Suno의 신청을 받아들이라고 권고했다."
+                "x": "According to the Korea Creative Content Agency’s ‘2025 Music Industry White Paper’, the share of respondents who said they had heard AI-made music rose 12.8%p in 1 year, from 40.4% in 2024 to 53.2% in 2025. On the 29th of last month, the AI-assisted ballad ‘Have I Become the Adult I Dreamed Of?’ reached No. 1 on SBS’s ‘Inkigayo’."
+              },
+              {
+                "t": "p",
+                "x": "Lee Eun-hee, a professor of consumer science at Inha University, said, “For owners, it can be a rational choice because it lowers operating costs,” but predicted, “If AI music comes into wide use, new disputes may arise over to whom, and how far, a song’s copyright should be recognized.”"
               }
             ]
           }
         },
         "ja": {
-          "headline": "UMGとSonyが反論\nNVenturesの証言拒否",
-          "body": "NVenturesのSuno精査は重要とし、UMGはDistroKidに文書を請求した。",
-          "mini_headline": "UMG、NVenturesの申し立てに反対",
+          "headline": "著作権料の負担なし\nAIキャロルが店に拡大",
+          "body": "自営業者が著作権料の負担がないAIキャロルを店のBGMとして求めている。",
+          "mini_headline": "AIキャロル\n店舗に拡大",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-                "cap": "Photo Credit: Mariia Shalabaieva"
+                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+                "cap": "4日、大邱北区のEXCOで開かれた「2026 大邱クリスマスフェア」を訪れた子どもがクリスマスツリーを見つめている。"
               },
               {
                 "t": "p",
-                "x": "Universal Musicは、Suno関連の召喚状の取り消しを求めるNvidiaの申し立てに反論した。これとは別のUMG v. DistroKid訴訟でも、文書提出の手続きが正式に動き出した。同メジャーは「AI-generatedのスロップでプラットフォームをあふれさせた」とされる件をめぐる訴訟で、配信会社に最初の文書提出要求を送達したことを認めた。"
+                "x": "クリスマスを前に、カフェや飲食店、ジムなどを営む自営業者の間で、AIで作ったキャロルが店内音楽の代替として浮上している。演奏権料の負担を抑えつつ年末の雰囲気を演出できるためだ。最近、AI音楽に対する大衆の抵抗感が薄れたことも影響した。"
               },
               {
                 "t": "p",
-                "x": "SunoのSeries Cに参加したNVenturesは、Universal MusicとSony Musicによる証言録取の要求を「不適切」だと批判していた。メジャー側は、NVenturesによるSunoのデューデリジェンス、投資前のSuno幹部との関係、学習に関わる事業・著作権リスクについての情報の価値を強く主張している。「NVenturesは、Suno自身のファイルにはないかもしれないSunoの認識を示す証拠を持っている」と記した。"
+                "x": "自営業者向けのオンラインコミュニティには、AI音楽を店でどう活用するかを尋ねたり、自作の曲を共有したりする投稿が相次いでいる。現行の著作権法施行令などによれば、営業面積が50㎡(約15坪)以上のコーヒー専門店やフィットネス施設などで商業用レコードを再生するには、面積に応じて月数千ウォンから数万ウォンの演奏権料を支払わなければならない。"
               },
               {
                 "t": "p",
-                "x": "さらに、NVenturesの6,324件の文書提出は「大幅に誇張されている」とし、「提出された6,324件のうち4,409件は、NVIDIA社内ニュースレターのメール一通のコピーだ」と指摘した。"
+                "x": "店舗向けAI BGM購読サービス「エトミュージック」によると、先月の総再生量は直前3カ月(8~10月)の月平均より50%増え、1対1の問い合わせ件数も200%増加した。"
               },
               {
                 "t": "p",
-                "x": "これとは別に、Luke Evans治安判事（Magistrate Judge）は、Mechanical Licensing Collectiveからストリーム数データの提出を求めるSunoの申し立てを認めるよう勧告した。"
+                "x": "韓国コンテンツ振興院の「2025 音楽産業白書」によると、AIが作った音楽を聴いたことがあると答えた割合は2024年の40.4%から2025年は53.2%へと、1年で12.8%ポイント(p)上昇した。先月29日には、AIを活用して作られたバラード曲「夢見ていた大人になれましたか?」がSBS「人気歌謡」で1位を獲得した。"
+              },
+              {
+                "t": "p",
+                "x": "仁荷大学消費者学科のイ・ウンヒ教授は「店主にとっては運営費を削減できるため合理的な選択になり得る」としつつも、「今後AI音楽が広く使われるようになれば、曲の著作権を誰に、どこまで認めるかをめぐる紛争が新たに生じる可能性がある」との見方を示した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UMG与Sony反对\nNVentures免于作证",
-          "body": "厂牌称NVentures的Suno尽调相关，UMG向DistroKid提出首批文件请求。",
-          "mini_headline": "UMG反对NVentures撤销申请",
+          "headline": "无需版权费负担\nAI圣诞歌走进店铺",
+          "body": "个体经营者们正在寻找无版权费负担的AI圣诞歌，用作店内背景音乐。",
+          "mini_headline": "AI圣诞歌\n走进店铺",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-                "cap": "Photo Credit: Mariia Shalabaieva"
+                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+                "cap": "4日，一名儿童在大邱北区EXCO举办的“2026 大邱圣诞博览会”上凝望圣诞树。"
               },
               {
                 "t": "p",
-                "x": "Universal Music对Nvidia撤销一项Suno相关传票的动议作出回击；另一桩UMG v. DistroKid诉讼的文件披露程序也已正式启动：这家主要唱片公司确认，已在其指控对方“用AI生成（AI-generated）的垃圾内容淹没平台”的诉讼中，向该发行商送达了首批文件披露请求。"
+                "x": "圣诞节前夕，在经营咖啡馆、餐厅、健身房等的个体经营者之间，用AI制作的圣诞歌正成为店内音乐的替代选择。因为既能减轻表演权使用费负担，又能营造年末氛围。近来大众对AI音乐的抵触情绪减弱，也产生了影响。"
               },
               {
                 "t": "p",
-                "x": "作为Suno Series C轮投资参与方，NVentures此前抨击Universal Music和Sony Music的取证要求“不恰当”。几大唱片公司坚称，有关NVentures对Suno的尽职调查、投资前与Suno高层的关系，以及训练相关的商业和版权风险的信息具有价值。他们写道：“NVentures掌握着Suno自身文件中可能没有的、关于Suno主观意图的证据。”"
+                "x": "个体经营者网络社区里接连出现询问如何在店内使用AI音乐、或分享自制歌曲的帖子。根据现行《著作权法施行令》等规定，营业面积在50㎡（约15坪）以上的咖啡专卖店、健身场所等若要播放商业唱片，须按面积每月缴纳数千韩元至数万韩元不等的表演权使用费。"
               },
               {
                 "t": "p",
-                "x": "他们称NVentures提交的6,324份文件“严重夸大”：“在提交的6,324份文件中，有4,409份是同一封NVIDIA内部通讯邮件的副本。”"
+                "x": "据门店AI背景音乐订阅服务“Etto Music”称，上月音乐总播放量比此前3个月（8~10月）的月均值增长50%，1对1咨询受理量也增加了200%。"
               },
               {
                 "t": "p",
-                "x": "另外，治安法官（Magistrate Judge）Luke Evans建议批准Suno的动议，要求Mechanical Licensing Collective提供流媒体播放量数据。"
+                "x": "据韩国文化内容振兴院《2025 音乐产业白皮书》，表示听过AI制作音乐的受访者比例从2024年的40.4%升至2025年的53.2%，1年间上升12.8个百分点（p）。上月29日，借助AI创作的抒情歌曲《我成为梦想中的大人了吗？》登上SBS《人气歌谣》第1名。"
+              },
+              {
+                "t": "p",
+                "x": "仁荷大学消费者学系教授李恩熙表示：“对店主而言，这能降低运营成本，可能是合理的选择。”但也预计：“今后AI音乐一旦广泛使用，围绕歌曲著作权应归属于谁、认可到何种程度，可能会产生新的纠纷。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "UMG y Sony rechazan el intento\nde NVentures de evitar declarar",
-          "body": "Los sellos ven relevante la diligencia debida de NVentures sobre Suno; UMG envió a DistroKid sus primeras peticiones.",
-          "mini_headline": "UMG se opone a NVentures",
+          "headline": "Villancicos de AI libres de\nderechos llegan a las tiendas",
+          "body": "Los pequeños comerciantes buscan villancicos hechos con AI para sus locales y evitar el pago de derechos de autor.",
+          "mini_headline": "Villancicos de AI\nen las tiendas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-                "cap": "Photo Credit: Mariia Shalabaieva"
+                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+                "cap": "Un niño contempla un árbol de Navidad en la ‘Feria de Navidad de Daegu 2026’, celebrada el día 4 en EXCO, en Buk-gu, Daegu."
               },
               {
                 "t": "p",
-                "x": "Universal Music ha respondido a la moción de Nvidia para anular una citación relacionada con Suno, y en el litigio independiente UMG v. DistroKid ya se ha puesto en marcha oficialmente la producción de documentos: la discográfica confirmó que entregó a la distribuidora una primera serie de solicitudes de documentos en su demanda por, supuestamente, “inundar las plataformas con basura generada por AI (AI-generated)”."
+                "x": "Ante la Navidad, los villancicos creados con AI surgen como alternativa para la música ambiental entre los autónomos que gestionan cafeterías, restaurantes y gimnasios. Permiten crear ambiente de fin de año con menos carga por derechos de ejecución pública. También ha influido la reciente disminución del rechazo del público hacia la música hecha con AI."
               },
               {
                 "t": "p",
-                "x": "NVentures, participante en la Series C de Suno, había criticado como “inapropiada” la solicitud de declaración de Universal Music y Sony Music. Las discográficas insisten en el valor de la información sobre la diligencia debida de NVentures respecto a Suno, su relación previa a la inversión con la cúpula de Suno y los riesgos empresariales y de derechos de autor vinculados al entrenamiento. “NVentures tiene pruebas del estado mental de Suno que quizá no contengan los propios archivos de Suno”, escribieron."
+                "x": "En las comunidades en línea de autónomos se suceden las publicaciones que preguntan cómo usar música de AI en los locales o comparten canciones hechas por ellos mismos. Según el decreto de aplicación de la Ley de Derechos de Autor vigente y otras normas, las cafeterías especializadas, gimnasios y negocios similares con una superficie de 50㎡ (unos 15 pyeong) o más deben pagar, según su superficie, entre varios miles y decenas de miles de wones al mes en derechos de ejecución pública para reproducir grabaciones comerciales."
               },
               {
                 "t": "p",
-                "x": "Calificaron la producción de 6,324 documentos de NVentures como “muy exagerada”: “4,409 de los 6,324 documentos de la producción son copias de un único correo de un boletín interno de NVIDIA”."
+                "x": "Según ‘Etto Music’, servicio de suscripción de música de fondo con AI para comercios, las reproducciones totales del mes pasado aumentaron un 50% respecto al promedio mensual de los 3 meses anteriores (meses 8~10, de agosto a octubre), y las consultas 1:1 crecieron un 200%."
               },
               {
                 "t": "p",
-                "x": "Por otra parte, el Magistrate Judge Luke Evans recomendó aprobar la moción de Suno para obligar al Mechanical Licensing Collective a entregar datos de volumen de streams."
+                "x": "Según el ‘Libro Blanco de la Industria Musical 2025’ de la Agencia de Contenidos Creativos de Corea, la proporción de quienes dijeron haber escuchado música creada por AI pasó del 40.4% en 2024 al 53.2% en 2025, un alza de 12.8%p en 1 año. El día 29 del mes pasado, la balada ‘¿Me convertí en el adulto que soñaba?’, creada con AI, llegó al puesto 1 de ‘Inkigayo’ de SBS."
+              },
+              {
+                "t": "p",
+                "x": "Lee Eun-hee, docente del Departamento de Ciencias del Consumo de la Universidad Inha, señaló: “Para los propietarios puede ser una opción razonable, ya que reduce los costos operativos”, aunque prevé que “si en el futuro la música de AI se usa ampliamente, podrían surgir nuevas disputas sobre a quién y hasta qué punto se reconocen los derechos de autor de una canción”."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Royalty-free AI carols\nspread through small shops",
+          "body": "Small business owners are turning to AI carols as in-store music that carries no copyright fee burden.",
+          "mini_headline": "AI carols\nspread to shops",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+                "cap": "A child looks at a Christmas tree at the ‘2026 Daegu Christmas Fair’ held at EXCO in Buk-gu, Daegu, on the 4th."
+              },
+              {
+                "t": "p",
+                "x": "Ahead of Christmas, AI-made carols are emerging as an alternative for in-store music among self-employed owners running cafés, restaurants and gyms. They can set a year-end mood while easing the burden of performance rights fees. Lower public resistance to AI music lately has also played a part."
+              },
+              {
+                "t": "p",
+                "x": "Posts asking how to use AI music in stores, or sharing songs owners made themselves, have appeared one after another in online communities for the self-employed. Under the current Enforcement Decree of the Copyright Act and related rules, coffee shops, fitness centers and similar businesses with a floor area of 50㎡ (about 15 pyeong) or more must pay performance rights fees of several thousand to tens of thousands of won a month, depending on size, to play commercial recordings."
+              },
+              {
+                "t": "p",
+                "x": "According to ‘Etto Music’, a subscription service for in-store AI background music, total music plays last month rose 50% over the monthly average of the previous 3 months (August–October, months 8~10), and 1:1 inquiries rose 200%."
+              },
+              {
+                "t": "p",
+                "x": "According to the Korea Creative Content Agency’s ‘2025 Music Industry White Paper’, the share of respondents who said they had heard AI-made music rose 12.8%p in 1 year, from 40.4% in 2024 to 53.2% in 2025. On the 29th of last month, the AI-assisted ballad ‘Have I Become the Adult I Dreamed Of?’ reached No. 1 on SBS’s ‘Inkigayo’."
+              },
+              {
+                "t": "p",
+                "x": "Lee Eun-hee, a professor of consumer science at Inha University, said, “For owners, it can be a rational choice because it lowers operating costs,” but predicted, “If AI music comes into wide use, new disputes may arise over to whom, and how far, a song’s copyright should be recognized.”"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "著作権料の負担なし\nAIキャロルが店に拡大",
+          "body": "自営業者が著作権料の負担がないAIキャロルを店のBGMとして求めている。",
+          "mini_headline": "AIキャロル\n店舗に拡大",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+                "cap": "4日、大邱北区のEXCOで開かれた「2026 大邱クリスマスフェア」を訪れた子どもがクリスマスツリーを見つめている。"
+              },
+              {
+                "t": "p",
+                "x": "クリスマスを前に、カフェや飲食店、ジムなどを営む自営業者の間で、AIで作ったキャロルが店内音楽の代替として浮上している。演奏権料の負担を抑えつつ年末の雰囲気を演出できるためだ。最近、AI音楽に対する大衆の抵抗感が薄れたことも影響した。"
+              },
+              {
+                "t": "p",
+                "x": "自営業者向けのオンラインコミュニティには、AI音楽を店でどう活用するかを尋ねたり、自作の曲を共有したりする投稿が相次いでいる。現行の著作権法施行令などによれば、営業面積が50㎡(約15坪)以上のコーヒー専門店やフィットネス施設などで商業用レコードを再生するには、面積に応じて月数千ウォンから数万ウォンの演奏権料を支払わなければならない。"
+              },
+              {
+                "t": "p",
+                "x": "店舗向けAI BGM購読サービス「エトミュージック」によると、先月の総再生量は直前3カ月(8~10月)の月平均より50%増え、1対1の問い合わせ件数も200%増加した。"
+              },
+              {
+                "t": "p",
+                "x": "韓国コンテンツ振興院の「2025 音楽産業白書」によると、AIが作った音楽を聴いたことがあると答えた割合は2024年の40.4%から2025年は53.2%へと、1年で12.8%ポイント(p)上昇した。先月29日には、AIを活用して作られたバラード曲「夢見ていた大人になれましたか?」がSBS「人気歌謡」で1位を獲得した。"
+              },
+              {
+                "t": "p",
+                "x": "仁荷大学消費者学科のイ・ウンヒ教授は「店主にとっては運営費を削減できるため合理的な選択になり得る」としつつも、「今後AI音楽が広く使われるようになれば、曲の著作権を誰に、どこまで認めるかをめぐる紛争が新たに生じる可能性がある」との見方を示した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "无需版权费负担\nAI圣诞歌走进店铺",
+          "body": "个体经营者们正在寻找无版权费负担的AI圣诞歌，用作店内背景音乐。",
+          "mini_headline": "AI圣诞歌\n走进店铺",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+                "cap": "4日，一名儿童在大邱北区EXCO举办的“2026 大邱圣诞博览会”上凝望圣诞树。"
+              },
+              {
+                "t": "p",
+                "x": "圣诞节前夕，在经营咖啡馆、餐厅、健身房等的个体经营者之间，用AI制作的圣诞歌正成为店内音乐的替代选择。因为既能减轻表演权使用费负担，又能营造年末氛围。近来大众对AI音乐的抵触情绪减弱，也产生了影响。"
+              },
+              {
+                "t": "p",
+                "x": "个体经营者网络社区里接连出现询问如何在店内使用AI音乐、或分享自制歌曲的帖子。根据现行《著作权法施行令》等规定，营业面积在50㎡（约15坪）以上的咖啡专卖店、健身场所等若要播放商业唱片，须按面积每月缴纳数千韩元至数万韩元不等的表演权使用费。"
+              },
+              {
+                "t": "p",
+                "x": "据门店AI背景音乐订阅服务“Etto Music”称，上月音乐总播放量比此前3个月（8~10月）的月均值增长50%，1对1咨询受理量也增加了200%。"
+              },
+              {
+                "t": "p",
+                "x": "据韩国文化内容振兴院《2025 音乐产业白皮书》，表示听过AI制作音乐的受访者比例从2024年的40.4%升至2025年的53.2%，1年间上升12.8个百分点（p）。上月29日，借助AI创作的抒情歌曲《我成为梦想中的大人了吗？》登上SBS《人气歌谣》第1名。"
+              },
+              {
+                "t": "p",
+                "x": "仁荷大学消费者学系教授李恩熙表示：“对店主而言，这能降低运营成本，可能是合理的选择。”但也预计：“今后AI音乐一旦广泛使用，围绕歌曲著作权应归属于谁、认可到何种程度，可能会产生新的纠纷。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Villancicos de AI libres de\nderechos llegan a las tiendas",
+          "body": "Los pequeños comerciantes buscan villancicos hechos con AI para sus locales y evitar el pago de derechos de autor.",
+          "mini_headline": "Villancicos de AI\nen las tiendas",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+                "cap": "Un niño contempla un árbol de Navidad en la ‘Feria de Navidad de Daegu 2026’, celebrada el día 4 en EXCO, en Buk-gu, Daegu."
+              },
+              {
+                "t": "p",
+                "x": "Ante la Navidad, los villancicos creados con AI surgen como alternativa para la música ambiental entre los autónomos que gestionan cafeterías, restaurantes y gimnasios. Permiten crear ambiente de fin de año con menos carga por derechos de ejecución pública. También ha influido la reciente disminución del rechazo del público hacia la música hecha con AI."
+              },
+              {
+                "t": "p",
+                "x": "En las comunidades en línea de autónomos se suceden las publicaciones que preguntan cómo usar música de AI en los locales o comparten canciones hechas por ellos mismos. Según el decreto de aplicación de la Ley de Derechos de Autor vigente y otras normas, las cafeterías especializadas, gimnasios y negocios similares con una superficie de 50㎡ (unos 15 pyeong) o más deben pagar, según su superficie, entre varios miles y decenas de miles de wones al mes en derechos de ejecución pública para reproducir grabaciones comerciales."
+              },
+              {
+                "t": "p",
+                "x": "Según ‘Etto Music’, servicio de suscripción de música de fondo con AI para comercios, las reproducciones totales del mes pasado aumentaron un 50% respecto al promedio mensual de los 3 meses anteriores (meses 8~10, de agosto a octubre), y las consultas 1:1 crecieron un 200%."
+              },
+              {
+                "t": "p",
+                "x": "Según el ‘Libro Blanco de la Industria Musical 2025’ de la Agencia de Contenidos Creativos de Corea, la proporción de quienes dijeron haber escuchado música creada por AI pasó del 40.4% en 2024 al 53.2% en 2025, un alza de 12.8%p en 1 año. El día 29 del mes pasado, la balada ‘¿Me convertí en el adulto que soñaba?’, creada con AI, llegó al puesto 1 de ‘Inkigayo’ de SBS."
+              },
+              {
+                "t": "p",
+                "x": "Lee Eun-hee, docente del Departamento de Ciencias del Consumo de la Universidad Inha, señaló: “Para los propietarios puede ser una opción razonable, ya que reduce los costos operativos”, aunque prevé que “si en el futuro la música de AI se usa ampliamente, podrían surgir nuevas disputas sobre a quién y hasta qué punto se reconocen los derechos de autor de una canción”."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "aria-structure-piano",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Aria-Structure\n피아노로 AI와 공동 작곡",
+      "body": "Aria-Structure로 모델이 잇는 피아노 연주에 새 주제로 끼어든다.",
+      "mini_headline": "채팅형 피아노\n공동 작곡 AI",
+      "tool": "Music",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.00553",
+      "accent": "#7928ca",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "연구진이 공개한 Aria-Structure는 사용자가 채팅하듯 음악 모델과 주고받는 멀티턴 음악 시스템이다. 사용자가 (피아노로) 프롬프트를 주면 모델이 뒷부분을 이어 만들고, 사용자는 그 위에 보조 주제를 얹으며 끼어들 수 있다. 시스템은 이 흐름을 유연하게 엮어 더 큰 음악 구조를 짠다."
+          },
+          {
+            "t": "p",
+            "x": "Aria-Structure의 바탕은 최첨단 자기회귀 음악 모델 Aria다. 다만 Aria는 복잡한 멀티턴 상호작용이나 끼어들기를 염두에 두고 학습한 모델이 아니다. 그래서 저자들은 세 가지 방식을 견줬다. 맥락을 직접 고치는 context-surgery 기준선, Classifier-Free Guidance를 쓰는 선형 보간 방식, 수집한 끼어들기 데이터로 미세조정한 모델이다."
+          },
+          {
+            "t": "p",
+            "x": "선호 쌍 평가에서는 미세조정한 전환 모델이 더 많은 선택을 받았다(승률 75%, 기본 모델은 40%). 창작 시스템과 더 자연스럽게 주고받는 길을 Aria-Structure가 보여준 셈이다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Aria-Structure lets pianists\nsteer an AI co-composer",
+          "body": "Aria-Structure lets users play a piano prompt, then interrupt the model's continuation with new themes it weaves in.",
+          "mini_headline": "Chat-style piano\nco-composing AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "We introduce Aria-Structure, a multi-turn musical system that allows users to interact with music models in a chat-like format: users supply a prompt (on a piano), the model generates completions, and then, the users can interrupt with secondary, follow-up themes. The system flexibly interweaves these into larger musical structures."
+              },
+              {
+                "t": "p",
+                "x": "Aria-Structure is built off of Aria, a state-of-the-art, autoregressive music model; Aria, however, was not trained to handle complex multi-turn interactions or interruptions. The authors compare three mechanisms: a context-surgery baseline, a linear interpolation approach using Classifier-Free Guidance, and a model fine-tuned on a recipe of mined interruption data."
+              },
+              {
+                "t": "p",
+                "x": "We find through preference-pair evaluations that fine-tuned transition models are preferred (win-rate 75%, vs. 40% for the base model). Aria-Structure points toward more naturalistic interaction with creative systems."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Aria-Structure\n피아노로 AI와 공동 작곡",
+          "body": "Aria-Structure로 모델이 잇는 피아노 연주에 새 주제로 끼어든다.",
+          "mini_headline": "채팅형 피아노\n공동 작곡 AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "연구진이 공개한 Aria-Structure는 사용자가 채팅하듯 음악 모델과 주고받는 멀티턴 음악 시스템이다. 사용자가 (피아노로) 프롬프트를 주면 모델이 뒷부분을 이어 만들고, 사용자는 그 위에 보조 주제를 얹으며 끼어들 수 있다. 시스템은 이 흐름을 유연하게 엮어 더 큰 음악 구조를 짠다."
+              },
+              {
+                "t": "p",
+                "x": "Aria-Structure의 바탕은 최첨단 자기회귀 음악 모델 Aria다. 다만 Aria는 복잡한 멀티턴 상호작용이나 끼어들기를 염두에 두고 학습한 모델이 아니다. 그래서 저자들은 세 가지 방식을 견줬다. 맥락을 직접 고치는 context-surgery 기준선, Classifier-Free Guidance를 쓰는 선형 보간 방식, 수집한 끼어들기 데이터로 미세조정한 모델이다."
+              },
+              {
+                "t": "p",
+                "x": "선호 쌍 평가에서는 미세조정한 전환 모델이 더 많은 선택을 받았다(승률 75%, 기본 모델은 40%). 창작 시스템과 더 자연스럽게 주고받는 길을 Aria-Structure가 보여준 셈이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Aria-Structure\nピアノでAIと共同作曲",
+          "body": "Aria-Structureでは、ピアノの続きを生成するモデルに新たな主題で割り込める。",
+          "mini_headline": "チャット型ピアノ\n共同作曲AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "本研究ではAria-Structureを紹介する。ユーザーがチャットのような形式で音楽モデルとやり取りできるマルチターンの音楽システムだ。ユーザーが(ピアノで)プロンプトを与えるとモデルが続きを生成し、その後ユーザーは副次的な後続テーマで割り込める。システムはそれらを柔軟に織り交ぜ、より大きな音楽構造に仕上げる。"
+              },
+              {
+                "t": "p",
+                "x": "Aria-Structureは最先端の自己回帰型音楽モデルAriaを基盤とする。ただしAriaは、複雑なマルチターンのやり取りや割り込みを扱うようには学習されていない。著者らは三つの仕組みを比較した。context-surgeryによるベースライン、Classifier-Free Guidanceを用いた線形補間、そして収集した割り込みデータで微調整したモデルである。"
+              },
+              {
+                "t": "p",
+                "x": "選好ペア評価の結果、微調整した遷移モデルが好まれた(勝率75%、ベースモデルは40%)。Aria-Structureは創作システムとのより自然なインタラクションへの道を示している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Aria-Structure\n钢琴家引导AI共同作曲",
+          "body": "Aria-Structure让用户先弹钢琴提示，再用新主题打断模型续写并融入其中。",
+          "mini_headline": "聊天式钢琴\n协作作曲AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "我们推出Aria-Structure，这是一个多轮音乐系统，让用户以类似聊天的方式与音乐模型互动：用户（在钢琴上）给出提示，模型生成续写，随后用户可以用次要的后续主题打断。系统会灵活地将这些内容编织进更大的音乐结构。"
+              },
+              {
+                "t": "p",
+                "x": "Aria-Structure基于最先进的自回归音乐模型Aria构建；但Aria并未针对复杂的多轮交互或打断进行训练。作者比较了三种机制：context-surgery基线、使用Classifier-Free Guidance的线性插值方法，以及用挖掘出的打断数据配方微调的模型。"
+              },
+              {
+                "t": "p",
+                "x": "通过偏好对评估，我们发现微调后的过渡模型更受青睐（胜率75%，基础模型为40%）。Aria-Structure指向与创作系统更自然的交互方式。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Aria-Structure deja al pianista\nguiar a un cocompositor de AI",
+          "body": "Aria-Structure permite tocar un prompt al piano e interrumpir la continuación del modelo con nuevos temas que integra.",
+          "mini_headline": "Piano tipo chat\ncocomposición con AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Presentamos Aria-Structure, un sistema musical multiturno que permite a los usuarios interactuar con modelos musicales en un formato similar a un chat: los usuarios aportan un prompt (en un piano), el modelo genera continuaciones y, después, los usuarios pueden interrumpir con temas secundarios de seguimiento. El sistema los entrelaza con flexibilidad en estructuras musicales más amplias."
+              },
+              {
+                "t": "p",
+                "x": "Aria-Structure se basa en Aria, un modelo musical autorregresivo de última generación; sin embargo, Aria no se entrenó para gestionar interacciones multiturno complejas ni interrupciones. Los autores comparan tres mecanismos: una línea base de context-surgery, un enfoque de interpolación lineal con Classifier-Free Guidance y un modelo ajustado con una receta de datos de interrupción extraídos."
+              },
+              {
+                "t": "p",
+                "x": "Mediante evaluaciones por pares de preferencia, encontramos que se prefieren los modelos de transición ajustados (tasa de victoria del 75%, frente al 40% del modelo base). Aria-Structure apunta hacia una interacción más natural con los sistemas creativos."
               }
             ]
           }
@@ -1567,125 +1231,511 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "UMG·Sony 반대\nNVentures 증언거부",
-          "body": "레이블은 NVentures의 Suno 실사 자료가 사건과 관련 있다고 주장한다.",
-          "mini_headline": "UMG, NVentures 신청에 반박",
+          "headline": "Aria-Structure\n피아노로 AI와 공동 작곡",
+          "body": "Aria-Structure는 피아노 연주를 잇는 모델에 새 주제로 끼어들게 한다.",
+          "mini_headline": "채팅형 피아노\n공동 작곡 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-                "cap": "Photo Credit: Mariia Shalabaieva"
+                "t": "p",
+                "x": "연구진은 Aria-Structure를 소개한다. 사용자가 채팅하듯 음악 모델과 주고받는 멀티턴 음악 시스템이다. 사용자가 (피아노로) 프롬프트를 주면 모델이 뒷부분을 생성하고, 이후 사용자는 이어지는 보조 주제로 끼어들 수 있다. 시스템은 이를 유연하게 엮어 더 큰 음악 구조로 만든다."
               },
               {
                 "t": "p",
-                "x": "Universal Music이 Suno 관련 소환장을 취소해 달라는 Nvidia의 신청에 반박했다. 이와 별개인 UMG v. DistroKid 소송에서도 문서 제출 절차가 공식적으로 시작됐다. 이 메이저 음반사는 “AI가 생성한(AI-generated) 저질 콘텐츠로 플랫폼을 뒤덮었다”는 혐의를 다투는 소송에서 유통사에 첫 문서 제출 요청을 보냈다고 확인했다."
+                "x": "Aria-Structure는 최첨단 자기회귀 음악 모델 Aria를 바탕으로 만들었다. 다만 Aria는 복잡한 멀티턴 상호작용이나 끼어들기를 처리하도록 학습되지 않았다. 저자들은 세 가지 방식을 비교한다. 맥락을 직접 고치는 context-surgery 기준선, Classifier-Free Guidance를 쓰는 선형 보간 방식, 그리고 수집한 끼어들기 데이터로 미세조정한 모델이다."
               },
               {
                 "t": "p",
-                "x": "Suno Series C 투자에 참여한 NVentures는 앞서 Universal Music과 Sony Music의 증언 요구가 “부적절하다”고 반발했다. 메이저 음반사들은 NVentures의 Suno 실사, 투자 전 Suno 경영진과의 관계, 학습 관련 사업·저작권 위험에 관한 정보가 중요하다는 입장을 굽히지 않는다. 이들은 “NVentures는 Suno 자체 파일에 없을 수도 있는 Suno의 인식에 관한 증거를 갖고 있다”고 적었다."
-              },
-              {
-                "t": "p",
-                "x": "이들은 NVentures가 제출한 6,324건의 문서가 “크게 부풀려졌다”며 “제출된 6,324건 중 4,409건이 NVIDIA 내부 뉴스레터 이메일 한 통의 사본”이라고 지적했다."
-              },
-              {
-                "t": "p",
-                "x": "한편 Luke Evans 치안판사(Magistrate Judge)는 Mechanical Licensing Collective에서 스트리밍 수량 데이터를 제출받게 해 달라는 Suno의 신청을 승인하라고 권고했다."
+                "x": "선호 쌍 평가 결과, 미세조정한 전환 모델이 더 선호됐다(승률 75%, 기본 모델은 40%). Aria-Structure는 창작 시스템과 더 자연스럽게 상호작용하는 방향을 보여준다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UMGとSonyが反論\nNVenturesの証言拒否",
-          "body": "NVenturesのSuno精査は重要とし、UMGはDistroKidに文書を請求した。",
-          "mini_headline": "UMG、NVenturesの申し立てに反対",
+          "headline": "Aria-Structure\nピアノでAIと共同作曲",
+          "body": "Aria-Structureでは、ピアノの続きを生成するモデルに新たな主題で割り込める。",
+          "mini_headline": "チャット型ピアノ\n共同作曲AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-                "cap": "Photo Credit: Mariia Shalabaieva"
+                "t": "p",
+                "x": "本研究ではAria-Structureを紹介する。ユーザーがチャットのような形式で音楽モデルとやり取りできるマルチターンの音楽システムだ。ユーザーが(ピアノで)プロンプトを与えるとモデルが続きを生成し、その後ユーザーは副次的な後続テーマで割り込める。システムはそれらを柔軟に織り交ぜ、より大きな音楽構造に仕上げる。"
               },
               {
                 "t": "p",
-                "x": "Universal Musicは、Suno関連の召喚状の取り消しを求めるNvidiaの申し立てに反論した。これとは別のUMG v. DistroKid訴訟でも、文書提出の手続きが正式に動き出した。同メジャーは「AI-generatedのスロップでプラットフォームをあふれさせた」とされる件をめぐる訴訟で、配信会社に最初の文書提出要求を送達したことを認めた。"
+                "x": "Aria-Structureは最先端の自己回帰型音楽モデルAriaを基盤とする。ただしAriaは、複雑なマルチターンのやり取りや割り込みを扱うようには学習されていない。著者らは三つの仕組みを比較した。context-surgeryによるベースライン、Classifier-Free Guidanceを用いた線形補間、そして収集した割り込みデータで微調整したモデルである。"
               },
               {
                 "t": "p",
-                "x": "SunoのSeries Cに参加したNVenturesは、Universal MusicとSony Musicによる証言録取の要求を「不適切」だと批判していた。メジャー側は、NVenturesによるSunoのデューデリジェンス、投資前のSuno幹部との関係、学習に関わる事業・著作権リスクについての情報の価値を強く主張している。「NVenturesは、Suno自身のファイルにはないかもしれないSunoの認識を示す証拠を持っている」と記した。"
-              },
-              {
-                "t": "p",
-                "x": "さらに、NVenturesの6,324件の文書提出は「大幅に誇張されている」とし、「提出された6,324件のうち4,409件は、NVIDIA社内ニュースレターのメール一通のコピーだ」と指摘した。"
-              },
-              {
-                "t": "p",
-                "x": "これとは別に、Luke Evans治安判事（Magistrate Judge）は、Mechanical Licensing Collectiveからストリーム数データの提出を求めるSunoの申し立てを認めるよう勧告した。"
+                "x": "選好ペア評価の結果、微調整した遷移モデルが好まれた(勝率75%、ベースモデルは40%)。Aria-Structureは創作システムとのより自然なインタラクションへの道を示している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UMG与Sony反对\nNVentures免于作证",
-          "body": "厂牌称NVentures的Suno尽调相关，UMG向DistroKid提出首批文件请求。",
-          "mini_headline": "UMG反对NVentures撤销申请",
+          "headline": "Aria-Structure\n钢琴家引导AI共同作曲",
+          "body": "Aria-Structure让用户先弹钢琴提示，再用新主题打断模型续写并融入其中。",
+          "mini_headline": "聊天式钢琴\n协作作曲AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-                "cap": "Photo Credit: Mariia Shalabaieva"
+                "t": "p",
+                "x": "我们推出Aria-Structure，这是一个多轮音乐系统，让用户以类似聊天的方式与音乐模型互动：用户（在钢琴上）给出提示，模型生成续写，随后用户可以用次要的后续主题打断。系统会灵活地将这些内容编织进更大的音乐结构。"
               },
               {
                 "t": "p",
-                "x": "Universal Music对Nvidia撤销一项Suno相关传票的动议作出回击；另一桩UMG v. DistroKid诉讼的文件披露程序也已正式启动：这家主要唱片公司确认，已在其指控对方“用AI生成（AI-generated）的垃圾内容淹没平台”的诉讼中，向该发行商送达了首批文件披露请求。"
+                "x": "Aria-Structure基于最先进的自回归音乐模型Aria构建；但Aria并未针对复杂的多轮交互或打断进行训练。作者比较了三种机制：context-surgery基线、使用Classifier-Free Guidance的线性插值方法，以及用挖掘出的打断数据配方微调的模型。"
               },
               {
                 "t": "p",
-                "x": "作为Suno Series C轮投资参与方，NVentures此前抨击Universal Music和Sony Music的取证要求“不恰当”。几大唱片公司坚称，有关NVentures对Suno的尽职调查、投资前与Suno高层的关系，以及训练相关的商业和版权风险的信息具有价值。他们写道：“NVentures掌握着Suno自身文件中可能没有的、关于Suno主观意图的证据。”"
-              },
-              {
-                "t": "p",
-                "x": "他们称NVentures提交的6,324份文件“严重夸大”：“在提交的6,324份文件中，有4,409份是同一封NVIDIA内部通讯邮件的副本。”"
-              },
-              {
-                "t": "p",
-                "x": "另外，治安法官（Magistrate Judge）Luke Evans建议批准Suno的动议，要求Mechanical Licensing Collective提供流媒体播放量数据。"
+                "x": "通过偏好对评估，我们发现微调后的过渡模型更受青睐（胜率75%，基础模型为40%）。Aria-Structure指向与创作系统更自然的交互方式。"
               }
             ]
           }
         },
         "es": {
-          "headline": "UMG y Sony rechazan el intento\nde NVentures de evitar declarar",
-          "body": "Los sellos ven relevante la diligencia debida de NVentures sobre Suno; UMG envió a DistroKid sus primeras peticiones.",
-          "mini_headline": "UMG se opone a NVentures",
+          "headline": "Aria-Structure deja al pianista\nguiar a un cocompositor de AI",
+          "body": "Aria-Structure permite tocar un prompt al piano e interrumpir la continuación del modelo con nuevos temas que integra.",
+          "mini_headline": "Piano tipo chat\ncocomposición con AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Presentamos Aria-Structure, un sistema musical multiturno que permite a los usuarios interactuar con modelos musicales en un formato similar a un chat: los usuarios aportan un prompt (en un piano), el modelo genera continuaciones y, después, los usuarios pueden interrumpir con temas secundarios de seguimiento. El sistema los entrelaza con flexibilidad en estructuras musicales más amplias."
+              },
+              {
+                "t": "p",
+                "x": "Aria-Structure se basa en Aria, un modelo musical autorregresivo de última generación; sin embargo, Aria no se entrenó para gestionar interacciones multiturno complejas ni interrupciones. Los autores comparan tres mecanismos: una línea base de context-surgery, un enfoque de interpolación lineal con Classifier-Free Guidance y un modelo ajustado con una receta de datos de interrupción extraídos."
+              },
+              {
+                "t": "p",
+                "x": "Mediante evaluaciones por pares de preferencia, encontramos que se prefieren los modelos de transición ajustados (tasa de victoria del 75%, frente al 40% del modelo base). Aria-Structure apunta hacia una interacción más natural con los sistemas creativos."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "kpop-ai-idol-wave",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "K팝에 쏟아지는\nAI 아이돌 데뷔",
+      "body": "생성형 AI로 외모·목소리·음악을 만든 AI 아이돌이 잇달아 데뷔하고 있다.",
+      "mini_headline": "AI 아이돌\n잇단 데뷔",
+      "tool": "Music",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204174300005",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+            "cap": "AI 걸그룹 서리아 [지로 제공. 재판매 및 DB 금지]"
+          },
+          {
+            "t": "p",
+            "x": "최근 K팝 시장에는 AI를 활용해 만든 아이돌 그룹이 잇달아 등장하고 있다. AI 아이돌은 멤버의 외모와 목소리뿐 아니라 음악과 영상 등 다양한 콘텐츠를 생성형 AI 기술로 구현하는 새로운 형태의 아티스트로, 플레이브 등 버추얼 아이돌과는 '본체' 유무에서 차이가 있다."
+          },
+          {
+            "t": "p",
+            "x": "올해 8월 데뷔한 4인조 걸그룹 서리아를 비롯해 뮤오이십삼, 가든라이크 등이 대거 등장했다. 서리아는 '드롭샷AI' 운영사 지로(JIRO)가 제작했으며, 데뷔곡 '버닝'(Burning) 뮤직비디오는 유튜브 조회수 100만회를 넘어섰다."
+          },
+          {
+            "t": "img",
+            "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+            "cap": "'말해보카'가 선보인 AI 아이돌 ['말해보카' 유튜브 캡처. 재판매 및 DB 금지]"
+          },
+          {
+            "t": "p",
+            "x": "삼성증권은 4인조 AI 걸그룹 루미나를 선보였고, 영어 학습 앱 '말해보카'는 AI 아이돌을 활용한 '영어돌' 콘텐츠로 화제를 모았다. 지로 공동대표는 \"서리아는 기존 아이돌 그룹과 비교해 제작비와 제작 기간을 10분의 1 수준으로 줄이면서도 완성도를 유지했다\"고 설명했다."
+          },
+          {
+            "t": "img",
+            "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+            "cap": "AI 걸그룹 가든라이크 [가든라이크 유튜브 캡처. 재판매 및 DB 금지]"
+          },
+          {
+            "t": "p",
+            "x": "가요계에서는 일시적인 유행에 불과하다는 견해와 K팝 시장을 확장할 기회라는 시각이 공존한다. 임희윤 대중음악평론가는 \"이미 K팝에서도 AI가 촉발한 변화가 시작됐다\"며 \"AI의 영역이 넓어지더라도 인간 가수는 결코 없어지지 않을 것\"이라고 말했다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "K팝에 쏟아지는\nAI 아이돌 데뷔",
+          "body": "생성형 AI로 외모·목소리·음악을 만든 AI 아이돌이 잇달아 데뷔하고 있다.",
+          "mini_headline": "AI 아이돌\n잇단 데뷔",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/05/NVIDIA-Dismissal-1024x546.jpg",
-                "cap": "Photo Credit: Mariia Shalabaieva"
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+                "cap": "AI 걸그룹 서리아 [지로 제공. 재판매 및 DB 금지]"
               },
               {
                 "t": "p",
-                "x": "Universal Music ha respondido a la moción de Nvidia para anular una citación relacionada con Suno, y en el litigio independiente UMG v. DistroKid ya se ha puesto en marcha oficialmente la producción de documentos: la discográfica confirmó que entregó a la distribuidora una primera serie de solicitudes de documentos en su demanda por, supuestamente, “inundar las plataformas con basura generada por AI (AI-generated)”."
+                "x": "최근 K팝 시장에는 AI를 활용해 만든 아이돌 그룹이 잇달아 등장하고 있다. AI 아이돌은 멤버의 외모와 목소리뿐 아니라 음악과 영상 등 다양한 콘텐츠를 생성형 AI 기술로 구현하는 새로운 형태의 아티스트로, 플레이브 등 버추얼 아이돌과는 '본체' 유무에서 차이가 있다."
               },
               {
                 "t": "p",
-                "x": "NVentures, participante en la Series C de Suno, había criticado como “inapropiada” la solicitud de declaración de Universal Music y Sony Music. Las discográficas insisten en el valor de la información sobre la diligencia debida de NVentures respecto a Suno, su relación previa a la inversión con la cúpula de Suno y los riesgos empresariales y de derechos de autor vinculados al entrenamiento. “NVentures tiene pruebas del estado mental de Suno que quizá no contengan los propios archivos de Suno”, escribieron."
+                "x": "올해 8월 데뷔한 4인조 걸그룹 서리아를 비롯해 뮤오이십삼, 가든라이크 등이 대거 등장했다. 서리아는 '드롭샷AI' 운영사 지로(JIRO)가 제작했으며, 데뷔곡 '버닝'(Burning) 뮤직비디오는 유튜브 조회수 100만회를 넘어섰다."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+                "cap": "'말해보카'가 선보인 AI 아이돌 ['말해보카' 유튜브 캡처. 재판매 및 DB 금지]"
               },
               {
                 "t": "p",
-                "x": "Calificaron la producción de 6,324 documentos de NVentures como “muy exagerada”: “4,409 de los 6,324 documentos de la producción son copias de un único correo de un boletín interno de NVIDIA”."
+                "x": "삼성증권은 4인조 AI 걸그룹 루미나를 선보였고, 영어 학습 앱 '말해보카'는 AI 아이돌을 활용한 '영어돌' 콘텐츠로 화제를 모았다. 지로 공동대표는 \"서리아는 기존 아이돌 그룹과 비교해 제작비와 제작 기간을 10분의 1 수준으로 줄이면서도 완성도를 유지했다\"고 설명했다."
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+                "cap": "AI 걸그룹 가든라이크 [가든라이크 유튜브 캡처. 재판매 및 DB 금지]"
               },
               {
                 "t": "p",
-                "x": "Por otra parte, el Magistrate Judge Luke Evans recomendó aprobar la moción de Suno para obligar al Mechanical Licensing Collective a entregar datos de volumen de streams."
+                "x": "가요계에서는 일시적인 유행에 불과하다는 견해와 K팝 시장을 확장할 기회라는 시각이 공존한다. 임희윤 대중음악평론가는 \"이미 K팝에서도 AI가 촉발한 변화가 시작됐다\"며 \"AI의 영역이 넓어지더라도 인간 가수는 결코 없어지지 않을 것\"이라고 말했다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "A wave of AI idol debuts\nfloods K-pop",
+          "body": "AI idols whose looks, voices and music are made with generative AI are debuting one after another.",
+          "mini_headline": "AI idols\ndebut in a row",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+                "cap": "AI girl group Seoria [Provided by JIRO. Resale and DB prohibited]"
+              },
+              {
+                "t": "p",
+                "x": "AI-made idol groups have been appearing one after another in the K-pop market recently. AI idols are a new type of artist whose members’ looks and voices, as well as music, videos and other content, are created with generative AI technology; they differ from virtual idols such as PLAVE in whether there is a ‘real person’ behind them."
+              },
+              {
+                "t": "p",
+                "x": "A wave of acts has emerged, including Seoria, a 4-member girl group that debuted in August (month 8) this year, Myuoisipsam and Gardenlike. Seoria was produced by JIRO, the operator of ‘DropshotAI’, and the music video for its debut song ‘Burning’ has passed 1 million (100만) views on YouTube."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+                "cap": "AI idols introduced by ‘Malhaeboca’ [‘Malhaeboca’ YouTube capture. Resale and DB prohibited]"
+              },
+              {
+                "t": "p",
+                "x": "Samsung Securities unveiled Lumina, a 4-member AI girl group, and the English-learning app ‘Malhaeboca’ drew attention with ‘Englishdol’ content featuring AI idols. A JIRO co-CEO explained, “Compared with existing idol groups, Seoria cut production costs and production time to about 1/10 while maintaining quality.”"
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+                "cap": "AI girl group Gardenlike [Gardenlike YouTube capture. Resale and DB prohibited]"
+              },
+              {
+                "t": "p",
+                "x": "In the music industry, the view that this is merely a passing fad coexists with the view that it is a chance to expand the K-pop market. Pop music critic Lim Hee-yun said, “AI-driven change has already begun in K-pop too,” adding, “Even as AI’s domain widens, human singers will never disappear.”"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "K-POPに押し寄せる\nAIアイドルのデビュー",
+          "body": "生成AIで容姿・声・音楽を作ったAIアイドルが相次いでデビューしている。",
+          "mini_headline": "AIアイドル\n相次ぐデビュー",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+                "cap": "AIガールズグループのソリア[ジロ提供。転売およびDB化禁止]"
+              },
+              {
+                "t": "p",
+                "x": "最近、K-POP市場ではAIを活用して作られたアイドルグループが相次いで登場している。AIアイドルは、メンバーの容姿や声だけでなく音楽や映像などさまざまなコンテンツを生成AI技術で実現する新しい形のアーティストで、PLAVEなどのバーチャルアイドルとは「本体」の有無で異なる。"
+              },
+              {
+                "t": "p",
+                "x": "今年8月にデビューした4人組ガールズグループのソリアをはじめ、ミュオイシプサム、ガーデンライクなどが大挙して登場した。ソリアは「ドロップショットAI」の運営会社ジロ(JIRO)が制作し、デビュー曲「バーニング」(Burning)のミュージックビデオはYouTubeで再生回数100万回を超えた。"
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+                "cap": "「マルヘボカ」が披露したAIアイドル[「マルヘボカ」YouTubeキャプチャー。転売およびDB化禁止]"
+              },
+              {
+                "t": "p",
+                "x": "サムスン証券は4人組AIガールズグループのルミナを披露し、英語学習アプリ「マルヘボカ」はAIアイドルを活用した「英語ドル」コンテンツで話題を集めた。ジロの共同代表は「ソリアは既存のアイドルグループと比べて制作費と制作期間を10分の1程度に抑えつつ、完成度を維持した」と説明した。"
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+                "cap": "AIガールズグループのガーデンライク[ガーデンライクYouTubeキャプチャー。転売およびDB化禁止]"
+              },
+              {
+                "t": "p",
+                "x": "歌謡界では、一時的な流行にすぎないという見方と、K-POP市場を拡大する好機だという見方が共存している。大衆音楽評論家のイム・ヒユン氏は「すでにK-POPでもAIが引き起こした変化が始まった」とし、「AIの領域が広がっても、人間の歌手は決してなくならないだろう」と語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "K-pop涌现大批\nAI偶像出道",
+          "body": "利用生成式AI打造外貌、声音与音乐的AI偶像，正在接连出道。",
+          "mini_headline": "AI偶像\n接连出道",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+                "cap": "AI女团Seoria [由JIRO提供。禁止转售及DB收录]"
+              },
+              {
+                "t": "p",
+                "x": "近来，K-pop市场接连出现利用AI打造的偶像团体。AI偶像是一种新型艺人，不仅成员的外貌和声音，连音乐、影像等各类内容都由生成式AI技术实现，与PLAVE等虚拟偶像的区别在于有无“本体”。"
+              },
+              {
+                "t": "p",
+                "x": "包括今年8月出道的4人女团Seoria在内，Myuoisipsam、Gardenlike等大批涌现。Seoria由“DropshotAI”运营商JIRO制作，出道曲《Burning》音乐视频在YouTube上的播放量已突破100万次。"
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+                "cap": "“Malhaeboca”推出的AI偶像 [“Malhaeboca” YouTube截图。禁止转售及DB收录]"
+              },
+              {
+                "t": "p",
+                "x": "三星证券推出了4人AI女团Lumina，英语学习应用“Malhaeboca”则凭借运用AI偶像的“Englishdol”内容引发关注。JIRO联合代表解释说：“与现有偶像团体相比，Seoria将制作费和制作周期缩减到约1/10，同时保持了完成度。”"
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+                "cap": "AI女团Gardenlike [Gardenlike YouTube截图。禁止转售及DB收录]"
+              },
+              {
+                "t": "p",
+                "x": "歌坛既有人认为这不过是一时潮流，也有人视之为扩大K-pop市场的机会。流行音乐评论家林熙润表示：“K-pop中由AI引发的变化已经开始。”并称：“即使AI的领域不断扩大，人类歌手也绝不会消失。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Llueven debuts de ídolos\nde AI en el K-pop",
+          "body": "Debutan uno tras otro ídolos de AI cuyo aspecto, voz y música se crean con AI generativa.",
+          "mini_headline": "Ídolos de AI\ndebutan en serie",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+                "cap": "Seoria, grupo femenino de AI [Cortesía de JIRO. Prohibida su reventa y uso en DB]"
+              },
+              {
+                "t": "p",
+                "x": "Últimamente aparecen uno tras otro en el mercado del K-pop grupos de ídolos creados con AI. Los ídolos de AI son un nuevo tipo de artista en el que no solo el aspecto y la voz de los miembros, sino también la música, los videos y otros contenidos, se generan con tecnología de AI generativa; se diferencian de ídolos virtuales como PLAVE en si hay o no una ‘persona real’ detrás."
+              },
+              {
+                "t": "p",
+                "x": "Han surgido en masa grupos como Seoria, grupo femenino de 4 integrantes que debutó en agosto (mes 8) de este año, Myuoisipsam y Gardenlike. Seoria fue producido por JIRO, operadora de ‘DropshotAI’, y el videoclip de su canción de debut ‘Burning’ ha superado 1 millón (100만) de reproducciones en YouTube."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+                "cap": "Ídolo de AI presentado por ‘Malhaeboca’ [Captura de YouTube de ‘Malhaeboca’. Prohibida su reventa y uso en DB]"
+              },
+              {
+                "t": "p",
+                "x": "Samsung Securities presentó Lumina, un grupo femenino de AI de 4 integrantes, y la app de aprendizaje de inglés ‘Malhaeboca’ llamó la atención con su contenido ‘Englishdol’ protagonizado por ídolos de AI. El codirector ejecutivo de JIRO explicó: “En comparación con los grupos de ídolos existentes, Seoria redujo el costo y el tiempo de producción a 1/10, manteniendo la calidad”."
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+                "cap": "Gardenlike, grupo femenino de AI [Captura de YouTube de Gardenlike. Prohibida su reventa y uso en DB]"
+              },
+              {
+                "t": "p",
+                "x": "En la industria musical conviven la opinión de que es solo una moda pasajera y la de que es una oportunidad para ampliar el mercado del K-pop. El crítico de música popular Lim Hee-yun afirmó: “El cambio impulsado por la AI ya ha comenzado también en el K-pop”, y añadió: “Aunque el ámbito de la AI se amplíe, los cantantes humanos nunca desaparecerán”."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "A wave of AI idol debuts\nfloods K-pop",
+          "body": "AI idols whose looks, voices and music are made with generative AI are debuting one after another.",
+          "mini_headline": "AI idols\ndebut in a row",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+                "cap": "AI girl group Seoria [Provided by JIRO. Resale and DB prohibited]"
+              },
+              {
+                "t": "p",
+                "x": "AI-made idol groups have been appearing one after another in the K-pop market recently. AI idols are a new type of artist whose members’ looks and voices, as well as music, videos and other content, are created with generative AI technology; they differ from virtual idols such as PLAVE in whether there is a ‘real person’ behind them."
+              },
+              {
+                "t": "p",
+                "x": "A wave of acts has emerged, including Seoria, a 4-member girl group that debuted in August (month 8) this year, Myuoisipsam and Gardenlike. Seoria was produced by JIRO, the operator of ‘DropshotAI’, and the music video for its debut song ‘Burning’ has passed 1 million (100만) views on YouTube."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+                "cap": "AI idols introduced by ‘Malhaeboca’ [‘Malhaeboca’ YouTube capture. Resale and DB prohibited]"
+              },
+              {
+                "t": "p",
+                "x": "Samsung Securities unveiled Lumina, a 4-member AI girl group, and the English-learning app ‘Malhaeboca’ drew attention with ‘Englishdol’ content featuring AI idols. A JIRO co-CEO explained, “Compared with existing idol groups, Seoria cut production costs and production time to about 1/10 while maintaining quality.”"
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+                "cap": "AI girl group Gardenlike [Gardenlike YouTube capture. Resale and DB prohibited]"
+              },
+              {
+                "t": "p",
+                "x": "In the music industry, the view that this is merely a passing fad coexists with the view that it is a chance to expand the K-pop market. Pop music critic Lim Hee-yun said, “AI-driven change has already begun in K-pop too,” adding, “Even as AI’s domain widens, human singers will never disappear.”"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "K-POPに押し寄せる\nAIアイドルのデビュー",
+          "body": "生成AIで容姿・声・音楽を作ったAIアイドルが相次いでデビューしている。",
+          "mini_headline": "AIアイドル\n相次ぐデビュー",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+                "cap": "AIガールズグループのソリア[ジロ提供。転売およびDB化禁止]"
+              },
+              {
+                "t": "p",
+                "x": "最近、K-POP市場ではAIを活用して作られたアイドルグループが相次いで登場している。AIアイドルは、メンバーの容姿や声だけでなく音楽や映像などさまざまなコンテンツを生成AI技術で実現する新しい形のアーティストで、PLAVEなどのバーチャルアイドルとは「本体」の有無で異なる。"
+              },
+              {
+                "t": "p",
+                "x": "今年8月にデビューした4人組ガールズグループのソリアをはじめ、ミュオイシプサム、ガーデンライクなどが大挙して登場した。ソリアは「ドロップショットAI」の運営会社ジロ(JIRO)が制作し、デビュー曲「バーニング」(Burning)のミュージックビデオはYouTubeで再生回数100万回を超えた。"
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+                "cap": "「マルヘボカ」が披露したAIアイドル[「マルヘボカ」YouTubeキャプチャー。転売およびDB化禁止]"
+              },
+              {
+                "t": "p",
+                "x": "サムスン証券は4人組AIガールズグループのルミナを披露し、英語学習アプリ「マルヘボカ」はAIアイドルを活用した「英語ドル」コンテンツで話題を集めた。ジロの共同代表は「ソリアは既存のアイドルグループと比べて制作費と制作期間を10分の1程度に抑えつつ、完成度を維持した」と説明した。"
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+                "cap": "AIガールズグループのガーデンライク[ガーデンライクYouTubeキャプチャー。転売およびDB化禁止]"
+              },
+              {
+                "t": "p",
+                "x": "歌謡界では、一時的な流行にすぎないという見方と、K-POP市場を拡大する好機だという見方が共存している。大衆音楽評論家のイム・ヒユン氏は「すでにK-POPでもAIが引き起こした変化が始まった」とし、「AIの領域が広がっても、人間の歌手は決してなくならないだろう」と語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "K-pop涌现大批\nAI偶像出道",
+          "body": "利用生成式AI打造外貌、声音与音乐的AI偶像，正在接连出道。",
+          "mini_headline": "AI偶像\n接连出道",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+                "cap": "AI女团Seoria [由JIRO提供。禁止转售及DB收录]"
+              },
+              {
+                "t": "p",
+                "x": "近来，K-pop市场接连出现利用AI打造的偶像团体。AI偶像是一种新型艺人，不仅成员的外貌和声音，连音乐、影像等各类内容都由生成式AI技术实现，与PLAVE等虚拟偶像的区别在于有无“本体”。"
+              },
+              {
+                "t": "p",
+                "x": "包括今年8月出道的4人女团Seoria在内，Myuoisipsam、Gardenlike等大批涌现。Seoria由“DropshotAI”运营商JIRO制作，出道曲《Burning》音乐视频在YouTube上的播放量已突破100万次。"
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+                "cap": "“Malhaeboca”推出的AI偶像 [“Malhaeboca” YouTube截图。禁止转售及DB收录]"
+              },
+              {
+                "t": "p",
+                "x": "三星证券推出了4人AI女团Lumina，英语学习应用“Malhaeboca”则凭借运用AI偶像的“Englishdol”内容引发关注。JIRO联合代表解释说：“与现有偶像团体相比，Seoria将制作费和制作周期缩减到约1/10，同时保持了完成度。”"
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+                "cap": "AI女团Gardenlike [Gardenlike YouTube截图。禁止转售及DB收录]"
+              },
+              {
+                "t": "p",
+                "x": "歌坛既有人认为这不过是一时潮流，也有人视之为扩大K-pop市场的机会。流行音乐评论家林熙润表示：“K-pop中由AI引发的变化已经开始。”并称：“即使AI的领域不断扩大，人类歌手也绝不会消失。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Llueven debuts de ídolos\nde AI en el K-pop",
+          "body": "Debutan uno tras otro ídolos de AI cuyo aspecto, voz y música se crean con AI generativa.",
+          "mini_headline": "Ídolos de AI\ndebutan en serie",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+                "cap": "Seoria, grupo femenino de AI [Cortesía de JIRO. Prohibida su reventa y uso en DB]"
+              },
+              {
+                "t": "p",
+                "x": "Últimamente aparecen uno tras otro en el mercado del K-pop grupos de ídolos creados con AI. Los ídolos de AI son un nuevo tipo de artista en el que no solo el aspecto y la voz de los miembros, sino también la música, los videos y otros contenidos, se generan con tecnología de AI generativa; se diferencian de ídolos virtuales como PLAVE en si hay o no una ‘persona real’ detrás."
+              },
+              {
+                "t": "p",
+                "x": "Han surgido en masa grupos como Seoria, grupo femenino de 4 integrantes que debutó en agosto (mes 8) de este año, Myuoisipsam y Gardenlike. Seoria fue producido por JIRO, operadora de ‘DropshotAI’, y el videoclip de su canción de debut ‘Burning’ ha superado 1 millón (100만) de reproducciones en YouTube."
+              },
+              {
+                "t": "img",
+                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+                "cap": "Ídolo de AI presentado por ‘Malhaeboca’ [Captura de YouTube de ‘Malhaeboca’. Prohibida su reventa y uso en DB]"
+              },
+              {
+                "t": "p",
+                "x": "Samsung Securities presentó Lumina, un grupo femenino de AI de 4 integrantes, y la app de aprendizaje de inglés ‘Malhaeboca’ llamó la atención con su contenido ‘Englishdol’ protagonizado por ídolos de AI. El codirector ejecutivo de JIRO explicó: “En comparación con los grupos de ídolos existentes, Seoria redujo el costo y el tiempo de producción a 1/10, manteniendo la calidad”."
+              },
+              {
+                "t": "img",
+                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+                "cap": "Gardenlike, grupo femenino de AI [Captura de YouTube de Gardenlike. Prohibida su reventa y uso en DB]"
+              },
+              {
+                "t": "p",
+                "x": "En la industria musical conviven la opinión de que es solo una moda pasajera y la de que es una oportunidad para ampliar el mercado del K-pop. El crítico de música popular Lim Hee-yun afirmó: “El cambio impulsado por la AI ya ha comenzado también en el K-pop”, y añadió: “Aunque el ámbito de la AI se amplíe, los cantantes humanos nunca desaparecerán”."
               }
             ]
           }

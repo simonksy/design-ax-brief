@@ -13227,6 +13227,129 @@
           "x": "Choi Young-jin, the ministry's director general for copyright policy, said: “The ministry will keep working, with the government and the private sector cooperating, so that the international community can respond jointly to AI copyright issues, including bulk book buying and scanning.”"
         }
       ]
+    },
+    "books/orelien-quebec-transparence": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
+          "cap": "Round table on AI (IA) at the Salon du livre de Montréal, 26 November 2026. - Photo SL"
+        },
+        {
+          "t": "p",
+          "x": "A rise in legal actions, new contract clauses, research projects, advocacy, cross-industry consultations… In Québec, the scandal around Thélyson Orélien is pushing the book chain to get its hands dirty with AI, as several sessions at the Salon du livre de Montréal, held from 25 to 29 November, showed."
+        },
+        {
+          "t": "p",
+          "x": "“There is an absence of dialogue linked to the fact that AI is demonised,” explains Émilie Lesage (INRS), who conducted 16 interviews with book professionals: “a publisher will always wonder whether a manuscript was written by AI, and an author wonders whether their manuscript will be run through Pangram.”"
+        },
+        {
+          "t": "p",
+          "x": "The widely shared demand is transparency, carried by the brief « Vers une plus grande transparence en matière d'IA » (“Towards greater transparency on AI”), filed on 23 September 2026 and co-signed by the Anel, Copibec, the REFC and the Uneq. Legal actions related to copyright and AI number 150 in the United States (États-Unis) and a dozen on the Canadian side, and publishers are beginning to regulate the use of AI in submitted manuscripts and illustrations."
+        }
+      ]
+    },
+    "books/donga-sinchun-ai-traces": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135150990.5.jpg",
+          "cap": "Judges review entries at the preliminary round of the ‘2027 Dong-A Ilbo Sinchun Munye’ held at the Dong-A Media Center in Jongno-gu, Seoul, on the 3rd. Reporter Yang Hoe-seong"
+        },
+        {
+          "t": "p",
+          "x": "The preliminary round of the ‘2027 Dong-A Ilbo Sinchun Munye’ (New Year literary contest) was held on the 3rd at the Dong-A Media Center in Jongno-gu, Seoul. This year a total of 8317 works were submitted across 9 categories. The judges said the subject matter had grown broader and the perspectives younger and fresher, but works with memorable lines or a distinct authorial personality were rare."
+        },
+        {
+          "t": "p",
+          "x": "In the short story judging, some also said they had the impression that certain entries had gone through AI. Novelist Kim Seong-joong said, “They are readable and smooth, but in a few works AI could be felt too much,” adding, “Reconciliation is emphasized over conflict, and the final sentences are all warm, as if they had been ‘photoshopped.’” Novelist Ahn Bo-yoon said, “We can’t jump to the conclusion that it’s all because of AI, but it does seem they wrote without enough reflection.”"
+        },
+        {
+          "t": "p",
+          "x": "Kim Seong-joong suggested, “AI has a hard time having individuality, and works without individuality are not very favored to win,” adding, “Style is not decoration but a worldview, so style and voice will become more important going forward.” The winning works will run in the Dong-A Ilbo’s January 1 edition next year."
+        }
+      ]
+    },
+    "books/stm-scholarly-alttext-guide": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The STM Association’s Alt Text Task & Finish Group has shared the Alternative Text Writing Guide for Scientific and Scholarly Images: a classification system with 15 top-level categories and 123 image types, plus examples, writing instructions and sample alt text, offered as a voluntary starting point for publishers, authors and service providers."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/GoldenGateBridge-1024x683.jpg",
+          "cap": "Golden Gate Bridge, San Francisco, California. Library of Congress. Public Domain."
+        },
+        {
+          "t": "p",
+          "x": "KnowledgeWorks Global Ltd. (KGL) translated the guidance into image-specific prompts and generated draft descriptions, which its subject-matter experts and STM reviewers assessed. KGL’s documented review covered 100 examples, comprising 97 complex images and three simple ones."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/500px-Antarctica.svg_.png",
+          "cap": "Geographic Map Example. SVG file, available at Wikimedia. Public Domain."
+        },
+        {
+          "t": "p",
+          "x": "In preliminary iterative testing, KGL reported that alt-text accuracy increased by 15%-20% after incorporating STM’s taxonomy and writing guidance alongside prompt refinement — so the guide’s contribution cannot be isolated from other factors. Human review remains central: this was not a demonstration of fully automated alt-text production."
+        }
+      ]
+    },
+    "books/youtube-voice-likeness-detection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-38.jpg",
+          "cap": "Hero image: YouTube Official Blog, screenshot taken 5 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "YouTube has started scanning its uploads for AI copies of singers’ voices, and it’s taking fully AI-made songs out of the money paid to artists from subscriptions. The bigger news for voice actors sits on a help page: YouTube says it’s starting to let some people record a speaking voice sample too."
+        },
+        {
+          "t": "p",
+          "x": "“Some users will now have the option to record a speaking voice sample while setting up their likeness detection,” the note says. “You may start seeing videos where your speaking voice was detected in the near future as we work on rolling out this feature.”"
+        },
+        {
+          "t": "video",
+          "yt": "UcZth960DqM"
+        },
+        {
+          "t": "p",
+          "x": "The singing tool is opt in: it “automatically scans YouTube for AI-generated content that simulates a participating artist’s voice,” and the artist chooses whether to request removal. Daddy Yankee is the first artist to put his name to it."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/help-crop.jpg",
+          "cap": "YouTube Help's likeness detection page, as it appeared on 5 December 2026. Screenshot: support.google.com"
+        },
+        {
+          "t": "p",
+          "x": "A narrator, a commercial voice or an animation actor with a YouTube channel may soon be able to give YouTube a sample of how they sound. YouTube hasn’t said who “some users” are, how a match is judged, or when everyone gets it."
+        }
+      ]
+    },
+    "books/wagner-buchhandlung-google-ki": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ueckermünde bookseller Holger Brandstädt learned from a customer that his Wagner-Buchhandlung was supposed to close at the end of the year – even though that is not true at all. The information came from an AI answer on Google (KI-Antwort), as the Nordkurier reports."
+        },
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+          "cap": "Holger Brandstädt © Roland Köhler Christianenhof / Uckermark"
+        },
+        {
+          "t": "p",
+          "x": "Holger Brandstädt had only recently celebrated his 25th anniversary as owner of the Wagner-Buchhandlung when a customer asked him about the supposedly imminent closure, Frank Wilhelm reports for the Nordkurier. The bookseller then looked it up online. The AI used by Google did indeed state that the shop would close at the end of 2026 for economic reasons and because a search for a successor had failed. It also mentioned a clearance sale in January 2027."
+        },
+        {
+          "t": "p",
+          "x": "According to the Nordkurier, Brandstädt wrote in his monthly letter to regular customers: \"Alles falsch!\" (\"All wrong!\") The AI had drawn on an Instagram post (Instagram-Post) by a bookshop in Meersburg that really is closing at the end of the year, and on an article about his anniversary. Brandstädt also denied the rumours on his Facebook page (Facebook-Seite). It worked: the AI has processed this information and no longer gives out the claim about the supposed closure."
+        }
+      ]
     }
   }
 }

@@ -15300,6 +15300,163 @@
           "x": "The Snapdragon 8 Elite Extreme Gen 6 supports Mixture-Of-Experts AI models with up to 30-billion parameters, so a coprocessor that supports 100-billion-parameter models with reasonable performance and efficiency could be a huge upgrade."
         }
       ]
+    },
+    "gadgets/epipad-wrist-radar-trackpad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
+          "cap": "EpiPad"
+        },
+        {
+          "t": "p",
+          "x": "A new device called the EpiPad allows users to interact with their forearms for device control, reports IEEE Spectrum. Researchers from North Carolina State University (NCSU) placed it near the wrist, where it surveys interactions with the forearm using millimeter-wave radio signals."
+        },
+        {
+          "t": "p",
+          "x": "“A small radar chip on the side of a watch can tell your fingers’ motion on the forearm, how many fingers you are using, and how hard you are pressing,” said Chenhan Xu, an assistant professor of computer science at NCSU. The sensor array needs only about 4 to 5mm on a bezel side."
+        },
+        {
+          "t": "p",
+          "x": "EpiPad is claimed to be the first device that can offer multifinger and force-sensitive interactivity for smartwatches. “The radar is sensitive to skin movements smaller than a millimeter,” said Yuliang Fu, a doctoral student at the university."
+        },
+        {
+          "t": "p",
+          "x": "A deep learning model-assisted calibration process that lasts around four minutes is required before use. In tests with 20 volunteers, multi-finger gestures were read with more than 92% accuracy, and force touch levels with better than 90% accuracy."
+        },
+        {
+          "t": "p",
+          "x": "Sleeved garments make it less reliable, and the device uses about half the energy of a smartwatch screen."
+        }
+      ]
+    },
+    "gadgets/pixelwatch-wearos71-gemini-widgets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Two new Pixel Watch features are arriving in the Wear OS 7.1 software update: Users can now unlock their Pixel Watches with their Pixel phones and create whatever widgets their hearts desire by describing them in plain text."
+        },
+        {
+          "t": "p",
+          "x": "The phone unlock feature requires ultra-wideband (UWB) support, and the watch must be within five feet of a connected phone. Eligible phones include the Pixel 8 Pro, Pixel 8 XL and Pixel 8 Fold and later; eligible watches are the Pixel Watch 3, 4 and 5."
+        },
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+        },
+        {
+          "t": "p",
+          "x": "With Wear OS 7.1, Pixel Watch users can create a widget simply by describing it in plain text. The watch needs an internet connection and a signed-in Google account. To show personal information such as emails, you’ll need to connect Workspace to Gemini on your Pixel phone and set Gemini as the default assistant on your Pixel Watch."
+        },
+        {
+          "t": "p",
+          "x": "Hold a default widget, swipe to the last position, select “Add new” and “Create,” then type or speak what you want the widget to do and select “Add to watch.”"
+        },
+        {
+          "t": "p",
+          "x": "The update rolls out over the next few weeks, with timing depending on carriers and devices."
+        }
+      ]
+    },
+    "gadgets/lg-cloid-bipedal-ces2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "LG has confirmed that it’ll showcase the first bipedal version of its CLOiD robot at CES 2027, a year after introducing its wheeled household assistant at the same event."
+        },
+        {
+          "t": "p",
+          "x": "The announcement comes as rival Samsung is reportedly preparing to showcase a humanoid of its own at CES. LG, which enlisted Nvidia’s help earlier this year, already has a potential advantage in its extensive ecosystem of connected home appliances."
+        },
+        {
+          "t": "p",
+          "x": "When LG introduced CLOiD in January 2026, it envisioned a household assistant that could fold laundry and prepare breakfast and coordinate connected appliances through LG’s ThinQ platform. LG hasn’t confirmed whether the bipedal version will retain those household capabilities."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "Back in August, LG announced that its upcoming bipedal humanoid would use Nvidia’s Isaac GR00T, an AI foundation model that helps robots learn and perform physical tasks. It also plans to test wheeled CLOiD robots on a washing machine production line at its Tennessee factory."
+        },
+        {
+          "t": "p",
+          "x": "LG hasn’t announced when consumers will actually be able to buy CLOiD."
+        }
+      ]
+    },
+    "gadgets/baseus-u2pro-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
+          "cap": "Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera and solar panel mounted outdoors"
+        },
+        {
+          "t": "p",
+          "x": "The Baseus U2 Pro pairs a fixed 130-degree upper 3K camera with a motorized 360-degree pan-and-tilt 3K camera below, plus a spotlight that follows movement and power from a solar panel."
+        },
+        {
+          "t": "p",
+          "x": "Its SpotTrack spotlight combines dual PIR sensors with onboard AI detection to track a moving person with light. In addition to person, pet and vehicle detection alerts, the U2 Pro features onboard AI facial recognition, though the feature, still in Beta, isn’t 100% accurate."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
+          "cap": "App screenshots showing facial recognition"
+        },
+        {
+          "t": "p",
+          "x": "Baseus offers local storage with AES and RSA encryption on MicroSD cards up to 512GB, and you don’t need to pay an extra fee to get the latest AI features. Baseus claims 150 days of battery life without solar; the reviewer estimates around half that."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
+          "cap": "App screengrabs showing night vision footage"
+        },
+        {
+          "t": "p",
+          "x": "Night vision is particularly good, but setup is not the easiest and Wi-Fi connectivity could be better. At around £139, it represents great value with no monthly subscription."
+        }
+      ]
+    },
+    "gadgets/chamberlain-myq-ai-terms": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, is overhauling its Terms of Service on January 6th, 2027, to seemingly give itself full, unfettered, permanent access to any data — including video — that its MyQ smart home devices touch."
+        },
+        {
+          "t": "p",
+          "x": "Users grant CG “a non-exclusive, worldwide, royalty-free, perpetual, irrevocable, freely sublicensable, and freely transferable right and license” to all Content. The document suggests Chamberlain will begin using your video to train AI: CG “may provide you with the ability” to choose whether certain video Content trains AI models, and disabling AI Processing Features “will not revoke or otherwise impact the licenses you have granted hereunder.”"
+        },
+        {
+          "t": "p",
+          "x": "New AI features include Video Search, Descriptive Notifications with AI-generated captions, and Anomaly Detection, which “uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.” Arbitration proceedings are now also confidential."
+        },
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "Chamberlain's email summary of the new terms"
+        },
+        {
+          "t": "p",
+          "x": "Update, December 4th: Chamberlain said, “If a customer would like to help us improve any of our AI features, they can opt in and we will use their data for that purpose. Customers can opt out at any time.” The Verge notes it's not clear how that squares with a perpetual, irrevocable license."
+        }
+      ]
     }
   }
 }

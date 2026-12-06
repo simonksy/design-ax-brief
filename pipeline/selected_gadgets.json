@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "gadgets",
   "picks": [
     {
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "source": "The Verge",
+      "url": "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html",
+      "title": "TCL launches new QD-Mini LED monitor with built-in AI upscaling chip",
+      "source": "Notebookcheck",
       "tool": "Gadgets",
       "accent": "#ff5a4d",
       "motif": "headset",
-      "rationale": "New myQ terms grant a perpetual license and allow AI training on garage-camera video unless owners opt out; concrete, actionable privacy change for smart-home buyers.",
-      "published_iso": "2026-12-04T23:32:35+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
-      "excerpt": "Chamberlain's updated myQ terms grant it a perpetual, irrevocable, freely sublicensable license to owners' content, and it may train AI on home video from its garage-door cameras unless users opt out."
+      "rationale": "Shipping monitor with a dedicated onboard NPU that upscales 1080p/320Hz frames toward 4K in hardware, offloading the PC GPU — a new place for on-device AI.",
+      "published_iso": "2026-12-06T11:11:00+01:00",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
+      "excerpt": "TCL launched the Thunderbird 32U8B in China, a 31.5-inch QD-Mini LED monitor switching between 4K/160Hz and 1080p/320Hz; a dedicated onboard NPU sharpens each 1080p frame in hardware toward 4K clarity without loading the PC's GPU or CPU."
     },
     {
-      "url": "https://www.gizmochina.com/2026/12/04/acer-googlebook-14-convertible-launch/",
-      "title": "Acer Googlebook 14 launches with a 360-degree OLED display, 16-hour battery, stylus support",
-      "source": "Gizmochina",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
+      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
+      "source": "Tom's Hardware",
       "tool": "Gadgets",
       "accent": "#0070f3",
       "motif": "headset",
-      "rationale": "Shipping hardware on Google's new Gemini-centric Android laptop platform, with a lid Glowbar that lights for Gemini voice sessions — a new AI-first laptop form factor.",
-      "published_iso": "2026-12-04T07:20:42+00:00",
-      "og_image": "https://www.gizmochina.com/wp-content/uploads/2026/12/featured-1200x675-22.jpg",
-      "excerpt": "Acer officially launches the Gemini-centric Googlebook 14 convertible in India; its lid Glowbar lights up for alerts and Gemini voice sessions on Google's new Android laptop platform."
+      "rationale": "Research prototype packing mmWave radar into a watch bezel to make the forearm a force-sensitive trackpad after a 4-minute AI calibration — a novel wearable input method.",
+      "published_iso": "2026-12-06T14:40:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR-1920-80.jpg",
+      "excerpt": "EpiPad packs millimeter-wave radar into a 4-5mm watch bezel so the forearm becomes a multi-finger, force-sensitive trackpad, hitting over 92% gesture accuracy after a 4-minute AI calibration. Research prototype, not a consumer product."
     },
     {
-      "url": "https://www.xda-developers.com/my-pcs-26b-model-runs-on-my-phone-and-it-does-more-than-siri-has-done-for-me-in-a-decade",
-      "title": "My PC's 26B model runs on my phone, and it does more than Siri has done for me in a decade",
-      "source": "XDA Developers",
-      "tool": "Gadgets",
-      "accent": "#f5a623",
-      "motif": "headset",
-      "rationale": "Hands-on recipe for serving a self-hosted 26B local model to a phone as a private assistant — practical, replicable today.",
-      "published_iso": "2026-12-05T21:00:22Z",
-      "og_image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/main-gemma-4.jpg?w=1600&h=900&fit=crop",
-      "excerpt": "An XDA writer runs a 26B-parameter local model from his PC on his phone and finds it handles assistant tasks better than Siri has in a decade — a hands-on look at private, self-hosted AI on mobile hardware."
-    },
-    {
-      "url": "https://www.notebookcheck.net/Mercedes-Benz-and-Meta-want-to-change-how-you-experience-your-car.1467930.0.html",
-      "title": "Mercedes-Benz and Meta want to change how you experience your car",
-      "source": "Notebookcheck",
+      "url": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
+      "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now",
+      "source": "ZDNET",
       "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
-      "rationale": "New Mercedes-Benz x Meta partnership links AI smart glasses to the car — first automaker tie-in for Meta's wearables.",
-      "published_iso": "2026-12-04T11:33:18+01:00",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Meta-logo-over-a-Mercedes-car-interior-with-two-people-wearing-smart-glasses..png",
-      "excerpt": "Mercedes-Benz and Meta have announced a new partnership that brings wearable technology into the driving experience. The collaboration could change how drivers interact with their vehicles and manage everyday tasks."
+      "rationale": "Wear OS 7.1 brings Gemini prompt-to-widget generation to Pixel Watch 3/4/5 — a new watch release, distinct from the November phone Pixel Drop; usable today.",
+      "published_iso": "2026-12-02T12:38:56-05:00",
+      "og_image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg",
+      "excerpt": "Wear OS 7.1 lets Pixel Watch 3/4/5 owners generate custom widgets from Gemini prompts (with Workspace data when Gemini is the default assistant) and adds auto-unlock."
     },
     {
-      "url": "https://www.notebookcheck.net/reComputer-New-Raspberry-Pi-alternative-features-integrated-NPU-and-extensive-connectivity.1466866.0.html",
-      "title": "reComputer: New Raspberry Pi alternative features integrated NPU and extensive connectivity",
-      "source": "Notebookcheck",
+      "url": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
+      "title": "Everyone wants to make a humanoid robot, so LG is also bringing its bipedal Cloid to CES 2027",
+      "source": "Digital Trends",
       "tool": "Gadgets",
       "accent": "#2ec5c5",
       "motif": "headset",
-      "rationale": "New RK3576 dev kit with integrated NPU for accelerating local AI models — affordable edge-AI hardware for makers and prototypers.",
-      "published_iso": "2026-12-03T13:10:00+01:00",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/reComputer-RK3576-Dev-Kit.jpg",
-      "excerpt": "A new Raspberry Pi alternative promises high computing performance and can even accelerate local AI models. The reComputer RK3576 Dev Kit also comes well-equipped right out of the box with a wide range of inputs and outputs."
+      "rationale": "LG announces a bipedal version of its CLOiD AI home robot for CES 2027 — a concrete product announcement from a major home-appliance maker in the home-humanoid race.",
+      "published_iso": "2026-12-01T04:49:59-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "LG will show a bipedal version of its CLOiD AI home robot at CES 2027, a year after the wheeled household assistant debuted; no price or release date yet, and Samsung is reportedly readying its own humanoid."
+    },
+    {
+      "url": "https://www.techradar.com/home/home-security/baseus-u2-pro-review",
+      "title": "I tested the Baseus U2 Pro security camera: dual 3K lenses and a motorized spotlight that tracks intruders",
+      "source": "TechRadar",
+      "tool": "Gadgets",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "rationale": "Hands-on review of a security camera with on-device AI face/person/pet/vehicle detection and no subscription for AI features — a practical buying signal.",
+      "published_iso": "2026-12-06T09:00:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb-2560-80.jpg",
+      "excerpt": "TechRadar review of the Baseus U2 Pro outdoor camera: two 3K lenses (one motorized tracking), onboard AI facial recognition plus person/pet/vehicle detection, local encrypted microSD storage and no subscription required for AI features."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license": {
+      "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html": {
         "verdict": "new",
-        "nearest": "https://www.tomshardware.com/peripherals/wearable-tech/wearable-sleep-trackers-are-using-your-brainwaves-to-train-ai-models-without-explicit-user-consent-tens-of-millions-of-hours-of-eeg-data-harvested",
+        "nearest": "https://www.tomshardware.com/pc-components/ssds/phison-details-ssd-with-a-built-in-npu-and-64gb-of-memory-that-supports-pytorch-and-llama-cpp-running-on-the-drive-second-design-merges-fast-pslc-cache-and-qlc-capacity-behind-one-controller",
         "new_action": ""
       },
-      "https://www.gizmochina.com/2026/12/04/acer-googlebook-14-convertible-launch/": {
+      "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration": {
         "verdict": "new",
-        "nearest": "https://www.androidauthority.com/samsung-galaxy-ai-snapdragon-x-elite-android-laptops-apk-teardown-3737313/",
+        "nearest": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
         "new_action": ""
       },
-      "https://www.xda-developers.com/my-pcs-26b-model-runs-on-my-phone-and-it-does-more-than-siri-has-done-for-me-in-a-decade": {
+      "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/": {
         "verdict": "new",
-        "nearest": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
+        "nearest": "https://blog.google/products-and-platforms/devices/pixel/november-2026-pixel-drop/",
         "new_action": ""
       },
-      "https://www.notebookcheck.net/Mercedes-Benz-and-Meta-want-to-change-how-you-experience-your-car.1467930.0.html": {
+      "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/": {
         "verdict": "new",
-        "nearest": "https://www.cnet.com/home/electric-vehicles/scout-motors-ai-earpieces-factory-workers-training-onboarding/",
+        "nearest": "https://www.digitaltrends.com/cool-tech/xpeng-iron-humanoid-robot-ev-price-home/",
         "new_action": ""
       },
-      "https://www.notebookcheck.net/reComputer-New-Raspberry-Pi-alternative-features-integrated-NPU-and-extensive-connectivity.1466866.0.html": {
+      "https://www.techradar.com/home/home-security/baseus-u2-pro-review": {
         "verdict": "new",
-        "nearest": "https://www.techpowerup.com/355367/bim-computing-launches-nanonode-a-personal-ai-inference-station-starting-at-gbp-799",
+        "nearest": "https://www.cnet.com/home/security/aqara-g350-apple-intelligence-review-tested-camera-to-find-the-limits/",
         "new_action": ""
       }
     },
-    "note": "Pool of 8, none URL-duplicated or history_match-tagged. Dropped #5 WIRED 'AI Toys Are Facing Extinction' as a follow-up of 12-03 amazon-ai-toys-pulled-screening / 11-26 petition / 11-19 NBC retailer pull — NY/CA bans are described as forthcoming, so no new concrete action. Skipped #8 Samsung 'First Look' CES invitation (teaser, no product). Skipped #2 Viwoods AiPaper E Ink tablets (AI is incidental; would also be a 3rd Notebookcheck card, over the 2-per-outlet cap). No cross-section clash found for the picks: none appear in the curator brief's cross-section list, and none match the 30-day digest. Outlets: The Verge, Gizmochina, XDA, Notebookcheck x2."
+    "note": "Pool of 8. Dropped #1 TechCrunch Pebble Index 01 ring hands-on as the same story as 11-20 Engadget review (no new release/version; curator brief flags it low). Skipped #7 9to5Mac Siri AI vs classic Siri on HomePod mini 2 — comparison video of the iOS 27.3 beta feature, continuing the Siri AI running story (11-08 waitlist, 11-13 HomeView Siri fix, 11-16 tvOS Siri AI); no new release of its own. Kept #3 Anker Tomorrowland limited-edition earbuds as reserve only (limited-edition reskin; AI recorder angle overlaps 11-30 note-taking earbuds explainer and 12-04 Plaud One; would be 2nd Notebookcheck). Pixel Watch (history_match related to Nov Pixel Drop): Wear OS 7.1 is a separate watch software release, so new. Baseus/LG history_match bands are 'related' on generic terms only (different products). Cross-section: none of the picks appear in the curator brief's orchestrator archive scan; published_urls.json was not exact-grepped by this agent (Read-only tools) — orchestrator should confirm. Outlets: Notebookcheck, Tom's Hardware, ZDNET, Digital Trends, TechRadar (5 distinct)."
   }
 }

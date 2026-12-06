@@ -1,106 +1,106 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "medicine",
   "items": [
     {
       "rank": 1,
-      "title": "AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC",
-      "url": "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602",
-      "source": "OncLive",
+      "title": "Artificial intelligence-enhanced peripheral blood analysis enables rapid detection of acute promyelocytic leukemia",
+      "url": "https://www.nature.com/articles/s41698-026-01766-7",
+      "source": "npj Precision Oncology",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-12-05T00:33:34Z",
-      "og_image": "https://cdn.sanity.io/images/0vv8moc6/onclive/2ed82f7d4e68ca483ec3e7e73844af9ea0239993-1280x720.png?w=1200&fit=max&q=75&fm=png",
-      "excerpt": "A locked AI score from routine pathology slides identified bladder-cancer patients more likely to have high-grade recurrence after BCG, in a validation within the randomized SWOG S1602 trial presented at SUO 2026.",
-      "rationale": "Locked AI pathology score validated inside a randomized phase 3 trial (SWOG S1602) — a concrete, clinician-facing risk-stratification result for bladder cancer."
+      "published_iso": "2026-11-30T14:56:34Z",
+      "og_image": null,
+      "excerpt": "MD Anderson team built MDA-LeukoLens, an AI-enhanced peripheral blood smear platform that flags abnormal promyelocytes to speed acute promyelocytic leukemia diagnosis; trained on 113,236 annotated single-cell images, validated on 317 cases from six institutions and a simulated clinical deployment cohort of 34 newly diagnosed APL patients.",
+      "rationale": "APL is a hematologic emergency where hours matter; a multi-institution-validated blood-smear AI (MDA-LeukoLens) with a simulated deployment cohort is a concrete, patient-facing diagnostic advance."
     },
     {
       "rank": 2,
-      "title": "Could AI be used to predict pregnancy complications?",
-      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-      "source": "MIT News",
+      "title": "Hospital use of generative AI explodes, data show",
+      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+      "source": "STAT",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-12-03T22:00:00Z",
-      "og_image": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg",
-      "excerpt": "In a new study, MIT Jameel Clinic and Kaiser Permanente researchers explored how AI models might assist with predicting pregnancy complications.",
-      "rationale": "MIT Jameel Clinic + Kaiser Permanente study on AI prediction of pregnancy complications from real health-system data — distinct from the Carrot postpartum agent product carded 12-03."
+      "published_iso": "2026-12-03T16:25:47Z",
+      "og_image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
+      "excerpt": "New data show rapid growth in hospital use of generative AI; the STAT Health Tech edition also covers FDA regulation of AI in radiology and a ChatGPT health privacy update.",
+      "rationale": "New adoption data on hospital generative-AI use — the deployment-scale picture behind the individual tools; the card should center on the new data, not the newsletter's FDA-radiology item already carded 12-02."
     },
     {
       "rank": 3,
-      "title": "Improving clinical trial recruitment using clinical narratives and large language models",
-      "url": "https://www.nature.com/articles/s43856-026-01997-6",
-      "source": "Communications Medicine",
+      "title": "Large language models for medical history-taking",
+      "url": "https://www.nature.com/articles/s41746-026-03626-x",
+      "source": "npj Digital Medicine",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-05T00:00:00Z",
-      "excerpt": "Researchers built large language models that read clinical narratives in patient records to screen subjects for clinical trials, targeting the slow manual chart review that causes many trials to fail recruitment.",
-      "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-026-01997-6/MediaObjects/43856_2026_1997_Fig1_HTML.png",
-      "rationale": "LLMs screening EHR narratives for trial eligibility — attacks a well-known failure point of clinical trials (recruitment); new peer-reviewed result."
+      "published_iso": "2026-12-02T00:00:00Z",
+      "og_image": null,
+      "excerpt": "News & Views on a single-centre prospective randomized controlled trial (Luo et al.) in which a specialized LLM agent conducted patient history-taking as effectively as ophthalmology residents, with trade-offs in interview time — rare real-world RCT evidence for LLMs in clinical care.",
+      "rationale": "RCT-level evidence that an LLM agent can take patient histories on par with residents — direct patient-facing use; enrichment should confirm the underlying Luo et al. RCT is itself recent."
     },
     {
       "rank": 4,
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "source": "Ars Technica",
+      "title": "RSNA: CT-based AI models could help predict PSC",
+      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16580151/rsna-ctbased-ai-models-could-help-predict-psc",
+      "source": "AuntMinnie",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-04T17:37:42Z",
-      "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-      "excerpt": "DARPA's disaster Triage Challenge was won by a university team that mixed people with robot dogs and drones to decide which casualties need treatment fast.",
-      "rationale": "DARPA Triage Challenge final results — autonomous robots and drones assessing casualties for emergency care; a new concluded event with a winner, broadening the mix beyond imaging/pathology."
+      "published_iso": "2026-12-04T21:50:31Z",
+      "og_image": null,
+      "excerpt": "Mayo Clinic researchers presented deep learning models that predict primary sclerosing cholangitis complications from routine CT scans with up to 99% accuracy, aiming at individualized monitoring for this rare liver disease.",
+      "rationale": "RSNA 2026 result: deep learning on routine CT to predict complications of a rare liver disease (PSC) — distinct study from the 12-06 Mayo cholangiocarcinoma RNA-subtyping card (different disease, modality, method)."
     },
     {
       "rank": 5,
-      "title": "New machine learning method could make cholangiocarcinoma molecular subtyping faster, more accessible",
-      "url": "https://newsnetwork.mayoclinic.org/discussion/new-machine-learning-method-could-make-cholangiocarcinoma-molecular-subtyping-faster-more-accessible/",
-      "source": "Mayo Clinic News Network",
+      "title": "Here's how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#eb367f",
       "motif": "sphere",
-      "published_iso": "2026-12-04T13:45:22Z",
-      "og_image": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2026/12/RNA-Cholangiocarcinoma-News-Network-1024x682.jpg",
-      "excerpt": "Mayo Clinic researchers report in Mayo Clinic Proceedings a machine learning model that uses 20 RNA measurements to approximate bile duct cancer molecular subtypes (about 84% accuracy) across 249 patients from Mayo and Fudan.",
-      "rationale": "Primary-source Mayo Clinic study: a 20-gene ML panel that approximates bile duct cancer subtypes (~84% accuracy, 249 patients), making subtyping cheaper and more accessible for treatment selection."
+      "published_iso": "2026-12-04T10:00:00Z",
+      "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
+      "excerpt": "Pfizer says AI is already affecting every part of the drug development process; MIT Technology Review looks at how AI is spreading through the drug industry from the inside.",
+      "rationale": "Adds the drug-development axis to an otherwise diagnostics-heavy slate: Pfizer on AI touching every stage of development, via a credible outlet; not previously carded."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602": {
+      "https://www.nature.com/articles/s41698-026-01766-7": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s41467-026-79239-5",
+        "nearest": "https://www.nature.com/articles/s41746-026-03492-7",
         "new_action": ""
       },
-      "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": {
+      "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/": {
         "verdict": "new",
-        "nearest": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+        "nearest": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s43856-026-01997-6": {
+      "https://www.nature.com/articles/s41746-026-03626-x": {
         "verdict": "new",
-        "nearest": "https://radiologybusiness.com/topics/artificial-intelligence/large-language-models-show-potential-mri-protocoling",
+        "nearest": "https://www.nature.com/articles/s43856-026-01997-6",
         "new_action": ""
       },
-      "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/": {
+      "https://www.auntminnie.com/resources/conference/rsna/2026/article/16580151/rsna-ctbased-ai-models-could-help-predict-psc": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
         "new_action": ""
       },
-      "https://newsnetwork.mayoclinic.org/discussion/new-machine-learning-method-could-make-cholangiocarcinoma-molecular-subtyping-faster-more-accessible/": {
+      "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Pool of 11; no likely-repeat bands. Dropped as duplicate: MedTech Dive 'FDA must keep pace with robotic tech, CDRH director says' — remarks at the FDA telesurgery/autonomous-robotics workshop already carded 11-11 (medtechdive 'FDA seeks input on telesurgery, autonomous robotics'); director's speech is commentary, no new decision. Not picked (scored lower, not dups): Nature Comms BCaCAD breast pathology (second pathology card next to OncLive), npj Digital Surgery in-theatre CV pilot (close to 11-27 JAMA Surgery OR computer vision and 12-04 ORacle; technical feasibility only), AuntMinnie RSNA PSC CT (no og_image, overlaps Mayo bile-duct topic), MIT TR drug-industry feature (analysis piece), STAT hospital gen-AI newsletter (roundup also re-covering the 12-02 FDA radiology story). Cross-section: brief lists no medicine conflicts; all five URLs absent from published_urls.json spot checks. 5 distinct outlets, max 1 per outlet."
+    "note": "Pool of 14, no likely-repeat bands. Dropped as duplicate: MedTech Dive 'FDA must keep pace with robotic tech, CDRH director says' — director's remarks at the FDA telesurgery/autonomous-robotics workshop already carded 11-11 (medtechdive 'FDA seeks input on telesurgery, autonomous robotics'); a speech is commentary, no new decision/release (same call as the 12-06 curator). Not picked (scored lower, not dups): npj Digital Surgery in-theatre CV pilot (nature.com cap of 2 reached; OR computer vision carded 11-27 JAMA Surgery and 12-04 ORacle; deployability-only pilot), Nature Comms BCaCAD breast pathology (nature.com cap), Sci Reports FIB-6 / LV enlargement / sepsis-HF mortality (retrospective models, nature.com cap), npj DM GARY Score II and AI-monitoring Perspective (nature.com cap; perspective is commentary), Nat BME antidepressant sleep biomarker (nature.com cap). Nature.com titles held to 2 per brief. Cross-section: brief lists no medicine conflicts; full cross-section grep of published_urls.json not possible with Read-only tools — orchestrator archive scan should confirm the MIT TR drug-industry URL is not in science. Outlets: nature.com x2, STAT, AuntMinnie, MIT Technology Review."
   }
 }

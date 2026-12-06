@@ -6949,6 +6949,104 @@
           "x": "Prof Grant Stewart said using the AI as a triage tool \"allows doctors to focus on those scans where there's a suspected cancer\", while Kidney Cancer UK said further validation is needed before wider adoption."
         }
       ]
+    },
+    "medicine/stat-hospital-genai-adoption": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+        },
+        {
+          "t": "p",
+          "x": "In this edition of STAT's Health Tech newsletter: rapid growth in hospital use of generative AI, the FDA's regulation of AI in radiology, and ChatGPT."
+        },
+        {
+          "t": "p",
+          "x": "Today, scribes and billing tools drive generative AI adoption by hospitals."
+        },
+        {
+          "t": "p",
+          "x": "The full story is exclusive to STAT+ subscribers."
+        }
+      ]
+    },
+    "medicine/npjdm-llm-history-taking-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Real-world evidence for LLMs in clinical care remains limited, particularly for history-taking. In a single-centre, prospective randomized controlled trial, Luo et al. demonstrate that a specialized LLM agent can conduct history-taking as effectively as ophthalmology residents, with tradeoffs in interview time and patient anxiety relief."
+        },
+        {
+          "t": "p",
+          "x": "The open-label trial enrolled 172 patients at a tertiary ophthalmology centre in Guangzhou, China, randomized 1:1 to a resident with 3+ years of experience or a previously-validated LLM agent finetuned on ophthalmology records. The agent obtained higher quality histories than residents by 17.67 points on average, but took almost three times as long (11.2 vs. 3.1 min)."
+        },
+        {
+          "t": "p",
+          "x": "Patients rated the agent as showing more patience and more empathy, but considered the residents better at reducing anxiety. The authors suggest a division of labour: LLMs gather information, and physicians interpret it. The trial was single-centre, single-specialty and single-language, and the next trials should test whether LLMs improve patient outcomes."
+        }
+      ]
+    },
+    "medicine/mayo-psc-ct-prediction": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Mayo Clinic researchers developed AI models using deep learning that can predict primary sclerosing cholangitis (PSC) complications from routine CT scans, according to research presented November 30 at RSNA 2026. PSC is a rare, long-term liver disease that damages bile ducts and affects about one in 10,000 people."
+        },
+        {
+          "t": "p",
+          "x": "The study included 277 patients and compared whole-volume convolutional, patch-based supervised contrastive, and graph-based 3D deep learning approaches. Decompensation occurred in 128 patients (46.2%). On the held-out set, AUC rose from the graph model (0.83) to the volumetric ensemble (0.94) to the contrastive models (model A 0.97; model B 0.99). Model B also achieved 96% accuracy, 100% sensitivity and 91.7% specificity."
+        },
+        {
+          "t": "p",
+          "x": "“What’s encouraging is that scans obtained during routine clinical care may also help us understand a patient’s risk of future liver complications,” said co-lead author Yujia Wei, MD, PhD. Larger multicenter studies and prospective evaluation are needed before the model can guide patient care."
+        }
+      ]
+    },
+    "medicine/mittr-pfizer-ai-drug-industry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+          "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+        },
+        {
+          "t": "p",
+          "x": "Pfizer says AI is already affecting \"every\" part of the drug development process. Anthropic's CEO Dario Amodei has been hiring biologists, buying biotech companies, and claiming AI will turn Alzheimer's disease, heart attacks, and mental illness into “relics of the past” in “less than a decade.” But a new drug typically spends seven years in human testing, and Google's AI-drug spinout Isomorphic Labs, despite raising $5 billion in November, has yet to initiate any human trials."
+        },
+        {
+          "t": "p",
+          "x": "At Pfizer, says Chris Boshoff, its chief scientific officer and president of R&D, AI is already being used “for everything,” including drafting documents and summarizing thousands of safety reports from the 140 countries where it sells drugs. Last May, Pfizer presented its own generative model for new drug molecules, FLOWR."
+        },
+        {
+          "t": "p",
+          "x": "Boshoff says Pfizer's goal is to double the number of promising drugs it can successfully test in late-stage studies. “This isn’t solved in a day by AI,” he says. “For us, it’s creeping into everything we are doing every day.”"
+        }
+      ]
+    },
+    "medicine/swog-ai-bladder-recurrence": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/0vv8moc6/onclive/e9f9aaf1e43eb9e90801a2859b031353cec5889c-1200x1650.jpg/AI-v5-article-6.jpeg?w=1200&max-h=1650&fit=crop&auto=format",
+          "cap": "Credit: Suriyo - stock.adobe.com"
+        },
+        {
+          "t": "p",
+          "x": "A locked computational histology artificial intelligence (CHAI) biomarker derived from pretreatment H&E–stained slides was independently associated with time to high-grade recurrence in patients with BCG-naive, high-grade non–muscle-invasive bladder cancer treated with BCG, according to a biomarker analysis of the phase 3 SWOG S1602 trial presented at the 27th Annual Meeting of the Society of Urologic Oncology (SUO)."
+        },
+        {
+          "t": "p",
+          "x": "In the biomarker cohort (n = 676), patients with elevated CHAI status (n = 122) had a shorter time to high-grade recurrence (HR, 1.60; P = .01). The 3-year high-grade recurrence-free survival rate was 68% with elevated CHAI status versus 77% without. Each 0.1-point increase in the continuous score corresponded to an HR of 1.10."
+        },
+        {
+          "t": "p",
+          "x": "The CHAI platform uses a pan-cancer foundation model to extract measurements from routine H&E slides. Slides were scored by Valar Labs, blinded to outcomes. An image-only version of the score performed similarly, and in patients with concordant pathology (n = 575) the 3-year rate was 66% versus 80% (HR, 1.89)."
+        },
+        {
+          "t": "p",
+          "x": "Presenter Mary Elizabeth Westerman, MD, noted that 35% to 40% of patients recur after BCG and no biomarkers are currently guideline recommended. The investigators said the findings support evaluating biomarker-driven treatment strategies in prospective trials."
+        }
+      ]
     }
   }
 }

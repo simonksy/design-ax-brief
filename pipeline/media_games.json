@@ -1,7 +1,31 @@
-{"date":"2026-12-06","section":"games","media":[
-{"id":"activision-qa-union-ai-contract","type":"image","src":"pipeline/media/activision-qa-union-ai-contract.jpg"},
-{"id":"steam-ai-disclosure-surge","type":"image","src":"pipeline/media/steam-ai-disclosure-surge.jpg"},
-{"id":"doubleu-genai-ad-creative","type":"svg"},
-{"id":"supercell-paananen-ai-interview","type":"video","src":"pipeline/media/supercell-paananen-ai-interview.mp4","poster":"pipeline/media/supercell-paananen-ai-interview.jpg"},
-{"id":"gamespark-noai-showcase-organiser","type":"image","src":"pipeline/media/gamespark-noai-showcase-organiser.png"}
-]}
+{
+  "date": "2026-12-07",
+  "section": "games",
+  "media": [
+    {
+      "id": "shadowverse-wb-ai-ladder",
+      "type": "image",
+      "src": "pipeline/media/shadowverse-wb-ai-ladder.jpg"
+    },
+    {
+      "id": "tabletop-sim-zero-ai-assets",
+      "type": "image",
+      "src": "pipeline/media/tabletop-sim-zero-ai-assets.jpg"
+    },
+    {
+      "id": "fortnite-infinite-ai-skins",
+      "type": "image",
+      "src": "pipeline/media/fortnite-infinite-ai-skins.jpg"
+    },
+    {
+      "id": "gamerant-ai-tool-writer-cuts",
+      "type": "image",
+      "src": "pipeline/media/gamerant-ai-tool-writer-cuts.png"
+    },
+    {
+      "id": "agf-babechat-zenit-ai-chat",
+      "type": "image",
+      "src": "pipeline/media/agf-babechat-zenit-ai-chat.jpg"
+    }
+  ]
+}

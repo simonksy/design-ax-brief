@@ -1,178 +1,124 @@
 {
- "section": "marketing",
- "now_iso": "2026-12-05T22:00:39Z",
- "window_hours": 72,
- "items": [
-  {
-   "title": "네이버, AI탭에도 광고 넣는다…AI 수익화 박차",
-   "url": "https://www.etnews.com/20261205000099",
-   "source": "전자신문 (etnews)",
-   "category": "marketing",
-   "published_iso": "2026-12-05T17:09:30+09:00",
-   "excerpt": "네이버가 대화형 AI 검색 'AI탭'에 쇼핑 광고를 노출한다. 'AI 브리핑'에 이은 두 번째 AI 광고 지면으로, 12월 14일부터 다음달 25일까지 약 6주간 AI탭 내 쇼핑 광고 노출 테스트를 진행한다.",
-   "og_image": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.a48897d46d2c4016ae3d0fc48c5b6d83_P1.png"
-  },
-  {
-   "title": "네이버 AI 광고 도입하니 광고주 전환 매출 125% 늘었다",
-   "url": "https://www.fnnews.com/news/202612040942495464",
-   "source": "파이낸셜뉴스 (fnnews)",
-   "category": "marketing",
-   "published_iso": "2026-12-04T09:48:30+09:00",
-   "excerpt": "네이버의 AI 기반 쇼핑광고 솔루션 '애드부스트 쇼핑'을 이용한 광고주의 광고 전환매출이 미이용 광고주보다 약 125% 높았다는 연구 결과. 광고 운영을 AI에 맡기면서 구매 건수와 광고비 대비 효율이 개선됐다.",
-   "og_image": "https://image.fnnews.com/resource/media/image/2026/12/04/202612040945498524_e.png"
-  },
-  {
-   "title": "AI 기업 광고 경쟁 활활…美 광고비 429% 폭증",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720694",
-   "source": "디지털투데이",
-   "category": "marketing",
-   "published_iso": "2026-12-04T15:10:38+09:00",
-   "excerpt": "OpenAI·구글·앤트로픽 등 AI 기업들의 마케팅 경쟁으로 미국 광고비가 429% 늘었다는 덴츠 보고서 인용. AI 기반 광고 기술 확산이 2027년 광고시장 성장을 끌어올린다는 전망.",
-   "og_image": "https://cdn.digitaltoday.co.kr/news/photo/202612/720694_667880_337.jpg"
-  },
-  {
-   "title": "AdCP 3.3 lets AI agents buy TV spots and print alongside programmatic",
-   "url": "https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/",
-   "source": "PPC Land",
-   "category": "marketing",
-   "published_iso": "2026-12-05T21:48:21Z",
-   "excerpt": "AdCP 3.3 ships 269 changes, five new agent tools and 30-plus experimental features so AI buying and selling agents can transact linear TV spots, print and out-of-home alongside programmatic. It is the last planned 3.x minor before 4.0.",
-   "og_image": "https://ppc.land/content/images/2026/12/adcp-3-3-agentic-advertising-tv-spots-print-out-of-home-agent-juggling-media-plan-sales-rep-pause.jpg"
-  },
-  {
-   "title": "Firsthand's AI builds the landing page after the click, not before",
-   "url": "https://ppc.land/firsthands-ai-builds-the-landing-page-after-the-click-not-before/",
-   "source": "PPC Land",
-   "category": "marketing",
-   "published_iso": "2026-12-04T18:39:21Z",
-   "excerpt": "Firsthand launched Adaptive Sites, which uses AI to assemble a brand's post-click landing page from approved content based on why each visitor arrived, adjusting as they browse. Firsthand claims high-intent visitors convert at 3x, without a static-page test.",
-   "og_image": "https://ppc.land/content/images/2026/12/firsthand-adaptive-sites-ai-landing-page-after-click-3x-conversion-stagehands-build-store-around-shopper.jpg"
-  },
-  {
-   "title": "Meta gives AI startup Twin 30 days to stop WhatsApp chats in most markets",
-   "url": "https://ppc.land/meta-gives-ai-startup-twin-30-days-to-stop-whatsapp-chats-in-most-markets/",
-   "source": "PPC Land",
-   "category": "marketing",
-   "published_iso": "2026-12-05T21:30:52Z",
-   "excerpt": "Meta served Paris AI-assistant startup Twin a WhatsApp Business Solution Terms notice to stop free-form chats outside the EEA, Brazil and Turkiye by January 4, 2027 - narrowing where rival shopping/booking assistants can compete with Meta's Muse inside WhatsApp.",
-   "og_image": "https://ppc.land/content/images/2026/12/meta-whatsapp-twin-ai-assistant-30-day-notice-switchboard-supervisor-pulls-plug-three-guarded-sections.jpg"
-  },
-  {
-   "title": "Microsoft To Fix Bing AI Mode Ad Targeting Issues",
-   "url": "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "published_iso": "2026-12-04T07:31:00-05:00",
-   "excerpt": "Microsoft AI PM director Aishwarya Nagarajan Hayenga confirmed Microsoft Advertising is working to improve the relevance of ads shown in Bing AI Mode after examples of mismatched ads surfaced.",
-   "og_image": "https://images.seroundtable.com/bing-ai-mode-ad-targeting-fail-cZG6TW1C.png"
-  },
-  {
-   "title": "Google Aggregator & Supplier Features Can Show In AI Mode & AI Overviews",
-   "url": "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "published_iso": "2026-12-03T21:13:00-05:00",
-   "excerpt": "Google updated its aggregator and supplier feature documentation so comparison-shopping and travel aggregator units can appear inside AI Mode and AI Overviews in Europe - a new commercial placement path into Google's AI answers.",
-   "og_image": "https://images.seroundtable.com/aggregator-google-ai-mode-no598DJR.png"
-  },
-  {
-   "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls",
-   "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
-   "source": "Adweek",
-   "category": "marketing",
-   "published_iso": "2026-12-04T11:33:05-05:00",
-   "excerpt": "OpenAI's ad business has tripled since August to a $3B annualized run rate off Cyber Monday, per its CFO, while the company as a whole sits nearly 20% below its fourth-quarter revenue outlook.",
-   "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=600&h=315&crop=1"
-  },
-  {
-   "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
-   "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
-   "source": "Digiday",
-   "category": "marketing",
-   "published_iso": "2026-12-04T05:01:00+00:00",
-   "excerpt": "Retailers are launching their own AI shopping bots to reclaim discovery from ChatGPT-style agents and to monetize new sponsored ad slots inside those assistants.",
-   "og_image": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg"
-  },
-  {
-   "title": "The case for and against brands blocking AI agents",
-   "url": "https://digiday.com/marketing/the-case-for-and-against-brands-blocking-ai-agents/",
-   "source": "Digiday",
-   "category": "marketing",
-   "published_iso": "2026-12-03T05:01:00+00:00",
-   "excerpt": "With AI agents driving $67B in Cyber Week sales, brands are weighing whether to let shopping agents in or block them - trading access against control and liability in agentic commerce.",
-   "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-analysis-digiday.jpg.webp"
-  },
-  {
-   "title": "Only 13% Would Let AI Buy Unchecked - Where PPC Wins The Review Step",
-   "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "published_iso": "2026-12-04T15:00:45+00:00",
-   "excerpt": "A Samsung Ads survey of 1,000 holiday shoppers finds only 13% would let AI complete purchases unchecked; most want to review AI-assisted buys, giving paid search a role at the review step via accurate prices and offers.",
-   "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-shoppers.webp"
-  },
-  {
-   "title": "Sweetgreen Lets AI Take the Order but Keeps the Checkout",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/",
-   "source": "PYMNTS",
-   "category": "marketing",
-   "published_iso": "2026-12-04T17:39:37+00:00",
-   "excerpt": "Salad chain Sweetgreen launched ordering through OpenAI's ChatGPT, letting customers start from a goal rather than a menu, while keeping checkout on its own app.",
-   "og_image": "https://www.pymnts.com/wp-content/uploads/2026/12/Sweetgreen.jpeg"
-  },
-  {
-   "title": "Ulta Beauty Taps ChatGPT and TikTok Shop to Fuel eCommerce Growth",
-   "url": "https://www.pymnts.com/earnings/2026/ulta-beauty-taps-chatgpt-and-tiktok-shop-to-fuel-ecommerce-growth/",
-   "source": "PYMNTS",
-   "category": "marketing",
-   "published_iso": "2026-12-04T01:29:31+00:00",
-   "excerpt": "Ulta Beauty credited double-digit e-commerce growth in the quarter to new selling channels including ChatGPT and TikTok Shop, alongside digital optimization.",
-   "og_image": "https://www.pymnts.com/wp-content/uploads/2022/03/Ulta.jpg"
-  },
-  {
-   "title": "Amex extends ChatGPT Wallet to Plus users",
-   "url": "https://thepaypers.com/payments/news/chatgpt-wallet-rolls-out-to-more-american-express-cardholders",
-   "source": "The Paypers",
-   "category": "marketing",
-   "published_iso": "2026-12-04T07:14:31+00:00",
-   "excerpt": "ChatGPT Wallet is reaching more US ChatGPT users, letting American Express cardholders on Plus pay via an AI agent after their approval - widening agentic checkout.",
-   "og_image": "https://assets.thepaypers.com/news%20team/chatgpt-wallet-amex-expansion.jpg"
-  },
-  {
-   "title": "Destination XL joins Meta's Muse as shoppers shift to AI",
-   "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
-   "source": "Retail Dive",
-   "category": "marketing",
-   "published_iso": "2026-12-03T18:23:00+00:00",
-   "excerpt": "Plus-size retailer Destination XL is listing on Meta's Muse AI shopping agent; its tech SVP says shoppers already ask AI where to find clothes that fit.",
-   "og_image": "https://imgproxy.divecdn.com/4Dkim-uGBok3xSKBSw2VX6xvkjW2J7T4y13eua-5Ebk/g:nowe:0:81/c:1280:723/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mcnB0Xy1fOS5qcGVn.webp"
-  },
-  {
-   "title": "2+1 행사인데 왜 하나만 살까, AI에게 묻는 편의점 MD",
-   "url": "https://byline.network/2026/12/03_ax/",
-   "source": "바이라인네트워크",
-   "category": "marketing",
-   "published_iso": "2026-12-03T23:13:40+09:00",
-   "excerpt": "편의점 MD가 1+1·2+1 행사 기획, 상권별 판매, 고객 구매 패턴을 데이터 분석가 대신 AI 에이전트에게 묻는 방식으로 프로모션을 설계하는 사례.",
-   "og_image": "https://cdn.byline.network/wp-content/uploads/2026/12/20261202_kakao.jpeg"
-  },
-  {
-   "title": "AI Models Don't Care About Your Brand, Your Views Or Your Production Budget",
-   "url": "https://www.adexchanger.com/streamlined/ai-models-dont-care-about-your-brand-your-views-or-your-production-budget/",
-   "source": "AdExchanger",
-   "category": "marketing",
-   "published_iso": "2026-12-04T06:00:09+00:00",
-   "excerpt": "Google spinoff Sundogs is teaching brands that AI models cite plain, factual creator videos rather than polished ads - reshaping how video creative is produced for AI-mediated discovery.",
-   "og_image": "https://www.adexchanger.com/wp-content/uploads/2026/12/video-creative.jpg"
-  },
-  {
-   "title": "LinkedIn publishes report sourced from AI-generated personas",
-   "url": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "published_iso": "2026-12-03T19:18:57+00:00",
-   "excerpt": "LinkedIn's latest B2B marketing survey, built with Evidenza, was based entirely on synthetic research from AI-generated buyer personas with no human respondents.",
-   "og_image": "https://imgproxy.divecdn.com/XoIvNLIznwIPsV5zHyGjfvKgw5yaSKuODFHwjEklVVo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9saW5rZWRpbl9zdGFydHVwc19yZXBvcnQucG5n.webp"
-  }
- ]
+  "section": "marketing",
+  "now_iso": "2026-12-06T22:00:41Z",
+  "window_hours": 72,
+  "items": [
+    {
+      "title": "Google tests product descriptions on Shopping ads at the bottom of AI Mode",
+      "url": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/",
+      "source": "PPC Land",
+      "category": "marketing",
+      "published_iso": "2026-12-06T09:34:00Z",
+      "excerpt": "Google is testing short description/feature lines on some Shopping ads shown at the bottom of AI Mode answers; Google has not said whether its AI writes the lines or they come from retailer product data.",
+      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg"
+    },
+    {
+      "title": "Meta gives AI startup Twin 30 days to stop WhatsApp chats in most markets",
+      "url": "https://ppc.land/meta-gives-ai-startup-twin-30-days-to-stop-whatsapp-chats-in-most-markets/",
+      "source": "PPC Land",
+      "category": "marketing",
+      "published_iso": "2026-12-05T21:30:00Z",
+      "excerpt": "Meta told Paris AI-assistant startup Twin to stop sending free-form messages through the WhatsApp Business Platform by Jan 4, 2027 outside the EEA, Turkiye and Brazil, citing its 'AI Providers' restriction; Twin accuses Meta of shielding its own Muse assistant.",
+      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/meta-whatsapp-twin-ai-assistant-30-day-notice-switchboard-supervisor-pulls-plug-three-guarded-sections.jpg"
+    },
+    {
+      "title": "Dentsu's first ChatGPT plugin for a client is a golf course finder",
+      "url": "https://ppc.land/dentsus-first-chatgpt-plugin-for-a-client-is-a-golf-course-finder/",
+      "source": "PPC Land",
+      "category": "marketing",
+      "published_iso": "2026-12-04T19:15:00Z",
+      "excerpt": "Dentsu Digital and Dentsu Soken built a ChatGPT app for Golf Digest Online that searches and compares open tee times and prices conversationally, then hands users to GDO's site to book - a test of whether AI-chat visits drive real bookings.",
+      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg"
+    },
+    {
+      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month",
+      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+      "source": "Search Engine Journal",
+      "category": "marketing",
+      "published_iso": "2026-12-06T21:33:11+00:00",
+      "excerpt": "Google Ads liaison Ginny Marvin explains how low-volume lead-gen accounts can bid toward qualified leads and feed closed deals as secondary conversions into Smart Bidding, which can learn from as few as 10 closed deals a month.",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+    },
+    {
+      "title": "Only 13% Would Let AI Buy Unchecked - Where PPC Wins The Review Step",
+      "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
+      "source": "Search Engine Journal",
+      "category": "marketing",
+      "published_iso": "2026-12-04T15:00:45+00:00",
+      "excerpt": "A Samsung Ads survey of 1,000 holiday shoppers finds most want to review AI-assisted purchases and only 13% would let AI buy unchecked, giving PPC teams a role at the review step with accurate prices and offers.",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-shoppers.webp"
+    },
+    {
+      "title": "Adding 'Black Friday' To Prompts Lifted Store Mentions From 9% To 64%",
+      "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
+      "source": "Search Engine Journal",
+      "category": "marketing",
+      "published_iso": "2026-12-04T13:00:00+00:00",
+      "excerpt": "In LLMtel's tests, adding 'Black Friday' to shopping questions made AI answers name retailers far more often (9% to 64%), with brand changes most consistent in software queries.",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/black-friday-ai-shopping-questions.jpg"
+    },
+    {
+      "title": "Google Merchant Center: Generate Your Shipping Policy",
+      "url": "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html",
+      "source": "Search Engine Roundtable",
+      "category": "marketing",
+      "published_iso": "2026-12-04T07:41:00-05:00",
+      "excerpt": "Google Merchant Center added a feature that uses AI to generate a merchant's shipping policy from a few questions plus what it already knows about the site and products.",
+      "og_image": "https://images.seroundtable.com/google-merchant-center-generate-your-shipping-policy-iOoHpiTp.jpg"
+    },
+    {
+      "title": "Microsoft To Fix Bing AI Mode Ad Targeting",
+      "url": "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
+      "source": "Search Engine Roundtable",
+      "category": "marketing",
+      "published_iso": "2026-12-04T07:31:00-05:00",
+      "excerpt": "Microsoft AI PM director Aishwarya Nagarajan Hayenga confirmed Microsoft Advertising is working to improve ad targeting in Bing AI Mode after examples showed irrelevant ads on follow-up questions.",
+      "og_image": "https://images.seroundtable.com/bing-ai-mode-ad-targeting-fail-cZG6TW1C.png"
+    },
+    {
+      "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls",
+      "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+      "source": "Adweek",
+      "category": "marketing",
+      "published_iso": "2026-12-04T11:33:05-05:00",
+      "excerpt": "OpenAI's CFO said ChatGPT's ad business annualized a $3B run rate off Cyber Monday, tripling since August, while the company overall sits nearly 20% below its Q4 revenue outlook.",
+      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=600&h=315&crop=1"
+    },
+    {
+      "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
+      "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
+      "source": "Digiday",
+      "category": "marketing",
+      "published_iso": "2026-12-04T05:01:00+00:00",
+      "excerpt": "Retailers are launching their own AI shopping assistants to reclaim product discovery from ChatGPT-style agents and to monetize the new ad slots inside them.",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg"
+    },
+    {
+      "title": "What 2026's holiday campaigns reveal about the future of creator marketing",
+      "url": "https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/",
+      "source": "Digiday",
+      "category": "marketing",
+      "published_iso": "2026-12-04T05:01:00+00:00",
+      "excerpt": "Brands used AI tools to scale holiday creator programs across more creators, and Fairing data shared with Digiday shows AI tools like ChatGPT were the fastest-growing BFCM brand-discovery channel, nearly tripling share.",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2024/05/retail-network-digiday.gif"
+    },
+    {
+      "title": "[해외 크리에이티브] 사람에게는 글자, AI에게는 암호…TBWA, '산스 AI' 개발",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=29964",
+      "source": "매드타임스(MADTimes)",
+      "category": "marketing",
+      "published_iso": "2026-12-07T00:00:00+09:00",
+      "excerpt": "TBWA가 AI의 무단 콘텐츠 수집으로부터 창작물을 보호하는 서체 '산스 AI'를 개발했다. 사람에게는 정상 글자로 보이지만 AI 크롤러가 수집하면 의미 없는 문자열만 남는다.",
+      "og_image": "https://www.madtimes.co.kr/news/thumbnail/202612/29964_73854_1659_v150.jpg"
+    },
+    {
+      "title": "“AI 콘텐츠 넘칠수록 '원본성'이 경쟁력” 인크로스, 2027 디지털 마케팅 트렌드 발표",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=29936",
+      "source": "매드타임스(MADTimes)",
+      "category": "marketing",
+      "published_iso": "2026-12-04T09:01:40+09:00",
+      "excerpt": "인크로스가 2027 디지털 마케팅 키워드로 AI 오퍼레이터, 콘텐츠 오리지널리티, 크리에이터 체크슈머 등을 제시했다. AI가 상품 후보를 좁히고 크리에이터 콘텐츠가 구매를 검증하는 흐름이다.",
+      "og_image": "https://www.madtimes.co.kr/news/thumbnail/202612/29936_73766_056_v150.jpg"
+    }
+  ]
 }

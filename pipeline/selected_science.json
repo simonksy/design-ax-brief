@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "science",
   "items": [
     {
@@ -8,41 +8,41 @@
       "category": "science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "source": "Nature (news)",
-      "published_iso": "2026-12-05T00:00:00Z",
-      "og_image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
-      "excerpt": "OpenAI says an AI model has overturned the smooth 4D Poincaré conjecture in topology (six manuscripts, ~177 pages), closing a century-old saga if verified; topologists have only begun checking.",
-      "rationale": "Freshest and highest-impact item: a new AI math claim on a century-old topology problem, distinct from the 12-02 matrix-multiplication card."
+      "title": "CERN physicists may have spotted bizarre 'quantum tunneling' events first predicted 50 years ago",
+      "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
+      "source": "Live Science",
+      "published_iso": "2026-12-04T18:14:36Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg",
+      "excerpt": "ATLAS reports the first experimental evidence for QCD instantons: an excess of collisions with evenly spread particle tracks. A neural network trained on simulations rated each collision on five track features to separate the pattern from ordinary collisions; independent confirmation still needed.",
+      "rationale": "Headline physics result (first evidence of QCD instantons, predicted 50 years ago) where a neural-network classifier is what pulled the signal out; fresh (12-04) and not in history."
     },
     {
       "rank": 2,
       "tool": "Science",
       "category": "science",
-      "accent": "#3b6bff",
+      "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Amateur astronomers and AI spot a potential dwarf planet",
-      "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
-      "source": "Scientific American",
-      "published_iso": "2026-11-29T06:00:00-05:00",
-      "og_image": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-      "excerpt": "A software engineer and colleagues used large language models (Claude) to help search survey data and found what could be a hidden distant world — a candidate dwarf planet awaiting confirmation.",
-      "rationale": "A distinct new find (outer-solar-system dwarf-planet candidate) from the 11-22 Nature card, which covered TESS exoplanet candidates around TIC 4206066."
+      "title": "Multi-large language model systems exhibit robust semantic collapse",
+      "url": "https://www.nature.com/articles/s42256-026-01345-2",
+      "source": "Nature Machine Intelligence",
+      "published_iso": "2026-12-01T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+      "excerpt": "When multiple LLMs converse in a closed loop, their vocabulary grows while their range of meanings narrows; none of 13 tested interventions, from decoding tweaks to reinforcement learning, reliably reversed this semantic collapse.",
+      "rationale": "Peer-reviewed finding about multi-agent LLM systems with a striking negative result (13 interventions fail); relevant to anyone building agent pipelines, and different from the 12-02 groupthink and 12-05 emotion-geometry cards."
     },
     {
       "rank": 3,
       "tool": "Science",
       "category": "science",
-      "accent": "#7928ca",
+      "accent": "#f5a623",
       "motif": "sphere",
-      "title": "MIT and Quantum Machines Demonstrate Real-Time Reinforcement Learning Atom Cooling in 7.3 Microseconds on OPX+",
-      "url": "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/",
-      "source": "Quantum Computing Report",
-      "published_iso": "2026-12-02T03:59:14+00:00",
-      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-14.png",
-      "excerpt": "MIT and Quantum Machines trained a neural network via sim-to-real reinforcement learning to cool a single cesium atom in real time, running in 7.3 microseconds on an FPGA-based controller — an ML control result on real atomic hardware.",
-      "rationale": "Concrete ML-on-hardware physics result with a hard number (7.3 µs); no overlap with prior quantum cards."
+      "title": "Reconstructing six centuries of snow shows Europe's snow season is shrinking",
+      "url": "https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-03T00:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg",
+      "excerpt": "Eurac Research combined climate reanalysis with machine learning to rebuild European snow cover from 1421 to 2008, finding declines since the mid-1800s of up to 20% in winter and 30% in spring (Communications Earth & Environment).",
+      "rationale": "Earth/climate science with hard numbers (1421-2008, up to 20%/30% declines); ML reconstruction is the method; adds an earth-science slot."
     },
     {
       "rank": 4,
@@ -50,57 +50,57 @@
       "category": "science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "title": "Can AI help the dodo have a comeback? Scientists are working on it",
-      "url": "https://phys.org/news/2026-12-ai-dodo-comeback-scientists.html",
-      "source": "Phys.org (Northeastern Global News)",
-      "published_iso": "2026-12-01T00:00:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-help-the-dodo-h.jpg",
-      "excerpt": "Northeastern researchers tracked gene switching across six stages of bird facial development, trained AI models to find likely beak-shaping regulatory sequences, and narrowed them with 3D skull measurements toward DNA that may shape the dodo's beak.",
-      "rationale": "Evolution/paleogenomics angle with broad appeal; different team and question from the 12-04 STEAM enhancer-atlas card."
+      "title": "Blood Spectrum Captures New Information",
+      "url": "https://physics.aps.org/articles/v19/168",
+      "source": "Physics (APS)",
+      "published_iso": "2026-12-04T10:00:00Z",
+      "og_image": "https://physics.aps.org/assets/6cead248-fd81-4ab7-a46c-b5d248949c5d/e168_1_thumb.png",
+      "excerpt": "Infrared spectra of blood plasma from thousands of participants are stable enough to identify an individual; machine learning trained on four visits picked out people on the fifth, outperforming standard blood tests and suggesting the spectra carry new information.",
+      "rationale": "Biophysics measurement science (no specific disease or clinical deployment, so science not medicine): ML shows plasma IR spectra act as a personal fingerprint; primary APS outlet."
     },
     {
       "rank": 5,
       "tool": "Science",
       "category": "science",
-      "accent": "#f5a623",
+      "accent": "#ff5a4d",
       "motif": "sphere",
-      "title": "'They Should Be Dead': How Snow Insects Survive Freezing Temps",
-      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "source": "Quanta Magazine",
-      "published_iso": "2026-12-04T15:16:26+00:00",
-      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Social.jpg",
-      "excerpt": "Snow flies stay active below zero; researchers found highly expressed genes with no database matches until AlphaFold structure models revealed proteins resembling Antarctic-fish antifreeze proteins.",
-      "rationale": "AlphaFold structure prediction was what identified the unknown antifreeze proteins, so AI is the method that cracked the puzzle; a fifth outlet (Quanta). Borderline on AI relevance, so it ranks last."
+      "title": "Scientists use AI to make alcohol-free beer, wine and gin taste more like the real thing",
+      "url": "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-01T00:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+      "excerpt": "VIB and KU Leuven measured 224 chemical parameters in 174 beers with trained-panel ratings; machine learning linked compound combinations to perceived alcohol, and beverage-specific blends made alcohol-free beer and gin and tonic taste more alcoholic to tasters (Nature Communications).",
+      "rationale": "Chemistry/sensory-science result with broad appeal and a tested outcome (taster panels); ML is the discovery method. Second Phys.org card (cap 2)."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.nature.com/articles/d41586-026-03994-0": {
+      "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago": {
         "verdict": "new",
-        "nearest": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+        "nearest": "https://www.ucl.ac.uk/mathematical-physical-sciences/high-energy-physics/reconstruct-everything-ucls-pioneering-ai-model-could-redefine-particle-physics-reconstruction",
         "new_action": ""
       },
-      "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/": {
+      "https://www.nature.com/articles/s42256-026-01345-2": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/d41586-026-03790-w",
+        "nearest": "https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html",
         "new_action": ""
       },
-      "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/": {
+      "https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-ai-dodo-comeback-scientists.html": {
-        "verdict": "new",
-        "nearest": "https://phys.org/news/2026-12-explore-genetic.html",
-        "new_action": ""
-      },
-      "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/": {
+      "https://physics.aps.org/articles/v19/168": {
         "verdict": "new",
         "nearest": "",
+        "new_action": ""
+      },
+      "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html": {
+        "verdict": "new",
+        "nearest": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
         "new_action": ""
       }
     },
-    "note": "Checked against history_digest plus story_ledger excerpts. DROPPED as a duplicate: #10 DeepMind 'Finding faster quantum algorithms with agents and formal verification'. It is the same work as the 11-11 card (thequantuminsider 2026/11/10, Google DeepMind + Quantum AI agent teams with Lean-checked proofs cutting quantum program costs, arXiv 2611.09822). SKIPPED per the curator brief (classifier risk / medicine boundary): #2 PEINT, #3 EVA RNA, #4 CoEVFold, #5 DeepEST, #9 CellGemma, #12 insulin-receptor protein. Related-band checks: #1 Poincaré is a new claim; the 12-02 SciAm card was about matrix multiplication bounds. #7 dwarf planet is a different discovery from the 11-22 Nature TESS exoplanet piece. #6 dodo (Northeastern beak regulatory DNA) is a different study from the 12-04 STEAM enhancer atlas (HHMI/UW)."
+    "note": "Checked against the 30-day history_digest. DROPPED as duplicate: #2 DeepMind 'Finding faster quantum algorithms with agents and formal verification' = same work as the 11-11 card (thequantuminsider 2026/11/10, Gemini agent teams + Lean proofs cutting quantum circuit costs, arXiv 2611.09822); also dropped on 12-06 for the same reason. SKIPPED per curator brief (safety classifier risk): #3 PEINT protein evolution, #9 CoEVFold protein-shape checker. Not picked (ranked lower, not duplicates): #4 NMI charge densities (related-band to 12-05 UVA quantum materials but a different study; lower appeal), #6 Science Advances autonomous epitaxy (no og_image, science.org gated), #11 APS learning theory, #12 ScienceDaily fuel-cell catalysts (no og_image), #13-#15 Quantum Computing Report vendor items (deprioritized, QCR carded 12-06), #16 C&EN Virtual Cell Challenge (related to 11-22 virtual-cell card), #17 Eos solar wind. Cross-section: no science candidate is named in the orchestrator's cross-section assignments; published_urls.json is too large to exact-grep with Read-only tools, so the orchestrator's post-curation archive scan should confirm the 5 URLs. Diversity: 4 outlets (Live Science, Nature Machine Intelligence, Phys.org x2, APS Physics); subtopics particle physics, AI cognition, climate, biophysics, chemistry."
   }
 }

@@ -175148,6 +175148,1334 @@
           "x": "발표자 Mary Elizabeth Westerman, MD는 BCG 치료 후에도 환자의 35%에서 40%가 재발하는데 현재 가이드라인이 권하는 바이오마커는 없다고 지적했다. 연구진은 바이오마커에 따라 치료를 정하는 전략을 전향적 시험에서 평가할 근거가 이번 결과로 마련됐다고 밝혔다."
         }
       ]
+    },
+    "design/ideogram-illustrator-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Illustrator를 벗어나지 않고 편집 가능한 벡터를 생성하고 이미지를 SVG로 바꾸며, 이미지 생성과 편집까지 한다. 결과물은 아트보드에 곧장 놓이고 벡터는 편집 가능한 패스로 들어온다. Adobe Exchange에서 무료로 내려받으며 Illustrator 2022 이후 버전과 macOS, Windows를 지원한다. 생성할 때는 Ideogram 크레딧이 든다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+          "cap": "편집 가능한 벡터 굿즈 아이콘과 거위 엠블럼이 아트보드에 놓이고 Ideogram 패널이 Generate Vector로 열린 Illustrator"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Generate Vector는 Ideogram Vector를 돌려 픽셀이 아닌 SVG를 내놓는다. 아이콘, 로고, 엠블럼이 색과 형태를 고칠 수 있는 도형으로 들어오는 이유다. Vectorizer는 아트보드에서 고른 이미지를 SVG로 바꾸고, 단계는 Simple, Detailed, Auto 중에서 정한다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+          "cap": "Detailed 단계로 벡터화한 원형 BLACK VEIN 투어 패치"
+        },
+        {
+          "t": "p",
+          "x": "이미지를 생성할 때는 Ideogram 4.5를 비롯해 원하는 모델을 고른다. Precise Edit에 바꿀 디테일 하나를 문장으로 설명하면 그 부분만 고치고 서체와 질감, 레이아웃은 손대지 않는다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+          "cap": "Precise Edit을 거쳐 날짜가 SAT OCT 20으로 바뀐 같은 Black Vein 투어 포스터"
+        },
+        {
+          "t": "p",
+          "x": "플러그인 설치는 Adobe Exchange에서 무료다. 생성과 편집, 벡터화에는 로그인할 때 고른 Ideogram 워크스페이스의 크레딧이 빠져나간다. API 키는 없어도 된다."
+        }
+      ]
+    },
+    "design/comfy-agent-desktop-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "Comfy Org는 2026년 12월 4일(현지 시간) ComfyUI 안에서 대화로 워크플로를 만드는 AI 에이전트 'Comfy Agent'를 데스크톱 앱 'Comfy Desktop'의 로컬 ComfyUI에서도 쓸 수 있다고 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "Comfy Agent는 만들고 싶은 것을 채팅으로 말하면 ComfyUI 캔버스 위에서 워크플로를 짜고 실행하고 고치기까지 하는 AI 에이전트다. 처음 나온 건 2026년 10월, Comfy Cloud용 베타였다."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
+        },
+        {
+          "t": "p",
+          "x": "로컬에서 가장 크게 달라진 건 노드다. 원하는 노드를 말만 하면 에이전트가 코드를 써서 설치하고 워크플로에 넣어 준다. PC의 GPU와 VRAM, 설치된 모델과 커스텀 노드를 읽어 하드웨어에 맞는 워크플로를 짜고, 없는 모델은 파일 이름을 보여 주며 내려받자고 제안한다. 작업 방식은 '스킬'로 저장해 두고 다시 쓴다."
+        },
+        {
+          "t": "p",
+          "x": "워크플로 최대 5개 병렬 작업, 실행 전 크레딧 견적, 클릭 1번으로 오류를 에이전트에 넘기는 기능도 함께 들어왔다."
+        },
+        {
+          "t": "p",
+          "x": "워크플로를 로컬 GPU로 돌리는 건 무료다. 다만 Comfy Agent의 언어 모델은 Comfy 온라인 서비스를 거쳐 API로 돌아가기 때문에 로컬에서도 Comfy Credits가 든다."
+        }
+      ]
+    },
+    "design/purple-dashboard-slop-lint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
+        },
+        {
+          "t": "p",
+          "x": "모델에 대시보드를 부탁하면 매번 같은 페이지가 나온다. 인디고 버튼, 글래스모피즘 카드, 깜박이는 LIVE 배지에 고정폭 서체로 // SYSTEM STATUS: OPTIMAL이라고 적은 아이브로 문구가 붙는다. 모델이 CSS를 못해서 틀리는 게 아니다. 시각 요소가 사용자 행동으로 이어지는지 확인하는 단계가 워크플로 어디에도 없어서다."
+        },
+        {
+          "t": "p",
+          "x": "모델은 확률이 가장 높은 다음 토큰을 예측한다. 제약이 없으면 가장 그럴듯한 UI는 모든 Tailwind 튜토리얼과 Dribbble 시안을 평균 낸 모습이 된다. 보라 그라데이션, 둥근 카드, Inter, 세 열짜리 기능 그리드 말이다. 듣는 지렛대는 두 가지다. 문제 패턴을 못 박은 시스템 프롬프트로 생성을 묶고, 자동 검사로 리뷰를 묶는다."
+        },
+        {
+          "t": "p",
+          "x": "동기 있는 움직임(motivated-move) 테스트는 취향을 체크리스트로 만든다. 시각 장식은 하나같이 사용자의 방향을 잡아 주거나 상태 변화를 알리거나 우선 행동으로 시선을 끌어야 한다. 문자열 리터럴을 훑는 작은 regex 린트가 문구에 새어 든 맥락을 잡아내고, CI에는 pre-push 훅으로 붙인다. 절대 바뀌지 않는 상태에 달린 배지는 장식에 불과하다. 인디고에서 바이올렛으로 넘어가는 그라데이션(#6366f1 → #8b5cf6)은 디자인 토큰에서 아예 빼 버린다."
+        },
+        {
+          "t": "p",
+          "x": "프롬프트로만 누르면 대화가 길어질수록 결과가 평균으로 되돌아간다. 디자인 규칙을 다시 넣어 주거나 기능마다 세션을 새로 여는 이유다. 규칙 목록은 한 화면을 넘기지 않는다. 짧고 단호해야 지켜진다."
+        }
+      ]
+    },
+    "design/archdaily-textual-prompts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+          "cap": "© Ulises (@ulises.studio)"
+        },
+        {
+          "t": "p",
+          "x": "글쓰기와 건축은 수 세기 동안 대화를 이어 왔고, 생성형 인공지능이 발전하면서 그 대화가 새 국면을 맞았다. Emel Cantürk Akyildiz는 2025년 연구에서 건축학과 학생 28명이 이미지 생성 도구를 어떻게 쓰는지 살폈다. 기술 어휘가 모자라 생기는 어려움이 드러났고, 프롬프트를 정밀하게 구조화할수록 결과도 더 만족스러웠다."
+        },
+        {
+          "t": "p",
+          "x": "작은 실험의 대상은 Aires Mateus의 House in Leiria였다. 프로젝트와 건축가 이름은 빼고 기본 묘사, 서사, 기술 용어 세 가지 프롬프트로 같은 건물의 외관 이미지를 생성했다."
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+          "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "원본과 가장 동떨어진 이미지는 서사형 프롬프트에서, 가장 가까운 이미지는 기술형 프롬프트에서 나왔다. 프리즘, 박공, 용마루, 건물 외피, 볼륨 감산 같은 용어가 기하학적 관계를 잡아 준다. 기술 어휘는 재현을 이끌고, 기본 묘사나 시적 언어는 재현의 방향을 틀기도 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+          "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "인공지능이 건축 지식을 대체하는 것은 아니다. 오히려 건축 지식이 더 중요해진다."
+        }
+      ]
+    },
+    "music/noiseash-heater3-neural": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+          "cap": "NoiseAsh Heater 3"
+        },
+        {
+          "t": "p",
+          "x": "NoiseAsh가 새 오디오 플러그인을 내놨다. 매우 정밀한 아날로그 사운드에 획기적인 Neural AI-powered(뉴럴 AI 기반) 처리를 더하도록 설계한 제품이다."
+        },
+        {
+          "t": "p",
+          "x": "Heater 3에는 강력한 프로세서 7개가 들어 있고 신호 체인은 사용자가 원하는 대로 짤 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "“NoiseAsh의 독자 기술 두 가지, SENSE™ Intelligent sound shaping과 LOBE™ Neural Analog Modeling을 바탕으로 한 Heater 3는 음악적 개성과 현대적 정밀함, 완전히 유연한 처리 환경을 하나로 묶는다."
+        },
+        {
+          "t": "p",
+          "x": "Heater 3는 채널 스트립을 넘어서는 완전한 사운드 셰이핑 경험으로, 클래식 아날로그 캐릭터와 Neural Intelligent Technology, 순서를 자유롭게 바꿀 수 있는 프로세서 일곱 개를 강력한 플러그인 하나에 모았다. 시대를 타지 않는 아날로그의 따뜻함부터 과감한 현대 사운드까지, 오디오의 거의 모든 면을 한곳에서 자유롭게 다듬을 수 있다.”"
+        },
+        {
+          "t": "p",
+          "x": "Heater 3는 Windows와 macOS(VST3, AU, AAX)를 지원하며 지금은 출시가 $79.90 USD(정가 $150 USD)에 살 수 있다."
+        }
+      ]
+    },
+    "music/music-ai-carol-store-bgm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+          "cap": "지난 4일 대구 북구 엑스코에서 열린 ‘2026 대구 크리스마스 페어’를 찾은 한 어린이가 크리스마스트리를 바라보고 있다."
+        },
+        {
+          "t": "p",
+          "x": "크리스마스를 앞두고 카페, 식당, 헬스장 등을 운영하는 자영업자들 사이에서 AI로 만든 캐럴이 매장 음악의 대안으로 떠오르고 있다. 공연권료 부담을 덜면서 연말 분위기를 낼 수 있어서다. 최근 AI 음악에 대한 대중의 거부감이 줄어든 점도 영향을 미쳤다."
+        },
+        {
+          "t": "p",
+          "x": "자영업자 온라인 커뮤니티에는 AI 음악을 매장에서 활용하는 방법을 묻거나 직접 만든 곡을 공유하는 글이 잇따라 올라왔다. 현행 저작권법 시행령 등에 따르면 영업장 면적이 50㎡(약 15평) 이상인 커피 전문점, 체력단련장 등에서 상업용 음반을 재생하려면 면적에 따라 월 수천원에서 수만원의 공연권료를 내야 한다."
+        },
+        {
+          "t": "p",
+          "x": "매장용 AI 배경음악 구독 서비스 '에또뮤직'에 따르면 지난달 전체 음악 재생량은 직전 3개월(8~10월) 월평균보다 50% 늘었고, 1대1 문의 접수 건수도 200% 증가했다."
+        },
+        {
+          "t": "p",
+          "x": "한국콘텐츠진흥원 '2025 음악산업백서'에 따르면 AI가 만든 음악을 들어본 적이 있다고 답한 비율은 2024년 40.4%에서 2025년 53.2%로 1년 새 12.8%포인트(p) 높아졌다. 지난달 29일에는 AI를 활용해 만든 발라드곡 '꿈꾸던 어른이 되었나요?'가 SBS '인기가요'에서 1위에 올랐다."
+        },
+        {
+          "t": "p",
+          "x": "이은희 인하대 소비자학과 교수는 \"업주로서는 운영비를 줄일 수 있어 합리적인 선택이 될 수 있다\"면서도 \"향후 AI 음악이 널리 쓰이게 되면 곡의 저작권을 누구에게, 어디까지 인정할지를 둘러싼 분쟁이 새롭게 생겨날 수 있다\"고 내다봤다."
+        }
+      ]
+    },
+    "music/aria-structure-piano": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "연구진이 공개한 Aria-Structure는 사용자가 채팅하듯 음악 모델과 주고받는 멀티턴 음악 시스템이다. 사용자가 (피아노로) 프롬프트를 주면 모델이 뒷부분을 이어 만들고, 사용자는 그 위에 보조 주제를 얹으며 끼어들 수 있다. 시스템은 이 흐름을 유연하게 엮어 더 큰 음악 구조를 짠다."
+        },
+        {
+          "t": "p",
+          "x": "Aria-Structure의 바탕은 최첨단 자기회귀 음악 모델 Aria다. 다만 Aria는 복잡한 멀티턴 상호작용이나 끼어들기를 염두에 두고 학습한 모델이 아니다. 그래서 저자들은 세 가지 방식을 견줬다. 맥락을 직접 고치는 context-surgery 기준선, Classifier-Free Guidance를 쓰는 선형 보간 방식, 수집한 끼어들기 데이터로 미세조정한 모델이다."
+        },
+        {
+          "t": "p",
+          "x": "선호 쌍 평가에서는 미세조정한 전환 모델이 더 많은 선택을 받았다(승률 75%, 기본 모델은 40%). 창작 시스템과 더 자연스럽게 주고받는 길을 Aria-Structure가 보여준 셈이다."
+        }
+      ]
+    },
+    "music/kpop-ai-idol-wave": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+          "cap": "AI 걸그룹 서리아 [지로 제공. 재판매 및 DB 금지]"
+        },
+        {
+          "t": "p",
+          "x": "최근 K팝 시장에는 AI를 활용해 만든 아이돌 그룹이 잇달아 등장하고 있다. AI 아이돌은 멤버의 외모와 목소리뿐 아니라 음악과 영상 등 다양한 콘텐츠를 생성형 AI 기술로 구현하는 새로운 형태의 아티스트로, 플레이브 등 버추얼 아이돌과는 '본체' 유무에서 차이가 있다."
+        },
+        {
+          "t": "p",
+          "x": "올해 8월 데뷔한 4인조 걸그룹 서리아를 비롯해 뮤오이십삼, 가든라이크 등이 대거 등장했다. 서리아는 '드롭샷AI' 운영사 지로(JIRO)가 제작했으며, 데뷔곡 '버닝'(Burning) 뮤직비디오는 유튜브 조회수 100만회를 넘어섰다."
+        },
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+          "cap": "'말해보카'가 선보인 AI 아이돌 ['말해보카' 유튜브 캡처. 재판매 및 DB 금지]"
+        },
+        {
+          "t": "p",
+          "x": "삼성증권은 4인조 AI 걸그룹 루미나를 선보였고, 영어 학습 앱 '말해보카'는 AI 아이돌을 활용한 '영어돌' 콘텐츠로 화제를 모았다. 지로 공동대표는 \"서리아는 기존 아이돌 그룹과 비교해 제작비와 제작 기간을 10분의 1 수준으로 줄이면서도 완성도를 유지했다\"고 설명했다."
+        },
+        {
+          "t": "img",
+          "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+          "cap": "AI 걸그룹 가든라이크 [가든라이크 유튜브 캡처. 재판매 및 DB 금지]"
+        },
+        {
+          "t": "p",
+          "x": "가요계에서는 일시적인 유행에 불과하다는 견해와 K팝 시장을 확장할 기회라는 시각이 공존한다. 임희윤 대중음악평론가는 \"이미 K팝에서도 AI가 촉발한 변화가 시작됐다\"며 \"AI의 영역이 넓어지더라도 인간 가수는 결코 없어지지 않을 것\"이라고 말했다."
+        }
+      ]
+    },
+    "movies/hudson-ai-dubbing-qc": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://wimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d3c341e25d94403c9e11324370e49c11_P1.png",
+          "cap": "Hudson AI가 싱가포르 Asia TV Forum & Market(ATF)에서 선보이는 AI 더빙 솔루션 Hudson Studio의 작업 화면. <Hudson AI>"
+        },
+        {
+          "t": "p",
+          "x": "미디어 특화 오디오 인공지능 기업 Hudson AI는 1일, 싱가포르에서 1-4일 열리는 Asia TV Forum & Market 2026(ATF)에 참가해 에이전틱 AI 더빙 플랫폼 Hudson Studio를 선보인다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "회사는 아시아태평양(Asia-Pacific) 지역에서 다국어 더빙과 해외 유통 파트너를 찾는다. 현지화 비용 부담 탓에 해외 진출이 어려웠던 독립·중소 제작사 작품과 기존 콘텐츠 라이브러리에도 AI 더빙을 적용할 계획이다."
+        },
+        {
+          "t": "p",
+          "x": "Hudson Studio 설계의 중심은 ‘에이전틱 워크플로’다. AI 에이전트가 더빙 콘텐츠 품질을 점검해 오류를 고치고 대사의 자연스러움과 캐릭터 간 일관성까지 관리한다. 덕분에 대규모 시리즈를 통째로 현지화할 때 드는 품질 관리 부담이 크게 줄었다."
+        },
+        {
+          "t": "p",
+          "x": "더빙은 작품 전체의 서사와 인물 관계를 반영한다. 웃음·울음·숨소리 같은 비언어적 표현은 물론 여러 인물이 동시에 말하는 장면까지 재현한다."
+        },
+        {
+          "t": "p",
+          "x": "Hudson AI는 앞서 CJ ENM 등과 함께 AI 더빙(AI-dubbed) FAST 콘텐츠를 만들었다. 신현진(Shin Hyun-jin) CEO는 “AI 더빙의 핵심은 원작의 감정과 매력을 지키면서 더 많은 작품을 더 많은 언어로 선보이는 것”이라고 말했다."
+        }
+      ]
+    },
+    "movies/yna-ai-regional-broadcast-awards": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204104400017_01_i_P4.jpg",
+          "cap": "방미통위 '지역방송 AI 제작 실증 지원' 사업 최우수작 [방미통위 제공. 재판매 및 DB 금지]"
+        },
+        {
+          "t": "p",
+          "x": "지역방송사들이 인공지능(AI)을 활용해 음식과 문화, 음악공연, 역사 등을 소재로 제작한 프로그램 8편을 선보였다."
+        },
+        {
+          "t": "p",
+          "x": "방송미디어통신위원회와 한국전파진흥협회는 4일 '지역방송 AI 제작 실증 지원' 사업 성과공유회를 열고 우수 작품을 시상했다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "최우수작에는 전주문화방송의 다큐멘터리 'STRANGERS IN JEONJU : 130년 전 비밀, 기록의 부활'이 선정됐다. 구한말 전주와 전북의 역사·문화를 다룬 작품으로, 생성형 AI로 과거 인물과 공간을 시각적으로 구현한 점 등이 높은 평가를 받았다."
+        },
+        {
+          "t": "p",
+          "x": "선정작 8편은 토크쇼 3편, 음악방송·공연 3편, 자유기획 2편으로, 지난 10월 KBS 춘천의 '포테이톡'을 시작으로 11월까지 각 방송사에서 순차적으로 방송됐다."
+        },
+        {
+          "t": "p",
+          "x": "방미통위는 지역방송사의 AI 제작 역량 강화를 위해 2025년부터 이 사업을 추진하고 있다. 올해는 대전·충청, 전북, 강원 등 3개 권역에서 20개 방송사 직원 87명을 대상으로 1인당 24시간씩 AI 기반 방송프로그램 제작 교육을 진행했다."
+        },
+        {
+          "t": "p",
+          "x": "김종철 방미통위원장은 \"AI 기술이 어려움을 겪는 지역방송사에 새로운 활력을 불어넣기를 바란다\"며 \"제작 효율성과 콘텐츠 경쟁력을 높일 수 있도록 지속해서 지원하겠다\"고 말했다."
+        }
+      ]
+    },
+    "movies/hallmark-disney-ai-allegation": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Hallmark Channel과 Walt Disney World가 처음 함께 만든 오리지널 영화 Holiday Ever After: A Disney World Wish Come True가 지난달 28일(토) Hallmark Channel에서 처음 방영됐다. 주연은 Lacey Chabert와 Travis Van Winkle이다."
+        },
+        {
+          "t": "img",
+          "src": "https://insidethemagic.net/wp-content/uploads/2026/10/hallmark-disney-el1-2.jpg",
+          "cap": "사진 제공: Disney"
+        },
+        {
+          "t": "p",
+          "x": "논란이 된 건 영화의 오프닝과 엔딩 장면이다. 영화 속 캐릭터와 고전 Disney 공주들이 팝업 동화책 속에 등장하듯 연출됐다. Disney Food Blog에 따르면 시청자 상당수가 이 장면을 AI로 생성한(AI-generated) 것 같다고 봤다. 일부 팬은 애니메이터를 모욕하는 일이라고까지 했다."
+        },
+        {
+          "t": "p",
+          "x": "장면을 만든 곳은 생성형 AI와 전통 영화 제작 방식을 함께 쓰는 영상 스튜디오 Particle Playground로 알려졌다. 스튜디오는 웹사이트에 Holiday Ever After를 올려 뒀다가 이후 해당 항목을 지웠다."
+        },
+        {
+          "t": "p",
+          "x": "Hallmark와 Disney 모두 아직 공식 입장을 내지 않았다. Particle Playground가 생성형 AI를 쓴다는 건 알려진 사실이지만, 이 장면에 AI가 실제로 쓰였는지, 썼다면 어느 정도인지는 확인되지 않았다. Letterboxd에서는 일부 리뷰어가 “AI slop”이라며 혹평했다."
+        }
+      ]
+    },
+    "movies/koreatimes-shortfilm-ai-workflows": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://newsimg.koreatimes.co.kr/2026/12/01/e229ec9b-c97c-42e1-a422-a54c9b998ee0.png"
+        },
+        {
+          "t": "p",
+          "x": "황세준(Hwang Se-jun)이 애니메이션 단편에 쓸 피아노 연주를 인공지능(AI) 모델에 맡겼더니 끝내 살아나지 않는 디테일이 있었다. “리듬은 비슷했지만 우리 곡은 아니었다”는 게 그의 말이다."
+        },
+        {
+          "t": "p",
+          "x": "이 영화의 AI 디렉터인 황세준은 피아니스트 두 명에게 악보를 건네고 일주일간 연습을 시켰다. 연주하는 모습을 여러 각도에서 찍은 뒤 그 영상을 ByteDance의 멀티모달 영상 생성 모델 Seedance 2.5에 레퍼런스로 넣었다."
+        },
+        {
+          "t": "p",
+          "x": "\"The Old Man and the Piano\"(노인과 피아노)는 Seoul Independent Film Festival(서울독립영화제)과 제작 스튜디오 CreativeMango가 주최한 The Collaboration 2026에서 금요일 서울 남부 CGV Apgujeong(압구정)에서 상영된 단편 일곱 편 중 하나다."
+        },
+        {
+          "t": "img",
+          "src": "https://newsimg.koreatimes.co.kr/2026/12/01/35c86d8f-00ff-478d-9d4e-21e328a8263a.jpg?w=728",
+          "cap": "서울독립영화제의 특별 프로그램 The Collaboration 2026은 한국 영화감독과 AI 디렉터, 글로벌 기술 파트너를 한 팀으로 묶는다. Korea Times 사진: Wency Chen"
+        },
+        {
+          "t": "p",
+          "x": "박신우(Park Sin-woo) 감독의 \"Girl with a Blade: Happy Day\" 옥상 격투 장면에서는 제작진이 Blender로 서울 여의도(Yeouido) 일대를 디지털 세트로 만든 뒤 이 세트로 Kling AI가 생성하는 숏을 이끌었다. 얼굴과 표정, 움직임 레퍼런스는 실제 배우들이 맡았다."
+        },
+        {
+          "t": "img",
+          "src": "https://newsimg.koreatimes.co.kr/2026/11/27/1e143b34-347a-453c-b46e-8cd5b8b75daf.jpg?w=728",
+          "cap": "제작진이 \"Textile Realism\"이라 부르는 시각 스타일도 AI로 만든다. Korea Times 사진: Wency Chen"
+        },
+        {
+          "t": "p",
+          "x": "박신우는 기존 시각효과로 실사 버전을 찍었다면 5 billion 원($3.77 million)에서 10 billion 원이 들었을 것으로 추산했다. 한국 영화인들 사이에서 AI를 보는 시각은 여전히 갈리며 주로 비용 절감이나 일부 시각효과 작업 대체용으로 여긴다는 게 그의 설명이다."
+        }
+      ]
+    },
+    "games/tabletop-sim-zero-ai-assets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Berserk Games는 지난 1월 Tabletop Simulator 2.0 버전을 발표했다. 인터페이스를 더 현대적이고 맞춤 설정이 되는 메뉴로 바꾸고 새 오브젝트 에디터와 16인 플레이, 개선된 VR 지원, 새로 다듬은 물리 엔진을 담았다. 지난주 퍼블릭 베타가 풀리자 Steam 토론 게시판에는 AI로 만들었다는 비난이 쏟아졌다."
+        },
+        {
+          "t": "p",
+          "x": "Tabletop Simulator 제작자 Jason Henry(Knils)는 Reddit에서 이렇게 답했다. “Tabletop simulator에는 게임 안에도 밖에도 AI 에셋이 전혀 없습니다. 그래서 Steam 상점 페이지에 AI 사용 고지가 없는 겁니다. 여러분이 보고, 만지고, 플레이하는 모든 것은 재능 있는 사람의 손으로 만들었습니다.”"
+        },
+        {
+          "t": "p",
+          "x": "다만 2.0 업데이트는 “AI-powered modding”(AI 기반 모딩)을 지원한다. 사용자는 CLI와 MCP 연동으로 “자신의 AI 어시스턴트를 게임에 연결해” 도구를 찾거나 번거로운 작업을 자동화하고 모드를 만든다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+          "cap": "Tabletop Simulator에서 조절형 메뉴가 작동하는 모습을 담은 움직이는 gif."
+        },
+        {
+          "t": "p",
+          "x": "Knils가 굳이 “AI 에셋”이라고 범위를 좁혀 말한 만큼, AI 코딩 도구를 썼을 가능성은 남는다. Steam 댓글 상당수는 이번 업데이트를 “vibecoded slop”이나 “LLM slop”이라 부른다. PC Gamer는 Berserk Games에 AI 코딩 도구를 두고 입장을 물었다. 2.0 업데이트의 정식 출시일은 아직 미정이다."
+        }
+      ]
+    },
+    "games/fortnite-infinite-ai-skins": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+        },
+        {
+          "t": "p",
+          "x": "Fortnite Infinite는 게임 속 Drake 콘서트 직후 막을 올렸다. 그런데 첫 신규 스킨들이 싸구려 모바일 광고에 나오는 AI 생성(AI-generated) 짝퉁 같다. AI로 만든 듯한(AI-looking) Leon Kennedy 짝퉁까지 끼어 있다. Twitter 사용자 @IsabelleShocc는 대표 스킨 두 개를 “Gemini와 Claude”라고 불렀다."
+        },
+        {
+          "t": "p",
+          "x": "Epic은 이 스킨들이 AI 작품인지 밝히지 않았다. 다만 올해 초 캐릭터와 스킨, 환경 디자인에 생성형 도구를 쓴다고 확인한 바 있다. Fortnite는 이 도구로 이미 James Earl Jones를 Darth Vader로 재현했고 UEFN의 AI 생성(AI-generated) 커스텀 스킨에도 썼다. AI는 Unreal Engine 6에도 직접 들어가는 중이다."
+        },
+        {
+          "t": "p",
+          "x": "새 Thor 스킨은 Chris Hemsworth를 빼닮은 실사 얼굴에 납작한 Fortnite 특유의 머리 모양을 얹었다. Reddit 플레이어들은 Fortnite가 정체성을 잃을까 걱정한다. u/mahogakko는 “이번 Battle Pass는 HORRENDOUS(끔찍)하다”며 “‘사실적인’ 스킨은 전부 너무 별로다”라고 했다."
+        }
+      ]
+    },
+    "games/gamerant-ai-tool-writer-cuts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+        },
+        {
+          "t": "p",
+          "x": "Valnet 소유(Valnet-owned) 사이트 Game Rant가 기사 최소 할당량과 보수 체계를 새로 정하고, 기사 아이디어와 편집 방향을 제안하는 AI 도구를 내놓았다. 11월 Game Rant에는 대대적인 변화가 있었고, 기사를 구상하고 초안을 미리 채우고 편집까지 하는 사내 AI 기반(AI-powered) 편집 시스템도 그중 하나다."
+        },
+        {
+          "t": "p",
+          "x": "11월 16일 Valnet의 William Harris와 Rony Arzoumanian이 연 타운홀에서 기고자들은 새 조건을 들었다. 월 기본급 $1,250에 1,000 세션당 $3를 얹고, 한 달에 90건을 직접 발행해야 한다. 보너스를 빼면 기사당 약 $13.89다. 한 참석자는 이번 변화를 “엄청난, 뭐랄까, 뺨 맞은 기분”이라고 했고, 한 전직 기고자는 “예전에 받던 돈의 25% 정도에 일은 세 배”라고 말했다."
+        }
+      ]
+    },
+    "games/agf-babechat-zenit-ai-chat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+        },
+        {
+          "t": "p",
+          "x": "올해 국내 게임·서브컬처 행사장에서 눈에 띄는 변화 중 하나는 AI 챗봇 서비스의 약진입니다. 지난 지스타 2026에 ‘크랙’이 참가해 화제를 모은 데 이어, 이번 AGF 2026 현장에서는 2년 연속 부스를 연 ‘베이비챗’과 “그곳이 터져 죽습니다” 밈으로 이름을 알린 ‘젠잇’이 나란히 관람객을 맞이했습니다."
+        },
+        {
+          "t": "p",
+          "x": "AI 챗봇이 서브컬처 행사에 뛰어드는 이유에 대해 두 회사는 입을 모아 “AI 채팅 역시 게임의 일환으로 볼 수 있게 됐다”고 답했습니다. 음악과 그래픽, 스토리, 체험이 한데 어우러진 종합 엔터테인먼트가 게임이라면, 이제는 AI 채팅도 그와 크게 다르지 않다는 설명입니다."
+        },
+        {
+          "t": "p",
+          "x": "실제로 베이비챗은 비주얼 노블 스타일의 채팅과 자체 IP 굿즈에 더해, 이번 행사에서는 남성 잡지 <맥심>을 테마로 한 바니걸 캐릭터들로 시선을 사로잡았습니다. 올해 처음 AGF를 찾은 젠잇 역시 자체 IP를 주제로 만든 음악과 굿즈를 앞세워 많은 관람객의 발길을 모았는데요."
+        },
+        {
+          "t": "p",
+          "x": "이제는 게임의 영역으로 성큼 들어온 두 AI 챗봇 부스의 풍경을 사진으로 담아봤습니다."
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+        }
+      ]
+    },
+    "books/orelien-quebec-transparence": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
+          "cap": "2026년 11월 26일 몽레알 도서전(Salon du livre de Montréal)에서 열린 IA 원탁 토론. - Photo SL"
+        },
+        {
+          "t": "p",
+          "x": "소송 증가, 새 계약 조항, 연구 프로젝트, 옹호 활동, 업계 간 협의… 퀘벡(Québec) 출판계는 테리송 오렐리앵(Thélyson Orélien) 스캔들을 계기로 IA 문제에 직접 손을 대기 시작했다. 11월 25일부터 29일까지 열린 몽레알 도서전(Salon du livre de Montréal) 곳곳의 행사에서 그 흐름이 드러났다."
+        },
+        {
+          "t": "p",
+          "x": "출판 전문가 16명을 인터뷰한 에밀리 르사주(Émilie Lesage, INRS)는 “IA가 악마화되면서 대화가 사라졌다”고 설명한다. “편집자는 원고를 IA가 썼는지 늘 자문하게 되고, 작가는 자기 원고가 Pangram에 들어갈지 자문한다.”"
+        },
+        {
+          "t": "p",
+          "x": "업계에 두루 퍼진 요구는 투명성이다. Anel, Copibec, REFC, Uneq가 공동 서명해 2026년 9월 23일 제출한 의견서 「IA 분야에서 더 큰 투명성을 향하여(Vers une plus grande transparence en matière d'IA)」에도 이 요구가 담겼다. 저작권과 IA를 둘러싼 소송은 미국(États-Unis) 150건, 캐나다 십여 건에 이르고, 출판사들은 투고 원고와 삽화의 IA 사용을 규율하기 시작했다."
+        }
+      ]
+    },
+    "books/donga-sinchun-ai-traces": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135150990.5.jpg",
+          "cap": "3일 서울 종로구 동아미디어센터에서 열린 ‘2027 동아일보 신춘문예’ 예심에서 심사위원들이 응모작을 살펴보고 있다. 양회성 기자"
+        },
+        {
+          "t": "p",
+          "x": "3일 서울 종로구 동아미디어센터에서 ‘2027 동아일보 신춘문예’ 예심이 열렸다. 올해 9개 부문에 접수된 작품은 총 8317편이다. 심사위원들은 소재가 한층 넓어지고 시선도 젊고 산뜻해졌지만, 기억에 남는 구절이나 작가만의 개성이 뚜렷한 작품은 드물었다고 평가했다."
+        },
+        {
+          "t": "p",
+          "x": "단편소설 심사에서는 일부 응모작이 AI를 거친 듯한 인상을 받았다는 의견도 나왔다. 김성중 소설가는 “가독성이 좋고 매끄럽지만 몇몇 작품은 AI가 너무 느껴졌다”며 “갈등보다 화해가 강조되며, 마지막 문장이 모두 따뜻해 ‘뽀샵 처리’를 한 것 같았다”고 했다. 안보윤 소설가는 “모두 AI 때문이라고 속단할 순 없지만, 충분히 숙고하지 않고 글을 쓴 건 맞는 것 같다”고 했다."
+        },
+        {
+          "t": "p",
+          "x": "김성중 소설가는 “AI는 개성을 갖기 어렵고, 개성이 없는 작품은 당선에 그다지 유리하지 않다”며 “문체는 장식이 아니라 세계관이어서 앞으로 문체와 스타일이 더 중요해질 것”이라고 제언했다. 당선작은 동아일보 내년 1월 1일자 지면에 실린다."
+        }
+      ]
+    },
+    "books/stm-scholarly-alttext-guide": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "STM 협회(STM Association)의 Alt Text Task & Finish Group이 「과학·학술 이미지용 대체텍스트 작성 가이드(Alternative Text Writing Guide for Scientific and Scholarly Images)」를 공개했다. 15개 상위 범주와 123개 이미지 유형으로 짠 분류 체계에 예시, 작성 지침, 대체텍스트 샘플을 붙였다. 출판사·저자·서비스 제공업체가 자율적으로 가져다 쓸 출발점이라는 설명이다."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/GoldenGateBridge-1024x683.jpg",
+          "cap": "금문교(Golden Gate Bridge), 캘리포니아주 샌프란시스코(San Francisco, California). Library of Congress. Public Domain."
+        },
+        {
+          "t": "p",
+          "x": "KnowledgeWorks Global Ltd.(KGL)는 이 지침을 이미지별 프롬프트로 옮겨 초안 설명을 만들었고, 자사 분야 전문가와 STM 검토자가 결과를 평가했다. KGL이 기록한 검토 대상은 예시 100개로, 복잡한 이미지 97개와 단순한 이미지 세 개였다."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/500px-Antarctica.svg_.png",
+          "cap": "지도 예시(Geographic Map Example). SVG 파일, Wikimedia에서 이용 가능. Public Domain."
+        },
+        {
+          "t": "p",
+          "x": "KGL은 예비 반복 시험에서 STM의 분류 체계와 작성 지침을 프롬프트 개선과 함께 적용한 뒤 alt-text 정확도가 15%-20% 높아졌다고 밝혔다. 프롬프트도 함께 바뀐 만큼 지침만의 기여도는 따로 떼어 볼 수 없다. 사람의 검토는 여전히 핵심이고, 이번 결과도 대체텍스트 생성을 완전히 자동화했다는 시연은 아니다."
+        }
+      ]
+    },
+    "books/youtube-voice-likeness-detection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-38.jpg",
+          "cap": "대표 이미지: YouTube Official Blog, 2026년 12월 5일 촬영한 스크린숏."
+        },
+        {
+          "t": "p",
+          "x": "YouTube가 업로드 영상 속 AI 복제 가수 목소리를 잡아내기 시작했다. 완전히 AI로 만든(AI-made) 곡은 구독료의 아티스트 배분 대상에서 뺀다. 성우에게 더 큰 소식은 도움말 페이지에 있다. YouTube는 일부 사용자에게 말하는 목소리 샘플 녹음 기능을 열기 시작했다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "공지는 “이제 일부 사용자는 초상 감지(likeness detection)를 설정할 때 말하는 목소리 샘플을 녹음할 수 있다”고 밝힌다. “이 기능을 출시하는 과정에서 가까운 시일 내에 말하는 목소리가 감지된 동영상이 보이기 시작할 수 있다.”"
+        },
+        {
+          "t": "video",
+          "yt": "UcZth960DqM"
+        },
+        {
+          "t": "p",
+          "x": "노래 도구는 옵트인 방식이다. “참여 아티스트의 목소리를 흉내 낸 AI 생성(AI-generated) 콘텐츠를 YouTube에서 자동으로 검색”하는 구조이고, 삭제를 요청할지는 아티스트가 정한다. 처음 이름을 올린 아티스트는 Daddy Yankee다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/help-crop.jpg",
+          "cap": "2026년 12월 5일 당시 YouTube 고객센터(YouTube Help)의 초상 감지 페이지. 스크린숏: support.google.com"
+        },
+        {
+          "t": "p",
+          "x": "YouTube 채널이 있는 내레이터, 광고 성우, 애니메이션 성우라면 곧 자기 목소리 샘플을 YouTube에 낼 수 있을지도 모른다. YouTube는 “일부 사용자”가 누구인지, 일치 여부를 어떻게 판단하는지, 언제 모두에게 제공하는지 밝히지 않았다."
+        }
+      ]
+    },
+    "gadgets/epipad-wrist-radar-trackpad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
+          "cap": "EpiPad"
+        },
+        {
+          "t": "p",
+          "x": "IEEE Spectrum 보도에 따르면 새 기기 EpiPad를 쓰면 팔뚝으로 기기를 조작할 수 있다. North Carolina State University(NCSU) 연구진은 이 장치를 손목 근처에 두고 밀리미터파 무선 신호로 팔뚝 위 동작을 잡아내게 했다."
+        },
+        {
+          "t": "p",
+          "x": "“시계 옆면의 작은 레이더 칩이 팔뚝 위 손가락 움직임과 사용 중인 손가락 수, 누르는 힘의 세기까지 알아낼 수 있다”고 NCSU 컴퓨터과학과 조교수 Chenhan Xu는 말했다. 센서 배열은 베젤 한쪽에 약 4~5mm 공간만 있으면 된다."
+        },
+        {
+          "t": "p",
+          "x": "EpiPad는 스마트워치에 멀티 핑거·압력 감지 조작을 처음 들여온 기기라고 한다. “레이더는 밀리미터에도 못 미치는 피부 움직임까지 감지한다”고 이 대학 박사과정생 Yuliang Fu는 말했다."
+        },
+        {
+          "t": "p",
+          "x": "쓰기 전에는 딥러닝 모델의 도움을 받아 약 사 분간 보정을 거친다. 자원자 20명이 참여한 시험에서 멀티 핑거 제스처 인식 정확도는 92%를, 포스 터치 단계는 90%를 넘었다."
+        },
+        {
+          "t": "p",
+          "x": "소매 있는 옷을 입으면 정확도가 떨어진다. 전력은 스마트워치 화면의 절반 정도를 쓴다."
+        }
+      ]
+    },
+    "gadgets/pixelwatch-wearos71-gemini-widgets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Wear OS 7.1 소프트웨어 업데이트로 Pixel Watch에 새 기능 두 가지가 추가된다. Pixel 폰으로 Pixel Watch 잠금을 풀 수 있고, 원하는 위젯을 일반 텍스트로 설명해 직접 만들 수도 있다."
+        },
+        {
+          "t": "p",
+          "x": "폰으로 잠금을 풀려면 초광대역(UWB)을 지원해야 하고, 워치가 연결된 폰에서 다섯 피트 안에 있어야 한다. 대상 폰은 Pixel 8 Pro, Pixel 8 XL, Pixel 8 Fold 이후 모델이고, 대상 워치는 Pixel Watch 3, 4, 5다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Wear OS 7.1에서 Pixel Watch 사용자는 일반 텍스트로 설명만 하면 위젯을 만든다. 다만 워치가 인터넷에 연결되고 Google 계정에 로그인된 상태여야 한다. 이메일 같은 개인 정보를 띄우려면 Pixel 폰에서 Workspace를 Gemini에 연결하고 Pixel Watch의 기본 어시스턴트를 Gemini로 바꿔야 한다."
+        },
+        {
+          "t": "p",
+          "x": "기본 위젯을 길게 누른 뒤 마지막 위치까지 밀어 “Add new”와 “Create”를 고르고, 위젯이 할 일을 입력하거나 말한 다음 “Add to watch”를 누르면 된다."
+        },
+        {
+          "t": "p",
+          "x": "업데이트는 앞으로 몇 주 동안 차례로 배포된다. 시기는 통신사와 기기마다 다르다."
+        }
+      ]
+    },
+    "gadgets/lg-cloid-bipedal-ces2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "LG는 CES 2027에서 CLOiD 로봇의 첫 이족 보행 버전을 선보인다고 확인했다. 같은 행사에서 바퀴로 움직이는 가사 도우미를 소개한 지 1년 만이다."
+        },
+        {
+          "t": "p",
+          "x": "경쟁사 Samsung도 CES에서 자체 휴머노이드를 내놓을 준비를 한다고 전해진 가운데 나온 발표다. 올해 초 Nvidia의 도움을 받기로 한 LG에는 폭넓은 커넥티드 가전 생태계라는 잠재적 강점도 이미 있다."
+        },
+        {
+          "t": "p",
+          "x": "LG가 2026년 1월 CLOiD를 처음 소개하며 내세운 모습은 빨래를 개고 아침을 준비하며 LG의 ThinQ 플랫폼으로 커넥티드 가전을 조율하는 가사 도우미였다. 이족 버전이 이 가사 기능을 그대로 이어받을지는 LG가 확인하지 않았다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "LG는 지난 8월 개발 중인 이족 휴머노이드에 Nvidia의 Isaac GR00T를 쓴다고 밝혔다. 로봇이 물리적 작업을 익히고 해내도록 돕는 AI 파운데이션 모델이다. Tennessee 공장 세탁기 생산 라인에서 바퀴형 CLOiD 로봇을 시험할 계획도 세웠다."
+        },
+        {
+          "t": "p",
+          "x": "소비자가 실제로 CLOiD를 언제 살 수 있을지는 LG가 아직 밝히지 않았다."
+        }
+      ]
+    },
+    "gadgets/baseus-u2pro-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
+          "cap": "실외에 설치된 Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera와 태양광 패널"
+        },
+        {
+          "t": "p",
+          "x": "Baseus U2 Pro는 위쪽에 130도 고정 3K 카메라를, 아래쪽에 360도 팬·틸트가 되는 전동 3K 카메라를 달았다. 여기에 움직임을 따라가는 스포트라이트와 태양광 패널 전원까지 갖췄다."
+        },
+        {
+          "t": "p",
+          "x": "SpotTrack 스포트라이트는 듀얼 PIR 센서와 온보드 AI 감지를 묶어 움직이는 사람을 빛으로 쫓는다. U2 Pro는 사람·반려동물·차량 감지 알림에 더해 온보드 AI 얼굴 인식도 지원한다. 다만 아직 Beta 단계라 100% 정확하지는 않다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
+          "cap": "얼굴 인식을 보여 주는 앱 스크린숏"
+        },
+        {
+          "t": "p",
+          "x": "Baseus는 최대 512GB MicroSD 카드에 AES·RSA 암호화를 건 로컬 저장을 지원하고, 최신 AI 기능도 추가 요금 없이 쓴다. Baseus는 태양광 없이도 배터리가 150일 간다고 밝혔지만, 리뷰어는 그 절반 정도로 본다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
+          "cap": "야간 투시 영상을 보여 주는 앱 화면"
+        },
+        {
+          "t": "p",
+          "x": "야간 투시 성능은 특히 좋다. 설치가 아주 쉽지는 않고 Wi-Fi 연결도 아쉽다. 그래도 약 £139에 월 구독료까지 없어 가성비가 뛰어나다."
+        }
+      ]
+    },
+    "science/nmi-multi-llm-semantic-collapse": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
+          "cap": "그림 1: 세 LLM으로 이뤄진 시스템은 오래 이어지는 열린 시뮬레이션에서 어휘 폭발과 의미 붕괴를 보인다."
+        },
+        {
+          "t": "p",
+          "x": "기계가 새로운 것을 만들어낼 수 있느냐는 거의 두 세기 동안 이어진 논쟁이다. 어떤 기관도 “아무것도 만들어내지 못한다”는 Lovelace의 주장에서 시작해 기계가 외부에서 들어온 아이디어를 증폭할 수 있느냐는 Turing의 질문으로 이어진다. 서로 주고받는 여러 대규모 언어 모델(LLMs) 시스템이 자율 생성에 점점 더 많이 쓰이면서 이 질문이 실증의 문제로 다시 떠올랐다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 이런 시스템이 재학습이나 가중치 갱신 없이도 의미 붕괴를 보인다는 사실을 밝혔다. 겉보기엔 어휘가 다양하지만 의미 표현은 체계적으로 한곳에 모인다. 이 양상은 여러 모델 계열에서 200~1,000라운드 내내 유지됐다. 연구진은 디코딩 파라미터, 프롬프트 설계, 에이전트 구성, 활성화 엔지니어링, 강화학습에 걸쳐 13가지 개입을 구현해 시험했다. 의미 다양성을 확실하게 되살린 개입은 하나도 없었다."
+        },
+        {
+          "t": "p",
+          "x": "기계론적 분석으로 보면 의미 붕괴는 여기서 살핀 정렬 편향이나 동조 편향만으로는 설명되지 않는다. 오히려 자기회귀 생성의 본질적 속성과 맞아떨어진다. 연구진은 여러 대규모 언어 모델 시스템이 폐쇄 루프 환경에서 열린 탐색을 이어가는 능력에 지속적인 제약이 있다고 본다."
+        }
+      ]
+    },
+    "science/eurac-europe-snow-600yr": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Eurac Research 연구진이 기후 재분석 자료에 머신러닝을 결합해 1421년부터 2008년까지, 약 여섯 세기 동안의 유럽 적설을 복원했다. 결과는 Communications Earth & Environment에 실렸다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
+          "cap": "유난히 혹독했던 1709년 1월과 눈이 크게 모자랐던 2007년 1월의 적설 지도. 출처: Eurac Research / Claudia Notarnicola"
+        },
+        {
+          "t": "p",
+          "x": "적설 면적은 12월과 1월에 최대 20%, 4월과 5월에 최대 30% 줄었다. 감소는 주로 북위 50° 이상 지역에서 나타났다. 2월과 3월은 비교적 안정적이었다. 줄어들기 시작한 때는 19세기 중반(mid-19th century) 무렵으로, 가장 유력한 시점은 1848년경(가능 범위 1822–1874년)이다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
+          "cap": "계절별 적설: mid-1800s 이전에는 뚜렷한 추세가 없었지만 이후 크게 줄었다. 출처: Eurac Research / Claudia Notarnicola"
+        },
+        {
+          "t": "p",
+          "x": "기온이 올라 눈 대신 비가 내린 것이 주된 원인이다. 지중해와 스칸디나비아에서는 강수량 감소도 한몫했다. 모델은 지상 관측과 위성 자료, 역사 기록·미술 작품·나이테 같은 대리 자료로 검증했다."
+        }
+      ]
+    },
+    "science/aps-blood-plasma-ir-fingerprint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
+          "cap": "세포 없음. 혈장(노란색)은 전혈을 원심분리해 혈구를 걷어내고 남은 성분이다."
+        },
+        {
+          "t": "p",
+          "x": "혈장의 적외선 스펙트럼에는 많은 사람 가운데 한 명을 가려낼 만큼의 정보가 담겨 있다. 연구진이 이를 보여줬다. 이전 연구는 참가자가 50명 미만이었지만 이번에는 수천 명이 참여했다."
+        },
+        {
+          "t": "p",
+          "x": "뮌헨 대학교 Kosmas Kepesidis 연구팀은 Health for Hungary–Hungary for Health 연구에 참여한 헝가리 성인 4704명의 혈액 시료를 분석했다. 시료는 약 18개월 동안 다섯 차례 연속 방문에서 모았다. 시료마다 27가지 표준 혈액 검사를 하고 적외선 흡수 스펙트럼을 기록했다. 개인성 지수는 적외선 주파수 전반에서 평균 0.549였고 27가지 임상 검사에서는 0.466이었다."
+        },
+        {
+          "t": "img",
+          "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
+          "cap": "생체분자 신호. 사람 혈액의 적외선 스펙트럼에는 젖산을 비롯한 수많은 생체분자의 신호가 담긴다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 머신러닝과 정보 이론으로 한 사람의 첫 네 차례 방문을 학습하고 다섯 번째 방문으로 시험했다. 집단 규모가 수백 명을 넘어서자 적외선 프로필이 표준 혈액 검사를 앞질렀다. 4500명 기준 정확도는 임상 검사가 64%, 적외선 지문이 약 73%였고 둘을 합치면 90%를 넘었다. 연구팀의 다음 목표는 초기 단계 질병 표지자다."
+        }
+      ]
+    },
+    "science/vib-kuleuven-nonalcoholic-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
+          "cap": "출처: Unsplash/CC0 Public Domain"
+        },
+        {
+          "t": "p",
+          "x": "VIB와 KU Leuven의 Kevin Verstrepen 교수 연구팀이 AI로 무알코올 음료의 맛을 진짜 술에 더 가깝게 만드는 화합물을 찾아냈다. 제1저자는 Michiel Schreurs다. 연구는 Nature Communications에 실렸다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 12개 스타일에 걸친 시판 맥주 174종(무알코올 맥주 38종 포함)을 분석했다. 맥주마다 화학 지표 224개를 측정했고 훈련된 시음가들이 80가지가 넘는 풍미 요소를 평가했다. 머신러닝은 글리세롤과 덱스트린을 바디감·입안 촉감과 연결했다. 피페린과 니코틴산은 에탄올 특유의 따뜻한 감각을 일부 되살리는 데 도움이 될 수 있다. 다이메틸설파이드는 낮은 농도에서 알코올 느낌을 더했다."
+        },
+        {
+          "t": "p",
+          "x": "\"AI 모델이 알코올을 대신할 마법 같은 단일 물질을 가리킨 것은 아니다\"라고 Schreurs는 말한다. 단일 화합물보다 배합이 잘 들었고, 시음가들이 무알코올 음료를 알코올 음료로 착각하는 일도 있었다. 무알코올 진 토닉용 배합은 알코올 느낌과 따뜻함을 높였고 전반적인 선호도도 끌어올렸다. 음료마다 맞는 배합이 따로 필요하다. 목표는 취기가 아니라 감각적 단서를 재현하는 것이다."
+        }
+      ]
+    },
+    "politics/madras-hc-prabhu-ai-likeness": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
+          "cap": "Ganesan Prabhu v. Meta Platforms, Inc. & Ors. 사건"
+        },
+        {
+          "t": "p",
+          "x": "Madras High Court(마드라스 고등법원)가 배우 Ganesan Prabhu에게 임시 금지명령을 내려, AI-generated(AI 생성)·합성·조작 콘텐츠에 그의 이름·사진·초상·목소리를 무단으로 쓰는 것을 막았다."
+        },
+        {
+          "t": "p",
+          "x": "P.B. Balaji 판사는 Prabhu가 Meta Platforms와 다른 네 곳을 상대로 낸 소송에서 12월 4일 이 명령을 내렸다. Prabhu는 AI-generated 이미지 등으로 자신의 신원이 도용돼 상업적으로 쓰이고 있다고 주장했다."
+        },
+        {
+          "t": "p",
+          "x": "법원은 여러 당사자가 사적 영업 이익을 위해 인공지능으로 그의 이미지를 상업적으로 이용하고 있다는 점을 Prabhu가 일단(prima facie) 입증했다고 봤고, John Doe 피고들이 쓴 플랫폼도 Meta라고 판단했다."
+        },
+        {
+          "t": "p",
+          "x": "법원은 “유명세는 결코 공짜로 오지 않는다... 신청인/원고의 동의나 허락 없이는 누구도 신청인/원고의 이름과 사진을 오용하거나 사용할 정당한 권리가 없다”고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "신원 미상의 피고들은 Prabhu의 동의 없이 그의 식별 특징을 담은 AI-generated·합성·조작 이미지·영상·음성 등을 제작·게시·업로드·유포할 수 없게 됐다. 법원은 Meta에도 최종 심리에서 손해배상액을 따질 수 있도록 배우의 이름·이미지·사진이 쓰인 모든 미디어 내역을 보존하라고 명령했다."
+        },
+        {
+          "t": "p",
+          "x": "피신청인들의 통지 회신 기일은 2027년 1월 7일이다."
+        }
+      ]
+    },
+    "politics/univ-genai-cosubscription-fund": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
+          "cap": "최은옥 교육부 장관 직무대행이 2일 국회에서 열린 교육위원회 전체회의에서 위원 질의에 답하고 있다. 연합뉴스"
+        },
+        {
+          "t": "p",
+          "x": "정부가 내년 3월 신학기부터 대학생이 개인 비용 부담 없이 생성형 인공지능(AI) 유료 버전을 학업과 연구에 활용하도록 지원한다. 신설 미래대응기금에서 약 200억원을 투입해 대학 공동구독 체계를 구축한다."
+        },
+        {
+          "t": "p",
+          "x": "고급 AI 기능 이용에 유료 구독이 필수로 자리 잡으면서 학생의 경제 여건이나 대학 재정력에 따라 벌어지는 AI 활용 격차를 줄이기 위해서다. 다수 대학이 참여하는 협의체(컨소시엄)의 '규모의 경제'로 공급자 중심의 해외 AI 구독 시장을 수요자 중심으로 전환해 단가를 낮추는 효과도 노린다."
+        },
+        {
+          "t": "p",
+          "x": "교육부는 6일 이 같은 내용의 '대학생 AI 공동구독 지원 사업' 추진 계획을 밝혔다. 내년 국고 199억6000만원을 마중물로 대학 매칭비를 더해 참여 대학 학부·석박사 과정 재학생에게 유료 생성형 AI 구독을 지원한다."
+        },
+        {
+          "t": "p",
+          "x": "최초 계약 사용량을 초과하는 추가 비용은 대학이 부담한다. 현장의 지원 편차와 높은 수요도 확인됐다. 교육부가 지난달 4~13일 전국 대학을 조사(203개교 응답)한 결과, 자체적으로 AI 구독을 지원하는 대학은 146개교(1교당 1억3300만원 규모)였다. 지원 규모는 국공립대·4년제 사립대·전문대 순으로 컸고 수도권이 비수도권보다 앞섰다. 공동구독 사업 참여 희망 대학은 167개교에 달했다."
+        },
+        {
+          "t": "p",
+          "x": "교육부는 지방 소규모 사립대 등 여건이 어려운 대학일수록 국고 지원을 늘리고 분담금을 낮출 방침이다. 지원 대상은 일반대학·교육대학·전문대학·산업대학이며 원격대학·기술대학·각종학교·경영위기대학·기관평가인증 미인증 대학은 제외된다. 이달 중 한국사학진흥재단 공고로 신청받아 대학별 지원 규모와 컨소시엄을 확정하고, 내년 1~2월 공동구독 협상단이 AI 서비스업체와 대표계약을 체결한 뒤 3월부터 서비스를 개시한다."
+        },
+        {
+          "t": "p",
+          "x": "최은옥 교육부 장관 직무대행은 “이번 사업을 통해 대학생 간 AI 활용 격차로 인한 교육 불평등을 최소화하고, 공동구독을 통해 AI 구독비용을 크게 절감할 수 있을 것으로 기대한다”고 말했다."
+        }
+      ]
+    },
+    "politics/goffstown-deepfake-indictment": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200"
+        },
+        {
+          "t": "p",
+          "x": "법원 문서에 따르면 Goffstown의 Mountain View Middle School 학생 세 명이 AI-assisted 괴롭힘을 당하고 한 달여가 지났을 무렵, 한 고등학생이 조작된 자기 사진이 소셜미디어에 올라왔다고 신고했다. 이 학생은 2025년 12월 17일 고등학교 관계자에게 이를 알렸고 학교가 경찰에 신고했다."
+        },
+        {
+          "t": "p",
+          "x": "몇 달 뒤 Goffstown 주민 Dominic Masson(18)이 딥페이크 부정 사용 혐의 세 건으로 체포됐다. 학생 두 명은 인공지능으로 조작된 자기 사진이 TikTok에 올라왔다고 신고했다. 체포영장을 보면 Masson은 18세가 된 뒤인 올해 6월 23일에야 체포됐다. 이후 세 혐의로 기소됐고, 기소인부절차는 12월 18일 Manchester의 Hillsborough County Superior Court에서 열린다. 변호인들은 논평 요청에 답하지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "딥페이크 부정 사용을 다루는 New Hampshire 법은 2025년 1월 1일 시행됐지만 기소된 사건은 손에 꼽을 정도도 안 된다. 9월에는 이 혐의로 배심원 재판을 받은 첫 피고인 Jaxen Cole이 중범죄 두 건에서 무죄를 받았다. 이 법을 다룬 대법원(Supreme Court) 의견이 아직 없어 확립된 판례도 없다."
+        }
+      ]
+    },
+    "politics/health-exam-ai-cheating-papers": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
+          "cap": "국가시험 현장 점검하는 정은경 보건복지부 장관"
+        },
+        {
+          "t": "p",
+          "x": "인공지능(AI)과 스마트기기를 활용한 신종 부정행위를 막기 위해 앞으로 간호사 등 보건의료인 국가시험에서 필기시험 문제지를 회수한다. 수험생이 사용한 문제지를 확보해 부정행위 정황을 파악하고, 추후 의혹이 제기될 경우 검증 자료로 활용하기 위해서다."
+        },
+        {
+          "t": "p",
+          "x": "한국보건의료인국가시험원(국시원)은 지필시험(PBT) 종료 후 감독관이 문제지를 회수하도록 했다고 5일 밝혔다. 대상은 간호사, 영양사, 임상병리사, 방사선사, 물리치료사 등 지필시험을 실시하는 직종이며, 5일 작업치료사·보건의료정보관리사 시험에 처음 적용된다. 간호사 필기시험일은 내년 1월 22일이다."
+        },
+        {
+          "t": "p",
+          "x": "국시원은 감독관 지시에 불응하면 부정행위 등으로 처벌될 수 있다고 안내했다. 컴퓨터 시험(CBT)인 의사 국가시험에도 가운형 전신가리개 등을 적용해 부정행위에 대응한다는 방침이다."
+        }
+      ]
+    },
+    "marketing/google-aimode-shopping-ad-descriptions": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
+          "cap": "Google은 AI Mode의 Shopping 광고에 특징 문구를 시험 중이지만 자사 AI가 쓰는지는 밝히지 않았다"
+        },
+        {
+          "t": "p",
+          "x": "Search Engine Watch는 2026년 12월 1일, Google이 AI Mode 답변 하단의 Shopping 광고에 짧은 제품 설명을 시험 중이라고 보도했다. 원래 기본 제품 정보만 보여 주던 스폰서 카드 일부에 이제 가격 아래로 짧은 특징 문구가 붙는다. 처음 발견한 사람은 Search Engine Watch의 Sachin Patel이고, PPC News Feed가 하루 뒤 이 소식을 전했다."
+        },
+        {
+          "t": "p",
+          "x": "예시에는 스폰서 방석 상품 네 개가 각각 짧은 설명과 함께 나오지만, 문구가 붙은 광고는 일부뿐이다. Google은 입장을 내지 않았다. 이 문구를 Google의 AI가 쓰는지, 아니면 피드의 설명(description)이나 제품 하이라이트(product highlight) 속성처럼 판매자가 직접 넣은 제품 데이터에서 가져오는지도 보도에는 나오지 않는다. 적용 범위와 시장, 기기, 광고주 제어 기능 역시 알려지지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "Google 문서가 Shopping 텍스트의 출처로 꼽는 경로 가운데 Google이 직접 만드는 문구는 AI Max 텍스트 맞춤 설정뿐이다. 그런데 해당 도움말 페이지에는 페이지 하단 카드의 설명 문구 얘기가 없다. 이번 테스트는 Search 텍스트 광고의 AI-generated 요약(2026년 7월 1일), 일반 검색 결과 Shopping 광고의 AI-generated 설명(2026년 7월 30일), 그리고 8월부터 11월까지 이어진 여러 AI Mode 광고 배치 테스트의 뒤를 잇는다."
+        }
+      ]
+    },
+    "marketing/smart-bidding-closed-deals-marvin": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+        },
+        {
+          "t": "p",
+          "x": "Google Ads Liaison Ginny Marvin에 따르면 Google Ads는 한 달 성사 거래가 10건뿐인 비즈니스에서도 성사 거래를 Smart Bidding에 쓸 수 있다. 캠페인은 상담 예약 같은 앞 단계를 목표로 입찰하되 이 매출은 보조 전환으로 추적하면 된다. Marvin은 12월 2일 자 Ads Decoded에서 이 사례를 소개했다."
+        },
+        {
+          "t": "p",
+          "x": "Google은 보통 입찰 목표로 삼는 액션마다 지난 30일간 계정 전체에서 전환 최소 15건을 권장한다. 가능하면 광고 클릭 뒤 일주일 안에 일어난 전환이 좋다고 본다. Marvin의 사례는 한 달에 10건을 성사시키고 판매까지 45일이 걸리니 상담 예약이 기본 목표로 더 나을 수 있다. 같은 캠페인에서 양식 제출과 상담 예약을 둘 다 기본 전환으로 두지 말라는 당부도 했다."
+        },
+        {
+          "t": "p",
+          "x": "Search Journey Awareness를 쓰면 캠페인이 상담 기준으로 최적화하는 중에도 가져온 매출 데이터가 입찰에 반영된다. 이 기능은 AI Max를 쓰는 캠페인을 포함한 Search 캠페인과 Performance Max의 Search 인벤토리에 적용된다. 이렇게 쓰는 보조 전환에는 최소 물량 기준이 없다. “Other”로 분류된 액션은 제외된다."
+        },
+        {
+          "t": "p",
+          "x": "가치 기반 입찰을 두고 Marvin은 이력이 충분히 쌓일 때까지 Maximize Conversions나 Target CPA를 유지하라고 권한다. “Smart Bidding은 전달된 전환 가치를 사실로 받아들이며, 예측 점수가 실제 매출을 반영하는지는 검증할 수 없다.”"
+        }
+      ]
+    },
+    "marketing/dentsu-gdo-chatgpt-golf-app": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
+          "cap": "Dentsu가 고객사용으로 처음 만든 ChatGPT 플러그인은 Golf Digest Online 티타임을 찾아 주고 예약은 GDO에서 받는다"
+        },
+        {
+          "t": "p",
+          "x": "dentsu 그룹에 속한 도쿄에 있는(Tokyo-based) 두 회사 Dentsu Digital과 Dentsu Soken은 2026년 12월 1일, Golf Digest Online(GDO)의 골프장을 검색하고 비교할 수 있는 ChatGPT 앱을 만들었다고 밝혔다. 이용자가 평소 대화하듯 날짜와 시간, 지역을 말하면 ChatGPT가 GDO의 골프장 검색 API에 연결된 MCP 서버로 GDO의 검색 도구를 호출한다."
+        },
+        {
+          "t": "p",
+          "x": "빈 시간대가 있는 골프장은 코스 정보와 가격, 평점, 특징을 담은 카드로 뜨고 지도 보기도 함께 나온다. 골프장을 고르면 GDO 예약 페이지가 열린다. 예약은 ChatGPT 안에서 하지 않는다. ChatGPT는 검색과 비교를 맡는다."
+        },
+        {
+          "t": "p",
+          "x": "Dentsu Digital은 기획과 대화 경험 설계를, Dentsu Soken은 시스템 아키텍처와 앱 개발, 데이터 연동, 보안, 클라우드 인프라를 맡았다. 보도자료는 이 도구를 플러그인 안의 앱이라고 부르는데, 플러그인은 앱을 묶어 제공하는 OpenAI의 패키지 용어다. 출시일이나 이용·예약 수치는 밝히지 않았다."
+        }
+      ]
+    },
+    "marketing/retailer-ai-shopping-assistants-funnel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
+          "cap": "Ivy Liu"
+        },
+        {
+          "t": "p",
+          "x": "Target, Sephora, Instacart 같은 유통사들은 지난 몇 달간 앱 안에서 쓰는 대화형 AI 쇼핑 비서를 잇달아 내놓았다. ChatGPT와 Gemini, AI Overviews가 검색과 쇼핑의 판을 바꿔 놓은 탓이다. Meta의 Muse와 OpenAI의 Dots는 쇼핑객 대신 거래까지 하는 개인 쇼핑 에이전트를 표방한다."
+        },
+        {
+          "t": "p",
+          "x": "Forrester Research의 수석 애널리스트 Emily Pfeiffer는 “구매 퍼널이 자사 소유 환경 밖으로 옮겨 가고 있다고 본다”고 말했다. IAB에 따르면 광고주의 78%가 AI 채팅 기반 탐색 탓에 탐색에서 구매로 이어지는 흐름을 잇기 어려워졌다고 답했다."
+        },
+        {
+          "t": "p",
+          "x": "Target은 10월 Ask Target을 내놨다. CEO Michael Fiddelke는 이를 쓰는 사람의 구매율이 다른 쇼핑객의 두 배쯤 된다고 했다. Instacart에는 Clementine이, Walmart에는 Sparky가, Home Depot에는 Ask Magic Apron이, Lowe’s에는 Mylow가 있고, Amazon의 Rufus는 Alexa+와 합쳐져 Alexa for Shopping이 됐다."
+        },
+        {
+          "t": "p",
+          "x": "Sparky와 Alexa for Shopping은 챗봇 안에 광고를 넣었고 Instacart도 Clementine 안에서 스폰서 상품 테스트를 시작했다. 한 에이전시의 커머스 임원은 “그냥 [광고] 지면이 더 늘어난 것”이라고 말했다."
+        }
+      ]
+    },
+    "medicine/stat-hospital-genai-adoption": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+        },
+        {
+          "t": "p",
+          "x": "이번 STAT의 Health Tech 뉴스레터는 병원의 생성형 AI 사용 급증, FDA의 영상의학 AI 규제, ChatGPT를 다룬다."
+        },
+        {
+          "t": "p",
+          "x": "지금 병원의 생성형 AI 도입을 이끄는 것은 의료 기록(스크라이브) 도구와 청구 도구다."
+        },
+        {
+          "t": "p",
+          "x": "전체 기사는 STAT+ 구독자만 볼 수 있다."
+        }
+      ]
+    },
+    "medicine/npjdm-llm-history-taking-rct": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "임상 진료에서 LLMs가 실제로 쓸모 있다는 근거는 아직 부족하고, 병력 청취(문진)는 특히 그렇다. Luo et al.은 단일기관 전향적 무작위 대조 시험에서 특화 LLM 에이전트가 안과 전공의만큼 문진을 효과적으로 해낸다는 사실을 보였다. 다만 면담 시간과 환자 불안 완화에서는 득실이 갈렸다."
+        },
+        {
+          "t": "p",
+          "x": "공개 라벨로 진행한 이 시험은 중국 광저우의 한 3차 안과 센터에서 환자 172명을 모집해 경력 3년 이상의 전공의, 또는 안과 기록으로 미세조정하고 사전 검증한 LLM 에이전트에 1:1로 무작위 배정했다. 에이전트가 얻은 병력은 품질이 전공의보다 평균 17.67점 높았지만, 시간은 거의 세 배 걸렸다(11.2분 vs. 3.1분)."
+        },
+        {
+          "t": "p",
+          "x": "환자들은 에이전트의 인내심과 공감이 더 컸다고 평가하면서도, 불안을 덜어주는 데는 전공의가 낫다고 봤다. 저자들은 LLMs가 정보를 모으고 의사가 해석하는 분업을 제안한다. 시험은 단일기관·단일 진료과·단일 언어로 진행됐고, LLMs가 환자 결과를 개선하는지는 후속 시험에서 확인해야 한다."
+        }
+      ]
+    },
+    "medicine/mayo-psc-ct-prediction": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Mayo Clinic 연구진은 일상적으로 찍는 CT 스캔으로 원발성 경화성 담관염(PSC) 합병증을 예측하는 딥러닝 AI 모델을 개발해 11월 30일 RSNA 2026에서 발표했다. PSC는 담관을 손상시키는 드문 만성 간 질환으로, 약 10,000명 중 한 명꼴로 생긴다."
+        },
+        {
+          "t": "p",
+          "x": "연구에는 환자 277명이 참여했다. 전체 볼륨 합성곱과 패치 기반 지도 대조 학습, 그래프 기반 3D 딥러닝 방식을 비교했고, 비대상성 진행은 128명(46.2%)에게서 나타났다. 홀드아웃 세트의 AUC는 그래프 모델(0.83), 볼륨 앙상블(0.94), 대조 학습 모델(모델 A 0.97, 모델 B 0.99) 순으로 높았다. 모델 B는 정확도 96%, 민감도 100%, 특이도 91.7%도 기록했다."
+        },
+        {
+          "t": "p",
+          "x": "공동 제1저자 Yujia Wei, MD, PhD는 “고무적인 점은 일상 진료 중 촬영한 스캔이 환자의 향후 간 합병증 위험을 이해하는 데에도 도움이 될 수 있다는 것”이라고 말했다. 이 모델이 환자 진료를 이끌려면 더 큰 다기관 연구와 전향적 평가가 필요하다."
+        }
+      ]
+    },
+    "medicine/mittr-pfizer-ai-drug-industry": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
+          "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+        },
+        {
+          "t": "p",
+          "x": "Pfizer는 AI가 이미 신약 개발 과정의 “모든” 부분에 영향을 준다고 말한다. Anthropic의 CEO Dario Amodei는 생물학자를 채용하고 바이오테크 기업을 인수하면서, AI가 알츠하이머병과 심장마비, 정신질환을 “십 년도 안 되어” “과거의 유물”로 만들 것이라고 주장해 왔다. 하지만 신약은 보통 인체 시험에만 일곱 해를 쓰고, Google의 AI-drug 분사 기업 Isomorphic Labs는 11월 $5B 규모 자금을 조달하고도 아직 인체 시험을 하나도 시작하지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "Pfizer의 최고과학책임자이자 R&D 총괄 사장인 Chris Boshoff는 Pfizer에서 AI가 문서 초안 작성부터 의약품을 파는 140개국에서 들어오는 수천 건의 안전성 보고서 요약까지 “모든 일에” 이미 쓰인다고 말한다. Pfizer는 지난 5월 신약 분자를 위한 자체 생성 모델 FLOWR를 공개했다."
+        },
+        {
+          "t": "p",
+          "x": "Boshoff는 후기 임상에서 성공적으로 시험할 만한 유망 신약 수를 두 배로 늘리는 것이 Pfizer의 목표라고 말한다. 그는 “AI로 하루아침에 해결되는 일이 아니다”라며 “우리에게는 그것이 매일 하는 모든 일에 서서히 스며들고 있다”고 덧붙인다."
+        }
+      ]
+    },
+    "design/magicpath-juice1-taste": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+          "cap": "MagicPath의 첫 디자인 취향 모델 Juice-1. 슬롭 없는 페이지 비율 92%, 최고 경쟁 모델은 67%"
+        },
+        {
+          "t": "p",
+          "x": "Juice-1은 MagicPath가 2026년 12월 4일 공개한 언어 모델로, 회사는 이를 첫 디자인 취향 모델이라 부른다. 모든 주제의 질문에 답하기보다 디자이너처럼 추론하도록 학습했다. 브리프를 넣으면 모델이 직접 생성한 사진까지 담아 완성한 HTML 페이지가 나온다. 회사 주장으로는 자체 벤치마크 Slop Off에서 AI 결함이 없는(AI-defect-free) 페이지 비율이 92%였고, 최고 경쟁 모델은 67%에 그쳤다."
+        },
+        {
+          "t": "p",
+          "x": "MagicPath는 Anthropic, Brex, Uber, Facebook을 거친 Pietro Schirano가 이끈다. 쓰는 길은 세 가지다. 리서치 프리뷰 앱과 API, Claude, ChatGPT 같은 코딩 에이전트 안의 플러그인이다. 에이전트는 시각적인 무언가가 필요할 때마다 Juice를 부른다. 평소 쓰는 모델을 갈아치우려는 게 아니라 취향이 필요할 때 찾는 자문역에 가깝다."
+        },
+        {
+          "t": "p",
+          "x": "심사 모델 제작, 23개 프롬프트 선정, 결과 발표를 모두 MagicPath가 맡아 외부에서는 테스트를 다시 돌려 볼 수 없다. 다른 모델과 달리 Juice는 이미지를 생성하니, 우위 일부는 거기서 나왔을 수도 있다. 가중치는 공개하지 않았다. Sulat이 직접 테스트해 보니 API는 쓴 만큼 내는 방식이고 페이지당 약 $0.90이다."
+        },
+        {
+          "t": "p",
+          "x": "X와 SpaceXAI에서 디자인을 이끄는 Benji Taylor는 출시 게시물에 한 줄 답글을 달았다. \"on our benchmark\" please be serious."
+        }
+      ]
+    },
+    "music/deezer-recap-ai-label": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+          "cap": "마드리드에서 공연하는 Bad Bunny (credit: Mariano Regidor/Getty Images)"
+        },
+        {
+          "t": "p",
+          "x": "2026년 Deezer에서 전 세계 이용자가 가장 많이 스트리밍한 아티스트는 Bad Bunny였다. 이 스트리밍 플랫폼의 연례 My Deezer Year 리포트를 보면 Taylor Swift, Bruno Mars, Michael Jackson, Aya Nakamura도 글로벌 순위에 이름을 올렸다."
+        },
+        {
+          "t": "p",
+          "x": "Deezer 이용자는 한 해 평균 131.8시간 동안 음악을 들으며 아티스트 430명의 곡을 1,076곡 넘게 재생했다. 2026년 가장 많이 스트리밍된 곡은 Olivia Dean의 Man I Need였다. 2026년 발매작 중에서는 Bruno Mars의 I Just Might가, 올해 앨범 중에서는 Swift의 Life Of A Showgirl이 가장 많이 스트리밍됐다."
+        },
+        {
+          "t": "p",
+          "x": "2026년판 My Deezer Year는 청취 기록에 AI-generated(AI 생성) 음악이 섞여 있었는지도 알려준다. 가장 많이 들은 앨범 가운데 AI-generated 트랙이 든 앨범이 하나라도 있으면 My Deezer Year 2026 화면에서 그 앨범에 태그가 붙는다."
+        },
+        {
+          "t": "p",
+          "x": "“AI는 2026년에도 음악 산업에 계속 영향을 미쳤고, Deezer는 지난 두 해 동안 해온 것처럼 음악 팬과 아티스트 모두를 위해 AI-generated 음악을 탐지하고 태그를 달아 알고리즘 추천에서 제외하고 있다”고 Deezer의 음악·문화 디렉터 Azzedine Fall은 말했다."
+        },
+        {
+          "t": "p",
+          "x": "“AI 음악에 관한 두 번째 국제 설문에서도 전 세계 압도적 다수가 자신이 AI를 듣고 있는지 알고 싶어 한다는 결과가 다시 나왔다. 우리는 투명성을 위한 노력을 이어갈 것이다. 그래서 2026년 처음으로 My Deezer Year 경험에 AI-label을 넣었다.”"
+        }
+      ]
+    },
+    "movies/avte-ai-translation-copyright": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+          "cap": "흐릿한 대규모 군중 앞에서 확성기를 든 사람"
+        },
+        {
+          "t": "p",
+          "x": "AudioVisual Translators Europe(AVTE)는 AI가 생성한(AI-generated) 번역물에 저작권을 인정해선 안 된다며 포스트에디팅(post-editing) 의무화에도 반대 입장을 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "단체는 교정자가 일을 맡겠다고 동의하기 전에 검토할 번역이 사람 번역인지 기계 번역인지 미리 알려 줘야 한다고 주장한다."
+        }
+      ]
+    },
+    "games/shadowverse-wb-ai-ladder": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+          "cap": "Image Credit: 茄子"
+        },
+        {
+          "t": "p",
+          "x": "Cygames는 12월 6일 『Shadowverse: Worlds Beyond(섀도버스 월즈 비욘드, 이하 섀도버스 WB)』에서 AI를 쓴 것으로 알려진 플레이를 두고 사실 확인에 나섰다고 발표했다. 랭크 매치에서 정체불명의 플레이어가 여러 클래스 레이팅 1위를 잇달아 차지했는데, 이 플레이어는 뒤늦게 연구 중인 AI를 썼다고 털어놨다."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+          "cap": "12월 6일 17시께 클래스별 레이팅 화면. 마지막으로 도전한 드래곤 클래스를 빼면 다른 플레이어가 레이팅을 앞섰다"
+        },
+        {
+          "t": "p",
+          "x": "화제의 주인공 茄子 씨는 카드게임 AI를 개인적으로 연구한다는 대만인 플레이어다. 12월 2일 엘프, 12월 3일 로열, 12월 4일 드래곤과 위치 클래스에서 차례로 1위에 올랐다. 스크린숏마다 커서 위치가 똑같다는 점 등을 들어 AI 사용 의혹이 나왔고, 茄子 씨는 12월 5일 21시께 AI 시스템을 쓴다고 인정했다."
+        },
+        {
+          "t": "p",
+          "x": "연구에는 「GeForce RTX 5060Ti」와 중고 「GeForce RTX 3090」을 쓴다고 한다. AI는 단일 모델이 아니라 여러 요소를 엮은 것이고, 실제로는 사람과 AI가 함께 돌리는 하이브리드 방식이다. AlphaGo와 체스 AI의 구조 등을 참고해 불완전 정보 게임인 카드게임에 맞는 구조를 직접 설계했다. 원래는 모든 클래스 도전을 마친 뒤 연구 프로젝트로 발표할 생각이었지만, 관심이 쏠리자 전체 7개 클래스 중 4개에서 1위를 차지한 시점에 공개했다."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+        },
+        {
+          "t": "p",
+          "x": "茄子 씨는 12월 6일 0시께 AI 사용을 숨기고 대전을 이어간 것은 불공정하고 무례했다며 사과했다. 랭크 매치 도전은 여기서 끝내고, AI와 모델의 공개 배포도 보류한다. 운영 사무국은 AI를 쓴 플레이의 사실관계를 확인하는 중이며, 결과를 보고 대응을 협의할 방침이다."
+        }
+      ]
+    },
+    "books/pangram-ceo-detector-caveat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?w=1024",
+          "cap": "이미지 제공: Pangram"
+        },
+        {
+          "t": "p",
+          "x": "Pangram CEO Max Spero조차 자사 AI 탐지 도구를 “무오류”로 보는 건 잘못이라고 말한다. Spero는 X에 “많은 사람이 Pangram이 완벽하게 정확하다고 생각하는 것 같다. 우리를 믿어 주는 것은 고맙지만, 언제나 데이터를 보는 것이 최선이라고 생각한다”고 썼다."
+        },
+        {
+          "t": "p",
+          "x": "회사가 “누군가 AI 없이 [전혀] 글을 쓴다면 그 글을 반드시(WILL) 100% 사람이 쓴 것으로 판정한다고 매우 확신한다”고 그는 주장했다. 다만 전부 AI-generated인 텍스트라도 Pangram이 늘 100% AI 점수를 주지는 못할 수 있고, “섞인 텍스트”는 “개선할 여지가 많다”고 했다. Spero는 “Twitter에 부탁하고 싶은 것은 Pangram이 무오류인 척하지 말라는 것이다. 오류는 생길 수 있다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Eric S. Raymond에게 답하며 나온 말이다. 게시물을 Pangram 필터에 돌리는 LessWrong이 자기 글 “일부”가 AI로 쓰였을 수 있다고 하자, Raymond는 Pangram을 “사기”라고 불렀다."
+        },
+        {
+          "t": "p",
+          "x": "Pangram이 AI 글쓰기를 가려내는 기본 도구로 자리 잡아 갈수록 파장도 커진다. Substack은 올여름 연동을 발표했고, Pangram은 얼마 전 Andreessen Horowitz가 주도한 $50 million 규모 투자 유치를 알렸다. Pangram이 Caine Prize 수상작의 “거의” 전부를 AI-generated로 판정하자 시상 위원회는 Simbarashe Kundizeza의 집필 과정을 검토한 뒤 그가 AI를 쓰지 않았다고 결론 냈다."
+        }
+      ]
+    },
+    "gadgets/tcl-32u8b-npu-monitor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
+          "cap": "31.5인치 모니터는 4K 160Hz 모드와 1080p 320Hz 모드를 오간다."
+        },
+        {
+          "t": "p",
+          "x": "TCL이 중국에서 Thunderbird 32U8B를 출시했다. 4K 160Hz 모드와 1080p 320Hz 모드를 오가는 31.5인치 QD-Mini LED 게이밍 모니터다. 사전 예약가는 ¥3,329(약 $499)이며, 초기 구매자는 출시 기념가 ¥2,996(약 $449)에 살 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Fast IPS 패널의 기본 해상도는 3840 x 2160이다. 클릭 한 번에 1080p 모드로 바꾸면 주사율이 두 배인 320Hz로 올라 경쟁 게임에 알맞다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
+          "cap": "온보드 NPU가 PC의 GPU나 CPU에 부담 없이 1080p 모드를 선명하게 다듬는다."
+        },
+        {
+          "t": "p",
+          "x": "이만한 화면에서 1080p는 흐릿해 보이기 쉽다. 그래서 TCL은 전용 NPU를 넣어 프레임마다 하드웨어로 선명도를 높이고, 화질을 4K 수준 가까이 끌어올린다. 업스케일링은 이 칩이 혼자 맡아 PC의 그래픽카드나 프로세서에는 부하가 더해지지 않는다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
+          "cap": "QD-Mini LED 백라이트는 1,196개 구역으로 나뉘고, DisplayHDR 1000 인증과 함께 최대 1,200니트 밝기를 낸다."
+        },
+        {
+          "t": "p",
+          "x": "QD-Mini LED 백라이트는 디밍 구역 1,196개, 최대 밝기 1,200니트, VESA DisplayHDR 1000 인증을 갖췄고, 색역은 DCI-P3의 98%를 덮는다. TCL이 밝힌 그레이 투 그레이 응답 속도는 1ms다. FreeSync Premium을 지원하고 G-Sync와도 호환된다."
+        },
+        {
+          "t": "p",
+          "x": "포트는 HDMI 2.1 두 개와 DisplayPort 1.4 한 개, 90W 전력 공급을 지원하는 USB-C다. KVM 스위치와 5W 스피커 두 개도 들어갔다."
+        }
+      ]
+    },
+    "science/atlas-qcd-instantons": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "대형강입자충돌기(LHC) 물리학자들이 약 50년 전 예측된 양자 현상인 인스턴톤의 첫 단서를 잡았을지도 모른다. 인스턴톤은 입자가 아니다. 강한 핵력의 장에서 잠깐 터져 나오는 활동이다. 입자 충돌 중에 인스턴톤이 생기면 둥글고 독특한 모양의 입자 분출이 남아야 한다."
+        },
+        {
+          "t": "p",
+          "x": "\"인스턴톤은 장이 양자 터널링으로 그 장벽을 통과하는 방식을 설명한다\"고 ATLAS 협력단 소속인 본 대학교의 Matthias Schott는 말했다. 연구는 11월 17일 arXiv에 올라왔고 아직 동료 심사를 거치지 않았다. 분석 대상은 2015년에 기록된 양성자 충돌이다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+          "cap": "인스턴톤 후보 사건을 시각화한 모습. 재구성된 하전 입자 궤적 12개로 이뤄졌다."
+        },
+        {
+          "t": "p",
+          "x": "\"하전 입자가 남긴 궤적과 신경망을 이용해 평범한 충돌 속에서 그 패턴을 골라냈다\"고 Schott는 말했다. 신경망은 컴퓨터 시뮬레이션으로 훈련했고, 궤적의 다섯 가지 특징으로 충돌 하나하나를 평가했다. 연구팀이 집계한 충돌은 32,789건으로 평범한 충돌만 가정한 추정치보다 약 4,000건 많았다. 초과 폭은 3.5시그마다. 발견을 선언하는 기준인 5시그마에는 못 미친다."
+        },
+        {
+          "t": "p",
+          "x": "\"QCD 인스턴톤의 단서이지만 해석에는 여전히 신중하다\"고 Schott는 말했다. 평범한 충돌도 아주 비슷한 분출을 만들 수 있다. 초과가 어디서 왔는지는 더 많은 데이터와 더 나은 모형으로 검증해야 한다."
+        }
+      ]
+    },
+    "politics/uk-reynolds-ai-law-warning": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+          "cap": "Jonathan Reynolds는 인공지능(AI)으로부터 \"스스로를 차단하는 것\"은 위험하다고 말했다"
+        },
+        {
+          "t": "p",
+          "x": "Jonathan Reynolds 기업통상부 장관은 Sunday with Laura Kuenssberg에 나와 AI 개발을 늦추는 법은 역효과만 낳고 영국(UK)이 최신 기술에 접근하지 못하게 만들 것이라고 말했다. AI 경고가 잇따른 한 주의 끝자락에 나온 발언이다. MI6 수장은 모델을 내놓기 전 안전성 시험에 돈을 더 써야 한다고 촉구했고, Skype 공동창업자 Jaan Tallinn은 AI 모델 추가 학습을 유예하자고 요구했다."
+        },
+        {
+          "t": "p",
+          "x": "Reynolds는 \"그런 방향으로 규제나 법적 조치를 취하고, 그 결과 프런티어 모델에 대한 접근을 잃게 된다면 그것이 문제\"라고 말했다. 이어 \"이 문제의 상당 부분이… US와 중국 간 강대국 경쟁에 관한 것임을 감안하면 역효과가 날 것\"이라며, 그런 법은 \"어느 한 나라가 독자적으로 통과시킬 수 있는 것이 아니다\"라고 했다."
+        },
+        {
+          "t": "p",
+          "x": "그는 \"관건은 속도 자체라기보다 이것을 어떻게 제대로 통제하고 규제하느냐일 것\"이라고 덧붙이면서 더 나은 암 진단과 경제 활성화 같은 잠재적 이점도 거론했다."
+        },
+        {
+          "t": "p",
+          "x": "UK에는 아직 AI만 따로 규제하는 법이 없다. 의회 기업위원회 위원장인 Labour 소속 MP Liam Byrne은 UK가 대응에 \"무력하지\" 않다며 정부에 AI 안전법 도입을 촉구했다. Andy Burnham 총리는 월요일 AI가 \"상당한 해를 끼치는 기술로 넘어갈 수 있는 임계점에 와 있다\"고 말했다."
+        }
+      ]
+    },
+    "marketing/chatgpt-ads-3b-runrate-cfo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
+          "cap": "Credit: Kimberly White / Stringer"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI 광고 사업은 8월 이후 세 배로 커졌다. 그러나 회사 전체 매출은 4분기 전망치를 20% 가까이 밑돈다."
+        },
+        {
+          "t": "p",
+          "x": "2월 출시한 ChatGPT 광고 사업이 최근 연환산 매출 $3 billion 에 도달했다고 OpenAI CFO Sarah Friar가 목요일 San Francisco에서 열린 Axios AI+ Summit에서 밝혔다. OpenAI가 연환산 매출 $1 billion 달성을 알린 지 넉 달쯤 만이다."
+        },
+        {
+          "t": "p",
+          "x": "Friar 설명으로는 이 수치가 연중 리테일 광고가 가장 몰리는 날 중 하나인 Cyber Monday의 광고 지출을 연환산한 값이다. “이것이 안정적인 매출 흐름으로 자리 잡기까지는 시간이 조금 걸릴 것”이라는 말도 덧붙였다. Friar는 출시 뒤 ChatGPT 광고가 90개국으로 넓어진 것을 성장 요인으로 꼽았다. 플랫폼을 쓴 광고주는 100,000곳이 넘는다."
+        },
+        {
+          "t": "p",
+          "x": "OpenAI는 11월을 연환산 매출 약 $50 billion 으로 마감했다. 두 달 전과 비슷한 수준이다. 회사는 2029년까지 광고 매출이 $53 billion 에 이를 것으로 내다보는데, 지금의 전체 매출보다 큰 규모다."
+        }
+      ]
+    },
+    "medicine/mda-leukolens-apl": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "급성 전골수구성 백혈병(APL)은 제때 진단하면 완치 가능성이 높지만, 늦게 발견하면 생명을 위협하는 응고병증과 조기 사망으로 이어지기도 한다. MD Anderson 연구진은 말초혈액 도말 이미지와 검사 데이터로 비정상 전골수구(AP)를 빠르게 찾아 후속 세포형태 평가를 돕는 인공지능(AI) 말초혈액 분석 플랫폼 MDA-LeukoLens를 개발했다."
+        },
+        {
+          "t": "p",
+          "x": "시스템은 딥러닝 형태 평가에 임상·검사 지표를 결합했고 전문가가 주석을 단 단일세포 이미지 113,236개로 만들어졌다. 검증에는 여섯 개 기관의 317건과, 새로 APL 진단을 받은 환자 34명으로 꾸린 모의 임상 배치 코호트가 쓰였다."
+        },
+        {
+          "t": "p",
+          "x": "MDA-LeukoLens는 혈중 APs 검출 민감도가 높았고, 형태학적 특징과 검사 특징을 함께 넣자 진단 성능이 더 올라갔다. 저자들은 AI 보조(AI-assisted) 말초혈액 분석이 다양한 임상 환경에서 APL을 더 일찍 잡아내는 빠르고 최소 침습적이며 확장 가능한 접근법이라는 점을 이번 결과가 뒷받침한다고 말한다."
+        }
+      ]
     }
   }
 }

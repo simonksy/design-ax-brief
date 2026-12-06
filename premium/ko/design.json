@@ -21109,6 +21109,169 @@
           "x": "기업은 모델 라이선스를 받아 자체 데이터로 파인튜닝할 수 있다. 일반 사용자는 무료로 써 볼 수 있고, 개발자에게는 API와 문서가 열려 있다."
         }
       ]
+    },
+    "design/ideogram-illustrator-plugin": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Illustrator를 벗어나지 않고 편집 가능한 벡터를 생성하고 이미지를 SVG로 바꾸며, 이미지 생성과 편집까지 한다. 결과물은 아트보드에 곧장 놓이고 벡터는 편집 가능한 패스로 들어온다. Adobe Exchange에서 무료로 내려받으며 Illustrator 2022 이후 버전과 macOS, Windows를 지원한다. 생성할 때는 Ideogram 크레딧이 든다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/1f52e0611875d24e.webp",
+          "cap": "편집 가능한 벡터 굿즈 아이콘과 거위 엠블럼이 아트보드에 놓이고 Ideogram 패널이 Generate Vector로 열린 Illustrator"
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/ideogram-static/website/videos/2c3e48205b637cfa.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Generate Vector는 Ideogram Vector를 돌려 픽셀이 아닌 SVG를 내놓는다. 아이콘, 로고, 엠블럼이 색과 형태를 고칠 수 있는 도형으로 들어오는 이유다. Vectorizer는 아트보드에서 고른 이미지를 SVG로 바꾸고, 단계는 Simple, Detailed, Auto 중에서 정한다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/f7d45103677c3b72.webp",
+          "cap": "Detailed 단계로 벡터화한 원형 BLACK VEIN 투어 패치"
+        },
+        {
+          "t": "p",
+          "x": "이미지를 생성할 때는 Ideogram 4.5를 비롯해 원하는 모델을 고른다. Precise Edit에 바꿀 디테일 하나를 문장으로 설명하면 그 부분만 고치고 서체와 질감, 레이아웃은 손대지 않는다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/ideogram-static/website/images/7ac725309fe4e860.webp",
+          "cap": "Precise Edit을 거쳐 날짜가 SAT OCT 20으로 바뀐 같은 Black Vein 투어 포스터"
+        },
+        {
+          "t": "p",
+          "x": "플러그인 설치는 Adobe Exchange에서 무료다. 생성과 편집, 벡터화에는 로그인할 때 고른 Ideogram 워크스페이스의 크레딧이 빠져나간다. API 키는 없어도 된다."
+        }
+      ]
+    },
+    "design/comfy-agent-desktop-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "Comfy Org는 2026년 12월 4일(현지 시간) ComfyUI 안에서 대화로 워크플로를 만드는 AI 에이전트 'Comfy Agent'를 데스크톱 앱 'Comfy Desktop'의 로컬 ComfyUI에서도 쓸 수 있다고 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "Comfy Agent는 만들고 싶은 것을 채팅으로 말하면 ComfyUI 캔버스 위에서 워크플로를 짜고 실행하고 고치기까지 하는 AI 에이전트다. 처음 나온 건 2026년 10월, Comfy Cloud용 베타였다."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-build-workflow.mp4"
+        },
+        {
+          "t": "p",
+          "x": "로컬에서 가장 크게 달라진 건 노드다. 원하는 노드를 말만 하면 에이전트가 코드를 써서 설치하고 워크플로에 넣어 준다. PC의 GPU와 VRAM, 설치된 모델과 커스텀 노드를 읽어 하드웨어에 맞는 워크플로를 짜고, 없는 모델은 파일 이름을 보여 주며 내려받자고 제안한다. 작업 방식은 '스킬'로 저장해 두고 다시 쓴다."
+        },
+        {
+          "t": "p",
+          "x": "워크플로 최대 5개 병렬 작업, 실행 전 크레딧 견적, 클릭 1번으로 오류를 에이전트에 넘기는 기능도 함께 들어왔다."
+        },
+        {
+          "t": "p",
+          "x": "워크플로를 로컬 GPU로 돌리는 건 무료다. 다만 Comfy Agent의 언어 모델은 Comfy 온라인 서비스를 거쳐 API로 돌아가기 때문에 로컬에서도 Comfy Credits가 든다."
+        }
+      ]
+    },
+    "design/purple-dashboard-slop-lint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
+        },
+        {
+          "t": "p",
+          "x": "모델에 대시보드를 부탁하면 매번 같은 페이지가 나온다. 인디고 버튼, 글래스모피즘 카드, 깜박이는 LIVE 배지에 고정폭 서체로 // SYSTEM STATUS: OPTIMAL이라고 적은 아이브로 문구가 붙는다. 모델이 CSS를 못해서 틀리는 게 아니다. 시각 요소가 사용자 행동으로 이어지는지 확인하는 단계가 워크플로 어디에도 없어서다."
+        },
+        {
+          "t": "p",
+          "x": "모델은 확률이 가장 높은 다음 토큰을 예측한다. 제약이 없으면 가장 그럴듯한 UI는 모든 Tailwind 튜토리얼과 Dribbble 시안을 평균 낸 모습이 된다. 보라 그라데이션, 둥근 카드, Inter, 세 열짜리 기능 그리드 말이다. 듣는 지렛대는 두 가지다. 문제 패턴을 못 박은 시스템 프롬프트로 생성을 묶고, 자동 검사로 리뷰를 묶는다."
+        },
+        {
+          "t": "p",
+          "x": "동기 있는 움직임(motivated-move) 테스트는 취향을 체크리스트로 만든다. 시각 장식은 하나같이 사용자의 방향을 잡아 주거나 상태 변화를 알리거나 우선 행동으로 시선을 끌어야 한다. 문자열 리터럴을 훑는 작은 regex 린트가 문구에 새어 든 맥락을 잡아내고, CI에는 pre-push 훅으로 붙인다. 절대 바뀌지 않는 상태에 달린 배지는 장식에 불과하다. 인디고에서 바이올렛으로 넘어가는 그라데이션(#6366f1 → #8b5cf6)은 디자인 토큰에서 아예 빼 버린다."
+        },
+        {
+          "t": "p",
+          "x": "프롬프트로만 누르면 대화가 길어질수록 결과가 평균으로 되돌아간다. 디자인 규칙을 다시 넣어 주거나 기능마다 세션을 새로 여는 이유다. 규칙 목록은 한 화면을 넘기지 않는다. 짧고 단호해야 지켜진다."
+        }
+      ]
+    },
+    "design/archdaily-textual-prompts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+          "cap": "© Ulises (@ulises.studio)"
+        },
+        {
+          "t": "p",
+          "x": "글쓰기와 건축은 수 세기 동안 대화를 이어 왔고, 생성형 인공지능이 발전하면서 그 대화가 새 국면을 맞았다. Emel Cantürk Akyildiz는 2025년 연구에서 건축학과 학생 28명이 이미지 생성 도구를 어떻게 쓰는지 살폈다. 기술 어휘가 모자라 생기는 어려움이 드러났고, 프롬프트를 정밀하게 구조화할수록 결과도 더 만족스러웠다."
+        },
+        {
+          "t": "p",
+          "x": "작은 실험의 대상은 Aires Mateus의 House in Leiria였다. 프로젝트와 건축가 이름은 빼고 기본 묘사, 서사, 기술 용어 세 가지 프롬프트로 같은 건물의 외관 이미지를 생성했다."
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5997/c23f/1f6a/4351/6c92/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_1.jpg?1795185064",
+          "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "원본과 가장 동떨어진 이미지는 서사형 프롬프트에서, 가장 가까운 이미지는 기술형 프롬프트에서 나왔다. 프리즘, 박공, 용마루, 건물 외피, 볼륨 감산 같은 용어가 기하학적 관계를 잡아 준다. 기술 어휘는 재현을 이끌고, 기본 묘사나 시적 언어는 재현의 방향을 틀기도 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://images.adsttc.com/media/images/6b00/5996/c23f/1f6a/4351/6c91/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_2.jpg?1795185055",
+          "cap": "Magnific으로 만든 이미지. © Camilla Ghisleni"
+        },
+        {
+          "t": "p",
+          "x": "인공지능이 건축 지식을 대체하는 것은 아니다. 오히려 건축 지식이 더 중요해진다."
+        }
+      ]
+    },
+    "design/rgb-mocap-toyxyz-local": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-eyecatch-d-1024x576.webp"
+        },
+        {
+          "t": "p",
+          "x": "toyxyz가 만든 「RGB MoCap」은 일반 카메라로 찍은 영상 속 사람의 움직임을 3D 애니메이션으로 바꿔 주는 Windows용 무료 모션캡처 앱이다. 슈트나 마커 없이 영상 1개 또는 여러 개에서 몸의 움직임을 추정한다. ExMR·FlowHMR·GVHMR 등 연구기관이 공개한 AI 모델을 골라 쓸 수 있고, 클라우드 서비스와 달리 영상을 외부로 보내지 않고 자체 처리한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-workspace.webp",
+          "cap": "RGB MoCap 화면. 왼쪽에 원본 영상, 가운데 3D 뷰포트에 추정한 몸의 메시, 아래 타임라인에 좌우 발의 접지(Lock) 구간이 표시된다"
+        },
+        {
+          "t": "p",
+          "x": "바닥에 닿은 발이 미끄러지는 풋 슬라이드는 「Motion Correction」으로 줄인다. AI 추정을 다시 돌릴 필요는 없다. 리타깃은 Mixamo 형식 FBX, VRM, PMX 캐릭터에 최대 8개까지 되고, AI 모델 「MAMMA」는 고정 카메라 여러 대의 영상으로 최대 8명의 움직임을 추정한다."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/rgbmocap-motion-capture.mp4"
+        },
+        {
+          "t": "p",
+          "x": "전용 애드온 「RGB MoCap Bone Stream」은 Blender 4.5 이후 버전에 실시간으로 데이터를 보내고, 최대 36,000 프레임까지 베이크한다. Unreal Engine용 플러그인 「RGB MoCap Connect」는 Live Link로 Manny, Quinn, MetaHuman에 몸과 표정을 전달한다."
+        },
+        {
+          "t": "p",
+          "x": "실행하려면 64bit Windows와 지원 NVIDIA GPU·드라이버, OpenGL 4.3이 필요하다. 앱은 MIT 라이선스로 무료지만 AI 모델과 체형 모델은 배포처마다 조건이 따로 붙는다. 상업적으로 쓰려면 모델별 조건부터 확인해야 한다."
+        }
+      ]
     }
   }
 }

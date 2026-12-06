@@ -1,11 +1,31 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "section": "science",
   "media": [
-    {"id": "openai-poincare-4d", "type": "image", "src": "pipeline/media/openai-poincare-4d.jpg"},
-    {"id": "sciam-dwarf-planet-llm", "type": "image", "src": "pipeline/media/sciam-dwarf-planet-llm.jpg"},
-    {"id": "mit-qm-rl-atom-cooling", "type": "image", "src": "pipeline/media/mit-qm-rl-atom-cooling.png"},
-    {"id": "northeastern-dodo-beak-ai", "type": "image", "src": "pipeline/media/northeastern-dodo-beak-ai.jpg"},
-    {"id": "quanta-snowfly-antifreeze", "type": "video", "src": "pipeline/media/quanta-snowfly-antifreeze.mp4", "poster": "pipeline/media/quanta-snowfly-antifreeze.jpg"}
+    {
+      "id": "atlas-qcd-instantons",
+      "type": "image",
+      "src": "pipeline/media/atlas-qcd-instantons.jpg"
+    },
+    {
+      "id": "nmi-multi-llm-semantic-collapse",
+      "type": "image",
+      "src": "pipeline/media/nmi-multi-llm-semantic-collapse.png"
+    },
+    {
+      "id": "eurac-europe-snow-600yr",
+      "type": "image",
+      "src": "pipeline/media/eurac-europe-snow-600yr.jpg"
+    },
+    {
+      "id": "aps-blood-plasma-ir-fingerprint",
+      "type": "image",
+      "src": "pipeline/media/aps-blood-plasma-ir-fingerprint.png"
+    },
+    {
+      "id": "vib-kuleuven-nonalcoholic-ai",
+      "type": "image",
+      "src": "pipeline/media/vib-kuleuven-nonalcoholic-ai.jpg"
+    }
   ]
 }

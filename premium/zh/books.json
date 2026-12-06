@@ -12760,6 +12760,129 @@
           "x": "文化体育观光部著作权政策官崔英镇表示：“文化体育观光部今后也将继续努力，推动政府与民间携手合作，使国际社会能够共同应对包括图书大量购买和扫描在内的AI版权问题。”"
         }
       ]
+    },
+    "books/orelien-quebec-transparence": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
+          "cap": "2026年11月26日，蒙特利尔书展(Salon du livre de Montréal)上关于IA的圆桌讨论。- Photo SL"
+        },
+        {
+          "t": "p",
+          "x": "法律诉讼增加、新的合同条款、研究项目、倡导活动、跨行业协商……在魁北克(Québec)，围绕泰利松·奥雷利安(Thélyson Orélien)的丑闻促使图书产业链着手处理IA问题，11月25日至29日举办的蒙特利尔书展(Salon du livre de Montréal)上的多场活动都体现了这一点。"
+        },
+        {
+          "t": "p",
+          "x": "“由于IA被妖魔化，各方缺乏对话。”对16名图书从业者进行访谈的埃米莉·勒萨热(Émilie Lesage，INRS)解释说，“编辑总会怀疑一部手稿是否由IA写成，作者则担心自己的手稿会不会被送进Pangram检测。”"
+        },
+        {
+          "t": "p",
+          "x": "广泛共识是要求透明，这体现在2026年9月23日提交、由Anel、Copibec、REFC和Uneq联署的意见书《迈向IA领域更大的透明度》(Vers une plus grande transparence en matière d'IA)中。与版权和IA相关的法律诉讼在美国(États-Unis)达到150起，在加拿大约有十几起，出版商也开始规范投稿手稿和插图中IA的使用。"
+        }
+      ]
+    },
+    "books/donga-sinchun-ai-traces": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135150990.5.jpg",
+          "cap": "3日，在首尔钟路区东亚媒体中心举行的“2027东亚日报新春文艺”初审中，评委们正在审阅投稿作品。记者 Yang Hoe-seong"
+        },
+        {
+          "t": "p",
+          "x": "3日，“2027东亚日报新春文艺”初审在首尔钟路区东亚媒体中心举行。今年9个类别共收到8317篇作品。评委们认为，题材更加广泛，视角也更年轻清新，但令人印象深刻的句子或作者个性鲜明的作品并不多见。"
+        },
+        {
+          "t": "p",
+          "x": "在短篇小说评审中，也有评委表示部分投稿作品给人经过AI处理的印象。小说家Kim Seong-joong说：“作品可读性好、行文流畅，但有几篇AI痕迹太重。”并称：“比起冲突更强调和解，最后一句都很温暖，像是‘P过图’一样。”小说家Ahn Bo-yoon表示：“虽然不能武断地说都是AI造成的，但确实像是没有经过充分思考就动笔了。”"
+        },
+        {
+          "t": "p",
+          "x": "Kim Seong-joong建议：“AI很难拥有个性，而没有个性的作品在评选中并不占优势。”并称：“文体不是装饰而是世界观，今后文体和风格将变得更加重要。”获奖作品将刊登在东亚日报明年1月1日的版面上。"
+        }
+      ]
+    },
+    "books/stm-scholarly-alttext-guide": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "STM Association的Alt Text Task & Finish Group发布了《Alternative Text Writing Guide for Scientific and Scholarly Images》：这是一个包含15个一级类别和123种图像类型的分类体系，并附有示例、写作说明和alt text样例，作为出版商、作者和服务提供商可自愿采用的起点。"
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/GoldenGateBridge-1024x683.jpg",
+          "cap": "Golden Gate Bridge，加利福尼亚州San Francisco。Library of Congress。公有领域。"
+        },
+        {
+          "t": "p",
+          "x": "KnowledgeWorks Global Ltd.（KGL）将该指南转化为针对具体图像的提示词并生成描述草稿，再由其学科专家和STM审核人员进行评估。KGL记录在案的审核涵盖100个示例，其中包括97张复杂图像和三张简单图像。"
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/500px-Antarctica.svg_.png",
+          "cap": "地理地图示例。SVG文件，可在Wikimedia获取。公有领域。"
+        },
+        {
+          "t": "p",
+          "x": "KGL表示，在初步迭代测试中，结合STM的分类法和写作指南并同时优化提示词后，alt-text准确率提高了15%-20%——因此无法将该指南的贡献与其他因素区分开来。人工审核仍是核心：这并不是完全自动化生成alt-text的展示。"
+        }
+      ]
+    },
+    "books/youtube-voice-likeness-detection": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-38.jpg",
+          "cap": "头图：YouTube Official Blog，截图摄于2026年12月5日。"
+        },
+        {
+          "t": "p",
+          "x": "YouTube已开始扫描上传内容中用AI复制歌手声音的作品，并将完全由AI制作(AI-made)的歌曲排除在从订阅收入中支付给艺人的分成之外。对配音演员来说，更大的消息藏在一个帮助页面上：YouTube表示，它也开始允许部分用户录制说话声音样本。"
+        },
+        {
+          "t": "p",
+          "x": "“部分用户现在可以在设置肖像检测(likeness detection)时选择录制说话声音样本，”说明写道。“在我们推出这项功能的过程中，你可能会在不久后开始看到检测到你说话声音的视频。”"
+        },
+        {
+          "t": "video",
+          "yt": "UcZth960DqM"
+        },
+        {
+          "t": "p",
+          "x": "歌声工具采取自愿加入方式：它会“自动扫描YouTube上模仿参与艺人声音的AI生成(AI-generated)内容”，由艺人决定是否申请删除。Daddy Yankee是第一位署名参与的艺人。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/help-crop.jpg",
+          "cap": "YouTube Help的肖像检测页面，摄于2026年12月5日。截图：support.google.com"
+        },
+        {
+          "t": "p",
+          "x": "拥有YouTube频道的旁白、广告配音或动画配音演员，或许很快就能向YouTube提供自己的声音样本。YouTube尚未说明“部分用户”是谁、如何判定匹配，以及何时向所有人开放。"
+        }
+      ]
+    },
+    "books/wagner-buchhandlung-google-ki": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "于克明德书商霍尔格·布兰德施泰特从一位顾客那里得知，他的瓦格纳书店（Wagner-Buchhandlung）将在年底关门——而这根本不是事实。据《北方信使报》（Nordkurier）报道，这一信息来自Google的一则AI回答（KI-Antwort）。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/header_article/public/2026-12/holger_brandstaedt-mit_katze_im_buchladen.jpg?h=591852c0&itok=RJt7peZw",
+          "cap": "霍尔格·布兰德施泰特 © Roland Köhler Christianenhof / Uckermark"
+        },
+        {
+          "t": "p",
+          "x": "据弗兰克·威廉为《北方信使报》所作的报道，布兰德施泰特不久前刚庆祝自己执掌瓦格纳书店25周年，便有顾客向他问起书店即将关门一事。这位书商随即上网查询。Google所用的AI确实称，书店将因经营原因且未能找到接班人而于2026年底关门，还提到2027年1月将举行清仓甩卖。"
+        },
+        {
+          "t": "p",
+          "x": "据《北方信使报》报道，布兰德施泰特在写给老顾客的月度信中说：“Alles falsch!（全都是错的！）”据称，AI参考了梅尔斯堡一家确实将在年底关门的书店发布的Instagram帖子（Instagram-Post），以及一篇关于他周年纪念的文章。布兰德施泰特还在自己的Facebook页面（Facebook-Seite）上辟谣。此举奏效：AI已处理了这些信息，不再给出书店即将关门的说法。"
+        }
+      ]
     }
   }
 }

@@ -15344,6 +15344,163 @@
           "x": "El Snapdragon 8 Elite Extreme Gen 6 admite modelos de AI Mixture-Of-Experts de hasta 30-billion parámetros, así que un coprocesador que admita modelos 100-billion-parameter con un rendimiento y una eficiencia razonables podría suponer una gran mejora."
         }
       ]
+    },
+    "gadgets/epipad-wrist-radar-trackpad": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
+          "cap": "EpiPad"
+        },
+        {
+          "t": "p",
+          "x": "Un nuevo dispositivo llamado EpiPad permite a los usuarios usar el antebrazo para controlar aparatos, informa IEEE Spectrum. Investigadores de la North Carolina State University (NCSU) lo colocaron cerca de la muñeca, desde donde detecta las interacciones con el antebrazo mediante señales de radio de ondas milimétricas."
+        },
+        {
+          "t": "p",
+          "x": "“Un pequeño chip de radar en el lateral de un reloj puede distinguir el movimiento de los dedos sobre el antebrazo, cuántos dedos se usan y con cuánta fuerza se presiona”, dijo Chenhan Xu, profesor adjunto de informática en la NCSU. El conjunto de sensores solo necesita unos 4 a 5mm en un lateral del bisel."
+        },
+        {
+          "t": "p",
+          "x": "Se afirma que EpiPad es el primer dispositivo capaz de ofrecer interacción multidedo y sensible a la presión en relojes inteligentes. “El radar es sensible a movimientos de la piel de menos de un milímetro”, dijo Yuliang Fu, estudiante de doctorado de la universidad."
+        },
+        {
+          "t": "p",
+          "x": "Antes de usarlo se requiere un proceso de calibración asistido por un modelo de deep learning que dura unos cuatro minutos. En pruebas con 20 voluntarios, los gestos con varios dedos se leyeron con más del 92% de precisión, y los niveles de presión táctil, con más del 90%."
+        },
+        {
+          "t": "p",
+          "x": "La ropa con mangas lo hace menos fiable, y el dispositivo consume aproximadamente la mitad de energía que la pantalla de un reloj inteligente."
+        }
+      ]
+    },
+    "gadgets/pixelwatch-wearos71-gemini-widgets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Dos nuevas funciones del Pixel Watch llegan con la actualización de software Wear OS 7.1: los usuarios ya pueden desbloquear su Pixel Watch con su teléfono Pixel y crear los widgets que quieran describiéndolos con texto simple."
+        },
+        {
+          "t": "p",
+          "x": "El desbloqueo con el teléfono requiere compatibilidad con banda ultraancha (UWB), y el reloj debe estar a menos de cinco pies de un teléfono conectado. Los teléfonos compatibles incluyen el Pixel 8 Pro, el Pixel 8 XL y el Pixel 8 Fold y posteriores; los relojes compatibles son el Pixel Watch 3, 4 y 5."
+        },
+        {
+          "t": "img",
+          "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Con Wear OS 7.1, los usuarios de Pixel Watch pueden crear un widget con solo describirlo en texto simple. El reloj necesita conexión a internet y una cuenta de Google iniciada. Para mostrar información personal, como correos electrónicos, hay que conectar Workspace a Gemini en el teléfono Pixel y configurar Gemini como asistente predeterminado en el Pixel Watch."
+        },
+        {
+          "t": "p",
+          "x": "Hay que mantener presionado un widget predeterminado, deslizar hasta la última posición, seleccionar “Add new” y “Create”, escribir o decir lo que se quiere que haga el widget y seleccionar “Add to watch”."
+        },
+        {
+          "t": "p",
+          "x": "La actualización se distribuirá en las próximas semanas, y el momento dependerá del operador y del dispositivo."
+        }
+      ]
+    },
+    "gadgets/lg-cloid-bipedal-ces2027": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "LG ha confirmado que mostrará la primera versión bípeda de su robot CLOiD en CES 2027, un año después de presentar en el mismo evento su asistente doméstico con ruedas."
+        },
+        {
+          "t": "p",
+          "x": "El anuncio llega mientras su rival Samsung se prepara, según informes, para mostrar un humanoide propio en CES. LG, que recurrió a la ayuda de Nvidia a principios de este año, ya cuenta con una posible ventaja en su amplio ecosistema de electrodomésticos conectados."
+        },
+        {
+          "t": "p",
+          "x": "Cuando LG presentó CLOiD en enero de 2026, lo concibió como un asistente doméstico capaz de doblar la ropa, preparar el desayuno y coordinar electrodomésticos conectados a través de la plataforma ThinQ de LG. LG no ha confirmado si la versión bípeda conservará esas capacidades domésticas."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "En agosto, LG anunció que su próximo humanoide bípedo usaría Isaac GR00T de Nvidia, un modelo fundacional de AI que ayuda a los robots a aprender y realizar tareas físicas. También planea probar robots CLOiD con ruedas en una línea de producción de lavadoras de su fábrica de Tennessee."
+        },
+        {
+          "t": "p",
+          "x": "LG no ha anunciado cuándo podrán los consumidores comprar CLOiD."
+        }
+      ]
+    },
+    "gadgets/baseus-u2pro-ai-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
+          "cap": "Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera y panel solar montados en exteriores"
+        },
+        {
+          "t": "p",
+          "x": "La Baseus U2 Pro combina una cámara 3K superior fija de 130 grados con una cámara 3K inferior motorizada con giro e inclinación de 360 grados, además de un foco que sigue el movimiento y alimentación mediante un panel solar."
+        },
+        {
+          "t": "p",
+          "x": "Su foco SpotTrack combina dos sensores PIR con detección por AI integrada para seguir con luz a una persona en movimiento. Además de alertas de detección de personas, mascotas y vehículos, la U2 Pro ofrece reconocimiento facial por AI integrada, aunque esta función, todavía en Beta, no es 100% precisa."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
+          "cap": "Capturas de la app que muestran el reconocimiento facial"
+        },
+        {
+          "t": "p",
+          "x": "Baseus ofrece almacenamiento local con cifrado AES y RSA en tarjetas MicroSD de hasta 512GB, y no hace falta pagar una tarifa extra para obtener las últimas funciones de AI. Baseus asegura 150 días de batería sin energía solar; el autor de la reseña calcula aproximadamente la mitad."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
+          "cap": "Capturas de la app con imágenes de visión nocturna"
+        },
+        {
+          "t": "p",
+          "x": "La visión nocturna es especialmente buena, pero la configuración no es la más sencilla y la conectividad Wi-Fi podría mejorar. Por unas £139, ofrece una gran relación calidad-precio sin suscripción mensual."
+        }
+      ]
+    },
+    "gadgets/chamberlain-myq-ai-terms": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0%2C16.666666666667%2C100%2C66.666666666667&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Chamberlain Group, la empresa detrás de la gran mayoría de los abridores de puertas de garaje de Estados Unidos a través de sus marcas LiftMaster, MyQ y Chamberlain, renovará sus Términos de Servicio el 6 de enero de 2027 para, al parecer, otorgarse acceso total, sin restricciones y permanente a cualquier dato —incluido el video— que toquen sus dispositivos de hogar inteligente MyQ."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios conceden a CG “un derecho y licencia no exclusivos, mundiales, libres de regalías, perpetuos, irrevocables, libremente sublicenciables y libremente transferibles” sobre todo el Contenido (Content). El documento sugiere que Chamberlain empezará a usar tu video para entrenar AI: CG “puede ofrecerte la posibilidad” de elegir si cierto Contenido de video entrena modelos de AI, y desactivar las AI Processing Features “no revocará ni afectará de otro modo las licencias que hayas otorgado en virtud del presente”."
+        },
+        {
+          "t": "p",
+          "x": "Entre las nuevas funciones de AI figuran Video Search, Descriptive Notifications con subtítulos AI-generated y Anomaly Detection, que “usa AI y aprendizaje automático para intentar reconocer patrones en los momentos en que un usuario y los miembros de su hogar llegan y salen de casa”. Los procedimientos de arbitraje ahora también son confidenciales."
+        },
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_woeqJZau5h.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "Resumen por correo electrónico de Chamberlain sobre los nuevos términos"
+        },
+        {
+          "t": "p",
+          "x": "Actualización, 4 de diciembre: Chamberlain dijo: “Si un cliente quiere ayudarnos a mejorar alguna de nuestras funciones de AI, puede optar por participar y usaremos sus datos con ese fin. Los clientes pueden darse de baja en cualquier momento”. The Verge señala que no está claro cómo encaja eso con una licencia perpetua e irrevocable."
+        }
+      ]
     }
   }
 }

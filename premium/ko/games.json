@@ -18998,6 +18998,132 @@
           "x": "스튜디오는 엔진 코드와 버그 수정에 여전히 AI를 쓴다. 다만 \"확고한 규칙\" 하나만은 지킨다. \"게임 속 모든 콘텐츠 하나하나에 사람이 책임을 진다.\""
         }
       ]
+    },
+    "games/tabletop-sim-zero-ai-assets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Berserk Games는 지난 1월 Tabletop Simulator 2.0 버전을 발표했다. 인터페이스를 더 현대적이고 맞춤 설정이 되는 메뉴로 바꾸고 새 오브젝트 에디터와 16인 플레이, 개선된 VR 지원, 새로 다듬은 물리 엔진을 담았다. 지난주 퍼블릭 베타가 풀리자 Steam 토론 게시판에는 AI로 만들었다는 비난이 쏟아졌다."
+        },
+        {
+          "t": "p",
+          "x": "Tabletop Simulator 제작자 Jason Henry(Knils)는 Reddit에서 이렇게 답했다. “Tabletop simulator에는 게임 안에도 밖에도 AI 에셋이 전혀 없습니다. 그래서 Steam 상점 페이지에 AI 사용 고지가 없는 겁니다. 여러분이 보고, 만지고, 플레이하는 모든 것은 재능 있는 사람의 손으로 만들었습니다.”"
+        },
+        {
+          "t": "p",
+          "x": "다만 2.0 업데이트는 “AI-powered modding”(AI 기반 모딩)을 지원한다. 사용자는 CLI와 MCP 연동으로 “자신의 AI 어시스턴트를 게임에 연결해” 도구를 찾거나 번거로운 작업을 자동화하고 모드를 만든다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
+          "cap": "Tabletop Simulator에서 조절형 메뉴가 작동하는 모습을 담은 움직이는 gif."
+        },
+        {
+          "t": "p",
+          "x": "Knils가 굳이 “AI 에셋”이라고 범위를 좁혀 말한 만큼, AI 코딩 도구를 썼을 가능성은 남는다. Steam 댓글 상당수는 이번 업데이트를 “vibecoded slop”이나 “LLM slop”이라 부른다. PC Gamer는 Berserk Games에 AI 코딩 도구를 두고 입장을 물었다. 2.0 업데이트의 정식 출시일은 아직 미정이다."
+        }
+      ]
+    },
+    "games/fortnite-infinite-ai-skins": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+        },
+        {
+          "t": "p",
+          "x": "Fortnite Infinite는 게임 속 Drake 콘서트 직후 막을 올렸다. 그런데 첫 신규 스킨들이 싸구려 모바일 광고에 나오는 AI 생성(AI-generated) 짝퉁 같다. AI로 만든 듯한(AI-looking) Leon Kennedy 짝퉁까지 끼어 있다. Twitter 사용자 @IsabelleShocc는 대표 스킨 두 개를 “Gemini와 Claude”라고 불렀다."
+        },
+        {
+          "t": "p",
+          "x": "Epic은 이 스킨들이 AI 작품인지 밝히지 않았다. 다만 올해 초 캐릭터와 스킨, 환경 디자인에 생성형 도구를 쓴다고 확인한 바 있다. Fortnite는 이 도구로 이미 James Earl Jones를 Darth Vader로 재현했고 UEFN의 AI 생성(AI-generated) 커스텀 스킨에도 썼다. AI는 Unreal Engine 6에도 직접 들어가는 중이다."
+        },
+        {
+          "t": "p",
+          "x": "새 Thor 스킨은 Chris Hemsworth를 빼닮은 실사 얼굴에 납작한 Fortnite 특유의 머리 모양을 얹었다. Reddit 플레이어들은 Fortnite가 정체성을 잃을까 걱정한다. u/mahogakko는 “이번 Battle Pass는 HORRENDOUS(끔찍)하다”며 “‘사실적인’ 스킨은 전부 너무 별로다”라고 했다."
+        }
+      ]
+    },
+    "games/gamerant-ai-tool-writer-cuts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+        },
+        {
+          "t": "p",
+          "x": "Valnet 소유(Valnet-owned) 사이트 Game Rant가 기사 최소 할당량과 보수 체계를 새로 정하고, 기사 아이디어와 편집 방향을 제안하는 AI 도구를 내놓았다. 11월 Game Rant에는 대대적인 변화가 있었고, 기사를 구상하고 초안을 미리 채우고 편집까지 하는 사내 AI 기반(AI-powered) 편집 시스템도 그중 하나다."
+        },
+        {
+          "t": "p",
+          "x": "11월 16일 Valnet의 William Harris와 Rony Arzoumanian이 연 타운홀에서 기고자들은 새 조건을 들었다. 월 기본급 $1,250에 1,000 세션당 $3를 얹고, 한 달에 90건을 직접 발행해야 한다. 보너스를 빼면 기사당 약 $13.89다. 한 참석자는 이번 변화를 “엄청난, 뭐랄까, 뺨 맞은 기분”이라고 했고, 한 전직 기고자는 “예전에 받던 돈의 25% 정도에 일은 세 배”라고 말했다."
+        }
+      ]
+    },
+    "games/agf-babechat-zenit-ai-chat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+        },
+        {
+          "t": "p",
+          "x": "올해 국내 게임·서브컬처 행사장에서 눈에 띄는 변화 중 하나는 AI 챗봇 서비스의 약진입니다. 지난 지스타 2026에 ‘크랙’이 참가해 화제를 모은 데 이어, 이번 AGF 2026 현장에서는 2년 연속 부스를 연 ‘베이비챗’과 “그곳이 터져 죽습니다” 밈으로 이름을 알린 ‘젠잇’이 나란히 관람객을 맞이했습니다."
+        },
+        {
+          "t": "p",
+          "x": "AI 챗봇이 서브컬처 행사에 뛰어드는 이유에 대해 두 회사는 입을 모아 “AI 채팅 역시 게임의 일환으로 볼 수 있게 됐다”고 답했습니다. 음악과 그래픽, 스토리, 체험이 한데 어우러진 종합 엔터테인먼트가 게임이라면, 이제는 AI 채팅도 그와 크게 다르지 않다는 설명입니다."
+        },
+        {
+          "t": "p",
+          "x": "실제로 베이비챗은 비주얼 노블 스타일의 채팅과 자체 IP 굿즈에 더해, 이번 행사에서는 남성 잡지 <맥심>을 테마로 한 바니걸 캐릭터들로 시선을 사로잡았습니다. 올해 처음 AGF를 찾은 젠잇 역시 자체 IP를 주제로 만든 음악과 굿즈를 앞세워 많은 관람객의 발길을 모았는데요."
+        },
+        {
+          "t": "p",
+          "x": "이제는 게임의 영역으로 성큼 들어온 두 AI 챗봇 부스의 풍경을 사진으로 담아봤습니다."
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
+        },
+        {
+          "t": "img",
+          "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+        }
+      ]
+    },
+    "games/activision-qa-union-ai-contract": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "이미지 출처: Activision"
+        },
+        {
+          "t": "p",
+          "x": "Call of Duty 개발사 Activision의 QA 노조원들이 2년간의 협상 끝에 첫 노조 계약을 비준했다. 협약은 품질 보증(QA) 테스터 260명 이상에게 적용되며 임금 인상 보장과 의무 초과근무 제한을 담았다."
+        },
+        {
+          "t": "p",
+          "x": "계약에는 정당한 사유 없는 징계·해고를 막는 보호 장치와 공식 고충 처리 절차, 정리해고 시 재고용 권리, “직장 내 일방적 AI 도입에 대한 안전장치”도 들어갔다. 통신노동자연맹(Communications Workers of America, CWA)이 보도자료로 밝힌 내용이다. 노조는 “계약 협상이 교착에 빠지자 노동자들은 압도적 찬성으로 파업을 승인했다. 노동자들이 계약을 확보한 만큼 파업은 피하게 됐다”고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "테스터들은 2024년 Activision Quality Assurance United-CWA라는 이름으로 노조를 결성했고, 당시 조합원은 약 600명이었다. 교섭위원이자 QA 기능 테스터인 Emily Danko는 “우리 일 없이는 성공할 수 없는 업계에서 QA 노동자들은 너무 오랫동안 뒷전 취급을 받아 왔다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Blizzard, ZeniMax, Raven Software 등 Microsoft 게임 부문 곳곳에서 CWA 계열(CWA-affiliated) 노조가 계약을 비준했다. 그사이 Microsoft는 여러 차례에 나눠 모두 3200명을 감원하는 중이다."
+        }
+      ]
     }
   }
 }

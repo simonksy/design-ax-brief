@@ -13166,6 +13166,147 @@
           "x": "Un descubrimiento que prioriza a los artistas: las recomendaciones de YouTube y YouTube Music conectan a los fans con música de alta calidad hecha por personas y reducen la difusión de pistas de baja calidad generadas por AI, y YouTube ahora etiqueta las canciones en cuya creación la AI tiene un papel significativo. “Mi voz es mi historia”, dijo Daddy Yankee."
         }
       ]
+    },
+    "music/noiseash-heater3-neural": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
+          "cap": "NoiseAsh Heater 3"
+        },
+        {
+          "t": "p",
+          "x": "NoiseAsh ha anunciado el lanzamiento de un nuevo plugin de audio diseñado para combinar un sonido analógico de gran precisión con un procesamiento innovador Neural AI-powered."
+        },
+        {
+          "t": "p",
+          "x": "Heater 3 incluye 7 potentes procesadores en una cadena de señal totalmente personalizable."
+        },
+        {
+          "t": "p",
+          "x": "“Basado en dos tecnologías propias de NoiseAsh, SENSE™ Intelligent sound shaping y LOBE™ Neural Analog Modeling, Heater 3 une carácter musical, precisión moderna y un entorno de procesamiento completamente flexible."
+        },
+        {
+          "t": "p",
+          "x": "Más que un channel strip, Heater 3 es una experiencia completa de modelado sonoro que reúne carácter analógico clásico, Neural Intelligent Technology y siete procesadores totalmente reordenables en un único y potente plugin. Desde la calidez analógica atemporal hasta un sonido moderno y contundente, ofrece libertad para moldear prácticamente cada aspecto del audio, todo en un mismo lugar.”"
+        },
+        {
+          "t": "p",
+          "x": "Disponible para Windows y macOS (VST3, AU y AAX), Heater 3 se vende al precio de lanzamiento de $79.90 USD (precio habitual: $150 USD)."
+        }
+      ]
+    },
+    "music/music-ai-carol-store-bgm": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
+          "cap": "Un niño contempla un árbol de Navidad en la ‘Feria de Navidad de Daegu 2026’, celebrada el día 4 en EXCO, en Buk-gu, Daegu."
+        },
+        {
+          "t": "p",
+          "x": "Ante la Navidad, los villancicos creados con AI surgen como alternativa para la música ambiental entre los autónomos que gestionan cafeterías, restaurantes y gimnasios. Permiten crear ambiente de fin de año con menos carga por derechos de ejecución pública. También ha influido la reciente disminución del rechazo del público hacia la música hecha con AI."
+        },
+        {
+          "t": "p",
+          "x": "En las comunidades en línea de autónomos se suceden las publicaciones que preguntan cómo usar música de AI en los locales o comparten canciones hechas por ellos mismos. Según el decreto de aplicación de la Ley de Derechos de Autor vigente y otras normas, las cafeterías especializadas, gimnasios y negocios similares con una superficie de 50㎡ (unos 15 pyeong) o más deben pagar, según su superficie, entre varios miles y decenas de miles de wones al mes en derechos de ejecución pública para reproducir grabaciones comerciales."
+        },
+        {
+          "t": "p",
+          "x": "Según ‘Etto Music’, servicio de suscripción de música de fondo con AI para comercios, las reproducciones totales del mes pasado aumentaron un 50% respecto al promedio mensual de los 3 meses anteriores (meses 8~10, de agosto a octubre), y las consultas 1:1 crecieron un 200%."
+        },
+        {
+          "t": "p",
+          "x": "Según el ‘Libro Blanco de la Industria Musical 2025’ de la Agencia de Contenidos Creativos de Corea, la proporción de quienes dijeron haber escuchado música creada por AI pasó del 40.4% en 2024 al 53.2% en 2025, un alza de 12.8%p en 1 año. El día 29 del mes pasado, la balada ‘¿Me convertí en el adulto que soñaba?’, creada con AI, llegó al puesto 1 de ‘Inkigayo’ de SBS."
+        },
+        {
+          "t": "p",
+          "x": "Lee Eun-hee, docente del Departamento de Ciencias del Consumo de la Universidad Inha, señaló: “Para los propietarios puede ser una opción razonable, ya que reduce los costos operativos”, aunque prevé que “si en el futuro la música de AI se usa ampliamente, podrían surgir nuevas disputas sobre a quién y hasta qué punto se reconocen los derechos de autor de una canción”."
+        }
+      ]
+    },
+    "music/aria-structure-piano": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Presentamos Aria-Structure, un sistema musical multiturno que permite a los usuarios interactuar con modelos musicales en un formato similar a un chat: los usuarios aportan un prompt (en un piano), el modelo genera continuaciones y, después, los usuarios pueden interrumpir con temas secundarios de seguimiento. El sistema los entrelaza con flexibilidad en estructuras musicales más amplias."
+        },
+        {
+          "t": "p",
+          "x": "Aria-Structure se basa en Aria, un modelo musical autorregresivo de última generación; sin embargo, Aria no se entrenó para gestionar interacciones multiturno complejas ni interrupciones. Los autores comparan tres mecanismos: una línea base de context-surgery, un enfoque de interpolación lineal con Classifier-Free Guidance y un modelo ajustado con una receta de datos de interrupción extraídos."
+        },
+        {
+          "t": "p",
+          "x": "Mediante evaluaciones por pares de preferencia, encontramos que se prefieren los modelos de transición ajustados (tasa de victoria del 75%, frente al 40% del modelo base). Aria-Structure apunta hacia una interacción más natural con los sistemas creativos."
+        }
+      ]
+    },
+    "music/kpop-ai-idol-wave": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
+          "cap": "Seoria, grupo femenino de AI [Cortesía de JIRO. Prohibida su reventa y uso en DB]"
+        },
+        {
+          "t": "p",
+          "x": "Últimamente aparecen uno tras otro en el mercado del K-pop grupos de ídolos creados con AI. Los ídolos de AI son un nuevo tipo de artista en el que no solo el aspecto y la voz de los miembros, sino también la música, los videos y otros contenidos, se generan con tecnología de AI generativa; se diferencian de ídolos virtuales como PLAVE en si hay o no una ‘persona real’ detrás."
+        },
+        {
+          "t": "p",
+          "x": "Han surgido en masa grupos como Seoria, grupo femenino de 4 integrantes que debutó en agosto (mes 8) de este año, Myuoisipsam y Gardenlike. Seoria fue producido por JIRO, operadora de ‘DropshotAI’, y el videoclip de su canción de debut ‘Burning’ ha superado 1 millón (100만) de reproducciones en YouTube."
+        },
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
+          "cap": "Ídolo de AI presentado por ‘Malhaeboca’ [Captura de YouTube de ‘Malhaeboca’. Prohibida su reventa y uso en DB]"
+        },
+        {
+          "t": "p",
+          "x": "Samsung Securities presentó Lumina, un grupo femenino de AI de 4 integrantes, y la app de aprendizaje de inglés ‘Malhaeboca’ llamó la atención con su contenido ‘Englishdol’ protagonizado por ídolos de AI. El codirector ejecutivo de JIRO explicó: “En comparación con los grupos de ídolos existentes, Seoria redujo el costo y el tiempo de producción a 1/10, manteniendo la calidad”."
+        },
+        {
+          "t": "img",
+          "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
+          "cap": "Gardenlike, grupo femenino de AI [Captura de YouTube de Gardenlike. Prohibida su reventa y uso en DB]"
+        },
+        {
+          "t": "p",
+          "x": "En la industria musical conviven la opinión de que es solo una moda pasajera y la de que es una oportunidad para ampliar el mercado del K-pop. El crítico de música popular Lim Hee-yun afirmó: “El cambio impulsado por la AI ya ha comenzado también en el K-pop”, y añadió: “Aunque el ámbito de la AI se amplíe, los cantantes humanos nunca desaparecerán”."
+        }
+      ]
+    },
+    "music/domoai-inkoai-musicvideo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://mmagimg.speedgabia.com/2026/12/img-1796449332450-5a1cc64731a04759.webp"
+        },
+        {
+          "t": "p",
+          "x": "DomoAI ha añadido la creación de videoclips a InkoAI Agent, su asistente creativo de AI."
+        },
+        {
+          "t": "p",
+          "x": "Los creadores pueden subir su propia canción y trabajar en un videoclip dentro de una sola conversación. InkoAI Agent desarrolla el concepto, los personajes y las escenas, y después crea un guion gráfico."
+        },
+        {
+          "t": "p",
+          "x": "Los estilos visuales van del anime a un aspecto realista de imagen real. La duración de los planos y las transiciones se ajustan al ritmo de la canción. Recortar, repetir en bucle o cambiar la velocidad de una canción requiere la aprobación del creador."
+        },
+        {
+          "t": "p",
+          "x": "Según la empresa, la sincronización labial funciona con canciones cantadas en cualquier idioma. También se pueden añadir subtítulos con la letra si se desea."
+        },
+        {
+          "t": "p",
+          "x": "Los creadores mantienen el control del proceso. En cada paso revisan primero lo que se va a generar, y la siguiente tarea solo se ejecuta tras su aprobación. Se pueden rehacer planos individuales y se conservan las versiones anteriores."
+        },
+        {
+          "t": "p",
+          "x": "La nueva función Music Video es la novena Skill de InkoAI Agent. Anunciada como incorporación prevista en el lanzamiento de noviembre, ya está disponible."
+        }
+      ]
     }
   }
 }
