@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "issue": "AI 병리 점수가 방광암 재발 짚는다",
+    "date": "2026.12.06",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "자동 초안. 썸네일은 초안이라 겹친다 — 올리기로 정하면 원문을 받아 숫자를 확인하고 글을 다시 쓰면서 stat·quote 로 장을 세운다.",
+    "sources": [
+      "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "eyebrow": "AI × 의료 · 2026.12.06",
+      "headline": "AI 병리 점수가 방광암 재발 짚는다",
+      "body": "제27회 비뇨기종양학회(Society of Urologic Oncology, SUO) 연례회의에서 3상 SWOG S1602 시험의…",
+      "foot": "밀어서 보기 →",
+      "media": "pipeline/media/swog-ai-bladder-recurrence.png",
+      "n": 1
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "무슨 일인가",
+      "headline": "AI 병리 점수가 방광암 재발 짚는다",
+      "body": "바이오마커 코호트(n = 676)에서 CHAI 상태가 상승한 환자(n = 122)는 고등급 재발까지 걸린 시간이 더 짧았다(HR…",
+      "foot": "2026.12.06",
+      "media": "pipeline/media/swog-ai-bladder-recurrence.png",
+      "n": 2
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "어떻게 되는가",
+      "headline": "AI 병리 점수가 방광암 재발 짚는다",
+      "body": "CHAI 플랫폼은 범암종 파운데이션 모델로, 일상 진료에서 만드는 H&E 슬라이드에서 측정값을 뽑아낸다. 슬라이드 채점은 Valar…",
+      "foot": "2026.12.06",
+      "media": "pipeline/media/swog-ai-bladder-recurrence.png",
+      "n": 3
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "짚을 대목",
+      "headline": "AI 병리 점수가 방광암 재발 짚는다",
+      "body": "발표자 Mary Elizabeth Westerman, MD는 BCG 치료 후에도 환자의 35%에서 40%가 재발하는데 현재…",
+      "foot": "2026.12.06",
+      "media": "pipeline/media/swog-ai-bladder-recurrence.png",
+      "n": 4
+    },
+    {
+      "kind": "photo",
+      "eyebrow": "그래서 지금",
+      "headline": "AI 병리 점수가 방광암 재발 짚는다",
+      "body": "SWOG S1602에서 병리 AI 점수가 BCG 후 고등급 재발 위험을 가려냈다.",
+      "foot": "2026.12.06",
+      "media": "pipeline/media/swog-ai-bladder-recurrence.png",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

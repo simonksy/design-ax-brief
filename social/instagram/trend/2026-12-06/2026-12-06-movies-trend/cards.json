@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "AI 제작에 원작과 극장이 붙다",
+    "date": "2026.12.06",
+    "section": "MOVIES",
+    "accent": "#7928ca",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(Ice People THR 12.02→12.01, Gods THR 12.06→12.02, Ichi THR 12.04→12.03, Emmay Deadline 12.06→12.03). 수치 47권·1982년, TV 2·TV4 주문, 12.4(금) LA 개봉·애니상 자격 불인정, 25년·전 단계 AI, 세 프로젝트·2027년 여름 확인. 사진은 Gods 한 장만, 나머지 stat/quote. 12.04 영화 trend(배우 스캔)와 카드 겹침 없음.",
+    "sources": [
+      "The Hollywood Reporter — Fantasy Novels 'The Legend of the Ice People' to Get AI-Hybrid Series (2026.12.01)",
+      "The Hollywood Reporter — What Is Gossip Goblin's New Film About? (2026.12.02)",
+      "The Hollywood Reporter — Manga Classic 'Ichi the Killer' Set for New Animated Adaptation (2026.12.03)",
+      "Deadline — Emmay Entertainment Teams With AI Company Dashverse On Film & TV Slate (2026.12.03)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 영화 · 12.01~12.03",
+      "thread": [
+        {
+          "d": "12.01",
+          "t": "47권 원작",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.02",
+          "t": "극장 개봉",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.03",
+          "t": "컬트 만화",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.03",
+          "t": "3편 슬레이트",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        }
+      ],
+      "thread_note": "AI 제작이 실험작을 넘어 유명 원작과 극장 상영을 얻기 시작했다",
+      "eyebrow": "흐름 · 영화",
+      "headline": "AI 제작에\n원작과 극장이 붙다",
+      "body": "한 건씩 보면 기획 발표다. 사흘 새 베스트셀러 원작, 컬트 만화, 극장 개봉작이 AI 제작을 내걸었다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "47권 판타지,\nAI-hybrid로",
+      "body": "Banijay의 Rubicon TV가 TV 2·TV4 주문을 받아 실사 연기에 AI 시각 기법을 더해 Ice People을 만든다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.hollywoodreporter.com/tv/tv-news/the-legend-of-the-ice-people-ai-hybrid-series-lilyhammer-duo-1236765771/",
+      "_id": "ice-people-ai-hybrid-series",
+      "stat_top": "1982년 첫 출간",
+      "stat_arrow": "AI-hybrid 시리즈로 옮길 원작",
+      "stat_bottom": "47권 사가",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "AI 장편,\n미국 극장에",
+      "body": "Gossip Goblin의 'Gods Don't Give Gifts'가 4일 LA 극장 개봉을 잡았다. 목소리는 모두 사람 배우다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
+      "_id": "gossip-goblin-gods-theatrical",
+      "media": "pipeline/media/gossip-goblin-gods-theatrical.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.03",
+      "headline": "이치 더 킬러,\nAI로 다시",
+      "body": "미이케 다카시 영화 이후 25년. 새 애니메이션은 제작 전 단계에 AI 도구를 쓸 계획이다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.hollywoodreporter.com/movies/movie-news/manga-classic-ichi-the-killer-new-animated-adaptation-1236768464/",
+      "_id": "ichi-killer-ai-anime",
+      "quote": "이 캐릭터들이 이렇게 오랜 뒤\nAI로 다시 태어나는 걸 보니\n정말 설렙니다",
+      "quote_by": "야마모토 히데오 · 원작 만화가"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.03",
+      "headline": "Rocket Boys 팀,\nAI 슬레이트",
+      "body": "Emmay가 Dashverse의 AI 제작 에이전트 Manto로 세 프로젝트를 먼저 개발한다. 첫 작품은 Ascendance.",
+      "foot": "2026.12.03",
+      "_src": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+      "_id": "dashverse-manto-emmay-slate",
+      "stat_top": "Ascendance",
+      "stat_arrow": "AI 애니 시리즈 공개 목표",
+      "stat_bottom": "2027년 여름",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

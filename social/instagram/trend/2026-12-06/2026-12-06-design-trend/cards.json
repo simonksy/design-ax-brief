@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "issue": "AI가 그리면 다 닮아 간다",
+    "date": "2026.12.06",
+    "section": "DESIGN",
+    "accent": "#0070f3",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(Hyperbaroque 12.01→11.30, UXC 두 편 12.02→12.01(RSS pubDate), Monotype 12.06→12.05). 수치 483장·61장·Material 3 Expressive 0장, Claude PuOr·Grok RdBu·5단계, Inkwell Formal·Chancery, 인용 두 개 원문 확인. 사진은 네이티브 앱 연구 한 장만 남기고 나머지는 quote/stat.",
+    "sources": [
+      "Creative Bloq — What is Hyperbaroque, the 'AI slop' trend that might actually be art? (2026.11.30)",
+      "UX Collective — Do AI models design apps that look native? (2026.12.01)",
+      "UX Collective — When GenAIs color brew for color deficiency (2026.12.01)",
+      "Creative Bloq — How AI sparked an unlikely resurgence of handwriting fonts (2026.12.05)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 디자인 · 11.30~12.05",
+      "thread": [
+        {
+          "d": "11.30",
+          "t": "과잉 밈",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.01",
+          "t": "낡은 앱",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.01",
+          "t": "같은 팔레트",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        },
+        {
+          "d": "12.05",
+          "t": "손글씨",
+          "c": "#0070f3",
+          "s": "DESIGN"
+        }
+      ],
+      "thread_note": "AI 결과물이 익숙한 기본값으로 모이자, 사람 손의 흔적이 다시 값이 된다",
+      "eyebrow": "흐름 · 디자인",
+      "headline": "AI가 그리면\n다 닮아 간다",
+      "body": "한 건씩 보면 밈, 실험, 인터뷰다. 꿰어 보면 AI 결과물은 낡은 기본값으로 모이고, 반발은 손맛으로 향한다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "quote",
+      "eyebrow": "2026.11.30",
+      "headline": "slop을 과잉으로\n비틀다",
+      "body": "X에서 번진 Hyperbaroque. 네온, 한자 레터링, 과장된 장식으로 AI slop을 극단까지 밀어붙인 맥시멀리즘이다.",
+      "foot": "2026.11.30",
+      "_src": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
+      "_id": "hyperbaroque-ai-aesthetic",
+      "quote": "Hyperbaroque는 예술 운동보다\n항의로 봐야 한다.\nslop 콘텐츠에 날리는 가운뎃손가락이다.",
+      "quote_by": "Natalie Fear · Creative Bloq 기자"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.01",
+      "headline": "AI가 그린 앱은\n몇 년 전 모습",
+      "body": "여섯 모델이 그린 앱 화면 483장. Android 61장 중 Material 3 Expressive는 0장, 모습은 2021년이었다.",
+      "foot": "2026.12.01",
+      "_src": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a",
+      "_id": "ai-native-app-look-study",
+      "media": "pipeline/media/ai-native-app-look-study.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "색각 안전 팔레트,\n답은 옛 표준",
+      "body": "Claude와 Grok에 색각 이상에도 구분되는 5단계 팔레트를 물었다. 고른 색은 달랐지만 둘 다 ColorBrewer를 따랐다.",
+      "foot": "2026.12.01",
+      "_src": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6",
+      "_id": "genai-colorbrewer-palettes",
+      "stat_top": "Claude · Grok",
+      "stat_arrow": "다른 배색, 같은 출처",
+      "stat_bottom": "ColorBrewer",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "quote",
+      "eyebrow": "2026.12.05",
+      "headline": "획일화의 반대편,\n손글씨 폰트",
+      "body": "Monotype이 Inkwell 서체 패밀리를 넓혔다. 새 Formal·Chancery는 대체 글자로 손글씨의 변화를 담았다.",
+      "foot": "2026.12.05",
+      "_src": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+      "_id": "monotype-handwritten-fonts-ai",
+      "quote": "모든 걸 안전하게 만들면\n모든 게 똑같아 보이기 시작한다.",
+      "quote_by": "Jordan Bell · Monotype 시니어 타입 디자이너"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

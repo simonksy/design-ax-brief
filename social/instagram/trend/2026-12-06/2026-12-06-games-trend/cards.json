@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "issue": "넘치는 AI 게임, 거르는 법을 찾다",
+    "date": "2026.12.06",
+    "section": "GAMES",
+    "accent": "#2ec5c5",
+    "note": "원문 5건 대조: 날짜를 원문 게재일로 고침(Game Developer 12.02→12.01, GamesRadar 12.03→12.02, AUTOMATON 12.04→12.03, Kotaku 12.06→12.02, Game*Spark 12.06→12.04)·시간순 정렬. Valve 블로그는 AI를 직접 지목하지 않음(Game Developer 해석)을 반영. 수치 2,217·12,573·83%(11,127개 중 동접 10명 초과 1,925개), 'no bulk generated AI slop pages'·AI 공개 의무, 호리다시 필터 항목, Games without AI 공식 사이트 문구 확인. 사진은 호리다시 한 장만 쓰고 나머지는 stat/quote.",
+    "sources": [
+      "Game Developer — Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games (2026.12.01)",
+      "GamesRadar+ — Itch.io announces its own Steam Next Fest, but games made with AI aren't entirely banned despite user feedback (2026.12.02)",
+      "Kotaku — Steam's AI Slop Problem Is Up 500 Percent, Even If Nobody's Playing (2026.12.02)",
+      "AUTOMATON — 「AI利用有無」でフィルタリングできるゲーム検索サイト「ホリダシ」が無料公開 (2026.12.03)",
+      "Game*Spark — 「“生成AIを使わない”インディーゲームショーケース」の運営が生成AIを多用？ (2026.12.04)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 게임 · 12.01~12.04",
+      "thread": [
+        {
+          "d": "12.01",
+          "t": "축제 취소",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.02",
+          "t": "공개 의무",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.02",
+          "t": "83% 외면",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.03",
+          "t": "AI 필터",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.04",
+          "t": "주최자 의혹",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        }
+      ],
+      "thread_note": "AI 게임이 넘치자, 무엇을 어떻게 거를지가 쟁점이 됐다",
+      "eyebrow": "흐름 · 게임",
+      "headline": "넘치는 AI 게임,\n거르는 법을 찾다",
+      "body": "한 건씩 보면 행사 취소, 검색 사이트 하나다. 나흘을 꿰면 플랫폼·개발자·주최자가 저마다 거를 기준을 찾고 있다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "Steam, 데모 축제를\n멈추다",
+      "body": "신청작이 폭증했고 상당수는 생성 AI로 급히 만든 것이었다. Valve는 2월 Next Fest를 취소하고 심사를 손본다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+      "_id": "valve-nextfest-cancel-feb27",
+      "stat_top": "2월 Next Fest",
+      "stat_arrow": "신청작 폭증에",
+      "stat_bottom": "취소",
+      "stat_strike": true
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.12.02",
+      "headline": "Itch.io, 금지 대신\n공개를 택하다",
+      "body": "Valve가 비운 2월에 Itch.io가 대체 축제를 연다. AI 게임은 막지 않되 모든 페이지에 AI 사용 공개를 의무화했다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
+      "_id": "itchio-demo-fest-ai-rules",
+      "quote": "AI로 대량 생성한\n허접한 페이지는\n받지 않는다",
+      "quote_by": "Itch.io 축제 공지"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "AI 공개작은 늘고\n플레이어는 없다",
+      "body": "Steam AI 공개작은 2024년 2,217개에서 올해 12,573개. 지난달 출시작(데모·DLC 포함) 83%는 동접 10명 미만.",
+      "foot": "2026.12.02",
+      "_src": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
+      "_id": "steam-ai-disclosure-surge",
+      "stat_top": "2,217개",
+      "stat_arrow": "Steam AI 공개작 · 2024년 → 올해",
+      "stat_bottom": "12,573개",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "AI 쓴 게임을\n빼고 찾는 사이트",
+      "body": "인디 개발자가 만든 무료 검색 사이트 호리다시. 개발자 신고를 바탕으로 AI 이미지·음악·번역 사용작을 거르거나 통째로 뺀다.",
+      "foot": "2026.12.03",
+      "_src": "https://automaton-media.com/articles/newsjp/20261203-482433/",
+      "_id": "horidashi-ai-filter-search",
+      "media": "pipeline/media/horidashi-ai-filter-search.jpg"
+    },
+    {
+      "n": 6,
+      "kind": "quote",
+      "eyebrow": "2026.12.04",
+      "headline": "AI 금지 전시회,\n주최 측은 AI를?",
+      "body": "생성 AI를 안 쓴 게임만 받는 쇼케이스. 운영 측 X 계정이 생성 AI 이미지를 썼다는 지적이 나왔고, 그 이미지는 지워졌다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.gamespark.jp/article/2026/12/04/175683.html",
+      "_id": "gamespark-noai-showcase-organiser",
+      "quote": "코드를 AI가 썼는지\n확실히 알 방법은 없다",
+      "quote_by": "Games without AI 공식 사이트"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
