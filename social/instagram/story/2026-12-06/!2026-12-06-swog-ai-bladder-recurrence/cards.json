@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "issue": "AI 병리 점수, 3상 시험서 방광암 재발 위험 갈랐다",
+    "date": "2026.12.04",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "OncLive 기사(OncLive Staff, 2026.12.04 게재 — 페이지 표기 December 4, 2026, JSON-LD datePublished 2026-12-05T00:33Z = 미 동부 12.04 저녁) 원문 대조. 수치는 모두 기사가 전한 SUO 제27회 연례회의 late-breaking 발표(Mary Elizabeth Westerman, 노스캐롤라이나대) 기준: 바이오마커 코호트 676명(S1602 적격 984명 중 치료 전 H&E 이미지 평가 가능자), CHAI 상승 122명 vs 비상승 554명, HR 1.60(95% CI 1.13-2.27, P=.01), 추적 중앙값 56.6개월, 3년 HG-RFS 68% vs 77%. 연속 점수 0→1 HR 2.67, 0.1 오를 때마다 HR 1.10, 치료군 간 차이 없음(교호작용 P=.46). 이미지만 쓴 점수(다발성 제외)도 HR 2.63으로 비슷. 병기 일치 575명 민감도 분석 66% vs 80%(HR 1.89). Valar Labs가 결과를 모른 채 채점, SWOG 통계센터 사전 계획, 나이·성별·병기·치료군 보정. BCG 후 35~40% 재발·지침 권고 바이오마커 없음은 Westerman 발언으로 귀속(직접 인용문이 아니라서 quote 카드는 쓰지 않음). Valar Labs 보도자료(Business Wire/UroToday, 2026.12)는 '사전 정의한 1차 목표 충족'과 12.04 샌디에이고 발표만 확인 — 본문 수치는 없음, 원 초록은 접근 불가. 정정: 초안 날짜 12.06 → 기사 게재일 12.04. 초안 썸네일(pipeline/media/swog-ai-bladder-recurrence.png)은 OncLive 로고·'ARTICLE SUO' 띠가 박힌 매체 제작 이미지라 쓰지 않고 전 장 stat(외부 미디어 없음).",
+    "sources": [
+      "OncLive — AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC (2026.12.04)",
+      "Valar Labs — Vesta Bladder AI Biomarker Validated with SWOG S1602 Phase III Clinical Trial Data (보도자료, 2026.12)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "점수 보통 77%",
+      "stat_arrow": "3년간 고등급 재발이 없던 비율",
+      "stat_bottom": "점수 높음 68%",
+      "stat_strike": false,
+      "eyebrow": "AI × 의료 · 2026.12.04",
+      "headline": "AI, 방광암 재발 짚다",
+      "body": "3상 SWOG S1602 환자 676명의 치료 전 병리 슬라이드를 AI가 읽었다. 점수가 높은 쪽이 더 빨리 재발했다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "stat",
+      "stat_top": "BCG 치료를 받아도",
+      "stat_arrow": "다시 재발하는 환자",
+      "stat_bottom": "35~40%",
+      "stat_strike": false,
+      "eyebrow": "왜 필요한가",
+      "headline": "재발 예측 수단이 없다",
+      "body": "발표자 웨스터먼(노스캐롤라이나대)은 이 단계에서 지침이 권하는 재발 예측 바이오마커가 아직 없다고 짚었다.",
+      "foot": "2026.12.04",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "H&E 슬라이드",
+      "stat_arrow": "파운데이션 모델이 조직 형태를 측정",
+      "stat_bottom": "재발 점수 0~1",
+      "stat_strike": false,
+      "eyebrow": "무엇을 읽나",
+      "headline": "늘 만드는 슬라이드로",
+      "body": "진료 때 흔히 만드는 염색 슬라이드다. Valar Labs가 결과를 모른 채 채점했고, 분석은 SWOG가 미리 정한 계획대로 했다.",
+      "foot": "2026.12.04",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "점수 보통 554명",
+      "stat_arrow": "고등급 재발 위험비",
+      "stat_bottom": "높음 122명 1.60",
+      "stat_strike": false,
+      "eyebrow": "얼마나 차이 나나",
+      "headline": "나이·병기 빼도 남았다",
+      "body": "나이·성별·병기·치료군을 보정해도 그대로였다. 다발성 정보 없이 이미지만 쓴 점수도 비슷한 결과를 냈다.",
+      "foot": "2026.12.04",
+      "n": 4
+    },
+    {
+      "kind": "stat",
+      "stat_top": "점수 보통 80%",
+      "stat_arrow": "병기가 맞는 슬라이드 575명만 보면",
+      "stat_bottom": "점수 높음 66%",
+      "stat_strike": false,
+      "eyebrow": "그래서 다음은",
+      "headline": "치료 고르는 시험으로",
+      "body": "가장 높은 병기 조직을 고르면 격차가 더 컸다. 연구진은 점수로 치료를 정하는 전향 시험을 해 볼 근거라고 봤다.",
+      "foot": "2026.12.04",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
