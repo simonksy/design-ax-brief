@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "issue": "ATLAS 신경망, 50년 전 예언된 '인스턴톤' 첫 단서",
+    "date": "2026.12.04",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "Live Science(Andrey Feldman, datePublished 2026-12-04T18:14Z) 원문을 ATLAS 공식 Physics Briefing 'Catching the vacuum in the act with the ATLAS Experiment'(atlas.cern, 2026.11.27)과 논문 arXiv:2611.22092(v1 2026.11.17, v2 2026.12.01, PRL 투고·동료 심사 전, 1.6 nb⁻¹, 13 TeV)으로 대조. 확인: 2015년 저강도 운전 데이터, 신경망이 트랙 특징 다섯 가지로 충돌 점수(Live Science), 가장 민감한 구간 관측 32,789건 중 평범한 충돌 28,800건·가능한 인스턴톤 신호 약 3,900건(ATLAS; Live Science는 '약 4,000건 더'), 관측 유의도 3.5σ(우연이면 약 4,300번에 1번, 발견 기준 5σ는 약 350만분의 1 — Live Science 설명), 맞춘 신호율은 이론 기준치의 2.3±0.6배(실험 오차만), 이론 예측 자체가 크게 불확실(ATLAS '수십~수백 배 범위', Live Science '위아래 약 20배'), 't Hooft 1976 → '50년'. Schott(본대학교, ATLAS) 인용 두 개는 Live Science 이메일 인터뷰 번역. 정정: 초안 날짜 12.07 → 기사 게재일 12.04, 잘린 헤드라인·기계 발췌 본문 전부 다시 씀. 미디어: 초안 썸네일(pipeline/media/atlas-qcd-instantons.jpg)은 Live Science CDN에서 받은 CERN/Maximilien Brice의 ATLAS 내부 검출기 사진으로, 기사와 직접 관계없는 장면이고 매체 가공본이라 버림. 대신 ATLAS 공식 브리핑의 배너 이벤트 디스플레이(인스턴톤 후보 충돌, 트랙 12개; ATLAS 이용 조건: 교육·정보 목적 사용 가능, 'ATLAS Experiment © CERN' 표기)를 왼쪽 3D 뷰만 잘라 Run/Event 문구 없이 표지에 한 번 씀. 나머지는 stat·quote.",
+    "sources": [
+      "Live Science — CERN physicists glimpse first evidence of 'instantons' — bizarre 'quantum tunneling' events predicted 50 years ago (2026.12.04)",
+      "ATLAS Collaboration — Catching the vacuum in the act with the ATLAS Experiment (2026.11.27)",
+      "ATLAS Collaboration — Search for the low-mass isotropic signature of QCD instantons in pp collisions at √s = 13 TeV, arXiv:2611.22092 (2026.11.17)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "cover",
+      "eyebrow": "AI × 과학 · 2026.12.04",
+      "headline": "진공이 터널을 지났나",
+      "body": "CERN ATLAS가 신경망으로 충돌 데이터를 뒤져, 50년 전 예언된 '인스턴톤'의 첫 단서를 잡았다.",
+      "foot": "밀어서 보기 →",
+      "media": "src/atlas-instanton-event.jpg",
+      "n": 1
+    },
+    {
+      "kind": "quote",
+      "quote": "인스턴톤은 장이 양자 터널링으로\n장벽을 통과하는 방식을 설명한다.",
+      "quote_by": "Matthias Schott · 본대학교, ATLAS",
+      "eyebrow": "인스턴톤이 뭔가",
+      "headline": "입자 아닌 한순간",
+      "body": "진공 속 힘의 장은 장벽으로 나뉜 여러 배열을 오간다. 그 장벽을 뚫는 찰나의 사건이 인스턴톤이다.",
+      "foot": "2026.12.04",
+      "n": 2
+    },
+    {
+      "kind": "quote",
+      "quote": "하전 입자 궤적과 신경망으로\n평범한 충돌 속 그 패턴을 골라냈다.",
+      "quote_by": "Matthias Schott · 본대학교, ATLAS",
+      "eyebrow": "어떻게 찾았나",
+      "headline": "둥근 불꽃을 고른 AI",
+      "body": "인스턴톤은 입자를 사방으로 고르게 뿜는다. 신경망이 2015년 충돌마다 궤적 특징 다섯 개로 점수를 매겼다.",
+      "foot": "2026.12.04",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "예상 28,800건",
+      "stat_arrow": "인스턴톤이 가장 잘 보일 구간",
+      "stat_bottom": "관측 32,789건",
+      "stat_strike": false,
+      "eyebrow": "무엇이 나왔나",
+      "headline": "예상 넘은 3,900건",
+      "body": "평범한 충돌 몫을 빼면 약 3,900건이 남는다. 모형이 평범한 충돌을 덜 잡았을 가능성도 아직 열려 있다.",
+      "foot": "2026.12.04",
+      "n": 4
+    },
+    {
+      "kind": "stat",
+      "stat_top": "지금 3.5σ",
+      "stat_arrow": "'발견'이라 부르려면",
+      "stat_bottom": "5σ 필요",
+      "stat_strike": false,
+      "eyebrow": "발견인가",
+      "headline": "아직은 단서",
+      "body": "확인되면 진공의 '뒤틀림'을 처음 실험으로 보는 셈이다. 다만 동료 심사 전, 답은 더 많은 데이터가 낸다.",
+      "foot": "2026.12.04",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
