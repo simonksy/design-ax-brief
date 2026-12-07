@@ -14102,6 +14102,119 @@
           "x": "One paper builds an infinite family of spaces, proves each can be mapped onto a standard 4D sphere, then uses Khovanov homology to show they are not ordinary spheres. Stanford’s Ciprian Manolescu says he is “excited” by the new ideas. Nature has learned that Levent Alpöge, a mathematician at Anthropic, obtained similar results but opted not to post them online."
         }
       ]
+    },
+    "science/aidsa-droplet-surface-tension": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "University of Hawaiʻi at Mānoa researchers developed AI-driven drop shape analysis (AiDSA), a tool that estimates a liquid's surface tension directly from a photo of a droplet."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+          "cap": "UH Mānoa researchers use AI to measure the surface tension of droplets 100 times faster. Credit: Herbert Goetsch/Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "The model was trained on hundreds of thousands of computer-generated droplet shapes based on surface-tension physics. In tests it processed images in 0.24 milliseconds each in GPU batches, more than 100 times faster than conventional analysis, with closely matching results."
+        },
+        {
+          "t": "p",
+          "x": "The team, led by Yi Zuo, says the speed could enable real-time, self-adjusting experiments. The work, by Elliot Tseng et al., appears in the Journal of Colloid and Interface Science (DOI: 10.1016/j.jcis.2026.142085)."
+        }
+      ]
+    },
+    "science/chatgpt-tone-trust-nau": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Northern Arizona University researchers Zhan Xu and Hao Guo studied how ChatGPT responds to people asking about sleep problems. Participants framed their issue as anxiety, as a request for practical fixes, or as both."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+          "cap": "Credit: SHVETS production from Pexels"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT adjusted its emotional tone to match: more anxiety-related language for distressed users, and more positive, supportive language for those seeking solutions. But these tonal shifts did not reliably change how participants rated the chatbot's emotional understanding, credibility, trust or willingness to use it again."
+        },
+        {
+          "t": "p",
+          "x": "The authors distinguish between the supportive language an AI produces (\"cue production\") and whether users' judgments reflect it (\"evaluative uptake\"). The study used only short, two-turn exchanges. \"Sounding supportive and earning someone's trust are not necessarily the same thing,\" Xu says. The paper appears in Information, Communication & Society."
+        }
+      ]
+    },
+    "science/pose3d-social-scene-nmi": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Wenshuo Qin (University of Washington) and Leyla Isik (Johns Hopkins University) hypothesized that 3D pose information explains human social judgements and is largely absent from most vision deep neural networks (DNNs)."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+          "cap": "3D body joints extracted from short video clips are compared with embeddings from over 350 vision DNNs."
+        },
+        {
+          "t": "p",
+          "x": "Using a pose and depth estimation pipeline, they extracted 3D body joint positions from short video clips. The body joints predicted human social judgements better than most of more than 350 vision DNNs. A compact feature set describing the 3D position and direction of people captured nearly all of that performance, whereas its 2D counterpart did not."
+        },
+        {
+          "t": "p",
+          "x": "These minimal 3D features also predicted how well DNNs aligned with human judgements and significantly improved their performance. A behavioural experiment with controlled, synthetic videos provided causal evidence that the features shape human social judgements."
+        }
+      ]
+    },
+    "science/rheed-vision-epitaxy-sciadv": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "University of Maryland, University of Tokyo and NIST researchers demonstrate real-time closed-loop autonomous navigation of a multidimensional synthesis parameter space for fabricating phase-pure epitaxial films of a metastable functional oxide using pulsed laser deposition (PLD)."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+          "cap": "Multiple films are deposited sequentially by PLD on separated areas of a single substrate; in situ RHEED and computer vision algorithms monitor and analyze the growth."
+        },
+        {
+          "t": "p",
+          "x": "A Cascade Mask R-CNN pipeline analyzes RHEED electron-diffraction images frame by frame, detecting diffraction spots and streaks, and feeds Bayesian optimization of the growth recipe. Focusing on hexagonal TbFeO3, the workflow built a good surrogate model with just four depositions beyond its five initial points and converged at 1.33 Pa, 831°C and 10 Hz after 27 iterations."
+        },
+        {
+          "t": "p",
+          "x": "Each growth iteration took 5 to 20 min. The authors say the workflow can be extended to other epitaxial thin-film platforms, opening the door to self-driving atomic-level materials design and autonomous semiconductor manufacturing."
+        }
+      ]
+    },
+    "science/atlas-qcd-instantons": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Physicists working at the Large Hadron Collider (LHC) may have caught the first hint of instantons, quantum events predicted about 50 years ago. An instanton is not a particle; it's a fleeting burst of activity in the field of the strong nuclear force. If one occurs during a particle collision, it should leave behind a distinctive, round spray of particles."
+        },
+        {
+          "t": "p",
+          "x": "\"An instanton describes how a field can pass through that barrier by quantum tunneling,\" said Matthias Schott of the University of Bonn, a member of the ATLAS collaboration. The study, posted to arXiv Nov. 17 and not yet peer-reviewed, analyzed proton collisions recorded in 2015."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+          "cap": "A visualization of a candidate instanton event, consisting of 12 reconstructed charged-particle tracks."
+        },
+        {
+          "t": "p",
+          "x": "\"We used the tracks left by charged particles and a neural network to help pick out that pattern from ordinary collisions,\" Schott said. The neural network, trained on computer simulations, rated each collision on five features of its tracks. The team counted 32,789 collisions, roughly 4,000 more than its estimate for ordinary collisions alone — an excess of 3.5 sigma, short of the 5 sigma needed for a discovery."
+        },
+        {
+          "t": "p",
+          "x": "\"It's a hint of QCD instantons, but we are still careful with the interpretation,\" Schott said. Ordinary collisions can produce very similar sprays; more data and better models will test what caused the excess."
+        }
+      ]
     }
   }
 }

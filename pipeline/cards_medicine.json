@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "medicine",
   "cards": [
     {
-      "id": "mda-leukolens-apl",
+      "id": "hcv-ehr-screening-ml",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "MD Anderson AI\n혈액 도말로 APL 포착",
-      "body": "MDA-LeukoLens는 113,236개 이미지로 배워 317건에서 검증됐다.",
-      "mini_headline": "혈액 도말에서 APL 찾는 AI",
+      "headline": "머신러닝이 찾아낸\n숨은 C형 간염",
+      "body": "EHR-based 알고리즘이 미진단 C형 간염 환자를 찾아 표적 검사를 돕는다.",
+      "mini_headline": "ML이 찾은 숨은 C형 간염",
       "tool": "Medicine",
-      "source": "npj Precision Oncology",
-      "url": "https://www.nature.com/articles/s41698-026-01766-7",
+      "source": "npj Digital Medicine",
+      "url": "https://www.nature.com/articles/s41746-026-03512-6",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,125 +19,149 @@
         "blocks": [
           {
             "t": "p",
-            "x": "급성 전골수구성 백혈병(APL)은 제때 진단하면 완치 가능성이 높지만, 늦게 발견하면 생명을 위협하는 응고병증과 조기 사망으로 이어지기도 한다. MD Anderson 연구진은 말초혈액 도말 이미지와 검사 데이터로 비정상 전골수구(AP)를 빠르게 찾아 후속 세포형태 평가를 돕는 인공지능(AI) 말초혈액 분석 플랫폼 MDA-LeukoLens를 개발했다."
+            "x": "HCV 감염자 상당수는 아직 진단을 받지 못했다. University of Florida(플로리다대) 연구진이 응급실(ED)/입원 환경과 외래 환경에서 미진단 HCV 감염을 찾아내는 머신러닝(ML) 알고리즘, 곧 EHR-based(EHR 기반) 알고리즘을 개발해 검증했다."
           },
           {
             "t": "p",
-            "x": "시스템은 딥러닝 형태 평가에 임상·검사 지표를 결합했고 전문가가 주석을 단 단일세포 이미지 113,236개로 만들어졌다. 검증에는 여섯 개 기관의 317건과, 새로 APL 진단을 받은 환자 34명으로 꾸린 모의 임상 배치 코호트가 쓰였다."
+            "x": "연구진은 2016년 1월부터 2023년 7월까지의 OneFlorida+ all-payer(전체 지불자) 전자의무기록 데이터베이스에서 성인 356,095명을 모델링에 넣었다. ED/입원 환경이 74,500명(HCV-positive 비율: 7.31%), 외래 환경이 281,595명(HCV-positive 비율: 1.41%)이다. 예측 변수는 검사 전 6개월간의 개인 수준 변수 275개와 지역 수준 변수 57개였다."
           },
           {
             "t": "p",
-            "x": "MDA-LeukoLens는 혈중 APs 검출 민감도가 높았고, 형태학적 특징과 검사 특징을 함께 넣자 진단 성능이 더 올라갔다. 저자들은 AI 보조(AI-assisted) 말초혈액 분석이 다양한 임상 환경에서 APL을 더 일찍 잡아내는 빠르고 최소 침습적이며 확장 가능한 접근법이라는 점을 이번 결과가 뒷받침한다고 말한다."
+            "x": "네 가지 ML 알고리즘 가운데 판별력은 그래디언트 부스팅 머신(GBM)이 두 코호트 모두에서 가장 높았다(C-statistic: ED/입원 0.931, 외래 0.897). 위험도 상위 세 개 십분위 안에 ED/입원 코호트 HCV 환자의 91.47%, 외래 코호트의 88.34%가 들어왔다."
+          },
+          {
+            "t": "p",
+            "x": "UF Health 데이터(2023년 8월–2026년 7월, n = 96,554)로 시간적 검증을 해 보니 두 환경 모두 판별력이 수용 가능한 수준(C-statistics >0.75)이었고, 현지 데이터로 재학습하자 더 올라갔다(>0.8). 이 모델을 임상 워크플로에 붙이면 표적 HCV 선별검사로 미진단 감염을 더 많이 찾아낼 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "MD Anderson AI spots APL\nin peripheral blood smears",
-          "body": "MDA-LeukoLens, trained on 113,236 single-cell images, was validated on 317 cases from six institutions.",
-          "mini_headline": "AI spots APL in blood smears",
+          "headline": "Machine learning flags hidden\nhepatitis C in health records",
+          "body": "EHR-based algorithms flag patients likely to have undiagnosed hepatitis C so hospitals can target testing.",
+          "mini_headline": "ML finds hidden hepatitis C",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Acute promyelocytic leukemia (APL) is highly curable when diagnosed promptly, but delayed recognition can lead to life-threatening coagulopathy and early mortality. MD Anderson researchers developed MDA-LeukoLens, an artificial intelligence (AI)-enhanced peripheral blood analysis platform for rapid abnormal promyelocyte (AP) detection and follow-up cytomorphologic assessment using peripheral blood smear images and laboratory data."
+                "x": "A substantial proportion of people with HCV infection remain undiagnosed. Researchers at the University of Florida developed and validated machine learning (ML)-based algorithms to identify undiagnosed HCV infection specifically in emergency department (ED)/inpatient and outpatient settings."
               },
               {
                 "t": "p",
-                "x": "The system integrates deep-learning-based morphologic assessment with clinical and laboratory parameters and was developed using 113,236 expert-annotated single-cell images. Validation included 317 cases from six institutions and a simulated clinical deployment cohort of 34 newly diagnosed APL patients."
+                "x": "Using the OneFlorida+ all-payer electronic health records database from January 2016 to July 2023, the modeling included 356,095 adults: 74,500 in ED/inpatient (HCV-positive rate: 7.31%) and 281,595 in outpatient (HCV-positive rate: 1.41%) settings, with 275 individual-level and 57 regional-level predictors from the 6 months prior to testing."
               },
               {
                 "t": "p",
-                "x": "MDA-LeukoLens demonstrated high sensitivity for detecting circulating APs, and integration of morphologic and laboratory features further improved diagnostic performance. The authors say the findings support AI-assisted peripheral blood analysis as a rapid, minimally invasive, and scalable approach to accelerate APL recognition across diverse clinical settings."
+                "x": "Among four ML algorithms evaluated, the gradient boosting machine (GBM) achieved the highest discrimination in both cohorts (C-statistic: ED/inpatient, 0.931; outpatient, 0.897). Among patients with HCV, 91.47% in the ED/inpatient cohort and 88.34% in the outpatient cohort were captured within the top three risk deciles."
+              },
+              {
+                "t": "p",
+                "x": "Temporal validation in UF Health data (August 2023–July 2026; n = 96,554) showed acceptable discrimination (C-statistics >0.75), improving after local model retraining (>0.8) in both settings. Integrating this model into clinical workflows may improve targeted HCV screening and detection of undiagnosed infections."
               }
             ]
           }
         },
         "ko": {
-          "headline": "MD Anderson AI\n혈액 도말로 APL 포착",
-          "body": "MDA-LeukoLens는 113,236개 이미지로 배워 317건에서 검증됐다.",
-          "mini_headline": "혈액 도말에서 APL 찾는 AI",
+          "headline": "머신러닝이 찾아낸\n숨은 C형 간염",
+          "body": "EHR-based 알고리즘이 미진단 C형 간염 환자를 찾아 표적 검사를 돕는다.",
+          "mini_headline": "ML이 찾은 숨은 C형 간염",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "급성 전골수구성 백혈병(APL)은 제때 진단하면 완치 가능성이 높지만, 늦게 발견하면 생명을 위협하는 응고병증과 조기 사망으로 이어지기도 한다. MD Anderson 연구진은 말초혈액 도말 이미지와 검사 데이터로 비정상 전골수구(AP)를 빠르게 찾아 후속 세포형태 평가를 돕는 인공지능(AI) 말초혈액 분석 플랫폼 MDA-LeukoLens를 개발했다."
+                "x": "HCV 감염자 상당수는 아직 진단을 받지 못했다. University of Florida(플로리다대) 연구진이 응급실(ED)/입원 환경과 외래 환경에서 미진단 HCV 감염을 찾아내는 머신러닝(ML) 알고리즘, 곧 EHR-based(EHR 기반) 알고리즘을 개발해 검증했다."
               },
               {
                 "t": "p",
-                "x": "시스템은 딥러닝 형태 평가에 임상·검사 지표를 결합했고 전문가가 주석을 단 단일세포 이미지 113,236개로 만들어졌다. 검증에는 여섯 개 기관의 317건과, 새로 APL 진단을 받은 환자 34명으로 꾸린 모의 임상 배치 코호트가 쓰였다."
+                "x": "연구진은 2016년 1월부터 2023년 7월까지의 OneFlorida+ all-payer(전체 지불자) 전자의무기록 데이터베이스에서 성인 356,095명을 모델링에 넣었다. ED/입원 환경이 74,500명(HCV-positive 비율: 7.31%), 외래 환경이 281,595명(HCV-positive 비율: 1.41%)이다. 예측 변수는 검사 전 6개월간의 개인 수준 변수 275개와 지역 수준 변수 57개였다."
               },
               {
                 "t": "p",
-                "x": "MDA-LeukoLens는 혈중 APs 검출 민감도가 높았고, 형태학적 특징과 검사 특징을 함께 넣자 진단 성능이 더 올라갔다. 저자들은 AI 보조(AI-assisted) 말초혈액 분석이 다양한 임상 환경에서 APL을 더 일찍 잡아내는 빠르고 최소 침습적이며 확장 가능한 접근법이라는 점을 이번 결과가 뒷받침한다고 말한다."
+                "x": "네 가지 ML 알고리즘 가운데 판별력은 그래디언트 부스팅 머신(GBM)이 두 코호트 모두에서 가장 높았다(C-statistic: ED/입원 0.931, 외래 0.897). 위험도 상위 세 개 십분위 안에 ED/입원 코호트 HCV 환자의 91.47%, 외래 코호트의 88.34%가 들어왔다."
+              },
+              {
+                "t": "p",
+                "x": "UF Health 데이터(2023년 8월–2026년 7월, n = 96,554)로 시간적 검증을 해 보니 두 환경 모두 판별력이 수용 가능한 수준(C-statistics >0.75)이었고, 현지 데이터로 재학습하자 더 올라갔다(>0.8). 이 모델을 임상 워크플로에 붙이면 표적 HCV 선별검사로 미진단 감염을 더 많이 찾아낼 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MD AndersonのAI\n末梢血塗抹でAPLを検出",
-          "body": "MDA-LeukoLensは113,236枚の画像で学習し、六施設の317例で検証された。",
-          "mini_headline": "血液塗抹でAPLを見つけるAI",
+          "headline": "機械学習が見つける\n隠れたC型肝炎",
+          "body": "EHR-basedのアルゴリズムが未診断のC型肝炎患者を特定し、病院の重点検査を支える。",
+          "mini_headline": "MLが隠れたC型肝炎を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "急性前骨髄球性白血病（APL）は迅速に診断されれば治癒の見込みが高いが、認識が遅れると命に関わる凝固障害や早期死亡につながりうる。MD Andersonの研究チームは、末梢血塗抹画像と検査データを用いて異常前骨髄球（AP）を迅速に検出し、その後の細胞形態評価を行う人工知能（AI）強化型の末梢血解析プラットフォーム「MDA-LeukoLens」を開発した。"
+                "x": "HCV感染者のかなりの割合が未診断のままである。University of Florida(フロリダ大学)の研究チームは、救急部門(ED)/入院および外来の各環境で未診断のHCV感染を特定するため、機械学習(ML)ベースのアルゴリズム、すなわちEHR-based(EHRベース)のアルゴリズムを開発・検証した。"
               },
               {
                 "t": "p",
-                "x": "このシステムは深層学習に基づく形態評価と臨床・検査パラメータを統合したもので、専門家が注釈を付けた113,236枚の単一細胞画像を用いて開発された。検証には六つの施設の317例と、新たにAPLと診断された患者34人による模擬臨床導入コホートが含まれた。"
+                "x": "2016年1月から2023年7月までのOneFlorida+ all-payer(全支払者)電子健康記録データベースを用い、モデル構築には成人356,095人を含めた。内訳はED/入院74,500人(HCV-positive率: 7.31%)、外来281,595人(HCV-positive率: 1.41%)で、検査前6カ月間の個人レベル予測因子275個と地域レベル予測因子57個を使った。"
               },
               {
                 "t": "p",
-                "x": "MDA-LeukoLensは循環血中のAPsの検出で高い感度を示し、形態と検査の特徴を統合すると診断性能はさらに向上した。著者らは、この結果がAI支援（AI-assisted）の末梢血解析を、多様な臨床現場でAPLの認識を早める迅速・低侵襲かつ拡張性の高い手法として支持するものだとしている。"
+                "x": "評価した四つのMLアルゴリズムのうち、勾配ブースティングマシン(GBM)が両コホートで最も高い識別能を示した(C-statistic: ED/入院0.931、外来0.897)。HCV患者のうち、ED/入院コホートの91.47%、外来コホートの88.34%がリスク上位三つの十分位に含まれた。"
+              },
+              {
+                "t": "p",
+                "x": "UF Healthのデータ(2023年8月–2026年7月、n = 96,554)による時間的検証では、両環境で許容できる識別能(C-statistics >0.75)を示し、ローカルでモデルを再学習すると向上した(>0.8)。このモデルを臨床ワークフローに組み込めば、的を絞ったHCVスクリーニングと未診断感染の発見を改善できる可能性がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MD Anderson AI\n在外周血涂片中识别APL",
-          "body": "MDA-LeukoLens用113,236张单细胞图像训练，在六家机构317例中验证。",
-          "mini_headline": "AI从血涂片识别APL",
+          "headline": "机器学习揪出\n病历中隐藏的丙肝",
+          "body": "EHR-based 算法可识别疑似未确诊丙肝患者，帮助医院开展针对性检测。",
+          "mini_headline": "ML 发现隐藏的丙肝",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "急性早幼粒细胞白血病（APL）若能及时诊断，治愈率很高，但识别延迟可能导致危及生命的凝血障碍和早期死亡。MD Anderson的研究人员开发了MDA-LeukoLens，这是一个人工智能（AI）增强的外周血分析平台，可利用外周血涂片图像和实验室数据快速检测异常早幼粒细胞（AP），并进行后续细胞形态学评估。"
+                "x": "相当一部分 HCV 感染者仍未得到诊断。University of Florida（佛罗里达大学）的研究人员开发并验证了基于机器学习（ML）的算法，即 EHR-based（基于 EHR）算法，专门用于在急诊科（ED）/住院和门诊环境中识别未确诊的 HCV 感染。"
               },
               {
                 "t": "p",
-                "x": "该系统将基于深度学习的形态学评估与临床及实验室参数相结合，开发时使用了113,236张经专家标注的单细胞图像。验证涵盖来自六家机构的317个病例，以及由34名新诊断APL患者组成的模拟临床部署队列。"
+                "x": "研究使用 2016 年 1 月至 2023 年 7 月的 OneFlorida+ all-payer（全支付方）电子健康记录数据库，建模纳入 356,095 名成人：ED/住院 74,500 人（HCV-positive 率：7.31%），门诊 281,595 人（HCV-positive 率：1.41%），并采用检测前 6 个月内的 275 个个体层面预测因子和 57 个区域层面预测因子。"
               },
               {
                 "t": "p",
-                "x": "MDA-LeukoLens在检测循环APs方面表现出高灵敏度，整合形态学与实验室特征后诊断性能进一步提升。作者表示，研究结果支持将AI辅助（AI-assisted）外周血分析作为一种快速、微创且可扩展的方法，在不同临床环境中加快APL的识别。"
+                "x": "在评估的四种 ML 算法中，梯度提升机（GBM）在两个队列中均取得最高区分度（C-statistic：ED/住院 0.931；门诊 0.897）。在 HCV 患者中，ED/住院队列的 91.47% 和门诊队列的 88.34% 落在风险最高的三个十分位内。"
+              },
+              {
+                "t": "p",
+                "x": "在 UF Health 数据（2023 年 8 月–2026 年 7 月；n = 96,554）中进行的时间验证显示，两种环境下的区分度均可接受（C-statistics >0.75），在本地重新训练模型后进一步提升（>0.8）。将该模型整合进临床工作流程，有望改善针对性 HCV 筛查和未确诊感染的发现。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una AI de MD Anderson detecta\nAPL en frotis de sangre",
-          "body": "MDA-LeukoLens, entrenado con 113,236 imágenes de células individuales, se validó con 317 casos de seis instituciones.",
-          "mini_headline": "Una AI detecta APL en frotis de sangre",
+          "headline": "Aprendizaje automático detecta\nhepatitis C oculta en registros",
+          "body": "Algoritmos EHR-based detectan pacientes con probable hepatitis C sin diagnosticar para focalizar las pruebas.",
+          "mini_headline": "El ML halla hepatitis C oculta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "La leucemia promielocítica aguda (APL) tiene una alta tasa de curación cuando se diagnostica a tiempo, pero un reconocimiento tardío puede provocar una coagulopatía potencialmente mortal y muerte temprana. Investigadores de MD Anderson desarrollaron MDA-LeukoLens, una plataforma de análisis de sangre periférica potenciada por inteligencia artificial (AI) para la detección rápida de promielocitos anómalos (AP) y la evaluación citomorfológica de seguimiento a partir de imágenes de frotis de sangre periférica y datos de laboratorio."
+                "x": "Una proporción considerable de las personas con infección por HCV sigue sin diagnóstico. Investigadores de la University of Florida desarrollaron y validaron algoritmos basados en aprendizaje automático (ML), es decir, algoritmos EHR-based (basados en la historia clínica electrónica), para identificar infecciones por HCV no diagnosticadas específicamente en los entornos de urgencias (ED)/hospitalización y de consulta externa."
               },
               {
                 "t": "p",
-                "x": "El sistema integra una evaluación morfológica basada en aprendizaje profundo con parámetros clínicos y de laboratorio, y se desarrolló con 113,236 imágenes de células individuales anotadas por expertos. La validación incluyó 317 casos de seis instituciones y una cohorte de despliegue clínico simulado de 34 pacientes con APL recién diagnosticada."
+                "x": "Con la base de datos de historias clínicas electrónicas all-payer (de todos los pagadores) OneFlorida+, de enero de 2016 a julio de 2023, el modelado incluyó a 356,095 adultos: 74,500 en ED/hospitalización (tasa HCV-positive: 7.31%) y 281,595 en consulta externa (tasa HCV-positive: 1.41%), con 275 predictores a nivel individual y 57 a nivel regional de los 6 meses previos a la prueba."
               },
               {
                 "t": "p",
-                "x": "MDA-LeukoLens mostró una alta sensibilidad para detectar APs circulantes, y la integración de rasgos morfológicos y de laboratorio mejoró aún más el rendimiento diagnóstico. Los autores afirman que los resultados respaldan el análisis de sangre periférica asistido por AI (AI-assisted) como un enfoque rápido, mínimamente invasivo y escalable para acelerar el reconocimiento de la APL en entornos clínicos diversos."
+                "x": "Entre los cuatro algoritmos de ML evaluados, la máquina de gradient boosting (GBM) logró la mayor discriminación en ambas cohortes (C-statistic: ED/hospitalización, 0.931; consulta externa, 0.897). Entre los pacientes con HCV, el 91.47% de la cohorte de ED/hospitalización y el 88.34% de la de consulta externa quedaron dentro de los tres deciles de mayor riesgo."
+              },
+              {
+                "t": "p",
+                "x": "La validación temporal con datos de UF Health (agosto de 2023–julio de 2026; n = 96,554) mostró una discriminación aceptable (C-statistics >0.75), que mejoró tras reentrenar el modelo localmente (>0.8) en ambos entornos. Integrar este modelo en los flujos de trabajo clínicos podría mejorar el cribado dirigido de HCV y la detección de infecciones no diagnosticadas."
               }
             ]
           }
@@ -145,89 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "MD Anderson AI\n혈액 도말로 APL 포착",
-          "body": "MDA-LeukoLens는 113,236개 이미지로 학습해 317건에서 검증됐다.",
-          "mini_headline": "혈액 도말에서 APL 찾는 AI",
+          "headline": "머신러닝이 찾아낸\n숨은 C형 간염",
+          "body": "EHR-based 알고리즘이 미진단 C형 간염 환자를 찾아 표적 검사를 돕는다.",
+          "mini_headline": "ML이 찾은 숨은 C형 간염",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "급성 전골수구성 백혈병(APL)은 제때 진단하면 완치 가능성이 높지만, 발견이 늦어지면 생명을 위협하는 응고병증과 조기 사망으로 이어질 수 있다. MD Anderson 연구진은 말초혈액 도말 이미지와 검사 데이터를 활용해 비정상 전골수구(AP)를 빠르게 찾아내고 후속 세포형태 평가를 돕는 인공지능(AI) 기반 말초혈액 분석 플랫폼 MDA-LeukoLens를 개발했다."
+                "x": "HCV 감염자 상당수는 여전히 진단받지 못한 상태다. University of Florida(플로리다대) 연구진은 응급실(ED)/입원 환경과 외래 환경에서 미진단 HCV 감염을 찾아내는 머신러닝(ML) 기반 알고리즘, 즉 EHR-based(EHR 기반) 알고리즘을 개발하고 검증했다."
               },
               {
                 "t": "p",
-                "x": "이 시스템은 딥러닝 기반 형태 평가에 임상·검사 지표를 결합했으며, 전문가가 주석을 단 113,236개 단일세포 이미지로 개발됐다. 검증에는 여섯 개 기관의 317건과, 새로 APL 진단을 받은 환자 34명으로 구성한 모의 임상 배치 코호트가 포함됐다."
+                "x": "연구진은 2016년 1월부터 2023년 7월까지의 OneFlorida+ all-payer(전체 지불자) 전자의무기록 데이터베이스를 활용해 성인 356,095명을 모델링에 포함했다. ED/입원 환경 74,500명(HCV-positive 비율: 7.31%), 외래 환경 281,595명(HCV-positive 비율: 1.41%)이며, 검사 전 6개월간의 개인 수준 예측 변수 275개와 지역 수준 예측 변수 57개를 썼다."
               },
               {
                 "t": "p",
-                "x": "MDA-LeukoLens는 혈중 APs 검출에서 높은 민감도를 보였고, 형태학적 특징과 검사 특징을 통합하자 진단 성능이 더 좋아졌다. 저자들은 이번 결과가 AI 보조(AI-assisted) 말초혈액 분석이 다양한 임상 환경에서 APL 인지를 앞당기는 빠르고 최소 침습적이며 확장 가능한 접근법임을 뒷받침한다고 말한다."
+                "x": "평가한 네 가지 ML 알고리즘 가운데 그래디언트 부스팅 머신(GBM)이 두 코호트 모두에서 가장 높은 판별력을 보였다(C-statistic: ED/입원 0.931, 외래 0.897). HCV 환자 중 ED/입원 코호트의 91.47%, 외래 코호트의 88.34%가 위험도 상위 세 개 십분위 안에서 포착됐다."
+              },
+              {
+                "t": "p",
+                "x": "UF Health 데이터(2023년 8월–2026년 7월, n = 96,554)로 한 시간적 검증에서는 두 환경 모두 수용 가능한 판별력(C-statistics >0.75)을 보였고, 현지 데이터로 모델을 재학습한 뒤에는 더 높아졌다(>0.8). 이 모델을 임상 워크플로에 통합하면 표적 HCV 선별검사와 미진단 감염 발견을 개선할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MD AndersonのAI\n末梢血塗抹でAPLを検出",
-          "body": "MDA-LeukoLensは113,236枚の画像で学習し、六施設の317例で検証された。",
-          "mini_headline": "血液塗抹でAPLを見つけるAI",
+          "headline": "機械学習が見つける\n隠れたC型肝炎",
+          "body": "EHR-basedのアルゴリズムが未診断のC型肝炎患者を特定し、病院の重点検査を支える。",
+          "mini_headline": "MLが隠れたC型肝炎を発見",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "急性前骨髄球性白血病（APL）は迅速に診断されれば治癒の見込みが高いが、認識が遅れると命に関わる凝固障害や早期死亡につながりうる。MD Andersonの研究チームは、末梢血塗抹画像と検査データを用いて異常前骨髄球（AP）を迅速に検出し、その後の細胞形態評価を行う人工知能（AI）強化型の末梢血解析プラットフォーム「MDA-LeukoLens」を開発した。"
+                "x": "HCV感染者のかなりの割合が未診断のままである。University of Florida(フロリダ大学)の研究チームは、救急部門(ED)/入院および外来の各環境で未診断のHCV感染を特定するため、機械学習(ML)ベースのアルゴリズム、すなわちEHR-based(EHRベース)のアルゴリズムを開発・検証した。"
               },
               {
                 "t": "p",
-                "x": "このシステムは深層学習に基づく形態評価と臨床・検査パラメータを統合したもので、専門家が注釈を付けた113,236枚の単一細胞画像を用いて開発された。検証には六つの施設の317例と、新たにAPLと診断された患者34人による模擬臨床導入コホートが含まれた。"
+                "x": "2016年1月から2023年7月までのOneFlorida+ all-payer(全支払者)電子健康記録データベースを用い、モデル構築には成人356,095人を含めた。内訳はED/入院74,500人(HCV-positive率: 7.31%)、外来281,595人(HCV-positive率: 1.41%)で、検査前6カ月間の個人レベル予測因子275個と地域レベル予測因子57個を使った。"
               },
               {
                 "t": "p",
-                "x": "MDA-LeukoLensは循環血中のAPsの検出で高い感度を示し、形態と検査の特徴を統合すると診断性能はさらに向上した。著者らは、この結果がAI支援（AI-assisted）の末梢血解析を、多様な臨床現場でAPLの認識を早める迅速・低侵襲かつ拡張性の高い手法として支持するものだとしている。"
+                "x": "評価した四つのMLアルゴリズムのうち、勾配ブースティングマシン(GBM)が両コホートで最も高い識別能を示した(C-statistic: ED/入院0.931、外来0.897)。HCV患者のうち、ED/入院コホートの91.47%、外来コホートの88.34%がリスク上位三つの十分位に含まれた。"
+              },
+              {
+                "t": "p",
+                "x": "UF Healthのデータ(2023年8月–2026年7月、n = 96,554)による時間的検証では、両環境で許容できる識別能(C-statistics >0.75)を示し、ローカルでモデルを再学習すると向上した(>0.8)。このモデルを臨床ワークフローに組み込めば、的を絞ったHCVスクリーニングと未診断感染の発見を改善できる可能性がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MD Anderson AI\n在外周血涂片中识别APL",
-          "body": "MDA-LeukoLens用113,236张单细胞图像训练，在六家机构317例中验证。",
-          "mini_headline": "AI从血涂片识别APL",
+          "headline": "机器学习揪出\n病历中隐藏的丙肝",
+          "body": "EHR-based 算法可识别疑似未确诊丙肝患者，帮助医院开展针对性检测。",
+          "mini_headline": "ML 发现隐藏的丙肝",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "急性早幼粒细胞白血病（APL）若能及时诊断，治愈率很高，但识别延迟可能导致危及生命的凝血障碍和早期死亡。MD Anderson的研究人员开发了MDA-LeukoLens，这是一个人工智能（AI）增强的外周血分析平台，可利用外周血涂片图像和实验室数据快速检测异常早幼粒细胞（AP），并进行后续细胞形态学评估。"
+                "x": "相当一部分 HCV 感染者仍未得到诊断。University of Florida（佛罗里达大学）的研究人员开发并验证了基于机器学习（ML）的算法，即 EHR-based（基于 EHR）算法，专门用于在急诊科（ED）/住院和门诊环境中识别未确诊的 HCV 感染。"
               },
               {
                 "t": "p",
-                "x": "该系统将基于深度学习的形态学评估与临床及实验室参数相结合，开发时使用了113,236张经专家标注的单细胞图像。验证涵盖来自六家机构的317个病例，以及由34名新诊断APL患者组成的模拟临床部署队列。"
+                "x": "研究使用 2016 年 1 月至 2023 年 7 月的 OneFlorida+ all-payer（全支付方）电子健康记录数据库，建模纳入 356,095 名成人：ED/住院 74,500 人（HCV-positive 率：7.31%），门诊 281,595 人（HCV-positive 率：1.41%），并采用检测前 6 个月内的 275 个个体层面预测因子和 57 个区域层面预测因子。"
               },
               {
                 "t": "p",
-                "x": "MDA-LeukoLens在检测循环APs方面表现出高灵敏度，整合形态学与实验室特征后诊断性能进一步提升。作者表示，研究结果支持将AI辅助（AI-assisted）外周血分析作为一种快速、微创且可扩展的方法，在不同临床环境中加快APL的识别。"
+                "x": "在评估的四种 ML 算法中，梯度提升机（GBM）在两个队列中均取得最高区分度（C-statistic：ED/住院 0.931；门诊 0.897）。在 HCV 患者中，ED/住院队列的 91.47% 和门诊队列的 88.34% 落在风险最高的三个十分位内。"
+              },
+              {
+                "t": "p",
+                "x": "在 UF Health 数据（2023 年 8 月–2026 年 7 月；n = 96,554）中进行的时间验证显示，两种环境下的区分度均可接受（C-statistics >0.75），在本地重新训练模型后进一步提升（>0.8）。将该模型整合进临床工作流程，有望改善针对性 HCV 筛查和未确诊感染的发现。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una AI de MD Anderson detecta\nAPL en frotis de sangre",
-          "body": "MDA-LeukoLens, entrenado con 113,236 imágenes de células individuales, se validó con 317 casos de seis instituciones.",
-          "mini_headline": "Una AI detecta APL en frotis de sangre",
+          "headline": "Aprendizaje automático detecta\nhepatitis C oculta en registros",
+          "body": "Algoritmos EHR-based detectan pacientes con probable hepatitis C sin diagnosticar para focalizar las pruebas.",
+          "mini_headline": "El ML halla hepatitis C oculta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "La leucemia promielocítica aguda (APL) tiene una alta tasa de curación cuando se diagnostica a tiempo, pero un reconocimiento tardío puede provocar una coagulopatía potencialmente mortal y muerte temprana. Investigadores de MD Anderson desarrollaron MDA-LeukoLens, una plataforma de análisis de sangre periférica potenciada por inteligencia artificial (AI) para la detección rápida de promielocitos anómalos (AP) y la evaluación citomorfológica de seguimiento a partir de imágenes de frotis de sangre periférica y datos de laboratorio."
+                "x": "Una proporción considerable de las personas con infección por HCV sigue sin diagnóstico. Investigadores de la University of Florida desarrollaron y validaron algoritmos basados en aprendizaje automático (ML), es decir, algoritmos EHR-based (basados en la historia clínica electrónica), para identificar infecciones por HCV no diagnosticadas específicamente en los entornos de urgencias (ED)/hospitalización y de consulta externa."
               },
               {
                 "t": "p",
-                "x": "El sistema integra una evaluación morfológica basada en aprendizaje profundo con parámetros clínicos y de laboratorio, y se desarrolló con 113,236 imágenes de células individuales anotadas por expertos. La validación incluyó 317 casos de seis instituciones y una cohorte de despliegue clínico simulado de 34 pacientes con APL recién diagnosticada."
+                "x": "Con la base de datos de historias clínicas electrónicas all-payer (de todos los pagadores) OneFlorida+, de enero de 2016 a julio de 2023, el modelado incluyó a 356,095 adultos: 74,500 en ED/hospitalización (tasa HCV-positive: 7.31%) y 281,595 en consulta externa (tasa HCV-positive: 1.41%), con 275 predictores a nivel individual y 57 a nivel regional de los 6 meses previos a la prueba."
               },
               {
                 "t": "p",
-                "x": "MDA-LeukoLens mostró una alta sensibilidad para detectar APs circulantes, y la integración de rasgos morfológicos y de laboratorio mejoró aún más el rendimiento diagnóstico. Los autores afirman que los resultados respaldan el análisis de sangre periférica asistido por AI (AI-assisted) como un enfoque rápido, mínimamente invasivo y escalable para acelerar el reconocimiento de la APL en entornos clínicos diversos."
+                "x": "Entre los cuatro algoritmos de ML evaluados, la máquina de gradient boosting (GBM) logró la mayor discriminación en ambas cohortes (C-statistic: ED/hospitalización, 0.931; consulta externa, 0.897). Entre los pacientes con HCV, el 91.47% de la cohorte de ED/hospitalización y el 88.34% de la de consulta externa quedaron dentro de los tres deciles de mayor riesgo."
+              },
+              {
+                "t": "p",
+                "x": "La validación temporal con datos de UF Health (agosto de 2023–julio de 2026; n = 96,554) mostró una discriminación aceptable (C-statistics >0.75), que mejoró tras reentrenar el modelo localmente (>0.8) en ambos entornos. Integrar este modelo en los flujos de trabajo clínicos podría mejorar el cribado dirigido de HCV y la detección de infecciones no diagnosticadas."
               }
             ]
           }
@@ -235,15 +275,15 @@
       }
     },
     {
-      "id": "stat-hospital-genai-adoption",
+      "id": "state-health-ai-rules-patchwork",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "병원 생성형 AI 사용\n빠르게 늘었다",
-      "body": "STAT 데이터를 보면 병원의 생성형 AI 사용은 기록·청구 도구 덕에 급증했다.",
-      "mini_headline": "병원 genAI 사용 급증",
+      "headline": "연방 규제 불투명하자\n주가 직접 의료 AI 규칙",
+      "body": "각 주가 챗봇 고지·앰비언트 스크라이브·정신건강 등 의료 AI 규칙을 만든다.",
+      "mini_headline": "주정부가 만드는 의료 AI 규칙",
       "tool": "Medicine",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+      "source": "Healthcare Dive",
+      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -251,149 +291,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+            "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+            "cap": "Getty Images"
           },
           {
             "t": "p",
-            "x": "이번 STAT의 Health Tech 뉴스레터는 병원의 생성형 AI 사용 급증, FDA의 영상의학 AI 규제, ChatGPT를 다룬다."
+            "x": "AI를 더 강하게 통제하라는 요구에도 연방정부는 아직 이 기술을 규제할 틀을 내놓지 못했다. 감독이 느슨한 사이 각 주는 챗봇 고지부터 앰비언트 스크라이브, 정신건강까지 의료 AI 사용에 자체 가드레일을 먼저 세우고 있다."
           },
           {
             "t": "p",
-            "x": "지금 병원의 생성형 AI 도입을 이끄는 것은 의료 기록(스크라이브) 도구와 청구 도구다."
+            "x": "FDA는 8월 GenAI 규제의 위험 기반 접근법을 다룬 토론 문서를 냈고, 백악관은 지난 12월 지나치게 제한적인 주 AI 법률을 연방 차원에서 무효화할 수 있다는 행정명령 초안을 마련했다. SimplePractice의 최고법무책임자 Ali Hartley는 “AI 분야에서 우리가 보는 것은 주들이 연방정부보다 더 빨리 움직이고 있다는 점”이라고 말했다."
           },
           {
             "t": "p",
-            "x": "전체 기사는 STAT+ 구독자만 볼 수 있다."
+            "x": "캘리포니아주 법은 AI가 소통 내용을 생성하면 의료진이 환자에게 이를 알리도록 하되, 의료 제공자가 이미 검토한 경우는 예외로 둔다. 일리노이주는 치료와 치료적 의사결정에 AI 도구를 쓰지 못하게 하면서 행정·보조 용도는 허용한다. 네바다주 AB 406도 정신건강 제공자를 사칭하는 AI를 금지하지만 행정 업무는 다르게 정의한다."
+          },
+          {
+            "t": "p",
+            "x": "뉴욕주는 챗봇이 18세 미만 사용자에게 치료사처럼 말하지 못하게 했다. 워싱턴주 법에 따르면 챗봇은 대화를 시작할 때와 세 시간마다 자신이 사람이 아니라고 밝혀야 하고, 미성년자에게는 매시간 알려야 한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Hospital use of generative AI\nis growing fast, data show",
-          "body": "New data reported by STAT show hospital use of generative AI is exploding, driven by scribes and billing tools.",
-          "mini_headline": "Hospital genAI use surges",
+          "headline": "With federal rules murky,\nstates write health AI policy",
+          "body": "States are writing their own health AI rules on chatbot disclosure, ambient scribes and mental health care.",
+          "mini_headline": "States write health AI rules",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "In this edition of STAT's Health Tech newsletter: rapid growth in hospital use of generative AI, the FDA's regulation of AI in radiology, and ChatGPT."
+                "x": "Despite calls for greater controls around AI, the federal government continues to struggle with creating regulations for the technology. The limited oversight is forcing states to forge ahead with their own guardrails for AI use in healthcare, from chatbot disclosures to ambient scribes and mental health."
               },
               {
                 "t": "p",
-                "x": "Today, scribes and billing tools drive generative AI adoption by hospitals."
+                "x": "In August, the FDA released a discussion paper on a risk-based approach to GenAI regulation, and the White House drafted an executive order last December asserting that overly restrictive state AI laws could be preempted. “What we're seeing in AI is that states are moving faster than the federal government is able to move,” said Ali Hartley, chief legal officer at SimplePractice."
               },
               {
                 "t": "p",
-                "x": "The full story is exclusive to STAT+ subscribers."
+                "x": "A California law says if AI is generating communications, healthcare practitioners must disclose that to patients unless a provider has already reviewed it. Illinois prohibits AI tools for therapy and therapeutic decision-making but permits administrative and supplemental use; Nevada’s AB 406 also bans AI posing as a mental health provider but defines administrative work differently."
+              },
+              {
+                "t": "p",
+                "x": "New York banned chatbots from speaking to users under 18 as a therapist, and a Washington law requires chatbots to tell users at the start and every three hours that they are not human — hourly for minors."
               }
             ]
           }
         },
         "ko": {
-          "headline": "병원 생성형 AI 사용\n빠르게 늘었다",
-          "body": "STAT 데이터를 보면 병원의 생성형 AI 사용은 기록·청구 도구 덕에 급증했다.",
-          "mini_headline": "병원 genAI 사용 급증",
+          "headline": "연방 규제 불투명하자\n주가 직접 의료 AI 규칙",
+          "body": "각 주가 챗봇 고지·앰비언트 스크라이브·정신건강 등 의료 AI 규칙을 만든다.",
+          "mini_headline": "주정부가 만드는 의료 AI 규칙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "이번 STAT의 Health Tech 뉴스레터는 병원의 생성형 AI 사용 급증, FDA의 영상의학 AI 규제, ChatGPT를 다룬다."
+                "x": "AI를 더 강하게 통제하라는 요구에도 연방정부는 아직 이 기술을 규제할 틀을 내놓지 못했다. 감독이 느슨한 사이 각 주는 챗봇 고지부터 앰비언트 스크라이브, 정신건강까지 의료 AI 사용에 자체 가드레일을 먼저 세우고 있다."
               },
               {
                 "t": "p",
-                "x": "지금 병원의 생성형 AI 도입을 이끄는 것은 의료 기록(스크라이브) 도구와 청구 도구다."
+                "x": "FDA는 8월 GenAI 규제의 위험 기반 접근법을 다룬 토론 문서를 냈고, 백악관은 지난 12월 지나치게 제한적인 주 AI 법률을 연방 차원에서 무효화할 수 있다는 행정명령 초안을 마련했다. SimplePractice의 최고법무책임자 Ali Hartley는 “AI 분야에서 우리가 보는 것은 주들이 연방정부보다 더 빨리 움직이고 있다는 점”이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "전체 기사는 STAT+ 구독자만 볼 수 있다."
+                "x": "캘리포니아주 법은 AI가 소통 내용을 생성하면 의료진이 환자에게 이를 알리도록 하되, 의료 제공자가 이미 검토한 경우는 예외로 둔다. 일리노이주는 치료와 치료적 의사결정에 AI 도구를 쓰지 못하게 하면서 행정·보조 용도는 허용한다. 네바다주 AB 406도 정신건강 제공자를 사칭하는 AI를 금지하지만 행정 업무는 다르게 정의한다."
+              },
+              {
+                "t": "p",
+                "x": "뉴욕주는 챗봇이 18세 미만 사용자에게 치료사처럼 말하지 못하게 했다. 워싱턴주 법에 따르면 챗봇은 대화를 시작할 때와 세 시간마다 자신이 사람이 아니라고 밝혀야 하고, 미성년자에게는 매시간 알려야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "病院の生成AI利用が\n急拡大、データが示す",
-          "body": "STATが報じたデータで、病院の生成AI利用がスクライブや請求ツールを軸に急増している。",
-          "mini_headline": "病院のgenAI利用が急増",
+          "headline": "連邦ルール不透明の中\n州が医療AI政策を策定",
+          "body": "各州がチャットボット開示やアンビエント記録、メンタルヘルスの医療AI規則を独自に作る。",
+          "mini_headline": "州が医療AIルールを策定",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "今回のSTATのHealth Techニュースレターでは、病院における生成AI利用の急速な拡大、FDAによる放射線科AIの規制、そしてChatGPTを取り上げる。"
+                "x": "AIへの規制強化を求める声があるにもかかわらず、連邦政府はこの技術の規制づくりに苦戦し続けている。監督が限られる中、各州はチャットボットの開示からアンビエントスクライブ、メンタルヘルスまで、医療でのAI利用に独自のガードレールを先行して設けている。"
               },
               {
                 "t": "p",
-                "x": "現在、病院の生成AI導入を牽引しているのはスクライブ（記録作成）ツールと請求ツールだ。"
+                "x": "8月にはFDAがGenAI規制のリスクベースのアプローチに関するディスカッションペーパーを公表し、ホワイトハウスは昨年12月、過度に制限的な州のAI法は連邦法により無効化されうるとする大統領令の草案を作成した。SimplePracticeの最高法務責任者Ali Hartley氏は「AIで見えているのは、州が連邦政府よりも速く動いているということだ」と語った。"
               },
               {
                 "t": "p",
-                "x": "記事の全文はSTAT+の購読者限定である。"
+                "x": "カリフォルニア州の法律は、AIが連絡文を生成する場合、提供者がすでに確認していない限り、医療従事者はその旨を患者に開示しなければならないと定める。イリノイ州はセラピーと治療上の意思決定へのAIツール利用を禁じる一方、事務的・補助的な利用は認めている。ネバダ州のAB 406もメンタルヘルスの提供者を装うAIを禁じるが、事務作業の定義は異なる。"
+              },
+              {
+                "t": "p",
+                "x": "ニューヨーク州はチャットボットが18歳未満の利用者にセラピストとして話すことを禁じ、ワシントン州の法律はチャットボットに対し、会話の開始時と三時間ごとに人間ではないと利用者に伝えるよう義務づけている。未成年者には毎時伝える必要がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "医院生成式AI使用\n快速增长，数据显示",
-          "body": "STAT报道的新数据显示，在病历记录与计费工具带动下，医院对生成式AI的使用正激增。",
-          "mini_headline": "医院genAI使用激增",
+          "headline": "联邦规则不明朗\n各州自定医疗AI政策",
+          "body": "各州正就聊天机器人披露、环境语音记录和心理健康护理自行制定医疗AI规则。",
+          "mini_headline": "各州制定医疗AI规则",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "本期STAT Health Tech通讯内容：医院生成式AI使用快速增长、FDA对放射科AI的监管，以及ChatGPT。"
+                "x": "尽管加强AI管控的呼声不断，联邦政府在制定相关监管规则方面仍举步维艰。监管有限，迫使各州自行推进医疗领域AI使用的护栏，涵盖聊天机器人披露、环境语音记录和心理健康等方面。"
               },
               {
                 "t": "p",
-                "x": "目前，推动医院采用生成式AI的是病历记录（scribe）工具和计费工具。"
+                "x": "8月，FDA发布了一份关于GenAI监管风险分级方法的讨论文件；白宫则在去年12月起草了一项行政令，称过于严苛的州AI法律可能被联邦法律优先取代。SimplePractice首席法务官Ali Hartley表示：“我们在AI领域看到的是，各州行动的速度快于联邦政府。”"
               },
               {
                 "t": "p",
-                "x": "全文仅限STAT+订阅用户阅读。"
+                "x": "加利福尼亚州一项法律规定，如果由AI生成沟通内容，除非已经过医疗服务提供者审核，医疗从业者必须向患者披露。伊利诺伊州禁止将AI工具用于治疗及治疗性决策，但允许行政和辅助用途；内华达州的AB 406同样禁止AI冒充心理健康服务提供者，但对行政工作的界定有所不同。"
+              },
+              {
+                "t": "p",
+                "x": "纽约州禁止聊天机器人以治疗师身份与18岁以下用户交谈；华盛顿州一项法律要求聊天机器人在对话开始时及每三小时告知用户自己不是人类，对未成年人则须每小时告知。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El uso de AI generativa en\nhospitales crece con rapidez",
-          "body": "Según STAT, el uso de AI generativa en hospitales se dispara, impulsado por escribas y herramientas de facturación.",
-          "mini_headline": "Se dispara el uso de genAI en hospitales",
+          "headline": "Sin reglas federales claras,\ncada estado regula la AI médica",
+          "body": "Los estados redactan sus propias normas de AI en salud sobre aviso de chatbots, escribas ambientales y salud mental.",
+          "mini_headline": "Los estados regulan la AI médica",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "En esta edición del boletín Health Tech de STAT: el rápido crecimiento del uso de AI generativa en los hospitales, la regulación de la AI en radiología por parte de la FDA y ChatGPT."
+                "x": "Pese a los llamados a un mayor control de la AI, el gobierno federal sigue teniendo dificultades para regular esta tecnología. La supervisión limitada obliga a los estados a avanzar con sus propias salvaguardas para el uso de AI en la atención sanitaria, desde los avisos de chatbots hasta los escribas ambientales y la salud mental."
               },
               {
                 "t": "p",
-                "x": "Hoy, los escribas y las herramientas de facturación impulsan la adopción de AI generativa en los hospitales."
+                "x": "En agosto, la FDA publicó un documento de discusión sobre un enfoque basado en el riesgo para regular la GenAI, y la Casa Blanca redactó en diciembre pasado una orden ejecutiva que sostiene que las leyes estatales de AI excesivamente restrictivas podrían quedar desplazadas. “Lo que vemos en AI es que los estados se mueven más rápido de lo que puede moverse el gobierno federal”, dijo Ali Hartley, quien dirige el área jurídica de SimplePractice."
               },
               {
                 "t": "p",
-                "x": "El artículo completo es exclusivo para suscriptores de STAT+."
+                "x": "Una ley de California establece que, si la AI genera comunicaciones, los profesionales sanitarios deben informarlo a los pacientes, salvo que un proveedor ya las haya revisado. Illinois prohíbe las herramientas de AI para terapia y toma de decisiones terapéuticas, pero permite su uso administrativo y complementario; la AB 406 de Nevada también prohíbe que la AI se haga pasar por un proveedor de salud mental, pero define el trabajo administrativo de otra manera."
+              },
+              {
+                "t": "p",
+                "x": "Nueva York prohibió que los chatbots hablen como terapeutas con usuarios menores de 18 años, y una ley de Washington exige que los chatbots indiquen a los usuarios, al inicio y cada tres horas, que no son humanos; en el caso de menores, cada hora."
               }
             ]
           }
@@ -401,105 +471,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "병원의 생성형 AI 사용\n빠르게 늘고 있다",
-          "body": "STAT 데이터에 따르면 병원 생성형 AI 사용이 기록·청구 도구 덕에 급증했다.",
-          "mini_headline": "병원 genAI 사용 급증",
+          "headline": "연방 규제 불투명하자\n주가 직접 의료 AI 규칙",
+          "body": "각 주가 챗봇 고지·앰비언트 스크라이브·정신건강 등 의료 AI 규칙을 만든다.",
+          "mini_headline": "주정부가 만드는 의료 AI 규칙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "이번 STAT의 Health Tech 뉴스레터에서는 병원의 생성형 AI 사용 급증, FDA의 영상의학 AI 규제, 그리고 ChatGPT를 다룬다."
+                "x": "AI 통제를 강화하라는 요구에도 연방정부는 여전히 이 기술에 대한 규제를 마련하지 못하고 있다. 감독이 제한적인 상황에서 각 주는 챗봇 고지부터 앰비언트 스크라이브, 정신건강에 이르기까지 의료 분야 AI 사용에 대한 자체 가드레일을 앞서 마련하고 있다."
               },
               {
                 "t": "p",
-                "x": "현재 병원의 생성형 AI 도입은 의료 기록(스크라이브) 도구와 청구 도구가 이끌고 있다."
+                "x": "8월 FDA는 GenAI 규제에 대한 위험 기반 접근법을 다룬 토론 문서를 발표했고, 백악관은 지난 12월 지나치게 제한적인 주 AI 법률은 연방 차원에서 무효화될 수 있다는 내용의 행정명령 초안을 마련했다. SimplePractice의 최고법무책임자 Ali Hartley는 “AI 분야에서 우리가 보는 것은 주들이 연방정부보다 더 빨리 움직이고 있다는 점”이라고 말했다."
               },
               {
                 "t": "p",
-                "x": "전체 기사는 STAT+ 구독자 전용이다."
+                "x": "캘리포니아주 법은 AI가 소통 내용을 생성하는 경우 의료진이 이를 환자에게 알려야 하며, 의료 제공자가 이미 검토한 경우는 예외로 한다. 일리노이주는 치료와 치료적 의사결정에 AI 도구를 쓰는 것을 금지하지만 행정·보조적 사용은 허용한다. 네바다주의 AB 406도 정신건강 제공자를 사칭하는 AI를 금지하지만 행정 업무를 다르게 정의한다."
+              },
+              {
+                "t": "p",
+                "x": "뉴욕주는 챗봇이 18세 미만 사용자에게 치료사로서 말하는 것을 금지했고, 워싱턴주 법은 챗봇이 대화 시작 시와 세 시간마다 자신이 사람이 아니라고 사용자에게 알리도록 한다. 미성년자에게는 매시간 알려야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "病院の生成AI利用が\n急拡大、データが示す",
-          "body": "STATが報じたデータで、病院の生成AI利用がスクライブや請求ツールを軸に急増している。",
-          "mini_headline": "病院のgenAI利用が急増",
+          "headline": "連邦ルール不透明の中\n州が医療AI政策を策定",
+          "body": "各州がチャットボット開示やアンビエント記録、メンタルヘルスの医療AI規則を独自に作る。",
+          "mini_headline": "州が医療AIルールを策定",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "今回のSTATのHealth Techニュースレターでは、病院における生成AI利用の急速な拡大、FDAによる放射線科AIの規制、そしてChatGPTを取り上げる。"
+                "x": "AIへの規制強化を求める声があるにもかかわらず、連邦政府はこの技術の規制づくりに苦戦し続けている。監督が限られる中、各州はチャットボットの開示からアンビエントスクライブ、メンタルヘルスまで、医療でのAI利用に独自のガードレールを先行して設けている。"
               },
               {
                 "t": "p",
-                "x": "現在、病院の生成AI導入を牽引しているのはスクライブ（記録作成）ツールと請求ツールだ。"
+                "x": "8月にはFDAがGenAI規制のリスクベースのアプローチに関するディスカッションペーパーを公表し、ホワイトハウスは昨年12月、過度に制限的な州のAI法は連邦法により無効化されうるとする大統領令の草案を作成した。SimplePracticeの最高法務責任者Ali Hartley氏は「AIで見えているのは、州が連邦政府よりも速く動いているということだ」と語った。"
               },
               {
                 "t": "p",
-                "x": "記事の全文はSTAT+の購読者限定である。"
+                "x": "カリフォルニア州の法律は、AIが連絡文を生成する場合、提供者がすでに確認していない限り、医療従事者はその旨を患者に開示しなければならないと定める。イリノイ州はセラピーと治療上の意思決定へのAIツール利用を禁じる一方、事務的・補助的な利用は認めている。ネバダ州のAB 406もメンタルヘルスの提供者を装うAIを禁じるが、事務作業の定義は異なる。"
+              },
+              {
+                "t": "p",
+                "x": "ニューヨーク州はチャットボットが18歳未満の利用者にセラピストとして話すことを禁じ、ワシントン州の法律はチャットボットに対し、会話の開始時と三時間ごとに人間ではないと利用者に伝えるよう義務づけている。未成年者には毎時伝える必要がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "医院生成式AI使用\n快速增长，数据显示",
-          "body": "STAT报道的新数据显示，在病历记录与计费工具带动下，医院对生成式AI的使用正激增。",
-          "mini_headline": "医院genAI使用激增",
+          "headline": "联邦规则不明朗\n各州自定医疗AI政策",
+          "body": "各州正就聊天机器人披露、环境语音记录和心理健康护理自行制定医疗AI规则。",
+          "mini_headline": "各州制定医疗AI规则",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "本期STAT Health Tech通讯内容：医院生成式AI使用快速增长、FDA对放射科AI的监管，以及ChatGPT。"
+                "x": "尽管加强AI管控的呼声不断，联邦政府在制定相关监管规则方面仍举步维艰。监管有限，迫使各州自行推进医疗领域AI使用的护栏，涵盖聊天机器人披露、环境语音记录和心理健康等方面。"
               },
               {
                 "t": "p",
-                "x": "目前，推动医院采用生成式AI的是病历记录（scribe）工具和计费工具。"
+                "x": "8月，FDA发布了一份关于GenAI监管风险分级方法的讨论文件；白宫则在去年12月起草了一项行政令，称过于严苛的州AI法律可能被联邦法律优先取代。SimplePractice首席法务官Ali Hartley表示：“我们在AI领域看到的是，各州行动的速度快于联邦政府。”"
               },
               {
                 "t": "p",
-                "x": "全文仅限STAT+订阅用户阅读。"
+                "x": "加利福尼亚州一项法律规定，如果由AI生成沟通内容，除非已经过医疗服务提供者审核，医疗从业者必须向患者披露。伊利诺伊州禁止将AI工具用于治疗及治疗性决策，但允许行政和辅助用途；内华达州的AB 406同样禁止AI冒充心理健康服务提供者，但对行政工作的界定有所不同。"
+              },
+              {
+                "t": "p",
+                "x": "纽约州禁止聊天机器人以治疗师身份与18岁以下用户交谈；华盛顿州一项法律要求聊天机器人在对话开始时及每三小时告知用户自己不是人类，对未成年人则须每小时告知。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El uso de AI generativa en\nhospitales crece con rapidez",
-          "body": "Según STAT, el uso de AI generativa en hospitales se dispara, impulsado por escribas y herramientas de facturación.",
-          "mini_headline": "Se dispara el uso de genAI en hospitales",
+          "headline": "Sin reglas federales claras,\ncada estado regula la AI médica",
+          "body": "Los estados redactan sus propias normas de AI en salud sobre aviso de chatbots, escribas ambientales y salud mental.",
+          "mini_headline": "Los estados regulan la AI médica",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg"
+                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+                "cap": "Getty Images"
               },
               {
                 "t": "p",
-                "x": "En esta edición del boletín Health Tech de STAT: el rápido crecimiento del uso de AI generativa en los hospitales, la regulación de la AI en radiología por parte de la FDA y ChatGPT."
+                "x": "Pese a los llamados a un mayor control de la AI, el gobierno federal sigue teniendo dificultades para regular esta tecnología. La supervisión limitada obliga a los estados a avanzar con sus propias salvaguardas para el uso de AI en la atención sanitaria, desde los avisos de chatbots hasta los escribas ambientales y la salud mental."
               },
               {
                 "t": "p",
-                "x": "Hoy, los escribas y las herramientas de facturación impulsan la adopción de AI generativa en los hospitales."
+                "x": "En agosto, la FDA publicó un documento de discusión sobre un enfoque basado en el riesgo para regular la GenAI, y la Casa Blanca redactó en diciembre pasado una orden ejecutiva que sostiene que las leyes estatales de AI excesivamente restrictivas podrían quedar desplazadas. “Lo que vemos en AI es que los estados se mueven más rápido de lo que puede moverse el gobierno federal”, dijo Ali Hartley, quien dirige el área jurídica de SimplePractice."
               },
               {
                 "t": "p",
-                "x": "El artículo completo es exclusivo para suscriptores de STAT+."
+                "x": "Una ley de California establece que, si la AI genera comunicaciones, los profesionales sanitarios deben informarlo a los pacientes, salvo que un proveedor ya las haya revisado. Illinois prohíbe las herramientas de AI para terapia y toma de decisiones terapéuticas, pero permite su uso administrativo y complementario; la AB 406 de Nevada también prohíbe que la AI se haga pasar por un proveedor de salud mental, pero define el trabajo administrativo de otra manera."
+              },
+              {
+                "t": "p",
+                "x": "Nueva York prohibió que los chatbots hablen como terapeutas con usuarios menores de 18 años, y una ley de Washington exige que los chatbots indiquen a los usuarios, al inicio y cada tres horas, que no son humanos; en el caso de menores, cada hora."
               }
             ]
           }
@@ -507,15 +597,15 @@
       }
     },
     {
-      "id": "npjdm-llm-history-taking-rct",
+      "id": "talkspace-tee-enterprise",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "LLM 에이전트 문진\n전공의 못지않았다",
-      "body": "단일기관 무작위 시험에서 특화 LLM 에이전트는 안과 전공의만큼 문진을 잘했다.",
-      "mini_headline": "문진하는 LLM 에이전트",
+      "headline": "Talkspace의 AI\n가이드 Tee 기업 공급",
+      "body": "Talkspace가 AI 정신건강 가이드 Tee를 기업·EAPs·의료기관에 연다.",
+      "mini_headline": "Talkspace Tee, 기업용 출시",
       "tool": "Medicine",
-      "source": "npj Digital Medicine",
-      "url": "https://www.nature.com/articles/s41746-026-03626-x",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/talkspace-launches-tee-for-enterprise-the-clinician-supervised-ai-mental-health-guide-for-organizations-302958278.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -523,125 +613,149 @@
         "blocks": [
           {
             "t": "p",
-            "x": "임상 진료에서 LLMs가 실제로 쓸모 있다는 근거는 아직 부족하고, 병력 청취(문진)는 특히 그렇다. Luo et al.은 단일기관 전향적 무작위 대조 시험에서 특화 LLM 에이전트가 안과 전공의만큼 문진을 효과적으로 해낸다는 사실을 보였다. 다만 면담 시간과 환자 불안 완화에서는 득실이 갈렸다."
+            "x": "Universal Health Services 자회사 Talkspace가 AI 정신건강 가이드 Tee for Enterprise를 내놨다. 고용주, EAPs(근로자 지원 프로그램), 정부 기관, 의원급 진료기관, 특정 임상 집단을 겨냥한 버전이다."
           },
           {
             "t": "p",
-            "x": "공개 라벨로 진행한 이 시험은 중국 광저우의 한 3차 안과 센터에서 환자 172명을 모집해 경력 3년 이상의 전공의, 또는 안과 기록으로 미세조정하고 사전 검증한 LLM 에이전트에 1:1로 무작위 배정했다. 에이전트가 얻은 병력은 품질이 전공의보다 평균 17.67점 높았지만, 시간은 거의 세 배 걸렸다(11.2분 vs. 3.1분)."
+            "x": "Tee는 2026년 6월 18세 이상 성인 전용 AI 정신건강 가이드로 나왔고, 이후 50,000명 이상이 가입했다. 위험을 실시간으로 감지하며, 감독 임상의가 개입해 위험도를 분류할 수 있다. 면허를 가진 전문가의 치료를 대신하지 않고 그쪽으로 이어 주도록 설계했다."
           },
           {
             "t": "p",
-            "x": "환자들은 에이전트의 인내심과 공감이 더 컸다고 평가하면서도, 불안을 덜어주는 데는 전공의가 낫다고 봤다. 저자들은 LLMs가 정보를 모으고 의사가 해석하는 분업을 제안한다. 시험은 단일기관·단일 진료과·단일 언어로 진행됐고, LLMs가 환자 결과를 개선하는지는 후속 시험에서 확인해야 한다."
+            "x": "기업용 버전에는 독립 기관의 SOC 2 Type 1 검증(Type 2는 2027년 예정), Talkspace 심리치료·정신의학 서비스와 연동되는 싱글 사인온, 비식별화된 집계 이용 보고서, 면허 있는 위기 대응 임상의와 24/7 실시간으로 연결되는 기능이 더해졌다."
+          },
+          {
+            "t": "p",
+            "x": "Talkspace의 최고의료책임자 Dr. Nikole Benders-Hadi는 “AI는 정신건강 지원에 대한 접근성을 넓힐 수 있지만, 누군가의 안전이 걸린 상황에서 임상적 판단을 대신할 수는 없다”고 말했다. Tee+ for Military와 Tee+ for Oncology는 각각 군인과 그 가족, 암 환자와 보호자에 맞춘 훈련을 더했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "LLM agent matches residents\nat taking patient histories",
-          "body": "In a single-centre randomized trial, a specialized LLM agent took histories as well as ophthalmology residents.",
-          "mini_headline": "LLM agent takes histories",
+          "headline": "Talkspace offers AI guide Tee\nto employers and care providers",
+          "body": "Talkspace is extending Tee, its clinician-supervised AI mental health guide, to employers, EAPs and care providers.",
+          "mini_headline": "Talkspace Tee goes enterprise",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Real-world evidence for LLMs in clinical care remains limited, particularly for history-taking. In a single-centre, prospective randomized controlled trial, Luo et al. demonstrate that a specialized LLM agent can conduct history-taking as effectively as ophthalmology residents, with tradeoffs in interview time and patient anxiety relief."
+                "x": "Talkspace, a subsidiary of Universal Health Services, announced Tee for Enterprise, its AI mental health guide, now built for employers, EAPs, government agencies, physician practices, and specific clinical populations."
               },
               {
                 "t": "p",
-                "x": "The open-label trial enrolled 172 patients at a tertiary ophthalmology centre in Guangzhou, China, randomized 1:1 to a resident with 3+ years of experience or a previously-validated LLM agent finetuned on ophthalmology records. The agent obtained higher quality histories than residents by 17.67 points on average, but took almost three times as long (11.2 vs. 3.1 min)."
+                "x": "Tee launched in June 2026 as a purpose-built AI mental health guide for adults 18+. More than 50,000 people have signed up since launch. It uses real-time risk detection, and its supervising clinicians can step in to triage risk; it is designed to guide people toward licensed care, not to replace it."
               },
               {
                 "t": "p",
-                "x": "Patients rated the agent as showing more patience and more empathy, but considered the residents better at reducing anxiety. The authors suggest a division of labour: LLMs gather information, and physicians interpret it. The trial was single-centre, single-specialty and single-language, and the next trials should test whether LLMs improve patient outcomes."
+                "x": "The enterprise version adds an independent SOC 2 Type 1 examination (Type 2 planned for 2027), single sign-on with Talkspace therapy and psychiatry, de-identified aggregate usage reporting, and 24/7 access to a live, licensed crisis clinician."
+              },
+              {
+                "t": "p",
+                "x": "“AI can expand access to mental health support, but it can't replace clinical judgment when someone's safety is at stake,” said Dr. Nikole Benders-Hadi, Chief Medical Officer of Talkspace. Tee+ for Military and Tee+ for Oncology add targeted training for service members and families, and for people living with cancer and their caregivers."
               }
             ]
           }
         },
         "ko": {
-          "headline": "LLM 에이전트 문진\n전공의 못지않았다",
-          "body": "단일기관 무작위 시험에서 특화 LLM 에이전트는 안과 전공의만큼 문진을 잘했다.",
-          "mini_headline": "문진하는 LLM 에이전트",
+          "headline": "Talkspace의 AI\n가이드 Tee 기업 공급",
+          "body": "Talkspace가 AI 정신건강 가이드 Tee를 기업·EAPs·의료기관에 연다.",
+          "mini_headline": "Talkspace Tee, 기업용 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "임상 진료에서 LLMs가 실제로 쓸모 있다는 근거는 아직 부족하고, 병력 청취(문진)는 특히 그렇다. Luo et al.은 단일기관 전향적 무작위 대조 시험에서 특화 LLM 에이전트가 안과 전공의만큼 문진을 효과적으로 해낸다는 사실을 보였다. 다만 면담 시간과 환자 불안 완화에서는 득실이 갈렸다."
+                "x": "Universal Health Services 자회사 Talkspace가 AI 정신건강 가이드 Tee for Enterprise를 내놨다. 고용주, EAPs(근로자 지원 프로그램), 정부 기관, 의원급 진료기관, 특정 임상 집단을 겨냥한 버전이다."
               },
               {
                 "t": "p",
-                "x": "공개 라벨로 진행한 이 시험은 중국 광저우의 한 3차 안과 센터에서 환자 172명을 모집해 경력 3년 이상의 전공의, 또는 안과 기록으로 미세조정하고 사전 검증한 LLM 에이전트에 1:1로 무작위 배정했다. 에이전트가 얻은 병력은 품질이 전공의보다 평균 17.67점 높았지만, 시간은 거의 세 배 걸렸다(11.2분 vs. 3.1분)."
+                "x": "Tee는 2026년 6월 18세 이상 성인 전용 AI 정신건강 가이드로 나왔고, 이후 50,000명 이상이 가입했다. 위험을 실시간으로 감지하며, 감독 임상의가 개입해 위험도를 분류할 수 있다. 면허를 가진 전문가의 치료를 대신하지 않고 그쪽으로 이어 주도록 설계했다."
               },
               {
                 "t": "p",
-                "x": "환자들은 에이전트의 인내심과 공감이 더 컸다고 평가하면서도, 불안을 덜어주는 데는 전공의가 낫다고 봤다. 저자들은 LLMs가 정보를 모으고 의사가 해석하는 분업을 제안한다. 시험은 단일기관·단일 진료과·단일 언어로 진행됐고, LLMs가 환자 결과를 개선하는지는 후속 시험에서 확인해야 한다."
+                "x": "기업용 버전에는 독립 기관의 SOC 2 Type 1 검증(Type 2는 2027년 예정), Talkspace 심리치료·정신의학 서비스와 연동되는 싱글 사인온, 비식별화된 집계 이용 보고서, 면허 있는 위기 대응 임상의와 24/7 실시간으로 연결되는 기능이 더해졌다."
+              },
+              {
+                "t": "p",
+                "x": "Talkspace의 최고의료책임자 Dr. Nikole Benders-Hadi는 “AI는 정신건강 지원에 대한 접근성을 넓힐 수 있지만, 누군가의 안전이 걸린 상황에서 임상적 판단을 대신할 수는 없다”고 말했다. Tee+ for Military와 Tee+ for Oncology는 각각 군인과 그 가족, 암 환자와 보호자에 맞춘 훈련을 더했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LLMエージェント、\n問診で研修医と同等",
-          "body": "単一施設の無作為化試験で、専用LLMエージェントは眼科研修医と同等に問診をこなした。",
-          "mini_headline": "問診するLLMエージェント",
+          "headline": "AIガイドTee、\nTalkspaceが企業へ",
+          "body": "TalkspaceがAIメンタルヘルスガイドTeeを雇用主、EAPs、医療機関へ広げる。",
+          "mini_headline": "Talkspace Tee、企業向けに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "臨床におけるLLMsの実世界エビデンスはまだ限られており、とりわけ問診（病歴聴取）ではそうだ。Luo et al.は単一施設の前向き無作為化比較試験で、専用のLLMエージェントが眼科研修医と同等の有効性で問診を行えることを示した。ただし、面接時間と患者の不安軽減の面ではトレードオフがあった。"
+                "x": "Universal Health Services傘下のTalkspaceは、AIメンタルヘルスガイドのTee for Enterpriseを発表した。雇用主、EAPs（従業員支援プログラム）、政府機関、診療所、特定の臨床集団向けに設計したものだ。"
               },
               {
                 "t": "p",
-                "x": "非盲検の本試験では、中国・広州の三次眼科センターで患者172人を登録し、3年以上の経験を持つ研修医か、眼科記録でファインチューニングされ事前に検証済みのLLMエージェントのいずれかに1:1で無作為に割り付けた。エージェントは研修医より平均17.67点高い質の病歴を得たが、所要時間はほぼ三倍だった（11.2分 vs. 3.1分）。"
+                "x": "Teeは2026年6月、18歳以上の成人向けに専用設計されたAIメンタルヘルスガイドとして始まった。開始以来、50,000人以上が登録している。リアルタイムのリスク検知を使い、監督する臨床医が介入してリスクをトリアージできる。資格を持つ専門家によるケアを置き換えるのではなく、そこへ導くよう設計されている。"
               },
               {
                 "t": "p",
-                "x": "患者はエージェントの方が忍耐強く共感的だと評価したが、不安の軽減では研修医の方が優れていると考えた。著者らは、LLMsが情報を集め、医師がそれを解釈するという分業を提案している。本試験は単一施設・単一診療科・単一言語で行われたものであり、次の試験ではLLMsが患者アウトカムを改善するかを検証すべきだという。"
+                "x": "企業版では、独立したSOC 2 Type 1審査（Type 2は2027年予定）、Talkspaceのセラピーおよび精神科とのシングルサインオン、匿名化した集計利用レポート、資格を持つ危機対応臨床医への24/7のライブアクセスが加わる。"
+              },
+              {
+                "t": "p",
+                "x": "Talkspaceの最高医療責任者であるDr. Nikole Benders-Hadi氏は「AIはメンタルヘルス支援へのアクセスを広げられるが、誰かの安全がかかっているとき、臨床判断を置き換えることはできない」と述べた。Tee+ for MilitaryとTee+ for Oncologyは、軍人とその家族、がんとともに生きる人とその介護者に向けた訓練を加えている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LLM智能体问诊\n表现媲美住院医师",
-          "body": "在一项单中心随机试验中，专用LLM智能体的问诊表现与眼科住院医师相当。",
-          "mini_headline": "LLM智能体采集病史",
+          "headline": "Talkspace向雇主\n和医疗机构推AI向导Tee",
+          "body": "Talkspace将临床医生监督的AI心理健康向导Tee扩展至雇主、EAPs和医疗机构。",
+          "mini_headline": "Talkspace Tee进军企业市场",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "LLMs在临床诊疗中的真实世界证据仍然有限，病史采集领域尤其如此。Luo et al.在一项单中心前瞻性随机对照试验中证明，专用LLM智能体进行病史采集的效果可与眼科住院医师相当，但在问诊时长和缓解患者焦虑方面存在取舍。"
+                "x": "Universal Health Services旗下的Talkspace宣布推出AI心理健康向导Tee for Enterprise，面向雇主、EAPs（员工援助计划）、政府机构、医生诊所及特定临床人群打造。"
               },
               {
                 "t": "p",
-                "x": "这项开放标签试验在中国广州一家三级眼科中心纳入172名患者，按1:1随机分配给具有3年以上经验的住院医师，或经眼科病历微调、此前已验证的LLM智能体。智能体获得的病史质量平均比住院医师高17.67分，但耗时几乎是其三倍（11.2分钟 vs. 3.1分钟）。"
+                "x": "Tee于2026年6月推出，是专为18岁及以上成年人打造的AI心理健康向导。上线以来已有超过50,000人注册。它采用实时风险检测，负责监督的临床医生可介入进行风险分诊；其设计目的是引导用户获得持证专业人员的照护，而非取而代之。"
               },
               {
                 "t": "p",
-                "x": "患者认为智能体更有耐心、更具同理心，但认为住院医师更善于缓解焦虑。作者建议分工协作：LLMs负责收集信息，医生负责解读。该试验为单中心、单专科、单语言研究，后续试验应检验LLMs能否改善患者结局。"
+                "x": "企业版新增了独立的SOC 2 Type 1审查（Type 2计划于2027年进行）、与Talkspace心理治疗和精神科服务的单点登录、去标识化的汇总使用报告，以及24/7随时联系持证危机干预临床医生的通道。"
+              },
+              {
+                "t": "p",
+                "x": "Talkspace首席医疗官Dr. Nikole Benders-Hadi表示：“AI可以扩大心理健康支持的可及性，但当某人的安全受到威胁时，它无法取代临床判断。”Tee+ for Military和Tee+ for Oncology分别为军人及其家属、癌症患者及其照护者增加了针对性训练。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Agente LLM iguala a residentes\nal tomar la historia clínica",
-          "body": "En un ensayo aleatorizado, un agente LLM especializado hizo la anamnesis tan bien como residentes de oftalmología.",
-          "mini_headline": "Un agente LLM toma historias clínicas",
+          "headline": "Talkspace lleva su guía AI Tee\na empleadores y proveedores",
+          "body": "Talkspace extiende Tee, su guía de salud mental con AI supervisada por clínicos, a empleadores, EAPs y proveedores.",
+          "mini_headline": "Talkspace Tee llega a empresas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "La evidencia del mundo real sobre los LLMs en la atención clínica sigue siendo limitada, sobre todo en la anamnesis. En un ensayo controlado aleatorizado, prospectivo y unicéntrico, Luo et al. demuestran que un agente LLM especializado puede realizar la anamnesis con la misma eficacia que los residentes de oftalmología, con contrapartidas en la duración de la entrevista y en el alivio de la ansiedad del paciente."
+                "x": "Talkspace, filial de Universal Health Services, anunció Tee for Enterprise, su guía de salud mental con AI, ahora diseñada para empleadores, EAPs, agencias gubernamentales, consultorios médicos y poblaciones clínicas específicas."
               },
               {
                 "t": "p",
-                "x": "El ensayo abierto incluyó a 172 pacientes de un centro oftalmológico terciario de Guangzhou, China, asignados aleatoriamente 1:1 a un residente con 3 o más años de experiencia o a un agente LLM validado previamente y ajustado con historias oftalmológicas. El agente obtuvo historias de mayor calidad que los residentes, con 17.67 puntos más de media, pero tardó casi tres veces más (11.2 vs. 3.1 min)."
+                "x": "Tee se lanzó en junio de 2026 como una guía de salud mental con AI creada específicamente para adultos de 18+. Más de 50,000 personas se han registrado desde el lanzamiento. Utiliza detección de riesgos en tiempo real y sus clínicos supervisores pueden intervenir para hacer el triaje del riesgo; está diseñada para orientar a las personas hacia atención profesional con licencia, no para reemplazarla."
               },
               {
                 "t": "p",
-                "x": "Los pacientes valoraron que el agente mostraba más paciencia y más empatía, pero consideraron que los residentes eran mejores para reducir la ansiedad. Los autores proponen una división del trabajo: los LLMs recopilan la información y los médicos la interpretan. El ensayo fue unicéntrico, de una sola especialidad y en un solo idioma, y los próximos ensayos deberían comprobar si los LLMs mejoran los resultados de los pacientes."
+                "x": "La versión empresarial añade una evaluación independiente SOC 2 Type 1 (Type 2 prevista para 2027), inicio de sesión único con la terapia y la psiquiatría de Talkspace, informes de uso agregados y desidentificados, y acceso 24/7 a un clínico de crisis con licencia y en vivo."
+              },
+              {
+                "t": "p",
+                "x": "“La AI puede ampliar el acceso al apoyo en salud mental, pero no puede reemplazar el juicio clínico cuando está en juego la seguridad de alguien”, dijo Dr. Nikole Benders-Hadi, directora médica de Talkspace. Tee+ for Military y Tee+ for Oncology añaden formación específica para militares y sus familias, y para personas que viven con cáncer y sus cuidadores."
               }
             ]
           }
@@ -649,89 +763,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "LLM 에이전트 문진,\n전공의와 대등했다",
-          "body": "단일기관 무작위 시험에서 특화 LLM 에이전트가 안과 전공의만큼 문진을 해냈다.",
-          "mini_headline": "문진하는 LLM 에이전트",
+          "headline": "Talkspace의 AI\n가이드 Tee 기업 공급",
+          "body": "Talkspace가 AI 정신건강 가이드 Tee를 기업·EAPs·의료기관에 연다.",
+          "mini_headline": "Talkspace Tee, 기업용 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "임상 진료에서 LLMs의 실제 근거는 여전히 부족하며, 특히 병력 청취(문진) 분야가 그렇다. Luo et al.은 단일기관 전향적 무작위 대조 시험에서 특화 LLM 에이전트가 안과 전공의만큼 효과적으로 문진을 수행할 수 있음을 보였다. 다만 면담 시간과 환자 불안 완화 측면에서는 득실이 있었다."
+                "x": "Universal Health Services 자회사 Talkspace가 AI 정신건강 가이드 Tee for Enterprise를 발표했다. 고용주, EAPs(근로자 지원 프로그램), 정부 기관, 의원급 진료기관, 특정 임상 집단을 위해 만든 버전이다."
               },
               {
                 "t": "p",
-                "x": "공개 라벨로 진행된 이 시험은 중국 광저우의 한 3차 안과 센터에서 환자 172명을 모집해, 경력 3년 이상의 전공의 또는 안과 기록으로 미세조정되고 사전 검증된 LLM 에이전트에 1:1로 무작위 배정했다. 에이전트는 전공의보다 평균 17.67점 더 높은 품질의 병력을 얻었지만, 시간은 거의 세 배 걸렸다(11.2분 vs. 3.1분)."
+                "x": "Tee는 2026년 6월 18세 이상 성인을 위한 전용 AI 정신건강 가이드로 출시됐다. 출시 이후 50,000명 이상이 가입했다. 실시간 위험 감지 기능을 쓰며, 감독 임상의가 개입해 위험을 분류할 수 있다. 면허를 가진 전문가의 치료를 대체하는 것이 아니라 그쪽으로 안내하도록 설계했다."
               },
               {
                 "t": "p",
-                "x": "환자들은 에이전트가 더 많은 인내심과 공감을 보였다고 평가했지만, 불안을 덜어주는 데는 전공의가 낫다고 봤다. 저자들은 LLMs가 정보를 수집하고 의사가 이를 해석하는 분업을 제안한다. 이번 시험은 단일기관·단일 진료과·단일 언어로 진행됐으며, 후속 시험에서는 LLMs가 환자 결과를 개선하는지 검증해야 한다."
+                "x": "기업용 버전에는 독립적인 SOC 2 Type 1 검증(Type 2는 2027년 예정), Talkspace 심리치료·정신의학 서비스와의 싱글 사인온, 비식별화된 집계 이용 보고서, 면허를 가진 위기 대응 임상의와의 24/7 실시간 연결이 추가됐다."
+              },
+              {
+                "t": "p",
+                "x": "Talkspace의 최고의료책임자 Dr. Nikole Benders-Hadi는 “AI는 정신건강 지원에 대한 접근성을 넓힐 수 있지만, 누군가의 안전이 걸린 상황에서 임상적 판단을 대신할 수는 없다”고 말했다. Tee+ for Military와 Tee+ for Oncology는 각각 군인과 그 가족, 암 환자와 보호자를 위한 맞춤 훈련을 더했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LLMエージェント、\n問診で研修医と同等",
-          "body": "単一施設の無作為化試験で、専用LLMエージェントは眼科研修医と同等に問診をこなした。",
-          "mini_headline": "問診するLLMエージェント",
+          "headline": "AIガイドTee、\nTalkspaceが企業へ",
+          "body": "TalkspaceがAIメンタルヘルスガイドTeeを雇用主、EAPs、医療機関へ広げる。",
+          "mini_headline": "Talkspace Tee、企業向けに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "臨床におけるLLMsの実世界エビデンスはまだ限られており、とりわけ問診（病歴聴取）ではそうだ。Luo et al.は単一施設の前向き無作為化比較試験で、専用のLLMエージェントが眼科研修医と同等の有効性で問診を行えることを示した。ただし、面接時間と患者の不安軽減の面ではトレードオフがあった。"
+                "x": "Universal Health Services傘下のTalkspaceは、AIメンタルヘルスガイドのTee for Enterpriseを発表した。雇用主、EAPs（従業員支援プログラム）、政府機関、診療所、特定の臨床集団向けに設計したものだ。"
               },
               {
                 "t": "p",
-                "x": "非盲検の本試験では、中国・広州の三次眼科センターで患者172人を登録し、3年以上の経験を持つ研修医か、眼科記録でファインチューニングされ事前に検証済みのLLMエージェントのいずれかに1:1で無作為に割り付けた。エージェントは研修医より平均17.67点高い質の病歴を得たが、所要時間はほぼ三倍だった（11.2分 vs. 3.1分）。"
+                "x": "Teeは2026年6月、18歳以上の成人向けに専用設計されたAIメンタルヘルスガイドとして始まった。開始以来、50,000人以上が登録している。リアルタイムのリスク検知を使い、監督する臨床医が介入してリスクをトリアージできる。資格を持つ専門家によるケアを置き換えるのではなく、そこへ導くよう設計されている。"
               },
               {
                 "t": "p",
-                "x": "患者はエージェントの方が忍耐強く共感的だと評価したが、不安の軽減では研修医の方が優れていると考えた。著者らは、LLMsが情報を集め、医師がそれを解釈するという分業を提案している。本試験は単一施設・単一診療科・単一言語で行われたものであり、次の試験ではLLMsが患者アウトカムを改善するかを検証すべきだという。"
+                "x": "企業版では、独立したSOC 2 Type 1審査（Type 2は2027年予定）、Talkspaceのセラピーおよび精神科とのシングルサインオン、匿名化した集計利用レポート、資格を持つ危機対応臨床医への24/7のライブアクセスが加わる。"
+              },
+              {
+                "t": "p",
+                "x": "Talkspaceの最高医療責任者であるDr. Nikole Benders-Hadi氏は「AIはメンタルヘルス支援へのアクセスを広げられるが、誰かの安全がかかっているとき、臨床判断を置き換えることはできない」と述べた。Tee+ for MilitaryとTee+ for Oncologyは、軍人とその家族、がんとともに生きる人とその介護者に向けた訓練を加えている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LLM智能体问诊\n表现媲美住院医师",
-          "body": "在一项单中心随机试验中，专用LLM智能体的问诊表现与眼科住院医师相当。",
-          "mini_headline": "LLM智能体采集病史",
+          "headline": "Talkspace向雇主\n和医疗机构推AI向导Tee",
+          "body": "Talkspace将临床医生监督的AI心理健康向导Tee扩展至雇主、EAPs和医疗机构。",
+          "mini_headline": "Talkspace Tee进军企业市场",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "LLMs在临床诊疗中的真实世界证据仍然有限，病史采集领域尤其如此。Luo et al.在一项单中心前瞻性随机对照试验中证明，专用LLM智能体进行病史采集的效果可与眼科住院医师相当，但在问诊时长和缓解患者焦虑方面存在取舍。"
+                "x": "Universal Health Services旗下的Talkspace宣布推出AI心理健康向导Tee for Enterprise，面向雇主、EAPs（员工援助计划）、政府机构、医生诊所及特定临床人群打造。"
               },
               {
                 "t": "p",
-                "x": "这项开放标签试验在中国广州一家三级眼科中心纳入172名患者，按1:1随机分配给具有3年以上经验的住院医师，或经眼科病历微调、此前已验证的LLM智能体。智能体获得的病史质量平均比住院医师高17.67分，但耗时几乎是其三倍（11.2分钟 vs. 3.1分钟）。"
+                "x": "Tee于2026年6月推出，是专为18岁及以上成年人打造的AI心理健康向导。上线以来已有超过50,000人注册。它采用实时风险检测，负责监督的临床医生可介入进行风险分诊；其设计目的是引导用户获得持证专业人员的照护，而非取而代之。"
               },
               {
                 "t": "p",
-                "x": "患者认为智能体更有耐心、更具同理心，但认为住院医师更善于缓解焦虑。作者建议分工协作：LLMs负责收集信息，医生负责解读。该试验为单中心、单专科、单语言研究，后续试验应检验LLMs能否改善患者结局。"
+                "x": "企业版新增了独立的SOC 2 Type 1审查（Type 2计划于2027年进行）、与Talkspace心理治疗和精神科服务的单点登录、去标识化的汇总使用报告，以及24/7随时联系持证危机干预临床医生的通道。"
+              },
+              {
+                "t": "p",
+                "x": "Talkspace首席医疗官Dr. Nikole Benders-Hadi表示：“AI可以扩大心理健康支持的可及性，但当某人的安全受到威胁时，它无法取代临床判断。”Tee+ for Military和Tee+ for Oncology分别为军人及其家属、癌症患者及其照护者增加了针对性训练。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Agente LLM iguala a residentes\nal tomar la historia clínica",
-          "body": "En un ensayo aleatorizado, un agente LLM especializado hizo la anamnesis tan bien como residentes de oftalmología.",
-          "mini_headline": "Un agente LLM toma historias clínicas",
+          "headline": "Talkspace lleva su guía AI Tee\na empleadores y proveedores",
+          "body": "Talkspace extiende Tee, su guía de salud mental con AI supervisada por clínicos, a empleadores, EAPs y proveedores.",
+          "mini_headline": "Talkspace Tee llega a empresas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "La evidencia del mundo real sobre los LLMs en la atención clínica sigue siendo limitada, sobre todo en la anamnesis. En un ensayo controlado aleatorizado, prospectivo y unicéntrico, Luo et al. demuestran que un agente LLM especializado puede realizar la anamnesis con la misma eficacia que los residentes de oftalmología, con contrapartidas en la duración de la entrevista y en el alivio de la ansiedad del paciente."
+                "x": "Talkspace, filial de Universal Health Services, anunció Tee for Enterprise, su guía de salud mental con AI, ahora diseñada para empleadores, EAPs, agencias gubernamentales, consultorios médicos y poblaciones clínicas específicas."
               },
               {
                 "t": "p",
-                "x": "El ensayo abierto incluyó a 172 pacientes de un centro oftalmológico terciario de Guangzhou, China, asignados aleatoriamente 1:1 a un residente con 3 o más años de experiencia o a un agente LLM validado previamente y ajustado con historias oftalmológicas. El agente obtuvo historias de mayor calidad que los residentes, con 17.67 puntos más de media, pero tardó casi tres veces más (11.2 vs. 3.1 min)."
+                "x": "Tee se lanzó en junio de 2026 como una guía de salud mental con AI creada específicamente para adultos de 18+. Más de 50,000 personas se han registrado desde el lanzamiento. Utiliza detección de riesgos en tiempo real y sus clínicos supervisores pueden intervenir para hacer el triaje del riesgo; está diseñada para orientar a las personas hacia atención profesional con licencia, no para reemplazarla."
               },
               {
                 "t": "p",
-                "x": "Los pacientes valoraron que el agente mostraba más paciencia y más empatía, pero consideraron que los residentes eran mejores para reducir la ansiedad. Los autores proponen una división del trabajo: los LLMs recopilan la información y los médicos la interpretan. El ensayo fue unicéntrico, de una sola especialidad y en un solo idioma, y los próximos ensayos deberían comprobar si los LLMs mejoran los resultados de los pacientes."
+                "x": "La versión empresarial añade una evaluación independiente SOC 2 Type 1 (Type 2 prevista para 2027), inicio de sesión único con la terapia y la psiquiatría de Talkspace, informes de uso agregados y desidentificados, y acceso 24/7 a un clínico de crisis con licencia y en vivo."
+              },
+              {
+                "t": "p",
+                "x": "“La AI puede ampliar el acceso al apoyo en salud mental, pero no puede reemplazar el juicio clínico cuando está en juego la seguridad de alguien”, dijo Dr. Nikole Benders-Hadi, directora médica de Talkspace. Tee+ for Military y Tee+ for Oncology añaden formación específica para militares y sus familias, y para personas que viven con cáncer y sus cuidadores."
               }
             ]
           }
@@ -739,15 +869,15 @@
       }
     },
     {
-      "id": "mayo-psc-ct-prediction",
+      "id": "lupus-sledai-local-llm",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Mayo AI 일상 CT로\nPSC 합병증 예측",
-      "body": "Mayo Clinic은 일상 CT로 PSC 합병증을 최대 AUC 0.99로 맞혔다.",
-      "mini_headline": "일상 CT로 PSC 위험 예측",
+      "headline": "개인정보 지키는 LLM\n진료기록으로 루푸스 채점",
+      "body": "오픈소스 LLM이 진료기록에서 SLEDAI-2K 점수를 내고 환자 정보는 지킨다.",
+      "mini_headline": "개인정보 지키는 LLM, 루푸스 채점",
       "tool": "Medicine",
-      "source": "AuntMinnie",
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16580151/rsna-ctbased-ai-models-could-help-predict-psc",
+      "source": "npj Digital Medicine",
+      "url": "https://www.nature.com/articles/s41746-026-03486-5",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -755,125 +885,125 @@
         "blocks": [
           {
             "t": "p",
-            "x": "Mayo Clinic 연구진은 일상적으로 찍는 CT 스캔으로 원발성 경화성 담관염(PSC) 합병증을 예측하는 딥러닝 AI 모델을 개발해 11월 30일 RSNA 2026에서 발표했다. PSC는 담관을 손상시키는 드문 만성 간 질환으로, 약 10,000명 중 한 명꼴로 생긴다."
+            "x": "전신홍반루푸스 질병활동도 지수 2000(SLEDAI-2K)은 SLE 관리에 꼭 필요하지만 손이 많이 간다. 연구진은 실제 전자건강기록에서 SLEDAI-2K 평가를 자동화하려고, 개인정보를 지키면서 특정 모델에 묶이지 않는 대규모 언어모델(LLM) 프레임워크를 만들었다."
           },
           {
             "t": "p",
-            "x": "연구에는 환자 277명이 참여했다. 전체 볼륨 합성곱과 패치 기반 지도 대조 학습, 그래프 기반 3D 딥러닝 방식을 비교했고, 비대상성 진행은 128명(46.2%)에게서 나타났다. 홀드아웃 세트의 AUC는 그래프 모델(0.83), 볼륨 앙상블(0.94), 대조 학습 모델(모델 A 0.97, 모델 B 0.99) 순으로 높았다. 모델 B는 정확도 96%, 민감도 100%, 특이도 91.7%도 기록했다."
+            "x": "프레임워크 개발에는 전문의가 검증한 임상 노트 658건을 정답 데이터로 썼고, 외부 검증은 MIMIC-IV 퇴원 요약 56건으로 했다. 평가한 오픈소스 LLMs는 일곱 개다. 성능이 가장 좋았던 두 층 구조의 GPT-OSS-120B + 검증기는 내부 평가에서 서술자 분류 micro-F1 94.2%, SLEDAI-2K 점수 정확 일치율 86%를 기록했다. 외부 검증에서는 각각 86.9%와 64%였다."
           },
           {
             "t": "p",
-            "x": "공동 제1저자 Yujia Wei, MD, PhD는 “고무적인 점은 일상 진료 중 촬영한 스캔이 환자의 향후 간 합병증 위험을 이해하는 데에도 도움이 될 수 있다는 것”이라고 말했다. 이 모델이 환자 진료를 이끌려면 더 큰 다기관 연구와 전향적 평가가 필요하다."
+            "x": "SLE 환자 108명의 연속 노트 2576건에 적용해 보니, LLMs가 낮은 질병활동도를 꾸준히 유지했다고 판정한 환자는 18.3년 추적 기간에 3기 만성 신장질환, 신대체요법, 입원 발생률이 유의하게 낮았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Mayo AI uses routine CT to\npredict PSC complications",
-          "body": "Mayo Clinic models predicted complications of primary sclerosing cholangitis from routine CT with an AUC of up to 0.99.",
-          "mini_headline": "Routine CT predicts PSC risk",
+          "headline": "A private LLM scores lupus\nactivity from clinical notes",
+          "body": "An open-source LLM pipeline scores the SLEDAI-2K lupus activity index from clinical notes, keeping patient data private.",
+          "mini_headline": "Private LLM scores lupus",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Mayo Clinic researchers developed AI models using deep learning that can predict primary sclerosing cholangitis (PSC) complications from routine CT scans, according to research presented November 30 at RSNA 2026. PSC is a rare, long-term liver disease that damages bile ducts and affects about one in 10,000 people."
+                "x": "The Systemic Lupus Erythematosus Disease Activity Index 2000 (SLEDAI-2K) is a crucial but labor-intensive tool for managing SLE. Researchers developed a privacy-preserving, model-agnostic large language model (LLM) framework to automate SLEDAI-2K assessment from real-world electronic health records."
               },
               {
                 "t": "p",
-                "x": "The study included 277 patients and compared whole-volume convolutional, patch-based supervised contrastive, and graph-based 3D deep learning approaches. Decompensation occurred in 128 patients (46.2%). On the held-out set, AUC rose from the graph model (0.83) to the volumetric ensemble (0.94) to the contrastive models (model A 0.97; model B 0.99). Model B also achieved 96% accuracy, 100% sensitivity and 91.7% specificity."
+                "x": "The framework was developed on a specialist-verified ground truth of 658 clinical notes and externally validated on 56 MIMIC-IV discharge summaries. Seven open-source LLMs were evaluated. The top-performing model, a two-layered GPT-OSS-120B + verifier, achieved a micro-F1 of 94.2% for descriptor classification and an 86% exact match for SLEDAI-2K scores internally, and 86.9% and 64% on external validation."
               },
               {
                 "t": "p",
-                "x": "“What’s encouraging is that scans obtained during routine clinical care may also help us understand a patient’s risk of future liver complications,” said co-lead author Yujia Wei, MD, PhD. Larger multicenter studies and prospective evaluation are needed before the model can guide patient care."
+                "x": "Deployed on 2576 serial notes from 108 SLE patients, patients identified by the LLMs as achieving sustained low disease activity had a significantly lower incidence of stage 3 chronic kidney disease, kidney replacement therapy and hospitalization over 18.3 years of follow-up."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Mayo AI 일상 CT로\nPSC 합병증 예측",
-          "body": "Mayo Clinic은 일상 CT로 PSC 합병증을 최대 AUC 0.99로 맞혔다.",
-          "mini_headline": "일상 CT로 PSC 위험 예측",
+          "headline": "개인정보 지키는 LLM\n진료기록으로 루푸스 채점",
+          "body": "오픈소스 LLM이 진료기록에서 SLEDAI-2K 점수를 내고 환자 정보는 지킨다.",
+          "mini_headline": "개인정보 지키는 LLM, 루푸스 채점",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Mayo Clinic 연구진은 일상적으로 찍는 CT 스캔으로 원발성 경화성 담관염(PSC) 합병증을 예측하는 딥러닝 AI 모델을 개발해 11월 30일 RSNA 2026에서 발표했다. PSC는 담관을 손상시키는 드문 만성 간 질환으로, 약 10,000명 중 한 명꼴로 생긴다."
+                "x": "전신홍반루푸스 질병활동도 지수 2000(SLEDAI-2K)은 SLE 관리에 꼭 필요하지만 손이 많이 간다. 연구진은 실제 전자건강기록에서 SLEDAI-2K 평가를 자동화하려고, 개인정보를 지키면서 특정 모델에 묶이지 않는 대규모 언어모델(LLM) 프레임워크를 만들었다."
               },
               {
                 "t": "p",
-                "x": "연구에는 환자 277명이 참여했다. 전체 볼륨 합성곱과 패치 기반 지도 대조 학습, 그래프 기반 3D 딥러닝 방식을 비교했고, 비대상성 진행은 128명(46.2%)에게서 나타났다. 홀드아웃 세트의 AUC는 그래프 모델(0.83), 볼륨 앙상블(0.94), 대조 학습 모델(모델 A 0.97, 모델 B 0.99) 순으로 높았다. 모델 B는 정확도 96%, 민감도 100%, 특이도 91.7%도 기록했다."
+                "x": "프레임워크 개발에는 전문의가 검증한 임상 노트 658건을 정답 데이터로 썼고, 외부 검증은 MIMIC-IV 퇴원 요약 56건으로 했다. 평가한 오픈소스 LLMs는 일곱 개다. 성능이 가장 좋았던 두 층 구조의 GPT-OSS-120B + 검증기는 내부 평가에서 서술자 분류 micro-F1 94.2%, SLEDAI-2K 점수 정확 일치율 86%를 기록했다. 외부 검증에서는 각각 86.9%와 64%였다."
               },
               {
                 "t": "p",
-                "x": "공동 제1저자 Yujia Wei, MD, PhD는 “고무적인 점은 일상 진료 중 촬영한 스캔이 환자의 향후 간 합병증 위험을 이해하는 데에도 도움이 될 수 있다는 것”이라고 말했다. 이 모델이 환자 진료를 이끌려면 더 큰 다기관 연구와 전향적 평가가 필요하다."
+                "x": "SLE 환자 108명의 연속 노트 2576건에 적용해 보니, LLMs가 낮은 질병활동도를 꾸준히 유지했다고 판정한 환자는 18.3년 추적 기간에 3기 만성 신장질환, 신대체요법, 입원 발생률이 유의하게 낮았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mayo AI、通常CTで\nPSC合併症を予測",
-          "body": "Mayo ClinicのモデルはCTからPSCの合併症をAUC最大0.99で予測した。",
-          "mini_headline": "通常CTでPSCリスクを予測",
+          "headline": "プライバシーを守るLLM\n臨床記録でループスを採点",
+          "body": "オープンソースLLMが臨床記録からSLEDAI-2Kを算出し、患者データは外に出さない。",
+          "mini_headline": "プライバシー保護型LLMがループスを採点",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Mayo Clinicの研究者らは、深層学習を用いて通常のCTスキャンから原発性硬化性胆管炎（PSC）の合併症を予測できるAIモデルを開発した。11月30日にRSNA 2026で発表された研究による。PSCは胆管を傷つける、まれで長期にわたる肝疾患で、約10,000人に一人が罹患する。"
+                "x": "全身性エリテマトーデス疾患活動性指数2000（SLEDAI-2K）はSLEの管理に欠かせないが、手間のかかるツールである。研究チームは、実臨床の電子健康記録からSLEDAI-2K評価を自動化するため、プライバシーを保護し特定のモデルに依存しない大規模言語モデル（LLM）フレームワークを開発した。"
               },
               {
                 "t": "p",
-                "x": "研究には患者277人が参加し、全ボリューム畳み込み、パッチベースの教師あり対照学習、グラフベースの3D深層学習という手法を比較した。非代償化は128人（46.2%）で生じた。ホールドアウトセットでは、AUCはグラフモデル（0.83）からボリュメトリック・アンサンブル（0.94）、対照学習モデル（モデルA 0.97、モデルB 0.99）へと上昇した。モデルBは正解率96%、感度100%、特異度91.7%も達成した。"
+                "x": "フレームワークは専門医が検証した臨床ノート658件の正解データで開発し、MIMIC-IVの退院サマリー56件で外部検証した。七つのオープンソースLLMsを評価した。最も成績の良かった二層構成のGPT-OSS-120B + 検証器は、内部評価で記述子分類のmicro-F1が94.2%、SLEDAI-2Kスコアの完全一致率が86%に達し、外部検証ではそれぞれ86.9%と64%だった。"
               },
               {
                 "t": "p",
-                "x": "共同筆頭著者のYujia Wei, MD, PhDは「励みになるのは、日常診療で撮影されたスキャンが、患者の将来の肝合併症リスクの把握にも役立つかもしれないことだ」と述べた。このモデルを患者のケアに生かすには、より大規模な多施設研究と前向き評価が必要である。"
+                "x": "SLE患者108人の連続ノート2576件に適用したところ、LLMsが低疾患活動性の持続を達成したと判定した患者は、18.3年の追跡期間中にステージ3の慢性腎臓病、腎代替療法、入院の発生率が有意に低かった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mayo AI用常规CT\n预测PSC并发症",
-          "body": "Mayo Clinic模型用常规CT预测原发性硬化性胆管炎并发症，AUC最高达0.99。",
-          "mini_headline": "常规CT预测PSC风险",
+          "headline": "隐私保护型LLM\n从病历评估狼疮活动度",
+          "body": "开源LLM流程从临床记录中评估SLEDAI-2K狼疮活动指数，同时保护患者隐私。",
+          "mini_headline": "隐私保护型LLM评估狼疮",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Mayo Clinic研究人员利用深度学习开发出AI模型，可通过常规CT扫描预测原发性硬化性胆管炎（PSC）的并发症。该研究于11月30日在RSNA 2026上发表。PSC是一种罕见的长期肝病，会损伤胆管，发病率约为每10,000人中一人。"
+                "x": "系统性红斑狼疮疾病活动指数2000（SLEDAI-2K）是管理SLE的重要工具，但评估费时费力。研究人员开发了一个保护隐私、不依赖特定模型的大语言模型（LLM）框架，用于基于真实世界电子健康记录自动完成SLEDAI-2K评估。"
               },
               {
                 "t": "p",
-                "x": "研究纳入277名患者，比较了全容积卷积、基于图块的监督对比学习以及基于图的3D深度学习方法。128名患者（46.2%）出现失代偿。在留出测试集上，AUC从图模型（0.83）到体积集成模型（0.94），再到对比学习模型（模型A 0.97；模型B 0.99）依次升高。模型B还实现了96%的准确率、100%的敏感度和91.7%的特异度。"
+                "x": "该框架基于658份经专科医生核实的临床记录标准数据开发，并在56份MIMIC-IV出院小结上进行了外部验证。研究评估了七个开源LLMs。表现最佳的是双层结构的GPT-OSS-120B + 验证器，在内部评估中描述项分类的micro-F1达94.2%，SLEDAI-2K评分完全一致率达86%；外部验证中分别为86.9%和64%。"
               },
               {
                 "t": "p",
-                "x": "共同第一作者Yujia Wei, MD, PhD表示：“令人鼓舞的是，常规临床诊疗中获得的扫描也可能帮助我们了解患者未来发生肝脏并发症的风险。”在该模型能够指导患者诊疗之前，还需要更大规模的多中心研究和前瞻性评估。"
+                "x": "在108名SLE患者的2576份连续记录上部署后，被LLMs判定为持续低疾病活动的患者，在18.3年随访期间3期慢性肾病、肾脏替代治疗和住院的发生率显著更低。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una AI de Mayo usa CT de rutina\ny predice complicaciones de PSC",
-          "body": "Mayo Clinic predijo complicaciones de colangitis esclerosante primaria con CT rutinarias y un AUC de hasta 0.99.",
-          "mini_headline": "La CT de rutina predice el riesgo de PSC",
+          "headline": "Un LLM privado puntúa la\nactividad del lupus en notas",
+          "body": "Un LLM de código abierto calcula el índice SLEDAI-2K del lupus desde notas clínicas sin exponer datos de pacientes.",
+          "mini_headline": "Un LLM privado puntúa el lupus",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Investigadores de Mayo Clinic desarrollaron modelos de AI basados en aprendizaje profundo capaces de predecir complicaciones de la colangitis esclerosante primaria (PSC) a partir de CT de rutina, según una investigación presentada el 30 de noviembre en RSNA 2026. La PSC es una enfermedad hepática rara y de larga evolución que daña los conductos biliares y afecta aproximadamente a una de cada 10,000 personas."
+                "x": "El Índice de Actividad de la Enfermedad del Lupus Eritematoso Sistémico 2000 (SLEDAI-2K) es una herramienta crucial pero laboriosa para el manejo del SLE. Los investigadores desarrollaron un marco de modelo de lenguaje grande (LLM) que preserva la privacidad y es agnóstico al modelo para automatizar la evaluación del SLEDAI-2K a partir de historias clínicas electrónicas del mundo real."
               },
               {
                 "t": "p",
-                "x": "El estudio incluyó a 277 pacientes y comparó enfoques de aprendizaje profundo 3D: convolucional de volumen completo, contrastivo supervisado basado en parches y basado en grafos. La descompensación se produjo en 128 pacientes (46.2%). En el conjunto reservado, el AUC aumentó del modelo de grafos (0.83) al ensamble volumétrico (0.94) y a los modelos contrastivos (modelo A 0.97; modelo B 0.99). El modelo B también alcanzó un 96% de exactitud, un 100% de sensibilidad y un 91.7% de especificidad."
+                "x": "El marco se desarrolló sobre un estándar de referencia de 658 notas clínicas verificado por especialistas y se validó externamente con 56 resúmenes de alta de MIMIC-IV. Se evaluaron siete LLMs de código abierto. El modelo con mejor desempeño, un GPT-OSS-120B de dos capas + verificador, alcanzó un micro-F1 del 94.2% en la clasificación de descriptores y una coincidencia exacta del 86% en las puntuaciones SLEDAI-2K a nivel interno, y del 86.9% y 64% en la validación externa."
               },
               {
                 "t": "p",
-                "x": "“Lo alentador es que los estudios obtenidos durante la atención clínica de rutina también pueden ayudarnos a comprender el riesgo de un paciente de sufrir futuras complicaciones hepáticas”, dijo Yujia Wei, MD, PhD, coautor principal. Se necesitan estudios multicéntricos más amplios y una evaluación prospectiva antes de que el modelo pueda guiar la atención de los pacientes."
+                "x": "Al aplicarlo a 2576 notas seriadas de 108 pacientes con SLE, los pacientes que los LLMs identificaron como en actividad baja y sostenida de la enfermedad tuvieron una incidencia significativamente menor de enfermedad renal crónica en estadio 3, terapia de reemplazo renal y hospitalización durante 18.3 años de seguimiento."
               }
             ]
           }
@@ -881,89 +1011,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Mayo AI 일상 CT로\nPSC 합병증 예측",
-          "body": "Mayo Clinic은 CT로 PSC 합병증을 최대 AUC 0.99로 예측했다.",
-          "mini_headline": "일상 CT로 PSC 위험 예측",
+          "headline": "개인정보 지키는 LLM\n진료기록으로 루푸스 채점",
+          "body": "오픈소스 LLM이 진료기록에서 SLEDAI-2K 점수를 내고 환자 정보는 지킨다.",
+          "mini_headline": "개인정보 지키는 LLM, 루푸스 채점",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Mayo Clinic 연구진이 딥러닝을 활용해 일상적인 CT 스캔으로 원발성 경화성 담관염(PSC) 합병증을 예측하는 AI 모델을 개발했다고 11월 30일 RSNA 2026에서 발표했다. PSC는 담관을 손상시키는 드문 만성 간 질환으로, 약 10,000명 중 한 명꼴로 발생한다."
+                "x": "전신홍반루푸스 질병활동도 지수 2000(SLEDAI-2K)은 SLE 관리에 핵심적이지만 손이 많이 가는 도구다. 연구진은 실제 전자건강기록에서 SLEDAI-2K 평가를 자동화하기 위해 개인정보를 보호하고 특정 모델에 의존하지 않는 대규모 언어모델(LLM) 프레임워크를 개발했다."
               },
               {
                 "t": "p",
-                "x": "연구에는 환자 277명이 참여했으며, 전체 볼륨 합성곱, 패치 기반 지도 대조 학습, 그래프 기반 3D 딥러닝 방식을 비교했다. 비대상성 진행은 128명(46.2%)에서 나타났다. 홀드아웃 세트에서 AUC는 그래프 모델(0.83)에서 볼륨 앙상블(0.94), 대조 학습 모델(모델 A 0.97, 모델 B 0.99) 순으로 높아졌다. 모델 B는 정확도 96%, 민감도 100%, 특이도 91.7%도 기록했다."
+                "x": "프레임워크는 전문의가 검증한 임상 노트 658건의 정답 데이터로 개발했고, MIMIC-IV 퇴원 요약 56건으로 외부 검증을 거쳤다. 오픈소스 LLMs 일곱 개를 평가했다. 가장 성능이 좋은 모델인 두 층 구조의 GPT-OSS-120B + 검증기는 내부 평가에서 서술자 분류 micro-F1 94.2%, SLEDAI-2K 점수 정확 일치율 86%를 기록했고, 외부 검증에서는 각각 86.9%와 64%였다."
               },
               {
                 "t": "p",
-                "x": "공동 제1저자 Yujia Wei, MD, PhD는 “고무적인 점은 일상 진료 중 촬영한 스캔이 환자의 향후 간 합병증 위험을 이해하는 데에도 도움이 될 수 있다는 것”이라고 말했다. 이 모델이 환자 진료를 이끌려면 더 큰 다기관 연구와 전향적 평가가 필요하다."
+                "x": "SLE 환자 108명의 연속 노트 2576건에 적용한 결과, LLMs가 지속적인 낮은 질병활동도를 달성했다고 판정한 환자는 18.3년의 추적 기간 동안 3기 만성 신장질환, 신대체요법, 입원 발생률이 유의하게 낮았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mayo AI、通常CTで\nPSC合併症を予測",
-          "body": "Mayo ClinicのモデルはCTからPSCの合併症をAUC最大0.99で予測した。",
-          "mini_headline": "通常CTでPSCリスクを予測",
+          "headline": "プライバシーを守るLLM\n臨床記録でループスを採点",
+          "body": "オープンソースLLMが臨床記録からSLEDAI-2Kを算出し、患者データは外に出さない。",
+          "mini_headline": "プライバシー保護型LLMがループスを採点",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Mayo Clinicの研究者らは、深層学習を用いて通常のCTスキャンから原発性硬化性胆管炎（PSC）の合併症を予測できるAIモデルを開発した。11月30日にRSNA 2026で発表された研究による。PSCは胆管を傷つける、まれで長期にわたる肝疾患で、約10,000人に一人が罹患する。"
+                "x": "全身性エリテマトーデス疾患活動性指数2000（SLEDAI-2K）はSLEの管理に欠かせないが、手間のかかるツールである。研究チームは、実臨床の電子健康記録からSLEDAI-2K評価を自動化するため、プライバシーを保護し特定のモデルに依存しない大規模言語モデル（LLM）フレームワークを開発した。"
               },
               {
                 "t": "p",
-                "x": "研究には患者277人が参加し、全ボリューム畳み込み、パッチベースの教師あり対照学習、グラフベースの3D深層学習という手法を比較した。非代償化は128人（46.2%）で生じた。ホールドアウトセットでは、AUCはグラフモデル（0.83）からボリュメトリック・アンサンブル（0.94）、対照学習モデル（モデルA 0.97、モデルB 0.99）へと上昇した。モデルBは正解率96%、感度100%、特異度91.7%も達成した。"
+                "x": "フレームワークは専門医が検証した臨床ノート658件の正解データで開発し、MIMIC-IVの退院サマリー56件で外部検証した。七つのオープンソースLLMsを評価した。最も成績の良かった二層構成のGPT-OSS-120B + 検証器は、内部評価で記述子分類のmicro-F1が94.2%、SLEDAI-2Kスコアの完全一致率が86%に達し、外部検証ではそれぞれ86.9%と64%だった。"
               },
               {
                 "t": "p",
-                "x": "共同筆頭著者のYujia Wei, MD, PhDは「励みになるのは、日常診療で撮影されたスキャンが、患者の将来の肝合併症リスクの把握にも役立つかもしれないことだ」と述べた。このモデルを患者のケアに生かすには、より大規模な多施設研究と前向き評価が必要である。"
+                "x": "SLE患者108人の連続ノート2576件に適用したところ、LLMsが低疾患活動性の持続を達成したと判定した患者は、18.3年の追跡期間中にステージ3の慢性腎臓病、腎代替療法、入院の発生率が有意に低かった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mayo AI用常规CT\n预测PSC并发症",
-          "body": "Mayo Clinic模型用常规CT预测原发性硬化性胆管炎并发症，AUC最高达0.99。",
-          "mini_headline": "常规CT预测PSC风险",
+          "headline": "隐私保护型LLM\n从病历评估狼疮活动度",
+          "body": "开源LLM流程从临床记录中评估SLEDAI-2K狼疮活动指数，同时保护患者隐私。",
+          "mini_headline": "隐私保护型LLM评估狼疮",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Mayo Clinic研究人员利用深度学习开发出AI模型，可通过常规CT扫描预测原发性硬化性胆管炎（PSC）的并发症。该研究于11月30日在RSNA 2026上发表。PSC是一种罕见的长期肝病，会损伤胆管，发病率约为每10,000人中一人。"
+                "x": "系统性红斑狼疮疾病活动指数2000（SLEDAI-2K）是管理SLE的重要工具，但评估费时费力。研究人员开发了一个保护隐私、不依赖特定模型的大语言模型（LLM）框架，用于基于真实世界电子健康记录自动完成SLEDAI-2K评估。"
               },
               {
                 "t": "p",
-                "x": "研究纳入277名患者，比较了全容积卷积、基于图块的监督对比学习以及基于图的3D深度学习方法。128名患者（46.2%）出现失代偿。在留出测试集上，AUC从图模型（0.83）到体积集成模型（0.94），再到对比学习模型（模型A 0.97；模型B 0.99）依次升高。模型B还实现了96%的准确率、100%的敏感度和91.7%的特异度。"
+                "x": "该框架基于658份经专科医生核实的临床记录标准数据开发，并在56份MIMIC-IV出院小结上进行了外部验证。研究评估了七个开源LLMs。表现最佳的是双层结构的GPT-OSS-120B + 验证器，在内部评估中描述项分类的micro-F1达94.2%，SLEDAI-2K评分完全一致率达86%；外部验证中分别为86.9%和64%。"
               },
               {
                 "t": "p",
-                "x": "共同第一作者Yujia Wei, MD, PhD表示：“令人鼓舞的是，常规临床诊疗中获得的扫描也可能帮助我们了解患者未来发生肝脏并发症的风险。”在该模型能够指导患者诊疗之前，还需要更大规模的多中心研究和前瞻性评估。"
+                "x": "在108名SLE患者的2576份连续记录上部署后，被LLMs判定为持续低疾病活动的患者，在18.3年随访期间3期慢性肾病、肾脏替代治疗和住院的发生率显著更低。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una AI de Mayo usa CT de rutina\ny predice complicaciones de PSC",
-          "body": "Mayo Clinic predijo complicaciones de colangitis esclerosante primaria con CT rutinarias y un AUC de hasta 0.99.",
-          "mini_headline": "La CT de rutina predice el riesgo de PSC",
+          "headline": "Un LLM privado puntúa la\nactividad del lupus en notas",
+          "body": "Un LLM de código abierto calcula el índice SLEDAI-2K del lupus desde notas clínicas sin exponer datos de pacientes.",
+          "mini_headline": "Un LLM privado puntúa el lupus",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Investigadores de Mayo Clinic desarrollaron modelos de AI basados en aprendizaje profundo capaces de predecir complicaciones de la colangitis esclerosante primaria (PSC) a partir de CT de rutina, según una investigación presentada el 30 de noviembre en RSNA 2026. La PSC es una enfermedad hepática rara y de larga evolución que daña los conductos biliares y afecta aproximadamente a una de cada 10,000 personas."
+                "x": "El Índice de Actividad de la Enfermedad del Lupus Eritematoso Sistémico 2000 (SLEDAI-2K) es una herramienta crucial pero laboriosa para el manejo del SLE. Los investigadores desarrollaron un marco de modelo de lenguaje grande (LLM) que preserva la privacidad y es agnóstico al modelo para automatizar la evaluación del SLEDAI-2K a partir de historias clínicas electrónicas del mundo real."
               },
               {
                 "t": "p",
-                "x": "El estudio incluyó a 277 pacientes y comparó enfoques de aprendizaje profundo 3D: convolucional de volumen completo, contrastivo supervisado basado en parches y basado en grafos. La descompensación se produjo en 128 pacientes (46.2%). En el conjunto reservado, el AUC aumentó del modelo de grafos (0.83) al ensamble volumétrico (0.94) y a los modelos contrastivos (modelo A 0.97; modelo B 0.99). El modelo B también alcanzó un 96% de exactitud, un 100% de sensibilidad y un 91.7% de especificidad."
+                "x": "El marco se desarrolló sobre un estándar de referencia de 658 notas clínicas verificado por especialistas y se validó externamente con 56 resúmenes de alta de MIMIC-IV. Se evaluaron siete LLMs de código abierto. El modelo con mejor desempeño, un GPT-OSS-120B de dos capas + verificador, alcanzó un micro-F1 del 94.2% en la clasificación de descriptores y una coincidencia exacta del 86% en las puntuaciones SLEDAI-2K a nivel interno, y del 86.9% y 64% en la validación externa."
               },
               {
                 "t": "p",
-                "x": "“Lo alentador es que los estudios obtenidos durante la atención clínica de rutina también pueden ayudarnos a comprender el riesgo de un paciente de sufrir futuras complicaciones hepáticas”, dijo Yujia Wei, MD, PhD, coautor principal. Se necesitan estudios multicéntricos más amplios y una evaluación prospectiva antes de que el modelo pueda guiar la atención de los pacientes."
+                "x": "Al aplicarlo a 2576 notas seriadas de 108 pacientes con SLE, los pacientes que los LLMs identificaron como en actividad baja y sostenida de la enfermedad tuvieron una incidencia significativamente menor de enfermedad renal crónica en estadio 3, terapia de reemplazo renal y hospitalización durante 18.3 años de seguimiento."
               }
             ]
           }
@@ -971,171 +1101,195 @@
       }
     },
     {
-      "id": "mittr-pfizer-ai-drug-industry",
+      "id": "medcity-young-adults-ai-health-advice",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Pfizer “신약 개발\n모든 단계에 AI”",
-      "body": "Pfizer는 업계에 번지는 AI가 벌써 신약 개발 전반을 좌우한다고 말한다.",
-      "mini_headline": "신약 개발에 스며든 AI",
+      "headline": "젊은 성인일수록\n건강 조언은 AI에",
+      "body": "Harris Poll 조사에서 Gen Z 10명 중 셋꼴로 AI 챗봇을 믿었다.",
+      "mini_headline": "젊은 층, 건강 조언은 AI에",
       "tool": "Medicine",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MedCity News",
+      "url": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "새 조사에서 젊은 성인일수록 건강 조언을 AI 챗봇이나 소셜미디어에서 찾는 경향이 강했다. 연령대와 상관없이 성인들은 언제 어디서 진료를 받을지 정하는 데 애를 먹기도 했다."
+          },
+          {
             "t": "img",
-            "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-            "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+            "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "Pfizer는 AI가 이미 신약 개발 과정의 “모든” 부분에 영향을 준다고 말한다. Anthropic의 CEO Dario Amodei는 생물학자를 채용하고 바이오테크 기업을 인수하면서, AI가 알츠하이머병과 심장마비, 정신질환을 “십 년도 안 되어” “과거의 유물”로 만들 것이라고 주장해 왔다. 하지만 신약은 보통 인체 시험에만 일곱 해를 쓰고, Google의 AI-drug 분사 기업 Isomorphic Labs는 11월 $5B 규모 자금을 조달하고도 아직 인체 시험을 하나도 시작하지 않았다."
+            "x": "The Harris Poll과 Conduit Health Partners가 새로 낸 조사에 따르면 Gen Z 성인(18-29세) 10명 중 세 명 가까이가 AI 챗봇을 믿을 만한 건강 정보원으로 꼽았다. 베이비붐 세대(Baby Boomers, 62-80세)는 6%에 그쳤다. 소셜미디어로 건강 정보를 얻는 데 거부감이 없다는 응답도 Gen Z는 26%, Baby Boomers는 1%였다."
           },
           {
             "t": "p",
-            "x": "Pfizer의 최고과학책임자이자 R&D 총괄 사장인 Chris Boshoff는 Pfizer에서 AI가 문서 초안 작성부터 의약품을 파는 140개국에서 들어오는 수천 건의 안전성 보고서 요약까지 “모든 일에” 이미 쓰인다고 말한다. Pfizer는 지난 5월 신약 분자를 위한 자체 생성 모델 FLOWR를 공개했다."
+            "x": "간호사 주도 헬스케어 솔루션 기업 Conduit Health Partners가 의뢰해 2026년 10월 U.S.(미국) 성인 2,003명에게 물은 이번 조사에서, 지난 한 해 건강 문제를 겪은 성인의 74%가 어디서 진료를 받을지 정하기 어려웠다고 답했다. Gen Z 응답자는 적절한 진료 장소를 몰라 망설인 비율이 Boomers의 두 배를 넘었고(42% 대 19%), 26%는 달리 갈 곳을 몰라 응급실을 찾은 적이 있었다."
           },
           {
             "t": "p",
-            "x": "Boshoff는 후기 임상에서 성공적으로 시험할 만한 유망 신약 수를 두 배로 늘리는 것이 Pfizer의 목표라고 말한다. 그는 “AI로 하루아침에 해결되는 일이 아니다”라며 “우리에게는 그것이 매일 하는 모든 일에 서서히 스며들고 있다”고 덧붙인다."
+            "x": "응답자의 78%는 24시간 의료 상담 전화를 쓸 것 같다고 답했다. Conduit Health Partners의 Cheryl Dalton-Norman 사장은 “증상이 있을 때는 어떤 디지털 출발점이든 임상의에게 이어지는 명확하고 쉬운 경로를 제공해야 한다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Pfizer says AI now touches\nevery step of drug development",
-          "body": "Pfizer says AI already shapes every part of drug development as it spreads through the industry from within.",
-          "mini_headline": "AI inside drug development",
+          "headline": "Survey: younger adults lean\non AI for health advice",
+          "body": "A Harris Poll survey for Conduit Health Partners finds nearly three in 10 Gen Z adults trust AI chatbots on health.",
+          "mini_headline": "Young adults ask AI on health",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "A new survey shows that younger adults are more likely to turn to AI chatbots or social media for health advice, and that adults of all ages sometimes struggle with knowing when and where to seek medical care."
+              },
+              {
                 "t": "img",
-                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pfizer says AI is already affecting \"every\" part of the drug development process. Anthropic's CEO Dario Amodei has been hiring biologists, buying biotech companies, and claiming AI will turn Alzheimer's disease, heart attacks, and mental illness into “relics of the past” in “less than a decade.” But a new drug typically spends seven years in human testing, and Google's AI-drug spinout Isomorphic Labs, despite raising $5 billion in November, has yet to initiate any human trials."
+                "x": "New research from The Harris Poll and Conduit Health Partners shows that nearly three in 10 Gen Z adults (ages 18-29) consider AI chatbots a trusted source of health information, compared with just 6% of Baby Boomers (ages 62-80). 26% of Gen Z respondents were comfortable getting health information from social media, compared with just 1% of Baby Boomers."
               },
               {
                 "t": "p",
-                "x": "At Pfizer, says Chris Boshoff, its chief scientific officer and president of R&D, AI is already being used “for everything,” including drafting documents and summarizing thousands of safety reports from the 140 countries where it sells drugs. Last May, Pfizer presented its own generative model for new drug molecules, FLOWR."
+                "x": "The survey of 2,003 U.S. adults, conducted in October 2026 on behalf of Conduit Health Partners, a nurse-led healthcare solutions company, found 74% of adults who had a health concern in the past year reported difficulty deciding where to seek care. Gen Z respondents were more than twice as likely as Boomers to be uncertain about the appropriate care setting (42% vs 19%), and 26% had visited an emergency room because they weren’t sure where else to go."
               },
               {
                 "t": "p",
-                "x": "Boshoff says Pfizer's goal is to double the number of promising drugs it can successfully test in late-stage studies. “This isn’t solved in a day by AI,” he says. “For us, it’s creeping into everything we are doing every day.”"
+                "x": "78% of respondents said they would likely use a 24-hour medical advice line. “Any digital starting point should offer a clear, easy path to a clinician when symptoms are involved,” said Cheryl Dalton-Norman, president of Conduit Health Partners."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Pfizer “신약 개발\n모든 단계에 AI”",
-          "body": "Pfizer는 업계에 번지는 AI가 벌써 신약 개발 전반을 좌우한다고 말한다.",
-          "mini_headline": "신약 개발에 스며든 AI",
+          "headline": "젊은 성인일수록\n건강 조언은 AI에",
+          "body": "Harris Poll 조사에서 Gen Z 10명 중 셋꼴로 AI 챗봇을 믿었다.",
+          "mini_headline": "젊은 층, 건강 조언은 AI에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "새 조사에서 젊은 성인일수록 건강 조언을 AI 챗봇이나 소셜미디어에서 찾는 경향이 강했다. 연령대와 상관없이 성인들은 언제 어디서 진료를 받을지 정하는 데 애를 먹기도 했다."
+              },
+              {
                 "t": "img",
-                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pfizer는 AI가 이미 신약 개발 과정의 “모든” 부분에 영향을 준다고 말한다. Anthropic의 CEO Dario Amodei는 생물학자를 채용하고 바이오테크 기업을 인수하면서, AI가 알츠하이머병과 심장마비, 정신질환을 “십 년도 안 되어” “과거의 유물”로 만들 것이라고 주장해 왔다. 하지만 신약은 보통 인체 시험에만 일곱 해를 쓰고, Google의 AI-drug 분사 기업 Isomorphic Labs는 11월 $5B 규모 자금을 조달하고도 아직 인체 시험을 하나도 시작하지 않았다."
+                "x": "The Harris Poll과 Conduit Health Partners가 새로 낸 조사에 따르면 Gen Z 성인(18-29세) 10명 중 세 명 가까이가 AI 챗봇을 믿을 만한 건강 정보원으로 꼽았다. 베이비붐 세대(Baby Boomers, 62-80세)는 6%에 그쳤다. 소셜미디어로 건강 정보를 얻는 데 거부감이 없다는 응답도 Gen Z는 26%, Baby Boomers는 1%였다."
               },
               {
                 "t": "p",
-                "x": "Pfizer의 최고과학책임자이자 R&D 총괄 사장인 Chris Boshoff는 Pfizer에서 AI가 문서 초안 작성부터 의약품을 파는 140개국에서 들어오는 수천 건의 안전성 보고서 요약까지 “모든 일에” 이미 쓰인다고 말한다. Pfizer는 지난 5월 신약 분자를 위한 자체 생성 모델 FLOWR를 공개했다."
+                "x": "간호사 주도 헬스케어 솔루션 기업 Conduit Health Partners가 의뢰해 2026년 10월 U.S.(미국) 성인 2,003명에게 물은 이번 조사에서, 지난 한 해 건강 문제를 겪은 성인의 74%가 어디서 진료를 받을지 정하기 어려웠다고 답했다. Gen Z 응답자는 적절한 진료 장소를 몰라 망설인 비율이 Boomers의 두 배를 넘었고(42% 대 19%), 26%는 달리 갈 곳을 몰라 응급실을 찾은 적이 있었다."
               },
               {
                 "t": "p",
-                "x": "Boshoff는 후기 임상에서 성공적으로 시험할 만한 유망 신약 수를 두 배로 늘리는 것이 Pfizer의 목표라고 말한다. 그는 “AI로 하루아침에 해결되는 일이 아니다”라며 “우리에게는 그것이 매일 하는 모든 일에 서서히 스며들고 있다”고 덧붙인다."
+                "x": "응답자의 78%는 24시간 의료 상담 전화를 쓸 것 같다고 답했다. Conduit Health Partners의 Cheryl Dalton-Norman 사장은 “증상이 있을 때는 어떤 디지털 출발점이든 임상의에게 이어지는 명확하고 쉬운 경로를 제공해야 한다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Pfizer、AIが\n創薬の全工程に浸透",
-          "body": "Pfizerによれば、AIは業界に内側から広がり、既に創薬のあらゆる部分を形作っている。",
-          "mini_headline": "創薬の内側に入り込むAI",
+          "headline": "調査：若い世代ほど\n健康相談はAI頼み",
+          "body": "Harris Poll調査で、Gen Zの10人に三人近くがAIチャットボットを信頼する。",
+          "mini_headline": "若者は健康相談にAIを使う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "新たな調査によると、若い成人ほど健康のアドバイスを求めてAIチャットボットやソーシャルメディアに頼る傾向が強く、あらゆる年代の成人がいつ、どこで受診すべきか判断に迷うことがある。"
+              },
+              {
                 "t": "img",
-                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pfizerは、AIがすでに創薬プロセスの「あらゆる」部分に影響を与えていると言う。AnthropicのCEOであるDario Amodeiは生物学者を雇い、バイオテク企業を買収し、AIがアルツハイマー病や心臓発作、精神疾患を「十年もたたないうちに」「過去の遺物」に変えると主張してきた。しかし新薬は通常、ヒトでの試験に七年を費やす。GoogleからスピンアウトしたAI-drug企業Isomorphic Labsは、11月に$5B を調達したにもかかわらず、まだヒト試験を一つも開始していない。"
+                "x": "The Harris PollとConduit Health Partnersの新たな調査では、Gen Zの成人（18-29歳）の10人に三人近くがAIチャットボットを信頼できる健康情報源と考えていた。ベビーブーマー世代（Baby Boomers、62-80歳）ではわずか6%だった。ソーシャルメディアから健康情報を得ることに抵抗がないGen Z回答者は26%で、Baby Boomersでは1%にとどまった。"
               },
               {
                 "t": "p",
-                "x": "Pfizerの最高科学責任者でR&D部門プレジデントのChris Boshoffによると、同社ではAIがすでに「あらゆることに」使われており、文書の下書きや、医薬品を販売する140カ国から寄せられる数千件の安全性報告の要約も含まれる。Pfizerは去る5月、新薬分子向けの独自の生成モデルFLOWRを発表した。"
+                "x": "看護師主導のヘルスケアソリューション企業Conduit Health Partnersの依頼で2026年10月にU.S.（米国）の成人2,003人を対象に実施した調査では、過去一年に健康上の懸念があった成人の74%が、どこで受診するかの判断に苦労したと答えた。Gen Zの回答者が適切な受診先に迷う割合はBoomersの二倍超で（42%対19%）、26%は他に行き先がわからず救急外来を受診したことがあった。"
               },
               {
                 "t": "p",
-                "x": "Boshoffは、Pfizerの目標は後期試験で成功裏に検証できる有望な薬の数を倍増させることだと語る。「これはAIで一日にして解決するものではない」と彼は言う。「私たちにとって、それは日々行っているあらゆることに少しずつ入り込んできている」"
+                "x": "回答者の78%は24時間対応の医療相談ラインを利用すると思うと答えた。Conduit Health PartnersのプレジデントであるCheryl Dalton-Norman氏は「症状がある場合、どのようなデジタルの入り口であっても、臨床医への明確で簡単な道筋を示すべきだ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Pfizer称AI已渗透\n药物研发每个环节",
-          "body": "Pfizer表示，AI正从内部向整个行业扩散，并已影响药物研发的每个环节。",
-          "mini_headline": "AI深入药物研发",
+          "headline": "调查：年轻人更倾向\n向AI寻求健康建议",
+          "body": "Harris Poll调查显示，每10名Gen Z中近三人在健康问题上信任AI聊天机器人。",
+          "mini_headline": "年轻人向AI问健康",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "一项新调查显示，年轻成年人更倾向于向AI聊天机器人或社交媒体寻求健康建议，而各年龄段的成年人有时都难以判断何时、何地就医。"
+              },
+              {
                 "t": "img",
-                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pfizer表示，AI已在影响药物研发流程的“每一个”环节。Anthropic的CEO Dario Amodei一直在招聘生物学家、收购生物科技公司，并声称AI将在“不到十年”内让阿尔茨海默病、心脏病发作和精神疾病成为“过去的遗迹”。但一款新药通常要在人体试验中耗费七年，而Google旗下的AI-drug衍生公司Isomorphic Labs尽管在11月融资$5B ，至今仍未启动任何人体试验。"
+                "x": "The Harris Poll与Conduit Health Partners的新研究显示，每10名Gen Z成年人（18-29岁）中近三人将AI聊天机器人视为可信的健康信息来源，而Baby Boomers（62-80岁）仅为6%。26%的Gen Z受访者愿意从社交媒体获取健康信息，而Baby Boomers仅为1%。"
               },
               {
                 "t": "p",
-                "x": "Pfizer首席科学官兼R&D总裁Chris Boshoff表示，AI在Pfizer已被用于“一切”，包括起草文件，以及汇总来自其药品销售所在的140个国家的数千份安全报告。Pfizer在5月发布了自研的新药分子生成模型FLOWR。"
+                "x": "该调查于2026年10月受护士主导的医疗解决方案公司Conduit Health Partners委托，对2,003名U.S.（美国）成年人进行。结果显示，过去一年有健康问题的成年人中，74%表示难以决定去哪里就医。Gen Z受访者不确定合适就医场所的可能性是Boomers的两倍多（42%对19%），26%曾因不知道还能去哪里而前往急诊室。"
               },
               {
                 "t": "p",
-                "x": "Boshoff表示，Pfizer的目标是将能够在后期研究中成功测试的潜力药物数量翻一番。“这不是靠AI一天就能解决的，”他说，“对我们来说，它正逐渐渗透到我们每天所做的一切之中。”"
+                "x": "78%的受访者表示可能会使用24小时医疗咨询热线。Conduit Health Partners总裁Cheryl Dalton-Norman表示：“只要涉及症状，任何数字化入口都应提供一条通往临床医生的清晰、便捷路径。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pfizer: la AI ya abarca todo\nel desarrollo de fármacos",
-          "body": "Pfizer afirma que la AI ya moldea cada parte del desarrollo de fármacos y se extiende por la industria desde dentro.",
-          "mini_headline": "La AI dentro del desarrollo de fármacos",
+          "headline": "Encuesta: los adultos jóvenes\nrecurren a la AI para su salud",
+          "body": "Según un sondeo de Harris Poll para Conduit Health Partners, casi tres de cada 10 Gen Z confían en chatbots de AI.",
+          "mini_headline": "Los jóvenes consultan a la AI sobre salud",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Una nueva encuesta muestra que los adultos más jóvenes son más propensos a recurrir a chatbots de AI o a las redes sociales para obtener consejos de salud, y que los adultos de todas las edades a veces tienen dificultades para saber cuándo y dónde buscar atención médica."
+              },
+              {
                 "t": "img",
-                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pfizer afirma que la AI ya está influyendo en “cada” parte del proceso de desarrollo de fármacos. El CEO de Anthropic, Dario Amodei, ha estado contratando biólogos, comprando empresas biotecnológicas y asegurando que la AI convertirá la enfermedad de Alzheimer, los infartos y las enfermedades mentales en “reliquias del pasado” en “menos de una década”. Pero un nuevo fármaco suele pasar siete años en ensayos con humanos, y Isomorphic Labs, la escisión de Google dedicada a fármacos con AI (AI-drug), pese a haber recaudado 5 mil millones de dólares en noviembre, aún no ha iniciado ningún ensayo en humanos."
+                "x": "Una nueva investigación de The Harris Poll y Conduit Health Partners muestra que casi tres de cada 10 adultos de la Gen Z (de 18-29 años) consideran los chatbots de AI una fuente fiable de información sobre salud, frente a solo el 6% de los Baby Boomers (de 62-80 años). El 26% de los encuestados de la Gen Z se sentía cómodo obteniendo información de salud en redes sociales, frente a solo el 1% de los Baby Boomers."
               },
               {
                 "t": "p",
-                "x": "En Pfizer, según Chris Boshoff, su director científico y presidente de R&D, la AI ya se usa “para todo”, incluida la redacción de documentos y el resumen de miles de informes de seguridad procedentes de los 140 países donde vende medicamentos. El pasado mayo, Pfizer presentó FLOWR, su propio modelo generativo de nuevas moléculas farmacológicas."
+                "x": "La encuesta a 2,003 adultos de Estados Unidos (U.S.), realizada en octubre de 2026 por encargo de Conduit Health Partners, una empresa de soluciones sanitarias dirigida por personal de enfermería, halló que el 74% de los adultos que tuvieron un problema de salud en el último año tuvo dificultades para decidir dónde buscar atención. Los encuestados de la Gen Z tenían más del doble de probabilidades que los Boomers de no saber cuál era el entorno de atención adecuado (42% frente a 19%), y el 26% había acudido a urgencias por no saber a qué otro lugar ir."
               },
               {
                 "t": "p",
-                "x": "Boshoff dice que el objetivo de Pfizer es duplicar el número de fármacos prometedores que puede probar con éxito en estudios de fase avanzada. “Esto no lo resuelve la AI en un día”, afirma. “Para nosotros, se está colando en todo lo que hacemos cada día”."
+                "x": "El 78% de los encuestados dijo que probablemente usaría una línea de asesoramiento médico de 24 horas. “Cualquier punto de partida digital debería ofrecer un camino claro y sencillo hacia un clínico cuando hay síntomas de por medio”, afirmó Cheryl Dalton-Norman, presidenta de Conduit Health Partners."
               }
             ]
           }
@@ -1143,109 +1297,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Pfizer “신약 개발\n모든 단계에 AI”",
-          "body": "Pfizer는 업계로 번지는 AI가 이미 신약 개발 전반을 좌우한다고 말한다.",
-          "mini_headline": "신약 개발 속으로 들어온 AI",
+          "headline": "젊은 성인일수록\n건강 조언은 AI에",
+          "body": "Harris Poll 조사에서 Gen Z 10명 중 셋꼴로 AI 챗봇을 믿었다.",
+          "mini_headline": "젊은 층, 건강 조언은 AI에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "새 조사에 따르면 젊은 성인일수록 건강 조언을 얻으려 AI 챗봇이나 소셜미디어를 찾는 경향이 강하며, 모든 연령대의 성인이 언제 어디서 진료를 받아야 할지 판단하는 데 어려움을 겪기도 한다."
+              },
+              {
                 "t": "img",
-                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pfizer는 AI가 이미 신약 개발 과정의 “모든” 부분에 영향을 미치고 있다고 말한다. Anthropic의 CEO Dario Amodei는 생물학자를 채용하고 바이오테크 기업을 인수하며, AI가 알츠하이머병, 심장마비, 정신질환을 “십 년도 안 되어” “과거의 유물”로 만들 것이라고 주장해 왔다. 그러나 신약은 보통 인체 시험에만 일곱 해를 보내며, Google의 AI-drug 분사 기업 Isomorphic Labs는 11월 $5B 규모의 자금을 조달했음에도 아직 인체 시험을 하나도 시작하지 않았다."
+                "x": "The Harris Poll과 Conduit Health Partners의 새 조사에 따르면 Gen Z 성인(18-29세) 10명 중 세 명 가까이가 AI 챗봇을 신뢰할 만한 건강 정보원으로 여겼다. 베이비붐 세대(Baby Boomers, 62-80세)는 6%에 그쳤다. 소셜미디어에서 건강 정보를 얻는 데 거부감이 없다는 Gen Z 응답자는 26%로, Baby Boomers의 1%와 대비됐다."
               },
               {
                 "t": "p",
-                "x": "Pfizer의 최고과학책임자이자 R&D 총괄 사장인 Chris Boshoff는 Pfizer에서 AI가 이미 문서 초안 작성, 의약품을 판매하는 140개국에서 들어오는 수천 건의 안전성 보고서 요약 등 “모든 일에” 쓰이고 있다고 말한다. Pfizer는 지난 5월 신약 분자를 위한 자체 생성 모델 FLOWR를 공개했다."
+                "x": "간호사 주도 헬스케어 솔루션 기업 Conduit Health Partners의 의뢰로 2026년 10월 U.S.(미국) 성인 2,003명을 대상으로 실시한 이번 조사에서, 지난 한 해 건강 문제가 있었던 성인의 74%가 어디서 진료를 받을지 결정하기 어려웠다고 답했다. Gen Z 응답자는 적절한 진료 장소를 몰라 망설인 비율이 Boomers의 두 배를 넘었고(42% 대 19%), 26%는 달리 갈 곳을 몰라 응급실을 찾은 적이 있었다."
               },
               {
                 "t": "p",
-                "x": "Boshoff는 Pfizer의 목표가 후기 임상에서 성공적으로 시험할 수 있는 유망 신약의 수를 두 배로 늘리는 것이라고 말한다. 그는 “AI로 하루아침에 해결되는 일이 아니다”라며 “우리에게는 그것이 매일 하는 모든 일에 서서히 스며들고 있다”고 말한다."
+                "x": "응답자의 78%는 24시간 의료 상담 전화를 이용할 것 같다고 답했다. Conduit Health Partners의 Cheryl Dalton-Norman 사장은 “증상이 있을 때는 어떤 디지털 출발점이든 임상의에게 이어지는 명확하고 쉬운 경로를 제공해야 한다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Pfizer、AIが\n創薬の全工程に浸透",
-          "body": "Pfizerによれば、AIは業界に内側から広がり、既に創薬のあらゆる部分を形作っている。",
-          "mini_headline": "創薬の内側に入り込むAI",
+          "headline": "調査：若い世代ほど\n健康相談はAI頼み",
+          "body": "Harris Poll調査で、Gen Zの10人に三人近くがAIチャットボットを信頼する。",
+          "mini_headline": "若者は健康相談にAIを使う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "新たな調査によると、若い成人ほど健康のアドバイスを求めてAIチャットボットやソーシャルメディアに頼る傾向が強く、あらゆる年代の成人がいつ、どこで受診すべきか判断に迷うことがある。"
+              },
+              {
                 "t": "img",
-                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pfizerは、AIがすでに創薬プロセスの「あらゆる」部分に影響を与えていると言う。AnthropicのCEOであるDario Amodeiは生物学者を雇い、バイオテク企業を買収し、AIがアルツハイマー病や心臓発作、精神疾患を「十年もたたないうちに」「過去の遺物」に変えると主張してきた。しかし新薬は通常、ヒトでの試験に七年を費やす。GoogleからスピンアウトしたAI-drug企業Isomorphic Labsは、11月に$5B を調達したにもかかわらず、まだヒト試験を一つも開始していない。"
+                "x": "The Harris PollとConduit Health Partnersの新たな調査では、Gen Zの成人（18-29歳）の10人に三人近くがAIチャットボットを信頼できる健康情報源と考えていた。ベビーブーマー世代（Baby Boomers、62-80歳）ではわずか6%だった。ソーシャルメディアから健康情報を得ることに抵抗がないGen Z回答者は26%で、Baby Boomersでは1%にとどまった。"
               },
               {
                 "t": "p",
-                "x": "Pfizerの最高科学責任者でR&D部門プレジデントのChris Boshoffによると、同社ではAIがすでに「あらゆることに」使われており、文書の下書きや、医薬品を販売する140カ国から寄せられる数千件の安全性報告の要約も含まれる。Pfizerは去る5月、新薬分子向けの独自の生成モデルFLOWRを発表した。"
+                "x": "看護師主導のヘルスケアソリューション企業Conduit Health Partnersの依頼で2026年10月にU.S.（米国）の成人2,003人を対象に実施した調査では、過去一年に健康上の懸念があった成人の74%が、どこで受診するかの判断に苦労したと答えた。Gen Zの回答者が適切な受診先に迷う割合はBoomersの二倍超で（42%対19%）、26%は他に行き先がわからず救急外来を受診したことがあった。"
               },
               {
                 "t": "p",
-                "x": "Boshoffは、Pfizerの目標は後期試験で成功裏に検証できる有望な薬の数を倍増させることだと語る。「これはAIで一日にして解決するものではない」と彼は言う。「私たちにとって、それは日々行っているあらゆることに少しずつ入り込んできている」"
+                "x": "回答者の78%は24時間対応の医療相談ラインを利用すると思うと答えた。Conduit Health PartnersのプレジデントであるCheryl Dalton-Norman氏は「症状がある場合、どのようなデジタルの入り口であっても、臨床医への明確で簡単な道筋を示すべきだ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Pfizer称AI已渗透\n药物研发每个环节",
-          "body": "Pfizer表示，AI正从内部向整个行业扩散，并已影响药物研发的每个环节。",
-          "mini_headline": "AI深入药物研发",
+          "headline": "调查：年轻人更倾向\n向AI寻求健康建议",
+          "body": "Harris Poll调查显示，每10名Gen Z中近三人在健康问题上信任AI聊天机器人。",
+          "mini_headline": "年轻人向AI问健康",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "一项新调查显示，年轻成年人更倾向于向AI聊天机器人或社交媒体寻求健康建议，而各年龄段的成年人有时都难以判断何时、何地就医。"
+              },
+              {
                 "t": "img",
-                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pfizer表示，AI已在影响药物研发流程的“每一个”环节。Anthropic的CEO Dario Amodei一直在招聘生物学家、收购生物科技公司，并声称AI将在“不到十年”内让阿尔茨海默病、心脏病发作和精神疾病成为“过去的遗迹”。但一款新药通常要在人体试验中耗费七年，而Google旗下的AI-drug衍生公司Isomorphic Labs尽管在11月融资$5B ，至今仍未启动任何人体试验。"
+                "x": "The Harris Poll与Conduit Health Partners的新研究显示，每10名Gen Z成年人（18-29岁）中近三人将AI聊天机器人视为可信的健康信息来源，而Baby Boomers（62-80岁）仅为6%。26%的Gen Z受访者愿意从社交媒体获取健康信息，而Baby Boomers仅为1%。"
               },
               {
                 "t": "p",
-                "x": "Pfizer首席科学官兼R&D总裁Chris Boshoff表示，AI在Pfizer已被用于“一切”，包括起草文件，以及汇总来自其药品销售所在的140个国家的数千份安全报告。Pfizer在5月发布了自研的新药分子生成模型FLOWR。"
+                "x": "该调查于2026年10月受护士主导的医疗解决方案公司Conduit Health Partners委托，对2,003名U.S.（美国）成年人进行。结果显示，过去一年有健康问题的成年人中，74%表示难以决定去哪里就医。Gen Z受访者不确定合适就医场所的可能性是Boomers的两倍多（42%对19%），26%曾因不知道还能去哪里而前往急诊室。"
               },
               {
                 "t": "p",
-                "x": "Boshoff表示，Pfizer的目标是将能够在后期研究中成功测试的潜力药物数量翻一番。“这不是靠AI一天就能解决的，”他说，“对我们来说，它正逐渐渗透到我们每天所做的一切之中。”"
+                "x": "78%的受访者表示可能会使用24小时医疗咨询热线。Conduit Health Partners总裁Cheryl Dalton-Norman表示：“只要涉及症状，任何数字化入口都应提供一条通往临床医生的清晰、便捷路径。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pfizer: la AI ya abarca todo\nel desarrollo de fármacos",
-          "body": "Pfizer afirma que la AI ya moldea cada parte del desarrollo de fármacos y se extiende por la industria desde dentro.",
-          "mini_headline": "La AI dentro del desarrollo de fármacos",
+          "headline": "Encuesta: los adultos jóvenes\nrecurren a la AI para su salud",
+          "body": "Según un sondeo de Harris Poll para Conduit Health Partners, casi tres de cada 10 Gen Z confían en chatbots de AI.",
+          "mini_headline": "Los jóvenes consultan a la AI sobre salud",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Una nueva encuesta muestra que los adultos más jóvenes son más propensos a recurrir a chatbots de AI o a las redes sociales para obtener consejos de salud, y que los adultos de todas las edades a veces tienen dificultades para saber cuándo y dónde buscar atención médica."
+              },
+              {
                 "t": "img",
-                "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg",
-                "cap": "Stephanie Arnett/MIT Technology Review| Adobe Stock"
+                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pfizer afirma que la AI ya está influyendo en “cada” parte del proceso de desarrollo de fármacos. El CEO de Anthropic, Dario Amodei, ha estado contratando biólogos, comprando empresas biotecnológicas y asegurando que la AI convertirá la enfermedad de Alzheimer, los infartos y las enfermedades mentales en “reliquias del pasado” en “menos de una década”. Pero un nuevo fármaco suele pasar siete años en ensayos con humanos, y Isomorphic Labs, la escisión de Google dedicada a fármacos con AI (AI-drug), pese a haber recaudado 5 mil millones de dólares en noviembre, aún no ha iniciado ningún ensayo en humanos."
+                "x": "Una nueva investigación de The Harris Poll y Conduit Health Partners muestra que casi tres de cada 10 adultos de la Gen Z (de 18-29 años) consideran los chatbots de AI una fuente fiable de información sobre salud, frente a solo el 6% de los Baby Boomers (de 62-80 años). El 26% de los encuestados de la Gen Z se sentía cómodo obteniendo información de salud en redes sociales, frente a solo el 1% de los Baby Boomers."
               },
               {
                 "t": "p",
-                "x": "En Pfizer, según Chris Boshoff, su director científico y presidente de R&D, la AI ya se usa “para todo”, incluida la redacción de documentos y el resumen de miles de informes de seguridad procedentes de los 140 países donde vende medicamentos. El pasado mayo, Pfizer presentó FLOWR, su propio modelo generativo de nuevas moléculas farmacológicas."
+                "x": "La encuesta a 2,003 adultos de Estados Unidos (U.S.), realizada en octubre de 2026 por encargo de Conduit Health Partners, una empresa de soluciones sanitarias dirigida por personal de enfermería, halló que el 74% de los adultos que tuvieron un problema de salud en el último año tuvo dificultades para decidir dónde buscar atención. Los encuestados de la Gen Z tenían más del doble de probabilidades que los Boomers de no saber cuál era el entorno de atención adecuado (42% frente a 19%), y el 26% había acudido a urgencias por no saber a qué otro lugar ir."
               },
               {
                 "t": "p",
-                "x": "Boshoff dice que el objetivo de Pfizer es duplicar el número de fármacos prometedores que puede probar con éxito en estudios de fase avanzada. “Esto no lo resuelve la AI en un día”, afirma. “Para nosotros, se está colando en todo lo que hacemos cada día”."
+                "x": "El 78% de los encuestados dijo que probablemente usaría una línea de asesoramiento médico de 24 horas. “Cualquier punto de partida digital debería ofrecer un camino claro y sencillo hacia un clínico cuando hay síntomas de por medio”, afirmó Cheryl Dalton-Norman, presidenta de Conduit Health Partners."
               }
             ]
           }

@@ -1,101 +1,96 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "music",
   "items": [
     {
       "tool": "Music",
-      "category": "music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "title": "Bad Bunny revealed as Deezer's most streamed artist of 2026 (My Deezer Year adds AI label)",
-      "url": "https://www.musicweek.com/digital/read/bad-bunny-revealed-as-deezer-s-most-streamed-artist-of-2026/095619",
-      "source": "Music Week",
-      "published_iso": "2026-11-30T14:43:00Z",
-      "og_image": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-      "excerpt": "Deezer's My Deezer Year 2026 recap includes an AI label for the first time: if any of a user's most-streamed albums contain fully AI-generated tracks, they are tagged in the recap. Deezer says it keeps detecting, tagging and removing AI music from algorithmic recommendations.",
-      "rationale": "New listener-facing feature: Deezer's year-end recap now flags fully-AI albums — a concrete AI-labelling rollout, distinct from the 11-18 Deezer survey report."
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "published_iso": "2026-12-07T20:00:00+00:00",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
+      "excerpt": "Suno's planned 'Human-Authored' label marks songs with meaningful human creative input; TechCrunch notes the badge does not mean no or minimal AI was used in creation.",
+      "rationale": "Suno's new opt-in Human-Authored badge and Liner Notes are a concrete product change for creators on the biggest AI music platform; TechCrunch adds the critical caveat."
     },
     {
       "tool": "Music",
-      "category": "music",
-      "accent": "#3b6bff",
+      "accent": "#0070f3",
       "motif": "sphere",
-      "title": "NoiseAsh launches Heater 3 intelligent mixing assistant plugin",
-      "url": "https://rekkerd.org/noiseash-launches-heater-3-intelligent-mixing-assistant-plugin/",
-      "source": "Rekkerd.org",
-      "published_iso": "2026-12-04T14:58:18+00:00",
-      "og_image": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-      "excerpt": "NoiseAsh's Heater 3 combines analog-style sound with 'Neural AI-powered processing' via its SENSE intelligent sound shaping and LOBE Neural Analog Modeling, across seven reorderable processors; VST3/AU/AAX, $79.90 intro (reg. $150).",
-      "rationale": "Shipping AI mixing plugin with price and formats — directly usable by producers tomorrow."
+      "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+      "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+      "source": "The Guardian",
+      "published_iso": "2026-12-07T06:00:17+00:00",
+      "og_image": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c",
+      "excerpt": "A leaked major-label report seen by the Guardian shows AI-generated tracks with millions of plays streaming unlabelled on Spotify, Apple Music, YouTube, Tidal and Deezer; Apple says it is asking partners to add AI tags, while Deezer labelled most consistently.",
+      "rationale": "Original reporting on a leaked label audit comparing AI labelling across five DSPs, plus Apple's new partner-tag request; Guardian is the primary over Hypebot's rewrite."
     },
     {
       "tool": "Music",
-      "category": "music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "\"매장서 AI캐럴 틀어볼까\"…'저작권 부담 없는' 연말 배경음악 확산",
-      "url": "https://www.newsis.com/view/NISX20261204_0003896389",
-      "source": "뉴시스",
-      "published_iso": "2026-12-06T09:00:00+09:00",
-      "og_image": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-      "excerpt": "크리스마스를 앞두고 카페·식당·헬스장 등 자영업자 사이에서 저작권료 부담이 없는 AI 생성 캐럴이 매장 배경음악 대안으로 떠오르고 있다. 공연권료 징수 구조와 AI 음악의 저작권 공백 문제를 함께 짚는다.",
-      "rationale": "Store-BGM royalty angle on AI carols — a distinct business/copyright story from the 12-02 Seoul Phil and 12-03 Suno remix cards (brief-approved)."
+      "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song's chorus from a prompt naming only him",
+      "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
+      "source": "Music Business Worldwide",
+      "published_iso": "2026-12-07T15:10:16+00:00",
+      "og_image": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+      "excerpt": "Iowa-based indie artist Zanther has sued Udio, alleging a prompt naming only him produced output recreating his song's chorus; he seeks up to $150,000 per song and destruction of all copies, including those in Udio's datasets.",
+      "rationale": "A new lawsuit from an independent artist (not a major label) with a prompt-to-chorus regurgitation claim - a fresh filing, distinct from the Sony/Udio discovery order."
     },
     {
       "tool": "Music",
-      "category": "music",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Aria-Structure: Methods for Structural Reasoning in Music",
-      "url": "https://arxiv.org/abs/2612.00553",
-      "source": "arXiv",
-      "published_iso": "2026-11-30T23:40:53Z",
-      "og_image": null,
-      "excerpt": "Aria-Structure is a multi-turn musical system where users play a prompt on piano, the model generates continuations, and users can interrupt with follow-up themes that the system interweaves - a chat-like, structure-aware interaction with a symbolic music model.",
-      "rationale": "New research on interactive, chat-like piano co-composition with structural reasoning — novel interaction model for musicians."
+      "title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
+      "url": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
+      "source": "Billboard",
+      "published_iso": "2026-12-07T08:00:00+00:00",
+      "og_image": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+      "excerpt": "The Ivors Academy confirmed that music containing portions generated by artificial intelligence will be ineligible for its 2027 awards, as part of a wider set of rule changes.",
+      "rationale": "Formal 2027 eligibility rule barring music with AI-generated portions - a concrete rule change songwriters entering the Ivors must follow."
     },
     {
       "tool": "Music",
-      "category": "music",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "K팝 시장 'AI 아이돌' 우후죽순…버추얼 이어 새 성공모델 될까",
-      "url": "https://www.yna.co.kr/view/AKR20261204174300005",
-      "source": "연합뉴스",
-      "published_iso": "2026-12-06T07:55:01+09:00",
-      "og_image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-      "excerpt": "서리아·뮤오이십삼·가든라이크 등 멤버의 외모·목소리·음악·영상을 생성형 AI로 구현한 AI 아이돌이 잇달아 데뷔하고 있다. 낮은 제작비가 무기지만 일시적 유행이라는 관측과 인간·AI 공존 전망이 엇갈린다.",
-      "rationale": "Industry-wide K-pop trend piece covering multiple new AI idol debuts (MU023, Gardenlike) beyond the single SEORIA card of 11-25."
+      "title": "Free Polyphonic Pitch Editor, PitchNet 1.0, Now Available",
+      "url": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
+      "source": "Synthtopia",
+      "published_iso": "2026-12-07T13:49:48+00:00",
+      "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/12/pitchnet-polyphonic-pitch-editor.jpg",
+      "excerpt": "Session Loops released PitchNet 1.0, a free AGPL pitch editor that detects and edits individual notes in polyphonic audio, combining neural pitch detection and resynthesis with a PSOLA engine for vocals.",
+      "rationale": "Free, open-source neural polyphonic pitch editor - a tool producers can download and use today, balancing the policy-heavy picks."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.musicweek.com/digital/read/bad-bunny-revealed-as-deezer-s-most-streamed-artist-of-2026/095619": {
+      "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": {
         "verdict": "new",
-        "nearest": "https://musically.com/2026/11/17/deezer-report-ai-music-2026/",
+        "nearest": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
         "new_action": ""
       },
-      "https://rekkerd.org/noiseash-launches-heater-3-intelligent-mixing-assistant-plugin/": {
+      "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report": {
+        "verdict": "new",
+        "nearest": "https://www.rollingstone.com/music/music-news/tidal-bans-ai-music-1235663794/",
+        "new_action": ""
+      },
+      "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/": {
+        "verdict": "new",
+        "nearest": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+        "new_action": ""
+      },
+      "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.bigissue.com/culture/music/ai-composers-ivors-awards/",
+        "new_action": "Ivors Academy officially published its 2027 awards rule changes, making music with AI-generated portions ineligible (11-09 card covered the new Composer Awards' stance, not this formal eligibility rule)."
+      },
+      "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/": {
         "verdict": "new",
         "nearest": "",
-        "new_action": ""
-      },
-      "https://www.newsis.com/view/NISX20261204_0003896389": {
-        "verdict": "new",
-        "nearest": "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/",
-        "new_action": ""
-      },
-      "https://arxiv.org/abs/2612.00553": {
-        "verdict": "new",
-        "nearest": "",
-        "new_action": ""
-      },
-      "https://www.yna.co.kr/view/AKR20261204174300005": {
-        "verdict": "new",
-        "nearest": "https://www.newsis.com/view/NISX20261124_0003881350",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates/follow-ups without a new action: #1 WIRED Tidal purge (same story as 11-25 Rolling Stone 'Tidal bans AI music'; Dec 9 start + 29M figure are implementation detail, not a new decision); #5 Music Ally AI Song Contest recap (follow-up commentary on 12-01 rAIna win); #10 VoicePalette (likely-repeat of 11-30 line-level singer diarization paper, same task). Not picked on score: #2 Peter Gabriel interview (opinion), #9 harmonization arXiv (second arXiv; outlet cap). Deezer pick is a new product feature (AI label in My Deezer Year), not the 11-18 survey. Cross-section: published_urls.json too large to exact-grep with Read-only tools; none of the picks name products/events carded in other sections to my knowledge — orchestrator archive scan should confirm."
+    "note": "Dropped as duplicates/same-story: #1 Music Ally Suno badges (same story as TechCrunch #2, kept TC); #3 Variety / #4 Billboard / #17 CMU YouTube demonetisation reactions (12-05 YouTube blog card; reactions/endorsement only, and brief bars pairing with Suno badges); #7 Hypebot (cluster c5, same leaked report as Guardian #6); #10 WIRED Tidal (likely-repeat of 11-25 Rolling Stone Tidal ban, no new action); #8 Migu MGC (follows 12-06 MiguMusic V1.0, low per brief). Not picked on score: mk.co.kr YouTube Korea AI-disclosure notice (off-list, implementation of 12-05 YouTube policy), Newsis Intract interview, Google Recorder->Gemini (off-list), Paintiano, King's AI principles (AI-copyright absence commentary), Celia Cruz Wrapped (Dec 2, older), three arXiv papers. Cross-section: no music candidate is named in the brief's binding archive.json assignments; picks span 5 distinct outlets (TechCrunch, Guardian, MBW, Billboard, Synthtopia)."
   }
 }

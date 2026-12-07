@@ -7047,6 +7047,108 @@
           "x": "La ponente Mary Elizabeth Westerman, MD, señaló que entre el 35% y el 40% de los pacientes recaen tras BCG y que actualmente ninguna guía recomienda biomarcadores. Los investigadores afirmaron que los hallazgos respaldan evaluar estrategias de tratamiento guiadas por biomarcadores en ensayos prospectivos."
         }
       ]
+    },
+    "medicine/state-health-ai-rules-patchwork": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+          "cap": "Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Pese a los llamados a un mayor control de la AI, el gobierno federal sigue teniendo dificultades para regular esta tecnología. La supervisión limitada obliga a los estados a avanzar con sus propias salvaguardas para el uso de AI en la atención sanitaria, desde los avisos de chatbots hasta los escribas ambientales y la salud mental."
+        },
+        {
+          "t": "p",
+          "x": "En agosto, la FDA publicó un documento de discusión sobre un enfoque basado en el riesgo para regular la GenAI, y la Casa Blanca redactó en diciembre pasado una orden ejecutiva que sostiene que las leyes estatales de AI excesivamente restrictivas podrían quedar desplazadas. “Lo que vemos en AI es que los estados se mueven más rápido de lo que puede moverse el gobierno federal”, dijo Ali Hartley, quien dirige el área jurídica de SimplePractice."
+        },
+        {
+          "t": "p",
+          "x": "Una ley de California establece que, si la AI genera comunicaciones, los profesionales sanitarios deben informarlo a los pacientes, salvo que un proveedor ya las haya revisado. Illinois prohíbe las herramientas de AI para terapia y toma de decisiones terapéuticas, pero permite su uso administrativo y complementario; la AB 406 de Nevada también prohíbe que la AI se haga pasar por un proveedor de salud mental, pero define el trabajo administrativo de otra manera."
+        },
+        {
+          "t": "p",
+          "x": "Nueva York prohibió que los chatbots hablen como terapeutas con usuarios menores de 18 años, y una ley de Washington exige que los chatbots indiquen a los usuarios, al inicio y cada tres horas, que no son humanos; en el caso de menores, cada hora."
+        }
+      ]
+    },
+    "medicine/talkspace-tee-enterprise": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Talkspace, filial de Universal Health Services, anunció Tee for Enterprise, su guía de salud mental con AI, ahora diseñada para empleadores, EAPs, agencias gubernamentales, consultorios médicos y poblaciones clínicas específicas."
+        },
+        {
+          "t": "p",
+          "x": "Tee se lanzó en junio de 2026 como una guía de salud mental con AI creada específicamente para adultos de 18+. Más de 50,000 personas se han registrado desde el lanzamiento. Utiliza detección de riesgos en tiempo real y sus clínicos supervisores pueden intervenir para hacer el triaje del riesgo; está diseñada para orientar a las personas hacia atención profesional con licencia, no para reemplazarla."
+        },
+        {
+          "t": "p",
+          "x": "La versión empresarial añade una evaluación independiente SOC 2 Type 1 (Type 2 prevista para 2027), inicio de sesión único con la terapia y la psiquiatría de Talkspace, informes de uso agregados y desidentificados, y acceso 24/7 a un clínico de crisis con licencia y en vivo."
+        },
+        {
+          "t": "p",
+          "x": "“La AI puede ampliar el acceso al apoyo en salud mental, pero no puede reemplazar el juicio clínico cuando está en juego la seguridad de alguien”, dijo Dr. Nikole Benders-Hadi, directora médica de Talkspace. Tee+ for Military y Tee+ for Oncology añaden formación específica para militares y sus familias, y para personas que viven con cáncer y sus cuidadores."
+        }
+      ]
+    },
+    "medicine/lupus-sledai-local-llm": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El Índice de Actividad de la Enfermedad del Lupus Eritematoso Sistémico 2000 (SLEDAI-2K) es una herramienta crucial pero laboriosa para el manejo del SLE. Los investigadores desarrollaron un marco de modelo de lenguaje grande (LLM) que preserva la privacidad y es agnóstico al modelo para automatizar la evaluación del SLEDAI-2K a partir de historias clínicas electrónicas del mundo real."
+        },
+        {
+          "t": "p",
+          "x": "El marco se desarrolló sobre un estándar de referencia de 658 notas clínicas verificado por especialistas y se validó externamente con 56 resúmenes de alta de MIMIC-IV. Se evaluaron siete LLMs de código abierto. El modelo con mejor desempeño, un GPT-OSS-120B de dos capas + verificador, alcanzó un micro-F1 del 94.2% en la clasificación de descriptores y una coincidencia exacta del 86% en las puntuaciones SLEDAI-2K a nivel interno, y del 86.9% y 64% en la validación externa."
+        },
+        {
+          "t": "p",
+          "x": "Al aplicarlo a 2576 notas seriadas de 108 pacientes con SLE, los pacientes que los LLMs identificaron como en actividad baja y sostenida de la enfermedad tuvieron una incidencia significativamente menor de enfermedad renal crónica en estadio 3, terapia de reemplazo renal y hospitalización durante 18.3 años de seguimiento."
+        }
+      ]
+    },
+    "medicine/medcity-young-adults-ai-health-advice": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Una nueva encuesta muestra que los adultos más jóvenes son más propensos a recurrir a chatbots de AI o a las redes sociales para obtener consejos de salud, y que los adultos de todas las edades a veces tienen dificultades para saber cuándo y dónde buscar atención médica."
+        },
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "Una nueva investigación de The Harris Poll y Conduit Health Partners muestra que casi tres de cada 10 adultos de la Gen Z (de 18-29 años) consideran los chatbots de AI una fuente fiable de información sobre salud, frente a solo el 6% de los Baby Boomers (de 62-80 años). El 26% de los encuestados de la Gen Z se sentía cómodo obteniendo información de salud en redes sociales, frente a solo el 1% de los Baby Boomers."
+        },
+        {
+          "t": "p",
+          "x": "La encuesta a 2,003 adultos de Estados Unidos (U.S.), realizada en octubre de 2026 por encargo de Conduit Health Partners, una empresa de soluciones sanitarias dirigida por personal de enfermería, halló que el 74% de los adultos que tuvieron un problema de salud en el último año tuvo dificultades para decidir dónde buscar atención. Los encuestados de la Gen Z tenían más del doble de probabilidades que los Boomers de no saber cuál era el entorno de atención adecuado (42% frente a 19%), y el 26% había acudido a urgencias por no saber a qué otro lugar ir."
+        },
+        {
+          "t": "p",
+          "x": "El 78% de los encuestados dijo que probablemente usaría una línea de asesoramiento médico de 24 horas. “Cualquier punto de partida digital debería ofrecer un camino claro y sencillo hacia un clínico cuando hay síntomas de por medio”, afirmó Cheryl Dalton-Norman, presidenta de Conduit Health Partners."
+        }
+      ]
+    },
+    "medicine/mda-leukolens-apl": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La leucemia promielocítica aguda (APL) tiene una alta tasa de curación cuando se diagnostica a tiempo, pero un reconocimiento tardío puede provocar una coagulopatía potencialmente mortal y muerte temprana. Investigadores de MD Anderson desarrollaron MDA-LeukoLens, una plataforma de análisis de sangre periférica potenciada por inteligencia artificial (AI) para la detección rápida de promielocitos anómalos (AP) y la evaluación citomorfológica de seguimiento a partir de imágenes de frotis de sangre periférica y datos de laboratorio."
+        },
+        {
+          "t": "p",
+          "x": "El sistema integra una evaluación morfológica basada en aprendizaje profundo con parámetros clínicos y de laboratorio, y se desarrolló con 113,236 imágenes de células individuales anotadas por expertos. La validación incluyó 317 casos de seis instituciones y una cohorte de despliegue clínico simulado de 34 pacientes con APL recién diagnosticada."
+        },
+        {
+          "t": "p",
+          "x": "MDA-LeukoLens mostró una alta sensibilidad para detectar APs circulantes, y la integración de rasgos morfológicos y de laboratorio mejoró aún más el rendimiento diagnóstico. Los autores afirman que los resultados respaldan el análisis de sangre periférica asistido por AI (AI-assisted) como un enfoque rápido, mínimamente invasivo y escalable para acelerar el reconocimiento de la APL en entornos clínicos diversos."
+        }
+      ]
     }
   }
 }

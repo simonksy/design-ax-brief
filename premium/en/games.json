@@ -14830,6 +14830,152 @@
           "x": "CWA-affiliated unions have ratified contracts across Microsoft's gaming division, including at Blizzard, ZeniMax and Raven Software, while Microsoft is laying off a total of 3200 staff in multiple rounds of cuts."
         }
       ]
+    },
+    "games/ironman-steam-ai-disclosure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+          "cap": "Marvel's Iron Man reveal trailer"
+        },
+        {
+          "t": "p",
+          "x": "Update: About an hour after PC Gamer's story went live, the AI disclosure on the Iron Man Steam page was removed entirely. There's no indication why, on either Steam or social media; PC Gamer has reached out to EA."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+          "cap": "Iron Man Steam store page with AI disclosure"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+          "cap": "Iron Man Steam store page without AI disclosure"
+        },
+        {
+          "t": "p",
+          "x": "The original disclosure read: \"Generative AI may have been used in creating pre-rendered or live-generated content for this game. All such content is the result of a human-led artistic and creative process.\""
+        },
+        {
+          "t": "p",
+          "x": "Other Steam disclosures are more specific — Moon Sweepers says it used generative AI \"to assist with translating in-game text into supported languages.\" EA's wording looks like boilerplate: the Steam page for EA Sports FC 27, which used AI to resurrect the voice of late BBC commentator John Motson, carries exactly the same disclosure."
+        },
+        {
+          "t": "p",
+          "x": "EA's Laura Miele said in June that AI has helped with \"removing friction from our pipelines and our tools and our workflows.\""
+        }
+      ]
+    },
+    "games/ps6-sony-asr-upscale-patent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+          "cap": "The PlayStation 6 may have an easier time hitting 4K resolution, 120 FPS gameplay with the recently patented Adapative Super Resolution"
+        },
+        {
+          "t": "p",
+          "x": "Sony patent US 2026/0388001 A1, published in the US on December 3 as reported by Patentlyze, describes Adaptive Super Resolution, which leverages AI only to sharpen the part of the world the player is predicted to see at any given moment. Future iterations of the PSSR upscaler could feature it."
+        },
+        {
+          "t": "p",
+          "x": "The system records scene information such as camera angle and objects, predicts the assets needed to render a subject, splits them into small sub-units, and runs only visible or soon-visible sub-units through AI super resolution before drawing, caching the results for reuse."
+        },
+        {
+          "t": "p",
+          "x": "It can chain several AI models trained for different resolution levels — two 4x models give 16x, and a 4x followed by a 2x gives 8x — picking the most appropriate one depending on the scene or available processing power."
+        },
+        {
+          "t": "p",
+          "x": "Patents don't always materialize as shipped features, but selective upscaling could make it easier for the PlayStation 6 to hit 4K at 120 FPS, and help a PlayStation 6 handheld maintain 60 FPS."
+        }
+      ]
+    },
+    "games/gta6-pcport-claude-arrest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "On December 3, Orkan, founder of \"Leonida Legacy,\" an unofficial PC port project for Grand Theft Auto VI (GTA6), announced the end of development. The cancellation reportedly came not at Rockstar Games' request but in response to \"damages\" related to \"Claude Opus 5.5.\" The project's GitHub page has also been deleted."
+        },
+        {
+          "t": "p",
+          "x": "On the project's Discord server, Orkan explained that a damages claim of $600,000 (about ¥96.4 million) had been made over the use of an exploit (vulnerability) in \"Claude Opus 5.5.\" The vulnerability has since been fixed, but Orkan had used it to access the model with effectively no limits. According to other project members, Orkan was arrested by police."
+        },
+        {
+          "t": "p",
+          "x": "Orkan later stated that the amount mentioned on Discord covered only Claude AI token usage and was not a fine or penalty, and said they are stepping away from the project and will not return to development."
+        },
+        {
+          "t": "p",
+          "x": "All of this information comes from project members; there is no official announcement or official documentation at this point. Take-Two Interactive has filed DMCA takedown requests against more than 3,000 related GitHub repositories."
+        }
+      ]
+    },
+    "games/ingamejob-eu-dev-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "InGame Job has released the 10th edition of its annual Big Games Industry Employment Survey, covering salaries, layoffs, job mobility, loyalty, work models, AI adoption and well-being, based on 1,829 games industry professionals in 39 European countries."
+        },
+        {
+          "t": "p",
+          "x": "Employee loyalty declined for the third consecutive year, with eNPS falling to -9.8, down from +9.7 in 2024. Over the past 12 months, 30% of respondents were laid off, while just 11% received a promotion; 37% of those who changed jobs took a lower position or salary, up from 28% in 2025."
+        },
+        {
+          "t": "p",
+          "x": "Job security is rated just 2.05 out of 5, and 31% fear they could be laid off within the next year."
+        },
+        {
+          "t": "p",
+          "x": "78% of respondents say AI has changed the way they work over the past year. But the biggest concern isn't necessarily AI taking jobs: 61% worry that companies will use AI to push employees to work faster without actually improving their working conditions."
+        },
+        {
+          "t": "p",
+          "x": "The anonymous survey ran between March and June 2026."
+        }
+      ]
+    },
+    "games/shadowverse-wb-ai-ladder": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+          "cap": "Image Credit: 茄子"
+        },
+        {
+          "t": "p",
+          "x": "On December 6, Cygames announced that it is checking the facts regarding gameplay that allegedly used AI in Shadowverse: Worlds Beyond (hereafter Shadowverse WB). In the game's ranked matches, a mysterious player took 1st place in the in-game ratings of multiple classes one after another, and later revealed that an AI still under research had been used."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+          "cap": "Class ratings as of around 17:00 on December 6. In every class except Dragon, where the last attempt was made, other players have since overtaken the rating"
+        },
+        {
+          "t": "p",
+          "x": "茄子, the player at the center of the discussion, is a Taiwanese player who says they research card game AI independently. They took 1st place in the Elf class on December 2, the Royal class on December 3, and the Dragon and Witch classes on December 4. Suspicions of AI use arose from points such as the cursor sitting in exactly the same position in screenshots, and at around 21:00 on December 5, 茄子 admitted to using an AI system."
+        },
+        {
+          "t": "p",
+          "x": "The research is said to run on a \"GeForce RTX 5060Ti\" and a used \"GeForce RTX 3090.\" The AI is not a single model but combines multiple components, and in actual operation it is a human-AI hybrid. Drawing on the architecture of AlphaGo and chess AI, among others, the player designed an original system for card games, which are imperfect-information games. The plan was to present it as a research project after challenging every class, but because it drew attention, the disclosure came once 1st place had been reached in 4 of all 7 classes."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+        },
+        {
+          "t": "p",
+          "x": "At around 0:00 on December 6, the player apologized, saying it had been unfair and rude to keep playing matches while hiding the use of AI. The player announced an end to the ranked match challenge and said public distribution of the AI and models would be withheld. The operations office is checking the facts about gameplay using AI and will discuss a response based on the confirmed facts."
+        }
+      ]
     }
   }
 }

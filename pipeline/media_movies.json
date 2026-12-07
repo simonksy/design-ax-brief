@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-07",
-  "section": "movies",
-  "media": [
-    {
-      "id": "avte-ai-translation-copyright",
-      "type": "image",
-      "src": "pipeline/media/avte-ai-translation-copyright.png"
-    },
-    {
-      "id": "hudson-ai-dubbing-qc",
-      "type": "image",
-      "src": "pipeline/media/hudson-ai-dubbing-qc.png"
-    },
-    {
-      "id": "yna-ai-regional-broadcast-awards",
-      "type": "image",
-      "src": "pipeline/media/yna-ai-regional-broadcast-awards.jpg"
-    },
-    {
-      "id": "hallmark-disney-ai-allegation",
-      "type": "image",
-      "src": "pipeline/media/hallmark-disney-ai-allegation.jpg"
-    },
-    {
-      "id": "koreatimes-shortfilm-ai-workflows",
-      "type": "image",
-      "src": "pipeline/media/koreatimes-shortfilm-ai-workflows.png"
-    }
-  ]
-}
+{"date":"2026-12-08","section":"movies","media":[
+{"id":"wan4-happywan-45s","type":"image","src":"pipeline/media/wan4-happywan-45s.jpg"},
+{"id":"marvel-feige-ai-stance","type":"image","src":"pipeline/media/marvel-feige-ai-stance.jpg"},
+{"id":"kling-danjia-fengyun-film","type":"image","src":"pipeline/media/kling-danjia-fengyun-film.png"},
+{"id":"demon-slayer-fanfilm-beeble","type":"video","src":"pipeline/media/demon-slayer-fanfilm-beeble.mp4","poster":"pipeline/media/demon-slayer-fanfilm-beeble.jpg"},
+{"id":"vrushakarma-ai-vfx-row","type":"image","src":"pipeline/media/vrushakarma-ai-vfx-row.jpg"}
+]}

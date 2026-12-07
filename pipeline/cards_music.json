@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "music",
   "cards": [
     {
-      "id": "deezer-recap-ai-label",
+      "id": "suno-human-authored-label",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Deezer 연말 결산\nAI-made 앨범 표시",
-      "body": "My Deezer Year 2026은 AI-generated 곡 앨범을 표시한다.",
-      "mini_headline": "Deezer 결산\nAI 앨범 표시",
+      "headline": "Suno, 사람이 참여한\n곡에 라벨 붙인다",
+      "body": "Suno가 사람 참여 곡에 라벨을 붙이지만 AI를 거의 안 썼다는 뜻은 아니다.",
+      "mini_headline": "Suno의 사람 참여 라벨",
       "tool": "Music",
-      "source": "Music Week",
-      "url": "https://www.musicweek.com/digital/read/bad-bunny-revealed-as-deezer-s-most-streamed-artist-of-2026/095619",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
@@ -19,203 +19,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-            "cap": "마드리드에서 공연하는 Bad Bunny (credit: Mariano Regidor/Getty Images)"
+            "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+            "cap": "Suno"
           },
           {
             "t": "p",
-            "x": "2026년 Deezer에서 전 세계 이용자가 가장 많이 스트리밍한 아티스트는 Bad Bunny였다. 이 스트리밍 플랫폼의 연례 My Deezer Year 리포트를 보면 Taylor Swift, Bruno Mars, Michael Jackson, Aya Nakamura도 글로벌 순위에 이름을 올렸다."
+            "x": "음악 스트리밍 플랫폼들이 AI 생성(AI-generated) 음악에 강경하게 나서는 가운데 Suno는 월요일, 곡에 사람이 어느 정도 참여했음을 알리는 새 라벨을 도입하겠다고 밝혔다. 다만 이 라벨이 창작 과정에서 AI를 전혀 또는 거의 쓰지 않았다는 뜻은 아니다."
           },
           {
             "t": "p",
-            "x": "Deezer 이용자는 한 해 평균 131.8시간 동안 음악을 들으며 아티스트 430명의 곡을 1,076곡 넘게 재생했다. 2026년 가장 많이 스트리밍된 곡은 Olivia Dean의 Man I Need였다. 2026년 발매작 중에서는 Bruno Mars의 I Just Might가, 올해 앨범 중에서는 Swift의 Life Of A Showgirl이 가장 많이 스트리밍됐다."
+            "x": "CEO Mikey Shulman은 완전히 AI로 생성된(AI-generated) 곡의 수익화를 중단한 YouTube의 최근 결정에 Suno도 동의한다며, 프롬프트 하나로 만든 곡에는 그 사실을 라벨로 밝혀야 한다고 말했다. \"아티스트는 자신의 창작 과정을 공개할지, 얼마나 공개할지 스스로 결정할 수 있어야 한다\"는 것이다. 프롬프트 여러 개로 만든 곡은 음악 자체를 전부 AI가 만들었더라도 사람이 어느 정도 참여한 것으로 본다. Suno에 따르면 플랫폼 곡의 80% 이상이 커스텀 모드로 만들어진다."
           },
           {
             "t": "p",
-            "x": "2026년판 My Deezer Year는 청취 기록에 AI-generated(AI 생성) 음악이 섞여 있었는지도 알려준다. 가장 많이 들은 앨범 가운데 AI-generated 트랙이 든 앨범이 하나라도 있으면 My Deezer Year 2026 화면에서 그 앨범에 태그가 붙는다."
-          },
-          {
-            "t": "p",
-            "x": "“AI는 2026년에도 음악 산업에 계속 영향을 미쳤고, Deezer는 지난 두 해 동안 해온 것처럼 음악 팬과 아티스트 모두를 위해 AI-generated 음악을 탐지하고 태그를 달아 알고리즘 추천에서 제외하고 있다”고 Deezer의 음악·문화 디렉터 Azzedine Fall은 말했다."
-          },
-          {
-            "t": "p",
-            "x": "“AI 음악에 관한 두 번째 국제 설문에서도 전 세계 압도적 다수가 자신이 AI를 듣고 있는지 알고 싶어 한다는 결과가 다시 나왔다. 우리는 투명성을 위한 노력을 이어갈 것이다. 그래서 2026년 처음으로 My Deezer Year 경험에 AI-label을 넣었다.”"
+            "x": "Suno는 \"Linear Notes\"라는 기능도 준비 중이다. 사용자가 플랫폼, 레이블, 협업자와 공유하는 읽기 전용 링크인데, 플랫폼이 이 링크나 라벨을 증거로 받아줄지는 장담할 수 없다. Bandcamp와 iHeartRadio는 AI 음악을 금지했다. Tidal은 AI 음악을 삭제하겠다고 밝히면서 이런 곡의 94%가 Suno에서 나왔다고 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Deezer's year-end recap\nnow flags AI-made albums",
-          "body": "Deezer's My Deezer Year 2026 recap now tags most-streamed albums if they include AI-generated tracks.",
-          "mini_headline": "Deezer recap\nflags AI albums",
+          "headline": "Suno plans a label for songs\nmade with human input",
+          "body": "Suno plans a label showing human involvement in tracks, but it does not mean no or minimal AI was used.",
+          "mini_headline": "Suno's human-input label",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-                "cap": "Bad Bunny performing in Madrid (credit: Mariano Regidor/Getty Images)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+                "cap": "Suno"
               },
               {
                 "t": "p",
-                "x": "Bad Bunny has been named Deezer's most streamed artist worldwide in 2026, topping a global ranking that also features Taylor Swift, Bruno Mars, Michael Jackson and Aya Nakamura, as revealed in the streaming platform's annual My Deezer Year report."
+                "x": "As music-streaming platforms take a hard stance against AI-generated music, Suno said on Monday it plans to introduce a new label that shows some level of human involvement in a track. The label doesn't indicate that there was no or minimal use of AI in the creation process."
               },
               {
                 "t": "p",
-                "x": "On average, Deezer users listened to 131.8 hours of music across the year, with more than 1,076 songs from 430 artists. Olivia Dean's Man I Need was the most streamed song of 2026, Bruno Mars' I Just Might the most streamed 2026 release, and Swift's Life Of A Showgirl the year's most streamed album."
+                "x": "CEO Mikey Shulman said Suno agrees with YouTube's recent decision to demonetize fully AI-generated tracks, and that songs created using a single prompt should be labeled as such: \"Artists should be able to decide if and how much they want to reveal about their creative processes.\" Any track created using multiple prompts would be considered to have some element of human involvement, even if the music itself was generated entirely by AI. Suno said more than 80% of tracks on the platform are made using custom mode."
               },
               {
                 "t": "p",
-                "x": "In the 2026 edition of My Deezer Year, users will also be informed if AI-generated music has been part of their listening history. If one or more of a user's most streamed albums include AI-generated tracks, they will be tagged in the My Deezer Year 2026 experience."
-              },
-              {
-                "t": "p",
-                "x": "“AI has continued to impact the music industry in 2026, and Deezer is taking action for the benefit of music fans and artists alike, as we have been doing for the past two years, detecting, tagging and removing AI-generated music from algorithmic recommendations,” said Azzedine Fall, Deezer's director of music & culture."
-              },
-              {
-                "t": "p",
-                "x": "“The second edition of our international survey on AI music has once again shown that an overwhelming majority of people across the world want to know if they are listening to AI, and we will continue our commitment to transparency. This is why we are including an AI-label in the My Deezer Year experience for the first time in 2026.”"
+                "x": "Suno is also planning a feature called \"Linear Notes,\" reader-only links users can share with platforms, labels or collaborators, though there is no guarantee platforms will accept them or the label as evidence. Bandcamp and iHeartRadio have banned AI music, and Tidal said it would remove AI music, adding that 94% of these tracks came from Suno."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Deezer 연말 결산\nAI-made 앨범 표시",
-          "body": "My Deezer Year 2026은 AI-generated 곡 앨범을 표시한다.",
-          "mini_headline": "Deezer 결산\nAI 앨범 표시",
+          "headline": "Suno, 사람이 참여한\n곡에 라벨 붙인다",
+          "body": "Suno가 사람 참여 곡에 라벨을 붙이지만 AI를 거의 안 썼다는 뜻은 아니다.",
+          "mini_headline": "Suno의 사람 참여 라벨",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-                "cap": "마드리드에서 공연하는 Bad Bunny (credit: Mariano Regidor/Getty Images)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+                "cap": "Suno"
               },
               {
                 "t": "p",
-                "x": "2026년 Deezer에서 전 세계 이용자가 가장 많이 스트리밍한 아티스트는 Bad Bunny였다. 이 스트리밍 플랫폼의 연례 My Deezer Year 리포트를 보면 Taylor Swift, Bruno Mars, Michael Jackson, Aya Nakamura도 글로벌 순위에 이름을 올렸다."
+                "x": "음악 스트리밍 플랫폼들이 AI 생성(AI-generated) 음악에 강경하게 나서는 가운데 Suno는 월요일, 곡에 사람이 어느 정도 참여했음을 알리는 새 라벨을 도입하겠다고 밝혔다. 다만 이 라벨이 창작 과정에서 AI를 전혀 또는 거의 쓰지 않았다는 뜻은 아니다."
               },
               {
                 "t": "p",
-                "x": "Deezer 이용자는 한 해 평균 131.8시간 동안 음악을 들으며 아티스트 430명의 곡을 1,076곡 넘게 재생했다. 2026년 가장 많이 스트리밍된 곡은 Olivia Dean의 Man I Need였다. 2026년 발매작 중에서는 Bruno Mars의 I Just Might가, 올해 앨범 중에서는 Swift의 Life Of A Showgirl이 가장 많이 스트리밍됐다."
+                "x": "CEO Mikey Shulman은 완전히 AI로 생성된(AI-generated) 곡의 수익화를 중단한 YouTube의 최근 결정에 Suno도 동의한다며, 프롬프트 하나로 만든 곡에는 그 사실을 라벨로 밝혀야 한다고 말했다. \"아티스트는 자신의 창작 과정을 공개할지, 얼마나 공개할지 스스로 결정할 수 있어야 한다\"는 것이다. 프롬프트 여러 개로 만든 곡은 음악 자체를 전부 AI가 만들었더라도 사람이 어느 정도 참여한 것으로 본다. Suno에 따르면 플랫폼 곡의 80% 이상이 커스텀 모드로 만들어진다."
               },
               {
                 "t": "p",
-                "x": "2026년판 My Deezer Year는 청취 기록에 AI-generated(AI 생성) 음악이 섞여 있었는지도 알려준다. 가장 많이 들은 앨범 가운데 AI-generated 트랙이 든 앨범이 하나라도 있으면 My Deezer Year 2026 화면에서 그 앨범에 태그가 붙는다."
-              },
-              {
-                "t": "p",
-                "x": "“AI는 2026년에도 음악 산업에 계속 영향을 미쳤고, Deezer는 지난 두 해 동안 해온 것처럼 음악 팬과 아티스트 모두를 위해 AI-generated 음악을 탐지하고 태그를 달아 알고리즘 추천에서 제외하고 있다”고 Deezer의 음악·문화 디렉터 Azzedine Fall은 말했다."
-              },
-              {
-                "t": "p",
-                "x": "“AI 음악에 관한 두 번째 국제 설문에서도 전 세계 압도적 다수가 자신이 AI를 듣고 있는지 알고 싶어 한다는 결과가 다시 나왔다. 우리는 투명성을 위한 노력을 이어갈 것이다. 그래서 2026년 처음으로 My Deezer Year 경험에 AI-label을 넣었다.”"
+                "x": "Suno는 \"Linear Notes\"라는 기능도 준비 중이다. 사용자가 플랫폼, 레이블, 협업자와 공유하는 읽기 전용 링크인데, 플랫폼이 이 링크나 라벨을 증거로 받아줄지는 장담할 수 없다. Bandcamp와 iHeartRadio는 AI 음악을 금지했다. Tidal은 AI 음악을 삭제하겠다고 밝히면서 이런 곡의 94%가 Suno에서 나왔다고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Deezerの年間まとめ\nAI-made アルバム表示",
-          "body": "My Deezer Year 2026はAI-generated曲入りアルバムを表示する。",
-          "mini_headline": "Deezer年間まとめ\nAIアルバム表示",
+          "headline": "Suno、人の関与示す\n楽曲ラベルを計画",
+          "body": "Sunoは人の関与を示すラベルを計画するが、AI不使用や最小限の使用を示すものではない。",
+          "mini_headline": "Sunoの人間関与ラベル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-                "cap": "マドリードで公演するBad Bunny(credit: Mariano Regidor/Getty Images)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+                "cap": "Suno"
               },
               {
                 "t": "p",
-                "x": "Bad Bunnyが2026年のDeezerで世界で最も再生されたアーティストに選ばれた。ストリーミングプラットフォームの年次レポートMy Deezer Yearで明らかになったもので、世界ランキングにはTaylor Swift、Bruno Mars、Michael Jackson、Aya Nakamuraも名を連ねた。"
+                "x": "音楽ストリーミング各社がAI生成(AI-generated)音楽に厳しい姿勢を取るなか、Sunoは月曜日、楽曲に一定の人間の関与があることを示す新たなラベルを導入する計画を明らかにした。このラベルは、制作過程でAIをまったく、あるいはほとんど使っていないことを示すものではない。"
               },
               {
                 "t": "p",
-                "x": "Deezerユーザーは年間平均131.8時間音楽を聴き、430組のアーティストによる1,076曲以上を再生した。2026年に最も再生された曲はOlivia DeanのMan I Need、2026年リリース作品で最も再生されたのはBruno MarsのI Just Might、年間で最も再生されたアルバムはSwiftのLife Of A Showgirlだった。"
+                "x": "CEOのMikey Shulmanは、完全にAI生成(AI-generated)の楽曲を収益化の対象外とするYouTubeの最近の決定にSunoも同意するとし、単一のプロンプトで作られた曲にはその旨のラベルを付けるべきだと述べた。「アーティストは、自らの創作過程を明かすかどうか、どこまで明かすかを自分で決められるべきだ」。複数のプロンプトで作られた曲は、音楽自体がすべてAIで生成されていても、一定の人間の関与があるとみなされる。Sunoによると、プラットフォーム上の楽曲の80%以上がカスタムモードで作られている。"
               },
               {
                 "t": "p",
-                "x": "2026年版のMy Deezer Yearでは、AI-generated(AI生成)音楽が再生履歴に含まれていたかどうかもユーザーに知らせる。最も再生したアルバムの一つ以上にAI-generatedトラックが含まれる場合、My Deezer Year 2026の体験内でタグが付く。"
-              },
-              {
-                "t": "p",
-                "x": "「AIは2026年も音楽業界に影響を与え続けており、Deezerはこの二年間と同様、音楽ファンとアーティスト双方のために、AI-generated音楽を検出し、タグ付けし、アルゴリズムによるレコメンドから除外する取り組みを進めている」と、Deezerの音楽・カルチャー担当ディレクター、Azzedine Fallは述べた。"
-              },
-              {
-                "t": "p",
-                "x": "「AI音楽に関する国際調査の第二回でも、世界中の圧倒的多数の人々が自分がAIを聴いているかどうかを知りたいと考えていることが改めて示された。私たちは透明性への取り組みを続ける。だからこそ2026年、My Deezer Yearの体験に初めてAI-labelを導入する」"
+                "x": "Sunoは「Linear Notes」という機能も計画している。ユーザーがプラットフォームやレーベル、共同制作者と共有できる閲覧専用リンクだが、プラットフォームがそれやラベルを証拠として認める保証はない。BandcampとiHeartRadioはAI音楽を禁止し、TidalはAI音楽を削除するとしたうえで、そうした楽曲の94%がSuno由来だったと述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Deezer年度回顾\n标记AI-made专辑",
-          "body": "My Deezer Year 2026会标记含AI-generated曲目的热播专辑。",
-          "mini_headline": "Deezer回顾\n标记AI专辑",
+          "headline": "Suno计划推出\n“人类参与”歌曲标签",
+          "body": "Suno计划为有人类参与的曲目加标签，但这并不代表未使用或极少使用AI。",
+          "mini_headline": "Suno的人类参与标签",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-                "cap": "Bad Bunny在马德里演出（credit: Mariano Regidor/Getty Images）"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+                "cap": "Suno"
               },
               {
                 "t": "p",
-                "x": "根据流媒体平台Deezer发布的年度My Deezer Year报告，Bad Bunny被评为2026年Deezer全球播放量最高的艺人，该全球榜单上还有Taylor Swift、Bruno Mars、Michael Jackson和Aya Nakamura。"
+                "x": "在音乐流媒体平台对AI生成（AI-generated）音乐采取强硬立场之际，Suno周一表示，计划推出一种新标签，显示曲目中有一定程度的人类参与。该标签并不表示创作过程中完全没有或极少使用AI。"
               },
               {
                 "t": "p",
-                "x": "Deezer用户全年平均收听131.8小时音乐，听了来自430位艺人的1,076首以上歌曲。Olivia Dean的Man I Need是2026年播放量最高的歌曲，Bruno Mars的I Just Might是2026年新发行作品中播放量最高的，Swift的Life Of A Showgirl则是年度播放量最高的专辑。"
+                "x": "CEO Mikey Shulman表示，Suno认同YouTube近期对完全由AI生成（AI-generated）的曲目取消变现的决定，并认为用单条提示词生成的歌曲应如实标注：“艺术家应当能够自行决定是否以及在多大程度上披露自己的创作过程。”任何使用多条提示词创作的曲目都将被视为含有一定的人类参与，即便音乐本身完全由AI生成。Suno称，平台上超过80%的曲目是用自定义模式制作的。"
               },
               {
                 "t": "p",
-                "x": "在2026年版My Deezer Year中，用户还会获知其收听记录中是否包含AI-generated（AI生成）音乐。如果用户最常播放的专辑中有一张或多张包含AI-generated曲目，这些专辑将在My Deezer Year 2026体验中被打上标签。"
-              },
-              {
-                "t": "p",
-                "x": "“2026年，AI持续影响着音乐产业。正如过去两年一样，Deezer正在为音乐爱好者和艺人采取行动，检测、标记AI-generated音乐，并将其从算法推荐中移除。”Deezer音乐与文化总监Azzedine Fall表示。"
-              },
-              {
-                "t": "p",
-                "x": "“我们第二届AI音乐国际调查再次表明，全球绝大多数人都想知道自己是否在听AI。我们将继续坚持透明度承诺。正因如此，我们在2026年首次在My Deezer Year体验中加入AI-label。”"
+                "x": "Suno还在规划一项名为“Linear Notes”的功能，即用户可与平台、厂牌或合作者分享的只读链接，但无法保证平台会接受这些链接或该标签作为证据。Bandcamp和iHeartRadio已禁止AI音乐，Tidal表示将移除AI音乐，并称其中94%的曲目来自Suno。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El resumen anual de Deezer\nya marca álbumes AI-made",
-          "body": "El resumen My Deezer Year 2026 de Deezer marca los álbumes más escuchados que incluyen pistas AI-generated.",
-          "mini_headline": "Deezer marca\nálbumes de AI",
+          "headline": "Suno prepara una etiqueta para\ncanciones con aporte humano",
+          "body": "Suno planea una etiqueta que indique participación humana, pero no significará que se usó poca o ninguna IA (AI).",
+          "mini_headline": "La etiqueta de aporte humano de Suno",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-                "cap": "Bad Bunny actuando en Madrid (credit: Mariano Regidor/Getty Images)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+                "cap": "Suno"
               },
               {
                 "t": "p",
-                "x": "Bad Bunny ha sido nombrado el artista más escuchado de Deezer en todo el mundo en 2026, al encabezar una clasificación global en la que también figuran Taylor Swift, Bruno Mars, Michael Jackson y Aya Nakamura, según el informe anual My Deezer Year de la plataforma de streaming."
+                "x": "Mientras las plataformas de streaming musical adoptan una postura firme contra la música generada por IA (AI-generated), Suno anunció el lunes que planea introducir una nueva etiqueta que muestra cierto grado de participación humana en una pista. La etiqueta no indica que no se haya usado IA (AI), o que se haya usado muy poca, en el proceso de creación."
               },
               {
                 "t": "p",
-                "x": "De media, los usuarios de Deezer escucharon 131.8 horas de música durante el año, con más de 1,076 canciones de 430 artistas. Man I Need, de Olivia Dean, fue la canción más escuchada de 2026; I Just Might, de Bruno Mars, el lanzamiento de 2026 más escuchado, y Life Of A Showgirl, de Swift, el álbum más escuchado del año."
+                "x": "El CEO Mikey Shulman dijo que Suno está de acuerdo con la reciente decisión de YouTube de desmonetizar las pistas generadas íntegramente por IA (AI-generated), y que las canciones creadas con un único prompt deberían etiquetarse como tales: \"Los artistas deberían poder decidir si quieren revelar sus procesos creativos y en qué medida\". Cualquier pista creada con varios prompts se consideraría con cierto grado de participación humana, aunque la música en sí haya sido generada por completo por IA (AI). Suno afirmó que más del 80% de las pistas de la plataforma se crean con el modo personalizado."
               },
               {
                 "t": "p",
-                "x": "En la edición 2026 de My Deezer Year, los usuarios también sabrán si la música AI-generated ha formado parte de su historial de escucha. Si uno o más de sus álbumes más escuchados incluyen pistas AI-generated, se etiquetarán en la experiencia My Deezer Year 2026."
-              },
-              {
-                "t": "p",
-                "x": "“La AI ha seguido afectando a la industria musical en 2026, y Deezer está actuando en beneficio tanto de los fans de la música como de los artistas, como venimos haciendo desde hace dos años, detectando, etiquetando y retirando la música AI-generated de las recomendaciones algorítmicas”, afirmó Azzedine Fall, director de música y cultura de Deezer."
-              },
-              {
-                "t": "p",
-                "x": "“La segunda edición de nuestra encuesta internacional sobre música con AI ha vuelto a mostrar que una abrumadora mayoría de personas en todo el mundo quiere saber si está escuchando AI, y mantendremos nuestro compromiso con la transparencia. Por eso, en 2026 incluimos por primera vez una AI-label en la experiencia My Deezer Year.”"
+                "x": "Suno también prepara una función llamada \"Linear Notes\", enlaces de solo lectura que los usuarios pueden compartir con plataformas, sellos o colaboradores, aunque no hay garantía de que las plataformas los acepten, ni a la etiqueta, como prueba. Bandcamp e iHeartRadio han prohibido la música de IA (AI), y Tidal dijo que eliminaría la música de IA y añadió que el 94% de esas pistas procedía de Suno."
               }
             ]
           }
@@ -223,141 +175,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Deezer 연말 결산\nAI-made 앨범 표시",
-          "body": "My Deezer Year 2026은 AI-generated 곡 앨범을 표시한다.",
-          "mini_headline": "Deezer 결산\nAI 앨범 표시",
+          "headline": "Suno, 사람이 참여한\n곡에 라벨 붙인다",
+          "body": "Suno가 사람 참여 곡 라벨을 추진하나, AI를 거의 안 썼다는 뜻은 아니다.",
+          "mini_headline": "Suno의 인간 참여 라벨",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-                "cap": "마드리드에서 공연하는 Bad Bunny (credit: Mariano Regidor/Getty Images)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+                "cap": "Suno"
               },
               {
                 "t": "p",
-                "x": "Bad Bunny가 2026년 Deezer에서 전 세계 가장 많이 스트리밍된 아티스트로 선정됐다. 스트리밍 플랫폼의 연례 My Deezer Year 리포트에 따르면, 이 글로벌 순위에는 Taylor Swift, Bruno Mars, Michael Jackson, Aya Nakamura도 이름을 올렸다."
+                "x": "음악 스트리밍 플랫폼들이 AI 생성(AI-generated) 음악에 강경한 태도를 보이는 가운데, Suno는 월요일 곡에 일정 수준의 인간 참여가 있음을 보여주는 새 라벨을 도입할 계획이라고 밝혔다. 이 라벨이 창작 과정에서 AI를 전혀 또는 거의 쓰지 않았다는 뜻은 아니다."
               },
               {
                 "t": "p",
-                "x": "Deezer 이용자는 한 해 평균 131.8시간 음악을 들었고, 430명의 아티스트가 부른 1,076곡 이상을 감상했다. Olivia Dean의 Man I Need가 2026년 가장 많이 스트리밍된 곡, Bruno Mars의 I Just Might가 2026년 발매작 중 가장 많이 스트리밍된 곡, Swift의 Life Of A Showgirl이 올해 가장 많이 스트리밍된 앨범이었다."
+                "x": "CEO Mikey Shulman은 완전히 AI로 생성된(AI-generated) 곡의 수익화를 중단한 YouTube의 최근 결정에 Suno도 동의하며, 단일 프롬프트로 만든 곡에는 그렇다는 라벨을 붙여야 한다고 말했다. 그는 \"아티스트는 자신의 창작 과정을 공개할지, 얼마나 공개할지 스스로 결정할 수 있어야 한다\"고 했다. 여러 프롬프트로 만든 곡은 음악 자체를 전부 AI가 생성했더라도 어느 정도 인간이 참여한 것으로 간주된다. Suno는 플랫폼 곡의 80% 이상이 커스텀 모드로 만들어진다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "2026년판 My Deezer Year는 AI-generated(AI 생성) 음악이 청취 기록에 들어 있었는지도 알려준다. 이용자가 가장 많이 스트리밍한 앨범 가운데 하나 이상에 AI-generated 트랙이 있으면, My Deezer Year 2026 화면에서 해당 앨범에 태그가 붙는다."
-              },
-              {
-                "t": "p",
-                "x": "“AI는 2026년에도 음악 산업에 계속 영향을 미쳤고, Deezer는 지난 두 해 동안 해온 것처럼 음악 팬과 아티스트 모두를 위해 AI-generated 음악을 탐지하고 태그를 달아 알고리즘 추천에서 제외하고 있다”고 Deezer의 음악·문화 디렉터 Azzedine Fall은 말했다."
-              },
-              {
-                "t": "p",
-                "x": "“AI 음악에 관한 두 번째 국제 설문에서도 전 세계 압도적 다수가 자신이 AI를 듣고 있는지 알고 싶어 한다는 결과가 다시 나왔다. 우리는 투명성을 위한 노력을 이어갈 것이다. 그래서 2026년 처음으로 My Deezer Year 경험에 AI-label을 넣었다.”"
+                "x": "Suno는 \"Linear Notes\"라는 기능도 준비하고 있다. 사용자가 플랫폼, 레이블, 협업자와 공유할 수 있는 읽기 전용 링크지만, 플랫폼이 이 링크나 라벨을 증거로 받아들인다는 보장은 없다. Bandcamp와 iHeartRadio는 AI 음악을 금지했고, Tidal은 AI 음악을 삭제하겠다며 이런 곡의 94%가 Suno에서 나왔다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Deezerの年間まとめ\nAI-made アルバム表示",
-          "body": "My Deezer Year 2026はAI-generated曲入りアルバムを表示する。",
-          "mini_headline": "Deezer年間まとめ\nAIアルバム表示",
+          "headline": "Suno、人の関与示す\n楽曲ラベルを計画",
+          "body": "Sunoは人の関与を示すラベルを計画するが、AI不使用や最小限の使用を示すものではない。",
+          "mini_headline": "Sunoの人間関与ラベル",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-                "cap": "マドリードで公演するBad Bunny(credit: Mariano Regidor/Getty Images)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+                "cap": "Suno"
               },
               {
                 "t": "p",
-                "x": "Bad Bunnyが2026年のDeezerで世界で最も再生されたアーティストに選ばれた。ストリーミングプラットフォームの年次レポートMy Deezer Yearで明らかになったもので、世界ランキングにはTaylor Swift、Bruno Mars、Michael Jackson、Aya Nakamuraも名を連ねた。"
+                "x": "音楽ストリーミング各社がAI生成(AI-generated)音楽に厳しい姿勢を取るなか、Sunoは月曜日、楽曲に一定の人間の関与があることを示す新たなラベルを導入する計画を明らかにした。このラベルは、制作過程でAIをまったく、あるいはほとんど使っていないことを示すものではない。"
               },
               {
                 "t": "p",
-                "x": "Deezerユーザーは年間平均131.8時間音楽を聴き、430組のアーティストによる1,076曲以上を再生した。2026年に最も再生された曲はOlivia DeanのMan I Need、2026年リリース作品で最も再生されたのはBruno MarsのI Just Might、年間で最も再生されたアルバムはSwiftのLife Of A Showgirlだった。"
+                "x": "CEOのMikey Shulmanは、完全にAI生成(AI-generated)の楽曲を収益化の対象外とするYouTubeの最近の決定にSunoも同意するとし、単一のプロンプトで作られた曲にはその旨のラベルを付けるべきだと述べた。「アーティストは、自らの創作過程を明かすかどうか、どこまで明かすかを自分で決められるべきだ」。複数のプロンプトで作られた曲は、音楽自体がすべてAIで生成されていても、一定の人間の関与があるとみなされる。Sunoによると、プラットフォーム上の楽曲の80%以上がカスタムモードで作られている。"
               },
               {
                 "t": "p",
-                "x": "2026年版のMy Deezer Yearでは、AI-generated(AI生成)音楽が再生履歴に含まれていたかどうかもユーザーに知らせる。最も再生したアルバムの一つ以上にAI-generatedトラックが含まれる場合、My Deezer Year 2026の体験内でタグが付く。"
-              },
-              {
-                "t": "p",
-                "x": "「AIは2026年も音楽業界に影響を与え続けており、Deezerはこの二年間と同様、音楽ファンとアーティスト双方のために、AI-generated音楽を検出し、タグ付けし、アルゴリズムによるレコメンドから除外する取り組みを進めている」と、Deezerの音楽・カルチャー担当ディレクター、Azzedine Fallは述べた。"
-              },
-              {
-                "t": "p",
-                "x": "「AI音楽に関する国際調査の第二回でも、世界中の圧倒的多数の人々が自分がAIを聴いているかどうかを知りたいと考えていることが改めて示された。私たちは透明性への取り組みを続ける。だからこそ2026年、My Deezer Yearの体験に初めてAI-labelを導入する」"
+                "x": "Sunoは「Linear Notes」という機能も計画している。ユーザーがプラットフォームやレーベル、共同制作者と共有できる閲覧専用リンクだが、プラットフォームがそれやラベルを証拠として認める保証はない。BandcampとiHeartRadioはAI音楽を禁止し、TidalはAI音楽を削除するとしたうえで、そうした楽曲の94%がSuno由来だったと述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Deezer年度回顾\n标记AI-made专辑",
-          "body": "My Deezer Year 2026会标记含AI-generated曲目的热播专辑。",
-          "mini_headline": "Deezer回顾\n标记AI专辑",
+          "headline": "Suno计划推出\n“人类参与”歌曲标签",
+          "body": "Suno计划为有人类参与的曲目加标签，但这并不代表未使用或极少使用AI。",
+          "mini_headline": "Suno的人类参与标签",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-                "cap": "Bad Bunny在马德里演出（credit: Mariano Regidor/Getty Images）"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+                "cap": "Suno"
               },
               {
                 "t": "p",
-                "x": "根据流媒体平台Deezer发布的年度My Deezer Year报告，Bad Bunny被评为2026年Deezer全球播放量最高的艺人，该全球榜单上还有Taylor Swift、Bruno Mars、Michael Jackson和Aya Nakamura。"
+                "x": "在音乐流媒体平台对AI生成（AI-generated）音乐采取强硬立场之际，Suno周一表示，计划推出一种新标签，显示曲目中有一定程度的人类参与。该标签并不表示创作过程中完全没有或极少使用AI。"
               },
               {
                 "t": "p",
-                "x": "Deezer用户全年平均收听131.8小时音乐，听了来自430位艺人的1,076首以上歌曲。Olivia Dean的Man I Need是2026年播放量最高的歌曲，Bruno Mars的I Just Might是2026年新发行作品中播放量最高的，Swift的Life Of A Showgirl则是年度播放量最高的专辑。"
+                "x": "CEO Mikey Shulman表示，Suno认同YouTube近期对完全由AI生成（AI-generated）的曲目取消变现的决定，并认为用单条提示词生成的歌曲应如实标注：“艺术家应当能够自行决定是否以及在多大程度上披露自己的创作过程。”任何使用多条提示词创作的曲目都将被视为含有一定的人类参与，即便音乐本身完全由AI生成。Suno称，平台上超过80%的曲目是用自定义模式制作的。"
               },
               {
                 "t": "p",
-                "x": "在2026年版My Deezer Year中，用户还会获知其收听记录中是否包含AI-generated（AI生成）音乐。如果用户最常播放的专辑中有一张或多张包含AI-generated曲目，这些专辑将在My Deezer Year 2026体验中被打上标签。"
-              },
-              {
-                "t": "p",
-                "x": "“2026年，AI持续影响着音乐产业。正如过去两年一样，Deezer正在为音乐爱好者和艺人采取行动，检测、标记AI-generated音乐，并将其从算法推荐中移除。”Deezer音乐与文化总监Azzedine Fall表示。"
-              },
-              {
-                "t": "p",
-                "x": "“我们第二届AI音乐国际调查再次表明，全球绝大多数人都想知道自己是否在听AI。我们将继续坚持透明度承诺。正因如此，我们在2026年首次在My Deezer Year体验中加入AI-label。”"
+                "x": "Suno还在规划一项名为“Linear Notes”的功能，即用户可与平台、厂牌或合作者分享的只读链接，但无法保证平台会接受这些链接或该标签作为证据。Bandcamp和iHeartRadio已禁止AI音乐，Tidal表示将移除AI音乐，并称其中94%的曲目来自Suno。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El resumen anual de Deezer\nya marca álbumes AI-made",
-          "body": "El resumen My Deezer Year 2026 de Deezer marca los álbumes más escuchados que incluyen pistas AI-generated.",
-          "mini_headline": "Deezer marca\nálbumes de AI",
+          "headline": "Suno prepara una etiqueta para\ncanciones con aporte humano",
+          "body": "Suno planea una etiqueta que indique participación humana, pero no significará que se usó poca o ninguna IA (AI).",
+          "mini_headline": "La etiqueta de aporte humano de Suno",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-                "cap": "Bad Bunny actuando en Madrid (credit: Mariano Regidor/Getty Images)"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+                "cap": "Suno"
               },
               {
                 "t": "p",
-                "x": "Bad Bunny ha sido nombrado el artista más escuchado de Deezer en todo el mundo en 2026, al encabezar una clasificación global en la que también figuran Taylor Swift, Bruno Mars, Michael Jackson y Aya Nakamura, según el informe anual My Deezer Year de la plataforma de streaming."
+                "x": "Mientras las plataformas de streaming musical adoptan una postura firme contra la música generada por IA (AI-generated), Suno anunció el lunes que planea introducir una nueva etiqueta que muestra cierto grado de participación humana en una pista. La etiqueta no indica que no se haya usado IA (AI), o que se haya usado muy poca, en el proceso de creación."
               },
               {
                 "t": "p",
-                "x": "De media, los usuarios de Deezer escucharon 131.8 horas de música durante el año, con más de 1,076 canciones de 430 artistas. Man I Need, de Olivia Dean, fue la canción más escuchada de 2026; I Just Might, de Bruno Mars, el lanzamiento de 2026 más escuchado, y Life Of A Showgirl, de Swift, el álbum más escuchado del año."
+                "x": "El CEO Mikey Shulman dijo que Suno está de acuerdo con la reciente decisión de YouTube de desmonetizar las pistas generadas íntegramente por IA (AI-generated), y que las canciones creadas con un único prompt deberían etiquetarse como tales: \"Los artistas deberían poder decidir si quieren revelar sus procesos creativos y en qué medida\". Cualquier pista creada con varios prompts se consideraría con cierto grado de participación humana, aunque la música en sí haya sido generada por completo por IA (AI). Suno afirmó que más del 80% de las pistas de la plataforma se crean con el modo personalizado."
               },
               {
                 "t": "p",
-                "x": "En la edición 2026 de My Deezer Year, los usuarios también sabrán si la música AI-generated ha formado parte de su historial de escucha. Si uno o más de sus álbumes más escuchados incluyen pistas AI-generated, se etiquetarán en la experiencia My Deezer Year 2026."
-              },
-              {
-                "t": "p",
-                "x": "“La AI ha seguido afectando a la industria musical en 2026, y Deezer está actuando en beneficio tanto de los fans de la música como de los artistas, como venimos haciendo desde hace dos años, detectando, etiquetando y retirando la música AI-generated de las recomendaciones algorítmicas”, afirmó Azzedine Fall, director de música y cultura de Deezer."
-              },
-              {
-                "t": "p",
-                "x": "“La segunda edición de nuestra encuesta internacional sobre música con AI ha vuelto a mostrar que una abrumadora mayoría de personas en todo el mundo quiere saber si está escuchando AI, y mantendremos nuestro compromiso con la transparencia. Por eso, en 2026 incluimos por primera vez una AI-label en la experiencia My Deezer Year.”"
+                "x": "Suno también prepara una función llamada \"Linear Notes\", enlaces de solo lectura que los usuarios pueden compartir con plataformas, sellos o colaboradores, aunque no hay garantía de que las plataformas los acepten, ni a la etiqueta, como prueba. Bandcamp e iHeartRadio han prohibido la música de IA (AI), y Tidal dijo que eliminaría la música de IA y añadió que el 94% de esas pistas procedía de Suno."
               }
             ]
           }
@@ -365,219 +285,165 @@
       }
     },
     {
-      "id": "noiseash-heater3-neural",
+      "id": "guardian-dsp-ai-label-report",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "NoiseAsh 플러그인\nHeater 3 뉴럴 AI",
-      "body": "NoiseAsh Heater 3는 일곱 프로세서와 뉴럴 AI를 $79.90에 판다.",
-      "mini_headline": "Heater 3\n뉴럴 AI 믹싱",
+      "headline": "AI 곡, 주요 플랫폼서\n표시 없이 스트리밍",
+      "body": "수백만 재생 AI곡이 Spotify·Apple Music·YouTube엔 무표시다.",
+      "mini_headline": "표시 없는 AI 곡",
       "tool": "Music",
-      "source": "Rekkerd.org",
-      "url": "https://rekkerd.org/noiseash-launches-heater-3-intelligent-mixing-assistant-plugin/",
-      "accent": "#3b6bff",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+      "accent": "#0070f3",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-            "cap": "NoiseAsh Heater 3"
+            "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
           },
           {
             "t": "p",
-            "x": "NoiseAsh가 새 오디오 플러그인을 내놨다. 매우 정밀한 아날로그 사운드에 획기적인 Neural AI-powered(뉴럴 AI 기반) 처리를 더하도록 설계한 제품이다."
+            "x": "세계 최대 음반사 가운데 한 곳에서 유출된 보고서에 따르면, 수백만 회 재생된 AI 생성(AI-generated) 음악이 주요 플랫폼에서 아무 표시 없이 스트리밍되고 있다. The Guardian이 확인해 보니 Deezer, Tidal, Apple Music, Spotify, YouTube에서는 사람이 만들지 않았다는 표시 없이 AI 생성 음악을 쉽게 들을 수 있었다. Sienna Rose, Enlly Blue처럼 이름난 AI 아티스트조차 일부 플랫폼에선 표시가 없었다."
           },
           {
             "t": "p",
-            "x": "Heater 3에는 강력한 프로세서 7개가 들어 있고 신호 체인은 사용자가 원하는 대로 짤 수 있다."
+            "x": "Spotify는 이용자가 아티스트를 사람으로 착각할 수 있는 경우가 아니면 \"AI 페르소나\"에 라벨을 붙이지 않는다고 했다. Apple은 \"영향을 받은 모든 파트너에게 자체 모델로 해당 곡을 검토하고 콘텐츠에 AI 태그를 달아 업데이트해 확인하도록 알리고 있다\"고 말했다. YouTube는 해당 곡을 업데이트했다. 보고서상 라벨을 가장 일관되게 붙인 Deezer는 AI 흔적을 지우도록 손본 곡이라면 탐지를 빠져나갈 수 있다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "“NoiseAsh의 독자 기술 두 가지, SENSE™ Intelligent sound shaping과 LOBE™ Neural Analog Modeling을 바탕으로 한 Heater 3는 음악적 개성과 현대적 정밀함, 완전히 유연한 처리 환경을 하나로 묶는다."
-          },
-          {
-            "t": "p",
-            "x": "Heater 3는 채널 스트립을 넘어서는 완전한 사운드 셰이핑 경험으로, 클래식 아날로그 캐릭터와 Neural Intelligent Technology, 순서를 자유롭게 바꿀 수 있는 프로세서 일곱 개를 강력한 플러그인 하나에 모았다. 시대를 타지 않는 아날로그의 따뜻함부터 과감한 현대 사운드까지, 오디오의 거의 모든 면을 한곳에서 자유롭게 다듬을 수 있다.”"
-          },
-          {
-            "t": "p",
-            "x": "Heater 3는 Windows와 macOS(VST3, AU, AAX)를 지원하며 지금은 출시가 $79.90 USD(정가 $150 USD)에 살 수 있다."
+            "x": "Tidal은 최근 석 달 동안 올라온 음악의 43% 이상이 AI 생성(AI-generated)이었다며 AI 음악을 삭제하고 금지하기로 했다. Ed Newton-Rex는 플랫폼들이 AI 음악에 \"매우 관대한\" 태도를 보인다고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "NoiseAsh Heater 3 pairs\nanalog tone with neural AI",
-          "body": "NoiseAsh's Heater 3 chains seven reorderable processors with neural AI sound shaping for a $79.90 intro price.",
-          "mini_headline": "Heater 3 adds\nneural AI mixing",
+          "headline": "AI tracks stream unlabelled\non major platforms",
+          "body": "A leaked label report finds AI tracks with millions of plays going unlabelled on Spotify, Apple Music and YouTube.",
+          "mini_headline": "AI tracks go unlabelled",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-                "cap": "NoiseAsh Heater 3"
+                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
               },
               {
                 "t": "p",
-                "x": "NoiseAsh has announced the release of a new audio plugin that is designed to blend extremely accurate analog sound with groundbreaking Neural AI-powered processing."
+                "x": "AI-generated music with millions of plays is being streamed unlabelled across major platforms, according to a leaked report from one of the world's biggest record companies. The Guardian found users could easily access AI-generated music on Deezer, Tidal, Apple Music, Spotify and YouTube without any indication it was not made by humans; even well-known AI artists such as Sienna Rose and Enlly Blue were unlabelled on some platforms."
               },
               {
                 "t": "p",
-                "x": "Heater 3 features 7 powerful processors in a fully customizable signal-chain."
+                "x": "Spotify said it did not label \"AI personas\" unless users may believe the artists were human. Apple said it was \"notifying all partners impacted to review the tracks with their models and confirm by updating the content with AI tags\". YouTube updated the tracks. Deezer, which the report showed had the most consistent labelling, said tracks could slip through detection if tampered with to remove AI traces."
               },
               {
                 "t": "p",
-                "x": "“Built around two proprietary NoiseAsh technologies, SENSE™ Intelligent sound shaping and LOBE™ Neural Analog Modeling, Heater 3 unites musical character, modern precision and a completely flexible processing environment."
-              },
-              {
-                "t": "p",
-                "x": "More than a channel strip, Heater 3 is a complete sound-shaping experience bringing classic analog character, Neural Intelligent Technology and seven fully reorderable processors together in one powerful plugin. From timeless analog warmth to bold modern sound, it gives you the freedom to shape virtually every aspect of your audio, all in one place.”"
-              },
-              {
-                "t": "p",
-                "x": "Available for Windows and macOS (VST3, AU and AAX), Heater 3 is on sale for the launch price of $79.90 USD (regular $150 USD)."
+                "x": "Tidal recently reported more than 43% of uploaded music was AI-generated over the last three months and will remove and ban AI music. Ed Newton-Rex said platforms were taking a \"very permissive\" approach to AI music."
               }
             ]
           }
         },
         "ko": {
-          "headline": "NoiseAsh 플러그인\nHeater 3 뉴럴 AI",
-          "body": "NoiseAsh Heater 3는 일곱 프로세서와 뉴럴 AI를 $79.90에 판다.",
-          "mini_headline": "Heater 3\n뉴럴 AI 믹싱",
+          "headline": "AI 곡, 주요 플랫폼서\n표시 없이 스트리밍",
+          "body": "수백만 재생 AI곡이 Spotify·Apple Music·YouTube엔 무표시다.",
+          "mini_headline": "표시 없는 AI 곡",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-                "cap": "NoiseAsh Heater 3"
+                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
               },
               {
                 "t": "p",
-                "x": "NoiseAsh가 새 오디오 플러그인을 내놨다. 매우 정밀한 아날로그 사운드에 획기적인 Neural AI-powered(뉴럴 AI 기반) 처리를 더하도록 설계한 제품이다."
+                "x": "세계 최대 음반사 가운데 한 곳에서 유출된 보고서에 따르면, 수백만 회 재생된 AI 생성(AI-generated) 음악이 주요 플랫폼에서 아무 표시 없이 스트리밍되고 있다. The Guardian이 확인해 보니 Deezer, Tidal, Apple Music, Spotify, YouTube에서는 사람이 만들지 않았다는 표시 없이 AI 생성 음악을 쉽게 들을 수 있었다. Sienna Rose, Enlly Blue처럼 이름난 AI 아티스트조차 일부 플랫폼에선 표시가 없었다."
               },
               {
                 "t": "p",
-                "x": "Heater 3에는 강력한 프로세서 7개가 들어 있고 신호 체인은 사용자가 원하는 대로 짤 수 있다."
+                "x": "Spotify는 이용자가 아티스트를 사람으로 착각할 수 있는 경우가 아니면 \"AI 페르소나\"에 라벨을 붙이지 않는다고 했다. Apple은 \"영향을 받은 모든 파트너에게 자체 모델로 해당 곡을 검토하고 콘텐츠에 AI 태그를 달아 업데이트해 확인하도록 알리고 있다\"고 말했다. YouTube는 해당 곡을 업데이트했다. 보고서상 라벨을 가장 일관되게 붙인 Deezer는 AI 흔적을 지우도록 손본 곡이라면 탐지를 빠져나갈 수 있다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "“NoiseAsh의 독자 기술 두 가지, SENSE™ Intelligent sound shaping과 LOBE™ Neural Analog Modeling을 바탕으로 한 Heater 3는 음악적 개성과 현대적 정밀함, 완전히 유연한 처리 환경을 하나로 묶는다."
-              },
-              {
-                "t": "p",
-                "x": "Heater 3는 채널 스트립을 넘어서는 완전한 사운드 셰이핑 경험으로, 클래식 아날로그 캐릭터와 Neural Intelligent Technology, 순서를 자유롭게 바꿀 수 있는 프로세서 일곱 개를 강력한 플러그인 하나에 모았다. 시대를 타지 않는 아날로그의 따뜻함부터 과감한 현대 사운드까지, 오디오의 거의 모든 면을 한곳에서 자유롭게 다듬을 수 있다.”"
-              },
-              {
-                "t": "p",
-                "x": "Heater 3는 Windows와 macOS(VST3, AU, AAX)를 지원하며 지금은 출시가 $79.90 USD(정가 $150 USD)에 살 수 있다."
+                "x": "Tidal은 최근 석 달 동안 올라온 음악의 43% 이상이 AI 생성(AI-generated)이었다며 AI 음악을 삭제하고 금지하기로 했다. Ed Newton-Rex는 플랫폼들이 AI 음악에 \"매우 관대한\" 태도를 보인다고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "NoiseAshの新作\nHeater 3、AI搭載",
-          "body": "NoiseAsh Heater 3は七つの処理部とニューラルAIを$79.90で販売する。",
-          "mini_headline": "Heater 3\nニューラルAIミキシング",
+          "headline": "AI楽曲、主要配信で\n表示なく再生される",
+          "body": "数百万回再生のAI楽曲がSpotify、Apple Music、YouTubeで無表示だ。",
+          "mini_headline": "表示のないAI楽曲",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-                "cap": "NoiseAsh Heater 3"
+                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
               },
               {
                 "t": "p",
-                "x": "NoiseAshは、極めて正確なアナログサウンドと画期的なNeural AI-powered(ニューラルAI搭載)処理を融合するよう設計された新しいオーディオプラグインのリリースを発表した。"
+                "x": "世界最大級のレコード会社の流出した報告書によると、数百万回再生されたAI生成(AI-generated)音楽が、主要プラットフォームで表示なしに配信されている。The Guardianの調べでは、Deezer、Tidal、Apple Music、Spotify、YouTubeで、人間が作ったものではないという表示が一切ないままAI生成音楽に簡単にアクセスできた。Sienna RoseやEnlly Blueといった有名なAIアーティストでさえ、一部のプラットフォームでは表示がなかった。"
               },
               {
                 "t": "p",
-                "x": "Heater 3は、完全にカスタマイズ可能なシグナルチェーンに7つの強力なプロセッサを備える。"
+                "x": "Spotifyは、ユーザーがアーティストを人間だと思い込む可能性がない限り「AIペルソナ」にはラベルを付けないと述べた。Appleは「影響を受けたすべてのパートナーに対し、自社のモデルで楽曲を確認し、コンテンツにAIタグを付けて更新するよう通知している」と述べた。YouTubeは該当楽曲を更新した。報告書で最も一貫したラベル付けをしていたDeezerは、AIの痕跡を消すよう改変された楽曲は検出をすり抜ける可能性があると述べた。"
               },
               {
                 "t": "p",
-                "x": "「NoiseAsh独自の二つの技術、SENSE™ Intelligent sound shapingとLOBE™ Neural Analog Modelingを中核に据えたHeater 3は、音楽的なキャラクター、現代的な精度、そして完全に柔軟な処理環境を一つにまとめる。"
-              },
-              {
-                "t": "p",
-                "x": "Heater 3は単なるチャンネルストリップを超えた、総合的なサウンドシェイピング体験だ。クラシックなアナログの質感、Neural Intelligent Technology、自由に並べ替えられる七つのプロセッサを一つの強力なプラグインに集約した。時代を超えたアナログの温かみから大胆なモダンサウンドまで、オーディオのほぼすべての側面を一か所で自在に形づくれる」"
-              },
-              {
-                "t": "p",
-                "x": "Windows・macOS(VST3、AU、AAX)に対応し、Heater 3は発売記念価格$79.90 USD(通常$150 USD)で販売中だ。"
+                "x": "Tidalは最近、過去三か月にアップロードされた音楽の43%超がAI生成(AI-generated)だったと報告しており、AI音楽を削除・禁止する方針だ。Ed Newton-Rexは、各プラットフォームがAI音楽に「非常に寛容な」姿勢を取っていると指摘した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "NoiseAsh新品\nHeater 3融合神经AI",
-          "body": "NoiseAsh Heater 3串联七个处理器并加入神经AI，首发价$79.90。",
-          "mini_headline": "Heater 3\n加入神经AI混音",
+          "headline": "AI歌曲在主流平台\n无标注播放",
+          "body": "数百万播放的AI曲目在Spotify、Apple Music和YouTube上无标注。",
+          "mini_headline": "AI曲目未加标注",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-                "cap": "NoiseAsh Heater 3"
+                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
               },
               {
                 "t": "p",
-                "x": "NoiseAsh宣布推出一款新的音频插件，旨在将极其精准的模拟声音与开创性的Neural AI-powered（神经AI驱动）处理相融合。"
+                "x": "据全球最大唱片公司之一泄露的一份报告，播放量达数百万次的AI生成（AI-generated）音乐正在各大平台上无标注地播放。The Guardian发现，用户可以在Deezer、Tidal、Apple Music、Spotify和YouTube上轻松听到AI生成的音乐，且没有任何迹象表明它并非由人类创作；即便是Sienna Rose和Enlly Blue等知名AI艺人，在部分平台上也没有标注。"
               },
               {
                 "t": "p",
-                "x": "Heater 3在完全可自定义的信号链中配备7个强大的处理器。"
+                "x": "Spotify表示，除非用户可能误以为艺人是真人，否则不会为“AI人设”加标注。Apple表示，正在“通知所有受影响的合作伙伴用其模型审核这些曲目，并通过为内容添加AI标签进行确认”。YouTube更新了这些曲目。报告显示标注最为一致的Deezer表示，如果曲目被篡改以去除AI痕迹，就可能逃过检测。"
               },
               {
                 "t": "p",
-                "x": "“Heater 3以NoiseAsh两项专有技术SENSE™ Intelligent sound shaping与LOBE™ Neural Analog Modeling为核心，将音乐个性、现代精度与完全灵活的处理环境融为一体。"
-              },
-              {
-                "t": "p",
-                "x": "Heater 3不只是一条通道条，而是一套完整的声音塑形体验，将经典模拟特质、Neural Intelligent Technology以及七个可完全重新排序的处理器整合进一款强大的插件。从永恒的模拟温暖到大胆的现代声音，它让你在一处就能自由塑造音频的几乎每个方面。”"
-              },
-              {
-                "t": "p",
-                "x": "Heater 3支持Windows和macOS（VST3、AU和AAX），现以首发价$79.90 USD（原价$150 USD）销售。"
+                "x": "Tidal近期报告称，过去三个月上传的音乐中超过43%为AI生成（AI-generated），并将移除和禁止AI音乐。Ed Newton-Rex表示，各平台对AI音乐采取了“非常宽松”的态度。"
               }
             ]
           }
         },
         "es": {
-          "headline": "NoiseAsh Heater 3 combina\ntono analógico y AI neuronal",
-          "body": "Heater 3 de NoiseAsh une siete procesadores reordenables y AI neuronal por un precio inicial de $79.90.",
-          "mini_headline": "Heater 3 suma\nmezcla con AI neuronal",
+          "headline": "Pistas de IA (AI) sin etiqueta\nen grandes plataformas",
+          "body": "Un informe filtrado halla pistas de IA (AI) con millones de escuchas sin etiquetar en Spotify, Apple Music y YouTube.",
+          "mini_headline": "Pistas de IA (AI) sin etiqueta",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-                "cap": "NoiseAsh Heater 3"
+                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
               },
               {
                 "t": "p",
-                "x": "NoiseAsh ha anunciado el lanzamiento de un nuevo plugin de audio diseñado para combinar un sonido analógico de gran precisión con un procesamiento innovador Neural AI-powered."
+                "x": "Música generada por IA (AI-generated) con millones de reproducciones se está transmitiendo sin etiqueta en las principales plataformas, según un informe filtrado de una de las mayores discográficas del mundo. The Guardian comprobó que los usuarios podían acceder fácilmente a música generada por IA en Deezer, Tidal, Apple Music, Spotify y YouTube sin ninguna indicación de que no la hubieran creado personas; incluso artistas de IA (AI) conocidos como Sienna Rose y Enlly Blue no estaban etiquetados en algunas plataformas."
               },
               {
                 "t": "p",
-                "x": "Heater 3 incluye 7 potentes procesadores en una cadena de señal totalmente personalizable."
+                "x": "Spotify dijo que no etiqueta a las \"personas de IA\" (\"AI personas\") salvo que los usuarios puedan creer que los artistas son humanos. Apple dijo que estaba \"notificando a todos los socios afectados para que revisen las pistas con sus modelos y lo confirmen actualizando el contenido con etiquetas de IA\". YouTube actualizó las pistas. Deezer, que según el informe tenía el etiquetado más coherente, dijo que las pistas podían eludir la detección si se manipulaban para eliminar rastros de IA."
               },
               {
                 "t": "p",
-                "x": "“Basado en dos tecnologías propias de NoiseAsh, SENSE™ Intelligent sound shaping y LOBE™ Neural Analog Modeling, Heater 3 une carácter musical, precisión moderna y un entorno de procesamiento completamente flexible."
-              },
-              {
-                "t": "p",
-                "x": "Más que un channel strip, Heater 3 es una experiencia completa de modelado sonoro que reúne carácter analógico clásico, Neural Intelligent Technology y siete procesadores totalmente reordenables en un único y potente plugin. Desde la calidez analógica atemporal hasta un sonido moderno y contundente, ofrece libertad para moldear prácticamente cada aspecto del audio, todo en un mismo lugar.”"
-              },
-              {
-                "t": "p",
-                "x": "Disponible para Windows y macOS (VST3, AU y AAX), Heater 3 se vende al precio de lanzamiento de $79.90 USD (precio habitual: $150 USD)."
+                "x": "Tidal informó recientemente de que más del 43% de la música subida en los últimos tres meses fue generada por IA (AI-generated), y eliminará y prohibirá la música de IA (AI). Ed Newton-Rex dijo que las plataformas están adoptando un enfoque \"muy permisivo\" con la música de IA."
               }
             ]
           }
@@ -585,141 +451,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "NoiseAsh 플러그인\nHeater 3 뉴럴 AI",
-          "body": "NoiseAsh Heater 3는 일곱 프로세서와 뉴럴 AI를 $79.90에 판다.",
-          "mini_headline": "Heater 3\n뉴럴 AI 믹싱",
+          "headline": "AI 곡, 주요 플랫폼서\n표시 없이 스트리밍",
+          "body": "수백만 재생 AI곡이 Spotify·Apple Music·YouTube서 무표시다.",
+          "mini_headline": "표시 없는 AI 곡",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-                "cap": "NoiseAsh Heater 3"
+                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
               },
               {
                 "t": "p",
-                "x": "NoiseAsh가 매우 정밀한 아날로그 사운드와 획기적인 Neural AI-powered(뉴럴 AI 기반) 처리를 결합하도록 설계한 새 오디오 플러그인을 발표했다."
+                "x": "세계 최대 음반사 중 한 곳의 유출된 보고서에 따르면, 수백만 회 재생된 AI 생성(AI-generated) 음악이 주요 플랫폼에서 아무 표시 없이 스트리밍되고 있다. The Guardian 확인 결과, 이용자들은 Deezer, Tidal, Apple Music, Spotify, YouTube에서 사람이 만들지 않았다는 표시 없이 AI 생성 음악을 쉽게 들을 수 있었다. Sienna Rose, Enlly Blue처럼 잘 알려진 AI 아티스트조차 일부 플랫폼에서는 표시가 없었다."
               },
               {
                 "t": "p",
-                "x": "Heater 3는 완전히 사용자화할 수 있는 신호 체인에 강력한 프로세서 7개를 갖췄다."
+                "x": "Spotify는 이용자가 아티스트를 사람으로 믿을 수 있는 경우가 아니면 \"AI 페르소나\"에는 라벨을 붙이지 않는다고 밝혔다. Apple은 \"영향을 받은 모든 파트너에게 자체 모델로 해당 곡을 검토하고 콘텐츠에 AI 태그를 달아 업데이트해 확인하도록 알리고 있다\"고 말했다. YouTube는 해당 곡을 업데이트했다. 보고서에서 라벨을 가장 일관되게 붙인 것으로 나타난 Deezer는 AI 흔적을 지우도록 조작된 곡은 탐지를 빠져나갈 수 있다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "“NoiseAsh의 독자 기술 두 가지, SENSE™ Intelligent sound shaping과 LOBE™ Neural Analog Modeling을 바탕으로 한 Heater 3는 음악적 개성과 현대적 정밀함, 완전히 유연한 처리 환경을 하나로 묶는다."
-              },
-              {
-                "t": "p",
-                "x": "Heater 3는 채널 스트립을 넘어서는 완전한 사운드 셰이핑 경험으로, 클래식 아날로그 캐릭터와 Neural Intelligent Technology, 순서를 자유롭게 바꿀 수 있는 프로세서 일곱 개를 강력한 플러그인 하나에 모았다. 시대를 타지 않는 아날로그의 따뜻함부터 과감한 현대 사운드까지, 오디오의 거의 모든 면을 한곳에서 자유롭게 다듬을 수 있다.”"
-              },
-              {
-                "t": "p",
-                "x": "Windows와 macOS(VST3, AU, AAX)용인 Heater 3는 출시가 $79.90 USD(정가 $150 USD)에 판매 중이다."
+                "x": "Tidal은 최근 석 달 동안 업로드된 음악의 43% 이상이 AI 생성(AI-generated)이었다고 밝혔으며, AI 음악을 삭제하고 금지할 예정이다. Ed Newton-Rex는 플랫폼들이 AI 음악에 \"매우 관대한\" 접근을 취하고 있다고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "NoiseAshの新作\nHeater 3、AI搭載",
-          "body": "NoiseAsh Heater 3は七つの処理部とニューラルAIを$79.90で販売する。",
-          "mini_headline": "Heater 3\nニューラルAIミキシング",
+          "headline": "AI楽曲、主要配信で\n表示なく再生される",
+          "body": "数百万回再生のAI楽曲がSpotify、Apple Music、YouTubeで無表示だ。",
+          "mini_headline": "表示のないAI楽曲",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-                "cap": "NoiseAsh Heater 3"
+                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
               },
               {
                 "t": "p",
-                "x": "NoiseAshは、極めて正確なアナログサウンドと画期的なNeural AI-powered(ニューラルAI搭載)処理を融合するよう設計された新しいオーディオプラグインのリリースを発表した。"
+                "x": "世界最大級のレコード会社の流出した報告書によると、数百万回再生されたAI生成(AI-generated)音楽が、主要プラットフォームで表示なしに配信されている。The Guardianの調べでは、Deezer、Tidal、Apple Music、Spotify、YouTubeで、人間が作ったものではないという表示が一切ないままAI生成音楽に簡単にアクセスできた。Sienna RoseやEnlly Blueといった有名なAIアーティストでさえ、一部のプラットフォームでは表示がなかった。"
               },
               {
                 "t": "p",
-                "x": "Heater 3は、完全にカスタマイズ可能なシグナルチェーンに7つの強力なプロセッサを備える。"
+                "x": "Spotifyは、ユーザーがアーティストを人間だと思い込む可能性がない限り「AIペルソナ」にはラベルを付けないと述べた。Appleは「影響を受けたすべてのパートナーに対し、自社のモデルで楽曲を確認し、コンテンツにAIタグを付けて更新するよう通知している」と述べた。YouTubeは該当楽曲を更新した。報告書で最も一貫したラベル付けをしていたDeezerは、AIの痕跡を消すよう改変された楽曲は検出をすり抜ける可能性があると述べた。"
               },
               {
                 "t": "p",
-                "x": "「NoiseAsh独自の二つの技術、SENSE™ Intelligent sound shapingとLOBE™ Neural Analog Modelingを中核に据えたHeater 3は、音楽的なキャラクター、現代的な精度、そして完全に柔軟な処理環境を一つにまとめる。"
-              },
-              {
-                "t": "p",
-                "x": "Heater 3は単なるチャンネルストリップを超えた、総合的なサウンドシェイピング体験だ。クラシックなアナログの質感、Neural Intelligent Technology、自由に並べ替えられる七つのプロセッサを一つの強力なプラグインに集約した。時代を超えたアナログの温かみから大胆なモダンサウンドまで、オーディオのほぼすべての側面を一か所で自在に形づくれる」"
-              },
-              {
-                "t": "p",
-                "x": "Windows・macOS(VST3、AU、AAX)に対応し、Heater 3は発売記念価格$79.90 USD(通常$150 USD)で販売中だ。"
+                "x": "Tidalは最近、過去三か月にアップロードされた音楽の43%超がAI生成(AI-generated)だったと報告しており、AI音楽を削除・禁止する方針だ。Ed Newton-Rexは、各プラットフォームがAI音楽に「非常に寛容な」姿勢を取っていると指摘した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "NoiseAsh新品\nHeater 3融合神经AI",
-          "body": "NoiseAsh Heater 3串联七个处理器并加入神经AI，首发价$79.90。",
-          "mini_headline": "Heater 3\n加入神经AI混音",
+          "headline": "AI歌曲在主流平台\n无标注播放",
+          "body": "数百万播放的AI曲目在Spotify、Apple Music和YouTube上无标注。",
+          "mini_headline": "AI曲目未加标注",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-                "cap": "NoiseAsh Heater 3"
+                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
               },
               {
                 "t": "p",
-                "x": "NoiseAsh宣布推出一款新的音频插件，旨在将极其精准的模拟声音与开创性的Neural AI-powered（神经AI驱动）处理相融合。"
+                "x": "据全球最大唱片公司之一泄露的一份报告，播放量达数百万次的AI生成（AI-generated）音乐正在各大平台上无标注地播放。The Guardian发现，用户可以在Deezer、Tidal、Apple Music、Spotify和YouTube上轻松听到AI生成的音乐，且没有任何迹象表明它并非由人类创作；即便是Sienna Rose和Enlly Blue等知名AI艺人，在部分平台上也没有标注。"
               },
               {
                 "t": "p",
-                "x": "Heater 3在完全可自定义的信号链中配备7个强大的处理器。"
+                "x": "Spotify表示，除非用户可能误以为艺人是真人，否则不会为“AI人设”加标注。Apple表示，正在“通知所有受影响的合作伙伴用其模型审核这些曲目，并通过为内容添加AI标签进行确认”。YouTube更新了这些曲目。报告显示标注最为一致的Deezer表示，如果曲目被篡改以去除AI痕迹，就可能逃过检测。"
               },
               {
                 "t": "p",
-                "x": "“Heater 3以NoiseAsh两项专有技术SENSE™ Intelligent sound shaping与LOBE™ Neural Analog Modeling为核心，将音乐个性、现代精度与完全灵活的处理环境融为一体。"
-              },
-              {
-                "t": "p",
-                "x": "Heater 3不只是一条通道条，而是一套完整的声音塑形体验，将经典模拟特质、Neural Intelligent Technology以及七个可完全重新排序的处理器整合进一款强大的插件。从永恒的模拟温暖到大胆的现代声音，它让你在一处就能自由塑造音频的几乎每个方面。”"
-              },
-              {
-                "t": "p",
-                "x": "Heater 3支持Windows和macOS（VST3、AU和AAX），现以首发价$79.90 USD（原价$150 USD）销售。"
+                "x": "Tidal近期报告称，过去三个月上传的音乐中超过43%为AI生成（AI-generated），并将移除和禁止AI音乐。Ed Newton-Rex表示，各平台对AI音乐采取了“非常宽松”的态度。"
               }
             ]
           }
         },
         "es": {
-          "headline": "NoiseAsh Heater 3 combina\ntono analógico y AI neuronal",
-          "body": "Heater 3 de NoiseAsh une siete procesadores reordenables y AI neuronal por un precio inicial de $79.90.",
-          "mini_headline": "Heater 3 suma\nmezcla con AI neuronal",
+          "headline": "Pistas de IA (AI) sin etiqueta\nen grandes plataformas",
+          "body": "Un informe filtrado halla pistas de IA (AI) con millones de escuchas sin etiquetar en Spotify, Apple Music y YouTube.",
+          "mini_headline": "Pistas de IA (AI) sin etiqueta",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-                "cap": "NoiseAsh Heater 3"
+                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
               },
               {
                 "t": "p",
-                "x": "NoiseAsh ha anunciado el lanzamiento de un nuevo plugin de audio diseñado para combinar un sonido analógico de gran precisión con un procesamiento innovador Neural AI-powered."
+                "x": "Música generada por IA (AI-generated) con millones de reproducciones se está transmitiendo sin etiqueta en las principales plataformas, según un informe filtrado de una de las mayores discográficas del mundo. The Guardian comprobó que los usuarios podían acceder fácilmente a música generada por IA en Deezer, Tidal, Apple Music, Spotify y YouTube sin ninguna indicación de que no la hubieran creado personas; incluso artistas de IA (AI) conocidos como Sienna Rose y Enlly Blue no estaban etiquetados en algunas plataformas."
               },
               {
                 "t": "p",
-                "x": "Heater 3 incluye 7 potentes procesadores en una cadena de señal totalmente personalizable."
+                "x": "Spotify dijo que no etiqueta a las \"personas de IA\" (\"AI personas\") salvo que los usuarios puedan creer que los artistas son humanos. Apple dijo que estaba \"notificando a todos los socios afectados para que revisen las pistas con sus modelos y lo confirmen actualizando el contenido con etiquetas de IA\". YouTube actualizó las pistas. Deezer, que según el informe tenía el etiquetado más coherente, dijo que las pistas podían eludir la detección si se manipulaban para eliminar rastros de IA."
               },
               {
                 "t": "p",
-                "x": "“Basado en dos tecnologías propias de NoiseAsh, SENSE™ Intelligent sound shaping y LOBE™ Neural Analog Modeling, Heater 3 une carácter musical, precisión moderna y un entorno de procesamiento completamente flexible."
-              },
-              {
-                "t": "p",
-                "x": "Más que un channel strip, Heater 3 es una experiencia completa de modelado sonoro que reúne carácter analógico clásico, Neural Intelligent Technology y siete procesadores totalmente reordenables en un único y potente plugin. Desde la calidez analógica atemporal hasta un sonido moderno y contundente, ofrece libertad para moldear prácticamente cada aspecto del audio, todo en un mismo lugar.”"
-              },
-              {
-                "t": "p",
-                "x": "Disponible para Windows y macOS (VST3, AU y AAX), Heater 3 se vende al precio de lanzamiento de $79.90 USD (precio habitual: $150 USD)."
+                "x": "Tidal informó recientemente de que más del 43% de la música subida en los últimos tres meses fue generada por IA (AI-generated), y eliminará y prohibirá la música de IA (AI). Ed Newton-Rex dijo que las plataformas están adoptando un enfoque \"muy permisivo\" con la música de IA."
               }
             ]
           }
@@ -727,15 +557,15 @@
       }
     },
     {
-      "id": "music-ai-carol-store-bgm",
-      "source_lang": "ko",
+      "id": "zanther-udio-lawsuit",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "저작권료 부담 없는\nAI 캐럴 매장 확산",
-      "body": "자영업자들이 저작권료 부담 없는 AI 캐럴을 매장 음악으로 찾고 있다.",
-      "mini_headline": "AI 캐럴\n매장 확산",
+      "headline": "인디 가수 Zanther,\n후렴 두고 Udio 고소",
+      "body": "Zanther는 Udio가 후렴을 재현했다며 곡당 최대 $150,000를 청구했다.",
+      "mini_headline": "Zanther, Udio 고소",
       "tool": "Music",
-      "source": "뉴시스",
-      "url": "https://www.newsis.com/view/NISX20261204_0003896389",
+      "source": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -743,345 +573,305 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-            "cap": "지난 4일 대구 북구 엑스코에서 열린 ‘2026 대구 크리스마스 페어’를 찾은 한 어린이가 크리스마스트리를 바라보고 있다."
+            "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+            "cap": "Credit: Robert Way/Shutterstock"
           },
           {
             "t": "p",
-            "x": "크리스마스를 앞두고 카페, 식당, 헬스장 등을 운영하는 자영업자들 사이에서 AI로 만든 캐럴이 매장 음악의 대안으로 떠오르고 있다. 공연권료 부담을 덜면서 연말 분위기를 낼 수 있어서다. 최근 AI 음악에 대한 대중의 거부감이 줄어든 점도 영향을 미쳤다."
+            "x": "Zanther라는 이름으로 활동하는 독립 레코딩 아티스트 Zachary T. Bishop이 AI 음악 생성기 Udio를 저작권 침해로 아이오와(Iowa) 남부지구 US 연방지방법원에 고소했다. Udio가 자기 노래 네 곡을 복제해 모델 학습에 썼다는 것이다."
           },
           {
             "t": "p",
-            "x": "자영업자 온라인 커뮤니티에는 AI 음악을 매장에서 활용하는 방법을 묻거나 직접 만든 곡을 공유하는 글이 잇따라 올라왔다. 현행 저작권법 시행령 등에 따르면 영업장 면적이 50㎡(약 15평) 이상인 커피 전문점, 체력단련장 등에서 상업용 음반을 재생하려면 면적에 따라 월 수천원에서 수만원의 공연권료를 내야 한다."
+            "x": "소장을 보면 Bishop은 2025년 8월 \"Song in the style of Zanther\"(Zanther 스타일의 노래)라는 프롬프트를 넣었다. Udio가 내놓은 곡은 Electric Reverie였고, 소장은 이 곡이 \"Tidal Wave의 후렴 부분과 실질적으로 일치한다\"고 주장한다. 프롬프트가 \"원고의 활동명만 명시했을 뿐 장르, 템포, 악기 구성은 전혀 요청하지 않았는데도\" 그렇게 나왔다는 것이다."
+          },
+          {
+            "t": "video",
+            "yt": "AB1CNtfTvec"
           },
           {
             "t": "p",
-            "x": "매장용 AI 배경음악 구독 서비스 '에또뮤직'에 따르면 지난달 전체 음악 재생량은 직전 3개월(8~10월) 월평균보다 50% 늘었고, 1대1 문의 접수 건수도 200% 증가했다."
-          },
-          {
-            "t": "p",
-            "x": "한국콘텐츠진흥원 '2025 음악산업백서'에 따르면 AI가 만든 음악을 들어본 적이 있다고 답한 비율은 2024년 40.4%에서 2025년 53.2%로 1년 새 12.8%포인트(p) 높아졌다. 지난달 29일에는 AI를 활용해 만든 발라드곡 '꿈꾸던 어른이 되었나요?'가 SBS '인기가요'에서 1위에 올랐다."
-          },
-          {
-            "t": "p",
-            "x": "이은희 인하대 소비자학과 교수는 \"업주로서는 운영비를 줄일 수 있어 합리적인 선택이 될 수 있다\"면서도 \"향후 AI 음악이 널리 쓰이게 되면 곡의 저작권을 누구에게, 어디까지 인정할지를 둘러싼 분쟁이 새롭게 생겨날 수 있다\"고 내다봤다."
+            "x": "소장은 Udio가 \"스트림 리핑(stream ripping)\"으로 YouTube에서 학습용 음악을 가져왔다고도 주장한다. Bishop은 네 곡 각각에 최대 USD $150,000의 법정 손해배상을 청구했다. 데이터셋 속 복제본을 비롯한 모든 복제본과 \"필요한 범위에서\" 이들 곡에서 파생된 모델 가중치까지 Udio가 파기하도록 명령해 달라고 법원에 요청하기도 했다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "저작권료 부담 없는\nAI 캐럴 매장 확산",
-          "body": "자영업자들이 저작권료 부담 없는 AI 캐럴을 매장 음악으로 찾고 있다.",
-          "mini_headline": "AI 캐럴\n매장 확산",
+        "en": {
+          "headline": "Indie artist Zanther\nsues Udio over a chorus",
+          "body": "Zanther claims a prompt naming only him led Udio to recreate his song's chorus, and seeks up to $150,000 per song.",
+          "mini_headline": "Zanther sues Udio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-                "cap": "지난 4일 대구 북구 엑스코에서 열린 ‘2026 대구 크리스마스 페어’를 찾은 한 어린이가 크리스마스트리를 바라보고 있다."
+                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+                "cap": "Credit: Robert Way/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "크리스마스를 앞두고 카페, 식당, 헬스장 등을 운영하는 자영업자들 사이에서 AI로 만든 캐럴이 매장 음악의 대안으로 떠오르고 있다. 공연권료 부담을 덜면서 연말 분위기를 낼 수 있어서다. 최근 AI 음악에 대한 대중의 거부감이 줄어든 점도 영향을 미쳤다."
+                "x": "Independent recording artist Zachary T. Bishop, who performs as Zanther, has sued AI music generator Udio for copyright infringement in the US District Court for the Southern District of Iowa, alleging Udio copied four of his songs to train its model."
               },
               {
                 "t": "p",
-                "x": "자영업자 온라인 커뮤니티에는 AI 음악을 매장에서 활용하는 방법을 묻거나 직접 만든 곡을 공유하는 글이 잇따라 올라왔다. 현행 저작권법 시행령 등에 따르면 영업장 면적이 50㎡(약 15평) 이상인 커피 전문점, 체력단련장 등에서 상업용 음반을 재생하려면 면적에 따라 월 수천원에서 수만원의 공연권료를 내야 한다."
+                "x": "According to the lawsuit, Bishop entered the prompt \"Song in the style of Zanther\" in August 2025. Udio returned a track titled Electric Reverie, which the complaint says \"corresponds substantially to the chorus section of Tidal Wave\" — even though the prompt \"identified only Plaintiff's professional name and requested no genre, tempo, or instrumentation.\""
+              },
+              {
+                "t": "video",
+                "yt": "AB1CNtfTvec"
               },
               {
                 "t": "p",
-                "x": "매장용 AI 배경음악 구독 서비스 '에또뮤직'에 따르면 지난달 전체 음악 재생량은 직전 3개월(8~10월) 월평균보다 50% 늘었고, 1대1 문의 접수 건수도 200% 증가했다."
-              },
-              {
-                "t": "p",
-                "x": "한국콘텐츠진흥원 '2025 음악산업백서'에 따르면 AI가 만든 음악을 들어본 적이 있다고 답한 비율은 2024년 40.4%에서 2025년 53.2%로 1년 새 12.8%포인트(p) 높아졌다. 지난달 29일에는 AI를 활용해 만든 발라드곡 '꿈꾸던 어른이 되었나요?'가 SBS '인기가요'에서 1위에 올랐다."
-              },
-              {
-                "t": "p",
-                "x": "이은희 인하대 소비자학과 교수는 \"업주로서는 운영비를 줄일 수 있어 합리적인 선택이 될 수 있다\"면서도 \"향후 AI 음악이 널리 쓰이게 되면 곡의 저작권을 누구에게, 어디까지 인정할지를 둘러싼 분쟁이 새롭게 생겨날 수 있다\"고 내다봤다."
+                "x": "The lawsuit also alleges Udio obtained training music from YouTube by \"stream ripping.\" Bishop is seeking statutory damages of up to USD $150,000 for each of the four songs, and asks the court to order Udio to destroy all copies of them, including in its datasets and, \"to the extent necessary,\" model weights derived from them."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Royalty-free AI carols\nspread through small shops",
-          "body": "Small business owners are turning to AI carols as in-store music that carries no copyright fee burden.",
-          "mini_headline": "AI carols\nspread to shops",
+        "ko": {
+          "headline": "인디 가수 Zanther,\n후렴 두고 Udio 고소",
+          "body": "Zanther는 Udio가 후렴을 재현했다며 곡당 최대 $150,000를 청구했다.",
+          "mini_headline": "Zanther, Udio 고소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-                "cap": "A child looks at a Christmas tree at the ‘2026 Daegu Christmas Fair’ held at EXCO in Buk-gu, Daegu, on the 4th."
+                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+                "cap": "Credit: Robert Way/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Ahead of Christmas, AI-made carols are emerging as an alternative for in-store music among self-employed owners running cafés, restaurants and gyms. They can set a year-end mood while easing the burden of performance rights fees. Lower public resistance to AI music lately has also played a part."
+                "x": "Zanther라는 이름으로 활동하는 독립 레코딩 아티스트 Zachary T. Bishop이 AI 음악 생성기 Udio를 저작권 침해로 아이오와(Iowa) 남부지구 US 연방지방법원에 고소했다. Udio가 자기 노래 네 곡을 복제해 모델 학습에 썼다는 것이다."
               },
               {
                 "t": "p",
-                "x": "Posts asking how to use AI music in stores, or sharing songs owners made themselves, have appeared one after another in online communities for the self-employed. Under the current Enforcement Decree of the Copyright Act and related rules, coffee shops, fitness centers and similar businesses with a floor area of 50㎡ (about 15 pyeong) or more must pay performance rights fees of several thousand to tens of thousands of won a month, depending on size, to play commercial recordings."
+                "x": "소장을 보면 Bishop은 2025년 8월 \"Song in the style of Zanther\"(Zanther 스타일의 노래)라는 프롬프트를 넣었다. Udio가 내놓은 곡은 Electric Reverie였고, 소장은 이 곡이 \"Tidal Wave의 후렴 부분과 실질적으로 일치한다\"고 주장한다. 프롬프트가 \"원고의 활동명만 명시했을 뿐 장르, 템포, 악기 구성은 전혀 요청하지 않았는데도\" 그렇게 나왔다는 것이다."
+              },
+              {
+                "t": "video",
+                "yt": "AB1CNtfTvec"
               },
               {
                 "t": "p",
-                "x": "According to ‘Etto Music’, a subscription service for in-store AI background music, total music plays last month rose 50% over the monthly average of the previous 3 months (August–October, months 8~10), and 1:1 inquiries rose 200%."
-              },
-              {
-                "t": "p",
-                "x": "According to the Korea Creative Content Agency’s ‘2025 Music Industry White Paper’, the share of respondents who said they had heard AI-made music rose 12.8%p in 1 year, from 40.4% in 2024 to 53.2% in 2025. On the 29th of last month, the AI-assisted ballad ‘Have I Become the Adult I Dreamed Of?’ reached No. 1 on SBS’s ‘Inkigayo’."
-              },
-              {
-                "t": "p",
-                "x": "Lee Eun-hee, a professor of consumer science at Inha University, said, “For owners, it can be a rational choice because it lowers operating costs,” but predicted, “If AI music comes into wide use, new disputes may arise over to whom, and how far, a song’s copyright should be recognized.”"
+                "x": "소장은 Udio가 \"스트림 리핑(stream ripping)\"으로 YouTube에서 학습용 음악을 가져왔다고도 주장한다. Bishop은 네 곡 각각에 최대 USD $150,000의 법정 손해배상을 청구했다. 데이터셋 속 복제본을 비롯한 모든 복제본과 \"필요한 범위에서\" 이들 곡에서 파생된 모델 가중치까지 Udio가 파기하도록 명령해 달라고 법원에 요청하기도 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "著作権料の負担なし\nAIキャロルが店に拡大",
-          "body": "自営業者が著作権料の負担がないAIキャロルを店のBGMとして求めている。",
-          "mini_headline": "AIキャロル\n店舗に拡大",
+          "headline": "インディのZanther\nサビ巡りUdioを提訴",
+          "body": "ZantherはUdioがサビを再現したとして、曲ごとに最大$150,000を求める。",
+          "mini_headline": "ZantherがUdioを提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-                "cap": "4日、大邱北区のEXCOで開かれた「2026 大邱クリスマスフェア」を訪れた子どもがクリスマスツリーを見つめている。"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+                "cap": "Credit: Robert Way/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "クリスマスを前に、カフェや飲食店、ジムなどを営む自営業者の間で、AIで作ったキャロルが店内音楽の代替として浮上している。演奏権料の負担を抑えつつ年末の雰囲気を演出できるためだ。最近、AI音楽に対する大衆の抵抗感が薄れたことも影響した。"
+                "x": "Zantherの名で活動する独立系レコーディング・アーティストのZachary T. Bishopが、AI音楽生成サービスUdioを著作権侵害でUS連邦地裁アイオワ(Iowa)南部地区に提訴した。Udioが自身の楽曲四曲をコピーしてモデルの学習に使ったと主張している。"
               },
               {
                 "t": "p",
-                "x": "自営業者向けのオンラインコミュニティには、AI音楽を店でどう活用するかを尋ねたり、自作の曲を共有したりする投稿が相次いでいる。現行の著作権法施行令などによれば、営業面積が50㎡(約15坪)以上のコーヒー専門店やフィットネス施設などで商業用レコードを再生するには、面積に応じて月数千ウォンから数万ウォンの演奏権料を支払わなければならない。"
+                "x": "訴状によると、Bishopは2025年8月に「Song in the style of Zanther」(Zanther風の曲)というプロンプトを入力した。UdioはElectric Reverieという曲を出力し、訴状はこれが「Tidal Waveのサビ部分と実質的に一致する」としている。プロンプトは「原告の活動名を示しただけで、ジャンルやテンポ、楽器編成は一切指定していなかった」にもかかわらずだ。"
+              },
+              {
+                "t": "video",
+                "yt": "AB1CNtfTvec"
               },
               {
                 "t": "p",
-                "x": "店舗向けAI BGM購読サービス「エトミュージック」によると、先月の総再生量は直前3カ月(8~10月)の月平均より50%増え、1対1の問い合わせ件数も200%増加した。"
-              },
-              {
-                "t": "p",
-                "x": "韓国コンテンツ振興院の「2025 音楽産業白書」によると、AIが作った音楽を聴いたことがあると答えた割合は2024年の40.4%から2025年は53.2%へと、1年で12.8%ポイント(p)上昇した。先月29日には、AIを活用して作られたバラード曲「夢見ていた大人になれましたか?」がSBS「人気歌謡」で1位を獲得した。"
-              },
-              {
-                "t": "p",
-                "x": "仁荷大学消費者学科のイ・ウンヒ教授は「店主にとっては運営費を削減できるため合理的な選択になり得る」としつつも、「今後AI音楽が広く使われるようになれば、曲の著作権を誰に、どこまで認めるかをめぐる紛争が新たに生じる可能性がある」との見方を示した。"
+                "x": "訴状はまた、Udioが「ストリームリッピング(stream ripping)」によってYouTubeから学習用の音楽を入手したと主張している。Bishopは四曲それぞれについて最大USD $150,000の法定損害賠償を求めるとともに、データセット内を含むすべての複製と、「必要な範囲で」それらから派生したモデルの重みを破棄するようUdioに命じることを裁判所に求めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "无需版权费负担\nAI圣诞歌走进店铺",
-          "body": "个体经营者们正在寻找无版权费负担的AI圣诞歌，用作店内背景音乐。",
-          "mini_headline": "AI圣诞歌\n走进店铺",
+          "headline": "独立音乐人Zanther\n因副歌起诉Udio",
+          "body": "Zanther称仅含其名的提示词让Udio重现其副歌，每首索赔最高$150,000。",
+          "mini_headline": "Zanther起诉Udio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-                "cap": "4日，一名儿童在大邱北区EXCO举办的“2026 大邱圣诞博览会”上凝望圣诞树。"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+                "cap": "Credit: Robert Way/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "圣诞节前夕，在经营咖啡馆、餐厅、健身房等的个体经营者之间，用AI制作的圣诞歌正成为店内音乐的替代选择。因为既能减轻表演权使用费负担，又能营造年末氛围。近来大众对AI音乐的抵触情绪减弱，也产生了影响。"
+                "x": "以Zanther之名演出的独立录音艺人Zachary T. Bishop已在美国（US）艾奥瓦州（Iowa）南区联邦地区法院起诉AI音乐生成器Udio侵犯版权，指控Udio复制了他的四首歌曲来训练其模型。"
               },
               {
                 "t": "p",
-                "x": "个体经营者网络社区里接连出现询问如何在店内使用AI音乐、或分享自制歌曲的帖子。根据现行《著作权法施行令》等规定，营业面积在50㎡（约15坪）以上的咖啡专卖店、健身场所等若要播放商业唱片，须按面积每月缴纳数千韩元至数万韩元不等的表演权使用费。"
+                "x": "根据诉状，Bishop于2025年8月输入了提示词“Song in the style of Zanther”（Zanther风格的歌曲）。Udio生成了一首名为Electric Reverie的曲目，诉状称其“与Tidal Wave的副歌部分实质相符”——尽管该提示词“只指明了原告的艺名，并未要求任何流派、速度或配器”。"
+              },
+              {
+                "t": "video",
+                "yt": "AB1CNtfTvec"
               },
               {
                 "t": "p",
-                "x": "据门店AI背景音乐订阅服务“Etto Music”称，上月音乐总播放量比此前3个月（8~10月）的月均值增长50%，1对1咨询受理量也增加了200%。"
-              },
-              {
-                "t": "p",
-                "x": "据韩国文化内容振兴院《2025 音乐产业白皮书》，表示听过AI制作音乐的受访者比例从2024年的40.4%升至2025年的53.2%，1年间上升12.8个百分点（p）。上月29日，借助AI创作的抒情歌曲《我成为梦想中的大人了吗？》登上SBS《人气歌谣》第1名。"
-              },
-              {
-                "t": "p",
-                "x": "仁荷大学消费者学系教授李恩熙表示：“对店主而言，这能降低运营成本，可能是合理的选择。”但也预计：“今后AI音乐一旦广泛使用，围绕歌曲著作权应归属于谁、认可到何种程度，可能会产生新的纠纷。”"
+                "x": "诉状还指控Udio通过“stream ripping”（流媒体抓取）从YouTube获取训练用音乐。Bishop就四首歌曲每首寻求最高USD $150,000的法定赔偿，并请求法院责令Udio销毁这些歌曲的所有副本，包括其数据集中的副本，以及“在必要范围内”由其衍生的模型权重。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Villancicos de AI libres de\nderechos llegan a las tiendas",
-          "body": "Los pequeños comerciantes buscan villancicos hechos con AI para sus locales y evitar el pago de derechos de autor.",
-          "mini_headline": "Villancicos de AI\nen las tiendas",
+          "headline": "El artista indie Zanther\ndemanda a Udio por un estribillo",
+          "body": "Zanther afirma que un prompt con solo su nombre hizo que Udio recreara su estribillo, y pide hasta $150,000 por tema.",
+          "mini_headline": "Zanther demanda a Udio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-                "cap": "Un niño contempla un árbol de Navidad en la ‘Feria de Navidad de Daegu 2026’, celebrada el día 4 en EXCO, en Buk-gu, Daegu."
+                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+                "cap": "Credit: Robert Way/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Ante la Navidad, los villancicos creados con AI surgen como alternativa para la música ambiental entre los autónomos que gestionan cafeterías, restaurantes y gimnasios. Permiten crear ambiente de fin de año con menos carga por derechos de ejecución pública. También ha influido la reciente disminución del rechazo del público hacia la música hecha con AI."
+                "x": "El artista independiente Zachary T. Bishop, que actúa como Zanther, ha demandado al generador de música con IA (AI) Udio por infracción de derechos de autor ante el tribunal federal de distrito (US District Court) del Distrito Sur de Iowa, alegando que Udio copió cuatro de sus canciones para entrenar su modelo."
               },
               {
                 "t": "p",
-                "x": "En las comunidades en línea de autónomos se suceden las publicaciones que preguntan cómo usar música de AI en los locales o comparten canciones hechas por ellos mismos. Según el decreto de aplicación de la Ley de Derechos de Autor vigente y otras normas, las cafeterías especializadas, gimnasios y negocios similares con una superficie de 50㎡ (unos 15 pyeong) o más deben pagar, según su superficie, entre varios miles y decenas de miles de wones al mes en derechos de ejecución pública para reproducir grabaciones comerciales."
+                "x": "Según la demanda, Bishop introdujo en agosto de 2025 el prompt \"Song in the style of Zanther\" (\"Canción al estilo de Zanther\"). Udio devolvió una pista titulada Electric Reverie que, según la demanda, \"se corresponde sustancialmente con la sección del estribillo de Tidal Wave\", pese a que el prompt \"solo identificaba el nombre profesional del demandante y no pedía ningún género, tempo ni instrumentación\"."
+              },
+              {
+                "t": "video",
+                "yt": "AB1CNtfTvec"
               },
               {
                 "t": "p",
-                "x": "Según ‘Etto Music’, servicio de suscripción de música de fondo con AI para comercios, las reproducciones totales del mes pasado aumentaron un 50% respecto al promedio mensual de los 3 meses anteriores (meses 8~10, de agosto a octubre), y las consultas 1:1 crecieron un 200%."
-              },
-              {
-                "t": "p",
-                "x": "Según el ‘Libro Blanco de la Industria Musical 2025’ de la Agencia de Contenidos Creativos de Corea, la proporción de quienes dijeron haber escuchado música creada por AI pasó del 40.4% en 2024 al 53.2% en 2025, un alza de 12.8%p en 1 año. El día 29 del mes pasado, la balada ‘¿Me convertí en el adulto que soñaba?’, creada con AI, llegó al puesto 1 de ‘Inkigayo’ de SBS."
-              },
-              {
-                "t": "p",
-                "x": "Lee Eun-hee, docente del Departamento de Ciencias del Consumo de la Universidad Inha, señaló: “Para los propietarios puede ser una opción razonable, ya que reduce los costos operativos”, aunque prevé que “si en el futuro la música de AI se usa ampliamente, podrían surgir nuevas disputas sobre a quién y hasta qué punto se reconocen los derechos de autor de una canción”."
+                "x": "La demanda también alega que Udio obtuvo música de entrenamiento de YouTube mediante \"stream ripping\". Bishop reclama daños legales de hasta USD $150,000 por cada una de las cuatro canciones y pide al tribunal que ordene a Udio destruir todas sus copias, incluidas las de sus conjuntos de datos y, \"en la medida necesaria\", los pesos del modelo derivados de ellas."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Royalty-free AI carols\nspread through small shops",
-          "body": "Small business owners are turning to AI carols as in-store music that carries no copyright fee burden.",
-          "mini_headline": "AI carols\nspread to shops",
+        "ko": {
+          "headline": "인디 가수 Zanther,\n후렴 두고 Udio 고소",
+          "body": "Zanther는 Udio가 후렴을 재현했다며 곡당 최대 $150,000를 청구한다.",
+          "mini_headline": "Zanther, Udio 고소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-                "cap": "A child looks at a Christmas tree at the ‘2026 Daegu Christmas Fair’ held at EXCO in Buk-gu, Daegu, on the 4th."
+                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+                "cap": "Credit: Robert Way/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Ahead of Christmas, AI-made carols are emerging as an alternative for in-store music among self-employed owners running cafés, restaurants and gyms. They can set a year-end mood while easing the burden of performance rights fees. Lower public resistance to AI music lately has also played a part."
+                "x": "Zanther라는 이름으로 활동하는 독립 레코딩 아티스트 Zachary T. Bishop이 아이오와(Iowa) 남부지구 US 연방지방법원에 AI 음악 생성기 Udio를 저작권 침해로 고소했다. Udio가 자신의 노래 네 곡을 복제해 모델 학습에 썼다는 주장이다."
               },
               {
                 "t": "p",
-                "x": "Posts asking how to use AI music in stores, or sharing songs owners made themselves, have appeared one after another in online communities for the self-employed. Under the current Enforcement Decree of the Copyright Act and related rules, coffee shops, fitness centers and similar businesses with a floor area of 50㎡ (about 15 pyeong) or more must pay performance rights fees of several thousand to tens of thousands of won a month, depending on size, to play commercial recordings."
+                "x": "소장에 따르면 Bishop은 2025년 8월 \"Song in the style of Zanther\"(Zanther 스타일의 노래)라는 프롬프트를 입력했다. Udio는 Electric Reverie라는 곡을 내놓았고, 소장은 이 곡이 \"Tidal Wave의 후렴 부분과 실질적으로 일치한다\"고 주장한다. 프롬프트가 \"원고의 활동명만 명시했을 뿐 장르, 템포, 악기 구성은 전혀 요청하지 않았는데도\" 그렇다는 것이다."
+              },
+              {
+                "t": "video",
+                "yt": "AB1CNtfTvec"
               },
               {
                 "t": "p",
-                "x": "According to ‘Etto Music’, a subscription service for in-store AI background music, total music plays last month rose 50% over the monthly average of the previous 3 months (August–October, months 8~10), and 1:1 inquiries rose 200%."
-              },
-              {
-                "t": "p",
-                "x": "According to the Korea Creative Content Agency’s ‘2025 Music Industry White Paper’, the share of respondents who said they had heard AI-made music rose 12.8%p in 1 year, from 40.4% in 2024 to 53.2% in 2025. On the 29th of last month, the AI-assisted ballad ‘Have I Become the Adult I Dreamed Of?’ reached No. 1 on SBS’s ‘Inkigayo’."
-              },
-              {
-                "t": "p",
-                "x": "Lee Eun-hee, a professor of consumer science at Inha University, said, “For owners, it can be a rational choice because it lowers operating costs,” but predicted, “If AI music comes into wide use, new disputes may arise over to whom, and how far, a song’s copyright should be recognized.”"
+                "x": "소장은 또 Udio가 \"스트림 리핑(stream ripping)\"으로 YouTube에서 학습용 음악을 확보했다고 주장한다. Bishop은 네 곡 각각에 대해 최대 USD $150,000의 법정 손해배상을 청구하고, 데이터셋 속 복제본을 포함한 모든 복제본과 \"필요한 범위에서\" 이들 곡에서 파생된 모델 가중치까지 Udio가 파기하도록 명령해 달라고 법원에 요청했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "著作権料の負担なし\nAIキャロルが店に拡大",
-          "body": "自営業者が著作権料の負担がないAIキャロルを店のBGMとして求めている。",
-          "mini_headline": "AIキャロル\n店舗に拡大",
+          "headline": "インディのZanther\nサビ巡りUdioを提訴",
+          "body": "ZantherはUdioがサビを再現したとして、曲ごとに最大$150,000を求める。",
+          "mini_headline": "ZantherがUdioを提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-                "cap": "4日、大邱北区のEXCOで開かれた「2026 大邱クリスマスフェア」を訪れた子どもがクリスマスツリーを見つめている。"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+                "cap": "Credit: Robert Way/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "クリスマスを前に、カフェや飲食店、ジムなどを営む自営業者の間で、AIで作ったキャロルが店内音楽の代替として浮上している。演奏権料の負担を抑えつつ年末の雰囲気を演出できるためだ。最近、AI音楽に対する大衆の抵抗感が薄れたことも影響した。"
+                "x": "Zantherの名で活動する独立系レコーディング・アーティストのZachary T. Bishopが、AI音楽生成サービスUdioを著作権侵害でUS連邦地裁アイオワ(Iowa)南部地区に提訴した。Udioが自身の楽曲四曲をコピーしてモデルの学習に使ったと主張している。"
               },
               {
                 "t": "p",
-                "x": "自営業者向けのオンラインコミュニティには、AI音楽を店でどう活用するかを尋ねたり、自作の曲を共有したりする投稿が相次いでいる。現行の著作権法施行令などによれば、営業面積が50㎡(約15坪)以上のコーヒー専門店やフィットネス施設などで商業用レコードを再生するには、面積に応じて月数千ウォンから数万ウォンの演奏権料を支払わなければならない。"
+                "x": "訴状によると、Bishopは2025年8月に「Song in the style of Zanther」(Zanther風の曲)というプロンプトを入力した。UdioはElectric Reverieという曲を出力し、訴状はこれが「Tidal Waveのサビ部分と実質的に一致する」としている。プロンプトは「原告の活動名を示しただけで、ジャンルやテンポ、楽器編成は一切指定していなかった」にもかかわらずだ。"
+              },
+              {
+                "t": "video",
+                "yt": "AB1CNtfTvec"
               },
               {
                 "t": "p",
-                "x": "店舗向けAI BGM購読サービス「エトミュージック」によると、先月の総再生量は直前3カ月(8~10月)の月平均より50%増え、1対1の問い合わせ件数も200%増加した。"
-              },
-              {
-                "t": "p",
-                "x": "韓国コンテンツ振興院の「2025 音楽産業白書」によると、AIが作った音楽を聴いたことがあると答えた割合は2024年の40.4%から2025年は53.2%へと、1年で12.8%ポイント(p)上昇した。先月29日には、AIを活用して作られたバラード曲「夢見ていた大人になれましたか?」がSBS「人気歌謡」で1位を獲得した。"
-              },
-              {
-                "t": "p",
-                "x": "仁荷大学消費者学科のイ・ウンヒ教授は「店主にとっては運営費を削減できるため合理的な選択になり得る」としつつも、「今後AI音楽が広く使われるようになれば、曲の著作権を誰に、どこまで認めるかをめぐる紛争が新たに生じる可能性がある」との見方を示した。"
+                "x": "訴状はまた、Udioが「ストリームリッピング(stream ripping)」によってYouTubeから学習用の音楽を入手したと主張している。Bishopは四曲それぞれについて最大USD $150,000の法定損害賠償を求めるとともに、データセット内を含むすべての複製と、「必要な範囲で」それらから派生したモデルの重みを破棄するようUdioに命じることを裁判所に求めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "无需版权费负担\nAI圣诞歌走进店铺",
-          "body": "个体经营者们正在寻找无版权费负担的AI圣诞歌，用作店内背景音乐。",
-          "mini_headline": "AI圣诞歌\n走进店铺",
+          "headline": "独立音乐人Zanther\n因副歌起诉Udio",
+          "body": "Zanther称仅含其名的提示词让Udio重现其副歌，每首索赔最高$150,000。",
+          "mini_headline": "Zanther起诉Udio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-                "cap": "4日，一名儿童在大邱北区EXCO举办的“2026 大邱圣诞博览会”上凝望圣诞树。"
+                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+                "cap": "Credit: Robert Way/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "圣诞节前夕，在经营咖啡馆、餐厅、健身房等的个体经营者之间，用AI制作的圣诞歌正成为店内音乐的替代选择。因为既能减轻表演权使用费负担，又能营造年末氛围。近来大众对AI音乐的抵触情绪减弱，也产生了影响。"
+                "x": "以Zanther之名演出的独立录音艺人Zachary T. Bishop已在美国（US）艾奥瓦州（Iowa）南区联邦地区法院起诉AI音乐生成器Udio侵犯版权，指控Udio复制了他的四首歌曲来训练其模型。"
               },
               {
                 "t": "p",
-                "x": "个体经营者网络社区里接连出现询问如何在店内使用AI音乐、或分享自制歌曲的帖子。根据现行《著作权法施行令》等规定，营业面积在50㎡（约15坪）以上的咖啡专卖店、健身场所等若要播放商业唱片，须按面积每月缴纳数千韩元至数万韩元不等的表演权使用费。"
+                "x": "根据诉状，Bishop于2025年8月输入了提示词“Song in the style of Zanther”（Zanther风格的歌曲）。Udio生成了一首名为Electric Reverie的曲目，诉状称其“与Tidal Wave的副歌部分实质相符”——尽管该提示词“只指明了原告的艺名，并未要求任何流派、速度或配器”。"
+              },
+              {
+                "t": "video",
+                "yt": "AB1CNtfTvec"
               },
               {
                 "t": "p",
-                "x": "据门店AI背景音乐订阅服务“Etto Music”称，上月音乐总播放量比此前3个月（8~10月）的月均值增长50%，1对1咨询受理量也增加了200%。"
-              },
-              {
-                "t": "p",
-                "x": "据韩国文化内容振兴院《2025 音乐产业白皮书》，表示听过AI制作音乐的受访者比例从2024年的40.4%升至2025年的53.2%，1年间上升12.8个百分点（p）。上月29日，借助AI创作的抒情歌曲《我成为梦想中的大人了吗？》登上SBS《人气歌谣》第1名。"
-              },
-              {
-                "t": "p",
-                "x": "仁荷大学消费者学系教授李恩熙表示：“对店主而言，这能降低运营成本，可能是合理的选择。”但也预计：“今后AI音乐一旦广泛使用，围绕歌曲著作权应归属于谁、认可到何种程度，可能会产生新的纠纷。”"
+                "x": "诉状还指控Udio通过“stream ripping”（流媒体抓取）从YouTube获取训练用音乐。Bishop就四首歌曲每首寻求最高USD $150,000的法定赔偿，并请求法院责令Udio销毁这些歌曲的所有副本，包括其数据集中的副本，以及“在必要范围内”由其衍生的模型权重。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Villancicos de AI libres de\nderechos llegan a las tiendas",
-          "body": "Los pequeños comerciantes buscan villancicos hechos con AI para sus locales y evitar el pago de derechos de autor.",
-          "mini_headline": "Villancicos de AI\nen las tiendas",
+          "headline": "El artista indie Zanther\ndemanda a Udio por un estribillo",
+          "body": "Zanther afirma que un prompt con solo su nombre hizo que Udio recreara su estribillo, y pide hasta $150,000 por tema.",
+          "mini_headline": "Zanther demanda a Udio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-                "cap": "Un niño contempla un árbol de Navidad en la ‘Feria de Navidad de Daegu 2026’, celebrada el día 4 en EXCO, en Buk-gu, Daegu."
+                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+                "cap": "Credit: Robert Way/Shutterstock"
               },
               {
                 "t": "p",
-                "x": "Ante la Navidad, los villancicos creados con AI surgen como alternativa para la música ambiental entre los autónomos que gestionan cafeterías, restaurantes y gimnasios. Permiten crear ambiente de fin de año con menos carga por derechos de ejecución pública. También ha influido la reciente disminución del rechazo del público hacia la música hecha con AI."
+                "x": "El artista independiente Zachary T. Bishop, que actúa como Zanther, ha demandado al generador de música con IA (AI) Udio por infracción de derechos de autor ante el tribunal federal de distrito (US District Court) del Distrito Sur de Iowa, alegando que Udio copió cuatro de sus canciones para entrenar su modelo."
               },
               {
                 "t": "p",
-                "x": "En las comunidades en línea de autónomos se suceden las publicaciones que preguntan cómo usar música de AI en los locales o comparten canciones hechas por ellos mismos. Según el decreto de aplicación de la Ley de Derechos de Autor vigente y otras normas, las cafeterías especializadas, gimnasios y negocios similares con una superficie de 50㎡ (unos 15 pyeong) o más deben pagar, según su superficie, entre varios miles y decenas de miles de wones al mes en derechos de ejecución pública para reproducir grabaciones comerciales."
+                "x": "Según la demanda, Bishop introdujo en agosto de 2025 el prompt \"Song in the style of Zanther\" (\"Canción al estilo de Zanther\"). Udio devolvió una pista titulada Electric Reverie que, según la demanda, \"se corresponde sustancialmente con la sección del estribillo de Tidal Wave\", pese a que el prompt \"solo identificaba el nombre profesional del demandante y no pedía ningún género, tempo ni instrumentación\"."
+              },
+              {
+                "t": "video",
+                "yt": "AB1CNtfTvec"
               },
               {
                 "t": "p",
-                "x": "Según ‘Etto Music’, servicio de suscripción de música de fondo con AI para comercios, las reproducciones totales del mes pasado aumentaron un 50% respecto al promedio mensual de los 3 meses anteriores (meses 8~10, de agosto a octubre), y las consultas 1:1 crecieron un 200%."
-              },
-              {
-                "t": "p",
-                "x": "Según el ‘Libro Blanco de la Industria Musical 2025’ de la Agencia de Contenidos Creativos de Corea, la proporción de quienes dijeron haber escuchado música creada por AI pasó del 40.4% en 2024 al 53.2% en 2025, un alza de 12.8%p en 1 año. El día 29 del mes pasado, la balada ‘¿Me convertí en el adulto que soñaba?’, creada con AI, llegó al puesto 1 de ‘Inkigayo’ de SBS."
-              },
-              {
-                "t": "p",
-                "x": "Lee Eun-hee, docente del Departamento de Ciencias del Consumo de la Universidad Inha, señaló: “Para los propietarios puede ser una opción razonable, ya que reduce los costos operativos”, aunque prevé que “si en el futuro la música de AI se usa ampliamente, podrían surgir nuevas disputas sobre a quién y hasta qué punto se reconocen los derechos de autor de una canción”."
+                "x": "La demanda también alega que Udio obtuvo música de entrenamiento de YouTube mediante \"stream ripping\". Bishop reclama daños legales de hasta USD $150,000 por cada una de las cuatro canciones y pide al tribunal que ordene a Udio destruir todas sus copias, incluidas las de sus conjuntos de datos y, \"en la medida necesaria\", los pesos del modelo derivados de ellas."
               }
             ]
           }
@@ -1089,141 +879,195 @@
       }
     },
     {
-      "id": "aria-structure-piano",
+      "id": "ivors-2027-ai-eligibility",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Aria-Structure\n피아노로 AI와 공동 작곡",
-      "body": "Aria-Structure로 모델이 잇는 피아노 연주에 새 주제로 끼어든다.",
-      "mini_headline": "채팅형 피아노\n공동 작곡 AI",
+      "headline": "AI-generated 곡\nIvors 2027상 불가",
+      "body": "Ivors Academy가 2027년 시상에서 AI-generated 곡을 뺀다.",
+      "mini_headline": "Ivors, AI 음악 배제",
       "tool": "Music",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.00553",
+      "source": "Billboard",
+      "url": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "연구진이 공개한 Aria-Structure는 사용자가 채팅하듯 음악 모델과 주고받는 멀티턴 음악 시스템이다. 사용자가 (피아노로) 프롬프트를 주면 모델이 뒷부분을 이어 만들고, 사용자는 그 위에 보조 주제를 얹으며 끼어들 수 있다. 시스템은 이 흐름을 유연하게 엮어 더 큰 음악 구조를 짠다."
+            "t": "img",
+            "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+            "cap": "2026 제71회 Ivor Novello Awards 백스테이지에 선 Rosalía. Jahnay Tennai/Dave Benett Agency"
           },
           {
             "t": "p",
-            "x": "Aria-Structure의 바탕은 최첨단 자기회귀 음악 모델 Aria다. 다만 Aria는 복잡한 멀티턴 상호작용이나 끼어들기를 염두에 두고 학습한 모델이 아니다. 그래서 저자들은 세 가지 방식을 견줬다. 맥락을 직접 고치는 context-surgery 기준선, Classifier-Free Guidance를 쓰는 선형 보간 방식, 수집한 끼어들기 데이터로 미세조정한 모델이다."
+            "x": "The Ivors Academy는 AI 생성(AI-generated) 부분이 들어간 음악은 2027 Ivor Novello Awards에 출품할 수 없다고 확인했다(12월 7일). 시상식은 2027년 5월 20일 런던(London) Grosvenor House에서 열린다."
           },
           {
             "t": "p",
-            "x": "선호 쌍 평가에서는 미세조정한 전환 모델이 더 많은 선택을 받았다(승률 75%, 기본 모델은 40%). 창작 시스템과 더 자연스럽게 주고받는 길을 Aria-Structure가 보여준 셈이다."
+            "x": "협회는 성명을 내고 \"인공지능이 생성한 소재가 포함된 음악 작품은 자격이 없다. 2026년 규정은 최소 90%의 인간 창작을 요구했다\"고 밝혔다."
+          },
+          {
+            "t": "p",
+            "x": "The Ivors Academy 최고경영자 Lord Roberto Neri는 \"인간의 창의성을 옹호하는 일이 그 어느 때보다 중요한 지금, 5월 제72회 Ivor Novello Awards에서 최고의 송라이팅을 기리기를 고대한다\"고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "송라이팅 부문과 작곡 부문은 이제 따로 나뉘고 '영상 부문 최우수곡(best song for screen)'이 새로 생긴다. 자격 기간은 2026년 1월 1일부터 12월 31일까지이며 출품은 2027년 1월 22일 마감한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Aria-Structure lets pianists\nsteer an AI co-composer",
-          "body": "Aria-Structure lets users play a piano prompt, then interrupt the model's continuation with new themes it weaves in.",
-          "mini_headline": "Chat-style piano\nco-composing AI",
+          "headline": "Ivors bars AI-generated\nmusic from 2027 awards",
+          "body": "The Ivors Academy confirmed that music containing AI-generated portions will be ineligible for its 2027 awards.",
+          "mini_headline": "Ivors rules out AI music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "We introduce Aria-Structure, a multi-turn musical system that allows users to interact with music models in a chat-like format: users supply a prompt (on a piano), the model generates completions, and then, the users can interrupt with secondary, follow-up themes. The system flexibly interweaves these into larger musical structures."
+                "t": "img",
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+                "cap": "Rosalía backstage at The 71st Ivor Novello Awards 2026. Jahnay Tennai/Dave Benett Agency"
               },
               {
                 "t": "p",
-                "x": "Aria-Structure is built off of Aria, a state-of-the-art, autoregressive music model; Aria, however, was not trained to handle complex multi-turn interactions or interruptions. The authors compare three mechanisms: a context-surgery baseline, a linear interpolation approach using Classifier-Free Guidance, and a model fine-tuned on a recipe of mined interruption data."
+                "x": "The Ivors Academy has confirmed that music containing AI-generated portions will be considered ineligible for the 2027 Ivor Novello Awards (Dec. 7). The ceremony will be held on May 20, 2027, at Grosvenor House in London."
               },
               {
                 "t": "p",
-                "x": "We find through preference-pair evaluations that fine-tuned transition models are preferred (win-rate 75%, vs. 40% for the base model). Aria-Structure points toward more naturalistic interaction with creative systems."
+                "x": "In a statement, the association said that \"musical works containing material generated by artificial intelligence are ineligible. The 2026 rules required at least 90% human authorship.\""
+              },
+              {
+                "t": "p",
+                "x": "Lord Roberto Neri, chief executive of The Ivors Academy, said: \"At a time when championing human creativity has never been more important, we look forward to celebrating the very best in songwriting at the 72nd Ivor Novello Awards in May.\""
+              },
+              {
+                "t": "p",
+                "x": "Songwriting and composition categories will now be separated, and a new category — best song for screen — will be introduced. The eligibility period runs from Jan. 1 to Dec. 31, 2026; entries close on Jan. 22, 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Aria-Structure\n피아노로 AI와 공동 작곡",
-          "body": "Aria-Structure로 모델이 잇는 피아노 연주에 새 주제로 끼어든다.",
-          "mini_headline": "채팅형 피아노\n공동 작곡 AI",
+          "headline": "AI-generated 곡\nIvors 2027상 불가",
+          "body": "Ivors Academy가 2027년 시상에서 AI-generated 곡을 뺀다.",
+          "mini_headline": "Ivors, AI 음악 배제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "연구진이 공개한 Aria-Structure는 사용자가 채팅하듯 음악 모델과 주고받는 멀티턴 음악 시스템이다. 사용자가 (피아노로) 프롬프트를 주면 모델이 뒷부분을 이어 만들고, 사용자는 그 위에 보조 주제를 얹으며 끼어들 수 있다. 시스템은 이 흐름을 유연하게 엮어 더 큰 음악 구조를 짠다."
+                "t": "img",
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+                "cap": "2026 제71회 Ivor Novello Awards 백스테이지에 선 Rosalía. Jahnay Tennai/Dave Benett Agency"
               },
               {
                 "t": "p",
-                "x": "Aria-Structure의 바탕은 최첨단 자기회귀 음악 모델 Aria다. 다만 Aria는 복잡한 멀티턴 상호작용이나 끼어들기를 염두에 두고 학습한 모델이 아니다. 그래서 저자들은 세 가지 방식을 견줬다. 맥락을 직접 고치는 context-surgery 기준선, Classifier-Free Guidance를 쓰는 선형 보간 방식, 수집한 끼어들기 데이터로 미세조정한 모델이다."
+                "x": "The Ivors Academy는 AI 생성(AI-generated) 부분이 들어간 음악은 2027 Ivor Novello Awards에 출품할 수 없다고 확인했다(12월 7일). 시상식은 2027년 5월 20일 런던(London) Grosvenor House에서 열린다."
               },
               {
                 "t": "p",
-                "x": "선호 쌍 평가에서는 미세조정한 전환 모델이 더 많은 선택을 받았다(승률 75%, 기본 모델은 40%). 창작 시스템과 더 자연스럽게 주고받는 길을 Aria-Structure가 보여준 셈이다."
+                "x": "협회는 성명을 내고 \"인공지능이 생성한 소재가 포함된 음악 작품은 자격이 없다. 2026년 규정은 최소 90%의 인간 창작을 요구했다\"고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "The Ivors Academy 최고경영자 Lord Roberto Neri는 \"인간의 창의성을 옹호하는 일이 그 어느 때보다 중요한 지금, 5월 제72회 Ivor Novello Awards에서 최고의 송라이팅을 기리기를 고대한다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "송라이팅 부문과 작곡 부문은 이제 따로 나뉘고 '영상 부문 최우수곡(best song for screen)'이 새로 생긴다. 자격 기간은 2026년 1월 1일부터 12월 31일까지이며 출품은 2027년 1월 22일 마감한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Aria-Structure\nピアノでAIと共同作曲",
-          "body": "Aria-Structureでは、ピアノの続きを生成するモデルに新たな主題で割り込める。",
-          "mini_headline": "チャット型ピアノ\n共同作曲AI",
+          "headline": "Ivors、2027年賞で\nAI-generated排除",
+          "body": "Ivors AcademyはAI-generated部分を含む曲を2027年賞から外す。",
+          "mini_headline": "Ivors、AI音楽を除外",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "本研究ではAria-Structureを紹介する。ユーザーがチャットのような形式で音楽モデルとやり取りできるマルチターンの音楽システムだ。ユーザーが(ピアノで)プロンプトを与えるとモデルが続きを生成し、その後ユーザーは副次的な後続テーマで割り込める。システムはそれらを柔軟に織り交ぜ、より大きな音楽構造に仕上げる。"
+                "t": "img",
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+                "cap": "2026年の第71回Ivor Novello Awardsの舞台裏でのRosalía。Jahnay Tennai/Dave Benett Agency"
               },
               {
                 "t": "p",
-                "x": "Aria-Structureは最先端の自己回帰型音楽モデルAriaを基盤とする。ただしAriaは、複雑なマルチターンのやり取りや割り込みを扱うようには学習されていない。著者らは三つの仕組みを比較した。context-surgeryによるベースライン、Classifier-Free Guidanceを用いた線形補間、そして収集した割り込みデータで微調整したモデルである。"
+                "x": "The Ivors Academyは、AI生成(AI-generated)部分を含む音楽は2027年のIvor Novello Awardsの対象外になると確認した(12月7日)。授賞式は2027年5月20日、ロンドン(London)のGrosvenor Houseで開かれる。"
               },
               {
                 "t": "p",
-                "x": "選好ペア評価の結果、微調整した遷移モデルが好まれた(勝率75%、ベースモデルは40%)。Aria-Structureは創作システムとのより自然なインタラクションへの道を示している。"
+                "x": "同協会は声明で「人工知能が生成した素材を含む音楽作品は対象外となる。2026年の規定では少なくとも90%の人間による創作が求められていた」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "The Ivors Academyの最高経営責任者Lord Roberto Neriは「人間の創造性を支えることがかつてなく重要ないま、5月の第72回Ivor Novello Awardsで最高のソングライティングを称えることを楽しみにしている」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "ソングライティング部門と作曲部門は分離され、新部門「best song for screen」(映像作品向け最優秀楽曲)が設けられる。対象期間は2026年1月1日から12月31日までで、エントリーは2027年1月22日に締め切られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Aria-Structure\n钢琴家引导AI共同作曲",
-          "body": "Aria-Structure让用户先弹钢琴提示，再用新主题打断模型续写并融入其中。",
-          "mini_headline": "聊天式钢琴\n协作作曲AI",
+          "headline": "Ivors 2027年奖项\n拒收AI-generated",
+          "body": "Ivors Academy确认，含AI-generated部分的音乐将无缘2027年奖项。",
+          "mini_headline": "Ivors拒绝AI音乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "我们推出Aria-Structure，这是一个多轮音乐系统，让用户以类似聊天的方式与音乐模型互动：用户（在钢琴上）给出提示，模型生成续写，随后用户可以用次要的后续主题打断。系统会灵活地将这些内容编织进更大的音乐结构。"
+                "t": "img",
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+                "cap": "Rosalía在2026年第71届Ivor Novello Awards后台。Jahnay Tennai/Dave Benett Agency"
               },
               {
                 "t": "p",
-                "x": "Aria-Structure基于最先进的自回归音乐模型Aria构建；但Aria并未针对复杂的多轮交互或打断进行训练。作者比较了三种机制：context-surgery基线、使用Classifier-Free Guidance的线性插值方法，以及用挖掘出的打断数据配方微调的模型。"
+                "x": "The Ivors Academy确认，含有AI生成（AI-generated）部分的音乐将不具备2027年Ivor Novello Awards的参评资格（12月7日）。颁奖典礼将于2027年5月20日在伦敦（London）Grosvenor House举行。"
               },
               {
                 "t": "p",
-                "x": "通过偏好对评估，我们发现微调后的过渡模型更受青睐（胜率75%，基础模型为40%）。Aria-Structure指向与创作系统更自然的交互方式。"
+                "x": "该协会在声明中表示：“含有人工智能生成内容的音乐作品不具备参评资格。2026年的规则要求至少90%由人类创作。”"
+              },
+              {
+                "t": "p",
+                "x": "The Ivors Academy首席执行官Lord Roberto Neri表示：“在倡导人类创造力从未如此重要的时刻，我们期待在5月的第72届Ivor Novello Awards上表彰最优秀的词曲创作。”"
+              },
+              {
+                "t": "p",
+                "x": "词曲创作类与作曲类奖项将分开设立，并新增“best song for screen”（最佳影视歌曲）奖项。参评作品期为2026年1月1日至12月31日；报名于2027年1月22日截止。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aria-Structure deja al pianista\nguiar a un cocompositor de AI",
-          "body": "Aria-Structure permite tocar un prompt al piano e interrumpir la continuación del modelo con nuevos temas que integra.",
-          "mini_headline": "Piano tipo chat\ncocomposición con AI",
+          "headline": "Los Ivors excluyen la música\nAI-generated de sus premios 2027",
+          "body": "La Ivors Academy confirmó que la música con partes generadas por IA (AI-generated) no optará a sus premios de 2027.",
+          "mini_headline": "Los Ivors excluyen la música de IA (AI)",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Presentamos Aria-Structure, un sistema musical multiturno que permite a los usuarios interactuar con modelos musicales en un formato similar a un chat: los usuarios aportan un prompt (en un piano), el modelo genera continuaciones y, después, los usuarios pueden interrumpir con temas secundarios de seguimiento. El sistema los entrelaza con flexibilidad en estructuras musicales más amplias."
+                "t": "img",
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+                "cap": "Rosalía entre bastidores en The 71st Ivor Novello Awards 2026. Jahnay Tennai/Dave Benett Agency"
               },
               {
                 "t": "p",
-                "x": "Aria-Structure se basa en Aria, un modelo musical autorregresivo de última generación; sin embargo, Aria no se entrenó para gestionar interacciones multiturno complejas ni interrupciones. Los autores comparan tres mecanismos: una línea base de context-surgery, un enfoque de interpolación lineal con Classifier-Free Guidance y un modelo ajustado con una receta de datos de interrupción extraídos."
+                "x": "The Ivors Academy ha confirmado que la música que contenga partes generadas por IA (AI-generated) no podrá optar a los Ivor Novello Awards de 2027 (7 de diciembre). La ceremonia se celebrará el 20 de mayo de 2027 en Grosvenor House, en Londres (London)."
               },
               {
                 "t": "p",
-                "x": "Mediante evaluaciones por pares de preferencia, encontramos que se prefieren los modelos de transición ajustados (tasa de victoria del 75%, frente al 40% del modelo base). Aria-Structure apunta hacia una interacción más natural con los sistemas creativos."
+                "x": "En un comunicado, la asociación señaló que \"las obras musicales que contengan material generado por inteligencia artificial no son elegibles. Las normas de 2026 exigían al menos un 90% de autoría humana\"."
+              },
+              {
+                "t": "p",
+                "x": "Lord Roberto Neri, director ejecutivo de The Ivors Academy, dijo: \"En un momento en que defender la creatividad humana nunca ha sido tan importante, esperamos celebrar lo mejor de la composición de canciones en la 72.ª edición de los Ivor Novello Awards en mayo\"."
+              },
+              {
+                "t": "p",
+                "x": "Las categorías de composición de canciones y de composición musical se separarán, y se introducirá una nueva categoría: mejor canción para pantalla (best song for screen). El periodo de elegibilidad va del 1 de enero al 31 de diciembre de 2026; las inscripciones cierran el 22 de enero de 2027."
               }
             ]
           }
@@ -1231,89 +1075,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Aria-Structure\n피아노로 AI와 공동 작곡",
-          "body": "Aria-Structure는 피아노 연주를 잇는 모델에 새 주제로 끼어들게 한다.",
-          "mini_headline": "채팅형 피아노\n공동 작곡 AI",
+          "headline": "AI-generated 곡\nIvors 2027상 불가",
+          "body": "Ivors Academy는 AI-generated 곡을 2027년 상에서 제외한다.",
+          "mini_headline": "Ivors, AI 음악 배제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "연구진은 Aria-Structure를 소개한다. 사용자가 채팅하듯 음악 모델과 주고받는 멀티턴 음악 시스템이다. 사용자가 (피아노로) 프롬프트를 주면 모델이 뒷부분을 생성하고, 이후 사용자는 이어지는 보조 주제로 끼어들 수 있다. 시스템은 이를 유연하게 엮어 더 큰 음악 구조로 만든다."
+                "t": "img",
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+                "cap": "2026 제71회 Ivor Novello Awards 백스테이지의 Rosalía. Jahnay Tennai/Dave Benett Agency"
               },
               {
                 "t": "p",
-                "x": "Aria-Structure는 최첨단 자기회귀 음악 모델 Aria를 바탕으로 만들었다. 다만 Aria는 복잡한 멀티턴 상호작용이나 끼어들기를 처리하도록 학습되지 않았다. 저자들은 세 가지 방식을 비교한다. 맥락을 직접 고치는 context-surgery 기준선, Classifier-Free Guidance를 쓰는 선형 보간 방식, 그리고 수집한 끼어들기 데이터로 미세조정한 모델이다."
+                "x": "The Ivors Academy는 AI 생성(AI-generated) 부분이 포함된 음악은 2027 Ivor Novello Awards 출품 자격이 없다고 확인했다(12월 7일). 시상식은 2027년 5월 20일 런던(London) Grosvenor House에서 열린다."
               },
               {
                 "t": "p",
-                "x": "선호 쌍 평가 결과, 미세조정한 전환 모델이 더 선호됐다(승률 75%, 기본 모델은 40%). Aria-Structure는 창작 시스템과 더 자연스럽게 상호작용하는 방향을 보여준다."
+                "x": "협회는 성명에서 \"인공지능이 생성한 소재가 포함된 음악 작품은 자격이 없다. 2026년 규정은 최소 90%의 인간 창작을 요구했다\"고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "The Ivors Academy의 최고경영자 Lord Roberto Neri는 \"인간의 창의성을 옹호하는 일이 그 어느 때보다 중요한 지금, 5월 제72회 Ivor Novello Awards에서 최고의 송라이팅을 기리기를 고대한다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "송라이팅 부문과 작곡 부문이 이제 분리되고, 새 부문인 '영상 부문 최우수곡(best song for screen)'이 신설된다. 자격 기간은 2026년 1월 1일부터 12월 31일까지이며, 출품은 2027년 1월 22일에 마감한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Aria-Structure\nピアノでAIと共同作曲",
-          "body": "Aria-Structureでは、ピアノの続きを生成するモデルに新たな主題で割り込める。",
-          "mini_headline": "チャット型ピアノ\n共同作曲AI",
+          "headline": "Ivors、2027年賞で\nAI-generated排除",
+          "body": "Ivors AcademyはAI-generated部分を含む曲を2027年賞から外す。",
+          "mini_headline": "Ivors、AI音楽を除外",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "本研究ではAria-Structureを紹介する。ユーザーがチャットのような形式で音楽モデルとやり取りできるマルチターンの音楽システムだ。ユーザーが(ピアノで)プロンプトを与えるとモデルが続きを生成し、その後ユーザーは副次的な後続テーマで割り込める。システムはそれらを柔軟に織り交ぜ、より大きな音楽構造に仕上げる。"
+                "t": "img",
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+                "cap": "2026年の第71回Ivor Novello Awardsの舞台裏でのRosalía。Jahnay Tennai/Dave Benett Agency"
               },
               {
                 "t": "p",
-                "x": "Aria-Structureは最先端の自己回帰型音楽モデルAriaを基盤とする。ただしAriaは、複雑なマルチターンのやり取りや割り込みを扱うようには学習されていない。著者らは三つの仕組みを比較した。context-surgeryによるベースライン、Classifier-Free Guidanceを用いた線形補間、そして収集した割り込みデータで微調整したモデルである。"
+                "x": "The Ivors Academyは、AI生成(AI-generated)部分を含む音楽は2027年のIvor Novello Awardsの対象外になると確認した(12月7日)。授賞式は2027年5月20日、ロンドン(London)のGrosvenor Houseで開かれる。"
               },
               {
                 "t": "p",
-                "x": "選好ペア評価の結果、微調整した遷移モデルが好まれた(勝率75%、ベースモデルは40%)。Aria-Structureは創作システムとのより自然なインタラクションへの道を示している。"
+                "x": "同協会は声明で「人工知能が生成した素材を含む音楽作品は対象外となる。2026年の規定では少なくとも90%の人間による創作が求められていた」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "The Ivors Academyの最高経営責任者Lord Roberto Neriは「人間の創造性を支えることがかつてなく重要ないま、5月の第72回Ivor Novello Awardsで最高のソングライティングを称えることを楽しみにしている」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "ソングライティング部門と作曲部門は分離され、新部門「best song for screen」(映像作品向け最優秀楽曲)が設けられる。対象期間は2026年1月1日から12月31日までで、エントリーは2027年1月22日に締め切られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Aria-Structure\n钢琴家引导AI共同作曲",
-          "body": "Aria-Structure让用户先弹钢琴提示，再用新主题打断模型续写并融入其中。",
-          "mini_headline": "聊天式钢琴\n协作作曲AI",
+          "headline": "Ivors 2027年奖项\n拒收AI-generated",
+          "body": "Ivors Academy确认，含AI-generated部分的音乐将无缘2027年奖项。",
+          "mini_headline": "Ivors拒绝AI音乐",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "我们推出Aria-Structure，这是一个多轮音乐系统，让用户以类似聊天的方式与音乐模型互动：用户（在钢琴上）给出提示，模型生成续写，随后用户可以用次要的后续主题打断。系统会灵活地将这些内容编织进更大的音乐结构。"
+                "t": "img",
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+                "cap": "Rosalía在2026年第71届Ivor Novello Awards后台。Jahnay Tennai/Dave Benett Agency"
               },
               {
                 "t": "p",
-                "x": "Aria-Structure基于最先进的自回归音乐模型Aria构建；但Aria并未针对复杂的多轮交互或打断进行训练。作者比较了三种机制：context-surgery基线、使用Classifier-Free Guidance的线性插值方法，以及用挖掘出的打断数据配方微调的模型。"
+                "x": "The Ivors Academy确认，含有AI生成（AI-generated）部分的音乐将不具备2027年Ivor Novello Awards的参评资格（12月7日）。颁奖典礼将于2027年5月20日在伦敦（London）Grosvenor House举行。"
               },
               {
                 "t": "p",
-                "x": "通过偏好对评估，我们发现微调后的过渡模型更受青睐（胜率75%，基础模型为40%）。Aria-Structure指向与创作系统更自然的交互方式。"
+                "x": "该协会在声明中表示：“含有人工智能生成内容的音乐作品不具备参评资格。2026年的规则要求至少90%由人类创作。”"
+              },
+              {
+                "t": "p",
+                "x": "The Ivors Academy首席执行官Lord Roberto Neri表示：“在倡导人类创造力从未如此重要的时刻，我们期待在5月的第72届Ivor Novello Awards上表彰最优秀的词曲创作。”"
+              },
+              {
+                "t": "p",
+                "x": "词曲创作类与作曲类奖项将分开设立，并新增“best song for screen”（最佳影视歌曲）奖项。参评作品期为2026年1月1日至12月31日；报名于2027年1月22日截止。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aria-Structure deja al pianista\nguiar a un cocompositor de AI",
-          "body": "Aria-Structure permite tocar un prompt al piano e interrumpir la continuación del modelo con nuevos temas que integra.",
-          "mini_headline": "Piano tipo chat\ncocomposición con AI",
+          "headline": "Los Ivors excluyen la música\nAI-generated de sus premios 2027",
+          "body": "La Ivors Academy confirmó que la música con partes generadas por IA (AI-generated) no optará a sus premios de 2027.",
+          "mini_headline": "Los Ivors excluyen la música de IA (AI)",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Presentamos Aria-Structure, un sistema musical multiturno que permite a los usuarios interactuar con modelos musicales en un formato similar a un chat: los usuarios aportan un prompt (en un piano), el modelo genera continuaciones y, después, los usuarios pueden interrumpir con temas secundarios de seguimiento. El sistema los entrelaza con flexibilidad en estructuras musicales más amplias."
+                "t": "img",
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+                "cap": "Rosalía entre bastidores en The 71st Ivor Novello Awards 2026. Jahnay Tennai/Dave Benett Agency"
               },
               {
                 "t": "p",
-                "x": "Aria-Structure se basa en Aria, un modelo musical autorregresivo de última generación; sin embargo, Aria no se entrenó para gestionar interacciones multiturno complejas ni interrupciones. Los autores comparan tres mecanismos: una línea base de context-surgery, un enfoque de interpolación lineal con Classifier-Free Guidance y un modelo ajustado con una receta de datos de interrupción extraídos."
+                "x": "The Ivors Academy ha confirmado que la música que contenga partes generadas por IA (AI-generated) no podrá optar a los Ivor Novello Awards de 2027 (7 de diciembre). La ceremonia se celebrará el 20 de mayo de 2027 en Grosvenor House, en Londres (London)."
               },
               {
                 "t": "p",
-                "x": "Mediante evaluaciones por pares de preferencia, encontramos que se prefieren los modelos de transición ajustados (tasa de victoria del 75%, frente al 40% del modelo base). Aria-Structure apunta hacia una interacción más natural con los sistemas creativos."
+                "x": "En un comunicado, la asociación señaló que \"las obras musicales que contengan material generado por inteligencia artificial no son elegibles. Las normas de 2026 exigían al menos un 90% de autoría humana\"."
+              },
+              {
+                "t": "p",
+                "x": "Lord Roberto Neri, director ejecutivo de The Ivors Academy, dijo: \"En un momento en que defender la creatividad humana nunca ha sido tan importante, esperamos celebrar lo mejor de la composición de canciones en la 72.ª edición de los Ivor Novello Awards en mayo\"."
+              },
+              {
+                "t": "p",
+                "x": "Las categorías de composición de canciones y de composición musical se separarán, y se introducirá una nueva categoría: mejor canción para pantalla (best song for screen). El periodo de elegibilidad va del 1 de enero al 31 de diciembre de 2026; las inscripciones cierran el 22 de enero de 2027."
               }
             ]
           }
@@ -1321,421 +1201,311 @@
       }
     },
     {
-      "id": "kpop-ai-idol-wave",
-      "source_lang": "ko",
+      "id": "pitchnet-polyphonic-editor",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "K팝에 쏟아지는\nAI 아이돌 데뷔",
-      "body": "생성형 AI로 외모·목소리·음악을 만든 AI 아이돌이 잇달아 데뷔하고 있다.",
-      "mini_headline": "AI 아이돌\n잇단 데뷔",
+      "headline": "PitchNet 1.0,\n화음 속 음까지 편집",
+      "body": "Session Loops의 무료 AGPL PitchNet은 화음 속 음까지 고친다.",
+      "mini_headline": "무료 PitchNet 피치 편집기",
       "tool": "Music",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204174300005",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-            "cap": "AI 걸그룹 서리아 [지로 제공. 재판매 및 DB 금지]"
+            "t": "video",
+            "yt": "S7qeXU8Ui-g"
           },
           {
             "t": "p",
-            "x": "최근 K팝 시장에는 AI를 활용해 만든 아이돌 그룹이 잇달아 등장하고 있다. AI 아이돌은 멤버의 외모와 목소리뿐 아니라 음악과 영상 등 다양한 콘텐츠를 생성형 AI 기술로 구현하는 새로운 형태의 아티스트로, 플레이브 등 버추얼 아이돌과는 '본체' 유무에서 차이가 있다."
+            "x": "Session Loops가 보컬과 폴리포닉 오디오용 무료 오픈소스 피치 편집기 PitchNet 1.0을 내놨다. 피아노 코드, 기타 스트럼 같은 폴리포닉 파트 녹음 안에서 개별 음을 찾아 편집하는 기능이 가장 눈에 띈다."
           },
           {
             "t": "p",
-            "x": "올해 8월 데뷔한 4인조 걸그룹 서리아를 비롯해 뮤오이십삼, 가든라이크 등이 대거 등장했다. 서리아는 '드롭샷AI' 운영사 지로(JIRO)가 제작했으며, 데뷔곡 '버닝'(Burning) 뮤직비디오는 유튜브 조회수 100만회를 넘어섰다."
-          },
-          {
-            "t": "img",
-            "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-            "cap": "'말해보카'가 선보인 AI 아이돌 ['말해보카' 유튜브 캡처. 재판매 및 DB 금지]"
+            "x": "PitchNet은 감지한 음을 피아노 롤에 띄우고 사용자는 여기서 음마다 피치, 타이밍, 레벨을 바꾸거나 음을 뮤트할 수 있다. 하모닉 분석과 음 감지 모델로 음정이 있는 요소를 분리하며, 녹음에서 손대지 않은 부분은 그대로 두도록 설계됐다. Chord Track은 감지된 화성을 보여 주고 한 구간의 보이싱을 바꿀 때도 쓴다."
           },
           {
             "t": "p",
-            "x": "삼성증권은 4인조 AI 걸그룹 루미나를 선보였고, 영어 학습 앱 '말해보카'는 AI 아이돌을 활용한 '영어돌' 콘텐츠로 화제를 모았다. 지로 공동대표는 \"서리아는 기존 아이돌 그룹과 비교해 제작비와 제작 기간을 10분의 1 수준으로 줄이면서도 완성도를 유지했다\"고 설명했다."
-          },
-          {
-            "t": "img",
-            "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-            "cap": "AI 걸그룹 가든라이크 [가든라이크 유튜브 캡처. 재판매 및 DB 금지]"
+            "x": "보컬 편집에는 신경망 기반 피치 감지·재합성과 고전적인 CPU-based(CPU 기반) PSOLA 엔진을 함께 쓴다. 음마다 피치 드리프트, 비브라토, 포먼트 시프트, 레벨을 조절할 수 있다."
           },
           {
             "t": "p",
-            "x": "가요계에서는 일시적인 유행에 불과하다는 견해와 K팝 시장을 확장할 기회라는 시각이 공존한다. 임희윤 대중음악평론가는 \"이미 K팝에서도 AI가 촉발한 변화가 시작됐다\"며 \"AI의 영역이 넓어지더라도 인간 가수는 결코 없어지지 않을 것\"이라고 말했다."
+            "x": "PitchNet 1.0은 Windows, macOS, Linux용으로 무료로 받을 수 있고, 라이선스는 GNU Affero General Public License(AGPLv3)다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "K팝에 쏟아지는\nAI 아이돌 데뷔",
-          "body": "생성형 AI로 외모·목소리·음악을 만든 AI 아이돌이 잇달아 데뷔하고 있다.",
-          "mini_headline": "AI 아이돌\n잇단 데뷔",
+        "en": {
+          "headline": "PitchNet 1.0 edits notes\ninside polyphonic audio",
+          "body": "Session Loops' free AGPL editor PitchNet edits notes in polyphonic audio and retunes vocals with neural resynthesis.",
+          "mini_headline": "Free PitchNet pitch editor",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-                "cap": "AI 걸그룹 서리아 [지로 제공. 재판매 및 DB 금지]"
+                "t": "video",
+                "yt": "S7qeXU8Ui-g"
               },
               {
                 "t": "p",
-                "x": "최근 K팝 시장에는 AI를 활용해 만든 아이돌 그룹이 잇달아 등장하고 있다. AI 아이돌은 멤버의 외모와 목소리뿐 아니라 음악과 영상 등 다양한 콘텐츠를 생성형 AI 기술로 구현하는 새로운 형태의 아티스트로, 플레이브 등 버추얼 아이돌과는 '본체' 유무에서 차이가 있다."
+                "x": "Session Loops has released PitchNet 1.0, a free, open-source pitch editor for vocals and polyphonic audio. A standout feature is the ability to identify and edit individual notes within recordings of piano chords, guitar strums and other polyphonic parts."
               },
               {
                 "t": "p",
-                "x": "올해 8월 데뷔한 4인조 걸그룹 서리아를 비롯해 뮤오이십삼, 가든라이크 등이 대거 등장했다. 서리아는 '드롭샷AI' 운영사 지로(JIRO)가 제작했으며, 데뷔곡 '버닝'(Burning) 뮤직비디오는 유튜브 조회수 100만회를 넘어섰다."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-                "cap": "'말해보카'가 선보인 AI 아이돌 ['말해보카' 유튜브 캡처. 재판매 및 DB 금지]"
+                "x": "PitchNet displays detected notes in a piano roll, where users can change the pitch, timing or level of individual notes, or mute them. The software uses harmonic analysis and note-detection models to separate pitched elements; unedited parts of the recording are intended to remain unchanged. A Chord Track displays detected harmony and can be used to re-voice a passage."
               },
               {
                 "t": "p",
-                "x": "삼성증권은 4인조 AI 걸그룹 루미나를 선보였고, 영어 학습 앱 '말해보카'는 AI 아이돌을 활용한 '영어돌' 콘텐츠로 화제를 모았다. 지로 공동대표는 \"서리아는 기존 아이돌 그룹과 비교해 제작비와 제작 기간을 10분의 1 수준으로 줄이면서도 완성도를 유지했다\"고 설명했다."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-                "cap": "AI 걸그룹 가든라이크 [가든라이크 유튜브 캡처. 재판매 및 DB 금지]"
+                "x": "For vocal editing, PitchNet combines neural pitch detection and resynthesis with a classic, CPU-based PSOLA engine. Per-note controls include pitch drift, vibrato, formant shift and level."
               },
               {
                 "t": "p",
-                "x": "가요계에서는 일시적인 유행에 불과하다는 견해와 K팝 시장을 확장할 기회라는 시각이 공존한다. 임희윤 대중음악평론가는 \"이미 K팝에서도 AI가 촉발한 변화가 시작됐다\"며 \"AI의 영역이 넓어지더라도 인간 가수는 결코 없어지지 않을 것\"이라고 말했다."
+                "x": "PitchNet 1.0 is available as a free download for Windows, macOS and Linux, and is released under the GNU Affero General Public License (AGPLv3)."
               }
             ]
           }
         },
-        "en": {
-          "headline": "A wave of AI idol debuts\nfloods K-pop",
-          "body": "AI idols whose looks, voices and music are made with generative AI are debuting one after another.",
-          "mini_headline": "AI idols\ndebut in a row",
+        "ko": {
+          "headline": "PitchNet 1.0,\n화음 속 음까지 편집",
+          "body": "Session Loops의 무료 AGPL PitchNet은 화음 속 음까지 고친다.",
+          "mini_headline": "무료 PitchNet 피치 편집기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-                "cap": "AI girl group Seoria [Provided by JIRO. Resale and DB prohibited]"
+                "t": "video",
+                "yt": "S7qeXU8Ui-g"
               },
               {
                 "t": "p",
-                "x": "AI-made idol groups have been appearing one after another in the K-pop market recently. AI idols are a new type of artist whose members’ looks and voices, as well as music, videos and other content, are created with generative AI technology; they differ from virtual idols such as PLAVE in whether there is a ‘real person’ behind them."
+                "x": "Session Loops가 보컬과 폴리포닉 오디오용 무료 오픈소스 피치 편집기 PitchNet 1.0을 내놨다. 피아노 코드, 기타 스트럼 같은 폴리포닉 파트 녹음 안에서 개별 음을 찾아 편집하는 기능이 가장 눈에 띈다."
               },
               {
                 "t": "p",
-                "x": "A wave of acts has emerged, including Seoria, a 4-member girl group that debuted in August (month 8) this year, Myuoisipsam and Gardenlike. Seoria was produced by JIRO, the operator of ‘DropshotAI’, and the music video for its debut song ‘Burning’ has passed 1 million (100만) views on YouTube."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-                "cap": "AI idols introduced by ‘Malhaeboca’ [‘Malhaeboca’ YouTube capture. Resale and DB prohibited]"
+                "x": "PitchNet은 감지한 음을 피아노 롤에 띄우고 사용자는 여기서 음마다 피치, 타이밍, 레벨을 바꾸거나 음을 뮤트할 수 있다. 하모닉 분석과 음 감지 모델로 음정이 있는 요소를 분리하며, 녹음에서 손대지 않은 부분은 그대로 두도록 설계됐다. Chord Track은 감지된 화성을 보여 주고 한 구간의 보이싱을 바꿀 때도 쓴다."
               },
               {
                 "t": "p",
-                "x": "Samsung Securities unveiled Lumina, a 4-member AI girl group, and the English-learning app ‘Malhaeboca’ drew attention with ‘Englishdol’ content featuring AI idols. A JIRO co-CEO explained, “Compared with existing idol groups, Seoria cut production costs and production time to about 1/10 while maintaining quality.”"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-                "cap": "AI girl group Gardenlike [Gardenlike YouTube capture. Resale and DB prohibited]"
+                "x": "보컬 편집에는 신경망 기반 피치 감지·재합성과 고전적인 CPU-based(CPU 기반) PSOLA 엔진을 함께 쓴다. 음마다 피치 드리프트, 비브라토, 포먼트 시프트, 레벨을 조절할 수 있다."
               },
               {
                 "t": "p",
-                "x": "In the music industry, the view that this is merely a passing fad coexists with the view that it is a chance to expand the K-pop market. Pop music critic Lim Hee-yun said, “AI-driven change has already begun in K-pop too,” adding, “Even as AI’s domain widens, human singers will never disappear.”"
+                "x": "PitchNet 1.0은 Windows, macOS, Linux용으로 무료로 받을 수 있고, 라이선스는 GNU Affero General Public License(AGPLv3)다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "K-POPに押し寄せる\nAIアイドルのデビュー",
-          "body": "生成AIで容姿・声・音楽を作ったAIアイドルが相次いでデビューしている。",
-          "mini_headline": "AIアイドル\n相次ぐデビュー",
+          "headline": "PitchNet 1.0、\n和音内の音を個別編集",
+          "body": "Session Loopsの無料AGPLツールPitchNetは和音内の音を編集する。",
+          "mini_headline": "無料のPitchNetピッチ編集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-                "cap": "AIガールズグループのソリア[ジロ提供。転売およびDB化禁止]"
+                "t": "video",
+                "yt": "S7qeXU8Ui-g"
               },
               {
                 "t": "p",
-                "x": "最近、K-POP市場ではAIを活用して作られたアイドルグループが相次いで登場している。AIアイドルは、メンバーの容姿や声だけでなく音楽や映像などさまざまなコンテンツを生成AI技術で実現する新しい形のアーティストで、PLAVEなどのバーチャルアイドルとは「本体」の有無で異なる。"
+                "x": "Session Loopsは、ボーカルとポリフォニック音源向けの無料オープンソースのピッチエディタPitchNet 1.0をリリースした。最大の特徴は、ピアノのコードやギターのストロークなど、ポリフォニックなパートの録音から個々の音を識別し編集できる点だ。"
               },
               {
                 "t": "p",
-                "x": "今年8月にデビューした4人組ガールズグループのソリアをはじめ、ミュオイシプサム、ガーデンライクなどが大挙して登場した。ソリアは「ドロップショットAI」の運営会社ジロ(JIRO)が制作し、デビュー曲「バーニング」(Burning)のミュージックビデオはYouTubeで再生回数100万回を超えた。"
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-                "cap": "「マルヘボカ」が披露したAIアイドル[「マルヘボカ」YouTubeキャプチャー。転売およびDB化禁止]"
+                "x": "PitchNetは検出した音をピアノロールに表示し、ユーザーは個々の音のピッチ、タイミング、レベルを変えたり、ミュートしたりできる。ソフトウェアはハーモニック解析と音検出モデルで音程のある要素を分離し、録音のうち編集していない部分は変化しないよう設計されている。Chord Trackは検出されたハーモニーを表示し、パッセージのボイシングを変えるのにも使える。"
               },
               {
                 "t": "p",
-                "x": "サムスン証券は4人組AIガールズグループのルミナを披露し、英語学習アプリ「マルヘボカ」はAIアイドルを活用した「英語ドル」コンテンツで話題を集めた。ジロの共同代表は「ソリアは既存のアイドルグループと比べて制作費と制作期間を10分の1程度に抑えつつ、完成度を維持した」と説明した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-                "cap": "AIガールズグループのガーデンライク[ガーデンライクYouTubeキャプチャー。転売およびDB化禁止]"
+                "x": "ボーカル編集では、PitchNetはニューラルネットによるピッチ検出・再合成と、古典的なCPU-based(CPUベース)のPSOLAエンジンを組み合わせる。音ごとにピッチドリフト、ビブラート、フォルマントシフト、レベルを調整できる。"
               },
               {
                 "t": "p",
-                "x": "歌謡界では、一時的な流行にすぎないという見方と、K-POP市場を拡大する好機だという見方が共存している。大衆音楽評論家のイム・ヒユン氏は「すでにK-POPでもAIが引き起こした変化が始まった」とし、「AIの領域が広がっても、人間の歌手は決してなくならないだろう」と語った。"
+                "x": "PitchNet 1.0はWindows、macOS、Linux向けに無料でダウンロードでき、GNU Affero General Public License(AGPLv3)の下で公開されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "K-pop涌现大批\nAI偶像出道",
-          "body": "利用生成式AI打造外貌、声音与音乐的AI偶像，正在接连出道。",
-          "mini_headline": "AI偶像\n接连出道",
+          "headline": "PitchNet 1.0\n编辑复音音频中的音符",
+          "body": "Session Loops的免费AGPL编辑器PitchNet可编辑复音中的音符。",
+          "mini_headline": "免费音高编辑器PitchNet",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-                "cap": "AI女团Seoria [由JIRO提供。禁止转售及DB收录]"
+                "t": "video",
+                "yt": "S7qeXU8Ui-g"
               },
               {
                 "t": "p",
-                "x": "近来，K-pop市场接连出现利用AI打造的偶像团体。AI偶像是一种新型艺人，不仅成员的外貌和声音，连音乐、影像等各类内容都由生成式AI技术实现，与PLAVE等虚拟偶像的区别在于有无“本体”。"
+                "x": "Session Loops发布了PitchNet 1.0，这是一款面向人声和复音音频的免费开源音高编辑器。其突出功能是能在钢琴和弦、吉他扫弦等复音声部的录音中识别并编辑单个音符。"
               },
               {
                 "t": "p",
-                "x": "包括今年8月出道的4人女团Seoria在内，Myuoisipsam、Gardenlike等大批涌现。Seoria由“DropshotAI”运营商JIRO制作，出道曲《Burning》音乐视频在YouTube上的播放量已突破100万次。"
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-                "cap": "“Malhaeboca”推出的AI偶像 [“Malhaeboca” YouTube截图。禁止转售及DB收录]"
+                "x": "PitchNet在钢琴卷帘中显示检测到的音符，用户可以更改单个音符的音高、时值或电平，或将其静音。该软件利用谐波分析和音符检测模型分离有音高的元素；录音中未编辑的部分旨在保持不变。Chord Track会显示检测到的和声，可用于为某个段落重新配置声部。"
               },
               {
                 "t": "p",
-                "x": "三星证券推出了4人AI女团Lumina，英语学习应用“Malhaeboca”则凭借运用AI偶像的“Englishdol”内容引发关注。JIRO联合代表解释说：“与现有偶像团体相比，Seoria将制作费和制作周期缩减到约1/10，同时保持了完成度。”"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-                "cap": "AI女团Gardenlike [Gardenlike YouTube截图。禁止转售及DB收录]"
+                "x": "在人声编辑方面，PitchNet将神经网络音高检测与重合成同经典的CPU-based（基于CPU）PSOLA引擎相结合。每个音符可调节音高漂移、颤音、共振峰偏移和电平。"
               },
               {
                 "t": "p",
-                "x": "歌坛既有人认为这不过是一时潮流，也有人视之为扩大K-pop市场的机会。流行音乐评论家林熙润表示：“K-pop中由AI引发的变化已经开始。”并称：“即使AI的领域不断扩大，人类歌手也绝不会消失。”"
+                "x": "PitchNet 1.0可在Windows、macOS和Linux上免费下载，并以GNU Affero General Public License（AGPLv3）发布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Llueven debuts de ídolos\nde AI en el K-pop",
-          "body": "Debutan uno tras otro ídolos de AI cuyo aspecto, voz y música se crean con AI generativa.",
-          "mini_headline": "Ídolos de AI\ndebutan en serie",
+          "headline": "PitchNet 1.0 edita notas\ndentro de audio polifónico",
+          "body": "PitchNet, editor AGPL gratuito de Session Loops, edita notas en audio polifónico y afina voces con resíntesis neuronal.",
+          "mini_headline": "PitchNet, editor de tono gratuito",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-                "cap": "Seoria, grupo femenino de AI [Cortesía de JIRO. Prohibida su reventa y uso en DB]"
+                "t": "video",
+                "yt": "S7qeXU8Ui-g"
               },
               {
                 "t": "p",
-                "x": "Últimamente aparecen uno tras otro en el mercado del K-pop grupos de ídolos creados con AI. Los ídolos de AI son un nuevo tipo de artista en el que no solo el aspecto y la voz de los miembros, sino también la música, los videos y otros contenidos, se generan con tecnología de AI generativa; se diferencian de ídolos virtuales como PLAVE en si hay o no una ‘persona real’ detrás."
+                "x": "Session Loops ha lanzado PitchNet 1.0, un editor de tono gratuito y de código abierto para voces y audio polifónico. Su función más destacada es la capacidad de identificar y editar notas individuales dentro de grabaciones de acordes de piano, rasgueos de guitarra y otras partes polifónicas."
               },
               {
                 "t": "p",
-                "x": "Han surgido en masa grupos como Seoria, grupo femenino de 4 integrantes que debutó en agosto (mes 8) de este año, Myuoisipsam y Gardenlike. Seoria fue producido por JIRO, operadora de ‘DropshotAI’, y el videoclip de su canción de debut ‘Burning’ ha superado 1 millón (100만) de reproducciones en YouTube."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-                "cap": "Ídolo de AI presentado por ‘Malhaeboca’ [Captura de YouTube de ‘Malhaeboca’. Prohibida su reventa y uso en DB]"
+                "x": "PitchNet muestra las notas detectadas en un piano roll, donde los usuarios pueden cambiar la altura, la sincronización o el nivel de notas individuales, o silenciarlas. El software utiliza análisis armónico y modelos de detección de notas para separar los elementos con altura definida; las partes no editadas de la grabación deberían permanecer inalteradas. Una Chord Track muestra la armonía detectada y puede usarse para cambiar la disposición de las voces de un pasaje."
               },
               {
                 "t": "p",
-                "x": "Samsung Securities presentó Lumina, un grupo femenino de AI de 4 integrantes, y la app de aprendizaje de inglés ‘Malhaeboca’ llamó la atención con su contenido ‘Englishdol’ protagonizado por ídolos de AI. El codirector ejecutivo de JIRO explicó: “En comparación con los grupos de ídolos existentes, Seoria redujo el costo y el tiempo de producción a 1/10, manteniendo la calidad”."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-                "cap": "Gardenlike, grupo femenino de AI [Captura de YouTube de Gardenlike. Prohibida su reventa y uso en DB]"
+                "x": "Para la edición vocal, PitchNet combina detección de tono y resíntesis neuronales con un motor PSOLA clásico CPU-based (basado en CPU). Los controles por nota incluyen deriva de tono, vibrato, desplazamiento de formantes y nivel."
               },
               {
                 "t": "p",
-                "x": "En la industria musical conviven la opinión de que es solo una moda pasajera y la de que es una oportunidad para ampliar el mercado del K-pop. El crítico de música popular Lim Hee-yun afirmó: “El cambio impulsado por la AI ya ha comenzado también en el K-pop”, y añadió: “Aunque el ámbito de la AI se amplíe, los cantantes humanos nunca desaparecerán”."
+                "x": "PitchNet 1.0 está disponible como descarga gratuita para Windows, macOS y Linux, y se publica bajo la GNU Affero General Public License (AGPLv3)."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "A wave of AI idol debuts\nfloods K-pop",
-          "body": "AI idols whose looks, voices and music are made with generative AI are debuting one after another.",
-          "mini_headline": "AI idols\ndebut in a row",
+        "ko": {
+          "headline": "PitchNet 1.0,\n화음 속 음까지 편집",
+          "body": "Session Loops의 무료 AGPL PitchNet은 화음 속 음을 고친다.",
+          "mini_headline": "무료 PitchNet 피치 편집기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-                "cap": "AI girl group Seoria [Provided by JIRO. Resale and DB prohibited]"
+                "t": "video",
+                "yt": "S7qeXU8Ui-g"
               },
               {
                 "t": "p",
-                "x": "AI-made idol groups have been appearing one after another in the K-pop market recently. AI idols are a new type of artist whose members’ looks and voices, as well as music, videos and other content, are created with generative AI technology; they differ from virtual idols such as PLAVE in whether there is a ‘real person’ behind them."
+                "x": "Session Loops가 보컬과 폴리포닉 오디오용 무료 오픈소스 피치 편집기 PitchNet 1.0을 출시했다. 가장 눈에 띄는 기능은 피아노 코드, 기타 스트럼 같은 폴리포닉 파트 녹음 안에서 개별 음을 찾아내 편집하는 능력이다."
               },
               {
                 "t": "p",
-                "x": "A wave of acts has emerged, including Seoria, a 4-member girl group that debuted in August (month 8) this year, Myuoisipsam and Gardenlike. Seoria was produced by JIRO, the operator of ‘DropshotAI’, and the music video for its debut song ‘Burning’ has passed 1 million (100만) views on YouTube."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-                "cap": "AI idols introduced by ‘Malhaeboca’ [‘Malhaeboca’ YouTube capture. Resale and DB prohibited]"
+                "x": "PitchNet은 감지한 음을 피아노 롤에 표시하며, 사용자는 여기서 개별 음의 피치, 타이밍, 레벨을 바꾸거나 음을 뮤트할 수 있다. 이 소프트웨어는 하모닉 분석과 음 감지 모델로 음정이 있는 요소를 분리하며, 녹음에서 편집하지 않은 부분은 그대로 유지되도록 설계됐다. Chord Track은 감지된 화성을 보여주며, 한 구간의 보이싱을 바꾸는 데 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "Samsung Securities unveiled Lumina, a 4-member AI girl group, and the English-learning app ‘Malhaeboca’ drew attention with ‘Englishdol’ content featuring AI idols. A JIRO co-CEO explained, “Compared with existing idol groups, Seoria cut production costs and production time to about 1/10 while maintaining quality.”"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-                "cap": "AI girl group Gardenlike [Gardenlike YouTube capture. Resale and DB prohibited]"
+                "x": "보컬 편집에서 PitchNet은 신경망 기반 피치 감지·재합성과 고전적인 CPU-based(CPU 기반) PSOLA 엔진을 결합한다. 음마다 피치 드리프트, 비브라토, 포먼트 시프트, 레벨을 조절할 수 있다."
               },
               {
                 "t": "p",
-                "x": "In the music industry, the view that this is merely a passing fad coexists with the view that it is a chance to expand the K-pop market. Pop music critic Lim Hee-yun said, “AI-driven change has already begun in K-pop too,” adding, “Even as AI’s domain widens, human singers will never disappear.”"
+                "x": "PitchNet 1.0은 Windows, macOS, Linux용으로 무료로 내려받을 수 있으며, GNU Affero General Public License(AGPLv3)로 배포된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "K-POPに押し寄せる\nAIアイドルのデビュー",
-          "body": "生成AIで容姿・声・音楽を作ったAIアイドルが相次いでデビューしている。",
-          "mini_headline": "AIアイドル\n相次ぐデビュー",
+          "headline": "PitchNet 1.0、\n和音内の音を個別編集",
+          "body": "Session Loopsの無料AGPLツールPitchNetは和音内の音を編集する。",
+          "mini_headline": "無料のPitchNetピッチ編集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-                "cap": "AIガールズグループのソリア[ジロ提供。転売およびDB化禁止]"
+                "t": "video",
+                "yt": "S7qeXU8Ui-g"
               },
               {
                 "t": "p",
-                "x": "最近、K-POP市場ではAIを活用して作られたアイドルグループが相次いで登場している。AIアイドルは、メンバーの容姿や声だけでなく音楽や映像などさまざまなコンテンツを生成AI技術で実現する新しい形のアーティストで、PLAVEなどのバーチャルアイドルとは「本体」の有無で異なる。"
+                "x": "Session Loopsは、ボーカルとポリフォニック音源向けの無料オープンソースのピッチエディタPitchNet 1.0をリリースした。最大の特徴は、ピアノのコードやギターのストロークなど、ポリフォニックなパートの録音から個々の音を識別し編集できる点だ。"
               },
               {
                 "t": "p",
-                "x": "今年8月にデビューした4人組ガールズグループのソリアをはじめ、ミュオイシプサム、ガーデンライクなどが大挙して登場した。ソリアは「ドロップショットAI」の運営会社ジロ(JIRO)が制作し、デビュー曲「バーニング」(Burning)のミュージックビデオはYouTubeで再生回数100万回を超えた。"
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-                "cap": "「マルヘボカ」が披露したAIアイドル[「マルヘボカ」YouTubeキャプチャー。転売およびDB化禁止]"
+                "x": "PitchNetは検出した音をピアノロールに表示し、ユーザーは個々の音のピッチ、タイミング、レベルを変えたり、ミュートしたりできる。ソフトウェアはハーモニック解析と音検出モデルで音程のある要素を分離し、録音のうち編集していない部分は変化しないよう設計されている。Chord Trackは検出されたハーモニーを表示し、パッセージのボイシングを変えるのにも使える。"
               },
               {
                 "t": "p",
-                "x": "サムスン証券は4人組AIガールズグループのルミナを披露し、英語学習アプリ「マルヘボカ」はAIアイドルを活用した「英語ドル」コンテンツで話題を集めた。ジロの共同代表は「ソリアは既存のアイドルグループと比べて制作費と制作期間を10分の1程度に抑えつつ、完成度を維持した」と説明した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-                "cap": "AIガールズグループのガーデンライク[ガーデンライクYouTubeキャプチャー。転売およびDB化禁止]"
+                "x": "ボーカル編集では、PitchNetはニューラルネットによるピッチ検出・再合成と、古典的なCPU-based(CPUベース)のPSOLAエンジンを組み合わせる。音ごとにピッチドリフト、ビブラート、フォルマントシフト、レベルを調整できる。"
               },
               {
                 "t": "p",
-                "x": "歌謡界では、一時的な流行にすぎないという見方と、K-POP市場を拡大する好機だという見方が共存している。大衆音楽評論家のイム・ヒユン氏は「すでにK-POPでもAIが引き起こした変化が始まった」とし、「AIの領域が広がっても、人間の歌手は決してなくならないだろう」と語った。"
+                "x": "PitchNet 1.0はWindows、macOS、Linux向けに無料でダウンロードでき、GNU Affero General Public License(AGPLv3)の下で公開されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "K-pop涌现大批\nAI偶像出道",
-          "body": "利用生成式AI打造外貌、声音与音乐的AI偶像，正在接连出道。",
-          "mini_headline": "AI偶像\n接连出道",
+          "headline": "PitchNet 1.0\n编辑复音音频中的音符",
+          "body": "Session Loops的免费AGPL编辑器PitchNet可编辑复音中的音符。",
+          "mini_headline": "免费音高编辑器PitchNet",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-                "cap": "AI女团Seoria [由JIRO提供。禁止转售及DB收录]"
+                "t": "video",
+                "yt": "S7qeXU8Ui-g"
               },
               {
                 "t": "p",
-                "x": "近来，K-pop市场接连出现利用AI打造的偶像团体。AI偶像是一种新型艺人，不仅成员的外貌和声音，连音乐、影像等各类内容都由生成式AI技术实现，与PLAVE等虚拟偶像的区别在于有无“本体”。"
+                "x": "Session Loops发布了PitchNet 1.0，这是一款面向人声和复音音频的免费开源音高编辑器。其突出功能是能在钢琴和弦、吉他扫弦等复音声部的录音中识别并编辑单个音符。"
               },
               {
                 "t": "p",
-                "x": "包括今年8月出道的4人女团Seoria在内，Myuoisipsam、Gardenlike等大批涌现。Seoria由“DropshotAI”运营商JIRO制作，出道曲《Burning》音乐视频在YouTube上的播放量已突破100万次。"
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-                "cap": "“Malhaeboca”推出的AI偶像 [“Malhaeboca” YouTube截图。禁止转售及DB收录]"
+                "x": "PitchNet在钢琴卷帘中显示检测到的音符，用户可以更改单个音符的音高、时值或电平，或将其静音。该软件利用谐波分析和音符检测模型分离有音高的元素；录音中未编辑的部分旨在保持不变。Chord Track会显示检测到的和声，可用于为某个段落重新配置声部。"
               },
               {
                 "t": "p",
-                "x": "三星证券推出了4人AI女团Lumina，英语学习应用“Malhaeboca”则凭借运用AI偶像的“Englishdol”内容引发关注。JIRO联合代表解释说：“与现有偶像团体相比，Seoria将制作费和制作周期缩减到约1/10，同时保持了完成度。”"
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-                "cap": "AI女团Gardenlike [Gardenlike YouTube截图。禁止转售及DB收录]"
+                "x": "在人声编辑方面，PitchNet将神经网络音高检测与重合成同经典的CPU-based（基于CPU）PSOLA引擎相结合。每个音符可调节音高漂移、颤音、共振峰偏移和电平。"
               },
               {
                 "t": "p",
-                "x": "歌坛既有人认为这不过是一时潮流，也有人视之为扩大K-pop市场的机会。流行音乐评论家林熙润表示：“K-pop中由AI引发的变化已经开始。”并称：“即使AI的领域不断扩大，人类歌手也绝不会消失。”"
+                "x": "PitchNet 1.0可在Windows、macOS和Linux上免费下载，并以GNU Affero General Public License（AGPLv3）发布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Llueven debuts de ídolos\nde AI en el K-pop",
-          "body": "Debutan uno tras otro ídolos de AI cuyo aspecto, voz y música se crean con AI generativa.",
-          "mini_headline": "Ídolos de AI\ndebutan en serie",
+          "headline": "PitchNet 1.0 edita notas\ndentro de audio polifónico",
+          "body": "PitchNet, editor AGPL gratuito de Session Loops, edita notas en audio polifónico y afina voces con resíntesis neuronal.",
+          "mini_headline": "PitchNet, editor de tono gratuito",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-                "cap": "Seoria, grupo femenino de AI [Cortesía de JIRO. Prohibida su reventa y uso en DB]"
+                "t": "video",
+                "yt": "S7qeXU8Ui-g"
               },
               {
                 "t": "p",
-                "x": "Últimamente aparecen uno tras otro en el mercado del K-pop grupos de ídolos creados con AI. Los ídolos de AI son un nuevo tipo de artista en el que no solo el aspecto y la voz de los miembros, sino también la música, los videos y otros contenidos, se generan con tecnología de AI generativa; se diferencian de ídolos virtuales como PLAVE en si hay o no una ‘persona real’ detrás."
+                "x": "Session Loops ha lanzado PitchNet 1.0, un editor de tono gratuito y de código abierto para voces y audio polifónico. Su función más destacada es la capacidad de identificar y editar notas individuales dentro de grabaciones de acordes de piano, rasgueos de guitarra y otras partes polifónicas."
               },
               {
                 "t": "p",
-                "x": "Han surgido en masa grupos como Seoria, grupo femenino de 4 integrantes que debutó en agosto (mes 8) de este año, Myuoisipsam y Gardenlike. Seoria fue producido por JIRO, operadora de ‘DropshotAI’, y el videoclip de su canción de debut ‘Burning’ ha superado 1 millón (100만) de reproducciones en YouTube."
-              },
-              {
-                "t": "img",
-                "src": "https://img4.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_03_i_P4.jpg",
-                "cap": "Ídolo de AI presentado por ‘Malhaeboca’ [Captura de YouTube de ‘Malhaeboca’. Prohibida su reventa y uso en DB]"
+                "x": "PitchNet muestra las notas detectadas en un piano roll, donde los usuarios pueden cambiar la altura, la sincronización o el nivel de notas individuales, o silenciarlas. El software utiliza análisis armónico y modelos de detección de notas para separar los elementos con altura definida; las partes no editadas de la grabación deberían permanecer inalteradas. Una Chord Track muestra la armonía detectada y puede usarse para cambiar la disposición de las voces de un pasaje."
               },
               {
                 "t": "p",
-                "x": "Samsung Securities presentó Lumina, un grupo femenino de AI de 4 integrantes, y la app de aprendizaje de inglés ‘Malhaeboca’ llamó la atención con su contenido ‘Englishdol’ protagonizado por ídolos de AI. El codirector ejecutivo de JIRO explicó: “En comparación con los grupos de ídolos existentes, Seoria redujo el costo y el tiempo de producción a 1/10, manteniendo la calidad”."
-              },
-              {
-                "t": "img",
-                "src": "https://img3.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_04_i_P4.jpg",
-                "cap": "Gardenlike, grupo femenino de AI [Captura de YouTube de Gardenlike. Prohibida su reventa y uso en DB]"
+                "x": "Para la edición vocal, PitchNet combina detección de tono y resíntesis neuronales con un motor PSOLA clásico CPU-based (basado en CPU). Los controles por nota incluyen deriva de tono, vibrato, desplazamiento de formantes y nivel."
               },
               {
                 "t": "p",
-                "x": "En la industria musical conviven la opinión de que es solo una moda pasajera y la de que es una oportunidad para ampliar el mercado del K-pop. El crítico de música popular Lim Hee-yun afirmó: “El cambio impulsado por la AI ya ha comenzado también en el K-pop”, y añadió: “Aunque el ámbito de la AI se amplíe, los cantantes humanos nunca desaparecerán”."
+                "x": "PitchNet 1.0 está disponible como descarga gratuita para Windows, macOS y Linux, y se publica bajo la GNU Affero General Public License (AGPLv3)."
               }
             ]
           }

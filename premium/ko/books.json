@@ -16791,6 +16791,140 @@
           "x": "노르트쿠리어에 따르면 브란트슈테트는 단골에게 보내는 월간 편지에 \"Alles falsch!(전부 틀렸다!)\"라고 썼다. AI가 근거로 삼은 건 실제로 연말에 문을 닫는 메르스부르크의 한 서점이 올린 인스타그램 게시물(Instagram-Post)과 그의 기념일 기사였다고 한다. 브란트슈테트는 자기 페이스북 페이지(Facebook-Seite)에서도 소문을 부인했다. 효과는 있었다. AI는 이를 반영해 이제 폐업 얘기를 꺼내지 않는다고 한다."
         }
       ]
+    },
+    "books/apple-project-borders-scan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/project-borders-apple-accuse-d-avoir-numerise-des-livres-pour-entrainer-ses-ia-6b16cc06e0b07453403855.jpg",
+          "cap": "사진: Matheus Cenali CC 0"
+        },
+        {
+          "t": "p",
+          "x": "2025년 9월 미국 작가 여러 명이 작품을 무단으로 썼다며 Apple에 건 소송이 새 국면을 맞았다. 작가들은 지난 11월 2일 캘리포니아 연방법원에 낸 수정 소장에서 인쇄본 도서를 디지털화하는 'Project Borders' 프로그램의 존재를 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "작가들에 따르면 Apple은 2025년 새 텍스트 데이터를 얻으려고 외부 업체에 책 구매와 디지털화를 맡겼다. 이렇게 만든 파일은 Apple의 기반 모델인 Apple Foundation Models (AFM) 학습에 쓸 예정이었다. 작가들은 소장 제89항에서 출판사 라이선스를 받기보다 실물 책을 사서 디지털화하는 쪽이 더 쌌다고 주장한다. 작업 규모를 보여주는 수치는 공개본에서 가려졌다."
+        },
+        {
+          "t": "p",
+          "x": "원고들은 Apple이 추가 사본을 만들어 중앙 저장소에 뒀고, 여기에 Internet Archive 자료와 웹에서 긁어 온 PDF도 들어 있었다고 주장한다."
+        },
+        {
+          "t": "p",
+          "x": "Bartz v. Anthropic 사건이 떠오르는 대목이다. 2025년 6월 23일 William Alsup 판사는 학습을 fair use로 보고 합법적으로 산 책의 디지털화는 인정했지만 해적 사이트에서 모은 장서는 인정하지 않았다. 증거 수집 단계는 2027년 4월 30일 끝나고, 재판 날짜는 아직 정해지지 않았다."
+        }
+      ]
+    },
+    "books/metai-nemu-manga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-26a78cbadd822e432fe7e0ebe58da3ab-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "합동회사 MetAI(본사: 도쿄도 이타바시구)가 만화 제작·편집 소프트웨어 ‘Nēmu(네임)’를 2026년 12월 내놓는다. 칸 나누기, 말풍선, 세로쓰기 식자, 톤 작업에 일본어·영어·스페인어 번역, 담당 편집자 검토, 입고 데이터 내보내기까지 앱 하나로 끝난다. 번역을 비롯한 AI 기능은 모두 이용자 컴퓨터 안에서 돌아간다. 원고가 외부로 나가거나 AI 학습에 쓰이지도 않는다."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-837897cb432d575bc6dfba5baa5e8fc3-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "세로쓰기 식자: 금칙 처리와 루비를 지원한다. 행 첫머리에 ‘。’ ‘、’ ‘ー’가 오지 않게 읽기 편한 자리에서 줄을 바꾼다. 말풍선 하나에 일본어·영어·스페인어 대사를 함께 넣으면 일본어는 세로로, 영어와 스페인어는 가로로 자동 재배치된다. 번역자와는 CSV·XLIFF(memoQ·Trados·OmegaT 지원)로 파일을 주고받는다."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-b73ac29d9a3967bd3dd26849f2aeb9da-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "페이지마다 ‘네임→밑그림→펜 터치→마무리→식자→교정→교료’ 진행 상태가 붙고, 담당 편집자는 원고 위에 바로 코멘트와 교정 표시를 남긴다. 내보내기 형식은 EPUB3(고정 레이아웃), CBZ, Webtoon(세로 스크롤), PNG/JPG다."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-1266dfe1562222ae4f6192f0fd3fe7e3-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "번역·교정 같은 텍스트 AI든 표정이나 각도를 바꾸는 이미지 AI든 모두 이용자 컴퓨터 안에서 돈다. AI 모델을 내려받을 때 말고는 인터넷 연결도 계정도 필요 없다. 개인용은 출시 기념가 29,800엔(영구 구매·세금 별도), 출판사용 도입 검증은 1개월 300,000엔이다."
+        }
+      ]
+    },
+    "books/boersenverein-how-to-rag": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-12/symbolbild_ki_buecher.png?h=827069f2&itok=Di3MsDsE"
+        },
+        {
+          "t": "p",
+          "x": "정보를 찾을 때 AI 챗봇(KI-Chatbots)을 쓰는 사람이 늘었다. 출판사로서는 검증된 콘텐츠가 이런 검색에서도 눈에 띄고 쓰이게 만드는 일이 과제가 됐다. 방법 가운데 하나가 검색 증강 생성(Retrieval Augmented Generation), 줄여서 RAG다. 챗봇이 선별된 출처를 참조해 답변을 만드는 방식이다."
+        },
+        {
+          "t": "p",
+          "x": "IG Digital의 디지털 제품 개발 피어그룹은 지침서 ‘How to RAG’를 고치면서 기존 AI 환경(KI-Umgebungen) 연동을 다룬 Model Context Protocol(MCP) 장을 새로 넣었다. 기업과 공공기관, 대학은 챗봇을 따로 들이기보다 이미 쓰는 AI 애플리케이션(KI-Anwendungen)으로 출판 콘텐츠를 활용하려는 경우가 많다."
+        },
+        {
+          "t": "p",
+          "x": "피어그룹을 이끄는 Michael Justus는 “MCP는 규격이 통일된 콘센트라고 생각하면 된다. 서비스를 한 번 거기에 맞게 만들어 두면, 이 콘센트를 아는 AI 애플리케이션은 모두 그 서비스를 쓸 수 있다”고 설명했다. 한계도 적혀 있다. 고객이 자체 언어 모델을 쓰면 답변이 어떻게 표현될지에 출판사가 손쓸 여지는 크지 않다."
+        },
+        {
+          "t": "p",
+          "x": "실무 첫걸음용 체크리스트도 새로 실렸다. 이 서비스로 누구의 어떤 문제를 풀 것인가? 어떤 콘텐츠와 권리가 필요한가? 비용과 품질은 어떻게 가늠할 것인가?"
+        }
+      ]
+    },
+    "books/sne-sofia-ai-barometre": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.idboox.com/wp-content/uploads/2024/04/intelligence-artificielle-generique.jpg"
+        },
+        {
+          "t": "p",
+          "x": "12월 1일 BnF에서 열린 도서·출판 회의(Assises du livre et de l’édition)에서 SNE 디지털위원회를 이끄는 Florent Souillot이 SNE, Sofia, SGDL의 2026년 연례 공동 바로미터 결과를 내놨다. 결론은 역설적이다. 업계는 2025년보다 이 기술을 훨씬 폭넓게 받아들였지만 불신도 함께 커졌다."
+        },
+        {
+          "t": "p",
+          "x": "응답 출판사의 72%가 업무에 AI 솔루션을 쓴다고 답했다. 이들 중 83%는 주로 자체 독점 환경이나 표준 사무용 소프트웨어에 바로 붙은 도구를 쓴다. 응답자의 57%는 적어도 매주 이 기술을 쓴다."
+        },
+        {
+          "t": "p",
+          "x": "출판사의 43%는 이미 출판 계약을 고쳐 AI 관련 조항을 넣었다. 38%는 이런 활용을 관리할 내부 지침을 따로 마련했다."
+        },
+        {
+          "t": "p",
+          "x": "출판사의 56%는 인공지능의 도움을 받아 쓴 흔적이 보이는 원고가 들어온다고 본다. 탐지 소프트웨어를 쓰는 곳은 17%뿐이고, 업계에서는 Pangram이 대표 프로그램으로 자리 잡았다."
+        }
+      ]
+    },
+    "books/pangram-ceo-detector-caveat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?w=1024",
+          "cap": "이미지 제공: Pangram"
+        },
+        {
+          "t": "p",
+          "x": "Pangram CEO Max Spero조차 자사 AI 탐지 도구를 “무오류”로 보는 건 잘못이라고 말한다. Spero는 X에 “많은 사람이 Pangram이 완벽하게 정확하다고 생각하는 것 같다. 우리를 믿어 주는 것은 고맙지만, 언제나 데이터를 보는 것이 최선이라고 생각한다”고 썼다."
+        },
+        {
+          "t": "p",
+          "x": "회사가 “누군가 AI 없이 [전혀] 글을 쓴다면 그 글을 반드시(WILL) 100% 사람이 쓴 것으로 판정한다고 매우 확신한다”고 그는 주장했다. 다만 전부 AI-generated인 텍스트라도 Pangram이 늘 100% AI 점수를 주지는 못할 수 있고, “섞인 텍스트”는 “개선할 여지가 많다”고 했다. Spero는 “Twitter에 부탁하고 싶은 것은 Pangram이 무오류인 척하지 말라는 것이다. 오류는 생길 수 있다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Eric S. Raymond에게 답하며 나온 말이다. 게시물을 Pangram 필터에 돌리는 LessWrong이 자기 글 “일부”가 AI로 쓰였을 수 있다고 하자, Raymond는 Pangram을 “사기”라고 불렀다."
+        },
+        {
+          "t": "p",
+          "x": "Pangram이 AI 글쓰기를 가려내는 기본 도구로 자리 잡아 갈수록 파장도 커진다. Substack은 올여름 연동을 발표했고, Pangram은 얼마 전 Andreessen Horowitz가 주도한 $50 million 규모 투자 유치를 알렸다. Pangram이 Caine Prize 수상작의 “거의” 전부를 AI-generated로 판정하자 시상 위원회는 Simbarashe Kundizeza의 집필 과정을 검토한 뒤 그가 AI를 쓰지 않았다고 결론 냈다."
+        }
+      ]
     }
   }
 }

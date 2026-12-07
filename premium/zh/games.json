@@ -14304,6 +14304,152 @@
           "x": "CWA下属（CWA-affiliated）工会已在Microsoft游戏部门多处批准合同，包括Blizzard、ZeniMax和Raven Software；与此同时，Microsoft正分多轮裁员，总计3200人。"
         }
       ]
+    },
+    "games/ironman-steam-ai-disclosure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+          "cap": "Marvel's Iron Man 首曝预告片"
+        },
+        {
+          "t": "p",
+          "x": "更新：PC Gamer报道发布约一小时后，Iron Man Steam页面上的AI声明被整体删除。Steam和社交媒体上均未说明原因；PC Gamer已联系EA。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+          "cap": "带有AI声明的Iron Man Steam商店页面"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+          "cap": "不含AI声明的Iron Man Steam商店页面"
+        },
+        {
+          "t": "p",
+          "x": "原声明写道：“本游戏的预渲染或实时生成内容在制作过程中可能使用了生成式AI。所有此类内容均为由人主导的艺术与创作过程的成果。”"
+        },
+        {
+          "t": "p",
+          "x": "其他Steam声明更为具体——Moon Sweepers称其使用生成式AI“协助将游戏内文本翻译为支持的语言”。EA的措辞看起来像是套话：EA Sports FC 27曾用AI复现已故BBC解说员John Motson的声音，其Steam页面上的声明一字不差。"
+        },
+        {
+          "t": "p",
+          "x": "EA的Laura Miele曾在6月表示，AI帮助“消除了我们管线、工具和工作流程中的摩擦”。"
+        }
+      ]
+    },
+    "games/ps6-sony-asr-upscale-patent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+          "cap": "借助近期获得专利的Adapative Super Resolution，PlayStation 6或许能更轻松地实现4K分辨率、120 FPS游戏画面"
+        },
+        {
+          "t": "p",
+          "x": "据Patentlyze报道，Sony于12月3日在美国公开的专利US 2026/0388001 A1描述了Adaptive Super Resolution技术，该技术仅用AI锐化预测玩家在特定时刻会看到的那部分世界。未来版本的PSSR超分辨率技术可能会采用它。"
+        },
+        {
+          "t": "p",
+          "x": "该系统会记录镜头角度和物体等场景信息，预测渲染对象所需的资源，将其拆分为小的子单元，并仅让可见或即将可见的子单元在绘制前经过AI超分辨率处理，同时缓存结果以便重复使用。"
+        },
+        {
+          "t": "p",
+          "x": "它可以串联多个针对不同分辨率级别训练的AI模型——两个4x模型可实现16x，一个4x加一个2x可实现8x——并根据场景或可用算力选择最合适的模型。"
+        },
+        {
+          "t": "p",
+          "x": "专利并不总会变成实际推出的功能，但选择性超分可能让PlayStation 6更容易实现4K、120 FPS，并帮助PlayStation 6掌机维持60 FPS。"
+        }
+      ]
+    },
+    "games/gta6-pcport-claude-arrest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "12月3日，《Grand Theft Auto VI》（GTA6）非官方PC移植项目“Leonida Legacy”的创始人Orkan宣布终止开发。据称，停止开发并非因为Rockstar Games的要求，而是由于与“Claude Opus 5.5”相关的“损害赔偿”。其GitHub页面也已删除。"
+        },
+        {
+          "t": "p",
+          "x": "Orkan在Discord服务器中解释称，因利用“Claude Opus 5.5”的漏洞（exploit），被索赔60万美元（约9640万日元）。该漏洞目前已修复，但此前其借此几乎无限制地使用该模型。另据其他项目成员称，Orkan已被警方逮捕。"
+        },
+        {
+          "t": "p",
+          "x": "Orkan随后声明，Discord中提到的金额仅为Claude AI的token使用费用，并非罚款或制裁金，并表示将远离该项目，不再回归开发。"
+        },
+        {
+          "t": "p",
+          "x": "上述信息均来自项目成员，目前尚无官方公告或正式文件。Take-Two Interactive已对超过3000个相关GitHub仓库提交DMCA删除请求。"
+        }
+      ]
+    },
+    "games/ingamejob-eu-dev-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "InGame Job发布了年度Big Games Industry Employment Survey第10期报告，基于欧洲39个国家1,829名游戏行业从业者的数据，涵盖薪资、裁员、跳槽、忠诚度、工作模式、AI采用和身心健康。"
+        },
+        {
+          "t": "p",
+          "x": "员工忠诚度连续第三年下降，eNPS从2024年的+9.7降至-9.8。过去12个月里，30%的受访者遭裁员，仅11%获得晋升；换工作的人中有37%接受了更低的职位或薪资，高于2025年的28%。"
+        },
+        {
+          "t": "p",
+          "x": "工作稳定性评分仅为2.05分（满分5分），31%的人担心自己会在未来一年内被裁。"
+        },
+        {
+          "t": "p",
+          "x": "78%的受访者表示，过去一年AI改变了他们的工作方式。但最大的担忧并不一定是AI抢走工作：61%的人担心公司会利用AI逼迫员工更快地工作，却并不真正改善工作条件。"
+        },
+        {
+          "t": "p",
+          "x": "这项匿名调查于2026年3月至6月进行。"
+        }
+      ]
+    },
+    "games/shadowverse-wb-ai-ladder": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+          "cap": "Image Credit: 茄子"
+        },
+        {
+          "t": "p",
+          "x": "Cygames于12月6日宣布，正在就《Shadowverse: Worlds Beyond》（以下简称影之诗WB）中疑似使用AI的游戏行为进行事实核查。在该作的排位赛中，一名神秘玩家接连在多个职业的游戏内积分排名中拿下第1名，之后透露自己使用了仍在研究中的AI。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+          "cap": "12月6日17时左右的各职业积分排名截图。除最后挑战的龙族职业外，其他职业的积分已被其他玩家超过"
+        },
+        {
+          "t": "p",
+          "x": "引发热议的茄子是一名台湾玩家，据称个人从事卡牌游戏AI研究。该玩家于12月2日拿下精灵职业第1名，12月3日拿下皇家职业第1名，12月4日拿下龙族和巫师职业第1名。由于截图中光标位置完全相同等原因，外界开始怀疑其使用AI，12月5日21时左右，茄子承认使用了AI系统。"
+        },
+        {
+          "t": "p",
+          "x": "据介绍，研究使用的是“GeForce RTX 5060Ti”和一块二手“GeForce RTX 3090”。该AI并非单一模型，而是组合了多个要素，实际运行采用人与AI的混合模式。其参考了AlphaGo和国际象棋AI的结构等，为属于不完全信息博弈的卡牌游戏设计了独特的机制。原计划在挑战全部职业后作为研究项目发布，但由于引发关注，在全部7个职业中的4个拿下第1名时便提前公开。"
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+        },
+        {
+          "t": "p",
+          "x": "茄子于12月6日0时左右道歉，称隐瞒使用AI的事实继续对战既不公平也很失礼。其宣布结束排位赛挑战，并暂缓公开发布AI及模型。运营方正在就使用AI的游戏行为进行事实核查，并将根据确认的事实商讨应对措施。"
+        }
+      ]
     }
   }
 }

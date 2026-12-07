@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "science",
   "media": [
     {
-      "id": "atlas-qcd-instantons",
+      "id": "nims-hamr-active-learning",
       "type": "image",
-      "src": "pipeline/media/atlas-qcd-instantons.jpg"
+      "src": "pipeline/media/nims-hamr-active-learning.png"
     },
     {
-      "id": "nmi-multi-llm-semantic-collapse",
+      "id": "aidsa-droplet-surface-tension",
       "type": "image",
-      "src": "pipeline/media/nmi-multi-llm-semantic-collapse.png"
+      "src": "pipeline/media/aidsa-droplet-surface-tension.jpg"
     },
     {
-      "id": "eurac-europe-snow-600yr",
+      "id": "chatgpt-tone-trust-nau",
       "type": "image",
-      "src": "pipeline/media/eurac-europe-snow-600yr.jpg"
+      "src": "pipeline/media/chatgpt-tone-trust-nau.jpg"
     },
     {
-      "id": "aps-blood-plasma-ir-fingerprint",
+      "id": "pose3d-social-scene-nmi",
       "type": "image",
-      "src": "pipeline/media/aps-blood-plasma-ir-fingerprint.png"
+      "src": "pipeline/media/pose3d-social-scene-nmi.png"
     },
     {
-      "id": "vib-kuleuven-nonalcoholic-ai",
+      "id": "rheed-vision-epitaxy-sciadv",
       "type": "image",
-      "src": "pipeline/media/vib-kuleuven-nonalcoholic-ai.jpg"
+      "src": "pipeline/media/rheed-vision-epitaxy-sciadv.jpg"
     }
   ]
 }

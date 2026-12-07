@@ -15051,6 +15051,164 @@
           "x": "运行需要64bit Windows、受支持的NVIDIA GPU及驱动程序，以及OpenGL 4.3。应用本体基于MIT许可证免费提供，但AI模型和体型模型分别适用各自发布方的条款，商用前需逐一确认各模型的条款。"
         }
       ]
+    },
+    "design/minimax-m4-3d-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+        },
+        {
+          "t": "p",
+          "x": "2026年12月4日（当地时间），中国AI企业MiniMax发布了大语言模型“MiniMax M4”，它能通过代码操控 Blender、CAD、Three.js 和 Unreal Engine 5，制作3D模型、游戏乃至影像。该模型采用MoE架构，参数总量为2.74万亿（每个token激活660亿），上下文长度为100万token。"
+        },
+        {
+          "t": "p",
+          "x": "与直接从文本或图像输出3D模型的“3D生成AI”不同，它通过编写并执行驱动工具的代码，一步步搭建出形状、动画乃至渲染。"
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "在圣保罗大教堂的示例中，它用4,800行 Blender 脚本搭建出建筑；在机器狗的示例中，它在 CAD 中制作了由3,000多个零件组成的模型。据称它能使用 C++、Python 和 Blender 完整开发一款 Unreal Engine 5 游戏。"
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
+          "cap": "官方博客公布的基准测试对比"
+        },
+        {
+          "t": "p",
+          "x": "在 DesignArena（HTML）上，它的得分与 Claude Opus 5.5 几乎相同；但在 SWE-Marathon 上，它与排名前3的商用模型相差约25至30分。截至本文撰写时（2026年12月7日），模型权重尚未公开，MiniMax 表示希望在完成安全评估后的数周内公开。用户可通过 API、包月的 M Plan 以及应用 MiniMax Code 使用该模型。"
+        }
+      ]
+    },
+    "design/figurement-figaro-winter": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+        },
+        {
+          "t": "p",
+          "x": "集成式AI助手Figaro现在处理材质、颜色和相机工作更快，还能通过程序化建模和CAD操作构建几何体。多个请求可以排队在后台处理；对于AI-generated图像，用户可以就地重新运行或编辑提示词，并把一张图像的观感迁移到另一张上。"
+        },
+        {
+          "t": "p",
+          "x": "借助MCP集成，Claude或ChatGPT可以打开场景、更换材质、设置相机和灯光、进行渲染并检查结果；渲染仍基于用户的几何体、材质和灯光进行路径追踪，因此不会由生成式AI凭空编造图像。"
+        },
+        {
+          "t": "p",
+          "x": "适用于Rhino 8和9的Figurement Sync插件会把模型发送到Figurement，并为整个团队实时更新。模型也可以通过USD导入、Nvidia SimReady库、STEP导入器或压缩glTF载入。"
+        },
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
+          "cap": "从整块实木雕出、沿曲线弯折、切开露出端面纹理，每根板条都用不同的木板"
+        },
+        {
+          "t": "p",
+          "x": "新的木材和胶合板材质会推算每个部件取自哪块原料，并让木纹贯穿其中。改进后的焦散、玻璃色散和圆角面向香水瓶、眼镜和灯具；透明背景渲染现在也能让玻璃保持通透。"
+        }
+      ]
+    },
+    "design/woowahan-design-system-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "“配达民族”运营方Woowa Brothers分享了将自家设计系统与AI相连、不断改进设计与开发协作方式的经验。Figma于11月19日在Allshow TV上以“Woowa Brothers：在AI时代连接设计与开发”为主题举办了网络研讨会。"
+        },
+        {
+          "t": "p",
+          "x": "Figma对亚太地区705名开发者的调查显示，51%的韩国受访者表示在过去12个月里的所有项目中都使用了AI。47%的人认为AI工具缺乏所需的设计上下文，62%的人表示AI产出在部署前需要修改6～10次。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
+          "cap": "韩国开发者关于AI应用扩大、设计上下文与返工的回答（资料来源：Figma）"
+        },
+        {
+          "t": "p",
+          "x": "Woowa Brothers设计系统团队的交互设计师许俊和软件工程师李相哲介绍了将自研设计系统“CLAY”与AI相连、使AI能够理解并复用它的思路。他们不仅梳理了组件，还将使用原则和决策背景体系化，并以Code Connect和Figma MCP服务器为基础，减少设计与开发之间的信息断层。"
+        },
+        {
+          "t": "p",
+          "x": "演讲还介绍了反映企业自身设计标准的AI设计工具“CLAYDesign”的开发过程。这一做法利用组织积累的设计知识和共同标准，帮助准备初稿并进行审查与改进。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
+          "cap": "韩国开发者关于设计系统应用一致性的回答（资料来源：Figma）"
+        },
+        {
+          "t": "p",
+          "x": "在韩国受访者中，认为设计系统在设计工作和整个产品中得到一致应用的比例分别为69%和67%，但在AI生成的UI中仅为61%。"
+        }
+      ]
+    },
+    "design/aqueduct-material-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+        },
+        {
+          "t": "p",
+          "x": "本文介绍程序化材质工具“Aqueduct”，它可在浏览器中用节点制作PBR材质和动态VFX纹理。这是一款通过组合在GPU上运行的着色器节点来工作的节点式工具，编辑器在浏览器中运行，无需安装。它支持与Unreal Engine实时同步，也支持由Claude Code、Codex等AI智能体进行编辑。"
+        },
+        {
+          "t": "p",
+          "x": "内置节点超过70种。纹理最高可导出4K分辨率；在表达式中使用表示经过时间的变量“t”，图表就会动起来，并可导出为序列帧或精灵图。"
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
+        },
+        {
+          "t": "p",
+          "x": "使用GitHub上公开的Unreal Engine插件，在Aqueduct中编辑的材质会实时反映到Unreal Engine场景中。"
+        },
+        {
+          "t": "p",
+          "x": "连接Aqueduct的MCP服务器后，Claude Code、Codex等AI智能体即可读取和编辑图表、渲染、导出以及创建自定义节点。"
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
+          "cap": "由智能体制作的自定义节点“Stone Vein Field”，可用滑块调整纹路的宽度、方向和分叉等"
+        },
+        {
+          "t": "p",
+          "x": "许可证分为免费的Community和付费的Studio两种，年收入（或融资总额）低于20万美元的个人和企业可将Community用于商业用途。"
+        }
+      ]
+    },
+    "design/magicpath-juice1-taste": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+          "cap": "MagicPath的Juice-1，首个设计品味模型：92%的页面没有粗劣痕迹，最强竞品为67%"
+        },
+        {
+          "t": "p",
+          "x": "Juice-1是MagicPath于2026年12月4日发布的语言模型，被称为首个设计品味模型，意思是它被训练成像设计师一样推理，而不是回答各种话题的问题。给它一份简报，它就会返回完整的HTML页面，连模型自己生成的照片也包括在内。该公司称，在自家的Slop Off基准测试中，它有92%的时间生成没有AI缺陷（AI-defect-free）的页面，最强竞品为67%。"
+        },
+        {
+          "t": "p",
+          "x": "MagicPath由Pietro Schirano执掌，他曾任职于Anthropic、Brex、Uber和Facebook。使用途径有三种：研究预览版应用、API，或Claude、ChatGPT等编程智能体中的插件，这些智能体在需要视觉内容时就会调用它。Juice并非要取代日常使用的模型，而是在需要品味时充当顾问。"
+        },
+        {
+          "t": "p",
+          "x": "评审模型由MagicPath搭建，23个提示词由它挑选，结果也由它发布，因此第三方无法重跑这项测试。其他模型不生成图像，而Juice会，因此部分优势可能来源于此。模型权重没有公开。据Sulat的上手测试，API按用量计费，每个页面约$0.90。"
+        },
+        {
+          "t": "p",
+          "x": "X和SpaceXAI的设计负责人Benji Taylor只用一句话回复了发布帖：\"on our benchmark\" please be serious."
+        }
+      ]
     }
   }
 }

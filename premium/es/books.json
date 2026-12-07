@@ -13116,6 +13116,140 @@
           "x": "Según el Nordkurier, Brandstädt escribió en su carta mensual a la clientela habitual: «Alles falsch!» («¡Todo falso!»). La IA se habría basado en una publicación de Instagram (Instagram-Post) de una librería de Meersburg que sí cierra a finales de año y en un artículo sobre su aniversario. Brandstädt también desmintió los rumores en su página de Facebook (Facebook-Seite). Con éxito: la IA habría procesado esa información y ya no difunde el supuesto cierre."
         }
       ]
+    },
+    "books/apple-project-borders-scan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/project-borders-apple-accuse-d-avoir-numerise-des-livres-pour-entrainer-ses-ia-6b16cc06e0b07453403855.jpg",
+          "cap": "Créditos de la foto: Matheus Cenali CC 0"
+        },
+        {
+          "t": "p",
+          "x": "El proceso judicial iniciado en septiembre de 2025 por varios escritores estadounidenses contra Apple por el presunto uso no autorizado de sus obras adquiere una nueva dimensión. En una demanda modificada, presentada el pasado 2 de noviembre ante un tribunal federal de California, los autores describen un programa de digitalización de libros impresos denominado «Project Borders»."
+        },
+        {
+          "t": "p",
+          "x": "Según los autores, Apple habría emprendido en 2025 la obtención de nuevos datos textuales recurriendo a proveedores encargados de adquirir y digitalizar libros. Los archivos debían alimentar sus modelos fundacionales, los Apple Foundation Models (AFM). En el párrafo 89, los escritores sostienen que comprar y digitalizar ejemplares físicos resultaba más barato que obtener licencias de las editoriales. Las cifras sobre la magnitud de la operación se ocultaron en la versión pública."
+        },
+        {
+          "t": "p",
+          "x": "Los demandantes afirman también que Apple habría hecho copias adicionales, guardadas en espacios de almacenamiento centralizados, que incluirían además recursos de Internet Archive y PDF obtenidos en la web."
+        },
+        {
+          "t": "p",
+          "x": "El caso recuerda a Bartz v. Anthropic: el 23 de junio de 2025, el juez William Alsup consideró que el entrenamiento entraba en el fair use y admitió la digitalización de ejemplares comprados legalmente, pero no la biblioteca formada a partir de sitios piratas. La fase de obtención de pruebas debe concluir el 30 de abril de 2027; no se ha fijado fecha para el juicio."
+        }
+      ]
+    },
+    "books/metai-nemu-manga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-26a78cbadd822e432fe7e0ebe58da3ab-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "MetAI LLC (sede: Itabashi, Tokio) lanzará en diciembre de 2026 Nēmu, un software de creación y edición de manga. Una sola aplicación cubre desde la división en viñetas, los bocadillos, la rotulación vertical y las tramas hasta la traducción al japonés, inglés y español, la revisión del editor y la exportación de los archivos para imprenta. Toda la IA, incluida la de traducción, funciona dentro del equipo del usuario. Los originales no se envían al exterior ni se usan para entrenar IA."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-837897cb432d575bc6dfba5baa5e8fc3-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "Rotulación vertical: admite reglas kinsoku de salto de línea y ruby. Corta las líneas en puntos legibles para que «。», «、» y «ー» no queden al inicio de línea. Un mismo bocadillo contiene a la vez diálogos en japonés, inglés y español, y recompone automáticamente el japonés en vertical y el inglés y el español en horizontal. Con los traductores se pueden intercambiar archivos en CSV y XLIFF (compatibles con memoQ, Trados y OmegaT)."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-b73ac29d9a3967bd3dd26849f2aeb9da-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "Cada página tiene un estado de avance «guion gráfico → boceto → entintado → acabado → rotulación → corrección → aprobación final», y el editor puede dejar comentarios y correcciones directamente sobre las páginas. Exporta en EPUB3 (maquetación fija), CBZ, Webtoon (desplazamiento vertical) y PNG/JPG."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-1266dfe1562222ae4f6192f0fd3fe7e3-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "Tanto la IA de texto para traducción y corrección como la IA de imagen para cambiar expresiones y ángulos funcionan en el equipo del usuario. Salvo para descargar los modelos de IA, no se necesita conexión a internet ni cuenta. La versión individual cuesta 29.800 yenes a precio de lanzamiento (pago único, sin impuestos), y la prueba de implantación para editoriales cuesta 300.000 yenes por un mes."
+        }
+      ]
+    },
+    "books/boersenverein-how-to-rag": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-12/symbolbild_ki_buecher.png?h=827069f2&itok=Di3MsDsE"
+        },
+        {
+          "t": "p",
+          "x": "Cada vez más personas usan chatbots de IA (KI-Chatbots) para buscar información. Para las editoriales, esto plantea la cuestión de cómo sus contenidos verificados pueden seguir siendo visibles y útiles en esta forma de búsqueda. Una opción es la generación aumentada por recuperación (Retrieval Augmented Generation), o RAG: un chatbot recurre de forma específica a fuentes seleccionadas y las utiliza para su respuesta."
+        },
+        {
+          "t": "p",
+          "x": "El grupo de trabajo de Desarrollo de Productos Digitales de la IG Digital ha revisado su guía «How to RAG» y ha añadido un nuevo capítulo sobre el Model Context Protocol (MCP), dedicado a la conexión con entornos de IA existentes (KI-Umgebungen). Empresas, administraciones y universidades suelen querer usar contenidos editoriales en sus aplicaciones de IA ya existentes (KI-Anwendungen), en lugar de introducir un chatbot adicional."
+        },
+        {
+          "t": "p",
+          "x": "«MCP puede imaginarse como un enchufe estándar: un servicio se construye una vez para que encaje, y cualquier aplicación de IA que conozca ese enchufe puede utilizarlo», explica Michael Justus, responsable del grupo. La guía también describe los límites: si el cliente usa su propio modelo de lenguaje, la editorial solo tiene una influencia limitada en cómo se formula la respuesta."
+        },
+        {
+          "t": "p",
+          "x": "Otra novedad es una lista de verificación para empezar en la práctica: ¿qué problema debe resolver la oferta y para qué público? ¿Qué contenidos y derechos se necesitan? ¿Y cómo se pueden estimar los costes y la calidad?"
+        }
+      ]
+    },
+    "books/sne-sofia-ai-barometre": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.idboox.com/wp-content/uploads/2024/04/intelligence-artificielle-generique.jpg"
+        },
+        {
+          "t": "p",
+          "x": "En las Assises du livre et de l’édition celebradas el 1 de diciembre en la BnF, Florent Souillot, responsable de la comisión digital del SNE, presentó las conclusiones del barómetro anual 2026, elaborado conjuntamente por el sindicato, la Sofia y la SGDL. El balance general apunta a una paradoja: aunque el sector adopta estas tecnologías de forma cada vez más amplia en comparación con 2025, la desconfianza hacia ellas crece al mismo tiempo."
+        },
+        {
+          "t": "p",
+          "x": "El 72 % de los editores encuestados afirma recurrir a soluciones de IA en su actividad. Entre estos usuarios, el 83 % prefiere entornos propietarios o integrados directamente en los paquetes ofimáticos estándar. El 57 % de los profesionales consultados utiliza estas tecnologías al menos una vez por semana."
+        },
+        {
+          "t": "p",
+          "x": "El 43 % de las editoriales ya ha actualizado sus contratos de edición para incluir cláusulas específicas relacionadas con la IA. El 38 % afirma haber formalizado una carta interna dedicada a regular estos usos."
+        },
+        {
+          "t": "p",
+          "x": "El 56 % de las editoriales cree recibir manuscritos con huellas de redacción asistida por inteligencia artificial. Solo el 17 % de los editores utiliza un programa de detección, y Pangram se impone como la principal referencia del sector."
+        }
+      ]
+    },
+    "books/pangram-ceo-detector-caveat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?w=1024",
+          "cap": "Créditos de imagen: Pangram"
+        },
+        {
+          "t": "p",
+          "x": "Incluso Max Spero, CEO de Pangram, cree que es un error tratar la herramienta de detección de AI de la startup como “infalible”. “Sé que mucha gente parece pensar que Pangram es perfectamente preciso y, aunque agradezco la confianza en nosotros, creo que siempre es mejor mirar los datos”, escribió Spero en X."
+        },
+        {
+          "t": "p",
+          "x": "Afirmó que la empresa tiene “mucha confianza en que, si alguien escribe sin AI [en absoluto], este texto SÍ (WILL) recibirá una puntuación de 100% humano”, pero dijo que Pangram no siempre dará una puntuación de 100% AI a un texto totalmente AI-generated (generado por AI), y que en el “texto mixto” tiene “mucho margen de mejora”. “Lo que le pido a Twitter es que no finja que Pangram es infalible: pueden ocurrir errores”, dijo Spero."
+        },
+        {
+          "t": "p",
+          "x": "Respondía a Eric S. Raymond, que calificó Pangram de “estafa” después de que LessWrong, que pasa las publicaciones por Pangram como filtro, sugiriera que “partes” de su publicación podrían haber sido escritas por AI."
+        },
+        {
+          "t": "p",
+          "x": "Lo que está en juego crece a medida que Pangram se usa cada vez más como prueba por defecto para la escritura con AI: Substack anunció una integración este verano, y Pangram acaba de anunciar una ronda de $50 millones liderada por Andreessen Horowitz. Después de que Pangram marcara “casi” la totalidad del texto ganador del Caine Prize como AI-generated, el comité del premio revisó el proceso de escritura de Simbarashe Kundizeza y descartó que hubiera usado AI."
+        }
+      ]
     }
   }
 }

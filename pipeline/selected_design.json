@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "design",
   "items": [
     {
-      "tool": "Figma",
-      "category": "figma",
-      "accent": "#0070f3",
+      "tool": "AI Workflow",
+      "category": "workflow",
+      "accent": "#ff5a4d",
       "motif": "frame",
-      "title": "MagicPath launches Juice-1, the first design taste model",
-      "url": "https://pasqualepillitteri.it/en/news/39597/magicpath-launches-juice-1-first-design-taste-model",
-      "source": "Pasquale Pillitteri",
-      "published_iso": "2026-12-05T16:24:00Z",
-      "og_image": "https://tryjuice.ai/brand/juice-preview-half.jpg",
-      "excerpt": "MagicPath's Juice-1 (tryjuice.ai, launched by Pietro Schirano on X Dec 4) is a research-preview LLM trained to reason as a designer: it turns a brief into a finished HTML page with its own generated images and is meant to be called by other agents as a visual-taste consultant; MagicPath's 'Slop Off' test claims 92% slop-free pages vs 67%.",
-      "rationale": "New model release aimed squarely at design taste — callable by other agents as a visual-quality consultant; directly relevant to designers fighting generic AI UI."
+      "title": "Inside How GPJ Previsualizes Global Events with Runway",
+      "url": "https://runway.com/news/customers/gpj",
+      "source": "Runway",
+      "published_iso": "2026-12-07T15:52:50Z",
+      "og_image": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png",
+      "excerpt": "Experiential agency George P. Johnson's creative teams use Runway to previsualize client work, blocking out event spaces and generating renders, lighting and motion before build.",
+      "rationale": "Primary-source case study of an experiential agency using generative video for spatial previs — a concrete production workflow designers can copy; assigned to design (not movies) by the orchestrator."
     },
     {
       "tool": "KeyShot",
       "category": "render",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Ideogram for Adobe Illustrator: generate vectors and images",
-      "url": "https://ideogram.ai/features/adobe-illustrator/",
-      "source": "Ideogram",
-      "published_iso": "2026-12-04T18:02:21Z",
-      "og_image": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
-      "excerpt": "Ideogram launched an Adobe Illustrator plugin (announced on X Dec 4, listed on Adobe Exchange) that generates editable SVG vectors and images, vectorizes images and makes prompted edits without leaving Illustrator; free to install, generation uses workspace credits. Published time taken from the launch post on X (status 2128912809471648023).",
-      "rationale": "Primary-source launch: editable SVG generation and vectorization inside Illustrator — changes a vector designer's workflow tomorrow."
+      "title": "MiniMax M4 が登場！Blender や UE5 をコードで操作し3Dやゲームを作成",
+      "url": "https://cginterest.com/2026/12/07/minimax-m4/",
+      "source": "CGinterest",
+      "published_iso": "2026-12-07T20:01:11+09:00",
+      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp",
+      "excerpt": "MiniMax released M4, a large language model that drives Blender, CAD, Three.js and Unreal Engine 5 through code to build 3D models, games and video.",
+      "rationale": "New model release that operates Blender/UE5/CAD by code — a fresh agent-driven 3D creation path for designers."
     },
     {
-      "tool": "KeyShot",
-      "category": "render",
-      "accent": "#3b6bff",
-      "motif": "sphere",
-      "title": "Comfy Agent がデスクトップアプリでも利用可能に！アプリ内チャットでノードの作成",
-      "url": "https://cginterest.com/2026/12/06/comfy-agent-desktop/",
-      "source": "CGinterest",
-      "published_iso": "2026-12-06T07:27:00+09:00",
-      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch.webp",
-      "excerpt": "Comfy Org made Comfy Agent — the AI agent that builds ComfyUI workflows through in-app chat, creating and wiring nodes — available in the Comfy Desktop app for local ComfyUI (announced Dec 4 local time).",
-      "rationale": "New availability release: chat-driven node building now runs on local ComfyUI Desktop, not just cloud — a distinct release from the 11-19 Comfy Cloud custom-nodes card."
+      "tool": "Text-to-CAD",
+      "category": "cad",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "title": "Figaro AI assistant gets boost in new Figurement release",
+      "url": "https://develop3d.com/visualisation/figaro-ai-assistant-gets-boost-in-new-figurement-release/",
+      "source": "DEVELOP3D",
+      "published_iso": "2026-12-07T15:01:50+00:00",
+      "og_image": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg",
+      "excerpt": "Figurement's winter release for product-design visualisation adds live Rhino sync, wood grain tools, real caustics and see-through renders, and expands Figaro, its integrated AI assistant.",
+      "rationale": "Versioned product-design viz release from an on-whitelist outlet: expanded Figaro AI assistant plus live Rhino sync — immediately usable by industrial designers."
     },
     {
       "tool": "Design Tokens",
       "category": "tokens",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "title": "Why LLMs Ship the Same Purple Dashboard (and How to Stop It)",
-      "url": "https://dev.to/robust_true_try/why-llms-ship-the-same-purple-dashboard-and-how-to-stop-it-5bho",
-      "source": "DEV Community",
-      "published_iso": "2026-12-06T21:55:20Z",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png",
-      "excerpt": "A practical review checklist and lint rules that catch LLM-generated UI slop (default purple gradients, generic dashboards) before it reaches your branch.",
-      "rationale": "Actionable: concrete review checklist and lint rules to block AI-UI slop at the PR stage — a different angle (enforcement) from the 11-28 'give it real components' piece."
+      "title": "우아한형제들, AI로 디자인·개발 간극 좁힌다",
+      "url": "https://www.etnews.com/20261207000319",
+      "source": "전자신문",
+      "published_iso": "2026-12-07T14:15:00+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
+      "excerpt": "배달의민족 운영사 우아한형제들이 자사 디자인 시스템을 AI와 연결해 디자인·개발 협업 방식을 발전시켜 온 경험을 공개했다. AI가 기업 고유의 디자인 원칙과 맥락을 이해하도록 만드는 것이 핵심이라는 설명이다.",
+      "rationale": "Practitioner account from a major Korean product team on wiring its design system into AI so agents respect brand principles — a different company and story from the 11-13 KT KDS 2.0 card."
     },
     {
-      "tool": "AI Workflow",
-      "category": "workflow",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "title": "Textual Architecture: Designing with Words in the Age of AI",
-      "url": "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai",
-      "source": "ArchDaily",
-      "published_iso": "2026-12-05T07:30:00Z",
-      "og_image": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
-      "excerpt": "The words architects use change what AI draws: ArchDaily tests three prompts for Aires Mateus's House in Leiria, weighing precise technical language against poetic description in image generation.",
-      "rationale": "Hands-on prompt experiment from a reputable architecture outlet — technical vs poetic language for AI image generation; adds architecture to the category spread."
+      "tool": "KeyShot",
+      "category": "render",
+      "accent": "#3b6bff",
+      "motif": "sphere",
+      "title": "ブラウザで動くマテリアル作成ツール「Aqueduct」、UE同期とMCPに対応",
+      "url": "https://cginterest.com/2026/12/05/aqueduct/",
+      "source": "CGinterest",
+      "published_iso": "2026-12-05T10:54:31+09:00",
+      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp",
+      "excerpt": "Aqueduct, a browser-based node tool for procedural PBR materials and animated VFX textures, adds Unreal Engine sync and MCP support so AI agents can build materials.",
+      "rationale": "New release: MCP support lets AI agents author procedural PBR materials, plus live UE sync — actionable for 3D/material designers."
     }
   ],
   "dedup": {
     "checks": {
-      "https://pasqualepillitteri.it/en/news/39597/magicpath-launches-juice-1-first-design-taste-model": {
-        "verdict": "new",
-        "nearest": "https://kingy.ai/blog/gestalt-ai-design-benchmark/",
-        "new_action": ""
-      },
-      "https://ideogram.ai/features/adobe-illustrator/": {
+      "https://runway.com/news/customers/gpj": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://cginterest.com/2026/12/06/comfy-agent-desktop/": {
+      "https://cginterest.com/2026/12/07/minimax-m4/": {
         "verdict": "new",
-        "nearest": "https://blog.comfy.org/p/your-custom-comfyui-is-now-in-comfy",
+        "nearest": "https://cginterest.com/2026/12/05/rgb-mocap/",
         "new_action": ""
       },
-      "https://dev.to/robust_true_try/why-llms-ship-the-same-purple-dashboard-and-how-to-stop-it-5bho": {
-        "verdict": "new",
-        "nearest": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
-        "new_action": ""
-      },
-      "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai": {
+      "https://develop3d.com/visualisation/figaro-ai-assistant-gets-boost-in-new-figurement-release/": {
         "verdict": "new",
         "nearest": "",
+        "new_action": ""
+      },
+      "https://www.etnews.com/20261207000319": {
+        "verdict": "new",
+        "nearest": "https://www.inthenews.co.kr/news/article.html?no=94443",
+        "new_action": ""
+      },
+      "https://cginterest.com/2026/12/05/aqueduct/": {
+        "verdict": "new",
+        "nearest": "https://cginterest.com/2026/12/06/comfy-agent-desktop/",
         "new_action": ""
       }
     },
-    "note": "Dropped: #13 Creative Bloq Disney 'Holiday Ever After' AI-slop (assigned to movies by orchestrator). #6 madtimes TBWA 'Sans AI' anti-scraper typeface — books carded the anti-AI-scraper font story 2026-08-14 (arstechnica 'new-font-turns-ordinary-webpages-into-nonsense-for-ai-scrapers'); same concept/likely same product, madtimes is a late roundup -> treated as duplicate. #4/#5 TestingCatalog Google Flow Agent / Wan 4.0 'Black Falcon' — unconfirmed leaks. #11 Sulat DESIGN.md — follow-up on DESIGN.md carded 4x, no new release. #8 dev.to 'Giving your coding agent a design system' — same theme as 11-28 behavio1 and 11-20 Supernova AGENTS.md cards (evergreen rehash). #10 dev.to Nano Banana sweater — personal anecdote, outlet already used. #12 Verge Odyssey podcast — robotics/world-model interview, off-topic for design. Ideogram's last card (10-27 SVG model) is outside the 30-day digest; the Illustrator plugin is a new release. Cross-section: published_urls.json is too large to exact-grep with Read-only tools; orchestrator archive scan should confirm Juice-1 / Ideogram Illustrator / Comfy Agent / ArchDaily are absent from other sections."
+    "note": "Per orchestrator brief: dropped #3 Alibaba HappyWan (movies only), #4 Google Pomelli (marketing only), #13 Verge AI paranoia (movies only), #14 Coca-Cola AI Christmas ad (follows marketing 11-20). Deprioritized #10 DEV VISUAL_DIFF (second-hand tutorial, close to 11-20 AGENTS.md / 11-30 screenshot-inspector cards) and #11 Builder.io Grok Build roundup (second-hand recap; Cursor voice chat already carded 11-09). Not chosen on score: #6 NeDO cloth sim (research, would be 3rd CGinterest), #9 KIDP/KIPI image design search (MoU to develop, not a release), #12 UX Collective essay (opinion). MiniMax M4 history_match (RGB MoCap 12-06) is a different product — same outlet only. Outlets: Runway, CGinterest x2, DEVELOP3D, 전자신문 (4 outlets); categories workflow/render x2/cad/tokens. published_urls.json too large to exact-grep with Read-only tools; relied on the orchestrator's archive.json cross-section scan."
   }
 }

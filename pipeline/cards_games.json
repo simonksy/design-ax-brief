@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "games",
   "cards": [
     {
-      "id": "shadowverse-wb-ai-ladder",
-      "source_lang": "ja",
+      "id": "epic-sweeney-allin-ai",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "섀도버스 정상 잇달아\n오른 개발 중 AI",
-      "body": "개발 중 AI 유저가 섀도버스 WB 정상에 오르자 Cygames가 대응을 검토한다.",
-      "mini_headline": "섀도버스 정상에 개발 중 AI",
+      "headline": "Tim Sweeney\n\"Epic은 AI 올인\"",
+      "body": "Epic CEO Tim Sweeney는 Fortnite 논란에 AI 올인을 밝혔다.",
+      "mini_headline": "Sweeney \"Epic은 AI 올인\"",
       "tool": "Games",
-      "source": "AUTOMATON",
-      "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -19,395 +19,335 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-            "cap": "Image Credit: 茄子"
+            "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
           },
           {
             "t": "p",
-            "x": "Cygames는 12월 6일 『Shadowverse: Worlds Beyond(섀도버스 월즈 비욘드, 이하 섀도버스 WB)』에서 AI를 쓴 것으로 알려진 플레이를 두고 사실 확인에 나섰다고 발표했다. 랭크 매치에서 정체불명의 플레이어가 여러 클래스 레이팅 1위를 잇달아 차지했는데, 이 플레이어는 뒤늦게 연구 중인 AI를 썼다고 털어놨다."
-          },
-          {
-            "t": "img",
-            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-            "cap": "12월 6일 17시께 클래스별 레이팅 화면. 마지막으로 도전한 드래곤 클래스를 빼면 다른 플레이어가 레이팅을 앞섰다"
+            "x": "Epic Games 대표 Tim Sweeney가 회사는 \"AI에 올인하고 있다\"고 밝혔다. Fortnite의 AI 사용 의혹이 주말 사이 거세지자 내놓은 답이다."
           },
           {
             "t": "p",
-            "x": "화제의 주인공 茄子 씨는 카드게임 AI를 개인적으로 연구한다는 대만인 플레이어다. 12월 2일 엘프, 12월 3일 로열, 12월 4일 드래곤과 위치 클래스에서 차례로 1위에 올랐다. 스크린숏마다 커서 위치가 똑같다는 점 등을 들어 AI 사용 의혹이 나왔고, 茄子 씨는 12월 5일 21시께 AI 시스템을 쓴다고 인정했다."
+            "x": "Fortnite Infinite가 출시되자 플레이어들 사이에서는 캐릭터 디자인과 새 맵 Barrier Bay 등에 AI가 쓰였을지 모른다는 우려가 퍼졌다. Fortnite가 예전에, 또 지금 AI를 어떻게 써 왔는지는 분명치 않다."
           },
           {
             "t": "p",
-            "x": "연구에는 「GeForce RTX 5060Ti」와 중고 「GeForce RTX 3090」을 쓴다고 한다. AI는 단일 모델이 아니라 여러 요소를 엮은 것이고, 실제로는 사람과 AI가 함께 돌리는 하이브리드 방식이다. AlphaGo와 체스 AI의 구조 등을 참고해 불완전 정보 게임인 카드게임에 맞는 구조를 직접 설계했다. 원래는 모든 클래스 도전을 마친 뒤 연구 프로젝트로 발표할 생각이었지만, 관심이 쏠리자 전체 7개 클래스 중 4개에서 1위를 차지한 시점에 공개했다."
-          },
-          {
-            "t": "img",
-            "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+            "x": "Sweeney는 X에서 팬 계정 @FNBRunderground에 답글을 달아 Epic이 AI를 두고 망설인다는 소문을 일축했다. \"최근 몇 달 동안 여러 번 말했듯 Epic은 AI에 올인하고 있다. AI로 더 좋고 빠르게 만들 수 있는 것이라면 무엇이든 그렇게 할 것이다.\""
           },
           {
             "t": "p",
-            "x": "茄子 씨는 12월 6일 0시께 AI 사용을 숨기고 대전을 이어간 것은 불공정하고 무례했다며 사과했다. 랭크 매치 도전은 여기서 끝내고, AI와 모델의 공개 배포도 보류한다. 운영 사무국은 AI를 쓴 플레이의 사실관계를 확인하는 중이며, 결과를 보고 대응을 협의할 방침이다."
+            "x": "@FNBRunderground의 답은 이랬다. \"이런 스킨이 당신 회사가 AI 도구 없이 디자인한 어떤 것보다 낫다고 생각하는 사람은 찾기 어려울 것이다!\""
+          },
+          {
+            "t": "p",
+            "x": "반발은 Fortnite 사상 최대의 주말 바로 뒤에 터졌다. Out of Time 이벤트에 1900만 명 넘는 플레이어가 몰려 동시 접속자 수가 역대 최고를 찍었다. Sweeney는 앞서 10월 Valve와 Steam의 AI 콘텐츠 공개 표시를 \"정치적 행위\"라고 부른 바 있다."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "シャドバ首位に次々と\n開発中AIの利用者",
-          "body": "開発中のカードゲームAIを使う者がシャドバWBで首位に立ち、Cygamesは対応を検討中だ。",
-          "mini_headline": "シャドバ首位に開発中AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-                "cap": "Image Credit: 茄子"
-              },
-              {
-                "t": "p",
-                "x": "Cygamesは12月6日、『Shadowverse: Worlds Beyond（シャドウバース ワールズビヨンド、以下シャドバWB）』のAIを用いたとされるゲームプレイについて、事実確認をおこなっていると発表した。同作ではランクマッチにて、謎のプレイヤーが複数クラスのゲーム内レーティングにて次々に1位を獲得し、後に研究中のAIを使ったと明かしている。"
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-                "cap": "12月6日17時ごろのクラス別レーティングの画像、最後に挑戦がおこなわれたドラゴンクラス以外では、ほかのプレイヤーがレートを抜いている"
-              },
-              {
-                "t": "p",
-                "x": "話題となっている茄子氏は、個人でカードゲームのAIを研究しているという台湾人のプレイヤーだ。12月2日にエルフクラス、12月3日にロイヤルクラス、12月4日にドラゴンクラスおよびウィッチクラスにて1位を獲得。スクリーンショットのカーソル位置が完全に同じである点などからAI利用疑惑が浮上し、12月5日21時頃に茄子氏がAIシステムを使っていると認めた。"
-              },
-              {
-                "t": "p",
-                "x": "研究は「GeForce RTX 5060Ti」と中古の「GeForce RTX 3090」でおこなっているという。AIは単一のモデルではなく複数の要素を組み合わせ、実際の運用は人間とAIのハイブリッド。AlphaGoやチェスのAIの構造などを参考に、不完全情報ゲームであるカードゲーム用に独自の仕組みを設計した。全クラスでの挑戦後に研究プロジェクトとして発表する予定だったが、注目が集まったため全7クラス中4クラスで1位を獲得したタイミングでの公表となった。"
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
-              },
-              {
-                "t": "p",
-                "x": "同氏は12月6日0時頃、AIを使っていることを伏せて対戦を続けたことが不公平で失礼だったと謝罪。ランクマッチでの挑戦を終了し、AIやモデルの公開配布も見合わせると発表した。運営事務局はAIを用いたゲームプレイについて事実確認をおこなっており、確認された事実を踏まえて対応について協議をおこなっていくという。"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "In-development AI user takes\ntop Shadowverse WB spots",
-          "body": "A player using an in-development card game AI reached the top in Shadowverse WB, and Cygames is weighing a response.",
-          "mini_headline": "In-development AI tops Shadowverse",
+          "headline": "Tim Sweeney says Epic is\nall in on AI for Fortnite",
+          "body": "Epic CEO Tim Sweeney said the studio is all in on AI as player accusations over its use in Fortnite intensified.",
+          "mini_headline": "Sweeney: Epic is all in on AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-                "cap": "Image Credit: 茄子"
+                "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
               },
               {
                 "t": "p",
-                "x": "On December 6, Cygames announced that it is checking the facts regarding gameplay that allegedly used AI in Shadowverse: Worlds Beyond (hereafter Shadowverse WB). In the game's ranked matches, a mysterious player took 1st place in the in-game ratings of multiple classes one after another, and later revealed that an AI still under research had been used."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-                "cap": "Class ratings as of around 17:00 on December 6. In every class except Dragon, where the last attempt was made, other players have since overtaken the rating"
+                "x": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend."
               },
               {
                 "t": "p",
-                "x": "茄子, the player at the center of the discussion, is a Taiwanese player who says they research card game AI independently. They took 1st place in the Elf class on December 2, the Royal class on December 3, and the Dragon and Witch classes on December 4. Suspicions of AI use arose from points such as the cursor sitting in exactly the same position in screenshots, and at around 21:00 on December 5, 茄子 admitted to using an AI system."
+                "x": "As Fortnite Infinite launched, players shared concerns about how AI may have been used to create character designs, the new Barrier Bay map, and more. How AI may have been used in Fortnite's past or present is unclear."
               },
               {
                 "t": "p",
-                "x": "The research is said to run on a \"GeForce RTX 5060Ti\" and a used \"GeForce RTX 3090.\" The AI is not a single model but combines multiple components, and in actual operation it is a human-AI hybrid. Drawing on the architecture of AlphaGo and chess AI, among others, the player designed an original system for card games, which are imperfect-information games. The plan was to present it as a research project after challenging every class, but because it drew attention, the disclosure came once 1st place had been reached in 4 of all 7 classes."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+                "x": "Replying to fan account @FNBRunderground on X, Sweeney refuted rumors of Epic second-guessing AI: \"Epic is all in on AI, as we’ve said many times in recent months. Anything we can make better and faster with AI, we’ll do it.\""
               },
               {
                 "t": "p",
-                "x": "At around 0:00 on December 6, the player apologized, saying it had been unfair and rude to keep playing matches while hiding the use of AI. The player announced an end to the ranked match challenge and said public distribution of the AI and models would be withheld. The operations office is checking the facts about gameplay using AI and will discuss a response based on the confirmed facts."
+                "x": "@FNBRunderground replied: \"I think you'd be hard-pressed to find anyone who thinks skins like these are better than anything your company designed without AI tools!\""
+              },
+              {
+                "t": "p",
+                "x": "The backlash comes straight off Fortnite's biggest weekend ever: more than 19 million players gathered for its Out of Time event, its biggest concurrent user peak. Sweeney said in October that Valve and Steam's AI content disclosure is a \"political act.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "섀도버스 정상 잇달아\n오른 개발 중 AI",
-          "body": "개발 중 AI 유저가 섀도버스 WB 정상에 오르자 Cygames가 대응을 검토한다.",
-          "mini_headline": "섀도버스 정상에 개발 중 AI",
+          "headline": "Tim Sweeney\n\"Epic은 AI 올인\"",
+          "body": "Epic CEO Tim Sweeney는 Fortnite 논란에 AI 올인을 밝혔다.",
+          "mini_headline": "Sweeney \"Epic은 AI 올인\"",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-                "cap": "Image Credit: 茄子"
+                "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
               },
               {
                 "t": "p",
-                "x": "Cygames는 12월 6일 『Shadowverse: Worlds Beyond(섀도버스 월즈 비욘드, 이하 섀도버스 WB)』에서 AI를 쓴 것으로 알려진 플레이를 두고 사실 확인에 나섰다고 발표했다. 랭크 매치에서 정체불명의 플레이어가 여러 클래스 레이팅 1위를 잇달아 차지했는데, 이 플레이어는 뒤늦게 연구 중인 AI를 썼다고 털어놨다."
+                "x": "Epic Games 대표 Tim Sweeney가 회사는 \"AI에 올인하고 있다\"고 밝혔다. Fortnite의 AI 사용 의혹이 주말 사이 거세지자 내놓은 답이다."
               },
+              {
+                "t": "p",
+                "x": "Fortnite Infinite가 출시되자 플레이어들 사이에서는 캐릭터 디자인과 새 맵 Barrier Bay 등에 AI가 쓰였을지 모른다는 우려가 퍼졌다. Fortnite가 예전에, 또 지금 AI를 어떻게 써 왔는지는 분명치 않다."
+              },
+              {
+                "t": "p",
+                "x": "Sweeney는 X에서 팬 계정 @FNBRunderground에 답글을 달아 Epic이 AI를 두고 망설인다는 소문을 일축했다. \"최근 몇 달 동안 여러 번 말했듯 Epic은 AI에 올인하고 있다. AI로 더 좋고 빠르게 만들 수 있는 것이라면 무엇이든 그렇게 할 것이다.\""
+              },
+              {
+                "t": "p",
+                "x": "@FNBRunderground의 답은 이랬다. \"이런 스킨이 당신 회사가 AI 도구 없이 디자인한 어떤 것보다 낫다고 생각하는 사람은 찾기 어려울 것이다!\""
+              },
+              {
+                "t": "p",
+                "x": "반발은 Fortnite 사상 최대의 주말 바로 뒤에 터졌다. Out of Time 이벤트에 1900만 명 넘는 플레이어가 몰려 동시 접속자 수가 역대 최고를 찍었다. Sweeney는 앞서 10월 Valve와 Steam의 AI 콘텐츠 공개 표시를 \"정치적 행위\"라고 부른 바 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Tim Sweeney\n「EpicはAIに全力」",
+          "body": "Epic CEO Tim SweeneyはFortnite批判の中、AIに全力だと述べた。",
+          "mini_headline": "Sweeney「EpicはAIに全力」",
+          "full": {
+            "mode": "summary",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-                "cap": "12월 6일 17시께 클래스별 레이팅 화면. 마지막으로 도전한 드래곤 클래스를 빼면 다른 플레이어가 레이팅을 앞섰다"
+                "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
               },
               {
                 "t": "p",
-                "x": "화제의 주인공 茄子 씨는 카드게임 AI를 개인적으로 연구한다는 대만인 플레이어다. 12월 2일 엘프, 12월 3일 로열, 12월 4일 드래곤과 위치 클래스에서 차례로 1위에 올랐다. 스크린숏마다 커서 위치가 똑같다는 점 등을 들어 AI 사용 의혹이 나왔고, 茄子 씨는 12월 5일 21시께 AI 시스템을 쓴다고 인정했다."
+                "x": "Epic Gamesを率いるTim Sweeney氏は、FortniteでのAI使用をめぐる疑惑が週末にかけて強まったことを受け、同社は「AIに全力を注いでいる」と述べた。"
               },
               {
                 "t": "p",
-                "x": "연구에는 「GeForce RTX 5060Ti」와 중고 「GeForce RTX 3090」을 쓴다고 한다. AI는 단일 모델이 아니라 여러 요소를 엮은 것이고, 실제로는 사람과 AI가 함께 돌리는 하이브리드 방식이다. AlphaGo와 체스 AI의 구조 등을 참고해 불완전 정보 게임인 카드게임에 맞는 구조를 직접 설계했다. 원래는 모든 클래스 도전을 마친 뒤 연구 프로젝트로 발표할 생각이었지만, 관심이 쏠리자 전체 7개 클래스 중 4개에서 1위를 차지한 시점에 공개했다."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+                "x": "Fortnite Infiniteの配信開始とともに、プレイヤーからはキャラクターデザインや新マップBarrier BayなどにAIが使われた可能性を懸念する声が上がった。Fortniteの過去や現在の制作でAIがどう使われたのかは明らかではない。"
               },
               {
                 "t": "p",
-                "x": "茄子 씨는 12월 6일 0시께 AI 사용을 숨기고 대전을 이어간 것은 불공정하고 무례했다며 사과했다. 랭크 매치 도전은 여기서 끝내고, AI와 모델의 공개 배포도 보류한다. 운영 사무국은 AI를 쓴 플레이의 사실관계를 확인하는 중이며, 결과를 보고 대응을 협의할 방침이다."
+                "x": "Sweeney氏はX上でファンアカウント@FNBRundergroundに返信し、EpicがAIを見直しているといううわさを否定した。「ここ数か月何度も言ってきたとおり、EpicはAIに全力だ。AIでより良く、より速く作れるものは何でもそうする」"
+              },
+              {
+                "t": "p",
+                "x": "@FNBRundergroundはこう返した。「こうしたスキンが、御社がAIツールなしでデザインしたどんなものより優れていると考える人は、まず見つからないだろう！」"
+              },
+              {
+                "t": "p",
+                "x": "今回の反発は、Fortnite史上最大の週末の直後に起きた。Out of Timeイベントには1900万人以上のプレイヤーが集まり、同時接続数の過去最高を記録した。Sweeney氏は10月、ValveとSteamのAIコンテンツ開示を「政治的行為」だと語っている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "接连登顶影之诗的\n是开发中AI使用者",
-          "body": "一名使用开发中卡牌游戏AI的玩家登顶影之诗WB，Cygames正在研究应对措施。",
-          "mini_headline": "开发中AI登顶影之诗",
+          "headline": "Tim Sweeney：\nEpic全力押注AI",
+          "body": "Epic CEO Tim Sweeney在Fortnite玩家质疑中表示全力押注AI。",
+          "mini_headline": "Sweeney：Epic全力押注AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-                "cap": "Image Credit: 茄子"
+                "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
               },
               {
                 "t": "p",
-                "x": "Cygames于12月6日宣布，正在就《Shadowverse: Worlds Beyond》（以下简称影之诗WB）中疑似使用AI的游戏行为进行事实核查。在该作的排位赛中，一名神秘玩家接连在多个职业的游戏内积分排名中拿下第1名，之后透露自己使用了仍在研究中的AI。"
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-                "cap": "12月6日17时左右的各职业积分排名截图。除最后挑战的龙族职业外，其他职业的积分已被其他玩家超过"
+                "x": "围绕Fortnite使用AI的指责在周末持续升温后，Epic Games掌门人Tim Sweeney表示，公司“全力押注AI”。"
               },
               {
                 "t": "p",
-                "x": "引发热议的茄子是一名台湾玩家，据称个人从事卡牌游戏AI研究。该玩家于12月2日拿下精灵职业第1名，12月3日拿下皇家职业第1名，12月4日拿下龙族和巫师职业第1名。由于截图中光标位置完全相同等原因，外界开始怀疑其使用AI，12月5日21时左右，茄子承认使用了AI系统。"
+                "x": "随着Fortnite Infinite上线，玩家们担心AI可能被用于制作角色设计、新地图Barrier Bay等内容。AI在Fortnite过去或现在的开发中如何被使用，目前尚不清楚。"
               },
               {
                 "t": "p",
-                "x": "据介绍，研究使用的是“GeForce RTX 5060Ti”和一块二手“GeForce RTX 3090”。该AI并非单一模型，而是组合了多个要素，实际运行采用人与AI的混合模式。其参考了AlphaGo和国际象棋AI的结构等，为属于不完全信息博弈的卡牌游戏设计了独特的机制。原计划在挑战全部职业后作为研究项目发布，但由于引发关注，在全部7个职业中的4个拿下第1名时便提前公开。"
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+                "x": "Sweeney在X上回复粉丝账号@FNBRunderground，驳斥了Epic对AI产生动摇的传言：“正如我们近几个月多次表示的，Epic全力押注AI。凡是能用AI做得更好更快的，我们都会去做。”"
               },
               {
                 "t": "p",
-                "x": "茄子于12月6日0时左右道歉，称隐瞒使用AI的事实继续对战既不公平也很失礼。其宣布结束排位赛挑战，并暂缓公开发布AI及模型。运营方正在就使用AI的游戏行为进行事实核查，并将根据确认的事实商讨应对措施。"
+                "x": "@FNBRunderground回复称：“我想很难找到有人认为这样的皮肤比贵公司不用AI工具设计的任何作品更好！”"
+              },
+              {
+                "t": "p",
+                "x": "这波反弹紧随Fortnite史上最盛大的周末而来：超过1900万名玩家参与了Out of Time活动，创下其同时在线人数峰值纪录。Sweeney曾在10月称，Valve和Steam的AI内容披露是一种“政治行为”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Usuario de IA en desarrollo\nlidera Shadowverse WB",
-          "body": "Un jugador con una IA de cartas en desarrollo llegó a la cima de Shadowverse WB y Cygames estudia su respuesta.",
-          "mini_headline": "IA en desarrollo lidera Shadowverse",
+          "headline": "Tim Sweeney: Epic apuesta todo\na la IA en Fortnite",
+          "body": "El CEO de Epic, Tim Sweeney, dijo que el estudio apuesta todo por la IA pese a crecientes críticas en Fortnite.",
+          "mini_headline": "Sweeney: Epic apuesta todo a la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-                "cap": "Image Credit: 茄子"
+                "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
               },
               {
                 "t": "p",
-                "x": "Cygames anunció el 6 de diciembre que está verificando los hechos sobre partidas de Shadowverse: Worlds Beyond (en adelante, Shadowverse WB) en las que supuestamente se usó IA. En las partidas clasificatorias del juego, un jugador misterioso obtuvo uno tras otro el 1.er puesto en la clasificación de varias clases, y después reveló que había usado una IA en fase de investigación."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-                "cap": "Clasificaciones por clase hacia las 17:00 del 6 de diciembre; salvo en la clase Dragón, la última en la que se hizo el intento, otros jugadores ya han superado su puntuación"
+                "x": "El jefe de Epic Games, Tim Sweeney, afirmó que la desarrolladora \"apuesta todo por la IA\" después de que las acusaciones sobre su uso en Fortnite se intensificaran durante el fin de semana."
               },
               {
                 "t": "p",
-                "x": "茄子, el jugador del que todos hablan, es un taiwanés que dice investigar por su cuenta la IA para juegos de cartas. Obtuvo el 1.er puesto con la clase Elfo el 2 de diciembre, con la clase Realeza el 3 de diciembre y con las clases Dragón y Bruja el 4 de diciembre. Surgieron sospechas de uso de IA por detalles como que la posición del cursor era idéntica en las capturas de pantalla, y hacia las 21:00 del 5 de diciembre 茄子 admitió que usaba un sistema de IA."
+                "x": "Con el lanzamiento de Fortnite Infinite, los jugadores expresaron su preocupación por el posible uso de IA en el diseño de personajes, el nuevo mapa Barrier Bay y otros elementos. No está claro cómo pudo haberse usado la IA en el pasado o el presente de Fortnite."
               },
               {
                 "t": "p",
-                "x": "La investigación se realiza con una \"GeForce RTX 5060Ti\" y una \"GeForce RTX 3090\" de segunda mano. La IA no es un modelo único, sino que combina varios elementos, y en la práctica funciona como un híbrido entre humano e IA. Tomando como referencia la estructura de AlphaGo y de la IA de ajedrez, entre otras, diseñó un sistema propio para los juegos de cartas, que son juegos de información imperfecta. Tenía previsto presentarlo como proyecto de investigación tras intentarlo con todas las clases, pero, al atraer la atención, lo hizo público cuando había logrado el 1.er puesto en 4 de las 7 clases."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+                "x": "En respuesta a la cuenta de fans @FNBRunderground en X, Sweeney desmintió los rumores de que Epic estuviera replanteándose la IA: \"Epic apuesta todo por la IA, como hemos dicho muchas veces en los últimos meses. Todo lo que podamos hacer mejor y más rápido con IA, lo haremos\"."
               },
               {
                 "t": "p",
-                "x": "Hacia las 0:00 del 6 de diciembre, el jugador pidió disculpas por haber seguido jugando partidas sin revelar que usaba IA, algo que calificó de injusto y descortés. Anunció que pone fin a su intento en las partidas clasificatorias y que también renuncia a distribuir públicamente la IA y los modelos. La oficina de operaciones está verificando los hechos sobre las partidas con IA y debatirá su respuesta a partir de los hechos confirmados."
+                "x": "@FNBRunderground respondió: \"¡Creo que costaría encontrar a alguien que piense que skins como estas son mejores que cualquier cosa que su empresa diseñó sin herramientas de IA!\""
+              },
+              {
+                "t": "p",
+                "x": "La reacción llega justo después del mayor fin de semana de la historia de Fortnite: más de 19 millones de jugadores se reunieron en su evento Out of Time, su mayor pico de usuarios simultáneos. En octubre, Sweeney dijo que la divulgación de contenido de IA de Valve y Steam es un \"acto político\"."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "In-development AI user takes\ntop Shadowverse WB spots",
-          "body": "A player using an in-development card game AI reached the top in Shadowverse WB, and Cygames is weighing a response.",
-          "mini_headline": "In-development AI tops Shadowverse",
+        "ko": {
+          "headline": "Tim Sweeney\n\"Epic은 AI 올인\"",
+          "body": "Epic CEO Tim Sweeney는 Fortnite 논란에 AI 올인을 밝혔다.",
+          "mini_headline": "Sweeney \"Epic은 AI 올인\"",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-                "cap": "Image Credit: 茄子"
+                "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
               },
               {
                 "t": "p",
-                "x": "On December 6, Cygames announced that it is checking the facts regarding gameplay that allegedly used AI in Shadowverse: Worlds Beyond (hereafter Shadowverse WB). In the game's ranked matches, a mysterious player took 1st place in the in-game ratings of multiple classes one after another, and later revealed that an AI still under research had been used."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-                "cap": "Class ratings as of around 17:00 on December 6. In every class except Dragon, where the last attempt was made, other players have since overtaken the rating"
+                "x": "Epic Games 대표 Tim Sweeney는 주말 사이 Fortnite의 AI 사용을 둘러싼 의혹이 거세지자 회사가 \"AI에 올인하고 있다\"고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "茄子, the player at the center of the discussion, is a Taiwanese player who says they research card game AI independently. They took 1st place in the Elf class on December 2, the Royal class on December 3, and the Dragon and Witch classes on December 4. Suspicions of AI use arose from points such as the cursor sitting in exactly the same position in screenshots, and at around 21:00 on December 5, 茄子 admitted to using an AI system."
+                "x": "Fortnite Infinite 출시와 함께 플레이어들은 캐릭터 디자인과 새 맵 Barrier Bay 등을 만드는 데 AI가 쓰였을 수 있다는 우려를 공유했다. Fortnite의 과거나 현재 작업에 AI가 어떻게 쓰였는지는 분명하지 않다."
               },
               {
                 "t": "p",
-                "x": "The research is said to run on a \"GeForce RTX 5060Ti\" and a used \"GeForce RTX 3090.\" The AI is not a single model but combines multiple components, and in actual operation it is a human-AI hybrid. Drawing on the architecture of AlphaGo and chess AI, among others, the player designed an original system for card games, which are imperfect-information games. The plan was to present it as a research project after challenging every class, but because it drew attention, the disclosure came once 1st place had been reached in 4 of all 7 classes."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+                "x": "Sweeney는 X에서 팬 계정 @FNBRunderground에 답하며 Epic이 AI를 두고 망설인다는 소문을 반박했다. \"최근 몇 달 동안 여러 번 말했듯 Epic은 AI에 올인하고 있다. AI로 더 좋고 빠르게 만들 수 있는 것이라면 무엇이든 그렇게 할 것이다.\""
               },
               {
                 "t": "p",
-                "x": "At around 0:00 on December 6, the player apologized, saying it had been unfair and rude to keep playing matches while hiding the use of AI. The player announced an end to the ranked match challenge and said public distribution of the AI and models would be withheld. The operations office is checking the facts about gameplay using AI and will discuss a response based on the confirmed facts."
+                "x": "@FNBRunderground는 이렇게 답했다. \"이런 스킨이 당신 회사가 AI 도구 없이 디자인한 어떤 것보다 낫다고 생각하는 사람은 찾기 어려울 것이다!\""
+              },
+              {
+                "t": "p",
+                "x": "이번 반발은 Fortnite 사상 최대 주말 직후에 나왔다. Out of Time 이벤트에 1900만 명이 넘는 플레이어가 모여 역대 최대 동시 접속자 수를 기록했다. Sweeney는 10월 Valve와 Steam의 AI 콘텐츠 공개 표시를 \"정치적 행위\"라고 말한 바 있다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "섀도버스 정상에 잇달아\n개발 중 AI 이용자",
-          "body": "개발 중 AI 유저가 섀도버스 WB 정상에 서자 Cygames가 대응을 검토한다.",
-          "mini_headline": "섀도버스 정상에 개발 중 AI",
+        "ja": {
+          "headline": "Tim Sweeney\n「EpicはAIに全力」",
+          "body": "Epic CEO Tim SweeneyはFortnite批判の中、AIに全力だと述べた。",
+          "mini_headline": "Sweeney「EpicはAIに全力」",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-                "cap": "Image Credit: 茄子"
+                "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
               },
               {
                 "t": "p",
-                "x": "Cygames는 12월 6일 『Shadowverse: Worlds Beyond(섀도버스 월즈 비욘드, 이하 섀도버스 WB)』에서 AI를 쓴 것으로 알려진 게임 플레이에 대해 사실 확인을 진행하고 있다고 발표했다. 이 게임의 랭크 매치에서는 정체불명의 플레이어가 여러 클래스의 게임 내 레이팅 1위를 잇달아 차지했고, 이후 연구 중인 AI를 썼다고 밝혔다."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-                "cap": "12월 6일 17시께 클래스별 레이팅 화면. 마지막으로 도전한 드래곤 클래스를 빼면 다른 플레이어가 레이팅을 앞질렀다"
+                "x": "Epic Gamesを率いるTim Sweeney氏は、FortniteでのAI使用をめぐる疑惑が週末にかけて強まったことを受け、同社は「AIに全力を注いでいる」と述べた。"
               },
               {
                 "t": "p",
-                "x": "화제의 주인공 茄子 씨는 개인적으로 카드게임 AI를 연구한다는 대만인 플레이어다. 12월 2일 엘프 클래스, 12월 3일 로열 클래스, 12월 4일 드래곤 클래스와 위치 클래스에서 1위를 차지했다. 스크린숏의 커서 위치가 완전히 같다는 점 등에서 AI 사용 의혹이 불거졌고, 12월 5일 21시께 茄子 씨가 AI 시스템을 쓰고 있다고 인정했다."
+                "x": "Fortnite Infiniteの配信開始とともに、プレイヤーからはキャラクターデザインや新マップBarrier BayなどにAIが使われた可能性を懸念する声が上がった。Fortniteの過去や現在の制作でAIがどう使われたのかは明らかではない。"
               },
               {
                 "t": "p",
-                "x": "연구에는 「GeForce RTX 5060Ti」와 중고 「GeForce RTX 3090」을 쓴다고 한다. AI는 단일 모델이 아니라 여러 요소를 조합했고, 실제 운용은 사람과 AI의 하이브리드다. AlphaGo와 체스 AI의 구조 등을 참고해 불완전 정보 게임인 카드게임에 맞는 독자적인 구조를 설계했다. 모든 클래스 도전을 마친 뒤 연구 프로젝트로 발표할 계획이었지만, 관심이 쏠리면서 전체 7개 클래스 중 4개 클래스에서 1위를 차지한 시점에 공개하게 됐다."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+                "x": "Sweeney氏はX上でファンアカウント@FNBRundergroundに返信し、EpicがAIを見直しているといううわさを否定した。「ここ数か月何度も言ってきたとおり、EpicはAIに全力だ。AIでより良く、より速く作れるものは何でもそうする」"
               },
               {
                 "t": "p",
-                "x": "茄子 씨는 12월 6일 0시께 AI 사용을 숨긴 채 대전을 이어간 것은 불공정하고 무례했다며 사과했다. 랭크 매치 도전을 끝내고 AI와 모델의 공개 배포도 보류한다고 밝혔다. 운영 사무국은 AI를 쓴 게임 플레이에 대해 사실 확인을 진행하고 있으며, 확인된 사실을 바탕으로 대응을 협의해 나갈 방침이다."
+                "x": "@FNBRundergroundはこう返した。「こうしたスキンが、御社がAIツールなしでデザインしたどんなものより優れていると考える人は、まず見つからないだろう！」"
+              },
+              {
+                "t": "p",
+                "x": "今回の反発は、Fortnite史上最大の週末の直後に起きた。Out of Timeイベントには1900万人以上のプレイヤーが集まり、同時接続数の過去最高を記録した。Sweeney氏は10月、ValveとSteamのAIコンテンツ開示を「政治的行為」だと語っている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "接连登顶影之诗的\n是开发中AI使用者",
-          "body": "一名使用开发中卡牌游戏AI的玩家登顶影之诗WB，Cygames正在研究应对措施。",
-          "mini_headline": "开发中AI登顶影之诗",
+          "headline": "Tim Sweeney：\nEpic全力押注AI",
+          "body": "Epic CEO Tim Sweeney在Fortnite玩家质疑中表示全力押注AI。",
+          "mini_headline": "Sweeney：Epic全力押注AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-                "cap": "Image Credit: 茄子"
+                "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
               },
               {
                 "t": "p",
-                "x": "Cygames于12月6日宣布，正在就《Shadowverse: Worlds Beyond》（以下简称影之诗WB）中疑似使用AI的游戏行为进行事实核查。在该作的排位赛中，一名神秘玩家接连在多个职业的游戏内积分排名中拿下第1名，之后透露自己使用了仍在研究中的AI。"
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-                "cap": "12月6日17时左右的各职业积分排名截图。除最后挑战的龙族职业外，其他职业的积分已被其他玩家超过"
+                "x": "围绕Fortnite使用AI的指责在周末持续升温后，Epic Games掌门人Tim Sweeney表示，公司“全力押注AI”。"
               },
               {
                 "t": "p",
-                "x": "引发热议的茄子是一名台湾玩家，据称个人从事卡牌游戏AI研究。该玩家于12月2日拿下精灵职业第1名，12月3日拿下皇家职业第1名，12月4日拿下龙族和巫师职业第1名。由于截图中光标位置完全相同等原因，外界开始怀疑其使用AI，12月5日21时左右，茄子承认使用了AI系统。"
+                "x": "随着Fortnite Infinite上线，玩家们担心AI可能被用于制作角色设计、新地图Barrier Bay等内容。AI在Fortnite过去或现在的开发中如何被使用，目前尚不清楚。"
               },
               {
                 "t": "p",
-                "x": "据介绍，研究使用的是“GeForce RTX 5060Ti”和一块二手“GeForce RTX 3090”。该AI并非单一模型，而是组合了多个要素，实际运行采用人与AI的混合模式。其参考了AlphaGo和国际象棋AI的结构等，为属于不完全信息博弈的卡牌游戏设计了独特的机制。原计划在挑战全部职业后作为研究项目发布，但由于引发关注，在全部7个职业中的4个拿下第1名时便提前公开。"
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+                "x": "Sweeney在X上回复粉丝账号@FNBRunderground，驳斥了Epic对AI产生动摇的传言：“正如我们近几个月多次表示的，Epic全力押注AI。凡是能用AI做得更好更快的，我们都会去做。”"
               },
               {
                 "t": "p",
-                "x": "茄子于12月6日0时左右道歉，称隐瞒使用AI的事实继续对战既不公平也很失礼。其宣布结束排位赛挑战，并暂缓公开发布AI及模型。运营方正在就使用AI的游戏行为进行事实核查，并将根据确认的事实商讨应对措施。"
+                "x": "@FNBRunderground回复称：“我想很难找到有人认为这样的皮肤比贵公司不用AI工具设计的任何作品更好！”"
+              },
+              {
+                "t": "p",
+                "x": "这波反弹紧随Fortnite史上最盛大的周末而来：超过1900万名玩家参与了Out of Time活动，创下其同时在线人数峰值纪录。Sweeney曾在10月称，Valve和Steam的AI内容披露是一种“政治行为”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Usuario de IA en desarrollo\nlidera Shadowverse WB",
-          "body": "Un jugador con una IA de cartas en desarrollo llegó a la cima de Shadowverse WB y Cygames estudia su respuesta.",
-          "mini_headline": "IA en desarrollo lidera Shadowverse",
+          "headline": "Tim Sweeney: Epic apuesta todo\na la IA en Fortnite",
+          "body": "El CEO de Epic, Tim Sweeney, dijo que el estudio apuesta todo por la IA pese a crecientes críticas en Fortnite.",
+          "mini_headline": "Sweeney: Epic apuesta todo a la IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-                "cap": "Image Credit: 茄子"
+                "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
               },
               {
                 "t": "p",
-                "x": "Cygames anunció el 6 de diciembre que está verificando los hechos sobre partidas de Shadowverse: Worlds Beyond (en adelante, Shadowverse WB) en las que supuestamente se usó IA. En las partidas clasificatorias del juego, un jugador misterioso obtuvo uno tras otro el 1.er puesto en la clasificación de varias clases, y después reveló que había usado una IA en fase de investigación."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
-                "cap": "Clasificaciones por clase hacia las 17:00 del 6 de diciembre; salvo en la clase Dragón, la última en la que se hizo el intento, otros jugadores ya han superado su puntuación"
+                "x": "El jefe de Epic Games, Tim Sweeney, afirmó que la desarrolladora \"apuesta todo por la IA\" después de que las acusaciones sobre su uso en Fortnite se intensificaran durante el fin de semana."
               },
               {
                 "t": "p",
-                "x": "茄子, el jugador del que todos hablan, es un taiwanés que dice investigar por su cuenta la IA para juegos de cartas. Obtuvo el 1.er puesto con la clase Elfo el 2 de diciembre, con la clase Realeza el 3 de diciembre y con las clases Dragón y Bruja el 4 de diciembre. Surgieron sospechas de uso de IA por detalles como que la posición del cursor era idéntica en las capturas de pantalla, y hacia las 21:00 del 5 de diciembre 茄子 admitió que usaba un sistema de IA."
+                "x": "Con el lanzamiento de Fortnite Infinite, los jugadores expresaron su preocupación por el posible uso de IA en el diseño de personajes, el nuevo mapa Barrier Bay y otros elementos. No está claro cómo pudo haberse usado la IA en el pasado o el presente de Fortnite."
               },
               {
                 "t": "p",
-                "x": "La investigación se realiza con una \"GeForce RTX 5060Ti\" y una \"GeForce RTX 3090\" de segunda mano. La IA no es un modelo único, sino que combina varios elementos, y en la práctica funciona como un híbrido entre humano e IA. Tomando como referencia la estructura de AlphaGo y de la IA de ajedrez, entre otras, diseñó un sistema propio para los juegos de cartas, que son juegos de información imperfecta. Tenía previsto presentarlo como proyecto de investigación tras intentarlo con todas las clases, pero, al atraer la atención, lo hizo público cuando había logrado el 1.er puesto en 4 de las 7 clases."
-              },
-              {
-                "t": "img",
-                "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+                "x": "En respuesta a la cuenta de fans @FNBRunderground en X, Sweeney desmintió los rumores de que Epic estuviera replanteándose la IA: \"Epic apuesta todo por la IA, como hemos dicho muchas veces en los últimos meses. Todo lo que podamos hacer mejor y más rápido con IA, lo haremos\"."
               },
               {
                 "t": "p",
-                "x": "Hacia las 0:00 del 6 de diciembre, el jugador pidió disculpas por haber seguido jugando partidas sin revelar que usaba IA, algo que calificó de injusto y descortés. Anunció que pone fin a su intento en las partidas clasificatorias y que también renuncia a distribuir públicamente la IA y los modelos. La oficina de operaciones está verificando los hechos sobre las partidas con IA y debatirá su respuesta a partir de los hechos confirmados."
+                "x": "@FNBRunderground respondió: \"¡Creo que costaría encontrar a alguien que piense que skins como estas son mejores que cualquier cosa que su empresa diseñó sin herramientas de IA!\""
+              },
+              {
+                "t": "p",
+                "x": "La reacción llega justo después del mayor fin de semana de la historia de Fortnite: más de 19 millones de jugadores se reunieron en su evento Out of Time, su mayor pico de usuarios simultáneos. En octubre, Sweeney dijo que la divulgación de contenido de IA de Valve y Steam es un \"acto político\"."
               }
             ]
           }
@@ -415,361 +355,421 @@
       }
     },
     {
-      "id": "tabletop-sim-zero-ai-assets",
+      "id": "ironman-steam-ai-disclosure",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "테이블탑 시뮬레이터\n2.0 AI 에셋은 없다",
-      "body": "테이블탑 시뮬레이터 제작자가 2.0 업데이트에 AI 에셋은 없다고 반박했다.",
-      "mini_headline": "Tabletop Simulator, AI 에셋 부인",
+      "headline": "Iron Man AI 고지\n몇 시간 만에 삭제",
+      "body": "EA의 모호한 Iron Man AI 고지가 몇 시간 만에 Steam서 내려갔다.",
+      "mini_headline": "Iron Man AI 고지, Steam서 삭제",
       "tool": "Games",
       "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
-      "accent": "#2ec5c5",
+      "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+      "accent": "#0070f3",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+            "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+            "cap": "Marvel's Iron Man 공개 트레일러"
           },
           {
             "t": "p",
-            "x": "Berserk Games는 지난 1월 Tabletop Simulator 2.0 버전을 발표했다. 인터페이스를 더 현대적이고 맞춤 설정이 되는 메뉴로 바꾸고 새 오브젝트 에디터와 16인 플레이, 개선된 VR 지원, 새로 다듬은 물리 엔진을 담았다. 지난주 퍼블릭 베타가 풀리자 Steam 토론 게시판에는 AI로 만들었다는 비난이 쏟아졌다."
-          },
-          {
-            "t": "p",
-            "x": "Tabletop Simulator 제작자 Jason Henry(Knils)는 Reddit에서 이렇게 답했다. “Tabletop simulator에는 게임 안에도 밖에도 AI 에셋이 전혀 없습니다. 그래서 Steam 상점 페이지에 AI 사용 고지가 없는 겁니다. 여러분이 보고, 만지고, 플레이하는 모든 것은 재능 있는 사람의 손으로 만들었습니다.”"
-          },
-          {
-            "t": "p",
-            "x": "다만 2.0 업데이트는 “AI-powered modding”(AI 기반 모딩)을 지원한다. 사용자는 CLI와 MCP 연동으로 “자신의 AI 어시스턴트를 게임에 연결해” 도구를 찾거나 번거로운 작업을 자동화하고 모드를 만든다."
+            "x": "업데이트: PC Gamer 기사가 나가고 한 시간쯤 지나 Iron Man Steam 페이지의 AI 고지가 통째로 사라졌다. 이유는 Steam에도 소셜미디어에도 나와 있지 않다. PC Gamer는 EA에 문의했다."
           },
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-            "cap": "Tabletop Simulator에서 조절형 메뉴가 작동하는 모습을 담은 움직이는 gif."
+            "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+            "cap": "AI 고지가 있는 Iron Man Steam 상점 페이지"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+            "cap": "AI 고지가 없는 Iron Man Steam 상점 페이지"
           },
           {
             "t": "p",
-            "x": "Knils가 굳이 “AI 에셋”이라고 범위를 좁혀 말한 만큼, AI 코딩 도구를 썼을 가능성은 남는다. Steam 댓글 상당수는 이번 업데이트를 “vibecoded slop”이나 “LLM slop”이라 부른다. PC Gamer는 Berserk Games에 AI 코딩 도구를 두고 입장을 물었다. 2.0 업데이트의 정식 출시일은 아직 미정이다."
+            "x": "원래 고지는 이랬다. \"이 게임의 사전 렌더링 또는 실시간 생성 콘텐츠 제작에 생성형 AI가 사용됐을 수 있다. 이러한 콘텐츠는 모두 사람이 주도한 예술적·창작적 과정의 결과물이다.\""
+          },
+          {
+            "t": "p",
+            "x": "다른 Steam 고지는 이보다 구체적이다. Moon Sweepers는 생성형 AI를 \"게임 내 텍스트를 지원 언어로 번역하는 데 보조로\" 썼다고 적었다. EA 문구는 판에 박힌 문안에 가깝다. AI로 고(故) BBC 해설자 John Motson의 목소리를 되살린 EA Sports FC 27의 Steam 페이지에도 토씨 하나 다르지 않은 고지가 붙어 있다."
+          },
+          {
+            "t": "p",
+            "x": "EA의 Laura Miele는 지난 6월 AI가 \"파이프라인과 도구, 워크플로의 마찰을 없애는 데\" 도움이 됐다고 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Tabletop Simulator creator\ndenies AI assets in 2.0 update",
-          "body": "Tabletop Simulator's creator says the 2.0 update has zero AI assets after players accused it of being made with AI.",
-          "mini_headline": "Tabletop Simulator denies AI assets",
+          "headline": "Iron Man AI disclosure pulled\nfrom Steam within hours",
+          "body": "EA's vague disclosure that Iron Man may have used generative AI appeared on Steam, then vanished hours later.",
+          "mini_headline": "Iron Man AI note pulled from Steam",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+                "cap": "Marvel's Iron Man reveal trailer"
               },
               {
                 "t": "p",
-                "x": "Back in January, Berserk Games announced Tabletop Simulator 2.0, which replaces the interface with more modern, customisable menus, adds a new object editor, introduces support for 16 players, improves VR support and refreshes the physics engine. Last week the update was released into public beta, and the Steam discussions are riddled with accusations that it has been created using AI."
-              },
-              {
-                "t": "p",
-                "x": "Tabletop Simulator's creator, Jason Henry (Knils), responded on Reddit: \"Tabletop simulator has zero AI assets in the game or outside it. That's why you won't see an AI disclosure on our Steam store page. Everything you see, touch and play with was made by talented human hands.\""
-              },
-              {
-                "t": "p",
-                "x": "The 2.0 update does facilitate \"AI-powered modding\": through CLI and MCP integration, users can \"connect your own AI assistant to the game\" to find tools, automate tedious tasks and build mods."
+                "x": "Update: About an hour after PC Gamer's story went live, the AI disclosure on the Iron Man Steam page was removed entirely. There's no indication why, on either Steam or social media; PC Gamer has reached out to EA."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-                "cap": "An animated gif showing Tabletop Simulator's adjustable menus in action."
-              },
-              {
-                "t": "p",
-                "x": "Knils refers specifically to \"AI assets\", leaving open the possibility that AI coding tools were used; numerous Steam comments call the update \"vibecoded slop\" or \"LLM slop\". PC Gamer has asked Berserk Games about its stance on AI coding tools. There's no final release date for the 2.0 update yet."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "テーブルトップシミュレーター\n2.0にAI素材なしと開発者",
-          "body": "Tabletop Simulatorの開発者は2.0にAI素材はゼロだと反論した。",
-          "mini_headline": "Tabletop Simulator、AI素材を否定",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Berserk Gamesは1月、Tabletop Simulator 2.0を発表した。インターフェースをより現代的でカスタマイズ可能なメニューに刷新し、新たなオブジェクトエディターを追加、16人プレイに対応し、VR対応を改善し、物理エンジンも一新する内容だ。先週このアップデートがパブリックベータとして公開されると、Steamのディスカッションには「AIで作られた」との非難があふれた。"
-              },
-              {
-                "t": "p",
-                "x": "Tabletop Simulatorの生みの親であるJason Henry（Knils）はRedditでこう答えた。「Tabletop simulatorには、ゲームの中にも外にもAI素材はゼロだ。だからSteamストアページにAI使用の開示がない。目にし、触れ、遊ぶものはすべて才能ある人間の手で作られている」"
-              },
-              {
-                "t": "p",
-                "x": "一方で2.0アップデートは「AI-powered modding（AIを活用したMOD制作）」を可能にする。CLIとMCPの連携により、ユーザーは「自分のAIアシスタントをゲームに接続」して、ツールを探したり、面倒な作業を自動化したり、MODを作ったりできる。"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+                "cap": "Iron Man Steam store page with AI disclosure"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-                "cap": "Tabletop Simulatorの調整可能なメニューが動く様子を示すアニメーションgif。"
+                "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+                "cap": "Iron Man Steam store page without AI disclosure"
               },
               {
                 "t": "p",
-                "x": "Knilsは「AI素材」と限定して述べており、AIコーディングツールが使われた可能性は残る。Steamのコメントの多くはこのアップデートを「vibecoded slop」や「LLM slop」と呼んでいる。PC GamerはBerserk GamesにAIコーディングツールに対する姿勢を問い合わせている。2.0アップデートの正式なリリース日はまだ決まっていない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "桌游模拟器开发者\n否认2.0含AI素材",
-          "body": "玩家指其由AI制作后，Tabletop Simulator开发者称2.0更新零AI素材。",
-          "mini_headline": "Tabletop Simulator否认使用AI素材",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+                "x": "The original disclosure read: \"Generative AI may have been used in creating pre-rendered or live-generated content for this game. All such content is the result of a human-led artistic and creative process.\""
               },
               {
                 "t": "p",
-                "x": "Berserk Games于1月公布了Tabletop Simulator 2.0：界面换成更现代、可自定义的菜单，新增物体编辑器，支持16名玩家，改进VR支持，并更新物理引擎。上周该更新开启公开测试，Steam讨论区里充斥着它是用AI制作的指责。"
+                "x": "Other Steam disclosures are more specific — Moon Sweepers says it used generative AI \"to assist with translating in-game text into supported languages.\" EA's wording looks like boilerplate: the Steam page for EA Sports FC 27, which used AI to resurrect the voice of late BBC commentator John Motson, carries exactly the same disclosure."
               },
               {
                 "t": "p",
-                "x": "Tabletop Simulator的创作者Jason Henry（Knils）在Reddit上回应：“Tabletop simulator无论在游戏内还是游戏外，AI素材都是零。这就是为什么我们的Steam商店页面上没有AI使用声明。你看到、触摸和游玩的一切，都出自才华横溢的人类之手。”"
-              },
-              {
-                "t": "p",
-                "x": "不过，2.0更新确实支持“AI-powered modding”（AI驱动的模组制作）：通过CLI和MCP集成，用户可以“把自己的AI助手连接到游戏”，用来查找工具、自动化繁琐任务和制作模组。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-                "cap": "展示Tabletop Simulator可调节菜单实际效果的动态gif。"
-              },
-              {
-                "t": "p",
-                "x": "Knils特意说的是“AI素材”，并未排除使用AI编程工具的可能；Steam上大量评论称这次更新是“vibecoded slop”或“LLM slop”。PC Gamer已向Berserk Games询问其对AI编程工具的立场。2.0更新目前还没有正式发布日期。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Creador de Tabletop Simulator\nniega recursos de IA en el 2.0",
-          "body": "El creador de Tabletop Simulator dice que la 2.0 no tiene recursos de IA, tras acusaciones de jugadores.",
-          "mini_headline": "Tabletop Simulator niega usar IA",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
-              },
-              {
-                "t": "p",
-                "x": "En enero, Berserk Games anunció Tabletop Simulator 2.0, que sustituye la interfaz por menús más modernos y personalizables, añade un nuevo editor de objetos, admite 16 jugadores, mejora el soporte de VR y renueva el motor de físicas. La semana pasada la actualización salió en beta pública, y los foros de discusión de Steam están llenos de acusaciones de que se creó con IA."
-              },
-              {
-                "t": "p",
-                "x": "El creador de Tabletop Simulator, Jason Henry (Knils), respondió en Reddit: \"Tabletop simulator tiene cero recursos de IA, dentro o fuera del juego. Por eso no verás un aviso de uso de IA en nuestra página de la tienda de Steam. Todo lo que ves, tocas y con lo que juegas lo hicieron manos humanas con talento\"."
-              },
-              {
-                "t": "p",
-                "x": "La actualización 2.0 sí facilita el \"AI-powered modding\" (modding impulsado por IA): mediante la integración de CLI y MCP, los usuarios pueden \"conectar su propio asistente de IA al juego\" para buscar herramientas, automatizar tareas tediosas y crear mods."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-                "cap": "Un gif animado que muestra en funcionamiento los menús ajustables de Tabletop Simulator."
-              },
-              {
-                "t": "p",
-                "x": "Knils se refiere específicamente a \"recursos de IA\", lo que deja abierta la posibilidad de que se usaran herramientas de programación con IA; numerosos comentarios en Steam llaman a la actualización \"vibecoded slop\" o \"LLM slop\". PC Gamer ha preguntado a Berserk Games por su postura sobre las herramientas de programación con IA. Aún no hay fecha de lanzamiento final para la actualización 2.0."
+                "x": "EA's Laura Miele said in June that AI has helped with \"removing friction from our pipelines and our tools and our workflows.\""
               }
             ]
           }
         },
         "ko": {
-          "headline": "테이블탑 시뮬레이터\n2.0 AI 에셋은 없다",
-          "body": "테이블탑 시뮬레이터 제작자가 2.0 업데이트에 AI 에셋은 없다고 반박했다.",
-          "mini_headline": "Tabletop Simulator, AI 에셋 부인",
+          "headline": "Iron Man AI 고지\n몇 시간 만에 삭제",
+          "body": "EA의 모호한 Iron Man AI 고지가 몇 시간 만에 Steam서 내려갔다.",
+          "mini_headline": "Iron Man AI 고지, Steam서 삭제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+                "cap": "Marvel's Iron Man 공개 트레일러"
               },
               {
                 "t": "p",
-                "x": "Berserk Games는 지난 1월 Tabletop Simulator 2.0 버전을 발표했다. 인터페이스를 더 현대적이고 맞춤 설정이 되는 메뉴로 바꾸고 새 오브젝트 에디터와 16인 플레이, 개선된 VR 지원, 새로 다듬은 물리 엔진을 담았다. 지난주 퍼블릭 베타가 풀리자 Steam 토론 게시판에는 AI로 만들었다는 비난이 쏟아졌다."
-              },
-              {
-                "t": "p",
-                "x": "Tabletop Simulator 제작자 Jason Henry(Knils)는 Reddit에서 이렇게 답했다. “Tabletop simulator에는 게임 안에도 밖에도 AI 에셋이 전혀 없습니다. 그래서 Steam 상점 페이지에 AI 사용 고지가 없는 겁니다. 여러분이 보고, 만지고, 플레이하는 모든 것은 재능 있는 사람의 손으로 만들었습니다.”"
-              },
-              {
-                "t": "p",
-                "x": "다만 2.0 업데이트는 “AI-powered modding”(AI 기반 모딩)을 지원한다. 사용자는 CLI와 MCP 연동으로 “자신의 AI 어시스턴트를 게임에 연결해” 도구를 찾거나 번거로운 작업을 자동화하고 모드를 만든다."
+                "x": "업데이트: PC Gamer 기사가 나가고 한 시간쯤 지나 Iron Man Steam 페이지의 AI 고지가 통째로 사라졌다. 이유는 Steam에도 소셜미디어에도 나와 있지 않다. PC Gamer는 EA에 문의했다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-                "cap": "Tabletop Simulator에서 조절형 메뉴가 작동하는 모습을 담은 움직이는 gif."
+                "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+                "cap": "AI 고지가 있는 Iron Man Steam 상점 페이지"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+                "cap": "AI 고지가 없는 Iron Man Steam 상점 페이지"
               },
               {
                 "t": "p",
-                "x": "Knils가 굳이 “AI 에셋”이라고 범위를 좁혀 말한 만큼, AI 코딩 도구를 썼을 가능성은 남는다. Steam 댓글 상당수는 이번 업데이트를 “vibecoded slop”이나 “LLM slop”이라 부른다. PC Gamer는 Berserk Games에 AI 코딩 도구를 두고 입장을 물었다. 2.0 업데이트의 정식 출시일은 아직 미정이다."
+                "x": "원래 고지는 이랬다. \"이 게임의 사전 렌더링 또는 실시간 생성 콘텐츠 제작에 생성형 AI가 사용됐을 수 있다. 이러한 콘텐츠는 모두 사람이 주도한 예술적·창작적 과정의 결과물이다.\""
+              },
+              {
+                "t": "p",
+                "x": "다른 Steam 고지는 이보다 구체적이다. Moon Sweepers는 생성형 AI를 \"게임 내 텍스트를 지원 언어로 번역하는 데 보조로\" 썼다고 적었다. EA 문구는 판에 박힌 문안에 가깝다. AI로 고(故) BBC 해설자 John Motson의 목소리를 되살린 EA Sports FC 27의 Steam 페이지에도 토씨 하나 다르지 않은 고지가 붙어 있다."
+              },
+              {
+                "t": "p",
+                "x": "EA의 Laura Miele는 지난 6월 AI가 \"파이프라인과 도구, 워크플로의 마찰을 없애는 데\" 도움이 됐다고 했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Iron ManのAI表記\n数時間でSteamから削除",
+          "body": "EAのIron Manに関する曖昧な生成AI表記がSteamに載り、数時間後に消えた。",
+          "mini_headline": "Iron ManのAI表記、Steamから削除",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+                "cap": "Marvel's Iron Man 発表トレーラー"
+              },
+              {
+                "t": "p",
+                "x": "追記：PC Gamerの記事公開から約1時間後、Iron ManのSteamページにあったAI表記は完全に削除された。理由はSteamにもソーシャルメディアにも示されておらず、PC GamerはEAに問い合わせている。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+                "cap": "AI表記のあるIron ManのSteamストアページ"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+                "cap": "AI表記のないIron ManのSteamストアページ"
+              },
+              {
+                "t": "p",
+                "x": "元の表記は次のとおりだった。「本作のプリレンダリングまたはリアルタイム生成コンテンツの制作に生成AIが使用された可能性がある。そうしたコンテンツはすべて、人間が主導する芸術的・創造的プロセスの成果である」"
+              },
+              {
+                "t": "p",
+                "x": "ほかのSteamの表記はもっと具体的だ。Moon Sweepersは生成AIを「ゲーム内テキストを対応言語に翻訳する補助として」使ったと記している。EAの文言は定型文のようだ。BBCの実況者だった故John Motsonの声をAIでよみがえらせたEA Sports FC 27のSteamページにも、まったく同じ表記がある。"
+              },
+              {
+                "t": "p",
+                "x": "EAのLaura Miele氏は6月、AIが「パイプラインやツール、ワークフローの摩擦を取り除く」のに役立っていると語った。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Iron Man AI声明\n数小时内遭Steam撤下",
+          "body": "EA关于Iron Man或使用生成式AI的模糊声明现身Steam，数小时后消失。",
+          "mini_headline": "Iron Man AI声明遭Steam撤下",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+                "cap": "Marvel's Iron Man 首曝预告片"
+              },
+              {
+                "t": "p",
+                "x": "更新：PC Gamer报道发布约一小时后，Iron Man Steam页面上的AI声明被整体删除。Steam和社交媒体上均未说明原因；PC Gamer已联系EA。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+                "cap": "带有AI声明的Iron Man Steam商店页面"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+                "cap": "不含AI声明的Iron Man Steam商店页面"
+              },
+              {
+                "t": "p",
+                "x": "原声明写道：“本游戏的预渲染或实时生成内容在制作过程中可能使用了生成式AI。所有此类内容均为由人主导的艺术与创作过程的成果。”"
+              },
+              {
+                "t": "p",
+                "x": "其他Steam声明更为具体——Moon Sweepers称其使用生成式AI“协助将游戏内文本翻译为支持的语言”。EA的措辞看起来像是套话：EA Sports FC 27曾用AI复现已故BBC解说员John Motson的声音，其Steam页面上的声明一字不差。"
+              },
+              {
+                "t": "p",
+                "x": "EA的Laura Miele曾在6月表示，AI帮助“消除了我们管线、工具和工作流程中的摩擦”。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Steam retira en horas el aviso\nde IA de Iron Man",
+          "body": "El vago aviso de EA de que Iron Man pudo usar IA generativa apareció en Steam y desapareció horas después.",
+          "mini_headline": "Retiran de Steam el aviso de IA de Iron Man",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+                "cap": "Tráiler de presentación de Marvel's Iron Man"
+              },
+              {
+                "t": "p",
+                "x": "Actualización: alrededor de una hora después de que se publicara el artículo de PC Gamer, el aviso de IA de la página de Iron Man en Steam se eliminó por completo. No hay indicios del motivo ni en Steam ni en redes sociales; PC Gamer se ha puesto en contacto con EA."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+                "cap": "Página de Iron Man en la tienda de Steam con el aviso de IA"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+                "cap": "Página de Iron Man en la tienda de Steam sin el aviso de IA"
+              },
+              {
+                "t": "p",
+                "x": "El aviso original decía: \"Es posible que se haya utilizado IA generativa en la creación de contenido prerrenderizado o generado en tiempo real para este juego. Todo ese contenido es el resultado de un proceso artístico y creativo dirigido por personas\"."
+              },
+              {
+                "t": "p",
+                "x": "Otros avisos de Steam son más específicos: Moon Sweepers indica que usó IA generativa \"para ayudar a traducir el texto del juego a los idiomas compatibles\". La redacción de EA parece una fórmula genérica: la página de Steam de EA Sports FC 27, que usó IA para recuperar la voz del fallecido comentarista de la BBC John Motson, lleva exactamente el mismo aviso."
+              },
+              {
+                "t": "p",
+                "x": "Laura Miele, de EA, dijo en junio que la IA ha ayudado a \"eliminar fricción de nuestros pipelines, nuestras herramientas y nuestros flujos de trabajo\"."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ja": {
-          "headline": "テーブルトップシミュレーター\n2.0にAI素材なしと開発者",
-          "body": "Tabletop Simulatorの開発者は2.0にAI素材はゼロだと反論した。",
-          "mini_headline": "Tabletop Simulator、AI素材を否定",
+        "ko": {
+          "headline": "Iron Man AI 고지\n몇 시간 만에 삭제",
+          "body": "EA의 모호한 Iron Man AI 고지가 Steam에서 몇 시간 만에 사라졌다.",
+          "mini_headline": "Iron Man AI 고지, Steam서 삭제",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+                "cap": "Marvel's Iron Man 공개 트레일러"
               },
               {
                 "t": "p",
-                "x": "Berserk Gamesは1月、Tabletop Simulator 2.0を発表した。インターフェースをより現代的でカスタマイズ可能なメニューに刷新し、新たなオブジェクトエディターを追加、16人プレイに対応し、VR対応を改善し、物理エンジンも一新する内容だ。先週このアップデートがパブリックベータとして公開されると、Steamのディスカッションには「AIで作られた」との非難があふれた。"
-              },
-              {
-                "t": "p",
-                "x": "Tabletop Simulatorの生みの親であるJason Henry（Knils）はRedditでこう答えた。「Tabletop simulatorには、ゲームの中にも外にもAI素材はゼロだ。だからSteamストアページにAI使用の開示がない。目にし、触れ、遊ぶものはすべて才能ある人間の手で作られている」"
-              },
-              {
-                "t": "p",
-                "x": "一方で2.0アップデートは「AI-powered modding（AIを活用したMOD制作）」を可能にする。CLIとMCPの連携により、ユーザーは「自分のAIアシスタントをゲームに接続」して、ツールを探したり、面倒な作業を自動化したり、MODを作ったりできる。"
+                "x": "업데이트: PC Gamer 기사가 게시되고 약 한 시간 뒤 Iron Man Steam 페이지의 AI 고지가 통째로 삭제됐다. Steam이나 소셜미디어 어디에도 이유는 나와 있지 않으며, PC Gamer는 EA에 문의했다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-                "cap": "Tabletop Simulatorの調整可能なメニューが動く様子を示すアニメーションgif。"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+                "cap": "AI 고지가 있는 Iron Man Steam 상점 페이지"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+                "cap": "AI 고지가 없는 Iron Man Steam 상점 페이지"
               },
               {
                 "t": "p",
-                "x": "Knilsは「AI素材」と限定して述べており、AIコーディングツールが使われた可能性は残る。Steamのコメントの多くはこのアップデートを「vibecoded slop」や「LLM slop」と呼んでいる。PC GamerはBerserk GamesにAIコーディングツールに対する姿勢を問い合わせている。2.0アップデートの正式なリリース日はまだ決まっていない。"
+                "x": "원래 고지 내용은 다음과 같았다. \"이 게임의 사전 렌더링 또는 실시간 생성 콘텐츠 제작에 생성형 AI가 사용됐을 수 있다. 이러한 콘텐츠는 모두 사람이 주도한 예술적·창작적 과정의 결과물이다.\""
+              },
+              {
+                "t": "p",
+                "x": "다른 Steam 고지는 더 구체적이다. Moon Sweepers는 생성형 AI를 \"게임 내 텍스트를 지원 언어로 번역하는 데 보조로\" 썼다고 밝힌다. EA의 문구는 상투적인 문안으로 보인다. AI로 고(故) BBC 해설자 John Motson의 목소리를 되살린 EA Sports FC 27의 Steam 페이지에도 똑같은 고지가 붙어 있다."
+              },
+              {
+                "t": "p",
+                "x": "EA의 Laura Miele는 6월 AI가 \"파이프라인과 도구, 워크플로의 마찰을 없애는 데\" 도움이 됐다고 말했다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Iron ManのAI表記\n数時間でSteamから削除",
+          "body": "EAのIron Manに関する曖昧な生成AI表記がSteamに載り、数時間後に消えた。",
+          "mini_headline": "Iron ManのAI表記、Steamから削除",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+                "cap": "Marvel's Iron Man 発表トレーラー"
+              },
+              {
+                "t": "p",
+                "x": "追記：PC Gamerの記事公開から約1時間後、Iron ManのSteamページにあったAI表記は完全に削除された。理由はSteamにもソーシャルメディアにも示されておらず、PC GamerはEAに問い合わせている。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+                "cap": "AI表記のあるIron ManのSteamストアページ"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+                "cap": "AI表記のないIron ManのSteamストアページ"
+              },
+              {
+                "t": "p",
+                "x": "元の表記は次のとおりだった。「本作のプリレンダリングまたはリアルタイム生成コンテンツの制作に生成AIが使用された可能性がある。そうしたコンテンツはすべて、人間が主導する芸術的・創造的プロセスの成果である」"
+              },
+              {
+                "t": "p",
+                "x": "ほかのSteamの表記はもっと具体的だ。Moon Sweepersは生成AIを「ゲーム内テキストを対応言語に翻訳する補助として」使ったと記している。EAの文言は定型文のようだ。BBCの実況者だった故John Motsonの声をAIでよみがえらせたEA Sports FC 27のSteamページにも、まったく同じ表記がある。"
+              },
+              {
+                "t": "p",
+                "x": "EAのLaura Miele氏は6月、AIが「パイプラインやツール、ワークフローの摩擦を取り除く」のに役立っていると語った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "桌游模拟器开发者\n否认2.0含AI素材",
-          "body": "玩家指其由AI制作后，Tabletop Simulator开发者称2.0更新零AI素材。",
-          "mini_headline": "Tabletop Simulator否认使用AI素材",
+          "headline": "Iron Man AI声明\n数小时内遭Steam撤下",
+          "body": "EA关于Iron Man或使用生成式AI的模糊声明现身Steam，数小时后消失。",
+          "mini_headline": "Iron Man AI声明遭Steam撤下",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+                "cap": "Marvel's Iron Man 首曝预告片"
               },
               {
                 "t": "p",
-                "x": "Berserk Games于1月公布了Tabletop Simulator 2.0：界面换成更现代、可自定义的菜单，新增物体编辑器，支持16名玩家，改进VR支持，并更新物理引擎。上周该更新开启公开测试，Steam讨论区里充斥着它是用AI制作的指责。"
-              },
-              {
-                "t": "p",
-                "x": "Tabletop Simulator的创作者Jason Henry（Knils）在Reddit上回应：“Tabletop simulator无论在游戏内还是游戏外，AI素材都是零。这就是为什么我们的Steam商店页面上没有AI使用声明。你看到、触摸和游玩的一切，都出自才华横溢的人类之手。”"
-              },
-              {
-                "t": "p",
-                "x": "不过，2.0更新确实支持“AI-powered modding”（AI驱动的模组制作）：通过CLI和MCP集成，用户可以“把自己的AI助手连接到游戏”，用来查找工具、自动化繁琐任务和制作模组。"
+                "x": "更新：PC Gamer报道发布约一小时后，Iron Man Steam页面上的AI声明被整体删除。Steam和社交媒体上均未说明原因；PC Gamer已联系EA。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-                "cap": "展示Tabletop Simulator可调节菜单实际效果的动态gif。"
+                "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+                "cap": "带有AI声明的Iron Man Steam商店页面"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+                "cap": "不含AI声明的Iron Man Steam商店页面"
               },
               {
                 "t": "p",
-                "x": "Knils特意说的是“AI素材”，并未排除使用AI编程工具的可能；Steam上大量评论称这次更新是“vibecoded slop”或“LLM slop”。PC Gamer已向Berserk Games询问其对AI编程工具的立场。2.0更新目前还没有正式发布日期。"
+                "x": "原声明写道：“本游戏的预渲染或实时生成内容在制作过程中可能使用了生成式AI。所有此类内容均为由人主导的艺术与创作过程的成果。”"
+              },
+              {
+                "t": "p",
+                "x": "其他Steam声明更为具体——Moon Sweepers称其使用生成式AI“协助将游戏内文本翻译为支持的语言”。EA的措辞看起来像是套话：EA Sports FC 27曾用AI复现已故BBC解说员John Motson的声音，其Steam页面上的声明一字不差。"
+              },
+              {
+                "t": "p",
+                "x": "EA的Laura Miele曾在6月表示，AI帮助“消除了我们管线、工具和工作流程中的摩擦”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Creador de Tabletop Simulator\nniega recursos de IA en el 2.0",
-          "body": "El creador de Tabletop Simulator dice que la 2.0 no tiene recursos de IA, tras acusaciones de jugadores.",
-          "mini_headline": "Tabletop Simulator niega usar IA",
+          "headline": "Steam retira en horas el aviso\nde IA de Iron Man",
+          "body": "El vago aviso de EA de que Iron Man pudo usar IA generativa apareció en Steam y desapareció horas después.",
+          "mini_headline": "Retiran de Steam el aviso de IA de Iron Man",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+                "cap": "Tráiler de presentación de Marvel's Iron Man"
               },
               {
                 "t": "p",
-                "x": "En enero, Berserk Games anunció Tabletop Simulator 2.0, que sustituye la interfaz por menús más modernos y personalizables, añade un nuevo editor de objetos, admite 16 jugadores, mejora el soporte de VR y renueva el motor de físicas. La semana pasada la actualización salió en beta pública, y los foros de discusión de Steam están llenos de acusaciones de que se creó con IA."
-              },
-              {
-                "t": "p",
-                "x": "El creador de Tabletop Simulator, Jason Henry (Knils), respondió en Reddit: \"Tabletop simulator tiene cero recursos de IA, dentro o fuera del juego. Por eso no verás un aviso de uso de IA en nuestra página de la tienda de Steam. Todo lo que ves, tocas y con lo que juegas lo hicieron manos humanas con talento\"."
-              },
-              {
-                "t": "p",
-                "x": "La actualización 2.0 sí facilita el \"AI-powered modding\" (modding impulsado por IA): mediante la integración de CLI y MCP, los usuarios pueden \"conectar su propio asistente de IA al juego\" para buscar herramientas, automatizar tareas tediosas y crear mods."
+                "x": "Actualización: alrededor de una hora después de que se publicara el artículo de PC Gamer, el aviso de IA de la página de Iron Man en Steam se eliminó por completo. No hay indicios del motivo ni en Steam ni en redes sociales; PC Gamer se ha puesto en contacto con EA."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-                "cap": "Un gif animado que muestra en funcionamiento los menús ajustables de Tabletop Simulator."
-              },
-              {
-                "t": "p",
-                "x": "Knils se refiere específicamente a \"recursos de IA\", lo que deja abierta la posibilidad de que se usaran herramientas de programación con IA; numerosos comentarios en Steam llaman a la actualización \"vibecoded slop\" o \"LLM slop\". PC Gamer ha preguntado a Berserk Games por su postura sobre las herramientas de programación con IA. Aún no hay fecha de lanzamiento final para la actualización 2.0."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "테이블탑 시뮬레이터\n2.0 AI 에셋 부인",
-          "body": "테이블탑 시뮬레이터 제작자가 2.0 업데이트엔 AI 에셋이 없다고 반박했다.",
-          "mini_headline": "Tabletop Simulator, AI 에셋 부인",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Berserk Games는 지난 1월 Tabletop Simulator 2.0 버전을 발표했다. 인터페이스를 더 현대적이고 맞춤 설정이 가능한 메뉴로 바꾸고, 새 오브젝트 에디터를 넣고, 16인 플레이를 지원하며, VR 지원을 개선하고, 물리 엔진을 새로 다듬는 업데이트다. 지난주 업데이트가 퍼블릭 베타로 공개되자 Steam 토론 게시판에는 AI로 만들었다는 비난이 쏟아졌다."
-              },
-              {
-                "t": "p",
-                "x": "Tabletop Simulator 제작자 Jason Henry(Knils)는 Reddit에서 이렇게 답했다. “Tabletop simulator에는 게임 안에도 밖에도 AI 에셋이 전혀 없습니다. 그래서 Steam 상점 페이지에 AI 사용 고지가 없는 겁니다. 여러분이 보고, 만지고, 플레이하는 모든 것은 재능 있는 사람의 손으로 만들었습니다.”"
-              },
-              {
-                "t": "p",
-                "x": "다만 2.0 업데이트는 “AI-powered modding”(AI 기반 모딩)을 지원한다. CLI와 MCP 연동으로 사용자는 “자신의 AI 어시스턴트를 게임에 연결해” 도구를 찾고, 번거로운 작업을 자동화하고, 모드를 만들 수 있다."
+                "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+                "cap": "Página de Iron Man en la tienda de Steam con el aviso de IA"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/zs8mG7GFHfWbQwUnvMaxY5.gif",
-                "cap": "Tabletop Simulator의 조절 가능한 메뉴가 작동하는 모습을 담은 움직이는 gif."
+                "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+                "cap": "Página de Iron Man en la tienda de Steam sin el aviso de IA"
               },
               {
                 "t": "p",
-                "x": "Knils는 “AI 에셋”이라고 콕 집어 말해 AI 코딩 도구를 썼을 가능성은 열어 두었다. Steam 댓글 상당수는 이번 업데이트를 “vibecoded slop”이나 “LLM slop”이라고 부른다. PC Gamer는 Berserk Games에 AI 코딩 도구에 대한 입장을 물었다. 2.0 업데이트의 정식 출시일은 아직 정해지지 않았다."
+                "x": "El aviso original decía: \"Es posible que se haya utilizado IA generativa en la creación de contenido prerrenderizado o generado en tiempo real para este juego. Todo ese contenido es el resultado de un proceso artístico y creativo dirigido por personas\"."
+              },
+              {
+                "t": "p",
+                "x": "Otros avisos de Steam son más específicos: Moon Sweepers indica que usó IA generativa \"para ayudar a traducir el texto del juego a los idiomas compatibles\". La redacción de EA parece una fórmula genérica: la página de Steam de EA Sports FC 27, que usó IA para recuperar la voz del fallecido comentarista de la BBC John Motson, lleva exactamente el mismo aviso."
+              },
+              {
+                "t": "p",
+                "x": "Laura Miele, de EA, dijo en junio que la IA ha ayudado a \"eliminar fricción de nuestros pipelines, nuestras herramientas y nuestros flujos de trabajo\"."
               }
             ]
           }
@@ -777,15 +777,15 @@
       }
     },
     {
-      "id": "fortnite-infinite-ai-skins",
+      "id": "ps6-sony-asr-upscale-patent",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Fortnite 새 스킨에\n“AI-generated”",
-      "body": "Epic은 실사풍 스킨의 AI 제작 여부엔 함구했지만 생성형 도구 사용은 인정했다.",
-      "mini_headline": "Fortnite 스킨 AI 제작 의혹",
+      "headline": "AI 업스케일러 연결해\n최대 16배 Sony 특허",
+      "body": "Sony 특허에 PlayStation 6의 4K 120 FPS용 AI가 담겼다.",
+      "mini_headline": "Sony 특허, AI 업스케일러 연결",
       "tool": "Games",
-      "source": "TheGamer",
-      "url": "https://www.thegamer.com/fortnite-infinite-new-skins-ai-generated-allegations-backlash/",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/playstation-6-4k-120-fps-target-sony-adaptive-super-resolution-16x-upscaling/",
       "accent": "#f5a623",
       "motif": "cube",
       "full": {
@@ -793,149 +793,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+            "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+            "cap": "최근 특허를 받은 Adapative Super Resolution 덕분에 PlayStation 6는 4K 해상도, 120 FPS 게임플레이에 한결 쉽게 다다를지도 모른다"
           },
           {
             "t": "p",
-            "x": "Fortnite Infinite는 게임 속 Drake 콘서트 직후 막을 올렸다. 그런데 첫 신규 스킨들이 싸구려 모바일 광고에 나오는 AI 생성(AI-generated) 짝퉁 같다. AI로 만든 듯한(AI-looking) Leon Kennedy 짝퉁까지 끼어 있다. Twitter 사용자 @IsabelleShocc는 대표 스킨 두 개를 “Gemini와 Claude”라고 불렀다."
+            "x": "Patentlyze 보도에 따르면 12월 3일 미국에서 공개된 Sony 특허 US 2026/0388001 A1에 Adaptive Super Resolution이 담겼다. 플레이어가 그 순간 보게 될 것으로 예측되는 부분만 골라 AI로 선명하게 다듬는 기술이다. 앞으로 나올 PSSR 업스케일러에 들어갈 가능성도 있다."
           },
           {
             "t": "p",
-            "x": "Epic은 이 스킨들이 AI 작품인지 밝히지 않았다. 다만 올해 초 캐릭터와 스킨, 환경 디자인에 생성형 도구를 쓴다고 확인한 바 있다. Fortnite는 이 도구로 이미 James Earl Jones를 Darth Vader로 재현했고 UEFN의 AI 생성(AI-generated) 커스텀 스킨에도 썼다. AI는 Unreal Engine 6에도 직접 들어가는 중이다."
+            "x": "시스템은 먼저 카메라 각도와 오브젝트 같은 장면 정보를 기록한다. 대상을 렌더링하는 데 필요한 에셋을 예측해 작은 하위 단위로 쪼갠 뒤, 보이거나 곧 보일 하위 단위만 그리기 직전에 AI 초해상도로 처리한다. 결과는 캐시해 두고 다시 쓴다."
           },
           {
             "t": "p",
-            "x": "새 Thor 스킨은 Chris Hemsworth를 빼닮은 실사 얼굴에 납작한 Fortnite 특유의 머리 모양을 얹었다. Reddit 플레이어들은 Fortnite가 정체성을 잃을까 걱정한다. u/mahogakko는 “이번 Battle Pass는 HORRENDOUS(끔찍)하다”며 “‘사실적인’ 스킨은 전부 너무 별로다”라고 했다."
+            "x": "해상도 단계별로 학습한 AI 모델 여러 개를 이어 붙일 수도 있다. 4x 모델 두 개면 16x, 4x 뒤에 2x를 붙이면 8x다. 장면이나 쓸 수 있는 처리 능력에 따라 가장 알맞은 모델을 고른다."
+          },
+          {
+            "t": "p",
+            "x": "특허가 늘 실제 기능으로 출시되는 것은 아니다. 그래도 선택적 업스케일링이라면 PlayStation 6가 4K 120 FPS에 닿기 쉬워지고, PlayStation 6 휴대용 기기도 60 FPS를 지키기 수월해질 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Players say Fortnite Infinite\nskins look AI-generated",
-          "body": "Epic hasn't confirmed AI in the realistic battle-pass skins but has said generative tools aid character design.",
-          "mini_headline": "Fortnite skins called AI-made",
+          "headline": "Sony patent chains AI upscalers\nfor up to 16x upscaling",
+          "body": "A Sony patent describes Adaptive Super Resolution, AI tech that could help PlayStation 6 reach 4K at 120 FPS.",
+          "mini_headline": "Sony patent chains AI upscalers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+                "cap": "The PlayStation 6 may have an easier time hitting 4K resolution, 120 FPS gameplay with the recently patented Adapative Super Resolution"
               },
               {
                 "t": "p",
-                "x": "Fortnite Infinite debuted after the in-game Drake concert, and its first batch of new skins look like the AI-generated knockoffs in cheap mobile ads, right down to an AI-looking Leon Kennedy knockoff. Twitter user @IsabelleShocc described the two headline skins as \"Gemini and Claude.\""
+                "x": "Sony patent US 2026/0388001 A1, published in the US on December 3 as reported by Patentlyze, describes Adaptive Super Resolution, which leverages AI only to sharpen the part of the world the player is predicted to see at any given moment. Future iterations of the PSSR upscaler could feature it."
               },
               {
                 "t": "p",
-                "x": "Epic hasn't confirmed whether these specific skins were made with AI, but it did confirm earlier this year that generative tools are being used to design characters, skins, and environments. Fortnite has already used the tools to puppeteer James Earl Jones as Darth Vader and for AI-generated custom skins in UEFN, and AI is being directly integrated into Unreal Engine 6."
+                "x": "The system records scene information such as camera angle and objects, predicts the assets needed to render a subject, splits them into small sub-units, and runs only visible or soon-visible sub-units through AI super resolution before drawing, caching the results for reuse."
               },
               {
                 "t": "p",
-                "x": "The new Thor skin has a photorealistic face almost perfectly resembling Chris Hemsworth but flat, classic Fortnite hair. On Reddit, players worry Fortnite risks losing its identity: \"This Battle Pass is HORRENDOUS,\" said u/mahogakko. \"All the 'realistic' skins look so bad.\""
+                "x": "It can chain several AI models trained for different resolution levels — two 4x models give 16x, and a 4x followed by a 2x gives 8x — picking the most appropriate one depending on the scene or available processing power."
+              },
+              {
+                "t": "p",
+                "x": "Patents don't always materialize as shipped features, but selective upscaling could make it easier for the PlayStation 6 to hit 4K at 120 FPS, and help a PlayStation 6 handheld maintain 60 FPS."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Fortnite 새 스킨에\n“AI-generated”",
-          "body": "Epic은 실사풍 스킨의 AI 제작 여부엔 함구했지만 생성형 도구 사용은 인정했다.",
-          "mini_headline": "Fortnite 스킨 AI 제작 의혹",
+          "headline": "AI 업스케일러 연결해\n최대 16배 Sony 특허",
+          "body": "Sony 특허에 PlayStation 6의 4K 120 FPS용 AI가 담겼다.",
+          "mini_headline": "Sony 특허, AI 업스케일러 연결",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+                "cap": "최근 특허를 받은 Adapative Super Resolution 덕분에 PlayStation 6는 4K 해상도, 120 FPS 게임플레이에 한결 쉽게 다다를지도 모른다"
               },
               {
                 "t": "p",
-                "x": "Fortnite Infinite는 게임 속 Drake 콘서트 직후 막을 올렸다. 그런데 첫 신규 스킨들이 싸구려 모바일 광고에 나오는 AI 생성(AI-generated) 짝퉁 같다. AI로 만든 듯한(AI-looking) Leon Kennedy 짝퉁까지 끼어 있다. Twitter 사용자 @IsabelleShocc는 대표 스킨 두 개를 “Gemini와 Claude”라고 불렀다."
+                "x": "Patentlyze 보도에 따르면 12월 3일 미국에서 공개된 Sony 특허 US 2026/0388001 A1에 Adaptive Super Resolution이 담겼다. 플레이어가 그 순간 보게 될 것으로 예측되는 부분만 골라 AI로 선명하게 다듬는 기술이다. 앞으로 나올 PSSR 업스케일러에 들어갈 가능성도 있다."
               },
               {
                 "t": "p",
-                "x": "Epic은 이 스킨들이 AI 작품인지 밝히지 않았다. 다만 올해 초 캐릭터와 스킨, 환경 디자인에 생성형 도구를 쓴다고 확인한 바 있다. Fortnite는 이 도구로 이미 James Earl Jones를 Darth Vader로 재현했고 UEFN의 AI 생성(AI-generated) 커스텀 스킨에도 썼다. AI는 Unreal Engine 6에도 직접 들어가는 중이다."
+                "x": "시스템은 먼저 카메라 각도와 오브젝트 같은 장면 정보를 기록한다. 대상을 렌더링하는 데 필요한 에셋을 예측해 작은 하위 단위로 쪼갠 뒤, 보이거나 곧 보일 하위 단위만 그리기 직전에 AI 초해상도로 처리한다. 결과는 캐시해 두고 다시 쓴다."
               },
               {
                 "t": "p",
-                "x": "새 Thor 스킨은 Chris Hemsworth를 빼닮은 실사 얼굴에 납작한 Fortnite 특유의 머리 모양을 얹었다. Reddit 플레이어들은 Fortnite가 정체성을 잃을까 걱정한다. u/mahogakko는 “이번 Battle Pass는 HORRENDOUS(끔찍)하다”며 “‘사실적인’ 스킨은 전부 너무 별로다”라고 했다."
+                "x": "해상도 단계별로 학습한 AI 모델 여러 개를 이어 붙일 수도 있다. 4x 모델 두 개면 16x, 4x 뒤에 2x를 붙이면 8x다. 장면이나 쓸 수 있는 처리 능력에 따라 가장 알맞은 모델을 고른다."
+              },
+              {
+                "t": "p",
+                "x": "특허가 늘 실제 기능으로 출시되는 것은 아니다. 그래도 선택적 업스케일링이라면 PlayStation 6가 4K 120 FPS에 닿기 쉬워지고, PlayStation 6 휴대용 기기도 60 FPS를 지키기 수월해질 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Fortnite新スキンに\nAI-generated疑惑",
-          "body": "EpicはスキンのAI使用を認めていないが、キャラ設計への生成ツール活用は認めた。",
-          "mini_headline": "FortniteスキンにAI製疑惑",
+          "headline": "SonyがAI超解像を連結\n最大16倍に拡大する特許",
+          "body": "SonyはPlayStation 6の4K・120 FPSを助け得るAI技術を特許で示した。",
+          "mini_headline": "Sony特許、AIアップスケーラーを連結",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+                "cap": "最近特許化されたAdapative Super Resolutionにより、PlayStation 6は4K解像度・120 FPSのゲームプレイを実現しやすくなるかもしれない"
               },
               {
                 "t": "p",
-                "x": "Fortnite Infiniteはゲーム内のDrakeコンサート後に始まったが、最初の新スキン群は安っぽいモバイル広告に出てくるAI生成（AI-generated）の模造品のようで、AIっぽい（AI-looking）Leon Kennedyの模造品まである。Twitterユーザーの@IsabelleShoccは、目玉となる二つのスキンを「GeminiとClaude」と評した。"
+                "x": "Patentlyzeの報道によると、12月3日に米国で公開されたSonyの特許US 2026/0388001 A1は、Adaptive Super Resolutionについて記述している。プレイヤーがその瞬間に見ると予測される世界の一部だけをAIで鮮明にする技術だ。将来のPSSRアップスケーラーに搭載される可能性がある。"
               },
               {
                 "t": "p",
-                "x": "Epicはこれらのスキンが AIで作られたかどうかは明らかにしていないが、今年初めにはキャラクターやスキン、環境のデザインに生成ツールを使っていると認めている。Fortniteはすでにこのツールを使ってJames Earl JonesをDarth Vaderとして動かし、UEFNのAI生成（AI-generated）カスタムスキンにも活用している。さらにAIはUnreal Engine 6に直接組み込まれつつある。"
+                "x": "このシステムはカメラアングルやオブジェクトなどのシーン情報を記録し、対象の描画に必要なアセットを予測して小さなサブユニットに分割する。そして、見えている、またはまもなく見えるサブユニットだけを描画前にAI超解像に通し、結果を再利用のためにキャッシュする。"
               },
               {
                 "t": "p",
-                "x": "新しいThorスキンは、Chris Hemsworthにほぼそっくりな写実的な顔に、平板で昔ながらのFortnite風の髪を組み合わせている。Redditではプレイヤーが、Fortniteがアイデンティティを失うのではと懸念している。u/mahogakkoは「今回のBattle PassはHORRENDOUS（ひどすぎる）」「『リアル』なスキンはどれも見た目が最悪だ」と書いた。"
+                "x": "異なる解像度レベル向けに学習した複数のAIモデルを連結することもできる。4xモデル2つで16x、4xの後に2xで8xとなり、シーンや利用可能な処理能力に応じて最適なものを選ぶ。"
+              },
+              {
+                "t": "p",
+                "x": "特許が必ずしも製品の機能として実現するわけではないが、選択的なアップスケーリングによってPlayStation 6は4K・120 FPSを達成しやすくなり、PlayStation 6の携帯機も60 FPSを維持しやすくなる可能性がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "玩家称Fortnite新皮肤\n看似AI-generated",
-          "body": "Epic未确认这批写实战斗通行证皮肤是否用了AI，但称生成式工具辅助角色设计。",
-          "mini_headline": "Fortnite皮肤被指AI制作",
+          "headline": "Sony专利串联AI超分\n最高实现16倍放大",
+          "body": "Sony专利描述的AI技术或助PlayStation 6实现4K、120 FPS。",
+          "mini_headline": "Sony专利串联AI超分",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+                "cap": "借助近期获得专利的Adapative Super Resolution，PlayStation 6或许能更轻松地实现4K分辨率、120 FPS游戏画面"
               },
               {
                 "t": "p",
-                "x": "Fortnite Infinite在游戏内的Drake演唱会后登场，首批新皮肤看起来就像廉价手游广告里那些AI生成（AI-generated）的山寨货，甚至还有一个看着像AI做的（AI-looking）Leon Kennedy山寨版。Twitter用户@IsabelleShocc形容两款主打皮肤是“Gemini和Claude”。"
+                "x": "据Patentlyze报道，Sony于12月3日在美国公开的专利US 2026/0388001 A1描述了Adaptive Super Resolution技术，该技术仅用AI锐化预测玩家在特定时刻会看到的那部分世界。未来版本的PSSR超分辨率技术可能会采用它。"
               },
               {
                 "t": "p",
-                "x": "Epic尚未确认这些皮肤是否用AI制作，但今年早些时候曾确认正在用生成式工具设计角色、皮肤和场景。Fortnite已用这类工具让James Earl Jones化身Darth Vader，并用于UEFN中AI生成（AI-generated）的自定义皮肤，AI也正被直接整合进Unreal Engine 6。"
+                "x": "该系统会记录镜头角度和物体等场景信息，预测渲染对象所需的资源，将其拆分为小的子单元，并仅让可见或即将可见的子单元在绘制前经过AI超分辨率处理，同时缓存结果以便重复使用。"
               },
               {
                 "t": "p",
-                "x": "新的Thor皮肤有一张几乎与Chris Hemsworth一模一样的照片级写实面孔，头发却是扁平的经典Fortnite风格。Reddit上的玩家担心Fortnite会失去自身特色：“这个Battle Pass太HORRENDOUS（糟糕）了，”u/mahogakko说，“所有‘写实’皮肤都难看极了。”"
+                "x": "它可以串联多个针对不同分辨率级别训练的AI模型——两个4x模型可实现16x，一个4x加一个2x可实现8x——并根据场景或可用算力选择最合适的模型。"
+              },
+              {
+                "t": "p",
+                "x": "专利并不总会变成实际推出的功能，但选择性超分可能让PlayStation 6更容易实现4K、120 FPS，并帮助PlayStation 6掌机维持60 FPS。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Jugadores de Fortnite Infinite\nven skins \"AI-generated\"",
-          "body": "Epic no confirma IA en las skins realistas del pase, pero admite herramientas generativas en el diseño de personajes.",
-          "mini_headline": "Skins de Fortnite, ¿hechas con IA?",
+          "headline": "Patente de Sony encadena\nreescaladores de IA hasta 16x",
+          "body": "Una patente de Sony describe Adaptive Super Resolution, IA que podría llevar a PlayStation 6 a 4K a 120 FPS.",
+          "mini_headline": "Patente de Sony encadena reescaladores de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+                "cap": "PlayStation 6 podría alcanzar con más facilidad una resolución 4K y 120 FPS gracias a la recién patentada Adapative Super Resolution"
               },
               {
                 "t": "p",
-                "x": "Fortnite Infinite debutó tras el concierto de Drake dentro del juego, y su primer lote de skins nuevas parece sacado de las imitaciones generadas con IA (AI-generated) de los anuncios móviles baratos, hasta una imitación de Leon Kennedy con pinta de IA (AI-looking). La usuaria de Twitter @IsabelleShocc describió las dos skins principales como \"Gemini y Claude\"."
+                "x": "La patente de Sony US 2026/0388001 A1, publicada en Estados Unidos el 3 de diciembre según informó Patentlyze, describe Adaptive Super Resolution, que usa la IA solo para dar nitidez a la parte del mundo que se prevé que el jugador verá en cada momento. Futuras versiones del reescalador PSSR podrían incorporarla."
               },
               {
                 "t": "p",
-                "x": "Epic no ha confirmado si estas skins concretas se hicieron con IA, pero a principios de este año confirmó que usa herramientas generativas para diseñar personajes, skins y escenarios. Fortnite ya usó estas herramientas para dar vida a James Earl Jones como Darth Vader y para skins personalizadas generadas con IA (AI-generated) en UEFN, y la IA se está integrando directamente en Unreal Engine 6."
+                "x": "El sistema registra información de la escena, como el ángulo de cámara y los objetos, predice los recursos necesarios para renderizar un sujeto, los divide en pequeñas subunidades y solo pasa por la superresolución por IA las subunidades visibles o que pronto lo serán antes de dibujarlas, guardando los resultados en caché para reutilizarlos."
               },
               {
                 "t": "p",
-                "x": "La nueva skin de Thor tiene un rostro fotorrealista casi idéntico al de Chris Hemsworth, pero un pelo plano y clásico de Fortnite. En Reddit, los jugadores temen que Fortnite pierda su identidad: \"Este Battle Pass es HORRENDOUS (horrendo)\", dijo u/mahogakko. \"Todas las skins 'realistas' se ven fatal\"."
+                "x": "Puede encadenar varios modelos de IA entrenados para distintos niveles de resolución —dos modelos 4x dan 16x, y un 4x seguido de un 2x da 8x—, eligiendo el más adecuado según la escena o la potencia de procesamiento disponible."
+              },
+              {
+                "t": "p",
+                "x": "Las patentes no siempre se materializan en funciones comercializadas, pero el reescalado selectivo podría facilitar que PlayStation 6 alcance 4K a 120 FPS y ayudar a que una PlayStation 6 portátil mantenga 60 FPS."
               }
             ]
           }
@@ -943,105 +973,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Fortnite 새 스킨에\n“AI-generated”",
-          "body": "Epic은 실사풍 스킨의 AI 여부는 함구했지만 생성형 도구 사용은 인정했다.",
-          "mini_headline": "Fortnite 스킨 AI 제작 의혹",
+          "headline": "AI 업스케일러 연결해\n최대 16배 Sony 특허",
+          "body": "Sony 특허가 PlayStation 6의 4K 120 FPS용 AI를 담았다.",
+          "mini_headline": "Sony 특허, AI 업스케일러 연결",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+                "cap": "최근 특허를 받은 Adapative Super Resolution 덕분에 PlayStation 6는 4K 해상도, 120 FPS 게임플레이를 더 쉽게 달성할 수도 있다"
               },
               {
                 "t": "p",
-                "x": "Fortnite Infinite는 게임 속 Drake 콘서트 직후 시작됐는데, 첫 신규 스킨들은 싸구려 모바일 광고에 나오는 AI 생성(AI-generated) 짝퉁처럼 보인다. AI로 만든 듯한(AI-looking) Leon Kennedy 짝퉁까지 있다. Twitter 사용자 @IsabelleShocc는 대표 스킨 두 개를 “Gemini와 Claude”라고 표현했다."
+                "x": "Patentlyze 보도에 따르면 12월 3일 미국에서 공개된 Sony 특허 US 2026/0388001 A1은 Adaptive Super Resolution을 설명한다. 플레이어가 특정 순간에 보게 될 것으로 예측되는 세계의 일부만 AI로 선명하게 만드는 기술이다. 향후 PSSR 업스케일러 버전에 이 기술이 들어갈 수 있다."
               },
               {
                 "t": "p",
-                "x": "Epic은 이 스킨들을 AI로 만들었는지는 확인하지 않았지만, 올해 초 캐릭터와 스킨, 환경 디자인에 생성형 도구를 쓰고 있다고 확인한 바 있다. Fortnite는 이미 이 도구로 James Earl Jones를 Darth Vader로 재현했고 UEFN의 AI 생성(AI-generated) 커스텀 스킨에도 활용했으며, AI는 Unreal Engine 6에 직접 통합되고 있다."
+                "x": "이 시스템은 카메라 각도와 오브젝트 같은 장면 정보를 기록하고, 대상을 렌더링하는 데 필요한 에셋을 예측해 작은 하위 단위로 나눈다. 그런 다음 보이거나 곧 보일 하위 단위만 그리기 전에 AI 초해상도 처리를 거치고, 결과는 재사용할 수 있도록 캐시한다."
               },
               {
                 "t": "p",
-                "x": "새 Thor 스킨은 Chris Hemsworth와 거의 똑같은 실사 얼굴에 납작한 전형적 Fortnite 머리 모양을 얹었다. Reddit의 플레이어들은 Fortnite가 정체성을 잃을까 걱정한다. u/mahogakko는 “이번 Battle Pass는 HORRENDOUS(끔찍)하다”며 “‘사실적인’ 스킨은 전부 너무 별로다”라고 말했다."
+                "x": "서로 다른 해상도 단계에 맞춰 학습한 여러 AI 모델을 연결할 수도 있다. 4x 모델 두 개를 쓰면 16x, 4x 다음에 2x를 쓰면 8x가 되며, 장면이나 사용 가능한 처리 능력에 따라 가장 적절한 모델을 고른다."
+              },
+              {
+                "t": "p",
+                "x": "특허가 항상 실제 출시 기능으로 이어지는 것은 아니다. 하지만 선택적 업스케일링은 PlayStation 6가 4K 120 FPS를 달성하기 쉽게 하고, PlayStation 6 휴대용 기기가 60 FPS를 유지하는 데 도움이 될 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Fortnite新スキンに\nAI-generated疑惑",
-          "body": "EpicはスキンのAI使用を認めていないが、キャラ設計への生成ツール活用は認めた。",
-          "mini_headline": "FortniteスキンにAI製疑惑",
+          "headline": "SonyがAI超解像を連結\n最大16倍に拡大する特許",
+          "body": "SonyはPlayStation 6の4K・120 FPSを助け得るAI技術を特許で示した。",
+          "mini_headline": "Sony特許、AIアップスケーラーを連結",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+                "cap": "最近特許化されたAdapative Super Resolutionにより、PlayStation 6は4K解像度・120 FPSのゲームプレイを実現しやすくなるかもしれない"
               },
               {
                 "t": "p",
-                "x": "Fortnite Infiniteはゲーム内のDrakeコンサート後に始まったが、最初の新スキン群は安っぽいモバイル広告に出てくるAI生成（AI-generated）の模造品のようで、AIっぽい（AI-looking）Leon Kennedyの模造品まである。Twitterユーザーの@IsabelleShoccは、目玉となる二つのスキンを「GeminiとClaude」と評した。"
+                "x": "Patentlyzeの報道によると、12月3日に米国で公開されたSonyの特許US 2026/0388001 A1は、Adaptive Super Resolutionについて記述している。プレイヤーがその瞬間に見ると予測される世界の一部だけをAIで鮮明にする技術だ。将来のPSSRアップスケーラーに搭載される可能性がある。"
               },
               {
                 "t": "p",
-                "x": "Epicはこれらのスキンが AIで作られたかどうかは明らかにしていないが、今年初めにはキャラクターやスキン、環境のデザインに生成ツールを使っていると認めている。Fortniteはすでにこのツールを使ってJames Earl JonesをDarth Vaderとして動かし、UEFNのAI生成（AI-generated）カスタムスキンにも活用している。さらにAIはUnreal Engine 6に直接組み込まれつつある。"
+                "x": "このシステムはカメラアングルやオブジェクトなどのシーン情報を記録し、対象の描画に必要なアセットを予測して小さなサブユニットに分割する。そして、見えている、またはまもなく見えるサブユニットだけを描画前にAI超解像に通し、結果を再利用のためにキャッシュする。"
               },
               {
                 "t": "p",
-                "x": "新しいThorスキンは、Chris Hemsworthにほぼそっくりな写実的な顔に、平板で昔ながらのFortnite風の髪を組み合わせている。Redditではプレイヤーが、Fortniteがアイデンティティを失うのではと懸念している。u/mahogakkoは「今回のBattle PassはHORRENDOUS（ひどすぎる）」「『リアル』なスキンはどれも見た目が最悪だ」と書いた。"
+                "x": "異なる解像度レベル向けに学習した複数のAIモデルを連結することもできる。4xモデル2つで16x、4xの後に2xで8xとなり、シーンや利用可能な処理能力に応じて最適なものを選ぶ。"
+              },
+              {
+                "t": "p",
+                "x": "特許が必ずしも製品の機能として実現するわけではないが、選択的なアップスケーリングによってPlayStation 6は4K・120 FPSを達成しやすくなり、PlayStation 6の携帯機も60 FPSを維持しやすくなる可能性がある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "玩家称Fortnite新皮肤\n看似AI-generated",
-          "body": "Epic未确认这批写实战斗通行证皮肤是否用了AI，但称生成式工具辅助角色设计。",
-          "mini_headline": "Fortnite皮肤被指AI制作",
+          "headline": "Sony专利串联AI超分\n最高实现16倍放大",
+          "body": "Sony专利描述的AI技术或助PlayStation 6实现4K、120 FPS。",
+          "mini_headline": "Sony专利串联AI超分",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+                "cap": "借助近期获得专利的Adapative Super Resolution，PlayStation 6或许能更轻松地实现4K分辨率、120 FPS游戏画面"
               },
               {
                 "t": "p",
-                "x": "Fortnite Infinite在游戏内的Drake演唱会后登场，首批新皮肤看起来就像廉价手游广告里那些AI生成（AI-generated）的山寨货，甚至还有一个看着像AI做的（AI-looking）Leon Kennedy山寨版。Twitter用户@IsabelleShocc形容两款主打皮肤是“Gemini和Claude”。"
+                "x": "据Patentlyze报道，Sony于12月3日在美国公开的专利US 2026/0388001 A1描述了Adaptive Super Resolution技术，该技术仅用AI锐化预测玩家在特定时刻会看到的那部分世界。未来版本的PSSR超分辨率技术可能会采用它。"
               },
               {
                 "t": "p",
-                "x": "Epic尚未确认这些皮肤是否用AI制作，但今年早些时候曾确认正在用生成式工具设计角色、皮肤和场景。Fortnite已用这类工具让James Earl Jones化身Darth Vader，并用于UEFN中AI生成（AI-generated）的自定义皮肤，AI也正被直接整合进Unreal Engine 6。"
+                "x": "该系统会记录镜头角度和物体等场景信息，预测渲染对象所需的资源，将其拆分为小的子单元，并仅让可见或即将可见的子单元在绘制前经过AI超分辨率处理，同时缓存结果以便重复使用。"
               },
               {
                 "t": "p",
-                "x": "新的Thor皮肤有一张几乎与Chris Hemsworth一模一样的照片级写实面孔，头发却是扁平的经典Fortnite风格。Reddit上的玩家担心Fortnite会失去自身特色：“这个Battle Pass太HORRENDOUS（糟糕）了，”u/mahogakko说，“所有‘写实’皮肤都难看极了。”"
+                "x": "它可以串联多个针对不同分辨率级别训练的AI模型——两个4x模型可实现16x，一个4x加一个2x可实现8x——并根据场景或可用算力选择最合适的模型。"
+              },
+              {
+                "t": "p",
+                "x": "专利并不总会变成实际推出的功能，但选择性超分可能让PlayStation 6更容易实现4K、120 FPS，并帮助PlayStation 6掌机维持60 FPS。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Jugadores de Fortnite Infinite\nven skins \"AI-generated\"",
-          "body": "Epic no confirma IA en las skins realistas del pase, pero admite herramientas generativas en el diseño de personajes.",
-          "mini_headline": "Skins de Fortnite, ¿hechas con IA?",
+          "headline": "Patente de Sony encadena\nreescaladores de IA hasta 16x",
+          "body": "Una patente de Sony describe Adaptive Super Resolution, IA que podría llevar a PlayStation 6 a 4K a 120 FPS.",
+          "mini_headline": "Patente de Sony encadena reescaladores de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg?w=1600&h=900&fit=crop"
+                "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+                "cap": "PlayStation 6 podría alcanzar con más facilidad una resolución 4K y 120 FPS gracias a la recién patentada Adapative Super Resolution"
               },
               {
                 "t": "p",
-                "x": "Fortnite Infinite debutó tras el concierto de Drake dentro del juego, y su primer lote de skins nuevas parece sacado de las imitaciones generadas con IA (AI-generated) de los anuncios móviles baratos, hasta una imitación de Leon Kennedy con pinta de IA (AI-looking). La usuaria de Twitter @IsabelleShocc describió las dos skins principales como \"Gemini y Claude\"."
+                "x": "La patente de Sony US 2026/0388001 A1, publicada en Estados Unidos el 3 de diciembre según informó Patentlyze, describe Adaptive Super Resolution, que usa la IA solo para dar nitidez a la parte del mundo que se prevé que el jugador verá en cada momento. Futuras versiones del reescalador PSSR podrían incorporarla."
               },
               {
                 "t": "p",
-                "x": "Epic no ha confirmado si estas skins concretas se hicieron con IA, pero a principios de este año confirmó que usa herramientas generativas para diseñar personajes, skins y escenarios. Fortnite ya usó estas herramientas para dar vida a James Earl Jones como Darth Vader y para skins personalizadas generadas con IA (AI-generated) en UEFN, y la IA se está integrando directamente en Unreal Engine 6."
+                "x": "El sistema registra información de la escena, como el ángulo de cámara y los objetos, predice los recursos necesarios para renderizar un sujeto, los divide en pequeñas subunidades y solo pasa por la superresolución por IA las subunidades visibles o que pronto lo serán antes de dibujarlas, guardando los resultados en caché para reutilizarlos."
               },
               {
                 "t": "p",
-                "x": "La nueva skin de Thor tiene un rostro fotorrealista casi idéntico al de Chris Hemsworth, pero un pelo plano y clásico de Fortnite. En Reddit, los jugadores temen que Fortnite pierda su identidad: \"Este Battle Pass es HORRENDOUS (horrendo)\", dijo u/mahogakko. \"Todas las skins 'realistas' se ven fatal\"."
+                "x": "Puede encadenar varios modelos de IA entrenados para distintos niveles de resolución —dos modelos 4x dan 16x, y un 4x seguido de un 2x da 8x—, eligiendo el más adecuado según la escena o la potencia de procesamiento disponible."
+              },
+              {
+                "t": "p",
+                "x": "Las patentes no siempre se materializan en funciones comercializadas, pero el reescalado selectivo podría facilitar que PlayStation 6 alcance 4K a 120 FPS y ayudar a que una PlayStation 6 portátil mantenga 60 FPS."
               }
             ]
           }
@@ -1049,231 +1099,311 @@
       }
     },
     {
-      "id": "gamerant-ai-tool-writer-cuts",
-      "source_lang": "en",
+      "id": "gta6-pcport-claude-arrest",
+      "source_lang": "ja",
       "eyebrow": "AI NEWS",
-      "headline": "Game Rant 감원\n자체 AI 도구 도입",
-      "body": "Game Rant가 기사 아이디어를 내는 AI 도구를 들이고 필진을 줄였다.",
-      "mini_headline": "Game Rant, AI 도입·필진 감축",
+      "headline": "GTA6 PC 이식 제작자\nClaude 악용 체포설",
+      "body": "GTA6 PC 이식 제작자 체포 사유가 저작권 아닌 Claude 악용이라고 한다.",
+      "mini_headline": "GTA6 이식 제작자 체포설",
       "tool": "Games",
-      "source": "Aftermath",
-      "url": "https://aftermath.site/game-rant-ai-layoffs-valnet/",
-      "accent": "#ff5a4d",
+      "source": "AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261205-482984/",
+      "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+            "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
           },
           {
             "t": "p",
-            "x": "Valnet 소유(Valnet-owned) 사이트 Game Rant가 기사 최소 할당량과 보수 체계를 새로 정하고, 기사 아이디어와 편집 방향을 제안하는 AI 도구를 내놓았다. 11월 Game Rant에는 대대적인 변화가 있었고, 기사를 구상하고 초안을 미리 채우고 편집까지 하는 사내 AI 기반(AI-powered) 편집 시스템도 그중 하나다."
+            "x": "12월 3일 Grand Theft Auto VI(GTA6) 비공식 PC 이식 프로젝트 \"Leonida Legacy\"의 창설자 Orkan이 개발 종료를 알렸다. Rockstar Games의 요청 때문이 아니라 \"Claude Opus 5.5\"와 얽힌 '손해배상' 탓이라는 설명이다. GitHub 페이지도 내려갔다."
           },
           {
             "t": "p",
-            "x": "11월 16일 Valnet의 William Harris와 Rony Arzoumanian이 연 타운홀에서 기고자들은 새 조건을 들었다. 월 기본급 $1,250에 1,000 세션당 $3를 얹고, 한 달에 90건을 직접 발행해야 한다. 보너스를 빼면 기사당 약 $13.89다. 한 참석자는 이번 변화를 “엄청난, 뭐랄까, 뺨 맞은 기분”이라고 했고, 한 전직 기고자는 “예전에 받던 돈의 25% 정도에 일은 세 배”라고 말했다."
+            "x": "Orkan은 Discord 서버에서 \"Claude Opus 5.5\"의 익스플로잇(취약점)을 이용한 탓에 60만 달러(약 9640만 엔)의 손해배상을 청구받았다고 밝혔다. 지금은 막힌 취약점이지만, 이를 이용해 모델을 사실상 무제한으로 써 왔다는 것이다. 다른 프로젝트 멤버는 Orkan이 경찰에 체포됐다고 전했다."
+          },
+          {
+            "t": "p",
+            "x": "Orkan은 이후 Discord에서 거론된 금액이 벌금이나 제재금이 아니라 Claude AI 토큰 사용분일 뿐이라고 해명했다. 프로젝트와는 선을 긋고 개발에 돌아가지 않겠다고 했다."
+          },
+          {
+            "t": "p",
+            "x": "정보는 모두 프로젝트 멤버에게서 나왔고, 아직 공식 발표나 공식 문서는 없다. Take-Two Interactive는 관련 GitHub 저장소 3000개 이상을 상대로 DMCA 삭제 요청을 냈다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Game Rant pairs writer cuts\nwith an in-house AI tool",
-          "body": "Game Rant added an AI tool that pitches story ideas and angles while setting article minimums and cutting writers.",
-          "mini_headline": "Game Rant adds AI, cuts writers",
+        "ja": {
+          "headline": "GTA6非公式PC移植の作者\nClaude悪用で逮捕と報告",
+          "body": "GTA6非公式PC移植の作者が、著作権でなくClaude不正利用で逮捕されたと報告された。",
+          "mini_headline": "GTA6移植者、逮捕の報告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
               },
               {
                 "t": "p",
-                "x": "The Valnet-owned site has instituted new article minimums, a new pay structure, and rolled out an AI tool that suggests story ideas and editorial angles. Sweeping changes rolled out at Game Rant in November, including a new in-house, AI-powered editorial system that can ideate, pre-fill and edit articles."
+                "x": "12月3日、『グランド・セフト・オートVI（GTA6）』の非公式PC向け移植プロジェクト「Leonida Legacy」について、創設者のOrkan氏が開発終了を発表した。中止の理由はRockstar Gamesの要請ではなく、「Claude Opus 5.5」に関する“損害賠償”を受けてのものだという。GitHubのページも削除されている。"
               },
               {
                 "t": "p",
-                "x": "At a town hall on November 16, run by Valnet's William Harris and Rony Arzoumanian, contributors were told of a base rate of $1,250 a month plus $3 per 1,000 sessions, and a standard of 90 self-published articles per month — about $13.89 per article before bonuses. One attendee called the changes \"a huge, kind of, slap in the face\"; a former contributor said: \"It's triple the amount of work for like 25% of what I was getting paid before.\""
+                "x": "同氏はDiscordサーバー内で、「Claude Opus 5.5」のエクスプロイト（脆弱性）を利用したことで、60万ドル（約9640万円）の損害賠償を請求されたと説明。現在は修正済みの脆弱性だが、これを用い事実上無制限に同モデルを利用していたとのことだ。なお他プロジェクトメンバーによると、Orkan氏は警察に逮捕されたとしている。"
+              },
+              {
+                "t": "p",
+                "x": "Orkan氏はその後、Discordで言及された金額はClaude AIのトークン使用分のみで、罰金や制裁金ではないと声明。プロジェクトから距離を取り、開発には戻らないとしている。"
+              },
+              {
+                "t": "p",
+                "x": "いずれの情報もプロジェクトメンバーによるもので、現時点で公式発表や公式の書類はない。Take-Two Interactiveは関連する3000件以上のGitHubリポジトリにDMCA削除申請をおこなっている。"
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "GTA6 unofficial PC port creator\nreportedly arrested over Claude",
+          "body": "The creator of an unofficial GTA6 PC port was reportedly arrested over Claude misuse, not copyright.",
+          "mini_headline": "GTA6 porter reportedly arrested",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
+              },
+              {
+                "t": "p",
+                "x": "On December 3, Orkan, founder of \"Leonida Legacy,\" an unofficial PC port project for Grand Theft Auto VI (GTA6), announced the end of development. The cancellation reportedly came not at Rockstar Games' request but in response to \"damages\" related to \"Claude Opus 5.5.\" The project's GitHub page has also been deleted."
+              },
+              {
+                "t": "p",
+                "x": "On the project's Discord server, Orkan explained that a damages claim of $600,000 (about ¥96.4 million) had been made over the use of an exploit (vulnerability) in \"Claude Opus 5.5.\" The vulnerability has since been fixed, but Orkan had used it to access the model with effectively no limits. According to other project members, Orkan was arrested by police."
+              },
+              {
+                "t": "p",
+                "x": "Orkan later stated that the amount mentioned on Discord covered only Claude AI token usage and was not a fine or penalty, and said they are stepping away from the project and will not return to development."
+              },
+              {
+                "t": "p",
+                "x": "All of this information comes from project members; there is no official announcement or official documentation at this point. Take-Two Interactive has filed DMCA takedown requests against more than 3,000 related GitHub repositories."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Game Rant 감원\n자체 AI 도구 도입",
-          "body": "Game Rant가 기사 아이디어를 내는 AI 도구를 들이고 필진을 줄였다.",
-          "mini_headline": "Game Rant, AI 도입·필진 감축",
+          "headline": "GTA6 PC 이식 제작자\nClaude 악용 체포설",
+          "body": "GTA6 PC 이식 제작자 체포 사유가 저작권 아닌 Claude 악용이라고 한다.",
+          "mini_headline": "GTA6 이식 제작자 체포설",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Valnet 소유(Valnet-owned) 사이트 Game Rant가 기사 최소 할당량과 보수 체계를 새로 정하고, 기사 아이디어와 편집 방향을 제안하는 AI 도구를 내놓았다. 11월 Game Rant에는 대대적인 변화가 있었고, 기사를 구상하고 초안을 미리 채우고 편집까지 하는 사내 AI 기반(AI-powered) 편집 시스템도 그중 하나다."
+                "x": "12월 3일 Grand Theft Auto VI(GTA6) 비공식 PC 이식 프로젝트 \"Leonida Legacy\"의 창설자 Orkan이 개발 종료를 알렸다. Rockstar Games의 요청 때문이 아니라 \"Claude Opus 5.5\"와 얽힌 '손해배상' 탓이라는 설명이다. GitHub 페이지도 내려갔다."
               },
               {
                 "t": "p",
-                "x": "11월 16일 Valnet의 William Harris와 Rony Arzoumanian이 연 타운홀에서 기고자들은 새 조건을 들었다. 월 기본급 $1,250에 1,000 세션당 $3를 얹고, 한 달에 90건을 직접 발행해야 한다. 보너스를 빼면 기사당 약 $13.89다. 한 참석자는 이번 변화를 “엄청난, 뭐랄까, 뺨 맞은 기분”이라고 했고, 한 전직 기고자는 “예전에 받던 돈의 25% 정도에 일은 세 배”라고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Game Rantが人員減\n社内AIツールも導入",
-          "body": "Game Rantは記事案を出すAIツールを導入し、最低本数を設けてライターを減らした。",
-          "mini_headline": "Game Rant、AI導入でライター削減",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+                "x": "Orkan은 Discord 서버에서 \"Claude Opus 5.5\"의 익스플로잇(취약점)을 이용한 탓에 60만 달러(약 9640만 엔)의 손해배상을 청구받았다고 밝혔다. 지금은 막힌 취약점이지만, 이를 이용해 모델을 사실상 무제한으로 써 왔다는 것이다. 다른 프로젝트 멤버는 Orkan이 경찰에 체포됐다고 전했다."
               },
               {
                 "t": "p",
-                "x": "Valnet傘下（Valnet-owned）のGame Rantは、新たな記事の最低本数と新しい報酬体系を導入し、記事のアイデアや編集上の切り口を提案するAIツールを展開した。11月にGame Rantで大規模な変更が実施され、その中には記事の着想、事前入力、編集ができる新しい社内のAI搭載（AI-powered）編集システムも含まれる。"
+                "x": "Orkan은 이후 Discord에서 거론된 금액이 벌금이나 제재금이 아니라 Claude AI 토큰 사용분일 뿐이라고 해명했다. 프로젝트와는 선을 긋고 개발에 돌아가지 않겠다고 했다."
               },
               {
                 "t": "p",
-                "x": "ValnetのWilliam HarrisとRony Arzoumanianが11月16日に開いたタウンホールで、寄稿者たちには月額$1,250の基本給に1,000セッションごとに$3を加える報酬と、月90本の自主公開記事という基準が示された。ボーナスを除けば1本あたり約$13.89だ。ある参加者はこの変更を「なんというか、ものすごい侮辱」と呼び、元寄稿者は「以前の報酬の25%ほどで、仕事量は三倍だ」と語った。"
+                "x": "정보는 모두 프로젝트 멤버에게서 나왔고, 아직 공식 발표나 공식 문서는 없다. Take-Two Interactive는 관련 GitHub 저장소 3000개 이상을 상대로 DMCA 삭제 요청을 냈다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Game Rant裁减写手\n同时引入自研AI工具",
-          "body": "Game Rant引入能提出选题和角度的AI工具，同时设定发稿底线并裁减写手。",
-          "mini_headline": "Game Rant引入AI并裁减写手",
+          "headline": "GTA6非官方PC移植作者\n传因滥用Claude被捕",
+          "body": "GTA6非官方PC移植作者据报因滥用Claude而非版权问题被捕。",
+          "mini_headline": "GTA6移植作者传被捕",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
               },
               {
                 "t": "p",
-                "x": "这家Valnet旗下（Valnet-owned）的网站设定了新的最低发稿量和新的薪酬结构，并推出一款能建议选题和编辑角度的AI工具。11月，Game Rant推行了全面改革，其中包括一套新的自研AI驱动（AI-powered）编辑系统，可以构思、预填和编辑文章。"
+                "x": "12月3日，《Grand Theft Auto VI》（GTA6）非官方PC移植项目“Leonida Legacy”的创始人Orkan宣布终止开发。据称，停止开发并非因为Rockstar Games的要求，而是由于与“Claude Opus 5.5”相关的“损害赔偿”。其GitHub页面也已删除。"
               },
               {
                 "t": "p",
-                "x": "在11月16日由Valnet的William Harris和Rony Arzoumanian主持的全员大会上，撰稿人被告知底薪为每月$1,250，另加每1,000次访问$3，并须每月自行发布90篇文章——不计奖金，每篇约$13.89。一位与会者称这些变化“是一记，怎么说呢，响亮的耳光”；一位前撰稿人说：“工作量是三倍，收入却只有以前的25%左右。”"
+                "x": "Orkan在Discord服务器中解释称，因利用“Claude Opus 5.5”的漏洞（exploit），被索赔60万美元（约9640万日元）。该漏洞目前已修复，但此前其借此几乎无限制地使用该模型。另据其他项目成员称，Orkan已被警方逮捕。"
+              },
+              {
+                "t": "p",
+                "x": "Orkan随后声明，Discord中提到的金额仅为Claude AI的token使用费用，并非罚款或制裁金，并表示将远离该项目，不再回归开发。"
+              },
+              {
+                "t": "p",
+                "x": "上述信息均来自项目成员，目前尚无官方公告或正式文件。Take-Two Interactive已对超过3000个相关GitHub仓库提交DMCA删除请求。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Game Rant recorta redactores\ny suma una herramienta de IA",
-          "body": "Game Rant sumó una herramienta de IA que propone ideas y enfoques, fijó mínimos de artículos y recortó redactores.",
-          "mini_headline": "Game Rant suma IA y recorta redactores",
+          "headline": "Autor de port no oficial de GTA6\ndetenido por abusar de Claude",
+          "body": "El autor de un port no oficial de GTA6 para PC habría sido detenido por abusar de Claude, no por derechos de autor.",
+          "mini_headline": "Autor de port de GTA6, detenido según informes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
               },
               {
                 "t": "p",
-                "x": "El sitio, propiedad de Valnet (Valnet-owned), ha establecido nuevos mínimos de artículos y una nueva estructura de pago, y ha lanzado una herramienta de IA que sugiere ideas de noticias y enfoques editoriales. En noviembre llegaron cambios de gran alcance a Game Rant, entre ellos un nuevo sistema editorial interno impulsado por IA (AI-powered) capaz de idear, prerrellenar y editar artículos."
+                "x": "El 3 de diciembre, Orkan, fundador de \"Leonida Legacy\", un proyecto no oficial para llevar Grand Theft Auto VI (GTA6) a PC, anunció el fin del desarrollo. Según se indicó, el motivo de la cancelación no fue una petición de Rockstar Games, sino una \"indemnización por daños\" relacionada con \"Claude Opus 5.5\". La página de GitHub también ha sido eliminada."
               },
               {
                 "t": "p",
-                "x": "En una reunión general celebrada el 16 de noviembre y dirigida por William Harris y Rony Arzoumanian, de Valnet, se informó a los colaboradores de una tarifa base de $1,250 al mes más $3 por cada 1,000 sesiones, y de un estándar de 90 artículos autopublicados al mes: unos $13.89 por artículo antes de bonificaciones. Un asistente calificó los cambios de \"una enorme, por así decirlo, bofetada\"; un excolaborador dijo: \"Es el triple de trabajo por algo así como el 25% de lo que me pagaban antes\"."
+                "x": "En el servidor de Discord, Orkan explicó que se le reclamaron 600.000 dólares (unos 96,4 millones de yenes) por daños tras aprovechar un exploit (vulnerabilidad) de \"Claude Opus 5.5\". La vulnerabilidad ya está corregida, pero la había usado para utilizar el modelo de forma prácticamente ilimitada. Según otros miembros del proyecto, Orkan fue detenido por la policía."
+              },
+              {
+                "t": "p",
+                "x": "Orkan declaró después que la cantidad mencionada en Discord correspondía solo al uso de tokens de Claude AI y que no era una multa ni una sanción. Se ha distanciado del proyecto y no volverá al desarrollo."
+              },
+              {
+                "t": "p",
+                "x": "Toda la información procede de miembros del proyecto y por ahora no hay ningún anuncio ni documento oficial. Take-Two Interactive ha presentado solicitudes de retirada por DMCA contra más de 3.000 repositorios de GitHub relacionados."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Game Rant 감원\n자체 AI 도구 도입",
-          "body": "Game Rant가 기사 아이디어를 내는 AI 도구를 들이고 필진을 줄였다.",
-          "mini_headline": "Game Rant, AI 도입·필진 감축",
+        "en": {
+          "headline": "GTA6 unofficial PC port creator\nreportedly arrested over Claude",
+          "body": "The creator of an unofficial GTA6 PC port was reportedly arrested over Claude misuse, not copyright.",
+          "mini_headline": "GTA6 porter reportedly arrested",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Valnet 소유(Valnet-owned) 사이트인 Game Rant가 새 기사 최소 할당량과 새 보수 체계를 도입하고, 기사 아이디어와 편집 방향을 제안하는 AI 도구를 내놓았다. 11월 Game Rant에는 전면적인 변화가 적용됐는데, 기사를 구상하고 미리 채우고 편집할 수 있는 새 사내 AI 기반(AI-powered) 편집 시스템도 그중 하나다."
+                "x": "On December 3, Orkan, founder of \"Leonida Legacy,\" an unofficial PC port project for Grand Theft Auto VI (GTA6), announced the end of development. The cancellation reportedly came not at Rockstar Games' request but in response to \"damages\" related to \"Claude Opus 5.5.\" The project's GitHub page has also been deleted."
               },
               {
                 "t": "p",
-                "x": "11월 16일 Valnet의 William Harris와 Rony Arzoumanian이 진행한 타운홀에서 기고자들은 월 기본급 $1,250에 1,000 세션당 $3를 더하는 구조와 월 90건 자체 발행 기준을 안내받았다. 보너스를 빼면 기사당 약 $13.89다. 한 참석자는 이번 변화를 “엄청난, 뭐랄까, 뺨 맞은 기분”이라고 했고, 한 전직 기고자는 “예전에 받던 돈의 25% 정도에 일은 세 배”라고 말했다."
+                "x": "On the project's Discord server, Orkan explained that a damages claim of $600,000 (about ¥96.4 million) had been made over the use of an exploit (vulnerability) in \"Claude Opus 5.5.\" The vulnerability has since been fixed, but Orkan had used it to access the model with effectively no limits. According to other project members, Orkan was arrested by police."
+              },
+              {
+                "t": "p",
+                "x": "Orkan later stated that the amount mentioned on Discord covered only Claude AI token usage and was not a fine or penalty, and said they are stepping away from the project and will not return to development."
+              },
+              {
+                "t": "p",
+                "x": "All of this information comes from project members; there is no official announcement or official documentation at this point. Take-Two Interactive has filed DMCA takedown requests against more than 3,000 related GitHub repositories."
               }
             ]
           }
         },
-        "ja": {
-          "headline": "Game Rantが人員減\n社内AIツールも導入",
-          "body": "Game Rantは記事案を出すAIツールを導入し、最低本数を設けてライターを減らした。",
-          "mini_headline": "Game Rant、AI導入でライター削減",
+        "ko": {
+          "headline": "GTA6 PC 이식 제작자\nClaude 악용 체포설",
+          "body": "GTA6 PC 이식 제작자가 저작권 아닌 Claude 악용으로 체포됐다고 한다.",
+          "mini_headline": "GTA6 이식 제작자 체포설",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
               },
               {
                 "t": "p",
-                "x": "Valnet傘下（Valnet-owned）のGame Rantは、新たな記事の最低本数と新しい報酬体系を導入し、記事のアイデアや編集上の切り口を提案するAIツールを展開した。11月にGame Rantで大規模な変更が実施され、その中には記事の着想、事前入力、編集ができる新しい社内のAI搭載（AI-powered）編集システムも含まれる。"
+                "x": "12월 3일, Grand Theft Auto VI(GTA6)의 비공식 PC 이식 프로젝트 \"Leonida Legacy\"의 창설자 Orkan이 개발 종료를 발표했다. 중단 이유는 Rockstar Games의 요청이 아니라 \"Claude Opus 5.5\"와 관련된 '손해배상' 때문이라고 한다. GitHub 페이지도 삭제됐다."
               },
               {
                 "t": "p",
-                "x": "ValnetのWilliam HarrisとRony Arzoumanianが11月16日に開いたタウンホールで、寄稿者たちには月額$1,250の基本給に1,000セッションごとに$3を加える報酬と、月90本の自主公開記事という基準が示された。ボーナスを除けば1本あたり約$13.89だ。ある参加者はこの変更を「なんというか、ものすごい侮辱」と呼び、元寄稿者は「以前の報酬の25%ほどで、仕事量は三倍だ」と語った。"
+                "x": "Orkan은 Discord 서버에서 \"Claude Opus 5.5\"의 익스플로잇(취약점)을 이용한 탓에 60만 달러(약 9640만 엔)의 손해배상을 청구받았다고 설명했다. 지금은 수정된 취약점이지만, 이를 이용해 이 모델을 사실상 무제한으로 써 왔다는 것이다. 다른 프로젝트 멤버에 따르면 Orkan은 경찰에 체포됐다."
+              },
+              {
+                "t": "p",
+                "x": "Orkan은 이후 Discord에서 언급된 금액은 Claude AI 토큰 사용분일 뿐 벌금이나 제재금이 아니라는 입장을 냈다. 프로젝트와 거리를 두고 개발에는 돌아가지 않겠다고 했다."
+              },
+              {
+                "t": "p",
+                "x": "모든 정보는 프로젝트 멤버에게서 나온 것으로, 현재까지 공식 발표나 공식 문서는 없다. Take-Two Interactive는 관련 GitHub 저장소 3000개 이상에 DMCA 삭제 요청을 냈다."
               }
             ]
           }
         },
         "zh": {
-          "headline": "Game Rant裁减写手\n同时引入自研AI工具",
-          "body": "Game Rant引入能提出选题和角度的AI工具，同时设定发稿底线并裁减写手。",
-          "mini_headline": "Game Rant引入AI并裁减写手",
+          "headline": "GTA6非官方PC移植作者\n传因滥用Claude被捕",
+          "body": "GTA6非官方PC移植作者据报因滥用Claude而非版权问题被捕。",
+          "mini_headline": "GTA6移植作者传被捕",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
               },
               {
                 "t": "p",
-                "x": "这家Valnet旗下（Valnet-owned）的网站设定了新的最低发稿量和新的薪酬结构，并推出一款能建议选题和编辑角度的AI工具。11月，Game Rant推行了全面改革，其中包括一套新的自研AI驱动（AI-powered）编辑系统，可以构思、预填和编辑文章。"
+                "x": "12月3日，《Grand Theft Auto VI》（GTA6）非官方PC移植项目“Leonida Legacy”的创始人Orkan宣布终止开发。据称，停止开发并非因为Rockstar Games的要求，而是由于与“Claude Opus 5.5”相关的“损害赔偿”。其GitHub页面也已删除。"
               },
               {
                 "t": "p",
-                "x": "在11月16日由Valnet的William Harris和Rony Arzoumanian主持的全员大会上，撰稿人被告知底薪为每月$1,250，另加每1,000次访问$3，并须每月自行发布90篇文章——不计奖金，每篇约$13.89。一位与会者称这些变化“是一记，怎么说呢，响亮的耳光”；一位前撰稿人说：“工作量是三倍，收入却只有以前的25%左右。”"
+                "x": "Orkan在Discord服务器中解释称，因利用“Claude Opus 5.5”的漏洞（exploit），被索赔60万美元（约9640万日元）。该漏洞目前已修复，但此前其借此几乎无限制地使用该模型。另据其他项目成员称，Orkan已被警方逮捕。"
+              },
+              {
+                "t": "p",
+                "x": "Orkan随后声明，Discord中提到的金额仅为Claude AI的token使用费用，并非罚款或制裁金，并表示将远离该项目，不再回归开发。"
+              },
+              {
+                "t": "p",
+                "x": "上述信息均来自项目成员，目前尚无官方公告或正式文件。Take-Two Interactive已对超过3000个相关GitHub仓库提交DMCA删除请求。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Game Rant recorta redactores\ny suma una herramienta de IA",
-          "body": "Game Rant sumó una herramienta de IA que propone ideas y enfoques, fijó mínimos de artículos y recortó redactores.",
-          "mini_headline": "Game Rant suma IA y recorta redactores",
+          "headline": "Autor de port no oficial de GTA6\ndetenido por abusar de Claude",
+          "body": "El autor de un port no oficial de GTA6 para PC habría sido detenido por abusar de Claude, no por derechos de autor.",
+          "mini_headline": "Autor de port de GTA6, detenido según informes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-12.09.56---PM-1.png"
+                "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
               },
               {
                 "t": "p",
-                "x": "El sitio, propiedad de Valnet (Valnet-owned), ha establecido nuevos mínimos de artículos y una nueva estructura de pago, y ha lanzado una herramienta de IA que sugiere ideas de noticias y enfoques editoriales. En noviembre llegaron cambios de gran alcance a Game Rant, entre ellos un nuevo sistema editorial interno impulsado por IA (AI-powered) capaz de idear, prerrellenar y editar artículos."
+                "x": "El 3 de diciembre, Orkan, fundador de \"Leonida Legacy\", un proyecto no oficial para llevar Grand Theft Auto VI (GTA6) a PC, anunció el fin del desarrollo. Según se indicó, el motivo de la cancelación no fue una petición de Rockstar Games, sino una \"indemnización por daños\" relacionada con \"Claude Opus 5.5\". La página de GitHub también ha sido eliminada."
               },
               {
                 "t": "p",
-                "x": "En una reunión general celebrada el 16 de noviembre y dirigida por William Harris y Rony Arzoumanian, de Valnet, se informó a los colaboradores de una tarifa base de $1,250 al mes más $3 por cada 1,000 sesiones, y de un estándar de 90 artículos autopublicados al mes: unos $13.89 por artículo antes de bonificaciones. Un asistente calificó los cambios de \"una enorme, por así decirlo, bofetada\"; un excolaborador dijo: \"Es el triple de trabajo por algo así como el 25% de lo que me pagaban antes\"."
+                "x": "En el servidor de Discord, Orkan explicó que se le reclamaron 600.000 dólares (unos 96,4 millones de yenes) por daños tras aprovechar un exploit (vulnerabilidad) de \"Claude Opus 5.5\". La vulnerabilidad ya está corregida, pero la había usado para utilizar el modelo de forma prácticamente ilimitada. Según otros miembros del proyecto, Orkan fue detenido por la policía."
+              },
+              {
+                "t": "p",
+                "x": "Orkan declaró después que la cantidad mencionada en Discord correspondía solo al uso de tokens de Claude AI y que no era una multa ni una sanción. Se ha distanciado del proyecto y no volverá al desarrollo."
+              },
+              {
+                "t": "p",
+                "x": "Toda la información procede de miembros del proyecto y por ahora no hay ningún anuncio ni documento oficial. Take-Two Interactive ha presentado solicitudes de retirada por DMCA contra más de 3.000 repositorios de GitHub relacionados."
               }
             ]
           }
@@ -1281,431 +1411,351 @@
       }
     },
     {
-      "id": "agf-babechat-zenit-ai-chat",
-      "source_lang": "ko",
+      "id": "ingamejob-eu-dev-report",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 채팅도 게임이다\n베이비챗·젠잇",
-      "body": "AI 채팅 플랫폼 두 곳이 AGF 2026에서 캐릭터 대화를 게임으로 내세웠다.",
-      "mini_headline": "AI 채팅도 게임이다",
+      "headline": "InGame Job 조사\n유럽 스튜디오 AI 활용",
+      "body": "InGame Job 2026 보고서가 유럽 게임업계 연봉·AI·근무 환경을 짚었다.",
+      "mini_headline": "유럽 스튜디오 AI 활용 조사",
       "tool": "Games",
-      "source": "This Is Game",
-      "url": "https://www.thisisgame.com/articles/433955?newsId=263",
+      "source": "80 Level",
+      "url": "https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs/",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+            "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
           },
           {
             "t": "p",
-            "x": "올해 국내 게임·서브컬처 행사장에서 눈에 띄는 변화 중 하나는 AI 챗봇 서비스의 약진입니다. 지난 지스타 2026에 ‘크랙’이 참가해 화제를 모은 데 이어, 이번 AGF 2026 현장에서는 2년 연속 부스를 연 ‘베이비챗’과 “그곳이 터져 죽습니다” 밈으로 이름을 알린 ‘젠잇’이 나란히 관람객을 맞이했습니다."
+            "x": "InGame Job이 연례 Big Games Industry Employment Survey의 10번째 판을 내놨다. 유럽 39개국 게임업계 종사자 1,829명이 응답했고, 연봉·해고·이직·충성도·근무 형태·AI 도입·웰빙을 두루 살폈다."
           },
           {
             "t": "p",
-            "x": "AI 챗봇이 서브컬처 행사에 뛰어드는 이유에 대해 두 회사는 입을 모아 “AI 채팅 역시 게임의 일환으로 볼 수 있게 됐다”고 답했습니다. 음악과 그래픽, 스토리, 체험이 한데 어우러진 종합 엔터테인먼트가 게임이라면, 이제는 AI 채팅도 그와 크게 다르지 않다는 설명입니다."
+            "x": "직원 충성도는 3년 연속 내리막이다. eNPS는 2024년 +9.7에서 -9.8로 떨어졌다. 지난 12개월 사이 응답자 30%가 해고를 겪었지만 승진자는 11%뿐이었다. 이직자 37%는 직급이나 연봉을 낮춰 옮겼는데, 2025년 28%보다 늘었다."
           },
           {
             "t": "p",
-            "x": "실제로 베이비챗은 비주얼 노블 스타일의 채팅과 자체 IP 굿즈에 더해, 이번 행사에서는 남성 잡지 <맥심>을 테마로 한 바니걸 캐릭터들로 시선을 사로잡았습니다. 올해 처음 AGF를 찾은 젠잇 역시 자체 IP를 주제로 만든 음악과 굿즈를 앞세워 많은 관람객의 발길을 모았는데요."
+            "x": "고용 안정성 점수는 5점 만점에 2.05점에 그쳤고, 31%는 내년 안에 해고될까 걱정한다."
           },
           {
             "t": "p",
-            "x": "이제는 게임의 영역으로 성큼 들어온 두 AI 챗봇 부스의 풍경을 사진으로 담아봤습니다."
+            "x": "응답자 78%는 지난 한 해 AI로 일하는 방식이 달라졌다고 답했다. 그렇다고 가장 큰 걱정이 AI에 일자리를 빼앗기는 것만은 아니다. 61%는 회사가 근무 여건은 그대로 둔 채 AI를 내세워 더 빨리 일하라고 몰아붙일까 우려한다."
           },
           {
-            "t": "img",
-            "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-          },
-          {
-            "t": "img",
-            "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-          },
-          {
-            "t": "img",
-            "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+            "t": "p",
+            "x": "설문은 2026년 3월부터 6월까지 익명으로 진행됐다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "AI 채팅도 게임이다\n베이비챗·젠잇",
-          "body": "AI 채팅 플랫폼 두 곳이 AGF 2026에서 캐릭터 대화를 게임으로 내세웠다.",
-          "mini_headline": "AI 채팅도 게임이다",
+        "en": {
+          "headline": "InGame Job survey tracks AI\nuse across European studios",
+          "body": "InGame Job's 2026 report surveys salaries, AI adoption and working conditions across the European games industry.",
+          "mini_headline": "Survey tracks AI in EU studios",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+                "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
               },
               {
                 "t": "p",
-                "x": "올해 국내 게임·서브컬처 행사장에서 눈에 띄는 변화 중 하나는 AI 챗봇 서비스의 약진입니다. 지난 지스타 2026에 ‘크랙’이 참가해 화제를 모은 데 이어, 이번 AGF 2026 현장에서는 2년 연속 부스를 연 ‘베이비챗’과 “그곳이 터져 죽습니다” 밈으로 이름을 알린 ‘젠잇’이 나란히 관람객을 맞이했습니다."
+                "x": "InGame Job has released the 10th edition of its annual Big Games Industry Employment Survey, covering salaries, layoffs, job mobility, loyalty, work models, AI adoption and well-being, based on 1,829 games industry professionals in 39 European countries."
               },
               {
                 "t": "p",
-                "x": "AI 챗봇이 서브컬처 행사에 뛰어드는 이유에 대해 두 회사는 입을 모아 “AI 채팅 역시 게임의 일환으로 볼 수 있게 됐다”고 답했습니다. 음악과 그래픽, 스토리, 체험이 한데 어우러진 종합 엔터테인먼트가 게임이라면, 이제는 AI 채팅도 그와 크게 다르지 않다는 설명입니다."
+                "x": "Employee loyalty declined for the third consecutive year, with eNPS falling to -9.8, down from +9.7 in 2024. Over the past 12 months, 30% of respondents were laid off, while just 11% received a promotion; 37% of those who changed jobs took a lower position or salary, up from 28% in 2025."
               },
               {
                 "t": "p",
-                "x": "실제로 베이비챗은 비주얼 노블 스타일의 채팅과 자체 IP 굿즈에 더해, 이번 행사에서는 남성 잡지 <맥심>을 테마로 한 바니걸 캐릭터들로 시선을 사로잡았습니다. 올해 처음 AGF를 찾은 젠잇 역시 자체 IP를 주제로 만든 음악과 굿즈를 앞세워 많은 관람객의 발길을 모았는데요."
+                "x": "Job security is rated just 2.05 out of 5, and 31% fear they could be laid off within the next year."
               },
               {
                 "t": "p",
-                "x": "이제는 게임의 영역으로 성큼 들어온 두 AI 챗봇 부스의 풍경을 사진으로 담아봤습니다."
+                "x": "78% of respondents say AI has changed the way they work over the past year. But the biggest concern isn't necessarily AI taking jobs: 61% worry that companies will use AI to push employees to work faster without actually improving their working conditions."
               },
               {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+                "t": "p",
+                "x": "The anonymous survey ran between March and June 2026."
               }
             ]
           }
         },
-        "en": {
-          "headline": "AI chat is a game, too\nBabeChat and Zenit",
-          "body": "Two AI chat platforms presented character conversation as a game at AGF 2026.",
-          "mini_headline": "AI chat is a game, too",
+        "ko": {
+          "headline": "InGame Job 조사\n유럽 스튜디오 AI 활용",
+          "body": "InGame Job 2026 보고서가 유럽 게임업계 연봉·AI·근무 환경을 짚었다.",
+          "mini_headline": "유럽 스튜디오 AI 활용 조사",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+                "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
               },
               {
                 "t": "p",
-                "x": "One of the noticeable changes at Korean game and subculture events this year is the rise of AI chatbot services. Following Crack, which drew attention at G-STAR 2026, BabeChat, which opened a booth for 2 years in a row, and Zenit, known for the meme \"It bursts there and you die,\" welcomed visitors side by side at AGF 2026."
+                "x": "InGame Job이 연례 Big Games Industry Employment Survey의 10번째 판을 내놨다. 유럽 39개국 게임업계 종사자 1,829명이 응답했고, 연봉·해고·이직·충성도·근무 형태·AI 도입·웰빙을 두루 살폈다."
               },
               {
                 "t": "p",
-                "x": "Asked why AI chatbots are joining subculture events, both companies answered in unison that \"AI chat can now also be seen as part of gaming.\" If games are all-round entertainment that brings together music, graphics, story and experience, they explained, AI chat is now not very different."
+                "x": "직원 충성도는 3년 연속 내리막이다. eNPS는 2024년 +9.7에서 -9.8로 떨어졌다. 지난 12개월 사이 응답자 30%가 해고를 겪었지만 승진자는 11%뿐이었다. 이직자 37%는 직급이나 연봉을 낮춰 옮겼는데, 2025년 28%보다 늘었다."
               },
               {
                 "t": "p",
-                "x": "Indeed, on top of visual novel-style chat and goods from its own IP, BabeChat drew attention at this event with bunny girl characters themed on the men's magazine Maxim. Zenit, attending AGF for the first time this year, also drew many visitors with music and goods built around its own IP."
+                "x": "고용 안정성 점수는 5점 만점에 2.05점에 그쳤고, 31%는 내년 안에 해고될까 걱정한다."
               },
               {
                 "t": "p",
-                "x": "Here are photos of the two AI chatbot booths, which have now stepped firmly into gaming territory."
+                "x": "응답자 78%는 지난 한 해 AI로 일하는 방식이 달라졌다고 답했다. 그렇다고 가장 큰 걱정이 AI에 일자리를 빼앗기는 것만은 아니다. 61%는 회사가 근무 여건은 그대로 둔 채 AI를 내세워 더 빨리 일하라고 몰아붙일까 우려한다."
               },
               {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+                "t": "p",
+                "x": "설문은 2026년 3월부터 6월까지 익명으로 진행됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIチャットもゲームだ\nBabeChat・Zenit",
-          "body": "二つのAIチャットサービスがAGF 2026でキャラとの対話をゲームとして打ち出した。",
-          "mini_headline": "AIチャットもゲームだ",
+          "headline": "InGame Job調査\n欧州スタジオのAI活用",
+          "body": "InGame Jobの2026年報告書は欧州ゲーム業界の給与やAI導入、労働環境を調べた。",
+          "mini_headline": "欧州スタジオのAI活用を調査",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+                "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
               },
               {
                 "t": "p",
-                "x": "今年、韓国のゲーム・サブカルチャーイベント会場で目立った変化の一つが、AIチャットボットサービスの躍進だ。先のG-STAR 2026に「Crack」が出展して話題を集めたのに続き、今回のAGF 2026会場では、2年連続でブースを構えた「BabeChat」と、「そこが破裂して死にます」というミームで名を広めた「Zenit」が並んで来場者を迎えた。"
+                "x": "InGame Jobは、毎年恒例の「Big Games Industry Employment Survey」の第10回を公開した。欧州39か国のゲーム業界関係者1,829人をもとに、給与、レイオフ、転職、ロイヤルティ、働き方、AI導入、ウェルビーイングを調べている。"
               },
               {
                 "t": "p",
-                "x": "AIチャットボットがサブカルチャーイベントに乗り出す理由について、両社は口をそろえて「AIチャットもゲームの一環と見なせるようになった」と答えた。音楽やグラフィック、ストーリー、体験が一体となった総合エンターテインメントがゲームだとすれば、今やAIチャットもそれと大きくは変わらないという説明だ。"
+                "x": "従業員のロイヤルティは3年連続で低下し、eNPSは2024年の+9.7から-9.8に落ちた。過去12か月で回答者の30%がレイオフされた一方、昇進したのはわずか11%だった。転職した人の37%は役職や給与が下がっており、2025年の28%から増えた。"
               },
               {
                 "t": "p",
-                "x": "実際、BabeChatはビジュアルノベル風のチャットや自社IPのグッズに加え、今回は男性誌『MAXIM』をテーマにしたバニーガールのキャラクターで注目を集めた。今年初めてAGFに参加したZenitも、自社IPをテーマにした音楽とグッズを前面に出し、多くの来場者を集めた。"
+                "x": "雇用の安定性は5点満点中わずか2.05点で、31%が今後1年以内にレイオフされるおそれがあると感じている。"
               },
               {
                 "t": "p",
-                "x": "今やゲームの領域に大きく踏み込んだ二つのAIチャットボットブースの様子を写真で紹介する。"
+                "x": "回答者の78%が、この1年でAIによって働き方が変わったと答えた。ただし最大の懸念は必ずしもAIに仕事を奪われることではない。61%は、会社が労働環境を実際には改善しないまま、AIを使って従業員にさらに速く働くよう迫ることを心配している。"
               },
               {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+                "t": "p",
+                "x": "匿名調査は2026年3月から6月にかけて実施された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI聊天也是游戏\nBabeChat与Zenit",
-          "body": "两家AI聊天平台在AGF 2026上把角色对话当作游戏来推介。",
-          "mini_headline": "AI聊天也是游戏",
+          "headline": "InGame Job调查\n欧洲工作室AI使用",
+          "body": "InGame Job的2026年报告调查了欧洲游戏业的薪资、AI采用与工作条件。",
+          "mini_headline": "欧洲工作室AI使用调查",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+                "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
               },
               {
                 "t": "p",
-                "x": "今年韩国游戏和亚文化活动现场的一个明显变化，是AI聊天机器人服务的崛起。继Crack参加G-STAR 2026引发关注之后，此次AGF 2026现场，连续2年设展的BabeChat与凭“那里会爆掉死掉”梗走红的Zenit并肩迎接观众。"
+                "x": "InGame Job发布了年度Big Games Industry Employment Survey第10期报告，基于欧洲39个国家1,829名游戏行业从业者的数据，涵盖薪资、裁员、跳槽、忠诚度、工作模式、AI采用和身心健康。"
               },
               {
                 "t": "p",
-                "x": "谈到AI聊天机器人为何进军亚文化活动，两家公司异口同声地表示：“AI聊天如今也可以被视为游戏的一部分。”他们解释说，如果说游戏是融合音乐、画面、故事与体验的综合娱乐，那么如今AI聊天与之并无太大区别。"
+                "x": "员工忠诚度连续第三年下降，eNPS从2024年的+9.7降至-9.8。过去12个月里，30%的受访者遭裁员，仅11%获得晋升；换工作的人中有37%接受了更低的职位或薪资，高于2025年的28%。"
               },
               {
                 "t": "p",
-                "x": "实际上，BabeChat除了视觉小说风格的聊天和自有IP周边外，此次还以男性杂志《Maxim》为主题的兔女郎角色吸引了目光。今年首次参加AGF的Zenit也凭借以自有IP为主题制作的音乐和周边，吸引了大量观众。"
+                "x": "工作稳定性评分仅为2.05分（满分5分），31%的人担心自己会在未来一年内被裁。"
               },
               {
                 "t": "p",
-                "x": "下面用照片记录这两家已大步迈入游戏领域的AI聊天机器人展位的现场。"
+                "x": "78%的受访者表示，过去一年AI改变了他们的工作方式。但最大的担忧并不一定是AI抢走工作：61%的人担心公司会利用AI逼迫员工更快地工作，却并不真正改善工作条件。"
               },
               {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+                "t": "p",
+                "x": "这项匿名调查于2026年3月至6月进行。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El chat de IA también es juego\nBabeChat y Zenit",
-          "body": "Dos plataformas de chat con IA presentaron en AGF 2026 la conversación con personajes como un juego.",
-          "mini_headline": "El chat con IA también es juego",
+          "headline": "Encuesta de InGame Job sobre IA\nen estudios europeos",
+          "body": "El informe 2026 de InGame Job analiza salarios, adopción de IA y condiciones laborales en los videojuegos europeos.",
+          "mini_headline": "Encuesta sobre IA en estudios europeos",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+                "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
               },
               {
                 "t": "p",
-                "x": "Uno de los cambios más visibles este año en los eventos de videojuegos y subcultura de Corea es el auge de los servicios de chatbots de IA. Después de que Crack llamara la atención en G-STAR 2026, en AGF 2026 recibieron juntos al público BabeChat, que montó stand por 2 años consecutivos, y Zenit, conocido por el meme \"ahí revienta y te mueres\"."
+                "x": "InGame Job ha publicado la décima edición de su encuesta anual Big Games Industry Employment Survey, que abarca salarios, despidos, movilidad laboral, lealtad, modelos de trabajo, adopción de IA y bienestar, a partir de 1.829 profesionales de la industria del videojuego en 39 países europeos."
               },
               {
                 "t": "p",
-                "x": "Sobre por qué los chatbots de IA se suman a los eventos de subcultura, ambas empresas respondieron al unísono que \"el chat con IA también puede verse ya como parte de los videojuegos\". Si el videojuego es un entretenimiento integral que combina música, gráficos, historia y experiencia, explican, el chat con IA ya no es muy distinto."
+                "x": "La lealtad de los empleados cayó por tercer año consecutivo, con un eNPS que bajó a -9,8 desde +9,7 en 2024. En los últimos 12 meses, el 30% de los encuestados fue despedido, mientras que solo el 11% recibió un ascenso; el 37% de quienes cambiaron de empleo aceptó un puesto o salario inferior, frente al 28% en 2025."
               },
               {
                 "t": "p",
-                "x": "De hecho, BabeChat, además de su chat de estilo novela visual y los productos de su propia IP, llamó la atención en esta edición con personajes de chica conejita inspirados en la revista masculina Maxim. Zenit, que acudió por primera vez a AGF este año, también atrajo a muchos visitantes con música y productos basados en su propia IP."
+                "x": "La seguridad laboral se valora con solo 2,05 sobre 5, y el 31% teme ser despedido en el próximo año."
               },
               {
                 "t": "p",
-                "x": "Recogemos en fotos el ambiente de los dos stands de chatbots de IA, que ya han entrado de lleno en el terreno de los videojuegos."
+                "x": "El 78% de los encuestados afirma que la IA ha cambiado su forma de trabajar en el último año. Pero la mayor preocupación no es necesariamente que la IA les quite el empleo: al 61% le inquieta que las empresas usen la IA para presionar a los empleados a trabajar más rápido sin mejorar realmente sus condiciones laborales."
               },
               {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+                "t": "p",
+                "x": "La encuesta anónima se realizó entre marzo y junio de 2026."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "AI chat is a game, too\nBabeChat and Zenit",
-          "body": "Two AI chat platforms presented character conversation as a game at AGF 2026.",
-          "mini_headline": "AI chat is a game, too",
+        "ko": {
+          "headline": "InGame Job 조사\n유럽 스튜디오 AI 활용",
+          "body": "InGame Job 2026 보고서는 유럽 게임업계 연봉·AI·근무 환경을 다뤘다.",
+          "mini_headline": "유럽 스튜디오 AI 활용 조사",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+                "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
               },
               {
                 "t": "p",
-                "x": "One of the noticeable changes at Korean game and subculture events this year is the rise of AI chatbot services. Following Crack, which drew attention at G-STAR 2026, BabeChat, which opened a booth for 2 years in a row, and Zenit, known for the meme \"It bursts there and you die,\" welcomed visitors side by side at AGF 2026."
+                "x": "InGame Job이 연례 Big Games Industry Employment Survey 10번째 판을 공개했다. 유럽 39개국 게임업계 종사자 1,829명을 바탕으로 연봉, 해고, 이직, 충성도, 근무 형태, AI 도입, 웰빙을 다뤘다."
               },
               {
                 "t": "p",
-                "x": "Asked why AI chatbots are joining subculture events, both companies answered in unison that \"AI chat can now also be seen as part of gaming.\" If games are all-round entertainment that brings together music, graphics, story and experience, they explained, AI chat is now not very different."
+                "x": "직원 충성도는 3년 연속 하락해 eNPS가 2024년 +9.7에서 -9.8로 떨어졌다. 지난 12개월 동안 응답자의 30%가 해고됐고 승진한 사람은 11%에 그쳤다. 이직자의 37%는 더 낮은 직급이나 연봉을 받아들였는데, 2025년 28%에서 늘어난 수치다."
               },
               {
                 "t": "p",
-                "x": "Indeed, on top of visual novel-style chat and goods from its own IP, BabeChat drew attention at this event with bunny girl characters themed on the men's magazine Maxim. Zenit, attending AGF for the first time this year, also drew many visitors with music and goods built around its own IP."
+                "x": "고용 안정성 평가는 5점 만점에 2.05점에 불과하며, 31%는 내년 안에 해고될 수 있다고 우려한다."
               },
               {
                 "t": "p",
-                "x": "Here are photos of the two AI chatbot booths, which have now stepped firmly into gaming territory."
+                "x": "응답자의 78%는 지난 한 해 AI가 일하는 방식을 바꿨다고 답했다. 하지만 가장 큰 걱정이 꼭 AI에 일자리를 빼앗기는 것은 아니다. 61%는 회사가 실제 근무 여건은 개선하지 않은 채 AI를 이용해 직원들에게 더 빨리 일하라고 압박할까 우려한다."
               },
               {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+                "t": "p",
+                "x": "익명 설문은 2026년 3월부터 6월까지 진행됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIチャットもゲームだ\nBabeChat・Zenit",
-          "body": "二つのAIチャットサービスがAGF 2026でキャラとの対話をゲームとして打ち出した。",
-          "mini_headline": "AIチャットもゲームだ",
+          "headline": "InGame Job調査\n欧州スタジオのAI活用",
+          "body": "InGame Jobの2026年報告書は欧州ゲーム業界の給与やAI導入、労働環境を調べた。",
+          "mini_headline": "欧州スタジオのAI活用を調査",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+                "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
               },
               {
                 "t": "p",
-                "x": "今年、韓国のゲーム・サブカルチャーイベント会場で目立った変化の一つが、AIチャットボットサービスの躍進だ。先のG-STAR 2026に「Crack」が出展して話題を集めたのに続き、今回のAGF 2026会場では、2年連続でブースを構えた「BabeChat」と、「そこが破裂して死にます」というミームで名を広めた「Zenit」が並んで来場者を迎えた。"
+                "x": "InGame Jobは、毎年恒例の「Big Games Industry Employment Survey」の第10回を公開した。欧州39か国のゲーム業界関係者1,829人をもとに、給与、レイオフ、転職、ロイヤルティ、働き方、AI導入、ウェルビーイングを調べている。"
               },
               {
                 "t": "p",
-                "x": "AIチャットボットがサブカルチャーイベントに乗り出す理由について、両社は口をそろえて「AIチャットもゲームの一環と見なせるようになった」と答えた。音楽やグラフィック、ストーリー、体験が一体となった総合エンターテインメントがゲームだとすれば、今やAIチャットもそれと大きくは変わらないという説明だ。"
+                "x": "従業員のロイヤルティは3年連続で低下し、eNPSは2024年の+9.7から-9.8に落ちた。過去12か月で回答者の30%がレイオフされた一方、昇進したのはわずか11%だった。転職した人の37%は役職や給与が下がっており、2025年の28%から増えた。"
               },
               {
                 "t": "p",
-                "x": "実際、BabeChatはビジュアルノベル風のチャットや自社IPのグッズに加え、今回は男性誌『MAXIM』をテーマにしたバニーガールのキャラクターで注目を集めた。今年初めてAGFに参加したZenitも、自社IPをテーマにした音楽とグッズを前面に出し、多くの来場者を集めた。"
+                "x": "雇用の安定性は5点満点中わずか2.05点で、31%が今後1年以内にレイオフされるおそれがあると感じている。"
               },
               {
                 "t": "p",
-                "x": "今やゲームの領域に大きく踏み込んだ二つのAIチャットボットブースの様子を写真で紹介する。"
+                "x": "回答者の78%が、この1年でAIによって働き方が変わったと答えた。ただし最大の懸念は必ずしもAIに仕事を奪われることではない。61%は、会社が労働環境を実際には改善しないまま、AIを使って従業員にさらに速く働くよう迫ることを心配している。"
               },
               {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+                "t": "p",
+                "x": "匿名調査は2026年3月から6月にかけて実施された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI聊天也是游戏\nBabeChat与Zenit",
-          "body": "两家AI聊天平台在AGF 2026上把角色对话当作游戏来推介。",
-          "mini_headline": "AI聊天也是游戏",
+          "headline": "InGame Job调查\n欧洲工作室AI使用",
+          "body": "InGame Job的2026年报告调查了欧洲游戏业的薪资、AI采用与工作条件。",
+          "mini_headline": "欧洲工作室AI使用调查",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+                "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
               },
               {
                 "t": "p",
-                "x": "今年韩国游戏和亚文化活动现场的一个明显变化，是AI聊天机器人服务的崛起。继Crack参加G-STAR 2026引发关注之后，此次AGF 2026现场，连续2年设展的BabeChat与凭“那里会爆掉死掉”梗走红的Zenit并肩迎接观众。"
+                "x": "InGame Job发布了年度Big Games Industry Employment Survey第10期报告，基于欧洲39个国家1,829名游戏行业从业者的数据，涵盖薪资、裁员、跳槽、忠诚度、工作模式、AI采用和身心健康。"
               },
               {
                 "t": "p",
-                "x": "谈到AI聊天机器人为何进军亚文化活动，两家公司异口同声地表示：“AI聊天如今也可以被视为游戏的一部分。”他们解释说，如果说游戏是融合音乐、画面、故事与体验的综合娱乐，那么如今AI聊天与之并无太大区别。"
+                "x": "员工忠诚度连续第三年下降，eNPS从2024年的+9.7降至-9.8。过去12个月里，30%的受访者遭裁员，仅11%获得晋升；换工作的人中有37%接受了更低的职位或薪资，高于2025年的28%。"
               },
               {
                 "t": "p",
-                "x": "实际上，BabeChat除了视觉小说风格的聊天和自有IP周边外，此次还以男性杂志《Maxim》为主题的兔女郎角色吸引了目光。今年首次参加AGF的Zenit也凭借以自有IP为主题制作的音乐和周边，吸引了大量观众。"
+                "x": "工作稳定性评分仅为2.05分（满分5分），31%的人担心自己会在未来一年内被裁。"
               },
               {
                 "t": "p",
-                "x": "下面用照片记录这两家已大步迈入游戏领域的AI聊天机器人展位的现场。"
+                "x": "78%的受访者表示，过去一年AI改变了他们的工作方式。但最大的担忧并不一定是AI抢走工作：61%的人担心公司会利用AI逼迫员工更快地工作，却并不真正改善工作条件。"
               },
               {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+                "t": "p",
+                "x": "这项匿名调查于2026年3月至6月进行。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El chat de IA también es juego\nBabeChat y Zenit",
-          "body": "Dos plataformas de chat con IA presentaron en AGF 2026 la conversación con personajes como un juego.",
-          "mini_headline": "El chat con IA también es juego",
+          "headline": "Encuesta de InGame Job sobre IA\nen estudios europeos",
+          "body": "El informe 2026 de InGame Job analiza salarios, adopción de IA y condiciones laborales en los videojuegos europeos.",
+          "mini_headline": "Encuesta sobre IA en estudios europeos",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/02/1639317777877850067_12fdcde4-4f76-426e-a300-7005840b5a3d_image.jpg"
+                "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
               },
               {
                 "t": "p",
-                "x": "Uno de los cambios más visibles este año en los eventos de videojuegos y subcultura de Corea es el auge de los servicios de chatbots de IA. Después de que Crack llamara la atención en G-STAR 2026, en AGF 2026 recibieron juntos al público BabeChat, que montó stand por 2 años consecutivos, y Zenit, conocido por el meme \"ahí revienta y te mueres\"."
+                "x": "InGame Job ha publicado la décima edición de su encuesta anual Big Games Industry Employment Survey, que abarca salarios, despidos, movilidad laboral, lealtad, modelos de trabajo, adopción de IA y bienestar, a partir de 1.829 profesionales de la industria del videojuego en 39 países europeos."
               },
               {
                 "t": "p",
-                "x": "Sobre por qué los chatbots de IA se suman a los eventos de subcultura, ambas empresas respondieron al unísono que \"el chat con IA también puede verse ya como parte de los videojuegos\". Si el videojuego es un entretenimiento integral que combina música, gráficos, historia y experiencia, explican, el chat con IA ya no es muy distinto."
+                "x": "La lealtad de los empleados cayó por tercer año consecutivo, con un eNPS que bajó a -9,8 desde +9,7 en 2024. En los últimos 12 meses, el 30% de los encuestados fue despedido, mientras que solo el 11% recibió un ascenso; el 37% de quienes cambiaron de empleo aceptó un puesto o salario inferior, frente al 28% en 2025."
               },
               {
                 "t": "p",
-                "x": "De hecho, BabeChat, además de su chat de estilo novela visual y los productos de su propia IP, llamó la atención en esta edición con personajes de chica conejita inspirados en la revista masculina Maxim. Zenit, que acudió por primera vez a AGF este año, también atrajo a muchos visitantes con música y productos basados en su propia IP."
+                "x": "La seguridad laboral se valora con solo 2,05 sobre 5, y el 31% teme ser despedido en el próximo año."
               },
               {
                 "t": "p",
-                "x": "Recogemos en fotos el ambiente de los dos stands de chatbots de IA, que ya han entrado de lleno en el terreno de los videojuegos."
+                "x": "El 78% de los encuestados afirma que la IA ha cambiado su forma de trabajar en el último año. Pero la mayor preocupación no es necesariamente que la IA les quite el empleo: al 61% le inquieta que las empresas usen la IA para presionar a los empleados a trabajar más rápido sin mejorar realmente sus condiciones laborales."
               },
               {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320553314025968_64cc3d33-2c57-44c3-9f58-459dac5360cb_image.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320552586719528_cc48f086-2743-4f11-aa57-ddd77313382a_ADN03911.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://file.thisisgame.com/next-upload/cmcn2grqk0003t501uit9rzw9/2026/12/05/1639320555782172927_b53bbdba-32bb-4fb0-919b-8350fad094dd_ADN03767.jpg"
+                "t": "p",
+                "x": "La encuesta anónima se realizó entre marzo y junio de 2026."
               }
             ]
           }

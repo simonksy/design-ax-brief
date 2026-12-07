@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "books",
   "items": [
     {
-      "title": "Pangram CEO says we should 'not pretend' its AI detector is 'infallible'",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "source": "TechCrunch",
-      "published_iso": "2026-12-06T16:32:36+00:00",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
-      "excerpt": "Pangram CEO Max Spero says it is a mistake to treat the startup's AI-text detector as infallible, as publishers, prizes and agents increasingly lean on its scores to judge manuscripts.",
+      "title": "[단독] 정가 2만원이 '63만원'으로…AI 학습 책 '몸값' 정해졌다",
+      "url": "https://www.joongang.co.kr/article/25485482",
+      "source": "중앙일보",
+      "published_iso": "2026-12-08T05:00:00+09:00",
+      "og_image": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/c46fa528-2cfe-4037-8adc-88f847945d02.jpg",
+      "excerpt": "The Korean Publishers Association will launch 'AI PubData' on Dec 14, a platform for licensing author- and publisher-approved books to AI companies for training, with reference prices far above cover price (a ₩20,000 book at ~₩630,000).",
       "tool": "Books",
       "category": "books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "rationale": "The detector vendor itself warns publishers, prizes and agents against treating its score as proof. This was the strongest of the three AI-detection items, so I kept it as the only one."
+      "rationale": "Korea's publishers set concrete AI-training licence prices and a Dec 14 launch date for the AI PubData platform. It is the first published price for licensing books to AI in this market."
     },
     {
-      "title": "Intelligence artificielle : après l'affaire Thélyson Orélien, les professionnels du Québec appellent à la transparence",
-      "url": "http://www.livreshebdo.fr/article/intelligence-artificielle-apres-laffaire-thelyson-orelien-les-professionnels-du-quebec",
-      "source": "Livres Hebdo",
-      "published_iso": "2026-12-03T14:06:40+01:00",
-      "og_image": "https://www.livreshebdo.fr/sites/default/files/2026-12/Table%20ronde%202%20IA%20a%CC%80%20Montre%CC%81al.jpg",
-      "excerpt": "After the Orélien scandal, Quebec's book chain responds with more legal action, new AI contract clauses, research projects and inter-professional consultations, calling for transparency.",
+      "title": "Project Borders: Apple accusé d'avoir numérisé des livres pour entraîner ses IA",
+      "url": "https://actualitte.com/article/135723/droit-justice/project-borders-apple-accuse-d-avoir-numerise-des-livres-pour-entrainer-ses-ia",
+      "source": "ActuaLitté",
+      "published_iso": "2026-12-07T16:09:00+01:00",
+      "og_image": "https://actualitte.com/uploads/images/project-borders-apple-accuse-d-avoir-numerise-des-livres-pour-entrainer-ses-ia-6b16cc06e0b07453403855.jpg",
+      "excerpt": "An amended complaint in the consolidated authors' suit against Apple alleges a 2025 'Project Borders' in which contractors bought and scanned books to feed Apple Foundation Models, drawing a parallel with the acquisition/scanning split in Bartz v. Anthropic.",
       "tool": "Books",
       "category": "books",
       "accent": "#0070f3",
       "motif": "swatch",
-      "rationale": "Quebec's book trade is moving from scandal to practice, with new AI contract clauses, legal action and inter-professional consultations."
+      "rationale": "A new court filing says Apple ran a book buy-and-scan programme for its models. It is the first time Apple has been named in the bulk book-scanning story that has involved Anthropic and Amazon."
     },
     {
-      "title": "“몇몇 작품은 AI 사용 느껴져, 작가 특유의 문체 더 중요해질것”",
-      "url": "https://www.donga.com/news/Culture/article/all/20261206/135152220/2",
-      "source": "동아일보",
-      "published_iso": "2026-12-07T04:30:00+09:00",
-      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/06/135150987.4.jpg",
-      "excerpt": "2027 동아일보 신춘문예 예심에서 소설 심사위원들이 일부 응모작에서 AI를 거친 듯한 인상을 받았다며, 앞으로 작가 고유의 문체와 스타일이 더 중요해질 것이라고 밝혔다.",
+      "title": "原稿を外に出さずに、写植も翻訳も。MetAI、漫画制作ソフト「Nēmu（ネーム）」を12月に発売",
+      "url": "https://prtimes.jp/main/html/rd/p/000000031.000126494.html",
+      "source": "PR TIMES (MetAI)",
+      "published_iso": "2026-12-04T10:20:14+09:00",
+      "og_image": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-26a78cbadd822e432fe7e0ebe58da3ab-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "excerpt": "MetAI is releasing Nēmu, a manga production/editing app that automates vertical lettering and translates into English and Spanish with fully local generative AI, so unpublished manuscripts never leave the PC or feed AI training; ¥29,800 for individuals.",
       "tool": "Books",
       "category": "books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "rationale": "Judges in a major Korean literary contest report spotting AI traces in this year's entries. Earlier cards covered the new contest rules; this is what the judges actually found."
+      "rationale": "A new manga tool that does lettering and translation with fully local AI, so manuscripts never leave the creator's PC or end up in training data. This directly answers the leak and training worries in manga."
     },
     {
-      "title": "From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text",
-      "url": "https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/",
-      "source": "The Scholarly Kitchen",
-      "published_iso": "2026-11-30T10:30:27+00:00",
-      "og_image": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/11/GoldenGateBridge.jpg",
-      "excerpt": "STM's new alt-text guide for scholarly images was tested with KGL on AI-generated alt text: accuracy rose 15-20% when models used STM's taxonomy and writing guidance, with human review still central.",
+      "title": "Verlagswissen im KI-Chat: Leitfaden \"How to RAG\" erscheint in neuer Auflage",
+      "url": "https://www.boersenblatt.net/news/boersenverein/verlagswissen-im-ki-chat-leitfaden-how-rag-erscheint-neuer-auflage-452333",
+      "source": "Börsenblatt",
+      "published_iso": "2026-12-07T09:21:29+01:00",
+      "og_image": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-12/symbolbild_ki_buecher.png?h=827069f2&itok=Di3MsDsE",
+      "excerpt": "The Börsenverein's IG Digital has updated its 'How to RAG' guide on making publisher content usable in AI applications, adding a chapter on plugging publisher offerings into existing AI environments.",
       "tool": "Books",
       "category": "books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "rationale": "A newly released STM guide that publishers can use now. AI-generated alt text was 15-20% more accurate when models followed it."
+      "rationale": "The German trade body has released a new edition of its practical guide to getting publisher content into AI chat through RAG. Publishers can use it right away."
     },
     {
-      "title": "YouTube Will Now Flag AI Copies of Singers' Voices. Its Help Page Says Speaking Voices Are Starting Too",
-      "url": "https://www.voiceoverherald.com/youtube-singing-voice-detection-speaking-voice-sample/",
-      "source": "Voice Over Herald",
-      "published_iso": "2026-12-05T14:00:00+00:00",
-      "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-38.jpg",
-      "excerpt": "YouTube's likeness detection now scans for AI copies of singers' voices, and its help page says speaking-voice detection is starting too, a step that could reach narrators and voice actors.",
+      "title": "Baromètre 2026 de l'usage de l'IA dans les maisons d'édition en France",
+      "url": "https://www.idboox.com/news-livres/barometre-2026-de-lusage-de-lia-dans-les-maisons-dedition-en-france/",
+      "source": "IDBOOX",
+      "published_iso": "2026-12-03T08:30:56+00:00",
+      "og_image": "https://www.idboox.com/wp-content/uploads/2024/04/intelligence-artificielle-generique.jpg",
+      "excerpt": "The SNE/Sofia 2026 barometer presented at the Assises: 72% of French publishers now use AI tools, while distrust is also rising and 43% have added AI-specific clauses to publishing contracts.",
       "tool": "Books",
       "category": "books",
       "accent": "#eb367f",
       "motif": "swatch",
-      "rationale": "YouTube's detection of AI copies of voices is starting to cover speaking voices, which matters directly to audiobook narrators."
+      "rationale": "New SNE/Sofia figures for France: 72% of publishers use AI and 43% have added AI clauses to their contracts. Earlier survey cards covered the US and Germany, not France."
     }
   ],
   "dedup": {
     "checks": {
-      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": {
+      "https://www.joongang.co.kr/article/25485482": {
+        "verdict": "follow-up",
+        "nearest": "https://www.donga.com/news/It/article/all/20261118/135045150/2",
+        "new_action": "Korean Publishers Association fixes reference licence prices (e.g. ₩20,000 book at ~₩630,000) and a Dec 14 launch date for the AI PubData licensing platform"
+      },
+      "https://actualitte.com/article/135723/droit-justice/project-borders-apple-accuse-d-avoir-numerise-des-livres-pour-entrainer-ses-ia": {
         "verdict": "new",
-        "nearest": "https://www.404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys/",
+        "nearest": "https://actualitte.com/article/135512/legislation/meta-accuse-d-avoir-utilise-des-dizaines-de-livres-autochtones-pour-entrainer-son-ia",
         "new_action": ""
       },
-      "http://www.livreshebdo.fr/article/intelligence-artificielle-apres-laffaire-thelyson-orelien-les-professionnels-du-quebec": {
-        "verdict": "follow-up",
-        "nearest": "https://www.boersenblatt.net/news/ki-einsatz-rowohlt-veroeffentlicht-orelien-nicht-sonntagsoeffnung-osiander-oeffnet-spielwarenladen-450389",
-        "new_action": "Quebec book professionals (Montreal round table, 3 Dec) announce new legal action, AI clauses in publishing contracts, research projects and inter-professional consultations after the Orélien affair"
-      },
-      "https://www.donga.com/news/Culture/article/all/20261206/135152220/2": {
-        "verdict": "follow-up",
-        "nearest": "https://www.khan.co.kr/article/202611241913001",
-        "new_action": "2027 Dong-A Ilbo Sinchun preliminary-round fiction judges' report: judges say some entries felt AI-processed (first judging finding, vs. earlier cards on contest rules)"
-      },
-      "https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/": {
+      "https://prtimes.jp/main/html/rd/p/000000031.000126494.html": {
         "verdict": "new",
-        "nearest": "https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/",
+        "nearest": "https://manga.watch.impress.co.jp/docs/special/2161504.html",
         "new_action": ""
       },
-      "https://www.voiceoverherald.com/youtube-singing-voice-detection-speaking-voice-sample/": {
+      "https://www.boersenblatt.net/news/boersenverein/verlagswissen-im-ki-chat-leitfaden-how-rag-erscheint-neuer-auflage-452333": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903",
+        "new_action": ""
+      },
+      "https://www.idboox.com/news-livres/barometre-2026-de-lusage-de-lia-dans-les-maisons-dedition-en-france/": {
+        "verdict": "new",
+        "nearest": "http://www.livreshebdo.fr/article/editis-lance-illia-works-une-maison-dedition-de-livres-audio-en-voix-de-synthese",
         "new_action": ""
       }
     },
-    "note": "Dropped: #6 ActuaLitte WotC Anthropic-settlement waiver (same story as books 11-21 wargamer card plus games 11-23; orchestrator assignment). #4 ActuaLitte Australian writers (the 24 Nov Joint Select Committee report and industry response were carded 11-26 via booksandpublishing.com.au). #2 Jane Friedman prize-winner AI suspicion and #3 Bookseller agents' detection comment (same AI-detection front as #1; kept the TechCrunch Pangram CEO piece only). #5 ActuaLitte 'Livres sans IA' (roundup overlapping the Belgian 'sans IA' label 11-27 and Proudly Human 11-07). Lower-scored and not picked: #8 Assises du livre debate, #9 BnF Tybin interview, #11 Korean e-publishing conference notice, #12 Newsis paper award, #13 Borsenblatt whitepaper, #15 Kyunghyang AI-study bestsellers. Outlets: 5 distinct, 1 each."
+    "note": "Dropped as same/running story: #1 Bookseller Bloomsbury £7.2m payout (follows books 07-24 'bloomsbury-lands-14m-in-anthropic-ai-settlement' + 11-27 Verge 'Anthropic started paying out' — receipt of an already-announced sum, not a new decision); #4 ActuaLitte Tamil Nadu 71,000 books (follows 11-11 Madras HC FIR / 11-16 TN suspensions); #8 Livres Hebdo Assises (same Dec 1 conference as #14 IDBOOX; kept the barometer data). Avoided per brief: #3 Tollet and #9 Jane Friedman prize winners (AI-detector suspicion, no formal decision). Lower-scored, not picked: #5 Kyunghyang ghost references (NRF only 'will consider'; continues 11-30 khan series), #7 BnF Tybin interview, #11 MangaLoft 1.2 (second PR TIMES manga tool; kept Nemu), #13 Noveltoon webtoon studio, #15 La Croix Adepia notices (possible overlap with 11-28 ActuaLitte publisher piece), #16 Hindu feature, #17 Marie Claire Bartz essay (commentary), #18 PopMech/AOL scraper feature (similar to 11-07 CBC library-bots card). Cross-section: no books candidates appear in the orchestrator's cross-section assignment list. Outlets: 5 distinct, 1 each."
   }
 }

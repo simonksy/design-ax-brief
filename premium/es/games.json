@@ -14431,6 +14431,152 @@
           "x": "Sindicatos afiliados a CWA (CWA-affiliated) han ratificado convenios en toda la división de videojuegos de Microsoft, incluidos Blizzard, ZeniMax y Raven Software, mientras Microsoft despide a un total de 3200 empleados en varias rondas de recortes."
         }
       ]
+    },
+    "games/ironman-steam-ai-disclosure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+          "cap": "Tráiler de presentación de Marvel's Iron Man"
+        },
+        {
+          "t": "p",
+          "x": "Actualización: alrededor de una hora después de que se publicara el artículo de PC Gamer, el aviso de IA de la página de Iron Man en Steam se eliminó por completo. No hay indicios del motivo ni en Steam ni en redes sociales; PC Gamer se ha puesto en contacto con EA."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+          "cap": "Página de Iron Man en la tienda de Steam con el aviso de IA"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+          "cap": "Página de Iron Man en la tienda de Steam sin el aviso de IA"
+        },
+        {
+          "t": "p",
+          "x": "El aviso original decía: \"Es posible que se haya utilizado IA generativa en la creación de contenido prerrenderizado o generado en tiempo real para este juego. Todo ese contenido es el resultado de un proceso artístico y creativo dirigido por personas\"."
+        },
+        {
+          "t": "p",
+          "x": "Otros avisos de Steam son más específicos: Moon Sweepers indica que usó IA generativa \"para ayudar a traducir el texto del juego a los idiomas compatibles\". La redacción de EA parece una fórmula genérica: la página de Steam de EA Sports FC 27, que usó IA para recuperar la voz del fallecido comentarista de la BBC John Motson, lleva exactamente el mismo aviso."
+        },
+        {
+          "t": "p",
+          "x": "Laura Miele, de EA, dijo en junio que la IA ha ayudado a \"eliminar fricción de nuestros pipelines, nuestras herramientas y nuestros flujos de trabajo\"."
+        }
+      ]
+    },
+    "games/ps6-sony-asr-upscale-patent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+          "cap": "PlayStation 6 podría alcanzar con más facilidad una resolución 4K y 120 FPS gracias a la recién patentada Adapative Super Resolution"
+        },
+        {
+          "t": "p",
+          "x": "La patente de Sony US 2026/0388001 A1, publicada en Estados Unidos el 3 de diciembre según informó Patentlyze, describe Adaptive Super Resolution, que usa la IA solo para dar nitidez a la parte del mundo que se prevé que el jugador verá en cada momento. Futuras versiones del reescalador PSSR podrían incorporarla."
+        },
+        {
+          "t": "p",
+          "x": "El sistema registra información de la escena, como el ángulo de cámara y los objetos, predice los recursos necesarios para renderizar un sujeto, los divide en pequeñas subunidades y solo pasa por la superresolución por IA las subunidades visibles o que pronto lo serán antes de dibujarlas, guardando los resultados en caché para reutilizarlos."
+        },
+        {
+          "t": "p",
+          "x": "Puede encadenar varios modelos de IA entrenados para distintos niveles de resolución —dos modelos 4x dan 16x, y un 4x seguido de un 2x da 8x—, eligiendo el más adecuado según la escena o la potencia de procesamiento disponible."
+        },
+        {
+          "t": "p",
+          "x": "Las patentes no siempre se materializan en funciones comercializadas, pero el reescalado selectivo podría facilitar que PlayStation 6 alcance 4K a 120 FPS y ayudar a que una PlayStation 6 portátil mantenga 60 FPS."
+        }
+      ]
+    },
+    "games/gta6-pcport-claude-arrest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El 3 de diciembre, Orkan, fundador de \"Leonida Legacy\", un proyecto no oficial para llevar Grand Theft Auto VI (GTA6) a PC, anunció el fin del desarrollo. Según se indicó, el motivo de la cancelación no fue una petición de Rockstar Games, sino una \"indemnización por daños\" relacionada con \"Claude Opus 5.5\". La página de GitHub también ha sido eliminada."
+        },
+        {
+          "t": "p",
+          "x": "En el servidor de Discord, Orkan explicó que se le reclamaron 600.000 dólares (unos 96,4 millones de yenes) por daños tras aprovechar un exploit (vulnerabilidad) de \"Claude Opus 5.5\". La vulnerabilidad ya está corregida, pero la había usado para utilizar el modelo de forma prácticamente ilimitada. Según otros miembros del proyecto, Orkan fue detenido por la policía."
+        },
+        {
+          "t": "p",
+          "x": "Orkan declaró después que la cantidad mencionada en Discord correspondía solo al uso de tokens de Claude AI y que no era una multa ni una sanción. Se ha distanciado del proyecto y no volverá al desarrollo."
+        },
+        {
+          "t": "p",
+          "x": "Toda la información procede de miembros del proyecto y por ahora no hay ningún anuncio ni documento oficial. Take-Two Interactive ha presentado solicitudes de retirada por DMCA contra más de 3.000 repositorios de GitHub relacionados."
+        }
+      ]
+    },
+    "games/ingamejob-eu-dev-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "InGame Job ha publicado la décima edición de su encuesta anual Big Games Industry Employment Survey, que abarca salarios, despidos, movilidad laboral, lealtad, modelos de trabajo, adopción de IA y bienestar, a partir de 1.829 profesionales de la industria del videojuego en 39 países europeos."
+        },
+        {
+          "t": "p",
+          "x": "La lealtad de los empleados cayó por tercer año consecutivo, con un eNPS que bajó a -9,8 desde +9,7 en 2024. En los últimos 12 meses, el 30% de los encuestados fue despedido, mientras que solo el 11% recibió un ascenso; el 37% de quienes cambiaron de empleo aceptó un puesto o salario inferior, frente al 28% en 2025."
+        },
+        {
+          "t": "p",
+          "x": "La seguridad laboral se valora con solo 2,05 sobre 5, y el 31% teme ser despedido en el próximo año."
+        },
+        {
+          "t": "p",
+          "x": "El 78% de los encuestados afirma que la IA ha cambiado su forma de trabajar en el último año. Pero la mayor preocupación no es necesariamente que la IA les quite el empleo: al 61% le inquieta que las empresas usen la IA para presionar a los empleados a trabajar más rápido sin mejorar realmente sus condiciones laborales."
+        },
+        {
+          "t": "p",
+          "x": "La encuesta anónima se realizó entre marzo y junio de 2026."
+        }
+      ]
+    },
+    "games/shadowverse-wb-ai-ladder": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+          "cap": "Image Credit: 茄子"
+        },
+        {
+          "t": "p",
+          "x": "Cygames anunció el 6 de diciembre que está verificando los hechos sobre partidas de Shadowverse: Worlds Beyond (en adelante, Shadowverse WB) en las que supuestamente se usó IA. En las partidas clasificatorias del juego, un jugador misterioso obtuvo uno tras otro el 1.er puesto en la clasificación de varias clases, y después reveló que había usado una IA en fase de investigación."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+          "cap": "Clasificaciones por clase hacia las 17:00 del 6 de diciembre; salvo en la clase Dragón, la última en la que se hizo el intento, otros jugadores ya han superado su puntuación"
+        },
+        {
+          "t": "p",
+          "x": "茄子, el jugador del que todos hablan, es un taiwanés que dice investigar por su cuenta la IA para juegos de cartas. Obtuvo el 1.er puesto con la clase Elfo el 2 de diciembre, con la clase Realeza el 3 de diciembre y con las clases Dragón y Bruja el 4 de diciembre. Surgieron sospechas de uso de IA por detalles como que la posición del cursor era idéntica en las capturas de pantalla, y hacia las 21:00 del 5 de diciembre 茄子 admitió que usaba un sistema de IA."
+        },
+        {
+          "t": "p",
+          "x": "La investigación se realiza con una \"GeForce RTX 5060Ti\" y una \"GeForce RTX 3090\" de segunda mano. La IA no es un modelo único, sino que combina varios elementos, y en la práctica funciona como un híbrido entre humano e IA. Tomando como referencia la estructura de AlphaGo y de la IA de ajedrez, entre otras, diseñó un sistema propio para los juegos de cartas, que son juegos de información imperfecta. Tenía previsto presentarlo como proyecto de investigación tras intentarlo con todas las clases, pero, al atraer la atención, lo hizo público cuando había logrado el 1.er puesto en 4 de las 7 clases."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Hacia las 0:00 del 6 de diciembre, el jugador pidió disculpas por haber seguido jugando partidas sin revelar que usaba IA, algo que calificó de injusto y descortés. Anunció que pone fin a su intento en las partidas clasificatorias y que también renuncia a distribuir públicamente la IA y los modelos. La oficina de operaciones está verificando los hechos sobre las partidas con IA y debatirá su respuesta a partir de los hechos confirmados."
+        }
+      ]
     }
   }
 }

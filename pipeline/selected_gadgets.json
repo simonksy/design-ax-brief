@@ -1,96 +1,79 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "gadgets",
   "picks": [
     {
-      "url": "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html",
-      "title": "TCL launches new QD-Mini LED monitor with built-in AI upscaling chip",
-      "source": "Notebookcheck",
+      "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
+      "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
+      "source": "MacRumors",
       "tool": "Gadgets",
       "accent": "#ff5a4d",
       "motif": "headset",
-      "rationale": "Shipping monitor with a dedicated onboard NPU that upscales 1080p/320Hz frames toward 4K in hardware, offloading the PC GPU — a new place for on-device AI.",
-      "published_iso": "2026-12-06T11:11:00+01:00",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-      "excerpt": "TCL launched the Thunderbird 32U8B in China, a 31.5-inch QD-Mini LED monitor switching between 4K/160Hz and 1080p/320Hz; a dedicated onboard NPU sharpens each 1080p frame in hardware toward 4K clarity without loading the PC's GPU or CPU."
+      "rationale": "iOS 27.3 RC flips a flag that lets third-party voice AI apps (ChatGPT, Claude) run on Apple's HomeView, confirmed by MacRumors; Apple's home hub opens to outside assistants for the first time.",
+      "published_iso": "2026-12-07T19:09:16+00:00",
+      "og_image": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+      "excerpt": "Claude, ChatGPT, and other AI apps are coming to the HomeView with the launch of the 27.3 software, according to information shared by code expert pdfu and confirmed by MacRumors. The iOS 27.3 release candidate turns on a feature flag that activates voice-based conversational apps on the HomeView."
     },
     {
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
-      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
-      "source": "Tom's Hardware",
+      "url": "https://www.digitaltrends.com/wearables/apple-watch-ai-listening-features-legal-scrutiny/",
+      "title": "Apple's AI listener on its smartwatches has two US states spooked over privacy concerns",
+      "source": "Digital Trends",
       "tool": "Gadgets",
       "accent": "#0070f3",
       "motif": "headset",
-      "rationale": "Research prototype packing mmWave radar into a watch bezel to make the forearm a force-sensitive trackpad after a 4-minute AI calibration — a novel wearable input method.",
-      "published_iso": "2026-12-06T14:40:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR-1920-80.jpg",
-      "excerpt": "EpiPad packs millimeter-wave radar into a 4-5mm watch bezel so the forearm becomes a multi-finger, force-sensitive trackpad, hitting over 92% gesture accuracy after a 4-minute AI calibration. Research prototype, not a consumer product."
+      "rationale": "Apple Watch's always-listening AI features (Live Rewind, Siri Recap) now draw privacy scrutiny in two US states — a concrete regulatory risk for wearable AI audio features.",
+      "published_iso": "2026-12-07T10:09:38-08:00",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C630&ssl=1",
+      "excerpt": "With the introduction of its new smartwatches earlier this year, Apple announced a couple of new audio intelligence features. Two of the most notable additions to the suite are Live Rewind and Siri Recap. The former acts somewhat like a memory that recalls what was said in the previous 15 seconds."
     },
     {
-      "url": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
-      "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now",
-      "source": "ZDNET",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+      "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
+      "source": "Tom's Hardware",
       "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
-      "rationale": "Wear OS 7.1 brings Gemini prompt-to-widget generation to Pixel Watch 3/4/5 — a new watch release, distinct from the November phone Pixel Drop; usable today.",
-      "published_iso": "2026-12-02T12:38:56-05:00",
-      "og_image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg",
-      "excerpt": "Wear OS 7.1 lets Pixel Watch 3/4/5 owners generate custom widgets from Gemini prompts (with Workspace data when Gemini is the default assistant) and adds auto-unlock."
+      "rationale": "A developer had Claude pilot a $100 Ryze Tello drone through a doorway to find a picture using only its camera; 5.6s of model thinking stretches each step to 9s — a concrete look at LLMs driving cheap hardware.",
+      "published_iso": "2026-12-07T12:25:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg",
+      "excerpt": "Developer Oleksandr Gorpynich had Anthropic's Claude fly a Ryze Tello drone through a doorway to find a picture on a wall."
     },
     {
-      "url": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
-      "title": "Everyone wants to make a humanoid robot, so LG is also bringing its bipedal Cloid to CES 2027",
-      "source": "Digital Trends",
+      "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/ai-vibe-coding-used-to-bring-olympus-compact-mirrorless-camera-back-from-the-dead",
+      "title": "AI vibe coding used to bring Olympus compact mirrorless camera back from the dead",
+      "source": "Digital Camera World",
       "tool": "Gadgets",
       "accent": "#2ec5c5",
       "motif": "headset",
-      "rationale": "LG announces a bipedal version of its CLOiD AI home robot for CES 2027 — a concrete product announcement from a major home-appliance maker in the home-humanoid race.",
-      "published_iso": "2026-12-01T04:49:59-08:00",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C630&ssl=1",
-      "excerpt": "LG will show a bipedal version of its CLOiD AI home robot at CES 2027, a year after the wheeled household assistant debuted; no price or release date yet, and Samsung is reportedly readying its own humanoid."
-    },
-    {
-      "url": "https://www.techradar.com/home/home-security/baseus-u2-pro-review",
-      "title": "I tested the Baseus U2 Pro security camera: dual 3K lenses and a motorized spotlight that tracks intruders",
-      "source": "TechRadar",
-      "tool": "Gadgets",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "rationale": "Hands-on review of a security camera with on-device AI face/person/pet/vehicle detection and no subscription for AI features — a practical buying signal.",
-      "published_iso": "2026-12-06T09:00:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb-2560-80.jpg",
-      "excerpt": "TechRadar review of the Baseus U2 Pro outdoor camera: two 3K lenses (one motorized tracking), onboard AI facial recognition plus person/pet/vehicle detection, local encrypted microSD storage and no subscription required for AI features."
+      "rationale": "A Redditor used AI-assisted coding to revive a faulty Olympus PEN E-P1 — a specific case of AI-built tooling repairing abandoned hardware, not a trend piece.",
+      "published_iso": "2026-12-07T18:35:00Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi-2560-80.jpg",
+      "excerpt": "A Redditor used AI to give a faulty Olympus PEN E-P1 the kiss of life."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html": {
+      "https://www.macrumors.com/2026/12/07/homeview-ai-apps/": {
+        "verdict": "follow-up",
+        "nearest": "https://www.macrumors.com/2026/11/12/apple-plans-homeview-update-with-siri-fix/",
+        "new_action": "iOS/HomeView 27.3 release candidate enables third-party conversational AI apps (ChatGPT, Claude) on HomeView — a new software release/feature, distinct from the 11-13 Siri-fix announcement"
+      },
+      "https://www.digitaltrends.com/wearables/apple-watch-ai-listening-features-legal-scrutiny/": {
         "verdict": "new",
-        "nearest": "https://www.tomshardware.com/pc-components/ssds/phison-details-ssd-with-a-built-in-npu-and-64gb-of-memory-that-supports-pytorch-and-llama-cpp-running-on-the-drive-second-design-merges-fast-pslc-cache-and-qlc-capacity-behind-one-controller",
+        "nearest": "https://www.engadget.com/2313707/ai-glasses-banned-places-list-keeps-growing/",
         "new_action": ""
       },
-      "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration": {
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds": {
         "verdict": "new",
-        "nearest": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
+        "nearest": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
         "new_action": ""
       },
-      "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/": {
+      "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/ai-vibe-coding-used-to-bring-olympus-compact-mirrorless-camera-back-from-the-dead": {
         "verdict": "new",
-        "nearest": "https://blog.google/products-and-platforms/devices/pixel/november-2026-pixel-drop/",
-        "new_action": ""
-      },
-      "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/": {
-        "verdict": "new",
-        "nearest": "https://www.digitaltrends.com/cool-tech/xpeng-iron-humanoid-robot-ev-price-home/",
-        "new_action": ""
-      },
-      "https://www.techradar.com/home/home-security/baseus-u2-pro-review": {
-        "verdict": "new",
-        "nearest": "https://www.cnet.com/home/security/aqara-g350-apple-intelligence-review-tested-camera-to-find-the-limits/",
+        "nearest": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
         "new_action": ""
       }
     },
-    "note": "Pool of 8. Dropped #1 TechCrunch Pebble Index 01 ring hands-on as the same story as 11-20 Engadget review (no new release/version; curator brief flags it low). Skipped #7 9to5Mac Siri AI vs classic Siri on HomePod mini 2 — comparison video of the iOS 27.3 beta feature, continuing the Siri AI running story (11-08 waitlist, 11-13 HomeView Siri fix, 11-16 tvOS Siri AI); no new release of its own. Kept #3 Anker Tomorrowland limited-edition earbuds as reserve only (limited-edition reskin; AI recorder angle overlaps 11-30 note-taking earbuds explainer and 12-04 Plaud One; would be 2nd Notebookcheck). Pixel Watch (history_match related to Nov Pixel Drop): Wear OS 7.1 is a separate watch software release, so new. Baseus/LG history_match bands are 'related' on generic terms only (different products). Cross-section: none of the picks appear in the curator brief's orchestrator archive scan; published_urls.json was not exact-grepped by this agent (Read-only tools) — orchestrator should confirm. Outlets: Notebookcheck, Tom's Hardware, ZDNET, Digital Trends, TechRadar (5 distinct)."
+    "note": "Pool of 10, 4 picks (the brief says the pool is thin and 3 is acceptable; no padding). Dropped #8 Tom's Hardware Jeep Cherokee as a duplicate of the 11-15 Jeep/Claude ECU card (binding brief). Dropped #3 9to5Mac HomeView as the same story as #2 MacRumors (cluster c1; MacRumors preferred per brief). Skipped #4 Digital Trends AI toys / eBay ban and #5 WIRED 'AI toys facing extinction': both continue the 12-03 Amazon AI-toy pull and 11-26 safety-group coverage (brief: at most one, low priority). The eBay ban could not be checked against other sections, and DT already has one pick. Skipped #9 Notebookcheck Anker Tomorrowland earbuds: a limited-edition reskin with no new AI capability. Skipped #10 etnews SoHo humanoid showroom: soft feature where AI is incidental. Apple Watch (DT) has no history_match; it is a new story about state privacy scrutiny, and no Apple Watch listening story appears in the gadgets digest or the politics pool. Olympus history_match is 'related' to the 11-23 Verge vibe-coding column only by generic terms; this is a different event. Cross-section: none of the picks conflict with the brief's orchestrator assignments. This agent has only Read access and could not exact-grep published_urls.json, so the orchestrator should confirm the 4 URLs and the key terms 'HomeView', 'Live Rewind', 'Tello', 'Olympus PEN'. Outlets: MacRumors, Digital Trends, Tom's Hardware, Digital Camera World (4 distinct)."
   }
 }

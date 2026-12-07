@@ -1,106 +1,106 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "medicine",
   "items": [
     {
       "rank": 1,
-      "title": "Artificial intelligence-enhanced peripheral blood analysis enables rapid detection of acute promyelocytic leukemia",
-      "url": "https://www.nature.com/articles/s41698-026-01766-7",
-      "source": "npj Precision Oncology",
+      "title": "AI-guided screening algorithms to identify undiagnosed Hepatitis C in emergency department/inpatient and outpatient settings",
+      "url": "https://www.nature.com/articles/s41746-026-03512-6",
+      "source": "npj Digital Medicine",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-11-30T14:56:34Z",
+      "published_iso": "2026-12-07T00:00:00Z",
       "og_image": null,
-      "excerpt": "MD Anderson team built MDA-LeukoLens, an AI-enhanced peripheral blood smear platform that flags abnormal promyelocytes to speed acute promyelocytic leukemia diagnosis; trained on 113,236 annotated single-cell images, validated on 317 cases from six institutions and a simulated clinical deployment cohort of 34 newly diagnosed APL patients.",
-      "rationale": "APL is a hematologic emergency where hours matter; a multi-institution-validated blood-smear AI (MDA-LeukoLens) with a simulated deployment cohort is a concrete, patient-facing diagnostic advance."
+      "excerpt": "Researchers developed and validated machine-learning algorithms on EHR data to flag patients likely to have undiagnosed hepatitis C infection in emergency department, inpatient and outpatient settings, aiming to target HCV testing more efficiently.",
+      "rationale": "Patient-facing screening: EHR-based ML that finds undiagnosed (curable) hepatitis C across ED, inpatient and outpatient care — a concrete clinical deployment target, not previously carded."
     },
     {
       "rank": 2,
-      "title": "Hospital use of generative AI explodes, data show",
-      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
-      "source": "STAT",
+      "title": "States are writing their own playbook as federal health AI rules remain murky",
+      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+      "source": "Healthcare Dive",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-12-03T16:25:47Z",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
-      "excerpt": "New data show rapid growth in hospital use of generative AI; the STAT Health Tech edition also covers FDA regulation of AI in radiology and a ChatGPT health privacy update.",
-      "rationale": "New adoption data on hospital generative-AI use — the deployment-scale picture behind the individual tools; the card should center on the new data, not the newsletter's FDA-radiology item already carded 12-02."
+      "published_iso": "2026-12-07T08:45:45-05:00",
+      "og_image": "https://imgproxy.divecdn.com/8LRNjVp7pJo5yhr9MtNjjDQSkES-KtLbTkgDJFbd5Rg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+      "excerpt": "With federal oversight unsettled, states are setting their own rules on health AI, from chatbot disclosure requirements to ambient scribes and AI use in utilization review, leaving providers and vendors facing a patchwork of obligations.",
+      "rationale": "Regulator/clinician-facing map of state health-AI rules (chatbot disclosure, ambient scribes, utilization review) — what providers must comply with now; distinct from the 11-13 FDA/CMS-states collaboration card. Medicine only per brief."
     },
     {
       "rank": 3,
-      "title": "Large language models for medical history-taking",
-      "url": "https://www.nature.com/articles/s41746-026-03626-x",
-      "source": "npj Digital Medicine",
+      "title": "Talkspace Launches Tee for Enterprise, the Clinician-Supervised AI Mental Health Guide for Organizations",
+      "url": "https://www.prnewswire.com/news-releases/talkspace-launches-tee-for-enterprise-the-clinician-supervised-ai-mental-health-guide-for-organizations-302958278.html",
+      "source": "PR Newswire",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-02T00:00:00Z",
-      "og_image": null,
-      "excerpt": "News & Views on a single-centre prospective randomized controlled trial (Luo et al.) in which a specialized LLM agent conducted patient history-taking as effectively as ophthalmology residents, with trade-offs in interview time — rare real-world RCT evidence for LLMs in clinical care.",
-      "rationale": "RCT-level evidence that an LLM agent can take patient histories on par with residents — direct patient-facing use; enrichment should confirm the underlying Luo et al. RCT is itself recent."
+      "published_iso": "2026-12-07T14:00:00Z",
+      "og_image": "https://mmx.prnewswire.com/media/MS2026639/Talkspace-Logo.jpg?id=OA311",
+      "excerpt": "Talkspace, a UHS subsidiary, is extending Tee, its clinician-supervised AI mental health guide, to employers, health plans and specialty-care organizations, pairing AI support between sessions with licensed-therapist oversight and escalation.",
+      "rationale": "New product release reaching patients: a clinician-supervised AI mental-health guide with therapist escalation, now offered to employers and health plans; unrelated to the 11-24 MHRA mental-health airlock card beyond topic."
     },
     {
       "rank": 4,
-      "title": "RSNA: CT-based AI models could help predict PSC",
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16580151/rsna-ctbased-ai-models-could-help-predict-psc",
-      "source": "AuntMinnie",
+      "title": "Automated disease activity assessment in systemic lupus erythematosus using privacy-preserving large language models",
+      "url": "https://www.nature.com/articles/s41746-026-03486-5",
+      "source": "npj Digital Medicine",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-04T21:50:31Z",
+      "published_iso": "2026-12-07T00:00:00Z",
       "og_image": null,
-      "excerpt": "Mayo Clinic researchers presented deep learning models that predict primary sclerosing cholangitis complications from routine CT scans with up to 99% accuracy, aiming at individualized monitoring for this rare liver disease.",
-      "rationale": "RSNA 2026 result: deep learning on routine CT to predict complications of a rare liver disease (PSC) — distinct study from the 12-06 Mayo cholangiocarcinoma RNA-subtyping card (different disease, modality, method)."
+      "excerpt": "A locally deployed, privacy-preserving LLM pipeline scores the SLEDAI-2K lupus disease activity index from clinical notes, automating a labor-intensive assessment rheumatologists use to manage systemic lupus erythematosus.",
+      "rationale": "Clinician-facing: a locally run LLM that scores lupus disease activity (SLEDAI-2K) from notes — a privacy-preserving pattern for real clinic use; second and last nature.com pick."
     },
     {
       "rank": 5,
-      "title": "Here's how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "source": "MIT Technology Review",
+      "title": "New Research Shows that Younger Adults Lean on AI for Health Advice",
+      "url": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/",
+      "source": "MedCity News",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#eb367f",
       "motif": "sphere",
-      "published_iso": "2026-12-04T10:00:00Z",
-      "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
-      "excerpt": "Pfizer says AI is already affecting every part of the drug development process; MIT Technology Review looks at how AI is spreading through the drug industry from the inside.",
-      "rationale": "Adds the drug-development axis to an otherwise diagnostics-heavy slate: Pfizer on AI touching every stage of development, via a credible outlet; not previously carded."
+      "published_iso": "2026-12-07T21:43:41+00:00",
+      "og_image": null,
+      "excerpt": "A new survey finds younger adults are more likely to turn to AI chatbots or social media for health advice, and that adults of all ages struggle to know when and where to seek care — a gap health systems are being urged to address.",
+      "rationale": "Patient-side data point: new survey on younger adults using AI chatbots for health advice and care-navigation gaps; new data release, distinct from the 11-15 Gallup comfort-with-AI-decisions card. Enrichment should confirm the survey's sponsor and numbers."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.nature.com/articles/s41698-026-01766-7": {
+      "https://www.nature.com/articles/s41746-026-03512-6": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s41746-026-03492-7",
+        "nearest": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
         "new_action": ""
       },
-      "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/": {
+      "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/": {
         "verdict": "new",
-        "nearest": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+        "nearest": "https://www.statnews.com/2026/11/03/fda-cms-collaborate-with-states-on-ai-heath-tech/",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41746-026-03626-x": {
+      "https://www.prnewswire.com/news-releases/talkspace-launches-tee-for-enterprise-the-clinician-supervised-ai-mental-health-guide-for-organizations-302958278.html": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s43856-026-01997-6",
+        "nearest": "https://www.gov.uk/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
         "new_action": ""
       },
-      "https://www.auntminnie.com/resources/conference/rsna/2026/article/16580151/rsna-ctbased-ai-models-could-help-predict-psc": {
+      "https://www.nature.com/articles/s41746-026-03486-5": {
         "verdict": "new",
-        "nearest": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+        "nearest": "https://www.nature.com/articles/s41746-026-03477-6",
         "new_action": ""
       },
-      "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/": {
+      "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.healthcaredive.com/news/patient-comfort-with-ais-clinical-decisions-tied-to-provider-oversight-ga/874623/",
         "new_action": ""
       }
     },
-    "note": "Pool of 14, no likely-repeat bands. Dropped as duplicate: MedTech Dive 'FDA must keep pace with robotic tech, CDRH director says' — director's remarks at the FDA telesurgery/autonomous-robotics workshop already carded 11-11 (medtechdive 'FDA seeks input on telesurgery, autonomous robotics'); a speech is commentary, no new decision/release (same call as the 12-06 curator). Not picked (scored lower, not dups): npj Digital Surgery in-theatre CV pilot (nature.com cap of 2 reached; OR computer vision carded 11-27 JAMA Surgery and 12-04 ORacle; deployability-only pilot), Nature Comms BCaCAD breast pathology (nature.com cap), Sci Reports FIB-6 / LV enlargement / sepsis-HF mortality (retrospective models, nature.com cap), npj DM GARY Score II and AI-monitoring Perspective (nature.com cap; perspective is commentary), Nat BME antidepressant sleep biomarker (nature.com cap). Nature.com titles held to 2 per brief. Cross-section: brief lists no medicine conflicts; full cross-section grep of published_urls.json not possible with Read-only tools — orchestrator archive scan should confirm the MIT TR drug-industry URL is not in science. Outlets: nature.com x2, STAT, AuntMinnie, MIT Technology Review."
+    "note": "Pool of 11, no likely-repeat bands, no clusters. Dropped as duplicate: MedTech Dive 'FDA must keep pace with robotic tech, CDRH director says' — director's remarks at the FDA telesurgery/autonomous-robotics workshop carded 11-11 (medtechdive 'FDA seeks input on telesurgery, autonomous robotics'); a speech is commentary, no new decision/release (same call as 12-06 and 12-07 curators). Not picked (lower score, not dups): npj Digital Surgery in-theatre CV pilot (nature.com cap of 2; deployability-only pilot; OR computer vision carded 11-27 JAMA Surgery and 12-04 ORacle), STAT former-Harvard-dean op-ed (opinion), MedCity medical-coding adoption piece (advice column), ASHP Pharmacy Forecast PR (forecast), Geninus IntelliRVL SABCS PR (vendor pre-conference presentation notice, closer to target discovery). Cross-section: brief assigns state health-AI rules (#3) to medicine only; full exact-grep of published_urls.json not possible with Read-only tools on a large file — orchestrator archive scan should confirm none of the 5 URLs/events appear in another section. Outlets: nature.com x2, Healthcare Dive, PR Newswire, MedCity News."
   }
 }

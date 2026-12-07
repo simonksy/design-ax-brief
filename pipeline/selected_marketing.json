@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "marketing",
   "picks": [
     {
-      "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls",
-      "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
-      "source": "Adweek",
+      "title": "Pomelli can now turn your photos and video clips into short promo videos",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+      "source": "Google Blog",
       "tool": "Marketing",
       "accent": "#ff8a3d",
       "motif": "frame",
-      "rationale": "Scale signal for the newest ad surface: per OpenAI's CFO, ChatGPT ads hit a $3B annualized run rate off Cyber Monday, tripling since August - figure must be attributed to the CFO; not yet carded (11-19 madtimes card covered October's $100M+ spend).",
-      "published_iso": "2026-12-04T11:33:05-05:00",
-      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=600&h=315&crop=1",
-      "excerpt": "OpenAI's CFO said ChatGPT's ad business annualized a $3B run rate off Cyber Monday, tripling since August, while the company overall sits nearly 20% below its Q4 revenue outlook."
+      "rationale": "Primary-source product release: Google Labs' free Pomelli adds promo videos, highlight reels and motion images from a few photos or phone clips - directly actionable for small-business social creative (assigned to marketing only by the orchestrator).",
+      "published_iso": "2026-12-07T18:00:00+00:00",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Static_Blog_Team_Post.max-1440x810.jpg",
+      "excerpt": "Google Labs' free AI marketing tool Pomelli adds three video formats - promo videos, highlight reels and motion images - letting small businesses turn a few photos or phone clips into short social promo creative (18+, 202 countries, English)."
     },
     {
-      "title": "Google tests product descriptions on Shopping ads at the bottom of AI Mode",
-      "url": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/",
-      "source": "PPC Land",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "source": "Meta Newsroom",
       "tool": "Marketing",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "New ad-format test inside AI Mode answers (description/feature lines on Shopping ads) - changes what retailers' product feed copy must carry; distinct from the 11-10 AI summaries in Search ads.",
-      "published_iso": "2026-12-06T09:34:00Z",
-      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-      "excerpt": "Google is testing short description/feature lines on some Shopping ads shown at the bottom of AI Mode answers; Google has not said whether its AI writes the lines or they come from retailer product data."
+      "rationale": "Follow-up on the running Muse story with a new concrete action: Meta's official EU launch of the Muse shopping/booking agent - a new market where brands must now plan for agent-led discovery.",
+      "published_iso": "2026-12-07T14:00:55+00:00",
+      "og_image": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200",
+      "excerpt": "Meta's official post launching the Muse personal AI agent in the EU: it can find fashion from saved Reels, shop handmade gifts and book trips via partner connectors."
     },
     {
-      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month",
-      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
-      "source": "Search Engine Journal",
+      "title": "So, About Those Gemini Ads: Google Is Hiring to Build Them",
+      "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
+      "source": "Adweek",
       "tool": "Marketing",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "Directly actionable official guidance from Google's Ads liaison: low-volume lead-gen accounts can feed closed deals to Smart Bidding, which learns from as few as 10 a month.",
-      "published_iso": "2026-12-06T21:33:11+00:00",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png",
-      "excerpt": "Google Ads liaison Ginny Marvin explains how low-volume lead-gen accounts can bid toward qualified leads and feed closed deals as secondary conversions into Smart Bidding, which can learn from as few as 10 closed deals a month."
+      "rationale": "New signal that a major AI ad surface is coming: a Google DeepMind job listing for a 'GeminiApp Monetization' director describes an ad system for the Gemini app, contradicting Google's repeated 'no plans' line. Copy must frame it as a job listing, not a launch.",
+      "published_iso": "2026-12-07T13:10:42-05:00",
+      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1",
+      "excerpt": "A Google DeepMind listing for a director of 'GeminiApp Monetization' lays out an ad system built for the Gemini chatbot, after Google repeatedly said it had no plans for Gemini app ads."
     },
     {
-      "title": "Dentsu's first ChatGPT plugin for a client is a golf course finder",
-      "url": "https://ppc.land/dentsus-first-chatgpt-plugin-for-a-client-is-a-golf-course-finder/",
-      "source": "PPC Land",
+      "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property",
+      "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
+      "source": "Search Engine Journal",
       "tool": "Marketing",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "Concrete agency launch: Dentsu built a ChatGPT app for Golf Digest Online that compares tee times and hands users to GDO to book - a live test of whether AI-chat visits convert into sales.",
-      "published_iso": "2026-12-04T19:15:00Z",
-      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-      "excerpt": "Dentsu Digital and Dentsu Soken built a ChatGPT app for Golf Digest Online that searches and compares open tee times and prices conversationally, then hands users to GDO's site to book - a test of whether AI-chat visits drive real bookings."
+      "rationale": "Actionable for advertisers testing ChatGPT ads: a new beta links GA4 to OpenAI's Ads Manager for attribution, and connecting shares aggregate reports including purchase revenue across all traffic sources - a data-sharing decision to weigh before clicking connect.",
+      "published_iso": "2026-12-07T11:00:27+00:00",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg",
+      "excerpt": "A ChatGPT Ads beta links Google Analytics 4 to OpenAI's Ads Manager for attribution comparisons; connecting shares aggregate reports, including purchase revenue, across all traffic sources."
     },
     {
-      "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
-      "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
-      "source": "Digiday",
+      "title": "K브랜드 '짝퉁' 적발·차단 역대 최대…AI 사칭에 AI로 맞선다",
+      "url": "https://www.etnews.com/20261207000328",
+      "source": "전자신문",
       "tool": "Marketing",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "Retailers launching their own AI shopping assistants to reclaim discovery from ChatGPT-style agents and sell new ad slots inside them - retail-media angle not covered by the 12-04 NIQ attribution card.",
-      "published_iso": "2026-12-04T05:01:00+00:00",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg",
-      "excerpt": "Retailers are launching their own AI shopping assistants to reclaim product discovery from ChatGPT-style agents and to monetize the new ad slots inside them."
+      "rationale": "Korean brand-protection angle: counterfeit K-beauty/K-food sellers now use impersonation sites and generative-AI ad videos, overseas takedowns hit a record, and brands are deploying AI to trace fake listings and impersonation ads.",
+      "published_iso": "2026-12-07T15:00:00+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+      "excerpt": "K뷰티·K푸드 위조상품 판매에 브랜드 사칭 사이트와 생성형 AI로 만든 광고 영상까지 등장했고, 해외 플랫폼 차단 건수가 역대 최대를 기록했다. 국내 브랜드들은 AI로 가품 판매·사칭 광고를 추적하고 있다."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/": {
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/": {
         "verdict": "new",
-        "nearest": "https://www.madtimes.co.kr/news/articleView.html?idxno=29728",
+        "nearest": "https://ppc.land/creatify-turns-wix-store-products-into-ai-video-ads-for-tiktok-and-reels/",
         "new_action": ""
       },
-      "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/": {
+      "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/": {
+        "verdict": "follow-up",
+        "nearest": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+        "new_action": "Meta officially launched Muse in the EU (WhatsApp, iOS, Android, muse.ai) on 2026-12-07 - a new market release; earlier cards covered Muse US retail partners (Walmart 11-25, Loblaw Canada 11-21), agent traffic (11-27) and the Amazon blockade talks (11-26)."
+      },
+      "https://www.adweek.com/media/google-gemini-ads-hiring-director/": {
         "verdict": "new",
-        "nearest": "https://www.seroundtable.com/google-ads-ai-generated-summaries-42482.html",
+        "nearest": "https://ppc.land/google-puts-target-and-albertsons-grocery-carts-inside-search-and-gemini/",
         "new_action": ""
       },
-      "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/": {
+      "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/": {
         "verdict": "new",
-        "nearest": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/",
+        "nearest": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html",
         "new_action": ""
       },
-      "https://ppc.land/dentsus-first-chatgpt-plugin-for-a-client-is-a-golf-course-finder/": {
+      "https://www.etnews.com/20261207000328": {
         "verdict": "new",
-        "nearest": "https://www.etnews.com/20261115000021",
-        "new_action": ""
-      },
-      "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/": {
-        "verdict": "new",
-        "nearest": "https://ppc.land/niq-links-ai-shopping-picks-to-sales-at-over-90-us-e-retailers/",
+        "nearest": "https://www.news1.kr/industry/general-industry/6348088",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicate: #8 SER Microsoft to fix Bing AI Mode ad targeting (follow-up of the 11-21 Bing Made-with-AI label and 11-28 bing-aimode-ads cards; a promised fix, not a shipped release). Not picked on score: #2 Meta vs Twin WhatsApp (platform-access dispute, weaker ad/sales link, would be a 3rd PPC Land pick), #5 SEJ Samsung Ads 13% survey and #6 SEJ LLMtel Black Friday prompt study (survey/study data, lower actionability; #6 is also near the 12-01 Google Black Friday trends card), #7 SER Merchant Center AI shipping policy (merchant setup, not ad buying/selling), #11 Digiday holiday creator marketing (analysis, near the 11-13 Nectar and 11-29 creator-content cards). #9 ChatGPT $3B run rate is picked per the curator brief; the figure must be attributed to OpenAI's CFO in the copy. Cross-section: none of the picks match the orchestrator's cross-section assignments. I could not exact-grep published_urls.json because I only have Read and Write tools, so the orchestrator's archive scan should confirm."
+    "note": "Dropped as duplicates: #2 SER 'Google Ads Are Coming To Gemini' (same job-listing story as picked Adweek #1, cluster c0); #6 PPC Land Muse EU and #11 PYMNTS Gopuff x Muse (Muse capped at one pick per brief - kept Meta Newsroom primary #7); #5 SEJ Black Friday agent orders 1-in-6,150 (holiday aggregation piece, same running story as 12-05 Clarity 1-in-500 and 11-30 Stripe Black Friday agent cards - no new measured release); #9 PPC Land Salesforce offline data to ChatGPT ads (follow-up of 12-03 OpenAI x Salesforce partnership; go-live of an announced integration, deprioritized per brief). Not picked on score: #3 SER multi-image ChatGPT ad CTAs (incremental extension of the CTA covered in the 11-27 SER ChatGPT Ads CTA card), #8 PPC Land Amazon DVA+ auto tactics (running DVA+ story 11-15/11-18; minor setting change), #12 Marketing Dive / #13 Digiday 2027 ad forecasts (AI not the headline). Outlets: Google Blog, Meta Newsroom, Adweek, SEJ, 전자신문 - 5 distinct. Cross-section: Pomelli is assigned to marketing by the orchestrator; no other pick matches a cross-section assignment. I could not exact-grep published_urls.json (Read/Write only; file too large to scan), so the orchestrator's archive scan should confirm the five URLs and the key terms Pomelli / Muse EU / GeminiApp Monetization / GA4 ChatGPT Ads / K브랜드 위조."
   }
 }

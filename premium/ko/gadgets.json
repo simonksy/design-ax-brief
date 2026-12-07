@@ -20722,6 +20722,137 @@
           "x": "12월 4일 업데이트: Chamberlain은 “고객이 AI 기능 개선을 돕고 싶다면 옵트인할 수 있으며, 그 경우 해당 목적으로 데이터를 사용한다. 고객은 언제든 옵트아웃할 수 있다”고 밝혔다. 이 설명이 영구적이고 철회 불가능한 라이선스와 어떻게 맞물리는지는 분명하지 않다고 The Verge는 지적했다."
         }
       ]
+    },
+    "gadgets/apple-watch-live-rewind-privacy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Klim Musalimov / Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "Apple은 올해 초 새 스마트워치를 내놓으면서 오디오 인텔리전스 기능 몇 가지를 함께 발표했다. 가장 눈에 띄는 건 Live Rewind와 Siri Recap이다. 전자는 직전 15초 동안 오간 말을 되짚어 주는 기억 장치 노릇을 하고, 후자는 주변 대화를 들으며 내용을 기록한다. 그런데 직접 시험해 보니 예상보다 더 많은 것이 담겼다."
+        },
+        {
+          "t": "p",
+          "x": "404 Media가 조사해 보니 Siri Recap은 기자가 끼지도 않은 카페 안 대화까지 담아냈다. 이어 뉴햄프셔 법무부가 Apple의 새 오디오 인텔리전스 기능을 들여다보고 있다고 밝혔고, 일리노이 법무장관실은 피해 소비자에게 민원을 내라고 권했다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Apple / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Apple은 오디오를 녹음하거나 저장하지 않고 Siri Recap은 대화를 짧게 요약할 뿐이라고 설명한다. 다만 Live Rewind는 알림음과 애니메이션으로 주변 사람에게 작동 사실을 알리지만, Siri Recap은 듣기를 시작하거나 멈출 때 착용자에게만 알린다."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Apple / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Amazon의 웨어러블 Bee도 같은 논란을 겪었다. 프라이버시 전문가들은 늘 귀를 열어 둔 AI 에이전트가 민감한 개인 정보를 드러낼 수 있고, 그 정보가 길게 보아 어디에 쓰일지는 거의 알 길이 없다고 경고했다."
+        }
+      ]
+    },
+    "gadgets/claude-tello-drone-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "소프트웨어 개발자 Oleksandr Gorpynich는 $100짜리 Ryze Tello 드론을 Anthropic의 Claude에게 맡겼다. 드론은 평면도 없이 스스로 문을 지나 그림을 찾아냈다. 비행마다 단계당 약 9초씩 걸려 2분 안쪽에 그림을 찾았는데, 그 시간의 약 60%는 Claude가 생각하는 데 썼다."
+        },
+        {
+          "t": "video",
+          "yt": "37oPKedHoZQ"
+        },
+        {
+          "t": "p",
+          "x": "드론에는 전방 카메라 하나와 아래쪽 높이 센서가 달렸을 뿐 장애물 센서는 없다. 영상 디코딩은 개발자의 Mac이 맡고, 가장 최근 이미지에 Depth Anything V2를 돌린다. 깊이 값으로 볼 때 드론이 어떤 물체와 0.35 m 안으로 가까워질 것 같으면 충돌 방지 장치가 이동을 막는다. Claude는 명령을 직접 보내지 않고 도구 호출로 드론을 움직인다."
+        },
+        {
+          "t": "p",
+          "x": "단계당 약 9초 가운데 이미지에 0.5초, 깊이 모델에 0.1초, Claude의 판단에 5.6초, 실제 이동에 2~3초가 든다. Gorpynich는 실시간 비행이라면 드론 판단 대부분이 “밀리초 단위 지연으로 이뤄져야 한다”고 썼다."
+        },
+        {
+          "t": "p",
+          "x": "그가 먼저 꼽은 해법은 속도다. 전문 제공업체나 모델을 쓰면 언젠가 Mac에서 로컬로, 혹은 Nvidia Jetson 같은 하드웨어를 단 더 큰 드론에서 돌릴 수 있다. 그가 그리는 최종 목표는 허리케인 뒤 수색·구조 같은 위험한 일을 맡는 자율 드론이다."
+        }
+      ]
+    },
+    "gadgets/olympus-pen-ep1-vibe-revive": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+          "cap": "Olympus PEN E-P1은 2009년에 출시됐지만, 이 작은 MFT 카메라는 아직 쓸모가 있다! (이미지 제공: James Artaius)"
+        },
+        {
+          "t": "p",
+          "x": "한 Reddit 사용자가 ‘바이브 코딩’으로 고장 난 Olympus PEN E-P1을 되살린 과정을 자세히 올렸다. 4/3 Rumors가 소개한 이 Reddit 게시물의 작성자는 u/__ilia다. 그는 카메라 IBIS에 결함이 생겨 쓸 수 없게 됐고, 수리비가 카메라 값보다 더 든다고 설명했다."
+        },
+        {
+          "t": "p",
+          "x": "Olympus PEN E-P1은 2009년에 나왔다. PEN 시리즈 최초의 디지털 모델이자 Olympus의 첫 렌즈 교환식 Micro Four Thirds 카메라다. 12.3-MP MFT 센서로 사양은 평범했지만, 지금도 고급 기능으로 꼽히는 센서 시프트 기술을 넣었다."
+        },
+        {
+          "t": "p",
+          "x": "그는 다른 개조 작업자 두 명의 작업에서 힌트를 얻어, 바이브 코딩으로 커스텀 펌웨어를 만들고 카메라의 IBIS를 꺼 버렸다. 바디 내 손떨림 보정은 사라졌지만 카메라는 제대로 돌아간다. 깜박이던 IS 아이콘이 없어졌고 사진은 더 선명해졌으며 부팅도 빨라졌다."
+        },
+        {
+          "t": "p",
+          "x": "바이브 코딩 얘기는 대개 기능 추가나 개선에 쏠리고, 수리로 낡은 기기를 되살리는 쪽은 덜 주목받는다. 그래도 이 역시 펌웨어 작업의 중요한 몫이다. 펌웨어는 업그레이드뿐 아니라 고장을 고치는 일이기도 하다."
+        },
+        {
+          "t": "p",
+          "x": "늘 그렇듯 커스텀 펌웨어는 카메라 제조사가 지원하지 않는다. 보증이 무효가 될 수 있고, 기기가 아예 먹통이 될 수도 있다. 나라면 내 카메라 어디에도 커스텀 펌웨어를 올리지 않겠다. 다만 이 Olympus E-P1은 어차피 제대로 작동하지 않았으니 잃을 게 적은 프로젝트였다. 그러니 궁금해진다. 바이브 코딩 덕에 고장 난 소비자 기기가 다시 살아나는 장면을 보게 될까?"
+        }
+      ]
+    },
+    "gadgets/tcl-32u8b-npu-monitor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
+          "cap": "31.5인치 모니터는 4K 160Hz 모드와 1080p 320Hz 모드를 오간다."
+        },
+        {
+          "t": "p",
+          "x": "TCL이 중국에서 Thunderbird 32U8B를 출시했다. 4K 160Hz 모드와 1080p 320Hz 모드를 오가는 31.5인치 QD-Mini LED 게이밍 모니터다. 사전 예약가는 ¥3,329(약 $499)이며, 초기 구매자는 출시 기념가 ¥2,996(약 $449)에 살 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Fast IPS 패널의 기본 해상도는 3840 x 2160이다. 클릭 한 번에 1080p 모드로 바꾸면 주사율이 두 배인 320Hz로 올라 경쟁 게임에 알맞다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
+          "cap": "온보드 NPU가 PC의 GPU나 CPU에 부담 없이 1080p 모드를 선명하게 다듬는다."
+        },
+        {
+          "t": "p",
+          "x": "이만한 화면에서 1080p는 흐릿해 보이기 쉽다. 그래서 TCL은 전용 NPU를 넣어 프레임마다 하드웨어로 선명도를 높이고, 화질을 4K 수준 가까이 끌어올린다. 업스케일링은 이 칩이 혼자 맡아 PC의 그래픽카드나 프로세서에는 부하가 더해지지 않는다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
+          "cap": "QD-Mini LED 백라이트는 1,196개 구역으로 나뉘고, DisplayHDR 1000 인증과 함께 최대 1,200니트 밝기를 낸다."
+        },
+        {
+          "t": "p",
+          "x": "QD-Mini LED 백라이트는 디밍 구역 1,196개, 최대 밝기 1,200니트, VESA DisplayHDR 1000 인증을 갖췄고, 색역은 DCI-P3의 98%를 덮는다. TCL이 밝힌 그레이 투 그레이 응답 속도는 1ms다. FreeSync Premium을 지원하고 G-Sync와도 호환된다."
+        },
+        {
+          "t": "p",
+          "x": "포트는 HDMI 2.1 두 개와 DisplayPort 1.4 한 개, 90W 전력 공급을 지원하는 USB-C다. KVM 스위치와 5W 스피커 두 개도 들어갔다."
+        }
+      ]
     }
   }
 }

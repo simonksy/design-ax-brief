@@ -1,135 +1,196 @@
 {
-  "section": "music",
-  "now_iso": "2026-12-06T22:00:41Z",
-  "window_hours": 336,
-  "items": [
-    {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "source": "WIRED",
-      "published_iso": "2026-12-06T12:00:00Z",
-      "excerpt": "Starting December 9, Tidal will remove every song it deems likely 100% AI-generated (about 29 million tracks) and ban future fully-AI uploads; WIRED looks at how the purge works and why Tidal pitches itself as a refuge from AI slop. Note: Tidal ban was carded 11-25; only new implementation specifics qualify.",
-      "og_image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/191:100/w_1280,c_limit/GettyImages-1245691514.jpg",
-      "keywords": [
-        "AI music",
-        "music AI licensing"
-      ],
-      "category": "music"
-    },
-    {
-      "title": "Peter Gabriel Doesn't Think AI Will Destroy Mankind: 'Optimists Tend to Achieve More'",
-      "url": "https://www.rollingstone.com/music/music-features/peter-gabriel-interview-touring-new-music-ai-threat-1235668274/",
-      "source": "Rolling Stone",
-      "published_iso": "2026-12-06T14:00:00+00:00",
-      "excerpt": "Peter Gabriel discusses his album i/o and calls AI 'one of my obsessions', arguing that with AI able to fake things easily verification becomes fundamental, and that AI could be used to encourage tolerance rather than division. Interview/opinion; AI is a major thread but not a product or ruling.",
-      "og_image": "https://www.rollingstone.com/wp-content/uploads/2026/12/peter-gabriel-interview.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
-      "keywords": [
-        "AI music"
-      ],
-      "category": "music"
-    },
-    {
-      "title": "NoiseAsh launches Heater 3 intelligent mixing assistant plugin",
-      "url": "https://rekkerd.org/noiseash-launches-heater-3-intelligent-mixing-assistant-plugin/",
-      "source": "Rekkerd.org",
-      "published_iso": "2026-12-04T14:58:18+00:00",
-      "excerpt": "NoiseAsh's Heater 3 combines analog-style sound with 'Neural AI-powered processing' via its SENSE intelligent sound shaping and LOBE Neural Analog Modeling, across seven reorderable processors; VST3/AU/AAX, $79.90 intro (reg. $150).",
-      "og_image": "https://rekkerd.org/wp-content/uploads/2026/12/NoiseAsh-Heater-3.jpg",
-      "keywords": [
-        "AI mixing",
-        "AI music plugin"
-      ],
-      "category": "music"
-    },
-    {
-      "title": "Bad Bunny revealed as Deezer's most streamed artist of 2026 (My Deezer Year adds AI label)",
-      "url": "https://www.musicweek.com/digital/read/bad-bunny-revealed-as-deezer-s-most-streamed-artist-of-2026/095619",
-      "source": "Music Week",
-      "published_iso": "2026-11-30T14:43:00Z",
-      "excerpt": "Deezer's My Deezer Year 2026 recap includes an AI label for the first time: if any of a user's most-streamed albums contain fully AI-generated tracks, they are tagged in the recap. Deezer says it keeps detecting, tagging and removing AI music from algorithmic recommendations.",
-      "og_image": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
-      "keywords": [
-        "AI music"
-      ],
-      "category": "music"
-    },
-    {
-      "title": "2026 AI Song Contest showcases creativity of human musicians",
-      "url": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
-      "source": "Music Ally",
-      "published_iso": "2026-12-04T12:30:00+00:00",
-      "excerpt": "Music Ally highlights performances from the 2026 AI Song Contest final, including GenAI collective Dadabots' live set, arguing the contest showed off human musicianship working with AI. Follow-up to the contest result carded 12-01 (rAIna win).",
-      "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-2026-12-04T114524.998.png?fit=2000%2C1500&ssl=1",
-      "keywords": [
-        "generative music",
-        "real-time AI music"
-      ],
-      "category": "music"
-    },
-    {
-      "title": "K팝 시장 'AI 아이돌' 우후죽순…버추얼 이어 새 성공모델 될까",
-      "url": "https://www.yna.co.kr/view/AKR20261204174300005",
-      "source": "연합뉴스",
-      "published_iso": "2026-12-06T07:55:01+09:00",
-      "excerpt": "서리아·뮤오이십삼·가든라이크 등 멤버의 외모·목소리·음악·영상을 생성형 AI로 구현한 AI 아이돌이 잇달아 데뷔하고 있다. 낮은 제작비가 무기지만 일시적 유행이라는 관측과 인간·AI 공존 전망이 엇갈린다. (SEORIA 단독 기사는 이미 게재됨 — 트렌드 종합 기사)",
-      "og_image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204174300005_01_i_P4.jpg",
-      "keywords": [
-        "AI 음악",
-        "AI vocal cloning"
-      ],
-      "category": "music"
-    },
-    {
-      "title": "\"매장서 AI캐럴 틀어볼까\"…'저작권 부담 없는' 연말 배경음악 확산",
-      "url": "https://www.newsis.com/view/NISX20261204_0003896389",
-      "source": "뉴시스",
-      "published_iso": "2026-12-06T09:00:00+09:00",
-      "excerpt": "크리스마스를 앞두고 카페·식당·헬스장 등 자영업자 사이에서 저작권료 부담이 없는 AI 생성 캐럴이 매장 배경음악 대안으로 떠오르고 있다. 공연권료 징수 구조와 AI 음악의 저작권 공백 문제를 함께 짚는다.",
-      "og_image": "https://img1.newsis.com/2026/12/04/NISI20261204_0021556005_web.jpg",
-      "keywords": [
-        "AI 음악",
-        "generative music"
-      ],
-      "category": "music"
-    },
-    {
-      "title": "Aria-Structure: Methods for Structural Reasoning in Music",
-      "url": "https://arxiv.org/abs/2612.00553",
-      "source": "arXiv",
-      "published_iso": "2026-11-30T23:40:53Z",
-      "excerpt": "Aria-Structure is a multi-turn musical system where users play a prompt on piano, the model generates continuations, and users can interrupt with follow-up themes that the system interweaves - a chat-like, structure-aware interaction with a symbolic music model.",
-      "og_image": null,
-      "keywords": [
-        "real-time AI music",
-        "generative music"
-      ],
-      "category": "music"
-    },
-    {
-      "title": "When Good Harmony Is Not Enough: Preserving Human Intention in Explainable Music Generation",
-      "url": "https://arxiv.org/abs/2611.38263",
-      "source": "arXiv",
-      "published_iso": "2026-11-27T20:33:15Z",
-      "excerpt": "Study of automatic harmonization showing technically correct chord progressions don't necessarily match human expectations; tests whether explicit guidance toward harmonic stability improves perceived quality in explainable music generation.",
-      "og_image": null,
-      "keywords": [
-        "AI songwriting",
-        "generative music"
-      ],
-      "category": "music"
-    },
-    {
-      "title": "VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization",
-      "url": "https://arxiv.org/abs/2611.38813",
-      "source": "arXiv",
-      "published_iso": "2026-11-28T13:21:25Z",
-      "excerpt": "VoicePalette assigns each lyric line of a multi-singer song to the member who sings it, using song-context singer embeddings rather than per-line ECAPA2 embeddings plus Viterbi smoothing; aimed at group (e.g. K-pop) line distribution.",
-      "og_image": null,
-      "keywords": [
-        "AI vocal cloning",
-        "text-to-music"
-      ],
-      "category": "music"
-    }
-  ]
+ "section": "music",
+ "now_iso": "2026-12-07T22:01:42Z",
+ "window_hours": 336,
+ "items": [
+  {
+   "title": "Suno to add 'Liner Notes' and 'Human-Authored' badges in coming weeks",
+   "url": "https://musically.com/2026/12/07/suno-to-add-liner-notes-and-human-authored-labels-in-coming-weeks/",
+   "source": "Music Ally",
+   "category": "music",
+   "published_iso": "2026-12-07T20:00:00+00:00",
+   "excerpt": "Suno says it will roll out private 'Liner Notes' documenting how a song was made and an opt-in 'Human-Authored' badge for tracks with substantial human input, alongside backing YouTube's demonetisation of fully AI music.",
+   "og_image": "https://musically.com/wp-content/uploads/2026/10/news-stories-images-4x3-2026-10-02T115346.357.png"
+  },
+  {
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "source": "TechCrunch",
+   "category": "music",
+   "published_iso": "2026-12-07T20:00:00+00:00",
+   "excerpt": "Suno's planned 'Human-Authored' label marks songs with meaningful human creative input; TechCrunch notes the badge does not mean no or minimal AI was used in creation.",
+   "og_image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
+  },
+  {
+   "title": "Suno Endorses YouTube's Move to Demonetize Fully AI-Generated Songs as It Advocates for 'Rewarding Human Artistry'",
+   "url": "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/",
+   "source": "Variety",
+   "category": "music",
+   "published_iso": "2026-12-07T20:00:00+00:00",
+   "excerpt": "Suno said on Monday it supports YouTube's decision to demonetize fully AI-generated music and published new guidelines to prioritize 'human artistry' on its platform.",
+   "og_image": "https://variety.com/wp-content/uploads/2026/06/Suno_1-1.png?w=1000&h=563&crop=1"
+  },
+  {
+   "title": "Suno CEO Agrees With YouTube's Call to Cut Pay for Fully AI-Generated Songs: 'Demonetizing Low-Intent Music Is Good'",
+   "url": "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
+   "source": "Billboard",
+   "category": "music",
+   "published_iso": "2026-12-07T20:00:00+00:00",
+   "excerpt": "Suno CEO Mikey Shulman backed YouTube's plan to exclude fully AI-generated tracks from subscription payouts, arguing demonetizing low-intent music is good for the ecosystem.",
+   "og_image": "https://www.billboard.com/wp-content/uploads/2026/01/feature-mikey-shulman-suno-billboard-2026-bb1-simon-simard-1-1800_2ecee0.jpg?w=1024"
+  },
+  {
+   "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song's chorus from a prompt naming only him",
+   "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
+   "source": "Music Business Worldwide",
+   "category": "music",
+   "published_iso": "2026-12-07T15:10:16+00:00",
+   "excerpt": "Iowa-based indie artist Zanther has sued Udio, alleging a prompt naming only him produced output recreating his song's chorus; he seeks up to $150,000 per song and destruction of all copies, including those in Udio's datasets.",
+   "og_image": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg"
+  },
+  {
+   "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+   "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+   "source": "The Guardian",
+   "category": "music",
+   "published_iso": "2026-12-07T06:00:17+00:00",
+   "excerpt": "A leaked major-label report seen by the Guardian shows AI-generated tracks with millions of plays streaming unlabelled on Spotify, Apple Music, YouTube, Tidal and Deezer; Apple says it is asking partners to add AI tags, while Deezer labelled most consistently.",
+   "og_image": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+  },
+  {
+   "title": "Leaked Label Report Exposes Unlabeled AI Music on Streamers",
+   "url": "https://www.hypebot.com/leaked-label-report-exposes-unlabeled-ai-music-on-streamers/",
+   "source": "Hypebot",
+   "category": "music",
+   "published_iso": "2026-12-07T15:03:10+00:00",
+   "excerpt": "A leaked major-label report reveals AI-generated tracks with millions of plays remain unlabeled across Spotify, Apple Music, YouTube and more, with labelling inconsistent between services.",
+   "og_image": "https://images.unsplash.com/photo-1516110833967-0b5716ca1387?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=2000"
+  },
+  {
+   "title": "China Mobile's Migu Music Officially Launches AI Music App MGC, With Voice-Cloning Tools and Watermark-Free Downloads",
+   "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/",
+   "source": "Digital Music News",
+   "category": "music",
+   "published_iso": "2026-12-07T20:25:35+00:00",
+   "excerpt": "Migu Music launched MGC Music at the 2026 China AI Conference in Chengdu: a generative app offering AI instrumentals, vocals and lyrics plus AI mastering, voice cloning, audio-to-MIDI and music-video tools, with paid watermark-free tiers.",
+   "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI.jpg"
+  },
+  {
+   "title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
+   "url": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
+   "source": "Billboard",
+   "category": "music",
+   "published_iso": "2026-12-07T08:00:00+00:00",
+   "excerpt": "The Ivors Academy confirmed that music containing portions generated by artificial intelligence will be ineligible for its 2027 awards, as part of a wider set of rule changes.",
+   "og_image": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024"
+  },
+  {
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "source": "WIRED",
+   "category": "music",
+   "published_iso": "2026-12-06T12:00:00+00:00",
+   "excerpt": "Tidal is about to scrub 29 million AI-generated songs from its platform and ban future AI uploads from December 9, in an effort to appease artists and listeners.",
+   "og_image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/191:100/w_1280,c_limit/GettyImages-1245691514.jpg"
+  },
+  {
+   "title": "[단독] 제2의 '머무르' 못보나…14일부터 AI 음원 여부 신고해야",
+   "url": "https://www.mk.co.kr/news/culture/12228032",
+   "source": "매일경제 스타투데이",
+   "category": "music",
+   "published_iso": "2026-12-07T17:18:58+09:00",
+   "excerpt": "유튜브가 12월 4일 국내 음원 유통사에 공문을 보내 14일 이후 발매 음원부터 전체 AI 제작 여부, 작사·작곡·편곡 일부 AI 활용 여부, AI 가수 여부를 의무 기재하도록 요청했다. (off-list domain; no on-list outlet carried this Korea-specific disclosure rule)",
+   "og_image": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.372c06382e924ba588c96b4d2797ae2e_R.png"
+  },
+  {
+   "title": "AI 때문에 일 잃은 첫 세대가 AI 잡는다…오희원 인트랙트 대표 [AI & 음악]",
+   "url": "https://www.newsis.com/view/NISX20261207_0003899148",
+   "source": "뉴시스",
+   "category": "music",
+   "published_iso": "2026-12-07T17:18:46+09:00",
+   "excerpt": "유튜브의 100% AI 음원 구독 수익 제외와 음저협의 탐지 기반 다단계 사후 검증 예고 속에, AI 음원 탐지 스타트업 인트랙트 오희원 대표가 탐지 기술과 업계 대응을 설명한다.",
+   "og_image": "https://img1.newsis.com/2026/12/07/NISI20261207_0002312912_web.jpg"
+  },
+  {
+   "title": "Free Polyphonic Pitch Editor, PitchNet 1.0, Now Available",
+   "url": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
+   "source": "Synthtopia",
+   "category": "music",
+   "published_iso": "2026-12-07T13:49:48+00:00",
+   "excerpt": "Session Loops released PitchNet 1.0, a free AGPL pitch editor that detects and edits individual notes in polyphonic audio, combining neural pitch detection and resynthesis with a PSOLA engine for vocals.",
+   "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/12/pitchnet-polyphonic-pitch-editor.jpg"
+  },
+  {
+   "title": "Paintiano Turns Music Into Paintings And Photos Into Music",
+   "url": "https://www.synthtopia.com/content/2026/12/07/paintiano-turns-music-into-paintings-and-photos-into-music/",
+   "source": "Synthtopia",
+   "category": "music",
+   "published_iso": "2026-12-07T21:44:45+00:00",
+   "excerpt": "Paintiano maps MIDI, audio or live input into paintings in 24 painter styles and works in reverse, with an optional AI feature that composes music from a written mood or a photo.",
+   "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/12/pantiano.jpg"
+  },
+  {
+   "title": "Google Recorder officially hands music generation duties over to Gemini",
+   "url": "https://www.androidauthority.com/google-recorder-music-generation-3743580/",
+   "source": "Android Authority",
+   "category": "music",
+   "published_iso": "2026-12-07T19:34:57+00:00",
+   "excerpt": "Google's Pixel Recorder app has removed its song-generation feature and now points users to Gemini, where Lyria 3.5 powers music creation from prompts or hummed melodies; old songs stay in an AI music folder. (off-list domain; no on-list coverage found)",
+   "og_image": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg"
+  },
+  {
+   "title": "King's AI principles developed with tech leaders avoid copyright",
+   "url": "https://musically.com/2026/12/07/kings-ai-principles-developed-with-tech-leaders-avoid-copyright/",
+   "source": "Music Ally",
+   "category": "music",
+   "published_iso": "2026-12-07T14:00:00+00:00",
+   "excerpt": "King Charles' Dumfries House Principles on AI, drawn up with AI-sector leaders, were published Friday; Music Ally finds they say nothing about AI training and copyright.",
+   "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/09/news-stories-images-4x3-2026-09-24T123959.252.png?fit=2000%2C1500&ssl=1"
+  },
+  {
+   "title": "Music industry welcomes YouTube Music's decision to demonetise AI-generated tracks",
+   "url": "https://completemusicupdate.com/music-industry-welcomes-youtube-musics-decision-to-demonetise-ai-generated-tracks/",
+   "source": "CMU",
+   "category": "music",
+   "published_iso": "2026-12-07T17:10:44+00:00",
+   "excerpt": "Industry bodies react to YouTube's three AI announcements: no royalty-pool money for fully AI tracks, a voice-clone takedown tool for artists, and platform-wide AI music labels. (Follow-up to the 12-05 YouTube card — reactions only.)",
+   "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/youtube-ai-demonetisation.png"
+  },
+  {
+   "title": "Celia Cruz, Salsa Icon Who Died in 2003, Thanks Her 2026 Spotify Top Listeners With AI Message",
+   "url": "https://www.complex.com/music/a/alex-ocho/celia-cruz-ai-voice-spotify-wrapped-2026",
+   "source": "Complex",
+   "category": "music",
+   "published_iso": "2026-12-02T21:00:26+00:00",
+   "excerpt": "Spotify Wrapped 2026 delivered an AI-generated thank-you message in the voice of late salsa icon Celia Cruz, built from an estate-authorized ElevenLabs voice model, prompting listener unease.",
+   "og_image": "https://images.complex.com/complex/image/upload/c_crop,h_1079,w_1920,x_0,y_0/g_auto:aoi_782_157_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/hv1zbhknibnvlbirscng"
+  },
+  {
+   "title": "MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption",
+   "url": "https://arxiv.org/abs/2611.37719",
+   "source": "arXiv",
+   "category": "music",
+   "published_iso": "2026-11-27T16:37:47+00:00",
+   "excerpt": "MusicSTAR routes attention so a song generator follows section-by-section descriptions in one long caption, improving temporal control over how a song evolves.",
+   "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  {
+   "title": "LC-Beating: An Online System for Beat and Downbeat Tracking using Latency-Controlled Mechanism",
+   "url": "https://arxiv.org/abs/2612.07074",
+   "source": "arXiv",
+   "category": "music",
+   "published_iso": "2026-12-04T08:37:17+00:00",
+   "excerpt": "LC-Beating adds a latency-controlled mechanism to deep beat/downbeat trackers so they can run online without seeing the whole track, for live and real-time music systems.",
+   "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  {
+   "title": "When Good Harmony Is Not Enough: Preserving Human Intention in Explainable Music Generation",
+   "url": "https://arxiv.org/abs/2611.38263",
+   "source": "arXiv",
+   "category": "music",
+   "published_iso": "2026-11-27T20:33:15+00:00",
+   "excerpt": "A listening study in the HARMONIX framework tests whether guiding an explainable melody harmonizer toward harmonic stability makes AI chord progressions better reflect human expectations.",
+   "og_image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  }
+ ]
 }

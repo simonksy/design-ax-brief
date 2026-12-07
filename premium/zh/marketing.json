@@ -7748,6 +7748,142 @@
           "x": "Naver相关人士表示：“为适应AI对话式搜索普及带来的用户商品探索与购买方式变化，我们决定在AI标签页的购物相关回答中，测试展示符合用户提问与回答语境的广告。”他还说：“用户可以额外查看与自身探索意图高度相关的商品信息，广告主则能获得契合语境的新广告策略，扩大与潜在客户的接触点。”"
         }
       ]
+    },
+    "marketing/meta-muse-eu-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+        },
+        {
+          "t": "p",
+          "x": "从预订法国阿尔卑斯山的滑雪周末，到在米兰找到你收藏的Reels里的时尚单品，再到在柏林圣诞市集挑选手工礼物，Meta的个人AI智能体Muse现已在EU上线。"
+        },
+        {
+          "t": "p",
+          "x": "Muse由Meta Superintelligence Labs的首个模型Muse Spark驱动，能把请求转化为计划，并在Muse应用或WhatsApp中，跨已连接的应用和网站完成任务。关闭应用后它仍会继续工作，还能创建追踪器、行程单和仪表板。"
+        },
+        {
+          "t": "p",
+          "x": "在EU，Muse上线时既有热门的全球连接器，也有本地连接器合作伙伴；Meta正与本地品牌和零售商合作，让Muse更容易使用它们的网站来购物和预订旅行。"
+        },
+        {
+          "t": "p",
+          "x": "在发送邮件或购买等重要操作之前，Muse会先征询确认；它无法看到密码或支付方式，对话也不会与Meta的广告系统共享。每个Muse都在云端拥有自己的虚拟计算机。"
+        },
+        {
+          "t": "p",
+          "x": "从今天起，EU境内18岁及以上的任何人都可在iOS、Android和muse.ai上使用Muse，未来几个月还将登陆Meta的AI眼镜。大多数需求可免费使用，更多需求可选择订阅方案。"
+        }
+      ]
+    },
+    "marketing/gemini-app-ads-hiring": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+        },
+        {
+          "t": "p",
+          "x": "Google DeepMind正在招聘一名能把广告放进其AI聊天机器人的工程总监。一则“Director, Engineering, GeminiApp Monetization”职位描述称，该职位“将广告系统工程与开创性的对话式AI产品整合相结合，把广告带到Gemini应用中”。"
+        },
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+        },
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "该人选将制定多年期技术战略并组建团队。职位描述勾勒的是一套为聊天机器人打造、而非从Search（搜索）移植而来的广告系统，涵盖从在多轮对话中识别商业意图到生成广告创意的各个环节。Gemini今年秋天的月活跃用户数已超过1 billion 大关。"
+        },
+        {
+          "t": "p",
+          "x": "Google拒绝置评，并援引Philipp Schindler在财报会上的发言：“正如我们所说，我们会在合适的时机分享任何计划，但我们在这件事上并不急于求成。”OpenAI CFO Sarah Friar表示，ChatGPT广告的年化收入已达到$3 billion 规模。ADWEEK曾于2025年12月报道，Google已告知广告主计划在2026年将广告引入Gemini应用。"
+        }
+      ]
+    },
+    "marketing/chatgpt-ads-ga4-link": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+        },
+        {
+          "t": "p",
+          "x": "据OpenAI帮助页面介绍，ChatGPT Ads以测试版形式允许广告主将Google Analytics 4（GA4）媒体资源连接到Ads Manager，以便比较两款工具的归因结果。OpenAI获得只读权限，并导入包含购买收入的汇总报告，这些报告显示该媒体资源在所有来源的流量，而不仅仅是归因于OpenAI广告的流量。"
+        },
+        {
+          "t": "p",
+          "x": "“OpenAI会从你选定的GA4媒体资源导入汇总报告，包括日期、事件名称和计数、来源/媒介、广告系列名称、关键事件计数和购买收入。首次导入覆盖所有流量来源最近完整的30天，并采用该媒体资源的时区。”"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+          "cap": "OpenAI GA4连接指南截图，2026年12月。高亮由Search Engine Journal添加。"
+        },
+        {
+          "t": "p",
+          "x": "此后数据每日更新；每个广告主账户只能有一个GA4连接，对应一个媒体资源。连接即授予OpenAI依据其Advertising Terms收集和使用这些数据的权利，数据“用于归因比较，并在符合条件时用于广告系列优化”。导入的总数“并非广告系列转化次数或ROAS”。需通过客户经理开通；断开连接后将停止新的导入，但此前导入的报告会被保留。"
+        }
+      ]
+    },
+    "marketing/kbrand-counterfeit-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+          "cap": "K品牌海外网络假货拦截数量"
+        },
+        {
+          "t": "p",
+          "x": "随着K美妆、K食品人气走高，冒充品牌的销售网站，乃至用生成式人工智能（AI）制作的广告视频也纷纷出现。Dr.Melaxin表示，冒充本公司的账号、销售网站和AI生成广告视频激增，并预告将采取法律行动。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+          "cap": "Dr.Melaxin发布的英文公告，提醒注意利用冒充网站、SNS账号和AI生成视频的假货广告〈资料：Dr.Melaxin〉"
+        },
+        {
+          "t": "p",
+          "x": "据知识产权处统计，今年1~10月在海外网络平台拦截的假货销售帖为25万6795件，比上年同期（17万5466件）增长46.3%。美妆领域拦截6万1606件，约占总数的24%。"
+        },
+        {
+          "t": "p",
+          "x": "东国制药用AI找出疑似Centellian24假货的销售帖；APR则在Amazon、TikTok Shop等10个国家的27个渠道用AI查找并举报可疑销售帖。AI会将商品照片和文案与官方资料比对，即使卖家更换账号也能找到关联账号。"
+        },
+        {
+          "t": "p",
+          "x": "Boosters今年上半年删除侵权销售帖3132件，并在17个国家制裁销售账号1437个。Able C&C在11个平台拦截假货销售帖5978件；延世乳业引入AI后，非官方销售帖的曝光最多减少了60%。"
+        }
+      ]
+    },
+    "marketing/chatgpt-ads-3b-runrate-cfo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
+          "cap": "Credit: Kimberly White / Stringer"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI的广告业务自8月以来增长至三倍，但公司整体收入仍比第四季度预期低近20%。"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI CFO Sarah Friar周四在San Francisco举行的Axios AI+ Summit上表示，2月上线的ChatGPT广告业务近期年化收入已达$3 billion。约四个月前，OpenAI曾表示其年化收入达到$1 billion。"
+        },
+        {
+          "t": "p",
+          "x": "Friar表示，这一数字是根据Cyber Monday的广告支出年化得出的，这一天是全年零售广告最繁忙的日子之一。她说：“这要过一段时间才会成为稳定的运行率。”Friar将增长归因于ChatGPT广告自上线以来扩展至90个国家，并表示已有超过100,000家广告主使用该平台。"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI 11月底的年化收入约为$50 billion，与两个月前大致持平；公司预计到2029年广告收入将达到$53 billion，超过其目前的总收入。"
+        }
+      ]
     }
   }
 }

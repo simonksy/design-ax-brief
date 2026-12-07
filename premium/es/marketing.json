@@ -7748,6 +7748,142 @@
           "x": "Un responsable de Naver dijo: “En línea con el cambio en la forma en que los usuarios exploran y compran productos a medida que se extiende la búsqueda conversacional con AI, decidimos probar también en AI Tab anuncios que se ajusten al contexto de las preguntas y respuestas de los usuarios en las respuestas relacionadas con compras”. Y añadió: “Los usuarios podrán consultar información adicional de productos muy relacionada con su intención de búsqueda, y los anunciantes obtendrán una nueva estrategia publicitaria acorde al contexto para ampliar sus puntos de contacto con clientes potenciales”."
         }
       ]
+    },
+    "marketing/meta-muse-eu-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+        },
+        {
+          "t": "p",
+          "x": "Desde reservar un fin de semana de esquí en los Alpes franceses hasta encontrar en Milán la moda de tus Reels guardados o conseguir regalos artesanales en los mercados navideños de Berlín, Muse, el agente personal de AI de Meta, ya está disponible en la EU."
+        },
+        {
+          "t": "p",
+          "x": "Impulsado por Muse Spark —el primer modelo de Meta Superintelligence Labs—, Muse convierte las solicitudes en planes y realiza tareas en aplicaciones y sitios web conectados, desde la app Muse o en WhatsApp. Sigue trabajando después de cerrar la app y puede crear seguimientos, itinerarios y paneles."
+        },
+        {
+          "t": "p",
+          "x": "En la EU, Muse se lanza con conectores globales populares junto a socios de conectores locales, y Meta trabaja con marcas y minoristas locales para que a Muse le resulte más fácil usar sus sitios web para comprar y reservar viajes."
+        },
+        {
+          "t": "p",
+          "x": "Muse pide permiso antes de acciones importantes como enviar un correo o hacer una compra, no puede ver contraseñas ni métodos de pago, y las conversaciones no se comparten con los sistemas publicitarios de Meta. Cada Muse tiene su propia computadora virtual en la nube."
+        },
+        {
+          "t": "p",
+          "x": "Muse está disponible desde hoy para cualquier persona de 18 años o más en la EU en iOS, Android y muse.ai, y llegará a las gafas con AI de Meta en los próximos meses. Es gratis para la mayoría de los usos, con planes de suscripción para más."
+        }
+      ]
+    },
+    "marketing/gemini-app-ads-hiring": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+        },
+        {
+          "t": "p",
+          "x": "Google DeepMind busca un director de ingeniería capaz de incorporar anuncios en su chatbot de AI. Una oferta para el puesto Director, Engineering, GeminiApp Monetization indica que el cargo “combina la ingeniería de sistemas de anuncios con una integración pionera de productos de AI conversacional para llevar la publicidad a la app Gemini”."
+        },
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+        },
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "La persona contratada definirá la estrategia técnica plurianual y formará el equipo. La oferta describe un sistema de anuncios creado para un chatbot y no adaptado de Search, desde detectar la intención comercial a lo largo de una conversación de varios turnos hasta generar la creatividad del anuncio. Gemini superó este otoño los mil millones (1 billion) de usuarios activos mensuales."
+        },
+        {
+          "t": "p",
+          "x": "Google declinó hacer comentarios y remitió a las declaraciones de Philipp Schindler en la presentación de resultados: “En el momento adecuado compartiremos cualquier plan, como hemos dicho, pero no estamos apresurando nada”. Sarah Friar, CFO de OpenAI, dijo que los anuncios de ChatGPT alcanzaron una tasa anualizada de ingresos de $3 billion (tres mil millones de dólares). ADWEEK informó en diciembre de 2025 que Google había comunicado a los anunciantes su plan de llevar anuncios a la app Gemini en 2026."
+        }
+      ]
+    },
+    "marketing/chatgpt-ads-ga4-link": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT Ads permite a los anunciantes conectar una propiedad de Google Analytics 4 (GA4) a Ads Manager en versión beta para comparar los resultados de atribución de ambas herramientas, según una página de ayuda de OpenAI. OpenAI obtiene acceso de solo lectura e importa informes agregados que incluyen los ingresos por compras y muestran el tráfico de la propiedad en todas las fuentes, no solo el tráfico atribuido a los anuncios de OpenAI."
+        },
+        {
+          "t": "p",
+          "x": "“OpenAI importa informes agregados de la propiedad de GA4 que selecciones, incluidos fechas, nombres y recuentos de eventos, fuente/medio, nombres de campañas, recuentos de eventos clave e ingresos por compras. La importación inicial abarca los 30 días completos anteriores en todas las fuentes de tráfico, según la zona horaria de tu propiedad.”"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+          "cap": "Captura de pantalla de la guía de conexión de GA4 de OpenAI, diciembre de 2026. Resaltados añadidos por Search Engine Journal."
+        },
+        {
+          "t": "p",
+          "x": "Después, los datos se actualizan a diario; cada cuenta de anunciante puede tener una conexión de GA4 con una propiedad. Al conectarla, OpenAI obtiene el derecho a recopilar y usar los datos según sus Advertising Terms, que se usan “para comparaciones de atribución y, cuando corresponda, para la optimización de campañas”. Los totales importados “no son recuentos de conversiones de campaña ni ROAS”. El acceso se gestiona a través de los gestores de cuenta; al desconectar se detienen las nuevas importaciones, pero se conservan los informes importados anteriormente."
+        }
+      ]
+    },
+    "marketing/kbrand-counterfeit-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+          "cap": "Bloqueos en línea en el extranjero de productos falsificados de marcas K"
+        },
+        {
+          "t": "p",
+          "x": "Con la creciente popularidad de la K-beauty y la K-food, han aparecido sitios de venta que suplantan a marcas e incluso videos publicitarios creados con inteligencia artificial (AI) generativa. Dr. Melaxin anunció acciones legales tras advertir un fuerte aumento de cuentas y sitios web de venta que suplantan a la empresa, así como de videos publicitarios generados con AI."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+          "cap": "Aviso en inglés de Dr. Melaxin que advierte sobre anuncios de productos falsificados que usan sitios de suplantación, cuentas de SNS y videos generados con AI 〈Fuente: Dr. Melaxin〉"
+        },
+        {
+          "t": "p",
+          "x": "Según el Ministerio de Propiedad Intelectual, las publicaciones de venta de falsificaciones bloqueadas en plataformas en línea extranjeras entre enero y octubre de este año sumaron 25만6795, un 46.3% más que en el mismo período del año anterior (17만5466). En el sector de belleza se bloquearon 6만1606, alrededor del 24% del total."
+        },
+        {
+          "t": "p",
+          "x": "Dongkook Pharmaceutical usa AI para detectar publicaciones sospechosas de falsificar Centellian24, y APR usa AI para encontrar y denunciar publicaciones sospechosas en 27 canales de 10 países, como Amazon y TikTok Shop. La AI compara fotos y textos de los productos con los materiales oficiales y localiza cuentas vinculadas aunque el vendedor cambie de cuenta."
+        },
+        {
+          "t": "p",
+          "x": "Boosters eliminó 3132 publicaciones infractoras en el primer semestre de este año y sancionó 1437 cuentas de venta en 17 países. Able C&C bloqueó 5978 publicaciones de falsificaciones en 11 plataformas, y Yonsei Milk redujo hasta un 60% la exposición de publicaciones no oficiales tras adoptar AI."
+        }
+      ]
+    },
+    "marketing/chatgpt-ads-3b-runrate-cfo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
+          "cap": "Credit: Kimberly White / Stringer"
+        },
+        {
+          "t": "p",
+          "x": "El negocio publicitario de OpenAI se ha triplicado desde agosto, pero la compañía en su conjunto está casi un 20% por debajo de su previsión de ingresos del cuarto trimestre."
+        },
+        {
+          "t": "p",
+          "x": "El negocio publicitario de ChatGPT, lanzado en febrero, alcanzó recientemente $3 billion en ingresos anualizados, dijo la CFO de OpenAI, Sarah Friar, el jueves durante el AI+ Summit de Axios en San Francisco. Esto llega unos cuatro meses después de que OpenAI dijera que había alcanzado $1 billion en ingresos anualizados."
+        },
+        {
+          "t": "p",
+          "x": "Friar explicó que la cifra se anualizó a partir del gasto publicitario de Cyber Monday, uno de los días de mayor actividad del año para la publicidad minorista. “Tomará un tiempo que eso se convierta en un ritmo estable”, afirmó. Friar atribuyó el crecimiento a la expansión de los anuncios de ChatGPT a 90 países desde su lanzamiento, y dijo que más de 100,000 anunciantes han usado la plataforma."
+        },
+        {
+          "t": "p",
+          "x": "OpenAI cerró noviembre con unos $50 billion en ingresos anualizados, aproximadamente donde estaba dos meses antes, y proyecta que sus ingresos publicitarios alcancen $53 billion para 2029, más que sus ingresos totales actuales."
+        }
+      ]
     }
   }
 }

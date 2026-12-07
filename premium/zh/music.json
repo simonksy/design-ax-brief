@@ -13069,6 +13069,129 @@
           "x": "新的Music Video功能是InkoAI Agent的第九个Skill。它在11月发布时被宣布为计划新增的功能，现已上线。"
         }
       ]
+    },
+    "music/guardian-dsp-ai-label-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+        },
+        {
+          "t": "p",
+          "x": "据全球最大唱片公司之一泄露的一份报告，播放量达数百万次的AI生成（AI-generated）音乐正在各大平台上无标注地播放。The Guardian发现，用户可以在Deezer、Tidal、Apple Music、Spotify和YouTube上轻松听到AI生成的音乐，且没有任何迹象表明它并非由人类创作；即便是Sienna Rose和Enlly Blue等知名AI艺人，在部分平台上也没有标注。"
+        },
+        {
+          "t": "p",
+          "x": "Spotify表示，除非用户可能误以为艺人是真人，否则不会为“AI人设”加标注。Apple表示，正在“通知所有受影响的合作伙伴用其模型审核这些曲目，并通过为内容添加AI标签进行确认”。YouTube更新了这些曲目。报告显示标注最为一致的Deezer表示，如果曲目被篡改以去除AI痕迹，就可能逃过检测。"
+        },
+        {
+          "t": "p",
+          "x": "Tidal近期报告称，过去三个月上传的音乐中超过43%为AI生成（AI-generated），并将移除和禁止AI音乐。Ed Newton-Rex表示，各平台对AI音乐采取了“非常宽松”的态度。"
+        }
+      ]
+    },
+    "music/zanther-udio-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+          "cap": "Credit: Robert Way/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "以Zanther之名演出的独立录音艺人Zachary T. Bishop已在美国（US）艾奥瓦州（Iowa）南区联邦地区法院起诉AI音乐生成器Udio侵犯版权，指控Udio复制了他的四首歌曲来训练其模型。"
+        },
+        {
+          "t": "p",
+          "x": "根据诉状，Bishop于2025年8月输入了提示词“Song in the style of Zanther”（Zanther风格的歌曲）。Udio生成了一首名为Electric Reverie的曲目，诉状称其“与Tidal Wave的副歌部分实质相符”——尽管该提示词“只指明了原告的艺名，并未要求任何流派、速度或配器”。"
+        },
+        {
+          "t": "video",
+          "yt": "AB1CNtfTvec"
+        },
+        {
+          "t": "p",
+          "x": "诉状还指控Udio通过“stream ripping”（流媒体抓取）从YouTube获取训练用音乐。Bishop就四首歌曲每首寻求最高USD $150,000的法定赔偿，并请求法院责令Udio销毁这些歌曲的所有副本，包括其数据集中的副本，以及“在必要范围内”由其衍生的模型权重。"
+        }
+      ]
+    },
+    "music/ivors-2027-ai-eligibility": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+          "cap": "Rosalía在2026年第71届Ivor Novello Awards后台。Jahnay Tennai/Dave Benett Agency"
+        },
+        {
+          "t": "p",
+          "x": "The Ivors Academy确认，含有AI生成（AI-generated）部分的音乐将不具备2027年Ivor Novello Awards的参评资格（12月7日）。颁奖典礼将于2027年5月20日在伦敦（London）Grosvenor House举行。"
+        },
+        {
+          "t": "p",
+          "x": "该协会在声明中表示：“含有人工智能生成内容的音乐作品不具备参评资格。2026年的规则要求至少90%由人类创作。”"
+        },
+        {
+          "t": "p",
+          "x": "The Ivors Academy首席执行官Lord Roberto Neri表示：“在倡导人类创造力从未如此重要的时刻，我们期待在5月的第72届Ivor Novello Awards上表彰最优秀的词曲创作。”"
+        },
+        {
+          "t": "p",
+          "x": "词曲创作类与作曲类奖项将分开设立，并新增“best song for screen”（最佳影视歌曲）奖项。参评作品期为2026年1月1日至12月31日；报名于2027年1月22日截止。"
+        }
+      ]
+    },
+    "music/pitchnet-polyphonic-editor": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "S7qeXU8Ui-g"
+        },
+        {
+          "t": "p",
+          "x": "Session Loops发布了PitchNet 1.0，这是一款面向人声和复音音频的免费开源音高编辑器。其突出功能是能在钢琴和弦、吉他扫弦等复音声部的录音中识别并编辑单个音符。"
+        },
+        {
+          "t": "p",
+          "x": "PitchNet在钢琴卷帘中显示检测到的音符，用户可以更改单个音符的音高、时值或电平，或将其静音。该软件利用谐波分析和音符检测模型分离有音高的元素；录音中未编辑的部分旨在保持不变。Chord Track会显示检测到的和声，可用于为某个段落重新配置声部。"
+        },
+        {
+          "t": "p",
+          "x": "在人声编辑方面，PitchNet将神经网络音高检测与重合成同经典的CPU-based（基于CPU）PSOLA引擎相结合。每个音符可调节音高漂移、颤音、共振峰偏移和电平。"
+        },
+        {
+          "t": "p",
+          "x": "PitchNet 1.0可在Windows、macOS和Linux上免费下载，并以GNU Affero General Public License（AGPLv3）发布。"
+        }
+      ]
+    },
+    "music/deezer-recap-ai-label": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+          "cap": "Bad Bunny在马德里演出（credit: Mariano Regidor/Getty Images）"
+        },
+        {
+          "t": "p",
+          "x": "根据流媒体平台Deezer发布的年度My Deezer Year报告，Bad Bunny被评为2026年Deezer全球播放量最高的艺人，该全球榜单上还有Taylor Swift、Bruno Mars、Michael Jackson和Aya Nakamura。"
+        },
+        {
+          "t": "p",
+          "x": "Deezer用户全年平均收听131.8小时音乐，听了来自430位艺人的1,076首以上歌曲。Olivia Dean的Man I Need是2026年播放量最高的歌曲，Bruno Mars的I Just Might是2026年新发行作品中播放量最高的，Swift的Life Of A Showgirl则是年度播放量最高的专辑。"
+        },
+        {
+          "t": "p",
+          "x": "在2026年版My Deezer Year中，用户还会获知其收听记录中是否包含AI-generated（AI生成）音乐。如果用户最常播放的专辑中有一张或多张包含AI-generated曲目，这些专辑将在My Deezer Year 2026体验中被打上标签。"
+        },
+        {
+          "t": "p",
+          "x": "“2026年，AI持续影响着音乐产业。正如过去两年一样，Deezer正在为音乐爱好者和艺人采取行动，检测、标记AI-generated音乐，并将其从算法推荐中移除。”Deezer音乐与文化总监Azzedine Fall表示。"
+        },
+        {
+          "t": "p",
+          "x": "“我们第二届AI音乐国际调查再次表明，全球绝大多数人都想知道自己是否在听AI。我们将继续坚持透明度承诺。正因如此，我们在2026年首次在My Deezer Year体验中加入AI-label。”"
+        }
+      ]
     }
   }
 }

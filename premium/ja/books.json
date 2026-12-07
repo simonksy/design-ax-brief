@@ -13357,6 +13357,140 @@
           "x": "ノルトクーリア紙によると、ブラントシュテットは常連客向けの月刊レターに「Alles falsch!（すべて誤りだ！）」と書いた。AIは、本当に年末で閉店するメーアスブルクの書店のインスタグラム投稿（Instagram-Post）と、彼の周年に関する記事を参照していたという。ブラントシュテットはフェイスブックのページ（Facebook-Seite）でも噂を否定した。効果はあった。AIはこの情報を取り込み、閉店の話をもう示さなくなったという。"
         }
       ]
+    },
+    "books/apple-project-borders-scan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/project-borders-apple-accuse-d-avoir-numerise-des-livres-pour-entrainer-ses-ia-6b16cc06e0b07453403855.jpg",
+          "cap": "写真：Matheus Cenali CC 0"
+        },
+        {
+          "t": "p",
+          "x": "2025年9月に複数の米国作家が、自作を無断で使用したとしてAppleを訴えた裁判が新たな局面を迎えた。作家らは11月2日にカリフォルニア州の連邦裁判所に提出した修正訴状で、「Project Borders」と名付けられた印刷書籍のデジタル化計画の存在を指摘している。"
+        },
+        {
+          "t": "p",
+          "x": "作家らによれば、Appleは2025年、新たなテキストデータを得るため、書籍の購入とデジタル化を担う外部業者を起用したという。そのファイルは同社の基盤モデルであるApple Foundation Models (AFM)の学習に使われる予定だった。作家らは第89項で、紙の書籍を購入してデジタル化するほうが、出版社からライセンスを得るより安上がりだったと主張している。作業規模を示す数値は公開版では伏せられている。"
+        },
+        {
+          "t": "p",
+          "x": "原告らはさらに、Appleが追加のコピーを作成して集中型ストレージに保管し、そこにはInternet Archiveの資料やウェブから取得したPDFも含まれていたと主張する。"
+        },
+        {
+          "t": "p",
+          "x": "この件はBartz v. Anthropicを想起させる。2025年6月23日、William Alsup判事は学習をfair useに当たると判断し、合法的に購入した書籍のデジタル化を認めたが、海賊版サイトから集めた蔵書は認めなかった。証拠開示手続きは2027年4月30日に終わる予定で、公判の日程はまだ決まっていない。"
+        }
+      ]
+    },
+    "books/metai-nemu-manga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-26a78cbadd822e432fe7e0ebe58da3ab-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "合同会社MetAI（本社：東京都板橋区）は、漫画制作・編集ソフト「Nēmu（ネーム）」を、2026年12月に発売します。コマ割り、吹き出し、縦書きの写植、トーンから、日本語・英語・スペイン語への翻訳、担当編集のチェック、入稿データの書き出しまでを、ひとつのアプリで行えます。翻訳などのAIは、すべて利用者のパソコンの中で動きます。原稿が外部に送られることも、AIの学習に使われることもありません。"
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-837897cb432d575bc6dfba5baa5e8fc3-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "縦書き写植：禁則処理とルビに対応。行頭に「。」「、」「ー」が来ないよう、読みやすい位置で改行します。1つの吹き出しが、日本語・英語・スペイン語のセリフを同時に持ち、日本語は縦書き、英語とスペイン語は横書きに自動で組み直します。翻訳者とはCSV・XLIFF（memoQ・Trados・OmegaT対応）でやり取りできます。"
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-b73ac29d9a3967bd3dd26849f2aeb9da-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "各ページに「ネーム→下書き→ペン入れ→仕上げ→写植→校正→校了」の進行状態があり、担当編集はコメントと赤入れを原稿の上に直接残せます。書き出しはEPUB3（固定レイアウト）、CBZ、Webtoon（縦スクロール）、PNG／JPG。"
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-1266dfe1562222ae4f6192f0fd3fe7e3-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "翻訳・校正などのテキストAIも、表情や角度の変更などの画像AIも、利用者のパソコンの中で動きます。AIモデルのダウンロード時を除き、インターネット接続もアカウントも必要ありません。個人向けは発売記念価格29,800円（買い切り・税別）、出版社向けの導入検証は1か月・300,000円です。"
+        }
+      ]
+    },
+    "books/boersenverein-how-to-rag": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-12/symbolbild_ki_buecher.png?h=827069f2&itok=Di3MsDsE"
+        },
+        {
+          "t": "p",
+          "x": "情報を探すためにAIチャットボット（KI-Chatbots）を使う人が増えている。出版社にとっては、検証済みのコンテンツがこうした調べ方でも目に留まり、活用され続けるにはどうすればよいかが課題となる。その手段の一つが検索拡張生成（Retrieval Augmented Generation）、略してRAGだ。チャットボットが選ばれた情報源を参照し、回答に生かす仕組みである。"
+        },
+        {
+          "t": "p",
+          "x": "IG Digitalのデジタル製品開発ピアグループは、手引き「How to RAG」を改訂し、既存のAI環境（KI-Umgebungen）との連携を扱うModel Context Protocol（MCP）の章を新たに加えた。企業や官公庁、大学は、チャットボットを新たに導入するより、既存のAIアプリケーション（KI-Anwendungen）で出版コンテンツを使いたいと考えることが多い。"
+        },
+        {
+          "t": "p",
+          "x": "「MCPは規格の統一されたコンセントのようなものだと考えればよい。サービスを一度それに合うように作れば、このコンセントを知っているAIアプリケーションはどれでもそれを使える」と、ピアグループを率いるMichael Justusは説明する。手引きは限界にも触れている。顧客が独自の言語モデルを使う場合、回答の表現に出版社が及ぼせる影響は限られる。"
+        },
+        {
+          "t": "p",
+          "x": "実務を始めるためのチェックリストも新たに加わった。このサービスはどの対象のどんな課題を解決するのか。どんなコンテンツと権利が必要か。コストと品質はどう見積もるのか。"
+        }
+      ]
+    },
+    "books/sne-sofia-ai-barometre": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.idboox.com/wp-content/uploads/2024/04/intelligence-artificielle-generique.jpg"
+        },
+        {
+          "t": "p",
+          "x": "12月1日にBnFで開かれた「Assises du livre et de l’édition」で、SNEデジタル委員会を率いるFlorent Souillotが、同組合とSofia、SGDLが共同で実施した2026年の年次バロメーター調査の結果を明らかにした。全体としては逆説が浮かび上がった。業界は2025年に比べてこれらの技術をいっそう広く取り入れている一方で、それに対する不信感も同時に強まっている。"
+        },
+        {
+          "t": "p",
+          "x": "回答した出版社の72%が、業務でAIソリューションを利用していると答えた。そのうち83%は、独自の環境や一般的なオフィススイートに直接組み込まれたツールを好む。回答した業界関係者の57%は、少なくとも週に1回これらの技術を使っている。"
+        },
+        {
+          "t": "p",
+          "x": "出版社の43%はすでに出版契約を改め、AIに関する特定の条項を盛り込んだ。38%は、こうした利用を管理する専用の社内憲章を定めたとしている。"
+        },
+        {
+          "t": "p",
+          "x": "出版社の56%は、AIの支援を受けて書かれた痕跡のある原稿を受け取っているとみている。検出ソフトを使う出版社は17%にとどまり、業界ではPangramが主な基準となっている。"
+        }
+      ]
+    },
+    "books/pangram-ceo-detector-caveat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?w=1024",
+          "cap": "画像提供:Pangram"
+        },
+        {
+          "t": "p",
+          "x": "Pangram CEOのMax Spero氏でさえ、このスタートアップのAI検出ツールを「絶対に間違えない」ものとして扱うのは誤りだと考えている。「多くの人がPangramは完全に正確だと考えているようだ。信頼してもらえるのはありがたいが、常にデータを見るのが一番だと思う」とSpero氏はXに書いた。"
+        },
+        {
+          "t": "p",
+          "x": "同氏は、同社は「誰かがAIを[まったく]使わずに書いた場合、その文章を必ず(WILL)100%人間と判定することに強い自信がある」と主張した。一方で、完全にAI-generatedの文章に対してPangramが常に100%のAIスコアを出すとは限らず、「混在した文章」では「改善の余地が大きい」とも述べた。「Twitterにお願いしたいのは、Pangramが絶対に間違えないふりをしないことだ。誤りは起こりうる」とSpero氏は語った。"
+        },
+        {
+          "t": "p",
+          "x": "これはEric S. Raymond氏への返答だった。Raymond氏は、投稿をPangramでフィルタリングしているLessWrongから、自身の投稿の「一部」がAIで書かれた可能性を指摘され、Pangramを「詐欺」と呼んでいた。"
+        },
+        {
+          "t": "p",
+          "x": "PangramがAI文章の標準的な判定ツールとして使われる場面が増え、その影響は大きくなっている。Substackは今夏に連携を発表し、PangramはAndreessen Horowitzが主導する$50 millionの資金調達を発表したばかりだ。PangramがCaine Prize受賞作の「ほぼ」全体をAI-generatedと判定した後、賞の委員会はSimbarashe Kundizeza氏の執筆過程を検証し、AIは使っていなかったと結論づけた。"
+        }
+      ]
     }
   }
 }

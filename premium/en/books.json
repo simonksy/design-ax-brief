@@ -13350,6 +13350,140 @@
           "x": "According to the Nordkurier, Brandstädt wrote in his monthly letter to regular customers: \"Alles falsch!\" (\"All wrong!\") The AI had drawn on an Instagram post (Instagram-Post) by a bookshop in Meersburg that really is closing at the end of the year, and on an article about his anniversary. Brandstädt also denied the rumours on his Facebook page (Facebook-Seite). It worked: the AI has processed this information and no longer gives out the claim about the supposed closure."
         }
       ]
+    },
+    "books/apple-project-borders-scan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://actualitte.com/uploads/images/project-borders-apple-accuse-d-avoir-numerise-des-livres-pour-entrainer-ses-ia-6b16cc06e0b07453403855.jpg",
+          "cap": "Photo credit: Matheus Cenali CC 0"
+        },
+        {
+          "t": "p",
+          "x": "The lawsuit brought against Apple in September 2025 by several American writers over the alleged unauthorized use of their works is taking on a new dimension. In an amended complaint filed on November 2 in a federal court in California, the authors describe a program for scanning printed books called “Project Borders.”"
+        },
+        {
+          "t": "p",
+          "x": "According to the authors, Apple set out in 2025 to obtain new text data by hiring contractors to acquire and scan books. The files were meant to feed its foundation models, the Apple Foundation Models (AFM). In paragraph 89, the writers argue that buying and scanning physical copies cost less than obtaining licenses from publishers. Figures on the scale of the operation were redacted in the public version."
+        },
+        {
+          "t": "p",
+          "x": "The plaintiffs also claim that Apple made additional copies, kept in centralized storage, which allegedly also included material from Internet Archive and PDFs scraped from the web."
+        },
+        {
+          "t": "p",
+          "x": "The case recalls Bartz v. Anthropic: on June 23, 2025, Judge William Alsup ruled that training fell under fair use and allowed the scanning of lawfully purchased copies, but not the library built from pirate sites. The discovery phase is due to end on April 30, 2027; no trial date has been set."
+        }
+      ]
+    },
+    "books/metai-nemu-manga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-26a78cbadd822e432fe7e0ebe58da3ab-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "MetAI LLC (headquarters: Itabashi, Tokyo) will release Nēmu, a manga production and editing software, in December 2026. A single app handles everything from paneling, speech balloons, vertical lettering and screentones to translation into Japanese, English and Spanish, editor review, and export of print-ready data. All AI, including translation, runs on the user's own computer. Manuscripts are never sent outside and are never used for AI training."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-837897cb432d575bc6dfba5baa5e8fc3-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "Vertical lettering: supports kinsoku line-breaking rules and ruby. Lines break at readable points so that “。”, “、” and “ー” never start a line. A single balloon holds Japanese, English and Spanish dialogue at the same time, automatically re-setting Japanese vertically and English and Spanish horizontally. Files can be exchanged with translators via CSV and XLIFF (compatible with memoQ, Trados and OmegaT)."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-b73ac29d9a3967bd3dd26849f2aeb9da-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "Each page carries a progress status of “storyboard → rough draft → inking → finishing → lettering → proofreading → final approval,” and editors can leave comments and red-pen corrections directly on the pages. Export formats are EPUB3 (fixed layout), CBZ, Webtoon (vertical scroll) and PNG/JPG."
+        },
+        {
+          "t": "img",
+          "src": "https://prcdn.freetls.fastly.net/release_image/126494/31/126494-31-1266dfe1562222ae4f6192f0fd3fe7e3-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+        },
+        {
+          "t": "p",
+          "x": "Text AI for translation and proofreading, and image AI for changing expressions and angles, both run on the user's computer. Apart from downloading AI models, no internet connection or account is required. The individual edition costs 29,800 yen at a launch price (one-time purchase, excluding tax), and a trial deployment for publishers costs 300,000 yen for one month."
+        }
+      ]
+    },
+    "books/boersenverein-how-to-rag": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.boersenblatt.net/sites/default/files/styles/facebook/public/2026-12/symbolbild_ki_buecher.png?h=827069f2&itok=Di3MsDsE"
+        },
+        {
+          "t": "p",
+          "x": "More and more people use AI chatbots (KI-Chatbots) to find information. For publishers, this raises the question of how their vetted content can remain visible and usable in this form of research. One option is Retrieval Augmented Generation, or RAG for short: a chatbot draws specifically on selected sources and uses them for its answer."
+        },
+        {
+          "t": "p",
+          "x": "The Digital Product Development peer group of IG Digital has revised its guide “How to RAG” and added a new chapter on the Model Context Protocol (MCP). Companies, public authorities and universities often want to use publishers' content in their existing AI applications (KI-Anwendungen) rather than introduce an additional chatbot."
+        },
+        {
+          "t": "p",
+          "x": "“You can think of MCP as a standard power socket: a service is built once so that it fits, and any AI application that knows this socket can use it,” explains Michael Justus, head of the peer group. The guide also describes the limits: if the customer uses its own language model, the publisher has only limited influence over how the answer is phrased."
+        },
+        {
+          "t": "p",
+          "x": "Also new is a checklist for a practical start: What problem should the offering solve, and for which target group? What content and rights are needed? And how can costs and quality be assessed?"
+        }
+      ]
+    },
+    "books/sne-sofia-ai-barometre": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.idboox.com/wp-content/uploads/2024/04/intelligence-artificielle-generique.jpg"
+        },
+        {
+          "t": "p",
+          "x": "At the Assises du livre et de l'édition held on December 1 at the BnF, Florent Souillot, head of the SNE's digital committee, presented the findings of the 2026 annual barometer conducted jointly by the union, Sofia and the SGDL. The overall picture points to a paradox: while the sector is adopting these technologies ever more widely compared with 2025, distrust of them is growing at the same time."
+        },
+        {
+          "t": "p",
+          "x": "72% of the publishers surveyed say they use AI tools in their work. Among these users, 83% favor proprietary environments or tools built directly into standard office suites. 57% of the professionals surveyed use these technologies at least weekly."
+        },
+        {
+          "t": "p",
+          "x": "43% of publishing houses have already updated their publishing contracts to include specific AI-related clauses. 38% say they have formalized a dedicated internal charter to govern these uses."
+        },
+        {
+          "t": "p",
+          "x": "56% of houses believe they receive manuscripts bearing the marks of AI-assisted writing. Only 17% of publishers rely on detection software, with Pangram emerging as the sector's main reference."
+        }
+      ]
+    },
+    "books/pangram-ceo-detector-caveat": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?w=1024",
+          "cap": "Image Credits:Pangram"
+        },
+        {
+          "t": "p",
+          "x": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.” “I know a lot of people seem to think that Pangram is perfectly accurate and while I appreciate the belief in us, I think it’s always best to look at the data,” Spero wrote on X."
+        },
+        {
+          "t": "p",
+          "x": "He claimed the company is “highly confident that if someone writes without AI [at all], we WILL score this text 100% human,” but said Pangram may not always give a 100% AI score to fully AI-generated text, and that on “mixed text” it has “a lot of room to improve.” “What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen,” Spero said."
+        },
+        {
+          "t": "p",
+          "x": "He was replying to Eric S. Raymond, who called Pangram “a scam” after LessWrong, which runs posts through Pangram as a filter, suggested “parts” of his post may have been written by AI."
+        },
+        {
+          "t": "p",
+          "x": "The stakes are rising as Pangram is increasingly used as the default test for AI writing — Substack announced an integration this summer, and Pangram just announced a $50 million round led by Andreessen Horowitz. After Pangram flagged “almost” the entirety of the Caine Prize winner as AI-generated, the prize committee reviewed Simbarashe Kundizeza’s writing process and cleared him of using AI."
+        }
+      ]
     }
   }
 }
