@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "issue": "AI 답변에 광고가 붙는다",
+    "date": "2026.12.07",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "원문 5건 대조: 완전·구문 일치 광고(AIO·AI Mode, 구매 의도 검색), Clementine 9월 미국·캐나다 전면 출시, 네이버 12.14~1.25 약 6주·AI 브리핑 광고 전환율 3배 이상, AI Mode 설명 줄 12.1 포착·작성 주체 미공개, Ask Target 구매율 약 2배 확인. 기사 게재일은 카드 날짜보다 1~2일 앞선다(SER 12.04, Adweek 12.03, 전자신문 12.05, PPC Land 12.06, Digiday 12.04).",
+    "sources": [
+      "Search Engine Roundtable — Google Ads Exact & Phrase Match Eligible For AI Overviews & AI Mode (2026.12.04)",
+      "Adweek — Instacart Opens Up Ads in AI Assistant Clementine (2026.12.03)",
+      "전자신문 — 네이버, AI탭에도 광고 넣는다…AI 수익화 박차 (2026.12.05)",
+      "PPC Land — Google tests product descriptions on Shopping ads at the bottom of AI Mode (2026.12.06)",
+      "Digiday — As AI shopping assistants multiply, retailers race to take back the purchase funnel (2026.12.04)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 마케팅 · 12.05~12.07",
+      "thread": [
+        {
+          "d": "12.05",
+          "t": "AI 개요",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.05",
+          "t": "장보기 비서",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.06",
+          "t": "AI탭",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.07",
+          "t": "광고 설명",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.07",
+          "t": "자체 비서",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        }
+      ],
+      "thread_note": "AI 답변 화면이 새 광고 지면이 된다",
+      "eyebrow": "흐름 · 마케팅",
+      "headline": "AI 답변에\n광고가 붙는다",
+      "body": "한 건씩 보면 광고 상품 하나가 바뀐 소식이다. 사흘 사이 Google·네이버·유통사가 줄지어 AI 답변 안에 광고 자리를 냈다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.05",
+      "headline": "AI Overviews에\n완전 일치 광고",
+      "body": "구매 의도가 뚜렷한 검색이면 완전·구문 일치 광고도 AI Overviews·AI Mode에 뜬다고 Google이 확인했다.",
+      "foot": "2026.12.05",
+      "_src": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
+      "_id": "google-ads-exact-match-aio",
+      "media": "pipeline/media/google-ads-exact-match-aio.png"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.05",
+      "headline": "장보기 AI 비서에\n스폰서 상품",
+      "body": "Instacart가 9월 미국·캐나다에 전면 출시한 AI 비서 Clementine에 스폰서 상품 광고를 넣는다.",
+      "foot": "2026.12.05",
+      "_src": "https://www.adweek.com/media/instacart-opens-up-ads-in-ai-assistant-clementine/",
+      "_id": "instacart-clementine-ads",
+      "media": "pipeline/media/instacart-clementine-ads.png"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.06",
+      "headline": "네이버 AI탭에도\n쇼핑 광고",
+      "body": "12월 14일부터 약 6주간 시험한다. 앞서 낸 AI 브리핑 광고는 구매 전환율이 기존 검색 광고의 3배 이상이었다.",
+      "foot": "2026.12.06",
+      "_src": "https://www.etnews.com/20261205000099",
+      "_id": "naver-aitab-shopping-ads",
+      "stat_top": "기존 검색 광고",
+      "stat_arrow": "AI 브리핑 광고 구매 전환율",
+      "stat_bottom": "3배 이상",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.07",
+      "headline": "AI Mode 쇼핑 광고에\n설명 한 줄",
+      "body": "AI Mode 답변 하단 Shopping 광고에 제품 설명 줄이 붙은 시험이 포착됐다. 누가 쓰는지 Google은 밝히지 않았다.",
+      "foot": "2026.12.07",
+      "_src": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/",
+      "_id": "google-aimode-shopping-ad-descriptions",
+      "media": "pipeline/media/google-aimode-shopping-ad-descriptions.jpg"
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "유통사도\n자기 AI 비서로",
+      "body": "Target·Sephora·Instacart가 자체 AI 쇼핑 비서를 낸다. 챗봇에 내준 탐색을 되찾고 그 안에 광고도 판다.",
+      "foot": "2026.12.07",
+      "_src": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
+      "_id": "retailer-ai-shopping-assistants-funnel",
+      "stat_top": "일반 쇼핑객 대비",
+      "stat_arrow": "Ask Target 이용자 구매율",
+      "stat_bottom": "약 2배",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

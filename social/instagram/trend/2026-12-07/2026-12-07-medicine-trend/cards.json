@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "issue": "환자의 첫 대화, AI가 맡는다",
+    "date": "2026.12.07",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(Carrot 12.03→12.01, Sci Rep 12.05→12.02, npj 12.07→12.02 편집자 논평, Duke 12.04→12.03). 수치 59%·34%, 93명·+14.6/+11.6%p(탐색적 시범), 172명·+17.67점·11.2 vs 3.1분, 75%→26%·8곳·3개월 시범 확인. 사진은 Duke 한 장만 쓰고 나머지는 stat.",
+    "sources": [
+      "MedCity News — Carrot Launches AI Agent to Support Pregnancy and Postpartum (2026.12.01)",
+      "Scientific Reports — AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study (2026.12.02)",
+      "npj Digital Medicine — Large language models for medical history-taking (2026.12.02)",
+      "Healthcare Dive — Duke Cancer Institute to roll out AI agent to nurse triage line (2026.12.03)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 의료 · 12.01~12.03",
+      "thread": [
+        {
+          "d": "12.01",
+          "t": "임신 상담",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.02",
+          "t": "접종 권유",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.02",
+          "t": "문진",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.03",
+          "t": "분류 전화",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        }
+      ],
+      "thread_note": "환자가 처음 말을 거는 상대가 AI로 바뀐다",
+      "eyebrow": "흐름 · 의료",
+      "headline": "환자의 첫 대화,\nAI가 맡는다",
+      "body": "한 건씩 보면 출시 하나, 논문 하나다. 사흘 사이 임신 상담·접종 권유·문진·분류 전화가 잇달아 AI 몫이 됐다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "임신 질문에\n근거 붙여 답하다",
+      "body": "Carrot의 Good Answers는 답마다 근거 강도를 붙인다. 초기 질문의 59%는 진료 시간 밖에 들어왔다.",
+      "foot": "2026.12.01",
+      "_src": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+      "_id": "carrot-good-answers-agent",
+      "stat_top": "진료 시간 밖 질문",
+      "stat_arrow": "Good Answers 초기 집계",
+      "stat_bottom": "59%",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "접종 상담,\n간호사 대신 AI",
+      "body": "독일 1차 의료 시범 RCT, 60세 이상 93명. AI 전화 상담 뒤 독감 접종은 14.6%p, 간호사 상담 뒤 11.6%p 올랐다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.nature.com/articles/s41598-026-80800-x",
+      "_id": "ava-vaccination-assistant-rct",
+      "stat_top": "간호사 상담 +11.6%p",
+      "stat_arrow": "같은 전화를 AI 비서 AVA가",
+      "stat_bottom": "+14.6%p",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "문진은 더 꼼꼼,\n시간은 세 배",
+      "body": "중국 안과 172명 무작위 시험. LLM 에이전트 문진 점수가 전공의보다 17.67점 높았지만 11.2분이 걸렸다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.nature.com/articles/s41746-026-03626-x",
+      "_id": "npjdm-llm-history-taking-rct",
+      "stat_top": "전공의 문진 3.1분",
+      "stat_arrow": "LLM 에이전트, 점수는 17.67점 높게",
+      "stat_bottom": "11.2분",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.03",
+      "headline": "분류 전화,\nAI가 먼저 받는다",
+      "body": "Duke 암연구소는 3개월 시범에서 간호사로 바로 가는 전화를 75%에서 26%로 줄였다. 8곳 전체로 넓힌다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
+      "_id": "duke-sage-triage-voice-agent",
+      "media": "pipeline/media/duke-sage-triage-voice-agent.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
