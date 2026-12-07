@@ -15457,6 +15457,137 @@
           "x": "Update, December 4th: Chamberlain said, “If a customer would like to help us improve any of our AI features, they can opt in and we will use their data for that purpose. Customers can opt out at any time.” The Verge notes it's not clear how that squares with a perpetual, irrevocable license."
         }
       ]
+    },
+    "gadgets/apple-watch-live-rewind-privacy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Klim Musalimov / Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "With the introduction of its new smartwatches earlier this year, Apple announced a couple of new audio intelligence features. Two of the most notable additions to the suite are Live Rewind and Siri Recap. The former acts somewhat like a memory that recalls what was said in the previous 15 seconds, while the latter keeps an ear open for the conversations happening around you and keeps a note of them. Tests, however, have shown that the feature captures more than you might anticipate."
+        },
+        {
+          "t": "p",
+          "x": "Following an investigation by 404 Media, which found that Siri Recap captured conversations in a cafe that the reporter wasn't even a part of, New Hampshire's Department of Justice said it is reviewing Apple's new audio intelligence features, while the Illinois Attorney General's office encouraged affected consumers to file a complaint."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Apple / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Apple says audio isn't recorded or stored, and that Siri Recap only creates brief summaries of conversations. However, while Live Rewind plays a chime and shows an animation to alert people nearby, Siri Recap only notifies the wearer when it starts or stops listening."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Apple / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Amazon's Bee wearable has also raised similar concerns, and privacy experts have warned that such always-listening AI agents can expose your sensitive private information, with little clarity about how that information is used in the long run."
+        }
+      ]
+    },
+    "gadgets/claude-tello-drone-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Software developer Oleksandr Gorpynich had Anthropic's Claude navigate a $100 Ryze Tello drone through a doorway and locate a picture all on its own, even without a floor plan. Each flight found the picture in less than two minutes at about 9 seconds per step, with Claude's thinking taking up about 60% of that."
+        },
+        {
+          "t": "video",
+          "yt": "37oPKedHoZQ"
+        },
+        {
+          "t": "p",
+          "x": "The drone has one forward camera and a downward height sensor, but no obstacle sensors. The developer's Mac decodes the video and runs Depth Anything V2 on the latest picture; if the depth reading shows the drone would end closer than 0.35 m to something, a collision guard refuses the move. Claude never sends the command itself, relying on tool calls instead."
+        },
+        {
+          "t": "p",
+          "x": "Of the approximately 9 seconds needed per step, only 0.5 seconds are needed for the picture, 0.1 for the depth model, 5.6 for Claude to decide, and 2 to 3 seconds to actually carry out the move. Gorpynich writes that in real-time flight, most drone decisions “must be made at millisecond latency.”"
+        },
+        {
+          "t": "p",
+          "x": "His first fix is speed: a specialized provider or model, which could eventually run locally on the Mac or on a larger drone with hardware like the Nvidia Jetson. The end goal, he argues, is autonomous drones taking on dangerous work such as search and rescue after hurricanes."
+        }
+      ]
+    },
+    "gadgets/olympus-pen-ep1-vibe-revive": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+          "cap": "The Olympus PEN E-P1 was launched way back in 2009, but there's life in this little MFT camera yet! (Image credit: James Artaius)"
+        },
+        {
+          "t": "p",
+          "x": "A Redditor has detailed their experience using ‘vibe coding’ to jumpstart an Olympus PEN E-P1 that had developed a fault. The Reddit post, highlighted by 4/3 Rumors, was made by u/__ilia, who explained that their camera’s IBIS had developed a fault, rendering the device useless, and that fixing it would exceed the camera’s value."
+        },
+        {
+          "t": "p",
+          "x": "The Olympus PEN E-P1 launched in 2009. It wasn’t just the first digital incarnation of the brand’s PEN series, but it was also Olympus’ first interchangeable-lens Micro Four Thirds camera. It was built around a modest 12.3-MP MFT sensor, but featured sensor shift technology, something that is still considered a premium feature today."
+        },
+        {
+          "t": "p",
+          "x": "Inspired by the work of two other modders, the Redditor’s solution was to disable the camera’s IBIS by vibe coding custom firmware. The result is a camera that doesn’t have in-body image stabilization, but does work: no blinking IS icon, sharper photos, and a camera that boots up quicker."
+        },
+        {
+          "t": "p",
+          "x": "The conversation around vibe coding tends to focus on adding or upgrading features, not breathing new life into old tech with fixes. After all, that’s an important part of the firmware process; it isn’t just about upgrading, it’s also about fixing problems."
+        },
+        {
+          "t": "p",
+          "x": "As always, custom firmware is not supported by camera manufacturers, can void warranties, and can even brick devices. Personally, I would never load custom firmware onto any of my cameras. But this Olympus E-P1 was a low-risk project, because it didn’t work properly anyway. This does pose the question: Could we be about to see a resurrection of broken consumer tech due to vibe coding?"
+        }
+      ]
+    },
+    "gadgets/tcl-32u8b-npu-monitor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
+          "cap": "The 31.5-inch monitor toggles between 4K at 160Hz and 1080p at 320Hz."
+        },
+        {
+          "t": "p",
+          "x": "TCL has launched the Thunderbird 32U8B in China, a 31.5-inch QD-Mini LED gaming monitor that switches between 4K at 160Hz and 1080p at 320Hz. Pre-orders are open at ¥3,329 (about $499), and early buyers can get it for an introductory ¥2,996 (about $449)."
+        },
+        {
+          "t": "p",
+          "x": "The Fast IPS panel has a native 3840 x 2160 resolution. A single click switches it to the 1080p mode, which doubles the refresh rate to 320Hz for competitive games."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
+          "cap": "An onboard NPU sharpens the 1080p mode without loading the PC's GPU or CPU."
+        },
+        {
+          "t": "p",
+          "x": "Because 1080p tends to look soft on a screen this size, TCL has added a dedicated NPU that sharpens each frame in hardware to bring the image closer to 4K clarity. The chip handles the upscaling on its own, without adding load to the PC's graphics card or processor."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
+          "cap": "Its QD-Mini LED backlight has 1,196 zones and peaks at 1,200 nits with DisplayHDR 1000."
+        },
+        {
+          "t": "p",
+          "x": "A QD-Mini LED backlight has 1,196 dimming zones, a 1,200-nit peak and VESA DisplayHDR 1000 certification, covering 98% of DCI-P3. TCL quotes a 1ms grey-to-grey response time, and the monitor supports FreeSync Premium and is G-Sync compatible."
+        },
+        {
+          "t": "p",
+          "x": "Ports include two HDMI 2.1, one DisplayPort 1.4 and USB-C with 90W power delivery, plus a built-in KVM switch and two 5W speakers."
+        }
+      ]
     }
   }
 }

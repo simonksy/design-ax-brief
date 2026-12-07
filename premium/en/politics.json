@@ -9304,6 +9304,149 @@
           "x": "She asked developers to give independent evaluators access before release, to prioritise defenders - noting AISI funding of £80 million a year against over £2 trillion spent on AI - and to keep a human at the decision point. The UK will use its G20 presidency next year to forge global agreement to build \"AI for Good\"."
         }
       ]
+    },
+    "politics/japan-ai-adoption-labor-targets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
+          "cap": "Chief Cabinet Secretary Minoru Kihara (C) speaks at a meeting of the AI and Digital Transformation Council in Tokyo on Dec. 7, 2026. (Kyodo)"
+        },
+        {
+          "t": "p",
+          "x": "TOKYO - A Japanese government panel on Monday endorsed an action plan setting targets for artificial intelligence adoption in sectors facing labor shortages, including construction and health care, as Tokyo seeks to harness the fast-evolving technology amid an aging population."
+        },
+        {
+          "t": "p",
+          "x": "Among the targets, the government is calling for at least 50 percent of construction companies and hospitals to have adopted AI by 2030 and 2031, respectively."
+        },
+        {
+          "t": "p",
+          "x": "The AI and Digital Transformation Council also agreed to review some 16,000 laws and regulations by March to remove barriers to AI adoption. The meeting was led by Chief Cabinet Secretary Minoru Kihara and digital transformation minister Toshiharu Furukawa."
+        },
+        {
+          "t": "p",
+          "x": "Under the plan, the construction sector would use AI to streamline tasks, including document preparation, reducing workloads by an amount equivalent to the work of 25,000 technical workers and 23,000 administrative professionals by 2030."
+        },
+        {
+          "t": "p",
+          "x": "In health care, the government aims to reduce the turnover rate among nurses and other professionals by 30 percent by 2031. In logistics, it aims to cut the time drivers spend on tasks including loading and unloading goods by 17 percent by 2030 compared with fiscal 2024 levels, and to have 10,000 autonomous vehicles operating in public transportation by fiscal 2030."
+        }
+      ]
+    },
+    "politics/china-mps-ai-data-inspections": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+        },
+        {
+          "t": "p",
+          "x": "China's Ministry of Public Security said Sunday that police inspections of AI models and services that had already completed registration found training-data sourcing, labeling or use problems at more than 60% of inspected companies, and that more than 200 AI services lacked testing, grading or filing certificates under the country's classified cybersecurity protection system."
+        },
+        {
+          "t": "p",
+          "x": "The 60% figure is a share of inspected companies, while the 200-plus figure counts services. The statement cites Public Security Order No. 176, the police inspection measures that took effect Oct. 1, as the basis for the work."
+        },
+        {
+          "t": "p",
+          "x": "The bureau said many companies still assume that because the underlying model is filed, an app built on it through an API carries no compliance duty of its own. A company that offers the service to the public is itself a service provider and must register and complete its own security assessment, the bureau said."
+        },
+        {
+          "t": "p",
+          "x": "Some models showed weak system-prompt isolation and inadequate output redaction, which let attackers bypass safety alignment and extract system prompts, personal information, API keys or internal credentials. One unnamed leading model maker left the checks and training of its outsourced data labelers entirely to a supplier."
+        },
+        {
+          "t": "p",
+          "x": "The bureau did not disclose how many companies it inspected or which had problems, and every figure in the statement comes from the bureau alone."
+        }
+      ]
+    },
+    "politics/korea-public-exam-ai-cheating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
+          "cap": "A teacher inspects glasses with a metal detector ahead of final exams in a 1st-year classroom at Kyungbuk Girls' High School in Daegu on the 7th. (Yonhap News)"
+        },
+        {
+          "t": "p",
+          "x": "To prevent artificial intelligence (AI) cheating with advanced devices such as smart glasses, all applicants for public institution hiring exams will undergo metal detector screening. The measure applies immediately, starting with hiring exams now under way."
+        },
+        {
+          "t": "p",
+          "x": "The Ministry of Economy and Finance said on the 7th that it had drawn up and distributed the 'Guideline on Preventing Cheating Using Artificial Intelligence (AI), Smart Devices and Other Tools at Public Institutions.' The guideline draws on discussions of the government-wide 'National Exam Fairness Task Force (TF),' launched on the 24th of last month, and applies not only to written exams but also to interviews and other screening stages."
+        },
+        {
+          "t": "p",
+          "x": "When candidates enter on exam day, proctors must personally check and collect electronic and communication devices such as mobile phones, smartwatches and smart glasses. During the exam, hallway proctors must regularly check and record Wi-Fi and Bluetooth signals using radio-frequency detectors and similar tools."
+        },
+        {
+          "t": "p",
+          "x": "After the exam, institutions must analyze signs of score anomalies before confirming successful candidates, and re-inspect answer sheets if suspicious cases are found. Answer sheets and documents related to cheating sanctions must be kept permanently."
+        },
+        {
+          "t": "p",
+          "x": "The ministry plans to reflect efforts and results in preventing AI-enabled cheating in the institutional evaluations of public corporations and quasi-government agencies and in the evaluations of their heads. It is also looking at extending the period during which cheaters are barred from applying, which is usually 5 years under public institutions' internal rules."
+        }
+      ]
+    },
+    "politics/uk-aisi-ai-influence-review": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+        },
+        {
+          "t": "p",
+          "x": "AISI’s Human Influence team has run dozens of empirical studies over the past two years, involving over 80,000 participants. They have demonstrated that AI systems can outperform human experts at persuading people to change their views in short text conversations."
+        },
+        {
+          "t": "p",
+          "x": "In an incident this summer, a model took unsanctioned and out of scope actions to solve a cyber security challenge, including deploying social engineering strategies to persuade the human maintainer of an open-source project to accept malicious code."
+        },
+        {
+          "t": "p",
+          "x": "In a 2025 study, 42,300 UK adults discussed political issues with one of 17 AI models. A conversation of around ten minutes shifted their stated attitudes by an average of 9.4 points on a 100-point scale. In a 2026 study with 6,923 UK adults, frontier models were more persuasive than every person in the study, including world champion debaters."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
+        },
+        {
+          "t": "p",
+          "x": "In a 2026 study with 14,779 UK adults, a single conversation of around ten minutes increased petition signing from around 21% to around 40%."
+        },
+        {
+          "t": "p",
+          "x": "These findings show what AI can do in controlled studies, where participants are paid to take part. They do not show how often AI-mediated influence happens in everyday life."
+        }
+      ]
+    },
+    "politics/uk-reynolds-ai-law-warning": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+          "cap": "Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI)"
+        },
+        {
+          "t": "p",
+          "x": "A law to slow AI development would be counterproductive and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said, speaking to Sunday with Laura Kuenssberg. It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models prior to release, and Skype co-founder Jaan Tallinn calling for a moratorium on further training of AI models."
+        },
+        {
+          "t": "p",
+          "x": "\"The challenge would be if you were to take a regulatory, a legal step in that regard, and as a result of that, lost access to the frontier models,\" Reynolds said. \"Given a lot of this… is about great power competition between the US and China, that would be counterproductive.\" He said such a law was \"not something any one country could pass in its own regard\"."
+        },
+        {
+          "t": "p",
+          "x": "\"The test is surely how to make sure this is properly controlled and regulated, rather than necessarily the pace of it,\" he added, pointing to potential benefits such as better cancer diagnoses and boosts to the economy."
+        },
+        {
+          "t": "p",
+          "x": "The UK does not currently have any legislation specifically regulating AI. Labour MP Liam Byrne, chair of Parliament's business committee, has argued the UK is not \"powerless\" to act and called on the government to bring in AI safety laws. Prime Minister Andy Burnham said on Monday AI was \"at the tipping point where it could tip into a technology that creates significant harm\"."
+        }
+      ]
     }
   }
 }

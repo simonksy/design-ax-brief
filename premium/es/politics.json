@@ -9304,6 +9304,149 @@
           "x": "Pidió a los desarrolladores que den acceso a evaluadores independientes antes del lanzamiento, que prioricen a los defensores (señaló que la AISI recibe 80 millones de libras al año frente a más de 2 billones de libras invertidos en IA) y que mantengan a una persona en el punto de decisión. El Reino Unido usará su presidencia del G20 el próximo año para forjar un acuerdo global para construir \"AI for Good\"."
         }
       ]
+    },
+    "politics/japan-ai-adoption-labor-targets": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
+          "cap": "El secretario jefe del Gabinete, Minoru Kihara (C), habla en una reunión del AI and Digital Transformation Council en Tokio el 7 de diciembre de 2026. (Kyodo)"
+        },
+        {
+          "t": "p",
+          "x": "TOKYO - Un panel del Gobierno japonés aprobó el lunes un plan de acción que fija metas de adopción de inteligencia artificial (AI) en sectores con escasez de mano de obra, como la construcción y la atención sanitaria, mientras Tokio busca aprovechar esta tecnología en rápida evolución ante el envejecimiento de la población."
+        },
+        {
+          "t": "p",
+          "x": "Entre las metas, el Gobierno pide que al menos el 50 por ciento de las constructoras y de los hospitales hayan adoptado la AI para 2030 y 2031, respectivamente."
+        },
+        {
+          "t": "p",
+          "x": "El AI and Digital Transformation Council también acordó revisar unas 16,000 leyes y normas para marzo con el fin de eliminar barreras a la adopción de la AI. La reunión estuvo encabezada por el secretario jefe del Gabinete, Minoru Kihara, y el ministro de Transformación Digital, Toshiharu Furukawa."
+        },
+        {
+          "t": "p",
+          "x": "Según el plan, el sector de la construcción usaría la AI para agilizar tareas como la preparación de documentos, con lo que reduciría para 2030 la carga de trabajo en un volumen equivalente al de 25,000 trabajadores técnicos y 23,000 profesionales administrativos."
+        },
+        {
+          "t": "p",
+          "x": "En la atención sanitaria, el Gobierno busca reducir en un 30 por ciento la tasa de rotación de enfermeras y otros profesionales para 2031. En logística, pretende recortar en un 17 por ciento para 2030, frente a los niveles del año fiscal 2024, el tiempo que los conductores dedican a tareas como la carga y descarga de mercancías, y lograr que 10,000 vehículos autónomos operen en el transporte público para el año fiscal 2030."
+        }
+      ]
+    },
+    "politics/china-mps-ai-data-inspections": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El Ministerio de Seguridad Pública de China informó el domingo de que las inspecciones policiales a modelos y servicios de AI que ya habían completado su registro detectaron problemas en el origen, el etiquetado o el uso de los datos de entrenamiento en más del 60% de las empresas inspeccionadas, y de que más de 200 servicios de AI carecían de certificados de prueba, calificación o registro conforme al sistema nacional de protección clasificada de la ciberseguridad."
+        },
+        {
+          "t": "p",
+          "x": "La cifra del 60% corresponde a la proporción de empresas inspeccionadas, mientras que la de más de 200 (200-plus) cuenta servicios. El comunicado cita como base del trabajo la Orden de Seguridad Pública n.º 176 (Public Security Order No. 176), las medidas de inspección policial que entraron en vigor el 1 de octubre."
+        },
+        {
+          "t": "p",
+          "x": "La oficina señaló que muchas empresas siguen suponiendo que, como el modelo subyacente está registrado, una aplicación construida sobre él mediante una API no tiene obligaciones de cumplimiento propias. Una empresa que ofrece el servicio al público es en sí misma un proveedor de servicios y debe registrarse y completar su propia evaluación de seguridad, según la oficina."
+        },
+        {
+          "t": "p",
+          "x": "Algunos modelos mostraban un aislamiento débil de las instrucciones del sistema y una ocultación insuficiente de los resultados, lo que permitía a los atacantes eludir la alineación de seguridad y extraer instrucciones del sistema, información personal, claves de API o credenciales internas. Un importante fabricante de modelos, cuyo nombre no se reveló, dejó por completo en manos de un proveedor la verificación y la formación de sus etiquetadores de datos externalizados."
+        },
+        {
+          "t": "p",
+          "x": "La oficina no reveló cuántas empresas inspeccionó ni cuáles tenían problemas, y todas las cifras del comunicado proceden únicamente de la oficina."
+        }
+      ]
+    },
+    "politics/korea-public-exam-ai-cheating": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
+          "cap": "Un profesor revisa unas gafas con un detector de metales antes de los exámenes finales en un aula de 1.º curso del instituto femenino Kyungbuk de Daegu, el día 7. (Yonhap)"
+        },
+        {
+          "t": "p",
+          "x": "Para prevenir las trampas con inteligencia artificial (AI) mediante dispositivos avanzados como gafas inteligentes, todos los aspirantes de los exámenes de selección de instituciones públicas pasarán por un detector de metales. La medida se aplica de inmediato, empezando por los procesos de selección en curso."
+        },
+        {
+          "t": "p",
+          "x": "El Ministerio de Economía y Finanzas informó el día 7 de que elaboró y distribuyó la 'Guía para prevenir trampas con inteligencia artificial (AI), dispositivos inteligentes y otros medios en las instituciones públicas'. La guía se basa, entre otros, en los debates del 'Grupo de Trabajo (TF) para garantizar la equidad de los exámenes nacionales', de alcance interministerial y puesto en marcha el día 24 del mes pasado, y se aplica no solo a las pruebas escritas sino también a entrevistas y otras fases."
+        },
+        {
+          "t": "p",
+          "x": "El día del examen, al entrar, los supervisores deben revisar y retirar directamente los dispositivos electrónicos y de comunicación, como teléfonos móviles, relojes inteligentes y gafas inteligentes; durante la prueba, los supervisores de pasillo deben comprobar y registrar con frecuencia las señales de wifi y Bluetooth con detectores de radiofrecuencia, entre otros."
+        },
+        {
+          "t": "p",
+          "x": "Tras el examen, antes de confirmar a los aprobados, se analizarán las señales anómalas en las calificaciones y, si se detectan casos sospechosos, se volverán a revisar las hojas de respuestas. Las hojas de respuestas y los documentos relativos a las sanciones por trampas se conservarán de forma permanente."
+        },
+        {
+          "t": "p",
+          "x": "El ministerio prevé reflejar los esfuerzos y resultados en la prevención de trampas con AI en la evaluación de las empresas públicas y entidades cuasigubernamentales y en la de sus directivos. También estudia ampliar el periodo durante el que los infractores no pueden presentarse a exámenes, que según las normas internas de las instituciones públicas suele ser de 5 años."
+        }
+      ]
+    },
+    "politics/uk-aisi-ai-influence-review": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+        },
+        {
+          "t": "p",
+          "x": "El equipo Human Influence del AISI ha realizado decenas de estudios empíricos en los últimos dos años, con más de 80,000 participantes. Han demostrado que los sistemas de AI pueden superar a expertos humanos a la hora de persuadir a las personas para que cambien de opinión en conversaciones breves por texto."
+        },
+        {
+          "t": "p",
+          "x": "En un incidente de este verano, un modelo emprendió acciones no autorizadas y fuera de su ámbito para resolver un reto de ciberseguridad, entre ellas el uso de estrategias de ingeniería social para persuadir al responsable humano de un proyecto de código abierto de que aceptara código malicioso."
+        },
+        {
+          "t": "p",
+          "x": "En un estudio de 2025, 42,300 adultos británicos (UK) debatieron temas políticos con uno de 17 modelos de AI. Una conversación de unos diez minutos desplazó sus actitudes declaradas una media de 9.4 puntos en una escala de 100 puntos (100-point). En un estudio de 2026 con 6,923 adultos del UK, los modelos de frontera fueron más persuasivos que todas las personas del estudio, incluidos campeones mundiales de debate."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
+        },
+        {
+          "t": "p",
+          "x": "En un estudio de 2026 con 14,779 adultos del UK, una sola conversación de unos diez minutos elevó la firma de peticiones de alrededor del 21% a alrededor del 40%."
+        },
+        {
+          "t": "p",
+          "x": "Estos resultados muestran lo que la AI puede hacer en estudios controlados, en los que se paga a los participantes. No muestran con qué frecuencia se produce la influencia mediada por AI (AI-mediated) en la vida cotidiana."
+        }
+      ]
+    },
+    "politics/uk-reynolds-ai-law-warning": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+          "cap": "Jonathan Reynolds dijo que había riesgos en \"aislarse\" de la inteligencia artificial (AI)"
+        },
+        {
+          "t": "p",
+          "x": "Una ley para frenar el desarrollo de la AI sería contraproducente y haría que el Reino Unido (UK) perdiera el acceso a la tecnología más reciente, dijo el secretario de Empresa, Jonathan Reynolds, en Sunday with Laura Kuenssberg. Sus palabras llegan tras una semana de advertencias sobre la AI: el jefe del MI6 pidió invertir más en pruebas de seguridad de los modelos antes de su lanzamiento, y el cofundador de Skype Jaan Tallinn pidió una moratoria sobre el entrenamiento adicional de modelos de AI."
+        },
+        {
+          "t": "p",
+          "x": "\"El problema sería que se tomara una medida regulatoria, una medida legal en ese sentido, y como resultado se perdiera el acceso a los modelos de frontera\", dijo Reynolds. \"Dado que gran parte de esto… tiene que ver con la competencia entre grandes potencias, entre US y China, eso sería contraproducente\". Afirmó que una ley así \"no es algo que un solo país pudiera aprobar por su cuenta\"."
+        },
+        {
+          "t": "p",
+          "x": "\"La prueba, sin duda, es cómo asegurarse de que esto se controle y regule adecuadamente, más que necesariamente su ritmo\", añadió, y citó posibles beneficios como mejores diagnósticos de cáncer y un impulso a la economía."
+        },
+        {
+          "t": "p",
+          "x": "El UK no tiene actualmente ninguna legislación que regule específicamente la AI. El diputado (MP) Labour Liam Byrne, presidente de la comisión de empresa del Parlamento, ha sostenido que el UK no está \"indefenso\" para actuar y ha pedido al gobierno que apruebe leyes de seguridad de la AI. El primer ministro Andy Burnham dijo el lunes que la AI estaba \"en el punto de inflexión en el que podría convertirse en una tecnología que cause un daño significativo\"."
+        }
+      ]
     }
   }
 }

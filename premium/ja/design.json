@@ -15437,6 +15437,164 @@
           "x": "動作には64bitのWindows、対応するNVIDIA製のGPUとドライバー、OpenGL 4.3が必要。アプリ本体はMITライセンスで無料だが、AIモデルや体型モデルにはそれぞれの配布元の条件が適用されるため、商用で使う前にモデルごとの条件を確認する必要がある。"
         }
       ]
+    },
+    "design/minimax-m4-3d-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+        },
+        {
+          "t": "p",
+          "x": "2026年12月4日（現地時間）、中国のAI企業MiniMaxは、Blender や CAD、Three.js、Unreal Engine 5 をコードで操作して、3Dモデルやゲーム、映像まで作れる大規模言語モデル「MiniMax M4」を発表しました。MoE構造で、パラメーター数は総数2兆7,400億（1トークンごとに660億）、コンテキストは100万トークンです。"
+        },
+        {
+          "t": "p",
+          "x": "テキストや画像から3Dモデルを直接出力する「3D生成AI」とは異なり、ツールを動かすコードを書いて実行することで、形状、アニメーション、レンダリングまでを組み立てます。"
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "セント・ポール大聖堂の作例では4,800行の Blender スクリプトで建物を組み立て、ロボット犬の作例では CAD で3,000以上のパーツからなるモデルを作っています。C++、Python、Blender を使って Unreal Engine 5 のゲームを一通り開発できるとされています。"
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
+          "cap": "公式ブログに掲載されたベンチマークの比較"
+        },
+        {
+          "t": "p",
+          "x": "DesignArena（HTML）では Claude Opus 5.5 とほぼ同じ点数ですが、SWE-Marathon では商用の上位3つのモデルと25〜30ポイントほどの差があります。モデルの重みは本記事執筆時点（2026年12月7日）で未公開で、MiniMax は安全性の評価後、数週間以内に公開したいとしています。API、定額の M Plan、アプリ MiniMax Code で利用できます。"
+        }
+      ]
+    },
+    "design/figurement-figaro-winter": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+        },
+        {
+          "t": "p",
+          "x": "統合AIアシスタントのFigaroは、マテリアル、カラー、カメラの作業が速くなり、プロシージャルモデリングとCAD操作でジオメトリを作れるようになった。複数のリクエストをキューに入れてバックグラウンドで処理でき、AI-generatedの画像ではその場でプロンプトを再実行・編集したり、ある画像のルック&フィールを別の画像に移したりできる。"
+        },
+        {
+          "t": "p",
+          "x": "MCP連携により、ClaudeやChatGPTがシーンを開き、マテリアルを変え、カメラとライティングを設定し、レンダリングして結果を確認できる。レンダーは引き続きユーザーのジオメトリ、マテリアル、ライトからパストレースされるため、生成AIが画像をでっち上げることはない。"
+        },
+        {
+          "t": "p",
+          "x": "Rhino 8と9向けのFigurement Syncプラグインは、モデルをFigurementに送り、チーム全体に向けてリアルタイムで更新する。モデルはUSDインポート、Nvidia SimReadyライブラリ、STEPインポーター、圧縮glTFからも取り込める。"
+        },
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
+          "cap": "無垢のブロックから削り出し、曲線に沿って曲げ、木口が見えるようにカットし、スラットごとに別の板を使った例"
+        },
+        {
+          "t": "p",
+          "x": "新しい木材・合板マテリアルは、各パーツがどの素材から切り出されたかを割り出し、そこに木目を通す。改良されたコースティクス、ガラスの分散、丸めたエッジは香水瓶、グラス、ランプを想定したもので、透明背景のレンダーでもガラスが透けたまま保たれるようになった。"
+        }
+      ]
+    },
+    "design/woowahan-design-system-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "「配達の民族」を運営するWoowa Brothersが、自社のデザインシステムをAIとつなぎ、デザインと開発の協業方法を発展させてきた経験を公開した。Figmaは11月19日、オールショーTVで「Woowa Brothers、AI時代にデザインと開発をつなぐ」をテーマにウェビナーを開催した。"
+        },
+        {
+          "t": "p",
+          "x": "Figmaがアジア太平洋地域の開発者705人を調査したところ、韓国の回答者の51%が過去12カ月間、すべてのプロジェクトでAIを活用したと答えた。47%はAIツールに必要なデザインの文脈が不足していると答え、62%はAIの成果物をデプロイ前に6〜10回修正する必要があると回答した。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
+          "cap": "AI活用の広がりとデザイン文脈・手戻りに関する韓国の開発者の回答（資料＝Figma）"
+        },
+        {
+          "t": "p",
+          "x": "Woowa Brothersデザインシステムチームのインタラクションデザイナー、ホ・ジュン氏とソフトウェアエンジニアのイ・サンチョル氏は、自社のデザインシステム「CLAY」をAIが理解し再利用できるようにつなぐ方向性を紹介した。コンポーネントだけでなく使用原則や意思決定の文脈も体系化し、Code ConnectとFigma MCPサーバーを、デザインと開発の間の情報断絶を減らす基盤として活用した。"
+        },
+        {
+          "t": "p",
+          "x": "発表では、企業独自のデザイン基準を反映したAIデザインツール「CLAYDesign」の開発過程も紹介された。組織が蓄積したデザイン知識と共通基準を生かして初期案を用意し、レビューと改善を支援するアプローチだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
+          "cap": "デザインシステム適用の一貫性に関する韓国の開発者の回答（資料＝Figma）"
+        },
+        {
+          "t": "p",
+          "x": "韓国の回答者のうち、デザイン作業と製品全体でデザインシステムが一貫して適用されているとした割合はそれぞれ69%、67%だったが、AIが生成したUIでは61%にとどまった。"
+        }
+      ]
+    },
+    "design/aqueduct-material-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+        },
+        {
+          "t": "p",
+          "x": "ブラウザ上でPBRマテリアルや動くVFX用テクスチャをノードで作成できるプロシージャルマテリアルツール「Aqueduct」の紹介です。GPUで動くシェーダーのノードを組み合わせるノードベースのツールで、エディタはブラウザで動作するため、インストールは不要です。Unreal Engineとのリアルタイム同期や、Claude Code・CodexなどのAIエージェントからの編集に対応しています。"
+        },
+        {
+          "t": "p",
+          "x": "組み込みのノードは70種類以上。テクスチャは最大4Kで書き出せ、経過時間を表す変数「t」を式に使うとグラフがアニメーションし、連番画像やスプライトシートとして書き出せます。"
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
+        },
+        {
+          "t": "p",
+          "x": "GitHubで公開されているUnreal Engine用のプラグインを使うと、Aqueductで編集したマテリアルがUnreal Engineのシーンにリアルタイムで反映されます。"
+        },
+        {
+          "t": "p",
+          "x": "AqueductのMCPサーバーに接続すると、Claude CodeやCodexなどのAIエージェントからグラフの読み取りと編集、レンダリング、書き出し、カスタムノードの作成ができるようになります。"
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
+          "cap": "エージェントが作ったカスタムノード「Stone Vein Field」。筋の幅や方向、枝分かれなどをスライダーで調整できる"
+        },
+        {
+          "t": "p",
+          "x": "ライセンスは無料のCommunityと有料のStudioの2種類で、年間売上（または資金調達の総額）が20万米ドル未満の個人・企業はCommunityで商用利用が可能です。"
+        }
+      ]
+    },
+    "design/magicpath-juice1-taste": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+          "cap": "MagicPathのJuice-1、初のデザインテイストモデル。スロップのないページは92%、最良の競合は67%"
+        },
+        {
+          "t": "p",
+          "x": "Juice-1は、MagicPathが2026年12月4日に初のデザインテイストモデルとして公開した言語モデルだ。あらゆる話題の質問に答えるのではなく、デザイナーのように推論するよう訓練されたという意味である。ブリーフを渡すと、モデル自身が生成した写真も含めて完成したHTMLページを返す。同社は自社ベンチマークSlop Offで、AI由来の欠陥がない（AI-defect-free）ページを92%の確率で生成し、最良の競合は67%だったとしている。"
+        },
+        {
+          "t": "p",
+          "x": "MagicPathを率いるのは、Anthropic、Brex、Uber、Facebookに在籍したPietro Schiranoだ。使い方は三つある。リサーチプレビュー版のアプリ、API、そしてClaudeやChatGPTなどのコーディングエージェント内のプラグインで、エージェントは視覚的な要素が必要になるたびにこれを呼び出す。Juiceは普段使うモデルを置き換えるものではなく、センスが求められる場面で相談役を務めるものだ。"
+        },
+        {
+          "t": "p",
+          "x": "評価役を作り、23個のプロンプトを選び、結果を公表したのはMagicPath自身であり、第三者がテストを再現することはできない。他のモデルは画像を生成しないがJuiceは生成するため、優位の一部はそこから来ている可能性がある。重みは公開されていない。Sulatの実地テストによると、APIは従量課金で、ページあたり約$0.90だ。"
+        },
+        {
+          "t": "p",
+          "x": "XとSpaceXAIでデザイン責任者を務めるBenji Taylorは、発表の投稿に一行だけ返した。\"on our benchmark\" please be serious."
+        }
+      ]
     }
   }
 }

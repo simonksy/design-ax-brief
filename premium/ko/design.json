@@ -21272,6 +21272,164 @@
           "x": "실행하려면 64bit Windows와 지원 NVIDIA GPU·드라이버, OpenGL 4.3이 필요하다. 앱은 MIT 라이선스로 무료지만 AI 모델과 체형 모델은 배포처마다 조건이 따로 붙는다. 상업적으로 쓰려면 모델별 조건부터 확인해야 한다."
         }
       ]
+    },
+    "design/minimax-m4-3d-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+        },
+        {
+          "t": "p",
+          "x": "중국 AI 기업 MiniMax가 2026년 12월 4일(현지 시간) 대규모 언어 모델 'MiniMax M4'를 발표했다. Blender, CAD, Three.js, Unreal Engine 5를 코드로 조작해 3D 모델과 게임, 영상까지 만든다. MoE 구조이며 파라미터는 총 2조 7,400억 개(토큰 1개당 660억 개), 컨텍스트는 100만 토큰이다."
+        },
+        {
+          "t": "p",
+          "x": "텍스트나 이미지에서 3D 모델을 곧장 뽑아내는 '3D 생성 AI'와는 다르다. 도구를 움직이는 코드를 직접 짜고 실행해 형상과 애니메이션, 렌더링까지 조립한다."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "세인트폴 대성당 예시에서는 4,800줄짜리 Blender 스크립트로 건물을 조립했고, 로봇 개 예시에서는 CAD로 3,000개가 넘는 부품으로 이뤄진 모델을 만들었다. C++, Python, Blender로 Unreal Engine 5 게임을 처음부터 끝까지 개발할 수도 있다고 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
+          "cap": "공식 블로그에 실린 벤치마크 비교"
+        },
+        {
+          "t": "p",
+          "x": "DesignArena(HTML)에서는 Claude Opus 5.5와 거의 같은 점수를 냈다. 다만 SWE-Marathon에서는 상용 상위 모델 3개와 25~30점 안팎 차이가 벌어진다. 모델 가중치는 기사 작성 시점(2026년 12월 7일)까지 공개되지 않았고, MiniMax는 안전성 평가를 마친 뒤 몇 주 안에 공개하고 싶다고 했다. API와 정액제 M Plan, 앱 MiniMax Code로 쓸 수 있다."
+        }
+      ]
+    },
+    "design/figurement-figaro-winter": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+        },
+        {
+          "t": "p",
+          "x": "통합 AI 어시스턴트 Figaro는 이제 재질·색상·카메라 작업을 더 빨리 처리하고, 절차적 모델링과 CAD 연산으로 형상도 만든다. 여러 요청을 대기열에 넣으면 백그라운드에서 처리한다. AI-generated 이미지는 그 자리에서 프롬프트를 다시 돌리거나 고칠 수 있고, 한 이미지의 분위기와 느낌을 다른 이미지로 옮길 수도 있다."
+        },
+        {
+          "t": "p",
+          "x": "MCP 통합 덕분에 Claude나 ChatGPT가 장면을 열어 재질을 바꾸고 카메라와 조명을 잡은 뒤 렌더링하고 결과까지 검토한다. 렌더는 여전히 사용자의 형상·재질·조명으로 경로를 추적해 만들기 때문에 생성형 AI가 이미지를 지어내는 일은 없다."
+        },
+        {
+          "t": "p",
+          "x": "Rhino 8과 9용 Figurement Sync 플러그인은 모델을 Figurement로 보내 팀 전체에 실시간으로 반영한다. USD 가져오기, Nvidia SimReady 라이브러리, STEP 임포터, 압축 glTF로도 모델을 불러올 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
+          "cap": "통짜 블록에서 깎아 내고, 곡선을 따라 구부리고, 마구리 결이 보이도록 자르고, 살마다 다른 판재를 썼다"
+        },
+        {
+          "t": "p",
+          "x": "새 목재·합판 재질은 부품마다 어떤 원자재에서 잘라냈는지 계산해 그 안으로 나뭇결이 흐르게 한다. 커스틱과 유리 분산, 둥근 모서리는 향수병과 안경, 조명 기구를 겨냥해 손봤다. 투명 배경으로 렌더해도 이제 유리가 투명하게 남는다."
+        }
+      ]
+    },
+    "design/woowahan-design-system-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "배달의민족 운영사 우아한형제들이 자사의 디자인 시스템을 AI와 연결하며 디자인·개발 협업 방식을 발전시켜 온 경험을 공개했다. 피그마는 지난 11월 19일 올쇼TV에서 '우아한형제들, AI 시대에 디자인과 개발을 잇다'를 주제로 웨비나를 개최했다."
+        },
+        {
+          "t": "p",
+          "x": "피그마가 아시아태평양 개발자 705명을 조사한 결과, 한국 응답자의 51%는 지난 12개월 동안 모든 프로젝트에 AI를 활용했다고 답했다. 47%는 AI 도구에 필요한 디자인 맥락이 부족하다고 했고, 62%는 AI 결과물을 배포 전 6~10차례 수정해야 한다고 응답했다."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
+          "cap": "AI 활용 확산과 디자인 맥락·재작업 관련 한국 개발자 응답 (자료=피그마)"
+        },
+        {
+          "t": "p",
+          "x": "우아한형제들 디자인시스템팀의 허준 인터랙션 디자이너와 이상철 소프트웨어 엔지니어는 자체 디자인 시스템 'CLAY'를 AI가 이해하고 재사용할 수 있도록 연결하는 방향을 소개했다. 구성 요소뿐 아니라 사용 원칙과 의사결정 맥락을 체계화하고, Code Connect와 Figma MCP 서버를 디자인·개발 간 정보 단절을 줄이는 기반으로 활용했다."
+        },
+        {
+          "t": "p",
+          "x": "발표에서는 기업 고유의 디자인 기준을 반영한 AI 디자인 도구 'CLAYDesign'의 개발 과정도 소개했다. 조직이 축적한 디자인 지식과 공통 기준을 활용해 초기 시안을 마련하고 검토·개선하도록 지원하는 접근이다."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
+          "cap": "디자인 시스템 적용의 일관성에 관한 한국 개발자 응답 (자료=피그마)"
+        },
+        {
+          "t": "p",
+          "x": "한국 응답자 중 디자인 작업과 제품 전반에서 디자인 시스템이 일관되게 적용된다는 비율은 각각 69%, 67%였지만, AI가 생성한 UI에서는 61%에 그쳤다."
+        }
+      ]
+    },
+    "design/aqueduct-material-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+        },
+        {
+          "t": "p",
+          "x": "'Aqueduct'는 브라우저에서 PBR 머티리얼과 움직이는 VFX용 텍스처를 노드로 만드는 절차적 머티리얼 툴이다. GPU에서 도는 셰이더 노드를 엮는 방식이고, 에디터가 브라우저에서 돌아가니 따로 설치할 필요가 없다. Unreal Engine 실시간 동기화를 지원하며, Claude Code·Codex 같은 AI 에이전트도 편집에 손댈 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "내장 노드는 70종이 넘는다. 텍스처는 최대 4K로 내보낼 수 있다. 경과 시간을 뜻하는 변수 't'를 식에 넣으면 그래프가 움직이고, 이를 연번 이미지나 스프라이트 시트로 뽑을 수 있다."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
+        },
+        {
+          "t": "p",
+          "x": "GitHub에 공개된 Unreal Engine용 플러그인을 깔면 Aqueduct에서 고친 머티리얼이 Unreal Engine 장면에 실시간으로 반영된다."
+        },
+        {
+          "t": "p",
+          "x": "Aqueduct의 MCP 서버에 붙으면 Claude Code나 Codex 같은 AI 에이전트가 그래프를 읽고 편집하며, 렌더링과 내보내기, 커스텀 노드 생성까지 맡는다."
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
+          "cap": "에이전트가 만든 커스텀 노드 'Stone Vein Field'. 결의 폭과 방향, 분기 등을 슬라이더로 조정할 수 있다"
+        },
+        {
+          "t": "p",
+          "x": "라이선스는 무료 Community와 유료 Studio 2종이다. 연 매출(또는 투자 유치 총액)이 20만 미국 달러 미만인 개인·기업은 Community로도 상업적으로 쓸 수 있다."
+        }
+      ]
+    },
+    "design/magicpath-juice1-taste": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+          "cap": "MagicPath의 첫 디자인 취향 모델 Juice-1. 슬롭 없는 페이지 비율 92%, 최고 경쟁 모델은 67%"
+        },
+        {
+          "t": "p",
+          "x": "Juice-1은 MagicPath가 2026년 12월 4일 공개한 언어 모델로, 회사는 이를 첫 디자인 취향 모델이라 부른다. 모든 주제의 질문에 답하기보다 디자이너처럼 추론하도록 학습했다. 브리프를 넣으면 모델이 직접 생성한 사진까지 담아 완성한 HTML 페이지가 나온다. 회사 주장으로는 자체 벤치마크 Slop Off에서 AI 결함이 없는(AI-defect-free) 페이지 비율이 92%였고, 최고 경쟁 모델은 67%에 그쳤다."
+        },
+        {
+          "t": "p",
+          "x": "MagicPath는 Anthropic, Brex, Uber, Facebook을 거친 Pietro Schirano가 이끈다. 쓰는 길은 세 가지다. 리서치 프리뷰 앱과 API, Claude, ChatGPT 같은 코딩 에이전트 안의 플러그인이다. 에이전트는 시각적인 무언가가 필요할 때마다 Juice를 부른다. 평소 쓰는 모델을 갈아치우려는 게 아니라 취향이 필요할 때 찾는 자문역에 가깝다."
+        },
+        {
+          "t": "p",
+          "x": "심사 모델 제작, 23개 프롬프트 선정, 결과 발표를 모두 MagicPath가 맡아 외부에서는 테스트를 다시 돌려 볼 수 없다. 다른 모델과 달리 Juice는 이미지를 생성하니, 우위 일부는 거기서 나왔을 수도 있다. 가중치는 공개하지 않았다. Sulat이 직접 테스트해 보니 API는 쓴 만큼 내는 방식이고 페이지당 약 $0.90이다."
+        },
+        {
+          "t": "p",
+          "x": "X와 SpaceXAI에서 디자인을 이끄는 Benji Taylor는 출시 게시물에 한 줄 답글을 달았다. \"on our benchmark\" please be serious."
+        }
+      ]
     }
   }
 }

@@ -13457,6 +13457,130 @@
           "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image-28.png?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
         }
       ]
+    },
+    "movies/marvel-feige-ai-stance": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
+          "cap": "Getty Images for CinemaCon"
+        },
+        {
+          "t": "p",
+          "x": "Marvel Studios总裁凯文·费奇在周一发布的采访中表示，该工作室的电影从未使用过AI，但总体上对能够“推动电影这一艺术形式发展的创作工具”感兴趣。"
+        },
+        {
+          "t": "p",
+          "x": "在《Avengers: Doomsday》12月18日首映前的宣传巡回首尔站期间，费奇对韩国YTN表示，工作室对AI-generated（AI生成）的剧本或表演没有兴趣。"
+        },
+        {
+          "t": "p",
+          "x": "“我认为电影行业的历史就是尖端技术的历史，”他说。“每当新技术出现，电影行业的任务就是思考如何吸纳这些工具，用新的方式讲述故事。”"
+        },
+        {
+          "t": "p",
+          "x": "在承认演员和剧组人员担心生成技术可能取代他们的工作时，他说：“我们对此没有兴趣……就像好莱坞100多年的叙事历史一样，我们感兴趣的是能够推动艺术形式发展的创作工具。等我们弄明白了，也许会使用它。我们还没弄明白。”"
+        },
+        {
+          "t": "p",
+          "x": "2023年的Disney+剧集《Secret Invasion》因使用生成式AI（generative-AI）制作片头字幕而受到批评。迪士尼的“Accelerator”项目上个月推介了多家AI初创公司，其Disney Jr.剧集《Ozzy Fox》在动画制作中使用了AI工具。"
+        }
+      ]
+    },
+    "movies/kling-danjia-fengyun-film": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
+          "cap": "12月4日北京首映礼上，Kling AI的Cai Lexin与《Danjia Fengyun》的导演们。图片由Kling AI提供"
+        },
+        {
+          "t": "p",
+          "x": "Kling AI于12月7日表示，已于12月4日为动画长片《Danjia Fengyun》举行首映礼，Kling AI是该片的独家战略技术合作伙伴。影片讲述清末中国南方沿海水上居民的故事。"
+        },
+        {
+          "t": "p",
+          "x": "该片制作历时19个月，其中剧本开发6个月、影像制作13个月。团队基于2,300多帧分镜生成了10万多个视频镜头，并为保持一致性构建了22个角色、19个主要场景和18艘船只的3D模型。"
+        },
+        {
+          "t": "p",
+          "x": "传统动画制作一个普通特效场景需要4到6周，复杂场景则需数月，而这次包括龙舟竞赛和水下场景在内的特效及角色表演场景的图像和视频生成在一周内完成。"
+        },
+        {
+          "t": "p",
+          "x": "联合导演Cao Han表示：“过去制作一个场景需要好几天，现在可以用AI一次生成多个版本，再挑选表演效果最好的一个。”Kling AI还编写了一本AI电影制作技术手册。"
+        }
+      ]
+    },
+    "movies/demon-slayer-fanfilm-beeble": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+        },
+        {
+          "t": "p",
+          "x": "RE:Anime Films在其新的真人粉丝电影中实拍了打斗场面，火焰则交给AI。由Osric Chau饰演炼狱杏寿郎的11分钟短片《Demon Slayer: Rengoku vs Akaza》自上周四在YouTube首播以来，观看次数已超过28万次。"
+        },
+        {
+          "t": "p",
+          "x": "导演Nik Shaw表示，所有有演员出镜的镜头都是实拍的。AI提供了炼狱的火焰和火龙，并把画面重新打光成深夜。团队用Beeble给镜头重新打光，把素材板送进ByteDance的video-to-video模型Seedance 2.0处理，并用AI-generated（AI生成）的静帧作为调色的风格参考。"
+        },
+        {
+          "t": "p",
+          "x": "“我们只把它用在视觉特效上，”Shaw说。“这部片子有VFX艺术家参与，如果预算更多，我会雇更多人。”"
+        },
+        {
+          "t": "video",
+          "yt": "GNnltK3lreM"
+        },
+        {
+          "t": "p",
+          "x": "视觉特效署名包括The Blue Horizon、Digikore Studios、Shaw、Evan Zazula和Andrew Ogonji。这是RE:Anime Films近四年来的首部作品，下一部是《Rock Lee vs Gaara》。"
+        }
+      ]
+    },
+    "movies/vrushakarma-ai-vfx-row": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
+          "cap": "Karthik Varma Dandu执导、Naga Chaitanya主演的Vrushakarma全球票房已达Rs 30.30 crore。（Credit: Facebook/@chay.akkineni）"
+        },
+        {
+          "t": "p",
+          "x": "由Karthik Varma Dandu执导、Naga Chaitanya主演的Vrushakarma在故事和表演上获得好评，但其VFX饱受批评，再度引发了围绕AI-generated（AI生成）画面的争论。"
+        },
+        {
+          "t": "p",
+          "x": "导演表示，他们使用AI是因为成本效益高，并有助于更快完成影片。“如今CGI也已经变成混合式的了。没有AI，就没有CG……是的，中场段落中有几个镜头是用AI生成的，因为未来将属于AI，”他对M9 News说。"
+        },
+        {
+          "t": "p",
+          "x": "“如果我用CG来做，预算还会再增加Rs 2-3 crore，”他说。Chaitanya称这是一个“经过计算的决定”，这样他们就能把时间和资金投入到更大的段落中。"
+        },
+        {
+          "t": "p",
+          "x": "一些网友称成片是“敷衍的垃圾（low-effort slop）”，而一位未具名的泰卢固语电影制片人为影片辩护。该片迄今全球票房已达Rs 30.30 crore。"
+        }
+      ]
+    },
+    "movies/avte-ai-translation-copyright": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://slator.com/assets/2026/12/velora-d49fa42918b15f56.png",
+          "cap": "一人举着扩音器，面向一大片模糊的人群"
+        },
+        {
+          "t": "p",
+          "x": "AudioVisual Translators Europe（AVTE）表示，AI生成（AI-generated）的译文不应获得版权，并反对强制性的译后编辑（post-editing）。"
+        },
+        {
+          "t": "p",
+          "x": "该组织表示，审校人员在同意接手任务之前，应被告知所审校的是人工翻译还是机器翻译。"
+        }
+      ]
     }
   }
 }

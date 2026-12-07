@@ -1,7 +1,34 @@
-{"date":"2026-12-07","section":"design","media":[
-{"id":"magicpath-juice1-taste","type":"image","src":"pipeline/media/magicpath-juice1-taste.jpg"},
-{"id":"ideogram-illustrator-plugin","type":"video","src":"pipeline/media/ideogram-illustrator-plugin.mp4","poster":"pipeline/media/ideogram-illustrator-plugin.jpg"},
-{"id":"comfy-agent-desktop-local","type":"video","src":"pipeline/media/comfy-agent-desktop-local.mp4","poster":"pipeline/media/comfy-agent-desktop-local.jpg"},
-{"id":"purple-dashboard-slop-lint","type":"image","src":"pipeline/media/purple-dashboard-slop-lint.png"},
-{"id":"archdaily-textual-prompts","type":"image","src":"pipeline/media/archdaily-textual-prompts.jpg"}
-]}
+{
+  "date": "2026-12-08",
+  "section": "design",
+  "media": [
+    {
+      "id": "runway-gpj-event-previs",
+      "type": "video",
+      "src": "pipeline/media/runway-gpj-event-previs.mp4",
+      "poster": "pipeline/media/runway-gpj-event-previs.jpg"
+    },
+    {
+      "id": "minimax-m4-3d-agent",
+      "type": "video",
+      "src": "pipeline/media/minimax-m4-3d-agent.mp4",
+      "poster": "pipeline/media/minimax-m4-3d-agent.jpg"
+    },
+    {
+      "id": "figurement-figaro-winter",
+      "type": "image",
+      "src": "pipeline/media/figurement-figaro-winter.jpg"
+    },
+    {
+      "id": "woowahan-design-system-ai",
+      "type": "image",
+      "src": "pipeline/media/woowahan-design-system-ai.jpg"
+    },
+    {
+      "id": "aqueduct-material-mcp",
+      "type": "video",
+      "src": "pipeline/media/aqueduct-material-mcp.mp4",
+      "poster": "pipeline/media/aqueduct-material-mcp.jpg"
+    }
+  ]
+}

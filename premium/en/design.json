@@ -15310,6 +15310,164 @@
           "x": "It requires 64bit Windows, a supported NVIDIA GPU and driver, and OpenGL 4.3. The app itself is free under the MIT license, but AI models and body models are subject to the terms of their respective distributors, so the terms for each model need to be checked before commercial use."
         }
       ]
+    },
+    "design/minimax-m4-3d-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+        },
+        {
+          "t": "p",
+          "x": "On December 4, 2026 (local time), Chinese AI company MiniMax announced “MiniMax M4,” a large language model that can operate Blender, CAD, Three.js and Unreal Engine 5 through code to create 3D models, games and even video. It uses an MoE architecture with 2.74 trillion total parameters (66 billion per token) and a context of 1 million tokens."
+        },
+        {
+          "t": "p",
+          "x": "Unlike “3D generative AI” that outputs 3D models directly from text or images, it writes and runs code that drives the tools, assembling everything from shape and animation to rendering."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "In a St. Paul's Cathedral example it assembled the building with a 4,800-line Blender script, and in a robot dog example it built a CAD model made of more than 3,000 parts. It is said to be able to develop an Unreal Engine 5 game end to end using C++, Python and Blender."
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
+          "cap": "Benchmark comparison published on the official blog"
+        },
+        {
+          "t": "p",
+          "x": "On DesignArena (HTML) it scores almost the same as Claude Opus 5.5, but on SWE-Marathon it trails the top 3 commercial models by about 25–30 points. The model weights were unreleased as of this writing (December 7, 2026); MiniMax says it hopes to release them within a few weeks after safety evaluations. It is available via the API, the flat-rate M Plan and the MiniMax Code app."
+        }
+      ]
+    },
+    "design/figurement-figaro-winter": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The integrated AI assistant Figaro is now faster at material, colour and camera work and can build geometry with procedural modelling and CAD operations. Multiple requests can be queued to be worked on in the background, and for AI-generated images users can re-run or edit the prompt in place and transfer the look and feel of one image to another."
+        },
+        {
+          "t": "p",
+          "x": "MCP integration means Claude or ChatGPT can open a scene, change materials, set up cameras and lighting, render, and review the result, with renders still path-traced from the user's geometry, materials and lights so no generative AI makes up the image."
+        },
+        {
+          "t": "p",
+          "x": "The Figurement Sync plugin for Rhino 8 and 9 sends the model to Figurement and updates it in real time for the whole team. Models can also come in via USD import, the Nvidia SimReady library, a STEP importer or compressed glTF."
+        },
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
+          "cap": "Carved from a solid block, bent along a curve, cut to show end grain, and a different board for every slat"
+        },
+        {
+          "t": "p",
+          "x": "New wood and plywood materials work out the stock each part was made from and run the grain through it. Improved caustics, glass dispersion and rounded edges target perfume bottles, glasses and lamps, and transparent background renders now keep glass see-through."
+        }
+      ]
+    },
+    "design/woowahan-design-system-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Woowa Brothers, the operator of Baemin, shared how it has evolved the way design and development collaborate by connecting its design system to AI. Figma hosted a webinar on Allshow TV on November 19 titled 'Woowa Brothers: Connecting Design and Development in the AI Era.'"
+        },
+        {
+          "t": "p",
+          "x": "In a Figma survey of 705 developers in Asia-Pacific, 51% of Korean respondents said they had used AI in every project over the past 12 months. 47% said AI tools lack the design context they need, and 62% said AI output must be revised 6–10 times before deployment."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
+          "cap": "Korean developer responses on AI adoption, design context and rework (Source: Figma)"
+        },
+        {
+          "t": "p",
+          "x": "Interaction designer Heo Jun and software engineer Lee Sang-cheol of Woowa Brothers' design system team presented their approach to connecting the in-house design system 'CLAY' so that AI can understand and reuse it. They systematized not only components but also usage principles and decision-making context, and used Code Connect and the Figma MCP server as a foundation for reducing information gaps between design and development."
+        },
+        {
+          "t": "p",
+          "x": "The talk also covered the development of 'CLAYDesign,' an AI design tool that reflects the company's own design standards. The approach draws on the design knowledge and shared standards the organization has accumulated to help prepare early drafts and to review and refine them."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
+          "cap": "Korean developer responses on the consistency of design system application (Source: Figma)"
+        },
+        {
+          "t": "p",
+          "x": "Among Korean respondents, 69% and 67% said the design system is applied consistently in design work and across products, respectively, but the figure was only 61% for AI-generated UI."
+        }
+      ]
+    },
+    "design/aqueduct-material-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+        },
+        {
+          "t": "p",
+          "x": "Aqueduct is a procedural material tool for building PBR materials and animated VFX textures with nodes in the browser. It is a node-based tool that combines shader nodes running on the GPU, and because the editor runs in the browser, no installation is needed. It supports real-time sync with Unreal Engine and editing by AI agents such as Claude Code and Codex."
+        },
+        {
+          "t": "p",
+          "x": "It ships with more than 70 built-in nodes. Textures can be exported at up to four-K resolution, and using the elapsed-time variable \"t\" in an expression animates the graph, which can then be exported as an image sequence or a sprite sheet."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
+        },
+        {
+          "t": "p",
+          "x": "With the Unreal Engine plugin published on GitHub, materials edited in Aqueduct are reflected in the Unreal Engine scene in real time."
+        },
+        {
+          "t": "p",
+          "x": "Connecting to Aqueduct's MCP server lets AI agents such as Claude Code and Codex read and edit graphs, render, export, and create custom nodes."
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
+          "cap": "\"Stone Vein Field,\" a custom node built by an agent. Vein width, direction and branching can be adjusted with sliders"
+        },
+        {
+          "t": "p",
+          "x": "There are 2 license types, the free Community and the paid Studio. Individuals and companies with annual revenue (or total funding raised) under US$200,000 can use Community commercially."
+        }
+      ]
+    },
+    "design/magicpath-juice1-taste": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+          "cap": "MagicPath's Juice-1, the first design taste model: 92% of pages free of slop against 67% for the best competitor"
+        },
+        {
+          "t": "p",
+          "x": "Juice-1 is a language model that MagicPath unveiled on December 4, 2026 as the first design taste model, meaning one trained to reason like a designer rather than answer questions on every topic. From a brief it returns a complete HTML page, photos generated by the model itself included. On its in-house Slop Off benchmark, the company claims AI-defect-free pages 92% of the time, against 67% for the best competitor."
+        },
+        {
+          "t": "p",
+          "x": "MagicPath is run by Pietro Schirano, formerly of Anthropic, Brex, Uber and Facebook. There are three ways in: the research-preview app, the API, or a plugin inside Claude, ChatGPT and other coding agents, which call it whenever they need something visual. Juice is not meant to replace your everyday model but to play consultant when taste is needed."
+        },
+        {
+          "t": "p",
+          "x": "MagicPath built the judge, picked the 23 prompts and published the outcome, so no third party can rerun the test. The other models do not generate images, Juice does, so part of the edge may come from there. The weights are not published. The API is pay-as-you-go at roughly $0.90 per page, according to Sulat's hands-on test."
+        },
+        {
+          "t": "p",
+          "x": "Benji Taylor, head of design at X and SpaceXAI, answered the launch post with a single line: \"on our benchmark\" please be serious."
+        }
+      ]
     }
   }
 }

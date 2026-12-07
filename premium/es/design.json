@@ -15147,6 +15147,164 @@
           "x": "Requiere Windows de 64bit, una GPU de NVIDIA compatible con su controlador y OpenGL 4.3. La aplicación es gratuita bajo licencia MIT, pero los modelos de AI y los modelos corporales están sujetos a las condiciones de sus respectivos distribuidores, por lo que hay que revisar las condiciones de cada modelo antes de un uso comercial."
         }
       ]
+    },
+    "design/minimax-m4-3d-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+        },
+        {
+          "t": "p",
+          "x": "El 4 de diciembre de 2026 (hora local), la empresa china de AI MiniMax presentó “MiniMax M4”, un gran modelo de lenguaje capaz de manejar Blender, CAD, Three.js y Unreal Engine 5 mediante código para crear modelos 3D, juegos e incluso video. Tiene una arquitectura MoE con 2,74 billones de parámetros en total (66 mil millones por token) y un contexto de 1 millón de tokens."
+        },
+        {
+          "t": "p",
+          "x": "A diferencia de la “AI generativa 3D”, que produce modelos 3D directamente a partir de texto o imágenes, escribe y ejecuta código que maneja las herramientas y construye desde la forma y la animación hasta el renderizado."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "En el ejemplo de la catedral de San Pablo armó el edificio con un script de Blender de 4800 líneas, y en el de un perro robot creó en CAD un modelo de más de 3000 piezas. Según se indica, puede desarrollar de principio a fin un juego de Unreal Engine 5 con C++, Python y Blender."
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
+          "cap": "Comparativa de benchmarks publicada en el blog oficial"
+        },
+        {
+          "t": "p",
+          "x": "En DesignArena (HTML) obtiene casi la misma puntuación que Claude Opus 5.5, pero en SWE-Marathon queda unos 25–30 puntos por detrás de los 3 mejores modelos comerciales. Los pesos del modelo no se habían publicado al escribir este artículo (7 de diciembre de 2026); MiniMax afirma que quiere publicarlos en pocas semanas, tras una evaluación de seguridad. Está disponible mediante la API, la tarifa plana M Plan y la aplicación MiniMax Code."
+        }
+      ]
+    },
+    "design/figurement-figaro-winter": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El asistente de AI integrado, Figaro, ahora es más rápido con materiales, color y cámara, y puede construir geometría con modelado procedimental y operaciones CAD. Se pueden poner en cola varias solicitudes para que se procesen en segundo plano y, en las imágenes AI-generated, los usuarios pueden volver a ejecutar o editar el prompt en el mismo lugar y transferir el aspecto de una imagen a otra."
+        },
+        {
+          "t": "p",
+          "x": "Gracias a la integración con MCP, Claude o ChatGPT pueden abrir una escena, cambiar materiales, configurar cámaras e iluminación, renderizar y revisar el resultado; los renders se siguen generando por path tracing a partir de la geometría, los materiales y las luces del usuario, de modo que ninguna AI generativa inventa la imagen."
+        },
+        {
+          "t": "p",
+          "x": "El plugin Figurement Sync para Rhino 8 y 9 envía el modelo a Figurement y lo actualiza en tiempo real para todo el equipo. Los modelos también pueden entrar mediante importación USD, la biblioteca Nvidia SimReady, un importador STEP o glTF comprimido."
+        },
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
+          "cap": "Tallado en un bloque macizo, doblado a lo largo de una curva, cortado para mostrar la testa y con una tabla distinta para cada listón"
+        },
+        {
+          "t": "p",
+          "x": "Los nuevos materiales de madera y contrachapado deducen la pieza de origen de cada componente y hacen pasar la veta a través de ella. Las cáusticas mejoradas, la dispersión del vidrio y los bordes redondeados están pensados para frascos de perfume, gafas y lámparas, y los renders con fondo transparente ahora mantienen el vidrio translúcido."
+        }
+      ]
+    },
+    "design/woowahan-design-system-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Woowa Brothers, operadora de Baedal Minjok, compartió cómo ha hecho evolucionar la colaboración entre diseño y desarrollo al conectar su sistema de diseño con la AI. Figma celebró el 19 de noviembre en Allshow TV un webinar titulado 'Woowa Brothers: unir diseño y desarrollo en la era de la AI'."
+        },
+        {
+          "t": "p",
+          "x": "Según una encuesta de Figma a 705 desarrolladores de Asia-Pacífico, el 51% de los encuestados coreanos afirmó haber usado AI en todos sus proyectos durante los últimos 12 meses. El 47% dijo que a las herramientas de AI les falta el contexto de diseño necesario, y el 62% respondió que debe corregir los resultados de la AI entre 6 y 10 veces antes de desplegarlos."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
+          "cap": "Respuestas de desarrolladores coreanos sobre la expansión del uso de AI, el contexto de diseño y el retrabajo (fuente: Figma)"
+        },
+        {
+          "t": "p",
+          "x": "Heo Jun, diseñador de interacción, y Lee Sang-cheol, ingeniero de software, del equipo de sistemas de diseño de Woowa Brothers, presentaron su enfoque para conectar el sistema de diseño propio 'CLAY' de modo que la AI pueda entenderlo y reutilizarlo. Sistematizaron no solo los componentes, sino también los principios de uso y el contexto de las decisiones, y emplearon Code Connect y el servidor Figma MCP como base para reducir la desconexión de información entre diseño y desarrollo."
+        },
+        {
+          "t": "p",
+          "x": "La presentación también mostró el desarrollo de 'CLAYDesign', una herramienta de diseño con AI que refleja los criterios de diseño propios de la empresa. El enfoque aprovecha el conocimiento de diseño y los criterios comunes acumulados por la organización para preparar bocetos iniciales y apoyar su revisión y mejora."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
+          "cap": "Respuestas de desarrolladores coreanos sobre la coherencia en la aplicación del sistema de diseño (fuente: Figma)"
+        },
+        {
+          "t": "p",
+          "x": "Entre los encuestados coreanos, el 69% y el 67% afirmaron que el sistema de diseño se aplica de forma coherente en el trabajo de diseño y en el conjunto del producto, respectivamente, pero en la UI generada por AI la cifra se quedó en el 61%."
+        }
+      ]
+    },
+    "design/aqueduct-material-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+        },
+        {
+          "t": "p",
+          "x": "Aqueduct es una herramienta de materiales procedurales que permite crear con nodos, en el navegador, materiales PBR y texturas animadas para VFX. Es una herramienta basada en nodos que combina nodos de shaders que se ejecutan en la GPU y, como el editor funciona en el navegador, no requiere instalación. Admite sincronización en tiempo real con Unreal Engine y edición desde agentes de AI como Claude Code y Codex."
+        },
+        {
+          "t": "p",
+          "x": "Incluye más de 70 nodos integrados. Las texturas se pueden exportar con una resolución de hasta cuatro K, y al usar en una expresión la variable \"t\", que representa el tiempo transcurrido, el grafo se anima y puede exportarse como secuencia de imágenes o como hoja de sprites."
+        },
+        {
+          "t": "video",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Con el plugin para Unreal Engine publicado en GitHub, los materiales editados en Aqueduct se reflejan en tiempo real en la escena de Unreal Engine."
+        },
+        {
+          "t": "p",
+          "x": "Al conectarse al servidor MCP de Aqueduct, agentes de AI como Claude Code y Codex pueden leer y editar grafos, renderizar, exportar y crear nodos personalizados."
+        },
+        {
+          "t": "img",
+          "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
+          "cap": "«Stone Vein Field», un nodo personalizado creado por un agente. El ancho, la dirección y las ramificaciones de las vetas se ajustan con controles deslizantes"
+        },
+        {
+          "t": "p",
+          "x": "Hay 2 tipos de licencia: Community, gratuita, y Studio, de pago. Las personas y empresas con ingresos anuales (o una financiación total) inferiores a 200.000 dólares estadounidenses pueden usar Community con fines comerciales."
+        }
+      ]
+    },
+    "design/magicpath-juice1-taste": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://pasqualepillitteri.it/uploads/img/news/juice-1-design-taste-model-magicpath-cover.webp",
+          "cap": "Juice-1 de MagicPath, el primer modelo de gusto en diseño: 92% de páginas sin slop frente al 67% del mejor competidor"
+        },
+        {
+          "t": "p",
+          "x": "Juice-1 es un modelo de lenguaje que MagicPath presentó el 4 de diciembre de 2026 como el primer modelo de gusto en diseño, es decir, entrenado para razonar como un diseñador en lugar de responder preguntas sobre cualquier tema. A partir de un encargo devuelve una página HTML completa, incluidas fotos generadas por el propio modelo. En su benchmark interno Slop Off, la empresa afirma obtener páginas sin defectos de IA (AI-defect-free) el 92% de las veces, frente al 67% del mejor competidor."
+        },
+        {
+          "t": "p",
+          "x": "MagicPath está dirigida por Pietro Schirano, que pasó por Anthropic, Brex, Uber y Facebook. Hay tres vías de acceso: la app en vista previa de investigación, la API o un plugin dentro de Claude, ChatGPT y otros agentes de programación, que lo llaman cuando necesitan algo visual. Juice no pretende sustituir al modelo de uso diario, sino actuar como asesor cuando hace falta gusto."
+        },
+        {
+          "t": "p",
+          "x": "MagicPath construyó el juez, eligió los 23 prompts y publicó el resultado, así que ningún tercero puede repetir la prueba. Los demás modelos no generan imágenes y Juice sí, por lo que parte de la ventaja puede venir de ahí. Los pesos no se han publicado. La API se paga por uso, a unos $0.90 por página, según la prueba práctica de Sulat."
+        },
+        {
+          "t": "p",
+          "x": "Benji Taylor, jefe de diseño de X y SpaceXAI, respondió a la publicación del lanzamiento con una sola línea: \"on our benchmark\" please be serious."
+        }
+      ]
     }
   }
 }

@@ -13307,6 +13307,129 @@
           "x": "La nueva función Music Video es la novena Skill de InkoAI Agent. Anunciada como incorporación prevista en el lanzamiento de noviembre, ya está disponible."
         }
       ]
+    },
+    "music/guardian-dsp-ai-label-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+        },
+        {
+          "t": "p",
+          "x": "Música generada por IA (AI-generated) con millones de reproducciones se está transmitiendo sin etiqueta en las principales plataformas, según un informe filtrado de una de las mayores discográficas del mundo. The Guardian comprobó que los usuarios podían acceder fácilmente a música generada por IA en Deezer, Tidal, Apple Music, Spotify y YouTube sin ninguna indicación de que no la hubieran creado personas; incluso artistas de IA (AI) conocidos como Sienna Rose y Enlly Blue no estaban etiquetados en algunas plataformas."
+        },
+        {
+          "t": "p",
+          "x": "Spotify dijo que no etiqueta a las \"personas de IA\" (\"AI personas\") salvo que los usuarios puedan creer que los artistas son humanos. Apple dijo que estaba \"notificando a todos los socios afectados para que revisen las pistas con sus modelos y lo confirmen actualizando el contenido con etiquetas de IA\". YouTube actualizó las pistas. Deezer, que según el informe tenía el etiquetado más coherente, dijo que las pistas podían eludir la detección si se manipulaban para eliminar rastros de IA."
+        },
+        {
+          "t": "p",
+          "x": "Tidal informó recientemente de que más del 43% de la música subida en los últimos tres meses fue generada por IA (AI-generated), y eliminará y prohibirá la música de IA (AI). Ed Newton-Rex dijo que las plataformas están adoptando un enfoque \"muy permisivo\" con la música de IA."
+        }
+      ]
+    },
+    "music/zanther-udio-lawsuit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
+          "cap": "Credit: Robert Way/Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "El artista independiente Zachary T. Bishop, que actúa como Zanther, ha demandado al generador de música con IA (AI) Udio por infracción de derechos de autor ante el tribunal federal de distrito (US District Court) del Distrito Sur de Iowa, alegando que Udio copió cuatro de sus canciones para entrenar su modelo."
+        },
+        {
+          "t": "p",
+          "x": "Según la demanda, Bishop introdujo en agosto de 2025 el prompt \"Song in the style of Zanther\" (\"Canción al estilo de Zanther\"). Udio devolvió una pista titulada Electric Reverie que, según la demanda, \"se corresponde sustancialmente con la sección del estribillo de Tidal Wave\", pese a que el prompt \"solo identificaba el nombre profesional del demandante y no pedía ningún género, tempo ni instrumentación\"."
+        },
+        {
+          "t": "video",
+          "yt": "AB1CNtfTvec"
+        },
+        {
+          "t": "p",
+          "x": "La demanda también alega que Udio obtuvo música de entrenamiento de YouTube mediante \"stream ripping\". Bishop reclama daños legales de hasta USD $150,000 por cada una de las cuatro canciones y pide al tribunal que ordene a Udio destruir todas sus copias, incluidas las de sus conjuntos de datos y, \"en la medida necesaria\", los pesos del modelo derivados de ellas."
+        }
+      ]
+    },
+    "music/ivors-2027-ai-eligibility": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
+          "cap": "Rosalía entre bastidores en The 71st Ivor Novello Awards 2026. Jahnay Tennai/Dave Benett Agency"
+        },
+        {
+          "t": "p",
+          "x": "The Ivors Academy ha confirmado que la música que contenga partes generadas por IA (AI-generated) no podrá optar a los Ivor Novello Awards de 2027 (7 de diciembre). La ceremonia se celebrará el 20 de mayo de 2027 en Grosvenor House, en Londres (London)."
+        },
+        {
+          "t": "p",
+          "x": "En un comunicado, la asociación señaló que \"las obras musicales que contengan material generado por inteligencia artificial no son elegibles. Las normas de 2026 exigían al menos un 90% de autoría humana\"."
+        },
+        {
+          "t": "p",
+          "x": "Lord Roberto Neri, director ejecutivo de The Ivors Academy, dijo: \"En un momento en que defender la creatividad humana nunca ha sido tan importante, esperamos celebrar lo mejor de la composición de canciones en la 72.ª edición de los Ivor Novello Awards en mayo\"."
+        },
+        {
+          "t": "p",
+          "x": "Las categorías de composición de canciones y de composición musical se separarán, y se introducirá una nueva categoría: mejor canción para pantalla (best song for screen). El periodo de elegibilidad va del 1 de enero al 31 de diciembre de 2026; las inscripciones cierran el 22 de enero de 2027."
+        }
+      ]
+    },
+    "music/pitchnet-polyphonic-editor": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "S7qeXU8Ui-g"
+        },
+        {
+          "t": "p",
+          "x": "Session Loops ha lanzado PitchNet 1.0, un editor de tono gratuito y de código abierto para voces y audio polifónico. Su función más destacada es la capacidad de identificar y editar notas individuales dentro de grabaciones de acordes de piano, rasgueos de guitarra y otras partes polifónicas."
+        },
+        {
+          "t": "p",
+          "x": "PitchNet muestra las notas detectadas en un piano roll, donde los usuarios pueden cambiar la altura, la sincronización o el nivel de notas individuales, o silenciarlas. El software utiliza análisis armónico y modelos de detección de notas para separar los elementos con altura definida; las partes no editadas de la grabación deberían permanecer inalteradas. Una Chord Track muestra la armonía detectada y puede usarse para cambiar la disposición de las voces de un pasaje."
+        },
+        {
+          "t": "p",
+          "x": "Para la edición vocal, PitchNet combina detección de tono y resíntesis neuronales con un motor PSOLA clásico CPU-based (basado en CPU). Los controles por nota incluyen deriva de tono, vibrato, desplazamiento de formantes y nivel."
+        },
+        {
+          "t": "p",
+          "x": "PitchNet 1.0 está disponible como descarga gratuita para Windows, macOS y Linux, y se publica bajo la GNU Affero General Public License (AGPLv3)."
+        }
+      ]
+    },
+    "music/deezer-recap-ai-label": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicweek.com/cimages/3df6a7c8d16063ca4e61a78ac61b39ae.jpg",
+          "cap": "Bad Bunny actuando en Madrid (credit: Mariano Regidor/Getty Images)"
+        },
+        {
+          "t": "p",
+          "x": "Bad Bunny ha sido nombrado el artista más escuchado de Deezer en todo el mundo en 2026, al encabezar una clasificación global en la que también figuran Taylor Swift, Bruno Mars, Michael Jackson y Aya Nakamura, según el informe anual My Deezer Year de la plataforma de streaming."
+        },
+        {
+          "t": "p",
+          "x": "De media, los usuarios de Deezer escucharon 131.8 horas de música durante el año, con más de 1,076 canciones de 430 artistas. Man I Need, de Olivia Dean, fue la canción más escuchada de 2026; I Just Might, de Bruno Mars, el lanzamiento de 2026 más escuchado, y Life Of A Showgirl, de Swift, el álbum más escuchado del año."
+        },
+        {
+          "t": "p",
+          "x": "En la edición 2026 de My Deezer Year, los usuarios también sabrán si la música AI-generated ha formado parte de su historial de escucha. Si uno o más de sus álbumes más escuchados incluyen pistas AI-generated, se etiquetarán en la experiencia My Deezer Year 2026."
+        },
+        {
+          "t": "p",
+          "x": "“La AI ha seguido afectando a la industria musical en 2026, y Deezer está actuando en beneficio tanto de los fans de la música como de los artistas, como venimos haciendo desde hace dos años, detectando, etiquetando y retirando la música AI-generated de las recomendaciones algorítmicas”, afirmó Azzedine Fall, director de música y cultura de Deezer."
+        },
+        {
+          "t": "p",
+          "x": "“La segunda edición de nuestra encuesta internacional sobre música con AI ha vuelto a mostrar que una abrumadora mayoría de personas en todo el mundo quiere saber si está escuchando AI, y mantendremos nuestro compromiso con la transparencia. Por eso, en 2026 incluimos por primera vez una AI-label en la experiencia My Deezer Year.”"
+        }
+      ]
     }
   }
 }

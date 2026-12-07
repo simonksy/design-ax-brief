@@ -1,197 +1,239 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "marketing",
   "cards": [
     {
-      "id": "chatgpt-ads-3b-runrate-cfo",
+      "id": "pomelli-promo-video",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "OpenAI CFO 발표\nChatGPT 광고 $3B",
-      "body": "OpenAI CFO는 ChatGPT 광고가 연환산 $3B 로 8월의 세 배라 했다.",
-      "mini_headline": "ChatGPT 광고 $3B, CFO 발표",
+      "headline": "Google Pomelli\n사진을 짧은 홍보 영상으로",
+      "body": "Pomelli가 사진이나 클립으로 홍보 영상·하이라이트 릴·모션 이미지를 만든다.",
+      "mini_headline": "Pomelli, 홍보 영상 기능 추가",
       "tool": "Marketing",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-            "cap": "Credit: Kimberly White / Stringer"
+            "t": "p",
+            "x": "동네 카페든 부티크 스킨케어 브랜드든, 자기만의 카테고리를 새로 여는 차세대 혁신 기업이든 고품질 홍보 영상에 필요한 건 사진과 영상 클립뿐이다. Google Labs는 오늘 실험적 AI 마케팅 도구 Pomelli에 새 영상 형식 세 가지를 들여왔다."
           },
           {
             "t": "p",
-            "x": "OpenAI 광고 사업은 8월 이후 세 배로 커졌다. 그러나 회사 전체 매출은 4분기 전망치를 20% 가까이 밑돈다."
+            "x": "사진으로 홍보 영상 만들기: 매장·작업·제품 사진 몇 장이면 음악과 텍스트를 얹고 브랜드 색상·글꼴로 꾸민 세로형 멀티 장면 영상이 나온다."
           },
           {
             "t": "p",
-            "x": "2월 출시한 ChatGPT 광고 사업이 최근 연환산 매출 $3 billion 에 도달했다고 OpenAI CFO Sarah Friar가 목요일 San Francisco에서 열린 Axios AI+ Summit에서 밝혔다. OpenAI가 연환산 매출 $1 billion 달성을 알린 지 넉 달쯤 만이다."
+            "x": "폰 클립으로 하이라이트 릴 만들기: 공유한 원본 영상에서 Pomelli가 가장 좋은 순간을 골라 이어 붙인다. 원하면 자막과 음악도 넣는다."
           },
           {
             "t": "p",
-            "x": "Friar 설명으로는 이 수치가 연중 리테일 광고가 가장 몰리는 날 중 하나인 Cyber Monday의 광고 지출을 연환산한 값이다. “이것이 안정적인 매출 흐름으로 자리 잡기까지는 시간이 조금 걸릴 것”이라는 말도 덧붙였다. Friar는 출시 뒤 ChatGPT 광고가 90개국으로 넓어진 것을 성장 요인으로 꼽았다. 플랫폼을 쓴 광고주는 100,000곳이 넘는다."
+            "x": "정지 사진을 모션 이미지로: 어떤 정지 이미지든 소셜 피드에서 눈길을 끄는 짧은 반복 영상 클립으로 바꿔 준다."
           },
           {
             "t": "p",
-            "x": "OpenAI는 11월을 연환산 매출 약 $50 billion 으로 마감했다. 두 달 전과 비슷한 수준이다. 회사는 2029년까지 광고 매출이 $53 billion 에 이를 것으로 내다보는데, 지금의 전체 매출보다 큰 규모다."
+            "x": "완성한 영상은 내려받아 소셜 미디어에 올리면 된다."
+          },
+          {
+            "t": "p",
+            "x": "이 실험 기능은 Pomelli를 쓸 수 있는 국가의 18세 이상 사용자에게 영어로 무료 제공된다. 결과는 다를 수 있다. Pomelli를 써 보고 의견을 들려 달라."
+          },
+          {
+            "t": "video",
+            "yt": "zPcL_ovmgPE"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "OpenAI's CFO puts ChatGPT ads\nat a $3B annual run rate",
-          "body": "OpenAI's CFO said ChatGPT ads hit a $3B annualized run rate off Cyber Monday, tripling since August.",
-          "mini_headline": "ChatGPT ads at $3B, says CFO",
+          "headline": "Google's Pomelli turns photos\ninto short promo videos",
+          "body": "Pomelli now builds promo videos, highlight reels and motion images from a few photos or phone clips.",
+          "mini_headline": "Pomelli adds promo videos",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-                "cap": "Credit: Kimberly White / Stringer"
+                "t": "p",
+                "x": "For your business, whether it’s a local cafe, boutique skincare line, or the next disruptor in a category all its own, your photos and video clips are all you need to create a high-quality promotional video. Today, we’re introducing three new kinds of video formats to Pomelli, our experimental AI marketing tool from Google Labs."
               },
               {
                 "t": "p",
-                "x": "OpenAI's ad business has tripled since August, but the company as a whole sits nearly 20% below its fourth-quarter revenue outlook."
+                "x": "Create a promo video from your photos: Turn a few shop, job, or product photos into a vertical, multi-scene video with music and text styled in your brand’s colors and fonts."
               },
               {
                 "t": "p",
-                "x": "ChatGPT’s ad business, which launched in February, recently hit $3 billion in annualized revenue, OpenAI CFO Sarah Friar said during Axios’ AI+ Summit in San Francisco on Thursday. That comes about four months after OpenAI said it hit $1 billion in annualized revenue."
+                "x": "Generate a highlight reel from your phone clips: Pomelli finds and stitches the best moments from your shared raw footage with optional captions and music."
               },
               {
                 "t": "p",
-                "x": "Friar said the figure was annualized from ad spending on Cyber Monday, one of the busiest days of the year for retail advertising. “It will take a bit for that to become a steady run rate,” she said. Friar attributed the growth to the expansion of ChatGPT ads to 90 countries since launch, and said more than 100,000 advertisers have used the platform."
+                "x": "Animate still pictures into motion images: Turn any static image into an eye-catching, short looping video clip to grab attention on social feeds."
               },
               {
                 "t": "p",
-                "x": "OpenAI ended November at about $50 billion in annualized revenue, roughly where it was two months earlier, and projects ad revenue reaching $53 billion by 2029 — more than its current total revenue."
+                "x": "Once your video is generated, you can download and share it on socials."
+              },
+              {
+                "t": "p",
+                "x": "These experimental features are available in English, at no cost, for ages 18+ in the countries where you can use Pomelli. Results may vary. Try Pomelli and tell us what you think."
+              },
+              {
+                "t": "video",
+                "yt": "zPcL_ovmgPE"
               }
             ]
           }
         },
         "ko": {
-          "headline": "OpenAI CFO 발표\nChatGPT 광고 $3B",
-          "body": "OpenAI CFO는 ChatGPT 광고가 연환산 $3B 로 8월의 세 배라 했다.",
-          "mini_headline": "ChatGPT 광고 $3B, CFO 발표",
+          "headline": "Google Pomelli\n사진을 짧은 홍보 영상으로",
+          "body": "Pomelli가 사진이나 클립으로 홍보 영상·하이라이트 릴·모션 이미지를 만든다.",
+          "mini_headline": "Pomelli, 홍보 영상 기능 추가",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-                "cap": "Credit: Kimberly White / Stringer"
+                "t": "p",
+                "x": "동네 카페든 부티크 스킨케어 브랜드든, 자기만의 카테고리를 새로 여는 차세대 혁신 기업이든 고품질 홍보 영상에 필요한 건 사진과 영상 클립뿐이다. Google Labs는 오늘 실험적 AI 마케팅 도구 Pomelli에 새 영상 형식 세 가지를 들여왔다."
               },
               {
                 "t": "p",
-                "x": "OpenAI 광고 사업은 8월 이후 세 배로 커졌다. 그러나 회사 전체 매출은 4분기 전망치를 20% 가까이 밑돈다."
+                "x": "사진으로 홍보 영상 만들기: 매장·작업·제품 사진 몇 장이면 음악과 텍스트를 얹고 브랜드 색상·글꼴로 꾸민 세로형 멀티 장면 영상이 나온다."
               },
               {
                 "t": "p",
-                "x": "2월 출시한 ChatGPT 광고 사업이 최근 연환산 매출 $3 billion 에 도달했다고 OpenAI CFO Sarah Friar가 목요일 San Francisco에서 열린 Axios AI+ Summit에서 밝혔다. OpenAI가 연환산 매출 $1 billion 달성을 알린 지 넉 달쯤 만이다."
+                "x": "폰 클립으로 하이라이트 릴 만들기: 공유한 원본 영상에서 Pomelli가 가장 좋은 순간을 골라 이어 붙인다. 원하면 자막과 음악도 넣는다."
               },
               {
                 "t": "p",
-                "x": "Friar 설명으로는 이 수치가 연중 리테일 광고가 가장 몰리는 날 중 하나인 Cyber Monday의 광고 지출을 연환산한 값이다. “이것이 안정적인 매출 흐름으로 자리 잡기까지는 시간이 조금 걸릴 것”이라는 말도 덧붙였다. Friar는 출시 뒤 ChatGPT 광고가 90개국으로 넓어진 것을 성장 요인으로 꼽았다. 플랫폼을 쓴 광고주는 100,000곳이 넘는다."
+                "x": "정지 사진을 모션 이미지로: 어떤 정지 이미지든 소셜 피드에서 눈길을 끄는 짧은 반복 영상 클립으로 바꿔 준다."
               },
               {
                 "t": "p",
-                "x": "OpenAI는 11월을 연환산 매출 약 $50 billion 으로 마감했다. 두 달 전과 비슷한 수준이다. 회사는 2029년까지 광고 매출이 $53 billion 에 이를 것으로 내다보는데, 지금의 전체 매출보다 큰 규모다."
+                "x": "완성한 영상은 내려받아 소셜 미디어에 올리면 된다."
+              },
+              {
+                "t": "p",
+                "x": "이 실험 기능은 Pomelli를 쓸 수 있는 국가의 18세 이상 사용자에게 영어로 무료 제공된다. 결과는 다를 수 있다. Pomelli를 써 보고 의견을 들려 달라."
+              },
+              {
+                "t": "video",
+                "yt": "zPcL_ovmgPE"
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAI CFOが明かす\nChatGPT広告 年$3B",
-          "body": "OpenAIのCFOは、ChatGPT広告が年換算$3B に達し8月の三倍になったと述べた。",
-          "mini_headline": "ChatGPT広告 $3B、CFOが発言",
+          "headline": "GoogleのPomelli\n写真から短い宣伝動画",
+          "body": "Pomelliが写真やスマホ動画から宣伝動画やハイライトリール、モーション画像を作る。",
+          "mini_headline": "Pomelliに宣伝動画機能",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-                "cap": "Credit: Kimberly White / Stringer"
+                "t": "p",
+                "x": "地元のカフェでも、ブティック系スキンケアブランドでも、独自のカテゴリーを切り開く次の革新者でも、質の高い宣伝動画を作るのに必要なのは写真と動画クリップだけだ。本日、Google Labsの実験的AIマーケティングツールPomelliに、三つの新しい動画フォーマットを導入する。"
               },
               {
                 "t": "p",
-                "x": "OpenAIの広告事業は8月以降で三倍に拡大したが、会社全体では第4四半期の売上見通しを20%近く下回っている。"
+                "x": "写真から宣伝動画を作成:店舗や仕事、商品の写真数枚を、ブランドの色とフォントで整えた音楽とテキスト付きの縦型マルチシーン動画に変える。"
               },
               {
                 "t": "p",
-                "x": "2月に始まったChatGPTの広告事業は最近、年換算収益$3 billion に達したと、OpenAIのCFOであるSarah Friarが木曜日にSan Franciscoで開かれたAxiosのAI+ Summitで語った。OpenAIが年換算収益$1 billion の達成を明らかにしてから、約四か月後のことだ。"
+                "x": "スマホのクリップからハイライトリールを生成:Pomelliが共有された素材映像から最良の場面を見つけてつなぎ、必要に応じてキャプションと音楽を加える。"
               },
               {
                 "t": "p",
-                "x": "Friarによると、この数字は小売広告が年間で最も集中する日の一つであるCyber Mondayの広告支出を年換算したものだ。「安定したランレートになるまでには少し時間がかかるだろう」と同氏は述べた。Friarは成長の要因として、ChatGPT広告が開始以来90か国に広がったことを挙げ、100,000社を超える広告主がプラットフォームを利用したと明らかにした。"
+                "x": "静止画をモーション画像に:どんな静止画も、ソーシャルフィードで目を引く短いループ動画クリップに変える。"
               },
               {
                 "t": "p",
-                "x": "OpenAIの11月末時点の年換算収益は約$50 billion で、二か月前とほぼ同じ水準だった。同社は2029年までに広告収益が$53 billion に達すると見込んでおり、これは現在の総収益を上回る。"
+                "x": "動画が生成されたら、ダウンロードしてソーシャルメディアで共有できる。"
+              },
+              {
+                "t": "p",
+                "x": "これらの実験的機能は、Pomelliを利用できる国で18歳以上を対象に、英語で無料提供される。結果は異なる場合がある。Pomelliを試して感想を聞かせてほしい。"
+              },
+              {
+                "t": "video",
+                "yt": "zPcL_ovmgPE"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI CFO称\nChatGPT广告年化$3B",
-          "body": "OpenAI CFO称，ChatGPT广告自8月以来增至三倍，年化收入达$3B。",
-          "mini_headline": "CFO称ChatGPT广告达$3B",
+          "headline": "Google Pomelli\n把照片变成短宣传视频",
+          "body": "Pomelli现可用几张照片或手机片段生成宣传视频、精彩集锦和动态图像。",
+          "mini_headline": "Pomelli新增宣传视频",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-                "cap": "Credit: Kimberly White / Stringer"
+                "t": "p",
+                "x": "无论是本地咖啡馆、精品护肤品牌，还是在自有品类中崛起的下一个颠覆者，只需照片和视频片段，就能制作高质量的宣传视频。今天，我们为Google Labs推出的实验性AI营销工具Pomelli引入三种新的视频形式。"
               },
               {
                 "t": "p",
-                "x": "OpenAI的广告业务自8月以来增长至三倍，但公司整体收入仍比第四季度预期低近20%。"
+                "x": "用照片制作宣传视频：把几张店铺、工作或产品照片，变成配有音乐和文字、采用品牌颜色与字体的竖版多场景视频。"
               },
               {
                 "t": "p",
-                "x": "OpenAI CFO Sarah Friar周四在San Francisco举行的Axios AI+ Summit上表示，2月上线的ChatGPT广告业务近期年化收入已达$3 billion。约四个月前，OpenAI曾表示其年化收入达到$1 billion。"
+                "x": "用手机片段生成精彩集锦：Pomelli会从你分享的原始素材中找出最佳片段并拼接起来，还可选择添加字幕和音乐。"
               },
               {
                 "t": "p",
-                "x": "Friar表示，这一数字是根据Cyber Monday的广告支出年化得出的，这一天是全年零售广告最繁忙的日子之一。她说：“这要过一段时间才会成为稳定的运行率。”Friar将增长归因于ChatGPT广告自上线以来扩展至90个国家，并表示已有超过100,000家广告主使用该平台。"
+                "x": "让静态图片动起来：把任意静态图像变成醒目的短循环视频片段，在社交信息流中吸引目光。"
               },
               {
                 "t": "p",
-                "x": "OpenAI 11月底的年化收入约为$50 billion，与两个月前大致持平；公司预计到2029年广告收入将达到$53 billion，超过其目前的总收入。"
+                "x": "视频生成后，可以下载并分享到社交平台。"
+              },
+              {
+                "t": "p",
+                "x": "这些实验性功能以英语提供，在可使用Pomelli的国家面向18岁及以上用户免费开放。效果可能因情况而异。欢迎试用Pomelli并告诉我们你的想法。"
+              },
+              {
+                "t": "video",
+                "yt": "zPcL_ovmgPE"
               }
             ]
           }
         },
         "es": {
-          "headline": "CFO de OpenAI: los anuncios de\nChatGPT, a ritmo de $3B al año",
-          "body": "Según la CFO de OpenAI, los anuncios de ChatGPT marcaron $3B anualizados en Cyber Monday, el triple que en agosto.",
-          "mini_headline": "Anuncios de ChatGPT: $3B, según la CFO",
+          "headline": "Pomelli de Google crea videos\npromocionales breves con fotos",
+          "body": "Pomelli ya crea videos promocionales, resúmenes e imágenes animadas a partir de pocas fotos o clips del teléfono.",
+          "mini_headline": "Pomelli suma videos promocionales",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-                "cap": "Credit: Kimberly White / Stringer"
+                "t": "p",
+                "x": "Para tu negocio, ya sea una cafetería local, una marca boutique de cuidado de la piel o el próximo disruptor de una categoría propia, tus fotos y clips de video son todo lo que necesitas para crear un video promocional de alta calidad. Hoy presentamos tres nuevos tipos de formatos de video en Pomelli, nuestra herramienta experimental de marketing con AI de Google Labs."
               },
               {
                 "t": "p",
-                "x": "El negocio publicitario de OpenAI se ha triplicado desde agosto, pero la compañía en su conjunto está casi un 20% por debajo de su previsión de ingresos del cuarto trimestre."
+                "x": "Crea un video promocional con tus fotos: convierte unas pocas fotos de tu tienda, trabajo o producto en un video vertical de varias escenas, con música y texto en los colores y tipografías de tu marca."
               },
               {
                 "t": "p",
-                "x": "El negocio publicitario de ChatGPT, lanzado en febrero, alcanzó recientemente $3 billion en ingresos anualizados, dijo la CFO de OpenAI, Sarah Friar, el jueves durante el AI+ Summit de Axios en San Francisco. Esto llega unos cuatro meses después de que OpenAI dijera que había alcanzado $1 billion en ingresos anualizados."
+                "x": "Genera un resumen de momentos destacados con los clips de tu teléfono: Pomelli encuentra y une los mejores momentos del material sin editar que compartes, con subtítulos y música opcionales."
               },
               {
                 "t": "p",
-                "x": "Friar explicó que la cifra se anualizó a partir del gasto publicitario de Cyber Monday, uno de los días de mayor actividad del año para la publicidad minorista. “Tomará un tiempo que eso se convierta en un ritmo estable”, afirmó. Friar atribuyó el crecimiento a la expansión de los anuncios de ChatGPT a 90 países desde su lanzamiento, y dijo que más de 100,000 anunciantes han usado la plataforma."
+                "x": "Anima fotos fijas como imágenes en movimiento: convierte cualquier imagen estática en un clip de video corto en bucle que llame la atención en los feeds sociales."
               },
               {
                 "t": "p",
-                "x": "OpenAI cerró noviembre con unos $50 billion en ingresos anualizados, aproximadamente donde estaba dos meses antes, y proyecta que sus ingresos publicitarios alcancen $53 billion para 2029, más que sus ingresos totales actuales."
+                "x": "Una vez generado el video, puedes descargarlo y compartirlo en redes sociales."
+              },
+              {
+                "t": "p",
+                "x": "Estas funciones experimentales están disponibles en inglés, sin costo, para mayores de 18 años en los países donde se puede usar Pomelli. Los resultados pueden variar. Prueba Pomelli y cuéntanos qué te parece."
+              },
+              {
+                "t": "video",
+                "yt": "zPcL_ovmgPE"
               }
             ]
           }
@@ -199,125 +241,153 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "OpenAI CFO 발표\nChatGPT 광고 $3B",
-          "body": "OpenAI CFO는 ChatGPT 광고가 연환산 $3B 로 8월의 세 배라 했다.",
-          "mini_headline": "ChatGPT 광고 $3B, CFO 발표",
+          "headline": "Google Pomelli\n사진을 짧은 홍보 영상으로",
+          "body": "Pomelli가 사진이나 클립으로 홍보 영상·하이라이트 릴·모션 이미지를 만든다.",
+          "mini_headline": "Pomelli, 홍보 영상 기능 추가",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-                "cap": "Credit: Kimberly White / Stringer"
+                "t": "p",
+                "x": "동네 카페든, 부티크 스킨케어 브랜드든, 자기만의 카테고리를 여는 차세대 혁신 기업이든, 고품질 홍보 영상을 만드는 데 필요한 것은 사진과 영상 클립뿐이다. 오늘 Google Labs의 실험적 AI 마케팅 도구 Pomelli에 세 가지 새로운 영상 형식을 도입한다."
               },
               {
                 "t": "p",
-                "x": "OpenAI의 광고 사업은 8월 이후 세 배로 커졌지만, 회사 전체로는 4분기 매출 전망치를 20% 가까이 밑돌고 있다."
+                "x": "사진으로 홍보 영상 만들기: 매장·작업·제품 사진 몇 장을 브랜드 색상과 글꼴로 꾸민 음악·텍스트가 들어간 세로형 멀티 장면 영상으로 바꾼다."
               },
               {
                 "t": "p",
-                "x": "2월에 출시된 ChatGPT 광고 사업이 최근 연환산 매출 $3 billion 에 도달했다고 OpenAI CFO Sarah Friar가 목요일 San Francisco에서 열린 Axios AI+ Summit에서 밝혔다. OpenAI가 연환산 매출 $1 billion 달성을 알린 지 약 넉 달 만이다."
+                "x": "폰 클립으로 하이라이트 릴 만들기: Pomelli가 공유한 원본 영상에서 가장 좋은 순간을 찾아 이어 붙이고, 원하면 자막과 음악도 넣는다."
               },
               {
                 "t": "p",
-                "x": "Friar는 이 수치가 연중 리테일 광고가 가장 몰리는 날 중 하나인 Cyber Monday의 광고 지출을 연환산한 값이라고 설명했다. 그는 “이것이 안정적인 매출 흐름으로 자리 잡기까지는 시간이 조금 걸릴 것”이라고 말했다. Friar는 출시 이후 ChatGPT 광고가 90개국으로 확대된 점을 성장 요인으로 꼽았고, 100,000곳이 넘는 광고주가 플랫폼을 이용했다고 밝혔다."
+                "x": "정지 사진을 모션 이미지로: 어떤 정지 이미지든 소셜 피드에서 시선을 끄는 짧은 반복 영상 클립으로 바꾼다."
               },
               {
                 "t": "p",
-                "x": "OpenAI는 11월을 연환산 매출 약 $50 billion 으로 마감해 두 달 전과 비슷한 수준에 머물렀으며, 2029년까지 광고 매출이 $53 billion 에 이를 것으로 내다본다. 현재 전체 매출보다 큰 규모다."
+                "x": "영상이 완성되면 내려받아 소셜 미디어에 공유할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "이 실험 기능은 Pomelli를 쓸 수 있는 국가에서 18세 이상 사용자에게 영어로 무료 제공된다. 결과는 다를 수 있다. Pomelli를 써 보고 의견을 알려 달라."
+              },
+              {
+                "t": "video",
+                "yt": "zPcL_ovmgPE"
               }
             ]
           }
         },
         "ja": {
-          "headline": "OpenAI CFOが明かす\nChatGPT広告 年$3B",
-          "body": "OpenAIのCFOは、ChatGPT広告が年換算$3B に達し8月の三倍になったと述べた。",
-          "mini_headline": "ChatGPT広告 $3B、CFOが発言",
+          "headline": "GoogleのPomelli\n写真から短い宣伝動画",
+          "body": "Pomelliが写真やスマホ動画から宣伝動画やハイライトリール、モーション画像を作る。",
+          "mini_headline": "Pomelliに宣伝動画機能",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-                "cap": "Credit: Kimberly White / Stringer"
+                "t": "p",
+                "x": "地元のカフェでも、ブティック系スキンケアブランドでも、独自のカテゴリーを切り開く次の革新者でも、質の高い宣伝動画を作るのに必要なのは写真と動画クリップだけだ。本日、Google Labsの実験的AIマーケティングツールPomelliに、三つの新しい動画フォーマットを導入する。"
               },
               {
                 "t": "p",
-                "x": "OpenAIの広告事業は8月以降で三倍に拡大したが、会社全体では第4四半期の売上見通しを20%近く下回っている。"
+                "x": "写真から宣伝動画を作成:店舗や仕事、商品の写真数枚を、ブランドの色とフォントで整えた音楽とテキスト付きの縦型マルチシーン動画に変える。"
               },
               {
                 "t": "p",
-                "x": "2月に始まったChatGPTの広告事業は最近、年換算収益$3 billion に達したと、OpenAIのCFOであるSarah Friarが木曜日にSan Franciscoで開かれたAxiosのAI+ Summitで語った。OpenAIが年換算収益$1 billion の達成を明らかにしてから、約四か月後のことだ。"
+                "x": "スマホのクリップからハイライトリールを生成:Pomelliが共有された素材映像から最良の場面を見つけてつなぎ、必要に応じてキャプションと音楽を加える。"
               },
               {
                 "t": "p",
-                "x": "Friarによると、この数字は小売広告が年間で最も集中する日の一つであるCyber Mondayの広告支出を年換算したものだ。「安定したランレートになるまでには少し時間がかかるだろう」と同氏は述べた。Friarは成長の要因として、ChatGPT広告が開始以来90か国に広がったことを挙げ、100,000社を超える広告主がプラットフォームを利用したと明らかにした。"
+                "x": "静止画をモーション画像に:どんな静止画も、ソーシャルフィードで目を引く短いループ動画クリップに変える。"
               },
               {
                 "t": "p",
-                "x": "OpenAIの11月末時点の年換算収益は約$50 billion で、二か月前とほぼ同じ水準だった。同社は2029年までに広告収益が$53 billion に達すると見込んでおり、これは現在の総収益を上回る。"
+                "x": "動画が生成されたら、ダウンロードしてソーシャルメディアで共有できる。"
+              },
+              {
+                "t": "p",
+                "x": "これらの実験的機能は、Pomelliを利用できる国で18歳以上を対象に、英語で無料提供される。結果は異なる場合がある。Pomelliを試して感想を聞かせてほしい。"
+              },
+              {
+                "t": "video",
+                "yt": "zPcL_ovmgPE"
               }
             ]
           }
         },
         "zh": {
-          "headline": "OpenAI CFO称\nChatGPT广告年化$3B",
-          "body": "OpenAI CFO称，ChatGPT广告自8月以来增至三倍，年化收入达$3B。",
-          "mini_headline": "CFO称ChatGPT广告达$3B",
+          "headline": "Google Pomelli\n把照片变成短宣传视频",
+          "body": "Pomelli现可用几张照片或手机片段生成宣传视频、精彩集锦和动态图像。",
+          "mini_headline": "Pomelli新增宣传视频",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-                "cap": "Credit: Kimberly White / Stringer"
+                "t": "p",
+                "x": "无论是本地咖啡馆、精品护肤品牌，还是在自有品类中崛起的下一个颠覆者，只需照片和视频片段，就能制作高质量的宣传视频。今天，我们为Google Labs推出的实验性AI营销工具Pomelli引入三种新的视频形式。"
               },
               {
                 "t": "p",
-                "x": "OpenAI的广告业务自8月以来增长至三倍，但公司整体收入仍比第四季度预期低近20%。"
+                "x": "用照片制作宣传视频：把几张店铺、工作或产品照片，变成配有音乐和文字、采用品牌颜色与字体的竖版多场景视频。"
               },
               {
                 "t": "p",
-                "x": "OpenAI CFO Sarah Friar周四在San Francisco举行的Axios AI+ Summit上表示，2月上线的ChatGPT广告业务近期年化收入已达$3 billion。约四个月前，OpenAI曾表示其年化收入达到$1 billion。"
+                "x": "用手机片段生成精彩集锦：Pomelli会从你分享的原始素材中找出最佳片段并拼接起来，还可选择添加字幕和音乐。"
               },
               {
                 "t": "p",
-                "x": "Friar表示，这一数字是根据Cyber Monday的广告支出年化得出的，这一天是全年零售广告最繁忙的日子之一。她说：“这要过一段时间才会成为稳定的运行率。”Friar将增长归因于ChatGPT广告自上线以来扩展至90个国家，并表示已有超过100,000家广告主使用该平台。"
+                "x": "让静态图片动起来：把任意静态图像变成醒目的短循环视频片段，在社交信息流中吸引目光。"
               },
               {
                 "t": "p",
-                "x": "OpenAI 11月底的年化收入约为$50 billion，与两个月前大致持平；公司预计到2029年广告收入将达到$53 billion，超过其目前的总收入。"
+                "x": "视频生成后，可以下载并分享到社交平台。"
+              },
+              {
+                "t": "p",
+                "x": "这些实验性功能以英语提供，在可使用Pomelli的国家面向18岁及以上用户免费开放。效果可能因情况而异。欢迎试用Pomelli并告诉我们你的想法。"
+              },
+              {
+                "t": "video",
+                "yt": "zPcL_ovmgPE"
               }
             ]
           }
         },
         "es": {
-          "headline": "CFO de OpenAI: los anuncios de\nChatGPT, a ritmo de $3B al año",
-          "body": "Según la CFO de OpenAI, los anuncios de ChatGPT marcaron $3B anualizados en Cyber Monday, el triple que en agosto.",
-          "mini_headline": "Anuncios de ChatGPT: $3B, según la CFO",
+          "headline": "Pomelli de Google crea videos\npromocionales breves con fotos",
+          "body": "Pomelli ya crea videos promocionales, resúmenes e imágenes animadas a partir de pocas fotos o clips del teléfono.",
+          "mini_headline": "Pomelli suma videos promocionales",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
-                "cap": "Credit: Kimberly White / Stringer"
+                "t": "p",
+                "x": "Para tu negocio, ya sea una cafetería local, una marca boutique de cuidado de la piel o el próximo disruptor de una categoría propia, tus fotos y clips de video son todo lo que necesitas para crear un video promocional de alta calidad. Hoy presentamos tres nuevos tipos de formatos de video en Pomelli, nuestra herramienta experimental de marketing con AI de Google Labs."
               },
               {
                 "t": "p",
-                "x": "El negocio publicitario de OpenAI se ha triplicado desde agosto, pero la compañía en su conjunto está casi un 20% por debajo de su previsión de ingresos del cuarto trimestre."
+                "x": "Crea un video promocional con tus fotos: convierte unas pocas fotos de tu tienda, trabajo o producto en un video vertical de varias escenas, con música y texto en los colores y tipografías de tu marca."
               },
               {
                 "t": "p",
-                "x": "El negocio publicitario de ChatGPT, lanzado en febrero, alcanzó recientemente $3 billion en ingresos anualizados, dijo la CFO de OpenAI, Sarah Friar, el jueves durante el AI+ Summit de Axios en San Francisco. Esto llega unos cuatro meses después de que OpenAI dijera que había alcanzado $1 billion en ingresos anualizados."
+                "x": "Genera un resumen de momentos destacados con los clips de tu teléfono: Pomelli encuentra y une los mejores momentos del material sin editar que compartes, con subtítulos y música opcionales."
               },
               {
                 "t": "p",
-                "x": "Friar explicó que la cifra se anualizó a partir del gasto publicitario de Cyber Monday, uno de los días de mayor actividad del año para la publicidad minorista. “Tomará un tiempo que eso se convierta en un ritmo estable”, afirmó. Friar atribuyó el crecimiento a la expansión de los anuncios de ChatGPT a 90 países desde su lanzamiento, y dijo que más de 100,000 anunciantes han usado la plataforma."
+                "x": "Anima fotos fijas como imágenes en movimiento: convierte cualquier imagen estática en un clip de video corto en bucle que llame la atención en los feeds sociales."
               },
               {
                 "t": "p",
-                "x": "OpenAI cerró noviembre con unos $50 billion en ingresos anualizados, aproximadamente donde estaba dos meses antes, y proyecta que sus ingresos publicitarios alcancen $53 billion para 2029, más que sus ingresos totales actuales."
+                "x": "Una vez generado el video, puedes descargarlo y compartirlo en redes sociales."
+              },
+              {
+                "t": "p",
+                "x": "Estas funciones experimentales están disponibles en inglés, sin costo, para mayores de 18 años en los países donde se puede usar Pomelli. Los resultados pueden variar. Prueba Pomelli y cuéntanos qué te parece."
+              },
+              {
+                "t": "video",
+                "yt": "zPcL_ovmgPE"
               }
             ]
           }
@@ -325,15 +395,15 @@
       }
     },
     {
-      "id": "google-aimode-shopping-ad-descriptions",
+      "id": "meta-muse-eu-launch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google AI Mode\nShopping 광고 설명",
-      "body": "Google이 AI Mode 답변 하단 Shopping 광고에 설명 줄을 시험한다.",
-      "mini_headline": "AI Mode Shopping 광고에 설명 추가",
+      "headline": "Meta, Muse AI\n에이전트 EU 출시",
+      "body": "Muse는 EU에서 Reels 속 패션 찾기와 수제 선물 쇼핑, 여행 예약을 한다.",
+      "mini_headline": "Muse AI 에이전트, EU 상륙",
       "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -341,155 +411,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-            "cap": "Google은 AI Mode의 Shopping 광고에 특징 문구를 시험 중이지만 자사 AI가 쓰는지는 밝히지 않았다"
+            "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
           },
           {
             "t": "p",
-            "x": "Search Engine Watch는 2026년 12월 1일, Google이 AI Mode 답변 하단의 Shopping 광고에 짧은 제품 설명을 시험 중이라고 보도했다. 원래 기본 제품 정보만 보여 주던 스폰서 카드 일부에 이제 가격 아래로 짧은 특징 문구가 붙는다. 처음 발견한 사람은 Search Engine Watch의 Sachin Patel이고, PPC News Feed가 하루 뒤 이 소식을 전했다."
+            "x": "프랑스 알프스 스키 주말여행 예약, 밀라노에서 저장해 둔 Reels 속 패션 찾기, 베를린 크리스마스 마켓의 수제 선물 구하기. Meta의 개인 AI 에이전트 Muse를 이제 EU에서도 쓸 수 있다."
           },
           {
             "t": "p",
-            "x": "예시에는 스폰서 방석 상품 네 개가 각각 짧은 설명과 함께 나오지만, 문구가 붙은 광고는 일부뿐이다. Google은 입장을 내지 않았다. 이 문구를 Google의 AI가 쓰는지, 아니면 피드의 설명(description)이나 제품 하이라이트(product highlight) 속성처럼 판매자가 직접 넣은 제품 데이터에서 가져오는지도 보도에는 나오지 않는다. 적용 범위와 시장, 기기, 광고주 제어 기능 역시 알려지지 않았다."
+            "x": "Muse는 Meta Superintelligence Labs의 첫 모델인 Muse Spark로 돌아간다. 요청을 받으면 계획을 세우고, Muse 앱이나 WhatsApp에서 연결된 앱과 웹사이트를 오가며 일을 처리한다. 앱을 닫아도 작업은 이어지고 트래커와 여행 일정표, 대시보드도 만든다."
           },
           {
             "t": "p",
-            "x": "Google 문서가 Shopping 텍스트의 출처로 꼽는 경로 가운데 Google이 직접 만드는 문구는 AI Max 텍스트 맞춤 설정뿐이다. 그런데 해당 도움말 페이지에는 페이지 하단 카드의 설명 문구 얘기가 없다. 이번 테스트는 Search 텍스트 광고의 AI-generated 요약(2026년 7월 1일), 일반 검색 결과 Shopping 광고의 AI-generated 설명(2026년 7월 30일), 그리고 8월부터 11월까지 이어진 여러 AI Mode 광고 배치 테스트의 뒤를 잇는다."
+            "x": "EU에서 Muse는 인기 글로벌 커넥터와 현지 커넥터 파트너를 함께 갖추고 나온다. Meta는 현지 브랜드·소매업체와 손잡고 Muse가 쇼핑과 여행 예약에 이들 웹사이트를 더 쉽게 쓰도록 작업 중이다."
+          },
+          {
+            "t": "p",
+            "x": "Muse는 이메일 발송이나 구매처럼 중요한 행동 앞에서는 먼저 묻는다. 비밀번호나 결제 수단은 볼 수 없고, 대화는 Meta 광고 시스템과 공유되지 않는다. Muse마다 클라우드에 전용 가상 컴퓨터가 주어진다."
+          },
+          {
+            "t": "p",
+            "x": "EU의 18세 이상이라면 누구나 오늘부터 iOS, Android, muse.ai에서 Muse를 쓸 수 있고, 몇 달 안에 Meta의 AI 안경에도 들어간다. 대부분 무료로 쓸 수 있으며 더 많이 쓰려면 구독 요금제를 고르면 된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google tests description lines\non Shopping ads in AI Mode",
-          "body": "Google is testing short description lines on Shopping ads at the bottom of AI Mode answers.",
-          "mini_headline": "AI Mode Shopping ads get descriptions",
+          "headline": "Meta brings its Muse AI agent\nto users in the EU",
+          "body": "Muse can now find fashion from saved Reels, shop handmade gifts and book trips for users in the EU.",
+          "mini_headline": "Muse AI agent reaches the EU",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-                "cap": "Google tests feature lines on Shopping ads in AI Mode, without saying whether its AI writes them"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
               },
               {
                 "t": "p",
-                "x": "Search Engine Watch reported on December 1, 2026 that Google is testing short product descriptions on the Shopping ads at the bottom of AI Mode answers. Those sponsored cards previously showed only basic product details; some now carry a short feature line beneath the price. Sachin Patel of Search Engine Watch is credited with the sighting, and PPC News Feed relayed it a day later."
+                "x": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets, Meta’s personal AI agent Muse is now available in the EU."
               },
               {
                 "t": "p",
-                "x": "The example shows four sponsored seat cushion listings, each with a short description, though only some ads carry the lines. Google has not commented. The reports don't say whether the lines are written by Google's AI or drawn from retailers' own product data, such as the description or product highlight attributes in their feeds. Scope, markets, devices and advertiser controls are unknown."
+                "x": "Powered by Muse Spark – the first model from Meta Superintelligence Labs – Muse turns requests into plans and works through tasks across connected apps and websites, in the Muse app or in WhatsApp. It keeps working after you close the app and can build trackers, itineraries and dashboards."
               },
               {
                 "t": "p",
-                "x": "Of the routes Google's documentation lists for Shopping text, only AI Max text customization is copy Google itself produces, and its help page doesn't mention description lines on bottom-of-page cards. The test follows AI-generated summaries on Search text ads (July 1, 2026), AI-generated descriptions on Shopping ads in standard results (July 30, 2026) and several AI Mode ad placement tests from August through November."
+                "x": "In the EU, Muse launches with popular global connectors alongside local connector partners, and Meta is working with local brands and retailers to make their websites easier for Muse to use for shopping and booking trips."
+              },
+              {
+                "t": "p",
+                "x": "Muse asks before important actions like sending an email or making a purchase, can’t see passwords or payment methods, and conversations aren’t shared with Meta’s advertising systems. Each Muse gets its own virtual computer in the cloud."
+              },
+              {
+                "t": "p",
+                "x": "Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai, and is coming to Meta’s AI glasses in the months ahead. It’s free for most needs, with subscription plans for more."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google AI Mode\nShopping 광고 설명",
-          "body": "Google이 AI Mode 답변 하단 Shopping 광고에 설명 줄을 시험한다.",
-          "mini_headline": "AI Mode Shopping 광고에 설명 추가",
+          "headline": "Meta, Muse AI\n에이전트 EU 출시",
+          "body": "Muse는 EU에서 Reels 속 패션 찾기와 수제 선물 쇼핑, 여행 예약을 한다.",
+          "mini_headline": "Muse AI 에이전트, EU 상륙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-                "cap": "Google은 AI Mode의 Shopping 광고에 특징 문구를 시험 중이지만 자사 AI가 쓰는지는 밝히지 않았다"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
               },
               {
                 "t": "p",
-                "x": "Search Engine Watch는 2026년 12월 1일, Google이 AI Mode 답변 하단의 Shopping 광고에 짧은 제품 설명을 시험 중이라고 보도했다. 원래 기본 제품 정보만 보여 주던 스폰서 카드 일부에 이제 가격 아래로 짧은 특징 문구가 붙는다. 처음 발견한 사람은 Search Engine Watch의 Sachin Patel이고, PPC News Feed가 하루 뒤 이 소식을 전했다."
+                "x": "프랑스 알프스 스키 주말여행 예약, 밀라노에서 저장해 둔 Reels 속 패션 찾기, 베를린 크리스마스 마켓의 수제 선물 구하기. Meta의 개인 AI 에이전트 Muse를 이제 EU에서도 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "예시에는 스폰서 방석 상품 네 개가 각각 짧은 설명과 함께 나오지만, 문구가 붙은 광고는 일부뿐이다. Google은 입장을 내지 않았다. 이 문구를 Google의 AI가 쓰는지, 아니면 피드의 설명(description)이나 제품 하이라이트(product highlight) 속성처럼 판매자가 직접 넣은 제품 데이터에서 가져오는지도 보도에는 나오지 않는다. 적용 범위와 시장, 기기, 광고주 제어 기능 역시 알려지지 않았다."
+                "x": "Muse는 Meta Superintelligence Labs의 첫 모델인 Muse Spark로 돌아간다. 요청을 받으면 계획을 세우고, Muse 앱이나 WhatsApp에서 연결된 앱과 웹사이트를 오가며 일을 처리한다. 앱을 닫아도 작업은 이어지고 트래커와 여행 일정표, 대시보드도 만든다."
               },
               {
                 "t": "p",
-                "x": "Google 문서가 Shopping 텍스트의 출처로 꼽는 경로 가운데 Google이 직접 만드는 문구는 AI Max 텍스트 맞춤 설정뿐이다. 그런데 해당 도움말 페이지에는 페이지 하단 카드의 설명 문구 얘기가 없다. 이번 테스트는 Search 텍스트 광고의 AI-generated 요약(2026년 7월 1일), 일반 검색 결과 Shopping 광고의 AI-generated 설명(2026년 7월 30일), 그리고 8월부터 11월까지 이어진 여러 AI Mode 광고 배치 테스트의 뒤를 잇는다."
+                "x": "EU에서 Muse는 인기 글로벌 커넥터와 현지 커넥터 파트너를 함께 갖추고 나온다. Meta는 현지 브랜드·소매업체와 손잡고 Muse가 쇼핑과 여행 예약에 이들 웹사이트를 더 쉽게 쓰도록 작업 중이다."
+              },
+              {
+                "t": "p",
+                "x": "Muse는 이메일 발송이나 구매처럼 중요한 행동 앞에서는 먼저 묻는다. 비밀번호나 결제 수단은 볼 수 없고, 대화는 Meta 광고 시스템과 공유되지 않는다. Muse마다 클라우드에 전용 가상 컴퓨터가 주어진다."
+              },
+              {
+                "t": "p",
+                "x": "EU의 18세 이상이라면 누구나 오늘부터 iOS, Android, muse.ai에서 Muse를 쓸 수 있고, 몇 달 안에 Meta의 AI 안경에도 들어간다. 대부분 무료로 쓸 수 있으며 더 많이 쓰려면 구독 요금제를 고르면 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google、AI Mode\nShopping広告に説明文",
-          "body": "GoogleはAI Mode回答下部のShopping広告で短い説明文を試験中だ。",
-          "mini_headline": "AI ModeのShopping広告に説明文",
+          "headline": "Meta、Muse AI\nエージェントをEUで提供",
+          "body": "MuseはEUで、Reelsのファッション探しや手作りギフトの購入、旅行予約をこなす。",
+          "mini_headline": "Muse AIエージェント、EUへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-                "cap": "GoogleはAI ModeのShopping広告で特徴を示す一文を試験しているが、自社のAIが書いているかどうかは明かしていない"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
               },
               {
                 "t": "p",
-                "x": "Search Engine Watchは2026年12月1日、GoogleがAI Mode回答の下部に表示されるShopping広告で、短い商品説明を試験していると報じた。これらのスポンサー付きカードはこれまで基本的な商品情報しか表示していなかったが、一部では価格の下に短い特徴の一文が加わっている。発見者はSearch Engine WatchのSachin Patelとされ、翌日にPPC News Feedが伝えた。"
+                "x": "フランス・アルプスでのスキー週末の予約から、ミラノで保存したReelsのファッション探し、ベルリンのクリスマスマーケットでの手作りギフト探しまで、Metaの個人向けAIエージェントMuseがEUで利用可能になった。"
               },
               {
                 "t": "p",
-                "x": "例では、スポンサー付きのシートクッション四件がそれぞれ短い説明付きで表示されているが、説明文が付くのは一部の広告に限られる。Googleはコメントしていない。報道は、この文言がGoogleのAIによって書かれたものか、フィードのdescriptionやproduct highlight属性など小売業者自身の商品データから取られたものかを明らかにしていない。対象範囲、市場、デバイス、広告主側の制御は不明だ。"
+                "x": "Meta Superintelligence Labs初のモデルであるMuse Sparkを基盤とするMuseは、依頼を計画に変え、MuseアプリやWhatsApp上で、連携したアプリやウェブサイトをまたいでタスクを進める。アプリを閉じた後も作業を続け、トラッカーや旅程、ダッシュボードを作成できる。"
               },
               {
                 "t": "p",
-                "x": "GoogleのドキュメントがShopping向けテキストの経路として挙げるもののうち、Google自身が生成する文言はAI Maxのテキストカスタマイズだけで、そのヘルプページはページ下部のカードの説明文に触れていない。今回のテストは、Searchテキスト広告でのAI-generatedな要約（2026年7月1日）、通常の検索結果のShopping広告でのAI-generatedな説明文（2026年7月30日）、そして8月から11月にかけての複数のAI Mode広告掲載テストに続くものだ。"
+                "x": "EUでは、Museは人気のグローバルなコネクターに加え、現地のコネクターパートナーとともに提供を開始する。Metaは現地のブランドや小売業者と協力し、Museが買い物や旅行予約でそれらのウェブサイトを使いやすくする取り組みを進めている。"
+              },
+              {
+                "t": "p",
+                "x": "Museはメール送信や購入といった重要な操作の前に確認を求め、パスワードや支払い方法は見られず、会話がMetaの広告システムと共有されることもない。各Museにはクラウド上に専用の仮想コンピューターが割り当てられる。"
+              },
+              {
+                "t": "p",
+                "x": "Museは本日から、EUの18歳以上なら誰でもiOS、Android、muse.aiで利用でき、今後数カ月のうちにMetaのAIグラスにも対応する。ほとんどの用途は無料で、より多く使うためのサブスクリプションプランもある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google AI Mode\nShopping广告测试描述",
-          "body": "Google正在测试在AI Mode回答底部的Shopping广告中加入简短描述。",
-          "mini_headline": "AI Mode Shopping广告加入描述",
+          "headline": "Meta推出Muse AI\n智能体面向EU用户",
+          "body": "EU用户现可用Muse从收藏的Reels中找时尚单品、选购手工礼物并预订旅行。",
+          "mini_headline": "Muse AI智能体登陆EU",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-                "cap": "Google在AI Mode中为Shopping广告测试特点文案，但未说明是否由其AI撰写"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
               },
               {
                 "t": "p",
-                "x": "Search Engine Watch于2026年12月1日报道，Google正在AI Mode回答底部的Shopping广告上测试简短的产品描述。这些赞助卡片此前只显示基本产品信息，如今部分卡片在价格下方多了一行简短的特点说明。这一发现归功于Search Engine Watch的Sachin Patel，一天后PPC News Feed转发了这一消息。"
+                "x": "从预订法国阿尔卑斯山的滑雪周末，到在米兰找到你收藏的Reels里的时尚单品，再到在柏林圣诞市集挑选手工礼物，Meta的个人AI智能体Muse现已在EU上线。"
               },
               {
                 "t": "p",
-                "x": "示例中显示了四个赞助的座垫商品，每个都带有简短描述，但只有部分广告带有这类文案。Google尚未置评。报道并未说明这些文案是由Google的AI撰写，还是取自零售商自身的产品数据，例如其feed中的description或product highlight属性。适用范围、市场、设备以及广告主控制选项均不明确。"
+                "x": "Muse由Meta Superintelligence Labs的首个模型Muse Spark驱动，能把请求转化为计划，并在Muse应用或WhatsApp中，跨已连接的应用和网站完成任务。关闭应用后它仍会继续工作，还能创建追踪器、行程单和仪表板。"
               },
               {
                 "t": "p",
-                "x": "在Google文档列出的Shopping文本来源中，只有AI Max文本自定义是由Google自行生成的文案，而其帮助页面并未提及页面底部卡片上的描述文案。此次测试紧随Search文本广告中的AI-generated摘要（2026年7月1日）、标准结果中Shopping广告的AI-generated描述（2026年7月30日），以及8月至11月间多项AI Mode广告位测试之后。"
+                "x": "在EU，Muse上线时既有热门的全球连接器，也有本地连接器合作伙伴；Meta正与本地品牌和零售商合作，让Muse更容易使用它们的网站来购物和预订旅行。"
+              },
+              {
+                "t": "p",
+                "x": "在发送邮件或购买等重要操作之前，Muse会先征询确认；它无法看到密码或支付方式，对话也不会与Meta的广告系统共享。每个Muse都在云端拥有自己的虚拟计算机。"
+              },
+              {
+                "t": "p",
+                "x": "从今天起，EU境内18岁及以上的任何人都可在iOS、Android和muse.ai上使用Muse，未来几个月还将登陆Meta的AI眼镜。大多数需求可免费使用，更多需求可选择订阅方案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google prueba descripciones\nen anuncios Shopping de AI Mode",
-          "body": "Google está probando líneas breves de descripción en los anuncios de Shopping al pie de las respuestas de AI Mode.",
-          "mini_headline": "Descripciones en anuncios Shopping de AI Mode",
+          "headline": "Meta lleva su agente Muse AI\na los usuarios de la EU",
+          "body": "Muse ya permite a usuarios de la EU encontrar moda de Reels guardados, comprar regalos artesanales y reservar viajes.",
+          "mini_headline": "Muse AI llega a la EU",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-                "cap": "Google prueba líneas de características en los anuncios Shopping de AI Mode, sin aclarar si las redacta su AI"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
               },
               {
                 "t": "p",
-                "x": "Search Engine Watch informó el 1 de diciembre de 2026 que Google está probando descripciones breves de productos en los anuncios de Shopping que aparecen al pie de las respuestas de AI Mode. Esas tarjetas patrocinadas antes mostraban solo datos básicos del producto; algunas ahora incluyen una breve línea de características bajo el precio. El hallazgo se atribuye a Sachin Patel, de Search Engine Watch, y PPC News Feed lo difundió un día después."
+                "x": "Desde reservar un fin de semana de esquí en los Alpes franceses hasta encontrar en Milán la moda de tus Reels guardados o conseguir regalos artesanales en los mercados navideños de Berlín, Muse, el agente personal de AI de Meta, ya está disponible en la EU."
               },
               {
                 "t": "p",
-                "x": "El ejemplo muestra cuatro anuncios patrocinados de cojines para asiento, cada uno con una descripción breve, aunque solo algunos anuncios incluyen estas líneas. Google no ha hecho comentarios. Los informes no aclaran si las líneas las redacta la AI de Google o si proceden de los datos de producto de los propios minoristas, como los atributos de descripción o de producto destacado de sus feeds. Se desconocen el alcance, los mercados, los dispositivos y los controles para anunciantes."
+                "x": "Impulsado por Muse Spark —el primer modelo de Meta Superintelligence Labs—, Muse convierte las solicitudes en planes y realiza tareas en aplicaciones y sitios web conectados, desde la app Muse o en WhatsApp. Sigue trabajando después de cerrar la app y puede crear seguimientos, itinerarios y paneles."
               },
               {
                 "t": "p",
-                "x": "De las vías que la documentación de Google enumera para el texto de Shopping, solo la personalización de texto de AI Max es contenido que produce la propia Google, y su página de ayuda no menciona líneas de descripción en las tarjetas al pie de página. La prueba sigue a los resúmenes AI-generated en los anuncios de texto de Search (1 de julio de 2026), las descripciones AI-generated en los anuncios de Shopping de los resultados estándar (30 de julio de 2026) y varias pruebas de ubicación de anuncios en AI Mode entre agosto y noviembre."
+                "x": "En la EU, Muse se lanza con conectores globales populares junto a socios de conectores locales, y Meta trabaja con marcas y minoristas locales para que a Muse le resulte más fácil usar sus sitios web para comprar y reservar viajes."
+              },
+              {
+                "t": "p",
+                "x": "Muse pide permiso antes de acciones importantes como enviar un correo o hacer una compra, no puede ver contraseñas ni métodos de pago, y las conversaciones no se comparten con los sistemas publicitarios de Meta. Cada Muse tiene su propia computadora virtual en la nube."
+              },
+              {
+                "t": "p",
+                "x": "Muse está disponible desde hoy para cualquier persona de 18 años o más en la EU en iOS, Android y muse.ai, y llegará a las gafas con AI de Meta en los próximos meses. Es gratis para la mayoría de los usos, con planes de suscripción para más."
               }
             ]
           }
@@ -497,109 +609,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google AI Mode\nShopping 광고 설명",
-          "body": "Google이 AI Mode 답변 하단 Shopping 광고에 설명 줄을 시험한다.",
-          "mini_headline": "AI Mode Shopping 광고에 설명 추가",
+          "headline": "Meta, Muse AI\n에이전트 EU 출시",
+          "body": "Muse는 EU에서 Reels 속 패션 찾기와 수제 선물 쇼핑, 여행 예약을 한다.",
+          "mini_headline": "Muse AI 에이전트, EU 상륙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-                "cap": "Google이 AI Mode의 Shopping 광고에 특징 문구를 시험하고 있지만, 자사 AI가 이를 작성하는지는 밝히지 않았다"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
               },
               {
                 "t": "p",
-                "x": "Search Engine Watch는 2026년 12월 1일, Google이 AI Mode 답변 하단의 Shopping 광고에 짧은 제품 설명을 시험하고 있다고 보도했다. 이 스폰서 카드에는 원래 기본 제품 정보만 나왔지만, 이제 일부 카드에는 가격 아래 짧은 특징 문구가 붙는다. 처음 발견한 사람은 Search Engine Watch의 Sachin Patel이며, 하루 뒤 PPC News Feed가 이 소식을 전했다."
+                "x": "프랑스 알프스 스키 주말여행 예약부터 밀라노에서 저장해 둔 Reels 속 패션 찾기, 베를린 크리스마스 마켓에서 수제 선물 구하기까지, Meta의 개인 AI 에이전트 Muse를 이제 EU에서 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "예시에는 스폰서 방석 상품 네 개가 각각 짧은 설명과 함께 나오지만, 문구가 붙은 광고는 일부뿐이다. Google은 입장을 내지 않았다. 보도는 이 문구를 Google의 AI가 쓰는지, 아니면 피드의 설명(description)이나 제품 하이라이트(product highlight) 속성처럼 판매자가 직접 넣은 제품 데이터에서 가져오는지 밝히지 않는다. 적용 범위와 시장, 기기, 광고주 제어 기능은 알려지지 않았다."
+                "x": "Meta Superintelligence Labs의 첫 모델인 Muse Spark를 기반으로 하는 Muse는 요청을 계획으로 바꾸고, Muse 앱이나 WhatsApp에서 연결된 앱과 웹사이트를 넘나들며 작업을 처리한다. 앱을 닫은 뒤에도 작업을 이어 가며 트래커, 여행 일정표, 대시보드를 만들 수 있다."
               },
               {
                 "t": "p",
-                "x": "Google 문서가 Shopping 텍스트의 출처로 꼽는 경로 가운데 Google이 직접 만드는 문구는 AI Max 텍스트 맞춤 설정뿐이며, 해당 도움말 페이지는 페이지 하단 카드의 설명 문구를 언급하지 않는다. 이번 테스트는 Search 텍스트 광고의 AI-generated 요약(2026년 7월 1일), 일반 검색 결과 Shopping 광고의 AI-generated 설명(2026년 7월 30일), 그리고 8월부터 11월까지 이어진 여러 AI Mode 광고 배치 테스트에 뒤이은 것이다."
+                "x": "EU에서 Muse는 인기 글로벌 커넥터와 현지 커넥터 파트너를 함께 갖추고 출시되며, Meta는 현지 브랜드·소매업체와 협력해 Muse가 쇼핑과 여행 예약에 이들 웹사이트를 더 쉽게 쓸 수 있도록 하고 있다."
+              },
+              {
+                "t": "p",
+                "x": "Muse는 이메일 발송이나 구매 같은 중요한 행동 전에 먼저 묻고, 비밀번호나 결제 수단을 볼 수 없으며, 대화는 Meta 광고 시스템과 공유되지 않는다. Muse마다 클라우드에 전용 가상 컴퓨터가 주어진다."
+              },
+              {
+                "t": "p",
+                "x": "Muse는 오늘부터 EU의 18세 이상 누구나 iOS, Android, muse.ai에서 쓸 수 있고, 앞으로 몇 달 안에 Meta의 AI 안경에도 탑재된다. 대부분의 용도는 무료이며, 더 많이 쓰려면 구독 요금제를 이용하면 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Google、AI Mode\nShopping広告に説明文",
-          "body": "GoogleはAI Mode回答下部のShopping広告で短い説明文を試験中だ。",
-          "mini_headline": "AI ModeのShopping広告に説明文",
+          "headline": "Meta、Muse AI\nエージェントをEUで提供",
+          "body": "MuseはEUで、Reelsのファッション探しや手作りギフトの購入、旅行予約をこなす。",
+          "mini_headline": "Muse AIエージェント、EUへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-                "cap": "GoogleはAI ModeのShopping広告で特徴を示す一文を試験しているが、自社のAIが書いているかどうかは明かしていない"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
               },
               {
                 "t": "p",
-                "x": "Search Engine Watchは2026年12月1日、GoogleがAI Mode回答の下部に表示されるShopping広告で、短い商品説明を試験していると報じた。これらのスポンサー付きカードはこれまで基本的な商品情報しか表示していなかったが、一部では価格の下に短い特徴の一文が加わっている。発見者はSearch Engine WatchのSachin Patelとされ、翌日にPPC News Feedが伝えた。"
+                "x": "フランス・アルプスでのスキー週末の予約から、ミラノで保存したReelsのファッション探し、ベルリンのクリスマスマーケットでの手作りギフト探しまで、Metaの個人向けAIエージェントMuseがEUで利用可能になった。"
               },
               {
                 "t": "p",
-                "x": "例では、スポンサー付きのシートクッション四件がそれぞれ短い説明付きで表示されているが、説明文が付くのは一部の広告に限られる。Googleはコメントしていない。報道は、この文言がGoogleのAIによって書かれたものか、フィードのdescriptionやproduct highlight属性など小売業者自身の商品データから取られたものかを明らかにしていない。対象範囲、市場、デバイス、広告主側の制御は不明だ。"
+                "x": "Meta Superintelligence Labs初のモデルであるMuse Sparkを基盤とするMuseは、依頼を計画に変え、MuseアプリやWhatsApp上で、連携したアプリやウェブサイトをまたいでタスクを進める。アプリを閉じた後も作業を続け、トラッカーや旅程、ダッシュボードを作成できる。"
               },
               {
                 "t": "p",
-                "x": "GoogleのドキュメントがShopping向けテキストの経路として挙げるもののうち、Google自身が生成する文言はAI Maxのテキストカスタマイズだけで、そのヘルプページはページ下部のカードの説明文に触れていない。今回のテストは、Searchテキスト広告でのAI-generatedな要約（2026年7月1日）、通常の検索結果のShopping広告でのAI-generatedな説明文（2026年7月30日）、そして8月から11月にかけての複数のAI Mode広告掲載テストに続くものだ。"
+                "x": "EUでは、Museは人気のグローバルなコネクターに加え、現地のコネクターパートナーとともに提供を開始する。Metaは現地のブランドや小売業者と協力し、Museが買い物や旅行予約でそれらのウェブサイトを使いやすくする取り組みを進めている。"
+              },
+              {
+                "t": "p",
+                "x": "Museはメール送信や購入といった重要な操作の前に確認を求め、パスワードや支払い方法は見られず、会話がMetaの広告システムと共有されることもない。各Museにはクラウド上に専用の仮想コンピューターが割り当てられる。"
+              },
+              {
+                "t": "p",
+                "x": "Museは本日から、EUの18歳以上なら誰でもiOS、Android、muse.aiで利用でき、今後数カ月のうちにMetaのAIグラスにも対応する。ほとんどの用途は無料で、より多く使うためのサブスクリプションプランもある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google AI Mode\nShopping广告测试描述",
-          "body": "Google正在测试在AI Mode回答底部的Shopping广告中加入简短描述。",
-          "mini_headline": "AI Mode Shopping广告加入描述",
+          "headline": "Meta推出Muse AI\n智能体面向EU用户",
+          "body": "EU用户现可用Muse从收藏的Reels中找时尚单品、选购手工礼物并预订旅行。",
+          "mini_headline": "Muse AI智能体登陆EU",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-                "cap": "Google在AI Mode中为Shopping广告测试特点文案，但未说明是否由其AI撰写"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
               },
               {
                 "t": "p",
-                "x": "Search Engine Watch于2026年12月1日报道，Google正在AI Mode回答底部的Shopping广告上测试简短的产品描述。这些赞助卡片此前只显示基本产品信息，如今部分卡片在价格下方多了一行简短的特点说明。这一发现归功于Search Engine Watch的Sachin Patel，一天后PPC News Feed转发了这一消息。"
+                "x": "从预订法国阿尔卑斯山的滑雪周末，到在米兰找到你收藏的Reels里的时尚单品，再到在柏林圣诞市集挑选手工礼物，Meta的个人AI智能体Muse现已在EU上线。"
               },
               {
                 "t": "p",
-                "x": "示例中显示了四个赞助的座垫商品，每个都带有简短描述，但只有部分广告带有这类文案。Google尚未置评。报道并未说明这些文案是由Google的AI撰写，还是取自零售商自身的产品数据，例如其feed中的description或product highlight属性。适用范围、市场、设备以及广告主控制选项均不明确。"
+                "x": "Muse由Meta Superintelligence Labs的首个模型Muse Spark驱动，能把请求转化为计划，并在Muse应用或WhatsApp中，跨已连接的应用和网站完成任务。关闭应用后它仍会继续工作，还能创建追踪器、行程单和仪表板。"
               },
               {
                 "t": "p",
-                "x": "在Google文档列出的Shopping文本来源中，只有AI Max文本自定义是由Google自行生成的文案，而其帮助页面并未提及页面底部卡片上的描述文案。此次测试紧随Search文本广告中的AI-generated摘要（2026年7月1日）、标准结果中Shopping广告的AI-generated描述（2026年7月30日），以及8月至11月间多项AI Mode广告位测试之后。"
+                "x": "在EU，Muse上线时既有热门的全球连接器，也有本地连接器合作伙伴；Meta正与本地品牌和零售商合作，让Muse更容易使用它们的网站来购物和预订旅行。"
+              },
+              {
+                "t": "p",
+                "x": "在发送邮件或购买等重要操作之前，Muse会先征询确认；它无法看到密码或支付方式，对话也不会与Meta的广告系统共享。每个Muse都在云端拥有自己的虚拟计算机。"
+              },
+              {
+                "t": "p",
+                "x": "从今天起，EU境内18岁及以上的任何人都可在iOS、Android和muse.ai上使用Muse，未来几个月还将登陆Meta的AI眼镜。大多数需求可免费使用，更多需求可选择订阅方案。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google prueba descripciones\nen anuncios Shopping de AI Mode",
-          "body": "Google está probando líneas breves de descripción en los anuncios de Shopping al pie de las respuestas de AI Mode.",
-          "mini_headline": "Descripciones en anuncios Shopping de AI Mode",
+          "headline": "Meta lleva su agente Muse AI\na los usuarios de la EU",
+          "body": "Muse ya permite a usuarios de la EU encontrar moda de Reels guardados, comprar regalos artesanales y reservar viajes.",
+          "mini_headline": "Muse AI llega a la EU",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/google-ai-mode-shopping-ads-product-descriptions-test-hidden-typewriter-hand-cushion-cards.jpg",
-                "cap": "Google prueba líneas de características en los anuncios Shopping de AI Mode, sin aclarar si las redacta su AI"
+                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
               },
               {
                 "t": "p",
-                "x": "Search Engine Watch informó el 1 de diciembre de 2026 que Google está probando descripciones breves de productos en los anuncios de Shopping que aparecen al pie de las respuestas de AI Mode. Esas tarjetas patrocinadas antes mostraban solo datos básicos del producto; algunas ahora incluyen una breve línea de características bajo el precio. El hallazgo se atribuye a Sachin Patel, de Search Engine Watch, y PPC News Feed lo difundió un día después."
+                "x": "Desde reservar un fin de semana de esquí en los Alpes franceses hasta encontrar en Milán la moda de tus Reels guardados o conseguir regalos artesanales en los mercados navideños de Berlín, Muse, el agente personal de AI de Meta, ya está disponible en la EU."
               },
               {
                 "t": "p",
-                "x": "El ejemplo muestra cuatro anuncios patrocinados de cojines para asiento, cada uno con una descripción breve, aunque solo algunos anuncios incluyen estas líneas. Google no ha hecho comentarios. Los informes no aclaran si las líneas las redacta la AI de Google o si proceden de los datos de producto de los propios minoristas, como los atributos de descripción o de producto destacado de sus feeds. Se desconocen el alcance, los mercados, los dispositivos y los controles para anunciantes."
+                "x": "Impulsado por Muse Spark —el primer modelo de Meta Superintelligence Labs—, Muse convierte las solicitudes en planes y realiza tareas en aplicaciones y sitios web conectados, desde la app Muse o en WhatsApp. Sigue trabajando después de cerrar la app y puede crear seguimientos, itinerarios y paneles."
               },
               {
                 "t": "p",
-                "x": "De las vías que la documentación de Google enumera para el texto de Shopping, solo la personalización de texto de AI Max es contenido que produce la propia Google, y su página de ayuda no menciona líneas de descripción en las tarjetas al pie de página. La prueba sigue a los resúmenes AI-generated en los anuncios de texto de Search (1 de julio de 2026), las descripciones AI-generated en los anuncios de Shopping de los resultados estándar (30 de julio de 2026) y varias pruebas de ubicación de anuncios en AI Mode entre agosto y noviembre."
+                "x": "En la EU, Muse se lanza con conectores globales populares junto a socios de conectores locales, y Meta trabaja con marcas y minoristas locales para que a Muse le resulte más fácil usar sus sitios web para comprar y reservar viajes."
+              },
+              {
+                "t": "p",
+                "x": "Muse pide permiso antes de acciones importantes como enviar un correo o hacer una compra, no puede ver contraseñas ni métodos de pago, y las conversaciones no se comparten con los sistemas publicitarios de Meta. Cada Muse tiene su propia computadora virtual en la nube."
+              },
+              {
+                "t": "p",
+                "x": "Muse está disponible desde hoy para cualquier persona de 18 años o más en la EU en iOS, Android y muse.ai, y llegará a las gafas con AI de Meta en los próximos meses. Es gratis para la mayoría de los usos, con planes de suscripción para más."
               }
             ]
           }
@@ -607,15 +747,15 @@
       }
     },
     {
-      "id": "smart-bidding-closed-deals-marvin",
+      "id": "gemini-app-ads-hiring",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Smart Bidding은\n월 10건 성사로도 학습",
-      "body": "작은 계정도 성사 거래를 Smart Bidding 학습에 쓸 수 있다.",
-      "mini_headline": "Smart Bidding, 성사 10건으로 학습",
+      "headline": "Google 채용 공고\nGemini 앱 광고 시사",
+      "body": "DeepMind가 GeminiApp Monetization 디렉터를 뽑는다.",
+      "mini_headline": "Google, Gemini 광고 인재 채용",
       "tool": "Marketing",
-      "source": "Search Engine Journal",
-      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -623,173 +763,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
           },
           {
             "t": "p",
-            "x": "Google Ads Liaison Ginny Marvin에 따르면 Google Ads는 한 달 성사 거래가 10건뿐인 비즈니스에서도 성사 거래를 Smart Bidding에 쓸 수 있다. 캠페인은 상담 예약 같은 앞 단계를 목표로 입찰하되 이 매출은 보조 전환으로 추적하면 된다. Marvin은 12월 2일 자 Ads Decoded에서 이 사례를 소개했다."
+            "x": "Google DeepMind가 AI 챗봇에 광고를 넣을 엔지니어링 디렉터를 뽑는다. 'Director, Engineering, GeminiApp Monetization' 채용 공고에 따르면 이 자리는 “광고 시스템 엔지니어링과 선구적인 대화형 AI 제품 통합을 결합해 Gemini 앱에 광고를 도입하는” 역할이다."
+          },
+          {
+            "t": "img",
+            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+          },
+          {
+            "t": "img",
+            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
           },
           {
             "t": "p",
-            "x": "Google은 보통 입찰 목표로 삼는 액션마다 지난 30일간 계정 전체에서 전환 최소 15건을 권장한다. 가능하면 광고 클릭 뒤 일주일 안에 일어난 전환이 좋다고 본다. Marvin의 사례는 한 달에 10건을 성사시키고 판매까지 45일이 걸리니 상담 예약이 기본 목표로 더 나을 수 있다. 같은 캠페인에서 양식 제출과 상담 예약을 둘 다 기본 전환으로 두지 말라는 당부도 했다."
+            "x": "채용된 사람은 여러 해에 걸친 기술 전략을 세우고 팀을 꾸린다. 공고가 그리는 광고 시스템은 Search(검색)에서 가져다 고친 게 아니라 챗봇에 맞춰 만든 것이다. 여러 차례 이어지는 대화에서 상업적 의도를 감지하는 일부터 광고 크리에이티브 생성까지 맡는다. Gemini는 올가을 월간 활성 사용자 1 billion 명을 넘어섰다."
           },
           {
             "t": "p",
-            "x": "Search Journey Awareness를 쓰면 캠페인이 상담 기준으로 최적화하는 중에도 가져온 매출 데이터가 입찰에 반영된다. 이 기능은 AI Max를 쓰는 캠페인을 포함한 Search 캠페인과 Performance Max의 Search 인벤토리에 적용된다. 이렇게 쓰는 보조 전환에는 최소 물량 기준이 없다. “Other”로 분류된 액션은 제외된다."
-          },
-          {
-            "t": "p",
-            "x": "가치 기반 입찰을 두고 Marvin은 이력이 충분히 쌓일 때까지 Maximize Conversions나 Target CPA를 유지하라고 권한다. “Smart Bidding은 전달된 전환 가치를 사실로 받아들이며, 예측 점수가 실제 매출을 반영하는지는 검증할 수 없다.”"
+            "x": "Google은 논평을 거부하고 Philipp Schindler가 실적 발표에서 한 발언을 가리켰다. “말씀드린 대로 적절한 시점에 계획을 공유하겠지만, 서두르지는 않고 있습니다.” OpenAI CFO Sarah Friar는 ChatGPT 광고 매출이 연환산 $3 billion 규모에 이르렀다고 밝혔다. ADWEEK는 2025년 12월, Google이 2026년 Gemini 앱에 광고를 넣을 계획이라고 광고주들에게 알렸다고 보도했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Smart Bidding can learn from\n10 closed deals a month",
-          "body": "Google's Ginny Marvin says small lead-gen accounts can feed closed deals to Smart Bidding as secondary conversions.",
-          "mini_headline": "Smart Bidding learns from 10 deals",
+          "headline": "Google job listing points\nto ads inside the Gemini app",
+          "body": "A DeepMind job post for a GeminiApp Monetization director outlines an ad system built for the Gemini chatbot.",
+          "mini_headline": "Google hiring to build Gemini ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
               },
               {
                 "t": "p",
-                "x": "Google Ads can use closed deals to inform Smart Bidding even when a business closes only 10 deals a month, according to Google Ads Liaison Ginny Marvin. The campaign can bid toward an earlier step, such as a booked consultation, while tracking those sales as secondary conversions. Marvin shared the example in the December 2 edition of Ads Decoded."
+                "x": "Google DeepMind is looking for an engineering director who can put ads inside its AI chatbot. A listing for a Director, Engineering, GeminiApp Monetization, says the role “combines ads systems engineering with pioneering conversational AI product integration to bring advertising to the Gemini app.”"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
               },
               {
                 "t": "p",
-                "x": "Google typically recommends at least 15 conversions across the account in the past 30 days for the action you bid toward, ideally within seven days of the ad click. In Marvin’s example, the business closes 10 deals a month and takes 45 days to make a sale, so booked consultations may be a better primary goal. She cautioned against making both form fills and booked consultations primary in the same campaign."
+                "x": "The hire would set the multi-year technical strategy and build the team. The listing describes an ad system built for a chatbot rather than adapted from Search, from detecting commercial intent across a multiturn conversation to generating the ad creative. Gemini crossed 1 billion monthly active users this fall."
               },
               {
                 "t": "p",
-                "x": "Search Journey Awareness can use imported sales to inform bids while a campaign optimizes for consultations. It applies to Search campaigns, including those using AI Max, and to Search inventory in Performance Max, with no minimum volume for secondary conversions used this way. Actions categorized under “Other” are excluded."
-              },
-              {
-                "t": "p",
-                "x": "On value-based bidding, Marvin recommends sticking with Maximize Conversions or Target CPA until there is enough history: “Smart Bidding treats passed conversion values as ground truth and can’t verify whether a predictive score reflects real revenue.”"
+                "x": "Google declined to comment, pointing to Philipp Schindler’s earnings remarks: “At the right moment, we'll share any plans, as we have said, but we're not rushing anything here.” OpenAI CFO Sarah Friar said ChatGPT ads have hit a $3 billion run rate. ADWEEK reported in December 2025 that Google told advertisers it planned to bring ads to the Gemini app in 2026."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Smart Bidding은\n월 10건 성사로도 학습",
-          "body": "작은 계정도 성사 거래를 Smart Bidding 학습에 쓸 수 있다.",
-          "mini_headline": "Smart Bidding, 성사 10건으로 학습",
+          "headline": "Google 채용 공고\nGemini 앱 광고 시사",
+          "body": "DeepMind가 GeminiApp Monetization 디렉터를 뽑는다.",
+          "mini_headline": "Google, Gemini 광고 인재 채용",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
               },
               {
                 "t": "p",
-                "x": "Google Ads Liaison Ginny Marvin에 따르면 Google Ads는 한 달 성사 거래가 10건뿐인 비즈니스에서도 성사 거래를 Smart Bidding에 쓸 수 있다. 캠페인은 상담 예약 같은 앞 단계를 목표로 입찰하되 이 매출은 보조 전환으로 추적하면 된다. Marvin은 12월 2일 자 Ads Decoded에서 이 사례를 소개했다."
+                "x": "Google DeepMind가 AI 챗봇에 광고를 넣을 엔지니어링 디렉터를 뽑는다. 'Director, Engineering, GeminiApp Monetization' 채용 공고에 따르면 이 자리는 “광고 시스템 엔지니어링과 선구적인 대화형 AI 제품 통합을 결합해 Gemini 앱에 광고를 도입하는” 역할이다."
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
               },
               {
                 "t": "p",
-                "x": "Google은 보통 입찰 목표로 삼는 액션마다 지난 30일간 계정 전체에서 전환 최소 15건을 권장한다. 가능하면 광고 클릭 뒤 일주일 안에 일어난 전환이 좋다고 본다. Marvin의 사례는 한 달에 10건을 성사시키고 판매까지 45일이 걸리니 상담 예약이 기본 목표로 더 나을 수 있다. 같은 캠페인에서 양식 제출과 상담 예약을 둘 다 기본 전환으로 두지 말라는 당부도 했다."
+                "x": "채용된 사람은 여러 해에 걸친 기술 전략을 세우고 팀을 꾸린다. 공고가 그리는 광고 시스템은 Search(검색)에서 가져다 고친 게 아니라 챗봇에 맞춰 만든 것이다. 여러 차례 이어지는 대화에서 상업적 의도를 감지하는 일부터 광고 크리에이티브 생성까지 맡는다. Gemini는 올가을 월간 활성 사용자 1 billion 명을 넘어섰다."
               },
               {
                 "t": "p",
-                "x": "Search Journey Awareness를 쓰면 캠페인이 상담 기준으로 최적화하는 중에도 가져온 매출 데이터가 입찰에 반영된다. 이 기능은 AI Max를 쓰는 캠페인을 포함한 Search 캠페인과 Performance Max의 Search 인벤토리에 적용된다. 이렇게 쓰는 보조 전환에는 최소 물량 기준이 없다. “Other”로 분류된 액션은 제외된다."
-              },
-              {
-                "t": "p",
-                "x": "가치 기반 입찰을 두고 Marvin은 이력이 충분히 쌓일 때까지 Maximize Conversions나 Target CPA를 유지하라고 권한다. “Smart Bidding은 전달된 전환 가치를 사실로 받아들이며, 예측 점수가 실제 매출을 반영하는지는 검증할 수 없다.”"
+                "x": "Google은 논평을 거부하고 Philipp Schindler가 실적 발표에서 한 발언을 가리켰다. “말씀드린 대로 적절한 시점에 계획을 공유하겠지만, 서두르지는 않고 있습니다.” OpenAI CFO Sarah Friar는 ChatGPT 광고 매출이 연환산 $3 billion 규모에 이르렀다고 밝혔다. ADWEEK는 2025년 12월, Google이 2026년 Gemini 앱에 광고를 넣을 계획이라고 광고주들에게 알렸다고 보도했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Smart Biddingは\n月10件の成約でも学習",
-          "body": "GoogleのGinny Marvinは成約をSmart Biddingに活かせると述べた。",
-          "mini_headline": "Smart Bidding、10件の成約で学習",
+          "headline": "Googleの求人が示す\nGeminiアプリ内広告",
+          "body": "DeepMindがGeminiApp Monetizationのディレクターを募集中だ。",
+          "mini_headline": "Google、Gemini広告の人材募集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
               },
               {
                 "t": "p",
-                "x": "Google Ads LiaisonのGinny Marvinによると、Google Adsは月に10件しか成約がない企業でも、成約データをSmart Biddingに活用できる。キャンペーンは相談予約など手前の段階に向けて入札しつつ、それらの売上を二次コンバージョンとして計測できる。Marvinは12月2日号のAds Decodedでこの例を紹介した。"
+                "x": "Google DeepMindは、AIチャットボットに広告を組み込めるエンジニアリングディレクターを探している。「Director, Engineering, GeminiApp Monetization」の求人は、この職務が「広告システムのエンジニアリングと先駆的な対話型AI製品の統合を組み合わせ、Geminiアプリに広告をもたらす」ものだと説明している。"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
               },
               {
                 "t": "p",
-                "x": "Googleは通常、入札対象とするアクションについて、過去30日間にアカウント全体で15件以上のコンバージョンを推奨しており、理想は広告クリックから七日以内だ。Marvinの例では、企業は月に10件を成約し、販売までに45日かかるため、相談予約のほうが主要目標として適している可能性がある。同氏は、同じキャンペーンでフォーム送信と相談予約の両方を主要コンバージョンにしないよう注意を促した。"
+                "x": "採用される人物は複数年にわたる技術戦略を定め、チームを築く。求人では、Search(検索)から転用するのではなくチャットボット向けに作られた広告システムが描かれており、複数ターンの会話から商業的な意図を検知することから広告クリエイティブの生成までを含む。Geminiは今秋、月間アクティブユーザー1 billion 人を超えた。"
               },
               {
                 "t": "p",
-                "x": "Search Journey Awarenessを使えば、キャンペーンが相談に向けて最適化を続けながら、インポートした売上を入札に活かせる。AI Maxを使うものを含むSearchキャンペーンと、Performance MaxのSearchインベントリが対象で、この方法で使う二次コンバージョンには最低件数の要件がない。「Other」に分類されたアクションは対象外となる。"
-              },
-              {
-                "t": "p",
-                "x": "価値ベースの入札について、Marvinは十分な実績が蓄積されるまでMaximize ConversionsまたはTarget CPAを続けるよう勧めている。「Smart Biddingは渡されたコンバージョン値を事実として扱い、予測スコアが実際の収益を反映しているかどうかを検証できない」"
+                "x": "Googleはコメントを控え、Philipp Schindlerの決算説明会での発言を示した。「お伝えしてきたとおり、適切な時期に計画を共有するが、ここで何かを急いでいるわけではない」。OpenAIのCFO、Sarah Friarは、ChatGPTの広告が年換算で$3 billion 規模に達したと述べた。ADWEEKは2025年12月、GoogleがGeminiアプリに2026年に広告を導入する計画を広告主に伝えたと報じている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Smart Bidding\n每月10笔成交即可学习",
-          "body": "Google的Ginny Marvin称小账户可用成交作Smart Bidding次要转化。",
-          "mini_headline": "Smart Bidding可从10笔成交学习",
+          "headline": "Google招聘信息透露\nGemini应用将加入广告",
+          "body": "DeepMind招聘GeminiApp Monetization总监，打造聊天机器人广告。",
+          "mini_headline": "Google招人打造Gemini广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
               },
               {
                 "t": "p",
-                "x": "据Google Ads Liaison Ginny Marvin介绍，即使企业每月只成交10笔，Google Ads也能利用成交数据为Smart Bidding提供参考。广告系列可以针对更早的环节（例如已预约的咨询）出价，同时将这些销售作为次要转化进行跟踪。Marvin在12月2日一期的Ads Decoded中分享了这一示例。"
+                "x": "Google DeepMind正在招聘一名能把广告放进其AI聊天机器人的工程总监。一则“Director, Engineering, GeminiApp Monetization”职位描述称，该职位“将广告系统工程与开创性的对话式AI产品整合相结合，把广告带到Gemini应用中”。"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
               },
               {
                 "t": "p",
-                "x": "Google通常建议，针对出价所对应的操作，账户在过去30天内至少应有15次转化，理想情况下发生在广告点击后七天内。在Marvin的示例中，企业每月成交10笔，完成一笔销售需要45天，因此预约咨询可能是更好的主要目标。她提醒不要在同一广告系列中同时将表单提交和预约咨询设为主要转化。"
+                "x": "该人选将制定多年期技术战略并组建团队。职位描述勾勒的是一套为聊天机器人打造、而非从Search（搜索）移植而来的广告系统，涵盖从在多轮对话中识别商业意图到生成广告创意的各个环节。Gemini今年秋天的月活跃用户数已超过1 billion 大关。"
               },
               {
                 "t": "p",
-                "x": "借助Search Journey Awareness，广告系列在针对咨询进行优化的同时，可以利用导入的销售数据为出价提供参考。该功能适用于Search广告系列（包括使用AI Max的广告系列）以及Performance Max中的Search库存，以这种方式使用的次要转化没有最低数量要求。归入“Other”类别的操作不在此列。"
-              },
-              {
-                "t": "p",
-                "x": "关于基于价值的出价，Marvin建议在积累足够历史数据之前继续使用Maximize Conversions或Target CPA：“Smart Bidding将传入的转化价值视为真实情况，无法核实预测分数是否反映真实收入。”"
+                "x": "Google拒绝置评，并援引Philipp Schindler在财报会上的发言：“正如我们所说，我们会在合适的时机分享任何计划，但我们在这件事上并不急于求成。”OpenAI CFO Sarah Friar表示，ChatGPT广告的年化收入已达到$3 billion 规模。ADWEEK曾于2025年12月报道，Google已告知广告主计划在2026年将广告引入Gemini应用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Smart Bidding puede aprender de\n10 ventas cerradas al mes",
-          "body": "Para Ginny Marvin (Google), cuentas pequeñas pueden usar ventas cerradas en Smart Bidding como conversión secundaria.",
-          "mini_headline": "Smart Bidding aprende de 10 ventas",
+          "headline": "Una oferta de empleo de Google\nprevé anuncios en la app Gemini",
+          "body": "Una oferta de DeepMind para dirigir GeminiApp Monetization describe un sistema de anuncios para el chatbot Gemini.",
+          "mini_headline": "Google contrata para crear anuncios en Gemini",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
               },
               {
                 "t": "p",
-                "x": "Google Ads puede usar las ventas cerradas para orientar Smart Bidding incluso cuando una empresa cierra solo 10 ventas al mes, según Ginny Marvin, Google Ads Liaison. La campaña puede pujar por un paso anterior, como una consulta agendada, mientras registra esas ventas como conversiones secundarias. Marvin compartió el ejemplo en la edición del 2 de diciembre de Ads Decoded."
+                "x": "Google DeepMind busca un director de ingeniería capaz de incorporar anuncios en su chatbot de AI. Una oferta para el puesto Director, Engineering, GeminiApp Monetization indica que el cargo “combina la ingeniería de sistemas de anuncios con una integración pionera de productos de AI conversacional para llevar la publicidad a la app Gemini”."
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
               },
               {
                 "t": "p",
-                "x": "Google suele recomendar al menos 15 conversiones en toda la cuenta en los últimos 30 días para la acción por la que se puja, idealmente dentro de los siete días posteriores al clic en el anuncio. En el ejemplo de Marvin, la empresa cierra 10 ventas al mes y tarda 45 días en concretar una venta, por lo que las consultas agendadas pueden ser un mejor objetivo principal. Marvin advirtió que no conviene marcar como principales tanto los envíos de formularios como las consultas agendadas en la misma campaña."
+                "x": "La persona contratada definirá la estrategia técnica plurianual y formará el equipo. La oferta describe un sistema de anuncios creado para un chatbot y no adaptado de Search, desde detectar la intención comercial a lo largo de una conversación de varios turnos hasta generar la creatividad del anuncio. Gemini superó este otoño los mil millones (1 billion) de usuarios activos mensuales."
               },
               {
                 "t": "p",
-                "x": "Search Journey Awareness puede usar ventas importadas para orientar las pujas mientras una campaña optimiza para consultas. Se aplica a las campañas de Search, incluidas las que usan AI Max, y al inventario de Search en Performance Max, sin volumen mínimo para las conversiones secundarias usadas de esta forma. Las acciones categorizadas como “Other” quedan excluidas."
-              },
-              {
-                "t": "p",
-                "x": "Sobre las pujas basadas en el valor, Marvin recomienda mantener Maximize Conversions o Target CPA hasta contar con historial suficiente: “Smart Bidding trata los valores de conversión transmitidos como la verdad y no puede verificar si una puntuación predictiva refleja ingresos reales”."
+                "x": "Google declinó hacer comentarios y remitió a las declaraciones de Philipp Schindler en la presentación de resultados: “En el momento adecuado compartiremos cualquier plan, como hemos dicho, pero no estamos apresurando nada”. Sarah Friar, CFO de OpenAI, dijo que los anuncios de ChatGPT alcanzaron una tasa anualizada de ingresos de $3 billion (tres mil millones de dólares). ADWEEK informó en diciembre de 2025 que Google había comunicado a los anunciantes su plan de llevar anuncios a la app Gemini en 2026."
               }
             ]
           }
@@ -797,121 +961,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Smart Bidding은\n월 10건 성사로도 학습",
-          "body": "Google은 작은 계정도 Smart Bidding에 성사 거래를 반영할 수 있다.",
-          "mini_headline": "Smart Bidding, 성사 10건으로 학습",
+          "headline": "Google 채용 공고\nGemini 앱 광고 시사",
+          "body": "DeepMind가 GeminiApp Monetization 디렉터를 뽑는다.",
+          "mini_headline": "Google, Gemini 광고 인재 채용",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
               },
               {
                 "t": "p",
-                "x": "Google Ads Liaison인 Ginny Marvin에 따르면, Google Ads는 한 달에 성사되는 거래가 10건뿐인 비즈니스에서도 성사 거래를 Smart Bidding에 활용할 수 있다. 캠페인은 상담 예약 같은 앞 단계를 목표로 입찰하면서 이 매출을 보조 전환으로 추적하면 된다. Marvin은 12월 2일 자 Ads Decoded에서 이 사례를 소개했다."
+                "x": "Google DeepMind가 AI 챗봇에 광고를 넣을 엔지니어링 디렉터를 찾고 있다. 'Director, Engineering, GeminiApp Monetization' 채용 공고는 이 직무가 “광고 시스템 엔지니어링과 선구적인 대화형 AI 제품 통합을 결합해 Gemini 앱에 광고를 도입하는” 역할이라고 설명한다."
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
               },
               {
                 "t": "p",
-                "x": "Google은 보통 입찰 목표로 삼는 액션에 대해 지난 30일간 계정 전체에서 최소 15건의 전환을 권장하며, 가능하면 광고 클릭 후 일주일 안에 일어난 전환이 좋다고 본다. Marvin의 사례에서는 한 달에 10건을 성사시키고 판매까지 45일이 걸리므로, 상담 예약이 더 나은 기본 목표일 수 있다. 그는 같은 캠페인에서 양식 제출과 상담 예약을 모두 기본 전환으로 두지 말라고 당부했다."
+                "x": "채용된 인물은 여러 해에 걸친 기술 전략을 세우고 팀을 꾸리게 된다. 공고는 Search(검색)에서 가져다 고친 것이 아니라 챗봇을 위해 만든 광고 시스템을 그리는데, 여러 차례 이어지는 대화에서 상업적 의도를 감지하는 일부터 광고 크리에이티브를 생성하는 일까지 아우른다. Gemini는 올가을 월간 활성 사용자 1 billion 명을 넘어섰다."
               },
               {
                 "t": "p",
-                "x": "Search Journey Awareness를 쓰면 캠페인이 상담을 기준으로 최적화하는 동안에도 가져온 매출 데이터를 입찰에 반영할 수 있다. 이 기능은 AI Max를 쓰는 캠페인을 포함한 Search 캠페인과 Performance Max의 Search 인벤토리에 적용되며, 이렇게 쓰는 보조 전환에는 최소 물량 기준이 없다. “Other”로 분류된 액션은 제외된다."
-              },
-              {
-                "t": "p",
-                "x": "가치 기반 입찰에 대해 Marvin은 충분한 이력이 쌓일 때까지 Maximize Conversions나 Target CPA를 유지하라고 권한다. “Smart Bidding은 전달된 전환 가치를 사실로 받아들이며, 예측 점수가 실제 매출을 반영하는지는 검증할 수 없다.”"
+                "x": "Google은 논평을 거부하고 Philipp Schindler의 실적 발표 발언을 가리켰다. “말씀드린 대로 적절한 시점에 계획을 공유하겠지만, 서두르지는 않고 있습니다.” OpenAI CFO Sarah Friar는 ChatGPT 광고가 연환산 매출 $3 billion 규모에 이르렀다고 밝혔다. ADWEEK는 2025년 12월, Google이 2026년에 Gemini 앱에 광고를 도입할 계획이라고 광고주들에게 알렸다고 보도한 바 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Smart Biddingは\n月10件の成約でも学習",
-          "body": "GoogleのGinny Marvinは成約をSmart Biddingに活かせると述べた。",
-          "mini_headline": "Smart Bidding、10件の成約で学習",
+          "headline": "Googleの求人が示す\nGeminiアプリ内広告",
+          "body": "DeepMindがGeminiApp Monetizationのディレクターを募集中だ。",
+          "mini_headline": "Google、Gemini広告の人材募集",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
               },
               {
                 "t": "p",
-                "x": "Google Ads LiaisonのGinny Marvinによると、Google Adsは月に10件しか成約がない企業でも、成約データをSmart Biddingに活用できる。キャンペーンは相談予約など手前の段階に向けて入札しつつ、それらの売上を二次コンバージョンとして計測できる。Marvinは12月2日号のAds Decodedでこの例を紹介した。"
+                "x": "Google DeepMindは、AIチャットボットに広告を組み込めるエンジニアリングディレクターを探している。「Director, Engineering, GeminiApp Monetization」の求人は、この職務が「広告システムのエンジニアリングと先駆的な対話型AI製品の統合を組み合わせ、Geminiアプリに広告をもたらす」ものだと説明している。"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
               },
               {
                 "t": "p",
-                "x": "Googleは通常、入札対象とするアクションについて、過去30日間にアカウント全体で15件以上のコンバージョンを推奨しており、理想は広告クリックから七日以内だ。Marvinの例では、企業は月に10件を成約し、販売までに45日かかるため、相談予約のほうが主要目標として適している可能性がある。同氏は、同じキャンペーンでフォーム送信と相談予約の両方を主要コンバージョンにしないよう注意を促した。"
+                "x": "採用される人物は複数年にわたる技術戦略を定め、チームを築く。求人では、Search(検索)から転用するのではなくチャットボット向けに作られた広告システムが描かれており、複数ターンの会話から商業的な意図を検知することから広告クリエイティブの生成までを含む。Geminiは今秋、月間アクティブユーザー1 billion 人を超えた。"
               },
               {
                 "t": "p",
-                "x": "Search Journey Awarenessを使えば、キャンペーンが相談に向けて最適化を続けながら、インポートした売上を入札に活かせる。AI Maxを使うものを含むSearchキャンペーンと、Performance MaxのSearchインベントリが対象で、この方法で使う二次コンバージョンには最低件数の要件がない。「Other」に分類されたアクションは対象外となる。"
-              },
-              {
-                "t": "p",
-                "x": "価値ベースの入札について、Marvinは十分な実績が蓄積されるまでMaximize ConversionsまたはTarget CPAを続けるよう勧めている。「Smart Biddingは渡されたコンバージョン値を事実として扱い、予測スコアが実際の収益を反映しているかどうかを検証できない」"
+                "x": "Googleはコメントを控え、Philipp Schindlerの決算説明会での発言を示した。「お伝えしてきたとおり、適切な時期に計画を共有するが、ここで何かを急いでいるわけではない」。OpenAIのCFO、Sarah Friarは、ChatGPTの広告が年換算で$3 billion 規模に達したと述べた。ADWEEKは2025年12月、GoogleがGeminiアプリに2026年に広告を導入する計画を広告主に伝えたと報じている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Smart Bidding\n每月10笔成交即可学习",
-          "body": "Google的Ginny Marvin称小账户可用成交作Smart Bidding次要转化。",
-          "mini_headline": "Smart Bidding可从10笔成交学习",
+          "headline": "Google招聘信息透露\nGemini应用将加入广告",
+          "body": "DeepMind招聘GeminiApp Monetization总监，打造聊天机器人广告。",
+          "mini_headline": "Google招人打造Gemini广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
               },
               {
                 "t": "p",
-                "x": "据Google Ads Liaison Ginny Marvin介绍，即使企业每月只成交10笔，Google Ads也能利用成交数据为Smart Bidding提供参考。广告系列可以针对更早的环节（例如已预约的咨询）出价，同时将这些销售作为次要转化进行跟踪。Marvin在12月2日一期的Ads Decoded中分享了这一示例。"
+                "x": "Google DeepMind正在招聘一名能把广告放进其AI聊天机器人的工程总监。一则“Director, Engineering, GeminiApp Monetization”职位描述称，该职位“将广告系统工程与开创性的对话式AI产品整合相结合，把广告带到Gemini应用中”。"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
               },
               {
                 "t": "p",
-                "x": "Google通常建议，针对出价所对应的操作，账户在过去30天内至少应有15次转化，理想情况下发生在广告点击后七天内。在Marvin的示例中，企业每月成交10笔，完成一笔销售需要45天，因此预约咨询可能是更好的主要目标。她提醒不要在同一广告系列中同时将表单提交和预约咨询设为主要转化。"
+                "x": "该人选将制定多年期技术战略并组建团队。职位描述勾勒的是一套为聊天机器人打造、而非从Search（搜索）移植而来的广告系统，涵盖从在多轮对话中识别商业意图到生成广告创意的各个环节。Gemini今年秋天的月活跃用户数已超过1 billion 大关。"
               },
               {
                 "t": "p",
-                "x": "借助Search Journey Awareness，广告系列在针对咨询进行优化的同时，可以利用导入的销售数据为出价提供参考。该功能适用于Search广告系列（包括使用AI Max的广告系列）以及Performance Max中的Search库存，以这种方式使用的次要转化没有最低数量要求。归入“Other”类别的操作不在此列。"
-              },
-              {
-                "t": "p",
-                "x": "关于基于价值的出价，Marvin建议在积累足够历史数据之前继续使用Maximize Conversions或Target CPA：“Smart Bidding将传入的转化价值视为真实情况，无法核实预测分数是否反映真实收入。”"
+                "x": "Google拒绝置评，并援引Philipp Schindler在财报会上的发言：“正如我们所说，我们会在合适的时机分享任何计划，但我们在这件事上并不急于求成。”OpenAI CFO Sarah Friar表示，ChatGPT广告的年化收入已达到$3 billion 规模。ADWEEK曾于2025年12月报道，Google已告知广告主计划在2026年将广告引入Gemini应用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Smart Bidding puede aprender de\n10 ventas cerradas al mes",
-          "body": "Para Ginny Marvin (Google), cuentas pequeñas pueden usar ventas cerradas en Smart Bidding como conversión secundaria.",
-          "mini_headline": "Smart Bidding aprende de 10 ventas",
+          "headline": "Una oferta de empleo de Google\nprevé anuncios en la app Gemini",
+          "body": "Una oferta de DeepMind para dirigir GeminiApp Monetization describe un sistema de anuncios para el chatbot Gemini.",
+          "mini_headline": "Google contrata para crear anuncios en Gemini",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png"
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
               },
               {
                 "t": "p",
-                "x": "Google Ads puede usar las ventas cerradas para orientar Smart Bidding incluso cuando una empresa cierra solo 10 ventas al mes, según Ginny Marvin, Google Ads Liaison. La campaña puede pujar por un paso anterior, como una consulta agendada, mientras registra esas ventas como conversiones secundarias. Marvin compartió el ejemplo en la edición del 2 de diciembre de Ads Decoded."
+                "x": "Google DeepMind busca un director de ingeniería capaz de incorporar anuncios en su chatbot de AI. Una oferta para el puesto Director, Engineering, GeminiApp Monetization indica que el cargo “combina la ingeniería de sistemas de anuncios con una integración pionera de productos de AI conversacional para llevar la publicidad a la app Gemini”."
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+              },
+              {
+                "t": "img",
+                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
               },
               {
                 "t": "p",
-                "x": "Google suele recomendar al menos 15 conversiones en toda la cuenta en los últimos 30 días para la acción por la que se puja, idealmente dentro de los siete días posteriores al clic en el anuncio. En el ejemplo de Marvin, la empresa cierra 10 ventas al mes y tarda 45 días en concretar una venta, por lo que las consultas agendadas pueden ser un mejor objetivo principal. Marvin advirtió que no conviene marcar como principales tanto los envíos de formularios como las consultas agendadas en la misma campaña."
+                "x": "La persona contratada definirá la estrategia técnica plurianual y formará el equipo. La oferta describe un sistema de anuncios creado para un chatbot y no adaptado de Search, desde detectar la intención comercial a lo largo de una conversación de varios turnos hasta generar la creatividad del anuncio. Gemini superó este otoño los mil millones (1 billion) de usuarios activos mensuales."
               },
               {
                 "t": "p",
-                "x": "Search Journey Awareness puede usar ventas importadas para orientar las pujas mientras una campaña optimiza para consultas. Se aplica a las campañas de Search, incluidas las que usan AI Max, y al inventario de Search en Performance Max, sin volumen mínimo para las conversiones secundarias usadas de esta forma. Las acciones categorizadas como “Other” quedan excluidas."
-              },
-              {
-                "t": "p",
-                "x": "Sobre las pujas basadas en el valor, Marvin recomienda mantener Maximize Conversions o Target CPA hasta contar con historial suficiente: “Smart Bidding trata los valores de conversión transmitidos como la verdad y no puede verificar si una puntuación predictiva refleja ingresos reales”."
+                "x": "Google declinó hacer comentarios y remitió a las declaraciones de Philipp Schindler en la presentación de resultados: “En el momento adecuado compartiremos cualquier plan, como hemos dicho, pero no estamos apresurando nada”. Sarah Friar, CFO de OpenAI, dijo que los anuncios de ChatGPT alcanzaron una tasa anualizada de ingresos de $3 billion (tres mil millones de dólares). ADWEEK informó en diciembre de 2025 que Google había comunicado a los anunciantes su plan de llevar anuncios a la app Gemini en 2026."
               }
             ]
           }
@@ -919,15 +1099,15 @@
       }
     },
     {
-      "id": "dentsu-gdo-chatgpt-golf-app",
+      "id": "chatgpt-ads-ga4-link",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Dentsu, 티타임 찾는\nChatGPT 앱 개발",
-      "body": "Dentsu가 Golf Digest Online용 ChatGPT 앱을 만들었다.",
-      "mini_headline": "Dentsu의 골프 ChatGPT 앱",
+      "headline": "GA4 연동하면 매출도\nChatGPT Ads로",
+      "body": "GA4를 OpenAI Ads Manager에 연결하면 구매 매출 집계가 공유된다.",
+      "mini_headline": "GA4 데이터, ChatGPT Ads로",
       "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/dentsus-first-chatgpt-plugin-for-a-client-is-a-golf-course-finder/",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -935,155 +1115,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-            "cap": "Dentsu가 고객사용으로 처음 만든 ChatGPT 플러그인은 Golf Digest Online 티타임을 찾아 주고 예약은 GDO에서 받는다"
+            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
           },
           {
             "t": "p",
-            "x": "dentsu 그룹에 속한 도쿄에 있는(Tokyo-based) 두 회사 Dentsu Digital과 Dentsu Soken은 2026년 12월 1일, Golf Digest Online(GDO)의 골프장을 검색하고 비교할 수 있는 ChatGPT 앱을 만들었다고 밝혔다. 이용자가 평소 대화하듯 날짜와 시간, 지역을 말하면 ChatGPT가 GDO의 골프장 검색 API에 연결된 MCP 서버로 GDO의 검색 도구를 호출한다."
+            "x": "OpenAI 도움말 페이지에 따르면 베타 중인 ChatGPT Ads에서는 광고주가 Google Analytics 4(GA4) 속성을 Ads Manager에 연결해 두 도구의 어트리뷰션 결과를 비교할 수 있다. OpenAI는 읽기 전용 권한으로 구매 매출이 담긴 집계 보고서를 가져온다. 이 보고서에는 OpenAI 광고에 귀속된 트래픽뿐 아니라 해당 속성의 모든 소스별 트래픽이 나온다."
           },
           {
             "t": "p",
-            "x": "빈 시간대가 있는 골프장은 코스 정보와 가격, 평점, 특징을 담은 카드로 뜨고 지도 보기도 함께 나온다. 골프장을 고르면 GDO 예약 페이지가 열린다. 예약은 ChatGPT 안에서 하지 않는다. ChatGPT는 검색과 비교를 맡는다."
+            "x": "“OpenAI는 선택한 GA4 속성에서 날짜, 이벤트 이름과 수, 소스/매체, 캠페인 이름, 주요 이벤트 수, 구매 매출을 포함한 집계 보고서를 가져온다. 최초 가져오기는 속성의 시간대를 기준으로 모든 트래픽 소스에 걸쳐 직전 완료된 30일을 대상으로 한다.”"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+            "cap": "OpenAI GA4 연결 가이드 스크린숏, 2026년 12월. 강조 표시는 Search Engine Journal이 넣었다."
           },
           {
             "t": "p",
-            "x": "Dentsu Digital은 기획과 대화 경험 설계를, Dentsu Soken은 시스템 아키텍처와 앱 개발, 데이터 연동, 보안, 클라우드 인프라를 맡았다. 보도자료는 이 도구를 플러그인 안의 앱이라고 부르는데, 플러그인은 앱을 묶어 제공하는 OpenAI의 패키지 용어다. 출시일이나 이용·예약 수치는 밝히지 않았다."
+            "x": "데이터는 이후 매일 갱신되고, GA4 연결은 광고주 계정 하나당 속성 하나로 한 개만 둘 수 있다. 연결하면 OpenAI는 자사 Advertising Terms에 따라 데이터를 수집·사용할 권리를 얻고, 이 데이터는 “어트리뷰션 비교와, 해당되는 경우 캠페인 최적화에” 쓰인다. 가져온 합계는 “캠페인 전환 수나 ROAS가 아니다.” 어카운트 매니저를 거쳐 이용할 수 있고, 연결을 끊으면 새 가져오기는 멈추지만 이미 가져온 보고서는 남는다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Dentsu builds a ChatGPT app\nfor finding golf tee times",
-          "body": "Dentsu built a ChatGPT app for Golf Digest Online that compares tee times and prices, then hands users to GDO to book.",
-          "mini_headline": "Dentsu's golf ChatGPT app",
+          "headline": "Linking GA4 to ChatGPT Ads\nshares aggregate revenue data",
+          "body": "Connecting GA4 to OpenAI's Ads Manager shares aggregate reports, including purchase revenue, across traffic sources.",
+          "mini_headline": "GA4 data flows to ChatGPT Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-                "cap": "Dentsu's first ChatGPT plugin for a client finds Golf Digest Online tee times, booking stays on GDO"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital and Dentsu Soken, two Tokyo-based companies in the dentsu group, said on December 1, 2026 that they built a ChatGPT app that lets people search and compare golf courses from Golf Digest Online (GDO). Users name a date, time and area in ordinary conversation; ChatGPT calls GDO's search tool through an MCP server connected to GDO's course search API."
+                "x": "ChatGPT Ads allows advertisers to connect a Google Analytics 4 (GA4) property to Ads Manager in a beta so that they can compare attribution results from both tools, per an OpenAI help page. OpenAI gets read-only access and imports aggregate reports that include purchase revenue and show the property’s traffic across sources, not just traffic attributed to OpenAI ads."
               },
               {
                 "t": "p",
-                "x": "Courses with open slots appear as cards showing course details, price, rating and features, plus a map view. Selecting a course opens GDO's reservation page: the booking itself never happens inside ChatGPT, which handles the search and the comparison."
+                "x": "“OpenAI imports aggregate reports from your selected GA4 property, including dates, event names and counts, source/medium, campaign names, key-event counts and purchase revenue. The initial import covers the previous 30 completed days across traffic sources, using your property’s time zone.”"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+                "cap": "Screenshot from OpenAI’s GA4 connection guide, December 2026. Highlights added by Search Engine Journal."
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital handled planning and the design of the conversation experience; Dentsu Soken handled system architecture, app development, data integration, security and cloud infrastructure. The release calls the tool an app inside a plugin, OpenAI's package term for bundling apps. Launch date, usage and booking figures were not disclosed."
+                "x": "Data then updates daily; each advertiser account can have one GA4 connection with one property. Connecting grants OpenAI the right to collect and use the data under its Advertising Terms, used “for attribution comparisons and, where eligible, campaign optimization.” The imported totals “aren’t campaign conversion counts or ROAS.” Access is via account managers; disconnecting stops new imports, but previously imported reports are kept."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Dentsu, 티타임 찾는\nChatGPT 앱 개발",
-          "body": "Dentsu가 Golf Digest Online용 ChatGPT 앱을 만들었다.",
-          "mini_headline": "Dentsu의 골프 ChatGPT 앱",
+          "headline": "GA4 연동하면 매출도\nChatGPT Ads로",
+          "body": "GA4를 OpenAI Ads Manager에 연결하면 구매 매출 집계가 공유된다.",
+          "mini_headline": "GA4 데이터, ChatGPT Ads로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-                "cap": "Dentsu가 고객사용으로 처음 만든 ChatGPT 플러그인은 Golf Digest Online 티타임을 찾아 주고 예약은 GDO에서 받는다"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
               },
               {
                 "t": "p",
-                "x": "dentsu 그룹에 속한 도쿄에 있는(Tokyo-based) 두 회사 Dentsu Digital과 Dentsu Soken은 2026년 12월 1일, Golf Digest Online(GDO)의 골프장을 검색하고 비교할 수 있는 ChatGPT 앱을 만들었다고 밝혔다. 이용자가 평소 대화하듯 날짜와 시간, 지역을 말하면 ChatGPT가 GDO의 골프장 검색 API에 연결된 MCP 서버로 GDO의 검색 도구를 호출한다."
+                "x": "OpenAI 도움말 페이지에 따르면 베타 중인 ChatGPT Ads에서는 광고주가 Google Analytics 4(GA4) 속성을 Ads Manager에 연결해 두 도구의 어트리뷰션 결과를 비교할 수 있다. OpenAI는 읽기 전용 권한으로 구매 매출이 담긴 집계 보고서를 가져온다. 이 보고서에는 OpenAI 광고에 귀속된 트래픽뿐 아니라 해당 속성의 모든 소스별 트래픽이 나온다."
               },
               {
                 "t": "p",
-                "x": "빈 시간대가 있는 골프장은 코스 정보와 가격, 평점, 특징을 담은 카드로 뜨고 지도 보기도 함께 나온다. 골프장을 고르면 GDO 예약 페이지가 열린다. 예약은 ChatGPT 안에서 하지 않는다. ChatGPT는 검색과 비교를 맡는다."
+                "x": "“OpenAI는 선택한 GA4 속성에서 날짜, 이벤트 이름과 수, 소스/매체, 캠페인 이름, 주요 이벤트 수, 구매 매출을 포함한 집계 보고서를 가져온다. 최초 가져오기는 속성의 시간대를 기준으로 모든 트래픽 소스에 걸쳐 직전 완료된 30일을 대상으로 한다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+                "cap": "OpenAI GA4 연결 가이드 스크린숏, 2026년 12월. 강조 표시는 Search Engine Journal이 넣었다."
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital은 기획과 대화 경험 설계를, Dentsu Soken은 시스템 아키텍처와 앱 개발, 데이터 연동, 보안, 클라우드 인프라를 맡았다. 보도자료는 이 도구를 플러그인 안의 앱이라고 부르는데, 플러그인은 앱을 묶어 제공하는 OpenAI의 패키지 용어다. 출시일이나 이용·예약 수치는 밝히지 않았다."
+                "x": "데이터는 이후 매일 갱신되고, GA4 연결은 광고주 계정 하나당 속성 하나로 한 개만 둘 수 있다. 연결하면 OpenAI는 자사 Advertising Terms에 따라 데이터를 수집·사용할 권리를 얻고, 이 데이터는 “어트리뷰션 비교와, 해당되는 경우 캠페인 최적화에” 쓰인다. 가져온 합계는 “캠페인 전환 수나 ROAS가 아니다.” 어카운트 매니저를 거쳐 이용할 수 있고, 연결을 끊으면 새 가져오기는 멈추지만 이미 가져온 보고서는 남는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Dentsuがティータイムを\n探すChatGPTアプリ",
-          "body": "DentsuはGolf Digest Online向けにChatGPTアプリを開発した。",
-          "mini_headline": "DentsuのゴルフChatGPTアプリ",
+          "headline": "GA4連携で集計売上が\nChatGPT Adsへ",
+          "body": "GA4をOpenAI Ads Managerに連携すると購入収益を含む集計が共有される。",
+          "mini_headline": "GA4データがChatGPT Adsへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-                "cap": "Dentsuが顧客向けに初めて手がけたChatGPTプラグインはGolf Digest Onlineのティータイムを探し、予約はGDO上で行う"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
               },
               {
                 "t": "p",
-                "x": "dentsuグループに属する東京拠点（Tokyo-based）の二社、Dentsu DigitalとDentsu Sokenは2026年12月1日、Golf Digest Online（GDO）のゴルフ場を検索・比較できるChatGPTアプリを開発したと発表した。利用者が普段の会話で日付、時間、エリアを伝えると、ChatGPTはGDOのコース検索APIに接続されたMCPサーバーを通じてGDOの検索ツールを呼び出す。"
+                "x": "OpenAIのヘルプページによると、ChatGPT Adsでは広告主がベータ版としてGoogle Analytics 4(GA4)プロパティをAds Managerに接続し、両ツールのアトリビューション結果を比較できる。OpenAIは読み取り専用のアクセス権を得て、購入収益を含む集計レポートを取り込む。このレポートはOpenAI広告に帰属するトラフィックだけでなく、プロパティの全ソースにわたるトラフィックを示す。"
               },
               {
                 "t": "p",
-                "x": "空き枠のあるゴルフ場は、コース詳細、料金、評価、特徴を示すカードで表示され、地図ビューも用意される。ゴルフ場を選ぶとGDOの予約ページが開く。予約自体がChatGPT内で行われることはなく、ChatGPTが担うのは検索と比較だ。"
+                "x": "「OpenAIは、選択したGA4プロパティから、日付、イベント名と件数、参照元/メディア、キャンペーン名、キーイベント数、購入収益を含む集計レポートを取り込む。初回の取り込みは、プロパティのタイムゾーンに基づき、全トラフィックソースを対象に直近の完了した30日間をカバーする」"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+                "cap": "OpenAIのGA4接続ガイドのスクリーンショット、2026年12月。ハイライトはSearch Engine Journalが追加。"
               },
               {
                 "t": "p",
-                "x": "Dentsu Digitalは企画と会話体験の設計を、Dentsu Sokenはシステムアーキテクチャ、アプリ開発、データ連携、セキュリティ、クラウド基盤を担当した。リリースはこのツールを、アプリを束ねるためのOpenAIのパッケージ用語であるプラグイン内のアプリと呼んでいる。提供開始日、利用状況、予約数は公表されていない。"
+                "x": "その後データは毎日更新され、各広告主アカウントが持てるGA4接続は一つ、プロパティも一つだ。接続すると、OpenAIは同社のAdvertising Termsに基づきデータを収集・利用する権利を得て、そのデータは「アトリビューションの比較と、対象となる場合はキャンペーンの最適化に」使われる。取り込まれた合計値は「キャンペーンのコンバージョン数やROASではない」。アクセスはアカウントマネージャー経由で、接続を解除すると新たな取り込みは止まるが、取り込み済みのレポートは保持される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Dentsu打造查询高尔夫\n开球时间的ChatGPT应用",
-          "body": "Dentsu为Golf Digest Online打造ChatGPT应用，预订转至GDO。",
-          "mini_headline": "Dentsu的高尔夫ChatGPT应用",
+          "headline": "连接GA4后，收入汇总\n共享给ChatGPT Ads",
+          "body": "把GA4连接到OpenAI的Ads Manager后，将共享含购买收入的跨来源汇总报告。",
+          "mini_headline": "GA4数据流向ChatGPT Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-                "cap": "Dentsu首个为客户打造的ChatGPT插件可查找Golf Digest Online的开球时间，预订仍在GDO完成"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
               },
               {
                 "t": "p",
-                "x": "dentsu集团旗下两家总部位于东京（Tokyo-based）的公司Dentsu Digital与Dentsu Soken于2026年12月1日表示，他们打造了一款ChatGPT应用，让用户可以搜索并比较Golf Digest Online（GDO）上的高尔夫球场。用户以日常对话说出日期、时间和地区，ChatGPT便通过连接GDO球场搜索API的MCP服务器调用GDO的搜索工具。"
+                "x": "据OpenAI帮助页面介绍，ChatGPT Ads以测试版形式允许广告主将Google Analytics 4（GA4）媒体资源连接到Ads Manager，以便比较两款工具的归因结果。OpenAI获得只读权限，并导入包含购买收入的汇总报告，这些报告显示该媒体资源在所有来源的流量，而不仅仅是归因于OpenAI广告的流量。"
               },
               {
                 "t": "p",
-                "x": "有空余时段的球场会以卡片形式呈现，显示球场详情、价格、评分和特色，并附有地图视图。选择球场后会打开GDO的预订页面：预订本身从不在ChatGPT内完成，ChatGPT负责搜索和比较。"
+                "x": "“OpenAI会从你选定的GA4媒体资源导入汇总报告，包括日期、事件名称和计数、来源/媒介、广告系列名称、关键事件计数和购买收入。首次导入覆盖所有流量来源最近完整的30天，并采用该媒体资源的时区。”"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+                "cap": "OpenAI GA4连接指南截图，2026年12月。高亮由Search Engine Journal添加。"
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital负责策划和对话体验设计；Dentsu Soken负责系统架构、应用开发、数据集成、安全和云基础设施。新闻稿称该工具为插件中的应用，插件是OpenAI用于打包应用的术语。上线日期、使用量和预订数据均未披露。"
+                "x": "此后数据每日更新；每个广告主账户只能有一个GA4连接，对应一个媒体资源。连接即授予OpenAI依据其Advertising Terms收集和使用这些数据的权利，数据“用于归因比较，并在符合条件时用于广告系列优化”。导入的总数“并非广告系列转化次数或ROAS”。需通过客户经理开通；断开连接后将停止新的导入，但此前导入的报告会被保留。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Dentsu crea una app de ChatGPT\npara buscar horarios de golf",
-          "body": "Dentsu creó una app de ChatGPT para Golf Digest Online que compara horarios y precios y deriva a GDO para reservar.",
-          "mini_headline": "La app de golf de Dentsu en ChatGPT",
+          "headline": "Vincular GA4 a ChatGPT Ads\ncomparte ingresos agregados",
+          "body": "Conectar GA4 al Ads Manager de OpenAI comparte informes agregados con ingresos por compras de todas las fuentes.",
+          "mini_headline": "Datos de GA4 fluyen a ChatGPT Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-                "cap": "El primer plugin de ChatGPT de Dentsu para un cliente busca horarios de salida en Golf Digest Online; la reserva se hace en GDO"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital y Dentsu Soken, dos empresas del grupo dentsu con sede en Tokio (Tokyo-based), anunciaron el 1 de diciembre de 2026 que crearon una app de ChatGPT que permite buscar y comparar campos de golf de Golf Digest Online (GDO). Los usuarios indican una fecha, una hora y una zona en una conversación normal; ChatGPT llama a la herramienta de búsqueda de GDO a través de un servidor MCP conectado a la API de búsqueda de campos de GDO."
+                "x": "ChatGPT Ads permite a los anunciantes conectar una propiedad de Google Analytics 4 (GA4) a Ads Manager en versión beta para comparar los resultados de atribución de ambas herramientas, según una página de ayuda de OpenAI. OpenAI obtiene acceso de solo lectura e importa informes agregados que incluyen los ingresos por compras y muestran el tráfico de la propiedad en todas las fuentes, no solo el tráfico atribuido a los anuncios de OpenAI."
               },
               {
                 "t": "p",
-                "x": "Los campos con horarios libres aparecen como tarjetas con los detalles del campo, el precio, la valoración y las características, además de una vista de mapa. Al seleccionar un campo se abre la página de reservas de GDO: la reserva nunca se realiza dentro de ChatGPT, que se encarga de la búsqueda y la comparación."
+                "x": "“OpenAI importa informes agregados de la propiedad de GA4 que selecciones, incluidos fechas, nombres y recuentos de eventos, fuente/medio, nombres de campañas, recuentos de eventos clave e ingresos por compras. La importación inicial abarca los 30 días completos anteriores en todas las fuentes de tráfico, según la zona horaria de tu propiedad.”"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+                "cap": "Captura de pantalla de la guía de conexión de GA4 de OpenAI, diciembre de 2026. Resaltados añadidos por Search Engine Journal."
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital se encargó de la planificación y del diseño de la experiencia conversacional; Dentsu Soken, de la arquitectura del sistema, el desarrollo de la app, la integración de datos, la seguridad y la infraestructura en la nube. El comunicado llama a la herramienta una app dentro de un plugin, el término de OpenAI para los paquetes que agrupan apps. No se divulgaron la fecha de lanzamiento ni las cifras de uso y reservas."
+                "x": "Después, los datos se actualizan a diario; cada cuenta de anunciante puede tener una conexión de GA4 con una propiedad. Al conectarla, OpenAI obtiene el derecho a recopilar y usar los datos según sus Advertising Terms, que se usan “para comparaciones de atribución y, cuando corresponda, para la optimización de campañas”. Los totales importados “no son recuentos de conversiones de campaña ni ROAS”. El acceso se gestiona a través de los gestores de cuenta; al desconectar se detienen las nuevas importaciones, pero se conservan los informes importados anteriormente."
               }
             ]
           }
@@ -1091,109 +1295,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Dentsu, 티타임 찾는\nChatGPT 앱 개발",
-          "body": "Dentsu가 Golf Digest Online용 ChatGPT 앱을 만들었다.",
-          "mini_headline": "Dentsu의 골프 ChatGPT 앱",
+          "headline": "GA4 연동하면 매출도\nChatGPT Ads로",
+          "body": "GA4를 OpenAI Ads Manager에 연결하면 구매 매출 집계가 공유된다.",
+          "mini_headline": "GA4 데이터, ChatGPT Ads로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-                "cap": "Dentsu가 고객사를 위해 처음 만든 ChatGPT 플러그인은 Golf Digest Online 티타임을 찾아 주고, 예약은 GDO에서 이뤄진다"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
               },
               {
                 "t": "p",
-                "x": "dentsu 그룹에 속한 도쿄 기반(Tokyo-based) 두 회사 Dentsu Digital과 Dentsu Soken은 2026년 12월 1일, Golf Digest Online(GDO)의 골프장을 검색하고 비교할 수 있는 ChatGPT 앱을 만들었다고 밝혔다. 이용자가 평소 대화하듯 날짜와 시간, 지역을 말하면 ChatGPT가 GDO의 골프장 검색 API에 연결된 MCP 서버를 통해 GDO의 검색 도구를 호출한다."
+                "x": "OpenAI 도움말 페이지에 따르면 ChatGPT Ads는 베타로 광고주가 Google Analytics 4(GA4) 속성을 Ads Manager에 연결해 두 도구의 어트리뷰션 결과를 비교할 수 있게 한다. OpenAI는 읽기 전용 권한을 얻어 구매 매출을 포함한 집계 보고서를 가져오는데, 이 보고서는 OpenAI 광고에 귀속된 트래픽만이 아니라 해당 속성의 모든 소스별 트래픽을 보여 준다."
               },
               {
                 "t": "p",
-                "x": "빈 시간대가 있는 골프장은 코스 정보와 가격, 평점, 특징을 담은 카드로 표시되고 지도 보기도 함께 나온다. 골프장을 고르면 GDO 예약 페이지가 열린다. 예약 자체는 ChatGPT 안에서 이뤄지지 않으며, ChatGPT는 검색과 비교를 맡는다."
+                "x": "“OpenAI는 선택한 GA4 속성에서 날짜, 이벤트 이름과 수, 소스/매체, 캠페인 이름, 주요 이벤트 수, 구매 매출을 포함한 집계 보고서를 가져온다. 최초 가져오기는 속성의 시간대를 기준으로 모든 트래픽 소스에 걸쳐 직전 완료된 30일을 대상으로 한다.”"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+                "cap": "OpenAI GA4 연결 가이드 스크린숏, 2026년 12월. 강조 표시는 Search Engine Journal이 추가했다."
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital은 기획과 대화 경험 설계를, Dentsu Soken은 시스템 아키텍처와 앱 개발, 데이터 연동, 보안, 클라우드 인프라를 맡았다. 보도자료는 이 도구를 플러그인 안의 앱이라고 부르는데, 플러그인은 앱을 묶어 제공하는 OpenAI의 패키지 용어다. 출시일과 이용 및 예약 수치는 공개하지 않았다."
+                "x": "이후 데이터는 매일 갱신되며, 광고주 계정 하나당 속성 하나로 GA4 연결 하나만 둘 수 있다. 연결하면 OpenAI는 자사 Advertising Terms에 따라 데이터를 수집·사용할 권리를 얻고, 이 데이터는 “어트리뷰션 비교와, 해당되는 경우 캠페인 최적화에” 쓰인다. 가져온 합계는 “캠페인 전환 수나 ROAS가 아니다.” 이용은 어카운트 매니저를 통해 가능하며, 연결을 끊으면 새 가져오기는 멈추지만 이전에 가져온 보고서는 보관된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Dentsuがティータイムを\n探すChatGPTアプリ",
-          "body": "DentsuはGolf Digest Online向けにChatGPTアプリを開発した。",
-          "mini_headline": "DentsuのゴルフChatGPTアプリ",
+          "headline": "GA4連携で集計売上が\nChatGPT Adsへ",
+          "body": "GA4をOpenAI Ads Managerに連携すると購入収益を含む集計が共有される。",
+          "mini_headline": "GA4データがChatGPT Adsへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-                "cap": "Dentsuが顧客向けに初めて手がけたChatGPTプラグインはGolf Digest Onlineのティータイムを探し、予約はGDO上で行う"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
               },
               {
                 "t": "p",
-                "x": "dentsuグループに属する東京拠点（Tokyo-based）の二社、Dentsu DigitalとDentsu Sokenは2026年12月1日、Golf Digest Online（GDO）のゴルフ場を検索・比較できるChatGPTアプリを開発したと発表した。利用者が普段の会話で日付、時間、エリアを伝えると、ChatGPTはGDOのコース検索APIに接続されたMCPサーバーを通じてGDOの検索ツールを呼び出す。"
+                "x": "OpenAIのヘルプページによると、ChatGPT Adsでは広告主がベータ版としてGoogle Analytics 4(GA4)プロパティをAds Managerに接続し、両ツールのアトリビューション結果を比較できる。OpenAIは読み取り専用のアクセス権を得て、購入収益を含む集計レポートを取り込む。このレポートはOpenAI広告に帰属するトラフィックだけでなく、プロパティの全ソースにわたるトラフィックを示す。"
               },
               {
                 "t": "p",
-                "x": "空き枠のあるゴルフ場は、コース詳細、料金、評価、特徴を示すカードで表示され、地図ビューも用意される。ゴルフ場を選ぶとGDOの予約ページが開く。予約自体がChatGPT内で行われることはなく、ChatGPTが担うのは検索と比較だ。"
+                "x": "「OpenAIは、選択したGA4プロパティから、日付、イベント名と件数、参照元/メディア、キャンペーン名、キーイベント数、購入収益を含む集計レポートを取り込む。初回の取り込みは、プロパティのタイムゾーンに基づき、全トラフィックソースを対象に直近の完了した30日間をカバーする」"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+                "cap": "OpenAIのGA4接続ガイドのスクリーンショット、2026年12月。ハイライトはSearch Engine Journalが追加。"
               },
               {
                 "t": "p",
-                "x": "Dentsu Digitalは企画と会話体験の設計を、Dentsu Sokenはシステムアーキテクチャ、アプリ開発、データ連携、セキュリティ、クラウド基盤を担当した。リリースはこのツールを、アプリを束ねるためのOpenAIのパッケージ用語であるプラグイン内のアプリと呼んでいる。提供開始日、利用状況、予約数は公表されていない。"
+                "x": "その後データは毎日更新され、各広告主アカウントが持てるGA4接続は一つ、プロパティも一つだ。接続すると、OpenAIは同社のAdvertising Termsに基づきデータを収集・利用する権利を得て、そのデータは「アトリビューションの比較と、対象となる場合はキャンペーンの最適化に」使われる。取り込まれた合計値は「キャンペーンのコンバージョン数やROASではない」。アクセスはアカウントマネージャー経由で、接続を解除すると新たな取り込みは止まるが、取り込み済みのレポートは保持される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Dentsu打造查询高尔夫\n开球时间的ChatGPT应用",
-          "body": "Dentsu为Golf Digest Online打造ChatGPT应用，预订转至GDO。",
-          "mini_headline": "Dentsu的高尔夫ChatGPT应用",
+          "headline": "连接GA4后，收入汇总\n共享给ChatGPT Ads",
+          "body": "把GA4连接到OpenAI的Ads Manager后，将共享含购买收入的跨来源汇总报告。",
+          "mini_headline": "GA4数据流向ChatGPT Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-                "cap": "Dentsu首个为客户打造的ChatGPT插件可查找Golf Digest Online的开球时间，预订仍在GDO完成"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
               },
               {
                 "t": "p",
-                "x": "dentsu集团旗下两家总部位于东京（Tokyo-based）的公司Dentsu Digital与Dentsu Soken于2026年12月1日表示，他们打造了一款ChatGPT应用，让用户可以搜索并比较Golf Digest Online（GDO）上的高尔夫球场。用户以日常对话说出日期、时间和地区，ChatGPT便通过连接GDO球场搜索API的MCP服务器调用GDO的搜索工具。"
+                "x": "据OpenAI帮助页面介绍，ChatGPT Ads以测试版形式允许广告主将Google Analytics 4（GA4）媒体资源连接到Ads Manager，以便比较两款工具的归因结果。OpenAI获得只读权限，并导入包含购买收入的汇总报告，这些报告显示该媒体资源在所有来源的流量，而不仅仅是归因于OpenAI广告的流量。"
               },
               {
                 "t": "p",
-                "x": "有空余时段的球场会以卡片形式呈现，显示球场详情、价格、评分和特色，并附有地图视图。选择球场后会打开GDO的预订页面：预订本身从不在ChatGPT内完成，ChatGPT负责搜索和比较。"
+                "x": "“OpenAI会从你选定的GA4媒体资源导入汇总报告，包括日期、事件名称和计数、来源/媒介、广告系列名称、关键事件计数和购买收入。首次导入覆盖所有流量来源最近完整的30天，并采用该媒体资源的时区。”"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+                "cap": "OpenAI GA4连接指南截图，2026年12月。高亮由Search Engine Journal添加。"
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital负责策划和对话体验设计；Dentsu Soken负责系统架构、应用开发、数据集成、安全和云基础设施。新闻稿称该工具为插件中的应用，插件是OpenAI用于打包应用的术语。上线日期、使用量和预订数据均未披露。"
+                "x": "此后数据每日更新；每个广告主账户只能有一个GA4连接，对应一个媒体资源。连接即授予OpenAI依据其Advertising Terms收集和使用这些数据的权利，数据“用于归因比较，并在符合条件时用于广告系列优化”。导入的总数“并非广告系列转化次数或ROAS”。需通过客户经理开通；断开连接后将停止新的导入，但此前导入的报告会被保留。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Dentsu crea una app de ChatGPT\npara buscar horarios de golf",
-          "body": "Dentsu creó una app de ChatGPT para Golf Digest Online que compara horarios y precios y deriva a GDO para reservar.",
-          "mini_headline": "La app de golf de Dentsu en ChatGPT",
+          "headline": "Vincular GA4 a ChatGPT Ads\ncomparte ingresos agregados",
+          "body": "Conectar GA4 al Ads Manager de OpenAI comparte informes agregados con ingresos por compras de todas las fuentes.",
+          "mini_headline": "Datos de GA4 fluyen a ChatGPT Ads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dentsu-chatgpt-plugin-golf-digest-online-gdo-course-finder-rotary-phone-tee-box.jpg",
-                "cap": "El primer plugin de ChatGPT de Dentsu para un cliente busca horarios de salida en Golf Digest Online; la reserva se hace en GDO"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital y Dentsu Soken, dos empresas del grupo dentsu con sede en Tokio (Tokyo-based), anunciaron el 1 de diciembre de 2026 que crearon una app de ChatGPT que permite buscar y comparar campos de golf de Golf Digest Online (GDO). Los usuarios indican una fecha, una hora y una zona en una conversación normal; ChatGPT llama a la herramienta de búsqueda de GDO a través de un servidor MCP conectado a la API de búsqueda de campos de GDO."
+                "x": "ChatGPT Ads permite a los anunciantes conectar una propiedad de Google Analytics 4 (GA4) a Ads Manager en versión beta para comparar los resultados de atribución de ambas herramientas, según una página de ayuda de OpenAI. OpenAI obtiene acceso de solo lectura e importa informes agregados que incluyen los ingresos por compras y muestran el tráfico de la propiedad en todas las fuentes, no solo el tráfico atribuido a los anuncios de OpenAI."
               },
               {
                 "t": "p",
-                "x": "Los campos con horarios libres aparecen como tarjetas con los detalles del campo, el precio, la valoración y las características, además de una vista de mapa. Al seleccionar un campo se abre la página de reservas de GDO: la reserva nunca se realiza dentro de ChatGPT, que se encarga de la búsqueda y la comparación."
+                "x": "“OpenAI importa informes agregados de la propiedad de GA4 que selecciones, incluidos fechas, nombres y recuentos de eventos, fuente/medio, nombres de campañas, recuentos de eventos clave e ingresos por compras. La importación inicial abarca los 30 días completos anteriores en todas las fuentes de tráfico, según la zona horaria de tu propiedad.”"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+                "cap": "Captura de pantalla de la guía de conexión de GA4 de OpenAI, diciembre de 2026. Resaltados añadidos por Search Engine Journal."
               },
               {
                 "t": "p",
-                "x": "Dentsu Digital se encargó de la planificación y del diseño de la experiencia conversacional; Dentsu Soken, de la arquitectura del sistema, el desarrollo de la app, la integración de datos, la seguridad y la infraestructura en la nube. El comunicado llama a la herramienta una app dentro de un plugin, el término de OpenAI para los paquetes que agrupan apps. No se divulgaron la fecha de lanzamiento ni las cifras de uso y reservas."
+                "x": "Después, los datos se actualizan a diario; cada cuenta de anunciante puede tener una conexión de GA4 con una propiedad. Al conectarla, OpenAI obtiene el derecho a recopilar y usar los datos según sus Advertising Terms, que se usan “para comparaciones de atribución y, cuando corresponda, para la optimización de campañas”. Los totales importados “no son recuentos de conversiones de campaña ni ROAS”. El acceso se gestiona a través de los gestores de cuenta; al desconectar se detienen las nuevas importaciones, pero se conservan los informes importados anteriormente."
               }
             ]
           }
@@ -1201,15 +1421,15 @@
       }
     },
     {
-      "id": "retailer-ai-shopping-assistants-funnel",
-      "source_lang": "en",
+      "id": "kbrand-counterfeit-ai",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "유통사들, AI 비서 출시\n구매 퍼널 되찾기 나서",
-      "body": "챗봇에 내준 탐색을 되찾고 광고도 팔려고 유통사들이 자체 AI 쇼핑 비서를 만든다.",
-      "mini_headline": "유통사, 자체 AI 비서 구축",
+      "headline": "K브랜드 짝퉁 적발 최대\nAI 사칭엔 AI로 맞선다",
+      "body": "K브랜드 위조상품이 생성형 AI 광고까지 동원하자 브랜드들도 AI로 추적에 나섰다.",
+      "mini_headline": "K브랜드 짝퉁, AI로 맞선다",
       "tool": "Marketing",
-      "source": "Digiday",
-      "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261207000328",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1217,305 +1437,355 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-            "cap": "Ivy Liu"
+            "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+            "cap": "K브랜드 해외 온라인 위조상품 차단 건수"
           },
           {
             "t": "p",
-            "x": "Target, Sephora, Instacart 같은 유통사들은 지난 몇 달간 앱 안에서 쓰는 대화형 AI 쇼핑 비서를 잇달아 내놓았다. ChatGPT와 Gemini, AI Overviews가 검색과 쇼핑의 판을 바꿔 놓은 탓이다. Meta의 Muse와 OpenAI의 Dots는 쇼핑객 대신 거래까지 하는 개인 쇼핑 에이전트를 표방한다."
+            "x": "K뷰티·K푸드의 인기가 높아지면서 브랜드를 사칭한 판매사이트, 생성형 인공지능(AI)으로 만든 광고 영상까지 등장했다. 닥터멜락신은 자사를 사칭한 계정과 판매 웹사이트, AI 생성 광고 영상이 급증했다며 법적 대응을 예고했다."
+          },
+          {
+            "t": "img",
+            "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+            "cap": "닥터멜락신이 사칭 사이트와 SNS 계정, AI 생성 영상을 이용한 위조상품 광고에 주의를 당부한 영문 공지 〈자료 닥터멜락신〉"
           },
           {
             "t": "p",
-            "x": "Forrester Research의 수석 애널리스트 Emily Pfeiffer는 “구매 퍼널이 자사 소유 환경 밖으로 옮겨 가고 있다고 본다”고 말했다. IAB에 따르면 광고주의 78%가 AI 채팅 기반 탐색 탓에 탐색에서 구매로 이어지는 흐름을 잇기 어려워졌다고 답했다."
+            "x": "지식재산처에 따르면 올해 1~10월 해외 온라인 플랫폼에서 차단한 위조상품 판매 게시물은 25만6795건으로 전년 동기(17만5466건)보다 46.3% 늘었다. 뷰티 분야 차단 건수는 6만1606건으로 전체의 약 24%를 차지했다."
           },
           {
             "t": "p",
-            "x": "Target은 10월 Ask Target을 내놨다. CEO Michael Fiddelke는 이를 쓰는 사람의 구매율이 다른 쇼핑객의 두 배쯤 된다고 했다. Instacart에는 Clementine이, Walmart에는 Sparky가, Home Depot에는 Ask Magic Apron이, Lowe’s에는 Mylow가 있고, Amazon의 Rufus는 Alexa+와 합쳐져 Alexa for Shopping이 됐다."
+            "x": "동국제약은 AI로 센텔리안24 위조 의심 판매글을 찾아내고, 에이피알은 아마존·틱톡샵 등 10개국 27개 채널에서 AI로 의심 판매글을 찾아 신고한다. AI는 상품 사진과 문구를 공식 자료와 대조하고, 판매자가 계정을 바꿔도 연관 계정을 찾는다."
           },
           {
             "t": "p",
-            "x": "Sparky와 Alexa for Shopping은 챗봇 안에 광고를 넣었고 Instacart도 Clementine 안에서 스폰서 상품 테스트를 시작했다. 한 에이전시의 커머스 임원은 “그냥 [광고] 지면이 더 늘어난 것”이라고 말했다."
+            "x": "부스터스는 올해 상반기 침해 판매글 3132건을 삭제하고 17개국에서 판매 계정 1437개를 제재했다. 에이블씨엔씨는 11개 플랫폼에서 위조상품 판매글 5978건을 차단했고, 연세유업은 AI 도입 뒤 비공식 판매글 노출을 최대 60% 줄였다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Retailers launch AI assistants\nto reclaim the purchase funnel",
-          "body": "Retailers are building their own AI shopping assistants to reclaim discovery from chatbots and sell ad slots in them.",
-          "mini_headline": "Retailers build own AI assistants",
+        "ko": {
+          "headline": "K브랜드 짝퉁 적발 최대\nAI 사칭엔 AI로 맞선다",
+          "body": "K브랜드 위조상품이 생성형 AI 광고까지 동원하자 브랜드들도 AI로 추적에 나섰다.",
+          "mini_headline": "K브랜드 짝퉁, AI로 맞선다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-                "cap": "Ivy Liu"
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+                "cap": "K브랜드 해외 온라인 위조상품 차단 건수"
               },
               {
                 "t": "p",
-                "x": "Retailers like Target, Sephora and Instacart have spent the last few months launching in-app, conversational AI shopping assistants — now that ChatGPT, Gemini, AI Overviews have overhauled search and shopping. And Meta’s Muse and OpenAI’s Dots are being positioned as personal shopping agents capable of transacting on a shopper’s behalf."
+                "x": "K뷰티·K푸드의 인기가 높아지면서 브랜드를 사칭한 판매사이트, 생성형 인공지능(AI)으로 만든 광고 영상까지 등장했다. 닥터멜락신은 자사를 사칭한 계정과 판매 웹사이트, AI 생성 광고 영상이 급증했다며 법적 대응을 예고했다."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+                "cap": "닥터멜락신이 사칭 사이트와 SNS 계정, AI 생성 영상을 이용한 위조상품 광고에 주의를 당부한 영문 공지 〈자료 닥터멜락신〉"
               },
               {
                 "t": "p",
-                "x": "“We believe that the funnel is shifting outside of the owned environment,” said Emily Pfeiffer, principal analyst at Forrester Research. 78% of advertisers say AI chat-based discovery has upended their ability to connect the dots from discovery to purchase, according to the IAB."
+                "x": "지식재산처에 따르면 올해 1~10월 해외 온라인 플랫폼에서 차단한 위조상품 판매 게시물은 25만6795건으로 전년 동기(17만5466건)보다 46.3% 늘었다. 뷰티 분야 차단 건수는 6만1606건으로 전체의 약 24%를 차지했다."
               },
               {
                 "t": "p",
-                "x": "Target launched Ask Target in October; CEO Michael Fiddelke said people using it purchase at about twice the rate of other shoppers. Instacart has Clementine, Walmart Sparky, Home Depot Ask Magic Apron, Lowe’s Mylow, and Amazon’s Rufus has merged with Alexa+ into Alexa for Shopping."
+                "x": "동국제약은 AI로 센텔리안24 위조 의심 판매글을 찾아내고, 에이피알은 아마존·틱톡샵 등 10개국 27개 채널에서 AI로 의심 판매글을 찾아 신고한다. AI는 상품 사진과 문구를 공식 자료와 대조하고, 판매자가 계정을 바꿔도 연관 계정을 찾는다."
               },
               {
                 "t": "p",
-                "x": "Sparky and Alexa for Shopping have rolled out ads in the chatbots, and Instacart is beginning to test sponsored products inside Clementine. “It’s just more [ad] placements,” said one agency commerce exec."
+                "x": "부스터스는 올해 상반기 침해 판매글 3132건을 삭제하고 17개국에서 판매 계정 1437개를 제재했다. 에이블씨엔씨는 11개 플랫폼에서 위조상품 판매글 5978건을 차단했고, 연세유업은 AI 도입 뒤 비공식 판매글 노출을 최대 60% 줄였다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "유통사들, AI 비서 출시\n구매 퍼널 되찾기 나서",
-          "body": "챗봇에 내준 탐색을 되찾고 광고도 팔려고 유통사들이 자체 AI 쇼핑 비서를 만든다.",
-          "mini_headline": "유통사, 자체 AI 비서 구축",
+        "en": {
+          "headline": "K-brand fake listings at record\nBrands fight AI fakes with AI",
+          "body": "As counterfeit K-brand goods turn to generative AI ads, brands are using AI to track them down.",
+          "mini_headline": "K-brand fakes met with AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-                "cap": "Ivy Liu"
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+                "cap": "Overseas online counterfeit listings of K-brands blocked"
               },
               {
                 "t": "p",
-                "x": "Target, Sephora, Instacart 같은 유통사들은 지난 몇 달간 앱 안에서 쓰는 대화형 AI 쇼핑 비서를 잇달아 내놓았다. ChatGPT와 Gemini, AI Overviews가 검색과 쇼핑의 판을 바꿔 놓은 탓이다. Meta의 Muse와 OpenAI의 Dots는 쇼핑객 대신 거래까지 하는 개인 쇼핑 에이전트를 표방한다."
+                "x": "As K-beauty and K-food grow in popularity, sales sites impersonating brands and even ad videos made with generative artificial intelligence (AI) have appeared. Dr. Melaxin said accounts and sales websites impersonating the company, along with AI-generated ad videos, have surged, and signaled legal action."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+                "cap": "English notice from Dr. Melaxin warning about counterfeit ads that use impersonation sites, SNS accounts and AI-generated videos (Source: Dr. Melaxin)"
               },
               {
                 "t": "p",
-                "x": "Forrester Research의 수석 애널리스트 Emily Pfeiffer는 “구매 퍼널이 자사 소유 환경 밖으로 옮겨 가고 있다고 본다”고 말했다. IAB에 따르면 광고주의 78%가 AI 채팅 기반 탐색 탓에 탐색에서 구매로 이어지는 흐름을 잇기 어려워졌다고 답했다."
+                "x": "According to the Ministry of Intellectual Property, counterfeit sales posts blocked on overseas online platforms from January to October this year totaled 25만6795, up 46.3% from the same period a year earlier (17만5466). Beauty accounted for 6만1606 of the blocks, about 24% of the total."
               },
               {
                 "t": "p",
-                "x": "Target은 10월 Ask Target을 내놨다. CEO Michael Fiddelke는 이를 쓰는 사람의 구매율이 다른 쇼핑객의 두 배쯤 된다고 했다. Instacart에는 Clementine이, Walmart에는 Sparky가, Home Depot에는 Ask Magic Apron이, Lowe’s에는 Mylow가 있고, Amazon의 Rufus는 Alexa+와 합쳐져 Alexa for Shopping이 됐다."
+                "x": "Dongkook Pharmaceutical uses AI to find suspected counterfeit listings of Centellian24, and APR uses AI to find and report suspicious listings on 27 channels in 10 countries, including Amazon and TikTok Shop. The AI checks product photos and copy against official materials and tracks down linked accounts even when sellers switch accounts."
               },
               {
                 "t": "p",
-                "x": "Sparky와 Alexa for Shopping은 챗봇 안에 광고를 넣었고 Instacart도 Clementine 안에서 스폰서 상품 테스트를 시작했다. 한 에이전시의 커머스 임원은 “그냥 [광고] 지면이 더 늘어난 것”이라고 말했다."
+                "x": "Boosters removed 3132 infringing listings in the first half of this year and sanctioned 1437 seller accounts in 17 countries. Able C&C blocked 5978 counterfeit listings across 11 platforms, and Yonsei Milk cut the exposure of unofficial listings by up to 60% after adopting AI."
               }
             ]
           }
         },
         "ja": {
-          "headline": "小売各社、AIアシスタント\nで購買ファネル奪還へ",
-          "body": "小売各社はチャットボットから商品発見を取り戻し広告枠を売るため、独自のAI購買支援を作る。",
-          "mini_headline": "小売各社が独自AIアシスタント",
+          "headline": "Kブランド偽物摘発が最多\nAIなりすましにAIで対抗",
+          "body": "Kブランドの偽物が生成AI広告まで使い始め、ブランド側もAIで追跡に乗り出した。",
+          "mini_headline": "Kブランドの偽物、AIで対抗",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-                "cap": "Ivy Liu"
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+                "cap": "Kブランドの海外オンライン偽造品の遮断件数"
               },
               {
                 "t": "p",
-                "x": "Target、Sephora、Instacartなどの小売企業はこの数か月、アプリ内で使う対話型のAIショッピングアシスタントを相次いで投入してきた。ChatGPT、Gemini、AI Overviewsが検索と買い物のあり方を大きく変えたためだ。さらにMetaのMuseやOpenAIのDotsは、買い物客に代わって取引までこなせるパーソナルショッピングエージェントとして位置づけられている。"
+                "x": "Kビューティー・Kフードの人気が高まるにつれ、ブランドになりすました販売サイトや、生成人工知能(AI)で作った広告動画まで登場した。ドクターメラクシンは、自社をかたるアカウントや販売サイト、AI生成の広告動画が急増したとして、法的措置を予告した。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+                "cap": "ドクターメラクシンが、なりすましサイトやSNSアカウント、AI生成動画を使った偽造品広告への注意を呼びかけた英文の告知〈資料:ドクターメラクシン〉"
               },
               {
                 "t": "p",
-                "x": "「購買ファネルは自社が所有する環境の外へ移りつつあると考えている」と、Forrester ResearchのプリンシパルアナリストEmily Pfeifferは語った。IABによると、広告主の78%が、AIチャットによる商品発見のせいで、発見から購入までをつなげて把握する力が損なわれたと答えている。"
+                "x": "知識財産処によると、今年1~10月に海外オンラインプラットフォームで遮断した偽造品の販売投稿は25万6795件で、前年同期(17万5466件)より46.3%増えた。ビューティー分野の遮断件数は6万1606件で、全体の約24%を占めた。"
               },
               {
                 "t": "p",
-                "x": "Targetは10月にAsk Targetを開始し、CEOのMichael Fiddelkeは、利用者の購入率がほかの買い物客の約二倍だと述べた。InstacartにはClementine、WalmartにはSparky、Home DepotにはAsk Magic Apron、Lowe’sにはMylowがあり、AmazonのRufusはAlexa+と統合されてAlexa for Shoppingとなった。"
+                "x": "東国製薬はAIでセンテリアン24の偽造が疑われる販売投稿を見つけ出し、APRはAmazon・TikTok Shopなど10カ国27チャネルでAIを使って疑わしい販売投稿を探して通報している。AIは商品写真や文言を公式資料と照合し、販売者がアカウントを変えても関連アカウントを突き止める。"
               },
               {
                 "t": "p",
-                "x": "SparkyとAlexa for Shoppingはチャットボット内に広告を導入し、InstacartはClementine内でスポンサー商品のテストを始めている。ある代理店のコマース担当幹部は「単に[広告]枠が増えただけだ」と話した。"
+                "x": "ブースターズは今年上半期に侵害販売投稿3132件を削除し、17カ国で販売アカウント1437件に制裁を科した。エイブルC&Cは11のプラットフォームで偽造品の販売投稿5978件を遮断し、延世乳業はAI導入後、非公式販売投稿の露出を最大60%減らした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "零售商推出AI助手\n夺回购买漏斗",
-          "body": "零售商正自建AI购物助手，从聊天机器人手中夺回商品发现，并在其中出售广告位。",
-          "mini_headline": "零售商自建AI助手",
+          "headline": "K品牌假货查处创新高\n用AI反制AI冒充",
+          "body": "K品牌假货甚至动用了生成式AI广告，品牌方也开始用AI展开追踪。",
+          "mini_headline": "K品牌假货，用AI反制",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-                "cap": "Ivy Liu"
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+                "cap": "K品牌海外网络假货拦截数量"
               },
               {
                 "t": "p",
-                "x": "Target、Sephora和Instacart等零售商过去几个月纷纷推出应用内对话式AI购物助手——如今ChatGPT、Gemini、AI Overviews已彻底改变了搜索和购物。Meta的Muse和OpenAI的Dots则被定位为能够代表购物者完成交易的个人购物代理。"
+                "x": "随着K美妆、K食品人气走高，冒充品牌的销售网站，乃至用生成式人工智能（AI）制作的广告视频也纷纷出现。Dr.Melaxin表示，冒充本公司的账号、销售网站和AI生成广告视频激增，并预告将采取法律行动。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+                "cap": "Dr.Melaxin发布的英文公告，提醒注意利用冒充网站、SNS账号和AI生成视频的假货广告〈资料：Dr.Melaxin〉"
               },
               {
                 "t": "p",
-                "x": "Forrester Research首席分析师Emily Pfeiffer说：“我们认为，购买漏斗正在转移到自有环境之外。”IAB的数据显示，78%的广告主表示，基于AI聊天的发现方式打乱了他们串联从发现到购买全过程的能力。"
+                "x": "据知识产权处统计，今年1~10月在海外网络平台拦截的假货销售帖为25万6795件，比上年同期（17万5466件）增长46.3%。美妆领域拦截6万1606件，约占总数的24%。"
               },
               {
                 "t": "p",
-                "x": "Target于10月推出Ask Target；CEO Michael Fiddelke表示，使用它的人购买率约为其他购物者的两倍。Instacart有Clementine，Walmart有Sparky，Home Depot有Ask Magic Apron，Lowe’s有Mylow，Amazon的Rufus则与Alexa+合并为Alexa for Shopping。"
+                "x": "东国制药用AI找出疑似Centellian24假货的销售帖；APR则在Amazon、TikTok Shop等10个国家的27个渠道用AI查找并举报可疑销售帖。AI会将商品照片和文案与官方资料比对，即使卖家更换账号也能找到关联账号。"
               },
               {
                 "t": "p",
-                "x": "Sparky和Alexa for Shopping已在聊天机器人中推出广告，Instacart也开始在Clementine中测试赞助商品。一位代理商的商务主管表示：“这只是多了一些[广告]位而已。”"
+                "x": "Boosters今年上半年删除侵权销售帖3132件，并在17个国家制裁销售账号1437个。Able C&C在11个平台拦截假货销售帖5978件；延世乳业引入AI后，非官方销售帖的曝光最多减少了60%。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los minoristas lanzan asistentes\nde AI para recuperar el embudo",
-          "body": "Las tiendas crean sus asistentes de compra con AI para recuperar el descubrimiento de los chatbots y vender anuncios.",
-          "mini_headline": "Minoristas crean sus asistentes de AI",
+          "headline": "Récord de copias de marcas K\nAI contra la suplantación con AI",
+          "body": "Ante las falsificaciones de marcas K que usan anuncios con AI generativa, las marcas usan AI para rastrearlas.",
+          "mini_headline": "Marcas K frente a copias con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-                "cap": "Ivy Liu"
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+                "cap": "Bloqueos en línea en el extranjero de productos falsificados de marcas K"
               },
               {
                 "t": "p",
-                "x": "Minoristas como Target, Sephora e Instacart han pasado los últimos meses lanzando asistentes de compra conversacionales con AI dentro de sus apps, ahora que ChatGPT, Gemini y AI Overviews han transformado la búsqueda y las compras. Además, Muse de Meta y Dots de OpenAI se presentan como agentes de compra personales capaces de realizar transacciones en nombre del comprador."
+                "x": "Con la creciente popularidad de la K-beauty y la K-food, han aparecido sitios de venta que suplantan a marcas e incluso videos publicitarios creados con inteligencia artificial (AI) generativa. Dr. Melaxin anunció acciones legales tras advertir un fuerte aumento de cuentas y sitios web de venta que suplantan a la empresa, así como de videos publicitarios generados con AI."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+                "cap": "Aviso en inglés de Dr. Melaxin que advierte sobre anuncios de productos falsificados que usan sitios de suplantación, cuentas de SNS y videos generados con AI 〈Fuente: Dr. Melaxin〉"
               },
               {
                 "t": "p",
-                "x": "“Creemos que el embudo se está desplazando fuera del entorno propio”, dijo Emily Pfeiffer, analista principal de Forrester Research. El 78% de los anunciantes dice que el descubrimiento basado en chats de AI ha trastocado su capacidad de conectar los puntos entre el descubrimiento y la compra, según el IAB."
+                "x": "Según el Ministerio de Propiedad Intelectual, las publicaciones de venta de falsificaciones bloqueadas en plataformas en línea extranjeras entre enero y octubre de este año sumaron 25만6795, un 46.3% más que en el mismo período del año anterior (17만5466). En el sector de belleza se bloquearon 6만1606, alrededor del 24% del total."
               },
               {
                 "t": "p",
-                "x": "Target lanzó Ask Target en octubre; su CEO, Michael Fiddelke, dijo que quienes lo usan compran aproximadamente al doble de ritmo que otros compradores. Instacart tiene Clementine; Walmart, Sparky; Home Depot, Ask Magic Apron; Lowe’s, Mylow; y Rufus de Amazon se ha fusionado con Alexa+ en Alexa for Shopping."
+                "x": "Dongkook Pharmaceutical usa AI para detectar publicaciones sospechosas de falsificar Centellian24, y APR usa AI para encontrar y denunciar publicaciones sospechosas en 27 canales de 10 países, como Amazon y TikTok Shop. La AI compara fotos y textos de los productos con los materiales oficiales y localiza cuentas vinculadas aunque el vendedor cambie de cuenta."
               },
               {
                 "t": "p",
-                "x": "Sparky y Alexa for Shopping ya incluyen anuncios en los chatbots, e Instacart empieza a probar productos patrocinados dentro de Clementine. “Son simplemente más ubicaciones [de anuncios]”, dijo un ejecutivo de comercio de una agencia."
+                "x": "Boosters eliminó 3132 publicaciones infractoras en el primer semestre de este año y sancionó 1437 cuentas de venta en 17 países. Able C&C bloqueó 5978 publicaciones de falsificaciones en 11 plataformas, y Yonsei Milk redujo hasta un 60% la exposición de publicaciones no oficiales tras adoptar AI."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "유통사들, AI 비서 출시\n구매 퍼널 되찾기 나서",
-          "body": "유통사들이 챗봇에서 탐색을 되찾고 광고를 팔려 자체 AI 쇼핑 비서를 만든다.",
-          "mini_headline": "유통사, 자체 AI 비서 구축",
+        "en": {
+          "headline": "K-brand fake listings at record\nBrands fight AI fakes with AI",
+          "body": "As counterfeit K-brand goods turn to generative AI ads, brands are using AI to track them down.",
+          "mini_headline": "K-brand fakes met with AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-                "cap": "Ivy Liu"
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+                "cap": "Overseas online counterfeit listings of K-brands blocked"
               },
               {
                 "t": "p",
-                "x": "Target, Sephora, Instacart 같은 유통사들은 지난 몇 달간 앱 안에서 쓰는 대화형 AI 쇼핑 비서를 잇달아 내놓았다. ChatGPT와 Gemini, AI Overviews가 검색과 쇼핑의 판을 바꿔 놓았기 때문이다. Meta의 Muse와 OpenAI의 Dots는 쇼핑객을 대신해 거래까지 할 수 있는 개인 쇼핑 에이전트로 자리매김하고 있다."
+                "x": "As K-beauty and K-food grow in popularity, sales sites impersonating brands and even ad videos made with generative artificial intelligence (AI) have appeared. Dr. Melaxin said accounts and sales websites impersonating the company, along with AI-generated ad videos, have surged, and signaled legal action."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+                "cap": "English notice from Dr. Melaxin warning about counterfeit ads that use impersonation sites, SNS accounts and AI-generated videos (Source: Dr. Melaxin)"
               },
               {
                 "t": "p",
-                "x": "Forrester Research의 수석 애널리스트 Emily Pfeiffer는 “구매 퍼널이 자사 소유 환경 밖으로 옮겨 가고 있다고 본다”고 말했다. IAB에 따르면 광고주의 78%가 AI 채팅 기반 탐색 때문에 탐색에서 구매까지의 흐름을 잇기 어려워졌다고 답했다."
+                "x": "According to the Ministry of Intellectual Property, counterfeit sales posts blocked on overseas online platforms from January to October this year totaled 25만6795, up 46.3% from the same period a year earlier (17만5466). Beauty accounted for 6만1606 of the blocks, about 24% of the total."
               },
               {
                 "t": "p",
-                "x": "Target은 10월 Ask Target을 출시했고, CEO Michael Fiddelke는 이를 쓰는 사람의 구매율이 다른 쇼핑객의 약 두 배라고 말했다. Instacart에는 Clementine이, Walmart에는 Sparky가, Home Depot에는 Ask Magic Apron이, Lowe’s에는 Mylow가 있고, Amazon의 Rufus는 Alexa+와 합쳐져 Alexa for Shopping이 됐다."
+                "x": "Dongkook Pharmaceutical uses AI to find suspected counterfeit listings of Centellian24, and APR uses AI to find and report suspicious listings on 27 channels in 10 countries, including Amazon and TikTok Shop. The AI checks product photos and copy against official materials and tracks down linked accounts even when sellers switch accounts."
               },
               {
                 "t": "p",
-                "x": "Sparky와 Alexa for Shopping은 챗봇 안에 광고를 도입했고, Instacart는 Clementine 안에서 스폰서 상품 테스트를 시작했다. 한 에이전시의 커머스 임원은 “그냥 [광고] 지면이 더 늘어난 것”이라고 말했다."
+                "x": "Boosters removed 3132 infringing listings in the first half of this year and sanctioned 1437 seller accounts in 17 countries. Able C&C blocked 5978 counterfeit listings across 11 platforms, and Yonsei Milk cut the exposure of unofficial listings by up to 60% after adopting AI."
               }
             ]
           }
         },
         "ja": {
-          "headline": "小売各社、AIアシスタント\nで購買ファネル奪還へ",
-          "body": "小売各社はチャットボットから商品発見を取り戻し広告枠を売るため、独自のAI購買支援を作る。",
-          "mini_headline": "小売各社が独自AIアシスタント",
+          "headline": "Kブランド偽物摘発が最多\nAIなりすましにAIで対抗",
+          "body": "Kブランドの偽物が生成AI広告まで使い始め、ブランド側もAIで追跡に乗り出した。",
+          "mini_headline": "Kブランドの偽物、AIで対抗",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-                "cap": "Ivy Liu"
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+                "cap": "Kブランドの海外オンライン偽造品の遮断件数"
               },
               {
                 "t": "p",
-                "x": "Target、Sephora、Instacartなどの小売企業はこの数か月、アプリ内で使う対話型のAIショッピングアシスタントを相次いで投入してきた。ChatGPT、Gemini、AI Overviewsが検索と買い物のあり方を大きく変えたためだ。さらにMetaのMuseやOpenAIのDotsは、買い物客に代わって取引までこなせるパーソナルショッピングエージェントとして位置づけられている。"
+                "x": "Kビューティー・Kフードの人気が高まるにつれ、ブランドになりすました販売サイトや、生成人工知能(AI)で作った広告動画まで登場した。ドクターメラクシンは、自社をかたるアカウントや販売サイト、AI生成の広告動画が急増したとして、法的措置を予告した。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+                "cap": "ドクターメラクシンが、なりすましサイトやSNSアカウント、AI生成動画を使った偽造品広告への注意を呼びかけた英文の告知〈資料:ドクターメラクシン〉"
               },
               {
                 "t": "p",
-                "x": "「購買ファネルは自社が所有する環境の外へ移りつつあると考えている」と、Forrester ResearchのプリンシパルアナリストEmily Pfeifferは語った。IABによると、広告主の78%が、AIチャットによる商品発見のせいで、発見から購入までをつなげて把握する力が損なわれたと答えている。"
+                "x": "知識財産処によると、今年1~10月に海外オンラインプラットフォームで遮断した偽造品の販売投稿は25万6795件で、前年同期(17万5466件)より46.3%増えた。ビューティー分野の遮断件数は6万1606件で、全体の約24%を占めた。"
               },
               {
                 "t": "p",
-                "x": "Targetは10月にAsk Targetを開始し、CEOのMichael Fiddelkeは、利用者の購入率がほかの買い物客の約二倍だと述べた。InstacartにはClementine、WalmartにはSparky、Home DepotにはAsk Magic Apron、Lowe’sにはMylowがあり、AmazonのRufusはAlexa+と統合されてAlexa for Shoppingとなった。"
+                "x": "東国製薬はAIでセンテリアン24の偽造が疑われる販売投稿を見つけ出し、APRはAmazon・TikTok Shopなど10カ国27チャネルでAIを使って疑わしい販売投稿を探して通報している。AIは商品写真や文言を公式資料と照合し、販売者がアカウントを変えても関連アカウントを突き止める。"
               },
               {
                 "t": "p",
-                "x": "SparkyとAlexa for Shoppingはチャットボット内に広告を導入し、InstacartはClementine内でスポンサー商品のテストを始めている。ある代理店のコマース担当幹部は「単に[広告]枠が増えただけだ」と話した。"
+                "x": "ブースターズは今年上半期に侵害販売投稿3132件を削除し、17カ国で販売アカウント1437件に制裁を科した。エイブルC&Cは11のプラットフォームで偽造品の販売投稿5978件を遮断し、延世乳業はAI導入後、非公式販売投稿の露出を最大60%減らした。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "零售商推出AI助手\n夺回购买漏斗",
-          "body": "零售商正自建AI购物助手，从聊天机器人手中夺回商品发现，并在其中出售广告位。",
-          "mini_headline": "零售商自建AI助手",
+          "headline": "K品牌假货查处创新高\n用AI反制AI冒充",
+          "body": "K品牌假货甚至动用了生成式AI广告，品牌方也开始用AI展开追踪。",
+          "mini_headline": "K品牌假货，用AI反制",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-                "cap": "Ivy Liu"
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+                "cap": "K品牌海外网络假货拦截数量"
               },
               {
                 "t": "p",
-                "x": "Target、Sephora和Instacart等零售商过去几个月纷纷推出应用内对话式AI购物助手——如今ChatGPT、Gemini、AI Overviews已彻底改变了搜索和购物。Meta的Muse和OpenAI的Dots则被定位为能够代表购物者完成交易的个人购物代理。"
+                "x": "随着K美妆、K食品人气走高，冒充品牌的销售网站，乃至用生成式人工智能（AI）制作的广告视频也纷纷出现。Dr.Melaxin表示，冒充本公司的账号、销售网站和AI生成广告视频激增，并预告将采取法律行动。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+                "cap": "Dr.Melaxin发布的英文公告，提醒注意利用冒充网站、SNS账号和AI生成视频的假货广告〈资料：Dr.Melaxin〉"
               },
               {
                 "t": "p",
-                "x": "Forrester Research首席分析师Emily Pfeiffer说：“我们认为，购买漏斗正在转移到自有环境之外。”IAB的数据显示，78%的广告主表示，基于AI聊天的发现方式打乱了他们串联从发现到购买全过程的能力。"
+                "x": "据知识产权处统计，今年1~10月在海外网络平台拦截的假货销售帖为25万6795件，比上年同期（17万5466件）增长46.3%。美妆领域拦截6万1606件，约占总数的24%。"
               },
               {
                 "t": "p",
-                "x": "Target于10月推出Ask Target；CEO Michael Fiddelke表示，使用它的人购买率约为其他购物者的两倍。Instacart有Clementine，Walmart有Sparky，Home Depot有Ask Magic Apron，Lowe’s有Mylow，Amazon的Rufus则与Alexa+合并为Alexa for Shopping。"
+                "x": "东国制药用AI找出疑似Centellian24假货的销售帖；APR则在Amazon、TikTok Shop等10个国家的27个渠道用AI查找并举报可疑销售帖。AI会将商品照片和文案与官方资料比对，即使卖家更换账号也能找到关联账号。"
               },
               {
                 "t": "p",
-                "x": "Sparky和Alexa for Shopping已在聊天机器人中推出广告，Instacart也开始在Clementine中测试赞助商品。一位代理商的商务主管表示：“这只是多了一些[广告]位而已。”"
+                "x": "Boosters今年上半年删除侵权销售帖3132件，并在17个国家制裁销售账号1437个。Able C&C在11个平台拦截假货销售帖5978件；延世乳业引入AI后，非官方销售帖的曝光最多减少了60%。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los minoristas lanzan asistentes\nde AI para recuperar el embudo",
-          "body": "Las tiendas crean sus asistentes de compra con AI para recuperar el descubrimiento de los chatbots y vender anuncios.",
-          "mini_headline": "Minoristas crean sus asistentes de AI",
+          "headline": "Récord de copias de marcas K\nAI contra la suplantación con AI",
+          "body": "Ante las falsificaciones de marcas K que usan anuncios con AI generativa, las marcas usan AI para rastrearlas.",
+          "mini_headline": "Marcas K frente a copias con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2021/02/robot_human-01-01.jpg?w=1030&h=579&crop=1",
-                "cap": "Ivy Liu"
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+                "cap": "Bloqueos en línea en el extranjero de productos falsificados de marcas K"
               },
               {
                 "t": "p",
-                "x": "Minoristas como Target, Sephora e Instacart han pasado los últimos meses lanzando asistentes de compra conversacionales con AI dentro de sus apps, ahora que ChatGPT, Gemini y AI Overviews han transformado la búsqueda y las compras. Además, Muse de Meta y Dots de OpenAI se presentan como agentes de compra personales capaces de realizar transacciones en nombre del comprador."
+                "x": "Con la creciente popularidad de la K-beauty y la K-food, han aparecido sitios de venta que suplantan a marcas e incluso videos publicitarios creados con inteligencia artificial (AI) generativa. Dr. Melaxin anunció acciones legales tras advertir un fuerte aumento de cuentas y sitios web de venta que suplantan a la empresa, así como de videos publicitarios generados con AI."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+                "cap": "Aviso en inglés de Dr. Melaxin que advierte sobre anuncios de productos falsificados que usan sitios de suplantación, cuentas de SNS y videos generados con AI 〈Fuente: Dr. Melaxin〉"
               },
               {
                 "t": "p",
-                "x": "“Creemos que el embudo se está desplazando fuera del entorno propio”, dijo Emily Pfeiffer, analista principal de Forrester Research. El 78% de los anunciantes dice que el descubrimiento basado en chats de AI ha trastocado su capacidad de conectar los puntos entre el descubrimiento y la compra, según el IAB."
+                "x": "Según el Ministerio de Propiedad Intelectual, las publicaciones de venta de falsificaciones bloqueadas en plataformas en línea extranjeras entre enero y octubre de este año sumaron 25만6795, un 46.3% más que en el mismo período del año anterior (17만5466). En el sector de belleza se bloquearon 6만1606, alrededor del 24% del total."
               },
               {
                 "t": "p",
-                "x": "Target lanzó Ask Target en octubre; su CEO, Michael Fiddelke, dijo que quienes lo usan compran aproximadamente al doble de ritmo que otros compradores. Instacart tiene Clementine; Walmart, Sparky; Home Depot, Ask Magic Apron; Lowe’s, Mylow; y Rufus de Amazon se ha fusionado con Alexa+ en Alexa for Shopping."
+                "x": "Dongkook Pharmaceutical usa AI para detectar publicaciones sospechosas de falsificar Centellian24, y APR usa AI para encontrar y denunciar publicaciones sospechosas en 27 canales de 10 países, como Amazon y TikTok Shop. La AI compara fotos y textos de los productos con los materiales oficiales y localiza cuentas vinculadas aunque el vendedor cambie de cuenta."
               },
               {
                 "t": "p",
-                "x": "Sparky y Alexa for Shopping ya incluyen anuncios en los chatbots, e Instacart empieza a probar productos patrocinados dentro de Clementine. “Son simplemente más ubicaciones [de anuncios]”, dijo un ejecutivo de comercio de una agencia."
+                "x": "Boosters eliminó 3132 publicaciones infractoras en el primer semestre de este año y sancionó 1437 cuentas de venta en 17 países. Able C&C bloqueó 5978 publicaciones de falsificaciones en 11 plataformas, y Yonsei Milk redujo hasta un 60% la exposición de publicaciones no oficiales tras adoptar AI."
               }
             ]
           }

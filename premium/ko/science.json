@@ -18295,6 +18295,119 @@
           "x": "한 논문은 무한한 공간족을 만들고 각 공간을 표준 4D 구에 대응시킬 수 있음을 증명한 뒤, Khovanov 호몰로지로 이들이 평범한 구가 아님을 보인다. Stanford의 Ciprian Manolescu는 새 아이디어에 “설렌다”고 말한다. Nature 취재에 따르면 Anthropic 소속 수학자 Levent Alpöge도 비슷한 결과를 얻었지만 온라인에 공개하지 않기로 했다."
         }
       ]
+    },
+    "science/aidsa-droplet-surface-tension": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "하와이대 마노아 캠퍼스(University of Hawaiʻi at Mānoa) 연구진이 물방울 사진 한 장으로 액체의 표면장력을 곧바로 추정하는 AI 기반 물방울 형상 분석(AI-driven drop shape analysis, AiDSA) 도구를 개발했다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+          "cap": "UH Mānoa 연구진은 AI로 물방울 표면장력을 100배 빠르게 잰다. Credit: Herbert Goetsch/Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "모델은 표면장력 물리를 따라 컴퓨터로 만든 물방울 형상 수십만 개를 학습했다. 시험에서는 GPU 배치 처리로 이미지 한 장을 0.24밀리초에 처리했다. 기존 분석보다 100배 넘게 빠르면서 결과는 거의 같았다."
+        },
+        {
+          "t": "p",
+          "x": "Yi Zuo가 이끄는 연구팀은 이 정도 속도면 스스로 조정하는 실험을 실시간으로 돌릴 수도 있다고 본다. Elliot Tseng 등이 쓴 이번 논문은 Journal of Colloid and Interface Science에 실렸다(DOI: 10.1016/j.jcis.2026.142085)."
+        }
+      ]
+    },
+    "science/chatgpt-tone-trust-nau": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "노던애리조나대(Northern Arizona University)의 Zhan Xu와 Hao Guo는 수면 문제를 묻는 사람에게 ChatGPT가 어떻게 답하는지 살폈다. 참가자들은 자기 문제를 불안으로, 실용적 해결책 요청으로, 또는 둘 다로 내놓았다."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+          "cap": "Credit: Pexels의 SHVETS production"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT는 감정 어조를 상대에 맞췄다. 괴로워하는 사용자에게는 불안 관련 표현을, 해결책을 찾는 사용자에게는 긍정적이고 지지하는 표현을 더 많이 썼다. 하지만 어조가 바뀌어도 챗봇의 정서적 이해, 신뢰성, 신뢰, 재사용 의향을 두고 참가자들이 내린 평가는 일관되게 달라지지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 AI가 내놓는 지지적 언어(\"단서 생성\", cue production)와 사용자 판단이 이를 반영하는지(\"평가적 수용\", evaluative uptake)를 나눠 본다. 연구에 쓰인 대화는 두 차례 주고받는 짧은 것뿐이었다. Xu는 \"지지하는 듯 들리는 것과 누군가의 신뢰를 얻는 것이 반드시 같지는 않다\"고 말한다. 논문은 Information, Communication & Society에 실렸다."
+        }
+      ]
+    },
+    "science/pose3d-social-scene-nmi": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Wenshuo Qin(워싱턴대, University of Washington)과 Leyla Isik(존스홉킨스대, Johns Hopkins University)은 인간의 사회적 판단을 3D 자세 정보로 설명할 수 있고, 비전 심층신경망(DNNs) 대부분은 이 정보를 거의 담지 못한다는 가설을 세웠다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+          "cap": "짧은 동영상에서 뽑은 3D 신체 관절을 350개가 넘는 비전 DNNs의 임베딩과 비교했다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 자세·깊이 추정 파이프라인으로 짧은 동영상 속 3D 신체 관절 위치를 뽑았다. 신체 관절은 350개가 넘는 비전 DNNs 대부분보다 인간의 사회적 판단을 잘 예측했다. 사람의 3D 위치와 방향을 담은 간결한 특징 세트가 그 성능을 거의 전부 재현했고, 2D 버전은 그러지 못했다."
+        },
+        {
+          "t": "p",
+          "x": "이 최소한의 3D 특징으로 DNNs가 인간 판단과 얼마나 맞는지도 예측할 수 있었고, DNNs의 성능도 크게 끌어올렸다. 통제된 합성 동영상으로 진행한 행동 실험에서는 이 특징이 인간의 사회적 판단을 형성한다는 인과적 증거가 나왔다."
+        }
+      ]
+    },
+    "science/rheed-vision-epitaxy-sciadv": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "메릴랜드대(University of Maryland), 도쿄대(University of Tokyo), NIST 연구진이 펄스 레이저 증착(PLD)으로 준안정 기능성 산화물의 단일상 에피택셜 박막을 만들고자 다차원 합성 변수 공간을 실시간 폐루프로 자율 탐색하는 방법을 선보였다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+          "cap": "PLD로 한 기판의 구역마다 박막을 차례로 올리고, 현장(in situ) RHEED와 컴퓨터 비전 알고리즘으로 성장을 지켜보며 분석한다."
+        },
+        {
+          "t": "p",
+          "x": "Cascade Mask R-CNN 파이프라인이 RHEED 전자 회절 이미지를 프레임마다 분석해 회절 점과 줄무늬를 잡아내고, 그 결과를 성장 레시피의 베이즈 최적화로 넘긴다. 육방정 TbFeO3에 적용한 이 워크플로는 초기 데이터 다섯 개와 증착 네 번만으로 쓸 만한 대리 모델을 만들었고, 27회 반복 끝에 1.33 Pa, 831°C, 10 Hz로 수렴했다."
+        },
+        {
+          "t": "p",
+          "x": "성장 한 번에는 5분에서 20분이 걸렸다. 저자들은 이 워크플로를 다른 에피택셜 박막 플랫폼에도 적용할 수 있고, 자율 주행형 원자 수준 재료 설계와 자율 반도체 제조로 가는 길이 열릴 수 있다고 본다."
+        }
+      ]
+    },
+    "science/atlas-qcd-instantons": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "대형강입자충돌기(LHC) 물리학자들이 약 50년 전 예측된 양자 현상인 인스턴톤의 첫 단서를 잡았을지도 모른다. 인스턴톤은 입자가 아니다. 강한 핵력의 장에서 잠깐 터져 나오는 활동이다. 입자 충돌 중에 인스턴톤이 생기면 둥글고 독특한 모양의 입자 분출이 남아야 한다."
+        },
+        {
+          "t": "p",
+          "x": "\"인스턴톤은 장이 양자 터널링으로 그 장벽을 통과하는 방식을 설명한다\"고 ATLAS 협력단 소속인 본 대학교의 Matthias Schott는 말했다. 연구는 11월 17일 arXiv에 올라왔고 아직 동료 심사를 거치지 않았다. 분석 대상은 2015년에 기록된 양성자 충돌이다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+          "cap": "인스턴톤 후보 사건을 시각화한 모습. 재구성된 하전 입자 궤적 12개로 이뤄졌다."
+        },
+        {
+          "t": "p",
+          "x": "\"하전 입자가 남긴 궤적과 신경망을 이용해 평범한 충돌 속에서 그 패턴을 골라냈다\"고 Schott는 말했다. 신경망은 컴퓨터 시뮬레이션으로 훈련했고, 궤적의 다섯 가지 특징으로 충돌 하나하나를 평가했다. 연구팀이 집계한 충돌은 32,789건으로 평범한 충돌만 가정한 추정치보다 약 4,000건 많았다. 초과 폭은 3.5시그마다. 발견을 선언하는 기준인 5시그마에는 못 미친다."
+        },
+        {
+          "t": "p",
+          "x": "\"QCD 인스턴톤의 단서이지만 해석에는 여전히 신중하다\"고 Schott는 말했다. 평범한 충돌도 아주 비슷한 분출을 만들 수 있다. 초과가 어디서 왔는지는 더 많은 데이터와 더 나은 모형으로 검증해야 한다."
+        }
+      ]
     }
   }
 }

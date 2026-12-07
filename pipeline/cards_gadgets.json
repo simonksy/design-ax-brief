@@ -1,281 +1,245 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "gadgets",
   "cards": [
     {
-      "id": "tcl-32u8b-npu-monitor",
+      "id": "homeview-voice-ai-apps",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "TCL 모니터에 AI 칩\n1080p 화면 업스케일",
-      "body": "TCL 32U8B는 GPU·CPU 대신 NPU로 1080p를 4K 수준으로 높인다.",
-      "mini_headline": "TCL 모니터에 AI 업스케일러",
+      "headline": "ChatGPT·Claude\nHomeView에 온다",
+      "body": "iOS 27.3 후보판이 HomeView에 음성 AI 앱 실행 플래그를 켰다.",
+      "mini_headline": "HomeView에 AI 앱 등장",
       "tool": "Gadgets",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-            "cap": "31.5인치 모니터는 4K 160Hz 모드와 1080p 320Hz 모드를 오간다."
-          },
-          {
             "t": "p",
-            "x": "TCL이 중국에서 Thunderbird 32U8B를 출시했다. 4K 160Hz 모드와 1080p 320Hz 모드를 오가는 31.5인치 QD-Mini LED 게이밍 모니터다. 사전 예약가는 ¥3,329(약 $499)이며, 초기 구매자는 출시 기념가 ¥2,996(약 $449)에 살 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Fast IPS 패널의 기본 해상도는 3840 x 2160이다. 클릭 한 번에 1080p 모드로 바꾸면 주사율이 두 배인 320Hz로 올라 경쟁 게임에 알맞다."
+            "x": "코드 전문가 pdfu가 공유하고 MacRumors가 확인한 내용을 보면, 27.3 소프트웨어가 나오면서 Claude, ChatGPT 같은 AI 앱이 HomeView에 들어온다."
           },
           {
             "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-            "cap": "온보드 NPU가 PC의 GPU나 CPU에 부담 없이 1080p 모드를 선명하게 다듬는다."
+            "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+            "cap": "Apple HomeView 라인업"
           },
           {
             "t": "p",
-            "x": "이만한 화면에서 1080p는 흐릿해 보이기 쉽다. 그래서 TCL은 전용 NPU를 넣어 프레임마다 하드웨어로 선명도를 높이고, 화질을 4K 수준 가까이 끌어올린다. 업스케일링은 이 칩이 혼자 맡아 PC의 그래픽카드나 프로세서에는 부하가 더해지지 않는다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-            "cap": "QD-Mini LED 백라이트는 1,196개 구역으로 나뉘고, DisplayHDR 1000 인증과 함께 최대 1,200니트 밝기를 낸다."
+            "x": "iOS 27.3 출시 후보판에는 HomeView에서 음성 대화형 앱을 켜는 기능 플래그가 들어 있다."
           },
           {
             "t": "p",
-            "x": "QD-Mini LED 백라이트는 디밍 구역 1,196개, 최대 밝기 1,200니트, VESA DisplayHDR 1000 인증을 갖췄고, 색역은 DCI-P3의 98%를 덮는다. TCL이 밝힌 그레이 투 그레이 응답 속도는 1ms다. FreeSync Premium을 지원하고 G-Sync와도 호환된다."
+            "x": "Apple의 HomeView는 CarPlay와 거의 같은 방식으로 iPhone의 일부 앱을 띄워 준다. HomeView는 원래 CarPlay용으로 최적화된 오디오·비디오 앱을 이미 지원하고, 곧 CarPlay 지원을 넣은 AI 앱도 돌린다."
           },
           {
             "t": "p",
-            "x": "포트는 HDMI 2.1 두 개와 DisplayPort 1.4 한 개, 90W 전력 공급을 지원하는 USB-C다. KVM 스위치와 5W 스피커 두 개도 들어갔다."
+            "x": "Apple은 iOS 26.4에서 서드파티 챗봇용 CarPlay 통합을 넣었고, 지금은 주요 챗봇 대부분이 이를 지원한다. Claude, ChatGPT, Gemini, Grok, Perplexity, Copilot 모두 차 안에서 쓸 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "이 앱들이 HomeView에도 그대로 들어오는 셈이다. CarPlay에서 ChatGPT나 Claude와 대화하려면 앱을 직접 열어야 하는데, HomeView도 마찬가지일 가능성이 크다. CarPlay는 호출어를 지원하지 않는다. Apple이 HomeView에 AI 앱 선택지를 더해도 Siri를 대신하지는 못한다."
+          },
+          {
+            "t": "p",
+            "x": "HomeView에서 AI 앱을 쓰려면 iOS 27.3을 돌리는 iPhone과 27.3 소프트웨어를 올린 HomeView가 있어야 한다. 27.3 소프트웨어 업데이트는 이르면 다음 주에 나올 전망이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "TCL monitor adds an AI chip\nthat upscales 1080p frames",
-          "body": "TCL's Thunderbird 32U8B uses an onboard NPU to sharpen 1080p frames toward 4K without taxing the PC's GPU or CPU.",
-          "mini_headline": "TCL monitor gets an AI upscaler",
+          "headline": "ChatGPT and Claude\nare coming to HomeView",
+          "body": "The iOS 27.3 release candidate turns on a flag that lets voice-based conversational AI apps run on HomeView.",
+          "mini_headline": "AI apps come to HomeView",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-                "cap": "The 31.5-inch monitor toggles between 4K at 160Hz and 1080p at 320Hz."
-              },
-              {
                 "t": "p",
-                "x": "TCL has launched the Thunderbird 32U8B in China, a 31.5-inch QD-Mini LED gaming monitor that switches between 4K at 160Hz and 1080p at 320Hz. Pre-orders are open at ¥3,329 (about $499), and early buyers can get it for an introductory ¥2,996 (about $449)."
-              },
-              {
-                "t": "p",
-                "x": "The Fast IPS panel has a native 3840 x 2160 resolution. A single click switches it to the 1080p mode, which doubles the refresh rate to 320Hz for competitive games."
+                "x": "Claude, ChatGPT, and other AI apps are coming to the HomeView with the launch of the 27.3 software, according to information shared by code expert pdfu and confirmed by MacRumors."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-                "cap": "An onboard NPU sharpens the 1080p mode without loading the PC's GPU or CPU."
+                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+                "cap": "Apple HomeView lineup"
               },
               {
                 "t": "p",
-                "x": "Because 1080p tends to look soft on a screen this size, TCL has added a dedicated NPU that sharpens each frame in hardware to bring the image closer to 4K clarity. The chip handles the upscaling on its own, without adding load to the PC's graphics card or processor."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-                "cap": "Its QD-Mini LED backlight has 1,196 zones and peaks at 1,200 nits with DisplayHDR 1000."
+                "x": "The iOS 27.3 release candidate turns on a feature flag that activates voice-based conversational apps on the HomeView."
               },
               {
                 "t": "p",
-                "x": "A QD-Mini LED backlight has 1,196 dimming zones, a 1,200-nit peak and VESA DisplayHDR 1000 certification, covering 98% of DCI-P3. TCL quotes a 1ms grey-to-grey response time, and the monitor supports FreeSync Premium and is G-Sync compatible."
+                "x": "Apple's HomeView works a lot like CarPlay, letting users access select apps from their iPhone. HomeView already supports audio and video apps originally optimized for CarPlay, and soon it will work with AI apps that have added CarPlay support."
               },
               {
                 "t": "p",
-                "x": "Ports include two HDMI 2.1, one DisplayPort 1.4 and USB-C with 90W power delivery, plus a built-in KVM switch and two 5W speakers."
+                "x": "Apple added CarPlay integration for third-party chatbots in iOS 26.4, and most major chatbots now support it. Claude, ChatGPT, Gemini, Grok, Perplexity, and Copilot can all be accessed in the car."
+              },
+              {
+                "t": "p",
+                "x": "Those same apps will be available on the HomeView. To talk to ChatGPT or Claude with CarPlay, you need to open the appropriate app, and it's likely the HomeView will work the same way. CarPlay doesn't support wake words, so while Apple is adding an option to use AI apps on the HomeView, this isn't a Siri replacement."
+              },
+              {
+                "t": "p",
+                "x": "AI apps on HomeView will require an iPhone running iOS 27.3 and a HomeView with the 27.3 software. We are expecting the 27.3 software updates to come out as soon as next week."
               }
             ]
           }
         },
         "ko": {
-          "headline": "TCL 모니터에 AI 칩\n1080p 화면 업스케일",
-          "body": "TCL 32U8B는 GPU·CPU 대신 NPU로 1080p를 4K 수준으로 높인다.",
-          "mini_headline": "TCL 모니터에 AI 업스케일러",
+          "headline": "ChatGPT·Claude\nHomeView에 온다",
+          "body": "iOS 27.3 후보판이 HomeView에 음성 AI 앱 실행 플래그를 켰다.",
+          "mini_headline": "HomeView에 AI 앱 등장",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-                "cap": "31.5인치 모니터는 4K 160Hz 모드와 1080p 320Hz 모드를 오간다."
-              },
-              {
                 "t": "p",
-                "x": "TCL이 중국에서 Thunderbird 32U8B를 출시했다. 4K 160Hz 모드와 1080p 320Hz 모드를 오가는 31.5인치 QD-Mini LED 게이밍 모니터다. 사전 예약가는 ¥3,329(약 $499)이며, 초기 구매자는 출시 기념가 ¥2,996(약 $449)에 살 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Fast IPS 패널의 기본 해상도는 3840 x 2160이다. 클릭 한 번에 1080p 모드로 바꾸면 주사율이 두 배인 320Hz로 올라 경쟁 게임에 알맞다."
+                "x": "코드 전문가 pdfu가 공유하고 MacRumors가 확인한 내용을 보면, 27.3 소프트웨어가 나오면서 Claude, ChatGPT 같은 AI 앱이 HomeView에 들어온다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-                "cap": "온보드 NPU가 PC의 GPU나 CPU에 부담 없이 1080p 모드를 선명하게 다듬는다."
+                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+                "cap": "Apple HomeView 라인업"
               },
               {
                 "t": "p",
-                "x": "이만한 화면에서 1080p는 흐릿해 보이기 쉽다. 그래서 TCL은 전용 NPU를 넣어 프레임마다 하드웨어로 선명도를 높이고, 화질을 4K 수준 가까이 끌어올린다. 업스케일링은 이 칩이 혼자 맡아 PC의 그래픽카드나 프로세서에는 부하가 더해지지 않는다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-                "cap": "QD-Mini LED 백라이트는 1,196개 구역으로 나뉘고, DisplayHDR 1000 인증과 함께 최대 1,200니트 밝기를 낸다."
+                "x": "iOS 27.3 출시 후보판에는 HomeView에서 음성 대화형 앱을 켜는 기능 플래그가 들어 있다."
               },
               {
                 "t": "p",
-                "x": "QD-Mini LED 백라이트는 디밍 구역 1,196개, 최대 밝기 1,200니트, VESA DisplayHDR 1000 인증을 갖췄고, 색역은 DCI-P3의 98%를 덮는다. TCL이 밝힌 그레이 투 그레이 응답 속도는 1ms다. FreeSync Premium을 지원하고 G-Sync와도 호환된다."
+                "x": "Apple의 HomeView는 CarPlay와 거의 같은 방식으로 iPhone의 일부 앱을 띄워 준다. HomeView는 원래 CarPlay용으로 최적화된 오디오·비디오 앱을 이미 지원하고, 곧 CarPlay 지원을 넣은 AI 앱도 돌린다."
               },
               {
                 "t": "p",
-                "x": "포트는 HDMI 2.1 두 개와 DisplayPort 1.4 한 개, 90W 전력 공급을 지원하는 USB-C다. KVM 스위치와 5W 스피커 두 개도 들어갔다."
+                "x": "Apple은 iOS 26.4에서 서드파티 챗봇용 CarPlay 통합을 넣었고, 지금은 주요 챗봇 대부분이 이를 지원한다. Claude, ChatGPT, Gemini, Grok, Perplexity, Copilot 모두 차 안에서 쓸 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "이 앱들이 HomeView에도 그대로 들어오는 셈이다. CarPlay에서 ChatGPT나 Claude와 대화하려면 앱을 직접 열어야 하는데, HomeView도 마찬가지일 가능성이 크다. CarPlay는 호출어를 지원하지 않는다. Apple이 HomeView에 AI 앱 선택지를 더해도 Siri를 대신하지는 못한다."
+              },
+              {
+                "t": "p",
+                "x": "HomeView에서 AI 앱을 쓰려면 iOS 27.3을 돌리는 iPhone과 27.3 소프트웨어를 올린 HomeView가 있어야 한다. 27.3 소프트웨어 업데이트는 이르면 다음 주에 나올 전망이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "TCLモニターにAIチップ\n1080p画面を高精細化",
-          "body": "TCLの32U8Bは、NPUでGPUやCPUに負担をかけず 1080pを4K 相当に高める。",
-          "mini_headline": "TCLモニターにAIアップスケーラー",
+          "headline": "ChatGPTとClaude\nHomeViewに登場",
+          "body": "iOS 27.3候補版がHomeViewで音声対話型AIアプリを動かすフラグをオンにした。",
+          "mini_headline": "HomeViewにAIアプリ",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-                "cap": "31.5インチのモニターは、4K 160Hz と1080p 320Hz を切り替えられる。"
-              },
-              {
                 "t": "p",
-                "x": "TCLは中国でThunderbird 32U8Bを発売した。4K 160Hz と1080p 320Hz を切り替えられる31.5インチのQD-Mini LED ゲーミングモニターだ。予約価格は¥3,329(約$499)で、早期購入者は導入価格の¥2,996(約$449)で手に入れられる。"
-              },
-              {
-                "t": "p",
-                "x": "Fast IPS パネルのネイティブ解像度は3840 x 2160だ。ワンクリックで1080pモードに切り替わり、リフレッシュレートが倍増して320Hz に達するため、対戦ゲームに向く。"
+                "x": "コードに詳しいpdfuが共有し、MacRumorsが確認した情報によると、27.3ソフトウェアの公開に合わせてClaude、ChatGPTなどのAIアプリがHomeViewにやってくる。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-                "cap": "オンボードのNPUが、PCのGPUやCPUに負荷をかけずに1080pモードを鮮明にする。"
+                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+                "cap": "Apple HomeViewのラインナップ"
               },
               {
                 "t": "p",
-                "x": "この画面サイズでは1080pがぼやけて見えがちなため、TCLは専用NPUを搭載し、各フレームをハードウェアで鮮明化して画質を4K の鮮明さに近づける。チップは単独でアップスケーリングを処理し、PCのグラフィックカードやプロセッサーに負荷を加えない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-                "cap": "QD-Mini LED バックライトは1,196ゾーンで、DisplayHDR 1000 に対応し、最大輝度は1,200ニトに達する。"
+                "x": "iOS 27.3のリリース候補版では、HomeViewで音声ベースの対話型アプリを有効にする機能フラグがオンになっている。"
               },
               {
                 "t": "p",
-                "x": "QD-Mini LED バックライトは1,196の調光ゾーン、ピーク輝度1,200ニト、VESA DisplayHDR 1000 認証を備え、DCI-P3 の98%をカバーする。TCLによれば中間色応答速度(grey-to-grey)は1ms で、FreeSync Premium に対応し、G-Sync 互換でもある。"
+                "x": "AppleのHomeViewはCarPlayとよく似た仕組みで、ユーザーはiPhoneの一部のアプリを利用できる。HomeViewはすでにCarPlay向けに最適化されたオーディオ・ビデオアプリに対応しており、まもなくCarPlay対応を追加したAIアプリでも使えるようになる。"
               },
               {
                 "t": "p",
-                "x": "端子はHDMI 2.1が二つ、DisplayPort 1.4が一つ、90W 給電対応のUSB-Cで、KVM スイッチと5W スピーカー二つも内蔵する。"
+                "x": "AppleはiOS 26.4でサードパーティ製チャットボットのCarPlay統合を追加し、現在では主要なチャットボットの大半が対応している。Claude、ChatGPT、Gemini、Grok、Perplexity、Copilotはいずれも車内で利用できる。"
+              },
+              {
+                "t": "p",
+                "x": "同じアプリがHomeViewでも使えるようになる。CarPlayでChatGPTやClaudeと話すには該当アプリを開く必要があり、HomeViewも同じ方式になる可能性が高い。CarPlayはウェイクワードに対応していないため、AppleがHomeViewでAIアプリを使う選択肢を加えても、Siriの代わりになるわけではない。"
+              },
+              {
+                "t": "p",
+                "x": "HomeViewでAIアプリを使うには、iOS 27.3を搭載したiPhoneと、27.3ソフトウェアを搭載したHomeViewが必要だ。27.3ソフトウェアのアップデートは早ければ来週にも公開される見込みである。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "TCL显示器加装AI芯片\n提升1080p画面清晰度",
-          "body": "TCL 32U8B 用板载NPU将1080p画面提升至接近4K，不占用PC的GPU或CPU。",
-          "mini_headline": "TCL显示器加入AI放大功能",
+          "headline": "ChatGPT与Claude\n将登陆HomeView",
+          "body": "iOS 27.3候选版开启一项开关，让语音对话式AI应用可在HomeView上运行。",
+          "mini_headline": "AI应用登陆HomeView",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-                "cap": "这款31.5英寸显示器可在4K 160Hz 与1080p 320Hz 之间切换。"
-              },
-              {
                 "t": "p",
-                "x": "TCL在中国推出Thunderbird 32U8B，这是一款31.5英寸QD-Mini LED 电竞显示器，可在4K 160Hz 与1080p 320Hz 之间切换。预售价为¥3,329(约$499)，早期买家可享¥2,996(约$449)的首发价。"
-              },
-              {
-                "t": "p",
-                "x": "其Fast IPS 面板原生分辨率为3840 x 2160。一键即可切换到1080p模式，刷新率翻倍至320Hz ，适合竞技游戏。"
+                "x": "据代码专家pdfu分享、并经MacRumors证实的信息，随着27.3软件推出，Claude、ChatGPT等AI应用将登陆HomeView。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-                "cap": "板载NPU在不增加PC的GPU或CPU负担的情况下，让1080p模式画面更清晰。"
+                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+                "cap": "Apple HomeView产品线"
               },
               {
                 "t": "p",
-                "x": "由于1080p在这种尺寸的屏幕上往往显得发虚，TCL加入了专用NPU，以硬件方式逐帧锐化，使画面更接近4K 的清晰度。该芯片独立完成放大处理，不会给PC的显卡或处理器增加负载。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-                "cap": "其QD-Mini LED 背光拥有1,196个分区，峰值亮度达1,200尼特，并通过DisplayHDR 1000 认证。"
+                "x": "iOS 27.3候选版开启了一项功能开关，可在HomeView上启用基于语音的对话式应用。"
               },
               {
                 "t": "p",
-                "x": "QD-Mini LED 背光拥有1,196个调光分区、1,200尼特峰值亮度和VESA DisplayHDR 1000 认证，覆盖98%的DCI-P3 色域。TCL标称灰阶响应时间为1ms ，支持FreeSync Premium ，并兼容G-Sync 。"
+                "x": "Apple的HomeView与CarPlay的运作方式十分相似，让用户可以使用iPhone上的部分应用。HomeView已支持最初为CarPlay优化的音频和视频应用，很快也将支持已加入CarPlay支持的AI应用。"
               },
               {
                 "t": "p",
-                "x": "接口包括两个HDMI 2.1、一个DisplayPort 1.4和支持90W 供电的USB-C，另有内置KVM 切换器和两个5W 扬声器。"
+                "x": "Apple在iOS 26.4中为第三方聊天机器人加入了CarPlay集成，目前大多数主流聊天机器人都已支持。Claude、ChatGPT、Gemini、Grok、Perplexity和Copilot都可以在车内使用。"
+              },
+              {
+                "t": "p",
+                "x": "这些应用同样将登陆HomeView。在CarPlay中与ChatGPT或Claude对话需要打开相应应用，HomeView很可能也采用同样方式。CarPlay不支持唤醒词，因此虽然Apple正在为HomeView加入使用AI应用的选项，但这并不能取代Siri。"
+              },
+              {
+                "t": "p",
+                "x": "要在HomeView上使用AI应用，需要运行iOS 27.3的iPhone以及搭载27.3软件的HomeView。预计27.3软件更新最快将于下周推出。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Monitor de TCL con chip de AI\nque reescala imágenes 1080p",
-          "body": "El Thunderbird 32U8B de TCL usa una NPU integrada para acercar el 1080p al 4K sin cargar la GPU ni la CPU del PC.",
-          "mini_headline": "Monitor de TCL con escalado por AI",
+          "headline": "ChatGPT y Claude\nllegan a HomeView",
+          "body": "La versión candidata de iOS 27.3 activa una opción para ejecutar apps de IA conversacional por voz en HomeView.",
+          "mini_headline": "Las apps de IA llegan a HomeView",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-                "cap": "El monitor de 31.5 pulgadas alterna entre 4K a 160Hz y 1080p a 320Hz."
-              },
-              {
                 "t": "p",
-                "x": "TCL ha lanzado en China el Thunderbird 32U8B, un monitor para juegos QD-Mini LED de 31.5 pulgadas que alterna entre 4K a 160Hz y 1080p a 320Hz. Las reservas están abiertas a ¥3,329 (unos $499), y los primeros compradores pueden conseguirlo por un precio de lanzamiento de ¥2,996 (unos $449)."
-              },
-              {
-                "t": "p",
-                "x": "El panel Fast IPS tiene una resolución nativa de 3840 x 2160. Un solo clic lo pasa al modo 1080p, que duplica la frecuencia de refresco hasta 320Hz para juegos competitivos."
+                "x": "Claude, ChatGPT y otras apps de IA llegarán a HomeView con el lanzamiento del software 27.3, según información compartida por el experto en código pdfu y confirmada por MacRumors."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-                "cap": "Una NPU integrada afina el modo 1080p sin cargar la GPU ni la CPU del PC."
+                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+                "cap": "Gama de Apple HomeView"
               },
               {
                 "t": "p",
-                "x": "Como el 1080p suele verse poco nítido en una pantalla de este tamaño, TCL ha añadido una NPU dedicada que afina cada fotograma por hardware para acercar la imagen a la nitidez del 4K. El chip se encarga del reescalado por sí solo, sin añadir carga a la tarjeta gráfica ni al procesador del PC."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-                "cap": "Su retroiluminación QD-Mini LED tiene 1,196 zonas y alcanza un pico de 1,200 nits con DisplayHDR 1000."
+                "x": "La versión candidata de iOS 27.3 activa un indicador de función que habilita apps conversacionales por voz en HomeView."
               },
               {
                 "t": "p",
-                "x": "La retroiluminación QD-Mini LED tiene 1,196 zonas de atenuación, un pico de 1,200 nits y certificación VESA DisplayHDR 1000, y cubre el 98% de DCI-P3. TCL indica un tiempo de respuesta gris a gris de 1ms, y el monitor admite FreeSync Premium y es compatible con G-Sync."
+                "x": "HomeView de Apple funciona de forma muy parecida a CarPlay y permite a los usuarios acceder a determinadas apps de su iPhone. HomeView ya admite apps de audio y video optimizadas originalmente para CarPlay, y pronto funcionará con las apps de IA que han añadido compatibilidad con CarPlay."
               },
               {
                 "t": "p",
-                "x": "Las conexiones incluyen dos HDMI 2.1, un DisplayPort 1.4 y USB-C con 90W de carga, además de un conmutador KVM integrado y dos altavoces de 5W."
+                "x": "Apple añadió la integración de CarPlay para chatbots de terceros en iOS 26.4, y la mayoría de los grandes chatbots ya la admiten. Claude, ChatGPT, Gemini, Grok, Perplexity y Copilot pueden usarse en el coche."
+              },
+              {
+                "t": "p",
+                "x": "Esas mismas apps estarán disponibles en HomeView. Para hablar con ChatGPT o Claude en CarPlay hay que abrir la app correspondiente, y es probable que HomeView funcione igual. CarPlay no admite palabras de activación, así que, aunque Apple añade la opción de usar apps de IA en HomeView, no se trata de un sustituto de Siri."
+              },
+              {
+                "t": "p",
+                "x": "Las apps de IA en HomeView requerirán un iPhone con iOS 27.3 y un HomeView con el software 27.3. Se espera que las actualizaciones del software 27.3 lleguen ya la próxima semana."
               }
             ]
           }
@@ -283,181 +247,157 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "TCL 모니터에 AI 칩\n1080p 화면 업스케일",
-          "body": "TCL 32U8B는 GPU·CPU 대신 NPU로 1080p를 4K 수준으로 높인다.",
-          "mini_headline": "TCL 모니터에 AI 업스케일러",
+          "headline": "ChatGPT·Claude\nHomeView에 온다",
+          "body": "iOS 27.3 후보판이 HomeView에 음성 AI 앱 실행 플래그를 켰다.",
+          "mini_headline": "HomeView에 AI 앱 등장",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-                "cap": "31.5인치 모니터는 4K 160Hz 모드와 1080p 320Hz 모드를 오간다."
-              },
-              {
                 "t": "p",
-                "x": "TCL이 중국에서 Thunderbird 32U8B를 출시했다. 4K 160Hz 모드와 1080p 320Hz 모드를 전환하는 31.5인치 QD-Mini LED 게이밍 모니터다. 사전 예약가는 ¥3,329(약 $499)이고, 초기 구매자는 출시 기념가 ¥2,996(약 $449)에 살 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Fast IPS 패널의 기본 해상도는 3840 x 2160이다. 클릭 한 번으로 1080p 모드로 바꾸면 주사율이 두 배인 320Hz 로 올라가 경쟁 게임에 알맞다."
+                "x": "코드 전문가 pdfu가 공유하고 MacRumors가 확인한 정보에 따르면, 27.3 소프트웨어 출시와 함께 Claude, ChatGPT 등 AI 앱이 HomeView에 들어온다."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-                "cap": "온보드 NPU가 PC의 GPU나 CPU에 부담을 주지 않고 1080p 모드를 선명하게 다듬는다."
+                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+                "cap": "Apple HomeView 라인업"
               },
               {
                 "t": "p",
-                "x": "이 크기의 화면에서 1080p는 흐릿해 보이기 쉬워, TCL은 전용 NPU를 넣어 프레임마다 하드웨어로 선명도를 높이고 화질을 4K 수준에 가깝게 끌어올린다. 업스케일링은 이 칩이 단독으로 처리해 PC의 그래픽카드나 프로세서에 부하를 더하지 않는다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-                "cap": "QD-Mini LED 백라이트는 1,196개 구역으로 나뉘고, DisplayHDR 1000 인증과 함께 최대 1,200니트 밝기를 낸다."
+                "x": "iOS 27.3 출시 후보판은 HomeView에서 음성 기반 대화형 앱을 활성화하는 기능 플래그를 켠다."
               },
               {
                 "t": "p",
-                "x": "QD-Mini LED 백라이트는 디밍 구역 1,196개, 최대 밝기 1,200니트, VESA DisplayHDR 1000 인증을 갖췄고 DCI-P3 색역의 98%를 지원한다. TCL이 밝힌 그레이 투 그레이 응답 속도는 1ms 이며, 모니터는 FreeSync Premium 을 지원하고 G-Sync 와 호환된다."
+                "x": "Apple의 HomeView는 CarPlay와 매우 비슷하게 작동해, 사용자가 iPhone의 일부 앱을 쓸 수 있게 한다. HomeView는 이미 원래 CarPlay에 맞춰 최적화된 오디오·비디오 앱을 지원하며, 곧 CarPlay 지원을 추가한 AI 앱과도 함께 작동한다."
               },
               {
                 "t": "p",
-                "x": "포트는 HDMI 2.1 두 개, DisplayPort 1.4 한 개, 90W 전력 공급을 지원하는 USB-C 로 구성되며, KVM 스위치와 5W 스피커 두 개도 내장했다."
+                "x": "Apple은 iOS 26.4에서 서드파티 챗봇을 위한 CarPlay 통합을 추가했고, 현재 주요 챗봇 대부분이 이를 지원한다. Claude, ChatGPT, Gemini, Grok, Perplexity, Copilot 모두 차 안에서 쓸 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "같은 앱들을 HomeView에서도 쓸 수 있게 된다. CarPlay에서 ChatGPT나 Claude와 대화하려면 해당 앱을 열어야 하며, HomeView도 같은 방식으로 작동할 가능성이 크다. CarPlay는 호출어를 지원하지 않으므로, Apple이 HomeView에서 AI 앱을 쓰는 선택지를 추가하더라도 Siri를 대체하는 것은 아니다."
+              },
+              {
+                "t": "p",
+                "x": "HomeView에서 AI 앱을 쓰려면 iOS 27.3을 실행하는 iPhone과 27.3 소프트웨어를 탑재한 HomeView가 필요하다. 27.3 소프트웨어 업데이트는 이르면 다음 주에 나올 것으로 보인다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "TCLモニターにAIチップ\n1080p画面を高精細化",
-          "body": "TCLの32U8Bは、NPUでGPUやCPUに負担をかけず 1080pを4K 相当に高める。",
-          "mini_headline": "TCLモニターにAIアップスケーラー",
+          "headline": "ChatGPTとClaude\nHomeViewに登場",
+          "body": "iOS 27.3候補版がHomeViewで音声対話型AIアプリを動かすフラグをオンにした。",
+          "mini_headline": "HomeViewにAIアプリ",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-                "cap": "31.5インチのモニターは、4K 160Hz と1080p 320Hz を切り替えられる。"
-              },
-              {
                 "t": "p",
-                "x": "TCLは中国でThunderbird 32U8Bを発売した。4K 160Hz と1080p 320Hz を切り替えられる31.5インチのQD-Mini LED ゲーミングモニターだ。予約価格は¥3,329(約$499)で、早期購入者は導入価格の¥2,996(約$449)で手に入れられる。"
-              },
-              {
-                "t": "p",
-                "x": "Fast IPS パネルのネイティブ解像度は3840 x 2160だ。ワンクリックで1080pモードに切り替わり、リフレッシュレートが倍増して320Hz に達するため、対戦ゲームに向く。"
+                "x": "コードに詳しいpdfuが共有し、MacRumorsが確認した情報によると、27.3ソフトウェアの公開に合わせてClaude、ChatGPTなどのAIアプリがHomeViewにやってくる。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-                "cap": "オンボードのNPUが、PCのGPUやCPUに負荷をかけずに1080pモードを鮮明にする。"
+                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+                "cap": "Apple HomeViewのラインナップ"
               },
               {
                 "t": "p",
-                "x": "この画面サイズでは1080pがぼやけて見えがちなため、TCLは専用NPUを搭載し、各フレームをハードウェアで鮮明化して画質を4K の鮮明さに近づける。チップは単独でアップスケーリングを処理し、PCのグラフィックカードやプロセッサーに負荷を加えない。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-                "cap": "QD-Mini LED バックライトは1,196ゾーンで、DisplayHDR 1000 に対応し、最大輝度は1,200ニトに達する。"
+                "x": "iOS 27.3のリリース候補版では、HomeViewで音声ベースの対話型アプリを有効にする機能フラグがオンになっている。"
               },
               {
                 "t": "p",
-                "x": "QD-Mini LED バックライトは1,196の調光ゾーン、ピーク輝度1,200ニト、VESA DisplayHDR 1000 認証を備え、DCI-P3 の98%をカバーする。TCLによれば中間色応答速度(grey-to-grey)は1ms で、FreeSync Premium に対応し、G-Sync 互換でもある。"
+                "x": "AppleのHomeViewはCarPlayとよく似た仕組みで、ユーザーはiPhoneの一部のアプリを利用できる。HomeViewはすでにCarPlay向けに最適化されたオーディオ・ビデオアプリに対応しており、まもなくCarPlay対応を追加したAIアプリでも使えるようになる。"
               },
               {
                 "t": "p",
-                "x": "端子はHDMI 2.1が二つ、DisplayPort 1.4が一つ、90W 給電対応のUSB-Cで、KVM スイッチと5W スピーカー二つも内蔵する。"
+                "x": "AppleはiOS 26.4でサードパーティ製チャットボットのCarPlay統合を追加し、現在では主要なチャットボットの大半が対応している。Claude、ChatGPT、Gemini、Grok、Perplexity、Copilotはいずれも車内で利用できる。"
+              },
+              {
+                "t": "p",
+                "x": "同じアプリがHomeViewでも使えるようになる。CarPlayでChatGPTやClaudeと話すには該当アプリを開く必要があり、HomeViewも同じ方式になる可能性が高い。CarPlayはウェイクワードに対応していないため、AppleがHomeViewでAIアプリを使う選択肢を加えても、Siriの代わりになるわけではない。"
+              },
+              {
+                "t": "p",
+                "x": "HomeViewでAIアプリを使うには、iOS 27.3を搭載したiPhoneと、27.3ソフトウェアを搭載したHomeViewが必要だ。27.3ソフトウェアのアップデートは早ければ来週にも公開される見込みである。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "TCL显示器加装AI芯片\n提升1080p画面清晰度",
-          "body": "TCL 32U8B 用板载NPU将1080p画面提升至接近4K，不占用PC的GPU或CPU。",
-          "mini_headline": "TCL显示器加入AI放大功能",
+          "headline": "ChatGPT与Claude\n将登陆HomeView",
+          "body": "iOS 27.3候选版开启一项开关，让语音对话式AI应用可在HomeView上运行。",
+          "mini_headline": "AI应用登陆HomeView",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-                "cap": "这款31.5英寸显示器可在4K 160Hz 与1080p 320Hz 之间切换。"
-              },
-              {
                 "t": "p",
-                "x": "TCL在中国推出Thunderbird 32U8B，这是一款31.5英寸QD-Mini LED 电竞显示器，可在4K 160Hz 与1080p 320Hz 之间切换。预售价为¥3,329(约$499)，早期买家可享¥2,996(约$449)的首发价。"
-              },
-              {
-                "t": "p",
-                "x": "其Fast IPS 面板原生分辨率为3840 x 2160。一键即可切换到1080p模式，刷新率翻倍至320Hz ，适合竞技游戏。"
+                "x": "据代码专家pdfu分享、并经MacRumors证实的信息，随着27.3软件推出，Claude、ChatGPT等AI应用将登陆HomeView。"
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-                "cap": "板载NPU在不增加PC的GPU或CPU负担的情况下，让1080p模式画面更清晰。"
+                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+                "cap": "Apple HomeView产品线"
               },
               {
                 "t": "p",
-                "x": "由于1080p在这种尺寸的屏幕上往往显得发虚，TCL加入了专用NPU，以硬件方式逐帧锐化，使画面更接近4K 的清晰度。该芯片独立完成放大处理，不会给PC的显卡或处理器增加负载。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-                "cap": "其QD-Mini LED 背光拥有1,196个分区，峰值亮度达1,200尼特，并通过DisplayHDR 1000 认证。"
+                "x": "iOS 27.3候选版开启了一项功能开关，可在HomeView上启用基于语音的对话式应用。"
               },
               {
                 "t": "p",
-                "x": "QD-Mini LED 背光拥有1,196个调光分区、1,200尼特峰值亮度和VESA DisplayHDR 1000 认证，覆盖98%的DCI-P3 色域。TCL标称灰阶响应时间为1ms ，支持FreeSync Premium ，并兼容G-Sync 。"
+                "x": "Apple的HomeView与CarPlay的运作方式十分相似，让用户可以使用iPhone上的部分应用。HomeView已支持最初为CarPlay优化的音频和视频应用，很快也将支持已加入CarPlay支持的AI应用。"
               },
               {
                 "t": "p",
-                "x": "接口包括两个HDMI 2.1、一个DisplayPort 1.4和支持90W 供电的USB-C，另有内置KVM 切换器和两个5W 扬声器。"
+                "x": "Apple在iOS 26.4中为第三方聊天机器人加入了CarPlay集成，目前大多数主流聊天机器人都已支持。Claude、ChatGPT、Gemini、Grok、Perplexity和Copilot都可以在车内使用。"
+              },
+              {
+                "t": "p",
+                "x": "这些应用同样将登陆HomeView。在CarPlay中与ChatGPT或Claude对话需要打开相应应用，HomeView很可能也采用同样方式。CarPlay不支持唤醒词，因此虽然Apple正在为HomeView加入使用AI应用的选项，但这并不能取代Siri。"
+              },
+              {
+                "t": "p",
+                "x": "要在HomeView上使用AI应用，需要运行iOS 27.3的iPhone以及搭载27.3软件的HomeView。预计27.3软件更新最快将于下周推出。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Monitor de TCL con chip de AI\nque reescala imágenes 1080p",
-          "body": "El Thunderbird 32U8B de TCL usa una NPU integrada para acercar el 1080p al 4K sin cargar la GPU ni la CPU del PC.",
-          "mini_headline": "Monitor de TCL con escalado por AI",
+          "headline": "ChatGPT y Claude\nllegan a HomeView",
+          "body": "La versión candidata de iOS 27.3 activa una opción para ejecutar apps de IA conversacional por voz en HomeView.",
+          "mini_headline": "Las apps de IA llegan a HomeView",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
-                "cap": "El monitor de 31.5 pulgadas alterna entre 4K a 160Hz y 1080p a 320Hz."
-              },
-              {
                 "t": "p",
-                "x": "TCL ha lanzado en China el Thunderbird 32U8B, un monitor para juegos QD-Mini LED de 31.5 pulgadas que alterna entre 4K a 160Hz y 1080p a 320Hz. Las reservas están abiertas a ¥3,329 (unos $499), y los primeros compradores pueden conseguirlo por un precio de lanzamiento de ¥2,996 (unos $449)."
-              },
-              {
-                "t": "p",
-                "x": "El panel Fast IPS tiene una resolución nativa de 3840 x 2160. Un solo clic lo pasa al modo 1080p, que duplica la frecuencia de refresco hasta 320Hz para juegos competitivos."
+                "x": "Claude, ChatGPT y otras apps de IA llegarán a HomeView con el lanzamiento del software 27.3, según información compartida por el experto en código pdfu y confirmada por MacRumors."
               },
               {
                 "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
-                "cap": "Una NPU integrada afina el modo 1080p sin cargar la GPU ni la CPU del PC."
+                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+                "cap": "Gama de Apple HomeView"
               },
               {
                 "t": "p",
-                "x": "Como el 1080p suele verse poco nítido en una pantalla de este tamaño, TCL ha añadido una NPU dedicada que afina cada fotograma por hardware para acercar la imagen a la nitidez del 4K. El chip se encarga del reescalado por sí solo, sin añadir carga a la tarjeta gráfica ni al procesador del PC."
-              },
-              {
-                "t": "img",
-                "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
-                "cap": "Su retroiluminación QD-Mini LED tiene 1,196 zonas y alcanza un pico de 1,200 nits con DisplayHDR 1000."
+                "x": "La versión candidata de iOS 27.3 activa un indicador de función que habilita apps conversacionales por voz en HomeView."
               },
               {
                 "t": "p",
-                "x": "La retroiluminación QD-Mini LED tiene 1,196 zonas de atenuación, un pico de 1,200 nits y certificación VESA DisplayHDR 1000, y cubre el 98% de DCI-P3. TCL indica un tiempo de respuesta gris a gris de 1ms, y el monitor admite FreeSync Premium y es compatible con G-Sync."
+                "x": "HomeView de Apple funciona de forma muy parecida a CarPlay y permite a los usuarios acceder a determinadas apps de su iPhone. HomeView ya admite apps de audio y video optimizadas originalmente para CarPlay, y pronto funcionará con las apps de IA que han añadido compatibilidad con CarPlay."
               },
               {
                 "t": "p",
-                "x": "Las conexiones incluyen dos HDMI 2.1, un DisplayPort 1.4 y USB-C con 90W de carga, además de un conmutador KVM integrado y dos altavoces de 5W."
+                "x": "Apple añadió la integración de CarPlay para chatbots de terceros en iOS 26.4, y la mayoría de los grandes chatbots ya la admiten. Claude, ChatGPT, Gemini, Grok, Perplexity y Copilot pueden usarse en el coche."
+              },
+              {
+                "t": "p",
+                "x": "Esas mismas apps estarán disponibles en HomeView. Para hablar con ChatGPT o Claude en CarPlay hay que abrir la app correspondiente, y es probable que HomeView funcione igual. CarPlay no admite palabras de activación, así que, aunque Apple añade la opción de usar apps de IA en HomeView, no se trata de un sustituto de Siri."
+              },
+              {
+                "t": "p",
+                "x": "Las apps de IA en HomeView requerirán un iPhone con iOS 27.3 y un HomeView con el software 27.3. Se espera que las actualizaciones del software 27.3 lleguen ya la próxima semana."
               }
             ]
           }
@@ -465,15 +405,15 @@
       }
     },
     {
-      "id": "epipad-wrist-radar-trackpad",
+      "id": "apple-watch-live-rewind-privacy",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "시계 베젤 속 레이더가\n팔뚝을 트랙패드로 바꾼다",
-      "body": "시제품 EpiPad는 AI 보정 뒤 팔뚝 동작을 92% 넘는 정확도로 읽는다.",
-      "mini_headline": "레이더로 팔뚝을 트랙패드로",
+      "headline": "Apple Watch AI\n청취에 미국 두 주 조사",
+      "body": "미국 두 주가 Apple Watch AI 청취 기능의 사생활 침해를 문제 삼았다.",
+      "mini_headline": "Watch AI 청취, 조사 대상에",
       "tool": "Gadgets",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/wearables/apple-watch-ai-listening-features-legal-scrutiny/",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
@@ -481,203 +421,239 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-            "cap": "EpiPad"
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+            "cap": "Klim Musalimov / Unsplash"
           },
           {
             "t": "p",
-            "x": "IEEE Spectrum 보도에 따르면 새 기기 EpiPad를 쓰면 팔뚝으로 기기를 조작할 수 있다. North Carolina State University(NCSU) 연구진은 이 장치를 손목 근처에 두고 밀리미터파 무선 신호로 팔뚝 위 동작을 잡아내게 했다."
+            "x": "Apple은 올해 초 새 스마트워치를 내놓으면서 오디오 인텔리전스 기능 몇 가지를 함께 발표했다. 가장 눈에 띄는 건 Live Rewind와 Siri Recap이다. 전자는 직전 15초 동안 오간 말을 되짚어 주는 기억 장치 노릇을 하고, 후자는 주변 대화를 들으며 내용을 기록한다. 그런데 직접 시험해 보니 예상보다 더 많은 것이 담겼다."
           },
           {
             "t": "p",
-            "x": "“시계 옆면의 작은 레이더 칩이 팔뚝 위 손가락 움직임과 사용 중인 손가락 수, 누르는 힘의 세기까지 알아낼 수 있다”고 NCSU 컴퓨터과학과 조교수 Chenhan Xu는 말했다. 센서 배열은 베젤 한쪽에 약 4~5mm 공간만 있으면 된다."
+            "x": "404 Media가 조사해 보니 Siri Recap은 기자가 끼지도 않은 카페 안 대화까지 담아냈다. 이어 뉴햄프셔 법무부가 Apple의 새 오디오 인텔리전스 기능을 들여다보고 있다고 밝혔고, 일리노이 법무장관실은 피해 소비자에게 민원을 내라고 권했다."
+          },
+          {
+            "t": "img",
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+            "cap": "Apple / Digital Trends"
           },
           {
             "t": "p",
-            "x": "EpiPad는 스마트워치에 멀티 핑거·압력 감지 조작을 처음 들여온 기기라고 한다. “레이더는 밀리미터에도 못 미치는 피부 움직임까지 감지한다”고 이 대학 박사과정생 Yuliang Fu는 말했다."
+            "x": "Apple은 오디오를 녹음하거나 저장하지 않고 Siri Recap은 대화를 짧게 요약할 뿐이라고 설명한다. 다만 Live Rewind는 알림음과 애니메이션으로 주변 사람에게 작동 사실을 알리지만, Siri Recap은 듣기를 시작하거나 멈출 때 착용자에게만 알린다."
+          },
+          {
+            "t": "img",
+            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+            "cap": "Apple / Digital Trends"
           },
           {
             "t": "p",
-            "x": "쓰기 전에는 딥러닝 모델의 도움을 받아 약 사 분간 보정을 거친다. 자원자 20명이 참여한 시험에서 멀티 핑거 제스처 인식 정확도는 92%를, 포스 터치 단계는 90%를 넘었다."
-          },
-          {
-            "t": "p",
-            "x": "소매 있는 옷을 입으면 정확도가 떨어진다. 전력은 스마트워치 화면의 절반 정도를 쓴다."
+            "x": "Amazon의 웨어러블 Bee도 같은 논란을 겪었다. 프라이버시 전문가들은 늘 귀를 열어 둔 AI 에이전트가 민감한 개인 정보를 드러낼 수 있고, 그 정보가 길게 보아 어디에 쓰일지는 거의 알 길이 없다고 경고했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Watch-bezel radar turns\nyour forearm into a trackpad",
-          "body": "Prototype EpiPad puts radar in a watch bezel, reading forearm gestures at over 92% accuracy after AI calibration.",
-          "mini_headline": "Radar makes the forearm a trackpad",
+          "headline": "Apple Watch AI listening\ndraws two states' scrutiny",
+          "body": "Apple Watch's Siri Recap and Live Rewind AI listening features have two US states raising privacy concerns.",
+          "mini_headline": "Watch AI listening under scrutiny",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-                "cap": "EpiPad"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Klim Musalimov / Unsplash"
               },
               {
                 "t": "p",
-                "x": "A new device called the EpiPad allows users to interact with their forearms for device control, reports IEEE Spectrum. Researchers from North Carolina State University (NCSU) placed it near the wrist, where it surveys interactions with the forearm using millimeter-wave radio signals."
+                "x": "With the introduction of its new smartwatches earlier this year, Apple announced a couple of new audio intelligence features. Two of the most notable additions to the suite are Live Rewind and Siri Recap. The former acts somewhat like a memory that recalls what was said in the previous 15 seconds, while the latter keeps an ear open for the conversations happening around you and keeps a note of them. Tests, however, have shown that the feature captures more than you might anticipate."
               },
               {
                 "t": "p",
-                "x": "“A small radar chip on the side of a watch can tell your fingers’ motion on the forearm, how many fingers you are using, and how hard you are pressing,” said Chenhan Xu, an assistant professor of computer science at NCSU. The sensor array needs only about 4 to 5mm on a bezel side."
+                "x": "Following an investigation by 404 Media, which found that Siri Recap captured conversations in a cafe that the reporter wasn't even a part of, New Hampshire's Department of Justice said it is reviewing Apple's new audio intelligence features, while the Illinois Attorney General's office encouraged affected consumers to file a complaint."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "EpiPad is claimed to be the first device that can offer multifinger and force-sensitive interactivity for smartwatches. “The radar is sensitive to skin movements smaller than a millimeter,” said Yuliang Fu, a doctoral student at the university."
+                "x": "Apple says audio isn't recorded or stored, and that Siri Recap only creates brief summaries of conversations. However, while Live Rewind plays a chime and shows an animation to alert people nearby, Siri Recap only notifies the wearer when it starts or stops listening."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "A deep learning model-assisted calibration process that lasts around four minutes is required before use. In tests with 20 volunteers, multi-finger gestures were read with more than 92% accuracy, and force touch levels with better than 90% accuracy."
-              },
-              {
-                "t": "p",
-                "x": "Sleeved garments make it less reliable, and the device uses about half the energy of a smartwatch screen."
+                "x": "Amazon's Bee wearable has also raised similar concerns, and privacy experts have warned that such always-listening AI agents can expose your sensitive private information, with little clarity about how that information is used in the long run."
               }
             ]
           }
         },
         "ko": {
-          "headline": "시계 베젤 속 레이더가\n팔뚝을 트랙패드로 바꾼다",
-          "body": "시제품 EpiPad는 AI 보정 뒤 팔뚝 동작을 92% 넘는 정확도로 읽는다.",
-          "mini_headline": "레이더로 팔뚝을 트랙패드로",
+          "headline": "Apple Watch AI\n청취에 미국 두 주 조사",
+          "body": "미국 두 주가 Apple Watch AI 청취 기능의 사생활 침해를 문제 삼았다.",
+          "mini_headline": "Watch AI 청취, 조사 대상에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-                "cap": "EpiPad"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Klim Musalimov / Unsplash"
               },
               {
                 "t": "p",
-                "x": "IEEE Spectrum 보도에 따르면 새 기기 EpiPad를 쓰면 팔뚝으로 기기를 조작할 수 있다. North Carolina State University(NCSU) 연구진은 이 장치를 손목 근처에 두고 밀리미터파 무선 신호로 팔뚝 위 동작을 잡아내게 했다."
+                "x": "Apple은 올해 초 새 스마트워치를 내놓으면서 오디오 인텔리전스 기능 몇 가지를 함께 발표했다. 가장 눈에 띄는 건 Live Rewind와 Siri Recap이다. 전자는 직전 15초 동안 오간 말을 되짚어 주는 기억 장치 노릇을 하고, 후자는 주변 대화를 들으며 내용을 기록한다. 그런데 직접 시험해 보니 예상보다 더 많은 것이 담겼다."
               },
               {
                 "t": "p",
-                "x": "“시계 옆면의 작은 레이더 칩이 팔뚝 위 손가락 움직임과 사용 중인 손가락 수, 누르는 힘의 세기까지 알아낼 수 있다”고 NCSU 컴퓨터과학과 조교수 Chenhan Xu는 말했다. 센서 배열은 베젤 한쪽에 약 4~5mm 공간만 있으면 된다."
+                "x": "404 Media가 조사해 보니 Siri Recap은 기자가 끼지도 않은 카페 안 대화까지 담아냈다. 이어 뉴햄프셔 법무부가 Apple의 새 오디오 인텔리전스 기능을 들여다보고 있다고 밝혔고, 일리노이 법무장관실은 피해 소비자에게 민원을 내라고 권했다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "EpiPad는 스마트워치에 멀티 핑거·압력 감지 조작을 처음 들여온 기기라고 한다. “레이더는 밀리미터에도 못 미치는 피부 움직임까지 감지한다”고 이 대학 박사과정생 Yuliang Fu는 말했다."
+                "x": "Apple은 오디오를 녹음하거나 저장하지 않고 Siri Recap은 대화를 짧게 요약할 뿐이라고 설명한다. 다만 Live Rewind는 알림음과 애니메이션으로 주변 사람에게 작동 사실을 알리지만, Siri Recap은 듣기를 시작하거나 멈출 때 착용자에게만 알린다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "쓰기 전에는 딥러닝 모델의 도움을 받아 약 사 분간 보정을 거친다. 자원자 20명이 참여한 시험에서 멀티 핑거 제스처 인식 정확도는 92%를, 포스 터치 단계는 90%를 넘었다."
-              },
-              {
-                "t": "p",
-                "x": "소매 있는 옷을 입으면 정확도가 떨어진다. 전력은 스마트워치 화면의 절반 정도를 쓴다."
+                "x": "Amazon의 웨어러블 Bee도 같은 논란을 겪었다. 프라이버시 전문가들은 늘 귀를 열어 둔 AI 에이전트가 민감한 개인 정보를 드러낼 수 있고, 그 정보가 길게 보아 어디에 쓰일지는 거의 알 길이 없다고 경고했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "時計ベゼルのレーダーで\n前腕がトラックパッドに",
-          "body": "試作機EpiPadは時計ベゼルのレーダーで前腕の動きを読み、AI較正後の精度は92%超だ。",
-          "mini_headline": "レーダーで前腕をトラックパッドに",
+          "headline": "Apple WatchのAI\n聴取機能に米2州が懸念",
+          "body": "Apple WatchのSiri RecapなどAI聴取機能に米2州が懸念を示した。",
+          "mini_headline": "Watch AI聴取に調査の目",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-                "cap": "EpiPad"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Klim Musalimov / Unsplash"
               },
               {
                 "t": "p",
-                "x": "EpiPadという新しいデバイスは、前腕を使って機器を操作できるようにするものだとIEEE Spectrumが報じた。North Carolina State University(NCSU)の研究チームはこれを手首の近くに配置し、ミリ波の無線信号で前腕上の操作を検知する。"
+                "x": "Appleは今年初めに新しいスマートウォッチを発表した際、いくつかの新しいオーディオインテリジェンス機能を明らかにした。中でも注目すべき追加機能がLive RewindとSiri Recapだ。前者は直前15秒間に話された内容を呼び戻す記憶のような役割を果たし、後者は周囲で交わされる会話に耳を傾けて記録しておく。しかしテストでは、この機能が想像以上に多くを拾っていることがわかった。"
               },
               {
                 "t": "p",
-                "x": "「腕時計の側面にある小さなレーダーチップで、前腕上の指の動き、使っている指の本数、押す強さまで判別できる」と、NCSUのコンピューターサイエンス助教授Chenhan Xu氏は述べた。センサーアレイに必要なのはベゼル側面の約4〜5mm だけだ。"
+                "x": "404 Mediaの調査で、Siri Recapが記者の参加していないカフェの会話まで拾っていたことが判明した。これを受けてニューハンプシャー州司法省はAppleの新しいオーディオインテリジェンス機能を調べていると述べ、イリノイ州司法長官室は影響を受けた消費者に苦情の申し立てを呼びかけた。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "EpiPadは、スマートウォッチ向けにマルチフィンガーと感圧の操作を実現する初のデバイスだとされる。「レーダーはミリ単位にも満たない皮膚の動きを捉えられる」と、同大学の博士課程学生Yuliang Fu氏は語った。"
+                "x": "Appleは音声を録音も保存もしておらず、Siri Recapは会話の短い要約を作成するだけだと説明している。ただし、Live Rewindがチャイム音とアニメーションで周囲の人に知らせるのに対し、Siri Recapは聞き取りの開始時と終了時に装着者に通知するだけだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "使用前には、ディープラーニングモデルを用いた約四分の較正が必要だ。20人のボランティアによる試験では、マルチフィンガーのジェスチャーを92%超、フォースタッチの強度を90%超の精度で読み取った。"
-              },
-              {
-                "t": "p",
-                "x": "袖のある服の上では信頼性が下がり、消費電力はスマートウォッチの画面の約半分だ。"
+                "x": "AmazonのウェアラブルBeeも同様の懸念を招いており、プライバシーの専門家は、こうした常時聞き取り型のAIエージェントが機密性の高い個人情報を露出させかねず、その情報が長期的にどう使われるのかもほとんど明らかでないと警告している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "手表表圈里的雷达\n把前臂变成触控板",
-          "body": "EpiPad原型机将雷达装进表圈，经AI校准后识别前臂手势的准确率超过92%。",
-          "mini_headline": "雷达让前臂变成触控板",
+          "headline": "Apple Watch AI\n监听功能遭美国两州审视",
+          "body": "Apple Watch的Siri Recap等AI监听功能引发美国两州隐私担忧。",
+          "mini_headline": "Watch AI监听受审视",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-                "cap": "EpiPad"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Klim Musalimov / Unsplash"
               },
               {
                 "t": "p",
-                "x": "据IEEE Spectrum报道，一款名为EpiPad的新设备可让用户通过前臂操控设备。North Carolina State University(NCSU)的研究人员将其置于手腕附近，利用毫米波无线信号感知前臂上的交互。"
+                "x": "Apple今年早些时候推出新款智能手表时，发布了几项新的音频智能功能。其中最引人注目的两项是Live Rewind和Siri Recap。前者有点像记忆，可以回想前15秒说过的话；后者则会留意你周围发生的对话并记录下来。然而测试显示，这项功能捕捉到的内容比你预想的更多。"
               },
               {
                 "t": "p",
-                "x": "“手表侧面的一颗小型雷达芯片，就能分辨你的手指在前臂上的动作、用了几根手指以及按压力度，”NCSU计算机科学助理教授Chenhan Xu表示。该传感器阵列只需占用表圈一侧约4至5mm 的空间。"
+                "x": "404 Media调查发现，Siri Recap录下了一家咖啡馆里记者根本没有参与的对话。此后，新罕布什尔州司法部表示正在审查Apple的新音频智能功能，伊利诺伊州总检察长办公室则鼓励受影响的消费者提出投诉。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "据称，EpiPad是首款能为智能手表提供多指和压力感应交互的设备。“雷达对小于一毫米的皮肤运动都很敏感，”该校博士生Yuliang Fu说。"
+                "x": "Apple表示，音频不会被录制或存储，Siri Recap只会生成简短的对话摘要。不过，Live Rewind会播放提示音并显示动画来提醒附近的人，而Siri Recap只在开始或停止收听时通知佩戴者。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "使用前需要进行约四分钟、由深度学习模型辅助的校准。在20名志愿者参与的测试中，多指手势识别准确率超过92%，力度触控等级识别准确率超过90%。"
-              },
-              {
-                "t": "p",
-                "x": "穿着带袖衣物时可靠性会下降，该设备的能耗约为智能手表屏幕的一半。"
+                "x": "Amazon的Bee可穿戴设备也引发过类似担忧。隐私专家警告，这类始终在听的AI智能体可能暴露你的敏感隐私信息，而这些信息长期会被如何使用却很不清楚。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un radar en el bisel del reloj\nhace del antebrazo un trackpad",
-          "body": "El prototipo EpiPad, con radar en el reloj, lee gestos del antebrazo con más del 92% de acierto tras calibrarse con AI.",
-          "mini_headline": "Un radar convierte el antebrazo en trackpad",
+          "headline": "Dos estados examinan la escucha\ncon IA del Apple Watch",
+          "body": "Dos estados de EE. UU. cuestionan la privacidad de Siri Recap y Live Rewind, funciones de IA del Apple Watch.",
+          "mini_headline": "La escucha con IA del Watch, bajo examen",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-                "cap": "EpiPad"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Klim Musalimov / Unsplash"
               },
               {
                 "t": "p",
-                "x": "Un nuevo dispositivo llamado EpiPad permite a los usuarios usar el antebrazo para controlar aparatos, informa IEEE Spectrum. Investigadores de la North Carolina State University (NCSU) lo colocaron cerca de la muñeca, desde donde detecta las interacciones con el antebrazo mediante señales de radio de ondas milimétricas."
+                "x": "Con la presentación de sus nuevos relojes inteligentes a principios de este año, Apple anunció un par de nuevas funciones de inteligencia de audio. Dos de las incorporaciones más destacadas son Live Rewind y Siri Recap. La primera funciona como una especie de memoria que recuerda lo dicho en los 15 segundos anteriores, mientras que la segunda permanece atenta a las conversaciones que ocurren a tu alrededor y toma nota de ellas. Sin embargo, las pruebas han demostrado que la función capta más de lo que cabría esperar."
               },
               {
                 "t": "p",
-                "x": "“Un pequeño chip de radar en el lateral de un reloj puede distinguir el movimiento de los dedos sobre el antebrazo, cuántos dedos se usan y con cuánta fuerza se presiona”, dijo Chenhan Xu, profesor adjunto de informática en la NCSU. El conjunto de sensores solo necesita unos 4 a 5mm en un lateral del bisel."
+                "x": "Tras una investigación de 404 Media, que descubrió que Siri Recap captó conversaciones en una cafetería en las que el periodista ni siquiera participaba, el Departamento de Justicia de New Hampshire afirmó que está revisando las nuevas funciones de inteligencia de audio de Apple, mientras que la oficina del fiscal general de Illinois animó a los consumidores afectados a presentar una queja."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Se afirma que EpiPad es el primer dispositivo capaz de ofrecer interacción multidedo y sensible a la presión en relojes inteligentes. “El radar es sensible a movimientos de la piel de menos de un milímetro”, dijo Yuliang Fu, estudiante de doctorado de la universidad."
+                "x": "Apple afirma que el audio no se graba ni se almacena, y que Siri Recap solo crea breves resúmenes de las conversaciones. Sin embargo, mientras Live Rewind emite un sonido y muestra una animación para avisar a las personas cercanas, Siri Recap solo notifica a quien lo lleva puesto cuando empieza o deja de escuchar."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Antes de usarlo se requiere un proceso de calibración asistido por un modelo de deep learning que dura unos cuatro minutos. En pruebas con 20 voluntarios, los gestos con varios dedos se leyeron con más del 92% de precisión, y los niveles de presión táctil, con más del 90%."
-              },
-              {
-                "t": "p",
-                "x": "La ropa con mangas lo hace menos fiable, y el dispositivo consume aproximadamente la mitad de energía que la pantalla de un reloj inteligente."
+                "x": "El wearable Bee de Amazon también ha suscitado preocupaciones similares, y los expertos en privacidad advierten que estos agentes de IA que escuchan de forma permanente pueden exponer información privada sensible, sin apenas claridad sobre cómo se usa esa información a largo plazo."
               }
             ]
           }
@@ -685,141 +661,165 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "시계 베젤 속 레이더가\n팔뚝을 트랙패드로 바꾼다",
-          "body": "시제품 EpiPad는 AI 보정 뒤 팔뚝 동작을 92% 넘는 정확도로 읽는다.",
-          "mini_headline": "레이더로 팔뚝을 트랙패드로",
+          "headline": "Apple Watch AI\n청취에 미국 두 주 조사",
+          "body": "Apple Watch AI 청취 기능에 미국 두 주가 사생활 우려를 제기했다.",
+          "mini_headline": "Watch AI 청취, 조사 대상에",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-                "cap": "EpiPad"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Klim Musalimov / Unsplash"
               },
               {
                 "t": "p",
-                "x": "EpiPad라는 새 기기는 사용자가 팔뚝으로 기기를 조작하게 해 준다고 IEEE Spectrum이 보도했다. North Carolina State University(NCSU) 연구진은 이 장치를 손목 근처에 두고, 밀리미터파 무선 신호로 팔뚝 위의 동작을 감지하게 했다."
+                "x": "Apple은 올해 초 새 스마트워치를 선보이며 새로운 오디오 인텔리전스 기능 몇 가지를 발표했다. 그중 가장 눈에 띄는 추가 기능은 Live Rewind와 Siri Recap이다. 전자는 직전 15초 동안 오간 말을 되짚어 주는 일종의 기억처럼 작동하고, 후자는 주변에서 오가는 대화에 귀를 열어 두고 내용을 기록한다. 그러나 테스트 결과 이 기능은 예상보다 더 많은 것을 담아내는 것으로 나타났다."
               },
               {
                 "t": "p",
-                "x": "“시계 옆면의 작은 레이더 칩이 팔뚝 위 손가락 움직임과 사용 중인 손가락 수, 누르는 힘의 세기까지 알아낼 수 있다”고 NCSU 컴퓨터과학과 조교수 Chenhan Xu는 말했다. 센서 배열은 베젤 한쪽에 약 4~5mm 공간만 있으면 된다."
+                "x": "404 Media는 조사 과정에서 Siri Recap이 기자가 참여하지도 않은 카페 안 대화까지 담아낸 사실을 확인했다. 이후 뉴햄프셔 법무부는 Apple의 새 오디오 인텔리전스 기능을 검토하고 있다고 밝혔고, 일리노이 법무장관실은 피해를 본 소비자에게 민원을 제기하라고 권했다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "EpiPad는 스마트워치에 멀티 핑거와 압력 감지 상호작용을 제공하는 첫 기기라고 한다. “레이더는 밀리미터에도 못 미치는 피부 움직임까지 감지한다”고 이 대학 박사과정생 Yuliang Fu는 말했다."
+                "x": "Apple은 오디오를 녹음하거나 저장하지 않으며, Siri Recap은 대화의 짧은 요약만 만든다고 설명한다. 하지만 Live Rewind는 주변 사람에게 알리려고 알림음을 내고 애니메이션을 보여 주는 반면, Siri Recap은 듣기를 시작하거나 멈출 때 착용자에게만 알린다."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "사용 전에는 딥러닝 모델이 돕는 약 사 분간의 보정 과정을 거쳐야 한다. 자원자 20명을 대상으로 한 시험에서 멀티 핑거 제스처는 92%가 넘는 정확도로, 포스 터치 단계는 90%가 넘는 정확도로 인식됐다."
-              },
-              {
-                "t": "p",
-                "x": "소매가 있는 옷을 입으면 정확도가 떨어지며, 기기의 전력 소모는 스마트워치 화면의 절반 정도다."
+                "x": "Amazon의 웨어러블 Bee도 비슷한 우려를 낳았다. 프라이버시 전문가들은 이처럼 늘 듣고 있는 AI 에이전트가 민감한 개인 정보를 노출할 수 있으며, 그 정보가 장기적으로 어떻게 쓰이는지는 거의 알 수 없다고 경고했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "時計ベゼルのレーダーで\n前腕がトラックパッドに",
-          "body": "試作機EpiPadは時計ベゼルのレーダーで前腕の動きを読み、AI較正後の精度は92%超だ。",
-          "mini_headline": "レーダーで前腕をトラックパッドに",
+          "headline": "Apple WatchのAI\n聴取機能に米2州が懸念",
+          "body": "Apple WatchのSiri RecapなどAI聴取機能に米2州が懸念を示した。",
+          "mini_headline": "Watch AI聴取に調査の目",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-                "cap": "EpiPad"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Klim Musalimov / Unsplash"
               },
               {
                 "t": "p",
-                "x": "EpiPadという新しいデバイスは、前腕を使って機器を操作できるようにするものだとIEEE Spectrumが報じた。North Carolina State University(NCSU)の研究チームはこれを手首の近くに配置し、ミリ波の無線信号で前腕上の操作を検知する。"
+                "x": "Appleは今年初めに新しいスマートウォッチを発表した際、いくつかの新しいオーディオインテリジェンス機能を明らかにした。中でも注目すべき追加機能がLive RewindとSiri Recapだ。前者は直前15秒間に話された内容を呼び戻す記憶のような役割を果たし、後者は周囲で交わされる会話に耳を傾けて記録しておく。しかしテストでは、この機能が想像以上に多くを拾っていることがわかった。"
               },
               {
                 "t": "p",
-                "x": "「腕時計の側面にある小さなレーダーチップで、前腕上の指の動き、使っている指の本数、押す強さまで判別できる」と、NCSUのコンピューターサイエンス助教授Chenhan Xu氏は述べた。センサーアレイに必要なのはベゼル側面の約4〜5mm だけだ。"
+                "x": "404 Mediaの調査で、Siri Recapが記者の参加していないカフェの会話まで拾っていたことが判明した。これを受けてニューハンプシャー州司法省はAppleの新しいオーディオインテリジェンス機能を調べていると述べ、イリノイ州司法長官室は影響を受けた消費者に苦情の申し立てを呼びかけた。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "EpiPadは、スマートウォッチ向けにマルチフィンガーと感圧の操作を実現する初のデバイスだとされる。「レーダーはミリ単位にも満たない皮膚の動きを捉えられる」と、同大学の博士課程学生Yuliang Fu氏は語った。"
+                "x": "Appleは音声を録音も保存もしておらず、Siri Recapは会話の短い要約を作成するだけだと説明している。ただし、Live Rewindがチャイム音とアニメーションで周囲の人に知らせるのに対し、Siri Recapは聞き取りの開始時と終了時に装着者に通知するだけだ。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "使用前には、ディープラーニングモデルを用いた約四分の較正が必要だ。20人のボランティアによる試験では、マルチフィンガーのジェスチャーを92%超、フォースタッチの強度を90%超の精度で読み取った。"
-              },
-              {
-                "t": "p",
-                "x": "袖のある服の上では信頼性が下がり、消費電力はスマートウォッチの画面の約半分だ。"
+                "x": "AmazonのウェアラブルBeeも同様の懸念を招いており、プライバシーの専門家は、こうした常時聞き取り型のAIエージェントが機密性の高い個人情報を露出させかねず、その情報が長期的にどう使われるのかもほとんど明らかでないと警告している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "手表表圈里的雷达\n把前臂变成触控板",
-          "body": "EpiPad原型机将雷达装进表圈，经AI校准后识别前臂手势的准确率超过92%。",
-          "mini_headline": "雷达让前臂变成触控板",
+          "headline": "Apple Watch AI\n监听功能遭美国两州审视",
+          "body": "Apple Watch的Siri Recap等AI监听功能引发美国两州隐私担忧。",
+          "mini_headline": "Watch AI监听受审视",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-                "cap": "EpiPad"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Klim Musalimov / Unsplash"
               },
               {
                 "t": "p",
-                "x": "据IEEE Spectrum报道，一款名为EpiPad的新设备可让用户通过前臂操控设备。North Carolina State University(NCSU)的研究人员将其置于手腕附近，利用毫米波无线信号感知前臂上的交互。"
+                "x": "Apple今年早些时候推出新款智能手表时，发布了几项新的音频智能功能。其中最引人注目的两项是Live Rewind和Siri Recap。前者有点像记忆，可以回想前15秒说过的话；后者则会留意你周围发生的对话并记录下来。然而测试显示，这项功能捕捉到的内容比你预想的更多。"
               },
               {
                 "t": "p",
-                "x": "“手表侧面的一颗小型雷达芯片，就能分辨你的手指在前臂上的动作、用了几根手指以及按压力度，”NCSU计算机科学助理教授Chenhan Xu表示。该传感器阵列只需占用表圈一侧约4至5mm 的空间。"
+                "x": "404 Media调查发现，Siri Recap录下了一家咖啡馆里记者根本没有参与的对话。此后，新罕布什尔州司法部表示正在审查Apple的新音频智能功能，伊利诺伊州总检察长办公室则鼓励受影响的消费者提出投诉。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "据称，EpiPad是首款能为智能手表提供多指和压力感应交互的设备。“雷达对小于一毫米的皮肤运动都很敏感，”该校博士生Yuliang Fu说。"
+                "x": "Apple表示，音频不会被录制或存储，Siri Recap只会生成简短的对话摘要。不过，Live Rewind会播放提示音并显示动画来提醒附近的人，而Siri Recap只在开始或停止收听时通知佩戴者。"
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "使用前需要进行约四分钟、由深度学习模型辅助的校准。在20名志愿者参与的测试中，多指手势识别准确率超过92%，力度触控等级识别准确率超过90%。"
-              },
-              {
-                "t": "p",
-                "x": "穿着带袖衣物时可靠性会下降，该设备的能耗约为智能手表屏幕的一半。"
+                "x": "Amazon的Bee可穿戴设备也引发过类似担忧。隐私专家警告，这类始终在听的AI智能体可能暴露你的敏感隐私信息，而这些信息长期会被如何使用却很不清楚。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un radar en el bisel del reloj\nhace del antebrazo un trackpad",
-          "body": "El prototipo EpiPad, con radar en el reloj, lee gestos del antebrazo con más del 92% de acierto tras calibrarse con AI.",
-          "mini_headline": "Un radar convierte el antebrazo en trackpad",
+          "headline": "Dos estados examinan la escucha\ncon IA del Apple Watch",
+          "body": "Dos estados de EE. UU. cuestionan la privacidad de Siri Recap y Live Rewind, funciones de IA del Apple Watch.",
+          "mini_headline": "La escucha con IA del Watch, bajo examen",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR.jpg",
-                "cap": "EpiPad"
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+                "cap": "Klim Musalimov / Unsplash"
               },
               {
                 "t": "p",
-                "x": "Un nuevo dispositivo llamado EpiPad permite a los usuarios usar el antebrazo para controlar aparatos, informa IEEE Spectrum. Investigadores de la North Carolina State University (NCSU) lo colocaron cerca de la muñeca, desde donde detecta las interacciones con el antebrazo mediante señales de radio de ondas milimétricas."
+                "x": "Con la presentación de sus nuevos relojes inteligentes a principios de este año, Apple anunció un par de nuevas funciones de inteligencia de audio. Dos de las incorporaciones más destacadas son Live Rewind y Siri Recap. La primera funciona como una especie de memoria que recuerda lo dicho en los 15 segundos anteriores, mientras que la segunda permanece atenta a las conversaciones que ocurren a tu alrededor y toma nota de ellas. Sin embargo, las pruebas han demostrado que la función capta más de lo que cabría esperar."
               },
               {
                 "t": "p",
-                "x": "“Un pequeño chip de radar en el lateral de un reloj puede distinguir el movimiento de los dedos sobre el antebrazo, cuántos dedos se usan y con cuánta fuerza se presiona”, dijo Chenhan Xu, profesor adjunto de informática en la NCSU. El conjunto de sensores solo necesita unos 4 a 5mm en un lateral del bisel."
+                "x": "Tras una investigación de 404 Media, que descubrió que Siri Recap captó conversaciones en una cafetería en las que el periodista ni siquiera participaba, el Departamento de Justicia de New Hampshire afirmó que está revisando las nuevas funciones de inteligencia de audio de Apple, mientras que la oficina del fiscal general de Illinois animó a los consumidores afectados a presentar una queja."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Se afirma que EpiPad es el primer dispositivo capaz de ofrecer interacción multidedo y sensible a la presión en relojes inteligentes. “El radar es sensible a movimientos de la piel de menos de un milímetro”, dijo Yuliang Fu, estudiante de doctorado de la universidad."
+                "x": "Apple afirma que el audio no se graba ni se almacena, y que Siri Recap solo crea breves resúmenes de las conversaciones. Sin embargo, mientras Live Rewind emite un sonido y muestra una animación para avisar a las personas cercanas, Siri Recap solo notifica a quien lo lleva puesto cuando empieza o deja de escuchar."
+              },
+              {
+                "t": "img",
+                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+                "cap": "Apple / Digital Trends"
               },
               {
                 "t": "p",
-                "x": "Antes de usarlo se requiere un proceso de calibración asistido por un modelo de deep learning que dura unos cuatro minutos. En pruebas con 20 voluntarios, los gestos con varios dedos se leyeron con más del 92% de precisión, y los niveles de presión táctil, con más del 90%."
-              },
-              {
-                "t": "p",
-                "x": "La ropa con mangas lo hace menos fiable, y el dispositivo consume aproximadamente la mitad de energía que la pantalla de un reloj inteligente."
+                "x": "El wearable Bee de Amazon también ha suscitado preocupaciones similares, y los expertos en privacidad advierten que estos agentes de IA que escuchan de forma permanente pueden exponer información privada sensible, sin apenas claridad sobre cómo se usa esa información a largo plazo."
               }
             ]
           }
@@ -827,15 +827,15 @@
       }
     },
     {
-      "id": "pixelwatch-wearos71-gemini-widgets",
+      "id": "claude-tello-drone-pilot",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Pixel Watch에서\n글로 쓰면 위젯이 된다",
-      "body": "Wear OS 7.1은 글로 위젯을 짓고 폰으로 Pixel Watch 잠금을 푼다.",
-      "mini_headline": "글로 쓰면 워치 위젯이 된다",
+      "headline": "Claude가 조종한\n$100 드론이 그림 찾아",
+      "body": "Claude가 Tello로 문을 지났지만 5.6초씩 생각해 단계당 9초 걸렸다.",
+      "mini_headline": "$100 드론 모는 Claude",
       "tool": "Gadgets",
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
       "accent": "#7928ca",
       "motif": "headset",
       "full": {
@@ -843,221 +843,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+            "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
           },
           {
             "t": "p",
-            "x": "Wear OS 7.1 소프트웨어 업데이트로 Pixel Watch에 새 기능 두 가지가 추가된다. Pixel 폰으로 Pixel Watch 잠금을 풀 수 있고, 원하는 위젯을 일반 텍스트로 설명해 직접 만들 수도 있다."
+            "x": "소프트웨어 개발자 Oleksandr Gorpynich는 $100짜리 Ryze Tello 드론을 Anthropic의 Claude에게 맡겼다. 드론은 평면도 없이 스스로 문을 지나 그림을 찾아냈다. 비행마다 단계당 약 9초씩 걸려 2분 안쪽에 그림을 찾았는데, 그 시간의 약 60%는 Claude가 생각하는 데 썼다."
+          },
+          {
+            "t": "video",
+            "yt": "37oPKedHoZQ"
           },
           {
             "t": "p",
-            "x": "폰으로 잠금을 풀려면 초광대역(UWB)을 지원해야 하고, 워치가 연결된 폰에서 다섯 피트 안에 있어야 한다. 대상 폰은 Pixel 8 Pro, Pixel 8 XL, Pixel 8 Fold 이후 모델이고, 대상 워치는 Pixel Watch 3, 4, 5다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+            "x": "드론에는 전방 카메라 하나와 아래쪽 높이 센서가 달렸을 뿐 장애물 센서는 없다. 영상 디코딩은 개발자의 Mac이 맡고, 가장 최근 이미지에 Depth Anything V2를 돌린다. 깊이 값으로 볼 때 드론이 어떤 물체와 0.35 m 안으로 가까워질 것 같으면 충돌 방지 장치가 이동을 막는다. Claude는 명령을 직접 보내지 않고 도구 호출로 드론을 움직인다."
           },
           {
             "t": "p",
-            "x": "Wear OS 7.1에서 Pixel Watch 사용자는 일반 텍스트로 설명만 하면 위젯을 만든다. 다만 워치가 인터넷에 연결되고 Google 계정에 로그인된 상태여야 한다. 이메일 같은 개인 정보를 띄우려면 Pixel 폰에서 Workspace를 Gemini에 연결하고 Pixel Watch의 기본 어시스턴트를 Gemini로 바꿔야 한다."
+            "x": "단계당 약 9초 가운데 이미지에 0.5초, 깊이 모델에 0.1초, Claude의 판단에 5.6초, 실제 이동에 2~3초가 든다. Gorpynich는 실시간 비행이라면 드론 판단 대부분이 “밀리초 단위 지연으로 이뤄져야 한다”고 썼다."
           },
           {
             "t": "p",
-            "x": "기본 위젯을 길게 누른 뒤 마지막 위치까지 밀어 “Add new”와 “Create”를 고르고, 위젯이 할 일을 입력하거나 말한 다음 “Add to watch”를 누르면 된다."
-          },
-          {
-            "t": "p",
-            "x": "업데이트는 앞으로 몇 주 동안 차례로 배포된다. 시기는 통신사와 기기마다 다르다."
+            "x": "그가 먼저 꼽은 해법은 속도다. 전문 제공업체나 모델을 쓰면 언젠가 Mac에서 로컬로, 혹은 Nvidia Jetson 같은 하드웨어를 단 더 큰 드론에서 돌릴 수 있다. 그가 그리는 최종 목표는 허리케인 뒤 수색·구조 같은 위험한 일을 맡는 자율 드론이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Pixel Watch turns plain-text\nprompts into widgets",
-          "body": "Wear OS 7.1 lets Pixel Watch owners create widgets by describing them in plain text and adds phone auto-unlock.",
-          "mini_headline": "Text prompts become watch widgets",
+          "headline": "Claude flies a $100 drone\nto find a hidden picture",
+          "body": "Claude flew a sensorless Ryze Tello through a doorway, but 5.6 seconds of thinking stretched each step to 9 seconds.",
+          "mini_headline": "Claude pilots a $100 drone",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Two new Pixel Watch features are arriving in the Wear OS 7.1 software update: Users can now unlock their Pixel Watches with their Pixel phones and create whatever widgets their hearts desire by describing them in plain text."
+                "x": "Software developer Oleksandr Gorpynich had Anthropic's Claude navigate a $100 Ryze Tello drone through a doorway and locate a picture all on its own, even without a floor plan. Each flight found the picture in less than two minutes at about 9 seconds per step, with Claude's thinking taking up about 60% of that."
+              },
+              {
+                "t": "video",
+                "yt": "37oPKedHoZQ"
               },
               {
                 "t": "p",
-                "x": "The phone unlock feature requires ultra-wideband (UWB) support, and the watch must be within five feet of a connected phone. Eligible phones include the Pixel 8 Pro, Pixel 8 XL and Pixel 8 Fold and later; eligible watches are the Pixel Watch 3, 4 and 5."
-              },
-              {
-                "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+                "x": "The drone has one forward camera and a downward height sensor, but no obstacle sensors. The developer's Mac decodes the video and runs Depth Anything V2 on the latest picture; if the depth reading shows the drone would end closer than 0.35 m to something, a collision guard refuses the move. Claude never sends the command itself, relying on tool calls instead."
               },
               {
                 "t": "p",
-                "x": "With Wear OS 7.1, Pixel Watch users can create a widget simply by describing it in plain text. The watch needs an internet connection and a signed-in Google account. To show personal information such as emails, you’ll need to connect Workspace to Gemini on your Pixel phone and set Gemini as the default assistant on your Pixel Watch."
+                "x": "Of the approximately 9 seconds needed per step, only 0.5 seconds are needed for the picture, 0.1 for the depth model, 5.6 for Claude to decide, and 2 to 3 seconds to actually carry out the move. Gorpynich writes that in real-time flight, most drone decisions “must be made at millisecond latency.”"
               },
               {
                 "t": "p",
-                "x": "Hold a default widget, swipe to the last position, select “Add new” and “Create,” then type or speak what you want the widget to do and select “Add to watch.”"
-              },
-              {
-                "t": "p",
-                "x": "The update rolls out over the next few weeks, with timing depending on carriers and devices."
+                "x": "His first fix is speed: a specialized provider or model, which could eventually run locally on the Mac or on a larger drone with hardware like the Nvidia Jetson. The end goal, he argues, is autonomous drones taking on dangerous work such as search and rescue after hurricanes."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Pixel Watch에서\n글로 쓰면 위젯이 된다",
-          "body": "Wear OS 7.1은 글로 위젯을 짓고 폰으로 Pixel Watch 잠금을 푼다.",
-          "mini_headline": "글로 쓰면 워치 위젯이 된다",
+          "headline": "Claude가 조종한\n$100 드론이 그림 찾아",
+          "body": "Claude가 Tello로 문을 지났지만 5.6초씩 생각해 단계당 9초 걸렸다.",
+          "mini_headline": "$100 드론 모는 Claude",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1 소프트웨어 업데이트로 Pixel Watch에 새 기능 두 가지가 추가된다. Pixel 폰으로 Pixel Watch 잠금을 풀 수 있고, 원하는 위젯을 일반 텍스트로 설명해 직접 만들 수도 있다."
+                "x": "소프트웨어 개발자 Oleksandr Gorpynich는 $100짜리 Ryze Tello 드론을 Anthropic의 Claude에게 맡겼다. 드론은 평면도 없이 스스로 문을 지나 그림을 찾아냈다. 비행마다 단계당 약 9초씩 걸려 2분 안쪽에 그림을 찾았는데, 그 시간의 약 60%는 Claude가 생각하는 데 썼다."
+              },
+              {
+                "t": "video",
+                "yt": "37oPKedHoZQ"
               },
               {
                 "t": "p",
-                "x": "폰으로 잠금을 풀려면 초광대역(UWB)을 지원해야 하고, 워치가 연결된 폰에서 다섯 피트 안에 있어야 한다. 대상 폰은 Pixel 8 Pro, Pixel 8 XL, Pixel 8 Fold 이후 모델이고, 대상 워치는 Pixel Watch 3, 4, 5다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+                "x": "드론에는 전방 카메라 하나와 아래쪽 높이 센서가 달렸을 뿐 장애물 센서는 없다. 영상 디코딩은 개발자의 Mac이 맡고, 가장 최근 이미지에 Depth Anything V2를 돌린다. 깊이 값으로 볼 때 드론이 어떤 물체와 0.35 m 안으로 가까워질 것 같으면 충돌 방지 장치가 이동을 막는다. Claude는 명령을 직접 보내지 않고 도구 호출로 드론을 움직인다."
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1에서 Pixel Watch 사용자는 일반 텍스트로 설명만 하면 위젯을 만든다. 다만 워치가 인터넷에 연결되고 Google 계정에 로그인된 상태여야 한다. 이메일 같은 개인 정보를 띄우려면 Pixel 폰에서 Workspace를 Gemini에 연결하고 Pixel Watch의 기본 어시스턴트를 Gemini로 바꿔야 한다."
+                "x": "단계당 약 9초 가운데 이미지에 0.5초, 깊이 모델에 0.1초, Claude의 판단에 5.6초, 실제 이동에 2~3초가 든다. Gorpynich는 실시간 비행이라면 드론 판단 대부분이 “밀리초 단위 지연으로 이뤄져야 한다”고 썼다."
               },
               {
                 "t": "p",
-                "x": "기본 위젯을 길게 누른 뒤 마지막 위치까지 밀어 “Add new”와 “Create”를 고르고, 위젯이 할 일을 입력하거나 말한 다음 “Add to watch”를 누르면 된다."
-              },
-              {
-                "t": "p",
-                "x": "업데이트는 앞으로 몇 주 동안 차례로 배포된다. 시기는 통신사와 기기마다 다르다."
+                "x": "그가 먼저 꼽은 해법은 속도다. 전문 제공업체나 모델을 쓰면 언젠가 Mac에서 로컬로, 혹은 Nvidia Jetson 같은 하드웨어를 단 더 큰 드론에서 돌릴 수 있다. 그가 그리는 최종 목표는 허리케인 뒤 수색·구조 같은 위험한 일을 맡는 자율 드론이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Pixel Watchが\n文章からウィジェット生成",
-          "body": "Wear OS 7.1はPixel Watchに文章でのウィジェット作成とスマホ解除を足す。",
-          "mini_headline": "文章がウォッチのウィジェットに",
+          "headline": "Claudeが操る\n$100ドローンで絵を探す",
+          "body": "ClaudeはRyze Telloで扉を抜けたが、5.6秒の思考で1歩に9秒かかった。",
+          "mini_headline": "Claudeが$100ドローンを操縦",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1のソフトウェアアップデートで、Pixel Watchに二つの新機能が加わる。PixelスマホでPixel Watchのロックを解除できるようになり、さらに欲しいウィジェットを普通の文章で説明するだけで自由に作成できる。"
+                "x": "ソフトウェア開発者のOleksandr Gorpynichは、AnthropicのClaudeに$100のRyze Telloドローンを操縦させ、間取り図なしで自力でドアを抜けて絵を見つけさせた。各フライトでは1ステップ約9秒のペースで2分足らずで絵を見つけ、その約60%をClaudeの思考が占めた。"
+              },
+              {
+                "t": "video",
+                "yt": "37oPKedHoZQ"
               },
               {
                 "t": "p",
-                "x": "スマホでのロック解除には超広帯域(UWB)への対応が必要で、ウォッチは接続中のスマホから五フィート以内になければならない。対象スマホはPixel 8 Pro、Pixel 8 XL、Pixel 8 Fold以降、対象ウォッチはPixel Watch 3、4、5だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+                "x": "このドローンには前方カメラ1台と下向きの高度センサーがあるが、障害物センサーはない。開発者のMacが映像をデコードし、最新の画像にDepth Anything V2を実行する。深度の読み取りからドローンが何かに0.35 m 未満まで近づくと判断されると、衝突ガードが移動を拒否する。Claude自身はコマンドを送らず、ツール呼び出しに頼る。"
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1では、Pixel Watchのユーザーが普通の文章で説明するだけでウィジェットを作れる。ウォッチはインターネットに接続され、Googleアカウントにサインインしている必要がある。メールなどの個人情報を表示するには、PixelスマホでWorkspaceをGeminiに接続し、Pixel WatchでGeminiをデフォルトのアシスタントに設定しなければならない。"
+                "x": "1ステップに必要な約9秒のうち、画像に0.5秒、深度モデルに0.1秒、Claudeの判断に5.6秒、実際の移動に2〜3秒かかる。Gorpynichは、リアルタイム飛行ではドローンの判断の大半が「ミリ秒単位の遅延で行われなければならない」と書いている。"
               },
               {
                 "t": "p",
-                "x": "デフォルトのウィジェットを長押しし、最後の位置までスワイプして「Add new」と「Create」を選び、ウィジェットにさせたいことを入力するか話しかけてから「Add to watch」を選ぶ。"
-              },
-              {
-                "t": "p",
-                "x": "アップデートは今後数週間かけて配信され、時期は通信事業者や端末によって異なる。"
+                "x": "彼が最初に挙げる改善策は速度だ。専用のプロバイダーやモデルを使えば、いずれMac上でローカルに、あるいはNvidia Jetsonのようなハードウェアを積んだ大型ドローン上で動かせる可能性がある。最終的な目標は、ハリケーン後の捜索救助のような危険な仕事を担う自律型ドローンだと彼は主張する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Pixel Watch\n用文字描述即可生成小组件",
-          "body": "Wear OS 7.1让Pixel Watch用文字描述即可创建小组件，并新增手机自动解锁。",
-          "mini_headline": "文字提示变成手表小组件",
+          "headline": "Claude驾驶\n$100无人机寻找隐藏图片",
+          "body": "Claude驾驶无传感器的Ryze Tello穿过门口，但5.6秒的思考让每步耗时9秒。",
+          "mini_headline": "Claude操控$100无人机",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1软件更新为Pixel Watch带来两项新功能：用户现在可以用Pixel手机解锁Pixel Watch，还能用普通文字描述，随心创建想要的小组件。"
+                "x": "软件开发者Oleksandr Gorpynich让Anthropic的Claude操控一架$100的Ryze Tello无人机，在没有平面图的情况下自主穿过门口并找到一幅图片。每次飞行都在不到两分钟内找到图片，每步约9秒，其中约60%的时间用于Claude思考。"
+              },
+              {
+                "t": "video",
+                "yt": "37oPKedHoZQ"
               },
               {
                 "t": "p",
-                "x": "手机解锁功能需要超宽带(UWB)支持，且手表须在已连接手机的五英尺范围内。支持的手机包括Pixel 8 Pro、Pixel 8 XL和Pixel 8 Fold及后续机型；支持的手表为Pixel Watch 3、4和5。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+                "x": "这架无人机有一个前置摄像头和一个朝下的高度传感器，但没有避障传感器。开发者的Mac负责解码视频，并对最新画面运行Depth Anything V2；如果深度读数显示无人机最终会与某物相距不到0.35 m，防撞机制就会拒绝该动作。Claude从不直接发送指令，而是依靠工具调用。"
               },
               {
                 "t": "p",
-                "x": "借助Wear OS 7.1，Pixel Watch用户只需用普通文字描述就能创建小组件。手表需要联网并登录Google账号。若要显示电子邮件等个人信息，需在Pixel手机上将Workspace连接到Gemini，并在Pixel Watch上把Gemini设为默认助手。"
+                "x": "每步所需的约9秒中，画面只需0.5秒，深度模型0.1秒，Claude决策5.6秒，实际执行动作2到3秒。Gorpynich写道，在实时飞行中，大多数无人机决策“必须在毫秒级延迟内做出”。"
               },
               {
                 "t": "p",
-                "x": "长按一个默认小组件，滑到最后一个位置，选择“Add new”和“Create”，然后输入或说出你希望小组件做什么，再选择“Add to watch”。"
-              },
-              {
-                "t": "p",
-                "x": "此次更新将在未来几周内陆续推送，具体时间取决于运营商和设备。"
+                "x": "他的首要改进是速度：采用专门的服务商或模型，最终可能在Mac上本地运行，或在搭载Nvidia Jetson等硬件的更大型无人机上运行。他认为，最终目标是让自主无人机承担飓风过后搜救等危险工作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pixel Watch convierte texto\nsimple en widgets",
-          "body": "Con Wear OS 7.1, el Pixel Watch crea widgets a partir de texto simple y se desbloquea con el teléfono.",
-          "mini_headline": "El texto se convierte en widgets del reloj",
+          "headline": "Claude pilota un dron de $100\npara hallar una imagen oculta",
+          "body": "Claude llevó un Ryze Tello sin sensores por una puerta; pensar 5.6 segundos alargó cada paso a 9 segundos.",
+          "mini_headline": "Claude pilota un dron de $100",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Dos nuevas funciones del Pixel Watch llegan con la actualización de software Wear OS 7.1: los usuarios ya pueden desbloquear su Pixel Watch con su teléfono Pixel y crear los widgets que quieran describiéndolos con texto simple."
+                "x": "El desarrollador de software Oleksandr Gorpynich hizo que Claude, de Anthropic, guiara un dron Ryze Tello de $100 a través de una puerta y localizara una imagen por sí solo, incluso sin un plano. Cada vuelo encontró la imagen en menos de dos minutos, a unos 9 segundos por paso, y el razonamiento de Claude ocupó cerca del 60% de ese tiempo."
+              },
+              {
+                "t": "video",
+                "yt": "37oPKedHoZQ"
               },
               {
                 "t": "p",
-                "x": "El desbloqueo con el teléfono requiere compatibilidad con banda ultraancha (UWB), y el reloj debe estar a menos de cinco pies de un teléfono conectado. Los teléfonos compatibles incluyen el Pixel 8 Pro, el Pixel 8 XL y el Pixel 8 Fold y posteriores; los relojes compatibles son el Pixel Watch 3, 4 y 5."
-              },
-              {
-                "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+                "x": "El dron tiene una cámara frontal y un sensor de altura orientado hacia abajo, pero ningún sensor de obstáculos. El Mac del desarrollador decodifica el video y ejecuta Depth Anything V2 sobre la imagen más reciente; si la lectura de profundidad indica que el dron quedaría a menos de 0.35 m de algo, un sistema anticolisión rechaza el movimiento. Claude nunca envía la orden directamente, sino que recurre a llamadas a herramientas."
               },
               {
                 "t": "p",
-                "x": "Con Wear OS 7.1, los usuarios de Pixel Watch pueden crear un widget con solo describirlo en texto simple. El reloj necesita conexión a internet y una cuenta de Google iniciada. Para mostrar información personal, como correos electrónicos, hay que conectar Workspace a Gemini en el teléfono Pixel y configurar Gemini como asistente predeterminado en el Pixel Watch."
+                "x": "De los aproximadamente 9 segundos que requiere cada paso, solo 0.5 segundos corresponden a la imagen, 0.1 al modelo de profundidad, 5.6 a la decisión de Claude y de 2 a 3 segundos a ejecutar el movimiento. Gorpynich escribe que, en vuelo en tiempo real, la mayoría de las decisiones de un dron “deben tomarse con una latencia de milisegundos”."
               },
               {
                 "t": "p",
-                "x": "Hay que mantener presionado un widget predeterminado, deslizar hasta la última posición, seleccionar “Add new” y “Create”, escribir o decir lo que se quiere que haga el widget y seleccionar “Add to watch”."
-              },
-              {
-                "t": "p",
-                "x": "La actualización se distribuirá en las próximas semanas, y el momento dependerá del operador y del dispositivo."
+                "x": "Su primera solución es la velocidad: un proveedor o modelo especializado, que con el tiempo podría ejecutarse localmente en el Mac o en un dron más grande con hardware como Nvidia Jetson. El objetivo final, sostiene, son drones autónomos que asuman trabajos peligrosos como la búsqueda y el rescate tras huracanes."
               }
             ]
           }
@@ -1065,153 +1041,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Pixel Watch에서\n글로 쓰면 위젯이 된다",
-          "body": "Wear OS 7.1은 글로 위젯을 짓고 폰으로 Pixel Watch 잠금을 푼다.",
-          "mini_headline": "글로 쓰면 워치 위젯이 된다",
+          "headline": "Claude가 조종한\n$100 드론이 그림 찾다",
+          "body": "Claude가 Tello로 문을 지났지만 5.6초 사고로 단계당 9초 걸렸다.",
+          "mini_headline": "$100 드론 모는 Claude",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1 소프트웨어 업데이트로 Pixel Watch에 새 기능 두 가지가 들어온다. 이제 사용자는 Pixel 폰으로 Pixel Watch 잠금을 풀 수 있고, 원하는 위젯을 일반 텍스트로 설명해 마음대로 만들 수 있다."
+                "x": "소프트웨어 개발자 Oleksandr Gorpynich는 Anthropic의 Claude에게 $100짜리 Ryze Tello 드론을 맡겨, 평면도 없이도 스스로 문을 통과해 그림을 찾게 했다. 매 비행에서 단계당 약 9초 속도로 2분이 안 돼 그림을 찾았고, 그 시간의 약 60%를 Claude의 사고가 차지했다."
+              },
+              {
+                "t": "video",
+                "yt": "37oPKedHoZQ"
               },
               {
                 "t": "p",
-                "x": "폰 잠금 해제 기능은 초광대역(UWB) 지원이 필요하며, 워치는 연결된 폰에서 다섯 피트 안에 있어야 한다. 대상 폰은 Pixel 8 Pro, Pixel 8 XL, Pixel 8 Fold 이후 모델이고, 대상 워치는 Pixel Watch 3, 4, 5다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+                "x": "드론에는 전방 카메라 하나와 아래를 향한 높이 센서가 있지만 장애물 센서는 없다. 개발자의 Mac이 영상을 디코딩하고 최신 이미지에 Depth Anything V2를 돌린다. 깊이 측정값상 드론이 어떤 물체와 0.35 m 이내로 가까워질 것으로 나오면 충돌 방지 장치가 이동을 거부한다. Claude는 명령을 직접 보내지 않고 도구 호출에 의존한다."
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1에서 Pixel Watch 사용자는 일반 텍스트로 설명하기만 하면 위젯을 만들 수 있다. 워치는 인터넷에 연결돼 있고 Google 계정에 로그인돼 있어야 한다. 이메일 같은 개인 정보를 표시하려면 Pixel 폰에서 Workspace를 Gemini에 연결하고, Pixel Watch의 기본 어시스턴트를 Gemini로 설정해야 한다."
+                "x": "단계당 필요한 약 9초 가운데 이미지에는 0.5초, 깊이 모델에는 0.1초, Claude의 판단에는 5.6초, 실제 이동에는 2~3초가 걸린다. Gorpynich는 실시간 비행에서 드론의 판단 대부분이 “밀리초 단위 지연으로 이뤄져야 한다”고 썼다."
               },
               {
                 "t": "p",
-                "x": "기본 위젯을 길게 누른 뒤 마지막 위치까지 밀어 “Add new”와 “Create”를 고르고, 위젯이 할 일을 입력하거나 말한 다음 “Add to watch”를 선택하면 된다."
-              },
-              {
-                "t": "p",
-                "x": "업데이트는 앞으로 몇 주에 걸쳐 배포되며, 시기는 통신사와 기기에 따라 다르다."
+                "x": "그가 내놓은 첫 해법은 속도다. 전문 제공업체나 모델을 쓰면 결국 Mac에서 로컬로, 혹은 Nvidia Jetson 같은 하드웨어를 갖춘 더 큰 드론에서 돌릴 수 있다. 그가 말하는 최종 목표는 허리케인 이후 수색·구조처럼 위험한 일을 맡는 자율 드론이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Pixel Watchが\n文章からウィジェット生成",
-          "body": "Wear OS 7.1はPixel Watchに文章でのウィジェット作成とスマホ解除を足す。",
-          "mini_headline": "文章がウォッチのウィジェットに",
+          "headline": "Claudeが操る\n$100ドローンで絵を探す",
+          "body": "ClaudeはRyze Telloで扉を抜けたが、5.6秒の思考で1歩に9秒かかった。",
+          "mini_headline": "Claudeが$100ドローンを操縦",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1のソフトウェアアップデートで、Pixel Watchに二つの新機能が加わる。PixelスマホでPixel Watchのロックを解除できるようになり、さらに欲しいウィジェットを普通の文章で説明するだけで自由に作成できる。"
+                "x": "ソフトウェア開発者のOleksandr Gorpynichは、AnthropicのClaudeに$100のRyze Telloドローンを操縦させ、間取り図なしで自力でドアを抜けて絵を見つけさせた。各フライトでは1ステップ約9秒のペースで2分足らずで絵を見つけ、その約60%をClaudeの思考が占めた。"
+              },
+              {
+                "t": "video",
+                "yt": "37oPKedHoZQ"
               },
               {
                 "t": "p",
-                "x": "スマホでのロック解除には超広帯域(UWB)への対応が必要で、ウォッチは接続中のスマホから五フィート以内になければならない。対象スマホはPixel 8 Pro、Pixel 8 XL、Pixel 8 Fold以降、対象ウォッチはPixel Watch 3、4、5だ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+                "x": "このドローンには前方カメラ1台と下向きの高度センサーがあるが、障害物センサーはない。開発者のMacが映像をデコードし、最新の画像にDepth Anything V2を実行する。深度の読み取りからドローンが何かに0.35 m 未満まで近づくと判断されると、衝突ガードが移動を拒否する。Claude自身はコマンドを送らず、ツール呼び出しに頼る。"
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1では、Pixel Watchのユーザーが普通の文章で説明するだけでウィジェットを作れる。ウォッチはインターネットに接続され、Googleアカウントにサインインしている必要がある。メールなどの個人情報を表示するには、PixelスマホでWorkspaceをGeminiに接続し、Pixel WatchでGeminiをデフォルトのアシスタントに設定しなければならない。"
+                "x": "1ステップに必要な約9秒のうち、画像に0.5秒、深度モデルに0.1秒、Claudeの判断に5.6秒、実際の移動に2〜3秒かかる。Gorpynichは、リアルタイム飛行ではドローンの判断の大半が「ミリ秒単位の遅延で行われなければならない」と書いている。"
               },
               {
                 "t": "p",
-                "x": "デフォルトのウィジェットを長押しし、最後の位置までスワイプして「Add new」と「Create」を選び、ウィジェットにさせたいことを入力するか話しかけてから「Add to watch」を選ぶ。"
-              },
-              {
-                "t": "p",
-                "x": "アップデートは今後数週間かけて配信され、時期は通信事業者や端末によって異なる。"
+                "x": "彼が最初に挙げる改善策は速度だ。専用のプロバイダーやモデルを使えば、いずれMac上でローカルに、あるいはNvidia Jetsonのようなハードウェアを積んだ大型ドローン上で動かせる可能性がある。最終的な目標は、ハリケーン後の捜索救助のような危険な仕事を担う自律型ドローンだと彼は主張する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Pixel Watch\n用文字描述即可生成小组件",
-          "body": "Wear OS 7.1让Pixel Watch用文字描述即可创建小组件，并新增手机自动解锁。",
-          "mini_headline": "文字提示变成手表小组件",
+          "headline": "Claude驾驶\n$100无人机寻找隐藏图片",
+          "body": "Claude驾驶无传感器的Ryze Tello穿过门口，但5.6秒的思考让每步耗时9秒。",
+          "mini_headline": "Claude操控$100无人机",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Wear OS 7.1软件更新为Pixel Watch带来两项新功能：用户现在可以用Pixel手机解锁Pixel Watch，还能用普通文字描述，随心创建想要的小组件。"
+                "x": "软件开发者Oleksandr Gorpynich让Anthropic的Claude操控一架$100的Ryze Tello无人机，在没有平面图的情况下自主穿过门口并找到一幅图片。每次飞行都在不到两分钟内找到图片，每步约9秒，其中约60%的时间用于Claude思考。"
+              },
+              {
+                "t": "video",
+                "yt": "37oPKedHoZQ"
               },
               {
                 "t": "p",
-                "x": "手机解锁功能需要超宽带(UWB)支持，且手表须在已连接手机的五英尺范围内。支持的手机包括Pixel 8 Pro、Pixel 8 XL和Pixel 8 Fold及后续机型；支持的手表为Pixel Watch 3、4和5。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+                "x": "这架无人机有一个前置摄像头和一个朝下的高度传感器，但没有避障传感器。开发者的Mac负责解码视频，并对最新画面运行Depth Anything V2；如果深度读数显示无人机最终会与某物相距不到0.35 m，防撞机制就会拒绝该动作。Claude从不直接发送指令，而是依靠工具调用。"
               },
               {
                 "t": "p",
-                "x": "借助Wear OS 7.1，Pixel Watch用户只需用普通文字描述就能创建小组件。手表需要联网并登录Google账号。若要显示电子邮件等个人信息，需在Pixel手机上将Workspace连接到Gemini，并在Pixel Watch上把Gemini设为默认助手。"
+                "x": "每步所需的约9秒中，画面只需0.5秒，深度模型0.1秒，Claude决策5.6秒，实际执行动作2到3秒。Gorpynich写道，在实时飞行中，大多数无人机决策“必须在毫秒级延迟内做出”。"
               },
               {
                 "t": "p",
-                "x": "长按一个默认小组件，滑到最后一个位置，选择“Add new”和“Create”，然后输入或说出你希望小组件做什么，再选择“Add to watch”。"
-              },
-              {
-                "t": "p",
-                "x": "此次更新将在未来几周内陆续推送，具体时间取决于运营商和设备。"
+                "x": "他的首要改进是速度：采用专门的服务商或模型，最终可能在Mac上本地运行，或在搭载Nvidia Jetson等硬件的更大型无人机上运行。他认为，最终目标是让自主无人机承担飓风过后搜救等危险工作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pixel Watch convierte texto\nsimple en widgets",
-          "body": "Con Wear OS 7.1, el Pixel Watch crea widgets a partir de texto simple y se desbloquea con el teléfono.",
-          "mini_headline": "El texto se convierte en widgets del reloj",
+          "headline": "Claude pilota un dron de $100\npara hallar una imagen oculta",
+          "body": "Claude llevó un Ryze Tello sin sensores por una puerta; pensar 5.6 segundos alargó cada paso a 9 segundos.",
+          "mini_headline": "Claude pilota un dron de $100",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg"
+                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
               },
               {
                 "t": "p",
-                "x": "Dos nuevas funciones del Pixel Watch llegan con la actualización de software Wear OS 7.1: los usuarios ya pueden desbloquear su Pixel Watch con su teléfono Pixel y crear los widgets que quieran describiéndolos con texto simple."
+                "x": "El desarrollador de software Oleksandr Gorpynich hizo que Claude, de Anthropic, guiara un dron Ryze Tello de $100 a través de una puerta y localizara una imagen por sí solo, incluso sin un plano. Cada vuelo encontró la imagen en menos de dos minutos, a unos 9 segundos por paso, y el razonamiento de Claude ocupó cerca del 60% de ese tiempo."
+              },
+              {
+                "t": "video",
+                "yt": "37oPKedHoZQ"
               },
               {
                 "t": "p",
-                "x": "El desbloqueo con el teléfono requiere compatibilidad con banda ultraancha (UWB), y el reloj debe estar a menos de cinco pies de un teléfono conectado. Los teléfonos compatibles incluyen el Pixel 8 Pro, el Pixel 8 XL y el Pixel 8 Fold y posteriores; los relojes compatibles son el Pixel Watch 3, 4 y 5."
-              },
-              {
-                "t": "img",
-                "src": "https://www.zdnet.com/wp-content/uploads/sites/3/663cbcdd-3735-4895-938d-db4604b8ab9e.jpg"
+                "x": "El dron tiene una cámara frontal y un sensor de altura orientado hacia abajo, pero ningún sensor de obstáculos. El Mac del desarrollador decodifica el video y ejecuta Depth Anything V2 sobre la imagen más reciente; si la lectura de profundidad indica que el dron quedaría a menos de 0.35 m de algo, un sistema anticolisión rechaza el movimiento. Claude nunca envía la orden directamente, sino que recurre a llamadas a herramientas."
               },
               {
                 "t": "p",
-                "x": "Con Wear OS 7.1, los usuarios de Pixel Watch pueden crear un widget con solo describirlo en texto simple. El reloj necesita conexión a internet y una cuenta de Google iniciada. Para mostrar información personal, como correos electrónicos, hay que conectar Workspace a Gemini en el teléfono Pixel y configurar Gemini como asistente predeterminado en el Pixel Watch."
+                "x": "De los aproximadamente 9 segundos que requiere cada paso, solo 0.5 segundos corresponden a la imagen, 0.1 al modelo de profundidad, 5.6 a la decisión de Claude y de 2 a 3 segundos a ejecutar el movimiento. Gorpynich escribe que, en vuelo en tiempo real, la mayoría de las decisiones de un dron “deben tomarse con una latencia de milisegundos”."
               },
               {
                 "t": "p",
-                "x": "Hay que mantener presionado un widget predeterminado, deslizar hasta la última posición, seleccionar “Add new” y “Create”, escribir o decir lo que se quiere que haga el widget y seleccionar “Add to watch”."
-              },
-              {
-                "t": "p",
-                "x": "La actualización se distribuirá en las próximas semanas, y el momento dependerá del operador y del dispositivo."
+                "x": "Su primera solución es la velocidad: un proveedor o modelo especializado, que con el tiempo podría ejecutarse localmente en el Mac o en un dron más grande con hardware como Nvidia Jetson. El objetivo final, sostiene, son drones autónomos que asuman trabajos peligrosos como la búsqueda y el rescate tras huracanes."
               }
             ]
           }
@@ -1219,647 +1179,219 @@
       }
     },
     {
-      "id": "lg-cloid-bipedal-ces2027",
+      "id": "olympus-pen-ep1-vibe-revive",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "LG 두 발 CLOiD\n홈 로봇 CES 2027행",
-      "body": "LG 이족 CLOiD AI 로봇이 CES 2027에 나오나 가격·출시일은 미정이다.",
-      "mini_headline": "LG CLOiD 로봇, 다리가 생기다",
+      "headline": "바이브 코딩으로\n되살린 PEN E-P1",
+      "body": "한 레딧 사용자가 AI 바이브 코딩으로 고장 난 PEN E-P1을 살려냈다.",
+      "mini_headline": "바이브 코딩으로 Olympus 부활",
       "tool": "Gadgets",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
+      "source": "Digital Camera World",
+      "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/ai-vibe-coding-used-to-bring-olympus-compact-mirrorless-camera-back-from-the-dead",
       "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
+            "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+            "cap": "Olympus PEN E-P1은 2009년에 출시됐지만, 이 작은 MFT 카메라는 아직 쓸모가 있다! (이미지 제공: James Artaius)"
           },
           {
             "t": "p",
-            "x": "LG는 CES 2027에서 CLOiD 로봇의 첫 이족 보행 버전을 선보인다고 확인했다. 같은 행사에서 바퀴로 움직이는 가사 도우미를 소개한 지 1년 만이다."
+            "x": "한 Reddit 사용자가 ‘바이브 코딩’으로 고장 난 Olympus PEN E-P1을 되살린 과정을 자세히 올렸다. 4/3 Rumors가 소개한 이 Reddit 게시물의 작성자는 u/__ilia다. 그는 카메라 IBIS에 결함이 생겨 쓸 수 없게 됐고, 수리비가 카메라 값보다 더 든다고 설명했다."
           },
           {
             "t": "p",
-            "x": "경쟁사 Samsung도 CES에서 자체 휴머노이드를 내놓을 준비를 한다고 전해진 가운데 나온 발표다. 올해 초 Nvidia의 도움을 받기로 한 LG에는 폭넓은 커넥티드 가전 생태계라는 잠재적 강점도 이미 있다."
+            "x": "Olympus PEN E-P1은 2009년에 나왔다. PEN 시리즈 최초의 디지털 모델이자 Olympus의 첫 렌즈 교환식 Micro Four Thirds 카메라다. 12.3-MP MFT 센서로 사양은 평범했지만, 지금도 고급 기능으로 꼽히는 센서 시프트 기술을 넣었다."
           },
           {
             "t": "p",
-            "x": "LG가 2026년 1월 CLOiD를 처음 소개하며 내세운 모습은 빨래를 개고 아침을 준비하며 LG의 ThinQ 플랫폼으로 커넥티드 가전을 조율하는 가사 도우미였다. 이족 버전이 이 가사 기능을 그대로 이어받을지는 LG가 확인하지 않았다."
-          },
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
+            "x": "그는 다른 개조 작업자 두 명의 작업에서 힌트를 얻어, 바이브 코딩으로 커스텀 펌웨어를 만들고 카메라의 IBIS를 꺼 버렸다. 바디 내 손떨림 보정은 사라졌지만 카메라는 제대로 돌아간다. 깜박이던 IS 아이콘이 없어졌고 사진은 더 선명해졌으며 부팅도 빨라졌다."
           },
           {
             "t": "p",
-            "x": "LG는 지난 8월 개발 중인 이족 휴머노이드에 Nvidia의 Isaac GR00T를 쓴다고 밝혔다. 로봇이 물리적 작업을 익히고 해내도록 돕는 AI 파운데이션 모델이다. Tennessee 공장 세탁기 생산 라인에서 바퀴형 CLOiD 로봇을 시험할 계획도 세웠다."
+            "x": "바이브 코딩 얘기는 대개 기능 추가나 개선에 쏠리고, 수리로 낡은 기기를 되살리는 쪽은 덜 주목받는다. 그래도 이 역시 펌웨어 작업의 중요한 몫이다. 펌웨어는 업그레이드뿐 아니라 고장을 고치는 일이기도 하다."
           },
           {
             "t": "p",
-            "x": "소비자가 실제로 CLOiD를 언제 살 수 있을지는 LG가 아직 밝히지 않았다."
+            "x": "늘 그렇듯 커스텀 펌웨어는 카메라 제조사가 지원하지 않는다. 보증이 무효가 될 수 있고, 기기가 아예 먹통이 될 수도 있다. 나라면 내 카메라 어디에도 커스텀 펌웨어를 올리지 않겠다. 다만 이 Olympus E-P1은 어차피 제대로 작동하지 않았으니 잃을 게 적은 프로젝트였다. 그러니 궁금해진다. 바이브 코딩 덕에 고장 난 소비자 기기가 다시 살아나는 장면을 보게 될까?"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "LG brings a bipedal CLOiD\nhome robot to CES 2027",
-          "body": "LG will show a two-legged version of its CLOiD AI home robot at CES 2027, with no price or release date yet.",
-          "mini_headline": "LG's CLOiD robot gets legs",
+          "headline": "Vibe coding revives\nan Olympus PEN E-P1",
+          "body": "A Redditor used AI vibe coding to bring a faulty Olympus PEN E-P1 compact mirrorless camera back from the dead.",
+          "mini_headline": "Vibe coding revives an Olympus",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+                "cap": "The Olympus PEN E-P1 was launched way back in 2009, but there's life in this little MFT camera yet! (Image credit: James Artaius)"
               },
               {
                 "t": "p",
-                "x": "LG has confirmed that it’ll showcase the first bipedal version of its CLOiD robot at CES 2027, a year after introducing its wheeled household assistant at the same event."
+                "x": "A Redditor has detailed their experience using ‘vibe coding’ to jumpstart an Olympus PEN E-P1 that had developed a fault. The Reddit post, highlighted by 4/3 Rumors, was made by u/__ilia, who explained that their camera’s IBIS had developed a fault, rendering the device useless, and that fixing it would exceed the camera’s value."
               },
               {
                 "t": "p",
-                "x": "The announcement comes as rival Samsung is reportedly preparing to showcase a humanoid of its own at CES. LG, which enlisted Nvidia’s help earlier this year, already has a potential advantage in its extensive ecosystem of connected home appliances."
+                "x": "The Olympus PEN E-P1 launched in 2009. It wasn’t just the first digital incarnation of the brand’s PEN series, but it was also Olympus’ first interchangeable-lens Micro Four Thirds camera. It was built around a modest 12.3-MP MFT sensor, but featured sensor shift technology, something that is still considered a premium feature today."
               },
               {
                 "t": "p",
-                "x": "When LG introduced CLOiD in January 2026, it envisioned a household assistant that could fold laundry and prepare breakfast and coordinate connected appliances through LG’s ThinQ platform. LG hasn’t confirmed whether the bipedal version will retain those household capabilities."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
+                "x": "Inspired by the work of two other modders, the Redditor’s solution was to disable the camera’s IBIS by vibe coding custom firmware. The result is a camera that doesn’t have in-body image stabilization, but does work: no blinking IS icon, sharper photos, and a camera that boots up quicker."
               },
               {
                 "t": "p",
-                "x": "Back in August, LG announced that its upcoming bipedal humanoid would use Nvidia’s Isaac GR00T, an AI foundation model that helps robots learn and perform physical tasks. It also plans to test wheeled CLOiD robots on a washing machine production line at its Tennessee factory."
+                "x": "The conversation around vibe coding tends to focus on adding or upgrading features, not breathing new life into old tech with fixes. After all, that’s an important part of the firmware process; it isn’t just about upgrading, it’s also about fixing problems."
               },
               {
                 "t": "p",
-                "x": "LG hasn’t announced when consumers will actually be able to buy CLOiD."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "LGが二足歩行CLOiDを\nCES 2027で披露",
-          "body": "LGはCES 2027で二足歩行のAIロボットCLOiDを披露するが、価格や発売日は未定だ。",
-          "mini_headline": "LGのCLOiDロボットに脚",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LGは、CES 2027でCLOiDロボット初の二足歩行版を披露すると認めた。同じイベントで車輪型の家事支援ロボットを発表してから一年後となる。"
-              },
-              {
-                "t": "p",
-                "x": "ライバルのSamsungもCESで独自のヒューマノイドを披露する準備を進めていると報じられる中での発表だ。今年初めにNvidiaの協力を取り付けたLGは、幅広いコネクテッド家電のエコシステムという潜在的な強みをすでに持っている。"
-              },
-              {
-                "t": "p",
-                "x": "LGは2026年1月にCLOiDを発表した際、洗濯物をたたみ、朝食を用意し、LGのThinQプラットフォームを通じてコネクテッド家電を連携させる家事アシスタントを構想していた。LGは二足歩行版がこうした家事能力を引き継ぐかどうかを確認していない。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LGは8月、次期二足歩行ヒューマノイドに、ロボットが物理的な作業を学習・実行するのを助けるAI基盤モデルであるNvidiaのIsaac GR00Tを採用すると発表した。またTennessee工場の洗濯機生産ラインで車輪型CLOiDロボットを試験する計画もある。"
-              },
-              {
-                "t": "p",
-                "x": "LGは、消費者が実際にCLOiDを購入できる時期をまだ発表していない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "LG将在CES 2027\n展示双足CLOiD家用机器人",
-          "body": "LG将在CES 2027展示双足版CLOiD AI家用机器人，价格和上市日期尚未公布。",
-          "mini_headline": "LG的CLOiD机器人长出了腿",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LG已确认将在CES 2027上展示其CLOiD机器人的首个双足版本，距其在同一展会上推出轮式家用助手正好一年。"
-              },
-              {
-                "t": "p",
-                "x": "据报道，竞争对手Samsung也在准备于CES上展示自家的人形机器人。今年早些时候获得Nvidia协助的LG，已经凭借庞大的互联家电生态系统拥有潜在优势。"
-              },
-              {
-                "t": "p",
-                "x": "LG在2026年1月推出CLOiD时，设想的是一款能叠衣服、做早餐，并通过LG的ThinQ平台协调互联家电的家务助手。LG尚未确认双足版本是否会保留这些家务能力。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "早在8月，LG就宣布其即将推出的双足人形机器人将采用Nvidia的Isaac GR00T，这是一款帮助机器人学习和执行物理任务的AI基础模型。LG还计划在其Tennessee工厂的洗衣机生产线上测试轮式CLOiD机器人。"
-              },
-              {
-                "t": "p",
-                "x": "LG尚未公布消费者何时能真正买到CLOiD。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "LG llevará un CLOiD bípedo\na CES 2027 como robot doméstico",
-          "body": "LG mostrará en CES 2027 una versión bípeda de su robot doméstico con AI CLOiD, aún sin precio ni fecha de lanzamiento.",
-          "mini_headline": "El robot CLOiD de LG tendrá piernas",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LG ha confirmado que mostrará la primera versión bípeda de su robot CLOiD en CES 2027, un año después de presentar en el mismo evento su asistente doméstico con ruedas."
-              },
-              {
-                "t": "p",
-                "x": "El anuncio llega mientras su rival Samsung se prepara, según informes, para mostrar un humanoide propio en CES. LG, que recurrió a la ayuda de Nvidia a principios de este año, ya cuenta con una posible ventaja en su amplio ecosistema de electrodomésticos conectados."
-              },
-              {
-                "t": "p",
-                "x": "Cuando LG presentó CLOiD en enero de 2026, lo concibió como un asistente doméstico capaz de doblar la ropa, preparar el desayuno y coordinar electrodomésticos conectados a través de la plataforma ThinQ de LG. LG no ha confirmado si la versión bípeda conservará esas capacidades domésticas."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "En agosto, LG anunció que su próximo humanoide bípedo usaría Isaac GR00T de Nvidia, un modelo fundacional de AI que ayuda a los robots a aprender y realizar tareas físicas. También planea probar robots CLOiD con ruedas en una línea de producción de lavadoras de su fábrica de Tennessee."
-              },
-              {
-                "t": "p",
-                "x": "LG no ha anunciado cuándo podrán los consumidores comprar CLOiD."
+                "x": "As always, custom firmware is not supported by camera manufacturers, can void warranties, and can even brick devices. Personally, I would never load custom firmware onto any of my cameras. But this Olympus E-P1 was a low-risk project, because it didn’t work properly anyway. This does pose the question: Could we be about to see a resurrection of broken consumer tech due to vibe coding?"
               }
             ]
           }
         },
         "ko": {
-          "headline": "LG 두 발 CLOiD\n홈 로봇 CES 2027행",
-          "body": "LG 이족 CLOiD AI 로봇이 CES 2027에 나오나 가격·출시일은 미정이다.",
-          "mini_headline": "LG CLOiD 로봇, 다리가 생기다",
+          "headline": "바이브 코딩으로\n되살린 PEN E-P1",
+          "body": "한 레딧 사용자가 AI 바이브 코딩으로 고장 난 PEN E-P1을 살려냈다.",
+          "mini_headline": "바이브 코딩으로 Olympus 부활",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
+                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+                "cap": "Olympus PEN E-P1은 2009년에 출시됐지만, 이 작은 MFT 카메라는 아직 쓸모가 있다! (이미지 제공: James Artaius)"
               },
               {
                 "t": "p",
-                "x": "LG는 CES 2027에서 CLOiD 로봇의 첫 이족 보행 버전을 선보인다고 확인했다. 같은 행사에서 바퀴로 움직이는 가사 도우미를 소개한 지 1년 만이다."
+                "x": "한 Reddit 사용자가 ‘바이브 코딩’으로 고장 난 Olympus PEN E-P1을 되살린 과정을 자세히 올렸다. 4/3 Rumors가 소개한 이 Reddit 게시물의 작성자는 u/__ilia다. 그는 카메라 IBIS에 결함이 생겨 쓸 수 없게 됐고, 수리비가 카메라 값보다 더 든다고 설명했다."
               },
               {
                 "t": "p",
-                "x": "경쟁사 Samsung도 CES에서 자체 휴머노이드를 내놓을 준비를 한다고 전해진 가운데 나온 발표다. 올해 초 Nvidia의 도움을 받기로 한 LG에는 폭넓은 커넥티드 가전 생태계라는 잠재적 강점도 이미 있다."
+                "x": "Olympus PEN E-P1은 2009년에 나왔다. PEN 시리즈 최초의 디지털 모델이자 Olympus의 첫 렌즈 교환식 Micro Four Thirds 카메라다. 12.3-MP MFT 센서로 사양은 평범했지만, 지금도 고급 기능으로 꼽히는 센서 시프트 기술을 넣었다."
               },
               {
                 "t": "p",
-                "x": "LG가 2026년 1월 CLOiD를 처음 소개하며 내세운 모습은 빨래를 개고 아침을 준비하며 LG의 ThinQ 플랫폼으로 커넥티드 가전을 조율하는 가사 도우미였다. 이족 버전이 이 가사 기능을 그대로 이어받을지는 LG가 확인하지 않았다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
+                "x": "그는 다른 개조 작업자 두 명의 작업에서 힌트를 얻어, 바이브 코딩으로 커스텀 펌웨어를 만들고 카메라의 IBIS를 꺼 버렸다. 바디 내 손떨림 보정은 사라졌지만 카메라는 제대로 돌아간다. 깜박이던 IS 아이콘이 없어졌고 사진은 더 선명해졌으며 부팅도 빨라졌다."
               },
               {
                 "t": "p",
-                "x": "LG는 지난 8월 개발 중인 이족 휴머노이드에 Nvidia의 Isaac GR00T를 쓴다고 밝혔다. 로봇이 물리적 작업을 익히고 해내도록 돕는 AI 파운데이션 모델이다. Tennessee 공장 세탁기 생산 라인에서 바퀴형 CLOiD 로봇을 시험할 계획도 세웠다."
+                "x": "바이브 코딩 얘기는 대개 기능 추가나 개선에 쏠리고, 수리로 낡은 기기를 되살리는 쪽은 덜 주목받는다. 그래도 이 역시 펌웨어 작업의 중요한 몫이다. 펌웨어는 업그레이드뿐 아니라 고장을 고치는 일이기도 하다."
               },
               {
                 "t": "p",
-                "x": "소비자가 실제로 CLOiD를 언제 살 수 있을지는 LG가 아직 밝히지 않았다."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ja": {
-          "headline": "LGが二足歩行CLOiDを\nCES 2027で披露",
-          "body": "LGはCES 2027で二足歩行のAIロボットCLOiDを披露するが、価格や発売日は未定だ。",
-          "mini_headline": "LGのCLOiDロボットに脚",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LGは、CES 2027でCLOiDロボット初の二足歩行版を披露すると認めた。同じイベントで車輪型の家事支援ロボットを発表してから一年後となる。"
-              },
-              {
-                "t": "p",
-                "x": "ライバルのSamsungもCESで独自のヒューマノイドを披露する準備を進めていると報じられる中での発表だ。今年初めにNvidiaの協力を取り付けたLGは、幅広いコネクテッド家電のエコシステムという潜在的な強みをすでに持っている。"
-              },
-              {
-                "t": "p",
-                "x": "LGは2026年1月にCLOiDを発表した際、洗濯物をたたみ、朝食を用意し、LGのThinQプラットフォームを通じてコネクテッド家電を連携させる家事アシスタントを構想していた。LGは二足歩行版がこうした家事能力を引き継ぐかどうかを確認していない。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LGは8月、次期二足歩行ヒューマノイドに、ロボットが物理的な作業を学習・実行するのを助けるAI基盤モデルであるNvidiaのIsaac GR00Tを採用すると発表した。またTennessee工場の洗濯機生産ラインで車輪型CLOiDロボットを試験する計画もある。"
-              },
-              {
-                "t": "p",
-                "x": "LGは、消費者が実際にCLOiDを購入できる時期をまだ発表していない。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "LG将在CES 2027\n展示双足CLOiD家用机器人",
-          "body": "LG将在CES 2027展示双足版CLOiD AI家用机器人，价格和上市日期尚未公布。",
-          "mini_headline": "LG的CLOiD机器人长出了腿",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LG已确认将在CES 2027上展示其CLOiD机器人的首个双足版本，距其在同一展会上推出轮式家用助手正好一年。"
-              },
-              {
-                "t": "p",
-                "x": "据报道，竞争对手Samsung也在准备于CES上展示自家的人形机器人。今年早些时候获得Nvidia协助的LG，已经凭借庞大的互联家电生态系统拥有潜在优势。"
-              },
-              {
-                "t": "p",
-                "x": "LG在2026年1月推出CLOiD时，设想的是一款能叠衣服、做早餐，并通过LG的ThinQ平台协调互联家电的家务助手。LG尚未确认双足版本是否会保留这些家务能力。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "早在8月，LG就宣布其即将推出的双足人形机器人将采用Nvidia的Isaac GR00T，这是一款帮助机器人学习和执行物理任务的AI基础模型。LG还计划在其Tennessee工厂的洗衣机生产线上测试轮式CLOiD机器人。"
-              },
-              {
-                "t": "p",
-                "x": "LG尚未公布消费者何时能真正买到CLOiD。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "LG llevará un CLOiD bípedo\na CES 2027 como robot doméstico",
-          "body": "LG mostrará en CES 2027 una versión bípeda de su robot doméstico con AI CLOiD, aún sin precio ni fecha de lanzamiento.",
-          "mini_headline": "El robot CLOiD de LG tendrá piernas",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LG ha confirmado que mostrará la primera versión bípeda de su robot CLOiD en CES 2027, un año después de presentar en el mismo evento su asistente doméstico con ruedas."
-              },
-              {
-                "t": "p",
-                "x": "El anuncio llega mientras su rival Samsung se prepara, según informes, para mostrar un humanoide propio en CES. LG, que recurrió a la ayuda de Nvidia a principios de este año, ya cuenta con una posible ventaja en su amplio ecosistema de electrodomésticos conectados."
-              },
-              {
-                "t": "p",
-                "x": "Cuando LG presentó CLOiD en enero de 2026, lo concibió como un asistente doméstico capaz de doblar la ropa, preparar el desayuno y coordinar electrodomésticos conectados a través de la plataforma ThinQ de LG. LG no ha confirmado si la versión bípeda conservará esas capacidades domésticas."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "En agosto, LG anunció que su próximo humanoide bípedo usaría Isaac GR00T de Nvidia, un modelo fundacional de AI que ayuda a los robots a aprender y realizar tareas físicas. También planea probar robots CLOiD con ruedas en una línea de producción de lavadoras de su fábrica de Tennessee."
-              },
-              {
-                "t": "p",
-                "x": "LG no ha anunciado cuándo podrán los consumidores comprar CLOiD."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "LG 두 발 CLOiD\n홈 로봇 CES 2027행",
-          "body": "LG 이족 CLOiD AI 로봇이 CES 2027에 나오나 가격·출시일은 미정이다.",
-          "mini_headline": "LG CLOiD 로봇, 다리가 생기다",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C720&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LG는 CES 2027에서 CLOiD 로봇의 첫 이족 보행 버전을 선보인다고 확인했다. 같은 행사에서 바퀴로 움직이는 가사 도우미를 소개한 지 1년 만이다."
-              },
-              {
-                "t": "p",
-                "x": "경쟁사 Samsung도 CES에서 자체 휴머노이드를 선보일 준비를 하고 있는 것으로 전해진 가운데 나온 발표다. 올해 초 Nvidia의 도움을 받기로 한 LG는 폭넓은 커넥티드 가전 생태계라는 잠재적 강점을 이미 갖고 있다."
-              },
-              {
-                "t": "p",
-                "x": "LG가 2026년 1월 CLOiD를 처음 소개했을 때 구상한 것은 빨래를 개고 아침을 준비하며 LG의 ThinQ 플랫폼으로 커넥티드 가전을 조율하는 가사 도우미였다. LG는 이족 버전이 이런 가사 기능을 그대로 유지할지는 확인하지 않았다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=1774%2C887&ssl=1"
-              },
-              {
-                "t": "p",
-                "x": "LG는 지난 8월, 개발 중인 이족 휴머노이드에 Nvidia의 Isaac GR00T를 쓴다고 발표했다. 로봇이 물리적 작업을 배우고 수행하도록 돕는 AI 파운데이션 모델이다. LG는 Tennessee 공장의 세탁기 생산 라인에서 바퀴형 CLOiD 로봇을 시험할 계획도 세웠다."
-              },
-              {
-                "t": "p",
-                "x": "LG는 소비자가 실제로 CLOiD를 언제 살 수 있을지 아직 발표하지 않았다."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "baseus-u2pro-ai-camera",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Baseus U2 Pro는\n자체 AI로 침입자 추적",
-      "body": "TechRadar는 U2 Pro의 3K 듀얼 렌즈와 구독 없는 AI 감지를 짚었다.",
-      "mini_headline": "Baseus 카메라, 기기 내 AI로 추적",
-      "tool": "Gadgets",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/home/home-security/baseus-u2-pro-review",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-            "cap": "실외에 설치된 Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera와 태양광 패널"
-          },
-          {
-            "t": "p",
-            "x": "Baseus U2 Pro는 위쪽에 130도 고정 3K 카메라를, 아래쪽에 360도 팬·틸트가 되는 전동 3K 카메라를 달았다. 여기에 움직임을 따라가는 스포트라이트와 태양광 패널 전원까지 갖췄다."
-          },
-          {
-            "t": "p",
-            "x": "SpotTrack 스포트라이트는 듀얼 PIR 센서와 온보드 AI 감지를 묶어 움직이는 사람을 빛으로 쫓는다. U2 Pro는 사람·반려동물·차량 감지 알림에 더해 온보드 AI 얼굴 인식도 지원한다. 다만 아직 Beta 단계라 100% 정확하지는 않다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-            "cap": "얼굴 인식을 보여 주는 앱 스크린숏"
-          },
-          {
-            "t": "p",
-            "x": "Baseus는 최대 512GB MicroSD 카드에 AES·RSA 암호화를 건 로컬 저장을 지원하고, 최신 AI 기능도 추가 요금 없이 쓴다. Baseus는 태양광 없이도 배터리가 150일 간다고 밝혔지만, 리뷰어는 그 절반 정도로 본다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-            "cap": "야간 투시 영상을 보여 주는 앱 화면"
-          },
-          {
-            "t": "p",
-            "x": "야간 투시 성능은 특히 좋다. 설치가 아주 쉽지는 않고 Wi-Fi 연결도 아쉽다. 그래도 약 £139에 월 구독료까지 없어 가성비가 뛰어나다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Baseus U2 Pro camera tracks\nintruders with on-device AI",
-          "body": "TechRadar's review finds the Baseus U2 Pro pairs dual 3K lenses with onboard AI detection that needs no subscription.",
-          "mini_headline": "Baseus camera tracks with local AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-                "cap": "Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera and solar panel mounted outdoors"
-              },
-              {
-                "t": "p",
-                "x": "The Baseus U2 Pro pairs a fixed 130-degree upper 3K camera with a motorized 360-degree pan-and-tilt 3K camera below, plus a spotlight that follows movement and power from a solar panel."
-              },
-              {
-                "t": "p",
-                "x": "Its SpotTrack spotlight combines dual PIR sensors with onboard AI detection to track a moving person with light. In addition to person, pet and vehicle detection alerts, the U2 Pro features onboard AI facial recognition, though the feature, still in Beta, isn’t 100% accurate."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-                "cap": "App screenshots showing facial recognition"
-              },
-              {
-                "t": "p",
-                "x": "Baseus offers local storage with AES and RSA encryption on MicroSD cards up to 512GB, and you don’t need to pay an extra fee to get the latest AI features. Baseus claims 150 days of battery life without solar; the reviewer estimates around half that."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-                "cap": "App screengrabs showing night vision footage"
-              },
-              {
-                "t": "p",
-                "x": "Night vision is particularly good, but setup is not the easiest and Wi-Fi connectivity could be better. At around £139, it represents great value with no monthly subscription."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Baseus U2 Pro는\n자체 AI로 침입자 추적",
-          "body": "TechRadar는 U2 Pro의 3K 듀얼 렌즈와 구독 없는 AI 감지를 짚었다.",
-          "mini_headline": "Baseus 카메라, 기기 내 AI로 추적",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-                "cap": "실외에 설치된 Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera와 태양광 패널"
-              },
-              {
-                "t": "p",
-                "x": "Baseus U2 Pro는 위쪽에 130도 고정 3K 카메라를, 아래쪽에 360도 팬·틸트가 되는 전동 3K 카메라를 달았다. 여기에 움직임을 따라가는 스포트라이트와 태양광 패널 전원까지 갖췄다."
-              },
-              {
-                "t": "p",
-                "x": "SpotTrack 스포트라이트는 듀얼 PIR 센서와 온보드 AI 감지를 묶어 움직이는 사람을 빛으로 쫓는다. U2 Pro는 사람·반려동물·차량 감지 알림에 더해 온보드 AI 얼굴 인식도 지원한다. 다만 아직 Beta 단계라 100% 정확하지는 않다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-                "cap": "얼굴 인식을 보여 주는 앱 스크린숏"
-              },
-              {
-                "t": "p",
-                "x": "Baseus는 최대 512GB MicroSD 카드에 AES·RSA 암호화를 건 로컬 저장을 지원하고, 최신 AI 기능도 추가 요금 없이 쓴다. Baseus는 태양광 없이도 배터리가 150일 간다고 밝혔지만, 리뷰어는 그 절반 정도로 본다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-                "cap": "야간 투시 영상을 보여 주는 앱 화면"
-              },
-              {
-                "t": "p",
-                "x": "야간 투시 성능은 특히 좋다. 설치가 아주 쉽지는 않고 Wi-Fi 연결도 아쉽다. 그래도 약 £139에 월 구독료까지 없어 가성비가 뛰어나다."
+                "x": "늘 그렇듯 커스텀 펌웨어는 카메라 제조사가 지원하지 않는다. 보증이 무효가 될 수 있고, 기기가 아예 먹통이 될 수도 있다. 나라면 내 카메라 어디에도 커스텀 펌웨어를 올리지 않겠다. 다만 이 Olympus E-P1은 어차피 제대로 작동하지 않았으니 잃을 게 적은 프로젝트였다. 그러니 궁금해진다. 바이브 코딩 덕에 고장 난 소비자 기기가 다시 살아나는 장면을 보게 될까?"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Baseus U2 Pro\n端末内AIで侵入者を追跡",
-          "body": "TechRadarによると、U2 Proは3K 二眼とサブスク不要のAI検知を備える。",
-          "mini_headline": "Baseusカメラ、端末内AIで追跡",
+          "headline": "バイブコーディングで\n蘇ったPEN E-P1",
+          "body": "RedditユーザーがAIのバイブコーディングで故障したPEN E-P1を復活させた。",
+          "mini_headline": "バイブコーディングでOlympus復活",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-                "cap": "屋外に設置したBaseus U2 Pro 3K Dual-Lens Solar Outdoor Security Cameraとソーラーパネル"
+                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+                "cap": "Olympus PEN E-P1は2009年に発売されたが、この小さなMFTカメラはまだまだ現役だ!(画像クレジット:James Artaius)"
               },
               {
                 "t": "p",
-                "x": "Baseus U2 Proは、上部に130度の固定3K カメラ、下部に360度のパン・チルトが可能な電動3K カメラを備え、動きを追うスポットライトとソーラーパネルによる給電も加えている。"
+                "x": "あるRedditユーザーが、故障したOlympus PEN E-P1を「バイブコーディング」で復活させた経験を詳しく紹介した。4/3 Rumorsが取り上げたこのReddit投稿はu/__iliaによるもので、カメラのIBISが故障して使えなくなり、修理費がカメラの価値を上回ると説明している。"
               },
               {
                 "t": "p",
-                "x": "SpotTrackスポットライトは、デュアルPIR センサーとオンボードのAI検知を組み合わせ、動く人物を光で追う。人物・ペット・車両の検知通知に加え、U2 ProはオンボードAIによる顔認識も搭載するが、まだBeta段階のこの機能は100%正確ではない。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-                "cap": "顔認識を示すアプリのスクリーンショット"
+                "x": "Olympus PEN E-P1は2009年に発売された。同ブランドのPENシリーズ初のデジタルモデルであるだけでなく、Olympus初のレンズ交換式Micro Four Thirdsカメラでもあった。控えめな12.3-MPのMFTセンサーを中心に設計されたが、今も上位機能とされるセンサーシフト技術を備えていた。"
               },
               {
                 "t": "p",
-                "x": "Baseusは最大512GB のMicroSDカードへのAES・RSA暗号化付きローカル保存に対応し、最新のAI機能を使うのに追加料金は不要だ。Baseusはソーラーなしで150日のバッテリー寿命をうたうが、レビュアーはその半分程度と見積もる。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-                "cap": "ナイトビジョン映像を示すアプリの画面"
+                "x": "ほかの2人の改造者の取り組みに触発され、このユーザーはバイブコーディングでカスタムファームウェアを作り、カメラのIBISを無効にするという解決策をとった。結果としてボディ内手ぶれ補正はないものの、ちゃんと動くカメラになった。ISアイコンの点滅は消え、写真はよりシャープになり、起動も速くなった。"
               },
               {
                 "t": "p",
-                "x": "ナイトビジョンは特に優秀だが、セットアップは簡単とは言えず、Wi-Fi接続にも改善の余地がある。約£139で月額サブスクリプションも不要なため、非常にお買い得だ。"
+                "x": "バイブコーディングをめぐる議論は、修理で古い機器に新たな命を吹き込むことよりも、機能の追加や強化に偏りがちだ。だが修理はファームウェアの重要な役割であり、アップグレードだけでなく問題を直すこともその目的である。"
+              },
+              {
+                "t": "p",
+                "x": "いつものことだが、カスタムファームウェアはカメラメーカーのサポート対象外で、保証が無効になることもあれば、機器が文鎮化することさえある。個人的には、自分のカメラにカスタムファームウェアを入れることは決してない。だがこのOlympus E-P1はそもそも正常に動いていなかったため、リスクの低いプロジェクトだった。ここで疑問が浮かぶ。バイブコーディングによって、壊れた消費者向け機器が復活する時代が来るのだろうか。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Baseus U2 Pro\n用端侧AI追踪入侵者",
-          "body": "TechRadar评测发现，Baseus U2 Pro配备双3K 镜头和无需订阅的AI检测。",
-          "mini_headline": "Baseus摄像头用本地AI追踪",
+          "headline": "氛围编程让\nPEN E-P1重获新生",
+          "body": "一位Reddit用户借助AI氛围编程，让故障的Olympus PEN E-P1起死回生。",
+          "mini_headline": "氛围编程复活Olympus",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-                "cap": "安装在户外的Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera及太阳能板"
+                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+                "cap": "Olympus PEN E-P1早在2009年就已发布，但这台小巧的MFT相机仍有生命力！（图片来源：James Artaius）"
               },
               {
                 "t": "p",
-                "x": "Baseus U2 Pro上方是一颗130度固定3K 摄像头，下方是一颗可360度云台转动的电动3K 摄像头，另有随动聚光灯，并由太阳能板供电。"
+                "x": "一位Reddit用户详细介绍了自己用“氛围编程”让一台出了故障的Olympus PEN E-P1重新启动的经历。这篇由4/3 Rumors关注报道的Reddit帖子出自u/__ilia，他解释说，相机的IBIS出现故障，导致设备无法使用，而维修费用会超过相机本身的价值。"
               },
               {
                 "t": "p",
-                "x": "其SpotTrack聚光灯结合双PIR 传感器与板载AI检测，可用灯光追踪移动的人。除人、宠物和车辆检测提醒外，U2 Pro还具备板载AI人脸识别，不过该功能仍处于Beta阶段，并非100%准确。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-                "cap": "显示人脸识别的应用截图"
+                "x": "Olympus PEN E-P1于2009年发布。它不仅是该品牌PEN系列的首款数码机型，也是Olympus首款可换镜头的Micro Four Thirds相机。它采用一块规格平平的12.3-MP MFT传感器，却配备了传感器位移技术，这在今天仍被视为高端功能。"
               },
               {
                 "t": "p",
-                "x": "Baseus支持在最大512GB 的MicroSD卡上进行AES和RSA加密的本地存储，使用最新AI功能也无需额外付费。Baseus称不靠太阳能时电池续航可达150天；评测者估计约为其一半。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-                "cap": "显示夜视画面的应用截图"
+                "x": "受另外两位改装者的启发，这位Reddit用户的解决办法是用氛围编程编写定制固件，关闭相机的IBIS。结果是相机虽然没有了机身防抖，却能正常工作：IS图标不再闪烁，照片更清晰，开机也更快。"
               },
               {
                 "t": "p",
-                "x": "夜视效果尤其出色，但设置并不算最简单，Wi-Fi连接也有待改进。售价约£139，且无需按月订阅，性价比很高。"
+                "x": "围绕氛围编程的讨论往往集中在添加或升级功能上，而不是通过修复让旧设备焕发新生。毕竟，这是固件工作的重要部分：它不只是升级，也是修复问题。"
+              },
+              {
+                "t": "p",
+                "x": "一如既往，定制固件不受相机厂商支持，可能导致保修失效，甚至让设备变砖。就我个人而言，我绝不会给自己的任何相机刷入定制固件。但这台Olympus E-P1本来就无法正常工作，因此是一个低风险项目。这也引出一个问题：我们是否即将看到损坏的消费电子产品借助氛围编程重获新生？"
               }
             ]
           }
         },
         "es": {
-          "headline": "La cámara Baseus U2 Pro sigue\na intrusos con AI local",
-          "body": "Según la reseña de TechRadar, la Baseus U2 Pro combina dos lentes 3K con detección por AI integrada sin suscripción.",
-          "mini_headline": "La cámara Baseus rastrea con AI local",
+          "headline": "El vibe coding revive\nuna Olympus PEN E-P1",
+          "body": "Un usuario de Reddit usó vibe coding con IA para revivir una Olympus PEN E-P1 averiada, una compacta sin espejo.",
+          "mini_headline": "El vibe coding revive una Olympus",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-                "cap": "Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera y panel solar montados en exteriores"
+                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+                "cap": "La Olympus PEN E-P1 salió al mercado en 2009, ¡pero a esta pequeña cámara MFT aún le queda vida! (Crédito de imagen: James Artaius)"
               },
               {
                 "t": "p",
-                "x": "La Baseus U2 Pro combina una cámara 3K superior fija de 130 grados con una cámara 3K inferior motorizada con giro e inclinación de 360 grados, además de un foco que sigue el movimiento y alimentación mediante un panel solar."
+                "x": "Un usuario de Reddit ha detallado su experiencia usando el ‘vibe coding’ para reactivar una Olympus PEN E-P1 que había sufrido una avería. La publicación en Reddit, destacada por 4/3 Rumors, la hizo u/__ilia, quien explicó que el IBIS de su cámara había fallado, lo que dejaba el dispositivo inservible, y que repararlo costaría más que el valor de la cámara."
               },
               {
                 "t": "p",
-                "x": "Su foco SpotTrack combina dos sensores PIR con detección por AI integrada para seguir con luz a una persona en movimiento. Además de alertas de detección de personas, mascotas y vehículos, la U2 Pro ofrece reconocimiento facial por AI integrada, aunque esta función, todavía en Beta, no es 100% precisa."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-                "cap": "Capturas de la app que muestran el reconocimiento facial"
+                "x": "La Olympus PEN E-P1 se lanzó en 2009. No fue solo la primera encarnación digital de la serie PEN de la marca, sino también la primera cámara Micro Four Thirds de objetivos intercambiables de Olympus. Se construyó en torno a un modesto sensor MFT de 12.3-MP, pero incorporaba tecnología de desplazamiento del sensor, algo que todavía hoy se considera una función de gama alta."
               },
               {
                 "t": "p",
-                "x": "Baseus ofrece almacenamiento local con cifrado AES y RSA en tarjetas MicroSD de hasta 512GB, y no hace falta pagar una tarifa extra para obtener las últimas funciones de AI. Baseus asegura 150 días de batería sin energía solar; el autor de la reseña calcula aproximadamente la mitad."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-                "cap": "Capturas de la app con imágenes de visión nocturna"
+                "x": "Inspirado por el trabajo de otros dos modders, la solución del usuario fue desactivar el IBIS de la cámara creando con vibe coding un firmware personalizado. El resultado es una cámara sin estabilización de imagen en el cuerpo, pero que funciona: sin el icono IS parpadeando, con fotos más nítidas y un arranque más rápido."
               },
               {
                 "t": "p",
-                "x": "La visión nocturna es especialmente buena, pero la configuración no es la más sencilla y la conectividad Wi-Fi podría mejorar. Por unas £139, ofrece una gran relación calidad-precio sin suscripción mensual."
+                "x": "La conversación sobre el vibe coding suele centrarse en añadir o mejorar funciones, no en dar nueva vida a tecnología antigua mediante reparaciones. Al fin y al cabo, esa es una parte importante del proceso del firmware: no se trata solo de actualizar, sino también de corregir problemas."
+              },
+              {
+                "t": "p",
+                "x": "Como siempre, el firmware personalizado no cuenta con el respaldo de los fabricantes de cámaras, puede anular la garantía e incluso dejar los dispositivos inservibles. Personalmente, nunca instalaría firmware personalizado en ninguna de mis cámaras. Pero esta Olympus E-P1 era un proyecto de bajo riesgo, porque de todos modos no funcionaba bien. Esto plantea la pregunta: ¿estamos a punto de ver la resurrección de tecnología de consumo averiada gracias al vibe coding?"
               }
             ]
           }
@@ -1867,165 +1399,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Baseus U2 Pro는\n자체 AI로 침입자 추적",
-          "body": "TechRadar는 U2 Pro의 3K 듀얼 렌즈와 구독 없는 AI 감지를 짚었다.",
-          "mini_headline": "Baseus 카메라, 기기 내 AI로 추적",
+          "headline": "바이브 코딩으로\n되살린 PEN E-P1",
+          "body": "레딧 사용자가 AI 바이브 코딩으로 고장 난 PEN E-P1을 되살렸다.",
+          "mini_headline": "바이브 코딩으로 Olympus 부활",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-                "cap": "실외에 설치된 Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera와 태양광 패널"
+                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+                "cap": "Olympus PEN E-P1은 2009년에 출시됐지만, 이 작은 MFT 카메라는 아직 쓸모가 있다! (이미지 제공: James Artaius)"
               },
               {
                 "t": "p",
-                "x": "Baseus U2 Pro는 위쪽에 130도 고정 3K 카메라를, 아래쪽에 360도 팬·틸트가 가능한 전동 3K 카메라를 두고, 움직임을 따라가는 스포트라이트와 태양광 패널 전원을 더했다."
+                "x": "한 Reddit 사용자가 ‘바이브 코딩’으로 고장 난 Olympus PEN E-P1을 되살린 경험을 자세히 공개했다. 4/3 Rumors가 소개한 이 Reddit 게시물은 u/__ilia가 올린 것으로, 그는 카메라의 IBIS에 결함이 생겨 기기를 쓸 수 없게 됐고 수리 비용이 카메라 값보다 더 든다고 설명했다."
               },
               {
                 "t": "p",
-                "x": "SpotTrack 스포트라이트는 듀얼 PIR 센서와 온보드 AI 감지를 결합해 움직이는 사람을 빛으로 따라간다. 사람·반려동물·차량 감지 알림 외에 U2 Pro는 온보드 AI 얼굴 인식도 갖췄지만, 아직 Beta 단계인 이 기능은 100% 정확하지는 않다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-                "cap": "얼굴 인식을 보여 주는 앱 스크린숏"
+                "x": "Olympus PEN E-P1은 2009년에 출시됐다. 이 브랜드 PEN 시리즈의 첫 디지털 모델이자, Olympus 최초의 렌즈 교환식 Micro Four Thirds 카메라였다. 12.3-MP MFT 센서라는 평범한 사양을 기반으로 했지만, 지금도 고급 기능으로 꼽히는 센서 시프트 기술을 갖췄다."
               },
               {
                 "t": "p",
-                "x": "Baseus는 최대 512GB MicroSD 카드에 AES·RSA 암호화를 적용한 로컬 저장을 지원하며, 최신 AI 기능을 쓰는 데 추가 요금을 낼 필요가 없다. Baseus는 태양광 없이 배터리가 150일 간다고 밝히지만, 리뷰어는 그 절반 정도로 추정한다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-                "cap": "야간 투시 영상을 보여 주는 앱 화면"
+                "x": "다른 두 개조 작업자의 작업에서 영감을 받은 이 사용자는 바이브 코딩으로 커스텀 펌웨어를 만들어 카메라의 IBIS를 끄는 방법을 택했다. 그 결과 바디 내 손떨림 보정은 없지만 제대로 작동하는 카메라가 됐다. 깜박이는 IS 아이콘이 사라졌고, 사진은 더 선명해졌으며, 부팅도 빨라졌다."
               },
               {
                 "t": "p",
-                "x": "야간 투시 성능이 특히 좋지만, 설치가 아주 쉽지는 않고 Wi-Fi 연결도 아쉽다. 약 £139 가격에 월 구독료도 없어 가성비가 뛰어나다."
+                "x": "바이브 코딩을 둘러싼 논의는 대개 기능을 추가하거나 개선하는 데 쏠리고, 수리로 오래된 기기에 새 생명을 불어넣는 쪽에는 관심이 덜하다. 하지만 이는 펌웨어 작업의 중요한 부분이다. 펌웨어는 업그레이드만이 아니라 문제를 고치는 일이기도 하다."
+              },
+              {
+                "t": "p",
+                "x": "늘 그렇듯 커스텀 펌웨어는 카메라 제조사가 지원하지 않으며, 보증이 무효가 될 수 있고 기기가 아예 먹통이 될 수도 있다. 개인적으로 나는 내 카메라 어디에도 커스텀 펌웨어를 올리지 않을 것이다. 하지만 이 Olympus E-P1은 어차피 제대로 작동하지 않았기에 위험이 적은 프로젝트였다. 그렇다면 이런 질문이 생긴다. 바이브 코딩 덕분에 고장 난 소비자 기기가 되살아나는 모습을 보게 될까?"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Baseus U2 Pro\n端末内AIで侵入者を追跡",
-          "body": "TechRadarによると、U2 Proは3K 二眼とサブスク不要のAI検知を備える。",
-          "mini_headline": "Baseusカメラ、端末内AIで追跡",
+          "headline": "バイブコーディングで\n蘇ったPEN E-P1",
+          "body": "RedditユーザーがAIのバイブコーディングで故障したPEN E-P1を復活させた。",
+          "mini_headline": "バイブコーディングでOlympus復活",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-                "cap": "屋外に設置したBaseus U2 Pro 3K Dual-Lens Solar Outdoor Security Cameraとソーラーパネル"
+                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+                "cap": "Olympus PEN E-P1は2009年に発売されたが、この小さなMFTカメラはまだまだ現役だ!(画像クレジット:James Artaius)"
               },
               {
                 "t": "p",
-                "x": "Baseus U2 Proは、上部に130度の固定3K カメラ、下部に360度のパン・チルトが可能な電動3K カメラを備え、動きを追うスポットライトとソーラーパネルによる給電も加えている。"
+                "x": "あるRedditユーザーが、故障したOlympus PEN E-P1を「バイブコーディング」で復活させた経験を詳しく紹介した。4/3 Rumorsが取り上げたこのReddit投稿はu/__iliaによるもので、カメラのIBISが故障して使えなくなり、修理費がカメラの価値を上回ると説明している。"
               },
               {
                 "t": "p",
-                "x": "SpotTrackスポットライトは、デュアルPIR センサーとオンボードのAI検知を組み合わせ、動く人物を光で追う。人物・ペット・車両の検知通知に加え、U2 ProはオンボードAIによる顔認識も搭載するが、まだBeta段階のこの機能は100%正確ではない。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-                "cap": "顔認識を示すアプリのスクリーンショット"
+                "x": "Olympus PEN E-P1は2009年に発売された。同ブランドのPENシリーズ初のデジタルモデルであるだけでなく、Olympus初のレンズ交換式Micro Four Thirdsカメラでもあった。控えめな12.3-MPのMFTセンサーを中心に設計されたが、今も上位機能とされるセンサーシフト技術を備えていた。"
               },
               {
                 "t": "p",
-                "x": "Baseusは最大512GB のMicroSDカードへのAES・RSA暗号化付きローカル保存に対応し、最新のAI機能を使うのに追加料金は不要だ。Baseusはソーラーなしで150日のバッテリー寿命をうたうが、レビュアーはその半分程度と見積もる。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-                "cap": "ナイトビジョン映像を示すアプリの画面"
+                "x": "ほかの2人の改造者の取り組みに触発され、このユーザーはバイブコーディングでカスタムファームウェアを作り、カメラのIBISを無効にするという解決策をとった。結果としてボディ内手ぶれ補正はないものの、ちゃんと動くカメラになった。ISアイコンの点滅は消え、写真はよりシャープになり、起動も速くなった。"
               },
               {
                 "t": "p",
-                "x": "ナイトビジョンは特に優秀だが、セットアップは簡単とは言えず、Wi-Fi接続にも改善の余地がある。約£139で月額サブスクリプションも不要なため、非常にお買い得だ。"
+                "x": "バイブコーディングをめぐる議論は、修理で古い機器に新たな命を吹き込むことよりも、機能の追加や強化に偏りがちだ。だが修理はファームウェアの重要な役割であり、アップグレードだけでなく問題を直すこともその目的である。"
+              },
+              {
+                "t": "p",
+                "x": "いつものことだが、カスタムファームウェアはカメラメーカーのサポート対象外で、保証が無効になることもあれば、機器が文鎮化することさえある。個人的には、自分のカメラにカスタムファームウェアを入れることは決してない。だがこのOlympus E-P1はそもそも正常に動いていなかったため、リスクの低いプロジェクトだった。ここで疑問が浮かぶ。バイブコーディングによって、壊れた消費者向け機器が復活する時代が来るのだろうか。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Baseus U2 Pro\n用端侧AI追踪入侵者",
-          "body": "TechRadar评测发现，Baseus U2 Pro配备双3K 镜头和无需订阅的AI检测。",
-          "mini_headline": "Baseus摄像头用本地AI追踪",
+          "headline": "氛围编程让\nPEN E-P1重获新生",
+          "body": "一位Reddit用户借助AI氛围编程，让故障的Olympus PEN E-P1起死回生。",
+          "mini_headline": "氛围编程复活Olympus",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-                "cap": "安装在户外的Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera及太阳能板"
+                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+                "cap": "Olympus PEN E-P1早在2009年就已发布，但这台小巧的MFT相机仍有生命力！（图片来源：James Artaius）"
               },
               {
                 "t": "p",
-                "x": "Baseus U2 Pro上方是一颗130度固定3K 摄像头，下方是一颗可360度云台转动的电动3K 摄像头，另有随动聚光灯，并由太阳能板供电。"
+                "x": "一位Reddit用户详细介绍了自己用“氛围编程”让一台出了故障的Olympus PEN E-P1重新启动的经历。这篇由4/3 Rumors关注报道的Reddit帖子出自u/__ilia，他解释说，相机的IBIS出现故障，导致设备无法使用，而维修费用会超过相机本身的价值。"
               },
               {
                 "t": "p",
-                "x": "其SpotTrack聚光灯结合双PIR 传感器与板载AI检测，可用灯光追踪移动的人。除人、宠物和车辆检测提醒外，U2 Pro还具备板载AI人脸识别，不过该功能仍处于Beta阶段，并非100%准确。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-                "cap": "显示人脸识别的应用截图"
+                "x": "Olympus PEN E-P1于2009年发布。它不仅是该品牌PEN系列的首款数码机型，也是Olympus首款可换镜头的Micro Four Thirds相机。它采用一块规格平平的12.3-MP MFT传感器，却配备了传感器位移技术，这在今天仍被视为高端功能。"
               },
               {
                 "t": "p",
-                "x": "Baseus支持在最大512GB 的MicroSD卡上进行AES和RSA加密的本地存储，使用最新AI功能也无需额外付费。Baseus称不靠太阳能时电池续航可达150天；评测者估计约为其一半。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-                "cap": "显示夜视画面的应用截图"
+                "x": "受另外两位改装者的启发，这位Reddit用户的解决办法是用氛围编程编写定制固件，关闭相机的IBIS。结果是相机虽然没有了机身防抖，却能正常工作：IS图标不再闪烁，照片更清晰，开机也更快。"
               },
               {
                 "t": "p",
-                "x": "夜视效果尤其出色，但设置并不算最简单，Wi-Fi连接也有待改进。售价约£139，且无需按月订阅，性价比很高。"
+                "x": "围绕氛围编程的讨论往往集中在添加或升级功能上，而不是通过修复让旧设备焕发新生。毕竟，这是固件工作的重要部分：它不只是升级，也是修复问题。"
+              },
+              {
+                "t": "p",
+                "x": "一如既往，定制固件不受相机厂商支持，可能导致保修失效，甚至让设备变砖。就我个人而言，我绝不会给自己的任何相机刷入定制固件。但这台Olympus E-P1本来就无法正常工作，因此是一个低风险项目。这也引出一个问题：我们是否即将看到损坏的消费电子产品借助氛围编程重获新生？"
               }
             ]
           }
         },
         "es": {
-          "headline": "La cámara Baseus U2 Pro sigue\na intrusos con AI local",
-          "body": "Según la reseña de TechRadar, la Baseus U2 Pro combina dos lentes 3K con detección por AI integrada sin suscripción.",
-          "mini_headline": "La cámara Baseus rastrea con AI local",
+          "headline": "El vibe coding revive\nuna Olympus PEN E-P1",
+          "body": "Un usuario de Reddit usó vibe coding con IA para revivir una Olympus PEN E-P1 averiada, una compacta sin espejo.",
+          "mini_headline": "El vibe coding revive una Olympus",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb.jpg",
-                "cap": "Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera y panel solar montados en exteriores"
+                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+                "cap": "La Olympus PEN E-P1 salió al mercado en 2009, ¡pero a esta pequeña cámara MFT aún le queda vida! (Crédito de imagen: James Artaius)"
               },
               {
                 "t": "p",
-                "x": "La Baseus U2 Pro combina una cámara 3K superior fija de 130 grados con una cámara 3K inferior motorizada con giro e inclinación de 360 grados, además de un foco que sigue el movimiento y alimentación mediante un panel solar."
+                "x": "Un usuario de Reddit ha detallado su experiencia usando el ‘vibe coding’ para reactivar una Olympus PEN E-P1 que había sufrido una avería. La publicación en Reddit, destacada por 4/3 Rumors, la hizo u/__ilia, quien explicó que el IBIS de su cámara había fallado, lo que dejaba el dispositivo inservible, y que repararlo costaría más que el valor de la cámara."
               },
               {
                 "t": "p",
-                "x": "Su foco SpotTrack combina dos sensores PIR con detección por AI integrada para seguir con luz a una persona en movimiento. Además de alertas de detección de personas, mascotas y vehículos, la U2 Pro ofrece reconocimiento facial por AI integrada, aunque esta función, todavía en Beta, no es 100% precisa."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/YdfLvQ47WGK2zovcmdFRKd.png",
-                "cap": "Capturas de la app que muestran el reconocimiento facial"
+                "x": "La Olympus PEN E-P1 se lanzó en 2009. No fue solo la primera encarnación digital de la serie PEN de la marca, sino también la primera cámara Micro Four Thirds de objetivos intercambiables de Olympus. Se construyó en torno a un modesto sensor MFT de 12.3-MP, pero incorporaba tecnología de desplazamiento del sensor, algo que todavía hoy se considera una función de gama alta."
               },
               {
                 "t": "p",
-                "x": "Baseus ofrece almacenamiento local con cifrado AES y RSA en tarjetas MicroSD de hasta 512GB, y no hace falta pagar una tarifa extra para obtener las últimas funciones de AI. Baseus asegura 150 días de batería sin energía solar; el autor de la reseña calcula aproximadamente la mitad."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/AyuiwSBWjUht8VbmnwyAXd.png",
-                "cap": "Capturas de la app con imágenes de visión nocturna"
+                "x": "Inspirado por el trabajo de otros dos modders, la solución del usuario fue desactivar el IBIS de la cámara creando con vibe coding un firmware personalizado. El resultado es una cámara sin estabilización de imagen en el cuerpo, pero que funciona: sin el icono IS parpadeando, con fotos más nítidas y un arranque más rápido."
               },
               {
                 "t": "p",
-                "x": "La visión nocturna es especialmente buena, pero la configuración no es la más sencilla y la conectividad Wi-Fi podría mejorar. Por unas £139, ofrece una gran relación calidad-precio sin suscripción mensual."
+                "x": "La conversación sobre el vibe coding suele centrarse en añadir o mejorar funciones, no en dar nueva vida a tecnología antigua mediante reparaciones. Al fin y al cabo, esa es una parte importante del proceso del firmware: no se trata solo de actualizar, sino también de corregir problemas."
+              },
+              {
+                "t": "p",
+                "x": "Como siempre, el firmware personalizado no cuenta con el respaldo de los fabricantes de cámaras, puede anular la garantía e incluso dejar los dispositivos inservibles. Personalmente, nunca instalaría firmware personalizado en ninguna de mis cámaras. Pero esta Olympus E-P1 era un proyecto de bajo riesgo, porque de todos modos no funcionaba bien. Esto plantea la pregunta: ¿estamos a punto de ver la resurrección de tecnología de consumo averiada gracias al vibe coding?"
               }
             ]
           }

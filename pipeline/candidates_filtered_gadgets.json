@@ -1,32 +1,116 @@
 {
   "section": "gadgets",
-  "now_iso": "2026-12-06T22:00:41Z",
+  "now_iso": "2026-12-07T22:01:42Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "source": "TechCrunch",
+      "title": "Apple’s AI listener on its smartwatches has two US states spooked over privacy concerns",
+      "url": "https://www.digitaltrends.com/wearables/apple-watch-ai-listening-features-legal-scrutiny/",
+      "source": "Digital Trends",
       "category": "gadgets",
-      "published_iso": "2026-12-05T16:15:00+00:00",
-      "excerpt": "TechCrunch's hands-on with Pebble's $75 Index 01 ring: a push-to-talk ring that captures notes and reminders and can hand prompts to AI agents, positioned against the Rabbit R1 / Humane Pin wave of AI gadgets. Follow-up to Engadget review (published 11-20) - curator to judge newness.",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
+      "published_iso": "2026-12-07T10:09:38-08:00",
+      "excerpt": "With the introduction of its new smartwatches earlier this year, Apple announced a couple of new audio intelligence features. Two of the most notable additions to the suite are Live Rewind and Siri Recap. The former acts somewhat like a memory that recalls what was said in the previous 15 seconds, s",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C630&ssl=1"
+    },
+    {
+      "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
+      "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
+      "source": "MacRumors",
+      "category": "gadgets",
+      "published_iso": "2026-12-07T19:09:16+00:00",
+      "excerpt": "Claude, ChatGPT, and other AI apps are coming to the HomeView with the launch of the 27.3 software, according to information shared by code expert pdfu and confirmed by MacRumors. The iOS 27.3 release candidate turns on a feature flag that activates voice-based conversational apps on the HomeView. A",
+      "og_image": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
       "history_match": {
-        "score": 0.32,
-        "date": "2026-11-20",
-        "url": "https://www.engadget.com/2321607/pebble-index-01-ai-ring-review/",
-        "title": "Pebble Index 01 AI ring review: When a single feature becomes the product",
+        "score": 0.247,
+        "date": "2026-11-13",
+        "url": "https://www.macrumors.com/2026/11/12/apple-plans-homeview-update-with-siri-fix/",
+        "title": "Apple Says HomeView Software Update Coming Next Month With Siri Fix",
+        "band": "related"
+      },
+      "cluster": "c1"
+    },
+    {
+      "title": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/",
+      "source": "9to5Mac",
+      "category": "gadgets",
+      "published_iso": "2026-12-07T18:53:19+00:00",
+      "excerpt": "The iOS 27.3 RC enables support for third-party AI chatbots like ChatGPT on Apple's HomeView—when paired with HomeView 27.3 software. (Same story as the MacRumors HomeView item; alternate source.)",
+      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall-mounted-model.jpg?quality=82&strip=all&resize=1200,628",
+      "history_match": {
+        "score": 0.177,
+        "date": "2026-11-13",
+        "url": "https://www.macrumors.com/2026/11/12/apple-plans-homeview-update-with-siri-fix/",
+        "title": "Apple Says HomeView Software Update Coming Next Month With Siri Fix",
+        "band": "related"
+      },
+      "cluster": "c1"
+    },
+    {
+      "title": "AI toys keep dodging eBay and Amazon bans, and Google Shopping may still stock them",
+      "url": "https://www.digitaltrends.com/computing/ai-toys-keep-dodging-ebay-and-amazon-bans-and-google-shopping-may-still-stock-them/",
+      "source": "Digital Trends",
+      "category": "gadgets",
+      "published_iso": "2026-12-07T00:59:21-08:00",
+      "excerpt": "eBay now bans AI toys for kids 16 and under and Amazon wants pre-approval, yet the NYT says many are still easy to buy. Here is the catch.",
+      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-toys.jpg?resize=1200%2C630&ssl=1",
+      "history_match": {
+        "score": 0.153,
+        "date": "2026-12-03",
+        "url": "https://www.digitaltrends.com/computing/amazon-restricts-ai-toys-after-safety-tests/",
+        "title": "Amazon is pulling AI toys and setting its own safety checks over serious risks to children",
         "band": "related"
       }
     },
     {
-      "title": "TCL launches new QD-Mini LED monitor with built-in AI upscaling chip",
-      "url": "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html",
-      "source": "Notebookcheck",
+      "title": "AI Toys Are Facing Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "source": "WIRED",
       "category": "gadgets",
-      "published_iso": "2026-12-06T11:11:00+01:00",
-      "excerpt": "TCL launched the Thunderbird 32U8B in China, a 31.5-inch QD-Mini LED monitor switching between 4K/160Hz and 1080p/320Hz; a dedicated onboard NPU sharpens each 1080p frame in hardware toward 4K clarity without loading the PC's GPU or CPU.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg"
+      "published_iso": "2026-12-04T11:00:00.000Z",
+      "excerpt": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "og_image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/191:100/w_1280,c_limit/GettyImages-2244624735.jpg"
+    },
+    {
+      "title": "AI vibe coding used to bring Olympus compact mirrorless camera back from the dead",
+      "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/ai-vibe-coding-used-to-bring-olympus-compact-mirrorless-camera-back-from-the-dead",
+      "source": "Digital Camera World",
+      "category": "gadgets",
+      "published_iso": "2026-12-07T18:35:00Z",
+      "excerpt": "A Redditor used AI to give a faulty Olympus PEN E-P1 the kiss of life",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi-2560-80.jpg",
+      "history_match": {
+        "score": 0.154,
+        "date": "2026-11-23",
+        "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+        "title": "The vibe-coding revolution is coming to all the gadgets",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture — 5.6-second AI thinking time slows each step to 9 seconds",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+      "source": "Tom's Hardware",
+      "category": "gadgets",
+      "published_iso": "2026-12-07T12:25:00Z",
+      "excerpt": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to find a picture on a wall.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
+    },
+    {
+      "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer — ChatGPT or any AI can be used to operate wipers and lights, monitor fuel, and more",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
+      "source": "Tom's Hardware",
+      "category": "gadgets",
+      "published_iso": "2026-12-04T12:10:12Z",
+      "excerpt": "A YouTuber has added AI agents to his 1994 Jeep Cherokee, originally using it to pass an emissions test; it now can control the entire vehicle.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/T9BoZcTAABrisDLhPY8da6-1200-80.jpg",
+      "history_match": {
+        "score": 0.382,
+        "date": "2026-11-15",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-owner-hacks-32-year-old-car-with-claude-ai-to-pass-california-smog-tests-enthusiast-reverse-engineered-the-ancient-ecu-for-diagnostics-and-control",
+        "title": "1994 Jeep Cherokee owner hacks 32-year-old car with Claude AI to pass California smog tests",
+        "band": "related"
+      }
     },
     {
       "title": "Anker launches limited-edition earbuds with onboard AI chip and AMOLED display case",
@@ -34,10 +118,10 @@
       "source": "Notebookcheck",
       "category": "gadgets",
       "published_iso": "2026-12-04T10:04:00+01:00",
-      "excerpt": "Anker's soundcore Liberty 5 Pro Max Tomorrowland Limited Edition ($249.99) pairs the onboard Thus AI chip for calls/ANC with an AMOLED touchscreen case and an AI voice recorder with transcription and summaries. Note: limited-edition reskin; recorder angle may hit the recorder cap.",
+      "excerpt": "Anker has teamed up with Tomorrowland to give its flagship soundcore Liberty 5 Pro Max earbuds a black-and-gold makeover ahead of the music festival in Thailand. The special edition is priced at $249.99 in the US.",
       "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/soundcore-Liberty-5-Pro-Max-Tomorrowland-Limited-Edition.jpg",
       "history_match": {
-        "score": 0.348,
+        "score": 0.303,
         "date": "2026-11-30",
         "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
         "title": "How do AI note-taking earbuds work?",
@@ -45,116 +129,34 @@
       }
     },
     {
-      "title": "I tested the Baseus U2 Pro security camera: dual 3K lenses and a motorized spotlight that tracks intruders",
-      "url": "https://www.techradar.com/home/home-security/baseus-u2-pro-review",
-      "source": "TechRadar",
+      "title": "뉴욕 쇼핑거리에 등장한 휴머노이드…일상으로 들어온 로봇",
+      "url": "https://www.etnews.com/20261207000301",
+      "source": "전자신문",
       "category": "gadgets",
-      "published_iso": "2026-12-06T09:00:00Z",
-      "excerpt": "TechRadar review of the Baseus U2 Pro outdoor camera: two 3K lenses (one motorized tracking), onboard AI facial recognition plus person/pet/vehicle detection, local encrypted microSD storage and no subscription required for AI features.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/2Ps8YSEcjNjpt9dUMkYnsb-2560-80.jpg",
-      "history_match": {
-        "score": 0.152,
-        "date": "2026-11-18",
-        "url": "https://www.cnet.com/home/security/aqara-g350-apple-intelligence-review-tested-camera-to-find-the-limits/",
-        "title": "I Tested Apple Intelligence on a Top New Security Camera to Find Its Limits",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
-      "source": "Tom's Hardware",
-      "category": "gadgets",
-      "published_iso": "2026-12-06T14:40:00Z",
-      "excerpt": "EpiPad packs millimeter-wave radar into a 4-5mm watch bezel so the forearm becomes a multi-finger, force-sensitive trackpad, hitting over 92% gesture accuracy after a 4-minute AI calibration. Note: research prototype, not a consumer product.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR-1920-80.jpg"
-    },
-    {
-      "title": "Everyone wants to make a humanoid robot, so LG is also bringing its bipedal Cloid to CES 2027",
-      "url": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
-      "source": "Digital Trends",
-      "category": "gadgets",
-      "published_iso": "2026-12-01T04:49:59-08:00",
-      "excerpt": "LG will show a bipedal version of its CLOiD AI home robot at CES 2027, a year after the wheeled household assistant debuted; no price or release date yet, and Samsung is reportedly readying its own humanoid.",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/LG-CLOiD-Home-Robot.jpg?resize=1200%2C630&ssl=1",
-      "history_match": {
-        "score": 0.201,
-        "date": "2026-11-27",
-        "url": "https://www.digitaltrends.com/cool-tech/xpeng-iron-humanoid-robot-ev-price-home/",
-        "title": "China's Xpeng wants to put an eerily friendly humanoid robot in your home for the same price as an affordable EV",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Siri AI vs Classic Siri on HomePod mini 2: It's not even close [Video]",
-      "url": "https://9to5mac.com/2026/12/02/siri-ai-vs-classic-siri-homepod-mini-2-review-example-follow-up-questions-personal-context-broad-world-knowledge-ios-27-3-beta-3/",
-      "source": "9to5Mac",
-      "category": "gadgets",
-      "published_iso": "2026-12-02T16:03:29+00:00",
-      "excerpt": "Siri AI, the HomePod mini 2's flagship feature that was missing at launch, has arrived via the iOS 27.3 beta; 9to5Mac's side-by-side shows follow-up questions, personal context and broad world knowledge versus classic Siri.",
-      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HomePod-mini-2-Siri-AI-review.jpg?quality=82&strip=all&resize=1200,628",
-      "history_match": {
-        "score": 0.177,
-        "date": "2026-11-08",
-        "url": "https://www.zdnet.com/business/siri-ai-beta-waitlist-ends-ios-27/",
-        "title": "The Siri AI waitlist is gone in iOS 27: How to try the beta today",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now",
-      "url": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
-      "source": "ZDNET",
-      "category": "gadgets",
-      "published_iso": "2026-12-02T12:38:56-05:00",
-      "excerpt": "Wear OS 7.1 lets Pixel Watch 3/4/5 owners generate custom widgets from Gemini prompts (with Workspace data when Gemini is the default assistant) and adds auto-unlock. Note: software update on existing hardware.",
-      "og_image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg",
-      "history_match": {
-        "score": 0.346,
-        "date": "2026-11-11",
-        "url": "https://blog.google/products-and-platforms/devices/pixel/november-2026-pixel-drop/",
-        "title": "Pixel 10 with Gemini Intelligence, custom widgets, and more in our November Pixel Drop",
-        "band": "related"
-      }
+      "published_iso": "2026-12-07T16:00:00+09:00",
+      "excerpt": "미국 뉴욕 맨해튼 대표 쇼핑 지역인 소호에 휴머노이드 로봇 전문 전시장이 등장했다. 휴머노이드 로봇이 일반 소비자가 오가는 도심 상권에 들어선 것으로, 대중화를 위한 행보로 풀이된다. 4일(현지시간) 소호에 위치한 휴머노이드 로봇 전시장 '코이드 허브'를 찾았다. 사람처럼 몸을 움직이는 휴머노이드 로봇을 가까이에서 관람할 수 있는 공간이다. 중국 유니트리의 휴머노이드 로봇이 한국 그룹 빅뱅 노래인 '판타스틱 베이비'에 맞춰 춤을 췄다. 글로벌",
+      "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.a0870b35af524d7bb8057cd566fbb414_P1.png"
     }
   ],
+  "notes": "Quiet news window (Sun/Mon US). Swept 33 allowed-domain RSS feeds (5-day lookback), Korean etnews section feeds + zdnet.co.kr, ~26 Google News RSS queries (EN+KO), 4 WebSearch. Nothing Dec 8 / Android XR / Samsung Eyewear launches not yet live at now_iso. Dropped: 9to5Mac New Hampshire Apple Watch story (published 8s after now_iso -> STALE; DT covers it), Xiaomi AI Glasses Pro announcements (teaser, no price, per rotation cap), no-AI-in-body items (Pico Space Pro, Xiaomi Smart Audio Glasses UK, Apple Home Collection, KiWear ring, Matic review, robot vacuum comparison), software-only/Meta Muse/LG CES/China companion-robot draft/SBC/industrial drone.",
   "dedup": {
-    "dropped": 1,
-    "kept": 8,
+    "dropped": 0,
+    "kept": 10,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
     "review": 6,
-    "same_story_pairs": []
+    "same_story_pairs": [
+      [
+        "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
+        "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/",
+        0.409
+      ]
+    ]
   },
   "history_digest": [
-    {
-      "date": "2026-11-07",
-      "title": "HomeView will support third-party AI chatbots, suggests code",
-      "url": "https://9to5mac.com/2026/11/05/homeview-will-support-third-party-ai-chatbots-suggests-code/"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Syncere Lume robot lamp folds laundry and makes the bed for $2,699",
-      "url": "https://the-gadgeteer.com/2026/11/06/syncere-lume-robot-lamp-2699/"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Motorola's new earbuds are gunning for AirPods with Bose sound and some handy AI features",
-      "url": "https://www.digitaltrends.com/home-theater/motorolas-new-earbuds-are-gunning-for-airpods-with-bose-sound-and-some-handy-ai-features/"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
-      "url": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Can a Radar-Equipped AC Actually Cut Your Power Bill?",
-      "url": "https://www.wired.com/story/can-a-radar-equipped-ac-actually-cut-your-power-bill/"
-    },
     {
       "date": "2026-11-08",
       "title": "Raycast combines voice dictation and screen awareness in new AI feature",
@@ -864,6 +866,31 @@
       "date": "2026-12-06",
       "title": "My PC's 26B model runs on my phone, and it does more than Siri has done for me in a decade",
       "url": "https://www.xda-developers.com/my-pcs-26b-model-runs-on-my-phone-and-it-does-more-than-siri-has-done-for-me-in-a-decade"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Everyone wants to make a humanoid robot, so LG is also bringing its bipedal Cloid to CES 2027",
+      "url": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "TCL launches new QD-Mini LED monitor with built-in AI upscaling chip",
+      "url": "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "I tested the Baseus U2 Pro security camera: dual 3K lenses and a motorized spotlight that tracks intruders",
+      "url": "https://www.techradar.com/home/home-security/baseus-u2-pro-review"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now",
+      "url": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/"
     }
   ]
 }

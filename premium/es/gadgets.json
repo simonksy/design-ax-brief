@@ -15501,6 +15501,137 @@
           "x": "Actualización, 4 de diciembre: Chamberlain dijo: “Si un cliente quiere ayudarnos a mejorar alguna de nuestras funciones de AI, puede optar por participar y usaremos sus datos con ese fin. Los clientes pueden darse de baja en cualquier momento”. The Verge señala que no está claro cómo encaja eso con una licencia perpetua e irrevocable."
         }
       ]
+    },
+    "gadgets/apple-watch-live-rewind-privacy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Klim Musalimov / Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "Con la presentación de sus nuevos relojes inteligentes a principios de este año, Apple anunció un par de nuevas funciones de inteligencia de audio. Dos de las incorporaciones más destacadas son Live Rewind y Siri Recap. La primera funciona como una especie de memoria que recuerda lo dicho en los 15 segundos anteriores, mientras que la segunda permanece atenta a las conversaciones que ocurren a tu alrededor y toma nota de ellas. Sin embargo, las pruebas han demostrado que la función capta más de lo que cabría esperar."
+        },
+        {
+          "t": "p",
+          "x": "Tras una investigación de 404 Media, que descubrió que Siri Recap captó conversaciones en una cafetería en las que el periodista ni siquiera participaba, el Departamento de Justicia de New Hampshire afirmó que está revisando las nuevas funciones de inteligencia de audio de Apple, mientras que la oficina del fiscal general de Illinois animó a los consumidores afectados a presentar una queja."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Apple / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Apple afirma que el audio no se graba ni se almacena, y que Siri Recap solo crea breves resúmenes de las conversaciones. Sin embargo, mientras Live Rewind emite un sonido y muestra una animación para avisar a las personas cercanas, Siri Recap solo notifica a quien lo lleva puesto cuando empieza o deja de escuchar."
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Apple / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "El wearable Bee de Amazon también ha suscitado preocupaciones similares, y los expertos en privacidad advierten que estos agentes de IA que escuchan de forma permanente pueden exponer información privada sensible, sin apenas claridad sobre cómo se usa esa información a largo plazo."
+        }
+      ]
+    },
+    "gadgets/claude-tello-drone-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "El desarrollador de software Oleksandr Gorpynich hizo que Claude, de Anthropic, guiara un dron Ryze Tello de $100 a través de una puerta y localizara una imagen por sí solo, incluso sin un plano. Cada vuelo encontró la imagen en menos de dos minutos, a unos 9 segundos por paso, y el razonamiento de Claude ocupó cerca del 60% de ese tiempo."
+        },
+        {
+          "t": "video",
+          "yt": "37oPKedHoZQ"
+        },
+        {
+          "t": "p",
+          "x": "El dron tiene una cámara frontal y un sensor de altura orientado hacia abajo, pero ningún sensor de obstáculos. El Mac del desarrollador decodifica el video y ejecuta Depth Anything V2 sobre la imagen más reciente; si la lectura de profundidad indica que el dron quedaría a menos de 0.35 m de algo, un sistema anticolisión rechaza el movimiento. Claude nunca envía la orden directamente, sino que recurre a llamadas a herramientas."
+        },
+        {
+          "t": "p",
+          "x": "De los aproximadamente 9 segundos que requiere cada paso, solo 0.5 segundos corresponden a la imagen, 0.1 al modelo de profundidad, 5.6 a la decisión de Claude y de 2 a 3 segundos a ejecutar el movimiento. Gorpynich escribe que, en vuelo en tiempo real, la mayoría de las decisiones de un dron “deben tomarse con una latencia de milisegundos”."
+        },
+        {
+          "t": "p",
+          "x": "Su primera solución es la velocidad: un proveedor o modelo especializado, que con el tiempo podría ejecutarse localmente en el Mac o en un dron más grande con hardware como Nvidia Jetson. El objetivo final, sostiene, son drones autónomos que asuman trabajos peligrosos como la búsqueda y el rescate tras huracanes."
+        }
+      ]
+    },
+    "gadgets/olympus-pen-ep1-vibe-revive": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+          "cap": "La Olympus PEN E-P1 salió al mercado en 2009, ¡pero a esta pequeña cámara MFT aún le queda vida! (Crédito de imagen: James Artaius)"
+        },
+        {
+          "t": "p",
+          "x": "Un usuario de Reddit ha detallado su experiencia usando el ‘vibe coding’ para reactivar una Olympus PEN E-P1 que había sufrido una avería. La publicación en Reddit, destacada por 4/3 Rumors, la hizo u/__ilia, quien explicó que el IBIS de su cámara había fallado, lo que dejaba el dispositivo inservible, y que repararlo costaría más que el valor de la cámara."
+        },
+        {
+          "t": "p",
+          "x": "La Olympus PEN E-P1 se lanzó en 2009. No fue solo la primera encarnación digital de la serie PEN de la marca, sino también la primera cámara Micro Four Thirds de objetivos intercambiables de Olympus. Se construyó en torno a un modesto sensor MFT de 12.3-MP, pero incorporaba tecnología de desplazamiento del sensor, algo que todavía hoy se considera una función de gama alta."
+        },
+        {
+          "t": "p",
+          "x": "Inspirado por el trabajo de otros dos modders, la solución del usuario fue desactivar el IBIS de la cámara creando con vibe coding un firmware personalizado. El resultado es una cámara sin estabilización de imagen en el cuerpo, pero que funciona: sin el icono IS parpadeando, con fotos más nítidas y un arranque más rápido."
+        },
+        {
+          "t": "p",
+          "x": "La conversación sobre el vibe coding suele centrarse en añadir o mejorar funciones, no en dar nueva vida a tecnología antigua mediante reparaciones. Al fin y al cabo, esa es una parte importante del proceso del firmware: no se trata solo de actualizar, sino también de corregir problemas."
+        },
+        {
+          "t": "p",
+          "x": "Como siempre, el firmware personalizado no cuenta con el respaldo de los fabricantes de cámaras, puede anular la garantía e incluso dejar los dispositivos inservibles. Personalmente, nunca instalaría firmware personalizado en ninguna de mis cámaras. Pero esta Olympus E-P1 era un proyecto de bajo riesgo, porque de todos modos no funcionaba bien. Esto plantea la pregunta: ¿estamos a punto de ver la resurrección de tecnología de consumo averiada gracias al vibe coding?"
+        }
+      ]
+    },
+    "gadgets/tcl-32u8b-npu-monitor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
+          "cap": "El monitor de 31.5 pulgadas alterna entre 4K a 160Hz y 1080p a 320Hz."
+        },
+        {
+          "t": "p",
+          "x": "TCL ha lanzado en China el Thunderbird 32U8B, un monitor para juegos QD-Mini LED de 31.5 pulgadas que alterna entre 4K a 160Hz y 1080p a 320Hz. Las reservas están abiertas a ¥3,329 (unos $499), y los primeros compradores pueden conseguirlo por un precio de lanzamiento de ¥2,996 (unos $449)."
+        },
+        {
+          "t": "p",
+          "x": "El panel Fast IPS tiene una resolución nativa de 3840 x 2160. Un solo clic lo pasa al modo 1080p, que duplica la frecuencia de refresco hasta 320Hz para juegos competitivos."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
+          "cap": "Una NPU integrada afina el modo 1080p sin cargar la GPU ni la CPU del PC."
+        },
+        {
+          "t": "p",
+          "x": "Como el 1080p suele verse poco nítido en una pantalla de este tamaño, TCL ha añadido una NPU dedicada que afina cada fotograma por hardware para acercar la imagen a la nitidez del 4K. El chip se encarga del reescalado por sí solo, sin añadir carga a la tarjeta gráfica ni al procesador del PC."
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
+          "cap": "Su retroiluminación QD-Mini LED tiene 1,196 zonas y alcanza un pico de 1,200 nits con DisplayHDR 1000."
+        },
+        {
+          "t": "p",
+          "x": "La retroiluminación QD-Mini LED tiene 1,196 zonas de atenuación, un pico de 1,200 nits y certificación VESA DisplayHDR 1000, y cubre el 98% de DCI-P3. TCL indica un tiempo de respuesta gris a gris de 1ms, y el monitor admite FreeSync Premium y es compatible con G-Sync."
+        },
+        {
+          "t": "p",
+          "x": "Las conexiones incluyen dos HDMI 2.1, un DisplayPort 1.4 y USB-C con 90W de carga, además de un conmutador KVM integrado y dos altavoces de 5W."
+        }
+      ]
     }
   }
 }

@@ -1,136 +1,120 @@
 {
   "section": "design",
-  "now_iso": "2026-12-06T22:00:41Z",
+  "now_iso": "2026-12-07T22:01:42Z",
   "window_hours": 72,
   "items": [
     {
-      "category": "figma",
-      "source": "Pasquale Pillitteri",
-      "title": "MagicPath launches Juice-1, the first design taste model",
-      "url": "https://pasqualepillitteri.it/en/news/39597/magicpath-launches-juice-1-first-design-taste-model",
-      "published_iso": "2026-12-05T16:24:00Z",
-      "excerpt": "MagicPath's Juice-1 (tryjuice.ai, launched by Pietro Schirano on X Dec 4) is a research-preview LLM trained to reason as a designer: it turns a brief into a finished HTML page with its own generated images and is meant to be called by other agents as a visual-taste consultant; MagicPath's 'Slop Off' test claims 92% slop-free pages vs 67%.",
-      "og_image": "https://tryjuice.ai/brand/juice-preview-half.jpg"
+      "title": "우아한형제들, AI로 디자인·개발 간극 좁힌다",
+      "url": "https://www.etnews.com/20261207000319",
+      "source": "전자신문",
+      "category": "tokens",
+      "published_iso": "2026-12-07T14:15:00+09:00",
+      "excerpt": "배달의민족 운영사 우아한형제들이 자사 디자인 시스템을 AI와 연결해 디자인·개발 협업 방식을 발전시켜 온 경험을 공개했다. AI가 기업 고유의 디자인 원칙과 맥락을 이해하도록 만드는 것이 핵심이라는 설명이다.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg"
     },
     {
-      "category": "render",
-      "source": "Ideogram",
-      "title": "Ideogram for Adobe Illustrator: generate vectors and images",
-      "url": "https://ideogram.ai/features/adobe-illustrator/",
-      "published_iso": "2026-12-04T18:02:21Z",
-      "excerpt": "Ideogram launched an Adobe Illustrator plugin (announced on X Dec 4, listed on Adobe Exchange) that generates editable SVG vectors and images, vectorizes images and makes prompted edits without leaving Illustrator; free to install, generation uses workspace credits. Published time taken from the launch post on X (status 2128912809471648023).",
-      "og_image": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg"
+      "title": "Inside How GPJ Previsualizes Global Events with Runway",
+      "url": "https://runway.com/news/customers/gpj",
+      "source": "Runway",
+      "category": "workflow",
+      "published_iso": "2026-12-07T15:52:50Z",
+      "excerpt": "Experiential agency George P. Johnson's creative teams use Runway to previsualize client work, blocking out event spaces and generating renders, lighting and motion before build.",
+      "og_image": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
     },
     {
+      "title": "Alibaba's HappyWan Arrives on Fal With 45-Second AI Video Generation",
+      "url": "https://www.unite.ai/alibabas-happywan-arrives-on-fal-with-45-second-ai-video-generation/",
+      "source": "Unite.AI",
       "category": "render",
+      "published_iso": "2026-12-07T15:11:03-05:00",
+      "excerpt": "fal launched Alibaba's HappyWan video model on December 7, offering up to 45 seconds of video in a single pass with dialogue, music and sound, plus multi-reference controls. (Off-list: no on-list render outlet had the launch yet.)",
+      "og_image": "https://www.unite.ai/wp-content/uploads/2026/12/alibaba-happywan-arrives-fal-45-second-ai-video-generation.jpg",
+      "history_match": {
+        "score": 0.15,
+        "date": "2026-11-26",
+        "url": "https://higgsfield.ai/blog/higgsfield-magi-2",
+        "title": "Meet MAGI-2: Sand AI's New Video Model With Built-In Sound, Exclusively on Higgsfield",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Pomelli can now turn your photos and video clips into short promo videos",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+      "source": "Google",
+      "category": "render",
+      "published_iso": "2026-12-07T18:00:00Z",
+      "excerpt": "Google Labs' Pomelli now turns photos and phone clips into promo videos, highlight reels and motion images for small-business branding.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Static_Blog_Team_Post.max-1440x810.jpg",
+      "history_match": {
+        "score": 0.175,
+        "date": "2026-11-23",
+        "url": "https://www.digitaltrends.com/cool-tech/google-gemini-ai-gif-generation/",
+        "title": "Forget searching for GIFs, Gemini can now make its own",
+        "band": "related"
+      }
+    },
+    {
+      "title": "MiniMax M4 が登場！Blender や UE5 をコードで操作し3Dやゲームを作成",
+      "url": "https://cginterest.com/2026/12/07/minimax-m4/",
       "source": "CGinterest",
-      "title": "Comfy Agent がデスクトップアプリでも利用可能に！アプリ内チャットでノードの作成",
-      "url": "https://cginterest.com/2026/12/06/comfy-agent-desktop/",
-      "published_iso": "2026-12-06T07:27:00+09:00",
-      "excerpt": "Comfy Org made Comfy Agent — the AI agent that builds ComfyUI workflows through in-app chat, creating and wiring nodes — available in the Comfy Desktop app for local ComfyUI (announced Dec 4 local time).",
-      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/comfy-agent-desktop-eyecatch.webp",
-      "history_match": {
-        "score": 0.399,
-        "date": "2026-11-19",
-        "url": "https://blog.comfy.org/p/your-custom-comfyui-is-now-in-comfy",
-        "title": "Your custom ComfyUI is now in Comfy Cloud",
-        "band": "related"
-      }
-    },
-    {
       "category": "render",
-      "source": "TestingCatalog",
-      "title": "Google tests new Flow Agent with long video creation support",
-      "url": "https://www.testingcatalog.com/google-tests-new-flow-agent-with-long-video-creation-support/",
-      "published_iso": "2026-12-05T15:17:10Z",
-      "excerpt": "Google Flow is rolling out a new Flow agent with a full-screen prompt bar and longer video generation, while Omni 1.3 and a new Nano Banana model are rumored. (Leak/test report, not an official launch.)",
-      "og_image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Google-Flow-----Sept-24-00-52-12-05-2026_12_26_AM.jpg",
+      "published_iso": "2026-12-07T20:01:11+09:00",
+      "excerpt": "MiniMax released M4, a large language model that drives Blender, CAD, Three.js and Unreal Engine 5 through code to build 3D models, games and video.",
+      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp",
       "history_match": {
-        "score": 0.243,
-        "date": "2026-11-13",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools/",
-        "title": "5 new Google Flow Tools designed by visual artists",
+        "score": 0.184,
+        "date": "2026-12-06",
+        "url": "https://cginterest.com/2026/12/05/rgb-mocap/",
+        "title": "Free, fully local AI motion capture 'RGB MoCap' turns video into 3D animation with Blender/UE links (完全ローカルで動く無料AIモーションキャプチャ「RGB MoCap」)",
         "band": "related"
       }
     },
     {
+      "title": "NVIDIAの研究者らが重ね着もめり込まない布シミュレーション「NeDO」を公開",
+      "url": "https://cginterest.com/2026/12/07/nedo/",
+      "source": "CGinterest",
       "category": "render",
-      "source": "TestingCatalog",
-      "title": "Alibaba is testing Wan 4.0 video model under \"Black Falcon\"",
-      "url": "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/",
-      "published_iso": "2026-12-05T23:57:24Z",
-      "excerpt": "A locked video model codenamed Black Falcon now tops Higgsfield Arena; leakers link it to Alibaba's unreleased Wan 4.0, with 45-second 1080p clips reported. (Unconfirmed leak.)",
-      "og_image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Blind-pairwise-evaluation-of-video-and-image-models----Higgsfield-Arena-12-06-2026_12_56_AM.jpg",
-      "history_match": {
-        "score": 0.186,
-        "date": "2026-12-05",
-        "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-        "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-        "band": "related"
-      }
+      "published_iso": "2026-12-07T17:59:38+09:00",
+      "excerpt": "Dalian University of Technology and NVIDIA researchers unveiled NeDO, which uses a learned neural network as an iterative solver for penetration-free layered cloth simulation.",
+      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/nedo-eyecatch.webp"
     },
     {
+      "title": "ブラウザで動くマテリアル作成ツール「Aqueduct」、UE同期とMCPに対応",
+      "url": "https://cginterest.com/2026/12/05/aqueduct/",
+      "source": "CGinterest",
+      "category": "render",
+      "published_iso": "2026-12-05T10:54:31+09:00",
+      "excerpt": "Aqueduct, a browser-based node tool for procedural PBR materials and animated VFX textures, adds Unreal Engine sync and MCP support so AI agents can build materials.",
+      "og_image": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+    },
+    {
+      "title": "Figaro AI assistant gets boost in new Figurement release",
+      "url": "https://develop3d.com/visualisation/figaro-ai-assistant-gets-boost-in-new-figurement-release/",
+      "source": "DEVELOP3D",
+      "category": "cad",
+      "published_iso": "2026-12-07T15:01:50+00:00",
+      "excerpt": "Figurement's winter release for product-design visualisation adds live Rhino sync, wood grain tools, real caustics and see-through renders, and expands Figaro, its integrated AI assistant.",
+      "og_image": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+    },
+    {
+      "title": "제품 사진 한 장으로 유사 디자인 찾는다…디자인진흥원·특허정보원 'AI 검색' 맞손",
+      "url": "https://www.etnews.com/20261207000164",
+      "source": "전자신문",
       "category": "workflow",
-      "source": "매드타임스",
-      "title": "[해외 크리에이티브] 사람에게는 글자, AI에게는 암호…TBWA, '산스 AI' 개발",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=29964",
-      "published_iso": "2026-12-07T00:00:00+09:00",
-      "excerpt": "TBWA\\Australia, RMIT University and the Australian Writers' Guild (with dotdotdash and Public Letters) released Sans AI, a free Chrome-extension typeface that looks normal to readers but scrambles underlying character codes so AI crawlers scrape gibberish; it is Courier-width so screenplay line counts stay intact.",
-      "og_image": "https://www.madtimes.co.kr/news/thumbnail/202612/29964_73854_1659_v150.jpg"
+      "published_iso": "2026-12-07T10:49:47+09:00",
+      "excerpt": "한국디자인진흥원과 한국특허정보원이 제품 사진 한 장으로 비슷한 디자인을 찾아주는 이미지 기반 AI 유사 디자인 검색 서비스를 함께 개발하기로 했다.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fde675fc105047e5b8551dc485dfded4_P1.jpeg"
     },
     {
-      "category": "workflow",
-      "source": "ArchDaily",
-      "title": "Textual Architecture: Designing with Words in the Age of AI",
-      "url": "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai",
-      "published_iso": "2026-12-05T07:30:00Z",
-      "excerpt": "The words architects use change what AI draws: ArchDaily tests three prompts for Aires Mateus's House in Leiria, weighing precise technical language against poetic description in image generation.",
-      "og_image": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/large_jpg/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049"
-    },
-    {
-      "category": "tokens",
+      "title": "Why AI Coding Agents Miss the Last 5% of Figma Designs — and How a 100% Local VISUAL_DIFF.md Prompt Fixes It",
+      "url": "https://dev.to/kintolabs/why-ai-coding-agents-miss-the-last-5-of-figma-designs-and-how-a-100-local-visualdiffmd-prompt-918",
       "source": "DEV Community",
-      "title": "Giving your coding agent a design system",
-      "url": "https://dev.to/craigsagent/giving-your-coding-agent-a-design-system-fde",
-      "published_iso": "2026-12-06T21:51:29Z",
-      "excerpt": "If you use Claude Code, Cursor, Codex or Copilot to write UI, you've seen the loop of generic output; the post walks through feeding a coding agent a real design system (tokens, components, rules) so generated UI stays on-brand.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Friq2o6wbpxpwfhh5c4s3.jpg",
+      "category": "figma",
+      "published_iso": "2026-12-05T13:25:20Z",
+      "excerpt": "A frontend workflow for closing the gap between Figma designs and AI-agent-built code: a local VISUAL_DIFF.md prompt that makes coding agents compare screenshots against the design and fix the last details.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftgmcb20uvmdcf18j7wo3.png",
       "history_match": {
-        "score": 0.221,
-        "date": "2026-11-28",
-        "url": "https://dev.to/behavio1/your-coding-agent-keeps-writing-the-same-ui-give-it-real-components-instead-136i",
-        "title": "Your coding agent keeps writing the same UI. Give it real components instead",
-        "band": "related"
-      }
-    },
-    {
-      "category": "tokens",
-      "source": "DEV Community",
-      "title": "Why LLMs Ship the Same Purple Dashboard (and How to Stop It)",
-      "url": "https://dev.to/robust_true_try/why-llms-ship-the-same-purple-dashboard-and-how-to-stop-it-5bho",
-      "published_iso": "2026-12-06T21:55:20Z",
-      "excerpt": "A practical review checklist and lint rules that catch LLM-generated UI slop (default purple gradients, generic dashboards) before it reaches your branch.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgac6q6nuf3cuxqwug4pt.png"
-    },
-    {
-      "category": "render",
-      "source": "DEV Community",
-      "title": "In My Head, It Was Perfect: Knitting an Ugly Christmas Sweater with Nano Banana in Photoshop",
-      "url": "https://dev.to/lofalabs/in-my-head-it-was-perfect-knitting-an-ugly-christmas-sweater-with-nano-banana-in-photoshop-6cf",
-      "published_iso": "2026-12-06T19:04:00Z",
-      "excerpt": "A hands-on account of designing a knit pattern with Nano Banana Pro inside Photoshop, where every retry costs 80 credits — what the partner model gets right and where iteration cost bites.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgx463gl2ur5ethoe1afq.jpg"
-    },
-    {
-      "category": "tokens",
-      "source": "Sulat",
-      "title": "Google's DESIGN.md and Stitch skills",
-      "url": "https://news.sulat.com/2026/12/06/design-md/",
-      "published_iso": "2026-12-06T01:50:03Z",
-      "excerpt": "Hands-on: running Google's DESIGN.md spec and Stitch skills with seven models — a linter every first draft failed, and a palette five models held to exactly. (DESIGN.md itself carded 07-15/07-27/09-08; this is a model comparison follow-up.)",
-      "og_image": "https://news.sulat.com/wp-content/uploads/2026/12/design-md-hero.jpg",
-      "history_match": {
-        "score": 0.231,
+        "score": 0.227,
         "date": "2026-11-20",
         "url": "https://www.supernova.io/blog/agents-md-design-system",
         "title": "What Your AGENTS.md Should Say About Your Design System",
@@ -138,68 +122,61 @@
       }
     },
     {
-      "category": "vr",
-      "source": "The Verge",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "published_iso": "2026-12-05T15:00:00Z",
-      "excerpt": "Decoder interview: the cofounder of world-model maker Odyssey argues the self-driving and robotics industries are doing AI wrong, and explains how interactive world models trained on video could train robots.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
-    },
-    {
-      "category": "workflow",
-      "source": "Creative Bloq",
-      "title": "Disney World movie Holiday Ever After faces AI slop accusations",
-      "url": "https://www.creativebloq.com/news/festive-disney-world-movie-faces-ai-slop-accusations",
-      "published_iso": "2026-12-05T09:00:00Z",
-      "excerpt": "Viewers accuse Hallmark's Disney World movie Holiday Ever After of using AI-generated imagery in its bookend sequences, the latest creative-industry backlash over visible generative-AI shortcuts.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/smmtX6QGN8BHujtL7tdzV4-1920-80.jpg",
+      "title": "Every Grok Build (Cursor) Update From November 2026, Explained",
+      "url": "https://www.builder.io/blog/cursor-updates",
+      "source": "Builder.io",
+      "category": "figma",
+      "published_iso": "2026-12-07T19:00:00Z",
+      "excerpt": "Builder.io's roundup of Grok Build's (formerly Cursor) November updates: the rename and new plans, the 2.0 CLI, Live Apps, voice chat with agents and multiplayer Projects.",
+      "og_image": "https://cdn.builder.io/api/v1/image/assets/YJIGb4i01jvw0SRdL5Bt/34a3b123904949a3ae65cf06a9d9e17f?width=1200",
       "history_match": {
-        "score": 0.166,
-        "date": "2026-11-22",
-        "url": "https://www.creativebloq.com/news/this-movie-poster-is-one-big-ai-slop-easter-egg-hunt",
-        "title": "This movie poster is one big AI slop Easter egg hunt",
+        "score": 0.209,
+        "date": "2026-12-03",
+        "url": "https://www.autodesk.com/products/fusion-360/blog/november-2026-product-update-whats-new/",
+        "title": "November 2026 Product Update – What’s New",
         "band": "related"
       }
+    },
+    {
+      "title": "A forklift to pick a daisy",
+      "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
+      "source": "UX Collective",
+      "category": "workflow",
+      "published_iso": "2026-12-06T16:00:54Z",
+      "excerpt": "UX essay arguing that many AI features are replacing small, fast tools that worked, and that the software worth building gets out of the way. (Essay; body read from RSS content, site Cloudflare-gated.)",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*fICWiBW_PkaLdlASXF2vxQ.png"
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge",
+      "category": "workflow",
+      "published_iso": "2026-12-07T12:30:00+00:00",
+      "excerpt": "As Hollywood embraces generative AI, audiences are becoming suspicious of what they see on screen — the Shrek 5 dragon became the latest flashpoint. (Cross-section risk: movies.)",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "Coca-Cola is desperately trying to avoid another AI Christmas ad backlash",
+      "url": "https://www.creativebloq.com/news/looks-like-coca-cola-really-doesnt-want-another-ai-christmas-ad-controversy",
+      "source": "Creative Bloq",
+      "category": "workflow",
+      "published_iso": "2026-12-07T12:09:35Z",
+      "excerpt": "Coca-Cola's 2026 holiday creative sidesteps the generative-AI look that sparked last year's backlash. (Cross-section risk: marketing carded Coca-Cola's AI-ad pivot on 11-20.)",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/Jz2zuC5HBaXS5XBH9ARXzk-1280-80.jpg"
     }
   ],
   "dedup": {
-    "dropped": 4,
-    "kept": 13,
+    "dropped": 3,
+    "kept": 14,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 6,
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-07",
-      "title": "Qonic AI launches inside BIM platform",
-      "url": "https://aecmag.com/bim/qonic-ai-launches-inside-bim-platform/"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Chaos brings AI deeper into V-Ray Collection",
-      "url": "https://aecmag.com/visualisation/chaos-brings-ai-deeper-into-v-ray-collection/"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Build Live Apps in Cursor",
-      "url": "https://cursor.com/changelog/build-live-apps"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Meta's Muse AI can create custom 'spaces' for the version of the app you need right now",
-      "url": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Agents Sucked At UI (Until Today)",
-      "url": "https://www.youtube.com/watch?v=xq0eB8vxeqk"
-    },
     {
       "date": "2026-11-08",
       "title": "This AI 3D Printer Can Now Design Your Parts, Too. I Have Questions.",
@@ -924,6 +901,31 @@
       "date": "2026-12-06",
       "title": "Handwritten fonts are making a comeback, and it's all thanks to AI",
       "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Comfy Agent がデスクトップアプリでも利用可能に！アプリ内チャットでノードの作成",
+      "url": "https://cginterest.com/2026/12/06/comfy-agent-desktop/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Why LLMs Ship the Same Purple Dashboard (and How to Stop It)",
+      "url": "https://dev.to/robust_true_try/why-llms-ship-the-same-purple-dashboard-and-how-to-stop-it-5bho"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Ideogram for Adobe Illustrator: generate vectors and images",
+      "url": "https://ideogram.ai/features/adobe-illustrator/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "MagicPath launches Juice-1, the first design taste model",
+      "url": "https://pasqualepillitteri.it/en/news/39597/magicpath-launches-juice-1-first-design-taste-model"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Textual Architecture: Designing with Words in the Age of AI",
+      "url": "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai"
     }
   ]
 }

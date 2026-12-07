@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-07",
-  "section": "games",
-  "media": [
-    {
-      "id": "shadowverse-wb-ai-ladder",
-      "type": "image",
-      "src": "pipeline/media/shadowverse-wb-ai-ladder.jpg"
-    },
-    {
-      "id": "tabletop-sim-zero-ai-assets",
-      "type": "image",
-      "src": "pipeline/media/tabletop-sim-zero-ai-assets.jpg"
-    },
-    {
-      "id": "fortnite-infinite-ai-skins",
-      "type": "image",
-      "src": "pipeline/media/fortnite-infinite-ai-skins.jpg"
-    },
-    {
-      "id": "gamerant-ai-tool-writer-cuts",
-      "type": "image",
-      "src": "pipeline/media/gamerant-ai-tool-writer-cuts.png"
-    },
-    {
-      "id": "agf-babechat-zenit-ai-chat",
-      "type": "image",
-      "src": "pipeline/media/agf-babechat-zenit-ai-chat.jpg"
-    }
-  ]
-}
+{"date":"2026-12-08","section":"games","media":[
+{"id":"epic-sweeney-allin-ai","type":"image","src":"pipeline/media/epic-sweeney-allin-ai.jpg"},
+{"id":"ironman-steam-ai-disclosure","type":"video","src":"pipeline/media/ironman-steam-ai-disclosure.mp4","poster":"pipeline/media/ironman-steam-ai-disclosure.jpg"},
+{"id":"ps6-sony-asr-upscale-patent","type":"image","src":"pipeline/media/ps6-sony-asr-upscale-patent.jpg"},
+{"id":"gta6-pcport-claude-arrest","type":"image","src":"pipeline/media/gta6-pcport-claude-arrest.jpg"},
+{"id":"ingamejob-eu-dev-report","type":"image","src":"pipeline/media/ingamejob-eu-dev-report.jpg"}
+]}

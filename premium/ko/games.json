@@ -19124,6 +19124,152 @@
           "x": "Blizzard, ZeniMax, Raven Software 등 Microsoft 게임 부문 곳곳에서 CWA 계열(CWA-affiliated) 노조가 계약을 비준했다. 그사이 Microsoft는 여러 차례에 나눠 모두 3200명을 감원하는 중이다."
         }
       ]
+    },
+    "games/ironman-steam-ai-disclosure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX.jpg",
+          "cap": "Marvel's Iron Man 공개 트레일러"
+        },
+        {
+          "t": "p",
+          "x": "업데이트: PC Gamer 기사가 나가고 한 시간쯤 지나 Iron Man Steam 페이지의 AI 고지가 통째로 사라졌다. 이유는 Steam에도 소셜미디어에도 나와 있지 않다. PC Gamer는 EA에 문의했다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/EhGpD2vuiQ5r5PCeBb5dzb.jpg",
+          "cap": "AI 고지가 있는 Iron Man Steam 상점 페이지"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/2t5XA4tEfZUT6qrCh3FN3c.jpg",
+          "cap": "AI 고지가 없는 Iron Man Steam 상점 페이지"
+        },
+        {
+          "t": "p",
+          "x": "원래 고지는 이랬다. \"이 게임의 사전 렌더링 또는 실시간 생성 콘텐츠 제작에 생성형 AI가 사용됐을 수 있다. 이러한 콘텐츠는 모두 사람이 주도한 예술적·창작적 과정의 결과물이다.\""
+        },
+        {
+          "t": "p",
+          "x": "다른 Steam 고지는 이보다 구체적이다. Moon Sweepers는 생성형 AI를 \"게임 내 텍스트를 지원 언어로 번역하는 데 보조로\" 썼다고 적었다. EA 문구는 판에 박힌 문안에 가깝다. AI로 고(故) BBC 해설자 John Motson의 목소리를 되살린 EA Sports FC 27의 Steam 페이지에도 토씨 하나 다르지 않은 고지가 붙어 있다."
+        },
+        {
+          "t": "p",
+          "x": "EA의 Laura Miele는 지난 6월 AI가 \"파이프라인과 도구, 워크플로의 마찰을 없애는 데\" 도움이 됐다고 했다."
+        }
+      ]
+    },
+    "games/ps6-sony-asr-upscale-patent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
+          "cap": "최근 특허를 받은 Adapative Super Resolution 덕분에 PlayStation 6는 4K 해상도, 120 FPS 게임플레이에 한결 쉽게 다다를지도 모른다"
+        },
+        {
+          "t": "p",
+          "x": "Patentlyze 보도에 따르면 12월 3일 미국에서 공개된 Sony 특허 US 2026/0388001 A1에 Adaptive Super Resolution이 담겼다. 플레이어가 그 순간 보게 될 것으로 예측되는 부분만 골라 AI로 선명하게 다듬는 기술이다. 앞으로 나올 PSSR 업스케일러에 들어갈 가능성도 있다."
+        },
+        {
+          "t": "p",
+          "x": "시스템은 먼저 카메라 각도와 오브젝트 같은 장면 정보를 기록한다. 대상을 렌더링하는 데 필요한 에셋을 예측해 작은 하위 단위로 쪼갠 뒤, 보이거나 곧 보일 하위 단위만 그리기 직전에 AI 초해상도로 처리한다. 결과는 캐시해 두고 다시 쓴다."
+        },
+        {
+          "t": "p",
+          "x": "해상도 단계별로 학습한 AI 모델 여러 개를 이어 붙일 수도 있다. 4x 모델 두 개면 16x, 4x 뒤에 2x를 붙이면 8x다. 장면이나 쓸 수 있는 처리 능력에 따라 가장 알맞은 모델을 고른다."
+        },
+        {
+          "t": "p",
+          "x": "특허가 늘 실제 기능으로 출시되는 것은 아니다. 그래도 선택적 업스케일링이라면 PlayStation 6가 4K 120 FPS에 닿기 쉬워지고, PlayStation 6 휴대용 기기도 60 FPS를 지키기 수월해질 수 있다."
+        }
+      ]
+    },
+    "games/gta6-pcport-claude-arrest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "12월 3일 Grand Theft Auto VI(GTA6) 비공식 PC 이식 프로젝트 \"Leonida Legacy\"의 창설자 Orkan이 개발 종료를 알렸다. Rockstar Games의 요청 때문이 아니라 \"Claude Opus 5.5\"와 얽힌 '손해배상' 탓이라는 설명이다. GitHub 페이지도 내려갔다."
+        },
+        {
+          "t": "p",
+          "x": "Orkan은 Discord 서버에서 \"Claude Opus 5.5\"의 익스플로잇(취약점)을 이용한 탓에 60만 달러(약 9640만 엔)의 손해배상을 청구받았다고 밝혔다. 지금은 막힌 취약점이지만, 이를 이용해 모델을 사실상 무제한으로 써 왔다는 것이다. 다른 프로젝트 멤버는 Orkan이 경찰에 체포됐다고 전했다."
+        },
+        {
+          "t": "p",
+          "x": "Orkan은 이후 Discord에서 거론된 금액이 벌금이나 제재금이 아니라 Claude AI 토큰 사용분일 뿐이라고 해명했다. 프로젝트와는 선을 긋고 개발에 돌아가지 않겠다고 했다."
+        },
+        {
+          "t": "p",
+          "x": "정보는 모두 프로젝트 멤버에게서 나왔고, 아직 공식 발표나 공식 문서는 없다. Take-Two Interactive는 관련 GitHub 저장소 3000개 이상을 상대로 DMCA 삭제 요청을 냈다."
+        }
+      ]
+    },
+    "games/ingamejob-eu-dev-report": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "InGame Job이 연례 Big Games Industry Employment Survey의 10번째 판을 내놨다. 유럽 39개국 게임업계 종사자 1,829명이 응답했고, 연봉·해고·이직·충성도·근무 형태·AI 도입·웰빙을 두루 살폈다."
+        },
+        {
+          "t": "p",
+          "x": "직원 충성도는 3년 연속 내리막이다. eNPS는 2024년 +9.7에서 -9.8로 떨어졌다. 지난 12개월 사이 응답자 30%가 해고를 겪었지만 승진자는 11%뿐이었다. 이직자 37%는 직급이나 연봉을 낮춰 옮겼는데, 2025년 28%보다 늘었다."
+        },
+        {
+          "t": "p",
+          "x": "고용 안정성 점수는 5점 만점에 2.05점에 그쳤고, 31%는 내년 안에 해고될까 걱정한다."
+        },
+        {
+          "t": "p",
+          "x": "응답자 78%는 지난 한 해 AI로 일하는 방식이 달라졌다고 답했다. 그렇다고 가장 큰 걱정이 AI에 일자리를 빼앗기는 것만은 아니다. 61%는 회사가 근무 여건은 그대로 둔 채 AI를 내세워 더 빨리 일하라고 몰아붙일까 우려한다."
+        },
+        {
+          "t": "p",
+          "x": "설문은 2026년 3월부터 6월까지 익명으로 진행됐다."
+        }
+      ]
+    },
+    "games/shadowverse-wb-ai-ladder": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
+          "cap": "Image Credit: 茄子"
+        },
+        {
+          "t": "p",
+          "x": "Cygames는 12월 6일 『Shadowverse: Worlds Beyond(섀도버스 월즈 비욘드, 이하 섀도버스 WB)』에서 AI를 쓴 것으로 알려진 플레이를 두고 사실 확인에 나섰다고 발표했다. 랭크 매치에서 정체불명의 플레이어가 여러 클래스 레이팅 1위를 잇달아 차지했는데, 이 플레이어는 뒤늦게 연구 중인 AI를 썼다고 털어놨다."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-001-1080x593.jpg",
+          "cap": "12월 6일 17시께 클래스별 레이팅 화면. 마지막으로 도전한 드래곤 클래스를 빼면 다른 플레이어가 레이팅을 앞섰다"
+        },
+        {
+          "t": "p",
+          "x": "화제의 주인공 茄子 씨는 카드게임 AI를 개인적으로 연구한다는 대만인 플레이어다. 12월 2일 엘프, 12월 3일 로열, 12월 4일 드래곤과 위치 클래스에서 차례로 1위에 올랐다. 스크린숏마다 커서 위치가 똑같다는 점 등을 들어 AI 사용 의혹이 나왔고, 茄子 씨는 12월 5일 21시께 AI 시스템을 쓴다고 인정했다."
+        },
+        {
+          "t": "p",
+          "x": "연구에는 「GeForce RTX 5060Ti」와 중고 「GeForce RTX 3090」을 쓴다고 한다. AI는 단일 모델이 아니라 여러 요소를 엮은 것이고, 실제로는 사람과 AI가 함께 돌리는 하이브리드 방식이다. AlphaGo와 체스 AI의 구조 등을 참고해 불완전 정보 게임인 카드게임에 맞는 구조를 직접 설계했다. 원래는 모든 클래스 도전을 마친 뒤 연구 프로젝트로 발표할 생각이었지만, 관심이 쏠리자 전체 7개 클래스 중 4개에서 1위를 차지한 시점에 공개했다."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-002-1080x593.jpg"
+        },
+        {
+          "t": "p",
+          "x": "茄子 씨는 12월 6일 0시께 AI 사용을 숨기고 대전을 이어간 것은 불공정하고 무례했다며 사과했다. 랭크 매치 도전은 여기서 끝내고, AI와 모델의 공개 배포도 보류한다. 운영 사무국은 AI를 쓴 플레이의 사실관계를 확인하는 중이며, 결과를 보고 대응을 협의할 방침이다."
+        }
+      ]
     }
   }
 }

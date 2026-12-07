@@ -1,31 +1,6 @@
-{
-  "date": "2026-12-07",
-  "section": "gadgets",
-  "media": [
-    {
-      "id": "tcl-32u8b-npu-monitor",
-      "type": "image",
-      "src": "pipeline/media/tcl-32u8b-npu-monitor.jpg"
-    },
-    {
-      "id": "epipad-wrist-radar-trackpad",
-      "type": "image",
-      "src": "pipeline/media/epipad-wrist-radar-trackpad.jpg"
-    },
-    {
-      "id": "pixelwatch-wearos71-gemini-widgets",
-      "type": "image",
-      "src": "pipeline/media/pixelwatch-wearos71-gemini-widgets.jpg"
-    },
-    {
-      "id": "lg-cloid-bipedal-ces2027",
-      "type": "image",
-      "src": "pipeline/media/lg-cloid-bipedal-ces2027.jpg"
-    },
-    {
-      "id": "baseus-u2pro-ai-camera",
-      "type": "image",
-      "src": "pipeline/media/baseus-u2pro-ai-camera.jpg"
-    }
-  ]
-}
+{"date":"2026-12-08","section":"gadgets","media":[
+{"id":"homeview-voice-ai-apps","type":"image","src":"pipeline/media/homeview-voice-ai-apps.jpg"},
+{"id":"apple-watch-live-rewind-privacy","type":"image","src":"pipeline/media/apple-watch-live-rewind-privacy.jpg"},
+{"id":"claude-tello-drone-pilot","type":"video","src":"pipeline/media/claude-tello-drone-pilot.mp4","poster":"pipeline/media/claude-tello-drone-pilot.jpg"},
+{"id":"olympus-pen-ep1-vibe-revive","type":"image","src":"pipeline/media/olympus-pen-ep1-vibe-revive.jpg"}
+]}

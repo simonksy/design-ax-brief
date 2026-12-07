@@ -13852,6 +13852,119 @@
           "x": "Uno de los artículos construye una familia infinita de espacios, demuestra que cada uno puede transformarse en una esfera 4D estándar y luego usa la homología de Khovanov para mostrar que no son esferas ordinarias. Ciprian Manolescu, de Stanford, dice estar «entusiasmado» con las nuevas ideas. Nature ha sabido que Levent Alpöge, matemático de Anthropic, obtuvo resultados similares, pero optó por no publicarlos en línea."
         }
       ]
+    },
+    "science/aidsa-droplet-surface-tension": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Investigadores de la Universidad de Hawaiʻi en Mānoa desarrollaron el análisis de forma de gotas impulsado por AI (AI-driven drop shape analysis, AiDSA), una herramienta que estima la tensión superficial de un líquido directamente a partir de la foto de una gota."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+          "cap": "Investigadores de UH Mānoa usan AI para medir la tensión superficial de gotas 100 veces más rápido. Credit: Herbert Goetsch/Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "El modelo se entrenó con cientos de miles de formas de gotas generadas por computadora a partir de la física de la tensión superficial. En las pruebas procesó cada imagen en 0.24 milisegundos en lotes de GPU, más de 100 veces más rápido que el análisis convencional, con resultados muy similares."
+        },
+        {
+          "t": "p",
+          "x": "El equipo, dirigido por Yi Zuo, afirma que esa velocidad podría permitir experimentos en tiempo real que se ajustan por sí solos. El trabajo, de Elliot Tseng et al., se publica en el Journal of Colloid and Interface Science (DOI: 10.1016/j.jcis.2026.142085)."
+        }
+      ]
+    },
+    "science/chatgpt-tone-trust-nau": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los investigadores de la Northern Arizona University Zhan Xu y Hao Guo estudiaron cómo responde ChatGPT a personas que preguntan por problemas de sueño. Los participantes plantearon su problema como ansiedad, como una petición de soluciones prácticas o como ambas cosas."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+          "cap": "Credit: SHVETS production de Pexels"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT ajustó su tono emocional en consecuencia: más lenguaje relacionado con la ansiedad para los usuarios angustiados y un lenguaje más positivo y de apoyo para quienes buscaban soluciones. Pero estos cambios de tono no modificaron de forma fiable cómo valoraron los participantes la comprensión emocional del chatbot, su credibilidad, la confianza o la disposición a volver a usarlo."
+        },
+        {
+          "t": "p",
+          "x": "Los autores distinguen entre el lenguaje de apoyo que produce una AI (\"cue production\", producción de señales) y si los juicios de los usuarios lo reflejan (\"evaluative uptake\", asimilación evaluativa). El estudio solo usó intercambios breves de dos turnos. \"Sonar comprensivo y ganarse la confianza de alguien no son necesariamente lo mismo\", afirma Xu. El artículo se publica en Information, Communication & Society."
+        }
+      ]
+    },
+    "science/pose3d-social-scene-nmi": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Wenshuo Qin (University of Washington) y Leyla Isik (Johns Hopkins University) plantearon la hipótesis de que la información de pose 3D explica los juicios sociales humanos y está en gran medida ausente de la mayoría de las redes neuronales profundas de visión (DNNs)."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+          "cap": "Las articulaciones corporales 3D extraídas de videoclips cortos se comparan con las representaciones (embeddings) de más de 350 DNNs de visión."
+        },
+        {
+          "t": "p",
+          "x": "Con un sistema de estimación de pose y profundidad, extrajeron las posiciones 3D de las articulaciones corporales a partir de videoclips cortos. Las articulaciones predijeron los juicios sociales humanos mejor que la mayoría de más de 350 DNNs de visión. Un conjunto compacto de rasgos que describe la posición y la orientación 3D de las personas captó casi todo ese rendimiento, mientras que su equivalente 2D no lo hizo."
+        },
+        {
+          "t": "p",
+          "x": "Estos rasgos 3D mínimos también predijeron en qué medida las DNNs se alineaban con los juicios humanos y mejoraron de forma significativa su rendimiento. Un experimento conductual con videos sintéticos controlados aportó evidencia causal de que estos rasgos moldean los juicios sociales humanos."
+        }
+      ]
+    },
+    "science/rheed-vision-epitaxy-sciadv": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Investigadores de la University of Maryland, la University of Tokyo y el NIST demuestran la navegación autónoma en lazo cerrado y en tiempo real de un espacio multidimensional de parámetros de síntesis para fabricar películas epitaxiales monofásicas de un óxido funcional metaestable mediante depósito por láser pulsado (PLD)."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+          "cap": "Se depositan varias películas de forma secuencial por PLD en zonas separadas de un mismo sustrato; RHEED in situ y algoritmos de visión por computadora monitorean y analizan el crecimiento."
+        },
+        {
+          "t": "p",
+          "x": "Un sistema Cascade Mask R-CNN analiza fotograma a fotograma las imágenes de difracción de electrones RHEED, detecta manchas y rayas de difracción y alimenta la optimización bayesiana de la receta de crecimiento. Centrado en el TbFeO3 hexagonal, el flujo de trabajo construyó un buen modelo sustituto con solo cuatro depósitos además de sus cinco puntos iniciales y convergió en 1.33 Pa, 831°C y 10 Hz tras 27 iteraciones."
+        },
+        {
+          "t": "p",
+          "x": "Cada iteración de crecimiento tomó de 5 a 20 min. Los autores afirman que el flujo de trabajo puede extenderse a otras plataformas de películas delgadas epitaxiales, lo que abre la puerta al diseño autónomo de materiales a escala atómica y a la fabricación autónoma de semiconductores."
+        }
+      ]
+    },
+    "science/atlas-qcd-instantons": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Físicos que trabajan en el Gran Colisionador de Hadrones (LHC) podrían haber captado el primer indicio de los instantones, eventos cuánticos predichos hace unos 50 años. Un instantón no es una partícula; es un estallido fugaz de actividad en el campo de la fuerza nuclear fuerte. Si se produce durante una colisión de partículas, debería dejar un chorro de partículas característico y redondeado."
+        },
+        {
+          "t": "p",
+          "x": "\"Un instantón describe cómo un campo puede atravesar esa barrera mediante efecto túnel cuántico\", dijo Matthias Schott, de la Universidad de Bonn y miembro de la colaboración ATLAS. El estudio, publicado en arXiv el 17 de noviembre y aún sin revisión por pares, analizó colisiones de protones registradas en 2015."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+          "cap": "Visualización de un evento candidato a instantón, formado por 12 trazas reconstruidas de partículas cargadas."
+        },
+        {
+          "t": "p",
+          "x": "\"Usamos las trazas que dejan las partículas cargadas y una red neuronal para ayudar a distinguir ese patrón de las colisiones ordinarias\", explicó Schott. La red neuronal, entrenada con simulaciones por computadora, puntuó cada colisión según cinco características de sus trazas. El equipo contó 32.789 colisiones, unas 4.000 más de las que estimaba solo para colisiones ordinarias: un exceso de 3,5 sigma, por debajo de los 5 sigma necesarios para un descubrimiento."
+        },
+        {
+          "t": "p",
+          "x": "\"Es un indicio de instantones de QCD, pero todavía somos cautelosos con la interpretación\", afirmó Schott. Las colisiones ordinarias pueden producir chorros muy parecidos; más datos y mejores modelos permitirán comprobar qué causó el exceso."
+        }
+      ]
     }
   }
 }

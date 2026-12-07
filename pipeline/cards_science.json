@@ -1,221 +1,173 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "science",
   "cards": [
     {
-      "id": "atlas-qcd-instantons",
+      "id": "nims-hamr-active-learning",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "CERN ATLAS가 본\n50년 묵은 인스턴톤 흔적",
-      "body": "신경망이 궤적이 고르게 퍼진 충돌 초과분을 찾아 QCD 인스턴톤 첫 단서를 잡았다.",
-      "mini_headline": "ATLAS, 인스턴톤을 엿보다",
+      "headline": "능동학습이 다듬은\n고밀도 하드디스크 매체",
+      "body": "NIMS가 480개 중 약 14회 만에 5 nm 입자 FePt-BN-C를 찾았다.",
+      "mini_headline": "능동학습으로 HAMR 매체 최적화",
       "tool": "Science",
-      "source": "Live Science",
-      "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
+      "source": "npj Computational Materials (Nature)",
+      "url": "https://www.nature.com/articles/s41524-026-02416-z",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-          },
-          {
             "t": "p",
-            "x": "대형강입자충돌기(LHC) 물리학자들이 약 50년 전 예측된 양자 현상인 인스턴톤의 첫 단서를 잡았을지도 모른다. 인스턴톤은 입자가 아니다. 강한 핵력의 장에서 잠깐 터져 나오는 활동이다. 입자 충돌 중에 인스턴톤이 생기면 둥글고 독특한 모양의 입자 분출이 남아야 한다."
-          },
-          {
-            "t": "p",
-            "x": "\"인스턴톤은 장이 양자 터널링으로 그 장벽을 통과하는 방식을 설명한다\"고 ATLAS 협력단 소속인 본 대학교의 Matthias Schott는 말했다. 연구는 11월 17일 arXiv에 올라왔고 아직 동료 심사를 거치지 않았다. 분석 대상은 2015년에 기록된 양성자 충돌이다."
+            "x": "일본 물질·재료연구기구(NIMS)와 도호쿠대 연구진이 열보조 자기기록(HAMR) 후보 소재인 FePt-BN-C 입상 매체 개발에 자동 데이터 분석과 능동학습 기반 최적화를 결합한 인간 참여형(human-in-the-loop) 프레임워크를 내놓았다."
           },
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-            "cap": "인스턴톤 후보 사건을 시각화한 모습. 재구성된 하전 입자 궤적 12개로 이뤄졌다."
+            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+            "cap": "Research Data Express(RDE) 시스템에 구현한 폐루프 최적화 프레임워크 개요도."
           },
           {
             "t": "p",
-            "x": "\"하전 입자가 남긴 궤적과 신경망을 이용해 평범한 충돌 속에서 그 패턴을 골라냈다\"고 Schott는 말했다. 신경망은 컴퓨터 시뮬레이션으로 훈련했고, 궤적의 다섯 가지 특징으로 충돌 하나하나를 평가했다. 연구팀이 집계한 충돌은 32,789건으로 평범한 충돌만 가정한 추정치보다 약 4,000건 많았다. 초과 폭은 3.5시그마다. 발견을 선언하는 기준인 5시그마에는 못 미친다."
+            "x": "오픈 액세스 플랫폼 Research Data Express(RDE)가 원시 TEM 이미지와 자화 곡선, XRD 패턴을 자동으로 분석한다. 여기서 뽑은 기술자를 오픈소스 최적화 도구 NIMO에 넣으면 NIMO가 새 스퍼터링 조건을 제안한다. 기판 온도, 증착 속도, N2 유량 등 여섯 가지 변수로 후보 조합 480개가 나왔지만, 초기 시료 60개 가운데 목표에 닿은 것은 하나도 없었다."
           },
           {
             "t": "p",
-            "x": "\"QCD 인스턴톤의 단서이지만 해석에는 여전히 신중하다\"고 Schott는 말했다. 평범한 충돌도 아주 비슷한 분출을 만들 수 있다. 초과가 어디서 왔는지는 더 많은 데이터와 더 나은 모형으로 검증해야 한다."
+            "x": "시료를 일곱 개씩 넣은 최적화 사이클을 두 번 돌리자 루프는 입자 크기 약 5 nm, 보자력 2 T 초과(최대 2.4 T)인 FePt-BN-C 매체를 찾아냈다. 3 Tbit/in2를 넘는 면기록밀도로 가려면 필요한 범위다. 미세구조 분석과 미소자기 시뮬레이션으로 보면 보자력이 높아진 까닭은 자기 이방성 증가였다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "CERN's ATLAS sees first hints\nof 50-year-old instantons",
-          "body": "A neural network found an excess of collisions with evenly spread tracks, the first hint of QCD instantons.",
-          "mini_headline": "ATLAS glimpses instantons",
+          "headline": "Active learning tunes\ndenser hard-drive media",
+          "body": "An active-learning loop at NIMS found 5 nm-grain FePt-BN-C recording films in about 14 of 480 possible experiments.",
+          "mini_headline": "Active learning tunes HAMR media",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Physicists working at the Large Hadron Collider (LHC) may have caught the first hint of instantons, quantum events predicted about 50 years ago. An instanton is not a particle; it's a fleeting burst of activity in the field of the strong nuclear force. If one occurs during a particle collision, it should leave behind a distinctive, round spray of particles."
-              },
-              {
-                "t": "p",
-                "x": "\"An instanton describes how a field can pass through that barrier by quantum tunneling,\" said Matthias Schott of the University of Bonn, a member of the ATLAS collaboration. The study, posted to arXiv Nov. 17 and not yet peer-reviewed, analyzed proton collisions recorded in 2015."
+                "x": "Researchers at Japan's National Institute for Materials Science (NIMS) and Tohoku University present a human-in-the-loop framework that pairs automated data analysis with active-learning-guided optimization for FePt-BN-C granular media, a candidate material for heat-assisted magnetic recording (HAMR)."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-                "cap": "A visualization of a candidate instanton event, consisting of 12 reconstructed charged-particle tracks."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+                "cap": "Schematic illustration of the closed-loop optimization framework implemented in the Research Data Express (RDE) system."
               },
               {
                 "t": "p",
-                "x": "\"We used the tracks left by charged particles and a neural network to help pick out that pattern from ordinary collisions,\" Schott said. The neural network, trained on computer simulations, rated each collision on five features of its tracks. The team counted 32,789 collisions, roughly 4,000 more than its estimate for ordinary collisions alone — an excess of 3.5 sigma, short of the 5 sigma needed for a discovery."
+                "x": "Within the open-access Research Data Express (RDE) platform, raw TEM images, magnetization curves and XRD patterns are analyzed automatically, and the extracted descriptors feed the open-source NIMO optimizer, which proposes new sputtering conditions. Six parameters, including substrate temperature, deposition rates and N2 flow, gave 480 candidate combinations; none of the 60 initial samples met the targets."
               },
               {
                 "t": "p",
-                "x": "\"It's a hint of QCD instantons, but we are still careful with the interpretation,\" Schott said. Ordinary collisions can produce very similar sprays; more data and better models will test what caused the excess."
+                "x": "In two optimization cycles of seven samples each, the loop identified FePt-BN-C media with ~5 nm grain size and coercivity exceeding 2 T (up to 2.4 T), ranges relevant to areal-density scaling beyond 3 Tbit/in2. Microstructural analysis and micromagnetic simulations tied the higher coercivity to increased magnetic anisotropy."
               }
             ]
           }
         },
         "ko": {
-          "headline": "CERN ATLAS가 본\n50년 묵은 인스턴톤 흔적",
-          "body": "신경망이 궤적이 고르게 퍼진 충돌 초과분을 찾아 QCD 인스턴톤 첫 단서를 잡았다.",
-          "mini_headline": "ATLAS, 인스턴톤을 엿보다",
+          "headline": "능동학습이 다듬은\n고밀도 하드디스크 매체",
+          "body": "NIMS가 480개 중 약 14회 만에 5 nm 입자 FePt-BN-C를 찾았다.",
+          "mini_headline": "능동학습으로 HAMR 매체 최적화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-              },
-              {
                 "t": "p",
-                "x": "대형강입자충돌기(LHC) 물리학자들이 약 50년 전 예측된 양자 현상인 인스턴톤의 첫 단서를 잡았을지도 모른다. 인스턴톤은 입자가 아니다. 강한 핵력의 장에서 잠깐 터져 나오는 활동이다. 입자 충돌 중에 인스턴톤이 생기면 둥글고 독특한 모양의 입자 분출이 남아야 한다."
-              },
-              {
-                "t": "p",
-                "x": "\"인스턴톤은 장이 양자 터널링으로 그 장벽을 통과하는 방식을 설명한다\"고 ATLAS 협력단 소속인 본 대학교의 Matthias Schott는 말했다. 연구는 11월 17일 arXiv에 올라왔고 아직 동료 심사를 거치지 않았다. 분석 대상은 2015년에 기록된 양성자 충돌이다."
+                "x": "일본 물질·재료연구기구(NIMS)와 도호쿠대 연구진이 열보조 자기기록(HAMR) 후보 소재인 FePt-BN-C 입상 매체 개발에 자동 데이터 분석과 능동학습 기반 최적화를 결합한 인간 참여형(human-in-the-loop) 프레임워크를 내놓았다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-                "cap": "인스턴톤 후보 사건을 시각화한 모습. 재구성된 하전 입자 궤적 12개로 이뤄졌다."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+                "cap": "Research Data Express(RDE) 시스템에 구현한 폐루프 최적화 프레임워크 개요도."
               },
               {
                 "t": "p",
-                "x": "\"하전 입자가 남긴 궤적과 신경망을 이용해 평범한 충돌 속에서 그 패턴을 골라냈다\"고 Schott는 말했다. 신경망은 컴퓨터 시뮬레이션으로 훈련했고, 궤적의 다섯 가지 특징으로 충돌 하나하나를 평가했다. 연구팀이 집계한 충돌은 32,789건으로 평범한 충돌만 가정한 추정치보다 약 4,000건 많았다. 초과 폭은 3.5시그마다. 발견을 선언하는 기준인 5시그마에는 못 미친다."
+                "x": "오픈 액세스 플랫폼 Research Data Express(RDE)가 원시 TEM 이미지와 자화 곡선, XRD 패턴을 자동으로 분석한다. 여기서 뽑은 기술자를 오픈소스 최적화 도구 NIMO에 넣으면 NIMO가 새 스퍼터링 조건을 제안한다. 기판 온도, 증착 속도, N2 유량 등 여섯 가지 변수로 후보 조합 480개가 나왔지만, 초기 시료 60개 가운데 목표에 닿은 것은 하나도 없었다."
               },
               {
                 "t": "p",
-                "x": "\"QCD 인스턴톤의 단서이지만 해석에는 여전히 신중하다\"고 Schott는 말했다. 평범한 충돌도 아주 비슷한 분출을 만들 수 있다. 초과가 어디서 왔는지는 더 많은 데이터와 더 나은 모형으로 검증해야 한다."
+                "x": "시료를 일곱 개씩 넣은 최적화 사이클을 두 번 돌리자 루프는 입자 크기 약 5 nm, 보자력 2 T 초과(최대 2.4 T)인 FePt-BN-C 매체를 찾아냈다. 3 Tbit/in2를 넘는 면기록밀도로 가려면 필요한 범위다. 미세구조 분석과 미소자기 시뮬레이션으로 보면 보자력이 높아진 까닭은 자기 이방성 증가였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CERNのATLASに兆し\n50年来のインスタントン",
-          "body": "ニューラルネットが飛跡の均一な衝突の超過を見つけ、QCDインスタントンの初の兆候を得た。",
-          "mini_headline": "ATLASがインスタントンを垣間見る",
+          "headline": "能動学習で磨く\n高密度ハードディスク媒体",
+          "body": "NIMSの能動学習は480通り中約14回の実験で5 nm粒径のFePt-BN-C膜を得た。",
+          "mini_headline": "能動学習でHAMR媒体を最適化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-              },
-              {
                 "t": "p",
-                "x": "大型ハドロン衝突型加速器（LHC）で研究する物理学者たちが、約50年前に予言された量子現象「インスタントン」の最初の兆候を捉えた可能性がある。インスタントンは粒子ではなく、強い核力の場で起こるつかの間の活動の噴出である。粒子衝突の際に起これば、特徴的な丸い粒子の噴出を残すはずだ。"
-              },
-              {
-                "t": "p",
-                "x": "「インスタントンは、場が量子トンネル効果によってその障壁を通り抜ける仕組みを記述する」と、ATLAS共同研究の一員であるボン大学のMatthias Schottは語る。11月17日にarXivに投稿され、まだ査読を経ていないこの研究は、2015年に記録された陽子衝突を分析した。"
+                "x": "日本の物質・材料研究機構(NIMS)と東北大学の研究チームは、熱アシスト磁気記録(HAMR)の候補材料であるFePt-BN-Cグラニュラー媒体を対象に、自動データ解析と能動学習による最適化を組み合わせたヒューマン・イン・ザ・ループ(human-in-the-loop)型の枠組みを示した。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-                "cap": "インスタントン事象の候補の可視化。再構成された12本の荷電粒子の飛跡からなる。"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+                "cap": "Research Data Express(RDE)システムに実装した閉ループ最適化フレームワークの模式図。"
               },
               {
                 "t": "p",
-                "x": "「荷電粒子が残した飛跡とニューラルネットワークを使い、通常の衝突からそのパターンを選び出した」とSchottは言う。コンピューターシミュレーションで訓練したニューラルネットワークは、各衝突を飛跡の五つの特徴で評価した。研究チームは32,789件の衝突を数え、通常の衝突だけの推定値より約4,000件多かった。3.5シグマの超過であり、発見に必要な5シグマには届かない。"
+                "x": "オープンアクセスのResearch Data Express(RDE)基盤上で、TEM生画像、磁化曲線、XRDパターンを自動解析し、抽出した記述子をオープンソースの最適化ツールNIMOに渡すと、NIMOが新たなスパッタ条件を提案する。基板温度、成膜速度、N2流量など六つのパラメータから480通りの候補組み合わせが生じ、初期試料60個はいずれも目標に届かなかった。"
               },
               {
                 "t": "p",
-                "x": "「QCDインスタントンの兆候ではあるが、解釈にはまだ慎重だ」とSchottは述べた。通常の衝突でも非常によく似た噴出が生じうるため、さらなるデータと改良したモデルで超過の原因を検証することになる。"
+                "x": "各七試料の最適化サイクルを二回回した結果、粒径約5 nm、保磁力2 T超(最大2.4 T)のFePt-BN-C媒体を特定した。これは3 Tbit/in2を超える面記録密度の向上に関わる範囲である。微細構造解析とマイクロ磁気シミュレーションにより、保磁力の向上は磁気異方性の増大によるものだと分かった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CERN的ATLAS\n首见50年前预言的瞬子迹象",
-          "body": "神经网络发现径迹均匀分布的碰撞数量偏多，这是QCD瞬子的首个迹象。",
-          "mini_headline": "ATLAS瞥见瞬子",
+          "headline": "主动学习优化\n高密度硬盘记录介质",
+          "body": "NIMS的主动学习在480种实验中只做约14次，就找到5 nm晶粒FePt-BN-C膜。",
+          "mini_headline": "主动学习优化HAMR介质",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-              },
-              {
                 "t": "p",
-                "x": "在大型强子对撞机（LHC）工作的物理学家可能捕捉到了瞬子的首个迹象，这是约50年前预言的一种量子事件。瞬子不是粒子，而是强核力场中一次短暂的活动爆发。如果它在粒子碰撞中出现，应会留下独特的圆形粒子喷射。"
-              },
-              {
-                "t": "p",
-                "x": "“瞬子描述的是场如何通过量子隧穿穿越那道势垒，”ATLAS合作组成员、波恩大学的Matthias Schott说。这项研究于11月17日发布在arXiv上，尚未经过同行评审，分析了2015年记录的质子碰撞。"
+                "x": "日本国立材料科学研究所(NIMS)与东北大学的研究人员提出一种人机协同(human-in-the-loop)框架，将自动化数据分析与主动学习引导的优化相结合，用于热辅助磁记录(HAMR)候选材料FePt-BN-C颗粒介质。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-                "cap": "一个候选瞬子事件的可视化图像，由12条重建的带电粒子径迹组成。"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+                "cap": "Research Data Express(RDE)系统中实现的闭环优化框架示意图。"
               },
               {
                 "t": "p",
-                "x": "“我们利用带电粒子留下的径迹和神经网络，帮助从普通碰撞中挑出这种模式，”Schott说。该神经网络以计算机模拟数据训练，依据径迹的五项特征为每次碰撞打分。团队统计到32,789次碰撞，比仅有普通碰撞时的估计多出约4,000次，超出达3.5西格玛，未达到宣布发现所需的5西格玛。"
+                "x": "在开放获取的Research Data Express(RDE)平台上，原始TEM图像、磁化曲线和XRD图谱被自动分析，提取出的描述符输入开源优化器NIMO，由其提出新的溅射条件。基底温度、沉积速率和N2流量等六个参数构成480种候选组合；最初的60个样品无一达标。"
               },
               {
                 "t": "p",
-                "x": "“这是QCD瞬子的迹象，但我们对解读仍保持谨慎，”Schott说。普通碰撞也可能产生非常相似的喷射；更多数据和更好的模型将检验超出的成因。"
+                "x": "经过两轮、每轮七个样品的优化，该闭环找到了晶粒尺寸约5 nm、矫顽力超过2 T(最高2.4 T)的FePt-BN-C介质，这一范围关系到面密度突破3 Tbit/in2。显微结构分析和微磁模拟表明，矫顽力的提升源于磁各向异性的增强。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ATLAS del CERN ve los primeros\nsignos de instantones de 50 años",
-          "body": "Una red neuronal halló un exceso de colisiones con trazas uniformes, primer indicio de instantones de QCD.",
-          "mini_headline": "ATLAS vislumbra instantones",
+          "headline": "El aprendizaje activo afina\nmedios de disco más densos",
+          "body": "Un ciclo de aprendizaje activo del NIMS halló películas FePt-BN-C de grano de 5 nm en unos 14 de 480 experimentos.",
+          "mini_headline": "Aprendizaje activo afina medios HAMR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Físicos que trabajan en el Gran Colisionador de Hadrones (LHC) podrían haber captado el primer indicio de los instantones, eventos cuánticos predichos hace unos 50 años. Un instantón no es una partícula; es un estallido fugaz de actividad en el campo de la fuerza nuclear fuerte. Si se produce durante una colisión de partículas, debería dejar un chorro de partículas característico y redondeado."
-              },
-              {
-                "t": "p",
-                "x": "\"Un instantón describe cómo un campo puede atravesar esa barrera mediante efecto túnel cuántico\", dijo Matthias Schott, de la Universidad de Bonn y miembro de la colaboración ATLAS. El estudio, publicado en arXiv el 17 de noviembre y aún sin revisión por pares, analizó colisiones de protones registradas en 2015."
+                "x": "Investigadores del Instituto Nacional de Ciencia de Materiales de Japón (NIMS) y de la Universidad de Tohoku presentan un marco con intervención humana (human-in-the-loop) que combina el análisis automatizado de datos con una optimización guiada por aprendizaje activo para medios granulares de FePt-BN-C, un material candidato para la grabación magnética asistida por calor (HAMR)."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-                "cap": "Visualización de un evento candidato a instantón, formado por 12 trazas reconstruidas de partículas cargadas."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+                "cap": "Esquema del marco de optimización en lazo cerrado implementado en el sistema Research Data Express (RDE)."
               },
               {
                 "t": "p",
-                "x": "\"Usamos las trazas que dejan las partículas cargadas y una red neuronal para ayudar a distinguir ese patrón de las colisiones ordinarias\", explicó Schott. La red neuronal, entrenada con simulaciones por computadora, puntuó cada colisión según cinco características de sus trazas. El equipo contó 32.789 colisiones, unas 4.000 más de las que estimaba solo para colisiones ordinarias: un exceso de 3,5 sigma, por debajo de los 5 sigma necesarios para un descubrimiento."
+                "x": "En la plataforma de acceso abierto Research Data Express (RDE), las imágenes TEM sin procesar, las curvas de magnetización y los patrones XRD se analizan automáticamente, y los descriptores extraídos alimentan el optimizador de código abierto NIMO, que propone nuevas condiciones de pulverización catódica. Seis parámetros, entre ellos la temperatura del sustrato, las velocidades de deposición y el flujo de N2, dieron 480 combinaciones candidatas; ninguna de las 60 muestras iniciales cumplió los objetivos."
               },
               {
                 "t": "p",
-                "x": "\"Es un indicio de instantones de QCD, pero todavía somos cautelosos con la interpretación\", afirmó Schott. Las colisiones ordinarias pueden producir chorros muy parecidos; más datos y mejores modelos permitirán comprobar qué causó el exceso."
+                "x": "En dos ciclos de optimización de siete muestras cada uno, el lazo identificó medios de FePt-BN-C con un tamaño de grano de ~5 nm y una coercitividad superior a 2 T (hasta 2.4 T), rangos relevantes para escalar la densidad superficial más allá de 3 Tbit/in2. El análisis microestructural y las simulaciones micromagnéticas vincularon la mayor coercitividad a un aumento de la anisotropía magnética."
               }
             ]
           }
@@ -223,141 +175,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "CERN ATLAS가 본\n50년 묵은 인스턴톤 흔적",
-          "body": "신경망이 궤적이 고르게 퍼진 충돌 초과를 찾아 QCD 인스턴톤 첫 단서를 잡았다.",
-          "mini_headline": "ATLAS, 인스턴톤을 엿보다",
+          "headline": "능동학습이 다듬은\n고밀도 하드디스크 매체",
+          "body": "NIMS가 480개 중 약 14회 만에 5 nm 입자 FePt-BN-C를 찾았다.",
+          "mini_headline": "능동학습으로 HAMR 매체 최적화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-              },
-              {
                 "t": "p",
-                "x": "대형강입자충돌기(LHC)에서 일하는 물리학자들이 약 50년 전에 예측된 양자 현상인 인스턴톤의 첫 단서를 포착했을 수 있다. 인스턴톤은 입자가 아니라 강한 핵력의 장에서 잠깐 일어나는 활동의 분출이다. 입자 충돌 중에 인스턴톤이 일어나면 독특하고 둥근 형태의 입자 분출을 남겨야 한다."
-              },
-              {
-                "t": "p",
-                "x": "\"인스턴톤은 장이 양자 터널링으로 그 장벽을 통과하는 방식을 설명한다\"고 ATLAS 협력단의 일원인 본 대학교의 Matthias Schott는 말했다. 11월 17일 arXiv에 올라온 이 연구는 아직 동료 심사를 거치지 않았으며, 2015년에 기록된 양성자 충돌을 분석했다."
+                "x": "일본 물질·재료연구기구(NIMS)와 도호쿠대 연구진이 열보조 자기기록(HAMR)의 후보 소재인 FePt-BN-C 입상 매체를 위해, 자동 데이터 분석과 능동학습 기반 최적화를 결합한 인간 참여형(human-in-the-loop) 프레임워크를 제시했다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-                "cap": "인스턴톤 후보 사건의 시각화. 재구성된 하전 입자 궤적 12개로 이루어져 있다."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+                "cap": "Research Data Express(RDE) 시스템에 구현한 폐루프 최적화 프레임워크 개요도."
               },
               {
                 "t": "p",
-                "x": "\"하전 입자가 남긴 궤적과 신경망을 이용해 평범한 충돌 속에서 그 패턴을 골라냈다\"고 Schott는 말했다. 컴퓨터 시뮬레이션으로 훈련한 신경망은 각 충돌을 궤적의 다섯 가지 특징으로 평가했다. 연구팀은 충돌 32,789건을 집계했는데, 평범한 충돌만으로 추정한 값보다 약 4,000건 많았다. 3.5시그마의 초과로, 발견을 선언하는 데 필요한 5시그마에는 미치지 못한다."
+                "x": "오픈 액세스 플랫폼인 Research Data Express(RDE)에서 원시 TEM 이미지, 자화 곡선, XRD 패턴을 자동으로 분석하고, 여기서 뽑은 기술자를 오픈소스 최적화 도구 NIMO에 넣으면 NIMO가 새 스퍼터링 조건을 제안한다. 기판 온도, 증착 속도, N2 유량 등 여섯 가지 변수로 480개의 후보 조합이 나왔고, 초기 시료 60개 가운데 목표를 충족한 것은 하나도 없었다."
               },
               {
                 "t": "p",
-                "x": "\"QCD 인스턴톤의 단서이지만 해석에는 여전히 신중하다\"고 Schott는 말했다. 평범한 충돌도 매우 비슷한 분출을 만들 수 있어, 더 많은 데이터와 더 나은 모형으로 초과의 원인을 검증하게 된다."
+                "x": "시료 일곱 개씩 두 차례의 최적화 사이클을 거쳐, 이 루프는 입자 크기 약 5 nm, 보자력 2 T 초과(최대 2.4 T)의 FePt-BN-C 매체를 찾아냈다. 3 Tbit/in2를 넘는 면기록밀도 확장에 필요한 범위다. 미세구조 분석과 미소자기 시뮬레이션 결과, 보자력이 높아진 원인은 자기 이방성 증가였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "CERNのATLASに兆し\n50年来のインスタントン",
-          "body": "ニューラルネットが飛跡の均一な衝突の超過を見つけ、QCDインスタントンの初の兆候を得た。",
-          "mini_headline": "ATLASがインスタントンを垣間見る",
+          "headline": "能動学習で磨く\n高密度ハードディスク媒体",
+          "body": "NIMSの能動学習は480通り中約14回の実験で5 nm粒径のFePt-BN-C膜を得た。",
+          "mini_headline": "能動学習でHAMR媒体を最適化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-              },
-              {
                 "t": "p",
-                "x": "大型ハドロン衝突型加速器（LHC）で研究する物理学者たちが、約50年前に予言された量子現象「インスタントン」の最初の兆候を捉えた可能性がある。インスタントンは粒子ではなく、強い核力の場で起こるつかの間の活動の噴出である。粒子衝突の際に起これば、特徴的な丸い粒子の噴出を残すはずだ。"
-              },
-              {
-                "t": "p",
-                "x": "「インスタントンは、場が量子トンネル効果によってその障壁を通り抜ける仕組みを記述する」と、ATLAS共同研究の一員であるボン大学のMatthias Schottは語る。11月17日にarXivに投稿され、まだ査読を経ていないこの研究は、2015年に記録された陽子衝突を分析した。"
+                "x": "日本の物質・材料研究機構(NIMS)と東北大学の研究チームは、熱アシスト磁気記録(HAMR)の候補材料であるFePt-BN-Cグラニュラー媒体を対象に、自動データ解析と能動学習による最適化を組み合わせたヒューマン・イン・ザ・ループ(human-in-the-loop)型の枠組みを示した。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-                "cap": "インスタントン事象の候補の可視化。再構成された12本の荷電粒子の飛跡からなる。"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+                "cap": "Research Data Express(RDE)システムに実装した閉ループ最適化フレームワークの模式図。"
               },
               {
                 "t": "p",
-                "x": "「荷電粒子が残した飛跡とニューラルネットワークを使い、通常の衝突からそのパターンを選び出した」とSchottは言う。コンピューターシミュレーションで訓練したニューラルネットワークは、各衝突を飛跡の五つの特徴で評価した。研究チームは32,789件の衝突を数え、通常の衝突だけの推定値より約4,000件多かった。3.5シグマの超過であり、発見に必要な5シグマには届かない。"
+                "x": "オープンアクセスのResearch Data Express(RDE)基盤上で、TEM生画像、磁化曲線、XRDパターンを自動解析し、抽出した記述子をオープンソースの最適化ツールNIMOに渡すと、NIMOが新たなスパッタ条件を提案する。基板温度、成膜速度、N2流量など六つのパラメータから480通りの候補組み合わせが生じ、初期試料60個はいずれも目標に届かなかった。"
               },
               {
                 "t": "p",
-                "x": "「QCDインスタントンの兆候ではあるが、解釈にはまだ慎重だ」とSchottは述べた。通常の衝突でも非常によく似た噴出が生じうるため、さらなるデータと改良したモデルで超過の原因を検証することになる。"
+                "x": "各七試料の最適化サイクルを二回回した結果、粒径約5 nm、保磁力2 T超(最大2.4 T)のFePt-BN-C媒体を特定した。これは3 Tbit/in2を超える面記録密度の向上に関わる範囲である。微細構造解析とマイクロ磁気シミュレーションにより、保磁力の向上は磁気異方性の増大によるものだと分かった。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "CERN的ATLAS\n首见50年前预言的瞬子迹象",
-          "body": "神经网络发现径迹均匀分布的碰撞数量偏多，这是QCD瞬子的首个迹象。",
-          "mini_headline": "ATLAS瞥见瞬子",
+          "headline": "主动学习优化\n高密度硬盘记录介质",
+          "body": "NIMS的主动学习在480种实验中只做约14次，就找到5 nm晶粒FePt-BN-C膜。",
+          "mini_headline": "主动学习优化HAMR介质",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-              },
-              {
                 "t": "p",
-                "x": "在大型强子对撞机（LHC）工作的物理学家可能捕捉到了瞬子的首个迹象，这是约50年前预言的一种量子事件。瞬子不是粒子，而是强核力场中一次短暂的活动爆发。如果它在粒子碰撞中出现，应会留下独特的圆形粒子喷射。"
-              },
-              {
-                "t": "p",
-                "x": "“瞬子描述的是场如何通过量子隧穿穿越那道势垒，”ATLAS合作组成员、波恩大学的Matthias Schott说。这项研究于11月17日发布在arXiv上，尚未经过同行评审，分析了2015年记录的质子碰撞。"
+                "x": "日本国立材料科学研究所(NIMS)与东北大学的研究人员提出一种人机协同(human-in-the-loop)框架，将自动化数据分析与主动学习引导的优化相结合，用于热辅助磁记录(HAMR)候选材料FePt-BN-C颗粒介质。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-                "cap": "一个候选瞬子事件的可视化图像，由12条重建的带电粒子径迹组成。"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+                "cap": "Research Data Express(RDE)系统中实现的闭环优化框架示意图。"
               },
               {
                 "t": "p",
-                "x": "“我们利用带电粒子留下的径迹和神经网络，帮助从普通碰撞中挑出这种模式，”Schott说。该神经网络以计算机模拟数据训练，依据径迹的五项特征为每次碰撞打分。团队统计到32,789次碰撞，比仅有普通碰撞时的估计多出约4,000次，超出达3.5西格玛，未达到宣布发现所需的5西格玛。"
+                "x": "在开放获取的Research Data Express(RDE)平台上，原始TEM图像、磁化曲线和XRD图谱被自动分析，提取出的描述符输入开源优化器NIMO，由其提出新的溅射条件。基底温度、沉积速率和N2流量等六个参数构成480种候选组合；最初的60个样品无一达标。"
               },
               {
                 "t": "p",
-                "x": "“这是QCD瞬子的迹象，但我们对解读仍保持谨慎，”Schott说。普通碰撞也可能产生非常相似的喷射；更多数据和更好的模型将检验超出的成因。"
+                "x": "经过两轮、每轮七个样品的优化，该闭环找到了晶粒尺寸约5 nm、矫顽力超过2 T(最高2.4 T)的FePt-BN-C介质，这一范围关系到面密度突破3 Tbit/in2。显微结构分析和微磁模拟表明，矫顽力的提升源于磁各向异性的增强。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ATLAS del CERN ve los primeros\nsignos de instantones de 50 años",
-          "body": "Una red neuronal halló un exceso de colisiones con trazas uniformes, primer indicio de instantones de QCD.",
-          "mini_headline": "ATLAS vislumbra instantones",
+          "headline": "El aprendizaje activo afina\nmedios de disco más densos",
+          "body": "Un ciclo de aprendizaje activo del NIMS halló películas FePt-BN-C de grano de 5 nm en unos 14 de 480 experimentos.",
+          "mini_headline": "Aprendizaje activo afina medios HAMR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Físicos que trabajan en el Gran Colisionador de Hadrones (LHC) podrían haber captado el primer indicio de los instantones, eventos cuánticos predichos hace unos 50 años. Un instantón no es una partícula; es un estallido fugaz de actividad en el campo de la fuerza nuclear fuerte. Si se produce durante una colisión de partículas, debería dejar un chorro de partículas característico y redondeado."
-              },
-              {
-                "t": "p",
-                "x": "\"Un instantón describe cómo un campo puede atravesar esa barrera mediante efecto túnel cuántico\", dijo Matthias Schott, de la Universidad de Bonn y miembro de la colaboración ATLAS. El estudio, publicado en arXiv el 17 de noviembre y aún sin revisión por pares, analizó colisiones de protones registradas en 2015."
+                "x": "Investigadores del Instituto Nacional de Ciencia de Materiales de Japón (NIMS) y de la Universidad de Tohoku presentan un marco con intervención humana (human-in-the-loop) que combina el análisis automatizado de datos con una optimización guiada por aprendizaje activo para medios granulares de FePt-BN-C, un material candidato para la grabación magnética asistida por calor (HAMR)."
               },
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
-                "cap": "Visualización de un evento candidato a instantón, formado por 12 trazas reconstruidas de partículas cargadas."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+                "cap": "Esquema del marco de optimización en lazo cerrado implementado en el sistema Research Data Express (RDE)."
               },
               {
                 "t": "p",
-                "x": "\"Usamos las trazas que dejan las partículas cargadas y una red neuronal para ayudar a distinguir ese patrón de las colisiones ordinarias\", explicó Schott. La red neuronal, entrenada con simulaciones por computadora, puntuó cada colisión según cinco características de sus trazas. El equipo contó 32.789 colisiones, unas 4.000 más de las que estimaba solo para colisiones ordinarias: un exceso de 3,5 sigma, por debajo de los 5 sigma necesarios para un descubrimiento."
+                "x": "En la plataforma de acceso abierto Research Data Express (RDE), las imágenes TEM sin procesar, las curvas de magnetización y los patrones XRD se analizan automáticamente, y los descriptores extraídos alimentan el optimizador de código abierto NIMO, que propone nuevas condiciones de pulverización catódica. Seis parámetros, entre ellos la temperatura del sustrato, las velocidades de deposición y el flujo de N2, dieron 480 combinaciones candidatas; ninguna de las 60 muestras iniciales cumplió los objetivos."
               },
               {
                 "t": "p",
-                "x": "\"Es un indicio de instantones de QCD, pero todavía somos cautelosos con la interpretación\", afirmó Schott. Las colisiones ordinarias pueden producir chorros muy parecidos; más datos y mejores modelos permitirán comprobar qué causó el exceso."
+                "x": "En dos ciclos de optimización de siete muestras cada uno, el lazo identificó medios de FePt-BN-C con un tamaño de grano de ~5 nm y una coercitividad superior a 2 T (hasta 2.4 T), rangos relevantes para escalar la densidad superficial más allá de 3 Tbit/in2. El análisis microestructural y las simulaciones micromagnéticas vincularon la mayor coercitividad a un aumento de la anisotropía magnética."
               }
             ]
           }
@@ -365,171 +285,171 @@
       }
     },
     {
-      "id": "nmi-multi-llm-semantic-collapse",
+      "id": "aidsa-droplet-surface-tension",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "LLMs끼리 대화하면\n말은 늘고 의미는 준다",
-      "body": "LLMs끼리만 대화하자 어휘는 늘었지만 의미는 좁아졌고 13개 처방도 듣지 않았다.",
-      "mini_headline": "LLM 루프, 의미가 무너진다",
+      "headline": "물방울 사진 한 장으로\nAI가 표면장력 읽는다",
+      "body": "Hawaii의 AiDSA는 표면장력을 0.24 ms에 재며 100배 이상 빠르다.",
+      "mini_headline": "AI가 물방울 표면장력을 읽는다",
       "tool": "Science",
-      "source": "Nature Machine Intelligence",
-      "url": "https://www.nature.com/articles/s42256-026-01345-2",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "하와이대 마노아 캠퍼스(University of Hawaiʻi at Mānoa) 연구진이 물방울 사진 한 장으로 액체의 표면장력을 곧바로 추정하는 AI 기반 물방울 형상 분석(AI-driven drop shape analysis, AiDSA) 도구를 개발했다."
+          },
+          {
             "t": "img",
-            "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-            "cap": "그림 1: 세 LLM으로 이뤄진 시스템은 오래 이어지는 열린 시뮬레이션에서 어휘 폭발과 의미 붕괴를 보인다."
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+            "cap": "UH Mānoa 연구진은 AI로 물방울 표면장력을 100배 빠르게 잰다. Credit: Herbert Goetsch/Unsplash"
           },
           {
             "t": "p",
-            "x": "기계가 새로운 것을 만들어낼 수 있느냐는 거의 두 세기 동안 이어진 논쟁이다. 어떤 기관도 “아무것도 만들어내지 못한다”는 Lovelace의 주장에서 시작해 기계가 외부에서 들어온 아이디어를 증폭할 수 있느냐는 Turing의 질문으로 이어진다. 서로 주고받는 여러 대규모 언어 모델(LLMs) 시스템이 자율 생성에 점점 더 많이 쓰이면서 이 질문이 실증의 문제로 다시 떠올랐다."
+            "x": "모델은 표면장력 물리를 따라 컴퓨터로 만든 물방울 형상 수십만 개를 학습했다. 시험에서는 GPU 배치 처리로 이미지 한 장을 0.24밀리초에 처리했다. 기존 분석보다 100배 넘게 빠르면서 결과는 거의 같았다."
           },
           {
             "t": "p",
-            "x": "연구진은 이런 시스템이 재학습이나 가중치 갱신 없이도 의미 붕괴를 보인다는 사실을 밝혔다. 겉보기엔 어휘가 다양하지만 의미 표현은 체계적으로 한곳에 모인다. 이 양상은 여러 모델 계열에서 200~1,000라운드 내내 유지됐다. 연구진은 디코딩 파라미터, 프롬프트 설계, 에이전트 구성, 활성화 엔지니어링, 강화학습에 걸쳐 13가지 개입을 구현해 시험했다. 의미 다양성을 확실하게 되살린 개입은 하나도 없었다."
-          },
-          {
-            "t": "p",
-            "x": "기계론적 분석으로 보면 의미 붕괴는 여기서 살핀 정렬 편향이나 동조 편향만으로는 설명되지 않는다. 오히려 자기회귀 생성의 본질적 속성과 맞아떨어진다. 연구진은 여러 대규모 언어 모델 시스템이 폐쇄 루프 환경에서 열린 탐색을 이어가는 능력에 지속적인 제약이 있다고 본다."
+            "x": "Yi Zuo가 이끄는 연구팀은 이 정도 속도면 스스로 조정하는 실험을 실시간으로 돌릴 수도 있다고 본다. Elliot Tseng 등이 쓴 이번 논문은 Journal of Colloid and Interface Science에 실렸다(DOI: 10.1016/j.jcis.2026.142085)."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Talking LLMs grow their words\nbut shrink their meanings",
-          "body": "In closed-loop chats among LLMs, vocabulary grew as meaning narrowed, and none of 13 fixes reliably reversed it.",
-          "mini_headline": "LLM loops collapse in meaning",
+          "headline": "AI reads surface tension\nfrom a single droplet photo",
+          "body": "Hawaii's AiDSA model reads surface tension from a droplet photo in 0.24 ms, over 100 times faster than shape fitting.",
+          "mini_headline": "AI reads droplet surface tension",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "University of Hawaiʻi at Mānoa researchers developed AI-driven drop shape analysis (AiDSA), a tool that estimates a liquid's surface tension directly from a photo of a droplet."
+              },
+              {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-                "cap": "Fig. 1: Three-party LLM systems exhibit lexical explosion and semantic collapse in extended open-ended simulations."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+                "cap": "UH Mānoa researchers use AI to measure the surface tension of droplets 100 times faster. Credit: Herbert Goetsch/Unsplash"
               },
               {
                 "t": "p",
-                "x": "Whether machines can originate new content has been debated for nearly two centuries, from Lovelace’s assertion that no engine can “originate anything” to Turing’s question of whether a machine can amplify ideas brought in from outside. Multiple interacting large language model systems, increasingly deployed for autonomous generation, reopen this question empirically."
+                "x": "The model was trained on hundreds of thousands of computer-generated droplet shapes based on surface-tension physics. In tests it processed images in 0.24 milliseconds each in GPU batches, more than 100 times faster than conventional analysis, with closely matching results."
               },
               {
                 "t": "p",
-                "x": "Here we show that such systems exhibit semantic collapse, manifest by systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates. The pattern holds across model families and over 200 to 1,000 rounds. The 13 intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering and reinforcement learning, did not reliably restore semantic diversity."
-              },
-              {
-                "t": "p",
-                "x": "Mechanistic analyses suggest that semantic collapse is not solely attributable to the alignment or conformity biases examined here but is consistent with intrinsic properties of autoregressive generation. Our results point to persistent constraints on the ability of multiple large language model systems to sustain open-ended exploration in closed-loop settings."
+                "x": "The team, led by Yi Zuo, says the speed could enable real-time, self-adjusting experiments. The work, by Elliot Tseng et al., appears in the Journal of Colloid and Interface Science (DOI: 10.1016/j.jcis.2026.142085)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "LLMs끼리 대화하면\n말은 늘고 의미는 준다",
-          "body": "LLMs끼리만 대화하자 어휘는 늘었지만 의미는 좁아졌고 13개 처방도 듣지 않았다.",
-          "mini_headline": "LLM 루프, 의미가 무너진다",
+          "headline": "물방울 사진 한 장으로\nAI가 표면장력 읽는다",
+          "body": "Hawaii의 AiDSA는 표면장력을 0.24 ms에 재며 100배 이상 빠르다.",
+          "mini_headline": "AI가 물방울 표면장력을 읽는다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "하와이대 마노아 캠퍼스(University of Hawaiʻi at Mānoa) 연구진이 물방울 사진 한 장으로 액체의 표면장력을 곧바로 추정하는 AI 기반 물방울 형상 분석(AI-driven drop shape analysis, AiDSA) 도구를 개발했다."
+              },
+              {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-                "cap": "그림 1: 세 LLM으로 이뤄진 시스템은 오래 이어지는 열린 시뮬레이션에서 어휘 폭발과 의미 붕괴를 보인다."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+                "cap": "UH Mānoa 연구진은 AI로 물방울 표면장력을 100배 빠르게 잰다. Credit: Herbert Goetsch/Unsplash"
               },
               {
                 "t": "p",
-                "x": "기계가 새로운 것을 만들어낼 수 있느냐는 거의 두 세기 동안 이어진 논쟁이다. 어떤 기관도 “아무것도 만들어내지 못한다”는 Lovelace의 주장에서 시작해 기계가 외부에서 들어온 아이디어를 증폭할 수 있느냐는 Turing의 질문으로 이어진다. 서로 주고받는 여러 대규모 언어 모델(LLMs) 시스템이 자율 생성에 점점 더 많이 쓰이면서 이 질문이 실증의 문제로 다시 떠올랐다."
+                "x": "모델은 표면장력 물리를 따라 컴퓨터로 만든 물방울 형상 수십만 개를 학습했다. 시험에서는 GPU 배치 처리로 이미지 한 장을 0.24밀리초에 처리했다. 기존 분석보다 100배 넘게 빠르면서 결과는 거의 같았다."
               },
               {
                 "t": "p",
-                "x": "연구진은 이런 시스템이 재학습이나 가중치 갱신 없이도 의미 붕괴를 보인다는 사실을 밝혔다. 겉보기엔 어휘가 다양하지만 의미 표현은 체계적으로 한곳에 모인다. 이 양상은 여러 모델 계열에서 200~1,000라운드 내내 유지됐다. 연구진은 디코딩 파라미터, 프롬프트 설계, 에이전트 구성, 활성화 엔지니어링, 강화학습에 걸쳐 13가지 개입을 구현해 시험했다. 의미 다양성을 확실하게 되살린 개입은 하나도 없었다."
-              },
-              {
-                "t": "p",
-                "x": "기계론적 분석으로 보면 의미 붕괴는 여기서 살핀 정렬 편향이나 동조 편향만으로는 설명되지 않는다. 오히려 자기회귀 생성의 본질적 속성과 맞아떨어진다. 연구진은 여러 대규모 언어 모델 시스템이 폐쇄 루프 환경에서 열린 탐색을 이어가는 능력에 지속적인 제약이 있다고 본다."
+                "x": "Yi Zuo가 이끄는 연구팀은 이 정도 속도면 스스로 조정하는 실험을 실시간으로 돌릴 수도 있다고 본다. Elliot Tseng 등이 쓴 이번 논문은 Journal of Colloid and Interface Science에 실렸다(DOI: 10.1016/j.jcis.2026.142085)."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LLMs同士の会話で\n語彙は増え意味は縮む",
-          "body": "LLMs同士の閉じた対話で語彙は増え意味は狭まり、13の対策はどれも確実に戻せなかった。",
-          "mini_headline": "LLMループで意味が崩壊",
+          "headline": "液滴写真一枚から\nAIが表面張力を読む",
+          "body": "HawaiiのAiDSAは液滴写真から0.24 msで表面張力を求め、従来の100倍超速い。",
+          "mini_headline": "AIが液滴の表面張力を読む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "ハワイ大学マノア校(University of Hawaiʻi at Mānoa)の研究者らは、液滴の写真から液体の表面張力を直接推定するツール、AI駆動型液滴形状解析(AI-driven drop shape analysis、AiDSA)を開発した。"
+              },
+              {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-                "cap": "図1：3者構成のLLMシステムは、長期の自由形式シミュレーションで語彙の爆発と意味の崩壊を示す。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+                "cap": "UH Mānoaの研究者はAIで液滴の表面張力を100倍速く測定する。Credit: Herbert Goetsch/Unsplash"
               },
               {
                 "t": "p",
-                "x": "機械は新しいものを生み出せるのか。この問いは、どんな機関も「何も生み出せない」というLovelaceの主張から、機械は外から持ち込まれたアイデアを増幅できるのかというTuringの問いまで、ほぼ二世紀にわたって議論されてきた。自律的な生成にますます使われる、相互作用する複数の大規模言語モデル（LLMs）システムは、この問いを実証的に問い直すものだ。"
+                "x": "モデルは、表面張力の物理に基づいてコンピュータで生成した数十万の液滴形状で学習した。試験ではGPUのバッチ処理で画像一枚あたり0.24ミリ秒で処理し、従来の解析より100倍以上速く、結果もよく一致した。"
               },
               {
                 "t": "p",
-                "x": "本研究は、こうしたシステムが再学習や重みの更新なしに意味の崩壊を示すことを明らかにした。見かけ上は語彙が多様でも、意味表現は体系的に収束する。このパターンはモデルファミリーを問わず、200〜1,000ラウンドにわたって保たれた。デコーディングのパラメータ、プロンプト設計、エージェント構成、活性化エンジニアリング、強化学習にまたがる13の介入実装を試したが、いずれも意味の多様性を確実には回復できなかった。"
-              },
-              {
-                "t": "p",
-                "x": "メカニズム分析によれば、意味の崩壊はここで調べたアラインメントや同調のバイアスだけでは説明できず、自己回帰生成に固有の性質と整合する。この結果は、複数の大規模言語モデルシステムが閉ループ環境で自由な探索を続ける能力に、根強い制約があることを示している。"
+                "x": "Yi Zuo氏率いるチームは、この速さによってリアルタイムで自ら調整する実験が可能になり得るとしている。Elliot Tsengらによる論文はJournal of Colloid and Interface Scienceに掲載された(DOI: 10.1016/j.jcis.2026.142085)。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LLMs彼此对话\n词汇增多，语义收窄",
-          "body": "在LLMs闭环对话中，词汇增多而语义收窄，13种修正方法均未能可靠逆转。",
-          "mini_headline": "LLM循环陷入语义坍缩",
+          "headline": "AI凭一张液滴照片\n读出表面张力",
+          "body": "Hawaii的AiDSA从液滴照片读出表面张力仅需0.24 ms，比形状拟合快100倍以上。",
+          "mini_headline": "AI读出液滴表面张力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "夏威夷大学马诺阿分校(University of Hawaiʻi at Mānoa)的研究人员开发了AI驱动的液滴形状分析工具(AI-driven drop shape analysis，AiDSA)，可直接从液滴照片估算液体的表面张力。"
+              },
+              {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-                "cap": "图1：三方LLM系统在长时间开放式模拟中表现出词汇爆炸与语义坍缩。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+                "cap": "UH Mānoa研究人员利用AI将液滴表面张力的测量速度提升100倍。Credit: Herbert Goetsch/Unsplash"
               },
               {
                 "t": "p",
-                "x": "机器能否原创新内容，这一问题已争论了近两个世纪：从Lovelace断言任何机器都不能“原创任何东西”，到Turing追问机器能否放大从外部引入的想法。越来越多被用于自主生成的多个交互式大语言模型（LLMs）系统，让这一问题得以从实证角度重新审视。"
+                "x": "该模型以基于表面张力物理、由计算机生成的数十万个液滴形状进行训练。测试中，它以GPU批处理方式处理每张图像仅需0.24毫秒，比传统分析快100倍以上，结果也高度吻合。"
               },
               {
                 "t": "p",
-                "x": "我们发现，这类系统在无需重新训练或更新权重的情况下就会出现语义坍缩：尽管表面上词汇多变，语义表征却系统性地趋同。这一模式在不同模型家族中、在200至1,000轮中都成立。所测试的13种干预实现涵盖解码参数、提示设计、智能体组成、激活工程和强化学习，均未能可靠地恢复语义多样性。"
-              },
-              {
-                "t": "p",
-                "x": "机制分析表明，语义坍缩并不能仅归因于本文考察的对齐或从众偏差，而与自回归生成的内在属性相一致。我们的结果表明，多个大语言模型系统在闭环环境中维持开放式探索的能力存在持续性限制。"
+                "x": "Yi Zuo领导的团队表示，这一速度有望实现实时、自我调节的实验。Elliot Tseng等人的论文发表于Journal of Colloid and Interface Science(DOI: 10.1016/j.jcis.2026.142085)。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los LLMs que conversan ganan\npalabras pero pierden sentido",
-          "body": "En diálogos cerrados entre LLMs, el vocabulario creció y el sentido se estrechó; 13 remedios no lo revirtieron.",
-          "mini_headline": "Los bucles de LLM colapsan en significado",
+          "headline": "La AI lee la tensión superficial\nen una sola foto de una gota",
+          "body": "AiDSA, de Hawaii, mide la tensión superficial con la foto de una gota en 0.24 ms, más de 100 veces más rápido.",
+          "mini_headline": "La AI lee la tensión superficial de gotas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Investigadores de la Universidad de Hawaiʻi en Mānoa desarrollaron el análisis de forma de gotas impulsado por AI (AI-driven drop shape analysis, AiDSA), una herramienta que estima la tensión superficial de un líquido directamente a partir de la foto de una gota."
+              },
+              {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-                "cap": "Fig. 1: Los sistemas de tres LLM muestran una explosión léxica y un colapso semántico en simulaciones abiertas prolongadas."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+                "cap": "Investigadores de UH Mānoa usan AI para medir la tensión superficial de gotas 100 veces más rápido. Credit: Herbert Goetsch/Unsplash"
               },
               {
                 "t": "p",
-                "x": "Si las máquinas pueden originar contenido nuevo se ha debatido durante casi dos siglos, desde la afirmación de Lovelace de que ninguna máquina puede “originar nada” hasta la pregunta de Turing sobre si una máquina puede amplificar ideas traídas desde fuera. Los sistemas de múltiples grandes modelos de lenguaje (LLMs) que interactúan entre sí, cada vez más usados para la generación autónoma, reabren empíricamente esta cuestión."
+                "x": "El modelo se entrenó con cientos de miles de formas de gotas generadas por computadora a partir de la física de la tensión superficial. En las pruebas procesó cada imagen en 0.24 milisegundos en lotes de GPU, más de 100 veces más rápido que el análisis convencional, con resultados muy similares."
               },
               {
                 "t": "p",
-                "x": "Aquí mostramos que estos sistemas presentan un colapso semántico, que se manifiesta en una convergencia sistemática de las representaciones semánticas pese a la aparente variación léxica, sin reentrenamiento ni actualización de pesos. El patrón se mantiene en distintas familias de modelos y a lo largo de 200 a 1.000 rondas. Las 13 implementaciones de intervención probadas, que abarcan parámetros de decodificación, diseño de prompts, composición de agentes, ingeniería de activaciones y aprendizaje por refuerzo, no restauraron de forma fiable la diversidad semántica."
-              },
-              {
-                "t": "p",
-                "x": "Los análisis mecanicistas sugieren que el colapso semántico no se debe únicamente a los sesgos de alineación o de conformidad examinados aquí, sino que es coherente con propiedades intrínsecas de la generación autorregresiva. Nuestros resultados apuntan a limitaciones persistentes en la capacidad de los sistemas de múltiples grandes modelos de lenguaje para sostener una exploración abierta en entornos de bucle cerrado."
+                "x": "El equipo, dirigido por Yi Zuo, afirma que esa velocidad podría permitir experimentos en tiempo real que se ajustan por sí solos. El trabajo, de Elliot Tseng et al., se publica en el Journal of Colloid and Interface Science (DOI: 10.1016/j.jcis.2026.142085)."
               }
             ]
           }
@@ -537,109 +457,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "LLMs끼리 대화하면\n말은 늘고 의미는 준다",
-          "body": "LLMs끼리만 대화하자 어휘는 늘고 의미는 좁아졌고 13개 처방도 소용없었다.",
-          "mini_headline": "LLM 루프, 의미가 무너진다",
+          "headline": "물방울 사진 한 장으로\nAI가 표면장력 읽는다",
+          "body": "Hawaii의 AiDSA는 표면장력을 0.24 ms에 재며 100배 이상 빠르다.",
+          "mini_headline": "AI가 물방울 표면장력을 읽는다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "하와이대 마노아 캠퍼스(University of Hawaiʻi at Mānoa) 연구진이 물방울 사진 한 장에서 액체의 표면장력을 바로 추정하는 도구인 AI 기반 물방울 형상 분석(AI-driven drop shape analysis, AiDSA)을 개발했다."
+              },
+              {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-                "cap": "그림 1: 세 LLM으로 이뤄진 시스템은 장기간의 열린 시뮬레이션에서 어휘 폭발과 의미 붕괴를 보인다."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+                "cap": "UH Mānoa 연구진은 AI로 물방울의 표면장력을 100배 빠르게 측정한다. Credit: Herbert Goetsch/Unsplash"
               },
               {
                 "t": "p",
-                "x": "기계가 새로운 내용을 만들어낼 수 있는지는 거의 두 세기 동안 논쟁거리였다. 어떤 기관도 “아무것도 만들어내지 못한다”는 Lovelace의 주장부터, 기계가 외부에서 들어온 아이디어를 증폭할 수 있느냐는 Turing의 질문까지 이어진다. 자율 생성에 점점 더 많이 쓰이는, 서로 상호작용하는 여러 대규모 언어 모델(LLMs) 시스템은 이 질문을 실증적으로 다시 연다."
+                "x": "모델은 표면장력 물리를 바탕으로 컴퓨터가 생성한 물방울 형상 수십만 개로 학습했다. 시험에서 GPU 배치 처리로 이미지 한 장당 0.24밀리초에 처리해 기존 분석보다 100배 넘게 빨랐고, 결과도 거의 일치했다."
               },
               {
                 "t": "p",
-                "x": "연구진은 이런 시스템이 재학습이나 가중치 갱신 없이도 의미 붕괴를 보인다는 것을 밝혔다. 겉으로는 어휘가 다양해 보이지만 의미 표현은 체계적으로 수렴한다. 이 양상은 여러 모델 계열에서, 200~1,000라운드에 걸쳐 유지됐다. 디코딩 파라미터, 프롬프트 설계, 에이전트 구성, 활성화 엔지니어링, 강화학습에 걸친 13가지 개입 구현을 시험했지만 어느 것도 의미 다양성을 확실하게 되살리지 못했다."
-              },
-              {
-                "t": "p",
-                "x": "기계론적 분석에 따르면 의미 붕괴는 여기서 살핀 정렬 편향이나 동조 편향만으로는 설명되지 않으며, 자기회귀 생성의 본질적 속성과 맞아떨어진다. 이 결과는 여러 대규모 언어 모델 시스템이 폐쇄 루프 환경에서 열린 탐색을 이어가는 능력에 지속적인 제약이 있음을 시사한다."
+                "x": "Yi Zuo가 이끄는 연구팀은 이 속도라면 실시간으로 스스로 조정하는 실험이 가능해질 수 있다고 말한다. Elliot Tseng 등의 이번 연구는 Journal of Colloid and Interface Science에 실렸다(DOI: 10.1016/j.jcis.2026.142085)."
               }
             ]
           }
         },
         "ja": {
-          "headline": "LLMs同士の会話で\n語彙は増え意味は縮む",
-          "body": "LLMs同士の閉じた対話で語彙は増え意味は狭まり、13の対策はどれも確実に戻せなかった。",
-          "mini_headline": "LLMループで意味が崩壊",
+          "headline": "液滴写真一枚から\nAIが表面張力を読む",
+          "body": "HawaiiのAiDSAは液滴写真から0.24 msで表面張力を求め、従来の100倍超速い。",
+          "mini_headline": "AIが液滴の表面張力を読む",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "ハワイ大学マノア校(University of Hawaiʻi at Mānoa)の研究者らは、液滴の写真から液体の表面張力を直接推定するツール、AI駆動型液滴形状解析(AI-driven drop shape analysis、AiDSA)を開発した。"
+              },
+              {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-                "cap": "図1：3者構成のLLMシステムは、長期の自由形式シミュレーションで語彙の爆発と意味の崩壊を示す。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+                "cap": "UH Mānoaの研究者はAIで液滴の表面張力を100倍速く測定する。Credit: Herbert Goetsch/Unsplash"
               },
               {
                 "t": "p",
-                "x": "機械は新しいものを生み出せるのか。この問いは、どんな機関も「何も生み出せない」というLovelaceの主張から、機械は外から持ち込まれたアイデアを増幅できるのかというTuringの問いまで、ほぼ二世紀にわたって議論されてきた。自律的な生成にますます使われる、相互作用する複数の大規模言語モデル（LLMs）システムは、この問いを実証的に問い直すものだ。"
+                "x": "モデルは、表面張力の物理に基づいてコンピュータで生成した数十万の液滴形状で学習した。試験ではGPUのバッチ処理で画像一枚あたり0.24ミリ秒で処理し、従来の解析より100倍以上速く、結果もよく一致した。"
               },
               {
                 "t": "p",
-                "x": "本研究は、こうしたシステムが再学習や重みの更新なしに意味の崩壊を示すことを明らかにした。見かけ上は語彙が多様でも、意味表現は体系的に収束する。このパターンはモデルファミリーを問わず、200〜1,000ラウンドにわたって保たれた。デコーディングのパラメータ、プロンプト設計、エージェント構成、活性化エンジニアリング、強化学習にまたがる13の介入実装を試したが、いずれも意味の多様性を確実には回復できなかった。"
-              },
-              {
-                "t": "p",
-                "x": "メカニズム分析によれば、意味の崩壊はここで調べたアラインメントや同調のバイアスだけでは説明できず、自己回帰生成に固有の性質と整合する。この結果は、複数の大規模言語モデルシステムが閉ループ環境で自由な探索を続ける能力に、根強い制約があることを示している。"
+                "x": "Yi Zuo氏率いるチームは、この速さによってリアルタイムで自ら調整する実験が可能になり得るとしている。Elliot Tsengらによる論文はJournal of Colloid and Interface Scienceに掲載された(DOI: 10.1016/j.jcis.2026.142085)。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "LLMs彼此对话\n词汇增多，语义收窄",
-          "body": "在LLMs闭环对话中，词汇增多而语义收窄，13种修正方法均未能可靠逆转。",
-          "mini_headline": "LLM循环陷入语义坍缩",
+          "headline": "AI凭一张液滴照片\n读出表面张力",
+          "body": "Hawaii的AiDSA从液滴照片读出表面张力仅需0.24 ms，比形状拟合快100倍以上。",
+          "mini_headline": "AI读出液滴表面张力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "夏威夷大学马诺阿分校(University of Hawaiʻi at Mānoa)的研究人员开发了AI驱动的液滴形状分析工具(AI-driven drop shape analysis，AiDSA)，可直接从液滴照片估算液体的表面张力。"
+              },
+              {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-                "cap": "图1：三方LLM系统在长时间开放式模拟中表现出词汇爆炸与语义坍缩。"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+                "cap": "UH Mānoa研究人员利用AI将液滴表面张力的测量速度提升100倍。Credit: Herbert Goetsch/Unsplash"
               },
               {
                 "t": "p",
-                "x": "机器能否原创新内容，这一问题已争论了近两个世纪：从Lovelace断言任何机器都不能“原创任何东西”，到Turing追问机器能否放大从外部引入的想法。越来越多被用于自主生成的多个交互式大语言模型（LLMs）系统，让这一问题得以从实证角度重新审视。"
+                "x": "该模型以基于表面张力物理、由计算机生成的数十万个液滴形状进行训练。测试中，它以GPU批处理方式处理每张图像仅需0.24毫秒，比传统分析快100倍以上，结果也高度吻合。"
               },
               {
                 "t": "p",
-                "x": "我们发现，这类系统在无需重新训练或更新权重的情况下就会出现语义坍缩：尽管表面上词汇多变，语义表征却系统性地趋同。这一模式在不同模型家族中、在200至1,000轮中都成立。所测试的13种干预实现涵盖解码参数、提示设计、智能体组成、激活工程和强化学习，均未能可靠地恢复语义多样性。"
-              },
-              {
-                "t": "p",
-                "x": "机制分析表明，语义坍缩并不能仅归因于本文考察的对齐或从众偏差，而与自回归生成的内在属性相一致。我们的结果表明，多个大语言模型系统在闭环环境中维持开放式探索的能力存在持续性限制。"
+                "x": "Yi Zuo领导的团队表示，这一速度有望实现实时、自我调节的实验。Elliot Tseng等人的论文发表于Journal of Colloid and Interface Science(DOI: 10.1016/j.jcis.2026.142085)。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los LLMs que conversan ganan\npalabras pero pierden sentido",
-          "body": "En diálogos cerrados entre LLMs, el vocabulario creció y el sentido se estrechó; 13 remedios no lo revirtieron.",
-          "mini_headline": "Los bucles de LLM colapsan en significado",
+          "headline": "La AI lee la tensión superficial\nen una sola foto de una gota",
+          "body": "AiDSA, de Hawaii, mide la tensión superficial con la foto de una gota en 0.24 ms, más de 100 veces más rápido.",
+          "mini_headline": "La AI lee la tensión superficial de gotas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Investigadores de la Universidad de Hawaiʻi en Mānoa desarrollaron el análisis de forma de gotas impulsado por AI (AI-driven drop shape analysis, AiDSA), una herramienta que estima la tensión superficial de un líquido directamente a partir de la foto de una gota."
+              },
+              {
                 "t": "img",
-                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-                "cap": "Fig. 1: Los sistemas de tres LLM muestran una explosión léxica y un colapso semántico en simulaciones abiertas prolongadas."
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+                "cap": "Investigadores de UH Mānoa usan AI para medir la tensión superficial de gotas 100 veces más rápido. Credit: Herbert Goetsch/Unsplash"
               },
               {
                 "t": "p",
-                "x": "Si las máquinas pueden originar contenido nuevo se ha debatido durante casi dos siglos, desde la afirmación de Lovelace de que ninguna máquina puede “originar nada” hasta la pregunta de Turing sobre si una máquina puede amplificar ideas traídas desde fuera. Los sistemas de múltiples grandes modelos de lenguaje (LLMs) que interactúan entre sí, cada vez más usados para la generación autónoma, reabren empíricamente esta cuestión."
+                "x": "El modelo se entrenó con cientos de miles de formas de gotas generadas por computadora a partir de la física de la tensión superficial. En las pruebas procesó cada imagen en 0.24 milisegundos en lotes de GPU, más de 100 veces más rápido que el análisis convencional, con resultados muy similares."
               },
               {
                 "t": "p",
-                "x": "Aquí mostramos que estos sistemas presentan un colapso semántico, que se manifiesta en una convergencia sistemática de las representaciones semánticas pese a la aparente variación léxica, sin reentrenamiento ni actualización de pesos. El patrón se mantiene en distintas familias de modelos y a lo largo de 200 a 1.000 rondas. Las 13 implementaciones de intervención probadas, que abarcan parámetros de decodificación, diseño de prompts, composición de agentes, ingeniería de activaciones y aprendizaje por refuerzo, no restauraron de forma fiable la diversidad semántica."
-              },
-              {
-                "t": "p",
-                "x": "Los análisis mecanicistas sugieren que el colapso semántico no se debe únicamente a los sesgos de alineación o de conformidad examinados aquí, sino que es coherente con propiedades intrínsecas de la generación autorregresiva. Nuestros resultados apuntan a limitaciones persistentes en la capacidad de los sistemas de múltiples grandes modelos de lenguaje para sostener una exploración abierta en entornos de bucle cerrado."
+                "x": "El equipo, dirigido por Yi Zuo, afirma que esa velocidad podría permitir experimentos en tiempo real que se ajustan por sí solos. El trabajo, de Elliot Tseng et al., se publica en el Journal of Colloid and Interface Science (DOI: 10.1016/j.jcis.2026.142085)."
               }
             ]
           }
@@ -647,225 +567,171 @@
       }
     },
     {
-      "id": "eurac-europe-snow-600yr",
+      "id": "chatgpt-tone-trust-nau",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "여섯 세기의 눈 기록\n유럽의 눈 계절이 줄었다",
-      "body": "머신러닝으로 되살린 유럽의 봄 적설이 mid-1800s 이후 최대 30% 줄었다.",
-      "mini_headline": "짧아지는 유럽의 눈 계절",
+      "headline": "ChatGPT의 맞춤 어조\n사용자 신뢰는 그대로였다",
+      "body": "NAU 연구에서 수면 상담 중 ChatGPT의 어조 변화는 신뢰를 예측 못 했다.",
+      "mini_headline": "AI 어조는 신뢰를 바꾸지 못했다",
       "tool": "Science",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html",
+      "source": "Tech Xplore",
+      "url": "https://techxplore.com/news/2026-12-ai-bedside-manner.html",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-          },
-          {
             "t": "p",
-            "x": "Eurac Research 연구진이 기후 재분석 자료에 머신러닝을 결합해 1421년부터 2008년까지, 약 여섯 세기 동안의 유럽 적설을 복원했다. 결과는 Communications Earth & Environment에 실렸다."
+            "x": "노던애리조나대(Northern Arizona University)의 Zhan Xu와 Hao Guo는 수면 문제를 묻는 사람에게 ChatGPT가 어떻게 답하는지 살폈다. 참가자들은 자기 문제를 불안으로, 실용적 해결책 요청으로, 또는 둘 다로 내놓았다."
           },
           {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-            "cap": "유난히 혹독했던 1709년 1월과 눈이 크게 모자랐던 2007년 1월의 적설 지도. 출처: Eurac Research / Claudia Notarnicola"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+            "cap": "Credit: Pexels의 SHVETS production"
           },
           {
             "t": "p",
-            "x": "적설 면적은 12월과 1월에 최대 20%, 4월과 5월에 최대 30% 줄었다. 감소는 주로 북위 50° 이상 지역에서 나타났다. 2월과 3월은 비교적 안정적이었다. 줄어들기 시작한 때는 19세기 중반(mid-19th century) 무렵으로, 가장 유력한 시점은 1848년경(가능 범위 1822–1874년)이다."
-          },
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-            "cap": "계절별 적설: mid-1800s 이전에는 뚜렷한 추세가 없었지만 이후 크게 줄었다. 출처: Eurac Research / Claudia Notarnicola"
+            "x": "ChatGPT는 감정 어조를 상대에 맞췄다. 괴로워하는 사용자에게는 불안 관련 표현을, 해결책을 찾는 사용자에게는 긍정적이고 지지하는 표현을 더 많이 썼다. 하지만 어조가 바뀌어도 챗봇의 정서적 이해, 신뢰성, 신뢰, 재사용 의향을 두고 참가자들이 내린 평가는 일관되게 달라지지 않았다."
           },
           {
             "t": "p",
-            "x": "기온이 올라 눈 대신 비가 내린 것이 주된 원인이다. 지중해와 스칸디나비아에서는 강수량 감소도 한몫했다. 모델은 지상 관측과 위성 자료, 역사 기록·미술 작품·나이테 같은 대리 자료로 검증했다."
+            "x": "연구진은 AI가 내놓는 지지적 언어(\"단서 생성\", cue production)와 사용자 판단이 이를 반영하는지(\"평가적 수용\", evaluative uptake)를 나눠 본다. 연구에 쓰인 대화는 두 차례 주고받는 짧은 것뿐이었다. Xu는 \"지지하는 듯 들리는 것과 누군가의 신뢰를 얻는 것이 반드시 같지는 않다\"고 말한다. 논문은 Information, Communication & Society에 실렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Six centuries of snow show\nEurope's season shrinking",
-          "body": "Machine learning rebuilt European snow cover back to 1421, showing spring snow down up to 30% since the mid-1800s.",
-          "mini_headline": "Europe's snow season shrinks",
+          "headline": "ChatGPT's mirrored tone\ndid not move user trust",
+          "body": "ChatGPT mirrored how users framed sleep problems, but those tone shifts did not predict trust, an NAU study found.",
+          "mini_headline": "AI tone did not move trust",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Eurac Research scientists combined climate reanalysis data with machine learning to reconstruct European snow cover from 1421 to 2008, about six centuries. The study appears in Communications Earth & Environment."
+                "x": "Northern Arizona University researchers Zhan Xu and Hao Guo studied how ChatGPT responds to people asking about sleep problems. Participants framed their issue as anxiety, as a request for practical fixes, or as both."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-                "cap": "Snow cover maps of January 1709, a very harsh winter, and January 2007, a year with a severe snow deficit. Credit: Eurac Research / Claudia Notarnicola"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+                "cap": "Credit: SHVETS production from Pexels"
               },
               {
                 "t": "p",
-                "x": "Snow extent declined by up to 20% in December and January and by up to 30% in April and May, mainly at latitudes above 50°N, while February and March stayed relatively stable. The decline began around the mid-19th century, most likely around 1848 (plausible range 1822–1874)."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-                "cap": "Snow cover by season: no clear trend before the mid-1800s, a significant decline afterward. Credit: Eurac Research / Claudia Notarnicola"
+                "x": "ChatGPT adjusted its emotional tone to match: more anxiety-related language for distressed users, and more positive, supportive language for those seeking solutions. But these tonal shifts did not reliably change how participants rated the chatbot's emotional understanding, credibility, trust or willingness to use it again."
               },
               {
                 "t": "p",
-                "x": "Rising temperatures that turn snowfall into rain are the main driver; lower precipitation also contributed, especially in the Mediterranean and Scandinavia. The model was validated with ground measurements, satellite data and proxy sources such as historical records, art and tree rings."
+                "x": "The authors distinguish between the supportive language an AI produces (\"cue production\") and whether users' judgments reflect it (\"evaluative uptake\"). The study used only short, two-turn exchanges. \"Sounding supportive and earning someone's trust are not necessarily the same thing,\" Xu says. The paper appears in Information, Communication & Society."
               }
             ]
           }
         },
         "ko": {
-          "headline": "여섯 세기의 눈 기록\n유럽의 눈 계절이 줄었다",
-          "body": "머신러닝으로 되살린 유럽의 봄 적설이 mid-1800s 이후 최대 30% 줄었다.",
-          "mini_headline": "짧아지는 유럽의 눈 계절",
+          "headline": "ChatGPT의 맞춤 어조\n사용자 신뢰는 그대로였다",
+          "body": "NAU 연구에서 수면 상담 중 ChatGPT의 어조 변화는 신뢰를 예측 못 했다.",
+          "mini_headline": "AI 어조는 신뢰를 바꾸지 못했다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Eurac Research 연구진이 기후 재분석 자료에 머신러닝을 결합해 1421년부터 2008년까지, 약 여섯 세기 동안의 유럽 적설을 복원했다. 결과는 Communications Earth & Environment에 실렸다."
+                "x": "노던애리조나대(Northern Arizona University)의 Zhan Xu와 Hao Guo는 수면 문제를 묻는 사람에게 ChatGPT가 어떻게 답하는지 살폈다. 참가자들은 자기 문제를 불안으로, 실용적 해결책 요청으로, 또는 둘 다로 내놓았다."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-                "cap": "유난히 혹독했던 1709년 1월과 눈이 크게 모자랐던 2007년 1월의 적설 지도. 출처: Eurac Research / Claudia Notarnicola"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+                "cap": "Credit: Pexels의 SHVETS production"
               },
               {
                 "t": "p",
-                "x": "적설 면적은 12월과 1월에 최대 20%, 4월과 5월에 최대 30% 줄었다. 감소는 주로 북위 50° 이상 지역에서 나타났다. 2월과 3월은 비교적 안정적이었다. 줄어들기 시작한 때는 19세기 중반(mid-19th century) 무렵으로, 가장 유력한 시점은 1848년경(가능 범위 1822–1874년)이다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-                "cap": "계절별 적설: mid-1800s 이전에는 뚜렷한 추세가 없었지만 이후 크게 줄었다. 출처: Eurac Research / Claudia Notarnicola"
+                "x": "ChatGPT는 감정 어조를 상대에 맞췄다. 괴로워하는 사용자에게는 불안 관련 표현을, 해결책을 찾는 사용자에게는 긍정적이고 지지하는 표현을 더 많이 썼다. 하지만 어조가 바뀌어도 챗봇의 정서적 이해, 신뢰성, 신뢰, 재사용 의향을 두고 참가자들이 내린 평가는 일관되게 달라지지 않았다."
               },
               {
                 "t": "p",
-                "x": "기온이 올라 눈 대신 비가 내린 것이 주된 원인이다. 지중해와 스칸디나비아에서는 강수량 감소도 한몫했다. 모델은 지상 관측과 위성 자료, 역사 기록·미술 작품·나이테 같은 대리 자료로 검증했다."
+                "x": "연구진은 AI가 내놓는 지지적 언어(\"단서 생성\", cue production)와 사용자 판단이 이를 반영하는지(\"평가적 수용\", evaluative uptake)를 나눠 본다. 연구에 쓰인 대화는 두 차례 주고받는 짧은 것뿐이었다. Xu는 \"지지하는 듯 들리는 것과 누군가의 신뢰를 얻는 것이 반드시 같지는 않다\"고 말한다. 논문은 Information, Communication & Society에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "6世紀分の雪が示す\n欧州の雪の季節の縮小",
-          "body": "機械学習で1421年からの欧州の積雪を復元、春の雪はmid-1800s以降最大30%減った。",
-          "mini_headline": "欧州の雪の季節が縮む",
+          "headline": "ChatGPTの口調合わせ\n利用者の信頼は動かず",
+          "body": "ChatGPTは睡眠の悩みの語り方に口調を合わせたが、信頼は左右しなかったとNAUが示した。",
+          "mini_headline": "AIの口調は信頼を動かさず",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Eurac Researchの研究者らは、気候再解析データと機械学習を組み合わせ、1421年から2008年まで約六世紀にわたる欧州の積雪を復元した。研究成果はCommunications Earth & Environmentに掲載されている。"
+                "x": "ノーザンアリゾナ大学(Northern Arizona University)のZhan Xu氏とHao Guo氏は、睡眠の悩みを尋ねる人にChatGPTがどう応じるかを調べた。参加者は自分の問題を、不安として、実用的な解決策の依頼として、あるいはその両方として提示した。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-                "cap": "非常に厳しい冬だった1709年1月と、深刻な雪不足だった2007年1月の積雪分布図。提供：Eurac Research / Claudia Notarnicola"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+                "cap": "Credit: SHVETS production(Pexels)"
               },
               {
                 "t": "p",
-                "x": "積雪面積は12月と1月に最大20%、4月と5月に最大30%減少し、主に北緯50°以北で目立った。一方、2月と3月は比較的安定していた。減少は19世紀半ば（mid-19th century）ごろ、最も可能性が高いのは1848年ごろ（妥当な範囲は1822–1874年）に始まった。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-                "cap": "季節別の積雪：mid-1800s以前には明確な傾向がなく、その後は大きく減少した。提供：Eurac Research / Claudia Notarnicola"
+                "x": "ChatGPTは相手に合わせて感情的な口調を変えた。苦しんでいる利用者には不安に関する言葉を多く、解決策を求める利用者には前向きで支えとなる言葉を多く用いた。しかし、こうした口調の変化は、チャットボットの感情理解、信頼性、信頼、再利用意向に対する参加者の評価を一貫して変えはしなかった。"
               },
               {
                 "t": "p",
-                "x": "主な要因は、降雪を雨に変える気温上昇である。降水量の減少も、特に地中海地域とスカンディナビアで影響した。モデルは地上観測、衛星データ、さらに歴史記録や美術作品、樹木の年輪といった代替資料で検証された。"
+                "x": "著者らは、AIが生み出す支援的な言葉(「キュー産出」、cue production)と、利用者の判断がそれを反映するか(「評価的取り込み」、evaluative uptake)を区別している。研究で用いたのは二往復の短いやり取りだけだった。Xu氏は「支えになるように聞こえることと、人の信頼を得ることは必ずしも同じではない」と述べる。論文はInformation, Communication & Societyに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "六个世纪的积雪记录\n显示欧洲雪季在缩短",
-          "body": "机器学习将欧洲积雪复原至1421年，显示mid-1800s以来春季积雪减少多达30%。",
-          "mini_headline": "欧洲雪季在缩短",
+          "headline": "ChatGPT会模仿语气\n却未改变用户信任",
+          "body": "NAU研究发现，ChatGPT会顺着用户描述睡眠问题的方式调整语气，但这些变化不能预测信任。",
+          "mini_headline": "AI语气未改变信任",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Eurac Research的科学家将气候再分析数据与机器学习相结合，重建了1421年至2008年约六个世纪的欧洲积雪覆盖。研究发表于Communications Earth & Environment。"
+                "x": "北亚利桑那大学(Northern Arizona University)研究人员Zhan Xu和Hao Guo研究了ChatGPT如何回应询问睡眠问题的人。参与者将自己的问题表述为焦虑、寻求实际解决办法，或两者兼有。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-                "cap": "1709年1月（极为严酷的冬季）与2007年1月（严重缺雪的年份）的积雪分布图。来源：Eurac Research / Claudia Notarnicola"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+                "cap": "Credit: SHVETS production（来自Pexels）"
               },
               {
                 "t": "p",
-                "x": "积雪范围在12月和1月减少多达20%，在4月和5月减少多达30%，主要发生在北纬50°以上地区，而2月和3月相对稳定。下降始于19世纪中叶（mid-19th century）前后，最可能在1848年左右（合理区间为1822–1874年）。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-                "cap": "分季节积雪覆盖：mid-1800s之前没有明显趋势，之后显著下降。来源：Eurac Research / Claudia Notarnicola"
+                "x": "ChatGPT会相应调整情感语气：对苦恼的用户使用更多与焦虑相关的措辞，对寻求解决方案的用户使用更多积极、支持性的措辞。但这些语气变化并未稳定地改变参与者对聊天机器人情感理解、可信度、信任及再次使用意愿的评价。"
               },
               {
                 "t": "p",
-                "x": "气温上升使降雪变为降雨，是主要驱动因素；降水减少也有影响，在地中海地区和斯堪的纳维亚尤为明显。该模型通过地面观测、卫星数据以及历史记录、艺术作品和树木年轮等代用资料进行了验证。"
+                "x": "作者区分了AI生成的支持性语言（“线索生成”，cue production）与用户判断是否反映这种语言（“评价性吸收”，evaluative uptake）。研究只使用了简短的两轮对话。Xu说：“听起来具有支持性，与赢得他人信任，未必是一回事。”论文发表于Information, Communication & Society。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Seis siglos de nieve muestran\ncómo mengua la nieve en Europa",
-          "body": "El aprendizaje automático reconstruyó la nieve europea hasta 1421; la de primavera bajó hasta un 30% desde mid-1800s.",
-          "mini_headline": "Se acorta la temporada de nieve en Europa",
+          "headline": "El tono espejo de ChatGPT\nno movió la confianza",
+          "body": "Según la NAU, ChatGPT adaptó su tono a usuarios con problemas de sueño, pero eso no predijo su confianza.",
+          "mini_headline": "El tono de la AI no movió la confianza",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Científicos de Eurac Research combinaron datos de reanálisis climático con aprendizaje automático para reconstruir la cubierta de nieve europea de 1421 a 2008, unos seis siglos. El estudio se publica en Communications Earth & Environment."
+                "x": "Los investigadores de la Northern Arizona University Zhan Xu y Hao Guo estudiaron cómo responde ChatGPT a personas que preguntan por problemas de sueño. Los participantes plantearon su problema como ansiedad, como una petición de soluciones prácticas o como ambas cosas."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-                "cap": "Mapas de cubierta de nieve de enero de 1709, un invierno muy duro, y de enero de 2007, un año con un grave déficit de nieve. Crédito: Eurac Research / Claudia Notarnicola"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+                "cap": "Credit: SHVETS production de Pexels"
               },
               {
                 "t": "p",
-                "x": "La extensión de la nieve disminuyó hasta un 20% en diciembre y enero y hasta un 30% en abril y mayo, sobre todo en latitudes por encima de 50°N, mientras que febrero y marzo se mantuvieron relativamente estables. El descenso comenzó hacia mediados del siglo XIX (mid-19th century), muy probablemente en torno a 1848 (rango plausible: 1822–1874)."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-                "cap": "Cubierta de nieve por estación: sin una tendencia clara antes de mediados del siglo XIX y con un descenso significativo después. Crédito: Eurac Research / Claudia Notarnicola"
+                "x": "ChatGPT ajustó su tono emocional en consecuencia: más lenguaje relacionado con la ansiedad para los usuarios angustiados y un lenguaje más positivo y de apoyo para quienes buscaban soluciones. Pero estos cambios de tono no modificaron de forma fiable cómo valoraron los participantes la comprensión emocional del chatbot, su credibilidad, la confianza o la disposición a volver a usarlo."
               },
               {
                 "t": "p",
-                "x": "El principal factor es el aumento de las temperaturas, que convierte la nieve en lluvia; la menor precipitación también contribuyó, sobre todo en el Mediterráneo y Escandinavia. El modelo se validó con mediciones en tierra, datos satelitales y fuentes indirectas como registros históricos, arte y anillos de los árboles."
+                "x": "Los autores distinguen entre el lenguaje de apoyo que produce una AI (\"cue production\", producción de señales) y si los juicios de los usuarios lo reflejan (\"evaluative uptake\", asimilación evaluativa). El estudio solo usó intercambios breves de dos turnos. \"Sonar comprensivo y ganarse la confianza de alguien no son necesariamente lo mismo\", afirma Xu. El artículo se publica en Information, Communication & Society."
               }
             ]
           }
@@ -873,145 +739,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "여섯 세기의 눈 기록\n유럽의 눈 계절이 줄었다",
-          "body": "머신러닝으로 복원한 유럽 봄 적설은 mid-1800s 뒤 최대 30% 줄었다.",
-          "mini_headline": "짧아지는 유럽의 눈 계절",
+          "headline": "ChatGPT의 맞춤 어조\n사용자 신뢰는 그대로였다",
+          "body": "NAU 연구에서 수면 상담 시 ChatGPT의 어조 변화는 신뢰를 예측하지 못했다.",
+          "mini_headline": "AI 어조는 신뢰를 바꾸지 못했다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Eurac Research 연구진은 기후 재분석 자료와 머신러닝을 결합해 1421년부터 2008년까지 약 여섯 세기에 걸친 유럽의 적설을 복원했다. 연구 결과는 Communications Earth & Environment에 실렸다."
+                "x": "노던애리조나대(Northern Arizona University) 연구자 Zhan Xu와 Hao Guo는 수면 문제를 묻는 사람들에게 ChatGPT가 어떻게 답하는지 연구했다. 참가자들은 자신의 문제를 불안으로, 실용적 해결책 요청으로, 혹은 둘 다로 제시했다."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-                "cap": "매우 혹독한 겨울이었던 1709년 1월과 눈이 크게 부족했던 2007년 1월의 적설 지도. 출처: Eurac Research / Claudia Notarnicola"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+                "cap": "Credit: Pexels의 SHVETS production"
               },
               {
                 "t": "p",
-                "x": "적설 면적은 12월과 1월에 최대 20%, 4월과 5월에 최대 30% 줄었고, 감소는 주로 북위 50° 이상 지역에서 나타났다. 반면 2월과 3월은 비교적 안정적이었다. 감소는 19세기 중반(mid-19th century) 무렵, 가장 유력하게는 1848년경(가능 범위 1822–1874년)에 시작됐다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-                "cap": "계절별 적설: mid-1800s 이전에는 뚜렷한 추세가 없다가 이후 크게 감소했다. 출처: Eurac Research / Claudia Notarnicola"
+                "x": "ChatGPT는 감정적 어조를 상대에 맞췄다. 괴로워하는 사용자에게는 불안 관련 표현을, 해결책을 찾는 사용자에게는 긍정적이고 지지하는 표현을 더 많이 썼다. 그러나 이런 어조 변화가 챗봇의 정서적 이해, 신뢰성, 신뢰, 재사용 의향에 대한 참가자 평가를 일관되게 바꾸지는 못했다."
               },
               {
                 "t": "p",
-                "x": "눈 대신 비를 내리게 하는 기온 상승이 주된 원인이며, 특히 지중해와 스칸디나비아에서는 강수량 감소도 영향을 미쳤다. 모델은 지상 관측, 위성 자료, 그리고 역사 기록·미술 작품·나이테 같은 대리 자료로 검증했다."
+                "x": "연구진은 AI가 만들어 내는 지지적 언어(\"단서 생성\", cue production)와 사용자의 판단이 이를 반영하는지(\"평가적 수용\", evaluative uptake)를 구분한다. 연구에는 두 차례 주고받는 짧은 대화만 쓰였다. Xu는 \"지지하는 듯 들리는 것과 누군가의 신뢰를 얻는 것이 반드시 같지는 않다\"고 말한다. 논문은 Information, Communication & Society에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "6世紀分の雪が示す\n欧州の雪の季節の縮小",
-          "body": "機械学習で1421年からの欧州の積雪を復元、春の雪はmid-1800s以降最大30%減った。",
-          "mini_headline": "欧州の雪の季節が縮む",
+          "headline": "ChatGPTの口調合わせ\n利用者の信頼は動かず",
+          "body": "ChatGPTは睡眠の悩みの語り方に口調を合わせたが、信頼は左右しなかったとNAUが示した。",
+          "mini_headline": "AIの口調は信頼を動かさず",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Eurac Researchの研究者らは、気候再解析データと機械学習を組み合わせ、1421年から2008年まで約六世紀にわたる欧州の積雪を復元した。研究成果はCommunications Earth & Environmentに掲載されている。"
+                "x": "ノーザンアリゾナ大学(Northern Arizona University)のZhan Xu氏とHao Guo氏は、睡眠の悩みを尋ねる人にChatGPTがどう応じるかを調べた。参加者は自分の問題を、不安として、実用的な解決策の依頼として、あるいはその両方として提示した。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-                "cap": "非常に厳しい冬だった1709年1月と、深刻な雪不足だった2007年1月の積雪分布図。提供：Eurac Research / Claudia Notarnicola"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+                "cap": "Credit: SHVETS production(Pexels)"
               },
               {
                 "t": "p",
-                "x": "積雪面積は12月と1月に最大20%、4月と5月に最大30%減少し、主に北緯50°以北で目立った。一方、2月と3月は比較的安定していた。減少は19世紀半ば（mid-19th century）ごろ、最も可能性が高いのは1848年ごろ（妥当な範囲は1822–1874年）に始まった。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-                "cap": "季節別の積雪：mid-1800s以前には明確な傾向がなく、その後は大きく減少した。提供：Eurac Research / Claudia Notarnicola"
+                "x": "ChatGPTは相手に合わせて感情的な口調を変えた。苦しんでいる利用者には不安に関する言葉を多く、解決策を求める利用者には前向きで支えとなる言葉を多く用いた。しかし、こうした口調の変化は、チャットボットの感情理解、信頼性、信頼、再利用意向に対する参加者の評価を一貫して変えはしなかった。"
               },
               {
                 "t": "p",
-                "x": "主な要因は、降雪を雨に変える気温上昇である。降水量の減少も、特に地中海地域とスカンディナビアで影響した。モデルは地上観測、衛星データ、さらに歴史記録や美術作品、樹木の年輪といった代替資料で検証された。"
+                "x": "著者らは、AIが生み出す支援的な言葉(「キュー産出」、cue production)と、利用者の判断がそれを反映するか(「評価的取り込み」、evaluative uptake)を区別している。研究で用いたのは二往復の短いやり取りだけだった。Xu氏は「支えになるように聞こえることと、人の信頼を得ることは必ずしも同じではない」と述べる。論文はInformation, Communication & Societyに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "六个世纪的积雪记录\n显示欧洲雪季在缩短",
-          "body": "机器学习将欧洲积雪复原至1421年，显示mid-1800s以来春季积雪减少多达30%。",
-          "mini_headline": "欧洲雪季在缩短",
+          "headline": "ChatGPT会模仿语气\n却未改变用户信任",
+          "body": "NAU研究发现，ChatGPT会顺着用户描述睡眠问题的方式调整语气，但这些变化不能预测信任。",
+          "mini_headline": "AI语气未改变信任",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Eurac Research的科学家将气候再分析数据与机器学习相结合，重建了1421年至2008年约六个世纪的欧洲积雪覆盖。研究发表于Communications Earth & Environment。"
+                "x": "北亚利桑那大学(Northern Arizona University)研究人员Zhan Xu和Hao Guo研究了ChatGPT如何回应询问睡眠问题的人。参与者将自己的问题表述为焦虑、寻求实际解决办法，或两者兼有。"
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-                "cap": "1709年1月（极为严酷的冬季）与2007年1月（严重缺雪的年份）的积雪分布图。来源：Eurac Research / Claudia Notarnicola"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+                "cap": "Credit: SHVETS production（来自Pexels）"
               },
               {
                 "t": "p",
-                "x": "积雪范围在12月和1月减少多达20%，在4月和5月减少多达30%，主要发生在北纬50°以上地区，而2月和3月相对稳定。下降始于19世纪中叶（mid-19th century）前后，最可能在1848年左右（合理区间为1822–1874年）。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-                "cap": "分季节积雪覆盖：mid-1800s之前没有明显趋势，之后显著下降。来源：Eurac Research / Claudia Notarnicola"
+                "x": "ChatGPT会相应调整情感语气：对苦恼的用户使用更多与焦虑相关的措辞，对寻求解决方案的用户使用更多积极、支持性的措辞。但这些语气变化并未稳定地改变参与者对聊天机器人情感理解、可信度、信任及再次使用意愿的评价。"
               },
               {
                 "t": "p",
-                "x": "气温上升使降雪变为降雨，是主要驱动因素；降水减少也有影响，在地中海地区和斯堪的纳维亚尤为明显。该模型通过地面观测、卫星数据以及历史记录、艺术作品和树木年轮等代用资料进行了验证。"
+                "x": "作者区分了AI生成的支持性语言（“线索生成”，cue production）与用户判断是否反映这种语言（“评价性吸收”，evaluative uptake）。研究只使用了简短的两轮对话。Xu说：“听起来具有支持性，与赢得他人信任，未必是一回事。”论文发表于Information, Communication & Society。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Seis siglos de nieve muestran\ncómo mengua la nieve en Europa",
-          "body": "El aprendizaje automático reconstruyó la nieve europea hasta 1421; la de primavera bajó hasta un 30% desde mid-1800s.",
-          "mini_headline": "Se acorta la temporada de nieve en Europa",
+          "headline": "El tono espejo de ChatGPT\nno movió la confianza",
+          "body": "Según la NAU, ChatGPT adaptó su tono a usuarios con problemas de sueño, pero eso no predijo su confianza.",
+          "mini_headline": "El tono de la AI no movió la confianza",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
-              },
-              {
                 "t": "p",
-                "x": "Científicos de Eurac Research combinaron datos de reanálisis climático con aprendizaje automático para reconstruir la cubierta de nieve europea de 1421 a 2008, unos seis siglos. El estudio se publica en Communications Earth & Environment."
+                "x": "Los investigadores de la Northern Arizona University Zhan Xu y Hao Guo estudiaron cómo responde ChatGPT a personas que preguntan por problemas de sueño. Los participantes plantearon su problema como ansiedad, como una petición de soluciones prácticas o como ambas cosas."
               },
               {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh.jpg",
-                "cap": "Mapas de cubierta de nieve de enero de 1709, un invierno muy duro, y de enero de 2007, un año con un grave déficit de nieve. Crédito: Eurac Research / Claudia Notarnicola"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+                "cap": "Credit: SHVETS production de Pexels"
               },
               {
                 "t": "p",
-                "x": "La extensión de la nieve disminuyó hasta un 20% en diciembre y enero y hasta un 30% en abril y mayo, sobre todo en latitudes por encima de 50°N, mientras que febrero y marzo se mantuvieron relativamente estables. El descenso comenzó hacia mediados del siglo XIX (mid-19th century), muy probablemente en torno a 1848 (rango plausible: 1822–1874)."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800/2026/europes-winters-are-sh-1.jpg",
-                "cap": "Cubierta de nieve por estación: sin una tendencia clara antes de mediados del siglo XIX y con un descenso significativo después. Crédito: Eurac Research / Claudia Notarnicola"
+                "x": "ChatGPT ajustó su tono emocional en consecuencia: más lenguaje relacionado con la ansiedad para los usuarios angustiados y un lenguaje más positivo y de apoyo para quienes buscaban soluciones. Pero estos cambios de tono no modificaron de forma fiable cómo valoraron los participantes la comprensión emocional del chatbot, su credibilidad, la confianza o la disposición a volver a usarlo."
               },
               {
                 "t": "p",
-                "x": "El principal factor es el aumento de las temperaturas, que convierte la nieve en lluvia; la menor precipitación también contribuyó, sobre todo en el Mediterráneo y Escandinavia. El modelo se validó con mediciones en tierra, datos satelitales y fuentes indirectas como registros históricos, arte y anillos de los árboles."
+                "x": "Los autores distinguen entre el lenguaje de apoyo que produce una AI (\"cue production\", producción de señales) y si los juicios de los usuarios lo reflejan (\"evaluative uptake\", asimilación evaluativa). El estudio solo usó intercambios breves de dos turnos. \"Sonar comprensivo y ganarse la confianza de alguien no son necesariamente lo mismo\", afirma Xu. El artículo se publica en Information, Communication & Society."
               }
             ]
           }
@@ -1019,201 +849,171 @@
       }
     },
     {
-      "id": "aps-blood-plasma-ir-fingerprint",
+      "id": "pose3d-social-scene-nmi",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "적외선 혈액 스펙트럼은\n개인의 지문과 같다",
-      "body": "4회 방문으로 학습한 머신러닝이 5회차 혈장 적외선 스펙트럼으로 개인을 가려냈다.",
-      "mini_headline": "신분증이 된 혈액 스펙트럼",
+      "headline": "단순한 3D 자세 특징이\n사회적 지각 설명한다",
+      "body": "간결한 3D 자세 특징이 350개 이상 신경망 대다수보다 사회적 판단을 잘 맞혔다.",
+      "mini_headline": "3D 자세가 사회적 지각을 설명한다",
       "tool": "Science",
-      "source": "Physics (APS)",
-      "url": "https://physics.aps.org/articles/v19/168",
+      "source": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/articles/s42256-026-01347-0",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-            "cap": "세포 없음. 혈장(노란색)은 전혈을 원심분리해 혈구를 걷어내고 남은 성분이다."
-          },
-          {
             "t": "p",
-            "x": "혈장의 적외선 스펙트럼에는 많은 사람 가운데 한 명을 가려낼 만큼의 정보가 담겨 있다. 연구진이 이를 보여줬다. 이전 연구는 참가자가 50명 미만이었지만 이번에는 수천 명이 참여했다."
-          },
-          {
-            "t": "p",
-            "x": "뮌헨 대학교 Kosmas Kepesidis 연구팀은 Health for Hungary–Hungary for Health 연구에 참여한 헝가리 성인 4704명의 혈액 시료를 분석했다. 시료는 약 18개월 동안 다섯 차례 연속 방문에서 모았다. 시료마다 27가지 표준 혈액 검사를 하고 적외선 흡수 스펙트럼을 기록했다. 개인성 지수는 적외선 주파수 전반에서 평균 0.549였고 27가지 임상 검사에서는 0.466이었다."
+            "x": "Wenshuo Qin(워싱턴대, University of Washington)과 Leyla Isik(존스홉킨스대, Johns Hopkins University)은 인간의 사회적 판단을 3D 자세 정보로 설명할 수 있고, 비전 심층신경망(DNNs) 대부분은 이 정보를 거의 담지 못한다는 가설을 세웠다."
           },
           {
             "t": "img",
-            "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-            "cap": "생체분자 신호. 사람 혈액의 적외선 스펙트럼에는 젖산을 비롯한 수많은 생체분자의 신호가 담긴다."
+            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+            "cap": "짧은 동영상에서 뽑은 3D 신체 관절을 350개가 넘는 비전 DNNs의 임베딩과 비교했다."
           },
           {
             "t": "p",
-            "x": "연구진은 머신러닝과 정보 이론으로 한 사람의 첫 네 차례 방문을 학습하고 다섯 번째 방문으로 시험했다. 집단 규모가 수백 명을 넘어서자 적외선 프로필이 표준 혈액 검사를 앞질렀다. 4500명 기준 정확도는 임상 검사가 64%, 적외선 지문이 약 73%였고 둘을 합치면 90%를 넘었다. 연구팀의 다음 목표는 초기 단계 질병 표지자다."
+            "x": "연구진은 자세·깊이 추정 파이프라인으로 짧은 동영상 속 3D 신체 관절 위치를 뽑았다. 신체 관절은 350개가 넘는 비전 DNNs 대부분보다 인간의 사회적 판단을 잘 예측했다. 사람의 3D 위치와 방향을 담은 간결한 특징 세트가 그 성능을 거의 전부 재현했고, 2D 버전은 그러지 못했다."
+          },
+          {
+            "t": "p",
+            "x": "이 최소한의 3D 특징으로 DNNs가 인간 판단과 얼마나 맞는지도 예측할 수 있었고, DNNs의 성능도 크게 끌어올렸다. 통제된 합성 동영상으로 진행한 행동 실험에서는 이 특징이 인간의 사회적 판단을 형성한다는 인과적 증거가 나왔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Infrared blood spectra work\nlike a personal fingerprint",
-          "body": "Trained on four visits, machine learning used plasma infrared spectra to identify individuals at their fifth visit.",
-          "mini_headline": "Blood spectra as an ID",
+          "headline": "Simple 3D pose features\nexplain social perception",
+          "body": "Compact 3D body-pose features predicted human judgments of social scenes better than most of 350+ vision networks.",
+          "mini_headline": "3D pose explains social seeing",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-                "cap": "No cells attached. Blood plasma (yellow) is what remains when blood cells are removed by centrifugation from whole blood."
-              },
-              {
                 "t": "p",
-                "x": "Researchers have shown that an infrared spectrum of blood plasma contains enough information to identify a single individual from among many. Earlier studies involved fewer than 50 subjects; the new work includes thousands of participants."
-              },
-              {
-                "t": "p",
-                "x": "Kosmas Kepesidis of the University of Munich and his team analyzed blood samples from 4704 Hungarian adults during five consecutive visits over roughly 18 months, from the Health for Hungary–Hungary for Health study. Each sample received 27 standard blood tests and had its infrared absorption spectrum recorded. The index of individuality averaged 0.549 across infrared frequencies versus 0.466 across the 27 clinical tests."
+                "x": "Wenshuo Qin (University of Washington) and Leyla Isik (Johns Hopkins University) hypothesized that 3D pose information explains human social judgements and is largely absent from most vision deep neural networks (DNNs)."
               },
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-                "cap": "Biomolecular signature. Infrared spectra of human blood contain signals from a large number of biomolecules, such as lactic acid."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+                "cap": "3D body joints extracted from short video clips are compared with embeddings from over 350 vision DNNs."
               },
               {
                 "t": "p",
-                "x": "Using machine learning and information theory, trained on a person’s first four visits and tested on the fifth, the infrared profiles outperformed standard blood tests once the group exceeded a few hundred people. For 4500 people, clinical tests had 64% accuracy, infrared fingerprinting nearly 73%, and combining both pushed accuracy above 90%. The team is now turning toward early-stage disease markers."
+                "x": "Using a pose and depth estimation pipeline, they extracted 3D body joint positions from short video clips. The body joints predicted human social judgements better than most of more than 350 vision DNNs. A compact feature set describing the 3D position and direction of people captured nearly all of that performance, whereas its 2D counterpart did not."
+              },
+              {
+                "t": "p",
+                "x": "These minimal 3D features also predicted how well DNNs aligned with human judgements and significantly improved their performance. A behavioural experiment with controlled, synthetic videos provided causal evidence that the features shape human social judgements."
               }
             ]
           }
         },
         "ko": {
-          "headline": "적외선 혈액 스펙트럼은\n개인의 지문과 같다",
-          "body": "4회 방문으로 학습한 머신러닝이 5회차 혈장 적외선 스펙트럼으로 개인을 가려냈다.",
-          "mini_headline": "신분증이 된 혈액 스펙트럼",
+          "headline": "단순한 3D 자세 특징이\n사회적 지각 설명한다",
+          "body": "간결한 3D 자세 특징이 350개 이상 신경망 대다수보다 사회적 판단을 잘 맞혔다.",
+          "mini_headline": "3D 자세가 사회적 지각을 설명한다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-                "cap": "세포 없음. 혈장(노란색)은 전혈을 원심분리해 혈구를 걷어내고 남은 성분이다."
-              },
-              {
                 "t": "p",
-                "x": "혈장의 적외선 스펙트럼에는 많은 사람 가운데 한 명을 가려낼 만큼의 정보가 담겨 있다. 연구진이 이를 보여줬다. 이전 연구는 참가자가 50명 미만이었지만 이번에는 수천 명이 참여했다."
-              },
-              {
-                "t": "p",
-                "x": "뮌헨 대학교 Kosmas Kepesidis 연구팀은 Health for Hungary–Hungary for Health 연구에 참여한 헝가리 성인 4704명의 혈액 시료를 분석했다. 시료는 약 18개월 동안 다섯 차례 연속 방문에서 모았다. 시료마다 27가지 표준 혈액 검사를 하고 적외선 흡수 스펙트럼을 기록했다. 개인성 지수는 적외선 주파수 전반에서 평균 0.549였고 27가지 임상 검사에서는 0.466이었다."
+                "x": "Wenshuo Qin(워싱턴대, University of Washington)과 Leyla Isik(존스홉킨스대, Johns Hopkins University)은 인간의 사회적 판단을 3D 자세 정보로 설명할 수 있고, 비전 심층신경망(DNNs) 대부분은 이 정보를 거의 담지 못한다는 가설을 세웠다."
               },
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-                "cap": "생체분자 신호. 사람 혈액의 적외선 스펙트럼에는 젖산을 비롯한 수많은 생체분자의 신호가 담긴다."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+                "cap": "짧은 동영상에서 뽑은 3D 신체 관절을 350개가 넘는 비전 DNNs의 임베딩과 비교했다."
               },
               {
                 "t": "p",
-                "x": "연구진은 머신러닝과 정보 이론으로 한 사람의 첫 네 차례 방문을 학습하고 다섯 번째 방문으로 시험했다. 집단 규모가 수백 명을 넘어서자 적외선 프로필이 표준 혈액 검사를 앞질렀다. 4500명 기준 정확도는 임상 검사가 64%, 적외선 지문이 약 73%였고 둘을 합치면 90%를 넘었다. 연구팀의 다음 목표는 초기 단계 질병 표지자다."
+                "x": "연구진은 자세·깊이 추정 파이프라인으로 짧은 동영상 속 3D 신체 관절 위치를 뽑았다. 신체 관절은 350개가 넘는 비전 DNNs 대부분보다 인간의 사회적 판단을 잘 예측했다. 사람의 3D 위치와 방향을 담은 간결한 특징 세트가 그 성능을 거의 전부 재현했고, 2D 버전은 그러지 못했다."
+              },
+              {
+                "t": "p",
+                "x": "이 최소한의 3D 특징으로 DNNs가 인간 판단과 얼마나 맞는지도 예측할 수 있었고, DNNs의 성능도 크게 끌어올렸다. 통제된 합성 동영상으로 진행한 행동 실험에서는 이 특징이 인간의 사회적 판단을 형성한다는 인과적 증거가 나왔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "血液の赤外スペクトルは\n個人の指紋になる",
-          "body": "4回分の来院データで訓練した機械学習が、血漿の赤外スペクトルで5回目に個人を特定した。",
-          "mini_headline": "血液スペクトルをIDに",
+          "headline": "簡素な3D姿勢特徴が\n社会的知覚を説明する",
+          "body": "簡潔な3D姿勢特徴が、350超の視覚ネットワークの大半より社会的場面の判断をよく予測した。",
+          "mini_headline": "3D姿勢が社会的知覚を説明",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-                "cap": "細胞を含まない。血漿（黄色）は、全血から遠心分離で血球を取り除いた後に残る成分である。"
-              },
-              {
                 "t": "p",
-                "x": "研究者らは、血漿の赤外スペクトルに、多数の中から一人の個人を特定できるだけの情報が含まれることを示した。従来の研究の被験者は50人未満だったが、今回の研究には数千人が参加している。"
-              },
-              {
-                "t": "p",
-                "x": "ミュンヘン大学のKosmas Kepesidisらのチームは、Health for Hungary–Hungary for Health研究に参加したハンガリーの成人4704人の血液試料を、約18カ月にわたる5回の連続した来院で分析した。各試料について27項目の標準的な血液検査を行い、赤外吸収スペクトルを記録した。個人性指数は赤外周波数全体で平均0.549、27項目の臨床検査では0.466だった。"
+                "x": "Wenshuo Qin氏(ワシントン大学、University of Washington)とLeyla Isik氏(ジョンズ・ホプキンス大学、Johns Hopkins University)は、3D姿勢情報が人間の社会的判断を説明し、多くの視覚ディープニューラルネットワーク(DNNs)にはほぼ欠けているという仮説を立てた。"
               },
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-                "cap": "生体分子のシグネチャー。ヒト血液の赤外スペクトルには、乳酸など多数の生体分子からの信号が含まれる。"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+                "cap": "短い動画クリップから抽出した3D身体関節を、350を超える視覚DNNsの埋め込みと比較する。"
               },
               {
                 "t": "p",
-                "x": "機械学習と情報理論を用い、各人の最初の4回の来院で訓練し5回目で検証したところ、集団が数百人を超えると赤外プロファイルが標準的な血液検査を上回った。4500人では臨床検査の精度が64%、赤外指紋法が約73%で、両者を組み合わせると精度は90%を超えた。チームは現在、初期段階の疾患マーカーに目を向けている。"
+                "x": "姿勢・深度推定パイプラインを用いて、短い動画クリップから3D身体関節の位置を抽出した。身体関節は、350を超える視覚DNNsの大半よりも人間の社会的判断をよく予測した。人物の3D位置と向きを記述するコンパクトな特徴セットはその性能のほぼすべてを捉えたが、2D版ではそうならなかった。"
+              },
+              {
+                "t": "p",
+                "x": "これらの最小限の3D特徴は、DNNsが人間の判断とどれだけ整合するかも予測し、その性能を大きく向上させた。統制された合成動画を用いた行動実験は、これらの特徴が人間の社会的判断を形作ることの因果的証拠を示した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "血液红外光谱\n如同个人指纹",
-          "body": "机器学习用四次就诊数据训练后，凭血浆红外光谱在第五次就诊时识别出个人。",
-          "mini_headline": "血液光谱可作身份标识",
+          "headline": "简单的3D姿态特征\n解释社会感知",
+          "body": "紧凑的3D身体姿态特征预测人类社会场景判断的表现，优于350多个视觉网络中的大多数。",
+          "mini_headline": "3D姿态解释社会感知",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-                "cap": "不含细胞。血浆（黄色）是全血经离心去除血细胞后剩下的部分。"
-              },
-              {
                 "t": "p",
-                "x": "研究人员证明，血浆的红外光谱所含信息足以从众多人中识别出某一个体。此前的研究受试者不足50人，而这项新研究的参与者达数千人。"
-              },
-              {
-                "t": "p",
-                "x": "慕尼黑大学的Kosmas Kepesidis及其团队分析了来自Health for Hungary–Hungary for Health研究的4704名匈牙利成年人的血液样本，这些样本采集自约18个月内的五次连续就诊。每份样本都进行了27项标准血液检测，并记录了红外吸收光谱。个体性指数在各红外频率上平均为0.549，而27项临床检测为0.466。"
+                "x": "Wenshuo Qin(华盛顿大学，University of Washington)和Leyla Isik(约翰斯·霍普金斯大学，Johns Hopkins University)提出假设：3D姿态信息能解释人类的社会判断，而大多数视觉深度神经网络(DNNs)基本缺乏这类信息。"
               },
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-                "cap": "生物分子特征。人体血液的红外光谱包含来自大量生物分子（如乳酸）的信号。"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+                "cap": "从短视频片段中提取的3D身体关节，与350多个视觉DNNs的嵌入进行比较。"
               },
               {
                 "t": "p",
-                "x": "借助机器学习和信息论，用一个人前四次就诊的数据训练、以第五次就诊数据测试，当群体规模超过几百人时，红外图谱的表现优于标准血液检测。在4500人中，临床检测的准确率为64%，红外指纹识别接近73%，两者结合后准确率超过90%。该团队目前正转向早期疾病标志物的研究。"
+                "x": "他们利用姿态与深度估计流程，从短视频片段中提取3D身体关节位置。这些身体关节对人类社会判断的预测优于350多个视觉DNNs中的大多数。一组描述人物3D位置和朝向的紧凑特征几乎涵盖了全部性能，而对应的2D特征则做不到。"
+              },
+              {
+                "t": "p",
+                "x": "这些极简的3D特征还能预测DNNs与人类判断的契合程度，并显著提升其性能。一项使用受控合成视频的行为实验提供了因果证据，表明这些特征塑造了人类的社会判断。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Espectros infrarrojos de sangre\nactúan como huella personal",
-          "body": "Con aprendizaje automático entrenado en cuatro visitas, el infrarrojo del plasma identificó a personas en la quinta.",
-          "mini_headline": "El espectro sanguíneo como identificador",
+          "headline": "Rasgos simples de pose 3D\nexplican la percepción social",
+          "body": "Rasgos compactos de pose 3D predijeron los juicios sociales humanos mejor que la mayoría de 350+ redes de visión.",
+          "mini_headline": "La pose 3D explica la percepción social",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-                "cap": "Sin células. El plasma sanguíneo (amarillo) es lo que queda cuando se eliminan las células de la sangre completa mediante centrifugación."
-              },
-              {
                 "t": "p",
-                "x": "Los investigadores han demostrado que el espectro infrarrojo del plasma sanguíneo contiene información suficiente para identificar a un solo individuo entre muchos. Los estudios anteriores incluían menos de 50 sujetos; el nuevo trabajo abarca miles de participantes."
-              },
-              {
-                "t": "p",
-                "x": "Kosmas Kepesidis, de la Universidad de Múnich, y su equipo analizaron muestras de sangre de 4704 adultos húngaros en cinco visitas consecutivas a lo largo de unos 18 meses, procedentes del estudio Health for Hungary–Hungary for Health. Cada muestra se sometió a 27 análisis de sangre estándar y se registró su espectro de absorción infrarroja. El índice de individualidad promedió 0.549 en las frecuencias infrarrojas frente a 0.466 en las 27 pruebas clínicas."
+                "x": "Wenshuo Qin (University of Washington) y Leyla Isik (Johns Hopkins University) plantearon la hipótesis de que la información de pose 3D explica los juicios sociales humanos y está en gran medida ausente de la mayoría de las redes neuronales profundas de visión (DNNs)."
               },
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-                "cap": "Firma biomolecular. Los espectros infrarrojos de la sangre humana contienen señales de un gran número de biomoléculas, como el ácido láctico."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+                "cap": "Las articulaciones corporales 3D extraídas de videoclips cortos se comparan con las representaciones (embeddings) de más de 350 DNNs de visión."
               },
               {
                 "t": "p",
-                "x": "Con aprendizaje automático y teoría de la información, entrenando con las cuatro primeras visitas de cada persona y evaluando con la quinta, los perfiles infrarrojos superaron a los análisis de sangre estándar cuando el grupo pasó de unos pocos cientos de personas. Para 4500 personas, las pruebas clínicas alcanzaron un 64% de precisión, la huella infrarroja casi un 73%, y la combinación de ambas elevó la precisión por encima del 90%. El equipo se orienta ahora hacia marcadores de enfermedades en fase temprana."
+                "x": "Con un sistema de estimación de pose y profundidad, extrajeron las posiciones 3D de las articulaciones corporales a partir de videoclips cortos. Las articulaciones predijeron los juicios sociales humanos mejor que la mayoría de más de 350 DNNs de visión. Un conjunto compacto de rasgos que describe la posición y la orientación 3D de las personas captó casi todo ese rendimiento, mientras que su equivalente 2D no lo hizo."
+              },
+              {
+                "t": "p",
+                "x": "Estos rasgos 3D mínimos también predijeron en qué medida las DNNs se alineaban con los juicios humanos y mejoraron de forma significativa su rendimiento. Un experimento conductual con videos sintéticos controlados aportó evidencia causal de que estos rasgos moldean los juicios sociales humanos."
               }
             ]
           }
@@ -1221,129 +1021,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "적외선 혈액 스펙트럼은\n개인의 지문과 같다",
-          "body": "4회 방문으로 배운 머신러닝은 혈장 적외선 스펙트럼으로 5회차에 개인을 식별했다.",
-          "mini_headline": "신분증이 된 혈액 스펙트럼",
+          "headline": "단순한 3D 자세 특징이\n사회적 지각 설명한다",
+          "body": "간결한 3D 자세 특징이 350개 이상 신경망 대다수보다 사회적 판단을 잘 맞혔다.",
+          "mini_headline": "3D 자세가 사회적 지각을 설명한다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-                "cap": "세포 없음. 혈장(노란색)은 전혈에서 원심분리로 혈구를 제거하고 남은 성분이다."
-              },
-              {
                 "t": "p",
-                "x": "연구진이 혈장의 적외선 스펙트럼에 많은 사람 가운데 한 개인을 식별할 만큼의 정보가 담겨 있음을 보여줬다. 이전 연구는 참가자가 50명 미만이었지만, 이번 연구에는 수천 명이 참여했다."
-              },
-              {
-                "t": "p",
-                "x": "뮌헨 대학교의 Kosmas Kepesidis 연구팀은 Health for Hungary–Hungary for Health 연구에 참여한 헝가리 성인 4704명의 혈액 시료를 약 18개월 동안 다섯 차례 연속 방문에 걸쳐 분석했다. 각 시료에는 27가지 표준 혈액 검사를 하고 적외선 흡수 스펙트럼을 기록했다. 개인성 지수는 적외선 주파수 전반에서 평균 0.549였고, 27가지 임상 검사에서는 0.466이었다."
+                "x": "Wenshuo Qin(워싱턴대, University of Washington)과 Leyla Isik(존스홉킨스대, Johns Hopkins University)은 3D 자세 정보가 인간의 사회적 판단을 설명하며, 대부분의 비전 심층신경망(DNNs)에는 이 정보가 거의 없다는 가설을 세웠다."
               },
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-                "cap": "생체분자 신호. 사람 혈액의 적외선 스펙트럼에는 젖산 등 수많은 생체분자의 신호가 담겨 있다."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+                "cap": "짧은 동영상에서 추출한 3D 신체 관절을 350개가 넘는 비전 DNNs의 임베딩과 비교한다."
               },
               {
                 "t": "p",
-                "x": "머신러닝과 정보 이론을 활용해 한 사람의 첫 네 차례 방문으로 학습하고 다섯 번째 방문으로 시험한 결과, 집단 규모가 수백 명을 넘어서자 적외선 프로필이 표준 혈액 검사보다 뛰어났다. 4500명 기준으로 임상 검사의 정확도는 64%, 적외선 지문은 약 73%였고, 둘을 결합하자 정확도가 90%를 넘었다. 연구팀은 이제 초기 단계 질병 표지자로 눈을 돌리고 있다."
+                "x": "연구진은 자세·깊이 추정 파이프라인으로 짧은 동영상에서 3D 신체 관절 위치를 추출했다. 신체 관절은 350개가 넘는 비전 DNNs 대부분보다 인간의 사회적 판단을 잘 예측했다. 사람의 3D 위치와 방향을 기술하는 간결한 특징 세트는 그 성능을 거의 전부 담아냈지만, 2D 버전은 그러지 못했다."
+              },
+              {
+                "t": "p",
+                "x": "이 최소한의 3D 특징은 DNNs가 인간 판단과 얼마나 잘 맞는지도 예측했고, DNNs의 성능을 크게 끌어올렸다. 통제된 합성 동영상을 쓴 행동 실험은 이 특징이 인간의 사회적 판단을 형성한다는 인과적 증거를 제시했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "血液の赤外スペクトルは\n個人の指紋になる",
-          "body": "4回分の来院データで訓練した機械学習が、血漿の赤外スペクトルで5回目に個人を特定した。",
-          "mini_headline": "血液スペクトルをIDに",
+          "headline": "簡素な3D姿勢特徴が\n社会的知覚を説明する",
+          "body": "簡潔な3D姿勢特徴が、350超の視覚ネットワークの大半より社会的場面の判断をよく予測した。",
+          "mini_headline": "3D姿勢が社会的知覚を説明",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-                "cap": "細胞を含まない。血漿（黄色）は、全血から遠心分離で血球を取り除いた後に残る成分である。"
-              },
-              {
                 "t": "p",
-                "x": "研究者らは、血漿の赤外スペクトルに、多数の中から一人の個人を特定できるだけの情報が含まれることを示した。従来の研究の被験者は50人未満だったが、今回の研究には数千人が参加している。"
-              },
-              {
-                "t": "p",
-                "x": "ミュンヘン大学のKosmas Kepesidisらのチームは、Health for Hungary–Hungary for Health研究に参加したハンガリーの成人4704人の血液試料を、約18カ月にわたる5回の連続した来院で分析した。各試料について27項目の標準的な血液検査を行い、赤外吸収スペクトルを記録した。個人性指数は赤外周波数全体で平均0.549、27項目の臨床検査では0.466だった。"
+                "x": "Wenshuo Qin氏(ワシントン大学、University of Washington)とLeyla Isik氏(ジョンズ・ホプキンス大学、Johns Hopkins University)は、3D姿勢情報が人間の社会的判断を説明し、多くの視覚ディープニューラルネットワーク(DNNs)にはほぼ欠けているという仮説を立てた。"
               },
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-                "cap": "生体分子のシグネチャー。ヒト血液の赤外スペクトルには、乳酸など多数の生体分子からの信号が含まれる。"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+                "cap": "短い動画クリップから抽出した3D身体関節を、350を超える視覚DNNsの埋め込みと比較する。"
               },
               {
                 "t": "p",
-                "x": "機械学習と情報理論を用い、各人の最初の4回の来院で訓練し5回目で検証したところ、集団が数百人を超えると赤外プロファイルが標準的な血液検査を上回った。4500人では臨床検査の精度が64%、赤外指紋法が約73%で、両者を組み合わせると精度は90%を超えた。チームは現在、初期段階の疾患マーカーに目を向けている。"
+                "x": "姿勢・深度推定パイプラインを用いて、短い動画クリップから3D身体関節の位置を抽出した。身体関節は、350を超える視覚DNNsの大半よりも人間の社会的判断をよく予測した。人物の3D位置と向きを記述するコンパクトな特徴セットはその性能のほぼすべてを捉えたが、2D版ではそうならなかった。"
+              },
+              {
+                "t": "p",
+                "x": "これらの最小限の3D特徴は、DNNsが人間の判断とどれだけ整合するかも予測し、その性能を大きく向上させた。統制された合成動画を用いた行動実験は、これらの特徴が人間の社会的判断を形作ることの因果的証拠を示した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "血液红外光谱\n如同个人指纹",
-          "body": "机器学习用四次就诊数据训练后，凭血浆红外光谱在第五次就诊时识别出个人。",
-          "mini_headline": "血液光谱可作身份标识",
+          "headline": "简单的3D姿态特征\n解释社会感知",
+          "body": "紧凑的3D身体姿态特征预测人类社会场景判断的表现，优于350多个视觉网络中的大多数。",
+          "mini_headline": "3D姿态解释社会感知",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-                "cap": "不含细胞。血浆（黄色）是全血经离心去除血细胞后剩下的部分。"
-              },
-              {
                 "t": "p",
-                "x": "研究人员证明，血浆的红外光谱所含信息足以从众多人中识别出某一个体。此前的研究受试者不足50人，而这项新研究的参与者达数千人。"
-              },
-              {
-                "t": "p",
-                "x": "慕尼黑大学的Kosmas Kepesidis及其团队分析了来自Health for Hungary–Hungary for Health研究的4704名匈牙利成年人的血液样本，这些样本采集自约18个月内的五次连续就诊。每份样本都进行了27项标准血液检测，并记录了红外吸收光谱。个体性指数在各红外频率上平均为0.549，而27项临床检测为0.466。"
+                "x": "Wenshuo Qin(华盛顿大学，University of Washington)和Leyla Isik(约翰斯·霍普金斯大学，Johns Hopkins University)提出假设：3D姿态信息能解释人类的社会判断，而大多数视觉深度神经网络(DNNs)基本缺乏这类信息。"
               },
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-                "cap": "生物分子特征。人体血液的红外光谱包含来自大量生物分子（如乳酸）的信号。"
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+                "cap": "从短视频片段中提取的3D身体关节，与350多个视觉DNNs的嵌入进行比较。"
               },
               {
                 "t": "p",
-                "x": "借助机器学习和信息论，用一个人前四次就诊的数据训练、以第五次就诊数据测试，当群体规模超过几百人时，红外图谱的表现优于标准血液检测。在4500人中，临床检测的准确率为64%，红外指纹识别接近73%，两者结合后准确率超过90%。该团队目前正转向早期疾病标志物的研究。"
+                "x": "他们利用姿态与深度估计流程，从短视频片段中提取3D身体关节位置。这些身体关节对人类社会判断的预测优于350多个视觉DNNs中的大多数。一组描述人物3D位置和朝向的紧凑特征几乎涵盖了全部性能，而对应的2D特征则做不到。"
+              },
+              {
+                "t": "p",
+                "x": "这些极简的3D特征还能预测DNNs与人类判断的契合程度，并显著提升其性能。一项使用受控合成视频的行为实验提供了因果证据，表明这些特征塑造了人类的社会判断。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Espectros infrarrojos de sangre\nactúan como huella personal",
-          "body": "Con aprendizaje automático entrenado en cuatro visitas, el infrarrojo del plasma identificó a personas en la quinta.",
-          "mini_headline": "El espectro sanguíneo como identificador",
+          "headline": "Rasgos simples de pose 3D\nexplican la percepción social",
+          "body": "Rasgos compactos de pose 3D predijeron los juicios sociales humanos mejor que la mayoría de 350+ redes de visión.",
+          "mini_headline": "La pose 3D explica la percepción social",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://physics.aps.org/assets/d6ded90d-dad5-4bcf-8f3f-64699a03259c/e168_1.png",
-                "cap": "Sin células. El plasma sanguíneo (amarillo) es lo que queda cuando se eliminan las células de la sangre completa mediante centrifugación."
-              },
-              {
                 "t": "p",
-                "x": "Los investigadores han demostrado que el espectro infrarrojo del plasma sanguíneo contiene información suficiente para identificar a un solo individuo entre muchos. Los estudios anteriores incluían menos de 50 sujetos; el nuevo trabajo abarca miles de participantes."
-              },
-              {
-                "t": "p",
-                "x": "Kosmas Kepesidis, de la Universidad de Múnich, y su equipo analizaron muestras de sangre de 4704 adultos húngaros en cinco visitas consecutivas a lo largo de unos 18 meses, procedentes del estudio Health for Hungary–Hungary for Health. Cada muestra se sometió a 27 análisis de sangre estándar y se registró su espectro de absorción infrarroja. El índice de individualidad promedió 0.549 en las frecuencias infrarrojas frente a 0.466 en las 27 pruebas clínicas."
+                "x": "Wenshuo Qin (University of Washington) y Leyla Isik (Johns Hopkins University) plantearon la hipótesis de que la información de pose 3D explica los juicios sociales humanos y está en gran medida ausente de la mayoría de las redes neuronales profundas de visión (DNNs)."
               },
               {
                 "t": "img",
-                "src": "https://physics.aps.org/assets/7b3a070b-e697-47bb-b8ba-7c4cc7c86b2d/e168_2.png",
-                "cap": "Firma biomolecular. Los espectros infrarrojos de la sangre humana contienen señales de un gran número de biomoléculas, como el ácido láctico."
+                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+                "cap": "Las articulaciones corporales 3D extraídas de videoclips cortos se comparan con las representaciones (embeddings) de más de 350 DNNs de visión."
               },
               {
                 "t": "p",
-                "x": "Con aprendizaje automático y teoría de la información, entrenando con las cuatro primeras visitas de cada persona y evaluando con la quinta, los perfiles infrarrojos superaron a los análisis de sangre estándar cuando el grupo pasó de unos pocos cientos de personas. Para 4500 personas, las pruebas clínicas alcanzaron un 64% de precisión, la huella infrarroja casi un 73%, y la combinación de ambas elevó la precisión por encima del 90%. El equipo se orienta ahora hacia marcadores de enfermedades en fase temprana."
+                "x": "Con un sistema de estimación de pose y profundidad, extrajeron las posiciones 3D de las articulaciones corporales a partir de videoclips cortos. Las articulaciones predijeron los juicios sociales humanos mejor que la mayoría de más de 350 DNNs de visión. Un conjunto compacto de rasgos que describe la posición y la orientación 3D de las personas captó casi todo ese rendimiento, mientras que su equivalente 2D no lo hizo."
+              },
+              {
+                "t": "p",
+                "x": "Estos rasgos 3D mínimos también predijeron en qué medida las DNNs se alineaban con los juicios humanos y mejoraron de forma significativa su rendimiento. Un experimento conductual con videos sintéticos controlados aportó evidencia causal de que estos rasgos moldean los juicios sociales humanos."
               }
             ]
           }
@@ -1351,171 +1131,171 @@
       }
     },
     {
-      "id": "vib-kuleuven-nonalcoholic-ai",
+      "id": "rheed-vision-epitaxy-sciadv",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI로 무알코올 음료가\n진짜 술맛에 가까워진다",
-      "body": "맥주 174종을 분석한 머신러닝이 무알코올 맥주·진에 술맛을 되살릴 배합을 찾았다.",
-      "mini_headline": "무알코올 맛을 살리는 AI",
+      "headline": "컴퓨터 비전이 실시간으로\n박막 성장을 조종한다",
+      "body": "실시간 전자 회절을 읽는 폐루프가 27회 만에 단일상 산화물 레시피에 수렴했다.",
+      "mini_headline": "비전이 박막 성장을 조종한다",
       "tool": "Science",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html",
+      "source": "Science Advances",
+      "url": "https://www.science.org/doi/10.1126/sciadv.aeh2935",
       "accent": "#ff5a4d",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "p",
+            "x": "메릴랜드대(University of Maryland), 도쿄대(University of Tokyo), NIST 연구진이 펄스 레이저 증착(PLD)으로 준안정 기능성 산화물의 단일상 에피택셜 박막을 만들고자 다차원 합성 변수 공간을 실시간 폐루프로 자율 탐색하는 방법을 선보였다."
+          },
+          {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-            "cap": "출처: Unsplash/CC0 Public Domain"
+            "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+            "cap": "PLD로 한 기판의 구역마다 박막을 차례로 올리고, 현장(in situ) RHEED와 컴퓨터 비전 알고리즘으로 성장을 지켜보며 분석한다."
           },
           {
             "t": "p",
-            "x": "VIB와 KU Leuven의 Kevin Verstrepen 교수 연구팀이 AI로 무알코올 음료의 맛을 진짜 술에 더 가깝게 만드는 화합물을 찾아냈다. 제1저자는 Michiel Schreurs다. 연구는 Nature Communications에 실렸다."
+            "x": "Cascade Mask R-CNN 파이프라인이 RHEED 전자 회절 이미지를 프레임마다 분석해 회절 점과 줄무늬를 잡아내고, 그 결과를 성장 레시피의 베이즈 최적화로 넘긴다. 육방정 TbFeO3에 적용한 이 워크플로는 초기 데이터 다섯 개와 증착 네 번만으로 쓸 만한 대리 모델을 만들었고, 27회 반복 끝에 1.33 Pa, 831°C, 10 Hz로 수렴했다."
           },
           {
             "t": "p",
-            "x": "연구진은 12개 스타일에 걸친 시판 맥주 174종(무알코올 맥주 38종 포함)을 분석했다. 맥주마다 화학 지표 224개를 측정했고 훈련된 시음가들이 80가지가 넘는 풍미 요소를 평가했다. 머신러닝은 글리세롤과 덱스트린을 바디감·입안 촉감과 연결했다. 피페린과 니코틴산은 에탄올 특유의 따뜻한 감각을 일부 되살리는 데 도움이 될 수 있다. 다이메틸설파이드는 낮은 농도에서 알코올 느낌을 더했다."
-          },
-          {
-            "t": "p",
-            "x": "\"AI 모델이 알코올을 대신할 마법 같은 단일 물질을 가리킨 것은 아니다\"라고 Schreurs는 말한다. 단일 화합물보다 배합이 잘 들었고, 시음가들이 무알코올 음료를 알코올 음료로 착각하는 일도 있었다. 무알코올 진 토닉용 배합은 알코올 느낌과 따뜻함을 높였고 전반적인 선호도도 끌어올렸다. 음료마다 맞는 배합이 따로 필요하다. 목표는 취기가 아니라 감각적 단서를 재현하는 것이다."
+            "x": "성장 한 번에는 5분에서 20분이 걸렸다. 저자들은 이 워크플로를 다른 에피택셜 박막 플랫폼에도 적용할 수 있고, 자율 주행형 원자 수준 재료 설계와 자율 반도체 제조로 가는 길이 열릴 수 있다고 본다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI helps alcohol-free drinks\ntaste more like the real thing",
-          "body": "Machine learning on 174 beers found compound blends that made alcohol-free beer and gin taste more alcoholic.",
-          "mini_headline": "AI for alcohol-free taste",
+          "headline": "Computer vision steers\nthin-film growth in real time",
+          "body": "A closed-loop system that reads electron diffraction in real time converged on a phase-pure oxide recipe in 27 runs.",
+          "mini_headline": "Vision steers thin-film growth",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "University of Maryland, University of Tokyo and NIST researchers demonstrate real-time closed-loop autonomous navigation of a multidimensional synthesis parameter space for fabricating phase-pure epitaxial films of a metastable functional oxide using pulsed laser deposition (PLD)."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-                "cap": "Credit: Unsplash/CC0 Public Domain"
+                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+                "cap": "Multiple films are deposited sequentially by PLD on separated areas of a single substrate; in situ RHEED and computer vision algorithms monitor and analyze the growth."
               },
               {
                 "t": "p",
-                "x": "A team led by Professor Kevin Verstrepen at VIB and KU Leuven used AI to find compounds that make alcohol-free drinks taste more like the real thing. The study, first-authored by Michiel Schreurs, is published in Nature Communications."
+                "x": "A Cascade Mask R-CNN pipeline analyzes RHEED electron-diffraction images frame by frame, detecting diffraction spots and streaks, and feeds Bayesian optimization of the growth recipe. Focusing on hexagonal TbFeO3, the workflow built a good surrogate model with just four depositions beyond its five initial points and converged at 1.33 Pa, 831°C and 10 Hz after 27 iterations."
               },
               {
                 "t": "p",
-                "x": "The researchers analyzed 174 commercial beers across 12 styles, including 38 alcohol-free beers, measuring 224 chemical parameters per beer while trained tasters evaluated more than 80 flavor aspects. Machine learning linked glycerol and dextrin to body and mouthfeel; piperine and nicotinic acid may help recreate part of ethanol's warming sensation, and dimethyl sulfide contributed to the alcoholic impression at low concentrations."
-              },
-              {
-                "t": "p",
-                "x": "\"The AI models did not point to one magic replacement for alcohol,\" says Schreurs. Blends worked better than single compounds, and tasters sometimes confused alcohol-free drinks with alcoholic ones. A blend for alcohol-free gin and tonic increased alcoholic impression and warmth and improved overall appreciation. Each beverage needs its own formulation; the goal is to recreate sensory cues, not intoxication."
+                "x": "Each growth iteration took 5 to 20 min. The authors say the workflow can be extended to other epitaxial thin-film platforms, opening the door to self-driving atomic-level materials design and autonomous semiconductor manufacturing."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI로 무알코올 음료가\n진짜 술맛에 가까워진다",
-          "body": "맥주 174종을 분석한 머신러닝이 무알코올 맥주·진에 술맛을 되살릴 배합을 찾았다.",
-          "mini_headline": "무알코올 맛을 살리는 AI",
+          "headline": "컴퓨터 비전이 실시간으로\n박막 성장을 조종한다",
+          "body": "실시간 전자 회절을 읽는 폐루프가 27회 만에 단일상 산화물 레시피에 수렴했다.",
+          "mini_headline": "비전이 박막 성장을 조종한다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "메릴랜드대(University of Maryland), 도쿄대(University of Tokyo), NIST 연구진이 펄스 레이저 증착(PLD)으로 준안정 기능성 산화물의 단일상 에피택셜 박막을 만들고자 다차원 합성 변수 공간을 실시간 폐루프로 자율 탐색하는 방법을 선보였다."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-                "cap": "출처: Unsplash/CC0 Public Domain"
+                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+                "cap": "PLD로 한 기판의 구역마다 박막을 차례로 올리고, 현장(in situ) RHEED와 컴퓨터 비전 알고리즘으로 성장을 지켜보며 분석한다."
               },
               {
                 "t": "p",
-                "x": "VIB와 KU Leuven의 Kevin Verstrepen 교수 연구팀이 AI로 무알코올 음료의 맛을 진짜 술에 더 가깝게 만드는 화합물을 찾아냈다. 제1저자는 Michiel Schreurs다. 연구는 Nature Communications에 실렸다."
+                "x": "Cascade Mask R-CNN 파이프라인이 RHEED 전자 회절 이미지를 프레임마다 분석해 회절 점과 줄무늬를 잡아내고, 그 결과를 성장 레시피의 베이즈 최적화로 넘긴다. 육방정 TbFeO3에 적용한 이 워크플로는 초기 데이터 다섯 개와 증착 네 번만으로 쓸 만한 대리 모델을 만들었고, 27회 반복 끝에 1.33 Pa, 831°C, 10 Hz로 수렴했다."
               },
               {
                 "t": "p",
-                "x": "연구진은 12개 스타일에 걸친 시판 맥주 174종(무알코올 맥주 38종 포함)을 분석했다. 맥주마다 화학 지표 224개를 측정했고 훈련된 시음가들이 80가지가 넘는 풍미 요소를 평가했다. 머신러닝은 글리세롤과 덱스트린을 바디감·입안 촉감과 연결했다. 피페린과 니코틴산은 에탄올 특유의 따뜻한 감각을 일부 되살리는 데 도움이 될 수 있다. 다이메틸설파이드는 낮은 농도에서 알코올 느낌을 더했다."
-              },
-              {
-                "t": "p",
-                "x": "\"AI 모델이 알코올을 대신할 마법 같은 단일 물질을 가리킨 것은 아니다\"라고 Schreurs는 말한다. 단일 화합물보다 배합이 잘 들었고, 시음가들이 무알코올 음료를 알코올 음료로 착각하는 일도 있었다. 무알코올 진 토닉용 배합은 알코올 느낌과 따뜻함을 높였고 전반적인 선호도도 끌어올렸다. 음료마다 맞는 배합이 따로 필요하다. 목표는 취기가 아니라 감각적 단서를 재현하는 것이다."
+                "x": "성장 한 번에는 5분에서 20분이 걸렸다. 저자들은 이 워크플로를 다른 에피택셜 박막 플랫폼에도 적용할 수 있고, 자율 주행형 원자 수준 재료 설계와 자율 반도체 제조로 가는 길이 열릴 수 있다고 본다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIでノンアル飲料が\n本物の味に近づく",
-          "body": "ビール174種を学んだ機械学習が、ノンアルのビールやジンを酒らしくする配合を見つけた。",
-          "mini_headline": "ノンアルの味をAIで",
+          "headline": "コンピュータビジョンが\n薄膜成長を実時間で制御",
+          "body": "電子回折をリアルタイムで読む閉ループ系が、27回で単一相の酸化物レシピに収束した。",
+          "mini_headline": "ビジョンが薄膜成長を制御",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "メリーランド大学(University of Maryland)、東京大学(University of Tokyo)、NISTの研究者らは、パルスレーザー堆積(PLD)で準安定な機能性酸化物の単相エピタキシャル膜を作製するため、多次元の合成パラメータ空間をリアルタイムの閉ループで自律探索する手法を実証した。"
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-                "cap": "提供：Unsplash/CC0 Public Domain"
+                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+                "cap": "単一基板上の分離した領域にPLDで複数の膜を順に堆積し、その場(in situ)RHEEDとコンピュータビジョンのアルゴリズムで成長を監視・解析する。"
               },
               {
                 "t": "p",
-                "x": "VIBとKU LeuvenのKevin Verstrepen教授率いるチームは、AIを使ってノンアルコール飲料を本物の味に近づける化合物を見つけた。Michiel Schreursが筆頭著者を務めたこの研究は、Nature Communicationsに掲載された。"
+                "x": "Cascade Mask R-CNNのパイプラインがRHEED電子回折像をフレームごとに解析して回折スポットとストリークを検出し、成長レシピのベイズ最適化に入力する。六方晶TbFeO3を対象に、このワークフローは初期の五点に加えてわずか四回の堆積で良好な代理モデルを構築し、27回の反復後に1.33 Pa、831°C、10 Hzで収束した。"
               },
               {
                 "t": "p",
-                "x": "研究者らは、ノンアルコールビール38種を含む12スタイルの市販ビール174種を分析し、ビールごとに224の化学的指標を測定した。訓練を受けたテイスターは80以上の風味の側面を評価した。機械学習は、グリセロールとデキストリンをボディ感や口当たりと結びつけた。ピペリンとニコチン酸はエタノール特有の温かい感覚の一部を再現するのに役立つ可能性があり、ジメチルスルフィドは低濃度でアルコール感に寄与した。"
-              },
-              {
-                "t": "p",
-                "x": "「AIモデルは、アルコールの魔法のような代替物を一つ示したわけではない」とSchreursは言う。単一の化合物より配合のほうが効果的で、テイスターはノンアルコール飲料をアルコール飲料と取り違えることもあった。ノンアルコールのジントニック向けの配合は、アルコール感と温かさを高め、全体的な評価も向上させた。飲料ごとに独自の配合が必要であり、目指すのは酔いではなく感覚的な手がかりの再現である。"
+                "x": "成長一回あたり5分から20分を要した。著者らは、このワークフローを他のエピタキシャル薄膜プラットフォームにも拡張でき、自律駆動型の原子レベル材料設計と自律的な半導体製造への道を開くとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI让无醇饮品\n喝起来更像真酒",
-          "body": "机器学习分析174款啤酒，找到让无醇啤酒和金酒更具酒感的化合物组合。",
-          "mini_headline": "AI改善无醇饮品口味",
+          "headline": "计算机视觉实时\n引导薄膜生长",
+          "body": "一套实时读取电子衍射的闭环系统，用27次运行便收敛到单相氧化物配方。",
+          "mini_headline": "视觉引导薄膜生长",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "马里兰大学(University of Maryland)、东京大学(University of Tokyo)和NIST的研究人员展示了一种实时闭环方法，可自主探索多维合成参数空间，用脉冲激光沉积(PLD)制备亚稳态功能氧化物的单相外延薄膜。"
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-                "cap": "图片来源：Unsplash/CC0 Public Domain"
+                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+                "cap": "利用PLD在同一基底的不同区域依次沉积多层薄膜；原位(in situ)RHEED与计算机视觉算法对生长过程进行监测和分析。"
               },
               {
                 "t": "p",
-                "x": "由VIB和KU Leuven的Kevin Verstrepen教授领导的团队利用AI，找到了能让无醇饮品喝起来更像真酒的化合物。该研究的第一作者为Michiel Schreurs，论文发表于Nature Communications。"
+                "x": "Cascade Mask R-CNN流程逐帧分析RHEED电子衍射图像，检测衍射斑点和条纹，并将结果输入生长配方的贝叶斯优化。以六方TbFeO3为对象，该流程在五个初始数据点之外仅用四次沉积就建立了良好的代理模型，并在27次迭代后收敛于1.33 Pa、831°C和10 Hz。"
               },
               {
                 "t": "p",
-                "x": "研究人员分析了涵盖12种风格的174款市售啤酒，其中包括38款无醇啤酒，每款测量224项化学参数，同时由训练有素的品鉴员评估80多个风味维度。机器学习将甘油和糊精与酒体和口感联系起来；胡椒碱和烟酸可能有助于重现乙醇的部分温热感，而二甲基硫醚在低浓度下增强了酒精感。"
-              },
-              {
-                "t": "p",
-                "x": "“AI模型并没有指向某种能替代酒精的神奇物质，”Schreurs说。混合配方比单一化合物效果更好，品鉴员有时会把无醇饮品误认为含酒精饮品。一款用于无醇金汤力的配方提升了酒精感和温热感，并提高了整体喜爱度。每种饮品都需要各自的配方；目标是重现感官线索，而不是让人喝醉。"
+                "x": "每次生长迭代耗时5至20分钟。作者表示，该流程可推广到其他外延薄膜平台，为自动驾驶式的原子级材料设计和自主半导体制造打开大门。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La IA hace que las bebidas sin\nalcohol sepan más a las reales",
-          "body": "El aprendizaje automático con 174 cervezas halló mezclas que dan sabor más alcohólico a cerveza y gin sin alcohol.",
-          "mini_headline": "IA para el sabor sin alcohol",
+          "headline": "La visión por computadora guía\ncapas finas en tiempo real",
+          "body": "Un lazo cerrado que lee la difracción de electrones en tiempo real halló una receta de óxido monofásico en 27 ciclos.",
+          "mini_headline": "La visión guía el crecimiento de películas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Investigadores de la University of Maryland, la University of Tokyo y el NIST demuestran la navegación autónoma en lazo cerrado y en tiempo real de un espacio multidimensional de parámetros de síntesis para fabricar películas epitaxiales monofásicas de un óxido funcional metaestable mediante depósito por láser pulsado (PLD)."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-                "cap": "Crédito: Unsplash/CC0 Public Domain"
+                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+                "cap": "Se depositan varias películas de forma secuencial por PLD en zonas separadas de un mismo sustrato; RHEED in situ y algoritmos de visión por computadora monitorean y analizan el crecimiento."
               },
               {
                 "t": "p",
-                "x": "Un equipo dirigido por el profesor Kevin Verstrepen, de VIB y KU Leuven, utilizó IA para encontrar compuestos que hacen que las bebidas sin alcohol sepan más a las reales. El estudio, cuyo primer autor es Michiel Schreurs, se publica en Nature Communications."
+                "x": "Un sistema Cascade Mask R-CNN analiza fotograma a fotograma las imágenes de difracción de electrones RHEED, detecta manchas y rayas de difracción y alimenta la optimización bayesiana de la receta de crecimiento. Centrado en el TbFeO3 hexagonal, el flujo de trabajo construyó un buen modelo sustituto con solo cuatro depósitos además de sus cinco puntos iniciales y convergió en 1.33 Pa, 831°C y 10 Hz tras 27 iteraciones."
               },
               {
                 "t": "p",
-                "x": "Los investigadores analizaron 174 cervezas comerciales de 12 estilos, entre ellas 38 cervezas sin alcohol, y midieron 224 parámetros químicos por cerveza mientras catadores entrenados evaluaban más de 80 aspectos del sabor. El aprendizaje automático vinculó el glicerol y la dextrina con el cuerpo y la sensación en boca; la piperina y el ácido nicotínico podrían ayudar a recrear parte de la sensación de calor del etanol, y el sulfuro de dimetilo contribuyó a la impresión alcohólica en concentraciones bajas."
-              },
-              {
-                "t": "p",
-                "x": "\"Los modelos de IA no señalaron un único sustituto mágico del alcohol\", afirma Schreurs. Las mezclas funcionaron mejor que los compuestos aislados, y los catadores a veces confundieron bebidas sin alcohol con bebidas alcohólicas. Una mezcla para gin tonic sin alcohol aumentó la impresión alcohólica y la sensación de calor y mejoró la valoración general. Cada bebida necesita su propia formulación; el objetivo es recrear señales sensoriales, no la intoxicación."
+                "x": "Cada iteración de crecimiento tomó de 5 a 20 min. Los autores afirman que el flujo de trabajo puede extenderse a otras plataformas de películas delgadas epitaxiales, lo que abre la puerta al diseño autónomo de materiales a escala atómica y a la fabricación autónoma de semiconductores."
               }
             ]
           }
@@ -1523,109 +1303,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI로 무알코올 음료가\n진짜 술맛에 가까워진다",
-          "body": "맥주 174종을 분석한 머신러닝이 무알코올 맥주·진의 술맛을 살릴 배합을 찾았다.",
-          "mini_headline": "무알코올 맛을 살리는 AI",
+          "headline": "컴퓨터 비전이 실시간으로\n박막 성장을 조종한다",
+          "body": "실시간 전자 회절을 읽는 폐루프가 27회 만에 단일상 산화물 레시피에 수렴했다.",
+          "mini_headline": "비전이 박막 성장을 조종한다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "메릴랜드대(University of Maryland), 도쿄대(University of Tokyo), NIST 연구진이 펄스 레이저 증착(PLD)으로 준안정 기능성 산화물의 단일상 에피택셜 박막을 만들기 위해, 다차원 합성 변수 공간을 실시간 폐루프로 자율 탐색하는 방법을 시연했다."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-                "cap": "출처: Unsplash/CC0 Public Domain"
+                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+                "cap": "단일 기판의 분리된 영역에 PLD로 여러 박막을 차례로 증착하고, 현장(in situ) RHEED와 컴퓨터 비전 알고리즘으로 성장을 모니터링·분석한다."
               },
               {
                 "t": "p",
-                "x": "VIB와 KU Leuven의 Kevin Verstrepen 교수가 이끄는 연구팀이 AI를 활용해 무알코올 음료를 진짜 술 맛에 더 가깝게 만드는 화합물을 찾아냈다. Michiel Schreurs가 제1저자인 이 연구는 Nature Communications에 실렸다."
+                "x": "Cascade Mask R-CNN 파이프라인이 RHEED 전자 회절 이미지를 프레임 단위로 분석해 회절 점과 줄무늬를 검출하고, 그 결과를 성장 레시피의 베이즈 최적화에 넘긴다. 육방정 TbFeO3를 대상으로 한 이 워크플로는 초기 데이터 다섯 개에 더해 단 네 번의 증착만으로 쓸 만한 대리 모델을 만들었고, 27회 반복 뒤 1.33 Pa, 831°C, 10 Hz에서 수렴했다."
               },
               {
                 "t": "p",
-                "x": "연구진은 12개 스타일에 걸친 시판 맥주 174종(무알코올 맥주 38종 포함)을 분석했다. 맥주마다 화학적 지표 224개를 측정했고, 훈련된 시음가들이 80가지가 넘는 풍미 요소를 평가했다. 머신러닝은 글리세롤과 덱스트린을 바디감·입안 촉감과 연결했다. 피페린과 니코틴산은 에탄올 특유의 따뜻한 감각을 일부 재현하는 데 도움이 될 수 있으며, 다이메틸설파이드는 낮은 농도에서 알코올 느낌을 더했다."
-              },
-              {
-                "t": "p",
-                "x": "\"AI 모델이 알코올을 대신할 마법 같은 단일 물질을 가리킨 것은 아니다\"라고 Schreurs는 말한다. 단일 화합물보다 배합이 효과가 좋았고, 시음가들은 때때로 무알코올 음료를 알코올 음료로 착각했다. 무알코올 진 토닉용 배합은 알코올 느낌과 따뜻함을 높이고 전반적인 선호도를 끌어올렸다. 음료마다 고유한 배합이 필요하며, 목표는 취기가 아니라 감각적 단서를 재현하는 것이다."
+                "x": "성장 한 번에 5분에서 20분이 걸렸다. 저자들은 이 워크플로를 다른 에피택셜 박막 플랫폼으로 확장할 수 있으며, 자율 주행형 원자 수준 재료 설계와 자율 반도체 제조의 길을 열 수 있다고 말한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIでノンアル飲料が\n本物の味に近づく",
-          "body": "ビール174種を学んだ機械学習が、ノンアルのビールやジンを酒らしくする配合を見つけた。",
-          "mini_headline": "ノンアルの味をAIで",
+          "headline": "コンピュータビジョンが\n薄膜成長を実時間で制御",
+          "body": "電子回折をリアルタイムで読む閉ループ系が、27回で単一相の酸化物レシピに収束した。",
+          "mini_headline": "ビジョンが薄膜成長を制御",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "メリーランド大学(University of Maryland)、東京大学(University of Tokyo)、NISTの研究者らは、パルスレーザー堆積(PLD)で準安定な機能性酸化物の単相エピタキシャル膜を作製するため、多次元の合成パラメータ空間をリアルタイムの閉ループで自律探索する手法を実証した。"
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-                "cap": "提供：Unsplash/CC0 Public Domain"
+                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+                "cap": "単一基板上の分離した領域にPLDで複数の膜を順に堆積し、その場(in situ)RHEEDとコンピュータビジョンのアルゴリズムで成長を監視・解析する。"
               },
               {
                 "t": "p",
-                "x": "VIBとKU LeuvenのKevin Verstrepen教授率いるチームは、AIを使ってノンアルコール飲料を本物の味に近づける化合物を見つけた。Michiel Schreursが筆頭著者を務めたこの研究は、Nature Communicationsに掲載された。"
+                "x": "Cascade Mask R-CNNのパイプラインがRHEED電子回折像をフレームごとに解析して回折スポットとストリークを検出し、成長レシピのベイズ最適化に入力する。六方晶TbFeO3を対象に、このワークフローは初期の五点に加えてわずか四回の堆積で良好な代理モデルを構築し、27回の反復後に1.33 Pa、831°C、10 Hzで収束した。"
               },
               {
                 "t": "p",
-                "x": "研究者らは、ノンアルコールビール38種を含む12スタイルの市販ビール174種を分析し、ビールごとに224の化学的指標を測定した。訓練を受けたテイスターは80以上の風味の側面を評価した。機械学習は、グリセロールとデキストリンをボディ感や口当たりと結びつけた。ピペリンとニコチン酸はエタノール特有の温かい感覚の一部を再現するのに役立つ可能性があり、ジメチルスルフィドは低濃度でアルコール感に寄与した。"
-              },
-              {
-                "t": "p",
-                "x": "「AIモデルは、アルコールの魔法のような代替物を一つ示したわけではない」とSchreursは言う。単一の化合物より配合のほうが効果的で、テイスターはノンアルコール飲料をアルコール飲料と取り違えることもあった。ノンアルコールのジントニック向けの配合は、アルコール感と温かさを高め、全体的な評価も向上させた。飲料ごとに独自の配合が必要であり、目指すのは酔いではなく感覚的な手がかりの再現である。"
+                "x": "成長一回あたり5分から20分を要した。著者らは、このワークフローを他のエピタキシャル薄膜プラットフォームにも拡張でき、自律駆動型の原子レベル材料設計と自律的な半導体製造への道を開くとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI让无醇饮品\n喝起来更像真酒",
-          "body": "机器学习分析174款啤酒，找到让无醇啤酒和金酒更具酒感的化合物组合。",
-          "mini_headline": "AI改善无醇饮品口味",
+          "headline": "计算机视觉实时\n引导薄膜生长",
+          "body": "一套实时读取电子衍射的闭环系统，用27次运行便收敛到单相氧化物配方。",
+          "mini_headline": "视觉引导薄膜生长",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "马里兰大学(University of Maryland)、东京大学(University of Tokyo)和NIST的研究人员展示了一种实时闭环方法，可自主探索多维合成参数空间，用脉冲激光沉积(PLD)制备亚稳态功能氧化物的单相外延薄膜。"
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-                "cap": "图片来源：Unsplash/CC0 Public Domain"
+                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+                "cap": "利用PLD在同一基底的不同区域依次沉积多层薄膜；原位(in situ)RHEED与计算机视觉算法对生长过程进行监测和分析。"
               },
               {
                 "t": "p",
-                "x": "由VIB和KU Leuven的Kevin Verstrepen教授领导的团队利用AI，找到了能让无醇饮品喝起来更像真酒的化合物。该研究的第一作者为Michiel Schreurs，论文发表于Nature Communications。"
+                "x": "Cascade Mask R-CNN流程逐帧分析RHEED电子衍射图像，检测衍射斑点和条纹，并将结果输入生长配方的贝叶斯优化。以六方TbFeO3为对象，该流程在五个初始数据点之外仅用四次沉积就建立了良好的代理模型，并在27次迭代后收敛于1.33 Pa、831°C和10 Hz。"
               },
               {
                 "t": "p",
-                "x": "研究人员分析了涵盖12种风格的174款市售啤酒，其中包括38款无醇啤酒，每款测量224项化学参数，同时由训练有素的品鉴员评估80多个风味维度。机器学习将甘油和糊精与酒体和口感联系起来；胡椒碱和烟酸可能有助于重现乙醇的部分温热感，而二甲基硫醚在低浓度下增强了酒精感。"
-              },
-              {
-                "t": "p",
-                "x": "“AI模型并没有指向某种能替代酒精的神奇物质，”Schreurs说。混合配方比单一化合物效果更好，品鉴员有时会把无醇饮品误认为含酒精饮品。一款用于无醇金汤力的配方提升了酒精感和温热感，并提高了整体喜爱度。每种饮品都需要各自的配方；目标是重现感官线索，而不是让人喝醉。"
+                "x": "每次生长迭代耗时5至20分钟。作者表示，该流程可推广到其他外延薄膜平台，为自动驾驶式的原子级材料设计和自主半导体制造打开大门。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La IA hace que las bebidas sin\nalcohol sepan más a las reales",
-          "body": "El aprendizaje automático con 174 cervezas halló mezclas que dan sabor más alcohólico a cerveza y gin sin alcohol.",
-          "mini_headline": "IA para el sabor sin alcohol",
+          "headline": "La visión por computadora guía\ncapas finas en tiempo real",
+          "body": "Un lazo cerrado que lee la difracción de electrones en tiempo real halló una receta de óxido monofásico en 27 ciclos.",
+          "mini_headline": "La visión guía el crecimiento de películas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "p",
+                "x": "Investigadores de la University of Maryland, la University of Tokyo y el NIST demuestran la navegación autónoma en lazo cerrado y en tiempo real de un espacio multidimensional de parámetros de síntesis para fabricar películas epitaxiales monofásicas de un óxido funcional metaestable mediante depósito por láser pulsado (PLD)."
+              },
+              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-                "cap": "Crédito: Unsplash/CC0 Public Domain"
+                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+                "cap": "Se depositan varias películas de forma secuencial por PLD en zonas separadas de un mismo sustrato; RHEED in situ y algoritmos de visión por computadora monitorean y analizan el crecimiento."
               },
               {
                 "t": "p",
-                "x": "Un equipo dirigido por el profesor Kevin Verstrepen, de VIB y KU Leuven, utilizó IA para encontrar compuestos que hacen que las bebidas sin alcohol sepan más a las reales. El estudio, cuyo primer autor es Michiel Schreurs, se publica en Nature Communications."
+                "x": "Un sistema Cascade Mask R-CNN analiza fotograma a fotograma las imágenes de difracción de electrones RHEED, detecta manchas y rayas de difracción y alimenta la optimización bayesiana de la receta de crecimiento. Centrado en el TbFeO3 hexagonal, el flujo de trabajo construyó un buen modelo sustituto con solo cuatro depósitos además de sus cinco puntos iniciales y convergió en 1.33 Pa, 831°C y 10 Hz tras 27 iteraciones."
               },
               {
                 "t": "p",
-                "x": "Los investigadores analizaron 174 cervezas comerciales de 12 estilos, entre ellas 38 cervezas sin alcohol, y midieron 224 parámetros químicos por cerveza mientras catadores entrenados evaluaban más de 80 aspectos del sabor. El aprendizaje automático vinculó el glicerol y la dextrina con el cuerpo y la sensación en boca; la piperina y el ácido nicotínico podrían ayudar a recrear parte de la sensación de calor del etanol, y el sulfuro de dimetilo contribuyó a la impresión alcohólica en concentraciones bajas."
-              },
-              {
-                "t": "p",
-                "x": "\"Los modelos de IA no señalaron un único sustituto mágico del alcohol\", afirma Schreurs. Las mezclas funcionaron mejor que los compuestos aislados, y los catadores a veces confundieron bebidas sin alcohol con bebidas alcohólicas. Una mezcla para gin tonic sin alcohol aumentó la impresión alcohólica y la sensación de calor y mejoró la valoración general. Cada bebida necesita su propia formulación; el objetivo es recrear señales sensoriales, no la intoxicación."
+                "x": "Cada iteración de crecimiento tomó de 5 a 20 min. Los autores afirman que el flujo de trabajo puede extenderse a otras plataformas de películas delgadas epitaxiales, lo que abre la puerta al diseño autónomo de materiales a escala atómica y a la fabricación autónoma de semiconductores."
               }
             ]
           }

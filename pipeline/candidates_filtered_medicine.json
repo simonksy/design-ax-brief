@@ -1,24 +1,8 @@
 {
   "section": "medicine",
-  "now_iso": "2026-12-06T22:00:41Z",
+  "now_iso": "2026-12-07T22:01:42Z",
   "window_hours": 336,
   "items": [
-    {
-      "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
-      "url": "https://www.nature.com/articles/s41467-026-79748-3",
-      "source": "Nature Communications",
-      "category": "medicine",
-      "published_iso": "2026-12-05T00:00:00Z",
-      "excerpt": "A pathology foundation-model system (BCaCAD) was validated across international centres for multi-task breast cancer histopathological diagnosis; the authors report improved diagnostic performance and fewer misdiagnoses when pathologists used it.",
-      "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-79748-3/MediaObjects/41467_2026_79748_Fig1_HTML.png",
-      "history_match": {
-        "score": 0.166,
-        "date": "2026-11-08",
-        "url": "https://breast-cancer-research.biomedcentral.com/articles/10.1186/s13058-026-02413-6",
-        "title": "Commercial multimodal large language models show systematic model-specific errors in breast cancer pathology reporting: a paired concordance study",
-        "band": "related"
-      }
-    },
     {
       "title": "In-theatre deployment of a multi-task computer vision artificial intelligence system: a design and integration pilot study",
       "url": "https://www.nature.com/articles/s44484-026-00037-z",
@@ -28,51 +12,10 @@
       "excerpt": "A prospective pilot integrated a real-time multi-task surgical computer-vision AI platform into operating-theatre infrastructure during 20 consecutive procedures, characterising technical deployability before clinician-facing evaluation.",
       "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs44484-026-00037-z/MediaObjects/44484_2026_37_Fig1_HTML.png",
       "history_match": {
-        "score": 0.242,
+        "score": 0.25,
         "date": "2026-11-27",
         "url": "https://jamanetwork.com/journals/jamasurgery/fullarticle/10.1001/jamasurg.2026.5500",
         "title": "Validation of Computer Vision in the Operating Room for Ambient Documentation",
-        "band": "related"
-      }
-    },
-    {
-      "title": "RSNA: CT-based AI models could help predict PSC",
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16580151/rsna-ctbased-ai-models-could-help-predict-psc",
-      "source": "AuntMinnie",
-      "category": "medicine",
-      "published_iso": "2026-12-04T21:50:31Z",
-      "excerpt": "Mayo Clinic researchers presented deep learning models that predict primary sclerosing cholangitis complications from routine CT scans with up to 99% accuracy, aiming at individualized monitoring for this rare liver disease.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.212,
-        "date": "2026-12-06",
-        "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-        "title": "Could AI be used to predict pregnancy complications?",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Here's how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "source": "MIT Technology Review",
-      "category": "medicine",
-      "published_iso": "2026-12-04T10:00:00Z",
-      "excerpt": "Pfizer says AI is already affecting every part of the drug development process; MIT Technology Review looks at how AI is spreading through the drug industry from the inside.",
-      "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600"
-    },
-    {
-      "title": "Hospital use of generative AI explodes, data show",
-      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
-      "source": "STAT",
-      "category": "medicine",
-      "published_iso": "2026-12-03T16:25:47Z",
-      "excerpt": "New data show rapid growth in hospital use of generative AI; the STAT Health Tech edition also covers FDA regulation of AI in radiology and a ChatGPT health privacy update.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2022/10/AP835596045905-1024x576.jpg",
-      "history_match": {
-        "score": 0.202,
-        "date": "2026-12-02",
-        "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
-        "title": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
         "band": "related"
       }
     },
@@ -85,7 +28,7 @@
       "excerpt": "At an FDA workshop on autonomous and remotely operated surgical robots, CDRH director Michelle Tarver said the agency must keep pace as such systems could bring surgical expertise to rural and underserved communities.",
       "og_image": "https://imgproxy.divecdn.com/hvTfyP6mnIWqLyl6d-mb3H0qJ25VNL70A2lPi4hrPzo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UYXJ2ZXJfbmV4dXMyNl8xLTEwMjR4NjQ3XzAwMi5qcGc=.webp",
       "history_match": {
-        "score": 0.226,
+        "score": 0.23,
         "date": "2026-11-11",
         "url": "https://www.medtechdive.com/news/fda-seeks-input-on-telesurgery-autonomous-robotics/874124/",
         "title": "FDA seeks input on telesurgery, autonomous robotics",
@@ -93,143 +36,113 @@
       }
     },
     {
-      "title": "Artificial intelligence-enhanced peripheral blood analysis enables rapid detection of acute promyelocytic leukemia",
-      "url": "https://www.nature.com/articles/s41698-026-01766-7",
-      "source": "npj Precision Oncology",
+      "title": "States are writing their own playbook as federal health AI rules remain murky",
+      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+      "source": "Healthcare Dive",
       "category": "medicine",
-      "published_iso": "2026-11-30T14:56:34Z",
-      "excerpt": "MD Anderson team built MDA-LeukoLens, an AI-enhanced peripheral blood smear platform that flags abnormal promyelocytes to speed acute promyelocytic leukemia diagnosis; trained on 113,236 annotated single-cell images, validated on 317 cases from six institutions and a simulated clinical deployment cohort of 34 newly diagnosed APL patients.",
+      "published_iso": "2026-12-07T08:45:45-05:00",
+      "excerpt": "With federal oversight unsettled, states are setting their own rules on health AI, from chatbot disclosure requirements to ambient scribes and AI use in utilization review, leaving providers and vendors facing a patchwork of obligations.",
+      "og_image": "https://imgproxy.divecdn.com/8LRNjVp7pJo5yhr9MtNjjDQSkES-KtLbTkgDJFbd5Rg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+      "history_match": {
+        "score": 0.159,
+        "date": "2026-11-13",
+        "url": "https://www.statnews.com/2026/11/03/fda-cms-collaborate-with-states-on-ai-heath-tech/",
+        "title": "FDA, CMS look to collaborate with states on health AI",
+        "band": "related"
+      }
+    },
+    {
+      "title": "AI-guided screening algorithms to identify undiagnosed Hepatitis C in emergency department/inpatient and outpatient settings",
+      "url": "https://www.nature.com/articles/s41746-026-03512-6",
+      "source": "npj Digital Medicine",
+      "category": "medicine",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "excerpt": "Researchers developed and validated machine-learning algorithms on EHR data to flag patients likely to have undiagnosed hepatitis C infection in emergency department, inpatient and outpatient settings, aiming to target HCV testing more efficiently.",
       "og_image": null
     },
     {
-      "title": "Multi-center validation of a machine learning powered FIB-6 index for ruling out advanced fibrosis in autoimmune hepatitis",
-      "url": "https://www.nature.com/articles/s41598-026-60883-2",
-      "source": "Scientific Reports",
-      "category": "medicine",
-      "published_iso": "2026-12-06T00:00:00Z",
-      "excerpt": "Fibrosis-6 (FIB-6), a non-invasive diagnostic index derived from routine laboratory parameters and developed using machine learning with a random forests algorithm for predicting the stage of hepatic fibrosis. FIB-6 has been validated in patients with chronic liver disease related to hepatitis C, hepatitis B and metabolic dysfunction-associated fatty liver disease. This study a",
-      "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-026-60883-2/MediaObjects/41598_2026_60883_Fig1_Fig1_HTML.png"
-    },
-    {
-      "title": "Screening performance of AI-enhanced clinical and radiographic models for CMR-detected left ventricular enlargement",
-      "url": "https://www.nature.com/articles/s41598-026-83000-9",
-      "source": "Scientific Reports",
-      "category": "medicine",
-      "published_iso": "2026-12-06T00:00:00Z",
-      "excerpt": "This study aimed to evaluate the diagnostic performance of machine learning models of screening for left ventricular enlargement on chest radiographs, using quantitative cardiac magnetic resonance (CMR)-derived measurements, as the reference standard. We included a cohort of 254 patients with established cardiovascular diseases, of whom 155 (61%) had CMR-detected left ventricul",
-      "og_image": null,
-      "history_match": {
-        "score": 0.232,
-        "date": "2026-11-08",
-        "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00065-8/fulltext",
-        "title": "Performance of artificial intelligence versus clinician left-ventricular segmentation of cardiac MRI for mortality prediction: a retrospective, multicentre, prognostic study",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Machine learning-based survival prediction model for 28-day mortality in intensive care unit patients with sepsis and heart failure: a multicenter interpretable study",
-      "url": "https://www.nature.com/articles/s41598-026-83415-4",
-      "source": "Scientific Reports",
-      "category": "medicine",
-      "published_iso": "2026-12-06T00:00:00Z",
-      "excerpt": "Patients with sepsis and concurrent heart failure (HF) are at extremely high risk of mortality. This study aimed to develop and validate an interpretable machine learning survival model for predicting 28-day mortality in this patient population. Data were obtained from three intensive care units (ICUs): MIMIC-IV, eICU-CRD, and Cangzhou Hospital of Integrated Traditional Chinese",
-      "og_image": null,
-      "history_match": {
-        "score": 0.154,
-        "date": "2026-11-27",
-        "url": "https://academic.oup.com/ehjdh/advance-article/doi/10.1093/ehjdh/ztag187/9115906",
-        "title": "Deep Learning Analysis of Korotkoff Sounds for Heart Failure Detection: A Prospective Multicentre Observational Study",
-        "band": "related"
-      }
-    },
-    {
-      "title": "From Registry to Bedside: development, validation and digital workflow translation of the GARY Score II for mortality prediction after TAVI",
-      "url": "https://www.nature.com/articles/s41746-026-03504-6",
+      "title": "Automated disease activity assessment in systemic lupus erythematosus using privacy-preserving large language models",
+      "url": "https://www.nature.com/articles/s41746-026-03486-5",
       "source": "npj Digital Medicine",
       "category": "medicine",
-      "published_iso": "2026-12-06T00:00:00Z",
-      "excerpt": "We derived and validated a predictive model for in-hospital mortality in transcatheter aortic valve implantation (TAVI) patients (GARY Score II) and translated it into a decision-support application prepared for routine workflow integration, supporting both manual data entry and patient-specific data retrieval from an internal TAVI database, with planned automated data provisio",
-      "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41746-026-03504-6/MediaObjects/41746_2026_3504_Fig1_Fig1_HTML.png"
-    },
-    {
-      "title": "People, records, and pipelines: rethinking clinical AI monitoring",
-      "url": "https://www.nature.com/articles/s41746-026-03550-0",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-12-06T00:00:00Z",
-      "excerpt": "Approaches to monitoring clinical AI have focused largely on model-level metrics. This Perspective argues that AI tool monitoring is fundamentally sociotechnical: it depends on the clinicians who use the tool and those who monitor it, the records that serve as its reference standard, and the local workflows that determine what the pipeline sees. We sketch directions across thes",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "excerpt": "A locally deployed, privacy-preserving LLM pipeline scores the SLEDAI-2K lupus disease activity index from clinical notes, automating a labor-intensive assessment rheumatologists use to manage systemic lupus erythematosus.",
       "og_image": null
     },
     {
-      "title": "Large language models for medical history-taking",
-      "url": "https://www.nature.com/articles/s41746-026-03626-x",
-      "source": "npj Digital Medicine",
+      "title": "I'm a former Harvard Medical School dean, and I'm cautiously optimistic about AI for training future doctors",
+      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/",
+      "source": "STAT",
       "category": "medicine",
-      "published_iso": "2026-12-02T00:00:00Z",
-      "excerpt": "News & Views on a single-centre prospective randomized controlled trial (Luo et al.) in which a specialized LLM agent conducted patient history-taking as effectively as ophthalmology residents, with trade-offs in interview time — rare real-world RCT evidence for LLMs in clinical care.",
-      "og_image": null,
+      "published_iso": "2026-12-07T09:30:00+00:00",
+      "excerpt": "Former Harvard Medical School dean Jeffrey Flier argues medical schools must rethink curricula and assessment as AI tools enter clinical training, while guarding the core reasoning skills future doctors need.",
+      "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1527600129-1024x576.jpeg"
+    },
+    {
+      "title": "New Research Shows that Younger Adults Lean on AI for Health Advice",
+      "url": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/",
+      "source": "MedCity News",
+      "category": "medicine",
+      "published_iso": "2026-12-07T21:43:41+00:00",
+      "excerpt": "A new survey finds younger adults are more likely to turn to AI chatbots or social media for health advice, and that adults of all ages struggle to know when and where to seek care — a gap health systems are being urged to address.",
+      "og_image": null
+    },
+    {
+      "title": "What Medical Coding Teaches Every Health System About AI Adoption",
+      "url": "https://medcitynews.com/2026/12/what-medical-coding-teaches-every-health-system-about-ai-adoption/",
+      "source": "MedCity News",
+      "category": "medicine",
+      "published_iso": "2026-12-07T14:51:00+00:00",
+      "excerpt": "Drawing on AI's rollout in medical coding, the piece lays out how health systems can bring staff along, retrain the next generation and verify that AI tools perform as intended as automation spreads across hospital departments.",
+      "og_image": null
+    },
+    {
+      "title": "Talkspace Launches Tee for Enterprise, the Clinician-Supervised AI Mental Health Guide for Organizations",
+      "url": "https://www.prnewswire.com/news-releases/talkspace-launches-tee-for-enterprise-the-clinician-supervised-ai-mental-health-guide-for-organizations-302958278.html",
+      "source": "PR Newswire",
+      "category": "medicine",
+      "published_iso": "2026-12-07T14:00:00Z",
+      "excerpt": "Talkspace, a UHS subsidiary, is extending Tee, its clinician-supervised AI mental health guide, to employers, health plans and specialty-care organizations, pairing AI support between sessions with licensed-therapist oversight and escalation.",
+      "og_image": "https://mmx.prnewswire.com/media/MS2026639/Talkspace-Logo.jpg?id=OA311",
       "history_match": {
-        "score": 0.15,
-        "date": "2026-12-06",
-        "url": "https://www.nature.com/articles/s43856-026-01997-6",
-        "title": "Improving clinical trial recruitment using clinical narratives and large language models",
+        "score": 0.185,
+        "date": "2026-11-24",
+        "url": "https://www.gov.uk/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
+        "title": "AI in Mental Health Airlock to support safe innovation",
         "band": "related"
       }
     },
     {
-      "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
-      "url": "https://www.nature.com/articles/s41551-026-01830-4",
-      "source": "Nature Biomedical Engineering",
+      "title": "Pharmacy Forecast Points to AI-Driven Shifts in Pharmacists' Roles & Training Needs",
+      "url": "https://www.prnewswire.com/news-releases/pharmacy-forecast-points-to-ai-driven-shifts-in-pharmacists-roles--training-needs-302958678.html",
+      "source": "PR Newswire",
       "category": "medicine",
-      "published_iso": "2026-12-01T00:00:00Z",
-      "excerpt": "A transformer-based model analyses a single night of sleep data to detect antidepressant exposure, enabling remote, daily monitoring of real-world antidepressant adherence without blood tests.",
-      "og_image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41551-026-01830-4/MediaObjects/41551_2026_1830_Fig1_Fig1_HTML.png",
-      "history_match": {
-        "score": 0.206,
-        "date": "2026-11-29",
-        "url": "https://www.nature.com/articles/s41440-026-02876-2",
-        "title": "Incentive-based digital hypertension management: a pilot randomized controlled trial comparing AI assistance and case manager support for 7-2-2 home blood pressure monitoring adherence",
-        "band": "related"
-      }
+      "published_iso": "2026-12-07T12:00:00Z",
+      "excerpt": "ASHP's annual Pharmacy Forecast says AI is streamlining routine pharmacy work while creating new roles, oversight duties and training needs for health-system pharmacists.",
+      "og_image": "https://mmx.prnewswire.com/media/MS1436457/ashp-logo-Logo.jpg?id=OA311"
+    },
+    {
+      "title": "Geninus to Present Research Findings on AI-Powered Drug Target Discovery Platform IntelliRVL at SABCS 2026",
+      "url": "https://www.businesswire.com/news/home/20261207670944/en/Geninus-to-Present-Research-Findings-on-AI-Powered-Drug-Target-Discovery-Platform-IntelliRVL-at-SABCS-2026",
+      "source": "Business Wire",
+      "category": "medicine",
+      "published_iso": "2026-12-07T12:30:00+00:00",
+      "excerpt": "Seoul-based Geninus will present at SABCS 2026 research from its spatial multi-omics AI target-discovery platform IntelliRVL, which mined trastuzumab deruxtecan (Enhertu) treatment data to identify breast cancer drug targets linked to clinical response.",
+      "og_image": "https://media.zenfs.com/en/business-wire.com/4ca07f97113495f2425c19ff58a0d7a3.jpg"
     }
   ],
   "dedup": {
-    "dropped": 4,
-    "kept": 14,
+    "dropped": 8,
+    "kept": 11,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 9,
+    "review": 4,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-07",
-      "title": "Artificial Intelligence Scribes and Same-Day Note Closure by Patient Language Preference and Interpreter Modality",
-      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.42403"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "FDA clears AI-powered intravascular ultrasound imaging platform",
-      "url": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/fda-clears-ai-powered-intravascular-ultrasound-imaging-platform"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Deep-learning model predicts mortality from CTA scans",
-      "url": "https://www.auntminnie.com/clinical-news/ct/article/16424554/deeplearning-model-predicts-mortality-from-cta-scans"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "A gait foundation model for prediction of multisystem health phenotypes from 3D skeletal motion",
-      "url": "https://www.nature.com/articles/s41591-026-04724-9"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Stroke recovery tracked with wearable device",
-      "url": "https://www.nih.gov/news-events/nih-research-matters/stroke-recovery-tracked-wearable-device"
-    },
     {
       "date": "2026-11-08",
       "title": "Commercial multimodal large language models show systematic model-specific errors in breast cancer pathology reporting: a paired concordance study",
@@ -954,6 +867,31 @@
       "date": "2026-12-06",
       "title": "AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC",
       "url": "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "RSNA: CT-based AI models could help predict PSC",
+      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16580151/rsna-ctbased-ai-models-could-help-predict-psc"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Artificial intelligence-enhanced peripheral blood analysis enables rapid detection of acute promyelocytic leukemia",
+      "url": "https://www.nature.com/articles/s41698-026-01766-7"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Large language models for medical history-taking",
+      "url": "https://www.nature.com/articles/s41746-026-03626-x"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Hospital use of generative AI explodes, data show",
+      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Here's how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
     }
   ]
 }

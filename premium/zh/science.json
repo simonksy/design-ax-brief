@@ -13413,6 +13413,119 @@
           "x": "其中一篇论文构造了一个无穷空间族，证明每个空间都可映射到标准4D球面，再利用Khovanov同调证明它们并非普通球面。Stanford的Ciprian Manolescu说，他对这些新想法感到“兴奋”。Nature获悉，Anthropic的数学家Levent Alpöge也得到了类似结果，但选择不在网上发布。"
         }
       ]
+    },
+    "science/aidsa-droplet-surface-tension": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "夏威夷大学马诺阿分校(University of Hawaiʻi at Mānoa)的研究人员开发了AI驱动的液滴形状分析工具(AI-driven drop shape analysis，AiDSA)，可直接从液滴照片估算液体的表面张力。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+          "cap": "UH Mānoa研究人员利用AI将液滴表面张力的测量速度提升100倍。Credit: Herbert Goetsch/Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "该模型以基于表面张力物理、由计算机生成的数十万个液滴形状进行训练。测试中，它以GPU批处理方式处理每张图像仅需0.24毫秒，比传统分析快100倍以上，结果也高度吻合。"
+        },
+        {
+          "t": "p",
+          "x": "Yi Zuo领导的团队表示，这一速度有望实现实时、自我调节的实验。Elliot Tseng等人的论文发表于Journal of Colloid and Interface Science(DOI: 10.1016/j.jcis.2026.142085)。"
+        }
+      ]
+    },
+    "science/chatgpt-tone-trust-nau": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "北亚利桑那大学(Northern Arizona University)研究人员Zhan Xu和Hao Guo研究了ChatGPT如何回应询问睡眠问题的人。参与者将自己的问题表述为焦虑、寻求实际解决办法，或两者兼有。"
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+          "cap": "Credit: SHVETS production（来自Pexels）"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT会相应调整情感语气：对苦恼的用户使用更多与焦虑相关的措辞，对寻求解决方案的用户使用更多积极、支持性的措辞。但这些语气变化并未稳定地改变参与者对聊天机器人情感理解、可信度、信任及再次使用意愿的评价。"
+        },
+        {
+          "t": "p",
+          "x": "作者区分了AI生成的支持性语言（“线索生成”，cue production）与用户判断是否反映这种语言（“评价性吸收”，evaluative uptake）。研究只使用了简短的两轮对话。Xu说：“听起来具有支持性，与赢得他人信任，未必是一回事。”论文发表于Information, Communication & Society。"
+        }
+      ]
+    },
+    "science/pose3d-social-scene-nmi": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Wenshuo Qin(华盛顿大学，University of Washington)和Leyla Isik(约翰斯·霍普金斯大学，Johns Hopkins University)提出假设：3D姿态信息能解释人类的社会判断，而大多数视觉深度神经网络(DNNs)基本缺乏这类信息。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+          "cap": "从短视频片段中提取的3D身体关节，与350多个视觉DNNs的嵌入进行比较。"
+        },
+        {
+          "t": "p",
+          "x": "他们利用姿态与深度估计流程，从短视频片段中提取3D身体关节位置。这些身体关节对人类社会判断的预测优于350多个视觉DNNs中的大多数。一组描述人物3D位置和朝向的紧凑特征几乎涵盖了全部性能，而对应的2D特征则做不到。"
+        },
+        {
+          "t": "p",
+          "x": "这些极简的3D特征还能预测DNNs与人类判断的契合程度，并显著提升其性能。一项使用受控合成视频的行为实验提供了因果证据，表明这些特征塑造了人类的社会判断。"
+        }
+      ]
+    },
+    "science/rheed-vision-epitaxy-sciadv": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "马里兰大学(University of Maryland)、东京大学(University of Tokyo)和NIST的研究人员展示了一种实时闭环方法，可自主探索多维合成参数空间，用脉冲激光沉积(PLD)制备亚稳态功能氧化物的单相外延薄膜。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
+          "cap": "利用PLD在同一基底的不同区域依次沉积多层薄膜；原位(in situ)RHEED与计算机视觉算法对生长过程进行监测和分析。"
+        },
+        {
+          "t": "p",
+          "x": "Cascade Mask R-CNN流程逐帧分析RHEED电子衍射图像，检测衍射斑点和条纹，并将结果输入生长配方的贝叶斯优化。以六方TbFeO3为对象，该流程在五个初始数据点之外仅用四次沉积就建立了良好的代理模型，并在27次迭代后收敛于1.33 Pa、831°C和10 Hz。"
+        },
+        {
+          "t": "p",
+          "x": "每次生长迭代耗时5至20分钟。作者表示，该流程可推广到其他外延薄膜平台，为自动驾驶式的原子级材料设计和自主半导体制造打开大门。"
+        }
+      ]
+    },
+    "science/atlas-qcd-instantons": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "在大型强子对撞机（LHC）工作的物理学家可能捕捉到了瞬子的首个迹象，这是约50年前预言的一种量子事件。瞬子不是粒子，而是强核力场中一次短暂的活动爆发。如果它在粒子碰撞中出现，应会留下独特的圆形粒子喷射。"
+        },
+        {
+          "t": "p",
+          "x": "“瞬子描述的是场如何通过量子隧穿穿越那道势垒，”ATLAS合作组成员、波恩大学的Matthias Schott说。这项研究于11月17日发布在arXiv上，尚未经过同行评审，分析了2015年记录的质子碰撞。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/cZ3TQRSVKGu6qGX6byQkM5.jpg",
+          "cap": "一个候选瞬子事件的可视化图像，由12条重建的带电粒子径迹组成。"
+        },
+        {
+          "t": "p",
+          "x": "“我们利用带电粒子留下的径迹和神经网络，帮助从普通碰撞中挑出这种模式，”Schott说。该神经网络以计算机模拟数据训练，依据径迹的五项特征为每次碰撞打分。团队统计到32,789次碰撞，比仅有普通碰撞时的估计多出约4,000次，超出达3.5西格玛，未达到宣布发现所需的5西格玛。"
+        },
+        {
+          "t": "p",
+          "x": "“这是QCD瞬子的迹象，但我们对解读仍保持谨慎，”Schott说。普通碰撞也可能产生非常相似的喷射；更多数据和更好的模型将检验超出的成因。"
+        }
+      ]
     }
   }
 }

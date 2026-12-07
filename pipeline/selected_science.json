@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "science",
   "items": [
     {
@@ -8,13 +8,13 @@
       "category": "science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "CERN physicists may have spotted bizarre 'quantum tunneling' events first predicted 50 years ago",
-      "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
-      "source": "Live Science",
-      "published_iso": "2026-12-04T18:14:36Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg",
-      "excerpt": "ATLAS reports the first experimental evidence for QCD instantons: an excess of collisions with evenly spread particle tracks. A neural network trained on simulations rated each collision on five track features to separate the pattern from ordinary collisions; independent confirmation still needed.",
-      "rationale": "Headline physics result (first evidence of QCD instantons, predicted 50 years ago) where a neural-network classifier is what pulled the signal out; fresh (12-04) and not in history."
+      "title": "Closed-loop optimization of ultra-fine FePt-BN-C granular media via automated data analysis and multi-objective active learning",
+      "url": "https://www.nature.com/articles/s41524-026-02416-z",
+      "source": "npj Computational Materials (Nature)",
+      "published_iso": "2026-12-03T10:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+      "excerpt": "NIMS (Japan) linked its RDE data platform with the NIMO active-learning software to search sputtering conditions for heat-assisted magnetic recording (HAMR) media; in two search cycles (~14 experiments out of ~480 combinations) it found FePt-BN-C films with ~5 nm grains and coercivity above 2 tesla, a route to >3 Tbit/in^2 hard drives.",
+      "rationale": "Measured, peer-reviewed result with concrete numbers (14 of ~480 experiments, ~5 nm grains, >2 T coercivity) and a tangible payoff (denser hard drives); AI active learning is the method."
     },
     {
       "rank": 2,
@@ -22,13 +22,13 @@
       "category": "science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Multi-large language model systems exhibit robust semantic collapse",
-      "url": "https://www.nature.com/articles/s42256-026-01345-2",
-      "source": "Nature Machine Intelligence",
-      "published_iso": "2026-12-01T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png",
-      "excerpt": "When multiple LLMs converse in a closed loop, their vocabulary grows while their range of meanings narrows; none of 13 tested interventions, from decoding tweaks to reinforcement learning, reliably reversed this semantic collapse.",
-      "rationale": "Peer-reviewed finding about multi-agent LLM systems with a striking negative result (13 interventions fail); relevant to anyone building agent pipelines, and different from the 12-02 groupthink and 12-05 emotion-geometry cards."
+      "title": "Researchers use AI to measure the surface tension of droplets 100 times faster than conventional methods",
+      "url": "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html",
+      "source": "Phys.org",
+      "published_iso": "2026-12-07T09:40:16-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+      "excerpt": "University of Hawaii at Manoa (Yi Zuo) built AiDSA, an AI model trained on hundreds of thousands of simulated droplet shapes that reads surface tension straight from a droplet photo, replacing iterative shape fitting; GPU-batched it takes 0.24 ms per image, >100x faster with closely matching results (Journal of Colloid and Interface Science).",
+      "rationale": "Fresh (12-07) physics/measurement-science result with a clear speedup (0.24 ms/image, >100x) that replaces a standard lab procedure."
     },
     {
       "rank": 3,
@@ -36,13 +36,13 @@
       "category": "science",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Reconstructing six centuries of snow shows Europe's snow season is shrinking",
-      "url": "https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html",
-      "source": "Phys.org",
-      "published_iso": "2026-12-03T00:00:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg",
-      "excerpt": "Eurac Research combined climate reanalysis with machine learning to rebuild European snow cover from 1421 to 2008, finding declines since the mid-1800s of up to 20% in winter and 30% in spring (Communications Earth & Environment).",
-      "rationale": "Earth/climate science with hard numbers (1421-2008, up to 20%/30% declines); ML reconstruction is the method; adds an earth-science slot."
+      "title": "Why your AI's 'bedside manner' might not matter as much as you think",
+      "url": "https://techxplore.com/news/2026-12-ai-bedside-manner.html",
+      "source": "Tech Xplore",
+      "published_iso": "2026-12-07T14:03:52-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+      "excerpt": "Northern Arizona University study (Information, Communication & Society): participants held live ChatGPT conversations about sleep problems framed as emotional, practical or mixed; ChatGPT mirrored the framing (more anxious language for distress), but those tone shifts did not predict trust, credibility ratings or willingness to reuse it.",
+      "rationale": "Human-subject experiment with a counterintuitive finding (tone mirroring does not drive trust); broad appeal and fresh (12-07)."
     },
     {
       "rank": 4,
@@ -50,13 +50,13 @@
       "category": "science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "title": "Blood Spectrum Captures New Information",
-      "url": "https://physics.aps.org/articles/v19/168",
-      "source": "Physics (APS)",
-      "published_iso": "2026-12-04T10:00:00Z",
-      "og_image": "https://physics.aps.org/assets/6cead248-fd81-4ab7-a46c-b5d248949c5d/e168_1_thumb.png",
-      "excerpt": "Infrared spectra of blood plasma from thousands of participants are stable enough to identify an individual; machine learning trained on four visits picked out people on the fifth, outperforming standard blood tests and suggesting the spectra carry new information.",
-      "rationale": "Biophysics measurement science (no specific disease or clinical deployment, so science not medicine): ML shows plasma IR spectra act as a personal fingerprint; primary APS outlet."
+      "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+      "url": "https://www.nature.com/articles/s42256-026-01347-0",
+      "source": "Nature Machine Intelligence",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+      "excerpt": "Qin et al. show a compact set of 3D body-pose features predicts human judgements of social interactions in video better than most of 350+ vision deep networks, improves DNN alignment with humans, and a behavioural experiment with synthetic videos gives causal evidence that 3D pose drives human social perception.",
+      "rationale": "Cognitive-science result comparing humans with 350+ vision networks plus a causal behavioural test; second nature.com card (cap 2)."
     },
     {
       "rank": 5,
@@ -64,43 +64,43 @@
       "category": "science",
       "accent": "#ff5a4d",
       "motif": "sphere",
-      "title": "Scientists use AI to make alcohol-free beer, wine and gin taste more like the real thing",
-      "url": "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html",
-      "source": "Phys.org",
-      "published_iso": "2026-12-01T00:00:00Z",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg",
-      "excerpt": "VIB and KU Leuven measured 224 chemical parameters in 174 beers with trained-panel ratings; machine learning linked compound combinations to perceived alcohol, and beverage-specific blends made alcohol-free beer and gin and tonic taste more alcoholic to tasters (Nature Communications).",
-      "rationale": "Chemistry/sensory-science result with broad appeal and a tested outcome (taster panels); ML is the discovery method. Second Phys.org card (cap 2)."
+      "title": "Autonomous epitaxial atomic-layer synthesis via real-time computer vision of electron diffraction",
+      "url": "https://www.science.org/doi/10.1126/sciadv.aeh2935",
+      "source": "Science Advances",
+      "published_iso": "2026-12-04T18:59:01Z",
+      "og_image": null,
+      "excerpt": "Real-time closed-loop autonomous navigation of a multidimensional pulsed-laser-deposition parameter space, steered by computer vision on RHEED electron-diffraction patterns, to grow phase-pure epitaxial films of a metastable functional oxide with far fewer growth iterations.",
+      "rationale": "Primary-source autonomous-lab result (computer vision steering thin-film growth in real time); adds a fifth outlet. No og_image (science.org bot-walled) — ax-media must source an image."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago": {
+      "https://www.nature.com/articles/s41524-026-02416-z": {
         "verdict": "new",
-        "nearest": "https://www.ucl.ac.uk/mathematical-physical-sciences/high-energy-physics/reconstruct-everything-ucls-pioneering-ai-model-could-redefine-particle-physics-reconstruction",
+        "nearest": "https://techxplore.com/news/2026-11-faster-discovery-rethink-ai-role.html",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s42256-026-01345-2": {
-        "verdict": "new",
-        "nearest": "https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html",
-        "new_action": ""
-      },
-      "https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html": {
+      "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://physics.aps.org/articles/v19/168": {
+      "https://techxplore.com/news/2026-12-ai-bedside-manner.html": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://arxiv.org/abs/2611.16667",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html": {
+      "https://www.nature.com/articles/s42256-026-01347-0": {
         "verdict": "new",
-        "nearest": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
+        "nearest": "https://www.psypost.org/human-brains-track-who-did-what-to-whom-in-ways-ai-language-models-dont-fmri-study-suggests/",
+        "new_action": ""
+      },
+      "https://www.science.org/doi/10.1126/sciadv.aeh2935": {
+        "verdict": "new",
+        "nearest": "https://www.nature.com/articles/s44460-026-00144-x",
         "new_action": ""
       }
     },
-    "note": "Checked against the 30-day history_digest. DROPPED as duplicate: #2 DeepMind 'Finding faster quantum algorithms with agents and formal verification' = same work as the 11-11 card (thequantuminsider 2026/11/10, Gemini agent teams + Lean proofs cutting quantum circuit costs, arXiv 2611.09822); also dropped on 12-06 for the same reason. SKIPPED per curator brief (safety classifier risk): #3 PEINT protein evolution, #9 CoEVFold protein-shape checker. Not picked (ranked lower, not duplicates): #4 NMI charge densities (related-band to 12-05 UVA quantum materials but a different study; lower appeal), #6 Science Advances autonomous epitaxy (no og_image, science.org gated), #11 APS learning theory, #12 ScienceDaily fuel-cell catalysts (no og_image), #13-#15 Quantum Computing Report vendor items (deprioritized, QCR carded 12-06), #16 C&EN Virtual Cell Challenge (related to 11-22 virtual-cell card), #17 Eos solar wind. Cross-section: no science candidate is named in the orchestrator's cross-section assignments; published_urls.json is too large to exact-grep with Read-only tools, so the orchestrator's post-curation archive scan should confirm the 5 URLs. Diversity: 4 outlets (Live Science, Nature Machine Intelligence, Phys.org x2, APS Physics); subtopics particle physics, AI cognition, climate, biophysics, chemistry."
+    "note": "Checked all 13 candidates against the 30-day history_digest; no candidate is a repeat of a published story, so nothing was dropped as a duplicate. SKIPPED per curator brief: #1 IPD RFDpoly/NA-MPNN (protein/nucleic-acid design trips the safety classifier); #8 CeMM DNA-CRAFT genetic switches (history_match 'related' to 11-12 AlphaGenome 2 and topically near the 12-04 genetic-switches card; computational-only, generic stock image; skipped to avoid classifier risk). Not picked (lower rank, not duplicates): #4 ViSNet-PIMA force field (deprioritized MLIP class), #7 CLARA (planned system, no result), #10 BabyLM (commentary), #11 Ai2 Vernier (deprioritized weather downscaling), #12 Hassabis MIT talk (opinion), #13 ScienceDaily fuel-cell catalysts (deprioritized, no image). #5 Science Advances epitaxy is a different study from the 12-03 nature.com 2D hetero-assembly robot card (different technique and material). Cross-section: no science candidate is named in the orchestrator's cross-section assignments; published_urls.json (5,578 lines) is too large to exact-grep with Read-only tools, so the orchestrator's post-curation archive scan should confirm the 5 URLs (especially the HAMR hard-drive paper vs gadgets and the ChatGPT trust study vs medicine). Diversity: 4 outlet domains (nature.com x2, phys.org, techxplore.com, science.org); subtopics materials, soft-matter physics, psychology, cognition, autonomous lab."
   }
 }

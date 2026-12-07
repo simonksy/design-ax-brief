@@ -14713,6 +14713,137 @@
           "x": "12月4日更新：Chamberlain 表示：“如果客户愿意帮助我们改进任何 AI 功能，可以选择加入，我们会将其数据用于该目的。客户可随时选择退出。”The Verge 指出，目前尚不清楚这与永久、不可撤销的许可如何自洽。"
         }
       ]
+    },
+    "gadgets/apple-watch-live-rewind-privacy": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
+          "cap": "Klim Musalimov / Unsplash"
+        },
+        {
+          "t": "p",
+          "x": "Apple今年早些时候推出新款智能手表时，发布了几项新的音频智能功能。其中最引人注目的两项是Live Rewind和Siri Recap。前者有点像记忆，可以回想前15秒说过的话；后者则会留意你周围发生的对话并记录下来。然而测试显示，这项功能捕捉到的内容比你预想的更多。"
+        },
+        {
+          "t": "p",
+          "x": "404 Media调查发现，Siri Recap录下了一家咖啡馆里记者根本没有参与的对话。此后，新罕布什尔州司法部表示正在审查Apple的新音频智能功能，伊利诺伊州总检察长办公室则鼓励受影响的消费者提出投诉。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Apple / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Apple表示，音频不会被录制或存储，Siri Recap只会生成简短的对话摘要。不过，Live Rewind会播放提示音并显示动画来提醒附近的人，而Siri Recap只在开始或停止收听时通知佩戴者。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
+          "cap": "Apple / Digital Trends"
+        },
+        {
+          "t": "p",
+          "x": "Amazon的Bee可穿戴设备也引发过类似担忧。隐私专家警告，这类始终在听的AI智能体可能暴露你的敏感隐私信息，而这些信息长期会被如何使用却很不清楚。"
+        }
+      ]
+    },
+    "gadgets/claude-tello-drone-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "软件开发者Oleksandr Gorpynich让Anthropic的Claude操控一架$100的Ryze Tello无人机，在没有平面图的情况下自主穿过门口并找到一幅图片。每次飞行都在不到两分钟内找到图片，每步约9秒，其中约60%的时间用于Claude思考。"
+        },
+        {
+          "t": "video",
+          "yt": "37oPKedHoZQ"
+        },
+        {
+          "t": "p",
+          "x": "这架无人机有一个前置摄像头和一个朝下的高度传感器，但没有避障传感器。开发者的Mac负责解码视频，并对最新画面运行Depth Anything V2；如果深度读数显示无人机最终会与某物相距不到0.35 m，防撞机制就会拒绝该动作。Claude从不直接发送指令，而是依靠工具调用。"
+        },
+        {
+          "t": "p",
+          "x": "每步所需的约9秒中，画面只需0.5秒，深度模型0.1秒，Claude决策5.6秒，实际执行动作2到3秒。Gorpynich写道，在实时飞行中，大多数无人机决策“必须在毫秒级延迟内做出”。"
+        },
+        {
+          "t": "p",
+          "x": "他的首要改进是速度：采用专门的服务商或模型，最终可能在Mac上本地运行，或在搭载Nvidia Jetson等硬件的更大型无人机上运行。他认为，最终目标是让自主无人机承担飓风过后搜救等危险工作。"
+        }
+      ]
+    },
+    "gadgets/olympus-pen-ep1-vibe-revive": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
+          "cap": "Olympus PEN E-P1早在2009年就已发布，但这台小巧的MFT相机仍有生命力！（图片来源：James Artaius）"
+        },
+        {
+          "t": "p",
+          "x": "一位Reddit用户详细介绍了自己用“氛围编程”让一台出了故障的Olympus PEN E-P1重新启动的经历。这篇由4/3 Rumors关注报道的Reddit帖子出自u/__ilia，他解释说，相机的IBIS出现故障，导致设备无法使用，而维修费用会超过相机本身的价值。"
+        },
+        {
+          "t": "p",
+          "x": "Olympus PEN E-P1于2009年发布。它不仅是该品牌PEN系列的首款数码机型，也是Olympus首款可换镜头的Micro Four Thirds相机。它采用一块规格平平的12.3-MP MFT传感器，却配备了传感器位移技术，这在今天仍被视为高端功能。"
+        },
+        {
+          "t": "p",
+          "x": "受另外两位改装者的启发，这位Reddit用户的解决办法是用氛围编程编写定制固件，关闭相机的IBIS。结果是相机虽然没有了机身防抖，却能正常工作：IS图标不再闪烁，照片更清晰，开机也更快。"
+        },
+        {
+          "t": "p",
+          "x": "围绕氛围编程的讨论往往集中在添加或升级功能上，而不是通过修复让旧设备焕发新生。毕竟，这是固件工作的重要部分：它不只是升级，也是修复问题。"
+        },
+        {
+          "t": "p",
+          "x": "一如既往，定制固件不受相机厂商支持，可能导致保修失效，甚至让设备变砖。就我个人而言，我绝不会给自己的任何相机刷入定制固件。但这台Olympus E-P1本来就无法正常工作，因此是一个低风险项目。这也引出一个问题：我们是否即将看到损坏的消费电子产品借助氛围编程重获新生？"
+        }
+      ]
+    },
+    "gadgets/tcl-32u8b-npu-monitor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
+          "cap": "这款31.5英寸显示器可在4K 160Hz 与1080p 320Hz 之间切换。"
+        },
+        {
+          "t": "p",
+          "x": "TCL在中国推出Thunderbird 32U8B，这是一款31.5英寸QD-Mini LED 电竞显示器，可在4K 160Hz 与1080p 320Hz 之间切换。预售价为¥3,329(约$499)，早期买家可享¥2,996(约$449)的首发价。"
+        },
+        {
+          "t": "p",
+          "x": "其Fast IPS 面板原生分辨率为3840 x 2160。一键即可切换到1080p模式，刷新率翻倍至320Hz ，适合竞技游戏。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/98abe7b1-5c24-4a33-bce1-0a33bda3f2a4.png",
+          "cap": "板载NPU在不增加PC的GPU或CPU负担的情况下，让1080p模式画面更清晰。"
+        },
+        {
+          "t": "p",
+          "x": "由于1080p在这种尺寸的屏幕上往往显得发虚，TCL加入了专用NPU，以硬件方式逐帧锐化，使画面更接近4K 的清晰度。该芯片独立完成放大处理，不会给PC的显卡或处理器增加负载。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/a06775dc-32dd-4492-9d6e-8639711ceac9.jpg",
+          "cap": "其QD-Mini LED 背光拥有1,196个分区，峰值亮度达1,200尼特，并通过DisplayHDR 1000 认证。"
+        },
+        {
+          "t": "p",
+          "x": "QD-Mini LED 背光拥有1,196个调光分区、1,200尼特峰值亮度和VESA DisplayHDR 1000 认证，覆盖98%的DCI-P3 色域。TCL标称灰阶响应时间为1ms ，支持FreeSync Premium ，并兼容G-Sync 。"
+        },
+        {
+          "t": "p",
+          "x": "接口包括两个HDMI 2.1、一个DisplayPort 1.4和支持90W 供电的USB-C，另有内置KVM 切换器和两个5W 扬声器。"
+        }
+      ]
     }
   }
 }

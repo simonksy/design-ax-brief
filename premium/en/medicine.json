@@ -7047,6 +7047,108 @@
           "x": "Presenter Mary Elizabeth Westerman, MD, noted that 35% to 40% of patients recur after BCG and no biomarkers are currently guideline recommended. The investigators said the findings support evaluating biomarker-driven treatment strategies in prospective trials."
         }
       ]
+    },
+    "medicine/state-health-ai-rules-patchwork": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
+          "cap": "Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Despite calls for greater controls around AI, the federal government continues to struggle with creating regulations for the technology. The limited oversight is forcing states to forge ahead with their own guardrails for AI use in healthcare, from chatbot disclosures to ambient scribes and mental health."
+        },
+        {
+          "t": "p",
+          "x": "In August, the FDA released a discussion paper on a risk-based approach to GenAI regulation, and the White House drafted an executive order last December asserting that overly restrictive state AI laws could be preempted. “What we're seeing in AI is that states are moving faster than the federal government is able to move,” said Ali Hartley, chief legal officer at SimplePractice."
+        },
+        {
+          "t": "p",
+          "x": "A California law says if AI is generating communications, healthcare practitioners must disclose that to patients unless a provider has already reviewed it. Illinois prohibits AI tools for therapy and therapeutic decision-making but permits administrative and supplemental use; Nevada’s AB 406 also bans AI posing as a mental health provider but defines administrative work differently."
+        },
+        {
+          "t": "p",
+          "x": "New York banned chatbots from speaking to users under 18 as a therapist, and a Washington law requires chatbots to tell users at the start and every three hours that they are not human — hourly for minors."
+        }
+      ]
+    },
+    "medicine/talkspace-tee-enterprise": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Talkspace, a subsidiary of Universal Health Services, announced Tee for Enterprise, its AI mental health guide, now built for employers, EAPs, government agencies, physician practices, and specific clinical populations."
+        },
+        {
+          "t": "p",
+          "x": "Tee launched in June 2026 as a purpose-built AI mental health guide for adults 18+. More than 50,000 people have signed up since launch. It uses real-time risk detection, and its supervising clinicians can step in to triage risk; it is designed to guide people toward licensed care, not to replace it."
+        },
+        {
+          "t": "p",
+          "x": "The enterprise version adds an independent SOC 2 Type 1 examination (Type 2 planned for 2027), single sign-on with Talkspace therapy and psychiatry, de-identified aggregate usage reporting, and 24/7 access to a live, licensed crisis clinician."
+        },
+        {
+          "t": "p",
+          "x": "“AI can expand access to mental health support, but it can't replace clinical judgment when someone's safety is at stake,” said Dr. Nikole Benders-Hadi, Chief Medical Officer of Talkspace. Tee+ for Military and Tee+ for Oncology add targeted training for service members and families, and for people living with cancer and their caregivers."
+        }
+      ]
+    },
+    "medicine/lupus-sledai-local-llm": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The Systemic Lupus Erythematosus Disease Activity Index 2000 (SLEDAI-2K) is a crucial but labor-intensive tool for managing SLE. Researchers developed a privacy-preserving, model-agnostic large language model (LLM) framework to automate SLEDAI-2K assessment from real-world electronic health records."
+        },
+        {
+          "t": "p",
+          "x": "The framework was developed on a specialist-verified ground truth of 658 clinical notes and externally validated on 56 MIMIC-IV discharge summaries. Seven open-source LLMs were evaluated. The top-performing model, a two-layered GPT-OSS-120B + verifier, achieved a micro-F1 of 94.2% for descriptor classification and an 86% exact match for SLEDAI-2K scores internally, and 86.9% and 64% on external validation."
+        },
+        {
+          "t": "p",
+          "x": "Deployed on 2576 serial notes from 108 SLE patients, patients identified by the LLMs as achieving sustained low disease activity had a significantly lower incidence of stage 3 chronic kidney disease, kidney replacement therapy and hospitalization over 18.3 years of follow-up."
+        }
+      ]
+    },
+    "medicine/medcity-young-adults-ai-health-advice": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A new survey shows that younger adults are more likely to turn to AI chatbots or social media for health advice, and that adults of all ages sometimes struggle with knowing when and where to seek medical care."
+        },
+        {
+          "t": "img",
+          "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "New research from The Harris Poll and Conduit Health Partners shows that nearly three in 10 Gen Z adults (ages 18-29) consider AI chatbots a trusted source of health information, compared with just 6% of Baby Boomers (ages 62-80). 26% of Gen Z respondents were comfortable getting health information from social media, compared with just 1% of Baby Boomers."
+        },
+        {
+          "t": "p",
+          "x": "The survey of 2,003 U.S. adults, conducted in October 2026 on behalf of Conduit Health Partners, a nurse-led healthcare solutions company, found 74% of adults who had a health concern in the past year reported difficulty deciding where to seek care. Gen Z respondents were more than twice as likely as Boomers to be uncertain about the appropriate care setting (42% vs 19%), and 26% had visited an emergency room because they weren’t sure where else to go."
+        },
+        {
+          "t": "p",
+          "x": "78% of respondents said they would likely use a 24-hour medical advice line. “Any digital starting point should offer a clear, easy path to a clinician when symptoms are involved,” said Cheryl Dalton-Norman, president of Conduit Health Partners."
+        }
+      ]
+    },
+    "medicine/mda-leukolens-apl": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Acute promyelocytic leukemia (APL) is highly curable when diagnosed promptly, but delayed recognition can lead to life-threatening coagulopathy and early mortality. MD Anderson researchers developed MDA-LeukoLens, an artificial intelligence (AI)-enhanced peripheral blood analysis platform for rapid abnormal promyelocyte (AP) detection and follow-up cytomorphologic assessment using peripheral blood smear images and laboratory data."
+        },
+        {
+          "t": "p",
+          "x": "The system integrates deep-learning-based morphologic assessment with clinical and laboratory parameters and was developed using 113,236 expert-annotated single-cell images. Validation included 317 cases from six institutions and a simulated clinical deployment cohort of 34 newly diagnosed APL patients."
+        },
+        {
+          "t": "p",
+          "x": "MDA-LeukoLens demonstrated high sensitivity for detecting circulating APs, and integration of morphologic and laboratory features further improved diagnostic performance. The authors say the findings support AI-assisted peripheral blood analysis as a rapid, minimally invasive, and scalable approach to accelerate APL recognition across diverse clinical settings."
+        }
+      ]
     }
   }
 }

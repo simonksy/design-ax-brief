@@ -1,177 +1,137 @@
 {
   "section": "science",
-  "now_iso": "2026-12-06T22:00:41Z",
+  "now_iso": "2026-12-07T22:01:42Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "CERN physicists may have spotted bizarre 'quantum tunneling' events first predicted 50 years ago",
-      "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
-      "source": "Live Science",
+      "title": "Researchers Leverage AI Protein Design to Create Novel RNA Structures",
+      "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
+      "source": "Institute for Protein Design (UW Medicine)",
       "category": "science",
-      "subtopic": "physics",
-      "published_iso": "2026-12-04T18:14:36Z",
-      "excerpt": "ATLAS reports the first experimental evidence for QCD instantons: an excess of collisions with evenly spread particle tracks. A neural network trained on simulations rated each collision on five track features to separate the pattern from ordinary collisions; independent confirmation still needed.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-2000-80.jpg"
+      "subtopic": "life_science (de novo design, experimentally validated)",
+      "published_iso": "2026-12-07T17:07:44+00:00",
+      "og_image": "https://www.ipd.uw.edu/wp-content/uploads/2026/12/Blog-post.jpg",
+      "excerpt": "Baker lab's IPD published two Nature Methods papers (12-07): RFDpoly, a generative diffusion framework for RNA, DNA and protein-nucleic-acid structures, and NA-MPNN, a graph neural network that designs sequences to fold into them. Multiple de novo RNA folds were experimentally confirmed and protein-nucleic-acid complexes matched models under electron microscopy; Rhiju Das's Stanford group characterized designs (Science)."
     },
     {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Google DeepMind",
+      "title": "Closed-loop optimization of ultra-fine FePt-BN-C granular media via automated data analysis and multi-objective active learning",
+      "url": "https://www.nature.com/articles/s41524-026-02416-z",
+      "source": "npj Computational Materials (Nature)",
       "category": "science",
-      "subtopic": "research_automation / quantum",
-      "published_iso": "2026-11-23T17:00:00Z",
-      "excerpt": "Teams of Gemini 4 agents improved known quantum algorithms, each result proved correct in Lean before acceptance: an 11.8x cost cut for an inertial-confinement-fusion circuit (5,650 to 4,338 logical qubits), a 290x speedup for arcsin state loading, and gains for P450 simulation; arXiv 2611.09822, Lean library open-sourced.",
-      "og_image": "https://lh3.googleusercontent.com/ppTuFPcwer2JwP-NysiQGW7mZrWpEmV6QsV_YD6IJn-skKzS1jTbtLbietmjpGkVxUOZBn3jQaCKfzcJVVR1FvvS-3QglWPDyh520ZSF7tvsHtdy=w1440-h810-n-nu"
-    },
-    {
-      "title": "A general framework for modelling realistic protein evolution in time",
-      "url": "https://www.nature.com/articles/s41586-026-11370-1",
-      "source": "Nature",
-      "category": "science",
-      "subtopic": "life_science",
-      "published_iso": "2026-12-02T00:00:00Z",
-      "excerpt": "PEINT (protein evolution in time) is a deep learning framework that models how an entire protein sequence evolves over time, a new tool for phylogenetic inference and protein engineering (Nature paper).",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11370-1/MediaObjects/41586_2026_11370_Fig1_HTML.png"
-    },
-    {
-      "title": "AI in materials science: universal charge densities for electronic structure calculations",
-      "url": "https://www.nature.com/articles/s42256-026-01365-y",
-      "source": "Nature Machine Intelligence",
-      "category": "science",
-      "subtopic": "materials",
-      "published_iso": "2026-12-03T00:00:00Z",
-      "excerpt": "A graph neural network predicts the charge-density inputs for Kohn-Sham DFT, letting researchers compute band structures across diverse crystalline materials without repeated self-consistent iterations.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01365-y/MediaObjects/42256_2026_1365_Fig1_HTML.png"
-    },
-    {
-      "title": "Multi-large language model systems exhibit robust semantic collapse",
-      "url": "https://www.nature.com/articles/s42256-026-01345-2",
-      "source": "Nature Machine Intelligence",
-      "category": "science",
-      "subtopic": "cognition",
-      "published_iso": "2026-12-01T00:00:00Z",
-      "excerpt": "When multiple LLMs converse in a closed loop, their vocabulary grows while their range of meanings narrows; none of 13 tested interventions, from decoding tweaks to reinforcement learning, reliably reversed this semantic collapse.",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01345-2/MediaObjects/42256_2026_1345_Fig1_HTML.png"
+      "subtopic": "materials (AI-guided synthesis with measured property)",
+      "published_iso": "2026-12-03T10:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+      "excerpt": "NIMS (Japan) linked its RDE data platform with the NIMO active-learning software to search sputtering conditions for heat-assisted magnetic recording (HAMR) media; in two search cycles (~14 experiments out of ~480 combinations) it found FePt-BN-C films with ~5 nm grains and coercivity above 2 tesla, a route to >3 Tbit/in^2 hard drives. Covered 12-07 by Tom's Hardware / Hardware Busters."
     },
     {
       "title": "Autonomous epitaxial atomic-layer synthesis via real-time computer vision of electron diffraction",
       "url": "https://www.science.org/doi/10.1126/sciadv.aeh2935",
       "source": "Science Advances",
       "category": "science",
-      "subtopic": "materials",
+      "subtopic": "research_automation / materials (autonomous lab)",
       "published_iso": "2026-12-04T18:59:01Z",
-      "excerpt": "University of Maryland and University of Tokyo researchers ran a real-time closed-loop autonomous search of pulsed-laser-deposition parameters, using frame-by-frame computer vision of electron diffraction to grow phase-pure epitaxial films of a metastable functional oxide (date from Crossref created; science.org Cloudflare-gated).",
-      "og_image": null
+      "og_image": null,
+      "excerpt": "Real-time closed-loop autonomous navigation of a multidimensional pulsed-laser-deposition parameter space, steered by computer vision on RHEED electron-diffraction patterns, to grow phase-pure epitaxial films of a metastable functional oxide with far fewer growth iterations. (Date from Crossref; science.org page is bot-walled, no image.)"
     },
     {
-      "title": "Reconstructing six centuries of snow shows Europe's snow season is shrinking",
-      "url": "https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html",
+      "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
+      "url": "https://www.nature.com/articles/s42256-026-01367-w",
+      "source": "Nature Machine Intelligence",
+      "category": "science",
+      "subtopic": "quantum chemistry / life_science (ML force field)",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+      "excerpt": "Cui et al. introduce ViSNet-PIMA, an AI model that learns long-range atomic interactions to predict biomolecular energies and forces at near ab initio accuracy, improving molecular-dynamics simulations of proteins. Note: MLIP-class work is deprioritized in the brief."
+    },
+    {
+      "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+      "url": "https://www.nature.com/articles/s42256-026-01347-0",
+      "source": "Nature Machine Intelligence",
+      "category": "science",
+      "subtopic": "cognition (human participants + DNNs)",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
+      "excerpt": "Qin et al. show a compact set of 3D body-pose features predicts human judgements of social interactions in video better than most of 350+ vision deep networks, improves DNN alignment with humans, and a behavioural experiment with synthetic videos gives causal evidence that 3D pose drives human social perception."
+    },
+    {
+      "title": "Researchers use AI to measure the surface tension of droplets 100 times faster than conventional methods",
+      "url": "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html",
       "source": "Phys.org",
       "category": "science",
-      "subtopic": "earth",
-      "published_iso": "2026-12-03T00:00:00Z",
-      "excerpt": "Eurac Research combined climate reanalysis with machine learning to rebuild European snow cover from 1421 to 2008, finding declines since the mid-1800s of up to 20% in winter and 30% in spring (Communications Earth & Environment).",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/snow-day.jpg"
+      "subtopic": "physics (soft matter / measurement)",
+      "published_iso": "2026-12-07T09:40:16-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+      "excerpt": "University of Hawaii at Manoa (Yi Zuo) built AiDSA, an AI model trained on hundreds of thousands of simulated droplet shapes that reads surface tension straight from a droplet photo, replacing iterative shape fitting; GPU-batched it takes 0.24 ms per image, >100x faster with closely matching results (Journal of Colloid and Interface Science)."
     },
     {
-      "title": "Scientists use AI to make alcohol-free beer, wine and gin taste more like the real thing",
-      "url": "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html",
-      "source": "Phys.org",
+      "title": "This AI system could speed up medicine, energy and security research",
+      "url": "https://phys.org/news/2026-12-ai-medicine-energy.html",
+      "source": "Phys.org (Northeastern Global News)",
       "category": "science",
-      "subtopic": "chemistry / sensory science",
-      "published_iso": "2026-12-01T00:00:00Z",
-      "excerpt": "VIB and KU Leuven measured 224 chemical parameters in 174 beers with trained-panel ratings; machine learning linked compound combinations to perceived alcohol, and beverage-specific blends made alcohol-free beer and gin and tonic taste more alcoholic to tasters (Nature Communications).",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/wine-2.jpg"
+      "subtopic": "research_automation (facility AI agents; no result yet)",
+      "published_iso": "2026-12-07T16:40:08-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/this-ai-system-could-s.jpg",
+      "excerpt": "Northeastern and Michigan State's FRIB are building CLARA, a multi-agent AI system to plan rare-isotope experiments, tune the ARIS separator's magnets and monitor operations; projected ~500 beam-hours saved per year, deployment expected within ~3 years. Not yet operational, no measured result."
     },
     {
-      "title": "Free tool uses clues from evolution to check AI predictions of protein shapes",
-      "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
-      "source": "Phys.org",
+      "title": "Grammar of life: How AI creates new genetic switches",
+      "url": "https://phys.org/news/2026-12-grammar-life-ai-genetic.html",
+      "source": "Phys.org (CeMM)",
       "category": "science",
-      "subtopic": "life_science",
-      "published_iso": "2026-12-03T00:00:00Z",
-      "excerpt": "University of Warwick's CoEVFold uses coevolution signals across thousands of species to check AI-predicted protein structures; it helped resolve a 30-subunit Bacillus subtilis ring channel that public AlphaFold 3 could not fully model, matching the experimental structure (PLOS Computational Biology).",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg"
+      "subtopic": "life_science (regulatory DNA design — deprioritized class)",
+      "published_iso": "2026-12-07T08:10:04-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2024/neuron.jpg",
+      "excerpt": "CeMM (Christoph Bock) presents DNA-CRAFT at NeurIPS 2026: a guided discrete diffusion model trained on 3.2M+ regulatory sequences that designs cell-type-specific genetic switches, beating other methods in computational benchmarks across 3 human cell lines and 8 immune cell types; not yet validated experimentally. Image is a generic stock neuron."
     },
     {
-      "title": "Blood Spectrum Captures New Information",
-      "url": "https://physics.aps.org/articles/v19/168",
-      "source": "Physics (APS)",
+      "title": "Why your AI's 'bedside manner' might not matter as much as you think",
+      "url": "https://techxplore.com/news/2026-12-ai-bedside-manner.html",
+      "source": "Tech Xplore",
       "category": "science",
-      "subtopic": "physics / biophysics",
-      "published_iso": "2026-12-04T10:00:00Z",
-      "excerpt": "Infrared spectra of blood plasma from thousands of participants are stable enough to identify an individual; machine learning trained on four visits picked out people on the fifth, outperforming standard blood tests and suggesting the spectra carry new information.",
-      "og_image": "https://physics.aps.org/assets/6cead248-fd81-4ab7-a46c-b5d248949c5d/e168_1_thumb.png"
+      "subtopic": "psychology (human-subject experiment)",
+      "published_iso": "2026-12-07T14:03:52-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
+      "excerpt": "Northern Arizona University study (Information, Communication & Society): participants held live ChatGPT conversations about sleep problems framed as emotional, practical or mixed; ChatGPT mirrored the framing (more anxious language for distress), but those tone shifts did not predict trust, credibility ratings or willingness to reuse it."
     },
     {
-      "title": "Learning Without Being Taught",
-      "url": "https://physics.aps.org/articles/v19/s153",
-      "source": "Physics (APS)",
+      "title": "Human babies are better than AI at learning language",
+      "url": "https://techxplore.com/news/2026-12-human-babies-ai-language.html",
+      "source": "Tech Xplore (The Conversation)",
       "category": "science",
-      "subtopic": "cognition / physics of learning",
-      "published_iso": "2026-12-01T10:00:00Z",
-      "excerpt": "Bocconi University theorists show in a simple model that learning in biological or artificial systems can emerge and sustain itself from data exposure alone, and that interacting learners sharing classifications can learn what no single learner could.",
-      "og_image": "https://physics.aps.org/assets/a9f3725e-3a6c-40bd-93d3-6f66fb95768a/e153_1_thumb.png"
+      "subtopic": "cognition (BabyLM challenge)",
+      "published_iso": "2026-12-07T08:54:27-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/toddler-book.jpg",
+      "excerpt": "Joshua Hartshorne reviews the fourth BabyLM Challenge, where models trained on ~100M words (a 10-year-old's exposure) stayed at 2023 grammar levels, fell on meaning tasks and barely beat chance on real-world reasoning. Commentary piece, no new human data."
+    },
+    {
+      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "source": "Ai2 (Allen Institute for AI)",
+      "category": "science",
+      "subtopic": "earth (weather downscaling — deprioritized class)",
+      "published_iso": "2026-12-07T08:00:00Z",
+      "og_image": "https://www.datocms-assets.com/64837/1796666438-vernier-featured-46.png",
+      "excerpt": "Ai2's Vernier raises the resolution of NOAA's operational forecasts 30-fold using OlmoEarth embeddings and terrain, trained only on weather-station observations, to capture how land shapes surface weather."
+    },
+    {
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "source": "MIT News",
+      "category": "science",
+      "subtopic": "research_automation (talk)",
+      "published_iso": "2026-12-07T14:00:00Z",
+      "og_image": "https://news.mit.edu/sites/default/files/images/202612/MIT-Hassabis-Kornbluth-01-press.jpg",
+      "excerpt": "Nobel laureate and Google DeepMind co-founder Demis Hassabis, in conversation with MIT President Sally Kornbluth, on AI's potential to transform scientific discovery and the opportunities and responsibilities for scientists. Talk/opinion — weak on the relevance test."
     },
     {
       "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
       "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
       "source": "ScienceDaily",
       "category": "science",
-      "subtopic": "materials / catalysis",
-      "published_iso": "2026-12-04T00:00:00Z",
-      "excerpt": "Tohoku University (AIMR) examined 200+ dual-atom catalysts with simulations, microkinetic modelling and interpretable machine learning, uncovering 'dual-Sabatier optima' and a predictive framework for oxygen-reduction catalysts (Angewandte Chemie).",
-      "og_image": null
-    },
-    {
-      "title": "Pasqal Validates Neutral-Atom Quantum Graph Features for Molecular Machine Learning at NeurIPS 2026",
-      "url": "https://quantumcomputingreport.com/pasqal-validates-neutral-atom-quantum-graph-features-for-molecular-machine-learning-at-neurips-2026/",
-      "source": "Quantum Computing Report",
-      "category": "science",
-      "subtopic": "quantum",
-      "published_iso": "2026-12-04T01:48:36Z",
-      "excerpt": "Pasqal maps molecular graphs onto neutral-atom registers and measures correlations to build quantum graph features for molecular machine learning, benchmarked against classical features and presented at NeurIPS 2026.",
-      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-52-scaled.png"
-    },
-    {
-      "title": "Kvantify Breaks 13-CNOT Barrier for Double-Qubit Excitation Gates Using AI-Assisted Symbolic Optimization",
-      "url": "https://quantumcomputingreport.com/kvantify-breaks-13-cnot-barrier-for-double-qubit-excitation-gates-using-ai-assisted-symbolic-optimization/",
-      "source": "Quantum Computing Report",
-      "category": "science",
-      "subtopic": "quantum / quantum chemistry",
-      "published_iso": "2026-12-01T18:38:49Z",
-      "excerpt": "An AI-assisted symbolic optimization cut the two-qubit gate count of a four-qubit double-excitation operator, a quantum-chemistry building block, from 13 CNOTs to 12, with lower circuit depth.",
-      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-4-1024x576.png"
-    },
-    {
-      "title": "Atom Computing Deploys Autonomous AI Agent Built on NVIDIA Ising, Achieving 15x Gate Fidelity Gain",
-      "url": "https://quantumcomputingreport.com/atom-computing-deploys-autonomous-ai-agent-built-on-nvidia-ising-achieving-15x-gate-fidelity-gain/",
-      "source": "Quantum Computing Report",
-      "category": "science",
-      "subtopic": "quantum (control/calibration, deprioritized)",
-      "published_iso": "2026-12-01T16:08:13Z",
-      "excerpt": "Atom Computing deployed an autonomous AI agent on NVIDIA Ising that drives bring-up, troubleshooting and calibration of its neutral-atom machines, reporting a 15x improvement in operation fidelity.",
-      "og_image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-1.png"
-    },
-    {
-      "title": "'The field is open': Small challengers can take on large companies in virtual-cell-modeling competition",
-      "url": "https://cen.acs.org/biological-chemistry/genomics/virtual-cell-challenge-2026/104/web/2026/12",
-      "source": "C&EN",
-      "category": "science",
-      "subtopic": "life_science (virtual cell, deprioritized)",
-      "published_iso": "2026-12-04T00:00:00Z",
-      "excerpt": "Results of the 2026 Virtual Cell Challenge show statistical and AI models getting better at predicting population-level perturbation responses but still unable to capture single cells, with small teams competitive against large companies.",
-      "og_image": "https://s7d1.scene7.com/is/image/CENODS/Virtual-cell-challenge-shows-current-edge-of-capability---706506:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
-    },
-    {
-      "title": "Improving Alerts of Hazardous Solar Gusts",
-      "url": "https://eos.org/research-spotlights/improving-alerts-of-hazardous-solar-gusts",
-      "source": "Eos (AGU)",
-      "category": "science",
-      "subtopic": "astronomy / space weather (deprioritized)",
-      "published_iso": "2026-12-04T13:57:04+00:00",
-      "excerpt": "Collin et al. trained a machine learning model on 14 years of hourly solar images plus solar-cycle data to forecast solar wind speed at Earth four days ahead with uncertainty estimates, not just a single most-likely value.",
-      "og_image": "https://eos.org/wp-content/uploads/2026/12/coronal-hole.jpg"
+      "subtopic": "materials / catalysis (deprioritized class)",
+      "published_iso": "2026-12-04T18:09:00Z",
+      "og_image": null,
+      "excerpt": "Researchers uncover a chemical principle explaining why paired-atom (dual-atom) catalysts outperform single atoms in energy-conversion reactions, and combine it with AI-powered material design to target cheaper fuel-cell catalysts."
     }
   ]
 }

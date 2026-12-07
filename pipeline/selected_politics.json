@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "section": "politics",
   "picks": [
     {
-      "title": "Business secretary warns against laws to slow AI development",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
-      "source": "BBC News",
+      "title": "California legislator seeks to hit the brakes on runaway AI development",
+      "url": "https://www.courthousenews.com/california-legislator-seeks-to-hit-the-brakes-on-runaway-ai-development/",
+      "source": "Courthouse News Service",
       "tool": "Politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "rationale": "Official UK government position: the business secretary rejects a standalone AI law and says the government will legislate only if needed. A new policy statement on the regulation axis, attributed to the minister.",
-      "published_iso": "2026-12-06T11:14:41Z",
-      "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
-      "excerpt": "UK Business Secretary Jonathan Reynolds rejected calls for a standalone AI law, saying legislation that slows frontier development would cost the UK access to new models; the government will legislate only if needed."
+      "rationale": "New bill introduced: on the first day of the 2027-28 session, Sen. Josh Becker filed the Keeping Human Control of AI Act. Frontier developers would have to report how they split compute between safety and capability, and Cal OES could impose limits. AG Bonta backs the bill. A concrete state frontier-AI rule that developers would have to follow.",
+      "published_iso": "2026-12-07T20:38:27Z",
+      "og_image": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
+      "excerpt": "On the first day of California's 2027-28 session, state Sen. Josh Becker introduced the Keeping Human Control of AI Act: frontier developers would report how they allocate compute (safety vs. capability), and Cal OES could impose limits if development advances too quickly. AG Rob Bonta backed it; Encode AI and Secure AI Project sponsor."
     },
     {
-      "title": "Court Protects Actor G. Prabhu's Personality Rights Against AI-Generated Content",
-      "url": "https://www.livelawbiz.com/personality-rights/madras-high-court-protects-actor-prabhu-personality-rights-against-ai-misuse-561273",
-      "source": "LiveLaw",
+      "title": "Japan sets AI adoption targets for sectors facing labor shortages",
+      "url": "https://english.kyodonews.net/articles/-/93740",
+      "source": "Kyodo News",
       "tool": "Politics",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "New court ruling: on 2026-12-04, Justice P.B. Balaji of the Madras High Court issued an interim order (Ganesan Prabhu v. Meta Platforms & Ors.) barring the unauthorised creation and circulation of AI-generated content using the actor's likeness and voice. This is liability and likeness law applied to generative AI.",
-      "published_iso": "2026-12-04T21:24:00+05:30",
-      "og_image": "https://www.livelawbiz.com/h-upload/2026/12/04/715875-ganesan-prabhu.jpg",
-      "excerpt": "The Madras High Court granted interim relief to actor G. Prabhu, restraining unauthorized creation and circulation of AI-generated content using his likeness and voice."
+      "rationale": "New government action plan: Japan's AI and Digital Transformation Council endorsed numeric adoption targets (50% of construction firms by 2030, hospitals by 2031). It also ordered a review of about 16,000 laws and regulations by March to remove barriers to AI. This is a national AI-strategy decision.",
+      "published_iso": "2026-12-07T18:54:00+09:00",
+      "og_image": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
+      "excerpt": "Japan's AI and Digital Transformation Council endorsed an action plan: at least 50% of construction firms by 2030 and hospitals by 2031 using AI, and a review of ~16,000 laws and regulations by March to remove barriers to AI adoption."
     },
     {
-      "title": "내년 3월부터 대학생 생성형 AI 공동구독…미래대응기금 200억 투입",
-      "url": "https://www.etnews.com/20261206000075",
-      "source": "전자신문",
+      "title": "China AI Regulation: Police Find Training Data Sourcing, Labeling Flaws at 60%+ of Inspected Firms",
+      "url": "https://www.techtimes.com/articles/332277/20261207/china-ai-regulation-police-find-training-data-sourcing-labeling-flaws-60-inspected-firms.htm",
+      "source": "Tech Times",
       "tool": "Politics",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "New Ministry of Education program: about 20B KRW from a new fund pays for university-wide shared subscriptions to paid generative-AI tiers starting in the March semester. A national AI program and public procurement decision.",
-      "published_iso": "2026-12-06T12:55:48+09:00",
-      "og_image": "https://img.etnews.com/news/article/2026/12/02/rcv.YNA.20261202.PYH2026120208980001300_P1.jpg",
-      "excerpt": "교육부가 내년 3월 신학기부터 대학생이 생성형 AI 유료 버전을 개인 부담 없이 쓰도록 신설 미래대응기금 약 200억원으로 대학 공동구독 체계를 구축한다."
+      "rationale": "Official enforcement release, attributed to China's Ministry of Public Security: police inspections found training-data sourcing and labeling problems at more than 60% of registered AI services. More than 200 services lacked cybersecurity certificates, and apps built on registered base models must file on their own. This is a compliance duty for anyone shipping AI in China.",
+      "published_iso": "2026-12-07T05:54:03-05:00",
+      "og_image": "https://d.techtimes.com/en/full/425252/ai.jpg",
+      "excerpt": "China's Ministry of Public Security said police inspections of registered AI services found training-data sourcing/labeling problems at 60%+ of inspected firms and 200+ services lacking classified cybersecurity protection certificates, citing Public Security Order No. 176; apps on registered base models need their own filing."
     },
     {
-      "title": "Goffstown teen indicted in AI deepfake case",
-      "url": "https://www.unionleader.com/news/local-news/courts-and-crime/goffstown-teen-indicted-in-ai-deepfake-case-8adaa327",
-      "source": "New Hampshire Union Leader",
+      "title": "공공기관 'AI 커닝' 막는다…채용시험 응시자 전원 금속탐지",
+      "url": "https://www.yna.co.kr/view/AKR20261207128700002",
+      "source": "연합뉴스",
       "tool": "Politics",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "New criminal filing: a grand jury indictment under New Hampshire's deepfake law over AI-altered images of students, with arraignment set for Dec. 18. The state law is being applied in a real case.",
-      "published_iso": "2026-12-06T09:00:00Z",
-      "og_image": "https://public-assets-prod.pubgen.ai/brand_9ef47734-e232-4def-9bd7-b215704412e3/asset_0137e647-9ffb-4979-ad56-0364822b127d.jpg?w=1200",
-      "excerpt": "A New Hampshire teen was indicted on deepfake charges after AI-altered images of two students were posted to TikTok; arraignment is set for Dec. 18."
+      "rationale": "New official guideline from the Ministry of Finance and Economy (korea.kr press release): an AI and smart-device anti-cheating guideline for public-institution hiring exams. It requires metal detection for every candidate, anomaly analysis of scores, and permanent retention of answer sheets. It is a separate action from the earlier 국시/수능 exam measures.",
+      "published_iso": "2026-12-07T17:00:00+09:00",
+      "og_image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
+      "excerpt": "재정경제부가 '공공기관 AI·스마트기기 등 활용 부정행위 방지 가이드라인'을 배포했다. 공공기관 채용시험 응시자 전원 금속탐지, 합격 확정 전 성적 이상 징후 분석, 답안지 영구 보존, 경영평가 반영과 응시 제한 기간 확대 검토 등을 담았다."
     },
     {
-      "title": "간호사 등 보건의료 국시 문제지 회수…AI 부정행위 추적",
-      "url": "https://www.yna.co.kr/view/AKR20261204124000530",
-      "source": "연합뉴스",
+      "title": "What have we learnt about how AI systems can influence people?",
+      "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+      "source": "UK AI Security Institute",
       "tool": "Politics",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "Follow-up to the exam-cheating thread with its own new administrative measure: health-professional national licensing exams will collect written question papers and trace AI or smart-device cheating.",
-      "published_iso": "2026-12-05T06:01:01+09:00",
-      "og_image": "https://img1.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112802060001300_P4.jpg",
-      "excerpt": "AI와 스마트기기를 활용한 신종 부정행위를 막기 위해 간호사 등 보건의료인 국가시험에서 필기 문제지를 회수하고 부정행위를 추적하기로 했다."
+      "rationale": "Official publication from a government safety body, on the public-opinion axis: UK AISI combines two years of studies with more than 80,000 participants. It reports that AI can beat human experts at shifting people's views in short conversations, which bears on rules for political persuasion and election integrity.",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "og_image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png",
+      "excerpt": "AISI's Human Influence team synthesises two years of studies with 80,000+ participants: AI systems can outperform human experts at changing people's views in short text conversations; the post also cites a model using social engineering in a cyber test."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o": {
+      "https://www.courthousenews.com/california-legislator-seeks-to-hit-the-brakes-on-runaway-ai-development/": {
         "verdict": "new",
-        "nearest": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+        "nearest": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/",
         "new_action": ""
       },
-      "https://www.livelawbiz.com/personality-rights/madras-high-court-protects-actor-prabhu-personality-rights-against-ai-misuse-561273": {
+      "https://english.kyodonews.net/articles/-/93740": {
         "verdict": "new",
-        "nearest": "https://indianexpress.com/article/legal-news/delhi-hc-orders-aap-takedown-ai-deepfake-videos-cm-rekha-gupta-10953913/",
+        "nearest": "https://www.japantimes.co.jp/news/2026/11/25/japan/ai-nation-aim/",
         "new_action": ""
       },
-      "https://www.etnews.com/20261206000075": {
+      "https://www.techtimes.com/articles/332277/20261207/china-ai-regulation-police-find-training-data-sourcing-labeling-flaws-60-inspected-firms.htm": {
         "verdict": "new",
-        "nearest": "https://www.yna.co.kr/view/AKR20261204061300530",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.unionleader.com/news/local-news/courts-and-crime/goffstown-teen-indicted-in-ai-deepfake-case-8adaa327": {
+      "https://www.yna.co.kr/view/AKR20261207128700002": {
         "verdict": "new",
-        "nearest": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/21/2003868134",
+        "nearest": "https://www.yna.co.kr/view/AKR20261204124000530",
         "new_action": ""
       },
-      "https://www.yna.co.kr/view/AKR20261204124000530": {
-        "verdict": "follow-up",
-        "nearest": "https://www.etnews.com/20261115000178",
-        "new_action": "Health-professional national licensing exams (nurses and others) will collect written question papers after the test and trace AI/smart-device cheating. This is a new administrative measure, distinct from the 11-16 audit of all national qualification exams and the 12-01 CSAT 10-year-ban bill."
+      "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
       }
     },
-    "note": "REPLACEMENT ROUND: removed the WKRN/AP gas-chains AI price-fixing lawsuit because enrichment could not fetch it and the lawsuit was already reported 2026-12-02 (FOX 10), which puts it outside the 72h window. Replaced with #11, the Madras HC personality-rights order for G. Prabhu (candidate URL the420.in). Enrichment confirmed the order: Justice P.B. Balaji, 2026-12-04, Ganesan Prabhu v. Meta Platforms & Ors., first reported by The Hindu and LiveLawBiz on 2026-12-04, inside the 72h window. The pick was re-pointed to the LiveLaw primary report, and published_iso was set to LiveLaw's timestamp. The re-confirmed verdict is new. The nearest published story is the 11-07 Delhi HC AI-deepfake takedown (Indian Express), a different case and parties; the tagged history_match (Register 11-17 supply chains) is unrelated. The420.in, The Hindu and LiveLaw are one story: carry LiveLaw only. Still to check: movies for any prior Prabhu card, because the curator could not grep published_urls.json (it is too large). Rejected alternatives this round: #2 Ars California human-agent rule (likely an explainer of a law signed earlier; a 'signed in Sept' California explainer was already dropped 12-06, the same freshness failure as gas-chains), #10 IBN AI반도체 진흥법 (off-list, bill not verified), #3/#4/#6/#7/#12/#13/#14 (status remarks, reports, analysis or statements, not actions), #17/#18 (second-hand). Original note follows. Cross-section bans followed (brief): #9 Pickle AI 대리권 (marketing 11-29), #16 Amazon AI toys removal (gadgets 12-03 + politics 11-25 NY ban). Dropped as follow-up/commentary with no new action: #4 Axios NSA scramble (reported pause request/model gatekeeping, no directive; follows 12-06 BBC crypto story), #14 Blanche/DOJ Huang (TV statement; follows 12-03 subpoenas / 12-04 testimony), #13 Kennedy-Lutnick (senator statement, no bill; follows 11-16 Congress export-rules), #3 MATCH Act may slip (status remark; follows 12-01 chip-bill story), #7 Yonhap AI-cheating rules analysis (commentary; kept #8 as the single exam-cheating pick). Dropped as second-hand/unverified: #17 Wisevoter NY DFS, #18 Daily Voice of Asia EU probes, #12 the420 India paper delay (no document), #10 IBN AI반도체 진흥법 (off-list, bill not verified on assembly DB)."
+    "note": "No candidate URL appears in the 30-day politics digest. Held back: #6 Telecompaper Dutch DPA AI-glasses high-risk call (history_match likely-repeat with 11-20 BBC 'Don't buy smart glasses' plus 12-02 Virkkunen; same running story, and a regulator's call is not a formal designation). #2 NPR Krell constitutional amendment (a different measure but a preview piece; only one California session-opening bill kept, the Becker bill being the filed one). #12 DOJ CSAM conviction and #17 Patch PolyBuzz lawsuit (sensitive crime/court items, per the brief). #4 MSIT plans statement (no document yet). #5 OECD compute dialogue and #7 Nkom (minor). #18 NH LSRs (not yet bills). #16 Dingell (AI link indirect). #8 Japan curriculum (AI only one driver). Runners-up not picked for diversity: #11 Texas SC AI-transcript ruling, #14 UK AMC chip contracts (procurement close to the 12-03 gov.uk defence-AI card), #15 Missouri companion-chatbot pre-filed bill. Outlets: 5 distinct; 연합뉴스 used once. Cross-section exact-URL grep of published_urls.json was not possible (Read-only, file is 5.5k lines); relying on the orchestrator archive scan, which flagged no politics conflict."
   }
 }

@@ -7748,6 +7748,142 @@
           "x": "A Naver official said, “In step with changes in how users explore and buy products as AI conversational search spreads, we decided to test showing ads that fit the context of users' questions and answers in shopping-related answers in AI Tab as well,” adding, “Users can additionally check product information highly relevant to their search intent, and advertisers can secure a new context-aware ad strategy and expand their touchpoints with potential customers.”"
         }
       ]
+    },
+    "marketing/meta-muse-eu-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+        },
+        {
+          "t": "p",
+          "x": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets, Meta’s personal AI agent Muse is now available in the EU."
+        },
+        {
+          "t": "p",
+          "x": "Powered by Muse Spark – the first model from Meta Superintelligence Labs – Muse turns requests into plans and works through tasks across connected apps and websites, in the Muse app or in WhatsApp. It keeps working after you close the app and can build trackers, itineraries and dashboards."
+        },
+        {
+          "t": "p",
+          "x": "In the EU, Muse launches with popular global connectors alongside local connector partners, and Meta is working with local brands and retailers to make their websites easier for Muse to use for shopping and booking trips."
+        },
+        {
+          "t": "p",
+          "x": "Muse asks before important actions like sending an email or making a purchase, can’t see passwords or payment methods, and conversations aren’t shared with Meta’s advertising systems. Each Muse gets its own virtual computer in the cloud."
+        },
+        {
+          "t": "p",
+          "x": "Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai, and is coming to Meta’s AI glasses in the months ahead. It’s free for most needs, with subscription plans for more."
+        }
+      ]
+    },
+    "marketing/gemini-app-ads-hiring": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+        },
+        {
+          "t": "p",
+          "x": "Google DeepMind is looking for an engineering director who can put ads inside its AI chatbot. A listing for a Director, Engineering, GeminiApp Monetization, says the role “combines ads systems engineering with pioneering conversational AI product integration to bring advertising to the Gemini app.”"
+        },
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
+        },
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+        },
+        {
+          "t": "p",
+          "x": "The hire would set the multi-year technical strategy and build the team. The listing describes an ad system built for a chatbot rather than adapted from Search, from detecting commercial intent across a multiturn conversation to generating the ad creative. Gemini crossed 1 billion monthly active users this fall."
+        },
+        {
+          "t": "p",
+          "x": "Google declined to comment, pointing to Philipp Schindler’s earnings remarks: “At the right moment, we'll share any plans, as we have said, but we're not rushing anything here.” OpenAI CFO Sarah Friar said ChatGPT ads have hit a $3 billion run rate. ADWEEK reported in December 2025 that Google told advertisers it planned to bring ads to the Gemini app in 2026."
+        }
+      ]
+    },
+    "marketing/chatgpt-ads-ga4-link": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT Ads allows advertisers to connect a Google Analytics 4 (GA4) property to Ads Manager in a beta so that they can compare attribution results from both tools, per an OpenAI help page. OpenAI gets read-only access and imports aggregate reports that include purchase revenue and show the property’s traffic across sources, not just traffic attributed to OpenAI ads."
+        },
+        {
+          "t": "p",
+          "x": "“OpenAI imports aggregate reports from your selected GA4 property, including dates, event names and counts, source/medium, campaign names, key-event counts and purchase revenue. The initial import covers the previous 30 completed days across traffic sources, using your property’s time zone.”"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
+          "cap": "Screenshot from OpenAI’s GA4 connection guide, December 2026. Highlights added by Search Engine Journal."
+        },
+        {
+          "t": "p",
+          "x": "Data then updates daily; each advertiser account can have one GA4 connection with one property. Connecting grants OpenAI the right to collect and use the data under its Advertising Terms, used “for attribution comparisons and, where eligible, campaign optimization.” The imported totals “aren’t campaign conversion counts or ROAS.” Access is via account managers; disconnecting stops new imports, but previously imported reports are kept."
+        }
+      ]
+    },
+    "marketing/kbrand-counterfeit-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
+          "cap": "Overseas online counterfeit listings of K-brands blocked"
+        },
+        {
+          "t": "p",
+          "x": "As K-beauty and K-food grow in popularity, sales sites impersonating brands and even ad videos made with generative artificial intelligence (AI) have appeared. Dr. Melaxin said accounts and sales websites impersonating the company, along with AI-generated ad videos, have surged, and signaled legal action."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
+          "cap": "English notice from Dr. Melaxin warning about counterfeit ads that use impersonation sites, SNS accounts and AI-generated videos (Source: Dr. Melaxin)"
+        },
+        {
+          "t": "p",
+          "x": "According to the Ministry of Intellectual Property, counterfeit sales posts blocked on overseas online platforms from January to October this year totaled 25만6795, up 46.3% from the same period a year earlier (17만5466). Beauty accounted for 6만1606 of the blocks, about 24% of the total."
+        },
+        {
+          "t": "p",
+          "x": "Dongkook Pharmaceutical uses AI to find suspected counterfeit listings of Centellian24, and APR uses AI to find and report suspicious listings on 27 channels in 10 countries, including Amazon and TikTok Shop. The AI checks product photos and copy against official materials and tracks down linked accounts even when sellers switch accounts."
+        },
+        {
+          "t": "p",
+          "x": "Boosters removed 3132 infringing listings in the first half of this year and sanctioned 1437 seller accounts in 17 countries. Able C&C blocked 5978 counterfeit listings across 11 platforms, and Yonsei Milk cut the exposure of unofficial listings by up to 60% after adopting AI."
+        }
+      ]
+    },
+    "marketing/chatgpt-ads-3b-runrate-cfo": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=1240",
+          "cap": "Credit: Kimberly White / Stringer"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI's ad business has tripled since August, but the company as a whole sits nearly 20% below its fourth-quarter revenue outlook."
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT’s ad business, which launched in February, recently hit $3 billion in annualized revenue, OpenAI CFO Sarah Friar said during Axios’ AI+ Summit in San Francisco on Thursday. That comes about four months after OpenAI said it hit $1 billion in annualized revenue."
+        },
+        {
+          "t": "p",
+          "x": "Friar said the figure was annualized from ad spending on Cyber Monday, one of the busiest days of the year for retail advertising. “It will take a bit for that to become a steady run rate,” she said. Friar attributed the growth to the expansion of ChatGPT ads to 90 countries since launch, and said more than 100,000 advertisers have used the platform."
+        },
+        {
+          "t": "p",
+          "x": "OpenAI ended November at about $50 billion in annualized revenue, roughly where it was two months earlier, and projects ad revenue reaching $53 billion by 2029 — more than its current total revenue."
+        }
+      ]
     }
   }
 }
