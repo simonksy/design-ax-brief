@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "Suno를 에워싸는 압박",
+    "date": "2026.12.07",
+    "section": "MUSIC",
+    "accent": "#eb367f",
+    "note": "원문 4건 대조: MBW는 403이라 Wayback 12.02 스냅숏 본문(datePublished 2026-12-01T19:45Z)으로, Music Week·CMU·DMN은 curl로. 게재일 12.01·12.02·12.03·12.03(DMN 바이라인·URL 12.03, 메타데이터만 12.04) 확인. 고침: 독일안은 dpa가 11.27 보도한 정부의 EU 의견수렴 제출서이고 dpa는 특정 AI 기업을 지목하지 않음(Suno는 MBW의 제목 프레이밍) — 2장 본문·1장 요약에서 '독일이 Suno를 겨눴다'를 빼고, '지금은 개별 라이선스'(원문은 학습 거부 권리자의 선택지) 대신 원문대로 '학습 단계 쟁점 → 생성 시점 지불'로. 4장 인용을 축약 의역('기생하는 제품이다')에서 McOwen Wilson 발언 원문 번역으로. 5장 '증언 거부 신청'을 '소환장 취소 신청(motion to quash)'으로. 92.8%(SIQA 등록 AI 곡), 6,324건 중 4,409건 확인. 매체: 3장 사진을 Music Week 사본 대신 원본 UK 의회 공식 초상(CC BY 3.0, ©House of Commons / Laurie Noble, Wikimedia Commons)을 가로로 잘라 src/에 둠.",
+    "sources": [
+      "Music Business Worldwide — Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (2026.12.01)",
+      "Music Week — Liberal Democrat MP Tom Morrison: AI-generated music threatens one of the UK's crown jewels (2026.12.02)",
+      "CMU — PRS joins Denmark's Koda in its legal battle against Suno's 'parasitic product' (2026.12.03)",
+      "Digital Music News — UMG and Sony respond to NVentures subpoena motion (2026.12.03)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 음악 · 12.01~12.03",
+      "thread": [
+        {
+          "d": "12.01",
+          "t": "EU 보상권",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.02",
+          "t": "CMA 요구",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.03",
+          "t": "PRS 합류",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.03",
+          "t": "투자자 소환",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        }
+      ],
+      "thread_note": "Suno 압박이 소송 밖 규칙·의회로, 소송 안에선 투자자로 번진다",
+      "eyebrow": "흐름 · 음악",
+      "headline": "Suno를 에워싸는\n네 갈래 압박",
+      "body": "한 건씩 보면 흔한 저작권 다툼이다. 사흘 새 독일의 EU 규칙 제안, UK 의원, 관리단체, 투자자 소환이 겹쳤다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.01",
+      "headline": "생성할 때마다\n권리자에게 보상",
+      "body": "독일 정부가 EU 의견수렴에 낸 안이다(dpa 보도). Suno를 지목하진 않았지만 AI 음악도 대상이다.",
+      "foot": "2026.12.01",
+      "_src": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+      "_id": "germany-ai-remuneration-right",
+      "stat_top": "학습 단계만 다투던 쟁점",
+      "stat_arrow": "독일 정부의 EU 제안",
+      "stat_bottom": "생성할 때도 지불",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "UK 의원, CMA에\nSuno 조사 요구",
+      "body": "Tom Morrison 의원은 SIQA에 등록된 AI 곡의 92.8%가 Suno로 만들어졌다며 경쟁당국 조사를 청했다.",
+      "foot": "2026.12.02",
+      "_src": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
+      "_id": "tom-morrison-cma-suno-probe",
+      "media": "src/tom-morrison-official-portrait.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.03",
+      "headline": "PRS, Koda의\nSuno 소송에 합류",
+      "body": "UK 관리단체 PRS가 덴마크 Koda의 Suno 소송에 합류했다. 증거엔 Wonderwall 모방곡도 들어갔다.",
+      "foot": "2026.12.03",
+      "_src": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
+      "_id": "prs-koda-suno-suit",
+      "quote": "Suno의 기생적 제품은\n인간 창작물에 기댄 기술로\n수십억 달러 가치를 냈다",
+      "quote_by": "Ben McOwen Wilson · PRS CEO"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.03",
+      "headline": "투자자 자료도 법정으로",
+      "body": "UMG·Sony는 투자사 NVentures가 실사로 본 Suno의 위험이 증거라며 소환장 취소 신청에 반박했다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/",
+      "_id": "umg-nventures-distrokid-filings",
+      "stat_top": "NVentures 제출 6,324건",
+      "stat_arrow": "그중 같은 사내 뉴스레터 사본",
+      "stat_bottom": "4,409건",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

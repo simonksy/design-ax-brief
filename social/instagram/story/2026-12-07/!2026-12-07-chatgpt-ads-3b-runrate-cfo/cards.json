@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "issue": "ChatGPT 광고 연환산 $3B, 사이버먼데이 하루치 기준",
+    "date": "2026.12.04",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "Adweek(Trishla Ostwal, 2026.12.04 11:33 ET 게재) 원문 전문(페이지 JSON-LD articleBody)으로 대조. 확인: OpenAI CFO 세라 프라이어가 목요일(12.03) 샌프란시스코 Axios AI+ Summit에서 ChatGPT 광고(2월 출시) 연환산 매출 $3B 발언, 사이버먼데이 광고 지출을 연환산한 값이라고 본인이 설명, 인용 'It will take a bit for that to become a steady run rate', 90개국·광고주 10만 곳 이상. $1B 달성은 Adweek 2026.08.31 기사로 확인(8월 → 12월 세 배). OpenAI는 $3B가 광고주 총지출인지 파트너 수수료를 뺀 매출인지 묻는 질문에 답하지 않음(Adweek). 회사 전체 연환산 약 $50B·두 달 전과 비슷·내부 4분기 전망보다 20% 가까이 낮음은 WSJ 보도를 Adweek이 인용한 것이라 WSJ로 귀속. 광고 비중 약 6%는 Adweek 계산. 투자자 대상 광고 전망 $2.5B(2026)·$11B(2027)·$25B(2028)·$53B(2029)는 Axios 보도(Adweek 인용)로 귀속. OfficeChai(2026.12.05)도 같은 발언·'oversell' 단서를 전함. 정정: 초안 날짜 2026.12.07 → 기사 게재일 2026.12.04. 초안 본문의 '$53B가 회사 계획'은 투자자 대상 전망(Axios 보도)으로 바로잡음. 초안 썸네일 pipeline/media/chatgpt-ads-3b-runrate-cfo.jpg는 Adweek 대표 이미지 GettyImages-2305403158(Kimberly White / Stringer, Getty) — 통신사·스톡 사진이라 버리고 전 장 stat·quote(외부 미디어 없음).",
+    "sources": [
+      "Adweek — ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls (2026.12.04)",
+      "Adweek — ChatGPT Surpasses $1 Billion in Annualized Ads Revenue (2026.08.31)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "8월 $1B",
+      "stat_arrow": "ChatGPT 광고 연환산 매출",
+      "stat_bottom": "12월 $3B",
+      "stat_strike": false,
+      "eyebrow": "AI × 마케팅 · 2026.12.04",
+      "headline": "ChatGPT 광고\n8월의 세 배로",
+      "body": "OpenAI CFO 세라 프라이어가 Axios 행사에서 밝혔다. 2월에 시작한 광고가 8월 $1B에서 세 배가 됐다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "quote",
+      "quote": "안정적인 연환산 매출로\n자리 잡으려면 시간이 좀 걸린다.",
+      "quote_by": "세라 프라이어 · OpenAI CFO",
+      "eyebrow": "$3B는 어떻게 나왔나",
+      "headline": "사이버먼데이 하루치",
+      "body": "광고가 가장 몰리는 날의 지출을 1년치로 늘린 값이다. 수수료를 뺀 매출인지는 OpenAI가 답하지 않았다.",
+      "foot": "2026.12.04",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "2월 출시",
+      "stat_arrow": "열 달 만에",
+      "stat_bottom": "90개국",
+      "stat_strike": false,
+      "eyebrow": "무엇이 키웠나",
+      "headline": "광고주 10만 곳 넘어",
+      "body": "프라이어는 지역 확대를 성장 이유로 꼽았다. 기업에 AI를 팔러 가면 광고 플랫폼도 함께 묻는다고 했다.",
+      "foot": "2026.12.04",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "9월 약 $50B",
+      "stat_arrow": "OpenAI 전체 연환산 매출",
+      "stat_bottom": "11월 약 $50B",
+      "stat_strike": false,
+      "eyebrow": "회사 전체는",
+      "headline": "매출은 제자리걸음",
+      "body": "WSJ 보도로는 내부 4분기 전망보다 20% 가까이 낮다. 광고는 아직 전체 매출의 6% 남짓이다.",
+      "foot": "2026.12.04",
+      "n": 4
+    },
+    {
+      "kind": "stat",
+      "stat_top": "올해 $2.5B",
+      "stat_arrow": "투자자에게 내놓은 광고 전망",
+      "stat_bottom": "2029년 $53B",
+      "stat_strike": false,
+      "eyebrow": "그래서 지금",
+      "headline": "광고에 걸린 무게",
+      "body": "Axios가 보도한 숫자다. 2029년 목표는 지금 회사 전체 매출보다 크다. 광고가 짊어질 몫이 커졌다.",
+      "foot": "2026.12.04",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
