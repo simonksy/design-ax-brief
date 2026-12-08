@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "issue": "캘리포니아, 프런티어 AI 개발 속도에 브레이크 거는 법안",
+    "date": "2026.12.07",
+    "section": "POLITICS",
+    "accent": "#9aa8c7",
+    "note": "Courthouse News 원문(2026.12.07 12:38 PT 게재, Cloudflare 차단으로 r.jina.ai 경유)과 베커 의원실 보도자료(sd13.senate.ca.gov, 2026.12.07) 대조. 날짜 정정: 초안 2026.12.08 → 기사·발의일 2026.12.07(2027-28 회기 첫날, 월요일). 보고 항목 정정: 기사는 '안전·연구·설계'라 썼으나 보도자료 원문은 '위험 대응(risk mitigation)·연구개발·고객 서비스' 배분을 매달, 독립 검증을 거쳐 공개 — 보도자료를 따름. CalOES 권한(연구개발 연산 상한, AI 연구 자동화용 신모델 내부 배포 지연·제한, 위험 대응 연산 최소 비율)과 '규제 판단 요건·덜 부담스러운 대안 검토·사유 소멸 시 철회'도 보도자료로 확인. 베커 인용('이해도 통제도 못 하는 시스템…')과 쾨슬러 인용('속도계와 브레이크')은 보도자료 원문. 본타 법무장관은 보도자료상 공동 후원(co-sponsor; 후원: 본타·Encode AI·Secure AI Project). 법안 번호는 보도자료·기사 모두 미기재, leginfo는 Cloudflare 차단으로 확인 불가 → 번호는 카드에 쓰지 않음. 초안 썸네일(pipeline/media/california-becker-ai-control-act.jpg)은 기사 게재 이미지(Wikimedia via CN)라 쓰지 않고 전 장 stat·quote.",
+    "sources": [
+      "Courthouse News Service — California legislator seeks to hit the brakes on runaway AI development (2026.12.07)",
+      "Senator Josh Becker 보도자료 — Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation (2026.12.07)"
+    ]
+  },
+  "cards": [
+    {
+      "kind": "stat",
+      "stat_top": "개발사 자율",
+      "stat_arrow": "법안이 통과되면",
+      "stat_bottom": "주 정부가 조절",
+      "stat_strike": false,
+      "eyebrow": "AI × 정책 · 2026.12.07",
+      "headline": "AI 개발에 브레이크",
+      "body": "캘리포니아 조시 베커 주 상원의원이 프런티어 AI 개발 속도를 주 정부가 늦출 수 있게 하는 법안을 냈다.",
+      "foot": "밀어서 보기 →",
+      "n": 1
+    },
+    {
+      "kind": "quote",
+      "quote": "이해도 통제도 못 하는 시스템을 만들면\nAI 경쟁에서 이길 수 없다.",
+      "quote_by": "조시 베커 · 캘리포니아 주 상원의원",
+      "eyebrow": "왜 지금인가",
+      "headline": "속도가 안전을 앞질렀다",
+      "body": "2027-28 회기 첫날 의사당 앞에서 발표했다. 롭 본타 주 법무장관이 공동 후원자로 나섰다.",
+      "foot": "2026.12.07",
+      "n": 2
+    },
+    {
+      "kind": "stat",
+      "stat_top": "연산 배분 내역",
+      "stat_arrow": "독립 검증을 거쳐",
+      "stat_bottom": "매달 공개",
+      "stat_strike": false,
+      "eyebrow": "무엇을 내야 하나",
+      "headline": "연산 장부를 매달 공개",
+      "body": "대형 개발사는 연산 자원을 위험 대응, 연구개발, 고객 서비스에 얼마씩 쓰는지 밝혀야 한다.",
+      "foot": "2026.12.07",
+      "n": 3
+    },
+    {
+      "kind": "stat",
+      "stat_top": "능력이 대응을 추월",
+      "stat_arrow": "그때 CalOES가 개입",
+      "stat_bottom": "연산에 상한",
+      "stat_strike": false,
+      "eyebrow": "언제 멈추나",
+      "headline": "위험이 앞서면 제동",
+      "body": "주 비상서비스국은 연산 상한, AI 연구 자동화 모델의 내부 배포 지연, 안전 연산 최소 비율을 정할 수 있다.",
+      "foot": "2026.12.07",
+      "n": 4
+    },
+    {
+      "kind": "quote",
+      "quote": "AI를 사람 손에 두려면 주 정부에\n속도계와 브레이크가 모두 있어야 한다.",
+      "quote_by": "레오니 쾨슬러 · Secure AI Project",
+      "eyebrow": "그래서 지금",
+      "headline": "속도계와 브레이크",
+      "body": "개입은 요건을 따져 하고, 사유가 사라지면 거둔다. 이제 남은 관문은 주의회 통과다.",
+      "foot": "2026.12.07",
+      "n": 5
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

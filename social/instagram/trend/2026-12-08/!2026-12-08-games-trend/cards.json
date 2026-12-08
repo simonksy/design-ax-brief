@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "issue": "AI 썼냐는 물음, 답이 갈린다",
+    "date": "2026.12.08",
+    "section": "GAMES",
+    "accent": "#2ec5c5",
+    "note": "원문 4건 대조(Game*Spark 12.04 JST, PC Gamer 12.06, TheGamer 12.06, IGN 12.07)와 Sweeney X 원글(12.07 09:49 UTC, @FNBRunderground 글에 단 답글 두 개 — 'No we're not.' 뒤 'Epic is all in on AI…') 확인. 고침: 카드·타임라인 날짜가 하루씩 밀려 있던 것(12.06/12.07/12.07/12.08)을 게재일 12.04/12.06/12.06/12.07로, 3장 'AI slop'은 원문 표현 'LLM slop'으로, 5장 'AI를 재고한다는 말'은 원글대로 'AI 사용을 내부 논의 중이라는 팬 계정 글'로, 인용 '전부'→'무엇이든'(Anything). Games without AI 참가 조건(AI 아트·음악·음성 금지)·운영 측 X 이미지 삭제, Knils 'zero AI assets' Reddit 발언·MCP 모딩, Epic 생성형 도구 사용 인정(올해 초) 확인. 4장 사진은 TheGamer 합성 썸네일(Epic 공식 이미지 아님)이라 빼고 quote로 — Epic 공식 미디어를 확인할 수 없었다. 사진 없음.",
+    "sources": [
+      "Game*Spark — 「生成AI不使用」のゲームショーケースを企画した運営が生成AIを多用していることにツッコミ (2026.12.04)",
+      "PC Gamer — Tabletop Simulator creator declares the game uses 'zero AI assets' after its massive 2.0 update arouses suspicion (2026.12.06)",
+      "TheGamer — \"That's Gemini And Claude\": Fortnite's New Skins Roasted For Looking AI-Generated (2026.12.06)",
+      "IGN — Tim Sweeney Says Epic Is 'All In on AI' as Accusations Over Its Use in Fortnite Intensify (2026.12.07)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 게임 · 12.04~12.07",
+      "thread": [
+        {
+          "d": "12.04",
+          "t": "금지전",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.06",
+          "t": "TTS 2.0",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.06",
+          "t": "새 스킨",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        },
+        {
+          "d": "12.07",
+          "t": "올인",
+          "c": "#2ec5c5",
+          "s": "GAMES"
+        }
+      ],
+      "thread_note": "AI를 썼냐는 물음에 지우기·부인·올인으로 답이 갈린다",
+      "eyebrow": "흐름 · 게임",
+      "headline": "AI 썼냐는 물음,\n답이 갈린다",
+      "body": "한 건씩 보면 해프닝이다. 사흘 사이 같은 물음에 이미지 삭제, '하나도 없다'는 부인, 'AI 올인'이 돌아왔다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.04",
+      "headline": "AI 금지 전시,\n주최 측이 AI를",
+      "body": "생성 AI 아트·음악·음성을 막은 'Games without AI'. 정작 운영 측이 X에 올린 AI 이미지가 지적받고 사라졌다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.gamespark.jp/article/2026/12/04/175683.html",
+      "_id": "gamespark-noai-showcase-organiser",
+      "stat_top": "참가작엔 생성 AI 금지",
+      "stat_arrow": "운영 측 SNS 이미지는",
+      "stat_bottom": "AI 지적·삭제",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.12.06",
+      "headline": "TTS 2.0,\nAI 에셋은 없다",
+      "body": "2.0 베타에 'LLM slop' 비난이 쏟아지자 제작자가 부인했다. '에셋'만 말했고 코딩 도구엔 말이 없었다.",
+      "foot": "2026.12.06",
+      "_src": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "_id": "tabletop-sim-zero-ai-assets",
+      "quote": "게임 안에도 밖에도\nAI 에셋은\n하나도 없다",
+      "quote_by": "Jason Henry(Knils) · Tabletop Simulator 제작자, Reddit"
+    },
+    {
+      "n": 4,
+      "kind": "quote",
+      "eyebrow": "2026.12.06",
+      "headline": "Fortnite 새 스킨,\nAI 같다는 반발",
+      "body": "실사풍 새 스킨에 'AI 같다'는 반발. Epic은 답하지 않았지만 올해 초 스킨 디자인에 생성형 도구를 쓴다고 했다.",
+      "foot": "2026.12.06",
+      "_src": "https://www.thegamer.com/fortnite-infinite-new-skins-ai-generated-allegations-backlash/",
+      "_id": "fortnite-infinite-ai-skins",
+      "quote": "Gemini와\nClaude",
+      "quote_by": "X 이용자 · 대표 새 스킨 두 개를 두고"
+    },
+    {
+      "n": 5,
+      "kind": "quote",
+      "eyebrow": "2026.12.07",
+      "headline": "Epic의 답은\n'AI 올인'",
+      "body": "Epic이 AI 사용을 내부 논의 중이라는 팬 계정 글에 Sweeney가 직접 '아니다'라고 답하고 이렇게 덧붙였다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+      "_id": "epic-sweeney-allin-ai",
+      "quote": "AI로 더 낫고 빠르게\n만들 수 있다면\n무엇이든 그렇게 한다",
+      "quote_by": "Tim Sweeney · Epic CEO, X"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
