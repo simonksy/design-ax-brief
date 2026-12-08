@@ -1,106 +1,106 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "medicine",
   "items": [
     {
       "rank": 1,
-      "title": "AI-guided screening algorithms to identify undiagnosed Hepatitis C in emergency department/inpatient and outpatient settings",
-      "url": "https://www.nature.com/articles/s41746-026-03512-6",
-      "source": "npj Digital Medicine",
+      "title": "A universal log for medical AI (MedLog)",
+      "url": "https://www.nature.com/articles/s41586-026-11510-7",
+      "source": "Nature",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-12-07T00:00:00Z",
+      "published_iso": "2026-12-08T00:00:00Z",
       "og_image": null,
-      "excerpt": "Researchers developed and validated machine-learning algorithms on EHR data to flag patients likely to have undiagnosed hepatitis C infection in emergency department, inpatient and outpatient settings, aiming to target HCV testing more efficiently.",
-      "rationale": "Patient-facing screening: EHR-based ML that finds undiagnosed (curable) hepatitis C across ED, inpatient and outpatient care — a concrete clinical deployment target, not previously carded."
+      "excerpt": "Harvard/Clalit-led consortium (with Google DeepMind, Mount Sinai AI Assurance Lab, Kaiser, WHO Europe) introduces MedLog, an open protocol for event-level logging of every medical-AI interaction; hospital pilots surfaced AI performance degradation during severe weather in an attendance-prediction model and increased lab testing after ICU deterioration alerts.",
+      "rationale": "Patient-safety infrastructure for hospitals: an open event-level logging standard for every clinical-AI interaction, with pilot findings (weather-driven model drift, more lab tests after ICU alerts); distinct from the 12-05 FDA/ECRI and 11-15 NHS monitoring cards."
     },
     {
       "rank": 2,
-      "title": "States are writing their own playbook as federal health AI rules remain murky",
-      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
-      "source": "Healthcare Dive",
+      "title": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+      "source": "Fierce Healthcare",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-12-07T08:45:45-05:00",
-      "og_image": "https://imgproxy.divecdn.com/8LRNjVp7pJo5yhr9MtNjjDQSkES-KtLbTkgDJFbd5Rg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-      "excerpt": "With federal oversight unsettled, states are setting their own rules on health AI, from chatbot disclosure requirements to ambient scribes and AI use in utilization review, leaving providers and vendors facing a patchwork of obligations.",
-      "rationale": "Regulator/clinician-facing map of state health-AI rules (chatbot disclosure, ambient scribes, utilization review) — what providers must comply with now; distinct from the 11-13 FDA/CMS-states collaboration card. Medicine only per brief."
+      "published_iso": "2026-12-07T21:00:00Z",
+      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y",
+      "excerpt": "Epic is expanding its AI interoperability strategy with bidirectional connectors that let outside AI agents access clinical data and act inside its EHR, opening clinical workflows to third-party agents as competition with vendors intensifies.",
+      "rationale": "EHR change that reaches clinicians: the dominant EHR now lets outside AI agents read and act inside clinical workflows via bidirectional connectors; new platform announcement, not previously carded."
     },
     {
       "rank": 3,
-      "title": "Talkspace Launches Tee for Enterprise, the Clinician-Supervised AI Mental Health Guide for Organizations",
-      "url": "https://www.prnewswire.com/news-releases/talkspace-launches-tee-for-enterprise-the-clinician-supervised-ai-mental-health-guide-for-organizations-302958278.html",
-      "source": "PR Newswire",
+      "title": "식약처, AI 활용 의약품 개발 가이드라인 마련…모델 신뢰성 평가에 방점",
+      "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
+      "source": "메디칼타임즈",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-07T14:00:00Z",
-      "og_image": "https://mmx.prnewswire.com/media/MS2026639/Talkspace-Logo.jpg?id=OA311",
-      "excerpt": "Talkspace, a UHS subsidiary, is extending Tee, its clinician-supervised AI mental health guide, to employers, health plans and specialty-care organizations, pairing AI support between sessions with licensed-therapist oversight and escalation.",
-      "rationale": "New product release reaching patients: a clinician-supervised AI mental-health guide with therapist escalation, now offered to employers and health plans; unrelated to the 11-24 MHRA mental-health airlock card beyond topic."
+      "published_iso": "2026-12-09T06:20:00+09:00",
+      "og_image": "https://pds.medicaltimes.com/Thumnail/20261208/1796715076.png",
+      "excerpt": "식약처가 AI를 활용한 의약품 개발 가이드라인을 마련해 AI 산출물을 규제 근거로 쓰기 위한 모델 신뢰성 평가 절차, 후기 임상시험 중 모델 변경, 외부 AI 모델 활용 고려사항을 구체화했다.",
+      "rationale": "Regulator release: Korea's MFDS guideline on using AI outputs as regulatory evidence in drug development (model credibility assessment, model changes during late-stage trials); a new official document, distinct from the MFDS AI reviewer 'Simbi' cards (11-30, 12-03) and the 11-28 adverse-event prediction card."
     },
     {
       "rank": 4,
-      "title": "Automated disease activity assessment in systemic lupus erythematosus using privacy-preserving large language models",
-      "url": "https://www.nature.com/articles/s41746-026-03486-5",
-      "source": "npj Digital Medicine",
+      "title": "Mount Sinai at SABCS 2026: external TAILORx validation of Artera multimodal AI digital pathology for distant metastasis and late recurrence",
+      "url": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium",
+      "source": "Mount Sinai",
+      "category": "medicine",
+      "tool": "Medicine",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "published_iso": "2026-12-08T00:00:00Z",
+      "og_image": "https://www.mountsinai.org/files/MSHealth/Assets/Global/Newsroom/2021/ISMMS-Spotlight-Placeholder-2col-770x420-3.jpg",
+      "excerpt": "Late-breaking SABCS 2026 abstract (Rima Patel, Icahn Mount Sinai) tests Artera's multimodal AI digital-pathology model for distant metastasis and late recurrence beyond the 21-gene recurrence score in an external validation of TAILORx - relevant to extended endocrine therapy decisions.",
+      "rationale": "Clinical validation in a landmark trial cohort: AI pathology prognostication beyond the 21-gene score that bears on extended endocrine-therapy decisions in breast cancer; primary institutional source for the same event as Artera's (blocked) release."
+    },
+    {
+      "rank": 5,
+      "title": "SABCS 2026: Insilico-designed, Menarini-licensed KAT6 inhibitor MEN2312 (ISM5043) preliminary Phase I results to be presented",
+      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226",
+      "source": "PR Newswire (via The Manila Times)",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-07T00:00:00Z",
+      "published_iso": "2026-12-09T01:31:17+08:00",
       "og_image": null,
-      "excerpt": "A locally deployed, privacy-preserving LLM pipeline scores the SLEDAI-2K lupus disease activity index from clinical notes, automating a labor-intensive assessment rheumatologists use to manage systemic lupus erythematosus.",
-      "rationale": "Clinician-facing: a locally run LLM that scores lupus disease activity (SLEDAI-2K) from notes — a privacy-preserving pattern for real clinic use; second and last nature.com pick."
-    },
-    {
-      "rank": 5,
-      "title": "New Research Shows that Younger Adults Lean on AI for Health Advice",
-      "url": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/",
-      "source": "MedCity News",
-      "category": "medicine",
-      "tool": "Medicine",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "published_iso": "2026-12-07T21:43:41+00:00",
-      "og_image": null,
-      "excerpt": "A new survey finds younger adults are more likely to turn to AI chatbots or social media for health advice, and that adults of all ages struggle to know when and where to seek care — a gap health systems are being urged to address.",
-      "rationale": "Patient-side data point: new survey on younger adults using AI chatbots for health advice and care-navigation gaps; new data release, distinct from the 11-15 Gallup comfort-with-AI-decisions card. Enrichment should confirm the survey's sponsor and numbers."
+      "excerpt": "Per SABCS 2026 abstracts, MEN2312 (ISM5043), an oral KAT6 inhibitor designed with Insilico's generative AI platform and licensed to Menarini, will have preliminary first-in-human Phase I results (monotherapy and with endocrine therapy, ER+/HER2- advanced breast cancer) presented as SABCS Poster Spotlight PS5-7 by MGH's Seth Wander on Dec 10.",
+      "rationale": "AI-designed drug reaching patients: first-in-human Phase I data for an AI-designed KAT6 inhibitor in ER+/HER2- advanced breast cancer; a different program and milestone from the 12-05 ISM9528 dosing card. Enrichment should confirm the abstract's actual safety/efficacy numbers."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.nature.com/articles/s41746-026-03512-6": {
+      "https://www.nature.com/articles/s41586-026-11510-7": {
         "verdict": "new",
-        "nearest": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
+        "nearest": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
         "new_action": ""
       },
-      "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/": {
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows": {
         "verdict": "new",
-        "nearest": "https://www.statnews.com/2026/11/03/fda-cms-collaborate-with-states-on-ai-heath-tech/",
+        "nearest": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
         "new_action": ""
       },
-      "https://www.prnewswire.com/news-releases/talkspace-launches-tee-for-enterprise-the-clinician-supervised-ai-mental-health-guide-for-organizations-302958278.html": {
+      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434": {
         "verdict": "new",
-        "nearest": "https://www.gov.uk/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
+        "nearest": "https://www.dailypharm.com/user/news/345295",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s41746-026-03486-5": {
+      "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s41746-026-03477-6",
+        "nearest": "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602",
         "new_action": ""
       },
-      "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/": {
+      "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226": {
         "verdict": "new",
-        "nearest": "https://www.healthcaredive.com/news/patient-comfort-with-ais-clinical-decisions-tied-to-provider-oversight-ga/874623/",
+        "nearest": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217",
         "new_action": ""
       }
     },
-    "note": "Pool of 11, no likely-repeat bands, no clusters. Dropped as duplicate: MedTech Dive 'FDA must keep pace with robotic tech, CDRH director says' — director's remarks at the FDA telesurgery/autonomous-robotics workshop carded 11-11 (medtechdive 'FDA seeks input on telesurgery, autonomous robotics'); a speech is commentary, no new decision/release (same call as 12-06 and 12-07 curators). Not picked (lower score, not dups): npj Digital Surgery in-theatre CV pilot (nature.com cap of 2; deployability-only pilot; OR computer vision carded 11-27 JAMA Surgery and 12-04 ORacle), STAT former-Harvard-dean op-ed (opinion), MedCity medical-coding adoption piece (advice column), ASHP Pharmacy Forecast PR (forecast), Geninus IntelliRVL SABCS PR (vendor pre-conference presentation notice, closer to target discovery). Cross-section: brief assigns state health-AI rules (#3) to medicine only; full exact-grep of published_urls.json not possible with Read-only tools on a large file — orchestrator archive scan should confirm none of the 5 URLs/events appear in another section. Outlets: nature.com x2, Healthcare Dive, PR Newswire, MedCity News."
+    "note": "Pool of 15, no likely-repeat bands, no clusters. Dropped as duplicate: RAPS 'FDA robotic medical device workshop' (history_match related -> 11-11 medtechdive 'FDA seeks input on telesurgery, autonomous robotics'; same workshop running story, no new decision/release; 12-08 curator made the same call on MedTech Dive's CDRH-director piece). Not picked (not dups): Fierce FSMB autonomous-AI oversight position (plausible follow-up to an archived STAT FSMB panel story whose URL is outside the 30-day digest, so nearest could not be named honestly; next in line if the orchestrator supplies the archive URL), 씨어스 모비케어 TGA (next-best; third foreign clearance of an existing device), GV20 Business Wire (body unreadable, per brief), Tempus Arc (pharma data product, business-leaning; history_match related to 11-25 MedPage readmissions card is topic-only), Horizon Surgical (startup feature), GenServe (vendor interview), npj PTSD and digital-twin papers (weak methods; PTSD history_match related to 12-06 trial-recruitment card is topic-only), STAT 12-02 newsletter (roundup, stale). Cross-section: full exact-grep of published_urls.json not possible with Read-only tools on a large file -- orchestrator archive scan should confirm none of the 5 URLs/events (MedLog, Epic agent connectors, MFDS AI drug-development guideline, Artera TAILORx, MEN2312) appear in another section; MedLog in particular could have been taken by science. Outlets: Nature, Fierce Healthcare, 메디칼타임즈, Mount Sinai, PR Newswire/Manila Times (5 distinct)."
   }
 }

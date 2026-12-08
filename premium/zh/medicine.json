@@ -7149,6 +7149,107 @@
           "x": "MDA-LeukoLens在检测循环APs方面表现出高灵敏度，整合形态学与实验室特征后诊断性能进一步提升。作者表示，研究结果支持将AI辅助（AI-assisted）外周血分析作为一种快速、微创且可扩展的方法，在不同临床环境中加快APL的识别。"
         }
       ]
+    },
+    "medicine/epic-agent-connectors": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+        },
+        {
+          "t": "p",
+          "x": "电子病历巨头 Epic 正在扩展其互操作性战略，允许外部 AI 智能体通过其 EHR 系统访问临床数据。公司计划在 2027 年第一季度推出 Model Context Protocol（MCP）服务器功能，初期基于其现有的 USCDI FHIR APIs 构建。"
+        },
+        {
+          "t": "p",
+          "x": "此举延续了 10 月推出的 Agent Factory“Connectors”。Connectors 让 Epic 的智能体——面向患者的 Emmie、面向临床医生的 Art 和面向收入周期的 Penny——能够访问外部数据源并在第三方应用中执行操作，减少“转椅式”（swivel-chair）工作。开发者创建的连接器将从 2027 年 3 月起上架 Epic Showroom，Epic 将向开发者收取分发费用。"
+        },
+        {
+          "t": "p",
+          "x": "负责 Agent Factory 开发的 Derek De Young 表示，最初的 MCP 功能为只读，但 Epic 打算加以扩展，未来可能允许外部智能体将信息写回 Epic。Epic 将使用 OAuth 对外部智能体进行身份验证。"
+        },
+        {
+          "t": "p",
+          "x": "De Young 说：“我们相信，最好的体验将是一种集成式体验，让这种智能直接嵌入工作流程。”William Blair 的一份报告指出，这一做法将 Epic 的智能体定位为编排层，第三方应用可能会越来越多地成为 Epic 的 AI 所使用的工具。"
+        }
+      ]
+    },
+    "medicine/mfds-ai-drugdev-guideline": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "随着韩国国内制药和生物企业越来越多地利用人工智能（AI）开发药物，食品医药品安全处（食药处）拟定了《利用人工智能（AI）开发药物时的考虑事项》指南草案，并开始征求意见。业界审查意见受理截至10日。"
+        },
+        {
+          "t": "img",
+          "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+          "cap": "食品医药品安全处着手制定指南，以消除利用AI开发药物时的监管不确定性。（AI生成图片）"
+        },
+        {
+          "t": "p",
+          "x": "指南补充了2024年的指导文件，提出了将AI产出用作监管依据时所需的模型可信度评估与生命周期管理方案。可信度评估程序分为7个步骤：▲定义关注问题 ▲定义使用情境 ▲评估模型风险 ▲制定可信度保障计划 ▲执行评估计划 ▲记录结果及与计划的偏离 ▲判断模型适当性。模型风险按低、中、高进行评估。"
+        },
+        {
+          "t": "p",
+          "x": "在后期确证性临床试验中，指南建议在数据库锁定和揭盲之前固定预处理流程和AI模型，并记录在统计分析计划中；同时认为试验期间最好不要采用增量学习。"
+        },
+        {
+          "t": "p",
+          "x": "即使使用外部AI模型，确认其适用性并管理产出使用过程的责任也在于开发企业和申请人。仅以提升工作效率为目的的AI使用不在适用范围内。"
+        }
+      ]
+    },
+    "medicine/artera-tailorx-sabcs": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Mount Sinai Tisch Cancer Center 的研究人员将于12月8日至11日在 2026 San Antonio Breast Cancer Symposium（SABCS）上发表关于乳腺癌治疗、精准医学、人工智能（AI）和生存的研究。多项报告将探讨用于预测乳腺癌复发和化疗获益的多模态 AI 与数字病理，其中包括基于 TAILORx 临床试验的研究。"
+        },
+        {
+          "t": "p",
+          "x": "由 Icahn School of Medicine 的 Rima Patel, MD 报告的一项最新突破（late-breaking）摘要，在 TAILORx 的外部验证中考察了 Artera 多模态 AI 数字病理模型在传统复发评分之外识别远处转移和晚期复发风险的能力（口头报告，Abstract 3415，12月9日；资深作者 Joseph A. Sparano, MD）。"
+        },
+        {
+          "t": "p",
+          "x": "Sparano 博士还将报告一项基于 H&E 的基因表达多模态多任务建模研究，该模型可在 TAILORx 中预测化疗获益、远处复发风险以及 21-gene Recurrence Score（快速报告，Abstract 2602，12月10日）。"
+        }
+      ]
+    },
+    "medicine/insilico-men2312-sabcs": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "MEN2312（ISM5043）是一款利用 Insilico Medicine 生成式 AI 平台设计的口服小分子 KAT6 抑制剂，其首次人体（first-in-human）I期研究的初步结果将在 SABCS 2026 的 Poster Spotlight 环节公布。Insilico 已于2024年将全球独家权益授权给 Menarini Group，交易价值超过5亿美元。"
+        },
+        {
+          "t": "p",
+          "x": "摘要 PS5-7 将由 Massachusetts General Hospital 的 Seth Wander 博士于2026年12月10日报告，内容涵盖 MEN2312 单药治疗以及与内分泌治疗（elacestrant 或 fulvestrant）的联合治疗，对象为接受内分泌治疗联合 CDK4/6 抑制剂后进展的 ER+/HER2− 晚期乳腺癌。"
+        },
+        {
+          "t": "p",
+          "x": "截至2026年9月，共入组88例患者：单药组53例，联合 fulvestrant 13例，联合 elacestrant 22例。单药组患者既往治疗线数中位数为4。77例患者的更新数据将于12月10日公布；新闻稿未披露任何疗效或安全性数据。"
+        }
+      ]
+    },
+    "medicine/hcv-ehr-screening-ml": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "相当一部分 HCV 感染者仍未得到诊断。University of Florida（佛罗里达大学）的研究人员开发并验证了基于机器学习（ML）的算法，即 EHR-based（基于 EHR）算法，专门用于在急诊科（ED）/住院和门诊环境中识别未确诊的 HCV 感染。"
+        },
+        {
+          "t": "p",
+          "x": "研究使用 2016 年 1 月至 2023 年 7 月的 OneFlorida+ all-payer（全支付方）电子健康记录数据库，建模纳入 356,095 名成人：ED/住院 74,500 人（HCV-positive 率：7.31%），门诊 281,595 人（HCV-positive 率：1.41%），并采用检测前 6 个月内的 275 个个体层面预测因子和 57 个区域层面预测因子。"
+        },
+        {
+          "t": "p",
+          "x": "在评估的四种 ML 算法中，梯度提升机（GBM）在两个队列中均取得最高区分度（C-statistic：ED/住院 0.931；门诊 0.897）。在 HCV 患者中，ED/住院队列的 91.47% 和门诊队列的 88.34% 落在风险最高的三个十分位内。"
+        },
+        {
+          "t": "p",
+          "x": "在 UF Health 数据（2023 年 8 月–2026 年 7 月；n = 96,554）中进行的时间验证显示，两种环境下的区分度均可接受（C-statistics >0.75），在本地重新训练模型后进一步提升（>0.8）。将该模型整合进临床工作流程，有望改善针对性 HCV 筛查和未确诊感染的发现。"
+        }
+      ]
     }
   }
 }

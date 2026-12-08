@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "science",
   "items": [
     {
@@ -8,13 +8,13 @@
       "category": "science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "Closed-loop optimization of ultra-fine FePt-BN-C granular media via automated data analysis and multi-objective active learning",
-      "url": "https://www.nature.com/articles/s41524-026-02416-z",
-      "source": "npj Computational Materials (Nature)",
-      "published_iso": "2026-12-03T10:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-      "excerpt": "NIMS (Japan) linked its RDE data platform with the NIMO active-learning software to search sputtering conditions for heat-assisted magnetic recording (HAMR) media; in two search cycles (~14 experiments out of ~480 combinations) it found FePt-BN-C films with ~5 nm grains and coercivity above 2 tesla, a route to >3 Tbit/in^2 hard drives.",
-      "rationale": "Measured, peer-reviewed result with concrete numbers (14 of ~480 experiments, ~5 nm grains, >2 T coercivity) and a tangible payoff (denser hard drives); AI active learning is the method."
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "published_iso": "2026-12-01T17:00:00+00:00",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "excerpt": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies (virtual-cell/perturbation model; borderline medicine).",
+      "rationale": "Primary-source model release from Google DeepMind (virtual-cell perturbation prediction); a named new model, distinct from the 11-22 phys.org virtual-cell study. Research tool, not a clinical deployment, so science per the brief."
     },
     {
       "rank": 2,
@@ -22,13 +22,13 @@
       "category": "science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "Researchers use AI to measure the surface tension of droplets 100 times faster than conventional methods",
-      "url": "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html",
-      "source": "Phys.org",
-      "published_iso": "2026-12-07T09:40:16-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-      "excerpt": "University of Hawaii at Manoa (Yi Zuo) built AiDSA, an AI model trained on hundreds of thousands of simulated droplet shapes that reads surface tension straight from a droplet photo, replacing iterative shape fitting; GPU-batched it takes 0.24 ms per image, >100x faster with closely matching results (Journal of Colloid and Interface Science).",
-      "rationale": "Fresh (12-07) physics/measurement-science result with a clear speedup (0.24 ms/image, >100x) that replaces a standard lab procedure."
+      "title": "Free tool uses clues from evolution to check AI predictions of protein shapes",
+      "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
+      "source": "Phys.org (University of Warwick)",
+      "published_iso": "2026-12-03",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+      "excerpt": "University of Warwick's browser-based CoEVFold uses coevolution across species to audit AlphaFold 3 predictions; it helped identify a 30-unit ring-shaped bacterial channel matching the experimental structure (PLOS Computational Biology).",
+      "rationale": "Free, browser-based tool researchers can use right away to sanity-check AlphaFold 3 output; confirmed against an experimental structure. Structure-checking, not design, so it's on the brief's OK list."
     },
     {
       "rank": 3,
@@ -36,13 +36,13 @@
       "category": "science",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Why your AI's 'bedside manner' might not matter as much as you think",
-      "url": "https://techxplore.com/news/2026-12-ai-bedside-manner.html",
-      "source": "Tech Xplore",
-      "published_iso": "2026-12-07T14:03:52-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-      "excerpt": "Northern Arizona University study (Information, Communication & Society): participants held live ChatGPT conversations about sleep problems framed as emotional, practical or mixed; ChatGPT mirrored the framing (more anxious language for distress), but those tone shifts did not predict trust, credibility ratings or willingness to reuse it.",
-      "rationale": "Human-subject experiment with a counterintuitive finding (tone mirroring does not drive trust); broad appeal and fresh (12-07)."
+      "title": "Machine learning-driven design of copper alloys for improving strength and conductivity",
+      "url": "https://www.nature.com/articles/s41467-026-80678-3",
+      "source": "Nature Communications",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "og_image": null,
+      "excerpt": "ML-guided composition screening plus microstructure engineering (elongated grains, radial <111> texture, Cr-rich nanoprecipitates) yields Cu-Cr-Zr wires that improve strength and electrical conductivity at the same time, made and measured experimentally.",
+      "rationale": "Experimentally made and tested alloy that breaks the usual tradeoff between strength and conductivity; a materials result with real-world use. No og_image, so ax-media must source an image."
     },
     {
       "rank": 4,
@@ -50,13 +50,13 @@
       "category": "science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "title": "Simple three-dimensional pose features support human and machine social scene understanding",
-      "url": "https://www.nature.com/articles/s42256-026-01347-0",
-      "source": "Nature Machine Intelligence",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-      "excerpt": "Qin et al. show a compact set of 3D body-pose features predicts human judgements of social interactions in video better than most of 350+ vision deep networks, improves DNN alignment with humans, and a behavioural experiment with synthetic videos gives causal evidence that 3D pose drives human social perception.",
-      "rationale": "Cognitive-science result comparing humans with 350+ vision networks plus a causal behavioural test; second nature.com card (cap 2)."
+      "title": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
+      "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
+      "source": "Universe Today",
+      "published_iso": "2026-12-08T21:24:49+00:00",
+      "og_image": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
+      "excerpt": "A Chinese team combined diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches for underlying formulas, to derive a model of lunar crater age and degradation rate.",
+      "rationale": "Freshest item (12-08). Uses symbolic regression to find a formula that can be read and checked, rather than an opaque model. Adds planetary science and a third outlet."
     },
     {
       "rank": 5,
@@ -64,43 +64,43 @@
       "category": "science",
       "accent": "#ff5a4d",
       "motif": "sphere",
-      "title": "Autonomous epitaxial atomic-layer synthesis via real-time computer vision of electron diffraction",
-      "url": "https://www.science.org/doi/10.1126/sciadv.aeh2935",
-      "source": "Science Advances",
-      "published_iso": "2026-12-04T18:59:01Z",
-      "og_image": null,
-      "excerpt": "Real-time closed-loop autonomous navigation of a multidimensional pulsed-laser-deposition parameter space, steered by computer vision on RHEED electron-diffraction patterns, to grow phase-pure epitaxial films of a metastable functional oxide with far fewer growth iterations.",
-      "rationale": "Primary-source autonomous-lab result (computer vision steering thin-film growth in real time); adds a fifth outlet. No og_image (science.org bot-walled) — ax-media must source an image."
+      "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
+      "url": "https://www.nature.com/articles/s42256-026-01367-w",
+      "source": "Nature Machine Intelligence",
+      "published_iso": "2026-12-07T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+      "excerpt": "ViSNet-PIMA learns long-range interatomic interactions so an AI force field predicts biomolecular energies and forces more accurately than existing approaches, enabling ab initio-quality biomolecular simulation.",
+      "rationale": "Peer-reviewed AI force field that captures long-range interactions, a known weak spot for ML potentials. Picked for spread across subfields (quantum chemistry) over a third life-science card. Second nature.com card (cap 2)."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.nature.com/articles/s41524-026-02416-z": {
+      "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
         "verdict": "new",
-        "nearest": "https://techxplore.com/news/2026-11-faster-discovery-rethink-ai-role.html",
+        "nearest": "https://phys.org/news/2026-11-ai-virtual-cell-technology-reveal.html",
         "new_action": ""
       },
-      "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html": {
+      "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://techxplore.com/news/2026-12-ai-bedside-manner.html": {
+      "https://www.nature.com/articles/s41467-026-80678-3": {
         "verdict": "new",
-        "nearest": "https://arxiv.org/abs/2611.16667",
+        "nearest": "https://www.eurekalert.org/news-releases/1153743",
         "new_action": ""
       },
-      "https://www.nature.com/articles/s42256-026-01347-0": {
+      "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters": {
         "verdict": "new",
-        "nearest": "https://www.psypost.org/human-brains-track-who-did-what-to-whom-in-ways-ai-language-models-dont-fmri-study-suggests/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.science.org/doi/10.1126/sciadv.aeh2935": {
+      "https://www.nature.com/articles/s42256-026-01367-w": {
         "verdict": "new",
-        "nearest": "https://www.nature.com/articles/s44460-026-00144-x",
+        "nearest": "https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109",
         "new_action": ""
       }
     },
-    "note": "Checked all 13 candidates against the 30-day history_digest; no candidate is a repeat of a published story, so nothing was dropped as a duplicate. SKIPPED per curator brief: #1 IPD RFDpoly/NA-MPNN (protein/nucleic-acid design trips the safety classifier); #8 CeMM DNA-CRAFT genetic switches (history_match 'related' to 11-12 AlphaGenome 2 and topically near the 12-04 genetic-switches card; computational-only, generic stock image; skipped to avoid classifier risk). Not picked (lower rank, not duplicates): #4 ViSNet-PIMA force field (deprioritized MLIP class), #7 CLARA (planned system, no result), #10 BabyLM (commentary), #11 Ai2 Vernier (deprioritized weather downscaling), #12 Hassabis MIT talk (opinion), #13 ScienceDaily fuel-cell catalysts (deprioritized, no image). #5 Science Advances epitaxy is a different study from the 12-03 nature.com 2D hetero-assembly robot card (different technique and material). Cross-section: no science candidate is named in the orchestrator's cross-section assignments; published_urls.json (5,578 lines) is too large to exact-grep with Read-only tools, so the orchestrator's post-curation archive scan should confirm the 5 URLs (especially the HAMR hard-drive paper vs gadgets and the ChatGPT trust study vs medicine). Diversity: 4 outlet domains (nature.com x2, phys.org, techxplore.com, science.org); subtopics materials, soft-matter physics, psychology, cognition, autonomous lab."
+    "note": "Checked all 12 candidates against the 30-day history_digest. None repeats a published story, so nothing was dropped as a duplicate. The 3 history_match tags are only 'related': CellGemma is a different model from the 11-22 phys.org virtual-cell study; the copper-alloy paper is a different material from the 12-01 halide solid-electrolyte card; Pasqal (not picked) is a different work from the 11-22 Qubrio card. SKIPPED per curator brief (safety classifier): #1 pCoMole protein shortening and #4 IPD RFDpoly RNA design. Not picked (lower rank, not duplicates): #2 DeepEST (third life-science card, no wet-lab validation, covers pathogen proteins); #7 AF3 MSA benchmark (third life-science/AF3 card next to CoEVFold); #9 ScienceDaily fuel-cell catalysts, #10 Ai2 Vernier downscaling and #12 Pasqal QML (all marked deprioritized). Cross-section: CellGemma is not in medicine's 30-day digest and is not named in the orchestrator's assignments. published_urls.json is too large to exact-grep with Read-only tools, so the orchestrator's post-curation archive scan should confirm all 5 URLs, especially CellGemma vs medicine. Diversity: 4 outlets (deepmind.google, phys.org, nature.com x2, universetoday.com); subtopics are virtual cell, structure-prediction QA, materials, planetary science and quantum chemistry."
   }
 }

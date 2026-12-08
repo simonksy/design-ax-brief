@@ -13989,6 +13989,120 @@
           "x": "同団体は、校正者が仕事を引き受ける前に、確認するのが人間による翻訳か機械翻訳かを知らされるべきだと主張している。"
         }
       ]
+    },
+    "movies/syntheyes-2027-headtrack": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "KkgBv2P84CU"
+        },
+        {
+          "t": "p",
+          "x": "Boris FXは3DトラッキングソフトSynthEyesの最新版、SynthEyes 2027をリリースした。新たなAI-basedヘッドトラッキングシステム、外部のAIツールからSynthEyesを操作するためのMCPサーバー、Gaussian Splattingソフトと連携するCOLMAPエクスポーターが加わった。"
+        },
+        {
+          "t": "p",
+          "x": "Head Track MLはシーン内の人の頭部をすべて自動で識別し、頭部ごとにオブジェクトトラックと完全にアニメーションするメッシュを生成する。全体の動きに加え、表情や発話による変形も捉える。"
+        },
+        {
+          "t": "p",
+          "x": "新しいModel Context ProtocolサーバーのSyMCPは、SynthEyesをClaudeやChatGPTなどのAIツールとつなぐ。ユーザーはシーン解析からPythonやSizzleスクリプトの生成・実行まで、自然言語のコマンドで操作できる。SyPy3は永続的な環境を保持するようになった。"
+        },
+        {
+          "t": "p",
+          "x": "COLMAPエクスポーターは「トラッキングしたソルブを学習用データセットへ直接送り込む」もので、LichtFeld Studio、Nerfstudio、Postshotなどのツールで使える。ほかにGeometry Constraints、Flame・Fusion・Nuke向けのOFXレンズ歪みプラグイン、カメラセンサーデータベース、刷新されたビューポートギズモが加わった。"
+        },
+        {
+          "t": "p",
+          "x": "SynthEyes 2027.0はWindows 10+、RHEL 8+ Linux、macOS 12.7.6+で動作する。永続ライセンスは$655、サブスクリプションは月$62または年$325である。2027年1月1日に値上げされ、永続ライセンスは$895になる。"
+        }
+      ]
+    },
+    "movies/vidu-s3-realtime-video": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+        },
+        {
+          "t": "p",
+          "x": "Viduが地域と収益の制限付きで、S3のアバター・映像編集のコードと重みを公開した。開発者はアバターと編集のモデルを自前のハードウェアでオフライン実行できるが、ライセンスは書面の許可がない限りUSなどの市場を除外する。提案中のvLLM-Omni統合はオフライン生成向けで、まだレビュー段階にあり、マージされていない。"
+        }
+      ]
+    },
+    "movies/holywater-tech-pictures": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+        },
+        {
+          "t": "p",
+          "x": "Foxがウクライナの縦型動画企業Holywaterに少数出資し、同社のMy Dramaプラットフォーム向けに200作品を約束してから一年あまりで、両社はそのうち40作品を制作した。Holywaterの代表Bogdan Nesvitによると、ソーシャルプラットフォームで5000万回以上再生されたヒットシリーズSecret Societyの長編映画化に向けた話し合いが始まっており、Foxのカタログから縦型フォーマットに向く作品の掘り起こしも進んでいる。"
+        },
+        {
+          "t": "p",
+          "x": "Deadlineの報道によると、HolywaterはAIコンテンツスタジオを立ち上げ、今年初めに買収したAI-assistedのVFX企業Jeynixからは撤退した。Holywater Tech Picturesは生成AIを使い、自社のMy Museプラットフォームと外部向けに、シリーズ、映画、ショートフォームを開発する。対象は縦型エンタメ、横型、ブランデッドやIP-drivenの作品に及ぶ。"
+        },
+        {
+          "t": "p",
+          "x": "Nesvitは「当社のAI制作能力は高く、ハイブリッドやAI制作への市場需要が大きいと気づいた」と述べ、「AI制作を検討している、あるいは配給先を探しているスタジオは、当社に来てほしい。制作を依頼し、IPを持ち込むことができる」と語った。AIをこの一年のマイクロドラマにおける「最大の変化」と呼ぶ一方、市場は中国が支配しているとも述べた。"
+        }
+      ]
+    },
+    "movies/trueshort-goodwatch-kids": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+          "cap": "Goodwatchのチーム"
+        },
+        {
+          "t": "p",
+          "x": "Hollywoodのベテランが支援するAI-nativeの映画スタジオ兼ストリーミングプラットフォームTrueShortは、子ども向けのAI版Netflixを見つけたと考えている。2歳から12歳の子どもを対象にしたアニメーション中心のプラットフォームGoodwatchは、火曜日に九つのオリジナル番組、計100エピソードでスタートし、4月までに300エピソードに達する見込みだ。"
+        },
+        {
+          "t": "p",
+          "x": "CEOで創業者のNate Tepperは「次のDisneyやNetflixはAIから生まれる。それを築くのは、技術を使って単に速いだけでなく、より良い物語をつくるアーティストだ」と語った。TrueShortは2月に始動し、Jeffrey Katzenbergらの投資家から1700万ドルを調達しており、アプリの有料会員は50,000人だという。"
+        },
+        {
+          "t": "p",
+          "x": "チーフクリエイティブオフィサーのHayden Schwartzが率いるLos Angelesの45人のチームは、Disney、Nickelodeon、Cartoon Network出身のベテランと新卒者が混在し、独自ソフトTrueStudiosを使って番組をアイデアから十日以内で完成させる「クリエイティブポッド」単位で動く。GoodwatchはRoku TV、タブレット、iPhone、Androidで月額$14.99である。"
+        }
+      ]
+    },
+    "movies/wan4-happywan-45s": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
+          "cap": "クレジット：PhotoGranary02 via Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "Alibabaの最新動画モデルHappyWanは、音声付き動画を一度に最大45秒まで生成できる。月曜日にこのモデルを公開したfalが明らかにした。開発者向けにAIモデルを実行するプラットフォームであるfalによると、HappyWanはWan 4.0とも呼ばれる。"
+        },
+        {
+          "t": "p",
+          "x": "これはAlibabaが8月に発表したWan3.0や、ByteDanceのSeedance 2.5より15秒長い。AlibabaはHappyWanについて独自の発表をしていない。"
+        },
+        {
+          "t": "p",
+          "x": "falによると、このモデルは1回のリクエストで画像50枚、動画10本、音声クリップ10本を含む最大70件のリファレンスを扱える。HappyWanはショットをまたいでキャラクターと舞台設定の一貫性を保つという。30以上の言語・方言でセリフや音楽も生成するとfalは説明する。"
+        },
+        {
+          "t": "p",
+          "x": "ユーザーはテキスト、画像、またはリファレンスの組み合わせから動画を作成でき、既存クリップの編集や延長も可能だ。falはHappyWanを、一度に45秒を生成する初のAI動画モデルだとしている。この主張を外部のテストで検証した例はまだない。"
+        },
+        {
+          "t": "p",
+          "x": "falでの価格はWan3.0と同じで、480pで毎秒$0.05、720pで$0.10、1080pで$0.20だ。falは12月14日まで50%割引を実施している。モデルの重みを公開するかは明らかにしておらず、Wan3.0の重みは非公開だった。"
+        },
+        {
+          "t": "p",
+          "x": "AI動画のランキングは中国企業が上位を占める。8月、Artificial Analysisのアリーナでテキストから動画を生成するモデルの上位10のうち9つが中国製で、AlibabaのWanとHappyHorseがそれぞれ2バージョンずつ入っていた。"
+        }
+      ]
     }
   }
 }

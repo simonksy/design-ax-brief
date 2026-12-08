@@ -13976,6 +13976,120 @@
           "x": "El grupo afirma que, antes de aceptar un encargo, los correctores deben saber si van a revisar una traducción humana o una automática."
         }
       ]
+    },
+    "movies/syntheyes-2027-headtrack": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "KkgBv2P84CU"
+        },
+        {
+          "t": "p",
+          "x": "Boris FX ha lanzado SynthEyes 2027, la última versión de su software de tracking 3D. La actualización añade un nuevo sistema de seguimiento de cabezas AI-based, un servidor MCP para controlar SynthEyes desde herramientas de AI de terceros y un exportador COLMAP para conectarlo con software de Gaussian Splatting."
+        },
+        {
+          "t": "p",
+          "x": "Head Track ML identifica automáticamente cada cabeza humana de una escena y genera para cada una un track de objeto y una malla totalmente animada, que capta el movimiento global y deformaciones como las expresiones faciales y el habla."
+        },
+        {
+          "t": "p",
+          "x": "SyMCP, un nuevo servidor Model Context Protocol, conecta SynthEyes con herramientas de AI como Claude y ChatGPT, de modo que los usuarios pueden controlarlo con órdenes en lenguaje natural: desde analizar escenas hasta generar y ejecutar scripts de Python o Sizzle. SyPy3 ahora mantiene un entorno persistente."
+        },
+        {
+          "t": "p",
+          "x": "El exportador COLMAP “lleva un solve de tracking directamente a un dataset listo para entrenar” para herramientas como LichtFeld Studio, Nerfstudio y Postshot. Otras novedades: Geometry Constraints, un plugin OFX de distorsión de lente para Flame, Fusion y Nuke, una base de datos de sensores de cámara y gizmos de viewport rediseñados."
+        },
+        {
+          "t": "p",
+          "x": "SynthEyes 2027.0 funciona en Windows 10+, RHEL 8+ Linux y macOS 12.7.6+. Las licencias perpetuas cuestan $655; las suscripciones, $62 al mes o $325 al año. Los precios suben el 1 de enero de 2027, y la licencia perpetua pasará a $895."
+        }
+      ]
+    },
+    "movies/vidu-s3-realtime-video": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+        },
+        {
+          "t": "p",
+          "x": "Vidu publicó el código y los pesos de S3 para avatares y edición de video con límites geográficos y de ingresos. Los desarrolladores pueden ejecutar los modelos de avatar y edición sin conexión en su propio hardware, pero la licencia excluye a US y otros mercados sin permiso por escrito. La integración propuesta con vLLM-Omni es para generación sin conexión y sigue en revisión; no se ha fusionado."
+        }
+      ]
+    },
+    "movies/holywater-tech-pictures": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+        },
+        {
+          "t": "p",
+          "x": "Poco más de un año después de que Fox tomara una participación minoritaria en la empresa ucraniana de video vertical Holywater y se comprometiera a 200 títulos para su plataforma My Drama, ambas han producido 40 de esas series. El director de Holywater, Bogdan Nesvit, dijo que han comenzado las conversaciones sobre una versión en largometraje de la exitosa serie Secret Society, que supera los 50 millones de visualizaciones en redes sociales, y que el catálogo de Fox se está explorando para formatos verticales."
+        },
+        {
+          "t": "p",
+          "x": "Deadline revela que Holywater ha lanzado un estudio de contenido con AI y se ha desprendido de Jeynix, empresa de VFX AI-assisted que compró a principios de este año. Holywater Tech Pictures usará AI generativa para desarrollar series, películas y contenido de formato corto tanto para su plataforma My Muse como para terceros, en entretenimiento vertical, horizontal y proyectos de marca e IP-driven."
+        },
+        {
+          "t": "p",
+          "x": "“Nos dimos cuenta de que nuestras capacidades de producción con AI son sólidas y de que existe una demanda de mercado significativa de producción híbrida o con AI”, dijo Nesvit. “Si eres un estudio que se plantea producir con AI o busca distribución, ven a nosotros; puedes encargarnos trabajo y traernos tu IP”. Calificó la AI como “el mayor cambio” del microdrama en el último año, aunque señaló que el mercado está dominado por China."
+        }
+      ]
+    },
+    "movies/trueshort-goodwatch-kids": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+          "cap": "El equipo de Goodwatch"
+        },
+        {
+          "t": "p",
+          "x": "TrueShort, el estudio de cine y plataforma de streaming AI-native respaldado por veteranos de Hollywood, cree haber encontrado la versión AI de Netflix para niños. Goodwatch, una plataforma basada en animación para niños de 2 a 12 años, se lanza el martes con 100 episodios repartidos en nueve series originales y prevé llegar a 300 episodios en abril."
+        },
+        {
+          "t": "p",
+          "x": "“El próximo Disney o Netflix saldrá de la AI, y lo construirán artistas que usen la tecnología para contar historias mejores, no solo más rápidas”, dijo el CEO y fundador Nate Tepper. TrueShort se lanzó en febrero, ha recaudado $17 millones de inversores como Jeffrey Katzenberg y asegura que su app tiene 50,000 suscriptores de pago."
+        },
+        {
+          "t": "p",
+          "x": "El equipo de 45 personas en Los Angeles, dirigido por el director creativo Hayden Schwartz, combina veteranos de Disney, Nickelodeon y Cartoon Network con recién graduados, y trabaja en “creative pods” que llevan una serie de la idea a su finalización en diez días con su software propio TrueStudios. Goodwatch cuesta $14.99 al mes en Roku TV, tabletas, iPhone y Android."
+        }
+      ]
+    },
+    "movies/wan4-happywan-45s": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
+          "cap": "Crédito: PhotoGranary02 via Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "HappyWan, el modelo de video más reciente de Alibaba, puede generar hasta 45 segundos de video con sonido de una sola vez, según fal, que lo puso a disposición el lunes. Fal, una plataforma que ejecuta modelos de IA para desarrolladores, afirma que HappyWan también se conoce como Wan 4.0."
+        },
+        {
+          "t": "p",
+          "x": "Son 15 segundos más que Wan3.0, que Alibaba lanzó en agosto, y que Seedance 2.5 de ByteDance. Alibaba no ha publicado un anuncio propio sobre HappyWan."
+        },
+        {
+          "t": "p",
+          "x": "Según fal, el modelo puede trabajar con hasta 70 referencias en una sola solicitud, entre ellas 50 imágenes, 10 videos y 10 clips de audio. Afirma que HappyWan mantiene la coherencia de personajes y escenarios entre planos. También genera diálogos y música en más de 30 idiomas y dialectos, según fal."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios pueden crear videos a partir de texto, una imagen o un conjunto de referencias, y editar o ampliar clips existentes. Fal presenta HappyWan como el primer modelo de video con IA que genera 45 segundos en una sola pasada. Ninguna prueba externa ha verificado aún esa afirmación."
+        },
+        {
+          "t": "p",
+          "x": "Los precios en fal son los mismos que los de Wan3.0: $0.05 por segundo a 480p, $0.10 a 720p y $0.20 a 1080p. Fal ofrece un 50% de descuento hasta el 14 de diciembre. No indica si los pesos del modelo son abiertos; los de Wan3.0 eran cerrados."
+        },
+        {
+          "t": "p",
+          "x": "Las empresas chinas lideran las clasificaciones de video con IA. En agosto, nueve de los 10 mejores modelos de texto a video en la arena de Artificial Analysis eran chinos, entre ellos dos versiones de Wan y dos de HappyHorse, ambos de Alibaba."
+        }
+      ]
     }
   }
 }

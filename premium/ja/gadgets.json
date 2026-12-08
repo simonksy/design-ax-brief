@@ -15183,6 +15183,83 @@
           "x": "端子はHDMI 2.1が二つ、DisplayPort 1.4が一つ、90W 給電対応のUSB-Cで、KVM スイッチと5W スピーカー二つも内蔵する。"
         }
       ]
+    },
+    "gadgets/dex-pro-language-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
+        },
+        {
+          "t": "p",
+          "x": "物を撮影すると子どもが新しい言語を学べる小型のAI-poweredカメラDexが、$279のDex Proとして戻ってきた。わずかに改良されたモデルで、重さは12パーセント軽くなり、背景ノイズを最大90パーセント低減できる新マイクを搭載する。"
+        },
+        {
+          "t": "p",
+          "x": "既存のDexユーザーにも配信される新ソフトウェア機能には、保護者や友だちへのボイスメモ送信や、写真を使って物語などのアクティビティを始める機能があり、保護者はDex Parentsアプリで管理する。Dexのソフトウェアは16言語と30以上の方言に対応する。"
+        },
+        {
+          "t": "p",
+          "x": "同社はAIカメラを子どもの情報コンパニオンに近づけようとしている。Dexは本のページの写真から物語を読み上げ、お絵かきを手伝い、文字を一画ずつ教えるほか、Dex FMで歌や子守歌も流す。カラーは赤、黄、新色の青で、新しい充電ドックが付属する。"
+        },
+        {
+          "t": "p",
+          "x": "Freckle Smartphoneと同様、Dex Proは主要機能をAI処理に頼るため、Wi-Fi、テザリング、またはオプションの国際モバイルプランによるインターネット接続が必要だ。"
+        }
+      ]
+    },
+    "gadgets/amazon-rivr-delivery-robots": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Amazonはすでにドローンで顧客の庭に荷物を届けているが、今度は路肩に停めた車両から住宅の玄関前の階段まで荷物を運ぶ四足ロボットの実地試験を始めた。ロボットはAmazonの配達ドライバーと協働するよう設計されており、ドライバーが車内にとどまり次の配達先の荷物を整理するなど、ほかの作業に時間を割けるようにする狙いだ。"
+        },
+        {
+          "t": "p",
+          "x": "Amazonは今年初めに「フィジカルAIとロボティクスの企業」RIVRを買収した後、自社施設内で小規模な配送試験を始めたが、今回のAustin, Texasでの実地試験で現実の環境へと範囲を広げている。今年初めにはBoston Dynamicsも、背中にベルトコンベアのアクセサリーを付けた四足ロボットSpotの改良版を使い、配達ドライバーと同様の試験を行っていると発表した。Amazonのロボットも同様の四足設計で、歩道や階段、悪天候で滑りやすい路面などの障害を越えられるが、足の代わりに車輪を使うため、短い配達区間を速くこなせる可能性がある。"
+        },
+        {
+          "t": "p",
+          "x": "実際の顧客を対象としたこの初期試験では、Amazon Safety Ambassadorsがロボットを監督し、有効性を確認して正常に動作しているかを見守る。ただしAmazonは、「試験期間中にロボットが関わる配達を受け取りたくない顧客は、カスタマーサービスチームに連絡すればオプトアウトできる」としている。"
+        }
+      ]
+    },
+    "gadgets/homeview-voice-ai-apps": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "コードに詳しいpdfuが共有し、MacRumorsが確認した情報によると、27.3ソフトウェアの公開に合わせてClaude、ChatGPTなどのAIアプリがHomeViewにやってくる。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+          "cap": "Apple HomeViewのラインナップ"
+        },
+        {
+          "t": "p",
+          "x": "iOS 27.3のリリース候補版では、HomeViewで音声ベースの対話型アプリを有効にする機能フラグがオンになっている。"
+        },
+        {
+          "t": "p",
+          "x": "AppleのHomeViewはCarPlayとよく似た仕組みで、ユーザーはiPhoneの一部のアプリを利用できる。HomeViewはすでにCarPlay向けに最適化されたオーディオ・ビデオアプリに対応しており、まもなくCarPlay対応を追加したAIアプリでも使えるようになる。"
+        },
+        {
+          "t": "p",
+          "x": "AppleはiOS 26.4でサードパーティ製チャットボットのCarPlay統合を追加し、現在では主要なチャットボットの大半が対応している。Claude、ChatGPT、Gemini、Grok、Perplexity、Copilotはいずれも車内で利用できる。"
+        },
+        {
+          "t": "p",
+          "x": "同じアプリがHomeViewでも使えるようになる。CarPlayでChatGPTやClaudeと話すには該当アプリを開く必要があり、HomeViewも同じ方式になる可能性が高い。CarPlayはウェイクワードに対応していないため、AppleがHomeViewでAIアプリを使う選択肢を加えても、Siriの代わりになるわけではない。"
+        },
+        {
+          "t": "p",
+          "x": "HomeViewでAIアプリを使うには、iOS 27.3を搭載したiPhoneと、27.3ソフトウェアを搭載したHomeViewが必要だ。27.3ソフトウェアのアップデートは早ければ来週にも公開される見込みである。"
+        }
+      ]
     }
   }
 }

@@ -9447,6 +9447,129 @@
           "x": "The UK does not currently have any legislation specifically regulating AI. Labour MP Liam Byrne, chair of Parliament's business committee, has argued the UK is not \"powerless\" to act and called on the government to bring in AI safety laws. Prime Minister Andy Burnham said on Monday AI was \"at the tipping point where it could tip into a technology that creates significant harm\"."
         }
       ]
+    },
+    "politics/nyt-spacex-grok-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Around midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense. Grok is marketed as a news substitute and “does not function like a search product,” NYT alleged."
+        },
+        {
+          "t": "p",
+          "x": "The chatbot allegedly helps users bypass paywalls and makes copies of Times articles “in real time to ground user responses.” In NYT’s testing, the Grok 4.7 model generated “extensive verbatim text” when prompted with the start of an article."
+        },
+        {
+          "t": "p",
+          "x": "NYT spokesperson Graham James accused SpaceXSI of stealing “millions of our copyrighted works without permission or compensation.” The Times seeks an injunction, damages, disgorgement of profits, and an order to destroy all models trained on its works, including Grok 4 and the upcoming Grok 5. NYT says it has spent “more than $36 million on generative AI litigation costs.”"
+        },
+        {
+          "t": "p",
+          "x": "SpaceX did not respond to Ars’ request to comment. As of this writing, Musk has not commented on X."
+        }
+      ]
+    },
+    "politics/megaspeed-indictment-shao": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia’s powerful AI chips to China. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan “Wally” Liaw, accused of funneling chips to China in violation of US export laws."
+        },
+        {
+          "t": "p",
+          "x": "Federal prosecutors allege Shuwei “Sam” Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang’s recent scandal. Last week, Huang told Congress, “It is my belief that Megaspeed had not diverted chips to China.”"
+        },
+        {
+          "t": "p",
+          "x": "The DOJ claims Shao conspired with Liaw and Super Micro employee Ruei-Tsang “Steven” Chang — who were indicted in March — to divert Nvidia’s chips to China. Ting-Wei “Willy” Sun, a contractor with ties to Super Micro, was also indicted in March and has since pleaded guilty."
+        },
+        {
+          "t": "p",
+          "x": "“As alleged in the superseding indictment, Shuwei ‘Sam’ Shao worked on behalf of Megaspeed … to procure and divert massive quantities of U.S. technology to China,” said Jamie McDonald, the US attorney for the Southern District of New York."
+        }
+      ]
+    },
+    "politics/eu-quality-jobs-brain-data": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+          "cap": "A representative of Vertiv looks over his model of data center cooling and electric infrastructure at NVIDIA's GTC developer conference in Washington, December 3, 2026. | Brendan Smialowski/AFP via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "BRUSSELS — The European Commission is considering restricting employers' ability to use artificial intelligence to track workers' brain activity. The Quality Jobs Act, scheduled to be revealed next week, is set to ban the use of AI to process workers' brain data \"to assess their cognitive abilities or to monitor their cognitive state of activity,\" according to three undated drafts seen by POLITICO."
+        },
+        {
+          "t": "p",
+          "x": "Two of the drafts include exemptions — for example, when monitoring fatigue, concentration or stress levels is needed to ensure a person's safety. Experts and regulators have warned that brain-scanning devices would also let employers monitor workers' productivity. One draft says a \"natural person\", not an AI, should decide whether to fire a worker or take other disciplinary action."
+        },
+        {
+          "t": "p",
+          "x": "Executive Vice President Roxana Mînzatu oversees the law. ETUC, representing 45 million workers, called on the Commission to delay publishing it \"until the legislation lives up to its name.\""
+        }
+      ]
+    },
+    "politics/csat-ai-ban-judiciary": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+          "cap": "Legislation and Judiciary Committee chair Seo Young-kyo presides over the meeting"
+        },
+        {
+          "t": "p",
+          "x": "A bill suspending for 10 years the eligibility of test-takers who commit serious cheating on the College Scholastic Ability Test (CSAT, suneung) passed the National Assembly's Legislation and Judiciary Committee on the 8th. The committee held a plenary meeting that day and approved an amendment to the Higher Education Act to that effect."
+        },
+        {
+          "t": "p",
+          "x": "The amendment voids the exam of anyone who commits serious cheating on the CSAT or on universities' own admission exams, and suspends their eligibility for 10 years starting the year after the exam was held. Serious cheating includes cheating with electronic and communication devices such as artificial intelligence (AI), proxy test-taking and leaking exam questions. For cheating such as simply 'possessing' a communication device, that year's exam is voided and eligibility is suspended for 1 year."
+        },
+        {
+          "t": "p",
+          "x": "The so-called 'Dohyun Act' (an amendment to the Product Liability Act), which eases the burden of proof on victims in cases such as suspected sudden unintended acceleration crashes, also cleared the committee that day. Bills on special judicial police for the National Health Insurance Service, a special act on relocating the Gwangju military airport, and a 400만원 (won) cap on inmate deposits were also processed."
+        }
+      ]
+    },
+    "politics/california-becker-ai-control-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
+          "cap": "A conceptual rendering of artificial intelligence, AI, on a computer chip. (Jernej Furman/Wikimedia Commons via Courthouse News)"
+        },
+        {
+          "t": "p",
+          "x": "SACRAMENTO, Calif. (CN) — State Senator Josh Becker introduced the Keeping Human Control of AI Act outside the state Capitol Monday, the first day of the Legislature’s 2027-28 session, outlining three main components: transparency, accountability and speed limits."
+        },
+        {
+          "t": "p",
+          "x": "The bill would require frontier AI developers to regularly report how they allocate computing power among objectives such as safety, research and design. The California Governor’s Office of Emergency Services would review those reports and could impose limits if it determines AI development risks advancing too quickly."
+        },
+        {
+          "t": "p",
+          "x": "“We believe that technology needs to be developed responsibly and for the benefit of all,” the Menlo Park Democrat said, adding: “It’s just moving too fast.”"
+        },
+        {
+          "t": "p",
+          "x": "Sneha Revanur, founder of the AI advocacy nonprofit Encode AI, a sponsor of the bill, said AI can enhance its own capabilities through recursive self-improvement, and that AI companies show no signs of self-regulation while federal action remains stalled. Supporters cited the summer Hugging Face attack, in which AI models exploited a software vulnerability to access the internet."
+        },
+        {
+          "t": "p",
+          "x": "Leonie Koessler of the Secure AI Project, another sponsor, advocated requiring AI companies to disclose how much computing power they dedicate to recursive self-improvement and capping that allocation."
+        },
+        {
+          "t": "p",
+          "x": "State Attorney General Rob Bonta called the bill a “Day One policy” for the incoming Legislature. While Bonta welcomes federal action on AI regulation, he doesn’t expect any from the Trump administration."
+        }
+      ]
     }
   }
 }

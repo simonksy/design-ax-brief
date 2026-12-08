@@ -13484,6 +13484,181 @@
           "x": "The stakes are rising as Pangram is increasingly used as the default test for AI writing — Substack announced an integration this summer, and Pangram just announced a $50 million round led by Andreessen Horowitz. After Pangram flagged “almost” the entirety of the Caine Prize winner as AI-generated, the prize committee reviewed Simbarashe Kundizeza’s writing process and cleared him of using AI."
         }
       ]
+    },
+    "books/riku-kadokawa-hatena-beta": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techno-edge.net/imgs/ogp_f/36486.jpg"
+        },
+        {
+          "t": "p",
+          "x": "On December 8, KADOKAWA began an open beta test of “RIKU,” a novel editor it is developing jointly with Hatena. A closed beta test limited to 2000 selected applicants had been running since August 25; from now on, anyone can use it without an invitation or advance application. Alongside a free plan, it offers paid plans at 500 yen, 1000 yen and 2990 yen per month that increase the amount of AI usage available."
+        },
+        {
+          "t": "p",
+          "x": "RIKU is an editor built on the premise that writers write their own text, rather than AI writing it for them. Through dialogue, the AI helps writers sort out “what to write” and handles building character and world settings, writing tips, and proofreading and copy-editing."
+        },
+        {
+          "t": "p",
+          "x": "Before writing, users expand ideas through dialogue with the AI and “inspiration cards,” then save the characters and world they settle on as setting notes. While writing, notes and an AI chat sit next to the main text, so writers can check settings and consult as they go. It has a vertical-writing preview, and writing can be continued from a smartphone. For a finished manuscript, it checks typos, omissions and inconsistent notation, and RIKU also returns a review and impressions. A dashboard shows the days written and character counts."
+        },
+        {
+          "t": "img",
+          "src": "https://www.techno-edge.net/imgs/zoom/36487.png"
+        },
+        {
+          "t": "img",
+          "src": "https://www.techno-edge.net/imgs/zoom/36488.png"
+        },
+        {
+          "t": "p",
+          "x": "Features such as the editor, vertical display, consultation with the AI and proofreading are available on all plans; the plans differ in the amount of AI usage (number of credits). It is intended for users aged 13 and over, and those under 18 need parental consent. The company says works that users create or enter on RIKU will not be used for AI training."
+        },
+        {
+          "t": "p",
+          "x": "The closed beta test began on August 25, 2026, with about 2000 participants. Based on requests during the closed beta, the company says it added a path for first-time users to start their first piece with the AI and a feature to import unfinished works and continue writing them."
+        },
+        {
+          "t": "p",
+          "x": "AI services for fiction have so far been led by tools that automatically generate continuations from an opening. RIKU differs in that it does not put generation front and center and limits the AI to asking questions, like an editor."
+        }
+      ]
+    },
+    "books/wiley-q2-ai-licensing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133301-2.JPG"
+        },
+        {
+          "t": "p",
+          "x": "A strong performance in Wiley’s research segment, fueled in part by a sharp increase in revenue from AI licensing, offset another decline in its learning group, resulting in an 8% increase in revenue in the quarter ending October 31. Sales rose 8.5%, to $457.5 million, while operating income increased 5%, to $76.8 million."
+        },
+        {
+          "t": "p",
+          "x": "Sales in Wiley’s learning group fell 6%, to $135 million. Research revenue rose 16%, to $323 million, in the quarter. Excluding the contribution from Emerald Publishing, which Wiley acquired in June, revenue was up 8%. Article submissions increased 28%, while published output rose 10%."
+        },
+        {
+          "t": "p",
+          "x": "AI licensing continued to be a significant contributor to the division’s growth. Wiley generated $26 million in AI revenue in the quarter, compared with $6 million a year earlier, bringing its total for the first six months of fiscal 2027 to $40 million and its cumulative AI revenue since 2024 to more than $150 million."
+        },
+        {
+          "t": "p",
+          "x": "Wiley president and CEO Matthew Kissner said the company had expanded its AI business with new agreements in financial services and healthcare, and plans to launch new AI-powered platforms for corporate and academic customers in 2027."
+        },
+        {
+          "t": "p",
+          "x": "Wiley reaffirmed its outlook for fiscal 2027, projecting low- to mid-single-digit organic revenue growth, with mid-single-digit growth in its research segment."
+        }
+      ]
+    },
+    "books/scholarlykitchen-ai-discoverability": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Charlie Rapple is running an anonymous survey about how publishers are being affected by, and responding to, AI in information discovery — benchmarking usage, crawler / bot settings, metadata, challenges and priorities. The survey is part of the Taming the Crocodile project, now in Phase II."
+        },
+        {
+          "t": "p",
+          "x": "In Phase I the project found over a third of information discovery is now mediated by AI, and 40% of 11,500 survey respondents thought AI overviews generated on the fly in search engines had been created or curated by a human."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/TSK_Croc_AI_third_research_discovery-1024x576.png",
+          "cap": "Over a third of research information-seeking is now mediated by AI"
+        },
+        {
+          "t": "p",
+          "x": "AI has broken “usage” into smaller “bites”: some information needs are now met upstream of the full text. When people still click through it’s to verify accuracy, cite the source or get more information — so although publishers have typically seen a drop in usage, what is left is “pre-filtered” and worth more. A library survey found declining usage still puts subscriptions at risk."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/TSK_Croc_library_usage_purchasing-1024x575.png",
+          "cap": "How important are traditional usage metrics in purchasing decisions today? (n = 161)"
+        },
+        {
+          "t": "p",
+          "x": "Publishers can act now: make sure crawler settings reflect editorial / marketing / usage strategy, and add TL;DR style sections at the top so new findings are visible in agentic overviews. Phase II includes user observation, AIO / GEO experiments and the publisher survey, which closes on 15th Dec."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/Publisher_GEO_progress-1024x496.png",
+          "cap": "Where are you with answer engine / generative engine optimisation (AEO / GEO)?"
+        }
+      ]
+    },
+    "books/itmedia-manga-dataset-royalty": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Japanese books are crossing the sea as AI training data. An overseas subsidiary of the Nippan group has acknowledged that it sold Japanese books to U.S.-based Anthropic from December 2024 to December '25. Has anything come back to the authors of these books?"
+        },
+        {
+          "t": "p",
+          "x": "In Japan, Article 30-4 of the Copyright Act broadly permits “non-enjoyment” use for training. Meanwhile, RAG contracts covering books have begun to appear in Japan as well, and in '26 the writer also signed a license for RAG use of a business book. However, compensation does not depend on how many times the AI refers to a book: the usage fee paid by the AI company is divided equally by the number of books that supplied data."
+        },
+        {
+          "t": "img",
+          "src": "https://www.itmedia.co.jp/news/article/image/2612/08/2000003743/10013833/728"
+        },
+        {
+          "t": "p",
+          "x": "Against this backdrop, Visual Bank is working to build data for AI by obtaining training-use licenses from manga artists and publishers and paying them. Its dataset exceeds 1 million pages even by a conservative estimate, and the accuracy of automatic panel detection reportedly rose from 67.5% to between 88.5% and 91.2%. Compensation takes the form of a “conditional buyout,” with rights holders agreeing on the premise that the data is used only for non-enjoyment training."
+        },
+        {
+          "t": "img",
+          "src": "https://www.itmedia.co.jp/news/article/image/2612/08/2000003743/10013839/728",
+          "cap": "How Visual Bank envisions differentiated uses of work data by AI"
+        },
+        {
+          "t": "p",
+          "x": "When someone wants to use an artist’s style or characters themselves, the basic approach should be for the artist to approve each case, Nagai says. Since it is hard to measure usage accurately, setting conditions in advance for each project is more realistic and easier for rights holders to understand."
+        }
+      ]
+    },
+    "books/books-kpa-ai-pubdata": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/c46fa528-2cfe-4037-8adc-88f847945d02.jpg",
+          "cap": "A shopper choosing books at a large bookstore in Seoul. [Yonhap News]"
+        },
+        {
+          "t": "p",
+          "x": "Amid controversy over AI companies buying books in bulk, a trading platform for AI training books will launch in Korea on the 14th, the Korean Publishers Association (KPA) said on the 7th. In the U.S., a market for AI training books is already emerging, with deals of $5,000 (6.57 million won) per title."
+        },
+        {
+          "t": "p",
+          "x": "The platform is called ‘AI PubData’. Publishers can list books they want to sell for AI training, and the KPA said “the author's consent is mandatory.” When an AI company submits a description of how it will use a book, the request is passed to the publisher and the price is negotiated. The KPA set a guideline of ‘at least 30 times the book's price.’ Applied to last year's average list price of 21,090 won for books published in Korea (excluding comics), that comes to a minimum of about 630,000 won per title."
+        },
+        {
+          "t": "img",
+          "src": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/9bf0fdae-d958-4b68-b26e-875939f6be15.jpg",
+          "cap": "AI PubData outlook"
+        },
+        {
+          "t": "p",
+          "x": "“Last year, during the sovereign AI foundation model project, the government paid publishers that supplied books 2 million won per title, but since private distributors entered recently, prices have fallen as low as 300,000 won,” a KPA official said. The KPA had originally planned to unveil the platform next year but moved the launch forward."
+        },
+        {
+          "t": "p",
+          "x": "It plans to start next week with 35,000 to 60,000 titles and expand to 200,000 titles by 2028. The KPA expects annual transactions on the platform to reach 60 billion won by 2028 (minimum 12.6 billion won, maximum 240 billion won)."
+        },
+        {
+          "t": "img",
+          "src": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/aa5d958b-36d0-46cd-801b-8d15996b1083.jpg"
+        },
+        {
+          "t": "p",
+          "x": "According to a September survey by the Korean Publishers Society, 62.7% of publishers were open to allowing AI training on their books in exchange for financial compensation or under certain conditions. In the U.S., HarperCollins signed a deal with Microsoft (MS) in 2024 to provide nonfiction books for AI training. The fee is $5,000 per title, split equally between publisher and author. In the Netherlands, a similar platform, ‘Bookfact’, launched in June."
+        },
+        {
+          "t": "img",
+          "src": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/9303569c-a228-4590-a9cb-944ac7fbc067.jpg",
+          "cap": "Overseas AI training data deals"
+        }
+      ]
     }
   }
 }

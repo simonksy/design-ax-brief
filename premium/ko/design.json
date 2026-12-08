@@ -21430,6 +21430,151 @@
           "x": "X와 SpaceXAI에서 디자인을 이끄는 Benji Taylor는 출시 게시물에 한 줄 답글을 달았다. \"on our benchmark\" please be serious."
         }
       ]
+    },
+    "design/canva-cora-agent-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+          "cap": "Cora는 Canva 전반의 템플릿을 참고해 디자인을 생성한다."
+        },
+        {
+          "t": "p",
+          "x": "Canva가 자사 포맷과 도구를 더 깊이 이해하는 새 AI 에이전트를 플랫폼에 들인다고 밝혔다. Cora라는 이 AI 에이전트는 Canva의 크리에이티브 제품군으로 프레젠테이션, 문서, 시트, 웹사이트, 소셜 미디어 게시물, 영상 등을 만든다. 사용자는 프롬프트를 쓰거나 Canva 편집기에서 결과물을 손보면 된다."
+        },
+        {
+          "t": "p",
+          "x": "Cora는 Canva가 사월 대규모 AI 2.0 업데이트 때 내놓았다가 비용과 서버 부하 우려로 곧 접은 AI 어시스턴트의 자리를 잇는다. 효율이 떨어지는 하위 에이전트를 여럿 돌리지 않고 단일 에이전트 하나가 플랫폼 전반에서 일한다. Canva가 부담하는 운영 비용도 90퍼센트 넘게 줄었다."
+        },
+        {
+          "t": "p",
+          "x": "“그것[Cora]은 브랜드가 무엇인지, 디자인 속 이미지가 어떤지, 템플릿이 무엇인지, 애니메이션·오디오·영상·그래픽·폰트가 어떤 모습인지 알고, 이 모두를 직접 다룰 수 있다”고 공동 창업자이자 최고제품책임자인 Cameron Adams는 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Cora는 사용자가 입력하는 동안 관련 템플릿을 제시하고, Canva는 Cora가 크리에이터의 템플릿을 쓸 때마다 보상한다고 밝혔다. 여러 단계로 된 지시를 따르고 백그라운드에서 작업하며, 디자인은 편집 가능한 개별 요소로 짠다. 미국(US), 캐나다, 영국(UK), 호주, 뉴질랜드의 무료·유료 사용자에게 순차 제공된다."
+        }
+      ]
+    },
+    "design/smashing-ds-docs-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AI 에이전트가 디자인 시스템 문서를 읽으면 어떻게 될까? zeroheight의 State of AI in Design Systems 보고서를 보면 실무자 123명 중 82%가 팀에서 AI를 쓰고 48%는 이미 MCP 서버를 운영한다. 그런데 자기 문서가 “매우 AI-ready”하다고 본 비율은 17%에 그쳤다. Luke Murphy는 AI 에이전트에게 문서를 읽히고 개발자가 물을 법한 질문을 던지는 무료 도구 DS ARC를 만들었다."
+        },
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+          "cap": "DS ARC"
+        },
+        {
+          "t": "p",
+          "x": "수백 개 디자인 시스템에서 약 1,000번 돌려 보니 에이전트를 계속 넘어뜨린 것은 배관이 아니라 글이었다. 가장 흔한 문제는 빈틈, 특히 props였다. 파일럿 실행에서는 네 시스템 중 세 곳이 props 질문에 아예 답하지 못했다. 같은 질문을 되풀이했을 때 산문형 답변끼리 겹친 단어는 28에서 61% 사이에 불과했다. “keyboard accessible”이라는 설명은 어떤 키가 무슨 일을 하는지 끝내 밝히지 않았다."
+        },
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+          "cap": "zeroheight의 데모 디자인 시스템 Baseline에 텍스트로 적은 Props."
+        },
+        {
+          "t": "p",
+          "x": "해법은 Design System Documentation Spec(DSDS)에서 찾는다. API를 데이터로 페이지에 올리고, 규칙의 강도(must, must-not, should, should-not)를 밝히고, 허용되지 않는 것을 적고, 키 이름을 명시한다. 생성할 수 있는 것은 생성하되 디자인과 코드가 어긋나면 에이전트가 그 차이를 알리고 멈춰야 한다."
+        }
+      ]
+    },
+    "design/nurb-ios-printable-parts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+        },
+        {
+          "t": "p",
+          "x": "nurb가 무료 iPhone·iPad 앱 1.2.0 버전을 선보였다. 타이핑이나 받아쓰기, 사진 전송으로 AI 에이전트에게 3D 프린팅 가능한 부품을 요청하고 결과를 3D 화면으로 확인한다. Mac용 nurb 데스크톱 애플리케이션과 짝을 이루는 앱이다. 데스크톱 앱은 사용자가 이미 비용을 내고 쓰는 AI 에이전트(Claude Code, Codex, Gemini, Cursor, Grok)를 CAD 환경에 붙이고, 이 환경이 모델마다 출력 제약을 검사한다."
+        },
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+          "cap": "nurb 데스크톱 화면. 이미지 제공: nurb."
+        },
+        {
+          "t": "p",
+          "x": "부품은 저마다 짧은 Python 함수로 작성되고 기본값은 조정 가능한 파라미터가 된다. 형상은 build123d를 거쳐 Open CASCADE Technology(OCCT) 커널 위에 B-rep 솔리드로 저장된다. 추정치에는 누군가 캘리퍼스로 확인할 때까지 표시가 붙어 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+          "cap": "Iphone에 표시된 nurb. 이미지 제공: nurb."
+        },
+        {
+          "t": "p",
+          "x": "솔리드 모델에는 45도를 넘는 오버행, 최소 벽 두께, 뒤틀림 위험, 빌드 볼륨 적합성 등 열다섯 가지 규칙이 걸린다. 출력 시간과 필라멘트 양은 Bambu Studio, OrcaSlicer, PrusaSlicer의 로컬 사본으로 추정하며, 프린터 프로필도 27개 담았다."
+        }
+      ]
+    },
+    "design/uxcollective-designers-ai-evals": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+        },
+        {
+          "t": "p",
+          "x": "팀이 AI 제품을 어떻게 평가할지 정하는 일은 곧 “좋음”이 무엇인지 정의하는 일이다. AI가 사용자의 작업을 제대로 끝내는지, 정확하고 적절한 답을 내는지, 안전하게 동작하는지, 예외 상황을 처리하는지, 경험이 일관된지를 따진다. 디자이너도 이 결정에 끼어야 하지만 평가 기준이 다 정해진 뒤에야 합류하거나 아예 빠지는 경우가 많다."
+        },
+        {
+          "t": "p",
+          "x": "AI 시스템은 기술 평가를 모두 통과하고도 사용자 앞에서는 실패할 수 있다. Figma는 Make 평가에 디자이너와 프로덕트 매니저를 참여시켜 약 1,000개 사례를 모았고, 모든 결과를 1에서 4까지 두 가지 척도로 채점했다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+        },
+        {
+          "t": "p",
+          "x": "디자이너가 차이를 만들 지점은 세 곳이다. 기준을 쓰고(시스템에 정보가 없으면 추측하지 말고 무엇이 빠졌는지 말하게 한다), “golden path illusion(정상 경로 착시)”에 빠지지 않게 테스트 세트를 점검하고, Jakob Nielsen의 1994년 심각도 척도로 실패에 순위를 매긴다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+        },
+        {
+          "t": "p",
+          "x": "“AI 제품을 만드는 디자이너라면 평가를 기술 팀에만 맡기지 마라.” — SAP의 Chief Design Officer, Arin Bhowmick."
+        }
+      ]
+    },
+    "design/runway-gpj-event-previs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
+        },
+        {
+          "t": "p",
+          "x": "Project Worldwide 네트워크의 체험 마케팅 회사 George P. Johnson(GPJ)은 33개가 넘는 사무소를 두고 약 두 시간마다 세계 어딘가에서 새 행사를 연다. 이 회사는 Runway로 시각화를 앞당겨, 고객이 행사장을 짓기 전에 미리 경험해 보게 하는 방법을 찾는 중이다."
+        },
+        {
+          "t": "p",
+          "x": "EMEA·인도 지역 SVP 겸 크리에이티브 총괄 Jorge Narváez-Arango는 여섯 개 시간대에 걸친 100명 넘는 크리에이티브 인력을 이끈다. 그의 팀은 하이브리드 공정을 시험 중이다. 디자이너가 기존 3D 도구로 공간 구조와 스케일, 비례를 먼저 잡으면, 그 모델 위에서 조명·분위기·소재·사람의 움직임을 탐색하는 AI-generated 이미지를 만든다. 이렇게 나온 탐색안을 Runway가 콘셉트 영상으로 바꾼다."
+        },
+        {
+          "t": "p",
+          "x": "그가 자주 꺼내 쓰는 기능은 텍스트를 프롬프트로, 프롬프트를 이미지로, 이미지를 영상으로 잇는 Workflows다. 팀은 Runway Agent도 써 보고 있다. “AI는 크리에이티브 디렉션을 대체하지 않는다. 오히려 크리에이티브 디렉션을 더 중요하게 만든다.”"
+        },
+        {
+          "t": "video",
+          "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Runway를 쓰면 콘셉트 반복 작업이 25–30% 빨라진다. 아낀 시간은 변형안을 늘리고 프로젝트당 영상, 팀당 프로젝트 수를 늘리는 데 다시 쓴다."
+        }
+      ]
     }
   }
 }

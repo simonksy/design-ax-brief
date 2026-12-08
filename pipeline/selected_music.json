@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "music",
   "items": [
     {
       "tool": "Music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch",
-      "published_iso": "2026-12-07T20:00:00+00:00",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
-      "excerpt": "Suno's planned 'Human-Authored' label marks songs with meaningful human creative input; TechCrunch notes the badge does not mean no or minimal AI was used in creation.",
-      "rationale": "Suno's new opt-in Human-Authored badge and Liner Notes are a concrete product change for creators on the biggest AI music platform; TechCrunch adds the critical caveat."
+      "title": "Magenta RealTime 3: A Full-Duplex Live Accompaniment Model",
+      "url": "https://magenta.withgoogle.com/magenta-realtime-3",
+      "source": "Google Magenta",
+      "published_iso": "2026-12-08T07:00:00-08:00",
+      "og_image": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero-thumbnail.jpg",
+      "excerpt": "Google's Magenta team released Magenta RealTime 3 (MRT3), an open-weights audio-to-audio model that listens to a live input stream and plays along in real time, steerable by style and role. It ships as a macOS app running locally on Apple Silicon via an open-source C++/MLX engine, with code on GitHub and weights on Hugging Face.",
+      "rationale": "Primary-source release of an open-weights live-accompaniment model that musicians can run locally on a Mac today - the most actionable item in the pool."
     },
     {
       "tool": "Music",
       "accent": "#0070f3",
       "motif": "sphere",
-      "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
-      "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
-      "source": "The Guardian",
-      "published_iso": "2026-12-07T06:00:17+00:00",
-      "og_image": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c",
-      "excerpt": "A leaked major-label report seen by the Guardian shows AI-generated tracks with millions of plays streaming unlabelled on Spotify, Apple Music, YouTube, Tidal and Deezer; Apple says it is asking partners to add AI tags, while Deezer labelled most consistently.",
-      "rationale": "Original reporting on a leaked label audit comparing AI labelling across five DSPs, plus Apple's new partner-tag request; Guardian is the primary over Hypebot's rewrite."
+      "title": "Introducing Audio Effects in ElevenCreative",
+      "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+      "source": "ElevenLabs",
+      "published_iso": "2026-12-07T12:00:00+00:00",
+      "og_image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp",
+      "excerpt": "ElevenLabs added Audio Effects to ElevenCreative: users choose where a voice is, what it is coming through (phone, radio, etc.) and what is happening around it, then generate the processed audio in one AI step, collapsing part of audio post-production.",
+      "rationale": "New shipped feature that turns room/device/ambience processing into one generative step - a concrete change to audio post workflow (distinct from iZotope Nectar 5)."
     },
     {
       "tool": "Music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song's chorus from a prompt naming only him",
-      "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
-      "source": "Music Business Worldwide",
-      "published_iso": "2026-12-07T15:10:16+00:00",
-      "og_image": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-      "excerpt": "Iowa-based indie artist Zanther has sued Udio, alleging a prompt naming only him produced output recreating his song's chorus; he seeks up to $150,000 per song and destruction of all copies, including those in Udio's datasets.",
-      "rationale": "A new lawsuit from an independent artist (not a major label) with a prompt-to-chorus regurgitation claim - a fresh filing, distinct from the Sony/Udio discovery order."
+      "title": "China Mobile's Migu Music Officially Launches AI Music App MGC — With Voice-Cloning Tools, 'Watermark-Free Downloads'",
+      "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/",
+      "source": "Digital Music News",
+      "published_iso": "2026-12-07T20:25:35+00:00",
+      "og_image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+      "excerpt": "Migu Music debuted MGC Music at the 2026 China AI Conference in Chengdu, a 'Chinese style' creation platform offering song/vocal/lyric generation plus AI mastering, voice cloning, audio-to-MIDI and music-video tools, with watermark-free downloads; Migu claims it beats Lyria, Eleven Music and MiniMax Music.",
+      "rationale": "Commercial launch of a state-carrier-backed AI music app with voice cloning and watermark-free exports - a new product action beyond the 12-06 research-paper card."
     },
     {
       "tool": "Music",
       "accent": "#7928ca",
       "motif": "sphere",
-      "title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
-      "url": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
-      "source": "Billboard",
-      "published_iso": "2026-12-07T08:00:00+00:00",
-      "og_image": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-      "excerpt": "The Ivors Academy confirmed that music containing portions generated by artificial intelligence will be ineligible for its 2027 awards, as part of a wider set of rule changes.",
-      "rationale": "Formal 2027 eligibility rule barring music with AI-generated portions - a concrete rule change songwriters entering the Ivors must follow."
+      "title": "Google Recorder officially hands music generation duties over to Gemini",
+      "url": "https://www.androidauthority.com/google-recorder-music-generation-3743580/",
+      "source": "Android Authority",
+      "published_iso": "2026-12-07T19:34:57+00:00",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+      "excerpt": "Google is retiring the song-making tool that Pixel's Recorder app gained with the Pixel 10 and now points users to Gemini, whose music generation tools take over composing from vibes or short samples.",
+      "rationale": "Shipped product change consolidating Google's consumer music generation into Gemini - tells Pixel users where the feature now lives."
     },
     {
       "tool": "Music",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "title": "Free Polyphonic Pitch Editor, PitchNet 1.0, Now Available",
-      "url": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
-      "source": "Synthtopia",
-      "published_iso": "2026-12-07T13:49:48+00:00",
-      "og_image": "https://www.synthtopia.com/wp-content/uploads/2026/12/pitchnet-polyphonic-pitch-editor.jpg",
-      "excerpt": "Session Loops released PitchNet 1.0, a free AGPL pitch editor that detects and edits individual notes in polyphonic audio, combining neural pitch detection and resynthesis with a PSOLA engine for vocals.",
-      "rationale": "Free, open-source neural polyphonic pitch editor - a tool producers can download and use today, balancing the policy-heavy picks."
+      "title": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music",
+      "url": "https://arxiv.org/abs/2612.10455",
+      "source": "arXiv (cs.SD)",
+      "published_iso": "2026-12-07T06:52:50Z",
+      "og_image": null,
+      "excerpt": "The paper frames AI-vocal misuse as real-vs-synthetic singer verification, shows speaker-verification models that work on real singing fail on synthetic vocals, and proposes TIMBRETRACE, which adapts them with mixed real-synthetic supervision to trace which real singer an AI vocal imitates.",
+      "rationale": "Single research pick: tracing which real singer an AI vocal imitates speaks directly to the voice-likeness disputes dominating the section, distinct from the 11-26 IncrementDET detector."
     }
   ],
   "dedup": {
     "checks": {
-      "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": {
+      "https://magenta.withgoogle.com/magenta-realtime-3": {
         "verdict": "new",
-        "nearest": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+        "nearest": "https://www.semafor.com/article/11/17/2026/inside-googles-push-to-make-ai-the-new-auto-tune",
         "new_action": ""
       },
-      "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report": {
+      "https://elevenlabs.io/blog/introducing-audio-effects": {
         "verdict": "new",
-        "nearest": "https://www.rollingstone.com/music/music-news/tidal-bans-ai-music-1235663794/",
+        "nearest": "https://www.musicradar.com/music-tech/izotopes-nectar-5-introduces-a-clever-new-way-to-add-effects-to-vocals-one-word-at-a-time",
         "new_action": ""
       },
-      "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/": {
-        "verdict": "new",
-        "nearest": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
-        "new_action": ""
-      },
-      "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/": {
+      "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/": {
         "verdict": "follow-up",
-        "nearest": "https://www.bigissue.com/culture/music/ai-composers-ivors-awards/",
-        "new_action": "Ivors Academy officially published its 2027 awards rule changes, making music with AI-generated portions ineligible (11-09 card covered the new Composer Awards' stance, not this formal eligibility rule)."
+        "nearest": "https://arxiv.org/abs/2612.01638",
+        "new_action": "Official commercial launch of the MGC Music app (voice cloning, AI mastering, audio-to-MIDI, watermark-free downloads) at the 2026 China AI Conference; the 12-06 card was only the MiguMusic V1.0 research paper."
       },
-      "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/": {
+      "https://www.androidauthority.com/google-recorder-music-generation-3743580/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
+      },
+      "https://arxiv.org/abs/2612.10455": {
+        "verdict": "new",
+        "nearest": "https://arxiv.org/abs/2611.32023",
+        "new_action": ""
       }
     },
-    "note": "Dropped as duplicates/same-story: #1 Music Ally Suno badges (same story as TechCrunch #2, kept TC); #3 Variety / #4 Billboard / #17 CMU YouTube demonetisation reactions (12-05 YouTube blog card; reactions/endorsement only, and brief bars pairing with Suno badges); #7 Hypebot (cluster c5, same leaked report as Guardian #6); #10 WIRED Tidal (likely-repeat of 11-25 Rolling Stone Tidal ban, no new action); #8 Migu MGC (follows 12-06 MiguMusic V1.0, low per brief). Not picked on score: mk.co.kr YouTube Korea AI-disclosure notice (off-list, implementation of 12-05 YouTube policy), Newsis Intract interview, Google Recorder->Gemini (off-list), Paintiano, King's AI principles (AI-copyright absence commentary), Celia Cruz Wrapped (Dec 2, older), three arXiv papers. Cross-section: no music candidate is named in the brief's binding archive.json assignments; picks span 5 distinct outlets (TechCrunch, Guardian, MBW, Billboard, Synthtopia)."
+    "note": "Dropped as duplicate: #3 Mixmag Carl Craig / Suno class action - he is one of the plaintiffs in the amended Isbell complaint already carded 11-26 (MBW, The Chicks + 16 plaintiffs) and 11-27 (CMU, judge declines to dismiss); a named-plaintiff profile is no new filing. Not picked on score/brief: #2 Synthtopia Korg logue-SDK vibe coding (feature with no release; overlaps 11-28 MusicRadar 'AI revolution coming for your electronic instruments' and 11-29 Verge MPC vibe-coded firmware), #7 MusicJudge and #9 R2Sing arXiv (brief caps arXiv at 1; R2Sing is related to 12-05 Mureka-Synth), #10 Newsis Intract interview (interview, no new release), #11 Newsis musical (weak music relevance). Cross-section: no music candidate appears in the brief's binding assignments; exact published_urls.json grep not possible with this agent's tools - orchestrator should confirm Magenta RT3 / ElevenLabs Audio Effects did not run in gadgets/movies. Picks span 5 distinct outlets."
   }
 }

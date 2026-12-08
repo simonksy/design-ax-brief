@@ -1,607 +1,215 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "marketing",
   "cards": [
     {
-      "id": "pomelli-promo-video",
+      "id": "adora-creative-agent-beta",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google Pomelli\n사진을 짧은 홍보 영상으로",
-      "body": "Pomelli가 사진이나 클립으로 홍보 영상·하이라이트 릴·모션 이미지를 만든다.",
-      "mini_headline": "Pomelli, 홍보 영상 기능 추가",
+      "headline": "Adora 에이전트가\n광고 초안 쓰고 승인 대기",
+      "body": "Adora 베타 에이전트가 네 플랫폼 광고를 보고 새 소재를 만들어 승인에 부친다.",
+      "mini_headline": "Adora 에이전트, 다음 광고 초안",
       "tool": "Marketing",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+      "source": "PPC Land",
+      "url": "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/",
       "accent": "#ff8a3d",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "동네 카페든 부티크 스킨케어 브랜드든, 자기만의 카테고리를 새로 여는 차세대 혁신 기업이든 고품질 홍보 영상에 필요한 건 사진과 영상 클립뿐이다. Google Labs는 오늘 실험적 AI 마케팅 도구 Pomelli에 새 영상 형식 세 가지를 들여왔다."
-          },
-          {
-            "t": "p",
-            "x": "사진으로 홍보 영상 만들기: 매장·작업·제품 사진 몇 장이면 음악과 텍스트를 얹고 브랜드 색상·글꼴로 꾸민 세로형 멀티 장면 영상이 나온다."
-          },
-          {
-            "t": "p",
-            "x": "폰 클립으로 하이라이트 릴 만들기: 공유한 원본 영상에서 Pomelli가 가장 좋은 순간을 골라 이어 붙인다. 원하면 자막과 음악도 넣는다."
-          },
-          {
-            "t": "p",
-            "x": "정지 사진을 모션 이미지로: 어떤 정지 이미지든 소셜 피드에서 눈길을 끄는 짧은 반복 영상 클립으로 바꿔 준다."
-          },
-          {
-            "t": "p",
-            "x": "완성한 영상은 내려받아 소셜 미디어에 올리면 된다."
-          },
-          {
-            "t": "p",
-            "x": "이 실험 기능은 Pomelli를 쓸 수 있는 국가의 18세 이상 사용자에게 영어로 무료 제공된다. 결과는 다를 수 있다. Pomelli를 써 보고 의견을 들려 달라."
-          },
-          {
-            "t": "video",
-            "yt": "zPcL_ovmgPE"
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Google's Pomelli turns photos\ninto short promo videos",
-          "body": "Pomelli now builds promo videos, highlight reels and motion images from a few photos or phone clips.",
-          "mini_headline": "Pomelli adds promo videos",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "For your business, whether it’s a local cafe, boutique skincare line, or the next disruptor in a category all its own, your photos and video clips are all you need to create a high-quality promotional video. Today, we’re introducing three new kinds of video formats to Pomelli, our experimental AI marketing tool from Google Labs."
-              },
-              {
-                "t": "p",
-                "x": "Create a promo video from your photos: Turn a few shop, job, or product photos into a vertical, multi-scene video with music and text styled in your brand’s colors and fonts."
-              },
-              {
-                "t": "p",
-                "x": "Generate a highlight reel from your phone clips: Pomelli finds and stitches the best moments from your shared raw footage with optional captions and music."
-              },
-              {
-                "t": "p",
-                "x": "Animate still pictures into motion images: Turn any static image into an eye-catching, short looping video clip to grab attention on social feeds."
-              },
-              {
-                "t": "p",
-                "x": "Once your video is generated, you can download and share it on socials."
-              },
-              {
-                "t": "p",
-                "x": "These experimental features are available in English, at no cost, for ages 18+ in the countries where you can use Pomelli. Results may vary. Try Pomelli and tell us what you think."
-              },
-              {
-                "t": "video",
-                "yt": "zPcL_ovmgPE"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Google Pomelli\n사진을 짧은 홍보 영상으로",
-          "body": "Pomelli가 사진이나 클립으로 홍보 영상·하이라이트 릴·모션 이미지를 만든다.",
-          "mini_headline": "Pomelli, 홍보 영상 기능 추가",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "동네 카페든 부티크 스킨케어 브랜드든, 자기만의 카테고리를 새로 여는 차세대 혁신 기업이든 고품질 홍보 영상에 필요한 건 사진과 영상 클립뿐이다. Google Labs는 오늘 실험적 AI 마케팅 도구 Pomelli에 새 영상 형식 세 가지를 들여왔다."
-              },
-              {
-                "t": "p",
-                "x": "사진으로 홍보 영상 만들기: 매장·작업·제품 사진 몇 장이면 음악과 텍스트를 얹고 브랜드 색상·글꼴로 꾸민 세로형 멀티 장면 영상이 나온다."
-              },
-              {
-                "t": "p",
-                "x": "폰 클립으로 하이라이트 릴 만들기: 공유한 원본 영상에서 Pomelli가 가장 좋은 순간을 골라 이어 붙인다. 원하면 자막과 음악도 넣는다."
-              },
-              {
-                "t": "p",
-                "x": "정지 사진을 모션 이미지로: 어떤 정지 이미지든 소셜 피드에서 눈길을 끄는 짧은 반복 영상 클립으로 바꿔 준다."
-              },
-              {
-                "t": "p",
-                "x": "완성한 영상은 내려받아 소셜 미디어에 올리면 된다."
-              },
-              {
-                "t": "p",
-                "x": "이 실험 기능은 Pomelli를 쓸 수 있는 국가의 18세 이상 사용자에게 영어로 무료 제공된다. 결과는 다를 수 있다. Pomelli를 써 보고 의견을 들려 달라."
-              },
-              {
-                "t": "video",
-                "yt": "zPcL_ovmgPE"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "GoogleのPomelli\n写真から短い宣伝動画",
-          "body": "Pomelliが写真やスマホ動画から宣伝動画やハイライトリール、モーション画像を作る。",
-          "mini_headline": "Pomelliに宣伝動画機能",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "地元のカフェでも、ブティック系スキンケアブランドでも、独自のカテゴリーを切り開く次の革新者でも、質の高い宣伝動画を作るのに必要なのは写真と動画クリップだけだ。本日、Google Labsの実験的AIマーケティングツールPomelliに、三つの新しい動画フォーマットを導入する。"
-              },
-              {
-                "t": "p",
-                "x": "写真から宣伝動画を作成:店舗や仕事、商品の写真数枚を、ブランドの色とフォントで整えた音楽とテキスト付きの縦型マルチシーン動画に変える。"
-              },
-              {
-                "t": "p",
-                "x": "スマホのクリップからハイライトリールを生成:Pomelliが共有された素材映像から最良の場面を見つけてつなぎ、必要に応じてキャプションと音楽を加える。"
-              },
-              {
-                "t": "p",
-                "x": "静止画をモーション画像に:どんな静止画も、ソーシャルフィードで目を引く短いループ動画クリップに変える。"
-              },
-              {
-                "t": "p",
-                "x": "動画が生成されたら、ダウンロードしてソーシャルメディアで共有できる。"
-              },
-              {
-                "t": "p",
-                "x": "これらの実験的機能は、Pomelliを利用できる国で18歳以上を対象に、英語で無料提供される。結果は異なる場合がある。Pomelliを試して感想を聞かせてほしい。"
-              },
-              {
-                "t": "video",
-                "yt": "zPcL_ovmgPE"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google Pomelli\n把照片变成短宣传视频",
-          "body": "Pomelli现可用几张照片或手机片段生成宣传视频、精彩集锦和动态图像。",
-          "mini_headline": "Pomelli新增宣传视频",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "无论是本地咖啡馆、精品护肤品牌，还是在自有品类中崛起的下一个颠覆者，只需照片和视频片段，就能制作高质量的宣传视频。今天，我们为Google Labs推出的实验性AI营销工具Pomelli引入三种新的视频形式。"
-              },
-              {
-                "t": "p",
-                "x": "用照片制作宣传视频：把几张店铺、工作或产品照片，变成配有音乐和文字、采用品牌颜色与字体的竖版多场景视频。"
-              },
-              {
-                "t": "p",
-                "x": "用手机片段生成精彩集锦：Pomelli会从你分享的原始素材中找出最佳片段并拼接起来，还可选择添加字幕和音乐。"
-              },
-              {
-                "t": "p",
-                "x": "让静态图片动起来：把任意静态图像变成醒目的短循环视频片段，在社交信息流中吸引目光。"
-              },
-              {
-                "t": "p",
-                "x": "视频生成后，可以下载并分享到社交平台。"
-              },
-              {
-                "t": "p",
-                "x": "这些实验性功能以英语提供，在可使用Pomelli的国家面向18岁及以上用户免费开放。效果可能因情况而异。欢迎试用Pomelli并告诉我们你的想法。"
-              },
-              {
-                "t": "video",
-                "yt": "zPcL_ovmgPE"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Pomelli de Google crea videos\npromocionales breves con fotos",
-          "body": "Pomelli ya crea videos promocionales, resúmenes e imágenes animadas a partir de pocas fotos o clips del teléfono.",
-          "mini_headline": "Pomelli suma videos promocionales",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Para tu negocio, ya sea una cafetería local, una marca boutique de cuidado de la piel o el próximo disruptor de una categoría propia, tus fotos y clips de video son todo lo que necesitas para crear un video promocional de alta calidad. Hoy presentamos tres nuevos tipos de formatos de video en Pomelli, nuestra herramienta experimental de marketing con AI de Google Labs."
-              },
-              {
-                "t": "p",
-                "x": "Crea un video promocional con tus fotos: convierte unas pocas fotos de tu tienda, trabajo o producto en un video vertical de varias escenas, con música y texto en los colores y tipografías de tu marca."
-              },
-              {
-                "t": "p",
-                "x": "Genera un resumen de momentos destacados con los clips de tu teléfono: Pomelli encuentra y une los mejores momentos del material sin editar que compartes, con subtítulos y música opcionales."
-              },
-              {
-                "t": "p",
-                "x": "Anima fotos fijas como imágenes en movimiento: convierte cualquier imagen estática en un clip de video corto en bucle que llame la atención en los feeds sociales."
-              },
-              {
-                "t": "p",
-                "x": "Una vez generado el video, puedes descargarlo y compartirlo en redes sociales."
-              },
-              {
-                "t": "p",
-                "x": "Estas funciones experimentales están disponibles en inglés, sin costo, para mayores de 18 años en los países donde se puede usar Pomelli. Los resultados pueden variar. Prueba Pomelli y cuéntanos qué te parece."
-              },
-              {
-                "t": "video",
-                "yt": "zPcL_ovmgPE"
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Google Pomelli\n사진을 짧은 홍보 영상으로",
-          "body": "Pomelli가 사진이나 클립으로 홍보 영상·하이라이트 릴·모션 이미지를 만든다.",
-          "mini_headline": "Pomelli, 홍보 영상 기능 추가",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "동네 카페든, 부티크 스킨케어 브랜드든, 자기만의 카테고리를 여는 차세대 혁신 기업이든, 고품질 홍보 영상을 만드는 데 필요한 것은 사진과 영상 클립뿐이다. 오늘 Google Labs의 실험적 AI 마케팅 도구 Pomelli에 세 가지 새로운 영상 형식을 도입한다."
-              },
-              {
-                "t": "p",
-                "x": "사진으로 홍보 영상 만들기: 매장·작업·제품 사진 몇 장을 브랜드 색상과 글꼴로 꾸민 음악·텍스트가 들어간 세로형 멀티 장면 영상으로 바꾼다."
-              },
-              {
-                "t": "p",
-                "x": "폰 클립으로 하이라이트 릴 만들기: Pomelli가 공유한 원본 영상에서 가장 좋은 순간을 찾아 이어 붙이고, 원하면 자막과 음악도 넣는다."
-              },
-              {
-                "t": "p",
-                "x": "정지 사진을 모션 이미지로: 어떤 정지 이미지든 소셜 피드에서 시선을 끄는 짧은 반복 영상 클립으로 바꾼다."
-              },
-              {
-                "t": "p",
-                "x": "영상이 완성되면 내려받아 소셜 미디어에 공유할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "이 실험 기능은 Pomelli를 쓸 수 있는 국가에서 18세 이상 사용자에게 영어로 무료 제공된다. 결과는 다를 수 있다. Pomelli를 써 보고 의견을 알려 달라."
-              },
-              {
-                "t": "video",
-                "yt": "zPcL_ovmgPE"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "GoogleのPomelli\n写真から短い宣伝動画",
-          "body": "Pomelliが写真やスマホ動画から宣伝動画やハイライトリール、モーション画像を作る。",
-          "mini_headline": "Pomelliに宣伝動画機能",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "地元のカフェでも、ブティック系スキンケアブランドでも、独自のカテゴリーを切り開く次の革新者でも、質の高い宣伝動画を作るのに必要なのは写真と動画クリップだけだ。本日、Google Labsの実験的AIマーケティングツールPomelliに、三つの新しい動画フォーマットを導入する。"
-              },
-              {
-                "t": "p",
-                "x": "写真から宣伝動画を作成:店舗や仕事、商品の写真数枚を、ブランドの色とフォントで整えた音楽とテキスト付きの縦型マルチシーン動画に変える。"
-              },
-              {
-                "t": "p",
-                "x": "スマホのクリップからハイライトリールを生成:Pomelliが共有された素材映像から最良の場面を見つけてつなぎ、必要に応じてキャプションと音楽を加える。"
-              },
-              {
-                "t": "p",
-                "x": "静止画をモーション画像に:どんな静止画も、ソーシャルフィードで目を引く短いループ動画クリップに変える。"
-              },
-              {
-                "t": "p",
-                "x": "動画が生成されたら、ダウンロードしてソーシャルメディアで共有できる。"
-              },
-              {
-                "t": "p",
-                "x": "これらの実験的機能は、Pomelliを利用できる国で18歳以上を対象に、英語で無料提供される。結果は異なる場合がある。Pomelliを試して感想を聞かせてほしい。"
-              },
-              {
-                "t": "video",
-                "yt": "zPcL_ovmgPE"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Google Pomelli\n把照片变成短宣传视频",
-          "body": "Pomelli现可用几张照片或手机片段生成宣传视频、精彩集锦和动态图像。",
-          "mini_headline": "Pomelli新增宣传视频",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "无论是本地咖啡馆、精品护肤品牌，还是在自有品类中崛起的下一个颠覆者，只需照片和视频片段，就能制作高质量的宣传视频。今天，我们为Google Labs推出的实验性AI营销工具Pomelli引入三种新的视频形式。"
-              },
-              {
-                "t": "p",
-                "x": "用照片制作宣传视频：把几张店铺、工作或产品照片，变成配有音乐和文字、采用品牌颜色与字体的竖版多场景视频。"
-              },
-              {
-                "t": "p",
-                "x": "用手机片段生成精彩集锦：Pomelli会从你分享的原始素材中找出最佳片段并拼接起来，还可选择添加字幕和音乐。"
-              },
-              {
-                "t": "p",
-                "x": "让静态图片动起来：把任意静态图像变成醒目的短循环视频片段，在社交信息流中吸引目光。"
-              },
-              {
-                "t": "p",
-                "x": "视频生成后，可以下载并分享到社交平台。"
-              },
-              {
-                "t": "p",
-                "x": "这些实验性功能以英语提供，在可使用Pomelli的国家面向18岁及以上用户免费开放。效果可能因情况而异。欢迎试用Pomelli并告诉我们你的想法。"
-              },
-              {
-                "t": "video",
-                "yt": "zPcL_ovmgPE"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Pomelli de Google crea videos\npromocionales breves con fotos",
-          "body": "Pomelli ya crea videos promocionales, resúmenes e imágenes animadas a partir de pocas fotos o clips del teléfono.",
-          "mini_headline": "Pomelli suma videos promocionales",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Para tu negocio, ya sea una cafetería local, una marca boutique de cuidado de la piel o el próximo disruptor de una categoría propia, tus fotos y clips de video son todo lo que necesitas para crear un video promocional de alta calidad. Hoy presentamos tres nuevos tipos de formatos de video en Pomelli, nuestra herramienta experimental de marketing con AI de Google Labs."
-              },
-              {
-                "t": "p",
-                "x": "Crea un video promocional con tus fotos: convierte unas pocas fotos de tu tienda, trabajo o producto en un video vertical de varias escenas, con música y texto en los colores y tipografías de tu marca."
-              },
-              {
-                "t": "p",
-                "x": "Genera un resumen de momentos destacados con los clips de tu teléfono: Pomelli encuentra y une los mejores momentos del material sin editar que compartes, con subtítulos y música opcionales."
-              },
-              {
-                "t": "p",
-                "x": "Anima fotos fijas como imágenes en movimiento: convierte cualquier imagen estática en un clip de video corto en bucle que llame la atención en los feeds sociales."
-              },
-              {
-                "t": "p",
-                "x": "Una vez generado el video, puedes descargarlo y compartirlo en redes sociales."
-              },
-              {
-                "t": "p",
-                "x": "Estas funciones experimentales están disponibles en inglés, sin costo, para mayores de 18 años en los países donde se puede usar Pomelli. Los resultados pueden variar. Prueba Pomelli y cuéntanos qué te parece."
-              },
-              {
-                "t": "video",
-                "yt": "zPcL_ovmgPE"
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "meta-muse-eu-launch",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Meta, Muse AI\n에이전트 EU 출시",
-      "body": "Muse는 EU에서 Reels 속 패션 찾기와 수제 선물 쇼핑, 여행 예약을 한다.",
-      "mini_headline": "Muse AI 에이전트, EU 상륙",
-      "tool": "Marketing",
-      "source": "Meta Newsroom",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "accent": "#0070f3",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+            "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
           },
           {
             "t": "p",
-            "x": "프랑스 알프스 스키 주말여행 예약, 밀라노에서 저장해 둔 Reels 속 패션 찾기, 베를린 크리스마스 마켓의 수제 선물 구하기. Meta의 개인 AI 에이전트 Muse를 이제 EU에서도 쓸 수 있다."
+            "x": "대형 브랜드에 AI 퍼포먼스 마케팅 플랫폼을 파는 시애틀 기업 Adora가 오늘 Ask Adora를 발표했다. 광고 분석, 브리프 작성, 새 크리에이티브 생성과 검수, 출시 준비까지를 역할이 더 좁은 AI 에이전트들에게 나눠 맡기는 에이전트다. 아직 베타라 기존 Adora 고객만 쓸 수 있고, Meta·TikTok·Pinterest·Reddit 계정 위에서 돌아간다."
           },
           {
             "t": "p",
-            "x": "Muse는 Meta Superintelligence Labs의 첫 모델인 Muse Spark로 돌아간다. 요청을 받으면 계획을 세우고, Muse 앱이나 WhatsApp에서 연결된 앱과 웹사이트를 오가며 일을 처리한다. 앱을 닫아도 작업은 이어지고 트래커와 여행 일정표, 대시보드도 만든다."
+            "x": "요청을 받으면 브랜드 계정의 광고를 하나도 빠짐없이 크리에이티브 속성 단위까지 뜯어보고 다음에 만들 것을 추천한 뒤 브리프를 쓴다. 이어 브랜드 가이드라인에 맞춘 변형안을 만들고 이미지마다 실제 제품과 대조해 문제를 찾아 고친다. 카피는 미디어 플랜에 맞춰 쓰고, 광고는 승인 대기 상태로 올려 둔다."
           },
           {
             "t": "p",
-            "x": "EU에서 Muse는 인기 글로벌 커넥터와 현지 커넥터 파트너를 함께 갖추고 나온다. Meta는 현지 브랜드·소매업체와 손잡고 Muse가 쇼핑과 여행 예약에 이들 웹사이트를 더 쉽게 쓰도록 작업 중이다."
+            "x": "발표문은 \"대부분의 마케팅 팀은 성과 데이터를 갖고 있지만, 인사이트를 실행으로 옮기는 데 몇 주가 걸릴 수 있다\"고 밝혔다. Marco Matos CEO는 \"Ask Adora는 일 자체만이 아니라 그 일을 누가 할 수 있는지까지 바꾸고 있다\"고 말했다."
           },
           {
             "t": "p",
-            "x": "Muse는 이메일 발송이나 구매처럼 중요한 행동 앞에서는 먼저 묻는다. 비밀번호나 결제 수단은 볼 수 없고, 대화는 Meta 광고 시스템과 공유되지 않는다. Muse마다 클라우드에 전용 가상 컴퓨터가 주어진다."
+            "x": "Adora에 따르면 Ask Adora는 광고를 스스로 게재하거나 중단하지 않고 예산도 옮기지 않는다. 에이전트는 준비해 올려 두고, 내보내는 일은 사람이 한다. Allison Light 제품 총괄은 \"Ask Adora가 맥락을 가져오고, 방향은 사람이 정한다\"고 말했다."
           },
           {
             "t": "p",
-            "x": "EU의 18세 이상이라면 누구나 오늘부터 iOS, Android, muse.ai에서 Muse를 쓸 수 있고, 몇 달 안에 Meta의 AI 안경에도 들어간다. 대부분 무료로 쓸 수 있으며 더 많이 쓰려면 구독 요금제를 고르면 된다."
+            "x": "발표에는 가격도, 제품 QA 오류율도, Ask Adora의 성과 수치도 없다. 베타 기간에는 무료로 쓴다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Meta brings its Muse AI agent\nto users in the EU",
-          "body": "Muse can now find fashion from saved Reels, shop handmade gifts and book trips for users in the EU.",
-          "mini_headline": "Muse AI agent reaches the EU",
+          "headline": "Adora's agent drafts your\nnext ad, then waits for a yes",
+          "body": "Adora's beta agent reviews a brand's ads across four platforms, drafts the next creative and holds it for sign-off.",
+          "mini_headline": "Adora's agent drafts the next ad",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
               },
               {
                 "t": "p",
-                "x": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets, Meta’s personal AI agent Muse is now available in the EU."
+                "x": "Adora, a Seattle company that sells an AI performance marketing platform to large brands, today announced Ask Adora, an agent that directs a set of narrower AI agents through the work of analyzing ads, writing briefs, generating new creative, checking it and staging it for launch. The product is in beta and open only to current Adora customers, and it works from Meta, TikTok, Pinterest and Reddit accounts."
               },
               {
                 "t": "p",
-                "x": "Powered by Muse Spark – the first model from Meta Superintelligence Labs – Muse turns requests into plans and works through tasks across connected apps and websites, in the Muse app or in WhatsApp. It keeps working after you close the app and can build trackers, itineraries and dashboards."
+                "x": "Once asked, it analyzes every ad in a brand's account down to the creative attribute, recommends what to make next and writes the brief. It then generates variants that follow the brand's guidelines, checks every image against the real product, fixes what it finds, writes copy from the media plan and stages the ads for approval."
               },
               {
                 "t": "p",
-                "x": "In the EU, Muse launches with popular global connectors alongside local connector partners, and Meta is working with local brands and retailers to make their websites easier for Muse to use for shopping and booking trips."
+                "x": "\"Most marketing teams have performance data, but turning insights into action can take weeks,\" the announcement states. CEO Marco Matos: \"Ask Adora is transforming not just the work, but who gets to do the work.\""
               },
               {
                 "t": "p",
-                "x": "Muse asks before important actions like sending an email or making a purchase, can’t see passwords or payment methods, and conversations aren’t shared with Meta’s advertising systems. Each Muse gets its own virtual computer in the cloud."
+                "x": "Ask Adora does not publish ads, pause ads or move budget on its own, according to Adora. The agents prepare and stage; a person releases. Head of product Allison Light: \"Ask Adora brings the context, direction is human.\""
               },
               {
                 "t": "p",
-                "x": "Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai, and is coming to Meta’s AI glasses in the months ahead. It’s free for most needs, with subscription plans for more."
+                "x": "The announcement gives no price, no error rates for product QA and no performance figures for Ask Adora; features are free during the beta."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Meta, Muse AI\n에이전트 EU 출시",
-          "body": "Muse는 EU에서 Reels 속 패션 찾기와 수제 선물 쇼핑, 여행 예약을 한다.",
-          "mini_headline": "Muse AI 에이전트, EU 상륙",
+          "headline": "Adora 에이전트가\n광고 초안 쓰고 승인 대기",
+          "body": "Adora 베타 에이전트가 네 플랫폼 광고를 보고 새 소재를 만들어 승인에 부친다.",
+          "mini_headline": "Adora 에이전트, 다음 광고 초안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
               },
               {
                 "t": "p",
-                "x": "프랑스 알프스 스키 주말여행 예약, 밀라노에서 저장해 둔 Reels 속 패션 찾기, 베를린 크리스마스 마켓의 수제 선물 구하기. Meta의 개인 AI 에이전트 Muse를 이제 EU에서도 쓸 수 있다."
+                "x": "대형 브랜드에 AI 퍼포먼스 마케팅 플랫폼을 파는 시애틀 기업 Adora가 오늘 Ask Adora를 발표했다. 광고 분석, 브리프 작성, 새 크리에이티브 생성과 검수, 출시 준비까지를 역할이 더 좁은 AI 에이전트들에게 나눠 맡기는 에이전트다. 아직 베타라 기존 Adora 고객만 쓸 수 있고, Meta·TikTok·Pinterest·Reddit 계정 위에서 돌아간다."
               },
               {
                 "t": "p",
-                "x": "Muse는 Meta Superintelligence Labs의 첫 모델인 Muse Spark로 돌아간다. 요청을 받으면 계획을 세우고, Muse 앱이나 WhatsApp에서 연결된 앱과 웹사이트를 오가며 일을 처리한다. 앱을 닫아도 작업은 이어지고 트래커와 여행 일정표, 대시보드도 만든다."
+                "x": "요청을 받으면 브랜드 계정의 광고를 하나도 빠짐없이 크리에이티브 속성 단위까지 뜯어보고 다음에 만들 것을 추천한 뒤 브리프를 쓴다. 이어 브랜드 가이드라인에 맞춘 변형안을 만들고 이미지마다 실제 제품과 대조해 문제를 찾아 고친다. 카피는 미디어 플랜에 맞춰 쓰고, 광고는 승인 대기 상태로 올려 둔다."
               },
               {
                 "t": "p",
-                "x": "EU에서 Muse는 인기 글로벌 커넥터와 현지 커넥터 파트너를 함께 갖추고 나온다. Meta는 현지 브랜드·소매업체와 손잡고 Muse가 쇼핑과 여행 예약에 이들 웹사이트를 더 쉽게 쓰도록 작업 중이다."
+                "x": "발표문은 \"대부분의 마케팅 팀은 성과 데이터를 갖고 있지만, 인사이트를 실행으로 옮기는 데 몇 주가 걸릴 수 있다\"고 밝혔다. Marco Matos CEO는 \"Ask Adora는 일 자체만이 아니라 그 일을 누가 할 수 있는지까지 바꾸고 있다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "Muse는 이메일 발송이나 구매처럼 중요한 행동 앞에서는 먼저 묻는다. 비밀번호나 결제 수단은 볼 수 없고, 대화는 Meta 광고 시스템과 공유되지 않는다. Muse마다 클라우드에 전용 가상 컴퓨터가 주어진다."
+                "x": "Adora에 따르면 Ask Adora는 광고를 스스로 게재하거나 중단하지 않고 예산도 옮기지 않는다. 에이전트는 준비해 올려 두고, 내보내는 일은 사람이 한다. Allison Light 제품 총괄은 \"Ask Adora가 맥락을 가져오고, 방향은 사람이 정한다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "EU의 18세 이상이라면 누구나 오늘부터 iOS, Android, muse.ai에서 Muse를 쓸 수 있고, 몇 달 안에 Meta의 AI 안경에도 들어간다. 대부분 무료로 쓸 수 있으며 더 많이 쓰려면 구독 요금제를 고르면 된다."
+                "x": "발표에는 가격도, 제품 QA 오류율도, Ask Adora의 성과 수치도 없다. 베타 기간에는 무료로 쓴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Meta、Muse AI\nエージェントをEUで提供",
-          "body": "MuseはEUで、Reelsのファッション探しや手作りギフトの購入、旅行予約をこなす。",
-          "mini_headline": "Muse AIエージェント、EUへ",
+          "headline": "Adoraのエージェント、\n次の広告を作り承認待ち",
+          "body": "Adoraのベータ版エージェントが四つの媒体の広告を分析し、次の素材案を作って承認を待つ。",
+          "mini_headline": "Adoraのエージェントが次の広告を下書き",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
               },
               {
                 "t": "p",
-                "x": "フランス・アルプスでのスキー週末の予約から、ミラノで保存したReelsのファッション探し、ベルリンのクリスマスマーケットでの手作りギフト探しまで、Metaの個人向けAIエージェントMuseがEUで利用可能になった。"
+                "x": "大手ブランドにAIパフォーマンスマーケティング基盤を販売するシアトルの企業Adoraは本日、Ask Adoraを発表した。広告の分析、ブリーフ作成、新しいクリエイティブの生成とそのチェック、配信準備までの作業を、より役割の狭い複数のAIエージェントに指示するエージェントである。製品はベータ版で、既存のAdora顧客のみが利用でき、Meta、TikTok、Pinterest、Redditのアカウントを基に動作する。"
               },
               {
                 "t": "p",
-                "x": "Meta Superintelligence Labs初のモデルであるMuse Sparkを基盤とするMuseは、依頼を計画に変え、MuseアプリやWhatsApp上で、連携したアプリやウェブサイトをまたいでタスクを進める。アプリを閉じた後も作業を続け、トラッカーや旅程、ダッシュボードを作成できる。"
+                "x": "依頼を受けると、ブランドのアカウント内のすべての広告をクリエイティブ属性の単位まで分析し、次に作るべきものを提案してブリーフを書く。続いてブランドガイドラインに沿ったバリエーションを生成し、すべての画像を実際の製品と照合して見つけた問題を修正し、メディアプランに基づいてコピーを書き、広告を承認待ちの状態に置く。"
               },
               {
                 "t": "p",
-                "x": "EUでは、Museは人気のグローバルなコネクターに加え、現地のコネクターパートナーとともに提供を開始する。Metaは現地のブランドや小売業者と協力し、Museが買い物や旅行予約でそれらのウェブサイトを使いやすくする取り組みを進めている。"
+                "x": "発表文は「ほとんどのマーケティングチームはパフォーマンスデータを持っているが、インサイトを行動に移すには数週間かかることがある」と述べる。CEOのMarco Matosは「Ask Adoraは仕事そのものだけでなく、誰がその仕事を担えるかも変えつつある」と語った。"
               },
               {
                 "t": "p",
-                "x": "Museはメール送信や購入といった重要な操作の前に確認を求め、パスワードや支払い方法は見られず、会話がMetaの広告システムと共有されることもない。各Museにはクラウド上に専用の仮想コンピューターが割り当てられる。"
+                "x": "Adoraによると、Ask Adoraは自ら広告を公開したり停止したり、予算を動かしたりはしない。エージェントが準備して待機させ、公開するのは人間だ。プロダクト責任者のAllison Lightは「Ask Adoraが文脈をもたらし、方向を決めるのは人間だ」と述べた。"
               },
               {
                 "t": "p",
-                "x": "Museは本日から、EUの18歳以上なら誰でもiOS、Android、muse.aiで利用でき、今後数カ月のうちにMetaのAIグラスにも対応する。ほとんどの用途は無料で、より多く使うためのサブスクリプションプランもある。"
+                "x": "発表には価格も、製品QAのエラー率も、Ask Adoraの成果指標も示されていない。ベータ期間中は機能を無料で使える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meta推出Muse AI\n智能体面向EU用户",
-          "body": "EU用户现可用Muse从收藏的Reels中找时尚单品、选购手工礼物并预订旅行。",
-          "mini_headline": "Muse AI智能体登陆EU",
+          "headline": "Adora智能体先写广告\n再等人工点头",
+          "body": "Adora的测试版智能体会审视品牌在四个平台的广告，起草下一版创意并留待批准。",
+          "mini_headline": "Adora智能体起草下一条广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
               },
               {
                 "t": "p",
-                "x": "从预订法国阿尔卑斯山的滑雪周末，到在米兰找到你收藏的Reels里的时尚单品，再到在柏林圣诞市集挑选手工礼物，Meta的个人AI智能体Muse现已在EU上线。"
+                "x": "向大型品牌销售AI效果营销平台的西雅图公司Adora今天发布了Ask Adora。这是一个智能体，指挥一组分工更细的AI智能体完成分析广告、撰写简报、生成新创意、检查创意并为上线做好准备等工作。该产品处于测试阶段，仅向现有Adora客户开放，基于Meta、TikTok、Pinterest和Reddit账户运行。"
               },
               {
                 "t": "p",
-                "x": "Muse由Meta Superintelligence Labs的首个模型Muse Spark驱动，能把请求转化为计划，并在Muse应用或WhatsApp中，跨已连接的应用和网站完成任务。关闭应用后它仍会继续工作，还能创建追踪器、行程单和仪表板。"
+                "x": "收到请求后，它会把品牌账户中的每条广告分析到创意属性层面，建议接下来该做什么并撰写简报。随后它生成符合品牌规范的变体，将每张图片与真实产品比对，修正发现的问题，依据媒体计划撰写文案，并把广告置于待批准状态。"
               },
               {
                 "t": "p",
-                "x": "在EU，Muse上线时既有热门的全球连接器，也有本地连接器合作伙伴；Meta正与本地品牌和零售商合作，让Muse更容易使用它们的网站来购物和预订旅行。"
+                "x": "公告称：“大多数营销团队都有效果数据，但把洞察转化为行动可能需要数周。”CEO Marco Matos表示：“Ask Adora改变的不只是工作本身，还有谁能来做这份工作。”"
               },
               {
                 "t": "p",
-                "x": "在发送邮件或购买等重要操作之前，Muse会先征询确认；它无法看到密码或支付方式，对话也不会与Meta的广告系统共享。每个Muse都在云端拥有自己的虚拟计算机。"
+                "x": "据Adora介绍，Ask Adora不会自行发布广告、暂停广告或调动预算。智能体负责准备和待发，由人来放行。产品负责人Allison Light表示：“Ask Adora提供背景，方向由人决定。”"
               },
               {
                 "t": "p",
-                "x": "从今天起，EU境内18岁及以上的任何人都可在iOS、Android和muse.ai上使用Muse，未来几个月还将登陆Meta的AI眼镜。大多数需求可免费使用，更多需求可选择订阅方案。"
+                "x": "公告未披露价格、产品QA的错误率，也没有Ask Adora的效果数据；测试期间功能免费。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meta lleva su agente Muse AI\na los usuarios de la EU",
-          "body": "Muse ya permite a usuarios de la EU encontrar moda de Reels guardados, comprar regalos artesanales y reservar viajes.",
-          "mini_headline": "Muse AI llega a la EU",
+          "headline": "El agente de Adora prepara tu\npróximo anuncio y espera un sí",
+          "body": "El agente beta de Adora revisa anuncios en cuatro plataformas, prepara la próxima creatividad y espera aprobación.",
+          "mini_headline": "El agente de Adora prepara el próximo anuncio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
               },
               {
                 "t": "p",
-                "x": "Desde reservar un fin de semana de esquí en los Alpes franceses hasta encontrar en Milán la moda de tus Reels guardados o conseguir regalos artesanales en los mercados navideños de Berlín, Muse, el agente personal de AI de Meta, ya está disponible en la EU."
+                "x": "Adora, una empresa de Seattle que vende a grandes marcas una plataforma de marketing de rendimiento con IA, anunció hoy Ask Adora, un agente que dirige a un conjunto de agentes de IA más especializados en el análisis de anuncios, la redacción de briefs, la generación de nuevas creatividades, su revisión y su preparación para el lanzamiento. El producto está en beta, solo disponible para clientes actuales de Adora, y funciona a partir de cuentas de Meta, TikTok, Pinterest y Reddit."
               },
               {
                 "t": "p",
-                "x": "Impulsado por Muse Spark —el primer modelo de Meta Superintelligence Labs—, Muse convierte las solicitudes en planes y realiza tareas en aplicaciones y sitios web conectados, desde la app Muse o en WhatsApp. Sigue trabajando después de cerrar la app y puede crear seguimientos, itinerarios y paneles."
+                "x": "Cuando se le pide, analiza cada anuncio de la cuenta de una marca hasta el nivel de atributo creativo, recomienda qué crear a continuación y redacta el brief. Después genera variantes que siguen las directrices de la marca, contrasta cada imagen con el producto real, corrige lo que encuentra, escribe el texto a partir del plan de medios y deja los anuncios preparados para su aprobación."
               },
               {
                 "t": "p",
-                "x": "En la EU, Muse se lanza con conectores globales populares junto a socios de conectores locales, y Meta trabaja con marcas y minoristas locales para que a Muse le resulte más fácil usar sus sitios web para comprar y reservar viajes."
+                "x": "\"La mayoría de los equipos de marketing tiene datos de rendimiento, pero convertir los hallazgos en acciones puede llevar semanas\", señala el anuncio. El CEO Marco Matos: \"Ask Adora está transformando no solo el trabajo, sino quién puede hacerlo\"."
               },
               {
                 "t": "p",
-                "x": "Muse pide permiso antes de acciones importantes como enviar un correo o hacer una compra, no puede ver contraseñas ni métodos de pago, y las conversaciones no se comparten con los sistemas publicitarios de Meta. Cada Muse tiene su propia computadora virtual en la nube."
+                "x": "Según Adora, Ask Adora no publica anuncios, no los pausa ni mueve presupuesto por su cuenta. Los agentes preparan y dejan todo listo; una persona da la salida. La responsable de producto Allison Light: \"Ask Adora aporta el contexto; la dirección es humana\"."
               },
               {
                 "t": "p",
-                "x": "Muse está disponible desde hoy para cualquier persona de 18 años o más en la EU en iOS, Android y muse.ai, y llegará a las gafas con AI de Meta en los próximos meses. Es gratis para la mayoría de los usos, con planes de suscripción para más."
+                "x": "El anuncio no da precio, ni tasas de error del control de calidad (QA) del producto, ni cifras de rendimiento de Ask Adora; las funciones son gratuitas durante la beta."
               }
             ]
           }
@@ -609,137 +217,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Meta, Muse AI\n에이전트 EU 출시",
-          "body": "Muse는 EU에서 Reels 속 패션 찾기와 수제 선물 쇼핑, 여행 예약을 한다.",
-          "mini_headline": "Muse AI 에이전트, EU 상륙",
+          "headline": "Adora 에이전트,\n광고 초안 쓰고 승인 대기",
+          "body": "Adora 베타 에이전트가 네 플랫폼 광고를 보고 새 소재를 만들어 승인에 부친다.",
+          "mini_headline": "Adora 에이전트, 다음 광고 초안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
               },
               {
                 "t": "p",
-                "x": "프랑스 알프스 스키 주말여행 예약부터 밀라노에서 저장해 둔 Reels 속 패션 찾기, 베를린 크리스마스 마켓에서 수제 선물 구하기까지, Meta의 개인 AI 에이전트 Muse를 이제 EU에서 쓸 수 있다."
+                "x": "대형 브랜드에 AI 퍼포먼스 마케팅 플랫폼을 판매하는 시애틀 기업 Adora가 오늘 Ask Adora를 발표했다. 광고 분석, 브리프 작성, 새 크리에이티브 생성과 검수, 출시 준비까지의 작업을 역할이 더 좁은 AI 에이전트들에게 지시하는 에이전트다. 제품은 베타 단계로 기존 Adora 고객에게만 열려 있으며, Meta·TikTok·Pinterest·Reddit 계정을 바탕으로 작동한다."
               },
               {
                 "t": "p",
-                "x": "Meta Superintelligence Labs의 첫 모델인 Muse Spark를 기반으로 하는 Muse는 요청을 계획으로 바꾸고, Muse 앱이나 WhatsApp에서 연결된 앱과 웹사이트를 넘나들며 작업을 처리한다. 앱을 닫은 뒤에도 작업을 이어 가며 트래커, 여행 일정표, 대시보드를 만들 수 있다."
+                "x": "요청을 받으면 브랜드 계정의 모든 광고를 크리에이티브 속성 단위까지 분석하고, 다음에 만들 것을 추천한 뒤 브리프를 쓴다. 이어 브랜드 가이드라인을 따르는 변형안을 생성하고, 모든 이미지를 실제 제품과 대조해 찾아낸 문제를 고치며, 미디어 플랜에 맞춰 카피를 쓰고 광고를 승인 대기 상태로 올려 둔다."
               },
               {
                 "t": "p",
-                "x": "EU에서 Muse는 인기 글로벌 커넥터와 현지 커넥터 파트너를 함께 갖추고 출시되며, Meta는 현지 브랜드·소매업체와 협력해 Muse가 쇼핑과 여행 예약에 이들 웹사이트를 더 쉽게 쓸 수 있도록 하고 있다."
+                "x": "발표문은 \"대부분의 마케팅 팀은 성과 데이터를 갖고 있지만, 인사이트를 실행으로 옮기는 데 몇 주가 걸릴 수 있다\"고 밝혔다. Marco Matos CEO는 \"Ask Adora는 일 자체만이 아니라 그 일을 누가 할 수 있는지까지 바꾸고 있다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "Muse는 이메일 발송이나 구매 같은 중요한 행동 전에 먼저 묻고, 비밀번호나 결제 수단을 볼 수 없으며, 대화는 Meta 광고 시스템과 공유되지 않는다. Muse마다 클라우드에 전용 가상 컴퓨터가 주어진다."
+                "x": "Adora에 따르면 Ask Adora는 스스로 광고를 게재하거나 중단하지 않고 예산도 옮기지 않는다. 에이전트는 준비해 올려 두고, 내보내는 일은 사람이 한다. Allison Light 제품 총괄은 \"Ask Adora가 맥락을 가져오고, 방향은 사람이 정한다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "Muse는 오늘부터 EU의 18세 이상 누구나 iOS, Android, muse.ai에서 쓸 수 있고, 앞으로 몇 달 안에 Meta의 AI 안경에도 탑재된다. 대부분의 용도는 무료이며, 더 많이 쓰려면 구독 요금제를 이용하면 된다."
+                "x": "발표에는 가격도, 제품 QA 오류율도, Ask Adora의 성과 수치도 없다. 베타 기간에는 기능을 무료로 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Meta、Muse AI\nエージェントをEUで提供",
-          "body": "MuseはEUで、Reelsのファッション探しや手作りギフトの購入、旅行予約をこなす。",
-          "mini_headline": "Muse AIエージェント、EUへ",
+          "headline": "Adoraのエージェント、\n次の広告を作り承認待ち",
+          "body": "Adoraのベータ版エージェントが四つの媒体の広告を分析し、次の素材案を作って承認を待つ。",
+          "mini_headline": "Adoraのエージェントが次の広告を下書き",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
               },
               {
                 "t": "p",
-                "x": "フランス・アルプスでのスキー週末の予約から、ミラノで保存したReelsのファッション探し、ベルリンのクリスマスマーケットでの手作りギフト探しまで、Metaの個人向けAIエージェントMuseがEUで利用可能になった。"
+                "x": "大手ブランドにAIパフォーマンスマーケティング基盤を販売するシアトルの企業Adoraは本日、Ask Adoraを発表した。広告の分析、ブリーフ作成、新しいクリエイティブの生成とそのチェック、配信準備までの作業を、より役割の狭い複数のAIエージェントに指示するエージェントである。製品はベータ版で、既存のAdora顧客のみが利用でき、Meta、TikTok、Pinterest、Redditのアカウントを基に動作する。"
               },
               {
                 "t": "p",
-                "x": "Meta Superintelligence Labs初のモデルであるMuse Sparkを基盤とするMuseは、依頼を計画に変え、MuseアプリやWhatsApp上で、連携したアプリやウェブサイトをまたいでタスクを進める。アプリを閉じた後も作業を続け、トラッカーや旅程、ダッシュボードを作成できる。"
+                "x": "依頼を受けると、ブランドのアカウント内のすべての広告をクリエイティブ属性の単位まで分析し、次に作るべきものを提案してブリーフを書く。続いてブランドガイドラインに沿ったバリエーションを生成し、すべての画像を実際の製品と照合して見つけた問題を修正し、メディアプランに基づいてコピーを書き、広告を承認待ちの状態に置く。"
               },
               {
                 "t": "p",
-                "x": "EUでは、Museは人気のグローバルなコネクターに加え、現地のコネクターパートナーとともに提供を開始する。Metaは現地のブランドや小売業者と協力し、Museが買い物や旅行予約でそれらのウェブサイトを使いやすくする取り組みを進めている。"
+                "x": "発表文は「ほとんどのマーケティングチームはパフォーマンスデータを持っているが、インサイトを行動に移すには数週間かかることがある」と述べる。CEOのMarco Matosは「Ask Adoraは仕事そのものだけでなく、誰がその仕事を担えるかも変えつつある」と語った。"
               },
               {
                 "t": "p",
-                "x": "Museはメール送信や購入といった重要な操作の前に確認を求め、パスワードや支払い方法は見られず、会話がMetaの広告システムと共有されることもない。各Museにはクラウド上に専用の仮想コンピューターが割り当てられる。"
+                "x": "Adoraによると、Ask Adoraは自ら広告を公開したり停止したり、予算を動かしたりはしない。エージェントが準備して待機させ、公開するのは人間だ。プロダクト責任者のAllison Lightは「Ask Adoraが文脈をもたらし、方向を決めるのは人間だ」と述べた。"
               },
               {
                 "t": "p",
-                "x": "Museは本日から、EUの18歳以上なら誰でもiOS、Android、muse.aiで利用でき、今後数カ月のうちにMetaのAIグラスにも対応する。ほとんどの用途は無料で、より多く使うためのサブスクリプションプランもある。"
+                "x": "発表には価格も、製品QAのエラー率も、Ask Adoraの成果指標も示されていない。ベータ期間中は機能を無料で使える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Meta推出Muse AI\n智能体面向EU用户",
-          "body": "EU用户现可用Muse从收藏的Reels中找时尚单品、选购手工礼物并预订旅行。",
-          "mini_headline": "Muse AI智能体登陆EU",
+          "headline": "Adora智能体先写广告\n再等人工点头",
+          "body": "Adora的测试版智能体会审视品牌在四个平台的广告，起草下一版创意并留待批准。",
+          "mini_headline": "Adora智能体起草下一条广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
               },
               {
                 "t": "p",
-                "x": "从预订法国阿尔卑斯山的滑雪周末，到在米兰找到你收藏的Reels里的时尚单品，再到在柏林圣诞市集挑选手工礼物，Meta的个人AI智能体Muse现已在EU上线。"
+                "x": "向大型品牌销售AI效果营销平台的西雅图公司Adora今天发布了Ask Adora。这是一个智能体，指挥一组分工更细的AI智能体完成分析广告、撰写简报、生成新创意、检查创意并为上线做好准备等工作。该产品处于测试阶段，仅向现有Adora客户开放，基于Meta、TikTok、Pinterest和Reddit账户运行。"
               },
               {
                 "t": "p",
-                "x": "Muse由Meta Superintelligence Labs的首个模型Muse Spark驱动，能把请求转化为计划，并在Muse应用或WhatsApp中，跨已连接的应用和网站完成任务。关闭应用后它仍会继续工作，还能创建追踪器、行程单和仪表板。"
+                "x": "收到请求后，它会把品牌账户中的每条广告分析到创意属性层面，建议接下来该做什么并撰写简报。随后它生成符合品牌规范的变体，将每张图片与真实产品比对，修正发现的问题，依据媒体计划撰写文案，并把广告置于待批准状态。"
               },
               {
                 "t": "p",
-                "x": "在EU，Muse上线时既有热门的全球连接器，也有本地连接器合作伙伴；Meta正与本地品牌和零售商合作，让Muse更容易使用它们的网站来购物和预订旅行。"
+                "x": "公告称：“大多数营销团队都有效果数据，但把洞察转化为行动可能需要数周。”CEO Marco Matos表示：“Ask Adora改变的不只是工作本身，还有谁能来做这份工作。”"
               },
               {
                 "t": "p",
-                "x": "在发送邮件或购买等重要操作之前，Muse会先征询确认；它无法看到密码或支付方式，对话也不会与Meta的广告系统共享。每个Muse都在云端拥有自己的虚拟计算机。"
+                "x": "据Adora介绍，Ask Adora不会自行发布广告、暂停广告或调动预算。智能体负责准备和待发，由人来放行。产品负责人Allison Light表示：“Ask Adora提供背景，方向由人决定。”"
               },
               {
                 "t": "p",
-                "x": "从今天起，EU境内18岁及以上的任何人都可在iOS、Android和muse.ai上使用Muse，未来几个月还将登陆Meta的AI眼镜。大多数需求可免费使用，更多需求可选择订阅方案。"
+                "x": "公告未披露价格、产品QA的错误率，也没有Ask Adora的效果数据；测试期间功能免费。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Meta lleva su agente Muse AI\na los usuarios de la EU",
-          "body": "Muse ya permite a usuarios de la EU encontrar moda de Reels guardados, comprar regalos artesanales y reservar viajes.",
-          "mini_headline": "Muse AI llega a la EU",
+          "headline": "El agente de Adora prepara tu\npróximo anuncio y espera un sí",
+          "body": "El agente beta de Adora revisa anuncios en cuatro plataformas, prepara la próxima creatividad y espera aprobación.",
+          "mini_headline": "El agente de Adora prepara el próximo anuncio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200"
+                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
               },
               {
                 "t": "p",
-                "x": "Desde reservar un fin de semana de esquí en los Alpes franceses hasta encontrar en Milán la moda de tus Reels guardados o conseguir regalos artesanales en los mercados navideños de Berlín, Muse, el agente personal de AI de Meta, ya está disponible en la EU."
+                "x": "Adora, una empresa de Seattle que vende a grandes marcas una plataforma de marketing de rendimiento con IA, anunció hoy Ask Adora, un agente que dirige a un conjunto de agentes de IA más especializados en el análisis de anuncios, la redacción de briefs, la generación de nuevas creatividades, su revisión y su preparación para el lanzamiento. El producto está en beta, solo disponible para clientes actuales de Adora, y funciona a partir de cuentas de Meta, TikTok, Pinterest y Reddit."
               },
               {
                 "t": "p",
-                "x": "Impulsado por Muse Spark —el primer modelo de Meta Superintelligence Labs—, Muse convierte las solicitudes en planes y realiza tareas en aplicaciones y sitios web conectados, desde la app Muse o en WhatsApp. Sigue trabajando después de cerrar la app y puede crear seguimientos, itinerarios y paneles."
+                "x": "Cuando se le pide, analiza cada anuncio de la cuenta de una marca hasta el nivel de atributo creativo, recomienda qué crear a continuación y redacta el brief. Después genera variantes que siguen las directrices de la marca, contrasta cada imagen con el producto real, corrige lo que encuentra, escribe el texto a partir del plan de medios y deja los anuncios preparados para su aprobación."
               },
               {
                 "t": "p",
-                "x": "En la EU, Muse se lanza con conectores globales populares junto a socios de conectores locales, y Meta trabaja con marcas y minoristas locales para que a Muse le resulte más fácil usar sus sitios web para comprar y reservar viajes."
+                "x": "\"La mayoría de los equipos de marketing tiene datos de rendimiento, pero convertir los hallazgos en acciones puede llevar semanas\", señala el anuncio. El CEO Marco Matos: \"Ask Adora está transformando no solo el trabajo, sino quién puede hacerlo\"."
               },
               {
                 "t": "p",
-                "x": "Muse pide permiso antes de acciones importantes como enviar un correo o hacer una compra, no puede ver contraseñas ni métodos de pago, y las conversaciones no se comparten con los sistemas publicitarios de Meta. Cada Muse tiene su propia computadora virtual en la nube."
+                "x": "Según Adora, Ask Adora no publica anuncios, no los pausa ni mueve presupuesto por su cuenta. Los agentes preparan y dejan todo listo; una persona da la salida. La responsable de producto Allison Light: \"Ask Adora aporta el contexto; la dirección es humana\"."
               },
               {
                 "t": "p",
-                "x": "Muse está disponible desde hoy para cualquier persona de 18 años o más en la EU en iOS, Android y muse.ai, y llegará a las gafas con AI de Meta en los próximos meses. Es gratis para la mayoría de los usos, con planes de suscripción para más."
+                "x": "El anuncio no da precio, ni tasas de error del control de calidad (QA) del producto, ni cifras de rendimiento de Ask Adora; las funciones son gratuitas durante la beta."
               }
             ]
           }
@@ -747,15 +355,497 @@
       }
     },
     {
-      "id": "gemini-app-ads-hiring",
+      "id": "coupang-ai-thumbnail-video",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "쿠팡, 상품 썸네일을\nAI 영상으로 바꾼다",
+      "body": "쿠팡이 상품 썸네일을 5초 안팎 AI 영상으로 바꿔 보여주는 기능을 시험한다.",
+      "mini_headline": "쿠팡, 썸네일을 AI 영상으로",
+      "tool": "Marketing",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261208000322",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "full": {
+        "mode": "full",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "쿠팡이 판매자 상품 정보와 이미지를 인공지능(AI)으로 영상화해 자동으로 고객에게 노출하는 실험에 나선다. 판매자의 촬영·편집 비용 부담을 낮추는 동시에 소비자의 상품 탐색부터 구매 결정까지 전 과정을 '영상 콘텐츠'로 연결하려는 전략이다."
+          },
+          {
+            "t": "p",
+            "x": "8일 업계에 따르면 쿠팡은 최근 가전디지털·홈인테리어 카테고리 일부 상품을 대상으로 상품 이미지 영상화 테스트에 돌입했다. 첫 번째 테스트는 판매자가 등록한 상품 썸네일을 약 5초 분량 모션 비디오로 변환해 검색 결과 페이지에 노출하는 방식이다. 전면·후면 이미지와 줌인·줌아웃 효과를 활용해 정지된 상품 이미지를 움직이는 영상처럼 구현한다. 판매자가 입력한 원본 이미지는 변경하지 않는다."
+          },
+          {
+            "t": "p",
+            "x": "상품 상세페이지에 노출하는 30~45초 분량 AI 상품 하이라이트 영상 테스트도 별도로 진행한다. 판매자가 등록한 상품명과 설명, 속성 등 주요 정보와 이미지를 AI로 분석해 상품의 핵심 특징을 담은 영상을 자동으로 생성한다. 오는 11일부터 26일까지 가전디지털·홈인테리어·가구 카테고리 일부 상품에 적용할 예정이다. 판매자는 별도로 영상을 제작하거나 등록하지 않아도 기존 상품 정보를 활용해 영상 콘텐츠를 확보할 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+            "cap": "생성형AI 이미지"
+          },
+          {
+            "t": "p",
+            "x": "이번 조치는 이커머스 상품 콘텐츠 제작의 진입 장벽을 낮추려는 시도로 풀이된다. 그동안 상품 영상은 촬영과 편집에 비용과 시간이 들어 대형 브랜드나 전문 인력을 갖춘 판매자 중심으로 활용됐다. 중소 판매자는 영상 콘텐츠의 필요성을 인식하면서도 제작 여력이 부족했다."
+          },
+          {
+            "t": "p",
+            "x": "쿠팡이 기존 이미지와 텍스트 자산을 활용해 영상 제작을 자동화하면 판매 규모와 관계없이 상품 영상화를 추진할 수 있다. 플랫폼이 콘텐츠 제작 영역까지 맡으면서 판매자의 비용 부담을 줄이고 상품 정보의 품질을 일정 수준으로 끌어올릴 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "특히 두 테스트는 소비자 구매 여정에 맞춰 영상의 역할을 구분했다. 검색 단계에서는 5초 모션 비디오로 정지 이미지보다 시선을 끌어 상품 클릭을 유도한다. 상세페이지에서는 30~45초 하이라이트 영상으로 주요 스펙과 장점을 압축 전달해 구매 판단을 돕는다. 긴 상세페이지를 일일이 읽어야 하는 소비자의 탐색 피로도를 줄이고 구매 전환율을 높이려는 목적으로 분석된다."
+          },
+          {
+            "t": "p",
+            "x": "업계에서는 쿠팡의 이번 행보가 '텍스트·이미지 중심'으로 고착화한 이커머스 시장 체계를 'AI 기반 비디오 커머스'로 재편하는 시발점이 될 것으로 보고 있다. 검색 결과에서 소비자들의 시선을 끌고 상세페이지에서 상품 정보를 직관적으로 전달하는 것이 구매 결정에 영향을 미치는 만큼, 플랫폼 차원의 콘텐츠 자동화가 판매 경쟁력의 새로운 요소로 부상할 것으로 전망된다."
+          },
+          {
+            "t": "p",
+            "x": "업계 관계자는 “AI 기반 영상 콘텐츠는 대형 브랜드·판매자에 비해 상대적으로 촬영·편집 역량이 부족한 중소 판매자들에게 진입 장벽 해소라는 측면에서 긍정적”이라면서 “소비자 오인을 예방하기 위해 AI 영상인 것을 명확히 표기하고 관련 규정을 엄격히 준수하고자 하는 노력을 병행해야 할 것”이라고 강조했다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "쿠팡, 상품 썸네일을\nAI 영상으로 바꾼다",
+          "body": "쿠팡이 상품 썸네일을 5초 안팎 AI 영상으로 바꿔 보여주는 기능을 시험한다.",
+          "mini_headline": "쿠팡, 썸네일을 AI 영상으로",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "쿠팡이 판매자 상품 정보와 이미지를 인공지능(AI)으로 영상화해 자동으로 고객에게 노출하는 실험에 나선다. 판매자의 촬영·편집 비용 부담을 낮추는 동시에 소비자의 상품 탐색부터 구매 결정까지 전 과정을 '영상 콘텐츠'로 연결하려는 전략이다."
+              },
+              {
+                "t": "p",
+                "x": "8일 업계에 따르면 쿠팡은 최근 가전디지털·홈인테리어 카테고리 일부 상품을 대상으로 상품 이미지 영상화 테스트에 돌입했다. 첫 번째 테스트는 판매자가 등록한 상품 썸네일을 약 5초 분량 모션 비디오로 변환해 검색 결과 페이지에 노출하는 방식이다. 전면·후면 이미지와 줌인·줌아웃 효과를 활용해 정지된 상품 이미지를 움직이는 영상처럼 구현한다. 판매자가 입력한 원본 이미지는 변경하지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "상품 상세페이지에 노출하는 30~45초 분량 AI 상품 하이라이트 영상 테스트도 별도로 진행한다. 판매자가 등록한 상품명과 설명, 속성 등 주요 정보와 이미지를 AI로 분석해 상품의 핵심 특징을 담은 영상을 자동으로 생성한다. 오는 11일부터 26일까지 가전디지털·홈인테리어·가구 카테고리 일부 상품에 적용할 예정이다. 판매자는 별도로 영상을 제작하거나 등록하지 않아도 기존 상품 정보를 활용해 영상 콘텐츠를 확보할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+                "cap": "생성형AI 이미지"
+              },
+              {
+                "t": "p",
+                "x": "이번 조치는 이커머스 상품 콘텐츠 제작의 진입 장벽을 낮추려는 시도로 풀이된다. 그동안 상품 영상은 촬영과 편집에 비용과 시간이 들어 대형 브랜드나 전문 인력을 갖춘 판매자 중심으로 활용됐다. 중소 판매자는 영상 콘텐츠의 필요성을 인식하면서도 제작 여력이 부족했다."
+              },
+              {
+                "t": "p",
+                "x": "쿠팡이 기존 이미지와 텍스트 자산을 활용해 영상 제작을 자동화하면 판매 규모와 관계없이 상품 영상화를 추진할 수 있다. 플랫폼이 콘텐츠 제작 영역까지 맡으면서 판매자의 비용 부담을 줄이고 상품 정보의 품질을 일정 수준으로 끌어올릴 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "특히 두 테스트는 소비자 구매 여정에 맞춰 영상의 역할을 구분했다. 검색 단계에서는 5초 모션 비디오로 정지 이미지보다 시선을 끌어 상품 클릭을 유도한다. 상세페이지에서는 30~45초 하이라이트 영상으로 주요 스펙과 장점을 압축 전달해 구매 판단을 돕는다. 긴 상세페이지를 일일이 읽어야 하는 소비자의 탐색 피로도를 줄이고 구매 전환율을 높이려는 목적으로 분석된다."
+              },
+              {
+                "t": "p",
+                "x": "업계에서는 쿠팡의 이번 행보가 '텍스트·이미지 중심'으로 고착화한 이커머스 시장 체계를 'AI 기반 비디오 커머스'로 재편하는 시발점이 될 것으로 보고 있다. 검색 결과에서 소비자들의 시선을 끌고 상세페이지에서 상품 정보를 직관적으로 전달하는 것이 구매 결정에 영향을 미치는 만큼, 플랫폼 차원의 콘텐츠 자동화가 판매 경쟁력의 새로운 요소로 부상할 것으로 전망된다."
+              },
+              {
+                "t": "p",
+                "x": "업계 관계자는 “AI 기반 영상 콘텐츠는 대형 브랜드·판매자에 비해 상대적으로 촬영·편집 역량이 부족한 중소 판매자들에게 진입 장벽 해소라는 측면에서 긍정적”이라면서 “소비자 오인을 예방하기 위해 AI 영상인 것을 명확히 표기하고 관련 규정을 엄격히 준수하고자 하는 노력을 병행해야 할 것”이라고 강조했다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "Coupang turns product\nthumbnails into AI video",
+          "body": "Coupang is testing a feature that turns product thumbnails into AI videos of about 5 seconds.",
+          "mini_headline": "Coupang turns thumbnails into AI video",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Coupang is starting an experiment that uses artificial intelligence (AI) to turn sellers' product information and images into video and automatically show it to customers. The strategy is to lower sellers' filming and editing costs while linking the entire consumer journey, from product discovery to purchase decision, through 'video content.'"
+              },
+              {
+                "t": "p",
+                "x": "According to the industry on the 8th, Coupang recently began testing the conversion of product images into video for some products in the consumer electronics/digital and home interior categories. The first test converts product thumbnails registered by sellers into motion videos of about 5 seconds and displays them on search results pages. It uses front and back images and zoom-in/zoom-out effects to make still product images look like moving video. The original images entered by sellers are not changed."
+              },
+              {
+                "t": "p",
+                "x": "A separate test of 30–45-second AI product highlight videos shown on product detail pages is also under way. AI analyzes key information and images registered by sellers, such as product names, descriptions and attributes, and automatically generates videos capturing the product's core features. It is scheduled to apply to some products in the consumer electronics/digital, home interior and furniture categories from the 11th to the 26th. Sellers can secure video content from existing product information without producing or registering videos separately."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+                "cap": "Generative AI image"
+              },
+              {
+                "t": "p",
+                "x": "The move is read as an attempt to lower the barrier to entry for e-commerce product content. Until now, product videos took money and time to film and edit, so they were mainly used by large brands or sellers with specialist staff. Small and mid-sized sellers recognized the need for video content but lacked the capacity to produce it."
+              },
+              {
+                "t": "p",
+                "x": "If Coupang automates video production using existing image and text assets, product videos become possible regardless of sales volume. With the platform taking on content production as well, it can reduce sellers' cost burden and raise the quality of product information to a consistent level."
+              },
+              {
+                "t": "p",
+                "x": "In particular, the two tests split the role of video along the consumer's purchase journey. At the search stage, 5-second motion videos draw more attention than still images and encourage product clicks. On detail pages, 30–45-second highlight videos condense key specs and strengths to help purchase decisions. The aim is seen as reducing the browsing fatigue of consumers who must read long detail pages one by one and raising purchase conversion rates."
+              },
+              {
+                "t": "p",
+                "x": "The industry sees Coupang's move as a starting point for reshaping an e-commerce market structure entrenched around 'text and images' into 'AI-based video commerce.' Since catching consumers' attention in search results and conveying product information intuitively on detail pages affect purchase decisions, platform-level content automation is expected to emerge as a new element of sales competitiveness."
+              },
+              {
+                "t": "p",
+                "x": "An industry official stressed, “AI-based video content is positive in terms of removing the barrier to entry for small and mid-sized sellers, whose filming and editing capabilities are relatively weaker than those of large brands and sellers,” adding, “To prevent consumer confusion, efforts to clearly label AI videos and strictly comply with related regulations should go hand in hand.”"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Coupang、サムネイルを\nAI動画に変える",
+          "body": "Coupangは商品サムネイルを5秒前後のAI動画に変えて見せる機能を試験する。",
+          "mini_headline": "Coupang、サムネイルをAI動画に",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Coupangは、販売者の商品情報と画像を人工知能（AI）で動画化し、自動で顧客に表示する実験に乗り出す。販売者の撮影・編集コストの負担を下げると同時に、消費者の商品探索から購入決定までの全過程を「動画コンテンツ」でつなげようとする戦略だ。"
+              },
+              {
+                "t": "p",
+                "x": "8日の業界関係者によると、Coupangは最近、家電デジタル・ホームインテリアカテゴリーの一部商品を対象に、商品画像の動画化テストを開始した。最初のテストは、販売者が登録した商品サムネイルを約5秒のモーション動画に変換し、検索結果ページに表示する方式だ。正面・背面の画像とズームイン・ズームアウト効果を使い、静止した商品画像を動く映像のように見せる。販売者が入力した元の画像は変更しない。"
+              },
+              {
+                "t": "p",
+                "x": "商品詳細ページに表示する30〜45秒のAI商品ハイライト動画のテストも別途進める。販売者が登録した商品名や説明、属性などの主要情報と画像をAIで分析し、商品の主な特徴を盛り込んだ動画を自動生成する。11日から26日まで、家電デジタル・ホームインテリア・家具カテゴリーの一部商品に適用する予定だ。販売者は別途動画を制作・登録しなくても、既存の商品情報を活用して動画コンテンツを確保できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+                "cap": "生成AI画像"
+              },
+              {
+                "t": "p",
+                "x": "今回の措置は、Eコマースの商品コンテンツ制作の参入障壁を下げる試みと受け止められている。これまで商品動画は撮影と編集に費用と時間がかかるため、大手ブランドや専門人材を抱える販売者を中心に使われてきた。中小の販売者は動画コンテンツの必要性を認識しながらも、制作の余力が不足していた。"
+              },
+              {
+                "t": "p",
+                "x": "Coupangが既存の画像とテキスト資産を活用して動画制作を自動化すれば、販売規模に関係なく商品の動画化を進められる。プラットフォームがコンテンツ制作まで担うことで、販売者のコスト負担を減らし、商品情報の品質を一定水準に引き上げられる。"
+              },
+              {
+                "t": "p",
+                "x": "特に二つのテストは、消費者の購買ジャーニーに合わせて動画の役割を分けた。検索段階では5秒のモーション動画で静止画像より目を引き、商品のクリックを促す。詳細ページでは30〜45秒のハイライト動画で主なスペックと長所を凝縮して伝え、購入判断を助ける。長い詳細ページを一つひとつ読まなければならない消費者の探索疲れを減らし、購入転換率を高める狙いとみられる。"
+              },
+              {
+                "t": "p",
+                "x": "業界では、Coupangの今回の動きが「テキスト・画像中心」で固定化したEコマース市場の構造を「AIベースのビデオコマース」へと再編する出発点になるとみている。検索結果で消費者の目を引き、詳細ページで商品情報を直感的に伝えることが購入決定に影響する以上、プラットフォーム単位のコンテンツ自動化が販売競争力の新たな要素として浮上すると予想される。"
+              },
+              {
+                "t": "p",
+                "x": "業界関係者は「AIベースの動画コンテンツは、大手ブランド・販売者に比べて撮影・編集の能力が相対的に不足する中小販売者にとって、参入障壁の解消という面で前向きだ」とし、「消費者の誤認を防ぐため、AI動画であることを明確に表示し、関連規定を厳格に順守する努力を並行すべきだ」と強調した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Coupang把商品缩略图\n变成AI视频",
+          "body": "Coupang正在测试把商品缩略图变成约5秒AI视频的功能。",
+          "mini_headline": "Coupang把缩略图变成AI视频",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Coupang将开展一项实验，用人工智能（AI）把卖家的商品信息和图片制作成视频，并自动展示给顾客。这一策略旨在降低卖家的拍摄和剪辑成本，同时用“视频内容”串联起消费者从浏览商品到做出购买决定的全过程。"
+              },
+              {
+                "t": "p",
+                "x": "据业界8日消息，Coupang近期以家电数码、家居装饰类目中的部分商品为对象，启动了商品图片视频化测试。第一项测试是把卖家上传的商品缩略图转换为约5秒的动态视频，在搜索结果页面展示。它利用正面、背面图片和放大、缩小效果，让静态商品图片呈现出动态视频的效果。卖家上传的原始图片不会被改动。"
+              },
+              {
+                "t": "p",
+                "x": "另一项测试是在商品详情页展示30至45秒的AI商品亮点视频。系统用AI分析卖家登记的商品名称、说明、属性等主要信息和图片，自动生成呈现商品核心特点的视频。该测试计划于11日至26日应用于家电数码、家居装饰、家具类目的部分商品。卖家无需另行制作或上传视频，即可利用现有商品信息获得视频内容。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+                "cap": "生成式AI图片"
+              },
+              {
+                "t": "p",
+                "x": "此举被解读为降低电商商品内容制作门槛的尝试。过去，商品视频的拍摄和剪辑需要耗费成本和时间，主要由大品牌或拥有专业人员的卖家使用。中小卖家虽然意识到视频内容的必要性，却缺乏制作能力。"
+              },
+              {
+                "t": "p",
+                "x": "如果Coupang利用现有图片和文字素材实现视频制作自动化，无论销售规模大小，都能推进商品视频化。平台连内容制作也一并承担，可以减轻卖家的成本负担，并把商品信息的质量提升到一定水平。"
+              },
+              {
+                "t": "p",
+                "x": "尤其是，两项测试按照消费者的购买旅程划分了视频的作用。在搜索阶段，用5秒动态视频比静态图片更吸引目光，引导点击商品。在详情页，用30至45秒亮点视频浓缩传达主要规格和优点，帮助做出购买判断。分析认为，其目的是减轻消费者逐一阅读冗长详情页的浏览疲劳，提高购买转化率。"
+              },
+              {
+                "t": "p",
+                "x": "业界认为，Coupang此举将成为把固化于“文字、图片为主”的电商市场体系重塑为“基于AI的视频电商”的起点。由于在搜索结果中吸引消费者目光、在详情页直观传达商品信息会影响购买决定，平台层面的内容自动化预计将成为销售竞争力的新要素。"
+              },
+              {
+                "t": "p",
+                "x": "一位业界人士强调：“与大品牌、大卖家相比，中小卖家的拍摄和剪辑能力相对不足，基于AI的视频内容在消除进入门槛方面是积极的。”他还表示：“为防止消费者误解，应同时努力明确标注这是AI视频，并严格遵守相关规定。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Coupang convierte miniaturas\nde productos en video con IA",
+          "body": "Coupang prueba una función que convierte las miniaturas de productos en videos de IA de unos 5 segundos.",
+          "mini_headline": "Coupang convierte miniaturas en video con IA",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Coupang inicia un experimento que convierte en video, mediante inteligencia artificial (IA), la información y las imágenes de productos de los vendedores y las muestra automáticamente a los clientes. La estrategia busca reducir los costos de grabación y edición de los vendedores y, al mismo tiempo, conectar todo el proceso del consumidor, desde la búsqueda de productos hasta la decisión de compra, mediante 'contenido en video'."
+              },
+              {
+                "t": "p",
+                "x": "Según la industria el día 8, Coupang comenzó recientemente a probar la conversión de imágenes de productos en video para algunos artículos de las categorías de electrónica y digital y de decoración del hogar. La primera prueba convierte las miniaturas que registran los vendedores en videos con movimiento de unos 5 segundos y los muestra en las páginas de resultados de búsqueda. Usa imágenes frontales y traseras y efectos de acercamiento y alejamiento para que las imágenes fijas parezcan video en movimiento. Las imágenes originales que suben los vendedores no se modifican."
+              },
+              {
+                "t": "p",
+                "x": "Por separado, también se prueba un video de 30 a 45 segundos con los aspectos destacados del producto, hecho con IA, que se muestra en la página de detalle. La IA analiza la información principal y las imágenes que registran los vendedores, como el nombre del producto, la descripción y los atributos, y genera automáticamente un video con sus características clave. Está previsto aplicarlo del 11 al 26 a algunos productos de las categorías de electrónica y digital, decoración del hogar y muebles. Los vendedores pueden obtener contenido en video a partir de la información de producto existente sin tener que producir ni subir videos por su cuenta."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+                "cap": "Imagen generada con IA"
+              },
+              {
+                "t": "p",
+                "x": "La medida se interpreta como un intento de reducir la barrera de entrada a la producción de contenido de producto en el comercio electrónico. Hasta ahora, los videos de producto exigían dinero y tiempo de grabación y edición, por lo que los usaban sobre todo las grandes marcas o los vendedores con personal especializado. Los pequeños y medianos vendedores reconocían la necesidad del contenido en video, pero carecían de capacidad para producirlo."
+              },
+              {
+                "t": "p",
+                "x": "Si Coupang automatiza la producción de video con los recursos de imagen y texto existentes, la conversión de productos en video será posible sin importar el volumen de ventas. Al asumir la plataforma también la producción de contenido, puede reducir la carga de costos de los vendedores y elevar la calidad de la información de producto a un nivel homogéneo."
+              },
+              {
+                "t": "p",
+                "x": "En particular, las dos pruebas reparten el papel del video según el recorrido de compra del consumidor. En la fase de búsqueda, el video con movimiento de 5 segundos atrae más la mirada que una imagen fija e impulsa los clics. En la página de detalle, el video de 30 a 45 segundos condensa las especificaciones y ventajas principales para ayudar a decidir la compra. Se interpreta que el objetivo es reducir la fatiga de los consumidores que deben leer una por una largas páginas de detalle y elevar la tasa de conversión."
+              },
+              {
+                "t": "p",
+                "x": "La industria considera que este paso de Coupang puede ser el punto de partida para transformar un mercado de comercio electrónico anclado en 'texto e imágenes' hacia el 'comercio de video basado en IA'. Dado que captar la atención del consumidor en los resultados de búsqueda y transmitir la información del producto de forma intuitiva en la página de detalle influyen en la decisión de compra, se prevé que la automatización de contenido a nivel de plataforma se convierta en un nuevo factor de competitividad comercial."
+              },
+              {
+                "t": "p",
+                "x": "Un representante del sector subrayó: “El contenido en video basado en IA es positivo porque elimina barreras de entrada para los pequeños y medianos vendedores, cuya capacidad de grabación y edición es relativamente menor que la de las grandes marcas y vendedores”, y añadió: “Para evitar que los consumidores se confundan, hay que indicar con claridad que se trata de un video de IA y esforzarse a la vez por cumplir estrictamente la normativa correspondiente”."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "Coupang turns product\nthumbnails into AI video",
+          "body": "Coupang is testing a feature that turns product thumbnails into AI videos of about 5 seconds.",
+          "mini_headline": "Coupang turns thumbnails into AI video",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Coupang is starting an experiment that uses artificial intelligence (AI) to turn sellers' product information and images into video and automatically show it to customers. The strategy is to lower sellers' filming and editing costs while linking the entire consumer journey, from product discovery to purchase decision, through 'video content.'"
+              },
+              {
+                "t": "p",
+                "x": "According to the industry on the 8th, Coupang recently began testing the conversion of product images into video for some products in the consumer electronics/digital and home interior categories. The first test converts product thumbnails registered by sellers into motion videos of about 5 seconds and displays them on search results pages. It uses front and back images and zoom-in/zoom-out effects to make still product images look like moving video. The original images entered by sellers are not changed."
+              },
+              {
+                "t": "p",
+                "x": "A separate test of 30–45-second AI product highlight videos shown on product detail pages is also under way. AI analyzes key information and images registered by sellers, such as product names, descriptions and attributes, and automatically generates videos capturing the product's core features. It is scheduled to apply to some products in the consumer electronics/digital, home interior and furniture categories from the 11th to the 26th. Sellers can secure video content from existing product information without producing or registering videos separately."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+                "cap": "Generative AI image"
+              },
+              {
+                "t": "p",
+                "x": "The move is read as an attempt to lower the barrier to entry for e-commerce product content. Until now, product videos took money and time to film and edit, so they were mainly used by large brands or sellers with specialist staff. Small and mid-sized sellers recognized the need for video content but lacked the capacity to produce it."
+              },
+              {
+                "t": "p",
+                "x": "If Coupang automates video production using existing image and text assets, product videos become possible regardless of sales volume. With the platform taking on content production as well, it can reduce sellers' cost burden and raise the quality of product information to a consistent level."
+              },
+              {
+                "t": "p",
+                "x": "In particular, the two tests split the role of video along the consumer's purchase journey. At the search stage, 5-second motion videos draw more attention than still images and encourage product clicks. On detail pages, 30–45-second highlight videos condense key specs and strengths to help purchase decisions. The aim is seen as reducing the browsing fatigue of consumers who must read long detail pages one by one and raising purchase conversion rates."
+              },
+              {
+                "t": "p",
+                "x": "The industry sees Coupang's move as a starting point for reshaping an e-commerce market structure entrenched around 'text and images' into 'AI-based video commerce.' Since catching consumers' attention in search results and conveying product information intuitively on detail pages affect purchase decisions, platform-level content automation is expected to emerge as a new element of sales competitiveness."
+              },
+              {
+                "t": "p",
+                "x": "An industry official stressed, “AI-based video content is positive in terms of removing the barrier to entry for small and mid-sized sellers, whose filming and editing capabilities are relatively weaker than those of large brands and sellers,” adding, “To prevent consumer confusion, efforts to clearly label AI videos and strictly comply with related regulations should go hand in hand.”"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Coupang、サムネイルを\nAI動画に変える",
+          "body": "Coupangは商品サムネイルを5秒前後のAI動画に変えて見せる機能を試験する。",
+          "mini_headline": "Coupang、サムネイルをAI動画に",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Coupangは、販売者の商品情報と画像を人工知能（AI）で動画化し、自動で顧客に表示する実験に乗り出す。販売者の撮影・編集コストの負担を下げると同時に、消費者の商品探索から購入決定までの全過程を「動画コンテンツ」でつなげようとする戦略だ。"
+              },
+              {
+                "t": "p",
+                "x": "8日の業界関係者によると、Coupangは最近、家電デジタル・ホームインテリアカテゴリーの一部商品を対象に、商品画像の動画化テストを開始した。最初のテストは、販売者が登録した商品サムネイルを約5秒のモーション動画に変換し、検索結果ページに表示する方式だ。正面・背面の画像とズームイン・ズームアウト効果を使い、静止した商品画像を動く映像のように見せる。販売者が入力した元の画像は変更しない。"
+              },
+              {
+                "t": "p",
+                "x": "商品詳細ページに表示する30〜45秒のAI商品ハイライト動画のテストも別途進める。販売者が登録した商品名や説明、属性などの主要情報と画像をAIで分析し、商品の主な特徴を盛り込んだ動画を自動生成する。11日から26日まで、家電デジタル・ホームインテリア・家具カテゴリーの一部商品に適用する予定だ。販売者は別途動画を制作・登録しなくても、既存の商品情報を活用して動画コンテンツを確保できる。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+                "cap": "生成AI画像"
+              },
+              {
+                "t": "p",
+                "x": "今回の措置は、Eコマースの商品コンテンツ制作の参入障壁を下げる試みと受け止められている。これまで商品動画は撮影と編集に費用と時間がかかるため、大手ブランドや専門人材を抱える販売者を中心に使われてきた。中小の販売者は動画コンテンツの必要性を認識しながらも、制作の余力が不足していた。"
+              },
+              {
+                "t": "p",
+                "x": "Coupangが既存の画像とテキスト資産を活用して動画制作を自動化すれば、販売規模に関係なく商品の動画化を進められる。プラットフォームがコンテンツ制作まで担うことで、販売者のコスト負担を減らし、商品情報の品質を一定水準に引き上げられる。"
+              },
+              {
+                "t": "p",
+                "x": "特に二つのテストは、消費者の購買ジャーニーに合わせて動画の役割を分けた。検索段階では5秒のモーション動画で静止画像より目を引き、商品のクリックを促す。詳細ページでは30〜45秒のハイライト動画で主なスペックと長所を凝縮して伝え、購入判断を助ける。長い詳細ページを一つひとつ読まなければならない消費者の探索疲れを減らし、購入転換率を高める狙いとみられる。"
+              },
+              {
+                "t": "p",
+                "x": "業界では、Coupangの今回の動きが「テキスト・画像中心」で固定化したEコマース市場の構造を「AIベースのビデオコマース」へと再編する出発点になるとみている。検索結果で消費者の目を引き、詳細ページで商品情報を直感的に伝えることが購入決定に影響する以上、プラットフォーム単位のコンテンツ自動化が販売競争力の新たな要素として浮上すると予想される。"
+              },
+              {
+                "t": "p",
+                "x": "業界関係者は「AIベースの動画コンテンツは、大手ブランド・販売者に比べて撮影・編集の能力が相対的に不足する中小販売者にとって、参入障壁の解消という面で前向きだ」とし、「消費者の誤認を防ぐため、AI動画であることを明確に表示し、関連規定を厳格に順守する努力を並行すべきだ」と強調した。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Coupang把商品缩略图\n变成AI视频",
+          "body": "Coupang正在测试把商品缩略图变成约5秒AI视频的功能。",
+          "mini_headline": "Coupang把缩略图变成AI视频",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Coupang将开展一项实验，用人工智能（AI）把卖家的商品信息和图片制作成视频，并自动展示给顾客。这一策略旨在降低卖家的拍摄和剪辑成本，同时用“视频内容”串联起消费者从浏览商品到做出购买决定的全过程。"
+              },
+              {
+                "t": "p",
+                "x": "据业界8日消息，Coupang近期以家电数码、家居装饰类目中的部分商品为对象，启动了商品图片视频化测试。第一项测试是把卖家上传的商品缩略图转换为约5秒的动态视频，在搜索结果页面展示。它利用正面、背面图片和放大、缩小效果，让静态商品图片呈现出动态视频的效果。卖家上传的原始图片不会被改动。"
+              },
+              {
+                "t": "p",
+                "x": "另一项测试是在商品详情页展示30至45秒的AI商品亮点视频。系统用AI分析卖家登记的商品名称、说明、属性等主要信息和图片，自动生成呈现商品核心特点的视频。该测试计划于11日至26日应用于家电数码、家居装饰、家具类目的部分商品。卖家无需另行制作或上传视频，即可利用现有商品信息获得视频内容。"
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+                "cap": "生成式AI图片"
+              },
+              {
+                "t": "p",
+                "x": "此举被解读为降低电商商品内容制作门槛的尝试。过去，商品视频的拍摄和剪辑需要耗费成本和时间，主要由大品牌或拥有专业人员的卖家使用。中小卖家虽然意识到视频内容的必要性，却缺乏制作能力。"
+              },
+              {
+                "t": "p",
+                "x": "如果Coupang利用现有图片和文字素材实现视频制作自动化，无论销售规模大小，都能推进商品视频化。平台连内容制作也一并承担，可以减轻卖家的成本负担，并把商品信息的质量提升到一定水平。"
+              },
+              {
+                "t": "p",
+                "x": "尤其是，两项测试按照消费者的购买旅程划分了视频的作用。在搜索阶段，用5秒动态视频比静态图片更吸引目光，引导点击商品。在详情页，用30至45秒亮点视频浓缩传达主要规格和优点，帮助做出购买判断。分析认为，其目的是减轻消费者逐一阅读冗长详情页的浏览疲劳，提高购买转化率。"
+              },
+              {
+                "t": "p",
+                "x": "业界认为，Coupang此举将成为把固化于“文字、图片为主”的电商市场体系重塑为“基于AI的视频电商”的起点。由于在搜索结果中吸引消费者目光、在详情页直观传达商品信息会影响购买决定，平台层面的内容自动化预计将成为销售竞争力的新要素。"
+              },
+              {
+                "t": "p",
+                "x": "一位业界人士强调：“与大品牌、大卖家相比，中小卖家的拍摄和剪辑能力相对不足，基于AI的视频内容在消除进入门槛方面是积极的。”他还表示：“为防止消费者误解，应同时努力明确标注这是AI视频，并严格遵守相关规定。”"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Coupang convierte miniaturas\nde productos en video con IA",
+          "body": "Coupang prueba una función que convierte las miniaturas de productos en videos de IA de unos 5 segundos.",
+          "mini_headline": "Coupang convierte miniaturas en video con IA",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Coupang inicia un experimento que convierte en video, mediante inteligencia artificial (IA), la información y las imágenes de productos de los vendedores y las muestra automáticamente a los clientes. La estrategia busca reducir los costos de grabación y edición de los vendedores y, al mismo tiempo, conectar todo el proceso del consumidor, desde la búsqueda de productos hasta la decisión de compra, mediante 'contenido en video'."
+              },
+              {
+                "t": "p",
+                "x": "Según la industria el día 8, Coupang comenzó recientemente a probar la conversión de imágenes de productos en video para algunos artículos de las categorías de electrónica y digital y de decoración del hogar. La primera prueba convierte las miniaturas que registran los vendedores en videos con movimiento de unos 5 segundos y los muestra en las páginas de resultados de búsqueda. Usa imágenes frontales y traseras y efectos de acercamiento y alejamiento para que las imágenes fijas parezcan video en movimiento. Las imágenes originales que suben los vendedores no se modifican."
+              },
+              {
+                "t": "p",
+                "x": "Por separado, también se prueba un video de 30 a 45 segundos con los aspectos destacados del producto, hecho con IA, que se muestra en la página de detalle. La IA analiza la información principal y las imágenes que registran los vendedores, como el nombre del producto, la descripción y los atributos, y genera automáticamente un video con sus características clave. Está previsto aplicarlo del 11 al 26 a algunos productos de las categorías de electrónica y digital, decoración del hogar y muebles. Los vendedores pueden obtener contenido en video a partir de la información de producto existente sin tener que producir ni subir videos por su cuenta."
+              },
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+                "cap": "Imagen generada con IA"
+              },
+              {
+                "t": "p",
+                "x": "La medida se interpreta como un intento de reducir la barrera de entrada a la producción de contenido de producto en el comercio electrónico. Hasta ahora, los videos de producto exigían dinero y tiempo de grabación y edición, por lo que los usaban sobre todo las grandes marcas o los vendedores con personal especializado. Los pequeños y medianos vendedores reconocían la necesidad del contenido en video, pero carecían de capacidad para producirlo."
+              },
+              {
+                "t": "p",
+                "x": "Si Coupang automatiza la producción de video con los recursos de imagen y texto existentes, la conversión de productos en video será posible sin importar el volumen de ventas. Al asumir la plataforma también la producción de contenido, puede reducir la carga de costos de los vendedores y elevar la calidad de la información de producto a un nivel homogéneo."
+              },
+              {
+                "t": "p",
+                "x": "En particular, las dos pruebas reparten el papel del video según el recorrido de compra del consumidor. En la fase de búsqueda, el video con movimiento de 5 segundos atrae más la mirada que una imagen fija e impulsa los clics. En la página de detalle, el video de 30 a 45 segundos condensa las especificaciones y ventajas principales para ayudar a decidir la compra. Se interpreta que el objetivo es reducir la fatiga de los consumidores que deben leer una por una largas páginas de detalle y elevar la tasa de conversión."
+              },
+              {
+                "t": "p",
+                "x": "La industria considera que este paso de Coupang puede ser el punto de partida para transformar un mercado de comercio electrónico anclado en 'texto e imágenes' hacia el 'comercio de video basado en IA'. Dado que captar la atención del consumidor en los resultados de búsqueda y transmitir la información del producto de forma intuitiva en la página de detalle influyen en la decisión de compra, se prevé que la automatización de contenido a nivel de plataforma se convierta en un nuevo factor de competitividad comercial."
+              },
+              {
+                "t": "p",
+                "x": "Un representante del sector subrayó: “El contenido en video basado en IA es positivo porque elimina barreras de entrada para los pequeños y medianos vendedores, cuya capacidad de grabación y edición es relativamente menor que la de las grandes marcas y vendedores”, y añadió: “Para evitar que los consumidores se confundan, hay que indicar con claridad que se trata de un video de IA y esforzarse a la vez por cumplir estrictamente la normativa correspondiente”."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "invoca-ai-agent-lead-ab-test",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google 채용 공고\nGemini 앱 광고 시사",
-      "body": "DeepMind가 GeminiApp Monetization 디렉터를 뽑는다.",
-      "mini_headline": "Google, Gemini 광고 인재 채용",
+      "headline": "Invoca, 리드 대응에\nAI와 상담원 맞대결",
+      "body": "Invoca가 미국 브랜드의 폼 리드를 상담원과 AI에 나눠 전환율을 비교한다.",
+      "mini_headline": "Invoca, 리드 응대에 AI 에이전트 시험",
       "tool": "Marketing",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
+      "source": "PPC Land",
+      "url": "https://ppc.land/invoca-lets-brands-pit-ai-agents-against-the-24-hour-sales-callback/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -763,197 +853,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+            "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
           },
           {
             "t": "p",
-            "x": "Google DeepMind가 AI 챗봇에 광고를 넣을 엔지니어링 디렉터를 뽑는다. 'Director, Engineering, GeminiApp Monetization' 채용 공고에 따르면 이 자리는 “광고 시스템 엔지니어링과 선구적인 대화형 AI 제품 통합을 결합해 Gemini 앱에 광고를 도입하는” 역할이다."
-          },
-          {
-            "t": "img",
-            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-          },
-          {
-            "t": "img",
-            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+            "x": "Invoca가 오늘 AI 음성·메시징 에이전트용 A/B 테스트를 출시했다. 브랜드로 들어오는 전화와 폼 리드 중 정해진 비율은 에이전트에, 나머지는 브랜드의 기존 후속 응대 쪽에 보내 어느 쪽이 전환과 매출을 더 많이 내는지 비교한다. Invoca에 따르면 \"AI 에이전트용 A/B 테스트는 지금 미국(U.S.) 고객에게 제공된다.\" 가격은 밝히지 않았다."
           },
           {
             "t": "p",
-            "x": "채용된 사람은 여러 해에 걸친 기술 전략을 세우고 팀을 꾸린다. 공고가 그리는 광고 시스템은 Search(검색)에서 가져다 고친 게 아니라 챗봇에 맞춰 만든 것이다. 여러 차례 이어지는 대화에서 상업적 의도를 감지하는 일부터 광고 크리에이티브 생성까지 맡는다. Gemini는 올가을 월간 활성 사용자 1 billion 명을 넘어섰다."
+            "x": "보도자료가 꼽은 폼 리드의 외부 출처는 Google, Meta, Yelp, Angi 네 곳이다. 브랜드는 \"AI Messaging Agent의 즉각 응답과, 흔히 24시간 뒤에야 오는 영업 담당자의 회신 전화의 성과를 비교\"할 수 있다. 업무 시간 외 전화는 AI Voice Agent로 돌릴 수도 있다."
           },
           {
             "t": "p",
-            "x": "Google은 논평을 거부하고 Philipp Schindler가 실적 발표에서 한 발언을 가리켰다. “말씀드린 대로 적절한 시점에 계획을 공유하겠지만, 서두르지는 않고 있습니다.” OpenAI CFO Sarah Friar는 ChatGPT 광고 매출이 연환산 $3 billion 규모에 이르렀다고 밝혔다. ADWEEK는 2025년 12월, Google이 2026년 Gemini 앱에 광고를 넣을 계획이라고 광고주들에게 알렸다고 보도했다."
+            "x": "보도자료는 \"경로마다 태그가 붙어, 팀이 이미 쓰는 대시보드와 보고서에 전환과 매출이 나란히 표시된다\"고 설명한다. Nathan Ziv 제품 담당 EVP는 \"마케터는 제목 줄부터 랜딩 페이지까지 모든 것을 A/B 테스트하며 전환율 1% 상승을 찾는다\"고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Invoca는 자체 설문을 인용해 미국(U.S.) 소비자의 56%가 폼 제출 후 한 시간 안에 응답을 기대하지만 실제로 받는 비율은 36%에 그친다고 밝혔다. 승자를 가르는 신뢰 수준이나 최소 표본은 보도자료에 없고, 고객 성과도 나오지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google job listing points\nto ads inside the Gemini app",
-          "body": "A DeepMind job post for a GeminiApp Monetization director outlines an ad system built for the Gemini chatbot.",
-          "mini_headline": "Google hiring to build Gemini ads",
+          "headline": "Invoca pits AI agents against\nhuman reps on lead follow-up",
+          "body": "Invoca lets US brands split Google, Meta, Yelp and Angi form leads between reps and AI agents to test conversion.",
+          "mini_headline": "Invoca tests AI agents on leads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind is looking for an engineering director who can put ads inside its AI chatbot. A listing for a Director, Engineering, GeminiApp Monetization, says the role “combines ads systems engineering with pioneering conversational AI product integration to bring advertising to the Gemini app.”"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+                "x": "Invoca today released A/B testing for its AI voice and messaging agents, a feature that sends a set share of a brand's inbound calls and form leads to the agents and the rest to the brand's existing follow-up, then compares which path produces more conversions and revenue. \"A/B testing for AI agents is available now for U.S. customers,\" according to Invoca. No price was disclosed."
               },
               {
                 "t": "p",
-                "x": "The hire would set the multi-year technical strategy and build the team. The listing describes an ad system built for a chatbot rather than adapted from Search, from detecting commercial intent across a multiturn conversation to generating the ad creative. Gemini crossed 1 billion monthly active users this fall."
+                "x": "The release names four third-party sources of those form leads: Google, Meta, Yelp and Angi. Brands can \"compare outcomes from an instant AI Messaging Agent's response to a sales rep's callback that often comes 24 hours later,\" and send after-hours calls to an AI Voice Agent."
               },
               {
                 "t": "p",
-                "x": "Google declined to comment, pointing to Philipp Schindler’s earnings remarks: “At the right moment, we'll share any plans, as we have said, but we're not rushing anything here.” OpenAI CFO Sarah Friar said ChatGPT ads have hit a $3 billion run rate. ADWEEK reported in December 2025 that Google told advertisers it planned to bring ads to the Gemini app in 2026."
+                "x": "\"Each path is tagged, so conversions and revenue show up side by side in the dashboards and reports teams already use,\" the release says. Nathan Ziv, EVP of product: \"Marketers A/B test everything from subject lines to landing pages, looking for 1% lift in conversion rates.\""
+              },
+              {
+                "t": "p",
+                "x": "Invoca cites its own survey: 56% of U.S. consumers expect a response within an hour of submitting a form, but only 36% get one. The release names no confidence level or minimum sample for declaring a winner and reports no customer results."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google 채용 공고\nGemini 앱 광고 시사",
-          "body": "DeepMind가 GeminiApp Monetization 디렉터를 뽑는다.",
-          "mini_headline": "Google, Gemini 광고 인재 채용",
+          "headline": "Invoca, 리드 대응에\nAI와 상담원 맞대결",
+          "body": "Invoca가 미국 브랜드의 폼 리드를 상담원과 AI에 나눠 전환율을 비교한다.",
+          "mini_headline": "Invoca, 리드 응대에 AI 에이전트 시험",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind가 AI 챗봇에 광고를 넣을 엔지니어링 디렉터를 뽑는다. 'Director, Engineering, GeminiApp Monetization' 채용 공고에 따르면 이 자리는 “광고 시스템 엔지니어링과 선구적인 대화형 AI 제품 통합을 결합해 Gemini 앱에 광고를 도입하는” 역할이다."
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+                "x": "Invoca가 오늘 AI 음성·메시징 에이전트용 A/B 테스트를 출시했다. 브랜드로 들어오는 전화와 폼 리드 중 정해진 비율은 에이전트에, 나머지는 브랜드의 기존 후속 응대 쪽에 보내 어느 쪽이 전환과 매출을 더 많이 내는지 비교한다. Invoca에 따르면 \"AI 에이전트용 A/B 테스트는 지금 미국(U.S.) 고객에게 제공된다.\" 가격은 밝히지 않았다."
               },
               {
                 "t": "p",
-                "x": "채용된 사람은 여러 해에 걸친 기술 전략을 세우고 팀을 꾸린다. 공고가 그리는 광고 시스템은 Search(검색)에서 가져다 고친 게 아니라 챗봇에 맞춰 만든 것이다. 여러 차례 이어지는 대화에서 상업적 의도를 감지하는 일부터 광고 크리에이티브 생성까지 맡는다. Gemini는 올가을 월간 활성 사용자 1 billion 명을 넘어섰다."
+                "x": "보도자료가 꼽은 폼 리드의 외부 출처는 Google, Meta, Yelp, Angi 네 곳이다. 브랜드는 \"AI Messaging Agent의 즉각 응답과, 흔히 24시간 뒤에야 오는 영업 담당자의 회신 전화의 성과를 비교\"할 수 있다. 업무 시간 외 전화는 AI Voice Agent로 돌릴 수도 있다."
               },
               {
                 "t": "p",
-                "x": "Google은 논평을 거부하고 Philipp Schindler가 실적 발표에서 한 발언을 가리켰다. “말씀드린 대로 적절한 시점에 계획을 공유하겠지만, 서두르지는 않고 있습니다.” OpenAI CFO Sarah Friar는 ChatGPT 광고 매출이 연환산 $3 billion 규모에 이르렀다고 밝혔다. ADWEEK는 2025년 12월, Google이 2026년 Gemini 앱에 광고를 넣을 계획이라고 광고주들에게 알렸다고 보도했다."
+                "x": "보도자료는 \"경로마다 태그가 붙어, 팀이 이미 쓰는 대시보드와 보고서에 전환과 매출이 나란히 표시된다\"고 설명한다. Nathan Ziv 제품 담당 EVP는 \"마케터는 제목 줄부터 랜딩 페이지까지 모든 것을 A/B 테스트하며 전환율 1% 상승을 찾는다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Invoca는 자체 설문을 인용해 미국(U.S.) 소비자의 56%가 폼 제출 후 한 시간 안에 응답을 기대하지만 실제로 받는 비율은 36%에 그친다고 밝혔다. 승자를 가르는 신뢰 수준이나 최소 표본은 보도자료에 없고, 고객 성과도 나오지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Googleの求人が示す\nGeminiアプリ内広告",
-          "body": "DeepMindがGeminiApp Monetizationのディレクターを募集中だ。",
-          "mini_headline": "Google、Gemini広告の人材募集",
+          "headline": "Invoca、リード対応で\nAIと営業担当が対決",
+          "body": "Invocaは米国ブランドのフォームリードを営業担当とAIに振り分け、成約率を比べる。",
+          "mini_headline": "Invoca、リード対応でAIエージェントを検証",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
               },
               {
                 "t": "p",
-                "x": "Google DeepMindは、AIチャットボットに広告を組み込めるエンジニアリングディレクターを探している。「Director, Engineering, GeminiApp Monetization」の求人は、この職務が「広告システムのエンジニアリングと先駆的な対話型AI製品の統合を組み合わせ、Geminiアプリに広告をもたらす」ものだと説明している。"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+                "x": "Invocaは本日、AI音声・メッセージングエージェント向けのA/Bテストをリリースした。ブランドへの着信電話とフォームリードの一定割合をエージェントに送り、残りをブランドの既存のフォローアップに回したうえで、どちらの経路がより多くのコンバージョンと売上を生むかを比較する機能だ。Invocaによると「AIエージェント向けA/Bテストは現在U.S.の顧客向けに提供中」だという。価格は公表されていない。"
               },
               {
                 "t": "p",
-                "x": "採用される人物は複数年にわたる技術戦略を定め、チームを築く。求人では、Search(検索)から転用するのではなくチャットボット向けに作られた広告システムが描かれており、複数ターンの会話から商業的な意図を検知することから広告クリエイティブの生成までを含む。Geminiは今秋、月間アクティブユーザー1 billion 人を超えた。"
+                "x": "リリースは、こうしたフォームリードの外部ソースとしてGoogle、Meta、Yelp、Angiの四つを挙げる。ブランドは「AI Messaging Agentの即時応答と、多くの場合24時間後になる営業担当者の折り返し電話の成果を比較」でき、営業時間外の電話をAI Voice Agentに回すこともできる。"
               },
               {
                 "t": "p",
-                "x": "Googleはコメントを控え、Philipp Schindlerの決算説明会での発言を示した。「お伝えしてきたとおり、適切な時期に計画を共有するが、ここで何かを急いでいるわけではない」。OpenAIのCFO、Sarah Friarは、ChatGPTの広告が年換算で$3 billion 規模に達したと述べた。ADWEEKは2025年12月、GoogleがGeminiアプリに2026年に広告を導入する計画を広告主に伝えたと報じている。"
+                "x": "リリースは「各経路にはタグが付くため、コンバージョンと売上はチームが既に使っているダッシュボードやレポートに並んで表示される」と説明する。プロダクト担当EVPのNathan Zivは「マーケターは件名からランディングページまであらゆるものをA/Bテストし、コンバージョン率の1%の向上を探している」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Invocaは自社調査を引用し、U.S.の消費者の56%がフォーム送信から1時間以内の返答を期待するが、実際に受け取るのは36%にとどまるとする。リリースは勝者を判定するための信頼水準や最小サンプル数を示しておらず、顧客での成果も報告していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google招聘信息透露\nGemini应用将加入广告",
-          "body": "DeepMind招聘GeminiApp Monetization总监，打造聊天机器人广告。",
-          "mini_headline": "Google招人打造Gemini广告",
+          "headline": "Invoca让AI智能体\n与销售比拼跟进线索",
+          "body": "Invoca让美国品牌把四个来源的表单线索分给销售与AI智能体，以测试转化。",
+          "mini_headline": "Invoca用AI智能体测试线索跟进",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind正在招聘一名能把广告放进其AI聊天机器人的工程总监。一则“Director, Engineering, GeminiApp Monetization”职位描述称，该职位“将广告系统工程与开创性的对话式AI产品整合相结合，把广告带到Gemini应用中”。"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+                "x": "Invoca今天为其AI语音和消息智能体推出A/B测试功能：把品牌接到的来电和表单线索按设定比例分给智能体，其余交给品牌现有的跟进流程，再比较哪条路径带来更多转化和收入。Invoca表示：“AI智能体A/B测试现已面向U.S.客户开放。”价格未披露。"
               },
               {
                 "t": "p",
-                "x": "该人选将制定多年期技术战略并组建团队。职位描述勾勒的是一套为聊天机器人打造、而非从Search（搜索）移植而来的广告系统，涵盖从在多轮对话中识别商业意图到生成广告创意的各个环节。Gemini今年秋天的月活跃用户数已超过1 billion 大关。"
+                "x": "公告列出了这些表单线索的四个第三方来源：Google、Meta、Yelp和Angi。品牌可以“比较AI Messaging Agent即时回复与销售代表往往24小时后才打来的回电的效果”，还可以把非工作时间的来电转给AI Voice Agent。"
               },
               {
                 "t": "p",
-                "x": "Google拒绝置评，并援引Philipp Schindler在财报会上的发言：“正如我们所说，我们会在合适的时机分享任何计划，但我们在这件事上并不急于求成。”OpenAI CFO Sarah Friar表示，ChatGPT广告的年化收入已达到$3 billion 规模。ADWEEK曾于2025年12月报道，Google已告知广告主计划在2026年将广告引入Gemini应用。"
+                "x": "公告称：“每条路径都有标签，因此转化和收入会在团队已在使用的仪表板和报告中并排显示。”产品EVP Nathan Ziv表示：“营销人员从邮件标题到落地页，什么都做A/B测试，就为了寻找转化率1%的提升。”"
+              },
+              {
+                "t": "p",
+                "x": "Invoca引用自家调查称，56%的U.S.消费者希望提交表单后一小时内得到回复，但只有36%得到了回复。公告没有说明判定胜出方所需的置信水平或最小样本量，也没有公布客户成效。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una oferta de empleo de Google\nprevé anuncios en la app Gemini",
-          "body": "Una oferta de DeepMind para dirigir GeminiApp Monetization describe un sistema de anuncios para el chatbot Gemini.",
-          "mini_headline": "Google contrata para crear anuncios en Gemini",
+          "headline": "Invoca enfrenta agentes de IA a\nvendedores en el seguimiento",
+          "body": "En EE. UU., Invoca reparte leads de Google, Meta, Yelp y Angi entre vendedores y agentes de IA para medir la conversión.",
+          "mini_headline": "Invoca prueba agentes de IA con leads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind busca un director de ingeniería capaz de incorporar anuncios en su chatbot de AI. Una oferta para el puesto Director, Engineering, GeminiApp Monetization indica que el cargo “combina la ingeniería de sistemas de anuncios con una integración pionera de productos de AI conversacional para llevar la publicidad a la app Gemini”."
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+                "x": "Invoca lanzó hoy pruebas A/B para sus agentes de voz y mensajería con IA, una función que envía una proporción fija de las llamadas entrantes y los leads de formularios de una marca a los agentes y el resto al seguimiento habitual de la marca, y luego compara qué vía genera más conversiones e ingresos. \"Las pruebas A/B para agentes de IA ya están disponibles para clientes de Estados Unidos (U.S.)\", según Invoca. No se reveló el precio."
               },
               {
                 "t": "p",
-                "x": "La persona contratada definirá la estrategia técnica plurianual y formará el equipo. La oferta describe un sistema de anuncios creado para un chatbot y no adaptado de Search, desde detectar la intención comercial a lo largo de una conversación de varios turnos hasta generar la creatividad del anuncio. Gemini superó este otoño los mil millones (1 billion) de usuarios activos mensuales."
+                "x": "El comunicado nombra cuatro fuentes externas de esos leads de formularios: Google, Meta, Yelp y Angi. Las marcas pueden \"comparar los resultados de la respuesta inmediata de un AI Messaging Agent con la devolución de llamada de un vendedor, que a menudo llega 24 horas después\", y enviar las llamadas fuera de horario a un AI Voice Agent."
               },
               {
                 "t": "p",
-                "x": "Google declinó hacer comentarios y remitió a las declaraciones de Philipp Schindler en la presentación de resultados: “En el momento adecuado compartiremos cualquier plan, como hemos dicho, pero no estamos apresurando nada”. Sarah Friar, CFO de OpenAI, dijo que los anuncios de ChatGPT alcanzaron una tasa anualizada de ingresos de $3 billion (tres mil millones de dólares). ADWEEK informó en diciembre de 2025 que Google había comunicado a los anunciantes su plan de llevar anuncios a la app Gemini en 2026."
+                "x": "\"Cada vía está etiquetada, de modo que las conversiones y los ingresos aparecen lado a lado en los paneles e informes que los equipos ya usan\", dice el comunicado. Nathan Ziv, EVP de producto: \"Los profesionales de marketing hacen pruebas A/B de todo, desde las líneas de asunto hasta las páginas de destino, buscando un 1% de mejora en las tasas de conversión\"."
+              },
+              {
+                "t": "p",
+                "x": "Invoca cita su propia encuesta: el 56% de los consumidores de Estados Unidos (U.S.) espera una respuesta dentro de la hora siguiente al envío de un formulario, pero solo el 36% la recibe. El comunicado no indica ningún nivel de confianza ni muestra mínima para declarar un ganador y no informa resultados de clientes."
               }
             ]
           }
@@ -961,137 +1027,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google 채용 공고\nGemini 앱 광고 시사",
-          "body": "DeepMind가 GeminiApp Monetization 디렉터를 뽑는다.",
-          "mini_headline": "Google, Gemini 광고 인재 채용",
+          "headline": "Invoca, 리드 대응에\nAI와 상담원 맞대결",
+          "body": "Invoca가 미국 브랜드의 폼 리드를 상담원과 AI에 나눠 전환율을 비교한다.",
+          "mini_headline": "Invoca, 리드 응대에 AI 에이전트 시험",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind가 AI 챗봇에 광고를 넣을 엔지니어링 디렉터를 찾고 있다. 'Director, Engineering, GeminiApp Monetization' 채용 공고는 이 직무가 “광고 시스템 엔지니어링과 선구적인 대화형 AI 제품 통합을 결합해 Gemini 앱에 광고를 도입하는” 역할이라고 설명한다."
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+                "x": "Invoca가 오늘 AI 음성·메시징 에이전트용 A/B 테스트를 출시했다. 브랜드로 들어오는 전화와 폼 리드 가운데 정해진 비율을 에이전트에 보내고 나머지는 브랜드의 기존 후속 응대로 보낸 뒤, 어느 쪽이 더 많은 전환과 매출을 내는지 비교하는 기능이다. Invoca에 따르면 \"AI 에이전트용 A/B 테스트는 지금 미국(U.S.) 고객에게 제공된다.\" 가격은 공개되지 않았다."
               },
               {
                 "t": "p",
-                "x": "채용된 인물은 여러 해에 걸친 기술 전략을 세우고 팀을 꾸리게 된다. 공고는 Search(검색)에서 가져다 고친 것이 아니라 챗봇을 위해 만든 광고 시스템을 그리는데, 여러 차례 이어지는 대화에서 상업적 의도를 감지하는 일부터 광고 크리에이티브를 생성하는 일까지 아우른다. Gemini는 올가을 월간 활성 사용자 1 billion 명을 넘어섰다."
+                "x": "보도자료는 이 폼 리드의 외부 출처 네 곳으로 Google, Meta, Yelp, Angi를 꼽았다. 브랜드는 \"AI Messaging Agent의 즉각 응답과, 흔히 24시간 뒤에야 오는 영업 담당자의 회신 전화의 성과를 비교\"할 수 있고, 업무 시간 외 전화는 AI Voice Agent로 보낼 수 있다."
               },
               {
                 "t": "p",
-                "x": "Google은 논평을 거부하고 Philipp Schindler의 실적 발표 발언을 가리켰다. “말씀드린 대로 적절한 시점에 계획을 공유하겠지만, 서두르지는 않고 있습니다.” OpenAI CFO Sarah Friar는 ChatGPT 광고가 연환산 매출 $3 billion 규모에 이르렀다고 밝혔다. ADWEEK는 2025년 12월, Google이 2026년에 Gemini 앱에 광고를 도입할 계획이라고 광고주들에게 알렸다고 보도한 바 있다."
+                "x": "보도자료는 \"경로마다 태그가 붙어, 팀이 이미 쓰는 대시보드와 보고서에 전환과 매출이 나란히 표시된다\"고 설명한다. Nathan Ziv 제품 담당 EVP는 \"마케터는 제목 줄부터 랜딩 페이지까지 모든 것을 A/B 테스트하며 전환율 1% 상승을 찾는다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Invoca는 자체 설문을 인용해 미국(U.S.) 소비자의 56%가 폼 제출 후 한 시간 안에 응답을 기대하지만 실제로 받는 비율은 36%에 그친다고 밝혔다. 보도자료는 승자를 판정하는 신뢰 수준이나 최소 표본을 밝히지 않았고, 고객 성과도 보고하지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Googleの求人が示す\nGeminiアプリ内広告",
-          "body": "DeepMindがGeminiApp Monetizationのディレクターを募集中だ。",
-          "mini_headline": "Google、Gemini広告の人材募集",
+          "headline": "Invoca、リード対応で\nAIと営業担当が対決",
+          "body": "Invocaは米国ブランドのフォームリードを営業担当とAIに振り分け、成約率を比べる。",
+          "mini_headline": "Invoca、リード対応でAIエージェントを検証",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
               },
               {
                 "t": "p",
-                "x": "Google DeepMindは、AIチャットボットに広告を組み込めるエンジニアリングディレクターを探している。「Director, Engineering, GeminiApp Monetization」の求人は、この職務が「広告システムのエンジニアリングと先駆的な対話型AI製品の統合を組み合わせ、Geminiアプリに広告をもたらす」ものだと説明している。"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+                "x": "Invocaは本日、AI音声・メッセージングエージェント向けのA/Bテストをリリースした。ブランドへの着信電話とフォームリードの一定割合をエージェントに送り、残りをブランドの既存のフォローアップに回したうえで、どちらの経路がより多くのコンバージョンと売上を生むかを比較する機能だ。Invocaによると「AIエージェント向けA/Bテストは現在U.S.の顧客向けに提供中」だという。価格は公表されていない。"
               },
               {
                 "t": "p",
-                "x": "採用される人物は複数年にわたる技術戦略を定め、チームを築く。求人では、Search(検索)から転用するのではなくチャットボット向けに作られた広告システムが描かれており、複数ターンの会話から商業的な意図を検知することから広告クリエイティブの生成までを含む。Geminiは今秋、月間アクティブユーザー1 billion 人を超えた。"
+                "x": "リリースは、こうしたフォームリードの外部ソースとしてGoogle、Meta、Yelp、Angiの四つを挙げる。ブランドは「AI Messaging Agentの即時応答と、多くの場合24時間後になる営業担当者の折り返し電話の成果を比較」でき、営業時間外の電話をAI Voice Agentに回すこともできる。"
               },
               {
                 "t": "p",
-                "x": "Googleはコメントを控え、Philipp Schindlerの決算説明会での発言を示した。「お伝えしてきたとおり、適切な時期に計画を共有するが、ここで何かを急いでいるわけではない」。OpenAIのCFO、Sarah Friarは、ChatGPTの広告が年換算で$3 billion 規模に達したと述べた。ADWEEKは2025年12月、GoogleがGeminiアプリに2026年に広告を導入する計画を広告主に伝えたと報じている。"
+                "x": "リリースは「各経路にはタグが付くため、コンバージョンと売上はチームが既に使っているダッシュボードやレポートに並んで表示される」と説明する。プロダクト担当EVPのNathan Zivは「マーケターは件名からランディングページまであらゆるものをA/Bテストし、コンバージョン率の1%の向上を探している」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Invocaは自社調査を引用し、U.S.の消費者の56%がフォーム送信から1時間以内の返答を期待するが、実際に受け取るのは36%にとどまるとする。リリースは勝者を判定するための信頼水準や最小サンプル数を示しておらず、顧客での成果も報告していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google招聘信息透露\nGemini应用将加入广告",
-          "body": "DeepMind招聘GeminiApp Monetization总监，打造聊天机器人广告。",
-          "mini_headline": "Google招人打造Gemini广告",
+          "headline": "Invoca让AI智能体\n与销售比拼跟进线索",
+          "body": "Invoca让美国品牌把四个来源的表单线索分给销售与AI智能体，以测试转化。",
+          "mini_headline": "Invoca用AI智能体测试线索跟进",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind正在招聘一名能把广告放进其AI聊天机器人的工程总监。一则“Director, Engineering, GeminiApp Monetization”职位描述称，该职位“将广告系统工程与开创性的对话式AI产品整合相结合，把广告带到Gemini应用中”。"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+                "x": "Invoca今天为其AI语音和消息智能体推出A/B测试功能：把品牌接到的来电和表单线索按设定比例分给智能体，其余交给品牌现有的跟进流程，再比较哪条路径带来更多转化和收入。Invoca表示：“AI智能体A/B测试现已面向U.S.客户开放。”价格未披露。"
               },
               {
                 "t": "p",
-                "x": "该人选将制定多年期技术战略并组建团队。职位描述勾勒的是一套为聊天机器人打造、而非从Search（搜索）移植而来的广告系统，涵盖从在多轮对话中识别商业意图到生成广告创意的各个环节。Gemini今年秋天的月活跃用户数已超过1 billion 大关。"
+                "x": "公告列出了这些表单线索的四个第三方来源：Google、Meta、Yelp和Angi。品牌可以“比较AI Messaging Agent即时回复与销售代表往往24小时后才打来的回电的效果”，还可以把非工作时间的来电转给AI Voice Agent。"
               },
               {
                 "t": "p",
-                "x": "Google拒绝置评，并援引Philipp Schindler在财报会上的发言：“正如我们所说，我们会在合适的时机分享任何计划，但我们在这件事上并不急于求成。”OpenAI CFO Sarah Friar表示，ChatGPT广告的年化收入已达到$3 billion 规模。ADWEEK曾于2025年12月报道，Google已告知广告主计划在2026年将广告引入Gemini应用。"
+                "x": "公告称：“每条路径都有标签，因此转化和收入会在团队已在使用的仪表板和报告中并排显示。”产品EVP Nathan Ziv表示：“营销人员从邮件标题到落地页，什么都做A/B测试，就为了寻找转化率1%的提升。”"
+              },
+              {
+                "t": "p",
+                "x": "Invoca引用自家调查称，56%的U.S.消费者希望提交表单后一小时内得到回复，但只有36%得到了回复。公告没有说明判定胜出方所需的置信水平或最小样本量，也没有公布客户成效。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Una oferta de empleo de Google\nprevé anuncios en la app Gemini",
-          "body": "Una oferta de DeepMind para dirigir GeminiApp Monetization describe un sistema de anuncios para el chatbot Gemini.",
-          "mini_headline": "Google contrata para crear anuncios en Gemini",
+          "headline": "Invoca enfrenta agentes de IA a\nvendedores en el seguimiento",
+          "body": "En EE. UU., Invoca reparte leads de Google, Meta, Yelp y Angi entre vendedores y agentes de IA para medir la conversión.",
+          "mini_headline": "Invoca prueba agentes de IA con leads",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1"
+                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
               },
               {
                 "t": "p",
-                "x": "Google DeepMind busca un director de ingeniería capaz de incorporar anuncios en su chatbot de AI. Una oferta para el puesto Director, Engineering, GeminiApp Monetization indica que el cargo “combina la ingeniería de sistemas de anuncios con una integración pionera de productos de AI conversacional para llevar la publicidad a la app Gemini”."
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.58-PM.png?w=1024"
-              },
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.43.50-PM.png?w=1024"
+                "x": "Invoca lanzó hoy pruebas A/B para sus agentes de voz y mensajería con IA, una función que envía una proporción fija de las llamadas entrantes y los leads de formularios de una marca a los agentes y el resto al seguimiento habitual de la marca, y luego compara qué vía genera más conversiones e ingresos. \"Las pruebas A/B para agentes de IA ya están disponibles para clientes de Estados Unidos (U.S.)\", según Invoca. No se reveló el precio."
               },
               {
                 "t": "p",
-                "x": "La persona contratada definirá la estrategia técnica plurianual y formará el equipo. La oferta describe un sistema de anuncios creado para un chatbot y no adaptado de Search, desde detectar la intención comercial a lo largo de una conversación de varios turnos hasta generar la creatividad del anuncio. Gemini superó este otoño los mil millones (1 billion) de usuarios activos mensuales."
+                "x": "El comunicado nombra cuatro fuentes externas de esos leads de formularios: Google, Meta, Yelp y Angi. Las marcas pueden \"comparar los resultados de la respuesta inmediata de un AI Messaging Agent con la devolución de llamada de un vendedor, que a menudo llega 24 horas después\", y enviar las llamadas fuera de horario a un AI Voice Agent."
               },
               {
                 "t": "p",
-                "x": "Google declinó hacer comentarios y remitió a las declaraciones de Philipp Schindler en la presentación de resultados: “En el momento adecuado compartiremos cualquier plan, como hemos dicho, pero no estamos apresurando nada”. Sarah Friar, CFO de OpenAI, dijo que los anuncios de ChatGPT alcanzaron una tasa anualizada de ingresos de $3 billion (tres mil millones de dólares). ADWEEK informó en diciembre de 2025 que Google había comunicado a los anunciantes su plan de llevar anuncios a la app Gemini en 2026."
+                "x": "\"Cada vía está etiquetada, de modo que las conversiones y los ingresos aparecen lado a lado en los paneles e informes que los equipos ya usan\", dice el comunicado. Nathan Ziv, EVP de producto: \"Los profesionales de marketing hacen pruebas A/B de todo, desde las líneas de asunto hasta las páginas de destino, buscando un 1% de mejora en las tasas de conversión\"."
+              },
+              {
+                "t": "p",
+                "x": "Invoca cita su propia encuesta: el 56% de los consumidores de Estados Unidos (U.S.) espera una respuesta dentro de la hora siguiente al envío de un formulario, pero solo el 36% la recibe. El comunicado no indica ningún nivel de confianza ni muestra mínima para declarar un ganador y no informa resultados de clientes."
               }
             ]
           }
@@ -1099,195 +1149,165 @@
       }
     },
     {
-      "id": "chatgpt-ads-ga4-link",
+      "id": "ga-ask-advisor-2026-review",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "GA4 연동하면 매출도\nChatGPT Ads로",
-      "body": "GA4를 OpenAI Ads Manager에 연결하면 구매 매출 집계가 공유된다.",
-      "mini_headline": "GA4 데이터, ChatGPT Ads로",
+      "headline": "Ask Advisor로\n2026년 되돌아보기",
+      "body": "Google Analytics의 Ask Advisor로 2026년 성과를 진단한다.",
+      "mini_headline": "Ask Advisor로 2026년 돌아보기",
       "tool": "Marketing",
-      "source": "Search Engine Journal",
-      "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
+      "source": "Google Blog",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+            "t": "p",
+            "x": "2027년 계획을 확정하기 전에 2026년에 실제로 무엇이 통했고 왜 통했는지 알아 두는 편이 좋다. Google Analytics의 Ask Advisor는 Gemini 기능으로 만든 대화형 에이전트다. 분명한 교훈과 인사이트를 찾게 돕는 연말 회고 파트너 역할을 한다."
           },
           {
             "t": "p",
-            "x": "OpenAI 도움말 페이지에 따르면 베타 중인 ChatGPT Ads에서는 광고주가 Google Analytics 4(GA4) 속성을 Ads Manager에 연결해 두 도구의 어트리뷰션 결과를 비교할 수 있다. OpenAI는 읽기 전용 권한으로 구매 매출이 담긴 집계 보고서를 가져온다. 이 보고서에는 OpenAI 광고에 귀속된 트래픽뿐 아니라 해당 속성의 모든 소스별 트래픽이 나온다."
+            "x": "예를 들어 \"2026년 월별 매출과 전환율이 가장 높은 연령대를 보여 줘\"라고 말해 보자. 그다음 이유를 묻는다. \"Cyber Week 동안 풀 퍼널 전환율이 왜 떨어졌고, 쇼핑객은 어디서 이탈했나?\" Ask Advisor는 변화를 보고하는 데서 그치지 않고 원인까지 진단한다. 후속 질문을 이어 가면 알아낼 수 있는 것도 점점 늘어난다."
           },
           {
             "t": "p",
-            "x": "“OpenAI는 선택한 GA4 속성에서 날짜, 이벤트 이름과 수, 소스/매체, 캠페인 이름, 주요 이벤트 수, 구매 매출을 포함한 집계 보고서를 가져온다. 최초 가져오기는 속성의 시간대를 기준으로 모든 트래픽 소스에 걸쳐 직전 완료된 30일을 대상으로 한다.”"
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-            "cap": "OpenAI GA4 연결 가이드 스크린숏, 2026년 12월. 강조 표시는 Search Engine Journal이 넣었다."
+            "x": "내년을 내다본다면 \"잠재고객은 어떻게 만드나?\" 또는 \"데이터 스트림이 몇 개 있나?\"라고 묻기만 하면 된다."
           },
           {
             "t": "p",
-            "x": "데이터는 이후 매일 갱신되고, GA4 연결은 광고주 계정 하나당 속성 하나로 한 개만 둘 수 있다. 연결하면 OpenAI는 자사 Advertising Terms에 따라 데이터를 수집·사용할 권리를 얻고, 이 데이터는 “어트리뷰션 비교와, 해당되는 경우 캠페인 최적화에” 쓰인다. 가져온 합계는 “캠페인 전환 수나 ROAS가 아니다.” 어카운트 매니저를 거쳐 이용할 수 있고, 연결을 끊으면 새 가져오기는 멈추지만 이미 가져온 보고서는 남는다."
+            "x": "Ask Advisor는 Google Analytics의 영어 속성에서 베타로 쓸 수 있다. 프롬프트 팁은 고객센터(Help Center)에 더 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Linking GA4 to ChatGPT Ads\nshares aggregate revenue data",
-          "body": "Connecting GA4 to OpenAI's Ads Manager shares aggregate reports, including purchase revenue, across traffic sources.",
-          "mini_headline": "GA4 data flows to ChatGPT Ads",
+          "headline": "Google Analytics reviews\n2026 with Ask Advisor",
+          "body": "Google Analytics' Gemini-powered Ask Advisor lets marketers review 2026 results and diagnose what changed ahead of 2027.",
+          "mini_headline": "Ask Advisor looks back on 2026",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+                "t": "p",
+                "x": "Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights."
               },
               {
                 "t": "p",
-                "x": "ChatGPT Ads allows advertisers to connect a Google Analytics 4 (GA4) property to Ads Manager in a beta so that they can compare attribution results from both tools, per an OpenAI help page. OpenAI gets read-only access and imports aggregate reports that include purchase revenue and show the property’s traffic across sources, not just traffic attributed to OpenAI ads."
+                "x": "For example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more."
               },
               {
                 "t": "p",
-                "x": "“OpenAI imports aggregate reports from your selected GA4 property, including dates, event names and counts, source/medium, campaign names, key-event counts and purchase revenue. The initial import covers the previous 30 completed days across traffic sources, using your property’s time zone.”"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-                "cap": "Screenshot from OpenAI’s GA4 connection guide, December 2026. Highlights added by Search Engine Journal."
+                "x": "If you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\"."
               },
               {
                 "t": "p",
-                "x": "Data then updates daily; each advertiser account can have one GA4 connection with one property. Connecting grants OpenAI the right to collect and use the data under its Advertising Terms, used “for attribution comparisons and, where eligible, campaign optimization.” The imported totals “aren’t campaign conversion counts or ROAS.” Access is via account managers; disconnecting stops new imports, but previously imported reports are kept."
+                "x": "Ask Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center."
               }
             ]
           }
         },
         "ko": {
-          "headline": "GA4 연동하면 매출도\nChatGPT Ads로",
-          "body": "GA4를 OpenAI Ads Manager에 연결하면 구매 매출 집계가 공유된다.",
-          "mini_headline": "GA4 데이터, ChatGPT Ads로",
+          "headline": "Ask Advisor로\n2026년 되돌아보기",
+          "body": "Google Analytics의 Ask Advisor로 2026년 성과를 진단한다.",
+          "mini_headline": "Ask Advisor로 2026년 돌아보기",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+                "t": "p",
+                "x": "2027년 계획을 확정하기 전에 2026년에 실제로 무엇이 통했고 왜 통했는지 알아 두는 편이 좋다. Google Analytics의 Ask Advisor는 Gemini 기능으로 만든 대화형 에이전트다. 분명한 교훈과 인사이트를 찾게 돕는 연말 회고 파트너 역할을 한다."
               },
               {
                 "t": "p",
-                "x": "OpenAI 도움말 페이지에 따르면 베타 중인 ChatGPT Ads에서는 광고주가 Google Analytics 4(GA4) 속성을 Ads Manager에 연결해 두 도구의 어트리뷰션 결과를 비교할 수 있다. OpenAI는 읽기 전용 권한으로 구매 매출이 담긴 집계 보고서를 가져온다. 이 보고서에는 OpenAI 광고에 귀속된 트래픽뿐 아니라 해당 속성의 모든 소스별 트래픽이 나온다."
+                "x": "예를 들어 \"2026년 월별 매출과 전환율이 가장 높은 연령대를 보여 줘\"라고 말해 보자. 그다음 이유를 묻는다. \"Cyber Week 동안 풀 퍼널 전환율이 왜 떨어졌고, 쇼핑객은 어디서 이탈했나?\" Ask Advisor는 변화를 보고하는 데서 그치지 않고 원인까지 진단한다. 후속 질문을 이어 가면 알아낼 수 있는 것도 점점 늘어난다."
               },
               {
                 "t": "p",
-                "x": "“OpenAI는 선택한 GA4 속성에서 날짜, 이벤트 이름과 수, 소스/매체, 캠페인 이름, 주요 이벤트 수, 구매 매출을 포함한 집계 보고서를 가져온다. 최초 가져오기는 속성의 시간대를 기준으로 모든 트래픽 소스에 걸쳐 직전 완료된 30일을 대상으로 한다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-                "cap": "OpenAI GA4 연결 가이드 스크린숏, 2026년 12월. 강조 표시는 Search Engine Journal이 넣었다."
+                "x": "내년을 내다본다면 \"잠재고객은 어떻게 만드나?\" 또는 \"데이터 스트림이 몇 개 있나?\"라고 묻기만 하면 된다."
               },
               {
                 "t": "p",
-                "x": "데이터는 이후 매일 갱신되고, GA4 연결은 광고주 계정 하나당 속성 하나로 한 개만 둘 수 있다. 연결하면 OpenAI는 자사 Advertising Terms에 따라 데이터를 수집·사용할 권리를 얻고, 이 데이터는 “어트리뷰션 비교와, 해당되는 경우 캠페인 최적화에” 쓰인다. 가져온 합계는 “캠페인 전환 수나 ROAS가 아니다.” 어카운트 매니저를 거쳐 이용할 수 있고, 연결을 끊으면 새 가져오기는 멈추지만 이미 가져온 보고서는 남는다."
+                "x": "Ask Advisor는 Google Analytics의 영어 속성에서 베타로 쓸 수 있다. 프롬프트 팁은 고객센터(Help Center)에 더 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GA4連携で集計売上が\nChatGPT Adsへ",
-          "body": "GA4をOpenAI Ads Managerに連携すると購入収益を含む集計が共有される。",
-          "mini_headline": "GA4データがChatGPT Adsへ",
+          "headline": "Ask Advisorで\n2026年を振り返る",
+          "body": "Google AnalyticsのAsk Advisorで2026年の成果を診断する。",
+          "mini_headline": "Ask Advisorで2026年を振り返る",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+                "t": "p",
+                "x": "2027年の計画を固める前に、2026年に何が実際に効果を上げ、それはなぜかを知っておきたい。Google AnalyticsのAsk Advisorは、Geminiの機能で構築されたエージェント型の対話体験であり、明確な学びとインサイトを見つける手助けをする年末の振り返りパートナーだ。"
               },
               {
                 "t": "p",
-                "x": "OpenAIのヘルプページによると、ChatGPT Adsでは広告主がベータ版としてGoogle Analytics 4(GA4)プロパティをAds Managerに接続し、両ツールのアトリビューション結果を比較できる。OpenAIは読み取り専用のアクセス権を得て、購入収益を含む集計レポートを取り込む。このレポートはOpenAI広告に帰属するトラフィックだけでなく、プロパティの全ソースにわたるトラフィックを示す。"
+                "x": "例えば「2026年の月別売上と、最もコンバージョンしやすい年齢層を見せて」と頼める。続けて理由を尋ねる。「Cyber Week中にフルファネルのコンバージョン率が下がったのはなぜか、買い物客はどこで離脱したのか」。Ask Advisorは変化を報告するだけでなく原因を診断し、追加の質問を重ねてさらに深く知ることができる。"
               },
               {
                 "t": "p",
-                "x": "「OpenAIは、選択したGA4プロパティから、日付、イベント名と件数、参照元/メディア、キャンペーン名、キーイベント数、購入収益を含む集計レポートを取り込む。初回の取り込みは、プロパティのタイムゾーンに基づき、全トラフィックソースを対象に直近の完了した30日間をカバーする」"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-                "cap": "OpenAIのGA4接続ガイドのスクリーンショット、2026年12月。ハイライトはSearch Engine Journalが追加。"
+                "x": "来年を見据えるなら、「オーディエンスはどう作ればいいか」「データストリームはいくつあるか」と尋ねればよい。"
               },
               {
                 "t": "p",
-                "x": "その後データは毎日更新され、各広告主アカウントが持てるGA4接続は一つ、プロパティも一つだ。接続すると、OpenAIは同社のAdvertising Termsに基づきデータを収集・利用する権利を得て、そのデータは「アトリビューションの比較と、対象となる場合はキャンペーンの最適化に」使われる。取り込まれた合計値は「キャンペーンのコンバージョン数やROASではない」。アクセスはアカウントマネージャー経由で、接続を解除すると新たな取り込みは止まるが、取り込み済みのレポートは保持される。"
+                "x": "Ask Advisorは、英語のプロパティ向けにGoogle Analyticsでベータ版として提供されている。プロンプトのヒントはヘルプセンター（Help Center）でさらに確認できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "连接GA4后，收入汇总\n共享给ChatGPT Ads",
-          "body": "把GA4连接到OpenAI的Ads Manager后，将共享含购买收入的跨来源汇总报告。",
-          "mini_headline": "GA4数据流向ChatGPT Ads",
+          "headline": "用Ask Advisor\n回顾2026年",
+          "body": "Google Analytics的Ask Advisor帮营销人员复盘2026年成果。",
+          "mini_headline": "Ask Advisor回顾2026年",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+                "t": "p",
+                "x": "在敲定2027年计划之前，先弄清2026年真正奏效的是什么，以及原因何在。Google Analytics中的Ask Advisor是基于Gemini能力打造的智能体式对话体验，是帮助你发掘清晰经验与洞察的年终复盘伙伴。"
               },
               {
                 "t": "p",
-                "x": "据OpenAI帮助页面介绍，ChatGPT Ads以测试版形式允许广告主将Google Analytics 4（GA4）媒体资源连接到Ads Manager，以便比较两款工具的归因结果。OpenAI获得只读权限，并导入包含购买收入的汇总报告，这些报告显示该媒体资源在所有来源的流量，而不仅仅是归因于OpenAI广告的流量。"
+                "x": "例如，你可以说：“给我看2026年每月的收入，以及哪些年龄段转化最好。”接着追问原因：“为什么我们的全漏斗转化率在Cyber Week期间下降了，购物者在哪里流失了？”Ask Advisor会诊断变化，而不只是报告变化，你还可以不断追问，了解更多。"
               },
               {
                 "t": "p",
-                "x": "“OpenAI会从你选定的GA4媒体资源导入汇总报告，包括日期、事件名称和计数、来源/媒介、广告系列名称、关键事件计数和购买收入。首次导入覆盖所有流量来源最近完整的30天，并采用该媒体资源的时区。”"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-                "cap": "OpenAI GA4连接指南截图，2026年12月。高亮由Search Engine Journal添加。"
+                "x": "如果你在展望明年，直接问就行：“如何创建受众？”或者“我有多少个数据流？”"
               },
               {
                 "t": "p",
-                "x": "此后数据每日更新；每个广告主账户只能有一个GA4连接，对应一个媒体资源。连接即授予OpenAI依据其Advertising Terms收集和使用这些数据的权利，数据“用于归因比较，并在符合条件时用于广告系列优化”。导入的总数“并非广告系列转化次数或ROAS”。需通过客户经理开通；断开连接后将停止新的导入，但此前导入的报告会被保留。"
+                "x": "Ask Advisor目前以测试版形式在Google Analytics中面向英语媒体资源提供。更多提示技巧请见帮助中心（Help Center）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vincular GA4 a ChatGPT Ads\ncomparte ingresos agregados",
-          "body": "Conectar GA4 al Ads Manager de OpenAI comparte informes agregados con ingresos por compras de todas las fuentes.",
-          "mini_headline": "Datos de GA4 fluyen a ChatGPT Ads",
+          "headline": "Google Analytics repasa\n2026 con Ask Advisor",
+          "body": "Ask Advisor, basado en Gemini, ayuda a revisar los resultados de 2026 y diagnosticar cambios antes de 2027.",
+          "mini_headline": "Ask Advisor repasa 2026",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+                "t": "p",
+                "x": "Antes de cerrar su plan para 2027, conozca qué funcionó de verdad en 2026 y por qué. Ask Advisor en Google Analytics es una experiencia conversacional y agéntica creada con capacidades de Gemini: un compañero para la revisión de fin de año que ayuda a descubrir aprendizajes e ideas claras."
               },
               {
                 "t": "p",
-                "x": "ChatGPT Ads permite a los anunciantes conectar una propiedad de Google Analytics 4 (GA4) a Ads Manager en versión beta para comparar los resultados de atribución de ambas herramientas, según una página de ayuda de OpenAI. OpenAI obtiene acceso de solo lectura e importa informes agregados que incluyen los ingresos por compras y muestran el tráfico de la propiedad en todas las fuentes, no solo el tráfico atribuido a los anuncios de OpenAI."
+                "x": "Por ejemplo, puede decir: \"Muéstrame los ingresos de 2026 por mes y qué grupos de edad convierten mejor\". Luego pregunte por qué: \"¿Por qué cayó nuestra tasa de conversión de embudo completo durante la Cyber Week y dónde abandonaron los compradores?\". Ask Advisor diagnostica el cambio en lugar de limitarse a informarlo, y puede seguir haciendo preguntas para saber cada vez más."
               },
               {
                 "t": "p",
-                "x": "“OpenAI importa informes agregados de la propiedad de GA4 que selecciones, incluidos fechas, nombres y recuentos de eventos, fuente/medio, nombres de campañas, recuentos de eventos clave e ingresos por compras. La importación inicial abarca los 30 días completos anteriores en todas las fuentes de tráfico, según la zona horaria de tu propiedad.”"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-                "cap": "Captura de pantalla de la guía de conexión de GA4 de OpenAI, diciembre de 2026. Resaltados añadidos por Search Engine Journal."
+                "x": "Si mira hacia el próximo año, solo tiene que preguntar: \"¿Cómo creo una audiencia?\" o \"¿Cuántos flujos de datos tengo?\"."
               },
               {
                 "t": "p",
-                "x": "Después, los datos se actualizan a diario; cada cuenta de anunciante puede tener una conexión de GA4 con una propiedad. Al conectarla, OpenAI obtiene el derecho a recopilar y usar los datos según sus Advertising Terms, que se usan “para comparaciones de atribución y, cuando corresponda, para la optimización de campañas”. Los totales importados “no son recuentos de conversiones de campaña ni ROAS”. El acceso se gestiona a través de los gestores de cuenta; al desconectar se detienen las nuevas importaciones, pero se conservan los informes importados anteriormente."
+                "x": "Ask Advisor está disponible en beta en Google Analytics para propiedades en inglés. Encontrará más consejos para redactar instrucciones en el Help Center."
               }
             ]
           }
@@ -1295,497 +1315,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "GA4 연동하면 매출도\nChatGPT Ads로",
-          "body": "GA4를 OpenAI Ads Manager에 연결하면 구매 매출 집계가 공유된다.",
-          "mini_headline": "GA4 데이터, ChatGPT Ads로",
+          "headline": "Ask Advisor로\n2026년 되돌아보기",
+          "body": "Google Analytics의 Ask Advisor로 2026년 성과를 진단한다.",
+          "mini_headline": "Ask Advisor로 2026년 돌아보기",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+                "t": "p",
+                "x": "2027년 계획을 확정하기 전에, 2026년에 실제로 무엇이 효과가 있었고 왜 그랬는지 알아 둘 필요가 있다. Google Analytics의 Ask Advisor는 Gemini 기능으로 만든 에이전트형 대화 경험으로, 분명한 교훈과 인사이트를 찾도록 돕는 연말 회고 파트너다."
               },
               {
                 "t": "p",
-                "x": "OpenAI 도움말 페이지에 따르면 ChatGPT Ads는 베타로 광고주가 Google Analytics 4(GA4) 속성을 Ads Manager에 연결해 두 도구의 어트리뷰션 결과를 비교할 수 있게 한다. OpenAI는 읽기 전용 권한을 얻어 구매 매출을 포함한 집계 보고서를 가져오는데, 이 보고서는 OpenAI 광고에 귀속된 트래픽만이 아니라 해당 속성의 모든 소스별 트래픽을 보여 준다."
+                "x": "예를 들어 \"2026년 월별 매출과 전환율이 가장 높은 연령대를 보여 줘\"라고 말할 수 있다. 이어서 이유를 묻는다. \"Cyber Week 동안 풀 퍼널 전환율이 왜 떨어졌고, 쇼핑객은 어디서 이탈했나?\" Ask Advisor는 변화를 보고하는 데 그치지 않고 원인을 진단하며, 후속 질문을 이어 가며 점점 더 많이 알아볼 수 있다."
               },
               {
                 "t": "p",
-                "x": "“OpenAI는 선택한 GA4 속성에서 날짜, 이벤트 이름과 수, 소스/매체, 캠페인 이름, 주요 이벤트 수, 구매 매출을 포함한 집계 보고서를 가져온다. 최초 가져오기는 속성의 시간대를 기준으로 모든 트래픽 소스에 걸쳐 직전 완료된 30일을 대상으로 한다.”"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-                "cap": "OpenAI GA4 연결 가이드 스크린숏, 2026년 12월. 강조 표시는 Search Engine Journal이 추가했다."
+                "x": "내년을 내다본다면 \"잠재고객은 어떻게 만드나?\" 또는 \"데이터 스트림이 몇 개 있나?\"라고 묻기만 하면 된다."
               },
               {
                 "t": "p",
-                "x": "이후 데이터는 매일 갱신되며, 광고주 계정 하나당 속성 하나로 GA4 연결 하나만 둘 수 있다. 연결하면 OpenAI는 자사 Advertising Terms에 따라 데이터를 수집·사용할 권리를 얻고, 이 데이터는 “어트리뷰션 비교와, 해당되는 경우 캠페인 최적화에” 쓰인다. 가져온 합계는 “캠페인 전환 수나 ROAS가 아니다.” 이용은 어카운트 매니저를 통해 가능하며, 연결을 끊으면 새 가져오기는 멈추지만 이전에 가져온 보고서는 보관된다."
+                "x": "Ask Advisor는 영어 속성을 대상으로 Google Analytics에서 베타로 제공된다. 더 많은 프롬프트 팁은 고객센터(Help Center)에서 볼 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "GA4連携で集計売上が\nChatGPT Adsへ",
-          "body": "GA4をOpenAI Ads Managerに連携すると購入収益を含む集計が共有される。",
-          "mini_headline": "GA4データがChatGPT Adsへ",
+          "headline": "Ask Advisorで\n2026年を振り返る",
+          "body": "Google AnalyticsのAsk Advisorで2026年の成果を診断する。",
+          "mini_headline": "Ask Advisorで2026年を振り返る",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+                "t": "p",
+                "x": "2027年の計画を固める前に、2026年に何が実際に効果を上げ、それはなぜかを知っておきたい。Google AnalyticsのAsk Advisorは、Geminiの機能で構築されたエージェント型の対話体験であり、明確な学びとインサイトを見つける手助けをする年末の振り返りパートナーだ。"
               },
               {
                 "t": "p",
-                "x": "OpenAIのヘルプページによると、ChatGPT Adsでは広告主がベータ版としてGoogle Analytics 4(GA4)プロパティをAds Managerに接続し、両ツールのアトリビューション結果を比較できる。OpenAIは読み取り専用のアクセス権を得て、購入収益を含む集計レポートを取り込む。このレポートはOpenAI広告に帰属するトラフィックだけでなく、プロパティの全ソースにわたるトラフィックを示す。"
+                "x": "例えば「2026年の月別売上と、最もコンバージョンしやすい年齢層を見せて」と頼める。続けて理由を尋ねる。「Cyber Week中にフルファネルのコンバージョン率が下がったのはなぜか、買い物客はどこで離脱したのか」。Ask Advisorは変化を報告するだけでなく原因を診断し、追加の質問を重ねてさらに深く知ることができる。"
               },
               {
                 "t": "p",
-                "x": "「OpenAIは、選択したGA4プロパティから、日付、イベント名と件数、参照元/メディア、キャンペーン名、キーイベント数、購入収益を含む集計レポートを取り込む。初回の取り込みは、プロパティのタイムゾーンに基づき、全トラフィックソースを対象に直近の完了した30日間をカバーする」"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-                "cap": "OpenAIのGA4接続ガイドのスクリーンショット、2026年12月。ハイライトはSearch Engine Journalが追加。"
+                "x": "来年を見据えるなら、「オーディエンスはどう作ればいいか」「データストリームはいくつあるか」と尋ねればよい。"
               },
               {
                 "t": "p",
-                "x": "その後データは毎日更新され、各広告主アカウントが持てるGA4接続は一つ、プロパティも一つだ。接続すると、OpenAIは同社のAdvertising Termsに基づきデータを収集・利用する権利を得て、そのデータは「アトリビューションの比較と、対象となる場合はキャンペーンの最適化に」使われる。取り込まれた合計値は「キャンペーンのコンバージョン数やROASではない」。アクセスはアカウントマネージャー経由で、接続を解除すると新たな取り込みは止まるが、取り込み済みのレポートは保持される。"
+                "x": "Ask Advisorは、英語のプロパティ向けにGoogle Analyticsでベータ版として提供されている。プロンプトのヒントはヘルプセンター（Help Center）でさらに確認できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "连接GA4后，收入汇总\n共享给ChatGPT Ads",
-          "body": "把GA4连接到OpenAI的Ads Manager后，将共享含购买收入的跨来源汇总报告。",
-          "mini_headline": "GA4数据流向ChatGPT Ads",
+          "headline": "用Ask Advisor\n回顾2026年",
+          "body": "Google Analytics的Ask Advisor帮营销人员复盘2026年成果。",
+          "mini_headline": "Ask Advisor回顾2026年",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+                "t": "p",
+                "x": "在敲定2027年计划之前，先弄清2026年真正奏效的是什么，以及原因何在。Google Analytics中的Ask Advisor是基于Gemini能力打造的智能体式对话体验，是帮助你发掘清晰经验与洞察的年终复盘伙伴。"
               },
               {
                 "t": "p",
-                "x": "据OpenAI帮助页面介绍，ChatGPT Ads以测试版形式允许广告主将Google Analytics 4（GA4）媒体资源连接到Ads Manager，以便比较两款工具的归因结果。OpenAI获得只读权限，并导入包含购买收入的汇总报告，这些报告显示该媒体资源在所有来源的流量，而不仅仅是归因于OpenAI广告的流量。"
+                "x": "例如，你可以说：“给我看2026年每月的收入，以及哪些年龄段转化最好。”接着追问原因：“为什么我们的全漏斗转化率在Cyber Week期间下降了，购物者在哪里流失了？”Ask Advisor会诊断变化，而不只是报告变化，你还可以不断追问，了解更多。"
               },
               {
                 "t": "p",
-                "x": "“OpenAI会从你选定的GA4媒体资源导入汇总报告，包括日期、事件名称和计数、来源/媒介、广告系列名称、关键事件计数和购买收入。首次导入覆盖所有流量来源最近完整的30天，并采用该媒体资源的时区。”"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-                "cap": "OpenAI GA4连接指南截图，2026年12月。高亮由Search Engine Journal添加。"
+                "x": "如果你在展望明年，直接问就行：“如何创建受众？”或者“我有多少个数据流？”"
               },
               {
                 "t": "p",
-                "x": "此后数据每日更新；每个广告主账户只能有一个GA4连接，对应一个媒体资源。连接即授予OpenAI依据其Advertising Terms收集和使用这些数据的权利，数据“用于归因比较，并在符合条件时用于广告系列优化”。导入的总数“并非广告系列转化次数或ROAS”。需通过客户经理开通；断开连接后将停止新的导入，但此前导入的报告会被保留。"
+                "x": "Ask Advisor目前以测试版形式在Google Analytics中面向英语媒体资源提供。更多提示技巧请见帮助中心（Help Center）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vincular GA4 a ChatGPT Ads\ncomparte ingresos agregados",
-          "body": "Conectar GA4 al Ads Manager de OpenAI comparte informes agregados con ingresos por compras de todas las fuentes.",
-          "mini_headline": "Datos de GA4 fluyen a ChatGPT Ads",
+          "headline": "Google Analytics repasa\n2026 con Ask Advisor",
+          "body": "Ask Advisor, basado en Gemini, ayuda a revisar los resultados de 2026 y diagnosticar cambios antes de 2027.",
+          "mini_headline": "Ask Advisor repasa 2026",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg"
+                "t": "p",
+                "x": "Antes de cerrar su plan para 2027, conozca qué funcionó de verdad en 2026 y por qué. Ask Advisor en Google Analytics es una experiencia conversacional y agéntica creada con capacidades de Gemini: un compañero para la revisión de fin de año que ayuda a descubrir aprendizajes e ideas claras."
               },
               {
                 "t": "p",
-                "x": "ChatGPT Ads permite a los anunciantes conectar una propiedad de Google Analytics 4 (GA4) a Ads Manager en versión beta para comparar los resultados de atribución de ambas herramientas, según una página de ayuda de OpenAI. OpenAI obtiene acceso de solo lectura e importa informes agregados que incluyen los ingresos por compras y muestran el tráfico de la propiedad en todas las fuentes, no solo el tráfico atribuido a los anuncios de OpenAI."
+                "x": "Por ejemplo, puede decir: \"Muéstrame los ingresos de 2026 por mes y qué grupos de edad convierten mejor\". Luego pregunte por qué: \"¿Por qué cayó nuestra tasa de conversión de embudo completo durante la Cyber Week y dónde abandonaron los compradores?\". Ask Advisor diagnostica el cambio en lugar de limitarse a informarlo, y puede seguir haciendo preguntas para saber cada vez más."
               },
               {
                 "t": "p",
-                "x": "“OpenAI importa informes agregados de la propiedad de GA4 que selecciones, incluidos fechas, nombres y recuentos de eventos, fuente/medio, nombres de campañas, recuentos de eventos clave e ingresos por compras. La importación inicial abarca los 30 días completos anteriores en todas las fuentes de tráfico, según la zona horaria de tu propiedad.”"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/openai-ga4-data-access.png",
-                "cap": "Captura de pantalla de la guía de conexión de GA4 de OpenAI, diciembre de 2026. Resaltados añadidos por Search Engine Journal."
+                "x": "Si mira hacia el próximo año, solo tiene que preguntar: \"¿Cómo creo una audiencia?\" o \"¿Cuántos flujos de datos tengo?\"."
               },
               {
                 "t": "p",
-                "x": "Después, los datos se actualizan a diario; cada cuenta de anunciante puede tener una conexión de GA4 con una propiedad. Al conectarla, OpenAI obtiene el derecho a recopilar y usar los datos según sus Advertising Terms, que se usan “para comparaciones de atribución y, cuando corresponda, para la optimización de campañas”. Los totales importados “no son recuentos de conversiones de campaña ni ROAS”. El acceso se gestiona a través de los gestores de cuenta; al desconectar se detienen las nuevas importaciones, pero se conservan los informes importados anteriormente."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "kbrand-counterfeit-ai",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "K브랜드 짝퉁 적발 최대\nAI 사칭엔 AI로 맞선다",
-      "body": "K브랜드 위조상품이 생성형 AI 광고까지 동원하자 브랜드들도 AI로 추적에 나섰다.",
-      "mini_headline": "K브랜드 짝퉁, AI로 맞선다",
-      "tool": "Marketing",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261207000328",
-      "accent": "#eb367f",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-            "cap": "K브랜드 해외 온라인 위조상품 차단 건수"
-          },
-          {
-            "t": "p",
-            "x": "K뷰티·K푸드의 인기가 높아지면서 브랜드를 사칭한 판매사이트, 생성형 인공지능(AI)으로 만든 광고 영상까지 등장했다. 닥터멜락신은 자사를 사칭한 계정과 판매 웹사이트, AI 생성 광고 영상이 급증했다며 법적 대응을 예고했다."
-          },
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-            "cap": "닥터멜락신이 사칭 사이트와 SNS 계정, AI 생성 영상을 이용한 위조상품 광고에 주의를 당부한 영문 공지 〈자료 닥터멜락신〉"
-          },
-          {
-            "t": "p",
-            "x": "지식재산처에 따르면 올해 1~10월 해외 온라인 플랫폼에서 차단한 위조상품 판매 게시물은 25만6795건으로 전년 동기(17만5466건)보다 46.3% 늘었다. 뷰티 분야 차단 건수는 6만1606건으로 전체의 약 24%를 차지했다."
-          },
-          {
-            "t": "p",
-            "x": "동국제약은 AI로 센텔리안24 위조 의심 판매글을 찾아내고, 에이피알은 아마존·틱톡샵 등 10개국 27개 채널에서 AI로 의심 판매글을 찾아 신고한다. AI는 상품 사진과 문구를 공식 자료와 대조하고, 판매자가 계정을 바꿔도 연관 계정을 찾는다."
-          },
-          {
-            "t": "p",
-            "x": "부스터스는 올해 상반기 침해 판매글 3132건을 삭제하고 17개국에서 판매 계정 1437개를 제재했다. 에이블씨엔씨는 11개 플랫폼에서 위조상품 판매글 5978건을 차단했고, 연세유업은 AI 도입 뒤 비공식 판매글 노출을 최대 60% 줄였다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "K브랜드 짝퉁 적발 최대\nAI 사칭엔 AI로 맞선다",
-          "body": "K브랜드 위조상품이 생성형 AI 광고까지 동원하자 브랜드들도 AI로 추적에 나섰다.",
-          "mini_headline": "K브랜드 짝퉁, AI로 맞선다",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-                "cap": "K브랜드 해외 온라인 위조상품 차단 건수"
-              },
-              {
-                "t": "p",
-                "x": "K뷰티·K푸드의 인기가 높아지면서 브랜드를 사칭한 판매사이트, 생성형 인공지능(AI)으로 만든 광고 영상까지 등장했다. 닥터멜락신은 자사를 사칭한 계정과 판매 웹사이트, AI 생성 광고 영상이 급증했다며 법적 대응을 예고했다."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-                "cap": "닥터멜락신이 사칭 사이트와 SNS 계정, AI 생성 영상을 이용한 위조상품 광고에 주의를 당부한 영문 공지 〈자료 닥터멜락신〉"
-              },
-              {
-                "t": "p",
-                "x": "지식재산처에 따르면 올해 1~10월 해외 온라인 플랫폼에서 차단한 위조상품 판매 게시물은 25만6795건으로 전년 동기(17만5466건)보다 46.3% 늘었다. 뷰티 분야 차단 건수는 6만1606건으로 전체의 약 24%를 차지했다."
-              },
-              {
-                "t": "p",
-                "x": "동국제약은 AI로 센텔리안24 위조 의심 판매글을 찾아내고, 에이피알은 아마존·틱톡샵 등 10개국 27개 채널에서 AI로 의심 판매글을 찾아 신고한다. AI는 상품 사진과 문구를 공식 자료와 대조하고, 판매자가 계정을 바꿔도 연관 계정을 찾는다."
-              },
-              {
-                "t": "p",
-                "x": "부스터스는 올해 상반기 침해 판매글 3132건을 삭제하고 17개국에서 판매 계정 1437개를 제재했다. 에이블씨엔씨는 11개 플랫폼에서 위조상품 판매글 5978건을 차단했고, 연세유업은 AI 도입 뒤 비공식 판매글 노출을 최대 60% 줄였다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "K-brand fake listings at record\nBrands fight AI fakes with AI",
-          "body": "As counterfeit K-brand goods turn to generative AI ads, brands are using AI to track them down.",
-          "mini_headline": "K-brand fakes met with AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-                "cap": "Overseas online counterfeit listings of K-brands blocked"
-              },
-              {
-                "t": "p",
-                "x": "As K-beauty and K-food grow in popularity, sales sites impersonating brands and even ad videos made with generative artificial intelligence (AI) have appeared. Dr. Melaxin said accounts and sales websites impersonating the company, along with AI-generated ad videos, have surged, and signaled legal action."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-                "cap": "English notice from Dr. Melaxin warning about counterfeit ads that use impersonation sites, SNS accounts and AI-generated videos (Source: Dr. Melaxin)"
-              },
-              {
-                "t": "p",
-                "x": "According to the Ministry of Intellectual Property, counterfeit sales posts blocked on overseas online platforms from January to October this year totaled 25만6795, up 46.3% from the same period a year earlier (17만5466). Beauty accounted for 6만1606 of the blocks, about 24% of the total."
-              },
-              {
-                "t": "p",
-                "x": "Dongkook Pharmaceutical uses AI to find suspected counterfeit listings of Centellian24, and APR uses AI to find and report suspicious listings on 27 channels in 10 countries, including Amazon and TikTok Shop. The AI checks product photos and copy against official materials and tracks down linked accounts even when sellers switch accounts."
-              },
-              {
-                "t": "p",
-                "x": "Boosters removed 3132 infringing listings in the first half of this year and sanctioned 1437 seller accounts in 17 countries. Able C&C blocked 5978 counterfeit listings across 11 platforms, and Yonsei Milk cut the exposure of unofficial listings by up to 60% after adopting AI."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Kブランド偽物摘発が最多\nAIなりすましにAIで対抗",
-          "body": "Kブランドの偽物が生成AI広告まで使い始め、ブランド側もAIで追跡に乗り出した。",
-          "mini_headline": "Kブランドの偽物、AIで対抗",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-                "cap": "Kブランドの海外オンライン偽造品の遮断件数"
-              },
-              {
-                "t": "p",
-                "x": "Kビューティー・Kフードの人気が高まるにつれ、ブランドになりすました販売サイトや、生成人工知能(AI)で作った広告動画まで登場した。ドクターメラクシンは、自社をかたるアカウントや販売サイト、AI生成の広告動画が急増したとして、法的措置を予告した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-                "cap": "ドクターメラクシンが、なりすましサイトやSNSアカウント、AI生成動画を使った偽造品広告への注意を呼びかけた英文の告知〈資料:ドクターメラクシン〉"
-              },
-              {
-                "t": "p",
-                "x": "知識財産処によると、今年1~10月に海外オンラインプラットフォームで遮断した偽造品の販売投稿は25万6795件で、前年同期(17万5466件)より46.3%増えた。ビューティー分野の遮断件数は6万1606件で、全体の約24%を占めた。"
-              },
-              {
-                "t": "p",
-                "x": "東国製薬はAIでセンテリアン24の偽造が疑われる販売投稿を見つけ出し、APRはAmazon・TikTok Shopなど10カ国27チャネルでAIを使って疑わしい販売投稿を探して通報している。AIは商品写真や文言を公式資料と照合し、販売者がアカウントを変えても関連アカウントを突き止める。"
-              },
-              {
-                "t": "p",
-                "x": "ブースターズは今年上半期に侵害販売投稿3132件を削除し、17カ国で販売アカウント1437件に制裁を科した。エイブルC&Cは11のプラットフォームで偽造品の販売投稿5978件を遮断し、延世乳業はAI導入後、非公式販売投稿の露出を最大60%減らした。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "K品牌假货查处创新高\n用AI反制AI冒充",
-          "body": "K品牌假货甚至动用了生成式AI广告，品牌方也开始用AI展开追踪。",
-          "mini_headline": "K品牌假货，用AI反制",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-                "cap": "K品牌海外网络假货拦截数量"
-              },
-              {
-                "t": "p",
-                "x": "随着K美妆、K食品人气走高，冒充品牌的销售网站，乃至用生成式人工智能（AI）制作的广告视频也纷纷出现。Dr.Melaxin表示，冒充本公司的账号、销售网站和AI生成广告视频激增，并预告将采取法律行动。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-                "cap": "Dr.Melaxin发布的英文公告，提醒注意利用冒充网站、SNS账号和AI生成视频的假货广告〈资料：Dr.Melaxin〉"
-              },
-              {
-                "t": "p",
-                "x": "据知识产权处统计，今年1~10月在海外网络平台拦截的假货销售帖为25万6795件，比上年同期（17万5466件）增长46.3%。美妆领域拦截6万1606件，约占总数的24%。"
-              },
-              {
-                "t": "p",
-                "x": "东国制药用AI找出疑似Centellian24假货的销售帖；APR则在Amazon、TikTok Shop等10个国家的27个渠道用AI查找并举报可疑销售帖。AI会将商品照片和文案与官方资料比对，即使卖家更换账号也能找到关联账号。"
-              },
-              {
-                "t": "p",
-                "x": "Boosters今年上半年删除侵权销售帖3132件，并在17个国家制裁销售账号1437个。Able C&C在11个平台拦截假货销售帖5978件；延世乳业引入AI后，非官方销售帖的曝光最多减少了60%。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Récord de copias de marcas K\nAI contra la suplantación con AI",
-          "body": "Ante las falsificaciones de marcas K que usan anuncios con AI generativa, las marcas usan AI para rastrearlas.",
-          "mini_headline": "Marcas K frente a copias con AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-                "cap": "Bloqueos en línea en el extranjero de productos falsificados de marcas K"
-              },
-              {
-                "t": "p",
-                "x": "Con la creciente popularidad de la K-beauty y la K-food, han aparecido sitios de venta que suplantan a marcas e incluso videos publicitarios creados con inteligencia artificial (AI) generativa. Dr. Melaxin anunció acciones legales tras advertir un fuerte aumento de cuentas y sitios web de venta que suplantan a la empresa, así como de videos publicitarios generados con AI."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-                "cap": "Aviso en inglés de Dr. Melaxin que advierte sobre anuncios de productos falsificados que usan sitios de suplantación, cuentas de SNS y videos generados con AI 〈Fuente: Dr. Melaxin〉"
-              },
-              {
-                "t": "p",
-                "x": "Según el Ministerio de Propiedad Intelectual, las publicaciones de venta de falsificaciones bloqueadas en plataformas en línea extranjeras entre enero y octubre de este año sumaron 25만6795, un 46.3% más que en el mismo período del año anterior (17만5466). En el sector de belleza se bloquearon 6만1606, alrededor del 24% del total."
-              },
-              {
-                "t": "p",
-                "x": "Dongkook Pharmaceutical usa AI para detectar publicaciones sospechosas de falsificar Centellian24, y APR usa AI para encontrar y denunciar publicaciones sospechosas en 27 canales de 10 países, como Amazon y TikTok Shop. La AI compara fotos y textos de los productos con los materiales oficiales y localiza cuentas vinculadas aunque el vendedor cambie de cuenta."
-              },
-              {
-                "t": "p",
-                "x": "Boosters eliminó 3132 publicaciones infractoras en el primer semestre de este año y sancionó 1437 cuentas de venta en 17 países. Able C&C bloqueó 5978 publicaciones de falsificaciones en 11 plataformas, y Yonsei Milk redujo hasta un 60% la exposición de publicaciones no oficiales tras adoptar AI."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "K-brand fake listings at record\nBrands fight AI fakes with AI",
-          "body": "As counterfeit K-brand goods turn to generative AI ads, brands are using AI to track them down.",
-          "mini_headline": "K-brand fakes met with AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-                "cap": "Overseas online counterfeit listings of K-brands blocked"
-              },
-              {
-                "t": "p",
-                "x": "As K-beauty and K-food grow in popularity, sales sites impersonating brands and even ad videos made with generative artificial intelligence (AI) have appeared. Dr. Melaxin said accounts and sales websites impersonating the company, along with AI-generated ad videos, have surged, and signaled legal action."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-                "cap": "English notice from Dr. Melaxin warning about counterfeit ads that use impersonation sites, SNS accounts and AI-generated videos (Source: Dr. Melaxin)"
-              },
-              {
-                "t": "p",
-                "x": "According to the Ministry of Intellectual Property, counterfeit sales posts blocked on overseas online platforms from January to October this year totaled 25만6795, up 46.3% from the same period a year earlier (17만5466). Beauty accounted for 6만1606 of the blocks, about 24% of the total."
-              },
-              {
-                "t": "p",
-                "x": "Dongkook Pharmaceutical uses AI to find suspected counterfeit listings of Centellian24, and APR uses AI to find and report suspicious listings on 27 channels in 10 countries, including Amazon and TikTok Shop. The AI checks product photos and copy against official materials and tracks down linked accounts even when sellers switch accounts."
-              },
-              {
-                "t": "p",
-                "x": "Boosters removed 3132 infringing listings in the first half of this year and sanctioned 1437 seller accounts in 17 countries. Able C&C blocked 5978 counterfeit listings across 11 platforms, and Yonsei Milk cut the exposure of unofficial listings by up to 60% after adopting AI."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Kブランド偽物摘発が最多\nAIなりすましにAIで対抗",
-          "body": "Kブランドの偽物が生成AI広告まで使い始め、ブランド側もAIで追跡に乗り出した。",
-          "mini_headline": "Kブランドの偽物、AIで対抗",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-                "cap": "Kブランドの海外オンライン偽造品の遮断件数"
-              },
-              {
-                "t": "p",
-                "x": "Kビューティー・Kフードの人気が高まるにつれ、ブランドになりすました販売サイトや、生成人工知能(AI)で作った広告動画まで登場した。ドクターメラクシンは、自社をかたるアカウントや販売サイト、AI生成の広告動画が急増したとして、法的措置を予告した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-                "cap": "ドクターメラクシンが、なりすましサイトやSNSアカウント、AI生成動画を使った偽造品広告への注意を呼びかけた英文の告知〈資料:ドクターメラクシン〉"
-              },
-              {
-                "t": "p",
-                "x": "知識財産処によると、今年1~10月に海外オンラインプラットフォームで遮断した偽造品の販売投稿は25万6795件で、前年同期(17万5466件)より46.3%増えた。ビューティー分野の遮断件数は6万1606件で、全体の約24%を占めた。"
-              },
-              {
-                "t": "p",
-                "x": "東国製薬はAIでセンテリアン24の偽造が疑われる販売投稿を見つけ出し、APRはAmazon・TikTok Shopなど10カ国27チャネルでAIを使って疑わしい販売投稿を探して通報している。AIは商品写真や文言を公式資料と照合し、販売者がアカウントを変えても関連アカウントを突き止める。"
-              },
-              {
-                "t": "p",
-                "x": "ブースターズは今年上半期に侵害販売投稿3132件を削除し、17カ国で販売アカウント1437件に制裁を科した。エイブルC&Cは11のプラットフォームで偽造品の販売投稿5978件を遮断し、延世乳業はAI導入後、非公式販売投稿の露出を最大60%減らした。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "K品牌假货查处创新高\n用AI反制AI冒充",
-          "body": "K品牌假货甚至动用了生成式AI广告，品牌方也开始用AI展开追踪。",
-          "mini_headline": "K品牌假货，用AI反制",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-                "cap": "K品牌海外网络假货拦截数量"
-              },
-              {
-                "t": "p",
-                "x": "随着K美妆、K食品人气走高，冒充品牌的销售网站，乃至用生成式人工智能（AI）制作的广告视频也纷纷出现。Dr.Melaxin表示，冒充本公司的账号、销售网站和AI生成广告视频激增，并预告将采取法律行动。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-                "cap": "Dr.Melaxin发布的英文公告，提醒注意利用冒充网站、SNS账号和AI生成视频的假货广告〈资料：Dr.Melaxin〉"
-              },
-              {
-                "t": "p",
-                "x": "据知识产权处统计，今年1~10月在海外网络平台拦截的假货销售帖为25万6795件，比上年同期（17万5466件）增长46.3%。美妆领域拦截6万1606件，约占总数的24%。"
-              },
-              {
-                "t": "p",
-                "x": "东国制药用AI找出疑似Centellian24假货的销售帖；APR则在Amazon、TikTok Shop等10个国家的27个渠道用AI查找并举报可疑销售帖。AI会将商品照片和文案与官方资料比对，即使卖家更换账号也能找到关联账号。"
-              },
-              {
-                "t": "p",
-                "x": "Boosters今年上半年删除侵权销售帖3132件，并在17个国家制裁销售账号1437个。Able C&C在11个平台拦截假货销售帖5978件；延世乳业引入AI后，非官方销售帖的曝光最多减少了60%。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Récord de copias de marcas K\nAI contra la suplantación con AI",
-          "body": "Ante las falsificaciones de marcas K que usan anuncios con AI generativa, las marcas usan AI para rastrearlas.",
-          "mini_headline": "Marcas K frente a copias con AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-                "cap": "Bloqueos en línea en el extranjero de productos falsificados de marcas K"
-              },
-              {
-                "t": "p",
-                "x": "Con la creciente popularidad de la K-beauty y la K-food, han aparecido sitios de venta que suplantan a marcas e incluso videos publicitarios creados con inteligencia artificial (AI) generativa. Dr. Melaxin anunció acciones legales tras advertir un fuerte aumento de cuentas y sitios web de venta que suplantan a la empresa, así como de videos publicitarios generados con AI."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.79149c1e27dd4c5c9589fb042b4a5cb9_P1.jpg",
-                "cap": "Aviso en inglés de Dr. Melaxin que advierte sobre anuncios de productos falsificados que usan sitios de suplantación, cuentas de SNS y videos generados con AI 〈Fuente: Dr. Melaxin〉"
-              },
-              {
-                "t": "p",
-                "x": "Según el Ministerio de Propiedad Intelectual, las publicaciones de venta de falsificaciones bloqueadas en plataformas en línea extranjeras entre enero y octubre de este año sumaron 25만6795, un 46.3% más que en el mismo período del año anterior (17만5466). En el sector de belleza se bloquearon 6만1606, alrededor del 24% del total."
-              },
-              {
-                "t": "p",
-                "x": "Dongkook Pharmaceutical usa AI para detectar publicaciones sospechosas de falsificar Centellian24, y APR usa AI para encontrar y denunciar publicaciones sospechosas en 27 canales de 10 países, como Amazon y TikTok Shop. La AI compara fotos y textos de los productos con los materiales oficiales y localiza cuentas vinculadas aunque el vendedor cambie de cuenta."
-              },
-              {
-                "t": "p",
-                "x": "Boosters eliminó 3132 publicaciones infractoras en el primer semestre de este año y sancionó 1437 cuentas de venta en 17 países. Able C&C bloqueó 5978 publicaciones de falsificaciones en 11 plataformas, y Yonsei Milk redujo hasta un 60% la exposición de publicaciones no oficiales tras adoptar AI."
+                "x": "Ask Advisor está disponible en beta en Google Analytics para propiedades en inglés. Encontrará más consejos para redactar instrucciones en el Help Center."
               }
             ]
           }

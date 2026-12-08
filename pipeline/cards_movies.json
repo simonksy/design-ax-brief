@@ -1,245 +1,191 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "movies",
   "cards": [
     {
-      "id": "wan4-happywan-45s",
+      "id": "ml-motion-inbetweener",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "알리바바 Wan 4.0\nAI 영상 45초까지",
-      "body": "Fal이 내놓은 Wan 4.0은 소리 있는 영상을 한 번에 45초까지 만든다.",
-      "mini_headline": "Wan 4.0, 45초 도달",
+      "headline": "Maya·Blender용\n무료 AI 인비트위너",
+      "body": "Naughty Dog TD의 무료 로컬 애드온이 키 포즈 사이 동작을 채운다.",
+      "mini_headline": "Maya용 무료 AI 인비트위너",
       "tool": "Movies",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+      "source": "CG Channel",
+      "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-            "cap": "출처: PhotoGranary02 via Shutterstock"
+            "t": "video",
+            "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
           },
           {
             "t": "p",
-            "x": "Alibaba의 최신 영상 모델 HappyWan은 소리까지 담긴 영상을 한 번에 최대 45초 분량으로 만든다. 월요일 이 모델을 공개한 fal이 밝힌 내용이다. 개발자용 AI 모델 구동 플랫폼인 fal에 따르면 HappyWan의 다른 이름은 Wan 4.0이다."
+            "x": "Naughty Dog의 Principal Character TD인 Mauro Lopez가 무료 AI-based 애드온 ML Motion Inbetweener를 공개했다. Maya와 Blender에서 애니메이션 중간 동작을 자동으로 채워 주는, 꽤 유망한 도구다. 애니메이터가 키 포즈를 블로킹하면 나머지 동작은 이 도구가 생성한다. Lopez는 이를 “아티스트가 창작의 주도권을 온전히 쥐는 도구이며, 애니메이터가 샷을 블로킹하고 연출하고 다듬을 수 있도록 애니메이터를 염두에 두고 만들었다”고 설명한다."
           },
           {
             "t": "p",
-            "x": "Alibaba가 8월 내놓은 Wan3.0이나 ByteDance의 Seedance 2.5보다 15초 길다. Alibaba는 HappyWan을 따로 발표하지 않았다."
+            "x": "그는 Naughty Dog에서 머신러닝을 중심으로 스튜디오 Maya 파이프라인의 캐릭터 디포메이션 시스템을 개발한다. 그 전에는 Animal Logic과 Ilion Animation Studios에 있었다. 비슷한 기능은 Cascadeur 같은 상용 앱에도 있다. 설치만 하면 최종 결과물이 나오는 애드온은 아니다. 아티스트가 연출한 뒤 손으로 다듬을 작업용 애니메이션을 만들어 준다."
           },
           {
             "t": "p",
-            "x": "fal에 따르면 이 모델은 요청 한 번에 레퍼런스를 최대 70개까지 쓴다. 이미지 50장, 영상 10개, 오디오 클립 10개를 넣을 수 있다. HappyWan은 여러 숏에 걸쳐 인물과 배경도 일관되게 유지한다고 한다. 대사와 음악은 30개가 넘는 언어와 방언으로 만든다고 fal은 전했다."
+            "x": "바닥에 경로를 그려 캐릭터가 따라가게 하고, 신체 부위별로 가중치를 주거나 정적·동적 타깃에 고정할 수 있다. 미리 만든 모션 스타일 17종(Happy, Angry, Sneaky 등)을 적용하거나 제어 값에 키프레임을 줄 수도 있다. 결과물은 Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton, mGear 리그에 자동으로 매핑되고 편집 가능한 키프레임으로 베이크된다."
           },
           {
             "t": "p",
-            "x": "텍스트나 이미지 한 장, 레퍼런스 묶음으로 영상을 만들 수 있고 기존 클립을 편집하거나 늘릴 수도 있다. fal은 HappyWan이 45초를 한 번에 만드는 첫 AI 영상 모델이라고 내세운다. 이를 검증한 외부 테스트는 아직 없다."
-          },
-          {
-            "t": "p",
-            "x": "fal 가격은 Wan3.0과 같다. 480p는 초당 $0.05, 720p는 $0.10, 1080p는 $0.20이다. fal은 12월 14일까지 50% 할인한다. 모델 가중치를 공개할지는 밝히지 않았는데, Wan3.0의 가중치는 비공개였다."
-          },
-          {
-            "t": "p",
-            "x": "AI 영상 순위의 선두는 중국 기업들이다. 8월 Artificial Analysis 아레나의 텍스트-투-비디오 상위 10개 모델 가운데 아홉 개가 중국 모델이었다. Alibaba의 Wan과 HappyHorse도 각각 두 버전씩 이름을 올렸다."
+            "x": "Ubisoft의 LaForge(LAFAN1) 모캡 데이터와 Ian Mason의 100STYLE 데이터로 학습했고 AMD, Intel, NVIDIA GPUs에서 로컬로 돌아간다. 버전 1.0은 Windows 10+ 환경에서 Blender 3.6+와 Maya 2022+를 지원한다. 코드는 GPLv3, 모델 가중치는 CC BY-NC 4.0 라이선스다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Alibaba's Wan 4.0 stretches\nAI video to 45 seconds",
-          "body": "Fal launched HappyWan, or Wan 4.0, which renders up to 45 seconds of video with sound in a single pass.",
-          "mini_headline": "Wan 4.0 reaches 45 seconds",
+          "headline": "Free AI inbetweener lands\nin Maya and Blender",
+          "body": "A Naughty Dog TD's free local add-on fills motion between blocked key poses, keeping animators in control.",
+          "mini_headline": "Free AI inbetweener for Maya",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-                "cap": "Credit: PhotoGranary02 via Shutterstock"
+                "t": "video",
+                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
               },
               {
                 "t": "p",
-                "x": "Alibaba’s newest video model, HappyWan, can generate up to 45 seconds of video with sound in one go, according to fal, which made it available on Monday. Fal, a platform that runs AI models for developers, says HappyWan is also known as Wan 4.0."
+                "x": "Naughty Dog Principal Character TD Mauro Lopez has released ML Motion Inbetweener, a promising free AI-based add-on for automatically inbetweening animation in Maya and Blender. Animators block the key poses, then have it generate the rest of the motion. Lopez describes it as “a tool that keeps artists in full creative control, built with animators in mind so they can block, direct, and polish shots”."
               },
               {
                 "t": "p",
-                "x": "That is 15 seconds longer than Wan3.0, which Alibaba launched in August, and than ByteDance’s Seedance 2.5. Alibaba has not published its own announcement of HappyWan."
+                "x": "At Naughty Dog he develops character deformation systems for the studio’s Maya pipeline, focusing on machine learning; he previously worked at Animal Logic and Ilion Animation Studios. Similar functionality is available in commercial apps like Cascadeur. The add-on isn’t intended to deliver a final result out of the box, but a working animation that artists can direct, then refine manually."
               },
               {
                 "t": "p",
-                "x": "Fal says the model can work from up to 70 references in one request, including 50 images, 10 videos and 10 audio clips. It says HappyWan keeps characters and settings consistent across shots. It also generates dialogue and music in more than 30 languages and dialects, fal says."
+                "x": "You can draw a path on the floor for the character to follow, weight individual body parts or pin them to static or moving targets, and apply 17 readymade motion styles (Happy, Angry, Sneaky and so on) or keyframe control values. Output maps automatically to Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton and mGear rigs, baked to editable keyframes."
               },
               {
                 "t": "p",
-                "x": "Users can create videos from text, an image or a set of references, and edit or extend existing clips. Fal calls HappyWan the first AI video model to make 45 seconds in one pass. No outside test has checked that claim yet."
-              },
-              {
-                "t": "p",
-                "x": "Prices on fal match those of Wan3.0, at $0.05 a second at 480p, $0.10 at 720p and $0.20 at 1080p. Fal is offering 50% off until 14 December. It does not say whether the model’s weights are open, and Wan3.0’s were closed."
-              },
-              {
-                "t": "p",
-                "x": "Chinese companies lead AI video rankings. In August, nine of the top 10 text-to-video models on the Artificial Analysis arena were Chinese, including two versions each of Alibaba’s Wan and HappyHorse."
+                "x": "It was trained on Ubisoft’s LaForge (LAFAN1) mocap data and Ian Mason’s 100STYLE data, and runs locally on AMD, Intel and NVIDIA GPUs. Version 1.0 supports Blender 3.6+ and Maya 2022+ on Windows 10+. Code is GPLv3; model weights are CC BY-NC 4.0."
               }
             ]
           }
         },
         "ko": {
-          "headline": "알리바바 Wan 4.0\nAI 영상 45초까지",
-          "body": "Fal이 내놓은 Wan 4.0은 소리 있는 영상을 한 번에 45초까지 만든다.",
-          "mini_headline": "Wan 4.0, 45초 도달",
+          "headline": "Maya·Blender용\n무료 AI 인비트위너",
+          "body": "Naughty Dog TD의 무료 로컬 애드온이 키 포즈 사이 동작을 채운다.",
+          "mini_headline": "Maya용 무료 AI 인비트위너",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-                "cap": "출처: PhotoGranary02 via Shutterstock"
+                "t": "video",
+                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
               },
               {
                 "t": "p",
-                "x": "Alibaba의 최신 영상 모델 HappyWan은 소리까지 담긴 영상을 한 번에 최대 45초 분량으로 만든다. 월요일 이 모델을 공개한 fal이 밝힌 내용이다. 개발자용 AI 모델 구동 플랫폼인 fal에 따르면 HappyWan의 다른 이름은 Wan 4.0이다."
+                "x": "Naughty Dog의 Principal Character TD인 Mauro Lopez가 무료 AI-based 애드온 ML Motion Inbetweener를 공개했다. Maya와 Blender에서 애니메이션 중간 동작을 자동으로 채워 주는, 꽤 유망한 도구다. 애니메이터가 키 포즈를 블로킹하면 나머지 동작은 이 도구가 생성한다. Lopez는 이를 “아티스트가 창작의 주도권을 온전히 쥐는 도구이며, 애니메이터가 샷을 블로킹하고 연출하고 다듬을 수 있도록 애니메이터를 염두에 두고 만들었다”고 설명한다."
               },
               {
                 "t": "p",
-                "x": "Alibaba가 8월 내놓은 Wan3.0이나 ByteDance의 Seedance 2.5보다 15초 길다. Alibaba는 HappyWan을 따로 발표하지 않았다."
+                "x": "그는 Naughty Dog에서 머신러닝을 중심으로 스튜디오 Maya 파이프라인의 캐릭터 디포메이션 시스템을 개발한다. 그 전에는 Animal Logic과 Ilion Animation Studios에 있었다. 비슷한 기능은 Cascadeur 같은 상용 앱에도 있다. 설치만 하면 최종 결과물이 나오는 애드온은 아니다. 아티스트가 연출한 뒤 손으로 다듬을 작업용 애니메이션을 만들어 준다."
               },
               {
                 "t": "p",
-                "x": "fal에 따르면 이 모델은 요청 한 번에 레퍼런스를 최대 70개까지 쓴다. 이미지 50장, 영상 10개, 오디오 클립 10개를 넣을 수 있다. HappyWan은 여러 숏에 걸쳐 인물과 배경도 일관되게 유지한다고 한다. 대사와 음악은 30개가 넘는 언어와 방언으로 만든다고 fal은 전했다."
+                "x": "바닥에 경로를 그려 캐릭터가 따라가게 하고, 신체 부위별로 가중치를 주거나 정적·동적 타깃에 고정할 수 있다. 미리 만든 모션 스타일 17종(Happy, Angry, Sneaky 등)을 적용하거나 제어 값에 키프레임을 줄 수도 있다. 결과물은 Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton, mGear 리그에 자동으로 매핑되고 편집 가능한 키프레임으로 베이크된다."
               },
               {
                 "t": "p",
-                "x": "텍스트나 이미지 한 장, 레퍼런스 묶음으로 영상을 만들 수 있고 기존 클립을 편집하거나 늘릴 수도 있다. fal은 HappyWan이 45초를 한 번에 만드는 첫 AI 영상 모델이라고 내세운다. 이를 검증한 외부 테스트는 아직 없다."
-              },
-              {
-                "t": "p",
-                "x": "fal 가격은 Wan3.0과 같다. 480p는 초당 $0.05, 720p는 $0.10, 1080p는 $0.20이다. fal은 12월 14일까지 50% 할인한다. 모델 가중치를 공개할지는 밝히지 않았는데, Wan3.0의 가중치는 비공개였다."
-              },
-              {
-                "t": "p",
-                "x": "AI 영상 순위의 선두는 중국 기업들이다. 8월 Artificial Analysis 아레나의 텍스트-투-비디오 상위 10개 모델 가운데 아홉 개가 중국 모델이었다. Alibaba의 Wan과 HappyHorse도 각각 두 버전씩 이름을 올렸다."
+                "x": "Ubisoft의 LaForge(LAFAN1) 모캡 데이터와 Ian Mason의 100STYLE 데이터로 학습했고 AMD, Intel, NVIDIA GPUs에서 로컬로 돌아간다. 버전 1.0은 Windows 10+ 환경에서 Blender 3.6+와 Maya 2022+를 지원한다. 코드는 GPLv3, 모델 가중치는 CC BY-NC 4.0 라이선스다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "アリババのWan 4.0\nAI動画を45秒に延長",
-          "body": "FalがWan 4.0ことHappyWanを公開、音声付き動画を一度に最大45秒生成する。",
-          "mini_headline": "Wan 4.0、45秒に到達",
+          "headline": "Maya・Blender用\n無料AIの中割りツール",
+          "body": "Naughty Dog TDの無料ローカルアドオンが、キーポーズ間の動きを補完する。",
+          "mini_headline": "Maya向け無料AI中割りツール",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-                "cap": "クレジット：PhotoGranary02 via Shutterstock"
+                "t": "video",
+                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
               },
               {
                 "t": "p",
-                "x": "Alibabaの最新動画モデルHappyWanは、音声付き動画を一度に最大45秒まで生成できる。月曜日にこのモデルを公開したfalが明らかにした。開発者向けにAIモデルを実行するプラットフォームであるfalによると、HappyWanはWan 4.0とも呼ばれる。"
+                "x": "Naughty DogのPrincipal Character TDであるMauro Lopezが、MayaとBlenderでアニメーションの中割りを自動化する有望な無料AI-basedアドオン「ML Motion Inbetweener」を公開した。アニメーターがキーポーズをブロッキングすると、残りの動きをツールが生成する。Lopezはこれを「アーティストが創作の主導権を完全に握れるツールであり、アニメーターがショットをブロッキングし、演出し、仕上げられるようアニメーターを念頭に作った」と説明する。"
               },
               {
                 "t": "p",
-                "x": "これはAlibabaが8月に発表したWan3.0や、ByteDanceのSeedance 2.5より15秒長い。AlibabaはHappyWanについて独自の発表をしていない。"
+                "x": "LopezはNaughty Dogで、機械学習を軸に同スタジオのMayaパイプライン向けキャラクターデフォーメーションシステムを開発している。以前はAnimal LogicとIlion Animation Studiosに在籍した。同様の機能はCascadeurなどの商用アプリにもある。このアドオンは導入してすぐ最終結果を出すものではなく、アーティストが演出し、手作業で仕上げられる作業用アニメーションを生成するものだ。"
               },
               {
                 "t": "p",
-                "x": "falによると、このモデルは1回のリクエストで画像50枚、動画10本、音声クリップ10本を含む最大70件のリファレンスを扱える。HappyWanはショットをまたいでキャラクターと舞台設定の一貫性を保つという。30以上の言語・方言でセリフや音楽も生成するとfalは説明する。"
+                "x": "床にパスを描いてキャラクターをたどらせたり、体の部位ごとにウェイトを付けたり、静止または移動するターゲットに固定したりできる。既製のモーションスタイル17種(Happy、Angry、Sneakyなど)を適用するか、制御値にキーフレームを打つこともできる。出力はRigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton、mGearのリグに自動でマッピングされ、編集可能なキーフレームとしてベイクされる。"
               },
               {
                 "t": "p",
-                "x": "ユーザーはテキスト、画像、またはリファレンスの組み合わせから動画を作成でき、既存クリップの編集や延長も可能だ。falはHappyWanを、一度に45秒を生成する初のAI動画モデルだとしている。この主張を外部のテストで検証した例はまだない。"
-              },
-              {
-                "t": "p",
-                "x": "falでの価格はWan3.0と同じで、480pで毎秒$0.05、720pで$0.10、1080pで$0.20だ。falは12月14日まで50%割引を実施している。モデルの重みを公開するかは明らかにしておらず、Wan3.0の重みは非公開だった。"
-              },
-              {
-                "t": "p",
-                "x": "AI動画のランキングは中国企業が上位を占める。8月、Artificial Analysisのアリーナでテキストから動画を生成するモデルの上位10のうち9つが中国製で、AlibabaのWanとHappyHorseがそれぞれ2バージョンずつ入っていた。"
+                "x": "UbisoftのLaForge(LAFAN1)モーキャプデータとIan Masonの100STYLEデータで学習し、AMD、Intel、NVIDIAのGPUsでローカル実行できる。バージョン1.0はWindows 10+上のBlender 3.6+とMaya 2022+に対応する。コードはGPLv3、モデルの重みはCC BY-NC 4.0である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "阿里巴巴Wan 4.0\n将AI视频延至45秒",
-          "body": "Fal上线HappyWan（即Wan 4.0），可一次生成最长45秒的有声视频。",
-          "mini_headline": "Wan 4.0达到45秒",
+          "headline": "Maya与Blender迎来\n免费AI中间帧工具",
+          "body": "Naughty Dog TD推出免费本地插件，自动补全关键姿势间的动作。",
+          "mini_headline": "Maya免费AI中间帧工具",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-                "cap": "图片来源：PhotoGranary02 via Shutterstock"
+                "t": "video",
+                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
               },
               {
                 "t": "p",
-                "x": "据周一上线该模型的fal介绍，Alibaba最新视频模型HappyWan可一次生成最长45秒的有声视频。fal是一个为开发者运行AI模型的平台，它表示HappyWan也被称为Wan 4.0。"
+                "x": "Naughty Dog的Principal Character TD Mauro Lopez发布了ML Motion Inbetweener，这是一款颇具潜力的免费AI-based插件，可在Maya和Blender中自动生成动画中间帧。动画师先摆好关键姿势，其余动作由插件生成。Lopez称它是“让艺术家完全掌握创作主导权的工具，专为动画师打造，让他们可以摆姿势、指导并打磨镜头”。"
               },
               {
                 "t": "p",
-                "x": "这比Alibaba在8月推出的Wan3.0以及ByteDance的Seedance 2.5都长15秒。Alibaba尚未就HappyWan发布自己的公告。"
+                "x": "他在Naughty Dog以机器学习为重点，为工作室的Maya流程开发角色变形系统，此前曾任职于Animal Logic和Ilion Animation Studios。Cascadeur等商业软件也提供类似功能。该插件并非要开箱即得最终成品，而是生成一段可用的动画，供艺术家指导并手动精修。"
               },
               {
                 "t": "p",
-                "x": "fal称，该模型在单次请求中最多可使用70个参考素材，包括50张图片、10段视频和10段音频片段。它表示HappyWan能在不同镜头间保持角色和场景一致。fal还称，该模型可用30多种语言和方言生成对白和音乐。"
+                "x": "用户可以在地面上绘制路径让角色沿线移动，为各身体部位设置权重，或将其固定到静止或移动的目标上，还可套用17种现成动作风格（Happy、Angry、Sneaky等）或为控制值设置关键帧。输出会自动映射到Rigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton和mGear绑定，并烘焙为可编辑的关键帧。"
               },
               {
                 "t": "p",
-                "x": "用户可以通过文本、一张图片或一组参考素材生成视频，也可以编辑或延长现有片段。fal称HappyWan是首个一次生成45秒视频的AI视频模型。目前尚无外部测试验证这一说法。"
-              },
-              {
-                "t": "p",
-                "x": "fal上的定价与Wan3.0相同：480p每秒$0.05，720p为$0.10，1080p为$0.20。fal在12月14日前提供50%折扣。它没有说明模型权重是否开放，而Wan3.0的权重是闭源的。"
-              },
-              {
-                "t": "p",
-                "x": "中国公司在AI视频排行榜上领先。8月，Artificial Analysis竞技场上排名前10的文生视频模型中有九个来自中国，其中Alibaba的Wan和HappyHorse各有两个版本。"
+                "x": "它使用Ubisoft的LaForge（LAFAN1）动捕数据和Ian Mason的100STYLE数据训练，可在AMD、Intel和NVIDIA GPUs上本地运行。1.0版支持Windows 10+上的Blender 3.6+和Maya 2022+。代码采用GPLv3，模型权重采用CC BY-NC 4.0。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Wan 4.0 de Alibaba alarga\nel video con IA a 45 segundos",
-          "body": "Fal lanzó HappyWan, o Wan 4.0, que genera hasta 45 segundos de video con sonido en una sola pasada.",
-          "mini_headline": "Wan 4.0 llega a 45 segundos",
+          "headline": "Un intercalador AI gratuito\nllega a Maya y Blender",
+          "body": "Un add-on gratuito de un TD de Naughty Dog rellena el movimiento entre poses clave y deja el control al animador.",
+          "mini_headline": "Intercalador AI gratuito para Maya",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-                "cap": "Crédito: PhotoGranary02 via Shutterstock"
+                "t": "video",
+                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
               },
               {
                 "t": "p",
-                "x": "HappyWan, el modelo de video más reciente de Alibaba, puede generar hasta 45 segundos de video con sonido de una sola vez, según fal, que lo puso a disposición el lunes. Fal, una plataforma que ejecuta modelos de IA para desarrolladores, afirma que HappyWan también se conoce como Wan 4.0."
+                "x": "Mauro Lopez, Principal Character TD de Naughty Dog, ha publicado ML Motion Inbetweener, un prometedor complemento gratuito AI-based para intercalar animación de forma automática en Maya y Blender. Los animadores bloquean las poses clave y la herramienta genera el resto del movimiento. Lopez lo describe como “una herramienta que mantiene a los artistas con pleno control creativo, pensada para los animadores, para que puedan bloquear, dirigir y pulir planos”."
               },
               {
                 "t": "p",
-                "x": "Son 15 segundos más que Wan3.0, que Alibaba lanzó en agosto, y que Seedance 2.5 de ByteDance. Alibaba no ha publicado un anuncio propio sobre HappyWan."
+                "x": "En Naughty Dog desarrolla sistemas de deformación de personajes para el pipeline de Maya del estudio, con foco en el aprendizaje automático; antes trabajó en Animal Logic e Ilion Animation Studios. Aplicaciones comerciales como Cascadeur ofrecen funciones similares. El complemento no pretende dar un resultado final listo para usar, sino una animación de trabajo que los artistas puedan dirigir y luego refinar a mano."
               },
               {
                 "t": "p",
-                "x": "Según fal, el modelo puede trabajar con hasta 70 referencias en una sola solicitud, entre ellas 50 imágenes, 10 videos y 10 clips de audio. Afirma que HappyWan mantiene la coherencia de personajes y escenarios entre planos. También genera diálogos y música en más de 30 idiomas y dialectos, según fal."
+                "x": "Se puede dibujar en el suelo una trayectoria para que el personaje la siga, ponderar partes del cuerpo o fijarlas a objetivos estáticos o en movimiento, y aplicar 17 estilos de movimiento predefinidos (Happy, Angry, Sneaky, entre otros) o poner keyframes a los valores de control. La salida se asigna automáticamente a rigs de Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton y mGear, horneada en keyframes editables."
               },
               {
                 "t": "p",
-                "x": "Los usuarios pueden crear videos a partir de texto, una imagen o un conjunto de referencias, y editar o ampliar clips existentes. Fal presenta HappyWan como el primer modelo de video con IA que genera 45 segundos en una sola pasada. Ninguna prueba externa ha verificado aún esa afirmación."
-              },
-              {
-                "t": "p",
-                "x": "Los precios en fal son los mismos que los de Wan3.0: $0.05 por segundo a 480p, $0.10 a 720p y $0.20 a 1080p. Fal ofrece un 50% de descuento hasta el 14 de diciembre. No indica si los pesos del modelo son abiertos; los de Wan3.0 eran cerrados."
-              },
-              {
-                "t": "p",
-                "x": "Las empresas chinas lideran las clasificaciones de video con IA. En agosto, nueve de los 10 mejores modelos de texto a video en la arena de Artificial Analysis eran chinos, entre ellos dos versiones de Wan y dos de HappyHorse, ambos de Alibaba."
+                "x": "Se entrenó con los datos de mocap LaForge (LAFAN1) de Ubisoft y los datos 100STYLE de Ian Mason, y se ejecuta en local en GPUs de AMD, Intel y NVIDIA. La versión 1.0 es compatible con Blender 3.6+ y Maya 2022+ en Windows 10+. El código es GPLv3; los pesos del modelo, CC BY-NC 4.0."
               }
             ]
           }
@@ -247,157 +193,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "알리바바 Wan 4.0\nAI 영상 45초까지",
-          "body": "Fal이 내놓은 Wan 4.0은 소리 있는 영상을 한 번에 45초까지 만든다.",
-          "mini_headline": "Wan 4.0, 45초 도달",
+          "headline": "Maya·Blender용\n무료 AI 인비트위너",
+          "body": "Naughty Dog TD의 무료 로컬 애드온이 키 포즈 사이 동작을 채운다.",
+          "mini_headline": "Maya용 무료 AI 인비트위너",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-                "cap": "출처: PhotoGranary02 via Shutterstock"
+                "t": "video",
+                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
               },
               {
                 "t": "p",
-                "x": "Alibaba의 최신 영상 모델 HappyWan은 소리가 포함된 영상을 한 번에 최대 45초까지 생성할 수 있다고, 월요일 이 모델을 공개한 fal이 밝혔다. 개발자를 위해 AI 모델을 구동하는 플랫폼 fal은 HappyWan이 Wan 4.0으로도 불린다고 설명한다."
+                "x": "Naughty Dog의 Principal Character TD인 Mauro Lopez가 Maya와 Blender에서 애니메이션 중간 동작을 자동으로 채우는 유망한 무료 AI-based 애드온 ML Motion Inbetweener를 공개했다. 애니메이터가 키 포즈를 블로킹하면 나머지 동작은 이 도구가 생성한다. Lopez는 이를 “아티스트가 창작의 주도권을 온전히 쥐는 도구이며, 애니메이터가 샷을 블로킹하고 연출하고 다듬을 수 있도록 애니메이터를 염두에 두고 만들었다”고 설명한다."
               },
               {
                 "t": "p",
-                "x": "이는 Alibaba가 8월 출시한 Wan3.0, 그리고 ByteDance의 Seedance 2.5보다 15초 긴 길이다. Alibaba는 HappyWan에 관한 자체 발표를 내지 않았다."
+                "x": "그는 Naughty Dog에서 머신러닝을 중심으로 스튜디오 Maya 파이프라인의 캐릭터 디포메이션 시스템을 개발하며, 이전에는 Animal Logic과 Ilion Animation Studios에서 일했다. 비슷한 기능은 Cascadeur 같은 상용 앱에도 있다. 이 애드온은 설치하자마자 최종 결과물을 내는 도구가 아니라, 아티스트가 연출한 뒤 손으로 다듬을 수 있는 작업용 애니메이션을 만드는 도구다."
               },
               {
                 "t": "p",
-                "x": "fal에 따르면 이 모델은 요청 한 번에 이미지 50장, 영상 10개, 오디오 클립 10개를 포함해 최대 70개의 레퍼런스를 활용할 수 있다. HappyWan은 여러 숏에 걸쳐 인물과 배경을 일관되게 유지한다고 한다. 30개가 넘는 언어와 방언으로 대사와 음악도 생성한다고 fal은 전했다."
+                "x": "바닥에 경로를 그려 캐릭터가 따라가게 하고, 신체 부위별로 가중치를 주거나 정적·동적 타깃에 고정할 수 있다. 미리 만든 모션 스타일 17종(Happy, Angry, Sneaky 등)을 적용하거나 제어 값에 키프레임을 줄 수도 있다. 결과물은 Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton, mGear 리그에 자동으로 매핑되고, 편집 가능한 키프레임으로 베이크된다."
               },
               {
                 "t": "p",
-                "x": "사용자는 텍스트, 이미지 한 장 또는 레퍼런스 묶음으로 영상을 만들 수 있고, 기존 클립을 편집하거나 늘릴 수도 있다. fal은 HappyWan을 한 번에 45초를 만드는 첫 AI 영상 모델이라고 부른다. 이 주장을 검증한 외부 테스트는 아직 없다."
-              },
-              {
-                "t": "p",
-                "x": "fal의 가격은 Wan3.0과 같아 480p에서 초당 $0.05, 720p에서 $0.10, 1080p에서 $0.20이다. fal은 12월 14일까지 50% 할인을 제공한다. 모델 가중치 공개 여부는 밝히지 않았으며, Wan3.0의 가중치는 비공개였다."
-              },
-              {
-                "t": "p",
-                "x": "AI 영상 순위는 중국 기업이 이끌고 있다. 8월 Artificial Analysis 아레나의 텍스트-투-비디오 상위 10개 모델 중 아홉 개가 중국 모델이었고, 여기에는 Alibaba의 Wan과 HappyHorse가 각각 두 버전씩 포함됐다."
+                "x": "Ubisoft의 LaForge(LAFAN1) 모캡 데이터와 Ian Mason의 100STYLE 데이터로 학습했으며, AMD, Intel, NVIDIA GPUs에서 로컬로 실행된다. 버전 1.0은 Windows 10+ 환경에서 Blender 3.6+와 Maya 2022+를 지원한다. 코드는 GPLv3, 모델 가중치는 CC BY-NC 4.0 라이선스다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "アリババのWan 4.0\nAI動画を45秒に延長",
-          "body": "FalがWan 4.0ことHappyWanを公開、音声付き動画を一度に最大45秒生成する。",
-          "mini_headline": "Wan 4.0、45秒に到達",
+          "headline": "Maya・Blender用\n無料AIの中割りツール",
+          "body": "Naughty Dog TDの無料ローカルアドオンが、キーポーズ間の動きを補完する。",
+          "mini_headline": "Maya向け無料AI中割りツール",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-                "cap": "クレジット：PhotoGranary02 via Shutterstock"
+                "t": "video",
+                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
               },
               {
                 "t": "p",
-                "x": "Alibabaの最新動画モデルHappyWanは、音声付き動画を一度に最大45秒まで生成できる。月曜日にこのモデルを公開したfalが明らかにした。開発者向けにAIモデルを実行するプラットフォームであるfalによると、HappyWanはWan 4.0とも呼ばれる。"
+                "x": "Naughty DogのPrincipal Character TDであるMauro Lopezが、MayaとBlenderでアニメーションの中割りを自動化する有望な無料AI-basedアドオン「ML Motion Inbetweener」を公開した。アニメーターがキーポーズをブロッキングすると、残りの動きをツールが生成する。Lopezはこれを「アーティストが創作の主導権を完全に握れるツールであり、アニメーターがショットをブロッキングし、演出し、仕上げられるようアニメーターを念頭に作った」と説明する。"
               },
               {
                 "t": "p",
-                "x": "これはAlibabaが8月に発表したWan3.0や、ByteDanceのSeedance 2.5より15秒長い。AlibabaはHappyWanについて独自の発表をしていない。"
+                "x": "LopezはNaughty Dogで、機械学習を軸に同スタジオのMayaパイプライン向けキャラクターデフォーメーションシステムを開発している。以前はAnimal LogicとIlion Animation Studiosに在籍した。同様の機能はCascadeurなどの商用アプリにもある。このアドオンは導入してすぐ最終結果を出すものではなく、アーティストが演出し、手作業で仕上げられる作業用アニメーションを生成するものだ。"
               },
               {
                 "t": "p",
-                "x": "falによると、このモデルは1回のリクエストで画像50枚、動画10本、音声クリップ10本を含む最大70件のリファレンスを扱える。HappyWanはショットをまたいでキャラクターと舞台設定の一貫性を保つという。30以上の言語・方言でセリフや音楽も生成するとfalは説明する。"
+                "x": "床にパスを描いてキャラクターをたどらせたり、体の部位ごとにウェイトを付けたり、静止または移動するターゲットに固定したりできる。既製のモーションスタイル17種(Happy、Angry、Sneakyなど)を適用するか、制御値にキーフレームを打つこともできる。出力はRigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton、mGearのリグに自動でマッピングされ、編集可能なキーフレームとしてベイクされる。"
               },
               {
                 "t": "p",
-                "x": "ユーザーはテキスト、画像、またはリファレンスの組み合わせから動画を作成でき、既存クリップの編集や延長も可能だ。falはHappyWanを、一度に45秒を生成する初のAI動画モデルだとしている。この主張を外部のテストで検証した例はまだない。"
-              },
-              {
-                "t": "p",
-                "x": "falでの価格はWan3.0と同じで、480pで毎秒$0.05、720pで$0.10、1080pで$0.20だ。falは12月14日まで50%割引を実施している。モデルの重みを公開するかは明らかにしておらず、Wan3.0の重みは非公開だった。"
-              },
-              {
-                "t": "p",
-                "x": "AI動画のランキングは中国企業が上位を占める。8月、Artificial Analysisのアリーナでテキストから動画を生成するモデルの上位10のうち9つが中国製で、AlibabaのWanとHappyHorseがそれぞれ2バージョンずつ入っていた。"
+                "x": "UbisoftのLaForge(LAFAN1)モーキャプデータとIan Masonの100STYLEデータで学習し、AMD、Intel、NVIDIAのGPUsでローカル実行できる。バージョン1.0はWindows 10+上のBlender 3.6+とMaya 2022+に対応する。コードはGPLv3、モデルの重みはCC BY-NC 4.0である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "阿里巴巴Wan 4.0\n将AI视频延至45秒",
-          "body": "Fal上线HappyWan（即Wan 4.0），可一次生成最长45秒的有声视频。",
-          "mini_headline": "Wan 4.0达到45秒",
+          "headline": "Maya与Blender迎来\n免费AI中间帧工具",
+          "body": "Naughty Dog TD推出免费本地插件，自动补全关键姿势间的动作。",
+          "mini_headline": "Maya免费AI中间帧工具",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-                "cap": "图片来源：PhotoGranary02 via Shutterstock"
+                "t": "video",
+                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
               },
               {
                 "t": "p",
-                "x": "据周一上线该模型的fal介绍，Alibaba最新视频模型HappyWan可一次生成最长45秒的有声视频。fal是一个为开发者运行AI模型的平台，它表示HappyWan也被称为Wan 4.0。"
+                "x": "Naughty Dog的Principal Character TD Mauro Lopez发布了ML Motion Inbetweener，这是一款颇具潜力的免费AI-based插件，可在Maya和Blender中自动生成动画中间帧。动画师先摆好关键姿势，其余动作由插件生成。Lopez称它是“让艺术家完全掌握创作主导权的工具，专为动画师打造，让他们可以摆姿势、指导并打磨镜头”。"
               },
               {
                 "t": "p",
-                "x": "这比Alibaba在8月推出的Wan3.0以及ByteDance的Seedance 2.5都长15秒。Alibaba尚未就HappyWan发布自己的公告。"
+                "x": "他在Naughty Dog以机器学习为重点，为工作室的Maya流程开发角色变形系统，此前曾任职于Animal Logic和Ilion Animation Studios。Cascadeur等商业软件也提供类似功能。该插件并非要开箱即得最终成品，而是生成一段可用的动画，供艺术家指导并手动精修。"
               },
               {
                 "t": "p",
-                "x": "fal称，该模型在单次请求中最多可使用70个参考素材，包括50张图片、10段视频和10段音频片段。它表示HappyWan能在不同镜头间保持角色和场景一致。fal还称，该模型可用30多种语言和方言生成对白和音乐。"
+                "x": "用户可以在地面上绘制路径让角色沿线移动，为各身体部位设置权重，或将其固定到静止或移动的目标上，还可套用17种现成动作风格（Happy、Angry、Sneaky等）或为控制值设置关键帧。输出会自动映射到Rigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton和mGear绑定，并烘焙为可编辑的关键帧。"
               },
               {
                 "t": "p",
-                "x": "用户可以通过文本、一张图片或一组参考素材生成视频，也可以编辑或延长现有片段。fal称HappyWan是首个一次生成45秒视频的AI视频模型。目前尚无外部测试验证这一说法。"
-              },
-              {
-                "t": "p",
-                "x": "fal上的定价与Wan3.0相同：480p每秒$0.05，720p为$0.10，1080p为$0.20。fal在12月14日前提供50%折扣。它没有说明模型权重是否开放，而Wan3.0的权重是闭源的。"
-              },
-              {
-                "t": "p",
-                "x": "中国公司在AI视频排行榜上领先。8月，Artificial Analysis竞技场上排名前10的文生视频模型中有九个来自中国，其中Alibaba的Wan和HappyHorse各有两个版本。"
+                "x": "它使用Ubisoft的LaForge（LAFAN1）动捕数据和Ian Mason的100STYLE数据训练，可在AMD、Intel和NVIDIA GPUs上本地运行。1.0版支持Windows 10+上的Blender 3.6+和Maya 2022+。代码采用GPLv3，模型权重采用CC BY-NC 4.0。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Wan 4.0 de Alibaba alarga\nel video con IA a 45 segundos",
-          "body": "Fal lanzó HappyWan, o Wan 4.0, que genera hasta 45 segundos de video con sonido en una sola pasada.",
-          "mini_headline": "Wan 4.0 llega a 45 segundos",
+          "headline": "Un intercalador AI gratuito\nllega a Maya y Blender",
+          "body": "Un add-on gratuito de un TD de Naughty Dog rellena el movimiento entre poses clave y deja el control al animador.",
+          "mini_headline": "Intercalador AI gratuito para Maya",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-                "cap": "Crédito: PhotoGranary02 via Shutterstock"
+                "t": "video",
+                "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
               },
               {
                 "t": "p",
-                "x": "HappyWan, el modelo de video más reciente de Alibaba, puede generar hasta 45 segundos de video con sonido de una sola vez, según fal, que lo puso a disposición el lunes. Fal, una plataforma que ejecuta modelos de IA para desarrolladores, afirma que HappyWan también se conoce como Wan 4.0."
+                "x": "Mauro Lopez, Principal Character TD de Naughty Dog, ha publicado ML Motion Inbetweener, un prometedor complemento gratuito AI-based para intercalar animación de forma automática en Maya y Blender. Los animadores bloquean las poses clave y la herramienta genera el resto del movimiento. Lopez lo describe como “una herramienta que mantiene a los artistas con pleno control creativo, pensada para los animadores, para que puedan bloquear, dirigir y pulir planos”."
               },
               {
                 "t": "p",
-                "x": "Son 15 segundos más que Wan3.0, que Alibaba lanzó en agosto, y que Seedance 2.5 de ByteDance. Alibaba no ha publicado un anuncio propio sobre HappyWan."
+                "x": "En Naughty Dog desarrolla sistemas de deformación de personajes para el pipeline de Maya del estudio, con foco en el aprendizaje automático; antes trabajó en Animal Logic e Ilion Animation Studios. Aplicaciones comerciales como Cascadeur ofrecen funciones similares. El complemento no pretende dar un resultado final listo para usar, sino una animación de trabajo que los artistas puedan dirigir y luego refinar a mano."
               },
               {
                 "t": "p",
-                "x": "Según fal, el modelo puede trabajar con hasta 70 referencias en una sola solicitud, entre ellas 50 imágenes, 10 videos y 10 clips de audio. Afirma que HappyWan mantiene la coherencia de personajes y escenarios entre planos. También genera diálogos y música en más de 30 idiomas y dialectos, según fal."
+                "x": "Se puede dibujar en el suelo una trayectoria para que el personaje la siga, ponderar partes del cuerpo o fijarlas a objetivos estáticos o en movimiento, y aplicar 17 estilos de movimiento predefinidos (Happy, Angry, Sneaky, entre otros) o poner keyframes a los valores de control. La salida se asigna automáticamente a rigs de Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton y mGear, horneada en keyframes editables."
               },
               {
                 "t": "p",
-                "x": "Los usuarios pueden crear videos a partir de texto, una imagen o un conjunto de referencias, y editar o ampliar clips existentes. Fal presenta HappyWan como el primer modelo de video con IA que genera 45 segundos en una sola pasada. Ninguna prueba externa ha verificado aún esa afirmación."
-              },
-              {
-                "t": "p",
-                "x": "Los precios en fal son los mismos que los de Wan3.0: $0.05 por segundo a 480p, $0.10 a 720p y $0.20 a 1080p. Fal ofrece un 50% de descuento hasta el 14 de diciembre. No indica si los pesos del modelo son abiertos; los de Wan3.0 eran cerrados."
-              },
-              {
-                "t": "p",
-                "x": "Las empresas chinas lideran las clasificaciones de video con IA. En agosto, nueve de los 10 mejores modelos de texto a video en la arena de Artificial Analysis eran chinos, entre ellos dos versiones de Wan y dos de HappyHorse, ambos de Alibaba."
+                "x": "Se entrenó con los datos de mocap LaForge (LAFAN1) de Ubisoft y los datos 100STYLE de Ian Mason, y se ejecuta en local en GPUs de AMD, Intel y NVIDIA. La versión 1.0 es compatible con Blender 3.6+ y Maya 2022+ en Windows 10+. El código es GPLv3; los pesos del modelo, CC BY-NC 4.0."
               }
             ]
           }
@@ -405,219 +315,213 @@
       }
     },
     {
-      "id": "marvel-feige-ai-stance",
+      "id": "syntheyes-2027-headtrack",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "마블, AI 연기는 거부\n도구엔 여지 남겨",
-      "body": "파이기는 마블이 생성형 AI를 쓴 적 없고 AI 연기·각본도 원치 않는다고 했다.",
-      "mini_headline": "파이기, 마블에 AI 배우 없다",
+      "headline": "SynthEyes 2027\nML 헤드추적·MCP 탑재",
+      "body": "Boris FX 매치무브 툴이 ML로 머리를 추적하고 MCP로 AI와 이어진다.",
+      "mini_headline": "SynthEyes 2027, ML 추적 추가",
       "tool": "Movies",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
+      "source": "CG Channel",
+      "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-            "cap": "Getty Images for CinemaCon"
+            "t": "video",
+            "yt": "KkgBv2P84CU"
           },
           {
             "t": "p",
-            "x": "Marvel Studios 사장 케빈 파이기(Kevin Feige)는 월요일 공개된 인터뷰에서 스튜디오가 지금까지 어떤 영화에도 AI를 쓰지 않았다고 말했다. 다만 영화라는 “예술 형식을 발전시킬 수 있는 창작 도구”에는 대체로 관심이 있다고 덧붙였다."
+            "x": "Boris FX가 3D 트래킹 소프트웨어의 최신 버전 SynthEyes 2027을 출시했다. 이번에 새 AI-based 헤드 트래킹 시스템, 외부 AI 도구에서 SynthEyes를 제어하는 MCP 서버, Gaussian Splatting 소프트웨어와 이어 주는 COLMAP 익스포터가 들어갔다."
           },
           {
             "t": "p",
-            "x": "12월 18일 개봉을 앞둔 “Avengers: Doomsday” 홍보 투어로 서울을 찾은 파이기는 한국 YTN에 스튜디오가 AI-generated(AI 생성) 각본이나 연기에는 관심이 없다고 밝혔다."
+            "x": "Head Track ML은 장면 속 사람 머리를 모두 자동으로 찾아내 머리마다 오브젝트 트랙과 완전히 애니메이션된 메시를 만든다. 전체 움직임은 물론 표정, 말할 때 생기는 변형까지 잡아낸다."
           },
           {
             "t": "p",
-            "x": "“영화 산업의 역사는 결국 최첨단 기술의 역사라고 생각한다”고 그는 말했다. “새로운 기술이 나올 때마다 영화 산업이 할 일은 그 도구를 어떻게 받아들여 새로운 방식으로 이야기를 전할지 찾는 것이다.”"
+            "x": "새 Model Context Protocol 서버인 SyMCP는 SynthEyes를 Claude, ChatGPT 같은 AI 도구와 연결한다. 장면 분석부터 Python이나 Sizzle 스크립트 생성·실행까지 자연어 명령으로 처리한다. SyPy3는 이제 지속형 환경을 유지한다."
           },
           {
             "t": "p",
-            "x": "생성 기술이 일자리를 대체할 수 있다는 배우·스태프의 우려도 인정했다. “우리는 그런 데 관심이 없다… 100년 넘는 할리우드 스토리텔링의 역사처럼, 우리는 예술 형식을 발전시킬 수 있는 창작 도구에 관심이 있다. 그걸 알아내면 그때는 쓸지도 모른다. 아직은 알아내지 못했다.”"
+            "x": "COLMAP 익스포터는 “트래킹 솔브를 학습용 데이터셋으로 바로 넘겨” LichtFeld Studio, Nerfstudio, Postshot 같은 도구에서 쓸 수 있게 한다. Geometry Constraints, Flame·Fusion·Nuke용 OFX 렌즈 왜곡 플러그인, 카메라 센서 데이터베이스, 새로 디자인한 뷰포트 기즈모도 들어갔다."
           },
           {
             "t": "p",
-            "x": "2023년 Disney+ 시리즈 “Secret Invasion”은 생성형 AI(generative-AI)로 만든 오프닝 크레디트 때문에 비판을 받았다. 디즈니의 “Accelerator” 프로그램은 지난달 AI 스타트업 여러 곳을 소개했고, Disney Jr. 시리즈 “Ozzy Fox”는 애니메이션 제작에 AI 도구를 쓴다."
+            "x": "SynthEyes 2027.0은 Windows 10+, RHEL 8+ Linux, macOS 12.7.6+에서 돌아간다. 영구 라이선스는 $655, 구독은 월 $62 또는 연 $325다. 가격은 2027년 1월 1일부터 올라 영구 라이선스가 $895가 된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Marvel rules out AI acting\nbut leaves room for tools",
-          "body": "Kevin Feige said Marvel has used no generative AI in its films and wants no AI performances or scripts.",
-          "mini_headline": "Feige: no AI actors at Marvel",
+          "headline": "SynthEyes 2027 adds ML\nhead tracking and MCP control",
+          "body": "Boris FX's matchmove tool now tracks every head in a shot with ML and can be driven from AI assistants via MCP.",
+          "mini_headline": "SynthEyes 2027 adds ML tracking",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-                "cap": "Getty Images for CinemaCon"
+                "t": "video",
+                "yt": "KkgBv2P84CU"
               },
               {
                 "t": "p",
-                "x": "Marvel Studios president Kevin Feige said in an interview published Monday that the studio hasn’t used AI in any of its films but is generally interested in “creative tools that can advance the art form” of cinema."
+                "x": "Boris FX has released SynthEyes 2027, the latest version of the 3D tracking software. The update adds a new AI-based head tracking system, a MCP server for controlling SynthEyes to third-party AI tools, and a COLMAP exporter to connect it to Gaussian Splatting software."
               },
               {
                 "t": "p",
-                "x": "Feige told South Korea’s YTN, during the Seoul stop of the “Avengers: Doomsday” press tour ahead of its Dec. 18 premiere, that the studio had no interest in AI-generated scripts or performances."
+                "x": "Head Track ML automatically identifies every human head in a scene and individually generates an object track and fully animated mesh for it, capturing global movement and deformations like facial expressions and speech."
               },
               {
                 "t": "p",
-                "x": "“I think the history of the motion picture business is all about cutting-edge technology,” he said. “Every time a new technology has come about, the movie business’ job is how can we incorporate those tools to tell stories in new types of ways.”"
+                "x": "SyMCP, a new Model Context Protocol server, connects SynthEyes to AI tools like Claude and ChatGPT, so users can control it with natural-language commands — from analyzing scenes to generating and running Python or Sizzle scripts. SyPy3 now maintains a persistent environment."
               },
               {
                 "t": "p",
-                "x": "Acknowledging fears from actors and crew that generative technology could replace their jobs, he said: “We have no interest in that… Like the 100-plus year history of Hollywood storytelling, we’re interested in the creative tools that can advance the art form. When we figure that out, then maybe we’ll use it. We haven’t figured it out yet.”"
+                "x": "The COLMAP exporter “feeds a tracked solve directly into a training-ready dataset” for tools like LichtFeld Studio, Nerfstudio and Postshot. Other additions: Geometry Constraints, an OFX lens distortion plugin for Flame, Fusion and Nuke, a camera sensor database and redesigned viewport gizmos."
               },
               {
                 "t": "p",
-                "x": "The 2023 Disney+ series “Secret Invasion” drew criticism for its generative-AI opening credits. Disney’s “Accelerator” program last month highlighted several AI startups, and its Disney Jr. series “Ozzy Fox” uses AI tools in its animation process."
+                "x": "SynthEyes 2027.0 runs on Windows 10+, RHEL 8+ Linux and macOS 12.7.6+. Perpetual licenses cost $655; subscriptions $62/month or $325/year. Prices rise on 1 January 2027, with a perpetual license going to $895."
               }
             ]
           }
         },
         "ko": {
-          "headline": "마블, AI 연기는 거부\n도구엔 여지 남겨",
-          "body": "파이기는 마블이 생성형 AI를 쓴 적 없고 AI 연기·각본도 원치 않는다고 했다.",
-          "mini_headline": "파이기, 마블에 AI 배우 없다",
+          "headline": "SynthEyes 2027\nML 헤드추적·MCP 탑재",
+          "body": "Boris FX 매치무브 툴이 ML로 머리를 추적하고 MCP로 AI와 이어진다.",
+          "mini_headline": "SynthEyes 2027, ML 추적 추가",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-                "cap": "Getty Images for CinemaCon"
+                "t": "video",
+                "yt": "KkgBv2P84CU"
               },
               {
                 "t": "p",
-                "x": "Marvel Studios 사장 케빈 파이기(Kevin Feige)는 월요일 공개된 인터뷰에서 스튜디오가 지금까지 어떤 영화에도 AI를 쓰지 않았다고 말했다. 다만 영화라는 “예술 형식을 발전시킬 수 있는 창작 도구”에는 대체로 관심이 있다고 덧붙였다."
+                "x": "Boris FX가 3D 트래킹 소프트웨어의 최신 버전 SynthEyes 2027을 출시했다. 이번에 새 AI-based 헤드 트래킹 시스템, 외부 AI 도구에서 SynthEyes를 제어하는 MCP 서버, Gaussian Splatting 소프트웨어와 이어 주는 COLMAP 익스포터가 들어갔다."
               },
               {
                 "t": "p",
-                "x": "12월 18일 개봉을 앞둔 “Avengers: Doomsday” 홍보 투어로 서울을 찾은 파이기는 한국 YTN에 스튜디오가 AI-generated(AI 생성) 각본이나 연기에는 관심이 없다고 밝혔다."
+                "x": "Head Track ML은 장면 속 사람 머리를 모두 자동으로 찾아내 머리마다 오브젝트 트랙과 완전히 애니메이션된 메시를 만든다. 전체 움직임은 물론 표정, 말할 때 생기는 변형까지 잡아낸다."
               },
               {
                 "t": "p",
-                "x": "“영화 산업의 역사는 결국 최첨단 기술의 역사라고 생각한다”고 그는 말했다. “새로운 기술이 나올 때마다 영화 산업이 할 일은 그 도구를 어떻게 받아들여 새로운 방식으로 이야기를 전할지 찾는 것이다.”"
+                "x": "새 Model Context Protocol 서버인 SyMCP는 SynthEyes를 Claude, ChatGPT 같은 AI 도구와 연결한다. 장면 분석부터 Python이나 Sizzle 스크립트 생성·실행까지 자연어 명령으로 처리한다. SyPy3는 이제 지속형 환경을 유지한다."
               },
               {
                 "t": "p",
-                "x": "생성 기술이 일자리를 대체할 수 있다는 배우·스태프의 우려도 인정했다. “우리는 그런 데 관심이 없다… 100년 넘는 할리우드 스토리텔링의 역사처럼, 우리는 예술 형식을 발전시킬 수 있는 창작 도구에 관심이 있다. 그걸 알아내면 그때는 쓸지도 모른다. 아직은 알아내지 못했다.”"
+                "x": "COLMAP 익스포터는 “트래킹 솔브를 학습용 데이터셋으로 바로 넘겨” LichtFeld Studio, Nerfstudio, Postshot 같은 도구에서 쓸 수 있게 한다. Geometry Constraints, Flame·Fusion·Nuke용 OFX 렌즈 왜곡 플러그인, 카메라 센서 데이터베이스, 새로 디자인한 뷰포트 기즈모도 들어갔다."
               },
               {
                 "t": "p",
-                "x": "2023년 Disney+ 시리즈 “Secret Invasion”은 생성형 AI(generative-AI)로 만든 오프닝 크레디트 때문에 비판을 받았다. 디즈니의 “Accelerator” 프로그램은 지난달 AI 스타트업 여러 곳을 소개했고, Disney Jr. 시리즈 “Ozzy Fox”는 애니메이션 제작에 AI 도구를 쓴다."
+                "x": "SynthEyes 2027.0은 Windows 10+, RHEL 8+ Linux, macOS 12.7.6+에서 돌아간다. 영구 라이선스는 $655, 구독은 월 $62 또는 연 $325다. 가격은 2027년 1월 1일부터 올라 영구 라이선스가 $895가 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "マーベル、AI演技は否定\nツールには余地残す",
-          "body": "ファイギ氏は、Marvel作品に生成AIは使っておらず、AI演技や脚本も望まないと語った。",
-          "mini_headline": "ファイギ「MarvelにAI俳優なし」",
+          "headline": "SynthEyes 2027\nMLで頭部追跡、MCP対応",
+          "body": "Boris FXのマッチムーブツールがMLで頭部を追跡し、MCP経由でAIから操作できる。",
+          "mini_headline": "SynthEyes 2027がML追跡を追加",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-                "cap": "Getty Images for CinemaCon"
+                "t": "video",
+                "yt": "KkgBv2P84CU"
               },
               {
                 "t": "p",
-                "x": "Marvel Studios社長のケヴィン・ファイギは月曜日に公開されたインタビューで、同スタジオはこれまでどの作品にもAIを使っていないが、映画という「芸術形式を前進させうる創作ツール」には全般的に関心があると語った。"
+                "x": "Boris FXは3DトラッキングソフトSynthEyesの最新版、SynthEyes 2027をリリースした。新たなAI-basedヘッドトラッキングシステム、外部のAIツールからSynthEyesを操作するためのMCPサーバー、Gaussian Splattingソフトと連携するCOLMAPエクスポーターが加わった。"
               },
               {
                 "t": "p",
-                "x": "ファイギは、12月18日公開の『Avengers: Doomsday』のプレスツアーでソウルを訪れた際、韓国のYTNに対し、スタジオはAI-generated（AI生成）の脚本や演技には関心がないと述べた。"
+                "x": "Head Track MLはシーン内の人の頭部をすべて自動で識別し、頭部ごとにオブジェクトトラックと完全にアニメーションするメッシュを生成する。全体の動きに加え、表情や発話による変形も捉える。"
               },
               {
                 "t": "p",
-                "x": "「映画産業の歴史は、最先端技術の歴史そのものだと思う」と彼は語った。「新しい技術が登場するたびに、映画業界の仕事は、そのツールをどう取り入れて新しいやり方で物語を伝えるかということだ」"
+                "x": "新しいModel Context ProtocolサーバーのSyMCPは、SynthEyesをClaudeやChatGPTなどのAIツールとつなぐ。ユーザーはシーン解析からPythonやSizzleスクリプトの生成・実行まで、自然言語のコマンドで操作できる。SyPy3は永続的な環境を保持するようになった。"
               },
               {
                 "t": "p",
-                "x": "生成技術が仕事を奪うのではないかという俳優やスタッフの懸念を認めつつ、彼はこう述べた。「我々はそれには関心がない…100年以上にわたるハリウッドのストーリーテリングの歴史と同じく、我々は芸術形式を前進させうる創作ツールに関心がある。それを見極められたら、使うかもしれない。まだ見極められていない」"
+                "x": "COLMAPエクスポーターは「トラッキングしたソルブを学習用データセットへ直接送り込む」もので、LichtFeld Studio、Nerfstudio、Postshotなどのツールで使える。ほかにGeometry Constraints、Flame・Fusion・Nuke向けのOFXレンズ歪みプラグイン、カメラセンサーデータベース、刷新されたビューポートギズモが加わった。"
               },
               {
                 "t": "p",
-                "x": "2023年のDisney+シリーズ『Secret Invasion』は、生成AI（generative-AI）によるオープニングクレジットで批判を浴びた。ディズニーの「Accelerator」プログラムは先月、複数のAIスタートアップを紹介し、Disney Jr.のシリーズ『Ozzy Fox』はアニメーション制作工程にAIツールを使っている。"
+                "x": "SynthEyes 2027.0はWindows 10+、RHEL 8+ Linux、macOS 12.7.6+で動作する。永続ライセンスは$655、サブスクリプションは月$62または年$325である。2027年1月1日に値上げされ、永続ライセンスは$895になる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "漫威拒绝AI表演\n但为工具留余地",
-          "body": "凯文·费奇表示，漫威电影从未使用生成式AI，也不想要AI表演或剧本。",
-          "mini_headline": "费奇：漫威不用AI演员",
+          "headline": "SynthEyes 2027\n加入ML头部追踪与MCP",
+          "body": "Boris FX的匹配移动工具用ML追踪画面中每个头部，并可经MCP由AI助手操控。",
+          "mini_headline": "SynthEyes 2027新增ML追踪",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-                "cap": "Getty Images for CinemaCon"
+                "t": "video",
+                "yt": "KkgBv2P84CU"
               },
               {
                 "t": "p",
-                "x": "Marvel Studios总裁凯文·费奇在周一发布的采访中表示，该工作室的电影从未使用过AI，但总体上对能够“推动电影这一艺术形式发展的创作工具”感兴趣。"
+                "x": "Boris FX发布了3D追踪软件的最新版本SynthEyes 2027。此次更新新增AI-based头部追踪系统、可让第三方AI工具控制SynthEyes的MCP服务器，以及连接Gaussian Splatting软件的COLMAP导出器。"
               },
               {
                 "t": "p",
-                "x": "在《Avengers: Doomsday》12月18日首映前的宣传巡回首尔站期间，费奇对韩国YTN表示，工作室对AI-generated（AI生成）的剧本或表演没有兴趣。"
+                "x": "Head Track ML会自动识别场景中的每一个人头，并为每个头部分别生成物体追踪和完整动画网格，捕捉整体运动以及面部表情、说话等形变。"
               },
               {
                 "t": "p",
-                "x": "“我认为电影行业的历史就是尖端技术的历史，”他说。“每当新技术出现，电影行业的任务就是思考如何吸纳这些工具，用新的方式讲述故事。”"
+                "x": "新的Model Context Protocol服务器SyMCP将SynthEyes与Claude、ChatGPT等AI工具相连，用户可用自然语言指令进行控制，从分析场景到生成并运行Python或Sizzle脚本。SyPy3现在会保持持久化环境。"
               },
               {
                 "t": "p",
-                "x": "在承认演员和剧组人员担心生成技术可能取代他们的工作时，他说：“我们对此没有兴趣……就像好莱坞100多年的叙事历史一样，我们感兴趣的是能够推动艺术形式发展的创作工具。等我们弄明白了，也许会使用它。我们还没弄明白。”"
+                "x": "COLMAP导出器可“将追踪解算结果直接送入可用于训练的数据集”，供LichtFeld Studio、Nerfstudio和Postshot等工具使用。其他新增内容包括Geometry Constraints、适用于Flame、Fusion和Nuke的OFX镜头畸变插件、相机传感器数据库，以及重新设计的视口操纵器。"
               },
               {
                 "t": "p",
-                "x": "2023年的Disney+剧集《Secret Invasion》因使用生成式AI（generative-AI）制作片头字幕而受到批评。迪士尼的“Accelerator”项目上个月推介了多家AI初创公司，其Disney Jr.剧集《Ozzy Fox》在动画制作中使用了AI工具。"
+                "x": "SynthEyes 2027.0支持Windows 10+、RHEL 8+ Linux和macOS 12.7.6+。永久许可证售价$655；订阅为每月$62或每年$325。价格将于2027年1月1日上调，永久许可证将涨至$895。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Marvel veta la actuación con IA\npero deja sitio a herramientas",
-          "body": "Kevin Feige dijo que Marvel no ha usado IA generativa en sus películas y que no quiere actuaciones ni guiones de IA.",
-          "mini_headline": "Feige: nada de actores IA en Marvel",
+          "headline": "SynthEyes 2027 rastrea cabezas\ncon ML y se controla por MCP",
+          "body": "El software de matchmove de Boris FX rastrea cada cabeza con ML y se controla desde asistentes de AI vía MCP.",
+          "mini_headline": "SynthEyes 2027 suma tracking ML",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-                "cap": "Getty Images for CinemaCon"
+                "t": "video",
+                "yt": "KkgBv2P84CU"
               },
               {
                 "t": "p",
-                "x": "Kevin Feige, presidente de Marvel Studios, dijo en una entrevista publicada el lunes que el estudio no ha usado IA en ninguna de sus películas, pero que en general le interesan las “herramientas creativas que puedan hacer avanzar la forma artística” del cine."
+                "x": "Boris FX ha lanzado SynthEyes 2027, la última versión de su software de tracking 3D. La actualización añade un nuevo sistema de seguimiento de cabezas AI-based, un servidor MCP para controlar SynthEyes desde herramientas de AI de terceros y un exportador COLMAP para conectarlo con software de Gaussian Splatting."
               },
               {
                 "t": "p",
-                "x": "Feige dijo a la cadena surcoreana YTN, durante la escala en Seúl de la gira de prensa de “Avengers: Doomsday” antes de su estreno el 18 de diciembre, que al estudio no le interesan los guiones ni las actuaciones generados por IA (AI-generated)."
+                "x": "Head Track ML identifica automáticamente cada cabeza humana de una escena y genera para cada una un track de objeto y una malla totalmente animada, que capta el movimiento global y deformaciones como las expresiones faciales y el habla."
               },
               {
                 "t": "p",
-                "x": "“Creo que la historia del negocio del cine gira en torno a la tecnología de vanguardia”, dijo. “Cada vez que ha surgido una nueva tecnología, la tarea del cine ha sido ver cómo incorporar esas herramientas para contar historias de nuevas maneras”."
+                "x": "SyMCP, un nuevo servidor Model Context Protocol, conecta SynthEyes con herramientas de AI como Claude y ChatGPT, de modo que los usuarios pueden controlarlo con órdenes en lenguaje natural: desde analizar escenas hasta generar y ejecutar scripts de Python o Sizzle. SyPy3 ahora mantiene un entorno persistente."
               },
               {
                 "t": "p",
-                "x": "Al reconocer el temor de actores y equipos técnicos a que la tecnología generativa reemplace sus empleos, afirmó: “No tenemos ningún interés en eso… Como en los más de 100 años de historia narrativa de Hollywood, nos interesan las herramientas creativas que puedan hacer avanzar la forma artística. Cuando lo resolvamos, quizá la usemos. Todavía no lo hemos resuelto”."
+                "x": "El exportador COLMAP “lleva un solve de tracking directamente a un dataset listo para entrenar” para herramientas como LichtFeld Studio, Nerfstudio y Postshot. Otras novedades: Geometry Constraints, un plugin OFX de distorsión de lente para Flame, Fusion y Nuke, una base de datos de sensores de cámara y gizmos de viewport rediseñados."
               },
               {
                 "t": "p",
-                "x": "La serie de Disney+ de 2023 “Secret Invasion” recibió críticas por sus créditos iniciales hechos con IA generativa (generative-AI). El mes pasado, el programa “Accelerator” de Disney destacó a varias startups de IA, y su serie de Disney Jr. “Ozzy Fox” usa herramientas de IA en su proceso de animación."
+                "x": "SynthEyes 2027.0 funciona en Windows 10+, RHEL 8+ Linux y macOS 12.7.6+. Las licencias perpetuas cuestan $655; las suscripciones, $62 al mes o $325 al año. Los precios suben el 1 de enero de 2027, y la licencia perpetua pasará a $895."
               }
             ]
           }
@@ -625,141 +529,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "마블, AI 연기는 거부\n도구엔 여지 남겨",
-          "body": "파이기는 마블이 생성형 AI를 쓴 적 없고 AI 연기·각본도 원치 않는다고 했다.",
-          "mini_headline": "파이기, 마블에 AI 배우 없다",
+          "headline": "SynthEyes 2027\nML 헤드추적·MCP 탑재",
+          "body": "Boris FX 매치무브 툴이 ML로 머리를 추적하고 MCP로 AI와 연동된다.",
+          "mini_headline": "SynthEyes 2027, ML 추적 추가",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-                "cap": "Getty Images for CinemaCon"
+                "t": "video",
+                "yt": "KkgBv2P84CU"
               },
               {
                 "t": "p",
-                "x": "Marvel Studios 사장 케빈 파이기(Kevin Feige)는 월요일 공개된 인터뷰에서 스튜디오가 어떤 영화에도 AI를 쓰지 않았지만, 영화라는 “예술 형식을 발전시킬 수 있는 창작 도구”에는 대체로 관심이 있다고 말했다."
+                "x": "Boris FX가 3D 트래킹 소프트웨어의 최신 버전 SynthEyes 2027을 출시했다. 이번 업데이트에는 새로운 AI-based 헤드 트래킹 시스템, 외부 AI 도구에서 SynthEyes를 제어하는 MCP 서버, Gaussian Splatting 소프트웨어와 연결하는 COLMAP 익스포터가 추가됐다."
               },
               {
                 "t": "p",
-                "x": "파이기는 12월 18일 개봉을 앞둔 “Avengers: Doomsday” 홍보 투어의 서울 일정 중 한국 YTN에, 스튜디오는 AI-generated(AI 생성) 각본이나 연기에 관심이 없다고 밝혔다."
+                "x": "Head Track ML은 장면 속 모든 사람 머리를 자동으로 식별해 머리마다 오브젝트 트랙과 완전히 애니메이션된 메시를 생성하고, 전체 움직임은 물론 표정과 말할 때 생기는 변형까지 잡아낸다."
               },
               {
                 "t": "p",
-                "x": "“영화 산업의 역사는 결국 최첨단 기술의 역사라고 생각한다”고 그는 말했다. “새로운 기술이 나올 때마다 영화 산업이 할 일은 그 도구를 어떻게 받아들여 새로운 방식으로 이야기를 전할지 찾는 것이다.”"
+                "x": "새 Model Context Protocol 서버인 SyMCP는 SynthEyes를 Claude, ChatGPT 같은 AI 도구와 연결한다. 사용자는 장면 분석부터 Python이나 Sizzle 스크립트 생성·실행까지 자연어 명령으로 제어할 수 있다. SyPy3는 이제 지속형 환경을 유지한다."
               },
               {
                 "t": "p",
-                "x": "생성 기술이 일자리를 대체할 수 있다는 배우와 스태프의 우려를 인정하며 그는 이렇게 말했다. “우리는 그런 데 관심이 없다… 100년 넘는 할리우드 스토리텔링의 역사처럼, 우리는 예술 형식을 발전시킬 수 있는 창작 도구에 관심이 있다. 그걸 알아내면 그때는 쓸지도 모른다. 아직은 알아내지 못했다.”"
+                "x": "COLMAP 익스포터는 “트래킹 솔브를 학습용 데이터셋으로 바로 넘겨” LichtFeld Studio, Nerfstudio, Postshot 같은 도구에서 쓸 수 있게 한다. 그 밖에 Geometry Constraints, Flame·Fusion·Nuke용 OFX 렌즈 왜곡 플러그인, 카메라 센서 데이터베이스, 새로 디자인한 뷰포트 기즈모가 추가됐다."
               },
               {
                 "t": "p",
-                "x": "2023년 Disney+ 시리즈 “Secret Invasion”은 생성형 AI(generative-AI)로 만든 오프닝 크레디트로 비판을 받았다. 디즈니의 “Accelerator” 프로그램은 지난달 여러 AI 스타트업을 소개했고, Disney Jr. 시리즈 “Ozzy Fox”는 애니메이션 제작 과정에 AI 도구를 쓴다."
+                "x": "SynthEyes 2027.0은 Windows 10+, RHEL 8+ Linux, macOS 12.7.6+에서 실행된다. 영구 라이선스는 $655, 구독은 월 $62 또는 연 $325다. 2027년 1월 1일부터 가격이 오르며, 영구 라이선스는 $895가 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "マーベル、AI演技は否定\nツールには余地残す",
-          "body": "ファイギ氏は、Marvel作品に生成AIは使っておらず、AI演技や脚本も望まないと語った。",
-          "mini_headline": "ファイギ「MarvelにAI俳優なし」",
+          "headline": "SynthEyes 2027\nMLで頭部追跡、MCP対応",
+          "body": "Boris FXのマッチムーブツールがMLで頭部を追跡し、MCP経由でAIから操作できる。",
+          "mini_headline": "SynthEyes 2027がML追跡を追加",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-                "cap": "Getty Images for CinemaCon"
+                "t": "video",
+                "yt": "KkgBv2P84CU"
               },
               {
                 "t": "p",
-                "x": "Marvel Studios社長のケヴィン・ファイギは月曜日に公開されたインタビューで、同スタジオはこれまでどの作品にもAIを使っていないが、映画という「芸術形式を前進させうる創作ツール」には全般的に関心があると語った。"
+                "x": "Boris FXは3DトラッキングソフトSynthEyesの最新版、SynthEyes 2027をリリースした。新たなAI-basedヘッドトラッキングシステム、外部のAIツールからSynthEyesを操作するためのMCPサーバー、Gaussian Splattingソフトと連携するCOLMAPエクスポーターが加わった。"
               },
               {
                 "t": "p",
-                "x": "ファイギは、12月18日公開の『Avengers: Doomsday』のプレスツアーでソウルを訪れた際、韓国のYTNに対し、スタジオはAI-generated（AI生成）の脚本や演技には関心がないと述べた。"
+                "x": "Head Track MLはシーン内の人の頭部をすべて自動で識別し、頭部ごとにオブジェクトトラックと完全にアニメーションするメッシュを生成する。全体の動きに加え、表情や発話による変形も捉える。"
               },
               {
                 "t": "p",
-                "x": "「映画産業の歴史は、最先端技術の歴史そのものだと思う」と彼は語った。「新しい技術が登場するたびに、映画業界の仕事は、そのツールをどう取り入れて新しいやり方で物語を伝えるかということだ」"
+                "x": "新しいModel Context ProtocolサーバーのSyMCPは、SynthEyesをClaudeやChatGPTなどのAIツールとつなぐ。ユーザーはシーン解析からPythonやSizzleスクリプトの生成・実行まで、自然言語のコマンドで操作できる。SyPy3は永続的な環境を保持するようになった。"
               },
               {
                 "t": "p",
-                "x": "生成技術が仕事を奪うのではないかという俳優やスタッフの懸念を認めつつ、彼はこう述べた。「我々はそれには関心がない…100年以上にわたるハリウッドのストーリーテリングの歴史と同じく、我々は芸術形式を前進させうる創作ツールに関心がある。それを見極められたら、使うかもしれない。まだ見極められていない」"
+                "x": "COLMAPエクスポーターは「トラッキングしたソルブを学習用データセットへ直接送り込む」もので、LichtFeld Studio、Nerfstudio、Postshotなどのツールで使える。ほかにGeometry Constraints、Flame・Fusion・Nuke向けのOFXレンズ歪みプラグイン、カメラセンサーデータベース、刷新されたビューポートギズモが加わった。"
               },
               {
                 "t": "p",
-                "x": "2023年のDisney+シリーズ『Secret Invasion』は、生成AI（generative-AI）によるオープニングクレジットで批判を浴びた。ディズニーの「Accelerator」プログラムは先月、複数のAIスタートアップを紹介し、Disney Jr.のシリーズ『Ozzy Fox』はアニメーション制作工程にAIツールを使っている。"
+                "x": "SynthEyes 2027.0はWindows 10+、RHEL 8+ Linux、macOS 12.7.6+で動作する。永続ライセンスは$655、サブスクリプションは月$62または年$325である。2027年1月1日に値上げされ、永続ライセンスは$895になる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "漫威拒绝AI表演\n但为工具留余地",
-          "body": "凯文·费奇表示，漫威电影从未使用生成式AI，也不想要AI表演或剧本。",
-          "mini_headline": "费奇：漫威不用AI演员",
+          "headline": "SynthEyes 2027\n加入ML头部追踪与MCP",
+          "body": "Boris FX的匹配移动工具用ML追踪画面中每个头部，并可经MCP由AI助手操控。",
+          "mini_headline": "SynthEyes 2027新增ML追踪",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-                "cap": "Getty Images for CinemaCon"
+                "t": "video",
+                "yt": "KkgBv2P84CU"
               },
               {
                 "t": "p",
-                "x": "Marvel Studios总裁凯文·费奇在周一发布的采访中表示，该工作室的电影从未使用过AI，但总体上对能够“推动电影这一艺术形式发展的创作工具”感兴趣。"
+                "x": "Boris FX发布了3D追踪软件的最新版本SynthEyes 2027。此次更新新增AI-based头部追踪系统、可让第三方AI工具控制SynthEyes的MCP服务器，以及连接Gaussian Splatting软件的COLMAP导出器。"
               },
               {
                 "t": "p",
-                "x": "在《Avengers: Doomsday》12月18日首映前的宣传巡回首尔站期间，费奇对韩国YTN表示，工作室对AI-generated（AI生成）的剧本或表演没有兴趣。"
+                "x": "Head Track ML会自动识别场景中的每一个人头，并为每个头部分别生成物体追踪和完整动画网格，捕捉整体运动以及面部表情、说话等形变。"
               },
               {
                 "t": "p",
-                "x": "“我认为电影行业的历史就是尖端技术的历史，”他说。“每当新技术出现，电影行业的任务就是思考如何吸纳这些工具，用新的方式讲述故事。”"
+                "x": "新的Model Context Protocol服务器SyMCP将SynthEyes与Claude、ChatGPT等AI工具相连，用户可用自然语言指令进行控制，从分析场景到生成并运行Python或Sizzle脚本。SyPy3现在会保持持久化环境。"
               },
               {
                 "t": "p",
-                "x": "在承认演员和剧组人员担心生成技术可能取代他们的工作时，他说：“我们对此没有兴趣……就像好莱坞100多年的叙事历史一样，我们感兴趣的是能够推动艺术形式发展的创作工具。等我们弄明白了，也许会使用它。我们还没弄明白。”"
+                "x": "COLMAP导出器可“将追踪解算结果直接送入可用于训练的数据集”，供LichtFeld Studio、Nerfstudio和Postshot等工具使用。其他新增内容包括Geometry Constraints、适用于Flame、Fusion和Nuke的OFX镜头畸变插件、相机传感器数据库，以及重新设计的视口操纵器。"
               },
               {
                 "t": "p",
-                "x": "2023年的Disney+剧集《Secret Invasion》因使用生成式AI（generative-AI）制作片头字幕而受到批评。迪士尼的“Accelerator”项目上个月推介了多家AI初创公司，其Disney Jr.剧集《Ozzy Fox》在动画制作中使用了AI工具。"
+                "x": "SynthEyes 2027.0支持Windows 10+、RHEL 8+ Linux和macOS 12.7.6+。永久许可证售价$655；订阅为每月$62或每年$325。价格将于2027年1月1日上调，永久许可证将涨至$895。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Marvel veta la actuación con IA\npero deja sitio a herramientas",
-          "body": "Kevin Feige dijo que Marvel no ha usado IA generativa en sus películas y que no quiere actuaciones ni guiones de IA.",
-          "mini_headline": "Feige: nada de actores IA en Marvel",
+          "headline": "SynthEyes 2027 rastrea cabezas\ncon ML y se controla por MCP",
+          "body": "El software de matchmove de Boris FX rastrea cada cabeza con ML y se controla desde asistentes de AI vía MCP.",
+          "mini_headline": "SynthEyes 2027 suma tracking ML",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=667&crop=1",
-                "cap": "Getty Images for CinemaCon"
+                "t": "video",
+                "yt": "KkgBv2P84CU"
               },
               {
                 "t": "p",
-                "x": "Kevin Feige, presidente de Marvel Studios, dijo en una entrevista publicada el lunes que el estudio no ha usado IA en ninguna de sus películas, pero que en general le interesan las “herramientas creativas que puedan hacer avanzar la forma artística” del cine."
+                "x": "Boris FX ha lanzado SynthEyes 2027, la última versión de su software de tracking 3D. La actualización añade un nuevo sistema de seguimiento de cabezas AI-based, un servidor MCP para controlar SynthEyes desde herramientas de AI de terceros y un exportador COLMAP para conectarlo con software de Gaussian Splatting."
               },
               {
                 "t": "p",
-                "x": "Feige dijo a la cadena surcoreana YTN, durante la escala en Seúl de la gira de prensa de “Avengers: Doomsday” antes de su estreno el 18 de diciembre, que al estudio no le interesan los guiones ni las actuaciones generados por IA (AI-generated)."
+                "x": "Head Track ML identifica automáticamente cada cabeza humana de una escena y genera para cada una un track de objeto y una malla totalmente animada, que capta el movimiento global y deformaciones como las expresiones faciales y el habla."
               },
               {
                 "t": "p",
-                "x": "“Creo que la historia del negocio del cine gira en torno a la tecnología de vanguardia”, dijo. “Cada vez que ha surgido una nueva tecnología, la tarea del cine ha sido ver cómo incorporar esas herramientas para contar historias de nuevas maneras”."
+                "x": "SyMCP, un nuevo servidor Model Context Protocol, conecta SynthEyes con herramientas de AI como Claude y ChatGPT, de modo que los usuarios pueden controlarlo con órdenes en lenguaje natural: desde analizar escenas hasta generar y ejecutar scripts de Python o Sizzle. SyPy3 ahora mantiene un entorno persistente."
               },
               {
                 "t": "p",
-                "x": "Al reconocer el temor de actores y equipos técnicos a que la tecnología generativa reemplace sus empleos, afirmó: “No tenemos ningún interés en eso… Como en los más de 100 años de historia narrativa de Hollywood, nos interesan las herramientas creativas que puedan hacer avanzar la forma artística. Cuando lo resolvamos, quizá la usemos. Todavía no lo hemos resuelto”."
+                "x": "El exportador COLMAP “lleva un solve de tracking directamente a un dataset listo para entrenar” para herramientas como LichtFeld Studio, Nerfstudio y Postshot. Otras novedades: Geometry Constraints, un plugin OFX de distorsión de lente para Flame, Fusion y Nuke, una base de datos de sensores de cámara y gizmos de viewport rediseñados."
               },
               {
                 "t": "p",
-                "x": "La serie de Disney+ de 2023 “Secret Invasion” recibió críticas por sus créditos iniciales hechos con IA generativa (generative-AI). El mes pasado, el programa “Accelerator” de Disney destacó a varias startups de IA, y su serie de Disney Jr. “Ozzy Fox” usa herramientas de IA en su proceso de animación."
+                "x": "SynthEyes 2027.0 funciona en Windows 10+, RHEL 8+ Linux y macOS 12.7.6+. Las licencias perpetuas cuestan $655; las suscripciones, $62 al mes o $325 al año. Los precios suben el 1 de enero de 2027, y la licencia perpetua pasará a $895."
               }
             ]
           }
@@ -767,15 +667,15 @@
       }
     },
     {
-      "id": "kling-danjia-fengyun-film",
+      "id": "vidu-s3-realtime-video",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Kling 장편 애니메이션\n효과 작업 일주일 내로",
-      "body": "Kling AI가 베이징에서 공개한 장편 애니는 효과 작업을 일주일 안에 끝냈다.",
-      "mini_headline": "Kling 영화, 효과 작업 단축",
+      "headline": "오프라인 Vidu S3\n라이선스는 US 제외",
+      "body": "Vidu S3 아바타·편집 모델은 오프라인으로 돌지만 US 사용엔 허가가 필요하다.",
+      "mini_headline": "Vidu S3 오프라인 구동",
       "tool": "Movies",
-      "source": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/08/chinas-kling-ai-cuts-animation-effects-work-to-under-a-week",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -783,179 +683,101 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-            "cap": "12월 4일 베이징 시사회에 참석한 Kling AI의 Cai Lexin과 “Danjia Fengyun” 감독들. 사진 제공: Kling AI"
+            "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
           },
           {
             "t": "p",
-            "x": "Kling AI는 12월 7일, 자사가 독점 전략 기술 파트너로 참여한 장편 애니메이션 “Danjia Fengyun”의 시사회를 12월 4일 열었다고 밝혔다. 청나라 말기 중국 남부 해안에서 배 위에 살던 사람들의 이야기다."
-          },
-          {
-            "t": "p",
-            "x": "제작 기간은 19개월로, 각본 개발에 6개월, 영상 제작에 13개월이 들었다. 제작진은 2,300장이 넘는 스토리보드 프레임으로 10만 개가 넘는 영상 컷을 생성했다. 일관성을 지키려고 캐릭터 22명, 주요 배경 19곳, 선박 18척은 3D 모델로 만들었다."
-          },
-          {
-            "t": "p",
-            "x": "기존 애니메이션이라면 일반 특수효과 장면에 4~6주, 복잡한 장면엔 몇 달이 걸린다. 이번에는 용선 경주와 수중 장면을 비롯한 효과·캐릭터 연기 장면의 이미지와 영상을 일주일 안에 다 만들었다."
-          },
-          {
-            "t": "p",
-            "x": "공동 감독 차오한(Cao Han)은 “예전에는 장면 하나를 만드는 데 며칠이 걸렸지만, 이제는 AI로 여러 버전을 한 번에 생성해 연기 효과가 가장 좋은 것을 고를 수 있다”고 말했다. Kling AI는 AI 영화 제작용 기술 매뉴얼도 정리했다."
+            "x": "Vidu가 지역·매출 제한을 둔 채 S3 아바타·영상 편집 코드와 가중치를 공개했다. 개발자는 아바타·편집 모델을 자기 하드웨어에서 오프라인으로 돌릴 수 있다. 다만 라이선스상 서면 허가가 없으면 US와 다른 시장은 제외된다. 오프라인 생성용으로 제안된 vLLM-Omni 통합은 아직 검토 단계이고 병합되지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Kling's animated feature cuts\neffects work to under a week",
-          "body": "Kling AI premiered the animated feature Danjia Fengyun in Beijing, cutting weeks of effects work to under a week.",
-          "mini_headline": "Kling film speeds up effects",
+          "headline": "Vidu S3 runs video offline\nbut its license skips the US",
+          "body": "Vidu's S3 avatar and video-editing models run offline on local hardware, but the license bars US use without permission.",
+          "mini_headline": "Vidu S3 runs video offline",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-                "cap": "Kling AI's Cai Lexin and the directors of \"Danjia Fengyun\" at the Beijing premiere on Dec. 4. Photo courtesy of Kling AI"
+                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
               },
               {
                 "t": "p",
-                "x": "Kling AI said on Dec. 7 that it held a premiere on Dec. 4 for \"Danjia Fengyun,\" a feature-length animated film for which it served as the exclusive strategic technology partner. The film depicts boat-dwelling residents along China's southern coast in the late Qing dynasty."
-              },
-              {
-                "t": "p",
-                "x": "Production took 19 months, including six months of script development and 13 months of video production. The team generated more than 100,000 video cuts from more than 2,300 storyboard frames and built 3D models of 22 characters, 19 major backgrounds and 18 vessels for consistency."
-              },
-              {
-                "t": "p",
-                "x": "Conventional animation needs four to six weeks for a typical special-effects scene and several months for complex ones, but here image and video generation for effects and character performance scenes was completed within a week, including a dragon boat race and underwater scenes."
-              },
-              {
-                "t": "p",
-                "x": "Co-director Cao Han said: \"In the past it took several days to produce a single scene, but now we can generate multiple versions at once with AI and choose the one with the best performance effect.\" Kling AI has also compiled a technical manual for AI film production."
+                "x": "Vidu released S3 avatar and video-editing code and weights with geographic and revenue limits. Developers can run the avatar and editing models offline on their own hardware, but the license excludes the US and other markets without written permission. The proposed vLLM-Omni integration is for offline generation and is still under review; it has not been merged."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Kling 장편 애니메이션\n효과 작업 일주일 내로",
-          "body": "Kling AI가 베이징에서 공개한 장편 애니는 효과 작업을 일주일 안에 끝냈다.",
-          "mini_headline": "Kling 영화, 효과 작업 단축",
+          "headline": "오프라인 Vidu S3\n라이선스는 US 제외",
+          "body": "Vidu S3 아바타·편집 모델은 오프라인으로 돌지만 US 사용엔 허가가 필요하다.",
+          "mini_headline": "Vidu S3 오프라인 구동",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-                "cap": "12월 4일 베이징 시사회에 참석한 Kling AI의 Cai Lexin과 “Danjia Fengyun” 감독들. 사진 제공: Kling AI"
+                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
               },
               {
                 "t": "p",
-                "x": "Kling AI는 12월 7일, 자사가 독점 전략 기술 파트너로 참여한 장편 애니메이션 “Danjia Fengyun”의 시사회를 12월 4일 열었다고 밝혔다. 청나라 말기 중국 남부 해안에서 배 위에 살던 사람들의 이야기다."
-              },
-              {
-                "t": "p",
-                "x": "제작 기간은 19개월로, 각본 개발에 6개월, 영상 제작에 13개월이 들었다. 제작진은 2,300장이 넘는 스토리보드 프레임으로 10만 개가 넘는 영상 컷을 생성했다. 일관성을 지키려고 캐릭터 22명, 주요 배경 19곳, 선박 18척은 3D 모델로 만들었다."
-              },
-              {
-                "t": "p",
-                "x": "기존 애니메이션이라면 일반 특수효과 장면에 4~6주, 복잡한 장면엔 몇 달이 걸린다. 이번에는 용선 경주와 수중 장면을 비롯한 효과·캐릭터 연기 장면의 이미지와 영상을 일주일 안에 다 만들었다."
-              },
-              {
-                "t": "p",
-                "x": "공동 감독 차오한(Cao Han)은 “예전에는 장면 하나를 만드는 데 며칠이 걸렸지만, 이제는 AI로 여러 버전을 한 번에 생성해 연기 효과가 가장 좋은 것을 고를 수 있다”고 말했다. Kling AI는 AI 영화 제작용 기술 매뉴얼도 정리했다."
+                "x": "Vidu가 지역·매출 제한을 둔 채 S3 아바타·영상 편집 코드와 가중치를 공개했다. 개발자는 아바타·편집 모델을 자기 하드웨어에서 오프라인으로 돌릴 수 있다. 다만 라이선스상 서면 허가가 없으면 US와 다른 시장은 제외된다. 오프라인 생성용으로 제안된 vLLM-Omni 통합은 아직 검토 단계이고 병합되지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Klingの長編アニメ\n効果作業を1週間未満に",
-          "body": "Kling AIが北京で長編アニメを初公開し、数週間かかる効果作業を1週間未満に縮めた。",
-          "mini_headline": "Klingの映画、効果作業を高速化",
+          "headline": "Vidu S3はローカル実行\nライセンスはUS除外",
+          "body": "Vidu S3のアバター・映像編集モデルはオフラインで動くが、USでの利用には許可が要る。",
+          "mini_headline": "Vidu S3はオフラインで動く",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-                "cap": "12月4日の北京プレミアに出席したKling AIのCai Lexinと『Danjia Fengyun』の監督たち。写真提供：Kling AI"
+                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
               },
               {
                 "t": "p",
-                "x": "Kling AIは12月7日、独占戦略技術パートナーとして参加した長編アニメーション映画『Danjia Fengyun』のプレミアを12月4日に開催したと発表した。作品は清朝末期の中国南部沿岸で船上生活を送る人々を描く。"
-              },
-              {
-                "t": "p",
-                "x": "制作期間は脚本開発の6か月と映像制作の13か月を含む19か月に及んだ。チームは2,300枚以上の絵コンテから10万以上の映像カットを生成し、一貫性を保つためにキャラクター22体、主要背景19か所、船舶18隻の3Dモデルを構築した。"
-              },
-              {
-                "t": "p",
-                "x": "従来のアニメーションでは、一般的な特殊効果シーンに4〜6週間、複雑なシーンには数か月を要するが、今回はドラゴンボートレースや水中シーンを含む、効果とキャラクター演技シーンの画像・映像生成を1週間以内に終えた。"
-              },
-              {
-                "t": "p",
-                "x": "共同監督のCao Hanは「以前は一つのシーンを作るのに数日かかったが、今はAIで複数のバージョンを一度に生成し、演技の効果が最も良いものを選べる」と語った。Kling AIはAI映画制作のための技術マニュアルもまとめている。"
+                "x": "Viduが地域と収益の制限付きで、S3のアバター・映像編集のコードと重みを公開した。開発者はアバターと編集のモデルを自前のハードウェアでオフライン実行できるが、ライセンスは書面の許可がない限りUSなどの市場を除外する。提案中のvLLM-Omni統合はオフライン生成向けで、まだレビュー段階にあり、マージされていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Kling动画长片\n特效制作缩至一周内",
-          "body": "Kling AI在北京首映动画长片，将数周的特效工作缩短到一周以内。",
-          "mini_headline": "Kling影片加速特效制作",
+          "headline": "Vidu S3可离线运行\n但许可证排除US",
+          "body": "Vidu S3数字人与视频编辑模型可在本地离线运行，但未经许可不得在US使用。",
+          "mini_headline": "Vidu S3可离线运行",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-                "cap": "12月4日北京首映礼上，Kling AI的Cai Lexin与《Danjia Fengyun》的导演们。图片由Kling AI提供"
+                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
               },
               {
                 "t": "p",
-                "x": "Kling AI于12月7日表示，已于12月4日为动画长片《Danjia Fengyun》举行首映礼，Kling AI是该片的独家战略技术合作伙伴。影片讲述清末中国南方沿海水上居民的故事。"
-              },
-              {
-                "t": "p",
-                "x": "该片制作历时19个月，其中剧本开发6个月、影像制作13个月。团队基于2,300多帧分镜生成了10万多个视频镜头，并为保持一致性构建了22个角色、19个主要场景和18艘船只的3D模型。"
-              },
-              {
-                "t": "p",
-                "x": "传统动画制作一个普通特效场景需要4到6周，复杂场景则需数月，而这次包括龙舟竞赛和水下场景在内的特效及角色表演场景的图像和视频生成在一周内完成。"
-              },
-              {
-                "t": "p",
-                "x": "联合导演Cao Han表示：“过去制作一个场景需要好几天，现在可以用AI一次生成多个版本，再挑选表演效果最好的一个。”Kling AI还编写了一本AI电影制作技术手册。"
+                "x": "Vidu发布了S3数字人和视频编辑的代码与权重，但附带地域和收入限制。开发者可在自己的硬件上离线运行数字人和编辑模型，但未经书面许可，许可证不适用于US及其他市场。拟议中的vLLM-Omni集成面向离线生成，仍在审核中，尚未合并。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Kling acelera su filme animado:\nefectos en menos de una semana",
-          "body": "Kling AI estrenó en Pekín el largometraje animado Danjia Fengyun y redujo semanas de efectos a menos de una semana.",
-          "mini_headline": "La película de Kling acelera los efectos",
+          "headline": "Vidu S3 funciona sin conexión,\npero su licencia excluye a US",
+          "body": "Los modelos S3 de Vidu funcionan sin conexión en hardware local, pero la licencia veta su uso en US sin permiso.",
+          "mini_headline": "Vidu S3 funciona sin conexión",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-                "cap": "Cai Lexin, de Kling AI, y los directores de “Danjia Fengyun” en el estreno de Pekín el 4 de diciembre. Foto cortesía de Kling AI"
+                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
               },
               {
                 "t": "p",
-                "x": "Kling AI informó el 7 de diciembre que el 4 de diciembre celebró el estreno de “Danjia Fengyun”, un largometraje de animación del que fue socio tecnológico estratégico exclusivo. La película retrata a los habitantes que vivían en barcos en la costa sur de China a finales de la dinastía Qing."
-              },
-              {
-                "t": "p",
-                "x": "La producción llevó 19 meses, incluidos seis meses de desarrollo del guion y 13 meses de producción de video. El equipo generó más de 100.000 cortes de video a partir de más de 2.300 fotogramas de storyboard y creó modelos 3D de 22 personajes, 19 fondos principales y 18 embarcaciones para mantener la coherencia."
-              },
-              {
-                "t": "p",
-                "x": "La animación convencional necesita de cuatro a seis semanas para una escena típica de efectos especiales y varios meses para las complejas, pero aquí la generación de imágenes y video para escenas de efectos y de actuación de personajes se completó en una semana, incluidas una regata de barcos dragón y escenas submarinas."
-              },
-              {
-                "t": "p",
-                "x": "El codirector Cao Han dijo: “Antes se tardaban varios días en producir una sola escena, pero ahora podemos generar varias versiones a la vez con IA y elegir la que tenga el mejor efecto interpretativo”. Kling AI también ha elaborado un manual técnico para la producción cinematográfica con IA."
+                "x": "Vidu publicó el código y los pesos de S3 para avatares y edición de video con límites geográficos y de ingresos. Los desarrolladores pueden ejecutar los modelos de avatar y edición sin conexión en su propio hardware, pero la licencia excluye a US y otros mercados sin permiso por escrito. La integración propuesta con vLLM-Omni es para generación sin conexión y sigue en revisión; no se ha fusionado."
               }
             ]
           }
@@ -963,125 +785,73 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Kling 장편 애니메이션\n효과 작업 일주일 내로",
-          "body": "Kling AI가 베이징에서 공개한 장편 애니는 효과 작업을 일주일 안에 끝냈다.",
-          "mini_headline": "Kling 영화, 효과 작업 단축",
+          "headline": "오프라인 Vidu S3\n라이선스는 US 제외",
+          "body": "Vidu S3 아바타·편집 모델은 오프라인으로 돌지만 US 사용엔 허가가 필요하다.",
+          "mini_headline": "Vidu S3 오프라인 구동",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-                "cap": "12월 4일 베이징 시사회에 참석한 Kling AI의 Cai Lexin과 “Danjia Fengyun” 감독들. 사진 제공: Kling AI"
+                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
               },
               {
                 "t": "p",
-                "x": "Kling AI는 12월 7일, 자사가 독점 전략 기술 파트너로 참여한 장편 애니메이션 영화 “Danjia Fengyun”의 시사회를 12월 4일 열었다고 밝혔다. 영화는 청나라 말기 중국 남부 해안에서 배 위에서 생활하던 사람들을 그린다."
-              },
-              {
-                "t": "p",
-                "x": "제작에는 각본 개발 6개월과 영상 제작 13개월을 포함해 19개월이 걸렸다. 제작진은 2,300장이 넘는 스토리보드 프레임에서 10만 개가 넘는 영상 컷을 생성했고, 일관성을 위해 캐릭터 22명, 주요 배경 19곳, 선박 18척의 3D 모델을 만들었다."
-              },
-              {
-                "t": "p",
-                "x": "기존 애니메이션은 일반적인 특수효과 장면에 4~6주, 복잡한 장면에는 몇 달이 필요하지만, 이번에는 용선 경주와 수중 장면을 포함한 효과·캐릭터 연기 장면의 이미지와 영상 생성을 일주일 안에 마쳤다."
-              },
-              {
-                "t": "p",
-                "x": "공동 감독 차오한(Cao Han)은 “예전에는 장면 하나를 만드는 데 며칠이 걸렸지만, 이제는 AI로 여러 버전을 한 번에 생성해 연기 효과가 가장 좋은 것을 고를 수 있다”고 말했다. Kling AI는 AI 영화 제작을 위한 기술 매뉴얼도 정리했다."
+                "x": "Vidu가 지역·매출 제한을 둔 채 S3 아바타·영상 편집 코드와 가중치를 공개했다. 개발자는 아바타·편집 모델을 자기 하드웨어에서 오프라인으로 돌릴 수 있지만, 라이선스는 서면 허가 없이는 US와 다른 시장을 제외한다. 제안된 vLLM-Omni 통합은 오프라인 생성용으로 아직 검토 중이며, 병합되지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Klingの長編アニメ\n効果作業を1週間未満に",
-          "body": "Kling AIが北京で長編アニメを初公開し、数週間かかる効果作業を1週間未満に縮めた。",
-          "mini_headline": "Klingの映画、効果作業を高速化",
+          "headline": "Vidu S3はローカル実行\nライセンスはUS除外",
+          "body": "Vidu S3のアバター・映像編集モデルはオフラインで動くが、USでの利用には許可が要る。",
+          "mini_headline": "Vidu S3はオフラインで動く",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-                "cap": "12月4日の北京プレミアに出席したKling AIのCai Lexinと『Danjia Fengyun』の監督たち。写真提供：Kling AI"
+                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
               },
               {
                 "t": "p",
-                "x": "Kling AIは12月7日、独占戦略技術パートナーとして参加した長編アニメーション映画『Danjia Fengyun』のプレミアを12月4日に開催したと発表した。作品は清朝末期の中国南部沿岸で船上生活を送る人々を描く。"
-              },
-              {
-                "t": "p",
-                "x": "制作期間は脚本開発の6か月と映像制作の13か月を含む19か月に及んだ。チームは2,300枚以上の絵コンテから10万以上の映像カットを生成し、一貫性を保つためにキャラクター22体、主要背景19か所、船舶18隻の3Dモデルを構築した。"
-              },
-              {
-                "t": "p",
-                "x": "従来のアニメーションでは、一般的な特殊効果シーンに4〜6週間、複雑なシーンには数か月を要するが、今回はドラゴンボートレースや水中シーンを含む、効果とキャラクター演技シーンの画像・映像生成を1週間以内に終えた。"
-              },
-              {
-                "t": "p",
-                "x": "共同監督のCao Hanは「以前は一つのシーンを作るのに数日かかったが、今はAIで複数のバージョンを一度に生成し、演技の効果が最も良いものを選べる」と語った。Kling AIはAI映画制作のための技術マニュアルもまとめている。"
+                "x": "Viduが地域と収益の制限付きで、S3のアバター・映像編集のコードと重みを公開した。開発者はアバターと編集のモデルを自前のハードウェアでオフライン実行できるが、ライセンスは書面の許可がない限りUSなどの市場を除外する。提案中のvLLM-Omni統合はオフライン生成向けで、まだレビュー段階にあり、マージされていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Kling动画长片\n特效制作缩至一周内",
-          "body": "Kling AI在北京首映动画长片，将数周的特效工作缩短到一周以内。",
-          "mini_headline": "Kling影片加速特效制作",
+          "headline": "Vidu S3可离线运行\n但许可证排除US",
+          "body": "Vidu S3数字人与视频编辑模型可在本地离线运行，但未经许可不得在US使用。",
+          "mini_headline": "Vidu S3可离线运行",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-                "cap": "12月4日北京首映礼上，Kling AI的Cai Lexin与《Danjia Fengyun》的导演们。图片由Kling AI提供"
+                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
               },
               {
                 "t": "p",
-                "x": "Kling AI于12月7日表示，已于12月4日为动画长片《Danjia Fengyun》举行首映礼，Kling AI是该片的独家战略技术合作伙伴。影片讲述清末中国南方沿海水上居民的故事。"
-              },
-              {
-                "t": "p",
-                "x": "该片制作历时19个月，其中剧本开发6个月、影像制作13个月。团队基于2,300多帧分镜生成了10万多个视频镜头，并为保持一致性构建了22个角色、19个主要场景和18艘船只的3D模型。"
-              },
-              {
-                "t": "p",
-                "x": "传统动画制作一个普通特效场景需要4到6周，复杂场景则需数月，而这次包括龙舟竞赛和水下场景在内的特效及角色表演场景的图像和视频生成在一周内完成。"
-              },
-              {
-                "t": "p",
-                "x": "联合导演Cao Han表示：“过去制作一个场景需要好几天，现在可以用AI一次生成多个版本，再挑选表演效果最好的一个。”Kling AI还编写了一本AI电影制作技术手册。"
+                "x": "Vidu发布了S3数字人和视频编辑的代码与权重，但附带地域和收入限制。开发者可在自己的硬件上离线运行数字人和编辑模型，但未经书面许可，许可证不适用于US及其他市场。拟议中的vLLM-Omni集成面向离线生成，仍在审核中，尚未合并。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Kling acelera su filme animado:\nefectos en menos de una semana",
-          "body": "Kling AI estrenó en Pekín el largometraje animado Danjia Fengyun y redujo semanas de efectos a menos de una semana.",
-          "mini_headline": "La película de Kling acelera los efectos",
+          "headline": "Vidu S3 funciona sin conexión,\npero su licencia excluye a US",
+          "body": "Los modelos S3 de Vidu funcionan sin conexión en hardware local, pero la licencia veta su uso en US sin permiso.",
+          "mini_headline": "Vidu S3 funciona sin conexión",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-                "cap": "Cai Lexin, de Kling AI, y los directores de “Danjia Fengyun” en el estreno de Pekín el 4 de diciembre. Foto cortesía de Kling AI"
+                "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
               },
               {
                 "t": "p",
-                "x": "Kling AI informó el 7 de diciembre que el 4 de diciembre celebró el estreno de “Danjia Fengyun”, un largometraje de animación del que fue socio tecnológico estratégico exclusivo. La película retrata a los habitantes que vivían en barcos en la costa sur de China a finales de la dinastía Qing."
-              },
-              {
-                "t": "p",
-                "x": "La producción llevó 19 meses, incluidos seis meses de desarrollo del guion y 13 meses de producción de video. El equipo generó más de 100.000 cortes de video a partir de más de 2.300 fotogramas de storyboard y creó modelos 3D de 22 personajes, 19 fondos principales y 18 embarcaciones para mantener la coherencia."
-              },
-              {
-                "t": "p",
-                "x": "La animación convencional necesita de cuatro a seis semanas para una escena típica de efectos especiales y varios meses para las complejas, pero aquí la generación de imágenes y video para escenas de efectos y de actuación de personajes se completó en una semana, incluidas una regata de barcos dragón y escenas submarinas."
-              },
-              {
-                "t": "p",
-                "x": "El codirector Cao Han dijo: “Antes se tardaban varios días en producir una sola escena, pero ahora podemos generar varias versiones a la vez con IA y elegir la que tenga el mejor efecto interpretativo”. Kling AI también ha elaborado un manual técnico para la producción cinematográfica con IA."
+                "x": "Vidu publicó el código y los pesos de S3 para avatares y edición de video con límites geográficos y de ingresos. Los desarrolladores pueden ejecutar los modelos de avatar y edición sin conexión en su propio hardware, pero la licencia excluye a US y otros mercados sin permiso por escrito. La integración propuesta con vLLM-Omni es para generación sin conexión y sigue en revisión; no se ha fusionado."
               }
             ]
           }
@@ -1089,15 +859,15 @@
       }
     },
     {
-      "id": "demon-slayer-fanfilm-beeble",
+      "id": "holywater-tech-pictures",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "귀멸의 칼날 팬 영화\n실제 액션에 AI VFX",
-      "body": "닉 쇼의 11분 단편은 불에 AI 도구를, 야간 재조명에 Beeble을 썼다.",
-      "mini_headline": "귀멸의 칼날 단편, AI 섞어",
+      "headline": "Holywater가 세운\nAI 시리즈·영화 스튜디오",
+      "body": "Holywater Tech Pictures가 My Muse 등에 AI 작품을 낸다.",
+      "mini_headline": "Holywater, AI 스튜디오 출범",
       "tool": "Movies",
-      "source": "Animation World Network",
-      "url": "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1105,197 +875,149 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+            "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
           },
           {
             "t": "p",
-            "x": "RE:Anime Films는 새 실사 팬 영화에서 격투는 실제로 찍고 불꽃은 AI에 맡겼다. 오스릭 차우(Osric Chau)가 렌고쿠 쿄쥬로로 나오는 11분 단편 “Demon Slayer: Rengoku vs Akaza”는 지난 목요일 YouTube에 올라온 뒤 조회수 28만 회를 넘겼다."
+            "x": "Fox가 우크라이나 세로형 영상 기업 Holywater의 소수 지분을 인수하고 My Drama 플랫폼에 200편을 약속한 지 한 해 남짓 만에 두 회사는 그중 40편을 만들었다. Holywater 대표 Bogdan Nesvit는 소셜 플랫폼에서 5,000만 회 넘게 조회된 히트 시리즈 Secret Society의 장편 영화판 논의가 시작됐다고 말했다. Fox의 카탈로그에서 세로형 포맷으로 옮길 작품도 찾는 중이라고 했다."
           },
           {
             "t": "p",
-            "x": "닉 쇼(Nik Shaw) 감독에 따르면 배우가 나오는 숏은 모두 실제로 촬영했다. AI로는 렌고쿠의 불꽃과 불의 용을 만들고 영상을 깊은 밤 분위기로 다시 조명했다. 제작진은 Beeble로 숏을 재조명했고 플레이트는 ByteDance의 video-to-video 모델 Seedance 2.0에 돌렸다. AI-generated(AI 생성) 스틸 이미지는 색보정용 룩 레퍼런스로 썼다."
+            "x": "Deadline 보도에 따르면 Holywater는 AI 콘텐츠 스튜디오를 새로 띄우는 한편, 올해 초 인수한 AI-assisted VFX 업체 Jeynix에서는 손을 뗐다. Holywater Tech Pictures는 생성형 AI로 자사 My Muse 플랫폼과 외부 고객에게 줄 시리즈, 영화, 숏폼 콘텐츠를 개발한다. 세로형 엔터테인먼트는 물론 가로형, 브랜디드, IP-driven 작업까지 아우른다."
           },
           {
             "t": "p",
-            "x": "“시각효과에만 썼다”고 쇼는 말했다. “이 영화에는 VFX 아티스트들이 있었고, 예산이 더 컸다면 더 많이 고용했을 것이다.”"
-          },
-          {
-            "t": "video",
-            "yt": "GNnltK3lreM"
-          },
-          {
-            "t": "p",
-            "x": "시각효과 크레디트에는 The Blue Horizon, Digikore Studios, 쇼, 에반 자줄라(Evan Zazula), 앤드루 오곤지(Andrew Ogonji)가 올랐다. RE:Anime Films가 약 4년 만에 내놓은 작품이고, 다음 작품은 Rock Lee vs Gaara다."
+            "x": "Nesvit는 “우리의 AI 제작 역량이 뛰어나고, 하이브리드 또는 AI 제작에 대한 시장 수요가 상당하다는 것을 깨달았다”며 “AI 제작을 고민하거나 배급처를 찾는 스튜디오라면 우리를 찾아오라. 작업을 의뢰하고 IP를 가져와도 된다”고 말했다. 그는 AI를 지난 한 해 마이크로드라마 업계의 “가장 큰 변화”로 꼽으면서도 시장은 중국이 쥐고 있다고 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Demon Slayer fan film pairs\npractical fights with AI VFX",
-          "body": "Nik Shaw's 11-minute short used AI tools for the fire and Beeble to relight its footage into deep night.",
-          "mini_headline": "Demon Slayer short mixes in AI",
+          "headline": "Holywater opens an AI studio\nfor series, films and shorts",
+          "body": "Microdrama platform Holywater launched Holywater Tech Pictures to make AI series and films for My Muse and others.",
+          "mini_headline": "Holywater opens an AI studio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
               },
               {
                 "t": "p",
-                "x": "RE:Anime Films shot the fights in its new live-action fan film for real, then turned to AI for the fire. Demon Slayer: Rengoku vs Akaza, an 11-minute short starring Osric Chau as Kyojuro Rengoku, has drawn more than 280,000 views since debuting on YouTube last Thursday."
+                "x": "Just over a year after Fox took a minority stake in Ukrainian vertical video company Holywater and pledged 200 titles for its My Drama platform, the pair have made 40 of those shows. Holywater boss Bogdan Nesvit said conversations have begun over a feature film version of hit series Secret Society, which has generated more than 50 million views on social platforms, and that Fox’s catalogue is being mined for vertical formats."
               },
               {
                 "t": "p",
-                "x": "Every shot with the actors was filmed practically, director Nik Shaw said. AI supplied Rengoku's fire and the fire dragon and relit the footage into deep night. The team relit shots with Beeble, ran plates through ByteDance's Seedance 2.0 video-to-video model and used AI-generated stills as look references for the grade."
+                "x": "Deadline reveals Holywater has launched an AI content studio and exited AI-assisted VFX firm Jeynix, which it bought earlier this year. Holywater Tech Pictures will use generative AI to develop series, films and short-form content for both the in-house My Muse platform and third parties, across vertical entertainment, horizontal, and branded and IP-driven work."
               },
               {
                 "t": "p",
-                "x": "\"We used it only for visual effects,\" Shaw said. \"We had VFX artists on this film, and with a bigger budget, I would've hired more of them.\""
-              },
-              {
-                "t": "video",
-                "yt": "GNnltK3lreM"
-              },
-              {
-                "t": "p",
-                "x": "Visual effects credits go to The Blue Horizon, Digikore Studios, Shaw, Evan Zazula and Andrew Ogonji. It is RE:Anime Films' first film in almost four years; Rock Lee vs Gaara is next."
+                "x": "“We realized that our AI production capabilities are strong and that there’s significant market demand for hybrid or AI production,” Nesvit said. “If you’re a studio considering AI production or looking for distribution, come to us; you can commission work and bring us your IP.” He called AI “the biggest shift” in microdrama this past year, while saying the market is dominated by China."
               }
             ]
           }
         },
         "ko": {
-          "headline": "귀멸의 칼날 팬 영화\n실제 액션에 AI VFX",
-          "body": "닉 쇼의 11분 단편은 불에 AI 도구를, 야간 재조명에 Beeble을 썼다.",
-          "mini_headline": "귀멸의 칼날 단편, AI 섞어",
+          "headline": "Holywater가 세운\nAI 시리즈·영화 스튜디오",
+          "body": "Holywater Tech Pictures가 My Muse 등에 AI 작품을 낸다.",
+          "mini_headline": "Holywater, AI 스튜디오 출범",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
               },
               {
                 "t": "p",
-                "x": "RE:Anime Films는 새 실사 팬 영화에서 격투는 실제로 찍고 불꽃은 AI에 맡겼다. 오스릭 차우(Osric Chau)가 렌고쿠 쿄쥬로로 나오는 11분 단편 “Demon Slayer: Rengoku vs Akaza”는 지난 목요일 YouTube에 올라온 뒤 조회수 28만 회를 넘겼다."
+                "x": "Fox가 우크라이나 세로형 영상 기업 Holywater의 소수 지분을 인수하고 My Drama 플랫폼에 200편을 약속한 지 한 해 남짓 만에 두 회사는 그중 40편을 만들었다. Holywater 대표 Bogdan Nesvit는 소셜 플랫폼에서 5,000만 회 넘게 조회된 히트 시리즈 Secret Society의 장편 영화판 논의가 시작됐다고 말했다. Fox의 카탈로그에서 세로형 포맷으로 옮길 작품도 찾는 중이라고 했다."
               },
               {
                 "t": "p",
-                "x": "닉 쇼(Nik Shaw) 감독에 따르면 배우가 나오는 숏은 모두 실제로 촬영했다. AI로는 렌고쿠의 불꽃과 불의 용을 만들고 영상을 깊은 밤 분위기로 다시 조명했다. 제작진은 Beeble로 숏을 재조명했고 플레이트는 ByteDance의 video-to-video 모델 Seedance 2.0에 돌렸다. AI-generated(AI 생성) 스틸 이미지는 색보정용 룩 레퍼런스로 썼다."
+                "x": "Deadline 보도에 따르면 Holywater는 AI 콘텐츠 스튜디오를 새로 띄우는 한편, 올해 초 인수한 AI-assisted VFX 업체 Jeynix에서는 손을 뗐다. Holywater Tech Pictures는 생성형 AI로 자사 My Muse 플랫폼과 외부 고객에게 줄 시리즈, 영화, 숏폼 콘텐츠를 개발한다. 세로형 엔터테인먼트는 물론 가로형, 브랜디드, IP-driven 작업까지 아우른다."
               },
               {
                 "t": "p",
-                "x": "“시각효과에만 썼다”고 쇼는 말했다. “이 영화에는 VFX 아티스트들이 있었고, 예산이 더 컸다면 더 많이 고용했을 것이다.”"
-              },
-              {
-                "t": "video",
-                "yt": "GNnltK3lreM"
-              },
-              {
-                "t": "p",
-                "x": "시각효과 크레디트에는 The Blue Horizon, Digikore Studios, 쇼, 에반 자줄라(Evan Zazula), 앤드루 오곤지(Andrew Ogonji)가 올랐다. RE:Anime Films가 약 4년 만에 내놓은 작품이고, 다음 작품은 Rock Lee vs Gaara다."
+                "x": "Nesvit는 “우리의 AI 제작 역량이 뛰어나고, 하이브리드 또는 AI 제작에 대한 시장 수요가 상당하다는 것을 깨달았다”며 “AI 제작을 고민하거나 배급처를 찾는 스튜디오라면 우리를 찾아오라. 작업을 의뢰하고 IP를 가져와도 된다”고 말했다. 그는 AI를 지난 한 해 마이크로드라마 업계의 “가장 큰 변화”로 꼽으면서도 시장은 중국이 쥐고 있다고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "鬼滅の刃ファン映画\n実写アクションにAI VFX",
-          "body": "Nik Shawの11分の短編は、炎にAIツールを、深夜への再照明にBeebleを使った。",
-          "mini_headline": "鬼滅の刃短編、AIを併用",
+          "headline": "Holywaterが新設\nAIシリーズ・映画スタジオ",
+          "body": "Holywater Tech PicturesがMy Museなど向けにAI作品を作る。",
+          "mini_headline": "HolywaterがAIスタジオ設立",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
               },
               {
                 "t": "p",
-                "x": "RE:Anime Filmsは新作の実写ファン映画で格闘シーンを実際に撮影し、炎にはAIを使った。Osric Chauが煉獄杏寿郎を演じる11分の短編『Demon Slayer: Rengoku vs Akaza』は、先週木曜日にYouTubeで公開されて以来、再生回数が28万回を超えた。"
+                "x": "Foxがウクライナの縦型動画企業Holywaterに少数出資し、同社のMy Dramaプラットフォーム向けに200作品を約束してから一年あまりで、両社はそのうち40作品を制作した。Holywaterの代表Bogdan Nesvitによると、ソーシャルプラットフォームで5000万回以上再生されたヒットシリーズSecret Societyの長編映画化に向けた話し合いが始まっており、Foxのカタログから縦型フォーマットに向く作品の掘り起こしも進んでいる。"
               },
               {
                 "t": "p",
-                "x": "俳優が登場するショットはすべて実際に撮影したと、Nik Shaw監督は語る。AIは煉獄の炎と炎の竜を生み出し、映像を深夜の場面に再照明した。チームはBeebleでショットを再照明し、プレートをByteDanceのvideo-to-videoモデルSeedance 2.0に通し、AI-generated（AI生成）の静止画をグレーディングのルック参考に使った。"
+                "x": "Deadlineの報道によると、HolywaterはAIコンテンツスタジオを立ち上げ、今年初めに買収したAI-assistedのVFX企業Jeynixからは撤退した。Holywater Tech Picturesは生成AIを使い、自社のMy Museプラットフォームと外部向けに、シリーズ、映画、ショートフォームを開発する。対象は縦型エンタメ、横型、ブランデッドやIP-drivenの作品に及ぶ。"
               },
               {
                 "t": "p",
-                "x": "「使ったのは視覚効果だけだ」とShawは語る。「この映画にはVFXアーティストがいたし、予算がもっとあれば、もっと多く雇っていただろう」"
-              },
-              {
-                "t": "video",
-                "yt": "GNnltK3lreM"
-              },
-              {
-                "t": "p",
-                "x": "視覚効果のクレジットにはThe Blue Horizon、Digikore Studios、Shaw、Evan Zazula、Andrew Ogonjiが名を連ねる。RE:Anime Filmsにとって約4年ぶりの作品で、次回作は『Rock Lee vs Gaara』だ。"
+                "x": "Nesvitは「当社のAI制作能力は高く、ハイブリッドやAI制作への市場需要が大きいと気づいた」と述べ、「AI制作を検討している、あるいは配給先を探しているスタジオは、当社に来てほしい。制作を依頼し、IPを持ち込むことができる」と語った。AIをこの一年のマイクロドラマにおける「最大の変化」と呼ぶ一方、市場は中国が支配しているとも述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "鬼灭之刃粉丝电影\n实拍打斗配AI VFX",
-          "body": "Nik Shaw的11分钟短片用AI工具做火焰，并用Beeble把画面重新打光成深夜。",
-          "mini_headline": "鬼灭之刃短片融入AI",
+          "headline": "Holywater新设\nAI剧集·电影·短片工作室",
+          "body": "Holywater Tech Pictures将为My Muse等平台制作AI剧集与电影。",
+          "mini_headline": "Holywater成立AI工作室",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
               },
               {
                 "t": "p",
-                "x": "RE:Anime Films在其新的真人粉丝电影中实拍了打斗场面，火焰则交给AI。由Osric Chau饰演炼狱杏寿郎的11分钟短片《Demon Slayer: Rengoku vs Akaza》自上周四在YouTube首播以来，观看次数已超过28万次。"
+                "x": "Fox入股乌克兰竖屏视频公司Holywater成为少数股东，并为其My Drama平台承诺200部作品，一年多后，双方已完成其中40部。Holywater负责人Bogdan Nesvit表示，热门剧集Secret Society在社交平台上播放量已超过5000万次，其电影长片版本的洽谈已经启动，Fox的片库也正被挖掘改编为竖屏格式。"
               },
               {
                 "t": "p",
-                "x": "导演Nik Shaw表示，所有有演员出镜的镜头都是实拍的。AI提供了炼狱的火焰和火龙，并把画面重新打光成深夜。团队用Beeble给镜头重新打光，把素材板送进ByteDance的video-to-video模型Seedance 2.0处理，并用AI-generated（AI生成）的静帧作为调色的风格参考。"
+                "x": "据Deadline报道，Holywater已成立一家AI内容工作室，并退出了今年早些时候收购的AI-assisted VFX公司Jeynix。Holywater Tech Pictures将利用生成式AI，为自有平台My Muse及第三方开发剧集、电影和短内容，涵盖竖屏娱乐、横屏，以及品牌和IP-driven作品。"
               },
               {
                 "t": "p",
-                "x": "“我们只把它用在视觉特效上，”Shaw说。“这部片子有VFX艺术家参与，如果预算更多，我会雇更多人。”"
-              },
-              {
-                "t": "video",
-                "yt": "GNnltK3lreM"
-              },
-              {
-                "t": "p",
-                "x": "视觉特效署名包括The Blue Horizon、Digikore Studios、Shaw、Evan Zazula和Andrew Ogonji。这是RE:Anime Films近四年来的首部作品，下一部是《Rock Lee vs Gaara》。"
+                "x": "Nesvit说：“我们意识到自己的AI制作能力很强，市场对混合或AI制作的需求也很大。”“如果你是一家考虑AI制作或寻找发行渠道的工作室，欢迎来找我们；你可以委托我们制作，也可以把你的IP带来。”他称AI是过去一年微短剧领域“最大的变化”，同时表示这个市场由中国主导。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Película fan de Demon Slayer\nune peleas reales y VFX con IA",
-          "body": "El corto de 11 minutos de Nik Shaw usó IA para el fuego y Beeble para reiluminar sus tomas como noche cerrada.",
-          "mini_headline": "Corto de Demon Slayer con IA",
+          "headline": "Holywater abre un estudio de AI\npara series, cine y cortos",
+          "body": "Holywater lanzó Holywater Tech Pictures para crear series y películas con AI para My Muse y otros.",
+          "mini_headline": "Holywater abre un estudio de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
               },
               {
                 "t": "p",
-                "x": "RE:Anime Films rodó de verdad las peleas de su nueva película fan de acción real y luego recurrió a la IA para el fuego. Demon Slayer: Rengoku vs Akaza, un corto de 11 minutos protagonizado por Osric Chau como Kyojuro Rengoku, suma más de 280.000 visualizaciones desde su estreno en YouTube el jueves pasado."
+                "x": "Poco más de un año después de que Fox tomara una participación minoritaria en la empresa ucraniana de video vertical Holywater y se comprometiera a 200 títulos para su plataforma My Drama, ambas han producido 40 de esas series. El director de Holywater, Bogdan Nesvit, dijo que han comenzado las conversaciones sobre una versión en largometraje de la exitosa serie Secret Society, que supera los 50 millones de visualizaciones en redes sociales, y que el catálogo de Fox se está explorando para formatos verticales."
               },
               {
                 "t": "p",
-                "x": "Todas las tomas con actores se filmaron de forma práctica, dijo el director Nik Shaw. La IA aportó el fuego de Rengoku y el dragón de fuego, y reiluminó el metraje como noche cerrada. El equipo reiluminó tomas con Beeble, pasó placas por el modelo video-to-video Seedance 2.0 de ByteDance y usó imágenes fijas generadas por IA (AI-generated) como referencias de estilo para la corrección de color."
+                "x": "Deadline revela que Holywater ha lanzado un estudio de contenido con AI y se ha desprendido de Jeynix, empresa de VFX AI-assisted que compró a principios de este año. Holywater Tech Pictures usará AI generativa para desarrollar series, películas y contenido de formato corto tanto para su plataforma My Muse como para terceros, en entretenimiento vertical, horizontal y proyectos de marca e IP-driven."
               },
               {
                 "t": "p",
-                "x": "“Solo la usamos para efectos visuales”, dijo Shaw. “Teníamos artistas de VFX en esta película y, con un presupuesto mayor, habría contratado a más”."
-              },
-              {
-                "t": "video",
-                "yt": "GNnltK3lreM"
-              },
-              {
-                "t": "p",
-                "x": "Los créditos de efectos visuales corresponden a The Blue Horizon, Digikore Studios, Shaw, Evan Zazula y Andrew Ogonji. Es la primera película de RE:Anime Films en casi cuatro años; la siguiente será Rock Lee vs Gaara."
+                "x": "“Nos dimos cuenta de que nuestras capacidades de producción con AI son sólidas y de que existe una demanda de mercado significativa de producción híbrida o con AI”, dijo Nesvit. “Si eres un estudio que se plantea producir con AI o busca distribución, ven a nosotros; puedes encargarnos trabajo y traernos tu IP”. Calificó la AI como “el mayor cambio” del microdrama en el último año, aunque señaló que el mercado está dominado por China."
               }
             ]
           }
@@ -1303,137 +1025,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "귀멸의 칼날 팬 영화\n실제 액션에 AI VFX",
-          "body": "닉 쇼의 11분 단편은 불에 AI 도구를, 야간 재조명에 Beeble을 썼다.",
-          "mini_headline": "귀멸의 칼날 단편, AI 섞어",
+          "headline": "Holywater가 세운\nAI 시리즈·영화 스튜디오",
+          "body": "Holywater Tech Pictures가 My Muse 등에 AI 작품을 낸다.",
+          "mini_headline": "Holywater, AI 스튜디오 설립",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
               },
               {
                 "t": "p",
-                "x": "RE:Anime Films는 새 실사 팬 영화의 격투 장면은 실제로 촬영하고, 불꽃은 AI에 맡겼다. 오스릭 차우(Osric Chau)가 렌고쿠 쿄쥬로를 연기한 11분 단편 “Demon Slayer: Rengoku vs Akaza”는 지난 목요일 YouTube에 공개된 뒤 조회수 28만 회를 넘겼다."
+                "x": "Fox가 우크라이나 세로형 영상 기업 Holywater의 소수 지분을 인수하고 My Drama 플랫폼에 200편을 약속한 지 한 해 남짓 만에, 두 회사는 그중 40편을 만들었다. Holywater 대표 Bogdan Nesvit는 소셜 플랫폼에서 5,000만 회 넘게 조회된 히트 시리즈 Secret Society의 장편 영화판 논의가 시작됐고, Fox의 카탈로그에서 세로형 포맷으로 옮길 작품을 찾고 있다고 말했다."
               },
               {
                 "t": "p",
-                "x": "배우가 나오는 모든 숏은 실제로 촬영했다고 닉 쇼(Nik Shaw) 감독은 말했다. AI는 렌고쿠의 불꽃과 불의 용을 만들고 영상을 깊은 밤으로 다시 조명했다. 제작진은 Beeble로 숏을 재조명하고, 플레이트를 ByteDance의 video-to-video 모델 Seedance 2.0에 통과시켰으며, AI-generated(AI 생성) 스틸 이미지를 색보정용 룩 레퍼런스로 썼다."
+                "x": "Deadline 보도에 따르면 Holywater는 AI 콘텐츠 스튜디오를 출범시키고, 올해 초 인수한 AI-assisted VFX 업체 Jeynix에서는 손을 뗐다. Holywater Tech Pictures는 생성형 AI로 자사 My Muse 플랫폼과 외부 고객을 위한 시리즈, 영화, 숏폼 콘텐츠를 개발하며, 세로형 엔터테인먼트와 가로형, 브랜디드 및 IP-driven 작업을 모두 아우른다."
               },
               {
                 "t": "p",
-                "x": "“시각효과에만 썼다”고 쇼는 말했다. “이 영화에는 VFX 아티스트들이 있었고, 예산이 더 컸다면 더 많이 고용했을 것이다.”"
-              },
-              {
-                "t": "video",
-                "yt": "GNnltK3lreM"
-              },
-              {
-                "t": "p",
-                "x": "시각효과 크레디트에는 The Blue Horizon, Digikore Studios, 쇼, 에반 자줄라(Evan Zazula), 앤드루 오곤지(Andrew Ogonji)가 이름을 올렸다. RE:Anime Films의 약 4년 만의 작품이며, 다음 작품은 Rock Lee vs Gaara다."
+                "x": "Nesvit는 “우리의 AI 제작 역량이 뛰어나고, 하이브리드 또는 AI 제작에 대한 시장 수요가 상당하다는 것을 깨달았다”며 “AI 제작을 고민하거나 배급처를 찾는 스튜디오라면 우리를 찾아오라. 작업을 의뢰하고 IP를 가져와도 된다”고 말했다. 그는 AI를 지난 한 해 마이크로드라마 업계의 “가장 큰 변화”라고 부르면서도, 시장은 중국이 장악하고 있다고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "鬼滅の刃ファン映画\n実写アクションにAI VFX",
-          "body": "Nik Shawの11分の短編は、炎にAIツールを、深夜への再照明にBeebleを使った。",
-          "mini_headline": "鬼滅の刃短編、AIを併用",
+          "headline": "Holywaterが新設\nAIシリーズ・映画スタジオ",
+          "body": "Holywater Tech PicturesがMy Museなど向けにAI作品を作る。",
+          "mini_headline": "HolywaterがAIスタジオ設立",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
               },
               {
                 "t": "p",
-                "x": "RE:Anime Filmsは新作の実写ファン映画で格闘シーンを実際に撮影し、炎にはAIを使った。Osric Chauが煉獄杏寿郎を演じる11分の短編『Demon Slayer: Rengoku vs Akaza』は、先週木曜日にYouTubeで公開されて以来、再生回数が28万回を超えた。"
+                "x": "Foxがウクライナの縦型動画企業Holywaterに少数出資し、同社のMy Dramaプラットフォーム向けに200作品を約束してから一年あまりで、両社はそのうち40作品を制作した。Holywaterの代表Bogdan Nesvitによると、ソーシャルプラットフォームで5000万回以上再生されたヒットシリーズSecret Societyの長編映画化に向けた話し合いが始まっており、Foxのカタログから縦型フォーマットに向く作品の掘り起こしも進んでいる。"
               },
               {
                 "t": "p",
-                "x": "俳優が登場するショットはすべて実際に撮影したと、Nik Shaw監督は語る。AIは煉獄の炎と炎の竜を生み出し、映像を深夜の場面に再照明した。チームはBeebleでショットを再照明し、プレートをByteDanceのvideo-to-videoモデルSeedance 2.0に通し、AI-generated（AI生成）の静止画をグレーディングのルック参考に使った。"
+                "x": "Deadlineの報道によると、HolywaterはAIコンテンツスタジオを立ち上げ、今年初めに買収したAI-assistedのVFX企業Jeynixからは撤退した。Holywater Tech Picturesは生成AIを使い、自社のMy Museプラットフォームと外部向けに、シリーズ、映画、ショートフォームを開発する。対象は縦型エンタメ、横型、ブランデッドやIP-drivenの作品に及ぶ。"
               },
               {
                 "t": "p",
-                "x": "「使ったのは視覚効果だけだ」とShawは語る。「この映画にはVFXアーティストがいたし、予算がもっとあれば、もっと多く雇っていただろう」"
-              },
-              {
-                "t": "video",
-                "yt": "GNnltK3lreM"
-              },
-              {
-                "t": "p",
-                "x": "視覚効果のクレジットにはThe Blue Horizon、Digikore Studios、Shaw、Evan Zazula、Andrew Ogonjiが名を連ねる。RE:Anime Filmsにとって約4年ぶりの作品で、次回作は『Rock Lee vs Gaara』だ。"
+                "x": "Nesvitは「当社のAI制作能力は高く、ハイブリッドやAI制作への市場需要が大きいと気づいた」と述べ、「AI制作を検討している、あるいは配給先を探しているスタジオは、当社に来てほしい。制作を依頼し、IPを持ち込むことができる」と語った。AIをこの一年のマイクロドラマにおける「最大の変化」と呼ぶ一方、市場は中国が支配しているとも述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "鬼灭之刃粉丝电影\n实拍打斗配AI VFX",
-          "body": "Nik Shaw的11分钟短片用AI工具做火焰，并用Beeble把画面重新打光成深夜。",
-          "mini_headline": "鬼灭之刃短片融入AI",
+          "headline": "Holywater新设\nAI剧集·电影·短片工作室",
+          "body": "Holywater Tech Pictures将为My Muse等平台制作AI剧集与电影。",
+          "mini_headline": "Holywater成立AI工作室",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
               },
               {
                 "t": "p",
-                "x": "RE:Anime Films在其新的真人粉丝电影中实拍了打斗场面，火焰则交给AI。由Osric Chau饰演炼狱杏寿郎的11分钟短片《Demon Slayer: Rengoku vs Akaza》自上周四在YouTube首播以来，观看次数已超过28万次。"
+                "x": "Fox入股乌克兰竖屏视频公司Holywater成为少数股东，并为其My Drama平台承诺200部作品，一年多后，双方已完成其中40部。Holywater负责人Bogdan Nesvit表示，热门剧集Secret Society在社交平台上播放量已超过5000万次，其电影长片版本的洽谈已经启动，Fox的片库也正被挖掘改编为竖屏格式。"
               },
               {
                 "t": "p",
-                "x": "导演Nik Shaw表示，所有有演员出镜的镜头都是实拍的。AI提供了炼狱的火焰和火龙，并把画面重新打光成深夜。团队用Beeble给镜头重新打光，把素材板送进ByteDance的video-to-video模型Seedance 2.0处理，并用AI-generated（AI生成）的静帧作为调色的风格参考。"
+                "x": "据Deadline报道，Holywater已成立一家AI内容工作室，并退出了今年早些时候收购的AI-assisted VFX公司Jeynix。Holywater Tech Pictures将利用生成式AI，为自有平台My Muse及第三方开发剧集、电影和短内容，涵盖竖屏娱乐、横屏，以及品牌和IP-driven作品。"
               },
               {
                 "t": "p",
-                "x": "“我们只把它用在视觉特效上，”Shaw说。“这部片子有VFX艺术家参与，如果预算更多，我会雇更多人。”"
-              },
-              {
-                "t": "video",
-                "yt": "GNnltK3lreM"
-              },
-              {
-                "t": "p",
-                "x": "视觉特效署名包括The Blue Horizon、Digikore Studios、Shaw、Evan Zazula和Andrew Ogonji。这是RE:Anime Films近四年来的首部作品，下一部是《Rock Lee vs Gaara》。"
+                "x": "Nesvit说：“我们意识到自己的AI制作能力很强，市场对混合或AI制作的需求也很大。”“如果你是一家考虑AI制作或寻找发行渠道的工作室，欢迎来找我们；你可以委托我们制作，也可以把你的IP带来。”他称AI是过去一年微短剧领域“最大的变化”，同时表示这个市场由中国主导。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Película fan de Demon Slayer\nune peleas reales y VFX con IA",
-          "body": "El corto de 11 minutos de Nik Shaw usó IA para el fuego y Beeble para reiluminar sus tomas como noche cerrada.",
-          "mini_headline": "Corto de Demon Slayer con IA",
+          "headline": "Holywater abre un estudio de AI\npara series, cine y cortos",
+          "body": "Holywater lanzó Holywater Tech Pictures para crear series y películas con AI para My Muse y otros.",
+          "mini_headline": "Holywater abre un estudio de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.awn.com/sites/default/files/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg"
+                "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
               },
               {
                 "t": "p",
-                "x": "RE:Anime Films rodó de verdad las peleas de su nueva película fan de acción real y luego recurrió a la IA para el fuego. Demon Slayer: Rengoku vs Akaza, un corto de 11 minutos protagonizado por Osric Chau como Kyojuro Rengoku, suma más de 280.000 visualizaciones desde su estreno en YouTube el jueves pasado."
+                "x": "Poco más de un año después de que Fox tomara una participación minoritaria en la empresa ucraniana de video vertical Holywater y se comprometiera a 200 títulos para su plataforma My Drama, ambas han producido 40 de esas series. El director de Holywater, Bogdan Nesvit, dijo que han comenzado las conversaciones sobre una versión en largometraje de la exitosa serie Secret Society, que supera los 50 millones de visualizaciones en redes sociales, y que el catálogo de Fox se está explorando para formatos verticales."
               },
               {
                 "t": "p",
-                "x": "Todas las tomas con actores se filmaron de forma práctica, dijo el director Nik Shaw. La IA aportó el fuego de Rengoku y el dragón de fuego, y reiluminó el metraje como noche cerrada. El equipo reiluminó tomas con Beeble, pasó placas por el modelo video-to-video Seedance 2.0 de ByteDance y usó imágenes fijas generadas por IA (AI-generated) como referencias de estilo para la corrección de color."
+                "x": "Deadline revela que Holywater ha lanzado un estudio de contenido con AI y se ha desprendido de Jeynix, empresa de VFX AI-assisted que compró a principios de este año. Holywater Tech Pictures usará AI generativa para desarrollar series, películas y contenido de formato corto tanto para su plataforma My Muse como para terceros, en entretenimiento vertical, horizontal y proyectos de marca e IP-driven."
               },
               {
                 "t": "p",
-                "x": "“Solo la usamos para efectos visuales”, dijo Shaw. “Teníamos artistas de VFX en esta película y, con un presupuesto mayor, habría contratado a más”."
-              },
-              {
-                "t": "video",
-                "yt": "GNnltK3lreM"
-              },
-              {
-                "t": "p",
-                "x": "Los créditos de efectos visuales corresponden a The Blue Horizon, Digikore Studios, Shaw, Evan Zazula y Andrew Ogonji. Es la primera película de RE:Anime Films en casi cuatro años; la siguiente será Rock Lee vs Gaara."
+                "x": "“Nos dimos cuenta de que nuestras capacidades de producción con AI son sólidas y de que existe una demanda de mercado significativa de producción híbrida o con AI”, dijo Nesvit. “Si eres un estudio que se plantea producir con AI o busca distribución, ven a nosotros; puedes encargarnos trabajo y traernos tu IP”. Calificó la AI como “el mayor cambio” del microdrama en el último año, aunque señaló que el mercado está dominado por China."
               }
             ]
           }
@@ -1441,15 +1131,15 @@
       }
     },
     {
-      "id": "vrushakarma-ai-vfx-row",
+      "id": "trueshort-goodwatch-kids",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Vrushakarma 팀\nVFX비 줄인 AI샷 옹호",
-      "body": "감독은 AI 인터벌 장면으로 CGI보다 Rs 2-3 crore를 아꼈다고 했다.",
-      "mini_headline": "Vrushakarma, AI 장면 옹호",
+      "headline": "TrueShort의 AI\n키즈 앱 Goodwatch",
+      "body": "다음 Disney·Netflix는 AI에서 나온다며 Goodwatch를 냈다.",
+      "mini_headline": "TrueShort의 AI 키즈 플랫폼",
       "tool": "Movies",
-      "source": "The Indian Express",
-      "url": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-vfx-row-ai-saved-rs-3-cr-naga-chaitanya-calls-decision-calculated-10993807/",
+      "source": "Variety",
+      "url": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1457,179 +1147,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-            "cap": "카르틱 바르마 단두 감독, 나가 차이타냐 주연의 Vrushakarma는 전 세계에서 Rs 30.30 crore를 벌어들였다. (Credit: Facebook/@chay.akkineni)"
+            "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+            "cap": "Goodwatch 팀"
           },
           {
             "t": "p",
-            "x": "카르틱 바르마 단두(Karthik Varma Dandu) 감독, 나가 차이타냐(Naga Chaitanya) 주연의 Vrushakarma는 이야기와 연기에선 호평을 받았지만 VFX로는 거센 비판을 받았다. AI-generated(AI 생성) 영상 논쟁에도 다시 불이 붙었다."
+            "x": "TrueShort는 Hollywood 베테랑들이 후원하는 AI-native 영화 스튜디오이자 스트리밍 플랫폼이다. 이 회사는 아이들을 위한 AI판 Netflix를 찾았다고 본다. 2세부터 12세 아동용 애니메이션 기반 플랫폼 Goodwatch는 화요일 오리지널 쇼 아홉 편, 에피소드 100편으로 문을 열고, 4월까지 에피소드가 300편으로 늘어날 것으로 본다."
           },
           {
             "t": "p",
-            "x": "감독은 비용 효율이 높고 영화를 더 빨리 끝낼 수 있어서 AI를 썼다고 했다. “이제 CGI도 하이브리드가 됐다. AI 없이는 CG도 없다… 그렇다, 인터벌 시퀀스의 몇몇 숏은 AI로 생성했다. 미래는 AI가 될 테니까.” M9 News 인터뷰에서 그가 한 말이다."
+            "x": "CEO이자 창업자인 Nate Tepper는 “다음 Disney나 Netflix는 AI에서 나올 것이고, 기술로 그저 더 빠른 이야기가 아니라 더 나은 이야기를 만드는 아티스트들이 그것을 세울 것”이라고 말했다. TrueShort는 2월 출범 이후 Jeffrey Katzenberg 등 투자자에게서 1,700만 달러를 유치했고, 앱 유료 구독자는 50,000명이라고 밝혔다."
           },
           {
             "t": "p",
-            "x": "“그걸 CG로 시도했다면 예산이 Rs 2-3 crore 더 늘었을 것”이라고 그는 말했다. 차이타냐는 이를 “계산된 결정”이라 부르며, 그 덕에 더 큰 시퀀스에 시간과 돈을 쏟을 수 있었다고 했다."
-          },
-          {
-            "t": "p",
-            "x": "일부 네티즌은 결과물을 “성의 없는 슬롭(low-effort slop)”이라고 불렀다. 반면 이름을 밝히지 않은 한 텔루구 프로듀서는 영화를 옹호했다. 영화의 전 세계 수익은 지금까지 Rs 30.30 crore다."
+            "x": "45명 규모의 Los Angeles 팀은 최고 크리에이티브 책임자 Hayden Schwartz가 이끈다. Disney, Nickelodeon, Cartoon Network 출신 베테랑과 최근 졸업생으로 꾸렸다. 이들은 “크리에이티브 포드” 단위로 일하며, 자체 소프트웨어 TrueStudios로 쇼 하나를 아이디어부터 완성까지 열흘 안에 끝낸다. Goodwatch는 Roku TV, 태블릿, iPhone, Android에서 월 $14.99다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Vrushakarma team defends\nAI shots that cut VFX costs",
-          "body": "Director Karthik Varma Dandu said AI-generated interval shots saved Rs 2-3 crore over conventional CGI.",
-          "mini_headline": "Vrushakarma defends AI shots",
+          "headline": "TrueShort unveils Goodwatch\nfor kids' AI streaming",
+          "body": "The Hollywood-backed AI studio unveiled Goodwatch for kids, saying the next Disney or Netflix will come out of AI.",
+          "mini_headline": "TrueShort's AI kids' platform",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-                "cap": "Director Karthik Varma Dandu's Naga Chaitanya-starrer Vrushakarma has grossed Rs 30.30 crore worldwide. (Credit: Facebook/@chay.akkineni)"
+                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+                "cap": "The Goodwatch team"
               },
               {
                 "t": "p",
-                "x": "Karthik Varma Dandu’s Vrushakarma, starring Naga Chaitanya, drew favourable reactions for its story and performances, but its VFX drew significant criticism, reopening the debate over AI-generated visuals."
+                "x": "TrueShort, the AI-native film studio and streaming platform backed by Hollywood veterans, believes it’s found the AI version of Netflix for kids. Goodwatch, an animation-based platform for children aged 2 through 12, launches on Tuesday with 100 episodes across nine original shows and expects to hit 300 episodes by April."
               },
               {
                 "t": "p",
-                "x": "The director said they used AI because it is cost-effective and helped finish the film faster. “CGI has also become hybrid now. Without AI, there is no CG… Yes, a few shots in the interval sequence were generated through AI because the future is going to be AI,” he told M9 News."
+                "x": "“The next Disney or Netflix is going to come out of AI, and it’s going to be built by artists who use technology to make better stories, not just faster ones,” said CEO and founder Nate Tepper. TrueShort launched in February, has raised $17 million from investors including Jeffrey Katzenberg, and says its app has 50,000 paid subscribers."
               },
               {
                 "t": "p",
-                "x": "“Had I tried that in CG, the budget would have increased by another Rs 2-3 crore,” he said. Chaitanya called it a “calculated decision” so they could invest time and money into bigger sequences."
-              },
-              {
-                "t": "p",
-                "x": "Some netizens called the results “low-effort slop,” while an unnamed Telugu producer defended the film. It has grossed Rs 30.30 crore worldwide so far."
+                "x": "The 45-person Los Angeles team, run by chief creative officer Hayden Schwartz, mixes Disney, Nickelodeon and Cartoon Network veterans with recent graduates, working in “creative pods” that take a show from idea to completion within ten days using its proprietary TrueStudios software. Goodwatch costs $14.99 a month on Roku TV, tablets, iPhone and Android."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Vrushakarma 팀\nVFX비 줄인 AI샷 옹호",
-          "body": "감독은 AI 인터벌 장면으로 CGI보다 Rs 2-3 crore를 아꼈다고 했다.",
-          "mini_headline": "Vrushakarma, AI 장면 옹호",
+          "headline": "TrueShort의 AI\n키즈 앱 Goodwatch",
+          "body": "다음 Disney·Netflix는 AI에서 나온다며 Goodwatch를 냈다.",
+          "mini_headline": "TrueShort의 AI 키즈 플랫폼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-                "cap": "카르틱 바르마 단두 감독, 나가 차이타냐 주연의 Vrushakarma는 전 세계에서 Rs 30.30 crore를 벌어들였다. (Credit: Facebook/@chay.akkineni)"
+                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+                "cap": "Goodwatch 팀"
               },
               {
                 "t": "p",
-                "x": "카르틱 바르마 단두(Karthik Varma Dandu) 감독, 나가 차이타냐(Naga Chaitanya) 주연의 Vrushakarma는 이야기와 연기에선 호평을 받았지만 VFX로는 거센 비판을 받았다. AI-generated(AI 생성) 영상 논쟁에도 다시 불이 붙었다."
+                "x": "TrueShort는 Hollywood 베테랑들이 후원하는 AI-native 영화 스튜디오이자 스트리밍 플랫폼이다. 이 회사는 아이들을 위한 AI판 Netflix를 찾았다고 본다. 2세부터 12세 아동용 애니메이션 기반 플랫폼 Goodwatch는 화요일 오리지널 쇼 아홉 편, 에피소드 100편으로 문을 열고, 4월까지 에피소드가 300편으로 늘어날 것으로 본다."
               },
               {
                 "t": "p",
-                "x": "감독은 비용 효율이 높고 영화를 더 빨리 끝낼 수 있어서 AI를 썼다고 했다. “이제 CGI도 하이브리드가 됐다. AI 없이는 CG도 없다… 그렇다, 인터벌 시퀀스의 몇몇 숏은 AI로 생성했다. 미래는 AI가 될 테니까.” M9 News 인터뷰에서 그가 한 말이다."
+                "x": "CEO이자 창업자인 Nate Tepper는 “다음 Disney나 Netflix는 AI에서 나올 것이고, 기술로 그저 더 빠른 이야기가 아니라 더 나은 이야기를 만드는 아티스트들이 그것을 세울 것”이라고 말했다. TrueShort는 2월 출범 이후 Jeffrey Katzenberg 등 투자자에게서 1,700만 달러를 유치했고, 앱 유료 구독자는 50,000명이라고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "“그걸 CG로 시도했다면 예산이 Rs 2-3 crore 더 늘었을 것”이라고 그는 말했다. 차이타냐는 이를 “계산된 결정”이라 부르며, 그 덕에 더 큰 시퀀스에 시간과 돈을 쏟을 수 있었다고 했다."
-              },
-              {
-                "t": "p",
-                "x": "일부 네티즌은 결과물을 “성의 없는 슬롭(low-effort slop)”이라고 불렀다. 반면 이름을 밝히지 않은 한 텔루구 프로듀서는 영화를 옹호했다. 영화의 전 세계 수익은 지금까지 Rs 30.30 crore다."
+                "x": "45명 규모의 Los Angeles 팀은 최고 크리에이티브 책임자 Hayden Schwartz가 이끈다. Disney, Nickelodeon, Cartoon Network 출신 베테랑과 최근 졸업생으로 꾸렸다. 이들은 “크리에이티브 포드” 단위로 일하며, 자체 소프트웨어 TrueStudios로 쇼 하나를 아이디어부터 완성까지 열흘 안에 끝낸다. Goodwatch는 Roku TV, 태블릿, iPhone, Android에서 월 $14.99다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Vrushakarma陣営\nVFX費削るAI映像を擁護",
-          "body": "ダンドゥ監督は、AI生成の幕間映像でCGIよりRs 2-3 crore節約したと語った。",
-          "mini_headline": "Vrushakarma、AI映像を擁護",
+          "headline": "TrueShortのAI\n子ども向けGoodwatch",
+          "body": "次のDisneyやNetflixはAIから生まれるとしてGoodwatchを公開した。",
+          "mini_headline": "TrueShortのAIキッズ配信",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-                "cap": "Karthik Varma Dandu監督、Naga Chaitanya主演の『Vrushakarma』は世界興収Rs 30.30 croreを記録している。（Credit: Facebook/@chay.akkineni）"
+                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+                "cap": "Goodwatchのチーム"
               },
               {
                 "t": "p",
-                "x": "Karthik Varma Dandu監督、Naga Chaitanya主演の『Vrushakarma』は、物語と演技では好意的な反応を得たが、VFXは大きな批判を浴び、AI-generated（AI生成）映像をめぐる議論を再燃させた。"
+                "x": "Hollywoodのベテランが支援するAI-nativeの映画スタジオ兼ストリーミングプラットフォームTrueShortは、子ども向けのAI版Netflixを見つけたと考えている。2歳から12歳の子どもを対象にしたアニメーション中心のプラットフォームGoodwatchは、火曜日に九つのオリジナル番組、計100エピソードでスタートし、4月までに300エピソードに達する見込みだ。"
               },
               {
                 "t": "p",
-                "x": "監督は、コスト効率がよく、映画を早く仕上げる助けになったためAIを使ったと説明した。「CGIも今やハイブリッドになった。AIなしにCGはない…そう、インターバルのシーケンスの数ショットはAIで生成した。未来はAIになるからだ」と、彼はM9 Newsに語った。"
+                "x": "CEOで創業者のNate Tepperは「次のDisneyやNetflixはAIから生まれる。それを築くのは、技術を使って単に速いだけでなく、より良い物語をつくるアーティストだ」と語った。TrueShortは2月に始動し、Jeffrey Katzenbergらの投資家から1700万ドルを調達しており、アプリの有料会員は50,000人だという。"
               },
               {
                 "t": "p",
-                "x": "「あれをCGでやろうとしていたら、予算はさらにRs 2-3 crore増えていただろう」と彼は語った。Chaitanyaはこれを「計算された判断」と呼び、それによってより大きなシーケンスに時間と資金を投じられたと述べた。"
-              },
-              {
-                "t": "p",
-                "x": "一部のネットユーザーは仕上がりを「手抜きのスロップ（low-effort slop）」と呼んだ一方、名前を明かしていないテルグ語映画のプロデューサーは作品を擁護した。興行収入はこれまでに世界でRs 30.30 croreに達している。"
+                "x": "チーフクリエイティブオフィサーのHayden Schwartzが率いるLos Angelesの45人のチームは、Disney、Nickelodeon、Cartoon Network出身のベテランと新卒者が混在し、独自ソフトTrueStudiosを使って番組をアイデアから十日以内で完成させる「クリエイティブポッド」単位で動く。GoodwatchはRoku TV、タブレット、iPhone、Androidで月額$14.99である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Vrushakarma团队\n为省VFX成本的AI镜头辩护",
-          "body": "导演丹杜称，用AI生成的中场镜头比传统CGI节省了Rs 2-3 crore。",
-          "mini_headline": "Vrushakarma为AI镜头辩护",
+          "headline": "TrueShort推出儿童\nAI流媒体Goodwatch",
+          "body": "AI工作室推出儿童平台Goodwatch，称下一个Disney或Netflix将出自AI。",
+          "mini_headline": "TrueShort的AI儿童平台",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-                "cap": "Karthik Varma Dandu执导、Naga Chaitanya主演的Vrushakarma全球票房已达Rs 30.30 crore。（Credit: Facebook/@chay.akkineni）"
+                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+                "cap": "Goodwatch团队"
               },
               {
                 "t": "p",
-                "x": "由Karthik Varma Dandu执导、Naga Chaitanya主演的Vrushakarma在故事和表演上获得好评，但其VFX饱受批评，再度引发了围绕AI-generated（AI生成）画面的争论。"
+                "x": "由Hollywood资深人士支持的AI-native电影工作室兼流媒体平台TrueShort认为，它找到了儿童版的AI Netflix。面向2至12岁儿童的动画平台Goodwatch于周二上线，首批推出九部原创节目共100集，预计到4月达到300集。"
               },
               {
                 "t": "p",
-                "x": "导演表示，他们使用AI是因为成本效益高，并有助于更快完成影片。“如今CGI也已经变成混合式的了。没有AI，就没有CG……是的，中场段落中有几个镜头是用AI生成的，因为未来将属于AI，”他对M9 News说。"
+                "x": "CEO兼创始人Nate Tepper说：“下一个Disney或Netflix将出自AI，它将由利用技术讲出更好故事、而不只是更快故事的艺术家打造。”TrueShort于2月上线，已从Jeffrey Katzenberg等投资者处融资1700万美元，并称其应用拥有50,000名付费订阅用户。"
               },
               {
                 "t": "p",
-                "x": "“如果我用CG来做，预算还会再增加Rs 2-3 crore，”他说。Chaitanya称这是一个“经过计算的决定”，这样他们就能把时间和资金投入到更大的段落中。"
-              },
-              {
-                "t": "p",
-                "x": "一些网友称成片是“敷衍的垃圾（low-effort slop）”，而一位未具名的泰卢固语电影制片人为影片辩护。该片迄今全球票房已达Rs 30.30 crore。"
+                "x": "这支45人的Los Angeles团队由首席创意官Hayden Schwartz领导，成员既有来自Disney、Nickelodeon和Cartoon Network的资深人士，也有应届毕业生，他们以“创意小组”形式工作，借助自研软件TrueStudios在十天内把一部节目从创意做到完成。Goodwatch在Roku TV、平板、iPhone和Android上的价格为每月$14.99。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vrushakarma defiende las tomas\ncon IA que abarataron los VFX",
-          "body": "El director Karthik Varma Dandu dijo que las tomas del intermedio hechas con IA ahorraron Rs 2-3 crore frente al CGI.",
-          "mini_headline": "Vrushakarma defiende sus tomas con IA",
+          "headline": "TrueShort presenta Goodwatch,\nstreaming de AI para niños",
+          "body": "Con Goodwatch para niños, el estudio respaldado por Hollywood dice que el próximo Disney o Netflix saldrá de la AI.",
+          "mini_headline": "Plataforma AI infantil de TrueShort",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-                "cap": "Vrushakarma, del director Karthik Varma Dandu y protagonizada por Naga Chaitanya, ha recaudado Rs 30.30 crore en todo el mundo. (Crédito: Facebook/@chay.akkineni)"
+                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+                "cap": "El equipo de Goodwatch"
               },
               {
                 "t": "p",
-                "x": "Vrushakarma, de Karthik Varma Dandu y protagonizada por Naga Chaitanya, recibió reacciones favorables por su historia y sus actuaciones, pero sus VFX recibieron fuertes críticas, lo que reabrió el debate sobre las imágenes generadas por IA (AI-generated)."
+                "x": "TrueShort, el estudio de cine y plataforma de streaming AI-native respaldado por veteranos de Hollywood, cree haber encontrado la versión AI de Netflix para niños. Goodwatch, una plataforma basada en animación para niños de 2 a 12 años, se lanza el martes con 100 episodios repartidos en nueve series originales y prevé llegar a 300 episodios en abril."
               },
               {
                 "t": "p",
-                "x": "El director dijo que usaron IA porque es rentable y ayudó a terminar la película más rápido. “El CGI también se ha vuelto híbrido. Sin IA, no hay CG… Sí, algunas tomas de la secuencia del intermedio se generaron con IA porque el futuro va a ser la IA”, dijo a M9 News."
+                "x": "“El próximo Disney o Netflix saldrá de la AI, y lo construirán artistas que usen la tecnología para contar historias mejores, no solo más rápidas”, dijo el CEO y fundador Nate Tepper. TrueShort se lanzó en febrero, ha recaudado $17 millones de inversores como Jeffrey Katzenberg y asegura que su app tiene 50,000 suscriptores de pago."
               },
               {
                 "t": "p",
-                "x": "“Si lo hubiera intentado con CG, el presupuesto habría aumentado otros Rs 2-3 crore”, afirmó. Chaitanya lo calificó de “decisión calculada” para poder invertir tiempo y dinero en secuencias más grandes."
-              },
-              {
-                "t": "p",
-                "x": "Algunos internautas calificaron el resultado de “bazofia de bajo esfuerzo” (low-effort slop), mientras que un productor telugu cuyo nombre no se divulgó defendió la película. Hasta ahora ha recaudado Rs 30.30 crore en todo el mundo."
+                "x": "El equipo de 45 personas en Los Angeles, dirigido por el director creativo Hayden Schwartz, combina veteranos de Disney, Nickelodeon y Cartoon Network con recién graduados, y trabaja en “creative pods” que llevan una serie de la idea a su finalización en diez días con su software propio TrueStudios. Goodwatch cuesta $14.99 al mes en Roku TV, tabletas, iPhone y Android."
               }
             ]
           }
@@ -1637,125 +1303,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Vrushakarma 팀\nVFX비 줄인 AI샷 옹호",
-          "body": "감독은 AI 인터벌 장면으로 CGI보다 Rs 2-3 crore를 아꼈다고 했다.",
-          "mini_headline": "Vrushakarma, AI 장면 옹호",
+          "headline": "TrueShort의 AI\n키즈 앱 Goodwatch",
+          "body": "다음 Disney·Netflix는 AI에서 나온다며 Goodwatch를 냈다.",
+          "mini_headline": "TrueShort의 AI 키즈 플랫폼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-                "cap": "카르틱 바르마 단두 감독, 나가 차이타냐 주연의 Vrushakarma는 전 세계에서 Rs 30.30 crore를 벌어들였다. (Credit: Facebook/@chay.akkineni)"
+                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+                "cap": "Goodwatch 팀"
               },
               {
                 "t": "p",
-                "x": "카르틱 바르마 단두(Karthik Varma Dandu) 감독, 나가 차이타냐(Naga Chaitanya) 주연의 Vrushakarma는 이야기와 연기로 호평을 받았지만 VFX는 큰 비판을 받았고, AI-generated(AI 생성) 영상을 둘러싼 논쟁에 다시 불을 붙였다."
+                "x": "Hollywood 베테랑들이 후원하는 AI-native 영화 스튜디오이자 스트리밍 플랫폼 TrueShort는 아이들을 위한 AI판 Netflix를 찾았다고 본다. 2세부터 12세 아동을 위한 애니메이션 기반 플랫폼 Goodwatch는 화요일에 오리지널 쇼 아홉 편, 에피소드 100편으로 출범하며, 4월까지 에피소드 300편에 이를 것으로 내다본다."
               },
               {
                 "t": "p",
-                "x": "감독은 비용 효율이 높고 영화를 더 빨리 완성하는 데 도움이 돼 AI를 썼다고 말했다. “이제 CGI도 하이브리드가 됐다. AI 없이는 CG도 없다… 그렇다, 인터벌 시퀀스의 몇몇 숏은 AI로 생성했다. 미래는 AI가 될 테니까.” 그는 M9 News에 이렇게 말했다."
+                "x": "CEO이자 창업자인 Nate Tepper는 “다음 Disney나 Netflix는 AI에서 나올 것이고, 기술로 그저 더 빠른 이야기가 아니라 더 나은 이야기를 만드는 아티스트들이 그것을 세울 것”이라고 말했다. TrueShort는 2월에 출범해 Jeffrey Katzenberg 등 투자자에게서 1,700만 달러를 유치했으며, 앱 유료 구독자가 50,000명이라고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "“그걸 CG로 시도했다면 예산이 Rs 2-3 crore 더 늘었을 것”이라고 그는 말했다. 차이타냐는 이를 “계산된 결정”이라 부르며, 덕분에 더 큰 시퀀스에 시간과 돈을 투자할 수 있었다고 했다."
-              },
-              {
-                "t": "p",
-                "x": "일부 네티즌은 결과물을 “성의 없는 슬롭(low-effort slop)”이라고 불렀고, 이름을 밝히지 않은 한 텔루구 프로듀서는 영화를 옹호했다. 영화는 지금까지 전 세계에서 Rs 30.30 crore를 벌어들였다."
+                "x": "최고 크리에이티브 책임자 Hayden Schwartz가 이끄는 45명 규모의 Los Angeles 팀은 Disney, Nickelodeon, Cartoon Network 출신 베테랑과 최근 졸업생으로 이뤄졌으며, 자체 소프트웨어 TrueStudios로 쇼 하나를 아이디어부터 완성까지 열흘 안에 끝내는 “크리에이티브 포드” 단위로 일한다. Goodwatch는 Roku TV, 태블릿, iPhone, Android에서 월 $14.99다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Vrushakarma陣営\nVFX費削るAI映像を擁護",
-          "body": "ダンドゥ監督は、AI生成の幕間映像でCGIよりRs 2-3 crore節約したと語った。",
-          "mini_headline": "Vrushakarma、AI映像を擁護",
+          "headline": "TrueShortのAI\n子ども向けGoodwatch",
+          "body": "次のDisneyやNetflixはAIから生まれるとしてGoodwatchを公開した。",
+          "mini_headline": "TrueShortのAIキッズ配信",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-                "cap": "Karthik Varma Dandu監督、Naga Chaitanya主演の『Vrushakarma』は世界興収Rs 30.30 croreを記録している。（Credit: Facebook/@chay.akkineni）"
+                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+                "cap": "Goodwatchのチーム"
               },
               {
                 "t": "p",
-                "x": "Karthik Varma Dandu監督、Naga Chaitanya主演の『Vrushakarma』は、物語と演技では好意的な反応を得たが、VFXは大きな批判を浴び、AI-generated（AI生成）映像をめぐる議論を再燃させた。"
+                "x": "Hollywoodのベテランが支援するAI-nativeの映画スタジオ兼ストリーミングプラットフォームTrueShortは、子ども向けのAI版Netflixを見つけたと考えている。2歳から12歳の子どもを対象にしたアニメーション中心のプラットフォームGoodwatchは、火曜日に九つのオリジナル番組、計100エピソードでスタートし、4月までに300エピソードに達する見込みだ。"
               },
               {
                 "t": "p",
-                "x": "監督は、コスト効率がよく、映画を早く仕上げる助けになったためAIを使ったと説明した。「CGIも今やハイブリッドになった。AIなしにCGはない…そう、インターバルのシーケンスの数ショットはAIで生成した。未来はAIになるからだ」と、彼はM9 Newsに語った。"
+                "x": "CEOで創業者のNate Tepperは「次のDisneyやNetflixはAIから生まれる。それを築くのは、技術を使って単に速いだけでなく、より良い物語をつくるアーティストだ」と語った。TrueShortは2月に始動し、Jeffrey Katzenbergらの投資家から1700万ドルを調達しており、アプリの有料会員は50,000人だという。"
               },
               {
                 "t": "p",
-                "x": "「あれをCGでやろうとしていたら、予算はさらにRs 2-3 crore増えていただろう」と彼は語った。Chaitanyaはこれを「計算された判断」と呼び、それによってより大きなシーケンスに時間と資金を投じられたと述べた。"
-              },
-              {
-                "t": "p",
-                "x": "一部のネットユーザーは仕上がりを「手抜きのスロップ（low-effort slop）」と呼んだ一方、名前を明かしていないテルグ語映画のプロデューサーは作品を擁護した。興行収入はこれまでに世界でRs 30.30 croreに達している。"
+                "x": "チーフクリエイティブオフィサーのHayden Schwartzが率いるLos Angelesの45人のチームは、Disney、Nickelodeon、Cartoon Network出身のベテランと新卒者が混在し、独自ソフトTrueStudiosを使って番組をアイデアから十日以内で完成させる「クリエイティブポッド」単位で動く。GoodwatchはRoku TV、タブレット、iPhone、Androidで月額$14.99である。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Vrushakarma团队\n为省VFX成本的AI镜头辩护",
-          "body": "导演丹杜称，用AI生成的中场镜头比传统CGI节省了Rs 2-3 crore。",
-          "mini_headline": "Vrushakarma为AI镜头辩护",
+          "headline": "TrueShort推出儿童\nAI流媒体Goodwatch",
+          "body": "AI工作室推出儿童平台Goodwatch，称下一个Disney或Netflix将出自AI。",
+          "mini_headline": "TrueShort的AI儿童平台",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-                "cap": "Karthik Varma Dandu执导、Naga Chaitanya主演的Vrushakarma全球票房已达Rs 30.30 crore。（Credit: Facebook/@chay.akkineni）"
+                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+                "cap": "Goodwatch团队"
               },
               {
                 "t": "p",
-                "x": "由Karthik Varma Dandu执导、Naga Chaitanya主演的Vrushakarma在故事和表演上获得好评，但其VFX饱受批评，再度引发了围绕AI-generated（AI生成）画面的争论。"
+                "x": "由Hollywood资深人士支持的AI-native电影工作室兼流媒体平台TrueShort认为，它找到了儿童版的AI Netflix。面向2至12岁儿童的动画平台Goodwatch于周二上线，首批推出九部原创节目共100集，预计到4月达到300集。"
               },
               {
                 "t": "p",
-                "x": "导演表示，他们使用AI是因为成本效益高，并有助于更快完成影片。“如今CGI也已经变成混合式的了。没有AI，就没有CG……是的，中场段落中有几个镜头是用AI生成的，因为未来将属于AI，”他对M9 News说。"
+                "x": "CEO兼创始人Nate Tepper说：“下一个Disney或Netflix将出自AI，它将由利用技术讲出更好故事、而不只是更快故事的艺术家打造。”TrueShort于2月上线，已从Jeffrey Katzenberg等投资者处融资1700万美元，并称其应用拥有50,000名付费订阅用户。"
               },
               {
                 "t": "p",
-                "x": "“如果我用CG来做，预算还会再增加Rs 2-3 crore，”他说。Chaitanya称这是一个“经过计算的决定”，这样他们就能把时间和资金投入到更大的段落中。"
-              },
-              {
-                "t": "p",
-                "x": "一些网友称成片是“敷衍的垃圾（low-effort slop）”，而一位未具名的泰卢固语电影制片人为影片辩护。该片迄今全球票房已达Rs 30.30 crore。"
+                "x": "这支45人的Los Angeles团队由首席创意官Hayden Schwartz领导，成员既有来自Disney、Nickelodeon和Cartoon Network的资深人士，也有应届毕业生，他们以“创意小组”形式工作，借助自研软件TrueStudios在十天内把一部节目从创意做到完成。Goodwatch在Roku TV、平板、iPhone和Android上的价格为每月$14.99。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vrushakarma defiende las tomas\ncon IA que abarataron los VFX",
-          "body": "El director Karthik Varma Dandu dijo que las tomas del intermedio hechas con IA ahorraron Rs 2-3 crore frente al CGI.",
-          "mini_headline": "Vrushakarma defiende sus tomas con IA",
+          "headline": "TrueShort presenta Goodwatch,\nstreaming de AI para niños",
+          "body": "Con Goodwatch para niños, el estudio respaldado por Hollywood dice que el próximo Disney o Netflix saldrá de la AI.",
+          "mini_headline": "Plataforma AI infantil de TrueShort",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-                "cap": "Vrushakarma, del director Karthik Varma Dandu y protagonizada por Naga Chaitanya, ha recaudado Rs 30.30 crore en todo el mundo. (Crédito: Facebook/@chay.akkineni)"
+                "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+                "cap": "El equipo de Goodwatch"
               },
               {
                 "t": "p",
-                "x": "Vrushakarma, de Karthik Varma Dandu y protagonizada por Naga Chaitanya, recibió reacciones favorables por su historia y sus actuaciones, pero sus VFX recibieron fuertes críticas, lo que reabrió el debate sobre las imágenes generadas por IA (AI-generated)."
+                "x": "TrueShort, el estudio de cine y plataforma de streaming AI-native respaldado por veteranos de Hollywood, cree haber encontrado la versión AI de Netflix para niños. Goodwatch, una plataforma basada en animación para niños de 2 a 12 años, se lanza el martes con 100 episodios repartidos en nueve series originales y prevé llegar a 300 episodios en abril."
               },
               {
                 "t": "p",
-                "x": "El director dijo que usaron IA porque es rentable y ayudó a terminar la película más rápido. “El CGI también se ha vuelto híbrido. Sin IA, no hay CG… Sí, algunas tomas de la secuencia del intermedio se generaron con IA porque el futuro va a ser la IA”, dijo a M9 News."
+                "x": "“El próximo Disney o Netflix saldrá de la AI, y lo construirán artistas que usen la tecnología para contar historias mejores, no solo más rápidas”, dijo el CEO y fundador Nate Tepper. TrueShort se lanzó en febrero, ha recaudado $17 millones de inversores como Jeffrey Katzenberg y asegura que su app tiene 50,000 suscriptores de pago."
               },
               {
                 "t": "p",
-                "x": "“Si lo hubiera intentado con CG, el presupuesto habría aumentado otros Rs 2-3 crore”, afirmó. Chaitanya lo calificó de “decisión calculada” para poder invertir tiempo y dinero en secuencias más grandes."
-              },
-              {
-                "t": "p",
-                "x": "Algunos internautas calificaron el resultado de “bazofia de bajo esfuerzo” (low-effort slop), mientras que un productor telugu cuyo nombre no se divulgó defendió la película. Hasta ahora ha recaudado Rs 30.30 crore en todo el mundo."
+                "x": "El equipo de 45 personas en Los Angeles, dirigido por el director creativo Hayden Schwartz, combina veteranos de Disney, Nickelodeon y Cartoon Network con recién graduados, y trabaja en “creative pods” que llevan una serie de la idea a su finalización en diez días con su software propio TrueStudios. Goodwatch cuesta $14.99 al mes en Roku TV, tabletas, iPhone y Android."
               }
             ]
           }

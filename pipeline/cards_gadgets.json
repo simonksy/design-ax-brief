@@ -1,245 +1,221 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "gadgets",
   "cards": [
     {
-      "id": "homeview-voice-ai-apps",
+      "id": "nothing-ear-note-launch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ChatGPT·Claude\nHomeView에 온다",
-      "body": "iOS 27.3 후보판이 HomeView에 음성 AI 앱 실행 플래그를 켰다.",
-      "mini_headline": "HomeView에 AI 앱 등장",
+      "headline": "Nothing, $199\n노트 필기 이어버드",
+      "body": "Nothing Ear (note)는 Essential AI 앱과 회의를 기록한다.",
+      "mini_headline": "Nothing의 AI 이어버드",
       "tool": "Gadgets",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
       "accent": "#ff5a4d",
       "motif": "headset",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+          },
+          {
             "t": "p",
-            "x": "코드 전문가 pdfu가 공유하고 MacRumors가 확인한 내용을 보면, 27.3 소프트웨어가 나오면서 Claude, ChatGPT 같은 AI 앱이 HomeView에 들어온다."
+            "x": "메모리·부품 값이 오르며 스마트폰 시장이 주춤하자 Nothing이 첫 AI 기기를 내놓고 사업을 넓힌다. 회의를 녹음하고 받아쓰는 $199 이어버드로, Plaud와 Pocket 같은 노트 필기 업체들과 같은 시장에서 겨룬다."
+          },
+          {
+            "t": "p",
+            "x": "CEO Carl Pei는 Nothing이 프로슈머용 맥락형 제품을 원했고 펜던트 대신 익숙한 폼팩터를 골랐다고 말했다. “매일 착용하고 매일 충전해야 하는 완전히 새로운 물건을 사용자에게 가르치지 말자”는 이유다."
           },
           {
             "t": "img",
-            "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-            "cap": "Apple HomeView 라인업"
+            "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+            "cap": "Image Credits: Nothing"
           },
           {
             "t": "p",
-            "x": "iOS 27.3 출시 후보판에는 HomeView에서 음성 대화형 앱을 켜는 기능 플래그가 들어 있다."
+            "x": "알루미늄 케이스는 각진 레트로 테이프 녹음기처럼 생겼고 Talk와 Record 버튼이 달렸다. Super Mics는 최대 5미터(16피트) 떨어진 소리까지 잡는다. 동반 앱 Essential(iOS, Android, Mac, web)은 회의를 받아쓰고 요약해 할 일을 뽑아 준다. 요약 템플릿은 여섯 가지다. 통화 중에는 표시등과 알림음이 녹음을 알리지만, 대면 대화를 동의 없이 녹음하지 못하게 막는 장치는 없다."
           },
           {
             "t": "p",
-            "x": "Apple의 HomeView는 CarPlay와 거의 같은 방식으로 iPhone의 일부 앱을 띄워 준다. HomeView는 원래 CarPlay용으로 최적화된 오디오·비디오 앱을 이미 지원하고, 곧 CarPlay 지원을 넣은 AI 앱도 돌린다."
-          },
-          {
-            "t": "p",
-            "x": "Apple은 iOS 26.4에서 서드파티 챗봇용 CarPlay 통합을 넣었고, 지금은 주요 챗봇 대부분이 이를 지원한다. Claude, ChatGPT, Gemini, Grok, Perplexity, Copilot 모두 차 안에서 쓸 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "이 앱들이 HomeView에도 그대로 들어오는 셈이다. CarPlay에서 ChatGPT나 Claude와 대화하려면 앱을 직접 열어야 하는데, HomeView도 마찬가지일 가능성이 크다. CarPlay는 호출어를 지원하지 않는다. Apple이 HomeView에 AI 앱 선택지를 더해도 Siri를 대신하지는 못한다."
-          },
-          {
-            "t": "p",
-            "x": "HomeView에서 AI 앱을 쓰려면 iOS 27.3을 돌리는 iPhone과 27.3 소프트웨어를 올린 HomeView가 있어야 한다. 27.3 소프트웨어 업데이트는 이르면 다음 주에 나올 전망이다."
+            "x": "케이스는 512 MB에 녹음 53시간 분량을 담고 한 번 충전으로 28시간 녹음한다. Nothing은 Essential용 MCP 연동을 내놓고 Granola와 제휴도 발표했다. 가격은 $199(£179)이고 매달 300분까지 무료로 전사한다. 요금제는 연 $69.99(1,200분) 또는 연 $149.99(무제한)이고, 출시 구매자는 12개월 무제한을 무료로 쓴다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ChatGPT and Claude\nare coming to HomeView",
-          "body": "The iOS 27.3 release candidate turns on a flag that lets voice-based conversational AI apps run on HomeView.",
-          "mini_headline": "AI apps come to HomeView",
+          "headline": "Nothing launches $199\nnotetaking earbuds",
+          "body": "Nothing's Ear (note) pairs earbuds with a recording case and its Essential AI app to transcribe and summarize meetings.",
+          "mini_headline": "Nothing's AI earbuds",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              },
+              {
                 "t": "p",
-                "x": "Claude, ChatGPT, and other AI apps are coming to the HomeView with the launch of the 27.3 software, according to information shared by code expert pdfu and confirmed by MacRumors."
+                "x": "As rising memory and component prices slow the smartphone market, Nothing is diversifying with its first AI device: a $199 pair of earbuds that can record and transcribe meetings, entering a field with note-taking players such as Plaud and Pocket."
+              },
+              {
+                "t": "p",
+                "x": "CEO Carl Pei said Nothing wanted a contextual product for prosumers and chose an existing form factor instead of a pendant: “let’s not educate users on a brand new thing that they have to wear every day, and they have to charge every day.”"
               },
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-                "cap": "Apple HomeView lineup"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+                "cap": "Image Credits: Nothing"
               },
               {
                 "t": "p",
-                "x": "The iOS 27.3 release candidate turns on a feature flag that activates voice-based conversational apps on the HomeView."
+                "x": "The aluminum case looks like a boxy, retro tape recorder with Talk and Record buttons; its Super Mics pick up audio from up to 5 meters (16 feet) away. The Essential companion app (iOS, Android, Mac, web) transcribes, summarizes meetings and identifies action items, with six summary templates. An indicator light and an audio alert on calls signal recording, though nothing prevents recording in-person conversations without consent."
               },
               {
                 "t": "p",
-                "x": "Apple's HomeView works a lot like CarPlay, letting users access select apps from their iPhone. HomeView already supports audio and video apps originally optimized for CarPlay, and soon it will work with AI apps that have added CarPlay support."
-              },
-              {
-                "t": "p",
-                "x": "Apple added CarPlay integration for third-party chatbots in iOS 26.4, and most major chatbots now support it. Claude, ChatGPT, Gemini, Grok, Perplexity, and Copilot can all be accessed in the car."
-              },
-              {
-                "t": "p",
-                "x": "Those same apps will be available on the HomeView. To talk to ChatGPT or Claude with CarPlay, you need to open the appropriate app, and it's likely the HomeView will work the same way. CarPlay doesn't support wake words, so while Apple is adding an option to use AI apps on the HomeView, this isn't a Siri replacement."
-              },
-              {
-                "t": "p",
-                "x": "AI apps on HomeView will require an iPhone running iOS 27.3 and a HomeView with the 27.3 software. We are expecting the 27.3 software updates to come out as soon as next week."
+                "x": "The case stores 53 hours of recordings in 512 MB and can record 28 hours on a charge. Nothing is releasing an MCP integration for Essential and announced a Granola partnership. Pricing is $199 (£179) with 300 free transcription minutes a month; plans cost $69.99/year (1,200 minutes) or $149.99/year (unlimited), and launch buyers get 12 months unlimited free."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ChatGPT·Claude\nHomeView에 온다",
-          "body": "iOS 27.3 후보판이 HomeView에 음성 AI 앱 실행 플래그를 켰다.",
-          "mini_headline": "HomeView에 AI 앱 등장",
+          "headline": "Nothing, $199\n노트 필기 이어버드",
+          "body": "Nothing Ear (note)는 Essential AI 앱과 회의를 기록한다.",
+          "mini_headline": "Nothing의 AI 이어버드",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              },
+              {
                 "t": "p",
-                "x": "코드 전문가 pdfu가 공유하고 MacRumors가 확인한 내용을 보면, 27.3 소프트웨어가 나오면서 Claude, ChatGPT 같은 AI 앱이 HomeView에 들어온다."
+                "x": "메모리·부품 값이 오르며 스마트폰 시장이 주춤하자 Nothing이 첫 AI 기기를 내놓고 사업을 넓힌다. 회의를 녹음하고 받아쓰는 $199 이어버드로, Plaud와 Pocket 같은 노트 필기 업체들과 같은 시장에서 겨룬다."
+              },
+              {
+                "t": "p",
+                "x": "CEO Carl Pei는 Nothing이 프로슈머용 맥락형 제품을 원했고 펜던트 대신 익숙한 폼팩터를 골랐다고 말했다. “매일 착용하고 매일 충전해야 하는 완전히 새로운 물건을 사용자에게 가르치지 말자”는 이유다."
               },
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-                "cap": "Apple HomeView 라인업"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+                "cap": "Image Credits: Nothing"
               },
               {
                 "t": "p",
-                "x": "iOS 27.3 출시 후보판에는 HomeView에서 음성 대화형 앱을 켜는 기능 플래그가 들어 있다."
+                "x": "알루미늄 케이스는 각진 레트로 테이프 녹음기처럼 생겼고 Talk와 Record 버튼이 달렸다. Super Mics는 최대 5미터(16피트) 떨어진 소리까지 잡는다. 동반 앱 Essential(iOS, Android, Mac, web)은 회의를 받아쓰고 요약해 할 일을 뽑아 준다. 요약 템플릿은 여섯 가지다. 통화 중에는 표시등과 알림음이 녹음을 알리지만, 대면 대화를 동의 없이 녹음하지 못하게 막는 장치는 없다."
               },
               {
                 "t": "p",
-                "x": "Apple의 HomeView는 CarPlay와 거의 같은 방식으로 iPhone의 일부 앱을 띄워 준다. HomeView는 원래 CarPlay용으로 최적화된 오디오·비디오 앱을 이미 지원하고, 곧 CarPlay 지원을 넣은 AI 앱도 돌린다."
-              },
-              {
-                "t": "p",
-                "x": "Apple은 iOS 26.4에서 서드파티 챗봇용 CarPlay 통합을 넣었고, 지금은 주요 챗봇 대부분이 이를 지원한다. Claude, ChatGPT, Gemini, Grok, Perplexity, Copilot 모두 차 안에서 쓸 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "이 앱들이 HomeView에도 그대로 들어오는 셈이다. CarPlay에서 ChatGPT나 Claude와 대화하려면 앱을 직접 열어야 하는데, HomeView도 마찬가지일 가능성이 크다. CarPlay는 호출어를 지원하지 않는다. Apple이 HomeView에 AI 앱 선택지를 더해도 Siri를 대신하지는 못한다."
-              },
-              {
-                "t": "p",
-                "x": "HomeView에서 AI 앱을 쓰려면 iOS 27.3을 돌리는 iPhone과 27.3 소프트웨어를 올린 HomeView가 있어야 한다. 27.3 소프트웨어 업데이트는 이르면 다음 주에 나올 전망이다."
+                "x": "케이스는 512 MB에 녹음 53시간 분량을 담고 한 번 충전으로 28시간 녹음한다. Nothing은 Essential용 MCP 연동을 내놓고 Granola와 제휴도 발표했다. 가격은 $199(£179)이고 매달 300분까지 무료로 전사한다. 요금제는 연 $69.99(1,200분) 또는 연 $149.99(무제한)이고, 출시 구매자는 12개월 무제한을 무료로 쓴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChatGPTとClaude\nHomeViewに登場",
-          "body": "iOS 27.3候補版がHomeViewで音声対話型AIアプリを動かすフラグをオンにした。",
-          "mini_headline": "HomeViewにAIアプリ",
+          "headline": "Nothing、$199の\nメモ取りイヤホン",
+          "body": "Nothing Ear (note)はEssential AIアプリで会議を書き起こす。",
+          "mini_headline": "NothingのAIイヤホン",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              },
+              {
                 "t": "p",
-                "x": "コードに詳しいpdfuが共有し、MacRumorsが確認した情報によると、27.3ソフトウェアの公開に合わせてClaude、ChatGPTなどのAIアプリがHomeViewにやってくる。"
+                "x": "メモリや部品の価格上昇でスマートフォン市場が減速するなか、Nothingは初のAIデバイスで事業の多角化を図る。会議を録音して書き起こせる$199のイヤホンで、PlaudやPocketといったメモ取り製品がひしめく分野に参入する。"
+              },
+              {
+                "t": "p",
+                "x": "CEOのCarl Peiは、Nothingはプロシューマー向けの文脈に応じた製品を求め、ペンダントではなく既存のフォームファクターを選んだと述べた。「毎日身につけ、毎日充電しなければならないまったく新しいものの使い方を、ユーザーに教え込むのはやめよう」。"
               },
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-                "cap": "Apple HomeViewのラインナップ"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+                "cap": "Image Credits: Nothing"
               },
               {
                 "t": "p",
-                "x": "iOS 27.3のリリース候補版では、HomeViewで音声ベースの対話型アプリを有効にする機能フラグがオンになっている。"
+                "x": "アルミ製ケースは角ばったレトロなテープレコーダー風で、TalkとRecordのボタンを備える。Super Micsは最大5メートル(16フィート)離れた音声を拾う。連携アプリEssential(iOS、Android、Mac、web)は会議を書き起こして要約し、アクションアイテムを抽出する。要約テンプレートは六種類ある。通話中はインジケーターランプと音声アラートで録音を知らせるが、対面の会話を同意なく録音することを防ぐ仕組みはない。"
               },
               {
                 "t": "p",
-                "x": "AppleのHomeViewはCarPlayとよく似た仕組みで、ユーザーはiPhoneの一部のアプリを利用できる。HomeViewはすでにCarPlay向けに最適化されたオーディオ・ビデオアプリに対応しており、まもなくCarPlay対応を追加したAIアプリでも使えるようになる。"
-              },
-              {
-                "t": "p",
-                "x": "AppleはiOS 26.4でサードパーティ製チャットボットのCarPlay統合を追加し、現在では主要なチャットボットの大半が対応している。Claude、ChatGPT、Gemini、Grok、Perplexity、Copilotはいずれも車内で利用できる。"
-              },
-              {
-                "t": "p",
-                "x": "同じアプリがHomeViewでも使えるようになる。CarPlayでChatGPTやClaudeと話すには該当アプリを開く必要があり、HomeViewも同じ方式になる可能性が高い。CarPlayはウェイクワードに対応していないため、AppleがHomeViewでAIアプリを使う選択肢を加えても、Siriの代わりになるわけではない。"
-              },
-              {
-                "t": "p",
-                "x": "HomeViewでAIアプリを使うには、iOS 27.3を搭載したiPhoneと、27.3ソフトウェアを搭載したHomeViewが必要だ。27.3ソフトウェアのアップデートは早ければ来週にも公開される見込みである。"
+                "x": "ケースは512 MBに53時間分の録音を保存でき、一度の充電で28時間録音できる。NothingはEssential向けのMCP連携を公開し、Granolaとの提携も発表した。価格は$199(£179)で、毎月300分の無料書き起こし枠が付く。プランは年$69.99(1,200分)または年$149.99(無制限)で、発売時の購入者は12か月間無制限を無料で使える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ChatGPT与Claude\n将登陆HomeView",
-          "body": "iOS 27.3候选版开启一项开关，让语音对话式AI应用可在HomeView上运行。",
-          "mini_headline": "AI应用登陆HomeView",
+          "headline": "Nothing推出$199\n笔记耳机",
+          "body": "Nothing Ear (note)借助录音盒和Essential AI应用转写总结会议。",
+          "mini_headline": "Nothing的AI耳机",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              },
+              {
                 "t": "p",
-                "x": "据代码专家pdfu分享、并经MacRumors证实的信息，随着27.3软件推出，Claude、ChatGPT等AI应用将登陆HomeView。"
+                "x": "内存和零部件价格上涨拖慢智能手机市场，Nothing借首款AI设备拓展业务：一副售价$199、可录音并转写会议的耳机，进入已有Plaud、Pocket等笔记产品的领域。"
+              },
+              {
+                "t": "p",
+                "x": "CEO Carl Pei表示，Nothing希望为专业消费者打造情境化产品，因此选择现有形态而非吊坠：“不要让用户去学习一个每天都得佩戴、每天都得充电的全新东西。”"
               },
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-                "cap": "Apple HomeView产品线"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+                "cap": "Image Credits: Nothing"
               },
               {
                 "t": "p",
-                "x": "iOS 27.3候选版开启了一项功能开关，可在HomeView上启用基于语音的对话式应用。"
+                "x": "铝制外壳形似方正的复古磁带录音机，配有Talk和Record按键；其Super Mics可拾取最远5米（16英尺）外的声音。配套应用Essential（iOS、Android、Mac、web）可转写、总结会议并识别待办事项，提供六种摘要模板。通话时有指示灯和提示音表明正在录音，但并无机制阻止在未经同意的情况下录下面对面对话。"
               },
               {
                 "t": "p",
-                "x": "Apple的HomeView与CarPlay的运作方式十分相似，让用户可以使用iPhone上的部分应用。HomeView已支持最初为CarPlay优化的音频和视频应用，很快也将支持已加入CarPlay支持的AI应用。"
-              },
-              {
-                "t": "p",
-                "x": "Apple在iOS 26.4中为第三方聊天机器人加入了CarPlay集成，目前大多数主流聊天机器人都已支持。Claude、ChatGPT、Gemini、Grok、Perplexity和Copilot都可以在车内使用。"
-              },
-              {
-                "t": "p",
-                "x": "这些应用同样将登陆HomeView。在CarPlay中与ChatGPT或Claude对话需要打开相应应用，HomeView很可能也采用同样方式。CarPlay不支持唤醒词，因此虽然Apple正在为HomeView加入使用AI应用的选项，但这并不能取代Siri。"
-              },
-              {
-                "t": "p",
-                "x": "要在HomeView上使用AI应用，需要运行iOS 27.3的iPhone以及搭载27.3软件的HomeView。预计27.3软件更新最快将于下周推出。"
+                "x": "外壳以512 MB存储53小时录音，充一次电可录音28小时。Nothing将为Essential推出MCP集成，并宣布与Granola合作。定价$199（£179），每月含300分钟免费转写；订阅方案为每年$69.99（1,200分钟）或每年$149.99（无限），首发购买者可免费享受12个月无限使用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ChatGPT y Claude\nllegan a HomeView",
-          "body": "La versión candidata de iOS 27.3 activa una opción para ejecutar apps de IA conversacional por voz en HomeView.",
-          "mini_headline": "Las apps de IA llegan a HomeView",
+          "headline": "Nothing lanza auriculares\npara tomar notas por $199",
+          "body": "Nothing Ear (note) combina auriculares, un estuche grabador y la app Essential AI para transcribir y resumir reuniones.",
+          "mini_headline": "Los auriculares con AI de Nothing",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              },
+              {
                 "t": "p",
-                "x": "Claude, ChatGPT y otras apps de IA llegarán a HomeView con el lanzamiento del software 27.3, según información compartida por el experto en código pdfu y confirmada por MacRumors."
+                "x": "Con el alza de precios de la memoria y los componentes frenando el mercado de smartphones, Nothing diversifica su negocio con su primer dispositivo de AI: unos auriculares de $199 capaces de grabar y transcribir reuniones, que entran en un terreno con actores de toma de notas como Plaud y Pocket."
+              },
+              {
+                "t": "p",
+                "x": "El CEO Carl Pei dijo que Nothing quería un producto contextual para prosumidores y eligió un formato existente en lugar de un colgante: “no eduquemos a los usuarios sobre algo totalmente nuevo que tengan que llevar puesto cada día y cargar cada día”."
               },
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-                "cap": "Gama de Apple HomeView"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+                "cap": "Image Credits: Nothing"
               },
               {
                 "t": "p",
-                "x": "La versión candidata de iOS 27.3 activa un indicador de función que habilita apps conversacionales por voz en HomeView."
+                "x": "El estuche de aluminio parece una grabadora de cinta retro y cuadrada con botones Talk y Record; sus Super Mics captan audio a hasta 5 metros (16 pies) de distancia. La app complementaria Essential (iOS, Android, Mac, web) transcribe, resume reuniones e identifica tareas pendientes, con seis plantillas de resumen. Una luz indicadora y un aviso sonoro en las llamadas señalan la grabación, aunque nada impide grabar conversaciones en persona sin consentimiento."
               },
               {
                 "t": "p",
-                "x": "HomeView de Apple funciona de forma muy parecida a CarPlay y permite a los usuarios acceder a determinadas apps de su iPhone. HomeView ya admite apps de audio y video optimizadas originalmente para CarPlay, y pronto funcionará con las apps de IA que han añadido compatibilidad con CarPlay."
-              },
-              {
-                "t": "p",
-                "x": "Apple añadió la integración de CarPlay para chatbots de terceros en iOS 26.4, y la mayoría de los grandes chatbots ya la admiten. Claude, ChatGPT, Gemini, Grok, Perplexity y Copilot pueden usarse en el coche."
-              },
-              {
-                "t": "p",
-                "x": "Esas mismas apps estarán disponibles en HomeView. Para hablar con ChatGPT o Claude en CarPlay hay que abrir la app correspondiente, y es probable que HomeView funcione igual. CarPlay no admite palabras de activación, así que, aunque Apple añade la opción de usar apps de IA en HomeView, no se trata de un sustituto de Siri."
-              },
-              {
-                "t": "p",
-                "x": "Las apps de IA en HomeView requerirán un iPhone con iOS 27.3 y un HomeView con el software 27.3. Se espera que las actualizaciones del software 27.3 lleguen ya la próxima semana."
+                "x": "El estuche almacena 53 horas de grabaciones en 512 MB y puede grabar 28 horas con una carga. Nothing lanzará una integración MCP para Essential y anunció una alianza con Granola. El precio es de $199 (£179) con 300 minutos gratuitos de transcripción al mes; los planes cuestan $69.99/año (1,200 minutos) o $149.99/año (ilimitado), y quienes compren en el lanzamiento obtienen 12 meses ilimitados gratis."
               }
             ]
           }
@@ -247,157 +223,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ChatGPT·Claude\nHomeView에 온다",
-          "body": "iOS 27.3 후보판이 HomeView에 음성 AI 앱 실행 플래그를 켰다.",
-          "mini_headline": "HomeView에 AI 앱 등장",
+          "headline": "Nothing, $199\n노트 필기 이어버드",
+          "body": "Nothing Ear (note)는 Essential AI 앱과 회의를 기록한다.",
+          "mini_headline": "Nothing의 AI 이어버드",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              },
+              {
                 "t": "p",
-                "x": "코드 전문가 pdfu가 공유하고 MacRumors가 확인한 정보에 따르면, 27.3 소프트웨어 출시와 함께 Claude, ChatGPT 등 AI 앱이 HomeView에 들어온다."
+                "x": "메모리·부품 가격 상승으로 스마트폰 시장이 둔화하자 Nothing은 첫 AI 기기로 사업을 넓힌다. 회의를 녹음하고 받아쓰는 $199 이어버드로, Plaud와 Pocket 같은 노트 필기 업체가 있는 시장에 들어선다."
+              },
+              {
+                "t": "p",
+                "x": "CEO Carl Pei는 Nothing이 프로슈머를 위한 맥락형 제품을 원했고, 펜던트 대신 기존 폼팩터를 택했다고 말했다. “매일 착용하고 매일 충전해야 하는 완전히 새로운 물건을 사용자에게 가르치지 말자”는 것이다."
               },
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-                "cap": "Apple HomeView 라인업"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+                "cap": "Image Credits: Nothing"
               },
               {
                 "t": "p",
-                "x": "iOS 27.3 출시 후보판은 HomeView에서 음성 기반 대화형 앱을 활성화하는 기능 플래그를 켠다."
+                "x": "알루미늄 케이스는 각진 레트로 테이프 녹음기처럼 생겼고 Talk와 Record 버튼이 달렸다. Super Mics는 최대 5미터(16피트) 떨어진 소리까지 잡는다. 동반 앱 Essential(iOS, Android, Mac, web)은 회의를 받아쓰고 요약하며 할 일을 뽑아내고, 요약 템플릿은 여섯 가지다. 통화 중에는 표시등과 알림음이 녹음을 알리지만, 대면 대화를 동의 없이 녹음하는 것을 막는 장치는 없다."
               },
               {
                 "t": "p",
-                "x": "Apple의 HomeView는 CarPlay와 매우 비슷하게 작동해, 사용자가 iPhone의 일부 앱을 쓸 수 있게 한다. HomeView는 이미 원래 CarPlay에 맞춰 최적화된 오디오·비디오 앱을 지원하며, 곧 CarPlay 지원을 추가한 AI 앱과도 함께 작동한다."
-              },
-              {
-                "t": "p",
-                "x": "Apple은 iOS 26.4에서 서드파티 챗봇을 위한 CarPlay 통합을 추가했고, 현재 주요 챗봇 대부분이 이를 지원한다. Claude, ChatGPT, Gemini, Grok, Perplexity, Copilot 모두 차 안에서 쓸 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "같은 앱들을 HomeView에서도 쓸 수 있게 된다. CarPlay에서 ChatGPT나 Claude와 대화하려면 해당 앱을 열어야 하며, HomeView도 같은 방식으로 작동할 가능성이 크다. CarPlay는 호출어를 지원하지 않으므로, Apple이 HomeView에서 AI 앱을 쓰는 선택지를 추가하더라도 Siri를 대체하는 것은 아니다."
-              },
-              {
-                "t": "p",
-                "x": "HomeView에서 AI 앱을 쓰려면 iOS 27.3을 실행하는 iPhone과 27.3 소프트웨어를 탑재한 HomeView가 필요하다. 27.3 소프트웨어 업데이트는 이르면 다음 주에 나올 것으로 보인다."
+                "x": "케이스는 512 MB에 녹음 53시간 분량을 저장하고, 한 번 충전으로 28시간 녹음할 수 있다. Nothing은 Essential용 MCP 연동을 내놓고 Granola와의 제휴도 발표했다. 가격은 $199(£179)이며 매달 무료 전사 300분이 주어진다. 요금제는 연 $69.99(1,200분) 또는 연 $149.99(무제한)이고, 출시 구매자는 12개월 무제한을 무료로 쓴다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChatGPTとClaude\nHomeViewに登場",
-          "body": "iOS 27.3候補版がHomeViewで音声対話型AIアプリを動かすフラグをオンにした。",
-          "mini_headline": "HomeViewにAIアプリ",
+          "headline": "Nothing、$199の\nメモ取りイヤホン",
+          "body": "Nothing Ear (note)はEssential AIアプリで会議を書き起こす。",
+          "mini_headline": "NothingのAIイヤホン",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              },
+              {
                 "t": "p",
-                "x": "コードに詳しいpdfuが共有し、MacRumorsが確認した情報によると、27.3ソフトウェアの公開に合わせてClaude、ChatGPTなどのAIアプリがHomeViewにやってくる。"
+                "x": "メモリや部品の価格上昇でスマートフォン市場が減速するなか、Nothingは初のAIデバイスで事業の多角化を図る。会議を録音して書き起こせる$199のイヤホンで、PlaudやPocketといったメモ取り製品がひしめく分野に参入する。"
+              },
+              {
+                "t": "p",
+                "x": "CEOのCarl Peiは、Nothingはプロシューマー向けの文脈に応じた製品を求め、ペンダントではなく既存のフォームファクターを選んだと述べた。「毎日身につけ、毎日充電しなければならないまったく新しいものの使い方を、ユーザーに教え込むのはやめよう」。"
               },
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-                "cap": "Apple HomeViewのラインナップ"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+                "cap": "Image Credits: Nothing"
               },
               {
                 "t": "p",
-                "x": "iOS 27.3のリリース候補版では、HomeViewで音声ベースの対話型アプリを有効にする機能フラグがオンになっている。"
+                "x": "アルミ製ケースは角ばったレトロなテープレコーダー風で、TalkとRecordのボタンを備える。Super Micsは最大5メートル(16フィート)離れた音声を拾う。連携アプリEssential(iOS、Android、Mac、web)は会議を書き起こして要約し、アクションアイテムを抽出する。要約テンプレートは六種類ある。通話中はインジケーターランプと音声アラートで録音を知らせるが、対面の会話を同意なく録音することを防ぐ仕組みはない。"
               },
               {
                 "t": "p",
-                "x": "AppleのHomeViewはCarPlayとよく似た仕組みで、ユーザーはiPhoneの一部のアプリを利用できる。HomeViewはすでにCarPlay向けに最適化されたオーディオ・ビデオアプリに対応しており、まもなくCarPlay対応を追加したAIアプリでも使えるようになる。"
-              },
-              {
-                "t": "p",
-                "x": "AppleはiOS 26.4でサードパーティ製チャットボットのCarPlay統合を追加し、現在では主要なチャットボットの大半が対応している。Claude、ChatGPT、Gemini、Grok、Perplexity、Copilotはいずれも車内で利用できる。"
-              },
-              {
-                "t": "p",
-                "x": "同じアプリがHomeViewでも使えるようになる。CarPlayでChatGPTやClaudeと話すには該当アプリを開く必要があり、HomeViewも同じ方式になる可能性が高い。CarPlayはウェイクワードに対応していないため、AppleがHomeViewでAIアプリを使う選択肢を加えても、Siriの代わりになるわけではない。"
-              },
-              {
-                "t": "p",
-                "x": "HomeViewでAIアプリを使うには、iOS 27.3を搭載したiPhoneと、27.3ソフトウェアを搭載したHomeViewが必要だ。27.3ソフトウェアのアップデートは早ければ来週にも公開される見込みである。"
+                "x": "ケースは512 MBに53時間分の録音を保存でき、一度の充電で28時間録音できる。NothingはEssential向けのMCP連携を公開し、Granolaとの提携も発表した。価格は$199(£179)で、毎月300分の無料書き起こし枠が付く。プランは年$69.99(1,200分)または年$149.99(無制限)で、発売時の購入者は12か月間無制限を無料で使える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ChatGPT与Claude\n将登陆HomeView",
-          "body": "iOS 27.3候选版开启一项开关，让语音对话式AI应用可在HomeView上运行。",
-          "mini_headline": "AI应用登陆HomeView",
+          "headline": "Nothing推出$199\n笔记耳机",
+          "body": "Nothing Ear (note)借助录音盒和Essential AI应用转写总结会议。",
+          "mini_headline": "Nothing的AI耳机",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              },
+              {
                 "t": "p",
-                "x": "据代码专家pdfu分享、并经MacRumors证实的信息，随着27.3软件推出，Claude、ChatGPT等AI应用将登陆HomeView。"
+                "x": "内存和零部件价格上涨拖慢智能手机市场，Nothing借首款AI设备拓展业务：一副售价$199、可录音并转写会议的耳机，进入已有Plaud、Pocket等笔记产品的领域。"
+              },
+              {
+                "t": "p",
+                "x": "CEO Carl Pei表示，Nothing希望为专业消费者打造情境化产品，因此选择现有形态而非吊坠：“不要让用户去学习一个每天都得佩戴、每天都得充电的全新东西。”"
               },
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-                "cap": "Apple HomeView产品线"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+                "cap": "Image Credits: Nothing"
               },
               {
                 "t": "p",
-                "x": "iOS 27.3候选版开启了一项功能开关，可在HomeView上启用基于语音的对话式应用。"
+                "x": "铝制外壳形似方正的复古磁带录音机，配有Talk和Record按键；其Super Mics可拾取最远5米（16英尺）外的声音。配套应用Essential（iOS、Android、Mac、web）可转写、总结会议并识别待办事项，提供六种摘要模板。通话时有指示灯和提示音表明正在录音，但并无机制阻止在未经同意的情况下录下面对面对话。"
               },
               {
                 "t": "p",
-                "x": "Apple的HomeView与CarPlay的运作方式十分相似，让用户可以使用iPhone上的部分应用。HomeView已支持最初为CarPlay优化的音频和视频应用，很快也将支持已加入CarPlay支持的AI应用。"
-              },
-              {
-                "t": "p",
-                "x": "Apple在iOS 26.4中为第三方聊天机器人加入了CarPlay集成，目前大多数主流聊天机器人都已支持。Claude、ChatGPT、Gemini、Grok、Perplexity和Copilot都可以在车内使用。"
-              },
-              {
-                "t": "p",
-                "x": "这些应用同样将登陆HomeView。在CarPlay中与ChatGPT或Claude对话需要打开相应应用，HomeView很可能也采用同样方式。CarPlay不支持唤醒词，因此虽然Apple正在为HomeView加入使用AI应用的选项，但这并不能取代Siri。"
-              },
-              {
-                "t": "p",
-                "x": "要在HomeView上使用AI应用，需要运行iOS 27.3的iPhone以及搭载27.3软件的HomeView。预计27.3软件更新最快将于下周推出。"
+                "x": "外壳以512 MB存储53小时录音，充一次电可录音28小时。Nothing将为Essential推出MCP集成，并宣布与Granola合作。定价$199（£179），每月含300分钟免费转写；订阅方案为每年$69.99（1,200分钟）或每年$149.99（无限），首发购买者可免费享受12个月无限使用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "ChatGPT y Claude\nllegan a HomeView",
-          "body": "La versión candidata de iOS 27.3 activa una opción para ejecutar apps de IA conversacional por voz en HomeView.",
-          "mini_headline": "Las apps de IA llegan a HomeView",
+          "headline": "Nothing lanza auriculares\npara tomar notas por $199",
+          "body": "Nothing Ear (note) combina auriculares, un estuche grabador y la app Essential AI para transcribir y resumir reuniones.",
+          "mini_headline": "Los auriculares con AI de Nothing",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+              },
+              {
                 "t": "p",
-                "x": "Claude, ChatGPT y otras apps de IA llegarán a HomeView con el lanzamiento del software 27.3, según información compartida por el experto en código pdfu y confirmada por MacRumors."
+                "x": "Con el alza de precios de la memoria y los componentes frenando el mercado de smartphones, Nothing diversifica su negocio con su primer dispositivo de AI: unos auriculares de $199 capaces de grabar y transcribir reuniones, que entran en un terreno con actores de toma de notas como Plaud y Pocket."
+              },
+              {
+                "t": "p",
+                "x": "El CEO Carl Pei dijo que Nothing quería un producto contextual para prosumidores y eligió un formato existente en lugar de un colgante: “no eduquemos a los usuarios sobre algo totalmente nuevo que tengan que llevar puesto cada día y cargar cada día”."
               },
               {
                 "t": "img",
-                "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-                "cap": "Gama de Apple HomeView"
+                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+                "cap": "Image Credits: Nothing"
               },
               {
                 "t": "p",
-                "x": "La versión candidata de iOS 27.3 activa un indicador de función que habilita apps conversacionales por voz en HomeView."
+                "x": "El estuche de aluminio parece una grabadora de cinta retro y cuadrada con botones Talk y Record; sus Super Mics captan audio a hasta 5 metros (16 pies) de distancia. La app complementaria Essential (iOS, Android, Mac, web) transcribe, resume reuniones e identifica tareas pendientes, con seis plantillas de resumen. Una luz indicadora y un aviso sonoro en las llamadas señalan la grabación, aunque nada impide grabar conversaciones en persona sin consentimiento."
               },
               {
                 "t": "p",
-                "x": "HomeView de Apple funciona de forma muy parecida a CarPlay y permite a los usuarios acceder a determinadas apps de su iPhone. HomeView ya admite apps de audio y video optimizadas originalmente para CarPlay, y pronto funcionará con las apps de IA que han añadido compatibilidad con CarPlay."
-              },
-              {
-                "t": "p",
-                "x": "Apple añadió la integración de CarPlay para chatbots de terceros en iOS 26.4, y la mayoría de los grandes chatbots ya la admiten. Claude, ChatGPT, Gemini, Grok, Perplexity y Copilot pueden usarse en el coche."
-              },
-              {
-                "t": "p",
-                "x": "Esas mismas apps estarán disponibles en HomeView. Para hablar con ChatGPT o Claude en CarPlay hay que abrir la app correspondiente, y es probable que HomeView funcione igual. CarPlay no admite palabras de activación, así que, aunque Apple añade la opción de usar apps de IA en HomeView, no se trata de un sustituto de Siri."
-              },
-              {
-                "t": "p",
-                "x": "Las apps de IA en HomeView requerirán un iPhone con iOS 27.3 y un HomeView con el software 27.3. Se espera que las actualizaciones del software 27.3 lleguen ya la próxima semana."
+                "x": "El estuche almacena 53 horas de grabaciones en 512 MB y puede grabar 28 horas con una carga. Nothing lanzará una integración MCP para Essential y anunció una alianza con Granola. El precio es de $199 (£179) con 300 minutos gratuitos de transcripción al mes; los planes cuestan $69.99/año (1,200 minutos) o $149.99/año (ilimitado), y quienes compren en el lanzamiento obtienen 12 meses ilimitados gratis."
               }
             ]
           }
@@ -405,15 +365,15 @@
       }
     },
     {
-      "id": "apple-watch-live-rewind-privacy",
+      "id": "dex-pro-language-camera",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Apple Watch AI\n청취에 미국 두 주 조사",
-      "body": "미국 두 주가 Apple Watch AI 청취 기능의 사생활 침해를 문제 삼았다.",
-      "mini_headline": "Watch AI 청취, 조사 대상에",
+      "headline": "Dex Pro 카메라\nAI로 아이 언어 교육",
+      "body": "$279 Dex Pro는 사진으로 아이에게 외국어를 가르치는 AI 카메라다.",
+      "mini_headline": "Dex Pro 언어 카메라",
       "tool": "Gadgets",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/wearables/apple-watch-ai-listening-features-legal-scrutiny/",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
       "accent": "#0070f3",
       "motif": "headset",
       "full": {
@@ -421,239 +381,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-            "cap": "Klim Musalimov / Unsplash"
+            "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
           },
           {
             "t": "p",
-            "x": "Apple은 올해 초 새 스마트워치를 내놓으면서 오디오 인텔리전스 기능 몇 가지를 함께 발표했다. 가장 눈에 띄는 건 Live Rewind와 Siri Recap이다. 전자는 직전 15초 동안 오간 말을 되짚어 주는 기억 장치 노릇을 하고, 후자는 주변 대화를 들으며 내용을 기록한다. 그런데 직접 시험해 보니 예상보다 더 많은 것이 담겼다."
+            "x": "소형 AI-powered 카메라 Dex가 $279 Dex Pro로 돌아왔다. 사물을 찍으면 아이가 새 언어를 배우게 돕는 카메라다. 이번에는 소폭 개선에 그쳐 무게가 12퍼센트 줄었고, 배경 소음을 최대 90퍼센트까지 줄이는 새 마이크가 들어갔다."
           },
           {
             "t": "p",
-            "x": "404 Media가 조사해 보니 Siri Recap은 기자가 끼지도 않은 카페 안 대화까지 담아냈다. 이어 뉴햄프셔 법무부가 Apple의 새 오디오 인텔리전스 기능을 들여다보고 있다고 밝혔고, 일리노이 법무장관실은 피해 소비자에게 민원을 내라고 권했다."
-          },
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-            "cap": "Apple / Digital Trends"
+            "x": "새 소프트웨어 기능은 기존 Dex 사용자에게도 배포된다. 부모와 친구에게 음성 메모를 보내거나 사진으로 이야기 같은 활동을 시작할 수 있고, 보호자는 Dex Parents 앱에서 이를 관리한다. Dex 소프트웨어는 16개 언어와 30개가 넘는 방언을 지원한다."
           },
           {
             "t": "p",
-            "x": "Apple은 오디오를 녹음하거나 저장하지 않고 Siri Recap은 대화를 짧게 요약할 뿐이라고 설명한다. 다만 Live Rewind는 알림음과 애니메이션으로 주변 사람에게 작동 사실을 알리지만, Siri Recap은 듣기를 시작하거나 멈출 때 착용자에게만 알린다."
-          },
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-            "cap": "Apple / Digital Trends"
+            "x": "회사는 AI 카메라를 아이들의 정보 동반자에 가깝게 만들려 한다. Dex는 책 페이지 사진을 보고 이야기를 소리 내어 읽어 주고, 그림 그리기를 돕고, 글자를 한 획씩 가르치며, Dex FM으로 노래와 자장가도 들려준다. 색상은 빨강, 노랑에 새로 파랑이 더해졌고 새 충전 독도 함께 나온다."
           },
           {
             "t": "p",
-            "x": "Amazon의 웨어러블 Bee도 같은 논란을 겪었다. 프라이버시 전문가들은 늘 귀를 열어 둔 AI 에이전트가 민감한 개인 정보를 드러낼 수 있고, 그 정보가 길게 보아 어디에 쓰일지는 거의 알 길이 없다고 경고했다."
+            "x": "Freckle Smartphone처럼 Dex Pro도 핵심 기능을 AI 처리에 기대기 때문에 Wi-Fi나 테더링, 선택형 국제 모바일 요금제로 인터넷에 연결해야 한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Apple Watch AI listening\ndraws two states' scrutiny",
-          "body": "Apple Watch's Siri Recap and Live Rewind AI listening features have two US states raising privacy concerns.",
-          "mini_headline": "Watch AI listening under scrutiny",
+          "headline": "Dex Pro camera teaches\nkids languages with AI",
+          "body": "The $279 Dex Pro, a lighter AI camera teaching kids foreign words from photos, adds voice notes and AI story reading.",
+          "mini_headline": "Dex Pro language camera",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Klim Musalimov / Unsplash"
+                "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
               },
               {
                 "t": "p",
-                "x": "With the introduction of its new smartwatches earlier this year, Apple announced a couple of new audio intelligence features. Two of the most notable additions to the suite are Live Rewind and Siri Recap. The former acts somewhat like a memory that recalls what was said in the previous 15 seconds, while the latter keeps an ear open for the conversations happening around you and keeps a note of them. Tests, however, have shown that the feature captures more than you might anticipate."
+                "x": "Dex, a small AI-powered camera that helps kids learn new languages by taking photos of objects, is back with the $279 Dex Pro, a slightly improved version that weighs 12 percent less and includes a new microphone that can reduce up to 90 percent of background noise."
               },
               {
                 "t": "p",
-                "x": "Following an investigation by 404 Media, which found that Siri Recap captured conversations in a cafe that the reporter wasn't even a part of, New Hampshire's Department of Justice said it is reviewing Apple's new audio intelligence features, while the Illinois Attorney General's office encouraged affected consumers to file a complaint."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "New software features, also rolling out to existing Dex users, include sending voice notes to parents and friends, and using pictures to launch activities, including stories, which caregivers manage from the Dex Parents app. Dex's software supports 16 languages and over 30 dialects."
               },
               {
                 "t": "p",
-                "x": "Apple says audio isn't recorded or stored, and that Siri Recap only creates brief summaries of conversations. However, while Live Rewind plays a chime and shows an animation to alert people nearby, Siri Recap only notifies the wearer when it starts or stops listening."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "The company is pushing to make its AI cameras more like information companions for kids: Dex can read stories aloud from a photo of a book page, help with drawing and teach letters stroke by stroke, plus songs and lullabies through Dex FM. It comes in red, yellow and a new blue, and ships with a new charging dock."
               },
               {
                 "t": "p",
-                "x": "Amazon's Bee wearable has also raised similar concerns, and privacy experts have warned that such always-listening AI agents can expose your sensitive private information, with little clarity about how that information is used in the long run."
+                "x": "Like the Freckle Smartphone, Dex Pro relies on AI processing for its core features, so it needs an internet connection via Wi-Fi, tethering or an optional international mobile plan."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Apple Watch AI\n청취에 미국 두 주 조사",
-          "body": "미국 두 주가 Apple Watch AI 청취 기능의 사생활 침해를 문제 삼았다.",
-          "mini_headline": "Watch AI 청취, 조사 대상에",
+          "headline": "Dex Pro 카메라\nAI로 아이 언어 교육",
+          "body": "$279 Dex Pro는 사진으로 아이에게 외국어를 가르치는 AI 카메라다.",
+          "mini_headline": "Dex Pro 언어 카메라",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Klim Musalimov / Unsplash"
+                "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
               },
               {
                 "t": "p",
-                "x": "Apple은 올해 초 새 스마트워치를 내놓으면서 오디오 인텔리전스 기능 몇 가지를 함께 발표했다. 가장 눈에 띄는 건 Live Rewind와 Siri Recap이다. 전자는 직전 15초 동안 오간 말을 되짚어 주는 기억 장치 노릇을 하고, 후자는 주변 대화를 들으며 내용을 기록한다. 그런데 직접 시험해 보니 예상보다 더 많은 것이 담겼다."
+                "x": "소형 AI-powered 카메라 Dex가 $279 Dex Pro로 돌아왔다. 사물을 찍으면 아이가 새 언어를 배우게 돕는 카메라다. 이번에는 소폭 개선에 그쳐 무게가 12퍼센트 줄었고, 배경 소음을 최대 90퍼센트까지 줄이는 새 마이크가 들어갔다."
               },
               {
                 "t": "p",
-                "x": "404 Media가 조사해 보니 Siri Recap은 기자가 끼지도 않은 카페 안 대화까지 담아냈다. 이어 뉴햄프셔 법무부가 Apple의 새 오디오 인텔리전스 기능을 들여다보고 있다고 밝혔고, 일리노이 법무장관실은 피해 소비자에게 민원을 내라고 권했다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "새 소프트웨어 기능은 기존 Dex 사용자에게도 배포된다. 부모와 친구에게 음성 메모를 보내거나 사진으로 이야기 같은 활동을 시작할 수 있고, 보호자는 Dex Parents 앱에서 이를 관리한다. Dex 소프트웨어는 16개 언어와 30개가 넘는 방언을 지원한다."
               },
               {
                 "t": "p",
-                "x": "Apple은 오디오를 녹음하거나 저장하지 않고 Siri Recap은 대화를 짧게 요약할 뿐이라고 설명한다. 다만 Live Rewind는 알림음과 애니메이션으로 주변 사람에게 작동 사실을 알리지만, Siri Recap은 듣기를 시작하거나 멈출 때 착용자에게만 알린다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "회사는 AI 카메라를 아이들의 정보 동반자에 가깝게 만들려 한다. Dex는 책 페이지 사진을 보고 이야기를 소리 내어 읽어 주고, 그림 그리기를 돕고, 글자를 한 획씩 가르치며, Dex FM으로 노래와 자장가도 들려준다. 색상은 빨강, 노랑에 새로 파랑이 더해졌고 새 충전 독도 함께 나온다."
               },
               {
                 "t": "p",
-                "x": "Amazon의 웨어러블 Bee도 같은 논란을 겪었다. 프라이버시 전문가들은 늘 귀를 열어 둔 AI 에이전트가 민감한 개인 정보를 드러낼 수 있고, 그 정보가 길게 보아 어디에 쓰일지는 거의 알 길이 없다고 경고했다."
+                "x": "Freckle Smartphone처럼 Dex Pro도 핵심 기능을 AI 처리에 기대기 때문에 Wi-Fi나 테더링, 선택형 국제 모바일 요금제로 인터넷에 연결해야 한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Apple WatchのAI\n聴取機能に米2州が懸念",
-          "body": "Apple WatchのSiri RecapなどAI聴取機能に米2州が懸念を示した。",
-          "mini_headline": "Watch AI聴取に調査の目",
+          "headline": "Dex Proカメラ、\nAIで子どもに語学",
+          "body": "$279のDex Proは写真から子どもに外国語を教える軽量AIカメラだ。",
+          "mini_headline": "Dex Pro語学カメラ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Klim Musalimov / Unsplash"
+                "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
               },
               {
                 "t": "p",
-                "x": "Appleは今年初めに新しいスマートウォッチを発表した際、いくつかの新しいオーディオインテリジェンス機能を明らかにした。中でも注目すべき追加機能がLive RewindとSiri Recapだ。前者は直前15秒間に話された内容を呼び戻す記憶のような役割を果たし、後者は周囲で交わされる会話に耳を傾けて記録しておく。しかしテストでは、この機能が想像以上に多くを拾っていることがわかった。"
+                "x": "物を撮影すると子どもが新しい言語を学べる小型のAI-poweredカメラDexが、$279のDex Proとして戻ってきた。わずかに改良されたモデルで、重さは12パーセント軽くなり、背景ノイズを最大90パーセント低減できる新マイクを搭載する。"
               },
               {
                 "t": "p",
-                "x": "404 Mediaの調査で、Siri Recapが記者の参加していないカフェの会話まで拾っていたことが判明した。これを受けてニューハンプシャー州司法省はAppleの新しいオーディオインテリジェンス機能を調べていると述べ、イリノイ州司法長官室は影響を受けた消費者に苦情の申し立てを呼びかけた。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "既存のDexユーザーにも配信される新ソフトウェア機能には、保護者や友だちへのボイスメモ送信や、写真を使って物語などのアクティビティを始める機能があり、保護者はDex Parentsアプリで管理する。Dexのソフトウェアは16言語と30以上の方言に対応する。"
               },
               {
                 "t": "p",
-                "x": "Appleは音声を録音も保存もしておらず、Siri Recapは会話の短い要約を作成するだけだと説明している。ただし、Live Rewindがチャイム音とアニメーションで周囲の人に知らせるのに対し、Siri Recapは聞き取りの開始時と終了時に装着者に通知するだけだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "同社はAIカメラを子どもの情報コンパニオンに近づけようとしている。Dexは本のページの写真から物語を読み上げ、お絵かきを手伝い、文字を一画ずつ教えるほか、Dex FMで歌や子守歌も流す。カラーは赤、黄、新色の青で、新しい充電ドックが付属する。"
               },
               {
                 "t": "p",
-                "x": "AmazonのウェアラブルBeeも同様の懸念を招いており、プライバシーの専門家は、こうした常時聞き取り型のAIエージェントが機密性の高い個人情報を露出させかねず、その情報が長期的にどう使われるのかもほとんど明らかでないと警告している。"
+                "x": "Freckle Smartphoneと同様、Dex Proは主要機能をAI処理に頼るため、Wi-Fi、テザリング、またはオプションの国際モバイルプランによるインターネット接続が必要だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Apple Watch AI\n监听功能遭美国两州审视",
-          "body": "Apple Watch的Siri Recap等AI监听功能引发美国两州隐私担忧。",
-          "mini_headline": "Watch AI监听受审视",
+          "headline": "Dex Pro相机\n用AI教孩子学语言",
+          "body": "售价$279的Dex Pro是一款更轻的AI相机，可借照片教孩子外语。",
+          "mini_headline": "Dex Pro语言相机",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Klim Musalimov / Unsplash"
+                "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
               },
               {
                 "t": "p",
-                "x": "Apple今年早些时候推出新款智能手表时，发布了几项新的音频智能功能。其中最引人注目的两项是Live Rewind和Siri Recap。前者有点像记忆，可以回想前15秒说过的话；后者则会留意你周围发生的对话并记录下来。然而测试显示，这项功能捕捉到的内容比你预想的更多。"
+                "x": "Dex是一款小型AI-powered相机，可让孩子通过拍摄物体学习新语言，如今推出售价$279的Dex Pro。这一小幅升级版本重量减轻百分之十二，并配备可降低最多90%背景噪音的新麦克风。"
               },
               {
                 "t": "p",
-                "x": "404 Media调查发现，Siri Recap录下了一家咖啡馆里记者根本没有参与的对话。此后，新罕布什尔州司法部表示正在审查Apple的新音频智能功能，伊利诺伊州总检察长办公室则鼓励受影响的消费者提出投诉。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "新软件功能也将推送给现有Dex用户，包括向父母和朋友发送语音消息，以及用照片启动包括故事在内的活动，看护者可在Dex Parents应用中管理。Dex的软件支持16种语言和30多种方言。"
               },
               {
                 "t": "p",
-                "x": "Apple表示，音频不会被录制或存储，Siri Recap只会生成简短的对话摘要。不过，Live Rewind会播放提示音并显示动画来提醒附近的人，而Siri Recap只在开始或停止收听时通知佩戴者。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "公司正努力让AI相机更像孩子的信息伙伴：Dex能根据书页照片朗读故事、协助绘画、逐笔教写字母，还能通过Dex FM播放歌曲和摇篮曲。它有红色、黄色和新增的蓝色，并附带新的充电座。"
               },
               {
                 "t": "p",
-                "x": "Amazon的Bee可穿戴设备也引发过类似担忧。隐私专家警告，这类始终在听的AI智能体可能暴露你的敏感隐私信息，而这些信息长期会被如何使用却很不清楚。"
+                "x": "与Freckle Smartphone一样，Dex Pro的核心功能依赖AI处理，因此需要通过Wi-Fi、网络共享或可选的国际移动套餐连接互联网。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Dos estados examinan la escucha\ncon IA del Apple Watch",
-          "body": "Dos estados de EE. UU. cuestionan la privacidad de Siri Recap y Live Rewind, funciones de IA del Apple Watch.",
-          "mini_headline": "La escucha con IA del Watch, bajo examen",
+          "headline": "La cámara Dex Pro enseña\nidiomas a niños con AI",
+          "body": "La Dex Pro de $279, una cámara AI más ligera que enseña idiomas a niños con fotos, suma notas de voz.",
+          "mini_headline": "Cámara de idiomas Dex Pro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Klim Musalimov / Unsplash"
+                "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
               },
               {
                 "t": "p",
-                "x": "Con la presentación de sus nuevos relojes inteligentes a principios de este año, Apple anunció un par de nuevas funciones de inteligencia de audio. Dos de las incorporaciones más destacadas son Live Rewind y Siri Recap. La primera funciona como una especie de memoria que recuerda lo dicho en los 15 segundos anteriores, mientras que la segunda permanece atenta a las conversaciones que ocurren a tu alrededor y toma nota de ellas. Sin embargo, las pruebas han demostrado que la función capta más de lo que cabría esperar."
+                "x": "Dex, una pequeña cámara AI-powered que ayuda a los niños a aprender idiomas nuevos fotografiando objetos, vuelve con la Dex Pro de $279, una versión ligeramente mejorada que pesa un 12 por ciento menos e incluye un nuevo micrófono capaz de reducir hasta un 90 por ciento del ruido de fondo."
               },
               {
                 "t": "p",
-                "x": "Tras una investigación de 404 Media, que descubrió que Siri Recap captó conversaciones en una cafetería en las que el periodista ni siquiera participaba, el Departamento de Justicia de New Hampshire afirmó que está revisando las nuevas funciones de inteligencia de audio de Apple, mientras que la oficina del fiscal general de Illinois animó a los consumidores afectados a presentar una queja."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "Las nuevas funciones de software, que también llegan a los usuarios actuales de Dex, permiten enviar notas de voz a padres y amigos y usar fotos para iniciar actividades, incluidos cuentos, que los cuidadores gestionan desde la app Dex Parents. El software de Dex admite 16 idiomas y más de 30 dialectos."
               },
               {
                 "t": "p",
-                "x": "Apple afirma que el audio no se graba ni se almacena, y que Siri Recap solo crea breves resúmenes de las conversaciones. Sin embargo, mientras Live Rewind emite un sonido y muestra una animación para avisar a las personas cercanas, Siri Recap solo notifica a quien lo lleva puesto cuando empieza o deja de escuchar."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "La empresa busca que sus cámaras AI sean más bien compañeras de información para los niños: Dex puede leer en voz alta cuentos a partir de la foto de una página, ayudar a dibujar y enseñar letras trazo a trazo, además de canciones y nanas a través de Dex FM. Está disponible en rojo, amarillo y un nuevo azul, y viene con una nueva base de carga."
               },
               {
                 "t": "p",
-                "x": "El wearable Bee de Amazon también ha suscitado preocupaciones similares, y los expertos en privacidad advierten que estos agentes de IA que escuchan de forma permanente pueden exponer información privada sensible, sin apenas claridad sobre cómo se usa esa información a largo plazo."
+                "x": "Al igual que el Freckle Smartphone, la Dex Pro depende del procesamiento AI para sus funciones principales, por lo que necesita conexión a internet mediante Wi-Fi, anclaje de red o un plan móvil internacional opcional."
               }
             ]
           }
@@ -661,165 +555,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Apple Watch AI\n청취에 미국 두 주 조사",
-          "body": "Apple Watch AI 청취 기능에 미국 두 주가 사생활 우려를 제기했다.",
-          "mini_headline": "Watch AI 청취, 조사 대상에",
+          "headline": "Dex Pro 카메라\nAI로 아이 언어 교육",
+          "body": "$279 Dex Pro는 사진으로 아이에게 외국어를 가르치는 AI 카메라다.",
+          "mini_headline": "Dex Pro 언어 카메라",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Klim Musalimov / Unsplash"
+                "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
               },
               {
                 "t": "p",
-                "x": "Apple은 올해 초 새 스마트워치를 선보이며 새로운 오디오 인텔리전스 기능 몇 가지를 발표했다. 그중 가장 눈에 띄는 추가 기능은 Live Rewind와 Siri Recap이다. 전자는 직전 15초 동안 오간 말을 되짚어 주는 일종의 기억처럼 작동하고, 후자는 주변에서 오가는 대화에 귀를 열어 두고 내용을 기록한다. 그러나 테스트 결과 이 기능은 예상보다 더 많은 것을 담아내는 것으로 나타났다."
+                "x": "사물을 찍으면 아이가 새로운 언어를 배우도록 돕는 소형 AI-powered 카메라 Dex가 $279 Dex Pro로 돌아왔다. 소폭 개선된 버전으로, 무게는 12퍼센트 줄었고 배경 소음을 최대 90퍼센트까지 줄이는 새 마이크를 갖췄다."
               },
               {
                 "t": "p",
-                "x": "404 Media는 조사 과정에서 Siri Recap이 기자가 참여하지도 않은 카페 안 대화까지 담아낸 사실을 확인했다. 이후 뉴햄프셔 법무부는 Apple의 새 오디오 인텔리전스 기능을 검토하고 있다고 밝혔고, 일리노이 법무장관실은 피해를 본 소비자에게 민원을 제기하라고 권했다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "기존 Dex 사용자에게도 배포되는 새 소프트웨어 기능으로는 부모와 친구에게 음성 메모 보내기, 사진으로 이야기 등 활동 시작하기가 있으며, 보호자는 Dex Parents 앱에서 이를 관리한다. Dex 소프트웨어는 16개 언어와 30개가 넘는 방언을 지원한다."
               },
               {
                 "t": "p",
-                "x": "Apple은 오디오를 녹음하거나 저장하지 않으며, Siri Recap은 대화의 짧은 요약만 만든다고 설명한다. 하지만 Live Rewind는 주변 사람에게 알리려고 알림음을 내고 애니메이션을 보여 주는 반면, Siri Recap은 듣기를 시작하거나 멈출 때 착용자에게만 알린다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "회사는 AI 카메라를 아이들의 정보 동반자에 가깝게 만들려 한다. Dex는 책 페이지 사진을 보고 이야기를 소리 내어 읽어 주고, 그림 그리기를 돕고, 글자를 한 획씩 가르치며, Dex FM으로 노래와 자장가도 들려준다. 색상은 빨강, 노랑, 새로운 파랑이며 새 충전 독이 함께 제공된다."
               },
               {
                 "t": "p",
-                "x": "Amazon의 웨어러블 Bee도 비슷한 우려를 낳았다. 프라이버시 전문가들은 이처럼 늘 듣고 있는 AI 에이전트가 민감한 개인 정보를 노출할 수 있으며, 그 정보가 장기적으로 어떻게 쓰이는지는 거의 알 수 없다고 경고했다."
+                "x": "Freckle Smartphone처럼 Dex Pro도 핵심 기능을 AI 처리에 의존하므로 Wi-Fi, 테더링 또는 선택형 국제 모바일 요금제를 통한 인터넷 연결이 필요하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Apple WatchのAI\n聴取機能に米2州が懸念",
-          "body": "Apple WatchのSiri RecapなどAI聴取機能に米2州が懸念を示した。",
-          "mini_headline": "Watch AI聴取に調査の目",
+          "headline": "Dex Proカメラ、\nAIで子どもに語学",
+          "body": "$279のDex Proは写真から子どもに外国語を教える軽量AIカメラだ。",
+          "mini_headline": "Dex Pro語学カメラ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Klim Musalimov / Unsplash"
+                "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
               },
               {
                 "t": "p",
-                "x": "Appleは今年初めに新しいスマートウォッチを発表した際、いくつかの新しいオーディオインテリジェンス機能を明らかにした。中でも注目すべき追加機能がLive RewindとSiri Recapだ。前者は直前15秒間に話された内容を呼び戻す記憶のような役割を果たし、後者は周囲で交わされる会話に耳を傾けて記録しておく。しかしテストでは、この機能が想像以上に多くを拾っていることがわかった。"
+                "x": "物を撮影すると子どもが新しい言語を学べる小型のAI-poweredカメラDexが、$279のDex Proとして戻ってきた。わずかに改良されたモデルで、重さは12パーセント軽くなり、背景ノイズを最大90パーセント低減できる新マイクを搭載する。"
               },
               {
                 "t": "p",
-                "x": "404 Mediaの調査で、Siri Recapが記者の参加していないカフェの会話まで拾っていたことが判明した。これを受けてニューハンプシャー州司法省はAppleの新しいオーディオインテリジェンス機能を調べていると述べ、イリノイ州司法長官室は影響を受けた消費者に苦情の申し立てを呼びかけた。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "既存のDexユーザーにも配信される新ソフトウェア機能には、保護者や友だちへのボイスメモ送信や、写真を使って物語などのアクティビティを始める機能があり、保護者はDex Parentsアプリで管理する。Dexのソフトウェアは16言語と30以上の方言に対応する。"
               },
               {
                 "t": "p",
-                "x": "Appleは音声を録音も保存もしておらず、Siri Recapは会話の短い要約を作成するだけだと説明している。ただし、Live Rewindがチャイム音とアニメーションで周囲の人に知らせるのに対し、Siri Recapは聞き取りの開始時と終了時に装着者に通知するだけだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "同社はAIカメラを子どもの情報コンパニオンに近づけようとしている。Dexは本のページの写真から物語を読み上げ、お絵かきを手伝い、文字を一画ずつ教えるほか、Dex FMで歌や子守歌も流す。カラーは赤、黄、新色の青で、新しい充電ドックが付属する。"
               },
               {
                 "t": "p",
-                "x": "AmazonのウェアラブルBeeも同様の懸念を招いており、プライバシーの専門家は、こうした常時聞き取り型のAIエージェントが機密性の高い個人情報を露出させかねず、その情報が長期的にどう使われるのかもほとんど明らかでないと警告している。"
+                "x": "Freckle Smartphoneと同様、Dex Proは主要機能をAI処理に頼るため、Wi-Fi、テザリング、またはオプションの国際モバイルプランによるインターネット接続が必要だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Apple Watch AI\n监听功能遭美国两州审视",
-          "body": "Apple Watch的Siri Recap等AI监听功能引发美国两州隐私担忧。",
-          "mini_headline": "Watch AI监听受审视",
+          "headline": "Dex Pro相机\n用AI教孩子学语言",
+          "body": "售价$279的Dex Pro是一款更轻的AI相机，可借照片教孩子外语。",
+          "mini_headline": "Dex Pro语言相机",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Klim Musalimov / Unsplash"
+                "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
               },
               {
                 "t": "p",
-                "x": "Apple今年早些时候推出新款智能手表时，发布了几项新的音频智能功能。其中最引人注目的两项是Live Rewind和Siri Recap。前者有点像记忆，可以回想前15秒说过的话；后者则会留意你周围发生的对话并记录下来。然而测试显示，这项功能捕捉到的内容比你预想的更多。"
+                "x": "Dex是一款小型AI-powered相机，可让孩子通过拍摄物体学习新语言，如今推出售价$279的Dex Pro。这一小幅升级版本重量减轻百分之十二，并配备可降低最多90%背景噪音的新麦克风。"
               },
               {
                 "t": "p",
-                "x": "404 Media调查发现，Siri Recap录下了一家咖啡馆里记者根本没有参与的对话。此后，新罕布什尔州司法部表示正在审查Apple的新音频智能功能，伊利诺伊州总检察长办公室则鼓励受影响的消费者提出投诉。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "新软件功能也将推送给现有Dex用户，包括向父母和朋友发送语音消息，以及用照片启动包括故事在内的活动，看护者可在Dex Parents应用中管理。Dex的软件支持16种语言和30多种方言。"
               },
               {
                 "t": "p",
-                "x": "Apple表示，音频不会被录制或存储，Siri Recap只会生成简短的对话摘要。不过，Live Rewind会播放提示音并显示动画来提醒附近的人，而Siri Recap只在开始或停止收听时通知佩戴者。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "公司正努力让AI相机更像孩子的信息伙伴：Dex能根据书页照片朗读故事、协助绘画、逐笔教写字母，还能通过Dex FM播放歌曲和摇篮曲。它有红色、黄色和新增的蓝色，并附带新的充电座。"
               },
               {
                 "t": "p",
-                "x": "Amazon的Bee可穿戴设备也引发过类似担忧。隐私专家警告，这类始终在听的AI智能体可能暴露你的敏感隐私信息，而这些信息长期会被如何使用却很不清楚。"
+                "x": "与Freckle Smartphone一样，Dex Pro的核心功能依赖AI处理，因此需要通过Wi-Fi、网络共享或可选的国际移动套餐连接互联网。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Dos estados examinan la escucha\ncon IA del Apple Watch",
-          "body": "Dos estados de EE. UU. cuestionan la privacidad de Siri Recap y Live Rewind, funciones de IA del Apple Watch.",
-          "mini_headline": "La escucha con IA del Watch, bajo examen",
+          "headline": "La cámara Dex Pro enseña\nidiomas a niños con AI",
+          "body": "La Dex Pro de $279, una cámara AI más ligera que enseña idiomas a niños con fotos, suma notas de voz.",
+          "mini_headline": "Cámara de idiomas Dex Pro",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C720&ssl=1",
-                "cap": "Klim Musalimov / Unsplash"
+                "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
               },
               {
                 "t": "p",
-                "x": "Con la presentación de sus nuevos relojes inteligentes a principios de este año, Apple anunció un par de nuevas funciones de inteligencia de audio. Dos de las incorporaciones más destacadas son Live Rewind y Siri Recap. La primera funciona como una especie de memoria que recuerda lo dicho en los 15 segundos anteriores, mientras que la segunda permanece atenta a las conversaciones que ocurren a tu alrededor y toma nota de ellas. Sin embargo, las pruebas han demostrado que la función capta más de lo que cabría esperar."
+                "x": "Dex, una pequeña cámara AI-powered que ayuda a los niños a aprender idiomas nuevos fotografiando objetos, vuelve con la Dex Pro de $279, una versión ligeramente mejorada que pesa un 12 por ciento menos e incluye un nuevo micrófono capaz de reducir hasta un 90 por ciento del ruido de fondo."
               },
               {
                 "t": "p",
-                "x": "Tras una investigación de 404 Media, que descubrió que Siri Recap captó conversaciones en una cafetería en las que el periodista ni siquiera participaba, el Departamento de Justicia de New Hampshire afirmó que está revisando las nuevas funciones de inteligencia de audio de Apple, mientras que la oficina del fiscal general de Illinois animó a los consumidores afectados a presentar una queja."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-AI-recaps.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "Las nuevas funciones de software, que también llegan a los usuarios actuales de Dex, permiten enviar notas de voz a padres y amigos y usar fotos para iniciar actividades, incluidos cuentos, que los cuidadores gestionan desde la app Dex Parents. El software de Dex admite 16 idiomas y más de 30 dialectos."
               },
               {
                 "t": "p",
-                "x": "Apple afirma que el audio no se graba ni se almacena, y que Siri Recap solo crea breves resúmenes de las conversaciones. Sin embargo, mientras Live Rewind emite un sonido y muestra una animación para avisar a las personas cercanas, Siri Recap solo notifica a quien lo lleva puesto cuando empieza o deja de escuchar."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-Live-rewind.jpg?resize=2000%2C1200&ssl=1",
-                "cap": "Apple / Digital Trends"
+                "x": "La empresa busca que sus cámaras AI sean más bien compañeras de información para los niños: Dex puede leer en voz alta cuentos a partir de la foto de una página, ayudar a dibujar y enseñar letras trazo a trazo, además de canciones y nanas a través de Dex FM. Está disponible en rojo, amarillo y un nuevo azul, y viene con una nueva base de carga."
               },
               {
                 "t": "p",
-                "x": "El wearable Bee de Amazon también ha suscitado preocupaciones similares, y los expertos en privacidad advierten que estos agentes de IA que escuchan de forma permanente pueden exponer información privada sensible, sin apenas claridad sobre cómo se usa esa información a largo plazo."
+                "x": "Al igual que el Freckle Smartphone, la Dex Pro depende del procesamiento AI para sus funciones principales, por lo que necesita conexión a internet mediante Wi-Fi, anclaje de red o un plan móvil internacional opcional."
               }
             ]
           }
@@ -827,571 +677,165 @@
       }
     },
     {
-      "id": "claude-tello-drone-pilot",
+      "id": "amazon-rivr-delivery-robots",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Claude가 조종한\n$100 드론이 그림 찾아",
-      "body": "Claude가 Tello로 문을 지났지만 5.6초씩 생각해 단계당 9초 걸렸다.",
-      "mini_headline": "$100 드론 모는 Claude",
+      "headline": "Amazon 보행형 로봇\nAustin서 배송 시험",
+      "body": "Amazon이 인수한 RIVR의 보행 로봇으로 문앞 배송을 시험한다.",
+      "mini_headline": "Amazon의 문앞 배송 로봇",
       "tool": "Gadgets",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
       "accent": "#7928ca",
-      "motif": "headset",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-          },
-          {
-            "t": "p",
-            "x": "소프트웨어 개발자 Oleksandr Gorpynich는 $100짜리 Ryze Tello 드론을 Anthropic의 Claude에게 맡겼다. 드론은 평면도 없이 스스로 문을 지나 그림을 찾아냈다. 비행마다 단계당 약 9초씩 걸려 2분 안쪽에 그림을 찾았는데, 그 시간의 약 60%는 Claude가 생각하는 데 썼다."
-          },
-          {
-            "t": "video",
-            "yt": "37oPKedHoZQ"
-          },
-          {
-            "t": "p",
-            "x": "드론에는 전방 카메라 하나와 아래쪽 높이 센서가 달렸을 뿐 장애물 센서는 없다. 영상 디코딩은 개발자의 Mac이 맡고, 가장 최근 이미지에 Depth Anything V2를 돌린다. 깊이 값으로 볼 때 드론이 어떤 물체와 0.35 m 안으로 가까워질 것 같으면 충돌 방지 장치가 이동을 막는다. Claude는 명령을 직접 보내지 않고 도구 호출로 드론을 움직인다."
-          },
-          {
-            "t": "p",
-            "x": "단계당 약 9초 가운데 이미지에 0.5초, 깊이 모델에 0.1초, Claude의 판단에 5.6초, 실제 이동에 2~3초가 든다. Gorpynich는 실시간 비행이라면 드론 판단 대부분이 “밀리초 단위 지연으로 이뤄져야 한다”고 썼다."
-          },
-          {
-            "t": "p",
-            "x": "그가 먼저 꼽은 해법은 속도다. 전문 제공업체나 모델을 쓰면 언젠가 Mac에서 로컬로, 혹은 Nvidia Jetson 같은 하드웨어를 단 더 큰 드론에서 돌릴 수 있다. 그가 그리는 최종 목표는 허리케인 뒤 수색·구조 같은 위험한 일을 맡는 자율 드론이다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Claude flies a $100 drone\nto find a hidden picture",
-          "body": "Claude flew a sensorless Ryze Tello through a doorway, but 5.6 seconds of thinking stretched each step to 9 seconds.",
-          "mini_headline": "Claude pilots a $100 drone",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Software developer Oleksandr Gorpynich had Anthropic's Claude navigate a $100 Ryze Tello drone through a doorway and locate a picture all on its own, even without a floor plan. Each flight found the picture in less than two minutes at about 9 seconds per step, with Claude's thinking taking up about 60% of that."
-              },
-              {
-                "t": "video",
-                "yt": "37oPKedHoZQ"
-              },
-              {
-                "t": "p",
-                "x": "The drone has one forward camera and a downward height sensor, but no obstacle sensors. The developer's Mac decodes the video and runs Depth Anything V2 on the latest picture; if the depth reading shows the drone would end closer than 0.35 m to something, a collision guard refuses the move. Claude never sends the command itself, relying on tool calls instead."
-              },
-              {
-                "t": "p",
-                "x": "Of the approximately 9 seconds needed per step, only 0.5 seconds are needed for the picture, 0.1 for the depth model, 5.6 for Claude to decide, and 2 to 3 seconds to actually carry out the move. Gorpynich writes that in real-time flight, most drone decisions “must be made at millisecond latency.”"
-              },
-              {
-                "t": "p",
-                "x": "His first fix is speed: a specialized provider or model, which could eventually run locally on the Mac or on a larger drone with hardware like the Nvidia Jetson. The end goal, he argues, is autonomous drones taking on dangerous work such as search and rescue after hurricanes."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Claude가 조종한\n$100 드론이 그림 찾아",
-          "body": "Claude가 Tello로 문을 지났지만 5.6초씩 생각해 단계당 9초 걸렸다.",
-          "mini_headline": "$100 드론 모는 Claude",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "소프트웨어 개발자 Oleksandr Gorpynich는 $100짜리 Ryze Tello 드론을 Anthropic의 Claude에게 맡겼다. 드론은 평면도 없이 스스로 문을 지나 그림을 찾아냈다. 비행마다 단계당 약 9초씩 걸려 2분 안쪽에 그림을 찾았는데, 그 시간의 약 60%는 Claude가 생각하는 데 썼다."
-              },
-              {
-                "t": "video",
-                "yt": "37oPKedHoZQ"
-              },
-              {
-                "t": "p",
-                "x": "드론에는 전방 카메라 하나와 아래쪽 높이 센서가 달렸을 뿐 장애물 센서는 없다. 영상 디코딩은 개발자의 Mac이 맡고, 가장 최근 이미지에 Depth Anything V2를 돌린다. 깊이 값으로 볼 때 드론이 어떤 물체와 0.35 m 안으로 가까워질 것 같으면 충돌 방지 장치가 이동을 막는다. Claude는 명령을 직접 보내지 않고 도구 호출로 드론을 움직인다."
-              },
-              {
-                "t": "p",
-                "x": "단계당 약 9초 가운데 이미지에 0.5초, 깊이 모델에 0.1초, Claude의 판단에 5.6초, 실제 이동에 2~3초가 든다. Gorpynich는 실시간 비행이라면 드론 판단 대부분이 “밀리초 단위 지연으로 이뤄져야 한다”고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "그가 먼저 꼽은 해법은 속도다. 전문 제공업체나 모델을 쓰면 언젠가 Mac에서 로컬로, 혹은 Nvidia Jetson 같은 하드웨어를 단 더 큰 드론에서 돌릴 수 있다. 그가 그리는 최종 목표는 허리케인 뒤 수색·구조 같은 위험한 일을 맡는 자율 드론이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Claudeが操る\n$100ドローンで絵を探す",
-          "body": "ClaudeはRyze Telloで扉を抜けたが、5.6秒の思考で1歩に9秒かかった。",
-          "mini_headline": "Claudeが$100ドローンを操縦",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "ソフトウェア開発者のOleksandr Gorpynichは、AnthropicのClaudeに$100のRyze Telloドローンを操縦させ、間取り図なしで自力でドアを抜けて絵を見つけさせた。各フライトでは1ステップ約9秒のペースで2分足らずで絵を見つけ、その約60%をClaudeの思考が占めた。"
-              },
-              {
-                "t": "video",
-                "yt": "37oPKedHoZQ"
-              },
-              {
-                "t": "p",
-                "x": "このドローンには前方カメラ1台と下向きの高度センサーがあるが、障害物センサーはない。開発者のMacが映像をデコードし、最新の画像にDepth Anything V2を実行する。深度の読み取りからドローンが何かに0.35 m 未満まで近づくと判断されると、衝突ガードが移動を拒否する。Claude自身はコマンドを送らず、ツール呼び出しに頼る。"
-              },
-              {
-                "t": "p",
-                "x": "1ステップに必要な約9秒のうち、画像に0.5秒、深度モデルに0.1秒、Claudeの判断に5.6秒、実際の移動に2〜3秒かかる。Gorpynichは、リアルタイム飛行ではドローンの判断の大半が「ミリ秒単位の遅延で行われなければならない」と書いている。"
-              },
-              {
-                "t": "p",
-                "x": "彼が最初に挙げる改善策は速度だ。専用のプロバイダーやモデルを使えば、いずれMac上でローカルに、あるいはNvidia Jetsonのようなハードウェアを積んだ大型ドローン上で動かせる可能性がある。最終的な目標は、ハリケーン後の捜索救助のような危険な仕事を担う自律型ドローンだと彼は主張する。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Claude驾驶\n$100无人机寻找隐藏图片",
-          "body": "Claude驾驶无传感器的Ryze Tello穿过门口，但5.6秒的思考让每步耗时9秒。",
-          "mini_headline": "Claude操控$100无人机",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "软件开发者Oleksandr Gorpynich让Anthropic的Claude操控一架$100的Ryze Tello无人机，在没有平面图的情况下自主穿过门口并找到一幅图片。每次飞行都在不到两分钟内找到图片，每步约9秒，其中约60%的时间用于Claude思考。"
-              },
-              {
-                "t": "video",
-                "yt": "37oPKedHoZQ"
-              },
-              {
-                "t": "p",
-                "x": "这架无人机有一个前置摄像头和一个朝下的高度传感器，但没有避障传感器。开发者的Mac负责解码视频，并对最新画面运行Depth Anything V2；如果深度读数显示无人机最终会与某物相距不到0.35 m，防撞机制就会拒绝该动作。Claude从不直接发送指令，而是依靠工具调用。"
-              },
-              {
-                "t": "p",
-                "x": "每步所需的约9秒中，画面只需0.5秒，深度模型0.1秒，Claude决策5.6秒，实际执行动作2到3秒。Gorpynich写道，在实时飞行中，大多数无人机决策“必须在毫秒级延迟内做出”。"
-              },
-              {
-                "t": "p",
-                "x": "他的首要改进是速度：采用专门的服务商或模型，最终可能在Mac上本地运行，或在搭载Nvidia Jetson等硬件的更大型无人机上运行。他认为，最终目标是让自主无人机承担飓风过后搜救等危险工作。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Claude pilota un dron de $100\npara hallar una imagen oculta",
-          "body": "Claude llevó un Ryze Tello sin sensores por una puerta; pensar 5.6 segundos alargó cada paso a 9 segundos.",
-          "mini_headline": "Claude pilota un dron de $100",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El desarrollador de software Oleksandr Gorpynich hizo que Claude, de Anthropic, guiara un dron Ryze Tello de $100 a través de una puerta y localizara una imagen por sí solo, incluso sin un plano. Cada vuelo encontró la imagen en menos de dos minutos, a unos 9 segundos por paso, y el razonamiento de Claude ocupó cerca del 60% de ese tiempo."
-              },
-              {
-                "t": "video",
-                "yt": "37oPKedHoZQ"
-              },
-              {
-                "t": "p",
-                "x": "El dron tiene una cámara frontal y un sensor de altura orientado hacia abajo, pero ningún sensor de obstáculos. El Mac del desarrollador decodifica el video y ejecuta Depth Anything V2 sobre la imagen más reciente; si la lectura de profundidad indica que el dron quedaría a menos de 0.35 m de algo, un sistema anticolisión rechaza el movimiento. Claude nunca envía la orden directamente, sino que recurre a llamadas a herramientas."
-              },
-              {
-                "t": "p",
-                "x": "De los aproximadamente 9 segundos que requiere cada paso, solo 0.5 segundos corresponden a la imagen, 0.1 al modelo de profundidad, 5.6 a la decisión de Claude y de 2 a 3 segundos a ejecutar el movimiento. Gorpynich escribe que, en vuelo en tiempo real, la mayoría de las decisiones de un dron “deben tomarse con una latencia de milisegundos”."
-              },
-              {
-                "t": "p",
-                "x": "Su primera solución es la velocidad: un proveedor o modelo especializado, que con el tiempo podría ejecutarse localmente en el Mac o en un dron más grande con hardware como Nvidia Jetson. El objetivo final, sostiene, son drones autónomos que asuman trabajos peligrosos como la búsqueda y el rescate tras huracanes."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Claude가 조종한\n$100 드론이 그림 찾다",
-          "body": "Claude가 Tello로 문을 지났지만 5.6초 사고로 단계당 9초 걸렸다.",
-          "mini_headline": "$100 드론 모는 Claude",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "소프트웨어 개발자 Oleksandr Gorpynich는 Anthropic의 Claude에게 $100짜리 Ryze Tello 드론을 맡겨, 평면도 없이도 스스로 문을 통과해 그림을 찾게 했다. 매 비행에서 단계당 약 9초 속도로 2분이 안 돼 그림을 찾았고, 그 시간의 약 60%를 Claude의 사고가 차지했다."
-              },
-              {
-                "t": "video",
-                "yt": "37oPKedHoZQ"
-              },
-              {
-                "t": "p",
-                "x": "드론에는 전방 카메라 하나와 아래를 향한 높이 센서가 있지만 장애물 센서는 없다. 개발자의 Mac이 영상을 디코딩하고 최신 이미지에 Depth Anything V2를 돌린다. 깊이 측정값상 드론이 어떤 물체와 0.35 m 이내로 가까워질 것으로 나오면 충돌 방지 장치가 이동을 거부한다. Claude는 명령을 직접 보내지 않고 도구 호출에 의존한다."
-              },
-              {
-                "t": "p",
-                "x": "단계당 필요한 약 9초 가운데 이미지에는 0.5초, 깊이 모델에는 0.1초, Claude의 판단에는 5.6초, 실제 이동에는 2~3초가 걸린다. Gorpynich는 실시간 비행에서 드론의 판단 대부분이 “밀리초 단위 지연으로 이뤄져야 한다”고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "그가 내놓은 첫 해법은 속도다. 전문 제공업체나 모델을 쓰면 결국 Mac에서 로컬로, 혹은 Nvidia Jetson 같은 하드웨어를 갖춘 더 큰 드론에서 돌릴 수 있다. 그가 말하는 최종 목표는 허리케인 이후 수색·구조처럼 위험한 일을 맡는 자율 드론이다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Claudeが操る\n$100ドローンで絵を探す",
-          "body": "ClaudeはRyze Telloで扉を抜けたが、5.6秒の思考で1歩に9秒かかった。",
-          "mini_headline": "Claudeが$100ドローンを操縦",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "ソフトウェア開発者のOleksandr Gorpynichは、AnthropicのClaudeに$100のRyze Telloドローンを操縦させ、間取り図なしで自力でドアを抜けて絵を見つけさせた。各フライトでは1ステップ約9秒のペースで2分足らずで絵を見つけ、その約60%をClaudeの思考が占めた。"
-              },
-              {
-                "t": "video",
-                "yt": "37oPKedHoZQ"
-              },
-              {
-                "t": "p",
-                "x": "このドローンには前方カメラ1台と下向きの高度センサーがあるが、障害物センサーはない。開発者のMacが映像をデコードし、最新の画像にDepth Anything V2を実行する。深度の読み取りからドローンが何かに0.35 m 未満まで近づくと判断されると、衝突ガードが移動を拒否する。Claude自身はコマンドを送らず、ツール呼び出しに頼る。"
-              },
-              {
-                "t": "p",
-                "x": "1ステップに必要な約9秒のうち、画像に0.5秒、深度モデルに0.1秒、Claudeの判断に5.6秒、実際の移動に2〜3秒かかる。Gorpynichは、リアルタイム飛行ではドローンの判断の大半が「ミリ秒単位の遅延で行われなければならない」と書いている。"
-              },
-              {
-                "t": "p",
-                "x": "彼が最初に挙げる改善策は速度だ。専用のプロバイダーやモデルを使えば、いずれMac上でローカルに、あるいはNvidia Jetsonのようなハードウェアを積んだ大型ドローン上で動かせる可能性がある。最終的な目標は、ハリケーン後の捜索救助のような危険な仕事を担う自律型ドローンだと彼は主張する。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Claude驾驶\n$100无人机寻找隐藏图片",
-          "body": "Claude驾驶无传感器的Ryze Tello穿过门口，但5.6秒的思考让每步耗时9秒。",
-          "mini_headline": "Claude操控$100无人机",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "软件开发者Oleksandr Gorpynich让Anthropic的Claude操控一架$100的Ryze Tello无人机，在没有平面图的情况下自主穿过门口并找到一幅图片。每次飞行都在不到两分钟内找到图片，每步约9秒，其中约60%的时间用于Claude思考。"
-              },
-              {
-                "t": "video",
-                "yt": "37oPKedHoZQ"
-              },
-              {
-                "t": "p",
-                "x": "这架无人机有一个前置摄像头和一个朝下的高度传感器，但没有避障传感器。开发者的Mac负责解码视频，并对最新画面运行Depth Anything V2；如果深度读数显示无人机最终会与某物相距不到0.35 m，防撞机制就会拒绝该动作。Claude从不直接发送指令，而是依靠工具调用。"
-              },
-              {
-                "t": "p",
-                "x": "每步所需的约9秒中，画面只需0.5秒，深度模型0.1秒，Claude决策5.6秒，实际执行动作2到3秒。Gorpynich写道，在实时飞行中，大多数无人机决策“必须在毫秒级延迟内做出”。"
-              },
-              {
-                "t": "p",
-                "x": "他的首要改进是速度：采用专门的服务商或模型，最终可能在Mac上本地运行，或在搭载Nvidia Jetson等硬件的更大型无人机上运行。他认为，最终目标是让自主无人机承担飓风过后搜救等危险工作。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Claude pilota un dron de $100\npara hallar una imagen oculta",
-          "body": "Claude llevó un Ryze Tello sin sensores por una puerta; pensar 5.6 segundos alargó cada paso a 9 segundos.",
-          "mini_headline": "Claude pilota un dron de $100",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
-              },
-              {
-                "t": "p",
-                "x": "El desarrollador de software Oleksandr Gorpynich hizo que Claude, de Anthropic, guiara un dron Ryze Tello de $100 a través de una puerta y localizara una imagen por sí solo, incluso sin un plano. Cada vuelo encontró la imagen en menos de dos minutos, a unos 9 segundos por paso, y el razonamiento de Claude ocupó cerca del 60% de ese tiempo."
-              },
-              {
-                "t": "video",
-                "yt": "37oPKedHoZQ"
-              },
-              {
-                "t": "p",
-                "x": "El dron tiene una cámara frontal y un sensor de altura orientado hacia abajo, pero ningún sensor de obstáculos. El Mac del desarrollador decodifica el video y ejecuta Depth Anything V2 sobre la imagen más reciente; si la lectura de profundidad indica que el dron quedaría a menos de 0.35 m de algo, un sistema anticolisión rechaza el movimiento. Claude nunca envía la orden directamente, sino que recurre a llamadas a herramientas."
-              },
-              {
-                "t": "p",
-                "x": "De los aproximadamente 9 segundos que requiere cada paso, solo 0.5 segundos corresponden a la imagen, 0.1 al modelo de profundidad, 5.6 a la decisión de Claude y de 2 a 3 segundos a ejecutar el movimiento. Gorpynich escribe que, en vuelo en tiempo real, la mayoría de las decisiones de un dron “deben tomarse con una latencia de milisegundos”."
-              },
-              {
-                "t": "p",
-                "x": "Su primera solución es la velocidad: un proveedor o modelo especializado, que con el tiempo podría ejecutarse localmente en el Mac o en un dron más grande con hardware como Nvidia Jetson. El objetivo final, sostiene, son drones autónomos que asuman trabajos peligrosos como la búsqueda y el rescate tras huracanes."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "olympus-pen-ep1-vibe-revive",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "바이브 코딩으로\n되살린 PEN E-P1",
-      "body": "한 레딧 사용자가 AI 바이브 코딩으로 고장 난 PEN E-P1을 살려냈다.",
-      "mini_headline": "바이브 코딩으로 Olympus 부활",
-      "tool": "Gadgets",
-      "source": "Digital Camera World",
-      "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/ai-vibe-coding-used-to-bring-olympus-compact-mirrorless-camera-back-from-the-dead",
-      "accent": "#2ec5c5",
       "motif": "headset",
       "full": {
         "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-            "cap": "Olympus PEN E-P1은 2009년에 출시됐지만, 이 작은 MFT 카메라는 아직 쓸모가 있다! (이미지 제공: James Artaius)"
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
           },
           {
             "t": "p",
-            "x": "한 Reddit 사용자가 ‘바이브 코딩’으로 고장 난 Olympus PEN E-P1을 되살린 과정을 자세히 올렸다. 4/3 Rumors가 소개한 이 Reddit 게시물의 작성자는 u/__ilia다. 그는 카메라 IBIS에 결함이 생겨 쓸 수 없게 됐고, 수리비가 카메라 값보다 더 든다고 설명했다."
+            "x": "Amazon은 이미 드론으로 고객 마당에 택배를 배송한다. 이번에는 연석 옆에 세운 차량에서 집 현관 계단까지 택배를 옮기는 네 발 로봇을 현장에서 시험한다. 로봇은 Amazon 배송 기사와 함께 일하도록 만들어졌다. 기사가 차량에 남아 다음 정차지 택배를 정리하는 등 다른 업무에 시간을 더 쓰게 하는 게 목표다."
           },
           {
             "t": "p",
-            "x": "Olympus PEN E-P1은 2009년에 나왔다. PEN 시리즈 최초의 디지털 모델이자 Olympus의 첫 렌즈 교환식 Micro Four Thirds 카메라다. 12.3-MP MFT 센서로 사양은 평범했지만, 지금도 고급 기능으로 꼽히는 센서 시프트 기술을 넣었다."
+            "x": "Amazon은 올해 초 RIVR라는 “피지컬 AI·로보틱스 기업”을 인수한 뒤 자사 시설 안에서 소규모 배송 시험을 시작했다. 이번 Austin, Texas 현장 시험으로 실제 환경까지 범위를 넓혔다. 올해 초 Boston Dynamics도 등에 컨베이어 벨트 액세서리를 단 사족 로봇 Spot 개량형으로 배송 기사와 비슷한 시험을 하는 중이라고 밝혔다. Amazon 로봇도 비슷한 사족 설계로 인도와 계단, 악천후로 미끄러운 노면 같은 장애물을 지날 수 있다. 다만 발 대신 바퀴를 달아 짧은 배송 구간은 더 빨리 오간다."
           },
           {
             "t": "p",
-            "x": "그는 다른 개조 작업자 두 명의 작업에서 힌트를 얻어, 바이브 코딩으로 커스텀 펌웨어를 만들고 카메라의 IBIS를 꺼 버렸다. 바디 내 손떨림 보정은 사라졌지만 카메라는 제대로 돌아간다. 깜박이던 IS 아이콘이 없어졌고 사진은 더 선명해졌으며 부팅도 빨라졌다."
-          },
-          {
-            "t": "p",
-            "x": "바이브 코딩 얘기는 대개 기능 추가나 개선에 쏠리고, 수리로 낡은 기기를 되살리는 쪽은 덜 주목받는다. 그래도 이 역시 펌웨어 작업의 중요한 몫이다. 펌웨어는 업그레이드뿐 아니라 고장을 고치는 일이기도 하다."
-          },
-          {
-            "t": "p",
-            "x": "늘 그렇듯 커스텀 펌웨어는 카메라 제조사가 지원하지 않는다. 보증이 무효가 될 수 있고, 기기가 아예 먹통이 될 수도 있다. 나라면 내 카메라 어디에도 커스텀 펌웨어를 올리지 않겠다. 다만 이 Olympus E-P1은 어차피 제대로 작동하지 않았으니 잃을 게 적은 프로젝트였다. 그러니 궁금해진다. 바이브 코딩 덕에 고장 난 소비자 기기가 다시 살아나는 장면을 보게 될까?"
+            "x": "실제 고객에게 배송하는 이번 초기 시험에서는 Amazon Safety Ambassadors가 로봇을 감독하며 효용을 점검하고 제대로 작동하는지 확인한다. 다만 Amazon은 “이번 시험 기간 로봇이 관여하는 배송을 받고 싶지 않은 고객은 고객 서비스팀에 연락해 제외를 요청할 수 있다”고 밝혔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Vibe coding revives\nan Olympus PEN E-P1",
-          "body": "A Redditor used AI vibe coding to bring a faulty Olympus PEN E-P1 compact mirrorless camera back from the dead.",
-          "mini_headline": "Vibe coding revives an Olympus",
+          "headline": "Amazon tests legged\ndelivery robots in Austin",
+          "body": "Amazon is field-testing legged robots from acquired robotics firm RIVR that carry packages to customers' doors.",
+          "mini_headline": "Amazon's doorstep robots",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-                "cap": "The Olympus PEN E-P1 was launched way back in 2009, but there's life in this little MFT camera yet! (Image credit: James Artaius)"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
               },
               {
                 "t": "p",
-                "x": "A Redditor has detailed their experience using ‘vibe coding’ to jumpstart an Olympus PEN E-P1 that had developed a fault. The Reddit post, highlighted by 4/3 Rumors, was made by u/__ilia, who explained that their camera’s IBIS had developed a fault, rendering the device useless, and that fixing it would exceed the camera’s value."
+                "x": "Amazon already uses drones to deliver packages to customers’ yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home’s front steps. The robots are designed to work alongside Amazon delivery drivers with the goal of giving them more time to focus on other tasks, such as remaining in the vehicle and organizing packages for upcoming stops."
               },
               {
                 "t": "p",
-                "x": "The Olympus PEN E-P1 launched in 2009. It wasn’t just the first digital incarnation of the brand’s PEN series, but it was also Olympus’ first interchangeable-lens Micro Four Thirds camera. It was built around a modest 12.3-MP MFT sensor, but featured sensor shift technology, something that is still considered a premium feature today."
+                "x": "After acquiring a “physical AI and robotics company” called RIVR earlier this year, Amazon started small-scale delivery tests inside its facilities but is now expanding to real-world environments as part of these new field tests in Austin, Texas. Earlier this year, Boston Dynamics announced it was conducting similar tests with delivery drivers using a version of its robotic quadruped Spot upgraded with a conveyor belt accessory on its back. Amazon’s robot features a similar quadruped design allowing it to navigate sidewalks, stairs, and other obstacles including slippery conditions as a result of bad weather, but it uses wheels instead of feet, which could help expedite its short delivery runs."
               },
               {
                 "t": "p",
-                "x": "Inspired by the work of two other modders, the Redditor’s solution was to disable the camera’s IBIS by vibe coding custom firmware. The result is a camera that doesn’t have in-body image stabilization, but does work: no blinking IS icon, sharper photos, and a camera that boots up quicker."
-              },
-              {
-                "t": "p",
-                "x": "The conversation around vibe coding tends to focus on adding or upgrading features, not breathing new life into old tech with fixes. After all, that’s an important part of the firmware process; it isn’t just about upgrading, it’s also about fixing problems."
-              },
-              {
-                "t": "p",
-                "x": "As always, custom firmware is not supported by camera manufacturers, can void warranties, and can even brick devices. Personally, I would never load custom firmware onto any of my cameras. But this Olympus E-P1 was a low-risk project, because it didn’t work properly anyway. This does pose the question: Could we be about to see a resurrection of broken consumer tech due to vibe coding?"
+                "x": "As part of these initial tests to actual customers, the robots are being supervised by Amazon Safety Ambassadors who will monitor their efficacy and ensure the bots are functioning properly. However, Amazon says customers who “prefer not to receive deliveries involving robots during these tests can opt out by contacting our customer service team.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "바이브 코딩으로\n되살린 PEN E-P1",
-          "body": "한 레딧 사용자가 AI 바이브 코딩으로 고장 난 PEN E-P1을 살려냈다.",
-          "mini_headline": "바이브 코딩으로 Olympus 부활",
+          "headline": "Amazon 보행형 로봇\nAustin서 배송 시험",
+          "body": "Amazon이 인수한 RIVR의 보행 로봇으로 문앞 배송을 시험한다.",
+          "mini_headline": "Amazon의 문앞 배송 로봇",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-                "cap": "Olympus PEN E-P1은 2009년에 출시됐지만, 이 작은 MFT 카메라는 아직 쓸모가 있다! (이미지 제공: James Artaius)"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
               },
               {
                 "t": "p",
-                "x": "한 Reddit 사용자가 ‘바이브 코딩’으로 고장 난 Olympus PEN E-P1을 되살린 과정을 자세히 올렸다. 4/3 Rumors가 소개한 이 Reddit 게시물의 작성자는 u/__ilia다. 그는 카메라 IBIS에 결함이 생겨 쓸 수 없게 됐고, 수리비가 카메라 값보다 더 든다고 설명했다."
+                "x": "Amazon은 이미 드론으로 고객 마당에 택배를 배송한다. 이번에는 연석 옆에 세운 차량에서 집 현관 계단까지 택배를 옮기는 네 발 로봇을 현장에서 시험한다. 로봇은 Amazon 배송 기사와 함께 일하도록 만들어졌다. 기사가 차량에 남아 다음 정차지 택배를 정리하는 등 다른 업무에 시간을 더 쓰게 하는 게 목표다."
               },
               {
                 "t": "p",
-                "x": "Olympus PEN E-P1은 2009년에 나왔다. PEN 시리즈 최초의 디지털 모델이자 Olympus의 첫 렌즈 교환식 Micro Four Thirds 카메라다. 12.3-MP MFT 센서로 사양은 평범했지만, 지금도 고급 기능으로 꼽히는 센서 시프트 기술을 넣었다."
+                "x": "Amazon은 올해 초 RIVR라는 “피지컬 AI·로보틱스 기업”을 인수한 뒤 자사 시설 안에서 소규모 배송 시험을 시작했다. 이번 Austin, Texas 현장 시험으로 실제 환경까지 범위를 넓혔다. 올해 초 Boston Dynamics도 등에 컨베이어 벨트 액세서리를 단 사족 로봇 Spot 개량형으로 배송 기사와 비슷한 시험을 하는 중이라고 밝혔다. Amazon 로봇도 비슷한 사족 설계로 인도와 계단, 악천후로 미끄러운 노면 같은 장애물을 지날 수 있다. 다만 발 대신 바퀴를 달아 짧은 배송 구간은 더 빨리 오간다."
               },
               {
                 "t": "p",
-                "x": "그는 다른 개조 작업자 두 명의 작업에서 힌트를 얻어, 바이브 코딩으로 커스텀 펌웨어를 만들고 카메라의 IBIS를 꺼 버렸다. 바디 내 손떨림 보정은 사라졌지만 카메라는 제대로 돌아간다. 깜박이던 IS 아이콘이 없어졌고 사진은 더 선명해졌으며 부팅도 빨라졌다."
-              },
-              {
-                "t": "p",
-                "x": "바이브 코딩 얘기는 대개 기능 추가나 개선에 쏠리고, 수리로 낡은 기기를 되살리는 쪽은 덜 주목받는다. 그래도 이 역시 펌웨어 작업의 중요한 몫이다. 펌웨어는 업그레이드뿐 아니라 고장을 고치는 일이기도 하다."
-              },
-              {
-                "t": "p",
-                "x": "늘 그렇듯 커스텀 펌웨어는 카메라 제조사가 지원하지 않는다. 보증이 무효가 될 수 있고, 기기가 아예 먹통이 될 수도 있다. 나라면 내 카메라 어디에도 커스텀 펌웨어를 올리지 않겠다. 다만 이 Olympus E-P1은 어차피 제대로 작동하지 않았으니 잃을 게 적은 프로젝트였다. 그러니 궁금해진다. 바이브 코딩 덕에 고장 난 소비자 기기가 다시 살아나는 장면을 보게 될까?"
+                "x": "실제 고객에게 배송하는 이번 초기 시험에서는 Amazon Safety Ambassadors가 로봇을 감독하며 효용을 점검하고 제대로 작동하는지 확인한다. 다만 Amazon은 “이번 시험 기간 로봇이 관여하는 배송을 받고 싶지 않은 고객은 고객 서비스팀에 연락해 제외를 요청할 수 있다”고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "バイブコーディングで\n蘇ったPEN E-P1",
-          "body": "RedditユーザーがAIのバイブコーディングで故障したPEN E-P1を復活させた。",
-          "mini_headline": "バイブコーディングでOlympus復活",
+          "headline": "Amazon、Austinで\n脚型配送ロボット試験",
+          "body": "Amazonが買収したRIVRの脚型ロボットで、玄関先への荷物配送を実地試験している。",
+          "mini_headline": "Amazonの玄関先ロボット",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-                "cap": "Olympus PEN E-P1は2009年に発売されたが、この小さなMFTカメラはまだまだ現役だ!(画像クレジット:James Artaius)"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
               },
               {
                 "t": "p",
-                "x": "あるRedditユーザーが、故障したOlympus PEN E-P1を「バイブコーディング」で復活させた経験を詳しく紹介した。4/3 Rumorsが取り上げたこのReddit投稿はu/__iliaによるもので、カメラのIBISが故障して使えなくなり、修理費がカメラの価値を上回ると説明している。"
+                "x": "Amazonはすでにドローンで顧客の庭に荷物を届けているが、今度は路肩に停めた車両から住宅の玄関前の階段まで荷物を運ぶ四足ロボットの実地試験を始めた。ロボットはAmazonの配達ドライバーと協働するよう設計されており、ドライバーが車内にとどまり次の配達先の荷物を整理するなど、ほかの作業に時間を割けるようにする狙いだ。"
               },
               {
                 "t": "p",
-                "x": "Olympus PEN E-P1は2009年に発売された。同ブランドのPENシリーズ初のデジタルモデルであるだけでなく、Olympus初のレンズ交換式Micro Four Thirdsカメラでもあった。控えめな12.3-MPのMFTセンサーを中心に設計されたが、今も上位機能とされるセンサーシフト技術を備えていた。"
+                "x": "Amazonは今年初めに「フィジカルAIとロボティクスの企業」RIVRを買収した後、自社施設内で小規模な配送試験を始めたが、今回のAustin, Texasでの実地試験で現実の環境へと範囲を広げている。今年初めにはBoston Dynamicsも、背中にベルトコンベアのアクセサリーを付けた四足ロボットSpotの改良版を使い、配達ドライバーと同様の試験を行っていると発表した。Amazonのロボットも同様の四足設計で、歩道や階段、悪天候で滑りやすい路面などの障害を越えられるが、足の代わりに車輪を使うため、短い配達区間を速くこなせる可能性がある。"
               },
               {
                 "t": "p",
-                "x": "ほかの2人の改造者の取り組みに触発され、このユーザーはバイブコーディングでカスタムファームウェアを作り、カメラのIBISを無効にするという解決策をとった。結果としてボディ内手ぶれ補正はないものの、ちゃんと動くカメラになった。ISアイコンの点滅は消え、写真はよりシャープになり、起動も速くなった。"
-              },
-              {
-                "t": "p",
-                "x": "バイブコーディングをめぐる議論は、修理で古い機器に新たな命を吹き込むことよりも、機能の追加や強化に偏りがちだ。だが修理はファームウェアの重要な役割であり、アップグレードだけでなく問題を直すこともその目的である。"
-              },
-              {
-                "t": "p",
-                "x": "いつものことだが、カスタムファームウェアはカメラメーカーのサポート対象外で、保証が無効になることもあれば、機器が文鎮化することさえある。個人的には、自分のカメラにカスタムファームウェアを入れることは決してない。だがこのOlympus E-P1はそもそも正常に動いていなかったため、リスクの低いプロジェクトだった。ここで疑問が浮かぶ。バイブコーディングによって、壊れた消費者向け機器が復活する時代が来るのだろうか。"
+                "x": "実際の顧客を対象としたこの初期試験では、Amazon Safety Ambassadorsがロボットを監督し、有効性を確認して正常に動作しているかを見守る。ただしAmazonは、「試験期間中にロボットが関わる配達を受け取りたくない顧客は、カスタマーサービスチームに連絡すればオプトアウトできる」としている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "氛围编程让\nPEN E-P1重获新生",
-          "body": "一位Reddit用户借助AI氛围编程，让故障的Olympus PEN E-P1起死回生。",
-          "mini_headline": "氛围编程复活Olympus",
+          "headline": "Amazon在Austin\n测试足式送货机器人",
+          "body": "Amazon正用收购的RIVR足式机器人进行实地测试，把包裹送到顾客门口。",
+          "mini_headline": "Amazon的送货上门机器人",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-                "cap": "Olympus PEN E-P1早在2009年就已发布，但这台小巧的MFT相机仍有生命力！（图片来源：James Artaius）"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
               },
               {
                 "t": "p",
-                "x": "一位Reddit用户详细介绍了自己用“氛围编程”让一台出了故障的Olympus PEN E-P1重新启动的经历。这篇由4/3 Rumors关注报道的Reddit帖子出自u/__ilia，他解释说，相机的IBIS出现故障，导致设备无法使用，而维修费用会超过相机本身的价值。"
+                "x": "Amazon已在用无人机把包裹送到顾客院子里，如今又在实地测试一款四足机器人，把包裹从停在路边的车辆送到住宅门前台阶。这些机器人旨在与Amazon送货司机协同工作，让司机有更多时间处理其他任务，例如留在车内为接下来的站点整理包裹。"
               },
               {
                 "t": "p",
-                "x": "Olympus PEN E-P1于2009年发布。它不仅是该品牌PEN系列的首款数码机型，也是Olympus首款可换镜头的Micro Four Thirds相机。它采用一块规格平平的12.3-MP MFT传感器，却配备了传感器位移技术，这在今天仍被视为高端功能。"
+                "x": "Amazon今年早些时候收购了名为RIVR的“物理AI与机器人公司”，随后在自家设施内开展小规模配送测试，如今借助在Austin, Texas的新一轮实地测试扩展到真实环境。今年早些时候，Boston Dynamics也宣布正与送货司机开展类似测试，使用的是背部加装传送带配件的四足机器人Spot升级版。Amazon的机器人同样采用四足设计，能通过人行道、楼梯以及恶劣天气造成的湿滑路面等障碍，但它用轮子代替脚，或有助于加快短途配送。"
               },
               {
                 "t": "p",
-                "x": "受另外两位改装者的启发，这位Reddit用户的解决办法是用氛围编程编写定制固件，关闭相机的IBIS。结果是相机虽然没有了机身防抖，却能正常工作：IS图标不再闪烁，照片更清晰，开机也更快。"
-              },
-              {
-                "t": "p",
-                "x": "围绕氛围编程的讨论往往集中在添加或升级功能上，而不是通过修复让旧设备焕发新生。毕竟，这是固件工作的重要部分：它不只是升级，也是修复问题。"
-              },
-              {
-                "t": "p",
-                "x": "一如既往，定制固件不受相机厂商支持，可能导致保修失效，甚至让设备变砖。就我个人而言，我绝不会给自己的任何相机刷入定制固件。但这台Olympus E-P1本来就无法正常工作，因此是一个低风险项目。这也引出一个问题：我们是否即将看到损坏的消费电子产品借助氛围编程重获新生？"
+                "x": "在这些面向真实顾客的初期测试中，机器人由Amazon Safety Ambassadors监督，他们将评估其效能并确保机器人正常运行。不过Amazon表示，“在测试期间不希望接收涉及机器人的配送的顾客，可联系我们的客服团队选择退出。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "El vibe coding revive\nuna Olympus PEN E-P1",
-          "body": "Un usuario de Reddit usó vibe coding con IA para revivir una Olympus PEN E-P1 averiada, una compacta sin espejo.",
-          "mini_headline": "El vibe coding revive una Olympus",
+          "headline": "Amazon prueba robots con patas\npara entregas en Austin",
+          "body": "Amazon prueba robots con patas de RIVR, empresa que adquirió, que llevan paquetes a la puerta de los clientes.",
+          "mini_headline": "Los robots de Amazon a domicilio",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-                "cap": "La Olympus PEN E-P1 salió al mercado en 2009, ¡pero a esta pequeña cámara MFT aún le queda vida! (Crédito de imagen: James Artaius)"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
               },
               {
                 "t": "p",
-                "x": "Un usuario de Reddit ha detallado su experiencia usando el ‘vibe coding’ para reactivar una Olympus PEN E-P1 que había sufrido una avería. La publicación en Reddit, destacada por 4/3 Rumors, la hizo u/__ilia, quien explicó que el IBIS de su cámara había fallado, lo que dejaba el dispositivo inservible, y que repararlo costaría más que el valor de la cámara."
+                "x": "Amazon ya usa drones para entregar paquetes en los jardines de los clientes, pero ahora prueba sobre el terreno un robot de cuatro patas que lleva los paquetes desde un vehículo estacionado junto a la acera hasta los escalones de entrada de una casa. Los robots están diseñados para trabajar junto a los repartidores de Amazon con el objetivo de darles más tiempo para otras tareas, como permanecer en el vehículo y organizar los paquetes de las próximas paradas."
               },
               {
                 "t": "p",
-                "x": "La Olympus PEN E-P1 se lanzó en 2009. No fue solo la primera encarnación digital de la serie PEN de la marca, sino también la primera cámara Micro Four Thirds de objetivos intercambiables de Olympus. Se construyó en torno a un modesto sensor MFT de 12.3-MP, pero incorporaba tecnología de desplazamiento del sensor, algo que todavía hoy se considera una función de gama alta."
+                "x": "Tras adquirir a principios de este año una “empresa de AI física y robótica” llamada RIVR, Amazon comenzó pruebas de entrega a pequeña escala en sus instalaciones, pero ahora se extiende a entornos reales como parte de estas nuevas pruebas de campo en Austin, Texas. A principios de este año, Boston Dynamics anunció que realizaba pruebas similares con repartidores usando una versión de su cuadrúpedo robótico Spot mejorada con un accesorio de cinta transportadora en el lomo. El robot de Amazon tiene un diseño cuadrúpedo similar que le permite sortear aceras, escaleras y otros obstáculos, incluidas superficies resbaladizas por el mal tiempo, pero usa ruedas en lugar de pies, lo que podría agilizar sus cortos trayectos de entrega."
               },
               {
                 "t": "p",
-                "x": "Inspirado por el trabajo de otros dos modders, la solución del usuario fue desactivar el IBIS de la cámara creando con vibe coding un firmware personalizado. El resultado es una cámara sin estabilización de imagen en el cuerpo, pero que funciona: sin el icono IS parpadeando, con fotos más nítidas y un arranque más rápido."
-              },
-              {
-                "t": "p",
-                "x": "La conversación sobre el vibe coding suele centrarse en añadir o mejorar funciones, no en dar nueva vida a tecnología antigua mediante reparaciones. Al fin y al cabo, esa es una parte importante del proceso del firmware: no se trata solo de actualizar, sino también de corregir problemas."
-              },
-              {
-                "t": "p",
-                "x": "Como siempre, el firmware personalizado no cuenta con el respaldo de los fabricantes de cámaras, puede anular la garantía e incluso dejar los dispositivos inservibles. Personalmente, nunca instalaría firmware personalizado en ninguna de mis cámaras. Pero esta Olympus E-P1 era un proyecto de bajo riesgo, porque de todos modos no funcionaba bien. Esto plantea la pregunta: ¿estamos a punto de ver la resurrección de tecnología de consumo averiada gracias al vibe coding?"
+                "x": "En estas pruebas iniciales con clientes reales, los robots están supervisados por Amazon Safety Ambassadors, que vigilarán su eficacia y se asegurarán de que funcionan correctamente. No obstante, Amazon afirma que los clientes que “prefieran no recibir entregas con robots durante estas pruebas pueden darse de baja contactando con nuestro equipo de atención al cliente”."
               }
             ]
           }
@@ -1399,141 +843,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "바이브 코딩으로\n되살린 PEN E-P1",
-          "body": "레딧 사용자가 AI 바이브 코딩으로 고장 난 PEN E-P1을 되살렸다.",
-          "mini_headline": "바이브 코딩으로 Olympus 부활",
+          "headline": "Amazon 보행형 로봇\nAustin서 배송 시험",
+          "body": "Amazon이 인수한 RIVR의 보행 로봇으로 문앞 배송을 시험한다.",
+          "mini_headline": "Amazon의 문앞 배송 로봇",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-                "cap": "Olympus PEN E-P1은 2009년에 출시됐지만, 이 작은 MFT 카메라는 아직 쓸모가 있다! (이미지 제공: James Artaius)"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
               },
               {
                 "t": "p",
-                "x": "한 Reddit 사용자가 ‘바이브 코딩’으로 고장 난 Olympus PEN E-P1을 되살린 경험을 자세히 공개했다. 4/3 Rumors가 소개한 이 Reddit 게시물은 u/__ilia가 올린 것으로, 그는 카메라의 IBIS에 결함이 생겨 기기를 쓸 수 없게 됐고 수리 비용이 카메라 값보다 더 든다고 설명했다."
+                "x": "Amazon은 이미 드론으로 고객 마당에 택배를 배송하고 있지만, 이제는 연석 옆에 세운 차량에서 집 현관 계단까지 택배를 옮기는 네 발 로봇을 현장 시험하고 있다. 로봇은 Amazon 배송 기사와 함께 일하도록 설계됐으며, 기사가 차량에 머물며 다음 정차지의 택배를 정리하는 등 다른 업무에 더 많은 시간을 쓰게 하는 것이 목표다."
               },
               {
                 "t": "p",
-                "x": "Olympus PEN E-P1은 2009년에 출시됐다. 이 브랜드 PEN 시리즈의 첫 디지털 모델이자, Olympus 최초의 렌즈 교환식 Micro Four Thirds 카메라였다. 12.3-MP MFT 센서라는 평범한 사양을 기반으로 했지만, 지금도 고급 기능으로 꼽히는 센서 시프트 기술을 갖췄다."
+                "x": "Amazon은 올해 초 RIVR라는 “피지컬 AI·로보틱스 기업”을 인수한 뒤 자사 시설 안에서 소규모 배송 시험을 시작했고, 이번 Austin, Texas 현장 시험으로 실제 환경까지 범위를 넓히고 있다. 올해 초 Boston Dynamics도 등에 컨베이어 벨트 액세서리를 단 사족 로봇 Spot 개량형으로 배송 기사와 비슷한 시험을 하고 있다고 밝혔다. Amazon 로봇도 비슷한 사족 설계로 인도와 계단, 악천후로 미끄러운 노면 같은 장애물을 지날 수 있지만, 발 대신 바퀴를 써 짧은 배송 구간을 더 빠르게 오갈 수 있다."
               },
               {
                 "t": "p",
-                "x": "다른 두 개조 작업자의 작업에서 영감을 받은 이 사용자는 바이브 코딩으로 커스텀 펌웨어를 만들어 카메라의 IBIS를 끄는 방법을 택했다. 그 결과 바디 내 손떨림 보정은 없지만 제대로 작동하는 카메라가 됐다. 깜박이는 IS 아이콘이 사라졌고, 사진은 더 선명해졌으며, 부팅도 빨라졌다."
-              },
-              {
-                "t": "p",
-                "x": "바이브 코딩을 둘러싼 논의는 대개 기능을 추가하거나 개선하는 데 쏠리고, 수리로 오래된 기기에 새 생명을 불어넣는 쪽에는 관심이 덜하다. 하지만 이는 펌웨어 작업의 중요한 부분이다. 펌웨어는 업그레이드만이 아니라 문제를 고치는 일이기도 하다."
-              },
-              {
-                "t": "p",
-                "x": "늘 그렇듯 커스텀 펌웨어는 카메라 제조사가 지원하지 않으며, 보증이 무효가 될 수 있고 기기가 아예 먹통이 될 수도 있다. 개인적으로 나는 내 카메라 어디에도 커스텀 펌웨어를 올리지 않을 것이다. 하지만 이 Olympus E-P1은 어차피 제대로 작동하지 않았기에 위험이 적은 프로젝트였다. 그렇다면 이런 질문이 생긴다. 바이브 코딩 덕분에 고장 난 소비자 기기가 되살아나는 모습을 보게 될까?"
+                "x": "실제 고객을 대상으로 한 이번 초기 시험에서는 Amazon Safety Ambassadors가 로봇을 감독하며 효용을 점검하고 제대로 작동하는지 확인한다. 다만 Amazon은 “이번 시험 기간 로봇이 관여하는 배송을 받고 싶지 않은 고객은 고객 서비스팀에 연락해 제외를 요청할 수 있다”고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "バイブコーディングで\n蘇ったPEN E-P1",
-          "body": "RedditユーザーがAIのバイブコーディングで故障したPEN E-P1を復活させた。",
-          "mini_headline": "バイブコーディングでOlympus復活",
+          "headline": "Amazon、Austinで\n脚型配送ロボット試験",
+          "body": "Amazonが買収したRIVRの脚型ロボットで、玄関先への荷物配送を実地試験している。",
+          "mini_headline": "Amazonの玄関先ロボット",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-                "cap": "Olympus PEN E-P1は2009年に発売されたが、この小さなMFTカメラはまだまだ現役だ!(画像クレジット:James Artaius)"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
               },
               {
                 "t": "p",
-                "x": "あるRedditユーザーが、故障したOlympus PEN E-P1を「バイブコーディング」で復活させた経験を詳しく紹介した。4/3 Rumorsが取り上げたこのReddit投稿はu/__iliaによるもので、カメラのIBISが故障して使えなくなり、修理費がカメラの価値を上回ると説明している。"
+                "x": "Amazonはすでにドローンで顧客の庭に荷物を届けているが、今度は路肩に停めた車両から住宅の玄関前の階段まで荷物を運ぶ四足ロボットの実地試験を始めた。ロボットはAmazonの配達ドライバーと協働するよう設計されており、ドライバーが車内にとどまり次の配達先の荷物を整理するなど、ほかの作業に時間を割けるようにする狙いだ。"
               },
               {
                 "t": "p",
-                "x": "Olympus PEN E-P1は2009年に発売された。同ブランドのPENシリーズ初のデジタルモデルであるだけでなく、Olympus初のレンズ交換式Micro Four Thirdsカメラでもあった。控えめな12.3-MPのMFTセンサーを中心に設計されたが、今も上位機能とされるセンサーシフト技術を備えていた。"
+                "x": "Amazonは今年初めに「フィジカルAIとロボティクスの企業」RIVRを買収した後、自社施設内で小規模な配送試験を始めたが、今回のAustin, Texasでの実地試験で現実の環境へと範囲を広げている。今年初めにはBoston Dynamicsも、背中にベルトコンベアのアクセサリーを付けた四足ロボットSpotの改良版を使い、配達ドライバーと同様の試験を行っていると発表した。Amazonのロボットも同様の四足設計で、歩道や階段、悪天候で滑りやすい路面などの障害を越えられるが、足の代わりに車輪を使うため、短い配達区間を速くこなせる可能性がある。"
               },
               {
                 "t": "p",
-                "x": "ほかの2人の改造者の取り組みに触発され、このユーザーはバイブコーディングでカスタムファームウェアを作り、カメラのIBISを無効にするという解決策をとった。結果としてボディ内手ぶれ補正はないものの、ちゃんと動くカメラになった。ISアイコンの点滅は消え、写真はよりシャープになり、起動も速くなった。"
-              },
-              {
-                "t": "p",
-                "x": "バイブコーディングをめぐる議論は、修理で古い機器に新たな命を吹き込むことよりも、機能の追加や強化に偏りがちだ。だが修理はファームウェアの重要な役割であり、アップグレードだけでなく問題を直すこともその目的である。"
-              },
-              {
-                "t": "p",
-                "x": "いつものことだが、カスタムファームウェアはカメラメーカーのサポート対象外で、保証が無効になることもあれば、機器が文鎮化することさえある。個人的には、自分のカメラにカスタムファームウェアを入れることは決してない。だがこのOlympus E-P1はそもそも正常に動いていなかったため、リスクの低いプロジェクトだった。ここで疑問が浮かぶ。バイブコーディングによって、壊れた消費者向け機器が復活する時代が来るのだろうか。"
+                "x": "実際の顧客を対象としたこの初期試験では、Amazon Safety Ambassadorsがロボットを監督し、有効性を確認して正常に動作しているかを見守る。ただしAmazonは、「試験期間中にロボットが関わる配達を受け取りたくない顧客は、カスタマーサービスチームに連絡すればオプトアウトできる」としている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "氛围编程让\nPEN E-P1重获新生",
-          "body": "一位Reddit用户借助AI氛围编程，让故障的Olympus PEN E-P1起死回生。",
-          "mini_headline": "氛围编程复活Olympus",
+          "headline": "Amazon在Austin\n测试足式送货机器人",
+          "body": "Amazon正用收购的RIVR足式机器人进行实地测试，把包裹送到顾客门口。",
+          "mini_headline": "Amazon的送货上门机器人",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-                "cap": "Olympus PEN E-P1早在2009年就已发布，但这台小巧的MFT相机仍有生命力！（图片来源：James Artaius）"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
               },
               {
                 "t": "p",
-                "x": "一位Reddit用户详细介绍了自己用“氛围编程”让一台出了故障的Olympus PEN E-P1重新启动的经历。这篇由4/3 Rumors关注报道的Reddit帖子出自u/__ilia，他解释说，相机的IBIS出现故障，导致设备无法使用，而维修费用会超过相机本身的价值。"
+                "x": "Amazon已在用无人机把包裹送到顾客院子里，如今又在实地测试一款四足机器人，把包裹从停在路边的车辆送到住宅门前台阶。这些机器人旨在与Amazon送货司机协同工作，让司机有更多时间处理其他任务，例如留在车内为接下来的站点整理包裹。"
               },
               {
                 "t": "p",
-                "x": "Olympus PEN E-P1于2009年发布。它不仅是该品牌PEN系列的首款数码机型，也是Olympus首款可换镜头的Micro Four Thirds相机。它采用一块规格平平的12.3-MP MFT传感器，却配备了传感器位移技术，这在今天仍被视为高端功能。"
+                "x": "Amazon今年早些时候收购了名为RIVR的“物理AI与机器人公司”，随后在自家设施内开展小规模配送测试，如今借助在Austin, Texas的新一轮实地测试扩展到真实环境。今年早些时候，Boston Dynamics也宣布正与送货司机开展类似测试，使用的是背部加装传送带配件的四足机器人Spot升级版。Amazon的机器人同样采用四足设计，能通过人行道、楼梯以及恶劣天气造成的湿滑路面等障碍，但它用轮子代替脚，或有助于加快短途配送。"
               },
               {
                 "t": "p",
-                "x": "受另外两位改装者的启发，这位Reddit用户的解决办法是用氛围编程编写定制固件，关闭相机的IBIS。结果是相机虽然没有了机身防抖，却能正常工作：IS图标不再闪烁，照片更清晰，开机也更快。"
-              },
-              {
-                "t": "p",
-                "x": "围绕氛围编程的讨论往往集中在添加或升级功能上，而不是通过修复让旧设备焕发新生。毕竟，这是固件工作的重要部分：它不只是升级，也是修复问题。"
-              },
-              {
-                "t": "p",
-                "x": "一如既往，定制固件不受相机厂商支持，可能导致保修失效，甚至让设备变砖。就我个人而言，我绝不会给自己的任何相机刷入定制固件。但这台Olympus E-P1本来就无法正常工作，因此是一个低风险项目。这也引出一个问题：我们是否即将看到损坏的消费电子产品借助氛围编程重获新生？"
+                "x": "在这些面向真实顾客的初期测试中，机器人由Amazon Safety Ambassadors监督，他们将评估其效能并确保机器人正常运行。不过Amazon表示，“在测试期间不希望接收涉及机器人的配送的顾客，可联系我们的客服团队选择退出。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "El vibe coding revive\nuna Olympus PEN E-P1",
-          "body": "Un usuario de Reddit usó vibe coding con IA para revivir una Olympus PEN E-P1 averiada, una compacta sin espejo.",
-          "mini_headline": "El vibe coding revive una Olympus",
+          "headline": "Amazon prueba robots con patas\npara entregas en Austin",
+          "body": "Amazon prueba robots con patas de RIVR, empresa que adquirió, que llevan paquetes a la puerta de los clientes.",
+          "mini_headline": "Los robots de Amazon a domicilio",
           "full": {
             "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi.jpg",
-                "cap": "La Olympus PEN E-P1 salió al mercado en 2009, ¡pero a esta pequeña cámara MFT aún le queda vida! (Crédito de imagen: James Artaius)"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
               },
               {
                 "t": "p",
-                "x": "Un usuario de Reddit ha detallado su experiencia usando el ‘vibe coding’ para reactivar una Olympus PEN E-P1 que había sufrido una avería. La publicación en Reddit, destacada por 4/3 Rumors, la hizo u/__ilia, quien explicó que el IBIS de su cámara había fallado, lo que dejaba el dispositivo inservible, y que repararlo costaría más que el valor de la cámara."
+                "x": "Amazon ya usa drones para entregar paquetes en los jardines de los clientes, pero ahora prueba sobre el terreno un robot de cuatro patas que lleva los paquetes desde un vehículo estacionado junto a la acera hasta los escalones de entrada de una casa. Los robots están diseñados para trabajar junto a los repartidores de Amazon con el objetivo de darles más tiempo para otras tareas, como permanecer en el vehículo y organizar los paquetes de las próximas paradas."
               },
               {
                 "t": "p",
-                "x": "La Olympus PEN E-P1 se lanzó en 2009. No fue solo la primera encarnación digital de la serie PEN de la marca, sino también la primera cámara Micro Four Thirds de objetivos intercambiables de Olympus. Se construyó en torno a un modesto sensor MFT de 12.3-MP, pero incorporaba tecnología de desplazamiento del sensor, algo que todavía hoy se considera una función de gama alta."
+                "x": "Tras adquirir a principios de este año una “empresa de AI física y robótica” llamada RIVR, Amazon comenzó pruebas de entrega a pequeña escala en sus instalaciones, pero ahora se extiende a entornos reales como parte de estas nuevas pruebas de campo en Austin, Texas. A principios de este año, Boston Dynamics anunció que realizaba pruebas similares con repartidores usando una versión de su cuadrúpedo robótico Spot mejorada con un accesorio de cinta transportadora en el lomo. El robot de Amazon tiene un diseño cuadrúpedo similar que le permite sortear aceras, escaleras y otros obstáculos, incluidas superficies resbaladizas por el mal tiempo, pero usa ruedas en lugar de pies, lo que podría agilizar sus cortos trayectos de entrega."
               },
               {
                 "t": "p",
-                "x": "Inspirado por el trabajo de otros dos modders, la solución del usuario fue desactivar el IBIS de la cámara creando con vibe coding un firmware personalizado. El resultado es una cámara sin estabilización de imagen en el cuerpo, pero que funciona: sin el icono IS parpadeando, con fotos más nítidas y un arranque más rápido."
-              },
-              {
-                "t": "p",
-                "x": "La conversación sobre el vibe coding suele centrarse en añadir o mejorar funciones, no en dar nueva vida a tecnología antigua mediante reparaciones. Al fin y al cabo, esa es una parte importante del proceso del firmware: no se trata solo de actualizar, sino también de corregir problemas."
-              },
-              {
-                "t": "p",
-                "x": "Como siempre, el firmware personalizado no cuenta con el respaldo de los fabricantes de cámaras, puede anular la garantía e incluso dejar los dispositivos inservibles. Personalmente, nunca instalaría firmware personalizado en ninguna de mis cámaras. Pero esta Olympus E-P1 era un proyecto de bajo riesgo, porque de todos modos no funcionaba bien. Esto plantea la pregunta: ¿estamos a punto de ver la resurrección de tecnología de consumo averiada gracias al vibe coding?"
+                "x": "En estas pruebas iniciales con clientes reales, los robots están supervisados por Amazon Safety Ambassadors, que vigilarán su eficacia y se asegurarán de que funcionan correctamente. No obstante, Amazon afirma que los clientes que “prefieran no recibir entregas con robots durante estas pruebas pueden darse de baja contactando con nuestro equipo de atención al cliente”."
               }
             ]
           }

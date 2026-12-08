@@ -15595,6 +15595,151 @@
           "x": "XとSpaceXAIでデザイン責任者を務めるBenji Taylorは、発表の投稿に一行だけ返した。\"on our benchmark\" please be serious."
         }
       ]
+    },
+    "design/canva-cora-agent-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+          "cap": "CoraはCanva全体のテンプレートを参照してデザインを生成できる。"
+        },
+        {
+          "t": "p",
+          "x": "Canvaは、自社のフォーマットとツールをより深く理解する新しいAIエージェントでプラットフォームを強化すると発表した。CoraというこのAIエージェントは、Canvaのクリエイティブスイートを使ってプレゼンテーション、ドキュメント、シート、ウェブサイト、ソーシャルメディア投稿、動画などを生成し、ユーザーはプロンプトやCanvaのエディタで出力を調整できる。"
+        },
+        {
+          "t": "p",
+          "x": "Coraは、Canvaが四月に大型アップデートAI 2.0の一環として投入し、コストとサーバー負荷への懸念から間もなく停止したAIアシスタントの後継だ。効率の劣るサブエージェントを使うのではなく、プラットフォーム全体で動く単一のエージェントであり、Canvaにとっての運用コストは90パーセント以上安い。"
+        },
+        {
+          "t": "p",
+          "x": "「それ[Cora]は、あなたのブランドが何か、デザインの中で画像がどうなっているか、テンプレートとは何か、アニメーション、オーディオ、動画、グラフィック、フォントがどういうものかを理解しており、それらすべてを自ら直接操作できる」と、共同創業者で最高製品責任者のCameron Adamsは語った。"
+        },
+        {
+          "t": "p",
+          "x": "Coraは入力中に関連するテンプレートを提示し、Canvaによれば、Coraがクリエイターのテンプレートを使うたびに報酬を支払う。複数ステップの指示に従い、バックグラウンドで動作し、編集可能な個別の要素からデザインを組み立てる。Coraは米国(US)、カナダ、英国(UK)、オーストラリア、ニュージーランドの無料・有料ユーザーに順次提供される。"
+        }
+      ]
+    },
+    "design/smashing-ds-docs-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AIエージェントがデザインシステムのドキュメントを読むと何が起きるのか。zeroheightのState of AI in Design Systemsレポートでは、実務者123人のうち82%がチームでAIを使っていると答え、48%はすでにMCPサーバーを運用しているが、ドキュメントを「非常にAI-ready」と評価したのは17%にとどまった。Luke Murphyは、AIエージェントにドキュメントを読ませ、開発者が尋ねそうなことを質問する無料ツールDS ARCを作った。"
+        },
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+          "cap": "DS ARC"
+        },
+        {
+          "t": "p",
+          "x": "数百のデザインシステムを対象に約1,000回実行した結果、エージェントをつまずかせ続けたのは仕組みではなく文章だった。最も多かったのは抜け、特にpropsで、パイロット実行では四つのシステムのうち三つがpropsの質問にまったく答えられなかった。繰り返し尋ねた際の文章による回答で共通する単語は28から61%にすぎず、「keyboard accessible」はどのキーが何をするかを一度も示さなかった。"
+        },
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+          "cap": "zeroheightのデモ用デザインシステムBaselineにおける、テキストで書かれたProps。"
+        },
+        {
+          "t": "p",
+          "x": "解決策はDesign System Documentation Spec(DSDS)に基づく。APIをデータとしてページに載せ、ルールの強さ(must、must-not、should、should-not)を明示し、許されないことを書き、キーの名前を挙げる。生成できるものは生成し、デザインとコードが食い違うときは、エージェントがそのずれを指摘して止まるべきだ。"
+        }
+      ]
+    },
+    "design/nurb-ios-printable-parts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+        },
+        {
+          "t": "p",
+          "x": "nurbは無料のiPhone・iPadアプリのバージョン1.2.0をリリースした。キー入力、音声入力、写真の送信でAIエージェントに3D プリント可能な部品を依頼し、結果を3D 表示で確認できる。このアプリはMac向けnurbデスクトップアプリケーションのコンパニオンで、デスクトップ版はユーザーがすでに料金を払っているAIエージェント(Claude Code、Codex、Gemini、Cursor、Grok)を、各モデルを印刷上の制約に照らして検証するCAD環境につなぐ。"
+        },
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+          "cap": "nurbのデスクトップ表示。画像提供:nurb。"
+        },
+        {
+          "t": "p",
+          "x": "各部品は短いPython関数として書かれ、そのデフォルト値が調整可能なパラメータになる。形状はbuild123dを介し、Open CASCADE Technology(OCCT)カーネル上のB-repソリッドとして保存される。推定値は、誰かがノギスで確認するまでフラグが付いたままになる。"
+        },
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+          "cap": "Iphone上のnurb表示。画像提供:nurb。"
+        },
+        {
+          "t": "p",
+          "x": "ソリッドモデルには、45度を超えるオーバーハング、最小肉厚、反りのリスク、造形サイズへの収まりなど十五のルールが適用される。nurbは印刷時間とフィラメントの見積もりにBambu Studio、OrcaSlicer、PrusaSlicerのローカルコピーを使い、27のプリンタープロファイルを備える。"
+        }
+      ]
+    },
+    "design/uxcollective-designers-ai-evals": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+        },
+        {
+          "t": "p",
+          "x": "チームがAI製品の評価方法を決めるとき、それは「良い」の意味を定義することになる。AIがユーザーのタスクを正しく完了するか、正確で適切な応答を出すか、安全に振る舞うか、エッジケースに対応するか、一貫した体験を提供するか、である。デザイナーもこうした判断に加わるべきだが、評価基準が決まった後に呼ばれるか、まったく関与しないことが多い。"
+        },
+        {
+          "t": "p",
+          "x": "AIシステムは、あらゆる技術的評価に合格しながらユーザーにとっては失敗しうる。FigmaはMakeの評価にデザイナーとプロダクトマネージャーを加え、約1,000件の事例を集め、すべての結果を1から4の二つの尺度で採点した。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+        },
+        {
+          "t": "p",
+          "x": "デザイナーが違いを生めるのは三つの場面だ。基準を書くこと(情報がないときは推測せず、何が欠けているかを伝える)、「golden path illusion」を避けるためにテストセットを監査すること、そしてJakob Nielsenの1994年の深刻度尺度で失敗に順位をつけることである。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+        },
+        {
+          "t": "p",
+          "x": "「AI製品に携わるデザイナーなら、評価を技術チームに任せきりにしてはいけない」— SAPのChief Design Officer、Arin Bhowmick。"
+        }
+      ]
+    },
+    "design/runway-gpj-event-previs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
+        },
+        {
+          "t": "p",
+          "x": "Project Worldwideのネットワークに属する体験型マーケティング企業George P. Johnson（GPJ）は、33を超えるオフィスを通じて、世界のどこかでおよそ二時間ごとに新しいイベントを実施している。同社はRunwayを使い、可視化を速め、クライアントが施工前にイベントを体験できる方法を探っている。"
+        },
+        {
+          "t": "p",
+          "x": "EMEA・インド担当SVP兼クリエイティブ責任者のJorge Narváez-Arangoは、六つのタイムゾーンにまたがる100人超のクリエイターを率いる。彼のチームが試しているのはハイブリッドな工程だ。デザイナーがまず既存の3Dツールで空間の構造、スケール、プロポーションを決め、そのモデルを手がかりに、照明や雰囲気、素材、人の動きを探るAI-generatedの画像を生成する。Runwayはこうした検討をコンセプト映像に仕上げる。"
+        },
+        {
+          "t": "p",
+          "x": "彼が繰り返し立ち返るのは、テキストをプロンプトに、プロンプトを画像に、画像を映像につなぐWorkflowsで、チームはRunway Agentも試している。「AIはクリエイティブディレクションに取って代わらない。むしろクリエイティブディレクションをより重要にする」"
+        },
+        {
+          "t": "video",
+          "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Runwayを使うとコンセプトの反復作業は25–30%速くなる。浮いた時間は、より多くのバリエーション、プロジェクトあたりの映像の増加、チームあたりのプロジェクト数の増加に再投資される。"
+        }
+      ]
     }
   }
 }

@@ -18408,6 +18408,120 @@
           "x": "\"QCD 인스턴톤의 단서이지만 해석에는 여전히 신중하다\"고 Schott는 말했다. 평범한 충돌도 아주 비슷한 분출을 만들 수 있다. 초과가 어디서 왔는지는 더 많은 데이터와 더 나은 모형으로 검증해야 한다."
         }
       ]
+    },
+    "science/coevfold-warwick-alphafold-check": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+          "cap": "벤치마킹에 쓰인 트리오스인산 이량체(1TRE)에 CoEVFold 도구 모음으로 공진화 결합을 예측한 결과다. Credit: Chris Graham/University of Warwick"
+        },
+        {
+          "t": "p",
+          "x": "AlphaFold 같은 AI 시스템은 이제 단백질 서열만으로 그 형태를 예측하지만, 모델이 풀이 과정을 보여주지 않아 예측을 어디까지 믿을지 판단하기 어렵다. University of Warwick이 PLOS Computational Biology에 발표한 새 도구 모음 CoEVFold는 한 단백질을 수천 종의 근연종과 비교한다. 진화 과정에서 함께 변해 온 부위는 서로 맞닿아 있을 가능성이 높고, 도구는 이 신호를 지도와 3D 이미지로 바꿔 보여준다. 도구는 웹 브라우저에서 무료로 실행된다."
+        },
+        {
+          "t": "p",
+          "x": "\"AlphaFold 같은 AI 도구는 생물학을 바꿔 놓았지만, 그 뒤에 있는 근거는 보여주지 않은 채 답만 건넵니다.\" Warwick 연구원이자 제1저자인 Dr. Chris Graham의 말이다."
+        },
+        {
+          "t": "p",
+          "x": "도구는 세균, 효모, 바이러스의 단백질로 시험했고, Bacillus subtilis가 단단한 포자를 만들 때 필요한 고리 모양 채널에도 적용됐다. 공개판 AlphaFold 3는 이 채널을 온전히 모델링하지 못했고 신뢰도 점수는 더 작은 집합체를 가리켰다. 공진화 근거와 예측 구조를 함께 보자 동일한 단위 30개로 이뤄진 고리가 나왔고, 이는 실험으로 밝힌 구조와 일치했다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 공진화가 직접 접촉의 증거가 아니라 뒷받침하는 근거라고 강조하며, AI 예측과 실험 데이터와 함께 쓰라고 권한다. 데이터는 GitHub에 공개돼 있다."
+        }
+      ]
+    },
+    "science/cucrzr-ml-copper-alloy-wire": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "금속에서 기계적 강도와 전기전도도는 오랫동안 상충해 왔다. 전위 이동을 막는 결함이 전자까지 산란시키기 때문이다. 조성과 공정이 강하게 얽힌 석출강화형 Cu 합금에서는 이 문제가 특히 심각하다. 연구진은 머신러닝(machine-learning) 기반 조성 탐색과 메커니즘 주도 미세조직 설계를 하나로 묶은 이중 구동 폐루프 패러다임을 내놓았다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 다목적 최적화로 고성능 Cr-Zr 조성 구간을 찾아 실험으로 구현했다. 미세조직에는 축 방향으로 길게 늘어난 미세 결정립, 반경 방향의 강한 <111> 집합조직, 분산된 Cr-rich 나노 석출물이 나타났다. 이렇게 만든 선재는 인장강도 565.2 MPa와 전기전도도 85.5 %IACS를 동시에 기록해 Cu-Cr-Zr 합금에서 보고된 성능 범위를 넘어섰다."
+        },
+        {
+          "t": "p",
+          "x": "이 성능은 두 요인이 맞물린 결과다. 방향성 결정립계 제어가 강화와 전자 수송 사이의 균형을 잡았고, Cr 석출은 Orowan 강화를 주면서 용질 산란을 줄였다. 이 프레임워크는 석출강화형 전도성 합금 전반에 옮겨 쓸 수 있는 전략이다."
+        }
+      ]
+    },
+    "science/lunar-crater-age-symbolic-regression": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
+          "cap": "This view of the Aristarchus crater from the Lunar Reconnaissance Orbiter (LRO) shows clearly terraced walls and central peaks. Credit: NASA/GSFC/ASU"
+        },
+        {
+          "t": "p",
+          "x": "In a recent study led by researchers from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS), a team analyzed 140 lunar impact craters around the Chang'e-6 mission's landing site. The result is a mathematical model that uses morphometric parameters to rapidly estimate the degradation and age of lunar impact craters, reported in the journal Icarus."
+        },
+        {
+          "t": "p",
+          "x": "Micrometeoroids add between 11 and 1,100 tons of dust to the lunar surface every day, gradually making craters shallower. Traditionally, scientists measured degradation based on topographic diffusion, which required repeated simulations and comparisons of crater profiles."
+        },
+        {
+          "t": "img",
+          "src": "https://www.universetoday.com/article_images/13638.jpg",
+          "cap": "This image from NASA's Lunar Reconnaissance Orbiter shows China's Chang'e 6 lander in the Apollo basin on the far side of the Moon on June 7, 2024. Credit: NASA/Goddard/Arizona State University"
+        },
+        {
+          "t": "p",
+          "x": "The new model combines diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches through known variables to discover underlying formulas, to derive a simple equation connecting current crater diameter and depth-to-diameter ratios to the standardized degradation model (K 1000). Applied to 140 craters larger than 480 m, it gave a degradation state of 14,830 ± 645 m²; combined with the 2.83-billion-year age of Chang'e-6 samples, a degradation rate of 5.24 ± 0.22 m² per million years. The fast, plug-and-play formula lets scientists rapidly map and date thousands of craters (0.4–5.0 km in diameter)."
+        }
+      ]
+    },
+    "science/visnet-pima-biomolecular-forcefield": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "인공지능(AI) 기반 분자동역학 시뮬레이션은 ab initio 계산을 생체분자에 효율적으로 적용하게 해 준다. 그 핵심은 분자의 에너지와 힘을 예측하는 머신러닝 역장(MLFFs)이다. 하지만 기존 MLFFs는 대부분 원자 간 상호작용을 국소적이라고 가정한다. 그래서 생체분자 동역학에서 중요한 비국소 상호작용을 정확히 모델링하기 어렵다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+          "cap": "Fig. 1: ViSNet-PIMA 전체 파이프라인과 AI2BMD 통합 구조."
+        },
+        {
+          "t": "p",
+          "x": "연구진이 소개한 ViSNet-PIMA는 물리 정보 기반 다중극 집계기(PIMA)로 비국소 상호작용을 학습한다. PIMA는 학습 가능한 전하·쌍극자 유사 표현으로 장거리 정전기 효과를 잡아내고, 분자 기하 구조도 정확히 인코딩한다. MD22와 AIMD-Chig에서 ViSNet-PIMA는 여러 생체분자와 구조 형태에 걸쳐 에너지·힘 예측 성능이 최신 MLFF 기준 모델들보다 앞섰다. PIMA를 다른 MLFFs에 붙이면 성능이 최대 59.5% 좋아진다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+          "cap": "Fig. 2: AIMD-Chig 데이터셋으로 평가한 ViSNet-PIMA."
+        },
+        {
+          "t": "p",
+          "x": "AI2BMD-PIMA는 단백질 조각 사이의 비국소 계산을 분자역학 대신 ViSNet-PIMA로 처리한다. 그 결과 접힘·풀림 궤적을 포함한 다양한 단백질 구조 형태에서 에너지와 힘 오차가 50% 넘게 줄었다."
+        }
+      ]
+    },
+    "science/nims-hamr-active-learning": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "일본 물질·재료연구기구(NIMS)와 도호쿠대 연구진이 열보조 자기기록(HAMR) 후보 소재인 FePt-BN-C 입상 매체 개발에 자동 데이터 분석과 능동학습 기반 최적화를 결합한 인간 참여형(human-in-the-loop) 프레임워크를 내놓았다."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+          "cap": "Research Data Express(RDE) 시스템에 구현한 폐루프 최적화 프레임워크 개요도."
+        },
+        {
+          "t": "p",
+          "x": "오픈 액세스 플랫폼 Research Data Express(RDE)가 원시 TEM 이미지와 자화 곡선, XRD 패턴을 자동으로 분석한다. 여기서 뽑은 기술자를 오픈소스 최적화 도구 NIMO에 넣으면 NIMO가 새 스퍼터링 조건을 제안한다. 기판 온도, 증착 속도, N2 유량 등 여섯 가지 변수로 후보 조합 480개가 나왔지만, 초기 시료 60개 가운데 목표에 닿은 것은 하나도 없었다."
+        },
+        {
+          "t": "p",
+          "x": "시료를 일곱 개씩 넣은 최적화 사이클을 두 번 돌리자 루프는 입자 크기 약 5 nm, 보자력 2 T 초과(최대 2.4 T)인 FePt-BN-C 매체를 찾아냈다. 3 Tbit/in2를 넘는 면기록밀도로 가려면 필요한 범위다. 미세구조 분석과 미소자기 시뮬레이션으로 보면 보자력이 높아진 까닭은 자기 이방성 증가였다."
+        }
+      ]
     }
   }
 }

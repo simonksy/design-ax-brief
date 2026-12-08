@@ -13526,6 +13526,120 @@
           "x": "“这是QCD瞬子的迹象，但我们对解读仍保持谨慎，”Schott说。普通碰撞也可能产生非常相似的喷射；更多数据和更好的模型将检验超出的成因。"
         }
       ]
+    },
+    "science/coevfold-warwick-alphafold-check": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+          "cap": "用于基准测试的磷酸丙糖二聚体（1TRE）上，由CoEVFold套件运行的共进化耦合预测。Credit: Chris Graham/University of Warwick"
+        },
+        {
+          "t": "p",
+          "x": "AlphaFold等AI系统如今能根据蛋白质序列预测其形状，但模型不展示推导过程，因此难以判断预测可信到什么程度。University of Warwick推出、发表于PLOS Computational Biology的新工具包CoEVFold，会将一种蛋白质与数千个近缘物种进行比较：在进化过程中协同变化的区域很可能彼此接触，工具再把这一信号转化为图谱和3D图像。这些工具可在网页浏览器中免费运行。"
+        },
+        {
+          "t": "p",
+          "x": "“AlphaFold这样的AI工具改变了生物学，但它们只给你答案，却不展示背后的证据。”第一作者、Warwick研究员Dr. Chris Graham说。"
+        },
+        {
+          "t": "p",
+          "x": "这些工具在细菌、酵母和病毒的蛋白质上接受了测试，并被用于Bacillus subtilis形成坚韧孢子所需的环状通道。公开版AlphaFold 3无法完整建模该通道，其置信度评分倾向于更小的组装体；将共进化证据与预测结构结合后，结果指向由30个相同单元组成的环，与实验测定的结构一致。"
+        },
+        {
+          "t": "p",
+          "x": "作者强调，共进化只是支持性证据，而非直接接触的证明，并建议将这些工具与AI预测和实验数据结合使用。数据已在GitHub上公开。"
+        }
+      ]
+    },
+    "science/cucrzr-ml-copper-alloy-wire": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "金属的机械强度与导电性长期存在此消彼长的矛盾，原因在于阻碍位错运动的缺陷同样会散射电子。在成分与工艺强烈耦合的析出强化Cu合金中，这一难题尤为突出。本文提出一种双驱动闭环范式，将machine-learning（机器学习）引导的成分筛选与机制驱动的微观组织设计相结合，以突破这一限制。"
+        },
+        {
+          "t": "p",
+          "x": "多目标优化确定了高性能Cr-Zr成分窗口，并通过实验转化为一种微观组织：轴向拉长的细小晶粒、强烈的径向<111>织构以及弥散分布的Cr-rich 纳米析出相。所得线材的极限抗拉强度达565.2 MPa，导电率达85.5 %IACS，超越了已报道的Cu-Cr-Zr合金性能范围。"
+        },
+        {
+          "t": "p",
+          "x": "这一性能源于兼顾强化与电子传输的定向晶界调控，以及提供Orowan强化并降低溶质散射的Cr析出。该框架为析出强化导电合金提供了一种可迁移的策略。"
+        }
+      ]
+    },
+    "science/lunar-crater-age-symbolic-regression": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
+          "cap": "This view of the Aristarchus crater from the Lunar Reconnaissance Orbiter (LRO) shows clearly terraced walls and central peaks. Credit: NASA/GSFC/ASU"
+        },
+        {
+          "t": "p",
+          "x": "In a recent study led by researchers from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS), a team analyzed 140 lunar impact craters around the Chang'e-6 mission's landing site. The result is a mathematical model that uses morphometric parameters to rapidly estimate the degradation and age of lunar impact craters, reported in the journal Icarus."
+        },
+        {
+          "t": "p",
+          "x": "Micrometeoroids add between 11 and 1,100 tons of dust to the lunar surface every day, gradually making craters shallower. Traditionally, scientists measured degradation based on topographic diffusion, which required repeated simulations and comparisons of crater profiles."
+        },
+        {
+          "t": "img",
+          "src": "https://www.universetoday.com/article_images/13638.jpg",
+          "cap": "This image from NASA's Lunar Reconnaissance Orbiter shows China's Chang'e 6 lander in the Apollo basin on the far side of the Moon on June 7, 2024. Credit: NASA/Goddard/Arizona State University"
+        },
+        {
+          "t": "p",
+          "x": "The new model combines diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches through known variables to discover underlying formulas, to derive a simple equation connecting current crater diameter and depth-to-diameter ratios to the standardized degradation model (K 1000). Applied to 140 craters larger than 480 m, it gave a degradation state of 14,830 ± 645 m²; combined with the 2.83-billion-year age of Chang'e-6 samples, a degradation rate of 5.24 ± 0.22 m² per million years. The fast, plug-and-play formula lets scientists rapidly map and date thousands of craters (0.4–5.0 km in diameter)."
+        }
+      ]
+    },
+    "science/visnet-pima-biomolecular-forcefield": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "基于人工智能(AI)的分子动力学模拟能高效地将ab initio计算应用于生物分子，其核心是预测分子能量与受力的机器学习力场(MLFFs)。现有MLFFs大多假设原子间相互作用是局域的，因而难以准确建模对生物分子动力学至关重要的非局域相互作用。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+          "cap": "Fig. 1: ViSNet-PIMA的整体流程及其在AI2BMD中的集成。"
+        },
+        {
+          "t": "p",
+          "x": "本文提出ViSNet-PIMA，它通过物理信息多极聚合器(PIMA)学习非局域相互作用。PIMA利用可学习的类电荷与类偶极表示捕捉长程静电效应，同时准确编码分子几何结构。在MD22和AIMD-Chig上，ViSNet-PIMA在多种生物分子和构象的能量与受力预测中均优于最先进的MLFF基线。将PIMA加入其他MLFFs，性能最多可提升59.5%。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+          "cap": "Fig. 2: ViSNet-PIMA在AIMD-Chig数据集上的评估。"
+        },
+        {
+          "t": "p",
+          "x": "所提出的AI2BMD-PIMA用ViSNet-PIMA取代蛋白质片段间基于分子力学的非局域计算，从而在包括折叠与去折叠轨迹在内的多种蛋白质构象中，将能量与受力误差降低了50%以上。"
+        }
+      ]
+    },
+    "science/nims-hamr-active-learning": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "日本国立材料科学研究所(NIMS)与东北大学的研究人员提出一种人机协同(human-in-the-loop)框架，将自动化数据分析与主动学习引导的优化相结合，用于热辅助磁记录(HAMR)候选材料FePt-BN-C颗粒介质。"
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+          "cap": "Research Data Express(RDE)系统中实现的闭环优化框架示意图。"
+        },
+        {
+          "t": "p",
+          "x": "在开放获取的Research Data Express(RDE)平台上，原始TEM图像、磁化曲线和XRD图谱被自动分析，提取出的描述符输入开源优化器NIMO，由其提出新的溅射条件。基底温度、沉积速率和N2流量等六个参数构成480种候选组合；最初的60个样品无一达标。"
+        },
+        {
+          "t": "p",
+          "x": "经过两轮、每轮七个样品的优化，该闭环找到了晶粒尺寸约5 nm、矫顽力超过2 T(最高2.4 T)的FePt-BN-C介质，这一范围关系到面密度突破3 Tbit/in2。显微结构分析和微磁模拟表明，矫顽力的提升源于磁各向异性的增强。"
+        }
+      ]
     }
   }
 }

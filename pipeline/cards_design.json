@@ -1,369 +1,17 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "design",
   "cards": [
     {
-      "id": "runway-gpj-event-previs",
+      "id": "nanobanana3-image-control",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "GPJ, Runway로\n글로벌 행사 미리 본다",
-      "body": "George P. Johnson은 Runway로 3D 구상을 시공 전 영상화한다.",
-      "mini_headline": "GPJ, Runway로 행사 사전 시각화",
-      "tool": "AI Workflow",
-      "source": "Runway",
-      "url": "https://runway.com/news/customers/gpj",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-          },
-          {
-            "t": "p",
-            "x": "Project Worldwide 네트워크의 체험 마케팅 회사 George P. Johnson(GPJ)은 33개가 넘는 사무소를 두고 약 두 시간마다 세계 어딘가에서 새 행사를 연다. 이 회사는 Runway로 시각화를 앞당겨, 고객이 행사장을 짓기 전에 미리 경험해 보게 하는 방법을 찾는 중이다."
-          },
-          {
-            "t": "p",
-            "x": "EMEA·인도 지역 SVP 겸 크리에이티브 총괄 Jorge Narváez-Arango는 여섯 개 시간대에 걸친 100명 넘는 크리에이티브 인력을 이끈다. 그의 팀은 하이브리드 공정을 시험 중이다. 디자이너가 기존 3D 도구로 공간 구조와 스케일, 비례를 먼저 잡으면, 그 모델 위에서 조명·분위기·소재·사람의 움직임을 탐색하는 AI-generated 이미지를 만든다. 이렇게 나온 탐색안을 Runway가 콘셉트 영상으로 바꾼다."
-          },
-          {
-            "t": "p",
-            "x": "그가 자주 꺼내 쓰는 기능은 텍스트를 프롬프트로, 프롬프트를 이미지로, 이미지를 영상으로 잇는 Workflows다. 팀은 Runway Agent도 써 보고 있다. “AI는 크리에이티브 디렉션을 대체하지 않는다. 오히려 크리에이티브 디렉션을 더 중요하게 만든다.”"
-          },
-          {
-            "t": "video",
-            "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-          },
-          {
-            "t": "p",
-            "x": "Runway를 쓰면 콘셉트 반복 작업이 25–30% 빨라진다. 아낀 시간은 변형안을 늘리고 프로젝트당 영상, 팀당 프로젝트 수를 늘리는 데 다시 쓴다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "How GPJ previsualizes\nglobal events with Runway",
-          "body": "George P. Johnson's teams use Runway to turn 3D event concepts into concept films before anything is built.",
-          "mini_headline": "GPJ previs with Runway",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-              },
-              {
-                "t": "p",
-                "x": "George P. Johnson (GPJ), the experience marketing firm in Project Worldwide's network, delivers a new event somewhere in the world roughly every two hours across more than 33 offices. With Runway, it is exploring ways to accelerate visualization and help clients experience events before they're built."
-              },
-              {
-                "t": "p",
-                "x": "Jorge Narváez-Arango, SVP and Head of Creative for EMEA and India, leads over 100 creatives across six time zones. His team is testing a hybrid process: designers first set the architecture, scale and proportions of a space in established 3D tools, then use those models to guide AI-generated imagery exploring lighting, atmosphere, materials and human activity. Runway turns these explorations into concept films."
-              },
-              {
-                "t": "p",
-                "x": "He keeps coming back to Workflows, which chains text into prompts, prompts into images and images into video, and the team is testing Runway Agent. “AI doesn't replace creative direction. It makes creative direction more important.”"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Conceptual iterations with Runway are 25–30% faster. The hours saved are reinvested into more variations, more films per project and more projects per team."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "GPJ, Runway로\n글로벌 행사 미리 본다",
-          "body": "George P. Johnson은 Runway로 3D 구상을 시공 전 영상화한다.",
-          "mini_headline": "GPJ, Runway로 행사 사전 시각화",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-              },
-              {
-                "t": "p",
-                "x": "Project Worldwide 네트워크의 체험 마케팅 회사 George P. Johnson(GPJ)은 33개가 넘는 사무소를 두고 약 두 시간마다 세계 어딘가에서 새 행사를 연다. 이 회사는 Runway로 시각화를 앞당겨, 고객이 행사장을 짓기 전에 미리 경험해 보게 하는 방법을 찾는 중이다."
-              },
-              {
-                "t": "p",
-                "x": "EMEA·인도 지역 SVP 겸 크리에이티브 총괄 Jorge Narváez-Arango는 여섯 개 시간대에 걸친 100명 넘는 크리에이티브 인력을 이끈다. 그의 팀은 하이브리드 공정을 시험 중이다. 디자이너가 기존 3D 도구로 공간 구조와 스케일, 비례를 먼저 잡으면, 그 모델 위에서 조명·분위기·소재·사람의 움직임을 탐색하는 AI-generated 이미지를 만든다. 이렇게 나온 탐색안을 Runway가 콘셉트 영상으로 바꾼다."
-              },
-              {
-                "t": "p",
-                "x": "그가 자주 꺼내 쓰는 기능은 텍스트를 프롬프트로, 프롬프트를 이미지로, 이미지를 영상으로 잇는 Workflows다. 팀은 Runway Agent도 써 보고 있다. “AI는 크리에이티브 디렉션을 대체하지 않는다. 오히려 크리에이티브 디렉션을 더 중요하게 만든다.”"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Runway를 쓰면 콘셉트 반복 작업이 25–30% 빨라진다. 아낀 시간은 변형안을 늘리고 프로젝트당 영상, 팀당 프로젝트 수를 늘리는 데 다시 쓴다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "GPJ、Runwayで\n世界のイベントを可視化",
-          "body": "George P. JohnsonのチームはRunwayで3D構想を施工前に映像化する。",
-          "mini_headline": "Runwayでイベントを事前可視化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-              },
-              {
-                "t": "p",
-                "x": "Project Worldwideのネットワークに属する体験型マーケティング企業George P. Johnson（GPJ）は、33を超えるオフィスを通じて、世界のどこかでおよそ二時間ごとに新しいイベントを実施している。同社はRunwayを使い、可視化を速め、クライアントが施工前にイベントを体験できる方法を探っている。"
-              },
-              {
-                "t": "p",
-                "x": "EMEA・インド担当SVP兼クリエイティブ責任者のJorge Narváez-Arangoは、六つのタイムゾーンにまたがる100人超のクリエイターを率いる。彼のチームが試しているのはハイブリッドな工程だ。デザイナーがまず既存の3Dツールで空間の構造、スケール、プロポーションを決め、そのモデルを手がかりに、照明や雰囲気、素材、人の動きを探るAI-generatedの画像を生成する。Runwayはこうした検討をコンセプト映像に仕上げる。"
-              },
-              {
-                "t": "p",
-                "x": "彼が繰り返し立ち返るのは、テキストをプロンプトに、プロンプトを画像に、画像を映像につなぐWorkflowsで、チームはRunway Agentも試している。「AIはクリエイティブディレクションに取って代わらない。むしろクリエイティブディレクションをより重要にする」"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Runwayを使うとコンセプトの反復作業は25–30%速くなる。浮いた時間は、より多くのバリエーション、プロジェクトあたりの映像の増加、チームあたりのプロジェクト数の増加に再投資される。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "GPJ借助Runway\n预演全球活动",
-          "body": "George P. Johnson团队用Runway在搭建前把3D活动构想做成概念片。",
-          "mini_headline": "GPJ用Runway预演活动",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-              },
-              {
-                "t": "p",
-                "x": "George P. Johnson（GPJ）是Project Worldwide旗下的体验营销公司，依托超过33个办公室，大约每两小时就在全球某地推出一场新活动。借助Runway，该公司正在探索加快可视化的方法，帮助客户在活动搭建之前就能先行体验。"
-              },
-              {
-                "t": "p",
-                "x": "EMEA及印度区SVP兼创意负责人Jorge Narváez-Arango带领分布在六个时区的100多名创意人员。他的团队正在测试一种混合流程：设计师先在成熟的3D工具中确定空间的结构、尺度和比例，再用这些模型引导AI-generated图像，探索灯光、氛围、材质和人的活动。Runway再把这些探索转成概念片。"
-              },
-              {
-                "t": "p",
-                "x": "他反复使用Workflows，它把文本串成提示词、提示词变成图像、图像再变成视频；团队也在测试Runway Agent。“AI不会取代创意指导，它让创意指导变得更加重要。”"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-              },
-              {
-                "t": "p",
-                "x": "使用Runway后，概念迭代速度提高25–30%。节省下来的时间被重新投入到更多方案变体、每个项目更多影片以及每个团队更多项目中。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Cómo GPJ previsualiza eventos\nglobales con Runway",
-          "body": "Los equipos de George P. Johnson usan Runway para convertir eventos 3D en filmes conceptuales antes de construirlos.",
-          "mini_headline": "GPJ previsualiza con Runway",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-              },
-              {
-                "t": "p",
-                "x": "George P. Johnson (GPJ), la firma de marketing de experiencias de la red de Project Worldwide, realiza un nuevo evento en algún lugar del mundo aproximadamente cada dos horas desde más de 33 oficinas. Con Runway, explora formas de acelerar la visualización y de ayudar a los clientes a vivir los eventos antes de que se construyan."
-              },
-              {
-                "t": "p",
-                "x": "Jorge Narváez-Arango, SVP y Head of Creative para EMEA e India, dirige a más de 100 creativos repartidos en seis husos horarios. Su equipo prueba un proceso híbrido: los diseñadores fijan primero la arquitectura, la escala y las proporciones de un espacio en herramientas 3D consolidadas, y luego usan esos modelos para guiar imágenes AI-generated que exploran iluminación, atmósfera, materiales y actividad humana. Runway convierte esas exploraciones en películas conceptuales."
-              },
-              {
-                "t": "p",
-                "x": "Vuelve una y otra vez a Workflows, que encadena texto en prompts, prompts en imágenes e imágenes en video, y el equipo está probando Runway Agent. “La AI no reemplaza la dirección creativa. Hace que la dirección creativa sea más importante”."
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Las iteraciones conceptuales con Runway son un 25–30% más rápidas. Las horas ahorradas se reinvierten en más variaciones, más películas por proyecto y más proyectos por equipo."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "GPJ, Runway로\n글로벌 행사 미리 본다",
-          "body": "George P. Johnson은 Runway로 3D 구상을 시공 전 영상화한다.",
-          "mini_headline": "GPJ, Runway로 행사 사전 시각화",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-              },
-              {
-                "t": "p",
-                "x": "Project Worldwide 네트워크에 속한 체험 마케팅 회사 George P. Johnson(GPJ)은 33개가 넘는 사무소를 통해 세계 어딘가에서 약 두 시간마다 새 행사를 연다. 회사는 Runway로 시각화 속도를 높이고, 고객이 행사를 짓기 전에 미리 경험하도록 돕는 방법을 찾고 있다."
-              },
-              {
-                "t": "p",
-                "x": "EMEA·인도 지역 SVP 겸 크리에이티브 총괄 Jorge Narváez-Arango는 여섯 개 시간대에 걸친 100명 넘는 크리에이티브 인력을 이끈다. 그의 팀은 하이브리드 공정을 시험하고 있다. 디자이너가 먼저 기존 3D 도구로 공간의 구조와 스케일, 비례를 정하고, 그 모델을 바탕으로 조명·분위기·소재·사람의 움직임을 탐색하는 AI-generated 이미지를 만든다. Runway는 이 탐색 결과를 콘셉트 영상으로 바꾼다."
-              },
-              {
-                "t": "p",
-                "x": "그가 거듭 찾는 기능은 텍스트를 프롬프트로, 프롬프트를 이미지로, 이미지를 영상으로 잇는 Workflows이며, 팀은 Runway Agent도 시험하고 있다. “AI는 크리에이티브 디렉션을 대체하지 않는다. 오히려 크리에이티브 디렉션을 더 중요하게 만든다.”"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Runway를 쓰면 콘셉트 반복 작업이 25–30% 빨라진다. 아낀 시간은 더 많은 변형안, 프로젝트당 더 많은 영상, 팀당 더 많은 프로젝트에 다시 투입된다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "GPJ、Runwayで\n世界のイベントを可視化",
-          "body": "George P. JohnsonのチームはRunwayで3D構想を施工前に映像化する。",
-          "mini_headline": "Runwayでイベントを事前可視化",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-              },
-              {
-                "t": "p",
-                "x": "Project Worldwideのネットワークに属する体験型マーケティング企業George P. Johnson（GPJ）は、33を超えるオフィスを通じて、世界のどこかでおよそ二時間ごとに新しいイベントを実施している。同社はRunwayを使い、可視化を速め、クライアントが施工前にイベントを体験できる方法を探っている。"
-              },
-              {
-                "t": "p",
-                "x": "EMEA・インド担当SVP兼クリエイティブ責任者のJorge Narváez-Arangoは、六つのタイムゾーンにまたがる100人超のクリエイターを率いる。彼のチームが試しているのはハイブリッドな工程だ。デザイナーがまず既存の3Dツールで空間の構造、スケール、プロポーションを決め、そのモデルを手がかりに、照明や雰囲気、素材、人の動きを探るAI-generatedの画像を生成する。Runwayはこうした検討をコンセプト映像に仕上げる。"
-              },
-              {
-                "t": "p",
-                "x": "彼が繰り返し立ち返るのは、テキストをプロンプトに、プロンプトを画像に、画像を映像につなぐWorkflowsで、チームはRunway Agentも試している。「AIはクリエイティブディレクションに取って代わらない。むしろクリエイティブディレクションをより重要にする」"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Runwayを使うとコンセプトの反復作業は25–30%速くなる。浮いた時間は、より多くのバリエーション、プロジェクトあたりの映像の増加、チームあたりのプロジェクト数の増加に再投資される。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "GPJ借助Runway\n预演全球活动",
-          "body": "George P. Johnson团队用Runway在搭建前把3D活动构想做成概念片。",
-          "mini_headline": "GPJ用Runway预演活动",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-              },
-              {
-                "t": "p",
-                "x": "George P. Johnson（GPJ）是Project Worldwide旗下的体验营销公司，依托超过33个办公室，大约每两小时就在全球某地推出一场新活动。借助Runway，该公司正在探索加快可视化的方法，帮助客户在活动搭建之前就能先行体验。"
-              },
-              {
-                "t": "p",
-                "x": "EMEA及印度区SVP兼创意负责人Jorge Narváez-Arango带领分布在六个时区的100多名创意人员。他的团队正在测试一种混合流程：设计师先在成熟的3D工具中确定空间的结构、尺度和比例，再用这些模型引导AI-generated图像，探索灯光、氛围、材质和人的活动。Runway再把这些探索转成概念片。"
-              },
-              {
-                "t": "p",
-                "x": "他反复使用Workflows，它把文本串成提示词、提示词变成图像、图像再变成视频；团队也在测试Runway Agent。“AI不会取代创意指导，它让创意指导变得更加重要。”"
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-              },
-              {
-                "t": "p",
-                "x": "使用Runway后，概念迭代速度提高25–30%。节省下来的时间被重新投入到更多方案变体、每个项目更多影片以及每个团队更多项目中。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Cómo GPJ previsualiza eventos\nglobales con Runway",
-          "body": "Los equipos de George P. Johnson usan Runway para convertir eventos 3D en filmes conceptuales antes de construirlos.",
-          "mini_headline": "GPJ previsualiza con Runway",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-              },
-              {
-                "t": "p",
-                "x": "George P. Johnson (GPJ), la firma de marketing de experiencias de la red de Project Worldwide, realiza un nuevo evento en algún lugar del mundo aproximadamente cada dos horas desde más de 33 oficinas. Con Runway, explora formas de acelerar la visualización y de ayudar a los clientes a vivir los eventos antes de que se construyan."
-              },
-              {
-                "t": "p",
-                "x": "Jorge Narváez-Arango, SVP y Head of Creative para EMEA e India, dirige a más de 100 creativos repartidos en seis husos horarios. Su equipo prueba un proceso híbrido: los diseñadores fijan primero la arquitectura, la escala y las proporciones de un espacio en herramientas 3D consolidadas, y luego usan esos modelos para guiar imágenes AI-generated que exploran iluminación, atmósfera, materiales y actividad humana. Runway convierte esas exploraciones en películas conceptuales."
-              },
-              {
-                "t": "p",
-                "x": "Vuelve una y otra vez a Workflows, que encadena texto en prompts, prompts en imágenes e imágenes en video, y el equipo está probando Runway Agent. “La AI no reemplaza la dirección creativa. Hace que la dirección creativa sea más importante”."
-              },
-              {
-                "t": "video",
-                "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Las iteraciones conceptuales con Runway son un 25–30% más rápidas. Las horas ahorradas se reinvierten en más variaciones, más películas por proyecto y más proyectos por equipo."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "minimax-m4-3d-agent",
-      "source_lang": "ja",
-      "eyebrow": "AI NEWS",
-      "headline": "MiniMax M4 공개\n코드로 Blender 조작",
-      "body": "MiniMax M4는 Blender와 UE5를 코드로 다뤄 3D와 게임을 만든다.",
-      "mini_headline": "MiniMax M4 공개",
+      "headline": "Nano Banana 3\n투명 배경·안정적 편집",
+      "body": "Google의 Nano Banana 3가 투명 배경과 캐릭터 일관성을 더했다.",
+      "mini_headline": "Nano Banana 3, 제어력 강화",
       "tool": "KeyShot",
-      "source": "CGinterest",
-      "url": "https://cginterest.com/2026/12/07/minimax-m4/",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -371,385 +19,435 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
           },
           {
             "t": "p",
-            "x": "중국 AI 기업 MiniMax가 2026년 12월 4일(현지 시간) 대규모 언어 모델 'MiniMax M4'를 발표했다. Blender, CAD, Three.js, Unreal Engine 5를 코드로 조작해 3D 모델과 게임, 영상까지 만든다. MoE 구조이며 파라미터는 총 2조 7,400억 개(토큰 1개당 660억 개), 컨텍스트는 100만 토큰이다."
-          },
-          {
-            "t": "p",
-            "x": "텍스트나 이미지에서 3D 모델을 곧장 뽑아내는 '3D 생성 AI'와는 다르다. 도구를 움직이는 코드를 직접 짜고 실행해 형상과 애니메이션, 렌더링까지 조립한다."
+            "x": "오늘 Nano Banana 3를 공개한다. 지금까지 나온 이미지 모델 가운데 가장 뛰어나며, 작업물을 더 정밀하게 다루도록 만들었다. 컨트롤이 더 세밀해졌고 투명 배경, 안정적인 캐릭터 일관성, 고품질 다중 턴 편집도 새로 지원한다. 레이아웃을 깨지 않고 포스터 헤드라인을 바꾸거나, 조명이 저절로 맞춰지는 상태에서 제품 위치를 옮길 수 있다. 정확한 hex 코드로 에셋 색을 바꾸거나 깔끔한 로고를 투명 배경으로 뽑아내기도 한다."
           },
           {
             "t": "video",
-            "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+            "yt": "Np09kWcQXzU"
           },
           {
             "t": "p",
-            "x": "세인트폴 대성당 예시에서는 4,800줄짜리 Blender 스크립트로 건물을 조립했고, 로봇 개 예시에서는 CAD로 3,000개가 넘는 부품으로 이뤄진 모델을 만들었다. C++, Python, Blender로 Unreal Engine 5 게임을 처음부터 끝까지 개발할 수도 있다고 한다."
+            "x": "Nano Banana 3는 공간을 이해하기 때문에 간단한 탭이나 낙서, 프롬프트만으로 객체를 떼어 내고 평면 이미지를 배경·객체·텍스트 레이어로 따로 나눈다. API나 Google Flow에서 SVG 출력을 요청하면 실시간으로 고칠 수 있는 텍스트와 장면을 읽어 내는 효과가 따라온다."
           },
           {
             "t": "img",
-            "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-            "cap": "공식 블로그에 실린 벤치마크 비교"
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+            "cap": "투명 배경 스티커"
           },
           {
             "t": "p",
-            "x": "DesignArena(HTML)에서는 Claude Opus 5.5와 거의 같은 점수를 냈다. 다만 SWE-Marathon에서는 상용 상위 모델 3개와 25~30점 안팎 차이가 벌어진다. 모델 가중치는 기사 작성 시점(2026년 12월 7일)까지 공개되지 않았고, MiniMax는 안전성 평가를 마친 뒤 몇 주 안에 공개하고 싶다고 했다. API와 정액제 M Plan, 앱 MiniMax Code로 쓸 수 있다."
+            "x": "개선된 부분은 다중 턴 일관성, 피사체 일관성, 텍스트 렌더링과 현지화, 1K 및 2K 네이티브 출력(최대 4K 및 8K 업스케일 옵션), 여러 참조 이미지로 하는 브랜드·스타일 제어다."
+          },
+          {
+            "t": "img",
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+            "cap": "피사체 일관성"
+          },
+          {
+            "t": "p",
+            "x": "Adobe, Figma Weave, Comfy, Unreal Engine 같은 플랫폼에도 차례로 통합된다. Nano Banana 3로 생성하거나 편집한 이미지에는 모두 눈에 보이지 않는 SynthID 워터마크와 C2PA Content Credentials가 붙는다. 오늘부터 Gemini 앱, Google Search, Google Flow, Gemini API, Google AI Studio에서 전 세계에 순차 배포된다."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "MiniMax M4が登場\nBlenderもコードで操作",
-          "body": "MiniMaxのM4はBlenderやUE5をコードで動かし、3Dやゲームを作る。",
-          "mini_headline": "MiniMax M4登場",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
-              },
-              {
-                "t": "p",
-                "x": "2026年12月4日（現地時間）、中国のAI企業MiniMaxは、Blender や CAD、Three.js、Unreal Engine 5 をコードで操作して、3Dモデルやゲーム、映像まで作れる大規模言語モデル「MiniMax M4」を発表しました。MoE構造で、パラメーター数は総数2兆7,400億（1トークンごとに660億）、コンテキストは100万トークンです。"
-              },
-              {
-                "t": "p",
-                "x": "テキストや画像から3Dモデルを直接出力する「3D生成AI」とは異なり、ツールを動かすコードを書いて実行することで、形状、アニメーション、レンダリングまでを組み立てます。"
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "セント・ポール大聖堂の作例では4,800行の Blender スクリプトで建物を組み立て、ロボット犬の作例では CAD で3,000以上のパーツからなるモデルを作っています。C++、Python、Blender を使って Unreal Engine 5 のゲームを一通り開発できるとされています。"
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-                "cap": "公式ブログに掲載されたベンチマークの比較"
-              },
-              {
-                "t": "p",
-                "x": "DesignArena（HTML）では Claude Opus 5.5 とほぼ同じ点数ですが、SWE-Marathon では商用の上位3つのモデルと25〜30ポイントほどの差があります。モデルの重みは本記事執筆時点（2026年12月7日）で未公開で、MiniMax は安全性の評価後、数週間以内に公開したいとしています。API、定額の M Plan、アプリ MiniMax Code で利用できます。"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "MiniMax M4 launches\nand operates Blender by code",
-          "body": "MiniMax's M4 drives Blender and UE5 through code to build 3D models and games.",
-          "mini_headline": "MiniMax M4 launches",
+          "headline": "Nano Banana 3 adds transparent\nbackgrounds and steady edits",
+          "body": "Google's Nano Banana 3 adds transparent backgrounds, consistent characters and multi-turn edits that hold.",
+          "mini_headline": "Nano Banana 3 sharpens control",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "On December 4, 2026 (local time), Chinese AI company MiniMax announced “MiniMax M4,” a large language model that can operate Blender, CAD, Three.js and Unreal Engine 5 through code to create 3D models, games and even video. It uses an MoE architecture with 2.74 trillion total parameters (66 billion per token) and a context of 1 million tokens."
-              },
-              {
-                "t": "p",
-                "x": "Unlike “3D generative AI” that outputs 3D models directly from text or images, it writes and runs code that drives the tools, assembling everything from shape and animation to rendering."
+                "x": "Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It introduces more granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds."
               },
               {
                 "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+                "yt": "Np09kWcQXzU"
               },
               {
                 "t": "p",
-                "x": "In a St. Paul's Cathedral example it assembled the building with a 4,800-line Blender script, and in a robot dog example it built a CAD model made of more than 3,000 parts. It is said to be able to develop an Unreal Engine 5 game end to end using C++, Python and Blender."
+                "x": "Nano Banana 3 uses spatial understanding to isolate objects from a simple tap, doodle, or prompt, and can split a flat image into separate layers: the background, the objects, and the text. Request SVG outputs in the API or Google Flow for live editable text and scene-aware effects."
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-                "cap": "Benchmark comparison published on the official blog"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+                "cap": "Stickers with transparent backgrounds"
               },
               {
                 "t": "p",
-                "x": "On DesignArena (HTML) it scores almost the same as Claude Opus 5.5, but on SWE-Marathon it trails the top 3 commercial models by about 25–30 points. The model weights were unreleased as of this writing (December 7, 2026); MiniMax says it hopes to release them within a few weeks after safety evaluations. It is available via the API, the flat-rate M Plan and the MiniMax Code app."
+                "x": "Improvements include multi-turn consistency, subject consistency, text rendering and localization, native 1K and 2K outputs with options to upscale up to 4K and 8K, and brand and style control using multiple reference images."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+                "cap": "Subject consistency"
+              },
+              {
+                "t": "p",
+                "x": "Integrations are rolling out in platforms like Adobe, Figma Weave, Comfy, and Unreal Engine. Every image generated or edited with Nano Banana 3 carries an imperceptible SynthID watermark and C2PA Content Credentials. It is rolling out globally starting today in the Gemini app, Google Search, Google Flow, the Gemini API and Google AI Studio."
               }
             ]
           }
         },
         "ko": {
-          "headline": "MiniMax M4 공개\n코드로 Blender 조작",
-          "body": "MiniMax M4는 Blender와 UE5를 코드로 다뤄 3D와 게임을 만든다.",
-          "mini_headline": "MiniMax M4 공개",
+          "headline": "Nano Banana 3\n투명 배경·안정적 편집",
+          "body": "Google의 Nano Banana 3가 투명 배경과 캐릭터 일관성을 더했다.",
+          "mini_headline": "Nano Banana 3, 제어력 강화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "중국 AI 기업 MiniMax가 2026년 12월 4일(현지 시간) 대규모 언어 모델 'MiniMax M4'를 발표했다. Blender, CAD, Three.js, Unreal Engine 5를 코드로 조작해 3D 모델과 게임, 영상까지 만든다. MoE 구조이며 파라미터는 총 2조 7,400억 개(토큰 1개당 660억 개), 컨텍스트는 100만 토큰이다."
-              },
-              {
-                "t": "p",
-                "x": "텍스트나 이미지에서 3D 모델을 곧장 뽑아내는 '3D 생성 AI'와는 다르다. 도구를 움직이는 코드를 직접 짜고 실행해 형상과 애니메이션, 렌더링까지 조립한다."
+                "x": "오늘 Nano Banana 3를 공개한다. 지금까지 나온 이미지 모델 가운데 가장 뛰어나며, 작업물을 더 정밀하게 다루도록 만들었다. 컨트롤이 더 세밀해졌고 투명 배경, 안정적인 캐릭터 일관성, 고품질 다중 턴 편집도 새로 지원한다. 레이아웃을 깨지 않고 포스터 헤드라인을 바꾸거나, 조명이 저절로 맞춰지는 상태에서 제품 위치를 옮길 수 있다. 정확한 hex 코드로 에셋 색을 바꾸거나 깔끔한 로고를 투명 배경으로 뽑아내기도 한다."
               },
               {
                 "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+                "yt": "Np09kWcQXzU"
               },
               {
                 "t": "p",
-                "x": "세인트폴 대성당 예시에서는 4,800줄짜리 Blender 스크립트로 건물을 조립했고, 로봇 개 예시에서는 CAD로 3,000개가 넘는 부품으로 이뤄진 모델을 만들었다. C++, Python, Blender로 Unreal Engine 5 게임을 처음부터 끝까지 개발할 수도 있다고 한다."
+                "x": "Nano Banana 3는 공간을 이해하기 때문에 간단한 탭이나 낙서, 프롬프트만으로 객체를 떼어 내고 평면 이미지를 배경·객체·텍스트 레이어로 따로 나눈다. API나 Google Flow에서 SVG 출력을 요청하면 실시간으로 고칠 수 있는 텍스트와 장면을 읽어 내는 효과가 따라온다."
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-                "cap": "공식 블로그에 실린 벤치마크 비교"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+                "cap": "투명 배경 스티커"
               },
               {
                 "t": "p",
-                "x": "DesignArena(HTML)에서는 Claude Opus 5.5와 거의 같은 점수를 냈다. 다만 SWE-Marathon에서는 상용 상위 모델 3개와 25~30점 안팎 차이가 벌어진다. 모델 가중치는 기사 작성 시점(2026년 12월 7일)까지 공개되지 않았고, MiniMax는 안전성 평가를 마친 뒤 몇 주 안에 공개하고 싶다고 했다. API와 정액제 M Plan, 앱 MiniMax Code로 쓸 수 있다."
+                "x": "개선된 부분은 다중 턴 일관성, 피사체 일관성, 텍스트 렌더링과 현지화, 1K 및 2K 네이티브 출력(최대 4K 및 8K 업스케일 옵션), 여러 참조 이미지로 하는 브랜드·스타일 제어다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+                "cap": "피사체 일관성"
+              },
+              {
+                "t": "p",
+                "x": "Adobe, Figma Weave, Comfy, Unreal Engine 같은 플랫폼에도 차례로 통합된다. Nano Banana 3로 생성하거나 편집한 이미지에는 모두 눈에 보이지 않는 SynthID 워터마크와 C2PA Content Credentials가 붙는다. 오늘부터 Gemini 앱, Google Search, Google Flow, Gemini API, Google AI Studio에서 전 세계에 순차 배포된다."
               }
             ]
           }
         },
-        "es": {
-          "headline": "Llega MiniMax M4, que maneja\nBlender mediante código",
-          "body": "El M4 de MiniMax maneja Blender y UE5 mediante código para crear modelos 3D y videojuegos.",
-          "mini_headline": "Llega MiniMax M4",
+        "ja": {
+          "headline": "Nano Banana 3\n透明背景と安定した編集",
+          "body": "GoogleのNano Banana 3が透明背景とキャラクターの一貫性に対応した。",
+          "mini_headline": "Nano Banana 3、制御を強化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "El 4 de diciembre de 2026 (hora local), la empresa china de AI MiniMax presentó “MiniMax M4”, un gran modelo de lenguaje capaz de manejar Blender, CAD, Three.js y Unreal Engine 5 mediante código para crear modelos 3D, juegos e incluso video. Tiene una arquitectura MoE con 2,74 billones de parámetros en total (66 mil millones por token) y un contexto de 1 millón de tokens."
-              },
-              {
-                "t": "p",
-                "x": "A diferencia de la “AI generativa 3D”, que produce modelos 3D directamente a partir de texto o imágenes, escribe y ejecuta código que maneja las herramientas y construye desde la forma y la animación hasta el renderizado."
+                "x": "本日、Nano Banana 3を発表する。これまでで最高の画像モデルであり、制作物をより精密に制御できるよう設計した。より細かなコントロール、透明背景、信頼性の高いキャラクターの一貫性、高品質なマルチターン編集を新たに備える。レイアウトを崩さずにポスターの見出しを差し替える、照明が自動で調整されるなかで製品を移動する、正確なhexコードで素材の色を変える、透明背景のクリーンなロゴを書き出す、といったことが可能だ。"
               },
               {
                 "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+                "yt": "Np09kWcQXzU"
               },
               {
                 "t": "p",
-                "x": "En el ejemplo de la catedral de San Pablo armó el edificio con un script de Blender de 4800 líneas, y en el de un perro robot creó en CAD un modelo de más de 3000 piezas. Según se indica, puede desarrollar de principio a fin un juego de Unreal Engine 5 con C++, Python y Blender."
+                "x": "Nano Banana 3は空間理解を用いて、タップや落書き、プロンプトだけでオブジェクトを切り出し、平面画像を背景・オブジェクト・テキストの別々のレイヤーに分解できる。APIやGoogle FlowでSVG出力を指定すれば、ライブで編集できるテキストやシーンを考慮したエフェクトが使える。"
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-                "cap": "Comparativa de benchmarks publicada en el blog oficial"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+                "cap": "透明背景のステッカー"
               },
               {
                 "t": "p",
-                "x": "En DesignArena (HTML) obtiene casi la misma puntuación que Claude Opus 5.5, pero en SWE-Marathon queda unos 25–30 puntos por detrás de los 3 mejores modelos comerciales. Los pesos del modelo no se habían publicado al escribir este artículo (7 de diciembre de 2026); MiniMax afirma que quiere publicarlos en pocas semanas, tras una evaluación de seguridad. Está disponible mediante la API, la tarifa plana M Plan y la aplicación MiniMax Code."
+                "x": "改良点は、マルチターンの一貫性、被写体の一貫性、テキストのレンダリングとローカライズ、ネイティブの 1K と 2K 出力(最大 4K と 8K までのアップスケールに対応)、複数の参照画像によるブランドとスタイルの制御だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+                "cap": "被写体の一貫性"
+              },
+              {
+                "t": "p",
+                "x": "Adobe、Figma Weave、Comfy、Unreal Engineなどのプラットフォームで統合が順次進んでいる。Nano Banana 3で生成・編集したすべての画像には、知覚できないSynthIDの透かしとC2PA Content Credentialsが付く。本日からGeminiアプリ、Google Search、Google Flow、Gemini API、Google AI Studioで世界展開を始める。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MiniMax M4登场\n代码也能操控Blender",
-          "body": "MiniMax的M4用代码操控Blender和UE5，可制作3D和游戏。",
-          "mini_headline": "MiniMax M4登场",
+          "headline": "Nano Banana 3\n支持透明背景与稳定编辑",
+          "body": "Google的Nano Banana 3新增透明背景、角色一致性和稳定的多轮编辑。",
+          "mini_headline": "Nano Banana 3 强化控制",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "2026年12月4日（当地时间），中国AI企业MiniMax发布了大语言模型“MiniMax M4”，它能通过代码操控 Blender、CAD、Three.js 和 Unreal Engine 5，制作3D模型、游戏乃至影像。该模型采用MoE架构，参数总量为2.74万亿（每个token激活660亿），上下文长度为100万token。"
-              },
-              {
-                "t": "p",
-                "x": "与直接从文本或图像输出3D模型的“3D生成AI”不同，它通过编写并执行驱动工具的代码，一步步搭建出形状、动画乃至渲染。"
+                "x": "今天我们推出 Nano Banana 3——迄今最好的图像模型，旨在让人们更精确地掌控自己的作品。它带来更细致的控制、透明背景、可靠的角色一致性以及高质量的多轮编辑。可以在不破坏版式的情况下更换海报标题，移动产品时光线自动调整，用精确的 hex 色值为素材重新上色，或导出透明背景的干净标志。"
               },
               {
                 "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+                "yt": "Np09kWcQXzU"
               },
               {
                 "t": "p",
-                "x": "在圣保罗大教堂的示例中，它用4,800行 Blender 脚本搭建出建筑；在机器狗的示例中，它在 CAD 中制作了由3,000多个零件组成的模型。据称它能使用 C++、Python 和 Blender 完整开发一款 Unreal Engine 5 游戏。"
+                "x": "Nano Banana 3 借助空间理解，只需轻点、涂画或一句提示即可分离对象，还能把平面图像拆分为背景、对象和文字等独立图层。在 API 或 Google Flow 中请求 SVG 输出，即可获得可实时编辑的文字和感知场景的效果。"
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-                "cap": "官方博客公布的基准测试对比"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+                "cap": "透明背景贴纸"
               },
               {
                 "t": "p",
-                "x": "在 DesignArena（HTML）上，它的得分与 Claude Opus 5.5 几乎相同；但在 SWE-Marathon 上，它与排名前3的商用模型相差约25至30分。截至本文撰写时（2026年12月7日），模型权重尚未公开，MiniMax 表示希望在完成安全评估后的数周内公开。用户可通过 API、包月的 M Plan 以及应用 MiniMax Code 使用该模型。"
+                "x": "改进包括多轮一致性、主体一致性、文字渲染与本地化、原生 1K 和 2K 输出（可放大至 4K 和 8K ），以及借助多张参考图实现的品牌与风格控制。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+                "cap": "主体一致性"
+              },
+              {
+                "t": "p",
+                "x": "Adobe、Figma Weave、Comfy 和 Unreal Engine 等平台正在陆续接入。所有用 Nano Banana 3 生成或编辑的图像都带有不可察觉的 SynthID 水印和 C2PA Content Credentials。即日起在 Gemini 应用、Google Search、Google Flow、Gemini API 和 Google AI Studio 中面向全球陆续推出。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Nano Banana 3 añade fondos\ntransparentes y edición estable",
+          "body": "Nano Banana 3, de Google, añade fondos transparentes, personajes coherentes y ediciones estables en varios turnos.",
+          "mini_headline": "Nano Banana 3 afina el control",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "Hoy presentamos Nano Banana 3, nuestro mejor modelo de imagen hasta ahora, diseñado para dar más precisión y control sobre las creaciones. Incorpora controles más detallados, fondos transparentes, una consistencia fiable de personajes y ediciones de varios turnos de alta calidad. Permite cambiar el titular de un póster sin romper el diseño, mover un producto mientras la iluminación se ajusta sola, recolorear un recurso con códigos hex exactos o exportar logotipos limpios sobre fondos transparentes."
+              },
+              {
+                "t": "video",
+                "yt": "Np09kWcQXzU"
+              },
+              {
+                "t": "p",
+                "x": "Nano Banana 3 usa comprensión espacial para aislar objetos con un simple toque, un garabato o una instrucción, y puede dividir una imagen plana en capas separadas: el fondo, los objetos y el texto. Al solicitar salidas SVG en la API o en Google Flow se obtiene texto editable en vivo y efectos que tienen en cuenta la escena."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+                "cap": "Pegatinas con fondo transparente"
+              },
+              {
+                "t": "p",
+                "x": "Las mejoras incluyen consistencia en varios turnos, consistencia del sujeto, renderizado y localización de texto, salidas nativas en 1K y 2K con opción de escalar hasta 4K y 8K, y control de marca y estilo con varias imágenes de referencia."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+                "cap": "Consistencia del sujeto"
+              },
+              {
+                "t": "p",
+                "x": "Las integraciones llegan a plataformas como Adobe, Figma Weave, Comfy y Unreal Engine. Cada imagen generada o editada con Nano Banana 3 lleva una marca de agua SynthID imperceptible y C2PA Content Credentials. Desde hoy se despliega en todo el mundo en la app Gemini, Google Search, Google Flow, la Gemini API y Google AI Studio."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "MiniMax M4 launches\nand operates Blender by code",
-          "body": "MiniMax's M4 drives Blender and UE5 through code to build 3D models and games.",
-          "mini_headline": "MiniMax M4 launches",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
-              },
-              {
-                "t": "p",
-                "x": "On December 4, 2026 (local time), Chinese AI company MiniMax announced “MiniMax M4,” a large language model that can operate Blender, CAD, Three.js and Unreal Engine 5 through code to create 3D models, games and even video. It uses an MoE architecture with 2.74 trillion total parameters (66 billion per token) and a context of 1 million tokens."
-              },
-              {
-                "t": "p",
-                "x": "Unlike “3D generative AI” that outputs 3D models directly from text or images, it writes and runs code that drives the tools, assembling everything from shape and animation to rendering."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
-              },
-              {
-                "t": "p",
-                "x": "In a St. Paul's Cathedral example it assembled the building with a 4,800-line Blender script, and in a robot dog example it built a CAD model made of more than 3,000 parts. It is said to be able to develop an Unreal Engine 5 game end to end using C++, Python and Blender."
-              },
-              {
-                "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-                "cap": "Benchmark comparison published on the official blog"
-              },
-              {
-                "t": "p",
-                "x": "On DesignArena (HTML) it scores almost the same as Claude Opus 5.5, but on SWE-Marathon it trails the top 3 commercial models by about 25–30 points. The model weights were unreleased as of this writing (December 7, 2026); MiniMax says it hopes to release them within a few weeks after safety evaluations. It is available via the API, the flat-rate M Plan and the MiniMax Code app."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "MiniMax M4 공개\n코드로 Blender 조작",
-          "body": "MiniMax M4는 Blender와 UE5를 코드로 다뤄 3D와 게임을 만든다.",
-          "mini_headline": "MiniMax M4 공개",
+          "headline": "Nano Banana 3\n투명 배경·안정적 편집",
+          "body": "Google의 Nano Banana 3가 투명 배경과 캐릭터 일관성을 더했다.",
+          "mini_headline": "Nano Banana 3, 제어력 강화",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "2026년 12월 4일(현지 시간) 중국 AI 기업 MiniMax는 Blender, CAD, Three.js, Unreal Engine 5를 코드로 조작해 3D 모델과 게임, 영상까지 만들 수 있는 대규모 언어 모델 'MiniMax M4'를 발표했다. MoE 구조로, 파라미터 수는 총 2조 7,400억 개(토큰 1개당 660억 개), 컨텍스트는 100만 토큰이다."
-              },
-              {
-                "t": "p",
-                "x": "텍스트나 이미지에서 3D 모델을 바로 출력하는 '3D 생성 AI'와 달리, 도구를 움직이는 코드를 작성하고 실행해 형상과 애니메이션, 렌더링까지 조립한다."
+                "x": "오늘 Nano Banana 3를 공개한다. 지금까지 가장 뛰어난 이미지 모델로, 작업물을 더 정밀하게 제어할 수 있도록 만들었다. 더 세밀한 컨트롤, 투명 배경, 안정적인 캐릭터 일관성, 고품질 다중 턴 편집을 새로 지원한다. 레이아웃을 깨지 않고 포스터 헤드라인을 바꾸고, 조명이 자동으로 맞춰지는 가운데 제품 위치를 옮기고, 정확한 hex 코드로 에셋 색을 바꾸거나, 투명 배경의 깔끔한 로고를 내보낼 수 있다."
               },
               {
                 "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+                "yt": "Np09kWcQXzU"
               },
               {
                 "t": "p",
-                "x": "세인트폴 대성당 예시에서는 4,800줄짜리 Blender 스크립트로 건물을 조립했고, 로봇 개 예시에서는 CAD로 3,000개가 넘는 부품으로 이뤄진 모델을 만들었다. C++, Python, Blender를 써서 Unreal Engine 5 게임을 처음부터 끝까지 개발할 수 있다고 한다."
+                "x": "Nano Banana 3는 공간 이해 능력으로 간단한 탭, 낙서, 프롬프트만으로 객체를 분리하고, 평면 이미지를 배경·객체·텍스트의 개별 레이어로 나눌 수 있다. API나 Google Flow에서 SVG 출력을 요청하면 실시간으로 편집 가능한 텍스트와 장면을 인식하는 효과를 쓸 수 있다."
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-                "cap": "공식 블로그에 실린 벤치마크 비교"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+                "cap": "투명 배경 스티커"
               },
               {
                 "t": "p",
-                "x": "DesignArena(HTML)에서는 Claude Opus 5.5와 거의 같은 점수를 냈지만, SWE-Marathon에서는 상용 상위 모델 3개와 25~30점 안팎의 차이가 난다. 모델 가중치는 이 기사 작성 시점(2026년 12월 7일)까지 공개되지 않았으며, MiniMax는 안전성 평가를 거쳐 몇 주 안에 공개하고 싶다고 밝혔다. API, 정액제 M Plan, 앱 MiniMax Code로 이용할 수 있다."
+                "x": "다중 턴 일관성, 피사체 일관성, 텍스트 렌더링과 현지화, 1K 및 2K 네이티브 출력(최대 4K 및 8K 업스케일 옵션), 여러 참조 이미지를 활용한 브랜드·스타일 제어가 개선됐다."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+                "cap": "피사체 일관성"
+              },
+              {
+                "t": "p",
+                "x": "Adobe, Figma Weave, Comfy, Unreal Engine 같은 플랫폼에 통합이 순차 적용되고 있다. Nano Banana 3로 생성하거나 편집한 모든 이미지에는 눈에 보이지 않는 SynthID 워터마크와 C2PA Content Credentials가 붙는다. 오늘부터 Gemini 앱, Google Search, Google Flow, Gemini API, Google AI Studio에서 전 세계에 순차 배포된다."
               }
             ]
           }
         },
-        "es": {
-          "headline": "Llega MiniMax M4, que maneja\nBlender mediante código",
-          "body": "El M4 de MiniMax maneja Blender y UE5 mediante código para crear modelos 3D y videojuegos.",
-          "mini_headline": "Llega MiniMax M4",
+        "ja": {
+          "headline": "Nano Banana 3\n透明背景と安定した編集",
+          "body": "GoogleのNano Banana 3が透明背景とキャラクターの一貫性に対応した。",
+          "mini_headline": "Nano Banana 3、制御を強化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "El 4 de diciembre de 2026 (hora local), la empresa china de AI MiniMax presentó “MiniMax M4”, un gran modelo de lenguaje capaz de manejar Blender, CAD, Three.js y Unreal Engine 5 mediante código para crear modelos 3D, juegos e incluso video. Tiene una arquitectura MoE con 2,74 billones de parámetros en total (66 mil millones por token) y un contexto de 1 millón de tokens."
-              },
-              {
-                "t": "p",
-                "x": "A diferencia de la “AI generativa 3D”, que produce modelos 3D directamente a partir de texto o imágenes, escribe y ejecuta código que maneja las herramientas y construye desde la forma y la animación hasta el renderizado."
+                "x": "本日、Nano Banana 3を発表する。これまでで最高の画像モデルであり、制作物をより精密に制御できるよう設計した。より細かなコントロール、透明背景、信頼性の高いキャラクターの一貫性、高品質なマルチターン編集を新たに備える。レイアウトを崩さずにポスターの見出しを差し替える、照明が自動で調整されるなかで製品を移動する、正確なhexコードで素材の色を変える、透明背景のクリーンなロゴを書き出す、といったことが可能だ。"
               },
               {
                 "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+                "yt": "Np09kWcQXzU"
               },
               {
                 "t": "p",
-                "x": "En el ejemplo de la catedral de San Pablo armó el edificio con un script de Blender de 4800 líneas, y en el de un perro robot creó en CAD un modelo de más de 3000 piezas. Según se indica, puede desarrollar de principio a fin un juego de Unreal Engine 5 con C++, Python y Blender."
+                "x": "Nano Banana 3は空間理解を用いて、タップや落書き、プロンプトだけでオブジェクトを切り出し、平面画像を背景・オブジェクト・テキストの別々のレイヤーに分解できる。APIやGoogle FlowでSVG出力を指定すれば、ライブで編集できるテキストやシーンを考慮したエフェクトが使える。"
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-                "cap": "Comparativa de benchmarks publicada en el blog oficial"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+                "cap": "透明背景のステッカー"
               },
               {
                 "t": "p",
-                "x": "En DesignArena (HTML) obtiene casi la misma puntuación que Claude Opus 5.5, pero en SWE-Marathon queda unos 25–30 puntos por detrás de los 3 mejores modelos comerciales. Los pesos del modelo no se habían publicado al escribir este artículo (7 de diciembre de 2026); MiniMax afirma que quiere publicarlos en pocas semanas, tras una evaluación de seguridad. Está disponible mediante la API, la tarifa plana M Plan y la aplicación MiniMax Code."
+                "x": "改良点は、マルチターンの一貫性、被写体の一貫性、テキストのレンダリングとローカライズ、ネイティブの 1K と 2K 出力(最大 4K と 8K までのアップスケールに対応)、複数の参照画像によるブランドとスタイルの制御だ。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+                "cap": "被写体の一貫性"
+              },
+              {
+                "t": "p",
+                "x": "Adobe、Figma Weave、Comfy、Unreal Engineなどのプラットフォームで統合が順次進んでいる。Nano Banana 3で生成・編集したすべての画像には、知覚できないSynthIDの透かしとC2PA Content Credentialsが付く。本日からGeminiアプリ、Google Search、Google Flow、Gemini API、Google AI Studioで世界展開を始める。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MiniMax M4登场\n代码也能操控Blender",
-          "body": "MiniMax的M4用代码操控Blender和UE5，可制作3D和游戏。",
-          "mini_headline": "MiniMax M4登场",
+          "headline": "Nano Banana 3\n支持透明背景与稳定编辑",
+          "body": "Google的Nano Banana 3新增透明背景、角色一致性和稳定的多轮编辑。",
+          "mini_headline": "Nano Banana 3 强化控制",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
               },
               {
                 "t": "p",
-                "x": "2026年12月4日（当地时间），中国AI企业MiniMax发布了大语言模型“MiniMax M4”，它能通过代码操控 Blender、CAD、Three.js 和 Unreal Engine 5，制作3D模型、游戏乃至影像。该模型采用MoE架构，参数总量为2.74万亿（每个token激活660亿），上下文长度为100万token。"
-              },
-              {
-                "t": "p",
-                "x": "与直接从文本或图像输出3D模型的“3D生成AI”不同，它通过编写并执行驱动工具的代码，一步步搭建出形状、动画乃至渲染。"
+                "x": "今天我们推出 Nano Banana 3——迄今最好的图像模型，旨在让人们更精确地掌控自己的作品。它带来更细致的控制、透明背景、可靠的角色一致性以及高质量的多轮编辑。可以在不破坏版式的情况下更换海报标题，移动产品时光线自动调整，用精确的 hex 色值为素材重新上色，或导出透明背景的干净标志。"
               },
               {
                 "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/Minimax-M4-St-Pauls1.mp4"
+                "yt": "Np09kWcQXzU"
               },
               {
                 "t": "p",
-                "x": "在圣保罗大教堂的示例中，它用4,800行 Blender 脚本搭建出建筑；在机器狗的示例中，它在 CAD 中制作了由3,000多个零件组成的模型。据称它能使用 C++、Python 和 Blender 完整开发一款 Unreal Engine 5 游戏。"
+                "x": "Nano Banana 3 借助空间理解，只需轻点、涂画或一句提示即可分离对象，还能把平面图像拆分为背景、对象和文字等独立图层。在 API 或 Google Flow 中请求 SVG 输出，即可获得可实时编辑的文字和感知场景的效果。"
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-benchmarks.webp",
-                "cap": "官方博客公布的基准测试对比"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+                "cap": "透明背景贴纸"
               },
               {
                 "t": "p",
-                "x": "在 DesignArena（HTML）上，它的得分与 Claude Opus 5.5 几乎相同；但在 SWE-Marathon 上，它与排名前3的商用模型相差约25至30分。截至本文撰写时（2026年12月7日），模型权重尚未公开，MiniMax 表示希望在完成安全评估后的数周内公开。用户可通过 API、包月的 M Plan 以及应用 MiniMax Code 使用该模型。"
+                "x": "改进包括多轮一致性、主体一致性、文字渲染与本地化、原生 1K 和 2K 输出（可放大至 4K 和 8K ），以及借助多张参考图实现的品牌与风格控制。"
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+                "cap": "主体一致性"
+              },
+              {
+                "t": "p",
+                "x": "Adobe、Figma Weave、Comfy 和 Unreal Engine 等平台正在陆续接入。所有用 Nano Banana 3 生成或编辑的图像都带有不可察觉的 SynthID 水印和 C2PA Content Credentials。即日起在 Gemini 应用、Google Search、Google Flow、Gemini API 和 Google AI Studio 中面向全球陆续推出。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Nano Banana 3 añade fondos\ntransparentes y edición estable",
+          "body": "Nano Banana 3, de Google, añade fondos transparentes, personajes coherentes y ediciones estables en varios turnos.",
+          "mini_headline": "Nano Banana 3 afina el control",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+              },
+              {
+                "t": "p",
+                "x": "Hoy presentamos Nano Banana 3, nuestro mejor modelo de imagen hasta ahora, diseñado para dar más precisión y control sobre las creaciones. Incorpora controles más detallados, fondos transparentes, una consistencia fiable de personajes y ediciones de varios turnos de alta calidad. Permite cambiar el titular de un póster sin romper el diseño, mover un producto mientras la iluminación se ajusta sola, recolorear un recurso con códigos hex exactos o exportar logotipos limpios sobre fondos transparentes."
+              },
+              {
+                "t": "video",
+                "yt": "Np09kWcQXzU"
+              },
+              {
+                "t": "p",
+                "x": "Nano Banana 3 usa comprensión espacial para aislar objetos con un simple toque, un garabato o una instrucción, y puede dividir una imagen plana en capas separadas: el fondo, los objetos y el texto. Al solicitar salidas SVG en la API o en Google Flow se obtiene texto editable en vivo y efectos que tienen en cuenta la escena."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+                "cap": "Pegatinas con fondo transparente"
+              },
+              {
+                "t": "p",
+                "x": "Las mejoras incluyen consistencia en varios turnos, consistencia del sujeto, renderizado y localización de texto, salidas nativas en 1K y 2K con opción de escalar hasta 4K y 8K, y control de marca y estilo con varias imágenes de referencia."
+              },
+              {
+                "t": "img",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+                "cap": "Consistencia del sujeto"
+              },
+              {
+                "t": "p",
+                "x": "Las integraciones llegan a plataformas como Adobe, Figma Weave, Comfy y Unreal Engine. Cada imagen generada o editada con Nano Banana 3 lleva una marca de agua SynthID imperceptible y C2PA Content Credentials. Desde hoy se despliega en todo el mundo en la app Gemini, Google Search, Google Flow, la Gemini API y Google AI Studio."
               }
             ]
           }
@@ -757,15 +455,709 @@
       }
     },
     {
-      "id": "figurement-figaro-winter",
+      "id": "canva-cora-agent-launch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Figurement 겨울판\nFigaro AI 강화",
-      "body": "Figurement가 Figaro AI를 키우고 Rhino 동기화를 더했다.",
-      "mini_headline": "Figurement, Figaro AI 강화",
+      "headline": "Canva의 Cora\n플랫폼 전체를 디자인",
+      "body": "Canva의 Cora가 AI 어시스턴트를 대체해 플랫폼 전체를 디자인한다.",
+      "mini_headline": "Canva, Cora 에이전트 출시",
+      "tool": "AI Workflow",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+            "cap": "Cora는 Canva 전반의 템플릿을 참고해 디자인을 생성한다."
+          },
+          {
+            "t": "p",
+            "x": "Canva가 자사 포맷과 도구를 더 깊이 이해하는 새 AI 에이전트를 플랫폼에 들인다고 밝혔다. Cora라는 이 AI 에이전트는 Canva의 크리에이티브 제품군으로 프레젠테이션, 문서, 시트, 웹사이트, 소셜 미디어 게시물, 영상 등을 만든다. 사용자는 프롬프트를 쓰거나 Canva 편집기에서 결과물을 손보면 된다."
+          },
+          {
+            "t": "p",
+            "x": "Cora는 Canva가 사월 대규모 AI 2.0 업데이트 때 내놓았다가 비용과 서버 부하 우려로 곧 접은 AI 어시스턴트의 자리를 잇는다. 효율이 떨어지는 하위 에이전트를 여럿 돌리지 않고 단일 에이전트 하나가 플랫폼 전반에서 일한다. Canva가 부담하는 운영 비용도 90퍼센트 넘게 줄었다."
+          },
+          {
+            "t": "p",
+            "x": "“그것[Cora]은 브랜드가 무엇인지, 디자인 속 이미지가 어떤지, 템플릿이 무엇인지, 애니메이션·오디오·영상·그래픽·폰트가 어떤 모습인지 알고, 이 모두를 직접 다룰 수 있다”고 공동 창업자이자 최고제품책임자인 Cameron Adams는 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Cora는 사용자가 입력하는 동안 관련 템플릿을 제시하고, Canva는 Cora가 크리에이터의 템플릿을 쓸 때마다 보상한다고 밝혔다. 여러 단계로 된 지시를 따르고 백그라운드에서 작업하며, 디자인은 편집 가능한 개별 요소로 짠다. 미국(US), 캐나다, 영국(UK), 호주, 뉴질랜드의 무료·유료 사용자에게 순차 제공된다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Canva's Cora agent designs\nacross the whole platform",
+          "body": "Canva's new Cora agent, which replaces its AI assistant, can design across the company's entire platform.",
+          "mini_headline": "Canva launches Cora agent",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+                "cap": "Cora can reference templates from across Canva to generate a design."
+              },
+              {
+                "t": "p",
+                "x": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools. The AI agent, called Cora, uses Canva’s creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or in Canva’s editor."
+              },
+              {
+                "t": "p",
+                "x": "Cora is a replacement for Canva’s AI assistant, which the company launched in April as part of its big AI 2.0 update and paused shortly afterward, citing concerns about cost and server load. Cora is a single agent that can operate across the platform, rather than using less efficient sub-agents, and is more than 90 percent cheaper for Canva to operate."
+              },
+              {
+                "t": "p",
+                "x": "“It [Cora] knows what your brand is, what images are like in a design, what templates are, animations, audio, video, graphics, and fonts look like, and it can manipulate them all itself directly,” said cofounder and chief product officer Cameron Adams."
+              },
+              {
+                "t": "p",
+                "x": "Cora presents relevant templates as you type, and Canva says it compensates creators each time Cora uses their templates. It follows multistep instructions, works in the background, and builds designs from individual elements you can edit. Cora is rolling out to free and paid users across the US, Canada, the UK, Australia, and New Zealand."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Canva의 Cora\n플랫폼 전체를 디자인",
+          "body": "Canva의 Cora가 AI 어시스턴트를 대체해 플랫폼 전체를 디자인한다.",
+          "mini_headline": "Canva, Cora 에이전트 출시",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+                "cap": "Cora는 Canva 전반의 템플릿을 참고해 디자인을 생성한다."
+              },
+              {
+                "t": "p",
+                "x": "Canva가 자사 포맷과 도구를 더 깊이 이해하는 새 AI 에이전트를 플랫폼에 들인다고 밝혔다. Cora라는 이 AI 에이전트는 Canva의 크리에이티브 제품군으로 프레젠테이션, 문서, 시트, 웹사이트, 소셜 미디어 게시물, 영상 등을 만든다. 사용자는 프롬프트를 쓰거나 Canva 편집기에서 결과물을 손보면 된다."
+              },
+              {
+                "t": "p",
+                "x": "Cora는 Canva가 사월 대규모 AI 2.0 업데이트 때 내놓았다가 비용과 서버 부하 우려로 곧 접은 AI 어시스턴트의 자리를 잇는다. 효율이 떨어지는 하위 에이전트를 여럿 돌리지 않고 단일 에이전트 하나가 플랫폼 전반에서 일한다. Canva가 부담하는 운영 비용도 90퍼센트 넘게 줄었다."
+              },
+              {
+                "t": "p",
+                "x": "“그것[Cora]은 브랜드가 무엇인지, 디자인 속 이미지가 어떤지, 템플릿이 무엇인지, 애니메이션·오디오·영상·그래픽·폰트가 어떤 모습인지 알고, 이 모두를 직접 다룰 수 있다”고 공동 창업자이자 최고제품책임자인 Cameron Adams는 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Cora는 사용자가 입력하는 동안 관련 템플릿을 제시하고, Canva는 Cora가 크리에이터의 템플릿을 쓸 때마다 보상한다고 밝혔다. 여러 단계로 된 지시를 따르고 백그라운드에서 작업하며, 디자인은 편집 가능한 개별 요소로 짠다. 미국(US), 캐나다, 영국(UK), 호주, 뉴질랜드의 무료·유료 사용자에게 순차 제공된다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "CanvaのCora\nプラットフォーム全体で設計",
+          "body": "CanvaのCoraはAIアシスタントに代わり、プラットフォーム全体でデザインする。",
+          "mini_headline": "CanvaがCoraエージェントを公開",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+                "cap": "CoraはCanva全体のテンプレートを参照してデザインを生成できる。"
+              },
+              {
+                "t": "p",
+                "x": "Canvaは、自社のフォーマットとツールをより深く理解する新しいAIエージェントでプラットフォームを強化すると発表した。CoraというこのAIエージェントは、Canvaのクリエイティブスイートを使ってプレゼンテーション、ドキュメント、シート、ウェブサイト、ソーシャルメディア投稿、動画などを生成し、ユーザーはプロンプトやCanvaのエディタで出力を調整できる。"
+              },
+              {
+                "t": "p",
+                "x": "Coraは、Canvaが四月に大型アップデートAI 2.0の一環として投入し、コストとサーバー負荷への懸念から間もなく停止したAIアシスタントの後継だ。効率の劣るサブエージェントを使うのではなく、プラットフォーム全体で動く単一のエージェントであり、Canvaにとっての運用コストは90パーセント以上安い。"
+              },
+              {
+                "t": "p",
+                "x": "「それ[Cora]は、あなたのブランドが何か、デザインの中で画像がどうなっているか、テンプレートとは何か、アニメーション、オーディオ、動画、グラフィック、フォントがどういうものかを理解しており、それらすべてを自ら直接操作できる」と、共同創業者で最高製品責任者のCameron Adamsは語った。"
+              },
+              {
+                "t": "p",
+                "x": "Coraは入力中に関連するテンプレートを提示し、Canvaによれば、Coraがクリエイターのテンプレートを使うたびに報酬を支払う。複数ステップの指示に従い、バックグラウンドで動作し、編集可能な個別の要素からデザインを組み立てる。Coraは米国(US)、カナダ、英国(UK)、オーストラリア、ニュージーランドの無料・有料ユーザーに順次提供される。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Canva推出Cora智能体\n可横跨整个平台做设计",
+          "body": "Canva新推出的Cora智能体取代原有AI助手，可在整个平台上完成设计。",
+          "mini_headline": "Canva 推出 Cora 智能体",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+                "cap": "Cora 可参考 Canva 各处的模板来生成设计。"
+              },
+              {
+                "t": "p",
+                "x": "Canva 表示，正以一款更深入理解其格式与工具的新 AI 智能体升级平台。这款名为 Cora 的 AI 智能体借助 Canva 的创意套件生成演示文稿、文档、表格、网站、社交媒体帖子、视频等，用户可通过提示词或在 Canva 编辑器中调整结果。"
+              },
+              {
+                "t": "p",
+                "x": "Cora 取代了 Canva 的 AI 助手。该助手于四月作为大型 AI 2.0 更新的一部分推出，不久便因成本和服务器负载方面的顾虑而暂停。Cora 是能在整个平台运行的单一智能体，而非使用效率较低的子智能体，对 Canva 而言运营成本要低 90% 以上。"
+              },
+              {
+                "t": "p",
+                "x": "“它[Cora]知道你的品牌是什么，设计中的图像是什么样，模板是什么，动画、音频、视频、图形和字体是什么样子，并能直接自行操控所有这些。”联合创始人兼首席产品官 Cameron Adams 说。"
+              },
+              {
+                "t": "p",
+                "x": "Cora 会在你输入时推荐相关模板，Canva 表示每次 Cora 使用创作者的模板都会向其付费。它能执行多步骤指令、在后台工作，并用可编辑的独立元素搭建设计。Cora 正面向美国（US）、加拿大、英国（UK）、澳大利亚和新西兰的免费及付费用户陆续推出。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El agente Cora de Canva\ndiseña en toda la plataforma",
+          "body": "El nuevo agente Cora de Canva, que reemplaza a su asistente de AI, puede diseñar en toda la plataforma de la empresa.",
+          "mini_headline": "Canva lanza el agente Cora",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+                "cap": "Cora puede consultar plantillas de todo Canva para generar un diseño."
+              },
+              {
+                "t": "p",
+                "x": "Canva afirma que está mejorando su plataforma con un nuevo agente de AI que entiende mejor sus formatos y herramientas. El agente, llamado Cora, usa la suite creativa de Canva para generar presentaciones, documentos, hojas de cálculo, sitios web, publicaciones para redes sociales, videos y más, y permite ajustar el resultado con una instrucción o en el editor de Canva."
+              },
+              {
+                "t": "p",
+                "x": "Cora sustituye al asistente de AI de Canva, que la empresa lanzó en abril como parte de su gran actualización AI 2.0 y pausó poco después por preocupaciones sobre el costo y la carga de los servidores. Cora es un único agente que puede operar en toda la plataforma, en lugar de usar subagentes menos eficientes, y a Canva le cuesta más de un 90 por ciento menos operarlo."
+              },
+              {
+                "t": "p",
+                "x": "“Él [Cora] sabe cuál es tu marca, cómo son las imágenes de un diseño, qué son las plantillas y cómo son las animaciones, el audio, el video, los gráficos y las fuentes, y puede manipularlos todos directamente por sí mismo”, dijo el cofundador y director de producto Cameron Adams."
+              },
+              {
+                "t": "p",
+                "x": "Cora presenta plantillas relevantes mientras escribes, y Canva dice que compensa a los creadores cada vez que Cora usa sus plantillas. Sigue instrucciones de varios pasos, trabaja en segundo plano y construye diseños a partir de elementos individuales editables. Cora se está desplegando para usuarios gratuitos y de pago en Estados Unidos (US), Canadá, Reino Unido (UK), Australia y Nueva Zelanda."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Canva의 Cora\n플랫폼 전체를 디자인",
+          "body": "Canva의 Cora가 AI 어시스턴트를 대체해 플랫폼 전체를 디자인한다.",
+          "mini_headline": "Canva, Cora 에이전트 출시",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+                "cap": "Cora는 Canva 전반의 템플릿을 참고해 디자인을 생성한다."
+              },
+              {
+                "t": "p",
+                "x": "Canva는 자사 포맷과 도구를 더 깊이 이해하는 새 AI 에이전트로 플랫폼을 업그레이드한다고 밝혔다. Cora라는 이름의 이 AI 에이전트는 Canva의 크리에이티브 제품군으로 프레젠테이션, 문서, 시트, 웹사이트, 소셜 미디어 게시물, 영상 등을 만들고, 사용자는 프롬프트나 Canva 편집기에서 결과물을 조정할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Cora는 Canva가 사월 대규모 AI 2.0 업데이트의 일부로 내놓았다가 비용과 서버 부하 우려로 곧 중단한 AI 어시스턴트를 대체한다. Cora는 효율이 떨어지는 하위 에이전트를 쓰는 대신 플랫폼 전반에서 작동하는 단일 에이전트이며, Canva가 운영하는 비용은 90퍼센트 넘게 저렴하다."
+              },
+              {
+                "t": "p",
+                "x": "“그것[Cora]은 브랜드가 무엇인지, 디자인 속 이미지가 어떤지, 템플릿이 무엇인지, 애니메이션·오디오·영상·그래픽·폰트가 어떤 모습인지 알고, 이 모두를 직접 다룰 수 있다”고 공동 창업자이자 최고제품책임자인 Cameron Adams는 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Cora는 입력하는 동안 관련 템플릿을 제시하며, Canva는 Cora가 크리에이터의 템플릿을 쓸 때마다 보상한다고 밝혔다. 여러 단계 지시를 따르고, 백그라운드에서 작업하며, 편집 가능한 개별 요소로 디자인을 구성한다. Cora는 미국(US), 캐나다, 영국(UK), 호주, 뉴질랜드의 무료·유료 사용자에게 순차 제공된다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "CanvaのCora\nプラットフォーム全体で設計",
+          "body": "CanvaのCoraはAIアシスタントに代わり、プラットフォーム全体でデザインする。",
+          "mini_headline": "CanvaがCoraエージェントを公開",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+                "cap": "CoraはCanva全体のテンプレートを参照してデザインを生成できる。"
+              },
+              {
+                "t": "p",
+                "x": "Canvaは、自社のフォーマットとツールをより深く理解する新しいAIエージェントでプラットフォームを強化すると発表した。CoraというこのAIエージェントは、Canvaのクリエイティブスイートを使ってプレゼンテーション、ドキュメント、シート、ウェブサイト、ソーシャルメディア投稿、動画などを生成し、ユーザーはプロンプトやCanvaのエディタで出力を調整できる。"
+              },
+              {
+                "t": "p",
+                "x": "Coraは、Canvaが四月に大型アップデートAI 2.0の一環として投入し、コストとサーバー負荷への懸念から間もなく停止したAIアシスタントの後継だ。効率の劣るサブエージェントを使うのではなく、プラットフォーム全体で動く単一のエージェントであり、Canvaにとっての運用コストは90パーセント以上安い。"
+              },
+              {
+                "t": "p",
+                "x": "「それ[Cora]は、あなたのブランドが何か、デザインの中で画像がどうなっているか、テンプレートとは何か、アニメーション、オーディオ、動画、グラフィック、フォントがどういうものかを理解しており、それらすべてを自ら直接操作できる」と、共同創業者で最高製品責任者のCameron Adamsは語った。"
+              },
+              {
+                "t": "p",
+                "x": "Coraは入力中に関連するテンプレートを提示し、Canvaによれば、Coraがクリエイターのテンプレートを使うたびに報酬を支払う。複数ステップの指示に従い、バックグラウンドで動作し、編集可能な個別の要素からデザインを組み立てる。Coraは米国(US)、カナダ、英国(UK)、オーストラリア、ニュージーランドの無料・有料ユーザーに順次提供される。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Canva推出Cora智能体\n可横跨整个平台做设计",
+          "body": "Canva新推出的Cora智能体取代原有AI助手，可在整个平台上完成设计。",
+          "mini_headline": "Canva 推出 Cora 智能体",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+                "cap": "Cora 可参考 Canva 各处的模板来生成设计。"
+              },
+              {
+                "t": "p",
+                "x": "Canva 表示，正以一款更深入理解其格式与工具的新 AI 智能体升级平台。这款名为 Cora 的 AI 智能体借助 Canva 的创意套件生成演示文稿、文档、表格、网站、社交媒体帖子、视频等，用户可通过提示词或在 Canva 编辑器中调整结果。"
+              },
+              {
+                "t": "p",
+                "x": "Cora 取代了 Canva 的 AI 助手。该助手于四月作为大型 AI 2.0 更新的一部分推出，不久便因成本和服务器负载方面的顾虑而暂停。Cora 是能在整个平台运行的单一智能体，而非使用效率较低的子智能体，对 Canva 而言运营成本要低 90% 以上。"
+              },
+              {
+                "t": "p",
+                "x": "“它[Cora]知道你的品牌是什么，设计中的图像是什么样，模板是什么，动画、音频、视频、图形和字体是什么样子，并能直接自行操控所有这些。”联合创始人兼首席产品官 Cameron Adams 说。"
+              },
+              {
+                "t": "p",
+                "x": "Cora 会在你输入时推荐相关模板，Canva 表示每次 Cora 使用创作者的模板都会向其付费。它能执行多步骤指令、在后台工作，并用可编辑的独立元素搭建设计。Cora 正面向美国（US）、加拿大、英国（UK）、澳大利亚和新西兰的免费及付费用户陆续推出。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El agente Cora de Canva\ndiseña en toda la plataforma",
+          "body": "El nuevo agente Cora de Canva, que reemplaza a su asistente de AI, puede diseñar en toda la plataforma de la empresa.",
+          "mini_headline": "Canva lanza el agente Cora",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+                "cap": "Cora puede consultar plantillas de todo Canva para generar un diseño."
+              },
+              {
+                "t": "p",
+                "x": "Canva afirma que está mejorando su plataforma con un nuevo agente de AI que entiende mejor sus formatos y herramientas. El agente, llamado Cora, usa la suite creativa de Canva para generar presentaciones, documentos, hojas de cálculo, sitios web, publicaciones para redes sociales, videos y más, y permite ajustar el resultado con una instrucción o en el editor de Canva."
+              },
+              {
+                "t": "p",
+                "x": "Cora sustituye al asistente de AI de Canva, que la empresa lanzó en abril como parte de su gran actualización AI 2.0 y pausó poco después por preocupaciones sobre el costo y la carga de los servidores. Cora es un único agente que puede operar en toda la plataforma, en lugar de usar subagentes menos eficientes, y a Canva le cuesta más de un 90 por ciento menos operarlo."
+              },
+              {
+                "t": "p",
+                "x": "“Él [Cora] sabe cuál es tu marca, cómo son las imágenes de un diseño, qué son las plantillas y cómo son las animaciones, el audio, el video, los gráficos y las fuentes, y puede manipularlos todos directamente por sí mismo”, dijo el cofundador y director de producto Cameron Adams."
+              },
+              {
+                "t": "p",
+                "x": "Cora presenta plantillas relevantes mientras escribes, y Canva dice que compensa a los creadores cada vez que Cora usa sus plantillas. Sigue instrucciones de varios pasos, trabaja en segundo plano y construye diseños a partir de elementos individuales editables. Cora se está desplegando para usuarios gratuitos y de pago en Estados Unidos (US), Canadá, Reino Unido (UK), Australia y Nueva Zelanda."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "smashing-ds-docs-agents",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "디자인 시스템 문서를\nAI 에이전트용으로",
+      "body": "Luke Murphy가 약 1,000번 돌려 AI가 문서를 어떻게 읽는지 살폈다.",
+      "mini_headline": "AI 에이전트를 위한 문서",
+      "tool": "Design Tokens",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+          },
+          {
+            "t": "p",
+            "x": "AI 에이전트가 디자인 시스템 문서를 읽으면 어떻게 될까? zeroheight의 State of AI in Design Systems 보고서를 보면 실무자 123명 중 82%가 팀에서 AI를 쓰고 48%는 이미 MCP 서버를 운영한다. 그런데 자기 문서가 “매우 AI-ready”하다고 본 비율은 17%에 그쳤다. Luke Murphy는 AI 에이전트에게 문서를 읽히고 개발자가 물을 법한 질문을 던지는 무료 도구 DS ARC를 만들었다."
+          },
+          {
+            "t": "img",
+            "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+            "cap": "DS ARC"
+          },
+          {
+            "t": "p",
+            "x": "수백 개 디자인 시스템에서 약 1,000번 돌려 보니 에이전트를 계속 넘어뜨린 것은 배관이 아니라 글이었다. 가장 흔한 문제는 빈틈, 특히 props였다. 파일럿 실행에서는 네 시스템 중 세 곳이 props 질문에 아예 답하지 못했다. 같은 질문을 되풀이했을 때 산문형 답변끼리 겹친 단어는 28에서 61% 사이에 불과했다. “keyboard accessible”이라는 설명은 어떤 키가 무슨 일을 하는지 끝내 밝히지 않았다."
+          },
+          {
+            "t": "img",
+            "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+            "cap": "zeroheight의 데모 디자인 시스템 Baseline에 텍스트로 적은 Props."
+          },
+          {
+            "t": "p",
+            "x": "해법은 Design System Documentation Spec(DSDS)에서 찾는다. API를 데이터로 페이지에 올리고, 규칙의 강도(must, must-not, should, should-not)를 밝히고, 허용되지 않는 것을 적고, 키 이름을 명시한다. 생성할 수 있는 것은 생성하되 디자인과 코드가 어긋나면 에이전트가 그 차이를 알리고 멈춰야 한다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Making design system docs\nready for AI agents",
+          "body": "Drawing on about 1,000 agent runs, Luke Murphy shows how AI agents read design system docs and where they fall over.",
+          "mini_headline": "Docs written for AI agents",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+              },
+              {
+                "t": "p",
+                "x": "What happens when AI agents read your design system documentation? In zeroheight’s State of AI in Design Systems report, 82% of 123 practitioners said their team uses AI, 48% already run an MCP server, but only 17% rate their documentation as “very AI-ready”. Luke Murphy built DS ARC, a free tool that points an AI agent at your docs and asks it the things a developer would ask."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+                "cap": "DS ARC"
+              },
+              {
+                "t": "p",
+                "x": "After around 1,000 runs against hundreds of design systems, the thing that kept tripping the agent up was the writing, not the plumbing. Gaps were most common, especially props: in pilot runs, three of the four systems couldn’t answer a props question at all. Repeated prose answers shared only between 28 and 61% of their words, and “keyboard accessible” never said which keys did what."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+                "cap": "Props as text in Baseline, zeroheight's demo design system."
+              },
+              {
+                "t": "p",
+                "x": "The fixes, drawing on the Design System Documentation Spec (DSDS): put the API on the page as data, say how strong a rule is (must, must-not, should, should-not), write down what isn’t allowed, and name the keys. Generate whatever can be generated, and when design and code disagree, the agent should flag the drift and stop."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "디자인 시스템 문서를\nAI 에이전트용으로",
+          "body": "Luke Murphy가 약 1,000번 돌려 AI가 문서를 어떻게 읽는지 살폈다.",
+          "mini_headline": "AI 에이전트를 위한 문서",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+              },
+              {
+                "t": "p",
+                "x": "AI 에이전트가 디자인 시스템 문서를 읽으면 어떻게 될까? zeroheight의 State of AI in Design Systems 보고서를 보면 실무자 123명 중 82%가 팀에서 AI를 쓰고 48%는 이미 MCP 서버를 운영한다. 그런데 자기 문서가 “매우 AI-ready”하다고 본 비율은 17%에 그쳤다. Luke Murphy는 AI 에이전트에게 문서를 읽히고 개발자가 물을 법한 질문을 던지는 무료 도구 DS ARC를 만들었다."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+                "cap": "DS ARC"
+              },
+              {
+                "t": "p",
+                "x": "수백 개 디자인 시스템에서 약 1,000번 돌려 보니 에이전트를 계속 넘어뜨린 것은 배관이 아니라 글이었다. 가장 흔한 문제는 빈틈, 특히 props였다. 파일럿 실행에서는 네 시스템 중 세 곳이 props 질문에 아예 답하지 못했다. 같은 질문을 되풀이했을 때 산문형 답변끼리 겹친 단어는 28에서 61% 사이에 불과했다. “keyboard accessible”이라는 설명은 어떤 키가 무슨 일을 하는지 끝내 밝히지 않았다."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+                "cap": "zeroheight의 데모 디자인 시스템 Baseline에 텍스트로 적은 Props."
+              },
+              {
+                "t": "p",
+                "x": "해법은 Design System Documentation Spec(DSDS)에서 찾는다. API를 데이터로 페이지에 올리고, 규칙의 강도(must, must-not, should, should-not)를 밝히고, 허용되지 않는 것을 적고, 키 이름을 명시한다. 생성할 수 있는 것은 생성하되 디자인과 코드가 어긋나면 에이전트가 그 차이를 알리고 멈춰야 한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "デザインシステム文書を\nAIエージェント対応に",
+          "body": "Luke Murphyが約1,000回の実行でAIエージェントの文書読解の弱点を示す。",
+          "mini_headline": "AIエージェント向けの文書",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+              },
+              {
+                "t": "p",
+                "x": "AIエージェントがデザインシステムのドキュメントを読むと何が起きるのか。zeroheightのState of AI in Design Systemsレポートでは、実務者123人のうち82%がチームでAIを使っていると答え、48%はすでにMCPサーバーを運用しているが、ドキュメントを「非常にAI-ready」と評価したのは17%にとどまった。Luke Murphyは、AIエージェントにドキュメントを読ませ、開発者が尋ねそうなことを質問する無料ツールDS ARCを作った。"
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+                "cap": "DS ARC"
+              },
+              {
+                "t": "p",
+                "x": "数百のデザインシステムを対象に約1,000回実行した結果、エージェントをつまずかせ続けたのは仕組みではなく文章だった。最も多かったのは抜け、特にpropsで、パイロット実行では四つのシステムのうち三つがpropsの質問にまったく答えられなかった。繰り返し尋ねた際の文章による回答で共通する単語は28から61%にすぎず、「keyboard accessible」はどのキーが何をするかを一度も示さなかった。"
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+                "cap": "zeroheightのデモ用デザインシステムBaselineにおける、テキストで書かれたProps。"
+              },
+              {
+                "t": "p",
+                "x": "解決策はDesign System Documentation Spec(DSDS)に基づく。APIをデータとしてページに載せ、ルールの強さ(must、must-not、should、should-not)を明示し、許されないことを書き、キーの名前を挙げる。生成できるものは生成し、デザインとコードが食い違うときは、エージェントがそのずれを指摘して止まるべきだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "让设计系统文档\n为AI智能体做好准备",
+          "body": "Luke Murphy基于约1,000次运行，展示AI智能体读设计系统文档时的问题。",
+          "mini_headline": "为 AI 智能体而写的文档",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+              },
+              {
+                "t": "p",
+                "x": "当 AI 智能体阅读你的设计系统文档时会发生什么？在 zeroheight 的 State of AI in Design Systems 报告中，123 名从业者里有 82% 表示团队在使用 AI，48% 已在运行 MCP 服务器，但只有 17% 认为自己的文档“非常 AI-ready”。Luke Murphy 打造了免费工具 DS ARC，让 AI 智能体读取文档，并提出开发者会问的问题。"
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+                "cap": "DS ARC"
+              },
+              {
+                "t": "p",
+                "x": "在对数百个设计系统进行约 1,000 次运行后，一再让智能体出错的是文字，而不是底层管道。最常见的问题是缺漏，尤其是 props：在试点运行中，四个系统里有三个完全答不出 props 相关问题。重复提问时，文字回答之间只有 28 至 61% 的词语相同，而“keyboard accessible”从未说明哪个键做什么。"
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+                "cap": "zeroheight 的演示设计系统 Baseline 中以文本形式呈现的 Props。"
+              },
+              {
+                "t": "p",
+                "x": "借鉴 Design System Documentation Spec（DSDS）的修正办法：把 API 作为数据放到页面上，说明规则的强度（must、must-not、should、should-not），写明哪些不允许，并写出按键名称。能生成的就生成；当设计与代码不一致时，智能体应标记偏差并停下。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Documentar sistemas de diseño\npara agentes de AI",
+          "body": "A partir de unas 1,000 ejecuciones, Luke Murphy muestra cómo leen los agentes de AI la documentación y dónde fallan.",
+          "mini_headline": "Documentación para agentes de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+              },
+              {
+                "t": "p",
+                "x": "¿Qué ocurre cuando los agentes de AI leen la documentación de tu sistema de diseño? En el informe State of AI in Design Systems de zeroheight, el 82% de 123 profesionales dijo que su equipo usa AI, el 48% ya opera un servidor MCP, pero solo el 17% califica su documentación como “muy AI-ready”. Luke Murphy creó DS ARC, una herramienta gratuita que dirige un agente de AI a tu documentación y le pregunta lo que preguntaría un desarrollador."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+                "cap": "DS ARC"
+              },
+              {
+                "t": "p",
+                "x": "Tras unas 1,000 ejecuciones sobre cientos de sistemas de diseño, lo que hacía tropezar al agente una y otra vez era la redacción, no la infraestructura. Lo más común eran los vacíos, sobre todo en las props: en las pruebas piloto, tres de los cuatro sistemas no pudieron responder en absoluto una pregunta sobre props. Las respuestas en prosa repetidas compartían solo entre el 28 y el 61% de sus palabras, y “keyboard accessible” nunca decía qué teclas hacían qué."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+                "cap": "Props como texto en Baseline, el sistema de diseño de demostración de zeroheight."
+              },
+              {
+                "t": "p",
+                "x": "Las soluciones, basadas en la Design System Documentation Spec (DSDS): poner la API en la página como datos, indicar la fuerza de cada regla (must, must-not, should, should-not), escribir lo que no está permitido y nombrar las teclas. Generar todo lo que se pueda generar y, cuando el diseño y el código no coincidan, el agente debe señalar la desviación y detenerse."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "디자인 시스템 문서를\nAI 에이전트용으로",
+          "body": "Luke Murphy가 약 1,000번 실행으로 AI의 문서 독해를 살폈다.",
+          "mini_headline": "AI 에이전트를 위한 문서",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+              },
+              {
+                "t": "p",
+                "x": "AI 에이전트가 디자인 시스템 문서를 읽으면 어떻게 될까? zeroheight의 State of AI in Design Systems 보고서에서 실무자 123명 중 82%가 팀에서 AI를 쓴다고 답했고, 48%는 이미 MCP 서버를 운영하지만, 문서가 “매우 AI-ready”하다고 평가한 비율은 17%에 그쳤다. Luke Murphy는 AI 에이전트에게 문서를 읽히고 개발자가 물을 법한 질문을 던지는 무료 도구 DS ARC를 만들었다."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+                "cap": "DS ARC"
+              },
+              {
+                "t": "p",
+                "x": "수백 개 디자인 시스템을 대상으로 약 1,000번 실행해 보니, 에이전트를 계속 넘어지게 한 것은 배관이 아니라 글이었다. 가장 흔한 문제는 빈틈, 특히 props였다. 파일럿 실행에서 네 시스템 중 세 곳은 props 질문에 전혀 답하지 못했다. 같은 질문을 반복했을 때 산문형 답변이 공유한 단어는 28에서 61% 사이에 불과했고, “keyboard accessible”이라는 설명은 어떤 키가 무엇을 하는지 끝내 밝히지 않았다."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+                "cap": "zeroheight의 데모 디자인 시스템 Baseline에서 텍스트로 작성된 Props."
+              },
+              {
+                "t": "p",
+                "x": "해법은 Design System Documentation Spec(DSDS)에 기댄다. API를 데이터로 페이지에 올리고, 규칙의 강도(must, must-not, should, should-not)를 밝히고, 허용되지 않는 것을 적고, 키 이름을 명시한다. 생성할 수 있는 것은 생성하고, 디자인과 코드가 어긋나면 에이전트가 그 차이를 알리고 멈춰야 한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "デザインシステム文書を\nAIエージェント対応に",
+          "body": "Luke Murphyが約1,000回の実行でAIエージェントの文書読解の弱点を示す。",
+          "mini_headline": "AIエージェント向けの文書",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+              },
+              {
+                "t": "p",
+                "x": "AIエージェントがデザインシステムのドキュメントを読むと何が起きるのか。zeroheightのState of AI in Design Systemsレポートでは、実務者123人のうち82%がチームでAIを使っていると答え、48%はすでにMCPサーバーを運用しているが、ドキュメントを「非常にAI-ready」と評価したのは17%にとどまった。Luke Murphyは、AIエージェントにドキュメントを読ませ、開発者が尋ねそうなことを質問する無料ツールDS ARCを作った。"
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+                "cap": "DS ARC"
+              },
+              {
+                "t": "p",
+                "x": "数百のデザインシステムを対象に約1,000回実行した結果、エージェントをつまずかせ続けたのは仕組みではなく文章だった。最も多かったのは抜け、特にpropsで、パイロット実行では四つのシステムのうち三つがpropsの質問にまったく答えられなかった。繰り返し尋ねた際の文章による回答で共通する単語は28から61%にすぎず、「keyboard accessible」はどのキーが何をするかを一度も示さなかった。"
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+                "cap": "zeroheightのデモ用デザインシステムBaselineにおける、テキストで書かれたProps。"
+              },
+              {
+                "t": "p",
+                "x": "解決策はDesign System Documentation Spec(DSDS)に基づく。APIをデータとしてページに載せ、ルールの強さ(must、must-not、should、should-not)を明示し、許されないことを書き、キーの名前を挙げる。生成できるものは生成し、デザインとコードが食い違うときは、エージェントがそのずれを指摘して止まるべきだ。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "让设计系统文档\n为AI智能体做好准备",
+          "body": "Luke Murphy基于约1,000次运行，展示AI智能体读设计系统文档时的问题。",
+          "mini_headline": "为 AI 智能体而写的文档",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+              },
+              {
+                "t": "p",
+                "x": "当 AI 智能体阅读你的设计系统文档时会发生什么？在 zeroheight 的 State of AI in Design Systems 报告中，123 名从业者里有 82% 表示团队在使用 AI，48% 已在运行 MCP 服务器，但只有 17% 认为自己的文档“非常 AI-ready”。Luke Murphy 打造了免费工具 DS ARC，让 AI 智能体读取文档，并提出开发者会问的问题。"
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+                "cap": "DS ARC"
+              },
+              {
+                "t": "p",
+                "x": "在对数百个设计系统进行约 1,000 次运行后，一再让智能体出错的是文字，而不是底层管道。最常见的问题是缺漏，尤其是 props：在试点运行中，四个系统里有三个完全答不出 props 相关问题。重复提问时，文字回答之间只有 28 至 61% 的词语相同，而“keyboard accessible”从未说明哪个键做什么。"
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+                "cap": "zeroheight 的演示设计系统 Baseline 中以文本形式呈现的 Props。"
+              },
+              {
+                "t": "p",
+                "x": "借鉴 Design System Documentation Spec（DSDS）的修正办法：把 API 作为数据放到页面上，说明规则的强度（must、must-not、should、should-not），写明哪些不允许，并写出按键名称。能生成的就生成；当设计与代码不一致时，智能体应标记偏差并停下。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Documentar sistemas de diseño\npara agentes de AI",
+          "body": "A partir de unas 1,000 ejecuciones, Luke Murphy muestra cómo leen los agentes de AI la documentación y dónde fallan.",
+          "mini_headline": "Documentación para agentes de AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+              },
+              {
+                "t": "p",
+                "x": "¿Qué ocurre cuando los agentes de AI leen la documentación de tu sistema de diseño? En el informe State of AI in Design Systems de zeroheight, el 82% de 123 profesionales dijo que su equipo usa AI, el 48% ya opera un servidor MCP, pero solo el 17% califica su documentación como “muy AI-ready”. Luke Murphy creó DS ARC, una herramienta gratuita que dirige un agente de AI a tu documentación y le pregunta lo que preguntaría un desarrollador."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+                "cap": "DS ARC"
+              },
+              {
+                "t": "p",
+                "x": "Tras unas 1,000 ejecuciones sobre cientos de sistemas de diseño, lo que hacía tropezar al agente una y otra vez era la redacción, no la infraestructura. Lo más común eran los vacíos, sobre todo en las props: en las pruebas piloto, tres de los cuatro sistemas no pudieron responder en absoluto una pregunta sobre props. Las respuestas en prosa repetidas compartían solo entre el 28 y el 61% de sus palabras, y “keyboard accessible” nunca decía qué teclas hacían qué."
+              },
+              {
+                "t": "img",
+                "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+                "cap": "Props como texto en Baseline, el sistema de diseño de demostración de zeroheight."
+              },
+              {
+                "t": "p",
+                "x": "Las soluciones, basadas en la Design System Documentation Spec (DSDS): poner la API en la página como datos, indicar la fuerza de cada regla (must, must-not, should, should-not), escribir lo que no está permitido y nombrar las teclas. Generar todo lo que se pueda generar y, cuando el diseño y el código no coincidan, el agente debe señalar la desviación y detenerse."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "nurb-ios-printable-parts",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "nurb, AI 대화로\n3D 출력 부품 만든다",
+      "body": "nurb 1.2.0은 iPhone·iPad에서 AI에 3D 부품을 요청하는 앱이다.",
+      "mini_headline": "AI 대화로 뽑는 출력 부품",
       "tool": "Text-to-CAD",
-      "source": "DEVELOP3D",
-      "url": "https://develop3d.com/visualisation/figaro-ai-assistant-gets-boost-in-new-figurement-release/",
+      "source": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -773,203 +1165,209 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+            "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
           },
           {
             "t": "p",
-            "x": "통합 AI 어시스턴트 Figaro는 이제 재질·색상·카메라 작업을 더 빨리 처리하고, 절차적 모델링과 CAD 연산으로 형상도 만든다. 여러 요청을 대기열에 넣으면 백그라운드에서 처리한다. AI-generated 이미지는 그 자리에서 프롬프트를 다시 돌리거나 고칠 수 있고, 한 이미지의 분위기와 느낌을 다른 이미지로 옮길 수도 있다."
-          },
-          {
-            "t": "p",
-            "x": "MCP 통합 덕분에 Claude나 ChatGPT가 장면을 열어 재질을 바꾸고 카메라와 조명을 잡은 뒤 렌더링하고 결과까지 검토한다. 렌더는 여전히 사용자의 형상·재질·조명으로 경로를 추적해 만들기 때문에 생성형 AI가 이미지를 지어내는 일은 없다."
-          },
-          {
-            "t": "p",
-            "x": "Rhino 8과 9용 Figurement Sync 플러그인은 모델을 Figurement로 보내 팀 전체에 실시간으로 반영한다. USD 가져오기, Nvidia SimReady 라이브러리, STEP 임포터, 압축 glTF로도 모델을 불러올 수 있다."
+            "x": "nurb가 무료 iPhone·iPad 앱 1.2.0 버전을 선보였다. 타이핑이나 받아쓰기, 사진 전송으로 AI 에이전트에게 3D 프린팅 가능한 부품을 요청하고 결과를 3D 화면으로 확인한다. Mac용 nurb 데스크톱 애플리케이션과 짝을 이루는 앱이다. 데스크톱 앱은 사용자가 이미 비용을 내고 쓰는 AI 에이전트(Claude Code, Codex, Gemini, Cursor, Grok)를 CAD 환경에 붙이고, 이 환경이 모델마다 출력 제약을 검사한다."
           },
           {
             "t": "img",
-            "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-            "cap": "통짜 블록에서 깎아 내고, 곡선을 따라 구부리고, 마구리 결이 보이도록 자르고, 살마다 다른 판재를 썼다"
+            "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+            "cap": "nurb 데스크톱 화면. 이미지 제공: nurb."
           },
           {
             "t": "p",
-            "x": "새 목재·합판 재질은 부품마다 어떤 원자재에서 잘라냈는지 계산해 그 안으로 나뭇결이 흐르게 한다. 커스틱과 유리 분산, 둥근 모서리는 향수병과 안경, 조명 기구를 겨냥해 손봤다. 투명 배경으로 렌더해도 이제 유리가 투명하게 남는다."
+            "x": "부품은 저마다 짧은 Python 함수로 작성되고 기본값은 조정 가능한 파라미터가 된다. 형상은 build123d를 거쳐 Open CASCADE Technology(OCCT) 커널 위에 B-rep 솔리드로 저장된다. 추정치에는 누군가 캘리퍼스로 확인할 때까지 표시가 붙어 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+            "cap": "Iphone에 표시된 nurb. 이미지 제공: nurb."
+          },
+          {
+            "t": "p",
+            "x": "솔리드 모델에는 45도를 넘는 오버행, 최소 벽 두께, 뒤틀림 위험, 빌드 볼륨 적합성 등 열다섯 가지 규칙이 걸린다. 출력 시간과 필라멘트 양은 Bambu Studio, OrcaSlicer, PrusaSlicer의 로컬 사본으로 추정하며, 프린터 프로필도 27개 담았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Figurement winter release\nboosts its Figaro AI assistant",
-          "body": "Figurement's winter release expands its Figaro AI assistant and adds live Rhino sync and real caustics.",
-          "mini_headline": "Figurement boosts Figaro AI",
+          "headline": "nurb turns AI chat into\n3D printable parts",
+          "body": "nurb 1.2.0, a free iPhone and iPad app, lets users ask an AI agent for 3D printable parts by text, voice or photo.",
+          "mini_headline": "AI chat to printable parts",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
               },
               {
                 "t": "p",
-                "x": "The integrated AI assistant Figaro is now faster at material, colour and camera work and can build geometry with procedural modelling and CAD operations. Multiple requests can be queued to be worked on in the background, and for AI-generated images users can re-run or edit the prompt in place and transfer the look and feel of one image to another."
-              },
-              {
-                "t": "p",
-                "x": "MCP integration means Claude or ChatGPT can open a scene, change materials, set up cameras and lighting, render, and review the result, with renders still path-traced from the user's geometry, materials and lights so no generative AI makes up the image."
-              },
-              {
-                "t": "p",
-                "x": "The Figurement Sync plugin for Rhino 8 and 9 sends the model to Figurement and updates it in real time for the whole team. Models can also come in via USD import, the Nvidia SimReady library, a STEP importer or compressed glTF."
+                "x": "nurb has released version 1.2.0 of its free iPhone and iPad app, which lets users request 3D printable parts from an AI agent by typing, dictating or sending a photo, then view the result in 3D. The app is a companion to the nurb desktop application on the Mac, which connects the AI agent a user already pays for — Claude Code, Codex, Gemini, Cursor or Grok — to a CAD environment that checks each model against print constraints."
               },
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-                "cap": "Carved from a solid block, bent along a curve, cut to show end grain, and a different board for every slat"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+                "cap": "Desktop display of nurb. Image via nurb."
               },
               {
                 "t": "p",
-                "x": "New wood and plywood materials work out the stock each part was made from and run the grain through it. Improved caustics, glass dispersion and rounded edges target perfume bottles, glasses and lamps, and transparent background renders now keep glass see-through."
+                "x": "Each component is written as a short Python function whose default values become adjustable parameters. Geometry is stored as B-rep solids on the Open CASCADE Technology (OCCT) kernel through build123d. Estimates stay flagged until someone confirms them with calipers."
+              },
+              {
+                "t": "img",
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+                "cap": "nurb display on Iphone. Image via nurb."
+              },
+              {
+                "t": "p",
+                "x": "Fifteen rules run against the solid model, including overhangs past 45 degrees, minimum wall thickness, warping risk and build volume fit. nurb uses a local copy of Bambu Studio, OrcaSlicer or PrusaSlicer for print time and filament estimates, and includes 27 printer profiles."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Figurement 겨울판\nFigaro AI 강화",
-          "body": "Figurement가 Figaro AI를 키우고 Rhino 동기화를 더했다.",
-          "mini_headline": "Figurement, Figaro AI 강화",
+          "headline": "nurb, AI 대화로\n3D 출력 부품 만든다",
+          "body": "nurb 1.2.0은 iPhone·iPad에서 AI에 3D 부품을 요청하는 앱이다.",
+          "mini_headline": "AI 대화로 뽑는 출력 부품",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
               },
               {
                 "t": "p",
-                "x": "통합 AI 어시스턴트 Figaro는 이제 재질·색상·카메라 작업을 더 빨리 처리하고, 절차적 모델링과 CAD 연산으로 형상도 만든다. 여러 요청을 대기열에 넣으면 백그라운드에서 처리한다. AI-generated 이미지는 그 자리에서 프롬프트를 다시 돌리거나 고칠 수 있고, 한 이미지의 분위기와 느낌을 다른 이미지로 옮길 수도 있다."
-              },
-              {
-                "t": "p",
-                "x": "MCP 통합 덕분에 Claude나 ChatGPT가 장면을 열어 재질을 바꾸고 카메라와 조명을 잡은 뒤 렌더링하고 결과까지 검토한다. 렌더는 여전히 사용자의 형상·재질·조명으로 경로를 추적해 만들기 때문에 생성형 AI가 이미지를 지어내는 일은 없다."
-              },
-              {
-                "t": "p",
-                "x": "Rhino 8과 9용 Figurement Sync 플러그인은 모델을 Figurement로 보내 팀 전체에 실시간으로 반영한다. USD 가져오기, Nvidia SimReady 라이브러리, STEP 임포터, 압축 glTF로도 모델을 불러올 수 있다."
+                "x": "nurb가 무료 iPhone·iPad 앱 1.2.0 버전을 선보였다. 타이핑이나 받아쓰기, 사진 전송으로 AI 에이전트에게 3D 프린팅 가능한 부품을 요청하고 결과를 3D 화면으로 확인한다. Mac용 nurb 데스크톱 애플리케이션과 짝을 이루는 앱이다. 데스크톱 앱은 사용자가 이미 비용을 내고 쓰는 AI 에이전트(Claude Code, Codex, Gemini, Cursor, Grok)를 CAD 환경에 붙이고, 이 환경이 모델마다 출력 제약을 검사한다."
               },
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-                "cap": "통짜 블록에서 깎아 내고, 곡선을 따라 구부리고, 마구리 결이 보이도록 자르고, 살마다 다른 판재를 썼다"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+                "cap": "nurb 데스크톱 화면. 이미지 제공: nurb."
               },
               {
                 "t": "p",
-                "x": "새 목재·합판 재질은 부품마다 어떤 원자재에서 잘라냈는지 계산해 그 안으로 나뭇결이 흐르게 한다. 커스틱과 유리 분산, 둥근 모서리는 향수병과 안경, 조명 기구를 겨냥해 손봤다. 투명 배경으로 렌더해도 이제 유리가 투명하게 남는다."
+                "x": "부품은 저마다 짧은 Python 함수로 작성되고 기본값은 조정 가능한 파라미터가 된다. 형상은 build123d를 거쳐 Open CASCADE Technology(OCCT) 커널 위에 B-rep 솔리드로 저장된다. 추정치에는 누군가 캘리퍼스로 확인할 때까지 표시가 붙어 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+                "cap": "Iphone에 표시된 nurb. 이미지 제공: nurb."
+              },
+              {
+                "t": "p",
+                "x": "솔리드 모델에는 45도를 넘는 오버행, 최소 벽 두께, 뒤틀림 위험, 빌드 볼륨 적합성 등 열다섯 가지 규칙이 걸린다. 출력 시간과 필라멘트 양은 Bambu Studio, OrcaSlicer, PrusaSlicer의 로컬 사본으로 추정하며, 프린터 프로필도 27개 담았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Figurement冬版\nFigaro AIを強化",
-          "body": "Figurement冬版はFigaro AIを拡張し、Rhinoのライブ同期を加えた。",
-          "mini_headline": "Figurement、Figaro AIを強化",
+          "headline": "nurb、AIとの対話で\n3D 印刷部品を作る",
+          "body": "無料のiPhone・iPadアプリnurb 1.2.0で、AIに3D 部品を頼める。",
+          "mini_headline": "AI対話から印刷部品へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
               },
               {
                 "t": "p",
-                "x": "統合AIアシスタントのFigaroは、マテリアル、カラー、カメラの作業が速くなり、プロシージャルモデリングとCAD操作でジオメトリを作れるようになった。複数のリクエストをキューに入れてバックグラウンドで処理でき、AI-generatedの画像ではその場でプロンプトを再実行・編集したり、ある画像のルック&フィールを別の画像に移したりできる。"
-              },
-              {
-                "t": "p",
-                "x": "MCP連携により、ClaudeやChatGPTがシーンを開き、マテリアルを変え、カメラとライティングを設定し、レンダリングして結果を確認できる。レンダーは引き続きユーザーのジオメトリ、マテリアル、ライトからパストレースされるため、生成AIが画像をでっち上げることはない。"
-              },
-              {
-                "t": "p",
-                "x": "Rhino 8と9向けのFigurement Syncプラグインは、モデルをFigurementに送り、チーム全体に向けてリアルタイムで更新する。モデルはUSDインポート、Nvidia SimReadyライブラリ、STEPインポーター、圧縮glTFからも取り込める。"
+                "x": "nurbは無料のiPhone・iPadアプリのバージョン1.2.0をリリースした。キー入力、音声入力、写真の送信でAIエージェントに3D プリント可能な部品を依頼し、結果を3D 表示で確認できる。このアプリはMac向けnurbデスクトップアプリケーションのコンパニオンで、デスクトップ版はユーザーがすでに料金を払っているAIエージェント(Claude Code、Codex、Gemini、Cursor、Grok)を、各モデルを印刷上の制約に照らして検証するCAD環境につなぐ。"
               },
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-                "cap": "無垢のブロックから削り出し、曲線に沿って曲げ、木口が見えるようにカットし、スラットごとに別の板を使った例"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+                "cap": "nurbのデスクトップ表示。画像提供:nurb。"
               },
               {
                 "t": "p",
-                "x": "新しい木材・合板マテリアルは、各パーツがどの素材から切り出されたかを割り出し、そこに木目を通す。改良されたコースティクス、ガラスの分散、丸めたエッジは香水瓶、グラス、ランプを想定したもので、透明背景のレンダーでもガラスが透けたまま保たれるようになった。"
+                "x": "各部品は短いPython関数として書かれ、そのデフォルト値が調整可能なパラメータになる。形状はbuild123dを介し、Open CASCADE Technology(OCCT)カーネル上のB-repソリッドとして保存される。推定値は、誰かがノギスで確認するまでフラグが付いたままになる。"
+              },
+              {
+                "t": "img",
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+                "cap": "Iphone上のnurb表示。画像提供:nurb。"
+              },
+              {
+                "t": "p",
+                "x": "ソリッドモデルには、45度を超えるオーバーハング、最小肉厚、反りのリスク、造形サイズへの収まりなど十五のルールが適用される。nurbは印刷時間とフィラメントの見積もりにBambu Studio、OrcaSlicer、PrusaSlicerのローカルコピーを使い、27のプリンタープロファイルを備える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Figurement冬季版\n强化Figaro AI助手",
-          "body": "Figurement冬季版扩展了Figaro AI助手，并加入Rhino实时同步与焦散。",
-          "mini_headline": "Figurement强化Figaro AI",
+          "headline": "nurb把AI对话\n变成可 3D 打印的零件",
+          "body": "免费应用nurb 1.2.0让用户在iPhone和iPad上向AI索取3D 打印零件。",
+          "mini_headline": "从 AI 对话到打印零件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
               },
               {
                 "t": "p",
-                "x": "集成式AI助手Figaro现在处理材质、颜色和相机工作更快，还能通过程序化建模和CAD操作构建几何体。多个请求可以排队在后台处理；对于AI-generated图像，用户可以就地重新运行或编辑提示词，并把一张图像的观感迁移到另一张上。"
-              },
-              {
-                "t": "p",
-                "x": "借助MCP集成，Claude或ChatGPT可以打开场景、更换材质、设置相机和灯光、进行渲染并检查结果；渲染仍基于用户的几何体、材质和灯光进行路径追踪，因此不会由生成式AI凭空编造图像。"
-              },
-              {
-                "t": "p",
-                "x": "适用于Rhino 8和9的Figurement Sync插件会把模型发送到Figurement，并为整个团队实时更新。模型也可以通过USD导入、Nvidia SimReady库、STEP导入器或压缩glTF载入。"
+                "x": "nurb 发布了免费 iPhone 和 iPad 应用的 1.2.0 版本，用户可通过打字、语音输入或发送照片，向 AI 智能体索取可 3D 打印的零件，再以 3D 形式查看结果。该应用是 Mac 上 nurb 桌面应用的配套应用；桌面版会把用户已付费的 AI 智能体——Claude Code、Codex、Gemini、Cursor 或 Grok——连接到一个 CAD 环境，由它按打印限制逐一检查每个模型。"
               },
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-                "cap": "从整块实木雕出、沿曲线弯折、切开露出端面纹理，每根板条都用不同的木板"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+                "cap": "nurb 的桌面显示。图片来源：nurb。"
               },
               {
                 "t": "p",
-                "x": "新的木材和胶合板材质会推算每个部件取自哪块原料，并让木纹贯穿其中。改进后的焦散、玻璃色散和圆角面向香水瓶、眼镜和灯具；透明背景渲染现在也能让玻璃保持通透。"
+                "x": "每个部件都写成一个简短的 Python 函数，其默认值成为可调参数。几何体通过 build123d 以 B-rep 实体形式存储在 Open CASCADE Technology（OCCT）内核上。估算值会一直带有标记，直到有人用卡尺确认。"
+              },
+              {
+                "t": "img",
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+                "cap": "nurb 在 Iphone 上的显示。图片来源：nurb。"
+              },
+              {
+                "t": "p",
+                "x": "十五条规则会对实体模型进行检查，包括超过 45 度的悬垂、最小壁厚、翘曲风险以及是否适合成型体积。nurb 使用本地的 Bambu Studio、OrcaSlicer 或 PrusaSlicer 来估算打印时间和耗材用量，并内置 27 个打印机配置文件。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La versión de invierno de\nFigurement mejora su Figaro AI",
-          "body": "La versión de invierno de Figurement amplía su asistente Figaro AI y añade sincronía en vivo con Rhino y cáusticas.",
-          "mini_headline": "Figurement mejora Figaro AI",
+          "headline": "nurb convierte el chat con AI\nen piezas imprimibles en 3D",
+          "body": "La app gratuita nurb 1.2.0 para iPhone y iPad permite pedir a un agente de AI piezas en 3D por texto, voz o foto.",
+          "mini_headline": "Del chat con AI a piezas imprimibles",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
               },
               {
                 "t": "p",
-                "x": "El asistente de AI integrado, Figaro, ahora es más rápido con materiales, color y cámara, y puede construir geometría con modelado procedimental y operaciones CAD. Se pueden poner en cola varias solicitudes para que se procesen en segundo plano y, en las imágenes AI-generated, los usuarios pueden volver a ejecutar o editar el prompt en el mismo lugar y transferir el aspecto de una imagen a otra."
-              },
-              {
-                "t": "p",
-                "x": "Gracias a la integración con MCP, Claude o ChatGPT pueden abrir una escena, cambiar materiales, configurar cámaras e iluminación, renderizar y revisar el resultado; los renders se siguen generando por path tracing a partir de la geometría, los materiales y las luces del usuario, de modo que ninguna AI generativa inventa la imagen."
-              },
-              {
-                "t": "p",
-                "x": "El plugin Figurement Sync para Rhino 8 y 9 envía el modelo a Figurement y lo actualiza en tiempo real para todo el equipo. Los modelos también pueden entrar mediante importación USD, la biblioteca Nvidia SimReady, un importador STEP o glTF comprimido."
+                "x": "nurb lanzó la versión 1.2.0 de su app gratuita para iPhone y iPad, que permite pedir a un agente de AI piezas imprimibles en 3D escribiendo, dictando o enviando una foto, y luego ver el resultado en 3D. La app acompaña a la aplicación de escritorio nurb para Mac, que conecta el agente de AI que el usuario ya paga —Claude Code, Codex, Gemini, Cursor o Grok— con un entorno CAD que comprueba cada modelo frente a las restricciones de impresión."
               },
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-                "cap": "Tallado en un bloque macizo, doblado a lo largo de una curva, cortado para mostrar la testa y con una tabla distinta para cada listón"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+                "cap": "Vista de escritorio de nurb. Imagen: nurb."
               },
               {
                 "t": "p",
-                "x": "Los nuevos materiales de madera y contrachapado deducen la pieza de origen de cada componente y hacen pasar la veta a través de ella. Las cáusticas mejoradas, la dispersión del vidrio y los bordes redondeados están pensados para frascos de perfume, gafas y lámparas, y los renders con fondo transparente ahora mantienen el vidrio translúcido."
+                "x": "Cada componente se escribe como una función breve de Python cuyos valores predeterminados se convierten en parámetros ajustables. La geometría se guarda como sólidos B-rep en el kernel Open CASCADE Technology (OCCT) mediante build123d. Las estimaciones siguen marcadas hasta que alguien las confirma con un calibre."
+              },
+              {
+                "t": "img",
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+                "cap": "nurb en Iphone. Imagen: nurb."
+              },
+              {
+                "t": "p",
+                "x": "Quince reglas se aplican al modelo sólido, entre ellas voladizos de más de 45 grados, grosor mínimo de pared, riesgo de deformación y ajuste al volumen de impresión. nurb usa una copia local de Bambu Studio, OrcaSlicer o PrusaSlicer para estimar el tiempo de impresión y el filamento, e incluye 27 perfiles de impresora."
               }
             ]
           }
@@ -977,141 +1375,145 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Figurement 겨울판\nFigaro AI 강화",
-          "body": "Figurement가 Figaro AI를 키우고 Rhino 동기화를 더했다.",
-          "mini_headline": "Figurement, Figaro AI 강화",
+          "headline": "nurb, AI 대화로\n3D 출력 부품 만든다",
+          "body": "nurb 1.2.0은 iPhone·iPad에서 AI에 3D 부품을 요청하는 앱이다.",
+          "mini_headline": "AI 대화로 출력 부품을",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
               },
               {
                 "t": "p",
-                "x": "통합 AI 어시스턴트 Figaro는 이제 재질·색상·카메라 작업을 더 빨리 처리하고, 절차적 모델링과 CAD 연산으로 형상을 만들 수 있다. 여러 요청을 대기열에 넣어 백그라운드에서 처리할 수 있고, AI-generated 이미지는 그 자리에서 프롬프트를 다시 실행하거나 수정할 수 있으며, 한 이미지의 분위기와 느낌을 다른 이미지로 옮길 수도 있다."
-              },
-              {
-                "t": "p",
-                "x": "MCP 통합으로 Claude나 ChatGPT가 장면을 열고, 재질을 바꾸고, 카메라와 조명을 설정하고, 렌더링한 뒤 결과를 검토할 수 있다. 렌더는 여전히 사용자의 형상·재질·조명을 바탕으로 경로 추적되므로 생성형 AI가 이미지를 지어내지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "Rhino 8과 9용 Figurement Sync 플러그인은 모델을 Figurement로 보내고 팀 전체에 실시간으로 업데이트한다. 모델은 USD 가져오기, Nvidia SimReady 라이브러리, STEP 임포터, 압축 glTF로도 불러올 수 있다."
+                "x": "nurb가 무료 iPhone·iPad 앱 1.2.0 버전을 내놓았다. 사용자는 타이핑, 받아쓰기, 사진 전송으로 AI 에이전트에게 3D 프린팅 가능한 부품을 요청하고 결과를 3D 화면으로 볼 수 있다. 이 앱은 Mac용 nurb 데스크톱 애플리케이션의 동반 앱이다. 데스크톱 앱은 사용자가 이미 비용을 내는 AI 에이전트(Claude Code, Codex, Gemini, Cursor, Grok)를 CAD 환경에 연결하고, 이 환경이 모델마다 출력 제약을 검사한다."
               },
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-                "cap": "통짜 블록에서 깎아 내고, 곡선을 따라 구부리고, 마구리 결이 보이도록 자르고, 살마다 다른 판재를 썼다"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+                "cap": "nurb 데스크톱 화면. 이미지 제공: nurb."
               },
               {
                 "t": "p",
-                "x": "새 목재·합판 재질은 각 부품을 어떤 원자재에서 잘라냈는지 계산해 그 안으로 나뭇결을 통과시킨다. 개선된 커스틱, 유리 분산, 둥근 모서리는 향수병과 안경, 조명 기구를 겨냥했고, 투명 배경 렌더에서도 이제 유리가 투명하게 유지된다."
+                "x": "각 부품은 짧은 Python 함수로 작성되며, 기본값이 조정 가능한 파라미터가 된다. 형상은 build123d를 거쳐 Open CASCADE Technology(OCCT) 커널 위에 B-rep 솔리드로 저장된다. 추정치는 누군가 캘리퍼스로 확인할 때까지 표시가 남는다."
+              },
+              {
+                "t": "img",
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+                "cap": "Iphone에 표시된 nurb. 이미지 제공: nurb."
+              },
+              {
+                "t": "p",
+                "x": "솔리드 모델에는 45도를 넘는 오버행, 최소 벽 두께, 뒤틀림 위험, 빌드 볼륨 적합성 등 열다섯 가지 규칙이 적용된다. nurb는 출력 시간과 필라멘트 추정에 Bambu Studio, OrcaSlicer, PrusaSlicer의 로컬 사본을 쓰며, 프린터 프로필 27개를 담고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Figurement冬版\nFigaro AIを強化",
-          "body": "Figurement冬版はFigaro AIを拡張し、Rhinoのライブ同期を加えた。",
-          "mini_headline": "Figurement、Figaro AIを強化",
+          "headline": "nurb、AIとの対話で\n3D 印刷部品を作る",
+          "body": "無料のiPhone・iPadアプリnurb 1.2.0で、AIに3D 部品を頼める。",
+          "mini_headline": "AI対話から印刷部品へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
               },
               {
                 "t": "p",
-                "x": "統合AIアシスタントのFigaroは、マテリアル、カラー、カメラの作業が速くなり、プロシージャルモデリングとCAD操作でジオメトリを作れるようになった。複数のリクエストをキューに入れてバックグラウンドで処理でき、AI-generatedの画像ではその場でプロンプトを再実行・編集したり、ある画像のルック&フィールを別の画像に移したりできる。"
-              },
-              {
-                "t": "p",
-                "x": "MCP連携により、ClaudeやChatGPTがシーンを開き、マテリアルを変え、カメラとライティングを設定し、レンダリングして結果を確認できる。レンダーは引き続きユーザーのジオメトリ、マテリアル、ライトからパストレースされるため、生成AIが画像をでっち上げることはない。"
-              },
-              {
-                "t": "p",
-                "x": "Rhino 8と9向けのFigurement Syncプラグインは、モデルをFigurementに送り、チーム全体に向けてリアルタイムで更新する。モデルはUSDインポート、Nvidia SimReadyライブラリ、STEPインポーター、圧縮glTFからも取り込める。"
+                "x": "nurbは無料のiPhone・iPadアプリのバージョン1.2.0をリリースした。キー入力、音声入力、写真の送信でAIエージェントに3D プリント可能な部品を依頼し、結果を3D 表示で確認できる。このアプリはMac向けnurbデスクトップアプリケーションのコンパニオンで、デスクトップ版はユーザーがすでに料金を払っているAIエージェント(Claude Code、Codex、Gemini、Cursor、Grok)を、各モデルを印刷上の制約に照らして検証するCAD環境につなぐ。"
               },
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-                "cap": "無垢のブロックから削り出し、曲線に沿って曲げ、木口が見えるようにカットし、スラットごとに別の板を使った例"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+                "cap": "nurbのデスクトップ表示。画像提供:nurb。"
               },
               {
                 "t": "p",
-                "x": "新しい木材・合板マテリアルは、各パーツがどの素材から切り出されたかを割り出し、そこに木目を通す。改良されたコースティクス、ガラスの分散、丸めたエッジは香水瓶、グラス、ランプを想定したもので、透明背景のレンダーでもガラスが透けたまま保たれるようになった。"
+                "x": "各部品は短いPython関数として書かれ、そのデフォルト値が調整可能なパラメータになる。形状はbuild123dを介し、Open CASCADE Technology(OCCT)カーネル上のB-repソリッドとして保存される。推定値は、誰かがノギスで確認するまでフラグが付いたままになる。"
+              },
+              {
+                "t": "img",
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+                "cap": "Iphone上のnurb表示。画像提供:nurb。"
+              },
+              {
+                "t": "p",
+                "x": "ソリッドモデルには、45度を超えるオーバーハング、最小肉厚、反りのリスク、造形サイズへの収まりなど十五のルールが適用される。nurbは印刷時間とフィラメントの見積もりにBambu Studio、OrcaSlicer、PrusaSlicerのローカルコピーを使い、27のプリンタープロファイルを備える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Figurement冬季版\n强化Figaro AI助手",
-          "body": "Figurement冬季版扩展了Figaro AI助手，并加入Rhino实时同步与焦散。",
-          "mini_headline": "Figurement强化Figaro AI",
+          "headline": "nurb把AI对话\n变成可 3D 打印的零件",
+          "body": "免费应用nurb 1.2.0让用户在iPhone和iPad上向AI索取3D 打印零件。",
+          "mini_headline": "从 AI 对话到打印零件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
               },
               {
                 "t": "p",
-                "x": "集成式AI助手Figaro现在处理材质、颜色和相机工作更快，还能通过程序化建模和CAD操作构建几何体。多个请求可以排队在后台处理；对于AI-generated图像，用户可以就地重新运行或编辑提示词，并把一张图像的观感迁移到另一张上。"
-              },
-              {
-                "t": "p",
-                "x": "借助MCP集成，Claude或ChatGPT可以打开场景、更换材质、设置相机和灯光、进行渲染并检查结果；渲染仍基于用户的几何体、材质和灯光进行路径追踪，因此不会由生成式AI凭空编造图像。"
-              },
-              {
-                "t": "p",
-                "x": "适用于Rhino 8和9的Figurement Sync插件会把模型发送到Figurement，并为整个团队实时更新。模型也可以通过USD导入、Nvidia SimReady库、STEP导入器或压缩glTF载入。"
+                "x": "nurb 发布了免费 iPhone 和 iPad 应用的 1.2.0 版本，用户可通过打字、语音输入或发送照片，向 AI 智能体索取可 3D 打印的零件，再以 3D 形式查看结果。该应用是 Mac 上 nurb 桌面应用的配套应用；桌面版会把用户已付费的 AI 智能体——Claude Code、Codex、Gemini、Cursor 或 Grok——连接到一个 CAD 环境，由它按打印限制逐一检查每个模型。"
               },
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-                "cap": "从整块实木雕出、沿曲线弯折、切开露出端面纹理，每根板条都用不同的木板"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+                "cap": "nurb 的桌面显示。图片来源：nurb。"
               },
               {
                 "t": "p",
-                "x": "新的木材和胶合板材质会推算每个部件取自哪块原料，并让木纹贯穿其中。改进后的焦散、玻璃色散和圆角面向香水瓶、眼镜和灯具；透明背景渲染现在也能让玻璃保持通透。"
+                "x": "每个部件都写成一个简短的 Python 函数，其默认值成为可调参数。几何体通过 build123d 以 B-rep 实体形式存储在 Open CASCADE Technology（OCCT）内核上。估算值会一直带有标记，直到有人用卡尺确认。"
+              },
+              {
+                "t": "img",
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+                "cap": "nurb 在 Iphone 上的显示。图片来源：nurb。"
+              },
+              {
+                "t": "p",
+                "x": "十五条规则会对实体模型进行检查，包括超过 45 度的悬垂、最小壁厚、翘曲风险以及是否适合成型体积。nurb 使用本地的 Bambu Studio、OrcaSlicer 或 PrusaSlicer 来估算打印时间和耗材用量，并内置 27 个打印机配置文件。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La versión de invierno de\nFigurement mejora su Figaro AI",
-          "body": "La versión de invierno de Figurement amplía su asistente Figaro AI y añade sincronía en vivo con Rhino y cáusticas.",
-          "mini_headline": "Figurement mejora Figaro AI",
+          "headline": "nurb convierte el chat con AI\nen piezas imprimibles en 3D",
+          "body": "La app gratuita nurb 1.2.0 para iPhone y iPad permite pedir a un agente de AI piezas en 3D por texto, voz o foto.",
+          "mini_headline": "Del chat con AI a piezas imprimibles",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
               },
               {
                 "t": "p",
-                "x": "El asistente de AI integrado, Figaro, ahora es más rápido con materiales, color y cámara, y puede construir geometría con modelado procedimental y operaciones CAD. Se pueden poner en cola varias solicitudes para que se procesen en segundo plano y, en las imágenes AI-generated, los usuarios pueden volver a ejecutar o editar el prompt en el mismo lugar y transferir el aspecto de una imagen a otra."
-              },
-              {
-                "t": "p",
-                "x": "Gracias a la integración con MCP, Claude o ChatGPT pueden abrir una escena, cambiar materiales, configurar cámaras e iluminación, renderizar y revisar el resultado; los renders se siguen generando por path tracing a partir de la geometría, los materiales y las luces del usuario, de modo que ninguna AI generativa inventa la imagen."
-              },
-              {
-                "t": "p",
-                "x": "El plugin Figurement Sync para Rhino 8 y 9 envía el modelo a Figurement y lo actualiza en tiempo real para todo el equipo. Los modelos también pueden entrar mediante importación USD, la biblioteca Nvidia SimReady, un importador STEP o glTF comprimido."
+                "x": "nurb lanzó la versión 1.2.0 de su app gratuita para iPhone y iPad, que permite pedir a un agente de AI piezas imprimibles en 3D escribiendo, dictando o enviando una foto, y luego ver el resultado en 3D. La app acompaña a la aplicación de escritorio nurb para Mac, que conecta el agente de AI que el usuario ya paga —Claude Code, Codex, Gemini, Cursor o Grok— con un entorno CAD que comprueba cada modelo frente a las restricciones de impresión."
               },
               {
                 "t": "img",
-                "src": "https://develop3d.com/wp-content/uploads/2026/12/wood-grain-examples-oak-dog.DIsQYHSS_ZL9O02.webp.jpg",
-                "cap": "Tallado en un bloque macizo, doblado a lo largo de una curva, cortado para mostrar la testa y con una tabla distinta para cada listón"
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+                "cap": "Vista de escritorio de nurb. Imagen: nurb."
               },
               {
                 "t": "p",
-                "x": "Los nuevos materiales de madera y contrachapado deducen la pieza de origen de cada componente y hacen pasar la veta a través de ella. Las cáusticas mejoradas, la dispersión del vidrio y los bordes redondeados están pensados para frascos de perfume, gafas y lámparas, y los renders con fondo transparente ahora mantienen el vidrio translúcido."
+                "x": "Cada componente se escribe como una función breve de Python cuyos valores predeterminados se convierten en parámetros ajustables. La geometría se guarda como sólidos B-rep en el kernel Open CASCADE Technology (OCCT) mediante build123d. Las estimaciones siguen marcadas hasta que alguien las confirma con un calibre."
+              },
+              {
+                "t": "img",
+                "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+                "cap": "nurb en Iphone. Imagen: nurb."
+              },
+              {
+                "t": "p",
+                "x": "Quince reglas se aplican al modelo sólido, entre ellas voladizos de más de 45 grados, grosor mínimo de pared, riesgo de deformación y ajuste al volumen de impresión. nurb usa una copia local de Bambu Studio, OrcaSlicer o PrusaSlicer para estimar el tiempo de impresión y el filamento, e incluye 27 perfiles de impresora."
               }
             ]
           }
@@ -1119,679 +1521,237 @@
       }
     },
     {
-      "id": "woowahan-design-system-ai",
-      "source_lang": "ko",
+      "id": "uxcollective-designers-ai-evals",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "우아한형제들, AI로\n디자인·개발 간극 좁힌다",
-      "body": "우아한형제들은 디자인 시스템을 AI와 연결해 고유 원칙을 이해시키고 있다.",
-      "mini_headline": "우아한형제들, AI로 협업",
-      "tool": "Design Tokens",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261207000319",
-      "accent": "#2ec5c5",
-      "motif": "swatch",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "배달의민족 운영사 우아한형제들이 자사의 디자인 시스템을 AI와 연결하며 디자인·개발 협업 방식을 발전시켜 온 경험을 공개했다. 피그마는 지난 11월 19일 올쇼TV에서 '우아한형제들, AI 시대에 디자인과 개발을 잇다'를 주제로 웨비나를 개최했다."
-          },
-          {
-            "t": "p",
-            "x": "피그마가 아시아태평양 개발자 705명을 조사한 결과, 한국 응답자의 51%는 지난 12개월 동안 모든 프로젝트에 AI를 활용했다고 답했다. 47%는 AI 도구에 필요한 디자인 맥락이 부족하다고 했고, 62%는 AI 결과물을 배포 전 6~10차례 수정해야 한다고 응답했다."
-          },
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-            "cap": "AI 활용 확산과 디자인 맥락·재작업 관련 한국 개발자 응답 (자료=피그마)"
-          },
-          {
-            "t": "p",
-            "x": "우아한형제들 디자인시스템팀의 허준 인터랙션 디자이너와 이상철 소프트웨어 엔지니어는 자체 디자인 시스템 'CLAY'를 AI가 이해하고 재사용할 수 있도록 연결하는 방향을 소개했다. 구성 요소뿐 아니라 사용 원칙과 의사결정 맥락을 체계화하고, Code Connect와 Figma MCP 서버를 디자인·개발 간 정보 단절을 줄이는 기반으로 활용했다."
-          },
-          {
-            "t": "p",
-            "x": "발표에서는 기업 고유의 디자인 기준을 반영한 AI 디자인 도구 'CLAYDesign'의 개발 과정도 소개했다. 조직이 축적한 디자인 지식과 공통 기준을 활용해 초기 시안을 마련하고 검토·개선하도록 지원하는 접근이다."
-          },
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-            "cap": "디자인 시스템 적용의 일관성에 관한 한국 개발자 응답 (자료=피그마)"
-          },
-          {
-            "t": "p",
-            "x": "한국 응답자 중 디자인 작업과 제품 전반에서 디자인 시스템이 일관되게 적용된다는 비율은 각각 69%, 67%였지만, AI가 생성한 UI에서는 61%에 그쳤다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "우아한형제들, AI로\n디자인·개발 간극 좁힌다",
-          "body": "우아한형제들은 디자인 시스템을 AI와 연결해 고유 원칙을 이해시키고 있다.",
-          "mini_headline": "우아한형제들, AI로 협업",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "배달의민족 운영사 우아한형제들이 자사의 디자인 시스템을 AI와 연결하며 디자인·개발 협업 방식을 발전시켜 온 경험을 공개했다. 피그마는 지난 11월 19일 올쇼TV에서 '우아한형제들, AI 시대에 디자인과 개발을 잇다'를 주제로 웨비나를 개최했다."
-              },
-              {
-                "t": "p",
-                "x": "피그마가 아시아태평양 개발자 705명을 조사한 결과, 한국 응답자의 51%는 지난 12개월 동안 모든 프로젝트에 AI를 활용했다고 답했다. 47%는 AI 도구에 필요한 디자인 맥락이 부족하다고 했고, 62%는 AI 결과물을 배포 전 6~10차례 수정해야 한다고 응답했다."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-                "cap": "AI 활용 확산과 디자인 맥락·재작업 관련 한국 개발자 응답 (자료=피그마)"
-              },
-              {
-                "t": "p",
-                "x": "우아한형제들 디자인시스템팀의 허준 인터랙션 디자이너와 이상철 소프트웨어 엔지니어는 자체 디자인 시스템 'CLAY'를 AI가 이해하고 재사용할 수 있도록 연결하는 방향을 소개했다. 구성 요소뿐 아니라 사용 원칙과 의사결정 맥락을 체계화하고, Code Connect와 Figma MCP 서버를 디자인·개발 간 정보 단절을 줄이는 기반으로 활용했다."
-              },
-              {
-                "t": "p",
-                "x": "발표에서는 기업 고유의 디자인 기준을 반영한 AI 디자인 도구 'CLAYDesign'의 개발 과정도 소개했다. 조직이 축적한 디자인 지식과 공통 기준을 활용해 초기 시안을 마련하고 검토·개선하도록 지원하는 접근이다."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-                "cap": "디자인 시스템 적용의 일관성에 관한 한국 개발자 응답 (자료=피그마)"
-              },
-              {
-                "t": "p",
-                "x": "한국 응답자 중 디자인 작업과 제품 전반에서 디자인 시스템이 일관되게 적용된다는 비율은 각각 69%, 67%였지만, AI가 생성한 UI에서는 61%에 그쳤다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Woowa Brothers uses AI to close\nthe design-development gap",
-          "body": "Woowa Brothers is connecting its design system to AI so that it understands the company's own principles.",
-          "mini_headline": "Woowa Brothers, AI collaboration",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Woowa Brothers, the operator of Baemin, shared how it has evolved the way design and development collaborate by connecting its design system to AI. Figma hosted a webinar on Allshow TV on November 19 titled 'Woowa Brothers: Connecting Design and Development in the AI Era.'"
-              },
-              {
-                "t": "p",
-                "x": "In a Figma survey of 705 developers in Asia-Pacific, 51% of Korean respondents said they had used AI in every project over the past 12 months. 47% said AI tools lack the design context they need, and 62% said AI output must be revised 6–10 times before deployment."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-                "cap": "Korean developer responses on AI adoption, design context and rework (Source: Figma)"
-              },
-              {
-                "t": "p",
-                "x": "Interaction designer Heo Jun and software engineer Lee Sang-cheol of Woowa Brothers' design system team presented their approach to connecting the in-house design system 'CLAY' so that AI can understand and reuse it. They systematized not only components but also usage principles and decision-making context, and used Code Connect and the Figma MCP server as a foundation for reducing information gaps between design and development."
-              },
-              {
-                "t": "p",
-                "x": "The talk also covered the development of 'CLAYDesign,' an AI design tool that reflects the company's own design standards. The approach draws on the design knowledge and shared standards the organization has accumulated to help prepare early drafts and to review and refine them."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-                "cap": "Korean developer responses on the consistency of design system application (Source: Figma)"
-              },
-              {
-                "t": "p",
-                "x": "Among Korean respondents, 69% and 67% said the design system is applied consistently in design work and across products, respectively, but the figure was only 61% for AI-generated UI."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Woowa Brothers\nAIで設計・開発の溝を縮める",
-          "body": "Woowa BrothersはデザインシステムをAIとつなぎ、独自の原則を理解させている。",
-          "mini_headline": "Woowa Brothers、AIで協業",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "「配達の民族」を運営するWoowa Brothersが、自社のデザインシステムをAIとつなぎ、デザインと開発の協業方法を発展させてきた経験を公開した。Figmaは11月19日、オールショーTVで「Woowa Brothers、AI時代にデザインと開発をつなぐ」をテーマにウェビナーを開催した。"
-              },
-              {
-                "t": "p",
-                "x": "Figmaがアジア太平洋地域の開発者705人を調査したところ、韓国の回答者の51%が過去12カ月間、すべてのプロジェクトでAIを活用したと答えた。47%はAIツールに必要なデザインの文脈が不足していると答え、62%はAIの成果物をデプロイ前に6〜10回修正する必要があると回答した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-                "cap": "AI活用の広がりとデザイン文脈・手戻りに関する韓国の開発者の回答（資料＝Figma）"
-              },
-              {
-                "t": "p",
-                "x": "Woowa Brothersデザインシステムチームのインタラクションデザイナー、ホ・ジュン氏とソフトウェアエンジニアのイ・サンチョル氏は、自社のデザインシステム「CLAY」をAIが理解し再利用できるようにつなぐ方向性を紹介した。コンポーネントだけでなく使用原則や意思決定の文脈も体系化し、Code ConnectとFigma MCPサーバーを、デザインと開発の間の情報断絶を減らす基盤として活用した。"
-              },
-              {
-                "t": "p",
-                "x": "発表では、企業独自のデザイン基準を反映したAIデザインツール「CLAYDesign」の開発過程も紹介された。組織が蓄積したデザイン知識と共通基準を生かして初期案を用意し、レビューと改善を支援するアプローチだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-                "cap": "デザインシステム適用の一貫性に関する韓国の開発者の回答（資料＝Figma）"
-              },
-              {
-                "t": "p",
-                "x": "韓国の回答者のうち、デザイン作業と製品全体でデザインシステムが一貫して適用されているとした割合はそれぞれ69%、67%だったが、AIが生成したUIでは61%にとどまった。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Woowa Brothers\n借AI弥合设计与开发",
-          "body": "Woowa Brothers将设计系统与AI相连，让AI理解其独有原则。",
-          "mini_headline": "Woowa Brothers借AI协作",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "“配达民族”运营方Woowa Brothers分享了将自家设计系统与AI相连、不断改进设计与开发协作方式的经验。Figma于11月19日在Allshow TV上以“Woowa Brothers：在AI时代连接设计与开发”为主题举办了网络研讨会。"
-              },
-              {
-                "t": "p",
-                "x": "Figma对亚太地区705名开发者的调查显示，51%的韩国受访者表示在过去12个月里的所有项目中都使用了AI。47%的人认为AI工具缺乏所需的设计上下文，62%的人表示AI产出在部署前需要修改6～10次。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-                "cap": "韩国开发者关于AI应用扩大、设计上下文与返工的回答（资料来源：Figma）"
-              },
-              {
-                "t": "p",
-                "x": "Woowa Brothers设计系统团队的交互设计师许俊和软件工程师李相哲介绍了将自研设计系统“CLAY”与AI相连、使AI能够理解并复用它的思路。他们不仅梳理了组件，还将使用原则和决策背景体系化，并以Code Connect和Figma MCP服务器为基础，减少设计与开发之间的信息断层。"
-              },
-              {
-                "t": "p",
-                "x": "演讲还介绍了反映企业自身设计标准的AI设计工具“CLAYDesign”的开发过程。这一做法利用组织积累的设计知识和共同标准，帮助准备初稿并进行审查与改进。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-                "cap": "韩国开发者关于设计系统应用一致性的回答（资料来源：Figma）"
-              },
-              {
-                "t": "p",
-                "x": "在韩国受访者中，认为设计系统在设计工作和整个产品中得到一致应用的比例分别为69%和67%，但在AI生成的UI中仅为61%。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Woowa Brothers usa la AI para\nunir diseño y desarrollo",
-          "body": "Woowa Brothers conecta su sistema de diseño con la AI para que esta comprenda sus principios propios.",
-          "mini_headline": "Woowa Brothers colabora con AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Woowa Brothers, operadora de Baedal Minjok, compartió cómo ha hecho evolucionar la colaboración entre diseño y desarrollo al conectar su sistema de diseño con la AI. Figma celebró el 19 de noviembre en Allshow TV un webinar titulado 'Woowa Brothers: unir diseño y desarrollo en la era de la AI'."
-              },
-              {
-                "t": "p",
-                "x": "Según una encuesta de Figma a 705 desarrolladores de Asia-Pacífico, el 51% de los encuestados coreanos afirmó haber usado AI en todos sus proyectos durante los últimos 12 meses. El 47% dijo que a las herramientas de AI les falta el contexto de diseño necesario, y el 62% respondió que debe corregir los resultados de la AI entre 6 y 10 veces antes de desplegarlos."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-                "cap": "Respuestas de desarrolladores coreanos sobre la expansión del uso de AI, el contexto de diseño y el retrabajo (fuente: Figma)"
-              },
-              {
-                "t": "p",
-                "x": "Heo Jun, diseñador de interacción, y Lee Sang-cheol, ingeniero de software, del equipo de sistemas de diseño de Woowa Brothers, presentaron su enfoque para conectar el sistema de diseño propio 'CLAY' de modo que la AI pueda entenderlo y reutilizarlo. Sistematizaron no solo los componentes, sino también los principios de uso y el contexto de las decisiones, y emplearon Code Connect y el servidor Figma MCP como base para reducir la desconexión de información entre diseño y desarrollo."
-              },
-              {
-                "t": "p",
-                "x": "La presentación también mostró el desarrollo de 'CLAYDesign', una herramienta de diseño con AI que refleja los criterios de diseño propios de la empresa. El enfoque aprovecha el conocimiento de diseño y los criterios comunes acumulados por la organización para preparar bocetos iniciales y apoyar su revisión y mejora."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-                "cap": "Respuestas de desarrolladores coreanos sobre la coherencia en la aplicación del sistema de diseño (fuente: Figma)"
-              },
-              {
-                "t": "p",
-                "x": "Entre los encuestados coreanos, el 69% y el 67% afirmaron que el sistema de diseño se aplica de forma coherente en el trabajo de diseño y en el conjunto del producto, respectivamente, pero en la UI generada por AI la cifra se quedó en el 61%."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Woowa Brothers uses AI to close\nthe design-development gap",
-          "body": "Woowa Brothers is connecting its design system to AI so that it understands the company's own principles.",
-          "mini_headline": "Woowa Brothers, AI collaboration",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Woowa Brothers, the operator of Baemin, shared how it has evolved the way design and development collaborate by connecting its design system to AI. Figma hosted a webinar on Allshow TV on November 19 titled 'Woowa Brothers: Connecting Design and Development in the AI Era.'"
-              },
-              {
-                "t": "p",
-                "x": "In a Figma survey of 705 developers in Asia-Pacific, 51% of Korean respondents said they had used AI in every project over the past 12 months. 47% said AI tools lack the design context they need, and 62% said AI output must be revised 6–10 times before deployment."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-                "cap": "Korean developer responses on AI adoption, design context and rework (Source: Figma)"
-              },
-              {
-                "t": "p",
-                "x": "Interaction designer Heo Jun and software engineer Lee Sang-cheol of Woowa Brothers' design system team presented their approach to connecting the in-house design system 'CLAY' so that AI can understand and reuse it. They systematized not only components but also usage principles and decision-making context, and used Code Connect and the Figma MCP server as a foundation for reducing information gaps between design and development."
-              },
-              {
-                "t": "p",
-                "x": "The talk also covered the development of 'CLAYDesign,' an AI design tool that reflects the company's own design standards. The approach draws on the design knowledge and shared standards the organization has accumulated to help prepare early drafts and to review and refine them."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-                "cap": "Korean developer responses on the consistency of design system application (Source: Figma)"
-              },
-              {
-                "t": "p",
-                "x": "Among Korean respondents, 69% and 67% said the design system is applied consistently in design work and across products, respectively, but the figure was only 61% for AI-generated UI."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Woowa Brothers\nAIで設計・開発の溝を縮める",
-          "body": "Woowa BrothersはデザインシステムをAIとつなぎ、独自の原則を理解させている。",
-          "mini_headline": "Woowa Brothers、AIで協業",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "「配達の民族」を運営するWoowa Brothersが、自社のデザインシステムをAIとつなぎ、デザインと開発の協業方法を発展させてきた経験を公開した。Figmaは11月19日、オールショーTVで「Woowa Brothers、AI時代にデザインと開発をつなぐ」をテーマにウェビナーを開催した。"
-              },
-              {
-                "t": "p",
-                "x": "Figmaがアジア太平洋地域の開発者705人を調査したところ、韓国の回答者の51%が過去12カ月間、すべてのプロジェクトでAIを活用したと答えた。47%はAIツールに必要なデザインの文脈が不足していると答え、62%はAIの成果物をデプロイ前に6〜10回修正する必要があると回答した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-                "cap": "AI活用の広がりとデザイン文脈・手戻りに関する韓国の開発者の回答（資料＝Figma）"
-              },
-              {
-                "t": "p",
-                "x": "Woowa Brothersデザインシステムチームのインタラクションデザイナー、ホ・ジュン氏とソフトウェアエンジニアのイ・サンチョル氏は、自社のデザインシステム「CLAY」をAIが理解し再利用できるようにつなぐ方向性を紹介した。コンポーネントだけでなく使用原則や意思決定の文脈も体系化し、Code ConnectとFigma MCPサーバーを、デザインと開発の間の情報断絶を減らす基盤として活用した。"
-              },
-              {
-                "t": "p",
-                "x": "発表では、企業独自のデザイン基準を反映したAIデザインツール「CLAYDesign」の開発過程も紹介された。組織が蓄積したデザイン知識と共通基準を生かして初期案を用意し、レビューと改善を支援するアプローチだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-                "cap": "デザインシステム適用の一貫性に関する韓国の開発者の回答（資料＝Figma）"
-              },
-              {
-                "t": "p",
-                "x": "韓国の回答者のうち、デザイン作業と製品全体でデザインシステムが一貫して適用されているとした割合はそれぞれ69%、67%だったが、AIが生成したUIでは61%にとどまった。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Woowa Brothers\n借AI弥合设计与开发",
-          "body": "Woowa Brothers将设计系统与AI相连，让AI理解其独有原则。",
-          "mini_headline": "Woowa Brothers借AI协作",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "“配达民族”运营方Woowa Brothers分享了将自家设计系统与AI相连、不断改进设计与开发协作方式的经验。Figma于11月19日在Allshow TV上以“Woowa Brothers：在AI时代连接设计与开发”为主题举办了网络研讨会。"
-              },
-              {
-                "t": "p",
-                "x": "Figma对亚太地区705名开发者的调查显示，51%的韩国受访者表示在过去12个月里的所有项目中都使用了AI。47%的人认为AI工具缺乏所需的设计上下文，62%的人表示AI产出在部署前需要修改6～10次。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-                "cap": "韩国开发者关于AI应用扩大、设计上下文与返工的回答（资料来源：Figma）"
-              },
-              {
-                "t": "p",
-                "x": "Woowa Brothers设计系统团队的交互设计师许俊和软件工程师李相哲介绍了将自研设计系统“CLAY”与AI相连、使AI能够理解并复用它的思路。他们不仅梳理了组件，还将使用原则和决策背景体系化，并以Code Connect和Figma MCP服务器为基础，减少设计与开发之间的信息断层。"
-              },
-              {
-                "t": "p",
-                "x": "演讲还介绍了反映企业自身设计标准的AI设计工具“CLAYDesign”的开发过程。这一做法利用组织积累的设计知识和共同标准，帮助准备初稿并进行审查与改进。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-                "cap": "韩国开发者关于设计系统应用一致性的回答（资料来源：Figma）"
-              },
-              {
-                "t": "p",
-                "x": "在韩国受访者中，认为设计系统在设计工作和整个产品中得到一致应用的比例分别为69%和67%，但在AI生成的UI中仅为61%。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Woowa Brothers usa la AI para\nunir diseño y desarrollo",
-          "body": "Woowa Brothers conecta su sistema de diseño con la AI para que esta comprenda sus principios propios.",
-          "mini_headline": "Woowa Brothers colabora con AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Woowa Brothers, operadora de Baedal Minjok, compartió cómo ha hecho evolucionar la colaboración entre diseño y desarrollo al conectar su sistema de diseño con la AI. Figma celebró el 19 de noviembre en Allshow TV un webinar titulado 'Woowa Brothers: unir diseño y desarrollo en la era de la AI'."
-              },
-              {
-                "t": "p",
-                "x": "Según una encuesta de Figma a 705 desarrolladores de Asia-Pacífico, el 51% de los encuestados coreanos afirmó haber usado AI en todos sus proyectos durante los últimos 12 meses. El 47% dijo que a las herramientas de AI les falta el contexto de diseño necesario, y el 62% respondió que debe corregir los resultados de la AI entre 6 y 10 veces antes de desplegarlos."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg",
-                "cap": "Respuestas de desarrolladores coreanos sobre la expansión del uso de AI, el contexto de diseño y el retrabajo (fuente: Figma)"
-              },
-              {
-                "t": "p",
-                "x": "Heo Jun, diseñador de interacción, y Lee Sang-cheol, ingeniero de software, del equipo de sistemas de diseño de Woowa Brothers, presentaron su enfoque para conectar el sistema de diseño propio 'CLAY' de modo que la AI pueda entenderlo y reutilizarlo. Sistematizaron no solo los componentes, sino también los principios de uso y el contexto de las decisiones, y emplearon Code Connect y el servidor Figma MCP como base para reducir la desconexión de información entre diseño y desarrollo."
-              },
-              {
-                "t": "p",
-                "x": "La presentación también mostró el desarrollo de 'CLAYDesign', una herramienta de diseño con AI que refleja los criterios de diseño propios de la empresa. El enfoque aprovecha el conocimiento de diseño y los criterios comunes acumulados por la organización para preparar bocetos iniciales y apoyar su revisión y mejora."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.7a801109dc534721b1341d60b1610afd_P1.jpg",
-                "cap": "Respuestas de desarrolladores coreanos sobre la coherencia en la aplicación del sistema de diseño (fuente: Figma)"
-              },
-              {
-                "t": "p",
-                "x": "Entre los encuestados coreanos, el 69% y el 67% afirmaron que el sistema de diseño se aplica de forma coherente en el trabajo de diseño y en el conjunto del producto, respectivamente, pero en la UI generada por AI la cifra se quedó en el 61%."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "aqueduct-material-mcp",
-      "source_lang": "ja",
-      "eyebrow": "AI NEWS",
-      "headline": "소재 툴 Aqueduct\nUE 동기화·MCP 지원",
-      "body": "웹용 Aqueduct가 UE 동기화와 MCP를 지원해 AI가 머티리얼을 만든다.",
-      "mini_headline": "Aqueduct, MCP 지원",
-      "tool": "KeyShot",
-      "source": "CGinterest",
-      "url": "https://cginterest.com/2026/12/05/aqueduct/",
-      "accent": "#3b6bff",
-      "motif": "sphere",
+      "headline": "디자이너가 AI 평가의\n‘좋음’ 기준 정해야",
+      "body": "디자이너는 개발자·PMs가 정한 뒤 끼지 말고 AI 평가 기준을 함께 세워야 한다.",
+      "mini_headline": "AI 평가 속 디자이너",
+      "tool": "Figma",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+      "accent": "#0070f3",
+      "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+            "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
           },
           {
             "t": "p",
-            "x": "'Aqueduct'는 브라우저에서 PBR 머티리얼과 움직이는 VFX용 텍스처를 노드로 만드는 절차적 머티리얼 툴이다. GPU에서 도는 셰이더 노드를 엮는 방식이고, 에디터가 브라우저에서 돌아가니 따로 설치할 필요가 없다. Unreal Engine 실시간 동기화를 지원하며, Claude Code·Codex 같은 AI 에이전트도 편집에 손댈 수 있다."
+            "x": "팀이 AI 제품을 어떻게 평가할지 정하는 일은 곧 “좋음”이 무엇인지 정의하는 일이다. AI가 사용자의 작업을 제대로 끝내는지, 정확하고 적절한 답을 내는지, 안전하게 동작하는지, 예외 상황을 처리하는지, 경험이 일관된지를 따진다. 디자이너도 이 결정에 끼어야 하지만 평가 기준이 다 정해진 뒤에야 합류하거나 아예 빠지는 경우가 많다."
           },
           {
             "t": "p",
-            "x": "내장 노드는 70종이 넘는다. 텍스처는 최대 4K로 내보낼 수 있다. 경과 시간을 뜻하는 변수 't'를 식에 넣으면 그래프가 움직이고, 이를 연번 이미지나 스프라이트 시트로 뽑을 수 있다."
-          },
-          {
-            "t": "video",
-            "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-          },
-          {
-            "t": "p",
-            "x": "GitHub에 공개된 Unreal Engine용 플러그인을 깔면 Aqueduct에서 고친 머티리얼이 Unreal Engine 장면에 실시간으로 반영된다."
-          },
-          {
-            "t": "p",
-            "x": "Aqueduct의 MCP 서버에 붙으면 Claude Code나 Codex 같은 AI 에이전트가 그래프를 읽고 편집하며, 렌더링과 내보내기, 커스텀 노드 생성까지 맡는다."
+            "x": "AI 시스템은 기술 평가를 모두 통과하고도 사용자 앞에서는 실패할 수 있다. Figma는 Make 평가에 디자이너와 프로덕트 매니저를 참여시켜 약 1,000개 사례를 모았고, 모든 결과를 1에서 4까지 두 가지 척도로 채점했다."
           },
           {
             "t": "img",
-            "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-            "cap": "에이전트가 만든 커스텀 노드 'Stone Vein Field'. 결의 폭과 방향, 분기 등을 슬라이더로 조정할 수 있다"
+            "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
           },
           {
             "t": "p",
-            "x": "라이선스는 무료 Community와 유료 Studio 2종이다. 연 매출(또는 투자 유치 총액)이 20만 미국 달러 미만인 개인·기업은 Community로도 상업적으로 쓸 수 있다."
+            "x": "디자이너가 차이를 만들 지점은 세 곳이다. 기준을 쓰고(시스템에 정보가 없으면 추측하지 말고 무엇이 빠졌는지 말하게 한다), “golden path illusion(정상 경로 착시)”에 빠지지 않게 테스트 세트를 점검하고, Jakob Nielsen의 1994년 심각도 척도로 실패에 순위를 매긴다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+          },
+          {
+            "t": "p",
+            "x": "“AI 제품을 만드는 디자이너라면 평가를 기술 팀에만 맡기지 마라.” — SAP의 Chief Design Officer, Arin Bhowmick."
           }
         ]
       },
       "text": {
-        "ja": {
-          "headline": "素材ツールAqueduct\nUE同期とMCPに対応",
-          "body": "ブラウザで動くAqueductがUE同期とMCPに対応し、AIがマテリアルを作成できる。",
-          "mini_headline": "Aqueduct、MCP対応",
+        "en": {
+          "headline": "Designers should help define\nwhat good means in AI evals",
+          "body": "Designers should shape AI eval criteria like accuracy and safety, not join after developers and PMs set them.",
+          "mini_headline": "Designers in AI evals",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
               },
               {
                 "t": "p",
-                "x": "ブラウザ上でPBRマテリアルや動くVFX用テクスチャをノードで作成できるプロシージャルマテリアルツール「Aqueduct」の紹介です。GPUで動くシェーダーのノードを組み合わせるノードベースのツールで、エディタはブラウザで動作するため、インストールは不要です。Unreal Engineとのリアルタイム同期や、Claude Code・CodexなどのAIエージェントからの編集に対応しています。"
+                "x": "When teams decide how to evaluate an AI product, they define what “good” means: whether the AI completes the user’s task correctly, produces accurate and relevant responses, behaves safely, handles edge cases, and delivers a consistent experience. Designers should be part of these decisions, but are often brought in only after the evaluation criteria are defined or not involved at all."
               },
               {
                 "t": "p",
-                "x": "組み込みのノードは70種類以上。テクスチャは最大4Kで書き出せ、経過時間を表す変数「t」を式に使うとグラフがアニメーションし、連番画像やスプライトシートとして書き出せます。"
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-              },
-              {
-                "t": "p",
-                "x": "GitHubで公開されているUnreal Engine用のプラグインを使うと、Aqueductで編集したマテリアルがUnreal Engineのシーンにリアルタイムで反映されます。"
-              },
-              {
-                "t": "p",
-                "x": "AqueductのMCPサーバーに接続すると、Claude CodeやCodexなどのAIエージェントからグラフの読み取りと編集、レンダリング、書き出し、カスタムノードの作成ができるようになります。"
+                "x": "An AI system can pass every technical eval and fail the user. Figma included designers and product managers in evals for Make, collected around 1,000 examples, and scored every result on two scales from 1 to 4."
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-                "cap": "エージェントが作ったカスタムノード「Stone Vein Field」。筋の幅や方向、枝分かれなどをスライダーで調整できる"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
               },
               {
                 "t": "p",
-                "x": "ライセンスは無料のCommunityと有料のStudioの2種類で、年間売上（または資金調達の総額）が20万米ドル未満の個人・企業はCommunityで商用利用が可能です。"
+                "x": "Designers can make a difference at three points: write the criteria (when the system doesn’t have the information, it says what’s missing instead of guessing), audit the test set to avoid the “golden path illusion,” and rank the failures using Jakob Nielsen’s 1994 severity scale."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+              },
+              {
+                "t": "p",
+                "x": "“If you’re a designer working on an AI product, don’t leave the eval to technical teams.” — Arin Bhowmick, Chief Design Officer at SAP."
               }
             ]
           }
         },
         "ko": {
-          "headline": "소재 툴 Aqueduct\nUE 동기화·MCP 지원",
-          "body": "웹용 Aqueduct가 UE 동기화와 MCP를 지원해 AI가 머티리얼을 만든다.",
-          "mini_headline": "Aqueduct, MCP 지원",
+          "headline": "디자이너가 AI 평가의\n‘좋음’ 기준 정해야",
+          "body": "디자이너는 개발자·PMs가 정한 뒤 끼지 말고 AI 평가 기준을 함께 세워야 한다.",
+          "mini_headline": "AI 평가 속 디자이너",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
               },
               {
                 "t": "p",
-                "x": "'Aqueduct'는 브라우저에서 PBR 머티리얼과 움직이는 VFX용 텍스처를 노드로 만드는 절차적 머티리얼 툴이다. GPU에서 도는 셰이더 노드를 엮는 방식이고, 에디터가 브라우저에서 돌아가니 따로 설치할 필요가 없다. Unreal Engine 실시간 동기화를 지원하며, Claude Code·Codex 같은 AI 에이전트도 편집에 손댈 수 있다."
+                "x": "팀이 AI 제품을 어떻게 평가할지 정하는 일은 곧 “좋음”이 무엇인지 정의하는 일이다. AI가 사용자의 작업을 제대로 끝내는지, 정확하고 적절한 답을 내는지, 안전하게 동작하는지, 예외 상황을 처리하는지, 경험이 일관된지를 따진다. 디자이너도 이 결정에 끼어야 하지만 평가 기준이 다 정해진 뒤에야 합류하거나 아예 빠지는 경우가 많다."
               },
               {
                 "t": "p",
-                "x": "내장 노드는 70종이 넘는다. 텍스처는 최대 4K로 내보낼 수 있다. 경과 시간을 뜻하는 변수 't'를 식에 넣으면 그래프가 움직이고, 이를 연번 이미지나 스프라이트 시트로 뽑을 수 있다."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-              },
-              {
-                "t": "p",
-                "x": "GitHub에 공개된 Unreal Engine용 플러그인을 깔면 Aqueduct에서 고친 머티리얼이 Unreal Engine 장면에 실시간으로 반영된다."
-              },
-              {
-                "t": "p",
-                "x": "Aqueduct의 MCP 서버에 붙으면 Claude Code나 Codex 같은 AI 에이전트가 그래프를 읽고 편집하며, 렌더링과 내보내기, 커스텀 노드 생성까지 맡는다."
+                "x": "AI 시스템은 기술 평가를 모두 통과하고도 사용자 앞에서는 실패할 수 있다. Figma는 Make 평가에 디자이너와 프로덕트 매니저를 참여시켜 약 1,000개 사례를 모았고, 모든 결과를 1에서 4까지 두 가지 척도로 채점했다."
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-                "cap": "에이전트가 만든 커스텀 노드 'Stone Vein Field'. 결의 폭과 방향, 분기 등을 슬라이더로 조정할 수 있다"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
               },
               {
                 "t": "p",
-                "x": "라이선스는 무료 Community와 유료 Studio 2종이다. 연 매출(또는 투자 유치 총액)이 20만 미국 달러 미만인 개인·기업은 Community로도 상업적으로 쓸 수 있다."
+                "x": "디자이너가 차이를 만들 지점은 세 곳이다. 기준을 쓰고(시스템에 정보가 없으면 추측하지 말고 무엇이 빠졌는지 말하게 한다), “golden path illusion(정상 경로 착시)”에 빠지지 않게 테스트 세트를 점검하고, Jakob Nielsen의 1994년 심각도 척도로 실패에 순위를 매긴다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+              },
+              {
+                "t": "p",
+                "x": "“AI 제품을 만드는 디자이너라면 평가를 기술 팀에만 맡기지 마라.” — SAP의 Chief Design Officer, Arin Bhowmick."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Material tool Aqueduct\nAdds UE sync and MCP support",
-          "body": "Browser-based Aqueduct now supports UE sync and MCP, so AI can create materials.",
-          "mini_headline": "Aqueduct adds MCP support",
+        "ja": {
+          "headline": "AI評価の「良さ」を\nデザイナーも定義すべき",
+          "body": "デザイナーは開発者やPMsが決めた後ではなく、AI評価の基準作りから関わるべきだ。",
+          "mini_headline": "AI評価とデザイナー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
               },
               {
                 "t": "p",
-                "x": "Aqueduct is a procedural material tool for building PBR materials and animated VFX textures with nodes in the browser. It is a node-based tool that combines shader nodes running on the GPU, and because the editor runs in the browser, no installation is needed. It supports real-time sync with Unreal Engine and editing by AI agents such as Claude Code and Codex."
+                "x": "チームがAI製品の評価方法を決めるとき、それは「良い」の意味を定義することになる。AIがユーザーのタスクを正しく完了するか、正確で適切な応答を出すか、安全に振る舞うか、エッジケースに対応するか、一貫した体験を提供するか、である。デザイナーもこうした判断に加わるべきだが、評価基準が決まった後に呼ばれるか、まったく関与しないことが多い。"
               },
               {
                 "t": "p",
-                "x": "It ships with more than 70 built-in nodes. Textures can be exported at up to four-K resolution, and using the elapsed-time variable \"t\" in an expression animates the graph, which can then be exported as an image sequence or a sprite sheet."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-              },
-              {
-                "t": "p",
-                "x": "With the Unreal Engine plugin published on GitHub, materials edited in Aqueduct are reflected in the Unreal Engine scene in real time."
-              },
-              {
-                "t": "p",
-                "x": "Connecting to Aqueduct's MCP server lets AI agents such as Claude Code and Codex read and edit graphs, render, export, and create custom nodes."
+                "x": "AIシステムは、あらゆる技術的評価に合格しながらユーザーにとっては失敗しうる。FigmaはMakeの評価にデザイナーとプロダクトマネージャーを加え、約1,000件の事例を集め、すべての結果を1から4の二つの尺度で採点した。"
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-                "cap": "\"Stone Vein Field,\" a custom node built by an agent. Vein width, direction and branching can be adjusted with sliders"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
               },
               {
                 "t": "p",
-                "x": "There are 2 license types, the free Community and the paid Studio. Individuals and companies with annual revenue (or total funding raised) under US$200,000 can use Community commercially."
+                "x": "デザイナーが違いを生めるのは三つの場面だ。基準を書くこと(情報がないときは推測せず、何が欠けているかを伝える)、「golden path illusion」を避けるためにテストセットを監査すること、そしてJakob Nielsenの1994年の深刻度尺度で失敗に順位をつけることである。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+              },
+              {
+                "t": "p",
+                "x": "「AI製品に携わるデザイナーなら、評価を技術チームに任せきりにしてはいけない」— SAPのChief Design Officer、Arin Bhowmick。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "素材工具Aqueduct\n支持UE同步与MCP",
-          "body": "可在浏览器中运行的Aqueduct支持UE同步与MCP，AI可创建材质。",
-          "mini_headline": "Aqueduct支持MCP",
+          "headline": "设计师应参与定义\nAI评测中的“好”",
+          "body": "设计师应参与制定准确性、安全性等AI评测标准，而非在开发者和PMs定好后才加入。",
+          "mini_headline": "AI 评测中的设计师",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
               },
               {
                 "t": "p",
-                "x": "本文介绍程序化材质工具“Aqueduct”，它可在浏览器中用节点制作PBR材质和动态VFX纹理。这是一款通过组合在GPU上运行的着色器节点来工作的节点式工具，编辑器在浏览器中运行，无需安装。它支持与Unreal Engine实时同步，也支持由Claude Code、Codex等AI智能体进行编辑。"
+                "x": "团队在决定如何评估一款 AI 产品时，就是在定义何为“好”：AI 能否正确完成用户的任务，能否给出准确且相关的回答，行为是否安全，能否处理边缘情况，能否提供一致的体验。设计师理应参与这些决策，却往往在评估标准确定之后才被拉进来，甚至完全不参与。"
               },
               {
                 "t": "p",
-                "x": "内置节点超过70种。纹理最高可导出4K分辨率；在表达式中使用表示经过时间的变量“t”，图表就会动起来，并可导出为序列帧或精灵图。"
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-              },
-              {
-                "t": "p",
-                "x": "使用GitHub上公开的Unreal Engine插件，在Aqueduct中编辑的材质会实时反映到Unreal Engine场景中。"
-              },
-              {
-                "t": "p",
-                "x": "连接Aqueduct的MCP服务器后，Claude Code、Codex等AI智能体即可读取和编辑图表、渲染、导出以及创建自定义节点。"
+                "x": "一个 AI 系统可能通过所有技术评测，却仍让用户失望。Figma 在 Make 的评测中纳入了设计师和产品经理，收集了约 1,000 个样例，并用两个 1 到 4 分的量表为每个结果打分。"
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-                "cap": "由智能体制作的自定义节点“Stone Vein Field”，可用滑块调整纹路的宽度、方向和分叉等"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
               },
               {
                 "t": "p",
-                "x": "许可证分为免费的Community和付费的Studio两种，年收入（或融资总额）低于20万美元的个人和企业可将Community用于商业用途。"
+                "x": "设计师可以在三个环节发挥作用：撰写标准（系统缺少信息时，说明缺了什么而不是猜测），审查测试集以避免“golden path illusion”，并用 Jakob Nielsen 1994 年的严重程度量表为失败排序。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+              },
+              {
+                "t": "p",
+                "x": "“如果你是做 AI 产品的设计师，别把评测交给技术团队。”——SAP Chief Design Officer Arin Bhowmick。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aqueduct, editor de materiales\nSincroniza con UE y admite MCP",
-          "body": "Aqueduct, que funciona en el navegador, se sincroniza con UE y admite MCP para que la AI cree materiales.",
-          "mini_headline": "Aqueduct admite MCP",
+          "headline": "Los diseñadores deben definir\nqué es bueno en las evals de AI",
+          "body": "Los diseñadores deben fijar criterios de evals de AI como precisión y seguridad, no llegar tras desarrolladores y PMs.",
+          "mini_headline": "Diseñadores en las evals de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
               },
               {
                 "t": "p",
-                "x": "Aqueduct es una herramienta de materiales procedurales que permite crear con nodos, en el navegador, materiales PBR y texturas animadas para VFX. Es una herramienta basada en nodos que combina nodos de shaders que se ejecutan en la GPU y, como el editor funciona en el navegador, no requiere instalación. Admite sincronización en tiempo real con Unreal Engine y edición desde agentes de AI como Claude Code y Codex."
+                "x": "Cuando los equipos deciden cómo evaluar un producto de AI, definen qué significa “bueno”: si la AI completa correctamente la tarea del usuario, produce respuestas precisas y pertinentes, se comporta de forma segura, maneja los casos límite y ofrece una experiencia coherente. Los diseñadores deberían participar en estas decisiones, pero a menudo se les incorpora solo después de definir los criterios de evaluación, o no se les incluye en absoluto."
               },
               {
                 "t": "p",
-                "x": "Incluye más de 70 nodos integrados. Las texturas se pueden exportar con una resolución de hasta cuatro K, y al usar en una expresión la variable \"t\", que representa el tiempo transcurrido, el grafo se anima y puede exportarse como secuencia de imágenes o como hoja de sprites."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Con el plugin para Unreal Engine publicado en GitHub, los materiales editados en Aqueduct se reflejan en tiempo real en la escena de Unreal Engine."
-              },
-              {
-                "t": "p",
-                "x": "Al conectarse al servidor MCP de Aqueduct, agentes de AI como Claude Code y Codex pueden leer y editar grafos, renderizar, exportar y crear nodos personalizados."
+                "x": "Un sistema de AI puede superar todas las evaluaciones técnicas y fallarle al usuario. Figma incluyó a diseñadores y gerentes de producto en las evals de Make, reunió unos 1,000 ejemplos y puntuó cada resultado en dos escalas de 1 a 4."
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-                "cap": "«Stone Vein Field», un nodo personalizado creado por un agente. El ancho, la dirección y las ramificaciones de las vetas se ajustan con controles deslizantes"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
               },
               {
                 "t": "p",
-                "x": "Hay 2 tipos de licencia: Community, gratuita, y Studio, de pago. Las personas y empresas con ingresos anuales (o una financiación total) inferiores a 200.000 dólares estadounidenses pueden usar Community con fines comerciales."
+                "x": "Los diseñadores pueden marcar la diferencia en tres puntos: redactar los criterios (cuando el sistema no tiene la información, dice qué falta en lugar de adivinar), auditar el conjunto de pruebas para evitar la “golden path illusion” y clasificar los fallos con la escala de gravedad de Jakob Nielsen de 1994."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+              },
+              {
+                "t": "p",
+                "x": "“Si eres diseñador y trabajas en un producto de AI, no dejes la eval en manos de los equipos técnicos.” — Arin Bhowmick, Chief Design Officer de SAP."
               }
             ]
           }
@@ -1799,173 +1759,153 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "소재 툴 Aqueduct\nUE 동기화·MCP 지원",
-          "body": "웹용 Aqueduct가 UE 동기화와 MCP를 지원해 AI가 머티리얼을 만든다.",
-          "mini_headline": "Aqueduct, MCP 지원",
+          "headline": "디자이너가 AI 평가의\n‘좋음’ 기준 정해야",
+          "body": "디자이너는 개발자·PMs가 정한 뒤가 아니라 AI 평가 기준을 함께 세워야 한다.",
+          "mini_headline": "AI 평가 속 디자이너",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
               },
               {
                 "t": "p",
-                "x": "브라우저에서 PBR 머티리얼과 움직이는 VFX용 텍스처를 노드로 만들 수 있는 절차적 머티리얼 툴 'Aqueduct'를 소개한다. GPU에서 돌아가는 셰이더 노드를 조합하는 노드 기반 툴로, 에디터가 브라우저에서 작동해 설치가 필요 없다. Unreal Engine과의 실시간 동기화와 Claude Code·Codex 같은 AI 에이전트의 편집을 지원한다."
+                "x": "팀이 AI 제품을 평가하는 방법을 정할 때는 “좋음”의 의미를 정의하게 된다. AI가 사용자의 작업을 제대로 완수하는지, 정확하고 적절한 답을 내는지, 안전하게 동작하는지, 예외 상황을 처리하는지, 일관된 경험을 주는지다. 디자이너도 이 결정에 참여해야 하지만, 평가 기준이 정해진 뒤에야 합류하거나 아예 빠지는 경우가 많다."
               },
               {
                 "t": "p",
-                "x": "내장 노드는 70종이 넘는다. 텍스처는 최대 4K로 내보낼 수 있고, 경과 시간을 나타내는 변수 't'를 식에 쓰면 그래프가 애니메이션되어 연번 이미지나 스프라이트 시트로 내보낼 수 있다."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-              },
-              {
-                "t": "p",
-                "x": "GitHub에 공개된 Unreal Engine용 플러그인을 쓰면 Aqueduct에서 편집한 머티리얼이 Unreal Engine 장면에 실시간으로 반영된다."
-              },
-              {
-                "t": "p",
-                "x": "Aqueduct의 MCP 서버에 연결하면 Claude Code나 Codex 같은 AI 에이전트가 그래프 읽기와 편집, 렌더링, 내보내기, 커스텀 노드 생성을 할 수 있다."
+                "x": "AI 시스템은 모든 기술 평가를 통과하고도 사용자에게는 실패할 수 있다. Figma는 Make 평가에 디자이너와 프로덕트 매니저를 참여시켜 약 1,000개 사례를 모으고, 모든 결과를 1에서 4까지의 두 가지 척도로 채점했다."
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-                "cap": "에이전트가 만든 커스텀 노드 'Stone Vein Field'. 결의 폭과 방향, 분기 등을 슬라이더로 조정할 수 있다"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
               },
               {
                 "t": "p",
-                "x": "라이선스는 무료 Community와 유료 Studio 2종이며, 연 매출(또는 투자 유치 총액)이 20만 미국 달러 미만인 개인·기업은 Community로 상업적 이용이 가능하다."
+                "x": "디자이너는 세 지점에서 차이를 만들 수 있다. 기준을 쓰고(시스템에 정보가 없으면 추측하는 대신 무엇이 빠졌는지 말하게 한다), “golden path illusion(정상 경로 착시)”을 피하도록 테스트 세트를 점검하고, Jakob Nielsen의 1994년 심각도 척도로 실패에 순위를 매기는 일이다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+              },
+              {
+                "t": "p",
+                "x": "“AI 제품을 만드는 디자이너라면 평가를 기술 팀에만 맡기지 마라.” — SAP의 Chief Design Officer, Arin Bhowmick."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Material tool Aqueduct\nAdds UE sync and MCP support",
-          "body": "Browser-based Aqueduct now supports UE sync and MCP, so AI can create materials.",
-          "mini_headline": "Aqueduct adds MCP support",
+        "ja": {
+          "headline": "AI評価の「良さ」を\nデザイナーも定義すべき",
+          "body": "デザイナーは開発者やPMsが決めた後ではなく、AI評価の基準作りから関わるべきだ。",
+          "mini_headline": "AI評価とデザイナー",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
               },
               {
                 "t": "p",
-                "x": "Aqueduct is a procedural material tool for building PBR materials and animated VFX textures with nodes in the browser. It is a node-based tool that combines shader nodes running on the GPU, and because the editor runs in the browser, no installation is needed. It supports real-time sync with Unreal Engine and editing by AI agents such as Claude Code and Codex."
+                "x": "チームがAI製品の評価方法を決めるとき、それは「良い」の意味を定義することになる。AIがユーザーのタスクを正しく完了するか、正確で適切な応答を出すか、安全に振る舞うか、エッジケースに対応するか、一貫した体験を提供するか、である。デザイナーもこうした判断に加わるべきだが、評価基準が決まった後に呼ばれるか、まったく関与しないことが多い。"
               },
               {
                 "t": "p",
-                "x": "It ships with more than 70 built-in nodes. Textures can be exported at up to four-K resolution, and using the elapsed-time variable \"t\" in an expression animates the graph, which can then be exported as an image sequence or a sprite sheet."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-              },
-              {
-                "t": "p",
-                "x": "With the Unreal Engine plugin published on GitHub, materials edited in Aqueduct are reflected in the Unreal Engine scene in real time."
-              },
-              {
-                "t": "p",
-                "x": "Connecting to Aqueduct's MCP server lets AI agents such as Claude Code and Codex read and edit graphs, render, export, and create custom nodes."
+                "x": "AIシステムは、あらゆる技術的評価に合格しながらユーザーにとっては失敗しうる。FigmaはMakeの評価にデザイナーとプロダクトマネージャーを加え、約1,000件の事例を集め、すべての結果を1から4の二つの尺度で採点した。"
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-                "cap": "\"Stone Vein Field,\" a custom node built by an agent. Vein width, direction and branching can be adjusted with sliders"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
               },
               {
                 "t": "p",
-                "x": "There are 2 license types, the free Community and the paid Studio. Individuals and companies with annual revenue (or total funding raised) under US$200,000 can use Community commercially."
+                "x": "デザイナーが違いを生めるのは三つの場面だ。基準を書くこと(情報がないときは推測せず、何が欠けているかを伝える)、「golden path illusion」を避けるためにテストセットを監査すること、そしてJakob Nielsenの1994年の深刻度尺度で失敗に順位をつけることである。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+              },
+              {
+                "t": "p",
+                "x": "「AI製品に携わるデザイナーなら、評価を技術チームに任せきりにしてはいけない」— SAPのChief Design Officer、Arin Bhowmick。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "素材工具Aqueduct\n支持UE同步与MCP",
-          "body": "可在浏览器中运行的Aqueduct支持UE同步与MCP，AI可创建材质。",
-          "mini_headline": "Aqueduct支持MCP",
+          "headline": "设计师应参与定义\nAI评测中的“好”",
+          "body": "设计师应参与制定准确性、安全性等AI评测标准，而非在开发者和PMs定好后才加入。",
+          "mini_headline": "AI 评测中的设计师",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
               },
               {
                 "t": "p",
-                "x": "本文介绍程序化材质工具“Aqueduct”，它可在浏览器中用节点制作PBR材质和动态VFX纹理。这是一款通过组合在GPU上运行的着色器节点来工作的节点式工具，编辑器在浏览器中运行，无需安装。它支持与Unreal Engine实时同步，也支持由Claude Code、Codex等AI智能体进行编辑。"
+                "x": "团队在决定如何评估一款 AI 产品时，就是在定义何为“好”：AI 能否正确完成用户的任务，能否给出准确且相关的回答，行为是否安全，能否处理边缘情况，能否提供一致的体验。设计师理应参与这些决策，却往往在评估标准确定之后才被拉进来，甚至完全不参与。"
               },
               {
                 "t": "p",
-                "x": "内置节点超过70种。纹理最高可导出4K分辨率；在表达式中使用表示经过时间的变量“t”，图表就会动起来，并可导出为序列帧或精灵图。"
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-              },
-              {
-                "t": "p",
-                "x": "使用GitHub上公开的Unreal Engine插件，在Aqueduct中编辑的材质会实时反映到Unreal Engine场景中。"
-              },
-              {
-                "t": "p",
-                "x": "连接Aqueduct的MCP服务器后，Claude Code、Codex等AI智能体即可读取和编辑图表、渲染、导出以及创建自定义节点。"
+                "x": "一个 AI 系统可能通过所有技术评测，却仍让用户失望。Figma 在 Make 的评测中纳入了设计师和产品经理，收集了约 1,000 个样例，并用两个 1 到 4 分的量表为每个结果打分。"
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-                "cap": "由智能体制作的自定义节点“Stone Vein Field”，可用滑块调整纹路的宽度、方向和分叉等"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
               },
               {
                 "t": "p",
-                "x": "许可证分为免费的Community和付费的Studio两种，年收入（或融资总额）低于20万美元的个人和企业可将Community用于商业用途。"
+                "x": "设计师可以在三个环节发挥作用：撰写标准（系统缺少信息时，说明缺了什么而不是猜测），审查测试集以避免“golden path illusion”，并用 Jakob Nielsen 1994 年的严重程度量表为失败排序。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+              },
+              {
+                "t": "p",
+                "x": "“如果你是做 AI 产品的设计师，别把评测交给技术团队。”——SAP Chief Design Officer Arin Bhowmick。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aqueduct, editor de materiales\nSincroniza con UE y admite MCP",
-          "body": "Aqueduct, que funciona en el navegador, se sincroniza con UE y admite MCP para que la AI cree materiales.",
-          "mini_headline": "Aqueduct admite MCP",
+          "headline": "Los diseñadores deben definir\nqué es bueno en las evals de AI",
+          "body": "Los diseñadores deben fijar criterios de evals de AI como precisión y seguridad, no llegar tras desarrolladores y PMs.",
+          "mini_headline": "Diseñadores en las evals de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
               },
               {
                 "t": "p",
-                "x": "Aqueduct es una herramienta de materiales procedurales que permite crear con nodos, en el navegador, materiales PBR y texturas animadas para VFX. Es una herramienta basada en nodos que combina nodos de shaders que se ejecutan en la GPU y, como el editor funciona en el navegador, no requiere instalación. Admite sincronización en tiempo real con Unreal Engine y edición desde agentes de AI como Claude Code y Codex."
+                "x": "Cuando los equipos deciden cómo evaluar un producto de AI, definen qué significa “bueno”: si la AI completa correctamente la tarea del usuario, produce respuestas precisas y pertinentes, se comporta de forma segura, maneja los casos límite y ofrece una experiencia coherente. Los diseñadores deberían participar en estas decisiones, pero a menudo se les incorpora solo después de definir los criterios de evaluación, o no se les incluye en absoluto."
               },
               {
                 "t": "p",
-                "x": "Incluye más de 70 nodos integrados. Las texturas se pueden exportar con una resolución de hasta cuatro K, y al usar en una expresión la variable \"t\", que representa el tiempo transcurrido, el grafo se anima y puede exportarse como secuencia de imágenes o como hoja de sprites."
-              },
-              {
-                "t": "video",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-unreal-scene.mp4"
-              },
-              {
-                "t": "p",
-                "x": "Con el plugin para Unreal Engine publicado en GitHub, los materiales editados en Aqueduct se reflejan en tiempo real en la escena de Unreal Engine."
-              },
-              {
-                "t": "p",
-                "x": "Al conectarse al servidor MCP de Aqueduct, agentes de AI como Claude Code y Codex pueden leer y editar grafos, renderizar, exportar y crear nodos personalizados."
+                "x": "Un sistema de AI puede superar todas las evaluaciones técnicas y fallarle al usuario. Figma incluyó a diseñadores y gerentes de producto en las evals de Make, reunió unos 1,000 ejemplos y puntuó cada resultado en dos escalas de 1 a 4."
               },
               {
                 "t": "img",
-                "src": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-mcp-custom-node.webp",
-                "cap": "«Stone Vein Field», un nodo personalizado creado por un agente. El ancho, la dirección y las ramificaciones de las vetas se ajustan con controles deslizantes"
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
               },
               {
                 "t": "p",
-                "x": "Hay 2 tipos de licencia: Community, gratuita, y Studio, de pago. Las personas y empresas con ingresos anuales (o una financiación total) inferiores a 200.000 dólares estadounidenses pueden usar Community con fines comerciales."
+                "x": "Los diseñadores pueden marcar la diferencia en tres puntos: redactar los criterios (cuando el sistema no tiene la información, dice qué falta en lugar de adivinar), auditar el conjunto de pruebas para evitar la “golden path illusion” y clasificar los fallos con la escala de gravedad de Jakob Nielsen de 1994."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+              },
+              {
+                "t": "p",
+                "x": "“Si eres diseñador y trabajas en un producto de AI, no dejes la eval en manos de los equipos técnicos.” — Arin Bhowmick, Chief Design Officer de SAP."
               }
             ]
           }

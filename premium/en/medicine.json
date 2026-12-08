@@ -7149,6 +7149,107 @@
           "x": "MDA-LeukoLens demonstrated high sensitivity for detecting circulating APs, and integration of morphologic and laboratory features further improved diagnostic performance. The authors say the findings support AI-assisted peripheral blood analysis as a rapid, minimally invasive, and scalable approach to accelerate APL recognition across diverse clinical settings."
         }
       ]
+    },
+    "medicine/epic-agent-connectors": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+        },
+        {
+          "t": "p",
+          "x": "Electronic health record giant Epic is expanding its interoperability strategy to allow outside AI agents to access its clinical data through its EHR system. The company plans to introduce Model Context Protocol (MCP) server capabilities in the first quarter of 2027, initially building on its existing USCDI FHIR APIs."
+        },
+        {
+          "t": "p",
+          "x": "The move builds on October's launch of Agent Factory \"Connectors,\" which let Epic's agents—Emmie for patients, Art for clinicians and Penny for revenue cycle—reach outside data sources and act in third-party apps, cutting \"swivel-chair\" work. Developer-created connectors will appear on Epic Showroom starting in March 2027; Epic will charge developers to distribute them."
+        },
+        {
+          "t": "p",
+          "x": "Initial MCP capabilities will be read-only, but Epic intends to expand them, potentially letting outside agents write information back into Epic, said Derek De Young, who leads Agent Factory development. Epic will authenticate outside agents with OAuth."
+        },
+        {
+          "t": "p",
+          "x": "\"We believe that the best experience is going to be an integrated one, where this intelligence is embedded directly into the workflows,\" De Young said. A William Blair report notes the approach positions Epic's agents as the orchestration layer, so third-party apps could increasingly function as tools used by Epic's AI."
+        }
+      ]
+    },
+    "medicine/mfds-ai-drugdev-guideline": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "As domestic pharmaceutical and biotech companies increasingly use artificial intelligence (AI) in drug development, the Ministry of Food and Drug Safety (MFDS) has drafted a guideline, 'Considerations for Drug Development Using Artificial Intelligence (AI),' and opened it for comment. Industry review comments will be accepted until the 10th."
+        },
+        {
+          "t": "img",
+          "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+          "cap": "The Ministry of Food and Drug Safety has begun preparing a guideline to resolve regulatory uncertainty in drug development using AI. (AI-generated image)"
+        },
+        {
+          "t": "p",
+          "x": "Supplementing a 2024 guidance document, it sets out the model credibility assessment and lifecycle management needed when AI outputs are used as regulatory evidence. The credibility assessment process is divided into 7 steps: defining the question of interest; defining the context of use; assessing model risk; drawing up a credibility plan; executing the assessment plan; documenting results and deviations from the plan; and judging model adequacy. Model risk is to be rated low, medium or high."
+        },
+        {
+          "t": "p",
+          "x": "For late-stage confirmatory clinical trials, it recommends fixing the preprocessing steps and the AI model before database lock and unblinding and documenting them in the statistical analysis plan, and its position is that incremental learning should preferably not be applied during the trial."
+        },
+        {
+          "t": "p",
+          "x": "Even when an external AI model is used, developers and applicants remain responsible for confirming its suitability and managing how its outputs are used. AI used simply to improve work efficiency is excluded from the scope."
+        }
+      ]
+    },
+    "medicine/artera-tailorx-sabcs": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Researchers from the Mount Sinai Tisch Cancer Center will present studies on breast cancer treatment, precision medicine, artificial intelligence (AI), and survival at the 2026 San Antonio Breast Cancer Symposium, December 8 through 11. Several presentations will examine multimodal AI and digital pathology for predicting breast cancer recurrence and chemotherapy benefit, including research building on the TAILORx clinical trial."
+        },
+        {
+          "t": "p",
+          "x": "One late-breaking abstract, presented by Rima Patel, MD, of the Icahn School of Medicine, examines the ability of Artera’s multimodal AI digital pathology model to identify the risk of distant metastasis and late recurrence beyond the traditional recurrence score in an external validation of TAILORx (oral presentation, Abstract 3415, December 9; senior author Joseph A. Sparano, MD)."
+        },
+        {
+          "t": "p",
+          "x": "Dr. Sparano will also present H&E-derived gene-expression multimodal multitask modeling that predicts chemotherapy benefit, distant recurrence risk, and the 21-gene Recurrence Score in TAILORx (rapid-fire presentation, Abstract 2602, December 10)."
+        }
+      ]
+    },
+    "medicine/insilico-men2312-sabcs": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "MEN2312 (ISM5043), an oral small-molecule KAT6 inhibitor designed using Insilico Medicine's generative AI platform, will have preliminary results from its first-in-human Phase I study presented in a Poster Spotlight session at SABCS 2026. Insilico out-licensed global exclusive rights to the Menarini Group in 2024 in a deal valued at over $500 million."
+        },
+        {
+          "t": "p",
+          "x": "The abstract, PS5-7, will be presented by Dr. Seth Wander of Massachusetts General Hospital on December 10, 2026, covering MEN2312 as monotherapy and in combination with endocrine therapy (elacestrant or fulvestrant) in ER+/HER2− advanced breast cancer after progression on endocrine therapy plus a CDK4/6 inhibitor."
+        },
+        {
+          "t": "p",
+          "x": "As of September 2026, 88 patients had been enrolled: 53 in monotherapy, 13 with fulvestrant and 22 with elacestrant. Monotherapy patients had received a median of 4 prior lines of therapy. Updated data on 77 patients will be presented on December 10; the release reports no efficacy or safety figures."
+        }
+      ]
+    },
+    "medicine/hcv-ehr-screening-ml": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A substantial proportion of people with HCV infection remain undiagnosed. Researchers at the University of Florida developed and validated machine learning (ML)-based algorithms to identify undiagnosed HCV infection specifically in emergency department (ED)/inpatient and outpatient settings."
+        },
+        {
+          "t": "p",
+          "x": "Using the OneFlorida+ all-payer electronic health records database from January 2016 to July 2023, the modeling included 356,095 adults: 74,500 in ED/inpatient (HCV-positive rate: 7.31%) and 281,595 in outpatient (HCV-positive rate: 1.41%) settings, with 275 individual-level and 57 regional-level predictors from the 6 months prior to testing."
+        },
+        {
+          "t": "p",
+          "x": "Among four ML algorithms evaluated, the gradient boosting machine (GBM) achieved the highest discrimination in both cohorts (C-statistic: ED/inpatient, 0.931; outpatient, 0.897). Among patients with HCV, 91.47% in the ED/inpatient cohort and 88.34% in the outpatient cohort were captured within the top three risk deciles."
+        },
+        {
+          "t": "p",
+          "x": "Temporal validation in UF Health data (August 2023–July 2026; n = 96,554) showed acceptable discrimination (C-statistics >0.75), improving after local model retraining (>0.8) in both settings. Integrating this model into clinical workflows may improve targeted HCV screening and detection of undiagnosed infections."
+        }
+      ]
     }
   }
 }

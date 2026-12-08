@@ -7884,6 +7884,123 @@
           "x": "OpenAI ended November at about $50 billion in annualized revenue, roughly where it was two months earlier, and projects ad revenue reaching $53 billion by 2029 — more than its current total revenue."
         }
       ]
+    },
+    "marketing/coupang-ai-thumbnail-video": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Coupang is starting an experiment that uses artificial intelligence (AI) to turn sellers' product information and images into video and automatically show it to customers. The strategy is to lower sellers' filming and editing costs while linking the entire consumer journey, from product discovery to purchase decision, through 'video content.'"
+        },
+        {
+          "t": "p",
+          "x": "According to the industry on the 8th, Coupang recently began testing the conversion of product images into video for some products in the consumer electronics/digital and home interior categories. The first test converts product thumbnails registered by sellers into motion videos of about 5 seconds and displays them on search results pages. It uses front and back images and zoom-in/zoom-out effects to make still product images look like moving video. The original images entered by sellers are not changed."
+        },
+        {
+          "t": "p",
+          "x": "A separate test of 30–45-second AI product highlight videos shown on product detail pages is also under way. AI analyzes key information and images registered by sellers, such as product names, descriptions and attributes, and automatically generates videos capturing the product's core features. It is scheduled to apply to some products in the consumer electronics/digital, home interior and furniture categories from the 11th to the 26th. Sellers can secure video content from existing product information without producing or registering videos separately."
+        },
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+          "cap": "Generative AI image"
+        },
+        {
+          "t": "p",
+          "x": "The move is read as an attempt to lower the barrier to entry for e-commerce product content. Until now, product videos took money and time to film and edit, so they were mainly used by large brands or sellers with specialist staff. Small and mid-sized sellers recognized the need for video content but lacked the capacity to produce it."
+        },
+        {
+          "t": "p",
+          "x": "If Coupang automates video production using existing image and text assets, product videos become possible regardless of sales volume. With the platform taking on content production as well, it can reduce sellers' cost burden and raise the quality of product information to a consistent level."
+        },
+        {
+          "t": "p",
+          "x": "In particular, the two tests split the role of video along the consumer's purchase journey. At the search stage, 5-second motion videos draw more attention than still images and encourage product clicks. On detail pages, 30–45-second highlight videos condense key specs and strengths to help purchase decisions. The aim is seen as reducing the browsing fatigue of consumers who must read long detail pages one by one and raising purchase conversion rates."
+        },
+        {
+          "t": "p",
+          "x": "The industry sees Coupang's move as a starting point for reshaping an e-commerce market structure entrenched around 'text and images' into 'AI-based video commerce.' Since catching consumers' attention in search results and conveying product information intuitively on detail pages affect purchase decisions, platform-level content automation is expected to emerge as a new element of sales competitiveness."
+        },
+        {
+          "t": "p",
+          "x": "An industry official stressed, “AI-based video content is positive in terms of removing the barrier to entry for small and mid-sized sellers, whose filming and editing capabilities are relatively weaker than those of large brands and sellers,” adding, “To prevent consumer confusion, efforts to clearly label AI videos and strictly comply with related regulations should go hand in hand.”"
+        }
+      ]
+    },
+    "marketing/invoca-ai-agent-lead-ab-test": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Invoca today released A/B testing for its AI voice and messaging agents, a feature that sends a set share of a brand's inbound calls and form leads to the agents and the rest to the brand's existing follow-up, then compares which path produces more conversions and revenue. \"A/B testing for AI agents is available now for U.S. customers,\" according to Invoca. No price was disclosed."
+        },
+        {
+          "t": "p",
+          "x": "The release names four third-party sources of those form leads: Google, Meta, Yelp and Angi. Brands can \"compare outcomes from an instant AI Messaging Agent's response to a sales rep's callback that often comes 24 hours later,\" and send after-hours calls to an AI Voice Agent."
+        },
+        {
+          "t": "p",
+          "x": "\"Each path is tagged, so conversions and revenue show up side by side in the dashboards and reports teams already use,\" the release says. Nathan Ziv, EVP of product: \"Marketers A/B test everything from subject lines to landing pages, looking for 1% lift in conversion rates.\""
+        },
+        {
+          "t": "p",
+          "x": "Invoca cites its own survey: 56% of U.S. consumers expect a response within an hour of submitting a form, but only 36% get one. The release names no confidence level or minimum sample for declaring a winner and reports no customer results."
+        }
+      ]
+    },
+    "marketing/ga-ask-advisor-2026-review": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights."
+        },
+        {
+          "t": "p",
+          "x": "For example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more."
+        },
+        {
+          "t": "p",
+          "x": "If you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\"."
+        },
+        {
+          "t": "p",
+          "x": "Ask Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center."
+        }
+      ]
+    },
+    "marketing/pomelli-promo-video": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For your business, whether it’s a local cafe, boutique skincare line, or the next disruptor in a category all its own, your photos and video clips are all you need to create a high-quality promotional video. Today, we’re introducing three new kinds of video formats to Pomelli, our experimental AI marketing tool from Google Labs."
+        },
+        {
+          "t": "p",
+          "x": "Create a promo video from your photos: Turn a few shop, job, or product photos into a vertical, multi-scene video with music and text styled in your brand’s colors and fonts."
+        },
+        {
+          "t": "p",
+          "x": "Generate a highlight reel from your phone clips: Pomelli finds and stitches the best moments from your shared raw footage with optional captions and music."
+        },
+        {
+          "t": "p",
+          "x": "Animate still pictures into motion images: Turn any static image into an eye-catching, short looping video clip to grab attention on social feeds."
+        },
+        {
+          "t": "p",
+          "x": "Once your video is generated, you can download and share it on socials."
+        },
+        {
+          "t": "p",
+          "x": "These experimental features are available in English, at no cost, for ages 18+ in the countries where you can use Pomelli. Results may vary. Try Pomelli and tell us what you think."
+        },
+        {
+          "t": "video",
+          "yt": "zPcL_ovmgPE"
+        }
+      ]
     }
   }
 }

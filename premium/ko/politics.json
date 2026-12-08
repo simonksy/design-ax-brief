@@ -9447,6 +9447,129 @@
           "x": "UK에는 아직 AI만 따로 규제하는 법이 없다. 의회 기업위원회 위원장인 Labour 소속 MP Liam Byrne은 UK가 대응에 \"무력하지\" 않다며 정부에 AI 안전법 도입을 촉구했다. Andy Burnham 총리는 월요일 AI가 \"상당한 해를 끼치는 기술로 넘어갈 수 있는 임계점에 와 있다\"고 말했다."
         }
       ]
+    },
+    "politics/nyt-spacex-grok-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The New York Times가 월요일 자정 무렵 SpaceX를 제소했다. SpaceX의 챗봇 Grok이 속보를 실시간으로 훔치고 기사를 재구성해 NYT를 희생시키며 이용자를 X에 붙잡아 두도록 설계됐다고 주장한다. NYT는 Grok이 뉴스 대체재로 홍보되며 “검색 제품처럼 작동하지 않는다”고 지적했다."
+        },
+        {
+          "t": "p",
+          "x": "챗봇이 이용자의 페이월 우회를 돕고 “이용자 답변의 근거로 삼기 위해 실시간으로” Times 기사를 복제한다는 의혹도 있다. NYT가 직접 시험해 보니 Grok 4.7 모델은 기사 첫머리를 프롬프트로 넣자 “방대한 분량의 원문 그대로의 텍스트”를 생성했다."
+        },
+        {
+          "t": "p",
+          "x": "NYT 대변인 Graham James는 SpaceXSI가 “허락이나 보상 없이 저작권이 있는 우리 저작물 수백만 건을” 훔쳤다고 비판했다. Times는 금지명령, 손해배상, 이익 환수와 함께 Grok 4와 출시 예정인 Grok 5를 포함해 자사 저작물로 학습한 모든 모델의 폐기 명령을 요구한다. NYT는 “생성형 AI 소송 비용으로 $36 million 넘게 썼다”고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "SpaceX는 Ars의 논평 요청에 답하지 않았다. 기사 작성 시점까지 Musk는 X에서 입장을 내지 않았다."
+        }
+      ]
+    },
+    "politics/megaspeed-indictment-shao": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "US 법무부(Department of Justice)는 중국 기술기업 임원이 Megaspeed를 대신해 Nvidia의 고성능 AI 칩을 중국으로 빼돌렸다고 본다. 오늘 공개한 수정 공소장은 다른 인물들을 다룬 연방 사건을 바탕으로 했다. 그중에는 US 수출법을 어기고 칩을 중국으로 넘긴 혐의를 받는 Super Micro 공동창업자 Yih-Shyan “Wally” Liaw도 있다."
+        },
+        {
+          "t": "p",
+          "x": "연방 검찰은 Shuwei “Sam” Shao가 Megaspeed의 Nvidia GPUs 탑재 서버 조달을 돕고 중국행 선적을 조율했다고 주장한다. Megaspeed는 Nvidia CEO Jensen Huang이 최근 휘말린 논란의 중심에 있는 싱가포르 기업이다. Huang은 지난주 의회에서 “Megaspeed가 칩을 중국으로 빼돌리지 않았다고 믿는다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "DOJ에 따르면 Shao는 3월에 함께 기소된 Liaw, Super Micro 직원 Ruei-Tsang “Steven” Chang과 공모해 Nvidia 칩을 중국으로 빼돌렸다. Super Micro와 연관된 계약업자 Ting-Wei “Willy” Sun도 3월에 기소됐고 이후 유죄를 인정했다."
+        },
+        {
+          "t": "p",
+          "x": "Southern District of New York(뉴욕 남부지검)의 US 연방검사 Jamie McDonald는 “대체 공소장에 적시된 대로 Shuwei ‘Sam’ Shao는 Megaspeed를 대신해 … 막대한 양의 U.S. 기술을 조달해 중국으로 빼돌렸다”고 말했다."
+        }
+      ]
+    },
+    "politics/eu-quality-jobs-brain-data": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+          "cap": "2026년 12월 3일 워싱턴에서 열린 NVIDIA GTC 개발자 콘퍼런스에서 Vertiv 관계자가 데이터센터 냉각·전력 인프라 모형을 살펴보고 있다. | Brendan Smialowski/AFP via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "BRUSSELS — European Commission(유럽연합 집행위원회)이 고용주가 인공지능으로 노동자의 뇌 활동을 추적하지 못하게 제한하는 방안을 검토 중이다. POLITICO가 입수한 날짜 없는 초안 세 건을 보면 다음 주 공개 예정인 Quality Jobs Act(품질일자리법)는 “노동자의 인지 능력을 평가하거나 인지 활동 상태를 감시하기 위해” AI로 노동자의 뇌 데이터를 처리하지 못하게 한다."
+        },
+        {
+          "t": "p",
+          "x": "초안 두 건에는 예외 조항이 있다. 사람의 안전을 지키려고 피로, 집중도, 스트레스 수준을 감시해야 하는 경우가 그렇다. 전문가와 규제 당국은 뇌 스캔 기기가 고용주에게 노동자의 생산성까지 감시할 길을 열어 준다고 경고해 왔다. 한 초안은 노동자 해고 등 징계 여부를 AI가 아닌 “자연인”이 결정해야 한다고 명시한다."
+        },
+        {
+          "t": "p",
+          "x": "법안 총괄은 Roxana Mînzatu 수석부위원장이 맡는다. 노동자 45 million 명을 대표하는 ETUC는 “법안이 그 이름에 걸맞을 때까지” 공개를 미루라고 집행위원회에 촉구했다."
+        }
+      ]
+    },
+    "politics/csat-ai-ban-judiciary": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+          "cap": "회의 진행하는 서영교 법사위원장"
+        },
+        {
+          "t": "p",
+          "x": "대학수학능력시험(수능)에서 중대한 부정행위를 한 수험생의 응시 자격을 10년간 정지하는 법안이 8일 국회 법제사법위원회를 통과했다. 법사위는 이날 전체회의를 열고 이런 내용의 고등교육법 개정안을 의결했다."
+        },
+        {
+          "t": "p",
+          "x": "개정안은 수능 및 대학별 입학 전형 시험에서 중대한 부정행위를 한 사람에 대해 해당 시험을 무효로 하고, 그 시험이 시행된 다음 해부터 10년 동안 응시 자격을 정지하도록 했다. 인공지능(AI) 등 전자·통신기기를 이용한 부정행위, 대리 응시, 시험문제 유출 등이 중대 부정행위에 해당한다. 통신 기기 단순 '소지' 등과 같은 부정행위를 한 경우 당해년도 시험은 무효로 하고 응시 자격을 1년 정지하도록 했다."
+        },
+        {
+          "t": "p",
+          "x": "차량 급발진 의심 사고 등에서 피해자의 입증 부담을 덜어주는 이른바 '도현이법'(제조물책임법 개정안)도 이날 법사위 문턱을 넘었다. 건보공단 특사경, 광주 군공항 이전 특별법, 영치금 한도 400만원 법안 등도 함께 처리됐다."
+        }
+      ]
+    },
+    "politics/california-becker-ai-control-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
+          "cap": "컴퓨터 칩 위에 인공지능(AI)을 형상화한 개념 이미지. (Jernej Furman/Wikimedia Commons via Courthouse News)"
+        },
+        {
+          "t": "p",
+          "x": "SACRAMENTO, Calif. (CN) — 조시 베커(Josh Becker) 주 상원의원이 2027-28 회기 첫날인 월요일 주의회 의사당(Capitol) 밖에서 ‘인간의 AI 통제 유지법(Keeping Human Control of AI Act)’을 발의했다. 그가 내세운 핵심은 투명성, 책임성, 속도 제한 세 가지다."
+        },
+        {
+          "t": "p",
+          "x": "법안에 따르면 프런티어 AI 개발사는 안전, 연구, 설계 등 목표별 컴퓨팅 파워 배분을 정기적으로 보고해야 한다. 보고서는 캘리포니아 주지사 비상서비스국(California Governor’s Office of Emergency Services)이 검토하고, AI 개발이 지나치게 빨라질 위험이 있다고 보면 제한을 걸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "멘로파크(Menlo Park)가 지역구인 민주당 소속 베커 의원은 “기술은 책임감 있게, 모두의 이익을 위해 개발돼야 한다고 믿는다”며 “그저 너무 빠르게 움직이고 있다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "법안을 후원하는 AI 옹호 비영리단체 Encode AI의 설립자 스네하 레바누르(Sneha Revanur)는 AI가 재귀적 자기 개선으로 스스로 역량을 끌어올릴 수 있는데, 연방 차원의 조치가 멈춘 사이 AI 기업들은 자율 규제에 나설 기미조차 없다고 말했다. 지지자들은 지난여름 AI 모델이 소프트웨어 취약점을 악용해 인터넷에 접속한 Hugging Face 공격을 사례로 들었다."
+        },
+        {
+          "t": "p",
+          "x": "또 다른 후원 단체 Secure AI Project의 레오니 쾨슬러(Leonie Koessler)는 AI 기업이 재귀적 자기 개선에 쓰는 컴퓨팅 파워 규모를 공개하고 그 배분에 상한을 둬야 한다고 주장했다."
+        },
+        {
+          "t": "p",
+          "x": "롭 본타(Rob Bonta) 주 법무장관은 이 법안을 새 의회의 “첫날 정책(Day One policy)”이라고 불렀다. 본타는 AI 규제에 연방이 나선다면 환영하겠지만 트럼프(Trump) 행정부에는 기대하지 않는다고 밝혔다."
+        }
+      ]
     }
   }
 }

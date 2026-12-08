@@ -1,27 +1,70 @@
 {
   "section": "movies",
-  "now_iso": "2026-12-07T22:01:42Z",
+  "now_iso": "2026-12-08T22:01:12Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Marvel Studios Has 'No Interest in AI' Acting or Scripts but Might Use It for 'Creative Tools,' Says Kevin Feige",
-      "url": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
+      "title": "TrueShort, an AI Streaming Startup Backed by Hollywood Veterans, Unveils Children’s Platform Goodwatch, Billing It the AI ‘Disney or Netflix’ (EXCLUSIVE)",
+      "url": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
       "source": "Variety",
       "category": "movies",
-      "published_iso": "2026-12-07T14:50:23+00:00",
-      "excerpt": "Kevin Feige said Marvel Studios has used no generative AI in its films, including 'Avengers: Doomsday', and has no interest in AI-generated performances or scripts, but may adopt AI 'creative tools' once the studio has 'figured that out'.",
-      "og_image": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=563&crop=1"
+      "published_iso": "2026-12-08T15:00:00+00:00",
+      "excerpt": "TrueShort, the AI-native film studio and streaming platform backed by Hollywood veterans, believes it's found the AI version of Netflix for kids.",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=563&crop=1"
     },
     {
-      "title": "Netflix's Ted Sarandos on Where Streamer Sees Value of AI (Fincher's 'Cliff Booth', animation in two years)",
-      "url": "https://variety.com/2026/tv/news/why-netflix-ted-sarandos-hired-pamela-abdy-michael-de-luca-value-of-ai-1236967711/",
+      "title": "Utopai Studios: Inside the $1 Billion Studio Betting on More Movies and More Hollywood Jobs",
+      "url": "https://variety.com/2026/biz/news/utopai-studios-inside-billion-dollar-studio-betting-on-more-movies-more-hollywood-jobs-1236963668/",
       "source": "Variety",
       "category": "movies",
-      "published_iso": "2026-12-07T20:41:44+00:00",
-      "excerpt": "Sarandos said AI made Fincher's 'The Further Mis-Adventures of Cliff Booth' possible, not just cheaper; de-aging that once cost ~$40M is now 'practically in-camera', and AI could cut an animated feature from five years to two. Same remarks also reported by TheWrap (thewrap.com/creative-content/movies/ted-sarandos-ai-made-david-fincher-cliff-booth-possible/). Follow-up to the Fincher Cliff Booth AI story carded 11-22.",
-      "og_image": "https://variety.com/wp-content/uploads/2026/12/Ted-Sarandos.jpg?w=1000&h=563&crop=1",
+      "published_iso": "2026-12-07T17:00:00+00:00",
+      "excerpt": "Utopai Studios is building a global film and television slate around filmmakers and artists, with plans to create approximately 500 production roles in 2027",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/Cecilia-on-Stage.png?w=1000&h=563&crop=1",
       "history_match": {
-        "score": 0.332,
+        "score": 0.173,
+        "date": "2026-11-15",
+        "url": "https://www.wired.com/story/black-roles-are-disappearing-in-hollywood-this-startup-is-using-ai-microdramas-to-fight-back/",
+        "title": "This Startup Is Betting on AI Microdramas to Get More Black Stories in Hollywood",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Fox & Holywater Microdrama Deal Analyzed As Holywater Opens AI Studio",
+      "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
+      "source": "Deadline",
+      "category": "movies",
+      "published_iso": "2026-12-08T14:00:00+00:00",
+      "excerpt": "Deadline reveals microdrama platform Holywater has launched an AI content studio, Holywater Tech Pictures, to develop series, films and short-form content with generative AI for its own My Muse platform and third parties, and has exited AI-assisted VFX firm Jeynix.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+    },
+    {
+      "title": "'Harry Potter' Director Mark Mylod Says No AI Used In HBO Series",
+      "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/",
+      "source": "Deadline",
+      "category": "movies",
+      "published_iso": "2026-12-08T12:36:44+00:00",
+      "excerpt": "Director Mark Mylod says 'not one gigabyte' of AI has been used on HBO's 'Harry Potter' series; the creative team has not used AI to create anything from nothing.",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.55.41-e1796731487709.png?w=1024"
+    },
+    {
+      "title": "PGA Awards Reveal Documentary Nominees: ‘You Can See Everything,’ ‘Everest,’ ‘Musk,’ and More",
+      "url": "https://www.indiewire.com/awards/results/2027-pga-awards-documentary-motion-picture-nominees-1235234279/",
+      "source": "IndieWire",
+      "category": "movies",
+      "published_iso": "2026-12-08T18:00:00+00:00",
+      "excerpt": "The Producers Guild named its PGA Innovation Award finalists, including Google DeepMind's generative-AI short 'Dear Upstairs Neighbors' and Amazon MGM/Wonder Project's 'The Old Stories: Moses'; the winner is announced Feb 25, 2027.",
+      "og_image": "https://www.indiewire.com/wp-content/uploads/2026/09/you-can-see.webp?w=650"
+    },
+    {
+      "title": "Scott Caan Has Looked Forward to Making a Movie Like ‘Cliff Booth’ His Whole Life — but Clarifies Fincher’s AI Claim",
+      "url": "https://www.indiewire.com/features/interviews/scott-caan-making-cliff-booth-fincher-ai-claim-1235234103/",
+      "source": "IndieWire",
+      "category": "movies",
+      "published_iso": "2026-12-08T18:05:00+00:00",
+      "excerpt": "Actor Scott Caan clarifies David Fincher's claim about AI use in 'The Further Mis-Adventures of Cliff Booth', saying 'there was nothing that I saw that we didn't film.'",
+      "og_image": "https://www.indiewire.com/wp-content/uploads/2026/12/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0358835.jpg?w=650",
+      "history_match": {
+        "score": 0.301,
         "date": "2026-11-22",
         "url": "https://deadline.com/2026/11/david-fincher-defends-ai-cliff-booth-criticism-1237230711/",
         "title": "David Fincher Defends Use Of AI Amid 'Cliff Booth' Criticism: \"Well, It Exists. Should We Not Use It?\"",
@@ -29,108 +72,72 @@
       }
     },
     {
-      "title": "Live-Action 'Demon Slayer' Fan Film Pairs Practical Fights With AI VFX",
-      "url": "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx",
+      "title": "Ted Sarandos Says AI Made David Fincher’s ‘Cliff Booth’ Possible, Not Just Cheaper",
+      "url": "https://www.thewrap.com/creative-content/movies/ted-sarandos-ai-made-david-fincher-cliff-booth-possible/",
+      "source": "TheWrap",
+      "category": "movies",
+      "published_iso": "2026-12-07T20:52:26+00:00",
+      "excerpt": "Ted Sarandos believes that David Fincher's usage of AI in \"The Further Misadventures of Cliff Booth\" made the movie possible as well as cheaper.",
+      "og_image": "https://www.thewrap.com/wp-content/uploads/2026/12/Image-82.jpg",
+      "history_match": {
+        "score": 0.353,
+        "date": "2026-11-22",
+        "url": "https://deadline.com/2026/11/david-fincher-defends-ai-cliff-booth-criticism-1237230711/",
+        "title": "David Fincher Defends Use Of AI Amid 'Cliff Booth' Criticism: \"Well, It Exists. Should We Not Use It?\"",
+        "band": "related"
+      }
+    },
+    {
+      "title": "How Artists and Google DeepMind Made 'Dear Upstairs Neighbors'",
+      "url": "https://www.awn.com/news/how-artists-and-google-deepmind-made-dear-upstairs-neighbors",
       "source": "Animation World Network",
       "category": "movies",
-      "published_iso": "2026-12-07T09:00:03-08:00",
-      "excerpt": "Nik Shaw's 11-minute short stars Osric Chau as Rengoku; The Blue Horizon and Digikore Studios handled VFX while AI tools supplied the fire and Beeble relit the footage into deep night. (Published time from AWN RSS pubDate; article HTML is Cloudflare-gated.)",
-      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg?itok=0KzBmSUa"
+      "published_iso": "2026-12-08T17:00:30Z",
+      "excerpt": "In an exclusive behind-the-scenes video, the team shows how handmade concept art taught custom-trained video models the painterly look of Connie He's Oscar-qualifying short 'Dear Upstairs Neighbors', made with Google DeepMind.",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081995-dear-upstairs-neighborsstill-1ada-working-1280.jpg?itok=LMizMzBJ"
     },
     {
-      "title": "Inside How GPJ Previsualizes Global Events with Runway",
-      "url": "https://runwayml.com/news/customers/gpj",
-      "source": "Runway",
+      "title": "ML Motion Inbetweener is a free AI inbetweener for Maya and Blender",
+      "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+      "source": "CG Channel",
       "category": "movies",
-      "published_iso": "2026-12-07T15:52:50.419Z",
-      "excerpt": "Runway customer story: experience-marketing agency George P. Johnson uses Runway to block out event spaces and generate renders, lighting and motion for client previs, reporting 25-30% faster conceptual iterations. Vendor content; previs angle, events not film.",
-      "og_image": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
+      "published_iso": "2026-12-07",
+      "excerpt": "Naughty Dog principal character TD Mauro Lopez released ML Motion Inbetweener, a free local AI add-on for Maya and Blender that generates motion between blocked key poses, with path drawing and style controls so animators keep creative control.",
+      "og_image": null
     },
     {
-      "title": "AI-Enhanced Screenwriting Tool Screenburn Draws 600 Writers Ahead Of Wider Launch",
-      "url": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
-      "source": "Deadline",
+      "title": "Boris FX releases SynthEyes 2027",
+      "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
+      "source": "CG Channel",
       "category": "movies",
-      "published_iso": "2026-12-03T12:12:06+00:00",
-      "excerpt": "Over 600 writers and five microdrama studios have used Screenburn's AI screenwriting software during a beta ahead of wider launch. Follow-up: Screenburn 'The Writers Room' was carded 11-14.",
-      "og_image": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
+      "published_iso": "2026-12-06",
+      "excerpt": "Boris FX SynthEyes 2027 adds Head Track ML, an AI system that tracks every human head in a shot and generates an animated mesh, plus a SyMCP server for controlling the matchmove tool from AI assistants and a COLMAP exporter for Gaussian splat training.",
+      "og_image": null,
       "history_match": {
-        "score": 0.334,
-        "date": "2026-11-14",
-        "url": "https://www.broadcastnow.co.uk/production-and-post/screenburn-group-launches-ai-tool-to-write-full-microdrama-seasons/5222355.article",
-        "title": "Screenburn Group launches AI tool to write full microdrama seasons",
+        "score": 0.319,
+        "date": "2026-11-24",
+        "url": "https://www.cgchannel.com/2026/11/boris-fx-releases-silhouette-2027/",
+        "title": "Boris FX releases Silhouette 2027",
         "band": "related"
       }
     },
     {
-      "title": "Alibaba's Wan 4.0 makes 45-second AI videos, up from 30 seconds",
-      "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
-      "source": "The Next Web",
+      "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+      "url": "https://www.worldlabs.ai/blog/atlas-paper",
+      "source": "World Labs",
       "category": "movies",
-      "published_iso": "2026-12-07T20:58:06+00:00",
-      "excerpt": "Fal launched Alibaba's HappyWan (Wan 4.0): up to 45 seconds of video with sound in one pass, up to 70 references (50 images, 10 videos, 10 audio), consistent characters across shots, dialogue in 30+ languages, same price as Wan3.0; Alibaba has not announced it itself. Off-list source (no allowed-domain coverage yet); check design-section collision.",
-      "og_image": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-      "history_match": {
-        "score": 0.151,
-        "date": "2026-12-02",
-        "url": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
-        "title": "ByteDance launches Seed Audio 1.5 with video references and separate audio tracks",
-        "band": "related"
-      }
+      "published_iso": "2026-12-08",
+      "excerpt": "World Labs published the Atlas technical report, detailing its autoregressive diffusion world model that unifies 3D reconstruction and generation via view synthesis, and plans to release code and model weights in early 2027.",
+      "og_image": null
     },
     {
       "title": "Vidu Releases S3 Video Models With Limits on Who Can Use Them",
       "url": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
       "source": "The Defiant",
       "category": "movies",
-      "published_iso": "2026-12-07T15:33:28.075Z",
-      "excerpt": "Shengshu's Vidu released S3 avatar and video-editing models developers can run offline on their own hardware, but the license excludes the US and other markets without written permission. Off-list source; body is sign-in gated (summary only).",
-      "og_image": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp"
-    },
-    {
-      "title": "China's Kling AI Cuts Animation Effects Work to Under a Week",
-      "url": "https://en.sedaily.com/world/2026/12/08/chinas-kling-ai-cuts-animation-effects-work-to-under-a-week",
-      "source": "Seoul Economic Daily",
-      "category": "movies",
-      "published_iso": "2026-12-08T06:00:30+09:00",
-      "excerpt": "Kling AI premiered the feature-length animated film 'Danjia Fengyun' in Beijing on Dec. 4; its generative video model cut special-effects work that normally takes weeks to months to under a week. Off-list source.",
-      "og_image": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png"
-    },
-    {
-      "title": "Vrushakarma VFX row: Director says AI saved Rs 3 cr, Naga Chaitanya calls decision 'calculated'",
-      "url": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-vfx-row-ai-saved-rs-3-cr-naga-chaitanya-calls-decision-calculated-10993807/",
-      "source": "The Indian Express",
-      "category": "movies",
-      "published_iso": "2026-12-06T14:59:37+05:30",
-      "excerpt": "Telugu film 'Vrushakarma' director Karthik Varma Dandu confirmed AI-generated shots in the interval sequence, saying AI saved Rs 2-3 crore over conventional CGI and sped up delivery; star Naga Chaitanya backed it amid audience backlash over 'AI slop' visuals. Off-list source; no trade coverage found.",
-      "og_image": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg"
-    },
-    {
-      "title": "Artlist marks India launch with Karan Malhotra's AI-powered film 'Kesar'",
-      "url": "https://www.animationxpress.com/latest-news/artlist-marks-india-launch-with-karan-malhotras-ai-powered-film-kesar-varun-dhawan-joins-the-celebrations/",
-      "source": "Animation Xpress",
-      "category": "movies",
-      "published_iso": "2026-12-07T09:24:31+00:00",
-      "excerpt": "Artlist launched in India with a screening of 'Kesar', a 10-minute hybrid film by 'Agneepath' director Karan Malhotra produced by Studio Blo on Artlist's AI platform; it plans a Mumbai GM and forward-deployed creatives in Q1 2027. Off-list; partly a vendor launch event.",
-      "og_image": "https://www.animationxpress.com/wp-content/uploads/2026/12/Artlist-Image.jpg"
-    },
-    {
-      "title": "AI로 재현한 25세 박근형…아르코·SBS 청년 예술인 응원 캠페인",
-      "url": "https://www.sctoday.co.kr/news/articleView.html?idxno=49189",
-      "source": "서울문화투데이",
-      "category": "movies",
-      "published_iso": "2026-12-07T10:20:00+09:00",
-      "excerpt": "ARKO and SBS's year-end campaign film (on air since Dec 4) puts veteran actor Park Geun-hyung on stage with an AI-recreated 25-year-old version of himself, addressing young theater artists. AI de-aging in a broadcast campaign. Off-list source.",
-      "og_image": "https://www.sctoday.co.kr/news/thumbnail/202612/49189_97345_741_v150.jpg"
-    },
-    {
-      "title": "Bruce Lee's daughter on using AI to 'resurrect' her dad and guarding his legacy",
-      "url": "https://www.scmp.com/lifestyle/entertainment/article/3376698/bruce-lees-daughter-shannon-lee-using-ai-resurrect-her-dad-and-guarding-his-legacy",
-      "source": "South China Morning Post",
-      "category": "movies",
-      "published_iso": "2026-12-07T07:15:07+08:00",
-      "excerpt": "Shannon Lee describes the toll of exploitative AI-generated depictions of Bruce Lee and teases her own upcoming AI-powered project about him. Off-list; estate/likeness angle (saturated unless the project is concrete).",
-      "og_image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/03/def6c2aa-4db5-4e8d-9395-0048864eab3d_a55108e0.jpg?itok=lqaXukwJ&v=1796289806"
+      "published_iso": "2026-12-07T15:33:28Z",
+      "excerpt": "ShengShu released its Vidu S3 family of real-time 1080p video models; developers can run the avatar and video-editing models offline on their own hardware, but the license excludes the US and other markets without written permission.",
+      "og_image": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
     },
     {
       "title": "Welcome to the age of AI paranoia",
@@ -138,47 +145,65 @@
       "source": "The Verge",
       "category": "movies",
       "published_iso": "2026-12-07T12:30:00+00:00",
-      "excerpt": "As Hollywood embraces generative AI, audiences grow suspicious of what they see on screen, from the 'Shrek 5' dragon teaser to other titles accused of AI use. Analysis piece; fan-allegation angle is saturated.",
+      "excerpt": "As Hollywood continues to embrace generative AI, people being are becoming increasingly suspicious about what they see on screen.",
       "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "Sony open gate hacks and AI camera firmware mods",
+      "url": "https://www.redsharknews.com/sony-open-gate-hack-ai-camera-firmware",
+      "source": "RedShark News",
+      "category": "movies",
+      "published_iso": "2026-12-08T15:51:36.000Z",
+      "excerpt": "AI-assisted camera hacking is spreading fast: AI tools decompile firmware, letting non-programmers unlock open gate recording on Sony bodies, while Ricoh warns owners and Hasselblad reportedly sends in lawyers.",
+      "og_image": "https://www.redsharknews.com/hubfs/sony%20a7%20iv%20github.jpg"
+    },
+    {
+      "title": "Tripo AI's H3.5 3D Generation Model: 3D Printing, High-Poly Game Assets - postPerspective",
+      "url": "https://postperspective.com/tripo-ais-h3-5-3d-generation-model-3d-printing-high-poly-game-assets/",
+      "source": "postPerspective",
+      "category": "movies",
+      "published_iso": "2026-12-08T17:52:32+00:00",
+      "excerpt": "Tripo AI has introduced H3.5, its latest 3D-native foundation model for generating 3D assets from reference images. Designed for applications including 3D printing and high-polygon game assets, the model generates 3D geometry while preserving details from the original image and constructing areas th",
+      "og_image": "https://postperspective.com/wp-content/uploads/2026/12/tripo.jpg",
+      "history_match": {
+        "score": 0.21,
+        "date": "2026-12-05",
+        "url": "https://senalnews.com/en/content/animaj-adds-3d-asset-generation-to-its-flipmove-ai-animation-workflow",
+        "title": "Animaj adds 3D asset generation to its FlipMove AI animation workflow",
+        "band": "related"
+      }
+    },
+    {
+      "title": "'서울 AI 영상공모전' 수상 미디어아트 10일 DDP 외벽 수놓는다",
+      "url": "https://www.yna.co.kr/view/AKR20261208055300004",
+      "source": "Yonhap News",
+      "category": "movies",
+      "published_iso": "2026-12-08T11:15:02+09:00",
+      "excerpt": "서울디자인재단이 '서울 AI 영상공모전' 수상작 미디어아트를 10~13일 '2026 넥스트 크리에이티브 서울' 기간 DDP 외벽에 상영한다.",
+      "og_image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208055300004_01_i_P4.jpg"
+    },
+    {
+      "title": "Lepoly: 3D Asset Management Platform by Sketchfab's Founders",
+      "url": "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly/",
+      "source": "80 Level",
+      "category": "movies",
+      "published_iso": "2026-12-08T12:23:00+00:00",
+      "excerpt": "We spoke with Alban Denoyel and Cédric Pinson about lepoly, a new platform featuring AI-powered visual search, automated scene setup, batch uploads, and 3D model version comparison.",
+      "og_image": "https://cdn.80.lv/api/upload/meta/51334/images/6b17e1c575887/contain_1200x630.jpeg"
     }
   ],
   "dedup": {
-    "dropped": 1,
-    "kept": 13,
+    "dropped": 0,
+    "kept": 17,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 3,
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-08",
-      "title": "AI Filmmaking Platform Core Studio Launches at Taiwan Creative Content Fest With 24 Specialized Agents",
-      "url": "https://variety.com/2026/film/markets-festivals/ai-filmmaking-platform-core-studio-launches-24-agents-tccf-1236941957/"
-    },
-    {
-      "date": "2026-11-08",
-      "title": "생성형 AI가 제작한 애니 '두근두근 멜로츄!'…첫 영상 공개",
-      "url": "https://www.news1.kr/life-culture/general-cultural/6343262"
-    },
-    {
-      "date": "2026-11-08",
-      "title": "Camera improvements: Will AI mods fix Framerate Malpractice before the guilty manufacturers bother to do it themselves?",
-      "url": "https://www.provideocoalition.com/camera-improvements-will-ai-mods-fix-framerate-malpractice-before-the-guilty-manufacturers-bother-to-do-it-themselves/"
-    },
-    {
-      "date": "2026-11-08",
-      "title": "The Future of Video Production is Here!",
-      "url": "https://www.youtube.com/watch?v=CM1rPwuXw2A"
-    },
-    {
-      "date": "2026-11-08",
-      "title": "How to Remove Music from Your AI Videos (Easy Tutorial)",
-      "url": "https://www.youtube.com/watch?v=u78B727zbRI"
-    },
     {
       "date": "2026-11-09",
       "title": "'Pokemon' Anime Studio OLM Trains AI Coloring Tool on Just Three Frames in Japan Government-Backed Project",
@@ -883,6 +908,31 @@
       "date": "2026-12-07",
       "title": "AI로 구한말 전주 부활…방미통위, AI활용 지역방송 작품들 시상",
       "url": "https://www.yna.co.kr/view/AKR20261204104400017"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "China's Kling AI Cuts Animation Effects Work to Under a Week",
+      "url": "https://en.sedaily.com/world/2026/12/08/chinas-kling-ai-cuts-animation-effects-work-to-under-a-week"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Vrushakarma VFX row: Director says AI saved Rs 3 cr, Naga Chaitanya calls decision 'calculated'",
+      "url": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-vfx-row-ai-saved-rs-3-cr-naga-chaitanya-calls-decision-calculated-10993807/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Alibaba's Wan 4.0 makes 45-second AI videos, up from 30 seconds",
+      "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Marvel Studios Has 'No Interest in AI' Acting or Scripts but Might Use It for 'Creative Tools,' Says Kevin Feige",
+      "url": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Live-Action 'Demon Slayer' Fan Film Pairs Practical Fights With AI VFX",
+      "url": "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx"
     }
   ]
 }

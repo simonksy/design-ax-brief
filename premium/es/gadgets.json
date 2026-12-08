@@ -15632,6 +15632,83 @@
           "x": "Las conexiones incluyen dos HDMI 2.1, un DisplayPort 1.4 y USB-C con 90W de carga, además de un conmutador KVM integrado y dos altavoces de 5W."
         }
       ]
+    },
+    "gadgets/dex-pro-language-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Dex, una pequeña cámara AI-powered que ayuda a los niños a aprender idiomas nuevos fotografiando objetos, vuelve con la Dex Pro de $279, una versión ligeramente mejorada que pesa un 12 por ciento menos e incluye un nuevo micrófono capaz de reducir hasta un 90 por ciento del ruido de fondo."
+        },
+        {
+          "t": "p",
+          "x": "Las nuevas funciones de software, que también llegan a los usuarios actuales de Dex, permiten enviar notas de voz a padres y amigos y usar fotos para iniciar actividades, incluidos cuentos, que los cuidadores gestionan desde la app Dex Parents. El software de Dex admite 16 idiomas y más de 30 dialectos."
+        },
+        {
+          "t": "p",
+          "x": "La empresa busca que sus cámaras AI sean más bien compañeras de información para los niños: Dex puede leer en voz alta cuentos a partir de la foto de una página, ayudar a dibujar y enseñar letras trazo a trazo, además de canciones y nanas a través de Dex FM. Está disponible en rojo, amarillo y un nuevo azul, y viene con una nueva base de carga."
+        },
+        {
+          "t": "p",
+          "x": "Al igual que el Freckle Smartphone, la Dex Pro depende del procesamiento AI para sus funciones principales, por lo que necesita conexión a internet mediante Wi-Fi, anclaje de red o un plan móvil internacional opcional."
+        }
+      ]
+    },
+    "gadgets/amazon-rivr-delivery-robots": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Amazon ya usa drones para entregar paquetes en los jardines de los clientes, pero ahora prueba sobre el terreno un robot de cuatro patas que lleva los paquetes desde un vehículo estacionado junto a la acera hasta los escalones de entrada de una casa. Los robots están diseñados para trabajar junto a los repartidores de Amazon con el objetivo de darles más tiempo para otras tareas, como permanecer en el vehículo y organizar los paquetes de las próximas paradas."
+        },
+        {
+          "t": "p",
+          "x": "Tras adquirir a principios de este año una “empresa de AI física y robótica” llamada RIVR, Amazon comenzó pruebas de entrega a pequeña escala en sus instalaciones, pero ahora se extiende a entornos reales como parte de estas nuevas pruebas de campo en Austin, Texas. A principios de este año, Boston Dynamics anunció que realizaba pruebas similares con repartidores usando una versión de su cuadrúpedo robótico Spot mejorada con un accesorio de cinta transportadora en el lomo. El robot de Amazon tiene un diseño cuadrúpedo similar que le permite sortear aceras, escaleras y otros obstáculos, incluidas superficies resbaladizas por el mal tiempo, pero usa ruedas en lugar de pies, lo que podría agilizar sus cortos trayectos de entrega."
+        },
+        {
+          "t": "p",
+          "x": "En estas pruebas iniciales con clientes reales, los robots están supervisados por Amazon Safety Ambassadors, que vigilarán su eficacia y se asegurarán de que funcionan correctamente. No obstante, Amazon afirma que los clientes que “prefieran no recibir entregas con robots durante estas pruebas pueden darse de baja contactando con nuestro equipo de atención al cliente”."
+        }
+      ]
+    },
+    "gadgets/homeview-voice-ai-apps": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Claude, ChatGPT y otras apps de IA llegarán a HomeView con el lanzamiento del software 27.3, según información compartida por el experto en código pdfu y confirmada por MacRumors."
+        },
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+          "cap": "Gama de Apple HomeView"
+        },
+        {
+          "t": "p",
+          "x": "La versión candidata de iOS 27.3 activa un indicador de función que habilita apps conversacionales por voz en HomeView."
+        },
+        {
+          "t": "p",
+          "x": "HomeView de Apple funciona de forma muy parecida a CarPlay y permite a los usuarios acceder a determinadas apps de su iPhone. HomeView ya admite apps de audio y video optimizadas originalmente para CarPlay, y pronto funcionará con las apps de IA que han añadido compatibilidad con CarPlay."
+        },
+        {
+          "t": "p",
+          "x": "Apple añadió la integración de CarPlay para chatbots de terceros en iOS 26.4, y la mayoría de los grandes chatbots ya la admiten. Claude, ChatGPT, Gemini, Grok, Perplexity y Copilot pueden usarse en el coche."
+        },
+        {
+          "t": "p",
+          "x": "Esas mismas apps estarán disponibles en HomeView. Para hablar con ChatGPT o Claude en CarPlay hay que abrir la app correspondiente, y es probable que HomeView funcione igual. CarPlay no admite palabras de activación, así que, aunque Apple añade la opción de usar apps de IA en HomeView, no se trata de un sustituto de Siri."
+        },
+        {
+          "t": "p",
+          "x": "Las apps de IA en HomeView requerirán un iPhone con iOS 27.3 y un HomeView con el software 27.3. Se espera que las actualizaciones del software 27.3 lleguen ya la próxima semana."
+        }
+      ]
     }
   }
 }

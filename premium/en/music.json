@@ -14043,6 +14043,134 @@
           "x": "“The second edition of our international survey on AI music has once again shown that an overwhelming majority of people across the world want to know if they are listening to AI, and we will continue our commitment to transparency. This is why we are including an AI-label in the My Deezer Year experience for the first time in 2026.”"
         }
       ]
+    },
+    "music/elevenlabs-audio-effects-creative": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+        },
+        {
+          "t": "p",
+          "x": "A voice is only as believable as the world around it. Until now, getting that realism meant generating clean speech, then taking it into a separate audio editor to add reverb, EQ, background noise and stereo placement one clip at a time."
+        },
+        {
+          "t": "p",
+          "x": "Audio Effects puts that whole step inside ElevenCreative. Choose where the voice is, what it's coming through and what's happening around it, then generate. You don't need a DAW, plugins or any mixing knowledge."
+        },
+        {
+          "t": "p",
+          "x": "Five controls: Filter (phone call, walkie-talkie, old radio, PA system, laptop mic), Noise (keyboard clatter, café chatter, crowds, traffic, rain), Space (closet to cathedral), Distance and Panning (API). You can layer them in a single generation."
+        },
+        {
+          "t": "p",
+          "x": "It works in Text to Speech, Agents, Flows and the API. In Flows, Audio Effects applies to any audio, including music, sound effects, voiceovers and uploaded clips. Effects run in real time without slowing agent conversations."
+        },
+        {
+          "t": "p",
+          "x": "Audio Effects is available now in ElevenCreative Text to Speech, Agents, Flows and the API."
+        }
+      ]
+    },
+    "music/migu-mgc-music-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+          "cap": "Photo Credit: Franck V."
+        },
+        {
+          "t": "p",
+          "x": "China Mobile’s Migu Music has launched an AI music app called MGC Music, and unlike Suno, the newly minted platform offers “watermark-free downloads.” Migu officially debuted MGC at the 2026 China AI Conference in Chengdu, per Pandaily."
+        },
+        {
+          "t": "p",
+          "x": "“As of September 2026, Migu Music has over 140 million high-value users, more than 67 million monthly active users engaged across various scenarios, and a library of over 40 million licensed songs,” the platform’s website reads."
+        },
+        {
+          "t": "p",
+          "x": "The self-described “one-stop Chinese style music creation platform” deals in AI mastering, voice cloning, audio-to-MIDI conversion, music-video tools, and more – besides instrumental, vocal, and lyric outputs. An authorization agreement requires users to confirm they are “the legitimate rights holder of the uploaded content.”"
+        },
+        {
+          "t": "p",
+          "x": "Watermark-free downloads come with a Standard plan ($1.50/CNY 10 a month, up to 20 tracks with two variations apiece) and an Advanced tier ($3.00/CNY 20, 45 tracks)."
+        }
+      ]
+    },
+    "music/google-recorder-gemini-music": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+          "cap": "Mishaal Rahman / Android Authority"
+        },
+        {
+          "t": "p",
+          "x": "Google Recorder added a song-making tool with the release of the Pixel 10. While access has since expanded to the Pixel 9 and now 11, Gemini has also picked up robust music generation tools of its own, boosted by Lyria 3.5."
+        },
+        {
+          "t": "p",
+          "x": "Opening Recorder after installing version 4.2.20261122.1036639304, users are greeted by a message informing them it’s time to take their music generation over to Gemini, and the option for music creation within Recorder is gone."
+        },
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google helps users start making songs in Gemini with a prompt, or they can hum Gemini a few bars. Recorder won’t lose old songs: a dedicated AI music folder lets users re-listen to existing creations."
+        },
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google’s Recorder support page still lists the feature as active on the Pixel 9 and newer, so this may not be leaving right away for everyone."
+        }
+      ]
+    },
+    "music/timbretrace-singer-misuse": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
+        },
+        {
+          "t": "p",
+          "x": "AI-generated music can imitate the vocal identity of real singers, raising a question beyond DeepFake detection: who is AI singing as? We study this problem as real-synthetic singer verification and identify a substantial identity gap: pretrained speaker-verification models that perform well on real singing can fail severely on synthetic vocals. To study this gap, we develop TIMBRETRACE, which adapts pretrained speaker-verification models using mixed real-synthetic supervision."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+          "cap": "Figure 1: Overview of TimbreTrace."
+        },
+        {
+          "t": "p",
+          "x": "Our analysis shows that pretrained models can retain source-singer characteristics even when converted vocals are perceived as the intended target singer, while post-training shifts representations toward the target singer and improves real-synthetic verification. We evaluate how these gains transfer to Zero-day AI Songs. These results highlight the real-synthetic singer identity gap as a challenge for singer verification and show that real-synthetic supervision can markedly reduce it."
+        }
+      ]
+    },
+    "music/suno-human-authored-label": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+          "cap": "Suno"
+        },
+        {
+          "t": "p",
+          "x": "As music-streaming platforms take a hard stance against AI-generated music, Suno said on Monday it plans to introduce a new label that shows some level of human involvement in a track. The label doesn't indicate that there was no or minimal use of AI in the creation process."
+        },
+        {
+          "t": "p",
+          "x": "CEO Mikey Shulman said Suno agrees with YouTube's recent decision to demonetize fully AI-generated tracks, and that songs created using a single prompt should be labeled as such: \"Artists should be able to decide if and how much they want to reveal about their creative processes.\" Any track created using multiple prompts would be considered to have some element of human involvement, even if the music itself was generated entirely by AI. Suno said more than 80% of tracks on the platform are made using custom mode."
+        },
+        {
+          "t": "p",
+          "x": "Suno is also planning a feature called \"Linear Notes,\" reader-only links users can share with platforms, labels or collaborators, though there is no guarantee platforms will accept them or the label as evidence. Bandcamp and iHeartRadio have banned AI music, and Tidal said it would remove AI music, adding that 94% of these tracks came from Suno."
+        }
+      ]
     }
   }
 }

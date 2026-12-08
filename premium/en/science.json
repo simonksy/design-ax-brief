@@ -14215,6 +14215,120 @@
           "x": "\"It's a hint of QCD instantons, but we are still careful with the interpretation,\" Schott said. Ordinary collisions can produce very similar sprays; more data and better models will test what caused the excess."
         }
       ]
+    },
+    "science/coevfold-warwick-alphafold-check": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+          "cap": "A coevolution coupling prediction run by the CoEVFold suite on the triosephosphate dimer (1TRE), used in benchmarking. Credit: Chris Graham/University of Warwick"
+        },
+        {
+          "t": "p",
+          "x": "AI systems such as AlphaFold can now predict protein shapes from a protein's sequence, but the models don't show their work, making it hard to judge how far to trust a prediction. A new toolkit from the University of Warwick, CoEVFold, published in PLOS Computational Biology, compares a protein across thousands of related species: regions that change together over evolutionary time are likely to be in contact, and the tools turn that signal into maps and 3D images. The tools run for free in a web browser."
+        },
+        {
+          "t": "p",
+          "x": "\"AI tools like AlphaFold have changed biology, but they hand you an answer without showing you the evidence behind it,\" said lead author Dr. Chris Graham, a research fellow at Warwick."
+        },
+        {
+          "t": "p",
+          "x": "Tested on proteins from bacteria, yeast and viruses, the tools were applied to a ring-shaped channel that Bacillus subtilis needs to form tough spores. The public AlphaFold 3 could not model the channel in full and its confidence score favored a smaller assembly; combining coevolution evidence with predicted structures pointed to a ring of 30 identical units, matching the experimentally determined structure."
+        },
+        {
+          "t": "p",
+          "x": "The authors stress that coevolution is supporting evidence rather than proof of a direct contact, and recommend using the tools alongside AI predictions and lab data. Data is available on GitHub."
+        }
+      ]
+    },
+    "science/cucrzr-ml-copper-alloy-wire": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The long-standing trade-off between mechanical strength and electrical conductivity in metals arises because defects that impede dislocation motion also scatter electrons. This challenge is acute in precipitation-strengthened Cu alloys, where composition and processing are strongly coupled. Here we report a dual-driven closed loop paradigm that integrates machine-learning guided composition screening with mechanism driven microstructure to overcome this constraint."
+        },
+        {
+          "t": "p",
+          "x": "Multi-objective optimization identifies a high-performance Cr-Zr composition window, which is experimentally translated into a microstructure featuring axially elongated fine grains, strong radial <111> texture, and dispersed Cr-rich nanoprecipitates. The resulting wire exhibits an ultimate tensile strength of 565.2 MPa alongside an electrical conductivity of 85.5 %IACS, surpassing the reported performance envelope for Cu-Cr-Zr alloys."
+        },
+        {
+          "t": "p",
+          "x": "This performance arises from directional grain-boundary control, which balances strengthening and electron transport, together with Cr precipitation that provides Orowan strengthening while reducing solute scattering. The framework offers a transferable strategy for precipitation-strengthened conductive alloys."
+        }
+      ]
+    },
+    "science/lunar-crater-age-symbolic-regression": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
+          "cap": "This view of the Aristarchus crater from the Lunar Reconnaissance Orbiter (LRO) shows clearly terraced walls and central peaks. Credit: NASA/GSFC/ASU"
+        },
+        {
+          "t": "p",
+          "x": "In a recent study led by researchers from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS), a team analyzed 140 lunar impact craters around the Chang'e-6 mission's landing site. The result is a mathematical model that uses morphometric parameters to rapidly estimate the degradation and age of lunar impact craters, reported in the journal Icarus."
+        },
+        {
+          "t": "p",
+          "x": "Micrometeoroids add between 11 and 1,100 tons of dust to the lunar surface every day, gradually making craters shallower. Traditionally, scientists measured degradation based on topographic diffusion, which required repeated simulations and comparisons of crater profiles."
+        },
+        {
+          "t": "img",
+          "src": "https://www.universetoday.com/article_images/13638.jpg",
+          "cap": "This image from NASA's Lunar Reconnaissance Orbiter shows China's Chang'e 6 lander in the Apollo basin on the far side of the Moon on June 7, 2024. Credit: NASA/Goddard/Arizona State University"
+        },
+        {
+          "t": "p",
+          "x": "The new model combines diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches through known variables to discover underlying formulas, to derive a simple equation connecting current crater diameter and depth-to-diameter ratios to the standardized degradation model (K 1000). Applied to 140 craters larger than 480 m, it gave a degradation state of 14,830 ± 645 m²; combined with the 2.83-billion-year age of Chang'e-6 samples, a degradation rate of 5.24 ± 0.22 m² per million years. The fast, plug-and-play formula lets scientists rapidly map and date thousands of craters (0.4–5.0 km in diameter)."
+        }
+      ]
+    },
+    "science/visnet-pima-biomolecular-forcefield": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Artificial intelligence (AI)-based molecular dynamics simulation efficiently brings ab initio calculations to biomolecules, with machine learning force fields (MLFFs) at its core for predicting molecular energies and forces. Most existing MLFFs assume localized interatomic interactions, limiting their ability to accurately model non-local interactions, which are crucial in biomolecular dynamics."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+          "cap": "Fig. 1: The overall pipeline of ViSNet-PIMA and its incorporation into AI2BMD."
+        },
+        {
+          "t": "p",
+          "x": "Here we introduce ViSNet-PIMA, which learns non-local interactions through a physics-informed multipole aggregator (PIMA) that uses learnable charge- and dipole-like representations to capture long-range electrostatic effects while accurately encoding molecular geometry. ViSNet-PIMA outperforms state-of-the-art MLFF baselines for energy and force predictions across biomolecules and conformations on MD22 and AIMD-Chig. Adding PIMA to other MLFFs yields performance gains of up to 59.5%."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+          "cap": "Fig. 2: Evaluations of ViSNet-PIMA on AIMD-Chig dataset."
+        },
+        {
+          "t": "p",
+          "x": "The proposed AI2BMD-PIMA replaces molecular mechanics-based non-local calculations among protein fragments with ViSNet-PIMA and thus reduces the energy and force errors by more than 50% across diverse protein conformations, including folding and unfolding trajectories."
+        }
+      ]
+    },
+    "science/nims-hamr-active-learning": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Researchers at Japan's National Institute for Materials Science (NIMS) and Tohoku University present a human-in-the-loop framework that pairs automated data analysis with active-learning-guided optimization for FePt-BN-C granular media, a candidate material for heat-assisted magnetic recording (HAMR)."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+          "cap": "Schematic illustration of the closed-loop optimization framework implemented in the Research Data Express (RDE) system."
+        },
+        {
+          "t": "p",
+          "x": "Within the open-access Research Data Express (RDE) platform, raw TEM images, magnetization curves and XRD patterns are analyzed automatically, and the extracted descriptors feed the open-source NIMO optimizer, which proposes new sputtering conditions. Six parameters, including substrate temperature, deposition rates and N2 flow, gave 480 candidate combinations; none of the 60 initial samples met the targets."
+        },
+        {
+          "t": "p",
+          "x": "In two optimization cycles of seven samples each, the loop identified FePt-BN-C media with ~5 nm grain size and coercivity exceeding 2 T (up to 2.4 T), ranges relevant to areal-density scaling beyond 3 Tbit/in2. Microstructural analysis and micromagnetic simulations tied the higher coercivity to increased magnetic anisotropy."
+        }
+      ]
     }
   }
 }

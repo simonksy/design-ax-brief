@@ -1,7 +1,31 @@
-{"date":"2026-12-08","section":"politics","media":[
-{"id":"california-becker-ai-control-act","type":"image","src":"pipeline/media/california-becker-ai-control-act.jpg"},
-{"id":"japan-ai-adoption-labor-targets","type":"image","src":"pipeline/media/japan-ai-adoption-labor-targets.jpg"},
-{"id":"china-mps-ai-data-inspections","type":"image","src":"pipeline/media/china-mps-ai-data-inspections.jpg"},
-{"id":"korea-public-exam-ai-cheating","type":"image","src":"pipeline/media/korea-public-exam-ai-cheating.jpg"},
-{"id":"uk-aisi-ai-influence-review","type":"image","src":"pipeline/media/uk-aisi-ai-influence-review.png"}
-]}
+{
+  "date": "2026-12-09",
+  "section": "politics",
+  "media": [
+    {
+      "id": "uk-osa-chatbot-consultation",
+      "type": "image",
+      "src": "pipeline/media/uk-osa-chatbot-consultation.png"
+    },
+    {
+      "id": "nyt-spacex-grok-suit",
+      "type": "image",
+      "src": "pipeline/media/nyt-spacex-grok-suit.jpg"
+    },
+    {
+      "id": "megaspeed-indictment-shao",
+      "type": "image",
+      "src": "pipeline/media/megaspeed-indictment-shao.jpg"
+    },
+    {
+      "id": "eu-quality-jobs-brain-data",
+      "type": "image",
+      "src": "pipeline/media/eu-quality-jobs-brain-data.jpg"
+    },
+    {
+      "id": "csat-ai-ban-judiciary",
+      "type": "image",
+      "src": "pipeline/media/csat-ai-ban-judiciary.jpg"
+    }
+  ]
+}

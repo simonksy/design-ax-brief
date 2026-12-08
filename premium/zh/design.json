@@ -15209,6 +15209,151 @@
           "x": "X和SpaceXAI的设计负责人Benji Taylor只用一句话回复了发布帖：\"on our benchmark\" please be serious."
         }
       ]
+    },
+    "design/canva-cora-agent-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+          "cap": "Cora 可参考 Canva 各处的模板来生成设计。"
+        },
+        {
+          "t": "p",
+          "x": "Canva 表示，正以一款更深入理解其格式与工具的新 AI 智能体升级平台。这款名为 Cora 的 AI 智能体借助 Canva 的创意套件生成演示文稿、文档、表格、网站、社交媒体帖子、视频等，用户可通过提示词或在 Canva 编辑器中调整结果。"
+        },
+        {
+          "t": "p",
+          "x": "Cora 取代了 Canva 的 AI 助手。该助手于四月作为大型 AI 2.0 更新的一部分推出，不久便因成本和服务器负载方面的顾虑而暂停。Cora 是能在整个平台运行的单一智能体，而非使用效率较低的子智能体，对 Canva 而言运营成本要低 90% 以上。"
+        },
+        {
+          "t": "p",
+          "x": "“它[Cora]知道你的品牌是什么，设计中的图像是什么样，模板是什么，动画、音频、视频、图形和字体是什么样子，并能直接自行操控所有这些。”联合创始人兼首席产品官 Cameron Adams 说。"
+        },
+        {
+          "t": "p",
+          "x": "Cora 会在你输入时推荐相关模板，Canva 表示每次 Cora 使用创作者的模板都会向其付费。它能执行多步骤指令、在后台工作，并用可编辑的独立元素搭建设计。Cora 正面向美国（US）、加拿大、英国（UK）、澳大利亚和新西兰的免费及付费用户陆续推出。"
+        }
+      ]
+    },
+    "design/smashing-ds-docs-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+        },
+        {
+          "t": "p",
+          "x": "当 AI 智能体阅读你的设计系统文档时会发生什么？在 zeroheight 的 State of AI in Design Systems 报告中，123 名从业者里有 82% 表示团队在使用 AI，48% 已在运行 MCP 服务器，但只有 17% 认为自己的文档“非常 AI-ready”。Luke Murphy 打造了免费工具 DS ARC，让 AI 智能体读取文档，并提出开发者会问的问题。"
+        },
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+          "cap": "DS ARC"
+        },
+        {
+          "t": "p",
+          "x": "在对数百个设计系统进行约 1,000 次运行后，一再让智能体出错的是文字，而不是底层管道。最常见的问题是缺漏，尤其是 props：在试点运行中，四个系统里有三个完全答不出 props 相关问题。重复提问时，文字回答之间只有 28 至 61% 的词语相同，而“keyboard accessible”从未说明哪个键做什么。"
+        },
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+          "cap": "zeroheight 的演示设计系统 Baseline 中以文本形式呈现的 Props。"
+        },
+        {
+          "t": "p",
+          "x": "借鉴 Design System Documentation Spec（DSDS）的修正办法：把 API 作为数据放到页面上，说明规则的强度（must、must-not、should、should-not），写明哪些不允许，并写出按键名称。能生成的就生成；当设计与代码不一致时，智能体应标记偏差并停下。"
+        }
+      ]
+    },
+    "design/nurb-ios-printable-parts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+        },
+        {
+          "t": "p",
+          "x": "nurb 发布了免费 iPhone 和 iPad 应用的 1.2.0 版本，用户可通过打字、语音输入或发送照片，向 AI 智能体索取可 3D 打印的零件，再以 3D 形式查看结果。该应用是 Mac 上 nurb 桌面应用的配套应用；桌面版会把用户已付费的 AI 智能体——Claude Code、Codex、Gemini、Cursor 或 Grok——连接到一个 CAD 环境，由它按打印限制逐一检查每个模型。"
+        },
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+          "cap": "nurb 的桌面显示。图片来源：nurb。"
+        },
+        {
+          "t": "p",
+          "x": "每个部件都写成一个简短的 Python 函数，其默认值成为可调参数。几何体通过 build123d 以 B-rep 实体形式存储在 Open CASCADE Technology（OCCT）内核上。估算值会一直带有标记，直到有人用卡尺确认。"
+        },
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+          "cap": "nurb 在 Iphone 上的显示。图片来源：nurb。"
+        },
+        {
+          "t": "p",
+          "x": "十五条规则会对实体模型进行检查，包括超过 45 度的悬垂、最小壁厚、翘曲风险以及是否适合成型体积。nurb 使用本地的 Bambu Studio、OrcaSlicer 或 PrusaSlicer 来估算打印时间和耗材用量，并内置 27 个打印机配置文件。"
+        }
+      ]
+    },
+    "design/uxcollective-designers-ai-evals": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+        },
+        {
+          "t": "p",
+          "x": "团队在决定如何评估一款 AI 产品时，就是在定义何为“好”：AI 能否正确完成用户的任务，能否给出准确且相关的回答，行为是否安全，能否处理边缘情况，能否提供一致的体验。设计师理应参与这些决策，却往往在评估标准确定之后才被拉进来，甚至完全不参与。"
+        },
+        {
+          "t": "p",
+          "x": "一个 AI 系统可能通过所有技术评测，却仍让用户失望。Figma 在 Make 的评测中纳入了设计师和产品经理，收集了约 1,000 个样例，并用两个 1 到 4 分的量表为每个结果打分。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+        },
+        {
+          "t": "p",
+          "x": "设计师可以在三个环节发挥作用：撰写标准（系统缺少信息时，说明缺了什么而不是猜测），审查测试集以避免“golden path illusion”，并用 Jakob Nielsen 1994 年的严重程度量表为失败排序。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+        },
+        {
+          "t": "p",
+          "x": "“如果你是做 AI 产品的设计师，别把评测交给技术团队。”——SAP Chief Design Officer Arin Bhowmick。"
+        }
+      ]
+    },
+    "design/runway-gpj-event-previs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
+        },
+        {
+          "t": "p",
+          "x": "George P. Johnson（GPJ）是Project Worldwide旗下的体验营销公司，依托超过33个办公室，大约每两小时就在全球某地推出一场新活动。借助Runway，该公司正在探索加快可视化的方法，帮助客户在活动搭建之前就能先行体验。"
+        },
+        {
+          "t": "p",
+          "x": "EMEA及印度区SVP兼创意负责人Jorge Narváez-Arango带领分布在六个时区的100多名创意人员。他的团队正在测试一种混合流程：设计师先在成熟的3D工具中确定空间的结构、尺度和比例，再用这些模型引导AI-generated图像，探索灯光、氛围、材质和人的活动。Runway再把这些探索转成概念片。"
+        },
+        {
+          "t": "p",
+          "x": "他反复使用Workflows，它把文本串成提示词、提示词变成图像、图像再变成视频；团队也在测试Runway Agent。“AI不会取代创意指导，它让创意指导变得更加重要。”"
+        },
+        {
+          "t": "video",
+          "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
+        },
+        {
+          "t": "p",
+          "x": "使用Runway后，概念迭代速度提高25–30%。节省下来的时间被重新投入到更多方案变体、每个项目更多影片以及每个团队更多项目中。"
+        }
+      ]
     }
   }
 }

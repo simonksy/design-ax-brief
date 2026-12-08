@@ -1,34 +1,7 @@
-{
-  "date": "2026-12-08",
-  "section": "design",
-  "media": [
-    {
-      "id": "runway-gpj-event-previs",
-      "type": "video",
-      "src": "pipeline/media/runway-gpj-event-previs.mp4",
-      "poster": "pipeline/media/runway-gpj-event-previs.jpg"
-    },
-    {
-      "id": "minimax-m4-3d-agent",
-      "type": "video",
-      "src": "pipeline/media/minimax-m4-3d-agent.mp4",
-      "poster": "pipeline/media/minimax-m4-3d-agent.jpg"
-    },
-    {
-      "id": "figurement-figaro-winter",
-      "type": "image",
-      "src": "pipeline/media/figurement-figaro-winter.jpg"
-    },
-    {
-      "id": "woowahan-design-system-ai",
-      "type": "image",
-      "src": "pipeline/media/woowahan-design-system-ai.jpg"
-    },
-    {
-      "id": "aqueduct-material-mcp",
-      "type": "video",
-      "src": "pipeline/media/aqueduct-material-mcp.mp4",
-      "poster": "pipeline/media/aqueduct-material-mcp.jpg"
-    }
-  ]
-}
+{"date":"2026-12-09","section":"design","media":[
+{"id":"nanobanana3-image-control","type":"video","src":"pipeline/media/nanobanana3-image-control.mp4","poster":"pipeline/media/nanobanana3-image-control.jpg"},
+{"id":"canva-cora-agent-launch","type":"image","src":"pipeline/media/canva-cora-agent-launch.png"},
+{"id":"smashing-ds-docs-agents","type":"image","src":"pipeline/media/smashing-ds-docs-agents.jpg"},
+{"id":"nurb-ios-printable-parts","type":"image","src":"pipeline/media/nurb-ios-printable-parts.jpg"},
+{"id":"uxcollective-designers-ai-evals","type":"image","src":"pipeline/media/uxcollective-designers-ai-evals.png"}
+]}

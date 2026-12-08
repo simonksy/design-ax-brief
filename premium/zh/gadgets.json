@@ -14844,6 +14844,83 @@
           "x": "接口包括两个HDMI 2.1、一个DisplayPort 1.4和支持90W 供电的USB-C，另有内置KVM 切换器和两个5W 扬声器。"
         }
       ]
+    },
+    "gadgets/dex-pro-language-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Dex是一款小型AI-powered相机，可让孩子通过拍摄物体学习新语言，如今推出售价$279的Dex Pro。这一小幅升级版本重量减轻百分之十二，并配备可降低最多90%背景噪音的新麦克风。"
+        },
+        {
+          "t": "p",
+          "x": "新软件功能也将推送给现有Dex用户，包括向父母和朋友发送语音消息，以及用照片启动包括故事在内的活动，看护者可在Dex Parents应用中管理。Dex的软件支持16种语言和30多种方言。"
+        },
+        {
+          "t": "p",
+          "x": "公司正努力让AI相机更像孩子的信息伙伴：Dex能根据书页照片朗读故事、协助绘画、逐笔教写字母，还能通过Dex FM播放歌曲和摇篮曲。它有红色、黄色和新增的蓝色，并附带新的充电座。"
+        },
+        {
+          "t": "p",
+          "x": "与Freckle Smartphone一样，Dex Pro的核心功能依赖AI处理，因此需要通过Wi-Fi、网络共享或可选的国际移动套餐连接互联网。"
+        }
+      ]
+    },
+    "gadgets/amazon-rivr-delivery-robots": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Amazon已在用无人机把包裹送到顾客院子里，如今又在实地测试一款四足机器人，把包裹从停在路边的车辆送到住宅门前台阶。这些机器人旨在与Amazon送货司机协同工作，让司机有更多时间处理其他任务，例如留在车内为接下来的站点整理包裹。"
+        },
+        {
+          "t": "p",
+          "x": "Amazon今年早些时候收购了名为RIVR的“物理AI与机器人公司”，随后在自家设施内开展小规模配送测试，如今借助在Austin, Texas的新一轮实地测试扩展到真实环境。今年早些时候，Boston Dynamics也宣布正与送货司机开展类似测试，使用的是背部加装传送带配件的四足机器人Spot升级版。Amazon的机器人同样采用四足设计，能通过人行道、楼梯以及恶劣天气造成的湿滑路面等障碍，但它用轮子代替脚，或有助于加快短途配送。"
+        },
+        {
+          "t": "p",
+          "x": "在这些面向真实顾客的初期测试中，机器人由Amazon Safety Ambassadors监督，他们将评估其效能并确保机器人正常运行。不过Amazon表示，“在测试期间不希望接收涉及机器人的配送的顾客，可联系我们的客服团队选择退出。”"
+        }
+      ]
+    },
+    "gadgets/homeview-voice-ai-apps": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "据代码专家pdfu分享、并经MacRumors证实的信息，随着27.3软件推出，Claude、ChatGPT等AI应用将登陆HomeView。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+          "cap": "Apple HomeView产品线"
+        },
+        {
+          "t": "p",
+          "x": "iOS 27.3候选版开启了一项功能开关，可在HomeView上启用基于语音的对话式应用。"
+        },
+        {
+          "t": "p",
+          "x": "Apple的HomeView与CarPlay的运作方式十分相似，让用户可以使用iPhone上的部分应用。HomeView已支持最初为CarPlay优化的音频和视频应用，很快也将支持已加入CarPlay支持的AI应用。"
+        },
+        {
+          "t": "p",
+          "x": "Apple在iOS 26.4中为第三方聊天机器人加入了CarPlay集成，目前大多数主流聊天机器人都已支持。Claude、ChatGPT、Gemini、Grok、Perplexity和Copilot都可以在车内使用。"
+        },
+        {
+          "t": "p",
+          "x": "这些应用同样将登陆HomeView。在CarPlay中与ChatGPT或Claude对话需要打开相应应用，HomeView很可能也采用同样方式。CarPlay不支持唤醒词，因此虽然Apple正在为HomeView加入使用AI应用的选项，但这并不能取代Siri。"
+        },
+        {
+          "t": "p",
+          "x": "要在HomeView上使用AI应用，需要运行iOS 27.3的iPhone以及搭载27.3软件的HomeView。预计27.3软件更新最快将于下周推出。"
+        }
+      ]
     }
   }
 }

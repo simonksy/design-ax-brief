@@ -14976,6 +14976,139 @@
           "x": "At around 0:00 on December 6, the player apologized, saying it had been unfair and rude to keep playing matches while hiding the use of AI. The player announced an end to the ranked match challenge and said public distribution of the AI and models would be withheld. The operations office is checking the facts about gameplay using AI and will discuss a response based on the confirmed facts."
         }
       ]
+    },
+    "games/bafta-games-ai-eligibility": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.videogameschronicle.com/files/2020/03/BAFTA-games-2020-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "BAFTA won’t consider games ineligible for awards if they use generative AI in development, it has told VGC. In a forthcoming interview, BAFTA Games committee chair Charu Desodt shared BAFTA’s stance on the hotly debated issue."
+        },
+        {
+          "t": "p",
+          "x": "“Yes, BAFTA does have a stance on AI,” Desodt told VGC. “AI is very difficult because it encompasses a whole range of technologies. But BAFTA’s criteria is excellence, and it’s really speaking to human contribution in originating, shaping, and creating work.”"
+        },
+        {
+          "t": "p",
+          "x": "Asked whether BAFTA would impose a blanket ban on a game that disclosed the use of generative AI, Desodt said: “The emphasis really is on the human contribution in achieving the origination, realisation and shaping of the final outcome.” “BAFTA is the arbiter of the category eligibility, and they can ask for more information if needed.”"
+        },
+        {
+          "t": "p",
+          "x": "Last month, Independent Games Festival jury members said they were “declining to vote for any game that uses generative AI in any capacity” after Big Walk developer House House said it used LLMs sparingly. On Tuesday, players discovered an anti-AI message hidden in Ubisoft’s Rayman Legends Retold; in November Ubisoft opened Motherbrain, a studio dedicated to using generative AI in game development."
+        }
+      ]
+    },
+    "games/rayman-retold-ai-protest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt41902b81da0887d4/6b183bb7b4fd7e1f542a7bdb/raymanlegendsretold.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "Image via Ubisoft"
+        },
+        {
+          "t": "p",
+          "x": "A short speech containing an anti-AI message has been found in Ubisoft's latest Rayman title, Rayman Legends: Retold. Despite being exceptionally well-hidden and only accessible by an in-game code, the message was discovered online, and seems to criticize publisher Ubisoft for its continued investment in and enthusiasm for using AI in game development."
+        },
+        {
+          "t": "p",
+          "x": "User Got4n posted a video on X of the code in action, with the speech read aloud by the game's on-screen text narration accessibility setting: \"Debug string. For development purposes only, but now that you are hearing me...what do you think developers are, just numbers? Pawns on your chess board you can get rid of just to increase your gain? Devs are people and, without devs, there are no games. Train all your AIs you want, but you will never reach the same level of love, soul, and passion in your game. So, please, next time you want to kill remote working, think about it. Well, we'll no longer be with you, because we're already leaving you, alone. And so, farewell and thanks for all the Sheentaro.\""
+        },
+        {
+          "t": "p",
+          "x": "The code is currently only known on PlayStation 5 and PC; the same button code does not work on Xbox and Switch 2. Ubisoft recently spun out a new division, Motherbrain, to focus on AI game development."
+        }
+      ]
+    },
+    "games/ctw-g123-ai-tools": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/991/G999101/20261208053/SS/001.jpg"
+        },
+        {
+          "t": "p",
+          "x": "CTW, which operates the Web game platform “G123.jp”, announced on December 8, 2026, as part of “The State of G123 2026”, that it will open the platform to game developers around the world and, for the first time, provide AI tools it developed in-house to outside companies."
+        },
+        {
+          "t": "p",
+          "x": "“G123.AI” is a suite of AI business services that CTW developed and has run in its own operations. It offers 4 services: G123 CS (AI customer support; according to internal data, it resolves 93–96% of inquiries without human handling), G123 P (AI HR, recruiting and payroll), G123 A (AI task and time management) and G123 T (AI translation and localization that can publish in up to 31 languages simultaneously)."
+        },
+        {
+          "t": "video",
+          "yt": "6cIAV7MjGAY"
+        },
+        {
+          "t": "p",
+          "x": "Through the “G123 Developer Center”, outside studios can also distribute HTML5 titles directly on the platform, which has more than 350 million cumulative players. AI-assisted onboarding that automates code analysis, SDK integration, integration testing and more aims to cut setup work that usually takes weeks down to a few hours."
+        },
+        {
+          "t": "p",
+          "x": "CTW also introduced “GG Helper”, an opt-in AI assistant that performs routine in-game tasks on players' behalf. Pricing for G123.AI and how to start using it will be announced soon."
+        }
+      ]
+    },
+    "games/lepoly-sketchfab-founders": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/content/8e/images/6b17f7052371d/widen_920x0.jpg"
+        },
+        {
+          "t": "p",
+          "x": "We spoke with Alban Denoyel and Cédric Pinson about lepoly, a new platform featuring AI-powered visual search, automated scene setup, batch uploads, and 3D model version comparison."
+        },
+        {
+          "t": "p",
+          "x": "Cédric Pinson started building lepoly on his own right after leaving Epic Games, which had acquired Sketchfab; development started in February 2026 and took about 10 months. “Sketchfab is focused on publishing,” he says. “lepoly is about managing 3D assets in general.”"
+        },
+        {
+          "t": "video",
+          "yt": "5nI43lZY2ls"
+        },
+        {
+          "t": "p",
+          "x": "Features include versioning with an overlaid visual diff, AI search by appearance (search for \"red car\" and get every red car in your library, however the files were named), granular permissions, batch uploads of 1,000 assets with scene presets, automated scene setup, files up to 2 GB, WebGPU support and path tracing."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/content/20/images/6b17b9ee1eb79/widen_920x0.png"
+        },
+        {
+          "t": "p",
+          "x": "“AI lets us move much faster, with its pros and cons,” Pinson says. Next up: an API and an MCP server to drive the platform from scripts and AI, annotations and review tools, and Gaussian splat support."
+        }
+      ]
+    },
+    "games/epic-sweeney-allin-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
+        },
+        {
+          "t": "p",
+          "x": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend."
+        },
+        {
+          "t": "p",
+          "x": "As Fortnite Infinite launched, players shared concerns about how AI may have been used to create character designs, the new Barrier Bay map, and more. How AI may have been used in Fortnite's past or present is unclear."
+        },
+        {
+          "t": "p",
+          "x": "Replying to fan account @FNBRunderground on X, Sweeney refuted rumors of Epic second-guessing AI: \"Epic is all in on AI, as we’ve said many times in recent months. Anything we can make better and faster with AI, we’ll do it.\""
+        },
+        {
+          "t": "p",
+          "x": "@FNBRunderground replied: \"I think you'd be hard-pressed to find anyone who thinks skins like these are better than anything your company designed without AI tools!\""
+        },
+        {
+          "t": "p",
+          "x": "The backlash comes straight off Fortnite's biggest weekend ever: more than 19 million players gathered for its Out of Time event, its biggest concurrent user peak. Sweeney said in October that Valve and Steam's AI content disclosure is a \"political act.\""
+        }
+      ]
     }
   }
 }

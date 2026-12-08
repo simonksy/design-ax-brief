@@ -1,160 +1,178 @@
 {
- "section": "design",
- "now_iso": "2026-12-07T22:01:42Z",
- "window_hours": 72,
- "items": [
-  {
-   "title": "'디자인 평가 1위' 게슈탈트 공개…여러 코딩 AI에 구현 맡겨",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218156",
-   "source": "AI타임스",
-   "category": "figma",
-   "published_iso": "2026-12-06T16:05:00+09:00",
-   "excerpt": "웹·앱 디자인 평가 1위에 올랐던 AI '게슈탈트(Gestalt)'의 작동 방식이 공개됐다. 게슈탈트가 디자인 방향을 구상하고 여러 코딩 AI에 실제 구현을 맡기는 구조다.",
-   "og_image": "https://cdn.aitimes.com/news/photo/202612/218156_222622_245.png"
-  },
-  {
-   "title": "우아한형제들, AI로 디자인·개발 간극 좁힌다",
-   "url": "https://www.etnews.com/20261207000319",
-   "source": "전자신문",
-   "category": "tokens",
-   "published_iso": "2026-12-07T14:15:00+09:00",
-   "excerpt": "배달의민족 운영사 우아한형제들이 자사 디자인 시스템을 AI와 연결해 디자인·개발 협업 방식을 발전시켜 온 경험을 공개했다. AI가 기업 고유의 디자인 원칙과 맥락을 이해하도록 만드는 것이 핵심이라는 설명이다.",
-   "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fce4eec15ffc49dfa430631d692aed9b_P1.jpg"
-  },
-  {
-   "title": "Inside How GPJ Previsualizes Global Events with Runway",
-   "url": "https://runway.com/news/customers/gpj",
-   "source": "Runway",
-   "category": "workflow",
-   "published_iso": "2026-12-07T15:52:50Z",
-   "excerpt": "Experiential agency George P. Johnson's creative teams use Runway to previsualize client work, blocking out event spaces and generating renders, lighting and motion before build.",
-   "og_image": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
-  },
-  {
-   "title": "Alibaba's HappyWan Arrives on Fal With 45-Second AI Video Generation",
-   "url": "https://www.unite.ai/alibabas-happywan-arrives-on-fal-with-45-second-ai-video-generation/",
-   "source": "Unite.AI",
-   "category": "render",
-   "published_iso": "2026-12-07T15:11:03-05:00",
-   "excerpt": "fal launched Alibaba's HappyWan video model on December 7, offering up to 45 seconds of video in a single pass with dialogue, music and sound, plus multi-reference controls. (Off-list: no on-list render outlet had the launch yet.)",
-   "og_image": "https://www.unite.ai/wp-content/uploads/2026/12/alibaba-happywan-arrives-fal-45-second-ai-video-generation.jpg"
-  },
-  {
-   "title": "Pomelli can now turn your photos and video clips into short promo videos",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
-   "source": "Google",
-   "category": "render",
-   "published_iso": "2026-12-07T18:00:00Z",
-   "excerpt": "Google Labs' Pomelli now turns photos and phone clips into promo videos, highlight reels and motion images for small-business branding.",
-   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Static_Blog_Team_Post.max-1440x810.jpg"
-  },
-  {
-   "title": "MiniMax M4 が登場！Blender や UE5 をコードで操作し3Dやゲームを作成",
-   "url": "https://cginterest.com/2026/12/07/minimax-m4/",
-   "source": "CGinterest",
-   "category": "render",
-   "published_iso": "2026-12-07T20:01:11+09:00",
-   "excerpt": "MiniMax released M4, a large language model that drives Blender, CAD, Three.js and Unreal Engine 5 through code to build 3D models, games and video.",
-   "og_image": "https://cginterest.com/wp-content/uploads/2026/12/minimax-m4-eyecatch.webp"
-  },
-  {
-   "title": "NVIDIAの研究者らが重ね着もめり込まない布シミュレーション「NeDO」を公開",
-   "url": "https://cginterest.com/2026/12/07/nedo/",
-   "source": "CGinterest",
-   "category": "render",
-   "published_iso": "2026-12-07T17:59:38+09:00",
-   "excerpt": "Dalian University of Technology and NVIDIA researchers unveiled NeDO, which uses a learned neural network as an iterative solver for penetration-free layered cloth simulation.",
-   "og_image": "https://cginterest.com/wp-content/uploads/2026/12/nedo-eyecatch.webp"
-  },
-  {
-   "title": "ブラウザで動くマテリアル作成ツール「Aqueduct」、UE同期とMCPに対応",
-   "url": "https://cginterest.com/2026/12/05/aqueduct/",
-   "source": "CGinterest",
-   "category": "render",
-   "published_iso": "2026-12-05T10:54:31+09:00",
-   "excerpt": "Aqueduct, a browser-based node tool for procedural PBR materials and animated VFX textures, adds Unreal Engine sync and MCP support so AI agents can build materials.",
-   "og_image": "https://cginterest.com/wp-content/uploads/2026/12/aqueduct-eyecatch-ui-1.webp"
-  },
-  {
-   "title": "[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218139",
-   "source": "AI타임스",
-   "category": "render",
-   "published_iso": "2026-12-05T16:36:15+09:00",
-   "excerpt": "스마트폰으로 촬영한 현실 공간을 편집 가능한 3D 모델로 재현하는 AI, 완성 이미지를 여러 레이어로 분리하는 모델, 전문가용 3D 생성 모델 등 4종을 소개했다.",
-   "og_image": "https://cdn.aitimes.com/news/photo/202612/218139_222599_2559.png"
-  },
-  {
-   "title": "[AI 모델 신작] 이미지·영상 통합 검색 AI, SNS 인기 영상 효과 재현 도구 등 4건",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218162",
-   "source": "AI타임스",
-   "category": "render",
-   "published_iso": "2026-12-06T16:35:00+09:00",
-   "excerpt": "미스트랄의 이미지·영상·텍스트 통합 검색 임베딩 모델 '클립스트랄'과 SNS 인기 영상 효과를 재현하는 도구 등 신규 AI 모델 4건을 정리했다.",
-   "og_image": "https://cdn.aitimes.com/news/photo/202612/218162_222631_4621.jpeg"
-  },
-  {
-   "title": "Figaro AI assistant gets boost in new Figurement release",
-   "url": "https://develop3d.com/visualisation/figaro-ai-assistant-gets-boost-in-new-figurement-release/",
-   "source": "DEVELOP3D",
-   "category": "cad",
-   "published_iso": "2026-12-07T15:01:50+00:00",
-   "excerpt": "Figurement's winter release for product-design visualisation adds live Rhino sync, wood grain tools, real caustics and see-through renders, and expands Figaro, its integrated AI assistant.",
-   "og_image": "https://develop3d.com/wp-content/uploads/2026/12/Figurement-winter-26-update.jpg"
-  },
-  {
-   "title": "제품 사진 한 장으로 유사 디자인 찾는다…디자인진흥원·특허정보원 'AI 검색' 맞손",
-   "url": "https://www.etnews.com/20261207000164",
-   "source": "전자신문",
-   "category": "workflow",
-   "published_iso": "2026-12-07T10:49:47+09:00",
-   "excerpt": "한국디자인진흥원과 한국특허정보원이 제품 사진 한 장으로 비슷한 디자인을 찾아주는 이미지 기반 AI 유사 디자인 검색 서비스를 함께 개발하기로 했다.",
-   "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fde675fc105047e5b8551dc485dfded4_P1.jpeg"
-  },
-  {
-   "title": "Why AI Coding Agents Miss the Last 5% of Figma Designs — and How a 100% Local VISUAL_DIFF.md Prompt Fixes It",
-   "url": "https://dev.to/kintolabs/why-ai-coding-agents-miss-the-last-5-of-figma-designs-and-how-a-100-local-visualdiffmd-prompt-918",
-   "source": "DEV Community",
-   "category": "figma",
-   "published_iso": "2026-12-05T13:25:20Z",
-   "excerpt": "A frontend workflow for closing the gap between Figma designs and AI-agent-built code: a local VISUAL_DIFF.md prompt that makes coding agents compare screenshots against the design and fix the last details.",
-   "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftgmcb20uvmdcf18j7wo3.png"
-  },
-  {
-   "title": "Every Grok Build (Cursor) Update From November 2026, Explained",
-   "url": "https://www.builder.io/blog/cursor-updates",
-   "source": "Builder.io",
-   "category": "figma",
-   "published_iso": "2026-12-07T19:00:00Z",
-   "excerpt": "Builder.io's roundup of Grok Build's (formerly Cursor) November updates: the rename and new plans, the 2.0 CLI, Live Apps, voice chat with agents and multiplayer Projects.",
-   "og_image": "https://cdn.builder.io/api/v1/image/assets/YJIGb4i01jvw0SRdL5Bt/34a3b123904949a3ae65cf06a9d9e17f?width=1200"
-  },
-  {
-   "title": "A forklift to pick a daisy",
-   "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
-   "source": "UX Collective",
-   "category": "workflow",
-   "published_iso": "2026-12-06T16:00:54Z",
-   "excerpt": "UX essay arguing that many AI features are replacing small, fast tools that worked, and that the software worth building gets out of the way. (Essay; body read from RSS content, site Cloudflare-gated.)",
-   "og_image": "https://cdn-images-1.medium.com/max/1024/1*fICWiBW_PkaLdlASXF2vxQ.png"
-  },
-  {
-   "title": "Welcome to the age of AI paranoia",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-   "source": "The Verge",
-   "category": "workflow",
-   "published_iso": "2026-12-07T12:30:00+00:00",
-   "excerpt": "As Hollywood embraces generative AI, audiences are becoming suspicious of what they see on screen — the Shrek 5 dragon became the latest flashpoint. (Cross-section risk: movies.)",
-   "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
-   "title": "Coca-Cola is desperately trying to avoid another AI Christmas ad backlash",
-   "url": "https://www.creativebloq.com/news/looks-like-coca-cola-really-doesnt-want-another-ai-christmas-ad-controversy",
-   "source": "Creative Bloq",
-   "category": "workflow",
-   "published_iso": "2026-12-07T12:09:35Z",
-   "excerpt": "Coca-Cola's 2026 holiday creative sidesteps the generative-AI look that sparked last year's backlash. (Cross-section risk: marketing carded Coca-Cola's AI-ad pivot on 11-20.)",
-   "og_image": "https://cdn.mos.cms.futurecdn.net/Jz2zuC5HBaXS5XBH9ARXzk-1280-80.jpg"
-  }
- ]
+  "section": "design",
+  "now_iso": "2026-12-08T22:01:12Z",
+  "window_hours": 72,
+  "items": [
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Google",
+      "category": "render",
+      "published_iso": "2026-12-08T17:00:00Z",
+      "excerpt": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+    },
+    {
+      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+      "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+      "source": "The Decoder",
+      "category": "render",
+      "published_iso": "2026-12-08T19:18:26+00:00",
+      "excerpt": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Firefly, Figma Weave, ",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/max_examble-2-scaled.jpg"
+    },
+    {
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "source": "WIRED",
+      "category": "render",
+      "published_iso": "2026-12-08T17:00:00.000Z",
+      "excerpt": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "og_image": "https://media.wired.com/photos/6b17e3639a266a7cd6029ef0/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.png"
+    },
+    {
+      "title": "Google's Nano Banana 3 can generate transparent images",
+      "url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
+      "source": "Engadget",
+      "category": "render",
+      "published_iso": "2026-12-08T17:00:00+00:00",
+      "excerpt": "Google's AI-powered image generator now supports layers as well as transparent images.",
+      "og_image": "https://www.engadget.com/img/gallery/googles-nano-banana-3-can-generate-transparent-images/l-intro-1796748849.jpg"
+    },
+    {
+      "title": "Create comics with Gemini Notebook",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+      "source": "Google",
+      "category": "render",
+      "published_iso": "2026-12-08T17:00:00Z",
+      "excerpt": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_comics_2784x1566.max-1440x810.png"
+    },
+    {
+      "title": "Canva's new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "source": "The Verge",
+      "category": "workflow",
+      "published_iso": "2026-12-08T18:00:00+00:00",
+      "excerpt": "Cora is an upgrade over Canva’s AI assistant.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+    },
+    {
+      "title": "Canva unveils 'breakthrough' new AI assistant Cora",
+      "url": "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year",
+      "source": "Creative Bloq",
+      "category": "figma",
+      "published_iso": "2026-12-08T18:00:00Z",
+      "excerpt": "Cora is the company's new \"next-generation creative partner\".",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/YyEJa6FtBQLW4LK9WbpRxS-2560-80.png"
+    },
+    {
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "source": "The Decoder",
+      "category": "workflow",
+      "published_iso": "2026-12-07T20:39:38+00:00",
+      "excerpt": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though.",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title-1200x675.png"
+    },
+    {
+      "title": "카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218222",
+      "source": "AI타임스",
+      "category": "workflow",
+      "published_iso": "2026-12-08T15:01:52+09:00",
+      "excerpt": "오픈AI 공동창립자이자 '바이브 코딩'이라는 용어를 만든 안드레이 카르파시가 AI를 활용해 미국의 인구와 경제, 산업 등의 데이터를 전략 게임 형태의 지도로 구현",
+      "og_image": "https://cdn.aitimes.com/news/photo/202612/218222_222714_503.png"
+    },
+    {
+      "title": "네이버, '서울 월드 모델 2' 공개…AI가 실제 도시 시뮬레이션",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218221",
+      "source": "AI타임스",
+      "category": "vr",
+      "published_iso": "2026-12-08T15:23:24+09:00",
+      "excerpt": "도시 '서울'을 기반으로 한 AI 시뮬레이션 '서울 월드 모델(Seoul World Model)'이 한단계 진화한 모습으로 다시 등장했다. 사용자가 자연어로 상황",
+      "og_image": "https://cdn.aitimes.com/news/photo/202612/218221_222715_923.png"
+    },
+    {
+      "title": "제품 사진 한 장으로 유사 디자인 찾는다…디자인진흥원·특허정보원 'AI 검색' 맞손",
+      "url": "https://www.etnews.com/20261207000164",
+      "source": "전자신문",
+      "category": "workflow",
+      "published_iso": "2026-12-07T10:49:47+09:00",
+      "excerpt": "한국디자인진흥원이 한국특허정보원과 제품 사진 한 장으로 비슷한 디자인을 찾아주는 인공지능(AI) 검색 서비스를 개발한다. 양 기관은 이같은 내용의 디자인 관련 지식재산(IP)·산업 정보 연계와 활용을 위한 업무협약(MOU)을 체결했다. 각각 보유한 디자인·IP 정보를 함께 쓰는 체계를 만들고, AI 등을 접목한 디자인 정보서비스로 산업 경쟁력을 끌어올리겠다는 취지다. 협약의 핵심은 이미지 기반 유사 디자인 검색이다. 한국디자인진흥원의 디자인 산",
+      "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fde675fc105047e5b8551dc485dfded4_P1.jpeg"
+    },
+    {
+      "title": "The human-centered approach designers bring to AI evals",
+      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+      "source": "UX Collective",
+      "category": "figma",
+      "published_iso": "2026-12-08T05:16:32Z",
+      "excerpt": "Designers should help define what 'good' means in AI evals — task completion, accuracy, safety, edge cases and consistent experience — instead of being brought in only after developers and PMs set the criteria.",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+    },
+    {
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "source": "Smashing Magazine",
+      "category": "tokens",
+      "published_iso": "2026-12-08T10:00:00Z",
+      "excerpt": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+      "og_image": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+    },
+    {
+      "title": "Tripo H3.5 AI updates 3D asset fidelity and printability",
+      "url": "https://develop3d.com/ai/tripo-h3-5-ai-updates-3d-asset-fidelity-and-printability/",
+      "source": "DEVELOP3D",
+      "category": "cad",
+      "published_iso": "2026-12-07T15:06:12+00:00",
+      "excerpt": "Tripo AI launches H3.5 a print-ready, true-fidelity, frontier 3D-native foundation model impoving 3D assets fidelity and printability",
+      "og_image": "https://develop3d.com/wp-content/uploads/2026/12/Tripo-AI.png"
+    },
+    {
+      "title": "Tripo AI's Polipop, an AI agent, takes AI 3D generation into functional parts",
+      "url": "https://www.voxelmatters.com/tripo-ais-polipop-an-ai-agent-takes-ai-3d-generation-into-functional-parts/",
+      "source": "VoxelMatters",
+      "category": "cad",
+      "published_iso": "2026-12-07T08:34:00Z",
+      "excerpt": "Tripo AI's beta agent Polipop combines its H3.5 generative 3D model with language-model CAD skills to turn an idea into a printable part with modeled dimensions; physics simulation is next, with engineering-part prototypes expected in 6-12 months.",
+      "og_image": null
+    },
+    {
+      "title": "Vizcom CEO: AI로 실패 빨리 경험…디자인 본질 변하지 않을 것 [인터뷰]",
+      "url": "https://www.sedaily.com/article/20124295",
+      "source": "서울경제",
+      "category": "cad",
+      "published_iso": "2026-12-08T17:57:32+09:00",
+      "excerpt": "인공지능(AI)이 발전하면 디자이너가 창의성을 발휘할 영역이 좁아질 것이라는 게 요즘 디자인 업계 전반에서 커지고 있는 우려다. 하지만 조던 테일러 비즈컴(Vizcom) 대표의 생각은 다르다. AI가 반복 작업을 덜어주면 디자이너는 더 많은 아이디어를 실험할 수 있고,",
+      "og_image": "https://wimg.sedaily.com/news/cms/2026/12/08/news-p.v1.20261208.ac18ae476be04ef0b6ca8cd720c00565_Z1.png"
+    },
+    {
+      "title": "nurb Releases Free iPhone and iPad App for Designing 3D Printable Parts Through AI Chat",
+      "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
+      "source": "3D Printing Industry",
+      "category": "cad",
+      "published_iso": "2026-12-08T16:26:37+00:00",
+      "excerpt": "nurb has released version 1.2.0 of its free iPhone and iPad app, which lets users request 3D printable parts from an AI agent by typing, dictating or sending a photo, then view the result in 3D.",
+      "og_image": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+    },
+    {
+      "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+      "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/",
+      "source": "Dezeen",
+      "category": "cad",
+      "published_iso": "2026-12-07T15:30:00+00:00",
+      "excerpt": "To build a design around its AI platform, Muse, Meta recruited two former Apple design execs. Here, they detail the device's design and the importance of hardware in making AI mainstream.",
+      "og_image": "https://static-2026.dezeen.com/uploads/2026/12/muse-charm-_dezeen_2364_sq.jpg"
+    },
+    {
+      "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+      "url": "https://www.worldlabs.ai/blog/atlas-paper",
+      "source": "World Labs",
+      "category": "vr",
+      "published_iso": "2026-12-08T17:00:00Z",
+      "excerpt": "Atlas is an autoregressive diffusion model that unifies generation and reconstruction through view synthesis.",
+      "og_image": "https://worldlabs.ai/images/atlas-paper/social-card.jpg"
+    }
+  ]
 }

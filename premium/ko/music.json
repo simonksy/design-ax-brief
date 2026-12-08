@@ -18322,6 +18322,134 @@
           "x": "“AI 음악에 관한 두 번째 국제 설문에서도 전 세계 압도적 다수가 자신이 AI를 듣고 있는지 알고 싶어 한다는 결과가 다시 나왔다. 우리는 투명성을 위한 노력을 이어갈 것이다. 그래서 2026년 처음으로 My Deezer Year 경험에 AI-label을 넣었다.”"
         }
       ]
+    },
+    "music/elevenlabs-audio-effects-creative": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+        },
+        {
+          "t": "p",
+          "x": "목소리는 둘러싼 세계가 그럴듯한 만큼만 믿음을 준다. 지금까지 그런 현실감을 얻으려면 깨끗한 음성을 생성한 뒤 별도 오디오 편집기로 옮겨 리버브, EQ, 배경 소음, 스테레오 배치를 클립마다 일일이 더해야 했다."
+        },
+        {
+          "t": "p",
+          "x": "Audio Effects는 그 과정을 통째로 ElevenCreative 안에 넣었다. 목소리가 어디에 있는지, 무엇을 거쳐 들리는지, 주변에서 무슨 일이 벌어지는지 고른 뒤 생성하면 된다. DAW나 플러그인, 믹싱 지식은 필요 없다."
+        },
+        {
+          "t": "p",
+          "x": "컨트롤은 다섯 가지다. Filter(전화 통화, 무전기, 오래된 라디오, PA 시스템, 노트북 마이크), Noise(키보드 소리, 카페 대화 소리, 군중, 교통, 비), Space(벽장부터 대성당까지), Distance, Panning(API)이다. 한 번 생성할 때 여러 개를 겹쳐 써도 된다."
+        },
+        {
+          "t": "p",
+          "x": "Text to Speech, Agents, Flows, API 어디서나 작동한다. Flows에서는 음악, 효과음, 보이스오버, 업로드한 클립 등 어떤 오디오에든 Audio Effects를 입힌다. 효과는 실시간으로 돌아가 에이전트 대화가 늦어지지 않는다."
+        },
+        {
+          "t": "p",
+          "x": "Audio Effects는 지금 ElevenCreative의 Text to Speech, Agents, Flows와 API에서 쓸 수 있다."
+        }
+      ]
+    },
+    "music/migu-mgc-music-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+          "cap": "사진: Franck V."
+        },
+        {
+          "t": "p",
+          "x": "China Mobile의 Migu Music이 AI 음악 앱 MGC Music을 출시했다. 새 플랫폼은 Suno와 달리 “워터마크 없는 다운로드”를 지원한다. Pandaily에 따르면 Migu는 청두(Chengdu)에서 열린 2026 China AI Conference에서 MGC를 공식 공개했다."
+        },
+        {
+          "t": "p",
+          "x": "플랫폼 웹사이트에는 “2026년 9월 기준 Migu Music은 1억4000만 명이 넘는 고가치 이용자, 다양한 환경에서 활동하는 6700만 명 이상의 월간 활성 이용자, 4000만 곡이 넘는 라이선스 음원 라이브러리를 보유하고 있다”고 적혀 있다."
+        },
+        {
+          "t": "p",
+          "x": "이 서비스는 스스로를 “원스톱(one-stop) 중국풍 음악 창작 플랫폼”이라 부른다. 연주·보컬·가사 생성에 더해 AI 마스터링, 음성 복제, audio-to-MIDI 변환, 뮤직비디오 도구 등도 갖췄다. 이용 승인 약관에 따라 이용자는 “업로드한 콘텐츠의 정당한 권리 보유자”임을 확인해야 한다."
+        },
+        {
+          "t": "p",
+          "x": "워터마크 없는 다운로드는 Standard 요금제(월 $1.50/CNY 10, 곡당 두 가지 변형으로 최대 20곡)와 Advanced 등급($3.00/CNY 20, 45곡)에 들어 있다."
+        }
+      ]
+    },
+    "music/google-recorder-gemini-music": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+          "cap": "Mishaal Rahman / Android Authority"
+        },
+        {
+          "t": "p",
+          "x": "Google Recorder는 Pixel 10이 나올 때 노래 만들기 도구를 더했다. 이후 Pixel 9와 이제 11까지 쓸 수 있는 기기가 늘었는데, 그사이 Gemini도 Lyria 3.5에 힘입어 강력한 자체 음악 생성 도구를 갖췄다."
+        },
+        {
+          "t": "p",
+          "x": "4.2.20261122.1036639304 버전을 깔고 Recorder를 열면 음악 생성은 이제 Gemini에서 하라는 안내가 뜬다. Recorder 안에 있던 음악 만들기 옵션은 사라졌다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google은 Gemini에서 프롬프트로 노래 만들기를 시작하도록 안내하고, 몇 소절을 흥얼거려 Gemini에 들려줘도 된다. Recorder의 기존 노래는 사라지지 않는다. 전용 AI 음악 폴더에서 이전 작품을 다시 들을 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google의 Recorder 지원 페이지는 여전히 Pixel 9 이상에서 이 기능이 작동한다고 안내한다. 모든 사용자에게서 당장 사라지지는 않을 수도 있다."
+        }
+      ]
+    },
+    "music/timbretrace-singer-misuse": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AI는 누구의 목소리로 노래하는가? AI 음악의 가수 음색 오용 탐지) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
+        },
+        {
+          "t": "p",
+          "x": "AI 생성(AI-generated) 음악은 실제 가수의 보컬 정체성을 흉내 낼 수 있기에 DeepFake 탐지 너머의 질문이 생긴다. AI는 누구의 목소리로 노래하는가? 연구진은 이 문제를 실제-합성 가수 검증으로 다루면서 정체성 격차가 상당하다는 사실을 확인했다. 실제 노래에서는 잘 맞던 사전학습 화자 검증 모델이 합성 보컬 앞에서는 크게 실패할 수 있다. 이 격차를 살피려고 만든 TIMBRETRACE는 실제와 합성 데이터를 섞은 지도 학습으로 사전학습 화자 검증 모델을 적응시킨다."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+          "cap": "그림 1: TimbreTrace 개요."
+        },
+        {
+          "t": "p",
+          "x": "분석해 보니 변환된 보컬이 의도한 목표 가수로 인식될 때도 사전학습 모델에는 원래 가수의 특성이 남아 있을 수 있다. 후속 학습은 표현을 목표 가수 쪽으로 옮겨 실제-합성 검증을 끌어올린다. 연구진은 이 개선이 Zero-day AI Songs로 어떻게 이어지는지도 평가했다. 결과를 보면 실제-합성 가수 정체성 격차는 가수 검증이 풀어야 할 과제이고, 실제-합성 지도 학습으로 이를 크게 줄일 수 있다."
+        }
+      ]
+    },
+    "music/suno-human-authored-label": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+          "cap": "Suno"
+        },
+        {
+          "t": "p",
+          "x": "음악 스트리밍 플랫폼들이 AI 생성(AI-generated) 음악에 강경하게 나서는 가운데 Suno는 월요일, 곡에 사람이 어느 정도 참여했음을 알리는 새 라벨을 도입하겠다고 밝혔다. 다만 이 라벨이 창작 과정에서 AI를 전혀 또는 거의 쓰지 않았다는 뜻은 아니다."
+        },
+        {
+          "t": "p",
+          "x": "CEO Mikey Shulman은 완전히 AI로 생성된(AI-generated) 곡의 수익화를 중단한 YouTube의 최근 결정에 Suno도 동의한다며, 프롬프트 하나로 만든 곡에는 그 사실을 라벨로 밝혀야 한다고 말했다. \"아티스트는 자신의 창작 과정을 공개할지, 얼마나 공개할지 스스로 결정할 수 있어야 한다\"는 것이다. 프롬프트 여러 개로 만든 곡은 음악 자체를 전부 AI가 만들었더라도 사람이 어느 정도 참여한 것으로 본다. Suno에 따르면 플랫폼 곡의 80% 이상이 커스텀 모드로 만들어진다."
+        },
+        {
+          "t": "p",
+          "x": "Suno는 \"Linear Notes\"라는 기능도 준비 중이다. 사용자가 플랫폼, 레이블, 협업자와 공유하는 읽기 전용 링크인데, 플랫폼이 이 링크나 라벨을 증거로 받아줄지는 장담할 수 없다. Bandcamp와 iHeartRadio는 AI 음악을 금지했다. Tidal은 AI 음악을 삭제하겠다고 밝히면서 이런 곡의 94%가 Suno에서 나왔다고 했다."
+        }
+      ]
     }
   }
 }
