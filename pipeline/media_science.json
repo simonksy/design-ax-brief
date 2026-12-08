@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-08",
-  "section": "science",
-  "media": [
-    {
-      "id": "nims-hamr-active-learning",
-      "type": "image",
-      "src": "pipeline/media/nims-hamr-active-learning.png"
-    },
-    {
-      "id": "aidsa-droplet-surface-tension",
-      "type": "image",
-      "src": "pipeline/media/aidsa-droplet-surface-tension.jpg"
-    },
-    {
-      "id": "chatgpt-tone-trust-nau",
-      "type": "image",
-      "src": "pipeline/media/chatgpt-tone-trust-nau.jpg"
-    },
-    {
-      "id": "pose3d-social-scene-nmi",
-      "type": "image",
-      "src": "pipeline/media/pose3d-social-scene-nmi.png"
-    },
-    {
-      "id": "rheed-vision-epitaxy-sciadv",
-      "type": "image",
-      "src": "pipeline/media/rheed-vision-epitaxy-sciadv.jpg"
-    }
-  ]
-}
+{"date":"2026-12-09","section":"science","media":[
+{"id":"cellgemma-deepmind-cell-response","type":"video","src":"pipeline/media/cellgemma-deepmind-cell-response.mp4","poster":"pipeline/media/cellgemma-deepmind-cell-response.jpg"},
+{"id":"coevfold-warwick-alphafold-check","type":"image","src":"pipeline/media/coevfold-warwick-alphafold-check.jpg"},
+{"id":"cucrzr-ml-copper-alloy-wire","type":"image","src":"pipeline/media/cucrzr-ml-copper-alloy-wire.png"},
+{"id":"lunar-crater-age-symbolic-regression","type":"image","src":"pipeline/media/lunar-crater-age-symbolic-regression.png"},
+{"id":"visnet-pima-biomolecular-forcefield","type":"image","src":"pipeline/media/visnet-pima-biomolecular-forcefield.png"}
+]}

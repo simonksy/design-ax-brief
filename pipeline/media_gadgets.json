@@ -1,6 +1,21 @@
-{"date":"2026-12-08","section":"gadgets","media":[
-{"id":"homeview-voice-ai-apps","type":"image","src":"pipeline/media/homeview-voice-ai-apps.jpg"},
-{"id":"apple-watch-live-rewind-privacy","type":"image","src":"pipeline/media/apple-watch-live-rewind-privacy.jpg"},
-{"id":"claude-tello-drone-pilot","type":"video","src":"pipeline/media/claude-tello-drone-pilot.mp4","poster":"pipeline/media/claude-tello-drone-pilot.jpg"},
-{"id":"olympus-pen-ep1-vibe-revive","type":"image","src":"pipeline/media/olympus-pen-ep1-vibe-revive.jpg"}
-]}
+{
+  "date": "2026-12-09",
+  "section": "gadgets",
+  "media": [
+    {
+      "id": "nothing-ear-note-launch",
+      "type": "image",
+      "src": "pipeline/media/nothing-ear-note-launch.jpg"
+    },
+    {
+      "id": "dex-pro-language-camera",
+      "type": "image",
+      "src": "pipeline/media/dex-pro-language-camera.jpg"
+    },
+    {
+      "id": "amazon-rivr-delivery-robots",
+      "type": "image",
+      "src": "pipeline/media/amazon-rivr-delivery-robots.jpg"
+    }
+  ]
+}

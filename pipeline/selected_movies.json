@@ -1,102 +1,96 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "movies",
-  "selection_mode": "curator (user deferred)",
   "items": [
     {
+      "title": "ML Motion Inbetweener is a free AI inbetweener for Maya and Blender",
+      "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+      "source": "CG Channel",
+      "published_iso": "2026-12-07",
+      "og_image": null,
+      "excerpt": "Naughty Dog principal character TD Mauro Lopez released ML Motion Inbetweener, a free local AI add-on for Maya and Blender that generates motion between blocked key poses, with path drawing and style controls so animators keep creative control.",
       "tool": "Movies",
-      "category": "movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "title": "Alibaba's Wan 4.0 makes 45-second AI videos, up from 30 seconds",
-      "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
-      "source": "The Next Web",
-      "published_iso": "2026-12-07T20:58:06+00:00",
-      "og_image": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-      "excerpt": "Fal launched Alibaba's HappyWan (Wan 4.0): up to 45 seconds of video with sound in one pass, up to 70 references (50 images, 10 videos, 10 audio), consistent characters across shots, dialogue in 30+ languages, same price as Wan3.0; Alibaba has not announced it itself. Off-list source.",
-      "rationale": "New model release with concrete specs (45s single-pass clips, 70 references, multi-shot character consistency) that changes how long a generated shot can run; assigned to movies only by the orchestrator."
+      "rationale": "Free, local AI tool animators can install today; keeps key poses under artist control."
     },
     {
+      "title": "Boris FX releases SynthEyes 2027",
+      "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
+      "source": "CG Channel",
+      "published_iso": "2026-12-06",
+      "og_image": null,
+      "excerpt": "Boris FX SynthEyes 2027 adds Head Track ML, an AI system that tracks every human head in a shot and generates an animated mesh, plus a SyMCP server for controlling the matchmove tool from AI assistants and a COLMAP exporter for Gaussian splat training.",
       "tool": "Movies",
-      "category": "movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "title": "Marvel Studios Has 'No Interest in AI' Acting or Scripts but Might Use It for 'Creative Tools,' Says Kevin Feige",
-      "url": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
-      "source": "Variety",
-      "published_iso": "2026-12-07T14:50:23+00:00",
-      "og_image": "https://variety.com/wp-content/uploads/2024/07/feige.jpg?w=1000&h=563&crop=1",
-      "excerpt": "Kevin Feige said Marvel Studios has used no generative AI in its films, including 'Avengers: Doomsday', and has no interest in AI-generated performances or scripts, but may adopt AI 'creative tools' once the studio has 'figured that out'.",
-      "rationale": "First on-record Marvel Studios position on generative AI (no AI performances/scripts, open to tools); a major-studio policy line distinct from the Netflix/Disney items already carded."
+      "rationale": "Shipping VFX release: ML head tracking, MCP control and splat export change matchmove workflows now."
     },
     {
+      "title": "Vidu Releases S3 Video Models With Limits on Who Can Use Them",
+      "url": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
+      "source": "The Defiant",
+      "published_iso": "2026-12-07T15:33:28Z",
+      "og_image": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85",
+      "excerpt": "ShengShu released its Vidu S3 family of real-time 1080p video models; developers can run the avatar and video-editing models offline on their own hardware, but the license excludes the US and other markets without written permission.",
       "tool": "Movies",
-      "category": "movies",
       "accent": "#7928ca",
       "motif": "frame",
-      "title": "China's Kling AI Cuts Animation Effects Work to Under a Week",
-      "url": "https://en.sedaily.com/world/2026/12/08/chinas-kling-ai-cuts-animation-effects-work-to-under-a-week",
-      "source": "Seoul Economic Daily",
-      "published_iso": "2026-12-08T06:00:30+09:00",
-      "og_image": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261207.ab62e13d3bef43858ba65c53cc4f6e5f_P1.png",
-      "excerpt": "Kling AI premiered the feature-length animated film 'Danjia Fengyun' in Beijing on Dec. 4; its generative video model cut special-effects work that normally takes weeks to months to under a week. Off-list source.",
-      "rationale": "Concrete feature-film premiere with a measured effects-workflow speedup; a production use case, not another Kling model spec (12-02 Kling 4.0 card was the model release)."
+      "rationale": "New real-time, locally runnable video model family; the regional license limit matters to anyone planning to use it."
     },
     {
+      "title": "Fox & Holywater Microdrama Deal Analyzed As Holywater Opens AI Studio",
+      "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
+      "source": "Deadline",
+      "published_iso": "2026-12-08T14:00:00+00:00",
+      "og_image": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000",
+      "excerpt": "Deadline reveals microdrama platform Holywater has launched an AI content studio, Holywater Tech Pictures, to develop series, films and short-form content with generative AI for its own My Muse platform and third parties, and has exited AI-assisted VFX firm Jeynix.",
       "tool": "Movies",
-      "category": "movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "title": "Live-Action 'Demon Slayer' Fan Film Pairs Practical Fights With AI VFX",
-      "url": "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx",
-      "source": "Animation World Network",
-      "published_iso": "2026-12-07T09:00:03-08:00",
-      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg?itok=0KzBmSUa",
-      "excerpt": "Nik Shaw's 11-minute short stars Osric Chau as Rengoku; The Blue Horizon and Digikore Studios handled VFX while AI tools supplied the fire and Beeble relit the footage into deep night.",
-      "rationale": "Hybrid practical + AI VFX breakdown (AI fire elements, Beeble relighting day-for-night) that working VFX artists can copy; on-list outlet."
+      "rationale": "New launch: Holywater opens a generative-AI production studio for series, films and microdramas."
     },
     {
+      "title": "TrueShort, an AI Streaming Startup Backed by Hollywood Veterans, Unveils Children's Platform Goodwatch, Billing It the AI 'Disney or Netflix' (EXCLUSIVE)",
+      "url": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
+      "source": "Variety",
+      "published_iso": "2026-12-08T15:00:00+00:00",
+      "og_image": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=563&crop=1",
+      "excerpt": "TrueShort, the AI-native film studio and streaming platform backed by Hollywood veterans, believes it's found the AI version of Netflix for kids.",
       "tool": "Movies",
-      "category": "movies",
       "accent": "#eb367f",
       "motif": "frame",
-      "title": "Vrushakarma VFX row: Director says AI saved Rs 3 cr, Naga Chaitanya calls decision 'calculated'",
-      "url": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-vfx-row-ai-saved-rs-3-cr-naga-chaitanya-calls-decision-calculated-10993807/",
-      "source": "The Indian Express",
-      "published_iso": "2026-12-06T14:59:37+05:30",
-      "og_image": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg",
-      "excerpt": "Telugu film 'Vrushakarma' director Karthik Varma Dandu confirmed AI-generated shots in the interval sequence, saying AI saved Rs 2-3 crore over conventional CGI and sped up delivery; star Naga Chaitanya backed it amid audience backlash over 'AI slop' visuals. Off-list source.",
-      "rationale": "Filmmaker-confirmed (not alleged) AI VFX in a theatrical release with a stated cost saving vs CGI, set against audience backlash; new title and new numbers."
+      "rationale": "New product launch: an AI-native kids' streaming platform, which shows AI-made content moving into distribution."
     }
   ],
   "dedup": {
     "checks": {
-      "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal": {
+      "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/": {
         "verdict": "new",
-        "nearest": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
+        "nearest": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
         "new_action": ""
       },
-      "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/": {
+      "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/": {
         "verdict": "new",
-        "nearest": "https://www.thewrap.com/industry-news/business/disney-ceo-josh-dmaro-ai-strategy-cto-karandeep-anand-exclusive/",
+        "nearest": "https://www.cgchannel.com/2026/11/boris-fx-releases-silhouette-2027/",
         "new_action": ""
       },
-      "https://en.sedaily.com/world/2026/12/08/chinas-kling-ai-cuts-animation-effects-work-to-under-a-week": {
+      "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them": {
         "verdict": "new",
-        "nearest": "https://www.awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr",
+        "nearest": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
         "new_action": ""
       },
-      "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx": {
+      "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/": {
         "verdict": "new",
-        "nearest": "https://beeble.ai/research/switchx-3-0",
+        "nearest": "https://www.screendaily.com/news/microdrama-revenues-hit-20bn-in-2026-but-profits-remain-elusive-outside-china/5222807.article",
         "new_action": ""
       },
-      "https://indianexpress.com/article/entertainment/telugu/vrushakarma-vfx-row-ai-saved-rs-3-cr-naga-chaitanya-calls-decision-calculated-10993807/": {
+      "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/": {
         "verdict": "new",
-        "nearest": "https://www.cgchannel.com/2026/11/discover-bot-vfxs-hybrid-ai-vfx-pipeline-for-young-washington/",
+        "nearest": "https://www.broadcastnow.co.uk/production-and-post/wonder-studios-creates-substack-for-ai-filmmakers/5223056.article",
         "new_action": ""
       }
     },
-    "note": "Dropped: #4 Runway x GPJ previs (orchestrator assigned to design; also vendor content). #2 Sarandos/Netflix (history_match related to 11-22 Deadline + 12-01 THR Fincher 'Cliff Booth' cards; remarks/commentary about an already-carded film, no new release or decision -> same running story; also would be a 2nd Variety pick). #5 Screenburn 600 writers (follow-up to 11-14 Broadcast launch; only beta user count, no new release). Not picked on score: #7 Vidu S3 (sign-in gated, summary only), #10 Artlist Kesar (vendor launch event), #11 ARKO/SBS AI-young Park Geun-hyung (campaign spot, weaker), #12 Bruce Lee estate (saturated likeness angle, project not concrete), #13 Verge AI paranoia (analysis; fan-allegation angle carded 12-07 Hallmark; assigned to movies only, so design must not pick it either). Outlets: TNW, Variety, Seoul Economic Daily, AWN, Indian Express (5 distinct). Cross-section: curator cannot grep published_urls.json across sections with available tools; relied on the orchestrator's 12-08 archive scan (Wan 4.0 = movies only). Orchestrator should confirm Feige, Kling 'Danjia Fengyun', Demon Slayer fan film and Vrushakarma are unused in other sections."
+    "note": "Dropped under the binding brief: #11 World Labs Atlas (already carded), #15 Tripo H3.5 (carded 11-18 design), #17 Lepoly (assigned to games). Dropped as follow-ups with no new action: #6 Scott Caan and #7 Sarandos on Cliff Booth (commentary on the Fincher AI story carded 11-22 and 12-01); #8 Dear Upstairs Neighbors making-of (extra reporting on the 09-29 card, no new release); #5 PGA nominees (AI only incidental, and the short overlaps #8). Skipped as weak or commentary: #2 Utopai profile (feature, no new release); #4 Harry Potter no-AI statement (similar to the 12-08 Feige card); #13 Verge AI paranoia (opinion); #14 Sony firmware hacks (AI incidental); #16 Seoul DDP screening (local event). SynthEyes 2027 is a different product from the 11-24 Silhouette 2027 card, so it is new. Limitation: the curator has only Read, so published_urls.json (5.6k lines) could not be exact-grepped across sections. The orchestrator should scan archive for 'Vidu S3', 'SynthEyes', 'ML Motion Inbetweener', 'Holywater', 'TrueShort/Goodwatch' before roll."
   }
 }

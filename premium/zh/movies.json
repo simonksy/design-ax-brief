@@ -13581,6 +13581,120 @@
           "x": "该组织表示，审校人员在同意接手任务之前，应被告知所审校的是人工翻译还是机器翻译。"
         }
       ]
+    },
+    "movies/syntheyes-2027-headtrack": {
+      "blocks": [
+        {
+          "t": "video",
+          "yt": "KkgBv2P84CU"
+        },
+        {
+          "t": "p",
+          "x": "Boris FX发布了3D追踪软件的最新版本SynthEyes 2027。此次更新新增AI-based头部追踪系统、可让第三方AI工具控制SynthEyes的MCP服务器，以及连接Gaussian Splatting软件的COLMAP导出器。"
+        },
+        {
+          "t": "p",
+          "x": "Head Track ML会自动识别场景中的每一个人头，并为每个头部分别生成物体追踪和完整动画网格，捕捉整体运动以及面部表情、说话等形变。"
+        },
+        {
+          "t": "p",
+          "x": "新的Model Context Protocol服务器SyMCP将SynthEyes与Claude、ChatGPT等AI工具相连，用户可用自然语言指令进行控制，从分析场景到生成并运行Python或Sizzle脚本。SyPy3现在会保持持久化环境。"
+        },
+        {
+          "t": "p",
+          "x": "COLMAP导出器可“将追踪解算结果直接送入可用于训练的数据集”，供LichtFeld Studio、Nerfstudio和Postshot等工具使用。其他新增内容包括Geometry Constraints、适用于Flame、Fusion和Nuke的OFX镜头畸变插件、相机传感器数据库，以及重新设计的视口操纵器。"
+        },
+        {
+          "t": "p",
+          "x": "SynthEyes 2027.0支持Windows 10+、RHEL 8+ Linux和macOS 12.7.6+。永久许可证售价$655；订阅为每月$62或每年$325。价格将于2027年1月1日上调，永久许可证将涨至$895。"
+        }
+      ]
+    },
+    "movies/vidu-s3-realtime-video": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/6oftkxoa/production/746320c006da84cf82513e5ead3e6aa0e2b857cf-2048x1152.webp?fm=webp&q=85"
+        },
+        {
+          "t": "p",
+          "x": "Vidu发布了S3数字人和视频编辑的代码与权重，但附带地域和收入限制。开发者可在自己的硬件上离线运行数字人和编辑模型，但未经书面许可，许可证不适用于US及其他市场。拟议中的vLLM-Omni集成面向离线生成，仍在审核中，尚未合并。"
+        }
+      ]
+    },
+    "movies/holywater-tech-pictures": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-14.jpg?w=1000"
+        },
+        {
+          "t": "p",
+          "x": "Fox入股乌克兰竖屏视频公司Holywater成为少数股东，并为其My Drama平台承诺200部作品，一年多后，双方已完成其中40部。Holywater负责人Bogdan Nesvit表示，热门剧集Secret Society在社交平台上播放量已超过5000万次，其电影长片版本的洽谈已经启动，Fox的片库也正被挖掘改编为竖屏格式。"
+        },
+        {
+          "t": "p",
+          "x": "据Deadline报道，Holywater已成立一家AI内容工作室，并退出了今年早些时候收购的AI-assisted VFX公司Jeynix。Holywater Tech Pictures将利用生成式AI，为自有平台My Muse及第三方开发剧集、电影和短内容，涵盖竖屏娱乐、横屏，以及品牌和IP-driven作品。"
+        },
+        {
+          "t": "p",
+          "x": "Nesvit说：“我们意识到自己的AI制作能力很强，市场对混合或AI制作的需求也很大。”“如果你是一家考虑AI制作或寻找发行渠道的工作室，欢迎来找我们；你可以委托我们制作，也可以把你的IP带来。”他称AI是过去一年微短剧领域“最大的变化”，同时表示这个市场由中国主导。"
+        }
+      ]
+    },
+    "movies/trueshort-goodwatch-kids": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg?w=1000&h=667&crop=1",
+          "cap": "Goodwatch团队"
+        },
+        {
+          "t": "p",
+          "x": "由Hollywood资深人士支持的AI-native电影工作室兼流媒体平台TrueShort认为，它找到了儿童版的AI Netflix。面向2至12岁儿童的动画平台Goodwatch于周二上线，首批推出九部原创节目共100集，预计到4月达到300集。"
+        },
+        {
+          "t": "p",
+          "x": "CEO兼创始人Nate Tepper说：“下一个Disney或Netflix将出自AI，它将由利用技术讲出更好故事、而不只是更快故事的艺术家打造。”TrueShort于2月上线，已从Jeffrey Katzenberg等投资者处融资1700万美元，并称其应用拥有50,000名付费订阅用户。"
+        },
+        {
+          "t": "p",
+          "x": "这支45人的Los Angeles团队由首席创意官Hayden Schwartz领导，成员既有来自Disney、Nickelodeon和Cartoon Network的资深人士，也有应届毕业生，他们以“创意小组”形式工作，借助自研软件TrueStudios在十天内把一部节目从创意做到完成。Goodwatch在Roku TV、平板、iPhone和Android上的价格为每月$14.99。"
+        }
+      ]
+    },
+    "movies/wan4-happywan-45s": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
+          "cap": "图片来源：PhotoGranary02 via Shutterstock"
+        },
+        {
+          "t": "p",
+          "x": "据周一上线该模型的fal介绍，Alibaba最新视频模型HappyWan可一次生成最长45秒的有声视频。fal是一个为开发者运行AI模型的平台，它表示HappyWan也被称为Wan 4.0。"
+        },
+        {
+          "t": "p",
+          "x": "这比Alibaba在8月推出的Wan3.0以及ByteDance的Seedance 2.5都长15秒。Alibaba尚未就HappyWan发布自己的公告。"
+        },
+        {
+          "t": "p",
+          "x": "fal称，该模型在单次请求中最多可使用70个参考素材，包括50张图片、10段视频和10段音频片段。它表示HappyWan能在不同镜头间保持角色和场景一致。fal还称，该模型可用30多种语言和方言生成对白和音乐。"
+        },
+        {
+          "t": "p",
+          "x": "用户可以通过文本、一张图片或一组参考素材生成视频，也可以编辑或延长现有片段。fal称HappyWan是首个一次生成45秒视频的AI视频模型。目前尚无外部测试验证这一说法。"
+        },
+        {
+          "t": "p",
+          "x": "fal上的定价与Wan3.0相同：480p每秒$0.05，720p为$0.10，1080p为$0.20。fal在12月14日前提供50%折扣。它没有说明模型权重是否开放，而Wan3.0的权重是闭源的。"
+        },
+        {
+          "t": "p",
+          "x": "中国公司在AI视频排行榜上领先。8月，Artificial Analysis竞技场上排名前10的文生视频模型中有九个来自中国，其中Alibaba的Wan和HappyHorse各有两个版本。"
+        }
+      ]
     }
   }
 }

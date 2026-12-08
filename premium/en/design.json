@@ -15468,6 +15468,151 @@
           "x": "Benji Taylor, head of design at X and SpaceXAI, answered the launch post with a single line: \"on our benchmark\" please be serious."
         }
       ]
+    },
+    "design/canva-cora-agent-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400",
+          "cap": "Cora can reference templates from across Canva to generate a design."
+        },
+        {
+          "t": "p",
+          "x": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools. The AI agent, called Cora, uses Canva’s creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or in Canva’s editor."
+        },
+        {
+          "t": "p",
+          "x": "Cora is a replacement for Canva’s AI assistant, which the company launched in April as part of its big AI 2.0 update and paused shortly afterward, citing concerns about cost and server load. Cora is a single agent that can operate across the platform, rather than using less efficient sub-agents, and is more than 90 percent cheaper for Canva to operate."
+        },
+        {
+          "t": "p",
+          "x": "“It [Cora] knows what your brand is, what images are like in a design, what templates are, animations, audio, video, graphics, and fonts look like, and it can manipulate them all itself directly,” said cofounder and chief product officer Cameron Adams."
+        },
+        {
+          "t": "p",
+          "x": "Cora presents relevant templates as you type, and Canva says it compensates creators each time Cora uses their templates. It follows multistep instructions, works in the background, and builds designs from individual elements you can edit. Cora is rolling out to free and paid users across the US, Canada, the UK, Australia, and New Zealand."
+        }
+      ]
+    },
+    "design/smashing-ds-docs-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+        },
+        {
+          "t": "p",
+          "x": "What happens when AI agents read your design system documentation? In zeroheight’s State of AI in Design Systems report, 82% of 123 practitioners said their team uses AI, 48% already run an MCP server, but only 17% rate their documentation as “very AI-ready”. Luke Murphy built DS ARC, a free tool that points an AI agent at your docs and asks it the things a developer would ask."
+        },
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png",
+          "cap": "DS ARC"
+        },
+        {
+          "t": "p",
+          "x": "After around 1,000 runs against hundreds of design systems, the thing that kept tripping the agent up was the writing, not the plumbing. Gaps were most common, especially props: in pilot runs, three of the four systems couldn’t answer a props question at all. Repeated prose answers shared only between 28 and 61% of their words, and “keyboard accessible” never said which keys did what."
+        },
+        {
+          "t": "img",
+          "src": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/1-smashing-zh-props-table.png",
+          "cap": "Props as text in Baseline, zeroheight's demo design system."
+        },
+        {
+          "t": "p",
+          "x": "The fixes, drawing on the Design System Documentation Spec (DSDS): put the API on the page as data, say how strong a rule is (must, must-not, should, should-not), write down what isn’t allowed, and name the keys. Generate whatever can be generated, and when design and code disagree, the agent should flag the drift and stop."
+        }
+      ]
+    },
+    "design/nurb-ios-printable-parts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg"
+        },
+        {
+          "t": "p",
+          "x": "nurb has released version 1.2.0 of its free iPhone and iPad app, which lets users request 3D printable parts from an AI agent by typing, dictating or sending a photo, then view the result in 3D. The app is a companion to the nurb desktop application on the Mac, which connects the AI agent a user already pays for — Claude Code, Codex, Gemini, Cursor or Grok — to a CAD environment that checks each model against print constraints."
+        },
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/plate.jpg",
+          "cap": "Desktop display of nurb. Image via nurb."
+        },
+        {
+          "t": "p",
+          "x": "Each component is written as a short Python function whose default values become adjustable parameters. Geometry is stored as B-rep solids on the Open CASCADE Technology (OCCT) kernel through build123d. Estimates stay flagged until someone confirms them with calipers."
+        },
+        {
+          "t": "img",
+          "src": "https://3dprintingindustry.com/app/uploads/2026/12/hook.jpg",
+          "cap": "nurb display on Iphone. Image via nurb."
+        },
+        {
+          "t": "p",
+          "x": "Fifteen rules run against the solid model, including overhangs past 45 degrees, minimum wall thickness, warping risk and build volume fit. nurb uses a local copy of Bambu Studio, OrcaSlicer or PrusaSlicer for print time and filament estimates, and includes 27 printer profiles."
+        }
+      ]
+    },
+    "design/uxcollective-designers-ai-evals": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
+        },
+        {
+          "t": "p",
+          "x": "When teams decide how to evaluate an AI product, they define what “good” means: whether the AI completes the user’s task correctly, produces accurate and relevant responses, behaves safely, handles edge cases, and delivers a consistent experience. Designers should be part of these decisions, but are often brought in only after the evaluation criteria are defined or not involved at all."
+        },
+        {
+          "t": "p",
+          "x": "An AI system can pass every technical eval and fail the user. Figma included designers and product managers in evals for Make, collected around 1,000 examples, and scored every result on two scales from 1 to 4."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*XZonibqsMr803AcIQ_-QoQ.png"
+        },
+        {
+          "t": "p",
+          "x": "Designers can make a difference at three points: write the criteria (when the system doesn’t have the information, it says what’s missing instead of guessing), audit the test set to avoid the “golden path illusion,” and rank the failures using Jakob Nielsen’s 1994 severity scale."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*50VMSqyjkzscYMs2ZDVe_A.png"
+        },
+        {
+          "t": "p",
+          "x": "“If you’re a designer working on an AI product, don’t leave the eval to technical teams.” — Arin Bhowmick, Chief Design Officer at SAP."
+        }
+      ]
+    },
+    "design/runway-gpj-event-previs": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png"
+        },
+        {
+          "t": "p",
+          "x": "George P. Johnson (GPJ), the experience marketing firm in Project Worldwide's network, delivers a new event somewhere in the world roughly every two hours across more than 33 offices. With Runway, it is exploring ways to accelerate visualization and help clients experience events before they're built."
+        },
+        {
+          "t": "p",
+          "x": "Jorge Narváez-Arango, SVP and Head of Creative for EMEA and India, leads over 100 creatives across six time zones. His team is testing a hybrid process: designers first set the architecture, scale and proportions of a space in established 3D tools, then use those models to guide AI-generated imagery exploring lighting, atmosphere, materials and human activity. Runway turns these explorations into concept films."
+        },
+        {
+          "t": "p",
+          "x": "He keeps coming back to Workflows, which chains text into prompts, prompts into images and images into video, and the team is testing Runway Agent. “AI doesn't replace creative direction. It makes creative direction more important.”"
+        },
+        {
+          "t": "video",
+          "src": "https://stream.mux.com/xUe98tuWKqmQr9U02G01rCpssizRc00LNOxRiKGbZTnSqk/highest.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Conceptual iterations with Runway are 25–30% faster. The hours saved are reinvested into more variations, more films per project and more projects per team."
+        }
+      ]
     }
   }
 }

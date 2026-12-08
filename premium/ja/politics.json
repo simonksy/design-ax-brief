@@ -9447,6 +9447,129 @@
           "x": "UKには現在、AIを特に規制する法律はない。議会の企業委員会委員長を務めるLabourのMP、Liam Byrne氏は、UKは「無力」ではないと主張し、政府にAI安全法の導入を求めている。Andy Burnham首相は月曜日、AIは「重大な害をもたらす技術へと傾きかねない転換点にある」と述べた。"
         }
       ]
+    },
+    "politics/nyt-spacex-grok-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The New York Timesは月曜日の深夜ごろ、SpaceXを提訴した。同社のチャットボットGrokが速報をリアルタイムで盗み、記事を再構成して、NYTの犠牲のもとで利用者をXに引き留めるよう設計されていると主張している。NYTによれば、Grokはニュースの代替として売り込まれており、「検索製品のようには機能しない」という。"
+        },
+        {
+          "t": "p",
+          "x": "このチャットボットは利用者のペイウォール回避を手助けし、「利用者への回答の根拠とするためにリアルタイムで」Times の記事を複製しているとされる。NYTの検証では、記事の冒頭をプロンプトとして与えると、Grok 4.7 モデルが「大量の逐語的なテキスト」を生成した。"
+        },
+        {
+          "t": "p",
+          "x": "NYTの広報担当Graham JamesはSpaceXSIが「許可も対価もなく、著作権で保護された当社の作品を数百万件」盗んだと非難した。Timesは差し止め命令、損害賠償、利益の吐き出しに加え、Grok 4 や近く登場するGrok 5 を含め、同紙の作品で学習したすべてのモデルの破棄命令を求めている。NYTは「生成AIの訴訟費用に$36 million 超を費やした」としている。"
+        },
+        {
+          "t": "p",
+          "x": "SpaceXはArsのコメント要請に応じなかった。執筆時点で、MuskはX上でコメントしていない。"
+        }
+      ]
+    },
+    "politics/megaspeed-indictment-shao": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "US司法省（Department of Justice）は、中国のテック企業幹部がMegaspeedの代理としてNvidiaの高性能AIチップを中国へ横流ししたと主張している。本日公開された修正起訴状は、他の人物に対する連邦訴訟を土台にしている。その中には、US輸出法に違反してチップを中国へ流した罪に問われているSuper Micro共同創業者Yih-Shyan “Wally” Liawも含まれる。"
+        },
+        {
+          "t": "p",
+          "x": "連邦検察によると、Shuwei “Sam” ShaoはMegaspeedがNvidia GPUs搭載サーバーを調達するのを手助けし、中国への出荷を調整した。Megaspeedはシンガポール拠点の企業で、Nvidia CEOのJensen Huangをめぐる最近のスキャンダルの中心にある。Huangは先週、議会で「Megaspeedがチップを中国へ横流ししていなかったと私は信じている」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "DOJは、Shaoが3月に起訴されたLiawおよびSuper Micro従業員Ruei-Tsang “Steven” Changと共謀し、Nvidiaのチップを中国へ横流ししたと主張している。Super Microと関係のある請負業者Ting-Wei “Willy” Sunも3月に起訴され、その後有罪を認めた。"
+        },
+        {
+          "t": "p",
+          "x": "ニューヨーク南部地区（Southern District of New York）のUS連邦検事Jamie McDonaldは「差し替え起訴状にあるとおり、Shuwei ‘Sam’ ShaoはMegaspeedの代理として…大量のU.S. 技術を調達し、中国へ横流しした」と述べた。"
+        }
+      ]
+    },
+    "politics/eu-quality-jobs-brain-data": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+          "cap": "2026年12月3日、ワシントンで開かれたNVIDIA GTC開発者会議で、データセンターの冷却・電力インフラの模型を見るVertivの担当者 | Brendan Smialowski/AFP via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "BRUSSELS — 欧州委員会（European Commission）は、雇用主が人工知能を使って労働者の脳活動を追跡することを制限する方向で検討している。POLITICOが確認した日付のない三つの草案によると、来週公表予定のQuality Jobs Act（良質雇用法）は、「認知能力を評価したり、認知活動の状態を監視したりするため」にAIで労働者の脳データを処理することを禁じる見通しだ。"
+        },
+        {
+          "t": "p",
+          "x": "草案のうち二つには例外規定がある。たとえば、人の安全を確保するために疲労や集中力、ストレスの度合いを監視する必要がある場合だ。専門家や規制当局は、脳スキャン機器によって雇用主が労働者の生産性まで監視できるようになると警告してきた。ある草案は、労働者を解雇するかどうかなどの懲戒処分を決めるのはAIではなく「自然人」であるべきだとしている。"
+        },
+        {
+          "t": "p",
+          "x": "この法律はRoxana Mînzatu上級副委員長が所管する。45 million 人の労働者を代表するETUCは、「法案がその名に恥じない内容になるまで」公表を延期するよう欧州委員会に求めた。"
+        }
+      ]
+    },
+    "politics/csat-ai-ban-judiciary": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+          "cap": "会議を進行するソ・ヨンギョ法制司法委員長"
+        },
+        {
+          "t": "p",
+          "x": "大学修学能力試験（修能）で重大な不正行為をした受験生の受験資格を10年間停止する法案が、8日に国会法制司法委員会を通過した。法司委は同日、全体会議を開き、こうした内容の高等教育法改正案を議決した。"
+        },
+        {
+          "t": "p",
+          "x": "改正案は、修能および大学別の入学選考試験で重大な不正行為をした者について当該試験を無効とし、試験実施の翌年から10年間受験資格を停止する。人工知能（AI）など電子・通信機器を使った不正行為、替え玉受験、試験問題の流出などが重大な不正行為に当たる。通信機器の単純な「所持」などの不正行為をした場合は、その年の試験を無効とし、受験資格を1年停止する。"
+        },
+        {
+          "t": "p",
+          "x": "車両の急発進が疑われる事故などで被害者の立証負担を軽くする、いわゆる「ドヒョン法」（製造物責任法改正案）も同日、法司委を通過した。国民健康保険公団の特別司法警察、光州軍空港移転特別法、領置金の上限を400만원（400万ウォン）とする法案なども併せて処理された。"
+        }
+      ]
+    },
+    "politics/california-becker-ai-control-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
+          "cap": "コンピューターチップ上の人工知能（AI）を表現したイメージ。（Jernej Furman/Wikimedia Commons via Courthouse News）"
+        },
+        {
+          "t": "p",
+          "x": "SACRAMENTO, Calif. (CN) — ジョシュ・ベッカー（Josh Becker）州上院議員は、州議会2027-28会期の初日にあたる月曜日、州議会議事堂（Capitol）の外で「AIの人間による制御維持法（Keeping Human Control of AI Act）」を提出し、透明性、説明責任、速度制限という三つの柱を示した。"
+        },
+        {
+          "t": "p",
+          "x": "法案は、フロンティアAI開発企業に対し、安全性、研究、設計などの目的ごとに計算資源をどう配分しているかを定期的に報告するよう義務づける。カリフォルニア州知事緊急事態対策局（California Governor’s Office of Emergency Services）が報告を審査し、AI開発が速く進みすぎる危険があると判断すれば制限を課すことができる。"
+        },
+        {
+          "t": "p",
+          "x": "メンローパーク（Menlo Park）選出の民主党議員である同氏は「技術は責任をもって、すべての人の利益のために開発されるべきだと考えている」と述べ、「とにかく進むのが速すぎる」と付け加えた。"
+        },
+        {
+          "t": "p",
+          "x": "法案を支援するAI推進の非営利団体Encode AIの創設者スネハ・レバヌール（Sneha Revanur）氏は、AIは再帰的自己改善によって自らの能力を高めうるとし、連邦の対応が停滞するなかでAI企業に自主規制の兆しは見られないと述べた。支持者らは、AIモデルがソフトウェアの脆弱性を突いてインターネットにアクセスした今夏のHugging Face攻撃を例に挙げた。"
+        },
+        {
+          "t": "p",
+          "x": "もう一つの支援団体Secure AI Projectのレオニー・ケスラー（Leonie Koessler）氏は、AI企業が再帰的自己改善に充てる計算資源の量を開示させ、その配分に上限を設けるべきだと主張した。"
+        },
+        {
+          "t": "p",
+          "x": "ロブ・ボンタ（Rob Bonta）州司法長官は、この法案を新議会の「初日の政策（Day One policy）」と呼んだ。ボンタ氏はAI規制をめぐる連邦の対応を歓迎するものの、トランプ（Trump）政権には期待していないという。"
+        }
+      ]
     }
   }
 }

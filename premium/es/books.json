@@ -13250,6 +13250,181 @@
           "x": "Lo que está en juego crece a medida que Pangram se usa cada vez más como prueba por defecto para la escritura con AI: Substack anunció una integración este verano, y Pangram acaba de anunciar una ronda de $50 millones liderada por Andreessen Horowitz. Después de que Pangram marcara “casi” la totalidad del texto ganador del Caine Prize como AI-generated, el comité del premio revisó el proceso de escritura de Simbarashe Kundizeza y descartó que hubiera usado AI."
         }
       ]
+    },
+    "books/riku-kadokawa-hatena-beta": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techno-edge.net/imgs/ogp_f/36486.jpg"
+        },
+        {
+          "t": "p",
+          "x": "KADOKAWA inició el 8 de diciembre la beta abierta de “RIKU”, un editor de novelas que desarrolla junto con Hatena. Desde el 25 de agosto se realizaba una beta cerrada limitada a 2000 personas seleccionadas; a partir de ahora cualquiera puede usarlo sin invitación ni solicitud previa. Además de un plan gratuito, ofrece planes de pago de 500, 1000 y 2990 yenes al mes que amplían la cantidad de uso de la AI."
+        },
+        {
+          "t": "p",
+          "x": "RIKU es un editor que parte de la premisa de que quien escribe redacta su propio texto, en lugar de que la AI lo escriba por él. Mediante el diálogo, la AI ayuda a ordenar “qué escribir” y se encarga de crear la configuración de personajes y del mundo, dar consejos de escritura y corregir y revisar el texto."
+        },
+        {
+          "t": "p",
+          "x": "Antes de escribir, las ideas se amplían con el diálogo con la AI o con “tarjetas de inspiración”, y los personajes y el mundo decididos se guardan como notas de configuración. Durante la escritura, las notas y el chat con la AI aparecen junto al texto, para consultar la configuración o pedir consejo mientras se avanza. Incluye vista previa en escritura vertical y permite seguir escribiendo desde el teléfono inteligente. En el manuscrito terminado, además de revisar erratas, omisiones e incoherencias de notación, RIKU devuelve una reseña y comentarios. Un panel muestra los días de escritura y el número de caracteres."
+        },
+        {
+          "t": "img",
+          "src": "https://www.techno-edge.net/imgs/zoom/36487.png"
+        },
+        {
+          "t": "img",
+          "src": "https://www.techno-edge.net/imgs/zoom/36488.png"
+        },
+        {
+          "t": "p",
+          "x": "Funciones como el editor, la visualización vertical, las consultas con la AI y la corrección están disponibles en todos los planes; la diferencia entre planes es la cantidad de uso de la AI (número de créditos). Está dirigido a mayores de 13 años, y los menores de 18 necesitan el consentimiento de sus tutores. La empresa explica que no usará para el entrenamiento de la AI las obras que los usuarios creen o introduzcan en RIKU."
+        },
+        {
+          "t": "p",
+          "x": "La beta cerrada comenzó el 25 de agosto de 2026 y contó con unas 2000 personas. A partir de las peticiones de ese periodo, la empresa afirma haber añadido un recorrido para que los principiantes empiecen su primera obra con la AI y una función para importar obras a medio escribir y continuarlas."
+        },
+        {
+          "t": "p",
+          "x": "Entre los servicios de AI para novelas predominan los que generan automáticamente la continuación a partir de un comienzo. RIKU se diferencia en que no pone la generación en primer plano y limita la AI a hacer preguntas, como un editor."
+        }
+      ]
+    },
+    "books/wiley-q2-ai-licensing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133301-2.JPG"
+        },
+        {
+          "t": "p",
+          "x": "El buen desempeño del segmento de investigación de Wiley, impulsado en parte por un fuerte aumento de los ingresos por licencias de AI, compensó una nueva caída en su grupo de aprendizaje y dio lugar a un aumento del 8% de los ingresos en el trimestre cerrado el 31 de octubre. Las ventas subieron un 8.5%, hasta $457.5 millones, y el beneficio operativo creció un 5%, hasta $76.8 millones."
+        },
+        {
+          "t": "p",
+          "x": "Las ventas del grupo de aprendizaje de Wiley cayeron un 6%, hasta $135 millones. Los ingresos de investigación aumentaron un 16%, hasta $323 millones, en el trimestre. Sin contar la aportación de Emerald Publishing, que Wiley adquirió en junio, los ingresos subieron un 8%. Los envíos de artículos aumentaron un 28% y la producción publicada, un 10%."
+        },
+        {
+          "t": "p",
+          "x": "Las licencias de AI siguieron contribuyendo de forma importante al crecimiento de la división. Wiley generó $26 millones en ingresos de AI en el trimestre, frente a $6 millones un año antes, con lo que su total del primer semestre del ejercicio fiscal 2027 llegó a $40 millones y sus ingresos acumulados de AI desde 2024 superaron los $150 millones."
+        },
+        {
+          "t": "p",
+          "x": "El presidente y CEO de Wiley, Matthew Kissner, dijo que la empresa amplió su negocio de AI con nuevos acuerdos en servicios financieros y salud, y que prevé lanzar en 2027 nuevas plataformas AI-powered para clientes corporativos y académicos."
+        },
+        {
+          "t": "p",
+          "x": "Wiley reafirmó sus previsiones para el ejercicio fiscal 2027, con un crecimiento orgánico de los ingresos de un dígito bajo a medio y un crecimiento de un dígito medio en su segmento de investigación."
+        }
+      ]
+    },
+    "books/scholarlykitchen-ai-discoverability": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Charlie Rapple realiza una encuesta anónima sobre cómo la AI en el descubrimiento de información afecta a las editoriales y cómo responden estas, con una comparación de uso, configuración de crawlers / bots, metadatos, retos y prioridades. La encuesta forma parte del proyecto Taming the Crocodile, ahora en su Phase II."
+        },
+        {
+          "t": "p",
+          "x": "En la Phase I, el proyecto halló que más de un tercio del descubrimiento de información ya pasa por la AI, y que el 40% de 11,500 encuestados creía que los resúmenes de AI generados al momento en los buscadores habían sido creados o seleccionados por una persona."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/TSK_Croc_AI_third_research_discovery-1024x576.png",
+          "cap": "Más de un tercio de la búsqueda de información de investigación ya pasa por la AI"
+        },
+        {
+          "t": "p",
+          "x": "La AI ha dividido el “uso” en “bocados” más pequeños: algunas necesidades de información se satisfacen ahora antes de llegar al texto completo. Cuando la gente aún hace clic, es para verificar la exactitud, citar la fuente u obtener más información; así, aunque las editoriales han visto por lo general una caída del uso, lo que queda está “prefiltrado” y vale más. Una encuesta a bibliotecas halló que la caída del uso sigue poniendo en riesgo las suscripciones."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/TSK_Croc_library_usage_purchasing-1024x575.png",
+          "cap": "¿Qué importancia tienen hoy las métricas de uso tradicionales en las decisiones de compra? (n = 161)"
+        },
+        {
+          "t": "p",
+          "x": "Las editoriales pueden actuar ya: asegurarse de que la configuración de los crawlers refleje su estrategia editorial, de marketing y de uso, y añadir al principio secciones de estilo TL;DR para que los nuevos hallazgos sean visibles en los resúmenes agénticos. La Phase II incluye observación de usuarios, experimentos de AIO / GEO y la encuesta a editoriales, que cierra el 15 de diciembre (15th Dec)."
+        },
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/Publisher_GEO_progress-1024x496.png",
+          "cap": "¿En qué punto está con la optimización para motores de respuesta y motores generativos (AEO / GEO)?"
+        }
+      ]
+    },
+    "books/itmedia-manga-dataset-royalty": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los libros japoneses cruzan el mar como datos de entrenamiento para la AI. Una filial de negocios en el extranjero del grupo Nippan reconoció que vendió libros japoneses a la estadounidense Anthropic entre diciembre de 2024 y diciembre de '25. ¿Recibieron algo a cambio los autores de esos libros?"
+        },
+        {
+          "t": "p",
+          "x": "En Japón, el artículo 30-4 de la Ley de Derechos de Autor permite de forma amplia el uso para entrenamiento con fines de “no disfrute”. Por otro lado, en el país también empiezan a moverse contratos de RAG sobre libros, y la propia autora de este texto firmó en '26 una licencia de uso en RAG para un libro de negocios. Sin embargo, la compensación no depende de cuántas veces la AI consulte el libro: la tarifa que paga la empresa de AI se reparte a partes iguales según el número de libros que aportaron datos."
+        },
+        {
+          "t": "img",
+          "src": "https://www.itmedia.co.jp/news/article/image/2612/08/2000003743/10013833/728"
+        },
+        {
+          "t": "p",
+          "x": "En este contexto, Visual Bank intenta preparar datos para la AI obteniendo de mangakas y editoriales licencias de uso para entrenamiento y pagándoles por ello. Según una estimación conservadora, su conjunto de datos supera 1 millón de páginas, y la precisión de la detección automática de viñetas habría pasado del 67.5% a entre el 88.5% y el 91.2%. La compensación adopta la forma de una “compra única condicionada”, acordada con los titulares de derechos con la premisa de que solo se use para entrenamiento sin fines de disfrute."
+        },
+        {
+          "t": "img",
+          "src": "https://www.itmedia.co.jp/news/article/image/2612/08/2000003743/10013839/728",
+          "cap": "Cómo concibe Visual Bank los distintos usos de los datos de obras por la AI"
+        },
+        {
+          "t": "p",
+          "x": "Según Nagai, cuando se quiera usar el estilo de un autor o sus personajes en sí, lo básico debería ser que el autor lo apruebe en cada caso. Como es difícil medir con precisión cuánto se ha usado, resulta más realista fijar las condiciones de antemano para cada proyecto, y también es más fácil de entender para los titulares de derechos."
+        }
+      ]
+    },
+    "books/books-kpa-ai-pubdata": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/c46fa528-2cfe-4037-8adc-88f847945d02.jpg",
+          "cap": "Un ciudadano elige libros en una gran librería de Seúl. [Yonhap]"
+        },
+        {
+          "t": "p",
+          "x": "En medio de la polémica por la compra masiva de libros por parte de empresas de IA, una plataforma de comercio de libros para entrenamiento de IA se lanzará en Corea el día 14, informó el día 7 la Asociación Coreana de Editores. En Estados Unidos ya está surgiendo un mercado de libros para entrenar IA, con operaciones de 5.000 dólares (6,57 millones de wones) por título."
+        },
+        {
+          "t": "p",
+          "x": "La plataforma se llama ‘AI PubData’. Las editoriales pueden publicar los libros que quieran vender para entrenamiento de IA, y la asociación explicó que «el consentimiento del autor es obligatorio». Cuando una empresa de IA presenta por escrito cómo usará un libro, la solicitud se envía a la editorial y se negocia el precio. La asociación fijó como pauta ‘al menos 30 veces el precio del libro’. Si se aplica el precio medio de 21.090 wones de los libros publicados en Corea el año pasado (sin contar cómics), el mínimo por título ronda los 630.000 wones."
+        },
+        {
+          "t": "img",
+          "src": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/9bf0fdae-d958-4b68-b26e-875939f6be15.jpg",
+          "cap": "Perspectivas de AI PubData"
+        },
+        {
+          "t": "p",
+          "x": "«El año pasado, en el proyecto de modelo fundacional de IA propio, el Gobierno pagó 2 millones de wones por título a las editoriales que aportaron libros, pero desde que entraron distribuidores privados el precio ha llegado a caer hasta 300.000 wones», dijo un responsable de la asociación. La asociación planeaba presentar la plataforma el año próximo, pero adelantó su lanzamiento."
+        },
+        {
+          "t": "p",
+          "x": "Empezará la semana próxima con entre 35.000 y 60.000 títulos y prevé llegar a 200.000 en 2028. La asociación calcula que el volumen anual de operaciones alcanzará los 60.000 millones de wones en 2028 (mínimo 12.600 millones, máximo 240.000 millones)."
+        },
+        {
+          "t": "img",
+          "src": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/aa5d958b-36d0-46cd-801b-8d15996b1083.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Según una encuesta de septiembre del Consejo Coreano de Editores, el 62,7 % de las editoriales estaría dispuesto a permitir el entrenamiento de IA con sus libros a cambio de una compensación económica o bajo ciertas condiciones. En Estados Unidos, HarperCollins firmó en 2024 un acuerdo con Microsoft (MS) para ceder libros de no ficción al entrenamiento de IA. La tarifa es de 5.000 dólares por título, repartidos a partes iguales entre editorial y autor. En los Países Bajos se lanzó en junio una plataforma similar, ‘Bookfact’."
+        },
+        {
+          "t": "img",
+          "src": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/9303569c-a228-4590-a9cb-944ac7fbc067.jpg",
+          "cap": "Situación del comercio de datos para entrenar IA en el extranjero"
+        }
+      ]
     }
   }
 }

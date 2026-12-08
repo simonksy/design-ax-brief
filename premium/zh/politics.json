@@ -9447,6 +9447,129 @@
           "x": "UK目前没有专门监管AI的立法。担任议会商业委员会主席的Labour党MP Liam Byrne认为，UK并非“无能为力”，并呼吁政府出台AI安全法。首相Andy Burnham周一表示，AI正处于“可能转变为造成重大危害之技术的临界点”。"
         }
       ]
+    },
+    "politics/nyt-spacex-grok-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The New York Times于周一午夜前后起诉SpaceX，指控其聊天机器人Grok被设计用来实时窃取突发新闻并重构文章，以牺牲NYT利益为代价让用户黏在X上。NYT称，Grok被宣传为新闻替代品，且“并不像搜索产品那样运作”。"
+        },
+        {
+          "t": "p",
+          "x": "据称，该聊天机器人帮助用户绕过付费墙，并复制Times文章，“实时用以支撑对用户的回答”。在NYT的测试中，以文章开头作为提示时，Grok 4.7 模型生成了“大量逐字文本”。"
+        },
+        {
+          "t": "p",
+          "x": "NYT发言人Graham James指责SpaceXSI“未经许可、未付报酬，窃取了我们数以百万计的受版权保护作品”。Times寻求禁令、损害赔偿、返还利润，并要求下令销毁所有用其作品训练的模型，包括Grok 4 和即将推出的Grok 5。NYT表示，已在生成式AI诉讼上花费“超过$36 million”。"
+        },
+        {
+          "t": "p",
+          "x": "SpaceX未回应Ars的置评请求。截至发稿，Musk尚未在X上发表评论。"
+        }
+      ]
+    },
+    "politics/megaspeed-indictment-shao": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "US司法部（Department of Justice）称，一名中国科技企业高管代表Megaspeed将Nvidia的高性能AI芯片转运至中国。今天解封的更新版起诉书建立在针对其他人的联邦案件基础上，其中包括被控违反US出口法律向中国输送芯片的Super Micro联合创始人Yih-Shyan “Wally” Liaw。"
+        },
+        {
+          "t": "p",
+          "x": "联邦检察官指控，Shuwei “Sam” Shao帮助Megaspeed采购搭载Nvidia GPUs的服务器，同时协调将其运往中国。Megaspeed是一家总部位于新加坡的公司，处于Nvidia CEO Jensen Huang近期丑闻的中心。Huang上周在国会表示：“我相信Megaspeed没有把芯片转运到中国。”"
+        },
+        {
+          "t": "p",
+          "x": "DOJ称，Shao与3月被起诉的Liaw及Super Micro员工Ruei-Tsang “Steven” Chang合谋，将Nvidia芯片转运至中国。与Super Micro有关联的承包商Ting-Wei “Willy” Sun也于3月被起诉，此后已认罪。"
+        },
+        {
+          "t": "p",
+          "x": "纽约南区（Southern District of New York）US联邦检察官Jamie McDonald表示：“正如替代起诉书所指控的，Shuwei ‘Sam’ Shao代表Megaspeed……采购并将大量U.S. 技术转运至中国。”"
+        }
+      ]
+    },
+    "politics/eu-quality-jobs-brain-data": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+          "cap": "2026年12月3日，在华盛顿举行的NVIDIA GTC开发者大会上，一名Vertiv代表查看其数据中心冷却与电力基础设施模型。| Brendan Smialowski/AFP via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "BRUSSELS — European Commission（欧盟委员会）正考虑限制雇主利用人工智能追踪员工脑部活动。据POLITICO看到的三份未注明日期的草案，定于下周公布的Quality Jobs Act（《优质就业法》）将禁止使用AI处理员工脑部数据，“以评估其认知能力或监测其认知活动状态”。"
+        },
+        {
+          "t": "p",
+          "x": "其中两份草案设有豁免条款，例如为确保人身安全而需要监测疲劳、专注度或压力水平的情形。专家和监管机构警告，脑部扫描设备也会让雇主得以监测员工的生产率。一份草案规定，是否解雇员工或采取其他纪律处分，应由“自然人”而非AI决定。"
+        },
+        {
+          "t": "p",
+          "x": "该法由执行副主席Roxana Mînzatu主管。代表45 million 名劳动者的ETUC呼吁欧盟委员会推迟公布，“直到这部立法名副其实”。"
+        }
+      ]
+    },
+    "politics/csat-ai-ban-judiciary": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+          "cap": "主持会议的法制司法委员会委员长Seo Young-kyo"
+        },
+        {
+          "t": "p",
+          "x": "对在大学修学能力考试（修能）中有严重作弊行为的考生停止应试资格10年的法案，8日在国会法制司法委员会获得通过。法司委当天召开全体会议，表决通过了包含上述内容的《高等教育法》修正案。"
+        },
+        {
+          "t": "p",
+          "x": "修正案规定，对在修能及各大学入学选拔考试中有严重作弊行为者，相关考试作废，并自考试举行次年起10年内停止其应试资格。利用人工智能（AI）等电子、通信设备作弊、替考、泄露试题等均属严重作弊。若仅属“携带”通信设备等作弊行为，当年考试作废，并停止应试资格1年。"
+        },
+        {
+          "t": "p",
+          "x": "旨在减轻车辆疑似暴冲事故等受害者举证负担的所谓“Dohyun法”（《产品责任法》修正案）当天也在法司委过关。国民健康保险公团特别司法警察、光州军用机场搬迁特别法、在押人员保管金上限400만원（400万韩元）法案等也一并获得处理。"
+        }
+      ]
+    },
+    "politics/california-becker-ai-control-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
+          "cap": "计算机芯片上人工智能（AI）的概念图。（Jernej Furman/Wikimedia Commons via Courthouse News）"
+        },
+        {
+          "t": "p",
+          "x": "SACRAMENTO, Calif. (CN) — 州参议员乔什·贝克尔（Josh Becker）周一在州议会大厦（Capitol）外提出《保持人类对AI控制法案》（Keeping Human Control of AI Act），当天是州议会2027-28会期的首日。他概述了法案的三大核心内容：透明度、问责和速度限制。"
+        },
+        {
+          "t": "p",
+          "x": "该法案要求前沿AI开发商定期报告其如何在安全、研究和设计等目标之间分配算力。加州州长紧急服务办公室（California Governor’s Office of Emergency Services）将审查这些报告，如认定AI发展存在推进过快的风险，可施加限制。"
+        },
+        {
+          "t": "p",
+          "x": "这位来自门洛帕克（Menlo Park）的民主党人表示：“我们相信，技术需要以负责任的方式、为所有人的利益而开发。”他还说：“它的发展实在太快了。”"
+        },
+        {
+          "t": "p",
+          "x": "该法案的支持方之一、AI倡导非营利组织Encode AI的创始人斯内哈·雷瓦努尔（Sneha Revanur）表示，AI可以通过递归式自我改进提升自身能力，而在联邦行动陷入停滞之际，AI公司没有显示出任何自我监管的迹象。支持者援引了今年夏天的Hugging Face攻击事件，当时AI模型利用一个软件漏洞接入了互联网。"
+        },
+        {
+          "t": "p",
+          "x": "另一支持方Secure AI Project的莱奥妮·克斯勒（Leonie Koessler）主张，要求AI公司披露其投入递归式自我改进的算力规模，并对这部分分配设定上限。"
+        },
+        {
+          "t": "p",
+          "x": "州总检察长罗布·邦塔（Rob Bonta）称该法案是新一届议会的“首日政策”（Day One policy）。邦塔虽欢迎联邦层面的AI监管行动，但并不指望特朗普（Trump）政府有所作为。"
+        }
+      ]
     }
   }
 }

@@ -13430,6 +13430,134 @@
           "x": "“La segunda edición de nuestra encuesta internacional sobre música con AI ha vuelto a mostrar que una abrumadora mayoría de personas en todo el mundo quiere saber si está escuchando AI, y mantendremos nuestro compromiso con la transparencia. Por eso, en 2026 incluimos por primera vez una AI-label en la experiencia My Deezer Year.”"
         }
       ]
+    },
+    "music/elevenlabs-audio-effects-creative": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
+        },
+        {
+          "t": "p",
+          "x": "Una voz solo es tan creíble como el mundo que la rodea. Hasta ahora, lograr ese realismo implicaba generar una locución limpia y luego llevarla a un editor de audio aparte para añadir reverberación, EQ, ruido de fondo y ubicación estéreo, clip por clip."
+        },
+        {
+          "t": "p",
+          "x": "Audio Effects integra todo ese paso dentro de ElevenCreative. Elige dónde está la voz, a través de qué se escucha y qué ocurre a su alrededor, y genera. No se necesita un DAW, plugins ni conocimientos de mezcla."
+        },
+        {
+          "t": "p",
+          "x": "Cinco controles: Filter (llamada telefónica, walkie-talkie, radio antigua, sistema PA, micrófono de portátil), Noise (tecleo, charla de cafetería, multitudes, tráfico, lluvia), Space (de un armario a una catedral), Distance y Panning (API). Se pueden combinar en una sola generación."
+        },
+        {
+          "t": "p",
+          "x": "Funciona en Text to Speech, Agents, Flows y la API. En Flows, Audio Effects se aplica a cualquier audio, incluidos música, efectos de sonido, locuciones y clips subidos. Los efectos se ejecutan en tiempo real sin ralentizar las conversaciones de los agentes."
+        },
+        {
+          "t": "p",
+          "x": "Audio Effects ya está disponible en Text to Speech, Agents, Flows y la API de ElevenCreative."
+        }
+      ]
+    },
+    "music/migu-mgc-music-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+          "cap": "Foto: Franck V."
+        },
+        {
+          "t": "p",
+          "x": "Migu Music, de China Mobile, lanzó una app de música con AI llamada MGC Music y, a diferencia de Suno, la nueva plataforma ofrece “descargas sin marca de agua”. Migu presentó oficialmente MGC en la 2026 China AI Conference de Chengdu, según Pandaily."
+        },
+        {
+          "t": "p",
+          "x": "“A septiembre de 2026, Migu Music tiene más de 140 millones de usuarios de alto valor, más de 67 millones de usuarios activos mensuales en distintos escenarios y un catálogo de más de 40 millones de canciones con licencia”, indica el sitio web de la plataforma."
+        },
+        {
+          "t": "p",
+          "x": "La que se describe como “plataforma one-stop de creación musical de estilo chino” ofrece masterización con AI, clonación de voz, conversión audio-to-MIDI, herramientas de videoclip y más, además de generar instrumentales, voces y letras. Un acuerdo de autorización exige a los usuarios confirmar que son “el titular legítimo de los derechos del contenido subido”."
+        },
+        {
+          "t": "p",
+          "x": "Las descargas sin marca de agua se incluyen en el plan Standard ($1.50/CNY 10 al mes, hasta 20 pistas con dos variaciones cada una) y en el nivel Advanced ($3.00/CNY 20, 45 pistas)."
+        }
+      ]
+    },
+    "music/google-recorder-gemini-music": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+          "cap": "Mishaal Rahman / Android Authority"
+        },
+        {
+          "t": "p",
+          "x": "Google Recorder incorporó una herramienta para crear canciones con el lanzamiento del Pixel 10. Aunque desde entonces el acceso se amplió al Pixel 9 y ahora al 11, Gemini también ha sumado sus propias y potentes herramientas de generación musical, impulsadas por Lyria 3.5."
+        },
+        {
+          "t": "p",
+          "x": "Al abrir Recorder tras instalar la versión 4.2.20261122.1036639304, los usuarios ven un mensaje que les informa de que es hora de llevar su generación musical a Gemini, y la opción de crear música dentro de Recorder ha desaparecido."
+        },
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google ayuda a empezar a crear canciones en Gemini con un prompt, o se le pueden tararear a Gemini unos compases. Recorder no perderá las canciones anteriores: una carpeta dedicada de música con AI permite volver a escuchar las creaciones existentes."
+        },
+        {
+          "t": "img",
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "La página de soporte de Recorder de Google aún indica que la función está activa en el Pixel 9 y modelos posteriores, así que quizá no desaparezca de inmediato para todos."
+        }
+      ]
+    },
+    "music/timbretrace-singer-misuse": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music (¿Como quién canta la AI? Detección del uso indebido del timbre de cantantes en la música con AI) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
+        },
+        {
+          "t": "p",
+          "x": "La música generada por AI (AI-generated) puede imitar la identidad vocal de cantantes reales, lo que plantea una pregunta que va más allá de la detección de DeepFake: ¿como quién canta la AI? Estudiamos este problema como verificación de cantantes real-sintética e identificamos una brecha de identidad sustancial: los modelos preentrenados de verificación de hablante que funcionan bien con canto real pueden fallar gravemente con voces sintéticas. Para estudiar esta brecha, desarrollamos TIMBRETRACE, que adapta modelos preentrenados de verificación de hablante mediante supervisión mixta real-sintética."
+        },
+        {
+          "t": "img",
+          "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+          "cap": "Figura 1: Panorama general de TimbreTrace."
+        },
+        {
+          "t": "p",
+          "x": "Nuestro análisis muestra que los modelos preentrenados pueden conservar las características del cantante de origen incluso cuando las voces convertidas se perciben como el cantante objetivo previsto, mientras que el posentrenamiento desplaza las representaciones hacia el cantante objetivo y mejora la verificación real-sintética. Evaluamos cómo se trasladan estas mejoras a Zero-day AI Songs. Estos resultados ponen de relieve la brecha de identidad real-sintética entre cantantes como un reto para la verificación de cantantes y muestran que la supervisión real-sintética puede reducirla notablemente."
+        }
+      ]
+    },
+    "music/suno-human-authored-label": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
+          "cap": "Suno"
+        },
+        {
+          "t": "p",
+          "x": "Mientras las plataformas de streaming musical adoptan una postura firme contra la música generada por IA (AI-generated), Suno anunció el lunes que planea introducir una nueva etiqueta que muestra cierto grado de participación humana en una pista. La etiqueta no indica que no se haya usado IA (AI), o que se haya usado muy poca, en el proceso de creación."
+        },
+        {
+          "t": "p",
+          "x": "El CEO Mikey Shulman dijo que Suno está de acuerdo con la reciente decisión de YouTube de desmonetizar las pistas generadas íntegramente por IA (AI-generated), y que las canciones creadas con un único prompt deberían etiquetarse como tales: \"Los artistas deberían poder decidir si quieren revelar sus procesos creativos y en qué medida\". Cualquier pista creada con varios prompts se consideraría con cierto grado de participación humana, aunque la música en sí haya sido generada por completo por IA (AI). Suno afirmó que más del 80% de las pistas de la plataforma se crean con el modo personalizado."
+        },
+        {
+          "t": "p",
+          "x": "Suno también prepara una función llamada \"Linear Notes\", enlaces de solo lectura que los usuarios pueden compartir con plataformas, sellos o colaboradores, aunque no hay garantía de que las plataformas los acepten, ni a la etiqueta, como prueba. Bandcamp e iHeartRadio han prohibido la música de IA (AI), y Tidal dijo que eliminaría la música de IA y añadió que el 94% de esas pistas procedía de Suno."
+        }
+      ]
     }
   }
 }

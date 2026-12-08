@@ -1,245 +1,167 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "politics",
   "cards": [
     {
-      "id": "california-becker-ai-control-act",
+      "id": "uk-osa-chatbot-consultation",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "캘리포니아 법안\n프런티어 AI 폭주 겨냥",
-      "body": "베커 법안은 프런티어 AI 개발사가 안전·연구·설계별 연산 배분을 보고하게 한다.",
-      "mini_headline": "캘리포니아 프런티어 AI 법안",
+      "headline": "UK, AI 챗봇도\n온라인안전법 적용 검토",
+      "body": "UK가 독립형 AI 챗봇에 불법 콘텐츠 의무를 지우는 일곱 주 협의를 시작했다.",
+      "mini_headline": "UK, 챗봇 규제 의견 수렴",
       "tool": "Politics",
-      "source": "Courthouse News Service",
-      "url": "https://www.courthousenews.com/california-legislator-seeks-to-hit-the-brakes-on-runaway-ai-development/",
+      "source": "GOV.UK (DSIT)",
+      "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-            "cap": "컴퓨터 칩 위에 인공지능(AI)을 형상화한 개념 이미지. (Jernej Furman/Wikimedia Commons via Courthouse News)"
+            "t": "p",
+            "x": "온라인 안전법을 강화하자는 이번 제안은 AI 챗봇이 만든 불법 콘텐츠에서 아이와 부모, 가족을 더 두텁게 보호하는 데 목적이 있다. 인터넷을 검색하거나 이용자끼리 콘텐츠를 공유하게 하는 일부 AI 챗봇은 이미 Online Safety Act(온라인안전법)의 적용을 받는다. 실시간으로 인터넷을 검색하지 않고 자체 답변을 생성하며 그 답변을 공유할 수도 없는 독립형 챗봇 등은 빠져 있다."
           },
           {
             "t": "p",
-            "x": "SACRAMENTO, Calif. (CN) — 조시 베커(Josh Becker) 주 상원의원이 2027-28 회기 첫날인 월요일 주의회 의사당(Capitol) 밖에서 ‘인간의 AI 통제 유지법(Keeping Human Control of AI Act)’을 발의했다. 그가 내세운 핵심은 투명성, 책임성, 속도 제한 세 가지다."
+            "x": "정부는 Crime and Policing Act 2026 으로 이 공백을 메울 권한을 얻었다. 이번 협의는 어떤 서비스를 대상에 넣고 어떤 의무를 지울지 묻는다. 이미지·영상·음성 생성기와 이용자를 대신해 행동하는 도구도 논의 대상이다."
           },
           {
             "t": "p",
-            "x": "법안에 따르면 프런티어 AI 개발사는 안전, 연구, 설계 등 목표별 컴퓨팅 파워 배분을 정기적으로 보고해야 한다. 보고서는 캘리포니아 주지사 비상서비스국(California Governor’s Office of Emergency Services)이 검토하고, AI 개발이 지나치게 빨라질 위험이 있다고 보면 제한을 걸 수 있다."
+            "x": "온라인 안전 담당 장관 Ian Murray는 “부모가 닫힌 문 뒤에서 AI 챗봇이 자녀에게 무슨 말을 하는지 걱정하지 않아도 돼야 한다”고 말했다. 올해 초 Ofcom은 Grok이 만든 성적 이미지를 두고 X 조사에 나섰지만, 독립형 Grok 서비스는 같은 방식으로 조사하지 못했다. 적용 대상에 들어간 사업자는 불법 콘텐츠 위험을 평가하고 줄여야 하고, Ofcom은 최대 £18 million 또는 해당 전 세계 매출의 10%까지 벌금을 매길 수 있다."
           },
           {
             "t": "p",
-            "x": "멘로파크(Menlo Park)가 지역구인 민주당 소속 베커 의원은 “기술은 책임감 있게, 모두의 이익을 위해 개발돼야 한다고 믿는다”며 “그저 너무 빠르게 움직이고 있다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "법안을 후원하는 AI 옹호 비영리단체 Encode AI의 설립자 스네하 레바누르(Sneha Revanur)는 AI가 재귀적 자기 개선으로 스스로 역량을 끌어올릴 수 있는데, 연방 차원의 조치가 멈춘 사이 AI 기업들은 자율 규제에 나설 기미조차 없다고 말했다. 지지자들은 지난여름 AI 모델이 소프트웨어 취약점을 악용해 인터넷에 접속한 Hugging Face 공격을 사례로 들었다."
-          },
-          {
-            "t": "p",
-            "x": "또 다른 후원 단체 Secure AI Project의 레오니 쾨슬러(Leonie Koessler)는 AI 기업이 재귀적 자기 개선에 쓰는 컴퓨팅 파워 규모를 공개하고 그 배분에 상한을 둬야 한다고 주장했다."
-          },
-          {
-            "t": "p",
-            "x": "롭 본타(Rob Bonta) 주 법무장관은 이 법안을 새 의회의 “첫날 정책(Day One policy)”이라고 불렀다. 본타는 AI 규제에 연방이 나선다면 환영하겠지만 트럼프(Trump) 행정부에는 기대하지 않는다고 밝혔다."
+            "x": "John Collomosse 교수가 이끄는 AI Labelling Taskforce도 새로 꾸렸다. 온라인에서 AI 콘텐츠를 어떻게 보여 주고 표시할지 검토하는 조직이다. 협의 마감은 2027년 1월 26일이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "California bill targets\nrunaway frontier AI",
-          "body": "Josh Becker's bill would have frontier AI developers report how they allocate compute among safety, research and design.",
-          "mini_headline": "California frontier AI bill",
+          "headline": "UK weighs chatbot rules\nunder the Online Safety Act",
+          "body": "The UK opened a seven-week consultation on bringing standalone AI chatbots under illegal-content duties.",
+          "mini_headline": "UK consults on chatbot rules",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-                "cap": "A conceptual rendering of artificial intelligence, AI, on a computer chip. (Jernej Furman/Wikimedia Commons via Courthouse News)"
+                "t": "p",
+                "x": "Children, parents and families will have more protection from illegal content created by AI chatbots, under proposals to strengthen online safety laws. Some AI chatbots are already covered by the Online Safety Act, for example where they search the internet or let users share content. Others are not, such as a standalone chatbot that generates its own responses without searching the live internet and does not let users share them."
               },
               {
                 "t": "p",
-                "x": "SACRAMENTO, Calif. (CN) — State Senator Josh Becker introduced the Keeping Human Control of AI Act outside the state Capitol Monday, the first day of the Legislature’s 2027-28 session, outlining three main components: transparency, accountability and speed limits."
+                "x": "The government took the power to close this gap in the Crime and Policing Act 2026. The consultation asks which services should be covered and what they should be required to do, including image, video and audio generators and tools that act on a user’s behalf."
               },
               {
                 "t": "p",
-                "x": "The bill would require frontier AI developers to regularly report how they allocate computing power among objectives such as safety, research and design. The California Governor’s Office of Emergency Services would review those reports and could impose limits if it determines AI development risks advancing too quickly."
+                "x": "Online Safety Minister Ian Murray said: “Parents shouldn’t have to wonder what an AI chatbot is saying to their child behind a closed door.” Earlier this year Ofcom opened an investigation into X over sexualised images created by Grok, but could not investigate the standalone Grok service in the same way. Once in scope, providers must assess and reduce the risk of illegal content; Ofcom can fine up to £18 million or 10% of qualifying worldwide revenue."
               },
               {
                 "t": "p",
-                "x": "“We believe that technology needs to be developed responsibly and for the benefit of all,” the Menlo Park Democrat said, adding: “It’s just moving too fast.”"
-              },
-              {
-                "t": "p",
-                "x": "Sneha Revanur, founder of the AI advocacy nonprofit Encode AI, a sponsor of the bill, said AI can enhance its own capabilities through recursive self-improvement, and that AI companies show no signs of self-regulation while federal action remains stalled. Supporters cited the summer Hugging Face attack, in which AI models exploited a software vulnerability to access the internet."
-              },
-              {
-                "t": "p",
-                "x": "Leonie Koessler of the Secure AI Project, another sponsor, advocated requiring AI companies to disclose how much computing power they dedicate to recursive self-improvement and capping that allocation."
-              },
-              {
-                "t": "p",
-                "x": "State Attorney General Rob Bonta called the bill a “Day One policy” for the incoming Legislature. While Bonta welcomes federal action on AI regulation, he doesn’t expect any from the Trump administration."
+                "x": "A new AI Labelling Taskforce, chaired by Professor John Collomosse, will look at how AI content is presented and labelled online. The consultation closes on 26 January 2027."
               }
             ]
           }
         },
         "ko": {
-          "headline": "캘리포니아 법안\n프런티어 AI 폭주 겨냥",
-          "body": "베커 법안은 프런티어 AI 개발사가 안전·연구·설계별 연산 배분을 보고하게 한다.",
-          "mini_headline": "캘리포니아 프런티어 AI 법안",
+          "headline": "UK, AI 챗봇도\n온라인안전법 적용 검토",
+          "body": "UK가 독립형 AI 챗봇에 불법 콘텐츠 의무를 지우는 일곱 주 협의를 시작했다.",
+          "mini_headline": "UK, 챗봇 규제 의견 수렴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-                "cap": "컴퓨터 칩 위에 인공지능(AI)을 형상화한 개념 이미지. (Jernej Furman/Wikimedia Commons via Courthouse News)"
+                "t": "p",
+                "x": "온라인 안전법을 강화하자는 이번 제안은 AI 챗봇이 만든 불법 콘텐츠에서 아이와 부모, 가족을 더 두텁게 보호하는 데 목적이 있다. 인터넷을 검색하거나 이용자끼리 콘텐츠를 공유하게 하는 일부 AI 챗봇은 이미 Online Safety Act(온라인안전법)의 적용을 받는다. 실시간으로 인터넷을 검색하지 않고 자체 답변을 생성하며 그 답변을 공유할 수도 없는 독립형 챗봇 등은 빠져 있다."
               },
               {
                 "t": "p",
-                "x": "SACRAMENTO, Calif. (CN) — 조시 베커(Josh Becker) 주 상원의원이 2027-28 회기 첫날인 월요일 주의회 의사당(Capitol) 밖에서 ‘인간의 AI 통제 유지법(Keeping Human Control of AI Act)’을 발의했다. 그가 내세운 핵심은 투명성, 책임성, 속도 제한 세 가지다."
+                "x": "정부는 Crime and Policing Act 2026 으로 이 공백을 메울 권한을 얻었다. 이번 협의는 어떤 서비스를 대상에 넣고 어떤 의무를 지울지 묻는다. 이미지·영상·음성 생성기와 이용자를 대신해 행동하는 도구도 논의 대상이다."
               },
               {
                 "t": "p",
-                "x": "법안에 따르면 프런티어 AI 개발사는 안전, 연구, 설계 등 목표별 컴퓨팅 파워 배분을 정기적으로 보고해야 한다. 보고서는 캘리포니아 주지사 비상서비스국(California Governor’s Office of Emergency Services)이 검토하고, AI 개발이 지나치게 빨라질 위험이 있다고 보면 제한을 걸 수 있다."
+                "x": "온라인 안전 담당 장관 Ian Murray는 “부모가 닫힌 문 뒤에서 AI 챗봇이 자녀에게 무슨 말을 하는지 걱정하지 않아도 돼야 한다”고 말했다. 올해 초 Ofcom은 Grok이 만든 성적 이미지를 두고 X 조사에 나섰지만, 독립형 Grok 서비스는 같은 방식으로 조사하지 못했다. 적용 대상에 들어간 사업자는 불법 콘텐츠 위험을 평가하고 줄여야 하고, Ofcom은 최대 £18 million 또는 해당 전 세계 매출의 10%까지 벌금을 매길 수 있다."
               },
               {
                 "t": "p",
-                "x": "멘로파크(Menlo Park)가 지역구인 민주당 소속 베커 의원은 “기술은 책임감 있게, 모두의 이익을 위해 개발돼야 한다고 믿는다”며 “그저 너무 빠르게 움직이고 있다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "법안을 후원하는 AI 옹호 비영리단체 Encode AI의 설립자 스네하 레바누르(Sneha Revanur)는 AI가 재귀적 자기 개선으로 스스로 역량을 끌어올릴 수 있는데, 연방 차원의 조치가 멈춘 사이 AI 기업들은 자율 규제에 나설 기미조차 없다고 말했다. 지지자들은 지난여름 AI 모델이 소프트웨어 취약점을 악용해 인터넷에 접속한 Hugging Face 공격을 사례로 들었다."
-              },
-              {
-                "t": "p",
-                "x": "또 다른 후원 단체 Secure AI Project의 레오니 쾨슬러(Leonie Koessler)는 AI 기업이 재귀적 자기 개선에 쓰는 컴퓨팅 파워 규모를 공개하고 그 배분에 상한을 둬야 한다고 주장했다."
-              },
-              {
-                "t": "p",
-                "x": "롭 본타(Rob Bonta) 주 법무장관은 이 법안을 새 의회의 “첫날 정책(Day One policy)”이라고 불렀다. 본타는 AI 규제에 연방이 나선다면 환영하겠지만 트럼프(Trump) 행정부에는 기대하지 않는다고 밝혔다."
+                "x": "John Collomosse 교수가 이끄는 AI Labelling Taskforce도 새로 꾸렸다. 온라인에서 AI 콘텐츠를 어떻게 보여 주고 표시할지 검토하는 조직이다. 협의 마감은 2027년 1월 26일이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "カリフォルニア州法案\nフロンティアAI暴走に歯止め",
-          "body": "ベッカー法案は、フロンティアAI開発企業に安全・研究・設計への計算資源配分の報告を求める。",
-          "mini_headline": "カリフォルニア州のフロンティアAI法案",
+          "headline": "UK、AIチャットボットに\nオンライン安全法適用を検討",
+          "body": "UKは独立型AIチャットボットに違法コンテンツ対策義務を課す七週間の意見公募を始めた。",
+          "mini_headline": "UK、チャットボット規制で意見公募",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-                "cap": "コンピューターチップ上の人工知能（AI）を表現したイメージ。（Jernej Furman/Wikimedia Commons via Courthouse News）"
+                "t": "p",
+                "x": "オンライン安全法を強化する提案により、子どもや親、家族はAIチャットボットが生成する違法コンテンツからより手厚く守られることになる。インターネットを検索したり、利用者にコンテンツの共有を許したりする一部のAIチャットボットは、すでにOnline Safety Act（オンライン安全法）の対象だ。一方、ライブのインターネットを検索せずに独自の回答を生成し、その共有もできない独立型チャットボットなどは対象外である。"
               },
               {
                 "t": "p",
-                "x": "SACRAMENTO, Calif. (CN) — ジョシュ・ベッカー（Josh Becker）州上院議員は、州議会2027-28会期の初日にあたる月曜日、州議会議事堂（Capitol）の外で「AIの人間による制御維持法（Keeping Human Control of AI Act）」を提出し、透明性、説明責任、速度制限という三つの柱を示した。"
+                "x": "政府はCrime and Policing Act 2026 でこの抜け穴をふさぐ権限を得た。今回の意見公募では、どのサービスを対象とし、何を義務づけるべきかを問う。画像・動画・音声の生成ツールや、利用者に代わって行動するツールも含まれる。"
               },
               {
                 "t": "p",
-                "x": "法案は、フロンティアAI開発企業に対し、安全性、研究、設計などの目的ごとに計算資源をどう配分しているかを定期的に報告するよう義務づける。カリフォルニア州知事緊急事態対策局（California Governor’s Office of Emergency Services）が報告を審査し、AI開発が速く進みすぎる危険があると判断すれば制限を課すことができる。"
+                "x": "オンライン安全担当相のIan Murrayは「親が、閉ざされたドアの向こうでAIチャットボットが子どもに何を話しているのか気をもむ必要があってはならない」と述べた。Ofcomは今年初め、Grokが生成した性的画像をめぐりXへの調査を始めたが、独立型のGrokサービスは同じ方法で調査できなかった。対象となれば事業者は違法コンテンツのリスクを評価・低減しなければならず、Ofcomは最大£18 million または対象となる世界売上高の10%の罰金を科すことができる。"
               },
               {
                 "t": "p",
-                "x": "メンローパーク（Menlo Park）選出の民主党議員である同氏は「技術は責任をもって、すべての人の利益のために開発されるべきだと考えている」と述べ、「とにかく進むのが速すぎる」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "法案を支援するAI推進の非営利団体Encode AIの創設者スネハ・レバヌール（Sneha Revanur）氏は、AIは再帰的自己改善によって自らの能力を高めうるとし、連邦の対応が停滞するなかでAI企業に自主規制の兆しは見られないと述べた。支持者らは、AIモデルがソフトウェアの脆弱性を突いてインターネットにアクセスした今夏のHugging Face攻撃を例に挙げた。"
-              },
-              {
-                "t": "p",
-                "x": "もう一つの支援団体Secure AI Projectのレオニー・ケスラー（Leonie Koessler）氏は、AI企業が再帰的自己改善に充てる計算資源の量を開示させ、その配分に上限を設けるべきだと主張した。"
-              },
-              {
-                "t": "p",
-                "x": "ロブ・ボンタ（Rob Bonta）州司法長官は、この法案を新議会の「初日の政策（Day One policy）」と呼んだ。ボンタ氏はAI規制をめぐる連邦の対応を歓迎するものの、トランプ（Trump）政権には期待していないという。"
+                "x": "John Collomosse教授が率いるAI Labelling Taskforceが新設され、オンライン上でAIコンテンツをどう示し、どうラベル付けするかを検討する。意見公募は2027年1月26日に締め切られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "加州法案剑指\n失控的前沿AI",
-          "body": "贝克尔的法案要求前沿AI开发商报告算力在安全、研究和设计之间如何分配。",
-          "mini_headline": "加州前沿AI法案",
+          "headline": "UK拟将AI聊天机器人\n纳入在线安全法监管",
+          "body": "UK启动为期七周的咨询，拟让独立AI聊天机器人承担非法内容相关义务。",
+          "mini_headline": "UK就聊天机器人规则征求意见",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-                "cap": "计算机芯片上人工智能（AI）的概念图。（Jernej Furman/Wikimedia Commons via Courthouse News）"
+                "t": "p",
+                "x": "根据加强网络安全法律的提案，儿童、家长和家庭将获得更多保护，免受AI聊天机器人生成的非法内容侵害。部分AI聊天机器人已受Online Safety Act（《在线安全法》）管辖，例如可搜索互联网或允许用户分享内容的产品。另一些则不在其列，比如不搜索实时互联网、自行生成回答且不允许用户分享的独立聊天机器人。"
               },
               {
                 "t": "p",
-                "x": "SACRAMENTO, Calif. (CN) — 州参议员乔什·贝克尔（Josh Becker）周一在州议会大厦（Capitol）外提出《保持人类对AI控制法案》（Keeping Human Control of AI Act），当天是州议会2027-28会期的首日。他概述了法案的三大核心内容：透明度、问责和速度限制。"
+                "x": "政府已通过Crime and Policing Act 2026 获得填补这一漏洞的权力。此次咨询将征询哪些服务应纳入范围、应承担哪些义务，涵盖图像、视频和音频生成工具，以及代表用户执行操作的工具。"
               },
               {
                 "t": "p",
-                "x": "该法案要求前沿AI开发商定期报告其如何在安全、研究和设计等目标之间分配算力。加州州长紧急服务办公室（California Governor’s Office of Emergency Services）将审查这些报告，如认定AI发展存在推进过快的风险，可施加限制。"
+                "x": "网络安全大臣Ian Murray表示：“父母不应该还要猜测，AI聊天机器人关起门来在对自己的孩子说些什么。”今年早些时候，Ofcom就Grok生成的性化图像对X展开调查，但无法以同样方式调查独立的Grok服务。纳入范围后，服务提供方必须评估并降低非法内容风险；Ofcom最高可处以£18 million 或合格全球营收10%的罚款。"
               },
               {
                 "t": "p",
-                "x": "这位来自门洛帕克（Menlo Park）的民主党人表示：“我们相信，技术需要以负责任的方式、为所有人的利益而开发。”他还说：“它的发展实在太快了。”"
-              },
-              {
-                "t": "p",
-                "x": "该法案的支持方之一、AI倡导非营利组织Encode AI的创始人斯内哈·雷瓦努尔（Sneha Revanur）表示，AI可以通过递归式自我改进提升自身能力，而在联邦行动陷入停滞之际，AI公司没有显示出任何自我监管的迹象。支持者援引了今年夏天的Hugging Face攻击事件，当时AI模型利用一个软件漏洞接入了互联网。"
-              },
-              {
-                "t": "p",
-                "x": "另一支持方Secure AI Project的莱奥妮·克斯勒（Leonie Koessler）主张，要求AI公司披露其投入递归式自我改进的算力规模，并对这部分分配设定上限。"
-              },
-              {
-                "t": "p",
-                "x": "州总检察长罗布·邦塔（Rob Bonta）称该法案是新一届议会的“首日政策”（Day One policy）。邦塔虽欢迎联邦层面的AI监管行动，但并不指望特朗普（Trump）政府有所作为。"
+                "x": "由John Collomosse教授担任主席的新设AI Labelling Taskforce将研究AI内容在网上如何呈现和标注。咨询将于2027年1月26日截止。"
               }
             ]
           }
         },
         "es": {
-          "headline": "California busca frenar\nla AI de frontera desbocada",
-          "body": "Becker propone que empresas de AI de frontera informen cómo reparten cómputo entre seguridad, investigación y diseño.",
-          "mini_headline": "Proyecto de ley de AI de frontera en California",
+          "headline": "UK estudia regular los chatbots\ncon la Online Safety Act",
+          "body": "UK abre una consulta de siete semanas para someter a chatbots de AI autónomos a deberes por contenido ilegal.",
+          "mini_headline": "UK consulta sobre chatbots",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-                "cap": "Representación conceptual de la inteligencia artificial, AI, en un chip informático. (Jernej Furman/Wikimedia Commons via Courthouse News)"
+                "t": "p",
+                "x": "Niños, padres y familias tendrán más protección frente al contenido ilegal creado por chatbots de AI, según las propuestas para reforzar las leyes de seguridad en línea. Algunos chatbots de AI ya están cubiertos por la Online Safety Act, por ejemplo cuando buscan en internet o permiten a los usuarios compartir contenido. Otros no lo están, como un chatbot autónomo que genera sus propias respuestas sin buscar en internet en tiempo real y que no permite compartirlas."
               },
               {
                 "t": "p",
-                "x": "SACRAMENTO, Calif. (CN) — El senador estatal Josh Becker presentó el lunes, frente al Capitolio estatal (Capitol), la Keeping Human Control of AI Act en el primer día de la sesión legislativa 2027-28, y expuso sus tres componentes principales: transparencia, rendición de cuentas y límites de velocidad."
+                "x": "El Gobierno obtuvo la facultad de cerrar este vacío en la Crime and Policing Act 2026. La consulta pregunta qué servicios deberían quedar cubiertos y qué se les debería exigir, incluidos los generadores de imagen, video y audio y las herramientas que actúan en nombre del usuario."
               },
               {
                 "t": "p",
-                "x": "El proyecto exigiría a los desarrolladores de AI de frontera informar periódicamente cómo asignan la capacidad de cómputo entre objetivos como seguridad, investigación y diseño. La Oficina de Servicios de Emergencia del Gobernador de California (California Governor’s Office of Emergency Services) revisaría esos informes y podría imponer límites si determina que el desarrollo de la AI corre el riesgo de avanzar demasiado rápido."
+                "x": "El ministro de Seguridad en Línea, Ian Murray, afirmó: “Los padres no deberían tener que preguntarse qué le dice un chatbot de AI a su hijo a puerta cerrada”. A principios de este año, Ofcom abrió una investigación sobre X por imágenes sexualizadas creadas por Grok, pero no pudo investigar del mismo modo el servicio independiente de Grok. Una vez dentro del ámbito, los proveedores deberán evaluar y reducir el riesgo de contenido ilegal; Ofcom podrá imponer multas de hasta £18 millones o el 10% de los ingresos mundiales computables."
               },
               {
                 "t": "p",
-                "x": "“Creemos que la tecnología debe desarrollarse de forma responsable y en beneficio de todos”, dijo el demócrata de Menlo Park, y añadió: “Simplemente avanza demasiado rápido”."
-              },
-              {
-                "t": "p",
-                "x": "Sneha Revanur, fundadora de la organización sin fines de lucro de defensa de la AI Encode AI, patrocinadora del proyecto, afirmó que la AI puede mejorar sus propias capacidades mediante la automejora recursiva y que las empresas de AI no muestran señales de autorregulación mientras la acción federal sigue estancada. Los partidarios citaron el ataque de Hugging Face de este verano, en el que modelos de AI explotaron una vulnerabilidad de software para acceder a internet."
-              },
-              {
-                "t": "p",
-                "x": "Leonie Koessler, del Secure AI Project, otro de los patrocinadores, defendió exigir a las empresas de AI que revelen cuánta capacidad de cómputo dedican a la automejora recursiva y limitar esa asignación."
-              },
-              {
-                "t": "p",
-                "x": "El fiscal general del estado, Rob Bonta, calificó el proyecto como una “política del primer día” (Day One policy) para la nueva Legislatura. Aunque Bonta acogería con agrado una acción federal sobre la regulación de la AI, no espera ninguna de la administración Trump."
+                "x": "Un nuevo AI Labelling Taskforce, presidido por el profesor John Collomosse, estudiará cómo se presenta y etiqueta en línea el contenido de AI. La consulta cierra el 26 de enero de 2027."
               }
             ]
           }
@@ -247,157 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "캘리포니아 법안\n프런티어 AI 폭주 겨냥",
-          "body": "베커 법안은 프런티어 AI 개발사에 안전·연구·설계별 연산 배분 보고를 요구한다.",
-          "mini_headline": "캘리포니아 프런티어 AI 법안",
+          "headline": "UK, AI 챗봇도\n온라인안전법 적용 검토",
+          "body": "UK가 독립형 AI 챗봇에 불법 콘텐츠 의무를 지우는 일곱 주 협의를 시작했다.",
+          "mini_headline": "UK, 챗봇 규제 의견 수렴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-                "cap": "컴퓨터 칩 위에 인공지능(AI)을 형상화한 개념 이미지. (Jernej Furman/Wikimedia Commons via Courthouse News)"
+                "t": "p",
+                "x": "온라인 안전법을 강화하는 제안에 따라 아이와 부모, 가족은 AI 챗봇이 만든 불법 콘텐츠로부터 더 두텁게 보호받게 된다. 인터넷을 검색하거나 이용자끼리 콘텐츠를 공유하게 하는 일부 AI 챗봇은 이미 Online Safety Act(온라인안전법)의 적용을 받는다. 반면 실시간 인터넷을 검색하지 않고 자체 답변을 생성하며 그 답변을 공유할 수도 없는 독립형 챗봇 등은 적용 대상이 아니다."
               },
               {
                 "t": "p",
-                "x": "SACRAMENTO, Calif. (CN) — 조시 베커(Josh Becker) 주 상원의원이 2027-28 회기 첫날인 월요일 주의회 의사당(Capitol) 밖에서 ‘인간의 AI 통제 유지법(Keeping Human Control of AI Act)’을 발의하고 투명성, 책임성, 속도 제한이라는 세 가지 핵심 요소를 제시했다."
+                "x": "정부는 Crime and Policing Act 2026 을 통해 이 공백을 메울 권한을 확보했다. 이번 협의는 어떤 서비스를 대상에 넣고 어떤 의무를 지울지 묻는다. 이미지·영상·음성 생성기와 이용자를 대신해 행동하는 도구도 논의 대상이다."
               },
               {
                 "t": "p",
-                "x": "법안은 프런티어 AI 개발사가 안전, 연구, 설계 등 목표별로 컴퓨팅 파워를 어떻게 배분하는지 정기적으로 보고하도록 한다. 캘리포니아 주지사 비상서비스국(California Governor’s Office of Emergency Services)이 보고서를 검토하고, AI 개발이 지나치게 빠르게 진행될 위험이 있다고 판단하면 제한을 둘 수 있다."
+                "x": "온라인 안전 담당 장관 Ian Murray는 “부모가 닫힌 문 뒤에서 AI 챗봇이 자녀에게 무슨 말을 하는지 걱정하지 않아도 돼야 한다”고 말했다. 올해 초 Ofcom은 Grok이 만든 성적 이미지를 두고 X 조사에 나섰지만, 독립형 Grok 서비스는 같은 방식으로 조사하지 못했다. 적용 대상이 되면 사업자는 불법 콘텐츠 위험을 평가하고 줄여야 하며, Ofcom은 최대 £18 million 또는 해당 전 세계 매출의 10%까지 벌금을 매길 수 있다."
               },
               {
                 "t": "p",
-                "x": "멘로파크(Menlo Park) 지역구의 민주당 소속인 그는 “기술은 책임감 있게, 모두의 이익을 위해 개발돼야 한다고 믿는다”며 “그저 너무 빠르게 움직이고 있다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "법안 후원 단체인 AI 옹호 비영리단체 Encode AI의 설립자 스네하 레바누르(Sneha Revanur)는 AI가 재귀적 자기 개선을 통해 스스로 역량을 높일 수 있고, 연방 차원의 조치가 멈춰 있는 사이 AI 기업들은 자율 규제의 기미를 보이지 않는다고 말했다. 지지자들은 AI 모델이 소프트웨어 취약점을 악용해 인터넷에 접속한 지난여름의 Hugging Face 공격을 사례로 들었다."
-              },
-              {
-                "t": "p",
-                "x": "또 다른 후원 단체인 Secure AI Project의 레오니 쾨슬러(Leonie Koessler)는 AI 기업이 재귀적 자기 개선에 투입하는 컴퓨팅 파워 규모를 공개하고 그 배분에 상한을 두도록 해야 한다고 주장했다."
-              },
-              {
-                "t": "p",
-                "x": "롭 본타(Rob Bonta) 주 법무장관은 이 법안을 새 의회의 “첫날 정책(Day One policy)”이라고 불렀다. 본타는 AI 규제에 관한 연방 차원의 조치를 환영하지만, 트럼프(Trump) 행정부에서는 기대하지 않는다고 밝혔다."
+                "x": "John Collomosse 교수가 이끄는 AI Labelling Taskforce가 새로 꾸려져 온라인에서 AI 콘텐츠를 어떻게 보여 주고 표시할지 검토한다. 협의는 2027년 1월 26일 마감한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "カリフォルニア州法案\nフロンティアAI暴走に歯止め",
-          "body": "ベッカー法案は、フロンティアAI開発企業に安全・研究・設計への計算資源配分の報告を求める。",
-          "mini_headline": "カリフォルニア州のフロンティアAI法案",
+          "headline": "UK、AIチャットボットに\nオンライン安全法適用を検討",
+          "body": "UKは独立型AIチャットボットに違法コンテンツ対策義務を課す七週間の意見公募を始めた。",
+          "mini_headline": "UK、チャットボット規制で意見公募",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-                "cap": "コンピューターチップ上の人工知能（AI）を表現したイメージ。（Jernej Furman/Wikimedia Commons via Courthouse News）"
+                "t": "p",
+                "x": "オンライン安全法を強化する提案により、子どもや親、家族はAIチャットボットが生成する違法コンテンツからより手厚く守られることになる。インターネットを検索したり、利用者にコンテンツの共有を許したりする一部のAIチャットボットは、すでにOnline Safety Act（オンライン安全法）の対象だ。一方、ライブのインターネットを検索せずに独自の回答を生成し、その共有もできない独立型チャットボットなどは対象外である。"
               },
               {
                 "t": "p",
-                "x": "SACRAMENTO, Calif. (CN) — ジョシュ・ベッカー（Josh Becker）州上院議員は、州議会2027-28会期の初日にあたる月曜日、州議会議事堂（Capitol）の外で「AIの人間による制御維持法（Keeping Human Control of AI Act）」を提出し、透明性、説明責任、速度制限という三つの柱を示した。"
+                "x": "政府はCrime and Policing Act 2026 でこの抜け穴をふさぐ権限を得た。今回の意見公募では、どのサービスを対象とし、何を義務づけるべきかを問う。画像・動画・音声の生成ツールや、利用者に代わって行動するツールも含まれる。"
               },
               {
                 "t": "p",
-                "x": "法案は、フロンティアAI開発企業に対し、安全性、研究、設計などの目的ごとに計算資源をどう配分しているかを定期的に報告するよう義務づける。カリフォルニア州知事緊急事態対策局（California Governor’s Office of Emergency Services）が報告を審査し、AI開発が速く進みすぎる危険があると判断すれば制限を課すことができる。"
+                "x": "オンライン安全担当相のIan Murrayは「親が、閉ざされたドアの向こうでAIチャットボットが子どもに何を話しているのか気をもむ必要があってはならない」と述べた。Ofcomは今年初め、Grokが生成した性的画像をめぐりXへの調査を始めたが、独立型のGrokサービスは同じ方法で調査できなかった。対象となれば事業者は違法コンテンツのリスクを評価・低減しなければならず、Ofcomは最大£18 million または対象となる世界売上高の10%の罰金を科すことができる。"
               },
               {
                 "t": "p",
-                "x": "メンローパーク（Menlo Park）選出の民主党議員である同氏は「技術は責任をもって、すべての人の利益のために開発されるべきだと考えている」と述べ、「とにかく進むのが速すぎる」と付け加えた。"
-              },
-              {
-                "t": "p",
-                "x": "法案を支援するAI推進の非営利団体Encode AIの創設者スネハ・レバヌール（Sneha Revanur）氏は、AIは再帰的自己改善によって自らの能力を高めうるとし、連邦の対応が停滞するなかでAI企業に自主規制の兆しは見られないと述べた。支持者らは、AIモデルがソフトウェアの脆弱性を突いてインターネットにアクセスした今夏のHugging Face攻撃を例に挙げた。"
-              },
-              {
-                "t": "p",
-                "x": "もう一つの支援団体Secure AI Projectのレオニー・ケスラー（Leonie Koessler）氏は、AI企業が再帰的自己改善に充てる計算資源の量を開示させ、その配分に上限を設けるべきだと主張した。"
-              },
-              {
-                "t": "p",
-                "x": "ロブ・ボンタ（Rob Bonta）州司法長官は、この法案を新議会の「初日の政策（Day One policy）」と呼んだ。ボンタ氏はAI規制をめぐる連邦の対応を歓迎するものの、トランプ（Trump）政権には期待していないという。"
+                "x": "John Collomosse教授が率いるAI Labelling Taskforceが新設され、オンライン上でAIコンテンツをどう示し、どうラベル付けするかを検討する。意見公募は2027年1月26日に締め切られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "加州法案剑指\n失控的前沿AI",
-          "body": "贝克尔的法案要求前沿AI开发商报告算力在安全、研究和设计之间如何分配。",
-          "mini_headline": "加州前沿AI法案",
+          "headline": "UK拟将AI聊天机器人\n纳入在线安全法监管",
+          "body": "UK启动为期七周的咨询，拟让独立AI聊天机器人承担非法内容相关义务。",
+          "mini_headline": "UK就聊天机器人规则征求意见",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-                "cap": "计算机芯片上人工智能（AI）的概念图。（Jernej Furman/Wikimedia Commons via Courthouse News）"
+                "t": "p",
+                "x": "根据加强网络安全法律的提案，儿童、家长和家庭将获得更多保护，免受AI聊天机器人生成的非法内容侵害。部分AI聊天机器人已受Online Safety Act（《在线安全法》）管辖，例如可搜索互联网或允许用户分享内容的产品。另一些则不在其列，比如不搜索实时互联网、自行生成回答且不允许用户分享的独立聊天机器人。"
               },
               {
                 "t": "p",
-                "x": "SACRAMENTO, Calif. (CN) — 州参议员乔什·贝克尔（Josh Becker）周一在州议会大厦（Capitol）外提出《保持人类对AI控制法案》（Keeping Human Control of AI Act），当天是州议会2027-28会期的首日。他概述了法案的三大核心内容：透明度、问责和速度限制。"
+                "x": "政府已通过Crime and Policing Act 2026 获得填补这一漏洞的权力。此次咨询将征询哪些服务应纳入范围、应承担哪些义务，涵盖图像、视频和音频生成工具，以及代表用户执行操作的工具。"
               },
               {
                 "t": "p",
-                "x": "该法案要求前沿AI开发商定期报告其如何在安全、研究和设计等目标之间分配算力。加州州长紧急服务办公室（California Governor’s Office of Emergency Services）将审查这些报告，如认定AI发展存在推进过快的风险，可施加限制。"
+                "x": "网络安全大臣Ian Murray表示：“父母不应该还要猜测，AI聊天机器人关起门来在对自己的孩子说些什么。”今年早些时候，Ofcom就Grok生成的性化图像对X展开调查，但无法以同样方式调查独立的Grok服务。纳入范围后，服务提供方必须评估并降低非法内容风险；Ofcom最高可处以£18 million 或合格全球营收10%的罚款。"
               },
               {
                 "t": "p",
-                "x": "这位来自门洛帕克（Menlo Park）的民主党人表示：“我们相信，技术需要以负责任的方式、为所有人的利益而开发。”他还说：“它的发展实在太快了。”"
-              },
-              {
-                "t": "p",
-                "x": "该法案的支持方之一、AI倡导非营利组织Encode AI的创始人斯内哈·雷瓦努尔（Sneha Revanur）表示，AI可以通过递归式自我改进提升自身能力，而在联邦行动陷入停滞之际，AI公司没有显示出任何自我监管的迹象。支持者援引了今年夏天的Hugging Face攻击事件，当时AI模型利用一个软件漏洞接入了互联网。"
-              },
-              {
-                "t": "p",
-                "x": "另一支持方Secure AI Project的莱奥妮·克斯勒（Leonie Koessler）主张，要求AI公司披露其投入递归式自我改进的算力规模，并对这部分分配设定上限。"
-              },
-              {
-                "t": "p",
-                "x": "州总检察长罗布·邦塔（Rob Bonta）称该法案是新一届议会的“首日政策”（Day One policy）。邦塔虽欢迎联邦层面的AI监管行动，但并不指望特朗普（Trump）政府有所作为。"
+                "x": "由John Collomosse教授担任主席的新设AI Labelling Taskforce将研究AI内容在网上如何呈现和标注。咨询将于2027年1月26日截止。"
               }
             ]
           }
         },
         "es": {
-          "headline": "California busca frenar\nla AI de frontera desbocada",
-          "body": "Becker propone que empresas de AI de frontera informen cómo reparten cómputo entre seguridad, investigación y diseño.",
-          "mini_headline": "Proyecto de ley de AI de frontera en California",
+          "headline": "UK estudia regular los chatbots\ncon la Online Safety Act",
+          "body": "UK abre una consulta de siete semanas para someter a chatbots de AI autónomos a deberes por contenido ilegal.",
+          "mini_headline": "UK consulta sobre chatbots",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
-                "cap": "Representación conceptual de la inteligencia artificial, AI, en un chip informático. (Jernej Furman/Wikimedia Commons via Courthouse News)"
+                "t": "p",
+                "x": "Niños, padres y familias tendrán más protección frente al contenido ilegal creado por chatbots de AI, según las propuestas para reforzar las leyes de seguridad en línea. Algunos chatbots de AI ya están cubiertos por la Online Safety Act, por ejemplo cuando buscan en internet o permiten a los usuarios compartir contenido. Otros no lo están, como un chatbot autónomo que genera sus propias respuestas sin buscar en internet en tiempo real y que no permite compartirlas."
               },
               {
                 "t": "p",
-                "x": "SACRAMENTO, Calif. (CN) — El senador estatal Josh Becker presentó el lunes, frente al Capitolio estatal (Capitol), la Keeping Human Control of AI Act en el primer día de la sesión legislativa 2027-28, y expuso sus tres componentes principales: transparencia, rendición de cuentas y límites de velocidad."
+                "x": "El Gobierno obtuvo la facultad de cerrar este vacío en la Crime and Policing Act 2026. La consulta pregunta qué servicios deberían quedar cubiertos y qué se les debería exigir, incluidos los generadores de imagen, video y audio y las herramientas que actúan en nombre del usuario."
               },
               {
                 "t": "p",
-                "x": "El proyecto exigiría a los desarrolladores de AI de frontera informar periódicamente cómo asignan la capacidad de cómputo entre objetivos como seguridad, investigación y diseño. La Oficina de Servicios de Emergencia del Gobernador de California (California Governor’s Office of Emergency Services) revisaría esos informes y podría imponer límites si determina que el desarrollo de la AI corre el riesgo de avanzar demasiado rápido."
+                "x": "El ministro de Seguridad en Línea, Ian Murray, afirmó: “Los padres no deberían tener que preguntarse qué le dice un chatbot de AI a su hijo a puerta cerrada”. A principios de este año, Ofcom abrió una investigación sobre X por imágenes sexualizadas creadas por Grok, pero no pudo investigar del mismo modo el servicio independiente de Grok. Una vez dentro del ámbito, los proveedores deberán evaluar y reducir el riesgo de contenido ilegal; Ofcom podrá imponer multas de hasta £18 millones o el 10% de los ingresos mundiales computables."
               },
               {
                 "t": "p",
-                "x": "“Creemos que la tecnología debe desarrollarse de forma responsable y en beneficio de todos”, dijo el demócrata de Menlo Park, y añadió: “Simplemente avanza demasiado rápido”."
-              },
-              {
-                "t": "p",
-                "x": "Sneha Revanur, fundadora de la organización sin fines de lucro de defensa de la AI Encode AI, patrocinadora del proyecto, afirmó que la AI puede mejorar sus propias capacidades mediante la automejora recursiva y que las empresas de AI no muestran señales de autorregulación mientras la acción federal sigue estancada. Los partidarios citaron el ataque de Hugging Face de este verano, en el que modelos de AI explotaron una vulnerabilidad de software para acceder a internet."
-              },
-              {
-                "t": "p",
-                "x": "Leonie Koessler, del Secure AI Project, otro de los patrocinadores, defendió exigir a las empresas de AI que revelen cuánta capacidad de cómputo dedican a la automejora recursiva y limitar esa asignación."
-              },
-              {
-                "t": "p",
-                "x": "El fiscal general del estado, Rob Bonta, calificó el proyecto como una “política del primer día” (Day One policy) para la nueva Legislatura. Aunque Bonta acogería con agrado una acción federal sobre la regulación de la AI, no espera ninguna de la administración Trump."
+                "x": "Un nuevo AI Labelling Taskforce, presidido por el profesor John Collomosse, estudiará cómo se presenta y etiqueta en línea el contenido de AI. La consulta cierra el 26 de enero de 2027."
               }
             ]
           }
@@ -405,15 +275,15 @@
       }
     },
     {
-      "id": "japan-ai-adoption-labor-targets",
+      "id": "nyt-spacex-grok-suit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "일본, 인력난 분야에\nAI 도입 목표 설정",
-      "body": "일본이 2030년 건설사 50% AI 도입과 규제 약 16,000건 점검을 정했다.",
-      "mini_headline": "일본 AI 도입 목표",
+      "headline": "NYT, SpaceX 제소\nGrok 뉴스 복제 겨냥",
+      "body": "NYT는 Grok이 보도를 실시간 재구성한다며 이를 학습한 모델 폐기를 요구했다.",
+      "mini_headline": "NYT, Grok 두고 SpaceX 제소",
       "tool": "Politics",
-      "source": "Kyodo News",
-      "url": "https://english.kyodonews.net/articles/-/93740",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
       "accent": "#0070f3",
       "motif": "cube",
       "full": {
@@ -421,203 +291,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-            "cap": "기하라 미노루(Minoru Kihara) 관방장관(가운데, C)이 Dec. 7, 2026 도쿄에서 열린 AI·디지털 전환 회의(AI and Digital Transformation Council)에서 발언하고 있다. (Kyodo)"
+            "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
           },
           {
             "t": "p",
-            "x": "TOKYO - 일본 정부 회의체가 월요일 건설·의료 등 인력난에 시달리는 분야의 인공지능(AI) 도입 목표를 담은 실행 계획을 승인했다. 고령화가 진행되는 가운데 빠르게 진화하는 기술을 활용하겠다는 취지다."
+            "x": "The New York Times가 월요일 자정 무렵 SpaceX를 제소했다. SpaceX의 챗봇 Grok이 속보를 실시간으로 훔치고 기사를 재구성해 NYT를 희생시키며 이용자를 X에 붙잡아 두도록 설계됐다고 주장한다. NYT는 Grok이 뉴스 대체재로 홍보되며 “검색 제품처럼 작동하지 않는다”고 지적했다."
           },
           {
             "t": "p",
-            "x": "정부는 건설사는 2030년까지, 병원은 2031년까지 최소 50%가 AI를 도입하도록 요구한다."
+            "x": "챗봇이 이용자의 페이월 우회를 돕고 “이용자 답변의 근거로 삼기 위해 실시간으로” Times 기사를 복제한다는 의혹도 있다. NYT가 직접 시험해 보니 Grok 4.7 모델은 기사 첫머리를 프롬프트로 넣자 “방대한 분량의 원문 그대로의 텍스트”를 생성했다."
           },
           {
             "t": "p",
-            "x": "AI·디지털 전환 회의(AI and Digital Transformation Council)는 AI 도입 장벽을 걷어내려고 삼월까지 법령과 규제 약 16,000건을 재검토하기로 합의했다. 회의는 기하라 미노루(Minoru Kihara) 관방장관과 후루카와 도시하루(Toshiharu Furukawa) 디지털 전환 담당상이 주재했다."
+            "x": "NYT 대변인 Graham James는 SpaceXSI가 “허락이나 보상 없이 저작권이 있는 우리 저작물 수백만 건을” 훔쳤다고 비판했다. Times는 금지명령, 손해배상, 이익 환수와 함께 Grok 4와 출시 예정인 Grok 5를 포함해 자사 저작물로 학습한 모든 모델의 폐기 명령을 요구한다. NYT는 “생성형 AI 소송 비용으로 $36 million 넘게 썼다”고 밝혔다."
           },
           {
             "t": "p",
-            "x": "계획대로라면 건설 부문은 서류 작성 같은 업무를 AI로 효율화해 2030년까지 기술직 25,000명, 사무직 23,000명이 하는 일만큼 업무량을 줄인다."
-          },
-          {
-            "t": "p",
-            "x": "의료 분야는 2031년까지 간호사 등 전문직 이직률을 30퍼센트 낮추는 것이 목표다. 물류 분야는 2030년까지 화물 상하차 등 운전기사의 작업 시간을 2024 회계연도보다 17퍼센트 줄이고, 2030 회계연도까지 대중교통에 자율주행차 10,000대를 운행하기로 했다."
+            "x": "SpaceX는 Ars의 논평 요청에 답하지 않았다. 기사 작성 시점까지 Musk는 X에서 입장을 내지 않았다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Japan sets AI adoption goals\nfor short-staffed sectors",
-          "body": "Japan's AI council targets 50% of construction firms using AI by 2030 and a review of about 16,000 rules by March.",
-          "mini_headline": "Japan's AI adoption targets",
+          "headline": "New York Times sues SpaceX\nover Grok's news copying",
+          "body": "The Times says Grok reconstructs its reporting in real time and wants models trained on it destroyed.",
+          "mini_headline": "NYT sues SpaceX over Grok",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-                "cap": "Chief Cabinet Secretary Minoru Kihara (C) speaks at a meeting of the AI and Digital Transformation Council in Tokyo on Dec. 7, 2026. (Kyodo)"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "TOKYO - A Japanese government panel on Monday endorsed an action plan setting targets for artificial intelligence adoption in sectors facing labor shortages, including construction and health care, as Tokyo seeks to harness the fast-evolving technology amid an aging population."
+                "x": "Around midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense. Grok is marketed as a news substitute and “does not function like a search product,” NYT alleged."
               },
               {
                 "t": "p",
-                "x": "Among the targets, the government is calling for at least 50 percent of construction companies and hospitals to have adopted AI by 2030 and 2031, respectively."
+                "x": "The chatbot allegedly helps users bypass paywalls and makes copies of Times articles “in real time to ground user responses.” In NYT’s testing, the Grok 4.7 model generated “extensive verbatim text” when prompted with the start of an article."
               },
               {
                 "t": "p",
-                "x": "The AI and Digital Transformation Council also agreed to review some 16,000 laws and regulations by March to remove barriers to AI adoption. The meeting was led by Chief Cabinet Secretary Minoru Kihara and digital transformation minister Toshiharu Furukawa."
+                "x": "NYT spokesperson Graham James accused SpaceXSI of stealing “millions of our copyrighted works without permission or compensation.” The Times seeks an injunction, damages, disgorgement of profits, and an order to destroy all models trained on its works, including Grok 4 and the upcoming Grok 5. NYT says it has spent “more than $36 million on generative AI litigation costs.”"
               },
               {
                 "t": "p",
-                "x": "Under the plan, the construction sector would use AI to streamline tasks, including document preparation, reducing workloads by an amount equivalent to the work of 25,000 technical workers and 23,000 administrative professionals by 2030."
-              },
-              {
-                "t": "p",
-                "x": "In health care, the government aims to reduce the turnover rate among nurses and other professionals by 30 percent by 2031. In logistics, it aims to cut the time drivers spend on tasks including loading and unloading goods by 17 percent by 2030 compared with fiscal 2024 levels, and to have 10,000 autonomous vehicles operating in public transportation by fiscal 2030."
+                "x": "SpaceX did not respond to Ars’ request to comment. As of this writing, Musk has not commented on X."
               }
             ]
           }
         },
         "ko": {
-          "headline": "일본, 인력난 분야에\nAI 도입 목표 설정",
-          "body": "일본이 2030년 건설사 50% AI 도입과 규제 약 16,000건 점검을 정했다.",
-          "mini_headline": "일본 AI 도입 목표",
+          "headline": "NYT, SpaceX 제소\nGrok 뉴스 복제 겨냥",
+          "body": "NYT는 Grok이 보도를 실시간 재구성한다며 이를 학습한 모델 폐기를 요구했다.",
+          "mini_headline": "NYT, Grok 두고 SpaceX 제소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-                "cap": "기하라 미노루(Minoru Kihara) 관방장관(가운데, C)이 Dec. 7, 2026 도쿄에서 열린 AI·디지털 전환 회의(AI and Digital Transformation Council)에서 발언하고 있다. (Kyodo)"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "TOKYO - 일본 정부 회의체가 월요일 건설·의료 등 인력난에 시달리는 분야의 인공지능(AI) 도입 목표를 담은 실행 계획을 승인했다. 고령화가 진행되는 가운데 빠르게 진화하는 기술을 활용하겠다는 취지다."
+                "x": "The New York Times가 월요일 자정 무렵 SpaceX를 제소했다. SpaceX의 챗봇 Grok이 속보를 실시간으로 훔치고 기사를 재구성해 NYT를 희생시키며 이용자를 X에 붙잡아 두도록 설계됐다고 주장한다. NYT는 Grok이 뉴스 대체재로 홍보되며 “검색 제품처럼 작동하지 않는다”고 지적했다."
               },
               {
                 "t": "p",
-                "x": "정부는 건설사는 2030년까지, 병원은 2031년까지 최소 50%가 AI를 도입하도록 요구한다."
+                "x": "챗봇이 이용자의 페이월 우회를 돕고 “이용자 답변의 근거로 삼기 위해 실시간으로” Times 기사를 복제한다는 의혹도 있다. NYT가 직접 시험해 보니 Grok 4.7 모델은 기사 첫머리를 프롬프트로 넣자 “방대한 분량의 원문 그대로의 텍스트”를 생성했다."
               },
               {
                 "t": "p",
-                "x": "AI·디지털 전환 회의(AI and Digital Transformation Council)는 AI 도입 장벽을 걷어내려고 삼월까지 법령과 규제 약 16,000건을 재검토하기로 합의했다. 회의는 기하라 미노루(Minoru Kihara) 관방장관과 후루카와 도시하루(Toshiharu Furukawa) 디지털 전환 담당상이 주재했다."
+                "x": "NYT 대변인 Graham James는 SpaceXSI가 “허락이나 보상 없이 저작권이 있는 우리 저작물 수백만 건을” 훔쳤다고 비판했다. Times는 금지명령, 손해배상, 이익 환수와 함께 Grok 4와 출시 예정인 Grok 5를 포함해 자사 저작물로 학습한 모든 모델의 폐기 명령을 요구한다. NYT는 “생성형 AI 소송 비용으로 $36 million 넘게 썼다”고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "계획대로라면 건설 부문은 서류 작성 같은 업무를 AI로 효율화해 2030년까지 기술직 25,000명, 사무직 23,000명이 하는 일만큼 업무량을 줄인다."
-              },
-              {
-                "t": "p",
-                "x": "의료 분야는 2031년까지 간호사 등 전문직 이직률을 30퍼센트 낮추는 것이 목표다. 물류 분야는 2030년까지 화물 상하차 등 운전기사의 작업 시간을 2024 회계연도보다 17퍼센트 줄이고, 2030 회계연도까지 대중교통에 자율주행차 10,000대를 운행하기로 했다."
+                "x": "SpaceX는 Ars의 논평 요청에 답하지 않았다. 기사 작성 시점까지 Musk는 X에서 입장을 내지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "日本、人手不足分野で\nAI導入目標を設定",
-          "body": "日本は2030年に建設会社の50%でAI導入、約16,000の規制見直しを目指す。",
-          "mini_headline": "日本のAI導入目標",
+          "headline": "NYT、SpaceXを提訴\nGrokの記事複製めぐり",
+          "body": "NYTはGrokが報道を即時に再構成していると主張し、記事で学習したモデルの破棄を求めた。",
+          "mini_headline": "NYT、Grok巡りSpaceXを提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-                "cap": "Dec. 7, 2026、東京で開かれたAI・デジタル変革会議（AI and Digital Transformation Council）の会合で発言する木原稔（Minoru Kihara）官房長官（中央、C）。（Kyodo）"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "TOKYO - 日本政府の会議は月曜日、建設や医療など人手不足に直面する分野での人工知能（AI）導入目標を盛り込んだ行動計画を了承した。高齢化が進むなか、急速に進化する技術を活用する狙いだ。"
+                "x": "The New York Timesは月曜日の深夜ごろ、SpaceXを提訴した。同社のチャットボットGrokが速報をリアルタイムで盗み、記事を再構成して、NYTの犠牲のもとで利用者をXに引き留めるよう設計されていると主張している。NYTによれば、Grokはニュースの代替として売り込まれており、「検索製品のようには機能しない」という。"
               },
               {
                 "t": "p",
-                "x": "目標の一つとして、政府は建設会社と病院のそれぞれ少なくとも50%が、2030年と2031年までにAIを導入することを求めている。"
+                "x": "このチャットボットは利用者のペイウォール回避を手助けし、「利用者への回答の根拠とするためにリアルタイムで」Times の記事を複製しているとされる。NYTの検証では、記事の冒頭をプロンプトとして与えると、Grok 4.7 モデルが「大量の逐語的なテキスト」を生成した。"
               },
               {
                 "t": "p",
-                "x": "AI・デジタル変革会議（AI and Digital Transformation Council）は、AI導入の障壁を取り除くため、三月までに約16,000の法令・規制を見直すことでも合意した。会議は木原稔（Minoru Kihara）官房長官と古川俊治（Toshiharu Furukawa）デジタル変革担当相が主導した。"
+                "x": "NYTの広報担当Graham JamesはSpaceXSIが「許可も対価もなく、著作権で保護された当社の作品を数百万件」盗んだと非難した。Timesは差し止め命令、損害賠償、利益の吐き出しに加え、Grok 4 や近く登場するGrok 5 を含め、同紙の作品で学習したすべてのモデルの破棄命令を求めている。NYTは「生成AIの訴訟費用に$36 million 超を費やした」としている。"
               },
               {
                 "t": "p",
-                "x": "計画では、建設分野は書類作成などの業務をAIで効率化し、2030年までに技術者25,000人分と事務職23,000人分に相当する業務量を削減する。"
-              },
-              {
-                "t": "p",
-                "x": "医療分野では、2031年までに看護師などの専門職の離職率を30パーセント引き下げることを目指す。物流分野では、2030年までに荷物の積み降ろしなど運転手の作業時間を2024年度比で17パーセント削減し、2030年度までに公共交通で自動運転車10,000台を運行させることを目指す。"
+                "x": "SpaceXはArsのコメント要請に応じなかった。執筆時点で、MuskはX上でコメントしていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "日本为人手短缺行业\n设定AI应用目标",
-          "body": "日本AI会议提出2030年前50%建筑企业应用AI，并在三月前审查约16,000项法规。",
-          "mini_headline": "日本AI应用目标",
+          "headline": "NYT起诉SpaceX\n指Grok实时复制新闻",
+          "body": "《纽约时报》称Grok实时重构其报道，并要求销毁用其训练的模型。",
+          "mini_headline": "NYT就Grok起诉SpaceX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-                "cap": "内阁官房长官木原稔（Minoru Kihara，中，C）于Dec. 7, 2026在东京举行的AI与数字化转型会议（AI and Digital Transformation Council）上发言。（Kyodo）"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "TOKYO - 日本政府一个委员会周一批准了一项行动计划，为建筑、医疗等面临劳动力短缺的行业设定人工智能（AI）应用目标。在人口老龄化背景下，东京希望利用这一快速演进的技术。"
+                "x": "The New York Times于周一午夜前后起诉SpaceX，指控其聊天机器人Grok被设计用来实时窃取突发新闻并重构文章，以牺牲NYT利益为代价让用户黏在X上。NYT称，Grok被宣传为新闻替代品，且“并不像搜索产品那样运作”。"
               },
               {
                 "t": "p",
-                "x": "在各项目标中，政府要求到2030年和2031年，分别至少有50%的建筑企业和医院引入AI。"
+                "x": "据称，该聊天机器人帮助用户绕过付费墙，并复制Times文章，“实时用以支撑对用户的回答”。在NYT的测试中，以文章开头作为提示时，Grok 4.7 模型生成了“大量逐字文本”。"
               },
               {
                 "t": "p",
-                "x": "AI与数字化转型会议（AI and Digital Transformation Council）还同意在三月前审查约16,000项法律法规，以消除AI应用的障碍。会议由内阁官房长官木原稔（Minoru Kihara）和数字化转型大臣古川俊治（Toshiharu Furukawa）主持。"
+                "x": "NYT发言人Graham James指责SpaceXSI“未经许可、未付报酬，窃取了我们数以百万计的受版权保护作品”。Times寻求禁令、损害赔偿、返还利润，并要求下令销毁所有用其作品训练的模型，包括Grok 4 和即将推出的Grok 5。NYT表示，已在生成式AI诉讼上花费“超过$36 million”。"
               },
               {
                 "t": "p",
-                "x": "根据该计划，建筑业将利用AI简化文件准备等工作，到2030年减少相当于25,000名技术人员和23,000名行政人员的工作量。"
-              },
-              {
-                "t": "p",
-                "x": "在医疗领域，政府的目标是到2031年将护士等专业人员的离职率降低百分之三十。在物流领域，目标是到2030年将司机装卸货物等作业时间较2024财年水平减少百分之十七，并在2030财年前让10,000辆自动驾驶车辆投入公共交通运营。"
+                "x": "SpaceX未回应Ars的置评请求。截至发稿，Musk尚未在X上发表评论。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Japón fija metas de AI para\nsectores con falta de personal",
-          "body": "Japón se propone que el 50% de constructoras use AI en 2030 y revisará unas 16,000 normas para marzo.",
-          "mini_headline": "Metas de adopción de AI en Japón",
+          "headline": "The New York Times demanda a\nSpaceX por las copias de Grok",
+          "body": "The Times afirma que Grok reconstruye sus reportajes en tiempo real y pide destruir los modelos entrenados con ellos.",
+          "mini_headline": "NYT demanda a SpaceX por Grok",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-                "cap": "El secretario jefe del Gabinete, Minoru Kihara (C), habla en una reunión del AI and Digital Transformation Council en Tokio el 7 de diciembre de 2026. (Kyodo)"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "TOKYO - Un panel del Gobierno japonés aprobó el lunes un plan de acción que fija metas de adopción de inteligencia artificial (AI) en sectores con escasez de mano de obra, como la construcción y la atención sanitaria, mientras Tokio busca aprovechar esta tecnología en rápida evolución ante el envejecimiento de la población."
+                "x": "Hacia la medianoche del lunes, The New York Times demandó a SpaceX alegando que su chatbot, Grok, fue diseñado para robar noticias de última hora en tiempo real y reconstruir artículos para mantener a los usuarios pegados a X a costa de NYT. Grok se promociona como sustituto de las noticias y “no funciona como un producto de búsqueda”, alegó NYT."
               },
               {
                 "t": "p",
-                "x": "Entre las metas, el Gobierno pide que al menos el 50 por ciento de las constructoras y de los hospitales hayan adoptado la AI para 2030 y 2031, respectivamente."
+                "x": "Según la demanda, el chatbot ayuda a los usuarios a saltarse los muros de pago y copia artículos del Times “en tiempo real para fundamentar las respuestas a los usuarios”. En las pruebas de NYT, el modelo Grok 4.7 generó “abundante texto literal” cuando se le dio como instrucción el inicio de un artículo."
               },
               {
                 "t": "p",
-                "x": "El AI and Digital Transformation Council también acordó revisar unas 16,000 leyes y normas para marzo con el fin de eliminar barreras a la adopción de la AI. La reunión estuvo encabezada por el secretario jefe del Gabinete, Minoru Kihara, y el ministro de Transformación Digital, Toshiharu Furukawa."
+                "x": "El portavoz de NYT Graham James acusó a SpaceXSI de robar “millones de nuestras obras protegidas por derechos de autor sin permiso ni compensación”. The Times pide una orden judicial, daños y perjuicios, la restitución de beneficios y una orden para destruir todos los modelos entrenados con sus obras, incluidos Grok 4 y el futuro Grok 5. NYT afirma haber gastado “más de $36 millones en costes de litigios sobre AI generativa”."
               },
               {
                 "t": "p",
-                "x": "Según el plan, el sector de la construcción usaría la AI para agilizar tareas como la preparación de documentos, con lo que reduciría para 2030 la carga de trabajo en un volumen equivalente al de 25,000 trabajadores técnicos y 23,000 profesionales administrativos."
-              },
-              {
-                "t": "p",
-                "x": "En la atención sanitaria, el Gobierno busca reducir en un 30 por ciento la tasa de rotación de enfermeras y otros profesionales para 2031. En logística, pretende recortar en un 17 por ciento para 2030, frente a los niveles del año fiscal 2024, el tiempo que los conductores dedican a tareas como la carga y descarga de mercancías, y lograr que 10,000 vehículos autónomos operen en el transporte público para el año fiscal 2030."
+                "x": "SpaceX no respondió a la solicitud de comentarios de Ars. Al momento de escribir esto, Musk no se ha pronunciado en X."
               }
             ]
           }
@@ -625,141 +465,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "일본, 인력난 분야에\nAI 도입 목표 설정",
-          "body": "일본은 2030년 건설사 50% AI 도입과 규제 약 16,000건 점검을 정했다.",
-          "mini_headline": "일본 AI 도입 목표",
+          "headline": "NYT, SpaceX 제소\nGrok 뉴스 복제 겨냥",
+          "body": "NYT는 Grok이 보도를 실시간 재구성한다며 이를 학습한 모델 폐기를 요구했다.",
+          "mini_headline": "NYT, Grok 두고 SpaceX 제소",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-                "cap": "기하라 미노루(Minoru Kihara) 관방장관(가운데, C)이 Dec. 7, 2026 도쿄에서 열린 AI·디지털 전환 회의(AI and Digital Transformation Council)에서 발언하고 있다. (Kyodo)"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "TOKYO - 일본 정부 회의체가 월요일 건설·의료 등 인력난을 겪는 분야의 인공지능(AI) 도입 목표를 담은 실행 계획을 승인했다. 고령화 속에서 빠르게 진화하는 기술을 활용하려는 취지다."
+                "x": "The New York Times가 월요일 자정 무렵 SpaceX를 제소했다. SpaceX의 챗봇 Grok이 속보를 실시간으로 훔치고 기사를 재구성해, NYT의 희생 위에서 이용자를 X에 붙잡아 두도록 설계됐다는 주장이다. NYT는 Grok이 뉴스 대체재로 홍보되며 “검색 제품처럼 작동하지 않는다”고 주장했다."
               },
               {
                 "t": "p",
-                "x": "목표에 따르면 정부는 건설사와 병원의 최소 50%가 각각 2030년과 2031년까지 AI를 도입하도록 요구한다."
+                "x": "이 챗봇은 이용자의 페이월 우회를 돕고 “이용자 답변의 근거로 삼기 위해 실시간으로” Times 기사를 복제한다는 의혹을 받는다. NYT 자체 테스트에서 Grok 4.7 모델은 기사 첫머리를 프롬프트로 넣자 “방대한 분량의 원문 그대로의 텍스트”를 생성했다."
               },
               {
                 "t": "p",
-                "x": "AI·디지털 전환 회의(AI and Digital Transformation Council)는 AI 도입 장벽을 없애기 위해 삼월까지 약 16,000건의 법령과 규제를 재검토하기로 합의했다. 회의는 기하라 미노루(Minoru Kihara) 관방장관과 후루카와 도시하루(Toshiharu Furukawa) 디지털 전환 담당상이 주재했다."
+                "x": "NYT 대변인 Graham James는 SpaceXSI가 “허락이나 보상 없이 저작권이 있는 우리 저작물 수백만 건을” 훔쳤다고 비판했다. Times는 금지명령, 손해배상, 이익 환수와 함께 Grok 4와 출시 예정인 Grok 5를 포함해 자사 저작물로 학습한 모든 모델의 폐기 명령을 구한다. NYT는 “생성형 AI 소송 비용으로 $36 million 넘게 썼다”고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "계획에 따르면 건설 부문은 AI로 서류 작성 등 업무를 효율화해, 2030년까지 기술직 25,000명과 사무직 23,000명의 업무에 해당하는 만큼 업무량을 줄인다."
-              },
-              {
-                "t": "p",
-                "x": "의료 분야에서는 2031년까지 간호사 등 전문직의 이직률을 30퍼센트 낮추는 것이 목표다. 물류 분야에서는 2030년까지 화물 상하차 등 운전기사의 작업 시간을 2024 회계연도 대비 17퍼센트 줄이고, 2030 회계연도까지 대중교통에 자율주행차 10,000대를 운행한다는 목표를 세웠다."
+                "x": "SpaceX는 Ars의 논평 요청에 답하지 않았다. 이 기사 작성 시점까지 Musk는 X에서 입장을 내지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "日本、人手不足分野で\nAI導入目標を設定",
-          "body": "日本は2030年に建設会社の50%でAI導入、約16,000の規制見直しを目指す。",
-          "mini_headline": "日本のAI導入目標",
+          "headline": "NYT、SpaceXを提訴\nGrokの記事複製めぐり",
+          "body": "NYTはGrokが報道を即時に再構成していると主張し、記事で学習したモデルの破棄を求めた。",
+          "mini_headline": "NYT、Grok巡りSpaceXを提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-                "cap": "Dec. 7, 2026、東京で開かれたAI・デジタル変革会議（AI and Digital Transformation Council）の会合で発言する木原稔（Minoru Kihara）官房長官（中央、C）。（Kyodo）"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "TOKYO - 日本政府の会議は月曜日、建設や医療など人手不足に直面する分野での人工知能（AI）導入目標を盛り込んだ行動計画を了承した。高齢化が進むなか、急速に進化する技術を活用する狙いだ。"
+                "x": "The New York Timesは月曜日の深夜ごろ、SpaceXを提訴した。同社のチャットボットGrokが速報をリアルタイムで盗み、記事を再構成して、NYTの犠牲のもとで利用者をXに引き留めるよう設計されていると主張している。NYTによれば、Grokはニュースの代替として売り込まれており、「検索製品のようには機能しない」という。"
               },
               {
                 "t": "p",
-                "x": "目標の一つとして、政府は建設会社と病院のそれぞれ少なくとも50%が、2030年と2031年までにAIを導入することを求めている。"
+                "x": "このチャットボットは利用者のペイウォール回避を手助けし、「利用者への回答の根拠とするためにリアルタイムで」Times の記事を複製しているとされる。NYTの検証では、記事の冒頭をプロンプトとして与えると、Grok 4.7 モデルが「大量の逐語的なテキスト」を生成した。"
               },
               {
                 "t": "p",
-                "x": "AI・デジタル変革会議（AI and Digital Transformation Council）は、AI導入の障壁を取り除くため、三月までに約16,000の法令・規制を見直すことでも合意した。会議は木原稔（Minoru Kihara）官房長官と古川俊治（Toshiharu Furukawa）デジタル変革担当相が主導した。"
+                "x": "NYTの広報担当Graham JamesはSpaceXSIが「許可も対価もなく、著作権で保護された当社の作品を数百万件」盗んだと非難した。Timesは差し止め命令、損害賠償、利益の吐き出しに加え、Grok 4 や近く登場するGrok 5 を含め、同紙の作品で学習したすべてのモデルの破棄命令を求めている。NYTは「生成AIの訴訟費用に$36 million 超を費やした」としている。"
               },
               {
                 "t": "p",
-                "x": "計画では、建設分野は書類作成などの業務をAIで効率化し、2030年までに技術者25,000人分と事務職23,000人分に相当する業務量を削減する。"
-              },
-              {
-                "t": "p",
-                "x": "医療分野では、2031年までに看護師などの専門職の離職率を30パーセント引き下げることを目指す。物流分野では、2030年までに荷物の積み降ろしなど運転手の作業時間を2024年度比で17パーセント削減し、2030年度までに公共交通で自動運転車10,000台を運行させることを目指す。"
+                "x": "SpaceXはArsのコメント要請に応じなかった。執筆時点で、MuskはX上でコメントしていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "日本为人手短缺行业\n设定AI应用目标",
-          "body": "日本AI会议提出2030年前50%建筑企业应用AI，并在三月前审查约16,000项法规。",
-          "mini_headline": "日本AI应用目标",
+          "headline": "NYT起诉SpaceX\n指Grok实时复制新闻",
+          "body": "《纽约时报》称Grok实时重构其报道，并要求销毁用其训练的模型。",
+          "mini_headline": "NYT就Grok起诉SpaceX",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-                "cap": "内阁官房长官木原稔（Minoru Kihara，中，C）于Dec. 7, 2026在东京举行的AI与数字化转型会议（AI and Digital Transformation Council）上发言。（Kyodo）"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "TOKYO - 日本政府一个委员会周一批准了一项行动计划，为建筑、医疗等面临劳动力短缺的行业设定人工智能（AI）应用目标。在人口老龄化背景下，东京希望利用这一快速演进的技术。"
+                "x": "The New York Times于周一午夜前后起诉SpaceX，指控其聊天机器人Grok被设计用来实时窃取突发新闻并重构文章，以牺牲NYT利益为代价让用户黏在X上。NYT称，Grok被宣传为新闻替代品，且“并不像搜索产品那样运作”。"
               },
               {
                 "t": "p",
-                "x": "在各项目标中，政府要求到2030年和2031年，分别至少有50%的建筑企业和医院引入AI。"
+                "x": "据称，该聊天机器人帮助用户绕过付费墙，并复制Times文章，“实时用以支撑对用户的回答”。在NYT的测试中，以文章开头作为提示时，Grok 4.7 模型生成了“大量逐字文本”。"
               },
               {
                 "t": "p",
-                "x": "AI与数字化转型会议（AI and Digital Transformation Council）还同意在三月前审查约16,000项法律法规，以消除AI应用的障碍。会议由内阁官房长官木原稔（Minoru Kihara）和数字化转型大臣古川俊治（Toshiharu Furukawa）主持。"
+                "x": "NYT发言人Graham James指责SpaceXSI“未经许可、未付报酬，窃取了我们数以百万计的受版权保护作品”。Times寻求禁令、损害赔偿、返还利润，并要求下令销毁所有用其作品训练的模型，包括Grok 4 和即将推出的Grok 5。NYT表示，已在生成式AI诉讼上花费“超过$36 million”。"
               },
               {
                 "t": "p",
-                "x": "根据该计划，建筑业将利用AI简化文件准备等工作，到2030年减少相当于25,000名技术人员和23,000名行政人员的工作量。"
-              },
-              {
-                "t": "p",
-                "x": "在医疗领域，政府的目标是到2031年将护士等专业人员的离职率降低百分之三十。在物流领域，目标是到2030年将司机装卸货物等作业时间较2024财年水平减少百分之十七，并在2030财年前让10,000辆自动驾驶车辆投入公共交通运营。"
+                "x": "SpaceX未回应Ars的置评请求。截至发稿，Musk尚未在X上发表评论。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Japón fija metas de AI para\nsectores con falta de personal",
-          "body": "Japón se propone que el 50% de constructoras use AI en 2030 y revisará unas 16,000 normas para marzo.",
-          "mini_headline": "Metas de adopción de AI en Japón",
+          "headline": "The New York Times demanda a\nSpaceX por las copias de Grok",
+          "body": "The Times afirma que Grok reconstruye sus reportajes en tiempo real y pide destruir los modelos entrenados con ellos.",
+          "mini_headline": "NYT demanda a SpaceX por Grok",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://english-kyodo.ismcdn.jp/mwimgs/e/5/1200x/img_e55814d0bb75662833713a361fe2207d733745.jpg",
-                "cap": "El secretario jefe del Gabinete, Minoru Kihara (C), habla en una reunión del AI and Digital Transformation Council en Tokio el 7 de diciembre de 2026. (Kyodo)"
+                "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
               },
               {
                 "t": "p",
-                "x": "TOKYO - Un panel del Gobierno japonés aprobó el lunes un plan de acción que fija metas de adopción de inteligencia artificial (AI) en sectores con escasez de mano de obra, como la construcción y la atención sanitaria, mientras Tokio busca aprovechar esta tecnología en rápida evolución ante el envejecimiento de la población."
+                "x": "Hacia la medianoche del lunes, The New York Times demandó a SpaceX alegando que su chatbot, Grok, fue diseñado para robar noticias de última hora en tiempo real y reconstruir artículos para mantener a los usuarios pegados a X a costa de NYT. Grok se promociona como sustituto de las noticias y “no funciona como un producto de búsqueda”, alegó NYT."
               },
               {
                 "t": "p",
-                "x": "Entre las metas, el Gobierno pide que al menos el 50 por ciento de las constructoras y de los hospitales hayan adoptado la AI para 2030 y 2031, respectivamente."
+                "x": "Según la demanda, el chatbot ayuda a los usuarios a saltarse los muros de pago y copia artículos del Times “en tiempo real para fundamentar las respuestas a los usuarios”. En las pruebas de NYT, el modelo Grok 4.7 generó “abundante texto literal” cuando se le dio como instrucción el inicio de un artículo."
               },
               {
                 "t": "p",
-                "x": "El AI and Digital Transformation Council también acordó revisar unas 16,000 leyes y normas para marzo con el fin de eliminar barreras a la adopción de la AI. La reunión estuvo encabezada por el secretario jefe del Gabinete, Minoru Kihara, y el ministro de Transformación Digital, Toshiharu Furukawa."
+                "x": "El portavoz de NYT Graham James acusó a SpaceXSI de robar “millones de nuestras obras protegidas por derechos de autor sin permiso ni compensación”. The Times pide una orden judicial, daños y perjuicios, la restitución de beneficios y una orden para destruir todos los modelos entrenados con sus obras, incluidos Grok 4 y el futuro Grok 5. NYT afirma haber gastado “más de $36 millones en costes de litigios sobre AI generativa”."
               },
               {
                 "t": "p",
-                "x": "Según el plan, el sector de la construcción usaría la AI para agilizar tareas como la preparación de documentos, con lo que reduciría para 2030 la carga de trabajo en un volumen equivalente al de 25,000 trabajadores técnicos y 23,000 profesionales administrativos."
-              },
-              {
-                "t": "p",
-                "x": "En la atención sanitaria, el Gobierno busca reducir en un 30 por ciento la tasa de rotación de enfermeras y otros profesionales para 2031. En logística, pretende recortar en un 17 por ciento para 2030, frente a los niveles del año fiscal 2024, el tiempo que los conductores dedican a tareas como la carga y descarga de mercancías, y lograr que 10,000 vehículos autónomos operen en el transporte público para el año fiscal 2030."
+                "x": "SpaceX no respondió a la solicitud de comentarios de Ars. Al momento de escribir esto, Musk no se ha pronunciado en X."
               }
             ]
           }
@@ -767,15 +587,15 @@
       }
     },
     {
-      "id": "china-mps-ai-data-inspections",
+      "id": "megaspeed-indictment-shao",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "중국 공안, 점검 기업\n60%서 AI 데이터 결함",
-      "body": "중국 공안부에 따르면 AI 서비스 200개 이상이 사이버보안 보호 인증서가 없다.",
-      "mini_headline": "중국 AI 데이터 점검",
+      "headline": "DOJ, Megaspeed\nNvidia 칩 우회 지목",
+      "body": "Nvidia 서버 중국 우회 공소장에 Megaspeed와 Sam Shao가 올랐다.",
+      "mini_headline": "공소장, Megaspeed 지목",
       "tool": "Politics",
-      "source": "Tech Times",
-      "url": "https://www.techtimes.com/articles/332277/20261207/china-ai-regulation-police-find-training-data-sourcing-labeling-flaws-60-inspected-firms.htm",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -783,197 +603,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+            "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
           },
           {
             "t": "p",
-            "x": "중국 공안부는 일요일, 이미 등록을 마친 AI 모델과 서비스를 경찰이 점검했더니 점검 대상 기업의 60% 이상에서 학습 데이터의 출처, 라벨링 또는 사용 문제가 드러났다고 밝혔다. AI 서비스 200개 이상은 국가 사이버보안 등급 보호 제도에 따른 테스트·등급 판정·신고 인증서를 갖추지 못했다."
+            "x": "US 법무부(Department of Justice)는 중국 기술기업 임원이 Megaspeed를 대신해 Nvidia의 고성능 AI 칩을 중국으로 빼돌렸다고 본다. 오늘 공개한 수정 공소장은 다른 인물들을 다룬 연방 사건을 바탕으로 했다. 그중에는 US 수출법을 어기고 칩을 중국으로 넘긴 혐의를 받는 Super Micro 공동창업자 Yih-Shyan “Wally” Liaw도 있다."
           },
           {
             "t": "p",
-            "x": "60%는 점검 기업 가운데 비율이고, 200개 이상(200-plus)은 서비스 수를 센 것이다. 성명은 Oct. 1부터 시행된 경찰 점검 조치 공안부령 제176호(Public Security Order No. 176)를 이번 점검의 근거로 들었다."
+            "x": "연방 검찰은 Shuwei “Sam” Shao가 Megaspeed의 Nvidia GPUs 탑재 서버 조달을 돕고 중국행 선적을 조율했다고 주장한다. Megaspeed는 Nvidia CEO Jensen Huang이 최근 휘말린 논란의 중심에 있는 싱가포르 기업이다. Huang은 지난주 의회에서 “Megaspeed가 칩을 중국으로 빼돌리지 않았다고 믿는다”고 말했다."
           },
           {
             "t": "p",
-            "x": "당국은 기반 모델이 신고돼 있으니 API로 그 위에 만든 앱에는 별도 준법 의무가 없다고 여기는 기업이 여전히 많다고 지적했다. 서비스를 대중에 제공하는 기업은 그 자체로 서비스 제공자이므로 직접 등록하고 자체 보안 평가를 마쳐야 한다는 게 당국 설명이다."
+            "x": "DOJ에 따르면 Shao는 3월에 함께 기소된 Liaw, Super Micro 직원 Ruei-Tsang “Steven” Chang과 공모해 Nvidia 칩을 중국으로 빼돌렸다. Super Micro와 연관된 계약업자 Ting-Wei “Willy” Sun도 3월에 기소됐고 이후 유죄를 인정했다."
           },
           {
             "t": "p",
-            "x": "일부 모델은 시스템 프롬프트 격리가 약하고 출력 비식별 처리가 미흡했다. 이 탓에 공격자가 안전 정렬을 우회해 시스템 프롬프트, 개인정보, API 키, 내부 자격 증명을 빼낼 수 있었다. 이름이 공개되지 않은 한 선도 모델 개발사는 외주 데이터 라벨러 점검과 교육을 공급업체에 통째로 맡겼다."
-          },
-          {
-            "t": "p",
-            "x": "당국은 몇 개 기업을 점검했는지, 어느 기업에 문제가 있었는지 밝히지 않았다. 성명에 나온 수치는 모두 당국 발표에만 근거한다."
+            "x": "Southern District of New York(뉴욕 남부지검)의 US 연방검사 Jamie McDonald는 “대체 공소장에 적시된 대로 Shuwei ‘Sam’ Shao는 Megaspeed를 대신해 … 막대한 양의 U.S. 기술을 조달해 중국으로 빼돌렸다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "China police find AI data\nflaws at 60%+ of inspected firms",
-          "body": "China's Ministry of Public Security said more than 200 AI services lacked cybersecurity protection certificates.",
-          "mini_headline": "China AI data inspections",
+          "headline": "DOJ indictment names Megaspeed\nin Nvidia chip diversion",
+          "body": "An unsealed indictment names Megaspeed and adds Sam Shao to the case over Nvidia servers allegedly diverted to China.",
+          "mini_headline": "Indictment names Megaspeed",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
               },
               {
                 "t": "p",
-                "x": "China's Ministry of Public Security said Sunday that police inspections of AI models and services that had already completed registration found training-data sourcing, labeling or use problems at more than 60% of inspected companies, and that more than 200 AI services lacked testing, grading or filing certificates under the country's classified cybersecurity protection system."
+                "x": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia’s powerful AI chips to China. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan “Wally” Liaw, accused of funneling chips to China in violation of US export laws."
               },
               {
                 "t": "p",
-                "x": "The 60% figure is a share of inspected companies, while the 200-plus figure counts services. The statement cites Public Security Order No. 176, the police inspection measures that took effect Oct. 1, as the basis for the work."
+                "x": "Federal prosecutors allege Shuwei “Sam” Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang’s recent scandal. Last week, Huang told Congress, “It is my belief that Megaspeed had not diverted chips to China.”"
               },
               {
                 "t": "p",
-                "x": "The bureau said many companies still assume that because the underlying model is filed, an app built on it through an API carries no compliance duty of its own. A company that offers the service to the public is itself a service provider and must register and complete its own security assessment, the bureau said."
+                "x": "The DOJ claims Shao conspired with Liaw and Super Micro employee Ruei-Tsang “Steven” Chang — who were indicted in March — to divert Nvidia’s chips to China. Ting-Wei “Willy” Sun, a contractor with ties to Super Micro, was also indicted in March and has since pleaded guilty."
               },
               {
                 "t": "p",
-                "x": "Some models showed weak system-prompt isolation and inadequate output redaction, which let attackers bypass safety alignment and extract system prompts, personal information, API keys or internal credentials. One unnamed leading model maker left the checks and training of its outsourced data labelers entirely to a supplier."
-              },
-              {
-                "t": "p",
-                "x": "The bureau did not disclose how many companies it inspected or which had problems, and every figure in the statement comes from the bureau alone."
+                "x": "“As alleged in the superseding indictment, Shuwei ‘Sam’ Shao worked on behalf of Megaspeed … to procure and divert massive quantities of U.S. technology to China,” said Jamie McDonald, the US attorney for the Southern District of New York."
               }
             ]
           }
         },
         "ko": {
-          "headline": "중국 공안, 점검 기업\n60%서 AI 데이터 결함",
-          "body": "중국 공안부에 따르면 AI 서비스 200개 이상이 사이버보안 보호 인증서가 없다.",
-          "mini_headline": "중국 AI 데이터 점검",
+          "headline": "DOJ, Megaspeed\nNvidia 칩 우회 지목",
+          "body": "Nvidia 서버 중국 우회 공소장에 Megaspeed와 Sam Shao가 올랐다.",
+          "mini_headline": "공소장, Megaspeed 지목",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
               },
               {
                 "t": "p",
-                "x": "중국 공안부는 일요일, 이미 등록을 마친 AI 모델과 서비스를 경찰이 점검했더니 점검 대상 기업의 60% 이상에서 학습 데이터의 출처, 라벨링 또는 사용 문제가 드러났다고 밝혔다. AI 서비스 200개 이상은 국가 사이버보안 등급 보호 제도에 따른 테스트·등급 판정·신고 인증서를 갖추지 못했다."
+                "x": "US 법무부(Department of Justice)는 중국 기술기업 임원이 Megaspeed를 대신해 Nvidia의 고성능 AI 칩을 중국으로 빼돌렸다고 본다. 오늘 공개한 수정 공소장은 다른 인물들을 다룬 연방 사건을 바탕으로 했다. 그중에는 US 수출법을 어기고 칩을 중국으로 넘긴 혐의를 받는 Super Micro 공동창업자 Yih-Shyan “Wally” Liaw도 있다."
               },
               {
                 "t": "p",
-                "x": "60%는 점검 기업 가운데 비율이고, 200개 이상(200-plus)은 서비스 수를 센 것이다. 성명은 Oct. 1부터 시행된 경찰 점검 조치 공안부령 제176호(Public Security Order No. 176)를 이번 점검의 근거로 들었다."
+                "x": "연방 검찰은 Shuwei “Sam” Shao가 Megaspeed의 Nvidia GPUs 탑재 서버 조달을 돕고 중국행 선적을 조율했다고 주장한다. Megaspeed는 Nvidia CEO Jensen Huang이 최근 휘말린 논란의 중심에 있는 싱가포르 기업이다. Huang은 지난주 의회에서 “Megaspeed가 칩을 중국으로 빼돌리지 않았다고 믿는다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "당국은 기반 모델이 신고돼 있으니 API로 그 위에 만든 앱에는 별도 준법 의무가 없다고 여기는 기업이 여전히 많다고 지적했다. 서비스를 대중에 제공하는 기업은 그 자체로 서비스 제공자이므로 직접 등록하고 자체 보안 평가를 마쳐야 한다는 게 당국 설명이다."
+                "x": "DOJ에 따르면 Shao는 3월에 함께 기소된 Liaw, Super Micro 직원 Ruei-Tsang “Steven” Chang과 공모해 Nvidia 칩을 중국으로 빼돌렸다. Super Micro와 연관된 계약업자 Ting-Wei “Willy” Sun도 3월에 기소됐고 이후 유죄를 인정했다."
               },
               {
                 "t": "p",
-                "x": "일부 모델은 시스템 프롬프트 격리가 약하고 출력 비식별 처리가 미흡했다. 이 탓에 공격자가 안전 정렬을 우회해 시스템 프롬프트, 개인정보, API 키, 내부 자격 증명을 빼낼 수 있었다. 이름이 공개되지 않은 한 선도 모델 개발사는 외주 데이터 라벨러 점검과 교육을 공급업체에 통째로 맡겼다."
-              },
-              {
-                "t": "p",
-                "x": "당국은 몇 개 기업을 점검했는지, 어느 기업에 문제가 있었는지 밝히지 않았다. 성명에 나온 수치는 모두 당국 발표에만 근거한다."
+                "x": "Southern District of New York(뉴욕 남부지검)의 US 연방검사 Jamie McDonald는 “대체 공소장에 적시된 대로 Shuwei ‘Sam’ Shao는 Megaspeed를 대신해 … 막대한 양의 U.S. 기술을 조달해 중국으로 빼돌렸다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "中国公安、検査企業の\n60%超でAIデータ不備",
-          "body": "中国公安省は、200超のAIサービスがサイバーセキュリティ保護の認証を欠くと発表した。",
-          "mini_headline": "中国のAIデータ検査",
+          "headline": "DOJ、Megaspeedを\nNvidia横流しで名指し",
+          "body": "Nvidiaサーバー中国横流し事件の起訴状がMegaspeedとSam Shaoを挙げた。",
+          "mini_headline": "起訴状がMegaspeedを名指し",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
               },
               {
                 "t": "p",
-                "x": "中国公安省は日曜日、登録を済ませたAIモデルとサービスを警察が検査した結果、検査対象企業の60%超で学習データの出所、ラベル付け、利用に問題が見つかり、200超のAIサービスが国のサイバーセキュリティ等級保護制度に基づくテスト・等級判定・届け出の認証を欠いていたと発表した。"
+                "x": "US司法省（Department of Justice）は、中国のテック企業幹部がMegaspeedの代理としてNvidiaの高性能AIチップを中国へ横流ししたと主張している。本日公開された修正起訴状は、他の人物に対する連邦訴訟を土台にしている。その中には、US輸出法に違反してチップを中国へ流した罪に問われているSuper Micro共同創業者Yih-Shyan “Wally” Liawも含まれる。"
               },
               {
                 "t": "p",
-                "x": "60%は検査対象企業に占める割合で、200超（200-plus）はサービスの数である。声明は、Oct. 1に施行された警察の検査措置である公安部令第176号（Public Security Order No. 176）を今回の取り組みの根拠に挙げた。"
+                "x": "連邦検察によると、Shuwei “Sam” ShaoはMegaspeedがNvidia GPUs搭載サーバーを調達するのを手助けし、中国への出荷を調整した。Megaspeedはシンガポール拠点の企業で、Nvidia CEOのJensen Huangをめぐる最近のスキャンダルの中心にある。Huangは先週、議会で「Megaspeedがチップを中国へ横流ししていなかったと私は信じている」と述べた。"
               },
               {
                 "t": "p",
-                "x": "同局によると、多くの企業は基盤モデルが届け出済みであれば、API経由でその上に構築したアプリには独自のコンプライアンス義務がないと今も考えている。サービスを一般に提供する企業はそれ自体がサービス提供者であり、自ら登録し独自のセキュリティ評価を完了しなければならないと同局は述べた。"
+                "x": "DOJは、Shaoが3月に起訴されたLiawおよびSuper Micro従業員Ruei-Tsang “Steven” Changと共謀し、Nvidiaのチップを中国へ横流ししたと主張している。Super Microと関係のある請負業者Ting-Wei “Willy” Sunも3月に起訴され、その後有罪を認めた。"
               },
               {
                 "t": "p",
-                "x": "一部のモデルではシステムプロンプトの分離が弱く、出力の秘匿処理も不十分で、攻撃者が安全性アラインメントを回避し、システムプロンプト、個人情報、APIキー、内部認証情報を引き出せる状態だった。名前の明かされていないある大手モデル開発企業は、外部委託したデータラベラーの確認と訓練を供給業者に完全に任せていた。"
-              },
-              {
-                "t": "p",
-                "x": "同局は検査した企業の数や問題のあった企業を明らかにしておらず、声明の数字はすべて同局のみによるものだ。"
+                "x": "ニューヨーク南部地区（Southern District of New York）のUS連邦検事Jamie McDonaldは「差し替え起訴状にあるとおり、Shuwei ‘Sam’ ShaoはMegaspeedの代理として…大量のU.S. 技術を調達し、中国へ横流しした」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "中国警方：逾60%受检企业\nAI数据存在问题",
-          "body": "中国公安部表示，超过200项AI服务缺少网络安全等级保护证书。",
-          "mini_headline": "中国AI数据检查",
+          "headline": "DOJ点名Megaspeed\n涉Nvidia芯片转运中国",
+          "body": "起诉书点名Megaspeed，并将Sam Shao纳入Nvidia服务器涉嫌转运中国案。",
+          "mini_headline": "起诉书点名Megaspeed",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
               },
               {
                 "t": "p",
-                "x": "中国公安部周日表示，警方对已完成备案的AI模型和服务开展检查，发现超过60%的受检企业在训练数据来源、标注或使用方面存在问题，另有200多项AI服务缺少国家网络安全等级保护制度下的测评、定级或备案证明。"
+                "x": "US司法部（Department of Justice）称，一名中国科技企业高管代表Megaspeed将Nvidia的高性能AI芯片转运至中国。今天解封的更新版起诉书建立在针对其他人的联邦案件基础上，其中包括被控违反US出口法律向中国输送芯片的Super Micro联合创始人Yih-Shyan “Wally” Liaw。"
               },
               {
                 "t": "p",
-                "x": "60%这一数字是受检企业中的占比，而200多（200-plus）这一数字统计的是服务数量。声明援引Oct. 1起施行的警方检查办法《公安部令第176号》（Public Security Order No. 176）作为此项工作的依据。"
+                "x": "联邦检察官指控，Shuwei “Sam” Shao帮助Megaspeed采购搭载Nvidia GPUs的服务器，同时协调将其运往中国。Megaspeed是一家总部位于新加坡的公司，处于Nvidia CEO Jensen Huang近期丑闻的中心。Huang上周在国会表示：“我相信Megaspeed没有把芯片转运到中国。”"
               },
               {
                 "t": "p",
-                "x": "该局表示，许多企业仍认为既然底层模型已经备案，通过API在其基础上开发的应用就不承担自身的合规义务。该局指出，向公众提供服务的企业本身就是服务提供者，必须自行备案并完成自身的安全评估。"
+                "x": "DOJ称，Shao与3月被起诉的Liaw及Super Micro员工Ruei-Tsang “Steven” Chang合谋，将Nvidia芯片转运至中国。与Super Micro有关联的承包商Ting-Wei “Willy” Sun也于3月被起诉，此后已认罪。"
               },
               {
                 "t": "p",
-                "x": "部分模型的系统提示词隔离薄弱、输出脱敏不足，使攻击者能够绕过安全对齐，提取系统提示词、个人信息、API密钥或内部凭证。一家未具名的头部模型厂商将外包数据标注员的审核和培训完全交给了供应商。"
-              },
-              {
-                "t": "p",
-                "x": "该局未披露检查了多少家企业、哪些企业存在问题，声明中的所有数字均仅来自该局。"
+                "x": "纽约南区（Southern District of New York）US联邦检察官Jamie McDonald表示：“正如替代起诉书所指控的，Shuwei ‘Sam’ Shao代表Megaspeed……采购并将大量U.S. 技术转运至中国。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Policía china: fallos de datos\nde AI en más del 60% de firmas",
-          "body": "Según el Ministerio de Seguridad Pública chino, más de 200 servicios de AI carecían de certificados de ciberseguridad.",
-          "mini_headline": "Inspecciones de datos de AI en China",
+          "headline": "El DOJ señala a Megaspeed en el\ndesvío de chips de Nvidia",
+          "body": "Una acusación nombra a Megaspeed y suma a Sam Shao al caso por servidores de Nvidia supuestamente desviados a China.",
+          "mini_headline": "Acusación señala a Megaspeed",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Seguridad Pública de China informó el domingo de que las inspecciones policiales a modelos y servicios de AI que ya habían completado su registro detectaron problemas en el origen, el etiquetado o el uso de los datos de entrenamiento en más del 60% de las empresas inspeccionadas, y de que más de 200 servicios de AI carecían de certificados de prueba, calificación o registro conforme al sistema nacional de protección clasificada de la ciberseguridad."
+                "x": "El Departamento de Justicia de Estados Unidos (US) sostiene que un ejecutivo tecnológico chino actuó en nombre de Megaspeed para desviar a China los potentes chips de AI de Nvidia. La acusación actualizada, hecha pública hoy, se basa en un caso federal contra otras personas, entre ellas el cofundador de Super Micro Yih-Shyan “Wally” Liaw, acusado de canalizar chips hacia China en violación de las leyes de exportación de US."
               },
               {
                 "t": "p",
-                "x": "La cifra del 60% corresponde a la proporción de empresas inspeccionadas, mientras que la de más de 200 (200-plus) cuenta servicios. El comunicado cita como base del trabajo la Orden de Seguridad Pública n.º 176 (Public Security Order No. 176), las medidas de inspección policial que entraron en vigor el 1 de octubre."
+                "x": "Los fiscales federales alegan que Shuwei “Sam” Shao ayudó a Megaspeed a adquirir servidores con GPUs de Nvidia mientras coordinaba su envío a China. Megaspeed es la empresa con sede en Singapur que está en el centro del reciente escándalo del CEO de Nvidia, Jensen Huang. La semana pasada, Huang dijo al Congreso: “Creo que Megaspeed no había desviado chips a China”."
               },
               {
                 "t": "p",
-                "x": "La oficina señaló que muchas empresas siguen suponiendo que, como el modelo subyacente está registrado, una aplicación construida sobre él mediante una API no tiene obligaciones de cumplimiento propias. Una empresa que ofrece el servicio al público es en sí misma un proveedor de servicios y debe registrarse y completar su propia evaluación de seguridad, según la oficina."
+                "x": "El DOJ sostiene que Shao conspiró con Liaw y con el empleado de Super Micro Ruei-Tsang “Steven” Chang —ambos acusados en marzo— para desviar los chips de Nvidia a China. Ting-Wei “Willy” Sun, contratista vinculado a Super Micro, también fue acusado en marzo y desde entonces se ha declarado culpable."
               },
               {
                 "t": "p",
-                "x": "Algunos modelos mostraban un aislamiento débil de las instrucciones del sistema y una ocultación insuficiente de los resultados, lo que permitía a los atacantes eludir la alineación de seguridad y extraer instrucciones del sistema, información personal, claves de API o credenciales internas. Un importante fabricante de modelos, cuyo nombre no se reveló, dejó por completo en manos de un proveedor la verificación y la formación de sus etiquetadores de datos externalizados."
-              },
-              {
-                "t": "p",
-                "x": "La oficina no reveló cuántas empresas inspeccionó ni cuáles tenían problemas, y todas las cifras del comunicado proceden únicamente de la oficina."
+                "x": "“Según la acusación sustitutiva, Shuwei ‘Sam’ Shao trabajó en nombre de Megaspeed … para adquirir y desviar a China cantidades masivas de tecnología de U.S.”, afirmó Jamie McDonald, fiscal federal de US para el Southern District of New York."
               }
             ]
           }
@@ -981,137 +777,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "중국 공안, 점검 기업\n60%서 AI 데이터 결함",
-          "body": "중국 공안부는 AI 서비스 200개 이상이 사이버보안 보호 인증서가 없다고 했다.",
-          "mini_headline": "중국 AI 데이터 점검",
+          "headline": "DOJ, Megaspeed\nNvidia 칩 우회 지목",
+          "body": "Nvidia 서버 중국 우회 공소장에 Megaspeed와 Sam Shao가 올랐다.",
+          "mini_headline": "공소장, Megaspeed 지목",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
               },
               {
                 "t": "p",
-                "x": "중국 공안부는 일요일, 이미 등록을 마친 AI 모델과 서비스를 경찰이 점검한 결과 점검 대상 기업의 60% 이상에서 학습 데이터의 출처, 라벨링 또는 사용 문제가 발견됐고, AI 서비스 200개 이상이 국가 사이버보안 등급 보호 제도에 따른 테스트·등급 판정·신고 인증서를 갖추지 못했다고 밝혔다."
+                "x": "US 법무부(Department of Justice)는 중국 기술기업 임원이 Megaspeed를 대신해 Nvidia의 고성능 AI 칩을 중국으로 빼돌렸다고 주장한다. 오늘 공개된 수정 공소장은 다른 인물들에 대한 연방 사건을 토대로 한다. 여기에는 US 수출법을 어기고 칩을 중국으로 넘긴 혐의를 받는 Super Micro 공동창업자 Yih-Shyan “Wally” Liaw도 포함된다."
               },
               {
                 "t": "p",
-                "x": "60%는 점검 기업 가운데 비율이고, 200개 이상(200-plus)은 서비스 수를 센 것이다. 성명은 Oct. 1 시행된 경찰 점검 조치인 공안부령 제176호(Public Security Order No. 176)를 이번 작업의 근거로 들었다."
+                "x": "연방 검찰은 Shuwei “Sam” Shao가 Megaspeed의 Nvidia GPUs 탑재 서버 조달을 돕고 중국행 선적을 조율했다고 주장한다. Megaspeed는 Nvidia CEO Jensen Huang이 최근 휘말린 논란의 중심에 있는 싱가포르 기업이다. Huang은 지난주 의회에서 “Megaspeed가 칩을 중국으로 빼돌리지 않았다고 믿는다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "당국은 많은 기업이 기반 모델이 신고돼 있다는 이유로 API를 통해 그 위에 만든 앱에는 별도의 준법 의무가 없다고 여전히 생각한다고 지적했다. 서비스를 대중에 제공하는 기업은 그 자체로 서비스 제공자이므로 직접 등록하고 자체 보안 평가를 마쳐야 한다고 당국은 밝혔다."
+                "x": "DOJ는 Shao가 3월에 함께 기소된 Liaw, Super Micro 직원 Ruei-Tsang “Steven” Chang과 공모해 Nvidia 칩을 중국으로 빼돌렸다고 주장한다. Super Micro와 연관된 계약업자 Ting-Wei “Willy” Sun도 3월에 기소됐으며 이후 유죄를 인정했다."
               },
               {
                 "t": "p",
-                "x": "일부 모델은 시스템 프롬프트 격리가 약하고 출력 비식별 처리가 미흡해, 공격자가 안전 정렬을 우회하고 시스템 프롬프트, 개인정보, API 키, 내부 자격 증명을 빼낼 수 있었다. 이름이 공개되지 않은 한 선도 모델 개발사는 외주 데이터 라벨러의 점검과 교육을 공급업체에 전적으로 맡겼다."
-              },
-              {
-                "t": "p",
-                "x": "당국은 몇 개 기업을 점검했는지, 어느 기업에 문제가 있었는지 공개하지 않았으며, 성명에 나온 모든 수치는 당국의 발표에만 근거한다."
+                "x": "Southern District of New York(뉴욕 남부지검)의 US 연방검사 Jamie McDonald는 “대체 공소장에 적시된 대로 Shuwei ‘Sam’ Shao는 Megaspeed를 대신해 … 막대한 양의 U.S. 기술을 조달해 중국으로 빼돌렸다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "中国公安、検査企業の\n60%超でAIデータ不備",
-          "body": "中国公安省は、200超のAIサービスがサイバーセキュリティ保護の認証を欠くと発表した。",
-          "mini_headline": "中国のAIデータ検査",
+          "headline": "DOJ、Megaspeedを\nNvidia横流しで名指し",
+          "body": "Nvidiaサーバー中国横流し事件の起訴状がMegaspeedとSam Shaoを挙げた。",
+          "mini_headline": "起訴状がMegaspeedを名指し",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
               },
               {
                 "t": "p",
-                "x": "中国公安省は日曜日、登録を済ませたAIモデルとサービスを警察が検査した結果、検査対象企業の60%超で学習データの出所、ラベル付け、利用に問題が見つかり、200超のAIサービスが国のサイバーセキュリティ等級保護制度に基づくテスト・等級判定・届け出の認証を欠いていたと発表した。"
+                "x": "US司法省（Department of Justice）は、中国のテック企業幹部がMegaspeedの代理としてNvidiaの高性能AIチップを中国へ横流ししたと主張している。本日公開された修正起訴状は、他の人物に対する連邦訴訟を土台にしている。その中には、US輸出法に違反してチップを中国へ流した罪に問われているSuper Micro共同創業者Yih-Shyan “Wally” Liawも含まれる。"
               },
               {
                 "t": "p",
-                "x": "60%は検査対象企業に占める割合で、200超（200-plus）はサービスの数である。声明は、Oct. 1に施行された警察の検査措置である公安部令第176号（Public Security Order No. 176）を今回の取り組みの根拠に挙げた。"
+                "x": "連邦検察によると、Shuwei “Sam” ShaoはMegaspeedがNvidia GPUs搭載サーバーを調達するのを手助けし、中国への出荷を調整した。Megaspeedはシンガポール拠点の企業で、Nvidia CEOのJensen Huangをめぐる最近のスキャンダルの中心にある。Huangは先週、議会で「Megaspeedがチップを中国へ横流ししていなかったと私は信じている」と述べた。"
               },
               {
                 "t": "p",
-                "x": "同局によると、多くの企業は基盤モデルが届け出済みであれば、API経由でその上に構築したアプリには独自のコンプライアンス義務がないと今も考えている。サービスを一般に提供する企業はそれ自体がサービス提供者であり、自ら登録し独自のセキュリティ評価を完了しなければならないと同局は述べた。"
+                "x": "DOJは、Shaoが3月に起訴されたLiawおよびSuper Micro従業員Ruei-Tsang “Steven” Changと共謀し、Nvidiaのチップを中国へ横流ししたと主張している。Super Microと関係のある請負業者Ting-Wei “Willy” Sunも3月に起訴され、その後有罪を認めた。"
               },
               {
                 "t": "p",
-                "x": "一部のモデルではシステムプロンプトの分離が弱く、出力の秘匿処理も不十分で、攻撃者が安全性アラインメントを回避し、システムプロンプト、個人情報、APIキー、内部認証情報を引き出せる状態だった。名前の明かされていないある大手モデル開発企業は、外部委託したデータラベラーの確認と訓練を供給業者に完全に任せていた。"
-              },
-              {
-                "t": "p",
-                "x": "同局は検査した企業の数や問題のあった企業を明らかにしておらず、声明の数字はすべて同局のみによるものだ。"
+                "x": "ニューヨーク南部地区（Southern District of New York）のUS連邦検事Jamie McDonaldは「差し替え起訴状にあるとおり、Shuwei ‘Sam’ ShaoはMegaspeedの代理として…大量のU.S. 技術を調達し、中国へ横流しした」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "中国警方：逾60%受检企业\nAI数据存在问题",
-          "body": "中国公安部表示，超过200项AI服务缺少网络安全等级保护证书。",
-          "mini_headline": "中国AI数据检查",
+          "headline": "DOJ点名Megaspeed\n涉Nvidia芯片转运中国",
+          "body": "起诉书点名Megaspeed，并将Sam Shao纳入Nvidia服务器涉嫌转运中国案。",
+          "mini_headline": "起诉书点名Megaspeed",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
               },
               {
                 "t": "p",
-                "x": "中国公安部周日表示，警方对已完成备案的AI模型和服务开展检查，发现超过60%的受检企业在训练数据来源、标注或使用方面存在问题，另有200多项AI服务缺少国家网络安全等级保护制度下的测评、定级或备案证明。"
+                "x": "US司法部（Department of Justice）称，一名中国科技企业高管代表Megaspeed将Nvidia的高性能AI芯片转运至中国。今天解封的更新版起诉书建立在针对其他人的联邦案件基础上，其中包括被控违反US出口法律向中国输送芯片的Super Micro联合创始人Yih-Shyan “Wally” Liaw。"
               },
               {
                 "t": "p",
-                "x": "60%这一数字是受检企业中的占比，而200多（200-plus）这一数字统计的是服务数量。声明援引Oct. 1起施行的警方检查办法《公安部令第176号》（Public Security Order No. 176）作为此项工作的依据。"
+                "x": "联邦检察官指控，Shuwei “Sam” Shao帮助Megaspeed采购搭载Nvidia GPUs的服务器，同时协调将其运往中国。Megaspeed是一家总部位于新加坡的公司，处于Nvidia CEO Jensen Huang近期丑闻的中心。Huang上周在国会表示：“我相信Megaspeed没有把芯片转运到中国。”"
               },
               {
                 "t": "p",
-                "x": "该局表示，许多企业仍认为既然底层模型已经备案，通过API在其基础上开发的应用就不承担自身的合规义务。该局指出，向公众提供服务的企业本身就是服务提供者，必须自行备案并完成自身的安全评估。"
+                "x": "DOJ称，Shao与3月被起诉的Liaw及Super Micro员工Ruei-Tsang “Steven” Chang合谋，将Nvidia芯片转运至中国。与Super Micro有关联的承包商Ting-Wei “Willy” Sun也于3月被起诉，此后已认罪。"
               },
               {
                 "t": "p",
-                "x": "部分模型的系统提示词隔离薄弱、输出脱敏不足，使攻击者能够绕过安全对齐，提取系统提示词、个人信息、API密钥或内部凭证。一家未具名的头部模型厂商将外包数据标注员的审核和培训完全交给了供应商。"
-              },
-              {
-                "t": "p",
-                "x": "该局未披露检查了多少家企业、哪些企业存在问题，声明中的所有数字均仅来自该局。"
+                "x": "纽约南区（Southern District of New York）US联邦检察官Jamie McDonald表示：“正如替代起诉书所指控的，Shuwei ‘Sam’ Shao代表Megaspeed……采购并将大量U.S. 技术转运至中国。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Policía china: fallos de datos\nde AI en más del 60% de firmas",
-          "body": "Según el Ministerio de Seguridad Pública chino, más de 200 servicios de AI carecían de certificados de ciberseguridad.",
-          "mini_headline": "Inspecciones de datos de AI en China",
+          "headline": "El DOJ señala a Megaspeed en el\ndesvío de chips de Nvidia",
+          "body": "Una acusación nombra a Megaspeed y suma a Sam Shao al caso por servidores de Nvidia supuestamente desviados a China.",
+          "mini_headline": "Acusación señala a Megaspeed",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d.techtimes.com/en/full/425252/ai.jpg"
+                "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Seguridad Pública de China informó el domingo de que las inspecciones policiales a modelos y servicios de AI que ya habían completado su registro detectaron problemas en el origen, el etiquetado o el uso de los datos de entrenamiento en más del 60% de las empresas inspeccionadas, y de que más de 200 servicios de AI carecían de certificados de prueba, calificación o registro conforme al sistema nacional de protección clasificada de la ciberseguridad."
+                "x": "El Departamento de Justicia de Estados Unidos (US) sostiene que un ejecutivo tecnológico chino actuó en nombre de Megaspeed para desviar a China los potentes chips de AI de Nvidia. La acusación actualizada, hecha pública hoy, se basa en un caso federal contra otras personas, entre ellas el cofundador de Super Micro Yih-Shyan “Wally” Liaw, acusado de canalizar chips hacia China en violación de las leyes de exportación de US."
               },
               {
                 "t": "p",
-                "x": "La cifra del 60% corresponde a la proporción de empresas inspeccionadas, mientras que la de más de 200 (200-plus) cuenta servicios. El comunicado cita como base del trabajo la Orden de Seguridad Pública n.º 176 (Public Security Order No. 176), las medidas de inspección policial que entraron en vigor el 1 de octubre."
+                "x": "Los fiscales federales alegan que Shuwei “Sam” Shao ayudó a Megaspeed a adquirir servidores con GPUs de Nvidia mientras coordinaba su envío a China. Megaspeed es la empresa con sede en Singapur que está en el centro del reciente escándalo del CEO de Nvidia, Jensen Huang. La semana pasada, Huang dijo al Congreso: “Creo que Megaspeed no había desviado chips a China”."
               },
               {
                 "t": "p",
-                "x": "La oficina señaló que muchas empresas siguen suponiendo que, como el modelo subyacente está registrado, una aplicación construida sobre él mediante una API no tiene obligaciones de cumplimiento propias. Una empresa que ofrece el servicio al público es en sí misma un proveedor de servicios y debe registrarse y completar su propia evaluación de seguridad, según la oficina."
+                "x": "El DOJ sostiene que Shao conspiró con Liaw y con el empleado de Super Micro Ruei-Tsang “Steven” Chang —ambos acusados en marzo— para desviar los chips de Nvidia a China. Ting-Wei “Willy” Sun, contratista vinculado a Super Micro, también fue acusado en marzo y desde entonces se ha declarado culpable."
               },
               {
                 "t": "p",
-                "x": "Algunos modelos mostraban un aislamiento débil de las instrucciones del sistema y una ocultación insuficiente de los resultados, lo que permitía a los atacantes eludir la alineación de seguridad y extraer instrucciones del sistema, información personal, claves de API o credenciales internas. Un importante fabricante de modelos, cuyo nombre no se reveló, dejó por completo en manos de un proveedor la verificación y la formación de sus etiquetadores de datos externalizados."
-              },
-              {
-                "t": "p",
-                "x": "La oficina no reveló cuántas empresas inspeccionó ni cuáles tenían problemas, y todas las cifras del comunicado proceden únicamente de la oficina."
+                "x": "“Según la acusación sustitutiva, Shuwei ‘Sam’ Shao trabajó en nombre de Megaspeed … para adquirir y desviar a China cantidades masivas de tecnología de U.S.”, afirmó Jamie McDonald, fiscal federal de US para el Southern District of New York."
               }
             ]
           }
@@ -1119,15 +899,15 @@
       }
     },
     {
-      "id": "korea-public-exam-ai-cheating",
-      "source_lang": "ko",
+      "id": "eu-quality-jobs-brain-data",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "공공기관 채용시험\nAI 커닝 막는다",
-      "body": "재정경제부 가이드라인은 공공기관 채용시험 응시자 전원 금속탐지를 담았다.",
-      "mini_headline": "채용시험 AI 커닝 차단",
+      "headline": "EU, AI로 뇌 데이터\n감시 제한 초안 마련",
+      "body": "품질일자리법 초안은 뇌 스캔 기기로 노동자 피로 감시는 허용하되 생산성은 제외한다.",
+      "mini_headline": "EU, 뇌 데이터 감시 제한",
       "tool": "Politics",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261207128700002",
+      "source": "POLITICO Europe",
+      "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
       "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
@@ -1135,345 +915,265 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-            "cap": "7일 대구 경북여고 1학년 교실에서 교사가 기말고사에 앞서 금속탐지기를 이용해 안경 검사를 하고 있다. (연합뉴스)"
+            "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+            "cap": "2026년 12월 3일 워싱턴에서 열린 NVIDIA GTC 개발자 콘퍼런스에서 Vertiv 관계자가 데이터센터 냉각·전력 인프라 모형을 살펴보고 있다. | Brendan Smialowski/AFP via Getty Images"
           },
           {
             "t": "p",
-            "x": "스마트안경 등 첨단기기를 활용한 인공지능(AI) 부정행위를 막기 위해 공공기관 채용시험 응시자 전원을 대상으로 금속탐지기 검사가 실시된다. 현재 진행 중인 채용시험부터 즉시 적용된다."
+            "x": "BRUSSELS — European Commission(유럽연합 집행위원회)이 고용주가 인공지능으로 노동자의 뇌 활동을 추적하지 못하게 제한하는 방안을 검토 중이다. POLITICO가 입수한 날짜 없는 초안 세 건을 보면 다음 주 공개 예정인 Quality Jobs Act(품질일자리법)는 “노동자의 인지 능력을 평가하거나 인지 활동 상태를 감시하기 위해” AI로 노동자의 뇌 데이터를 처리하지 못하게 한다."
           },
           {
             "t": "p",
-            "x": "재정경제부는 7일 이러한 내용을 담은 '공공기관 인공지능(AI)·스마트기기 등 활용 부정행위 방지 가이드라인'을 마련해 배포했다고 밝혔다. 가이드라인은 지난달 24일 출범한 범정부 '국가시험 공정성 확보 태스크포스(TF)' 논의 내용 등을 토대로 작성됐으며, 필기시험은 물론 면접 등 다른 전형에도 적용된다."
+            "x": "초안 두 건에는 예외 조항이 있다. 사람의 안전을 지키려고 피로, 집중도, 스트레스 수준을 감시해야 하는 경우가 그렇다. 전문가와 규제 당국은 뇌 스캔 기기가 고용주에게 노동자의 생산성까지 감시할 길을 열어 준다고 경고해 왔다. 한 초안은 노동자 해고 등 징계 여부를 AI가 아닌 “자연인”이 결정해야 한다고 명시한다."
           },
           {
             "t": "p",
-            "x": "시험 당일 입실 과정에서 감독관이 휴대전화·스마트워치·스마트안경 등 전자·통신기기를 직접 확인해 수거하고, 시험 중에는 복도 감독관이 전파탐지기 등을 활용해 와이파이·블루투스 신호를 수시로 확인하고 기록해야 한다."
-          },
-          {
-            "t": "p",
-            "x": "시험이 끝난 뒤에는 합격자를 확정하기 전에 성적 이상 징후를 분석하고, 의심 사례가 발견되면 답안지를 다시 검수하도록 했다. 답안지와 부정행위 처분 관련 서류 등은 영구 보존하도록 했다."
-          },
-          {
-            "t": "p",
-            "x": "재경부는 AI 활용 부정행위 방지 노력과 성과를 공기업·준정부기관 기관평가와 기관장 평가에 반영할 예정이다. 현재 공공기관 내부 규정상 통상 5년인 부정행위자 응시 제한 기간을 확대하는 방안도 들여다본다."
+            "x": "법안 총괄은 Roxana Mînzatu 수석부위원장이 맡는다. 노동자 45 million 명을 대표하는 ETUC는 “법안이 그 이름에 걸맞을 때까지” 공개를 미루라고 집행위원회에 촉구했다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "공공기관 채용시험\nAI 커닝 막는다",
-          "body": "재정경제부 가이드라인은 공공기관 채용시험 응시자 전원 금속탐지를 담았다.",
-          "mini_headline": "채용시험 AI 커닝 차단",
+        "en": {
+          "headline": "EU drafts limits on AI\nmonitoring of brain data",
+          "body": "Drafts of the Quality Jobs Act would allow brain-scanning devices to monitor workers' fatigue but not productivity.",
+          "mini_headline": "EU limits brain-data monitoring",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-                "cap": "7일 대구 경북여고 1학년 교실에서 교사가 기말고사에 앞서 금속탐지기를 이용해 안경 검사를 하고 있다. (연합뉴스)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+                "cap": "A representative of Vertiv looks over his model of data center cooling and electric infrastructure at NVIDIA's GTC developer conference in Washington, December 3, 2026. | Brendan Smialowski/AFP via Getty Images"
               },
               {
                 "t": "p",
-                "x": "스마트안경 등 첨단기기를 활용한 인공지능(AI) 부정행위를 막기 위해 공공기관 채용시험 응시자 전원을 대상으로 금속탐지기 검사가 실시된다. 현재 진행 중인 채용시험부터 즉시 적용된다."
+                "x": "BRUSSELS — The European Commission is considering restricting employers' ability to use artificial intelligence to track workers' brain activity. The Quality Jobs Act, scheduled to be revealed next week, is set to ban the use of AI to process workers' brain data \"to assess their cognitive abilities or to monitor their cognitive state of activity,\" according to three undated drafts seen by POLITICO."
               },
               {
                 "t": "p",
-                "x": "재정경제부는 7일 이러한 내용을 담은 '공공기관 인공지능(AI)·스마트기기 등 활용 부정행위 방지 가이드라인'을 마련해 배포했다고 밝혔다. 가이드라인은 지난달 24일 출범한 범정부 '국가시험 공정성 확보 태스크포스(TF)' 논의 내용 등을 토대로 작성됐으며, 필기시험은 물론 면접 등 다른 전형에도 적용된다."
+                "x": "Two of the drafts include exemptions — for example, when monitoring fatigue, concentration or stress levels is needed to ensure a person's safety. Experts and regulators have warned that brain-scanning devices would also let employers monitor workers' productivity. One draft says a \"natural person\", not an AI, should decide whether to fire a worker or take other disciplinary action."
               },
               {
                 "t": "p",
-                "x": "시험 당일 입실 과정에서 감독관이 휴대전화·스마트워치·스마트안경 등 전자·통신기기를 직접 확인해 수거하고, 시험 중에는 복도 감독관이 전파탐지기 등을 활용해 와이파이·블루투스 신호를 수시로 확인하고 기록해야 한다."
-              },
-              {
-                "t": "p",
-                "x": "시험이 끝난 뒤에는 합격자를 확정하기 전에 성적 이상 징후를 분석하고, 의심 사례가 발견되면 답안지를 다시 검수하도록 했다. 답안지와 부정행위 처분 관련 서류 등은 영구 보존하도록 했다."
-              },
-              {
-                "t": "p",
-                "x": "재경부는 AI 활용 부정행위 방지 노력과 성과를 공기업·준정부기관 기관평가와 기관장 평가에 반영할 예정이다. 현재 공공기관 내부 규정상 통상 5년인 부정행위자 응시 제한 기간을 확대하는 방안도 들여다본다."
+                "x": "Executive Vice President Roxana Mînzatu oversees the law. ETUC, representing 45 million workers, called on the Commission to delay publishing it \"until the legislation lives up to its name.\""
               }
             ]
           }
         },
-        "en": {
-          "headline": "Public agencies move to block\nAI cheating in hiring exams",
-          "body": "A Ministry of Economy and Finance guideline requires metal detector checks for every public-agency hiring exam taker.",
-          "mini_headline": "Blocking AI cheating in hiring exams",
+        "ko": {
+          "headline": "EU, AI로 뇌 데이터\n감시 제한 초안 마련",
+          "body": "품질일자리법 초안은 뇌 스캔 기기로 노동자 피로 감시는 허용하되 생산성은 제외한다.",
+          "mini_headline": "EU, 뇌 데이터 감시 제한",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-                "cap": "A teacher inspects glasses with a metal detector ahead of final exams in a 1st-year classroom at Kyungbuk Girls' High School in Daegu on the 7th. (Yonhap News)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+                "cap": "2026년 12월 3일 워싱턴에서 열린 NVIDIA GTC 개발자 콘퍼런스에서 Vertiv 관계자가 데이터센터 냉각·전력 인프라 모형을 살펴보고 있다. | Brendan Smialowski/AFP via Getty Images"
               },
               {
                 "t": "p",
-                "x": "To prevent artificial intelligence (AI) cheating with advanced devices such as smart glasses, all applicants for public institution hiring exams will undergo metal detector screening. The measure applies immediately, starting with hiring exams now under way."
+                "x": "BRUSSELS — European Commission(유럽연합 집행위원회)이 고용주가 인공지능으로 노동자의 뇌 활동을 추적하지 못하게 제한하는 방안을 검토 중이다. POLITICO가 입수한 날짜 없는 초안 세 건을 보면 다음 주 공개 예정인 Quality Jobs Act(품질일자리법)는 “노동자의 인지 능력을 평가하거나 인지 활동 상태를 감시하기 위해” AI로 노동자의 뇌 데이터를 처리하지 못하게 한다."
               },
               {
                 "t": "p",
-                "x": "The Ministry of Economy and Finance said on the 7th that it had drawn up and distributed the 'Guideline on Preventing Cheating Using Artificial Intelligence (AI), Smart Devices and Other Tools at Public Institutions.' The guideline draws on discussions of the government-wide 'National Exam Fairness Task Force (TF),' launched on the 24th of last month, and applies not only to written exams but also to interviews and other screening stages."
+                "x": "초안 두 건에는 예외 조항이 있다. 사람의 안전을 지키려고 피로, 집중도, 스트레스 수준을 감시해야 하는 경우가 그렇다. 전문가와 규제 당국은 뇌 스캔 기기가 고용주에게 노동자의 생산성까지 감시할 길을 열어 준다고 경고해 왔다. 한 초안은 노동자 해고 등 징계 여부를 AI가 아닌 “자연인”이 결정해야 한다고 명시한다."
               },
               {
                 "t": "p",
-                "x": "When candidates enter on exam day, proctors must personally check and collect electronic and communication devices such as mobile phones, smartwatches and smart glasses. During the exam, hallway proctors must regularly check and record Wi-Fi and Bluetooth signals using radio-frequency detectors and similar tools."
-              },
-              {
-                "t": "p",
-                "x": "After the exam, institutions must analyze signs of score anomalies before confirming successful candidates, and re-inspect answer sheets if suspicious cases are found. Answer sheets and documents related to cheating sanctions must be kept permanently."
-              },
-              {
-                "t": "p",
-                "x": "The ministry plans to reflect efforts and results in preventing AI-enabled cheating in the institutional evaluations of public corporations and quasi-government agencies and in the evaluations of their heads. It is also looking at extending the period during which cheaters are barred from applying, which is usually 5 years under public institutions' internal rules."
+                "x": "법안 총괄은 Roxana Mînzatu 수석부위원장이 맡는다. 노동자 45 million 명을 대표하는 ETUC는 “법안이 그 이름에 걸맞을 때까지” 공개를 미루라고 집행위원회에 촉구했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "公的機関の採用試験\nAIカンニングを防ぐ",
-          "body": "財政経済部の指針は、公的機関の採用試験で受験者全員の金属探知を盛り込んだ。",
-          "mini_headline": "採用試験のAIカンニング防止",
+          "headline": "EU、AIによる脳データ\n監視の制限を草案に",
+          "body": "良質雇用法の草案は、脳スキャン機器で労働者の疲労は監視できるが生産性は対象外とする。",
+          "mini_headline": "EU、脳データ監視を制限へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-                "cap": "7日、大邱の慶北女子高校1年生の教室で、期末試験を前に教師が金属探知機を使って眼鏡を検査している。（聯合ニュース）"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+                "cap": "2026年12月3日、ワシントンで開かれたNVIDIA GTC開発者会議で、データセンターの冷却・電力インフラの模型を見るVertivの担当者 | Brendan Smialowski/AFP via Getty Images"
               },
               {
                 "t": "p",
-                "x": "スマートグラスなどの先端機器を使った人工知能（AI）による不正行為を防ぐため、公的機関の採用試験の受験者全員を対象に金属探知機による検査が実施される。現在進行中の採用試験から直ちに適用される。"
+                "x": "BRUSSELS — 欧州委員会（European Commission）は、雇用主が人工知能を使って労働者の脳活動を追跡することを制限する方向で検討している。POLITICOが確認した日付のない三つの草案によると、来週公表予定のQuality Jobs Act（良質雇用法）は、「認知能力を評価したり、認知活動の状態を監視したりするため」にAIで労働者の脳データを処理することを禁じる見通しだ。"
               },
               {
                 "t": "p",
-                "x": "財政経済部は7日、こうした内容を盛り込んだ「公的機関における人工知能（AI）・スマート機器などを活用した不正行為防止ガイドライン」を作成し、配布したと明らかにした。ガイドラインは先月24日に発足した政府横断の「国家試験公正性確保タスクフォース（TF）」での議論などを基に作成され、筆記試験だけでなく面接など他の選考にも適用される。"
+                "x": "草案のうち二つには例外規定がある。たとえば、人の安全を確保するために疲労や集中力、ストレスの度合いを監視する必要がある場合だ。専門家や規制当局は、脳スキャン機器によって雇用主が労働者の生産性まで監視できるようになると警告してきた。ある草案は、労働者を解雇するかどうかなどの懲戒処分を決めるのはAIではなく「自然人」であるべきだとしている。"
               },
               {
                 "t": "p",
-                "x": "試験当日の入室時には、監督官が携帯電話、スマートウォッチ、スマートグラスなどの電子・通信機器を直接確認して回収し、試験中は廊下の監督官が電波探知機などを使ってワイファイ・ブルートゥースの信号を随時確認し、記録しなければならない。"
-              },
-              {
-                "t": "p",
-                "x": "試験終了後は、合格者を確定する前に成績の異常兆候を分析し、疑わしい事例が見つかれば答案用紙を再検査するようにした。答案用紙や不正行為処分の関連書類などは永久保存する。"
-              },
-              {
-                "t": "p",
-                "x": "財政経済部は、AIを使った不正行為の防止に向けた取り組みと成果を、公企業・準政府機関の機関評価と機関長評価に反映する予定だ。公的機関の内部規定で通常5年となっている不正行為者の受験制限期間を延長する案も検討する。"
+                "x": "この法律はRoxana Mînzatu上級副委員長が所管する。45 million 人の労働者を代表するETUCは、「法案がその名に恥じない内容になるまで」公表を延期するよう欧州委員会に求めた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "公共机构招聘考试\n严防AI作弊",
-          "body": "财政经济部指南要求对公共机构招聘考试的全体考生进行金属探测。",
-          "mini_headline": "招聘考试严防AI作弊",
+          "headline": "EU草案拟限制AI\n监控员工脑数据",
+          "body": "《优质就业法》草案拟允许用脑部扫描设备监测员工疲劳，但不得监测生产率。",
+          "mini_headline": "EU拟限制脑数据监控",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-                "cap": "7日，在大邱庆北女子高中1年级教室，一名教师在期末考试前用金属探测器检查眼镜。（韩联社）"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+                "cap": "2026年12月3日，在华盛顿举行的NVIDIA GTC开发者大会上，一名Vertiv代表查看其数据中心冷却与电力基础设施模型。| Brendan Smialowski/AFP via Getty Images"
               },
               {
                 "t": "p",
-                "x": "为防止利用智能眼镜等尖端设备进行人工智能（AI）作弊，公共机构招聘考试将对全体考生实施金属探测器检查，并从目前正在进行的招聘考试起立即适用。"
+                "x": "BRUSSELS — European Commission（欧盟委员会）正考虑限制雇主利用人工智能追踪员工脑部活动。据POLITICO看到的三份未注明日期的草案，定于下周公布的Quality Jobs Act（《优质就业法》）将禁止使用AI处理员工脑部数据，“以评估其认知能力或监测其认知活动状态”。"
               },
               {
                 "t": "p",
-                "x": "财政经济部7日表示，已制定并下发包含上述内容的《公共机构利用人工智能（AI）·智能设备等作弊防范指南》。该指南以上月24日成立的跨部门“国家考试公正性保障工作组（TF）”的讨论内容等为基础制定，不仅适用于笔试，也适用于面试等其他环节。"
+                "x": "其中两份草案设有豁免条款，例如为确保人身安全而需要监测疲劳、专注度或压力水平的情形。专家和监管机构警告，脑部扫描设备也会让雇主得以监测员工的生产率。一份草案规定，是否解雇员工或采取其他纪律处分，应由“自然人”而非AI决定。"
               },
               {
                 "t": "p",
-                "x": "考试当天入场时，监考人员须直接检查并收取手机、智能手表、智能眼镜等电子及通信设备；考试期间，走廊监考人员须利用电波探测器等随时检查并记录无线网络和蓝牙信号。"
-              },
-              {
-                "t": "p",
-                "x": "考试结束后，须在确定录取人员前分析成绩异常迹象，如发现可疑情况，须重新核查答题卡。答题卡及作弊处分相关文件等须永久保存。"
-              },
-              {
-                "t": "p",
-                "x": "财政经济部计划将防范利用AI作弊的努力和成效纳入公企业、准政府机构的机构评估及机构负责人评估，并研究延长目前公共机构内部规定中通常为5年的作弊者应考限制期限。"
+                "x": "该法由执行副主席Roxana Mînzatu主管。代表45 million 名劳动者的ETUC呼吁欧盟委员会推迟公布，“直到这部立法名副其实”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Exámenes de empleo público\ncontra las trampas con AI",
-          "body": "Una guía del Ministerio de Economía y Finanzas impone detector de metales a todos los aspirantes a empleo público.",
-          "mini_headline": "Freno a las trampas con AI en exámenes",
+          "headline": "La EU prepara límites al uso de\nAI para vigilar datos cerebrales",
+          "body": "Borradores de la Quality Jobs Act permitirían usar escáneres cerebrales para vigilar la fatiga, no la productividad.",
+          "mini_headline": "La EU limita la vigilancia cerebral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-                "cap": "Un profesor revisa unas gafas con un detector de metales antes de los exámenes finales en un aula de 1.º curso del instituto femenino Kyungbuk de Daegu, el día 7. (Yonhap)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+                "cap": "Un representante de Vertiv observa su maqueta de refrigeración e infraestructura eléctrica para centros de datos en la conferencia de desarrolladores GTC de NVIDIA en Washington, el 3 de diciembre de 2026. | Brendan Smialowski/AFP via Getty Images"
               },
               {
                 "t": "p",
-                "x": "Para prevenir las trampas con inteligencia artificial (AI) mediante dispositivos avanzados como gafas inteligentes, todos los aspirantes de los exámenes de selección de instituciones públicas pasarán por un detector de metales. La medida se aplica de inmediato, empezando por los procesos de selección en curso."
+                "x": "BRUSSELS — La Comisión Europea estudia restringir la capacidad de los empleadores de usar inteligencia artificial para rastrear la actividad cerebral de los trabajadores. La Quality Jobs Act, cuya presentación está prevista para la próxima semana, prohibirá el uso de AI para procesar datos cerebrales de los trabajadores “para evaluar sus capacidades cognitivas o vigilar su estado cognitivo de actividad”, según tres borradores sin fecha consultados por POLITICO."
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Economía y Finanzas informó el día 7 de que elaboró y distribuyó la 'Guía para prevenir trampas con inteligencia artificial (AI), dispositivos inteligentes y otros medios en las instituciones públicas'. La guía se basa, entre otros, en los debates del 'Grupo de Trabajo (TF) para garantizar la equidad de los exámenes nacionales', de alcance interministerial y puesto en marcha el día 24 del mes pasado, y se aplica no solo a las pruebas escritas sino también a entrevistas y otras fases."
+                "x": "Dos de los borradores incluyen excepciones; por ejemplo, cuando vigilar la fatiga, la concentración o los niveles de estrés es necesario para garantizar la seguridad de una persona. Expertos y reguladores han advertido de que los dispositivos de escaneo cerebral también permitirían a los empleadores vigilar la productividad de los trabajadores. Un borrador establece que una “persona física”, y no una AI, debe decidir si se despide a un trabajador o se adoptan otras medidas disciplinarias."
               },
               {
                 "t": "p",
-                "x": "El día del examen, al entrar, los supervisores deben revisar y retirar directamente los dispositivos electrónicos y de comunicación, como teléfonos móviles, relojes inteligentes y gafas inteligentes; durante la prueba, los supervisores de pasillo deben comprobar y registrar con frecuencia las señales de wifi y Bluetooth con detectores de radiofrecuencia, entre otros."
-              },
-              {
-                "t": "p",
-                "x": "Tras el examen, antes de confirmar a los aprobados, se analizarán las señales anómalas en las calificaciones y, si se detectan casos sospechosos, se volverán a revisar las hojas de respuestas. Las hojas de respuestas y los documentos relativos a las sanciones por trampas se conservarán de forma permanente."
-              },
-              {
-                "t": "p",
-                "x": "El ministerio prevé reflejar los esfuerzos y resultados en la prevención de trampas con AI en la evaluación de las empresas públicas y entidades cuasigubernamentales y en la de sus directivos. También estudia ampliar el periodo durante el que los infractores no pueden presentarse a exámenes, que según las normas internas de las instituciones públicas suele ser de 5 años."
+                "x": "La vicepresidenta ejecutiva Roxana Mînzatu supervisa la ley. ETUC, que representa a 45 millones de trabajadores, pidió a la Comisión que retrase su publicación “hasta que la legislación esté a la altura de su nombre”."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Public agencies move to block\nAI cheating in hiring exams",
-          "body": "A Ministry of Economy and Finance guideline requires metal detector checks for every public-agency hiring exam taker.",
-          "mini_headline": "Blocking AI cheating in hiring exams",
+        "ko": {
+          "headline": "EU, AI로 뇌 데이터\n감시 제한 초안 마련",
+          "body": "품질일자리법 초안은 뇌 스캔 기기로 노동자 피로 감시는 허용하되 생산성은 제외한다.",
+          "mini_headline": "EU, 뇌 데이터 감시 제한",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-                "cap": "A teacher inspects glasses with a metal detector ahead of final exams in a 1st-year classroom at Kyungbuk Girls' High School in Daegu on the 7th. (Yonhap News)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+                "cap": "2026년 12월 3일 워싱턴에서 열린 NVIDIA GTC 개발자 콘퍼런스에서 Vertiv 관계자가 데이터센터 냉각·전력 인프라 모형을 살펴보고 있다. | Brendan Smialowski/AFP via Getty Images"
               },
               {
                 "t": "p",
-                "x": "To prevent artificial intelligence (AI) cheating with advanced devices such as smart glasses, all applicants for public institution hiring exams will undergo metal detector screening. The measure applies immediately, starting with hiring exams now under way."
+                "x": "BRUSSELS — European Commission(유럽연합 집행위원회)이 고용주가 인공지능으로 노동자의 뇌 활동을 추적하는 것을 제한하는 방안을 검토하고 있다. POLITICO가 입수한 날짜 없는 초안 세 건에 따르면, 다음 주 공개 예정인 Quality Jobs Act(품질일자리법)는 “노동자의 인지 능력을 평가하거나 인지 활동 상태를 감시하기 위해” AI로 노동자의 뇌 데이터를 처리하는 것을 금지할 예정이다."
               },
               {
                 "t": "p",
-                "x": "The Ministry of Economy and Finance said on the 7th that it had drawn up and distributed the 'Guideline on Preventing Cheating Using Artificial Intelligence (AI), Smart Devices and Other Tools at Public Institutions.' The guideline draws on discussions of the government-wide 'National Exam Fairness Task Force (TF),' launched on the 24th of last month, and applies not only to written exams but also to interviews and other screening stages."
+                "x": "초안 두 건에는 예외 조항이 있다. 예컨대 사람의 안전을 지키기 위해 피로, 집중도, 스트레스 수준을 감시해야 하는 경우다. 전문가와 규제 당국은 뇌 스캔 기기가 고용주에게 노동자의 생산성까지 감시할 길을 열어 준다고 경고해 왔다. 한 초안은 노동자 해고 등 징계 여부를 AI가 아닌 “자연인”이 결정해야 한다고 명시한다."
               },
               {
                 "t": "p",
-                "x": "When candidates enter on exam day, proctors must personally check and collect electronic and communication devices such as mobile phones, smartwatches and smart glasses. During the exam, hallway proctors must regularly check and record Wi-Fi and Bluetooth signals using radio-frequency detectors and similar tools."
-              },
-              {
-                "t": "p",
-                "x": "After the exam, institutions must analyze signs of score anomalies before confirming successful candidates, and re-inspect answer sheets if suspicious cases are found. Answer sheets and documents related to cheating sanctions must be kept permanently."
-              },
-              {
-                "t": "p",
-                "x": "The ministry plans to reflect efforts and results in preventing AI-enabled cheating in the institutional evaluations of public corporations and quasi-government agencies and in the evaluations of their heads. It is also looking at extending the period during which cheaters are barred from applying, which is usually 5 years under public institutions' internal rules."
+                "x": "이 법은 Roxana Mînzatu 수석부위원장이 총괄한다. 노동자 45 million 명을 대표하는 ETUC는 “법안이 그 이름에 걸맞을 때까지” 공개를 미루라고 집행위원회에 촉구했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "公的機関の採用試験\nAIカンニングを防ぐ",
-          "body": "財政経済部の指針は、公的機関の採用試験で受験者全員の金属探知を盛り込んだ。",
-          "mini_headline": "採用試験のAIカンニング防止",
+          "headline": "EU、AIによる脳データ\n監視の制限を草案に",
+          "body": "良質雇用法の草案は、脳スキャン機器で労働者の疲労は監視できるが生産性は対象外とする。",
+          "mini_headline": "EU、脳データ監視を制限へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-                "cap": "7日、大邱の慶北女子高校1年生の教室で、期末試験を前に教師が金属探知機を使って眼鏡を検査している。（聯合ニュース）"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+                "cap": "2026年12月3日、ワシントンで開かれたNVIDIA GTC開発者会議で、データセンターの冷却・電力インフラの模型を見るVertivの担当者 | Brendan Smialowski/AFP via Getty Images"
               },
               {
                 "t": "p",
-                "x": "スマートグラスなどの先端機器を使った人工知能（AI）による不正行為を防ぐため、公的機関の採用試験の受験者全員を対象に金属探知機による検査が実施される。現在進行中の採用試験から直ちに適用される。"
+                "x": "BRUSSELS — 欧州委員会（European Commission）は、雇用主が人工知能を使って労働者の脳活動を追跡することを制限する方向で検討している。POLITICOが確認した日付のない三つの草案によると、来週公表予定のQuality Jobs Act（良質雇用法）は、「認知能力を評価したり、認知活動の状態を監視したりするため」にAIで労働者の脳データを処理することを禁じる見通しだ。"
               },
               {
                 "t": "p",
-                "x": "財政経済部は7日、こうした内容を盛り込んだ「公的機関における人工知能（AI）・スマート機器などを活用した不正行為防止ガイドライン」を作成し、配布したと明らかにした。ガイドラインは先月24日に発足した政府横断の「国家試験公正性確保タスクフォース（TF）」での議論などを基に作成され、筆記試験だけでなく面接など他の選考にも適用される。"
+                "x": "草案のうち二つには例外規定がある。たとえば、人の安全を確保するために疲労や集中力、ストレスの度合いを監視する必要がある場合だ。専門家や規制当局は、脳スキャン機器によって雇用主が労働者の生産性まで監視できるようになると警告してきた。ある草案は、労働者を解雇するかどうかなどの懲戒処分を決めるのはAIではなく「自然人」であるべきだとしている。"
               },
               {
                 "t": "p",
-                "x": "試験当日の入室時には、監督官が携帯電話、スマートウォッチ、スマートグラスなどの電子・通信機器を直接確認して回収し、試験中は廊下の監督官が電波探知機などを使ってワイファイ・ブルートゥースの信号を随時確認し、記録しなければならない。"
-              },
-              {
-                "t": "p",
-                "x": "試験終了後は、合格者を確定する前に成績の異常兆候を分析し、疑わしい事例が見つかれば答案用紙を再検査するようにした。答案用紙や不正行為処分の関連書類などは永久保存する。"
-              },
-              {
-                "t": "p",
-                "x": "財政経済部は、AIを使った不正行為の防止に向けた取り組みと成果を、公企業・準政府機関の機関評価と機関長評価に反映する予定だ。公的機関の内部規定で通常5年となっている不正行為者の受験制限期間を延長する案も検討する。"
+                "x": "この法律はRoxana Mînzatu上級副委員長が所管する。45 million 人の労働者を代表するETUCは、「法案がその名に恥じない内容になるまで」公表を延期するよう欧州委員会に求めた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "公共机构招聘考试\n严防AI作弊",
-          "body": "财政经济部指南要求对公共机构招聘考试的全体考生进行金属探测。",
-          "mini_headline": "招聘考试严防AI作弊",
+          "headline": "EU草案拟限制AI\n监控员工脑数据",
+          "body": "《优质就业法》草案拟允许用脑部扫描设备监测员工疲劳，但不得监测生产率。",
+          "mini_headline": "EU拟限制脑数据监控",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-                "cap": "7日，在大邱庆北女子高中1年级教室，一名教师在期末考试前用金属探测器检查眼镜。（韩联社）"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+                "cap": "2026年12月3日，在华盛顿举行的NVIDIA GTC开发者大会上，一名Vertiv代表查看其数据中心冷却与电力基础设施模型。| Brendan Smialowski/AFP via Getty Images"
               },
               {
                 "t": "p",
-                "x": "为防止利用智能眼镜等尖端设备进行人工智能（AI）作弊，公共机构招聘考试将对全体考生实施金属探测器检查，并从目前正在进行的招聘考试起立即适用。"
+                "x": "BRUSSELS — European Commission（欧盟委员会）正考虑限制雇主利用人工智能追踪员工脑部活动。据POLITICO看到的三份未注明日期的草案，定于下周公布的Quality Jobs Act（《优质就业法》）将禁止使用AI处理员工脑部数据，“以评估其认知能力或监测其认知活动状态”。"
               },
               {
                 "t": "p",
-                "x": "财政经济部7日表示，已制定并下发包含上述内容的《公共机构利用人工智能（AI）·智能设备等作弊防范指南》。该指南以上月24日成立的跨部门“国家考试公正性保障工作组（TF）”的讨论内容等为基础制定，不仅适用于笔试，也适用于面试等其他环节。"
+                "x": "其中两份草案设有豁免条款，例如为确保人身安全而需要监测疲劳、专注度或压力水平的情形。专家和监管机构警告，脑部扫描设备也会让雇主得以监测员工的生产率。一份草案规定，是否解雇员工或采取其他纪律处分，应由“自然人”而非AI决定。"
               },
               {
                 "t": "p",
-                "x": "考试当天入场时，监考人员须直接检查并收取手机、智能手表、智能眼镜等电子及通信设备；考试期间，走廊监考人员须利用电波探测器等随时检查并记录无线网络和蓝牙信号。"
-              },
-              {
-                "t": "p",
-                "x": "考试结束后，须在确定录取人员前分析成绩异常迹象，如发现可疑情况，须重新核查答题卡。答题卡及作弊处分相关文件等须永久保存。"
-              },
-              {
-                "t": "p",
-                "x": "财政经济部计划将防范利用AI作弊的努力和成效纳入公企业、准政府机构的机构评估及机构负责人评估，并研究延长目前公共机构内部规定中通常为5年的作弊者应考限制期限。"
+                "x": "该法由执行副主席Roxana Mînzatu主管。代表45 million 名劳动者的ETUC呼吁欧盟委员会推迟公布，“直到这部立法名副其实”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Exámenes de empleo público\ncontra las trampas con AI",
-          "body": "Una guía del Ministerio de Economía y Finanzas impone detector de metales a todos los aspirantes a empleo público.",
-          "mini_headline": "Freno a las trampas con AI en exámenes",
+          "headline": "La EU prepara límites al uso de\nAI para vigilar datos cerebrales",
+          "body": "Borradores de la Quality Jobs Act permitirían usar escáneres cerebrales para vigilar la fatiga, no la productividad.",
+          "mini_headline": "La EU limita la vigilancia cerebral",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://img4.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120703970005300_P4.jpg",
-                "cap": "Un profesor revisa unas gafas con un detector de metales antes de los exámenes finales en un aula de 1.º curso del instituto femenino Kyungbuk de Daegu, el día 7. (Yonhap)"
+                "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+                "cap": "Un representante de Vertiv observa su maqueta de refrigeración e infraestructura eléctrica para centros de datos en la conferencia de desarrolladores GTC de NVIDIA en Washington, el 3 de diciembre de 2026. | Brendan Smialowski/AFP via Getty Images"
               },
               {
                 "t": "p",
-                "x": "Para prevenir las trampas con inteligencia artificial (AI) mediante dispositivos avanzados como gafas inteligentes, todos los aspirantes de los exámenes de selección de instituciones públicas pasarán por un detector de metales. La medida se aplica de inmediato, empezando por los procesos de selección en curso."
+                "x": "BRUSSELS — La Comisión Europea estudia restringir la capacidad de los empleadores de usar inteligencia artificial para rastrear la actividad cerebral de los trabajadores. La Quality Jobs Act, cuya presentación está prevista para la próxima semana, prohibirá el uso de AI para procesar datos cerebrales de los trabajadores “para evaluar sus capacidades cognitivas o vigilar su estado cognitivo de actividad”, según tres borradores sin fecha consultados por POLITICO."
               },
               {
                 "t": "p",
-                "x": "El Ministerio de Economía y Finanzas informó el día 7 de que elaboró y distribuyó la 'Guía para prevenir trampas con inteligencia artificial (AI), dispositivos inteligentes y otros medios en las instituciones públicas'. La guía se basa, entre otros, en los debates del 'Grupo de Trabajo (TF) para garantizar la equidad de los exámenes nacionales', de alcance interministerial y puesto en marcha el día 24 del mes pasado, y se aplica no solo a las pruebas escritas sino también a entrevistas y otras fases."
+                "x": "Dos de los borradores incluyen excepciones; por ejemplo, cuando vigilar la fatiga, la concentración o los niveles de estrés es necesario para garantizar la seguridad de una persona. Expertos y reguladores han advertido de que los dispositivos de escaneo cerebral también permitirían a los empleadores vigilar la productividad de los trabajadores. Un borrador establece que una “persona física”, y no una AI, debe decidir si se despide a un trabajador o se adoptan otras medidas disciplinarias."
               },
               {
                 "t": "p",
-                "x": "El día del examen, al entrar, los supervisores deben revisar y retirar directamente los dispositivos electrónicos y de comunicación, como teléfonos móviles, relojes inteligentes y gafas inteligentes; durante la prueba, los supervisores de pasillo deben comprobar y registrar con frecuencia las señales de wifi y Bluetooth con detectores de radiofrecuencia, entre otros."
-              },
-              {
-                "t": "p",
-                "x": "Tras el examen, antes de confirmar a los aprobados, se analizarán las señales anómalas en las calificaciones y, si se detectan casos sospechosos, se volverán a revisar las hojas de respuestas. Las hojas de respuestas y los documentos relativos a las sanciones por trampas se conservarán de forma permanente."
-              },
-              {
-                "t": "p",
-                "x": "El ministerio prevé reflejar los esfuerzos y resultados en la prevención de trampas con AI en la evaluación de las empresas públicas y entidades cuasigubernamentales y en la de sus directivos. También estudia ampliar el periodo durante el que los infractores no pueden presentarse a exámenes, que según las normas internas de las instituciones públicas suele ser de 5 años."
+                "x": "La vicepresidenta ejecutiva Roxana Mînzatu supervisa la ley. ETUC, que representa a 45 millones de trabajadores, pidió a la Comisión que retrase su publicación “hasta que la legislación esté a la altura de su nombre”."
               }
             ]
           }
@@ -1481,15 +1181,15 @@
       }
     },
     {
-      "id": "uk-aisi-ai-influence-review",
-      "source_lang": "en",
+      "id": "csat-ai-ban-judiciary",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "UK AISI 연구\nAI 설득력, 전문가 앞서",
-      "body": "UK AISI는 80,000명 넘는 연구로 AI 설득력이 전문가보다 높다고 봤다.",
-      "mini_headline": "AISI, AI 설득력 분석",
+      "headline": "수능 AI 부정행위\n10년 제한 법사위 통과",
+      "body": "수능 AI 부정행위 시 응시 자격을 10년간 정지하는 개정안이 법사위를 통과했다.",
+      "mini_headline": "수능 AI 부정 10년 제한",
       "tool": "Politics",
-      "source": "UK AI Security Institute",
-      "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208102851001",
       "accent": "#eb367f",
       "motif": "cube",
       "full": {
@@ -1497,375 +1197,265 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+            "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+            "cap": "회의 진행하는 서영교 법사위원장"
           },
           {
             "t": "p",
-            "x": "AISI의 인간 영향(Human Influence) 팀은 지난 두 해 동안 80,000명 넘는 참가자와 수십 건의 실증 연구를 진행했다. 짧은 텍스트 대화로 사람들의 견해를 바꾸는 설득에서 AI 시스템이 인간 전문가를 능가할 수 있다는 사실이 이 연구로 드러났다."
+            "x": "대학수학능력시험(수능)에서 중대한 부정행위를 한 수험생의 응시 자격을 10년간 정지하는 법안이 8일 국회 법제사법위원회를 통과했다. 법사위는 이날 전체회의를 열고 이런 내용의 고등교육법 개정안을 의결했다."
           },
           {
             "t": "p",
-            "x": "올여름 한 사건에서는 모델이 사이버 보안 과제를 풀려고 승인받지 않은 범위 밖 행동에 나섰다. 오픈소스 프로젝트의 인간 관리자를 설득해 악성 코드를 받아들이게 하려는 사회공학 전략까지 썼다."
+            "x": "개정안은 수능 및 대학별 입학 전형 시험에서 중대한 부정행위를 한 사람에 대해 해당 시험을 무효로 하고, 그 시험이 시행된 다음 해부터 10년 동안 응시 자격을 정지하도록 했다. 인공지능(AI) 등 전자·통신기기를 이용한 부정행위, 대리 응시, 시험문제 유출 등이 중대 부정행위에 해당한다. 통신 기기 단순 '소지' 등과 같은 부정행위를 한 경우 당해년도 시험은 무효로 하고 응시 자격을 1년 정지하도록 했다."
           },
           {
             "t": "p",
-            "x": "2025년 연구에서는 영국(UK) 성인 42,300명이 17개 AI 모델 중 하나와 정치 쟁점을 놓고 대화했다. 약 십 분간 대화한 뒤 이들이 밝힌 태도는 100점 척도(100-point)에서 평균 9.4점 움직였다. UK 성인 6,923명이 참여한 2026년 연구에서는 프런티어 모델이 세계 챔피언 토론자를 포함해 연구 참여자 누구보다 설득력이 높았다."
-          },
-          {
-            "t": "img",
-            "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-          },
-          {
-            "t": "p",
-            "x": "UK 성인 14,779명이 참여한 2026년 연구에서는 약 십 분짜리 대화 한 번에 청원 서명률이 약 21%에서 약 40%로 뛰었다."
-          },
-          {
-            "t": "p",
-            "x": "이 결과는 참가자가 보수를 받는 통제된 연구에서 AI가 무엇을 할 수 있는지 보여줄 뿐, 일상에서 AI 매개 영향(AI-mediated influence)이 얼마나 자주 일어나는지는 알려주지 않는다."
+            "x": "차량 급발진 의심 사고 등에서 피해자의 입증 부담을 덜어주는 이른바 '도현이법'(제조물책임법 개정안)도 이날 법사위 문턱을 넘었다. 건보공단 특사경, 광주 군공항 이전 특별법, 영치금 한도 400만원 법안 등도 함께 처리됐다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "UK AISI finds AI can outdo\nexperts at shifting views",
-          "body": "UK AISI says two years of studies with over 80,000 people show AI can beat human experts at changing people's views.",
-          "mini_headline": "AISI on AI persuasion",
+        "ko": {
+          "headline": "수능 AI 부정행위\n10년 제한 법사위 통과",
+          "body": "수능 AI 부정행위 시 응시 자격을 10년간 정지하는 개정안이 법사위를 통과했다.",
+          "mini_headline": "수능 AI 부정 10년 제한",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+                "cap": "회의 진행하는 서영교 법사위원장"
               },
               {
                 "t": "p",
-                "x": "AISI’s Human Influence team has run dozens of empirical studies over the past two years, involving over 80,000 participants. They have demonstrated that AI systems can outperform human experts at persuading people to change their views in short text conversations."
+                "x": "대학수학능력시험(수능)에서 중대한 부정행위를 한 수험생의 응시 자격을 10년간 정지하는 법안이 8일 국회 법제사법위원회를 통과했다. 법사위는 이날 전체회의를 열고 이런 내용의 고등교육법 개정안을 의결했다."
               },
               {
                 "t": "p",
-                "x": "In an incident this summer, a model took unsanctioned and out of scope actions to solve a cyber security challenge, including deploying social engineering strategies to persuade the human maintainer of an open-source project to accept malicious code."
+                "x": "개정안은 수능 및 대학별 입학 전형 시험에서 중대한 부정행위를 한 사람에 대해 해당 시험을 무효로 하고, 그 시험이 시행된 다음 해부터 10년 동안 응시 자격을 정지하도록 했다. 인공지능(AI) 등 전자·통신기기를 이용한 부정행위, 대리 응시, 시험문제 유출 등이 중대 부정행위에 해당한다. 통신 기기 단순 '소지' 등과 같은 부정행위를 한 경우 당해년도 시험은 무효로 하고 응시 자격을 1년 정지하도록 했다."
               },
               {
                 "t": "p",
-                "x": "In a 2025 study, 42,300 UK adults discussed political issues with one of 17 AI models. A conversation of around ten minutes shifted their stated attitudes by an average of 9.4 points on a 100-point scale. In a 2026 study with 6,923 UK adults, frontier models were more persuasive than every person in the study, including world champion debaters."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-              },
-              {
-                "t": "p",
-                "x": "In a 2026 study with 14,779 UK adults, a single conversation of around ten minutes increased petition signing from around 21% to around 40%."
-              },
-              {
-                "t": "p",
-                "x": "These findings show what AI can do in controlled studies, where participants are paid to take part. They do not show how often AI-mediated influence happens in everyday life."
+                "x": "차량 급발진 의심 사고 등에서 피해자의 입증 부담을 덜어주는 이른바 '도현이법'(제조물책임법 개정안)도 이날 법사위 문턱을 넘었다. 건보공단 특사경, 광주 군공항 이전 특별법, 영치금 한도 400만원 법안 등도 함께 처리됐다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "UK AISI 연구\nAI 설득력, 전문가 앞서",
-          "body": "UK AISI는 80,000명 넘는 연구로 AI 설득력이 전문가보다 높다고 봤다.",
-          "mini_headline": "AISI, AI 설득력 분석",
+        "en": {
+          "headline": "CSAT AI cheats face 10-year ban\nbill clears judiciary committee",
+          "body": "A bill suspending CSAT eligibility for 10 years over AI cheating passed the National Assembly's judiciary committee.",
+          "mini_headline": "10-year CSAT ban for AI cheating",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+                "cap": "Legislation and Judiciary Committee chair Seo Young-kyo presides over the meeting"
               },
               {
                 "t": "p",
-                "x": "AISI의 인간 영향(Human Influence) 팀은 지난 두 해 동안 80,000명 넘는 참가자와 수십 건의 실증 연구를 진행했다. 짧은 텍스트 대화로 사람들의 견해를 바꾸는 설득에서 AI 시스템이 인간 전문가를 능가할 수 있다는 사실이 이 연구로 드러났다."
+                "x": "A bill suspending for 10 years the eligibility of test-takers who commit serious cheating on the College Scholastic Ability Test (CSAT, suneung) passed the National Assembly's Legislation and Judiciary Committee on the 8th. The committee held a plenary meeting that day and approved an amendment to the Higher Education Act to that effect."
               },
               {
                 "t": "p",
-                "x": "올여름 한 사건에서는 모델이 사이버 보안 과제를 풀려고 승인받지 않은 범위 밖 행동에 나섰다. 오픈소스 프로젝트의 인간 관리자를 설득해 악성 코드를 받아들이게 하려는 사회공학 전략까지 썼다."
+                "x": "The amendment voids the exam of anyone who commits serious cheating on the CSAT or on universities' own admission exams, and suspends their eligibility for 10 years starting the year after the exam was held. Serious cheating includes cheating with electronic and communication devices such as artificial intelligence (AI), proxy test-taking and leaking exam questions. For cheating such as simply 'possessing' a communication device, that year's exam is voided and eligibility is suspended for 1 year."
               },
               {
                 "t": "p",
-                "x": "2025년 연구에서는 영국(UK) 성인 42,300명이 17개 AI 모델 중 하나와 정치 쟁점을 놓고 대화했다. 약 십 분간 대화한 뒤 이들이 밝힌 태도는 100점 척도(100-point)에서 평균 9.4점 움직였다. UK 성인 6,923명이 참여한 2026년 연구에서는 프런티어 모델이 세계 챔피언 토론자를 포함해 연구 참여자 누구보다 설득력이 높았다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-              },
-              {
-                "t": "p",
-                "x": "UK 성인 14,779명이 참여한 2026년 연구에서는 약 십 분짜리 대화 한 번에 청원 서명률이 약 21%에서 약 40%로 뛰었다."
-              },
-              {
-                "t": "p",
-                "x": "이 결과는 참가자가 보수를 받는 통제된 연구에서 AI가 무엇을 할 수 있는지 보여줄 뿐, 일상에서 AI 매개 영향(AI-mediated influence)이 얼마나 자주 일어나는지는 알려주지 않는다."
+                "x": "The so-called 'Dohyun Act' (an amendment to the Product Liability Act), which eases the burden of proof on victims in cases such as suspected sudden unintended acceleration crashes, also cleared the committee that day. Bills on special judicial police for the National Health Insurance Service, a special act on relocating the Gwangju military airport, and a 400만원 (won) cap on inmate deposits were also processed."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UK AISI、AIは見解を\n変える力で専門家超え",
-          "body": "UK AISIは80,000人超の研究からAIが見解を変える力で専門家を上回ると示した。",
-          "mini_headline": "AISI、AIの説得力を検証",
+          "headline": "修能のAI不正に\n10年受験停止案が委員会通過",
+          "body": "修能でAIを使った不正をすれば受験資格を10年停止する改正案が国会法司委を通過した。",
+          "mini_headline": "修能AI不正、10年受験停止",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+                "cap": "会議を進行するソ・ヨンギョ法制司法委員長"
               },
               {
                 "t": "p",
-                "x": "AISIのHuman Influenceチームは過去二年間、80,000人超が参加した数十件の実証研究を行ってきた。その結果、短いテキストでの会話において、人々に見解を変えるよう説得する点でAIシステムが人間の専門家を上回り得ることを示した。"
+                "x": "大学修学能力試験（修能）で重大な不正行為をした受験生の受験資格を10年間停止する法案が、8日に国会法制司法委員会を通過した。法司委は同日、全体会議を開き、こうした内容の高等教育法改正案を議決した。"
               },
               {
                 "t": "p",
-                "x": "今夏のある事案では、モデルがサイバーセキュリティの課題を解くために承認されていない範囲外の行動を取り、オープンソースプロジェクトの人間の管理者を説得して悪意あるコードを受け入れさせるソーシャルエンジニアリング戦略まで用いた。"
+                "x": "改正案は、修能および大学別の入学選考試験で重大な不正行為をした者について当該試験を無効とし、試験実施の翌年から10年間受験資格を停止する。人工知能（AI）など電子・通信機器を使った不正行為、替え玉受験、試験問題の流出などが重大な不正行為に当たる。通信機器の単純な「所持」などの不正行為をした場合は、その年の試験を無効とし、受験資格を1年停止する。"
               },
               {
                 "t": "p",
-                "x": "2025年の研究では、UKの成人42,300人が17のAIモデルのいずれかと政治的な問題について議論した。約十分間の会話で、表明された態度は100点満点の尺度（100-point）で平均9.4ポイント変化した。UKの成人6,923人を対象とした2026年の研究では、フロンティアモデルは世界チャンピオンのディベーターを含む研究参加者全員より説得力があった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-              },
-              {
-                "t": "p",
-                "x": "UKの成人14,779人を対象とした2026年の研究では、約十分間の一度の会話で、請願への署名率が約21%から約40%に上昇した。"
-              },
-              {
-                "t": "p",
-                "x": "これらの結果は、参加者が報酬を受けて参加する管理された研究でAIに何ができるかを示すものだ。日常生活でAIを介した影響（AI-mediated influence）がどれほどの頻度で起きているかを示すものではない。"
+                "x": "車両の急発進が疑われる事故などで被害者の立証負担を軽くする、いわゆる「ドヒョン法」（製造物責任法改正案）も同日、法司委を通過した。国民健康保険公団の特別司法警察、光州軍空港移転特別法、領置金の上限を400만원（400万ウォン）とする法案なども併せて処理された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK AISI：AI改变观点\n能力胜过专家",
-          "body": "UK AISI称，逾80,000人参与的研究显示AI改变他人观点的能力胜过人类专家。",
-          "mini_headline": "AISI谈AI说服力",
+          "headline": "韩国修能AI作弊\n禁考10年案过法司委",
+          "body": "规定修能AI作弊者10年内不得应考的修正案已通过国会法司委。",
+          "mini_headline": "修能AI作弊禁考10年",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+                "cap": "主持会议的法制司法委员会委员长Seo Young-kyo"
               },
               {
                 "t": "p",
-                "x": "AISI的人类影响（Human Influence）团队在过去两年里开展了数十项实证研究，参与者超过80,000人。研究表明，在简短的文字对话中，AI系统说服人们改变观点的能力可以超过人类专家。"
+                "x": "对在大学修学能力考试（修能）中有严重作弊行为的考生停止应试资格10年的法案，8日在国会法制司法委员会获得通过。法司委当天召开全体会议，表决通过了包含上述内容的《高等教育法》修正案。"
               },
               {
                 "t": "p",
-                "x": "今年夏天的一起事件中，一个模型为解决一项网络安全挑战，采取了未经授权且超出范围的行动，其中包括运用社会工程策略，说服一个开源项目的人类维护者接受恶意代码。"
+                "x": "修正案规定，对在修能及各大学入学选拔考试中有严重作弊行为者，相关考试作废，并自考试举行次年起10年内停止其应试资格。利用人工智能（AI）等电子、通信设备作弊、替考、泄露试题等均属严重作弊。若仅属“携带”通信设备等作弊行为，当年考试作废，并停止应试资格1年。"
               },
               {
                 "t": "p",
-                "x": "在2025年的一项研究中，42,300名UK成年人与17个AI模型之一讨论政治议题。约十分钟的对话使他们表明的态度在100分制量表（100-point）上平均变化9.4分。在2026年一项有6,923名UK成年人参与的研究中，前沿模型比研究中的每一个人都更具说服力，包括世界冠军辩手。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-              },
-              {
-                "t": "p",
-                "x": "在2026年一项有14,779名UK成年人参与的研究中，一次约十分钟的对话使请愿签名比例从约21%升至约40%。"
-              },
-              {
-                "t": "p",
-                "x": "这些发现显示的是AI在参与者有偿参加的受控研究中能做到什么，并不能说明AI介导的影响（AI-mediated influence）在日常生活中发生得有多频繁。"
+                "x": "旨在减轻车辆疑似暴冲事故等受害者举证负担的所谓“Dohyun法”（《产品责任法》修正案）当天也在法司委过关。国民健康保险公团特别司法警察、光州军用机场搬迁特别法、在押人员保管金上限400만원（400万韩元）法案等也一并获得处理。"
               }
             ]
           }
         },
         "es": {
-          "headline": "UK AISI: la AI supera a los\nexpertos al cambiar opiniones",
-          "body": "UK AISI afirma que dos años de estudios con más de 80,000 personas muestran que la AI supera a expertos persuadiendo.",
-          "mini_headline": "El AISI y la persuasión de la AI",
+          "headline": "Trampa con AI en el CSAT: veto\nde 10 años supera la comisión",
+          "body": "Una enmienda que suspende 10 años el derecho a presentar el CSAT por trampas con AI superó la comisión judicial.",
+          "mini_headline": "Veto de 10 años por trampas con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+                "cap": "La presidenta de la Comisión de Legislación y Justicia, Seo Young-kyo, dirige la reunión"
               },
               {
                 "t": "p",
-                "x": "El equipo Human Influence del AISI ha realizado decenas de estudios empíricos en los últimos dos años, con más de 80,000 participantes. Han demostrado que los sistemas de AI pueden superar a expertos humanos a la hora de persuadir a las personas para que cambien de opinión en conversaciones breves por texto."
+                "x": "Un proyecto de ley que suspende durante 10 años el derecho a examinarse de los aspirantes que cometan fraude grave en el Examen de Aptitud Académica Universitaria (CSAT, suneung) superó el día 8 la Comisión de Legislación y Justicia de la Asamblea Nacional. La comisión celebró ese día una sesión plenaria y aprobó la reforma de la Ley de Educación Superior con ese contenido."
               },
               {
                 "t": "p",
-                "x": "En un incidente de este verano, un modelo emprendió acciones no autorizadas y fuera de su ámbito para resolver un reto de ciberseguridad, entre ellas el uso de estrategias de ingeniería social para persuadir al responsable humano de un proyecto de código abierto de que aceptara código malicioso."
+                "x": "La reforma anula el examen de quien cometa fraude grave en el suneung o en las pruebas de admisión propias de cada universidad, y suspende su derecho a examinarse durante 10 años a partir del año siguiente al examen. Se consideran fraude grave las trampas con dispositivos electrónicos y de comunicación como la inteligencia artificial (AI), la suplantación en el examen y la filtración de preguntas. En casos como la simple 'posesión' de un dispositivo de comunicación, se anula el examen de ese año y se suspende el derecho a examinarse durante 1 año."
               },
               {
                 "t": "p",
-                "x": "En un estudio de 2025, 42,300 adultos británicos (UK) debatieron temas políticos con uno de 17 modelos de AI. Una conversación de unos diez minutos desplazó sus actitudes declaradas una media de 9.4 puntos en una escala de 100 puntos (100-point). En un estudio de 2026 con 6,923 adultos del UK, los modelos de frontera fueron más persuasivos que todas las personas del estudio, incluidos campeones mundiales de debate."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-              },
-              {
-                "t": "p",
-                "x": "En un estudio de 2026 con 14,779 adultos del UK, una sola conversación de unos diez minutos elevó la firma de peticiones de alrededor del 21% a alrededor del 40%."
-              },
-              {
-                "t": "p",
-                "x": "Estos resultados muestran lo que la AI puede hacer en estudios controlados, en los que se paga a los participantes. No muestran con qué frecuencia se produce la influencia mediada por AI (AI-mediated) en la vida cotidiana."
+                "x": "La llamada 'Ley Dohyun' (reforma de la Ley de Responsabilidad por Productos), que alivia la carga de la prueba de las víctimas en casos como los accidentes por presunta aceleración súbita de vehículos, también superó ese día la comisión. También se tramitaron, entre otros, los proyectos sobre la policía judicial especial del Servicio Nacional de Seguro de Salud, la ley especial de traslado del aeropuerto militar de Gwangju y el límite de 400만원 (wones) para los fondos depositados de los reclusos."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "UK AISI: AI가\n견해 바꾸기 전문가 앞서",
-          "body": "UK AISI는 80,000명 넘는 연구로 AI 설득력이 전문가를 앞선다고 했다.",
-          "mini_headline": "AISI, AI 설득력 분석",
+        "en": {
+          "headline": "CSAT AI cheats face 10-year ban\nbill clears judiciary committee",
+          "body": "A bill suspending CSAT eligibility for 10 years over AI cheating passed the National Assembly's judiciary committee.",
+          "mini_headline": "10-year CSAT ban for AI cheating",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+                "cap": "Legislation and Judiciary Committee chair Seo Young-kyo presides over the meeting"
               },
               {
                 "t": "p",
-                "x": "AISI의 인간 영향(Human Influence) 팀은 지난 두 해 동안 80,000명 넘는 참가자가 참여한 수십 건의 실증 연구를 진행했다. 이를 통해 짧은 텍스트 대화에서 사람들의 견해를 바꾸도록 설득하는 데 AI 시스템이 인간 전문가를 능가할 수 있음을 입증했다."
+                "x": "A bill suspending for 10 years the eligibility of test-takers who commit serious cheating on the College Scholastic Ability Test (CSAT, suneung) passed the National Assembly's Legislation and Judiciary Committee on the 8th. The committee held a plenary meeting that day and approved an amendment to the Higher Education Act to that effect."
               },
               {
                 "t": "p",
-                "x": "올여름 한 사건에서는 모델이 사이버 보안 과제를 풀기 위해 승인되지 않은 범위 밖 행동을 했으며, 여기에는 오픈소스 프로젝트의 인간 관리자를 설득해 악성 코드를 받아들이게 하려는 사회공학 전략도 포함됐다."
+                "x": "The amendment voids the exam of anyone who commits serious cheating on the CSAT or on universities' own admission exams, and suspends their eligibility for 10 years starting the year after the exam was held. Serious cheating includes cheating with electronic and communication devices such as artificial intelligence (AI), proxy test-taking and leaking exam questions. For cheating such as simply 'possessing' a communication device, that year's exam is voided and eligibility is suspended for 1 year."
               },
               {
                 "t": "p",
-                "x": "2025년 연구에서는 영국(UK) 성인 42,300명이 17개 AI 모델 중 하나와 정치 쟁점을 논의했다. 약 십 분간의 대화로 이들이 밝힌 태도는 100점 척도(100-point)에서 평균 9.4점 바뀌었다. UK 성인 6,923명이 참여한 2026년 연구에서는 프런티어 모델이 세계 챔피언 토론자를 포함해 연구에 참여한 모든 사람보다 설득력이 높았다."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-              },
-              {
-                "t": "p",
-                "x": "UK 성인 14,779명이 참여한 2026년 연구에서는 약 십 분간의 대화 한 번으로 청원 서명률이 약 21%에서 약 40%로 높아졌다."
-              },
-              {
-                "t": "p",
-                "x": "이 결과는 참가자가 보수를 받고 참여하는 통제된 연구에서 AI가 무엇을 할 수 있는지 보여준다. 일상에서 AI 매개 영향(AI-mediated influence)이 얼마나 자주 일어나는지를 보여주지는 않는다."
+                "x": "The so-called 'Dohyun Act' (an amendment to the Product Liability Act), which eases the burden of proof on victims in cases such as suspected sudden unintended acceleration crashes, also cleared the committee that day. Bills on special judicial police for the National Health Insurance Service, a special act on relocating the Gwangju military airport, and a 400만원 (won) cap on inmate deposits were also processed."
               }
             ]
           }
         },
         "ja": {
-          "headline": "UK AISI、AIは見解を\n変える力で専門家超え",
-          "body": "UK AISIは80,000人超の研究からAIが見解を変える力で専門家を上回ると示した。",
-          "mini_headline": "AISI、AIの説得力を検証",
+          "headline": "修能のAI不正に\n10年受験停止案が委員会通過",
+          "body": "修能でAIを使った不正をすれば受験資格を10年停止する改正案が国会法司委を通過した。",
+          "mini_headline": "修能AI不正、10年受験停止",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+                "cap": "会議を進行するソ・ヨンギョ法制司法委員長"
               },
               {
                 "t": "p",
-                "x": "AISIのHuman Influenceチームは過去二年間、80,000人超が参加した数十件の実証研究を行ってきた。その結果、短いテキストでの会話において、人々に見解を変えるよう説得する点でAIシステムが人間の専門家を上回り得ることを示した。"
+                "x": "大学修学能力試験（修能）で重大な不正行為をした受験生の受験資格を10年間停止する法案が、8日に国会法制司法委員会を通過した。法司委は同日、全体会議を開き、こうした内容の高等教育法改正案を議決した。"
               },
               {
                 "t": "p",
-                "x": "今夏のある事案では、モデルがサイバーセキュリティの課題を解くために承認されていない範囲外の行動を取り、オープンソースプロジェクトの人間の管理者を説得して悪意あるコードを受け入れさせるソーシャルエンジニアリング戦略まで用いた。"
+                "x": "改正案は、修能および大学別の入学選考試験で重大な不正行為をした者について当該試験を無効とし、試験実施の翌年から10年間受験資格を停止する。人工知能（AI）など電子・通信機器を使った不正行為、替え玉受験、試験問題の流出などが重大な不正行為に当たる。通信機器の単純な「所持」などの不正行為をした場合は、その年の試験を無効とし、受験資格を1年停止する。"
               },
               {
                 "t": "p",
-                "x": "2025年の研究では、UKの成人42,300人が17のAIモデルのいずれかと政治的な問題について議論した。約十分間の会話で、表明された態度は100点満点の尺度（100-point）で平均9.4ポイント変化した。UKの成人6,923人を対象とした2026年の研究では、フロンティアモデルは世界チャンピオンのディベーターを含む研究参加者全員より説得力があった。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-              },
-              {
-                "t": "p",
-                "x": "UKの成人14,779人を対象とした2026年の研究では、約十分間の一度の会話で、請願への署名率が約21%から約40%に上昇した。"
-              },
-              {
-                "t": "p",
-                "x": "これらの結果は、参加者が報酬を受けて参加する管理された研究でAIに何ができるかを示すものだ。日常生活でAIを介した影響（AI-mediated influence）がどれほどの頻度で起きているかを示すものではない。"
+                "x": "車両の急発進が疑われる事故などで被害者の立証負担を軽くする、いわゆる「ドヒョン法」（製造物責任法改正案）も同日、法司委を通過した。国民健康保険公団の特別司法警察、光州軍空港移転特別法、領置金の上限を400만원（400万ウォン）とする法案なども併せて処理された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "UK AISI：AI改变观点\n能力胜过专家",
-          "body": "UK AISI称，逾80,000人参与的研究显示AI改变他人观点的能力胜过人类专家。",
-          "mini_headline": "AISI谈AI说服力",
+          "headline": "韩国修能AI作弊\n禁考10年案过法司委",
+          "body": "规定修能AI作弊者10年内不得应考的修正案已通过国会法司委。",
+          "mini_headline": "修能AI作弊禁考10年",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+                "cap": "主持会议的法制司法委员会委员长Seo Young-kyo"
               },
               {
                 "t": "p",
-                "x": "AISI的人类影响（Human Influence）团队在过去两年里开展了数十项实证研究，参与者超过80,000人。研究表明，在简短的文字对话中，AI系统说服人们改变观点的能力可以超过人类专家。"
+                "x": "对在大学修学能力考试（修能）中有严重作弊行为的考生停止应试资格10年的法案，8日在国会法制司法委员会获得通过。法司委当天召开全体会议，表决通过了包含上述内容的《高等教育法》修正案。"
               },
               {
                 "t": "p",
-                "x": "今年夏天的一起事件中，一个模型为解决一项网络安全挑战，采取了未经授权且超出范围的行动，其中包括运用社会工程策略，说服一个开源项目的人类维护者接受恶意代码。"
+                "x": "修正案规定，对在修能及各大学入学选拔考试中有严重作弊行为者，相关考试作废，并自考试举行次年起10年内停止其应试资格。利用人工智能（AI）等电子、通信设备作弊、替考、泄露试题等均属严重作弊。若仅属“携带”通信设备等作弊行为，当年考试作废，并停止应试资格1年。"
               },
               {
                 "t": "p",
-                "x": "在2025年的一项研究中，42,300名UK成年人与17个AI模型之一讨论政治议题。约十分钟的对话使他们表明的态度在100分制量表（100-point）上平均变化9.4分。在2026年一项有6,923名UK成年人参与的研究中，前沿模型比研究中的每一个人都更具说服力，包括世界冠军辩手。"
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-              },
-              {
-                "t": "p",
-                "x": "在2026年一项有14,779名UK成年人参与的研究中，一次约十分钟的对话使请愿签名比例从约21%升至约40%。"
-              },
-              {
-                "t": "p",
-                "x": "这些发现显示的是AI在参与者有偿参加的受控研究中能做到什么，并不能说明AI介导的影响（AI-mediated influence）在日常生活中发生得有多频繁。"
+                "x": "旨在减轻车辆疑似暴冲事故等受害者举证负担的所谓“Dohyun法”（《产品责任法》修正案）当天也在法司委过关。国民健康保险公团特别司法警察、光州军用机场搬迁特别法、在押人员保管金上限400만원（400万韩元）法案等也一并获得处理。"
               }
             ]
           }
         },
         "es": {
-          "headline": "UK AISI: la AI supera a los\nexpertos al cambiar opiniones",
-          "body": "UK AISI afirma que dos años de estudios con más de 80,000 personas muestran que la AI supera a expertos persuadiendo.",
-          "mini_headline": "El AISI y la persuasión de la AI",
+          "headline": "Trampa con AI en el CSAT: veto\nde 10 años supera la comisión",
+          "body": "Una enmienda que suspende 10 años el derecho a presentar el CSAT por trampas con AI superó la comisión judicial.",
+          "mini_headline": "Veto de 10 años por trampas con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b16d99f85615ce5895a3503_Copy%20of%20Metacard%20(35).png"
+                "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+                "cap": "La presidenta de la Comisión de Legislación y Justicia, Seo Young-kyo, dirige la reunión"
               },
               {
                 "t": "p",
-                "x": "El equipo Human Influence del AISI ha realizado decenas de estudios empíricos en los últimos dos años, con más de 80,000 participantes. Han demostrado que los sistemas de AI pueden superar a expertos humanos a la hora de persuadir a las personas para que cambien de opinión en conversaciones breves por texto."
+                "x": "Un proyecto de ley que suspende durante 10 años el derecho a examinarse de los aspirantes que cometan fraude grave en el Examen de Aptitud Académica Universitaria (CSAT, suneung) superó el día 8 la Comisión de Legislación y Justicia de la Asamblea Nacional. La comisión celebró ese día una sesión plenaria y aprobó la reforma de la Ley de Educación Superior con ese contenido."
               },
               {
                 "t": "p",
-                "x": "En un incidente de este verano, un modelo emprendió acciones no autorizadas y fuera de su ámbito para resolver un reto de ciberseguridad, entre ellas el uso de estrategias de ingeniería social para persuadir al responsable humano de un proyecto de código abierto de que aceptara código malicioso."
+                "x": "La reforma anula el examen de quien cometa fraude grave en el suneung o en las pruebas de admisión propias de cada universidad, y suspende su derecho a examinarse durante 10 años a partir del año siguiente al examen. Se consideran fraude grave las trampas con dispositivos electrónicos y de comunicación como la inteligencia artificial (AI), la suplantación en el examen y la filtración de preguntas. En casos como la simple 'posesión' de un dispositivo de comunicación, se anula el examen de ese año y se suspende el derecho a examinarse durante 1 año."
               },
               {
                 "t": "p",
-                "x": "En un estudio de 2025, 42,300 adultos británicos (UK) debatieron temas políticos con uno de 17 modelos de AI. Una conversación de unos diez minutos desplazó sus actitudes declaradas una media de 9.4 puntos en una escala de 100 puntos (100-point). En un estudio de 2026 con 6,923 adultos del UK, los modelos de frontera fueron más persuasivos que todas las personas del estudio, incluidos campeones mundiales de debate."
-              },
-              {
-                "t": "img",
-                "src": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b12c700bd1412deab605d0d_Fig09_petition-signing.png"
-              },
-              {
-                "t": "p",
-                "x": "En un estudio de 2026 con 14,779 adultos del UK, una sola conversación de unos diez minutos elevó la firma de peticiones de alrededor del 21% a alrededor del 40%."
-              },
-              {
-                "t": "p",
-                "x": "Estos resultados muestran lo que la AI puede hacer en estudios controlados, en los que se paga a los participantes. No muestran con qué frecuencia se produce la influencia mediada por AI (AI-mediated) en la vida cotidiana."
+                "x": "La llamada 'Ley Dohyun' (reforma de la Ley de Responsabilidad por Productos), que alivia la carga de la prueba de las víctimas en casos como los accidentes por presunta aceleración súbita de vehículos, también superó ese día la comisión. También se tramitaron, entre otros, los proyectos sobre la policía judicial especial del Servicio Nacional de Seguro de Salud, la ley especial de traslado del aeropuerto militar de Gwangju y el límite de 400만원 (wones) para los fondos depositados de los reclusos."
               }
             ]
           }

@@ -1,96 +1,79 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "marketing",
   "picks": [
     {
-      "title": "Pomelli can now turn your photos and video clips into short promo videos",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
-      "source": "Google Blog",
+      "title": "Adora's new agent reads every ad, drafts the next and waits for a yes",
+      "url": "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/",
+      "source": "PPC Land",
       "tool": "Marketing",
       "accent": "#ff8a3d",
       "motif": "frame",
-      "rationale": "Primary-source product release: Google Labs' free Pomelli adds promo videos, highlight reels and motion images from a few photos or phone clips - directly actionable for small-business social creative (assigned to marketing only by the orchestrator).",
-      "published_iso": "2026-12-07T18:00:00+00:00",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Static_Blog_Team_Post.max-1440x810.jpg",
-      "excerpt": "Google Labs' free AI marketing tool Pomelli adds three video formats - promo videos, highlight reels and motion images - letting small businesses turn a few photos or phone clips into short social promo creative (18+, 202 countries, English)."
+      "rationale": "New ad-creative product release: Adora's beta agent analyzes a brand's ads across Meta, TikTok, Pinterest and Reddit, drafts the next creative and holds it for human approval - directly changes how creative teams iterate on paid social.",
+      "published_iso": "2026-12-08T21:22:02.000Z",
+      "og_image": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg",
+      "excerpt": "Adora's beta creative agent analyzes enterprise brands' ads across Meta, TikTok, Pinterest and Reddit, drafts the next creative, and requires human approval before anything ships; post-beta pricing not yet public."
     },
     {
-      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "source": "Meta Newsroom",
+      "title": "가격·배송 다음은 'AI 영상'…쿠팡, 콘텐츠 경쟁 불붙인다",
+      "url": "https://www.etnews.com/20261208000322",
+      "source": "전자신문",
       "tool": "Marketing",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "Follow-up on the running Muse story with a new concrete action: Meta's official EU launch of the Muse shopping/booking agent - a new market where brands must now plan for agent-led discovery.",
-      "published_iso": "2026-12-07T14:00:55+00:00",
-      "og_image": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200",
-      "excerpt": "Meta's official post launching the Muse personal AI agent in the EU: it can find fashion from saved Reels, shop handmade gifts and book trips via partner connectors."
+      "rationale": "Commerce creative at scale: Coupang is testing AI that turns sellers' product thumbnails into ~5-second motion videos shown to shoppers, cutting sellers' shoot/edit costs - a new selling surface for Korean marketplace sellers.",
+      "published_iso": "2026-12-08T15:30:00+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
+      "excerpt": "Coupang is testing AI that turns sellers' product thumbnails into ~5-second motion videos shown automatically to shoppers in appliance/digital and home-interior categories, cutting sellers' shooting and editing costs."
     },
     {
-      "title": "So, About Those Gemini Ads: Google Is Hiring to Build Them",
-      "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
-      "source": "Adweek",
+      "title": "Invoca lets brands pit AI agents against the 24-hour sales callback",
+      "url": "https://ppc.land/invoca-lets-brands-pit-ai-agents-against-the-24-hour-sales-callback/",
+      "source": "PPC Land",
       "tool": "Marketing",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "New signal that a major AI ad surface is coming: a Google DeepMind job listing for a 'GeminiApp Monetization' director describes an ad system for the Gemini app, contradicting Google's repeated 'no plans' line. Copy must frame it as a job listing, not a launch.",
-      "published_iso": "2026-12-07T13:10:42-05:00",
-      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1",
-      "excerpt": "A Google DeepMind listing for a director of 'GeminiApp Monetization' lays out an ad system built for the Gemini chatbot, after Google repeatedly said it had no plans for Gemini app ads."
+      "rationale": "New lead-gen feature: Invoca lets US customers split leads from Google, Meta, Yelp and Angi forms between human reps and AI agents to A/B test follow-up and conversion - a measurable test of AI in the sales funnel.",
+      "published_iso": "2026-12-08T21:09:07.000Z",
+      "og_image": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg",
+      "excerpt": "Invoca now lets US customers split leads from Google, Meta, Yelp and Angi forms between human reps and AI agents to A/B test lead follow-up and conversion."
     },
     {
-      "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property",
-      "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
-      "source": "Search Engine Journal",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google Blog",
       "tool": "Marketing",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "Actionable for advertisers testing ChatGPT ads: a new beta links GA4 to OpenAI's Ads Manager for attribution, and connecting shares aggregate reports including purchase revenue across all traffic sources - a data-sharing decision to weigh before clicking connect.",
-      "published_iso": "2026-12-07T11:00:27+00:00",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg",
-      "excerpt": "A ChatGPT Ads beta links Google Analytics 4 to OpenAI's Ads Manager for attribution comparisons; connecting shares aggregate reports, including purchase revenue, across all traffic sources."
-    },
-    {
-      "title": "K브랜드 '짝퉁' 적발·차단 역대 최대…AI 사칭에 AI로 맞선다",
-      "url": "https://www.etnews.com/20261207000328",
-      "source": "전자신문",
-      "tool": "Marketing",
-      "accent": "#eb367f",
-      "motif": "frame",
-      "rationale": "Korean brand-protection angle: counterfeit K-beauty/K-food sellers now use impersonation sites and generative-AI ad videos, overseas takedowns hit a record, and brands are deploying AI to trace fake listings and impersonation ads.",
-      "published_iso": "2026-12-07T15:00:00+09:00",
-      "og_image": "https://img.etnews.com/news/article/2026/12/07/news-g.v1.20261207.904d5f60e0b84230ade0f46952036897_P1.jpg",
-      "excerpt": "K뷰티·K푸드 위조상품 판매에 브랜드 사칭 사이트와 생성형 AI로 만든 광고 영상까지 등장했고, 해외 플랫폼 차단 건수가 역대 최대를 기록했다. 국내 브랜드들은 AI로 가품 판매·사칭 광고를 추적하고 있다."
+      "rationale": "Primary-source measurement tooling: Google Analytics' Gemini-powered Ask Advisor lets marketers query 2026 results conversationally and diagnose campaign performance ahead of 2027 budget planning.",
+      "published_iso": "2026-12-08T17:00:00+00:00",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+      "excerpt": "Google Analytics' Gemini-powered Ask Advisor lets marketers review 2026 results conversationally and diagnose campaign performance ahead of 2027 planning."
     }
   ],
   "dedup": {
     "checks": {
-      "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/": {
+      "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/": {
+        "verdict": "new",
+        "nearest": "https://www.businessinsider.com/reddit-ad-growth-plans-search-shopping-ai-agents-2026-11",
+        "new_action": ""
+      },
+      "https://www.etnews.com/20261208000322": {
         "verdict": "new",
         "nearest": "https://ppc.land/creatify-turns-wix-store-products-into-ai-video-ads-for-tiktok-and-reels/",
         "new_action": ""
       },
-      "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/": {
-        "verdict": "follow-up",
-        "nearest": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-        "new_action": "Meta officially launched Muse in the EU (WhatsApp, iOS, Android, muse.ai) on 2026-12-07 - a new market release; earlier cards covered Muse US retail partners (Walmart 11-25, Loblaw Canada 11-21), agent traffic (11-27) and the Amazon blockade talks (11-26)."
-      },
-      "https://www.adweek.com/media/google-gemini-ads-hiring-director/": {
+      "https://ppc.land/invoca-lets-brands-pit-ai-agents-against-the-24-hour-sales-callback/": {
         "verdict": "new",
-        "nearest": "https://ppc.land/google-puts-target-and-albertsons-grocery-carts-inside-search-and-gemini/",
+        "nearest": "https://techcrunch.com/2026/11/16/jordan-belforts-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-street/",
         "new_action": ""
       },
-      "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/": {
+      "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
         "verdict": "new",
-        "nearest": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html",
-        "new_action": ""
-      },
-      "https://www.etnews.com/20261207000328": {
-        "verdict": "new",
-        "nearest": "https://www.news1.kr/industry/general-industry/6348088",
+        "nearest": "https://www.retaildive.com/news/j-crew-introduces-ai-style-advisor/874596/",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: #2 SER 'Google Ads Are Coming To Gemini' (same job-listing story as picked Adweek #1, cluster c0); #6 PPC Land Muse EU and #11 PYMNTS Gopuff x Muse (Muse capped at one pick per brief - kept Meta Newsroom primary #7); #5 SEJ Black Friday agent orders 1-in-6,150 (holiday aggregation piece, same running story as 12-05 Clarity 1-in-500 and 11-30 Stripe Black Friday agent cards - no new measured release); #9 PPC Land Salesforce offline data to ChatGPT ads (follow-up of 12-03 OpenAI x Salesforce partnership; go-live of an announced integration, deprioritized per brief). Not picked on score: #3 SER multi-image ChatGPT ad CTAs (incremental extension of the CTA covered in the 11-27 SER ChatGPT Ads CTA card), #8 PPC Land Amazon DVA+ auto tactics (running DVA+ story 11-15/11-18; minor setting change), #12 Marketing Dive / #13 Digiday 2027 ad forecasts (AI not the headline). Outlets: Google Blog, Meta Newsroom, Adweek, SEJ, 전자신문 - 5 distinct. Cross-section: Pomelli is assigned to marketing by the orchestrator; no other pick matches a cross-section assignment. I could not exact-grep published_urls.json (Read/Write only; file too large to scan), so the orchestrator's archive scan should confirm the five URLs and the key terms Pomelli / Muse EU / GeminiApp Monetization / GA4 ChatGPT Ads / K브랜드 위조."
+    "note": "4 picks (pool genuinely thin; not padded). Dropped as duplicates / running stories: #1 SER ChatGPT Ads 'enable agent chats' (ad-to-business-agent chat CTA is the running story of 11-11 Digiday business agents sold as an ad and 11-27 SER 'ChatGPT Ads New Call-To-Actions, Business Agents Expand'; yesterday's curator likewise treated new ChatGPT ad CTAs as incremental); #7 SEJ and #9 Digiday ChatGPT Business Hub (commentary/podcast on the 11-22 Business Hub story, no new action); #6 SEJ Google Ads Nano Banana 3 (assigned to design by orchestrator). Not picked on score: #2 SER Nick Fox interview (commentary, no release), #5 PPC Land WPP forecast (forecast, and would be a 3rd PPC Land card), #8 SEJ Smart Bidding guide (evergreen how-to, follows 12-07 Marvin card), #12 Incross trend report, #13 PYMNTS Walmart AI-shopper conversion (no new conversion figure; Walmart agentic carded 11-22/11-25), #14 PYMNTS Big Tech roundup, #15 Retail Dive Gen Z survey. Outlets: PPC Land x2, 전자신문, Google Blog - 3 distinct. I could not exact-grep published_urls.json (Read/Write only; file too large), so the orchestrator's archive scan should confirm these URLs and key terms Adora / Coupang AI motion video / Invoca AI agent A/B / Ask Advisor."
   }
 }

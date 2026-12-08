@@ -7149,6 +7149,107 @@
           "x": "MDA-LeukoLens는 혈중 APs 검출 민감도가 높았고, 형태학적 특징과 검사 특징을 함께 넣자 진단 성능이 더 올라갔다. 저자들은 AI 보조(AI-assisted) 말초혈액 분석이 다양한 임상 환경에서 APL을 더 일찍 잡아내는 빠르고 최소 침습적이며 확장 가능한 접근법이라는 점을 이번 결과가 뒷받침한다고 말한다."
         }
       ]
+    },
+    "medicine/epic-agent-connectors": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+        },
+        {
+          "t": "p",
+          "x": "대형 전자의무기록(EHR) 업체 Epic이 상호운용성 전략을 넓혀 외부 AI 에이전트가 자사 EHR 시스템으로 임상 데이터에 접근하게 한다. 회사는 2027년 1분기에 Model Context Protocol(MCP) 서버 기능을 도입할 계획이며, 처음에는 기존 USCDI FHIR APIs 위에서 돌아간다."
+        },
+        {
+          "t": "p",
+          "x": "이번 행보는 10월 출시한 Agent Factory 'Connectors'의 연장선이다. Connectors는 환자용 Emmie, 임상의용 Art, 수익주기 관리용 Penny 등 Epic의 에이전트가 외부 데이터 소스에 접근하고 서드파티 앱에서 작업하게 해 '스위블 체어(swivel-chair)' 업무를 줄인다. 개발자가 만든 커넥터는 2027년 3월부터 Epic Showroom에 오르며, Epic은 이를 배포하는 개발자에게 비용을 받는다."
+        },
+        {
+          "t": "p",
+          "x": "초기 MCP 기능은 읽기 전용이다. Agent Factory 개발을 이끄는 Derek De Young은 Epic이 이를 넓힐 계획이며 외부 에이전트가 Epic에 정보를 다시 써넣게 될 수도 있다고 말했다. Epic은 외부 에이전트를 OAuth로 인증한다."
+        },
+        {
+          "t": "p",
+          "x": "De Young은 \"가장 좋은 경험은 이런 지능이 워크플로에 직접 내장된 통합형 경험이 될 것이라고 믿는다\"고 말했다. William Blair 보고서는 이 접근법이 Epic의 에이전트를 오케스트레이션 계층에 올려놓는 만큼 서드파티 앱은 점점 Epic의 AI가 쓰는 도구 역할을 하게 될 수 있다고 짚었다."
+        }
+      ]
+    },
+    "medicine/mfds-ai-drugdev-guideline": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "국내 제약바이오기업들의 인공지능(AI)을 활용한 의약품 개발이 확대되는 가운데 식품의약품안전처가 '인공지능(AI)을 활용한 의약품 개발 시 고려사항' 가이드라인 제정안을 마련하고 의견 수렴에 나섰다. 업계의 검토의견은 오는 10일까지 접수한다."
+        },
+        {
+          "t": "img",
+          "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+          "cap": "식품의약품안전처가 AI를 활용한 의약품 개발의 규제 불확실성을 해소하기 위해 가이드라인 마련에 나섰다. (AI 생성 이미지)"
+        },
+        {
+          "t": "p",
+          "x": "2024년 안내서를 보완해 AI 산출물을 규제적 근거로 활용할 경우 필요한 모델의 신뢰성 평가와 생애주기 관리 방안을 제시했다. 신뢰성 평가 절차는 ▲관심 질문 정의 ▲사용맥락 정의 ▲모델 위험도 평가 ▲신뢰성 확보 계획 수립 ▲평가계획 실행 ▲결과 및 계획 일탈 문서화 ▲모델 적정성 판단 등 7단계로 구분했다. 모델 위험도는 낮음, 중간, 높음으로 평가하도록 했다."
+        },
+        {
+          "t": "p",
+          "x": "후기 확증 임상시험에서는 전처리 과정과 AI 모델을 데이터베이스 잠금 및 눈가림 해제 전에 고정하고 통계분석계획에 문서화할 것을 권고했으며, 시험 도중 점진적 학습은 적용하지 않는 것이 바람직하다는 입장이다."
+        },
+        {
+          "t": "p",
+          "x": "외부 AI 모델을 활용하더라도 적합성을 확인하고 산출물 활용 과정을 관리할 책임은 개발사와 신청자에게 있다. 단순 업무 효율화 목적의 AI 활용은 적용 범위에서 제외했다."
+        }
+      ]
+    },
+    "medicine/artera-tailorx-sabcs": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Mount Sinai Tisch Cancer Center 연구진이 12월 8일부터 11일까지 열리는 2026 San Antonio Breast Cancer Symposium(SABCS)에서 유방암 치료, 정밀의학, 인공지능(AI), 생존 연구를 발표한다. TAILORx 임상시험을 토대로 한 연구를 비롯해 여러 발표가 유방암 재발과 항암화학요법 효과를 예측하는 멀티모달 AI와 디지털 병리를 다룬다."
+        },
+        {
+          "t": "p",
+          "x": "Icahn School of Medicine의 Rima Patel, MD가 발표하는 레이트브레이킹(late-breaking) 초록 한 편은 TAILORx 외부 검증에서 Artera의 멀티모달 AI 디지털 병리 모델이 기존 재발 점수를 넘어 원격 전이와 후기 재발 위험을 가려내는지 따져 본다(구연 발표, Abstract 3415, 12월 9일, 책임저자 Joseph A. Sparano, MD)."
+        },
+        {
+          "t": "p",
+          "x": "Sparano 박사는 H&E에서 도출한 유전자 발현을 바탕으로 한 멀티모달 멀티태스크 모델링도 발표한다. 이 모델은 TAILORx에서 항암화학요법 효과, 원격 재발 위험, 21-gene Recurrence Score를 예측한다(래피드파이어 발표, Abstract 2602, 12월 10일)."
+        }
+      ]
+    },
+    "medicine/insilico-men2312-sabcs": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "MEN2312 (ISM5043), an oral small-molecule KAT6 inhibitor designed using Insilico Medicine's generative AI platform, will have preliminary results from its first-in-human Phase I study presented in a Poster Spotlight session at SABCS 2026. Insilico out-licensed global exclusive rights to the Menarini Group in 2024 in a deal valued at over $500 million."
+        },
+        {
+          "t": "p",
+          "x": "The abstract, PS5-7, will be presented by Dr. Seth Wander of Massachusetts General Hospital on December 10, 2026, covering MEN2312 as monotherapy and in combination with endocrine therapy (elacestrant or fulvestrant) in ER+/HER2− advanced breast cancer after progression on endocrine therapy plus a CDK4/6 inhibitor."
+        },
+        {
+          "t": "p",
+          "x": "As of September 2026, 88 patients had been enrolled: 53 in monotherapy, 13 with fulvestrant and 22 with elacestrant. Monotherapy patients had received a median of 4 prior lines of therapy. Updated data on 77 patients will be presented on December 10; the release reports no efficacy or safety figures."
+        }
+      ]
+    },
+    "medicine/hcv-ehr-screening-ml": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "HCV 감염자 상당수는 아직 진단을 받지 못했다. University of Florida(플로리다대) 연구진이 응급실(ED)/입원 환경과 외래 환경에서 미진단 HCV 감염을 찾아내는 머신러닝(ML) 알고리즘, 곧 EHR-based(EHR 기반) 알고리즘을 개발해 검증했다."
+        },
+        {
+          "t": "p",
+          "x": "연구진은 2016년 1월부터 2023년 7월까지의 OneFlorida+ all-payer(전체 지불자) 전자의무기록 데이터베이스에서 성인 356,095명을 모델링에 넣었다. ED/입원 환경이 74,500명(HCV-positive 비율: 7.31%), 외래 환경이 281,595명(HCV-positive 비율: 1.41%)이다. 예측 변수는 검사 전 6개월간의 개인 수준 변수 275개와 지역 수준 변수 57개였다."
+        },
+        {
+          "t": "p",
+          "x": "네 가지 ML 알고리즘 가운데 판별력은 그래디언트 부스팅 머신(GBM)이 두 코호트 모두에서 가장 높았다(C-statistic: ED/입원 0.931, 외래 0.897). 위험도 상위 세 개 십분위 안에 ED/입원 코호트 HCV 환자의 91.47%, 외래 코호트의 88.34%가 들어왔다."
+        },
+        {
+          "t": "p",
+          "x": "UF Health 데이터(2023년 8월–2026년 7월, n = 96,554)로 시간적 검증을 해 보니 두 환경 모두 판별력이 수용 가능한 수준(C-statistics >0.75)이었고, 현지 데이터로 재학습하자 더 올라갔다(>0.8). 이 모델을 임상 워크플로에 붙이면 표적 HCV 선별검사로 미진단 감염을 더 많이 찾아낼 수 있다."
+        }
+      ]
     }
   }
 }

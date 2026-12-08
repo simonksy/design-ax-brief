@@ -20853,6 +20853,83 @@
           "x": "포트는 HDMI 2.1 두 개와 DisplayPort 1.4 한 개, 90W 전력 공급을 지원하는 USB-C다. KVM 스위치와 5W 스피커 두 개도 들어갔다."
         }
       ]
+    },
+    "gadgets/dex-pro-language-camera": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/intro-1796743081.jpg"
+        },
+        {
+          "t": "p",
+          "x": "소형 AI-powered 카메라 Dex가 $279 Dex Pro로 돌아왔다. 사물을 찍으면 아이가 새 언어를 배우게 돕는 카메라다. 이번에는 소폭 개선에 그쳐 무게가 12퍼센트 줄었고, 배경 소음을 최대 90퍼센트까지 줄이는 새 마이크가 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "새 소프트웨어 기능은 기존 Dex 사용자에게도 배포된다. 부모와 친구에게 음성 메모를 보내거나 사진으로 이야기 같은 활동을 시작할 수 있고, 보호자는 Dex Parents 앱에서 이를 관리한다. Dex 소프트웨어는 16개 언어와 30개가 넘는 방언을 지원한다."
+        },
+        {
+          "t": "p",
+          "x": "회사는 AI 카메라를 아이들의 정보 동반자에 가깝게 만들려 한다. Dex는 책 페이지 사진을 보고 이야기를 소리 내어 읽어 주고, 그림 그리기를 돕고, 글자를 한 획씩 가르치며, Dex FM으로 노래와 자장가도 들려준다. 색상은 빨강, 노랑에 새로 파랑이 더해졌고 새 충전 독도 함께 나온다."
+        },
+        {
+          "t": "p",
+          "x": "Freckle Smartphone처럼 Dex Pro도 핵심 기능을 AI 처리에 기대기 때문에 Wi-Fi나 테더링, 선택형 국제 모바일 요금제로 인터넷에 연결해야 한다."
+        }
+      ]
+    },
+    "gadgets/amazon-rivr-delivery-robots": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0%2C0.022431583669807%2C100%2C99.95513683266&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "Amazon은 이미 드론으로 고객 마당에 택배를 배송한다. 이번에는 연석 옆에 세운 차량에서 집 현관 계단까지 택배를 옮기는 네 발 로봇을 현장에서 시험한다. 로봇은 Amazon 배송 기사와 함께 일하도록 만들어졌다. 기사가 차량에 남아 다음 정차지 택배를 정리하는 등 다른 업무에 시간을 더 쓰게 하는 게 목표다."
+        },
+        {
+          "t": "p",
+          "x": "Amazon은 올해 초 RIVR라는 “피지컬 AI·로보틱스 기업”을 인수한 뒤 자사 시설 안에서 소규모 배송 시험을 시작했다. 이번 Austin, Texas 현장 시험으로 실제 환경까지 범위를 넓혔다. 올해 초 Boston Dynamics도 등에 컨베이어 벨트 액세서리를 단 사족 로봇 Spot 개량형으로 배송 기사와 비슷한 시험을 하는 중이라고 밝혔다. Amazon 로봇도 비슷한 사족 설계로 인도와 계단, 악천후로 미끄러운 노면 같은 장애물을 지날 수 있다. 다만 발 대신 바퀴를 달아 짧은 배송 구간은 더 빨리 오간다."
+        },
+        {
+          "t": "p",
+          "x": "실제 고객에게 배송하는 이번 초기 시험에서는 Amazon Safety Ambassadors가 로봇을 감독하며 효용을 점검하고 제대로 작동하는지 확인한다. 다만 Amazon은 “이번 시험 기간 로봇이 관여하는 배송을 받고 싶지 않은 고객은 고객 서비스팀에 연락해 제외를 요청할 수 있다”고 밝혔다."
+        }
+      ]
+    },
+    "gadgets/homeview-voice-ai-apps": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "코드 전문가 pdfu가 공유하고 MacRumors가 확인한 내용을 보면, 27.3 소프트웨어가 나오면서 Claude, ChatGPT 같은 AI 앱이 HomeView에 들어온다."
+        },
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
+          "cap": "Apple HomeView 라인업"
+        },
+        {
+          "t": "p",
+          "x": "iOS 27.3 출시 후보판에는 HomeView에서 음성 대화형 앱을 켜는 기능 플래그가 들어 있다."
+        },
+        {
+          "t": "p",
+          "x": "Apple의 HomeView는 CarPlay와 거의 같은 방식으로 iPhone의 일부 앱을 띄워 준다. HomeView는 원래 CarPlay용으로 최적화된 오디오·비디오 앱을 이미 지원하고, 곧 CarPlay 지원을 넣은 AI 앱도 돌린다."
+        },
+        {
+          "t": "p",
+          "x": "Apple은 iOS 26.4에서 서드파티 챗봇용 CarPlay 통합을 넣었고, 지금은 주요 챗봇 대부분이 이를 지원한다. Claude, ChatGPT, Gemini, Grok, Perplexity, Copilot 모두 차 안에서 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "이 앱들이 HomeView에도 그대로 들어오는 셈이다. CarPlay에서 ChatGPT나 Claude와 대화하려면 앱을 직접 열어야 하는데, HomeView도 마찬가지일 가능성이 크다. CarPlay는 호출어를 지원하지 않는다. Apple이 HomeView에 AI 앱 선택지를 더해도 Siri를 대신하지는 못한다."
+        },
+        {
+          "t": "p",
+          "x": "HomeView에서 AI 앱을 쓰려면 iOS 27.3을 돌리는 iPhone과 27.3 소프트웨어를 올린 HomeView가 있어야 한다. 27.3 소프트웨어 업데이트는 이르면 다음 주에 나올 전망이다."
+        }
+      ]
     }
   }
 }

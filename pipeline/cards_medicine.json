@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "medicine",
   "cards": [
     {
-      "id": "hcv-ehr-screening-ml",
+      "id": "medlog-protocol-nature",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "머신러닝이 찾아낸\n숨은 C형 간염",
-      "body": "EHR-based 알고리즘이 미진단 C형 간염 환자를 찾아 표적 검사를 돕는다.",
-      "mini_headline": "ML이 찾은 숨은 C형 간염",
+      "headline": "의료 AI 상호작용 전체를\n담는 범용 로그 표준",
+      "body": "MedLog는 실제 배치에서 악천후 속 내원 예측 모델의 성능 저하를 잡아냈다.",
+      "mini_headline": "의료 AI 범용 로그",
       "tool": "Medicine",
-      "source": "npj Digital Medicine",
-      "url": "https://www.nature.com/articles/s41746-026-03512-6",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11510-7",
       "accent": "#00897b",
       "motif": "sphere",
       "full": {
@@ -19,149 +19,149 @@
         "blocks": [
           {
             "t": "p",
-            "x": "HCV 감염자 상당수는 아직 진단을 받지 못했다. University of Florida(플로리다대) 연구진이 응급실(ED)/입원 환경과 외래 환경에서 미진단 HCV 감염을 찾아내는 머신러닝(ML) 알고리즘, 곧 EHR-based(EHR 기반) 알고리즘을 개발해 검증했다."
+            "x": "현대 컴퓨터 시스템은 이기종 인프라 전반의 주요 이벤트를 기록하는 범용 프로토콜 syslog에 기댄다. 빠르게 커지는 의료 AI 스택에는 그런 프로토콜이 없다. 이 모델을 누가 언제, 어떻게, 누구를 위해 쓰는지 기록하는 표준 방식이 없다 보니 실제 성능과 결과를 측정하거나, 이상 사례를 탐지하거나, 편향과 데이터셋 드리프트를 찾아내기 어렵다."
           },
           {
             "t": "p",
-            "x": "연구진은 2016년 1월부터 2023년 7월까지의 OneFlorida+ all-payer(전체 지불자) 전자의무기록 데이터베이스에서 성인 356,095명을 모델링에 넣었다. ED/입원 환경이 74,500명(HCV-positive 비율: 7.31%), 외래 환경이 281,595명(HCV-positive 비율: 1.41%)이다. 예측 변수는 검사 전 6개월간의 개인 수준 변수 275개와 지역 수준 변수 57개였다."
+            "x": "저자들이 내놓은 MedLog는 의료 AI용 이벤트 단위 로깅 프로토콜이다. AI 모델이 사람이나 다른 알고리즘, 자동화된 워크플로와 상호작용할 때마다 MedLog는 헤더, 모델, 사용자, 대상, 입력, 산출물, 출력, 결과, 피드백의 아홉 가지 핵심 필드로 기록을 만든다."
           },
           {
             "t": "p",
-            "x": "네 가지 ML 알고리즘 가운데 판별력은 그래디언트 부스팅 머신(GBM)이 두 코호트 모두에서 가장 높았다(C-statistic: ED/입원 0.931, 외래 0.897). 위험도 상위 세 개 십분위 안에 ED/입원 코호트 HCV 환자의 91.47%, 외래 코호트의 88.34%가 들어왔다."
+            "x": "연구진은 MedLog를 미국, 스위스, 베트남의 네 가지 배치에 적용했다. ICU 상태 악화 예측, 웨어러블 신호를 이용한 파상풍 진행 모니터링, 패혈증 품질 보고 자동화, 환자 내원 예측이다. 기록에는 악천후 때 환자 내원 예측 AI의 성능이 떨어진 일과 ICU 악화 경보 뒤 검사실 검사가 늘어난 일이 잡혔다."
           },
           {
             "t": "p",
-            "x": "UF Health 데이터(2023년 8월–2026년 7월, n = 96,554)로 시간적 검증을 해 보니 두 환경 모두 판별력이 수용 가능한 수준(C-statistics >0.75)이었고, 현지 데이터로 재학습하자 더 올라갔다(>0.8). 이 모델을 임상 워크플로에 붙이면 표적 HCV 선별검사로 미진단 감염을 더 많이 찾아낼 수 있다."
+            "x": "위험 기반 샘플링과 생애주기를 고려한 보존 정책으로 데이터 규모를 묶고 write-behind 캐싱으로 네트워크 연결이 간헐적인 저자원 환경을 지원하며, 상세한 트레이스로 복잡하거나 에이전트 기반이거나 여러 단계로 이뤄진 워크플로까지 다룬다. 저자에는 Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser, WHO 유럽 지역사무소(WHO Regional Office for Europe) 연구진이 참여했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Machine learning flags hidden\nhepatitis C in health records",
-          "body": "EHR-based algorithms flag patients likely to have undiagnosed hepatitis C so hospitals can target testing.",
-          "mini_headline": "ML finds hidden hepatitis C",
+          "headline": "A universal log standard for\nevery medical AI interaction",
+          "body": "Real-world deployments of the MedLog protocol caught an attendance model degrading in severe weather.",
+          "mini_headline": "Universal log for medical AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "A substantial proportion of people with HCV infection remain undiagnosed. Researchers at the University of Florida developed and validated machine learning (ML)-based algorithms to identify undiagnosed HCV infection specifically in emergency department (ED)/inpatient and outpatient settings."
+                "x": "Modern computer systems rely on syslog, a universal protocol that records critical events across heterogeneous infrastructure. Medicine’s rapidly growing AI stack has no equivalent: there is no standard way to record how, when, by whom, and for whom these models are used, making it difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift."
               },
               {
                 "t": "p",
-                "x": "Using the OneFlorida+ all-payer electronic health records database from January 2016 to July 2023, the modeling included 356,095 adults: 74,500 in ED/inpatient (HCV-positive rate: 7.31%) and 281,595 in outpatient (HCV-positive rate: 1.41%) settings, with 275 individual-level and 57 regional-level predictors from the 6 months prior to testing."
+                "x": "The authors introduce MedLog, a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, MedLog creates a record with nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback."
               },
               {
                 "t": "p",
-                "x": "Among four ML algorithms evaluated, the gradient boosting machine (GBM) achieved the highest discrimination in both cohorts (C-statistic: ED/inpatient, 0.931; outpatient, 0.897). Among patients with HCV, 91.47% in the ED/inpatient cohort and 88.34% in the outpatient cohort were captured within the top three risk deciles."
+                "x": "MedLog was applied across four deployments in the US, Switzerland, and Vietnam: ICU deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. Records captured AI performance degradation during severe weather events in patient attendance prediction and increased laboratory testing after ICU deterioration alerts."
               },
               {
                 "t": "p",
-                "x": "Temporal validation in UF Health data (August 2023–July 2026; n = 96,554) showed acceptable discrimination (C-statistics >0.75), improving after local model retraining (>0.8) in both settings. Integrating this model into clinical workflows may improve targeted HCV screening and detection of undiagnosed infections."
+                "x": "Risk-based sampling and lifecycle-aware retention limit the data footprint, write-behind caching supports low-resource settings with intermittent network access, and detailed traces cover complex, agentic, or multi-stage workflows. Authors include researchers from Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser and the WHO Regional Office for Europe."
               }
             ]
           }
         },
         "ko": {
-          "headline": "머신러닝이 찾아낸\n숨은 C형 간염",
-          "body": "EHR-based 알고리즘이 미진단 C형 간염 환자를 찾아 표적 검사를 돕는다.",
-          "mini_headline": "ML이 찾은 숨은 C형 간염",
+          "headline": "의료 AI 상호작용 전체를\n담는 범용 로그 표준",
+          "body": "MedLog는 실제 배치에서 악천후 속 내원 예측 모델의 성능 저하를 잡아냈다.",
+          "mini_headline": "의료 AI 범용 로그",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "HCV 감염자 상당수는 아직 진단을 받지 못했다. University of Florida(플로리다대) 연구진이 응급실(ED)/입원 환경과 외래 환경에서 미진단 HCV 감염을 찾아내는 머신러닝(ML) 알고리즘, 곧 EHR-based(EHR 기반) 알고리즘을 개발해 검증했다."
+                "x": "현대 컴퓨터 시스템은 이기종 인프라 전반의 주요 이벤트를 기록하는 범용 프로토콜 syslog에 기댄다. 빠르게 커지는 의료 AI 스택에는 그런 프로토콜이 없다. 이 모델을 누가 언제, 어떻게, 누구를 위해 쓰는지 기록하는 표준 방식이 없다 보니 실제 성능과 결과를 측정하거나, 이상 사례를 탐지하거나, 편향과 데이터셋 드리프트를 찾아내기 어렵다."
               },
               {
                 "t": "p",
-                "x": "연구진은 2016년 1월부터 2023년 7월까지의 OneFlorida+ all-payer(전체 지불자) 전자의무기록 데이터베이스에서 성인 356,095명을 모델링에 넣었다. ED/입원 환경이 74,500명(HCV-positive 비율: 7.31%), 외래 환경이 281,595명(HCV-positive 비율: 1.41%)이다. 예측 변수는 검사 전 6개월간의 개인 수준 변수 275개와 지역 수준 변수 57개였다."
+                "x": "저자들이 내놓은 MedLog는 의료 AI용 이벤트 단위 로깅 프로토콜이다. AI 모델이 사람이나 다른 알고리즘, 자동화된 워크플로와 상호작용할 때마다 MedLog는 헤더, 모델, 사용자, 대상, 입력, 산출물, 출력, 결과, 피드백의 아홉 가지 핵심 필드로 기록을 만든다."
               },
               {
                 "t": "p",
-                "x": "네 가지 ML 알고리즘 가운데 판별력은 그래디언트 부스팅 머신(GBM)이 두 코호트 모두에서 가장 높았다(C-statistic: ED/입원 0.931, 외래 0.897). 위험도 상위 세 개 십분위 안에 ED/입원 코호트 HCV 환자의 91.47%, 외래 코호트의 88.34%가 들어왔다."
+                "x": "연구진은 MedLog를 미국, 스위스, 베트남의 네 가지 배치에 적용했다. ICU 상태 악화 예측, 웨어러블 신호를 이용한 파상풍 진행 모니터링, 패혈증 품질 보고 자동화, 환자 내원 예측이다. 기록에는 악천후 때 환자 내원 예측 AI의 성능이 떨어진 일과 ICU 악화 경보 뒤 검사실 검사가 늘어난 일이 잡혔다."
               },
               {
                 "t": "p",
-                "x": "UF Health 데이터(2023년 8월–2026년 7월, n = 96,554)로 시간적 검증을 해 보니 두 환경 모두 판별력이 수용 가능한 수준(C-statistics >0.75)이었고, 현지 데이터로 재학습하자 더 올라갔다(>0.8). 이 모델을 임상 워크플로에 붙이면 표적 HCV 선별검사로 미진단 감염을 더 많이 찾아낼 수 있다."
+                "x": "위험 기반 샘플링과 생애주기를 고려한 보존 정책으로 데이터 규모를 묶고 write-behind 캐싱으로 네트워크 연결이 간헐적인 저자원 환경을 지원하며, 상세한 트레이스로 복잡하거나 에이전트 기반이거나 여러 단계로 이뤄진 워크플로까지 다룬다. 저자에는 Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser, WHO 유럽 지역사무소(WHO Regional Office for Europe) 연구진이 참여했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "機械学習が見つける\n隠れたC型肝炎",
-          "body": "EHR-basedのアルゴリズムが未診断のC型肝炎患者を特定し、病院の重点検査を支える。",
-          "mini_headline": "MLが隠れたC型肝炎を発見",
+          "headline": "全ての医療AI利用を\n記録する共通ログ規格",
+          "body": "MedLogプロトコルの実運用で、悪天候時の来院予測モデルの劣化を捉えた。",
+          "mini_headline": "医療AIの共通ログ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "HCV感染者のかなりの割合が未診断のままである。University of Florida(フロリダ大学)の研究チームは、救急部門(ED)/入院および外来の各環境で未診断のHCV感染を特定するため、機械学習(ML)ベースのアルゴリズム、すなわちEHR-based(EHRベース)のアルゴリズムを開発・検証した。"
+                "x": "現代のコンピューターシステムは、異種混在のインフラ全体で重要なイベントを記録する汎用プロトコル syslog に支えられている。急速に拡大する医療のAIスタックには、これに相当するものがない。これらのモデルがどのように、いつ、誰によって、誰のために使われたかを記録する標準的な方法がなく、実環境での性能や転帰の測定、有害事象の検出、バイアスやデータセットドリフトの特定が難しくなっている。"
               },
               {
                 "t": "p",
-                "x": "2016年1月から2023年7月までのOneFlorida+ all-payer(全支払者)電子健康記録データベースを用い、モデル構築には成人356,095人を含めた。内訳はED/入院74,500人(HCV-positive率: 7.31%)、外来281,595人(HCV-positive率: 1.41%)で、検査前6カ月間の個人レベル予測因子275個と地域レベル予測因子57個を使った。"
+                "x": "著者らは、医療AIのイベント単位ロギングのためのプロトコル MedLog を提案する。AIモデルが人間、別のアルゴリズム、あるいは自動化されたワークフローとやり取りするたびに、MedLog はヘッダー、モデル、ユーザー、対象、入力、アーティファクト、出力、アウトカム、フィードバックという九つの中核フィールドからなる記録を作成する。"
               },
               {
                 "t": "p",
-                "x": "評価した四つのMLアルゴリズムのうち、勾配ブースティングマシン(GBM)が両コホートで最も高い識別能を示した(C-statistic: ED/入院0.931、外来0.897)。HCV患者のうち、ED/入院コホートの91.47%、外来コホートの88.34%がリスク上位三つの十分位に含まれた。"
+                "x": "MedLog は米国、スイス、ベトナムの四つの導入例に適用された。ICU での病状悪化予測、ウェアラブル信号による破傷風の進行モニタリング、敗血症の品質報告の自動化、患者の来院予測である。記録からは、来院予測における悪天候時のAI性能低下と、ICU の悪化アラート後の臨床検査の増加が捉えられた。"
               },
               {
                 "t": "p",
-                "x": "UF Healthのデータ(2023年8月–2026年7月、n = 96,554)による時間的検証では、両環境で許容できる識別能(C-statistics >0.75)を示し、ローカルでモデルを再学習すると向上した(>0.8)。このモデルを臨床ワークフローに組み込めば、的を絞ったHCVスクリーニングと未診断感染の発見を改善できる可能性がある。"
+                "x": "リスクベースのサンプリングとライフサイクルを考慮した保持期間によりデータ量を抑え、write-behind キャッシュでネットワーク接続が断続的な低リソース環境にも対応し、詳細なトレースで複雑な、エージェント型の、あるいは多段階のワークフローもカバーする。著者には Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser、WHO Regional Office for Europe(WHO欧州地域事務局)の研究者が名を連ねる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器学习揪出\n病历中隐藏的丙肝",
-          "body": "EHR-based 算法可识别疑似未确诊丙肝患者，帮助医院开展针对性检测。",
-          "mini_headline": "ML 发现隐藏的丙肝",
+          "headline": "覆盖所有医疗AI交互的\n通用日志标准",
+          "body": "MedLog协议在实际部署中发现，就诊预测模型在恶劣天气下性能下降。",
+          "mini_headline": "医疗AI通用日志",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "相当一部分 HCV 感染者仍未得到诊断。University of Florida（佛罗里达大学）的研究人员开发并验证了基于机器学习（ML）的算法，即 EHR-based（基于 EHR）算法，专门用于在急诊科（ED）/住院和门诊环境中识别未确诊的 HCV 感染。"
+                "x": "现代计算机系统依赖 syslog——一种在异构基础设施中记录关键事件的通用协议。快速扩张的医疗 AI 技术栈却没有对应物：目前没有标准方式记录这些模型如何、何时、由谁、为谁使用，因而难以衡量真实世界中的性能与结局、发现不良事件，或识别偏倚与数据集漂移。"
               },
               {
                 "t": "p",
-                "x": "研究使用 2016 年 1 月至 2023 年 7 月的 OneFlorida+ all-payer（全支付方）电子健康记录数据库，建模纳入 356,095 名成人：ED/住院 74,500 人（HCV-positive 率：7.31%），门诊 281,595 人（HCV-positive 率：1.41%），并采用检测前 6 个月内的 275 个个体层面预测因子和 57 个区域层面预测因子。"
+                "x": "作者提出了 MedLog，一种面向医疗 AI 的事件级日志协议。每当 AI 模型与人、另一种算法或自动化工作流交互时，MedLog 都会生成一条包含九个核心字段的记录：标头、模型、用户、对象、输入、产物、输出、结局和反馈。"
               },
               {
                 "t": "p",
-                "x": "在评估的四种 ML 算法中，梯度提升机（GBM）在两个队列中均取得最高区分度（C-statistic：ED/住院 0.931；门诊 0.897）。在 HCV 患者中，ED/住院队列的 91.47% 和门诊队列的 88.34% 落在风险最高的三个十分位内。"
+                "x": "MedLog 已在美国、瑞士和越南的四个部署场景中应用：ICU 病情恶化预测、基于可穿戴设备信号的破伤风进展监测、脓毒症质量报告自动化，以及患者就诊预测。记录捕捉到了就诊预测在恶劣天气期间的 AI 性能下降，以及 ICU 恶化警报发出后实验室检测的增加。"
               },
               {
                 "t": "p",
-                "x": "在 UF Health 数据（2023 年 8 月–2026 年 7 月；n = 96,554）中进行的时间验证显示，两种环境下的区分度均可接受（C-statistics >0.75），在本地重新训练模型后进一步提升（>0.8）。将该模型整合进临床工作流程，有望改善针对性 HCV 筛查和未确诊感染的发现。"
+                "x": "基于风险的抽样和考虑生命周期的保留策略限制了数据量，write-behind 缓存支持网络时断时续的低资源环境，详细追踪则覆盖复杂、智能体式或多阶段的工作流。作者包括来自 Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser 以及 WHO Regional Office for Europe（世卫组织欧洲区域办事处）的研究人员。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aprendizaje automático detecta\nhepatitis C oculta en registros",
-          "body": "Algoritmos EHR-based detectan pacientes con probable hepatitis C sin diagnosticar para focalizar las pruebas.",
-          "mini_headline": "El ML halla hepatitis C oculta",
+          "headline": "Un registro universal para\ntoda interacción con IA médica",
+          "body": "Las implantaciones reales del protocolo MedLog detectaron que un modelo de asistencia se degradaba con mal tiempo.",
+          "mini_headline": "Registro universal para IA médica",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Una proporción considerable de las personas con infección por HCV sigue sin diagnóstico. Investigadores de la University of Florida desarrollaron y validaron algoritmos basados en aprendizaje automático (ML), es decir, algoritmos EHR-based (basados en la historia clínica electrónica), para identificar infecciones por HCV no diagnosticadas específicamente en los entornos de urgencias (ED)/hospitalización y de consulta externa."
+                "x": "Los sistemas informáticos modernos dependen de syslog, un protocolo universal que registra eventos críticos en infraestructuras heterogéneas. La pila de IA de la medicina, en rápido crecimiento, no tiene un equivalente: no existe una forma estándar de registrar cómo, cuándo, por quién y para quién se usan estos modelos, lo que dificulta medir el rendimiento y los resultados en el mundo real, detectar eventos adversos o identificar sesgos y la deriva de los conjuntos de datos."
               },
               {
                 "t": "p",
-                "x": "Con la base de datos de historias clínicas electrónicas all-payer (de todos los pagadores) OneFlorida+, de enero de 2016 a julio de 2023, el modelado incluyó a 356,095 adultos: 74,500 en ED/hospitalización (tasa HCV-positive: 7.31%) y 281,595 en consulta externa (tasa HCV-positive: 1.41%), con 275 predictores a nivel individual y 57 a nivel regional de los 6 meses previos a la prueba."
+                "x": "Los autores presentan MedLog, un protocolo para el registro de la IA médica a nivel de evento. Cada vez que un modelo de IA interactúa con una persona, otro algoritmo o un flujo de trabajo automatizado, MedLog crea un registro con nueve campos básicos: encabezado, modelo, usuario, objetivo, entradas, artefactos, salidas, resultados y retroalimentación."
               },
               {
                 "t": "p",
-                "x": "Entre los cuatro algoritmos de ML evaluados, la máquina de gradient boosting (GBM) logró la mayor discriminación en ambas cohortes (C-statistic: ED/hospitalización, 0.931; consulta externa, 0.897). Entre los pacientes con HCV, el 91.47% de la cohorte de ED/hospitalización y el 88.34% de la de consulta externa quedaron dentro de los tres deciles de mayor riesgo."
+                "x": "MedLog se aplicó en cuatro implantaciones en Estados Unidos, Suiza y Vietnam: predicción del deterioro en la ICU (unidad de cuidados intensivos), seguimiento de la progresión del tétanos a partir de señales de dispositivos portátiles, informes automatizados de calidad sobre sepsis y predicción de la asistencia de pacientes. Los registros captaron una degradación del rendimiento de la IA durante fenómenos meteorológicos severos en la predicción de asistencia y un aumento de las pruebas de laboratorio tras las alertas de deterioro en la ICU."
               },
               {
                 "t": "p",
-                "x": "La validación temporal con datos de UF Health (agosto de 2023–julio de 2026; n = 96,554) mostró una discriminación aceptable (C-statistics >0.75), que mejoró tras reentrenar el modelo localmente (>0.8) en ambos entornos. Integrar este modelo en los flujos de trabajo clínicos podría mejorar el cribado dirigido de HCV y la detección de infecciones no diagnosticadas."
+                "x": "El muestreo basado en el riesgo y una retención acorde al ciclo de vida limitan el volumen de datos, la caché write-behind admite entornos de bajos recursos con acceso intermitente a la red y las trazas detalladas cubren flujos de trabajo complejos, agénticos o de varias etapas. Entre los autores hay investigadores de Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser y la WHO Regional Office for Europe."
               }
             ]
           }
@@ -169,105 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "머신러닝이 찾아낸\n숨은 C형 간염",
-          "body": "EHR-based 알고리즘이 미진단 C형 간염 환자를 찾아 표적 검사를 돕는다.",
-          "mini_headline": "ML이 찾은 숨은 C형 간염",
+          "headline": "의료 AI 상호작용 전체를\n담는 범용 로그 표준",
+          "body": "MedLog는 실제 배치에서 악천후 속 내원 예측 모델의 성능 저하를 잡아냈다.",
+          "mini_headline": "의료 AI 범용 로그",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "HCV 감염자 상당수는 여전히 진단받지 못한 상태다. University of Florida(플로리다대) 연구진은 응급실(ED)/입원 환경과 외래 환경에서 미진단 HCV 감염을 찾아내는 머신러닝(ML) 기반 알고리즘, 즉 EHR-based(EHR 기반) 알고리즘을 개발하고 검증했다."
+                "x": "현대 컴퓨터 시스템은 이기종 인프라 전반의 주요 이벤트를 기록하는 범용 프로토콜 syslog에 기대고 있다. 빠르게 커지는 의료 AI 스택에는 이에 해당하는 것이 없다. 이 모델들이 어떻게, 언제, 누구에 의해, 누구를 위해 쓰이는지 기록하는 표준 방식이 없어 실제 성능과 결과를 측정하거나, 이상 사례를 탐지하거나, 편향과 데이터셋 드리프트를 찾아내기 어렵다."
               },
               {
                 "t": "p",
-                "x": "연구진은 2016년 1월부터 2023년 7월까지의 OneFlorida+ all-payer(전체 지불자) 전자의무기록 데이터베이스를 활용해 성인 356,095명을 모델링에 포함했다. ED/입원 환경 74,500명(HCV-positive 비율: 7.31%), 외래 환경 281,595명(HCV-positive 비율: 1.41%)이며, 검사 전 6개월간의 개인 수준 예측 변수 275개와 지역 수준 예측 변수 57개를 썼다."
+                "x": "저자들은 의료 AI의 이벤트 단위 로깅 프로토콜인 MedLog를 제시한다. AI 모델이 사람이나 다른 알고리즘, 자동화된 워크플로와 상호작용할 때마다 MedLog는 헤더, 모델, 사용자, 대상, 입력, 산출물, 출력, 결과, 피드백의 아홉 가지 핵심 필드로 기록을 만든다."
               },
               {
                 "t": "p",
-                "x": "평가한 네 가지 ML 알고리즘 가운데 그래디언트 부스팅 머신(GBM)이 두 코호트 모두에서 가장 높은 판별력을 보였다(C-statistic: ED/입원 0.931, 외래 0.897). HCV 환자 중 ED/입원 코호트의 91.47%, 외래 코호트의 88.34%가 위험도 상위 세 개 십분위 안에서 포착됐다."
+                "x": "MedLog는 미국, 스위스, 베트남의 네 가지 배치에 적용됐다. ICU 상태 악화 예측, 웨어러블 신호를 이용한 파상풍 진행 모니터링, 패혈증 품질 보고 자동화, 환자 내원 예측이다. 기록에는 환자 내원 예측에서 악천후 동안 나타난 AI 성능 저하와, ICU 악화 경보 이후 늘어난 검사실 검사가 담겼다."
               },
               {
                 "t": "p",
-                "x": "UF Health 데이터(2023년 8월–2026년 7월, n = 96,554)로 한 시간적 검증에서는 두 환경 모두 수용 가능한 판별력(C-statistics >0.75)을 보였고, 현지 데이터로 모델을 재학습한 뒤에는 더 높아졌다(>0.8). 이 모델을 임상 워크플로에 통합하면 표적 HCV 선별검사와 미진단 감염 발견을 개선할 수 있다."
+                "x": "위험 기반 샘플링과 생애주기를 고려한 보존 정책으로 데이터 규모를 제한하고, write-behind 캐싱으로 네트워크 연결이 간헐적인 저자원 환경을 지원하며, 상세한 트레이스로 복잡하거나 에이전트 기반이거나 여러 단계로 이뤄진 워크플로까지 다룬다. 저자에는 Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser, WHO 유럽 지역사무소(WHO Regional Office for Europe) 연구진이 포함됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "機械学習が見つける\n隠れたC型肝炎",
-          "body": "EHR-basedのアルゴリズムが未診断のC型肝炎患者を特定し、病院の重点検査を支える。",
-          "mini_headline": "MLが隠れたC型肝炎を発見",
+          "headline": "全ての医療AI利用を\n記録する共通ログ規格",
+          "body": "MedLogプロトコルの実運用で、悪天候時の来院予測モデルの劣化を捉えた。",
+          "mini_headline": "医療AIの共通ログ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "HCV感染者のかなりの割合が未診断のままである。University of Florida(フロリダ大学)の研究チームは、救急部門(ED)/入院および外来の各環境で未診断のHCV感染を特定するため、機械学習(ML)ベースのアルゴリズム、すなわちEHR-based(EHRベース)のアルゴリズムを開発・検証した。"
+                "x": "現代のコンピューターシステムは、異種混在のインフラ全体で重要なイベントを記録する汎用プロトコル syslog に支えられている。急速に拡大する医療のAIスタックには、これに相当するものがない。これらのモデルがどのように、いつ、誰によって、誰のために使われたかを記録する標準的な方法がなく、実環境での性能や転帰の測定、有害事象の検出、バイアスやデータセットドリフトの特定が難しくなっている。"
               },
               {
                 "t": "p",
-                "x": "2016年1月から2023年7月までのOneFlorida+ all-payer(全支払者)電子健康記録データベースを用い、モデル構築には成人356,095人を含めた。内訳はED/入院74,500人(HCV-positive率: 7.31%)、外来281,595人(HCV-positive率: 1.41%)で、検査前6カ月間の個人レベル予測因子275個と地域レベル予測因子57個を使った。"
+                "x": "著者らは、医療AIのイベント単位ロギングのためのプロトコル MedLog を提案する。AIモデルが人間、別のアルゴリズム、あるいは自動化されたワークフローとやり取りするたびに、MedLog はヘッダー、モデル、ユーザー、対象、入力、アーティファクト、出力、アウトカム、フィードバックという九つの中核フィールドからなる記録を作成する。"
               },
               {
                 "t": "p",
-                "x": "評価した四つのMLアルゴリズムのうち、勾配ブースティングマシン(GBM)が両コホートで最も高い識別能を示した(C-statistic: ED/入院0.931、外来0.897)。HCV患者のうち、ED/入院コホートの91.47%、外来コホートの88.34%がリスク上位三つの十分位に含まれた。"
+                "x": "MedLog は米国、スイス、ベトナムの四つの導入例に適用された。ICU での病状悪化予測、ウェアラブル信号による破傷風の進行モニタリング、敗血症の品質報告の自動化、患者の来院予測である。記録からは、来院予測における悪天候時のAI性能低下と、ICU の悪化アラート後の臨床検査の増加が捉えられた。"
               },
               {
                 "t": "p",
-                "x": "UF Healthのデータ(2023年8月–2026年7月、n = 96,554)による時間的検証では、両環境で許容できる識別能(C-statistics >0.75)を示し、ローカルでモデルを再学習すると向上した(>0.8)。このモデルを臨床ワークフローに組み込めば、的を絞ったHCVスクリーニングと未診断感染の発見を改善できる可能性がある。"
+                "x": "リスクベースのサンプリングとライフサイクルを考慮した保持期間によりデータ量を抑え、write-behind キャッシュでネットワーク接続が断続的な低リソース環境にも対応し、詳細なトレースで複雑な、エージェント型の、あるいは多段階のワークフローもカバーする。著者には Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser、WHO Regional Office for Europe(WHO欧州地域事務局)の研究者が名を連ねる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器学习揪出\n病历中隐藏的丙肝",
-          "body": "EHR-based 算法可识别疑似未确诊丙肝患者，帮助医院开展针对性检测。",
-          "mini_headline": "ML 发现隐藏的丙肝",
+          "headline": "覆盖所有医疗AI交互的\n通用日志标准",
+          "body": "MedLog协议在实际部署中发现，就诊预测模型在恶劣天气下性能下降。",
+          "mini_headline": "医疗AI通用日志",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "相当一部分 HCV 感染者仍未得到诊断。University of Florida（佛罗里达大学）的研究人员开发并验证了基于机器学习（ML）的算法，即 EHR-based（基于 EHR）算法，专门用于在急诊科（ED）/住院和门诊环境中识别未确诊的 HCV 感染。"
+                "x": "现代计算机系统依赖 syslog——一种在异构基础设施中记录关键事件的通用协议。快速扩张的医疗 AI 技术栈却没有对应物：目前没有标准方式记录这些模型如何、何时、由谁、为谁使用，因而难以衡量真实世界中的性能与结局、发现不良事件，或识别偏倚与数据集漂移。"
               },
               {
                 "t": "p",
-                "x": "研究使用 2016 年 1 月至 2023 年 7 月的 OneFlorida+ all-payer（全支付方）电子健康记录数据库，建模纳入 356,095 名成人：ED/住院 74,500 人（HCV-positive 率：7.31%），门诊 281,595 人（HCV-positive 率：1.41%），并采用检测前 6 个月内的 275 个个体层面预测因子和 57 个区域层面预测因子。"
+                "x": "作者提出了 MedLog，一种面向医疗 AI 的事件级日志协议。每当 AI 模型与人、另一种算法或自动化工作流交互时，MedLog 都会生成一条包含九个核心字段的记录：标头、模型、用户、对象、输入、产物、输出、结局和反馈。"
               },
               {
                 "t": "p",
-                "x": "在评估的四种 ML 算法中，梯度提升机（GBM）在两个队列中均取得最高区分度（C-statistic：ED/住院 0.931；门诊 0.897）。在 HCV 患者中，ED/住院队列的 91.47% 和门诊队列的 88.34% 落在风险最高的三个十分位内。"
+                "x": "MedLog 已在美国、瑞士和越南的四个部署场景中应用：ICU 病情恶化预测、基于可穿戴设备信号的破伤风进展监测、脓毒症质量报告自动化，以及患者就诊预测。记录捕捉到了就诊预测在恶劣天气期间的 AI 性能下降，以及 ICU 恶化警报发出后实验室检测的增加。"
               },
               {
                 "t": "p",
-                "x": "在 UF Health 数据（2023 年 8 月–2026 年 7 月；n = 96,554）中进行的时间验证显示，两种环境下的区分度均可接受（C-statistics >0.75），在本地重新训练模型后进一步提升（>0.8）。将该模型整合进临床工作流程，有望改善针对性 HCV 筛查和未确诊感染的发现。"
+                "x": "基于风险的抽样和考虑生命周期的保留策略限制了数据量，write-behind 缓存支持网络时断时续的低资源环境，详细追踪则覆盖复杂、智能体式或多阶段的工作流。作者包括来自 Harvard Medical School、Clalit Health Services、Google DeepMind、Mount Sinai、Kaiser 以及 WHO Regional Office for Europe（世卫组织欧洲区域办事处）的研究人员。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aprendizaje automático detecta\nhepatitis C oculta en registros",
-          "body": "Algoritmos EHR-based detectan pacientes con probable hepatitis C sin diagnosticar para focalizar las pruebas.",
-          "mini_headline": "El ML halla hepatitis C oculta",
+          "headline": "Un registro universal para\ntoda interacción con IA médica",
+          "body": "Las implantaciones reales del protocolo MedLog detectaron que un modelo de asistencia se degradaba con mal tiempo.",
+          "mini_headline": "Registro universal para IA médica",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Una proporción considerable de las personas con infección por HCV sigue sin diagnóstico. Investigadores de la University of Florida desarrollaron y validaron algoritmos basados en aprendizaje automático (ML), es decir, algoritmos EHR-based (basados en la historia clínica electrónica), para identificar infecciones por HCV no diagnosticadas específicamente en los entornos de urgencias (ED)/hospitalización y de consulta externa."
+                "x": "Los sistemas informáticos modernos dependen de syslog, un protocolo universal que registra eventos críticos en infraestructuras heterogéneas. La pila de IA de la medicina, en rápido crecimiento, no tiene un equivalente: no existe una forma estándar de registrar cómo, cuándo, por quién y para quién se usan estos modelos, lo que dificulta medir el rendimiento y los resultados en el mundo real, detectar eventos adversos o identificar sesgos y la deriva de los conjuntos de datos."
               },
               {
                 "t": "p",
-                "x": "Con la base de datos de historias clínicas electrónicas all-payer (de todos los pagadores) OneFlorida+, de enero de 2016 a julio de 2023, el modelado incluyó a 356,095 adultos: 74,500 en ED/hospitalización (tasa HCV-positive: 7.31%) y 281,595 en consulta externa (tasa HCV-positive: 1.41%), con 275 predictores a nivel individual y 57 a nivel regional de los 6 meses previos a la prueba."
+                "x": "Los autores presentan MedLog, un protocolo para el registro de la IA médica a nivel de evento. Cada vez que un modelo de IA interactúa con una persona, otro algoritmo o un flujo de trabajo automatizado, MedLog crea un registro con nueve campos básicos: encabezado, modelo, usuario, objetivo, entradas, artefactos, salidas, resultados y retroalimentación."
               },
               {
                 "t": "p",
-                "x": "Entre los cuatro algoritmos de ML evaluados, la máquina de gradient boosting (GBM) logró la mayor discriminación en ambas cohortes (C-statistic: ED/hospitalización, 0.931; consulta externa, 0.897). Entre los pacientes con HCV, el 91.47% de la cohorte de ED/hospitalización y el 88.34% de la de consulta externa quedaron dentro de los tres deciles de mayor riesgo."
+                "x": "MedLog se aplicó en cuatro implantaciones en Estados Unidos, Suiza y Vietnam: predicción del deterioro en la ICU (unidad de cuidados intensivos), seguimiento de la progresión del tétanos a partir de señales de dispositivos portátiles, informes automatizados de calidad sobre sepsis y predicción de la asistencia de pacientes. Los registros captaron una degradación del rendimiento de la IA durante fenómenos meteorológicos severos en la predicción de asistencia y un aumento de las pruebas de laboratorio tras las alertas de deterioro en la ICU."
               },
               {
                 "t": "p",
-                "x": "La validación temporal con datos de UF Health (agosto de 2023–julio de 2026; n = 96,554) mostró una discriminación aceptable (C-statistics >0.75), que mejoró tras reentrenar el modelo localmente (>0.8) en ambos entornos. Integrar este modelo en los flujos de trabajo clínicos podría mejorar el cribado dirigido de HCV y la detección de infecciones no diagnosticadas."
+                "x": "El muestreo basado en el riesgo y una retención acorde al ciclo de vida limitan el volumen de datos, la caché write-behind admite entornos de bajos recursos con acceso intermitente a la red y las trazas detalladas cubren flujos de trabajo complejos, agénticos o de varias etapas. Entre los autores hay investigadores de Harvard Medical School, Clalit Health Services, Google DeepMind, Mount Sinai, Kaiser y la WHO Regional Office for Europe."
               }
             ]
           }
@@ -275,15 +275,15 @@
       }
     },
     {
-      "id": "state-health-ai-rules-patchwork",
+      "id": "epic-agent-connectors",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "연방 규제 불투명하자\n주가 직접 의료 AI 규칙",
-      "body": "각 주가 챗봇 고지·앰비언트 스크라이브·정신건강 등 의료 AI 규칙을 만든다.",
-      "mini_headline": "주정부가 만드는 의료 AI 규칙",
+      "headline": "Epic, 자사 EHR을\n외부 AI 에이전트에 개방",
+      "body": "Epic이 2027년 초 MCP 서버로 외부 AI 에이전트에 EHR을 연다.",
+      "mini_headline": "Epic, AI 에이전트에 EHR 개방",
       "tool": "Medicine",
-      "source": "Healthcare Dive",
-      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+      "source": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -291,179 +291,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-            "cap": "Getty Images"
+            "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
           },
           {
             "t": "p",
-            "x": "AI를 더 강하게 통제하라는 요구에도 연방정부는 아직 이 기술을 규제할 틀을 내놓지 못했다. 감독이 느슨한 사이 각 주는 챗봇 고지부터 앰비언트 스크라이브, 정신건강까지 의료 AI 사용에 자체 가드레일을 먼저 세우고 있다."
+            "x": "대형 전자의무기록(EHR) 업체 Epic이 상호운용성 전략을 넓혀 외부 AI 에이전트가 자사 EHR 시스템으로 임상 데이터에 접근하게 한다. 회사는 2027년 1분기에 Model Context Protocol(MCP) 서버 기능을 도입할 계획이며, 처음에는 기존 USCDI FHIR APIs 위에서 돌아간다."
           },
           {
             "t": "p",
-            "x": "FDA는 8월 GenAI 규제의 위험 기반 접근법을 다룬 토론 문서를 냈고, 백악관은 지난 12월 지나치게 제한적인 주 AI 법률을 연방 차원에서 무효화할 수 있다는 행정명령 초안을 마련했다. SimplePractice의 최고법무책임자 Ali Hartley는 “AI 분야에서 우리가 보는 것은 주들이 연방정부보다 더 빨리 움직이고 있다는 점”이라고 말했다."
+            "x": "이번 행보는 10월 출시한 Agent Factory 'Connectors'의 연장선이다. Connectors는 환자용 Emmie, 임상의용 Art, 수익주기 관리용 Penny 등 Epic의 에이전트가 외부 데이터 소스에 접근하고 서드파티 앱에서 작업하게 해 '스위블 체어(swivel-chair)' 업무를 줄인다. 개발자가 만든 커넥터는 2027년 3월부터 Epic Showroom에 오르며, Epic은 이를 배포하는 개발자에게 비용을 받는다."
           },
           {
             "t": "p",
-            "x": "캘리포니아주 법은 AI가 소통 내용을 생성하면 의료진이 환자에게 이를 알리도록 하되, 의료 제공자가 이미 검토한 경우는 예외로 둔다. 일리노이주는 치료와 치료적 의사결정에 AI 도구를 쓰지 못하게 하면서 행정·보조 용도는 허용한다. 네바다주 AB 406도 정신건강 제공자를 사칭하는 AI를 금지하지만 행정 업무는 다르게 정의한다."
+            "x": "초기 MCP 기능은 읽기 전용이다. Agent Factory 개발을 이끄는 Derek De Young은 Epic이 이를 넓힐 계획이며 외부 에이전트가 Epic에 정보를 다시 써넣게 될 수도 있다고 말했다. Epic은 외부 에이전트를 OAuth로 인증한다."
           },
           {
             "t": "p",
-            "x": "뉴욕주는 챗봇이 18세 미만 사용자에게 치료사처럼 말하지 못하게 했다. 워싱턴주 법에 따르면 챗봇은 대화를 시작할 때와 세 시간마다 자신이 사람이 아니라고 밝혀야 하고, 미성년자에게는 매시간 알려야 한다."
+            "x": "De Young은 \"가장 좋은 경험은 이런 지능이 워크플로에 직접 내장된 통합형 경험이 될 것이라고 믿는다\"고 말했다. William Blair 보고서는 이 접근법이 Epic의 에이전트를 오케스트레이션 계층에 올려놓는 만큼 서드파티 앱은 점점 Epic의 AI가 쓰는 도구 역할을 하게 될 수 있다고 짚었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "With federal rules murky,\nstates write health AI policy",
-          "body": "States are writing their own health AI rules on chatbot disclosure, ambient scribes and mental health care.",
-          "mini_headline": "States write health AI rules",
+          "headline": "Epic opens its EHR to\nthird-party AI agents",
+          "body": "Epic will add an MCP server in early 2027 that lets outside AI agents read clinical data from its EHR.",
+          "mini_headline": "Epic opens EHR to AI agents",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-                "cap": "Getty Images"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
               },
               {
                 "t": "p",
-                "x": "Despite calls for greater controls around AI, the federal government continues to struggle with creating regulations for the technology. The limited oversight is forcing states to forge ahead with their own guardrails for AI use in healthcare, from chatbot disclosures to ambient scribes and mental health."
+                "x": "Electronic health record giant Epic is expanding its interoperability strategy to allow outside AI agents to access its clinical data through its EHR system. The company plans to introduce Model Context Protocol (MCP) server capabilities in the first quarter of 2027, initially building on its existing USCDI FHIR APIs."
               },
               {
                 "t": "p",
-                "x": "In August, the FDA released a discussion paper on a risk-based approach to GenAI regulation, and the White House drafted an executive order last December asserting that overly restrictive state AI laws could be preempted. “What we're seeing in AI is that states are moving faster than the federal government is able to move,” said Ali Hartley, chief legal officer at SimplePractice."
+                "x": "The move builds on October's launch of Agent Factory \"Connectors,\" which let Epic's agents—Emmie for patients, Art for clinicians and Penny for revenue cycle—reach outside data sources and act in third-party apps, cutting \"swivel-chair\" work. Developer-created connectors will appear on Epic Showroom starting in March 2027; Epic will charge developers to distribute them."
               },
               {
                 "t": "p",
-                "x": "A California law says if AI is generating communications, healthcare practitioners must disclose that to patients unless a provider has already reviewed it. Illinois prohibits AI tools for therapy and therapeutic decision-making but permits administrative and supplemental use; Nevada’s AB 406 also bans AI posing as a mental health provider but defines administrative work differently."
+                "x": "Initial MCP capabilities will be read-only, but Epic intends to expand them, potentially letting outside agents write information back into Epic, said Derek De Young, who leads Agent Factory development. Epic will authenticate outside agents with OAuth."
               },
               {
                 "t": "p",
-                "x": "New York banned chatbots from speaking to users under 18 as a therapist, and a Washington law requires chatbots to tell users at the start and every three hours that they are not human — hourly for minors."
+                "x": "\"We believe that the best experience is going to be an integrated one, where this intelligence is embedded directly into the workflows,\" De Young said. A William Blair report notes the approach positions Epic's agents as the orchestration layer, so third-party apps could increasingly function as tools used by Epic's AI."
               }
             ]
           }
         },
         "ko": {
-          "headline": "연방 규제 불투명하자\n주가 직접 의료 AI 규칙",
-          "body": "각 주가 챗봇 고지·앰비언트 스크라이브·정신건강 등 의료 AI 규칙을 만든다.",
-          "mini_headline": "주정부가 만드는 의료 AI 규칙",
+          "headline": "Epic, 자사 EHR을\n외부 AI 에이전트에 개방",
+          "body": "Epic이 2027년 초 MCP 서버로 외부 AI 에이전트에 EHR을 연다.",
+          "mini_headline": "Epic, AI 에이전트에 EHR 개방",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-                "cap": "Getty Images"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
               },
               {
                 "t": "p",
-                "x": "AI를 더 강하게 통제하라는 요구에도 연방정부는 아직 이 기술을 규제할 틀을 내놓지 못했다. 감독이 느슨한 사이 각 주는 챗봇 고지부터 앰비언트 스크라이브, 정신건강까지 의료 AI 사용에 자체 가드레일을 먼저 세우고 있다."
+                "x": "대형 전자의무기록(EHR) 업체 Epic이 상호운용성 전략을 넓혀 외부 AI 에이전트가 자사 EHR 시스템으로 임상 데이터에 접근하게 한다. 회사는 2027년 1분기에 Model Context Protocol(MCP) 서버 기능을 도입할 계획이며, 처음에는 기존 USCDI FHIR APIs 위에서 돌아간다."
               },
               {
                 "t": "p",
-                "x": "FDA는 8월 GenAI 규제의 위험 기반 접근법을 다룬 토론 문서를 냈고, 백악관은 지난 12월 지나치게 제한적인 주 AI 법률을 연방 차원에서 무효화할 수 있다는 행정명령 초안을 마련했다. SimplePractice의 최고법무책임자 Ali Hartley는 “AI 분야에서 우리가 보는 것은 주들이 연방정부보다 더 빨리 움직이고 있다는 점”이라고 말했다."
+                "x": "이번 행보는 10월 출시한 Agent Factory 'Connectors'의 연장선이다. Connectors는 환자용 Emmie, 임상의용 Art, 수익주기 관리용 Penny 등 Epic의 에이전트가 외부 데이터 소스에 접근하고 서드파티 앱에서 작업하게 해 '스위블 체어(swivel-chair)' 업무를 줄인다. 개발자가 만든 커넥터는 2027년 3월부터 Epic Showroom에 오르며, Epic은 이를 배포하는 개발자에게 비용을 받는다."
               },
               {
                 "t": "p",
-                "x": "캘리포니아주 법은 AI가 소통 내용을 생성하면 의료진이 환자에게 이를 알리도록 하되, 의료 제공자가 이미 검토한 경우는 예외로 둔다. 일리노이주는 치료와 치료적 의사결정에 AI 도구를 쓰지 못하게 하면서 행정·보조 용도는 허용한다. 네바다주 AB 406도 정신건강 제공자를 사칭하는 AI를 금지하지만 행정 업무는 다르게 정의한다."
+                "x": "초기 MCP 기능은 읽기 전용이다. Agent Factory 개발을 이끄는 Derek De Young은 Epic이 이를 넓힐 계획이며 외부 에이전트가 Epic에 정보를 다시 써넣게 될 수도 있다고 말했다. Epic은 외부 에이전트를 OAuth로 인증한다."
               },
               {
                 "t": "p",
-                "x": "뉴욕주는 챗봇이 18세 미만 사용자에게 치료사처럼 말하지 못하게 했다. 워싱턴주 법에 따르면 챗봇은 대화를 시작할 때와 세 시간마다 자신이 사람이 아니라고 밝혀야 하고, 미성년자에게는 매시간 알려야 한다."
+                "x": "De Young은 \"가장 좋은 경험은 이런 지능이 워크플로에 직접 내장된 통합형 경험이 될 것이라고 믿는다\"고 말했다. William Blair 보고서는 이 접근법이 Epic의 에이전트를 오케스트레이션 계층에 올려놓는 만큼 서드파티 앱은 점점 Epic의 AI가 쓰는 도구 역할을 하게 될 수 있다고 짚었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "連邦ルール不透明の中\n州が医療AI政策を策定",
-          "body": "各州がチャットボット開示やアンビエント記録、メンタルヘルスの医療AI規則を独自に作る。",
-          "mini_headline": "州が医療AIルールを策定",
+          "headline": "Epic、EHRを外部の\nAIエージェントに開放",
+          "body": "Epicは2027年初め、MCPサーバーで外部AIエージェントにEHRデータを開放する。",
+          "mini_headline": "Epic、AIエージェントにEHR開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-                "cap": "Getty Images"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
               },
               {
                 "t": "p",
-                "x": "AIへの規制強化を求める声があるにもかかわらず、連邦政府はこの技術の規制づくりに苦戦し続けている。監督が限られる中、各州はチャットボットの開示からアンビエントスクライブ、メンタルヘルスまで、医療でのAI利用に独自のガードレールを先行して設けている。"
+                "x": "電子カルテ(EHR)大手のEpicは相互運用性戦略を拡大し、外部のAIエージェントが同社のEHRシステムを通じて臨床データにアクセスできるようにする。同社は2027年第1四半期にModel Context Protocol(MCP)サーバー機能を導入する計画で、当初は既存のUSCDI FHIR APIsを土台とする。"
               },
               {
                 "t": "p",
-                "x": "8月にはFDAがGenAI規制のリスクベースのアプローチに関するディスカッションペーパーを公表し、ホワイトハウスは昨年12月、過度に制限的な州のAI法は連邦法により無効化されうるとする大統領令の草案を作成した。SimplePracticeの最高法務責任者Ali Hartley氏は「AIで見えているのは、州が連邦政府よりも速く動いているということだ」と語った。"
+                "x": "この動きは、10月に始まったAgent Factoryの「Connectors」を発展させるものだ。Connectorsにより、患者向けのEmmie、臨床医向けのArt、収益サイクル向けのPennyといったEpicのエージェントが外部データソースにアクセスし、サードパーティーのアプリ上で操作を行えるようになり、「スイベルチェア(swivel-chair)」型の作業が減る。開発者が作成したコネクターは2027年3月からEpic Showroomに掲載され、Epicはその配布について開発者から料金を徴収する。"
               },
               {
                 "t": "p",
-                "x": "カリフォルニア州の法律は、AIが連絡文を生成する場合、提供者がすでに確認していない限り、医療従事者はその旨を患者に開示しなければならないと定める。イリノイ州はセラピーと治療上の意思決定へのAIツール利用を禁じる一方、事務的・補助的な利用は認めている。ネバダ州のAB 406もメンタルヘルスの提供者を装うAIを禁じるが、事務作業の定義は異なる。"
+                "x": "当初のMCP機能は読み取り専用だが、Epicはこれを拡張する意向で、外部エージェントがEpicに情報を書き戻せるようになる可能性もあると、Agent Factoryの開発を率いるDerek De Young氏は述べた。EpicはOAuthで外部エージェントを認証する。"
               },
               {
                 "t": "p",
-                "x": "ニューヨーク州はチャットボットが18歳未満の利用者にセラピストとして話すことを禁じ、ワシントン州の法律はチャットボットに対し、会話の開始時と三時間ごとに人間ではないと利用者に伝えるよう義務づけている。未成年者には毎時伝える必要がある。"
+                "x": "「最良の体験は、このインテリジェンスがワークフローに直接組み込まれた統合型のものになると考えている」とDe Young氏は語った。William Blairのレポートは、この手法がEpicのエージェントをオーケストレーション層に位置づけるもので、サードパーティーのアプリはEpicのAIが使うツールとして機能する場面が増える可能性があると指摘している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "联邦规则不明朗\n各州自定医疗AI政策",
-          "body": "各州正就聊天机器人披露、环境语音记录和心理健康护理自行制定医疗AI规则。",
-          "mini_headline": "各州制定医疗AI规则",
+          "headline": "Epic向第三方AI智能体\n开放其EHR系统",
+          "body": "Epic将于2027年初推出MCP服务器，让外部AI智能体读取其EHR临床数据。",
+          "mini_headline": "Epic向AI智能体开放EHR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-                "cap": "Getty Images"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
               },
               {
                 "t": "p",
-                "x": "尽管加强AI管控的呼声不断，联邦政府在制定相关监管规则方面仍举步维艰。监管有限，迫使各州自行推进医疗领域AI使用的护栏，涵盖聊天机器人披露、环境语音记录和心理健康等方面。"
+                "x": "电子病历巨头 Epic 正在扩展其互操作性战略，允许外部 AI 智能体通过其 EHR 系统访问临床数据。公司计划在 2027 年第一季度推出 Model Context Protocol（MCP）服务器功能，初期基于其现有的 USCDI FHIR APIs 构建。"
               },
               {
                 "t": "p",
-                "x": "8月，FDA发布了一份关于GenAI监管风险分级方法的讨论文件；白宫则在去年12月起草了一项行政令，称过于严苛的州AI法律可能被联邦法律优先取代。SimplePractice首席法务官Ali Hartley表示：“我们在AI领域看到的是，各州行动的速度快于联邦政府。”"
+                "x": "此举延续了 10 月推出的 Agent Factory“Connectors”。Connectors 让 Epic 的智能体——面向患者的 Emmie、面向临床医生的 Art 和面向收入周期的 Penny——能够访问外部数据源并在第三方应用中执行操作，减少“转椅式”（swivel-chair）工作。开发者创建的连接器将从 2027 年 3 月起上架 Epic Showroom，Epic 将向开发者收取分发费用。"
               },
               {
                 "t": "p",
-                "x": "加利福尼亚州一项法律规定，如果由AI生成沟通内容，除非已经过医疗服务提供者审核，医疗从业者必须向患者披露。伊利诺伊州禁止将AI工具用于治疗及治疗性决策，但允许行政和辅助用途；内华达州的AB 406同样禁止AI冒充心理健康服务提供者，但对行政工作的界定有所不同。"
+                "x": "负责 Agent Factory 开发的 Derek De Young 表示，最初的 MCP 功能为只读，但 Epic 打算加以扩展，未来可能允许外部智能体将信息写回 Epic。Epic 将使用 OAuth 对外部智能体进行身份验证。"
               },
               {
                 "t": "p",
-                "x": "纽约州禁止聊天机器人以治疗师身份与18岁以下用户交谈；华盛顿州一项法律要求聊天机器人在对话开始时及每三小时告知用户自己不是人类，对未成年人则须每小时告知。"
+                "x": "De Young 说：“我们相信，最好的体验将是一种集成式体验，让这种智能直接嵌入工作流程。”William Blair 的一份报告指出，这一做法将 Epic 的智能体定位为编排层，第三方应用可能会越来越多地成为 Epic 的 AI 所使用的工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sin reglas federales claras,\ncada estado regula la AI médica",
-          "body": "Los estados redactan sus propias normas de AI en salud sobre aviso de chatbots, escribas ambientales y salud mental.",
-          "mini_headline": "Los estados regulan la AI médica",
+          "headline": "Epic abre su EHR a agentes\nde IA de terceros",
+          "body": "Epic añadirá a comienzos de 2027 un servidor MCP para que agentes de IA externos lean datos clínicos de su EHR.",
+          "mini_headline": "Epic abre su EHR a agentes de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-                "cap": "Getty Images"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
               },
               {
                 "t": "p",
-                "x": "Pese a los llamados a un mayor control de la AI, el gobierno federal sigue teniendo dificultades para regular esta tecnología. La supervisión limitada obliga a los estados a avanzar con sus propias salvaguardas para el uso de AI en la atención sanitaria, desde los avisos de chatbots hasta los escribas ambientales y la salud mental."
+                "x": "Epic, gigante de los historiales clínicos electrónicos, amplía su estrategia de interoperabilidad para que agentes de IA externos accedan a sus datos clínicos a través de su sistema EHR. La compañía prevé introducir capacidades de servidor Model Context Protocol (MCP) en el primer trimestre de 2027, inicialmente sobre sus APIs USCDI FHIR existentes."
               },
               {
                 "t": "p",
-                "x": "En agosto, la FDA publicó un documento de discusión sobre un enfoque basado en el riesgo para regular la GenAI, y la Casa Blanca redactó en diciembre pasado una orden ejecutiva que sostiene que las leyes estatales de AI excesivamente restrictivas podrían quedar desplazadas. “Lo que vemos en AI es que los estados se mueven más rápido de lo que puede moverse el gobierno federal”, dijo Ali Hartley, quien dirige el área jurídica de SimplePractice."
+                "x": "La medida amplía el lanzamiento en octubre de los \"Connectors\" de Agent Factory, que permiten a los agentes de Epic —Emmie para pacientes, Art para clínicos y Penny para el ciclo de ingresos— acceder a fuentes de datos externas y actuar en aplicaciones de terceros, lo que reduce el trabajo de \"silla giratoria\" (swivel-chair). Los conectores creados por desarrolladores aparecerán en Epic Showroom a partir de marzo de 2027; Epic cobrará a los desarrolladores por distribuirlos."
               },
               {
                 "t": "p",
-                "x": "Una ley de California establece que, si la AI genera comunicaciones, los profesionales sanitarios deben informarlo a los pacientes, salvo que un proveedor ya las haya revisado. Illinois prohíbe las herramientas de AI para terapia y toma de decisiones terapéuticas, pero permite su uso administrativo y complementario; la AB 406 de Nevada también prohíbe que la AI se haga pasar por un proveedor de salud mental, pero define el trabajo administrativo de otra manera."
+                "x": "Las capacidades iniciales de MCP serán de solo lectura, pero Epic tiene intención de ampliarlas, lo que podría permitir que agentes externos escriban información de vuelta en Epic, dijo Derek De Young, responsable del desarrollo de Agent Factory. Epic autenticará a los agentes externos con OAuth."
               },
               {
                 "t": "p",
-                "x": "Nueva York prohibió que los chatbots hablen como terapeutas con usuarios menores de 18 años, y una ley de Washington exige que los chatbots indiquen a los usuarios, al inicio y cada tres horas, que no son humanos; en el caso de menores, cada hora."
+                "x": "\"Creemos que la mejor experiencia será una integrada, en la que esta inteligencia esté incorporada directamente en los flujos de trabajo\", dijo De Young. Un informe de William Blair señala que el enfoque sitúa a los agentes de Epic como la capa de orquestación, de modo que las aplicaciones de terceros podrían funcionar cada vez más como herramientas utilizadas por la IA de Epic."
               }
             ]
           }
@@ -471,125 +465,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "연방 규제 불투명하자\n주가 직접 의료 AI 규칙",
-          "body": "각 주가 챗봇 고지·앰비언트 스크라이브·정신건강 등 의료 AI 규칙을 만든다.",
-          "mini_headline": "주정부가 만드는 의료 AI 규칙",
+          "headline": "Epic, 자사 EHR을\n외부 AI 에이전트에 개방",
+          "body": "Epic이 2027년 초 MCP 서버로 외부 AI 에이전트에 EHR을 연다.",
+          "mini_headline": "Epic, AI 에이전트에 EHR 개방",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-                "cap": "Getty Images"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
               },
               {
                 "t": "p",
-                "x": "AI 통제를 강화하라는 요구에도 연방정부는 여전히 이 기술에 대한 규제를 마련하지 못하고 있다. 감독이 제한적인 상황에서 각 주는 챗봇 고지부터 앰비언트 스크라이브, 정신건강에 이르기까지 의료 분야 AI 사용에 대한 자체 가드레일을 앞서 마련하고 있다."
+                "x": "대형 전자의무기록(EHR) 업체 Epic이 상호운용성 전략을 넓혀 외부 AI 에이전트가 자사 EHR 시스템을 통해 임상 데이터에 접근할 수 있게 한다. 회사는 2027년 1분기에 Model Context Protocol(MCP) 서버 기능을 도입할 계획이며, 처음에는 기존 USCDI FHIR APIs를 기반으로 한다."
               },
               {
                 "t": "p",
-                "x": "8월 FDA는 GenAI 규제에 대한 위험 기반 접근법을 다룬 토론 문서를 발표했고, 백악관은 지난 12월 지나치게 제한적인 주 AI 법률은 연방 차원에서 무효화될 수 있다는 내용의 행정명령 초안을 마련했다. SimplePractice의 최고법무책임자 Ali Hartley는 “AI 분야에서 우리가 보는 것은 주들이 연방정부보다 더 빨리 움직이고 있다는 점”이라고 말했다."
+                "x": "이번 행보는 10월 출시한 Agent Factory 'Connectors'의 연장선이다. Connectors는 환자용 Emmie, 임상의용 Art, 수익주기 관리용 Penny 등 Epic의 에이전트가 외부 데이터 소스에 접근하고 서드파티 앱에서 작업을 수행하게 해 '스위블 체어(swivel-chair)' 업무를 줄인다. 개발자가 만든 커넥터는 2027년 3월부터 Epic Showroom에 오르며, Epic은 이를 배포하는 개발자에게 비용을 받는다."
               },
               {
                 "t": "p",
-                "x": "캘리포니아주 법은 AI가 소통 내용을 생성하는 경우 의료진이 이를 환자에게 알려야 하며, 의료 제공자가 이미 검토한 경우는 예외로 한다. 일리노이주는 치료와 치료적 의사결정에 AI 도구를 쓰는 것을 금지하지만 행정·보조적 사용은 허용한다. 네바다주의 AB 406도 정신건강 제공자를 사칭하는 AI를 금지하지만 행정 업무를 다르게 정의한다."
+                "x": "초기 MCP 기능은 읽기 전용이지만 Epic은 이를 확대할 계획이며, 외부 에이전트가 Epic에 정보를 다시 써넣을 수 있게 될 수도 있다고 Agent Factory 개발을 이끄는 Derek De Young이 말했다. Epic은 외부 에이전트를 OAuth로 인증한다."
               },
               {
                 "t": "p",
-                "x": "뉴욕주는 챗봇이 18세 미만 사용자에게 치료사로서 말하는 것을 금지했고, 워싱턴주 법은 챗봇이 대화 시작 시와 세 시간마다 자신이 사람이 아니라고 사용자에게 알리도록 한다. 미성년자에게는 매시간 알려야 한다."
+                "x": "De Young은 \"가장 좋은 경험은 이런 지능이 워크플로에 직접 내장된 통합형 경험이 될 것이라고 믿는다\"고 말했다. William Blair 보고서는 이 접근법이 Epic의 에이전트를 오케스트레이션 계층에 두는 것이어서, 서드파티 앱이 점점 Epic의 AI가 쓰는 도구로 기능할 수 있다고 짚었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "連邦ルール不透明の中\n州が医療AI政策を策定",
-          "body": "各州がチャットボット開示やアンビエント記録、メンタルヘルスの医療AI規則を独自に作る。",
-          "mini_headline": "州が医療AIルールを策定",
+          "headline": "Epic、EHRを外部の\nAIエージェントに開放",
+          "body": "Epicは2027年初め、MCPサーバーで外部AIエージェントにEHRデータを開放する。",
+          "mini_headline": "Epic、AIエージェントにEHR開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-                "cap": "Getty Images"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
               },
               {
                 "t": "p",
-                "x": "AIへの規制強化を求める声があるにもかかわらず、連邦政府はこの技術の規制づくりに苦戦し続けている。監督が限られる中、各州はチャットボットの開示からアンビエントスクライブ、メンタルヘルスまで、医療でのAI利用に独自のガードレールを先行して設けている。"
+                "x": "電子カルテ(EHR)大手のEpicは相互運用性戦略を拡大し、外部のAIエージェントが同社のEHRシステムを通じて臨床データにアクセスできるようにする。同社は2027年第1四半期にModel Context Protocol(MCP)サーバー機能を導入する計画で、当初は既存のUSCDI FHIR APIsを土台とする。"
               },
               {
                 "t": "p",
-                "x": "8月にはFDAがGenAI規制のリスクベースのアプローチに関するディスカッションペーパーを公表し、ホワイトハウスは昨年12月、過度に制限的な州のAI法は連邦法により無効化されうるとする大統領令の草案を作成した。SimplePracticeの最高法務責任者Ali Hartley氏は「AIで見えているのは、州が連邦政府よりも速く動いているということだ」と語った。"
+                "x": "この動きは、10月に始まったAgent Factoryの「Connectors」を発展させるものだ。Connectorsにより、患者向けのEmmie、臨床医向けのArt、収益サイクル向けのPennyといったEpicのエージェントが外部データソースにアクセスし、サードパーティーのアプリ上で操作を行えるようになり、「スイベルチェア(swivel-chair)」型の作業が減る。開発者が作成したコネクターは2027年3月からEpic Showroomに掲載され、Epicはその配布について開発者から料金を徴収する。"
               },
               {
                 "t": "p",
-                "x": "カリフォルニア州の法律は、AIが連絡文を生成する場合、提供者がすでに確認していない限り、医療従事者はその旨を患者に開示しなければならないと定める。イリノイ州はセラピーと治療上の意思決定へのAIツール利用を禁じる一方、事務的・補助的な利用は認めている。ネバダ州のAB 406もメンタルヘルスの提供者を装うAIを禁じるが、事務作業の定義は異なる。"
+                "x": "当初のMCP機能は読み取り専用だが、Epicはこれを拡張する意向で、外部エージェントがEpicに情報を書き戻せるようになる可能性もあると、Agent Factoryの開発を率いるDerek De Young氏は述べた。EpicはOAuthで外部エージェントを認証する。"
               },
               {
                 "t": "p",
-                "x": "ニューヨーク州はチャットボットが18歳未満の利用者にセラピストとして話すことを禁じ、ワシントン州の法律はチャットボットに対し、会話の開始時と三時間ごとに人間ではないと利用者に伝えるよう義務づけている。未成年者には毎時伝える必要がある。"
+                "x": "「最良の体験は、このインテリジェンスがワークフローに直接組み込まれた統合型のものになると考えている」とDe Young氏は語った。William Blairのレポートは、この手法がEpicのエージェントをオーケストレーション層に位置づけるもので、サードパーティーのアプリはEpicのAIが使うツールとして機能する場面が増える可能性があると指摘している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "联邦规则不明朗\n各州自定医疗AI政策",
-          "body": "各州正就聊天机器人披露、环境语音记录和心理健康护理自行制定医疗AI规则。",
-          "mini_headline": "各州制定医疗AI规则",
+          "headline": "Epic向第三方AI智能体\n开放其EHR系统",
+          "body": "Epic将于2027年初推出MCP服务器，让外部AI智能体读取其EHR临床数据。",
+          "mini_headline": "Epic向AI智能体开放EHR",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-                "cap": "Getty Images"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
               },
               {
                 "t": "p",
-                "x": "尽管加强AI管控的呼声不断，联邦政府在制定相关监管规则方面仍举步维艰。监管有限，迫使各州自行推进医疗领域AI使用的护栏，涵盖聊天机器人披露、环境语音记录和心理健康等方面。"
+                "x": "电子病历巨头 Epic 正在扩展其互操作性战略，允许外部 AI 智能体通过其 EHR 系统访问临床数据。公司计划在 2027 年第一季度推出 Model Context Protocol（MCP）服务器功能，初期基于其现有的 USCDI FHIR APIs 构建。"
               },
               {
                 "t": "p",
-                "x": "8月，FDA发布了一份关于GenAI监管风险分级方法的讨论文件；白宫则在去年12月起草了一项行政令，称过于严苛的州AI法律可能被联邦法律优先取代。SimplePractice首席法务官Ali Hartley表示：“我们在AI领域看到的是，各州行动的速度快于联邦政府。”"
+                "x": "此举延续了 10 月推出的 Agent Factory“Connectors”。Connectors 让 Epic 的智能体——面向患者的 Emmie、面向临床医生的 Art 和面向收入周期的 Penny——能够访问外部数据源并在第三方应用中执行操作，减少“转椅式”（swivel-chair）工作。开发者创建的连接器将从 2027 年 3 月起上架 Epic Showroom，Epic 将向开发者收取分发费用。"
               },
               {
                 "t": "p",
-                "x": "加利福尼亚州一项法律规定，如果由AI生成沟通内容，除非已经过医疗服务提供者审核，医疗从业者必须向患者披露。伊利诺伊州禁止将AI工具用于治疗及治疗性决策，但允许行政和辅助用途；内华达州的AB 406同样禁止AI冒充心理健康服务提供者，但对行政工作的界定有所不同。"
+                "x": "负责 Agent Factory 开发的 Derek De Young 表示，最初的 MCP 功能为只读，但 Epic 打算加以扩展，未来可能允许外部智能体将信息写回 Epic。Epic 将使用 OAuth 对外部智能体进行身份验证。"
               },
               {
                 "t": "p",
-                "x": "纽约州禁止聊天机器人以治疗师身份与18岁以下用户交谈；华盛顿州一项法律要求聊天机器人在对话开始时及每三小时告知用户自己不是人类，对未成年人则须每小时告知。"
+                "x": "De Young 说：“我们相信，最好的体验将是一种集成式体验，让这种智能直接嵌入工作流程。”William Blair 的一份报告指出，这一做法将 Epic 的智能体定位为编排层，第三方应用可能会越来越多地成为 Epic 的 AI 所使用的工具。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sin reglas federales claras,\ncada estado regula la AI médica",
-          "body": "Los estados redactan sus propias normas de AI en salud sobre aviso de chatbots, escribas ambientales y salud mental.",
-          "mini_headline": "Los estados regulan la AI médica",
+          "headline": "Epic abre su EHR a agentes\nde IA de terceros",
+          "body": "Epic añadirá a comienzos de 2027 un servidor MCP para que agentes de IA externos lean datos clínicos de su EHR.",
+          "mini_headline": "Epic abre su EHR a agentes de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://imgproxy.divecdn.com/UnzN7Q0yFftdnT_LCfhN69ifT-LDXfXaS57AtdtgXhk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyMDM5MjIwLmpwZw==.webp",
-                "cap": "Getty Images"
+                "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
               },
               {
                 "t": "p",
-                "x": "Pese a los llamados a un mayor control de la AI, el gobierno federal sigue teniendo dificultades para regular esta tecnología. La supervisión limitada obliga a los estados a avanzar con sus propias salvaguardas para el uso de AI en la atención sanitaria, desde los avisos de chatbots hasta los escribas ambientales y la salud mental."
+                "x": "Epic, gigante de los historiales clínicos electrónicos, amplía su estrategia de interoperabilidad para que agentes de IA externos accedan a sus datos clínicos a través de su sistema EHR. La compañía prevé introducir capacidades de servidor Model Context Protocol (MCP) en el primer trimestre de 2027, inicialmente sobre sus APIs USCDI FHIR existentes."
               },
               {
                 "t": "p",
-                "x": "En agosto, la FDA publicó un documento de discusión sobre un enfoque basado en el riesgo para regular la GenAI, y la Casa Blanca redactó en diciembre pasado una orden ejecutiva que sostiene que las leyes estatales de AI excesivamente restrictivas podrían quedar desplazadas. “Lo que vemos en AI es que los estados se mueven más rápido de lo que puede moverse el gobierno federal”, dijo Ali Hartley, quien dirige el área jurídica de SimplePractice."
+                "x": "La medida amplía el lanzamiento en octubre de los \"Connectors\" de Agent Factory, que permiten a los agentes de Epic —Emmie para pacientes, Art para clínicos y Penny para el ciclo de ingresos— acceder a fuentes de datos externas y actuar en aplicaciones de terceros, lo que reduce el trabajo de \"silla giratoria\" (swivel-chair). Los conectores creados por desarrolladores aparecerán en Epic Showroom a partir de marzo de 2027; Epic cobrará a los desarrolladores por distribuirlos."
               },
               {
                 "t": "p",
-                "x": "Una ley de California establece que, si la AI genera comunicaciones, los profesionales sanitarios deben informarlo a los pacientes, salvo que un proveedor ya las haya revisado. Illinois prohíbe las herramientas de AI para terapia y toma de decisiones terapéuticas, pero permite su uso administrativo y complementario; la AB 406 de Nevada también prohíbe que la AI se haga pasar por un proveedor de salud mental, pero define el trabajo administrativo de otra manera."
+                "x": "Las capacidades iniciales de MCP serán de solo lectura, pero Epic tiene intención de ampliarlas, lo que podría permitir que agentes externos escriban información de vuelta en Epic, dijo Derek De Young, responsable del desarrollo de Agent Factory. Epic autenticará a los agentes externos con OAuth."
               },
               {
                 "t": "p",
-                "x": "Nueva York prohibió que los chatbots hablen como terapeutas con usuarios menores de 18 años, y una ley de Washington exige que los chatbots indiquen a los usuarios, al inicio y cada tres horas, que no son humanos; en el caso de menores, cada hora."
+                "x": "\"Creemos que la mejor experiencia será una integrada, en la que esta inteligencia esté incorporada directamente en los flujos de trabajo\", dijo De Young. Un informe de William Blair señala que el enfoque sitúa a los agentes de Epic como la capa de orquestación, de modo que las aplicaciones de terceros podrían funcionar cada vez más como herramientas utilizadas por la IA de Epic."
               }
             ]
           }
@@ -597,15 +587,15 @@
       }
     },
     {
-      "id": "talkspace-tee-enterprise",
-      "source_lang": "en",
+      "id": "mfds-ai-drugdev-guideline",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Talkspace의 AI\n가이드 Tee 기업 공급",
-      "body": "Talkspace가 AI 정신건강 가이드 Tee를 기업·EAPs·의료기관에 연다.",
-      "mini_headline": "Talkspace Tee, 기업용 출시",
+      "headline": "식약처, AI 의약품 개발\n가이드라인 마련",
+      "body": "식약처는 AI 산출물을 규제 근거로 쓰기 위한 모델 신뢰성 평가 절차를 담았다.",
+      "mini_headline": "식약처 AI 의약품 개발 지침",
       "tool": "Medicine",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/talkspace-launches-tee-for-enterprise-the-clinician-supervised-ai-mental-health-guide-for-organizations-302958278.html",
+      "source": "메디칼타임즈",
+      "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -613,255 +603,305 @@
         "blocks": [
           {
             "t": "p",
-            "x": "Universal Health Services 자회사 Talkspace가 AI 정신건강 가이드 Tee for Enterprise를 내놨다. 고용주, EAPs(근로자 지원 프로그램), 정부 기관, 의원급 진료기관, 특정 임상 집단을 겨냥한 버전이다."
+            "x": "국내 제약바이오기업들의 인공지능(AI)을 활용한 의약품 개발이 확대되는 가운데 식품의약품안전처가 '인공지능(AI)을 활용한 의약품 개발 시 고려사항' 가이드라인 제정안을 마련하고 의견 수렴에 나섰다. 업계의 검토의견은 오는 10일까지 접수한다."
+          },
+          {
+            "t": "img",
+            "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+            "cap": "식품의약품안전처가 AI를 활용한 의약품 개발의 규제 불확실성을 해소하기 위해 가이드라인 마련에 나섰다. (AI 생성 이미지)"
           },
           {
             "t": "p",
-            "x": "Tee는 2026년 6월 18세 이상 성인 전용 AI 정신건강 가이드로 나왔고, 이후 50,000명 이상이 가입했다. 위험을 실시간으로 감지하며, 감독 임상의가 개입해 위험도를 분류할 수 있다. 면허를 가진 전문가의 치료를 대신하지 않고 그쪽으로 이어 주도록 설계했다."
+            "x": "2024년 안내서를 보완해 AI 산출물을 규제적 근거로 활용할 경우 필요한 모델의 신뢰성 평가와 생애주기 관리 방안을 제시했다. 신뢰성 평가 절차는 ▲관심 질문 정의 ▲사용맥락 정의 ▲모델 위험도 평가 ▲신뢰성 확보 계획 수립 ▲평가계획 실행 ▲결과 및 계획 일탈 문서화 ▲모델 적정성 판단 등 7단계로 구분했다. 모델 위험도는 낮음, 중간, 높음으로 평가하도록 했다."
           },
           {
             "t": "p",
-            "x": "기업용 버전에는 독립 기관의 SOC 2 Type 1 검증(Type 2는 2027년 예정), Talkspace 심리치료·정신의학 서비스와 연동되는 싱글 사인온, 비식별화된 집계 이용 보고서, 면허 있는 위기 대응 임상의와 24/7 실시간으로 연결되는 기능이 더해졌다."
+            "x": "후기 확증 임상시험에서는 전처리 과정과 AI 모델을 데이터베이스 잠금 및 눈가림 해제 전에 고정하고 통계분석계획에 문서화할 것을 권고했으며, 시험 도중 점진적 학습은 적용하지 않는 것이 바람직하다는 입장이다."
           },
           {
             "t": "p",
-            "x": "Talkspace의 최고의료책임자 Dr. Nikole Benders-Hadi는 “AI는 정신건강 지원에 대한 접근성을 넓힐 수 있지만, 누군가의 안전이 걸린 상황에서 임상적 판단을 대신할 수는 없다”고 말했다. Tee+ for Military와 Tee+ for Oncology는 각각 군인과 그 가족, 암 환자와 보호자에 맞춘 훈련을 더했다."
+            "x": "외부 AI 모델을 활용하더라도 적합성을 확인하고 산출물 활용 과정을 관리할 책임은 개발사와 신청자에게 있다. 단순 업무 효율화 목적의 AI 활용은 적용 범위에서 제외했다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Talkspace offers AI guide Tee\nto employers and care providers",
-          "body": "Talkspace is extending Tee, its clinician-supervised AI mental health guide, to employers, EAPs and care providers.",
-          "mini_headline": "Talkspace Tee goes enterprise",
+        "ko": {
+          "headline": "식약처, AI 의약품 개발\n가이드라인 마련",
+          "body": "식약처는 AI 산출물을 규제 근거로 쓰기 위한 모델 신뢰성 평가 절차를 담았다.",
+          "mini_headline": "식약처 AI 의약품 개발 지침",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Talkspace, a subsidiary of Universal Health Services, announced Tee for Enterprise, its AI mental health guide, now built for employers, EAPs, government agencies, physician practices, and specific clinical populations."
+                "x": "국내 제약바이오기업들의 인공지능(AI)을 활용한 의약품 개발이 확대되는 가운데 식품의약품안전처가 '인공지능(AI)을 활용한 의약품 개발 시 고려사항' 가이드라인 제정안을 마련하고 의견 수렴에 나섰다. 업계의 검토의견은 오는 10일까지 접수한다."
+              },
+              {
+                "t": "img",
+                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+                "cap": "식품의약품안전처가 AI를 활용한 의약품 개발의 규제 불확실성을 해소하기 위해 가이드라인 마련에 나섰다. (AI 생성 이미지)"
               },
               {
                 "t": "p",
-                "x": "Tee launched in June 2026 as a purpose-built AI mental health guide for adults 18+. More than 50,000 people have signed up since launch. It uses real-time risk detection, and its supervising clinicians can step in to triage risk; it is designed to guide people toward licensed care, not to replace it."
+                "x": "2024년 안내서를 보완해 AI 산출물을 규제적 근거로 활용할 경우 필요한 모델의 신뢰성 평가와 생애주기 관리 방안을 제시했다. 신뢰성 평가 절차는 ▲관심 질문 정의 ▲사용맥락 정의 ▲모델 위험도 평가 ▲신뢰성 확보 계획 수립 ▲평가계획 실행 ▲결과 및 계획 일탈 문서화 ▲모델 적정성 판단 등 7단계로 구분했다. 모델 위험도는 낮음, 중간, 높음으로 평가하도록 했다."
               },
               {
                 "t": "p",
-                "x": "The enterprise version adds an independent SOC 2 Type 1 examination (Type 2 planned for 2027), single sign-on with Talkspace therapy and psychiatry, de-identified aggregate usage reporting, and 24/7 access to a live, licensed crisis clinician."
+                "x": "후기 확증 임상시험에서는 전처리 과정과 AI 모델을 데이터베이스 잠금 및 눈가림 해제 전에 고정하고 통계분석계획에 문서화할 것을 권고했으며, 시험 도중 점진적 학습은 적용하지 않는 것이 바람직하다는 입장이다."
               },
               {
                 "t": "p",
-                "x": "“AI can expand access to mental health support, but it can't replace clinical judgment when someone's safety is at stake,” said Dr. Nikole Benders-Hadi, Chief Medical Officer of Talkspace. Tee+ for Military and Tee+ for Oncology add targeted training for service members and families, and for people living with cancer and their caregivers."
+                "x": "외부 AI 모델을 활용하더라도 적합성을 확인하고 산출물 활용 과정을 관리할 책임은 개발사와 신청자에게 있다. 단순 업무 효율화 목적의 AI 활용은 적용 범위에서 제외했다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Talkspace의 AI\n가이드 Tee 기업 공급",
-          "body": "Talkspace가 AI 정신건강 가이드 Tee를 기업·EAPs·의료기관에 연다.",
-          "mini_headline": "Talkspace Tee, 기업용 출시",
+        "en": {
+          "headline": "Korea's MFDS drafts guideline\non AI in drug development",
+          "body": "The MFDS guideline sets out model credibility assessment steps for using AI outputs as regulatory evidence.",
+          "mini_headline": "MFDS guideline on AI drug development",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Universal Health Services 자회사 Talkspace가 AI 정신건강 가이드 Tee for Enterprise를 내놨다. 고용주, EAPs(근로자 지원 프로그램), 정부 기관, 의원급 진료기관, 특정 임상 집단을 겨냥한 버전이다."
+                "x": "As domestic pharmaceutical and biotech companies increasingly use artificial intelligence (AI) in drug development, the Ministry of Food and Drug Safety (MFDS) has drafted a guideline, 'Considerations for Drug Development Using Artificial Intelligence (AI),' and opened it for comment. Industry review comments will be accepted until the 10th."
+              },
+              {
+                "t": "img",
+                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+                "cap": "The Ministry of Food and Drug Safety has begun preparing a guideline to resolve regulatory uncertainty in drug development using AI. (AI-generated image)"
               },
               {
                 "t": "p",
-                "x": "Tee는 2026년 6월 18세 이상 성인 전용 AI 정신건강 가이드로 나왔고, 이후 50,000명 이상이 가입했다. 위험을 실시간으로 감지하며, 감독 임상의가 개입해 위험도를 분류할 수 있다. 면허를 가진 전문가의 치료를 대신하지 않고 그쪽으로 이어 주도록 설계했다."
+                "x": "Supplementing a 2024 guidance document, it sets out the model credibility assessment and lifecycle management needed when AI outputs are used as regulatory evidence. The credibility assessment process is divided into 7 steps: defining the question of interest; defining the context of use; assessing model risk; drawing up a credibility plan; executing the assessment plan; documenting results and deviations from the plan; and judging model adequacy. Model risk is to be rated low, medium or high."
               },
               {
                 "t": "p",
-                "x": "기업용 버전에는 독립 기관의 SOC 2 Type 1 검증(Type 2는 2027년 예정), Talkspace 심리치료·정신의학 서비스와 연동되는 싱글 사인온, 비식별화된 집계 이용 보고서, 면허 있는 위기 대응 임상의와 24/7 실시간으로 연결되는 기능이 더해졌다."
+                "x": "For late-stage confirmatory clinical trials, it recommends fixing the preprocessing steps and the AI model before database lock and unblinding and documenting them in the statistical analysis plan, and its position is that incremental learning should preferably not be applied during the trial."
               },
               {
                 "t": "p",
-                "x": "Talkspace의 최고의료책임자 Dr. Nikole Benders-Hadi는 “AI는 정신건강 지원에 대한 접근성을 넓힐 수 있지만, 누군가의 안전이 걸린 상황에서 임상적 판단을 대신할 수는 없다”고 말했다. Tee+ for Military와 Tee+ for Oncology는 각각 군인과 그 가족, 암 환자와 보호자에 맞춘 훈련을 더했다."
+                "x": "Even when an external AI model is used, developers and applicants remain responsible for confirming its suitability and managing how its outputs are used. AI used simply to improve work efficiency is excluded from the scope."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIガイドTee、\nTalkspaceが企業へ",
-          "body": "TalkspaceがAIメンタルヘルスガイドTeeを雇用主、EAPs、医療機関へ広げる。",
-          "mini_headline": "Talkspace Tee、企業向けに",
+          "headline": "食薬処がAI医薬品開発の\nガイドライン案を策定",
+          "body": "食薬処は、AIの出力を規制上の根拠に使うためのモデル信頼性評価手順を盛り込んだ。",
+          "mini_headline": "食薬処のAI医薬品開発指針",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Universal Health Services傘下のTalkspaceは、AIメンタルヘルスガイドのTee for Enterpriseを発表した。雇用主、EAPs（従業員支援プログラム）、政府機関、診療所、特定の臨床集団向けに設計したものだ。"
+                "x": "国内の製薬・バイオ企業による人工知能(AI)を活用した医薬品開発が広がるなか、食品医薬品安全処(食薬処)は「人工知能(AI)を活用した医薬品開発時の考慮事項」ガイドラインの制定案をまとめ、意見募集を始めた。業界からの検討意見は10日まで受け付ける。"
+              },
+              {
+                "t": "img",
+                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+                "cap": "食品医薬品安全処は、AIを活用した医薬品開発における規制の不確実性を解消するため、ガイドラインの策定に乗り出した。(AI生成画像)"
               },
               {
                 "t": "p",
-                "x": "Teeは2026年6月、18歳以上の成人向けに専用設計されたAIメンタルヘルスガイドとして始まった。開始以来、50,000人以上が登録している。リアルタイムのリスク検知を使い、監督する臨床医が介入してリスクをトリアージできる。資格を持つ専門家によるケアを置き換えるのではなく、そこへ導くよう設計されている。"
+                "x": "2024年の案内書を補完し、AIの出力を規制上の根拠として活用する場合に必要なモデルの信頼性評価とライフサイクル管理の方策を示した。信頼性評価の手順は、▲関心のある問いの定義 ▲使用コンテキストの定義 ▲モデルリスクの評価 ▲信頼性確保計画の策定 ▲評価計画の実行 ▲結果と計画からの逸脱の文書化 ▲モデル適正性の判断の7段階に分けた。モデルリスクは低・中・高で評価するとした。"
               },
               {
                 "t": "p",
-                "x": "企業版では、独立したSOC 2 Type 1審査（Type 2は2027年予定）、Talkspaceのセラピーおよび精神科とのシングルサインオン、匿名化した集計利用レポート、資格を持つ危機対応臨床医への24/7のライブアクセスが加わる。"
+                "x": "後期の検証的臨床試験では、前処理の過程とAIモデルをデータベースロックおよび盲検解除の前に固定し、統計解析計画に文書化するよう勧告した。試験中の漸進的学習は適用しないことが望ましいとの立場だ。"
               },
               {
                 "t": "p",
-                "x": "Talkspaceの最高医療責任者であるDr. Nikole Benders-Hadi氏は「AIはメンタルヘルス支援へのアクセスを広げられるが、誰かの安全がかかっているとき、臨床判断を置き換えることはできない」と述べた。Tee+ for MilitaryとTee+ for Oncologyは、軍人とその家族、がんとともに生きる人とその介護者に向けた訓練を加えている。"
+                "x": "外部のAIモデルを活用する場合でも、適合性を確認し出力の活用過程を管理する責任は開発企業と申請者にある。単なる業務効率化を目的としたAI活用は適用範囲から除外した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Talkspace向雇主\n和医疗机构推AI向导Tee",
-          "body": "Talkspace将临床医生监督的AI心理健康向导Tee扩展至雇主、EAPs和医疗机构。",
-          "mini_headline": "Talkspace Tee进军企业市场",
+          "headline": "韩国食药处制定\nAI药物研发指南草案",
+          "body": "食药处在指南中纳入了将AI产出用作监管依据所需的模型可信度评估程序。",
+          "mini_headline": "食药处AI药物研发指南",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Universal Health Services旗下的Talkspace宣布推出AI心理健康向导Tee for Enterprise，面向雇主、EAPs（员工援助计划）、政府机构、医生诊所及特定临床人群打造。"
+                "x": "随着韩国国内制药和生物企业越来越多地利用人工智能（AI）开发药物，食品医药品安全处（食药处）拟定了《利用人工智能（AI）开发药物时的考虑事项》指南草案，并开始征求意见。业界审查意见受理截至10日。"
+              },
+              {
+                "t": "img",
+                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+                "cap": "食品医药品安全处着手制定指南，以消除利用AI开发药物时的监管不确定性。（AI生成图片）"
               },
               {
                 "t": "p",
-                "x": "Tee于2026年6月推出，是专为18岁及以上成年人打造的AI心理健康向导。上线以来已有超过50,000人注册。它采用实时风险检测，负责监督的临床医生可介入进行风险分诊；其设计目的是引导用户获得持证专业人员的照护，而非取而代之。"
+                "x": "指南补充了2024年的指导文件，提出了将AI产出用作监管依据时所需的模型可信度评估与生命周期管理方案。可信度评估程序分为7个步骤：▲定义关注问题 ▲定义使用情境 ▲评估模型风险 ▲制定可信度保障计划 ▲执行评估计划 ▲记录结果及与计划的偏离 ▲判断模型适当性。模型风险按低、中、高进行评估。"
               },
               {
                 "t": "p",
-                "x": "企业版新增了独立的SOC 2 Type 1审查（Type 2计划于2027年进行）、与Talkspace心理治疗和精神科服务的单点登录、去标识化的汇总使用报告，以及24/7随时联系持证危机干预临床医生的通道。"
+                "x": "在后期确证性临床试验中，指南建议在数据库锁定和揭盲之前固定预处理流程和AI模型，并记录在统计分析计划中；同时认为试验期间最好不要采用增量学习。"
               },
               {
                 "t": "p",
-                "x": "Talkspace首席医疗官Dr. Nikole Benders-Hadi表示：“AI可以扩大心理健康支持的可及性，但当某人的安全受到威胁时，它无法取代临床判断。”Tee+ for Military和Tee+ for Oncology分别为军人及其家属、癌症患者及其照护者增加了针对性训练。"
+                "x": "即使使用外部AI模型，确认其适用性并管理产出使用过程的责任也在于开发企业和申请人。仅以提升工作效率为目的的AI使用不在适用范围内。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Talkspace lleva su guía AI Tee\na empleadores y proveedores",
-          "body": "Talkspace extiende Tee, su guía de salud mental con AI supervisada por clínicos, a empleadores, EAPs y proveedores.",
-          "mini_headline": "Talkspace Tee llega a empresas",
+          "headline": "La MFDS prepara una guía sobre\nIA en el desarrollo de fármacos",
+          "body": "La guía de la MFDS fija cómo evaluar la credibilidad de modelos para usar resultados de IA como base regulatoria.",
+          "mini_headline": "Guía de la MFDS sobre IA en fármacos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Talkspace, filial de Universal Health Services, anunció Tee for Enterprise, su guía de salud mental con AI, ahora diseñada para empleadores, EAPs, agencias gubernamentales, consultorios médicos y poblaciones clínicas específicas."
+                "x": "Mientras las farmacéuticas y biotecnológicas surcoreanas amplían el uso de la inteligencia artificial (IA) en el desarrollo de medicamentos, el Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) ha elaborado un borrador de guía titulado 'Consideraciones para el desarrollo de medicamentos con inteligencia artificial (IA)' y lo ha sometido a consulta. Las observaciones del sector se recibirán hasta el día 10."
+              },
+              {
+                "t": "img",
+                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+                "cap": "El Ministerio de Seguridad de Alimentos y Medicamentos prepara una guía para despejar la incertidumbre regulatoria en el desarrollo de medicamentos con IA. (Imagen generada por IA)"
               },
               {
                 "t": "p",
-                "x": "Tee se lanzó en junio de 2026 como una guía de salud mental con AI creada específicamente para adultos de 18+. Más de 50,000 personas se han registrado desde el lanzamiento. Utiliza detección de riesgos en tiempo real y sus clínicos supervisores pueden intervenir para hacer el triaje del riesgo; está diseñada para orientar a las personas hacia atención profesional con licencia, no para reemplazarla."
+                "x": "Complementa la guía de 2024 y expone la evaluación de credibilidad del modelo y la gestión de su ciclo de vida necesarias cuando los resultados de la IA se usan como base regulatoria. El procedimiento de evaluación de credibilidad se divide en 7 etapas: ▲definir la pregunta de interés ▲definir el contexto de uso ▲evaluar el riesgo del modelo ▲elaborar un plan para asegurar la credibilidad ▲ejecutar el plan de evaluación ▲documentar los resultados y las desviaciones del plan ▲determinar la idoneidad del modelo. El riesgo del modelo se calificará como bajo, medio o alto."
               },
               {
                 "t": "p",
-                "x": "La versión empresarial añade una evaluación independiente SOC 2 Type 1 (Type 2 prevista para 2027), inicio de sesión único con la terapia y la psiquiatría de Talkspace, informes de uso agregados y desidentificados, y acceso 24/7 a un clínico de crisis con licencia y en vivo."
+                "x": "Para los ensayos clínicos confirmatorios de fase tardía, recomienda fijar el preprocesamiento y el modelo de IA antes del cierre de la base de datos y el desenmascaramiento, y documentarlos en el plan de análisis estadístico; además, considera preferible no aplicar aprendizaje incremental durante el ensayo."
               },
               {
                 "t": "p",
-                "x": "“La AI puede ampliar el acceso al apoyo en salud mental, pero no puede reemplazar el juicio clínico cuando está en juego la seguridad de alguien”, dijo Dr. Nikole Benders-Hadi, directora médica de Talkspace. Tee+ for Military y Tee+ for Oncology añaden formación específica para militares y sus familias, y para personas que viven con cáncer y sus cuidadores."
+                "x": "Aunque se utilicen modelos de IA externos, la responsabilidad de verificar su idoneidad y gestionar el uso de sus resultados recae en el desarrollador y el solicitante. El uso de la IA con el único fin de mejorar la eficiencia del trabajo queda fuera del ámbito de aplicación."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Talkspace의 AI\n가이드 Tee 기업 공급",
-          "body": "Talkspace가 AI 정신건강 가이드 Tee를 기업·EAPs·의료기관에 연다.",
-          "mini_headline": "Talkspace Tee, 기업용 출시",
+        "en": {
+          "headline": "Korea's MFDS drafts guideline\non AI in drug development",
+          "body": "The MFDS guideline sets out model credibility assessment steps for using AI outputs as regulatory evidence.",
+          "mini_headline": "MFDS guideline on AI drug development",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Universal Health Services 자회사 Talkspace가 AI 정신건강 가이드 Tee for Enterprise를 발표했다. 고용주, EAPs(근로자 지원 프로그램), 정부 기관, 의원급 진료기관, 특정 임상 집단을 위해 만든 버전이다."
+                "x": "As domestic pharmaceutical and biotech companies increasingly use artificial intelligence (AI) in drug development, the Ministry of Food and Drug Safety (MFDS) has drafted a guideline, 'Considerations for Drug Development Using Artificial Intelligence (AI),' and opened it for comment. Industry review comments will be accepted until the 10th."
+              },
+              {
+                "t": "img",
+                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+                "cap": "The Ministry of Food and Drug Safety has begun preparing a guideline to resolve regulatory uncertainty in drug development using AI. (AI-generated image)"
               },
               {
                 "t": "p",
-                "x": "Tee는 2026년 6월 18세 이상 성인을 위한 전용 AI 정신건강 가이드로 출시됐다. 출시 이후 50,000명 이상이 가입했다. 실시간 위험 감지 기능을 쓰며, 감독 임상의가 개입해 위험을 분류할 수 있다. 면허를 가진 전문가의 치료를 대체하는 것이 아니라 그쪽으로 안내하도록 설계했다."
+                "x": "Supplementing a 2024 guidance document, it sets out the model credibility assessment and lifecycle management needed when AI outputs are used as regulatory evidence. The credibility assessment process is divided into 7 steps: defining the question of interest; defining the context of use; assessing model risk; drawing up a credibility plan; executing the assessment plan; documenting results and deviations from the plan; and judging model adequacy. Model risk is to be rated low, medium or high."
               },
               {
                 "t": "p",
-                "x": "기업용 버전에는 독립적인 SOC 2 Type 1 검증(Type 2는 2027년 예정), Talkspace 심리치료·정신의학 서비스와의 싱글 사인온, 비식별화된 집계 이용 보고서, 면허를 가진 위기 대응 임상의와의 24/7 실시간 연결이 추가됐다."
+                "x": "For late-stage confirmatory clinical trials, it recommends fixing the preprocessing steps and the AI model before database lock and unblinding and documenting them in the statistical analysis plan, and its position is that incremental learning should preferably not be applied during the trial."
               },
               {
                 "t": "p",
-                "x": "Talkspace의 최고의료책임자 Dr. Nikole Benders-Hadi는 “AI는 정신건강 지원에 대한 접근성을 넓힐 수 있지만, 누군가의 안전이 걸린 상황에서 임상적 판단을 대신할 수는 없다”고 말했다. Tee+ for Military와 Tee+ for Oncology는 각각 군인과 그 가족, 암 환자와 보호자를 위한 맞춤 훈련을 더했다."
+                "x": "Even when an external AI model is used, developers and applicants remain responsible for confirming its suitability and managing how its outputs are used. AI used simply to improve work efficiency is excluded from the scope."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIガイドTee、\nTalkspaceが企業へ",
-          "body": "TalkspaceがAIメンタルヘルスガイドTeeを雇用主、EAPs、医療機関へ広げる。",
-          "mini_headline": "Talkspace Tee、企業向けに",
+          "headline": "食薬処がAI医薬品開発の\nガイドライン案を策定",
+          "body": "食薬処は、AIの出力を規制上の根拠に使うためのモデル信頼性評価手順を盛り込んだ。",
+          "mini_headline": "食薬処のAI医薬品開発指針",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Universal Health Services傘下のTalkspaceは、AIメンタルヘルスガイドのTee for Enterpriseを発表した。雇用主、EAPs（従業員支援プログラム）、政府機関、診療所、特定の臨床集団向けに設計したものだ。"
+                "x": "国内の製薬・バイオ企業による人工知能(AI)を活用した医薬品開発が広がるなか、食品医薬品安全処(食薬処)は「人工知能(AI)を活用した医薬品開発時の考慮事項」ガイドラインの制定案をまとめ、意見募集を始めた。業界からの検討意見は10日まで受け付ける。"
+              },
+              {
+                "t": "img",
+                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+                "cap": "食品医薬品安全処は、AIを活用した医薬品開発における規制の不確実性を解消するため、ガイドラインの策定に乗り出した。(AI生成画像)"
               },
               {
                 "t": "p",
-                "x": "Teeは2026年6月、18歳以上の成人向けに専用設計されたAIメンタルヘルスガイドとして始まった。開始以来、50,000人以上が登録している。リアルタイムのリスク検知を使い、監督する臨床医が介入してリスクをトリアージできる。資格を持つ専門家によるケアを置き換えるのではなく、そこへ導くよう設計されている。"
+                "x": "2024年の案内書を補完し、AIの出力を規制上の根拠として活用する場合に必要なモデルの信頼性評価とライフサイクル管理の方策を示した。信頼性評価の手順は、▲関心のある問いの定義 ▲使用コンテキストの定義 ▲モデルリスクの評価 ▲信頼性確保計画の策定 ▲評価計画の実行 ▲結果と計画からの逸脱の文書化 ▲モデル適正性の判断の7段階に分けた。モデルリスクは低・中・高で評価するとした。"
               },
               {
                 "t": "p",
-                "x": "企業版では、独立したSOC 2 Type 1審査（Type 2は2027年予定）、Talkspaceのセラピーおよび精神科とのシングルサインオン、匿名化した集計利用レポート、資格を持つ危機対応臨床医への24/7のライブアクセスが加わる。"
+                "x": "後期の検証的臨床試験では、前処理の過程とAIモデルをデータベースロックおよび盲検解除の前に固定し、統計解析計画に文書化するよう勧告した。試験中の漸進的学習は適用しないことが望ましいとの立場だ。"
               },
               {
                 "t": "p",
-                "x": "Talkspaceの最高医療責任者であるDr. Nikole Benders-Hadi氏は「AIはメンタルヘルス支援へのアクセスを広げられるが、誰かの安全がかかっているとき、臨床判断を置き換えることはできない」と述べた。Tee+ for MilitaryとTee+ for Oncologyは、軍人とその家族、がんとともに生きる人とその介護者に向けた訓練を加えている。"
+                "x": "外部のAIモデルを活用する場合でも、適合性を確認し出力の活用過程を管理する責任は開発企業と申請者にある。単なる業務効率化を目的としたAI活用は適用範囲から除外した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Talkspace向雇主\n和医疗机构推AI向导Tee",
-          "body": "Talkspace将临床医生监督的AI心理健康向导Tee扩展至雇主、EAPs和医疗机构。",
-          "mini_headline": "Talkspace Tee进军企业市场",
+          "headline": "韩国食药处制定\nAI药物研发指南草案",
+          "body": "食药处在指南中纳入了将AI产出用作监管依据所需的模型可信度评估程序。",
+          "mini_headline": "食药处AI药物研发指南",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Universal Health Services旗下的Talkspace宣布推出AI心理健康向导Tee for Enterprise，面向雇主、EAPs（员工援助计划）、政府机构、医生诊所及特定临床人群打造。"
+                "x": "随着韩国国内制药和生物企业越来越多地利用人工智能（AI）开发药物，食品医药品安全处（食药处）拟定了《利用人工智能（AI）开发药物时的考虑事项》指南草案，并开始征求意见。业界审查意见受理截至10日。"
+              },
+              {
+                "t": "img",
+                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+                "cap": "食品医药品安全处着手制定指南，以消除利用AI开发药物时的监管不确定性。（AI生成图片）"
               },
               {
                 "t": "p",
-                "x": "Tee于2026年6月推出，是专为18岁及以上成年人打造的AI心理健康向导。上线以来已有超过50,000人注册。它采用实时风险检测，负责监督的临床医生可介入进行风险分诊；其设计目的是引导用户获得持证专业人员的照护，而非取而代之。"
+                "x": "指南补充了2024年的指导文件，提出了将AI产出用作监管依据时所需的模型可信度评估与生命周期管理方案。可信度评估程序分为7个步骤：▲定义关注问题 ▲定义使用情境 ▲评估模型风险 ▲制定可信度保障计划 ▲执行评估计划 ▲记录结果及与计划的偏离 ▲判断模型适当性。模型风险按低、中、高进行评估。"
               },
               {
                 "t": "p",
-                "x": "企业版新增了独立的SOC 2 Type 1审查（Type 2计划于2027年进行）、与Talkspace心理治疗和精神科服务的单点登录、去标识化的汇总使用报告，以及24/7随时联系持证危机干预临床医生的通道。"
+                "x": "在后期确证性临床试验中，指南建议在数据库锁定和揭盲之前固定预处理流程和AI模型，并记录在统计分析计划中；同时认为试验期间最好不要采用增量学习。"
               },
               {
                 "t": "p",
-                "x": "Talkspace首席医疗官Dr. Nikole Benders-Hadi表示：“AI可以扩大心理健康支持的可及性，但当某人的安全受到威胁时，它无法取代临床判断。”Tee+ for Military和Tee+ for Oncology分别为军人及其家属、癌症患者及其照护者增加了针对性训练。"
+                "x": "即使使用外部AI模型，确认其适用性并管理产出使用过程的责任也在于开发企业和申请人。仅以提升工作效率为目的的AI使用不在适用范围内。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Talkspace lleva su guía AI Tee\na empleadores y proveedores",
-          "body": "Talkspace extiende Tee, su guía de salud mental con AI supervisada por clínicos, a empleadores, EAPs y proveedores.",
-          "mini_headline": "Talkspace Tee llega a empresas",
+          "headline": "La MFDS prepara una guía sobre\nIA en el desarrollo de fármacos",
+          "body": "La guía de la MFDS fija cómo evaluar la credibilidad de modelos para usar resultados de IA como base regulatoria.",
+          "mini_headline": "Guía de la MFDS sobre IA en fármacos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Talkspace, filial de Universal Health Services, anunció Tee for Enterprise, su guía de salud mental con AI, ahora diseñada para empleadores, EAPs, agencias gubernamentales, consultorios médicos y poblaciones clínicas específicas."
+                "x": "Mientras las farmacéuticas y biotecnológicas surcoreanas amplían el uso de la inteligencia artificial (IA) en el desarrollo de medicamentos, el Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) ha elaborado un borrador de guía titulado 'Consideraciones para el desarrollo de medicamentos con inteligencia artificial (IA)' y lo ha sometido a consulta. Las observaciones del sector se recibirán hasta el día 10."
+              },
+              {
+                "t": "img",
+                "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+                "cap": "El Ministerio de Seguridad de Alimentos y Medicamentos prepara una guía para despejar la incertidumbre regulatoria en el desarrollo de medicamentos con IA. (Imagen generada por IA)"
               },
               {
                 "t": "p",
-                "x": "Tee se lanzó en junio de 2026 como una guía de salud mental con AI creada específicamente para adultos de 18+. Más de 50,000 personas se han registrado desde el lanzamiento. Utiliza detección de riesgos en tiempo real y sus clínicos supervisores pueden intervenir para hacer el triaje del riesgo; está diseñada para orientar a las personas hacia atención profesional con licencia, no para reemplazarla."
+                "x": "Complementa la guía de 2024 y expone la evaluación de credibilidad del modelo y la gestión de su ciclo de vida necesarias cuando los resultados de la IA se usan como base regulatoria. El procedimiento de evaluación de credibilidad se divide en 7 etapas: ▲definir la pregunta de interés ▲definir el contexto de uso ▲evaluar el riesgo del modelo ▲elaborar un plan para asegurar la credibilidad ▲ejecutar el plan de evaluación ▲documentar los resultados y las desviaciones del plan ▲determinar la idoneidad del modelo. El riesgo del modelo se calificará como bajo, medio o alto."
               },
               {
                 "t": "p",
-                "x": "La versión empresarial añade una evaluación independiente SOC 2 Type 1 (Type 2 prevista para 2027), inicio de sesión único con la terapia y la psiquiatría de Talkspace, informes de uso agregados y desidentificados, y acceso 24/7 a un clínico de crisis con licencia y en vivo."
+                "x": "Para los ensayos clínicos confirmatorios de fase tardía, recomienda fijar el preprocesamiento y el modelo de IA antes del cierre de la base de datos y el desenmascaramiento, y documentarlos en el plan de análisis estadístico; además, considera preferible no aplicar aprendizaje incremental durante el ensayo."
               },
               {
                 "t": "p",
-                "x": "“La AI puede ampliar el acceso al apoyo en salud mental, pero no puede reemplazar el juicio clínico cuando está en juego la seguridad de alguien”, dijo Dr. Nikole Benders-Hadi, directora médica de Talkspace. Tee+ for Military y Tee+ for Oncology añaden formación específica para militares y sus familias, y para personas que viven con cáncer y sus cuidadores."
+                "x": "Aunque se utilicen modelos de IA externos, la responsabilidad de verificar su idoneidad y gestionar el uso de sus resultados recae en el desarrollador y el solicitante. El uso de la IA con el único fin de mejorar la eficiencia del trabajo queda fuera del ámbito de aplicación."
               }
             ]
           }
@@ -869,15 +909,247 @@
       }
     },
     {
-      "id": "lupus-sledai-local-llm",
+      "id": "artera-tailorx-sabcs",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "개인정보 지키는 LLM\n진료기록으로 루푸스 채점",
-      "body": "오픈소스 LLM이 진료기록에서 SLEDAI-2K 점수를 내고 환자 정보는 지킨다.",
-      "mini_headline": "개인정보 지키는 LLM, 루푸스 채점",
+      "headline": "TAILORx서 AI 병리\n21유전자 점수 너머 검증",
+      "body": "SABCS 초록이 TAILORx로 Artera AI의 후기 재발 예측을 검증한다.",
+      "mini_headline": "AI 병리, TAILORx를 만나다",
       "tool": "Medicine",
-      "source": "npj Digital Medicine",
-      "url": "https://www.nature.com/articles/s41746-026-03486-5",
+      "source": "Mount Sinai",
+      "url": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium",
+      "accent": "#2ec5c5",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "Mount Sinai Tisch Cancer Center 연구진이 12월 8일부터 11일까지 열리는 2026 San Antonio Breast Cancer Symposium(SABCS)에서 유방암 치료, 정밀의학, 인공지능(AI), 생존 연구를 발표한다. TAILORx 임상시험을 토대로 한 연구를 비롯해 여러 발표가 유방암 재발과 항암화학요법 효과를 예측하는 멀티모달 AI와 디지털 병리를 다룬다."
+          },
+          {
+            "t": "p",
+            "x": "Icahn School of Medicine의 Rima Patel, MD가 발표하는 레이트브레이킹(late-breaking) 초록 한 편은 TAILORx 외부 검증에서 Artera의 멀티모달 AI 디지털 병리 모델이 기존 재발 점수를 넘어 원격 전이와 후기 재발 위험을 가려내는지 따져 본다(구연 발표, Abstract 3415, 12월 9일, 책임저자 Joseph A. Sparano, MD)."
+          },
+          {
+            "t": "p",
+            "x": "Sparano 박사는 H&E에서 도출한 유전자 발현을 바탕으로 한 멀티모달 멀티태스크 모델링도 발표한다. 이 모델은 TAILORx에서 항암화학요법 효과, 원격 재발 위험, 21-gene Recurrence Score를 예측한다(래피드파이어 발표, Abstract 2602, 12월 10일)."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "AI pathology tested beyond\nthe 21-gene score in TAILORx",
+          "body": "A late-breaking SABCS abstract tests Artera's AI pathology model for late breast cancer recurrence in TAILORx.",
+          "mini_headline": "AI pathology meets TAILORx",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Researchers from the Mount Sinai Tisch Cancer Center will present studies on breast cancer treatment, precision medicine, artificial intelligence (AI), and survival at the 2026 San Antonio Breast Cancer Symposium, December 8 through 11. Several presentations will examine multimodal AI and digital pathology for predicting breast cancer recurrence and chemotherapy benefit, including research building on the TAILORx clinical trial."
+              },
+              {
+                "t": "p",
+                "x": "One late-breaking abstract, presented by Rima Patel, MD, of the Icahn School of Medicine, examines the ability of Artera’s multimodal AI digital pathology model to identify the risk of distant metastasis and late recurrence beyond the traditional recurrence score in an external validation of TAILORx (oral presentation, Abstract 3415, December 9; senior author Joseph A. Sparano, MD)."
+              },
+              {
+                "t": "p",
+                "x": "Dr. Sparano will also present H&E-derived gene-expression multimodal multitask modeling that predicts chemotherapy benefit, distant recurrence risk, and the 21-gene Recurrence Score in TAILORx (rapid-fire presentation, Abstract 2602, December 10)."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "TAILORx서 AI 병리\n21유전자 점수 너머 검증",
+          "body": "SABCS 초록이 TAILORx로 Artera AI의 후기 재발 예측을 검증한다.",
+          "mini_headline": "AI 병리, TAILORx를 만나다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Mount Sinai Tisch Cancer Center 연구진이 12월 8일부터 11일까지 열리는 2026 San Antonio Breast Cancer Symposium(SABCS)에서 유방암 치료, 정밀의학, 인공지능(AI), 생존 연구를 발표한다. TAILORx 임상시험을 토대로 한 연구를 비롯해 여러 발표가 유방암 재발과 항암화학요법 효과를 예측하는 멀티모달 AI와 디지털 병리를 다룬다."
+              },
+              {
+                "t": "p",
+                "x": "Icahn School of Medicine의 Rima Patel, MD가 발표하는 레이트브레이킹(late-breaking) 초록 한 편은 TAILORx 외부 검증에서 Artera의 멀티모달 AI 디지털 병리 모델이 기존 재발 점수를 넘어 원격 전이와 후기 재발 위험을 가려내는지 따져 본다(구연 발표, Abstract 3415, 12월 9일, 책임저자 Joseph A. Sparano, MD)."
+              },
+              {
+                "t": "p",
+                "x": "Sparano 박사는 H&E에서 도출한 유전자 발현을 바탕으로 한 멀티모달 멀티태스크 모델링도 발표한다. 이 모델은 TAILORx에서 항암화학요법 효과, 원격 재발 위험, 21-gene Recurrence Score를 예측한다(래피드파이어 발표, Abstract 2602, 12월 10일)."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AI病理、TAILORxで\n21遺伝子スコアの先へ",
+          "body": "SABCSの演題が、ArteraのAI病理の晩期再発予測をTAILORxで検証する。",
+          "mini_headline": "AI病理とTAILORx",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Mount Sinai Tisch Cancer Centerの研究者らは、12月8日から11日まで開かれる2026 San Antonio Breast Cancer Symposium(SABCS)で、乳がん治療、精密医療、人工知能(AI)、生存に関する研究を発表する。複数の発表は、TAILORx臨床試験を基にした研究を含め、乳がんの再発と化学療法の効果を予測するマルチモーダルAIとデジタル病理を取り上げる。"
+              },
+              {
+                "t": "p",
+                "x": "Icahn School of MedicineのRima Patel, MDが発表するレイトブレイキング演題の一つは、TAILORxの外部検証において、ArteraのマルチモーダルAIデジタル病理モデルが従来の再発スコアを超えて遠隔転移と晩期再発のリスクを見分けられるかを検討する(口頭発表、Abstract 3415、12月9日。責任著者はJoseph A. Sparano, MD)。"
+              },
+              {
+                "t": "p",
+                "x": "Sparano医師はまた、H&E由来の遺伝子発現を用いたマルチモーダル・マルチタスクのモデリングを発表する。TAILORxにおける化学療法の効果、遠隔再発リスク、21-gene Recurrence Scoreを予測するものだ(ラピッドファイア発表、Abstract 2602、12月10日)。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI病理在TAILORx中\n检验超越21基因评分",
+          "body": "SABCS最新摘要在TAILORx中检验Artera的AI病理模型对乳腺癌晚期复发的预测。",
+          "mini_headline": "AI病理遇上TAILORx",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Mount Sinai Tisch Cancer Center 的研究人员将于12月8日至11日在 2026 San Antonio Breast Cancer Symposium（SABCS）上发表关于乳腺癌治疗、精准医学、人工智能（AI）和生存的研究。多项报告将探讨用于预测乳腺癌复发和化疗获益的多模态 AI 与数字病理，其中包括基于 TAILORx 临床试验的研究。"
+              },
+              {
+                "t": "p",
+                "x": "由 Icahn School of Medicine 的 Rima Patel, MD 报告的一项最新突破（late-breaking）摘要，在 TAILORx 的外部验证中考察了 Artera 多模态 AI 数字病理模型在传统复发评分之外识别远处转移和晚期复发风险的能力（口头报告，Abstract 3415，12月9日；资深作者 Joseph A. Sparano, MD）。"
+              },
+              {
+                "t": "p",
+                "x": "Sparano 博士还将报告一项基于 H&E 的基因表达多模态多任务建模研究，该模型可在 TAILORx 中预测化疗获益、远处复发风险以及 21-gene Recurrence Score（快速报告，Abstract 2602，12月10日）。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Patología con IA, más allá de\nla prueba de 21 genes en TAILORx",
+          "body": "Un resumen de última hora del SABCS prueba en TAILORx la IA de Artera para la recaída tardía de cáncer de mama.",
+          "mini_headline": "La patología con IA llega a TAILORx",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Investigadores del Mount Sinai Tisch Cancer Center presentarán estudios sobre tratamiento del cáncer de mama, medicina de precisión, inteligencia artificial (IA) y supervivencia en el 2026 San Antonio Breast Cancer Symposium (SABCS), del 8 al 11 de diciembre. Varias presentaciones examinarán la IA multimodal y la patología digital para predecir la recaída del cáncer de mama y el beneficio de la quimioterapia, incluida investigación basada en el ensayo clínico TAILORx."
+              },
+              {
+                "t": "p",
+                "x": "Un resumen de última hora, presentado por Rima Patel, MD, de la Icahn School of Medicine, examina la capacidad del modelo multimodal de patología digital con IA de Artera para identificar el riesgo de metástasis a distancia y de recaída tardía más allá de la puntuación de recurrencia tradicional, en una validación externa de TAILORx (presentación oral, Abstract 3415, 9 de diciembre; autor sénior Joseph A. Sparano, MD)."
+              },
+              {
+                "t": "p",
+                "x": "El Dr. Sparano también presentará un modelado multimodal y multitarea de expresión génica derivada de H&E que predice el beneficio de la quimioterapia, el riesgo de recurrencia a distancia y el 21-gene Recurrence Score en TAILORx (presentación rápida, Abstract 2602, 10 de diciembre)."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "TAILORx서 AI 병리\n21유전자 점수 너머 검증",
+          "body": "SABCS 초록이 TAILORx로 Artera AI의 후기 재발 예측을 검증한다.",
+          "mini_headline": "AI 병리, TAILORx를 만나다",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Mount Sinai Tisch Cancer Center 연구진은 12월 8일부터 11일까지 열리는 2026 San Antonio Breast Cancer Symposium(SABCS)에서 유방암 치료, 정밀의학, 인공지능(AI), 생존에 관한 연구를 발표한다. 여러 발표는 TAILORx 임상시험을 토대로 한 연구를 포함해, 유방암 재발과 항암화학요법 효과를 예측하는 멀티모달 AI와 디지털 병리를 다룬다."
+              },
+              {
+                "t": "p",
+                "x": "Icahn School of Medicine의 Rima Patel, MD가 발표하는 레이트브레이킹(late-breaking) 초록 한 편은 TAILORx 외부 검증에서 Artera의 멀티모달 AI 디지털 병리 모델이 기존 재발 점수를 넘어 원격 전이와 후기 재발 위험을 가려낼 수 있는지 살핀다(구연 발표, Abstract 3415, 12월 9일, 책임저자 Joseph A. Sparano, MD)."
+              },
+              {
+                "t": "p",
+                "x": "Sparano 박사는 또 H&E에서 도출한 유전자 발현 기반 멀티모달 멀티태스크 모델링을 발표한다. 이 모델은 TAILORx에서 항암화학요법 효과, 원격 재발 위험, 21-gene Recurrence Score를 예측한다(래피드파이어 발표, Abstract 2602, 12월 10일)."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AI病理、TAILORxで\n21遺伝子スコアの先へ",
+          "body": "SABCSの演題が、ArteraのAI病理の晩期再発予測をTAILORxで検証する。",
+          "mini_headline": "AI病理とTAILORx",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Mount Sinai Tisch Cancer Centerの研究者らは、12月8日から11日まで開かれる2026 San Antonio Breast Cancer Symposium(SABCS)で、乳がん治療、精密医療、人工知能(AI)、生存に関する研究を発表する。複数の発表は、TAILORx臨床試験を基にした研究を含め、乳がんの再発と化学療法の効果を予測するマルチモーダルAIとデジタル病理を取り上げる。"
+              },
+              {
+                "t": "p",
+                "x": "Icahn School of MedicineのRima Patel, MDが発表するレイトブレイキング演題の一つは、TAILORxの外部検証において、ArteraのマルチモーダルAIデジタル病理モデルが従来の再発スコアを超えて遠隔転移と晩期再発のリスクを見分けられるかを検討する(口頭発表、Abstract 3415、12月9日。責任著者はJoseph A. Sparano, MD)。"
+              },
+              {
+                "t": "p",
+                "x": "Sparano医師はまた、H&E由来の遺伝子発現を用いたマルチモーダル・マルチタスクのモデリングを発表する。TAILORxにおける化学療法の効果、遠隔再発リスク、21-gene Recurrence Scoreを予測するものだ(ラピッドファイア発表、Abstract 2602、12月10日)。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI病理在TAILORx中\n检验超越21基因评分",
+          "body": "SABCS最新摘要在TAILORx中检验Artera的AI病理模型对乳腺癌晚期复发的预测。",
+          "mini_headline": "AI病理遇上TAILORx",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Mount Sinai Tisch Cancer Center 的研究人员将于12月8日至11日在 2026 San Antonio Breast Cancer Symposium（SABCS）上发表关于乳腺癌治疗、精准医学、人工智能（AI）和生存的研究。多项报告将探讨用于预测乳腺癌复发和化疗获益的多模态 AI 与数字病理，其中包括基于 TAILORx 临床试验的研究。"
+              },
+              {
+                "t": "p",
+                "x": "由 Icahn School of Medicine 的 Rima Patel, MD 报告的一项最新突破（late-breaking）摘要，在 TAILORx 的外部验证中考察了 Artera 多模态 AI 数字病理模型在传统复发评分之外识别远处转移和晚期复发风险的能力（口头报告，Abstract 3415，12月9日；资深作者 Joseph A. Sparano, MD）。"
+              },
+              {
+                "t": "p",
+                "x": "Sparano 博士还将报告一项基于 H&E 的基因表达多模态多任务建模研究，该模型可在 TAILORx 中预测化疗获益、远处复发风险以及 21-gene Recurrence Score（快速报告，Abstract 2602，12月10日）。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Patología con IA, más allá de\nla prueba de 21 genes en TAILORx",
+          "body": "Un resumen de última hora del SABCS prueba en TAILORx la IA de Artera para la recaída tardía de cáncer de mama.",
+          "mini_headline": "La patología con IA llega a TAILORx",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "Investigadores del Mount Sinai Tisch Cancer Center presentarán estudios sobre tratamiento del cáncer de mama, medicina de precisión, inteligencia artificial (IA) y supervivencia en el 2026 San Antonio Breast Cancer Symposium (SABCS), del 8 al 11 de diciembre. Varias presentaciones examinarán la IA multimodal y la patología digital para predecir la recaída del cáncer de mama y el beneficio de la quimioterapia, incluida investigación basada en el ensayo clínico TAILORx."
+              },
+              {
+                "t": "p",
+                "x": "Un resumen de última hora, presentado por Rima Patel, MD, de la Icahn School of Medicine, examina la capacidad del modelo multimodal de patología digital con IA de Artera para identificar el riesgo de metástasis a distancia y de recaída tardía más allá de la puntuación de recurrencia tradicional, en una validación externa de TAILORx (presentación oral, Abstract 3415, 9 de diciembre; autor sénior Joseph A. Sparano, MD)."
+              },
+              {
+                "t": "p",
+                "x": "El Dr. Sparano también presentará un modelado multimodal y multitarea de expresión génica derivada de H&E que predice el beneficio de la quimioterapia, el riesgo de recurrencia a distancia y el 21-gene Recurrence Score en TAILORx (presentación rápida, Abstract 2602, 10 de diciembre)."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "insilico-men2312-sabcs",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AI-designed KAT6 drug's\nfirst Phase I data at SABCS",
+      "body": "Phase I results for Insilico's AI-designed MEN2312 in ER+/HER2- advanced breast cancer will be presented Dec 10.",
+      "mini_headline": "AI-designed KAT6 drug in Phase I",
+      "tool": "Medicine",
+      "source": "PR Newswire (via The Manila Times)",
+      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -885,541 +1157,178 @@
         "blocks": [
           {
             "t": "p",
-            "x": "전신홍반루푸스 질병활동도 지수 2000(SLEDAI-2K)은 SLE 관리에 꼭 필요하지만 손이 많이 간다. 연구진은 실제 전자건강기록에서 SLEDAI-2K 평가를 자동화하려고, 개인정보를 지키면서 특정 모델에 묶이지 않는 대규모 언어모델(LLM) 프레임워크를 만들었다."
+            "x": "MEN2312 (ISM5043), an oral small-molecule KAT6 inhibitor designed using Insilico Medicine's generative AI platform, will have preliminary results from its first-in-human Phase I study presented in a Poster Spotlight session at SABCS 2026. Insilico out-licensed global exclusive rights to the Menarini Group in 2024 in a deal valued at over $500 million."
           },
           {
             "t": "p",
-            "x": "프레임워크 개발에는 전문의가 검증한 임상 노트 658건을 정답 데이터로 썼고, 외부 검증은 MIMIC-IV 퇴원 요약 56건으로 했다. 평가한 오픈소스 LLMs는 일곱 개다. 성능이 가장 좋았던 두 층 구조의 GPT-OSS-120B + 검증기는 내부 평가에서 서술자 분류 micro-F1 94.2%, SLEDAI-2K 점수 정확 일치율 86%를 기록했다. 외부 검증에서는 각각 86.9%와 64%였다."
+            "x": "The abstract, PS5-7, will be presented by Dr. Seth Wander of Massachusetts General Hospital on December 10, 2026, covering MEN2312 as monotherapy and in combination with endocrine therapy (elacestrant or fulvestrant) in ER+/HER2− advanced breast cancer after progression on endocrine therapy plus a CDK4/6 inhibitor."
           },
           {
             "t": "p",
-            "x": "SLE 환자 108명의 연속 노트 2576건에 적용해 보니, LLMs가 낮은 질병활동도를 꾸준히 유지했다고 판정한 환자는 18.3년 추적 기간에 3기 만성 신장질환, 신대체요법, 입원 발생률이 유의하게 낮았다."
+            "x": "As of September 2026, 88 patients had been enrolled: 53 in monotherapy, 13 with fulvestrant and 22 with elacestrant. Monotherapy patients had received a median of 4 prior lines of therapy. Updated data on 77 patients will be presented on December 10; the release reports no efficacy or safety figures."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A private LLM scores lupus\nactivity from clinical notes",
-          "body": "An open-source LLM pipeline scores the SLEDAI-2K lupus activity index from clinical notes, keeping patient data private.",
-          "mini_headline": "Private LLM scores lupus",
+          "headline": "AI-designed KAT6 drug's\nfirst Phase I data at SABCS",
+          "body": "Phase I results for Insilico's AI-designed MEN2312 in ER+/HER2- advanced breast cancer will be presented Dec 10.",
+          "mini_headline": "AI-designed KAT6 drug in Phase I",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "The Systemic Lupus Erythematosus Disease Activity Index 2000 (SLEDAI-2K) is a crucial but labor-intensive tool for managing SLE. Researchers developed a privacy-preserving, model-agnostic large language model (LLM) framework to automate SLEDAI-2K assessment from real-world electronic health records."
+                "x": "MEN2312 (ISM5043), an oral small-molecule KAT6 inhibitor designed using Insilico Medicine's generative AI platform, will have preliminary results from its first-in-human Phase I study presented in a Poster Spotlight session at SABCS 2026. Insilico out-licensed global exclusive rights to the Menarini Group in 2024 in a deal valued at over $500 million."
               },
               {
                 "t": "p",
-                "x": "The framework was developed on a specialist-verified ground truth of 658 clinical notes and externally validated on 56 MIMIC-IV discharge summaries. Seven open-source LLMs were evaluated. The top-performing model, a two-layered GPT-OSS-120B + verifier, achieved a micro-F1 of 94.2% for descriptor classification and an 86% exact match for SLEDAI-2K scores internally, and 86.9% and 64% on external validation."
+                "x": "The abstract, PS5-7, will be presented by Dr. Seth Wander of Massachusetts General Hospital on December 10, 2026, covering MEN2312 as monotherapy and in combination with endocrine therapy (elacestrant or fulvestrant) in ER+/HER2− advanced breast cancer after progression on endocrine therapy plus a CDK4/6 inhibitor."
               },
               {
                 "t": "p",
-                "x": "Deployed on 2576 serial notes from 108 SLE patients, patients identified by the LLMs as achieving sustained low disease activity had a significantly lower incidence of stage 3 chronic kidney disease, kidney replacement therapy and hospitalization over 18.3 years of follow-up."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "개인정보 지키는 LLM\n진료기록으로 루푸스 채점",
-          "body": "오픈소스 LLM이 진료기록에서 SLEDAI-2K 점수를 내고 환자 정보는 지킨다.",
-          "mini_headline": "개인정보 지키는 LLM, 루푸스 채점",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "전신홍반루푸스 질병활동도 지수 2000(SLEDAI-2K)은 SLE 관리에 꼭 필요하지만 손이 많이 간다. 연구진은 실제 전자건강기록에서 SLEDAI-2K 평가를 자동화하려고, 개인정보를 지키면서 특정 모델에 묶이지 않는 대규모 언어모델(LLM) 프레임워크를 만들었다."
-              },
-              {
-                "t": "p",
-                "x": "프레임워크 개발에는 전문의가 검증한 임상 노트 658건을 정답 데이터로 썼고, 외부 검증은 MIMIC-IV 퇴원 요약 56건으로 했다. 평가한 오픈소스 LLMs는 일곱 개다. 성능이 가장 좋았던 두 층 구조의 GPT-OSS-120B + 검증기는 내부 평가에서 서술자 분류 micro-F1 94.2%, SLEDAI-2K 점수 정확 일치율 86%를 기록했다. 외부 검증에서는 각각 86.9%와 64%였다."
-              },
-              {
-                "t": "p",
-                "x": "SLE 환자 108명의 연속 노트 2576건에 적용해 보니, LLMs가 낮은 질병활동도를 꾸준히 유지했다고 판정한 환자는 18.3년 추적 기간에 3기 만성 신장질환, 신대체요법, 입원 발생률이 유의하게 낮았다."
+                "x": "As of September 2026, 88 patients had been enrolled: 53 in monotherapy, 13 with fulvestrant and 22 with elacestrant. Monotherapy patients had received a median of 4 prior lines of therapy. Updated data on 77 patients will be presented on December 10; the release reports no efficacy or safety figures."
               }
             ]
           }
         },
         "ja": {
-          "headline": "プライバシーを守るLLM\n臨床記録でループスを採点",
-          "body": "オープンソースLLMが臨床記録からSLEDAI-2Kを算出し、患者データは外に出さない。",
-          "mini_headline": "プライバシー保護型LLMがループスを採点",
+          "headline": "AI-designed新薬\nKAT6第1相をSABCSで",
+          "body": "AI-designed薬MEN2312の乳がん第1相結果が12月10日に発表される。",
+          "mini_headline": "AI-designedのKAT6薬が第1相へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "全身性エリテマトーデス疾患活動性指数2000（SLEDAI-2K）はSLEの管理に欠かせないが、手間のかかるツールである。研究チームは、実臨床の電子健康記録からSLEDAI-2K評価を自動化するため、プライバシーを保護し特定のモデルに依存しない大規模言語モデル（LLM）フレームワークを開発した。"
+                "x": "Insilico Medicineの生成AIプラットフォームを用いて設計された経口低分子KAT6阻害薬MEN2312(ISM5043)について、ヒト初回投与(first-in-human)第1相試験の予備結果がSABCS 2026のPoster Spotlightセッションで発表される。Insilicoは2024年、グローバル独占権をMenarini Groupに導出しており、契約規模は5億ドル超とされる。"
               },
               {
                 "t": "p",
-                "x": "フレームワークは専門医が検証した臨床ノート658件の正解データで開発し、MIMIC-IVの退院サマリー56件で外部検証した。七つのオープンソースLLMsを評価した。最も成績の良かった二層構成のGPT-OSS-120B + 検証器は、内部評価で記述子分類のmicro-F1が94.2%、SLEDAI-2Kスコアの完全一致率が86%に達し、外部検証ではそれぞれ86.9%と64%だった。"
+                "x": "演題PS5-7は、Massachusetts General HospitalのSeth Wander医師が2026年12月10日に発表する。内分泌療法とCDK4/6阻害薬の併用後に進行したER+/HER2−進行乳がんを対象に、MEN2312の単剤療法と内分泌療法(elacestrantまたはfulvestrant)との併用療法を扱う。"
               },
               {
                 "t": "p",
-                "x": "SLE患者108人の連続ノート2576件に適用したところ、LLMsが低疾患活動性の持続を達成したと判定した患者は、18.3年の追跡期間中にステージ3の慢性腎臓病、腎代替療法、入院の発生率が有意に低かった。"
+                "x": "2026年9月時点で88人が登録された。内訳は単剤療法53人、fulvestrant併用13人、elacestrant併用22人である。単剤療法の患者は前治療ライン数の中央値が4だった。12月10日には77人の更新データが発表される予定で、リリースには有効性や安全性の数値は示されていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "隐私保护型LLM\n从病历评估狼疮活动度",
-          "body": "开源LLM流程从临床记录中评估SLEDAI-2K狼疮活动指数，同时保护患者隐私。",
-          "mini_headline": "隐私保护型LLM评估狼疮",
+          "headline": "AI-designed新药\nKAT6 I期亮相SABCS",
+          "body": "AI-designed药物MEN2312将于12月10日公布乳腺癌I期结果。",
+          "mini_headline": "AI-designed KAT6药物进入I期",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "系统性红斑狼疮疾病活动指数2000（SLEDAI-2K）是管理SLE的重要工具，但评估费时费力。研究人员开发了一个保护隐私、不依赖特定模型的大语言模型（LLM）框架，用于基于真实世界电子健康记录自动完成SLEDAI-2K评估。"
+                "x": "MEN2312（ISM5043）是一款利用 Insilico Medicine 生成式 AI 平台设计的口服小分子 KAT6 抑制剂，其首次人体（first-in-human）I期研究的初步结果将在 SABCS 2026 的 Poster Spotlight 环节公布。Insilico 已于2024年将全球独家权益授权给 Menarini Group，交易价值超过5亿美元。"
               },
               {
                 "t": "p",
-                "x": "该框架基于658份经专科医生核实的临床记录标准数据开发，并在56份MIMIC-IV出院小结上进行了外部验证。研究评估了七个开源LLMs。表现最佳的是双层结构的GPT-OSS-120B + 验证器，在内部评估中描述项分类的micro-F1达94.2%，SLEDAI-2K评分完全一致率达86%；外部验证中分别为86.9%和64%。"
+                "x": "摘要 PS5-7 将由 Massachusetts General Hospital 的 Seth Wander 博士于2026年12月10日报告，内容涵盖 MEN2312 单药治疗以及与内分泌治疗（elacestrant 或 fulvestrant）的联合治疗，对象为接受内分泌治疗联合 CDK4/6 抑制剂后进展的 ER+/HER2− 晚期乳腺癌。"
               },
               {
                 "t": "p",
-                "x": "在108名SLE患者的2576份连续记录上部署后，被LLMs判定为持续低疾病活动的患者，在18.3年随访期间3期慢性肾病、肾脏替代治疗和住院的发生率显著更低。"
+                "x": "截至2026年9月，共入组88例患者：单药组53例，联合 fulvestrant 13例，联合 elacestrant 22例。单药组患者既往治疗线数中位数为4。77例患者的更新数据将于12月10日公布；新闻稿未披露任何疗效或安全性数据。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un LLM privado puntúa la\nactividad del lupus en notas",
-          "body": "Un LLM de código abierto calcula el índice SLEDAI-2K del lupus desde notas clínicas sin exponer datos de pacientes.",
-          "mini_headline": "Un LLM privado puntúa el lupus",
+          "headline": "Fármaco AI-designed contra KAT6\nestrena datos de fase I en SABCS",
+          "body": "El 10 de diciembre se presentarán los datos de fase I del AI-designed MEN2312 de Insilico en cáncer de mama ER+/HER2-.",
+          "mini_headline": "Fármaco AI-designed contra KAT6, en fase I",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "El Índice de Actividad de la Enfermedad del Lupus Eritematoso Sistémico 2000 (SLEDAI-2K) es una herramienta crucial pero laboriosa para el manejo del SLE. Los investigadores desarrollaron un marco de modelo de lenguaje grande (LLM) que preserva la privacidad y es agnóstico al modelo para automatizar la evaluación del SLEDAI-2K a partir de historias clínicas electrónicas del mundo real."
+                "x": "Los resultados preliminares del primer estudio de fase I en humanos (first-in-human) de MEN2312 (ISM5043), un inhibidor oral de KAT6 de molécula pequeña diseñado con la plataforma de IA generativa de Insilico Medicine, se presentarán en una sesión Poster Spotlight del SABCS 2026. Insilico licenció en 2024 los derechos exclusivos mundiales al Menarini Group en un acuerdo valorado en más de 500 millones de dólares."
               },
               {
                 "t": "p",
-                "x": "El marco se desarrolló sobre un estándar de referencia de 658 notas clínicas verificado por especialistas y se validó externamente con 56 resúmenes de alta de MIMIC-IV. Se evaluaron siete LLMs de código abierto. El modelo con mejor desempeño, un GPT-OSS-120B de dos capas + verificador, alcanzó un micro-F1 del 94.2% en la clasificación de descriptores y una coincidencia exacta del 86% en las puntuaciones SLEDAI-2K a nivel interno, y del 86.9% y 64% en la validación externa."
+                "x": "El resumen PS5-7 lo presentará el Dr. Seth Wander, del Massachusetts General Hospital, el 10 de diciembre de 2026, y abarca MEN2312 en monoterapia y en combinación con terapia endocrina (elacestrant o fulvestrant) en cáncer de mama avanzado ER+/HER2− tras progresión con terapia endocrina más un inhibidor de CDK4/6."
               },
               {
                 "t": "p",
-                "x": "Al aplicarlo a 2576 notas seriadas de 108 pacientes con SLE, los pacientes que los LLMs identificaron como en actividad baja y sostenida de la enfermedad tuvieron una incidencia significativamente menor de enfermedad renal crónica en estadio 3, terapia de reemplazo renal y hospitalización durante 18.3 años de seguimiento."
+                "x": "A septiembre de 2026 se habían inscrito 88 pacientes: 53 en monoterapia, 13 con fulvestrant y 22 con elacestrant. Los pacientes en monoterapia habían recibido una mediana de 4 líneas de tratamiento previas. Los datos actualizados de 77 pacientes se presentarán el 10 de diciembre; el comunicado no informa cifras de eficacia ni de seguridad."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "개인정보 지키는 LLM\n진료기록으로 루푸스 채점",
-          "body": "오픈소스 LLM이 진료기록에서 SLEDAI-2K 점수를 내고 환자 정보는 지킨다.",
-          "mini_headline": "개인정보 지키는 LLM, 루푸스 채점",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "전신홍반루푸스 질병활동도 지수 2000(SLEDAI-2K)은 SLE 관리에 핵심적이지만 손이 많이 가는 도구다. 연구진은 실제 전자건강기록에서 SLEDAI-2K 평가를 자동화하기 위해 개인정보를 보호하고 특정 모델에 의존하지 않는 대규모 언어모델(LLM) 프레임워크를 개발했다."
-              },
-              {
-                "t": "p",
-                "x": "프레임워크는 전문의가 검증한 임상 노트 658건의 정답 데이터로 개발했고, MIMIC-IV 퇴원 요약 56건으로 외부 검증을 거쳤다. 오픈소스 LLMs 일곱 개를 평가했다. 가장 성능이 좋은 모델인 두 층 구조의 GPT-OSS-120B + 검증기는 내부 평가에서 서술자 분류 micro-F1 94.2%, SLEDAI-2K 점수 정확 일치율 86%를 기록했고, 외부 검증에서는 각각 86.9%와 64%였다."
-              },
-              {
-                "t": "p",
-                "x": "SLE 환자 108명의 연속 노트 2576건에 적용한 결과, LLMs가 지속적인 낮은 질병활동도를 달성했다고 판정한 환자는 18.3년의 추적 기간 동안 3기 만성 신장질환, 신대체요법, 입원 발생률이 유의하게 낮았다."
-              }
-            ]
-          }
-        },
         "ja": {
-          "headline": "プライバシーを守るLLM\n臨床記録でループスを採点",
-          "body": "オープンソースLLMが臨床記録からSLEDAI-2Kを算出し、患者データは外に出さない。",
-          "mini_headline": "プライバシー保護型LLMがループスを採点",
+          "headline": "AI-designed新薬\nKAT6第1相をSABCSで",
+          "body": "AI-designed薬MEN2312の乳がん第1相結果が12月10日に発表される。",
+          "mini_headline": "AI-designedのKAT6薬が第1相へ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "全身性エリテマトーデス疾患活動性指数2000（SLEDAI-2K）はSLEの管理に欠かせないが、手間のかかるツールである。研究チームは、実臨床の電子健康記録からSLEDAI-2K評価を自動化するため、プライバシーを保護し特定のモデルに依存しない大規模言語モデル（LLM）フレームワークを開発した。"
+                "x": "Insilico Medicineの生成AIプラットフォームを用いて設計された経口低分子KAT6阻害薬MEN2312(ISM5043)について、ヒト初回投与(first-in-human)第1相試験の予備結果がSABCS 2026のPoster Spotlightセッションで発表される。Insilicoは2024年、グローバル独占権をMenarini Groupに導出しており、契約規模は5億ドル超とされる。"
               },
               {
                 "t": "p",
-                "x": "フレームワークは専門医が検証した臨床ノート658件の正解データで開発し、MIMIC-IVの退院サマリー56件で外部検証した。七つのオープンソースLLMsを評価した。最も成績の良かった二層構成のGPT-OSS-120B + 検証器は、内部評価で記述子分類のmicro-F1が94.2%、SLEDAI-2Kスコアの完全一致率が86%に達し、外部検証ではそれぞれ86.9%と64%だった。"
+                "x": "演題PS5-7は、Massachusetts General HospitalのSeth Wander医師が2026年12月10日に発表する。内分泌療法とCDK4/6阻害薬の併用後に進行したER+/HER2−進行乳がんを対象に、MEN2312の単剤療法と内分泌療法(elacestrantまたはfulvestrant)との併用療法を扱う。"
               },
               {
                 "t": "p",
-                "x": "SLE患者108人の連続ノート2576件に適用したところ、LLMsが低疾患活動性の持続を達成したと判定した患者は、18.3年の追跡期間中にステージ3の慢性腎臓病、腎代替療法、入院の発生率が有意に低かった。"
+                "x": "2026年9月時点で88人が登録された。内訳は単剤療法53人、fulvestrant併用13人、elacestrant併用22人である。単剤療法の患者は前治療ライン数の中央値が4だった。12月10日には77人の更新データが発表される予定で、リリースには有効性や安全性の数値は示されていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "隐私保护型LLM\n从病历评估狼疮活动度",
-          "body": "开源LLM流程从临床记录中评估SLEDAI-2K狼疮活动指数，同时保护患者隐私。",
-          "mini_headline": "隐私保护型LLM评估狼疮",
+          "headline": "AI-designed新药\nKAT6 I期亮相SABCS",
+          "body": "AI-designed药物MEN2312将于12月10日公布乳腺癌I期结果。",
+          "mini_headline": "AI-designed KAT6药物进入I期",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "系统性红斑狼疮疾病活动指数2000（SLEDAI-2K）是管理SLE的重要工具，但评估费时费力。研究人员开发了一个保护隐私、不依赖特定模型的大语言模型（LLM）框架，用于基于真实世界电子健康记录自动完成SLEDAI-2K评估。"
+                "x": "MEN2312（ISM5043）是一款利用 Insilico Medicine 生成式 AI 平台设计的口服小分子 KAT6 抑制剂，其首次人体（first-in-human）I期研究的初步结果将在 SABCS 2026 的 Poster Spotlight 环节公布。Insilico 已于2024年将全球独家权益授权给 Menarini Group，交易价值超过5亿美元。"
               },
               {
                 "t": "p",
-                "x": "该框架基于658份经专科医生核实的临床记录标准数据开发，并在56份MIMIC-IV出院小结上进行了外部验证。研究评估了七个开源LLMs。表现最佳的是双层结构的GPT-OSS-120B + 验证器，在内部评估中描述项分类的micro-F1达94.2%，SLEDAI-2K评分完全一致率达86%；外部验证中分别为86.9%和64%。"
+                "x": "摘要 PS5-7 将由 Massachusetts General Hospital 的 Seth Wander 博士于2026年12月10日报告，内容涵盖 MEN2312 单药治疗以及与内分泌治疗（elacestrant 或 fulvestrant）的联合治疗，对象为接受内分泌治疗联合 CDK4/6 抑制剂后进展的 ER+/HER2− 晚期乳腺癌。"
               },
               {
                 "t": "p",
-                "x": "在108名SLE患者的2576份连续记录上部署后，被LLMs判定为持续低疾病活动的患者，在18.3年随访期间3期慢性肾病、肾脏替代治疗和住院的发生率显著更低。"
+                "x": "截至2026年9月，共入组88例患者：单药组53例，联合 fulvestrant 13例，联合 elacestrant 22例。单药组患者既往治疗线数中位数为4。77例患者的更新数据将于12月10日公布；新闻稿未披露任何疗效或安全性数据。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un LLM privado puntúa la\nactividad del lupus en notas",
-          "body": "Un LLM de código abierto calcula el índice SLEDAI-2K del lupus desde notas clínicas sin exponer datos de pacientes.",
-          "mini_headline": "Un LLM privado puntúa el lupus",
+          "headline": "Fármaco AI-designed contra KAT6\nestrena datos de fase I en SABCS",
+          "body": "El 10 de diciembre se presentarán los datos de fase I del AI-designed MEN2312 de Insilico en cáncer de mama ER+/HER2-.",
+          "mini_headline": "Fármaco AI-designed contra KAT6, en fase I",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "El Índice de Actividad de la Enfermedad del Lupus Eritematoso Sistémico 2000 (SLEDAI-2K) es una herramienta crucial pero laboriosa para el manejo del SLE. Los investigadores desarrollaron un marco de modelo de lenguaje grande (LLM) que preserva la privacidad y es agnóstico al modelo para automatizar la evaluación del SLEDAI-2K a partir de historias clínicas electrónicas del mundo real."
+                "x": "Los resultados preliminares del primer estudio de fase I en humanos (first-in-human) de MEN2312 (ISM5043), un inhibidor oral de KAT6 de molécula pequeña diseñado con la plataforma de IA generativa de Insilico Medicine, se presentarán en una sesión Poster Spotlight del SABCS 2026. Insilico licenció en 2024 los derechos exclusivos mundiales al Menarini Group en un acuerdo valorado en más de 500 millones de dólares."
               },
               {
                 "t": "p",
-                "x": "El marco se desarrolló sobre un estándar de referencia de 658 notas clínicas verificado por especialistas y se validó externamente con 56 resúmenes de alta de MIMIC-IV. Se evaluaron siete LLMs de código abierto. El modelo con mejor desempeño, un GPT-OSS-120B de dos capas + verificador, alcanzó un micro-F1 del 94.2% en la clasificación de descriptores y una coincidencia exacta del 86% en las puntuaciones SLEDAI-2K a nivel interno, y del 86.9% y 64% en la validación externa."
+                "x": "El resumen PS5-7 lo presentará el Dr. Seth Wander, del Massachusetts General Hospital, el 10 de diciembre de 2026, y abarca MEN2312 en monoterapia y en combinación con terapia endocrina (elacestrant o fulvestrant) en cáncer de mama avanzado ER+/HER2− tras progresión con terapia endocrina más un inhibidor de CDK4/6."
               },
               {
                 "t": "p",
-                "x": "Al aplicarlo a 2576 notas seriadas de 108 pacientes con SLE, los pacientes que los LLMs identificaron como en actividad baja y sostenida de la enfermedad tuvieron una incidencia significativamente menor de enfermedad renal crónica en estadio 3, terapia de reemplazo renal y hospitalización durante 18.3 años de seguimiento."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "medcity-young-adults-ai-health-advice",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "젊은 성인일수록\n건강 조언은 AI에",
-      "body": "Harris Poll 조사에서 Gen Z 10명 중 셋꼴로 AI 챗봇을 믿었다.",
-      "mini_headline": "젊은 층, 건강 조언은 AI에",
-      "tool": "Medicine",
-      "source": "MedCity News",
-      "url": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "p",
-            "x": "새 조사에서 젊은 성인일수록 건강 조언을 AI 챗봇이나 소셜미디어에서 찾는 경향이 강했다. 연령대와 상관없이 성인들은 언제 어디서 진료를 받을지 정하는 데 애를 먹기도 했다."
-          },
-          {
-            "t": "img",
-            "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-            "cap": ""
-          },
-          {
-            "t": "p",
-            "x": "The Harris Poll과 Conduit Health Partners가 새로 낸 조사에 따르면 Gen Z 성인(18-29세) 10명 중 세 명 가까이가 AI 챗봇을 믿을 만한 건강 정보원으로 꼽았다. 베이비붐 세대(Baby Boomers, 62-80세)는 6%에 그쳤다. 소셜미디어로 건강 정보를 얻는 데 거부감이 없다는 응답도 Gen Z는 26%, Baby Boomers는 1%였다."
-          },
-          {
-            "t": "p",
-            "x": "간호사 주도 헬스케어 솔루션 기업 Conduit Health Partners가 의뢰해 2026년 10월 U.S.(미국) 성인 2,003명에게 물은 이번 조사에서, 지난 한 해 건강 문제를 겪은 성인의 74%가 어디서 진료를 받을지 정하기 어려웠다고 답했다. Gen Z 응답자는 적절한 진료 장소를 몰라 망설인 비율이 Boomers의 두 배를 넘었고(42% 대 19%), 26%는 달리 갈 곳을 몰라 응급실을 찾은 적이 있었다."
-          },
-          {
-            "t": "p",
-            "x": "응답자의 78%는 24시간 의료 상담 전화를 쓸 것 같다고 답했다. Conduit Health Partners의 Cheryl Dalton-Norman 사장은 “증상이 있을 때는 어떤 디지털 출발점이든 임상의에게 이어지는 명확하고 쉬운 경로를 제공해야 한다”고 말했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Survey: younger adults lean\non AI for health advice",
-          "body": "A Harris Poll survey for Conduit Health Partners finds nearly three in 10 Gen Z adults trust AI chatbots on health.",
-          "mini_headline": "Young adults ask AI on health",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "A new survey shows that younger adults are more likely to turn to AI chatbots or social media for health advice, and that adults of all ages sometimes struggle with knowing when and where to seek medical care."
-              },
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "New research from The Harris Poll and Conduit Health Partners shows that nearly three in 10 Gen Z adults (ages 18-29) consider AI chatbots a trusted source of health information, compared with just 6% of Baby Boomers (ages 62-80). 26% of Gen Z respondents were comfortable getting health information from social media, compared with just 1% of Baby Boomers."
-              },
-              {
-                "t": "p",
-                "x": "The survey of 2,003 U.S. adults, conducted in October 2026 on behalf of Conduit Health Partners, a nurse-led healthcare solutions company, found 74% of adults who had a health concern in the past year reported difficulty deciding where to seek care. Gen Z respondents were more than twice as likely as Boomers to be uncertain about the appropriate care setting (42% vs 19%), and 26% had visited an emergency room because they weren’t sure where else to go."
-              },
-              {
-                "t": "p",
-                "x": "78% of respondents said they would likely use a 24-hour medical advice line. “Any digital starting point should offer a clear, easy path to a clinician when symptoms are involved,” said Cheryl Dalton-Norman, president of Conduit Health Partners."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "젊은 성인일수록\n건강 조언은 AI에",
-          "body": "Harris Poll 조사에서 Gen Z 10명 중 셋꼴로 AI 챗봇을 믿었다.",
-          "mini_headline": "젊은 층, 건강 조언은 AI에",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "새 조사에서 젊은 성인일수록 건강 조언을 AI 챗봇이나 소셜미디어에서 찾는 경향이 강했다. 연령대와 상관없이 성인들은 언제 어디서 진료를 받을지 정하는 데 애를 먹기도 했다."
-              },
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "The Harris Poll과 Conduit Health Partners가 새로 낸 조사에 따르면 Gen Z 성인(18-29세) 10명 중 세 명 가까이가 AI 챗봇을 믿을 만한 건강 정보원으로 꼽았다. 베이비붐 세대(Baby Boomers, 62-80세)는 6%에 그쳤다. 소셜미디어로 건강 정보를 얻는 데 거부감이 없다는 응답도 Gen Z는 26%, Baby Boomers는 1%였다."
-              },
-              {
-                "t": "p",
-                "x": "간호사 주도 헬스케어 솔루션 기업 Conduit Health Partners가 의뢰해 2026년 10월 U.S.(미국) 성인 2,003명에게 물은 이번 조사에서, 지난 한 해 건강 문제를 겪은 성인의 74%가 어디서 진료를 받을지 정하기 어려웠다고 답했다. Gen Z 응답자는 적절한 진료 장소를 몰라 망설인 비율이 Boomers의 두 배를 넘었고(42% 대 19%), 26%는 달리 갈 곳을 몰라 응급실을 찾은 적이 있었다."
-              },
-              {
-                "t": "p",
-                "x": "응답자의 78%는 24시간 의료 상담 전화를 쓸 것 같다고 답했다. Conduit Health Partners의 Cheryl Dalton-Norman 사장은 “증상이 있을 때는 어떤 디지털 출발점이든 임상의에게 이어지는 명확하고 쉬운 경로를 제공해야 한다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "調査：若い世代ほど\n健康相談はAI頼み",
-          "body": "Harris Poll調査で、Gen Zの10人に三人近くがAIチャットボットを信頼する。",
-          "mini_headline": "若者は健康相談にAIを使う",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "新たな調査によると、若い成人ほど健康のアドバイスを求めてAIチャットボットやソーシャルメディアに頼る傾向が強く、あらゆる年代の成人がいつ、どこで受診すべきか判断に迷うことがある。"
-              },
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "The Harris PollとConduit Health Partnersの新たな調査では、Gen Zの成人（18-29歳）の10人に三人近くがAIチャットボットを信頼できる健康情報源と考えていた。ベビーブーマー世代（Baby Boomers、62-80歳）ではわずか6%だった。ソーシャルメディアから健康情報を得ることに抵抗がないGen Z回答者は26%で、Baby Boomersでは1%にとどまった。"
-              },
-              {
-                "t": "p",
-                "x": "看護師主導のヘルスケアソリューション企業Conduit Health Partnersの依頼で2026年10月にU.S.（米国）の成人2,003人を対象に実施した調査では、過去一年に健康上の懸念があった成人の74%が、どこで受診するかの判断に苦労したと答えた。Gen Zの回答者が適切な受診先に迷う割合はBoomersの二倍超で（42%対19%）、26%は他に行き先がわからず救急外来を受診したことがあった。"
-              },
-              {
-                "t": "p",
-                "x": "回答者の78%は24時間対応の医療相談ラインを利用すると思うと答えた。Conduit Health PartnersのプレジデントであるCheryl Dalton-Norman氏は「症状がある場合、どのようなデジタルの入り口であっても、臨床医への明確で簡単な道筋を示すべきだ」と述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "调查：年轻人更倾向\n向AI寻求健康建议",
-          "body": "Harris Poll调查显示，每10名Gen Z中近三人在健康问题上信任AI聊天机器人。",
-          "mini_headline": "年轻人向AI问健康",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "一项新调查显示，年轻成年人更倾向于向AI聊天机器人或社交媒体寻求健康建议，而各年龄段的成年人有时都难以判断何时、何地就医。"
-              },
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "The Harris Poll与Conduit Health Partners的新研究显示，每10名Gen Z成年人（18-29岁）中近三人将AI聊天机器人视为可信的健康信息来源，而Baby Boomers（62-80岁）仅为6%。26%的Gen Z受访者愿意从社交媒体获取健康信息，而Baby Boomers仅为1%。"
-              },
-              {
-                "t": "p",
-                "x": "该调查于2026年10月受护士主导的医疗解决方案公司Conduit Health Partners委托，对2,003名U.S.（美国）成年人进行。结果显示，过去一年有健康问题的成年人中，74%表示难以决定去哪里就医。Gen Z受访者不确定合适就医场所的可能性是Boomers的两倍多（42%对19%），26%曾因不知道还能去哪里而前往急诊室。"
-              },
-              {
-                "t": "p",
-                "x": "78%的受访者表示可能会使用24小时医疗咨询热线。Conduit Health Partners总裁Cheryl Dalton-Norman表示：“只要涉及症状，任何数字化入口都应提供一条通往临床医生的清晰、便捷路径。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Encuesta: los adultos jóvenes\nrecurren a la AI para su salud",
-          "body": "Según un sondeo de Harris Poll para Conduit Health Partners, casi tres de cada 10 Gen Z confían en chatbots de AI.",
-          "mini_headline": "Los jóvenes consultan a la AI sobre salud",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Una nueva encuesta muestra que los adultos más jóvenes son más propensos a recurrir a chatbots de AI o a las redes sociales para obtener consejos de salud, y que los adultos de todas las edades a veces tienen dificultades para saber cuándo y dónde buscar atención médica."
-              },
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "Una nueva investigación de The Harris Poll y Conduit Health Partners muestra que casi tres de cada 10 adultos de la Gen Z (de 18-29 años) consideran los chatbots de AI una fuente fiable de información sobre salud, frente a solo el 6% de los Baby Boomers (de 62-80 años). El 26% de los encuestados de la Gen Z se sentía cómodo obteniendo información de salud en redes sociales, frente a solo el 1% de los Baby Boomers."
-              },
-              {
-                "t": "p",
-                "x": "La encuesta a 2,003 adultos de Estados Unidos (U.S.), realizada en octubre de 2026 por encargo de Conduit Health Partners, una empresa de soluciones sanitarias dirigida por personal de enfermería, halló que el 74% de los adultos que tuvieron un problema de salud en el último año tuvo dificultades para decidir dónde buscar atención. Los encuestados de la Gen Z tenían más del doble de probabilidades que los Boomers de no saber cuál era el entorno de atención adecuado (42% frente a 19%), y el 26% había acudido a urgencias por no saber a qué otro lugar ir."
-              },
-              {
-                "t": "p",
-                "x": "El 78% de los encuestados dijo que probablemente usaría una línea de asesoramiento médico de 24 horas. “Cualquier punto de partida digital debería ofrecer un camino claro y sencillo hacia un clínico cuando hay síntomas de por medio”, afirmó Cheryl Dalton-Norman, presidenta de Conduit Health Partners."
+                "x": "A septiembre de 2026 se habían inscrito 88 pacientes: 53 en monoterapia, 13 con fulvestrant y 22 con elacestrant. Los pacientes en monoterapia habían recibido una mediana de 4 líneas de tratamiento previas. Los datos actualizados de 77 pacientes se presentarán el 10 de diciembre; el comunicado no informa cifras de eficacia ni de seguridad."
               }
             ]
           }
         }
       },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "젊은 성인일수록\n건강 조언은 AI에",
-          "body": "Harris Poll 조사에서 Gen Z 10명 중 셋꼴로 AI 챗봇을 믿었다.",
-          "mini_headline": "젊은 층, 건강 조언은 AI에",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "새 조사에 따르면 젊은 성인일수록 건강 조언을 얻으려 AI 챗봇이나 소셜미디어를 찾는 경향이 강하며, 모든 연령대의 성인이 언제 어디서 진료를 받아야 할지 판단하는 데 어려움을 겪기도 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "The Harris Poll과 Conduit Health Partners의 새 조사에 따르면 Gen Z 성인(18-29세) 10명 중 세 명 가까이가 AI 챗봇을 신뢰할 만한 건강 정보원으로 여겼다. 베이비붐 세대(Baby Boomers, 62-80세)는 6%에 그쳤다. 소셜미디어에서 건강 정보를 얻는 데 거부감이 없다는 Gen Z 응답자는 26%로, Baby Boomers의 1%와 대비됐다."
-              },
-              {
-                "t": "p",
-                "x": "간호사 주도 헬스케어 솔루션 기업 Conduit Health Partners의 의뢰로 2026년 10월 U.S.(미국) 성인 2,003명을 대상으로 실시한 이번 조사에서, 지난 한 해 건강 문제가 있었던 성인의 74%가 어디서 진료를 받을지 결정하기 어려웠다고 답했다. Gen Z 응답자는 적절한 진료 장소를 몰라 망설인 비율이 Boomers의 두 배를 넘었고(42% 대 19%), 26%는 달리 갈 곳을 몰라 응급실을 찾은 적이 있었다."
-              },
-              {
-                "t": "p",
-                "x": "응답자의 78%는 24시간 의료 상담 전화를 이용할 것 같다고 답했다. Conduit Health Partners의 Cheryl Dalton-Norman 사장은 “증상이 있을 때는 어떤 디지털 출발점이든 임상의에게 이어지는 명확하고 쉬운 경로를 제공해야 한다”고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "調査：若い世代ほど\n健康相談はAI頼み",
-          "body": "Harris Poll調査で、Gen Zの10人に三人近くがAIチャットボットを信頼する。",
-          "mini_headline": "若者は健康相談にAIを使う",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "新たな調査によると、若い成人ほど健康のアドバイスを求めてAIチャットボットやソーシャルメディアに頼る傾向が強く、あらゆる年代の成人がいつ、どこで受診すべきか判断に迷うことがある。"
-              },
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "The Harris PollとConduit Health Partnersの新たな調査では、Gen Zの成人（18-29歳）の10人に三人近くがAIチャットボットを信頼できる健康情報源と考えていた。ベビーブーマー世代（Baby Boomers、62-80歳）ではわずか6%だった。ソーシャルメディアから健康情報を得ることに抵抗がないGen Z回答者は26%で、Baby Boomersでは1%にとどまった。"
-              },
-              {
-                "t": "p",
-                "x": "看護師主導のヘルスケアソリューション企業Conduit Health Partnersの依頼で2026年10月にU.S.（米国）の成人2,003人を対象に実施した調査では、過去一年に健康上の懸念があった成人の74%が、どこで受診するかの判断に苦労したと答えた。Gen Zの回答者が適切な受診先に迷う割合はBoomersの二倍超で（42%対19%）、26%は他に行き先がわからず救急外来を受診したことがあった。"
-              },
-              {
-                "t": "p",
-                "x": "回答者の78%は24時間対応の医療相談ラインを利用すると思うと答えた。Conduit Health PartnersのプレジデントであるCheryl Dalton-Norman氏は「症状がある場合、どのようなデジタルの入り口であっても、臨床医への明確で簡単な道筋を示すべきだ」と述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "调查：年轻人更倾向\n向AI寻求健康建议",
-          "body": "Harris Poll调查显示，每10名Gen Z中近三人在健康问题上信任AI聊天机器人。",
-          "mini_headline": "年轻人向AI问健康",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "一项新调查显示，年轻成年人更倾向于向AI聊天机器人或社交媒体寻求健康建议，而各年龄段的成年人有时都难以判断何时、何地就医。"
-              },
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "The Harris Poll与Conduit Health Partners的新研究显示，每10名Gen Z成年人（18-29岁）中近三人将AI聊天机器人视为可信的健康信息来源，而Baby Boomers（62-80岁）仅为6%。26%的Gen Z受访者愿意从社交媒体获取健康信息，而Baby Boomers仅为1%。"
-              },
-              {
-                "t": "p",
-                "x": "该调查于2026年10月受护士主导的医疗解决方案公司Conduit Health Partners委托，对2,003名U.S.（美国）成年人进行。结果显示，过去一年有健康问题的成年人中，74%表示难以决定去哪里就医。Gen Z受访者不确定合适就医场所的可能性是Boomers的两倍多（42%对19%），26%曾因不知道还能去哪里而前往急诊室。"
-              },
-              {
-                "t": "p",
-                "x": "78%的受访者表示可能会使用24小时医疗咨询热线。Conduit Health Partners总裁Cheryl Dalton-Norman表示：“只要涉及症状，任何数字化入口都应提供一条通往临床医生的清晰、便捷路径。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Encuesta: los adultos jóvenes\nrecurren a la AI para su salud",
-          "body": "Según un sondeo de Harris Poll para Conduit Health Partners, casi tres de cada 10 Gen Z confían en chatbots de AI.",
-          "mini_headline": "Los jóvenes consultan a la AI sobre salud",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Una nueva encuesta muestra que los adultos más jóvenes son más propensos a recurrir a chatbots de AI o a las redes sociales para obtener consejos de salud, y que los adultos de todas las edades a veces tienen dificultades para saber cuándo y dónde buscar atención médica."
-              },
-              {
-                "t": "img",
-                "src": "https://medcitynews.com/wp-content/uploads/sites/7/2022/01/GettyImages-1275542324.jpg",
-                "cap": ""
-              },
-              {
-                "t": "p",
-                "x": "Una nueva investigación de The Harris Poll y Conduit Health Partners muestra que casi tres de cada 10 adultos de la Gen Z (de 18-29 años) consideran los chatbots de AI una fuente fiable de información sobre salud, frente a solo el 6% de los Baby Boomers (de 62-80 años). El 26% de los encuestados de la Gen Z se sentía cómodo obteniendo información de salud en redes sociales, frente a solo el 1% de los Baby Boomers."
-              },
-              {
-                "t": "p",
-                "x": "La encuesta a 2,003 adultos de Estados Unidos (U.S.), realizada en octubre de 2026 por encargo de Conduit Health Partners, una empresa de soluciones sanitarias dirigida por personal de enfermería, halló que el 74% de los adultos que tuvieron un problema de salud en el último año tuvo dificultades para decidir dónde buscar atención. Los encuestados de la Gen Z tenían más del doble de probabilidades que los Boomers de no saber cuál era el entorno de atención adecuado (42% frente a 19%), y el 26% había acudido a urgencias por no saber a qué otro lugar ir."
-              },
-              {
-                "t": "p",
-                "x": "El 78% de los encuestados dijo que probablemente usaría una línea de asesoramiento médico de 24 horas. “Cualquier punto de partida digital debería ofrecer un camino claro y sencillo hacia un clínico cuando hay síntomas de por medio”, afirmó Cheryl Dalton-Norman, presidenta de Conduit Health Partners."
-              }
-            ]
-          }
-        }
+      "i18n_status": {
+        "ko": "fallback"
       }
     }
   ]

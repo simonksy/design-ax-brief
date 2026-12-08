@@ -7149,6 +7149,107 @@
           "x": "MDA-LeukoLens mostró una alta sensibilidad para detectar APs circulantes, y la integración de rasgos morfológicos y de laboratorio mejoró aún más el rendimiento diagnóstico. Los autores afirman que los resultados respaldan el análisis de sangre periférica asistido por AI (AI-assisted) como un enfoque rápido, mínimamente invasivo y escalable para acelerar el reconocimiento de la APL en entornos clínicos diversos."
         }
       ]
+    },
+    "medicine/epic-agent-connectors": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y"
+        },
+        {
+          "t": "p",
+          "x": "Epic, gigante de los historiales clínicos electrónicos, amplía su estrategia de interoperabilidad para que agentes de IA externos accedan a sus datos clínicos a través de su sistema EHR. La compañía prevé introducir capacidades de servidor Model Context Protocol (MCP) en el primer trimestre de 2027, inicialmente sobre sus APIs USCDI FHIR existentes."
+        },
+        {
+          "t": "p",
+          "x": "La medida amplía el lanzamiento en octubre de los \"Connectors\" de Agent Factory, que permiten a los agentes de Epic —Emmie para pacientes, Art para clínicos y Penny para el ciclo de ingresos— acceder a fuentes de datos externas y actuar en aplicaciones de terceros, lo que reduce el trabajo de \"silla giratoria\" (swivel-chair). Los conectores creados por desarrolladores aparecerán en Epic Showroom a partir de marzo de 2027; Epic cobrará a los desarrolladores por distribuirlos."
+        },
+        {
+          "t": "p",
+          "x": "Las capacidades iniciales de MCP serán de solo lectura, pero Epic tiene intención de ampliarlas, lo que podría permitir que agentes externos escriban información de vuelta en Epic, dijo Derek De Young, responsable del desarrollo de Agent Factory. Epic autenticará a los agentes externos con OAuth."
+        },
+        {
+          "t": "p",
+          "x": "\"Creemos que la mejor experiencia será una integrada, en la que esta inteligencia esté incorporada directamente en los flujos de trabajo\", dijo De Young. Un informe de William Blair señala que el enfoque sitúa a los agentes de Epic como la capa de orquestación, de modo que las aplicaciones de terceros podrían funcionar cada vez más como herramientas utilizadas por la IA de Epic."
+        }
+      ]
+    },
+    "medicine/mfds-ai-drugdev-guideline": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Mientras las farmacéuticas y biotecnológicas surcoreanas amplían el uso de la inteligencia artificial (IA) en el desarrollo de medicamentos, el Ministerio de Seguridad de Alimentos y Medicamentos (MFDS) ha elaborado un borrador de guía titulado 'Consideraciones para el desarrollo de medicamentos con inteligencia artificial (IA)' y lo ha sometido a consulta. Las observaciones del sector se recibirán hasta el día 10."
+        },
+        {
+          "t": "img",
+          "src": "https://pdscdn.medicaltimes.com/NewsPhoto/20261208/1796714939.png",
+          "cap": "El Ministerio de Seguridad de Alimentos y Medicamentos prepara una guía para despejar la incertidumbre regulatoria en el desarrollo de medicamentos con IA. (Imagen generada por IA)"
+        },
+        {
+          "t": "p",
+          "x": "Complementa la guía de 2024 y expone la evaluación de credibilidad del modelo y la gestión de su ciclo de vida necesarias cuando los resultados de la IA se usan como base regulatoria. El procedimiento de evaluación de credibilidad se divide en 7 etapas: ▲definir la pregunta de interés ▲definir el contexto de uso ▲evaluar el riesgo del modelo ▲elaborar un plan para asegurar la credibilidad ▲ejecutar el plan de evaluación ▲documentar los resultados y las desviaciones del plan ▲determinar la idoneidad del modelo. El riesgo del modelo se calificará como bajo, medio o alto."
+        },
+        {
+          "t": "p",
+          "x": "Para los ensayos clínicos confirmatorios de fase tardía, recomienda fijar el preprocesamiento y el modelo de IA antes del cierre de la base de datos y el desenmascaramiento, y documentarlos en el plan de análisis estadístico; además, considera preferible no aplicar aprendizaje incremental durante el ensayo."
+        },
+        {
+          "t": "p",
+          "x": "Aunque se utilicen modelos de IA externos, la responsabilidad de verificar su idoneidad y gestionar el uso de sus resultados recae en el desarrollador y el solicitante. El uso de la IA con el único fin de mejorar la eficiencia del trabajo queda fuera del ámbito de aplicación."
+        }
+      ]
+    },
+    "medicine/artera-tailorx-sabcs": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Investigadores del Mount Sinai Tisch Cancer Center presentarán estudios sobre tratamiento del cáncer de mama, medicina de precisión, inteligencia artificial (IA) y supervivencia en el 2026 San Antonio Breast Cancer Symposium (SABCS), del 8 al 11 de diciembre. Varias presentaciones examinarán la IA multimodal y la patología digital para predecir la recaída del cáncer de mama y el beneficio de la quimioterapia, incluida investigación basada en el ensayo clínico TAILORx."
+        },
+        {
+          "t": "p",
+          "x": "Un resumen de última hora, presentado por Rima Patel, MD, de la Icahn School of Medicine, examina la capacidad del modelo multimodal de patología digital con IA de Artera para identificar el riesgo de metástasis a distancia y de recaída tardía más allá de la puntuación de recurrencia tradicional, en una validación externa de TAILORx (presentación oral, Abstract 3415, 9 de diciembre; autor sénior Joseph A. Sparano, MD)."
+        },
+        {
+          "t": "p",
+          "x": "El Dr. Sparano también presentará un modelado multimodal y multitarea de expresión génica derivada de H&E que predice el beneficio de la quimioterapia, el riesgo de recurrencia a distancia y el 21-gene Recurrence Score en TAILORx (presentación rápida, Abstract 2602, 10 de diciembre)."
+        }
+      ]
+    },
+    "medicine/insilico-men2312-sabcs": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los resultados preliminares del primer estudio de fase I en humanos (first-in-human) de MEN2312 (ISM5043), un inhibidor oral de KAT6 de molécula pequeña diseñado con la plataforma de IA generativa de Insilico Medicine, se presentarán en una sesión Poster Spotlight del SABCS 2026. Insilico licenció en 2024 los derechos exclusivos mundiales al Menarini Group en un acuerdo valorado en más de 500 millones de dólares."
+        },
+        {
+          "t": "p",
+          "x": "El resumen PS5-7 lo presentará el Dr. Seth Wander, del Massachusetts General Hospital, el 10 de diciembre de 2026, y abarca MEN2312 en monoterapia y en combinación con terapia endocrina (elacestrant o fulvestrant) en cáncer de mama avanzado ER+/HER2− tras progresión con terapia endocrina más un inhibidor de CDK4/6."
+        },
+        {
+          "t": "p",
+          "x": "A septiembre de 2026 se habían inscrito 88 pacientes: 53 en monoterapia, 13 con fulvestrant y 22 con elacestrant. Los pacientes en monoterapia habían recibido una mediana de 4 líneas de tratamiento previas. Los datos actualizados de 77 pacientes se presentarán el 10 de diciembre; el comunicado no informa cifras de eficacia ni de seguridad."
+        }
+      ]
+    },
+    "medicine/hcv-ehr-screening-ml": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Una proporción considerable de las personas con infección por HCV sigue sin diagnóstico. Investigadores de la University of Florida desarrollaron y validaron algoritmos basados en aprendizaje automático (ML), es decir, algoritmos EHR-based (basados en la historia clínica electrónica), para identificar infecciones por HCV no diagnosticadas específicamente en los entornos de urgencias (ED)/hospitalización y de consulta externa."
+        },
+        {
+          "t": "p",
+          "x": "Con la base de datos de historias clínicas electrónicas all-payer (de todos los pagadores) OneFlorida+, de enero de 2016 a julio de 2023, el modelado incluyó a 356,095 adultos: 74,500 en ED/hospitalización (tasa HCV-positive: 7.31%) y 281,595 en consulta externa (tasa HCV-positive: 1.41%), con 275 predictores a nivel individual y 57 a nivel regional de los 6 meses previos a la prueba."
+        },
+        {
+          "t": "p",
+          "x": "Entre los cuatro algoritmos de ML evaluados, la máquina de gradient boosting (GBM) logró la mayor discriminación en ambas cohortes (C-statistic: ED/hospitalización, 0.931; consulta externa, 0.897). Entre los pacientes con HCV, el 91.47% de la cohorte de ED/hospitalización y el 88.34% de la de consulta externa quedaron dentro de los tres deciles de mayor riesgo."
+        },
+        {
+          "t": "p",
+          "x": "La validación temporal con datos de UF Health (agosto de 2023–julio de 2026; n = 96,554) mostró una discriminación aceptable (C-statistics >0.75), que mejoró tras reentrenar el modelo localmente (>0.8) en ambos entornos. Integrar este modelo en los flujos de trabajo clínicos podría mejorar el cribado dirigido de HCV y la detección de infecciones no diagnosticadas."
+        }
+      ]
     }
   }
 }

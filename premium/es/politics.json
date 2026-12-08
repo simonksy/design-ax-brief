@@ -9447,6 +9447,129 @@
           "x": "El UK no tiene actualmente ninguna legislación que regule específicamente la AI. El diputado (MP) Labour Liam Byrne, presidente de la comisión de empresa del Parlamento, ha sostenido que el UK no está \"indefenso\" para actuar y ha pedido al gobierno que apruebe leyes de seguridad de la AI. El primer ministro Andy Burnham dijo el lunes que la AI estaba \"en el punto de inflexión en el que podría convertirse en una tecnología que cause un daño significativo\"."
         }
       ]
+    },
+    "politics/nyt-spacex-grok-suit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Hacia la medianoche del lunes, The New York Times demandó a SpaceX alegando que su chatbot, Grok, fue diseñado para robar noticias de última hora en tiempo real y reconstruir artículos para mantener a los usuarios pegados a X a costa de NYT. Grok se promociona como sustituto de las noticias y “no funciona como un producto de búsqueda”, alegó NYT."
+        },
+        {
+          "t": "p",
+          "x": "Según la demanda, el chatbot ayuda a los usuarios a saltarse los muros de pago y copia artículos del Times “en tiempo real para fundamentar las respuestas a los usuarios”. En las pruebas de NYT, el modelo Grok 4.7 generó “abundante texto literal” cuando se le dio como instrucción el inicio de un artículo."
+        },
+        {
+          "t": "p",
+          "x": "El portavoz de NYT Graham James acusó a SpaceXSI de robar “millones de nuestras obras protegidas por derechos de autor sin permiso ni compensación”. The Times pide una orden judicial, daños y perjuicios, la restitución de beneficios y una orden para destruir todos los modelos entrenados con sus obras, incluidos Grok 4 y el futuro Grok 5. NYT afirma haber gastado “más de $36 millones en costes de litigios sobre AI generativa”."
+        },
+        {
+          "t": "p",
+          "x": "SpaceX no respondió a la solicitud de comentarios de Ars. Al momento de escribir esto, Musk no se ha pronunciado en X."
+        }
+      ]
+    },
+    "politics/megaspeed-indictment-shao": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&w=2400"
+        },
+        {
+          "t": "p",
+          "x": "El Departamento de Justicia de Estados Unidos (US) sostiene que un ejecutivo tecnológico chino actuó en nombre de Megaspeed para desviar a China los potentes chips de AI de Nvidia. La acusación actualizada, hecha pública hoy, se basa en un caso federal contra otras personas, entre ellas el cofundador de Super Micro Yih-Shyan “Wally” Liaw, acusado de canalizar chips hacia China en violación de las leyes de exportación de US."
+        },
+        {
+          "t": "p",
+          "x": "Los fiscales federales alegan que Shuwei “Sam” Shao ayudó a Megaspeed a adquirir servidores con GPUs de Nvidia mientras coordinaba su envío a China. Megaspeed es la empresa con sede en Singapur que está en el centro del reciente escándalo del CEO de Nvidia, Jensen Huang. La semana pasada, Huang dijo al Congreso: “Creo que Megaspeed no había desviado chips a China”."
+        },
+        {
+          "t": "p",
+          "x": "El DOJ sostiene que Shao conspiró con Liaw y con el empleado de Super Micro Ruei-Tsang “Steven” Chang —ambos acusados en marzo— para desviar los chips de Nvidia a China. Ting-Wei “Willy” Sun, contratista vinculado a Super Micro, también fue acusado en marzo y desde entonces se ha declarado culpable."
+        },
+        {
+          "t": "p",
+          "x": "“Según la acusación sustitutiva, Shuwei ‘Sam’ Shao trabajó en nombre de Megaspeed … para adquirir y desviar a China cantidades masivas de tecnología de U.S.”, afirmó Jamie McDonald, fiscal federal de US para el Southern District of New York."
+        }
+      ]
+    },
+    "politics/eu-quality-jobs-brain-data": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.politico.eu/cdn-cgi/image/width=1160,height=773,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg",
+          "cap": "Un representante de Vertiv observa su maqueta de refrigeración e infraestructura eléctrica para centros de datos en la conferencia de desarrolladores GTC de NVIDIA en Washington, el 3 de diciembre de 2026. | Brendan Smialowski/AFP via Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "BRUSSELS — La Comisión Europea estudia restringir la capacidad de los empleadores de usar inteligencia artificial para rastrear la actividad cerebral de los trabajadores. La Quality Jobs Act, cuya presentación está prevista para la próxima semana, prohibirá el uso de AI para procesar datos cerebrales de los trabajadores “para evaluar sus capacidades cognitivas o vigilar su estado cognitivo de actividad”, según tres borradores sin fecha consultados por POLITICO."
+        },
+        {
+          "t": "p",
+          "x": "Dos de los borradores incluyen excepciones; por ejemplo, cuando vigilar la fatiga, la concentración o los niveles de estrés es necesario para garantizar la seguridad de una persona. Expertos y reguladores han advertido de que los dispositivos de escaneo cerebral también permitirían a los empleadores vigilar la productividad de los trabajadores. Un borrador establece que una “persona física”, y no una AI, debe decidir si se despide a un trabajador o se adoptan otras medidas disciplinarias."
+        },
+        {
+          "t": "p",
+          "x": "La vicepresidenta ejecutiva Roxana Mînzatu supervisa la ley. ETUC, que representa a 45 millones de trabajadores, pidió a la Comisión que retrase su publicación “hasta que la legislación esté a la altura de su nombre”."
+        }
+      ]
+    },
+    "politics/csat-ai-ban-judiciary": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
+          "cap": "La presidenta de la Comisión de Legislación y Justicia, Seo Young-kyo, dirige la reunión"
+        },
+        {
+          "t": "p",
+          "x": "Un proyecto de ley que suspende durante 10 años el derecho a examinarse de los aspirantes que cometan fraude grave en el Examen de Aptitud Académica Universitaria (CSAT, suneung) superó el día 8 la Comisión de Legislación y Justicia de la Asamblea Nacional. La comisión celebró ese día una sesión plenaria y aprobó la reforma de la Ley de Educación Superior con ese contenido."
+        },
+        {
+          "t": "p",
+          "x": "La reforma anula el examen de quien cometa fraude grave en el suneung o en las pruebas de admisión propias de cada universidad, y suspende su derecho a examinarse durante 10 años a partir del año siguiente al examen. Se consideran fraude grave las trampas con dispositivos electrónicos y de comunicación como la inteligencia artificial (AI), la suplantación en el examen y la filtración de preguntas. En casos como la simple 'posesión' de un dispositivo de comunicación, se anula el examen de ese año y se suspende el derecho a examinarse durante 1 año."
+        },
+        {
+          "t": "p",
+          "x": "La llamada 'Ley Dohyun' (reforma de la Ley de Responsabilidad por Productos), que alivia la carga de la prueba de las víctimas en casos como los accidentes por presunta aceleración súbita de vehículos, también superó ese día la comisión. También se tramitaron, entre otros, los proyectos sobre la policía judicial especial del Servicio Nacional de Seguro de Salud, la ley especial de traslado del aeropuerto militar de Gwangju y el límite de 400만원 (wones) para los fondos depositados de los reclusos."
+        }
+      ]
+    },
+    "politics/california-becker-ai-control-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://imagedelivery.net/wKQ19LTSBT0ARz08tkssqQ/www.courthousenews.com/2024/03/artificial-intelligence-conception.jpg/w=1218,h=731,fit=scale-down",
+          "cap": "Representación conceptual de la inteligencia artificial, AI, en un chip informático. (Jernej Furman/Wikimedia Commons via Courthouse News)"
+        },
+        {
+          "t": "p",
+          "x": "SACRAMENTO, Calif. (CN) — El senador estatal Josh Becker presentó el lunes, frente al Capitolio estatal (Capitol), la Keeping Human Control of AI Act en el primer día de la sesión legislativa 2027-28, y expuso sus tres componentes principales: transparencia, rendición de cuentas y límites de velocidad."
+        },
+        {
+          "t": "p",
+          "x": "El proyecto exigiría a los desarrolladores de AI de frontera informar periódicamente cómo asignan la capacidad de cómputo entre objetivos como seguridad, investigación y diseño. La Oficina de Servicios de Emergencia del Gobernador de California (California Governor’s Office of Emergency Services) revisaría esos informes y podría imponer límites si determina que el desarrollo de la AI corre el riesgo de avanzar demasiado rápido."
+        },
+        {
+          "t": "p",
+          "x": "“Creemos que la tecnología debe desarrollarse de forma responsable y en beneficio de todos”, dijo el demócrata de Menlo Park, y añadió: “Simplemente avanza demasiado rápido”."
+        },
+        {
+          "t": "p",
+          "x": "Sneha Revanur, fundadora de la organización sin fines de lucro de defensa de la AI Encode AI, patrocinadora del proyecto, afirmó que la AI puede mejorar sus propias capacidades mediante la automejora recursiva y que las empresas de AI no muestran señales de autorregulación mientras la acción federal sigue estancada. Los partidarios citaron el ataque de Hugging Face de este verano, en el que modelos de AI explotaron una vulnerabilidad de software para acceder a internet."
+        },
+        {
+          "t": "p",
+          "x": "Leonie Koessler, del Secure AI Project, otro de los patrocinadores, defendió exigir a las empresas de AI que revelen cuánta capacidad de cómputo dedican a la automejora recursiva y limitar esa asignación."
+        },
+        {
+          "t": "p",
+          "x": "El fiscal general del estado, Rob Bonta, calificó el proyecto como una “política del primer día” (Day One policy) para la nueva Legislatura. Aunque Bonta acogería con agrado una acción federal sobre la regulación de la AI, no espera ninguna de la administración Trump."
+        }
+      ]
     }
   }
 }

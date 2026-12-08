@@ -14450,6 +14450,139 @@
           "x": "茄子于12月6日0时左右道歉，称隐瞒使用AI的事实继续对战既不公平也很失礼。其宣布结束排位赛挑战，并暂缓公开发布AI及模型。运营方正在就使用AI的游戏行为进行事实核查，并将根据确认的事实商讨应对措施。"
         }
       ]
+    },
+    "games/bafta-games-ai-eligibility": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.videogameschronicle.com/files/2020/03/BAFTA-games-2020-scaled.jpg"
+        },
+        {
+          "t": "p",
+          "x": "BAFTA向VGC表示，不会因为游戏在开发中使用了生成式AI就认定其没有获奖资格。在一篇即将发布的采访中，BAFTA Games委员会主席Charu Desodt阐述了BAFTA在这一争议激烈问题上的立场。"
+        },
+        {
+          "t": "p",
+          "x": "“是的，BAFTA对AI确实有立场，”Desodt对VGC说。“AI非常棘手，因为它涵盖了一整套技术。但BAFTA的标准是卓越，真正看重的是人在构思、塑造和创作作品过程中的贡献。”"
+        },
+        {
+          "t": "p",
+          "x": "被问及BAFTA是否会对披露使用生成式AI的游戏实施一刀切禁令时，Desodt说：“重点确实在于人在完成最终成果的构思、实现和塑造过程中的贡献。”“BAFTA是类别资格的裁定者，必要时可以要求提供更多信息。”"
+        },
+        {
+          "t": "p",
+          "x": "上个月，在Big Walk的开发商House House表示少量使用了LLMs之后，Independent Games Festival评委表示将“拒绝为任何以任何方式使用生成式AI的游戏投票”。周二，玩家在Ubisoft的Rayman Legends Retold中发现了一条隐藏的anti-AI信息；十一月，Ubisoft成立了专注于在游戏开发中使用生成式AI的工作室Motherbrain。"
+        }
+      ]
+    },
+    "games/rayman-retold-ai-protest": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt41902b81da0887d4/6b183bb7b4fd7e1f542a7bdb/raymanlegendsretold.jpg?width=1280&auto=webp&quality=80&disable=upscale",
+          "cap": "图片来源：Ubisoft"
+        },
+        {
+          "t": "p",
+          "x": "Ubisoft最新的Rayman作品Rayman Legends: Retold中被发现藏有一段包含anti-AI信息的简短讲话。尽管它隐藏得极深，只能通过游戏内代码触发，这段信息还是在网上被人发现，内容似乎是在批评发行商Ubisoft持续投资并热衷于在游戏开发中使用AI。"
+        },
+        {
+          "t": "p",
+          "x": "用户Got4n在X上发布了一段代码触发后的视频，讲话由游戏的屏幕文字朗读无障碍设置读出：“调试字符串。仅供开发使用，但既然你听到了……你以为开发者是什么，只是数字吗？是你棋盘上为了增加收益就能随手丢弃的棋子吗？开发者是人，没有开发者就没有游戏。你想训练多少AIs都行，但你的游戏永远达不到同样的爱、灵魂和热情。所以，下次你想取消远程办公时，请好好想想。好吧，我们不会再和你在一起了，因为我们已经在离开你，留你独自一人。那么，再见，感谢所有的Sheentaro。”"
+        },
+        {
+          "t": "p",
+          "x": "这段代码目前只在PlayStation 5和PC上得到确认；同样的按键代码在Xbox和Switch 2上无效。Ubisoft最近拆分出新部门Motherbrain，专注于AI游戏开发。"
+        }
+      ]
+    },
+    "games/ctw-g123-ai-tools": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.4gamer.net/games/991/G999101/20261208053/SS/001.jpg"
+        },
+        {
+          "t": "p",
+          "x": "运营Web游戏平台“G123.jp”的CTW于2026年12月8日宣布，作为“The State of G123 2026”的一部分，将向全球游戏开发商开放平台，并首次向外部企业提供其内部开发的AI工具。"
+        },
+        {
+          "t": "p",
+          "x": "“G123.AI”是CTW在自身业务中开发并运营的一系列AI业务服务，共提供4项：G123 CS（AI客服，内部数据显示93〜96%的咨询无需人工处理即可解决）、G123 P（AI人事、招聘与薪资）、G123 A（AI任务与时间管理）、G123 T（可同时以最多31种语言发布的AI翻译与本地化）。"
+        },
+        {
+          "t": "video",
+          "yt": "6cIAV7MjGAY"
+        },
+        {
+          "t": "p",
+          "x": "通过“G123 Developer Center”，外部工作室也可以将HTML5作品直接发布到累计玩家超过3亿5,000万人的平台上。借助可自动完成代码分析、SDK集成和联调测试等工作的AI导入支持，目标是把通常需要数周的接入工作缩短到几小时。"
+        },
+        {
+          "t": "p",
+          "x": "此外，CTW还推出了可代替玩家完成游戏内例行操作的选择加入式AI助手“GG Helper”。G123.AI的价格及开通方式将于近期公布。"
+        }
+      ]
+    },
+    "games/lepoly-sketchfab-founders": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/content/8e/images/6b17f7052371d/widen_920x0.jpg"
+        },
+        {
+          "t": "p",
+          "x": "我们与Alban Denoyel和Cédric Pinson聊了聊lepoly，这个新平台具备AI-powered视觉搜索、自动场景设置、批量上传和3D模型版本对比等功能。"
+        },
+        {
+          "t": "p",
+          "x": "Cédric Pinson在离开收购了Sketchfab的Epic Games后，随即独自开始打造lepoly；开发于2026年2月启动，历时约10个月。“Sketchfab专注于发布，”他说。“lepoly则面向整体的3D资产管理。”"
+        },
+        {
+          "t": "video",
+          "yt": "5nI43lZY2ls"
+        },
+        {
+          "t": "p",
+          "x": "功能包括带叠加式可视化差异对比的版本管理、按外观进行的AI搜索（搜索“红色汽车”，无论文件如何命名，都能找出库中所有红色汽车）、细粒度权限、搭配场景预设的1,000个资产批量上传、自动场景设置、最大2 GB的文件、WebGPU支持以及路径追踪。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/content/20/images/6b17b9ee1eb79/widen_920x0.png"
+        },
+        {
+          "t": "p",
+          "x": "“AI让我们能快得多，有利也有弊，”Pinson说。接下来的计划包括：可通过脚本和AI驱动平台的API与MCP服务器、注释和审阅工具，以及Gaussian splat支持。"
+        }
+      ]
+    },
+    "games/epic-sweeney-allin-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80"
+        },
+        {
+          "t": "p",
+          "x": "围绕Fortnite使用AI的指责在周末持续升温后，Epic Games掌门人Tim Sweeney表示，公司“全力押注AI”。"
+        },
+        {
+          "t": "p",
+          "x": "随着Fortnite Infinite上线，玩家们担心AI可能被用于制作角色设计、新地图Barrier Bay等内容。AI在Fortnite过去或现在的开发中如何被使用，目前尚不清楚。"
+        },
+        {
+          "t": "p",
+          "x": "Sweeney在X上回复粉丝账号@FNBRunderground，驳斥了Epic对AI产生动摇的传言：“正如我们近几个月多次表示的，Epic全力押注AI。凡是能用AI做得更好更快的，我们都会去做。”"
+        },
+        {
+          "t": "p",
+          "x": "@FNBRunderground回复称：“我想很难找到有人认为这样的皮肤比贵公司不用AI工具设计的任何作品更好！”"
+        },
+        {
+          "t": "p",
+          "x": "这波反弹紧随Fortnite史上最盛大的周末而来：超过1900万名玩家参与了Out of Time活动，创下其同时在线人数峰值纪录。Sweeney曾在10月称，Valve和Steam的AI内容披露是一种“政治行为”。"
+        }
+      ]
     }
   }
 }

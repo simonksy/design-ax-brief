@@ -4448,37 +4448,72 @@
   {
    "url": "https://actualitte.com/article/135723/droit-justice/project-borders-apple-accuse-d-avoir-numerise-des-livres-pour-entrainer-ses-ia",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Apple, 책 스캔해 AI(IA) 학습 의혹 Apple이 2025년 학습용 책을 사들여 스캔하게 했다는 수정 소장이 나왔다.",
    "title": "Project Borders: Apple accusé d'avoir numérisé des livres pour entraîner ses IA",
    "excerpt": "An amended complaint in the consolidated authors' suit against Apple alleges a 2025 'Project Borders' in which contractors bought and scanned books to feed Apple Foundation Models, drawing a parallel with the acquisition/scanning split in Bartz v. Anthropic."
   },
   {
    "url": "https://prtimes.jp/main/html/rd/p/000000031.000126494.html",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "원고를 외부로 안 보내는 만화 제작 앱 Nēmu MetAI Nēmu는 식자를 자동으로 짜고 영·스페인어 번역도 로컬 AI로 한다.",
    "title": "原稿を外に出さずに、写植も翻訳も。MetAI、漫画制作ソフト「Nēmu（ネーム）」を12月に発売",
    "excerpt": "MetAI is releasing Nēmu, a manga production/editing app that automates vertical lettering and translates into English and Spanish with fully local generative AI, so unpublished manuscripts never leave the PC or feed AI training; ¥29,800 for individuals."
   },
   {
    "url": "https://www.boersenblatt.net/news/boersenverein/verlagswissen-im-ki-chat-leitfaden-how-rag-erscheint-neuer-auflage-452333",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Börsenverein, How to RAG 개정판 IG Digital이 How to RAG에 기존 AI 환경 연동 장을 새로 넣었다.",
    "title": "Verlagswissen im KI-Chat: Leitfaden \"How to RAG\" erscheint in neuer Auflage",
    "excerpt": "The Börsenverein's IG Digital has updated its 'How to RAG' guide on making publisher content usable in AI applications, adding a chapter on plugging publisher offerings into existing AI environments."
   },
   {
    "url": "https://www.idboox.com/news-livres/barometre-2026-de-lusage-de-lia-dans-les-maisons-dedition-en-france/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "프랑스 출판사 72% 이미 AI(IA) 활용 2026년 SNE/Sofia 조사에서 출판사 43%는 계약에 AI 조항까지 넣었다.",
    "title": "Baromètre 2026 de l'usage de l'IA dans les maisons d'édition en France",
    "excerpt": "The SNE/Sofia 2026 barometer presented at the Assises: 72% of French publishers now use AI tools, while distrust is also rising and 43% have added AI-specific clauses to publishing contracts."
   },
   {
    "url": "https://www.joongang.co.kr/article/25485482",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "정가 2만1090원 책 AI 학습가 최소 63만원 대한출판문화협회가 12월 14일 여는 AI 학습 도서 플랫폼의 기준가를 정했다.",
    "title": "[단독] 정가 2만원이 '63만원'으로…AI 학습 책 '몸값' 정해졌다",
    "excerpt": "The Korean Publishers Association will launch 'AI PubData' on Dec 14, a platform for licensing author- and publisher-approved books to AI companies for training, with reference prices far above cover price (a ₩20,000 book at ~₩630,000)."
+  },
+  {
+   "url": "https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "How Do You Compare When it Comes to AI Discoverability? (Taming the Crocodile Update)",
+   "excerpt": "Taming the Crocodile research on how AI research-discovery tools affect publishers' usage and visibility, plus GEO practices — with a benchmarking survey for publishers."
+  },
+  {
+   "url": "https://www.hani.co.kr/arti/society/labor/1291141.html",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "[단독] AI로 '딸깍 번역'하고 가짜 번역자까지…저자도 몰랐다",
+   "excerpt": "Humanities publisher Geulhangari machine-translated the entire English original of its recent release 'Divided America' with AI and credited a fake translator with a fabricated résumé; the original author was not told."
+  },
+  {
+   "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "AIに「使われた分だけ払う」はなぜ難しい？ 「許諾済み漫画データセット」は権利者還元の答えになるか",
+   "excerpt": "As Japanese books flow overseas as AI training data, the author examines how revenue is split in a RAG contract they signed themselves, and Visual Bank's 1-million-page manga dataset built with permission from manga artists and publishers, to ask how rights holders can actually be paid."
+  },
+  {
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101976-wiley-s-profits-rise-in-q2-despite-continued-decline-in-learning.html",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Wiley's Profits Rise in Q2 Despite Continued Decline in Learning",
+   "excerpt": "Wiley earned $26m in AI licensing revenue in the quarter (cumulative $150m+ since 2024), signed new AI deals in financial services and healthcare, and plans AI-powered platforms for corporate and academic customers."
+  },
+  {
+   "url": "https://www.techno-edge.net/article/2026/12/08/5933.html",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "KADOKAWAとはてなの小説エディタ「RIKU」、誰でも参加できるオープンベータテスト開始 AIは代筆せず相談役に",
+   "excerpt": "KADOKAWA and Hatena opened RIKU, a novel-writing editor where the AI acts as a sounding board rather than a ghostwriter, to an open beta: no invitation or application needed, with a free plan available."
   }
  ],
  "design": [
@@ -9616,37 +9651,72 @@
   {
    "url": "https://cginterest.com/2026/12/05/aqueduct/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "소재 툴 Aqueduct UE 동기화·MCP 지원 웹용 Aqueduct가 UE 동기화와 MCP를 지원해 AI가 머티리얼을 만든다.",
    "title": "ブラウザで動くマテリアル作成ツール「Aqueduct」、UE同期とMCPに対応",
    "excerpt": "Aqueduct, a browser-based node tool for procedural PBR materials and animated VFX textures, adds Unreal Engine sync and MCP support so AI agents can build materials."
   },
   {
    "url": "https://cginterest.com/2026/12/07/minimax-m4/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "MiniMax M4 공개 코드로 Blender 조작 MiniMax M4는 Blender와 UE5를 코드로 다뤄 3D와 게임을 만든다.",
    "title": "MiniMax M4 が登場！Blender や UE5 をコードで操作し3Dやゲームを作成",
    "excerpt": "MiniMax released M4, a large language model that drives Blender, CAD, Three.js and Unreal Engine 5 through code to build 3D models, games and video."
   },
   {
    "url": "https://develop3d.com/visualisation/figaro-ai-assistant-gets-boost-in-new-figurement-release/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Figurement 겨울판 Figaro AI 강화 Figurement가 Figaro AI를 키우고 Rhino 동기화를 더했다.",
    "title": "Figaro AI assistant gets boost in new Figurement release",
    "excerpt": "Figurement's winter release for product-design visualisation adds live Rhino sync, wood grain tools, real caustics and see-through renders, and expands Figaro, its integrated AI assistant."
   },
   {
    "url": "https://runway.com/news/customers/gpj",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "GPJ, Runway로 글로벌 행사 미리 본다 George P. Johnson은 Runway로 3D 구상을 시공 전 영상화한다.",
    "title": "Inside How GPJ Previsualizes Global Events with Runway",
    "excerpt": "Experiential agency George P. Johnson's creative teams use Runway to previsualize client work, blocking out event spaces and generating renders, lighting and motion before build."
   },
   {
    "url": "https://www.etnews.com/20261207000319",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "우아한형제들, AI로 디자인·개발 간극 좁힌다 우아한형제들은 디자인 시스템을 AI와 연결해 고유 원칙을 이해시키고 있다.",
    "title": "우아한형제들, AI로 디자인·개발 간극 좁힌다",
    "excerpt": "배달의민족 운영사 우아한형제들이 자사 디자인 시스템을 AI와 연결해 디자인·개발 협업 방식을 발전시켜 온 경험을 공개했다. AI가 기업 고유의 디자인 원칙과 맥락을 이해하도록 만드는 것이 핵심이라는 설명이다."
+  },
+  {
+   "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "nurb Releases Free iPhone and iPad App for Designing 3D Printable Parts Through AI Chat",
+   "excerpt": "nurb has released version 1.2.0 of its free iPhone and iPad app, which lets users request 3D printable parts from an AI agent by typing, dictating or sending a photo, then view the result in 3D."
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "excerpt": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits."
+  },
+  {
+   "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "How To Make Your Design System Documentation AI-Ready",
+   "excerpt": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page."
+  },
+  {
+   "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "The human-centered approach designers bring to AI evals",
+   "excerpt": "Designers should help define what 'good' means in AI evals — task completion, accuracy, safety, edge cases and consistent experience — instead of being brought in only after developers and PMs set the criteria."
+  },
+  {
+   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Canva's new AI agent can design across its entire platform",
+   "excerpt": "Cora is an upgrade over Canva’s AI assistant."
   }
  ],
  "gadgets": [
@@ -14378,30 +14448,51 @@
   {
    "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/ai-vibe-coding-used-to-bring-olympus-compact-mirrorless-camera-back-from-the-dead",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "바이브 코딩으로 되살린 PEN E-P1 한 레딧 사용자가 AI 바이브 코딩으로 고장 난 PEN E-P1을 살려냈다.",
    "title": "AI vibe coding used to bring Olympus compact mirrorless camera back from the dead",
    "excerpt": "A Redditor used AI to give a faulty Olympus PEN E-P1 the kiss of life."
   },
   {
    "url": "https://www.digitaltrends.com/wearables/apple-watch-ai-listening-features-legal-scrutiny/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Apple Watch AI 청취에 미국 두 주 조사 미국 두 주가 Apple Watch AI 청취 기능의 사생활 침해를 문제 삼았다.",
    "title": "Apple's AI listener on its smartwatches has two US states spooked over privacy concerns",
    "excerpt": "With the introduction of its new smartwatches earlier this year, Apple announced a couple of new audio intelligence features. Two of the most notable additions to the suite are Live Rewind and Siri Recap. The former acts somewhat like a memory that recalls what was said in the previous 15 seconds."
   },
   {
    "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "ChatGPT·Claude HomeView에 온다 iOS 27.3 후보판이 HomeView에 음성 AI 앱 실행 플래그를 켰다.",
    "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
    "excerpt": "Claude, ChatGPT, and other AI apps are coming to the HomeView with the launch of the 27.3 software, according to information shared by code expert pdfu and confirmed by MacRumors. The iOS 27.3 release candidate turns on a feature flag that activates voice-based conversational apps on the HomeView."
   },
   {
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Claude가 조종한 $100 드론이 그림 찾아 Claude가 Tello로 문을 지났지만 5.6초씩 생각해 단계당 9초 걸렸다.",
    "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
    "excerpt": "Developer Oleksandr Gorpynich had Anthropic's Claude fly a Ryze Tello drone through a doorway to find a picture on a wall."
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Nothing's $199 notetaking earbuds are the company's first bet at AI productivity",
+   "excerpt": "Nothing launched Ear (note), $199 earbuds paired with a recording case and its Essential AI app that transcribe and summarize meetings; the company says it chose earbuds because people already carry them."
+  },
+  {
+   "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Dex is making its AI language learning camera even more useful for kids",
+   "excerpt": "The $279 Dex Pro is a lighter version of the kids' AI camera that teaches languages from photos of objects, adding a noise-cancelling mic, voice notes and AI story reading across 16 languages."
+  },
+  {
+   "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Amazon's testing delivery robots that will carry packages to your door",
+   "excerpt": "After acquiring physical-AI robotics company RIVR, Amazon is field-testing legged delivery robots in Austin that carry packages from the van to customers' doors alongside drivers."
   }
  ],
  "games": [
@@ -18937,37 +19028,72 @@
   {
    "url": "https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "InGame Job 조사 유럽 스튜디오 AI 활용 InGame Job 2026 보고서가 유럽 게임업계 연봉·AI·근무 환경을 짚었다.",
    "title": "2026 Game Industry Report: Salaries, Job Security & AI Adoption",
    "excerpt": "Explore InGame Job's full report on salaries, AI adoption, and working conditions across the European games industry."
   },
   {
    "url": "https://automaton-media.com/articles/newsjp/20261205-482984/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "GTA6 PC 이식 제작자 Claude 악용 체포설 GTA6 PC 이식 제작자 체포 사유가 저작권 아닌 Claude 악용이라고 한다.",
    "title": "『GTA6』の無許可PC版移植作業を手がけていた人物、「逮捕された」との報告。原因は著作権違反……ではなく、「Claudeトークンの不正利用」",
    "excerpt": "12月3日、『グランド・セフト・オートVI（GTA6）』の非公式PC向け移植プロジェクトを手がけていた人物より、開発終了が発表された。しかし開発中止の理由は、Rockstar Gamesからの要請ではなかったようだ。"
   },
   {
    "url": "https://wccftech.com/playstation-6-4k-120-fps-target-sony-adaptive-super-resolution-16x-upscaling/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "AI 업스케일러 연결해 최대 16배 Sony 특허 Sony 특허에 PlayStation 6의 4K 120 FPS용 AI가 담겼다.",
    "title": "PlayStation 6's 4K 120 FPS Target Gets Help From Sony's Adaptive Super Resolution Patent That Chains Upscalers for Up to 16x Upscaling",
    "excerpt": "A newly published Sony patent reveals Adaptive Super Resolution, AI tech that could help the PlayStation 6 comfortably hit 4K 120 FPS."
   },
   {
    "url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Tim Sweeney \"Epic은 AI 올인\" Epic CEO Tim Sweeney는 Fortnite 논란에 AI 올인을 밝혔다.",
    "title": "'Anything We Can Make Better and Faster With AI, We'll Do It' — Epic Boss Tim Sweeney Doubles Down on AI in Fortnite After Players Launch Infinite Accusations",
    "excerpt": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend."
   },
   {
    "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Iron Man AI 고지 몇 시간 만에 삭제 EA의 모호한 Iron Man AI 고지가 몇 시간 만에 Steam서 내려갔다.",
    "title": "Iron Man AI disclosure appears on Steam listing, is removed just a couple hours later",
    "excerpt": "The AI disclosure on Steam was vague to the point of uselessness, but now it's gone."
+  },
+  {
+   "url": "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Sketchfab founders are back with a new 3D platform called lepoly",
+   "excerpt": "Alban Denoyel and Cedric Pinson launched lepoly, a 3D asset management platform with AI-powered visual search, automated scene setup, batch uploads and model version comparison."
+  },
+  {
+   "url": "https://www.4gamer.net/games/991/G999101/20261208053/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "CTW opens G123 platform to game developers worldwide and starts offering its AI tools to outside companies",
+   "excerpt": "CTW is opening its G123 HTML5 game platform to third-party developers globally and launching G123.AI services, offering its in-house generative-AI production tools to external studios."
+  },
+  {
+   "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
+   "excerpt": "Rayman Legends: Retold hides a cheat-code-unlocked message, read by its text-to-speech feature, in which developers protest the use of generative AI over human developers amid Ubisoft's AI push."
+  },
+  {
+   "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Roblox's AI game-making tool is rolling out in the US",
+   "excerpt": "Roblox is rolling out Build, its AI game-creation tool that turns prompts into playable Roblox experiences, to users in the US after an alpha with 1.3M users; a global rollout is planned for 2027."
+  },
+  {
+   "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "BAFTA Awards says games that use AI won't be banned, but 'the emphasis really is on the human contribution'",
+   "excerpt": "BAFTA Games committee chair Charu Desodt told VGC games that disclose generative AI use won't be ineligible for the BAFTA Games Awards; judging emphasises human contribution to origination, realisation and shaping of the work."
   }
  ],
  "marketing": [
@@ -21032,37 +21158,65 @@
   {
    "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Meta, Muse AI 에이전트 EU 출시 Muse는 EU에서 Reels 속 패션 찾기와 수제 선물 쇼핑, 여행 예약을 한다.",
    "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
    "excerpt": "Meta's official post launching the Muse personal AI agent in the EU: it can find fashion from saved Reels, shop handmade gifts and book trips via partner connectors."
   },
   {
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Google Pomelli 사진을 짧은 홍보 영상으로 Pomelli가 사진이나 클립으로 홍보 영상·하이라이트 릴·모션 이미지를 만든다.",
    "title": "Pomelli can now turn your photos and video clips into short promo videos",
    "excerpt": "Google Labs' free AI marketing tool Pomelli adds three video formats - promo videos, highlight reels and motion images - letting small businesses turn a few photos or phone clips into short social promo creative (18+, 202 countries, English)."
   },
   {
    "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Google 채용 공고 Gemini 앱 광고 시사 DeepMind가 GeminiApp Monetization 디렉터를 뽑는다.",
    "title": "So, About Those Gemini Ads: Google Is Hiring to Build Them",
    "excerpt": "A Google DeepMind listing for a director of 'GeminiApp Monetization' lays out an ad system built for the Gemini chatbot, after Google repeatedly said it had no plans for Gemini app ads."
   },
   {
    "url": "https://www.etnews.com/20261207000328",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "K브랜드 짝퉁 적발 최대 AI 사칭엔 AI로 맞선다 K브랜드 위조상품이 생성형 AI 광고까지 동원하자 브랜드들도 AI로 추적에 나섰다.",
    "title": "K브랜드 '짝퉁' 적발·차단 역대 최대…AI 사칭에 AI로 맞선다",
    "excerpt": "K뷰티·K푸드 위조상품 판매에 브랜드 사칭 사이트와 생성형 AI로 만든 광고 영상까지 등장했고, 해외 플랫폼 차단 건수가 역대 최대를 기록했다. 국내 브랜드들은 AI로 가품 판매·사칭 광고를 추적하고 있다."
   },
   {
    "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "GA4 연동하면 매출도 ChatGPT Ads로 GA4를 OpenAI Ads Manager에 연결하면 구매 매출 집계가 공유된다.",
    "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property",
    "excerpt": "A ChatGPT Ads beta links Google Analytics 4 to OpenAI's Ads Manager for attribution comparisons; connecting shares aggregate reports, including purchase revenue, across all traffic sources."
+  },
+  {
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics",
+   "excerpt": "Google Analytics' Gemini-powered Ask Advisor lets marketers review 2026 results conversationally and diagnose campaign performance ahead of 2027 planning."
+  },
+  {
+   "url": "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Adora's new agent reads every ad, drafts the next and waits for a yes",
+   "excerpt": "Adora's beta creative agent analyzes enterprise brands' ads across Meta, TikTok, Pinterest and Reddit, drafts the next creative, and requires human approval before anything ships; post-beta pricing not yet public."
+  },
+  {
+   "url": "https://ppc.land/invoca-lets-brands-pit-ai-agents-against-the-24-hour-sales-callback/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Invoca lets brands pit AI agents against the 24-hour sales callback",
+   "excerpt": "Invoca now lets US customers split leads from Google, Meta, Yelp and Angi forms between human reps and AI agents to A/B test lead follow-up and conversion."
+  },
+  {
+   "url": "https://www.etnews.com/20261208000322",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "가격·배송 다음은 'AI 영상'…쿠팡, 콘텐츠 경쟁 불붙인다",
+   "excerpt": "Coupang is testing AI that turns sellers' product thumbnails into ~5-second motion videos shown automatically to shoppers in appliance/digital and home-interior categories, cutting sellers' shooting and editing costs."
   }
  ],
  "medicine": [
@@ -23162,37 +23316,72 @@
   {
    "url": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "젊은 성인일수록 건강 조언은 AI에 Harris Poll 조사에서 Gen Z 10명 중 셋꼴로 AI 챗봇을 믿었다.",
    "title": "New Research Shows that Younger Adults Lean on AI for Health Advice",
    "excerpt": "A new survey finds younger adults are more likely to turn to AI chatbots or social media for health advice, and that adults of all ages struggle to know when and where to seek care — a gap health systems are being urged to address."
   },
   {
    "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "연방 규제 불투명하자 주가 직접 의료 AI 규칙 각 주가 챗봇 고지·앰비언트 스크라이브·정신건강 등 의료 AI 규칙을 만든다.",
    "title": "States are writing their own playbook as federal health AI rules remain murky",
    "excerpt": "With federal oversight unsettled, states are setting their own rules on health AI, from chatbot disclosure requirements to ambient scribes and AI use in utilization review, leaving providers and vendors facing a patchwork of obligations."
   },
   {
    "url": "https://www.nature.com/articles/s41746-026-03486-5",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "개인정보 지키는 LLM 진료기록으로 루푸스 채점 오픈소스 LLM이 진료기록에서 SLEDAI-2K 점수를 내고 환자 정보는 지킨다.",
    "title": "Automated disease activity assessment in systemic lupus erythematosus using privacy-preserving large language models",
    "excerpt": "A locally deployed, privacy-preserving LLM pipeline scores the SLEDAI-2K lupus disease activity index from clinical notes, automating a labor-intensive assessment rheumatologists use to manage systemic lupus erythematosus."
   },
   {
    "url": "https://www.nature.com/articles/s41746-026-03512-6",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "머신러닝이 찾아낸 숨은 C형 간염 EHR-based 알고리즘이 미진단 C형 간염 환자를 찾아 표적 검사를 돕는다.",
    "title": "AI-guided screening algorithms to identify undiagnosed Hepatitis C in emergency department/inpatient and outpatient settings",
    "excerpt": "Researchers developed and validated machine-learning algorithms on EHR data to flag patients likely to have undiagnosed hepatitis C infection in emergency department, inpatient and outpatient settings, aiming to target HCV testing more efficiently."
   },
   {
    "url": "https://www.prnewswire.com/news-releases/talkspace-launches-tee-for-enterprise-the-clinician-supervised-ai-mental-health-guide-for-organizations-302958278.html",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Talkspace의 AI 가이드 Tee 기업 공급 Talkspace가 AI 정신건강 가이드 Tee를 기업·EAPs·의료기관에 연다.",
    "title": "Talkspace Launches Tee for Enterprise, the Clinician-Supervised AI Mental Health Guide for Organizations",
    "excerpt": "Talkspace, a UHS subsidiary, is extending Tee, its clinician-supervised AI mental health guide, to employers, health plans and specialty-care organizations, pairing AI support between sessions with licensed-therapist oversight and escalation."
+  },
+  {
+   "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
+   "excerpt": "Epic is expanding its AI interoperability strategy with bidirectional connectors that let outside AI agents access clinical data and act inside its EHR, opening clinical workflows to third-party agents as competition with vendors intensifies."
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "SABCS 2026: Insilico-designed, Menarini-licensed KAT6 inhibitor MEN2312 (ISM5043) preliminary Phase I results to be presented",
+   "excerpt": "Per SABCS 2026 abstracts, MEN2312 (ISM5043), an oral KAT6 inhibitor designed with Insilico's generative AI platform and licensed to Menarini, will have preliminary first-in-human Phase I results (monotherapy and with endocrine therapy, ER+/HER2- advanced breast cancer) presented as SABCS Poster Spotlight PS5-7 by MGH's Seth Wander on Dec 10."
+  },
+  {
+   "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "식약처, AI 활용 의약품 개발 가이드라인 마련…모델 신뢰성 평가에 방점",
+   "excerpt": "식약처가 AI를 활용한 의약품 개발 가이드라인을 마련해 AI 산출물을 규제 근거로 쓰기 위한 모델 신뢰성 평가 절차, 후기 임상시험 중 모델 변경, 외부 AI 모델 활용 고려사항을 구체화했다."
+  },
+  {
+   "url": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Mount Sinai at SABCS 2026: external TAILORx validation of Artera multimodal AI digital pathology for distant metastasis and late recurrence",
+   "excerpt": "Late-breaking SABCS 2026 abstract (Rima Patel, Icahn Mount Sinai) tests Artera's multimodal AI digital-pathology model for distant metastasis and late recurrence beyond the 21-gene recurrence score in an external validation of TAILORx - relevant to extended endocrine therapy decisions."
+  },
+  {
+   "url": "https://www.nature.com/articles/s41586-026-11510-7",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "A universal log for medical AI (MedLog)",
+   "excerpt": "Harvard/Clalit-led consortium (with Google DeepMind, Mount Sinai AI Assurance Lab, Kaiser, WHO Europe) introduces MedLog, an open protocol for event-level logging of every medical-AI interaction; hospital pilots surfaced AI performance degradation during severe weather in an attendance-prediction model and increased lab testing after ICU deterioration alerts."
   }
  ],
  "movies": [
@@ -27728,37 +27917,72 @@
   {
    "url": "https://en.sedaily.com/world/2026/12/08/chinas-kling-ai-cuts-animation-effects-work-to-under-a-week",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Kling 장편 애니메이션 효과 작업 일주일 내로 Kling AI가 베이징에서 공개한 장편 애니는 효과 작업을 일주일 안에 끝냈다.",
    "title": "China's Kling AI Cuts Animation Effects Work to Under a Week",
    "excerpt": "Kling AI premiered the feature-length animated film 'Danjia Fengyun' in Beijing on Dec. 4; its generative video model cut special-effects work that normally takes weeks to months to under a week. Off-list source."
   },
   {
    "url": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-vfx-row-ai-saved-rs-3-cr-naga-chaitanya-calls-decision-calculated-10993807/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Vrushakarma 팀 VFX비 줄인 AI샷 옹호 감독은 AI 인터벌 장면으로 CGI보다 Rs 2-3 crore를 아꼈다고 했다.",
    "title": "Vrushakarma VFX row: Director says AI saved Rs 3 cr, Naga Chaitanya calls decision 'calculated'",
    "excerpt": "Telugu film 'Vrushakarma' director Karthik Varma Dandu confirmed AI-generated shots in the interval sequence, saying AI saved Rs 2-3 crore over conventional CGI and sped up delivery; star Naga Chaitanya backed it amid audience backlash over 'AI slop' visuals. Off-list source."
   },
   {
    "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "알리바바 Wan 4.0 AI 영상 45초까지 Fal이 내놓은 Wan 4.0은 소리 있는 영상을 한 번에 45초까지 만든다.",
    "title": "Alibaba's Wan 4.0 makes 45-second AI videos, up from 30 seconds",
    "excerpt": "Fal launched Alibaba's HappyWan (Wan 4.0): up to 45 seconds of video with sound in one pass, up to 70 references (50 images, 10 videos, 10 audio), consistent characters across shots, dialogue in 30+ languages, same price as Wan3.0; Alibaba has not announced it itself. Off-list source."
   },
   {
    "url": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "마블, AI 연기는 거부 도구엔 여지 남겨 파이기는 마블이 생성형 AI를 쓴 적 없고 AI 연기·각본도 원치 않는다고 했다.",
    "title": "Marvel Studios Has 'No Interest in AI' Acting or Scripts but Might Use It for 'Creative Tools,' Says Kevin Feige",
    "excerpt": "Kevin Feige said Marvel Studios has used no generative AI in its films, including 'Avengers: Doomsday', and has no interest in AI-generated performances or scripts, but may adopt AI 'creative tools' once the studio has 'figured that out'."
   },
   {
    "url": "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "귀멸의 칼날 팬 영화 실제 액션에 AI VFX 닉 쇼의 11분 단편은 불에 AI 도구를, 야간 재조명에 Beeble을 썼다.",
    "title": "Live-Action 'Demon Slayer' Fan Film Pairs Practical Fights With AI VFX",
    "excerpt": "Nik Shaw's 11-minute short stars Osric Chau as Rengoku; The Blue Horizon and Digikore Studios handled VFX while AI tools supplied the fire and Beeble relit the footage into deep night."
+  },
+  {
+   "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Fox & Holywater Microdrama Deal Analyzed As Holywater Opens AI Studio",
+   "excerpt": "Deadline reveals microdrama platform Holywater has launched an AI content studio, Holywater Tech Pictures, to develop series, films and short-form content with generative AI for its own My Muse platform and third parties, and has exited AI-assisted VFX firm Jeynix."
+  },
+  {
+   "url": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Vidu Releases S3 Video Models With Limits on Who Can Use Them",
+   "excerpt": "ShengShu released its Vidu S3 family of real-time 1080p video models; developers can run the avatar and video-editing models offline on their own hardware, but the license excludes the US and other markets without written permission."
+  },
+  {
+   "url": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "TrueShort, an AI Streaming Startup Backed by Hollywood Veterans, Unveils Children's Platform Goodwatch, Billing It the AI 'Disney or Netflix' (EXCLUSIVE)",
+   "excerpt": "TrueShort, the AI-native film studio and streaming platform backed by Hollywood veterans, believes it's found the AI version of Netflix for kids."
+  },
+  {
+   "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Boris FX releases SynthEyes 2027",
+   "excerpt": "Boris FX SynthEyes 2027 adds Head Track ML, an AI system that tracks every human head in a shot and generates an animated mesh, plus a SyMCP server for controlling the matchmove tool from AI assistants and a COLMAP exporter for Gaussian splat training."
+  },
+  {
+   "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "ML Motion Inbetweener is a free AI inbetweener for Maya and Blender",
+   "excerpt": "Naughty Dog principal character TD Mauro Lopez released ML Motion Inbetweener, a free local AI add-on for Maya and Blender that generates motion between blocked key poses, with path drawing and style controls so animators keep creative control."
   }
  ],
  "music": [
@@ -32301,37 +32525,72 @@
   {
    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "Suno, 사람이 참여한 곡에 라벨 붙인다 Suno가 사람 참여 곡에 라벨을 붙이지만 AI를 거의 안 썼다는 뜻은 아니다.",
    "title": "Suno wants to redefine what counts as AI-generated music with new label",
    "excerpt": "Suno's planned 'Human-Authored' label marks songs with meaningful human creative input; TechCrunch notes the badge does not mean no or minimal AI was used in creation."
   },
   {
    "url": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "AI-generated 곡 Ivors 2027상 불가 Ivors Academy가 2027년 시상에서 AI-generated 곡을 뺀다.",
    "title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
    "excerpt": "The Ivors Academy confirmed that music containing portions generated by artificial intelligence will be ineligible for its 2027 awards, as part of a wider set of rule changes."
   },
   {
    "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "인디 가수 Zanther, 후렴 두고 Udio 고소 Zanther는 Udio가 후렴을 재현했다며 곡당 최대 $150,000를 청구했다.",
    "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song's chorus from a prompt naming only him",
    "excerpt": "Iowa-based indie artist Zanther has sued Udio, alleging a prompt naming only him produced output recreating his song's chorus; he seeks up to $150,000 per song and destruction of all copies, including those in Udio's datasets."
   },
   {
    "url": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "PitchNet 1.0, 화음 속 음까지 편집 Session Loops의 무료 AGPL PitchNet은 화음 속 음까지 고친다.",
    "title": "Free Polyphonic Pitch Editor, PitchNet 1.0, Now Available",
    "excerpt": "Session Loops released PitchNet 1.0, a free AGPL pitch editor that detects and edits individual notes in polyphonic audio, combining neural pitch detection and resynthesis with a PSOLA engine for vocals."
   },
   {
    "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "AI 곡, 주요 플랫폼서 표시 없이 스트리밍 수백만 재생 AI곡이 Spotify·Apple Music·YouTube엔 무표시다.",
    "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
    "excerpt": "A leaked major-label report seen by the Guardian shows AI-generated tracks with millions of plays streaming unlabelled on Spotify, Apple Music, YouTube, Tidal and Deezer; Apple says it is asking partners to add AI tags, while Deezer labelled most consistently."
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.10455",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music",
+   "excerpt": "The paper frames AI-vocal misuse as real-vs-synthetic singer verification, shows speaker-verification models that work on real singing fail on synthetic vocals, and proposes TIMBRETRACE, which adapts them with mixed real-synthetic supervision to trace which real singer an AI vocal imitates."
+  },
+  {
+   "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Introducing Audio Effects in ElevenCreative",
+   "excerpt": "ElevenLabs added Audio Effects to ElevenCreative: users choose where a voice is, what it is coming through (phone, radio, etc.) and what is happening around it, then generate the processed audio in one AI step, collapsing part of audio post-production."
+  },
+  {
+   "url": "https://magenta.withgoogle.com/magenta-realtime-3",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Magenta RealTime 3: A Full-Duplex Live Accompaniment Model",
+   "excerpt": "Google's Magenta team released Magenta RealTime 3 (MRT3), an open-weights audio-to-audio model that listens to a live input stream and plays along in real time, steerable by style and role. It ships as a macOS app running locally on Apple Silicon via an open-source C++/MLX engine, with code on GitHub and weights on Hugging Face."
+  },
+  {
+   "url": "https://www.androidauthority.com/google-recorder-music-generation-3743580/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Google Recorder officially hands music generation duties over to Gemini",
+   "excerpt": "Google is retiring the song-making tool that Pixel's Recorder app gained with the Pixel 10 and now points users to Gemini, whose music generation tools take over composing from vibes or short samples."
+  },
+  {
+   "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "China Mobile's Migu Music Officially Launches AI Music App MGC — With Voice-Cloning Tools, 'Watermark-Free Downloads'",
+   "excerpt": "Migu Music debuted MGC Music at the 2026 China AI Conference in Chengdu, a 'Chinese style' creation platform offering song/vocal/lyric generation plus AI mastering, voice cloning, audio-to-MIDI and music-video tools, with watermark-free downloads; Migu claims it beats Lyria, Eleven Music and MiniMax Music."
   }
  ],
  "politics": [
@@ -34746,37 +35005,72 @@
   {
    "url": "https://english.kyodonews.net/articles/-/93740",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "일본, 인력난 분야에 AI 도입 목표 설정 일본이 2030년 건설사 50% AI 도입과 규제 약 16,000건 점검을 정했다.",
    "title": "Japan sets AI adoption targets for sectors facing labor shortages",
    "excerpt": "Japan's AI and Digital Transformation Council endorsed an action plan: at least 50% of construction firms by 2030 and hospitals by 2031 using AI, and a review of ~16,000 laws and regulations by March to remove barriers to AI adoption."
   },
   {
    "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "UK AISI 연구 AI 설득력, 전문가 앞서 UK AISI는 80,000명 넘는 연구로 AI 설득력이 전문가보다 높다고 봤다.",
    "title": "What have we learnt about how AI systems can influence people?",
    "excerpt": "AISI's Human Influence team synthesises two years of studies with 80,000+ participants: AI systems can outperform human experts at changing people's views in short text conversations; the post also cites a model using social engineering in a cyber test."
   },
   {
    "url": "https://www.courthousenews.com/california-legislator-seeks-to-hit-the-brakes-on-runaway-ai-development/",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "캘리포니아 법안 프런티어 AI 폭주 겨냥 베커 법안은 프런티어 AI 개발사가 안전·연구·설계별 연산 배분을 보고하게 한다.",
    "title": "California legislator seeks to hit the brakes on runaway AI development",
    "excerpt": "On the first day of California's 2027-28 session, state Sen. Josh Becker introduced the Keeping Human Control of AI Act: frontier developers would report how they allocate compute (safety vs. capability), and Cal OES could impose limits if development advances too quickly. AG Rob Bonta backed it; Encode AI and Secure AI Project sponsor."
   },
   {
    "url": "https://www.techtimes.com/articles/332277/20261207/china-ai-regulation-police-find-training-data-sourcing-labeling-flaws-60-inspected-firms.htm",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "중국 공안, 점검 기업 60%서 AI 데이터 결함 중국 공안부에 따르면 AI 서비스 200개 이상이 사이버보안 보호 인증서가 없다.",
    "title": "China AI Regulation: Police Find Training Data Sourcing, Labeling Flaws at 60%+ of Inspected Firms",
    "excerpt": "China's Ministry of Public Security said police inspections of registered AI services found training-data sourcing/labeling problems at 60%+ of inspected firms and 200+ services lacking classified cybersecurity protection certificates, citing Public Security Order No. 176; apps on registered base models need their own filing."
   },
   {
    "url": "https://www.yna.co.kr/view/AKR20261207128700002",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "공공기관 채용시험 AI 커닝 막는다 재정경제부 가이드라인은 공공기관 채용시험 응시자 전원 금속탐지를 담았다.",
    "title": "공공기관 'AI 커닝' 막는다…채용시험 응시자 전원 금속탐지",
    "excerpt": "재정경제부가 '공공기관 AI·스마트기기 등 활용 부정행위 방지 가이드라인'을 배포했다. 공공기관 채용시험 응시자 전원 금속탐지, 합격 확정 전 성적 이상 징후 분석, 답안지 영구 보존, 경영평가 반영과 응시 제한 기간 확대 검토 등을 담았다."
+  },
+  {
+   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "excerpt": "The New York Times filed a copyright suit against SpaceX's AI unit over Grok, alleging it copies and reconstructs Times reporting in real time; the paper seeks destruction of Grok models trained on its articles."
+  },
+  {
+   "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content",
+   "excerpt": "UK government opens a seven-week consultation on using powers to bring standalone AI chatbots into scope of the Online Safety Act's illegal-content duties and to update those duties."
+  },
+  {
+   "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "EU plans carve-outs on AI monitoring of workers' 'brain data'",
+   "excerpt": "Drafts of the Commission's upcoming Quality Jobs Act would let employers use brain-scanning devices to monitor fatigue but not productivity, setting limits on AI-driven algorithmic management of workers."
+  },
+  {
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "excerpt": "A superseding indictment unsealed in S.D.N.Y. names Megaspeed and adds Chinese executive Shuwei 'Sam' Shao to the case against two former Super Micro executives accused of diverting Nvidia GPU servers to China without a license."
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261208102851001",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "AI 부정행위시 수능 10년 응시제한·도현이법 법사위 통과(종합)",
+   "excerpt": "수능에서 AI 기기 활용 등 중대한 부정행위를 한 수험생의 응시 자격을 10년간 정지하는 고등교육법 개정안이 8일 국회 법제사법위원회를 통과했다."
   }
  ],
  "science": [
@@ -39221,37 +39515,72 @@
   {
    "url": "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "물방울 사진 한 장으로 AI가 표면장력 읽는다 Hawaii의 AiDSA는 표면장력을 0.24 ms에 재며 100배 이상 빠르다.",
    "title": "Researchers use AI to measure the surface tension of droplets 100 times faster than conventional methods",
    "excerpt": "University of Hawaii at Manoa (Yi Zuo) built AiDSA, an AI model trained on hundreds of thousands of simulated droplet shapes that reads surface tension straight from a droplet photo, replacing iterative shape fitting; GPU-batched it takes 0.24 ms per image, >100x faster with closely matching results (Journal of Colloid and Interface Science)."
   },
   {
    "url": "https://techxplore.com/news/2026-12-ai-bedside-manner.html",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "ChatGPT의 맞춤 어조 사용자 신뢰는 그대로였다 NAU 연구에서 수면 상담 중 ChatGPT의 어조 변화는 신뢰를 예측 못 했다.",
    "title": "Why your AI's 'bedside manner' might not matter as much as you think",
    "excerpt": "Northern Arizona University study (Information, Communication & Society): participants held live ChatGPT conversations about sleep problems framed as emotional, practical or mixed; ChatGPT mirrored the framing (more anxious language for distress), but those tone shifts did not predict trust, credibility ratings or willingness to reuse it."
   },
   {
    "url": "https://www.nature.com/articles/s41524-026-02416-z",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "능동학습이 다듬은 고밀도 하드디스크 매체 NIMS가 480개 중 약 14회 만에 5 nm 입자 FePt-BN-C를 찾았다.",
    "title": "Closed-loop optimization of ultra-fine FePt-BN-C granular media via automated data analysis and multi-objective active learning",
    "excerpt": "NIMS (Japan) linked its RDE data platform with the NIMO active-learning software to search sputtering conditions for heat-assisted magnetic recording (HAMR) media; in two search cycles (~14 experiments out of ~480 combinations) it found FePt-BN-C films with ~5 nm grains and coercivity above 2 tesla, a route to >3 Tbit/in^2 hard drives."
   },
   {
    "url": "https://www.nature.com/articles/s42256-026-01347-0",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "단순한 3D 자세 특징이 사회적 지각 설명한다 간결한 3D 자세 특징이 350개 이상 신경망 대다수보다 사회적 판단을 잘 맞혔다.",
    "title": "Simple three-dimensional pose features support human and machine social scene understanding",
    "excerpt": "Qin et al. show a compact set of 3D body-pose features predicts human judgements of social interactions in video better than most of 350+ vision deep networks, improves DNN alignment with humans, and a behavioural experiment with synthetic videos gives causal evidence that 3D pose drives human social perception."
   },
   {
    "url": "https://www.science.org/doi/10.1126/sciadv.aeh2935",
    "date": "2026-12-08",
-   "ko": "",
+   "ko": "컴퓨터 비전이 실시간으로 박막 성장을 조종한다 실시간 전자 회절을 읽는 폐루프가 27회 만에 단일상 산화물 레시피에 수렴했다.",
    "title": "Autonomous epitaxial atomic-layer synthesis via real-time computer vision of electron diffraction",
    "excerpt": "Real-time closed-loop autonomous navigation of a multidimensional pulsed-laser-deposition parameter space, steered by computer vision on RHEED electron-diffraction patterns, to grow phase-pure epitaxial films of a metastable functional oxide with far fewer growth iterations."
+  },
+  {
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "excerpt": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies (virtual-cell/perturbation model; borderline medicine)."
+  },
+  {
+   "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Free tool uses clues from evolution to check AI predictions of protein shapes",
+   "excerpt": "University of Warwick's browser-based CoEVFold uses coevolution across species to audit AlphaFold 3 predictions; it helped identify a 30-unit ring-shaped bacterial channel matching the experimental structure (PLOS Computational Biology)."
+  },
+  {
+   "url": "https://www.nature.com/articles/s41467-026-80678-3",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Machine learning-driven design of copper alloys for improving strength and conductivity",
+   "excerpt": "ML-guided composition screening plus microstructure engineering (elongated grains, radial <111> texture, Cr-rich nanoprecipitates) yields Cu-Cr-Zr wires that improve strength and electrical conductivity at the same time, made and measured experimentally."
+  },
+  {
+   "url": "https://www.nature.com/articles/s42256-026-01367-w",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
+   "excerpt": "ViSNet-PIMA learns long-range interatomic interactions so an AI force field predicts biomolecular energies and forces more accurately than existing approaches, enabling ab initio-quality biomolecular simulation."
+  },
+  {
+   "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
+   "date": "2026-12-09",
+   "ko": "",
+   "title": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
+   "excerpt": "A Chinese team combined diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches for underlying formulas, to derive a model of lunar crater age and degradation rate."
   }
  ]
 }

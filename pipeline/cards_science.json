@@ -1,173 +1,245 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "science",
   "cards": [
     {
-      "id": "nims-hamr-active-learning",
+      "id": "cellgemma-deepmind-cell-response",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "능동학습이 다듬은\n고밀도 하드디스크 매체",
-      "body": "NIMS가 480개 중 약 14회 만에 5 nm 입자 FePt-BN-C를 찾았다.",
-      "mini_headline": "능동학습으로 HAMR 매체 최적화",
+      "headline": "CellGemma가\n항암 치료 세포 반응 예측",
+      "body": "DeepMind의 CellGemma가 세포 반응을 예측해 암 치료 후보를 가린다.",
+      "mini_headline": "CellGemma, 세포 반응 모델링",
       "tool": "Science",
-      "source": "npj Computational Materials (Nature)",
-      "url": "https://www.nature.com/articles/s41524-026-02416-z",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "일본 물질·재료연구기구(NIMS)와 도호쿠대 연구진이 열보조 자기기록(HAMR) 후보 소재인 FePt-BN-C 입상 매체 개발에 자동 데이터 분석과 능동학습 기반 최적화를 결합한 인간 참여형(human-in-the-loop) 프레임워크를 내놓았다."
-          },
-          {
             "t": "img",
-            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-            "cap": "Research Data Express(RDE) 시스템에 구현한 폐루프 최적화 프레임워크 개요도."
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+            "cap": "CellGemma"
           },
           {
             "t": "p",
-            "x": "오픈 액세스 플랫폼 Research Data Express(RDE)가 원시 TEM 이미지와 자화 곡선, XRD 패턴을 자동으로 분석한다. 여기서 뽑은 기술자를 오픈소스 최적화 도구 NIMO에 넣으면 NIMO가 새 스퍼터링 조건을 제안한다. 기판 온도, 증착 속도, N2 유량 등 여섯 가지 변수로 후보 조합 480개가 나왔지만, 초기 시료 60개 가운데 목표에 닿은 것은 하나도 없었다."
+            "x": "Google DeepMind가 오늘 후보 치료제에 세포가 어떻게 반응할지 예측하는 차세대 오픈 파운데이션 모델 CellGemma를 공개했다. 인간 세포의 약물 반응을 모델링하는 이 모델로 연구자는 수천 종의 약물과 유전자 표적을 가상으로 걸러 가장 유망한 치료 전략부터 추려낼 수 있다."
           },
           {
             "t": "p",
-            "x": "시료를 일곱 개씩 넣은 최적화 사이클을 두 번 돌리자 루프는 입자 크기 약 5 nm, 보자력 2 T 초과(최대 2.4 T)인 FePt-BN-C 매체를 찾아냈다. 3 Tbit/in2를 넘는 면기록밀도로 가려면 필요한 범위다. 미세구조 분석과 미소자기 시뮬레이션으로 보면 보자력이 높아진 까닭은 자기 이방성 증가였다."
+            "x": "Gemma 4 E4B 아키텍처를 바탕으로 해 최신 워크스테이션 GPU 한 대로도 바로 돌릴 수 있다. 564M 개가 넘는 세포 상태를 학습했고, 저분자 약물과 사이토카인, CRISPR 유전자 교란은 물론 환자 종양 데이터셋에 담긴 실제 치료에 대한 세포 반응까지 예측한다."
+          },
+          {
+            "t": "p",
+            "x": "크기는 지난해 공개한 27B 모델의 육분의 일에 불과하지만, 단순 통계 평균보다 실제 생물학적 신호를 50% 가까이 더 잡아냈다. 이번 연구의 32개 벤치마크 평가에서 모두 모집단 평균을 넘어선 모델은 CellGemma뿐이었다."
+          },
+          {
+            "t": "p",
+            "x": "연구진은 학술 파트너들과 함께 인간 유전자 약 20,000개와 약물 15,000종을 대상으로 백만 건이 넘는 가상 시뮬레이션을 돌려 종양 세포의 GPNMB 발현을 높일 방법을 찾았다. 우선순위로 꼽힌 약물 여러 개가 갑상선암 세포주에서 GPNMB를 끌어올렸다. 종양 세포를 먼저 전처리한 뒤 인간 GPNMB CAR T 세포와 공동 배양하자 종양 세포가 사라졌다. CAR T 세포만 넣었을 때는 제거되지 않았다."
+          },
+          {
+            "t": "video",
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+          },
+          {
+            "t": "p",
+            "x": "CellGemma는 오픈 Apache 2.0 라이선스로 풀린다. 가중치는 Hugging Face에, 데모는 Google Colab과 Google AI Studio에 올라 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Active learning tunes\ndenser hard-drive media",
-          "body": "An active-learning loop at NIMS found 5 nm-grain FePt-BN-C recording films in about 14 of 480 possible experiments.",
-          "mini_headline": "Active learning tunes HAMR media",
+          "headline": "CellGemma predicts how cells\nrespond to cancer treatments",
+          "body": "DeepMind's CellGemma predicts how human cells respond to candidate treatments to help prioritize cancer therapies.",
+          "mini_headline": "CellGemma models cell responses",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Researchers at Japan's National Institute for Materials Science (NIMS) and Tohoku University present a human-in-the-loop framework that pairs automated data analysis with active-learning-guided optimization for FePt-BN-C granular media, a candidate material for heat-assisted magnetic recording (HAMR)."
-              },
-              {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-                "cap": "Schematic illustration of the closed-loop optimization framework implemented in the Research Data Express (RDE) system."
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+                "cap": "CellGemma"
               },
               {
                 "t": "p",
-                "x": "Within the open-access Research Data Express (RDE) platform, raw TEM images, magnetization curves and XRD patterns are analyzed automatically, and the extracted descriptors feed the open-source NIMO optimizer, which proposes new sputtering conditions. Six parameters, including substrate temperature, deposition rates and N2 flow, gave 480 candidate combinations; none of the 60 initial samples met the targets."
+                "x": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments. By modeling how human cells react to medicines, CellGemma helps researchers screen thousands of drugs and gene targets virtually and prioritize the most promising treatment strategies."
               },
               {
                 "t": "p",
-                "x": "In two optimization cycles of seven samples each, the loop identified FePt-BN-C media with ~5 nm grain size and coercivity exceeding 2 T (up to 2.4 T), ranges relevant to areal-density scaling beyond 3 Tbit/in2. Microstructural analysis and micromagnetic simulations tied the higher coercivity to increased magnetic anisotropy."
+                "x": "Built on the Gemma 4 E4B architecture, it runs directly on a single modern workstation GPU. Trained on more than 564 million cell states, CellGemma predicts how cells react to small-molecule drugs, cytokines, CRISPR genetic perturbations and real-world treatments from patient tumor datasets."
+              },
+              {
+                "t": "p",
+                "x": "At one-sixth the size of our 27B model from last year, CellGemma captures nearly 50% more true biological signal than a simple statistical average, and was the only model in our study to beat the population average across all 32 benchmark evaluations."
+              },
+              {
+                "t": "p",
+                "x": "With academic partners, we ran over a million virtual simulations across nearly 20,000 human genes and 15,000 drugs to find ways to increase expression of GPNMB on tumor cells. Several prioritized drugs increased GPNMB in thyroid cancer cell lines; pretreating the tumor cells before co-culture with human GPNMB CAR T cells eliminated them, while CAR T cells alone could not."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "CellGemma is released under an open Apache 2.0 license, with weights on Hugging Face and demos in Google Colab and Google AI Studio."
               }
             ]
           }
         },
         "ko": {
-          "headline": "능동학습이 다듬은\n고밀도 하드디스크 매체",
-          "body": "NIMS가 480개 중 약 14회 만에 5 nm 입자 FePt-BN-C를 찾았다.",
-          "mini_headline": "능동학습으로 HAMR 매체 최적화",
+          "headline": "CellGemma가\n항암 치료 세포 반응 예측",
+          "body": "DeepMind의 CellGemma가 세포 반응을 예측해 암 치료 후보를 가린다.",
+          "mini_headline": "CellGemma, 세포 반응 모델링",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "일본 물질·재료연구기구(NIMS)와 도호쿠대 연구진이 열보조 자기기록(HAMR) 후보 소재인 FePt-BN-C 입상 매체 개발에 자동 데이터 분석과 능동학습 기반 최적화를 결합한 인간 참여형(human-in-the-loop) 프레임워크를 내놓았다."
-              },
-              {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-                "cap": "Research Data Express(RDE) 시스템에 구현한 폐루프 최적화 프레임워크 개요도."
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+                "cap": "CellGemma"
               },
               {
                 "t": "p",
-                "x": "오픈 액세스 플랫폼 Research Data Express(RDE)가 원시 TEM 이미지와 자화 곡선, XRD 패턴을 자동으로 분석한다. 여기서 뽑은 기술자를 오픈소스 최적화 도구 NIMO에 넣으면 NIMO가 새 스퍼터링 조건을 제안한다. 기판 온도, 증착 속도, N2 유량 등 여섯 가지 변수로 후보 조합 480개가 나왔지만, 초기 시료 60개 가운데 목표에 닿은 것은 하나도 없었다."
+                "x": "Google DeepMind가 오늘 후보 치료제에 세포가 어떻게 반응할지 예측하는 차세대 오픈 파운데이션 모델 CellGemma를 공개했다. 인간 세포의 약물 반응을 모델링하는 이 모델로 연구자는 수천 종의 약물과 유전자 표적을 가상으로 걸러 가장 유망한 치료 전략부터 추려낼 수 있다."
               },
               {
                 "t": "p",
-                "x": "시료를 일곱 개씩 넣은 최적화 사이클을 두 번 돌리자 루프는 입자 크기 약 5 nm, 보자력 2 T 초과(최대 2.4 T)인 FePt-BN-C 매체를 찾아냈다. 3 Tbit/in2를 넘는 면기록밀도로 가려면 필요한 범위다. 미세구조 분석과 미소자기 시뮬레이션으로 보면 보자력이 높아진 까닭은 자기 이방성 증가였다."
+                "x": "Gemma 4 E4B 아키텍처를 바탕으로 해 최신 워크스테이션 GPU 한 대로도 바로 돌릴 수 있다. 564M 개가 넘는 세포 상태를 학습했고, 저분자 약물과 사이토카인, CRISPR 유전자 교란은 물론 환자 종양 데이터셋에 담긴 실제 치료에 대한 세포 반응까지 예측한다."
+              },
+              {
+                "t": "p",
+                "x": "크기는 지난해 공개한 27B 모델의 육분의 일에 불과하지만, 단순 통계 평균보다 실제 생물학적 신호를 50% 가까이 더 잡아냈다. 이번 연구의 32개 벤치마크 평가에서 모두 모집단 평균을 넘어선 모델은 CellGemma뿐이었다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 학술 파트너들과 함께 인간 유전자 약 20,000개와 약물 15,000종을 대상으로 백만 건이 넘는 가상 시뮬레이션을 돌려 종양 세포의 GPNMB 발현을 높일 방법을 찾았다. 우선순위로 꼽힌 약물 여러 개가 갑상선암 세포주에서 GPNMB를 끌어올렸다. 종양 세포를 먼저 전처리한 뒤 인간 GPNMB CAR T 세포와 공동 배양하자 종양 세포가 사라졌다. CAR T 세포만 넣었을 때는 제거되지 않았다."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "CellGemma는 오픈 Apache 2.0 라이선스로 풀린다. 가중치는 Hugging Face에, 데모는 Google Colab과 Google AI Studio에 올라 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "能動学習で磨く\n高密度ハードディスク媒体",
-          "body": "NIMSの能動学習は480通り中約14回の実験で5 nm粒径のFePt-BN-C膜を得た。",
-          "mini_headline": "能動学習でHAMR媒体を最適化",
+          "headline": "CellGemma、\nがん治療への細胞反応を予測",
+          "body": "DeepMindのCellGemmaはヒト細胞の治療反応を予測し、がん治療の選定を助ける。",
+          "mini_headline": "CellGemma、細胞反応をモデル化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "日本の物質・材料研究機構(NIMS)と東北大学の研究チームは、熱アシスト磁気記録(HAMR)の候補材料であるFePt-BN-Cグラニュラー媒体を対象に、自動データ解析と能動学習による最適化を組み合わせたヒューマン・イン・ザ・ループ(human-in-the-loop)型の枠組みを示した。"
-              },
-              {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-                "cap": "Research Data Express(RDE)システムに実装した閉ループ最適化フレームワークの模式図。"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+                "cap": "CellGemma"
               },
               {
                 "t": "p",
-                "x": "オープンアクセスのResearch Data Express(RDE)基盤上で、TEM生画像、磁化曲線、XRDパターンを自動解析し、抽出した記述子をオープンソースの最適化ツールNIMOに渡すと、NIMOが新たなスパッタ条件を提案する。基板温度、成膜速度、N2流量など六つのパラメータから480通りの候補組み合わせが生じ、初期試料60個はいずれも目標に届かなかった。"
+                "x": "本日、Google DeepMindは候補治療に対する細胞の反応を予測する次世代オープン基盤モデル、CellGemmaを発表する。ヒト細胞が医薬品にどう反応するかをモデル化することで、CellGemmaは研究者が数千種の薬剤と遺伝子標的を仮想的にスクリーニングし、最も有望な治療戦略に優先順位をつけるのを支援する。"
               },
               {
                 "t": "p",
-                "x": "各七試料の最適化サイクルを二回回した結果、粒径約5 nm、保磁力2 T超(最大2.4 T)のFePt-BN-C媒体を特定した。これは3 Tbit/in2を超える面記録密度の向上に関わる範囲である。微細構造解析とマイクロ磁気シミュレーションにより、保磁力の向上は磁気異方性の増大によるものだと分かった。"
+                "x": "Gemma 4 E4Bアーキテクチャを基盤とし、最新のワークステーション用GPU 1枚で直接動作する。564M 件を超える細胞状態で学習したCellGemmaは、低分子薬、サイトカイン、CRISPRによる遺伝子摂動、そして患者の腫瘍データセットに含まれる実際の治療に対して、細胞がどう反応するかを予測する。"
+              },
+              {
+                "t": "p",
+                "x": "昨年の27B モデルの六分の一の大きさながら、CellGemmaは単純な統計的平均と比べて真の生物学的シグナルを50%近く多く捉え、今回の研究で32件すべてのベンチマーク評価において集団平均を上回った唯一のモデルだった。"
+              },
+              {
+                "t": "p",
+                "x": "学術パートナーとともに、約20,000のヒト遺伝子と15,000の薬剤にわたって百万回を超える仮想シミュレーションを実行し、腫瘍細胞上のGPNMBの発現を高める方法を探った。優先候補となった複数の薬剤が甲状腺がん細胞株でGPNMBを増加させた。ヒトGPNMB CAR T細胞と共培養する前に腫瘍細胞を前処理すると腫瘍細胞は排除されたが、CAR T細胞単独では排除できなかった。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "CellGemmaはオープンなApache 2.0ライセンスで公開され、重みはHugging Faceで、デモはGoogle ColabとGoogle AI Studioで提供される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "主动学习优化\n高密度硬盘记录介质",
-          "body": "NIMS的主动学习在480种实验中只做约14次，就找到5 nm晶粒FePt-BN-C膜。",
-          "mini_headline": "主动学习优化HAMR介质",
+          "headline": "CellGemma预测\n细胞对癌症疗法的反应",
+          "body": "DeepMind的CellGemma可预测人类细胞对候选疗法的反应，帮助筛选癌症疗法。",
+          "mini_headline": "CellGemma模拟细胞反应",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "日本国立材料科学研究所(NIMS)与东北大学的研究人员提出一种人机协同(human-in-the-loop)框架，将自动化数据分析与主动学习引导的优化相结合，用于热辅助磁记录(HAMR)候选材料FePt-BN-C颗粒介质。"
-              },
-              {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-                "cap": "Research Data Express(RDE)系统中实现的闭环优化框架示意图。"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+                "cap": "CellGemma"
               },
               {
                 "t": "p",
-                "x": "在开放获取的Research Data Express(RDE)平台上，原始TEM图像、磁化曲线和XRD图谱被自动分析，提取出的描述符输入开源优化器NIMO，由其提出新的溅射条件。基底温度、沉积速率和N2流量等六个参数构成480种候选组合；最初的60个样品无一达标。"
+                "x": "今天，Google DeepMind推出CellGemma，这是用于预测细胞对候选疗法反应的新一代开放基础模型。通过模拟人类细胞对药物的反应，CellGemma帮助研究人员以虚拟方式筛选数千种药物和基因靶点，并优先考虑最有前景的治疗策略。"
               },
               {
                 "t": "p",
-                "x": "经过两轮、每轮七个样品的优化，该闭环找到了晶粒尺寸约5 nm、矫顽力超过2 T(最高2.4 T)的FePt-BN-C介质，这一范围关系到面密度突破3 Tbit/in2。显微结构分析和微磁模拟表明，矫顽力的提升源于磁各向异性的增强。"
+                "x": "它基于Gemma 4 E4B架构构建，可直接在单块现代工作站GPU上运行。CellGemma在超过564M 个细胞状态上训练，能够预测细胞对小分子药物、细胞因子、CRISPR基因扰动以及患者肿瘤数据集中真实治疗的反应。"
+              },
+              {
+                "t": "p",
+                "x": "CellGemma的规模仅为我们去年27B 模型的六分之一，但比简单的统计平均多捕捉近50%的真实生物信号，并且是本研究中唯一在全部32项基准评估中都超过总体平均水平的模型。"
+              },
+              {
+                "t": "p",
+                "x": "我们与学术合作伙伴一起，在近20,000个人类基因和15,000种药物上运行了超过百万次虚拟模拟，寻找提高肿瘤细胞上GPNMB表达的方法。多种被优先筛选出的药物在甲状腺癌细胞系中提高了GPNMB水平；在与人GPNMB CAR T细胞共培养前对肿瘤细胞进行预处理，可将其清除，而单靠CAR T细胞则无法做到。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "CellGemma以开放的Apache 2.0许可证发布，权重已上线Hugging Face，演示可在Google Colab和Google AI Studio中使用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El aprendizaje activo afina\nmedios de disco más densos",
-          "body": "Un ciclo de aprendizaje activo del NIMS halló películas FePt-BN-C de grano de 5 nm en unos 14 de 480 experimentos.",
-          "mini_headline": "Aprendizaje activo afina medios HAMR",
+          "headline": "CellGemma predice la respuesta\ncelular a terapias oncológicas",
+          "body": "CellGemma, de DeepMind, predice cómo responden las células a tratamientos para priorizar terapias contra el cáncer.",
+          "mini_headline": "CellGemma modela respuestas celulares",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Investigadores del Instituto Nacional de Ciencia de Materiales de Japón (NIMS) y de la Universidad de Tohoku presentan un marco con intervención humana (human-in-the-loop) que combina el análisis automatizado de datos con una optimización guiada por aprendizaje activo para medios granulares de FePt-BN-C, un material candidato para la grabación magnética asistida por calor (HAMR)."
-              },
-              {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-                "cap": "Esquema del marco de optimización en lazo cerrado implementado en el sistema Research Data Express (RDE)."
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+                "cap": "CellGemma"
               },
               {
                 "t": "p",
-                "x": "En la plataforma de acceso abierto Research Data Express (RDE), las imágenes TEM sin procesar, las curvas de magnetización y los patrones XRD se analizan automáticamente, y los descriptores extraídos alimentan el optimizador de código abierto NIMO, que propone nuevas condiciones de pulverización catódica. Seis parámetros, entre ellos la temperatura del sustrato, las velocidades de deposición y el flujo de N2, dieron 480 combinaciones candidatas; ninguna de las 60 muestras iniciales cumplió los objetivos."
+                "x": "Hoy presentamos CellGemma, el modelo fundacional abierto de nueva generación de Google DeepMind para predecir las respuestas celulares a tratamientos candidatos. Al modelar cómo reaccionan las células humanas a los medicamentos, CellGemma ayuda a los investigadores a cribar virtualmente miles de fármacos y dianas génicas y a priorizar las estrategias de tratamiento más prometedoras."
               },
               {
                 "t": "p",
-                "x": "En dos ciclos de optimización de siete muestras cada uno, el lazo identificó medios de FePt-BN-C con un tamaño de grano de ~5 nm y una coercitividad superior a 2 T (hasta 2.4 T), rangos relevantes para escalar la densidad superficial más allá de 3 Tbit/in2. El análisis microestructural y las simulaciones micromagnéticas vincularon la mayor coercitividad a un aumento de la anisotropía magnética."
+                "x": "Construido sobre la arquitectura Gemma 4 E4B, se ejecuta directamente en una sola GPU de estación de trabajo moderna. Entrenado con más de 564 millones de estados celulares, CellGemma predice cómo reaccionan las células a fármacos de molécula pequeña, citocinas, perturbaciones genéticas con CRISPR y tratamientos reales procedentes de conjuntos de datos de tumores de pacientes."
+              },
+              {
+                "t": "p",
+                "x": "Con una sexta parte del tamaño de nuestro modelo de 27B del año pasado, CellGemma capta casi un 50% más de señal biológica real que un simple promedio estadístico, y fue el único modelo de nuestro estudio que superó el promedio poblacional en las 32 evaluaciones de referencia."
+              },
+              {
+                "t": "p",
+                "x": "Junto con socios académicos, ejecutamos más de un millón de simulaciones virtuales sobre casi 20,000 genes humanos y 15,000 fármacos para encontrar formas de aumentar la expresión de GPNMB en las células tumorales. Varios de los fármacos priorizados aumentaron GPNMB en líneas celulares de cáncer de tiroides; pretratar las células tumorales antes del cocultivo con células CAR T humanas dirigidas a GPNMB las eliminó, mientras que las células CAR T por sí solas no lo lograron."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "CellGemma se publica bajo la licencia abierta Apache 2.0, con los pesos en Hugging Face y demostraciones en Google Colab y Google AI Studio."
               }
             ]
           }
@@ -175,109 +247,157 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "능동학습이 다듬은\n고밀도 하드디스크 매체",
-          "body": "NIMS가 480개 중 약 14회 만에 5 nm 입자 FePt-BN-C를 찾았다.",
-          "mini_headline": "능동학습으로 HAMR 매체 최적화",
+          "headline": "CellGemma가\n항암 치료 세포 반응 예측",
+          "body": "DeepMind의 CellGemma가 세포 반응을 예측해 암 치료 후보를 가린다.",
+          "mini_headline": "CellGemma, 세포 반응 모델링",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "일본 물질·재료연구기구(NIMS)와 도호쿠대 연구진이 열보조 자기기록(HAMR)의 후보 소재인 FePt-BN-C 입상 매체를 위해, 자동 데이터 분석과 능동학습 기반 최적화를 결합한 인간 참여형(human-in-the-loop) 프레임워크를 제시했다."
-              },
-              {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-                "cap": "Research Data Express(RDE) 시스템에 구현한 폐루프 최적화 프레임워크 개요도."
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+                "cap": "CellGemma"
               },
               {
                 "t": "p",
-                "x": "오픈 액세스 플랫폼인 Research Data Express(RDE)에서 원시 TEM 이미지, 자화 곡선, XRD 패턴을 자동으로 분석하고, 여기서 뽑은 기술자를 오픈소스 최적화 도구 NIMO에 넣으면 NIMO가 새 스퍼터링 조건을 제안한다. 기판 온도, 증착 속도, N2 유량 등 여섯 가지 변수로 480개의 후보 조합이 나왔고, 초기 시료 60개 가운데 목표를 충족한 것은 하나도 없었다."
+                "x": "오늘 Google DeepMind는 후보 치료제에 대한 세포 반응을 예측하는 차세대 오픈 파운데이션 모델 CellGemma를 소개한다. CellGemma는 인간 세포가 약물에 어떻게 반응하는지 모델링해, 연구자가 수천 종의 약물과 유전자 표적을 가상으로 선별하고 가장 유망한 치료 전략에 우선순위를 매기도록 돕는다."
               },
               {
                 "t": "p",
-                "x": "시료 일곱 개씩 두 차례의 최적화 사이클을 거쳐, 이 루프는 입자 크기 약 5 nm, 보자력 2 T 초과(최대 2.4 T)의 FePt-BN-C 매체를 찾아냈다. 3 Tbit/in2를 넘는 면기록밀도 확장에 필요한 범위다. 미세구조 분석과 미소자기 시뮬레이션 결과, 보자력이 높아진 원인은 자기 이방성 증가였다."
+                "x": "Gemma 4 E4B 아키텍처를 기반으로 만들어져 최신 워크스테이션 GPU 한 대에서 바로 돌아간다. 564M 개가 넘는 세포 상태로 학습한 CellGemma는 저분자 약물, 사이토카인, CRISPR 유전자 교란, 그리고 환자 종양 데이터셋에 담긴 실제 치료에 세포가 어떻게 반응하는지 예측한다."
+              },
+              {
+                "t": "p",
+                "x": "지난해 공개한 27B 모델의 육분의 일 크기인 CellGemma는 단순 통계 평균보다 실제 생물학적 신호를 50% 가까이 더 포착했고, 이번 연구에서 32개 벤치마크 평가 전부에서 모집단 평균을 넘어선 유일한 모델이었다."
+              },
+              {
+                "t": "p",
+                "x": "학술 파트너들과 함께 약 20,000개의 인간 유전자와 15,000종의 약물에 걸쳐 백만 건이 넘는 가상 시뮬레이션을 돌려, 종양 세포의 GPNMB 발현을 높일 방법을 찾았다. 우선순위에 오른 여러 약물이 갑상선암 세포주에서 GPNMB를 늘렸다. 인간 GPNMB CAR T 세포와 공동 배양하기 전에 종양 세포를 전처리하자 종양 세포가 제거됐지만, CAR T 세포만으로는 제거하지 못했다."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "CellGemma는 오픈 Apache 2.0 라이선스로 공개되며, 가중치는 Hugging Face에서, 데모는 Google Colab과 Google AI Studio에서 제공된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "能動学習で磨く\n高密度ハードディスク媒体",
-          "body": "NIMSの能動学習は480通り中約14回の実験で5 nm粒径のFePt-BN-C膜を得た。",
-          "mini_headline": "能動学習でHAMR媒体を最適化",
+          "headline": "CellGemma、\nがん治療への細胞反応を予測",
+          "body": "DeepMindのCellGemmaはヒト細胞の治療反応を予測し、がん治療の選定を助ける。",
+          "mini_headline": "CellGemma、細胞反応をモデル化",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "日本の物質・材料研究機構(NIMS)と東北大学の研究チームは、熱アシスト磁気記録(HAMR)の候補材料であるFePt-BN-Cグラニュラー媒体を対象に、自動データ解析と能動学習による最適化を組み合わせたヒューマン・イン・ザ・ループ(human-in-the-loop)型の枠組みを示した。"
-              },
-              {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-                "cap": "Research Data Express(RDE)システムに実装した閉ループ最適化フレームワークの模式図。"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+                "cap": "CellGemma"
               },
               {
                 "t": "p",
-                "x": "オープンアクセスのResearch Data Express(RDE)基盤上で、TEM生画像、磁化曲線、XRDパターンを自動解析し、抽出した記述子をオープンソースの最適化ツールNIMOに渡すと、NIMOが新たなスパッタ条件を提案する。基板温度、成膜速度、N2流量など六つのパラメータから480通りの候補組み合わせが生じ、初期試料60個はいずれも目標に届かなかった。"
+                "x": "本日、Google DeepMindは候補治療に対する細胞の反応を予測する次世代オープン基盤モデル、CellGemmaを発表する。ヒト細胞が医薬品にどう反応するかをモデル化することで、CellGemmaは研究者が数千種の薬剤と遺伝子標的を仮想的にスクリーニングし、最も有望な治療戦略に優先順位をつけるのを支援する。"
               },
               {
                 "t": "p",
-                "x": "各七試料の最適化サイクルを二回回した結果、粒径約5 nm、保磁力2 T超(最大2.4 T)のFePt-BN-C媒体を特定した。これは3 Tbit/in2を超える面記録密度の向上に関わる範囲である。微細構造解析とマイクロ磁気シミュレーションにより、保磁力の向上は磁気異方性の増大によるものだと分かった。"
+                "x": "Gemma 4 E4Bアーキテクチャを基盤とし、最新のワークステーション用GPU 1枚で直接動作する。564M 件を超える細胞状態で学習したCellGemmaは、低分子薬、サイトカイン、CRISPRによる遺伝子摂動、そして患者の腫瘍データセットに含まれる実際の治療に対して、細胞がどう反応するかを予測する。"
+              },
+              {
+                "t": "p",
+                "x": "昨年の27B モデルの六分の一の大きさながら、CellGemmaは単純な統計的平均と比べて真の生物学的シグナルを50%近く多く捉え、今回の研究で32件すべてのベンチマーク評価において集団平均を上回った唯一のモデルだった。"
+              },
+              {
+                "t": "p",
+                "x": "学術パートナーとともに、約20,000のヒト遺伝子と15,000の薬剤にわたって百万回を超える仮想シミュレーションを実行し、腫瘍細胞上のGPNMBの発現を高める方法を探った。優先候補となった複数の薬剤が甲状腺がん細胞株でGPNMBを増加させた。ヒトGPNMB CAR T細胞と共培養する前に腫瘍細胞を前処理すると腫瘍細胞は排除されたが、CAR T細胞単独では排除できなかった。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "CellGemmaはオープンなApache 2.0ライセンスで公開され、重みはHugging Faceで、デモはGoogle ColabとGoogle AI Studioで提供される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "主动学习优化\n高密度硬盘记录介质",
-          "body": "NIMS的主动学习在480种实验中只做约14次，就找到5 nm晶粒FePt-BN-C膜。",
-          "mini_headline": "主动学习优化HAMR介质",
+          "headline": "CellGemma预测\n细胞对癌症疗法的反应",
+          "body": "DeepMind的CellGemma可预测人类细胞对候选疗法的反应，帮助筛选癌症疗法。",
+          "mini_headline": "CellGemma模拟细胞反应",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "日本国立材料科学研究所(NIMS)与东北大学的研究人员提出一种人机协同(human-in-the-loop)框架，将自动化数据分析与主动学习引导的优化相结合，用于热辅助磁记录(HAMR)候选材料FePt-BN-C颗粒介质。"
-              },
-              {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-                "cap": "Research Data Express(RDE)系统中实现的闭环优化框架示意图。"
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+                "cap": "CellGemma"
               },
               {
                 "t": "p",
-                "x": "在开放获取的Research Data Express(RDE)平台上，原始TEM图像、磁化曲线和XRD图谱被自动分析，提取出的描述符输入开源优化器NIMO，由其提出新的溅射条件。基底温度、沉积速率和N2流量等六个参数构成480种候选组合；最初的60个样品无一达标。"
+                "x": "今天，Google DeepMind推出CellGemma，这是用于预测细胞对候选疗法反应的新一代开放基础模型。通过模拟人类细胞对药物的反应，CellGemma帮助研究人员以虚拟方式筛选数千种药物和基因靶点，并优先考虑最有前景的治疗策略。"
               },
               {
                 "t": "p",
-                "x": "经过两轮、每轮七个样品的优化，该闭环找到了晶粒尺寸约5 nm、矫顽力超过2 T(最高2.4 T)的FePt-BN-C介质，这一范围关系到面密度突破3 Tbit/in2。显微结构分析和微磁模拟表明，矫顽力的提升源于磁各向异性的增强。"
+                "x": "它基于Gemma 4 E4B架构构建，可直接在单块现代工作站GPU上运行。CellGemma在超过564M 个细胞状态上训练，能够预测细胞对小分子药物、细胞因子、CRISPR基因扰动以及患者肿瘤数据集中真实治疗的反应。"
+              },
+              {
+                "t": "p",
+                "x": "CellGemma的规模仅为我们去年27B 模型的六分之一，但比简单的统计平均多捕捉近50%的真实生物信号，并且是本研究中唯一在全部32项基准评估中都超过总体平均水平的模型。"
+              },
+              {
+                "t": "p",
+                "x": "我们与学术合作伙伴一起，在近20,000个人类基因和15,000种药物上运行了超过百万次虚拟模拟，寻找提高肿瘤细胞上GPNMB表达的方法。多种被优先筛选出的药物在甲状腺癌细胞系中提高了GPNMB水平；在与人GPNMB CAR T细胞共培养前对肿瘤细胞进行预处理，可将其清除，而单靠CAR T细胞则无法做到。"
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "CellGemma以开放的Apache 2.0许可证发布，权重已上线Hugging Face，演示可在Google Colab和Google AI Studio中使用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El aprendizaje activo afina\nmedios de disco más densos",
-          "body": "Un ciclo de aprendizaje activo del NIMS halló películas FePt-BN-C de grano de 5 nm en unos 14 de 480 experimentos.",
-          "mini_headline": "Aprendizaje activo afina medios HAMR",
+          "headline": "CellGemma predice la respuesta\ncelular a terapias oncológicas",
+          "body": "CellGemma, de DeepMind, predice cómo responden las células a tratamientos para priorizar terapias contra el cáncer.",
+          "mini_headline": "CellGemma modela respuestas celulares",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Investigadores del Instituto Nacional de Ciencia de Materiales de Japón (NIMS) y de la Universidad de Tohoku presentan un marco con intervención humana (human-in-the-loop) que combina el análisis automatizado de datos con una optimización guiada por aprendizaje activo para medios granulares de FePt-BN-C, un material candidato para la grabación magnética asistida por calor (HAMR)."
-              },
-              {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
-                "cap": "Esquema del marco de optimización en lazo cerrado implementado en el sistema Research Data Express (RDE)."
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+                "cap": "CellGemma"
               },
               {
                 "t": "p",
-                "x": "En la plataforma de acceso abierto Research Data Express (RDE), las imágenes TEM sin procesar, las curvas de magnetización y los patrones XRD se analizan automáticamente, y los descriptores extraídos alimentan el optimizador de código abierto NIMO, que propone nuevas condiciones de pulverización catódica. Seis parámetros, entre ellos la temperatura del sustrato, las velocidades de deposición y el flujo de N2, dieron 480 combinaciones candidatas; ninguna de las 60 muestras iniciales cumplió los objetivos."
+                "x": "Hoy presentamos CellGemma, el modelo fundacional abierto de nueva generación de Google DeepMind para predecir las respuestas celulares a tratamientos candidatos. Al modelar cómo reaccionan las células humanas a los medicamentos, CellGemma ayuda a los investigadores a cribar virtualmente miles de fármacos y dianas génicas y a priorizar las estrategias de tratamiento más prometedoras."
               },
               {
                 "t": "p",
-                "x": "En dos ciclos de optimización de siete muestras cada uno, el lazo identificó medios de FePt-BN-C con un tamaño de grano de ~5 nm y una coercitividad superior a 2 T (hasta 2.4 T), rangos relevantes para escalar la densidad superficial más allá de 3 Tbit/in2. El análisis microestructural y las simulaciones micromagnéticas vincularon la mayor coercitividad a un aumento de la anisotropía magnética."
+                "x": "Construido sobre la arquitectura Gemma 4 E4B, se ejecuta directamente en una sola GPU de estación de trabajo moderna. Entrenado con más de 564 millones de estados celulares, CellGemma predice cómo reaccionan las células a fármacos de molécula pequeña, citocinas, perturbaciones genéticas con CRISPR y tratamientos reales procedentes de conjuntos de datos de tumores de pacientes."
+              },
+              {
+                "t": "p",
+                "x": "Con una sexta parte del tamaño de nuestro modelo de 27B del año pasado, CellGemma capta casi un 50% más de señal biológica real que un simple promedio estadístico, y fue el único modelo de nuestro estudio que superó el promedio poblacional en las 32 evaluaciones de referencia."
+              },
+              {
+                "t": "p",
+                "x": "Junto con socios académicos, ejecutamos más de un millón de simulaciones virtuales sobre casi 20,000 genes humanos y 15,000 fármacos para encontrar formas de aumentar la expresión de GPNMB en las células tumorales. Varios de los fármacos priorizados aumentaron GPNMB en líneas celulares de cáncer de tiroides; pretratar las células tumorales antes del cocultivo con células CAR T humanas dirigidas a GPNMB las eliminó, mientras que las células CAR T por sí solas no lo lograron."
+              },
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+              },
+              {
+                "t": "p",
+                "x": "CellGemma se publica bajo la licencia abierta Apache 2.0, con los pesos en Hugging Face y demostraciones en Google Colab y Google AI Studio."
               }
             ]
           }
@@ -285,171 +405,195 @@
       }
     },
     {
-      "id": "aidsa-droplet-surface-tension",
+      "id": "coevfold-warwick-alphafold-check",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "물방울 사진 한 장으로\nAI가 표면장력 읽는다",
-      "body": "Hawaii의 AiDSA는 표면장력을 0.24 ms에 재며 100배 이상 빠르다.",
-      "mini_headline": "AI가 물방울 표면장력을 읽는다",
+      "headline": "진화 단서로 AI\n단백질 구조 예측 검증",
+      "body": "Warwick의 CoEVFold가 공진화로 AlphaFold AI 예측을 검증한다.",
+      "mini_headline": "AlphaFold 모델 검증하는 무료 도구",
       "tool": "Science",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html",
+      "source": "Phys.org (University of Warwick)",
+      "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "하와이대 마노아 캠퍼스(University of Hawaiʻi at Mānoa) 연구진이 물방울 사진 한 장으로 액체의 표면장력을 곧바로 추정하는 AI 기반 물방울 형상 분석(AI-driven drop shape analysis, AiDSA) 도구를 개발했다."
-          },
-          {
             "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-            "cap": "UH Mānoa 연구진은 AI로 물방울 표면장력을 100배 빠르게 잰다. Credit: Herbert Goetsch/Unsplash"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+            "cap": "벤치마킹에 쓰인 트리오스인산 이량체(1TRE)에 CoEVFold 도구 모음으로 공진화 결합을 예측한 결과다. Credit: Chris Graham/University of Warwick"
           },
           {
             "t": "p",
-            "x": "모델은 표면장력 물리를 따라 컴퓨터로 만든 물방울 형상 수십만 개를 학습했다. 시험에서는 GPU 배치 처리로 이미지 한 장을 0.24밀리초에 처리했다. 기존 분석보다 100배 넘게 빠르면서 결과는 거의 같았다."
+            "x": "AlphaFold 같은 AI 시스템은 이제 단백질 서열만으로 그 형태를 예측하지만, 모델이 풀이 과정을 보여주지 않아 예측을 어디까지 믿을지 판단하기 어렵다. University of Warwick이 PLOS Computational Biology에 발표한 새 도구 모음 CoEVFold는 한 단백질을 수천 종의 근연종과 비교한다. 진화 과정에서 함께 변해 온 부위는 서로 맞닿아 있을 가능성이 높고, 도구는 이 신호를 지도와 3D 이미지로 바꿔 보여준다. 도구는 웹 브라우저에서 무료로 실행된다."
           },
           {
             "t": "p",
-            "x": "Yi Zuo가 이끄는 연구팀은 이 정도 속도면 스스로 조정하는 실험을 실시간으로 돌릴 수도 있다고 본다. Elliot Tseng 등이 쓴 이번 논문은 Journal of Colloid and Interface Science에 실렸다(DOI: 10.1016/j.jcis.2026.142085)."
+            "x": "\"AlphaFold 같은 AI 도구는 생물학을 바꿔 놓았지만, 그 뒤에 있는 근거는 보여주지 않은 채 답만 건넵니다.\" Warwick 연구원이자 제1저자인 Dr. Chris Graham의 말이다."
+          },
+          {
+            "t": "p",
+            "x": "도구는 세균, 효모, 바이러스의 단백질로 시험했고, Bacillus subtilis가 단단한 포자를 만들 때 필요한 고리 모양 채널에도 적용됐다. 공개판 AlphaFold 3는 이 채널을 온전히 모델링하지 못했고 신뢰도 점수는 더 작은 집합체를 가리켰다. 공진화 근거와 예측 구조를 함께 보자 동일한 단위 30개로 이뤄진 고리가 나왔고, 이는 실험으로 밝힌 구조와 일치했다."
+          },
+          {
+            "t": "p",
+            "x": "연구진은 공진화가 직접 접촉의 증거가 아니라 뒷받침하는 근거라고 강조하며, AI 예측과 실험 데이터와 함께 쓰라고 권한다. 데이터는 GitHub에 공개돼 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI reads surface tension\nfrom a single droplet photo",
-          "body": "Hawaii's AiDSA model reads surface tension from a droplet photo in 0.24 ms, over 100 times faster than shape fitting.",
-          "mini_headline": "AI reads droplet surface tension",
+          "headline": "Evolution clues check AI\nprotein structure predictions",
+          "body": "Warwick's free browser tool CoEVFold uses coevolution across species to check AI protein predictions like AlphaFold's.",
+          "mini_headline": "Free tool checks AlphaFold models",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "University of Hawaiʻi at Mānoa researchers developed AI-driven drop shape analysis (AiDSA), a tool that estimates a liquid's surface tension directly from a photo of a droplet."
-              },
-              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-                "cap": "UH Mānoa researchers use AI to measure the surface tension of droplets 100 times faster. Credit: Herbert Goetsch/Unsplash"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+                "cap": "A coevolution coupling prediction run by the CoEVFold suite on the triosephosphate dimer (1TRE), used in benchmarking. Credit: Chris Graham/University of Warwick"
               },
               {
                 "t": "p",
-                "x": "The model was trained on hundreds of thousands of computer-generated droplet shapes based on surface-tension physics. In tests it processed images in 0.24 milliseconds each in GPU batches, more than 100 times faster than conventional analysis, with closely matching results."
+                "x": "AI systems such as AlphaFold can now predict protein shapes from a protein's sequence, but the models don't show their work, making it hard to judge how far to trust a prediction. A new toolkit from the University of Warwick, CoEVFold, published in PLOS Computational Biology, compares a protein across thousands of related species: regions that change together over evolutionary time are likely to be in contact, and the tools turn that signal into maps and 3D images. The tools run for free in a web browser."
               },
               {
                 "t": "p",
-                "x": "The team, led by Yi Zuo, says the speed could enable real-time, self-adjusting experiments. The work, by Elliot Tseng et al., appears in the Journal of Colloid and Interface Science (DOI: 10.1016/j.jcis.2026.142085)."
+                "x": "\"AI tools like AlphaFold have changed biology, but they hand you an answer without showing you the evidence behind it,\" said lead author Dr. Chris Graham, a research fellow at Warwick."
+              },
+              {
+                "t": "p",
+                "x": "Tested on proteins from bacteria, yeast and viruses, the tools were applied to a ring-shaped channel that Bacillus subtilis needs to form tough spores. The public AlphaFold 3 could not model the channel in full and its confidence score favored a smaller assembly; combining coevolution evidence with predicted structures pointed to a ring of 30 identical units, matching the experimentally determined structure."
+              },
+              {
+                "t": "p",
+                "x": "The authors stress that coevolution is supporting evidence rather than proof of a direct contact, and recommend using the tools alongside AI predictions and lab data. Data is available on GitHub."
               }
             ]
           }
         },
         "ko": {
-          "headline": "물방울 사진 한 장으로\nAI가 표면장력 읽는다",
-          "body": "Hawaii의 AiDSA는 표면장력을 0.24 ms에 재며 100배 이상 빠르다.",
-          "mini_headline": "AI가 물방울 표면장력을 읽는다",
+          "headline": "진화 단서로 AI\n단백질 구조 예측 검증",
+          "body": "Warwick의 CoEVFold가 공진화로 AlphaFold AI 예측을 검증한다.",
+          "mini_headline": "AlphaFold 모델 검증하는 무료 도구",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "하와이대 마노아 캠퍼스(University of Hawaiʻi at Mānoa) 연구진이 물방울 사진 한 장으로 액체의 표면장력을 곧바로 추정하는 AI 기반 물방울 형상 분석(AI-driven drop shape analysis, AiDSA) 도구를 개발했다."
-              },
-              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-                "cap": "UH Mānoa 연구진은 AI로 물방울 표면장력을 100배 빠르게 잰다. Credit: Herbert Goetsch/Unsplash"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+                "cap": "벤치마킹에 쓰인 트리오스인산 이량체(1TRE)에 CoEVFold 도구 모음으로 공진화 결합을 예측한 결과다. Credit: Chris Graham/University of Warwick"
               },
               {
                 "t": "p",
-                "x": "모델은 표면장력 물리를 따라 컴퓨터로 만든 물방울 형상 수십만 개를 학습했다. 시험에서는 GPU 배치 처리로 이미지 한 장을 0.24밀리초에 처리했다. 기존 분석보다 100배 넘게 빠르면서 결과는 거의 같았다."
+                "x": "AlphaFold 같은 AI 시스템은 이제 단백질 서열만으로 그 형태를 예측하지만, 모델이 풀이 과정을 보여주지 않아 예측을 어디까지 믿을지 판단하기 어렵다. University of Warwick이 PLOS Computational Biology에 발표한 새 도구 모음 CoEVFold는 한 단백질을 수천 종의 근연종과 비교한다. 진화 과정에서 함께 변해 온 부위는 서로 맞닿아 있을 가능성이 높고, 도구는 이 신호를 지도와 3D 이미지로 바꿔 보여준다. 도구는 웹 브라우저에서 무료로 실행된다."
               },
               {
                 "t": "p",
-                "x": "Yi Zuo가 이끄는 연구팀은 이 정도 속도면 스스로 조정하는 실험을 실시간으로 돌릴 수도 있다고 본다. Elliot Tseng 등이 쓴 이번 논문은 Journal of Colloid and Interface Science에 실렸다(DOI: 10.1016/j.jcis.2026.142085)."
+                "x": "\"AlphaFold 같은 AI 도구는 생물학을 바꿔 놓았지만, 그 뒤에 있는 근거는 보여주지 않은 채 답만 건넵니다.\" Warwick 연구원이자 제1저자인 Dr. Chris Graham의 말이다."
+              },
+              {
+                "t": "p",
+                "x": "도구는 세균, 효모, 바이러스의 단백질로 시험했고, Bacillus subtilis가 단단한 포자를 만들 때 필요한 고리 모양 채널에도 적용됐다. 공개판 AlphaFold 3는 이 채널을 온전히 모델링하지 못했고 신뢰도 점수는 더 작은 집합체를 가리켰다. 공진화 근거와 예측 구조를 함께 보자 동일한 단위 30개로 이뤄진 고리가 나왔고, 이는 실험으로 밝힌 구조와 일치했다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 공진화가 직접 접촉의 증거가 아니라 뒷받침하는 근거라고 강조하며, AI 예측과 실험 데이터와 함께 쓰라고 권한다. 데이터는 GitHub에 공개돼 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "液滴写真一枚から\nAIが表面張力を読む",
-          "body": "HawaiiのAiDSAは液滴写真から0.24 msで表面張力を求め、従来の100倍超速い。",
-          "mini_headline": "AIが液滴の表面張力を読む",
+          "headline": "進化の手がかりでAI\nタンパク質構造予測を検証",
+          "body": "Warwickの無料CoEVFoldは共進化でAlphaFold等のAI予測を検証する。",
+          "mini_headline": "AlphaFoldのモデルを検証する無料ツール",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ハワイ大学マノア校(University of Hawaiʻi at Mānoa)の研究者らは、液滴の写真から液体の表面張力を直接推定するツール、AI駆動型液滴形状解析(AI-driven drop shape analysis、AiDSA)を開発した。"
-              },
-              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-                "cap": "UH Mānoaの研究者はAIで液滴の表面張力を100倍速く測定する。Credit: Herbert Goetsch/Unsplash"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+                "cap": "ベンチマークに用いたトリオースリン酸の二量体(1TRE)について、CoEVFoldスイートで共進化カップリングを予測した結果。Credit: Chris Graham/University of Warwick"
               },
               {
                 "t": "p",
-                "x": "モデルは、表面張力の物理に基づいてコンピュータで生成した数十万の液滴形状で学習した。試験ではGPUのバッチ処理で画像一枚あたり0.24ミリ秒で処理し、従来の解析より100倍以上速く、結果もよく一致した。"
+                "x": "AlphaFoldなどのAIシステムは、タンパク質の配列からその形を予測できるようになったが、モデルは導出の過程を示さないため、予測をどこまで信頼すべきか判断しにくい。University of Warwickが開発し、PLOS Computational Biologyに発表した新ツール群CoEVFoldは、あるタンパク質を数千の近縁種と比較する。進化の過程で連動して変化してきた領域は互いに接している可能性が高く、ツールはその信号をマップや3D画像に変換する。ツールはウェブブラウザ上で無料で動作する。"
               },
               {
                 "t": "p",
-                "x": "Yi Zuo氏率いるチームは、この速さによってリアルタイムで自ら調整する実験が可能になり得るとしている。Elliot Tsengらによる論文はJournal of Colloid and Interface Scienceに掲載された(DOI: 10.1016/j.jcis.2026.142085)。"
+                "x": "「AlphaFoldのようなAIツールは生物学を変えたが、その裏付けとなる証拠を示さずに答えだけを渡してくる」と、筆頭著者でWarwickの研究員であるDr. Chris Grahamは述べた。"
+              },
+              {
+                "t": "p",
+                "x": "ツールは細菌、酵母、ウイルスのタンパク質で検証され、Bacillus subtilisが丈夫な胞子を形成するのに必要なリング状チャネルにも適用された。公開版のAlphaFold 3はこのチャネルを完全にはモデル化できず、信頼度スコアはより小さな集合体を支持した。共進化の証拠と予測構造を組み合わせると、30個の同一ユニットからなるリングが示され、実験で決定された構造と一致した。"
+              },
+              {
+                "t": "p",
+                "x": "著者らは、共進化は直接の接触を証明するものではなく裏付けの証拠にすぎないと強調し、AIの予測や実験データと併用するよう勧めている。データはGitHubで公開されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI凭一张液滴照片\n读出表面张力",
-          "body": "Hawaii的AiDSA从液滴照片读出表面张力仅需0.24 ms，比形状拟合快100倍以上。",
-          "mini_headline": "AI读出液滴表面张力",
+          "headline": "进化线索助力核查AI\n蛋白质结构预测",
+          "body": "Warwick大学免费工具CoEVFold借助共进化核查AlphaFold等AI预测。",
+          "mini_headline": "免费工具核查AlphaFold模型",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "夏威夷大学马诺阿分校(University of Hawaiʻi at Mānoa)的研究人员开发了AI驱动的液滴形状分析工具(AI-driven drop shape analysis，AiDSA)，可直接从液滴照片估算液体的表面张力。"
-              },
-              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-                "cap": "UH Mānoa研究人员利用AI将液滴表面张力的测量速度提升100倍。Credit: Herbert Goetsch/Unsplash"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+                "cap": "用于基准测试的磷酸丙糖二聚体（1TRE）上，由CoEVFold套件运行的共进化耦合预测。Credit: Chris Graham/University of Warwick"
               },
               {
                 "t": "p",
-                "x": "该模型以基于表面张力物理、由计算机生成的数十万个液滴形状进行训练。测试中，它以GPU批处理方式处理每张图像仅需0.24毫秒，比传统分析快100倍以上，结果也高度吻合。"
+                "x": "AlphaFold等AI系统如今能根据蛋白质序列预测其形状，但模型不展示推导过程，因此难以判断预测可信到什么程度。University of Warwick推出、发表于PLOS Computational Biology的新工具包CoEVFold，会将一种蛋白质与数千个近缘物种进行比较：在进化过程中协同变化的区域很可能彼此接触，工具再把这一信号转化为图谱和3D图像。这些工具可在网页浏览器中免费运行。"
               },
               {
                 "t": "p",
-                "x": "Yi Zuo领导的团队表示，这一速度有望实现实时、自我调节的实验。Elliot Tseng等人的论文发表于Journal of Colloid and Interface Science(DOI: 10.1016/j.jcis.2026.142085)。"
+                "x": "“AlphaFold这样的AI工具改变了生物学，但它们只给你答案，却不展示背后的证据。”第一作者、Warwick研究员Dr. Chris Graham说。"
+              },
+              {
+                "t": "p",
+                "x": "这些工具在细菌、酵母和病毒的蛋白质上接受了测试，并被用于Bacillus subtilis形成坚韧孢子所需的环状通道。公开版AlphaFold 3无法完整建模该通道，其置信度评分倾向于更小的组装体；将共进化证据与预测结构结合后，结果指向由30个相同单元组成的环，与实验测定的结构一致。"
+              },
+              {
+                "t": "p",
+                "x": "作者强调，共进化只是支持性证据，而非直接接触的证明，并建议将这些工具与AI预测和实验数据结合使用。数据已在GitHub上公开。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI lee la tensión superficial\nen una sola foto de una gota",
-          "body": "AiDSA, de Hawaii, mide la tensión superficial con la foto de una gota en 0.24 ms, más de 100 veces más rápido.",
-          "mini_headline": "La AI lee la tensión superficial de gotas",
+          "headline": "Pistas evolutivas verifican\nproteínas predichas por AI",
+          "body": "La herramienta gratuita CoEVFold de Warwick verifica con coevolución entre especies predicciones de AI como AlphaFold.",
+          "mini_headline": "Herramienta gratuita verifica modelos de AlphaFold",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Investigadores de la Universidad de Hawaiʻi en Mānoa desarrollaron el análisis de forma de gotas impulsado por AI (AI-driven drop shape analysis, AiDSA), una herramienta que estima la tensión superficial de un líquido directamente a partir de la foto de una gota."
-              },
-              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-                "cap": "Investigadores de UH Mānoa usan AI para medir la tensión superficial de gotas 100 veces más rápido. Credit: Herbert Goetsch/Unsplash"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+                "cap": "Predicción de acoplamientos coevolutivos realizada con el conjunto CoEVFold sobre el dímero de triosafosfato (1TRE), usado en las pruebas comparativas. Credit: Chris Graham/University of Warwick"
               },
               {
                 "t": "p",
-                "x": "El modelo se entrenó con cientos de miles de formas de gotas generadas por computadora a partir de la física de la tensión superficial. En las pruebas procesó cada imagen en 0.24 milisegundos en lotes de GPU, más de 100 veces más rápido que el análisis convencional, con resultados muy similares."
+                "x": "Sistemas de AI como AlphaFold ya pueden predecir la forma de una proteína a partir de su secuencia, pero los modelos no muestran su razonamiento, lo que dificulta juzgar hasta qué punto confiar en una predicción. Un nuevo conjunto de herramientas de la University of Warwick, CoEVFold, publicado en PLOS Computational Biology, compara una proteína en miles de especies emparentadas: las regiones que cambian juntas a lo largo de la evolución probablemente están en contacto, y las herramientas convierten esa señal en mapas e imágenes 3D. Las herramientas funcionan gratis en un navegador web."
               },
               {
                 "t": "p",
-                "x": "El equipo, dirigido por Yi Zuo, afirma que esa velocidad podría permitir experimentos en tiempo real que se ajustan por sí solos. El trabajo, de Elliot Tseng et al., se publica en el Journal of Colloid and Interface Science (DOI: 10.1016/j.jcis.2026.142085)."
+                "x": "\"Las herramientas de AI como AlphaFold han cambiado la biología, pero te entregan una respuesta sin mostrarte la evidencia que la respalda\", dijo el autor principal, Dr. Chris Graham, investigador en Warwick."
+              },
+              {
+                "t": "p",
+                "x": "Probadas con proteínas de bacterias, levaduras y virus, las herramientas se aplicaron a un canal en forma de anillo que Bacillus subtilis necesita para formar esporas resistentes. La versión pública de AlphaFold 3 no pudo modelar el canal completo y su puntuación de confianza favorecía un ensamblaje más pequeño; al combinar la evidencia coevolutiva con las estructuras predichas, el resultado apuntó a un anillo de 30 unidades idénticas, coincidente con la estructura determinada experimentalmente."
+              },
+              {
+                "t": "p",
+                "x": "Los autores subrayan que la coevolución es evidencia de apoyo y no prueba de un contacto directo, y recomiendan usar las herramientas junto con predicciones de AI y datos de laboratorio. Los datos están disponibles en GitHub."
               }
             ]
           }
@@ -457,109 +601,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "물방울 사진 한 장으로\nAI가 표면장력 읽는다",
-          "body": "Hawaii의 AiDSA는 표면장력을 0.24 ms에 재며 100배 이상 빠르다.",
-          "mini_headline": "AI가 물방울 표면장력을 읽는다",
+          "headline": "진화 단서로 AI\n단백질 구조 예측 검증",
+          "body": "Warwick의 CoEVFold는 공진화로 AlphaFold AI 예측을 검증한다.",
+          "mini_headline": "AlphaFold 모델 검증하는 무료 도구",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "하와이대 마노아 캠퍼스(University of Hawaiʻi at Mānoa) 연구진이 물방울 사진 한 장에서 액체의 표면장력을 바로 추정하는 도구인 AI 기반 물방울 형상 분석(AI-driven drop shape analysis, AiDSA)을 개발했다."
-              },
-              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-                "cap": "UH Mānoa 연구진은 AI로 물방울의 표면장력을 100배 빠르게 측정한다. Credit: Herbert Goetsch/Unsplash"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+                "cap": "벤치마킹에 쓰인 트리오스인산 이량체(1TRE)에 CoEVFold 도구 모음으로 공진화 결합을 예측한 결과다. Credit: Chris Graham/University of Warwick"
               },
               {
                 "t": "p",
-                "x": "모델은 표면장력 물리를 바탕으로 컴퓨터가 생성한 물방울 형상 수십만 개로 학습했다. 시험에서 GPU 배치 처리로 이미지 한 장당 0.24밀리초에 처리해 기존 분석보다 100배 넘게 빨랐고, 결과도 거의 일치했다."
+                "x": "AlphaFold 같은 AI 시스템은 이제 단백질 서열만으로 그 형태를 예측하지만, 모델이 풀이 과정을 보여주지 않아 예측을 어디까지 믿을지 판단하기 어렵다. University of Warwick이 PLOS Computational Biology에 발표한 새 도구 모음 CoEVFold는 한 단백질을 수천 종의 근연종과 비교한다. 진화 과정에서 함께 변해 온 부위는 서로 맞닿아 있을 가능성이 높고, 도구는 이 신호를 지도와 3D 이미지로 바꿔 보여준다. 도구는 웹 브라우저에서 무료로 실행된다."
               },
               {
                 "t": "p",
-                "x": "Yi Zuo가 이끄는 연구팀은 이 속도라면 실시간으로 스스로 조정하는 실험이 가능해질 수 있다고 말한다. Elliot Tseng 등의 이번 연구는 Journal of Colloid and Interface Science에 실렸다(DOI: 10.1016/j.jcis.2026.142085)."
+                "x": "\"AlphaFold 같은 AI 도구는 생물학을 바꿔 놓았지만, 그 뒤에 있는 근거는 보여주지 않은 채 답만 건넵니다.\" Warwick 연구원이자 제1저자인 Dr. Chris Graham의 말이다."
+              },
+              {
+                "t": "p",
+                "x": "도구는 세균, 효모, 바이러스의 단백질로 시험했고, Bacillus subtilis가 단단한 포자를 만들 때 필요한 고리 모양 채널에도 적용됐다. 공개판 AlphaFold 3는 이 채널을 온전히 모델링하지 못했고 신뢰도 점수는 더 작은 집합체를 가리켰다. 공진화 근거와 예측 구조를 함께 보자 동일한 단위 30개로 이뤄진 고리가 나왔고, 이는 실험으로 밝힌 구조와 일치했다."
+              },
+              {
+                "t": "p",
+                "x": "연구진은 공진화가 직접 접촉의 증거가 아니라 뒷받침하는 근거라고 강조하며, AI 예측과 실험 데이터와 함께 쓰라고 권한다. 데이터는 GitHub에 공개돼 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "液滴写真一枚から\nAIが表面張力を読む",
-          "body": "HawaiiのAiDSAは液滴写真から0.24 msで表面張力を求め、従来の100倍超速い。",
-          "mini_headline": "AIが液滴の表面張力を読む",
+          "headline": "進化の手がかりでAI\nタンパク質構造予測を検証",
+          "body": "Warwickの無料CoEVFoldは共進化でAlphaFold等のAI予測を検証する。",
+          "mini_headline": "AlphaFoldのモデルを検証する無料ツール",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "ハワイ大学マノア校(University of Hawaiʻi at Mānoa)の研究者らは、液滴の写真から液体の表面張力を直接推定するツール、AI駆動型液滴形状解析(AI-driven drop shape analysis、AiDSA)を開発した。"
-              },
-              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-                "cap": "UH Mānoaの研究者はAIで液滴の表面張力を100倍速く測定する。Credit: Herbert Goetsch/Unsplash"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+                "cap": "ベンチマークに用いたトリオースリン酸の二量体(1TRE)について、CoEVFoldスイートで共進化カップリングを予測した結果。Credit: Chris Graham/University of Warwick"
               },
               {
                 "t": "p",
-                "x": "モデルは、表面張力の物理に基づいてコンピュータで生成した数十万の液滴形状で学習した。試験ではGPUのバッチ処理で画像一枚あたり0.24ミリ秒で処理し、従来の解析より100倍以上速く、結果もよく一致した。"
+                "x": "AlphaFoldなどのAIシステムは、タンパク質の配列からその形を予測できるようになったが、モデルは導出の過程を示さないため、予測をどこまで信頼すべきか判断しにくい。University of Warwickが開発し、PLOS Computational Biologyに発表した新ツール群CoEVFoldは、あるタンパク質を数千の近縁種と比較する。進化の過程で連動して変化してきた領域は互いに接している可能性が高く、ツールはその信号をマップや3D画像に変換する。ツールはウェブブラウザ上で無料で動作する。"
               },
               {
                 "t": "p",
-                "x": "Yi Zuo氏率いるチームは、この速さによってリアルタイムで自ら調整する実験が可能になり得るとしている。Elliot Tsengらによる論文はJournal of Colloid and Interface Scienceに掲載された(DOI: 10.1016/j.jcis.2026.142085)。"
+                "x": "「AlphaFoldのようなAIツールは生物学を変えたが、その裏付けとなる証拠を示さずに答えだけを渡してくる」と、筆頭著者でWarwickの研究員であるDr. Chris Grahamは述べた。"
+              },
+              {
+                "t": "p",
+                "x": "ツールは細菌、酵母、ウイルスのタンパク質で検証され、Bacillus subtilisが丈夫な胞子を形成するのに必要なリング状チャネルにも適用された。公開版のAlphaFold 3はこのチャネルを完全にはモデル化できず、信頼度スコアはより小さな集合体を支持した。共進化の証拠と予測構造を組み合わせると、30個の同一ユニットからなるリングが示され、実験で決定された構造と一致した。"
+              },
+              {
+                "t": "p",
+                "x": "著者らは、共進化は直接の接触を証明するものではなく裏付けの証拠にすぎないと強調し、AIの予測や実験データと併用するよう勧めている。データはGitHubで公開されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI凭一张液滴照片\n读出表面张力",
-          "body": "Hawaii的AiDSA从液滴照片读出表面张力仅需0.24 ms，比形状拟合快100倍以上。",
-          "mini_headline": "AI读出液滴表面张力",
+          "headline": "进化线索助力核查AI\n蛋白质结构预测",
+          "body": "Warwick大学免费工具CoEVFold借助共进化核查AlphaFold等AI预测。",
+          "mini_headline": "免费工具核查AlphaFold模型",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "夏威夷大学马诺阿分校(University of Hawaiʻi at Mānoa)的研究人员开发了AI驱动的液滴形状分析工具(AI-driven drop shape analysis，AiDSA)，可直接从液滴照片估算液体的表面张力。"
-              },
-              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-                "cap": "UH Mānoa研究人员利用AI将液滴表面张力的测量速度提升100倍。Credit: Herbert Goetsch/Unsplash"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+                "cap": "用于基准测试的磷酸丙糖二聚体（1TRE）上，由CoEVFold套件运行的共进化耦合预测。Credit: Chris Graham/University of Warwick"
               },
               {
                 "t": "p",
-                "x": "该模型以基于表面张力物理、由计算机生成的数十万个液滴形状进行训练。测试中，它以GPU批处理方式处理每张图像仅需0.24毫秒，比传统分析快100倍以上，结果也高度吻合。"
+                "x": "AlphaFold等AI系统如今能根据蛋白质序列预测其形状，但模型不展示推导过程，因此难以判断预测可信到什么程度。University of Warwick推出、发表于PLOS Computational Biology的新工具包CoEVFold，会将一种蛋白质与数千个近缘物种进行比较：在进化过程中协同变化的区域很可能彼此接触，工具再把这一信号转化为图谱和3D图像。这些工具可在网页浏览器中免费运行。"
               },
               {
                 "t": "p",
-                "x": "Yi Zuo领导的团队表示，这一速度有望实现实时、自我调节的实验。Elliot Tseng等人的论文发表于Journal of Colloid and Interface Science(DOI: 10.1016/j.jcis.2026.142085)。"
+                "x": "“AlphaFold这样的AI工具改变了生物学，但它们只给你答案，却不展示背后的证据。”第一作者、Warwick研究员Dr. Chris Graham说。"
+              },
+              {
+                "t": "p",
+                "x": "这些工具在细菌、酵母和病毒的蛋白质上接受了测试，并被用于Bacillus subtilis形成坚韧孢子所需的环状通道。公开版AlphaFold 3无法完整建模该通道，其置信度评分倾向于更小的组装体；将共进化证据与预测结构结合后，结果指向由30个相同单元组成的环，与实验测定的结构一致。"
+              },
+              {
+                "t": "p",
+                "x": "作者强调，共进化只是支持性证据，而非直接接触的证明，并建议将这些工具与AI预测和实验数据结合使用。数据已在GitHub上公开。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La AI lee la tensión superficial\nen una sola foto de una gota",
-          "body": "AiDSA, de Hawaii, mide la tensión superficial con la foto de una gota en 0.24 ms, más de 100 veces más rápido.",
-          "mini_headline": "La AI lee la tensión superficial de gotas",
+          "headline": "Pistas evolutivas verifican\nproteínas predichas por AI",
+          "body": "La herramienta gratuita CoEVFold de Warwick verifica con coevolución entre especies predicciones de AI como AlphaFold.",
+          "mini_headline": "Herramienta gratuita verifica modelos de AlphaFold",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Investigadores de la Universidad de Hawaiʻi en Mānoa desarrollaron el análisis de forma de gotas impulsado por AI (AI-driven drop shape analysis, AiDSA), una herramienta que estima la tensión superficial de un líquido directamente a partir de la foto de una gota."
-              },
-              {
                 "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
-                "cap": "Investigadores de UH Mānoa usan AI para medir la tensión superficial de gotas 100 veces más rápido. Credit: Herbert Goetsch/Unsplash"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+                "cap": "Predicción de acoplamientos coevolutivos realizada con el conjunto CoEVFold sobre el dímero de triosafosfato (1TRE), usado en las pruebas comparativas. Credit: Chris Graham/University of Warwick"
               },
               {
                 "t": "p",
-                "x": "El modelo se entrenó con cientos de miles de formas de gotas generadas por computadora a partir de la física de la tensión superficial. En las pruebas procesó cada imagen en 0.24 milisegundos en lotes de GPU, más de 100 veces más rápido que el análisis convencional, con resultados muy similares."
+                "x": "Sistemas de AI como AlphaFold ya pueden predecir la forma de una proteína a partir de su secuencia, pero los modelos no muestran su razonamiento, lo que dificulta juzgar hasta qué punto confiar en una predicción. Un nuevo conjunto de herramientas de la University of Warwick, CoEVFold, publicado en PLOS Computational Biology, compara una proteína en miles de especies emparentadas: las regiones que cambian juntas a lo largo de la evolución probablemente están en contacto, y las herramientas convierten esa señal en mapas e imágenes 3D. Las herramientas funcionan gratis en un navegador web."
               },
               {
                 "t": "p",
-                "x": "El equipo, dirigido por Yi Zuo, afirma que esa velocidad podría permitir experimentos en tiempo real que se ajustan por sí solos. El trabajo, de Elliot Tseng et al., se publica en el Journal of Colloid and Interface Science (DOI: 10.1016/j.jcis.2026.142085)."
+                "x": "\"Las herramientas de AI como AlphaFold han cambiado la biología, pero te entregan una respuesta sin mostrarte la evidencia que la respalda\", dijo el autor principal, Dr. Chris Graham, investigador en Warwick."
+              },
+              {
+                "t": "p",
+                "x": "Probadas con proteínas de bacterias, levaduras y virus, las herramientas se aplicaron a un canal en forma de anillo que Bacillus subtilis necesita para formar esporas resistentes. La versión pública de AlphaFold 3 no pudo modelar el canal completo y su puntuación de confianza favorecía un ensamblaje más pequeño; al combinar la evidencia coevolutiva con las estructuras predichas, el resultado apuntó a un anillo de 30 unidades idénticas, coincidente con la estructura determinada experimentalmente."
+              },
+              {
+                "t": "p",
+                "x": "Los autores subrayan que la coevolución es evidencia de apoyo y no prueba de un contacto directo, y recomiendan usar las herramientas junto con predicciones de AI y datos de laboratorio. Los datos están disponibles en GitHub."
               }
             ]
           }
@@ -567,171 +727,141 @@
       }
     },
     {
-      "id": "chatgpt-tone-trust-nau",
+      "id": "cucrzr-ml-copper-alloy-wire",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "ChatGPT의 맞춤 어조\n사용자 신뢰는 그대로였다",
-      "body": "NAU 연구에서 수면 상담 중 ChatGPT의 어조 변화는 신뢰를 예측 못 했다.",
-      "mini_headline": "AI 어조는 신뢰를 바꾸지 못했다",
+      "headline": "ML-designed 동선\n강도·전도도 함께 높여",
+      "body": "ML-guided 조성 탐색으로 Cu-Cr-Zr 선재 강도·전도도를 함께 올렸다.",
+      "mini_headline": "ML-designed 구리 합금 선재",
       "tool": "Science",
-      "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-12-ai-bedside-manner.html",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80678-3",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "p",
-            "x": "노던애리조나대(Northern Arizona University)의 Zhan Xu와 Hao Guo는 수면 문제를 묻는 사람에게 ChatGPT가 어떻게 답하는지 살폈다. 참가자들은 자기 문제를 불안으로, 실용적 해결책 요청으로, 또는 둘 다로 내놓았다."
-          },
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-            "cap": "Credit: Pexels의 SHVETS production"
+            "x": "금속에서 기계적 강도와 전기전도도는 오랫동안 상충해 왔다. 전위 이동을 막는 결함이 전자까지 산란시키기 때문이다. 조성과 공정이 강하게 얽힌 석출강화형 Cu 합금에서는 이 문제가 특히 심각하다. 연구진은 머신러닝(machine-learning) 기반 조성 탐색과 메커니즘 주도 미세조직 설계를 하나로 묶은 이중 구동 폐루프 패러다임을 내놓았다."
           },
           {
             "t": "p",
-            "x": "ChatGPT는 감정 어조를 상대에 맞췄다. 괴로워하는 사용자에게는 불안 관련 표현을, 해결책을 찾는 사용자에게는 긍정적이고 지지하는 표현을 더 많이 썼다. 하지만 어조가 바뀌어도 챗봇의 정서적 이해, 신뢰성, 신뢰, 재사용 의향을 두고 참가자들이 내린 평가는 일관되게 달라지지 않았다."
+            "x": "연구진은 다목적 최적화로 고성능 Cr-Zr 조성 구간을 찾아 실험으로 구현했다. 미세조직에는 축 방향으로 길게 늘어난 미세 결정립, 반경 방향의 강한 <111> 집합조직, 분산된 Cr-rich 나노 석출물이 나타났다. 이렇게 만든 선재는 인장강도 565.2 MPa와 전기전도도 85.5 %IACS를 동시에 기록해 Cu-Cr-Zr 합금에서 보고된 성능 범위를 넘어섰다."
           },
           {
             "t": "p",
-            "x": "연구진은 AI가 내놓는 지지적 언어(\"단서 생성\", cue production)와 사용자 판단이 이를 반영하는지(\"평가적 수용\", evaluative uptake)를 나눠 본다. 연구에 쓰인 대화는 두 차례 주고받는 짧은 것뿐이었다. Xu는 \"지지하는 듯 들리는 것과 누군가의 신뢰를 얻는 것이 반드시 같지는 않다\"고 말한다. 논문은 Information, Communication & Society에 실렸다."
+            "x": "이 성능은 두 요인이 맞물린 결과다. 방향성 결정립계 제어가 강화와 전자 수송 사이의 균형을 잡았고, Cr 석출은 Orowan 강화를 주면서 용질 산란을 줄였다. 이 프레임워크는 석출강화형 전도성 합금 전반에 옮겨 쓸 수 있는 전략이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "ChatGPT's mirrored tone\ndid not move user trust",
-          "body": "ChatGPT mirrored how users framed sleep problems, but those tone shifts did not predict trust, an NAU study found.",
-          "mini_headline": "AI tone did not move trust",
+          "headline": "ML-designed copper wires gain\nstrength and conductivity",
+          "body": "ML-guided composition screening yielded Cu-Cr-Zr wires that improve both strength and electrical conductivity.",
+          "mini_headline": "ML-designed copper alloy wires",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Northern Arizona University researchers Zhan Xu and Hao Guo studied how ChatGPT responds to people asking about sleep problems. Participants framed their issue as anxiety, as a request for practical fixes, or as both."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-                "cap": "Credit: SHVETS production from Pexels"
+                "x": "The long-standing trade-off between mechanical strength and electrical conductivity in metals arises because defects that impede dislocation motion also scatter electrons. This challenge is acute in precipitation-strengthened Cu alloys, where composition and processing are strongly coupled. Here we report a dual-driven closed loop paradigm that integrates machine-learning guided composition screening with mechanism driven microstructure to overcome this constraint."
               },
               {
                 "t": "p",
-                "x": "ChatGPT adjusted its emotional tone to match: more anxiety-related language for distressed users, and more positive, supportive language for those seeking solutions. But these tonal shifts did not reliably change how participants rated the chatbot's emotional understanding, credibility, trust or willingness to use it again."
+                "x": "Multi-objective optimization identifies a high-performance Cr-Zr composition window, which is experimentally translated into a microstructure featuring axially elongated fine grains, strong radial <111> texture, and dispersed Cr-rich nanoprecipitates. The resulting wire exhibits an ultimate tensile strength of 565.2 MPa alongside an electrical conductivity of 85.5 %IACS, surpassing the reported performance envelope for Cu-Cr-Zr alloys."
               },
               {
                 "t": "p",
-                "x": "The authors distinguish between the supportive language an AI produces (\"cue production\") and whether users' judgments reflect it (\"evaluative uptake\"). The study used only short, two-turn exchanges. \"Sounding supportive and earning someone's trust are not necessarily the same thing,\" Xu says. The paper appears in Information, Communication & Society."
+                "x": "This performance arises from directional grain-boundary control, which balances strengthening and electron transport, together with Cr precipitation that provides Orowan strengthening while reducing solute scattering. The framework offers a transferable strategy for precipitation-strengthened conductive alloys."
               }
             ]
           }
         },
         "ko": {
-          "headline": "ChatGPT의 맞춤 어조\n사용자 신뢰는 그대로였다",
-          "body": "NAU 연구에서 수면 상담 중 ChatGPT의 어조 변화는 신뢰를 예측 못 했다.",
-          "mini_headline": "AI 어조는 신뢰를 바꾸지 못했다",
+          "headline": "ML-designed 동선\n강도·전도도 함께 높여",
+          "body": "ML-guided 조성 탐색으로 Cu-Cr-Zr 선재 강도·전도도를 함께 올렸다.",
+          "mini_headline": "ML-designed 구리 합금 선재",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "노던애리조나대(Northern Arizona University)의 Zhan Xu와 Hao Guo는 수면 문제를 묻는 사람에게 ChatGPT가 어떻게 답하는지 살폈다. 참가자들은 자기 문제를 불안으로, 실용적 해결책 요청으로, 또는 둘 다로 내놓았다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-                "cap": "Credit: Pexels의 SHVETS production"
+                "x": "금속에서 기계적 강도와 전기전도도는 오랫동안 상충해 왔다. 전위 이동을 막는 결함이 전자까지 산란시키기 때문이다. 조성과 공정이 강하게 얽힌 석출강화형 Cu 합금에서는 이 문제가 특히 심각하다. 연구진은 머신러닝(machine-learning) 기반 조성 탐색과 메커니즘 주도 미세조직 설계를 하나로 묶은 이중 구동 폐루프 패러다임을 내놓았다."
               },
               {
                 "t": "p",
-                "x": "ChatGPT는 감정 어조를 상대에 맞췄다. 괴로워하는 사용자에게는 불안 관련 표현을, 해결책을 찾는 사용자에게는 긍정적이고 지지하는 표현을 더 많이 썼다. 하지만 어조가 바뀌어도 챗봇의 정서적 이해, 신뢰성, 신뢰, 재사용 의향을 두고 참가자들이 내린 평가는 일관되게 달라지지 않았다."
+                "x": "연구진은 다목적 최적화로 고성능 Cr-Zr 조성 구간을 찾아 실험으로 구현했다. 미세조직에는 축 방향으로 길게 늘어난 미세 결정립, 반경 방향의 강한 <111> 집합조직, 분산된 Cr-rich 나노 석출물이 나타났다. 이렇게 만든 선재는 인장강도 565.2 MPa와 전기전도도 85.5 %IACS를 동시에 기록해 Cu-Cr-Zr 합금에서 보고된 성능 범위를 넘어섰다."
               },
               {
                 "t": "p",
-                "x": "연구진은 AI가 내놓는 지지적 언어(\"단서 생성\", cue production)와 사용자 판단이 이를 반영하는지(\"평가적 수용\", evaluative uptake)를 나눠 본다. 연구에 쓰인 대화는 두 차례 주고받는 짧은 것뿐이었다. Xu는 \"지지하는 듯 들리는 것과 누군가의 신뢰를 얻는 것이 반드시 같지는 않다\"고 말한다. 논문은 Information, Communication & Society에 실렸다."
+                "x": "이 성능은 두 요인이 맞물린 결과다. 방향성 결정립계 제어가 강화와 전자 수송 사이의 균형을 잡았고, Cr 석출은 Orowan 강화를 주면서 용질 산란을 줄였다. 이 프레임워크는 석출강화형 전도성 합금 전반에 옮겨 쓸 수 있는 전략이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChatGPTの口調合わせ\n利用者の信頼は動かず",
-          "body": "ChatGPTは睡眠の悩みの語り方に口調を合わせたが、信頼は左右しなかったとNAUが示した。",
-          "mini_headline": "AIの口調は信頼を動かさず",
+          "headline": "ML-designed銅線\n強度と導電性を両立",
+          "body": "ML-guidedの組成探索で、強度と導電率を共に高めたCu-Cr-Zr線材を得た。",
+          "mini_headline": "ML-designed銅合金線材",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "ノーザンアリゾナ大学(Northern Arizona University)のZhan Xu氏とHao Guo氏は、睡眠の悩みを尋ねる人にChatGPTがどう応じるかを調べた。参加者は自分の問題を、不安として、実用的な解決策の依頼として、あるいはその両方として提示した。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-                "cap": "Credit: SHVETS production(Pexels)"
+                "x": "金属の機械的強度と電気伝導性が長年トレードオフの関係にあるのは、転位の運動を妨げる欠陥が電子も散乱させるためである。この課題は、組成とプロセスが強く結びついた析出強化型Cu合金で特に深刻だ。本研究では、この制約を克服するため、machine-learning(機械学習)に導かれた組成スクリーニングとメカニズム主導の微細組織設計を統合した、二重駆動型の閉ループパラダイムを報告する。"
               },
               {
                 "t": "p",
-                "x": "ChatGPTは相手に合わせて感情的な口調を変えた。苦しんでいる利用者には不安に関する言葉を多く、解決策を求める利用者には前向きで支えとなる言葉を多く用いた。しかし、こうした口調の変化は、チャットボットの感情理解、信頼性、信頼、再利用意向に対する参加者の評価を一貫して変えはしなかった。"
+                "x": "多目的最適化により高性能なCr-Zr組成ウィンドウを特定し、それを実験的に、軸方向に伸長した微細結晶粒、強い径方向<111>集合組織、分散したCr-rich ナノ析出物を備えた微細組織へと落とし込んだ。得られた線材は565.2 MPaの引張強さと85.5 %IACSの電気伝導率を併せ持ち、Cu-Cr-Zr合金で報告されてきた性能範囲を上回る。"
               },
               {
                 "t": "p",
-                "x": "著者らは、AIが生み出す支援的な言葉(「キュー産出」、cue production)と、利用者の判断がそれを反映するか(「評価的取り込み」、evaluative uptake)を区別している。研究で用いたのは二往復の短いやり取りだけだった。Xu氏は「支えになるように聞こえることと、人の信頼を得ることは必ずしも同じではない」と述べる。論文はInformation, Communication & Societyに掲載された。"
+                "x": "この性能は、強化と電子輸送のバランスを取る方向性のある粒界制御と、Orowan強化をもたらしつつ溶質散乱を抑えるCrの析出によって生まれる。この枠組みは、析出強化型の導電性合金に応用可能な戦略となる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ChatGPT会模仿语气\n却未改变用户信任",
-          "body": "NAU研究发现，ChatGPT会顺着用户描述睡眠问题的方式调整语气，但这些变化不能预测信任。",
-          "mini_headline": "AI语气未改变信任",
+          "headline": "ML-designed铜线\n强度与导电性同步提升",
+          "body": "ML-guided成分筛选得到的Cu-Cr-Zr线材，强度和导电率同时提升。",
+          "mini_headline": "ML-designed铜合金线材",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "北亚利桑那大学(Northern Arizona University)研究人员Zhan Xu和Hao Guo研究了ChatGPT如何回应询问睡眠问题的人。参与者将自己的问题表述为焦虑、寻求实际解决办法，或两者兼有。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-                "cap": "Credit: SHVETS production（来自Pexels）"
+                "x": "金属的机械强度与导电性长期存在此消彼长的矛盾，原因在于阻碍位错运动的缺陷同样会散射电子。在成分与工艺强烈耦合的析出强化Cu合金中，这一难题尤为突出。本文提出一种双驱动闭环范式，将machine-learning（机器学习）引导的成分筛选与机制驱动的微观组织设计相结合，以突破这一限制。"
               },
               {
                 "t": "p",
-                "x": "ChatGPT会相应调整情感语气：对苦恼的用户使用更多与焦虑相关的措辞，对寻求解决方案的用户使用更多积极、支持性的措辞。但这些语气变化并未稳定地改变参与者对聊天机器人情感理解、可信度、信任及再次使用意愿的评价。"
+                "x": "多目标优化确定了高性能Cr-Zr成分窗口，并通过实验转化为一种微观组织：轴向拉长的细小晶粒、强烈的径向<111>织构以及弥散分布的Cr-rich 纳米析出相。所得线材的极限抗拉强度达565.2 MPa，导电率达85.5 %IACS，超越了已报道的Cu-Cr-Zr合金性能范围。"
               },
               {
                 "t": "p",
-                "x": "作者区分了AI生成的支持性语言（“线索生成”，cue production）与用户判断是否反映这种语言（“评价性吸收”，evaluative uptake）。研究只使用了简短的两轮对话。Xu说：“听起来具有支持性，与赢得他人信任，未必是一回事。”论文发表于Information, Communication & Society。"
+                "x": "这一性能源于兼顾强化与电子传输的定向晶界调控，以及提供Orowan强化并降低溶质散射的Cr析出。该框架为析出强化导电合金提供了一种可迁移的策略。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El tono espejo de ChatGPT\nno movió la confianza",
-          "body": "Según la NAU, ChatGPT adaptó su tono a usuarios con problemas de sueño, pero eso no predijo su confianza.",
-          "mini_headline": "El tono de la AI no movió la confianza",
+          "headline": "Cables de cobre ML-designed\nganan fuerza y conductividad",
+          "body": "Un cribado de composición ML-guided dio cables de Cu-Cr-Zr con más resistencia y conductividad eléctrica a la vez.",
+          "mini_headline": "Cables de aleación de cobre ML-designed",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los investigadores de la Northern Arizona University Zhan Xu y Hao Guo estudiaron cómo responde ChatGPT a personas que preguntan por problemas de sueño. Los participantes plantearon su problema como ansiedad, como una petición de soluciones prácticas o como ambas cosas."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-                "cap": "Credit: SHVETS production de Pexels"
+                "x": "El antiguo compromiso entre resistencia mecánica y conductividad eléctrica en los metales surge porque los defectos que dificultan el movimiento de las dislocaciones también dispersan los electrones. Este reto es especialmente agudo en las aleaciones de Cu endurecidas por precipitación, donde composición y procesado están fuertemente acoplados. Aquí presentamos un paradigma de ciclo cerrado de doble impulso que integra el cribado de composición guiado por machine-learning con una microestructura basada en mecanismos para superar esta limitación."
               },
               {
                 "t": "p",
-                "x": "ChatGPT ajustó su tono emocional en consecuencia: más lenguaje relacionado con la ansiedad para los usuarios angustiados y un lenguaje más positivo y de apoyo para quienes buscaban soluciones. Pero estos cambios de tono no modificaron de forma fiable cómo valoraron los participantes la comprensión emocional del chatbot, su credibilidad, la confianza o la disposición a volver a usarlo."
+                "x": "La optimización multiobjetivo identifica una ventana de composición Cr-Zr de alto rendimiento, que se traslada experimentalmente a una microestructura con granos finos alargados axialmente, una fuerte textura radial <111> y nanoprecipitados Cr-rich dispersos. El cable resultante alcanza una resistencia a la tracción última de 565.2 MPa junto con una conductividad eléctrica de 85.5 %IACS, por encima del rango de rendimiento descrito para las aleaciones Cu-Cr-Zr."
               },
               {
                 "t": "p",
-                "x": "Los autores distinguen entre el lenguaje de apoyo que produce una AI (\"cue production\", producción de señales) y si los juicios de los usuarios lo reflejan (\"evaluative uptake\", asimilación evaluativa). El estudio solo usó intercambios breves de dos turnos. \"Sonar comprensivo y ganarse la confianza de alguien no son necesariamente lo mismo\", afirma Xu. El artículo se publica en Information, Communication & Society."
+                "x": "Este rendimiento se debe al control direccional de los límites de grano, que equilibra el endurecimiento y el transporte de electrones, junto con la precipitación de Cr, que aporta endurecimiento de Orowan y reduce la dispersión por soluto. El marco ofrece una estrategia transferible para aleaciones conductoras endurecidas por precipitación."
               }
             ]
           }
@@ -739,109 +869,89 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "ChatGPT의 맞춤 어조\n사용자 신뢰는 그대로였다",
-          "body": "NAU 연구에서 수면 상담 시 ChatGPT의 어조 변화는 신뢰를 예측하지 못했다.",
-          "mini_headline": "AI 어조는 신뢰를 바꾸지 못했다",
+          "headline": "ML-designed 동선\n강도·전도도 모두 향상",
+          "body": "ML-guided 조성 탐색으로 Cu-Cr-Zr 선재의 강도·전도도를 함께 높였다.",
+          "mini_headline": "ML-designed 구리 합금 선재",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "노던애리조나대(Northern Arizona University) 연구자 Zhan Xu와 Hao Guo는 수면 문제를 묻는 사람들에게 ChatGPT가 어떻게 답하는지 연구했다. 참가자들은 자신의 문제를 불안으로, 실용적 해결책 요청으로, 혹은 둘 다로 제시했다."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-                "cap": "Credit: Pexels의 SHVETS production"
+                "x": "금속에서 기계적 강도와 전기전도도가 오랫동안 상충해 온 것은 전위 이동을 막는 결함이 전자도 산란시키기 때문이다. 이 문제는 조성과 공정이 강하게 얽혀 있는 석출강화형 Cu 합금에서 특히 심각하다. 연구진은 이 제약을 넘기 위해 머신러닝(machine-learning) 기반 조성 탐색과 메커니즘 주도 미세조직 설계를 통합한 이중 구동 폐루프 패러다임을 제시한다."
               },
               {
                 "t": "p",
-                "x": "ChatGPT는 감정적 어조를 상대에 맞췄다. 괴로워하는 사용자에게는 불안 관련 표현을, 해결책을 찾는 사용자에게는 긍정적이고 지지하는 표현을 더 많이 썼다. 그러나 이런 어조 변화가 챗봇의 정서적 이해, 신뢰성, 신뢰, 재사용 의향에 대한 참가자 평가를 일관되게 바꾸지는 못했다."
+                "x": "다목적 최적화로 고성능 Cr-Zr 조성 구간을 찾아냈고, 이를 실험으로 구현해 축 방향으로 길게 늘어난 미세 결정립, 강한 반경 방향 <111> 집합조직, 분산된 Cr-rich 나노 석출물을 갖춘 미세조직을 얻었다. 그 결과 선재는 인장강도 565.2 MPa와 전기전도도 85.5 %IACS를 함께 보여, Cu-Cr-Zr 합금에서 보고된 성능 범위를 넘어섰다."
               },
               {
                 "t": "p",
-                "x": "연구진은 AI가 만들어 내는 지지적 언어(\"단서 생성\", cue production)와 사용자의 판단이 이를 반영하는지(\"평가적 수용\", evaluative uptake)를 구분한다. 연구에는 두 차례 주고받는 짧은 대화만 쓰였다. Xu는 \"지지하는 듯 들리는 것과 누군가의 신뢰를 얻는 것이 반드시 같지는 않다\"고 말한다. 논문은 Information, Communication & Society에 실렸다."
+                "x": "이 성능은 강화와 전자 수송의 균형을 맞추는 방향성 결정립계 제어, 그리고 Orowan 강화를 제공하면서 용질 산란을 줄이는 Cr 석출이 함께 작용한 결과다. 이 프레임워크는 석출강화형 전도성 합금에 옮겨 적용할 수 있는 전략을 제시한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChatGPTの口調合わせ\n利用者の信頼は動かず",
-          "body": "ChatGPTは睡眠の悩みの語り方に口調を合わせたが、信頼は左右しなかったとNAUが示した。",
-          "mini_headline": "AIの口調は信頼を動かさず",
+          "headline": "ML-designed銅線\n強度と導電性を両立",
+          "body": "ML-guidedの組成探索で、強度と導電率を共に高めたCu-Cr-Zr線材を得た。",
+          "mini_headline": "ML-designed銅合金線材",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "ノーザンアリゾナ大学(Northern Arizona University)のZhan Xu氏とHao Guo氏は、睡眠の悩みを尋ねる人にChatGPTがどう応じるかを調べた。参加者は自分の問題を、不安として、実用的な解決策の依頼として、あるいはその両方として提示した。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-                "cap": "Credit: SHVETS production(Pexels)"
+                "x": "金属の機械的強度と電気伝導性が長年トレードオフの関係にあるのは、転位の運動を妨げる欠陥が電子も散乱させるためである。この課題は、組成とプロセスが強く結びついた析出強化型Cu合金で特に深刻だ。本研究では、この制約を克服するため、machine-learning(機械学習)に導かれた組成スクリーニングとメカニズム主導の微細組織設計を統合した、二重駆動型の閉ループパラダイムを報告する。"
               },
               {
                 "t": "p",
-                "x": "ChatGPTは相手に合わせて感情的な口調を変えた。苦しんでいる利用者には不安に関する言葉を多く、解決策を求める利用者には前向きで支えとなる言葉を多く用いた。しかし、こうした口調の変化は、チャットボットの感情理解、信頼性、信頼、再利用意向に対する参加者の評価を一貫して変えはしなかった。"
+                "x": "多目的最適化により高性能なCr-Zr組成ウィンドウを特定し、それを実験的に、軸方向に伸長した微細結晶粒、強い径方向<111>集合組織、分散したCr-rich ナノ析出物を備えた微細組織へと落とし込んだ。得られた線材は565.2 MPaの引張強さと85.5 %IACSの電気伝導率を併せ持ち、Cu-Cr-Zr合金で報告されてきた性能範囲を上回る。"
               },
               {
                 "t": "p",
-                "x": "著者らは、AIが生み出す支援的な言葉(「キュー産出」、cue production)と、利用者の判断がそれを反映するか(「評価的取り込み」、evaluative uptake)を区別している。研究で用いたのは二往復の短いやり取りだけだった。Xu氏は「支えになるように聞こえることと、人の信頼を得ることは必ずしも同じではない」と述べる。論文はInformation, Communication & Societyに掲載された。"
+                "x": "この性能は、強化と電子輸送のバランスを取る方向性のある粒界制御と、Orowan強化をもたらしつつ溶質散乱を抑えるCrの析出によって生まれる。この枠組みは、析出強化型の導電性合金に応用可能な戦略となる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "ChatGPT会模仿语气\n却未改变用户信任",
-          "body": "NAU研究发现，ChatGPT会顺着用户描述睡眠问题的方式调整语气，但这些变化不能预测信任。",
-          "mini_headline": "AI语气未改变信任",
+          "headline": "ML-designed铜线\n强度与导电性同步提升",
+          "body": "ML-guided成分筛选得到的Cu-Cr-Zr线材，强度和导电率同时提升。",
+          "mini_headline": "ML-designed铜合金线材",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "北亚利桑那大学(Northern Arizona University)研究人员Zhan Xu和Hao Guo研究了ChatGPT如何回应询问睡眠问题的人。参与者将自己的问题表述为焦虑、寻求实际解决办法，或两者兼有。"
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-                "cap": "Credit: SHVETS production（来自Pexels）"
+                "x": "金属的机械强度与导电性长期存在此消彼长的矛盾，原因在于阻碍位错运动的缺陷同样会散射电子。在成分与工艺强烈耦合的析出强化Cu合金中，这一难题尤为突出。本文提出一种双驱动闭环范式，将machine-learning（机器学习）引导的成分筛选与机制驱动的微观组织设计相结合，以突破这一限制。"
               },
               {
                 "t": "p",
-                "x": "ChatGPT会相应调整情感语气：对苦恼的用户使用更多与焦虑相关的措辞，对寻求解决方案的用户使用更多积极、支持性的措辞。但这些语气变化并未稳定地改变参与者对聊天机器人情感理解、可信度、信任及再次使用意愿的评价。"
+                "x": "多目标优化确定了高性能Cr-Zr成分窗口，并通过实验转化为一种微观组织：轴向拉长的细小晶粒、强烈的径向<111>织构以及弥散分布的Cr-rich 纳米析出相。所得线材的极限抗拉强度达565.2 MPa，导电率达85.5 %IACS，超越了已报道的Cu-Cr-Zr合金性能范围。"
               },
               {
                 "t": "p",
-                "x": "作者区分了AI生成的支持性语言（“线索生成”，cue production）与用户判断是否反映这种语言（“评价性吸收”，evaluative uptake）。研究只使用了简短的两轮对话。Xu说：“听起来具有支持性，与赢得他人信任，未必是一回事。”论文发表于Information, Communication & Society。"
+                "x": "这一性能源于兼顾强化与电子传输的定向晶界调控，以及提供Orowan强化并降低溶质散射的Cr析出。该框架为析出强化导电合金提供了一种可迁移的策略。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El tono espejo de ChatGPT\nno movió la confianza",
-          "body": "Según la NAU, ChatGPT adaptó su tono a usuarios con problemas de sueño, pero eso no predijo su confianza.",
-          "mini_headline": "El tono de la AI no movió la confianza",
+          "headline": "Cables de cobre ML-designed\nganan fuerza y conductividad",
+          "body": "Un cribado de composición ML-guided dio cables de Cu-Cr-Zr con más resistencia y conductividad eléctrica a la vez.",
+          "mini_headline": "Cables de aleación de cobre ML-designed",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "p",
-                "x": "Los investigadores de la Northern Arizona University Zhan Xu y Hao Guo estudiaron cómo responde ChatGPT a personas que preguntan por problemas de sueño. Los participantes plantearon su problema como ansiedad, como una petición de soluciones prácticas o como ambas cosas."
-              },
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/using-phone-at-night.jpg",
-                "cap": "Credit: SHVETS production de Pexels"
+                "x": "El antiguo compromiso entre resistencia mecánica y conductividad eléctrica en los metales surge porque los defectos que dificultan el movimiento de las dislocaciones también dispersan los electrones. Este reto es especialmente agudo en las aleaciones de Cu endurecidas por precipitación, donde composición y procesado están fuertemente acoplados. Aquí presentamos un paradigma de ciclo cerrado de doble impulso que integra el cribado de composición guiado por machine-learning con una microestructura basada en mecanismos para superar esta limitación."
               },
               {
                 "t": "p",
-                "x": "ChatGPT ajustó su tono emocional en consecuencia: más lenguaje relacionado con la ansiedad para los usuarios angustiados y un lenguaje más positivo y de apoyo para quienes buscaban soluciones. Pero estos cambios de tono no modificaron de forma fiable cómo valoraron los participantes la comprensión emocional del chatbot, su credibilidad, la confianza o la disposición a volver a usarlo."
+                "x": "La optimización multiobjetivo identifica una ventana de composición Cr-Zr de alto rendimiento, que se traslada experimentalmente a una microestructura con granos finos alargados axialmente, una fuerte textura radial <111> y nanoprecipitados Cr-rich dispersos. El cable resultante alcanza una resistencia a la tracción última de 565.2 MPa junto con una conductividad eléctrica de 85.5 %IACS, por encima del rango de rendimiento descrito para las aleaciones Cu-Cr-Zr."
               },
               {
                 "t": "p",
-                "x": "Los autores distinguen entre el lenguaje de apoyo que produce una AI (\"cue production\", producción de señales) y si los juicios de los usuarios lo reflejan (\"evaluative uptake\", asimilación evaluativa). El estudio solo usó intercambios breves de dos turnos. \"Sonar comprensivo y ganarse la confianza de alguien no son necesariamente lo mismo\", afirma Xu. El artículo se publica en Information, Communication & Society."
+                "x": "Este rendimiento se debe al control direccional de los límites de grano, que equilibra el endurecimiento y el transporte de electrones, junto con la precipitación de Cr, que aporta endurecimiento de Orowan y reduce la dispersión por soluto. El marco ofrece una estrategia transferible para aleaciones conductoras endurecidas por precipitación."
               }
             ]
           }
@@ -849,297 +959,160 @@
       }
     },
     {
-      "id": "pose3d-social-scene-nmi",
+      "id": "lunar-crater-age-symbolic-regression",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "단순한 3D 자세 특징이\n사회적 지각 설명한다",
-      "body": "간결한 3D 자세 특징이 350개 이상 신경망 대다수보다 사회적 판단을 잘 맞혔다.",
-      "mini_headline": "3D 자세가 사회적 지각을 설명한다",
+      "headline": "AI-derived formula estimates\nthe age of lunar craters",
+      "body": "A Chinese team paired degradation simulations with symbolic regression to derive a formula for lunar crater age.",
+      "mini_headline": "Formula dates lunar craters",
       "tool": "Science",
-      "source": "Nature Machine Intelligence",
-      "url": "https://www.nature.com/articles/s42256-026-01347-0",
+      "source": "Universe Today",
+      "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
       "accent": "#eb367f",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "img",
+            "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
+            "cap": "This view of the Aristarchus crater from the Lunar Reconnaissance Orbiter (LRO) shows clearly terraced walls and central peaks. Credit: NASA/GSFC/ASU"
+          },
+          {
             "t": "p",
-            "x": "Wenshuo Qin(워싱턴대, University of Washington)과 Leyla Isik(존스홉킨스대, Johns Hopkins University)은 인간의 사회적 판단을 3D 자세 정보로 설명할 수 있고, 비전 심층신경망(DNNs) 대부분은 이 정보를 거의 담지 못한다는 가설을 세웠다."
+            "x": "In a recent study led by researchers from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS), a team analyzed 140 lunar impact craters around the Chang'e-6 mission's landing site. The result is a mathematical model that uses morphometric parameters to rapidly estimate the degradation and age of lunar impact craters, reported in the journal Icarus."
+          },
+          {
+            "t": "p",
+            "x": "Micrometeoroids add between 11 and 1,100 tons of dust to the lunar surface every day, gradually making craters shallower. Traditionally, scientists measured degradation based on topographic diffusion, which required repeated simulations and comparisons of crater profiles."
           },
           {
             "t": "img",
-            "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-            "cap": "짧은 동영상에서 뽑은 3D 신체 관절을 350개가 넘는 비전 DNNs의 임베딩과 비교했다."
+            "src": "https://www.universetoday.com/article_images/13638.jpg",
+            "cap": "This image from NASA's Lunar Reconnaissance Orbiter shows China's Chang'e 6 lander in the Apollo basin on the far side of the Moon on June 7, 2024. Credit: NASA/Goddard/Arizona State University"
           },
           {
             "t": "p",
-            "x": "연구진은 자세·깊이 추정 파이프라인으로 짧은 동영상 속 3D 신체 관절 위치를 뽑았다. 신체 관절은 350개가 넘는 비전 DNNs 대부분보다 인간의 사회적 판단을 잘 예측했다. 사람의 3D 위치와 방향을 담은 간결한 특징 세트가 그 성능을 거의 전부 재현했고, 2D 버전은 그러지 못했다."
-          },
-          {
-            "t": "p",
-            "x": "이 최소한의 3D 특징으로 DNNs가 인간 판단과 얼마나 맞는지도 예측할 수 있었고, DNNs의 성능도 크게 끌어올렸다. 통제된 합성 동영상으로 진행한 행동 실험에서는 이 특징이 인간의 사회적 판단을 형성한다는 인과적 증거가 나왔다."
+            "x": "The new model combines diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches through known variables to discover underlying formulas, to derive a simple equation connecting current crater diameter and depth-to-diameter ratios to the standardized degradation model (K 1000). Applied to 140 craters larger than 480 m, it gave a degradation state of 14,830 ± 645 m²; combined with the 2.83-billion-year age of Chang'e-6 samples, a degradation rate of 5.24 ± 0.22 m² per million years. The fast, plug-and-play formula lets scientists rapidly map and date thousands of craters (0.4–5.0 km in diameter)."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Simple 3D pose features\nexplain social perception",
-          "body": "Compact 3D body-pose features predicted human judgments of social scenes better than most of 350+ vision networks.",
-          "mini_headline": "3D pose explains social seeing",
+          "headline": "AI-derived formula estimates\nthe age of lunar craters",
+          "body": "A Chinese team paired degradation simulations with symbolic regression to derive a formula for lunar crater age.",
+          "mini_headline": "Formula dates lunar craters",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
+                "cap": "This view of the Aristarchus crater from the Lunar Reconnaissance Orbiter (LRO) shows clearly terraced walls and central peaks. Credit: NASA/GSFC/ASU"
+              },
+              {
                 "t": "p",
-                "x": "Wenshuo Qin (University of Washington) and Leyla Isik (Johns Hopkins University) hypothesized that 3D pose information explains human social judgements and is largely absent from most vision deep neural networks (DNNs)."
+                "x": "In a recent study led by researchers from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS), a team analyzed 140 lunar impact craters around the Chang'e-6 mission's landing site. The result is a mathematical model that uses morphometric parameters to rapidly estimate the degradation and age of lunar impact craters, reported in the journal Icarus."
+              },
+              {
+                "t": "p",
+                "x": "Micrometeoroids add between 11 and 1,100 tons of dust to the lunar surface every day, gradually making craters shallower. Traditionally, scientists measured degradation based on topographic diffusion, which required repeated simulations and comparisons of crater profiles."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-                "cap": "3D body joints extracted from short video clips are compared with embeddings from over 350 vision DNNs."
+                "src": "https://www.universetoday.com/article_images/13638.jpg",
+                "cap": "This image from NASA's Lunar Reconnaissance Orbiter shows China's Chang'e 6 lander in the Apollo basin on the far side of the Moon on June 7, 2024. Credit: NASA/Goddard/Arizona State University"
               },
               {
                 "t": "p",
-                "x": "Using a pose and depth estimation pipeline, they extracted 3D body joint positions from short video clips. The body joints predicted human social judgements better than most of more than 350 vision DNNs. A compact feature set describing the 3D position and direction of people captured nearly all of that performance, whereas its 2D counterpart did not."
-              },
-              {
-                "t": "p",
-                "x": "These minimal 3D features also predicted how well DNNs aligned with human judgements and significantly improved their performance. A behavioural experiment with controlled, synthetic videos provided causal evidence that the features shape human social judgements."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "단순한 3D 자세 특징이\n사회적 지각 설명한다",
-          "body": "간결한 3D 자세 특징이 350개 이상 신경망 대다수보다 사회적 판단을 잘 맞혔다.",
-          "mini_headline": "3D 자세가 사회적 지각을 설명한다",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Wenshuo Qin(워싱턴대, University of Washington)과 Leyla Isik(존스홉킨스대, Johns Hopkins University)은 인간의 사회적 판단을 3D 자세 정보로 설명할 수 있고, 비전 심층신경망(DNNs) 대부분은 이 정보를 거의 담지 못한다는 가설을 세웠다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-                "cap": "짧은 동영상에서 뽑은 3D 신체 관절을 350개가 넘는 비전 DNNs의 임베딩과 비교했다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 자세·깊이 추정 파이프라인으로 짧은 동영상 속 3D 신체 관절 위치를 뽑았다. 신체 관절은 350개가 넘는 비전 DNNs 대부분보다 인간의 사회적 판단을 잘 예측했다. 사람의 3D 위치와 방향을 담은 간결한 특징 세트가 그 성능을 거의 전부 재현했고, 2D 버전은 그러지 못했다."
-              },
-              {
-                "t": "p",
-                "x": "이 최소한의 3D 특징으로 DNNs가 인간 판단과 얼마나 맞는지도 예측할 수 있었고, DNNs의 성능도 크게 끌어올렸다. 통제된 합성 동영상으로 진행한 행동 실험에서는 이 특징이 인간의 사회적 판단을 형성한다는 인과적 증거가 나왔다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "簡素な3D姿勢特徴が\n社会的知覚を説明する",
-          "body": "簡潔な3D姿勢特徴が、350超の視覚ネットワークの大半より社会的場面の判断をよく予測した。",
-          "mini_headline": "3D姿勢が社会的知覚を説明",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Wenshuo Qin氏(ワシントン大学、University of Washington)とLeyla Isik氏(ジョンズ・ホプキンス大学、Johns Hopkins University)は、3D姿勢情報が人間の社会的判断を説明し、多くの視覚ディープニューラルネットワーク(DNNs)にはほぼ欠けているという仮説を立てた。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-                "cap": "短い動画クリップから抽出した3D身体関節を、350を超える視覚DNNsの埋め込みと比較する。"
-              },
-              {
-                "t": "p",
-                "x": "姿勢・深度推定パイプラインを用いて、短い動画クリップから3D身体関節の位置を抽出した。身体関節は、350を超える視覚DNNsの大半よりも人間の社会的判断をよく予測した。人物の3D位置と向きを記述するコンパクトな特徴セットはその性能のほぼすべてを捉えたが、2D版ではそうならなかった。"
-              },
-              {
-                "t": "p",
-                "x": "これらの最小限の3D特徴は、DNNsが人間の判断とどれだけ整合するかも予測し、その性能を大きく向上させた。統制された合成動画を用いた行動実験は、これらの特徴が人間の社会的判断を形作ることの因果的証拠を示した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "简单的3D姿态特征\n解释社会感知",
-          "body": "紧凑的3D身体姿态特征预测人类社会场景判断的表现，优于350多个视觉网络中的大多数。",
-          "mini_headline": "3D姿态解释社会感知",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Wenshuo Qin(华盛顿大学，University of Washington)和Leyla Isik(约翰斯·霍普金斯大学，Johns Hopkins University)提出假设：3D姿态信息能解释人类的社会判断，而大多数视觉深度神经网络(DNNs)基本缺乏这类信息。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-                "cap": "从短视频片段中提取的3D身体关节，与350多个视觉DNNs的嵌入进行比较。"
-              },
-              {
-                "t": "p",
-                "x": "他们利用姿态与深度估计流程，从短视频片段中提取3D身体关节位置。这些身体关节对人类社会判断的预测优于350多个视觉DNNs中的大多数。一组描述人物3D位置和朝向的紧凑特征几乎涵盖了全部性能，而对应的2D特征则做不到。"
-              },
-              {
-                "t": "p",
-                "x": "这些极简的3D特征还能预测DNNs与人类判断的契合程度，并显著提升其性能。一项使用受控合成视频的行为实验提供了因果证据，表明这些特征塑造了人类的社会判断。"
+                "x": "The new model combines diffusion-based topographic degradation simulations with symbolic regression, an AI technique that searches through known variables to discover underlying formulas, to derive a simple equation connecting current crater diameter and depth-to-diameter ratios to the standardized degradation model (K 1000). Applied to 140 craters larger than 480 m, it gave a degradation state of 14,830 ± 645 m²; combined with the 2.83-billion-year age of Chang'e-6 samples, a degradation rate of 5.24 ± 0.22 m² per million years. The fast, plug-and-play formula lets scientists rapidly map and date thousands of craters (0.4–5.0 km in diameter)."
               }
             ]
           }
         },
         "es": {
-          "headline": "Rasgos simples de pose 3D\nexplican la percepción social",
-          "body": "Rasgos compactos de pose 3D predijeron los juicios sociales humanos mejor que la mayoría de 350+ redes de visión.",
-          "mini_headline": "La pose 3D explica la percepción social",
+          "headline": "Fórmula AI-derived estima\nla edad de cráteres lunares",
+          "body": "Un equipo chino unió simulaciones de degradación y regresión simbólica en una fórmula para datar cráteres lunares.",
+          "mini_headline": "Una fórmula data los cráteres lunares",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
+                "cap": "Esta vista del cráter Aristarchus desde el Lunar Reconnaissance Orbiter (LRO) muestra con claridad paredes en terrazas y picos centrales. Credit: NASA/GSFC/ASU"
+              },
+              {
                 "t": "p",
-                "x": "Wenshuo Qin (University of Washington) y Leyla Isik (Johns Hopkins University) plantearon la hipótesis de que la información de pose 3D explica los juicios sociales humanos y está en gran medida ausente de la mayoría de las redes neuronales profundas de visión (DNNs)."
+                "x": "En un estudio reciente dirigido por investigadores del Aerospace Information Research Institute de la Academia China de Ciencias (AIRCAS), un equipo analizó 140 cráteres de impacto lunares alrededor del sitio de aterrizaje de la misión Chang'e-6. El resultado es un modelo matemático que usa parámetros morfométricos para estimar con rapidez la degradación y la edad de los cráteres de impacto lunares, publicado en la revista Icarus."
+              },
+              {
+                "t": "p",
+                "x": "Los micrometeoroides añaden cada día entre 11 y 1,100 toneladas de polvo a la superficie lunar, lo que vuelve los cráteres gradualmente menos profundos. Tradicionalmente, los científicos medían la degradación a partir de la difusión topográfica, lo que exigía repetir simulaciones y comparar perfiles de cráteres."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-                "cap": "Las articulaciones corporales 3D extraídas de videoclips cortos se comparan con las representaciones (embeddings) de más de 350 DNNs de visión."
+                "src": "https://www.universetoday.com/article_images/13638.jpg",
+                "cap": "Esta imagen del Lunar Reconnaissance Orbiter de NASA muestra el módulo de aterrizaje chino Chang'e 6 en la cuenca Apollo, en la cara oculta de la Luna, el 7 de junio de 2024. Credit: NASA/Goddard/Arizona State University"
               },
               {
                 "t": "p",
-                "x": "Con un sistema de estimación de pose y profundidad, extrajeron las posiciones 3D de las articulaciones corporales a partir de videoclips cortos. Las articulaciones predijeron los juicios sociales humanos mejor que la mayoría de más de 350 DNNs de visión. Un conjunto compacto de rasgos que describe la posición y la orientación 3D de las personas captó casi todo ese rendimiento, mientras que su equivalente 2D no lo hizo."
-              },
-              {
-                "t": "p",
-                "x": "Estos rasgos 3D mínimos también predijeron en qué medida las DNNs se alineaban con los juicios humanos y mejoraron de forma significativa su rendimiento. Un experimento conductual con videos sintéticos controlados aportó evidencia causal de que estos rasgos moldean los juicios sociales humanos."
+                "x": "El nuevo modelo combina simulaciones de degradación topográfica basadas en difusión con regresión simbólica, una técnica de AI que explora variables conocidas para descubrir las fórmulas subyacentes, y obtiene una ecuación sencilla que vincula el diámetro actual del cráter y la relación profundidad-diámetro con el modelo de degradación estandarizado (K 1000). Aplicado a 140 cráteres mayores de 480 m, arrojó un estado de degradación de 14,830 ± 645 m²; combinado con la edad 2.83-billion-year de las muestras de Chang'e-6, da una tasa de degradación de 5.24 ± 0.22 m² por millón de años. La fórmula, rápida y lista para usar, permite a los científicos cartografiar y datar con rapidez miles de cráteres (de 0.4–5.0 km de diámetro)."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "단순한 3D 자세 특징이\n사회적 지각 설명한다",
-          "body": "간결한 3D 자세 특징이 350개 이상 신경망 대다수보다 사회적 판단을 잘 맞혔다.",
-          "mini_headline": "3D 자세가 사회적 지각을 설명한다",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Wenshuo Qin(워싱턴대, University of Washington)과 Leyla Isik(존스홉킨스대, Johns Hopkins University)은 3D 자세 정보가 인간의 사회적 판단을 설명하며, 대부분의 비전 심층신경망(DNNs)에는 이 정보가 거의 없다는 가설을 세웠다."
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-                "cap": "짧은 동영상에서 추출한 3D 신체 관절을 350개가 넘는 비전 DNNs의 임베딩과 비교한다."
-              },
-              {
-                "t": "p",
-                "x": "연구진은 자세·깊이 추정 파이프라인으로 짧은 동영상에서 3D 신체 관절 위치를 추출했다. 신체 관절은 350개가 넘는 비전 DNNs 대부분보다 인간의 사회적 판단을 잘 예측했다. 사람의 3D 위치와 방향을 기술하는 간결한 특징 세트는 그 성능을 거의 전부 담아냈지만, 2D 버전은 그러지 못했다."
-              },
-              {
-                "t": "p",
-                "x": "이 최소한의 3D 특징은 DNNs가 인간 판단과 얼마나 잘 맞는지도 예측했고, DNNs의 성능을 크게 끌어올렸다. 통제된 합성 동영상을 쓴 행동 실험은 이 특징이 인간의 사회적 판단을 형성한다는 인과적 증거를 제시했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "簡素な3D姿勢特徴が\n社会的知覚を説明する",
-          "body": "簡潔な3D姿勢特徴が、350超の視覚ネットワークの大半より社会的場面の判断をよく予測した。",
-          "mini_headline": "3D姿勢が社会的知覚を説明",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Wenshuo Qin氏(ワシントン大学、University of Washington)とLeyla Isik氏(ジョンズ・ホプキンス大学、Johns Hopkins University)は、3D姿勢情報が人間の社会的判断を説明し、多くの視覚ディープニューラルネットワーク(DNNs)にはほぼ欠けているという仮説を立てた。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-                "cap": "短い動画クリップから抽出した3D身体関節を、350を超える視覚DNNsの埋め込みと比較する。"
-              },
-              {
-                "t": "p",
-                "x": "姿勢・深度推定パイプラインを用いて、短い動画クリップから3D身体関節の位置を抽出した。身体関節は、350を超える視覚DNNsの大半よりも人間の社会的判断をよく予測した。人物の3D位置と向きを記述するコンパクトな特徴セットはその性能のほぼすべてを捉えたが、2D版ではそうならなかった。"
-              },
-              {
-                "t": "p",
-                "x": "これらの最小限の3D特徴は、DNNsが人間の判断とどれだけ整合するかも予測し、その性能を大きく向上させた。統制された合成動画を用いた行動実験は、これらの特徴が人間の社会的判断を形作ることの因果的証拠を示した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "简单的3D姿态特征\n解释社会感知",
-          "body": "紧凑的3D身体姿态特征预测人类社会场景判断的表现，优于350多个视觉网络中的大多数。",
-          "mini_headline": "3D姿态解释社会感知",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "p",
-                "x": "Wenshuo Qin(华盛顿大学，University of Washington)和Leyla Isik(约翰斯·霍普金斯大学，Johns Hopkins University)提出假设：3D姿态信息能解释人类的社会判断，而大多数视觉深度神经网络(DNNs)基本缺乏这类信息。"
-              },
-              {
-                "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-                "cap": "从短视频片段中提取的3D身体关节，与350多个视觉DNNs的嵌入进行比较。"
-              },
-              {
-                "t": "p",
-                "x": "他们利用姿态与深度估计流程，从短视频片段中提取3D身体关节位置。这些身体关节对人类社会判断的预测优于350多个视觉DNNs中的大多数。一组描述人物3D位置和朝向的紧凑特征几乎涵盖了全部性能，而对应的2D特征则做不到。"
-              },
-              {
-                "t": "p",
-                "x": "这些极简的3D特征还能预测DNNs与人类判断的契合程度，并显著提升其性能。一项使用受控合成视频的行为实验提供了因果证据，表明这些特征塑造了人类的社会判断。"
-              }
-            ]
-          }
-        },
         "es": {
-          "headline": "Rasgos simples de pose 3D\nexplican la percepción social",
-          "body": "Rasgos compactos de pose 3D predijeron los juicios sociales humanos mejor que la mayoría de 350+ redes de visión.",
-          "mini_headline": "La pose 3D explica la percepción social",
+          "headline": "Fórmula AI-derived estima\nla edad de cráteres lunares",
+          "body": "Un equipo chino unió simulaciones de degradación y regresión simbólica en una fórmula para datar cráteres lunares.",
+          "mini_headline": "Una fórmula data los cráteres lunares",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "img",
+                "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
+                "cap": "Esta vista del cráter Aristarchus desde el Lunar Reconnaissance Orbiter (LRO) muestra con claridad paredes en terrazas y picos centrales. Credit: NASA/GSFC/ASU"
+              },
+              {
                 "t": "p",
-                "x": "Wenshuo Qin (University of Washington) y Leyla Isik (Johns Hopkins University) plantearon la hipótesis de que la información de pose 3D explica los juicios sociales humanos y está en gran medida ausente de la mayoría de las redes neuronales profundas de visión (DNNs)."
+                "x": "En un estudio reciente dirigido por investigadores del Aerospace Information Research Institute de la Academia China de Ciencias (AIRCAS), un equipo analizó 140 cráteres de impacto lunares alrededor del sitio de aterrizaje de la misión Chang'e-6. El resultado es un modelo matemático que usa parámetros morfométricos para estimar con rapidez la degradación y la edad de los cráteres de impacto lunares, publicado en la revista Icarus."
+              },
+              {
+                "t": "p",
+                "x": "Los micrometeoroides añaden cada día entre 11 y 1,100 toneladas de polvo a la superficie lunar, lo que vuelve los cráteres gradualmente menos profundos. Tradicionalmente, los científicos medían la degradación a partir de la difusión topográfica, lo que exigía repetir simulaciones y comparar perfiles de cráteres."
               },
               {
                 "t": "img",
-                "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs42256-026-01347-0/MediaObjects/42256_2026_1347_Fig1_HTML.png",
-                "cap": "Las articulaciones corporales 3D extraídas de videoclips cortos se comparan con las representaciones (embeddings) de más de 350 DNNs de visión."
+                "src": "https://www.universetoday.com/article_images/13638.jpg",
+                "cap": "Esta imagen del Lunar Reconnaissance Orbiter de NASA muestra el módulo de aterrizaje chino Chang'e 6 en la cuenca Apollo, en la cara oculta de la Luna, el 7 de junio de 2024. Credit: NASA/Goddard/Arizona State University"
               },
               {
                 "t": "p",
-                "x": "Con un sistema de estimación de pose y profundidad, extrajeron las posiciones 3D de las articulaciones corporales a partir de videoclips cortos. Las articulaciones predijeron los juicios sociales humanos mejor que la mayoría de más de 350 DNNs de visión. Un conjunto compacto de rasgos que describe la posición y la orientación 3D de las personas captó casi todo ese rendimiento, mientras que su equivalente 2D no lo hizo."
-              },
-              {
-                "t": "p",
-                "x": "Estos rasgos 3D mínimos también predijeron en qué medida las DNNs se alineaban con los juicios humanos y mejoraron de forma significativa su rendimiento. Un experimento conductual con videos sintéticos controlados aportó evidencia causal de que estos rasgos moldean los juicios sociales humanos."
+                "x": "El nuevo modelo combina simulaciones de degradación topográfica basadas en difusión con regresión simbólica, una técnica de AI que explora variables conocidas para descubrir las fórmulas subyacentes, y obtiene una ecuación sencilla que vincula el diámetro actual del cráter y la relación profundidad-diámetro con el modelo de degradación estandarizado (K 1000). Aplicado a 140 cráteres mayores de 480 m, arrojó un estado de degradación de 14,830 ± 645 m²; combinado con la edad 2.83-billion-year de las muestras de Chang'e-6, da una tasa de degradación de 5.24 ± 0.22 m² por millón de años. La fórmula, rápida y lista para usar, permite a los científicos cartografiar y datar con rapidez miles de cráteres (de 0.4–5.0 km de diámetro)."
               }
             ]
           }
         }
+      },
+      "i18n_status": {
+        "ko": "fallback",
+        "ja": "fallback",
+        "zh": "fallback"
       }
     },
     {
-      "id": "rheed-vision-epitaxy-sciadv",
+      "id": "visnet-pima-biomolecular-forcefield",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "컴퓨터 비전이 실시간으로\n박막 성장을 조종한다",
-      "body": "실시간 전자 회절을 읽는 폐루프가 27회 만에 단일상 산화물 레시피에 수렴했다.",
-      "mini_headline": "비전이 박막 성장을 조종한다",
+      "headline": "ViSNet-PIMA,\n생체분자 AI 역장 정밀화",
+      "body": "ViSNet-PIMA는 장거리 상호작용을 익혀 생체분자 에너지·힘을 정밀 예측한다.",
+      "mini_headline": "생체분자용 AI 역장",
       "tool": "Science",
-      "source": "Science Advances",
-      "url": "https://www.science.org/doi/10.1126/sciadv.aeh2935",
+      "source": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/articles/s42256-026-01367-w",
       "accent": "#ff5a4d",
       "motif": "sphere",
       "full": {
@@ -1147,155 +1120,185 @@
         "blocks": [
           {
             "t": "p",
-            "x": "메릴랜드대(University of Maryland), 도쿄대(University of Tokyo), NIST 연구진이 펄스 레이저 증착(PLD)으로 준안정 기능성 산화물의 단일상 에피택셜 박막을 만들고자 다차원 합성 변수 공간을 실시간 폐루프로 자율 탐색하는 방법을 선보였다."
+            "x": "인공지능(AI) 기반 분자동역학 시뮬레이션은 ab initio 계산을 생체분자에 효율적으로 적용하게 해 준다. 그 핵심은 분자의 에너지와 힘을 예측하는 머신러닝 역장(MLFFs)이다. 하지만 기존 MLFFs는 대부분 원자 간 상호작용을 국소적이라고 가정한다. 그래서 생체분자 동역학에서 중요한 비국소 상호작용을 정확히 모델링하기 어렵다."
           },
           {
             "t": "img",
-            "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-            "cap": "PLD로 한 기판의 구역마다 박막을 차례로 올리고, 현장(in situ) RHEED와 컴퓨터 비전 알고리즘으로 성장을 지켜보며 분석한다."
+            "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+            "cap": "Fig. 1: ViSNet-PIMA 전체 파이프라인과 AI2BMD 통합 구조."
           },
           {
             "t": "p",
-            "x": "Cascade Mask R-CNN 파이프라인이 RHEED 전자 회절 이미지를 프레임마다 분석해 회절 점과 줄무늬를 잡아내고, 그 결과를 성장 레시피의 베이즈 최적화로 넘긴다. 육방정 TbFeO3에 적용한 이 워크플로는 초기 데이터 다섯 개와 증착 네 번만으로 쓸 만한 대리 모델을 만들었고, 27회 반복 끝에 1.33 Pa, 831°C, 10 Hz로 수렴했다."
+            "x": "연구진이 소개한 ViSNet-PIMA는 물리 정보 기반 다중극 집계기(PIMA)로 비국소 상호작용을 학습한다. PIMA는 학습 가능한 전하·쌍극자 유사 표현으로 장거리 정전기 효과를 잡아내고, 분자 기하 구조도 정확히 인코딩한다. MD22와 AIMD-Chig에서 ViSNet-PIMA는 여러 생체분자와 구조 형태에 걸쳐 에너지·힘 예측 성능이 최신 MLFF 기준 모델들보다 앞섰다. PIMA를 다른 MLFFs에 붙이면 성능이 최대 59.5% 좋아진다."
+          },
+          {
+            "t": "img",
+            "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+            "cap": "Fig. 2: AIMD-Chig 데이터셋으로 평가한 ViSNet-PIMA."
           },
           {
             "t": "p",
-            "x": "성장 한 번에는 5분에서 20분이 걸렸다. 저자들은 이 워크플로를 다른 에피택셜 박막 플랫폼에도 적용할 수 있고, 자율 주행형 원자 수준 재료 설계와 자율 반도체 제조로 가는 길이 열릴 수 있다고 본다."
+            "x": "AI2BMD-PIMA는 단백질 조각 사이의 비국소 계산을 분자역학 대신 ViSNet-PIMA로 처리한다. 그 결과 접힘·풀림 궤적을 포함한 다양한 단백질 구조 형태에서 에너지와 힘 오차가 50% 넘게 줄었다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Computer vision steers\nthin-film growth in real time",
-          "body": "A closed-loop system that reads electron diffraction in real time converged on a phase-pure oxide recipe in 27 runs.",
-          "mini_headline": "Vision steers thin-film growth",
+          "headline": "ViSNet-PIMA sharpens AI force\nfields for biomolecules",
+          "body": "ViSNet-PIMA models long-range atomic interactions to predict biomolecular energies and forces more accurately.",
+          "mini_headline": "AI force field for biomolecules",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "University of Maryland, University of Tokyo and NIST researchers demonstrate real-time closed-loop autonomous navigation of a multidimensional synthesis parameter space for fabricating phase-pure epitaxial films of a metastable functional oxide using pulsed laser deposition (PLD)."
+                "x": "Artificial intelligence (AI)-based molecular dynamics simulation efficiently brings ab initio calculations to biomolecules, with machine learning force fields (MLFFs) at its core for predicting molecular energies and forces. Most existing MLFFs assume localized interatomic interactions, limiting their ability to accurately model non-local interactions, which are crucial in biomolecular dynamics."
               },
               {
                 "t": "img",
-                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-                "cap": "Multiple films are deposited sequentially by PLD on separated areas of a single substrate; in situ RHEED and computer vision algorithms monitor and analyze the growth."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+                "cap": "Fig. 1: The overall pipeline of ViSNet-PIMA and its incorporation into AI2BMD."
               },
               {
                 "t": "p",
-                "x": "A Cascade Mask R-CNN pipeline analyzes RHEED electron-diffraction images frame by frame, detecting diffraction spots and streaks, and feeds Bayesian optimization of the growth recipe. Focusing on hexagonal TbFeO3, the workflow built a good surrogate model with just four depositions beyond its five initial points and converged at 1.33 Pa, 831°C and 10 Hz after 27 iterations."
+                "x": "Here we introduce ViSNet-PIMA, which learns non-local interactions through a physics-informed multipole aggregator (PIMA) that uses learnable charge- and dipole-like representations to capture long-range electrostatic effects while accurately encoding molecular geometry. ViSNet-PIMA outperforms state-of-the-art MLFF baselines for energy and force predictions across biomolecules and conformations on MD22 and AIMD-Chig. Adding PIMA to other MLFFs yields performance gains of up to 59.5%."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+                "cap": "Fig. 2: Evaluations of ViSNet-PIMA on AIMD-Chig dataset."
               },
               {
                 "t": "p",
-                "x": "Each growth iteration took 5 to 20 min. The authors say the workflow can be extended to other epitaxial thin-film platforms, opening the door to self-driving atomic-level materials design and autonomous semiconductor manufacturing."
+                "x": "The proposed AI2BMD-PIMA replaces molecular mechanics-based non-local calculations among protein fragments with ViSNet-PIMA and thus reduces the energy and force errors by more than 50% across diverse protein conformations, including folding and unfolding trajectories."
               }
             ]
           }
         },
         "ko": {
-          "headline": "컴퓨터 비전이 실시간으로\n박막 성장을 조종한다",
-          "body": "실시간 전자 회절을 읽는 폐루프가 27회 만에 단일상 산화물 레시피에 수렴했다.",
-          "mini_headline": "비전이 박막 성장을 조종한다",
+          "headline": "ViSNet-PIMA,\n생체분자 AI 역장 정밀화",
+          "body": "ViSNet-PIMA는 장거리 상호작용을 익혀 생체분자 에너지·힘을 정밀 예측한다.",
+          "mini_headline": "생체분자용 AI 역장",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "메릴랜드대(University of Maryland), 도쿄대(University of Tokyo), NIST 연구진이 펄스 레이저 증착(PLD)으로 준안정 기능성 산화물의 단일상 에피택셜 박막을 만들고자 다차원 합성 변수 공간을 실시간 폐루프로 자율 탐색하는 방법을 선보였다."
+                "x": "인공지능(AI) 기반 분자동역학 시뮬레이션은 ab initio 계산을 생체분자에 효율적으로 적용하게 해 준다. 그 핵심은 분자의 에너지와 힘을 예측하는 머신러닝 역장(MLFFs)이다. 하지만 기존 MLFFs는 대부분 원자 간 상호작용을 국소적이라고 가정한다. 그래서 생체분자 동역학에서 중요한 비국소 상호작용을 정확히 모델링하기 어렵다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-                "cap": "PLD로 한 기판의 구역마다 박막을 차례로 올리고, 현장(in situ) RHEED와 컴퓨터 비전 알고리즘으로 성장을 지켜보며 분석한다."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+                "cap": "Fig. 1: ViSNet-PIMA 전체 파이프라인과 AI2BMD 통합 구조."
               },
               {
                 "t": "p",
-                "x": "Cascade Mask R-CNN 파이프라인이 RHEED 전자 회절 이미지를 프레임마다 분석해 회절 점과 줄무늬를 잡아내고, 그 결과를 성장 레시피의 베이즈 최적화로 넘긴다. 육방정 TbFeO3에 적용한 이 워크플로는 초기 데이터 다섯 개와 증착 네 번만으로 쓸 만한 대리 모델을 만들었고, 27회 반복 끝에 1.33 Pa, 831°C, 10 Hz로 수렴했다."
+                "x": "연구진이 소개한 ViSNet-PIMA는 물리 정보 기반 다중극 집계기(PIMA)로 비국소 상호작용을 학습한다. PIMA는 학습 가능한 전하·쌍극자 유사 표현으로 장거리 정전기 효과를 잡아내고, 분자 기하 구조도 정확히 인코딩한다. MD22와 AIMD-Chig에서 ViSNet-PIMA는 여러 생체분자와 구조 형태에 걸쳐 에너지·힘 예측 성능이 최신 MLFF 기준 모델들보다 앞섰다. PIMA를 다른 MLFFs에 붙이면 성능이 최대 59.5% 좋아진다."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+                "cap": "Fig. 2: AIMD-Chig 데이터셋으로 평가한 ViSNet-PIMA."
               },
               {
                 "t": "p",
-                "x": "성장 한 번에는 5분에서 20분이 걸렸다. 저자들은 이 워크플로를 다른 에피택셜 박막 플랫폼에도 적용할 수 있고, 자율 주행형 원자 수준 재료 설계와 자율 반도체 제조로 가는 길이 열릴 수 있다고 본다."
+                "x": "AI2BMD-PIMA는 단백질 조각 사이의 비국소 계산을 분자역학 대신 ViSNet-PIMA로 처리한다. 그 결과 접힘·풀림 궤적을 포함한 다양한 단백질 구조 형태에서 에너지와 힘 오차가 50% 넘게 줄었다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "コンピュータビジョンが\n薄膜成長を実時間で制御",
-          "body": "電子回折をリアルタイムで読む閉ループ系が、27回で単一相の酸化物レシピに収束した。",
-          "mini_headline": "ビジョンが薄膜成長を制御",
+          "headline": "ViSNet-PIMA、\n生体分子のAI力場を精緻化",
+          "body": "ViSNet-PIMAは長距離原子間相互作用で生体分子のエネルギーと力を高精度に予測する。",
+          "mini_headline": "生体分子向けAI力場",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "メリーランド大学(University of Maryland)、東京大学(University of Tokyo)、NISTの研究者らは、パルスレーザー堆積(PLD)で準安定な機能性酸化物の単相エピタキシャル膜を作製するため、多次元の合成パラメータ空間をリアルタイムの閉ループで自律探索する手法を実証した。"
+                "x": "人工知能(AI)に基づく分子動力学シミュレーションは、ab initio計算を生体分子へ効率的に適用するものであり、その中核には分子のエネルギーと力を予測する機械学習力場(MLFFs)がある。既存のMLFFsの多くは原子間相互作用を局所的と仮定しており、生体分子の動力学で重要な非局所相互作用を正確にモデル化する能力が限られている。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-                "cap": "単一基板上の分離した領域にPLDで複数の膜を順に堆積し、その場(in situ)RHEEDとコンピュータビジョンのアルゴリズムで成長を監視・解析する。"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+                "cap": "Fig. 1: ViSNet-PIMAの全体パイプラインとAI2BMDへの組み込み。"
               },
               {
                 "t": "p",
-                "x": "Cascade Mask R-CNNのパイプラインがRHEED電子回折像をフレームごとに解析して回折スポットとストリークを検出し、成長レシピのベイズ最適化に入力する。六方晶TbFeO3を対象に、このワークフローは初期の五点に加えてわずか四回の堆積で良好な代理モデルを構築し、27回の反復後に1.33 Pa、831°C、10 Hzで収束した。"
+                "x": "本研究ではViSNet-PIMAを提案する。物理情報に基づく多重極アグリゲーター(PIMA)によって非局所相互作用を学習するモデルである。PIMAは学習可能な電荷・双極子様の表現を用いて長距離の静電効果を捉えつつ、分子の幾何構造も正確に符号化する。ViSNet-PIMAはMD22とAIMD-Chigにおいて、多様な生体分子と立体配座にわたるエネルギーと力の予測で最先端のMLFFベースラインを上回る。他のMLFFsにPIMAを加えると、性能は最大59.5%向上する。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+                "cap": "Fig. 2: AIMD-ChigデータセットでのViSNet-PIMAの評価。"
               },
               {
                 "t": "p",
-                "x": "成長一回あたり5分から20分を要した。著者らは、このワークフローを他のエピタキシャル薄膜プラットフォームにも拡張でき、自律駆動型の原子レベル材料設計と自律的な半導体製造への道を開くとしている。"
+                "x": "提案するAI2BMD-PIMAは、タンパク質断片間の分子力学に基づく非局所計算をViSNet-PIMAに置き換える。これにより、フォールディングとアンフォールディングの軌跡を含む多様なタンパク質立体配座で、エネルギーと力の誤差を50%以上削減した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "计算机视觉实时\n引导薄膜生长",
-          "body": "一套实时读取电子衍射的闭环系统，用27次运行便收敛到单相氧化物配方。",
-          "mini_headline": "视觉引导薄膜生长",
+          "headline": "ViSNet-PIMA\n让生物分子AI力场更精准",
+          "body": "ViSNet-PIMA通过建模原子间长程相互作用，更准确地预测生物分子的能量与受力。",
+          "mini_headline": "面向生物分子的AI力场",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "马里兰大学(University of Maryland)、东京大学(University of Tokyo)和NIST的研究人员展示了一种实时闭环方法，可自主探索多维合成参数空间，用脉冲激光沉积(PLD)制备亚稳态功能氧化物的单相外延薄膜。"
+                "x": "基于人工智能(AI)的分子动力学模拟能高效地将ab initio计算应用于生物分子，其核心是预测分子能量与受力的机器学习力场(MLFFs)。现有MLFFs大多假设原子间相互作用是局域的，因而难以准确建模对生物分子动力学至关重要的非局域相互作用。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-                "cap": "利用PLD在同一基底的不同区域依次沉积多层薄膜；原位(in situ)RHEED与计算机视觉算法对生长过程进行监测和分析。"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+                "cap": "Fig. 1: ViSNet-PIMA的整体流程及其在AI2BMD中的集成。"
               },
               {
                 "t": "p",
-                "x": "Cascade Mask R-CNN流程逐帧分析RHEED电子衍射图像，检测衍射斑点和条纹，并将结果输入生长配方的贝叶斯优化。以六方TbFeO3为对象，该流程在五个初始数据点之外仅用四次沉积就建立了良好的代理模型，并在27次迭代后收敛于1.33 Pa、831°C和10 Hz。"
+                "x": "本文提出ViSNet-PIMA，它通过物理信息多极聚合器(PIMA)学习非局域相互作用。PIMA利用可学习的类电荷与类偶极表示捕捉长程静电效应，同时准确编码分子几何结构。在MD22和AIMD-Chig上，ViSNet-PIMA在多种生物分子和构象的能量与受力预测中均优于最先进的MLFF基线。将PIMA加入其他MLFFs，性能最多可提升59.5%。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+                "cap": "Fig. 2: ViSNet-PIMA在AIMD-Chig数据集上的评估。"
               },
               {
                 "t": "p",
-                "x": "每次生长迭代耗时5至20分钟。作者表示，该流程可推广到其他外延薄膜平台，为自动驾驶式的原子级材料设计和自主半导体制造打开大门。"
+                "x": "所提出的AI2BMD-PIMA用ViSNet-PIMA取代蛋白质片段间基于分子力学的非局域计算，从而在包括折叠与去折叠轨迹在内的多种蛋白质构象中，将能量与受力误差降低了50%以上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La visión por computadora guía\ncapas finas en tiempo real",
-          "body": "Un lazo cerrado que lee la difracción de electrones en tiempo real halló una receta de óxido monofásico en 27 ciclos.",
-          "mini_headline": "La visión guía el crecimiento de películas",
+          "headline": "ViSNet-PIMA afina los campos\nde fuerza AI para biomoléculas",
+          "body": "ViSNet-PIMA modela interacciones atómicas de largo alcance para predecir mejor energías y fuerzas biomoleculares.",
+          "mini_headline": "Campo de fuerza AI para biomoléculas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Investigadores de la University of Maryland, la University of Tokyo y el NIST demuestran la navegación autónoma en lazo cerrado y en tiempo real de un espacio multidimensional de parámetros de síntesis para fabricar películas epitaxiales monofásicas de un óxido funcional metaestable mediante depósito por láser pulsado (PLD)."
+                "x": "La simulación de dinámica molecular basada en inteligencia artificial (AI) lleva de forma eficiente los cálculos ab initio a las biomoléculas, y en su núcleo están los campos de fuerza de aprendizaje automático (MLFFs), que predicen energías y fuerzas moleculares. La mayoría de los MLFFs existentes asume interacciones interatómicas localizadas, lo que limita su capacidad para modelar con precisión las interacciones no locales, cruciales en la dinámica biomolecular."
               },
               {
                 "t": "img",
-                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-                "cap": "Se depositan varias películas de forma secuencial por PLD en zonas separadas de un mismo sustrato; RHEED in situ y algoritmos de visión por computadora monitorean y analizan el crecimiento."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+                "cap": "Fig. 1: El flujo general de ViSNet-PIMA y su incorporación en AI2BMD."
               },
               {
                 "t": "p",
-                "x": "Un sistema Cascade Mask R-CNN analiza fotograma a fotograma las imágenes de difracción de electrones RHEED, detecta manchas y rayas de difracción y alimenta la optimización bayesiana de la receta de crecimiento. Centrado en el TbFeO3 hexagonal, el flujo de trabajo construyó un buen modelo sustituto con solo cuatro depósitos además de sus cinco puntos iniciales y convergió en 1.33 Pa, 831°C y 10 Hz tras 27 iteraciones."
+                "x": "Aquí presentamos ViSNet-PIMA, que aprende interacciones no locales mediante un agregador multipolar informado por la física (PIMA), el cual usa representaciones aprendibles similares a cargas y dipolos para capturar efectos electrostáticos de largo alcance mientras codifica con precisión la geometría molecular. ViSNet-PIMA supera a las referencias MLFF más avanzadas en la predicción de energías y fuerzas en distintas biomoléculas y conformaciones en MD22 y AIMD-Chig. Añadir PIMA a otros MLFFs produce mejoras de rendimiento de hasta el 59.5%."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+                "cap": "Fig. 2: Evaluaciones de ViSNet-PIMA en el conjunto de datos AIMD-Chig."
               },
               {
                 "t": "p",
-                "x": "Cada iteración de crecimiento tomó de 5 a 20 min. Los autores afirman que el flujo de trabajo puede extenderse a otras plataformas de películas delgadas epitaxiales, lo que abre la puerta al diseño autónomo de materiales a escala atómica y a la fabricación autónoma de semiconductores."
+                "x": "El AI2BMD-PIMA propuesto sustituye por ViSNet-PIMA los cálculos no locales basados en mecánica molecular entre fragmentos de proteínas y, así, reduce los errores de energía y fuerza en más del 50% en diversas conformaciones proteicas, incluidas trayectorias de plegamiento y desplegamiento."
               }
             ]
           }
@@ -1303,109 +1306,129 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "컴퓨터 비전이 실시간으로\n박막 성장을 조종한다",
-          "body": "실시간 전자 회절을 읽는 폐루프가 27회 만에 단일상 산화물 레시피에 수렴했다.",
-          "mini_headline": "비전이 박막 성장을 조종한다",
+          "headline": "ViSNet-PIMA,\n생체분자 AI 역장 정밀화",
+          "body": "ViSNet-PIMA는 장거리 상호작용으로 생체분자 에너지·힘을 정밀 예측한다.",
+          "mini_headline": "생체분자용 AI 역장",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "메릴랜드대(University of Maryland), 도쿄대(University of Tokyo), NIST 연구진이 펄스 레이저 증착(PLD)으로 준안정 기능성 산화물의 단일상 에피택셜 박막을 만들기 위해, 다차원 합성 변수 공간을 실시간 폐루프로 자율 탐색하는 방법을 시연했다."
+                "x": "인공지능(AI) 기반 분자동역학 시뮬레이션은 ab initio 계산을 생체분자에 효율적으로 적용하며, 그 핵심에는 분자의 에너지와 힘을 예측하는 머신러닝 역장(MLFFs)이 있다. 기존 MLFFs 대부분은 원자 간 상호작용을 국소적이라고 가정해, 생체분자 동역학에서 중요한 비국소 상호작용을 정확히 모델링하는 데 한계가 있다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-                "cap": "단일 기판의 분리된 영역에 PLD로 여러 박막을 차례로 증착하고, 현장(in situ) RHEED와 컴퓨터 비전 알고리즘으로 성장을 모니터링·분석한다."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+                "cap": "Fig. 1: ViSNet-PIMA의 전체 파이프라인과 AI2BMD 통합 구조."
               },
               {
                 "t": "p",
-                "x": "Cascade Mask R-CNN 파이프라인이 RHEED 전자 회절 이미지를 프레임 단위로 분석해 회절 점과 줄무늬를 검출하고, 그 결과를 성장 레시피의 베이즈 최적화에 넘긴다. 육방정 TbFeO3를 대상으로 한 이 워크플로는 초기 데이터 다섯 개에 더해 단 네 번의 증착만으로 쓸 만한 대리 모델을 만들었고, 27회 반복 뒤 1.33 Pa, 831°C, 10 Hz에서 수렴했다."
+                "x": "연구진은 ViSNet-PIMA를 소개한다. 이 모델은 물리 정보 기반 다중극 집계기(PIMA)로 비국소 상호작용을 학습한다. PIMA는 학습 가능한 전하·쌍극자 유사 표현을 써서 장거리 정전기 효과를 포착하면서 분자 기하 구조도 정확히 인코딩한다. ViSNet-PIMA는 MD22와 AIMD-Chig에서 여러 생체분자와 구조 형태에 걸쳐 에너지·힘 예측 성능이 최신 MLFF 기준 모델들을 앞선다. 다른 MLFFs에 PIMA를 더하면 성능이 최대 59.5% 향상된다."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+                "cap": "Fig. 2: AIMD-Chig 데이터셋에서의 ViSNet-PIMA 평가."
               },
               {
                 "t": "p",
-                "x": "성장 한 번에 5분에서 20분이 걸렸다. 저자들은 이 워크플로를 다른 에피택셜 박막 플랫폼으로 확장할 수 있으며, 자율 주행형 원자 수준 재료 설계와 자율 반도체 제조의 길을 열 수 있다고 말한다."
+                "x": "제안된 AI2BMD-PIMA는 단백질 조각 사이의 분자역학 기반 비국소 계산을 ViSNet-PIMA로 대체한다. 그 결과 접힘·풀림 궤적을 포함한 다양한 단백질 구조 형태에서 에너지와 힘 오차를 50% 넘게 줄였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "コンピュータビジョンが\n薄膜成長を実時間で制御",
-          "body": "電子回折をリアルタイムで読む閉ループ系が、27回で単一相の酸化物レシピに収束した。",
-          "mini_headline": "ビジョンが薄膜成長を制御",
+          "headline": "ViSNet-PIMA、\n生体分子のAI力場を精緻化",
+          "body": "ViSNet-PIMAは長距離原子間相互作用で生体分子のエネルギーと力を高精度に予測する。",
+          "mini_headline": "生体分子向けAI力場",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "メリーランド大学(University of Maryland)、東京大学(University of Tokyo)、NISTの研究者らは、パルスレーザー堆積(PLD)で準安定な機能性酸化物の単相エピタキシャル膜を作製するため、多次元の合成パラメータ空間をリアルタイムの閉ループで自律探索する手法を実証した。"
+                "x": "人工知能(AI)に基づく分子動力学シミュレーションは、ab initio計算を生体分子へ効率的に適用するものであり、その中核には分子のエネルギーと力を予測する機械学習力場(MLFFs)がある。既存のMLFFsの多くは原子間相互作用を局所的と仮定しており、生体分子の動力学で重要な非局所相互作用を正確にモデル化する能力が限られている。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-                "cap": "単一基板上の分離した領域にPLDで複数の膜を順に堆積し、その場(in situ)RHEEDとコンピュータビジョンのアルゴリズムで成長を監視・解析する。"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+                "cap": "Fig. 1: ViSNet-PIMAの全体パイプラインとAI2BMDへの組み込み。"
               },
               {
                 "t": "p",
-                "x": "Cascade Mask R-CNNのパイプラインがRHEED電子回折像をフレームごとに解析して回折スポットとストリークを検出し、成長レシピのベイズ最適化に入力する。六方晶TbFeO3を対象に、このワークフローは初期の五点に加えてわずか四回の堆積で良好な代理モデルを構築し、27回の反復後に1.33 Pa、831°C、10 Hzで収束した。"
+                "x": "本研究ではViSNet-PIMAを提案する。物理情報に基づく多重極アグリゲーター(PIMA)によって非局所相互作用を学習するモデルである。PIMAは学習可能な電荷・双極子様の表現を用いて長距離の静電効果を捉えつつ、分子の幾何構造も正確に符号化する。ViSNet-PIMAはMD22とAIMD-Chigにおいて、多様な生体分子と立体配座にわたるエネルギーと力の予測で最先端のMLFFベースラインを上回る。他のMLFFsにPIMAを加えると、性能は最大59.5%向上する。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+                "cap": "Fig. 2: AIMD-ChigデータセットでのViSNet-PIMAの評価。"
               },
               {
                 "t": "p",
-                "x": "成長一回あたり5分から20分を要した。著者らは、このワークフローを他のエピタキシャル薄膜プラットフォームにも拡張でき、自律駆動型の原子レベル材料設計と自律的な半導体製造への道を開くとしている。"
+                "x": "提案するAI2BMD-PIMAは、タンパク質断片間の分子力学に基づく非局所計算をViSNet-PIMAに置き換える。これにより、フォールディングとアンフォールディングの軌跡を含む多様なタンパク質立体配座で、エネルギーと力の誤差を50%以上削減した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "计算机视觉实时\n引导薄膜生长",
-          "body": "一套实时读取电子衍射的闭环系统，用27次运行便收敛到单相氧化物配方。",
-          "mini_headline": "视觉引导薄膜生长",
+          "headline": "ViSNet-PIMA\n让生物分子AI力场更精准",
+          "body": "ViSNet-PIMA通过建模原子间长程相互作用，更准确地预测生物分子的能量与受力。",
+          "mini_headline": "面向生物分子的AI力场",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "马里兰大学(University of Maryland)、东京大学(University of Tokyo)和NIST的研究人员展示了一种实时闭环方法，可自主探索多维合成参数空间，用脉冲激光沉积(PLD)制备亚稳态功能氧化物的单相外延薄膜。"
+                "x": "基于人工智能(AI)的分子动力学模拟能高效地将ab initio计算应用于生物分子，其核心是预测分子能量与受力的机器学习力场(MLFFs)。现有MLFFs大多假设原子间相互作用是局域的，因而难以准确建模对生物分子动力学至关重要的非局域相互作用。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-                "cap": "利用PLD在同一基底的不同区域依次沉积多层薄膜；原位(in situ)RHEED与计算机视觉算法对生长过程进行监测和分析。"
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+                "cap": "Fig. 1: ViSNet-PIMA的整体流程及其在AI2BMD中的集成。"
               },
               {
                 "t": "p",
-                "x": "Cascade Mask R-CNN流程逐帧分析RHEED电子衍射图像，检测衍射斑点和条纹，并将结果输入生长配方的贝叶斯优化。以六方TbFeO3为对象，该流程在五个初始数据点之外仅用四次沉积就建立了良好的代理模型，并在27次迭代后收敛于1.33 Pa、831°C和10 Hz。"
+                "x": "本文提出ViSNet-PIMA，它通过物理信息多极聚合器(PIMA)学习非局域相互作用。PIMA利用可学习的类电荷与类偶极表示捕捉长程静电效应，同时准确编码分子几何结构。在MD22和AIMD-Chig上，ViSNet-PIMA在多种生物分子和构象的能量与受力预测中均优于最先进的MLFF基线。将PIMA加入其他MLFFs，性能最多可提升59.5%。"
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+                "cap": "Fig. 2: ViSNet-PIMA在AIMD-Chig数据集上的评估。"
               },
               {
                 "t": "p",
-                "x": "每次生长迭代耗时5至20分钟。作者表示，该流程可推广到其他外延薄膜平台，为自动驾驶式的原子级材料设计和自主半导体制造打开大门。"
+                "x": "所提出的AI2BMD-PIMA用ViSNet-PIMA取代蛋白质片段间基于分子力学的非局域计算，从而在包括折叠与去折叠轨迹在内的多种蛋白质构象中，将能量与受力误差降低了50%以上。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La visión por computadora guía\ncapas finas en tiempo real",
-          "body": "Un lazo cerrado que lee la difracción de electrones en tiempo real halló una receta de óxido monofásico en 27 ciclos.",
-          "mini_headline": "La visión guía el crecimiento de películas",
+          "headline": "ViSNet-PIMA afina los campos\nde fuerza AI para biomoléculas",
+          "body": "ViSNet-PIMA modela interacciones atómicas de largo alcance para predecir mejor energías y fuerzas biomoleculares.",
+          "mini_headline": "Campo de fuerza AI para biomoléculas",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Investigadores de la University of Maryland, la University of Tokyo y el NIST demuestran la navegación autónoma en lazo cerrado y en tiempo real de un espacio multidimensional de parámetros de síntesis para fabricar películas epitaxiales monofásicas de un óxido funcional metaestable mediante depósito por láser pulsado (PLD)."
+                "x": "La simulación de dinámica molecular basada en inteligencia artificial (AI) lleva de forma eficiente los cálculos ab initio a las biomoléculas, y en su núcleo están los campos de fuerza de aprendizaje automático (MLFFs), que predicen energías y fuerzas moleculares. La mayoría de los MLFFs existentes asume interacciones interatómicas localizadas, lo que limita su capacidad para modelar con precisión las interacciones no locales, cruciales en la dinámica biomolecular."
               },
               {
                 "t": "img",
-                "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0bd/13837854/2590f438328e/sciadv.aeh2935-f1.webp",
-                "cap": "Se depositan varias películas de forma secuencial por PLD en zonas separadas de un mismo sustrato; RHEED in situ y algoritmos de visión por computadora monitorean y analizan el crecimiento."
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+                "cap": "Fig. 1: El flujo general de ViSNet-PIMA y su incorporación en AI2BMD."
               },
               {
                 "t": "p",
-                "x": "Un sistema Cascade Mask R-CNN analiza fotograma a fotograma las imágenes de difracción de electrones RHEED, detecta manchas y rayas de difracción y alimenta la optimización bayesiana de la receta de crecimiento. Centrado en el TbFeO3 hexagonal, el flujo de trabajo construyó un buen modelo sustituto con solo cuatro depósitos además de sus cinco puntos iniciales y convergió en 1.33 Pa, 831°C y 10 Hz tras 27 iteraciones."
+                "x": "Aquí presentamos ViSNet-PIMA, que aprende interacciones no locales mediante un agregador multipolar informado por la física (PIMA), el cual usa representaciones aprendibles similares a cargas y dipolos para capturar efectos electrostáticos de largo alcance mientras codifica con precisión la geometría molecular. ViSNet-PIMA supera a las referencias MLFF más avanzadas en la predicción de energías y fuerzas en distintas biomoléculas y conformaciones en MD22 y AIMD-Chig. Añadir PIMA a otros MLFFs produce mejoras de rendimiento de hasta el 59.5%."
+              },
+              {
+                "t": "img",
+                "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+                "cap": "Fig. 2: Evaluaciones de ViSNet-PIMA en el conjunto de datos AIMD-Chig."
               },
               {
                 "t": "p",
-                "x": "Cada iteración de crecimiento tomó de 5 a 20 min. Los autores afirman que el flujo de trabajo puede extenderse a otras plataformas de películas delgadas epitaxiales, lo que abre la puerta al diseño autónomo de materiales a escala atómica y a la fabricación autónoma de semiconductores."
+                "x": "El AI2BMD-PIMA propuesto sustituye por ViSNet-PIMA los cálculos no locales basados en mecánica molecular entre fragmentos de proteínas y, así, reduce los errores de energía y fuerza en más del 50% en diversas conformaciones proteicas, incluidas trayectorias de plegamiento y desplegamiento."
               }
             ]
           }

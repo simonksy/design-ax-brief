@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "games",
   "items": [
     {
-      "title": "'Anything We Can Make Better and Faster With AI, We'll Do It' — Epic Boss Tim Sweeney Doubles Down on AI in Fortnite After Players Launch Infinite Accusations",
-      "url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
-      "source": "IGN",
-      "published_iso": "2026-12-07T17:24:38.588Z",
-      "og_image": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png?width=1280&format=jpg&auto=webp&quality=80",
-      "excerpt": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend.",
+      "title": "Roblox's AI game-making tool is rolling out in the US",
+      "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+      "source": "The Verge",
+      "published_iso": "2026-12-08T14:00:00+00:00",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "excerpt": "Roblox is rolling out Build, its AI game-creation tool that turns prompts into playable Roblox experiences, to users in the US after an alpha with 1.3M users; a global rollout is planned for 2027.",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "Epic's CEO formally states the company's AI position for Fortnite after the Infinite skins backlash (carded 12-07); new on-record company stance, one pick for the 5-outlet Sweeney cluster."
+      "rationale": "Roblox Build, a prompt-to-playable-game tool, leaves alpha (1.3M users) for a US rollout; a concrete release, distinct from the 11-21 creator program and 12-01 Studio MCP cards."
     },
     {
-      "title": "Iron Man AI disclosure appears on Steam listing, is removed just a couple hours later",
-      "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-      "source": "PC Gamer",
-      "published_iso": "2026-12-07T19:04:57Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX-2560-80.jpg",
-      "excerpt": "The AI disclosure on Steam was vague to the point of uselessness, but now it's gone.",
+      "title": "BAFTA Awards says games that use AI won't be banned, but 'the emphasis really is on the human contribution'",
+      "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+      "source": "VGC",
+      "published_iso": "2026-12-08T17:10:13+00:00",
+      "og_image": "https://www.videogameschronicle.com/files/2020/03/BAFTA-games-2020-scaled.jpg",
+      "excerpt": "BAFTA Games committee chair Charu Desodt told VGC games that disclose generative AI use won't be ineligible for the BAFTA Games Awards; judging emphasises human contribution to origination, realisation and shaping of the work.",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "EA's 'may have used' gen-AI Steam disclosure for Marvel's Iron Man, then its removal; PC Gamer carries the fullest timeline, one pick for the Iron Man cluster."
+      "rationale": "BAFTA Games sets its eligibility position on gen-AI games (allowed if disclosed, judged on human contribution); a new awards-body rule, unlike the 11-25 Atari Homebrew cancellation or 12-03 itch.io fest."
     },
     {
-      "title": "PlayStation 6's 4K 120 FPS Target Gets Help From Sony's Adaptive Super Resolution Patent That Chains Upscalers for Up to 16x Upscaling",
-      "url": "https://wccftech.com/playstation-6-4k-120-fps-target-sony-adaptive-super-resolution-16x-upscaling/",
-      "source": "Wccftech",
-      "published_iso": "2026-12-07T11:38:51+00:00",
-      "og_image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/PlayStation-6-4K-120-FPS-Adaptive-Super-Resolution-1920x1080.jpeg",
-      "excerpt": "A newly published Sony patent reveals Adaptive Super Resolution, AI tech that could help the PlayStation 6 comfortably hit 4K 120 FPS.",
+      "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
+      "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+      "source": "Game Developer",
+      "published_iso": "2026-12-08T19:16:10.000Z",
+      "og_image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt41902b81da0887d4/6b183bb7b4fd7e1f542a7bdb/raymanlegendsretold.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "excerpt": "Rayman Legends: Retold hides a cheat-code-unlocked message, read by its text-to-speech feature, in which developers protest the use of generative AI over human developers amid Ubisoft's AI push.",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "Newly published Sony patent for chained AI upscalers (up to 16x); concrete rendering tech, distinct from the 11-24 auto-play patent and the 11-14 PSSR rollout."
+      "rationale": "Developers hid an anti-gen-AI protest inside a shipped Ubisoft game; a new event in the Ubisoft AI push (Motherbrain 11-20, pitch rule 11-26), not a repeat of either."
     },
     {
-      "title": "『GTA6』の無許可PC版移植作業を手がけていた人物、「逮捕された」との報告。原因は著作権違反……ではなく、「Claudeトークンの不正利用」",
-      "url": "https://automaton-media.com/articles/newsjp/20261205-482984/",
-      "source": "AUTOMATON",
-      "published_iso": "2026-12-05T06:15:47+00:00",
-      "og_image": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg",
-      "excerpt": "12月3日、『グランド・セフト・オートVI（GTA6）』の非公式PC向け移植プロジェクトを手がけていた人物より、開発終了が発表された。しかし開発中止の理由は、Rockstar Gamesからの要請ではなかったようだ。",
+      "title": "CTW opens G123 platform to game developers worldwide and starts offering its AI tools to outside companies",
+      "url": "https://www.4gamer.net/games/991/G999101/20261208053/",
+      "source": "4Gamer.net",
+      "published_iso": "2026-12-08T21:15:52+09:00",
+      "og_image": "https://www.4gamer.net/games/991/G999101/20261208053/SS/001.jpg",
+      "excerpt": "CTW is opening its G123 HTML5 game platform to third-party developers globally and launching G123.AI services, offering its in-house generative-AI production tools to external studios.",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "Unofficial GTA6 PC port shut down after its developer was reportedly arrested over misuse of Claude tokens (not copyright) — a new event, distinct from the 11-25 recomp-leaders exit; arrest is a reported claim, attribute it."
+      "rationale": "CTW launches G123.AI, offering its in-house gen-AI production tools to outside studios, as it opens G123 to third parties; new service announcement, unrelated to the Roblox creator-program match."
     },
     {
-      "title": "2026 Game Industry Report: Salaries, Job Security & AI Adoption",
-      "url": "https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs/",
+      "title": "Sketchfab founders are back with a new 3D platform called lepoly",
+      "url": "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly/",
       "source": "80 Level",
-      "published_iso": "2026-12-07T15:41:00+00:00",
-      "og_image": "https://cdn.80.lv/api/upload/meta/51343/images/6b16d3977d926/contain_1200x630.jpg",
-      "excerpt": "Explore InGame Job's full report on salaries, AI adoption, and working conditions across the European games industry.",
+      "published_iso": "2026-12-08T12:23:00+00:00",
+      "og_image": "https://cdn.80.lv/api/upload/meta/51334/images/6b17e1c575887/contain_1200x630.jpeg",
+      "excerpt": "Alban Denoyel and Cedric Pinson launched lepoly, a 3D asset management platform with AI-powered visual search, automated scene setup, batch uploads and model version comparison.",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "New InGame Job survey of European game devs with AI-adoption data; a different report from the 11-13 GDC survey. Writer should lead with the AI-adoption numbers, not salaries."
+      "rationale": "New 3D asset platform from the Sketchfab founders with AI visual search and automated scene setup; product launch for game-art pipelines. Assigned to games only (movies must not pick). Writer should lead with the AI features."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify": {
-        "verdict": "follow-up",
-        "nearest": "https://www.thegamer.com/fortnite-infinite-new-skins-ai-generated-allegations-backlash/",
-        "new_action": "Epic CEO Tim Sweeney's new on-record statement that Epic is 'all in on AI' and won't reconsider AI use in Fortnite (12-07 card covered only the player allegations; 11-09 pcgamer card was an X spat with an artist)."
+      "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us": {
+        "verdict": "new",
+        "nearest": "https://www.gamesindustry.biz/roblox-launches-creator-program-for-devs-to-bring-games-to-its-platform-for-free",
+        "new_action": ""
       },
-      "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/": {
+      "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/": {
+        "verdict": "new",
+        "nearest": "https://kotaku.com/atari-homebrew-awards-canceled-over-torrent-of-ai-games-i-saw-no-path-forward-2001000096",
+        "new_action": ""
+      },
+      "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title": {
+        "verdict": "new",
+        "nearest": "https://www.gamesindustry.biz/ubisoft-staff-must-justify-not-using-generative-ai-in-pitches-report-claims",
+        "new_action": ""
+      },
+      "https://www.4gamer.net/games/991/G999101/20261208053/": {
+        "verdict": "new",
+        "nearest": "https://www.gamesindustry.biz/roblox-launches-creator-program-for-devs-to-bring-games-to-its-platform-for-free",
+        "new_action": ""
+      },
+      "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
-      },
-      "https://wccftech.com/playstation-6-4k-120-fps-target-sony-adaptive-super-resolution-16x-upscaling/": {
-        "verdict": "new",
-        "nearest": "https://gamesbeat.com/sony-patents-ai-that-plays-your-game-while-you-eat-dinner/",
-        "new_action": ""
-      },
-      "https://automaton-media.com/articles/newsjp/20261205-482984/": {
-        "verdict": "new",
-        "nearest": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-on-illicit-efforts-to-get-the-game-running-on-pc/",
-        "new_action": ""
-      },
-      "https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs/": {
-        "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/gdc-state-of-the-game-industry-report-40-of-developers-are-using-generative-ai-for-work",
-        "new_action": ""
       }
     },
-    "note": "Sweeney cluster c1 (IGN/GamesRadar+/Wccftech/Dexerto/GameRiv) = one story; kept IGN, dropped the other 4 as within-pool duplicates. Iron Man cluster c5 (Eurogamer/PC Gamer/GamingBolt) = one story; kept PC Gamer (includes the removal), dropped Eurogamer and GamingBolt. Dropped #14 Game*Spark 'no gen-AI' showcase apology: follow-up to 12-06 gamespark 175683 card with no new release (apology/statement only) and topic capped. Deprioritized #9 Oblivion Claude perf fix (follows 10-19; also would make Wccftech 2 + lower novelty), #11 4Gamer Yoshida talk and #15 GI.biz Bing Gordon interview (commentary). AUTOMATON GTA6 item: the history_match 12-05 gamespark GTA6 Xbox AI-player card is a different story. Cross-section: orchestrator brief lists no games assignments beyond cluster caps; published_urls.json not exhaustively grepped (Read-only tools) — orchestrator post-curation archive scan should confirm."
+    "note": "Dropped per orchestrator brief: #6 Tripo H3.5 (carded design 11-18 tripo-polipop-h35); #10 Epic exec Vogel (commentary follow-up to 12-08 Sweeney and 12-07 Fortnite skins cards, no new action). Not picked: #5 RPS Paradox studios' AI disclosures (follow-up to 12-05 CK3 card; statements/reporting, no new release); #4 Witcher 4 CFO-to-Reuters remark (restatement of CDPR AI stance carded 09-03/09-14); #13 Unity Spark live co-creation (Spark carded 4x, latest 12-01); #8 Segagaga and #12 Yoshida/Nine Sols interviews (commentary; #12 also deprioritized 12-08); #9 Bagelcode campus jam (minor); #14 MAGES Juggernaut (12-02, stale, response/interview). Outlets: 5 distinct (Verge, VGC, Game Developer, 4Gamer, 80 Level). Cross-section: published_urls.json too large to grep with Read-only tools; relied on the orchestrator's archive scan in curator_brief (Lepoly assigned to games) — orchestrator post-curation scan should confirm Roblox Build / G123.AI / BAFTA were not carded in another section."
   }
 }

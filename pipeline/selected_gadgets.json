@@ -1,79 +1,62 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "gadgets",
-  "picks": [
+  "items": [
     {
-      "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
-      "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
-      "source": "MacRumors",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "title": "Nothing's $199 notetaking earbuds are the company's first bet at AI productivity",
+      "source": "TechCrunch",
       "tool": "Gadgets",
       "accent": "#ff5a4d",
       "motif": "headset",
-      "rationale": "iOS 27.3 RC flips a flag that lets third-party voice AI apps (ChatGPT, Claude) run on Apple's HomeView, confirmed by MacRumors; Apple's home hub opens to outside assistants for the first time.",
-      "published_iso": "2026-12-07T19:09:16+00:00",
-      "og_image": "https://images.macrumors.com/t/v40JygWV3zm-04m6SRxo2jcH8xg=/2500x/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg",
-      "excerpt": "Claude, ChatGPT, and other AI apps are coming to the HomeView with the launch of the 27.3 software, according to information shared by code expert pdfu and confirmed by MacRumors. The iOS 27.3 release candidate turns on a feature flag that activates voice-based conversational apps on the HomeView."
+      "rationale": "Nothing officially launches Ear (note): $199 earbuds plus a recording case that captures meetings and summarizes them through its Essential AI app. This is the company's first AI-first hardware, and the launch adds price and product details to the 11-21 teaser.",
+      "published_iso": "2026-12-08T16:00:00+00:00",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+      "excerpt": "Nothing launched Ear (note), $199 earbuds paired with a recording case and its Essential AI app that transcribe and summarize meetings; the company says it chose earbuds because people already carry them."
     },
     {
-      "url": "https://www.digitaltrends.com/wearables/apple-watch-ai-listening-features-legal-scrutiny/",
-      "title": "Apple's AI listener on its smartwatches has two US states spooked over privacy concerns",
-      "source": "Digital Trends",
+      "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
+      "title": "Dex is making its AI language learning camera even more useful for kids",
+      "source": "Engadget",
       "tool": "Gadgets",
       "accent": "#0070f3",
       "motif": "headset",
-      "rationale": "Apple Watch's always-listening AI features (Live Rewind, Siri Recap) now draw privacy scrutiny in two US states — a concrete regulatory risk for wearable AI audio features.",
-      "published_iso": "2026-12-07T10:09:38-08:00",
-      "og_image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Apple-Watch-Smart-fashion-shot-on-hand-wearing.jpg?resize=1200%2C630&ssl=1",
-      "excerpt": "With the introduction of its new smartwatches earlier this year, Apple announced a couple of new audio intelligence features. Two of the most notable additions to the suite are Live Rewind and Siri Recap. The former acts somewhat like a memory that recalls what was said in the previous 15 seconds."
+      "rationale": "The new $279 Dex Pro is a lighter version of Dex's kids' AI camera. Kids photograph objects to learn their names in another language, and the Pro adds a noise-cancelling mic, voice notes and AI story reading in 16 languages.",
+      "published_iso": "2026-12-08T17:00:00+00:00",
+      "og_image": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/l-intro-1796743081.jpg",
+      "excerpt": "The $279 Dex Pro is a lighter version of the kids' AI camera that teaches languages from photos of objects, adding a noise-cancelling mic, voice notes and AI story reading across 16 languages."
     },
     {
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
-      "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
-      "source": "Tom's Hardware",
+      "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+      "title": "Amazon's testing delivery robots that will carry packages to your door",
+      "source": "The Verge",
       "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
-      "rationale": "A developer had Claude pilot a $100 Ryze Tello drone through a doorway to find a picture using only its camera; 5.6s of model thinking stretches each step to 9s — a concrete look at LLMs driving cheap hardware.",
-      "published_iso": "2026-12-07T12:25:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg",
-      "excerpt": "Developer Oleksandr Gorpynich had Anthropic's Claude fly a Ryze Tello drone through a doorway to find a picture on a wall."
-    },
-    {
-      "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/ai-vibe-coding-used-to-bring-olympus-compact-mirrorless-camera-back-from-the-dead",
-      "title": "AI vibe coding used to bring Olympus compact mirrorless camera back from the dead",
-      "source": "Digital Camera World",
-      "tool": "Gadgets",
-      "accent": "#2ec5c5",
-      "motif": "headset",
-      "rationale": "A Redditor used AI-assisted coding to revive a faulty Olympus PEN E-P1 — a specific case of AI-built tooling repairing abandoned hardware, not a trend piece.",
-      "published_iso": "2026-12-07T18:35:00Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/rqBLqjgzjYz3kimMxzzKXi-2560-80.jpg",
-      "excerpt": "A Redditor used AI to give a faulty Olympus PEN E-P1 the kiss of life."
+      "rationale": "Amazon is field-testing legged delivery robots in Austin, using hardware from RIVR, a physical-AI robotics company it acquired. The robots carry packages from the van to the customer's door while working alongside drivers, putting physical AI on real doorsteps.",
+      "published_iso": "2026-12-08T14:30:34+00:00",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&strip=all&crop=0,10.75060072016,100,78.498798559681",
+      "excerpt": "After acquiring physical-AI robotics company RIVR, Amazon is field-testing legged delivery robots in Austin that carry packages from the van to customers' doors alongside drivers."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.macrumors.com/2026/12/07/homeview-ai-apps/": {
+      "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": {
         "verdict": "follow-up",
-        "nearest": "https://www.macrumors.com/2026/11/12/apple-plans-homeview-update-with-siri-fix/",
-        "new_action": "iOS/HomeView 27.3 release candidate enables third-party conversational AI apps (ChatGPT, Claude) on HomeView — a new software release/feature, distinct from the 11-13 Siri-fix announcement"
+        "nearest": "https://www.engadget.com/2323187/nothings-ai-device-debuts-december-8-and-it-looks-like-two-vapes-stuck-together/",
+        "new_action": "Official product launch on Dec 8: Ear (note) is announced with a $199 price, a recording case, 300 free monthly transcription minutes and Essential AI summaries. The 11-21 card only teased the launch date, and the 11-30 card (history_match https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/) was a generic explainer."
       },
-      "https://www.digitaltrends.com/wearables/apple-watch-ai-listening-features-legal-scrutiny/": {
+      "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/": {
         "verdict": "new",
-        "nearest": "https://www.engadget.com/2313707/ai-glasses-banned-places-list-keeps-growing/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds": {
+      "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr": {
         "verdict": "new",
-        "nearest": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
-        "new_action": ""
-      },
-      "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/ai-vibe-coding-used-to-bring-olympus-compact-mirrorless-camera-back-from-the-dead": {
-        "verdict": "new",
-        "nearest": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Pool of 10, 4 picks (the brief says the pool is thin and 3 is acceptable; no padding). Dropped #8 Tom's Hardware Jeep Cherokee as a duplicate of the 11-15 Jeep/Claude ECU card (binding brief). Dropped #3 9to5Mac HomeView as the same story as #2 MacRumors (cluster c1; MacRumors preferred per brief). Skipped #4 Digital Trends AI toys / eBay ban and #5 WIRED 'AI toys facing extinction': both continue the 12-03 Amazon AI-toy pull and 11-26 safety-group coverage (brief: at most one, low priority). The eBay ban could not be checked against other sections, and DT already has one pick. Skipped #9 Notebookcheck Anker Tomorrowland earbuds: a limited-edition reskin with no new AI capability. Skipped #10 etnews SoHo humanoid showroom: soft feature where AI is incidental. Apple Watch (DT) has no history_match; it is a new story about state privacy scrutiny, and no Apple Watch listening story appears in the gadgets digest or the politics pool. Olympus history_match is 'related' to the 11-23 Verge vibe-coding column only by generic terms; this is a different event. Cross-section: none of the picks conflict with the brief's orchestrator assignments. This agent has only Read access and could not exact-grep published_urls.json, so the orchestrator should confirm the 4 URLs and the key terms 'HomeView', 'Live Rewind', 'Tello', 'Olympus PEN'. Outlets: MacRumors, Digital Trends, Tom's Hardware, Digital Camera World (4 distinct)."
+    "note": "Pool had 6 items covering 3 distinct stories. Dropped #2 Engadget, #3 The Verge and #4 9to5Google as the same Nothing Ear (note) launch story (cluster c1); kept TechCrunch #1 as the brief prefers. No candidate repeats a published gadgets story from the 30-day history_digest. Dex Pro and the Amazon RIVR delivery-robot test have no prior gadgets card. The Muse Charm and Plaud earbud cards are different products. Picked 3 cards (floor) without padding, from 3 outlets (TechCrunch, Engadget, The Verge). The curator could not grep published_urls.json across sections (Read-only tools), so the orchestrator should confirm that Dex and Amazon RIVR were not carded in another section."
   }
 }

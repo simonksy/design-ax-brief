@@ -1,173 +1,245 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "section": "music",
   "cards": [
     {
-      "id": "suno-human-authored-label",
+      "id": "magenta-realtime3-accompany",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Suno, 사람이 참여한\n곡에 라벨 붙인다",
-      "body": "Suno가 사람 참여 곡에 라벨을 붙이지만 AI를 거의 안 썼다는 뜻은 아니다.",
-      "mini_headline": "Suno의 사람 참여 라벨",
+      "headline": "RealTime 3이\n라이브로 함께 연주한다",
+      "body": "Google Magenta 팀이 실시간 합주용 MRT3를 오픈 웨이트로 공개했다.",
+      "mini_headline": "Magenta RT3, 라이브 합주",
       "tool": "Music",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "Google Magenta",
+      "url": "https://magenta.withgoogle.com/magenta-realtime-3",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "video",
+            "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+          },
+          {
+            "t": "p",
+            "x": "오늘 Magenta RealTime 3(MRT3)를 공개한다. 라이브 반주용 오픈 웨이트 로컬 음악 모델이다. MRT3는 들어오는 오디오 스트림을 쉬지 않고 처리하며 함께 연주한다. 화성과 리듬이 바뀌면 유연하게 따라가면서도 스타일과 역할 지정은 지킨다."
+          },
+          {
+            "t": "p",
+            "x": "이전 모델은 스타일과 MIDI 제어에 무게를 뒀다. MRT3에서는 어떤 라이브 오디오 스트림이든 그 자체가 제어 수단이 된다. 악기를 연결하거나 멜로디를 흥얼거리거나 DAW 출력을 넣으면 MRT3가 실시간으로 응답한다."
+          },
+          {
             "t": "img",
-            "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-            "cap": "Suno"
+            "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+            "cap": "Google Zeitgeist에서 MRT3와 함께 연주하는 Grammy 수상 바이올리니스트 겸 작곡가 Charles Yang"
           },
           {
             "t": "p",
-            "x": "음악 스트리밍 플랫폼들이 AI 생성(AI-generated) 음악에 강경하게 나서는 가운데 Suno는 월요일, 곡에 사람이 어느 정도 참여했음을 알리는 새 라벨을 도입하겠다고 밝혔다. 다만 이 라벨이 창작 과정에서 AI를 전혀 또는 거의 쓰지 않았다는 뜻은 아니다."
+            "x": "팀은 Grammy 수상 바이올리니스트이자 작곡가인 Charles Yang과 함께 MRT3를 개발했다. 초기 프로토타입이 흉내 내기에 치우치자 음악적 대화와 주고받기가 더 살아나도록 모델을 다듬었다."
           },
           {
             "t": "p",
-            "x": "CEO Mikey Shulman은 완전히 AI로 생성된(AI-generated) 곡의 수익화를 중단한 YouTube의 최근 결정에 Suno도 동의한다며, 프롬프트 하나로 만든 곡에는 그 사실을 라벨로 밝혀야 한다고 말했다. \"아티스트는 자신의 창작 과정을 공개할지, 얼마나 공개할지 스스로 결정할 수 있어야 한다\"는 것이다. 프롬프트 여러 개로 만든 곡은 음악 자체를 전부 AI가 만들었더라도 사람이 어느 정도 참여한 것으로 본다. Suno에 따르면 플랫폼 곡의 80% 이상이 커스텀 모드로 만들어진다."
+            "x": "MRT3는 풀 듀플렉스 오디오 투 오디오 모델(2.3B 파라미터, 40 ms 프레임)이며, 입력과 박자를 맞추려고 320 ms 앞을 내다본다. 기계적 해석 가능성 연구에 따르면 이 모델은 자신과 상대 연주자의 타이밍을 따로따로 명시적으로 추적한다."
           },
           {
             "t": "p",
-            "x": "Suno는 \"Linear Notes\"라는 기능도 준비 중이다. 사용자가 플랫폼, 레이블, 협업자와 공유하는 읽기 전용 링크인데, 플랫폼이 이 링크나 라벨을 증거로 받아줄지는 장담할 수 없다. Bandcamp와 iHeartRadio는 AI 음악을 금지했다. Tidal은 AI 음악을 삭제하겠다고 밝히면서 이런 곡의 94%가 Suno에서 나왔다고 했다."
+            "x": "MRT3는 오픈소스 C++/MLX 스트리밍 엔진으로 Apple Silicon에서 로컬 실행된다. 슬라이딩 윈도 KV 캐시, 8-bit 양자화, 단일 패스 CFG 증류 덕분에 한 프레임을 40 ms 간격으로 꾸준히 처리한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Suno plans a label for songs\nmade with human input",
-          "body": "Suno plans a label showing human involvement in tracks, but it does not mean no or minimal AI was used.",
-          "mini_headline": "Suno's human-input label",
+          "headline": "Magenta RealTime 3 plays\nalong with you live",
+          "body": "Google's Magenta team released MRT3, an open-weights model that listens to live audio and plays along in real time.",
+          "mini_headline": "Magenta RT3 plays along live",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Today, we’re introducing Magenta RealTime 3 (MRT3), an open-weights, local music model for live accompaniment. MRT3 continuously processes an incoming audio stream and plays along, dynamically adapting to changes in harmony and rhythm while also following style and role steering."
+              },
+              {
+                "t": "p",
+                "x": "Our previous models focused on style and MIDI controls. With MRT3, any live audio stream becomes the control. Plug in an instrument, hum a melody, or feed in your DAW output, and MRT3 responds in real time."
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-                "cap": "Suno"
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+                "cap": "Grammy award-winning violinist and composer Charles Yang performing with MRT3 at Google Zeitgeist"
               },
               {
                 "t": "p",
-                "x": "As music-streaming platforms take a hard stance against AI-generated music, Suno said on Monday it plans to introduce a new label that shows some level of human involvement in a track. The label doesn't indicate that there was no or minimal use of AI in the creation process."
+                "x": "For MRT3, the team worked with Grammy award-winning violinist and composer Charles Yang. When early prototypes leaned too much into simple imitation, they pushed the model to encourage more musical dialogue and back and forth."
               },
               {
                 "t": "p",
-                "x": "CEO Mikey Shulman said Suno agrees with YouTube's recent decision to demonetize fully AI-generated tracks, and that songs created using a single prompt should be labeled as such: \"Artists should be able to decide if and how much they want to reveal about their creative processes.\" Any track created using multiple prompts would be considered to have some element of human involvement, even if the music itself was generated entirely by AI. Suno said more than 80% of tracks on the platform are made using custom mode."
+                "x": "MRT3 is a full-duplex audio-to-audio model (2.3B parameters, 40 ms frames) that predicts 320 ms into the future to stay in sync with the input. A mechanistic interpretability study found it explicitly tracks the separate timing of both itself and its partner."
               },
               {
                 "t": "p",
-                "x": "Suno is also planning a feature called \"Linear Notes,\" reader-only links users can share with platforms, labels or collaborators, though there is no guarantee platforms will accept them or the label as evidence. Bandcamp and iHeartRadio have banned AI music, and Tidal said it would remove AI music, adding that 94% of these tracks came from Suno."
+                "x": "MRT3 runs locally on Apple Silicon through an open-source C++/MLX streaming engine, sustaining one frame every 40 ms, using a sliding-window KV cache, 8-bit quantization and single-pass CFG distillation."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Suno, 사람이 참여한\n곡에 라벨 붙인다",
-          "body": "Suno가 사람 참여 곡에 라벨을 붙이지만 AI를 거의 안 썼다는 뜻은 아니다.",
-          "mini_headline": "Suno의 사람 참여 라벨",
+          "headline": "RealTime 3이\n라이브로 함께 연주한다",
+          "body": "Google Magenta 팀이 실시간 합주용 MRT3를 오픈 웨이트로 공개했다.",
+          "mini_headline": "Magenta RT3, 라이브 합주",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              },
+              {
+                "t": "p",
+                "x": "오늘 Magenta RealTime 3(MRT3)를 공개한다. 라이브 반주용 오픈 웨이트 로컬 음악 모델이다. MRT3는 들어오는 오디오 스트림을 쉬지 않고 처리하며 함께 연주한다. 화성과 리듬이 바뀌면 유연하게 따라가면서도 스타일과 역할 지정은 지킨다."
+              },
+              {
+                "t": "p",
+                "x": "이전 모델은 스타일과 MIDI 제어에 무게를 뒀다. MRT3에서는 어떤 라이브 오디오 스트림이든 그 자체가 제어 수단이 된다. 악기를 연결하거나 멜로디를 흥얼거리거나 DAW 출력을 넣으면 MRT3가 실시간으로 응답한다."
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-                "cap": "Suno"
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+                "cap": "Google Zeitgeist에서 MRT3와 함께 연주하는 Grammy 수상 바이올리니스트 겸 작곡가 Charles Yang"
               },
               {
                 "t": "p",
-                "x": "음악 스트리밍 플랫폼들이 AI 생성(AI-generated) 음악에 강경하게 나서는 가운데 Suno는 월요일, 곡에 사람이 어느 정도 참여했음을 알리는 새 라벨을 도입하겠다고 밝혔다. 다만 이 라벨이 창작 과정에서 AI를 전혀 또는 거의 쓰지 않았다는 뜻은 아니다."
+                "x": "팀은 Grammy 수상 바이올리니스트이자 작곡가인 Charles Yang과 함께 MRT3를 개발했다. 초기 프로토타입이 흉내 내기에 치우치자 음악적 대화와 주고받기가 더 살아나도록 모델을 다듬었다."
               },
               {
                 "t": "p",
-                "x": "CEO Mikey Shulman은 완전히 AI로 생성된(AI-generated) 곡의 수익화를 중단한 YouTube의 최근 결정에 Suno도 동의한다며, 프롬프트 하나로 만든 곡에는 그 사실을 라벨로 밝혀야 한다고 말했다. \"아티스트는 자신의 창작 과정을 공개할지, 얼마나 공개할지 스스로 결정할 수 있어야 한다\"는 것이다. 프롬프트 여러 개로 만든 곡은 음악 자체를 전부 AI가 만들었더라도 사람이 어느 정도 참여한 것으로 본다. Suno에 따르면 플랫폼 곡의 80% 이상이 커스텀 모드로 만들어진다."
+                "x": "MRT3는 풀 듀플렉스 오디오 투 오디오 모델(2.3B 파라미터, 40 ms 프레임)이며, 입력과 박자를 맞추려고 320 ms 앞을 내다본다. 기계적 해석 가능성 연구에 따르면 이 모델은 자신과 상대 연주자의 타이밍을 따로따로 명시적으로 추적한다."
               },
               {
                 "t": "p",
-                "x": "Suno는 \"Linear Notes\"라는 기능도 준비 중이다. 사용자가 플랫폼, 레이블, 협업자와 공유하는 읽기 전용 링크인데, 플랫폼이 이 링크나 라벨을 증거로 받아줄지는 장담할 수 없다. Bandcamp와 iHeartRadio는 AI 음악을 금지했다. Tidal은 AI 음악을 삭제하겠다고 밝히면서 이런 곡의 94%가 Suno에서 나왔다고 했다."
+                "x": "MRT3는 오픈소스 C++/MLX 스트리밍 엔진으로 Apple Silicon에서 로컬 실행된다. 슬라이딩 윈도 KV 캐시, 8-bit 양자화, 단일 패스 CFG 증류 덕분에 한 프레임을 40 ms 간격으로 꾸준히 처리한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Suno、人の関与示す\n楽曲ラベルを計画",
-          "body": "Sunoは人の関与を示すラベルを計画するが、AI不使用や最小限の使用を示すものではない。",
-          "mini_headline": "Sunoの人間関与ラベル",
+          "headline": "RealTime 3が\nライブで共に演奏する",
+          "body": "Google Magentaチームが、ライブ音声を聴いて共に演奏するMRT3を公開した。",
+          "mini_headline": "Magenta RT3、ライブで共演",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              },
+              {
+                "t": "p",
+                "x": "本日、ライブ伴奏のためのオープンウェイトのローカル音楽モデル、Magenta RealTime 3(MRT3)を発表する。MRT3は入力される音声ストリームを絶えず処理しながら共に演奏し、和声やリズムの変化に動的に適応すると同時に、スタイルや役割の指定にも従う。"
+              },
+              {
+                "t": "p",
+                "x": "従来のモデルはスタイルとMIDIによる制御が中心だった。MRT3では、あらゆるライブ音声ストリームがそのまま制御手段になる。楽器をつなぐ、メロディを口ずさむ、DAWの出力を流し込む。するとMRT3が実時間で応答する。"
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-                "cap": "Suno"
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+                "cap": "Google ZeitgeistでMRT3と共演するGrammy受賞のバイオリニスト兼作曲家Charles Yang"
               },
               {
                 "t": "p",
-                "x": "音楽ストリーミング各社がAI生成(AI-generated)音楽に厳しい姿勢を取るなか、Sunoは月曜日、楽曲に一定の人間の関与があることを示す新たなラベルを導入する計画を明らかにした。このラベルは、制作過程でAIをまったく、あるいはほとんど使っていないことを示すものではない。"
+                "x": "MRT3の開発では、Grammy受賞のバイオリニスト兼作曲家Charles Yangと協働した。初期のプロトタイプが単純な模倣に偏りすぎたため、より音楽的な対話や掛け合いが生まれるようモデルを方向づけた。"
               },
               {
                 "t": "p",
-                "x": "CEOのMikey Shulmanは、完全にAI生成(AI-generated)の楽曲を収益化の対象外とするYouTubeの最近の決定にSunoも同意するとし、単一のプロンプトで作られた曲にはその旨のラベルを付けるべきだと述べた。「アーティストは、自らの創作過程を明かすかどうか、どこまで明かすかを自分で決められるべきだ」。複数のプロンプトで作られた曲は、音楽自体がすべてAIで生成されていても、一定の人間の関与があるとみなされる。Sunoによると、プラットフォーム上の楽曲の80%以上がカスタムモードで作られている。"
+                "x": "MRT3は全二重のオーディオ・ツー・オーディオモデル(2.3B パラメータ、40 ms のフレーム)で、入力との同期を保つため320 ms 先を予測する。メカニスティック解釈可能性の研究では、自身と相手それぞれのタイミングを明示的に追跡していることがわかった。"
               },
               {
                 "t": "p",
-                "x": "Sunoは「Linear Notes」という機能も計画している。ユーザーがプラットフォームやレーベル、共同制作者と共有できる閲覧専用リンクだが、プラットフォームがそれやラベルを証拠として認める保証はない。BandcampとiHeartRadioはAI音楽を禁止し、TidalはAI音楽を削除するとしたうえで、そうした楽曲の94%がSuno由来だったと述べた。"
+                "x": "MRT3はオープンソースのC++/MLXストリーミングエンジンによりApple Silicon上でローカルに動作し、スライディングウィンドウ型のKVキャッシュ、8-bit 量子化、シングルパスのCFG蒸留を用いて、40 ms ごとにフレームを一つずつ安定して処理する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Suno计划推出\n“人类参与”歌曲标签",
-          "body": "Suno计划为有人类参与的曲目加标签，但这并不代表未使用或极少使用AI。",
-          "mini_headline": "Suno的人类参与标签",
+          "headline": "RealTime 3\n实时陪你现场合奏",
+          "body": "Google Magenta团队发布开放权重模型MRT3，可聆听现场音频并实时伴奏。",
+          "mini_headline": "Magenta RT3现场合奏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              },
+              {
+                "t": "p",
+                "x": "今天，我们推出 Magenta RealTime 3（MRT3），这是一款面向现场伴奏的开放权重本地音乐模型。MRT3 持续处理输入的音频流并随之演奏，动态适应和声与节奏的变化，同时遵循风格与角色引导。"
+              },
+              {
+                "t": "p",
+                "x": "此前的模型侧重于风格和 MIDI 控制。有了 MRT3，任何现场音频流都能成为控制手段。接入乐器、哼一段旋律，或输入 DAW 的输出，MRT3 都会实时回应。"
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-                "cap": "Suno"
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+                "cap": "Grammy 获奖小提琴家、作曲家 Charles Yang 在 Google Zeitgeist 上与 MRT3 同台演出"
               },
               {
                 "t": "p",
-                "x": "在音乐流媒体平台对AI生成（AI-generated）音乐采取强硬立场之际，Suno周一表示，计划推出一种新标签，显示曲目中有一定程度的人类参与。该标签并不表示创作过程中完全没有或极少使用AI。"
+                "x": "为打造 MRT3，团队与 Grammy 获奖小提琴家、作曲家 Charles Yang 合作。早期原型过于偏向简单模仿时，他们推动模型展开更多音乐对话与你来我往的互动。"
               },
               {
                 "t": "p",
-                "x": "CEO Mikey Shulman表示，Suno认同YouTube近期对完全由AI生成（AI-generated）的曲目取消变现的决定，并认为用单条提示词生成的歌曲应如实标注：“艺术家应当能够自行决定是否以及在多大程度上披露自己的创作过程。”任何使用多条提示词创作的曲目都将被视为含有一定的人类参与，即便音乐本身完全由AI生成。Suno称，平台上超过80%的曲目是用自定义模式制作的。"
+                "x": "MRT3 是一个全双工音频到音频模型（2.3B 参数，40 ms 帧），会预测未来 320 ms 的内容以与输入保持同步。一项机制可解释性研究发现，它会明确地分别追踪自身与搭档的时间节奏。"
               },
               {
                 "t": "p",
-                "x": "Suno还在规划一项名为“Linear Notes”的功能，即用户可与平台、厂牌或合作者分享的只读链接，但无法保证平台会接受这些链接或该标签作为证据。Bandcamp和iHeartRadio已禁止AI音乐，Tidal表示将移除AI音乐，并称其中94%的曲目来自Suno。"
+                "x": "MRT3 通过开源的 C++/MLX 流式引擎在 Apple Silicon 上本地运行，借助滑动窗口 KV 缓存、8-bit 量化和单次 CFG 蒸馏，稳定保持每 40 ms 处理一帧。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Suno prepara una etiqueta para\ncanciones con aporte humano",
-          "body": "Suno planea una etiqueta que indique participación humana, pero no significará que se usó poca o ninguna IA (AI).",
-          "mini_headline": "La etiqueta de aporte humano de Suno",
+          "headline": "Magenta RealTime 3 toca\ncontigo en directo",
+          "body": "El equipo Magenta de Google lanzó MRT3, un modelo de pesos abiertos que escucha audio en vivo y toca en tiempo real.",
+          "mini_headline": "Magenta RT3 toca en directo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Hoy presentamos Magenta RealTime 3 (MRT3), un modelo musical local de pesos abiertos para acompañamiento en directo. MRT3 procesa de forma continua un flujo de audio entrante y toca a la par, adaptándose de manera dinámica a los cambios de armonía y ritmo, al tiempo que sigue indicaciones de estilo y de rol."
+              },
+              {
+                "t": "p",
+                "x": "Nuestros modelos anteriores se centraban en controles de estilo y MIDI. Con MRT3, cualquier flujo de audio en directo se convierte en el control. Conecta un instrumento, tararea una melodía o introduce la salida de tu DAW, y MRT3 responde en tiempo real."
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-                "cap": "Suno"
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+                "cap": "El violinista y compositor Charles Yang, ganador de un Grammy, actúa con MRT3 en Google Zeitgeist"
               },
               {
                 "t": "p",
-                "x": "Mientras las plataformas de streaming musical adoptan una postura firme contra la música generada por IA (AI-generated), Suno anunció el lunes que planea introducir una nueva etiqueta que muestra cierto grado de participación humana en una pista. La etiqueta no indica que no se haya usado IA (AI), o que se haya usado muy poca, en el proceso de creación."
+                "x": "Para MRT3, el equipo trabajó con el violinista y compositor Charles Yang, ganador de un Grammy. Cuando los primeros prototipos se inclinaban demasiado hacia la simple imitación, impulsaron el modelo hacia un mayor diálogo musical y más intercambio."
               },
               {
                 "t": "p",
-                "x": "El CEO Mikey Shulman dijo que Suno está de acuerdo con la reciente decisión de YouTube de desmonetizar las pistas generadas íntegramente por IA (AI-generated), y que las canciones creadas con un único prompt deberían etiquetarse como tales: \"Los artistas deberían poder decidir si quieren revelar sus procesos creativos y en qué medida\". Cualquier pista creada con varios prompts se consideraría con cierto grado de participación humana, aunque la música en sí haya sido generada por completo por IA (AI). Suno afirmó que más del 80% de las pistas de la plataforma se crean con el modo personalizado."
+                "x": "MRT3 es un modelo full-duplex de audio a audio (2.3B parámetros, tramas de 40 ms) que predice 320 ms hacia el futuro para mantenerse sincronizado con la entrada. Un estudio de interpretabilidad mecanicista halló que rastrea de forma explícita la temporización separada de sí mismo y de su compañero."
               },
               {
                 "t": "p",
-                "x": "Suno también prepara una función llamada \"Linear Notes\", enlaces de solo lectura que los usuarios pueden compartir con plataformas, sellos o colaboradores, aunque no hay garantía de que las plataformas los acepten, ni a la etiqueta, como prueba. Bandcamp e iHeartRadio han prohibido la música de IA (AI), y Tidal dijo que eliminaría la música de IA y añadió que el 94% de esas pistas procedía de Suno."
+                "x": "MRT3 se ejecuta localmente en Apple Silicon mediante un motor de streaming de código abierto en C++/MLX, y mantiene una trama cada 40 ms gracias a una caché KV de ventana deslizante, cuantización de 8-bit y destilación CFG de una sola pasada."
               }
             ]
           }
@@ -175,109 +247,157 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Suno, 사람이 참여한\n곡에 라벨 붙인다",
-          "body": "Suno가 사람 참여 곡 라벨을 추진하나, AI를 거의 안 썼다는 뜻은 아니다.",
-          "mini_headline": "Suno의 인간 참여 라벨",
+          "headline": "RealTime 3이\n라이브로 함께 연주한다",
+          "body": "Google Magenta 팀이 실시간 합주용 MRT3를 오픈 웨이트로 공개했다.",
+          "mini_headline": "Magenta RT3, 라이브 합주",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              },
+              {
+                "t": "p",
+                "x": "오늘 라이브 반주를 위한 오픈 웨이트 로컬 음악 모델 Magenta RealTime 3(MRT3)를 공개한다. MRT3는 들어오는 오디오 스트림을 끊임없이 처리하며 함께 연주하고, 화성과 리듬의 변화에 유연하게 맞추는 동시에 스타일과 역할 지정도 따른다."
+              },
+              {
+                "t": "p",
+                "x": "이전 모델은 스타일과 MIDI 제어에 초점을 맞췄다. MRT3에서는 어떤 라이브 오디오 스트림이든 그 자체가 제어 수단이 된다. 악기를 연결하거나 멜로디를 흥얼거리거나 DAW 출력을 넣으면 MRT3가 실시간으로 응답한다."
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-                "cap": "Suno"
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+                "cap": "Google Zeitgeist에서 MRT3와 함께 연주하는 Grammy 수상 바이올리니스트 겸 작곡가 Charles Yang"
               },
               {
                 "t": "p",
-                "x": "음악 스트리밍 플랫폼들이 AI 생성(AI-generated) 음악에 강경한 태도를 보이는 가운데, Suno는 월요일 곡에 일정 수준의 인간 참여가 있음을 보여주는 새 라벨을 도입할 계획이라고 밝혔다. 이 라벨이 창작 과정에서 AI를 전혀 또는 거의 쓰지 않았다는 뜻은 아니다."
+                "x": "팀은 MRT3 개발에 Grammy 수상 바이올리니스트이자 작곡가인 Charles Yang과 협업했다. 초기 프로토타입이 단순한 모방에 치우치자, 음악적 대화와 주고받기가 더 살아나도록 모델을 다듬었다."
               },
               {
                 "t": "p",
-                "x": "CEO Mikey Shulman은 완전히 AI로 생성된(AI-generated) 곡의 수익화를 중단한 YouTube의 최근 결정에 Suno도 동의하며, 단일 프롬프트로 만든 곡에는 그렇다는 라벨을 붙여야 한다고 말했다. 그는 \"아티스트는 자신의 창작 과정을 공개할지, 얼마나 공개할지 스스로 결정할 수 있어야 한다\"고 했다. 여러 프롬프트로 만든 곡은 음악 자체를 전부 AI가 생성했더라도 어느 정도 인간이 참여한 것으로 간주된다. Suno는 플랫폼 곡의 80% 이상이 커스텀 모드로 만들어진다고 밝혔다."
+                "x": "MRT3는 풀 듀플렉스 오디오 투 오디오 모델(2.3B 파라미터, 40 ms 프레임)로, 입력과 박자를 맞추려고 320 ms 앞을 예측한다. 기계적 해석 가능성 연구에 따르면 이 모델은 자신과 상대 연주자의 타이밍을 각각 명시적으로 추적한다."
               },
               {
                 "t": "p",
-                "x": "Suno는 \"Linear Notes\"라는 기능도 준비하고 있다. 사용자가 플랫폼, 레이블, 협업자와 공유할 수 있는 읽기 전용 링크지만, 플랫폼이 이 링크나 라벨을 증거로 받아들인다는 보장은 없다. Bandcamp와 iHeartRadio는 AI 음악을 금지했고, Tidal은 AI 음악을 삭제하겠다며 이런 곡의 94%가 Suno에서 나왔다고 밝혔다."
+                "x": "MRT3는 오픈소스 C++/MLX 스트리밍 엔진으로 Apple Silicon에서 로컬로 실행되며, 슬라이딩 윈도 KV 캐시, 8-bit 양자화, 단일 패스 CFG 증류를 써서 한 프레임을 40 ms 간격으로 꾸준히 처리한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Suno、人の関与示す\n楽曲ラベルを計画",
-          "body": "Sunoは人の関与を示すラベルを計画するが、AI不使用や最小限の使用を示すものではない。",
-          "mini_headline": "Sunoの人間関与ラベル",
+          "headline": "RealTime 3が\nライブで共に演奏する",
+          "body": "Google Magentaチームが、ライブ音声を聴いて共に演奏するMRT3を公開した。",
+          "mini_headline": "Magenta RT3、ライブで共演",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              },
+              {
+                "t": "p",
+                "x": "本日、ライブ伴奏のためのオープンウェイトのローカル音楽モデル、Magenta RealTime 3(MRT3)を発表する。MRT3は入力される音声ストリームを絶えず処理しながら共に演奏し、和声やリズムの変化に動的に適応すると同時に、スタイルや役割の指定にも従う。"
+              },
+              {
+                "t": "p",
+                "x": "従来のモデルはスタイルとMIDIによる制御が中心だった。MRT3では、あらゆるライブ音声ストリームがそのまま制御手段になる。楽器をつなぐ、メロディを口ずさむ、DAWの出力を流し込む。するとMRT3が実時間で応答する。"
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-                "cap": "Suno"
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+                "cap": "Google ZeitgeistでMRT3と共演するGrammy受賞のバイオリニスト兼作曲家Charles Yang"
               },
               {
                 "t": "p",
-                "x": "音楽ストリーミング各社がAI生成(AI-generated)音楽に厳しい姿勢を取るなか、Sunoは月曜日、楽曲に一定の人間の関与があることを示す新たなラベルを導入する計画を明らかにした。このラベルは、制作過程でAIをまったく、あるいはほとんど使っていないことを示すものではない。"
+                "x": "MRT3の開発では、Grammy受賞のバイオリニスト兼作曲家Charles Yangと協働した。初期のプロトタイプが単純な模倣に偏りすぎたため、より音楽的な対話や掛け合いが生まれるようモデルを方向づけた。"
               },
               {
                 "t": "p",
-                "x": "CEOのMikey Shulmanは、完全にAI生成(AI-generated)の楽曲を収益化の対象外とするYouTubeの最近の決定にSunoも同意するとし、単一のプロンプトで作られた曲にはその旨のラベルを付けるべきだと述べた。「アーティストは、自らの創作過程を明かすかどうか、どこまで明かすかを自分で決められるべきだ」。複数のプロンプトで作られた曲は、音楽自体がすべてAIで生成されていても、一定の人間の関与があるとみなされる。Sunoによると、プラットフォーム上の楽曲の80%以上がカスタムモードで作られている。"
+                "x": "MRT3は全二重のオーディオ・ツー・オーディオモデル(2.3B パラメータ、40 ms のフレーム)で、入力との同期を保つため320 ms 先を予測する。メカニスティック解釈可能性の研究では、自身と相手それぞれのタイミングを明示的に追跡していることがわかった。"
               },
               {
                 "t": "p",
-                "x": "Sunoは「Linear Notes」という機能も計画している。ユーザーがプラットフォームやレーベル、共同制作者と共有できる閲覧専用リンクだが、プラットフォームがそれやラベルを証拠として認める保証はない。BandcampとiHeartRadioはAI音楽を禁止し、TidalはAI音楽を削除するとしたうえで、そうした楽曲の94%がSuno由来だったと述べた。"
+                "x": "MRT3はオープンソースのC++/MLXストリーミングエンジンによりApple Silicon上でローカルに動作し、スライディングウィンドウ型のKVキャッシュ、8-bit 量子化、シングルパスのCFG蒸留を用いて、40 ms ごとにフレームを一つずつ安定して処理する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Suno计划推出\n“人类参与”歌曲标签",
-          "body": "Suno计划为有人类参与的曲目加标签，但这并不代表未使用或极少使用AI。",
-          "mini_headline": "Suno的人类参与标签",
+          "headline": "RealTime 3\n实时陪你现场合奏",
+          "body": "Google Magenta团队发布开放权重模型MRT3，可聆听现场音频并实时伴奏。",
+          "mini_headline": "Magenta RT3现场合奏",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              },
+              {
+                "t": "p",
+                "x": "今天，我们推出 Magenta RealTime 3（MRT3），这是一款面向现场伴奏的开放权重本地音乐模型。MRT3 持续处理输入的音频流并随之演奏，动态适应和声与节奏的变化，同时遵循风格与角色引导。"
+              },
+              {
+                "t": "p",
+                "x": "此前的模型侧重于风格和 MIDI 控制。有了 MRT3，任何现场音频流都能成为控制手段。接入乐器、哼一段旋律，或输入 DAW 的输出，MRT3 都会实时回应。"
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-                "cap": "Suno"
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+                "cap": "Grammy 获奖小提琴家、作曲家 Charles Yang 在 Google Zeitgeist 上与 MRT3 同台演出"
               },
               {
                 "t": "p",
-                "x": "在音乐流媒体平台对AI生成（AI-generated）音乐采取强硬立场之际，Suno周一表示，计划推出一种新标签，显示曲目中有一定程度的人类参与。该标签并不表示创作过程中完全没有或极少使用AI。"
+                "x": "为打造 MRT3，团队与 Grammy 获奖小提琴家、作曲家 Charles Yang 合作。早期原型过于偏向简单模仿时，他们推动模型展开更多音乐对话与你来我往的互动。"
               },
               {
                 "t": "p",
-                "x": "CEO Mikey Shulman表示，Suno认同YouTube近期对完全由AI生成（AI-generated）的曲目取消变现的决定，并认为用单条提示词生成的歌曲应如实标注：“艺术家应当能够自行决定是否以及在多大程度上披露自己的创作过程。”任何使用多条提示词创作的曲目都将被视为含有一定的人类参与，即便音乐本身完全由AI生成。Suno称，平台上超过80%的曲目是用自定义模式制作的。"
+                "x": "MRT3 是一个全双工音频到音频模型（2.3B 参数，40 ms 帧），会预测未来 320 ms 的内容以与输入保持同步。一项机制可解释性研究发现，它会明确地分别追踪自身与搭档的时间节奏。"
               },
               {
                 "t": "p",
-                "x": "Suno还在规划一项名为“Linear Notes”的功能，即用户可与平台、厂牌或合作者分享的只读链接，但无法保证平台会接受这些链接或该标签作为证据。Bandcamp和iHeartRadio已禁止AI音乐，Tidal表示将移除AI音乐，并称其中94%的曲目来自Suno。"
+                "x": "MRT3 通过开源的 C++/MLX 流式引擎在 Apple Silicon 上本地运行，借助滑动窗口 KV 缓存、8-bit 量化和单次 CFG 蒸馏，稳定保持每 40 ms 处理一帧。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Suno prepara una etiqueta para\ncanciones con aporte humano",
-          "body": "Suno planea una etiqueta que indique participación humana, pero no significará que se usó poca o ninguna IA (AI).",
-          "mini_headline": "La etiqueta de aporte humano de Suno",
+          "headline": "Magenta RealTime 3 toca\ncontigo en directo",
+          "body": "El equipo Magenta de Google lanzó MRT3, un modelo de pesos abiertos que escucha audio en vivo y toca en tiempo real.",
+          "mini_headline": "Magenta RT3 toca en directo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Hoy presentamos Magenta RealTime 3 (MRT3), un modelo musical local de pesos abiertos para acompañamiento en directo. MRT3 procesa de forma continua un flujo de audio entrante y toca a la par, adaptándose de manera dinámica a los cambios de armonía y ritmo, al tiempo que sigue indicaciones de estilo y de rol."
+              },
+              {
+                "t": "p",
+                "x": "Nuestros modelos anteriores se centraban en controles de estilo y MIDI. Con MRT3, cualquier flujo de audio en directo se convierte en el control. Conecta un instrumento, tararea una melodía o introduce la salida de tu DAW, y MRT3 responde en tiempo real."
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?w=1024",
-                "cap": "Suno"
+                "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+                "cap": "El violinista y compositor Charles Yang, ganador de un Grammy, actúa con MRT3 en Google Zeitgeist"
               },
               {
                 "t": "p",
-                "x": "Mientras las plataformas de streaming musical adoptan una postura firme contra la música generada por IA (AI-generated), Suno anunció el lunes que planea introducir una nueva etiqueta que muestra cierto grado de participación humana en una pista. La etiqueta no indica que no se haya usado IA (AI), o que se haya usado muy poca, en el proceso de creación."
+                "x": "Para MRT3, el equipo trabajó con el violinista y compositor Charles Yang, ganador de un Grammy. Cuando los primeros prototipos se inclinaban demasiado hacia la simple imitación, impulsaron el modelo hacia un mayor diálogo musical y más intercambio."
               },
               {
                 "t": "p",
-                "x": "El CEO Mikey Shulman dijo que Suno está de acuerdo con la reciente decisión de YouTube de desmonetizar las pistas generadas íntegramente por IA (AI-generated), y que las canciones creadas con un único prompt deberían etiquetarse como tales: \"Los artistas deberían poder decidir si quieren revelar sus procesos creativos y en qué medida\". Cualquier pista creada con varios prompts se consideraría con cierto grado de participación humana, aunque la música en sí haya sido generada por completo por IA (AI). Suno afirmó que más del 80% de las pistas de la plataforma se crean con el modo personalizado."
+                "x": "MRT3 es un modelo full-duplex de audio a audio (2.3B parámetros, tramas de 40 ms) que predice 320 ms hacia el futuro para mantenerse sincronizado con la entrada. Un estudio de interpretabilidad mecanicista halló que rastrea de forma explícita la temporización separada de sí mismo y de su compañero."
               },
               {
                 "t": "p",
-                "x": "Suno también prepara una función llamada \"Linear Notes\", enlaces de solo lectura que los usuarios pueden compartir con plataformas, sellos o colaboradores, aunque no hay garantía de que las plataformas los acepten, ni a la etiqueta, como prueba. Bandcamp e iHeartRadio han prohibido la música de IA (AI), y Tidal dijo que eliminaría la música de IA y añadió que el 94% de esas pistas procedía de Suno."
+                "x": "MRT3 se ejecuta localmente en Apple Silicon mediante un motor de streaming de código abierto en C++/MLX, y mantiene una trama cada 40 ms gracias a una caché KV de ventana deslizante, cuantización de 8-bit y destilación CFG de una sola pasada."
               }
             ]
           }
@@ -285,15 +405,15 @@
       }
     },
     {
-      "id": "guardian-dsp-ai-label-report",
+      "id": "elevenlabs-audio-effects-creative",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 곡, 주요 플랫폼서\n표시 없이 스트리밍",
-      "body": "수백만 재생 AI곡이 Spotify·Apple Music·YouTube엔 무표시다.",
-      "mini_headline": "표시 없는 AI 곡",
+      "headline": "ElevenLabs가\n음성 효과 한 번에 입힌다",
+      "body": "ElevenCreative에서 음성의 공간·기기·주변음을 정해 한 번에 생성한다.",
+      "mini_headline": "ElevenLabs 원스텝 효과",
       "tool": "Music",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+      "source": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/introducing-audio-effects",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -301,149 +421,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+            "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
           },
           {
             "t": "p",
-            "x": "세계 최대 음반사 가운데 한 곳에서 유출된 보고서에 따르면, 수백만 회 재생된 AI 생성(AI-generated) 음악이 주요 플랫폼에서 아무 표시 없이 스트리밍되고 있다. The Guardian이 확인해 보니 Deezer, Tidal, Apple Music, Spotify, YouTube에서는 사람이 만들지 않았다는 표시 없이 AI 생성 음악을 쉽게 들을 수 있었다. Sienna Rose, Enlly Blue처럼 이름난 AI 아티스트조차 일부 플랫폼에선 표시가 없었다."
+            "x": "목소리는 둘러싼 세계가 그럴듯한 만큼만 믿음을 준다. 지금까지 그런 현실감을 얻으려면 깨끗한 음성을 생성한 뒤 별도 오디오 편집기로 옮겨 리버브, EQ, 배경 소음, 스테레오 배치를 클립마다 일일이 더해야 했다."
           },
           {
             "t": "p",
-            "x": "Spotify는 이용자가 아티스트를 사람으로 착각할 수 있는 경우가 아니면 \"AI 페르소나\"에 라벨을 붙이지 않는다고 했다. Apple은 \"영향을 받은 모든 파트너에게 자체 모델로 해당 곡을 검토하고 콘텐츠에 AI 태그를 달아 업데이트해 확인하도록 알리고 있다\"고 말했다. YouTube는 해당 곡을 업데이트했다. 보고서상 라벨을 가장 일관되게 붙인 Deezer는 AI 흔적을 지우도록 손본 곡이라면 탐지를 빠져나갈 수 있다고 밝혔다."
+            "x": "Audio Effects는 그 과정을 통째로 ElevenCreative 안에 넣었다. 목소리가 어디에 있는지, 무엇을 거쳐 들리는지, 주변에서 무슨 일이 벌어지는지 고른 뒤 생성하면 된다. DAW나 플러그인, 믹싱 지식은 필요 없다."
           },
           {
             "t": "p",
-            "x": "Tidal은 최근 석 달 동안 올라온 음악의 43% 이상이 AI 생성(AI-generated)이었다며 AI 음악을 삭제하고 금지하기로 했다. Ed Newton-Rex는 플랫폼들이 AI 음악에 \"매우 관대한\" 태도를 보인다고 말했다."
+            "x": "컨트롤은 다섯 가지다. Filter(전화 통화, 무전기, 오래된 라디오, PA 시스템, 노트북 마이크), Noise(키보드 소리, 카페 대화 소리, 군중, 교통, 비), Space(벽장부터 대성당까지), Distance, Panning(API)이다. 한 번 생성할 때 여러 개를 겹쳐 써도 된다."
+          },
+          {
+            "t": "p",
+            "x": "Text to Speech, Agents, Flows, API 어디서나 작동한다. Flows에서는 음악, 효과음, 보이스오버, 업로드한 클립 등 어떤 오디오에든 Audio Effects를 입힌다. 효과는 실시간으로 돌아가 에이전트 대화가 늦어지지 않는다."
+          },
+          {
+            "t": "p",
+            "x": "Audio Effects는 지금 ElevenCreative의 Text to Speech, Agents, Flows와 API에서 쓸 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI tracks stream unlabelled\non major platforms",
-          "body": "A leaked label report finds AI tracks with millions of plays going unlabelled on Spotify, Apple Music and YouTube.",
-          "mini_headline": "AI tracks go unlabelled",
+          "headline": "ElevenLabs adds one-step\naudio effects for voices",
+          "body": "ElevenCreative lets users set a voice's room, device and surroundings, then generate the processed audio in one step.",
+          "mini_headline": "ElevenLabs one-step effects",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
               },
               {
                 "t": "p",
-                "x": "AI-generated music with millions of plays is being streamed unlabelled across major platforms, according to a leaked report from one of the world's biggest record companies. The Guardian found users could easily access AI-generated music on Deezer, Tidal, Apple Music, Spotify and YouTube without any indication it was not made by humans; even well-known AI artists such as Sienna Rose and Enlly Blue were unlabelled on some platforms."
+                "x": "A voice is only as believable as the world around it. Until now, getting that realism meant generating clean speech, then taking it into a separate audio editor to add reverb, EQ, background noise and stereo placement one clip at a time."
               },
               {
                 "t": "p",
-                "x": "Spotify said it did not label \"AI personas\" unless users may believe the artists were human. Apple said it was \"notifying all partners impacted to review the tracks with their models and confirm by updating the content with AI tags\". YouTube updated the tracks. Deezer, which the report showed had the most consistent labelling, said tracks could slip through detection if tampered with to remove AI traces."
+                "x": "Audio Effects puts that whole step inside ElevenCreative. Choose where the voice is, what it's coming through and what's happening around it, then generate. You don't need a DAW, plugins or any mixing knowledge."
               },
               {
                 "t": "p",
-                "x": "Tidal recently reported more than 43% of uploaded music was AI-generated over the last three months and will remove and ban AI music. Ed Newton-Rex said platforms were taking a \"very permissive\" approach to AI music."
+                "x": "Five controls: Filter (phone call, walkie-talkie, old radio, PA system, laptop mic), Noise (keyboard clatter, café chatter, crowds, traffic, rain), Space (closet to cathedral), Distance and Panning (API). You can layer them in a single generation."
+              },
+              {
+                "t": "p",
+                "x": "It works in Text to Speech, Agents, Flows and the API. In Flows, Audio Effects applies to any audio, including music, sound effects, voiceovers and uploaded clips. Effects run in real time without slowing agent conversations."
+              },
+              {
+                "t": "p",
+                "x": "Audio Effects is available now in ElevenCreative Text to Speech, Agents, Flows and the API."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 곡, 주요 플랫폼서\n표시 없이 스트리밍",
-          "body": "수백만 재생 AI곡이 Spotify·Apple Music·YouTube엔 무표시다.",
-          "mini_headline": "표시 없는 AI 곡",
+          "headline": "ElevenLabs가\n음성 효과 한 번에 입힌다",
+          "body": "ElevenCreative에서 음성의 공간·기기·주변음을 정해 한 번에 생성한다.",
+          "mini_headline": "ElevenLabs 원스텝 효과",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
               },
               {
                 "t": "p",
-                "x": "세계 최대 음반사 가운데 한 곳에서 유출된 보고서에 따르면, 수백만 회 재생된 AI 생성(AI-generated) 음악이 주요 플랫폼에서 아무 표시 없이 스트리밍되고 있다. The Guardian이 확인해 보니 Deezer, Tidal, Apple Music, Spotify, YouTube에서는 사람이 만들지 않았다는 표시 없이 AI 생성 음악을 쉽게 들을 수 있었다. Sienna Rose, Enlly Blue처럼 이름난 AI 아티스트조차 일부 플랫폼에선 표시가 없었다."
+                "x": "목소리는 둘러싼 세계가 그럴듯한 만큼만 믿음을 준다. 지금까지 그런 현실감을 얻으려면 깨끗한 음성을 생성한 뒤 별도 오디오 편집기로 옮겨 리버브, EQ, 배경 소음, 스테레오 배치를 클립마다 일일이 더해야 했다."
               },
               {
                 "t": "p",
-                "x": "Spotify는 이용자가 아티스트를 사람으로 착각할 수 있는 경우가 아니면 \"AI 페르소나\"에 라벨을 붙이지 않는다고 했다. Apple은 \"영향을 받은 모든 파트너에게 자체 모델로 해당 곡을 검토하고 콘텐츠에 AI 태그를 달아 업데이트해 확인하도록 알리고 있다\"고 말했다. YouTube는 해당 곡을 업데이트했다. 보고서상 라벨을 가장 일관되게 붙인 Deezer는 AI 흔적을 지우도록 손본 곡이라면 탐지를 빠져나갈 수 있다고 밝혔다."
+                "x": "Audio Effects는 그 과정을 통째로 ElevenCreative 안에 넣었다. 목소리가 어디에 있는지, 무엇을 거쳐 들리는지, 주변에서 무슨 일이 벌어지는지 고른 뒤 생성하면 된다. DAW나 플러그인, 믹싱 지식은 필요 없다."
               },
               {
                 "t": "p",
-                "x": "Tidal은 최근 석 달 동안 올라온 음악의 43% 이상이 AI 생성(AI-generated)이었다며 AI 음악을 삭제하고 금지하기로 했다. Ed Newton-Rex는 플랫폼들이 AI 음악에 \"매우 관대한\" 태도를 보인다고 말했다."
+                "x": "컨트롤은 다섯 가지다. Filter(전화 통화, 무전기, 오래된 라디오, PA 시스템, 노트북 마이크), Noise(키보드 소리, 카페 대화 소리, 군중, 교통, 비), Space(벽장부터 대성당까지), Distance, Panning(API)이다. 한 번 생성할 때 여러 개를 겹쳐 써도 된다."
+              },
+              {
+                "t": "p",
+                "x": "Text to Speech, Agents, Flows, API 어디서나 작동한다. Flows에서는 음악, 효과음, 보이스오버, 업로드한 클립 등 어떤 오디오에든 Audio Effects를 입힌다. 효과는 실시간으로 돌아가 에이전트 대화가 늦어지지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "Audio Effects는 지금 ElevenCreative의 Text to Speech, Agents, Flows와 API에서 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI楽曲、主要配信で\n表示なく再生される",
-          "body": "数百万回再生のAI楽曲がSpotify、Apple Music、YouTubeで無表示だ。",
-          "mini_headline": "表示のないAI楽曲",
+          "headline": "ElevenLabs、\n音声効果を一括で付与",
+          "body": "ElevenCreativeで声の空間・機器・周囲を選び、加工済み音声を一度に生成できる。",
+          "mini_headline": "ElevenLabs、効果を一括付与",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
               },
               {
                 "t": "p",
-                "x": "世界最大級のレコード会社の流出した報告書によると、数百万回再生されたAI生成(AI-generated)音楽が、主要プラットフォームで表示なしに配信されている。The Guardianの調べでは、Deezer、Tidal、Apple Music、Spotify、YouTubeで、人間が作ったものではないという表示が一切ないままAI生成音楽に簡単にアクセスできた。Sienna RoseやEnlly Blueといった有名なAIアーティストでさえ、一部のプラットフォームでは表示がなかった。"
+                "x": "声のリアルさは、それを取り巻く世界のリアルさで決まる。これまでその臨場感を得るには、クリーンな音声を生成してから別のオーディオ編集ソフトに持ち込み、リバーブ、EQ、背景ノイズ、ステレオ定位をクリップごとに一つずつ加える必要があった。"
               },
               {
                 "t": "p",
-                "x": "Spotifyは、ユーザーがアーティストを人間だと思い込む可能性がない限り「AIペルソナ」にはラベルを付けないと述べた。Appleは「影響を受けたすべてのパートナーに対し、自社のモデルで楽曲を確認し、コンテンツにAIタグを付けて更新するよう通知している」と述べた。YouTubeは該当楽曲を更新した。報告書で最も一貫したラベル付けをしていたDeezerは、AIの痕跡を消すよう改変された楽曲は検出をすり抜ける可能性があると述べた。"
+                "x": "Audio Effectsは、その工程をまるごとElevenCreativeの中に収めた。声がどこにあるか、何を通して聞こえるか、周囲で何が起きているかを選び、生成するだけだ。DAWもプラグインもミキシングの知識も要らない。"
               },
               {
                 "t": "p",
-                "x": "Tidalは最近、過去三か月にアップロードされた音楽の43%超がAI生成(AI-generated)だったと報告しており、AI音楽を削除・禁止する方針だ。Ed Newton-Rexは、各プラットフォームがAI音楽に「非常に寛容な」姿勢を取っていると指摘した。"
+                "x": "コントロールは五つある。Filter(電話、トランシーバー、古いラジオ、PAシステム、ノートパソコンのマイク)、Noise(キーボードの打鍵音、カフェの話し声、群衆、交通、雨)、Space(クローゼットから大聖堂まで)、Distance、そしてPanning(API)だ。これらは一度の生成で重ねて使える。"
+              },
+              {
+                "t": "p",
+                "x": "Text to Speech、Agents、Flows、APIで動作する。FlowsではAudio Effectsを音楽、効果音、ボイスオーバー、アップロードしたクリップなど、あらゆる音声に適用できる。エフェクトは実時間で処理され、エージェントとの会話を遅らせない。"
+              },
+              {
+                "t": "p",
+                "x": "Audio EffectsはElevenCreativeのText to Speech、Agents、Flows、APIで現在利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI歌曲在主流平台\n无标注播放",
-          "body": "数百万播放的AI曲目在Spotify、Apple Music和YouTube上无标注。",
-          "mini_headline": "AI曲目未加标注",
+          "headline": "ElevenLabs\n一键为人声添加音效",
+          "body": "ElevenCreative让用户设定人声所处空间、设备与环境，并一步生成处理后的音频。",
+          "mini_headline": "ElevenLabs一键音效",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
               },
               {
                 "t": "p",
-                "x": "据全球最大唱片公司之一泄露的一份报告，播放量达数百万次的AI生成（AI-generated）音乐正在各大平台上无标注地播放。The Guardian发现，用户可以在Deezer、Tidal、Apple Music、Spotify和YouTube上轻松听到AI生成的音乐，且没有任何迹象表明它并非由人类创作；即便是Sienna Rose和Enlly Blue等知名AI艺人，在部分平台上也没有标注。"
+                "x": "一个声音是否可信，取决于它周围的世界。此前要获得这种真实感，需要先生成干净的语音，再导入单独的音频编辑器，逐个片段添加混响、EQ、背景噪音和立体声定位。"
               },
               {
                 "t": "p",
-                "x": "Spotify表示，除非用户可能误以为艺人是真人，否则不会为“AI人设”加标注。Apple表示，正在“通知所有受影响的合作伙伴用其模型审核这些曲目，并通过为内容添加AI标签进行确认”。YouTube更新了这些曲目。报告显示标注最为一致的Deezer表示，如果曲目被篡改以去除AI痕迹，就可能逃过检测。"
+                "x": "Audio Effects 把这整个步骤放进了 ElevenCreative。选择声音所处的位置、经由什么传出、周围正在发生什么，然后生成即可。无需 DAW、插件或任何混音知识。"
               },
               {
                 "t": "p",
-                "x": "Tidal近期报告称，过去三个月上传的音乐中超过43%为AI生成（AI-generated），并将移除和禁止AI音乐。Ed Newton-Rex表示，各平台对AI音乐采取了“非常宽松”的态度。"
+                "x": "共有五项控制：Filter（电话通话、对讲机、老式收音机、PA 系统、笔记本麦克风）、Noise（键盘敲击声、咖啡馆交谈声、人群、交通、雨声）、Space（从壁橱到大教堂）、Distance 和 Panning（API）。它们可以在一次生成中叠加使用。"
+              },
+              {
+                "t": "p",
+                "x": "它适用于 Text to Speech、Agents、Flows 和 API。在 Flows 中，Audio Effects 可作用于任何音频，包括音乐、音效、旁白和上传的片段。效果实时运行，不会拖慢智能体对话。"
+              },
+              {
+                "t": "p",
+                "x": "Audio Effects 现已在 ElevenCreative 的 Text to Speech、Agents、Flows 和 API 中上线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pistas de IA (AI) sin etiqueta\nen grandes plataformas",
-          "body": "Un informe filtrado halla pistas de IA (AI) con millones de escuchas sin etiquetar en Spotify, Apple Music y YouTube.",
-          "mini_headline": "Pistas de IA (AI) sin etiqueta",
+          "headline": "ElevenLabs añade efectos\nde voz en un solo paso",
+          "body": "ElevenCreative permite fijar la sala, el dispositivo y el entorno de una voz y generar el audio procesado en un paso.",
+          "mini_headline": "ElevenLabs: efectos en un paso",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
               },
               {
                 "t": "p",
-                "x": "Música generada por IA (AI-generated) con millones de reproducciones se está transmitiendo sin etiqueta en las principales plataformas, según un informe filtrado de una de las mayores discográficas del mundo. The Guardian comprobó que los usuarios podían acceder fácilmente a música generada por IA en Deezer, Tidal, Apple Music, Spotify y YouTube sin ninguna indicación de que no la hubieran creado personas; incluso artistas de IA (AI) conocidos como Sienna Rose y Enlly Blue no estaban etiquetados en algunas plataformas."
+                "x": "Una voz solo es tan creíble como el mundo que la rodea. Hasta ahora, lograr ese realismo implicaba generar una locución limpia y luego llevarla a un editor de audio aparte para añadir reverberación, EQ, ruido de fondo y ubicación estéreo, clip por clip."
               },
               {
                 "t": "p",
-                "x": "Spotify dijo que no etiqueta a las \"personas de IA\" (\"AI personas\") salvo que los usuarios puedan creer que los artistas son humanos. Apple dijo que estaba \"notificando a todos los socios afectados para que revisen las pistas con sus modelos y lo confirmen actualizando el contenido con etiquetas de IA\". YouTube actualizó las pistas. Deezer, que según el informe tenía el etiquetado más coherente, dijo que las pistas podían eludir la detección si se manipulaban para eliminar rastros de IA."
+                "x": "Audio Effects integra todo ese paso dentro de ElevenCreative. Elige dónde está la voz, a través de qué se escucha y qué ocurre a su alrededor, y genera. No se necesita un DAW, plugins ni conocimientos de mezcla."
               },
               {
                 "t": "p",
-                "x": "Tidal informó recientemente de que más del 43% de la música subida en los últimos tres meses fue generada por IA (AI-generated), y eliminará y prohibirá la música de IA (AI). Ed Newton-Rex dijo que las plataformas están adoptando un enfoque \"muy permisivo\" con la música de IA."
+                "x": "Cinco controles: Filter (llamada telefónica, walkie-talkie, radio antigua, sistema PA, micrófono de portátil), Noise (tecleo, charla de cafetería, multitudes, tráfico, lluvia), Space (de un armario a una catedral), Distance y Panning (API). Se pueden combinar en una sola generación."
+              },
+              {
+                "t": "p",
+                "x": "Funciona en Text to Speech, Agents, Flows y la API. En Flows, Audio Effects se aplica a cualquier audio, incluidos música, efectos de sonido, locuciones y clips subidos. Los efectos se ejecutan en tiempo real sin ralentizar las conversaciones de los agentes."
+              },
+              {
+                "t": "p",
+                "x": "Audio Effects ya está disponible en Text to Speech, Agents, Flows y la API de ElevenCreative."
               }
             ]
           }
@@ -451,105 +619,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 곡, 주요 플랫폼서\n표시 없이 스트리밍",
-          "body": "수백만 재생 AI곡이 Spotify·Apple Music·YouTube서 무표시다.",
-          "mini_headline": "표시 없는 AI 곡",
+          "headline": "ElevenLabs,\n음성 효과 한 번에 입힌다",
+          "body": "ElevenCreative에서 음성의 공간·기기·주변음을 정해 한 번에 생성한다.",
+          "mini_headline": "ElevenLabs 원스텝 효과",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
               },
               {
                 "t": "p",
-                "x": "세계 최대 음반사 중 한 곳의 유출된 보고서에 따르면, 수백만 회 재생된 AI 생성(AI-generated) 음악이 주요 플랫폼에서 아무 표시 없이 스트리밍되고 있다. The Guardian 확인 결과, 이용자들은 Deezer, Tidal, Apple Music, Spotify, YouTube에서 사람이 만들지 않았다는 표시 없이 AI 생성 음악을 쉽게 들을 수 있었다. Sienna Rose, Enlly Blue처럼 잘 알려진 AI 아티스트조차 일부 플랫폼에서는 표시가 없었다."
+                "x": "목소리는 그것을 둘러싼 세계만큼만 믿음을 준다. 지금까지 그런 현실감을 얻으려면 깨끗한 음성을 생성한 뒤 별도 오디오 편집기로 옮겨 리버브, EQ, 배경 소음, 스테레오 배치를 클립 하나씩 더해야 했다."
               },
               {
                 "t": "p",
-                "x": "Spotify는 이용자가 아티스트를 사람으로 믿을 수 있는 경우가 아니면 \"AI 페르소나\"에는 라벨을 붙이지 않는다고 밝혔다. Apple은 \"영향을 받은 모든 파트너에게 자체 모델로 해당 곡을 검토하고 콘텐츠에 AI 태그를 달아 업데이트해 확인하도록 알리고 있다\"고 말했다. YouTube는 해당 곡을 업데이트했다. 보고서에서 라벨을 가장 일관되게 붙인 것으로 나타난 Deezer는 AI 흔적을 지우도록 조작된 곡은 탐지를 빠져나갈 수 있다고 밝혔다."
+                "x": "Audio Effects는 그 과정을 통째로 ElevenCreative 안에 넣었다. 목소리가 어디에 있는지, 무엇을 통해 들리는지, 주변에서 무슨 일이 벌어지는지 고른 뒤 생성하면 된다. DAW나 플러그인, 믹싱 지식은 필요 없다."
               },
               {
                 "t": "p",
-                "x": "Tidal은 최근 석 달 동안 업로드된 음악의 43% 이상이 AI 생성(AI-generated)이었다고 밝혔으며, AI 음악을 삭제하고 금지할 예정이다. Ed Newton-Rex는 플랫폼들이 AI 음악에 \"매우 관대한\" 접근을 취하고 있다고 말했다."
+                "x": "컨트롤은 다섯 가지다. Filter(전화 통화, 무전기, 오래된 라디오, PA 시스템, 노트북 마이크), Noise(키보드 소리, 카페 대화 소리, 군중, 교통, 비), Space(벽장부터 대성당까지), Distance, Panning(API)이다. 한 번의 생성에서 이들을 겹쳐 쓸 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "Text to Speech, Agents, Flows, API에서 작동한다. Flows에서는 음악, 효과음, 보이스오버, 업로드한 클립 등 모든 오디오에 Audio Effects를 적용할 수 있다. 효과는 실시간으로 돌아가며 에이전트 대화를 늦추지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "Audio Effects는 지금 ElevenCreative의 Text to Speech, Agents, Flows와 API에서 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI楽曲、主要配信で\n表示なく再生される",
-          "body": "数百万回再生のAI楽曲がSpotify、Apple Music、YouTubeで無表示だ。",
-          "mini_headline": "表示のないAI楽曲",
+          "headline": "ElevenLabs、\n音声効果を一括で付与",
+          "body": "ElevenCreativeで声の空間・機器・周囲を選び、加工済み音声を一度に生成できる。",
+          "mini_headline": "ElevenLabs、効果を一括付与",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
               },
               {
                 "t": "p",
-                "x": "世界最大級のレコード会社の流出した報告書によると、数百万回再生されたAI生成(AI-generated)音楽が、主要プラットフォームで表示なしに配信されている。The Guardianの調べでは、Deezer、Tidal、Apple Music、Spotify、YouTubeで、人間が作ったものではないという表示が一切ないままAI生成音楽に簡単にアクセスできた。Sienna RoseやEnlly Blueといった有名なAIアーティストでさえ、一部のプラットフォームでは表示がなかった。"
+                "x": "声のリアルさは、それを取り巻く世界のリアルさで決まる。これまでその臨場感を得るには、クリーンな音声を生成してから別のオーディオ編集ソフトに持ち込み、リバーブ、EQ、背景ノイズ、ステレオ定位をクリップごとに一つずつ加える必要があった。"
               },
               {
                 "t": "p",
-                "x": "Spotifyは、ユーザーがアーティストを人間だと思い込む可能性がない限り「AIペルソナ」にはラベルを付けないと述べた。Appleは「影響を受けたすべてのパートナーに対し、自社のモデルで楽曲を確認し、コンテンツにAIタグを付けて更新するよう通知している」と述べた。YouTubeは該当楽曲を更新した。報告書で最も一貫したラベル付けをしていたDeezerは、AIの痕跡を消すよう改変された楽曲は検出をすり抜ける可能性があると述べた。"
+                "x": "Audio Effectsは、その工程をまるごとElevenCreativeの中に収めた。声がどこにあるか、何を通して聞こえるか、周囲で何が起きているかを選び、生成するだけだ。DAWもプラグインもミキシングの知識も要らない。"
               },
               {
                 "t": "p",
-                "x": "Tidalは最近、過去三か月にアップロードされた音楽の43%超がAI生成(AI-generated)だったと報告しており、AI音楽を削除・禁止する方針だ。Ed Newton-Rexは、各プラットフォームがAI音楽に「非常に寛容な」姿勢を取っていると指摘した。"
+                "x": "コントロールは五つある。Filter(電話、トランシーバー、古いラジオ、PAシステム、ノートパソコンのマイク)、Noise(キーボードの打鍵音、カフェの話し声、群衆、交通、雨)、Space(クローゼットから大聖堂まで)、Distance、そしてPanning(API)だ。これらは一度の生成で重ねて使える。"
+              },
+              {
+                "t": "p",
+                "x": "Text to Speech、Agents、Flows、APIで動作する。FlowsではAudio Effectsを音楽、効果音、ボイスオーバー、アップロードしたクリップなど、あらゆる音声に適用できる。エフェクトは実時間で処理され、エージェントとの会話を遅らせない。"
+              },
+              {
+                "t": "p",
+                "x": "Audio EffectsはElevenCreativeのText to Speech、Agents、Flows、APIで現在利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI歌曲在主流平台\n无标注播放",
-          "body": "数百万播放的AI曲目在Spotify、Apple Music和YouTube上无标注。",
-          "mini_headline": "AI曲目未加标注",
+          "headline": "ElevenLabs\n一键为人声添加音效",
+          "body": "ElevenCreative让用户设定人声所处空间、设备与环境，并一步生成处理后的音频。",
+          "mini_headline": "ElevenLabs一键音效",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
               },
               {
                 "t": "p",
-                "x": "据全球最大唱片公司之一泄露的一份报告，播放量达数百万次的AI生成（AI-generated）音乐正在各大平台上无标注地播放。The Guardian发现，用户可以在Deezer、Tidal、Apple Music、Spotify和YouTube上轻松听到AI生成的音乐，且没有任何迹象表明它并非由人类创作；即便是Sienna Rose和Enlly Blue等知名AI艺人，在部分平台上也没有标注。"
+                "x": "一个声音是否可信，取决于它周围的世界。此前要获得这种真实感，需要先生成干净的语音，再导入单独的音频编辑器，逐个片段添加混响、EQ、背景噪音和立体声定位。"
               },
               {
                 "t": "p",
-                "x": "Spotify表示，除非用户可能误以为艺人是真人，否则不会为“AI人设”加标注。Apple表示，正在“通知所有受影响的合作伙伴用其模型审核这些曲目，并通过为内容添加AI标签进行确认”。YouTube更新了这些曲目。报告显示标注最为一致的Deezer表示，如果曲目被篡改以去除AI痕迹，就可能逃过检测。"
+                "x": "Audio Effects 把这整个步骤放进了 ElevenCreative。选择声音所处的位置、经由什么传出、周围正在发生什么，然后生成即可。无需 DAW、插件或任何混音知识。"
               },
               {
                 "t": "p",
-                "x": "Tidal近期报告称，过去三个月上传的音乐中超过43%为AI生成（AI-generated），并将移除和禁止AI音乐。Ed Newton-Rex表示，各平台对AI音乐采取了“非常宽松”的态度。"
+                "x": "共有五项控制：Filter（电话通话、对讲机、老式收音机、PA 系统、笔记本麦克风）、Noise（键盘敲击声、咖啡馆交谈声、人群、交通、雨声）、Space（从壁橱到大教堂）、Distance 和 Panning（API）。它们可以在一次生成中叠加使用。"
+              },
+              {
+                "t": "p",
+                "x": "它适用于 Text to Speech、Agents、Flows 和 API。在 Flows 中，Audio Effects 可作用于任何音频，包括音乐、音效、旁白和上传的片段。效果实时运行，不会拖慢智能体对话。"
+              },
+              {
+                "t": "p",
+                "x": "Audio Effects 现已在 ElevenCreative 的 Text to Speech、Agents、Flows 和 API 中上线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pistas de IA (AI) sin etiqueta\nen grandes plataformas",
-          "body": "Un informe filtrado halla pistas de IA (AI) con millones de escuchas sin etiquetar en Spotify, Apple Music y YouTube.",
-          "mini_headline": "Pistas de IA (AI) sin etiqueta",
+          "headline": "ElevenLabs añade efectos\nde voz en un solo paso",
+          "body": "ElevenCreative permite fijar la sala, el dispositivo y el entorno de una voz y generar el audio procesado en un paso.",
+          "mini_headline": "ElevenLabs: efectos en un paso",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp"
               },
               {
                 "t": "p",
-                "x": "Música generada por IA (AI-generated) con millones de reproducciones se está transmitiendo sin etiqueta en las principales plataformas, según un informe filtrado de una de las mayores discográficas del mundo. The Guardian comprobó que los usuarios podían acceder fácilmente a música generada por IA en Deezer, Tidal, Apple Music, Spotify y YouTube sin ninguna indicación de que no la hubieran creado personas; incluso artistas de IA (AI) conocidos como Sienna Rose y Enlly Blue no estaban etiquetados en algunas plataformas."
+                "x": "Una voz solo es tan creíble como el mundo que la rodea. Hasta ahora, lograr ese realismo implicaba generar una locución limpia y luego llevarla a un editor de audio aparte para añadir reverberación, EQ, ruido de fondo y ubicación estéreo, clip por clip."
               },
               {
                 "t": "p",
-                "x": "Spotify dijo que no etiqueta a las \"personas de IA\" (\"AI personas\") salvo que los usuarios puedan creer que los artistas son humanos. Apple dijo que estaba \"notificando a todos los socios afectados para que revisen las pistas con sus modelos y lo confirmen actualizando el contenido con etiquetas de IA\". YouTube actualizó las pistas. Deezer, que según el informe tenía el etiquetado más coherente, dijo que las pistas podían eludir la detección si se manipulaban para eliminar rastros de IA."
+                "x": "Audio Effects integra todo ese paso dentro de ElevenCreative. Elige dónde está la voz, a través de qué se escucha y qué ocurre a su alrededor, y genera. No se necesita un DAW, plugins ni conocimientos de mezcla."
               },
               {
                 "t": "p",
-                "x": "Tidal informó recientemente de que más del 43% de la música subida en los últimos tres meses fue generada por IA (AI-generated), y eliminará y prohibirá la música de IA (AI). Ed Newton-Rex dijo que las plataformas están adoptando un enfoque \"muy permisivo\" con la música de IA."
+                "x": "Cinco controles: Filter (llamada telefónica, walkie-talkie, radio antigua, sistema PA, micrófono de portátil), Noise (tecleo, charla de cafetería, multitudes, tráfico, lluvia), Space (de un armario a una catedral), Distance y Panning (API). Se pueden combinar en una sola generación."
+              },
+              {
+                "t": "p",
+                "x": "Funciona en Text to Speech, Agents, Flows y la API. En Flows, Audio Effects se aplica a cualquier audio, incluidos música, efectos de sonido, locuciones y clips subidos. Los efectos se ejecutan en tiempo real sin ralentizar las conversaciones de los agentes."
+              },
+              {
+                "t": "p",
+                "x": "Audio Effects ya está disponible en Text to Speech, Agents, Flows y la API de ElevenCreative."
               }
             ]
           }
@@ -557,15 +757,15 @@
       }
     },
     {
-      "id": "zanther-udio-lawsuit",
+      "id": "migu-mgc-music-launch",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "인디 가수 Zanther,\n후렴 두고 Udio 고소",
-      "body": "Zanther는 Udio가 후렴을 재현했다며 곡당 최대 $150,000를 청구했다.",
-      "mini_headline": "Zanther, Udio 고소",
+      "headline": "Migu, MGC 출시\n음성 복제 AI 앱",
+      "body": "Migu Music이 음성 복제까지 되는 AI 앱 MGC Music을 내놨다.",
+      "mini_headline": "Migu, MGC Music 출시",
       "tool": "Music",
-      "source": "Music Business Worldwide",
-      "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
+      "source": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -573,179 +773,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-            "cap": "Credit: Robert Way/Shutterstock"
+            "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+            "cap": "사진: Franck V."
           },
           {
             "t": "p",
-            "x": "Zanther라는 이름으로 활동하는 독립 레코딩 아티스트 Zachary T. Bishop이 AI 음악 생성기 Udio를 저작권 침해로 아이오와(Iowa) 남부지구 US 연방지방법원에 고소했다. Udio가 자기 노래 네 곡을 복제해 모델 학습에 썼다는 것이다."
+            "x": "China Mobile의 Migu Music이 AI 음악 앱 MGC Music을 출시했다. 새 플랫폼은 Suno와 달리 “워터마크 없는 다운로드”를 지원한다. Pandaily에 따르면 Migu는 청두(Chengdu)에서 열린 2026 China AI Conference에서 MGC를 공식 공개했다."
           },
           {
             "t": "p",
-            "x": "소장을 보면 Bishop은 2025년 8월 \"Song in the style of Zanther\"(Zanther 스타일의 노래)라는 프롬프트를 넣었다. Udio가 내놓은 곡은 Electric Reverie였고, 소장은 이 곡이 \"Tidal Wave의 후렴 부분과 실질적으로 일치한다\"고 주장한다. 프롬프트가 \"원고의 활동명만 명시했을 뿐 장르, 템포, 악기 구성은 전혀 요청하지 않았는데도\" 그렇게 나왔다는 것이다."
-          },
-          {
-            "t": "video",
-            "yt": "AB1CNtfTvec"
+            "x": "플랫폼 웹사이트에는 “2026년 9월 기준 Migu Music은 1억4000만 명이 넘는 고가치 이용자, 다양한 환경에서 활동하는 6700만 명 이상의 월간 활성 이용자, 4000만 곡이 넘는 라이선스 음원 라이브러리를 보유하고 있다”고 적혀 있다."
           },
           {
             "t": "p",
-            "x": "소장은 Udio가 \"스트림 리핑(stream ripping)\"으로 YouTube에서 학습용 음악을 가져왔다고도 주장한다. Bishop은 네 곡 각각에 최대 USD $150,000의 법정 손해배상을 청구했다. 데이터셋 속 복제본을 비롯한 모든 복제본과 \"필요한 범위에서\" 이들 곡에서 파생된 모델 가중치까지 Udio가 파기하도록 명령해 달라고 법원에 요청하기도 했다."
+            "x": "이 서비스는 스스로를 “원스톱(one-stop) 중국풍 음악 창작 플랫폼”이라 부른다. 연주·보컬·가사 생성에 더해 AI 마스터링, 음성 복제, audio-to-MIDI 변환, 뮤직비디오 도구 등도 갖췄다. 이용 승인 약관에 따라 이용자는 “업로드한 콘텐츠의 정당한 권리 보유자”임을 확인해야 한다."
+          },
+          {
+            "t": "p",
+            "x": "워터마크 없는 다운로드는 Standard 요금제(월 $1.50/CNY 10, 곡당 두 가지 변형으로 최대 20곡)와 Advanced 등급($3.00/CNY 20, 45곡)에 들어 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Indie artist Zanther\nsues Udio over a chorus",
-          "body": "Zanther claims a prompt naming only him led Udio to recreate his song's chorus, and seeks up to $150,000 per song.",
-          "mini_headline": "Zanther sues Udio",
+          "headline": "Migu Music launches MGC,\nan AI app with voice cloning",
+          "body": "China Mobile's Migu Music launched MGC Music, offering song generation, voice cloning and watermark-free downloads.",
+          "mini_headline": "Migu launches MGC Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+                "cap": "Photo Credit: Franck V."
               },
               {
                 "t": "p",
-                "x": "Independent recording artist Zachary T. Bishop, who performs as Zanther, has sued AI music generator Udio for copyright infringement in the US District Court for the Southern District of Iowa, alleging Udio copied four of his songs to train its model."
+                "x": "China Mobile’s Migu Music has launched an AI music app called MGC Music, and unlike Suno, the newly minted platform offers “watermark-free downloads.” Migu officially debuted MGC at the 2026 China AI Conference in Chengdu, per Pandaily."
               },
               {
                 "t": "p",
-                "x": "According to the lawsuit, Bishop entered the prompt \"Song in the style of Zanther\" in August 2025. Udio returned a track titled Electric Reverie, which the complaint says \"corresponds substantially to the chorus section of Tidal Wave\" — even though the prompt \"identified only Plaintiff's professional name and requested no genre, tempo, or instrumentation.\""
-              },
-              {
-                "t": "video",
-                "yt": "AB1CNtfTvec"
+                "x": "“As of September 2026, Migu Music has over 140 million high-value users, more than 67 million monthly active users engaged across various scenarios, and a library of over 40 million licensed songs,” the platform’s website reads."
               },
               {
                 "t": "p",
-                "x": "The lawsuit also alleges Udio obtained training music from YouTube by \"stream ripping.\" Bishop is seeking statutory damages of up to USD $150,000 for each of the four songs, and asks the court to order Udio to destroy all copies of them, including in its datasets and, \"to the extent necessary,\" model weights derived from them."
+                "x": "The self-described “one-stop Chinese style music creation platform” deals in AI mastering, voice cloning, audio-to-MIDI conversion, music-video tools, and more – besides instrumental, vocal, and lyric outputs. An authorization agreement requires users to confirm they are “the legitimate rights holder of the uploaded content.”"
+              },
+              {
+                "t": "p",
+                "x": "Watermark-free downloads come with a Standard plan ($1.50/CNY 10 a month, up to 20 tracks with two variations apiece) and an Advanced tier ($3.00/CNY 20, 45 tracks)."
               }
             ]
           }
         },
         "ko": {
-          "headline": "인디 가수 Zanther,\n후렴 두고 Udio 고소",
-          "body": "Zanther는 Udio가 후렴을 재현했다며 곡당 최대 $150,000를 청구했다.",
-          "mini_headline": "Zanther, Udio 고소",
+          "headline": "Migu, MGC 출시\n음성 복제 AI 앱",
+          "body": "Migu Music이 음성 복제까지 되는 AI 앱 MGC Music을 내놨다.",
+          "mini_headline": "Migu, MGC Music 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+                "cap": "사진: Franck V."
               },
               {
                 "t": "p",
-                "x": "Zanther라는 이름으로 활동하는 독립 레코딩 아티스트 Zachary T. Bishop이 AI 음악 생성기 Udio를 저작권 침해로 아이오와(Iowa) 남부지구 US 연방지방법원에 고소했다. Udio가 자기 노래 네 곡을 복제해 모델 학습에 썼다는 것이다."
+                "x": "China Mobile의 Migu Music이 AI 음악 앱 MGC Music을 출시했다. 새 플랫폼은 Suno와 달리 “워터마크 없는 다운로드”를 지원한다. Pandaily에 따르면 Migu는 청두(Chengdu)에서 열린 2026 China AI Conference에서 MGC를 공식 공개했다."
               },
               {
                 "t": "p",
-                "x": "소장을 보면 Bishop은 2025년 8월 \"Song in the style of Zanther\"(Zanther 스타일의 노래)라는 프롬프트를 넣었다. Udio가 내놓은 곡은 Electric Reverie였고, 소장은 이 곡이 \"Tidal Wave의 후렴 부분과 실질적으로 일치한다\"고 주장한다. 프롬프트가 \"원고의 활동명만 명시했을 뿐 장르, 템포, 악기 구성은 전혀 요청하지 않았는데도\" 그렇게 나왔다는 것이다."
-              },
-              {
-                "t": "video",
-                "yt": "AB1CNtfTvec"
+                "x": "플랫폼 웹사이트에는 “2026년 9월 기준 Migu Music은 1억4000만 명이 넘는 고가치 이용자, 다양한 환경에서 활동하는 6700만 명 이상의 월간 활성 이용자, 4000만 곡이 넘는 라이선스 음원 라이브러리를 보유하고 있다”고 적혀 있다."
               },
               {
                 "t": "p",
-                "x": "소장은 Udio가 \"스트림 리핑(stream ripping)\"으로 YouTube에서 학습용 음악을 가져왔다고도 주장한다. Bishop은 네 곡 각각에 최대 USD $150,000의 법정 손해배상을 청구했다. 데이터셋 속 복제본을 비롯한 모든 복제본과 \"필요한 범위에서\" 이들 곡에서 파생된 모델 가중치까지 Udio가 파기하도록 명령해 달라고 법원에 요청하기도 했다."
+                "x": "이 서비스는 스스로를 “원스톱(one-stop) 중국풍 음악 창작 플랫폼”이라 부른다. 연주·보컬·가사 생성에 더해 AI 마스터링, 음성 복제, audio-to-MIDI 변환, 뮤직비디오 도구 등도 갖췄다. 이용 승인 약관에 따라 이용자는 “업로드한 콘텐츠의 정당한 권리 보유자”임을 확인해야 한다."
+              },
+              {
+                "t": "p",
+                "x": "워터마크 없는 다운로드는 Standard 요금제(월 $1.50/CNY 10, 곡당 두 가지 변형으로 최대 20곡)와 Advanced 등급($3.00/CNY 20, 45곡)에 들어 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "インディのZanther\nサビ巡りUdioを提訴",
-          "body": "ZantherはUdioがサビを再現したとして、曲ごとに最大$150,000を求める。",
-          "mini_headline": "ZantherがUdioを提訴",
+          "headline": "Migu、MGCを発表\n声を複製するAIアプリ",
+          "body": "Migu Musicが声のクローン機能を備えたMGC Musicを開始した。",
+          "mini_headline": "Migu、MGC Musicを発表",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+                "cap": "写真：Franck V."
               },
               {
                 "t": "p",
-                "x": "Zantherの名で活動する独立系レコーディング・アーティストのZachary T. Bishopが、AI音楽生成サービスUdioを著作権侵害でUS連邦地裁アイオワ(Iowa)南部地区に提訴した。Udioが自身の楽曲四曲をコピーしてモデルの学習に使ったと主張している。"
+                "x": "China MobileのMigu Musicが、AI音楽アプリMGC Musicを開始した。Sunoと異なり、この新プラットフォームは「透かしなしのダウンロード」を提供する。Pandailyによると、Miguは成都（Chengdu）で開かれた2026 China AI ConferenceでMGCを正式に発表した。"
               },
               {
                 "t": "p",
-                "x": "訴状によると、Bishopは2025年8月に「Song in the style of Zanther」(Zanther風の曲)というプロンプトを入力した。UdioはElectric Reverieという曲を出力し、訴状はこれが「Tidal Waveのサビ部分と実質的に一致する」としている。プロンプトは「原告の活動名を示しただけで、ジャンルやテンポ、楽器編成は一切指定していなかった」にもかかわらずだ。"
-              },
-              {
-                "t": "video",
-                "yt": "AB1CNtfTvec"
+                "x": "プラットフォームのウェブサイトには「2026年9月時点で、Migu Musicは1億4000万人超の高価値ユーザー、さまざまな場面で利用する6700万人超の月間アクティブユーザー、4000万曲超のライセンス楽曲ライブラリを持つ」と記されている。"
               },
               {
                 "t": "p",
-                "x": "訴状はまた、Udioが「ストリームリッピング(stream ripping)」によってYouTubeから学習用の音楽を入手したと主張している。Bishopは四曲それぞれについて最大USD $150,000の法定損害賠償を求めるとともに、データセット内を含むすべての複製と、「必要な範囲で」それらから派生したモデルの重みを破棄するようUdioに命じることを裁判所に求めている。"
+                "x": "自ら「ワンストップ（one-stop）の中国風音楽制作プラットフォーム」と称するこのサービスは、インスト・ボーカル・歌詞の生成に加え、AIマスタリング、声のクローン、audio-to-MIDI変換、ミュージックビデオ用ツールなどを扱う。利用許諾契約では、ユーザーが「アップロードしたコンテンツの正当な権利者」であることの確認を求めている。"
+              },
+              {
+                "t": "p",
+                "x": "透かしなしのダウンロードは、Standardプラン（月$1.50/CNY 10、1曲につき2通りのバリエーションで最大20曲）とAdvancedプラン（$3.00/CNY 20、45曲）で利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "独立音乐人Zanther\n因副歌起诉Udio",
-          "body": "Zanther称仅含其名的提示词让Udio重现其副歌，每首索赔最高$150,000。",
-          "mini_headline": "Zanther起诉Udio",
+          "headline": "Migu推出MGC\n可克隆声音的AI应用",
+          "body": "Migu Music推出MGC Music，提供歌曲生成、声音克隆和无水印下载。",
+          "mini_headline": "Migu推出MGC Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+                "cap": "图片来源：Franck V."
               },
               {
                 "t": "p",
-                "x": "以Zanther之名演出的独立录音艺人Zachary T. Bishop已在美国（US）艾奥瓦州（Iowa）南区联邦地区法院起诉AI音乐生成器Udio侵犯版权，指控Udio复制了他的四首歌曲来训练其模型。"
+                "x": "China Mobile旗下的Migu Music推出了AI音乐应用MGC Music。与Suno不同，这一新平台提供“无水印下载”。据Pandaily报道，Migu在成都（Chengdu）举行的2026 China AI Conference上正式发布了MGC。"
               },
               {
                 "t": "p",
-                "x": "根据诉状，Bishop于2025年8月输入了提示词“Song in the style of Zanther”（Zanther风格的歌曲）。Udio生成了一首名为Electric Reverie的曲目，诉状称其“与Tidal Wave的副歌部分实质相符”——尽管该提示词“只指明了原告的艺名，并未要求任何流派、速度或配器”。"
-              },
-              {
-                "t": "video",
-                "yt": "AB1CNtfTvec"
+                "x": "该平台官网写道：“截至2026年9月，Migu Music拥有超过1亿4000万高价值用户、超过6700万在各类场景中活跃的月活跃用户，以及超过4000万首正版授权歌曲的曲库。”"
               },
               {
                 "t": "p",
-                "x": "诉状还指控Udio通过“stream ripping”（流媒体抓取）从YouTube获取训练用音乐。Bishop就四首歌曲每首寻求最高USD $150,000的法定赔偿，并请求法院责令Udio销毁这些歌曲的所有副本，包括其数据集中的副本，以及“在必要范围内”由其衍生的模型权重。"
+                "x": "这一自称“一站式（one-stop）中国风音乐创作平台”的服务，除器乐、人声和歌词生成外，还提供AI母带处理、声音克隆、audio-to-MIDI转换、音乐视频工具等功能。授权协议要求用户确认自己是“上传内容的合法权利人”。"
+              },
+              {
+                "t": "p",
+                "x": "无水印下载包含在Standard套餐（每月$1.50/CNY 10，最多20首，每首两个版本）和Advanced档（$3.00/CNY 20，45首）中。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El artista indie Zanther\ndemanda a Udio por un estribillo",
-          "body": "Zanther afirma que un prompt con solo su nombre hizo que Udio recreara su estribillo, y pide hasta $150,000 por tema.",
-          "mini_headline": "Zanther demanda a Udio",
+          "headline": "Migu Music lanza MGC,\nuna app de IA que clona voces",
+          "body": "Migu Music, de China Mobile, lanzó MGC Music con creación de canciones, clonación de voz y descargas sin marca de agua.",
+          "mini_headline": "Migu lanza MGC Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+                "cap": "Foto: Franck V."
               },
               {
                 "t": "p",
-                "x": "El artista independiente Zachary T. Bishop, que actúa como Zanther, ha demandado al generador de música con IA (AI) Udio por infracción de derechos de autor ante el tribunal federal de distrito (US District Court) del Distrito Sur de Iowa, alegando que Udio copió cuatro de sus canciones para entrenar su modelo."
+                "x": "Migu Music, de China Mobile, lanzó una app de música con AI llamada MGC Music y, a diferencia de Suno, la nueva plataforma ofrece “descargas sin marca de agua”. Migu presentó oficialmente MGC en la 2026 China AI Conference de Chengdu, según Pandaily."
               },
               {
                 "t": "p",
-                "x": "Según la demanda, Bishop introdujo en agosto de 2025 el prompt \"Song in the style of Zanther\" (\"Canción al estilo de Zanther\"). Udio devolvió una pista titulada Electric Reverie que, según la demanda, \"se corresponde sustancialmente con la sección del estribillo de Tidal Wave\", pese a que el prompt \"solo identificaba el nombre profesional del demandante y no pedía ningún género, tempo ni instrumentación\"."
-              },
-              {
-                "t": "video",
-                "yt": "AB1CNtfTvec"
+                "x": "“A septiembre de 2026, Migu Music tiene más de 140 millones de usuarios de alto valor, más de 67 millones de usuarios activos mensuales en distintos escenarios y un catálogo de más de 40 millones de canciones con licencia”, indica el sitio web de la plataforma."
               },
               {
                 "t": "p",
-                "x": "La demanda también alega que Udio obtuvo música de entrenamiento de YouTube mediante \"stream ripping\". Bishop reclama daños legales de hasta USD $150,000 por cada una de las cuatro canciones y pide al tribunal que ordene a Udio destruir todas sus copias, incluidas las de sus conjuntos de datos y, \"en la medida necesaria\", los pesos del modelo derivados de ellas."
+                "x": "La que se describe como “plataforma one-stop de creación musical de estilo chino” ofrece masterización con AI, clonación de voz, conversión audio-to-MIDI, herramientas de videoclip y más, además de generar instrumentales, voces y letras. Un acuerdo de autorización exige a los usuarios confirmar que son “el titular legítimo de los derechos del contenido subido”."
+              },
+              {
+                "t": "p",
+                "x": "Las descargas sin marca de agua se incluyen en el plan Standard ($1.50/CNY 10 al mes, hasta 20 pistas con dos variaciones cada una) y en el nivel Advanced ($3.00/CNY 20, 45 pistas)."
               }
             ]
           }
@@ -753,125 +953,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "인디 가수 Zanther,\n후렴 두고 Udio 고소",
-          "body": "Zanther는 Udio가 후렴을 재현했다며 곡당 최대 $150,000를 청구한다.",
-          "mini_headline": "Zanther, Udio 고소",
+          "headline": "Migu, MGC 출시\n음성 복제 AI 앱",
+          "body": "Migu Music이 음성 복제 기능을 갖춘 MGC Music을 출시했다.",
+          "mini_headline": "Migu, MGC Music 출시",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+                "cap": "사진: Franck V."
               },
               {
                 "t": "p",
-                "x": "Zanther라는 이름으로 활동하는 독립 레코딩 아티스트 Zachary T. Bishop이 아이오와(Iowa) 남부지구 US 연방지방법원에 AI 음악 생성기 Udio를 저작권 침해로 고소했다. Udio가 자신의 노래 네 곡을 복제해 모델 학습에 썼다는 주장이다."
+                "x": "China Mobile의 Migu Music이 AI 음악 앱 MGC Music을 출시했다. Suno와 달리 새 플랫폼은 “워터마크 없는 다운로드”를 제공한다. Pandaily에 따르면 Migu는 청두(Chengdu)에서 열린 2026 China AI Conference에서 MGC를 공식 공개했다."
               },
               {
                 "t": "p",
-                "x": "소장에 따르면 Bishop은 2025년 8월 \"Song in the style of Zanther\"(Zanther 스타일의 노래)라는 프롬프트를 입력했다. Udio는 Electric Reverie라는 곡을 내놓았고, 소장은 이 곡이 \"Tidal Wave의 후렴 부분과 실질적으로 일치한다\"고 주장한다. 프롬프트가 \"원고의 활동명만 명시했을 뿐 장르, 템포, 악기 구성은 전혀 요청하지 않았는데도\" 그렇다는 것이다."
-              },
-              {
-                "t": "video",
-                "yt": "AB1CNtfTvec"
+                "x": "플랫폼 웹사이트에는 “2026년 9월 기준 Migu Music은 1억4000만 명이 넘는 고가치 이용자, 다양한 환경에서 활동하는 6700만 명 이상의 월간 활성 이용자, 4000만 곡이 넘는 라이선스 음원 라이브러리를 보유하고 있다”고 적혀 있다."
               },
               {
                 "t": "p",
-                "x": "소장은 또 Udio가 \"스트림 리핑(stream ripping)\"으로 YouTube에서 학습용 음악을 확보했다고 주장한다. Bishop은 네 곡 각각에 대해 최대 USD $150,000의 법정 손해배상을 청구하고, 데이터셋 속 복제본을 포함한 모든 복제본과 \"필요한 범위에서\" 이들 곡에서 파생된 모델 가중치까지 Udio가 파기하도록 명령해 달라고 법원에 요청했다."
+                "x": "스스로를 “원스톱(one-stop) 중국풍 음악 창작 플랫폼”이라 소개하는 이 서비스는 연주·보컬·가사 생성 외에도 AI 마스터링, 음성 복제, audio-to-MIDI 변환, 뮤직비디오 도구 등을 제공한다. 이용 승인 약관은 이용자가 “업로드한 콘텐츠의 정당한 권리 보유자”임을 확인하도록 요구한다."
+              },
+              {
+                "t": "p",
+                "x": "워터마크 없는 다운로드는 Standard 요금제(월 $1.50/CNY 10, 곡당 두 가지 변형으로 최대 20곡)와 Advanced 등급($3.00/CNY 20, 45곡)에서 이용할 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "インディのZanther\nサビ巡りUdioを提訴",
-          "body": "ZantherはUdioがサビを再現したとして、曲ごとに最大$150,000を求める。",
-          "mini_headline": "ZantherがUdioを提訴",
+          "headline": "Migu、MGCを発表\n声を複製するAIアプリ",
+          "body": "Migu Musicが声のクローン機能を備えたMGC Musicを開始した。",
+          "mini_headline": "Migu、MGC Musicを発表",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+                "cap": "写真：Franck V."
               },
               {
                 "t": "p",
-                "x": "Zantherの名で活動する独立系レコーディング・アーティストのZachary T. Bishopが、AI音楽生成サービスUdioを著作権侵害でUS連邦地裁アイオワ(Iowa)南部地区に提訴した。Udioが自身の楽曲四曲をコピーしてモデルの学習に使ったと主張している。"
+                "x": "China MobileのMigu Musicが、AI音楽アプリMGC Musicを開始した。Sunoと異なり、この新プラットフォームは「透かしなしのダウンロード」を提供する。Pandailyによると、Miguは成都（Chengdu）で開かれた2026 China AI ConferenceでMGCを正式に発表した。"
               },
               {
                 "t": "p",
-                "x": "訴状によると、Bishopは2025年8月に「Song in the style of Zanther」(Zanther風の曲)というプロンプトを入力した。UdioはElectric Reverieという曲を出力し、訴状はこれが「Tidal Waveのサビ部分と実質的に一致する」としている。プロンプトは「原告の活動名を示しただけで、ジャンルやテンポ、楽器編成は一切指定していなかった」にもかかわらずだ。"
-              },
-              {
-                "t": "video",
-                "yt": "AB1CNtfTvec"
+                "x": "プラットフォームのウェブサイトには「2026年9月時点で、Migu Musicは1億4000万人超の高価値ユーザー、さまざまな場面で利用する6700万人超の月間アクティブユーザー、4000万曲超のライセンス楽曲ライブラリを持つ」と記されている。"
               },
               {
                 "t": "p",
-                "x": "訴状はまた、Udioが「ストリームリッピング(stream ripping)」によってYouTubeから学習用の音楽を入手したと主張している。Bishopは四曲それぞれについて最大USD $150,000の法定損害賠償を求めるとともに、データセット内を含むすべての複製と、「必要な範囲で」それらから派生したモデルの重みを破棄するようUdioに命じることを裁判所に求めている。"
+                "x": "自ら「ワンストップ（one-stop）の中国風音楽制作プラットフォーム」と称するこのサービスは、インスト・ボーカル・歌詞の生成に加え、AIマスタリング、声のクローン、audio-to-MIDI変換、ミュージックビデオ用ツールなどを扱う。利用許諾契約では、ユーザーが「アップロードしたコンテンツの正当な権利者」であることの確認を求めている。"
+              },
+              {
+                "t": "p",
+                "x": "透かしなしのダウンロードは、Standardプラン（月$1.50/CNY 10、1曲につき2通りのバリエーションで最大20曲）とAdvancedプラン（$3.00/CNY 20、45曲）で利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "独立音乐人Zanther\n因副歌起诉Udio",
-          "body": "Zanther称仅含其名的提示词让Udio重现其副歌，每首索赔最高$150,000。",
-          "mini_headline": "Zanther起诉Udio",
+          "headline": "Migu推出MGC\n可克隆声音的AI应用",
+          "body": "Migu Music推出MGC Music，提供歌曲生成、声音克隆和无水印下载。",
+          "mini_headline": "Migu推出MGC Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+                "cap": "图片来源：Franck V."
               },
               {
                 "t": "p",
-                "x": "以Zanther之名演出的独立录音艺人Zachary T. Bishop已在美国（US）艾奥瓦州（Iowa）南区联邦地区法院起诉AI音乐生成器Udio侵犯版权，指控Udio复制了他的四首歌曲来训练其模型。"
+                "x": "China Mobile旗下的Migu Music推出了AI音乐应用MGC Music。与Suno不同，这一新平台提供“无水印下载”。据Pandaily报道，Migu在成都（Chengdu）举行的2026 China AI Conference上正式发布了MGC。"
               },
               {
                 "t": "p",
-                "x": "根据诉状，Bishop于2025年8月输入了提示词“Song in the style of Zanther”（Zanther风格的歌曲）。Udio生成了一首名为Electric Reverie的曲目，诉状称其“与Tidal Wave的副歌部分实质相符”——尽管该提示词“只指明了原告的艺名，并未要求任何流派、速度或配器”。"
-              },
-              {
-                "t": "video",
-                "yt": "AB1CNtfTvec"
+                "x": "该平台官网写道：“截至2026年9月，Migu Music拥有超过1亿4000万高价值用户、超过6700万在各类场景中活跃的月活跃用户，以及超过4000万首正版授权歌曲的曲库。”"
               },
               {
                 "t": "p",
-                "x": "诉状还指控Udio通过“stream ripping”（流媒体抓取）从YouTube获取训练用音乐。Bishop就四首歌曲每首寻求最高USD $150,000的法定赔偿，并请求法院责令Udio销毁这些歌曲的所有副本，包括其数据集中的副本，以及“在必要范围内”由其衍生的模型权重。"
+                "x": "这一自称“一站式（one-stop）中国风音乐创作平台”的服务，除器乐、人声和歌词生成外，还提供AI母带处理、声音克隆、audio-to-MIDI转换、音乐视频工具等功能。授权协议要求用户确认自己是“上传内容的合法权利人”。"
+              },
+              {
+                "t": "p",
+                "x": "无水印下载包含在Standard套餐（每月$1.50/CNY 10，最多20首，每首两个版本）和Advanced档（$3.00/CNY 20，45首）中。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El artista indie Zanther\ndemanda a Udio por un estribillo",
-          "body": "Zanther afirma que un prompt con solo su nombre hizo que Udio recreara su estribillo, y pide hasta $150,000 por tema.",
-          "mini_headline": "Zanther demanda a Udio",
+          "headline": "Migu Music lanza MGC,\nuna app de IA que clona voces",
+          "body": "Migu Music, de China Mobile, lanzó MGC Music con creación de canciones, clonación de voz y descargas sin marca de agua.",
+          "mini_headline": "Migu lanza MGC Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.musicbusinessworldwide.com/files/2026/01/shutterstock_2484114167-e1788242202322.jpg",
-                "cap": "Credit: Robert Way/Shutterstock"
+                "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Migu-Music-AI-1024x546.jpg",
+                "cap": "Foto: Franck V."
               },
               {
                 "t": "p",
-                "x": "El artista independiente Zachary T. Bishop, que actúa como Zanther, ha demandado al generador de música con IA (AI) Udio por infracción de derechos de autor ante el tribunal federal de distrito (US District Court) del Distrito Sur de Iowa, alegando que Udio copió cuatro de sus canciones para entrenar su modelo."
+                "x": "Migu Music, de China Mobile, lanzó una app de música con AI llamada MGC Music y, a diferencia de Suno, la nueva plataforma ofrece “descargas sin marca de agua”. Migu presentó oficialmente MGC en la 2026 China AI Conference de Chengdu, según Pandaily."
               },
               {
                 "t": "p",
-                "x": "Según la demanda, Bishop introdujo en agosto de 2025 el prompt \"Song in the style of Zanther\" (\"Canción al estilo de Zanther\"). Udio devolvió una pista titulada Electric Reverie que, según la demanda, \"se corresponde sustancialmente con la sección del estribillo de Tidal Wave\", pese a que el prompt \"solo identificaba el nombre profesional del demandante y no pedía ningún género, tempo ni instrumentación\"."
-              },
-              {
-                "t": "video",
-                "yt": "AB1CNtfTvec"
+                "x": "“A septiembre de 2026, Migu Music tiene más de 140 millones de usuarios de alto valor, más de 67 millones de usuarios activos mensuales en distintos escenarios y un catálogo de más de 40 millones de canciones con licencia”, indica el sitio web de la plataforma."
               },
               {
                 "t": "p",
-                "x": "La demanda también alega que Udio obtuvo música de entrenamiento de YouTube mediante \"stream ripping\". Bishop reclama daños legales de hasta USD $150,000 por cada una de las cuatro canciones y pide al tribunal que ordene a Udio destruir todas sus copias, incluidas las de sus conjuntos de datos y, \"en la medida necesaria\", los pesos del modelo derivados de ellas."
+                "x": "La que se describe como “plataforma one-stop de creación musical de estilo chino” ofrece masterización con AI, clonación de voz, conversión audio-to-MIDI, herramientas de videoclip y más, además de generar instrumentales, voces y letras. Un acuerdo de autorización exige a los usuarios confirmar que son “el titular legítimo de los derechos del contenido subido”."
+              },
+              {
+                "t": "p",
+                "x": "Las descargas sin marca de agua se incluyen en el plan Standard ($1.50/CNY 10 al mes, hasta 20 pistas con dos variaciones cada una) y en el nivel Advanced ($3.00/CNY 20, 45 pistas)."
               }
             ]
           }
@@ -879,15 +1079,15 @@
       }
     },
     {
-      "id": "ivors-2027-ai-eligibility",
+      "id": "google-recorder-gemini-music",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-generated 곡\nIvors 2027상 불가",
-      "body": "Ivors Academy가 2027년 시상에서 AI-generated 곡을 뺀다.",
-      "mini_headline": "Ivors, AI 음악 배제",
+      "headline": "Recorder 음악 생성\nGemini로 넘어간다",
+      "body": "Google이 Pixel Recorder의 노래 생성을 Gemini로 넘긴다.",
+      "mini_headline": "Recorder 음악, Gemini로",
       "tool": "Music",
-      "source": "Billboard",
-      "url": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-recorder-music-generation-3743580/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -895,179 +1095,227 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-            "cap": "2026 제71회 Ivor Novello Awards 백스테이지에 선 Rosalía. Jahnay Tennai/Dave Benett Agency"
+            "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+            "cap": "Mishaal Rahman / Android Authority"
           },
           {
             "t": "p",
-            "x": "The Ivors Academy는 AI 생성(AI-generated) 부분이 들어간 음악은 2027 Ivor Novello Awards에 출품할 수 없다고 확인했다(12월 7일). 시상식은 2027년 5월 20일 런던(London) Grosvenor House에서 열린다."
+            "x": "Google Recorder는 Pixel 10이 나올 때 노래 만들기 도구를 더했다. 이후 Pixel 9와 이제 11까지 쓸 수 있는 기기가 늘었는데, 그사이 Gemini도 Lyria 3.5에 힘입어 강력한 자체 음악 생성 도구를 갖췄다."
           },
           {
             "t": "p",
-            "x": "협회는 성명을 내고 \"인공지능이 생성한 소재가 포함된 음악 작품은 자격이 없다. 2026년 규정은 최소 90%의 인간 창작을 요구했다\"고 밝혔다."
+            "x": "4.2.20261122.1036639304 버전을 깔고 Recorder를 열면 음악 생성은 이제 Gemini에서 하라는 안내가 뜬다. Recorder 안에 있던 음악 만들기 옵션은 사라졌다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
           },
           {
             "t": "p",
-            "x": "The Ivors Academy 최고경영자 Lord Roberto Neri는 \"인간의 창의성을 옹호하는 일이 그 어느 때보다 중요한 지금, 5월 제72회 Ivor Novello Awards에서 최고의 송라이팅을 기리기를 고대한다\"고 말했다."
+            "x": "Google은 Gemini에서 프롬프트로 노래 만들기를 시작하도록 안내하고, 몇 소절을 흥얼거려 Gemini에 들려줘도 된다. Recorder의 기존 노래는 사라지지 않는다. 전용 AI 음악 폴더에서 이전 작품을 다시 들을 수 있다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
           },
           {
             "t": "p",
-            "x": "송라이팅 부문과 작곡 부문은 이제 따로 나뉘고 '영상 부문 최우수곡(best song for screen)'이 새로 생긴다. 자격 기간은 2026년 1월 1일부터 12월 31일까지이며 출품은 2027년 1월 22일 마감한다."
+            "x": "Google의 Recorder 지원 페이지는 여전히 Pixel 9 이상에서 이 기능이 작동한다고 안내한다. 모든 사용자에게서 당장 사라지지는 않을 수도 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Ivors bars AI-generated\nmusic from 2027 awards",
-          "body": "The Ivors Academy confirmed that music containing AI-generated portions will be ineligible for its 2027 awards.",
-          "mini_headline": "Ivors rules out AI music",
+          "headline": "Google Recorder hands music\ngeneration over to Gemini",
+          "body": "Google is retiring the Pixel Recorder app's song-making tool and pointing users to Gemini's music generation instead.",
+          "mini_headline": "Recorder music moves to Gemini",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-                "cap": "Rosalía backstage at The 71st Ivor Novello Awards 2026. Jahnay Tennai/Dave Benett Agency"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+                "cap": "Mishaal Rahman / Android Authority"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy has confirmed that music containing AI-generated portions will be considered ineligible for the 2027 Ivor Novello Awards (Dec. 7). The ceremony will be held on May 20, 2027, at Grosvenor House in London."
+                "x": "Google Recorder added a song-making tool with the release of the Pixel 10. While access has since expanded to the Pixel 9 and now 11, Gemini has also picked up robust music generation tools of its own, boosted by Lyria 3.5."
               },
               {
                 "t": "p",
-                "x": "In a statement, the association said that \"musical works containing material generated by artificial intelligence are ineligible. The 2026 rules required at least 90% human authorship.\""
+                "x": "Opening Recorder after installing version 4.2.20261122.1036639304, users are greeted by a message informing them it’s time to take their music generation over to Gemini, and the option for music creation within Recorder is gone."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Lord Roberto Neri, chief executive of The Ivors Academy, said: \"At a time when championing human creativity has never been more important, we look forward to celebrating the very best in songwriting at the 72nd Ivor Novello Awards in May.\""
+                "x": "Google helps users start making songs in Gemini with a prompt, or they can hum Gemini a few bars. Recorder won’t lose old songs: a dedicated AI music folder lets users re-listen to existing creations."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Songwriting and composition categories will now be separated, and a new category — best song for screen — will be introduced. The eligibility period runs from Jan. 1 to Dec. 31, 2026; entries close on Jan. 22, 2027."
+                "x": "Google’s Recorder support page still lists the feature as active on the Pixel 9 and newer, so this may not be leaving right away for everyone."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI-generated 곡\nIvors 2027상 불가",
-          "body": "Ivors Academy가 2027년 시상에서 AI-generated 곡을 뺀다.",
-          "mini_headline": "Ivors, AI 음악 배제",
+          "headline": "Recorder 음악 생성\nGemini로 넘어간다",
+          "body": "Google이 Pixel Recorder의 노래 생성을 Gemini로 넘긴다.",
+          "mini_headline": "Recorder 음악, Gemini로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-                "cap": "2026 제71회 Ivor Novello Awards 백스테이지에 선 Rosalía. Jahnay Tennai/Dave Benett Agency"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+                "cap": "Mishaal Rahman / Android Authority"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy는 AI 생성(AI-generated) 부분이 들어간 음악은 2027 Ivor Novello Awards에 출품할 수 없다고 확인했다(12월 7일). 시상식은 2027년 5월 20일 런던(London) Grosvenor House에서 열린다."
+                "x": "Google Recorder는 Pixel 10이 나올 때 노래 만들기 도구를 더했다. 이후 Pixel 9와 이제 11까지 쓸 수 있는 기기가 늘었는데, 그사이 Gemini도 Lyria 3.5에 힘입어 강력한 자체 음악 생성 도구를 갖췄다."
               },
               {
                 "t": "p",
-                "x": "협회는 성명을 내고 \"인공지능이 생성한 소재가 포함된 음악 작품은 자격이 없다. 2026년 규정은 최소 90%의 인간 창작을 요구했다\"고 밝혔다."
+                "x": "4.2.20261122.1036639304 버전을 깔고 Recorder를 열면 음악 생성은 이제 Gemini에서 하라는 안내가 뜬다. Recorder 안에 있던 음악 만들기 옵션은 사라졌다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy 최고경영자 Lord Roberto Neri는 \"인간의 창의성을 옹호하는 일이 그 어느 때보다 중요한 지금, 5월 제72회 Ivor Novello Awards에서 최고의 송라이팅을 기리기를 고대한다\"고 말했다."
+                "x": "Google은 Gemini에서 프롬프트로 노래 만들기를 시작하도록 안내하고, 몇 소절을 흥얼거려 Gemini에 들려줘도 된다. Recorder의 기존 노래는 사라지지 않는다. 전용 AI 음악 폴더에서 이전 작품을 다시 들을 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "송라이팅 부문과 작곡 부문은 이제 따로 나뉘고 '영상 부문 최우수곡(best song for screen)'이 새로 생긴다. 자격 기간은 2026년 1월 1일부터 12월 31일까지이며 출품은 2027년 1월 22일 마감한다."
+                "x": "Google의 Recorder 지원 페이지는 여전히 Pixel 9 이상에서 이 기능이 작동한다고 안내한다. 모든 사용자에게서 당장 사라지지는 않을 수도 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Ivors、2027年賞で\nAI-generated排除",
-          "body": "Ivors AcademyはAI-generated部分を含む曲を2027年賞から外す。",
-          "mini_headline": "Ivors、AI音楽を除外",
+          "headline": "Recorderの音楽生成、\nGeminiへ移管",
+          "body": "GoogleはPixel Recorderの曲作り機能を終え、Geminiへ誘導する。",
+          "mini_headline": "Recorderの音楽、Geminiへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-                "cap": "2026年の第71回Ivor Novello Awardsの舞台裏でのRosalía。Jahnay Tennai/Dave Benett Agency"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+                "cap": "Mishaal Rahman / Android Authority"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academyは、AI生成(AI-generated)部分を含む音楽は2027年のIvor Novello Awardsの対象外になると確認した(12月7日)。授賞式は2027年5月20日、ロンドン(London)のGrosvenor Houseで開かれる。"
+                "x": "Google RecorderはPixel 10の発売とともに曲作りツールを追加した。その後Pixel 9、そして今では11にも提供範囲が広がったが、GeminiもLyria 3.5の後押しを受けて独自の強力な音楽生成ツールを備えるようになった。"
               },
               {
                 "t": "p",
-                "x": "同協会は声明で「人工知能が生成した素材を含む音楽作品は対象外となる。2026年の規定では少なくとも90%の人間による創作が求められていた」と述べた。"
+                "x": "バージョン4.2.20261122.1036639304をインストールしてRecorderを開くと、音楽生成をGeminiに移す時が来たと知らせるメッセージが表示され、Recorder内の音楽作成オプションはなくなっている。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academyの最高経営責任者Lord Roberto Neriは「人間の創造性を支えることがかつてなく重要ないま、5月の第72回Ivor Novello Awardsで最高のソングライティングを称えることを楽しみにしている」と語った。"
+                "x": "GoogleはGeminiでプロンプトから曲作りを始められるよう手助けし、Geminiに数小節を口ずさんで聞かせることもできる。Recorderの過去の曲は失われない。専用のAI音楽フォルダで既存の作品を聴き直せる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "ソングライティング部門と作曲部門は分離され、新部門「best song for screen」(映像作品向け最優秀楽曲)が設けられる。対象期間は2026年1月1日から12月31日までで、エントリーは2027年1月22日に締め切られる。"
+                "x": "GoogleのRecorderサポートページでは今もPixel 9以降でこの機能が有効とされており、すべてのユーザーからすぐに消えるわけではないかもしれない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Ivors 2027年奖项\n拒收AI-generated",
-          "body": "Ivors Academy确认，含AI-generated部分的音乐将无缘2027年奖项。",
-          "mini_headline": "Ivors拒绝AI音乐",
+          "headline": "Recorder音乐生成\n交给Gemini",
+          "body": "Google将停用Pixel Recorder的写歌工具，转而引导用户使用Gemini。",
+          "mini_headline": "Recorder音乐转至Gemini",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-                "cap": "Rosalía在2026年第71届Ivor Novello Awards后台。Jahnay Tennai/Dave Benett Agency"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+                "cap": "Mishaal Rahman / Android Authority"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy确认，含有AI生成（AI-generated）部分的音乐将不具备2027年Ivor Novello Awards的参评资格（12月7日）。颁奖典礼将于2027年5月20日在伦敦（London）Grosvenor House举行。"
+                "x": "Google Recorder 随 Pixel 10 发布加入了歌曲创作工具。此后该功能已扩展到 Pixel 9，如今又扩展到 11，而 Gemini 也凭借 Lyria 3.5 拥有了自己强大的音乐生成工具。"
               },
               {
                 "t": "p",
-                "x": "该协会在声明中表示：“含有人工智能生成内容的音乐作品不具备参评资格。2026年的规则要求至少90%由人类创作。”"
+                "x": "安装 4.2.20261122.1036639304 版本后打开 Recorder，用户会看到一条提示，告知是时候把音乐生成转到 Gemini 上了，Recorder 内的音乐创作选项也已消失。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy首席执行官Lord Roberto Neri表示：“在倡导人类创造力从未如此重要的时刻，我们期待在5月的第72届Ivor Novello Awards上表彰最优秀的词曲创作。”"
+                "x": "Google 会帮助用户通过提示词在 Gemini 中开始创作歌曲，用户也可以向 Gemini 哼几小节。Recorder 不会丢失旧歌曲：专门的 AI 音乐文件夹可让用户重听已有作品。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "词曲创作类与作曲类奖项将分开设立，并新增“best song for screen”（最佳影视歌曲）奖项。参评作品期为2026年1月1日至12月31日；报名于2027年1月22日截止。"
+                "x": "Google 的 Recorder 支持页面仍将该功能列为在 Pixel 9 及更新机型上可用，因此它未必会立即对所有人下线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los Ivors excluyen la música\nAI-generated de sus premios 2027",
-          "body": "La Ivors Academy confirmó que la música con partes generadas por IA (AI-generated) no optará a sus premios de 2027.",
-          "mini_headline": "Los Ivors excluyen la música de IA (AI)",
+          "headline": "Google Recorder cede a Gemini\nla generación de música",
+          "body": "Google retira la herramienta para crear canciones de la app Pixel Recorder y remite a los usuarios a Gemini.",
+          "mini_headline": "La música de Recorder pasa a Gemini",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-                "cap": "Rosalía entre bastidores en The 71st Ivor Novello Awards 2026. Jahnay Tennai/Dave Benett Agency"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+                "cap": "Mishaal Rahman / Android Authority"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy ha confirmado que la música que contenga partes generadas por IA (AI-generated) no podrá optar a los Ivor Novello Awards de 2027 (7 de diciembre). La ceremonia se celebrará el 20 de mayo de 2027 en Grosvenor House, en Londres (London)."
+                "x": "Google Recorder incorporó una herramienta para crear canciones con el lanzamiento del Pixel 10. Aunque desde entonces el acceso se amplió al Pixel 9 y ahora al 11, Gemini también ha sumado sus propias y potentes herramientas de generación musical, impulsadas por Lyria 3.5."
               },
               {
                 "t": "p",
-                "x": "En un comunicado, la asociación señaló que \"las obras musicales que contengan material generado por inteligencia artificial no son elegibles. Las normas de 2026 exigían al menos un 90% de autoría humana\"."
+                "x": "Al abrir Recorder tras instalar la versión 4.2.20261122.1036639304, los usuarios ven un mensaje que les informa de que es hora de llevar su generación musical a Gemini, y la opción de crear música dentro de Recorder ha desaparecido."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Lord Roberto Neri, director ejecutivo de The Ivors Academy, dijo: \"En un momento en que defender la creatividad humana nunca ha sido tan importante, esperamos celebrar lo mejor de la composición de canciones en la 72.ª edición de los Ivor Novello Awards en mayo\"."
+                "x": "Google ayuda a empezar a crear canciones en Gemini con un prompt, o se le pueden tararear a Gemini unos compases. Recorder no perderá las canciones anteriores: una carpeta dedicada de música con AI permite volver a escuchar las creaciones existentes."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Las categorías de composición de canciones y de composición musical se separarán, y se introducirá una nueva categoría: mejor canción para pantalla (best song for screen). El periodo de elegibilidad va del 1 de enero al 31 de diciembre de 2026; las inscripciones cierran el 22 de enero de 2027."
+                "x": "La página de soporte de Recorder de Google aún indica que la función está activa en el Pixel 9 y modelos posteriores, así que quizá no desaparezca de inmediato para todos."
               }
             ]
           }
@@ -1075,125 +1323,157 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI-generated 곡\nIvors 2027상 불가",
-          "body": "Ivors Academy는 AI-generated 곡을 2027년 상에서 제외한다.",
-          "mini_headline": "Ivors, AI 음악 배제",
+          "headline": "Recorder 음악 생성\nGemini로 넘어간다",
+          "body": "Google이 Pixel Recorder의 노래 생성을 Gemini로 넘긴다.",
+          "mini_headline": "Recorder 음악, Gemini로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-                "cap": "2026 제71회 Ivor Novello Awards 백스테이지의 Rosalía. Jahnay Tennai/Dave Benett Agency"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+                "cap": "Mishaal Rahman / Android Authority"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy는 AI 생성(AI-generated) 부분이 포함된 음악은 2027 Ivor Novello Awards 출품 자격이 없다고 확인했다(12월 7일). 시상식은 2027년 5월 20일 런던(London) Grosvenor House에서 열린다."
+                "x": "Google Recorder는 Pixel 10 출시와 함께 노래 만들기 도구를 추가했다. 이후 Pixel 9와 이제 11까지 이용 범위가 넓어졌지만, 그사이 Gemini도 Lyria 3.5에 힘입어 강력한 자체 음악 생성 도구를 갖췄다."
               },
               {
                 "t": "p",
-                "x": "협회는 성명에서 \"인공지능이 생성한 소재가 포함된 음악 작품은 자격이 없다. 2026년 규정은 최소 90%의 인간 창작을 요구했다\"고 밝혔다."
+                "x": "4.2.20261122.1036639304 버전을 설치한 뒤 Recorder를 열면 이제 음악 생성은 Gemini에서 하라는 안내 메시지가 뜨고, Recorder 안의 음악 만들기 옵션은 사라졌다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy의 최고경영자 Lord Roberto Neri는 \"인간의 창의성을 옹호하는 일이 그 어느 때보다 중요한 지금, 5월 제72회 Ivor Novello Awards에서 최고의 송라이팅을 기리기를 고대한다\"고 말했다."
+                "x": "Google은 Gemini에서 프롬프트로 노래 만들기를 시작하도록 돕고, 사용자는 Gemini에 몇 소절을 흥얼거려 들려줄 수도 있다. Recorder의 기존 노래는 사라지지 않는다. 전용 AI 음악 폴더에서 이전 작품을 다시 들을 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "송라이팅 부문과 작곡 부문이 이제 분리되고, 새 부문인 '영상 부문 최우수곡(best song for screen)'이 신설된다. 자격 기간은 2026년 1월 1일부터 12월 31일까지이며, 출품은 2027년 1월 22일에 마감한다."
+                "x": "Google의 Recorder 지원 페이지는 여전히 Pixel 9 이상에서 이 기능이 작동한다고 안내하고 있어, 모든 사용자에게서 곧바로 사라지지는 않을 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Ivors、2027年賞で\nAI-generated排除",
-          "body": "Ivors AcademyはAI-generated部分を含む曲を2027年賞から外す。",
-          "mini_headline": "Ivors、AI音楽を除外",
+          "headline": "Recorderの音楽生成、\nGeminiへ移管",
+          "body": "GoogleはPixel Recorderの曲作り機能を終え、Geminiへ誘導する。",
+          "mini_headline": "Recorderの音楽、Geminiへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-                "cap": "2026年の第71回Ivor Novello Awardsの舞台裏でのRosalía。Jahnay Tennai/Dave Benett Agency"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+                "cap": "Mishaal Rahman / Android Authority"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academyは、AI生成(AI-generated)部分を含む音楽は2027年のIvor Novello Awardsの対象外になると確認した(12月7日)。授賞式は2027年5月20日、ロンドン(London)のGrosvenor Houseで開かれる。"
+                "x": "Google RecorderはPixel 10の発売とともに曲作りツールを追加した。その後Pixel 9、そして今では11にも提供範囲が広がったが、GeminiもLyria 3.5の後押しを受けて独自の強力な音楽生成ツールを備えるようになった。"
               },
               {
                 "t": "p",
-                "x": "同協会は声明で「人工知能が生成した素材を含む音楽作品は対象外となる。2026年の規定では少なくとも90%の人間による創作が求められていた」と述べた。"
+                "x": "バージョン4.2.20261122.1036639304をインストールしてRecorderを開くと、音楽生成をGeminiに移す時が来たと知らせるメッセージが表示され、Recorder内の音楽作成オプションはなくなっている。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academyの最高経営責任者Lord Roberto Neriは「人間の創造性を支えることがかつてなく重要ないま、5月の第72回Ivor Novello Awardsで最高のソングライティングを称えることを楽しみにしている」と語った。"
+                "x": "GoogleはGeminiでプロンプトから曲作りを始められるよう手助けし、Geminiに数小節を口ずさんで聞かせることもできる。Recorderの過去の曲は失われない。専用のAI音楽フォルダで既存の作品を聴き直せる。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "ソングライティング部門と作曲部門は分離され、新部門「best song for screen」(映像作品向け最優秀楽曲)が設けられる。対象期間は2026年1月1日から12月31日までで、エントリーは2027年1月22日に締め切られる。"
+                "x": "GoogleのRecorderサポートページでは今もPixel 9以降でこの機能が有効とされており、すべてのユーザーからすぐに消えるわけではないかもしれない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Ivors 2027年奖项\n拒收AI-generated",
-          "body": "Ivors Academy确认，含AI-generated部分的音乐将无缘2027年奖项。",
-          "mini_headline": "Ivors拒绝AI音乐",
+          "headline": "Recorder音乐生成\n交给Gemini",
+          "body": "Google将停用Pixel Recorder的写歌工具，转而引导用户使用Gemini。",
+          "mini_headline": "Recorder音乐转至Gemini",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-                "cap": "Rosalía在2026年第71届Ivor Novello Awards后台。Jahnay Tennai/Dave Benett Agency"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+                "cap": "Mishaal Rahman / Android Authority"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy确认，含有AI生成（AI-generated）部分的音乐将不具备2027年Ivor Novello Awards的参评资格（12月7日）。颁奖典礼将于2027年5月20日在伦敦（London）Grosvenor House举行。"
+                "x": "Google Recorder 随 Pixel 10 发布加入了歌曲创作工具。此后该功能已扩展到 Pixel 9，如今又扩展到 11，而 Gemini 也凭借 Lyria 3.5 拥有了自己强大的音乐生成工具。"
               },
               {
                 "t": "p",
-                "x": "该协会在声明中表示：“含有人工智能生成内容的音乐作品不具备参评资格。2026年的规则要求至少90%由人类创作。”"
+                "x": "安装 4.2.20261122.1036639304 版本后打开 Recorder，用户会看到一条提示，告知是时候把音乐生成转到 Gemini 上了，Recorder 内的音乐创作选项也已消失。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy首席执行官Lord Roberto Neri表示：“在倡导人类创造力从未如此重要的时刻，我们期待在5月的第72届Ivor Novello Awards上表彰最优秀的词曲创作。”"
+                "x": "Google 会帮助用户通过提示词在 Gemini 中开始创作歌曲，用户也可以向 Gemini 哼几小节。Recorder 不会丢失旧歌曲：专门的 AI 音乐文件夹可让用户重听已有作品。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "词曲创作类与作曲类奖项将分开设立，并新增“best song for screen”（最佳影视歌曲）奖项。参评作品期为2026年1月1日至12月31日；报名于2027年1月22日截止。"
+                "x": "Google 的 Recorder 支持页面仍将该功能列为在 Pixel 9 及更新机型上可用，因此它未必会立即对所有人下线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Los Ivors excluyen la música\nAI-generated de sus premios 2027",
-          "body": "La Ivors Academy confirmó que la música con partes generadas por IA (AI-generated) no optará a sus premios de 2027.",
-          "mini_headline": "Los Ivors excluyen la música de IA (AI)",
+          "headline": "Google Recorder cede a Gemini\nla generación de música",
+          "body": "Google retira la herramienta para crear canciones de la app Pixel Recorder y remite a los usuarios a Gemini.",
+          "mini_headline": "La música de Recorder pasa a Gemini",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.billboard.com/wp-content/uploads/2026/12/Rosalia-Jahnay-Tennai-Ivors-billboard-1800.jpg?w=1024",
-                "cap": "Rosalía entre bastidores en The 71st Ivor Novello Awards 2026. Jahnay Tennai/Dave Benett Agency"
+                "src": "https://www.androidauthority.com/wp-content/uploads/2024/11/Android_Bot_looking_at_Pixel_Recorder_app.jpg",
+                "cap": "Mishaal Rahman / Android Authority"
               },
               {
                 "t": "p",
-                "x": "The Ivors Academy ha confirmado que la música que contenga partes generadas por IA (AI-generated) no podrá optar a los Ivor Novello Awards de 2027 (7 de diciembre). La ceremonia se celebrará el 20 de mayo de 2027 en Grosvenor House, en Londres (London)."
+                "x": "Google Recorder incorporó una herramienta para crear canciones con el lanzamiento del Pixel 10. Aunque desde entonces el acceso se amplió al Pixel 9 y ahora al 11, Gemini también ha sumado sus propias y potentes herramientas de generación musical, impulsadas por Lyria 3.5."
               },
               {
                 "t": "p",
-                "x": "En un comunicado, la asociación señaló que \"las obras musicales que contengan material generado por inteligencia artificial no son elegibles. Las normas de 2026 exigían al menos un 90% de autoría humana\"."
+                "x": "Al abrir Recorder tras instalar la versión 4.2.20261122.1036639304, los usuarios ven un mensaje que les informa de que es hora de llevar su generación musical a Gemini, y la opción de crear música dentro de Recorder ha desaparecido."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-1-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Lord Roberto Neri, director ejecutivo de The Ivors Academy, dijo: \"En un momento en que defender la creatividad humana nunca ha sido tan importante, esperamos celebrar lo mejor de la composición de canciones en la 72.ª edición de los Ivor Novello Awards en mayo\"."
+                "x": "Google ayuda a empezar a crear canciones en Gemini con un prompt, o se le pueden tararear a Gemini unos compases. Recorder no perderá las canciones anteriores: una carpeta dedicada de música con AI permite volver a escuchar las creaciones existentes."
+              },
+              {
+                "t": "img",
+                "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-recorder-music-gemini-2-watermarked-scaled.jpg"
               },
               {
                 "t": "p",
-                "x": "Las categorías de composición de canciones y de composición musical se separarán, y se introducirá una nueva categoría: mejor canción para pantalla (best song for screen). El periodo de elegibilidad va del 1 de enero al 31 de diciembre de 2026; las inscripciones cierran el 22 de enero de 2027."
+                "x": "La página de soporte de Recorder de Google aún indica que la función está activa en el Pixel 9 y modelos posteriores, así que quizá no desaparezca de inmediato para todos."
               }
             ]
           }
@@ -1201,189 +1481,171 @@
       }
     },
     {
-      "id": "pitchnet-polyphonic-editor",
+      "id": "timbretrace-singer-misuse",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "PitchNet 1.0,\n화음 속 음까지 편집",
-      "body": "Session Loops의 무료 AGPL PitchNet은 화음 속 음까지 고친다.",
-      "mini_headline": "무료 PitchNet 피치 편집기",
+      "headline": "TimbreTrace로\nAI가 흉내 낸 가수 추적",
+      "body": "화자 검증 모델은 합성 보컬에 약해, 연구진이 이를 개량해 실제 가수를 추적했다.",
+      "mini_headline": "AI 가수 모방 추적",
       "tool": "Music",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
+      "source": "arXiv (cs.SD)",
+      "url": "https://arxiv.org/abs/2612.10455",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "video",
-            "yt": "S7qeXU8Ui-g"
+            "t": "p",
+            "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AI는 누구의 목소리로 노래하는가? AI 음악의 가수 음색 오용 탐지) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
           },
           {
             "t": "p",
-            "x": "Session Loops가 보컬과 폴리포닉 오디오용 무료 오픈소스 피치 편집기 PitchNet 1.0을 내놨다. 피아노 코드, 기타 스트럼 같은 폴리포닉 파트 녹음 안에서 개별 음을 찾아 편집하는 기능이 가장 눈에 띈다."
+            "x": "AI 생성(AI-generated) 음악은 실제 가수의 보컬 정체성을 흉내 낼 수 있기에 DeepFake 탐지 너머의 질문이 생긴다. AI는 누구의 목소리로 노래하는가? 연구진은 이 문제를 실제-합성 가수 검증으로 다루면서 정체성 격차가 상당하다는 사실을 확인했다. 실제 노래에서는 잘 맞던 사전학습 화자 검증 모델이 합성 보컬 앞에서는 크게 실패할 수 있다. 이 격차를 살피려고 만든 TIMBRETRACE는 실제와 합성 데이터를 섞은 지도 학습으로 사전학습 화자 검증 모델을 적응시킨다."
+          },
+          {
+            "t": "img",
+            "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+            "cap": "그림 1: TimbreTrace 개요."
           },
           {
             "t": "p",
-            "x": "PitchNet은 감지한 음을 피아노 롤에 띄우고 사용자는 여기서 음마다 피치, 타이밍, 레벨을 바꾸거나 음을 뮤트할 수 있다. 하모닉 분석과 음 감지 모델로 음정이 있는 요소를 분리하며, 녹음에서 손대지 않은 부분은 그대로 두도록 설계됐다. Chord Track은 감지된 화성을 보여 주고 한 구간의 보이싱을 바꿀 때도 쓴다."
-          },
-          {
-            "t": "p",
-            "x": "보컬 편집에는 신경망 기반 피치 감지·재합성과 고전적인 CPU-based(CPU 기반) PSOLA 엔진을 함께 쓴다. 음마다 피치 드리프트, 비브라토, 포먼트 시프트, 레벨을 조절할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "PitchNet 1.0은 Windows, macOS, Linux용으로 무료로 받을 수 있고, 라이선스는 GNU Affero General Public License(AGPLv3)다."
+            "x": "분석해 보니 변환된 보컬이 의도한 목표 가수로 인식될 때도 사전학습 모델에는 원래 가수의 특성이 남아 있을 수 있다. 후속 학습은 표현을 목표 가수 쪽으로 옮겨 실제-합성 검증을 끌어올린다. 연구진은 이 개선이 Zero-day AI Songs로 어떻게 이어지는지도 평가했다. 결과를 보면 실제-합성 가수 정체성 격차는 가수 검증이 풀어야 할 과제이고, 실제-합성 지도 학습으로 이를 크게 줄일 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "PitchNet 1.0 edits notes\ninside polyphonic audio",
-          "body": "Session Loops' free AGPL editor PitchNet edits notes in polyphonic audio and retunes vocals with neural resynthesis.",
-          "mini_headline": "Free PitchNet pitch editor",
+          "headline": "TimbreTrace traces which\nsinger an AI vocal imitates",
+          "body": "Researchers show speaker-verification models fail on synthetic vocals and adapt them to trace the real singer imitated.",
+          "mini_headline": "Tracing AI singer imitation",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "S7qeXU8Ui-g"
+                "t": "p",
+                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
               },
               {
                 "t": "p",
-                "x": "Session Loops has released PitchNet 1.0, a free, open-source pitch editor for vocals and polyphonic audio. A standout feature is the ability to identify and edit individual notes within recordings of piano chords, guitar strums and other polyphonic parts."
+                "x": "AI-generated music can imitate the vocal identity of real singers, raising a question beyond DeepFake detection: who is AI singing as? We study this problem as real-synthetic singer verification and identify a substantial identity gap: pretrained speaker-verification models that perform well on real singing can fail severely on synthetic vocals. To study this gap, we develop TIMBRETRACE, which adapts pretrained speaker-verification models using mixed real-synthetic supervision."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+                "cap": "Figure 1: Overview of TimbreTrace."
               },
               {
                 "t": "p",
-                "x": "PitchNet displays detected notes in a piano roll, where users can change the pitch, timing or level of individual notes, or mute them. The software uses harmonic analysis and note-detection models to separate pitched elements; unedited parts of the recording are intended to remain unchanged. A Chord Track displays detected harmony and can be used to re-voice a passage."
-              },
-              {
-                "t": "p",
-                "x": "For vocal editing, PitchNet combines neural pitch detection and resynthesis with a classic, CPU-based PSOLA engine. Per-note controls include pitch drift, vibrato, formant shift and level."
-              },
-              {
-                "t": "p",
-                "x": "PitchNet 1.0 is available as a free download for Windows, macOS and Linux, and is released under the GNU Affero General Public License (AGPLv3)."
+                "x": "Our analysis shows that pretrained models can retain source-singer characteristics even when converted vocals are perceived as the intended target singer, while post-training shifts representations toward the target singer and improves real-synthetic verification. We evaluate how these gains transfer to Zero-day AI Songs. These results highlight the real-synthetic singer identity gap as a challenge for singer verification and show that real-synthetic supervision can markedly reduce it."
               }
             ]
           }
         },
         "ko": {
-          "headline": "PitchNet 1.0,\n화음 속 음까지 편집",
-          "body": "Session Loops의 무료 AGPL PitchNet은 화음 속 음까지 고친다.",
-          "mini_headline": "무료 PitchNet 피치 편집기",
+          "headline": "TimbreTrace로\nAI가 흉내 낸 가수 추적",
+          "body": "화자 검증 모델은 합성 보컬에 약해, 연구진이 이를 개량해 실제 가수를 추적했다.",
+          "mini_headline": "AI 가수 모방 추적",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "S7qeXU8Ui-g"
+                "t": "p",
+                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AI는 누구의 목소리로 노래하는가? AI 음악의 가수 음색 오용 탐지) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
               },
               {
                 "t": "p",
-                "x": "Session Loops가 보컬과 폴리포닉 오디오용 무료 오픈소스 피치 편집기 PitchNet 1.0을 내놨다. 피아노 코드, 기타 스트럼 같은 폴리포닉 파트 녹음 안에서 개별 음을 찾아 편집하는 기능이 가장 눈에 띈다."
+                "x": "AI 생성(AI-generated) 음악은 실제 가수의 보컬 정체성을 흉내 낼 수 있기에 DeepFake 탐지 너머의 질문이 생긴다. AI는 누구의 목소리로 노래하는가? 연구진은 이 문제를 실제-합성 가수 검증으로 다루면서 정체성 격차가 상당하다는 사실을 확인했다. 실제 노래에서는 잘 맞던 사전학습 화자 검증 모델이 합성 보컬 앞에서는 크게 실패할 수 있다. 이 격차를 살피려고 만든 TIMBRETRACE는 실제와 합성 데이터를 섞은 지도 학습으로 사전학습 화자 검증 모델을 적응시킨다."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+                "cap": "그림 1: TimbreTrace 개요."
               },
               {
                 "t": "p",
-                "x": "PitchNet은 감지한 음을 피아노 롤에 띄우고 사용자는 여기서 음마다 피치, 타이밍, 레벨을 바꾸거나 음을 뮤트할 수 있다. 하모닉 분석과 음 감지 모델로 음정이 있는 요소를 분리하며, 녹음에서 손대지 않은 부분은 그대로 두도록 설계됐다. Chord Track은 감지된 화성을 보여 주고 한 구간의 보이싱을 바꿀 때도 쓴다."
-              },
-              {
-                "t": "p",
-                "x": "보컬 편집에는 신경망 기반 피치 감지·재합성과 고전적인 CPU-based(CPU 기반) PSOLA 엔진을 함께 쓴다. 음마다 피치 드리프트, 비브라토, 포먼트 시프트, 레벨을 조절할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "PitchNet 1.0은 Windows, macOS, Linux용으로 무료로 받을 수 있고, 라이선스는 GNU Affero General Public License(AGPLv3)다."
+                "x": "분석해 보니 변환된 보컬이 의도한 목표 가수로 인식될 때도 사전학습 모델에는 원래 가수의 특성이 남아 있을 수 있다. 후속 학습은 표현을 목표 가수 쪽으로 옮겨 실제-합성 검증을 끌어올린다. 연구진은 이 개선이 Zero-day AI Songs로 어떻게 이어지는지도 평가했다. 결과를 보면 실제-합성 가수 정체성 격차는 가수 검증이 풀어야 할 과제이고, 실제-합성 지도 학습으로 이를 크게 줄일 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "PitchNet 1.0、\n和音内の音を個別編集",
-          "body": "Session Loopsの無料AGPLツールPitchNetは和音内の音を編集する。",
-          "mini_headline": "無料のPitchNetピッチ編集",
+          "headline": "TimbreTrace、\nAIが真似る歌手を追跡",
+          "body": "話者照合モデルは合成ボーカルで失敗するため、研究者が適応させ模倣元の歌手を突き止めた。",
+          "mini_headline": "AI歌手の模倣元を追跡",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "S7qeXU8Ui-g"
+                "t": "p",
+                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AIは誰として歌うのか? AI音楽における歌手の声色の悪用検出)— Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)。"
               },
               {
                 "t": "p",
-                "x": "Session Loopsは、ボーカルとポリフォニック音源向けの無料オープンソースのピッチエディタPitchNet 1.0をリリースした。最大の特徴は、ピアノのコードやギターのストロークなど、ポリフォニックなパートの録音から個々の音を識別し編集できる点だ。"
+                "x": "AI生成(AI-generated)の音楽は実在の歌手の声のアイデンティティを模倣でき、DeepFake検出を超える問いを投げかける。AIは誰として歌っているのか。本研究はこの問題を実在・合成間の歌手照合として扱い、大きなアイデンティティの隔たりを明らかにした。実在の歌唱では高い性能を示す事前学習済み話者照合モデルが、合成ボーカルでは大きく失敗しうる。この隔たりを調べるため、実在と合成を混ぜた教師データで事前学習済み話者照合モデルを適応させるTIMBRETRACEを開発した。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+                "cap": "図 1: TimbreTraceの概要。"
               },
               {
                 "t": "p",
-                "x": "PitchNetは検出した音をピアノロールに表示し、ユーザーは個々の音のピッチ、タイミング、レベルを変えたり、ミュートしたりできる。ソフトウェアはハーモニック解析と音検出モデルで音程のある要素を分離し、録音のうち編集していない部分は変化しないよう設計されている。Chord Trackは検出されたハーモニーを表示し、パッセージのボイシングを変えるのにも使える。"
-              },
-              {
-                "t": "p",
-                "x": "ボーカル編集では、PitchNetはニューラルネットによるピッチ検出・再合成と、古典的なCPU-based(CPUベース)のPSOLAエンジンを組み合わせる。音ごとにピッチドリフト、ビブラート、フォルマントシフト、レベルを調整できる。"
-              },
-              {
-                "t": "p",
-                "x": "PitchNet 1.0はWindows、macOS、Linux向けに無料でダウンロードでき、GNU Affero General Public License(AGPLv3)の下で公開されている。"
+                "x": "分析によると、変換されたボーカルが意図した目標歌手として知覚される場合でも、事前学習済みモデルは元の歌手の特徴を保持しうる一方、事後学習は表現を目標歌手の側へ移し、実在・合成間の照合を改善する。こうした改善がZero-day AI Songsにどう波及するかも評価した。これらの結果は、実在・合成間の歌手アイデンティティの隔たりが歌手照合の課題であることを示すとともに、実在・合成の混合教師データによってそれを大幅に縮小できることを示している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "PitchNet 1.0\n编辑复音音频中的音符",
-          "body": "Session Loops的免费AGPL编辑器PitchNet可编辑复音中的音符。",
-          "mini_headline": "免费音高编辑器PitchNet",
+          "headline": "TimbreTrace\n追踪AI模仿的歌手",
+          "body": "研究者发现说话人验证模型在合成人声上失效，并加以改造以追踪被模仿的真实歌手。",
+          "mini_headline": "追踪AI歌手模仿对象",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "S7qeXU8Ui-g"
+                "t": "p",
+                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music（AI 在以谁的身份歌唱？AI 音乐中的歌手音色滥用检测）— Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)。"
               },
               {
                 "t": "p",
-                "x": "Session Loops发布了PitchNet 1.0，这是一款面向人声和复音音频的免费开源音高编辑器。其突出功能是能在钢琴和弦、吉他扫弦等复音声部的录音中识别并编辑单个音符。"
+                "x": "AI 生成（AI-generated）的音乐能够模仿真实歌手的声音身份，由此引出一个超越 DeepFake 检测的问题：AI 在以谁的身份歌唱？我们将这一问题视为真实—合成歌手验证，并发现了显著的身份差距：在真实歌唱上表现良好的预训练说话人验证模型，在合成人声上可能严重失效。为研究这一差距，我们开发了 TIMBRETRACE，利用真实与合成混合监督来适配预训练说话人验证模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+                "cap": "图 1：TimbreTrace 概览。"
               },
               {
                 "t": "p",
-                "x": "PitchNet在钢琴卷帘中显示检测到的音符，用户可以更改单个音符的音高、时值或电平，或将其静音。该软件利用谐波分析和音符检测模型分离有音高的元素；录音中未编辑的部分旨在保持不变。Chord Track会显示检测到的和声，可用于为某个段落重新配置声部。"
-              },
-              {
-                "t": "p",
-                "x": "在人声编辑方面，PitchNet将神经网络音高检测与重合成同经典的CPU-based（基于CPU）PSOLA引擎相结合。每个音符可调节音高漂移、颤音、共振峰偏移和电平。"
-              },
-              {
-                "t": "p",
-                "x": "PitchNet 1.0可在Windows、macOS和Linux上免费下载，并以GNU Affero General Public License（AGPLv3）发布。"
+                "x": "分析表明，即使转换后的人声被感知为预期的目标歌手，预训练模型仍可能保留源歌手的特征，而后训练会使表征向目标歌手偏移，并提升真实—合成验证效果。我们评估了这些提升在 Zero-day AI Songs 上的迁移情况。这些结果凸显出真实—合成歌手身份差距是歌手验证面临的挑战，并表明真实—合成监督可以显著缩小这一差距。"
               }
             ]
           }
         },
         "es": {
-          "headline": "PitchNet 1.0 edita notas\ndentro de audio polifónico",
-          "body": "PitchNet, editor AGPL gratuito de Session Loops, edita notas en audio polifónico y afina voces con resíntesis neuronal.",
-          "mini_headline": "PitchNet, editor de tono gratuito",
+          "headline": "TimbreTrace rastrea a qué\ncantante imita una voz de AI",
+          "body": "Un estudio muestra que la verificación de hablante falla con voz sintética y la adapta para hallar al cantante real.",
+          "mini_headline": "Rastrear la imitación de cantantes con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "S7qeXU8Ui-g"
+                "t": "p",
+                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music (¿Como quién canta la AI? Detección del uso indebido del timbre de cantantes en la música con AI) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
               },
               {
                 "t": "p",
-                "x": "Session Loops ha lanzado PitchNet 1.0, un editor de tono gratuito y de código abierto para voces y audio polifónico. Su función más destacada es la capacidad de identificar y editar notas individuales dentro de grabaciones de acordes de piano, rasgueos de guitarra y otras partes polifónicas."
+                "x": "La música generada por AI (AI-generated) puede imitar la identidad vocal de cantantes reales, lo que plantea una pregunta que va más allá de la detección de DeepFake: ¿como quién canta la AI? Estudiamos este problema como verificación de cantantes real-sintética e identificamos una brecha de identidad sustancial: los modelos preentrenados de verificación de hablante que funcionan bien con canto real pueden fallar gravemente con voces sintéticas. Para estudiar esta brecha, desarrollamos TIMBRETRACE, que adapta modelos preentrenados de verificación de hablante mediante supervisión mixta real-sintética."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+                "cap": "Figura 1: Panorama general de TimbreTrace."
               },
               {
                 "t": "p",
-                "x": "PitchNet muestra las notas detectadas en un piano roll, donde los usuarios pueden cambiar la altura, la sincronización o el nivel de notas individuales, o silenciarlas. El software utiliza análisis armónico y modelos de detección de notas para separar los elementos con altura definida; las partes no editadas de la grabación deberían permanecer inalteradas. Una Chord Track muestra la armonía detectada y puede usarse para cambiar la disposición de las voces de un pasaje."
-              },
-              {
-                "t": "p",
-                "x": "Para la edición vocal, PitchNet combina detección de tono y resíntesis neuronales con un motor PSOLA clásico CPU-based (basado en CPU). Los controles por nota incluyen deriva de tono, vibrato, desplazamiento de formantes y nivel."
-              },
-              {
-                "t": "p",
-                "x": "PitchNet 1.0 está disponible como descarga gratuita para Windows, macOS y Linux, y se publica bajo la GNU Affero General Public License (AGPLv3)."
+                "x": "Nuestro análisis muestra que los modelos preentrenados pueden conservar las características del cantante de origen incluso cuando las voces convertidas se perciben como el cantante objetivo previsto, mientras que el posentrenamiento desplaza las representaciones hacia el cantante objetivo y mejora la verificación real-sintética. Evaluamos cómo se trasladan estas mejoras a Zero-day AI Songs. Estos resultados ponen de relieve la brecha de identidad real-sintética entre cantantes como un reto para la verificación de cantantes y muestran que la supervisión real-sintética puede reducirla notablemente."
               }
             ]
           }
@@ -1391,121 +1653,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "PitchNet 1.0,\n화음 속 음까지 편집",
-          "body": "Session Loops의 무료 AGPL PitchNet은 화음 속 음을 고친다.",
-          "mini_headline": "무료 PitchNet 피치 편집기",
+          "headline": "TimbreTrace,\nAI가 흉내 낸 가수 추적",
+          "body": "화자 검증 모델은 합성 보컬에 약해, 연구진이 이를 개량해 실제 가수를 추적했다.",
+          "mini_headline": "AI 가수 모방 추적",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "S7qeXU8Ui-g"
+                "t": "p",
+                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AI는 누구의 목소리로 노래하는가? AI 음악의 가수 음색 오용 탐지) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
               },
               {
                 "t": "p",
-                "x": "Session Loops가 보컬과 폴리포닉 오디오용 무료 오픈소스 피치 편집기 PitchNet 1.0을 출시했다. 가장 눈에 띄는 기능은 피아노 코드, 기타 스트럼 같은 폴리포닉 파트 녹음 안에서 개별 음을 찾아내 편집하는 능력이다."
+                "x": "AI 생성(AI-generated) 음악은 실제 가수의 보컬 정체성을 흉내 낼 수 있어, DeepFake 탐지를 넘어서는 질문을 던진다. AI는 누구로서 노래하는가? 우리는 이 문제를 실제-합성 가수 검증으로 다루며 상당한 정체성 격차를 확인했다. 실제 노래에서는 잘 작동하는 사전학습 화자 검증 모델이 합성 보컬에서는 심각하게 실패할 수 있다. 이 격차를 살피려고 실제와 합성 데이터를 섞은 지도 학습으로 사전학습 화자 검증 모델을 적응시키는 TIMBRETRACE를 개발했다."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+                "cap": "그림 1: TimbreTrace 개요."
               },
               {
                 "t": "p",
-                "x": "PitchNet은 감지한 음을 피아노 롤에 표시하며, 사용자는 여기서 개별 음의 피치, 타이밍, 레벨을 바꾸거나 음을 뮤트할 수 있다. 이 소프트웨어는 하모닉 분석과 음 감지 모델로 음정이 있는 요소를 분리하며, 녹음에서 편집하지 않은 부분은 그대로 유지되도록 설계됐다. Chord Track은 감지된 화성을 보여주며, 한 구간의 보이싱을 바꾸는 데 쓸 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "보컬 편집에서 PitchNet은 신경망 기반 피치 감지·재합성과 고전적인 CPU-based(CPU 기반) PSOLA 엔진을 결합한다. 음마다 피치 드리프트, 비브라토, 포먼트 시프트, 레벨을 조절할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "PitchNet 1.0은 Windows, macOS, Linux용으로 무료로 내려받을 수 있으며, GNU Affero General Public License(AGPLv3)로 배포된다."
+                "x": "분석 결과, 변환된 보컬이 의도한 목표 가수로 인식될 때도 사전학습 모델은 원래 가수의 특성을 유지할 수 있는 반면, 후속 학습은 표현을 목표 가수 쪽으로 옮겨 실제-합성 검증을 개선한다. 우리는 이런 개선이 Zero-day AI Songs로 어떻게 이어지는지 평가했다. 이 결과는 실제-합성 가수 정체성 격차가 가수 검증의 과제임을 드러내며, 실제-합성 지도 학습이 이를 크게 줄일 수 있음을 보여 준다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "PitchNet 1.0、\n和音内の音を個別編集",
-          "body": "Session Loopsの無料AGPLツールPitchNetは和音内の音を編集する。",
-          "mini_headline": "無料のPitchNetピッチ編集",
+          "headline": "TimbreTrace、\nAIが真似る歌手を追跡",
+          "body": "話者照合モデルは合成ボーカルで失敗するため、研究者が適応させ模倣元の歌手を突き止めた。",
+          "mini_headline": "AI歌手の模倣元を追跡",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "S7qeXU8Ui-g"
+                "t": "p",
+                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music(AIは誰として歌うのか? AI音楽における歌手の声色の悪用検出)— Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)。"
               },
               {
                 "t": "p",
-                "x": "Session Loopsは、ボーカルとポリフォニック音源向けの無料オープンソースのピッチエディタPitchNet 1.0をリリースした。最大の特徴は、ピアノのコードやギターのストロークなど、ポリフォニックなパートの録音から個々の音を識別し編集できる点だ。"
+                "x": "AI生成(AI-generated)の音楽は実在の歌手の声のアイデンティティを模倣でき、DeepFake検出を超える問いを投げかける。AIは誰として歌っているのか。本研究はこの問題を実在・合成間の歌手照合として扱い、大きなアイデンティティの隔たりを明らかにした。実在の歌唱では高い性能を示す事前学習済み話者照合モデルが、合成ボーカルでは大きく失敗しうる。この隔たりを調べるため、実在と合成を混ぜた教師データで事前学習済み話者照合モデルを適応させるTIMBRETRACEを開発した。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+                "cap": "図 1: TimbreTraceの概要。"
               },
               {
                 "t": "p",
-                "x": "PitchNetは検出した音をピアノロールに表示し、ユーザーは個々の音のピッチ、タイミング、レベルを変えたり、ミュートしたりできる。ソフトウェアはハーモニック解析と音検出モデルで音程のある要素を分離し、録音のうち編集していない部分は変化しないよう設計されている。Chord Trackは検出されたハーモニーを表示し、パッセージのボイシングを変えるのにも使える。"
-              },
-              {
-                "t": "p",
-                "x": "ボーカル編集では、PitchNetはニューラルネットによるピッチ検出・再合成と、古典的なCPU-based(CPUベース)のPSOLAエンジンを組み合わせる。音ごとにピッチドリフト、ビブラート、フォルマントシフト、レベルを調整できる。"
-              },
-              {
-                "t": "p",
-                "x": "PitchNet 1.0はWindows、macOS、Linux向けに無料でダウンロードでき、GNU Affero General Public License(AGPLv3)の下で公開されている。"
+                "x": "分析によると、変換されたボーカルが意図した目標歌手として知覚される場合でも、事前学習済みモデルは元の歌手の特徴を保持しうる一方、事後学習は表現を目標歌手の側へ移し、実在・合成間の照合を改善する。こうした改善がZero-day AI Songsにどう波及するかも評価した。これらの結果は、実在・合成間の歌手アイデンティティの隔たりが歌手照合の課題であることを示すとともに、実在・合成の混合教師データによってそれを大幅に縮小できることを示している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "PitchNet 1.0\n编辑复音音频中的音符",
-          "body": "Session Loops的免费AGPL编辑器PitchNet可编辑复音中的音符。",
-          "mini_headline": "免费音高编辑器PitchNet",
+          "headline": "TimbreTrace\n追踪AI模仿的歌手",
+          "body": "研究者发现说话人验证模型在合成人声上失效，并加以改造以追踪被模仿的真实歌手。",
+          "mini_headline": "追踪AI歌手模仿对象",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "S7qeXU8Ui-g"
+                "t": "p",
+                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music（AI 在以谁的身份歌唱？AI 音乐中的歌手音色滥用检测）— Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)。"
               },
               {
                 "t": "p",
-                "x": "Session Loops发布了PitchNet 1.0，这是一款面向人声和复音音频的免费开源音高编辑器。其突出功能是能在钢琴和弦、吉他扫弦等复音声部的录音中识别并编辑单个音符。"
+                "x": "AI 生成（AI-generated）的音乐能够模仿真实歌手的声音身份，由此引出一个超越 DeepFake 检测的问题：AI 在以谁的身份歌唱？我们将这一问题视为真实—合成歌手验证，并发现了显著的身份差距：在真实歌唱上表现良好的预训练说话人验证模型，在合成人声上可能严重失效。为研究这一差距，我们开发了 TIMBRETRACE，利用真实与合成混合监督来适配预训练说话人验证模型。"
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+                "cap": "图 1：TimbreTrace 概览。"
               },
               {
                 "t": "p",
-                "x": "PitchNet在钢琴卷帘中显示检测到的音符，用户可以更改单个音符的音高、时值或电平，或将其静音。该软件利用谐波分析和音符检测模型分离有音高的元素；录音中未编辑的部分旨在保持不变。Chord Track会显示检测到的和声，可用于为某个段落重新配置声部。"
-              },
-              {
-                "t": "p",
-                "x": "在人声编辑方面，PitchNet将神经网络音高检测与重合成同经典的CPU-based（基于CPU）PSOLA引擎相结合。每个音符可调节音高漂移、颤音、共振峰偏移和电平。"
-              },
-              {
-                "t": "p",
-                "x": "PitchNet 1.0可在Windows、macOS和Linux上免费下载，并以GNU Affero General Public License（AGPLv3）发布。"
+                "x": "分析表明，即使转换后的人声被感知为预期的目标歌手，预训练模型仍可能保留源歌手的特征，而后训练会使表征向目标歌手偏移，并提升真实—合成验证效果。我们评估了这些提升在 Zero-day AI Songs 上的迁移情况。这些结果凸显出真实—合成歌手身份差距是歌手验证面临的挑战，并表明真实—合成监督可以显著缩小这一差距。"
               }
             ]
           }
         },
         "es": {
-          "headline": "PitchNet 1.0 edita notas\ndentro de audio polifónico",
-          "body": "PitchNet, editor AGPL gratuito de Session Loops, edita notas en audio polifónico y afina voces con resíntesis neuronal.",
-          "mini_headline": "PitchNet, editor de tono gratuito",
+          "headline": "TimbreTrace rastrea a qué\ncantante imita una voz de AI",
+          "body": "Un estudio muestra que la verificación de hablante falla con voz sintética y la adapta para hallar al cantante real.",
+          "mini_headline": "Rastrear la imitación de cantantes con AI",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "video",
-                "yt": "S7qeXU8Ui-g"
+                "t": "p",
+                "x": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music (¿Como quién canta la AI? Detección del uso indebido del timbre de cantantes en la música con AI) — Xiaoyi Chen, Yitong Guo, Haixu Tang, Hanqing Guo (Indiana University Bloomington)."
               },
               {
                 "t": "p",
-                "x": "Session Loops ha lanzado PitchNet 1.0, un editor de tono gratuito y de código abierto para voces y audio polifónico. Su función más destacada es la capacidad de identificar y editar notas individuales dentro de grabaciones de acordes de piano, rasgueos de guitarra y otras partes polifónicas."
+                "x": "La música generada por AI (AI-generated) puede imitar la identidad vocal de cantantes reales, lo que plantea una pregunta que va más allá de la detección de DeepFake: ¿como quién canta la AI? Estudiamos este problema como verificación de cantantes real-sintética e identificamos una brecha de identidad sustancial: los modelos preentrenados de verificación de hablante que funcionan bien con canto real pueden fallar gravemente con voces sintéticas. Para estudiar esta brecha, desarrollamos TIMBRETRACE, que adapta modelos preentrenados de verificación de hablante mediante supervisión mixta real-sintética."
+              },
+              {
+                "t": "img",
+                "src": "https://arxiv.org/html/2612.10455v1/timbretrace.png",
+                "cap": "Figura 1: Panorama general de TimbreTrace."
               },
               {
                 "t": "p",
-                "x": "PitchNet muestra las notas detectadas en un piano roll, donde los usuarios pueden cambiar la altura, la sincronización o el nivel de notas individuales, o silenciarlas. El software utiliza análisis armónico y modelos de detección de notas para separar los elementos con altura definida; las partes no editadas de la grabación deberían permanecer inalteradas. Una Chord Track muestra la armonía detectada y puede usarse para cambiar la disposición de las voces de un pasaje."
-              },
-              {
-                "t": "p",
-                "x": "Para la edición vocal, PitchNet combina detección de tono y resíntesis neuronales con un motor PSOLA clásico CPU-based (basado en CPU). Los controles por nota incluyen deriva de tono, vibrato, desplazamiento de formantes y nivel."
-              },
-              {
-                "t": "p",
-                "x": "PitchNet 1.0 está disponible como descarga gratuita para Windows, macOS y Linux, y se publica bajo la GNU Affero General Public License (AGPLv3)."
+                "x": "Nuestro análisis muestra que los modelos preentrenados pueden conservar las características del cantante de origen incluso cuando las voces convertidas se perciben como el cantante objetivo previsto, mientras que el posentrenamiento desplaza las representaciones hacia el cantante objetivo y mejora la verificación real-sintética. Evaluamos cómo se trasladan estas mejoras a Zero-day AI Songs. Estos resultados ponen de relieve la brecha de identidad real-sintética entre cantantes como un reto para la verificación de cantantes y muestran que la supervisión real-sintética puede reducirla notablemente."
               }
             ]
           }

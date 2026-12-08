@@ -13965,6 +13965,120 @@
           "x": "\"Es un indicio de instantones de QCD, pero todavía somos cautelosos con la interpretación\", afirmó Schott. Las colisiones ordinarias pueden producir chorros muy parecidos; más datos y mejores modelos permitirán comprobar qué causó el exceso."
         }
       ]
+    },
+    "science/coevfold-warwick-alphafold-check": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-free-tool-opens-th.jpg",
+          "cap": "Predicción de acoplamientos coevolutivos realizada con el conjunto CoEVFold sobre el dímero de triosafosfato (1TRE), usado en las pruebas comparativas. Credit: Chris Graham/University of Warwick"
+        },
+        {
+          "t": "p",
+          "x": "Sistemas de AI como AlphaFold ya pueden predecir la forma de una proteína a partir de su secuencia, pero los modelos no muestran su razonamiento, lo que dificulta juzgar hasta qué punto confiar en una predicción. Un nuevo conjunto de herramientas de la University of Warwick, CoEVFold, publicado en PLOS Computational Biology, compara una proteína en miles de especies emparentadas: las regiones que cambian juntas a lo largo de la evolución probablemente están en contacto, y las herramientas convierten esa señal en mapas e imágenes 3D. Las herramientas funcionan gratis en un navegador web."
+        },
+        {
+          "t": "p",
+          "x": "\"Las herramientas de AI como AlphaFold han cambiado la biología, pero te entregan una respuesta sin mostrarte la evidencia que la respalda\", dijo el autor principal, Dr. Chris Graham, investigador en Warwick."
+        },
+        {
+          "t": "p",
+          "x": "Probadas con proteínas de bacterias, levaduras y virus, las herramientas se aplicaron a un canal en forma de anillo que Bacillus subtilis necesita para formar esporas resistentes. La versión pública de AlphaFold 3 no pudo modelar el canal completo y su puntuación de confianza favorecía un ensamblaje más pequeño; al combinar la evidencia coevolutiva con las estructuras predichas, el resultado apuntó a un anillo de 30 unidades idénticas, coincidente con la estructura determinada experimentalmente."
+        },
+        {
+          "t": "p",
+          "x": "Los autores subrayan que la coevolución es evidencia de apoyo y no prueba de un contacto directo, y recomiendan usar las herramientas junto con predicciones de AI y datos de laboratorio. Los datos están disponibles en GitHub."
+        }
+      ]
+    },
+    "science/cucrzr-ml-copper-alloy-wire": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El antiguo compromiso entre resistencia mecánica y conductividad eléctrica en los metales surge porque los defectos que dificultan el movimiento de las dislocaciones también dispersan los electrones. Este reto es especialmente agudo en las aleaciones de Cu endurecidas por precipitación, donde composición y procesado están fuertemente acoplados. Aquí presentamos un paradigma de ciclo cerrado de doble impulso que integra el cribado de composición guiado por machine-learning con una microestructura basada en mecanismos para superar esta limitación."
+        },
+        {
+          "t": "p",
+          "x": "La optimización multiobjetivo identifica una ventana de composición Cr-Zr de alto rendimiento, que se traslada experimentalmente a una microestructura con granos finos alargados axialmente, una fuerte textura radial <111> y nanoprecipitados Cr-rich dispersos. El cable resultante alcanza una resistencia a la tracción última de 565.2 MPa junto con una conductividad eléctrica de 85.5 %IACS, por encima del rango de rendimiento descrito para las aleaciones Cu-Cr-Zr."
+        },
+        {
+          "t": "p",
+          "x": "Este rendimiento se debe al control direccional de los límites de grano, que equilibra el endurecimiento y el transporte de electrones, junto con la precipitación de Cr, que aporta endurecimiento de Orowan y reduce la dispersión por soluto. El marco ofrece una estrategia transferible para aleaciones conductoras endurecidas por precipitación."
+        }
+      ]
+    },
+    "science/lunar-crater-age-symbolic-regression": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.universetoday.com/article_images/Screenshot_2026-12-08_at_14-21-41_Moon_Craters_20261208_212219.png",
+          "cap": "Esta vista del cráter Aristarchus desde el Lunar Reconnaissance Orbiter (LRO) muestra con claridad paredes en terrazas y picos centrales. Credit: NASA/GSFC/ASU"
+        },
+        {
+          "t": "p",
+          "x": "En un estudio reciente dirigido por investigadores del Aerospace Information Research Institute de la Academia China de Ciencias (AIRCAS), un equipo analizó 140 cráteres de impacto lunares alrededor del sitio de aterrizaje de la misión Chang'e-6. El resultado es un modelo matemático que usa parámetros morfométricos para estimar con rapidez la degradación y la edad de los cráteres de impacto lunares, publicado en la revista Icarus."
+        },
+        {
+          "t": "p",
+          "x": "Los micrometeoroides añaden cada día entre 11 y 1,100 toneladas de polvo a la superficie lunar, lo que vuelve los cráteres gradualmente menos profundos. Tradicionalmente, los científicos medían la degradación a partir de la difusión topográfica, lo que exigía repetir simulaciones y comparar perfiles de cráteres."
+        },
+        {
+          "t": "img",
+          "src": "https://www.universetoday.com/article_images/13638.jpg",
+          "cap": "Esta imagen del Lunar Reconnaissance Orbiter de NASA muestra el módulo de aterrizaje chino Chang'e 6 en la cuenca Apollo, en la cara oculta de la Luna, el 7 de junio de 2024. Credit: NASA/Goddard/Arizona State University"
+        },
+        {
+          "t": "p",
+          "x": "El nuevo modelo combina simulaciones de degradación topográfica basadas en difusión con regresión simbólica, una técnica de AI que explora variables conocidas para descubrir las fórmulas subyacentes, y obtiene una ecuación sencilla que vincula el diámetro actual del cráter y la relación profundidad-diámetro con el modelo de degradación estandarizado (K 1000). Aplicado a 140 cráteres mayores de 480 m, arrojó un estado de degradación de 14,830 ± 645 m²; combinado con la edad 2.83-billion-year de las muestras de Chang'e-6, da una tasa de degradación de 5.24 ± 0.22 m² por millón de años. La fórmula, rápida y lista para usar, permite a los científicos cartografiar y datar con rapidez miles de cráteres (de 0.4–5.0 km de diámetro)."
+        }
+      ]
+    },
+    "science/visnet-pima-biomolecular-forcefield": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La simulación de dinámica molecular basada en inteligencia artificial (AI) lleva de forma eficiente los cálculos ab initio a las biomoléculas, y en su núcleo están los campos de fuerza de aprendizaje automático (MLFFs), que predicen energías y fuerzas moleculares. La mayoría de los MLFFs existentes asume interacciones interatómicas localizadas, lo que limita su capacidad para modelar con precisión las interacciones no locales, cruciales en la dinámica biomolecular."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig1_HTML.png",
+          "cap": "Fig. 1: El flujo general de ViSNet-PIMA y su incorporación en AI2BMD."
+        },
+        {
+          "t": "p",
+          "x": "Aquí presentamos ViSNet-PIMA, que aprende interacciones no locales mediante un agregador multipolar informado por la física (PIMA), el cual usa representaciones aprendibles similares a cargas y dipolos para capturar efectos electrostáticos de largo alcance mientras codifica con precisión la geometría molecular. ViSNet-PIMA supera a las referencias MLFF más avanzadas en la predicción de energías y fuerzas en distintas biomoléculas y conformaciones en MD22 y AIMD-Chig. Añadir PIMA a otros MLFFs produce mejoras de rendimiento de hasta el 59.5%."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01367-w/MediaObjects/42256_2026_1367_Fig2_HTML.png",
+          "cap": "Fig. 2: Evaluaciones de ViSNet-PIMA en el conjunto de datos AIMD-Chig."
+        },
+        {
+          "t": "p",
+          "x": "El AI2BMD-PIMA propuesto sustituye por ViSNet-PIMA los cálculos no locales basados en mecánica molecular entre fragmentos de proteínas y, así, reduce los errores de energía y fuerza en más del 50% en diversas conformaciones proteicas, incluidas trayectorias de plegamiento y desplegamiento."
+        }
+      ]
+    },
+    "science/nims-hamr-active-learning": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Investigadores del Instituto Nacional de Ciencia de Materiales de Japón (NIMS) y de la Universidad de Tohoku presentan un marco con intervención humana (human-in-the-loop) que combina el análisis automatizado de datos con una optimización guiada por aprendizaje activo para medios granulares de FePt-BN-C, un material candidato para la grabación magnética asistida por calor (HAMR)."
+        },
+        {
+          "t": "img",
+          "src": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41524-026-02416-z/MediaObjects/41524_2026_2416_Fig1_HTML.png",
+          "cap": "Esquema del marco de optimización en lazo cerrado implementado en el sistema Research Data Express (RDE)."
+        },
+        {
+          "t": "p",
+          "x": "En la plataforma de acceso abierto Research Data Express (RDE), las imágenes TEM sin procesar, las curvas de magnetización y los patrones XRD se analizan automáticamente, y los descriptores extraídos alimentan el optimizador de código abierto NIMO, que propone nuevas condiciones de pulverización catódica. Seis parámetros, entre ellos la temperatura del sustrato, las velocidades de deposición y el flujo de N2, dieron 480 combinaciones candidatas; ninguna de las 60 muestras iniciales cumplió los objetivos."
+        },
+        {
+          "t": "p",
+          "x": "En dos ciclos de optimización de siete muestras cada uno, el lazo identificó medios de FePt-BN-C con un tamaño de grano de ~5 nm y una coercitividad superior a 2 T (hasta 2.4 T), rangos relevantes para escalar la densidad superficial más allá de 3 Tbit/in2. El análisis microestructural y las simulaciones micromagnéticas vincularon la mayor coercitividad a un aumento de la anisotropía magnética."
+        }
+      ]
     }
   }
 }
