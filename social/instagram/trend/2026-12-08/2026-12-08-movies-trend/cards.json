@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "issue": "AI 썼나요, 이제 묻는다",
+    "date": "2026.12.08",
+    "section": "MOVIES",
+    "accent": "#7928ca",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(Hallmark 12.07→12.03, Emmys 12.05→12.04, Vrushakarma 12.08→12.06 IST, 마블 12.08→12.07 PT). 동화책 도입부 의혹·Particle Playground 목록 삭제·미확인, 다큐 AI 사용 공개·추가 심사, 인터벌 AI 샷·Rs 2-3 crore, AI 미사용·연기·각본 관심 없음 확인. 사진은 마블 한 장만, 나머지는 stat/quote.",
+    "sources": [
+      "Inside the Magic — Disney Fans Call Out Alleged AI Use in Hallmark's Disney World Movie (2026.12.03)",
+      "The Hollywood Reporter — Emmys Tweak Guest Acting Rules, Add Specific Language Around Generative AI to Doc/Nonfiction Categories and Set 2027 Dates (2026.12.04)",
+      "The Indian Express — Vrushakarma VFX row: Director says AI saved Rs 3 cr, Naga Chaitanya calls decision 'calculated' (2026.12.06)",
+      "Variety — Marvel Studios Has 'No Interest in AI' Acting or Scripts but Might Use It for 'Creative Tools,' Says Kevin Feige (2026.12.07)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 영화 · 12.03~12.07",
+      "thread": [
+        {
+          "d": "12.03",
+          "t": "AI 의혹",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.04",
+          "t": "공개 의무",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.06",
+          "t": "AI 해명",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.07",
+          "t": "AI 거부",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        }
+      ],
+      "thread_note": "AI를 썼느냐가 영화마다 밝히고 따지는 질문이 됐다",
+      "eyebrow": "흐름 · 영화",
+      "headline": "AI 썼나요?\n이제 묻는다",
+      "body": "한 편의 의혹이면 소동이다. 그런데 닷새 새 팬, 시상식, 감독, 스튜디오가 같은 질문에 차례로 답했다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.03",
+      "headline": "동화책 장면에\nAI 의혹",
+      "body": "Hallmark·디즈니 월드 첫 합작 영화. 팬들이 동화책 도입부를 AI로 의심하자 제작사 작업 목록에서 빠졌다. 확인된 건 없다.",
+      "foot": "2026.12.03",
+      "_src": "https://insidethemagic.net/2026/12/disney-fans-call-out-alleged-ai-use-in-hallmars-disney-world-movie-el1/",
+      "_id": "hallmark-disney-ai-allegation",
+      "stat_top": "제작사 작업 목록",
+      "stat_arrow": "AI 의혹이 번진 뒤",
+      "stat_bottom": "목록에서 삭제",
+      "stat_strike": true
+    },
+    {
+      "n": 3,
+      "kind": "quote",
+      "eyebrow": "2026.12.04",
+      "headline": "에미상, 다큐엔\n공개 의무",
+      "body": "TV Academy 2027 규칙. 다큐·논픽션에서 생성형 AI는 허용될 수 있지만, 쓰면 밝혀야 하고 추가 심사를 받을 수 있다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
+      "_id": "emmys-2027-genai-doc-rules",
+      "quote": "생성형 AI를 쓴\n프로그램은\n그 사용을 밝혀야 한다",
+      "quote_by": "TV Academy · 2027 다큐·논픽션 규칙 (THR 인용)"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.06",
+      "headline": "감독이 먼저\nAI 샷 인정",
+      "body": "VFX 혹평을 받은 텔루구 영화 Vrushakarma. 감독은 인터벌 몇 장면을 AI로 만들어 돈과 시간을 아꼈다고 했다.",
+      "foot": "2026.12.06",
+      "_src": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-vfx-row-ai-saved-rs-3-cr-naga-chaitanya-calls-decision-calculated-10993807/",
+      "_id": "vrushakarma-ai-vfx-row",
+      "stat_top": "인터벌 AI 샷",
+      "stat_arrow": "CG로 했다면 더 들었을 예산",
+      "stat_bottom": "Rs 2-3 crore",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.07",
+      "headline": "마블은\n아직 안 썼다",
+      "body": "케빈 파이기는 마블 영화에 AI를 쓴 적 없고 AI 연기·각본엔 관심 없다고 했다. 창작 도구는 '아직 답을 못 찾았다'고.",
+      "foot": "2026.12.07",
+      "_src": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
+      "_id": "marvel-feige-ai-stance",
+      "media": "pipeline/media/marvel-feige-ai-stance.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

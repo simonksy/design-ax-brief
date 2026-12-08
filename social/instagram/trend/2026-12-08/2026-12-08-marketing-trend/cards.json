@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "issue": "AI 답변이 광고판이 된다",
+    "date": "2026.12.08",
+    "section": "MARKETING",
+    "accent": "#ff8a3d",
+    "note": "원문 5건 대조: 날짜를 원문 게재일로 고침(SER 12.05→12.04, Adweek $3B 12.07→12.04 ET, 전자신문 12.06→12.05, SEJ 12.08→12.07, Adweek Gemini 12.08→12.07 ET) 후 시간순 정렬. $3B·8월 이후 세 배·$1B 넉 달 전·90개국·광고주 10만 곳, 14일부터 6주·두 번째 AI 광고 지면, GA4 직전 30일·매일 갱신·계정당 속성 1개, Schindler 발언 확인. 사진은 네이버 AI탭 한 장만(3B 사진은 12-07 story에서 씀), 나머지 stat·quote.",
+    "sources": [
+      "Search Engine Roundtable — Google Ads Exact & Phrase Match Eligible For AI Overviews & AI Mode (2026.12.04)",
+      "Adweek — ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls (2026.12.04)",
+      "전자신문 — 네이버, AI탭에도 광고 넣는다…AI 수익화 박차 (2026.12.05)",
+      "Search Engine Journal — GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property (2026.12.07)",
+      "Adweek — So, About Those Gemini Ads: Google Is Hiring to Build Them (2026.12.07)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 마케팅 · 12.04~12.07",
+      "thread": [
+        {
+          "d": "12.04",
+          "t": "검색 광고",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.04",
+          "t": "$3B",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.05",
+          "t": "AI탭",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.07",
+          "t": "GA4",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        },
+        {
+          "d": "12.07",
+          "t": "Gemini",
+          "c": "#ff8a3d",
+          "s": "MARKETING"
+        }
+      ],
+      "thread_note": "AI 답변 화면이 새 광고 지면이 된다",
+      "eyebrow": "흐름 · 마케팅",
+      "headline": "AI 답변이\n광고판이 된다",
+      "body": "한 건씩 보면 회사마다의 시험이다. 나흘 사이 Google·네이버·OpenAI가 답변 속 광고를 넓히고 측정을 붙였다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.04",
+      "headline": "검색 광고,\nAI 답변 안으로",
+      "body": "Google 도움말이 바뀌었다. 상업적 의도가 분명한 검색이면 완전·구문 일치 광고도 AI Overviews·AI Mode에 뜬다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
+      "_id": "google-ads-exact-match-aio",
+      "stat_top": "9월엔 소규모 실험",
+      "stat_arrow": "도움말 문서 갱신",
+      "stat_bottom": "이제 적용",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.04",
+      "headline": "ChatGPT 광고\n연환산 $3B",
+      "body": "ChatGPT 광고가 8월 이후 세 배가 됐다. 90개국, 광고주 10만여 곳. 다만 Cyber Monday 지출을 연환산한 값이다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+      "_id": "chatgpt-ads-3b-runrate-cfo",
+      "stat_top": "넉 달 전 $1B",
+      "stat_arrow": "OpenAI CFO Sarah Friar",
+      "stat_bottom": "$3B",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.05",
+      "headline": "네이버 AI탭에도\n쇼핑 광고",
+      "body": "AI 브리핑에 이은 두 번째 AI 광고 지면. 14일부터 약 6주 시험한다. 질문과 답변 맥락에 맞는 상품을 카드로 띄운다.",
+      "foot": "2026.12.05",
+      "_src": "https://www.etnews.com/20261205000099",
+      "_id": "naver-aitab-shopping-ads",
+      "media": "pipeline/media/naver-aitab-shopping-ads.png"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "광고 성과,\nGA4와 맞대 본다",
+      "body": "베타 중인 ChatGPT Ads가 GA4 연결을 열었다. 읽기 전용으로 모든 소스의 매출 집계를 가져와 어트리뷰션을 비교한다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
+      "_id": "chatgpt-ads-ga4-link",
+      "stat_top": "GA4 속성 1개 연결",
+      "stat_arrow": "직전 30일, 이후 매일",
+      "stat_bottom": "구매 매출 집계",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "quote",
+      "eyebrow": "2026.12.07",
+      "headline": "Gemini도\n광고를 준비한다",
+      "body": "DeepMind가 Gemini 앱 광고 엔지니어링 디렉터를 뽑는다. 검색 광고를 고친 게 아니라 대화에서 구매 의도를 읽는 시스템이다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
+      "_id": "gemini-app-ads-hiring",
+      "quote": "적절한 시점에\n계획을 공유하겠지만,\n서두르지는 않고 있습니다",
+      "quote_by": "Philipp Schindler · Google 실적 발표"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}
