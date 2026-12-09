@@ -1,106 +1,106 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "medicine",
   "items": [
     {
       "rank": 1,
-      "title": "A universal log for medical AI (MedLog)",
-      "url": "https://www.nature.com/articles/s41586-026-11510-7",
-      "source": "Nature",
+      "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+      "url": "https://www.nature.com/articles/s41591-026-04765-0",
+      "source": "Nature Medicine",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#00897b",
       "motif": "sphere",
-      "published_iso": "2026-12-08T00:00:00Z",
-      "og_image": null,
-      "excerpt": "Harvard/Clalit-led consortium (with Google DeepMind, Mount Sinai AI Assurance Lab, Kaiser, WHO Europe) introduces MedLog, an open protocol for event-level logging of every medical-AI interaction; hospital pilots surfaced AI performance degradation during severe weather in an attendance-prediction model and increased lab testing after ICU deterioration alerts.",
-      "rationale": "Patient-safety infrastructure for hospitals: an open event-level logging standard for every clinical-AI interaction, with pilot findings (weather-driven model drift, more lab tests after ICU alerts); distinct from the 12-05 FDA/ECRI and 11-15 NHS monitoring cards."
+      "published_iso": "2026-12-09T00:00:00Z",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+      "excerpt": "In a randomized physician-assistance trial, a newly developed reasoning LLM for rare-disease diagnosis strongly improved physicians' diagnostic accuracy compared with usual resources.",
+      "rationale": "Randomized trial evidence in Nature Medicine that a reasoning LLM lifts physicians' rare-disease diagnostic accuracy; clinician-facing RCT, distinct from the 11-15 AMC rare kidney cancer imaging card (topic-only match)."
     },
     {
       "rank": 2,
-      "title": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
-      "source": "Fierce Healthcare",
+      "title": "Doximity unveils prior authorization feature for AI scribing tool",
+      "url": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
+      "source": "Healthcare Dive",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#0070f3",
       "motif": "sphere",
-      "published_iso": "2026-12-07T21:00:00Z",
-      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2250508713.jpg?VersionId=6D20lfqcnts8BwsOHUsUMuzK7exd2b.Y",
-      "excerpt": "Epic is expanding its AI interoperability strategy with bidirectional connectors that let outside AI agents access clinical data and act inside its EHR, opening clinical workflows to third-party agents as competition with vendors intensifies.",
-      "rationale": "EHR change that reaches clinicians: the dominant EHR now lets outside AI agents read and act inside clinical workflows via bidirectional connectors; new platform announcement, not previously carded."
+      "published_iso": "2026-12-09T10:57:19-05:00",
+      "og_image": "https://imgproxy.divecdn.com/vuZYSWNmeGPwRCx0qCKMZ0EbDA3-cKINgX-C5tr4I4c/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUzMzU3NDEwLmpwZw==.webp",
+      "excerpt": "Doximity's AI scribe now tells clinicians which details to add to notes so they match insurers' prior-authorization policies (PayerProof), aiming to streamline preapproval.",
+      "rationale": "New product release changing clinicians' documentation: the AI scribe now flags note details needed to satisfy payer prior-auth policies; different company and action from the 12-05 Humana/Ochsner payer-side pilot."
     },
     {
       "rank": 3,
-      "title": "식약처, AI 활용 의약품 개발 가이드라인 마련…모델 신뢰성 평가에 방점",
-      "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
-      "source": "메디칼타임즈",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "source": "MIT News",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-09T06:20:00+09:00",
-      "og_image": "https://pds.medicaltimes.com/Thumnail/20261208/1796715076.png",
-      "excerpt": "식약처가 AI를 활용한 의약품 개발 가이드라인을 마련해 AI 산출물을 규제 근거로 쓰기 위한 모델 신뢰성 평가 절차, 후기 임상시험 중 모델 변경, 외부 AI 모델 활용 고려사항을 구체화했다.",
-      "rationale": "Regulator release: Korea's MFDS guideline on using AI outputs as regulatory evidence in drug development (model credibility assessment, model changes during late-stage trials); a new official document, distinct from the MFDS AI reviewer 'Simbi' cards (11-30, 12-03) and the 11-28 adverse-event prediction card."
+      "published_iso": "2026-12-09T16:25:00Z",
+      "og_image": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+      "excerpt": "An MIT CSAIL AI model detects antidepressant use from a single night of contactless breathing data, potentially enabling passive at-home monitoring to flag missed medication before symptoms return.",
+      "rationale": "Novel patient-facing monitoring: contactless radio sensing plus AI detects antidepressant use from one night's breathing, aimed at catching missed medication at home; not previously carded."
     },
     {
       "rank": 4,
-      "title": "Mount Sinai at SABCS 2026: external TAILORx validation of Artera multimodal AI digital pathology for distant metastasis and late recurrence",
-      "url": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium",
-      "source": "Mount Sinai",
+      "title": "AI-based 3D measurements significantly increase detection of aneurysm growth",
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-3d-measurements-significantly-increase-detection-aneurysm-growth",
+      "source": "Radiology Business",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-12-08T00:00:00Z",
-      "og_image": "https://www.mountsinai.org/files/MSHealth/Assets/Global/Newsroom/2021/ISMMS-Spotlight-Placeholder-2col-770x420-3.jpg",
-      "excerpt": "Late-breaking SABCS 2026 abstract (Rima Patel, Icahn Mount Sinai) tests Artera's multimodal AI digital-pathology model for distant metastasis and late recurrence beyond the 21-gene recurrence score in an external validation of TAILORx - relevant to extended endocrine therapy decisions.",
-      "rationale": "Clinical validation in a landmark trial cohort: AI pathology prognostication beyond the 21-gene score that bears on extended endocrine-therapy decisions in breast cancer; primary institutional source for the same event as Artera's (blocked) release."
+      "published_iso": "2026-12-08T23:34:11+00:00",
+      "og_image": null,
+      "excerpt": "Cydar Medical's deep-learning Whole Aorta Model, tested on 13,000+ post-EVAR CT scans from 3,508 patients, flagged 333 expanding aneurysm sacs at nine months vs 200 by 2D diameter (AUC 0.868 vs 0.805).",
+      "rationale": "Large real-world imaging study with concrete numbers: AI 3D volumetry finds far more post-EVAR sac growth than standard 2D diameter, directly relevant to surveillance follow-up; no prior aortic/EVAR card."
     },
     {
       "rank": 5,
-      "title": "SABCS 2026: Insilico-designed, Menarini-licensed KAT6 inhibitor MEN2312 (ISM5043) preliminary Phase I results to be presented",
-      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226",
-      "source": "PR Newswire (via The Manila Times)",
+      "title": "Oura joins ARPA-H project using AI for heart disease",
+      "url": "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/",
+      "source": "MedTech Dive",
       "category": "medicine",
       "tool": "Medicine",
       "accent": "#f5a623",
       "motif": "sphere",
-      "published_iso": "2026-12-09T01:31:17+08:00",
-      "og_image": null,
-      "excerpt": "Per SABCS 2026 abstracts, MEN2312 (ISM5043), an oral KAT6 inhibitor designed with Insilico's generative AI platform and licensed to Menarini, will have preliminary first-in-human Phase I results (monotherapy and with endocrine therapy, ER+/HER2- advanced breast cancer) presented as SABCS Poster Spotlight PS5-7 by MGH's Seth Wander on Dec 10.",
-      "rationale": "AI-designed drug reaching patients: first-in-human Phase I data for an AI-designed KAT6 inhibitor in ER+/HER2- advanced breast cancer; a different program and milestone from the 12-05 ISM9528 dosing card. Enrichment should confirm the abstract's actual safety/efficacy numbers."
+      "published_iso": "2026-12-09T13:49:16-05:00",
+      "og_image": "https://imgproxy.divecdn.com/b9W0CzJOQwNmMAmYCAz1qSy0m2CYl65BLdy5-p45mzk/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PdXJhX1JpbmdfNV9MaWZlc3R5bGUtMV9IYW5kcy5wbmc=.webp",
+      "excerpt": "Oura's smart rings will feed an ARPA-H project building an agentic AI to support people living with heart failure.",
+      "rationale": "Federal program bringing wearable data into an agentic AI for heart-failure patients; disease-specific and patient-facing, distinct from the 11-11 voice-based heart-failure detection card."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.nature.com/articles/s41586-026-11510-7": {
+      "https://www.nature.com/articles/s41591-026-04765-0": {
         "verdict": "new",
-        "nearest": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+        "nearest": "https://www.koreabiomed.com/news/articleView.html?idxno=33846",
         "new_action": ""
       },
-      "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows": {
+      "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/": {
         "verdict": "new",
-        "nearest": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
+        "nearest": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
         "new_action": ""
       },
-      "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434": {
+      "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209": {
         "verdict": "new",
-        "nearest": "https://www.dailypharm.com/user/news/345295",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium": {
+      "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-3d-measurements-significantly-increase-detection-aneurysm-growth": {
         "verdict": "new",
-        "nearest": "https://www.onclive.com/view/ai-histology-biomarker-flags-higher-recurrence-risk-in-bcg-naive-high-grade-nmibc-swog-s1602",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/2486226": {
+      "https://www.medtechdive.com/news/oura-joins-arpa-h-project-to-build-ai-agent-for-heart-disease/876858/": {
         "verdict": "new",
-        "nearest": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528/2482217",
+        "nearest": "https://cardiovascularbusiness.com/topics/clinical/heart-failure/voice-changes-may-detect-worsening-heart-failure-weeks-other-symptoms-appear",
         "new_action": ""
       }
     },
-    "note": "Pool of 15, no likely-repeat bands, no clusters. Dropped as duplicate: RAPS 'FDA robotic medical device workshop' (history_match related -> 11-11 medtechdive 'FDA seeks input on telesurgery, autonomous robotics'; same workshop running story, no new decision/release; 12-08 curator made the same call on MedTech Dive's CDRH-director piece). Not picked (not dups): Fierce FSMB autonomous-AI oversight position (plausible follow-up to an archived STAT FSMB panel story whose URL is outside the 30-day digest, so nearest could not be named honestly; next in line if the orchestrator supplies the archive URL), 씨어스 모비케어 TGA (next-best; third foreign clearance of an existing device), GV20 Business Wire (body unreadable, per brief), Tempus Arc (pharma data product, business-leaning; history_match related to 11-25 MedPage readmissions card is topic-only), Horizon Surgical (startup feature), GenServe (vendor interview), npj PTSD and digital-twin papers (weak methods; PTSD history_match related to 12-06 trial-recruitment card is topic-only), STAT 12-02 newsletter (roundup, stale). Cross-section: full exact-grep of published_urls.json not possible with Read-only tools on a large file -- orchestrator archive scan should confirm none of the 5 URLs/events (MedLog, Epic agent connectors, MFDS AI drug-development guideline, Artera TAILORx, MEN2312) appear in another section; MedLog in particular could have been taken by science. Outlets: Nature, Fierce Healthcare, 메디칼타임즈, Mount Sinai, PR Newswire/Manila Times (5 distinct)."
+    "note": "Pool of 17, no likely-repeat bands, no clusters; all history_match tags are 'related' topic-only overlaps and were checked. Dropped/skipped: STAT 'White House, FDA, state officials wrestle with health AI oversight' (running oversight story; related to 11-13 STAT FDA/CMS-states card and 12-08 Healthcare Dive state-rules card; summit discussion with no new decision -> duplicate of running story). STAT FDA tech-chief interview (interview, no new action). Fierce FSMB autonomous-AI oversight proposal (12-09 curator flagged it as a likely follow-up to an archived STAT FSMB panel story outside the 30-day digest; nearest can't be named honestly, so held back again -- orchestrator may substitute it if the archive shows no predecessor). Not picked (not dups): STAT ML4H takeaways (commentary), BBC ChatGPT teen deaths (weak per brief), RepurposeAgent (science-leaning), npj transplant qualitative study, Ataraxis SABCS (12-09 already ran Artera SABCS pathology), Labcorp/Zocdoc ChatGPT PRs (press releases; Zocdoc related to 11-24 Photon ChatGPT card), SimBioSys PR, Microsoft Dragon Copilot Basel (vendor deployment PR). Cross-section: orchestrator scan in curator_brief lists no medicine conflicts; full exact-grep of published_urls.json not possible with Read-only tools on the large file -- orchestrator should confirm none of the 5 URLs/events appear in another section (Oura ARPA-H in gadgets is the one to check). Outlets: Nature Medicine, Healthcare Dive, MIT News, Radiology Business, MedTech Dive (5 distinct domains)."
   }
 }

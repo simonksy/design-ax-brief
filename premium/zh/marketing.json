@@ -8001,6 +8001,141 @@
           "yt": "zPcL_ovmgPE"
         }
       ]
+    },
+    "marketing/openai-chatgpt-hero-image-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+          "cap": "Chat Hero"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI更新了帮助文档，说明ChatGPT主图广告单元尚未全面推出。OpenAI写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。”"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI还补充道：“在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。”"
+        },
+        {
+          "t": "p",
+          "x": "以下是ChatGPT Ads中主图单元的样子："
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+          "cap": "Heirloom Grocery Hero Ad 3x"
+        },
+        {
+          "t": "p",
+          "x": "文档写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。宽幅（16:9）图片显示在标题、描述和行动号召上方。”"
+        },
+        {
+          "t": "p",
+          "x": "如果你的账户能用上，这类广告单元看起来会很吸引点击。"
+        }
+      ]
+    },
+    "marketing/botify-agent-journeys-replay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Botify今天推出Agent Journeys，这款工具旨在向零售商展示AI购物代理在其网站上的经历，从查找商品到尝试结账。零售商可以回放受支持代理运行的会话，查看这些代理在哪里被拦截，再借助Botify的自动化功能处理问题。首批列入名单的两个代理是Meta的Muse和Grok Bot。"
+        },
+        {
+          "t": "p",
+          "x": "目前尚未全面开放。Botify已开放候补名单，先从“部分零售客户”开始；价格和更大范围上线的日期均未公布。据Botify称，AI助手对典型在线零售商的访问量同比增长275%。"
+        },
+        {
+          "t": "p",
+          "x": "该产品分五个阶段运行：识别AI购物代理，“随着代理表明身份而不断增加”；报告哪些代理到访以及每次访问是否成功；“从第一次搜索到最后一次点击”回放每个会话；提供AI-generated摘要，说明代理的目标和卡住的位置；以及通过Botify的自动化进行修复。"
+        },
+        {
+          "t": "p",
+          "x": "近期数据显示，代理访问频繁但很少购买：Microsoft Clarity发现，在979家商店的AI代理会话中，约每500次中有1次检测到购买。公告并未说明Agent Journeys如何区分故障与零售商有意实施的拦截。"
+        }
+      ]
+    },
+    "marketing/bigged-meta-creative-predict": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Bigged是一家AI初创公司，最初于2025年夏天以创意代理商起步，如今用品牌背景和历史表现数据训练模型，在视频广告于Meta投放前预测其表现。该公司周三宣布完成由super{set}领投的$1 million 种子前轮融资。"
+        },
+        {
+          "t": "p",
+          "x": "品牌将创意素材和过往广告上传至Bigged的自有模型Preflight-1。该模型基于超过$230 million 的Meta广告支出训练，会将这些素材的组成部分与历史表现对照，预测哪些变体表现最好。通过拼接高效广告的元素并依据品牌规范生成新内容，Bigged会生成数千条备选广告，其中表现最好的几十条交还给广告主。"
+        },
+        {
+          "t": "p",
+          "x": "Bigged只与Preflight-1预测其表现至少达到品牌基准1.6x 的品牌合作。未来的模型还将使用Shopify数据，预测对客户终身价值等指标的影响。"
+        },
+        {
+          "t": "p",
+          "x": "CEO兼联合创始人Zara Paul预测，随着定向和出价被平台“解决”，创意最终将成为品牌在Meta广告活动设置中“唯一的杠杆”。但Paul表示，客户“总是让我们关掉创意增强功能”——“这是对AI自主行事的担忧。”"
+        }
+      ]
+    },
+    "marketing/google-search-research-ads-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+        },
+        {
+          "t": "p",
+          "x": "据负责Search和广告业务的Google高管Nick Fox介绍，Google在过去几周开始在Search中试点面向早期研究问题的广告。他于Dec. 7在Fortune Brainstorm AI上表示，该试点处于“早期阶段”，而Google“在搜索中从未真正有过发现层面的广告产品”。"
+        },
+        {
+          "t": "p",
+          "x": "Fox描述了两个阶段：首先，Google推动“这一转变的用户侧”，如AI Overviews和AI Mode；第二阶段“最终更多是变现转型”，并且“需要一些时间”。Google不想“把广告贴到AI上然后听天由命”，而是希望“重塑广告体验”。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+          "cap": "Google于May 2026展示的AI Mode中Conversational Discovery广告示例。来源：Google。"
+        },
+        {
+          "t": "p",
+          "x": "Fox没有说明此次试点是否采用Conversational Discovery格式、广告出现在哪里，以及有哪些广告主参与。现有的Search、Shopping和Performance Max广告系列默认已可在AI Overviews和AI Mode中投放。"
+        }
+      ]
+    },
+    "marketing/adora-creative-agent-beta": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+        },
+        {
+          "t": "p",
+          "x": "向大型品牌销售AI效果营销平台的西雅图公司Adora今天发布了Ask Adora。这是一个智能体，指挥一组分工更细的AI智能体完成分析广告、撰写简报、生成新创意、检查创意并为上线做好准备等工作。该产品处于测试阶段，仅向现有Adora客户开放，基于Meta、TikTok、Pinterest和Reddit账户运行。"
+        },
+        {
+          "t": "p",
+          "x": "收到请求后，它会把品牌账户中的每条广告分析到创意属性层面，建议接下来该做什么并撰写简报。随后它生成符合品牌规范的变体，将每张图片与真实产品比对，修正发现的问题，依据媒体计划撰写文案，并把广告置于待批准状态。"
+        },
+        {
+          "t": "p",
+          "x": "公告称：“大多数营销团队都有效果数据，但把洞察转化为行动可能需要数周。”CEO Marco Matos表示：“Ask Adora改变的不只是工作本身，还有谁能来做这份工作。”"
+        },
+        {
+          "t": "p",
+          "x": "据Adora介绍，Ask Adora不会自行发布广告、暂停广告或调动预算。智能体负责准备和待发，由人来放行。产品负责人Allison Light表示：“Ask Adora提供背景，方向由人决定。”"
+        },
+        {
+          "t": "p",
+          "x": "公告未披露价格、产品QA的错误率，也没有Ask Adora的效果数据；测试期间功能免费。"
+        }
+      ]
     }
   }
 }

@@ -1,107 +1,107 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "develop",
   "user_selection": null,
   "items": [
     {
       "rank": 1,
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "title": "Visual Studio Code 1.150",
       "tool": "Develop",
       "category": "develop",
       "accent": "#84cc16",
       "motif": "frame",
-      "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "GitHub Blog",
-      "published_iso": "2026-12-07T16:54:29Z",
-      "og_image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-      "excerpt": "Copilot Fusion, now GA on all Copilot plans, picks the model, workflow and reasoning effort for every turn of an agentic coding task; Fusion Max ranked first of 17 agents on the Artificial Analysis Coding Agent Index at $4.13 per task, about 67% below Claude Code.",
-      "rationale": "Tool launch, primary source: GA on every Copilot plan, so the agent now chooses its own model and reasoning effort per turn, with a cost-per-task figure teams can budget against."
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "source": "VS Code Release Notes",
+      "published_iso": "2026-12-09T17:00:00Z",
+      "og_image": "https://code.visualstudio.com/assets/updates/1_150/release-highlights.webp",
+      "excerpt": "VS Code 1.150 (Dec 9) adds multi-root workspaces in one Agents window session, remote agent sessions from phone or browser, and runtime context so agents can diagnose bugs.",
+      "rationale": "Primary release notes for the most-used editor: agent sessions now span multi-root workspaces, can be steered remotely from phone/browser, and get runtime context for debugging."
     },
     {
       "rank": 2,
-      "title": "Google doubles API prices for Gemini coding models",
+      "title": "Introducing Kite: An AI Agent in Slack for Software Teams",
       "tool": "Develop",
       "category": "develop",
       "accent": "#0070f3",
       "motif": "frame",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
-      "source": "The Register",
-      "published_iso": "2026-12-07T15:31:00Z",
-      "og_image": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
-      "excerpt": "Launch discounts on Google's Carbon and Argon Gemini coding models have expired, doubling API prices, with Flash users facing the same jump in January.",
-      "rationale": "Cost change: anyone running agents on Carbon/Argon now pays twice as much, and Flash follows in January, so budgets and model routing need to change now."
+      "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+      "source": "JetBrains Blog",
+      "published_iso": "2026-12-09T10:52:00Z",
+      "og_image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/kite_team_blog-_cover_share_1.png",
+      "excerpt": "JetBrains introduced Kite, an AI agent you tag in a Slack thread; it runs in a cloud computer on the harness picked in Air (Junie, Claude Code or Codex), inspects code, opens the pull request and addresses review feedback.",
+      "rationale": "New product, primary source: a team tags an agent in Slack and gets a PR on the harness of its choice (Junie, Claude Code, Codex), moving coding work out of the IDE into the team thread."
     },
     {
       "rank": 3,
-      "title": "SQLite 3.55.0 ends the database's entirely human-written run",
-      "tool": "Develop",
-      "category": "develop",
-      "accent": "#f5a623",
-      "motif": "frame",
-      "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
-      "source": "The Register",
-      "published_iso": "2026-12-08T18:15:00Z",
-      "og_image": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "excerpt": "SQLite's creator has turned to coding assistants for release 3.55.0 as AI-generated bug reports swamp the project's small team, ending its fully human-written history.",
-      "rationale": "Open-source decision: one of the most conservative codebases in the world ships AI-assisted code in 3.55.0, partly to cope with a flood of AI-generated bug reports."
-    },
-    {
-      "rank": 4,
-      "title": "Anthropic cut over 80% of Claude Code's system prompt without a measurable drop on coding tests",
+      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
       "tool": "Develop",
       "category": "develop",
       "accent": "#7928ca",
       "motif": "frame",
-      "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
-      "source": "The New Stack",
-      "published_iso": "2026-12-08T15:49:43+00:00",
-      "og_image": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-scaled.jpg",
-      "excerpt": "Anthropic now tells developers to strip old scaffolding from Claude agents after cutting more than 80% of Claude Code's system prompt with no measurable drop on coding tests; Microsoft's Freehand suggests the less a harness does, the better it scores.",
-      "rationale": "Practice shift: Anthropic's own guidance is now to remove agent scaffolding, backed by an 80% prompt cut with no score loss, which builders can apply to their own harnesses tomorrow."
+      "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
+      "source": "InfoQ",
+      "published_iso": "2026-12-09T14:08:00Z",
+      "og_image": "https://res.infoq.com/news/2026/12/paypal-mcp-gateway-tool/en/card_header_image/generatedCard-1795835699870.jpg",
+      "excerpt": "PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions. One-click installation simplifies client integration, while semantic search reduces the tool definitions exposed to AI models.",
+      "rationale": "Production blueprint: how a large engineering org runs MCP at scale (one gateway, 3,318 tools, caller permissions preserved, semantic tool search to shrink context) that platform teams can copy."
     },
     {
-      "rank": 5,
-      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "rank": 4,
+      "title": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses",
       "tool": "Develop",
       "category": "develop",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "url": "https://claude.com/resources/articles/workload-authorization-grant",
-      "source": "Claude (Anthropic)",
-      "published_iso": "2026-12-08T00:00:00Z",
-      "og_image": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
-      "excerpt": "Anthropic's WAG is an OAuth-based open standard that gives each agent its own short-lived, traceable identity and scoped access to MCP servers and tools, replacing shared API keys.",
-      "rationale": "Security angle, primary source: an OAuth-based open spec gives each agent a short-lived, scoped, auditable identity for MCP/tool access instead of shared API keys."
+      "url": "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html",
+      "source": "InfoWorld",
+      "published_iso": "2026-12-09T11:06:00Z",
+      "og_image": "https://www.infoworld.com/wp-content/uploads/2026/07/4196667-0-73070800-1784030522-shutterstock_2324952281.jpg?quality=50&strip=all&w=1024",
+      "excerpt": "A campaign of 3,500+ fake GitHub repos spread malware that steals browser credentials and copies the local config folders of Claude Code, Codex and Gemini CLI; archives were downloaded at least 2,446 times.",
+      "rationale": "Security alert: malware now targets coding-agent config folders (Claude Code, Codex, Gemini CLI), so developers should audit local agent credentials and cloned repos today."
+    },
+    {
+      "rank": 5,
+      "title": "Alpine Linux gives the all clear for AI-assisted code",
+      "tool": "Develop",
+      "category": "develop",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
+      "source": "The Register",
+      "published_iso": "2026-12-08T12:29:00Z",
+      "og_image": "https://image.theregister.com/5306598.jpg?imageId=5306598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "excerpt": "Alpine Linux's new contribution policy allows AI-assisted code but bars chatbot credits in commits, while downstream distro Nura keeps its ban.",
+      "rationale": "Open-source policy decision: a major distro formally admits AI-assisted contributions with a rule on commit attribution, while a downstream distro keeps its ban — a concrete rule contributors must follow."
     }
   ],
   "dedup": {
     "checks": {
-      "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": {
+      "https://code.visualstudio.com/updates/v1_150": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004": {
+      "https://blog.jetbrains.com/air/2026/12/air-kite-agent/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367": {
+      "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/": {
+        "verdict": "new",
+        "nearest": "https://claude.com/resources/articles/workload-authorization-grant",
+        "new_action": ""
+      },
+      "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://thenewstack.io/anthropic-claude-harness-audit/": {
+      "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100": {
         "verdict": "new",
-        "nearest": "",
-        "new_action": ""
-      },
-      "https://claude.com/resources/articles/workload-authorization-grant": {
-        "verdict": "new",
-        "nearest": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "nearest": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
         "new_action": ""
       }
     },
-    "note": "develop has no history yet (history_digest empty, no history_match/cluster tags). Cross-section check against pipeline/published_urls.json: read by hand (Read tool only, no grep), covering the full design and politics sections and the marketing techcrunch/the-decoder/adweek block; none of the 5 URLs or names (Copilot Fusion, Gemini coding API price, SQLite 3.55, Claude Code system-prompt/harness audit, Workload Authorization Grant) appear. Nearest cross-section neighbours, all distinct stories: design claude.com skills-over-mcp-tasks-and-more (11-26), design the-decoder codex-gains-browser-and-desktop-control (12-02), design github.blog Replica (10-29). Dropped/skipped: GeekNews #2 Codex Capture, #3 Projections, #4 local-LLM essay (aggregator; no primary URL I could verify, Projections page dated 12-01, outside the window; Capture sits close to the 12-02 design Codex browser-control card). Alpine Linux AI policy (would make The Register 3 picks; SQLite covers the OSS angle). Devin Red Teaming, BugFixAgent (security angle already covered by WAG; vendor product posts). Cursor multiplayer, Kiro CLI 3.9, DataGrip/Rider/IntelliJ (vendor changelogs). AI Studio Android, Amplify relaunch, OpenAI performance factory (InfoQ, lower priority). TNS verification op-ed, LeadDev career/onboarding essays (commentary). HF harness adapters, Stack Overflow git-blame study (lower priority). Anything shutdown (business news, out of scope). The Decoder Anthropic agents-to-production guide (consulting-style guidance, overlaps the harness-audit pick)."
+    "note": "History = 5 develop cards of 12-09; none of today's picks repeat them (Alpine's contribution policy is a different project/decision from SQLite 3.55; PayPal's MCP gateway is a different event from Anthropic's WAG spec). Cross-section: relied on the orchestrator's 12-10 archive scan (no develop candidate flagged as published elsewhere); this agent has Read only, no grep, so published_urls.json was not exhaustively searched. Dropped as related-to-published: #8 Uber agent-skill testing (history_match 'related' to 12-09 Claude Code system-prompt audit) and #4 DeepMind bash-only harness (same 'strip the harness' theme as that 12-09 card). Skipped for diversity / priority: #19 Cursor multiplayer and #21 Vercel Board MCP Events (same team-agent theme as Kite, which wins as a new product); #5 Devin Red Teaming (12-07, older; security slot taken by the malicious-repos story); #15 Android Studio Compose migration (developer.android.com not on the whitelist); #17 OpenAI vuln response, #18 BugFixAgent, #16 AWS proactive controls (vendor posts, lower priority); #2 Rust LLM policy (JetBrains commentary; JetBrains already has Kite); #20 Vercel State of Production AI (vendor report, weak); #28 Anthropic social-science RCT (subjects not developers); #12 Claude nerfing benchmark (one user's claim); #11 Lisp OS (hobbyist); #22/#23 LeadDev essays, #24 Decoder guide (commentary); #26 AI타임스 error-cost study, #9 AI Studio Android, #13 Copilot VS November update, #21 HF harness adapters (lower priority). Outlets: 5 distinct (VS Code, JetBrains, InfoQ, InfoWorld, The Register)."
   }
 }

@@ -14171,6 +14171,140 @@
           "x": "Suno is also planning a feature called \"Linear Notes,\" reader-only links users can share with platforms, labels or collaborators, though there is no guarantee platforms will accept them or the label as evidence. Bandcamp and iHeartRadio have banned AI music, and Tidal said it would remove AI music, adding that 94% of these tracks came from Suno."
         }
       ]
+    },
+    "music/music-neutune-rbw-mixaudio": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.musicbusinessworldwide.com/files/2026/12/Lee-Soo-man-e1796787420605.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Lee Soo-man-backed AI music company Neutune has signed a licensing agreement with K-pop company RBW, bringing the catalogs of RBW and its affiliated labels, including DSP Media, to MixAudio, Neutune’s licensed AI remix platform."
+        },
+        {
+          "t": "p",
+          "x": "Fans of MAMAMOO, OH MY GIRL, KARD and ONEWE will be able to remix their music. Rights holders are identified and credited “at the moment of generation,” and paid when a remix is generated and again when the original recording and the AI-generated remix are streamed."
+        },
+        {
+          "t": "p",
+          "x": "Neutune has also launched pilots with Beyond Music, which holds rights to more than 35,000 songs, testing MixAudio and its B2B platform musicDNA for licensed AI remixing, rights attribution, copyright infringement detection and detection of AI-generated content."
+        },
+        {
+          "t": "p",
+          "x": "musicDNA classifies full tracks as human-made, AI-generated or hybrid. Neutune claims it can identify which AI model, and which version, was used to make a track with 98.7% accuracy."
+        },
+        {
+          "t": "p",
+          "x": "“AI will only create lasting value for music IP if licensing and protection go hand in hand,” said Jinwoo Jo, CEO of Beyond Music."
+        }
+      ]
+    },
+    "music/music-tidal-ban-lawsuit": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Alabama songwriter Mark Douglas Grissom filed a federal lawsuit against Tidal on December 7 to protect roughly 400 songs from the service’s ban on fully AI-generated music, two days before Tidal plans to start removing such tracks."
+        },
+        {
+          "t": "p",
+          "x": "Grissom says he wrote his own lyrics and used Suno for vocals and instruments, and claimed copyright for his lyrics while expressly excluding the software-generated sounds. He wants a judge to stop Tidal and its parent company, Block, from removing his work or cutting it out of royalty payments."
+        },
+        {
+          "t": "p",
+          "x": "Tidal announced in November that it had labeled roughly 27 million tracks as wholly AI-generated and taken them out of the royalty pool."
+        },
+        {
+          "t": "video",
+          "yt": "OzZr5Csmvxg"
+        },
+        {
+          "t": "p",
+          "x": "Grissom also sued Suno and proposed the credit “Human-authored lyrics and composition; software-rendered vocals and instrumentation.” He puts his losses at $150,000 per song, or $60 million, and asks the court to triple that to $180 million."
+        }
+      ]
+    },
+    "music/music-ifpi-sweden-labels": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/new-ifpi-sweden-study-finds-swedes-want-ai-music-clearly-labeled.png"
+        },
+        {
+          "t": "p",
+          "x": "IFPI Sweden’s Music Engagement Sweden 2026 study found that 80% of those surveyed want music created by AI to be clearly labeled, up from 65% in 2023, while 77% believe human creativity is essential to making music."
+        },
+        {
+          "t": "p",
+          "x": "75% believe an artist’s music or voice should not be used to train AI without authorization, compared to 72% in 2025 and 61% in 2023. 74% want limits on what AI is allowed to do, versus 57% in 2023."
+        },
+        {
+          "t": "p",
+          "x": "62% want to be able to opt out of AI-generated music completely through a setting in streaming services, and 60% believe mainly AI-generated music should not be allowed on the charts. In the past month, 18% have used AI tools to create music, compared with 19% in 2025."
+        },
+        {
+          "t": "p",
+          "x": "“Swedish music listeners clearly value human creativity,” said Ludvig Werner, CEO of IFPI Sweden."
+        }
+      ]
+    },
+    "music/music-komca-ai-training-pay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.b0c8b648dded41f6994b971d0d312280_P1.jpg",
+          "cap": "Korea Music Copyright Association"
+        },
+        {
+          "t": "p",
+          "x": "Lee Si-ha, president of the Korea Music Copyright Association (KOMCA), an incorporated association, stressed the need for a compensation system for human creators in relation to 100% AI-generated songs. Lee gave a special lecture on the 3rd at a university in Seoul on the theme ‘Changes in the music creation environment brought by advances in AI technology and the future of copyright.’"
+        },
+        {
+          "t": "p",
+          "x": "100% AI-generated works with no human creative contribution are not protected by copyright, and KOMCA and major overseas music copyright organizations also exclude them from registration. But Lee stressed, “Excluding AI-generated songs from registration alone does not complete the protection of creators,” adding, “It is time to discuss ways for fair compensation to go to the creators of the music that AI has learned from.”"
+        },
+        {
+          "t": "p",
+          "x": "Lee proposed a new creator compensation system covering the training and distribution of AI music as a whole. AI companies should obtain proper licenses and pay royalties when training on musical works, and music platforms should return part of the revenue earned from distributing AI-generated content to existing creators. He added that it is necessary to consider introducing new rights such as a ‘platform distribution revenue compensation.’"
+        },
+        {
+          "t": "p",
+          "x": "Lee also explained ways to prevent false registrations through multiple stages of verification, including technical detection, expert review and explanations of the creative process. KOMCA plans to refine its draft standards based on the opinions gathered through member hearings and National Assembly forums."
+        }
+      ]
+    },
+    "music/magenta-realtime3-accompany": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Today, we’re introducing Magenta RealTime 3 (MRT3), an open-weights, local music model for live accompaniment. MRT3 continuously processes an incoming audio stream and plays along, dynamically adapting to changes in harmony and rhythm while also following style and role steering."
+        },
+        {
+          "t": "p",
+          "x": "Our previous models focused on style and MIDI controls. With MRT3, any live audio stream becomes the control. Plug in an instrument, hum a melody, or feed in your DAW output, and MRT3 responds in real time."
+        },
+        {
+          "t": "img",
+          "src": "https://magenta.withgoogle.com/assets/magenta_realtime_3/charles-zeitgeist-thumbnail.jpg",
+          "cap": "Grammy award-winning violinist and composer Charles Yang performing with MRT3 at Google Zeitgeist"
+        },
+        {
+          "t": "p",
+          "x": "For MRT3, the team worked with Grammy award-winning violinist and composer Charles Yang. When early prototypes leaned too much into simple imitation, they pushed the model to encourage more musical dialogue and back and forth."
+        },
+        {
+          "t": "p",
+          "x": "MRT3 is a full-duplex audio-to-audio model (2.3B parameters, 40 ms frames) that predicts 320 ms into the future to stay in sync with the input. A mechanistic interpretability study found it explicitly tracks the separate timing of both itself and its partner."
+        },
+        {
+          "t": "p",
+          "x": "MRT3 runs locally on Apple Silicon through an open-source C++/MLX streaming engine, sustaining one frame every 40 ms, using a sliding-window KV cache, 8-bit quantization and single-pass CFG distillation."
+        }
+      ]
     }
   }
 }

@@ -8001,6 +8001,141 @@
           "yt": "zPcL_ovmgPE"
         }
       ]
+    },
+    "marketing/openai-chatgpt-hero-image-ads": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+          "cap": "Chat Hero"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI가 도움말 문서를 고쳐 ChatGPT 히어로 광고 단위를 아직 전면 배포하지 않았다고 밝혔다. OpenAI는 \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다\"고 적었다."
+        },
+        {
+          "t": "p",
+          "x": "\"이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라\"는 안내도 OpenAI는 덧붙였다."
+        },
+        {
+          "t": "p",
+          "x": "ChatGPT Ads의 히어로 단위는 이렇게 생겼다."
+        },
+        {
+          "t": "img",
+          "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+          "cap": "Heirloom Grocery Hero Ad 3x"
+        },
+        {
+          "t": "p",
+          "x": "문서 원문은 이렇다. \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다. 이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라. 와이드(16:9) 이미지는 헤드라인, 설명, 행동 유도 문구 위에 표시된다.\""
+        },
+        {
+          "t": "p",
+          "x": "계정에 열려 있다면 클릭을 꽤 끌어올 만한 광고 단위다."
+        }
+      ]
+    },
+    "marketing/botify-agent-journeys-replay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Botify가 오늘 Agent Journeys를 공개했다. AI 쇼핑 에이전트가 상품 검색부터 결제 시도까지 웹사이트에서 무슨 일을 겪는지 리테일러에게 보여주는 도구다. 리테일러는 지원 대상 에이전트의 세션을 재생해 어디서 차단됐는지 확인한 뒤 Botify의 자동화로 문제를 고친다. 지원 목록의 첫 두 에이전트는 Meta의 Muse와 Grok Bot이다."
+        },
+        {
+          "t": "p",
+          "x": "정식 출시는 아직이다. Botify는 \"일부 리테일 고객\"에게 먼저 대기자 명단을 열었고 가격이나 확대 출시 일정은 내놓지 않았다. Botify 집계로는 일반 온라인 리테일러를 찾는 AI 어시스턴트 방문이 전년보다 275% 늘었다."
+        },
+        {
+          "t": "p",
+          "x": "제품은 다섯 단계로 돌아간다. AI 쇼핑 에이전트 식별(\"에이전트가 스스로를 밝히는 대로 추가\"), 어떤 에이전트가 왔고 방문마다 성공했는지 알려주는 보고, 세션을 \"첫 검색부터 마지막 클릭까지\" 재생하는 기능, 에이전트의 목표와 막힌 지점을 정리한 AI-generated 요약, Botify 자동화로 문제를 푸는 단계다."
+        },
+        {
+          "t": "p",
+          "x": "최근 데이터로 보면 에이전트는 자주 오지만 사 가는 일은 드물다. Microsoft Clarity에 따르면 979개 쇼핑몰에서 AI 에이전트 세션 약 500건 중 1건꼴로 구매가 잡혔다. Agent Journeys가 오류와 리테일러가 일부러 걸어 둔 차단을 어떻게 가려내는지는 발표문에 나오지 않는다."
+        }
+      ]
+    },
+    "marketing/bigged-meta-creative-predict": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AI 스타트업 Bigged는 2025년 여름 크리에이티브 에이전시로 출발했다. 지금은 브랜드 맥락과 과거 성과 데이터로 모델을 학습시켜 영상 광고가 Meta에 걸리기 전에 성과를 예측한다. 수요일에는 super{set}이 주도한 $1 million 규모 프리시드 투자를 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "브랜드가 크리에이티브 자산과 과거 광고를 Bigged 자체 모델 Preflight-1에 올리면 모델이 구성 요소를 과거 성과와 대조해 어떤 변형이 가장 잘 먹힐지 가려낸다. 이 모델은 $230 million 이상의 Meta 광고비로 학습했다. Bigged는 성과 좋은 광고의 요소를 이어 붙이고 브랜드 가이드라인에서 새 콘텐츠를 뽑아 후보 광고 수천 개를 만든다. 광고주에게는 그중 성과가 가장 좋은 수십 개가 돌아간다."
+        },
+        {
+          "t": "p",
+          "x": "Bigged는 Preflight-1이 브랜드 기준치보다 최소 1.6x 높은 성과를 예측한 브랜드하고만 일한다. 앞으로 모델은 Shopify 데이터까지 써서 고객 생애 가치 같은 지표에 미칠 영향도 예측할 계획이다."
+        },
+        {
+          "t": "p",
+          "x": "CEO이자 공동 창업자 Zara Paul은 플랫폼이 타기팅과 입찰을 “해결”하면서 Meta 캠페인 설정에서 브랜드가 쥘 “유일한 레버”는 결국 크리에이티브가 될 것이라고 내다봤다. 다만 고객들은 “늘 크리에이티브 개선 기능을 꺼 달라고 한다”며 Paul은 이를 “AI가 자율적으로 움직이는 데 대한 우려”로 풀이했다."
+        }
+      ]
+    },
+    "marketing/google-search-research-ads-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google이 최근 몇 주 사이 Search에서 초기 탐색 질문을 겨냥한 광고를 시범 운영하기 시작했다. Search와 광고를 총괄하는 Google 임원 Nick Fox가 밝힌 내용이다. 그는 Dec. 7 Fortune Brainstorm AI에서 이 시범이 \"초기 단계\"라며 Google에 \"탐색 단계의 검색 광고 상품이 사실상 없었다\"고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Fox가 설명한 단계는 둘이다. 우선 Google이 AI Overviews와 AI Mode 같은 \"그 전환의 사용자 측면\"을 이끈다. 두 번째는 \"결국 수익화 전환에 더 가까운 것\"이고 \"시간이 좀 걸릴 것\"이라고 했다. Google은 \"AI에 광고를 붙여 놓고 잘되길 바라기\"보다 \"광고 경험을 새로 만들고\" 싶어 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+          "cap": "Google이 May 2026에 공개한 AI Mode 속 Conversational Discovery 광고 예시. 출처: Google."
+        },
+        {
+          "t": "p",
+          "x": "이번 시범이 Conversational Discovery 형식을 쓰는지, 광고가 어디에 뜨는지, 어떤 광고주가 참여하는지는 Fox가 밝히지 않았다. 기존 Search, Shopping, Performance Max 캠페인은 이미 기본 설정만으로 AI Overviews와 AI Mode에 노출될 수 있다."
+        }
+      ]
+    },
+    "marketing/adora-creative-agent-beta": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+        },
+        {
+          "t": "p",
+          "x": "대형 브랜드에 AI 퍼포먼스 마케팅 플랫폼을 파는 시애틀 기업 Adora가 오늘 Ask Adora를 발표했다. 광고 분석, 브리프 작성, 새 크리에이티브 생성과 검수, 출시 준비까지를 역할이 더 좁은 AI 에이전트들에게 나눠 맡기는 에이전트다. 아직 베타라 기존 Adora 고객만 쓸 수 있고, Meta·TikTok·Pinterest·Reddit 계정 위에서 돌아간다."
+        },
+        {
+          "t": "p",
+          "x": "요청을 받으면 브랜드 계정의 광고를 하나도 빠짐없이 크리에이티브 속성 단위까지 뜯어보고 다음에 만들 것을 추천한 뒤 브리프를 쓴다. 이어 브랜드 가이드라인에 맞춘 변형안을 만들고 이미지마다 실제 제품과 대조해 문제를 찾아 고친다. 카피는 미디어 플랜에 맞춰 쓰고, 광고는 승인 대기 상태로 올려 둔다."
+        },
+        {
+          "t": "p",
+          "x": "발표문은 \"대부분의 마케팅 팀은 성과 데이터를 갖고 있지만, 인사이트를 실행으로 옮기는 데 몇 주가 걸릴 수 있다\"고 밝혔다. Marco Matos CEO는 \"Ask Adora는 일 자체만이 아니라 그 일을 누가 할 수 있는지까지 바꾸고 있다\"고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Adora에 따르면 Ask Adora는 광고를 스스로 게재하거나 중단하지 않고 예산도 옮기지 않는다. 에이전트는 준비해 올려 두고, 내보내는 일은 사람이 한다. Allison Light 제품 총괄은 \"Ask Adora가 맥락을 가져오고, 방향은 사람이 정한다\"고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "발표에는 가격도, 제품 QA 오류율도, Ask Adora의 성과 수치도 없다. 베타 기간에는 무료로 쓴다."
+        }
+      ]
     }
   }
 }

@@ -1,7 +1,31 @@
-{"date":"2026-12-09","section":"books","media":[
-{"id":"books-hani-ai-fake-translator","type":"image","src":"pipeline/media/books-hani-ai-fake-translator.jpg"},
-{"id":"riku-kadokawa-hatena-beta","type":"svg"},
-{"id":"wiley-q2-ai-licensing","type":"image","src":"pipeline/media/wiley-q2-ai-licensing.jpg"},
-{"id":"scholarlykitchen-ai-discoverability","type":"image","src":"pipeline/media/scholarlykitchen-ai-discoverability.png"},
-{"id":"itmedia-manga-dataset-royalty","type":"image","src":"pipeline/media/itmedia-manga-dataset-royalty.jpg"}
-]}
+{
+  "date": "2026-12-10",
+  "section": "books",
+  "media": [
+    {
+      "id": "dutch-authors-meta-lawsuit",
+      "type": "image",
+      "src": "pipeline/media/dutch-authors-meta-lawsuit.jpg"
+    },
+    {
+      "id": "geulhangari-release-halt",
+      "type": "image",
+      "src": "pipeline/media/geulhangari-release-halt.jpg"
+    },
+    {
+      "id": "noveltoon-webtoon-studio",
+      "type": "image",
+      "src": "pipeline/media/noveltoon-webtoon-studio.jpg"
+    },
+    {
+      "id": "gemini-notebook-manga",
+      "type": "image",
+      "src": "pipeline/media/gemini-notebook-manga.jpg"
+    },
+    {
+      "id": "tollet-pangram-coree",
+      "type": "image",
+      "src": "pipeline/media/tollet-pangram-coree.jpg"
+    }
+  ]
+}

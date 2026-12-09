@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "design",
   "items": [
-    {
-      "tool": "KeyShot",
-      "category": "render",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "Google",
-      "published_iso": "2026-12-08T17:00:00Z",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
-      "excerpt": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
-      "rationale": "Primary-source launch of Google's new image model with native transparency, layer split and SVG export, shipping into Firefly and Figma Weave — directly changes asset workflows; design-only per orchestrator assignment."
-    },
-    {
-      "tool": "AI Workflow",
-      "category": "workflow",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "title": "Canva's new AI agent can design across its entire platform",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "source": "The Verge",
-      "published_iso": "2026-12-08T18:00:00+00:00",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "excerpt": "Cora is an upgrade over Canva’s AI assistant.",
-      "rationale": "New product launch: Canva's Cora agent works across the whole Canva suite — a different release from the 11-26 developer/agent-API opening and the 11-20 AI off switch."
-    },
-    {
-      "tool": "Design Tokens",
-      "category": "tokens",
-      "accent": "#2ec5c5",
-      "motif": "swatch",
-      "title": "How To Make Your Design System Documentation AI-Ready",
-      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-      "source": "Smashing Magazine",
-      "published_iso": "2026-12-08T10:00:00Z",
-      "og_image": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
-      "excerpt": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
-      "rationale": "Evidence-based guide (~1,000 agent runs) on how agents read design-system docs and what to fix — immediately actionable for DS teams; distinct from the 12-05 Figma drift post."
-    },
     {
       "tool": "Text-to-CAD",
       "category": "cad",
       "accent": "#7928ca",
       "motif": "cube",
-      "title": "nurb Releases Free iPhone and iPad App for Designing 3D Printable Parts Through AI Chat",
-      "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
-      "source": "3D Printing Industry",
-      "published_iso": "2026-12-08T16:26:37+00:00",
-      "og_image": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg",
-      "excerpt": "nurb has released version 1.2.0 of its free iPhone and iPad app, which lets users request 3D printable parts from an AI agent by typing, dictating or sending a photo, then view the result in 3D.",
-      "rationale": "Versioned release (v1.2.0) of a free mobile text/photo-to-printable-part agent — a different product from the 12-01 Meshy card."
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "published_iso": "2026-12-09T16:00:00Z",
+      "og_image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+      "excerpt": "OpenAI's Astra agents, given Mazda's design rules as Codex skills, iterated a crash-can shape in Siemens NX/HyperMesh and found a design absorbing nearly 2x the energy of the blank at lower weight, and worked on aero drag of the face-upper panel.",
+      "rationale": "Primary-source case study with hard numbers: agents driving Siemens NX/HyperMesh under an OEM's own design rules (encoded as skills). A concrete template for AI in engineering design orgs, and a different event from science's Astra math card."
     },
     {
       "tool": "Figma",
       "category": "figma",
       "accent": "#0070f3",
       "motif": "frame",
-      "title": "The human-centered approach designers bring to AI evals",
-      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
-      "source": "UX Collective",
-      "published_iso": "2026-12-08T05:16:32Z",
-      "og_image": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png",
-      "excerpt": "Designers should help define what 'good' means in AI evals — task completion, accuracy, safety, edge cases and consistent experience — instead of being brought in only after developers and PMs set the criteria.",
-      "rationale": "Practical framework for designers to own AI eval criteria — a role shift not covered by any card in the 30-day history."
+      "title": "Inside a Figma PM's AI Toolkit",
+      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+      "source": "Figma Blog",
+      "published_iso": "2026-12-09T00:04:00Z",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format",
+      "excerpt": "Figma PM Ezra Mechaber shows the AI workflows he uses for everyday product work and how his experiments became a shared toolkit for other PMs at Figma.",
+      "rationale": "First-party walkthrough of AI workflows that one person built and then shared across a product team. Readers can copy them directly, and none of the recent Figma blog cards (drift, multiplayer security, Specs) cover the same ground."
+    },
+    {
+      "tool": "Text-to-CAD",
+      "category": "cad",
+      "accent": "#3b6bff",
+      "motif": "cube",
+      "title": "ARES CAD - Mind-Blowing DWG AI Workflows - ChatGPT, Claude and Gemini",
+      "url": "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/",
+      "source": "Architosh",
+      "published_iso": "2026-12-08T14:10:13Z",
+      "og_image": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+      "excerpt": "Graebert's new MCP-based AI for ARES Commander lets ChatGPT, Claude and Gemini agents edit and create 2D/3D DWG geometry from natural language, images, PDFs and hand sketches, as part of a four-pillar AI strategy against AutoCAD.",
+      "rationale": "New release: an MCP layer lets ChatGPT, Claude and Gemini edit DWG drawings directly. It matters to every DWG-based drafting team and is a different product from the Nomic and FundaCAD MCP cards."
+    },
+    {
+      "tool": "VR Prototype",
+      "category": "vr",
+      "accent": "#eb367f",
+      "motif": "headset",
+      "title": "Introducing Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "source": "Niantic Spatial",
+      "published_iso": "2026-12-08T18:00:00Z",
+      "og_image": "https://lh3.googleusercontent.com/OKSxLTgCE3gge7CZ11aoC02hmr-yos8CpWbCoEvhR_aWIrYHaeJT6EYLUmxpQopW0fPcdmG3CNTERdFn6tdDr09fJgV74JAZheuu6Tq91Pgm-sk",
+      "excerpt": "Niantic Spatial's Vega is a real-world foundation model that turns phone, 360, LiDAR, drone and satellite captures into metric-scale splats, aligned meshes and 4D representations of places, plus visual localization.",
+      "rationale": "Primary-source launch of a real-world capture model that outputs metric splats and meshes, useful for site capture in XR and architecture. Niantic Spatial has not appeared in the 30-day history."
+    },
+    {
+      "tool": "KeyShot",
+      "category": "render",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "title": "This Blender Tool Makes Full-Body Character Posing Easier",
+      "url": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/",
+      "source": "80 Level",
+      "published_iso": "2026-12-09T15:13:00Z",
+      "og_image": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg",
+      "excerpt": "Blaze AutoPose 2.0 brings Cascadeur-style AI-driven posing into Blender: drag any body part and the model adjusts the rest of the rig, with a new Puppet Mode and improved posing model; works with Rigify, Auto-Rig Pro and Mixamo rigs.",
+      "rationale": "Versioned release (2.0) of an AI posing add-on that works with the common Blender rigs, so 3D artists can install it right away. It is a different product from the 11-28 Cascadeur 2026.3 card."
     }
   ],
   "dedup": {
     "checks": {
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
+      "https://openai.com/index/mazda-openai-automotive-design-astra": {
         "verdict": "new",
-        "nearest": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+        "nearest": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
         "new_action": ""
       },
-      "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": {
+      "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/": {
         "verdict": "new",
-        "nearest": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+        "nearest": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
         "new_action": ""
       },
-      "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/": {
+      "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/": {
         "verdict": "new",
-        "nearest": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+        "nearest": "https://aecmag.com/cad/nomic-extends-ai-agents-into-cad-drafting-and-bim/",
         "new_action": ""
       },
-      "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/": {
-        "verdict": "new",
-        "nearest": "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts",
-        "new_action": ""
-      },
-      "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265": {
+      "https://www.nianticspatial.com/blog/vega": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
+      },
+      "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/": {
+        "verdict": "new",
+        "nearest": "https://www.awn.com/news/cascadeur-20263-adds-metahuman-faces-and-tentacle-rigging",
+        "new_action": ""
       }
     },
-    "note": "Dropped as duplicates: #8 Sans AI font (The Decoder) — same RMIT anti-scraper font already carded in books 2026-08-14 (arstechnica 'new-font-turns-ordinary-webpages-into-nonsense-for-ai-scrapers'); #12/#13 Tripo H3.5/Polipop (carded 2026-11-18, orchestrator ban); #16 Meta Muse Charm (carded 4x); #17 World Labs Atlas (carded in games/movies). Within-pool: #2 Decoder and #4 Engadget Nano Banana 3 = cluster c1 with #1 (kept Google primary); #3 WIRED Manzari piece covers the same Google image launch via an exec hire -> same story; #7 Creative Bloq Cora = cluster c5 with #6 (kept Verge). Not chosen on score: #5 Gemini Notebook comics (Gemini Notebook carded repeatedly, same-day NB3 tie-in), #9 KIDP/KIPI image design search (MoU to develop, not a release), #14 Vizcom CEO interview (commentary). Canva Cora nearest-history Canva cards: 11-26 dataconomy agent/API opening and 11-20 Verge AI off button — different releases. Outlets: Google, The Verge, Smashing, 3D Printing Industry, UX Collective (5); categories render/workflow/tokens/cad/figma. published_urls.json too large for a full exact-grep with Read-only tools; relied on the orchestrator's archive.json scan plus a partial read (which caught Sans AI)."
+    "note": "Dropped as duplicates: #7 Tripo H3.5 (likely-repeat of 11-18 VoxelMatters card; orchestrator ban); #14 World Labs Atlas (carded in games/movies; orchestrator ban); #16 Sans AI font (same anti-scraper font already carded in books 2026-08-14 arstechnica and lithub 2026-09-04; also dropped on 12-09); #12 Snaptrude 'next Revit' (in-depth review of the 10-30 Snaptrude agent card, so analysis rather than a new release). Skipped: #4 Midjourney V9 (release unverified: Cloudflare-gated, RSS date only, per orchestrator); #2/#3 DEV Community posts (weak; #3 is the same author's series after the 11-24 and 11-30 cards); #19 Matt Wolfe roundup (weak, includes the already-carded FLUX 3.1). Not chosen on score: #5 RenderMan 28 (AI is incidental), #8 Hi3D V3.0 Flash, #9 HP workstations/MCP (hardware-led, AEC Mag), #13 Graphisoft Archicad AI (would be a 3rd cad card), #17 AI bookcase, #18 Figma AI credits admin video, #20 Adobe student portfolio video. Diversity: 5 distinct outlets (OpenAI, Figma, Architosh, Niantic Spatial, 80 Level); categories cad x2 (second gets palette #3b6bff), figma, vr, render. published_urls.json is too large to exact-grep with Read-only tools (5,681 lines), so this relied on the orchestrator's cross-section assignments plus a partial read; the orchestrator should confirm 'Mazda', 'Graebert/ARES', 'Niantic Vega' and 'Blaze AutoPose' are absent from archive.json."
   }
 }

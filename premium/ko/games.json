@@ -19403,6 +19403,146 @@
           "x": "반발은 Fortnite 사상 최대의 주말 바로 뒤에 터졌다. Out of Time 이벤트에 1900만 명 넘는 플레이어가 몰려 동시 접속자 수가 역대 최고를 찍었다. Sweeney는 앞서 10월 Valve와 Steam의 AI 콘텐츠 공개 표시를 \"정치적 행위\"라고 부른 바 있다."
         }
       ]
+    },
+    "games/hiddendoor-narrative-worldmodel": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://gamesbeat.com/wp-content/uploads/2026/12/image-2.jpeg"
+        },
+        {
+          "t": "p",
+          "x": "Hidden Door가 새 서사 월드 모델을 내놓았다. 엔터테인먼트 스튜디오가 자사 지식재산을 게임, 스토리, 캐릭터 채팅으로 바꾸면 팬들은 소유자가 정한 규칙 안에서 이를 함께 만들어 간다. 뉴욕에 있는 이 회사가 이 플랫폼을 내세우는 상대는 영화·TV 스튜디오, 그래픽 노블 출판사, 그 밖의 IP 보유자다. 세계관 통제권은 지키면서 팬들을 자기 세계로 끌어들이고 싶은 곳들이다."
+        },
+        {
+          "t": "p",
+          "x": "최고제품책임자이자 공동 창업자인 Matt Brandwein은 \"게임에서 어떤 캐릭터를 도와주면, 그 캐릭터는 다음 이야기에서 당신을 기억할 것\"이라고 말했다. CEO이자 공동 창업자인 Hilary Mason은 이 모델을 \"이야기의 물리학\"이라고 불렀다. Mason은 \"특정한 세계와 그 세계의 캐릭터, 장소, 관계, 비밀을 알고, 이야기가 대개 어떻게 펼쳐지는지도 안다\"고 덧붙였다."
+        },
+        {
+          "t": "p",
+          "x": "Hidden Door는 자사 모델이 범용 프런티어 모델과 세 가지가 다르다고 밝혔다. 우선 세계 상태를 추적하고 스토리 비트를 계획하며 여러 세션에 걸쳐 이야기의 일관성을 지키도록 설계됐다. 권리 보유자는 세계 규칙, 콘텐츠 수위 설정, 작가 제어 기능으로 정사를 직접 통제할 수도 있다. 마지막으로 이야기에 맞게 미세 조정한 특수 목적 모델이라 프런티어 모델보다 작고 빠르다. 덕분에 스튜디오는 이용자가 많은 소비자용 제품도 감당할 만한 비용으로 운영할 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "최근에는 창작자가 자기 스토리 세계를 만들어 공개하고 공유하는 허브 Atlas Studio도 출시했다. Atlas Studio의 도구는 Hidden Door MCP를 거쳐 API나 AI 어시스턴트에서 쓸 수 있다."
+        }
+      ]
+    },
+    "games/games-shortcut-finder-playtest-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-header.jpg"
+        },
+        {
+          "t": "p",
+          "x": "3D 장애물 게임의 플레이 테스트를 자동으로 빠르게 돌려 의도하지 않은 지름길이 없는지 찾는 시스템이 나왔다. 스탠퍼드대학교와 Roblox Corporation 소속 Zander Majercik가 주저자로 참여한 논문 「Providing Rapid Design Feedback for 3D Obstacle Course Games Using Constrained Solvability Queries」로, 12월 1일부터 4일까지 열린 국제 학회 'SIGGRAPH Asia'에서 발표됐다."
+        },
+        {
+          "t": "p",
+          "x": "게임 제작 현장에서 '게임이 어떻게 클리어되는가'를 확인하는 일은 아직 사람의 플레이 테스트에 크게 기댄다. 연구팀이 기존 탐색 알고리즘 'Go-Explore'를 확장한 'Go-Explore Policy-Selection'을 제안한 이유다. 시작점과 골, 반드시 거쳐야 하는 지점과 통과가 금지된 영역, 점프 횟수와 제한 시간 같은 조건을 주면 클리어 방법을 찾는다. 절차적으로 생성한 코스에서 강화학습을 거친 AI의 행동도 탐색에 반영한다."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-001-1080x369.jpg",
+          "cap": "Image Credit: Zander Majercik et al."
+        },
+        {
+          "t": "p",
+          "x": "GPU 기반 시뮬레이션을 지원하는 엔진 'Madrona'를 쓰고, 결과는 『Roblox』 안에 3D 궤적으로 그린다. 8000개에 이르는 케이스를 병렬로 탐색해 60fps 실시간 게임플레이보다 약 1만4000배 효율로 테스트한다. 불과 10초 만에 누적 약 39시간 분량의 게임플레이를 시뮬레이션한다고 한다."
+        },
+        {
+          "t": "p",
+          "x": "저자들의 실험에서 시스템은 의도와 달리 벽 위를 뛰어넘을 수 있다는 점을 찾아냈다. 벽을 높이는 수정을 한 뒤에는 더는 클리어할 수 없다는 것도 다시 확인했다. 시스템이 내놓은 클리어 방법은 사람 플레이 테스터가 모두 재현해 냈다고 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483610-002-1080x719.jpg",
+          "cap": "Image Credit: Zander Majercik et al."
+        },
+        {
+          "t": "p",
+          "x": "전용 시뮬레이터에서 동작을 재현하는 방식이어서 실제 게임 고유의 버그를 파고드는 공략법까지 잡아낸다고 장담하기는 어렵다. 다만 개발자가 예상하지 못한 '지름길'을 찾아 필요할 때 막는 작업은 한결 수월해질 것이다."
+        }
+      ]
+    },
+    "games/shadowverse-wb-ai-ban": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483703-header.jpg",
+          "cap": "＊이미지 속 랭킹 1위 플레이어는 AI를 써서 랭크 매치에 도전해 여러 클래스의 레이트 1위에 올랐다고 직접 밝혔다"
+        },
+        {
+          "t": "p",
+          "x": "Cygames는 12월 9일 『Shadowverse: Worlds Beyond(섀도우버스 월즈 비욘드)』에서 AI를 활용한 게임 플레이 대응 방침을 공지했다. 랭크 매치와 대회를 가리지 않고 모든 대전 중 외부 도구를 이용한 판단 지원과 자동 조작을 금지한다. 외부 도구를 쓴 것으로 의심되는 대전을 줄이려고 사전 방지 조치를 하고, 사후 조사로 해당 이용자를 제재한다. 구체적인 탐지 방법은 회피 수단으로 쓰이지 않도록 공개하지 않는다."
+        },
+        {
+          "t": "p",
+          "x": "12월 들어 이 게임 랭크 매치에서는 AI를 써서 도전했다는 플레이어가 여러 클래스의 레이트 1위를 차지했다. SNS에서는 AI 사용의 옳고 그름과 온라인 대회를 향한 우려가 화제가 됐고, 운영 사무국은 12월 6일 사실관계를 확인하는 중이라고 발표했다."
+        },
+        {
+          "t": "p",
+          "x": "온라인 대회에서는 대전 중 외부 도구 등으로 판단 지원을 받는 행위를 막는 일이 큰 과제다. 감시 체제를 충분히 갖추기 어려운 경우도 있어, 운영 사무국은 2027년 이후 각 온라인 대회를 계속 열지까지 포함해 검토할 예정이다. 방송, 통화, 대면으로 나누는 코멘트나 대화 등은 외부 도구가 아니어서 대회처럼 명확히 금지된 상황이 아니라면 금지 대상이 아니다."
+        }
+      ]
+    },
+    "games/drunken-goddess-reflux-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/08/drunken-goddess-reflux-player-count.jpg?width=1200&quality=60&format=auto"
+        },
+        {
+          "t": "p",
+          "x": "Drunken Goddess Reflux가 12월 8일 동시 접속자 109,934명으로 최고치를 찍었다. 개발진은 앞서 출시 전에 누군가 AI로 게임을 베낄 수 있다는 우려 때문에 공개 데모를 취소했다."
+        },
+        {
+          "t": "p",
+          "x": "이 게임은 일본에서 Pukey Goddess Shot Trick이라는 이름으로 알려졌다. $4.99짜리 Steam 게임으로, 플레이어는 지옥에서 Femme Soule이라는 악마와 술 대결을 벌인다. 샷 잔마다 담긴 알코올 양이 다르고, 내 영혼을 잃기 전에 Femme가 자신의 영혼을 토해내게 만들면 된다."
+        },
+        {
+          "t": "p",
+          "x": "Alliance Arts는 10월 19일 Steam Next Fest에 맞춰 데모를 공개할 계획이었다. 하지만 누군가 AI나 다른 도구로 게임의 연출과 메커니즘을 재현할 수 있다는 우려가 나오자 제한된 온라인 플레이테스트로 방향을 틀었다. 공개 데모 영상 공유를 막으려던 제한도 팀이 집행할 여력이 없다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "출시 일주일 전 Alliance Arts는 비공식 Google Play 앱들이 게임 이미지를 무단으로 쓴다고 경고했다. Automaton West가 찾아낸 사칭 앱만 적어도 두 개였고, Alliance Arts는 Google에 연락했다고 밝혔다."
+        },
+        {
+          "t": "p",
+          "x": "Gamer가 공개한 출시 정보를 보면 Drunken Goddess Reflux는 12월 3일 Steam 위시리스트 백만 건을 넘겼다. 출시 당일에는 SteamDB에서도 Steam 최고 판매 순위 1위에 올랐다."
+        },
+        {
+          "t": "p",
+          "x": "WHO YOU라는 이름으로 활동하는 디렉터 Fuyuki Hayashi는 게임플레이에 영감을 준 작품으로 Buckshot Roulette와 Inscryption을, 비주얼 참고작으로는 Hazbin Hotel과 Helltaker를 꼽았다."
+        }
+      ]
+    },
+    "games/games-roblox-build-us": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+          "cap": "일러스트: The Verge"
+        },
+        {
+          "t": "p",
+          "x": "1.3M 명이 넘는 플레이어가 Roblox의 Build 기능으로 300,000개가 넘는 게임을 공개했다."
+        },
+        {
+          "t": "p",
+          "x": "휴대폰에서 AI 프롬프트로 게임을 만드는 Roblox의 Build 기능이 오늘부터 US에 풀린다. 대변인 Sophie Jennings에 따르면 연령 인증을 마친 9세 이상 플레이어가 이 도구를 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Roblox는 올해 초 Build를 발표하고 처음에는 New Zealand에서 alpha 버전으로 내놓았다. 이후 Canada, Singapore, Serbia, Thailand 등으로 대상 국가를 넓혔다. 회사에 따르면 1.3M 명이 넘는 플레이어가 이 도구로 300,000개가 넘는 게임을 공개했다. Roblox는 2027년 Build를 전 세계에 출시할 계획이다."
+        },
+        {
+          "t": "p",
+          "x": "Build는 최근 시장에 나온 AI-powered 게임 제작 도구 가운데 하나다. Google은 지금까지 두 가지를 내놓았다. 시월 출시한 Google Playground와 지난주 발표한 Pillowfort다. Unity와 손잡고 Unity Spark 도구도 만들었다. Meta는 게임 제작 모바일 앱 Horizon Create를 만드는 중이며, 9월 앞서 해보기(early access)로 공개했다."
+        }
+      ]
     }
   }
 }

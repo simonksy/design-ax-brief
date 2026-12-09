@@ -9570,6 +9570,104 @@
           "x": "State Attorney General Rob Bonta called the bill a “Day One policy” for the incoming Legislature. While Bonta welcomes federal action on AI regulation, he doesn’t expect any from the Trump administration."
         }
       ]
+    },
+    "politics/politics-cma-meta-whatsapp-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The Competition and Markets Authority (CMA) on 9 December launched an investigation into whether Meta has imposed restrictions on rival AI agents being used via WhatsApp, and told Meta it is minded to impose interim measures to prevent those restrictions while the investigation takes place."
+        },
+        {
+          "t": "p",
+          "x": "Meta launched its own AI agent, Muse, in the UK on 23 November 2026 with prominent access to WhatsApp users, while taking steps to reverse and prohibit access for a number of competing agents. The CMA is concerned Meta may be abusing a dominant position and is using its Competition Act 1998 powers; the European Commission is also investigating Meta over similar concerns."
+        },
+        {
+          "t": "p",
+          "x": "“We’re concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp,” said CMA Chief Executive Sarah Cardell. Interim measures would require Meta to offer the terms previously in place. No decision has yet been made on whether Meta has broken the law; the CMA will consider representations from Meta first."
+        }
+      ]
+    },
+    "politics/politics-hawley-datacenter-moratorium": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "U.S. Senator Josh Hawley (R-Mo.) introduced legislation to impose a one-year moratorium on AI data centers unless they meet five conditions. His office describes him as the first Senate Republican to call for an AI data center moratorium."
+        },
+        {
+          "t": "p",
+          "x": "“We have seen a massive buildout of AI data centers in communities across the nation. Yet American families bear the burden of high utility bills,” said Hawley. “We need a federal AI data center moratorium until Congress passes a bill of rights giving taxpayers guarantees of no rate increases.”"
+        },
+        {
+          "t": "p",
+          "x": "The Moratorium on AI Data Centers Act would pause construction of new AI data centers or upgrades of existing ones unless they meet: ratepayer protection (utility costs covered for the life of the service agreement); landowner compensation of 150% of fair market value for eminent domain takings; community input hearings led by local or state government; public disclosure of all financial incentives; and a prohibition on soliciting non-disclosure agreements that keep residents from examining the project before approval."
+        }
+      ]
+    },
+    "politics/politics-kr-ai-basic-act-revision": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+          "cap": "Generative AI image"
+        },
+        {
+          "t": "p",
+          "x": "A study group on improving the AI Basic Act, run by the Ministry of Science and ICT for about 8 months and chaired by Konkuk University professor Lee Sang-yong, has prepared a draft revision that tidies up terms used inconsistently across the law and keeps minimal regulation of general-purpose AI."
+        },
+        {
+          "t": "p",
+          "x": "The group agreed to clarify terms whose concepts and boundaries are vague, such as AI developers, deploying businesses and users, while keeping the existing principle of 'minimal regulation, maximum promotion.' On legislating agentic AI, it decided to respond first on the basis of the current law. Some, however, say that because provisions on agents are lacking, ways to close the legal and institutional gaps should be considered."
+        },
+        {
+          "t": "p",
+          "x": "Industry has pointed out that the fine provisions of up to 3000만원 do not take company size into account, and some say the guidance period of at least 1 year should be extended. A ministry official said, “We plan to hold a public hearing soon to hear opinions on improving the system.”"
+        }
+      ]
+    },
+    "politics/politics-ndaa-ai-chip-exports": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A Republican US congressman on Tuesday released the text of a more than 4,000-page annual US defense bill that would tighten China’s access to AI chips and codify a ban on Chinese vehicles in the US. China’s foreign ministry expressed opposition to the bill’s “negative China-related content.”"
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+          "cap": "The Nvidia logo is seen during the Adopt AI International Summit Palais in Paris on Friday. Photo: Reuters"
+        },
+        {
+          "t": "p",
+          "x": "The bill, which the House could vote on as soon as this week, includes measures to give Congress power over advanced chip exports, new requirements for businesses to track their chips to combat smuggling, and the MATCH Act, which would push US allies to restrict more sales of chipmaking equipment to China."
+        },
+        {
+          "t": "p",
+          "x": "Chris McGuire, a former National Security Council official under Joe Biden, said the legislation would ban the export of Nvidia’s Blackwell chips to China for the next 18 months and require the Commerce Department to issue a license requirement for remote access to AI chips. The bill also bans Chinese vehicles in the US until at least 2042."
+        }
+      ]
+    },
+    "politics/uk-osa-chatbot-consultation": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Children, parents and families will have more protection from illegal content created by AI chatbots, under proposals to strengthen online safety laws. Some AI chatbots are already covered by the Online Safety Act, for example where they search the internet or let users share content. Others are not, such as a standalone chatbot that generates its own responses without searching the live internet and does not let users share them."
+        },
+        {
+          "t": "p",
+          "x": "The government took the power to close this gap in the Crime and Policing Act 2026. The consultation asks which services should be covered and what they should be required to do, including image, video and audio generators and tools that act on a user’s behalf."
+        },
+        {
+          "t": "p",
+          "x": "Online Safety Minister Ian Murray said: “Parents shouldn’t have to wonder what an AI chatbot is saying to their child behind a closed door.” Earlier this year Ofcom opened an investigation into X over sexualised images created by Grok, but could not investigate the standalone Grok service in the same way. Once in scope, providers must assess and reduce the risk of illegal content; Ofcom can fine up to £18 million or 10% of qualifying worldwide revenue."
+        },
+        {
+          "t": "p",
+          "x": "A new AI Labelling Taskforce, chaired by Professor John Collomosse, will look at how AI content is presented and labelled online. The consultation closes on 26 January 2027."
+        }
+      ]
     }
   }
 }

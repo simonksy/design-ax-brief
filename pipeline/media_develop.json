@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "develop",
   "media": [
     {
-      "id": "develop-copilot-fusion",
-      "type": "image",
-      "src": "pipeline/media/develop-copilot-fusion.jpg"
+      "id": "vscode-1150-agents-window",
+      "type": "video",
+      "src": "pipeline/media/vscode-1150-agents-window.mp4",
+      "poster": "pipeline/media/vscode-1150-agents-window.jpg"
     },
     {
-      "id": "develop-gemini-coding-api-price",
+      "id": "jetbrains-kite-slack-agent",
       "type": "image",
-      "src": "pipeline/media/develop-gemini-coding-api-price.jpg"
+      "src": "pipeline/media/jetbrains-kite-slack-agent.png"
     },
     {
-      "id": "develop-sqlite-ai-assisted",
+      "id": "paypal-mcp-gateway-scale",
       "type": "image",
-      "src": "pipeline/media/develop-sqlite-ai-assisted.jpg"
+      "src": "pipeline/media/paypal-mcp-gateway-scale.png"
     },
     {
-      "id": "develop-claude-code-prompt-cut",
+      "id": "github-malicious-repos-agent-configs",
       "type": "image",
-      "src": "pipeline/media/develop-claude-code-prompt-cut.jpg"
+      "src": "pipeline/media/github-malicious-repos-agent-configs.jpg"
     },
     {
-      "id": "develop-workload-authorization-grant",
+      "id": "alpine-linux-ai-code-policy",
       "type": "image",
-      "src": "pipeline/media/develop-workload-authorization-grant.png"
+      "src": "pipeline/media/alpine-linux-ai-code-policy.jpg"
     }
   ]
 }

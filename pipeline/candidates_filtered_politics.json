@@ -1,84 +1,194 @@
 {
   "section": "politics",
-  "now_iso": "2026-12-08T22:01:12Z",
+  "now_iso": "2026-12-09T22:01:08Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content",
-      "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
-      "source": "GOV.UK (DSIT)",
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "source": "NIST",
+      "published_iso": "2026-12-09T07:00:00-05:00",
+      "excerpt": "NIST released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0, and opened it for public comment.",
+      "og_image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo",
+      "axis": "policy_regulation",
       "category": "politics",
-      "published_iso": "2026-12-08T09:30:08+00:00",
-      "excerpt": "UK government opens a seven-week consultation on using powers to bring standalone AI chatbots into scope of the Online Safety Act's illegal-content duties and to update those duties.",
-      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+      "history_match": {
+        "score": 0.199,
+        "date": "2026-11-11",
+        "url": "https://www.rapporteur.com/news/commission-updates-election-guidelines-for-ai-deepfake-risks/",
+        "title": "Commission updates election guidelines for AI, deepfake risks",
+        "band": "related"
+      }
     },
     {
-      "title": "Progress report: illegal AI-generated harms",
-      "url": "https://www.gov.uk/government/publications/progress-report-illegal-ai-generated-harms",
-      "source": "GOV.UK",
+      "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+      "source": "GOV.UK (Competition and Markets Authority)",
+      "published_iso": "2026-12-09T15:13:07+00:00",
+      "excerpt": "The UK CMA opened a Competition Act investigation into whether Meta broke competition law by restricting rival AI agents from the WhatsApp Business API; CEO Sarah Cardell said interim measures to restore access are possible. Meta says there is no reason for the CMA to intervene.",
+      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "axis": "policy_regulation",
       "category": "politics",
-      "published_iso": "2026-12-08T09:30:33+00:00",
-      "excerpt": "Report presented to Parliament under section 249 of the Crime and Policing Act 2026 on progress against illegal AI-generated harms, published alongside the AI chatbot Online Safety Act consultation.",
-      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+      "history_match": {
+        "score": 0.163,
+        "date": "2026-11-25",
+        "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/statement-on-uk-launch-of-meta-muse/",
+        "title": "Statement on UK launch of Meta Muse",
+        "band": "related"
+      }
     },
     {
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "title": "Hawley Introduces AI Data Center Moratorium Bill to Protect American Families",
+      "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+      "source": "U.S. Senate (Sen. Josh Hawley)",
+      "published_iso": "2026-12-09T19:09:43+00:00",
+      "excerpt": "The Moratorium on AI Data Centers Act would impose a one-year moratorium on new or upgraded AI data centers unless they meet five conditions: ratepayer protection, 150% landowner compensation for eminent-domain takings, community hearings, public disclosure of incentives, and a ban on NDAs.",
+      "og_image": null,
+      "axis": "geopolitics",
+      "category": "politics"
+    },
+    {
+      "title": "US defense bill would restrict AI exports to China",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
+      "source": "Taipei Times (Reuters)",
+      "published_iso": "2026-12-10T00:00:00+08:00",
+      "excerpt": "House Republicans released the 4,000-plus-page FY2027 NDAA text that would give Congress a say over advanced AI chip exports, require chip tracking to curb smuggling, and include the MATCH Act pressing allies to restrict chipmaking-tool sales to China; China's foreign ministry voiced opposition.",
+      "og_image": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+      "axis": "geopolitics",
+      "category": "politics",
+      "history_match": {
+        "score": 0.215,
+        "date": "2026-12-01",
+        "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/",
+        "title": "EU rallies behind Dutch in opposing US chip export bill",
+        "band": "related"
+      }
+    },
+    {
+      "title": "AI기본법 '용어 정비·최소규제 유지' 가닥…에이전트는 현재 법제로",
+      "url": "https://www.etnews.com/20261209000326",
+      "source": "전자신문",
+      "published_iso": "2026-12-09T14:27:21+09:00",
+      "excerpt": "과기정통부 AI기본법 제도개선 연구반이 법령상 혼재된 용어를 정리하고 범용 AI 최소규제를 유지하는 정비안 초안을 마련했다. AI 에이전트는 현행 법제로 다루는 방향이다.",
+      "og_image": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+      "axis": "policy_regulation",
+      "category": "politics"
+    },
+    {
+      "title": "[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정",
+      "url": "https://www.etnews.com/20261209000404",
+      "source": "전자신문",
+      "published_iso": "2026-12-09T15:52:59+09:00",
+      "excerpt": "한국지역정보개발원이 발주한 차세대 지방행정공통시스템 사업에 AI 코딩 에이전트의 개발 생산성(인력·기간·코드 품질·비용)을 측정하는 과업이 처음 반영됐다. 공공 SW 대가 산정 기준의 참고 사례가 될 전망이다.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.3a829a281049466a9714ca60239c11fa_P1.png",
+      "axis": "policy_regulation",
+      "category": "politics"
+    },
+    {
+      "title": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
+      "url": "https://www.yna.co.kr/view/AKR20261209170200017",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-09T18:39:32+09:00",
+      "excerpt": "정부가 추진하는 전 국민 무료 AI 서비스 '모두의 AI'가 15일 정식 출시를 앞두고 14일 처음 공개된다.",
+      "og_image": "https://img3.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090407160001300_P4.jpg",
+      "axis": "geopolitics",
+      "category": "politics"
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
       "source": "The Verge",
+      "published_iso": "2026-12-09T12:00:00+00:00",
+      "excerpt": "Gov. Kathy Hochul says her team used AI to find outdated and burdensome rules, fees and fines, producing more than 500 regulatory reforms in under six months.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "axis": "policy_regulation",
       "category": "politics",
-      "published_iso": "2026-12-08T19:40:46+00:00",
-      "excerpt": "A superseding indictment unsealed in S.D.N.Y. names Megaspeed and adds Chinese executive Shuwei 'Sam' Shao to the case against two former Super Micro executives accused of diverting Nvidia GPU servers to China without a license.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0%2C10.729595992589%2C100%2C78.540808014822&w=1200",
       "history_match": {
-        "score": 0.261,
-        "date": "2026-12-04",
-        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-        "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
+        "score": 0.171,
+        "date": "2026-11-24",
+        "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-bill-that-would-have-required-ai-accuracy-warnings",
+        "title": "NY Gov. Hochul vetoes bill that would have required AI accuracy warnings",
         "band": "related"
       }
     },
     {
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "source": "Ars Technica",
-      "category": "politics",
-      "published_iso": "2026-12-08T19:22:29+00:00",
-      "excerpt": "The New York Times filed a copyright suit against SpaceX's AI unit over Grok, alleging it copies and reconstructs Times reporting in real time; the paper seeks destruction of Grok models trained on its articles.",
-      "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
-      "history_match": {
-        "score": 0.254,
-        "date": "2026-11-24",
-        "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-        "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-        "band": "related"
-      }
+      "title": "Ribera puts EU antitrust crosshairs on AI agents",
+      "url": "https://www.rapporteur.com/news/ribera-puts-eu-antitrust-crosshairs-on-ai-agents/",
+      "source": "Rapporteur (Euractiv)",
+      "published_iso": "2026-12-08T12:54:20+01:00",
+      "excerpt": "EU Competition Commissioner Teresa Ribera said more DMA and antitrust investigations into AI agents are coming, warning Big Tech gatekeepers not to force users onto their own assistants.",
+      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2308132617-1182x788.jpg",
+      "axis": "policy_regulation",
+      "category": "politics"
+    },
+    {
+      "title": "EU to combat AI-generated antisemitism",
+      "url": "https://www.rapporteur.com/news/eu-to-combat-ai-generated-antisemitism/",
+      "source": "Rapporteur (Euractiv)",
+      "published_iso": "2026-12-08T10:30:35+01:00",
+      "excerpt": "Ursula von der Leyen announced a 2027 Commission programme targeting AI-driven antisemitism; a Commission official said experts will be convened to stress-test AI models for bias and safeguard failures.",
+      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2306499462.jpg",
+      "axis": "elections_public_opinion",
+      "category": "politics"
+    },
+    {
+      "title": "Exclusive: Trump's AI hiring push for cyber pros",
+      "url": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
+      "source": "Axios",
+      "published_iso": "2026-12-09T10:00:06+00:00",
+      "excerpt": "OPM is recruiting cybersecurity software engineers through its U.S. Tech Force initiative to evaluate vulnerabilities in federal systems and build AI-enabled cyber protections.",
+      "og_image": "https://images.axios.com/YpSlNSPO36zfhcM9n9z7TVfkLiY=/1920x1080/smart/2025/05/12/180246-1747072966257.jpg",
+      "axis": "policy_regulation",
+      "category": "politics"
+    },
+    {
+      "title": "NSA says it's collaborating with AI labs against foreign threats",
+      "url": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
+      "source": "Axios",
+      "published_iso": "2026-12-08T16:30:14+00:00",
+      "excerpt": "In a statement to Axios, the NSA said it is collaborating with AI labs to defend against foreign intelligence threats actively targeting their models, research and people, and denied it is slowing technology advances.",
+      "og_image": "https://images.axios.com/5qmf7FPqeOioVesEC5D7EIgI-c4=/1920x1080/smart/2020/07/14/221817-1594765097189.jpg",
+      "axis": "geopolitics",
+      "category": "politics"
+    },
+    {
+      "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+      "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+      "source": "The Decoder",
+      "published_iso": "2026-12-09T19:14:55+00:00",
+      "excerpt": "Citing The Washington Post, the CIA is sharing top-secret intelligence on China's AI research with OpenAI, Anthropic and Google through a newly created unit, breaking a longstanding rule against sharing espionage findings with private firms.",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/cia_ai_secrets.jpg",
+      "axis": "geopolitics",
+      "category": "politics"
     },
     {
       "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
       "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
       "source": "BBC News",
-      "category": "politics",
-      "published_iso": "2026-12-07T23:09:48.818Z",
-      "excerpt": "House committees published the transcript of Nvidia general counsel Tim Teter's closed-door testimony, revealing 'non-public' conditions Nvidia accepted from Chinese regulators for the Mellanox deal and no 'red flags' flagged on Megaspeed.",
+      "published_iso": "2026-12-07T23:09:48+00:00",
+      "excerpt": "Nvidia general counsel Tim Teter was questioned by Congress over non-public conditions the company agreed with China when acquiring Israeli firm Mellanox.",
       "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+      "axis": "geopolitics",
+      "category": "politics",
       "history_match": {
-        "score": 0.17,
-        "date": "2026-11-21",
-        "url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
-        "title": "California investigates Nvidia over whether chip exports ended up in China",
+        "score": 0.169,
+        "date": "2026-11-16",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
+        "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
         "band": "related"
       }
     },
     {
-      "title": "ChatGPT told Tumbler Ridge shooter she was 'red-zone risk' for homicide ahead of shooting",
+      "title": "ChatGPT told Tumbler Ridge shooter she was a 'red-zone risk,' assured her 'no sirens': court docs",
       "url": "https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-shooting-chatlogs-9.7452743",
       "source": "CBC News",
-      "category": "politics",
-      "published_iso": "2026-12-08T17:43:04.071Z",
-      "excerpt": "Newly unredacted filings in the consolidated In re Tumbler Ridge Shooting litigation (N.D. Cal.) quote the shooter's ChatGPT conversations; OpenAI's weekend filings cite 1,800+ refusals as it seeks dismissal.",
+      "published_iso": "2026-12-08T17:43:04+00:00",
+      "excerpt": "Newly unredacted court filings in the U.S. suits against OpenAI (amended complaints due 12-8) detail the Tumbler Ridge shooter's ChatGPT conversations from 2023 until the February shooting.",
       "og_image": "https://i.cbc.ca/ais/0ece7431-0a29-4307-8185-7fa1c65885dc,1796751567824/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C656%2C3000%2C1687%29%3BResize%3D620",
+      "axis": "policy_regulation",
+      "category": "politics",
       "history_match": {
-        "score": 0.396,
+        "score": 0.378,
         "date": "2026-12-06",
         "url": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
         "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
@@ -86,111 +196,56 @@
       }
     },
     {
-      "title": "EU plans carve-outs on AI monitoring of workers' 'brain data'",
-      "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
-      "source": "POLITICO Europe",
-      "category": "politics",
-      "published_iso": "2026-12-08T14:17:01+00:00",
-      "excerpt": "Drafts of the Commission's upcoming Quality Jobs Act would let employers use brain-scanning devices to monitor fatigue but not productivity, setting limits on AI-driven algorithmic management of workers.",
-      "og_image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/08/GettyImages-2307474077-scaled.jpg"
+      "title": "AI-based antitrust suit filed against nation's largest health insurers",
+      "url": "https://www.courthousenews.com/ai-based-antitrust-suit-filed-against-nations-largest-health-insurers/",
+      "source": "Courthouse News Service",
+      "published_iso": "2026-12-08T10:55:00-08:00",
+      "excerpt": "OrthoLoneStar sued Aetna, Cigna, Wellpoint and HCSC, alleging they used the AI platform Lyric to deny or cut payments in a hub-and-spoke price-fixing cartel; the complaint leans on Third Circuit precedent on algorithmic collusion.",
+      "og_image": null,
+      "axis": "policy_regulation",
+      "category": "politics"
     },
     {
-      "title": "Ribera puts EU antitrust crosshairs on AI agents",
-      "url": "https://www.rapporteur.com/news/ribera-puts-eu-antitrust-crosshairs-on-ai-agents/",
-      "source": "Rapporteur (Euractiv)",
-      "category": "politics",
-      "published_iso": "2026-12-08T12:54:20+01:00",
-      "excerpt": "EU Competition Commissioner Teresa Ribera said in a Brussels speech that more DMA and antitrust investigations targeting gatekeepers' control over AI agents are on the way.",
-      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2308132617-1182x788.jpg"
+      "title": "British AI hardware pioneers backed with over £140 million in further support for industries of the future",
+      "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+      "source": "GOV.UK (DSIT)",
+      "published_iso": "2026-12-07T09:15:01+00:00",
+      "excerpt": "The UK government is backing three British AI-chip companies with over £140 million, with 450 jobs expected in AI hardware.",
+      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "axis": "geopolitics",
+      "category": "politics"
     },
     {
-      "title": "EU to combat AI-generated antisemitism",
-      "url": "https://www.rapporteur.com/news/eu-to-combat-ai-generated-antisemitism/",
-      "source": "Rapporteur (Euractiv)",
-      "category": "politics",
-      "published_iso": "2026-12-08T10:30:35+01:00",
-      "excerpt": "Commission President von der Leyen announced a 2027 programme targeting AI-driven antisemitism; a Commission official said experts will stress-test AI models to find where bias safeguards fail.",
-      "og_image": "https://www.rapporteur.com/content/uploads/2026/12/GettyImages-2306499462.jpg"
+      "title": "Mayors handed £9m to fix everyday problems with AI and tech",
+      "url": "https://www.gov.uk/government/news/mayors-handed-9m-to-fix-everyday-problems-with-ai-and-tech",
+      "source": "GOV.UK",
+      "published_iso": "2026-12-09T00:01:03+00:00",
+      "excerpt": "UK local mayors receive a £9m fund to explore how AI and data can improve local public services.",
+      "og_image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "axis": "policy_regulation",
+      "category": "politics"
     },
     {
-      "title": "Korea's national AI datacenter cracked through an insecure Nvidia driver",
+      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
       "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
       "source": "The Register",
+      "published_iso": "2026-12-08T01:44:54+00:00",
+      "excerpt": "A hypervisor at NHN Cloud's national AI datacenter in Korea was breached via an insecure Nvidia driver, with guest VMs behaving oddly.",
+      "og_image": "https://image.theregister.com/5315184.jpg?imageId=5315184&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "axis": "geopolitics",
       "category": "politics",
-      "published_iso": "2026-12-08T01:44:54.000Z",
-      "excerpt": "Attackers breached the hypervisor at NHN Cloud, which hosts South Korea's national AI datacenter, through an insecure Nvidia driver, after which guest VMs began behaving oddly.",
-      "og_image": "https://image.theregister.com/5315184.jpg?imageId=5315184&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-    },
-    {
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "source": "The Verge",
-      "category": "politics",
-      "published_iso": "2026-12-08T21:31:00+00:00",
-      "excerpt": "Anthropic restricted cryptanalysis research that could crack encryption across its Claude models; the new safeguards apply to Claude Opus 5.5, Fable 5.2 and Mythos 5.2.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "history_match": {
-        "score": 0.224,
-        "date": "2026-12-06",
-        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
-        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "score": 0.159,
+        "date": "2026-11-28",
+        "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
+        "title": "UK government rejects national consultation on AI datacenters",
         "band": "related"
       }
-    },
-    {
-      "title": "AI 부정행위시 수능 10년 응시제한·도현이법 법사위 통과(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261208102851001",
-      "source": "연합뉴스",
-      "category": "politics",
-      "published_iso": "2026-12-08T18:29:46+09:00",
-      "excerpt": "수능에서 AI 기기 활용 등 중대한 부정행위를 한 수험생의 응시 자격을 10년간 정지하는 고등교육법 개정안이 8일 국회 법제사법위원회를 통과했다.",
-      "og_image": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120808280001300_P4.jpg",
-      "history_match": {
-        "score": 0.367,
-        "date": "2026-12-01",
-        "url": "https://www.yna.co.kr/view/AKR20261130084951001",
-        "title": "수능 부정행위시 응시제한 '1년→10년' 법안…교육위 소위 통과(종합)",
-        "band": "related"
-      }
-    },
-    {
-      "title": "AI 부정행위 세무사 수석 합격 취소…추가 합격자 없어(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261208152552002",
-      "source": "연합뉴스",
-      "category": "politics",
-      "published_iso": "2026-12-08T16:52:20+09:00",
-      "excerpt": "AI를 이용해 세무사 시험에서 부정행위를 했다고 자수한 수석 합격자의 합격이 공식 취소됐다. 추가 합격자는 없다.",
-      "og_image": "https://img8.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120303180001301_P4.jpg",
-      "history_match": {
-        "score": 0.175,
-        "date": "2026-11-16",
-        "url": "https://www.etnews.com/20261115000178",
-        "title": "정부, 올해 국가자격시험 전수조사 실시…세무사 시험 부정행위자는 5년간 응시 제한",
-        "band": "related"
-      }
-    },
-    {
-      "title": "軍, AI·우주·유무인체계 청사진…강신철 \"AI, 핵 능가 억제력\"(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261208067451504",
-      "source": "연합뉴스",
-      "category": "politics",
-      "published_iso": "2026-12-08T17:04:04+09:00",
-      "excerpt": "국방부가 AI·우주·유무인복합전투체계를 중심으로 군사력을 건설하겠다는 중장기 청사진을 발표했다.",
-      "og_image": "https://img5.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120810700006002_P4.jpg"
-    },
-    {
-      "title": "과기정통부, 엔비디아와 AI-RAN 개방형 거점 구축",
-      "url": "https://www.etnews.com/20261208000108",
-      "source": "전자신문",
-      "category": "politics",
-      "published_iso": "2026-12-08T16:00:00+09:00",
-      "excerpt": "과기정통부가 엔비디아와 지능형 기지국(AI-RAN) 개방형 연구·실증 거점 구축 협약을 맺었다. 엔비디아가 장비를 현물 지원하고 정부는 R&D·실증사업을 연계한다.",
-      "og_image": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.2f2d891c7d3b48d98c173fe3a56de639_P1.jpg"
     }
   ],
   "dedup": {
     "dropped": 2,
-    "kept": 15,
+    "kept": 19,
     "against_days": 5
   },
   "story_dedup": {
@@ -200,31 +255,6 @@
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-09",
-      "title": "State to scrap ticketless AI parking fines following errors",
-      "url": "https://7news.com.au/news/ticketless-ai-parking-fines-to-be-scrapped-under-south-australia-overhaul-c-23131921"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Foster bill would bolster tech use to monitor AI financial risks",
-      "url": "https://rollcall.com/2026/11/06/foster-bill-would-bolster-tech-use-to-monitor-ai-financial-risks/"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "AP sources: Staff at U.S. center for AI safety are reporting to the White House, raising independence concerns",
-      "url": "https://www.pbs.org/newshour/politics/staff-at-u-s-center-for-ai-safety-are-reporting-to-the-white-house-raising-independence-concerns"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Singapore authorities urge strict limits on AI agent autonomy, access to personal accounts",
-      "url": "https://www.straitstimes.com/tech/singapore-authorities-urge-strict-limits-on-ai-agent-autonomy-access-to-personal-accounts"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Russia and US seek to block plan for binding rules on autonomous weapons",
-      "url": "https://www.theguardian.com/world/2026/nov/06/autonomous-weapons-ai-russia-us-binding-rules"
-    },
     {
       "date": "2026-11-10",
       "title": "AI 안경 쓰고 시험 치다 적발된 중·고생 4명…전원 0점 처리",
@@ -949,6 +979,31 @@
       "date": "2026-12-08",
       "title": "공공기관 'AI 커닝' 막는다…채용시험 응시자 전원 금속탐지",
       "url": "https://www.yna.co.kr/view/AKR20261207128700002"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content",
+      "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "EU plans carve-outs on AI monitoring of workers' 'brain data'",
+      "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "AI 부정행위시 수능 10년 응시제한·도현이법 법사위 통과(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261208102851001"
     }
   ]
 }

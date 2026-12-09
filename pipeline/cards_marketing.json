@@ -1,353 +1,483 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "marketing",
   "cards": [
     {
-      "id": "adora-creative-agent-beta",
-      "source_lang": "en",
+      "id": "cafe24-chatgpt-ads-console",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Adora 에이전트가\n광고 초안 쓰고 승인 대기",
-      "body": "Adora 베타 에이전트가 네 플랫폼 광고를 보고 새 소재를 만들어 승인에 부친다.",
-      "mini_headline": "Adora 에이전트, 다음 광고 초안",
+      "headline": "카페24 쇼핑몰서\n챗GPT 광고 직접 집행",
+      "body": "상품 정보가 자동 연동돼 카페24 관리자에서 챗GPT 광고를 바로 집행한다.",
+      "mini_headline": "카페24 챗GPT 광고",
       "tool": "Marketing",
-      "source": "PPC Land",
-      "url": "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261209000368",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+            "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+            "cap": "〈자료 카페24〉"
           },
           {
             "t": "p",
-            "x": "대형 브랜드에 AI 퍼포먼스 마케팅 플랫폼을 파는 시애틀 기업 Adora가 오늘 Ask Adora를 발표했다. 광고 분석, 브리프 작성, 새 크리에이티브 생성과 검수, 출시 준비까지를 역할이 더 좁은 AI 에이전트들에게 나눠 맡기는 에이전트다. 아직 베타라 기존 Adora 고객만 쓸 수 있고, Meta·TikTok·Pinterest·Reddit 계정 위에서 돌아간다."
+            "x": "카페24를 이용하는 온라인 쇼핑몰 사업자가 별도 광고 관리 페이지에 접속하지 않고도 챗GPT 광고를 직접 집행할 수 있게 됐다. 카페24는 자사 플랫폼 기반 쇼핑몰에서 챗GPT 광고 캠페인을 생성·운영할 수 있는 '챗GPT 광고' 서비스를 선보였다고 9일 밝혔다."
           },
           {
             "t": "p",
-            "x": "요청을 받으면 브랜드 계정의 광고를 하나도 빠짐없이 크리에이티브 속성 단위까지 뜯어보고 다음에 만들 것을 추천한 뒤 브리프를 쓴다. 이어 브랜드 가이드라인에 맞춘 변형안을 만들고 이미지마다 실제 제품과 대조해 문제를 찾아 고친다. 카피는 미디어 플랜에 맞춰 쓰고, 광고는 승인 대기 상태로 올려 둔다."
+            "x": "이번 서비스는 기존 쇼핑몰 운영 환경에 생성형 인공지능(AI) 광고 기능을 통합한 것이 특징이다. 상품 정보 연동부터 광고 캠페인 생성·집행, 성과 관리까지 카페24 쇼핑몰 관리자 페이지에서 처리할 수 있다."
           },
           {
             "t": "p",
-            "x": "발표문은 \"대부분의 마케팅 팀은 성과 데이터를 갖고 있지만, 인사이트를 실행으로 옮기는 데 몇 주가 걸릴 수 있다\"고 밝혔다. Marco Matos CEO는 \"Ask Adora는 일 자체만이 아니라 그 일을 누가 할 수 있는지까지 바꾸고 있다\"고 말했다."
+            "x": "챗GPT 광고는 이용자가 AI와 대화하며 정보를 탐색하는 과정에서 관련 상품이나 서비스를 노출하는 광고다. 기존 검색어나 피드 노출 중심의 광고와 달리 이용자의 대화 맥락에 맞춰 상품을 제안하는 방식이다."
           },
           {
             "t": "p",
-            "x": "Adora에 따르면 Ask Adora는 광고를 스스로 게재하거나 중단하지 않고 예산도 옮기지 않는다. 에이전트는 준비해 올려 두고, 내보내는 일은 사람이 한다. Allison Light 제품 총괄은 \"Ask Adora가 맥락을 가져오고, 방향은 사람이 정한다\"고 말했다."
+            "x": "이용 방법도 간소화했다. 카페24 쇼핑몰 관리자에서 챗GPT 광고 계정을 연결하면 상품명·가격·이미지 등 쇼핑몰에 등록된 정보가 자동으로 연동된다. 상품 정보가 변경되면 광고에 활용되는 데이터도 주기적으로 업데이트된다."
           },
           {
             "t": "p",
-            "x": "발표에는 가격도, 제품 QA 오류율도, Ask Adora의 성과 수치도 없다. 베타 기간에는 무료로 쓴다."
+            "x": "사업자는 연동된 상품을 바탕으로 광고명과 일일 예산, 종료일, 광고 목표 등을 설정할 수 있다. 광고는 오픈AI의 심사를 거쳐 승인되면 챗GPT에 노출된다. 심사 중·집행 중·일시 중지·종료 등 캠페인 상태도 쇼핑몰 관리자에서 확인할 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "광고 성과 분석 기능도 제공한다. 노출·클릭·광고비·구매 건수·매출액·광고비 대비 매출액(ROAS) 등 주요 지표를 확인할 수 있다. 사업자는 이를 활용해 광고 효율을 분석하고 운영 전략을 조정할 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "이재석 카페24 대표는 “AI를 통해 상품을 탐색하고 비교하는 소비자가 늘어나는 것은 카페24와 온라인 사업자 모두에게 새로운 성장 기회”라면서 “카페24의 커머스 인프라가 변화하는 시장 환경에서도 고객의 사업 경쟁력으로 이어질 수 있도록 플랫폼 역량을 지속 강화하겠다”고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "한편 카페24는 이번 서비스를 시작으로 생성형 AI 기반 판매·마케팅 채널과의 연동을 확대한다. 온라인 사업자가 기존 자사몰 운영 환경에서 다양한 AI 마케팅 서비스를 활용할 수 있도록 지원한다는 방침이다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Adora's agent drafts your\nnext ad, then waits for a yes",
-          "body": "Adora's beta agent reviews a brand's ads across four platforms, drafts the next creative and holds it for sign-off.",
-          "mini_headline": "Adora's agent drafts the next ad",
+        "ko": {
+          "headline": "카페24 쇼핑몰서\n챗GPT 광고 직접 집행",
+          "body": "상품 정보가 자동 연동돼 카페24 관리자에서 챗GPT 광고를 바로 집행한다.",
+          "mini_headline": "카페24 챗GPT 광고",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+                "cap": "〈자료 카페24〉"
               },
               {
                 "t": "p",
-                "x": "Adora, a Seattle company that sells an AI performance marketing platform to large brands, today announced Ask Adora, an agent that directs a set of narrower AI agents through the work of analyzing ads, writing briefs, generating new creative, checking it and staging it for launch. The product is in beta and open only to current Adora customers, and it works from Meta, TikTok, Pinterest and Reddit accounts."
+                "x": "카페24를 이용하는 온라인 쇼핑몰 사업자가 별도 광고 관리 페이지에 접속하지 않고도 챗GPT 광고를 직접 집행할 수 있게 됐다. 카페24는 자사 플랫폼 기반 쇼핑몰에서 챗GPT 광고 캠페인을 생성·운영할 수 있는 '챗GPT 광고' 서비스를 선보였다고 9일 밝혔다."
               },
               {
                 "t": "p",
-                "x": "Once asked, it analyzes every ad in a brand's account down to the creative attribute, recommends what to make next and writes the brief. It then generates variants that follow the brand's guidelines, checks every image against the real product, fixes what it finds, writes copy from the media plan and stages the ads for approval."
+                "x": "이번 서비스는 기존 쇼핑몰 운영 환경에 생성형 인공지능(AI) 광고 기능을 통합한 것이 특징이다. 상품 정보 연동부터 광고 캠페인 생성·집행, 성과 관리까지 카페24 쇼핑몰 관리자 페이지에서 처리할 수 있다."
               },
               {
                 "t": "p",
-                "x": "\"Most marketing teams have performance data, but turning insights into action can take weeks,\" the announcement states. CEO Marco Matos: \"Ask Adora is transforming not just the work, but who gets to do the work.\""
+                "x": "챗GPT 광고는 이용자가 AI와 대화하며 정보를 탐색하는 과정에서 관련 상품이나 서비스를 노출하는 광고다. 기존 검색어나 피드 노출 중심의 광고와 달리 이용자의 대화 맥락에 맞춰 상품을 제안하는 방식이다."
               },
               {
                 "t": "p",
-                "x": "Ask Adora does not publish ads, pause ads or move budget on its own, according to Adora. The agents prepare and stage; a person releases. Head of product Allison Light: \"Ask Adora brings the context, direction is human.\""
+                "x": "이용 방법도 간소화했다. 카페24 쇼핑몰 관리자에서 챗GPT 광고 계정을 연결하면 상품명·가격·이미지 등 쇼핑몰에 등록된 정보가 자동으로 연동된다. 상품 정보가 변경되면 광고에 활용되는 데이터도 주기적으로 업데이트된다."
               },
               {
                 "t": "p",
-                "x": "The announcement gives no price, no error rates for product QA and no performance figures for Ask Adora; features are free during the beta."
+                "x": "사업자는 연동된 상품을 바탕으로 광고명과 일일 예산, 종료일, 광고 목표 등을 설정할 수 있다. 광고는 오픈AI의 심사를 거쳐 승인되면 챗GPT에 노출된다. 심사 중·집행 중·일시 중지·종료 등 캠페인 상태도 쇼핑몰 관리자에서 확인할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "광고 성과 분석 기능도 제공한다. 노출·클릭·광고비·구매 건수·매출액·광고비 대비 매출액(ROAS) 등 주요 지표를 확인할 수 있다. 사업자는 이를 활용해 광고 효율을 분석하고 운영 전략을 조정할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "이재석 카페24 대표는 “AI를 통해 상품을 탐색하고 비교하는 소비자가 늘어나는 것은 카페24와 온라인 사업자 모두에게 새로운 성장 기회”라면서 “카페24의 커머스 인프라가 변화하는 시장 환경에서도 고객의 사업 경쟁력으로 이어질 수 있도록 플랫폼 역량을 지속 강화하겠다”고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "한편 카페24는 이번 서비스를 시작으로 생성형 AI 기반 판매·마케팅 채널과의 연동을 확대한다. 온라인 사업자가 기존 자사몰 운영 환경에서 다양한 AI 마케팅 서비스를 활용할 수 있도록 지원한다는 방침이다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Adora 에이전트가\n광고 초안 쓰고 승인 대기",
-          "body": "Adora 베타 에이전트가 네 플랫폼 광고를 보고 새 소재를 만들어 승인에 부친다.",
-          "mini_headline": "Adora 에이전트, 다음 광고 초안",
+        "en": {
+          "headline": "Cafe24 shops can now run\nChatGPT ads directly",
+          "body": "Product data syncs automatically, so ChatGPT ads can be run directly from the Cafe24 admin.",
+          "mini_headline": "Cafe24 ChatGPT ads",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+                "cap": "〈Source: Cafe24〉"
               },
               {
                 "t": "p",
-                "x": "대형 브랜드에 AI 퍼포먼스 마케팅 플랫폼을 파는 시애틀 기업 Adora가 오늘 Ask Adora를 발표했다. 광고 분석, 브리프 작성, 새 크리에이티브 생성과 검수, 출시 준비까지를 역할이 더 좁은 AI 에이전트들에게 나눠 맡기는 에이전트다. 아직 베타라 기존 Adora 고객만 쓸 수 있고, Meta·TikTok·Pinterest·Reddit 계정 위에서 돌아간다."
+                "x": "Online shop operators using Cafe24 can now run ChatGPT ads directly without visiting a separate ad management page. Cafe24 said on the 9th that it has launched a 'ChatGPT Ads' service that lets merchants create and run ChatGPT ad campaigns from shops built on its platform."
               },
               {
                 "t": "p",
-                "x": "요청을 받으면 브랜드 계정의 광고를 하나도 빠짐없이 크리에이티브 속성 단위까지 뜯어보고 다음에 만들 것을 추천한 뒤 브리프를 쓴다. 이어 브랜드 가이드라인에 맞춘 변형안을 만들고 이미지마다 실제 제품과 대조해 문제를 찾아 고친다. 카피는 미디어 플랜에 맞춰 쓰고, 광고는 승인 대기 상태로 올려 둔다."
+                "x": "The service integrates generative artificial intelligence (AI) advertising features into the existing shop operating environment. Everything from syncing product information to creating and running ad campaigns and managing performance can be handled in the Cafe24 shop admin page."
               },
               {
                 "t": "p",
-                "x": "발표문은 \"대부분의 마케팅 팀은 성과 데이터를 갖고 있지만, 인사이트를 실행으로 옮기는 데 몇 주가 걸릴 수 있다\"고 밝혔다. Marco Matos CEO는 \"Ask Adora는 일 자체만이 아니라 그 일을 누가 할 수 있는지까지 바꾸고 있다\"고 말했다."
+                "x": "ChatGPT ads surface relevant products or services while users explore information in conversation with AI. Unlike conventional ads centered on search keywords or feed placements, they suggest products that fit the context of the user's conversation."
               },
               {
                 "t": "p",
-                "x": "Adora에 따르면 Ask Adora는 광고를 스스로 게재하거나 중단하지 않고 예산도 옮기지 않는다. 에이전트는 준비해 올려 두고, 내보내는 일은 사람이 한다. Allison Light 제품 총괄은 \"Ask Adora가 맥락을 가져오고, 방향은 사람이 정한다\"고 말했다."
+                "x": "Setup has also been simplified. Once a ChatGPT ad account is connected in the Cafe24 shop admin, information registered to the shop, such as product names, prices and images, is synced automatically. When product information changes, the data used in the ads is also updated periodically."
               },
               {
                 "t": "p",
-                "x": "발표에는 가격도, 제품 QA 오류율도, Ask Adora의 성과 수치도 없다. 베타 기간에는 무료로 쓴다."
+                "x": "Based on the synced products, merchants can set the ad name, daily budget, end date, ad objective and more. Ads appear in ChatGPT once they pass OpenAI's review and are approved. Campaign status, such as under review, running, paused or ended, can also be checked in the shop admin."
+              },
+              {
+                "t": "p",
+                "x": "Ad performance analytics are also provided. Merchants can check key metrics such as impressions, clicks, ad spend, number of purchases, revenue and return on ad spend (ROAS), and use them to analyze ad efficiency and adjust their operating strategy."
+              },
+              {
+                "t": "p",
+                "x": "Lee Jae-seok, CEO of Cafe24, said, “The growing number of consumers who search for and compare products through AI is a new growth opportunity for both Cafe24 and online businesses,” adding, “We will keep strengthening our platform capabilities so that Cafe24's commerce infrastructure can translate into business competitiveness for our customers even as the market environment changes.”"
+              },
+              {
+                "t": "p",
+                "x": "Starting with this service, Cafe24 will expand integration with generative AI-based sales and marketing channels. The company plans to help online businesses use a variety of AI marketing services within the operating environment of their existing own stores."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Adoraのエージェント、\n次の広告を作り承認待ち",
-          "body": "Adoraのベータ版エージェントが四つの媒体の広告を分析し、次の素材案を作って承認を待つ。",
-          "mini_headline": "Adoraのエージェントが次の広告を下書き",
+          "headline": "Cafe24の店舗で\nChatGPT広告を直接出稿",
+          "body": "商品情報が自動で連携され、Cafe24の管理画面からChatGPT広告をすぐ出稿できる。",
+          "mini_headline": "Cafe24のChatGPT広告",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+                "cap": "〈資料 Cafe24〉"
               },
               {
                 "t": "p",
-                "x": "大手ブランドにAIパフォーマンスマーケティング基盤を販売するシアトルの企業Adoraは本日、Ask Adoraを発表した。広告の分析、ブリーフ作成、新しいクリエイティブの生成とそのチェック、配信準備までの作業を、より役割の狭い複数のAIエージェントに指示するエージェントである。製品はベータ版で、既存のAdora顧客のみが利用でき、Meta、TikTok、Pinterest、Redditのアカウントを基に動作する。"
+                "x": "Cafe24を利用するオンラインショップ事業者が、別の広告管理ページにアクセスせずにChatGPT広告を直接出稿できるようになった。Cafe24は、自社プラットフォーム上のショップでChatGPT広告キャンペーンを作成・運用できる「ChatGPT広告」サービスを開始したと9日に明らかにした。"
               },
               {
                 "t": "p",
-                "x": "依頼を受けると、ブランドのアカウント内のすべての広告をクリエイティブ属性の単位まで分析し、次に作るべきものを提案してブリーフを書く。続いてブランドガイドラインに沿ったバリエーションを生成し、すべての画像を実際の製品と照合して見つけた問題を修正し、メディアプランに基づいてコピーを書き、広告を承認待ちの状態に置く。"
+                "x": "今回のサービスは、既存のショップ運営環境に生成型人工知能（AI）の広告機能を統合した点が特徴だ。商品情報の連携から広告キャンペーンの作成・出稿、成果管理まで、Cafe24のショップ管理画面で処理できる。"
               },
               {
                 "t": "p",
-                "x": "発表文は「ほとんどのマーケティングチームはパフォーマンスデータを持っているが、インサイトを行動に移すには数週間かかることがある」と述べる。CEOのMarco Matosは「Ask Adoraは仕事そのものだけでなく、誰がその仕事を担えるかも変えつつある」と語った。"
+                "x": "ChatGPT広告は、ユーザーがAIと対話しながら情報を探す過程で、関連する商品やサービスを表示する広告だ。従来の検索語やフィード表示を中心とした広告とは異なり、ユーザーの対話の文脈に合わせて商品を提案する。"
               },
               {
                 "t": "p",
-                "x": "Adoraによると、Ask Adoraは自ら広告を公開したり停止したり、予算を動かしたりはしない。エージェントが準備して待機させ、公開するのは人間だ。プロダクト責任者のAllison Lightは「Ask Adoraが文脈をもたらし、方向を決めるのは人間だ」と述べた。"
+                "x": "利用方法も簡素化した。Cafe24のショップ管理画面でChatGPT広告アカウントを連携すると、商品名・価格・画像などショップに登録された情報が自動で連携される。商品情報が変わると、広告に使われるデータも定期的に更新される。"
               },
               {
                 "t": "p",
-                "x": "発表には価格も、製品QAのエラー率も、Ask Adoraの成果指標も示されていない。ベータ期間中は機能を無料で使える。"
+                "x": "事業者は連携した商品をもとに、広告名や日別予算、終了日、広告目標などを設定できる。広告はOpenAIの審査を経て承認されるとChatGPTに表示される。審査中・配信中・一時停止・終了といったキャンペーンの状態もショップ管理画面で確認できる。"
+              },
+              {
+                "t": "p",
+                "x": "広告成果の分析機能も提供する。表示回数・クリック数・広告費・購入件数・売上高・広告費用対効果（ROAS）など主要指標を確認できる。事業者はこれを活用して広告効率を分析し、運営戦略を調整できる。"
+              },
+              {
+                "t": "p",
+                "x": "Cafe24のイ・ジェソク代表は「AIを通じて商品を探し比較する消費者が増えていることは、Cafe24とオンライン事業者の双方にとって新たな成長機会だ」と述べ、「変化する市場環境の中でもCafe24のコマースインフラが顧客の事業競争力につながるよう、プラットフォームの力を引き続き強化していく」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "一方、Cafe24は今回のサービスを皮切りに、生成AIを基盤とする販売・マーケティングチャネルとの連携を拡大する。オンライン事業者が既存の自社モール運営環境で多様なAIマーケティングサービスを活用できるよう支援する方針だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Adora智能体先写广告\n再等人工点头",
-          "body": "Adora的测试版智能体会审视品牌在四个平台的广告，起草下一版创意并留待批准。",
-          "mini_headline": "Adora智能体起草下一条广告",
+          "headline": "Cafe24商家可直接\n投放ChatGPT广告",
+          "body": "商品信息自动同步，商家可在Cafe24后台直接投放ChatGPT广告。",
+          "mini_headline": "Cafe24 ChatGPT广告",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+                "cap": "〈资料 Cafe24〉"
               },
               {
                 "t": "p",
-                "x": "向大型品牌销售AI效果营销平台的西雅图公司Adora今天发布了Ask Adora。这是一个智能体，指挥一组分工更细的AI智能体完成分析广告、撰写简报、生成新创意、检查创意并为上线做好准备等工作。该产品处于测试阶段，仅向现有Adora客户开放，基于Meta、TikTok、Pinterest和Reddit账户运行。"
+                "x": "使用Cafe24的网店经营者无需登录单独的广告管理页面，即可直接投放ChatGPT广告。Cafe24于9日宣布，推出“ChatGPT广告”服务，可在基于其平台的网店中创建和运营ChatGPT广告活动。"
               },
               {
                 "t": "p",
-                "x": "收到请求后，它会把品牌账户中的每条广告分析到创意属性层面，建议接下来该做什么并撰写简报。随后它生成符合品牌规范的变体，将每张图片与真实产品比对，修正发现的问题，依据媒体计划撰写文案，并把广告置于待批准状态。"
+                "x": "该服务的特点是将生成式人工智能（AI）广告功能整合进现有的网店运营环境。从商品信息同步到广告活动的创建与投放、效果管理，均可在Cafe24网店后台完成。"
               },
               {
                 "t": "p",
-                "x": "公告称：“大多数营销团队都有效果数据，但把洞察转化为行动可能需要数周。”CEO Marco Matos表示：“Ask Adora改变的不只是工作本身，还有谁能来做这份工作。”"
+                "x": "ChatGPT广告是在用户与AI对话、探索信息的过程中展示相关商品或服务的广告。与以搜索词或信息流展示为主的传统广告不同，它会根据用户的对话语境推荐商品。"
               },
               {
                 "t": "p",
-                "x": "据Adora介绍，Ask Adora不会自行发布广告、暂停广告或调动预算。智能体负责准备和待发，由人来放行。产品负责人Allison Light表示：“Ask Adora提供背景，方向由人决定。”"
+                "x": "使用方式也有所简化。在Cafe24网店后台连接ChatGPT广告账户后，商品名称、价格、图片等网店已登记的信息会自动同步。商品信息变更时，广告所用数据也会定期更新。"
               },
               {
                 "t": "p",
-                "x": "公告未披露价格、产品QA的错误率，也没有Ask Adora的效果数据；测试期间功能免费。"
+                "x": "商家可基于已同步的商品设置广告名称、每日预算、结束日期和广告目标等。广告经OpenAI审核通过后会在ChatGPT中展示。审核中、投放中、已暂停、已结束等广告活动状态也可在网店后台查看。"
+              },
+              {
+                "t": "p",
+                "x": "该服务还提供广告效果分析功能，可查看展示、点击、广告费用、购买笔数、销售额及广告支出回报率（ROAS）等主要指标。商家可借此分析广告效率并调整运营策略。"
+              },
+              {
+                "t": "p",
+                "x": "Cafe24代表李在锡表示：“通过AI搜索和比较商品的消费者不断增加，这对Cafe24和网店经营者而言都是新的增长机遇。”他还表示：“我们将持续强化平台能力，让Cafe24的电商基础设施在不断变化的市场环境中也能转化为客户的业务竞争力。”"
+              },
+              {
+                "t": "p",
+                "x": "此外，Cafe24将以此服务为起点，扩大与基于生成式AI的销售及营销渠道的对接，计划支持网店经营者在现有自营商城运营环境中使用多种AI营销服务。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El agente de Adora prepara tu\npróximo anuncio y espera un sí",
-          "body": "El agente beta de Adora revisa anuncios en cuatro plataformas, prepara la próxima creatividad y espera aprobación.",
-          "mini_headline": "El agente de Adora prepara el próximo anuncio",
+          "headline": "Las tiendas de Cafe24 ya pueden\nlanzar anuncios en ChatGPT",
+          "body": "Los datos de producto se sincronizan solos y los anuncios de ChatGPT se gestionan desde el panel de Cafe24.",
+          "mini_headline": "Anuncios de ChatGPT en Cafe24",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+                "cap": "〈Fuente: Cafe24〉"
               },
               {
                 "t": "p",
-                "x": "Adora, una empresa de Seattle que vende a grandes marcas una plataforma de marketing de rendimiento con IA, anunció hoy Ask Adora, un agente que dirige a un conjunto de agentes de IA más especializados en el análisis de anuncios, la redacción de briefs, la generación de nuevas creatividades, su revisión y su preparación para el lanzamiento. El producto está en beta, solo disponible para clientes actuales de Adora, y funciona a partir de cuentas de Meta, TikTok, Pinterest y Reddit."
+                "x": "Los comerciantes en línea que usan Cafe24 ya pueden lanzar anuncios de ChatGPT directamente sin entrar en una página aparte de gestión publicitaria. Cafe24 anunció el día 9 que ha lanzado el servicio 'Anuncios de ChatGPT', que permite crear y gestionar campañas publicitarias de ChatGPT desde las tiendas basadas en su plataforma."
               },
               {
                 "t": "p",
-                "x": "Cuando se le pide, analiza cada anuncio de la cuenta de una marca hasta el nivel de atributo creativo, recomienda qué crear a continuación y redacta el brief. Después genera variantes que siguen las directrices de la marca, contrasta cada imagen con el producto real, corrige lo que encuentra, escribe el texto a partir del plan de medios y deja los anuncios preparados para su aprobación."
+                "x": "El servicio se caracteriza por integrar funciones publicitarias de inteligencia artificial (AI) generativa en el entorno de gestión de la tienda. Desde la sincronización de la información de productos hasta la creación y ejecución de campañas y la gestión de resultados, todo puede hacerse en la página de administración de la tienda de Cafe24."
               },
               {
                 "t": "p",
-                "x": "\"La mayoría de los equipos de marketing tiene datos de rendimiento, pero convertir los hallazgos en acciones puede llevar semanas\", señala el anuncio. El CEO Marco Matos: \"Ask Adora está transformando no solo el trabajo, sino quién puede hacerlo\"."
+                "x": "Los anuncios de ChatGPT muestran productos o servicios relacionados mientras el usuario busca información conversando con la AI. A diferencia de los anuncios tradicionales centrados en palabras de búsqueda o en el feed, proponen productos acordes al contexto de la conversación del usuario."
               },
               {
                 "t": "p",
-                "x": "Según Adora, Ask Adora no publica anuncios, no los pausa ni mueve presupuesto por su cuenta. Los agentes preparan y dejan todo listo; una persona da la salida. La responsable de producto Allison Light: \"Ask Adora aporta el contexto; la dirección es humana\"."
+                "x": "También se simplificó el uso. Al vincular una cuenta de anuncios de ChatGPT en el panel de administración de Cafe24, la información registrada en la tienda, como nombres de productos, precios e imágenes, se sincroniza automáticamente. Cuando cambia la información del producto, los datos usados en los anuncios también se actualizan periódicamente."
               },
               {
                 "t": "p",
-                "x": "El anuncio no da precio, ni tasas de error del control de calidad (QA) del producto, ni cifras de rendimiento de Ask Adora; las funciones son gratuitas durante la beta."
+                "x": "A partir de los productos sincronizados, el comerciante puede fijar el nombre del anuncio, el presupuesto diario, la fecha de finalización y el objetivo, entre otros. Los anuncios aparecen en ChatGPT una vez que superan la revisión de OpenAI y son aprobados. El estado de la campaña (en revisión, activa, en pausa o finalizada) también puede consultarse en el panel de la tienda."
+              },
+              {
+                "t": "p",
+                "x": "También ofrece análisis del rendimiento publicitario. Se pueden consultar métricas clave como impresiones, clics, gasto publicitario, número de compras, ventas y retorno de la inversión publicitaria (ROAS). Con ellas, los comerciantes pueden analizar la eficiencia de sus anuncios y ajustar su estrategia."
+              },
+              {
+                "t": "p",
+                "x": "Lee Jae-seok, director ejecutivo de Cafe24, afirmó: “Que cada vez más consumidores busquen y comparen productos mediante la AI es una nueva oportunidad de crecimiento tanto para Cafe24 como para los comerciantes en línea”, y añadió: “Seguiremos reforzando las capacidades de la plataforma para que la infraestructura comercial de Cafe24 se traduzca en competitividad para el negocio de nuestros clientes, incluso en un mercado cambiante”."
+              },
+              {
+                "t": "p",
+                "x": "Por otra parte, Cafe24 ampliará, a partir de este servicio, la integración con canales de venta y marketing basados en AI generativa. Su objetivo es que los comerciantes en línea puedan usar diversos servicios de marketing con AI desde el entorno de gestión de su propia tienda."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Adora 에이전트,\n광고 초안 쓰고 승인 대기",
-          "body": "Adora 베타 에이전트가 네 플랫폼 광고를 보고 새 소재를 만들어 승인에 부친다.",
-          "mini_headline": "Adora 에이전트, 다음 광고 초안",
+        "en": {
+          "headline": "Cafe24 shops can now run\nChatGPT ads directly",
+          "body": "Product data syncs automatically, so ChatGPT ads can be run directly from the Cafe24 admin.",
+          "mini_headline": "Cafe24 ChatGPT ads",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+                "cap": "〈Source: Cafe24〉"
               },
               {
                 "t": "p",
-                "x": "대형 브랜드에 AI 퍼포먼스 마케팅 플랫폼을 판매하는 시애틀 기업 Adora가 오늘 Ask Adora를 발표했다. 광고 분석, 브리프 작성, 새 크리에이티브 생성과 검수, 출시 준비까지의 작업을 역할이 더 좁은 AI 에이전트들에게 지시하는 에이전트다. 제품은 베타 단계로 기존 Adora 고객에게만 열려 있으며, Meta·TikTok·Pinterest·Reddit 계정을 바탕으로 작동한다."
+                "x": "Online shop operators using Cafe24 can now run ChatGPT ads directly without visiting a separate ad management page. Cafe24 said on the 9th that it has launched a 'ChatGPT Ads' service that lets merchants create and run ChatGPT ad campaigns from shops built on its platform."
               },
               {
                 "t": "p",
-                "x": "요청을 받으면 브랜드 계정의 모든 광고를 크리에이티브 속성 단위까지 분석하고, 다음에 만들 것을 추천한 뒤 브리프를 쓴다. 이어 브랜드 가이드라인을 따르는 변형안을 생성하고, 모든 이미지를 실제 제품과 대조해 찾아낸 문제를 고치며, 미디어 플랜에 맞춰 카피를 쓰고 광고를 승인 대기 상태로 올려 둔다."
+                "x": "The service integrates generative artificial intelligence (AI) advertising features into the existing shop operating environment. Everything from syncing product information to creating and running ad campaigns and managing performance can be handled in the Cafe24 shop admin page."
               },
               {
                 "t": "p",
-                "x": "발표문은 \"대부분의 마케팅 팀은 성과 데이터를 갖고 있지만, 인사이트를 실행으로 옮기는 데 몇 주가 걸릴 수 있다\"고 밝혔다. Marco Matos CEO는 \"Ask Adora는 일 자체만이 아니라 그 일을 누가 할 수 있는지까지 바꾸고 있다\"고 말했다."
+                "x": "ChatGPT ads surface relevant products or services while users explore information in conversation with AI. Unlike conventional ads centered on search keywords or feed placements, they suggest products that fit the context of the user's conversation."
               },
               {
                 "t": "p",
-                "x": "Adora에 따르면 Ask Adora는 스스로 광고를 게재하거나 중단하지 않고 예산도 옮기지 않는다. 에이전트는 준비해 올려 두고, 내보내는 일은 사람이 한다. Allison Light 제품 총괄은 \"Ask Adora가 맥락을 가져오고, 방향은 사람이 정한다\"고 말했다."
+                "x": "Setup has also been simplified. Once a ChatGPT ad account is connected in the Cafe24 shop admin, information registered to the shop, such as product names, prices and images, is synced automatically. When product information changes, the data used in the ads is also updated periodically."
               },
               {
                 "t": "p",
-                "x": "발표에는 가격도, 제품 QA 오류율도, Ask Adora의 성과 수치도 없다. 베타 기간에는 기능을 무료로 쓸 수 있다."
+                "x": "Based on the synced products, merchants can set the ad name, daily budget, end date, ad objective and more. Ads appear in ChatGPT once they pass OpenAI's review and are approved. Campaign status, such as under review, running, paused or ended, can also be checked in the shop admin."
+              },
+              {
+                "t": "p",
+                "x": "Ad performance analytics are also provided. Merchants can check key metrics such as impressions, clicks, ad spend, number of purchases, revenue and return on ad spend (ROAS), and use them to analyze ad efficiency and adjust their operating strategy."
+              },
+              {
+                "t": "p",
+                "x": "Lee Jae-seok, CEO of Cafe24, said, “The growing number of consumers who search for and compare products through AI is a new growth opportunity for both Cafe24 and online businesses,” adding, “We will keep strengthening our platform capabilities so that Cafe24's commerce infrastructure can translate into business competitiveness for our customers even as the market environment changes.”"
+              },
+              {
+                "t": "p",
+                "x": "Starting with this service, Cafe24 will expand integration with generative AI-based sales and marketing channels. The company plans to help online businesses use a variety of AI marketing services within the operating environment of their existing own stores."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Adoraのエージェント、\n次の広告を作り承認待ち",
-          "body": "Adoraのベータ版エージェントが四つの媒体の広告を分析し、次の素材案を作って承認を待つ。",
-          "mini_headline": "Adoraのエージェントが次の広告を下書き",
+          "headline": "Cafe24の店舗で\nChatGPT広告を直接出稿",
+          "body": "商品情報が自動で連携され、Cafe24の管理画面からChatGPT広告をすぐ出稿できる。",
+          "mini_headline": "Cafe24のChatGPT広告",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+                "cap": "〈資料 Cafe24〉"
               },
               {
                 "t": "p",
-                "x": "大手ブランドにAIパフォーマンスマーケティング基盤を販売するシアトルの企業Adoraは本日、Ask Adoraを発表した。広告の分析、ブリーフ作成、新しいクリエイティブの生成とそのチェック、配信準備までの作業を、より役割の狭い複数のAIエージェントに指示するエージェントである。製品はベータ版で、既存のAdora顧客のみが利用でき、Meta、TikTok、Pinterest、Redditのアカウントを基に動作する。"
+                "x": "Cafe24を利用するオンラインショップ事業者が、別の広告管理ページにアクセスせずにChatGPT広告を直接出稿できるようになった。Cafe24は、自社プラットフォーム上のショップでChatGPT広告キャンペーンを作成・運用できる「ChatGPT広告」サービスを開始したと9日に明らかにした。"
               },
               {
                 "t": "p",
-                "x": "依頼を受けると、ブランドのアカウント内のすべての広告をクリエイティブ属性の単位まで分析し、次に作るべきものを提案してブリーフを書く。続いてブランドガイドラインに沿ったバリエーションを生成し、すべての画像を実際の製品と照合して見つけた問題を修正し、メディアプランに基づいてコピーを書き、広告を承認待ちの状態に置く。"
+                "x": "今回のサービスは、既存のショップ運営環境に生成型人工知能（AI）の広告機能を統合した点が特徴だ。商品情報の連携から広告キャンペーンの作成・出稿、成果管理まで、Cafe24のショップ管理画面で処理できる。"
               },
               {
                 "t": "p",
-                "x": "発表文は「ほとんどのマーケティングチームはパフォーマンスデータを持っているが、インサイトを行動に移すには数週間かかることがある」と述べる。CEOのMarco Matosは「Ask Adoraは仕事そのものだけでなく、誰がその仕事を担えるかも変えつつある」と語った。"
+                "x": "ChatGPT広告は、ユーザーがAIと対話しながら情報を探す過程で、関連する商品やサービスを表示する広告だ。従来の検索語やフィード表示を中心とした広告とは異なり、ユーザーの対話の文脈に合わせて商品を提案する。"
               },
               {
                 "t": "p",
-                "x": "Adoraによると、Ask Adoraは自ら広告を公開したり停止したり、予算を動かしたりはしない。エージェントが準備して待機させ、公開するのは人間だ。プロダクト責任者のAllison Lightは「Ask Adoraが文脈をもたらし、方向を決めるのは人間だ」と述べた。"
+                "x": "利用方法も簡素化した。Cafe24のショップ管理画面でChatGPT広告アカウントを連携すると、商品名・価格・画像などショップに登録された情報が自動で連携される。商品情報が変わると、広告に使われるデータも定期的に更新される。"
               },
               {
                 "t": "p",
-                "x": "発表には価格も、製品QAのエラー率も、Ask Adoraの成果指標も示されていない。ベータ期間中は機能を無料で使える。"
+                "x": "事業者は連携した商品をもとに、広告名や日別予算、終了日、広告目標などを設定できる。広告はOpenAIの審査を経て承認されるとChatGPTに表示される。審査中・配信中・一時停止・終了といったキャンペーンの状態もショップ管理画面で確認できる。"
+              },
+              {
+                "t": "p",
+                "x": "広告成果の分析機能も提供する。表示回数・クリック数・広告費・購入件数・売上高・広告費用対効果（ROAS）など主要指標を確認できる。事業者はこれを活用して広告効率を分析し、運営戦略を調整できる。"
+              },
+              {
+                "t": "p",
+                "x": "Cafe24のイ・ジェソク代表は「AIを通じて商品を探し比較する消費者が増えていることは、Cafe24とオンライン事業者の双方にとって新たな成長機会だ」と述べ、「変化する市場環境の中でもCafe24のコマースインフラが顧客の事業競争力につながるよう、プラットフォームの力を引き続き強化していく」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "一方、Cafe24は今回のサービスを皮切りに、生成AIを基盤とする販売・マーケティングチャネルとの連携を拡大する。オンライン事業者が既存の自社モール運営環境で多様なAIマーケティングサービスを活用できるよう支援する方針だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Adora智能体先写广告\n再等人工点头",
-          "body": "Adora的测试版智能体会审视品牌在四个平台的广告，起草下一版创意并留待批准。",
-          "mini_headline": "Adora智能体起草下一条广告",
+          "headline": "Cafe24商家可直接\n投放ChatGPT广告",
+          "body": "商品信息自动同步，商家可在Cafe24后台直接投放ChatGPT广告。",
+          "mini_headline": "Cafe24 ChatGPT广告",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+                "cap": "〈资料 Cafe24〉"
               },
               {
                 "t": "p",
-                "x": "向大型品牌销售AI效果营销平台的西雅图公司Adora今天发布了Ask Adora。这是一个智能体，指挥一组分工更细的AI智能体完成分析广告、撰写简报、生成新创意、检查创意并为上线做好准备等工作。该产品处于测试阶段，仅向现有Adora客户开放，基于Meta、TikTok、Pinterest和Reddit账户运行。"
+                "x": "使用Cafe24的网店经营者无需登录单独的广告管理页面，即可直接投放ChatGPT广告。Cafe24于9日宣布，推出“ChatGPT广告”服务，可在基于其平台的网店中创建和运营ChatGPT广告活动。"
               },
               {
                 "t": "p",
-                "x": "收到请求后，它会把品牌账户中的每条广告分析到创意属性层面，建议接下来该做什么并撰写简报。随后它生成符合品牌规范的变体，将每张图片与真实产品比对，修正发现的问题，依据媒体计划撰写文案，并把广告置于待批准状态。"
+                "x": "该服务的特点是将生成式人工智能（AI）广告功能整合进现有的网店运营环境。从商品信息同步到广告活动的创建与投放、效果管理，均可在Cafe24网店后台完成。"
               },
               {
                 "t": "p",
-                "x": "公告称：“大多数营销团队都有效果数据，但把洞察转化为行动可能需要数周。”CEO Marco Matos表示：“Ask Adora改变的不只是工作本身，还有谁能来做这份工作。”"
+                "x": "ChatGPT广告是在用户与AI对话、探索信息的过程中展示相关商品或服务的广告。与以搜索词或信息流展示为主的传统广告不同，它会根据用户的对话语境推荐商品。"
               },
               {
                 "t": "p",
-                "x": "据Adora介绍，Ask Adora不会自行发布广告、暂停广告或调动预算。智能体负责准备和待发，由人来放行。产品负责人Allison Light表示：“Ask Adora提供背景，方向由人决定。”"
+                "x": "使用方式也有所简化。在Cafe24网店后台连接ChatGPT广告账户后，商品名称、价格、图片等网店已登记的信息会自动同步。商品信息变更时，广告所用数据也会定期更新。"
               },
               {
                 "t": "p",
-                "x": "公告未披露价格、产品QA的错误率，也没有Ask Adora的效果数据；测试期间功能免费。"
+                "x": "商家可基于已同步的商品设置广告名称、每日预算、结束日期和广告目标等。广告经OpenAI审核通过后会在ChatGPT中展示。审核中、投放中、已暂停、已结束等广告活动状态也可在网店后台查看。"
+              },
+              {
+                "t": "p",
+                "x": "该服务还提供广告效果分析功能，可查看展示、点击、广告费用、购买笔数、销售额及广告支出回报率（ROAS）等主要指标。商家可借此分析广告效率并调整运营策略。"
+              },
+              {
+                "t": "p",
+                "x": "Cafe24代表李在锡表示：“通过AI搜索和比较商品的消费者不断增加，这对Cafe24和网店经营者而言都是新的增长机遇。”他还表示：“我们将持续强化平台能力，让Cafe24的电商基础设施在不断变化的市场环境中也能转化为客户的业务竞争力。”"
+              },
+              {
+                "t": "p",
+                "x": "此外，Cafe24将以此服务为起点，扩大与基于生成式AI的销售及营销渠道的对接，计划支持网店经营者在现有自营商城运营环境中使用多种AI营销服务。"
               }
             ]
           }
         },
         "es": {
-          "headline": "El agente de Adora prepara tu\npróximo anuncio y espera un sí",
-          "body": "El agente beta de Adora revisa anuncios en cuatro plataformas, prepara la próxima creatividad y espera aprobación.",
-          "mini_headline": "El agente de Adora prepara el próximo anuncio",
+          "headline": "Las tiendas de Cafe24 ya pueden\nlanzar anuncios en ChatGPT",
+          "body": "Los datos de producto se sincronizan solos y los anuncios de ChatGPT se gestionan desde el panel de Cafe24.",
+          "mini_headline": "Anuncios de ChatGPT en Cafe24",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+                "src": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg",
+                "cap": "〈Fuente: Cafe24〉"
               },
               {
                 "t": "p",
-                "x": "Adora, una empresa de Seattle que vende a grandes marcas una plataforma de marketing de rendimiento con IA, anunció hoy Ask Adora, un agente que dirige a un conjunto de agentes de IA más especializados en el análisis de anuncios, la redacción de briefs, la generación de nuevas creatividades, su revisión y su preparación para el lanzamiento. El producto está en beta, solo disponible para clientes actuales de Adora, y funciona a partir de cuentas de Meta, TikTok, Pinterest y Reddit."
+                "x": "Los comerciantes en línea que usan Cafe24 ya pueden lanzar anuncios de ChatGPT directamente sin entrar en una página aparte de gestión publicitaria. Cafe24 anunció el día 9 que ha lanzado el servicio 'Anuncios de ChatGPT', que permite crear y gestionar campañas publicitarias de ChatGPT desde las tiendas basadas en su plataforma."
               },
               {
                 "t": "p",
-                "x": "Cuando se le pide, analiza cada anuncio de la cuenta de una marca hasta el nivel de atributo creativo, recomienda qué crear a continuación y redacta el brief. Después genera variantes que siguen las directrices de la marca, contrasta cada imagen con el producto real, corrige lo que encuentra, escribe el texto a partir del plan de medios y deja los anuncios preparados para su aprobación."
+                "x": "El servicio se caracteriza por integrar funciones publicitarias de inteligencia artificial (AI) generativa en el entorno de gestión de la tienda. Desde la sincronización de la información de productos hasta la creación y ejecución de campañas y la gestión de resultados, todo puede hacerse en la página de administración de la tienda de Cafe24."
               },
               {
                 "t": "p",
-                "x": "\"La mayoría de los equipos de marketing tiene datos de rendimiento, pero convertir los hallazgos en acciones puede llevar semanas\", señala el anuncio. El CEO Marco Matos: \"Ask Adora está transformando no solo el trabajo, sino quién puede hacerlo\"."
+                "x": "Los anuncios de ChatGPT muestran productos o servicios relacionados mientras el usuario busca información conversando con la AI. A diferencia de los anuncios tradicionales centrados en palabras de búsqueda o en el feed, proponen productos acordes al contexto de la conversación del usuario."
               },
               {
                 "t": "p",
-                "x": "Según Adora, Ask Adora no publica anuncios, no los pausa ni mueve presupuesto por su cuenta. Los agentes preparan y dejan todo listo; una persona da la salida. La responsable de producto Allison Light: \"Ask Adora aporta el contexto; la dirección es humana\"."
+                "x": "También se simplificó el uso. Al vincular una cuenta de anuncios de ChatGPT en el panel de administración de Cafe24, la información registrada en la tienda, como nombres de productos, precios e imágenes, se sincroniza automáticamente. Cuando cambia la información del producto, los datos usados en los anuncios también se actualizan periódicamente."
               },
               {
                 "t": "p",
-                "x": "El anuncio no da precio, ni tasas de error del control de calidad (QA) del producto, ni cifras de rendimiento de Ask Adora; las funciones son gratuitas durante la beta."
+                "x": "A partir de los productos sincronizados, el comerciante puede fijar el nombre del anuncio, el presupuesto diario, la fecha de finalización y el objetivo, entre otros. Los anuncios aparecen en ChatGPT una vez que superan la revisión de OpenAI y son aprobados. El estado de la campaña (en revisión, activa, en pausa o finalizada) también puede consultarse en el panel de la tienda."
+              },
+              {
+                "t": "p",
+                "x": "También ofrece análisis del rendimiento publicitario. Se pueden consultar métricas clave como impresiones, clics, gasto publicitario, número de compras, ventas y retorno de la inversión publicitaria (ROAS). Con ellas, los comerciantes pueden analizar la eficiencia de sus anuncios y ajustar su estrategia."
+              },
+              {
+                "t": "p",
+                "x": "Lee Jae-seok, director ejecutivo de Cafe24, afirmó: “Que cada vez más consumidores busquen y comparen productos mediante la AI es una nueva oportunidad de crecimiento tanto para Cafe24 como para los comerciantes en línea”, y añadió: “Seguiremos reforzando las capacidades de la plataforma para que la infraestructura comercial de Cafe24 se traduzca en competitividad para el negocio de nuestros clientes, incluso en un mercado cambiante”."
+              },
+              {
+                "t": "p",
+                "x": "Por otra parte, Cafe24 ampliará, a partir de este servicio, la integración con canales de venta y marketing basados en AI generativa. Su objetivo es que los comerciantes en línea puedan usar diversos servicios de marketing con AI desde el entorno de gestión de su propia tienda."
               }
             ]
           }
@@ -355,481 +485,411 @@
       }
     },
     {
-      "id": "coupang-ai-thumbnail-video",
-      "source_lang": "ko",
+      "id": "openai-chatgpt-hero-image-ads",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "쿠팡, 상품 썸네일을\nAI 영상으로 바꾼다",
-      "body": "쿠팡이 상품 썸네일을 5초 안팎 AI 영상으로 바꿔 보여주는 기능을 시험한다.",
-      "mini_headline": "쿠팡, 썸네일을 AI 영상으로",
+      "headline": "ChatGPT 히어로 광고\n아직 순차 배포 중",
+      "body": "OpenAI Ads Manager의 ChatGPT 16:9 광고는 배포 중이다.",
+      "mini_headline": "ChatGPT 히어로 광고",
       "tool": "Marketing",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261208000322",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
         "mode": "full",
         "blocks": [
           {
-            "t": "p",
-            "x": "쿠팡이 판매자 상품 정보와 이미지를 인공지능(AI)으로 영상화해 자동으로 고객에게 노출하는 실험에 나선다. 판매자의 촬영·편집 비용 부담을 낮추는 동시에 소비자의 상품 탐색부터 구매 결정까지 전 과정을 '영상 콘텐츠'로 연결하려는 전략이다."
+            "t": "img",
+            "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+            "cap": "Chat Hero"
           },
           {
             "t": "p",
-            "x": "8일 업계에 따르면 쿠팡은 최근 가전디지털·홈인테리어 카테고리 일부 상품을 대상으로 상품 이미지 영상화 테스트에 돌입했다. 첫 번째 테스트는 판매자가 등록한 상품 썸네일을 약 5초 분량 모션 비디오로 변환해 검색 결과 페이지에 노출하는 방식이다. 전면·후면 이미지와 줌인·줌아웃 효과를 활용해 정지된 상품 이미지를 움직이는 영상처럼 구현한다. 판매자가 입력한 원본 이미지는 변경하지 않는다."
+            "x": "OpenAI가 도움말 문서를 고쳐 ChatGPT 히어로 광고 단위를 아직 전면 배포하지 않았다고 밝혔다. OpenAI는 \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다\"고 적었다."
           },
           {
             "t": "p",
-            "x": "상품 상세페이지에 노출하는 30~45초 분량 AI 상품 하이라이트 영상 테스트도 별도로 진행한다. 판매자가 등록한 상품명과 설명, 속성 등 주요 정보와 이미지를 AI로 분석해 상품의 핵심 특징을 담은 영상을 자동으로 생성한다. 오는 11일부터 26일까지 가전디지털·홈인테리어·가구 카테고리 일부 상품에 적용할 예정이다. 판매자는 별도로 영상을 제작하거나 등록하지 않아도 기존 상품 정보를 활용해 영상 콘텐츠를 확보할 수 있다."
+            "x": "\"이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라\"는 안내도 OpenAI는 덧붙였다."
+          },
+          {
+            "t": "p",
+            "x": "ChatGPT Ads의 히어로 단위는 이렇게 생겼다."
           },
           {
             "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-            "cap": "생성형AI 이미지"
+            "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+            "cap": "Heirloom Grocery Hero Ad 3x"
           },
           {
             "t": "p",
-            "x": "이번 조치는 이커머스 상품 콘텐츠 제작의 진입 장벽을 낮추려는 시도로 풀이된다. 그동안 상품 영상은 촬영과 편집에 비용과 시간이 들어 대형 브랜드나 전문 인력을 갖춘 판매자 중심으로 활용됐다. 중소 판매자는 영상 콘텐츠의 필요성을 인식하면서도 제작 여력이 부족했다."
+            "x": "문서 원문은 이렇다. \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다. 이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라. 와이드(16:9) 이미지는 헤드라인, 설명, 행동 유도 문구 위에 표시된다.\""
           },
           {
             "t": "p",
-            "x": "쿠팡이 기존 이미지와 텍스트 자산을 활용해 영상 제작을 자동화하면 판매 규모와 관계없이 상품 영상화를 추진할 수 있다. 플랫폼이 콘텐츠 제작 영역까지 맡으면서 판매자의 비용 부담을 줄이고 상품 정보의 품질을 일정 수준으로 끌어올릴 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "특히 두 테스트는 소비자 구매 여정에 맞춰 영상의 역할을 구분했다. 검색 단계에서는 5초 모션 비디오로 정지 이미지보다 시선을 끌어 상품 클릭을 유도한다. 상세페이지에서는 30~45초 하이라이트 영상으로 주요 스펙과 장점을 압축 전달해 구매 판단을 돕는다. 긴 상세페이지를 일일이 읽어야 하는 소비자의 탐색 피로도를 줄이고 구매 전환율을 높이려는 목적으로 분석된다."
-          },
-          {
-            "t": "p",
-            "x": "업계에서는 쿠팡의 이번 행보가 '텍스트·이미지 중심'으로 고착화한 이커머스 시장 체계를 'AI 기반 비디오 커머스'로 재편하는 시발점이 될 것으로 보고 있다. 검색 결과에서 소비자들의 시선을 끌고 상세페이지에서 상품 정보를 직관적으로 전달하는 것이 구매 결정에 영향을 미치는 만큼, 플랫폼 차원의 콘텐츠 자동화가 판매 경쟁력의 새로운 요소로 부상할 것으로 전망된다."
-          },
-          {
-            "t": "p",
-            "x": "업계 관계자는 “AI 기반 영상 콘텐츠는 대형 브랜드·판매자에 비해 상대적으로 촬영·편집 역량이 부족한 중소 판매자들에게 진입 장벽 해소라는 측면에서 긍정적”이라면서 “소비자 오인을 예방하기 위해 AI 영상인 것을 명확히 표기하고 관련 규정을 엄격히 준수하고자 하는 노력을 병행해야 할 것”이라고 강조했다."
+            "x": "계정에 열려 있다면 클릭을 꽤 끌어올 만한 광고 단위다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "쿠팡, 상품 썸네일을\nAI 영상으로 바꾼다",
-          "body": "쿠팡이 상품 썸네일을 5초 안팎 AI 영상으로 바꿔 보여주는 기능을 시험한다.",
-          "mini_headline": "쿠팡, 썸네일을 AI 영상으로",
+        "en": {
+          "headline": "ChatGPT hero image ads\nstill rolling out",
+          "body": "OpenAI's Ads Manager docs describe larger 16:9 hero image ads in ChatGPT, still rolling out to accounts.",
+          "mini_headline": "ChatGPT hero ads",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "쿠팡이 판매자 상품 정보와 이미지를 인공지능(AI)으로 영상화해 자동으로 고객에게 노출하는 실험에 나선다. 판매자의 촬영·편집 비용 부담을 낮추는 동시에 소비자의 상품 탐색부터 구매 결정까지 전 과정을 '영상 콘텐츠'로 연결하려는 전략이다."
+                "t": "img",
+                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+                "cap": "Chat Hero"
               },
               {
                 "t": "p",
-                "x": "8일 업계에 따르면 쿠팡은 최근 가전디지털·홈인테리어 카테고리 일부 상품을 대상으로 상품 이미지 영상화 테스트에 돌입했다. 첫 번째 테스트는 판매자가 등록한 상품 썸네일을 약 5초 분량 모션 비디오로 변환해 검색 결과 페이지에 노출하는 방식이다. 전면·후면 이미지와 줌인·줌아웃 효과를 활용해 정지된 상품 이미지를 움직이는 영상처럼 구현한다. 판매자가 입력한 원본 이미지는 변경하지 않는다."
+                "x": "OpenAI updated its help documentation to note that the ChatGPT hero ad unit is not fully rolled out yet. OpenAI wrote, \"Hero image ads (16:9) are still rolling out in Ads Manager and may not yet be available for your account.\""
               },
               {
                 "t": "p",
-                "x": "상품 상세페이지에 노출하는 30~45초 분량 AI 상품 하이라이트 영상 테스트도 별도로 진행한다. 판매자가 등록한 상품명과 설명, 속성 등 주요 정보와 이미지를 AI로 분석해 상품의 핵심 특징을 담은 영상을 자동으로 생성한다. 오는 11일부터 26일까지 가전디지털·홈인테리어·가구 카테고리 일부 상품에 적용할 예정이다. 판매자는 별도로 영상을 제작하거나 등록하지 않아도 기존 상품 정보를 활용해 영상 콘텐츠를 확보할 수 있다."
+                "x": "OpenAI added that \"Until this format is available to you, use square (1:1) images for compact image ads.\""
+              },
+              {
+                "t": "p",
+                "x": "This is what a hero unit looks like on ChatGPT Ads:"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-                "cap": "생성형AI 이미지"
+                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+                "cap": "Heirloom Grocery Hero Ad 3x"
               },
               {
                 "t": "p",
-                "x": "이번 조치는 이커머스 상품 콘텐츠 제작의 진입 장벽을 낮추려는 시도로 풀이된다. 그동안 상품 영상은 촬영과 편집에 비용과 시간이 들어 대형 브랜드나 전문 인력을 갖춘 판매자 중심으로 활용됐다. 중소 판매자는 영상 콘텐츠의 필요성을 인식하면서도 제작 여력이 부족했다."
+                "x": "The documentation says: \"Hero image ads (16:9) are still rolling out in Ads Manager and may not yet be available for your account. Until this format is available to you, use square (1:1) images for compact image ads. A wide (16:9) image appears above the headline, description, and call to action.\""
               },
               {
                 "t": "p",
-                "x": "쿠팡이 기존 이미지와 텍스트 자산을 활용해 영상 제작을 자동화하면 판매 규모와 관계없이 상품 영상화를 추진할 수 있다. 플랫폼이 콘텐츠 제작 영역까지 맡으면서 판매자의 비용 부담을 줄이고 상품 정보의 품질을 일정 수준으로 끌어올릴 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "특히 두 테스트는 소비자 구매 여정에 맞춰 영상의 역할을 구분했다. 검색 단계에서는 5초 모션 비디오로 정지 이미지보다 시선을 끌어 상품 클릭을 유도한다. 상세페이지에서는 30~45초 하이라이트 영상으로 주요 스펙과 장점을 압축 전달해 구매 판단을 돕는다. 긴 상세페이지를 일일이 읽어야 하는 소비자의 탐색 피로도를 줄이고 구매 전환율을 높이려는 목적으로 분석된다."
-              },
-              {
-                "t": "p",
-                "x": "업계에서는 쿠팡의 이번 행보가 '텍스트·이미지 중심'으로 고착화한 이커머스 시장 체계를 'AI 기반 비디오 커머스'로 재편하는 시발점이 될 것으로 보고 있다. 검색 결과에서 소비자들의 시선을 끌고 상세페이지에서 상품 정보를 직관적으로 전달하는 것이 구매 결정에 영향을 미치는 만큼, 플랫폼 차원의 콘텐츠 자동화가 판매 경쟁력의 새로운 요소로 부상할 것으로 전망된다."
-              },
-              {
-                "t": "p",
-                "x": "업계 관계자는 “AI 기반 영상 콘텐츠는 대형 브랜드·판매자에 비해 상대적으로 촬영·편집 역량이 부족한 중소 판매자들에게 진입 장벽 해소라는 측면에서 긍정적”이라면서 “소비자 오인을 예방하기 위해 AI 영상인 것을 명확히 표기하고 관련 규정을 엄격히 준수하고자 하는 노력을 병행해야 할 것”이라고 강조했다."
+                "x": "These seem like super clickable ad units, if you are able to get them on your account."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Coupang turns product\nthumbnails into AI video",
-          "body": "Coupang is testing a feature that turns product thumbnails into AI videos of about 5 seconds.",
-          "mini_headline": "Coupang turns thumbnails into AI video",
+        "ko": {
+          "headline": "ChatGPT 히어로 광고\n아직 순차 배포 중",
+          "body": "OpenAI Ads Manager의 ChatGPT 16:9 광고는 배포 중이다.",
+          "mini_headline": "ChatGPT 히어로 광고",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Coupang is starting an experiment that uses artificial intelligence (AI) to turn sellers' product information and images into video and automatically show it to customers. The strategy is to lower sellers' filming and editing costs while linking the entire consumer journey, from product discovery to purchase decision, through 'video content.'"
+                "t": "img",
+                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+                "cap": "Chat Hero"
               },
               {
                 "t": "p",
-                "x": "According to the industry on the 8th, Coupang recently began testing the conversion of product images into video for some products in the consumer electronics/digital and home interior categories. The first test converts product thumbnails registered by sellers into motion videos of about 5 seconds and displays them on search results pages. It uses front and back images and zoom-in/zoom-out effects to make still product images look like moving video. The original images entered by sellers are not changed."
+                "x": "OpenAI가 도움말 문서를 고쳐 ChatGPT 히어로 광고 단위를 아직 전면 배포하지 않았다고 밝혔다. OpenAI는 \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다\"고 적었다."
               },
               {
                 "t": "p",
-                "x": "A separate test of 30–45-second AI product highlight videos shown on product detail pages is also under way. AI analyzes key information and images registered by sellers, such as product names, descriptions and attributes, and automatically generates videos capturing the product's core features. It is scheduled to apply to some products in the consumer electronics/digital, home interior and furniture categories from the 11th to the 26th. Sellers can secure video content from existing product information without producing or registering videos separately."
+                "x": "\"이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라\"는 안내도 OpenAI는 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT Ads의 히어로 단위는 이렇게 생겼다."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-                "cap": "Generative AI image"
+                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+                "cap": "Heirloom Grocery Hero Ad 3x"
               },
               {
                 "t": "p",
-                "x": "The move is read as an attempt to lower the barrier to entry for e-commerce product content. Until now, product videos took money and time to film and edit, so they were mainly used by large brands or sellers with specialist staff. Small and mid-sized sellers recognized the need for video content but lacked the capacity to produce it."
+                "x": "문서 원문은 이렇다. \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다. 이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라. 와이드(16:9) 이미지는 헤드라인, 설명, 행동 유도 문구 위에 표시된다.\""
               },
               {
                 "t": "p",
-                "x": "If Coupang automates video production using existing image and text assets, product videos become possible regardless of sales volume. With the platform taking on content production as well, it can reduce sellers' cost burden and raise the quality of product information to a consistent level."
-              },
-              {
-                "t": "p",
-                "x": "In particular, the two tests split the role of video along the consumer's purchase journey. At the search stage, 5-second motion videos draw more attention than still images and encourage product clicks. On detail pages, 30–45-second highlight videos condense key specs and strengths to help purchase decisions. The aim is seen as reducing the browsing fatigue of consumers who must read long detail pages one by one and raising purchase conversion rates."
-              },
-              {
-                "t": "p",
-                "x": "The industry sees Coupang's move as a starting point for reshaping an e-commerce market structure entrenched around 'text and images' into 'AI-based video commerce.' Since catching consumers' attention in search results and conveying product information intuitively on detail pages affect purchase decisions, platform-level content automation is expected to emerge as a new element of sales competitiveness."
-              },
-              {
-                "t": "p",
-                "x": "An industry official stressed, “AI-based video content is positive in terms of removing the barrier to entry for small and mid-sized sellers, whose filming and editing capabilities are relatively weaker than those of large brands and sellers,” adding, “To prevent consumer confusion, efforts to clearly label AI videos and strictly comply with related regulations should go hand in hand.”"
+                "x": "계정에 열려 있다면 클릭을 꽤 끌어올 만한 광고 단위다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Coupang、サムネイルを\nAI動画に変える",
-          "body": "Coupangは商品サムネイルを5秒前後のAI動画に変えて見せる機能を試験する。",
-          "mini_headline": "Coupang、サムネイルをAI動画に",
+          "headline": "ChatGPTのヒーロー広告\nまだ段階的に展開中",
+          "body": "OpenAIのAds Manager文書では、ChatGPTの16:9大型広告は展開中だ。",
+          "mini_headline": "ChatGPTヒーロー広告",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Coupangは、販売者の商品情報と画像を人工知能（AI）で動画化し、自動で顧客に表示する実験に乗り出す。販売者の撮影・編集コストの負担を下げると同時に、消費者の商品探索から購入決定までの全過程を「動画コンテンツ」でつなげようとする戦略だ。"
+                "t": "img",
+                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+                "cap": "Chat Hero"
               },
               {
                 "t": "p",
-                "x": "8日の業界関係者によると、Coupangは最近、家電デジタル・ホームインテリアカテゴリーの一部商品を対象に、商品画像の動画化テストを開始した。最初のテストは、販売者が登録した商品サムネイルを約5秒のモーション動画に変換し、検索結果ページに表示する方式だ。正面・背面の画像とズームイン・ズームアウト効果を使い、静止した商品画像を動く映像のように見せる。販売者が入力した元の画像は変更しない。"
+                "x": "OpenAIはヘルプ文書を更新し、ChatGPTのヒーロー広告ユニットがまだ完全には展開されていないと明記した。OpenAIは「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある」と記している。"
               },
               {
                 "t": "p",
-                "x": "商品詳細ページに表示する30〜45秒のAI商品ハイライト動画のテストも別途進める。販売者が登録した商品名や説明、属性などの主要情報と画像をAIで分析し、商品の主な特徴を盛り込んだ動画を自動生成する。11日から26日まで、家電デジタル・ホームインテリア・家具カテゴリーの一部商品に適用する予定だ。販売者は別途動画を制作・登録しなくても、既存の商品情報を活用して動画コンテンツを確保できる。"
+                "x": "OpenAIはさらに「この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい」と付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT Adsのヒーローユニットは次のような見た目だ。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-                "cap": "生成AI画像"
+                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+                "cap": "Heirloom Grocery Hero Ad 3x"
               },
               {
                 "t": "p",
-                "x": "今回の措置は、Eコマースの商品コンテンツ制作の参入障壁を下げる試みと受け止められている。これまで商品動画は撮影と編集に費用と時間がかかるため、大手ブランドや専門人材を抱える販売者を中心に使われてきた。中小の販売者は動画コンテンツの必要性を認識しながらも、制作の余力が不足していた。"
+                "x": "文書にはこうある。「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある。この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい。横長（16:9）の画像は、見出し、説明文、行動喚起の上に表示される」"
               },
               {
                 "t": "p",
-                "x": "Coupangが既存の画像とテキスト資産を活用して動画制作を自動化すれば、販売規模に関係なく商品の動画化を進められる。プラットフォームがコンテンツ制作まで担うことで、販売者のコスト負担を減らし、商品情報の品質を一定水準に引き上げられる。"
-              },
-              {
-                "t": "p",
-                "x": "特に二つのテストは、消費者の購買ジャーニーに合わせて動画の役割を分けた。検索段階では5秒のモーション動画で静止画像より目を引き、商品のクリックを促す。詳細ページでは30〜45秒のハイライト動画で主なスペックと長所を凝縮して伝え、購入判断を助ける。長い詳細ページを一つひとつ読まなければならない消費者の探索疲れを減らし、購入転換率を高める狙いとみられる。"
-              },
-              {
-                "t": "p",
-                "x": "業界では、Coupangの今回の動きが「テキスト・画像中心」で固定化したEコマース市場の構造を「AIベースのビデオコマース」へと再編する出発点になるとみている。検索結果で消費者の目を引き、詳細ページで商品情報を直感的に伝えることが購入決定に影響する以上、プラットフォーム単位のコンテンツ自動化が販売競争力の新たな要素として浮上すると予想される。"
-              },
-              {
-                "t": "p",
-                "x": "業界関係者は「AIベースの動画コンテンツは、大手ブランド・販売者に比べて撮影・編集の能力が相対的に不足する中小販売者にとって、参入障壁の解消という面で前向きだ」とし、「消費者の誤認を防ぐため、AI動画であることを明確に表示し、関連規定を厳格に順守する努力を並行すべきだ」と強調した。"
+                "x": "アカウントで使えるなら、かなりクリックされやすい広告ユニットに見える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Coupang把商品缩略图\n变成AI视频",
-          "body": "Coupang正在测试把商品缩略图变成约5秒AI视频的功能。",
-          "mini_headline": "Coupang把缩略图变成AI视频",
+          "headline": "ChatGPT主图广告\n仍在逐步推出",
+          "body": "OpenAI的Ads Manager文档显示，ChatGPT的16:9大图广告仍在推出。",
+          "mini_headline": "ChatGPT主图广告",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Coupang将开展一项实验，用人工智能（AI）把卖家的商品信息和图片制作成视频，并自动展示给顾客。这一策略旨在降低卖家的拍摄和剪辑成本，同时用“视频内容”串联起消费者从浏览商品到做出购买决定的全过程。"
+                "t": "img",
+                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+                "cap": "Chat Hero"
               },
               {
                 "t": "p",
-                "x": "据业界8日消息，Coupang近期以家电数码、家居装饰类目中的部分商品为对象，启动了商品图片视频化测试。第一项测试是把卖家上传的商品缩略图转换为约5秒的动态视频，在搜索结果页面展示。它利用正面、背面图片和放大、缩小效果，让静态商品图片呈现出动态视频的效果。卖家上传的原始图片不会被改动。"
+                "x": "OpenAI更新了帮助文档，说明ChatGPT主图广告单元尚未全面推出。OpenAI写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。”"
               },
               {
                 "t": "p",
-                "x": "另一项测试是在商品详情页展示30至45秒的AI商品亮点视频。系统用AI分析卖家登记的商品名称、说明、属性等主要信息和图片，自动生成呈现商品核心特点的视频。该测试计划于11日至26日应用于家电数码、家居装饰、家具类目的部分商品。卖家无需另行制作或上传视频，即可利用现有商品信息获得视频内容。"
+                "x": "OpenAI还补充道：“在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。”"
+              },
+              {
+                "t": "p",
+                "x": "以下是ChatGPT Ads中主图单元的样子："
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-                "cap": "生成式AI图片"
+                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+                "cap": "Heirloom Grocery Hero Ad 3x"
               },
               {
                 "t": "p",
-                "x": "此举被解读为降低电商商品内容制作门槛的尝试。过去，商品视频的拍摄和剪辑需要耗费成本和时间，主要由大品牌或拥有专业人员的卖家使用。中小卖家虽然意识到视频内容的必要性，却缺乏制作能力。"
+                "x": "文档写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。宽幅（16:9）图片显示在标题、描述和行动号召上方。”"
               },
               {
                 "t": "p",
-                "x": "如果Coupang利用现有图片和文字素材实现视频制作自动化，无论销售规模大小，都能推进商品视频化。平台连内容制作也一并承担，可以减轻卖家的成本负担，并把商品信息的质量提升到一定水平。"
-              },
-              {
-                "t": "p",
-                "x": "尤其是，两项测试按照消费者的购买旅程划分了视频的作用。在搜索阶段，用5秒动态视频比静态图片更吸引目光，引导点击商品。在详情页，用30至45秒亮点视频浓缩传达主要规格和优点，帮助做出购买判断。分析认为，其目的是减轻消费者逐一阅读冗长详情页的浏览疲劳，提高购买转化率。"
-              },
-              {
-                "t": "p",
-                "x": "业界认为，Coupang此举将成为把固化于“文字、图片为主”的电商市场体系重塑为“基于AI的视频电商”的起点。由于在搜索结果中吸引消费者目光、在详情页直观传达商品信息会影响购买决定，平台层面的内容自动化预计将成为销售竞争力的新要素。"
-              },
-              {
-                "t": "p",
-                "x": "一位业界人士强调：“与大品牌、大卖家相比，中小卖家的拍摄和剪辑能力相对不足，基于AI的视频内容在消除进入门槛方面是积极的。”他还表示：“为防止消费者误解，应同时努力明确标注这是AI视频，并严格遵守相关规定。”"
+                "x": "如果你的账户能用上，这类广告单元看起来会很吸引点击。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Coupang convierte miniaturas\nde productos en video con IA",
-          "body": "Coupang prueba una función que convierte las miniaturas de productos en videos de IA de unos 5 segundos.",
-          "mini_headline": "Coupang convierte miniaturas en video con IA",
+          "headline": "Los anuncios hero de ChatGPT\nsiguen en despliegue",
+          "body": "La documentación de Ads Manager de OpenAI describe anuncios hero de 16:9 más grandes en ChatGPT, aún en despliegue.",
+          "mini_headline": "Anuncios hero de ChatGPT",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Coupang inicia un experimento que convierte en video, mediante inteligencia artificial (IA), la información y las imágenes de productos de los vendedores y las muestra automáticamente a los clientes. La estrategia busca reducir los costos de grabación y edición de los vendedores y, al mismo tiempo, conectar todo el proceso del consumidor, desde la búsqueda de productos hasta la decisión de compra, mediante 'contenido en video'."
+                "t": "img",
+                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+                "cap": "Chat Hero"
               },
               {
                 "t": "p",
-                "x": "Según la industria el día 8, Coupang comenzó recientemente a probar la conversión de imágenes de productos en video para algunos artículos de las categorías de electrónica y digital y de decoración del hogar. La primera prueba convierte las miniaturas que registran los vendedores en videos con movimiento de unos 5 segundos y los muestra en las páginas de resultados de búsqueda. Usa imágenes frontales y traseras y efectos de acercamiento y alejamiento para que las imágenes fijas parezcan video en movimiento. Las imágenes originales que suben los vendedores no se modifican."
+                "x": "OpenAI actualizó su documentación de ayuda para indicar que la unidad de anuncio hero de ChatGPT todavía no se ha desplegado por completo. OpenAI escribió: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta\"."
               },
               {
                 "t": "p",
-                "x": "Por separado, también se prueba un video de 30 a 45 segundos con los aspectos destacados del producto, hecho con IA, que se muestra en la página de detalle. La IA analiza la información principal y las imágenes que registran los vendedores, como el nombre del producto, la descripción y los atributos, y genera automáticamente un video con sus características clave. Está previsto aplicarlo del 11 al 26 a algunos productos de las categorías de electrónica y digital, decoración del hogar y muebles. Los vendedores pueden obtener contenido en video a partir de la información de producto existente sin tener que producir ni subir videos por su cuenta."
+                "x": "OpenAI añadió: \"Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos\"."
+              },
+              {
+                "t": "p",
+                "x": "Así se ve una unidad hero en ChatGPT Ads:"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-                "cap": "Imagen generada con IA"
+                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+                "cap": "Heirloom Grocery Hero Ad 3x"
               },
               {
                 "t": "p",
-                "x": "La medida se interpreta como un intento de reducir la barrera de entrada a la producción de contenido de producto en el comercio electrónico. Hasta ahora, los videos de producto exigían dinero y tiempo de grabación y edición, por lo que los usaban sobre todo las grandes marcas o los vendedores con personal especializado. Los pequeños y medianos vendedores reconocían la necesidad del contenido en video, pero carecían de capacidad para producirlo."
+                "x": "La documentación dice: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta. Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos. Una imagen ancha (16:9) aparece sobre el titular, la descripción y la llamada a la acción\"."
               },
               {
                 "t": "p",
-                "x": "Si Coupang automatiza la producción de video con los recursos de imagen y texto existentes, la conversión de productos en video será posible sin importar el volumen de ventas. Al asumir la plataforma también la producción de contenido, puede reducir la carga de costos de los vendedores y elevar la calidad de la información de producto a un nivel homogéneo."
-              },
-              {
-                "t": "p",
-                "x": "En particular, las dos pruebas reparten el papel del video según el recorrido de compra del consumidor. En la fase de búsqueda, el video con movimiento de 5 segundos atrae más la mirada que una imagen fija e impulsa los clics. En la página de detalle, el video de 30 a 45 segundos condensa las especificaciones y ventajas principales para ayudar a decidir la compra. Se interpreta que el objetivo es reducir la fatiga de los consumidores que deben leer una por una largas páginas de detalle y elevar la tasa de conversión."
-              },
-              {
-                "t": "p",
-                "x": "La industria considera que este paso de Coupang puede ser el punto de partida para transformar un mercado de comercio electrónico anclado en 'texto e imágenes' hacia el 'comercio de video basado en IA'. Dado que captar la atención del consumidor en los resultados de búsqueda y transmitir la información del producto de forma intuitiva en la página de detalle influyen en la decisión de compra, se prevé que la automatización de contenido a nivel de plataforma se convierta en un nuevo factor de competitividad comercial."
-              },
-              {
-                "t": "p",
-                "x": "Un representante del sector subrayó: “El contenido en video basado en IA es positivo porque elimina barreras de entrada para los pequeños y medianos vendedores, cuya capacidad de grabación y edición es relativamente menor que la de las grandes marcas y vendedores”, y añadió: “Para evitar que los consumidores se confundan, hay que indicar con claridad que se trata de un video de IA y esforzarse a la vez por cumplir estrictamente la normativa correspondiente”."
+                "x": "Parecen unidades de anuncio muy propensas a recibir clics, si logras tenerlas en tu cuenta."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Coupang turns product\nthumbnails into AI video",
-          "body": "Coupang is testing a feature that turns product thumbnails into AI videos of about 5 seconds.",
-          "mini_headline": "Coupang turns thumbnails into AI video",
+        "ko": {
+          "headline": "ChatGPT 히어로 광고\n아직 순차 적용 중",
+          "body": "OpenAI Ads Manager의 ChatGPT 16:9 광고는 배포 중이다.",
+          "mini_headline": "ChatGPT 히어로 광고",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Coupang is starting an experiment that uses artificial intelligence (AI) to turn sellers' product information and images into video and automatically show it to customers. The strategy is to lower sellers' filming and editing costs while linking the entire consumer journey, from product discovery to purchase decision, through 'video content.'"
+                "t": "img",
+                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+                "cap": "Chat Hero"
               },
               {
                 "t": "p",
-                "x": "According to the industry on the 8th, Coupang recently began testing the conversion of product images into video for some products in the consumer electronics/digital and home interior categories. The first test converts product thumbnails registered by sellers into motion videos of about 5 seconds and displays them on search results pages. It uses front and back images and zoom-in/zoom-out effects to make still product images look like moving video. The original images entered by sellers are not changed."
+                "x": "OpenAI는 도움말 문서를 갱신해 ChatGPT 히어로 광고 단위가 아직 전면 배포되지 않았다고 밝혔다. OpenAI는 \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다\"고 적었다."
               },
               {
                 "t": "p",
-                "x": "A separate test of 30–45-second AI product highlight videos shown on product detail pages is also under way. AI analyzes key information and images registered by sellers, such as product names, descriptions and attributes, and automatically generates videos capturing the product's core features. It is scheduled to apply to some products in the consumer electronics/digital, home interior and furniture categories from the 11th to the 26th. Sellers can secure video content from existing product information without producing or registering videos separately."
+                "x": "OpenAI는 \"이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라\"고 덧붙였다."
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT Ads에서 히어로 단위는 다음과 같은 모습이다."
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-                "cap": "Generative AI image"
+                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+                "cap": "Heirloom Grocery Hero Ad 3x"
               },
               {
                 "t": "p",
-                "x": "The move is read as an attempt to lower the barrier to entry for e-commerce product content. Until now, product videos took money and time to film and edit, so they were mainly used by large brands or sellers with specialist staff. Small and mid-sized sellers recognized the need for video content but lacked the capacity to produce it."
+                "x": "문서에는 이렇게 적혀 있다. \"히어로 이미지 광고(16:9)는 Ads Manager에서 아직 순차 배포 중이며, 계정에 따라 아직 이용하지 못할 수 있다. 이 형식을 이용할 수 있게 되기 전까지는 컴팩트 이미지 광고에 정사각형(1:1) 이미지를 사용하라. 와이드(16:9) 이미지는 헤드라인, 설명, 행동 유도 문구 위에 표시된다.\""
               },
               {
                 "t": "p",
-                "x": "If Coupang automates video production using existing image and text assets, product videos become possible regardless of sales volume. With the platform taking on content production as well, it can reduce sellers' cost burden and raise the quality of product information to a consistent level."
-              },
-              {
-                "t": "p",
-                "x": "In particular, the two tests split the role of video along the consumer's purchase journey. At the search stage, 5-second motion videos draw more attention than still images and encourage product clicks. On detail pages, 30–45-second highlight videos condense key specs and strengths to help purchase decisions. The aim is seen as reducing the browsing fatigue of consumers who must read long detail pages one by one and raising purchase conversion rates."
-              },
-              {
-                "t": "p",
-                "x": "The industry sees Coupang's move as a starting point for reshaping an e-commerce market structure entrenched around 'text and images' into 'AI-based video commerce.' Since catching consumers' attention in search results and conveying product information intuitively on detail pages affect purchase decisions, platform-level content automation is expected to emerge as a new element of sales competitiveness."
-              },
-              {
-                "t": "p",
-                "x": "An industry official stressed, “AI-based video content is positive in terms of removing the barrier to entry for small and mid-sized sellers, whose filming and editing capabilities are relatively weaker than those of large brands and sellers,” adding, “To prevent consumer confusion, efforts to clearly label AI videos and strictly comply with related regulations should go hand in hand.”"
+                "x": "계정에서 쓸 수 있다면 클릭을 꽤 많이 끌어낼 만한 광고 단위로 보인다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Coupang、サムネイルを\nAI動画に変える",
-          "body": "Coupangは商品サムネイルを5秒前後のAI動画に変えて見せる機能を試験する。",
-          "mini_headline": "Coupang、サムネイルをAI動画に",
+          "headline": "ChatGPTのヒーロー広告\nまだ段階的に展開中",
+          "body": "OpenAIのAds Manager文書では、ChatGPTの16:9大型広告は展開中だ。",
+          "mini_headline": "ChatGPTヒーロー広告",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Coupangは、販売者の商品情報と画像を人工知能（AI）で動画化し、自動で顧客に表示する実験に乗り出す。販売者の撮影・編集コストの負担を下げると同時に、消費者の商品探索から購入決定までの全過程を「動画コンテンツ」でつなげようとする戦略だ。"
+                "t": "img",
+                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+                "cap": "Chat Hero"
               },
               {
                 "t": "p",
-                "x": "8日の業界関係者によると、Coupangは最近、家電デジタル・ホームインテリアカテゴリーの一部商品を対象に、商品画像の動画化テストを開始した。最初のテストは、販売者が登録した商品サムネイルを約5秒のモーション動画に変換し、検索結果ページに表示する方式だ。正面・背面の画像とズームイン・ズームアウト効果を使い、静止した商品画像を動く映像のように見せる。販売者が入力した元の画像は変更しない。"
+                "x": "OpenAIはヘルプ文書を更新し、ChatGPTのヒーロー広告ユニットがまだ完全には展開されていないと明記した。OpenAIは「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある」と記している。"
               },
               {
                 "t": "p",
-                "x": "商品詳細ページに表示する30〜45秒のAI商品ハイライト動画のテストも別途進める。販売者が登録した商品名や説明、属性などの主要情報と画像をAIで分析し、商品の主な特徴を盛り込んだ動画を自動生成する。11日から26日まで、家電デジタル・ホームインテリア・家具カテゴリーの一部商品に適用する予定だ。販売者は別途動画を制作・登録しなくても、既存の商品情報を活用して動画コンテンツを確保できる。"
+                "x": "OpenAIはさらに「この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい」と付け加えた。"
+              },
+              {
+                "t": "p",
+                "x": "ChatGPT Adsのヒーローユニットは次のような見た目だ。"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-                "cap": "生成AI画像"
+                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+                "cap": "Heirloom Grocery Hero Ad 3x"
               },
               {
                 "t": "p",
-                "x": "今回の措置は、Eコマースの商品コンテンツ制作の参入障壁を下げる試みと受け止められている。これまで商品動画は撮影と編集に費用と時間がかかるため、大手ブランドや専門人材を抱える販売者を中心に使われてきた。中小の販売者は動画コンテンツの必要性を認識しながらも、制作の余力が不足していた。"
+                "x": "文書にはこうある。「ヒーロー画像広告（16:9）はAds Managerで順次展開中であり、お使いのアカウントではまだ利用できない場合がある。この形式が利用可能になるまでは、コンパクト画像広告に正方形（1:1）の画像を使用してほしい。横長（16:9）の画像は、見出し、説明文、行動喚起の上に表示される」"
               },
               {
                 "t": "p",
-                "x": "Coupangが既存の画像とテキスト資産を活用して動画制作を自動化すれば、販売規模に関係なく商品の動画化を進められる。プラットフォームがコンテンツ制作まで担うことで、販売者のコスト負担を減らし、商品情報の品質を一定水準に引き上げられる。"
-              },
-              {
-                "t": "p",
-                "x": "特に二つのテストは、消費者の購買ジャーニーに合わせて動画の役割を分けた。検索段階では5秒のモーション動画で静止画像より目を引き、商品のクリックを促す。詳細ページでは30〜45秒のハイライト動画で主なスペックと長所を凝縮して伝え、購入判断を助ける。長い詳細ページを一つひとつ読まなければならない消費者の探索疲れを減らし、購入転換率を高める狙いとみられる。"
-              },
-              {
-                "t": "p",
-                "x": "業界では、Coupangの今回の動きが「テキスト・画像中心」で固定化したEコマース市場の構造を「AIベースのビデオコマース」へと再編する出発点になるとみている。検索結果で消費者の目を引き、詳細ページで商品情報を直感的に伝えることが購入決定に影響する以上、プラットフォーム単位のコンテンツ自動化が販売競争力の新たな要素として浮上すると予想される。"
-              },
-              {
-                "t": "p",
-                "x": "業界関係者は「AIベースの動画コンテンツは、大手ブランド・販売者に比べて撮影・編集の能力が相対的に不足する中小販売者にとって、参入障壁の解消という面で前向きだ」とし、「消費者の誤認を防ぐため、AI動画であることを明確に表示し、関連規定を厳格に順守する努力を並行すべきだ」と強調した。"
+                "x": "アカウントで使えるなら、かなりクリックされやすい広告ユニットに見える。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Coupang把商品缩略图\n变成AI视频",
-          "body": "Coupang正在测试把商品缩略图变成约5秒AI视频的功能。",
-          "mini_headline": "Coupang把缩略图变成AI视频",
+          "headline": "ChatGPT主图广告\n仍在逐步推出",
+          "body": "OpenAI的Ads Manager文档显示，ChatGPT的16:9大图广告仍在推出。",
+          "mini_headline": "ChatGPT主图广告",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Coupang将开展一项实验，用人工智能（AI）把卖家的商品信息和图片制作成视频，并自动展示给顾客。这一策略旨在降低卖家的拍摄和剪辑成本，同时用“视频内容”串联起消费者从浏览商品到做出购买决定的全过程。"
+                "t": "img",
+                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+                "cap": "Chat Hero"
               },
               {
                 "t": "p",
-                "x": "据业界8日消息，Coupang近期以家电数码、家居装饰类目中的部分商品为对象，启动了商品图片视频化测试。第一项测试是把卖家上传的商品缩略图转换为约5秒的动态视频，在搜索结果页面展示。它利用正面、背面图片和放大、缩小效果，让静态商品图片呈现出动态视频的效果。卖家上传的原始图片不会被改动。"
+                "x": "OpenAI更新了帮助文档，说明ChatGPT主图广告单元尚未全面推出。OpenAI写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。”"
               },
               {
                 "t": "p",
-                "x": "另一项测试是在商品详情页展示30至45秒的AI商品亮点视频。系统用AI分析卖家登记的商品名称、说明、属性等主要信息和图片，自动生成呈现商品核心特点的视频。该测试计划于11日至26日应用于家电数码、家居装饰、家具类目的部分商品。卖家无需另行制作或上传视频，即可利用现有商品信息获得视频内容。"
+                "x": "OpenAI还补充道：“在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。”"
+              },
+              {
+                "t": "p",
+                "x": "以下是ChatGPT Ads中主图单元的样子："
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-                "cap": "生成式AI图片"
+                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+                "cap": "Heirloom Grocery Hero Ad 3x"
               },
               {
                 "t": "p",
-                "x": "此举被解读为降低电商商品内容制作门槛的尝试。过去，商品视频的拍摄和剪辑需要耗费成本和时间，主要由大品牌或拥有专业人员的卖家使用。中小卖家虽然意识到视频内容的必要性，却缺乏制作能力。"
+                "x": "文档写道：“主图图片广告（16:9）仍在Ads Manager中逐步推出，您的账户可能暂时无法使用。在您可以使用该格式之前，请为紧凑图片广告使用方形（1:1）图片。宽幅（16:9）图片显示在标题、描述和行动号召上方。”"
               },
               {
                 "t": "p",
-                "x": "如果Coupang利用现有图片和文字素材实现视频制作自动化，无论销售规模大小，都能推进商品视频化。平台连内容制作也一并承担，可以减轻卖家的成本负担，并把商品信息的质量提升到一定水平。"
-              },
-              {
-                "t": "p",
-                "x": "尤其是，两项测试按照消费者的购买旅程划分了视频的作用。在搜索阶段，用5秒动态视频比静态图片更吸引目光，引导点击商品。在详情页，用30至45秒亮点视频浓缩传达主要规格和优点，帮助做出购买判断。分析认为，其目的是减轻消费者逐一阅读冗长详情页的浏览疲劳，提高购买转化率。"
-              },
-              {
-                "t": "p",
-                "x": "业界认为，Coupang此举将成为把固化于“文字、图片为主”的电商市场体系重塑为“基于AI的视频电商”的起点。由于在搜索结果中吸引消费者目光、在详情页直观传达商品信息会影响购买决定，平台层面的内容自动化预计将成为销售竞争力的新要素。"
-              },
-              {
-                "t": "p",
-                "x": "一位业界人士强调：“与大品牌、大卖家相比，中小卖家的拍摄和剪辑能力相对不足，基于AI的视频内容在消除进入门槛方面是积极的。”他还表示：“为防止消费者误解，应同时努力明确标注这是AI视频，并严格遵守相关规定。”"
+                "x": "如果你的账户能用上，这类广告单元看起来会很吸引点击。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Coupang convierte miniaturas\nde productos en video con IA",
-          "body": "Coupang prueba una función que convierte las miniaturas de productos en videos de IA de unos 5 segundos.",
-          "mini_headline": "Coupang convierte miniaturas en video con IA",
+          "headline": "Los anuncios hero de ChatGPT\nsiguen en despliegue",
+          "body": "La documentación de Ads Manager de OpenAI describe anuncios hero de 16:9 más grandes en ChatGPT, aún en despliegue.",
+          "mini_headline": "Anuncios hero de ChatGPT",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "Coupang inicia un experimento que convierte en video, mediante inteligencia artificial (IA), la información y las imágenes de productos de los vendedores y las muestra automáticamente a los clientes. La estrategia busca reducir los costos de grabación y edición de los vendedores y, al mismo tiempo, conectar todo el proceso del consumidor, desde la búsqueda de productos hasta la decisión de compra, mediante 'contenido en video'."
+                "t": "img",
+                "src": "https://images.seroundtable.com/chat-hero-SZKglw4M.jpg",
+                "cap": "Chat Hero"
               },
               {
                 "t": "p",
-                "x": "Según la industria el día 8, Coupang comenzó recientemente a probar la conversión de imágenes de productos en video para algunos artículos de las categorías de electrónica y digital y de decoración del hogar. La primera prueba convierte las miniaturas que registran los vendedores en videos con movimiento de unos 5 segundos y los muestra en las páginas de resultados de búsqueda. Usa imágenes frontales y traseras y efectos de acercamiento y alejamiento para que las imágenes fijas parezcan video en movimiento. Las imágenes originales que suben los vendedores no se modifican."
+                "x": "OpenAI actualizó su documentación de ayuda para indicar que la unidad de anuncio hero de ChatGPT todavía no se ha desplegado por completo. OpenAI escribió: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta\"."
               },
               {
                 "t": "p",
-                "x": "Por separado, también se prueba un video de 30 a 45 segundos con los aspectos destacados del producto, hecho con IA, que se muestra en la página de detalle. La IA analiza la información principal y las imágenes que registran los vendedores, como el nombre del producto, la descripción y los atributos, y genera automáticamente un video con sus características clave. Está previsto aplicarlo del 11 al 26 a algunos productos de las categorías de electrónica y digital, decoración del hogar y muebles. Los vendedores pueden obtener contenido en video a partir de la información de producto existente sin tener que producir ni subir videos por su cuenta."
+                "x": "OpenAI añadió: \"Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos\"."
+              },
+              {
+                "t": "p",
+                "x": "Así se ve una unidad hero en ChatGPT Ads:"
               },
               {
                 "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png",
-                "cap": "Imagen generada con IA"
+                "src": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp",
+                "cap": "Heirloom Grocery Hero Ad 3x"
               },
               {
                 "t": "p",
-                "x": "La medida se interpreta como un intento de reducir la barrera de entrada a la producción de contenido de producto en el comercio electrónico. Hasta ahora, los videos de producto exigían dinero y tiempo de grabación y edición, por lo que los usaban sobre todo las grandes marcas o los vendedores con personal especializado. Los pequeños y medianos vendedores reconocían la necesidad del contenido en video, pero carecían de capacidad para producirlo."
+                "x": "La documentación dice: \"Los anuncios con imagen hero (16:9) aún se están desplegando en Ads Manager y es posible que todavía no estén disponibles para tu cuenta. Hasta que este formato esté disponible para ti, usa imágenes cuadradas (1:1) para los anuncios de imagen compactos. Una imagen ancha (16:9) aparece sobre el titular, la descripción y la llamada a la acción\"."
               },
               {
                 "t": "p",
-                "x": "Si Coupang automatiza la producción de video con los recursos de imagen y texto existentes, la conversión de productos en video será posible sin importar el volumen de ventas. Al asumir la plataforma también la producción de contenido, puede reducir la carga de costos de los vendedores y elevar la calidad de la información de producto a un nivel homogéneo."
-              },
-              {
-                "t": "p",
-                "x": "En particular, las dos pruebas reparten el papel del video según el recorrido de compra del consumidor. En la fase de búsqueda, el video con movimiento de 5 segundos atrae más la mirada que una imagen fija e impulsa los clics. En la página de detalle, el video de 30 a 45 segundos condensa las especificaciones y ventajas principales para ayudar a decidir la compra. Se interpreta que el objetivo es reducir la fatiga de los consumidores que deben leer una por una largas páginas de detalle y elevar la tasa de conversión."
-              },
-              {
-                "t": "p",
-                "x": "La industria considera que este paso de Coupang puede ser el punto de partida para transformar un mercado de comercio electrónico anclado en 'texto e imágenes' hacia el 'comercio de video basado en IA'. Dado que captar la atención del consumidor en los resultados de búsqueda y transmitir la información del producto de forma intuitiva en la página de detalle influyen en la decisión de compra, se prevé que la automatización de contenido a nivel de plataforma se convierta en un nuevo factor de competitividad comercial."
-              },
-              {
-                "t": "p",
-                "x": "Un representante del sector subrayó: “El contenido en video basado en IA es positivo porque elimina barreras de entrada para los pequeños y medianos vendedores, cuya capacidad de grabación y edición es relativamente menor que la de las grandes marcas y vendedores”, y añadió: “Para evitar que los consumidores se confundan, hay que indicar con claridad que se trata de un video de IA y esforzarse a la vez por cumplir estrictamente la normativa correspondiente”."
+                "x": "Parecen unidades de anuncio muy propensas a recibir clics, si logras tenerlas en tu cuenta."
               }
             ]
           }
@@ -837,15 +897,15 @@
       }
     },
     {
-      "id": "invoca-ai-agent-lead-ab-test",
+      "id": "botify-agent-journeys-replay",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Invoca, 리드 대응에\nAI와 상담원 맞대결",
-      "body": "Invoca가 미국 브랜드의 폼 리드를 상담원과 AI에 나눠 전환율을 비교한다.",
-      "mini_headline": "Invoca, 리드 응대에 AI 에이전트 시험",
+      "headline": "Botify, AI 쇼핑\n에이전트 경로 재생",
+      "body": "Botify Agent Journeys로 AI 에이전트가 막힌 지점을 다시 본다.",
+      "mini_headline": "Botify AI 쇼핑 재생",
       "tool": "Marketing",
       "source": "PPC Land",
-      "url": "https://ppc.land/invoca-lets-brands-pit-ai-agents-against-the-24-hour-sales-callback/",
+      "url": "https://ppc.land/botify-will-replay-ai-agents-shopping-trips-to-show-where-sales-stall/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -853,173 +913,173 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+            "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
           },
           {
             "t": "p",
-            "x": "Invoca가 오늘 AI 음성·메시징 에이전트용 A/B 테스트를 출시했다. 브랜드로 들어오는 전화와 폼 리드 중 정해진 비율은 에이전트에, 나머지는 브랜드의 기존 후속 응대 쪽에 보내 어느 쪽이 전환과 매출을 더 많이 내는지 비교한다. Invoca에 따르면 \"AI 에이전트용 A/B 테스트는 지금 미국(U.S.) 고객에게 제공된다.\" 가격은 밝히지 않았다."
+            "x": "Botify가 오늘 Agent Journeys를 공개했다. AI 쇼핑 에이전트가 상품 검색부터 결제 시도까지 웹사이트에서 무슨 일을 겪는지 리테일러에게 보여주는 도구다. 리테일러는 지원 대상 에이전트의 세션을 재생해 어디서 차단됐는지 확인한 뒤 Botify의 자동화로 문제를 고친다. 지원 목록의 첫 두 에이전트는 Meta의 Muse와 Grok Bot이다."
           },
           {
             "t": "p",
-            "x": "보도자료가 꼽은 폼 리드의 외부 출처는 Google, Meta, Yelp, Angi 네 곳이다. 브랜드는 \"AI Messaging Agent의 즉각 응답과, 흔히 24시간 뒤에야 오는 영업 담당자의 회신 전화의 성과를 비교\"할 수 있다. 업무 시간 외 전화는 AI Voice Agent로 돌릴 수도 있다."
+            "x": "정식 출시는 아직이다. Botify는 \"일부 리테일 고객\"에게 먼저 대기자 명단을 열었고 가격이나 확대 출시 일정은 내놓지 않았다. Botify 집계로는 일반 온라인 리테일러를 찾는 AI 어시스턴트 방문이 전년보다 275% 늘었다."
           },
           {
             "t": "p",
-            "x": "보도자료는 \"경로마다 태그가 붙어, 팀이 이미 쓰는 대시보드와 보고서에 전환과 매출이 나란히 표시된다\"고 설명한다. Nathan Ziv 제품 담당 EVP는 \"마케터는 제목 줄부터 랜딩 페이지까지 모든 것을 A/B 테스트하며 전환율 1% 상승을 찾는다\"고 말했다."
+            "x": "제품은 다섯 단계로 돌아간다. AI 쇼핑 에이전트 식별(\"에이전트가 스스로를 밝히는 대로 추가\"), 어떤 에이전트가 왔고 방문마다 성공했는지 알려주는 보고, 세션을 \"첫 검색부터 마지막 클릭까지\" 재생하는 기능, 에이전트의 목표와 막힌 지점을 정리한 AI-generated 요약, Botify 자동화로 문제를 푸는 단계다."
           },
           {
             "t": "p",
-            "x": "Invoca는 자체 설문을 인용해 미국(U.S.) 소비자의 56%가 폼 제출 후 한 시간 안에 응답을 기대하지만 실제로 받는 비율은 36%에 그친다고 밝혔다. 승자를 가르는 신뢰 수준이나 최소 표본은 보도자료에 없고, 고객 성과도 나오지 않았다."
+            "x": "최근 데이터로 보면 에이전트는 자주 오지만 사 가는 일은 드물다. Microsoft Clarity에 따르면 979개 쇼핑몰에서 AI 에이전트 세션 약 500건 중 1건꼴로 구매가 잡혔다. Agent Journeys가 오류와 리테일러가 일부러 걸어 둔 차단을 어떻게 가려내는지는 발표문에 나오지 않는다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Invoca pits AI agents against\nhuman reps on lead follow-up",
-          "body": "Invoca lets US brands split Google, Meta, Yelp and Angi form leads between reps and AI agents to test conversion.",
-          "mini_headline": "Invoca tests AI agents on leads",
+          "headline": "Botify replays how AI agents\nshop retailer sites",
+          "body": "Botify's Agent Journeys replays AI shopping agents' paths through retail sites to show where agent-driven sales stall.",
+          "mini_headline": "Botify replays AI shoppers",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
               },
               {
                 "t": "p",
-                "x": "Invoca today released A/B testing for its AI voice and messaging agents, a feature that sends a set share of a brand's inbound calls and form leads to the agents and the rest to the brand's existing follow-up, then compares which path produces more conversions and revenue. \"A/B testing for AI agents is available now for U.S. customers,\" according to Invoca. No price was disclosed."
+                "x": "Botify today introduced Agent Journeys, a tool designed to show retailers what AI shopping agents experience on their websites, from finding a product to attempting checkout. Retailers will be able to replay sessions run by supported agents, see where those agents were blocked, and then use Botify's automation to deal with the problem. The first two agents on the list are Meta's Muse and Grok Bot."
               },
               {
                 "t": "p",
-                "x": "The release names four third-party sources of those form leads: Google, Meta, Yelp and Angi. Brands can \"compare outcomes from an instant AI Messaging Agent's response to a sales rep's callback that often comes 24 hours later,\" and send after-hours calls to an AI Voice Agent."
+                "x": "Nothing is on general release yet. Botify opened a waitlist, starting with \"select retail customers\"; there is no price and no date for wider availability. According to Botify, visits from AI assistants to the typical online retailer grew 275% year over year."
               },
               {
                 "t": "p",
-                "x": "\"Each path is tagged, so conversions and revenue show up side by side in the dashboards and reports teams already use,\" the release says. Nathan Ziv, EVP of product: \"Marketers A/B test everything from subject lines to landing pages, looking for 1% lift in conversion rates.\""
+                "x": "The product runs in five stages: identification of AI shopping agents, \"adding more as agents identify themselves\"; reporting on which agents arrive and whether each visit succeeded; replay of each session \"from first search to last click\"; an AI-generated summary of the agent's goal and where it got stuck; and remediation through Botify's automation."
               },
               {
                 "t": "p",
-                "x": "Invoca cites its own survey: 56% of U.S. consumers expect a response within an hour of submitting a form, but only 36% get one. The release names no confidence level or minimum sample for declaring a winner and reports no customer results."
+                "x": "Recent data shows agents visit often but rarely buy: Microsoft Clarity found about 1 in 500 AI agent sessions at 979 shops included a detected purchase. The release does not say how Agent Journeys tells a fault apart from a block a retailer chose to enforce."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Invoca, 리드 대응에\nAI와 상담원 맞대결",
-          "body": "Invoca가 미국 브랜드의 폼 리드를 상담원과 AI에 나눠 전환율을 비교한다.",
-          "mini_headline": "Invoca, 리드 응대에 AI 에이전트 시험",
+          "headline": "Botify, AI 쇼핑\n에이전트 경로 재생",
+          "body": "Botify Agent Journeys로 AI 에이전트가 막힌 지점을 다시 본다.",
+          "mini_headline": "Botify AI 쇼핑 재생",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
               },
               {
                 "t": "p",
-                "x": "Invoca가 오늘 AI 음성·메시징 에이전트용 A/B 테스트를 출시했다. 브랜드로 들어오는 전화와 폼 리드 중 정해진 비율은 에이전트에, 나머지는 브랜드의 기존 후속 응대 쪽에 보내 어느 쪽이 전환과 매출을 더 많이 내는지 비교한다. Invoca에 따르면 \"AI 에이전트용 A/B 테스트는 지금 미국(U.S.) 고객에게 제공된다.\" 가격은 밝히지 않았다."
+                "x": "Botify가 오늘 Agent Journeys를 공개했다. AI 쇼핑 에이전트가 상품 검색부터 결제 시도까지 웹사이트에서 무슨 일을 겪는지 리테일러에게 보여주는 도구다. 리테일러는 지원 대상 에이전트의 세션을 재생해 어디서 차단됐는지 확인한 뒤 Botify의 자동화로 문제를 고친다. 지원 목록의 첫 두 에이전트는 Meta의 Muse와 Grok Bot이다."
               },
               {
                 "t": "p",
-                "x": "보도자료가 꼽은 폼 리드의 외부 출처는 Google, Meta, Yelp, Angi 네 곳이다. 브랜드는 \"AI Messaging Agent의 즉각 응답과, 흔히 24시간 뒤에야 오는 영업 담당자의 회신 전화의 성과를 비교\"할 수 있다. 업무 시간 외 전화는 AI Voice Agent로 돌릴 수도 있다."
+                "x": "정식 출시는 아직이다. Botify는 \"일부 리테일 고객\"에게 먼저 대기자 명단을 열었고 가격이나 확대 출시 일정은 내놓지 않았다. Botify 집계로는 일반 온라인 리테일러를 찾는 AI 어시스턴트 방문이 전년보다 275% 늘었다."
               },
               {
                 "t": "p",
-                "x": "보도자료는 \"경로마다 태그가 붙어, 팀이 이미 쓰는 대시보드와 보고서에 전환과 매출이 나란히 표시된다\"고 설명한다. Nathan Ziv 제품 담당 EVP는 \"마케터는 제목 줄부터 랜딩 페이지까지 모든 것을 A/B 테스트하며 전환율 1% 상승을 찾는다\"고 말했다."
+                "x": "제품은 다섯 단계로 돌아간다. AI 쇼핑 에이전트 식별(\"에이전트가 스스로를 밝히는 대로 추가\"), 어떤 에이전트가 왔고 방문마다 성공했는지 알려주는 보고, 세션을 \"첫 검색부터 마지막 클릭까지\" 재생하는 기능, 에이전트의 목표와 막힌 지점을 정리한 AI-generated 요약, Botify 자동화로 문제를 푸는 단계다."
               },
               {
                 "t": "p",
-                "x": "Invoca는 자체 설문을 인용해 미국(U.S.) 소비자의 56%가 폼 제출 후 한 시간 안에 응답을 기대하지만 실제로 받는 비율은 36%에 그친다고 밝혔다. 승자를 가르는 신뢰 수준이나 최소 표본은 보도자료에 없고, 고객 성과도 나오지 않았다."
+                "x": "최근 데이터로 보면 에이전트는 자주 오지만 사 가는 일은 드물다. Microsoft Clarity에 따르면 979개 쇼핑몰에서 AI 에이전트 세션 약 500건 중 1건꼴로 구매가 잡혔다. Agent Journeys가 오류와 리테일러가 일부러 걸어 둔 차단을 어떻게 가려내는지는 발표문에 나오지 않는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Invoca、リード対応で\nAIと営業担当が対決",
-          "body": "Invocaは米国ブランドのフォームリードを営業担当とAIに振り分け、成約率を比べる。",
-          "mini_headline": "Invoca、リード対応でAIエージェントを検証",
+          "headline": "AIエージェントの購買\nBotifyが経路を再生",
+          "body": "BotifyのAgent JourneysはAIエージェントが詰まる箇所を再生で示す。",
+          "mini_headline": "BotifyがAI買い物を再生",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
               },
               {
                 "t": "p",
-                "x": "Invocaは本日、AI音声・メッセージングエージェント向けのA/Bテストをリリースした。ブランドへの着信電話とフォームリードの一定割合をエージェントに送り、残りをブランドの既存のフォローアップに回したうえで、どちらの経路がより多くのコンバージョンと売上を生むかを比較する機能だ。Invocaによると「AIエージェント向けA/Bテストは現在U.S.の顧客向けに提供中」だという。価格は公表されていない。"
+                "x": "Botifyは本日、Agent Journeysを発表した。商品の検索から決済の試行まで、AIショッピングエージェントがウェブサイト上で何を経験しているかを小売事業者に示すツールだ。小売事業者は対応エージェントが実行したセッションを再生し、エージェントがどこでブロックされたかを確認したうえで、Botifyの自動化機能を使って問題に対処できる。対象リストの最初の二つのエージェントは、MetaのMuseとGrok Botである。"
               },
               {
                 "t": "p",
-                "x": "リリースは、こうしたフォームリードの外部ソースとしてGoogle、Meta、Yelp、Angiの四つを挙げる。ブランドは「AI Messaging Agentの即時応答と、多くの場合24時間後になる営業担当者の折り返し電話の成果を比較」でき、営業時間外の電話をAI Voice Agentに回すこともできる。"
+                "x": "一般提供はまだ始まっていない。Botifyは「一部の小売顧客」を皮切りにウェイティングリストを開設したが、価格も広範な提供時期も示されていない。Botifyによると、一般的なオンライン小売事業者へのAIアシスタントからの訪問は前年比275%増加した。"
               },
               {
                 "t": "p",
-                "x": "リリースは「各経路にはタグが付くため、コンバージョンと売上はチームが既に使っているダッシュボードやレポートに並んで表示される」と説明する。プロダクト担当EVPのNathan Zivは「マーケターは件名からランディングページまであらゆるものをA/Bテストし、コンバージョン率の1%の向上を探している」と述べた。"
+                "x": "製品は五つの段階で動く。AIショッピングエージェントの識別（「エージェントが自らを名乗るにつれて追加していく」）、どのエージェントが訪れ、各訪問が成功したかの報告、各セッションの「最初の検索から最後のクリックまで」の再生、エージェントの目的と行き詰まった箇所をまとめたAI-generatedの要約、そしてBotifyの自動化による改善である。"
               },
               {
                 "t": "p",
-                "x": "Invocaは自社調査を引用し、U.S.の消費者の56%がフォーム送信から1時間以内の返答を期待するが、実際に受け取るのは36%にとどまるとする。リリースは勝者を判定するための信頼水準や最小サンプル数を示しておらず、顧客での成果も報告していない。"
+                "x": "最近のデータでは、エージェントは頻繁に訪れるもののほとんど購入しない。Microsoft Clarityによると、979店舗のAIエージェントセッションのうち、購入が検出されたのは約500件に1件だった。発表は、Agent Journeysが不具合と小売事業者が意図的に設けたブロックをどう見分けるのかには触れていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Invoca让AI智能体\n与销售比拼跟进线索",
-          "body": "Invoca让美国品牌把四个来源的表单线索分给销售与AI智能体，以测试转化。",
-          "mini_headline": "Invoca用AI智能体测试线索跟进",
+          "headline": "Botify回放AI代理\n在零售网站的购物路径",
+          "body": "Botify的Agent Journeys回放AI购物代理的浏览路径，找出销售受阻处。",
+          "mini_headline": "Botify回放AI购物代理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
               },
               {
                 "t": "p",
-                "x": "Invoca今天为其AI语音和消息智能体推出A/B测试功能：把品牌接到的来电和表单线索按设定比例分给智能体，其余交给品牌现有的跟进流程，再比较哪条路径带来更多转化和收入。Invoca表示：“AI智能体A/B测试现已面向U.S.客户开放。”价格未披露。"
+                "x": "Botify今天推出Agent Journeys，这款工具旨在向零售商展示AI购物代理在其网站上的经历，从查找商品到尝试结账。零售商可以回放受支持代理运行的会话，查看这些代理在哪里被拦截，再借助Botify的自动化功能处理问题。首批列入名单的两个代理是Meta的Muse和Grok Bot。"
               },
               {
                 "t": "p",
-                "x": "公告列出了这些表单线索的四个第三方来源：Google、Meta、Yelp和Angi。品牌可以“比较AI Messaging Agent即时回复与销售代表往往24小时后才打来的回电的效果”，还可以把非工作时间的来电转给AI Voice Agent。"
+                "x": "目前尚未全面开放。Botify已开放候补名单，先从“部分零售客户”开始；价格和更大范围上线的日期均未公布。据Botify称，AI助手对典型在线零售商的访问量同比增长275%。"
               },
               {
                 "t": "p",
-                "x": "公告称：“每条路径都有标签，因此转化和收入会在团队已在使用的仪表板和报告中并排显示。”产品EVP Nathan Ziv表示：“营销人员从邮件标题到落地页，什么都做A/B测试，就为了寻找转化率1%的提升。”"
+                "x": "该产品分五个阶段运行：识别AI购物代理，“随着代理表明身份而不断增加”；报告哪些代理到访以及每次访问是否成功；“从第一次搜索到最后一次点击”回放每个会话；提供AI-generated摘要，说明代理的目标和卡住的位置；以及通过Botify的自动化进行修复。"
               },
               {
                 "t": "p",
-                "x": "Invoca引用自家调查称，56%的U.S.消费者希望提交表单后一小时内得到回复，但只有36%得到了回复。公告没有说明判定胜出方所需的置信水平或最小样本量，也没有公布客户成效。"
+                "x": "近期数据显示，代理访问频繁但很少购买：Microsoft Clarity发现，在979家商店的AI代理会话中，约每500次中有1次检测到购买。公告并未说明Agent Journeys如何区分故障与零售商有意实施的拦截。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Invoca enfrenta agentes de IA a\nvendedores en el seguimiento",
-          "body": "En EE. UU., Invoca reparte leads de Google, Meta, Yelp y Angi entre vendedores y agentes de IA para medir la conversión.",
-          "mini_headline": "Invoca prueba agentes de IA con leads",
+          "headline": "Botify reproduce cómo compran\nlos agentes de AI en tiendas",
+          "body": "Agent Journeys, de Botify, reproduce las rutas de los agentes de compra con AI para ver dónde se frenan las ventas.",
+          "mini_headline": "Botify reproduce compras con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
               },
               {
                 "t": "p",
-                "x": "Invoca lanzó hoy pruebas A/B para sus agentes de voz y mensajería con IA, una función que envía una proporción fija de las llamadas entrantes y los leads de formularios de una marca a los agentes y el resto al seguimiento habitual de la marca, y luego compara qué vía genera más conversiones e ingresos. \"Las pruebas A/B para agentes de IA ya están disponibles para clientes de Estados Unidos (U.S.)\", según Invoca. No se reveló el precio."
+                "x": "Botify presentó hoy Agent Journeys, una herramienta diseñada para mostrar a los minoristas lo que experimentan los agentes de compra con AI en sus sitios web, desde encontrar un producto hasta intentar pagar. Los minoristas podrán reproducir las sesiones de los agentes compatibles, ver dónde fueron bloqueados y luego usar la automatización de Botify para resolver el problema. Los dos primeros agentes de la lista son Muse, de Meta, y Grok Bot."
               },
               {
                 "t": "p",
-                "x": "El comunicado nombra cuatro fuentes externas de esos leads de formularios: Google, Meta, Yelp y Angi. Las marcas pueden \"comparar los resultados de la respuesta inmediata de un AI Messaging Agent con la devolución de llamada de un vendedor, que a menudo llega 24 horas después\", y enviar las llamadas fuera de horario a un AI Voice Agent."
+                "x": "Todavía no hay disponibilidad general. Botify abrió una lista de espera que empieza con \"clientes minoristas seleccionados\"; no hay precio ni fecha para una disponibilidad más amplia. Según Botify, las visitas de asistentes de AI al minorista en línea típico crecieron un 275% interanual."
               },
               {
                 "t": "p",
-                "x": "\"Cada vía está etiquetada, de modo que las conversiones y los ingresos aparecen lado a lado en los paneles e informes que los equipos ya usan\", dice el comunicado. Nathan Ziv, EVP de producto: \"Los profesionales de marketing hacen pruebas A/B de todo, desde las líneas de asunto hasta las páginas de destino, buscando un 1% de mejora en las tasas de conversión\"."
+                "x": "El producto funciona en cinco etapas: identificación de los agentes de compra con AI, \"añadiendo más a medida que los agentes se identifiquen\"; informes sobre qué agentes llegan y si cada visita tuvo éxito; reproducción de cada sesión \"desde la primera búsqueda hasta el último clic\"; un resumen AI-generated del objetivo del agente y del punto donde se atascó; y corrección mediante la automatización de Botify."
               },
               {
                 "t": "p",
-                "x": "Invoca cita su propia encuesta: el 56% de los consumidores de Estados Unidos (U.S.) espera una respuesta dentro de la hora siguiente al envío de un formulario, pero solo el 36% la recibe. El comunicado no indica ningún nivel de confianza ni muestra mínima para declarar un ganador y no informa resultados de clientes."
+                "x": "Datos recientes muestran que los agentes visitan a menudo pero rara vez compran: Microsoft Clarity halló que alrededor de 1 de cada 500 sesiones de agentes de AI en 979 tiendas incluyó una compra detectada. El anuncio no explica cómo distingue Agent Journeys un fallo de un bloqueo que el minorista decidió aplicar."
               }
             ]
           }
@@ -1027,121 +1087,121 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Invoca, 리드 대응에\nAI와 상담원 맞대결",
-          "body": "Invoca가 미국 브랜드의 폼 리드를 상담원과 AI에 나눠 전환율을 비교한다.",
-          "mini_headline": "Invoca, 리드 응대에 AI 에이전트 시험",
+          "headline": "Botify, AI 쇼핑\n에이전트 경로 재생",
+          "body": "Botify Agent Journeys는 AI 에이전트가 막히는 지점을 재생한다.",
+          "mini_headline": "Botify AI 쇼핑 재생",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
               },
               {
                 "t": "p",
-                "x": "Invoca가 오늘 AI 음성·메시징 에이전트용 A/B 테스트를 출시했다. 브랜드로 들어오는 전화와 폼 리드 가운데 정해진 비율을 에이전트에 보내고 나머지는 브랜드의 기존 후속 응대로 보낸 뒤, 어느 쪽이 더 많은 전환과 매출을 내는지 비교하는 기능이다. Invoca에 따르면 \"AI 에이전트용 A/B 테스트는 지금 미국(U.S.) 고객에게 제공된다.\" 가격은 공개되지 않았다."
+                "x": "Botify는 오늘 Agent Journeys를 공개했다. 상품을 찾는 단계부터 결제를 시도하는 단계까지 AI 쇼핑 에이전트가 웹사이트에서 겪는 일을 리테일러에게 보여주는 도구다. 리테일러는 지원 에이전트가 수행한 세션을 재생하고, 에이전트가 어디서 차단됐는지 확인한 뒤 Botify의 자동화로 문제를 처리할 수 있다. 목록에 오른 첫 두 에이전트는 Meta의 Muse와 Grok Bot이다."
               },
               {
                 "t": "p",
-                "x": "보도자료는 이 폼 리드의 외부 출처 네 곳으로 Google, Meta, Yelp, Angi를 꼽았다. 브랜드는 \"AI Messaging Agent의 즉각 응답과, 흔히 24시간 뒤에야 오는 영업 담당자의 회신 전화의 성과를 비교\"할 수 있고, 업무 시간 외 전화는 AI Voice Agent로 보낼 수 있다."
+                "x": "아직 정식 출시된 것은 없다. Botify는 \"일부 리테일 고객\"부터 대기자 명단을 열었고, 가격이나 확대 출시 일정은 나오지 않았다. Botify에 따르면 일반적인 온라인 리테일러를 찾는 AI 어시스턴트 방문은 전년 대비 275% 늘었다."
               },
               {
                 "t": "p",
-                "x": "보도자료는 \"경로마다 태그가 붙어, 팀이 이미 쓰는 대시보드와 보고서에 전환과 매출이 나란히 표시된다\"고 설명한다. Nathan Ziv 제품 담당 EVP는 \"마케터는 제목 줄부터 랜딩 페이지까지 모든 것을 A/B 테스트하며 전환율 1% 상승을 찾는다\"고 말했다."
+                "x": "제품은 다섯 단계로 작동한다. AI 쇼핑 에이전트 식별(\"에이전트가 스스로를 밝히는 대로 추가\"), 어떤 에이전트가 방문했고 각 방문이 성공했는지에 대한 보고, 각 세션을 \"첫 검색부터 마지막 클릭까지\" 재생하는 기능, 에이전트의 목표와 막힌 지점을 정리한 AI-generated 요약, 그리고 Botify 자동화를 통한 문제 해결이다."
               },
               {
                 "t": "p",
-                "x": "Invoca는 자체 설문을 인용해 미국(U.S.) 소비자의 56%가 폼 제출 후 한 시간 안에 응답을 기대하지만 실제로 받는 비율은 36%에 그친다고 밝혔다. 보도자료는 승자를 판정하는 신뢰 수준이나 최소 표본을 밝히지 않았고, 고객 성과도 보고하지 않았다."
+                "x": "최근 데이터를 보면 에이전트는 자주 방문하지만 구매는 드물다. Microsoft Clarity는 979개 쇼핑몰의 AI 에이전트 세션 약 500건 중 1건에서 구매가 감지됐다고 밝혔다. 발표문은 Agent Journeys가 오류와 리테일러가 일부러 적용한 차단을 어떻게 구분하는지 설명하지 않는다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Invoca、リード対応で\nAIと営業担当が対決",
-          "body": "Invocaは米国ブランドのフォームリードを営業担当とAIに振り分け、成約率を比べる。",
-          "mini_headline": "Invoca、リード対応でAIエージェントを検証",
+          "headline": "AIエージェントの購買\nBotifyが経路を再生",
+          "body": "BotifyのAgent JourneysはAIエージェントが詰まる箇所を再生で示す。",
+          "mini_headline": "BotifyがAI買い物を再生",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
               },
               {
                 "t": "p",
-                "x": "Invocaは本日、AI音声・メッセージングエージェント向けのA/Bテストをリリースした。ブランドへの着信電話とフォームリードの一定割合をエージェントに送り、残りをブランドの既存のフォローアップに回したうえで、どちらの経路がより多くのコンバージョンと売上を生むかを比較する機能だ。Invocaによると「AIエージェント向けA/Bテストは現在U.S.の顧客向けに提供中」だという。価格は公表されていない。"
+                "x": "Botifyは本日、Agent Journeysを発表した。商品の検索から決済の試行まで、AIショッピングエージェントがウェブサイト上で何を経験しているかを小売事業者に示すツールだ。小売事業者は対応エージェントが実行したセッションを再生し、エージェントがどこでブロックされたかを確認したうえで、Botifyの自動化機能を使って問題に対処できる。対象リストの最初の二つのエージェントは、MetaのMuseとGrok Botである。"
               },
               {
                 "t": "p",
-                "x": "リリースは、こうしたフォームリードの外部ソースとしてGoogle、Meta、Yelp、Angiの四つを挙げる。ブランドは「AI Messaging Agentの即時応答と、多くの場合24時間後になる営業担当者の折り返し電話の成果を比較」でき、営業時間外の電話をAI Voice Agentに回すこともできる。"
+                "x": "一般提供はまだ始まっていない。Botifyは「一部の小売顧客」を皮切りにウェイティングリストを開設したが、価格も広範な提供時期も示されていない。Botifyによると、一般的なオンライン小売事業者へのAIアシスタントからの訪問は前年比275%増加した。"
               },
               {
                 "t": "p",
-                "x": "リリースは「各経路にはタグが付くため、コンバージョンと売上はチームが既に使っているダッシュボードやレポートに並んで表示される」と説明する。プロダクト担当EVPのNathan Zivは「マーケターは件名からランディングページまであらゆるものをA/Bテストし、コンバージョン率の1%の向上を探している」と述べた。"
+                "x": "製品は五つの段階で動く。AIショッピングエージェントの識別（「エージェントが自らを名乗るにつれて追加していく」）、どのエージェントが訪れ、各訪問が成功したかの報告、各セッションの「最初の検索から最後のクリックまで」の再生、エージェントの目的と行き詰まった箇所をまとめたAI-generatedの要約、そしてBotifyの自動化による改善である。"
               },
               {
                 "t": "p",
-                "x": "Invocaは自社調査を引用し、U.S.の消費者の56%がフォーム送信から1時間以内の返答を期待するが、実際に受け取るのは36%にとどまるとする。リリースは勝者を判定するための信頼水準や最小サンプル数を示しておらず、顧客での成果も報告していない。"
+                "x": "最近のデータでは、エージェントは頻繁に訪れるもののほとんど購入しない。Microsoft Clarityによると、979店舗のAIエージェントセッションのうち、購入が検出されたのは約500件に1件だった。発表は、Agent Journeysが不具合と小売事業者が意図的に設けたブロックをどう見分けるのかには触れていない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Invoca让AI智能体\n与销售比拼跟进线索",
-          "body": "Invoca让美国品牌把四个来源的表单线索分给销售与AI智能体，以测试转化。",
-          "mini_headline": "Invoca用AI智能体测试线索跟进",
+          "headline": "Botify回放AI代理\n在零售网站的购物路径",
+          "body": "Botify的Agent Journeys回放AI购物代理的浏览路径，找出销售受阻处。",
+          "mini_headline": "Botify回放AI购物代理",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
               },
               {
                 "t": "p",
-                "x": "Invoca今天为其AI语音和消息智能体推出A/B测试功能：把品牌接到的来电和表单线索按设定比例分给智能体，其余交给品牌现有的跟进流程，再比较哪条路径带来更多转化和收入。Invoca表示：“AI智能体A/B测试现已面向U.S.客户开放。”价格未披露。"
+                "x": "Botify今天推出Agent Journeys，这款工具旨在向零售商展示AI购物代理在其网站上的经历，从查找商品到尝试结账。零售商可以回放受支持代理运行的会话，查看这些代理在哪里被拦截，再借助Botify的自动化功能处理问题。首批列入名单的两个代理是Meta的Muse和Grok Bot。"
               },
               {
                 "t": "p",
-                "x": "公告列出了这些表单线索的四个第三方来源：Google、Meta、Yelp和Angi。品牌可以“比较AI Messaging Agent即时回复与销售代表往往24小时后才打来的回电的效果”，还可以把非工作时间的来电转给AI Voice Agent。"
+                "x": "目前尚未全面开放。Botify已开放候补名单，先从“部分零售客户”开始；价格和更大范围上线的日期均未公布。据Botify称，AI助手对典型在线零售商的访问量同比增长275%。"
               },
               {
                 "t": "p",
-                "x": "公告称：“每条路径都有标签，因此转化和收入会在团队已在使用的仪表板和报告中并排显示。”产品EVP Nathan Ziv表示：“营销人员从邮件标题到落地页，什么都做A/B测试，就为了寻找转化率1%的提升。”"
+                "x": "该产品分五个阶段运行：识别AI购物代理，“随着代理表明身份而不断增加”；报告哪些代理到访以及每次访问是否成功；“从第一次搜索到最后一次点击”回放每个会话；提供AI-generated摘要，说明代理的目标和卡住的位置；以及通过Botify的自动化进行修复。"
               },
               {
                 "t": "p",
-                "x": "Invoca引用自家调查称，56%的U.S.消费者希望提交表单后一小时内得到回复，但只有36%得到了回复。公告没有说明判定胜出方所需的置信水平或最小样本量，也没有公布客户成效。"
+                "x": "近期数据显示，代理访问频繁但很少购买：Microsoft Clarity发现，在979家商店的AI代理会话中，约每500次中有1次检测到购买。公告并未说明Agent Journeys如何区分故障与零售商有意实施的拦截。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Invoca enfrenta agentes de IA a\nvendedores en el seguimiento",
-          "body": "En EE. UU., Invoca reparte leads de Google, Meta, Yelp y Angi entre vendedores y agentes de IA para medir la conversión.",
-          "mini_headline": "Invoca prueba agentes de IA con leads",
+          "headline": "Botify reproduce cómo compran\nlos agentes de AI en tiendas",
+          "body": "Agent Journeys, de Botify, reproduce las rutas de los agentes de compra con AI para ver dónde se frenan las ventas.",
+          "mini_headline": "Botify reproduce compras con AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+                "src": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
               },
               {
                 "t": "p",
-                "x": "Invoca lanzó hoy pruebas A/B para sus agentes de voz y mensajería con IA, una función que envía una proporción fija de las llamadas entrantes y los leads de formularios de una marca a los agentes y el resto al seguimiento habitual de la marca, y luego compara qué vía genera más conversiones e ingresos. \"Las pruebas A/B para agentes de IA ya están disponibles para clientes de Estados Unidos (U.S.)\", según Invoca. No se reveló el precio."
+                "x": "Botify presentó hoy Agent Journeys, una herramienta diseñada para mostrar a los minoristas lo que experimentan los agentes de compra con AI en sus sitios web, desde encontrar un producto hasta intentar pagar. Los minoristas podrán reproducir las sesiones de los agentes compatibles, ver dónde fueron bloqueados y luego usar la automatización de Botify para resolver el problema. Los dos primeros agentes de la lista son Muse, de Meta, y Grok Bot."
               },
               {
                 "t": "p",
-                "x": "El comunicado nombra cuatro fuentes externas de esos leads de formularios: Google, Meta, Yelp y Angi. Las marcas pueden \"comparar los resultados de la respuesta inmediata de un AI Messaging Agent con la devolución de llamada de un vendedor, que a menudo llega 24 horas después\", y enviar las llamadas fuera de horario a un AI Voice Agent."
+                "x": "Todavía no hay disponibilidad general. Botify abrió una lista de espera que empieza con \"clientes minoristas seleccionados\"; no hay precio ni fecha para una disponibilidad más amplia. Según Botify, las visitas de asistentes de AI al minorista en línea típico crecieron un 275% interanual."
               },
               {
                 "t": "p",
-                "x": "\"Cada vía está etiquetada, de modo que las conversiones y los ingresos aparecen lado a lado en los paneles e informes que los equipos ya usan\", dice el comunicado. Nathan Ziv, EVP de producto: \"Los profesionales de marketing hacen pruebas A/B de todo, desde las líneas de asunto hasta las páginas de destino, buscando un 1% de mejora en las tasas de conversión\"."
+                "x": "El producto funciona en cinco etapas: identificación de los agentes de compra con AI, \"añadiendo más a medida que los agentes se identifiquen\"; informes sobre qué agentes llegan y si cada visita tuvo éxito; reproducción de cada sesión \"desde la primera búsqueda hasta el último clic\"; un resumen AI-generated del objetivo del agente y del punto donde se atascó; y corrección mediante la automatización de Botify."
               },
               {
                 "t": "p",
-                "x": "Invoca cita su propia encuesta: el 56% de los consumidores de Estados Unidos (U.S.) espera una respuesta dentro de la hora siguiente al envío de un formulario, pero solo el 36% la recibe. El comunicado no indica ningún nivel de confianza ni muestra mínima para declarar un ganador y no informa resultados de clientes."
+                "x": "Datos recientes muestran que los agentes visitan a menudo pero rara vez compran: Microsoft Clarity halló que alrededor de 1 de cada 500 sesiones de agentes de AI en 979 tiendas incluyó una compra detectada. El anuncio no explica cómo distingue Agent Journeys un fallo de un bloqueo que el minorista decidió aplicar."
               }
             ]
           }
@@ -1149,165 +1209,189 @@
       }
     },
     {
-      "id": "ga-ask-advisor-2026-review",
+      "id": "bigged-meta-creative-predict",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Ask Advisor로\n2026년 되돌아보기",
-      "body": "Google Analytics의 Ask Advisor로 2026년 성과를 진단한다.",
-      "mini_headline": "Ask Advisor로 2026년 돌아보기",
+      "headline": "Bigged, 영상 광고\nMeta 성과 미리 예측",
+      "body": "Bigged가 브랜드 맥락과 과거 성과로 Meta 영상 광고 성과를 미리 점친다.",
+      "mini_headline": "Bigged의 Meta 광고 예측",
       "tool": "Marketing",
-      "source": "Google Blog",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "AdExchanger",
+      "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "2027년 계획을 확정하기 전에 2026년에 실제로 무엇이 통했고 왜 통했는지 알아 두는 편이 좋다. Google Analytics의 Ask Advisor는 Gemini 기능으로 만든 대화형 에이전트다. 분명한 교훈과 인사이트를 찾게 돕는 연말 회고 파트너 역할을 한다."
+            "t": "img",
+            "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
           },
           {
             "t": "p",
-            "x": "예를 들어 \"2026년 월별 매출과 전환율이 가장 높은 연령대를 보여 줘\"라고 말해 보자. 그다음 이유를 묻는다. \"Cyber Week 동안 풀 퍼널 전환율이 왜 떨어졌고, 쇼핑객은 어디서 이탈했나?\" Ask Advisor는 변화를 보고하는 데서 그치지 않고 원인까지 진단한다. 후속 질문을 이어 가면 알아낼 수 있는 것도 점점 늘어난다."
+            "x": "AI 스타트업 Bigged는 2025년 여름 크리에이티브 에이전시로 출발했다. 지금은 브랜드 맥락과 과거 성과 데이터로 모델을 학습시켜 영상 광고가 Meta에 걸리기 전에 성과를 예측한다. 수요일에는 super{set}이 주도한 $1 million 규모 프리시드 투자를 발표했다."
           },
           {
             "t": "p",
-            "x": "내년을 내다본다면 \"잠재고객은 어떻게 만드나?\" 또는 \"데이터 스트림이 몇 개 있나?\"라고 묻기만 하면 된다."
+            "x": "브랜드가 크리에이티브 자산과 과거 광고를 Bigged 자체 모델 Preflight-1에 올리면 모델이 구성 요소를 과거 성과와 대조해 어떤 변형이 가장 잘 먹힐지 가려낸다. 이 모델은 $230 million 이상의 Meta 광고비로 학습했다. Bigged는 성과 좋은 광고의 요소를 이어 붙이고 브랜드 가이드라인에서 새 콘텐츠를 뽑아 후보 광고 수천 개를 만든다. 광고주에게는 그중 성과가 가장 좋은 수십 개가 돌아간다."
           },
           {
             "t": "p",
-            "x": "Ask Advisor는 Google Analytics의 영어 속성에서 베타로 쓸 수 있다. 프롬프트 팁은 고객센터(Help Center)에 더 있다."
+            "x": "Bigged는 Preflight-1이 브랜드 기준치보다 최소 1.6x 높은 성과를 예측한 브랜드하고만 일한다. 앞으로 모델은 Shopify 데이터까지 써서 고객 생애 가치 같은 지표에 미칠 영향도 예측할 계획이다."
+          },
+          {
+            "t": "p",
+            "x": "CEO이자 공동 창업자 Zara Paul은 플랫폼이 타기팅과 입찰을 “해결”하면서 Meta 캠페인 설정에서 브랜드가 쥘 “유일한 레버”는 결국 크리에이티브가 될 것이라고 내다봤다. 다만 고객들은 “늘 크리에이티브 개선 기능을 꺼 달라고 한다”며 Paul은 이를 “AI가 자율적으로 움직이는 데 대한 우려”로 풀이했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google Analytics reviews\n2026 with Ask Advisor",
-          "body": "Google Analytics' Gemini-powered Ask Advisor lets marketers review 2026 results and diagnose what changed ahead of 2027.",
-          "mini_headline": "Ask Advisor looks back on 2026",
+          "headline": "Bigged predicts how video ads\nwill perform on Meta",
+          "body": "Bigged trains models on brand context and past results to predict how a video ad will perform on Meta before it runs.",
+          "mini_headline": "Bigged scores Meta ads",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights."
+                "t": "img",
+                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
               },
               {
                 "t": "p",
-                "x": "For example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more."
+                "x": "Bigged, an AI startup that initially began as a creative agency in the summer of 2025, now trains its models on brand context and historical performance to predict how a video ad will perform on Meta before it runs. On Wednesday, the company announced $1 million in pre-seed funding, led by super{set}."
               },
               {
                 "t": "p",
-                "x": "If you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\"."
+                "x": "A brand uploads its creative assets and past ads to Bigged's proprietary model, Preflight-1, which is trained on over $230 million of Meta ad spend and maps their components against historical performance to predict which variations will perform best. By splicing elements of high-performing ads and generating new content from brand guidelines, Bigged generates thousands of potential ads; the few dozen that perform best go back to the advertiser."
               },
               {
                 "t": "p",
-                "x": "Ask Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center."
+                "x": "Bigged only works with brands where Preflight-1 predicts at least 1.6x performance compared to the brand's baseline. Future models will also use Shopify data to predict effects on metrics like lifetime value."
+              },
+              {
+                "t": "p",
+                "x": "Eventually, creative will be “the only lever” brands have over their Meta campaign setup, CEO and co-founder Zara Paul predicts, as targeting and bidding are “solved” by the platforms. Yet clients are “always telling us to turn off the creative enhancements,” Paul said — “a concern about AI behaving autonomously.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Ask Advisor로\n2026년 되돌아보기",
-          "body": "Google Analytics의 Ask Advisor로 2026년 성과를 진단한다.",
-          "mini_headline": "Ask Advisor로 2026년 돌아보기",
+          "headline": "Bigged, 영상 광고\nMeta 성과 미리 예측",
+          "body": "Bigged가 브랜드 맥락과 과거 성과로 Meta 영상 광고 성과를 미리 점친다.",
+          "mini_headline": "Bigged의 Meta 광고 예측",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2027년 계획을 확정하기 전에 2026년에 실제로 무엇이 통했고 왜 통했는지 알아 두는 편이 좋다. Google Analytics의 Ask Advisor는 Gemini 기능으로 만든 대화형 에이전트다. 분명한 교훈과 인사이트를 찾게 돕는 연말 회고 파트너 역할을 한다."
+                "t": "img",
+                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
               },
               {
                 "t": "p",
-                "x": "예를 들어 \"2026년 월별 매출과 전환율이 가장 높은 연령대를 보여 줘\"라고 말해 보자. 그다음 이유를 묻는다. \"Cyber Week 동안 풀 퍼널 전환율이 왜 떨어졌고, 쇼핑객은 어디서 이탈했나?\" Ask Advisor는 변화를 보고하는 데서 그치지 않고 원인까지 진단한다. 후속 질문을 이어 가면 알아낼 수 있는 것도 점점 늘어난다."
+                "x": "AI 스타트업 Bigged는 2025년 여름 크리에이티브 에이전시로 출발했다. 지금은 브랜드 맥락과 과거 성과 데이터로 모델을 학습시켜 영상 광고가 Meta에 걸리기 전에 성과를 예측한다. 수요일에는 super{set}이 주도한 $1 million 규모 프리시드 투자를 발표했다."
               },
               {
                 "t": "p",
-                "x": "내년을 내다본다면 \"잠재고객은 어떻게 만드나?\" 또는 \"데이터 스트림이 몇 개 있나?\"라고 묻기만 하면 된다."
+                "x": "브랜드가 크리에이티브 자산과 과거 광고를 Bigged 자체 모델 Preflight-1에 올리면 모델이 구성 요소를 과거 성과와 대조해 어떤 변형이 가장 잘 먹힐지 가려낸다. 이 모델은 $230 million 이상의 Meta 광고비로 학습했다. Bigged는 성과 좋은 광고의 요소를 이어 붙이고 브랜드 가이드라인에서 새 콘텐츠를 뽑아 후보 광고 수천 개를 만든다. 광고주에게는 그중 성과가 가장 좋은 수십 개가 돌아간다."
               },
               {
                 "t": "p",
-                "x": "Ask Advisor는 Google Analytics의 영어 속성에서 베타로 쓸 수 있다. 프롬프트 팁은 고객센터(Help Center)에 더 있다."
+                "x": "Bigged는 Preflight-1이 브랜드 기준치보다 최소 1.6x 높은 성과를 예측한 브랜드하고만 일한다. 앞으로 모델은 Shopify 데이터까지 써서 고객 생애 가치 같은 지표에 미칠 영향도 예측할 계획이다."
+              },
+              {
+                "t": "p",
+                "x": "CEO이자 공동 창업자 Zara Paul은 플랫폼이 타기팅과 입찰을 “해결”하면서 Meta 캠페인 설정에서 브랜드가 쥘 “유일한 레버”는 결국 크리에이티브가 될 것이라고 내다봤다. 다만 고객들은 “늘 크리에이티브 개선 기능을 꺼 달라고 한다”며 Paul은 이를 “AI가 자율적으로 움직이는 데 대한 우려”로 풀이했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Ask Advisorで\n2026年を振り返る",
-          "body": "Google AnalyticsのAsk Advisorで2026年の成果を診断する。",
-          "mini_headline": "Ask Advisorで2026年を振り返る",
+          "headline": "Bigged、動画広告の\nMeta成果を事前予測",
+          "body": "Biggedはブランド文脈と過去実績から、Meta動画広告の成果を配信前に予測する。",
+          "mini_headline": "BiggedがMeta広告を予測",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2027年の計画を固める前に、2026年に何が実際に効果を上げ、それはなぜかを知っておきたい。Google AnalyticsのAsk Advisorは、Geminiの機能で構築されたエージェント型の対話体験であり、明確な学びとインサイトを見つける手助けをする年末の振り返りパートナーだ。"
+                "t": "img",
+                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
               },
               {
                 "t": "p",
-                "x": "例えば「2026年の月別売上と、最もコンバージョンしやすい年齢層を見せて」と頼める。続けて理由を尋ねる。「Cyber Week中にフルファネルのコンバージョン率が下がったのはなぜか、買い物客はどこで離脱したのか」。Ask Advisorは変化を報告するだけでなく原因を診断し、追加の質問を重ねてさらに深く知ることができる。"
+                "x": "2025年夏にクリエイティブエージェンシーとして始まったAIスタートアップのBiggedは現在、ブランドの文脈と過去の成果でモデルを学習させ、動画広告がMetaで配信される前にどのような成果を出すかを予測している。同社は水曜日、super{set}が主導した$1 million のプレシード資金調達を発表した。"
               },
               {
                 "t": "p",
-                "x": "来年を見据えるなら、「オーディエンスはどう作ればいいか」「データストリームはいくつあるか」と尋ねればよい。"
+                "x": "ブランドがクリエイティブ素材と過去の広告をBigged独自のモデル「Preflight-1」にアップロードすると、$230 million 超のMeta広告費で学習したこのモデルが各要素を過去の成果と照らし合わせ、どのバリエーションが最も成果を上げるかを予測する。成果の高い広告の要素をつなぎ合わせ、ブランドガイドラインから新しいコンテンツを生成することで、Biggedは数千もの広告案を生み出し、そのうち最も成果の良い数十本が広告主に戻される。"
               },
               {
                 "t": "p",
-                "x": "Ask Advisorは、英語のプロパティ向けにGoogle Analyticsでベータ版として提供されている。プロンプトのヒントはヘルプセンター（Help Center）でさらに確認できる。"
+                "x": "Biggedが取引するのは、Preflight-1がブランドの基準値に対して少なくとも1.6x の成果を予測するブランドに限られる。今後のモデルではShopifyのデータも使い、顧客生涯価値などの指標への影響を予測する。"
+              },
+              {
+                "t": "p",
+                "x": "CEO兼共同創業者のZara Paulは、ターゲティングと入札がプラットフォームによって「解決」されるにつれ、最終的にはクリエイティブがブランドにとってMetaキャンペーン設定における「唯一のレバー」になると予測する。一方で、顧客は「いつもクリエイティブの強化機能をオフにするよう求めてくる」とPaulは述べ、それは「AIが自律的に動くことへの懸念」だという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "用Ask Advisor\n回顾2026年",
-          "body": "Google Analytics的Ask Advisor帮营销人员复盘2026年成果。",
-          "mini_headline": "Ask Advisor回顾2026年",
+          "headline": "Bigged预测视频广告\n在Meta上的表现",
+          "body": "Bigged用品牌背景和过往成效训练模型，在投放前预测Meta视频广告表现。",
+          "mini_headline": "Bigged预测Meta广告",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "在敲定2027年计划之前，先弄清2026年真正奏效的是什么，以及原因何在。Google Analytics中的Ask Advisor是基于Gemini能力打造的智能体式对话体验，是帮助你发掘清晰经验与洞察的年终复盘伙伴。"
+                "t": "img",
+                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
               },
               {
                 "t": "p",
-                "x": "例如，你可以说：“给我看2026年每月的收入，以及哪些年龄段转化最好。”接着追问原因：“为什么我们的全漏斗转化率在Cyber Week期间下降了，购物者在哪里流失了？”Ask Advisor会诊断变化，而不只是报告变化，你还可以不断追问，了解更多。"
+                "x": "Bigged是一家AI初创公司，最初于2025年夏天以创意代理商起步，如今用品牌背景和历史表现数据训练模型，在视频广告于Meta投放前预测其表现。该公司周三宣布完成由super{set}领投的$1 million 种子前轮融资。"
               },
               {
                 "t": "p",
-                "x": "如果你在展望明年，直接问就行：“如何创建受众？”或者“我有多少个数据流？”"
+                "x": "品牌将创意素材和过往广告上传至Bigged的自有模型Preflight-1。该模型基于超过$230 million 的Meta广告支出训练，会将这些素材的组成部分与历史表现对照，预测哪些变体表现最好。通过拼接高效广告的元素并依据品牌规范生成新内容，Bigged会生成数千条备选广告，其中表现最好的几十条交还给广告主。"
               },
               {
                 "t": "p",
-                "x": "Ask Advisor目前以测试版形式在Google Analytics中面向英语媒体资源提供。更多提示技巧请见帮助中心（Help Center）。"
+                "x": "Bigged只与Preflight-1预测其表现至少达到品牌基准1.6x 的品牌合作。未来的模型还将使用Shopify数据，预测对客户终身价值等指标的影响。"
+              },
+              {
+                "t": "p",
+                "x": "CEO兼联合创始人Zara Paul预测，随着定向和出价被平台“解决”，创意最终将成为品牌在Meta广告活动设置中“唯一的杠杆”。但Paul表示，客户“总是让我们关掉创意增强功能”——“这是对AI自主行事的担忧。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google Analytics repasa\n2026 con Ask Advisor",
-          "body": "Ask Advisor, basado en Gemini, ayuda a revisar los resultados de 2026 y diagnosticar cambios antes de 2027.",
-          "mini_headline": "Ask Advisor repasa 2026",
+          "headline": "Bigged predice el rendimiento\nde anuncios de video en Meta",
+          "body": "Bigged usa el contexto de marca y resultados pasados para predecir cómo rendirá un video publicitario en Meta.",
+          "mini_headline": "Bigged puntúa anuncios de Meta",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Antes de cerrar su plan para 2027, conozca qué funcionó de verdad en 2026 y por qué. Ask Advisor en Google Analytics es una experiencia conversacional y agéntica creada con capacidades de Gemini: un compañero para la revisión de fin de año que ayuda a descubrir aprendizajes e ideas claras."
+                "t": "img",
+                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
               },
               {
                 "t": "p",
-                "x": "Por ejemplo, puede decir: \"Muéstrame los ingresos de 2026 por mes y qué grupos de edad convierten mejor\". Luego pregunte por qué: \"¿Por qué cayó nuestra tasa de conversión de embudo completo durante la Cyber Week y dónde abandonaron los compradores?\". Ask Advisor diagnostica el cambio en lugar de limitarse a informarlo, y puede seguir haciendo preguntas para saber cada vez más."
+                "x": "Bigged, una startup de AI que empezó como agencia creativa en el verano de 2025, entrena ahora sus modelos con el contexto de marca y el rendimiento histórico para predecir cómo funcionará un anuncio de video en Meta antes de publicarse. El miércoles, la empresa anunció una ronda pre-seed de $1 million liderada por super{set}."
               },
               {
                 "t": "p",
-                "x": "Si mira hacia el próximo año, solo tiene que preguntar: \"¿Cómo creo una audiencia?\" o \"¿Cuántos flujos de datos tengo?\"."
+                "x": "Una marca sube sus recursos creativos y anuncios anteriores a Preflight-1, el modelo propio de Bigged, entrenado con más de $230 million de inversión publicitaria en Meta, que contrasta sus componentes con el rendimiento histórico para predecir qué variaciones funcionarán mejor. Combinando elementos de anuncios de alto rendimiento y generando contenido nuevo a partir de las pautas de marca, Bigged genera miles de anuncios posibles; las pocas decenas que mejor rinden vuelven al anunciante."
               },
               {
                 "t": "p",
-                "x": "Ask Advisor está disponible en beta en Google Analytics para propiedades en inglés. Encontrará más consejos para redactar instrucciones en el Help Center."
+                "x": "Bigged solo trabaja con marcas para las que Preflight-1 predice al menos 1.6x de rendimiento frente a la referencia de la marca. Los futuros modelos usarán también datos de Shopify para predecir efectos en métricas como el valor de vida del cliente."
+              },
+              {
+                "t": "p",
+                "x": "Con el tiempo, lo creativo será “la única palanca” que tengan las marcas en la configuración de sus campañas de Meta, predice Zara Paul, CEO y parte del equipo fundador, ya que la segmentación y las pujas quedarán “resueltas” por las plataformas. Aun así, los clientes “siempre nos piden que desactivemos las mejoras creativas”, dijo Paul: “una preocupación por que la AI actúe de forma autónoma”."
               }
             ]
           }
@@ -1315,105 +1399,443 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Ask Advisor로\n2026년 되돌아보기",
-          "body": "Google Analytics의 Ask Advisor로 2026년 성과를 진단한다.",
-          "mini_headline": "Ask Advisor로 2026년 돌아보기",
+          "headline": "Bigged, 영상 광고\nMeta 성과 미리 예측",
+          "body": "Bigged는 브랜드 맥락과 과거 성과로 Meta 영상 광고 성과를 예측한다.",
+          "mini_headline": "Bigged의 Meta 광고 예측",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2027년 계획을 확정하기 전에, 2026년에 실제로 무엇이 효과가 있었고 왜 그랬는지 알아 둘 필요가 있다. Google Analytics의 Ask Advisor는 Gemini 기능으로 만든 에이전트형 대화 경험으로, 분명한 교훈과 인사이트를 찾도록 돕는 연말 회고 파트너다."
+                "t": "img",
+                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
               },
               {
                 "t": "p",
-                "x": "예를 들어 \"2026년 월별 매출과 전환율이 가장 높은 연령대를 보여 줘\"라고 말할 수 있다. 이어서 이유를 묻는다. \"Cyber Week 동안 풀 퍼널 전환율이 왜 떨어졌고, 쇼핑객은 어디서 이탈했나?\" Ask Advisor는 변화를 보고하는 데 그치지 않고 원인을 진단하며, 후속 질문을 이어 가며 점점 더 많이 알아볼 수 있다."
+                "x": "2025년 여름 크리에이티브 에이전시로 출발한 AI 스타트업 Bigged는 이제 브랜드 맥락과 과거 성과 데이터로 모델을 학습시켜, 영상 광고가 Meta에서 집행되기 전에 어떤 성과를 낼지 예측한다. 회사는 수요일 super{set}이 주도한 $1 million 규모의 프리시드 투자를 발표했다."
               },
               {
                 "t": "p",
-                "x": "내년을 내다본다면 \"잠재고객은 어떻게 만드나?\" 또는 \"데이터 스트림이 몇 개 있나?\"라고 묻기만 하면 된다."
+                "x": "브랜드가 크리에이티브 자산과 과거 광고를 Bigged의 자체 모델 Preflight-1에 올리면, $230 million 이상의 Meta 광고비로 학습한 이 모델이 구성 요소를 과거 성과와 대조해 어떤 변형이 가장 좋은 성과를 낼지 예측한다. Bigged는 성과가 높은 광고의 요소를 이어 붙이고 브랜드 가이드라인에서 새 콘텐츠를 만들어 수천 개의 후보 광고를 생성하며, 이 중 성과가 가장 좋은 수십 개가 광고주에게 돌아간다."
               },
               {
                 "t": "p",
-                "x": "Ask Advisor는 영어 속성을 대상으로 Google Analytics에서 베타로 제공된다. 더 많은 프롬프트 팁은 고객센터(Help Center)에서 볼 수 있다."
+                "x": "Bigged는 Preflight-1이 브랜드 기준치 대비 최소 1.6x 성과를 예측하는 브랜드와만 일한다. 향후 모델은 Shopify 데이터도 활용해 고객 생애 가치 같은 지표에 미칠 영향을 예측할 예정이다."
+              },
+              {
+                "t": "p",
+                "x": "CEO이자 공동 창업자인 Zara Paul은 타기팅과 입찰이 플랫폼에 의해 “해결”되면서 결국 크리에이티브가 브랜드가 Meta 캠페인 설정에서 쥘 수 있는 “유일한 레버”가 될 것이라고 내다봤다. 그러나 고객들은 “늘 크리에이티브 개선 기능을 꺼 달라고 한다”며 Paul은 이를 “AI가 자율적으로 움직이는 데 대한 우려”라고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Ask Advisorで\n2026年を振り返る",
-          "body": "Google AnalyticsのAsk Advisorで2026年の成果を診断する。",
-          "mini_headline": "Ask Advisorで2026年を振り返る",
+          "headline": "Bigged、動画広告の\nMeta成果を事前予測",
+          "body": "Biggedはブランド文脈と過去実績から、Meta動画広告の成果を配信前に予測する。",
+          "mini_headline": "BiggedがMeta広告を予測",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2027年の計画を固める前に、2026年に何が実際に効果を上げ、それはなぜかを知っておきたい。Google AnalyticsのAsk Advisorは、Geminiの機能で構築されたエージェント型の対話体験であり、明確な学びとインサイトを見つける手助けをする年末の振り返りパートナーだ。"
+                "t": "img",
+                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
               },
               {
                 "t": "p",
-                "x": "例えば「2026年の月別売上と、最もコンバージョンしやすい年齢層を見せて」と頼める。続けて理由を尋ねる。「Cyber Week中にフルファネルのコンバージョン率が下がったのはなぜか、買い物客はどこで離脱したのか」。Ask Advisorは変化を報告するだけでなく原因を診断し、追加の質問を重ねてさらに深く知ることができる。"
+                "x": "2025年夏にクリエイティブエージェンシーとして始まったAIスタートアップのBiggedは現在、ブランドの文脈と過去の成果でモデルを学習させ、動画広告がMetaで配信される前にどのような成果を出すかを予測している。同社は水曜日、super{set}が主導した$1 million のプレシード資金調達を発表した。"
               },
               {
                 "t": "p",
-                "x": "来年を見据えるなら、「オーディエンスはどう作ればいいか」「データストリームはいくつあるか」と尋ねればよい。"
+                "x": "ブランドがクリエイティブ素材と過去の広告をBigged独自のモデル「Preflight-1」にアップロードすると、$230 million 超のMeta広告費で学習したこのモデルが各要素を過去の成果と照らし合わせ、どのバリエーションが最も成果を上げるかを予測する。成果の高い広告の要素をつなぎ合わせ、ブランドガイドラインから新しいコンテンツを生成することで、Biggedは数千もの広告案を生み出し、そのうち最も成果の良い数十本が広告主に戻される。"
               },
               {
                 "t": "p",
-                "x": "Ask Advisorは、英語のプロパティ向けにGoogle Analyticsでベータ版として提供されている。プロンプトのヒントはヘルプセンター（Help Center）でさらに確認できる。"
+                "x": "Biggedが取引するのは、Preflight-1がブランドの基準値に対して少なくとも1.6x の成果を予測するブランドに限られる。今後のモデルではShopifyのデータも使い、顧客生涯価値などの指標への影響を予測する。"
+              },
+              {
+                "t": "p",
+                "x": "CEO兼共同創業者のZara Paulは、ターゲティングと入札がプラットフォームによって「解決」されるにつれ、最終的にはクリエイティブがブランドにとってMetaキャンペーン設定における「唯一のレバー」になると予測する。一方で、顧客は「いつもクリエイティブの強化機能をオフにするよう求めてくる」とPaulは述べ、それは「AIが自律的に動くことへの懸念」だという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "用Ask Advisor\n回顾2026年",
-          "body": "Google Analytics的Ask Advisor帮营销人员复盘2026年成果。",
-          "mini_headline": "Ask Advisor回顾2026年",
+          "headline": "Bigged预测视频广告\n在Meta上的表现",
+          "body": "Bigged用品牌背景和过往成效训练模型，在投放前预测Meta视频广告表现。",
+          "mini_headline": "Bigged预测Meta广告",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "在敲定2027年计划之前，先弄清2026年真正奏效的是什么，以及原因何在。Google Analytics中的Ask Advisor是基于Gemini能力打造的智能体式对话体验，是帮助你发掘清晰经验与洞察的年终复盘伙伴。"
+                "t": "img",
+                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
               },
               {
                 "t": "p",
-                "x": "例如，你可以说：“给我看2026年每月的收入，以及哪些年龄段转化最好。”接着追问原因：“为什么我们的全漏斗转化率在Cyber Week期间下降了，购物者在哪里流失了？”Ask Advisor会诊断变化，而不只是报告变化，你还可以不断追问，了解更多。"
+                "x": "Bigged是一家AI初创公司，最初于2025年夏天以创意代理商起步，如今用品牌背景和历史表现数据训练模型，在视频广告于Meta投放前预测其表现。该公司周三宣布完成由super{set}领投的$1 million 种子前轮融资。"
               },
               {
                 "t": "p",
-                "x": "如果你在展望明年，直接问就行：“如何创建受众？”或者“我有多少个数据流？”"
+                "x": "品牌将创意素材和过往广告上传至Bigged的自有模型Preflight-1。该模型基于超过$230 million 的Meta广告支出训练，会将这些素材的组成部分与历史表现对照，预测哪些变体表现最好。通过拼接高效广告的元素并依据品牌规范生成新内容，Bigged会生成数千条备选广告，其中表现最好的几十条交还给广告主。"
               },
               {
                 "t": "p",
-                "x": "Ask Advisor目前以测试版形式在Google Analytics中面向英语媒体资源提供。更多提示技巧请见帮助中心（Help Center）。"
+                "x": "Bigged只与Preflight-1预测其表现至少达到品牌基准1.6x 的品牌合作。未来的模型还将使用Shopify数据，预测对客户终身价值等指标的影响。"
+              },
+              {
+                "t": "p",
+                "x": "CEO兼联合创始人Zara Paul预测，随着定向和出价被平台“解决”，创意最终将成为品牌在Meta广告活动设置中“唯一的杠杆”。但Paul表示，客户“总是让我们关掉创意增强功能”——“这是对AI自主行事的担忧。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Google Analytics repasa\n2026 con Ask Advisor",
-          "body": "Ask Advisor, basado en Gemini, ayuda a revisar los resultados de 2026 y diagnosticar cambios antes de 2027.",
-          "mini_headline": "Ask Advisor repasa 2026",
+          "headline": "Bigged predice el rendimiento\nde anuncios de video en Meta",
+          "body": "Bigged usa el contexto de marca y resultados pasados para predecir cómo rendirá un video publicitario en Meta.",
+          "mini_headline": "Bigged puntúa anuncios de Meta",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Antes de cerrar su plan para 2027, conozca qué funcionó de verdad en 2026 y por qué. Ask Advisor en Google Analytics es una experiencia conversacional y agéntica creada con capacidades de Gemini: un compañero para la revisión de fin de año que ayuda a descubrir aprendizajes e ideas claras."
+                "t": "img",
+                "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
               },
               {
                 "t": "p",
-                "x": "Por ejemplo, puede decir: \"Muéstrame los ingresos de 2026 por mes y qué grupos de edad convierten mejor\". Luego pregunte por qué: \"¿Por qué cayó nuestra tasa de conversión de embudo completo durante la Cyber Week y dónde abandonaron los compradores?\". Ask Advisor diagnostica el cambio en lugar de limitarse a informarlo, y puede seguir haciendo preguntas para saber cada vez más."
+                "x": "Bigged, una startup de AI que empezó como agencia creativa en el verano de 2025, entrena ahora sus modelos con el contexto de marca y el rendimiento histórico para predecir cómo funcionará un anuncio de video en Meta antes de publicarse. El miércoles, la empresa anunció una ronda pre-seed de $1 million liderada por super{set}."
               },
               {
                 "t": "p",
-                "x": "Si mira hacia el próximo año, solo tiene que preguntar: \"¿Cómo creo una audiencia?\" o \"¿Cuántos flujos de datos tengo?\"."
+                "x": "Una marca sube sus recursos creativos y anuncios anteriores a Preflight-1, el modelo propio de Bigged, entrenado con más de $230 million de inversión publicitaria en Meta, que contrasta sus componentes con el rendimiento histórico para predecir qué variaciones funcionarán mejor. Combinando elementos de anuncios de alto rendimiento y generando contenido nuevo a partir de las pautas de marca, Bigged genera miles de anuncios posibles; las pocas decenas que mejor rinden vuelven al anunciante."
               },
               {
                 "t": "p",
-                "x": "Ask Advisor está disponible en beta en Google Analytics para propiedades en inglés. Encontrará más consejos para redactar instrucciones en el Help Center."
+                "x": "Bigged solo trabaja con marcas para las que Preflight-1 predice al menos 1.6x de rendimiento frente a la referencia de la marca. Los futuros modelos usarán también datos de Shopify para predecir efectos en métricas como el valor de vida del cliente."
+              },
+              {
+                "t": "p",
+                "x": "Con el tiempo, lo creativo será “la única palanca” que tengan las marcas en la configuración de sus campañas de Meta, predice Zara Paul, CEO y parte del equipo fundador, ya que la segmentación y las pujas quedarán “resueltas” por las plataformas. Aun así, los clientes “siempre nos piden que desactivemos las mejoras creativas”, dijo Paul: “una preocupación por que la AI actúe de forma autónoma”."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "google-search-research-ads-pilot",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Google Search\n초기 탐색용 광고 시험",
+      "body": "Google Nick Fox가 AI 검색 초기 탐색 질문용 광고 시범을 밝혔다.",
+      "mini_headline": "Google 탐색 광고 시범",
+      "tool": "Marketing",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+      "accent": "#eb367f",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+          },
+          {
+            "t": "p",
+            "x": "Google이 최근 몇 주 사이 Search에서 초기 탐색 질문을 겨냥한 광고를 시범 운영하기 시작했다. Search와 광고를 총괄하는 Google 임원 Nick Fox가 밝힌 내용이다. 그는 Dec. 7 Fortune Brainstorm AI에서 이 시범이 \"초기 단계\"라며 Google에 \"탐색 단계의 검색 광고 상품이 사실상 없었다\"고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Fox가 설명한 단계는 둘이다. 우선 Google이 AI Overviews와 AI Mode 같은 \"그 전환의 사용자 측면\"을 이끈다. 두 번째는 \"결국 수익화 전환에 더 가까운 것\"이고 \"시간이 좀 걸릴 것\"이라고 했다. Google은 \"AI에 광고를 붙여 놓고 잘되길 바라기\"보다 \"광고 경험을 새로 만들고\" 싶어 한다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+            "cap": "Google이 May 2026에 공개한 AI Mode 속 Conversational Discovery 광고 예시. 출처: Google."
+          },
+          {
+            "t": "p",
+            "x": "이번 시범이 Conversational Discovery 형식을 쓰는지, 광고가 어디에 뜨는지, 어떤 광고주가 참여하는지는 Fox가 밝히지 않았다. 기존 Search, Shopping, Performance Max 캠페인은 이미 기본 설정만으로 AI Overviews와 AI Mode에 노출될 수 있다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Google tests ads for early\nresearch questions in Search",
+          "body": "Google's Nick Fox confirms a pilot of a new ad type built for early-stage research questions in AI search.",
+          "mini_headline": "Google pilots research ads",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Google started piloting ads for early research questions in Search in the past couple of weeks, according to Nick Fox, the Google executive over Search and ads. Speaking at Fortune Brainstorm AI on Dec. 7, he said the pilot is in \"early stages\" and that Google has \"never really had an ad product in search at the discovery level.\""
+              },
+              {
+                "t": "p",
+                "x": "Fox described two phases: first Google drives \"the user side of that transition,\" as with AI Overviews and AI Mode; the second \"ends up being more of the monetization transition\" and \"will take some time.\" Rather than \"slap them on AI and kind of hope for the best,\" Google wants to \"reinvent the advertising experience.\""
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+                "cap": "Google's May 2026 example of a Conversational Discovery ad in AI Mode. Source: Google."
+              },
+              {
+                "t": "p",
+                "x": "Fox didn't say whether the pilot uses the Conversational Discovery format, where its ads appear or which advertisers are in it. Existing Search, Shopping and Performance Max campaigns are already eligible to serve in AI Overviews and AI Mode by default."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Google Search\n초기 탐색용 광고 시험",
+          "body": "Google Nick Fox가 AI 검색 초기 탐색 질문용 광고 시범을 밝혔다.",
+          "mini_headline": "Google 탐색 광고 시범",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Google이 최근 몇 주 사이 Search에서 초기 탐색 질문을 겨냥한 광고를 시범 운영하기 시작했다. Search와 광고를 총괄하는 Google 임원 Nick Fox가 밝힌 내용이다. 그는 Dec. 7 Fortune Brainstorm AI에서 이 시범이 \"초기 단계\"라며 Google에 \"탐색 단계의 검색 광고 상품이 사실상 없었다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Fox가 설명한 단계는 둘이다. 우선 Google이 AI Overviews와 AI Mode 같은 \"그 전환의 사용자 측면\"을 이끈다. 두 번째는 \"결국 수익화 전환에 더 가까운 것\"이고 \"시간이 좀 걸릴 것\"이라고 했다. Google은 \"AI에 광고를 붙여 놓고 잘되길 바라기\"보다 \"광고 경험을 새로 만들고\" 싶어 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+                "cap": "Google이 May 2026에 공개한 AI Mode 속 Conversational Discovery 광고 예시. 출처: Google."
+              },
+              {
+                "t": "p",
+                "x": "이번 시범이 Conversational Discovery 형식을 쓰는지, 광고가 어디에 뜨는지, 어떤 광고주가 참여하는지는 Fox가 밝히지 않았다. 기존 Search, Shopping, Performance Max 캠페인은 이미 기본 설정만으로 AI Overviews와 AI Mode에 노출될 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "GoogleがSearchで\n初期調査向け広告を試験",
+          "body": "GoogleのNick Foxが、AI検索の初期調査向け新広告の試験運用を認めた。",
+          "mini_headline": "Googleが調査向け広告を試験",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+              },
+              {
+                "t": "p",
+                "x": "GoogleでSearchと広告を統括する幹部のNick Foxによると、Googleはここ数週間でSearchにおいて初期の調査段階の質問向け広告の試験運用を始めた。Dec. 7にFortune Brainstorm AIで登壇した同氏は、試験は「初期段階」にあり、Googleには「発見の段階で機能する検索広告商品がこれまで実質的になかった」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "Foxは二つの段階を説明した。まずGoogleは、AI OverviewsやAI Modeのように「その移行のユーザー側」を推進する。二つ目は「むしろ収益化の移行」となり、「しばらく時間がかかる」という。Googleは「AIに広告を貼り付けてうまくいくことを願う」のではなく、「広告体験を再発明したい」としている。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+                "cap": "GoogleがMay 2026に示した、AI ModeにおけるConversational Discovery広告の例。出典：Google。"
+              },
+              {
+                "t": "p",
+                "x": "Foxは、試験がConversational Discovery形式を使っているのか、広告がどこに表示されるのか、どの広告主が参加しているのかは明かさなかった。既存のSearch、Shopping、Performance Maxキャンペーンは、すでにデフォルトでAI OverviewsとAI Modeに配信される対象となっている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google在Search中\n试点早期研究类广告",
+          "body": "Google的Nick Fox证实，正试点一种面向AI搜索早期研究问题的新广告。",
+          "mini_headline": "Google试点研究类广告",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+              },
+              {
+                "t": "p",
+                "x": "据负责Search和广告业务的Google高管Nick Fox介绍，Google在过去几周开始在Search中试点面向早期研究问题的广告。他于Dec. 7在Fortune Brainstorm AI上表示，该试点处于“早期阶段”，而Google“在搜索中从未真正有过发现层面的广告产品”。"
+              },
+              {
+                "t": "p",
+                "x": "Fox描述了两个阶段：首先，Google推动“这一转变的用户侧”，如AI Overviews和AI Mode；第二阶段“最终更多是变现转型”，并且“需要一些时间”。Google不想“把广告贴到AI上然后听天由命”，而是希望“重塑广告体验”。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+                "cap": "Google于May 2026展示的AI Mode中Conversational Discovery广告示例。来源：Google。"
+              },
+              {
+                "t": "p",
+                "x": "Fox没有说明此次试点是否采用Conversational Discovery格式、广告出现在哪里，以及有哪些广告主参与。现有的Search、Shopping和Performance Max广告系列默认已可在AI Overviews和AI Mode中投放。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Google prueba anuncios en Search\npara consultas de investigación",
+          "body": "Nick Fox, de Google, confirma la prueba de un nuevo anuncio para consultas iniciales en la búsqueda con AI.",
+          "mini_headline": "Google prueba anuncios de investigación",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Google empezó a probar en las últimas semanas anuncios para consultas de investigación en fase inicial en Search, según Nick Fox, el directivo de Google a cargo de Search y de los anuncios. En su intervención en Fortune Brainstorm AI el Dec. 7, dijo que la prueba está en \"fases iniciales\" y que Google \"nunca ha tenido realmente un producto publicitario en la búsqueda en el nivel de descubrimiento\"."
+              },
+              {
+                "t": "p",
+                "x": "Fox describió dos fases: primero, Google impulsa \"el lado del usuario de esa transición\", como con AI Overviews y AI Mode; la segunda \"acaba siendo más bien la transición de la monetización\" y \"llevará algo de tiempo\". En lugar de \"pegarlos sobre la AI y esperar lo mejor\", Google quiere \"reinventar la experiencia publicitaria\"."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+                "cap": "Ejemplo de Google de May 2026 de un anuncio Conversational Discovery en AI Mode. Fuente: Google."
+              },
+              {
+                "t": "p",
+                "x": "Fox no dijo si la prueba usa el formato Conversational Discovery, dónde aparecen sus anuncios ni qué anunciantes participan. Las campañas existentes de Search, Shopping y Performance Max ya pueden publicarse por defecto en AI Overviews y AI Mode."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Google Search\n초기 탐색용 광고 시험",
+          "body": "Google Nick Fox가 AI 검색 초기 탐색 질문용 광고 시범을 확인했다.",
+          "mini_headline": "Google 탐색 광고 시범",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Google에서 Search와 광고를 총괄하는 임원 Nick Fox에 따르면, Google은 지난 몇 주 사이 Search에서 초기 탐색 질문을 겨냥한 광고를 시범 운영하기 시작했다. 그는 Dec. 7 Fortune Brainstorm AI에서 이 시범이 \"초기 단계\"이며 Google에는 \"탐색 단계의 검색 광고 상품이 사실상 없었다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Fox는 두 단계를 설명했다. 먼저 Google은 AI Overviews와 AI Mode처럼 \"그 전환의 사용자 측면\"을 이끌고, 두 번째 단계는 \"결국 수익화 전환에 더 가까운 것\"으로 \"시간이 좀 걸릴 것\"이라고 했다. Google은 \"AI에 광고를 붙여 놓고 잘되길 바라기\"보다 \"광고 경험을 새로 만들고\" 싶어 한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+                "cap": "Google이 May 2026에 공개한 AI Mode 속 Conversational Discovery 광고 예시. 출처: Google."
+              },
+              {
+                "t": "p",
+                "x": "Fox는 이번 시범이 Conversational Discovery 형식을 쓰는지, 광고가 어디에 노출되는지, 어떤 광고주가 참여하는지는 밝히지 않았다. 기존 Search, Shopping, Performance Max 캠페인은 이미 기본 설정으로 AI Overviews와 AI Mode에 노출될 수 있다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "GoogleがSearchで\n初期調査向け広告を試験",
+          "body": "GoogleのNick Foxが、AI検索の初期調査向け新広告の試験運用を認めた。",
+          "mini_headline": "Googleが調査向け広告を試験",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+              },
+              {
+                "t": "p",
+                "x": "GoogleでSearchと広告を統括する幹部のNick Foxによると、Googleはここ数週間でSearchにおいて初期の調査段階の質問向け広告の試験運用を始めた。Dec. 7にFortune Brainstorm AIで登壇した同氏は、試験は「初期段階」にあり、Googleには「発見の段階で機能する検索広告商品がこれまで実質的になかった」と語った。"
+              },
+              {
+                "t": "p",
+                "x": "Foxは二つの段階を説明した。まずGoogleは、AI OverviewsやAI Modeのように「その移行のユーザー側」を推進する。二つ目は「むしろ収益化の移行」となり、「しばらく時間がかかる」という。Googleは「AIに広告を貼り付けてうまくいくことを願う」のではなく、「広告体験を再発明したい」としている。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+                "cap": "GoogleがMay 2026に示した、AI ModeにおけるConversational Discovery広告の例。出典：Google。"
+              },
+              {
+                "t": "p",
+                "x": "Foxは、試験がConversational Discovery形式を使っているのか、広告がどこに表示されるのか、どの広告主が参加しているのかは明かさなかった。既存のSearch、Shopping、Performance Maxキャンペーンは、すでにデフォルトでAI OverviewsとAI Modeに配信される対象となっている。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google在Search中\n试点早期研究类广告",
+          "body": "Google的Nick Fox证实，正试点一种面向AI搜索早期研究问题的新广告。",
+          "mini_headline": "Google试点研究类广告",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+              },
+              {
+                "t": "p",
+                "x": "据负责Search和广告业务的Google高管Nick Fox介绍，Google在过去几周开始在Search中试点面向早期研究问题的广告。他于Dec. 7在Fortune Brainstorm AI上表示，该试点处于“早期阶段”，而Google“在搜索中从未真正有过发现层面的广告产品”。"
+              },
+              {
+                "t": "p",
+                "x": "Fox描述了两个阶段：首先，Google推动“这一转变的用户侧”，如AI Overviews和AI Mode；第二阶段“最终更多是变现转型”，并且“需要一些时间”。Google不想“把广告贴到AI上然后听天由命”，而是希望“重塑广告体验”。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+                "cap": "Google于May 2026展示的AI Mode中Conversational Discovery广告示例。来源：Google。"
+              },
+              {
+                "t": "p",
+                "x": "Fox没有说明此次试点是否采用Conversational Discovery格式、广告出现在哪里，以及有哪些广告主参与。现有的Search、Shopping和Performance Max广告系列默认已可在AI Overviews和AI Mode中投放。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Google prueba anuncios en Search\npara consultas de investigación",
+          "body": "Nick Fox, de Google, confirma la prueba de un nuevo anuncio para consultas iniciales en la búsqueda con AI.",
+          "mini_headline": "Google prueba anuncios de investigación",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+              },
+              {
+                "t": "p",
+                "x": "Google empezó a probar en las últimas semanas anuncios para consultas de investigación en fase inicial en Search, según Nick Fox, el directivo de Google a cargo de Search y de los anuncios. En su intervención en Fortune Brainstorm AI el Dec. 7, dijo que la prueba está en \"fases iniciales\" y que Google \"nunca ha tenido realmente un producto publicitario en la búsqueda en el nivel de descubrimiento\"."
+              },
+              {
+                "t": "p",
+                "x": "Fox describió dos fases: primero, Google impulsa \"el lado del usuario de esa transición\", como con AI Overviews y AI Mode; la segunda \"acaba siendo más bien la transición de la monetización\" y \"llevará algo de tiempo\". En lugar de \"pegarlos sobre la AI y esperar lo mejor\", Google quiere \"reinventar la experiencia publicitaria\"."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-conversational-discovery-may.jpg",
+                "cap": "Ejemplo de Google de May 2026 de un anuncio Conversational Discovery en AI Mode. Fuente: Google."
+              },
+              {
+                "t": "p",
+                "x": "Fox no dijo si la prueba usa el formato Conversational Discovery, dónde aparecen sus anuncios ni qué anunciantes participan. Las campañas existentes de Search, Shopping y Performance Max ya pueden publicarse por defecto en AI Overviews y AI Mode."
               }
             ]
           }

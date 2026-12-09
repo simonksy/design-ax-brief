@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "section": "marketing",
+  "cards": [
+    {
+      "id": "bigged-meta-creative-predict",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "Bigged predicts how video ads\nwill perform on Meta",
+      "body": "Bigged trains models on brand context and past results to predict how a video ad will perform on Meta before it runs.",
+      "mini_headline": "Bigged scores Meta ads",
+      "tool": "Marketing",
+      "source": "AdExchanger",
+      "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://www.adexchanger.com/wp-content/uploads/2015/05/creativecomesouttoplay.jpg"
+          },
+          {
+            "t": "p",
+            "x": "Bigged, an AI startup that initially began as a creative agency in the summer of 2025, now trains its models on brand context and historical performance to predict how a video ad will perform on Meta before it runs. On Wednesday, the company announced $1 million in pre-seed funding, led by super{set}."
+          },
+          {
+            "t": "p",
+            "x": "A brand uploads its creative assets and past ads to Bigged's proprietary model, Preflight-1, which is trained on over $230 million of Meta ad spend and maps their components against historical performance to predict which variations will perform best. By splicing elements of high-performing ads and generating new content from brand guidelines, Bigged generates thousands of potential ads; the few dozen that perform best go back to the advertiser."
+          },
+          {
+            "t": "p",
+            "x": "Bigged only works with brands where Preflight-1 predicts at least 1.6x performance compared to the brand's baseline. Future models will also use Shopify data to predict effects on metrics like lifetime value."
+          },
+          {
+            "t": "p",
+            "x": "Eventually, creative will be “the only lever” brands have over their Meta campaign setup, CEO and co-founder Zara Paul predicts, as targeting and bidding are “solved” by the platforms. Yet clients are “always telling us to turn off the creative enhancements,” Paul said — “a concern about AI behaving autonomously.”"
+          }
+        ]
+      }
+    }
+  ]
+}

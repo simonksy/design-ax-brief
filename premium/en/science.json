@@ -14329,6 +14329,132 @@
           "x": "In two optimization cycles of seven samples each, the loop identified FePt-BN-C media with ~5 nm grain size and coercivity exceeding 2 T (up to 2.4 T), ranges relevant to areal-density scaling beyond 3 Tbit/in2. Microstructural analysis and micromagnetic simulations tied the higher coercivity to increased magnetic anisotropy."
         }
       ]
+    },
+    "science/science-claude-tess-tno2": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/8a42cb01-956a-4bc6-b9b1-94ccba33e28a/Screenshot-2026-12-08-at-1-39-11-PM.png?m=1796759564.035&w=1200",
+          "cap": "The candidate dwarf planet TESS TNO-2 in Pan-STARRS (left) and Subaru Telescope (right) images. Its absence from the Pan-STARRS images helped confirm it wasn’t a background star."
+        },
+        {
+          "t": "p",
+          "x": "Nolan Koblischke, a University of Toronto doctoral student who specializes in galaxies, prompted Anthropic’s Claude to search public datasets for signs of Planet Nine and, failing that, a new dwarf planet candidate. “This may sound tough, that’s because it is,” he wrote. “But you are capable of solving very tough problems.”"
+        },
+        {
+          "t": "p",
+          "x": "After five hours, Claude identified an unusually bright object imaged by NASA’s TESS in 2019 that turned up in 2022 and 2023 images in new locations, indicating it orbits the sun. Claude coded a “shift and stack” search from scratch to filter out light from the crowded Milky Way background. The object is an estimated 700 to 900 kilometers across."
+        },
+        {
+          "t": "p",
+          "x": "Koblischke found the object in old images from other telescopes, then learned an MIT team had independently reported it as TESS TNO-2 in a November preprint that has not been peer-reviewed; they invited him to join their paper. Its size still needs verification, and the team hopes radio telescope observations will pin it down."
+        }
+      ]
+    },
+    "science/science-nboi2-triple-detector": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://physics.aps.org/assets/77d13e04-5f85-47f8-9aa0-cc870d2cf744/e148_1.png"
+        },
+        {
+          "t": "p",
+          "x": "Simultaneously measuring the intensity, polarization, and wavelength of light typically requires a bulky assembly of filters, gratings, and detector arrays. Now Xiaolong Chen at the Southern University of Science and Technology in China and his colleagues have demonstrated a single micrometer-sized detector that can extract all three properties at once, with the help of a neural network. The team’s results pave the way for ultracompact optical sensors for communication, imaging, and other applications."
+        },
+        {
+          "t": "p",
+          "x": "The detector contains the layered semiconducting material NbOI2, whose crystal structure lacks inversion symmetry. This asymmetry gives rise to the so-called bulk photovoltaic effect, in which shining light on the material generates an electric current even without an applied voltage. Crucially, that current depends on the light’s intensity, polarization, and wavelength, providing distinctive electrical signals for different combinations of those properties. Chen and his colleagues measured many such signals and used them to train a neural network. The trained network could then work backward to identify unknown properties of light on the basis of the detector’s electrical response."
+        },
+        {
+          "t": "p",
+          "x": "The researchers found that their approach could pin down the intensity of light to within 6%, its polarization angle to within 4°, and its wavelength to within 2 nm. The detector also has the advantage of working at room temperature, unlike a previous device based on twisted double bilayer graphene, which needed cryogenic temperatures. (Phys. Rev. Lett. 137, 246901 (2026))"
+        }
+      ]
+    },
+    "science/science-gan-raman-graphene": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Researchers at Tohoku University, led by Assistant Professor Yaping Qi with Professor Yong P. Chen, used Raman spectroscopy to classify twisted bilayer graphene, whose twist angle shapes its electronic behavior."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes.jpg",
+          "cap": "Workflow for classifying graphene structures: generated spectra augment the training data. Credit: Qi et al., CC BY 4.0"
+        },
+        {
+          "t": "p",
+          "x": "Starting from 209 measured spectra, a generative adversarial network (GAN) created 4,000 synthetic spectra for training. A convolutional neural network (CNN) then distinguished monolayer graphene from twisted bilayer graphene in three angle ranges (0–9°, 9–20° and 20–30°) without manual peak identification, reaching 99.8% accuracy in 10-fold cross-validation and 99.6% with simulated noise as strong as the signal. Seven quantitative Raman descriptors checked the physical realism of the generated spectra."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/generative-ai-decodes-1.jpg",
+          "cap": "Grad-CAM heatmaps: activation concentrates on the G-band and 2D-band regions. Credit: Qi et al., CC BY 4.0"
+        },
+        {
+          "t": "p",
+          "x": "“Generative AI offers a route to extracting this information when experimental data are limited,” Qi says. Finer angle resolution and validation on real low-signal measurements are next. The study appears in Applied Materials Today (DOI 10.1016/j.apmt.2026.103516)."
+        }
+      ]
+    },
+    "science/science-michigan-phononic-metastructure": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in.jpg",
+          "cap": "The hardware platform encodes memory in mechanical bits and perceives information with elastic waves. Credit: Science Advances (2026)"
+        },
+        {
+          "t": "p",
+          "x": "University of Michigan engineers built a 33 by 33 cm, three-layer phononic metastructure that stores nonvolatile memory in mechanical bits. Each square in an 11-by-11 grid is a bistable element that switches between 0 and 1 by changing the spacing of its magnets, altering the grid’s stiffness. The resulting patterns create localized defects that trap elastic wave energy at specific resonance frequencies."
+        },
+        {
+          "t": "p",
+          "x": "Training tunes frequency weights so different input waves resonate with different patterns. The analog neural network classified squares, triangles and crosses with 98.1% training and 100% testing accuracy, and simulated handwritten “0” and “1” digits with 93.3% testing accuracy."
+        },
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/building-mechanical-in-1.jpg",
+          "cap": "High-speed wave imaging shows tailored input waves exciting corners, edges and loops. Credit: adapted from Science Advances (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Because wave imaging shows which geometric features each input excites, the authors call it a physically transparent analog neural network rather than an opaque black box. Corresponding author Kon-Well Wang describes the goal as “engineering cognitive matter that can sense, reason, learn and understand through its intrinsic physical dynamics.” The study appears in Science Advances."
+        }
+      ]
+    },
+    "science/cellgemma-deepmind-cell-response": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+          "cap": "CellGemma"
+        },
+        {
+          "t": "p",
+          "x": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments. By modeling how human cells react to medicines, CellGemma helps researchers screen thousands of drugs and gene targets virtually and prioritize the most promising treatment strategies."
+        },
+        {
+          "t": "p",
+          "x": "Built on the Gemma 4 E4B architecture, it runs directly on a single modern workstation GPU. Trained on more than 564 million cell states, CellGemma predicts how cells react to small-molecule drugs, cytokines, CRISPR genetic perturbations and real-world treatments from patient tumor datasets."
+        },
+        {
+          "t": "p",
+          "x": "At one-sixth the size of our 27B model from last year, CellGemma captures nearly 50% more true biological signal than a simple statistical average, and was the only model in our study to beat the population average across all 32 benchmark evaluations."
+        },
+        {
+          "t": "p",
+          "x": "With academic partners, we ran over a million virtual simulations across nearly 20,000 human genes and 15,000 drugs to find ways to increase expression of GPNMB on tumor cells. Several prioritized drugs increased GPNMB in thyroid cancer cell lines; pretreating the tumor cells before co-culture with human GPNMB CAR T cells eliminated them, while CAR T cells alone could not."
+        },
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4"
+        },
+        {
+          "t": "p",
+          "x": "CellGemma is released under an open Apache 2.0 license, with weights on Hugging Face and demos in Google Colab and Google AI Studio."
+        }
+      ]
     }
   }
 }

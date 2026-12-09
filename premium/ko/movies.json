@@ -19364,6 +19364,131 @@
           "x": "AI 영상 순위의 선두는 중국 기업들이다. 8월 Artificial Analysis 아레나의 텍스트-투-비디오 상위 10개 모델 가운데 아홉 개가 중국 모델이었다. Alibaba의 Wan과 HappyHorse도 각각 두 버전씩 이름을 올렸다."
         }
       ]
+    },
+    "movies/youtube-likeness-detection-all": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+          "cap": "붉은 고리에 둘러싸인 휴대폰 화면 속 YouTube 로고."
+        },
+        {
+          "t": "p",
+          "x": "YouTube가 딥페이크 탐지 도구의 적용 범위를 넓히고 문턱도 낮췄다. 크리에이터 리에종 Rene Ritchie가 공유한 업데이트를 보면, 영상 속 자기 얼굴의 AI-generated 복제본을 알려 주는 초상 탐지 기능을 이제 YouTube 계정만 있으면 누구나 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "지금까지 YouTube는 크리에이터라면 누구나 가입하게 했지만 채널이 없는 사람은 쓸 길이 없었고, 기능도 컴퓨터의 YouTube Studio에서만 열렸다. Ritchie는 “이제 iPhone과 Android용 YouTube 앱에서 바로 등록하고, AI-generated 또는 변형된 것으로 의심되는 얼굴 일치 사례에 대한 알림을 받고, 삭제 요청을 제출할 수 있다. 이 보호 기능은 채널이 없더라도 로그인한 모든 사용자에게 제공된다”고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "초상 탐지는 아직 얼굴이 담긴 AI 이미지만 잡아내지만, 회사는 음성 딥페이크까지 넓힐 계획이라고 밝혔다. YouTube 고객센터 페이지에는 여전히 이 기능이 YouTube Studio의 채널 소유자와 관리자 전용으로 적혀 있다. 실제로는 YouTube 앱의 설정 메뉴에서도 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "이용에 동의하면 사진이 붙은 신분증(ID) 사본을 공유하고 짧은 영상을 찍어 회사에 얼굴과 목소리 샘플을 넘기게 된다. 그러면 YouTube가 영상을 스캔해 일치 항목을 찾고, 얼굴의 AI-generated 또는 AI-edited 복제본이 담긴 클립을 표시한다. 사용자는 일치 항목을 검토해 삭제를 요청하면 된다."
+        }
+      ]
+    },
+    "movies/arcos-labs-style-royalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+          "cap": "Nelson Chu"
+        },
+        {
+          "t": "p",
+          "x": "Nelson Chu가 세운 스타트업 Arcos Labs는 자사 generative-AI 플랫폼 VN 사용자들이 Disney의 Pixar, Studio Ghibli, A24의 화풍에서 영감을 얻은 이미지와 영상을 만든다는 걸 알아챘다. 회사는 이 생성물의 대가로 해당 스튜디오들에 매달 수표를 보내기로 했다. 이들 회사와는 사전에 아무 관계도 없었다."
+        },
+        {
+          "t": "p",
+          "x": "Chu는 Variety에 첫 수표가 “네 자릿수 지급액”이었고 지난주 후반 세 스튜디오에 보냈다고 말했다. Pixar와 A24 대변인은 언급을 거부했다. 다만 A24 내부 사정에 밝은 한 관계자는 스튜디오가 수표를 받은 적도, 이 회사와 접촉한 적도 없다고 전했다. Ghibli 영화를 다수 배급하는 GKIDS는 답하지 않았다."
+        },
+        {
+          "t": "p",
+          "x": "“스타일 자체는 저작권 보호 대상이 아니다.” Chu의 말이다. “그들[스튜디오]은 엄밀히 말해 이 중 어떤 것도 받을 권리가 없다.” 초기에 건넨 돈이 라이선스 논의의 물꼬를 트길 기대한다는 것이다. “대화의 자리에 따뜻하게 초대하는 일이라고 생각한다.”"
+        },
+        {
+          "t": "p",
+          "x": "지급을 거절한 스튜디오는 대신 VN에서 자사 화풍을 쓰지 못하게 막을 수 있고, Chu는 이런 요청을 따를 생각이다. 독립 창작자도 VN으로 만든 작업물을 등록해 라이선스할 수 있다. 그 작업물이 다른 사람의 생성물에 영향을 줬다고 VN이 감지하면 로열티가 돌아간다."
+        }
+      ]
+    },
+    "movies/microdrama-ai-shift-reelshort": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+          "cap": "마이크로드라마 산업은 어느 때보다 커졌을지 몰라도, 급성장을 이끈 배우·스태프·지원 인력의 기회는 마르기 시작했다. (Credit: Christopher Smith/TheWrap)"
+        },
+        {
+          "t": "p",
+          "x": "탤런트 매니저 Jordan Holtzer는 세로형 시리즈 업계의 실사 제작이 지난 한 해 약 80% 줄었다고 추정한다. Owl & Co 자료를 보면 ReelShort, DramaBox, DramaWave의 실사 작품은 칠월부터 십일월까지 70% 가까이 줄었고, 빈자리는 AI 제작물이 빠르게 채웠다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+          "cap": "마이크로드라마 실사 제작은 2026년 하반기 들어 감소했다 (Chart by Tess Patton)"
+        },
+        {
+          "t": "p",
+          "x": "ReelShort, GoodShort, DramaBox 등 China에 본거지를 둔 주요 마이크로드라마 업체 여러 곳이 수익화 전략의 축을 AI-generated 콘텐츠로 옮겼다. 실사 마이크로드라마는 10일 촬영에 $100,000에서 $250,000까지 들기도 하지만, AI로는 $60,000에서 $100,000면 충분하다."
+        },
+        {
+          "t": "p",
+          "x": "ReelShort의 AI-generated 작품 “The Great and Powerful Genie”는 시청 시간 632M 분으로 Q3 가장 많이 본 마이크로드라마에 올랐다. Owl & Co 집계로는 Q3 2026에 China 밖에서 주요 마이크로드라마 앱이 내놓은 작품의 약 67%가 AI-generated였다. 첫 분기 3%에서 크게 뛰었다."
+        },
+        {
+          "t": "p",
+          "x": "배우들은 주연 출연료가 50% 깎였다고 말한다. Holtzer는 “AI 작품은 이 플랫폼들에서 성적이 아주 좋지만, 오래 남지는 않는다”고 말했다."
+        }
+      ]
+    },
+    "movies/legend-lore-audience-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+          "cap": "Lore와 Legend의 창업자 Zehra Naqvi."
+        },
+        {
+          "t": "p",
+          "x": "New York에서 활동하는 Gen Z 창업자 Zehra Naqvi가 구상한 Legend는 내년에 나온다. Reddit, 소셜 사이트, AO3 같은 팬픽션 플랫폼, Etsy, 나아가 AI 에이전트 대화까지 팬 콘텐츠를 샅샅이 훑은 뒤 캐스팅과 제작 승인, 각본의 반전, 심지어 대사에까지 영향을 줄 만한 결과를 추려 내는 게 목표다."
+        },
+        {
+          "t": "p",
+          "x": "가령 Marvel의 개봉 예정작 Avengers: Doomsday에 나오는 한 캐릭터의 이 분짜리 출연 장면을 넣으면, 사람들이 어떻게 반응할지, 이후 영화에서 그 캐릭터에게 대사를 더 줘야 할지 가늠해 볼 수 있다. Legend는 AI로 전반적인 트렌드보다 팬덤의 아주 구체적인 층위를 파고든다."
+        },
+        {
+          "t": "p",
+          "x": "Naqvi(27)는 “스튜디오 임원들에게는 이것보다 더 많은 데이터가 필요하다”고 말한다. Lore의 엔젤 라운드에는 Diana Williams, David Goyer, Range Media Partners의 Kai Gayoso, Reid Hoffman이 의장을 맡은 Village Global 등이 참여했다. Legend와 소비자용 제품 Lore가 지금까지 모은 자금은 $2.5M 이고 직원은 네 명이다."
+        }
+      ]
+    },
+    "movies/ml-motion-inbetweener": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Naughty Dog의 Principal Character TD인 Mauro Lopez가 무료 AI-based 애드온 ML Motion Inbetweener를 공개했다. Maya와 Blender에서 애니메이션 중간 동작을 자동으로 채워 주는, 꽤 유망한 도구다. 애니메이터가 키 포즈를 블로킹하면 나머지 동작은 이 도구가 생성한다. Lopez는 이를 “아티스트가 창작의 주도권을 온전히 쥐는 도구이며, 애니메이터가 샷을 블로킹하고 연출하고 다듬을 수 있도록 애니메이터를 염두에 두고 만들었다”고 설명한다."
+        },
+        {
+          "t": "p",
+          "x": "그는 Naughty Dog에서 머신러닝을 중심으로 스튜디오 Maya 파이프라인의 캐릭터 디포메이션 시스템을 개발한다. 그 전에는 Animal Logic과 Ilion Animation Studios에 있었다. 비슷한 기능은 Cascadeur 같은 상용 앱에도 있다. 설치만 하면 최종 결과물이 나오는 애드온은 아니다. 아티스트가 연출한 뒤 손으로 다듬을 작업용 애니메이션을 만들어 준다."
+        },
+        {
+          "t": "p",
+          "x": "바닥에 경로를 그려 캐릭터가 따라가게 하고, 신체 부위별로 가중치를 주거나 정적·동적 타깃에 고정할 수 있다. 미리 만든 모션 스타일 17종(Happy, Angry, Sneaky 등)을 적용하거나 제어 값에 키프레임을 줄 수도 있다. 결과물은 Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton, mGear 리그에 자동으로 매핑되고 편집 가능한 키프레임으로 베이크된다."
+        },
+        {
+          "t": "p",
+          "x": "Ubisoft의 LaForge(LAFAN1) 모캡 데이터와 Ian Mason의 100STYLE 데이터로 학습했고 AMD, Intel, NVIDIA GPUs에서 로컬로 돌아간다. 버전 1.0은 Windows 10+ 환경에서 Blender 3.6+와 Maya 2022+를 지원한다. 코드는 GPLv3, 모델 가중치는 CC BY-NC 4.0 라이선스다."
+        }
+      ]
     }
   }
 }

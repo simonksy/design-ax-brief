@@ -9570,6 +9570,104 @@
           "x": "El fiscal general del estado, Rob Bonta, calificó el proyecto como una “política del primer día” (Day One policy) para la nueva Legislatura. Aunque Bonta acogería con agrado una acción federal sobre la regulación de la AI, no espera ninguna de la administración Trump."
         }
       ]
+    },
+    "politics/politics-cma-meta-whatsapp-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg"
+        },
+        {
+          "t": "p",
+          "x": "La Competition and Markets Authority (CMA) abrió el 9 de diciembre una investigación para determinar si Meta ha impuesto restricciones a los agentes de AI rivales que se usan a través de WhatsApp, y comunicó a Meta que se inclina por imponer medidas provisionales para impedir esas restricciones mientras dure la investigación."
+        },
+        {
+          "t": "p",
+          "x": "Meta lanzó su propio agente de AI, Muse, en el UK el 23 de noviembre de 2026 con un acceso destacado para los usuarios de WhatsApp, a la vez que tomaba medidas para revertir y prohibir el acceso de varios agentes competidores. A la CMA le preocupa que Meta pueda estar abusando de una posición dominante y está aplicando sus facultades en virtud de la Competition Act 1998; la European Commission también investiga a Meta por inquietudes similares."
+        },
+        {
+          "t": "p",
+          "x": "“Nos preocupa que Meta pueda estar impidiendo que los consumidores accedan a agentes de AI competidores a través de WhatsApp”, afirmó la directora ejecutiva de la CMA, Sarah Cardell. Las medidas provisionales obligarían a Meta a ofrecer las condiciones que regían anteriormente. Aún no se ha decidido si Meta ha infringido la ley; la CMA considerará primero las alegaciones de Meta."
+        }
+      ]
+    },
+    "politics/politics-hawley-datacenter-moratorium": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El senador estadounidense (U.S.) Josh Hawley (R-Mo.) presentó un proyecto de ley para imponer una moratoria de un año a los centros de datos de AI que no cumplan cinco condiciones. Su oficina lo describe como el primer republicano del Senado que pide una moratoria de los centros de datos de AI."
+        },
+        {
+          "t": "p",
+          "x": "“Hemos visto una construcción masiva de centros de datos de AI en comunidades de todo el país. Sin embargo, las familias estadounidenses cargan con facturas de servicios públicos elevadas”, dijo Hawley. “Necesitamos una moratoria federal de los centros de datos de AI hasta que el Congreso apruebe una carta de derechos que garantice a los contribuyentes que no habrá aumentos de tarifas”."
+        },
+        {
+          "t": "p",
+          "x": "La Moratorium on AI Data Centers Act pausaría la construcción de nuevos centros de datos de AI o la ampliación de los existentes salvo que cumplan: protección de quienes pagan las tarifas (costos de servicios públicos cubiertos durante toda la vigencia del acuerdo de servicio); compensación a los propietarios de tierras del 150% del valor justo de mercado en las expropiaciones; audiencias de participación comunitaria dirigidas por el gobierno local o estatal; divulgación pública de todos los incentivos financieros; y la prohibición de solicitar acuerdos de confidencialidad que impidan a los residentes examinar el proyecto antes de su aprobación."
+        }
+      ]
+    },
+    "politics/politics-kr-ai-basic-act-revision": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.4b2f128eb2574570abd40e6e6ef79d94_P1.png",
+          "cap": "Imagen de AI generativa"
+        },
+        {
+          "t": "p",
+          "x": "Se ha confirmado que el grupo de estudio para mejorar el régimen de la Ley Básica de AI, que el Ministerio de Ciencia y TIC operó durante unos 8 meses bajo la presidencia del profesor Lee Sang-yong, de la Universidad Konkuk, ha preparado un borrador de reforma que ordena los términos usados de forma confusa en la normativa y mantiene la regulación mínima sobre la AI de propósito general."
+        },
+        {
+          "t": "p",
+          "x": "El grupo acordó ordenar los términos de concepto y límites ambiguos, como desarrolladores de AI, empresas usuarias y usuarios, y mantener el principio vigente de 'regulación mínima, promoción máxima'. Sobre la regulación legal de la AI agéntica, decidió responder primero con base en la ley actual. No obstante, algunos opinan que, dado que faltan disposiciones sobre los agentes, debería estudiarse cómo cubrir los vacíos legales e institucionales."
+        },
+        {
+          "t": "p",
+          "x": "La industria ha señalado que las multas de hasta 3000만원 no tienen en cuenta el tamaño de las empresas, y también hay quienes piden ampliar el periodo de orientación de al menos 1 año. Un funcionario del ministerio dijo: “Tenemos previsto celebrar pronto una audiencia pública para escuchar opiniones sobre la mejora del sistema”."
+        }
+      ]
+    },
+    "politics/politics-ndaa-ai-chip-exports": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Un congresista republicano de US publicó el martes el texto de un proyecto anual de defensa de US de más de 4,000 páginas que endurecería el acceso de China a los chips de AI y convertiría en ley la prohibición de vehículos chinos en US. El Ministerio de Asuntos Exteriores de China expresó su oposición al “contenido negativo relacionado con China” del proyecto."
+        },
+        {
+          "t": "img",
+          "src": "https://img.taipeitimes.com/images/2026/12/10/P09-261210-333.jpg",
+          "cap": "El logo de Nvidia durante el Adopt AI International Summit Palais en Paris el viernes. Foto: Reuters"
+        },
+        {
+          "t": "p",
+          "x": "El proyecto, que la Cámara de Representantes podría votar esta misma semana, incluye medidas para dar al Congreso poder sobre las exportaciones de chips avanzados, nuevos requisitos para que las empresas rastreen sus chips con el fin de combatir el contrabando, y la MATCH Act, que presionaría a los aliados de US para restringir más ventas de equipos de fabricación de chips a China."
+        },
+        {
+          "t": "p",
+          "x": "Chris McGuire, exfuncionario del National Security Council bajo Joe Biden, dijo que la legislación prohibiría la exportación de los chips Blackwell de Nvidia a China durante los próximos 18 meses y obligaría al Commerce Department a imponer un requisito de licencia para el acceso remoto a chips de AI. El proyecto también prohíbe los vehículos chinos en US hasta al menos 2042."
+        }
+      ]
+    },
+    "politics/uk-osa-chatbot-consultation": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Niños, padres y familias tendrán más protección frente al contenido ilegal creado por chatbots de AI, según las propuestas para reforzar las leyes de seguridad en línea. Algunos chatbots de AI ya están cubiertos por la Online Safety Act, por ejemplo cuando buscan en internet o permiten a los usuarios compartir contenido. Otros no lo están, como un chatbot autónomo que genera sus propias respuestas sin buscar en internet en tiempo real y que no permite compartirlas."
+        },
+        {
+          "t": "p",
+          "x": "El Gobierno obtuvo la facultad de cerrar este vacío en la Crime and Policing Act 2026. La consulta pregunta qué servicios deberían quedar cubiertos y qué se les debería exigir, incluidos los generadores de imagen, video y audio y las herramientas que actúan en nombre del usuario."
+        },
+        {
+          "t": "p",
+          "x": "El ministro de Seguridad en Línea, Ian Murray, afirmó: “Los padres no deberían tener que preguntarse qué le dice un chatbot de AI a su hijo a puerta cerrada”. A principios de este año, Ofcom abrió una investigación sobre X por imágenes sexualizadas creadas por Grok, pero no pudo investigar del mismo modo el servicio independiente de Grok. Una vez dentro del ámbito, los proveedores deberán evaluar y reducir el riesgo de contenido ilegal; Ofcom podrá imponer multas de hasta £18 millones o el 10% de los ingresos mundiales computables."
+        },
+        {
+          "t": "p",
+          "x": "Un nuevo AI Labelling Taskforce, presidido por el profesor John Collomosse, estudiará cómo se presenta y etiqueta en línea el contenido de AI. La consulta cierra el 26 de enero de 2027."
+        }
+      ]
     }
   }
 }

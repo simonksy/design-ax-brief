@@ -1,160 +1,169 @@
 {
   "section": "marketing",
-  "now_iso": "2026-12-08T22:01:12Z",
+  "now_iso": "2026-12-09T22:01:08Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads",
-      "url": "https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html",
+      "title": "Google Tests Ads For Early Research Questions In Search",
+      "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+      "source": "Search Engine Journal",
+      "category": "marketing",
+      "published_iso": "2026-12-08T23:05:08+00:00",
+      "excerpt": "Google's Nick Fox says Google is piloting a new kind of ad for early-stage research questions in AI search and is 'reinventing the advertising experience' in Search, adding that rebuilding ads for AI answers will take time.",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg"
+    },
+    {
+      "title": "Google Published New Research On Blocking GEO AI SEO Spam",
+      "url": "https://www.searchenginejournal.com/google-search-inject/600766/",
+      "source": "Search Engine Journal",
+      "category": "marketing",
+      "published_iso": "2026-12-09T12:33:15+00:00",
+      "excerpt": "New Google research examines how traditional search spam carries over into manipulating AI-generated answers (GEO/AI SEO injection) and how such content can be detected and blocked.",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-searchinject-966.jpg"
+    },
+    {
+      "title": "OpenAI ChatGPT Hero Ad Units Still Rolling Out",
+      "url": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
       "source": "Search Engine Roundtable",
       "category": "marketing",
-      "published_iso": "2026-12-08T07:51:00-05:00",
-      "excerpt": "Advertisers can now 'enable agent chats' on ChatGPT ads, adding a 'Chat with us' / 'Start chat' button that opens a sponsored business-agent conversation from the ad unit.",
-      "og_image": "https://images.seroundtable.com/20001651-enable-agent-chats-6oAbbocz.webp"
+      "published_iso": "2026-12-09T07:51:00-05:00",
+      "excerpt": "OpenAI updated its Ads Manager help docs to say 16:9 hero image ads in ChatGPT 'are still rolling out' and may not yet be available for every account - a new larger visual ChatGPT ad format.",
+      "og_image": "https://images.seroundtable.com/heirloom-grocery-hero-ad-3x-HfirPFkd.webp"
     },
     {
-      "title": "Nick Fox: Google Is Reinventing Its Search Ads Experience",
-      "url": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html",
+      "title": "Google Shopping Ads With AI Label",
+      "url": "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html",
       "source": "Search Engine Roundtable",
       "category": "marketing",
-      "published_iso": "2026-12-08T15:15:00-05:00",
-      "excerpt": "Google SVP Nick Fox told Fortune that Google is 'reinventing the advertising experience' inside Search as AI Mode and AI Overviews reshape the results page.",
-      "og_image": "https://images.seroundtable.com/google-ads-logo-exploding-1PPlpwWc.jpg"
+      "published_iso": "2026-12-09T07:31:00-05:00",
+      "excerpt": "An 'AI' disclosure label (with an info icon) is now showing on Google Shopping ads in the Search shopping carousel, extending Google Ads' AI-generated-asset disclosure to Shopping ads.",
+      "og_image": "https://images.seroundtable.com/google-shopping-ads-ai-label-N11yQNBI.png"
     },
     {
-      "title": "Adora's new agent reads every ad, drafts the next and waits for a yes",
-      "url": "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/",
+      "title": "Google Adds API For Search Console AI Performance Data & Platform Properties",
+      "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+      "source": "Search Engine Roundtable",
+      "category": "marketing",
+      "published_iso": "2026-12-09T09:05:00-05:00",
+      "excerpt": "Google brought generative AI performance data (AI Overviews/AI Mode) and platform properties to the Search Console API, letting marketers pull AI-search visibility data programmatically.",
+      "og_image": "https://images.seroundtable.com/api-sample-gsc-ai-reports-YCVUEfg7.png"
+    },
+    {
+      "title": "ChatGPT ads get a Start chat button, but advertisers don't see the chats",
+      "url": "https://ppc.land/chatgpt-ads-get-a-start-chat-button-but-advertisers-dont-see-the-chats/",
       "source": "PPC Land",
       "category": "marketing",
-      "published_iso": "2026-12-08T21:22:02.000Z",
-      "excerpt": "Adora's beta creative agent analyzes enterprise brands' ads across Meta, TikTok, Pinterest and Reddit, drafts the next creative, and requires human approval before anything ships; post-beta pricing not yet public.",
-      "og_image": "https://ppc.land/content/images/2026/12/adora-ask-adora-ai-creative-agent-human-approval-stamp-robots.jpg"
+      "published_iso": "2026-12-08T20:50:47+00:00",
+      "excerpt": "OpenAI now lets advertisers 'enable agent chats' on ChatGPT ads, adding a Start chat button that opens the brand's sponsored business agent; it requires a Conversion optimization campaign and a published agent, costs nothing extra per chat, and advertisers don't see the chat transcripts.",
+      "og_image": "https://ppc.land/content/images/2026/12/ChatGPT-s-Sponsored-Business-Agents-let-shoppers-chat-with-brands--but-brands-get-no-transcripts.jpeg"
     },
     {
-      "title": "Invoca lets brands pit AI agents against the 24-hour sales callback",
-      "url": "https://ppc.land/invoca-lets-brands-pit-ai-agents-against-the-24-hour-sales-callback/",
+      "title": "Coca-Cola's AI-made ad wins System1's Christmas ranking on a tiebreak",
+      "url": "https://ppc.land/coca-colas-ai-made-ad-wins-system1s-christmas-ranking-on-a-tiebreak/",
       "source": "PPC Land",
       "category": "marketing",
-      "published_iso": "2026-12-08T21:09:07.000Z",
-      "excerpt": "Invoca now lets US customers split leads from Google, Meta, Yelp and Angi forms between human reps and AI agents to A/B test lead follow-up and conversion.",
-      "og_image": "https://ppc.land/content/images/2026/12/invoca-ai-agent-ab-testing-lead-follow-up-rotary-phone-race.jpg"
+      "published_iso": "2026-12-09T13:02:31+00:00",
+      "excerpt": "System1's UK Christmas ad testing put Coca-Cola's AI-made spot first on a tiebreak; nine of 12 festive ads hit the 5.9-star ceiling and only one top-ten ad used generative AI. (Earlier Coca-Cola holiday pivot away from AI ads was covered 11-19..22 - only the System1 effectiveness result is new.)",
+      "og_image": "https://ppc.land/content/images/2026/12/coca-cola-system1-christmas-ad-ranking-tiebreak-agency-photo-finish-trucks-1.jpg"
     },
     {
-      "title": "Ad market beats forecasts again as WPP Media lifts 2026 growth to 11%",
-      "url": "https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/",
+      "title": "Botify will replay AI agents' shopping trips to show where sales stall",
+      "url": "https://ppc.land/botify-will-replay-ai-agents-shopping-trips-to-show-where-sales-stall/",
       "source": "PPC Land",
       "category": "marketing",
-      "published_iso": "2026-12-07T22:39:03.000Z",
-      "excerpt": "WPP Media's This Year Next Year forecast says ads in AI answers will more than double in 2027 (to about $22.9bn) while total ad growth cools to 8.5%; social took $453.9bn in 2026.",
-      "og_image": "https://ppc.land/content/images/2026/12/wpp-media-this-year-next-year-2026-ad-forecast-11-percent-growth-bar-through-ceiling.jpg"
+      "published_iso": "2026-12-08T21:20:53+00:00",
+      "excerpt": "Botify's new Agent Journeys replays how AI shopping agents (Meta's Muse and Grok Bot first) navigate a retailer's site, to show where agentic sales stall; enterprise retailers on a waitlist.",
+      "og_image": "https://ppc.land/content/images/2026/12/botify-agent-journeys-ai-shopping-agent-replay-robot-screening-room.jpg"
     },
     {
-      "title": "Google Ads Is Getting Nano Banana 3, Google's New Image Model",
-      "url": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
-      "source": "Search Engine Journal",
-      "category": "marketing",
-      "published_iso": "2026-12-08T17:00:22+00:00",
-      "excerpt": "Google says Nano Banana 3 can edit one object or line of text at a time, and it is rolling out across products including Google Ads for ad image creation and editing.",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-nano-banana-3-soap-to-soda.jpg"
-    },
-    {
-      "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn't Guarantee Visibility",
-      "url": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
-      "source": "Search Engine Journal",
-      "category": "marketing",
-      "published_iso": "2026-12-08T15:00:46+00:00",
-      "excerpt": "Claiming a ChatGPT Business Hub profile lets small businesses manage key details inside ChatGPT, but accurate listings and site content still drive whether they are surfaced.",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/smb.webp"
-    },
-    {
-      "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
-      "url": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
-      "source": "Search Engine Journal",
-      "category": "marketing",
-      "published_iso": "2026-12-08T18:00:40+00:00",
-      "excerpt": "When to switch Google Ads to Target CPA, how to pool campaigns with too few conversions, and how to feed CRM data so Smart Bidding optimizes for qualified leads rather than form fills.",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/balance.webp"
-    },
-    {
-      "title": "Brands, publishers see ChatGPT's Business Hub as a first-party data win shrouded in uncertainty",
-      "url": "https://digiday.com/podcasts/brands-publishers-see-chatgpts-business-hub-as-a-first-party-data-win-shrouded-in-uncertainty/",
+      "title": "OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
+      "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
       "source": "Digiday",
       "category": "marketing",
-      "published_iso": "2026-12-08T05:01:00+00:00",
-      "excerpt": "OpenAI's Business Hub gives brands first-party ChatGPT visibility, but gaps in metrics, control and ROI keep many brands and publishers waiting.",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Digiday_120726.png"
+      "published_iso": "2026-12-09T05:01:00+00:00",
+      "excerpt": "OpenAI is offering new and existing advertisers a medley of incentives - the most generous worth up to $300,000 - to spend on ChatGPT ads over the holiday season, ad execs told Digiday.",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/04/openai-cpc-digiday.jpg"
     },
     {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google Blog",
+      "title": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
+      "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/",
+      "source": "Digiday",
       "category": "marketing",
-      "published_iso": "2026-12-08T17:00:00+00:00",
-      "excerpt": "Google Analytics' Gemini-powered Ask Advisor lets marketers review 2026 results conversationally and diagnose campaign performance ahead of 2027 planning.",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png"
+      "published_iso": "2026-12-09T05:01:00+00:00",
+      "excerpt": "Agency Butler/Till expects AI agents to handle about 10% of its media buying by January and about 20% by December 2027, with humans supervising agentic transactions.",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/04/ttd-agentic-digiday.jpg"
     },
     {
-      "title": "퍼브매틱, 인파워드 AI 및 베드록 플랫폼과 기술 통합… 큐레이션 광고 인벤토리에서 유료 광고 노출 수 3배 확대",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=29983",
+      "title": "AI Startup Bigged Thinks Brands Need Better Creative On Meta",
+      "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
+      "source": "AdExchanger",
+      "category": "marketing",
+      "published_iso": "2026-12-09T07:00:11+00:00",
+      "excerpt": "Bigged trains models on brand context and historical performance to predict how a video ad will perform on Meta before it runs, positioning AI creative prediction as the lever brands still control on Meta.",
+      "og_image": "https://www.adexchanger.com/wp-content/uploads/2026/08/creativecomesouttoplay.jpg"
+    },
+    {
+      "title": "Publicis Made an AI Holiday Action Movie in a Week, With a Wink at WPP",
+      "url": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/",
+      "source": "Adweek",
+      "category": "marketing",
+      "published_iso": "2026-12-09T08:40:16-05:00",
+      "excerpt": "Publicis Groupe produced an AI-generated holiday action film in a week, showing CEO Arthur Sadoun bungee jumping and nodding to its spat with rival holdco WPP.",
+      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/publicis-wishes-2026-arthur-sadoun-ai.png?w=600&h=315&crop=1"
+    },
+    {
+      "title": "As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch",
+      "category": "marketing",
+      "published_iso": "2026-12-09T17:50:19+00:00",
+      "excerpt": "After Instagram DMs, Meta's shopping-and-booking AI agent Muse now runs inside Messenger chats (standalone app and Facebook), widening the surface for agentic commerce on Meta's apps.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800"
+    },
+    {
+      "title": "Consumer enthusiasm for retail AI wanes despite growing investment from retailers",
+      "url": "https://internetretailing.net/consumer-enthusiasm-for-retail-ai-wanes-despite-growing-investment-from-retailers/",
+      "source": "InternetRetailing",
+      "category": "marketing",
+      "published_iso": "2026-12-09T13:15:09+00:00",
+      "excerpt": "Quickfire Digital's State of Ecommerce research finds consumer interest fell across every retail AI feature measured, including agentic shopping, even as retailers increase AI investment.",
+      "og_image": "https://internetretailing.net/wp-content/uploads/2026/12/AdobeStock_665706381-1.jpeg"
+    },
+    {
+      "title": "The big question mark surrounding OpenAI's '$3 billion' ad revenue milestone",
+      "url": "https://www.businessinsider.com/openai-3-billion-ad-revenue-run-rate-calculation-raises-questions-2026-12",
+      "source": "Business Insider",
+      "category": "marketing",
+      "published_iso": "2026-12-09T13:55:01+00:00",
+      "excerpt": "New data suggests some advertisers who tested ChatGPT Ads aren't sticking around, raising questions about how OpenAI calculated its $3B ad run rate. Follow-up to the 12-07 run-rate story - only the retention data is new.",
+      "og_image": "https://i.insider.com/6b184fa205ebedb9d388a00e?width=1200&format=jpeg"
+    },
+    {
+      "title": "덴츠 홍콩, 콘텐츠 3개로 2주 만에 AI 검색 노출 순위 8위에서 2위로",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30004",
       "source": "매드타임스",
       "category": "marketing",
-      "published_iso": "2026-12-08T09:02:00+09:00",
-      "excerpt": "PubMatic's Decision Fabric integrated Inpowered AI and Bedrock Platform via containerized supply-side targeting and bidding, tripling paid impressions vs standard DSP integration with a 74% higher win rate and 80% lower effective CPM.",
-      "og_image": "https://www.madtimes.co.kr/news/thumbnail/202612/29983_73919_051_v150.jpg"
+      "published_iso": "2026-12-09T13:26:07+09:00",
+      "excerpt": "덴츠 홍콩이 자체 AI 검색 솔루션 '서치 3.0'으로 헤어케어 브랜드 50메구미의 AI 답변 노출 순위를 콘텐츠 3개, 2주 만에 8위에서 2위로 끌어올렸다고 밝혔다. 홍콩 소비자 74%가 쇼핑에 AI 어시스턴트를 쓴다는 조사도 인용했다.",
+      "og_image": "https://www.madtimes.co.kr/news/thumbnail/202612/30004_73990_193_v150.jpg"
     },
     {
-      "title": "[해외 크리에이티브] 이케아 카탈로그의 변신… 종이 한 장과 AI로 우리 집을 꾸미다",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=29966",
-      "source": "매드타임스",
-      "category": "marketing",
-      "published_iso": "2026-12-09T00:00:00+09:00",
-      "excerpt": "IKEA Alsulaiman and McCann MENA/Spain launched the 'IKEA Prompted Catalogue' - a single printed sheet with a 992-word AI prompt; shoppers photograph it in their room, feed it to an image model, and get a redesign plus a shopping list of real IKEA products.",
-      "og_image": "https://www.madtimes.co.kr/news/thumbnail/202612/29966_73862_5542_v150.jpg"
-    },
-    {
-      "title": "가격·배송 다음은 'AI 영상'…쿠팡, 콘텐츠 경쟁 불붙인다",
-      "url": "https://www.etnews.com/20261208000322",
+      "title": "카페24 쇼핑몰서 챗GPT 광고 바로 집행한다",
+      "url": "https://www.etnews.com/20261209000368",
       "source": "전자신문",
       "category": "marketing",
-      "published_iso": "2026-12-08T15:30:00+09:00",
-      "excerpt": "Coupang is testing AI that turns sellers' product thumbnails into ~5-second motion videos shown automatically to shoppers in appliance/digital and home-interior categories, cutting sellers' shooting and editing costs.",
-      "og_image": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e93f06c154a744efacddfafd9039a07b_P1.png"
+      "published_iso": "2026-12-09T15:04:11+09:00",
+      "excerpt": "카페24가 쇼핑몰 관리자 페이지에서 상품 정보 연동부터 챗GPT 광고 캠페인 생성·집행·성과 관리까지 처리하는 '챗GPT 광고' 서비스를 출시했다. 상품명·가격·이미지가 자동 연동되고, 광고는 오픈AI 심사 후 챗GPT에 노출된다 - 국내 D2C 몰이 ChatGPT 광고를 직접 집행하는 첫 플랫폼 연동.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.15ed6c78e3d141d7a4e6718f4761af7b_P1.jpg"
     },
     {
-      "title": "[마케팅BN] AI가 쇼핑하는 시대, 마케팅은 어떻게 달라질까",
-      "url": "https://byline.network/2026/12/08_93817273/",
-      "source": "바이라인네트워크",
+      "title": "11번가, 생성형 AI 광고로 디지털 광고 대상…조회수 1900만회",
+      "url": "https://www.etnews.com/20261209000048",
+      "source": "전자신문",
       "category": "marketing",
-      "published_iso": "2026-12-08T23:36:36+09:00",
-      "excerpt": "Incross's 'Digital Marketing Trend 2027' report centers on AI: AI operators running marketing work and consumers' product discovery, alongside content originality, creator 'checksumers' and on/offline crossover.",
-      "og_image": "https://cdn.byline.network/wp-content/uploads/2026/12/incross_20261208_1.jpg"
-    },
-    {
-      "title": "Walmart Sees Higher Conversion Rates From AI Shoppers and an Opening to Gain Share",
-      "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/",
-      "source": "PYMNTS",
-      "category": "marketing",
-      "published_iso": "2026-12-08T09:00:06+00:00",
-      "excerpt": "Walmart says shoppers arriving via AI tools have often already made up their minds and convert at higher rates, an opening it sees to gain share as agentic shopping grows.",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/12/Walmart-agentic-commerce-retail.jpeg"
-    },
-    {
-      "title": "Google and Apple Court Holiday Shoppers as Meta Confronts Scam Ads",
-      "url": "https://www.pymnts.com/big-tech/2026/google-and-apple-court-holiday-shoppers-as-meta-confronts-scam-ads/",
-      "source": "PYMNTS",
-      "category": "marketing",
-      "published_iso": "2026-12-07T09:00:19+00:00",
-      "excerpt": "Big Tech roundup: Google and Apple push AI-driven holiday shopping features while Meta faces pressure over scam ads on its platforms.",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/12/Big-Tech-Apple-Google-Meta.jpeg"
-    },
-    {
-      "title": "Gen Z, millennials turn to AI shopping to lower holiday stress",
-      "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
-      "source": "Retail Dive",
-      "category": "marketing",
-      "published_iso": "2026-12-08T11:18:00-05:00",
-      "excerpt": "Around 40% of Gen Z and millennial shoppers are willing to let AI handle all of their gift buying to avoid the stress of the seasonal gift hunt.",
-      "og_image": null
+      "published_iso": "2026-12-09T09:16:13+09:00",
+      "excerpt": "11번가가 생성형 AI로 역사적 인물과 시대 배경을 구현한 '그랜드십일절' 캠페인으로 2026 대한민국 디지털 광고 대상 AI크리에이티브 부문 대상을 받았다. 조회수 1900만회(전년 대비 111% 증가), 시청 완료율 두 배, 제작 시간·예산 절감 효과를 냈다.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.77674bd96ace46488877eeab57bb2812_P1.jpg"
     }
   ]
 }

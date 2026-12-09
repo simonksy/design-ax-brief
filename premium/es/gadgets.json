@@ -15709,6 +15709,148 @@
           "x": "Las apps de IA en HomeView requerirán un iPhone con iOS 27.3 y un HomeView con el software 27.3. Se espera que las actualizaciones del software 27.3 lleguen ya la próxima semana."
         }
       ]
+    },
+    "gadgets/rivian-claude-openai-voice": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "t": "p",
+          "x": "Mientras los fabricantes de automóviles se apresuran a añadir funciones de AI a sus vehículos, Rivian incorpora a algunos de los nombres más grandes del sector: OpenAI y Anthropic. La compañía anunció hoy que integrará los modelos de ambos laboratorios de AI —el modelo de voz GPT-Live de OpenAI y Claude de Anthropic— en su plataforma de software Rivian Intelligence."
+        },
+        {
+          "t": "p",
+          "x": "Los conductores podrán hablar con naturalidad con Claude para resolver tareas de productividad y gestiones cotidianas, como resumir y enviar mensajes de trabajo, añadir comestibles a un carrito digital o planificar actividades para el fin de semana. El asistente de voz de Rivian usará GPT-Live para peticiones más fluidas y conversacionales, y una nueva integración con Starbucks permitirá a los conductores pedir café por voz."
+        },
+        {
+          "t": "p",
+          "x": "Rivian también anunció que su chip propio RAP1 (Rivian Autonomy Processor) ha entrado en producción en serie. Rivian calcula que el motor neuronal del chip puede realizar 800 billones de operaciones por segundo (TOPS), mientras que su módulo de cómputo de tercera generación alcanza 1,600 INT8 TOPS gracias a la dispersión de datos."
+        },
+        {
+          "t": "p",
+          "x": "Rivian ya prueba el nuevo chip en vehículos de sus empleados y prevé ofrecerlo a los clientes en 2027. Su STAR Inference Card coloca el silicio RAP1 directamente en racks de servidores de centros de datos y crea un entorno de pruebas 1:1 para entrenar y validar casos límite de conducción autónoma."
+        }
+      ]
+    },
+    "gadgets/hp-elitepad-ai-tablet": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
+          "cap": "Vista lateral de la tableta HP ElitePad G2i sobre una mesa blanca y despejada."
+        },
+        {
+          "t": "p",
+          "x": "HP anunció el miércoles una serie de lanzamientos en su conferencia Amplify, con un fuerte enfoque en software de AI y PCs de alto rendimiento. Todavía no hay información de precios."
+        },
+        {
+          "t": "p",
+          "x": "Ha pasado más de una década desde el lanzamiento de la ElitePad 1000 G2. Ahora HP recupera su línea de tabletas empresariales con la ElitePad G2i 13-inch. HP asegura que el procesador Intel Core Ultra y la refrigeración por cámara de vapor la convierten en una opción viable para flujos de trabajo AI-assisted fuera de la oficina. Admite lápiz inteligente y funda con teclado, además de una funda reforzada para entornos exigentes."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
+          "cap": "El HP EliteBook X G3i (derecha) y su versión 2-in-1, el EliteBook X Flip G3i (izquierda)."
+        },
+        {
+          "t": "p",
+          "x": "El EliteBook X G3i 14-inch se presenta como un punto de entrada para empresas al software de AI agéntica e incorpora el nuevo software de seguridad con aislamiento HP Wolf AI. El convertible EliteBook X Flip G3i tiene especificaciones casi idénticas."
+        },
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
+          "cap": "El HP ZBook Ultra G3a (izquierda) y el HP Z2 Mini G3 (derecha)."
+        },
+        {
+          "t": "p",
+          "x": "La estación de trabajo AMD-based ZBook Ultra G3a 14-inch incluye hasta 192GB de RAM y está pensada para que los usuarios intensivos de AI ejecuten varios LLMs en local. El nuevo software Dynamic Compute de HP permite a quienes usan varios agentes de AI repartir las tareas exigentes entre ordenadores locales."
+        }
+      ]
+    },
+    "gadgets/google-home-gemini-pet-memory": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "La última actualización de Google Home ya se está distribuyendo con más novedades para Gemini, Nest y la aplicación. Las llaves de Home en Google Wallet ya están ampliamente disponibles, y las integraciones de Home MCP con agentes de AI también reciben mejoras."
+        },
+        {
+          "t": "p",
+          "x": "Google Home ahora admite información guardada a través de Gemini for Home. Se le puede pedir que recuerde datos clave, como el nombre del perro o dónde están ciertos objetos en casa, y definir ajustes predeterminados para distintos usuarios. Esta información puede usarse en “búsquedas personales con cámara”, como la ubicación del perro (por su nombre) o si el coche está en la entrada."
+        },
+        {
+          "t": "p",
+          "x": "Esta función se limita a los suscriptores de Google Home Premium en Estados Unidos, pero Gemini for Home se amplía a Brasil, Colombia, India, Singapur, Corea del Sur y Taiwán a partir del 15 de diciembre."
+        },
+        {
+          "t": "p",
+          "x": "Entre las correcciones figura una reducción de los errores “Live video unavailable” en la aplicación Google Home para dispositivos Nest Cam y Doorbell, sobre todo cuando se ven varias miniaturas de cámara a la vez. Los propietarios de Nest Thermostat ya pueden ver el ahorro energético estimado (solo en US y Canadá) y recibir una alerta si su sistema HVAC se queda sin corriente."
+        }
+      ]
+    },
+    "gadgets/edifier-lolli-spark-earbuds": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
+          "cap": "Auriculares Edifier Lolli Spark"
+        },
+        {
+          "t": "p",
+          "x": "Edifier ha lanzado en China los auriculares Lolli Spark, los primeros intraurales de una marca externa que ofrecen conectividad NearLink junto al Bluetooth convencional. Cuestan 379 yuanes ($56) en JD.com."
+        },
+        {
+          "t": "p",
+          "x": "Un chip de audio HiSilicon admite tanto Bluetooth 6.0 como NearLink SLE 2.0. En modo NearLink, Edifier asegura un alcance de hasta 100 metros y una transmisión de 2.3Mbps mediante el códec L2HC 4.0 para audio sin pérdidas de 48kHz/24-bit."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
+          "cap": "Auriculares Edifier Lolli Spark"
+        },
+        {
+          "t": "p",
+          "x": "La ANC adaptativa reduce el sonido ambiente hasta 50dB, y una función de reducción de ruido AI-assisted separa la voz del ruido de fondo en las llamadas. La batería dura unas 11 horas (36 horas con el estuche) en modo Bluetooth con la ANC desactivada."
+        },
+        {
+          "t": "p",
+          "x": "Edifier ha integrado funciones de software de AI, entre ellas una herramienta de traducción y una función de Q&A basadas en los modelos de lenguaje Doubao y DeepSeek. Los auriculares son IP54-rated y se venden en Jade Black, Pearl White y Sky Blue."
+        }
+      ]
+    },
+    "gadgets/nothing-ear-note-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+        },
+        {
+          "t": "p",
+          "x": "Con el alza de precios de la memoria y los componentes frenando el mercado de smartphones, Nothing diversifica su negocio con su primer dispositivo de AI: unos auriculares de $199 capaces de grabar y transcribir reuniones, que entran en un terreno con actores de toma de notas como Plaud y Pocket."
+        },
+        {
+          "t": "p",
+          "x": "El CEO Carl Pei dijo que Nothing quería un producto contextual para prosumidores y eligió un formato existente en lugar de un colgante: “no eduquemos a los usuarios sobre algo totalmente nuevo que tengan que llevar puesto cada día y cargar cada día”."
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+          "cap": "Image Credits: Nothing"
+        },
+        {
+          "t": "p",
+          "x": "El estuche de aluminio parece una grabadora de cinta retro y cuadrada con botones Talk y Record; sus Super Mics captan audio a hasta 5 metros (16 pies) de distancia. La app complementaria Essential (iOS, Android, Mac, web) transcribe, resume reuniones e identifica tareas pendientes, con seis plantillas de resumen. Una luz indicadora y un aviso sonoro en las llamadas señalan la grabación, aunque nada impide grabar conversaciones en persona sin consentimiento."
+        },
+        {
+          "t": "p",
+          "x": "El estuche almacena 53 horas de grabaciones en 512 MB y puede grabar 28 horas con una carga. Nothing lanzará una integración MCP para Essential y anunció una alianza con Granola. El precio es de $199 (£179) con 300 minutos gratuitos de transcripción al mes; los planes cuestan $69.99/año (1,200 minutos) o $149.99/año (ilimitado), y quienes compren en el lanzamiento obtienen 12 meses ilimitados gratis."
+        }
+      ]
     }
   }
 }

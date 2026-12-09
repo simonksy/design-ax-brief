@@ -13695,6 +13695,131 @@
           "x": "中国公司在AI视频排行榜上领先。8月，Artificial Analysis竞技场上排名前10的文生视频模型中有九个来自中国，其中Alibaba的Wan和HappyHorse各有两个版本。"
         }
       ]
+    },
+    "movies/youtube-likeness-detection-all": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+          "cap": "手机上的YouTube标志，周围环绕着一圈红环。"
+        },
+        {
+          "t": "p",
+          "x": "YouTube正在扩大其深度伪造检测工具，并降低使用门槛。根据创作者联络人Rene Ritchie分享的更新，肖像检测功能可以提醒用户视频中出现了自己面孔的AI-generated克隆，现在所有拥有YouTube账户的人都可以使用。"
+        },
+        {
+          "t": "p",
+          "x": "此前，YouTube允许所有创作者注册，但没有频道的人无从使用，而且该功能只能在电脑上通过YouTube Studio使用。Ritchie表示：“现在你可以直接在iPhone和Android上的YouTube应用中注册，接收可能是AI-generated或经过篡改的面孔匹配提醒，并提交删除请求；即使你还没有频道，所有已登录用户都能获得这项保护。”"
+        },
+        {
+          "t": "p",
+          "x": "肖像检测目前只能标记面孔的AI图像，但公司表示计划将其扩展到音频深度伪造。YouTube帮助中心页面仍写着该功能仅面向YouTube Studio中的频道所有者和管理者，不过在YouTube应用的设置菜单中也能使用。"
+        },
+        {
+          "t": "p",
+          "x": "选择加入后，用户需要分享一份带照片的ID复印件，并录制一段简短视频，让公司获得其面孔和声音的样本。随后，YouTube会扫描视频寻找匹配项，并标记含有用户面孔AI-generated或AI-edited副本的片段。用户可以审核匹配项并申请删除。"
+        }
+      ]
+    },
+    "movies/arcos-labs-style-royalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+          "cap": "Nelson Chu"
+        },
+        {
+          "t": "p",
+          "x": "由Nelson Chu创办的初创公司Arcos Labs注意到，其generative-AI平台VN的用户正在创作受Disney旗下Pixar、Studio Ghibli和A24风格启发的图像和视频。它的应对方式是：为这些生成内容每月向上述片厂寄送支票——而此前与这些公司没有任何往来。"
+        },
+        {
+          "t": "p",
+          "x": "Chu告诉Variety，首批支票为“四位数的款项”，已于上周晚些时候寄给这三家片厂。Pixar和A24的发言人拒绝置评，不过一位了解A24内情的人士表示，该片厂没有收到任何支票，也从未与该公司有过接触。发行多部Ghibli影片的GKIDS未作回应。"
+        },
+        {
+          "t": "p",
+          "x": "“风格本身不受版权保护，”Chu说，“严格来说，他们［片厂］无权获得其中任何一部分。”他希望初期的经济激励能打开授权谈判的大门：“我认为这是热情地邀请对方坐到桌前展开对话。”"
+        },
+        {
+          "t": "p",
+          "x": "拒绝付款的片厂可以转而在VN上屏蔽对其风格的使用，Chu计划尊重此类请求。独立创作者也将能够登记并授权通过VN生成的作品，如果VN检测到其作品影响了他人的生成内容，就可以收取版税。"
+        }
+      ]
+    },
+    "movies/microdrama-ai-shift-reelshort": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+          "cap": "微短剧行业的规模或许前所未有，但对于推动其迅速崛起的演员、剧组人员和其他幕后人员来说，机会正开始枯竭。(Credit: Christopher Smith/TheWrap)"
+        },
+        {
+          "t": "p",
+          "x": "据艺人经纪人Jordan Holtzer称，竖屏剧集行业的实拍制作在过去一年估计下降了80%。Owl & Co的数据显示，从七月到十一月，ReelShort、DramaBox和DramaWave的实拍作品下降了近70%，取而代之的是AI制作的大幅增长。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+          "cap": "微短剧实拍制作在2026年下半年下滑 (Chart by Tess Patton)"
+        },
+        {
+          "t": "p",
+          "x": "包括ReelShort、GoodShort和DramaBox在内，多家总部位于China的头部微短剧公司已将变现策略转向AI-generated内容。一部实拍微短剧10天的拍摄可能花费$100,000至$250,000，而AI只需$60,000至$100,000。"
+        },
+        {
+          "t": "p",
+          "x": "ReelShort的AI-generated作品《The Great and Powerful Genie》以632M 分钟的观看时长，成为第三季度观看量最高的微短剧。Owl & Co发现，Q3 2026在China以外，头部微短剧应用发布的作品中约67%为AI-generated，而第一季度仅为3%。"
+        },
+        {
+          "t": "p",
+          "x": "演员们表示，主角片酬已下降50%。Holtzer说：“AI剧在这些平台上表现非常好，但并不持久。”"
+        }
+      ]
+    },
+    "movies/legend-lore-audience-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+          "cap": "Lore与Legend的创始人Zehra Naqvi。"
+        },
+        {
+          "t": "p",
+          "x": "Legend由驻New York的Gen Z创始人Zehra Naqvi构想，计划在明年上线后梳理Reddit、社交网站、AO3等同人小说平台、Etsy乃至AI智能体对话中的粉丝内容，并提炼出可能影响选角、立项、剧本转折甚至台词的洞察。"
+        },
+        {
+          "t": "p",
+          "x": "例如，Marvel即将上映的《Avengers: Doomsday》中某个角色两分钟的出场，可以放进这一工具，看看不同的人会作何反应，以及该角色在未来的影片中是否应获得更多台词。Legend利用AI剖析粉丝群体中非常具体的层面，而非整体趋势。"
+        },
+        {
+          "t": "p",
+          "x": "“制片厂高管需要比这更多的数据，”27岁的Naqvi说。Lore天使轮的投资方包括Diana Williams、David Goyer、Range Media Partners的Kai Gayoso，以及由Reid Hoffman担任董事长的Village Global。Legend及其消费级产品Lore迄今已融资$2.5M ，共有四名员工。"
+        }
+      ]
+    },
+    "movies/ml-motion-inbetweener": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Naughty Dog的Principal Character TD Mauro Lopez发布了ML Motion Inbetweener，这是一款颇具潜力的免费AI-based插件，可在Maya和Blender中自动生成动画中间帧。动画师先摆好关键姿势，其余动作由插件生成。Lopez称它是“让艺术家完全掌握创作主导权的工具，专为动画师打造，让他们可以摆姿势、指导并打磨镜头”。"
+        },
+        {
+          "t": "p",
+          "x": "他在Naughty Dog以机器学习为重点，为工作室的Maya流程开发角色变形系统，此前曾任职于Animal Logic和Ilion Animation Studios。Cascadeur等商业软件也提供类似功能。该插件并非要开箱即得最终成品，而是生成一段可用的动画，供艺术家指导并手动精修。"
+        },
+        {
+          "t": "p",
+          "x": "用户可以在地面上绘制路径让角色沿线移动，为各身体部位设置权重，或将其固定到静止或移动的目标上，还可套用17种现成动作风格（Happy、Angry、Sneaky等）或为控制值设置关键帧。输出会自动映射到Rigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton和mGear绑定，并烘焙为可编辑的关键帧。"
+        },
+        {
+          "t": "p",
+          "x": "它使用Ubisoft的LaForge（LAFAN1）动捕数据和Ian Mason的100STYLE数据训练，可在AMD、Intel和NVIDIA GPUs上本地运行。1.0版支持Windows 10+上的Blender 3.6+和Maya 2022+。代码采用GPLv3，模型权重采用CC BY-NC 4.0。"
+        }
+      ]
     }
   }
 }

@@ -14103,6 +14103,131 @@
           "x": "AI動画のランキングは中国企業が上位を占める。8月、Artificial Analysisのアリーナでテキストから動画を生成するモデルの上位10のうち9つが中国製で、AlibabaのWanとHappyHorseがそれぞれ2バージョンずつ入っていた。"
         }
       ]
+    },
+    "movies/youtube-likeness-detection-all": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg",
+          "cap": "赤いリングに囲まれたスマートフォン上のYouTubeロゴ。"
+        },
+        {
+          "t": "p",
+          "x": "YouTubeはディープフェイク検出ツールを拡大し、より利用しやすくした。クリエイター・リエゾンのRene Ritchieが共有したアップデートによると、動画内の自分の顔のAI-generatedな複製を知らせる肖像検出機能が、YouTubeアカウントを持つ誰でも使えるようになった。"
+        },
+        {
+          "t": "p",
+          "x": "これまでYouTubeはすべてのクリエイターに登録を認めていたが、チャンネルを持たない人には選択肢がなく、機能もパソコンのYouTube Studioからしか使えなかった。Ritchieは「iPhoneとAndroidのYouTubeアプリから直接登録し、AI-generatedまたは改変された可能性のある顔の一致についてアラートを受け取り、削除リクエストを送信できるようになった。この保護はチャンネルを持っていなくても、サインインしたすべてのユーザーが利用できる」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "肖像検出は現在、顔のAI画像しか検出できないが、同社は音声のディープフェイクにも広げる計画だとしている。YouTubeのヘルプセンターのページには、この機能はYouTube Studioのチャンネル所有者と管理者向けだとまだ書かれているが、YouTubeアプリの設定メニューからも利用できる。"
+        },
+        {
+          "t": "p",
+          "x": "オプトインすると、写真付きID（身分証）のコピーを共有し、短い動画を録画して、同社に顔と声のサンプルを提供する。YouTubeはその後、動画をスキャンして一致を探し、顔のAI-generatedまたはAI-editedな複製を含むクリップにフラグを付ける。ユーザーは一致を確認し、削除を求めることができる。"
+        }
+      ]
+    },
+    "movies/arcos-labs-style-royalty": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=667&crop=1",
+          "cap": "Nelson Chu"
+        },
+        {
+          "t": "p",
+          "x": "Nelson Chuが創業したスタートアップArcos Labsは、自社のgenerative-AIプラットフォームVNのユーザーが、DisneyのPixar、Studio Ghibli、A24の画風に着想を得た画像や動画を作っていることに気づいた。同社の答えは、こうした生成物の対価としてそれらのスタジオに毎月小切手を送ることだった。各社とは事前に何の関係もなかった。"
+        },
+        {
+          "t": "p",
+          "x": "ChuはVarietyに対し、最初の小切手は「四桁の支払い」で、先週後半に三つのスタジオへ送ったと語った。PixarとA24の広報担当者はコメントを控えたが、A24の事情に詳しい人物は、同スタジオは小切手を受け取っておらず、同社とやり取りしたこともないと述べた。Ghibli作品の多くを配給するGKIDSは回答しなかった。"
+        },
+        {
+          "t": "p",
+          "x": "「スタイルそのものは著作権の対象にならない」とChuは言う。「彼ら［スタジオ］には、厳密に言えばこのどれも受け取る権利はない」。彼は最初の金銭的インセンティブがライセンス交渉の糸口になることを期待している。「対話のテーブルへの温かい招待だと思う」"
+        },
+        {
+          "t": "p",
+          "x": "支払いを断るスタジオは、代わりにVN上での自社の画風の使用をブロックでき、Chuはそうした要請に応じる方針だ。独立系クリエイターもVNで生成した作品を登録・ライセンスでき、VNがその作品が他者の生成物に影響を与えたと検出すれば、ロイヤルティを受け取れるようになる。"
+        }
+      ]
+    },
+    "movies/microdrama-ai-shift-reelshort": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/120826-Microdramas-Image.jpg?width=1200&height=675&fit=bounds",
+          "cap": "マイクロドラマ産業はかつてなく大きくなっているかもしれないが、その急成長を支えた俳優やスタッフ、サポート要員にとって、仕事の機会は減り始めている。(Credit: Christopher Smith/TheWrap)"
+        },
+        {
+          "t": "p",
+          "x": "タレントマネージャーのJordan Holtzerによると、縦型シリーズ業界の実写制作は過去一年で推定80%減少した。Owl & Coのデータでは、ReelShort、DramaBox、DramaWaveの実写作品は七月から十一月にかけて70%近く減り、代わりにAI制作が急増した。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.thewrap.com/wp-content/uploads/2026/12/bopAy-live-action-production-from-top-vertical-platforms-on-decline-1.png?width=1024&height=844&fit=bounds",
+          "cap": "マイクロドラマの実写制作は2026年下半期に減少した (Chart by Tess Patton)"
+        },
+        {
+          "t": "p",
+          "x": "ReelShort、GoodShort、DramaBoxをはじめ、China拠点の大手マイクロドラマ企業数社が、収益化戦略をAI-generatedコンテンツへと切り替えた。実写のマイクロドラマは10日間の撮影で$100,000から$250,000かかることがあるが、AIなら$60,000から$100,000で済む。"
+        },
+        {
+          "t": "p",
+          "x": "ReelShortのAI-generated作品「The Great and Powerful Genie」は視聴時間632M 分で、第三四半期に最も視聴されたマイクロドラマとなった。Owl & Coによると、Q3 2026にChina以外で大手マイクロドラマアプリが公開した作品の約67%がAI-generatedで、第一四半期のわずか3%から急増した。"
+        },
+        {
+          "t": "p",
+          "x": "俳優たちによると、主役の出演料は50%下がった。「AI作品はこれらのプラットフォームで非常によく見られているが、定着はしていない」とHoltzerは語った。"
+        }
+      ]
+    },
+    "movies/legend-lore-audience-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+          "cap": "LoreとLegendの創業者、Zehra Naqvi。"
+        },
+        {
+          "t": "p",
+          "x": "New Yorkを拠点とするGen Z世代の創業者Zehra Naqviが構想したLegendは、来年のローンチ後、Reddit、ソーシャルサイト、AO3のようなファンフィクションのプラットフォーム、Etsy、さらにはAIエージェントとの会話にまで及ぶファンコンテンツを精査し、キャスティング、企画承認、脚本の展開、さらには台詞にまで影響しうる知見を抽出することを目指している。"
+        },
+        {
+          "t": "p",
+          "x": "例えば、Marvelの公開予定作Avengers: Doomsdayに登場するあるキャラクターの二分間の出演をこのツールにかけ、人々がどう反応するか、今後の作品でそのキャラクターにもっと台詞を与えるべきかを探ることができる。LegendはAIを使い、全体的なトレンドではなく、ファンダムの非常に具体的な層を読み解く。"
+        },
+        {
+          "t": "p",
+          "x": "「スタジオの幹部にはこれ以上のデータが必要だ」と27歳のNaqviは言う。Loreのエンジェルラウンドの投資家には、Diana Williams、David Goyer、Range Media PartnersのKai Gayoso、Reid Hoffmanが会長を務めるVillage Globalが名を連ねる。Legendとその消費者向け製品Loreはこれまでに$2.5M を調達し、従業員は四人だ。"
+        }
+      ]
+    },
+    "movies/ml-motion-inbetweener": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://www.cgchannel.com/wp-content/uploads/2026/12/261207_MLMotionInbetweener_FreeAIInbetweener_Blender_Maya_tw.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Naughty DogのPrincipal Character TDであるMauro Lopezが、MayaとBlenderでアニメーションの中割りを自動化する有望な無料AI-basedアドオン「ML Motion Inbetweener」を公開した。アニメーターがキーポーズをブロッキングすると、残りの動きをツールが生成する。Lopezはこれを「アーティストが創作の主導権を完全に握れるツールであり、アニメーターがショットをブロッキングし、演出し、仕上げられるようアニメーターを念頭に作った」と説明する。"
+        },
+        {
+          "t": "p",
+          "x": "LopezはNaughty Dogで、機械学習を軸に同スタジオのMayaパイプライン向けキャラクターデフォーメーションシステムを開発している。以前はAnimal LogicとIlion Animation Studiosに在籍した。同様の機能はCascadeurなどの商用アプリにもある。このアドオンは導入してすぐ最終結果を出すものではなく、アーティストが演出し、手作業で仕上げられる作業用アニメーションを生成するものだ。"
+        },
+        {
+          "t": "p",
+          "x": "床にパスを描いてキャラクターをたどらせたり、体の部位ごとにウェイトを付けたり、静止または移動するターゲットに固定したりできる。既製のモーションスタイル17種(Happy、Angry、Sneakyなど)を適用するか、制御値にキーフレームを打つこともできる。出力はRigify、CloudRig、Mixamo、HumanIK、AdvancedSkeleton、mGearのリグに自動でマッピングされ、編集可能なキーフレームとしてベイクされる。"
+        },
+        {
+          "t": "p",
+          "x": "UbisoftのLaForge(LAFAN1)モーキャプデータとIan Masonの100STYLEデータで学習し、AMD、Intel、NVIDIAのGPUsでローカル実行できる。バージョン1.0はWindows 10+上のBlender 3.6+とMaya 2022+に対応する。コードはGPLv3、モデルの重みはCC BY-NC 4.0である。"
+        }
+      ]
     }
   }
 }

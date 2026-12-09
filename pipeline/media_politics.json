@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-09",
-  "section": "politics",
-  "media": [
-    {
-      "id": "uk-osa-chatbot-consultation",
-      "type": "image",
-      "src": "pipeline/media/uk-osa-chatbot-consultation.png"
-    },
-    {
-      "id": "nyt-spacex-grok-suit",
-      "type": "image",
-      "src": "pipeline/media/nyt-spacex-grok-suit.jpg"
-    },
-    {
-      "id": "megaspeed-indictment-shao",
-      "type": "image",
-      "src": "pipeline/media/megaspeed-indictment-shao.jpg"
-    },
-    {
-      "id": "eu-quality-jobs-brain-data",
-      "type": "image",
-      "src": "pipeline/media/eu-quality-jobs-brain-data.jpg"
-    },
-    {
-      "id": "csat-ai-ban-judiciary",
-      "type": "image",
-      "src": "pipeline/media/csat-ai-ban-judiciary.jpg"
-    }
-  ]
-}
+{"date":"2026-12-10","section":"politics","media":[
+{"id":"politics-nist-si-rmf2","type":"image","src":"pipeline/media/politics-nist-si-rmf2.png"},
+{"id":"politics-cma-meta-whatsapp-agents","type":"image","src":"pipeline/media/politics-cma-meta-whatsapp-agents.jpg"},
+{"id":"politics-hawley-datacenter-moratorium","type":"svg"},
+{"id":"politics-kr-ai-basic-act-revision","type":"image","src":"pipeline/media/politics-kr-ai-basic-act-revision.png"},
+{"id":"politics-ndaa-ai-chip-exports","type":"image","src":"pipeline/media/politics-ndaa-ai-chip-exports.jpg"}
+]}

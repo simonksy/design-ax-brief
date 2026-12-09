@@ -21575,6 +21575,138 @@
           "x": "Runway를 쓰면 콘셉트 반복 작업이 25–30% 빨라진다. 아낀 시간은 변형안을 늘리고 프로젝트당 영상, 팀당 프로젝트 수를 늘리는 데 다시 쓴다."
         }
       ]
+    },
+    "design/figma-pm-ai-toolkit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "팟캐스트 “How I AI”에서 Figma PM Ezra Mechaber는 진행자 Claire Vo에게 PM OS를 소개했다. Lawrence Luk, Jinen Kamdar와 함께 Figma PMs용으로 만든 공용 AI 툴킷으로, 스킬 31개가 들어 있다. 시작은 “You’re the PM’s chief of staff. You know their work.”라는 지시만 담은 단순한 저장소였다. PM이면 누구나 같은 설정을 내려받는다. 한 오프사이트에서는 PM 전원이 이를 설치해 직접 고쳐 보고 가차 없이 평가했다. 지금은 엔지니어링 매니저와 데이터 과학자도 각자 버전을 따로 쓴다."
+        },
+        {
+          "t": "p",
+          "x": "그가 아끼는 스킬로는 문서에 맞는 리뷰어를 넣어 주는 조직도 조회가 있다. Ezra가 하루 여섯 번 돌려 Slack에서 미결 결정을 끌어오던 “what’s up” 스킬, Figma MCP 서버를 쓰는 FigJam 워크숍 템플릿 빌더, 커리어 래더를 토대로 한 코칭 스킬도 꼽았다."
+        },
+        {
+          "t": "p",
+          "x": "Ezra는 주로 Codex에서 일한다. 에이전트에 전용 테스트 계정을 주고 FigJam 지시대로 버그 배시를 돌린 뒤 결과를 보드에 다시 적게 한다. Jev 모델로 만든 글쓰기 도우미 프로토타입은 타이핑을 멈출 때마다 “TK” 빈칸을 채우고, 사용자의 자료 라이브러리에서 근거를 찾아 주장을 받친다. AI가 엉뚱하게 굴면 대개 지시가 부실한 탓이니 새 대화를 열고 넘어가면 그만이라는 게 그의 말이다."
+        }
+      ]
+    },
+    "design/graebert-ares-dwg-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+          "cap": "MCP 서버를 갖춘 ARES Commander 2027. Claude로 지시하면 ARES Commander가 치수가 표기된 2D-only 기술 제품 시트와 이미지만 보고 3D 자전거를 통째로 모델링해 낸다."
+        },
+        {
+          "t": "p",
+          "x": "독일 Graebert가 AutoCAD와 경쟁하는 DWG CAD 제품 ARES Commander용 새 AI 기술을 내놨다. 전략은 네 축이다. 자연어, 이미지, PDFs, 손 스케치로 2D·3D DWG 형상을 편집·생성하는 AI 에이전트에서 엔터프라이즈 규모 자동화까지 아우른다."
+        },
+        {
+          "t": "p",
+          "x": "일곱 가지 사례를 보면 MCP로 연결된 Claude는 치수가 표기된 2D 도면으로 약 20분 만에 3D DWG 자전거 모델을 만들었다. 평면도 이미지를 단면도와 실내 뷰까지 갖춘 완전한 DWG 평면도로 바꿨고 제품 컨피규레이터도 구성했다. 위성 이미지로 40분 만에 지형 현황 측량도를 그려 내기도 했다."
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+          "cap": "ARES Commander가 위성 이미지와 불러온 측량 데이터를 합쳐, 수목 데이터·일람표·대지 단면 등을 담은 온전한 지형 현황 측량 도면을 40분 만에 완성한다."
+        },
+        {
+          "t": "p",
+          "x": "네 축은 내장 어시스턴트 A3, 이번 가을 공개돼 Codex by ChatGPT, Google Antigravity(Gemini), Claude Code, Devin Desktop, GitHub Copilot을 지원하는 데스크톱 MCP 커넥터, 사람 없이도 에이전트가 여러 도면을 다루는 ARES Kudo용 클라우드 MCP 커넥터(출시 예정), 2027년 Q1에 배포될 자동화 서버 ARES Neo다."
+        },
+        {
+          "t": "video",
+          "yt": "5B99TQsEWzI"
+        }
+      ]
+    },
+    "design/niantic-vega-capture": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Niantic Spatial이 물리 AI용 파운데이션 모델 Vega를 공개했다. 고객 현장을 미터 척도로 재구성하고 그 안에서 기계 위치를 정밀하게 찾아내는 모델이다. 공간 재구성은 기존 최고 수준보다 15× 빠르다. 360° 영상 1분 분량은 1분 만에, 25-acre 드론 측량은 2분이 채 안 돼 끝낸다. San Francisco를 담은 15-billion-Gaussian 스플랫은 주말 사이에 나왔다."
+        },
+        {
+          "t": "p",
+          "x": "Vega는 피드포워드 방식이다. 기하 구조에서 출발해 Gaussian 스플랫과 정확한 3D 메시를 함께 만든다. 폰, 360°, 드론, 수중 촬영 모두 같은 가중치로 처리한다. HorizonGS에서는 Spirula보다 16× 빨랐고 정제 후 LPIPS는 0.152였다. 현장을 자주 다시 스캔할수록 변화를 담은 4D 그림이 쌓인다."
+        },
+        {
+          "t": "p",
+          "x": "위치 추정 쪽에서 Vega는 스캔을 몇 초 만에 압축 신경 지도로 컴파일한다. 다섯 개 벤치마크에서 평균 위치 오차가 가장 낮았고 지도 없는 재위치 추정(0.29 m)에서도 선두였다. 거리 수준 이미지를 항공 지도와 맞춰 보는데, 도심 빌딩 숲에서는 GPS보다 낫다. 초기 결과로는 현장을 일반 텍스트로 검색할 수도 있다. 지금은 맞춤형 통합으로 Vega를 쓸 수 있고 정식 출시는 2027년 1월 예정이다."
+        }
+      ]
+    },
+    "design/blaze-autopose-blender": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Blaze AutoPose는 AI-driven 방식을 쓴다. 느낌은 HumanIK와 비슷하지만, 개발자는 Blender 안에서 바로 쓰는 Cascadeur의 AutoPosing에 더 가깝다고 비교한다. 프롬프트로 동작을 생성하는 도구는 아니다. 뼈를 하나하나 손으로 조정하는 대신 캐릭터 일부를 잡아 움직이면 시스템이 몸의 나머지를 맞춰 준다. 결과에 키프레임을 찍거나 포징 세션을 녹화하면 애니메이션이 된다."
+        },
+        {
+          "t": "p",
+          "x": "설정을 조금만 하면 Rigify, Auto-Rig Pro, Mixamo, 커스텀 휴머노이드 리그와 호환된다. 결과는 리그의 FK 컨트롤러에 적용된다. AutoPose 2.0에는 Puppet Mode, 닿는 범위를 넓히고 포즈를 더 자연스럽게 다듬은 포징 모델, Drag Sensitivity, Freeze, Start Fresh, Floor Collision, Plant Feet Between Keys, In-Betweens, Pose Library가 새로 들어갔다."
+        },
+        {
+          "t": "video",
+          "yt": "6PpnXDudmHc"
+        },
+        {
+          "t": "p",
+          "x": "한계도 있다. CPU에서 돌아가고 비휴머노이드 리그와 손가락·얼굴 컨트롤은 지원하지 않는다. 제약 슬롯은 최대 16개다. Blender 4.5 이상이 필요하며, 손가락 지원은 무료 업데이트인 2.5 버전에 들어갈 예정이다."
+        }
+      ]
+    },
+    "design/nanobanana3-image-control": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+        },
+        {
+          "t": "p",
+          "x": "오늘 Nano Banana 3를 공개한다. 지금까지 나온 이미지 모델 가운데 가장 뛰어나며, 작업물을 더 정밀하게 다루도록 만들었다. 컨트롤이 더 세밀해졌고 투명 배경, 안정적인 캐릭터 일관성, 고품질 다중 턴 편집도 새로 지원한다. 레이아웃을 깨지 않고 포스터 헤드라인을 바꾸거나, 조명이 저절로 맞춰지는 상태에서 제품 위치를 옮길 수 있다. 정확한 hex 코드로 에셋 색을 바꾸거나 깔끔한 로고를 투명 배경으로 뽑아내기도 한다."
+        },
+        {
+          "t": "video",
+          "yt": "Np09kWcQXzU"
+        },
+        {
+          "t": "p",
+          "x": "Nano Banana 3는 공간을 이해하기 때문에 간단한 탭이나 낙서, 프롬프트만으로 객체를 떼어 내고 평면 이미지를 배경·객체·텍스트 레이어로 따로 나눈다. API나 Google Flow에서 SVG 출력을 요청하면 실시간으로 고칠 수 있는 텍스트와 장면을 읽어 내는 효과가 따라온다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+          "cap": "투명 배경 스티커"
+        },
+        {
+          "t": "p",
+          "x": "개선된 부분은 다중 턴 일관성, 피사체 일관성, 텍스트 렌더링과 현지화, 1K 및 2K 네이티브 출력(최대 4K 및 8K 업스케일 옵션), 여러 참조 이미지로 하는 브랜드·스타일 제어다."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+          "cap": "피사체 일관성"
+        },
+        {
+          "t": "p",
+          "x": "Adobe, Figma Weave, Comfy, Unreal Engine 같은 플랫폼에도 차례로 통합된다. Nano Banana 3로 생성하거나 편집한 이미지에는 모두 눈에 보이지 않는 SynthID 워터마크와 C2PA Content Credentials가 붙는다. 오늘부터 Gemini 앱, Google Search, Google Flow, Gemini API, Google AI Studio에서 전 세계에 순차 배포된다."
+        }
+      ]
     }
   }
 }

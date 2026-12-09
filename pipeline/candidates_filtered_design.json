@@ -1,173 +1,86 @@
 {
   "section": "design",
-  "now_iso": "2026-12-08T22:01:12Z",
+  "now_iso": "2026-12-09T22:01:08Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "Google",
-      "category": "render",
-      "published_iso": "2026-12-08T17:00:00Z",
-      "excerpt": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
-      "cluster": "c1"
+      "title": "Inside a Figma PM's AI Toolkit",
+      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+      "source": "Figma Blog",
+      "category": "figma",
+      "published_iso": "2026-12-09T00:04:00Z",
+      "excerpt": "Figma PM Ezra Mechaber shows the AI workflows he uses for everyday product work and how his experiments became a shared toolkit for other PMs at Figma.",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
     },
     {
-      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
-      "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
-      "source": "The Decoder",
-      "category": "render",
-      "published_iso": "2026-12-08T19:18:26+00:00",
-      "excerpt": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Firefly, Figma Weave, ",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/max_examble-2-scaled.jpg",
+      "title": "What a senior designer finds in an AI-built app that looks finished",
+      "url": "https://dev.to/andyur/what-a-senior-designer-finds-in-an-ai-built-app-that-looks-finished-4473",
+      "source": "DEV Community",
+      "category": "figma",
+      "published_iso": "2026-12-09T14:28:10Z",
+      "excerpt": "A designer stress-tests an admin app Claude built in five minutes from one paragraph and finds $NaN totals, overflowing emails, 41 screens of payments and missing invoice/cancel flows: agent-built screens only look done with the agent's own sample data.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxu6dg0zakewa1k1r5ix4.jpg"
+    },
+    {
+      "title": "Make the agent use the existing Card component, not a one-off bordered div",
+      "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-card-component-not-a-one-off-bordered-div-1ni1",
+      "source": "DEV Community",
+      "category": "tokens",
+      "published_iso": "2026-12-09T12:58:37Z",
+      "excerpt": "Coding agents wrap panels in ad-hoc divs with screenshot-picked borders, radii and shadows; the post shows how to point them at the design system's Card, its padding, header and elevation-to-shadow tokens, and treat copies as incomplete.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8gs36fx6jkicwn5h6n6w.png",
       "history_match": {
-        "score": 0.176,
-        "date": "2026-11-26",
-        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-        "title": "NVIDIA releases open weights for Nemotron-Labs-Image-30B-A3B, an image model that also outputs editable SVG/HTML structure",
+        "score": 0.228,
+        "date": "2026-11-30",
+        "url": "https://dev.to/sherotree/make-the-agent-use-the-existing-select-primitive-not-a-native-select-restyle-or-a-div-listbox-4i3h",
+        "title": "Make the agent use the existing Select primitive, not a native select restyle or a div listbox",
         "band": "related"
-      },
-      "cluster": "c1"
-    },
-    {
-      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-      "source": "WIRED",
-      "category": "render",
-      "published_iso": "2026-12-08T17:00:00.000Z",
-      "excerpt": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-      "og_image": "https://media.wired.com/photos/6b17e3639a266a7cd6029ef0/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.png"
-    },
-    {
-      "title": "Google's Nano Banana 3 can generate transparent images",
-      "url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
-      "source": "Engadget",
-      "category": "render",
-      "published_iso": "2026-12-08T17:00:00+00:00",
-      "excerpt": "Google's AI-powered image generator now supports layers as well as transparent images.",
-      "og_image": "https://www.engadget.com/img/gallery/googles-nano-banana-3-can-generate-transparent-images/l-intro-1796748849.jpg",
-      "history_match": {
-        "score": 0.167,
-        "date": "2026-11-19",
-        "url": "https://www.figma.com/release-notes/?title=generate-multiple-images-from-a-single-prompt",
-        "title": "Generate multiple images from a single prompt",
-        "band": "related"
-      },
-      "cluster": "c1"
-    },
-    {
-      "title": "Create comics with Gemini Notebook",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
-      "source": "Google",
-      "category": "render",
-      "published_iso": "2026-12-08T17:00:00Z",
-      "excerpt": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_comics_2784x1566.max-1440x810.png",
-      "history_match": {
-        "score": 0.412,
-        "date": "2026-11-17",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/",
-        "title": "Transform notes, research, and sources into interactive sites with Gemini Notebook",
-        "band": "likely-repeat"
       }
     },
     {
-      "title": "Canva's new AI agent can design across its entire platform",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "source": "The Verge",
-      "category": "workflow",
-      "published_iso": "2026-12-08T18:00:00+00:00",
-      "excerpt": "Cora is an upgrade over Canva’s AI assistant.",
-      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "history_match": {
-        "score": 0.176,
-        "date": "2026-12-05",
-        "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-        "title": "How we secure Figma’s multiplayer agent platform",
-        "band": "related"
-      },
-      "cluster": "c5"
-    },
-    {
-      "title": "Canva unveils 'breakthrough' new AI assistant Cora",
-      "url": "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year",
-      "source": "Creative Bloq",
-      "category": "figma",
-      "published_iso": "2026-12-08T18:00:00Z",
-      "excerpt": "Cora is the company's new \"next-generation creative partner\".",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/YyEJa6FtBQLW4LK9WbpRxS-2560-80.png",
-      "cluster": "c5"
-    },
-    {
-      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
-      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
-      "source": "The Decoder",
-      "category": "workflow",
-      "published_iso": "2026-12-07T20:39:38+00:00",
-      "excerpt": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though.",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title-1200x675.png"
-    },
-    {
-      "title": "제품 사진 한 장으로 유사 디자인 찾는다…디자인진흥원·특허정보원 'AI 검색' 맞손",
-      "url": "https://www.etnews.com/20261207000164",
-      "source": "전자신문",
-      "category": "workflow",
-      "published_iso": "2026-12-07T10:49:47+09:00",
-      "excerpt": "한국디자인진흥원이 한국특허정보원과 제품 사진 한 장으로 비슷한 디자인을 찾아주는 인공지능(AI) 검색 서비스를 개발한다. 양 기관은 이같은 내용의 디자인 관련 지식재산(IP)·산업 정보 연계와 활용을 위한 업무협약(MOU)을 체결했다. 각각 보유한 디자인·IP 정보를 함께 쓰는 체계를 만들고, AI 등을 접목한 디자인 정보서비스로 산업 경쟁력을 끌어올리겠다는 취지다. 협약의 핵심은 이미지 기반 유사 디자인 검색이다. 한국디자인진흥원의 디자인 산",
-      "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.fde675fc105047e5b8551dc485dfded4_P1.jpeg"
-    },
-    {
-      "title": "The human-centered approach designers bring to AI evals",
-      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
-      "source": "UX Collective",
-      "category": "figma",
-      "published_iso": "2026-12-08T05:16:32Z",
-      "excerpt": "Designers should help define what 'good' means in AI evals — task completion, accuracy, safety, edge cases and consistent experience — instead of being brought in only after developers and PMs set the criteria.",
-      "og_image": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
-    },
-    {
-      "title": "How To Make Your Design System Documentation AI-Ready",
-      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-      "source": "Smashing Magazine",
-      "category": "tokens",
-      "published_iso": "2026-12-08T10:00:00Z",
-      "excerpt": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
-      "og_image": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+      "title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
+      "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+      "source": "The Defiant",
+      "category": "render",
+      "published_iso": "2026-12-09T20:45:04Z",
+      "excerpt": "Midjourney says its new V9 image models handle longer prompts and render paragraph-length text, with live previews and 4K upscaling; the redesigned site is rolling out gradually. (Off-list: no on-list render outlet covered it yet; time from outlet RSS pubDate, page is Cloudflare-gated - verify V9 details against Midjourney before carding.)",
+      "og_image": "https://cdn.sanity.io/images/6oftkxoa/production/21eb4036c51afbdf3b1ccc722dc7b9fbed1874c0-2048x1152.webp?fm=webp&q=85",
       "history_match": {
         "score": 0.162,
-        "date": "2026-12-05",
-        "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-        "title": "How to prevent drift in your design system",
+        "date": "2026-11-27",
+        "url": "https://ascii.jp/en/elem/000/004/454/4454596/",
+        "title": "Midjourney Unveils 'Niji V8' Anime Image Generation AI",
         "band": "related"
       }
+    },
+    {
+      "title": "Pixar's RenderMan 28 brings Toy Story 5 rendering to VFX pipelines",
+      "url": "https://www.creativebloq.com/news/pixars-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines",
+      "source": "Creative Bloq",
+      "category": "render",
+      "published_iso": "2026-12-08T23:16:57Z",
+      "excerpt": "RenderMan 28 makes XPU the default engine, GPU-accelerates its AI denoiser (trained on ILM, Pixar and Disney Animation data, with new training sets) for interactive denoising, and adds Gaussian splat rendering. AI is one feature among several; possible movies overlap.",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/c8i3MNetZheS4UP88MXqzX-1998-80.jpg"
+    },
+    {
+      "title": "This Blender Tool Makes Full-Body Character Posing Easier",
+      "url": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/",
+      "source": "80 Level",
+      "category": "render",
+      "published_iso": "2026-12-09T15:13:00Z",
+      "excerpt": "Blaze AutoPose 2.0 brings Cascadeur-style AI-driven posing into Blender: drag any body part and the model adjusts the rest of the rig, with a new Puppet Mode and improved posing model; works with Rigify, Auto-Rig Pro and Mixamo rigs.",
+      "og_image": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
     },
     {
       "title": "Tripo H3.5 AI updates 3D asset fidelity and printability",
       "url": "https://develop3d.com/ai/tripo-h3-5-ai-updates-3d-asset-fidelity-and-printability/",
       "source": "DEVELOP3D",
       "category": "cad",
-      "published_iso": "2026-12-07T15:06:12+00:00",
-      "excerpt": "Tripo AI launches H3.5 a print-ready, true-fidelity, frontier 3D-native foundation model impoving 3D assets fidelity and printability",
+      "published_iso": "2026-12-07T15:06:12Z",
+      "excerpt": "Tripo AI launches H3.5, a print-ready, 3D-native foundation model aimed at higher asset fidelity and printability. Note: H3.5 was previewed at Formnext and carded earlier (VoxelMatters) - this is the launch follow-up.",
       "og_image": "https://develop3d.com/wp-content/uploads/2026/12/Tripo-AI.png",
       "history_match": {
-        "score": 0.371,
-        "date": "2026-11-18",
-        "url": "https://www.voxelmatters.com/tripo-ai-previews-its-h3-5-model-and-polipop-agent-for-3d-printing-at-formnext/",
-        "title": "Tripo AI previews its H3.5 model and Polipop agent for 3D printing at Formnext",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Tripo AI's Polipop, an AI agent, takes AI 3D generation into functional parts",
-      "url": "https://www.voxelmatters.com/tripo-ais-polipop-an-ai-agent-takes-ai-3d-generation-into-functional-parts/",
-      "source": "VoxelMatters",
-      "category": "cad",
-      "published_iso": "2026-12-07T08:34:00Z",
-      "excerpt": "Tripo AI's beta agent Polipop combines its H3.5 generative 3D model with language-model CAD skills to turn an idea into a printable part with modeled dimensions; physics simulation is next, with engineering-part prototypes expected in 6-12 months.",
-      "og_image": null,
-      "history_match": {
-        "score": 0.406,
+        "score": 0.48,
         "date": "2026-11-18",
         "url": "https://www.voxelmatters.com/tripo-ai-previews-its-h3-5-model-and-polipop-agent-for-3d-printing-at-formnext/",
         "title": "Tripo AI previews its H3.5 model and Polipop agent for 3D printing at Formnext",
@@ -175,109 +88,170 @@
       }
     },
     {
-      "title": "Vizcom CEO: AI로 실패 빨리 경험…디자인 본질 변하지 않을 것 [인터뷰]",
-      "url": "https://www.sedaily.com/article/20124295",
-      "source": "서울경제",
-      "category": "cad",
-      "published_iso": "2026-12-08T17:57:32+09:00",
-      "excerpt": "인공지능(AI)이 발전하면 디자이너가 창의성을 발휘할 영역이 좁아질 것이라는 게 요즘 디자인 업계 전반에서 커지고 있는 우려다. 하지만 조던 테일러 비즈컴(Vizcom) 대표의 생각은 다르다. AI가 반복 작업을 덜어주면 디자이너는 더 많은 아이디어를 실험할 수 있고,",
-      "og_image": "https://wimg.sedaily.com/news/cms/2026/12/08/news-p.v1.20261208.ac18ae476be04ef0b6ca8cd720c00565_Z1.png"
-    },
-    {
-      "title": "nurb Releases Free iPhone and iPad App for Designing 3D Printable Parts Through AI Chat",
-      "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
+      "title": "Hi3D AI V3.0 Flash Generates 3D Models in 18 Seconds for Under a Cent",
+      "url": "https://3dprintingindustry.com/news/hi3d-ai-v3-0-flash-generates-3d-models-in-18-seconds-for-under-a-cent/",
       "source": "3D Printing Industry",
       "category": "cad",
-      "published_iso": "2026-12-08T16:26:37+00:00",
-      "excerpt": "nurb has released version 1.2.0 of its free iPhone and iPad app, which lets users request 3D printable parts from an AI agent by typing, dictating or sending a photo, then view the result in 3D.",
-      "og_image": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg",
+      "published_iso": "2026-12-09T14:10:40Z",
+      "excerpt": "Hi3D's V3.0 Flash model turns a reference image into a 3D model in about 18 seconds for under a cent, targeting the upstream image-to-model bottleneck in desktop 3D printing.",
+      "og_image": "https://3dprintingindustry.com/app/uploads/2026/12/20261205-002556.jpg",
       "history_match": {
-        "score": 0.194,
-        "date": "2026-12-01",
-        "url": "https://thenextweb.com/news/meshy-agent-desktop-app-3d-printing-moving-parts",
-        "title": "Meshy's AI agent turns a sentence into a 3D-printable toy with moving parts",
+        "score": 0.168,
+        "date": "2026-12-05",
+        "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+        "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
         "band": "related"
       }
     },
     {
-      "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
-      "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/",
-      "source": "Dezeen",
+      "title": "HP expands AI workstation range and builds out MCP CAD skills",
+      "url": "https://aecmag.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills/",
+      "source": "AEC Magazine",
       "category": "cad",
-      "published_iso": "2026-12-07T15:30:00+00:00",
-      "excerpt": "To build a design around its AI platform, Muse, Meta recruited two former Apple design execs. Here, they detail the device's design and the importance of hardware in making AI mainstream.",
-      "og_image": "https://static-2026.dezeen.com/uploads/2026/12/muse-charm-_dezeen_2364_sq.jpg",
+      "published_iso": "2026-12-09T18:45:36Z",
+      "excerpt": "HP's new ZBook Ultra G3a 14-inch and Z2 Mini G3a run CAD, local LLMs up to ~300B params and an MCP server on one machine (up to 192GB unified memory); Perplexity Computer comes preinstalled and Autodesk Fusion users get AI workflows via Autodesk's MCP connector plus HP-exclusive skills. Possible gadgets overlap.",
+      "og_image": "https://aecmag.com/wp-content/uploads/2026/12/HPZ2.jpg",
       "history_match": {
-        "score": 0.158,
-        "date": "2026-11-17",
-        "url": "https://www.figma.com/blog/1password-figma-make/",
-        "title": "How 1Password uses Figma Make to design for trust and certainty",
+        "score": 0.173,
+        "date": "2026-11-26",
+        "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "title": "MCP servers can now ship skills, run tasks, and more with Claude",
         "band": "related"
       }
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "category": "cad",
+      "published_iso": "2026-12-09T16:00:00Z",
+      "excerpt": "OpenAI's Astra agents, given Mazda's design rules as Codex skills, iterated a crash-can shape in Siemens NX/HyperMesh and found a design absorbing nearly 2x the energy of the blank at lower weight, and worked on aero drag of the face-upper panel. Off-list (openai.com) design-org AX case study with numbers; OpenAI pages may lack og:image (this one has one). Note science section carded an Astra math story.",
+      "og_image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "ARES CAD - Mind-Blowing DWG AI Workflows - ChatGPT, Claude and Gemini",
+      "url": "https://architosh.com/2026/12/ares-cad-mind-blowing-dwg-ai-workflows-chatgpt-claude-and-gemini/",
+      "source": "Architosh",
+      "category": "cad",
+      "published_iso": "2026-12-08T14:10:13Z",
+      "excerpt": "Graebert's new MCP-based AI for ARES Commander lets ChatGPT, Claude and Gemini agents edit and create 2D/3D DWG geometry from natural language, images, PDFs and hand sketches, as part of a four-pillar AI strategy against AutoCAD. Off-list (architosh.com).",
+      "og_image": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg"
+    },
+    {
+      "title": "The next generation of Revit is not Revit",
+      "url": "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit/",
+      "source": "AEC Magazine",
+      "category": "cad",
+      "published_iso": "2026-12-08T07:18:15Z",
+      "excerpt": "Snaptrude set out to build a cloud Revit alternative, but AI sent it elsewhere: the product is now split into Program/Design/BIM/Present environments driven by specialist AI agents. Note: Snaptrude agent was carded 2026-10-30 - this is an in-depth review follow-up.",
+      "og_image": "https://aecmag.com/wp-content/uploads/2026/11/Snaptrude-1.jpg",
+      "history_match": {
+        "score": 0.169,
+        "date": "2026-11-20",
+        "url": "https://aecmag.com/bim/pliera-a-new-bim-2-0/",
+        "title": "Pliera: a new BIM 2.0",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Graphisoft and the next chapter of BIM",
+      "url": "https://aecmag.com/bim/graphisoft-and-the-next-chapter-of-bim/",
+      "source": "AEC Magazine",
+      "category": "cad",
+      "published_iso": "2026-12-08T08:44:56Z",
+      "excerpt": "At Graphisoft Ignite, a new Archicad release shipped with AI tools that work directly on the BIM model, running on an AI platform shared across Nemetschek brands (Allplan, Vectorworks, Graphisoft).",
+      "og_image": "https://aecmag.com/wp-content/uploads/2026/11/AI_Assistant.jpg"
     },
     {
       "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
       "url": "https://www.worldlabs.ai/blog/atlas-paper",
       "source": "World Labs",
       "category": "vr",
-      "published_iso": "2026-12-08T17:00:00Z",
-      "excerpt": "Atlas is an autoregressive diffusion model that unifies generation and reconstruction through view synthesis.",
+      "published_iso": "2026-12-08T00:00:00Z",
+      "excerpt": "World Labs (now part of AMD) publishes the Atlas technical report: a 14B framewise autoregressive diffusion world model that unifies 3D reconstruction and generation through view synthesis, with code and weights planned for early 2027. Note: Atlas realtime (Frameboy) was carded in games earlier. Page gives date only (December 8, 2026).",
       "og_image": "https://worldlabs.ai/images/atlas-paper/social-card.jpg"
+    },
+    {
+      "title": "Introducing Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "source": "Niantic Spatial",
+      "category": "vr",
+      "published_iso": "2026-12-08T18:00:00Z",
+      "excerpt": "Niantic Spatial's Vega is a real-world foundation model that turns phone, 360, LiDAR, drone and satellite captures into metric-scale splats, aligned meshes and 4D representations of places, plus visual localization. Off-list; spatial-capture angle for architecture/XR designers.",
+      "og_image": "https://lh3.googleusercontent.com/OKSxLTgCE3gge7CZ11aoC02hmr-yos8CpWbCoEvhR_aWIrYHaeJT6EYLUmxpQopW0fPcdmG3CNTERdFn6tdDr09fJgV74JAZheuu6Tq91Pgm-sk"
+    },
+    {
+      "title": "This AI-proof font scrambles words into gibberish",
+      "url": "https://www.fastcompany.com/91652281/this-ai-proof-font-scrambles-words-into-gibberish",
+      "source": "Fast Company",
+      "category": "workflow",
+      "published_iso": "2026-12-07T11:30:00Z",
+      "excerpt": "Public Letters' Sans AI looks like a Courier-style typewriter face to people but scrambles the underlying plaintext letters so AI crawlers can't scrape it; available in four weights and as a Chrome extension. (Fetched via r.jina.ai - FC blocks curl.)",
+      "og_image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_1920,q_auto/wp-cms-2/2026/12/p-1-91652281-sans-ai-font.jpg"
+    },
+    {
+      "title": "The AI bookcase that will make you want to have a lot more books",
+      "url": "https://www.fastcompany.com/91652710/the-ai-bookcase-that-will-make-you-want-to-have-a-lot-more-books",
+      "source": "Fast Company",
+      "category": "workflow",
+      "published_iso": "2026-12-07T12:00:00Z",
+      "excerpt": "Modem's Oracle Shelf, designed by Phil Procter with Good Stuff, uses built-in cameras and AI to read spines, catalog and locate every book, and answers questions through a voice e-ink handheld. AI product-design piece; weaker design-workflow fit.",
+      "og_image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_1920,q_auto/wp-cms-2/2026/12/p-1-91652710-oracle-bookshelf.jpg"
+    },
+    {
+      "title": "Manage AI credits in Figma",
+      "url": "https://www.youtube.com/watch?v=_rVt6OY0vrw",
+      "source": "Figma",
+      "category": "social",
+      "published_iso": "2026-12-09T16:30:07Z",
+      "excerpt": "Figma's admin walkthrough of AI credits: subscription vs pay-as-you-go credits, who can use paid credits, Enterprise billing-group defaults and allocations, handling requests for more, and monitoring usage.",
+      "og_image": "https://i.ytimg.com/vi/_rVt6OY0vrw/maxresdefault.jpg",
+      "history_match": {
+        "score": 0.195,
+        "date": "2026-11-18",
+        "url": "https://www.figma.com/release-notes/?title=manage-an-allowlist-of-approved-oauth-apps-including-mcp-clients",
+        "title": "Manage an allowlist of approved OAuth apps, including MCP clients",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Sneaky AI Breakthroughs Everybody Missed",
+      "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
+      "source": "Matt Wolfe",
+      "category": "social",
+      "published_iso": "2026-12-09T15:30:31Z",
+      "excerpt": "Matt Wolfe rounds up under-the-radar AI tools: LongCat Video Avatar 1.6, AI-generated 3D worlds (ABot-World), room-transforming virtual environments, a hands-on test of FLUX 3.1 (already carded 12-05) and humanoid motion copying.",
+      "og_image": "https://i.ytimg.com/vi/Bf2pAcn394M/maxresdefault.jpg"
+    },
+    {
+      "title": "Build Your Student Portfolio: From Sketch to Final Social Asset | Adobe Creative Cloud",
+      "url": "https://www.youtube.com/watch?v=8Yz6AavLSyg",
+      "source": "Adobe Creative Cloud",
+      "category": "social",
+      "published_iso": "2026-12-09T21:55:36Z",
+      "excerpt": "Designer Annika Hansteen-Izora and student AJ Bielski take a logo sketch to a social post: Illustrator's Concept to Vector vectorizes the sketch, Photoshop Harmonize blends a product mockup, and Premiere Generative Media makes custom audio.",
+      "og_image": "https://i.ytimg.com/vi/8Yz6AavLSyg/maxresdefault.jpg",
+      "history_match": {
+        "score": 0.184,
+        "date": "2026-12-07",
+        "url": "https://ideogram.ai/features/adobe-illustrator/",
+        "title": "Ideogram for Adobe Illustrator: generate vectors and images",
+        "band": "related"
+      }
     }
   ],
   "dedup": {
-    "dropped": 2,
-    "kept": 17,
+    "dropped": 0,
+    "kept": 20,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 9,
-    "same_story_pairs": [
-      [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-        "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
-        0.412
-      ],
-      [
-        "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
-        "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
-        0.434
-      ],
-      [
-        "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-        "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year",
-        0.303
-      ]
-    ]
+    "review": 8,
+    "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-09",
-      "title": "Voice Chat with Agents",
-      "url": "https://cursor.com/changelog/voice-chat"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Berrypicking still beats the single answer for search, even in the world of AI",
-      "url": "https://uxdesign.cc/berrypicking-still-beats-the-single-answer-for-search-even-in-the-world-of-ai-6d7174099500"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Native is a floor, not a ceiling",
-      "url": "https://uxdesign.cc/native-is-a-floor-not-a-ceiling-09bc4f27ddce"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Agent Harness: Definition",
-      "url": "https://www.nngroup.com/articles/agent-harness/"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Tell Your Story with Seedance 2.5 | Adobe Firefly",
-      "url": "https://www.youtube.com/watch?v=dGEv6re6uYI"
-    },
     {
       "date": "2026-11-10",
       "title": "AI companies are offering architects six figures for CAD files; have you been approached?",
@@ -1002,6 +976,31 @@
       "date": "2026-12-08",
       "title": "우아한형제들, AI로 디자인·개발 간극 좁힌다",
       "url": "https://www.etnews.com/20261207000319"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "nurb Releases Free iPhone and iPad App for Designing 3D Printable Parts Through AI Chat",
+      "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "The human-centered approach designers bring to AI evals",
+      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Canva's new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
     }
   ]
 }

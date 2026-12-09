@@ -1,7 +1,32 @@
-{"date":"2026-12-09","section":"movies","media":[
-{"id":"ml-motion-inbetweener","type":"video","src":"pipeline/media/ml-motion-inbetweener.mp4","poster":"pipeline/media/ml-motion-inbetweener.jpg"},
-{"id":"syntheyes-2027-headtrack","type":"video","src":"pipeline/media/syntheyes-2027-headtrack.mp4","poster":"pipeline/media/syntheyes-2027-headtrack.jpg"},
-{"id":"vidu-s3-realtime-video","type":"image","src":"pipeline/media/vidu-s3-realtime-video.jpg"},
-{"id":"holywater-tech-pictures","type":"image","src":"pipeline/media/holywater-tech-pictures.jpg"},
-{"id":"trueshort-goodwatch-kids","type":"image","src":"pipeline/media/trueshort-goodwatch-kids.jpg"}
-]}
+{
+  "date": "2026-12-10",
+  "section": "movies",
+  "media": [
+    {
+      "id": "stanislavsky-bekmambetov-platform",
+      "type": "image",
+      "src": "pipeline/media/stanislavsky-bekmambetov-platform.png"
+    },
+    {
+      "id": "youtube-likeness-detection-all",
+      "type": "image",
+      "src": "pipeline/media/youtube-likeness-detection-all.jpg"
+    },
+    {
+      "id": "arcos-labs-style-royalty",
+      "type": "image",
+      "src": "pipeline/media/arcos-labs-style-royalty.jpg"
+    },
+    {
+      "id": "microdrama-ai-shift-reelshort",
+      "type": "video",
+      "src": "pipeline/media/microdrama-ai-shift-reelshort.mp4",
+      "poster": "pipeline/media/microdrama-ai-shift-reelshort.jpg"
+    },
+    {
+      "id": "legend-lore-audience-ai",
+      "type": "image",
+      "src": "pipeline/media/legend-lore-audience-ai.jpg"
+    }
+  ]
+}

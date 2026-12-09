@@ -1,6 +1,30 @@
-{"date":"2026-12-09","section":"marketing","media":[
-{"id":"adora-creative-agent-beta","type":"image","src":"pipeline/media/adora-creative-agent-beta.jpg"},
-{"id":"coupang-ai-thumbnail-video","type":"image","src":"pipeline/media/coupang-ai-thumbnail-video.png"},
-{"id":"invoca-ai-agent-lead-ab-test","type":"image","src":"pipeline/media/invoca-ai-agent-lead-ab-test.jpg"},
-{"id":"ga-ask-advisor-2026-review","type":"image","src":"pipeline/media/ga-ask-advisor-2026-review.png"}
-]}
+{
+  "date": "2026-12-10",
+  "section": "marketing",
+  "media": [
+    {
+      "id": "cafe24-chatgpt-ads-console",
+      "type": "image",
+      "src": "pipeline/media/cafe24-chatgpt-ads-console.jpg"
+    },
+    {
+      "id": "openai-chatgpt-hero-image-ads",
+      "type": "image",
+      "src": "pipeline/media/openai-chatgpt-hero-image-ads.jpg"
+    },
+    {
+      "id": "botify-agent-journeys-replay",
+      "type": "image",
+      "src": "pipeline/media/botify-agent-journeys-replay.jpg"
+    },
+    {
+      "id": "bigged-meta-creative-predict",
+      "type": "svg"
+    },
+    {
+      "id": "google-search-research-ads-pilot",
+      "type": "image",
+      "src": "pipeline/media/google-search-research-ads-pilot.jpg"
+    }
+  ]
+}

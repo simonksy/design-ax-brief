@@ -14921,6 +14921,148 @@
           "x": "要在HomeView上使用AI应用，需要运行iOS 27.3的iPhone以及搭载27.3软件的HomeView。预计27.3软件更新最快将于下周推出。"
         }
       ]
+    },
+    "gadgets/rivian-claude-openai-voice": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "t": "p",
+          "x": "在汽车厂商竞相为车辆加入AI功能之际，Rivian引入了业内最有分量的两家公司：OpenAI和Anthropic。该公司今天宣布，将把这两家AI实验室的模型——OpenAI的GPT-Live语音模型和Anthropic的Claude——整合进自家的Rivian Intelligence软件平台。"
+        },
+        {
+          "t": "p",
+          "x": "驾驶者可以与Claude自然对话，处理生产力任务和日常事务，例如总结并发送工作消息、把食品加入数字购物车或规划周末活动。Rivian的语音助手将用GPT-Live处理更流畅的对话式请求，新的Starbucks集成还能让驾驶者用语音点咖啡。"
+        },
+        {
+          "t": "p",
+          "x": "Rivian还宣布，其自研的RAP1（Rivian Autonomy Processor）芯片已进入量产。Rivian估计，该芯片的神经网络引擎每秒可执行800万亿次运算（TOPS），而其第三代计算模块借助数据稀疏性可达到1,600 INT8 TOPS。"
+        },
+        {
+          "t": "p",
+          "x": "Rivian已在员工车辆上测试这款新芯片，并计划于2027年向客户推出。其STAR Inference Card将RAP1芯片直接装入数据中心服务器机架，构建1:1的测试环境，用于训练和验证自动驾驶的边缘场景。"
+        }
+      ]
+    },
+    "gadgets/hp-elitepad-ai-tablet": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ElitePad-G2i-AI-PC-01.jpg?w=864",
+          "cap": "放在素白桌面上的HP ElitePad G2i平板侧面。"
+        },
+        {
+          "t": "p",
+          "x": "HP周三在Amplify大会上发布了一系列新品，重点是AI软件和高性能PCs。价格信息尚未公布。"
+        },
+        {
+          "t": "p",
+          "x": "ElitePad 1000 G2发布至今已有十多年。如今，HP的商务平板产品线以13-inch ElitePad G2i重新回归。HP称，凭借Intel Core Ultra芯片和均热板散热，它是移动中处理AI-assisted工作流的可行选择。它可连接智能笔和键盘保护套，还配有适用于恶劣环境的加固保护套。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-EliteBook-X-G3-01.jpg?w=864",
+          "cap": "HP EliteBook X G3i（右）及其2-in-1版本EliteBook X Flip G3i（左）。"
+        },
+        {
+          "t": "p",
+          "x": "14-inch EliteBook X G3i定位为面向智能体AI软件的商务入门机型，并搭载新的HP Wolf AI沙箱安全软件。可翻转的EliteBook X Flip G3i规格几乎相同。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.cnet.com/wp-content/uploads/sites/2/HP-ZBook-Ultra-G3a-and-Z2-Mini-G3-02.jpg?w=864",
+          "cap": "HP ZBook Ultra G3a（左）与HP Z2 Mini G3（右）。"
+        },
+        {
+          "t": "p",
+          "x": "14-inch AMD-based工作站ZBook Ultra G3a最高配备192GB内存（RAM），旨在让重度AI用户在本地运行多个LLMs。HP新的Dynamic Compute软件可让运行多个AI智能体的用户把繁重任务分配到多台本地电脑上。"
+        }
+      ]
+    },
+    "gadgets/google-home-gemini-pet-memory": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/nest-cam-usb-c-adapter-4.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "t": "p",
+          "x": "最新的Google Home更新正在推送，带来更多Gemini、Nest和应用方面的更新。Google Wallet中的Home钥匙已广泛上线，与AI智能体的Home MCP集成也在改进。"
+        },
+        {
+          "t": "p",
+          "x": "Google Home现在支持通过Gemini for Home保存信息。你可以让它记住关键信息，例如狗狗的名字、家中某些物品的位置，还可以为不同用户设定默认设置。这些信息可用于“个人摄像头搜索”，例如（按名字）查找狗狗的位置，或查看车是否停在车道上。"
+        },
+        {
+          "t": "p",
+          "x": "该功能仅限美国的Google Home Premium订阅用户，但Gemini for Home将从12月15日起扩展至巴西、哥伦比亚、印度、新加坡、韩国和台湾。"
+        },
+        {
+          "t": "p",
+          "x": "修复内容包括：减少Nest Cam和Doorbell设备在Google Home应用中出现的“Live video unavailable”错误，尤其是在同时显示多个摄像头画面图块时。Nest Thermostat用户现在可以查看预估节能量（仅限US和加拿大），并在HVAC系统断电时收到提醒。"
+        }
+      ]
+    },
+    "gadgets/edifier-lolli-spark-earbuds": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-1024x576.png",
+          "cap": "Edifier Lolli Spark耳机"
+        },
+        {
+          "t": "p",
+          "x": "Edifier在中国推出Lolli Spark耳机，这是首款在传统Bluetooth之外支持NearLink连接的第三方品牌入耳式耳机。其在JD.com的售价为379元（$56）。"
+        },
+        {
+          "t": "p",
+          "x": "HiSilicon音频芯片同时支持Bluetooth 6.0和NearLink SLE 2.0。Edifier称，在NearLink模式下，传输距离最远可达100米，并可通过L2HC 4.0编解码器以2.3Mbps速率传输48kHz/24-bit无损音频。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gizmochina.com/wp-content/uploads/2026/12/edifier-lolli-spark-earbuds-2.png",
+          "cap": "Edifier Lolli Spark耳机"
+        },
+        {
+          "t": "p",
+          "x": "自适应ANC最多可降低50dB环境噪声，AI-assisted降噪功能可在通话时将人声与背景噪声分离。在Bluetooth模式下关闭ANC时，续航约为11小时（配合充电盒为36小时）。"
+        },
+        {
+          "t": "p",
+          "x": "Edifier集成了多项AI软件功能，包括由Doubao和DeepSeek语言模型驱动的翻译工具和Q&A功能。耳机为IP54-rated，提供Jade Black、Pearl White和Sky Blue配色。"
+        }
+      ]
+    },
+    "gadgets/nothing-ear-note-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+        },
+        {
+          "t": "p",
+          "x": "内存和零部件价格上涨拖慢智能手机市场，Nothing借首款AI设备拓展业务：一副售价$199、可录音并转写会议的耳机，进入已有Plaud、Pocket等笔记产品的领域。"
+        },
+        {
+          "t": "p",
+          "x": "CEO Carl Pei表示，Nothing希望为专业消费者打造情境化产品，因此选择现有形态而非吊坠：“不要让用户去学习一个每天都得佩戴、每天都得充电的全新东西。”"
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg?w=680",
+          "cap": "Image Credits: Nothing"
+        },
+        {
+          "t": "p",
+          "x": "铝制外壳形似方正的复古磁带录音机，配有Talk和Record按键；其Super Mics可拾取最远5米（16英尺）外的声音。配套应用Essential（iOS、Android、Mac、web）可转写、总结会议并识别待办事项，提供六种摘要模板。通话时有指示灯和提示音表明正在录音，但并无机制阻止在未经同意的情况下录下面对面对话。"
+        },
+        {
+          "t": "p",
+          "x": "外壳以512 MB存储53小时录音，充一次电可录音28小时。Nothing将为Essential推出MCP集成，并宣布与Granola合作。定价$199（£179），每月含300分钟免费转写；订阅方案为每年$69.99（1,200分钟）或每年$149.99（无限），首发购买者可免费享受12个月无限使用。"
+        }
+      ]
     }
   }
 }

@@ -1,21 +1,31 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "section": "gadgets",
   "media": [
     {
-      "id": "nothing-ear-note-launch",
+      "id": "samsung-gentlemonster-glasses-launch",
       "type": "image",
-      "src": "pipeline/media/nothing-ear-note-launch.jpg"
+      "src": "pipeline/media/samsung-gentlemonster-glasses-launch.png"
     },
     {
-      "id": "dex-pro-language-camera",
+      "id": "rivian-claude-openai-voice",
       "type": "image",
-      "src": "pipeline/media/dex-pro-language-camera.jpg"
+      "src": "pipeline/media/rivian-claude-openai-voice.jpg"
     },
     {
-      "id": "amazon-rivr-delivery-robots",
+      "id": "hp-elitepad-ai-tablet",
       "type": "image",
-      "src": "pipeline/media/amazon-rivr-delivery-robots.jpg"
+      "src": "pipeline/media/hp-elitepad-ai-tablet.jpg"
+    },
+    {
+      "id": "google-home-gemini-pet-memory",
+      "type": "image",
+      "src": "pipeline/media/google-home-gemini-pet-memory.jpg"
+    },
+    {
+      "id": "edifier-lolli-spark-earbuds",
+      "type": "image",
+      "src": "pipeline/media/edifier-lolli-spark-earbuds.png"
     }
   ]
 }

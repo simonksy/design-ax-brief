@@ -15354,6 +15354,138 @@
           "x": "使用Runway后，概念迭代速度提高25–30%。节省下来的时间被重新投入到更多方案变体、每个项目更多影片以及每个团队更多项目中。"
         }
       ]
+    },
+    "design/figma-pm-ai-toolkit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "在播客“How I AI”中，Figma PM Ezra Mechaber向主持人Claire Vo介绍了PM OS——他与Lawrence Luk、Jinen Kamdar一起为Figma的PMs打造的共享AI工具包，包含31项技能。它起初只是一个简单的代码库，指令是：“You’re the PM’s chief of staff. You know their work.” 每位PM都能下载同一套配置；在一次团队外出会议上，所有PM都安装了它，动手改造，并毫不客气地吐槽。如今工程经理和数据科学家也在使用各自的版本。"
+        },
+        {
+          "t": "p",
+          "x": "他偏爱的技能包括：为文档添加合适审阅者的组织架构查询；Ezra一天运行六次、从Slack中拉取待定决策的“what’s up”技能；借助Figma MCP服务器的FigJam工作坊模板生成器；以及基于职级阶梯的辅导技能。"
+        },
+        {
+          "t": "p",
+          "x": "Ezra主要在Codex中工作，他给智能体配了专属测试账号，让它按FigJam中的说明进行缺陷集中排查，并把结果写回白板。他还在Jev模型上做了一个写作助手原型：每当你停止打字，它就会填补“TK”空缺，并用你的资料库为论点提供支撑。他说，AI表现失常时，往往是指令写得不好：开个新对话，继续往前走。"
+        }
+      ]
+    },
+    "design/graebert-ares-dwg-mcp": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.44.34-PM.jpg",
+          "cap": "搭载MCP服务器的ARES Commander 2027。借助Claude，可以指挥ARES Commander根据一份标注尺寸的2D-only 技术产品说明页和图片，完整建模并生成一辆3D 自行车。"
+        },
+        {
+          "t": "p",
+          "x": "德国Graebert为其对标AutoCAD的DWG CAD软件ARES Commander发布了新的AI技术。其四大支柱战略涵盖从AI智能体根据自然语言、图片、PDFs和手绘草图编辑与创建2D和3D DWG几何体，到企业级自动化。"
+        },
+        {
+          "t": "p",
+          "x": "在七个示例中，通过MCP连接的Claude用约20分钟根据标注尺寸的2D图纸构建了3D DWG自行车模型，把一张平面图图片转换成含剖面和室内视图的完整DWG平面图，搭建了产品配置器，并在40分钟内根据卫星影像完成地形测绘图。"
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/ARES-Sat.jpg",
+          "cap": "ARES Commander可将卫星影像与导入的测量数据结合，在40分钟内生成包含树木数据、明细表、场地剖面等内容的完整地形测绘图。"
+        },
+        {
+          "t": "p",
+          "x": "四大支柱分别是：内置助手A3；今年秋季发布的桌面MCP连接器，支持Codex by ChatGPT、Google Antigravity（Gemini）、Claude Code、Devin Desktop和GitHub Copilot；即将推出的ARES Kudo云端MCP连接器，智能体可在无人参与的情况下处理多张图纸；以及将于2027年Q1推出的自动化服务器ARES Neo。"
+        },
+        {
+          "t": "video",
+          "yt": "5B99TQsEWzI"
+        }
+      ]
+    },
+    "design/niantic-vega-capture": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/nianticspatial-web-cdn/spatialplatform/uploads/ca7e5965134af15910e2cd44674abe85f16fb1bf.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Niantic Spatial推出面向物理AI的基础模型Vega，旨在以米级尺度重建客户现场，并在其中精确定位机器。它的空间重建速度比此前最先进水平快15×：一分钟的360°视频只需一分钟，25-acre 的无人机测绘不到两分钟；San Francisco的一个15-billion-Gaussian 泼溅模型在一个周末内建成。"
+        },
+        {
+          "t": "p",
+          "x": "Vega以前馈方式运行，从几何结构入手，在生成Gaussian 泼溅的同时产出精确的3D 网格。同一套权重可处理手机、360°、无人机和水下拍摄。在HorizonGS上，它比Spirula快16×，精修后LPIPS为0.152。对现场的频繁重扫可构建出反映变化的4D 图景。"
+        },
+        {
+          "t": "p",
+          "x": "在定位方面，Vega能在数秒内把扫描编译成紧凑的神经地图，在五项基准测试中平均定位误差最低，在无地图重定位（0.29 m）上排名第一，能将街景图像与航拍地图匹配，并在城市峡谷中胜过GPS。早期结果显示，现场可用纯文本搜索。Vega目前通过定制集成提供，计划于2027年1月全面上市。"
+        }
+      ]
+    },
+    "design/blaze-autopose-blender": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.80.lv/api/upload/meta/51381/images/6b19700453a2f/contain_1200x630.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Blaze AutoPose用起来与HumanIK相似，但采用AI-driven的方法，开发者认为它更接近直接在Blender中运行的Cascadeur的AutoPosing。它并不根据提示词生成动作：无需逐根手动调整骨骼，只要抓住并移动角色的某个部位，系统就会调整身体其余部分。你可以为结果打关键帧，也可以录制一段摆姿过程来制作动画。"
+        },
+        {
+          "t": "p",
+          "x": "只需极少设置，它即可兼容Rigify、Auto-Rig Pro、Mixamo以及自定义人形骨架，并将结果应用到骨架的FK控制器上。AutoPose 2.0新增了Puppet Mode、可及范围更广且姿势更自然的改进摆姿模型、Drag Sensitivity、Freeze、Start Fresh、Floor Collision、Plant Feet Between Keys、In-Betweens以及Pose Library。"
+        },
+        {
+          "t": "video",
+          "yt": "6PpnXDudmHc"
+        },
+        {
+          "t": "p",
+          "x": "局限在于：它在CPU上运行，不支持非人形骨架、手指或面部控制，最多允许16个约束槽。它需要Blender 4.5或更高版本；手指支持计划作为免费更新在2.5版本中加入。"
+        }
+      ]
+    },
+    "design/nanobanana3-image-control": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+        },
+        {
+          "t": "p",
+          "x": "今天我们推出 Nano Banana 3——迄今最好的图像模型，旨在让人们更精确地掌控自己的作品。它带来更细致的控制、透明背景、可靠的角色一致性以及高质量的多轮编辑。可以在不破坏版式的情况下更换海报标题，移动产品时光线自动调整，用精确的 hex 色值为素材重新上色，或导出透明背景的干净标志。"
+        },
+        {
+          "t": "video",
+          "yt": "Np09kWcQXzU"
+        },
+        {
+          "t": "p",
+          "x": "Nano Banana 3 借助空间理解，只需轻点、涂画或一句提示即可分离对象，还能把平面图像拆分为背景、对象和文字等独立图层。在 API 或 Google Flow 中请求 SVG 输出，即可获得可实时编辑的文字和感知场景的效果。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+          "cap": "透明背景贴纸"
+        },
+        {
+          "t": "p",
+          "x": "改进包括多轮一致性、主体一致性、文字渲染与本地化、原生 1K 和 2K 输出（可放大至 4K 和 8K ），以及借助多张参考图实现的品牌与风格控制。"
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+          "cap": "主体一致性"
+        },
+        {
+          "t": "p",
+          "x": "Adobe、Figma Weave、Comfy 和 Unreal Engine 等平台正在陆续接入。所有用 Nano Banana 3 生成或编辑的图像都带有不可察觉的 SynthID 水印和 C2PA Content Credentials。即日起在 Gemini 应用、Google Search、Google Flow、Gemini API 和 Google AI Studio 中面向全球陆续推出。"
+        }
+      ]
     }
   }
 }
