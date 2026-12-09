@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "issue": "AI 곡의 선, 저마다 긋는다",
+    "date": "2026.12.09",
+    "section": "MUSIC",
+    "accent": "#eb367f",
+    "note": "원문 5건 대조(Guardian은 403이라 12-08 enrichment 본문으로): 날짜를 원문 게재일로 고침(Deezer 12.07→11.30, Deezer 뉴스룸 RSS 확인 · YouTube 12.05→12.04 · Guardian/Suno/Ivors 12.08→12.07). 시간순 재배열. 수치 90%·43%·80% 이상(Suno custom mode)·2027년 시상 확인. YouTube 이미지는 12-05 story에서 이미 써서 stat으로, Guardian 사진은 로고 오버레이라 stat, 사진은 Suno 한 장만.",
+    "sources": [
+      "Music Week — Bad Bunny revealed as Deezer's most streamed artist of 2026 (2026.11.30)",
+      "YouTube Insider — How we're protecting and rewarding artists as AI changes music (2026.12.04)",
+      "Billboard — The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards (2026.12.07)",
+      "The Guardian — AI-generated music left unlabelled on major streaming platforms, industry report finds (2026.12.07)",
+      "TechCrunch — Suno wants to redefine what counts as AI-generated music with new label (2026.12.07)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 음악 · 11.30~12.07",
+      "thread": [
+        {
+          "d": "11.30",
+          "t": "결산 표시",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.4",
+          "t": "정산 제외",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.7",
+          "t": "시상 배제",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.7",
+          "t": "무표시",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        },
+        {
+          "d": "12.7",
+          "t": "사람 라벨",
+          "c": "#eb367f",
+          "s": "MUSIC"
+        }
+      ],
+      "thread_note": "AI 곡을 어디까지 AI로 볼지, 업계가 저마다 선을 긋는다",
+      "eyebrow": "흐름 · 음악",
+      "headline": "AI 곡의 선,\n저마다 긋는다",
+      "body": "한 건씩 보면 라벨 하나, 규칙 하나다. 이어 보면 표시·정산·시상·창작 도구가 여드레 새 서로 다른 기준을 내놨다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "quote",
+      "eyebrow": "2026.11.30",
+      "headline": "Deezer, 연말 결산에\nAI 표시",
+      "body": "My Deezer Year 2026은 자주 들은 앨범에 AI 생성 곡이 있으면 표시한다. 결산에 AI 라벨은 올해 처음이다.",
+      "foot": "2026.11.30",
+      "_src": "https://www.musicweek.com/digital/read/bad-bunny-revealed-as-deezer-s-most-streamed-artist-of-2026/095619",
+      "_id": "deezer-recap-ai-label",
+      "quote": "전 세계 압도적 다수가\n자신이 AI를 듣고 있는지\n알고 싶어 합니다",
+      "quote_by": "Azzedine Fall · Deezer 음악·문화 디렉터"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.04",
+      "headline": "YouTube,\n완전 AI 곡은 정산 밖",
+      "body": "YouTube가 완전 AI 곡을 구독 수익 배분에서 뺀다. 참여 가수의 목소리를 흉내 낸 AI 콘텐츠도 찾아 준다.",
+      "foot": "2026.12.04",
+      "_src": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "_id": "youtube-ai-payout-policy",
+      "stat_top": "구독 수익 배분",
+      "stat_arrow": "완전 AI 곡의 몫",
+      "stat_bottom": "정산 제외",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "Ivors, AI 섞이면\n후보도 못 된다",
+      "body": "Ivors Academy가 2027년 시상에서 AI 생성 부분이 든 곡을 뺀다. 2026년엔 사람 저작 90% 이상이면 됐다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
+      "_id": "ivors-2027-ai-eligibility",
+      "stat_top": "사람 저작 90% 이상",
+      "stat_arrow": "2027년 Ivor Novello 규칙",
+      "stat_bottom": "AI 생성분 0",
+      "stat_strike": true
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "큰 플랫폼엔\n표시가 없다",
+      "body": "유출된 음반사 보고서: 수백만 재생 AI 곡이 Spotify·Apple Music·YouTube에서 표시 없이 돈다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+      "_id": "guardian-dsp-ai-label-report",
+      "stat_top": "Tidal 최근 석 달 업로드",
+      "stat_arrow": "그중 AI 생성 비중",
+      "stat_bottom": "43% 이상",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "photo",
+      "eyebrow": "2026.12.07",
+      "headline": "Suno, 사람 참여\n라벨로 맞선다",
+      "body": "Suno는 한 번 프롬프트로 만든 곡만 표시하자고 한다. 여러 번 쓰면 음악이 다 AI여도 사람 참여로 본다.",
+      "foot": "2026.12.07",
+      "_src": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "_id": "suno-human-authored-label",
+      "media": "pipeline/media/suno-human-authored-label.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

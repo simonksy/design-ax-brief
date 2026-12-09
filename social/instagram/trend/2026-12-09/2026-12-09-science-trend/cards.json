@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "issue": "실험 손잡이, AI가 돌린다",
+    "date": "2026.12.09",
+    "section": "SCIENCE",
+    "accent": "#3aa655",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(QCR 12.06→12.01, npj 12.08→12.03, Sci. Adv. 12.08→12.04(Crossref), Nat. Commun. 12.09→12.07). 수치 7.3 μs·세슘 원자, 480개·7개씩 2사이클·약 5 nm·2 T, 27회·1.33 Pa·831°C, 565.2 MPa·85.5 %IACS 확인. 서로 다른 그림 넷이라 사진은 둘만 두고 둘은 stat.",
+    "sources": [
+      "Quantum Computing Report — MIT and Quantum Machines Demonstrate Real-Time Reinforcement Learning Atom Cooling in 7.3 Microseconds on OPX+ (2026.12.01)",
+      "npj Computational Materials — Closed-loop optimization of ultra-fine FePt-BN-C granular media via automated data analysis and multi-objective active learning (2026.12.03)",
+      "Science Advances — Autonomous epitaxial atomic-layer synthesis via real-time computer vision of electron diffraction (2026.12.04)",
+      "Nature Communications — Machine learning-driven design of copper alloys for improving strength and conductivity (2026.12.07)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 과학 · 12.01~12.07",
+      "thread": [
+        {
+          "d": "12.01",
+          "t": "원자 냉각",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.03",
+          "t": "HDD 매체",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.04",
+          "t": "박막 성장",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        },
+        {
+          "d": "12.07",
+          "t": "구리 선재",
+          "c": "#3aa655",
+          "s": "SCIENCE"
+        }
+      ],
+      "thread_note": "AI가 실험의 다음 수를 직접 고르며, 정답까지 시도 횟수를 줄인다",
+      "eyebrow": "흐름 · 과학",
+      "headline": "실험 손잡이,\nAI가 돌린다",
+      "body": "한 편씩 보면 분야가 다 다르다. 그런데 일주일 새 원자 냉각부터 구리 선재까지 AI가 다음 실험을 직접 골랐다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.01",
+      "headline": "원자 냉각,\n신경망이 실시간으로",
+      "body": "MIT·Quantum Machines가 FPGA에 올린 강화학습 신경망이 7.3 μs 지연 루프로 세슘 원자 하나를 식혔다.",
+      "foot": "2026.12.01",
+      "_src": "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/",
+      "_id": "mit-qm-rl-atom-cooling",
+      "media": "pipeline/media/mit-qm-rl-atom-cooling.png"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.03",
+      "headline": "480가지 중\n14번 만에",
+      "body": "NIMS 루프가 7개씩 두 사이클을 돌려 입자 약 5 nm, 보자력 2 T 넘는 HDD 기록 매체를 찾았다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.nature.com/articles/s41524-026-02416-z",
+      "_id": "nims-hamr-active-learning",
+      "stat_top": "후보 조건 480가지",
+      "stat_arrow": "능동학습 두 사이클",
+      "stat_bottom": "시료 14개",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.04",
+      "headline": "박막 성장,\n회절 영상 보며 조종",
+      "body": "전자 회절 영상을 프레임마다 읽는 폐루프가 27회 만에 1.33 Pa·831°C 산화물 박막 레시피에 수렴했다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.science.org/doi/10.1126/sciadv.aeh2935",
+      "_id": "rheed-vision-epitaxy-sciadv",
+      "media": "pipeline/media/rheed-vision-epitaxy-sciadv.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.07",
+      "headline": "구리 선재,\n강도·전도도 함께",
+      "body": "ML로 Cr·Zr 조성 구간을 고른 선재가 강도와 전도도를 함께 올려 기존 Cu-Cr-Zr 성능 범위를 넘었다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.nature.com/articles/s41467-026-80678-3",
+      "_id": "cucrzr-ml-copper-alloy-wire",
+      "stat_top": "인장강도 565.2 MPa",
+      "stat_arrow": "그러면서도 전기전도도",
+      "stat_bottom": "85.5 %IACS",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

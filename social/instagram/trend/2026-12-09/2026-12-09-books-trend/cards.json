@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "issue": "AI가 가져간 책, 값이 붙는다",
+    "date": "2026.12.09",
+    "section": "BOOKS",
+    "accent": "#f5a623",
+    "note": "원문 5건 curl 대조: 날짜를 원문 게재일로 고침(연합 12.05→12.04, ActuaLitté 12.08→12.07, PW 12.09→12.08, ITmedia 12.09→12.08). 최영진 정책관 발언, 소장 89항·AFM, 30배·2만1090원·63만원·14일 출범, $26m(전년 $6m)·$150m+, RAG 권수 균등 분배·100만 쪽 확인. 사진은 Apple 1장만, 나머지 quote/stat.",
+    "sources": [
+      "연합뉴스 — 문체부, WIPO서 AI 기업의 도서 대량 매집에 공동 대응 촉구 (2026.12.04)",
+      "ActuaLitté — Project Borders : Apple accusé d’avoir numérisé des livres pour entraîner ses IA (2026.12.07)",
+      "중앙일보 — 정가 2만원이 ‘최소 63만원’으로…AI 학습 책 ‘몸값’ 정해졌다 (2026.12.08)",
+      "Publishers Weekly — Wiley’s Profits Rise in Q2 Despite Continued Decline in Learning (2026.12.08)",
+      "ITmedia NEWS — AIに「使われた分だけ払う」はなぜ難しい？「許諾済み漫画データセット」は権利者還元の答えになるか (2026.12.08)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "5건 · 책 · 12.04~12.08",
+      "thread": [
+        {
+          "d": "12.04",
+          "t": "매집 경고",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.07",
+          "t": "몰래 스캔",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.08",
+          "t": "책값 30배",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.08",
+          "t": "Wiley",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        },
+        {
+          "d": "12.08",
+          "t": "권리자 몫",
+          "c": "#f5a623",
+          "s": "BOOKS"
+        }
+      ],
+      "thread_note": "AI 학습용 책이 몰래 사서 스캔하는 대상에서 값을 치르는 상품으로 옮겨 간다",
+      "eyebrow": "흐름 · 책",
+      "headline": "AI가 가져간 책,\n값이 붙는다",
+      "body": "한 건씩 보면 성명, 소송, 실적 발표다. 닷새를 꿰면 몰래 사서 스캔하던 책에 가격표가 붙고 있다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "quote",
+      "eyebrow": "2026.12.04",
+      "headline": "책 대량 매집,\n국제 문제로",
+      "body": "문체부가 WIPO 저작권상설위원회에서 AI 기업의 도서 대량 구매·스캔에 공동 대응을 촉구했다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.yna.co.kr/view/AKR20261204032800005",
+      "_id": "books-mcst-wipo-bulkscan",
+      "quote": "도서 대량 구매·스캔을 포함한\nAI 저작권 문제에 국제사회가\n공동 대응할 수 있도록",
+      "quote_by": "최영진 · 문체부 저작권정책관"
+    },
+    {
+      "n": 3,
+      "kind": "photo",
+      "eyebrow": "2026.12.07",
+      "headline": "Apple도\n책을 사서 스캔?",
+      "body": "작가들의 수정 소장은 Apple이 2025년 책을 사들여 디지털화해 AFM 학습에 쓰려 했다고 주장한다. 라이선스보다 쌌다는 것.",
+      "foot": "2026.12.07",
+      "_src": "https://actualitte.com/article/135723/droit-justice/project-borders-apple-accuse-d-avoir-numerise-des-livres-pour-entrainer-ses-ia",
+      "_id": "apple-project-borders-scan",
+      "media": "pipeline/media/apple-project-borders-scan.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "출협이 정한\nAI 학습 책값",
+      "body": "대한출판문화협회가 14일 AI 학습 도서 플랫폼 'AI 펍데이터'를 연다. 기준은 책값의 최소 30배, 저자 동의는 필수.",
+      "foot": "2026.12.08",
+      "_src": "https://www.joongang.co.kr/article/25485482",
+      "_id": "books-kpa-ai-pubdata",
+      "stat_top": "평균 정가 2만1090원",
+      "stat_arrow": "책값의 최소 30배",
+      "stat_bottom": "약 63만원",
+      "stat_strike": false
+    },
+    {
+      "n": 5,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "라이선스는\n이미 매출이다",
+      "body": "Wiley는 이 분기 AI 매출 $26m를 올렸다. 2024년 이후 누적 AI 매출은 $150m를 넘었다.",
+      "foot": "2026.12.08",
+      "_src": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101976-wiley-s-profits-rise-in-q2-despite-continued-decline-in-learning.html",
+      "_id": "wiley-q2-ai-licensing",
+      "stat_top": "전년 동기 $6m",
+      "stat_arrow": "한 분기 AI 매출",
+      "stat_bottom": "$26m",
+      "stat_strike": false
+    },
+    {
+      "n": 6,
+      "kind": "stat",
+      "eyebrow": "2026.12.08",
+      "headline": "남은 숙제,\n권리자 몫",
+      "body": "일본 책 RAG 계약은 참조 횟수와 상관없이 이용료를 권수로 나눈다. Visual Bank는 허락받은 만화 100만 쪽을 모았다.",
+      "foot": "2026.12.08",
+      "_src": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
+      "_id": "itmedia-manga-dataset-royalty",
+      "stat_top": "참조 횟수와 무관",
+      "stat_arrow": "RAG 이용료를 권수대로",
+      "stat_bottom": "똑같이 나눈다",
+      "stat_strike": false
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 7
+    }
+  ]
+}

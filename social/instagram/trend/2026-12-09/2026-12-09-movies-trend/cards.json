@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "issue": "AI가 스튜디오 간판이 되다",
+    "date": "2026.12.09",
+    "section": "MOVIES",
+    "accent": "#7928ca",
+    "note": "원문 4건 대조: 날짜를 원문 게재일로 고침(THR 12.06→12.02, Deadline Emmay 12.06→12.02 PT, Deadline Holywater 12.09→12.08, Variety Goodwatch 12.09→12.08). 확인한 사실: 4일(금) LA 상영·1월 말 개봉, 3편·Manto·Ascendance 2027 여름, Holywater Tech Pictures·My Muse·외부 의뢰, 100편·9개 작품·2~12세·월 $14.99·인용문. 사진 둘만 남기고 stat·quote로 바꿈.",
+    "sources": [
+      "The Hollywood Reporter — What Is Gossip Goblin's New Film About? (2026.12.02)",
+      "Deadline — Emmay Entertainment Teams With Dashverse On AI-Powered Film & TV Slate (2026.12.02)",
+      "Deadline — Fox & Holywater Microdrama Deal Analyzed As Holywater Opens AI Studio (2026.12.08)",
+      "Variety — TrueShort Unveils AI Children's Platform Goodwatch (2026.12.08)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 영화 · 12.02~12.08",
+      "thread": [
+        {
+          "d": "12.02",
+          "t": "AI 장편",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.02",
+          "t": "공동 슬레이트",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.08",
+          "t": "AI 스튜디오",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        },
+        {
+          "d": "12.08",
+          "t": "키즈 앱",
+          "c": "#7928ca",
+          "s": "MOVIES"
+        }
+      ],
+      "thread_note": "AI 제작사가 도구 판매를 넘어 작품과 상영 창구를 직접 갖춘다",
+      "eyebrow": "흐름 · 영화",
+      "headline": "AI, 스튜디오\n간판이 되다",
+      "body": "한 건씩 보면 신생사의 홍보다. 그런데 일주일 새 극장 개봉, 공동 슬레이트, 스튜디오, 키즈 앱이 이어졌다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "photo",
+      "eyebrow": "2026.12.02",
+      "headline": "완전 AI 장편,\n미국 극장으로",
+      "body": "'Gods Don't Give Gifts'가 4일 LA 극장에 걸린다. Gossip Goblin의 첫 장편으로, 정식 개봉은 1월 말.",
+      "foot": "2026.12.06",
+      "_src": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
+      "_id": "gossip-goblin-gods-theatrical",
+      "media": "pipeline/media/gossip-goblin-gods-theatrical.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.02",
+      "headline": "흥행 제작사,\nAI와 손잡다",
+      "body": "'Rocket Boys'의 Emmay가 Dashverse와 세 작품을 공동 개발한다. AI 제작 에이전트 Manto로 만든다.",
+      "foot": "2026.12.02",
+      "_src": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+      "_id": "dashverse-manto-emmay-slate",
+      "stat_top": "공동 개발 3편",
+      "stat_arrow": "1호는 애니 시리즈 Ascendance",
+      "stat_bottom": "2027 여름",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.08",
+      "headline": "세로 드라마사,\nAI 스튜디오 열다",
+      "body": "Fox와 손잡은 Holywater가 Tech Pictures를 세웠다. 생성형 AI로 시리즈·영화를 만들고 외부 의뢰도 받는다.",
+      "foot": "2026.12.09",
+      "_src": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
+      "_id": "holywater-tech-pictures",
+      "media": "pipeline/media/holywater-tech-pictures.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "quote",
+      "eyebrow": "2026.12.08",
+      "headline": "AI 스트리밍,\n아이들 앞으로",
+      "body": "TrueShort가 2~12세용 애니 앱 Goodwatch를 냈다. 9개 작품 100편으로 시작해 월 $14.99다.",
+      "foot": "2026.12.08",
+      "_src": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
+      "_id": "trueshort-goodwatch-kids",
+      "quote": "다음 Disney나 Netflix는\nAI에서\n나올 겁니다",
+      "quote_by": "Nate Tepper · TrueShort CEO·창업자"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}

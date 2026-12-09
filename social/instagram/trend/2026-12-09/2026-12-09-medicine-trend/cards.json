@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "issue": "AI의 입구, EHR이 되다",
+    "date": "2026.12.09",
+    "section": "MEDICINE",
+    "accent": "#00897b",
+    "note": "원문 대조: 날짜를 원문 게재일로 고침(OpenEvidence 12.04→12.03, STAT 12.07→12.03, Humana 12.05→12.04, Epic 12.09→12.07). Healthcare Dive 원문 직접 확인(Epic 안 AI·Cohere Health 자동 승인). Fierce 2건은 403이라 수집 당시 원문 요약으로 확인(무료 연동, Cedars-Sinai 6개월 60%+, 2027년 1분기 MCP·읽기 전용·OAuth). STAT은 유료라 수치 없이 '기록·청구 도구'만 씀, 사진도 원격진료 로봇이라 stat으로. OpenEvidence 사진은 일반 스톡이라 stat으로.",
+    "sources": [
+      "STAT — Hospital use of generative AI explodes, data show (2026.12.03)",
+      "Fierce Healthcare — OpenEvidence makes enterprise AI free to integrate for health systems, practices (2026.12.03)",
+      "Healthcare Dive — Humana, Ochsner partner on AI prior authorization pilot (2026.12.04)",
+      "Fierce Healthcare — Epic opens the door to third-party AI agents as competition over clinical workflows grows (2026.12.07)"
+    ]
+  },
+  "cards": [
+    {
+      "n": 1,
+      "kind": "thread",
+      "thread_badge": "이슈 트렌드",
+      "thread_cap": "4건 · 의료 · 12.03~12.07",
+      "thread": [
+        {
+          "d": "12.03",
+          "t": "기록·청구",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.03",
+          "t": "무료 연동",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.04",
+          "t": "사전승인",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        },
+        {
+          "d": "12.07",
+          "t": "MCP 개방",
+          "c": "#00897b",
+          "s": "MEDICINE"
+        }
+      ],
+      "thread_note": "의료 AI 경쟁의 무대가 EHR 안으로 옮겨 간다",
+      "eyebrow": "흐름 · 의료",
+      "headline": "AI의 입구,\nEHR이 되다",
+      "body": "한 건씩 보면 제휴 소식이다. 꿰어 보면 무료 연동, 보험 심사, 외부 에이전트까지 닷새 사이 모두 EHR 안으로 들어왔다.",
+      "foot": "밀어서 보기 →"
+    },
+    {
+      "n": 2,
+      "kind": "stat",
+      "eyebrow": "2026.12.03",
+      "headline": "병원 AI는 기록부터",
+      "body": "STAT 데이터로 병원의 생성형 AI 사용이 급증했다. 도입을 끄는 건 진료 기록 스크라이브와 청구 도구다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+      "_id": "stat-hospital-genai-adoption",
+      "stat_top": "병원 생성형 AI 사용",
+      "stat_arrow": "급증을 이끈 것",
+      "stat_bottom": "기록·청구 도구",
+      "stat_strike": false
+    },
+    {
+      "n": 3,
+      "kind": "stat",
+      "eyebrow": "2026.12.03",
+      "headline": "EHR 연동, 값을 없애다",
+      "body": "인증 EHR이면 비용 없이 붙는다. Epic과 묶은 Cedars-Sinai는 반년 만에 질의 60% 이상이 EHR 맥락을 탔다.",
+      "foot": "2026.12.03",
+      "_src": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
+      "_id": "openevidence-free-ehr-enterprise",
+      "stat_top": "라이선스·연동비",
+      "stat_arrow": "인증 EHR이면 어디든",
+      "stat_bottom": "무료",
+      "stat_strike": false
+    },
+    {
+      "n": 4,
+      "kind": "photo",
+      "eyebrow": "2026.12.04",
+      "headline": "보험 심사도 Epic 안에서",
+      "body": "Ochsner Epic 속 AI가 사전승인 자료를 모으고, Cohere Health AI가 Humana 기준에 맞으면 자동 승인한다.",
+      "foot": "2026.12.04",
+      "_src": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+      "_id": "humana-ochsner-priorauth-pilot",
+      "media": "pipeline/media/humana-ochsner-priorauth-pilot.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "photo",
+      "eyebrow": "2026.12.07",
+      "headline": "Epic, 외부 에이전트에 문",
+      "body": "2027년 1분기 MCP 서버로 외부 AI 에이전트가 Epic EHR의 임상 데이터를 읽는다. 처음엔 읽기 전용이다.",
+      "foot": "2026.12.07",
+      "_src": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+      "_id": "epic-agent-connectors",
+      "media": "pipeline/media/epic-agent-connectors.jpg"
+    },
+    {
+      "kind": "outro",
+      "eyebrow": "매일 아침, AI가 바꾸는 현장",
+      "headline": "더 많은 소식은 axitnow.com",
+      "body": "매일 아침 열 개 분야에서 새 카드 50장. 분야를 넘나드는 연결은 지식 그래프로 한눈에 봅니다.",
+      "foot": "",
+      "n": 6
+    }
+  ]
+}
