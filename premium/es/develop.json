@@ -1,0 +1,109 @@
+{
+  "cards": {
+    "develop/develop-gemini-coding-api-price": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
+          "cap": "Google duplica los precios de la API de sus modelos Gemini de código"
+        },
+        {
+          "t": "p",
+          "x": "Google ha duplicado los precios de la API de Gemini 4 Carbon y Argon al expirar los descuentos de lanzamiento, lo que aumenta la preocupación de los desarrolladores por el costo de la programación AI-assisted. Las tarifas Standard-tier de ambos modelos son ahora de $4 por millón de tokens de entrada, frente a $2, y de $20 por millón de tokens de salida, frente a $10. El costo de la entrada en caché se ha duplicado de $0.10 a $0.20 por millón de tokens."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios de Gemini 3.8 Flash afrontarán la misma duplicación el 1 de enero de 2027: la entrada sube de $0.75 a $1.50 por millón de tokens y la salida, de $3.75 a $7.50. A partir del 15 de diciembre, Google redirigirá automáticamente las solicitudes a la Argon API hacia Carbon, con las tarifas de Carbon."
+        },
+        {
+          "t": "p",
+          "x": "Alan Lui, que publica comparativas de precios de software, dijo que la mayoría de los cambios de precios de AI registrados este año fueron rebajas: “Una duplicación en el mismo modelo es una señal distinta: lo que pagas por ejecutar AI es ahora una partida presupuestaria que puede moverse en tu contra.”"
+        },
+        {
+          "t": "p",
+          "x": "Un portavoz de Google dijo que los cambios “reflejan el fin previsto de los descuentos introductorios temporales del 50% anunciados en el lanzamiento”, y que los descuentos por caché de contexto se mantienen. En junio, Gartner advirtió que, en algunas regiones, el costo diario de los agentes de programación podría superar el salario de un ingeniero."
+        }
+      ]
+    },
+    "develop/develop-sqlite-ai-assisted": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+          "cap": "SQLite 3.55.0 pone fin a la etapa de la base de datos escrita íntegramente por humanos"
+        },
+        {
+          "t": "p",
+          "x": "El creador de SQLite ha recurrido a asistentes de programación con AI para hacer frente a una avalancha de informes de errores AI-generated, lo que convierte la versión 3.55.0 en la primera del proyecto que no está escrita íntegramente por humanos."
+        },
+        {
+          "t": "p",
+          "x": "La nueva versión elimina las extensiones dbdump.c y vtshim.c para evitar que los escáneres de errores AI-powered las tomen como objetivo, y añade nuevos dot-commands, opciones y funciones SQL, con “unas 10,000 líneas de nuevas pruebas escritas como scripts puros de CLI”. Unas 156,000 líneas de C de producción se verifican con unos 92 millones de líneas de código de prueba, scripts y datos."
+        },
+        {
+          "t": "p",
+          "x": "SQLite solo tiene seis committers, “en realidad tres de ellos están activos”, y todos los errores pasan por D. Richard Hipp o Dan Kennedy. Desde octubre, los informes de errores y vulnerabilidades han subido a decenas al día, lo que ha reducido las carreras semanales de Hipp de 30 o 35 millas a unas 15."
+        },
+        {
+          "t": "p",
+          "x": "Muchos informes proceden de bots LLM que malinterpretan la documentación, e incluso los problemas reales son rebuscados, pero Hipp tiene que clasificarlos todos. Desbordado, ahora usa él mismo asistencia de programación con LLM, y 3.55.0 es la primera versión producida así."
+        }
+      ]
+    },
+    "develop/develop-claude-code-prompt-cut": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
+          "cap": "Stand de Claude de Anthropic en AWS re:Invent 2026, Las Vegas"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic quiere que los desarrolladores comprueben qué soluciones alternativas en torno a Claude siguen mereciendo la pena. Claude Code 2.1.335 añadió /claude-api harness-audit, que localiza “código de arnés de agentes escrito para modelos anteriores” y propone correcciones en forma de diff."
+        },
+        {
+          "t": "p",
+          "x": "Lance Martin, de Anthropic, escribe que para modelos como Opus 5 y Fable 5, Claude Code “eliminó más del 80% de su prompt de sistema, incluidas muchas reglas fijas, sin pérdida medible en las evaluaciones de programación”."
+        },
+        {
+          "t": "p",
+          "x": "Freehand, de Microsoft, publicado el día anterior, funciona con una sola herramienta bash y un prompt de unas 200 palabras. Sus investigadores afirman que superó a Claude Code, Codex y Gemini CLI en los 11 escenarios, por 5.1 puntos de media y con un costo un 49% menor. En Terminal-Bench 4 con Opus 5.5, Freehand obtuvo un 61.9% a $3.38 por tarea, frente al 54.9% de Claude Code a $4.91."
+        },
+        {
+          "t": "p",
+          "x": "Martin afirma que la estructura añadida para “parchear las limitaciones del modelo” deja de ayudar a medida que Claude mejora. En el benchmark de prueba de Anthropic sobre un servicio de soporte, auditar patrones introducidos a propósito redujo el costo por ticket en torno a un 23%. Pero con modelos de gama inferior, los arneses propios superaron a Freehand, y Anthropic sugiere ejecutar evaluaciones antes y después de cualquier cambio."
+        }
+      ]
+    },
+    "develop/develop-workload-authorization-grant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
+          "cap": "Workload Authorization Grant: un estándar abierto para el acceso seguro de agentes"
+        },
+        {
+          "t": "p",
+          "x": "Anthropic incorpora compatibilidad con Workload Authorization Grant (WAG), un estándar abierto basado en OAuth que permite a los agentes acceder a herramientas y sistemas con una identidad rastreable y un acceso acotado. WAG está coescrito por Anthropic y es compatible, en beta, con Claude Tag y Claude Managed Agents."
+        },
+        {
+          "t": "p",
+          "x": "La autorización suele dar por hecho que detrás de cada solicitud hay una persona, por lo que los agentes que trabajan para equipos dependen de una clave API compartida o de una cuenta de servicio. Con WAG, cada agente recibe de su plataforma una credencial propia de corta duración, que el servidor de autorización de un sistema verifica antes de devolver un token de acceso. No hay claves compartidas y el acceso se limita a los permisos del agente."
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
+          "cap": "Cómo un agente intercambia la credencial de su plataforma por un token de acceso acotado"
+        },
+        {
+          "t": "p",
+          "x": "Datadog y PostHog admiten WAG en sus servidores MCP; Defakto ya lo admite y Okta está desarrollando la compatibilidad. CVS Health usa WAG para conectar Claude Managed Agents a sus servidores MCP internos."
+        },
+        {
+          "t": "p",
+          "x": "WAG se ha propuesto como borrador del IETF, coescrito por ingenieros de Anthropic, Defakto, Okta, OpenAI y Ping Identity. Está en beta pública en Claude Tag y en beta privada en Claude Managed Agents."
+        }
+      ]
+    }
+  }
+}

@@ -1090,6 +1090,138 @@
     ],
     "lockedCount": 3
   },
+  "develop": {
+    "label": "Develop",
+    "news": [
+      {
+        "id": "develop-copilot-fusion",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "GitHub Blog",
+        "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "accent": "#84cc16",
+        "motif": "frame",
+        "image": "pipeline/media/develop-copilot-fusion.jpg",
+        "headline": "Copilot Fusion lidera agentes de\ncódigo a un tercio del costo",
+        "body": "Copilot Fusion, ya en todos los planes, elige modelo y razonamiento por turno; su nivel Max cuesta $4.13 por tarea.",
+        "mini_headline": "Copilot Fusion lidera a los agentes",
+        "full": {
+          "mode": "summary",
+          "blocks": [
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+              "cap": "Copilot CLI con Copilot Fusion en el selector de modelos junto a sus 3 niveles de esfuerzo."
+            },
+            {
+              "t": "p",
+              "x": "Una tarea de programación de una hora puede requerir cientos de llamadas a modelos. La mayoría son rutinarias; unas pocas deciden si la tarea sale bien. GitHub Copilot Fusion, surgido de la vista previa de investigación Project HydraFusion, ya está disponible de forma general en todos los planes de Copilot. Se elige un nivel de esfuerzo (Standard, High o Max) y, en cada turno, Copilot Fusion decide qué modelos usar, cómo colaboran y cuánto debe razonar cada uno."
+            },
+            {
+              "t": "p",
+              "x": "En lugar de elegir un solo modelo, elige un plan: Single (un modelo se ocupa del turno), Cascade (un modelo eficiente redacta un borrador, un juez lo puntúa y un modelo más potente lo corrige) o Critique (hasta tres críticos de otra familia de modelos revisan el borrador)."
+            },
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+              "cap": "Figura 1. Cómo funciona Copilot Fusion: el enrutamiento evalúa lo que necesita el turno y la tabla de decisión del nivel de esfuerzo elige el flujo de trabajo, los modelos y el esfuerzo de razonamiento de cada rol."
+            },
+            {
+              "t": "p",
+              "x": "Como cambiar de modelo vuelve a facturar el historial de la sesión, un modelo raíz se encarga de la conversación y Fusion solo cambia cuando compensa. Su tasa de aciertos de caché del 95% iguala la mejor entre los cinco principales agentes."
+            },
+            {
+              "t": "p",
+              "x": "En el Artificial Analysis Coding Agent Index v2.1, Copilot Fusion Max ocupa el primer puesto entre 17 agentes con una puntuación de 60, a $4.13 por tarea. Frente a Claude Code con Claude Opus 5.5 (max), cuesta un 67% menos por tarea, usa cerca de la mitad de tokens y termina en menos de la mitad del tiempo."
+            },
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
+              "cap": "Figura 2. Coding Agent Index vs. costo por tarea. Fuente: Artificial Analysis, 4 de diciembre de 2026."
+            },
+            {
+              "t": "p",
+              "x": "En Terminal-Bench 4.1 ocupa el primer puesto con un 71.2%, 5.4 puntos por delante de Claude Code con Opus 5.5 o Fable 5.2. Hasta el 31 de diciembre de 2026, los planes de pago de Copilot tienen un 30% de descuento en el costo de los modelos."
+            }
+          ]
+        },
+        "lang": "es",
+        "free": true,
+        "hasFull": true
+      },
+      {
+        "id": "develop-gemini-coding-api-price",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+        "accent": "#0070f3",
+        "motif": "frame",
+        "image": "pipeline/media/develop-gemini-coding-api-price.jpg",
+        "headline": "Google duplica precios de la API\nde sus modelos Gemini de código",
+        "body": "Expiraron los descuentos de lanzamiento de Carbon y Argon, la API duplica su precio y Flash seguirá en enero.",
+        "mini_headline": "Las APIs de código de Gemini se duplican",
+        "lang": "es",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-sqlite-ai-assisted",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The Register",
+        "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+        "accent": "#f5a623",
+        "motif": "frame",
+        "image": "pipeline/media/develop-sqlite-ai-assisted.jpg",
+        "headline": "SQLite 3.55.0 pone fin a su\nhistoria de código solo humano",
+        "body": "El creador de SQLite usa asistentes de código: los informes AI-generated desbordan a su pequeño equipo.",
+        "mini_headline": "SQLite adopta el desarrollo AI-assisted",
+        "lang": "es",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-claude-code-prompt-cut",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The New Stack",
+        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+        "accent": "#7928ca",
+        "motif": "frame",
+        "image": "pipeline/media/develop-claude-code-prompt-cut.jpg",
+        "headline": "Claude Code quita el 80% de su\nprompt y mantiene sus resultados",
+        "body": "Anthropic aconseja quitar andamiaje viejo a los agentes Claude, pues recortar su prompt no alteró sus notas.",
+        "mini_headline": "Claude Code recorta el 80% del prompt",
+        "lang": "es",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-workload-authorization-grant",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "Claude (Anthropic)",
+        "url": "https://claude.com/resources/articles/workload-authorization-grant",
+        "accent": "#2ec5c5",
+        "motif": "frame",
+        "image": "pipeline/media/develop-workload-authorization-grant.png",
+        "headline": "Workload Authorization Grant\nda a los agentes acceso acotado",
+        "body": "La norma OAuth-based cambia las claves API compartidas por una identidad breve y rastreable por agente para MCP.",
+        "mini_headline": "WAG: identidad acotada por agente",
+        "lang": "es",
+        "hasFull": true,
+        "locked": true
+      }
+    ],
+    "days": [],
+    "lockedCount": 4
+  },
   "music": {
     "label": "Music",
     "news": [
@@ -5376,6 +5508,7 @@
   window.AX_SECTION_ORDER = [
   "design",
   "marketing",
+  "develop",
   "music",
   "movies",
   "games",

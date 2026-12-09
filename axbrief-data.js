@@ -1090,6 +1090,138 @@
     ],
     "lockedCount": 3
   },
+  "develop": {
+    "label": "Develop",
+    "news": [
+      {
+        "id": "develop-copilot-fusion",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "GitHub Blog",
+        "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "accent": "#84cc16",
+        "motif": "frame",
+        "image": "pipeline/media/develop-copilot-fusion.jpg",
+        "headline": "Copilot Fusion\n3분의 1 비용에 선두",
+        "body": "Copilot Fusion은 턴마다 모델을 고르며 Max는 작업당 $4.13 든다.",
+        "mini_headline": "Copilot Fusion, 에이전트 선두",
+        "full": {
+          "mode": "summary",
+          "blocks": [
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+              "cap": "모델 선택 메뉴에 Copilot Fusion과 3가지 강도 단계가 함께 보이는 Copilot CLI 화면."
+            },
+            {
+              "t": "p",
+              "x": "한 시간짜리 코딩 작업에는 모델 호출이 수백 번 들어갈 수 있다. 대부분은 일상적인 호출이고 성패를 가르는 호출은 몇 번뿐이다. Project HydraFusion 연구 프리뷰에서 출발한 GitHub Copilot Fusion이 이제 모든 Copilot 요금제에 정식으로 들어왔다. 사용자가 강도 단계(Standard, High, Max)를 고르면 Copilot Fusion이 턴마다 어떤 모델을 쓸지, 모델끼리 어떻게 협업할지, 각 모델이 얼마나 깊이 생각할지를 정한다."
+            },
+            {
+              "t": "p",
+              "x": "모델 하나를 고르는 게 아니라 계획을 고른다. Single(모델 하나가 턴을 처리한다), Cascade(효율적인 모델이 초안을 쓰고, 심사 모델이 점수를 매기고, 더 강한 모델이 고친다), Critique(다른 모델 계열의 비평 모델이 최대 세 개까지 초안을 검토한다) 가운데 하나다."
+            },
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+              "cap": "그림 1. Copilot Fusion의 작동 방식: 라우팅이 턴에 필요한 것을 점수로 매기고, 강도 단계별 결정표가 역할마다 워크플로·모델·추론 강도를 고른다."
+            },
+            {
+              "t": "p",
+              "x": "모델을 바꾸면 세션 기록 전체를 다시 과금하므로 루트 모델 하나가 대화를 맡고 Fusion은 이득이 될 때만 모델을 바꾼다. 캐시 적중률 95%는 상위 다섯 개 에이전트 중 최고 수준과 맞먹는다."
+            },
+            {
+              "t": "p",
+              "x": "Artificial Analysis Coding Agent Index v2.1에서 Copilot Fusion Max는 점수 60, 작업당 비용 $4.13 수준으로 17개 에이전트 중 선두에 섰다. Claude Opus 5.5 (max)를 쓴 Claude Code와 비교하면 작업당 비용이 67% 적고, 토큰은 절반가량만 쓰고 시간은 절반도 안 걸린다."
+            },
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
+              "cap": "그림 2. Coding Agent Index vs. 작업당 비용. 출처: Artificial Analysis, 2026년 12월 4일."
+            },
+            {
+              "t": "p",
+              "x": "Terminal-Bench 4.1에서는 71.2%로 선두에 올라 Opus 5.5 또는 Fable 5.2를 쓴 Claude Code보다 5.4포인트 앞선다. 2026년 12월 31일까지 유료 Copilot 요금제는 모델 비용을 30% 할인받는다."
+            }
+          ]
+        },
+        "lang": "ko",
+        "free": true,
+        "hasFull": true
+      },
+      {
+        "id": "develop-gemini-coding-api-price",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+        "accent": "#0070f3",
+        "motif": "frame",
+        "image": "pipeline/media/develop-gemini-coding-api-price.jpg",
+        "headline": "Google Gemini\n코딩 API 가격 두 배로",
+        "body": "할인 끝난 Carbon·Argon API 값이 배로 뛰고 Flash는 1월 차례다.",
+        "mini_headline": "Gemini 코딩 APIs 가격 두 배",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-sqlite-ai-assisted",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The Register",
+        "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+        "accent": "#f5a623",
+        "motif": "frame",
+        "image": "pipeline/media/develop-sqlite-ai-assisted.jpg",
+        "headline": "SQLite 3.55.0\n사람만 짜던 코드 시대 끝",
+        "body": "AI-generated 버그 보고에 치인 SQLite 창시자가 코딩 도구를 쓴다.",
+        "mini_headline": "SQLite, AI-assisted로 전환",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-claude-code-prompt-cut",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The New Stack",
+        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+        "accent": "#7928ca",
+        "motif": "frame",
+        "image": "pipeline/media/develop-claude-code-prompt-cut.jpg",
+        "headline": "Claude Code 지침\n80% 덜어도 점수 그대로",
+        "body": "Anthropic은 Claude 에이전트에 덧댄 낡은 장치를 걷어내라고 권한다.",
+        "mini_headline": "Claude Code 프롬프트 80% 삭감",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-workload-authorization-grant",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "Claude (Anthropic)",
+        "url": "https://claude.com/resources/articles/workload-authorization-grant",
+        "accent": "#2ec5c5",
+        "motif": "frame",
+        "image": "pipeline/media/develop-workload-authorization-grant.png",
+        "headline": "WAG, 에이전트에\n정해진 범위만 허용",
+        "body": "공유 API 키 대신 에이전트별 MCP 신원을 주는 OAuth-based 규격이다.",
+        "mini_headline": "WAG: 범위 한정 에이전트 신원",
+        "lang": "ko",
+        "hasFull": true,
+        "locked": true
+      }
+    ],
+    "days": [],
+    "lockedCount": 4
+  },
   "music": {
     "label": "Music",
     "news": [
@@ -5378,6 +5510,7 @@
   window.AX_SECTION_ORDER = [
   "design",
   "marketing",
+  "develop",
   "music",
   "movies",
   "games",

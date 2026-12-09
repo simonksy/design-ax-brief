@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-09",
+  "section": "develop",
+  "user_selection": null,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "tool": "Develop",
+      "category": "develop",
+      "accent": "#84cc16",
+      "motif": "frame",
+      "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub Blog",
+      "published_iso": "2026-12-07T16:54:29Z",
+      "og_image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+      "excerpt": "Copilot Fusion, now GA on all Copilot plans, picks the model, workflow and reasoning effort for every turn of an agentic coding task; Fusion Max ranked first of 17 agents on the Artificial Analysis Coding Agent Index at $4.13 per task, about 67% below Claude Code.",
+      "rationale": "Tool launch, primary source: GA on every Copilot plan, so the agent now chooses its own model and reasoning effort per turn, with a cost-per-task figure teams can budget against."
+    },
+    {
+      "rank": 2,
+      "title": "Google doubles API prices for Gemini coding models",
+      "tool": "Develop",
+      "category": "develop",
+      "accent": "#0070f3",
+      "motif": "frame",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "source": "The Register",
+      "published_iso": "2026-12-07T15:31:00Z",
+      "og_image": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=8.88&cropw=100&croph=84.87&panox=0&panoy=8.88&panow=100&panoh=84.87&width=1200&height=683",
+      "excerpt": "Launch discounts on Google's Carbon and Argon Gemini coding models have expired, doubling API prices, with Flash users facing the same jump in January.",
+      "rationale": "Cost change: anyone running agents on Carbon/Argon now pays twice as much, and Flash follows in January, so budgets and model routing need to change now."
+    },
+    {
+      "rank": 3,
+      "title": "SQLite 3.55.0 ends the database's entirely human-written run",
+      "tool": "Develop",
+      "category": "develop",
+      "accent": "#f5a623",
+      "motif": "frame",
+      "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+      "source": "The Register",
+      "published_iso": "2026-12-08T18:15:00Z",
+      "og_image": "https://image.theregister.com/230541.jpg?imageId=230541&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "excerpt": "SQLite's creator has turned to coding assistants for release 3.55.0 as AI-generated bug reports swamp the project's small team, ending its fully human-written history.",
+      "rationale": "Open-source decision: one of the most conservative codebases in the world ships AI-assisted code in 3.55.0, partly to cope with a flood of AI-generated bug reports."
+    },
+    {
+      "rank": 4,
+      "title": "Anthropic cut over 80% of Claude Code's system prompt without a measurable drop on coding tests",
+      "tool": "Develop",
+      "category": "develop",
+      "accent": "#7928ca",
+      "motif": "frame",
+      "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+      "source": "The New Stack",
+      "published_iso": "2026-12-08T15:49:43+00:00",
+      "og_image": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-scaled.jpg",
+      "excerpt": "Anthropic now tells developers to strip old scaffolding from Claude agents after cutting more than 80% of Claude Code's system prompt with no measurable drop on coding tests; Microsoft's Freehand suggests the less a harness does, the better it scores.",
+      "rationale": "Practice shift: Anthropic's own guidance is now to remove agent scaffolding, backed by an 80% prompt cut with no score loss, which builders can apply to their own harnesses tomorrow."
+    },
+    {
+      "rank": 5,
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "tool": "Develop",
+      "category": "develop",
+      "accent": "#2ec5c5",
+      "motif": "frame",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "source": "Claude (Anthropic)",
+      "published_iso": "2026-12-08T00:00:00Z",
+      "og_image": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
+      "excerpt": "Anthropic's WAG is an OAuth-based open standard that gives each agent its own short-lived, traceable identity and scoped access to MCP servers and tools, replacing shared API keys.",
+      "rationale": "Security angle, primary source: an OAuth-based open spec gives each agent a short-lived, scoped, auditable identity for MCP/tool access instead of shared API keys."
+    }
+  ],
+  "dedup": {
+    "checks": {
+      "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://thenewstack.io/anthropic-claude-harness-audit/": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://claude.com/resources/articles/workload-authorization-grant": {
+        "verdict": "new",
+        "nearest": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+        "new_action": ""
+      }
+    },
+    "note": "develop has no history yet (history_digest empty, no history_match/cluster tags). Cross-section check against pipeline/published_urls.json: read by hand (Read tool only, no grep), covering the full design and politics sections and the marketing techcrunch/the-decoder/adweek block; none of the 5 URLs or names (Copilot Fusion, Gemini coding API price, SQLite 3.55, Claude Code system-prompt/harness audit, Workload Authorization Grant) appear. Nearest cross-section neighbours, all distinct stories: design claude.com skills-over-mcp-tasks-and-more (11-26), design the-decoder codex-gains-browser-and-desktop-control (12-02), design github.blog Replica (10-29). Dropped/skipped: GeekNews #2 Codex Capture, #3 Projections, #4 local-LLM essay (aggregator; no primary URL I could verify, Projections page dated 12-01, outside the window; Capture sits close to the 12-02 design Codex browser-control card). Alpine Linux AI policy (would make The Register 3 picks; SQLite covers the OSS angle). Devin Red Teaming, BugFixAgent (security angle already covered by WAG; vendor product posts). Cursor multiplayer, Kiro CLI 3.9, DataGrip/Rider/IntelliJ (vendor changelogs). AI Studio Android, Amplify relaunch, OpenAI performance factory (InfoQ, lower priority). TNS verification op-ed, LeadDev career/onboarding essays (commentary). HF harness adapters, Stack Overflow git-blame study (lower priority). Anything shutdown (business news, out of scope). The Decoder Anthropic agents-to-production guide (consulting-style guidance, overlaps the harness-audit pick)."
+  }
+}

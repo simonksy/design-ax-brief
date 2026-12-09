@@ -1090,6 +1090,138 @@
     ],
     "lockedCount": 3
   },
+  "develop": {
+    "label": "Develop",
+    "news": [
+      {
+        "id": "develop-copilot-fusion",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "GitHub Blog",
+        "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "accent": "#84cc16",
+        "motif": "frame",
+        "image": "pipeline/media/develop-copilot-fusion.jpg",
+        "headline": "Copilot Fusion\n費用三分の一で首位に立つ",
+        "body": "Copilot Fusionは毎ターンモデルを選び、Maxはタスク当たり$4.13 だ。",
+        "mini_headline": "Copilot Fusion、エージェント首位",
+        "full": {
+          "mode": "summary",
+          "blocks": [
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+              "cap": "モデル選択メニューにCopilot Fusionと3段階の推論強度が並ぶCopilot CLIの画面。"
+            },
+            {
+              "t": "p",
+              "x": "一時間かかるコーディング作業では、モデル呼び出しが数百回に及ぶことがある。大半は定型的で、作業の成否を分けるのはごく一部だ。Project HydraFusionの研究プレビューから生まれたGitHub Copilot Fusionが、すべてのCopilotプランで一般提供となった。利用者が強度（Standard、High、Max）を選ぶと、Copilot Fusionはターンごとに使うモデル、モデル同士の連携方法、各モデルがどこまで考えるかを決める。"
+            },
+            {
+              "t": "p",
+              "x": "単一のモデルではなく、プランを選ぶ。Single（一つのモデルがターンを処理）、Cascade（効率的なモデルが下書きし、判定役が採点し、より強いモデルが修正）、Critique（別系統のモデルから最大三つの批評役が下書きを検証）のいずれかだ。"
+            },
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png",
+              "cap": "図1. Copilot Fusionの仕組み：ルーティングがターンに必要なものを採点し、強度ごとの決定表が役割別にワークフロー、モデル、推論強度を選ぶ。"
+            },
+            {
+              "t": "p",
+              "x": "モデルを切り替えるとセッション履歴が改めて課金されるため、一つのルートモデルが会話を受け持ち、Fusionは得になる場合にだけ切り替える。95%のキャッシュヒット率は、上位五つのエージェントの最高値に並ぶ。"
+            },
+            {
+              "t": "p",
+              "x": "Artificial Analysis Coding Agent Index v2.1で、Copilot Fusion Maxはスコア60、タスク当たり$4.13 で17のエージェント中首位に立った。Claude Opus 5.5 (max)を使うClaude Codeと比べ、タスク当たりのコストは67%低く、トークン使用量は約半分、所要時間は半分未満だ。"
+            },
+            {
+              "t": "img",
+              "src": "https://github.blog/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/AA.png",
+              "cap": "図2. Coding Agent Index vs. タスク当たりコスト。出典：Artificial Analysis、2026年12月4日。"
+            },
+            {
+              "t": "p",
+              "x": "Terminal-Bench 4.1では71.2%で首位となり、Opus 5.5またはFable 5.2を使うClaude Codeを5.4ポイント上回った。2026年12月31日まで、有料Copilotプランではモデル費用が30%割引となる。"
+            }
+          ]
+        },
+        "lang": "ja",
+        "free": true,
+        "hasFull": true
+      },
+      {
+        "id": "develop-gemini-coding-api-price",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+        "accent": "#0070f3",
+        "motif": "frame",
+        "image": "pipeline/media/develop-gemini-coding-api-price.jpg",
+        "headline": "Google Gemini\nコーディングAPI料金が倍に",
+        "body": "CarbonとArgonの導入割引が終わりAPI料金が倍になり、Flashも1月に続く。",
+        "mini_headline": "Gemini コーディングAPIs料金が倍に",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-sqlite-ai-assisted",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The Register",
+        "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+        "accent": "#f5a623",
+        "motif": "frame",
+        "image": "pipeline/media/develop-sqlite-ai-assisted.jpg",
+        "headline": "SQLite 3.55.0\n人間だけのコードに幕",
+        "body": "SQLite作者はAI-generatedのバグ報告殺到でコーディング支援を使い始めた。",
+        "mini_headline": "SQLite、AI-assistedへ",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-claude-code-prompt-cut",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "The New Stack",
+        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+        "accent": "#7928ca",
+        "motif": "frame",
+        "image": "pipeline/media/develop-claude-code-prompt-cut.jpg",
+        "headline": "Claude Code\nプロンプト80%減も成績維持",
+        "body": "Anthropicは成績不変を受け、Claudeエージェントの古い足場を外すよう勧める。",
+        "mini_headline": "Claude Code、プロンプト80%削減",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      },
+      {
+        "id": "develop-workload-authorization-grant",
+        "source_lang": "en",
+        "eyebrow": "AI NEWS",
+        "tool": "Develop",
+        "source": "Claude (Anthropic)",
+        "url": "https://claude.com/resources/articles/workload-authorization-grant",
+        "accent": "#2ec5c5",
+        "motif": "frame",
+        "image": "pipeline/media/develop-workload-authorization-grant.png",
+        "headline": "WAG、エージェントに\n範囲限定のアクセス権",
+        "body": "OAuth-basedの仕様が共有APIキーに代え、MCP向けにエージェント別IDを与える。",
+        "mini_headline": "WAG：範囲限定のエージェントID",
+        "lang": "ja",
+        "hasFull": true,
+        "locked": true
+      }
+    ],
+    "days": [],
+    "lockedCount": 4
+  },
   "music": {
     "label": "Music",
     "news": [
@@ -5377,6 +5509,7 @@
   window.AX_SECTION_ORDER = [
   "design",
   "marketing",
+  "develop",
   "music",
   "movies",
   "games",
